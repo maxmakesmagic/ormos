@@ -71,117 +71,201 @@ Challenger Decks will be available April 6, 2018, and will have an MSRP of $29.9
 * * *
 
 ![](https://media.wizards.com/2018/images/daily/EQtzKFzQyo.png)  
- Title: Hazoret Aggro  
- Format: Standard 1 Chandra, Torch of Defiance  
- 1 Hazoret the Fervent\_\_\_426838  
- 3 Soul-Scar Mage  
- 4 Bomat Courier  
- 3 Kari Zev, Skyship Raider  
- 3 Harsh Mentor  
- 1 Glorybringer  
- 4 Fanatical Firebrand  
- 4 Ahn-Crop Crasher  
- 4 Shock  
- 4 Lightning Strike  
- 2 Abrade  
- 2 Magma Spray  
- 4 Sunscorched Desert  
- 20 Mountain  
- \*2 Key to the City  
- \*2 Pia Nalaar  
- \*2 Kari Zev's Expertise  
- \*3 Sentinel Totem  
- \*4 Chandra's Defeat  
- \*2 Magma Spray  
+ <section class="archive-deck" data-deck>
+<h2>Hazoret Aggro</h2>
+<p class="archive-deck-subtitle">Standard</p>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Chandra%2C+Torch+of+Defiance">Chandra, Torch of Defiance</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=426838">Hazoret the Fervent</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Soul-Scar+Mage">Soul-Scar Mage</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Bomat+Courier">Bomat Courier</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Kari+Zev%2C+Skyship+Raider">Kari Zev, Skyship Raider</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Harsh+Mentor">Harsh Mentor</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Glorybringer">Glorybringer</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Fanatical+Firebrand">Fanatical Firebrand</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Ahn-Crop+Crasher">Ahn-Crop Crasher</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Shock">Shock</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Lightning+Strike">Lightning Strike</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Abrade">Abrade</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Magma+Spray">Magma Spray</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Sunscorched+Desert">Sunscorched Desert</a></li>
+<li data-quantity="20"><span class="archive-deck-quantity">20</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Mountain">Mountain</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (15)</h3>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Key+to+the+City">Key to the City</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Pia+Nalaar">Pia Nalaar</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Kari+Zev%27s+Expertise">Kari Zev's Expertise</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Sentinel+Totem">Sentinel Totem</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Chandra%27s+Defeat">Chandra's Defeat</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Magma+Spray">Magma Spray</a></li>
+</ul>
+</div>
+</div>
+</div>
+</section>
 
 * * *
 
 ![](https://media.wizards.com/2018/images/daily/M9CCO6sbrO.png)  
- Title: Vehicle Rush  
- Format: Standard 4 Heart of Kiran  
- 4 Bomat Courier  
- 4 Toolcraft Exemplar  
- 4 Scrapheap Scrounger  
- 2 Pia Nalaar  
- 3 Depala, Pilot Exemplar  
- 1 Cultivator's Caravan  
- 1 Aethersphere Harvester  
- 1 Skysovereign, Consul Flagship  
- 4 Spire of Industry  
- 1 Dragonskull Summit  
- 1 Inspiring Vantage  
- 1 Concealed Courtyard  
- 4 Veteran Motorist  
- 4 Unlicensed Disintegration  
- 4 Lightning Strike  
- 3 Aether Hub  
- 3 Unclaimed Territory  
- 2 Evolving Wilds  
- 5 Plains  
- 3 Mountain  
- 1 Swamp  
- \*3 Harsh Mentor  
- \*1 Aethersphere Harvester  
- \*2 Crook of Condemnation  
- \*4 Duress  
- \*2 Chandra's Defeat  
- \*2 Magma Spray  
- \*1 Cast Out  
+ <section class="archive-deck" data-deck>
+<h2>Vehicle Rush</h2>
+<p class="archive-deck-subtitle">Standard</p>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Heart+of+Kiran">Heart of Kiran</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Bomat+Courier">Bomat Courier</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Toolcraft+Exemplar">Toolcraft Exemplar</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Scrapheap+Scrounger">Scrapheap Scrounger</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Pia+Nalaar">Pia Nalaar</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Depala%2C+Pilot+Exemplar">Depala, Pilot Exemplar</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Cultivator%27s+Caravan">Cultivator's Caravan</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Aethersphere+Harvester">Aethersphere Harvester</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Skysovereign%2C+Consul+Flagship">Skysovereign, Consul Flagship</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Spire+of+Industry">Spire of Industry</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Dragonskull+Summit">Dragonskull Summit</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Inspiring+Vantage">Inspiring Vantage</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Concealed+Courtyard">Concealed Courtyard</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Veteran+Motorist">Veteran Motorist</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Unlicensed+Disintegration">Unlicensed Disintegration</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Lightning+Strike">Lightning Strike</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Aether+Hub">Aether Hub</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Unclaimed+Territory">Unclaimed Territory</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Evolving+Wilds">Evolving Wilds</a></li>
+<li data-quantity="5"><span class="archive-deck-quantity">5</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Plains">Plains</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Mountain">Mountain</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Swamp">Swamp</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (15)</h3>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Harsh+Mentor">Harsh Mentor</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Aethersphere+Harvester">Aethersphere Harvester</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Crook+of+Condemnation">Crook of Condemnation</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Duress">Duress</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Chandra%27s+Defeat">Chandra's Defeat</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Magma+Spray">Magma Spray</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Cast+Out">Cast Out</a></li>
+</ul>
+</div>
+</div>
+</div>
+</section>
 
 * * *
 
 ![](https://media.wizards.com/2018/images/daily/tejE6aEoRB.png)  
- Title: Second Sun Control  
- Format: Standard 3 Approach of the Second Sun  
- 1 Settle the Wreckage  
- 3 Fumigate  
- 1 Kefnet the Mindful\_\_\_426761  
- 4 Irrigated Farmland  
- 4 Opt  
- 4 Aether Meltdown  
- 4 Censor  
- 4 Supreme Will  
- 4 Cast Out  
- 1 Renewed Faith  
- 4 Glimmer of Genius  
- 1 Farm // Market  
- 2 Field of Ruin  
- 2 Ipnu Rivulet  
- 10 Island  
- 8 Plains  
- \*4 Regal Caracal  
- \*2 Glyph Keeper  
- \*1 Kefnet the Mindful\_\_\_426761  
- \*2 Spell Pierce\_\_\_435234  
- \*4 Negate  
- \*2 Renewed Faith  
+ <section class="archive-deck" data-deck>
+<h2>Second Sun Control</h2>
+<p class="archive-deck-subtitle">Standard</p>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Approach+of+the+Second+Sun">Approach of the Second Sun</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Settle+the+Wreckage">Settle the Wreckage</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Fumigate">Fumigate</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=426761">Kefnet the Mindful</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Irrigated+Farmland">Irrigated Farmland</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Opt">Opt</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Aether+Meltdown">Aether Meltdown</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Censor">Censor</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Supreme+Will">Supreme Will</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Cast+Out">Cast Out</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Renewed+Faith">Renewed Faith</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Glimmer+of+Genius">Glimmer of Genius</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Farm+%2F%2F+Market">Farm // Market</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Field+of+Ruin">Field of Ruin</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Ipnu+Rivulet">Ipnu Rivulet</a></li>
+<li data-quantity="10"><span class="archive-deck-quantity">10</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Island">Island</a></li>
+<li data-quantity="8"><span class="archive-deck-quantity">8</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Plains">Plains</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (15)</h3>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Regal+Caracal">Regal Caracal</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Glyph+Keeper">Glyph Keeper</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=426761">Kefnet the Mindful</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=435234">Spell Pierce</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Negate">Negate</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Renewed+Faith">Renewed Faith</a></li>
+</ul>
+</div>
+</div>
+</div>
+</section>
 
 * * *
 
 ![](https://media.wizards.com/2018/images/daily/XhFjD8WbiP.png)  
- Title: Counter Surge  
- Format: Standard 4 Winding Constrictor  
- 4 Glint-Sleeve Siphoner  
- 2 Scrapheap Scrounger  
- 1 Walking Ballista  
- 3 Rishkar, Peema Renegade  
- 3 Dreamstealer  
- 2 Gonti, Lord of Luxury  
- 3 Verdurous Gearhulk  
- 2 Hour of Glory  
- 4 Longtusk Cub  
- 4 Blossoming Defense  
- 2 Walk the Plank  
- 1 Fatal Push  
- 4 Aether Hub  
- 4 Foul Orchard  
- 2 Hashep Oasis  
- 8 Swamp  
- 7 Forest  
- \*2 Lifecrafter's Bestiary  
- \*1 Dispossess  
- \*2 Die Young  
- \*3 Cartouche of Ambition  
- \*4 Duress  
- \*2 Appetite for the Unnatural  
- \*1 Slice in Twain
+ <section class="archive-deck" data-deck>
+<h2>Counter Surge</h2>
+<p class="archive-deck-subtitle">Standard</p>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Winding+Constrictor">Winding Constrictor</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Glint-Sleeve+Siphoner">Glint-Sleeve Siphoner</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Scrapheap+Scrounger">Scrapheap Scrounger</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Walking+Ballista">Walking Ballista</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Rishkar%2C+Peema+Renegade">Rishkar, Peema Renegade</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Dreamstealer">Dreamstealer</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Gonti%2C+Lord+of+Luxury">Gonti, Lord of Luxury</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Verdurous+Gearhulk">Verdurous Gearhulk</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Hour+of+Glory">Hour of Glory</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Longtusk+Cub">Longtusk Cub</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Blossoming+Defense">Blossoming Defense</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Walk+the+Plank">Walk the Plank</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Fatal+Push">Fatal Push</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Aether+Hub">Aether Hub</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Foul+Orchard">Foul Orchard</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Hashep+Oasis">Hashep Oasis</a></li>
+<li data-quantity="8"><span class="archive-deck-quantity">8</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Swamp">Swamp</a></li>
+<li data-quantity="7"><span class="archive-deck-quantity">7</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Forest">Forest</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (15)</h3>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Lifecrafter%27s+Bestiary">Lifecrafter's Bestiary</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Dispossess">Dispossess</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Die+Young">Die Young</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Cartouche+of+Ambition">Cartouche of Ambition</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Duress">Duress</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Appetite+for+the+Unnatural">Appetite for the Unnatural</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Slice+in+Twain">Slice in Twain</a></li>
+</ul>
+</div>
+</div>
+</div>
+</section>

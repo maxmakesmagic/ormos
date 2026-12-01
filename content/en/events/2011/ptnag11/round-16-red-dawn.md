@@ -150,38 +150,113 @@ Rob knew he was in trouble, and went into the tank on his turn to come up with a
 
   
 
-Fabian Thiele 
+<section class="archive-deck" data-deck>
+<h2>Fabian Thiele</h2>
+<p class="archive-deck-subtitle">Pro Tour Nagoya 2011 (Block Constructed)</p>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>25 lands</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Inkmoth+Nexus">Inkmoth Nexus</a></li>
+<li data-quantity="21"><span class="archive-deck-quantity">21</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Mountain">Mountain</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>7 creatures</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Kuldotha+Phoenix">Kuldotha Phoenix</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Oxidda+Scrapmelter">Oxidda Scrapmelter</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>28 other spells</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Galvanic+Blast">Galvanic Blast</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Koth+of+the+Hammer">Koth of the Hammer</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Red+Sun%27s+Zenith">Red Sun's Zenith</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Shrine+of+Burning+Rage">Shrine of Burning Rage</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Slagstorm">Slagstorm</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Sphere+of+the+Suns">Sphere of the Suns</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Volt+Charge">Volt Charge</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (15)</h3>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Dismember">Dismember</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Into+the+Core">Into the Core</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Ratchet+Bomb">Ratchet Bomb</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Tezzeret%27s+Gambit">Tezzeret's Gambit</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Vulshok+Refugee">Vulshok Refugee</a></li>
+</ul>
+</div>
+</div>
+</div>
+<p><a href="https://www.wizards.com/magic/mtgdailyeventcoverageptnag11fm16x1.dek?x=mtg/daily/eventcoverage/ptnag11/fm16&amp;decknum=1">Download Magic Online deck</a></p>
+</section>
 
-Pro Tour Nagoya 2011 (Block Constructed)
-
-[![View a sample hand of this deck](https://i.ormos.uk/b4/b1/b4b1cd4db83413dd60cb392a5774d1cb699cdbad1c855057956f91e70ab413bc.png)](https://web.archive.org/web/20120419211020/http://www.wizards.com/magic/samplehand.asp?x=mtg/daily/eventcoverage/ptnag11/fm16&decknum=1) 
-
-[![Download a .dek file for use in Magic Online](https://i.ormos.uk/7d/67/7d67a37edff07800cb466fa53a1880fe4f5a9f5af21d4a85210e22956ee20ec0.png)](https://web.archive.org/web/20110611000000/https://www.wizards.com/magic/mtgdailyeventcoverageptnag11fm16x1.dek?x=mtg/daily/eventcoverage/ptnag11/fm16&decknum=1) 
-
-  
- 
-
-<table>&#10;          <tbody><tr>&#10;            <td colspan="2">&#10;              <p>Main Deck</p>&#10;              <p>60 cards&#10;									</p>&#10;            </td>&#10;            <td>&#10;          </td></tr>&#10;          <tr>&#10;            <td>4 &#10;&#10;		<a>Inkmoth Nexus</a><br>21 &#10;&#10;		<a>Mountain</a><br><hr>25 lands<br><br>4 &#10;&#10;		<a>Kuldotha Phoenix</a><br>3 &#10;&#10;		<a>Oxidda Scrapmelter</a><br><hr>7 creatures<br><br></td>&#10;            <td>4 &#10;&#10;		<a>Galvanic Blast</a><br>4 &#10;&#10;		<a>Koth of the Hammer</a><br>4 &#10;&#10;		<a>Red Sun's Zenith</a><br>4 &#10;&#10;		<a>Shrine of Burning Rage</a><br>4 &#10;&#10;		<a>Slagstorm</a><br>4 &#10;&#10;		<a>Sphere of the Suns</a><br>4 &#10;&#10;		<a>Volt Charge</a><br><hr>28 other spells<br><br><div><b><i>Sideboard</i></b></div>4 &#10;&#10;		<a>Dismember</a><br>3 &#10;&#10;		<a>Into the Core</a><br>3 &#10;&#10;		<a>Ratchet Bomb</a><br>2 &#10;&#10;		<a>Tezzeret's Gambit</a><br>3 &#10;&#10;		<a>Vulshok Refugee</a><br><hr>15 sideboard cards<br><br></td>&#10;            <td>&#10;              <div>&#10;                &#10;              </div>&#10;            </td>&#10;          </tr>&#10;        </tbody></table>
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&multiverseid=10100000&type=card) 
-
-  
- 
-
-Rob Dougherty 
-
-Pro Tour Nagoya 2011 (Block Constructed)
-
-[![View a sample hand of this deck](https://i.ormos.uk/b4/b1/b4b1cd4db83413dd60cb392a5774d1cb699cdbad1c855057956f91e70ab413bc.png)](https://web.archive.org/web/20120419192102/http://www.wizards.com/magic/samplehand.asp?x=mtg/daily/eventcoverage/ptnag11/fm16&decknum=2) 
-
-[![Download a .dek file for use in Magic Online](https://i.ormos.uk/7d/67/7d67a37edff07800cb466fa53a1880fe4f5a9f5af21d4a85210e22956ee20ec0.png)](https://web.archive.org/web/20110611000000/https://www.wizards.com/magic/mtgdailyeventcoverageptnag11fm16x2.dek?x=mtg/daily/eventcoverage/ptnag11/fm16&decknum=2) 
-
-  
- 
-
-<table>&#10;          <tbody><tr>&#10;            <td colspan="2">&#10;              <p>Main Deck</p>&#10;              <p>60 cards&#10;									</p>&#10;            </td>&#10;            <td>&#10;          </td></tr>&#10;          <tr>&#10;            <td>3 &#10;&#10;		<a>Inkmoth Nexus</a><br>19 &#10;&#10;		<a>Plains</a><br><hr>22 lands<br><br>4 &#10;&#10;		<a>Glint Hawk</a><br>2 &#10;&#10;		<a>Indomitable Archangel</a><br>4 &#10;&#10;		<a>Kemba, Kha Regent</a><br>4 &#10;&#10;		<a>Puresteel Paladin</a><br><hr>14 creatures<br><br></td>&#10;            <td>4 &#10;&#10;		<a>Accorder's Shield</a><br>4 &#10;&#10;		<a>Darksteel Axe</a><br>3 &#10;&#10;		<a>Dispatch</a><br>4 &#10;&#10;		<a>Flayer Husk</a><br>4 &#10;&#10;		<a>Mortarpod</a><br>1 &#10;&#10;		<a>Mox Opal</a><br>4 &#10;&#10;		<a>Sylvok Lifestaff</a><br><hr>24 other spells<br><br><div><b><i>Sideboard</i></b></div>3 &#10;&#10;		<a>Divine Offering</a><br>2 &#10;&#10;		<a>Indomitable Archangel</a><br>2 &#10;&#10;		<a>Marrow Shards</a><br>1 &#10;&#10;		<a>Mirran Crusader</a><br>3 &#10;&#10;		<a>Revoke Existence</a><br>1 &#10;&#10;		<a>Sunblast Angel</a><br>1 &#10;&#10;		<a>Sword of Body and Mind</a><br>1 &#10;&#10;		<a>Sword of Feast and Famine</a><br>1 &#10;&#10;		<a>Sword of War and Peace</a><br><hr>15 sideboard cards<br><br></td>&#10;            <td>&#10;              <div>&#10;                &#10;              </div>&#10;            </td>&#10;          </tr>&#10;        </tbody></table>
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&multiverseid=10100000&type=card) 
+<section class="archive-deck" data-deck>
+<h2>Rob Dougherty</h2>
+<p class="archive-deck-subtitle">Pro Tour Nagoya 2011 (Block Constructed)</p>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>22 lands</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Inkmoth+Nexus">Inkmoth Nexus</a></li>
+<li data-quantity="19"><span class="archive-deck-quantity">19</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Plains">Plains</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>14 creatures</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Glint+Hawk">Glint Hawk</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Indomitable+Archangel">Indomitable Archangel</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Kemba%2C+Kha+Regent">Kemba, Kha Regent</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Puresteel+Paladin">Puresteel Paladin</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>24 other spells</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Accorder%27s+Shield">Accorder's Shield</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Darksteel+Axe">Darksteel Axe</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Dispatch">Dispatch</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Flayer+Husk">Flayer Husk</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Mortarpod">Mortarpod</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Mox+Opal">Mox Opal</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Sylvok+Lifestaff">Sylvok Lifestaff</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (15)</h3>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Divine+Offering">Divine Offering</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Indomitable+Archangel">Indomitable Archangel</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Marrow+Shards">Marrow Shards</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Mirran+Crusader">Mirran Crusader</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Revoke+Existence">Revoke Existence</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Sunblast+Angel">Sunblast Angel</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Sword+of+Body+and+Mind">Sword of Body and Mind</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Sword+of+Feast+and+Famine">Sword of Feast and Famine</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Sword+of+War+and+Peace">Sword of War and Peace</a></li>
+</ul>
+</div>
+</div>
+</div>
+<p><a href="https://www.wizards.com/magic/mtgdailyeventcoverageptnag11fm16x2.dek?x=mtg/daily/eventcoverage/ptnag11/fm16&amp;decknum=2">Download Magic Online deck</a></p>
+</section>
 
   
  

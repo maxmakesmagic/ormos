@@ -973,7 +973,64 @@ Hello and welcome again to another installment of Online Tech. I’ll jump right
 
 The main surprise of this week is not the downfall of Izzetron, but rather the surprise winner: G/B/r Aggro. Last week the deck posted one Premier Event Top 8, and this week it took over Standard in a storm. Quite an unexpected shift. The best explanation I can provide for this sudden surge in popularity stems from the [Japanese Nationals](/en/events/2006/jpnat06/world-champion-leads-the-way). The Top 8 included a G/B/r aggro deck and I would assume that many players identified themselves with the deck, fell in love with it, and decided to play it online. Apparently there are a lot of players who were eager to play a Hypnotic Specter on turn 2 again, and it apparently worked for them!
 
-<table class="deck">&#10;<tbody><tr>&#10;<td></td>&#10;<td></td>&#10;<td></td>&#10;</tr>&#10;<tr>&#10;<td></td>&#10;<td>&#10;<table class="deckcontent">&#10;<tbody><tr>&#10;<td>&#10;<div>GBr Aggro</div>&#10;<div>By Ken Ishimaru, Japanese Nationals Top 8</div>&#10;</td>&#10;<td><a href="https://web.archive.org/web/20060906000000/http://www.wizards.com/magic/samplehand.asp?x=mtgcom/daily/fk4&amp;decknum=1"><img alt="View a sample hand of this deck" src="https://i.ormos.uk/89/ee/89eebd5ce5d06d74c9ba059ac0595ba3e248212a27cb4e6d0fedc5dfc936cb40.gif"></a><a href="https://web.archive.org/web/20060906000000/http://www.wizards.com/magic/decks/fk4_GBR.txt"><img alt="Right-click and select 'Save Target As' to download this deck as a Magic Online .txt file" src="https://i.ormos.uk/96/6c/966c29a05cf5f01106411dba2fe3bb7e4a053759c1fb80fb51c866471bc65002.gif"></a></td>&#10;</tr>&#10;<tr>&#10;<td>&#10;<table>&#10;<tbody><tr>&#10;<td colspan="2">&#10;<p>Main Deck</p>&#10;<p>60 cards&#10;                          </p>&#10;</td>&#10;</tr>&#10;<tr>&#10;<td>1 &#10;                            <a>Karplusan Forest</a><br>4 &#10;                            <a>Llanowar Wastes</a><br>4 &#10;                            <a>Overgrown Tomb</a><br>1 &#10;                            <a>Shizo, Death's Storehouse</a><br>4 &#10;                            <a>Snow-Covered Forest</a><br>4 &#10;                            <a>Snow-Covered Swamp</a><br>4 &#10;                            <a>Stomping Ground</a><br><hr>22 lands<br><br><br>4 &#10;                            <a>Birds of Paradise</a><br>4 &#10;                            <a>Dark Confidant</a><br>3 &#10;                            <a>Giant Solifuge</a><br>4 &#10;                            <a>Hypnotic Specter</a><br>1 &#10;                            <a>Ink-Eyes, Servant of Oni</a><br>4 &#10;                            <a>Llanowar Elves</a><br>4 &#10;                            <a>Ohran Viper</a><br><hr>24 creatures</td>&#10;<td>4 &#10;                            <a>Demonfire</a><br>2 &#10;                            <a>Genju of the Cedars</a><br>2 &#10;                            <a>Persecute</a><br>2 &#10;                            <a>Putrefy</a><br>4 &#10;                            <a>Umezawa's Jitte</a><br><hr>14 other spells</td>&#10;</tr>&#10;</tbody></table>&#10;</td>&#10;<td>&#10;<table>&#10;<tbody><tr>&#10;<td>&#10;<p>Sideboard</p>&#10;<p></p>&#10;</td>&#10;</tr>&#10;<tr>&#10;<td>4 &#10;                            <a>Carven Caryatid</a><br>2 &#10;                            <a>Crime // Punishment</a><br>3 &#10;                            <a>Deathmark</a><br>3 &#10;                            <a>Distress</a><br>1 &#10;                            <a>Giant Solifuge</a><br>2 &#10;                            <a>Indrik Stomphowler</a><br><hr>15 sideboard cards</td>&#10;</tr>&#10;</tbody></table>&#10;</td>&#10;</tr>&#10;</tbody></table>&#10;</td>&#10;<td></td>&#10;</tr>&#10;<tr>&#10;<td></td>&#10;<td></td>&#10;<td></td>&#10;</tr>&#10;</tbody></table>
+<section class="archive-deck" data-deck>
+<h2>GBr Aggro</h2>
+<p class="archive-deck-subtitle">By Ken Ishimaru, Japanese Nationals Top 8</p>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>22 lands</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Karplusan+Forest">Karplusan Forest</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Llanowar+Wastes">Llanowar Wastes</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Overgrown+Tomb">Overgrown Tomb</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Shizo%2C+Death%27s+Storehouse">Shizo, Death's Storehouse</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Snow-Covered+Forest">Snow-Covered Forest</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Snow-Covered+Swamp">Snow-Covered Swamp</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Stomping+Ground">Stomping Ground</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>24 creatures</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Birds+of+Paradise">Birds of Paradise</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Dark+Confidant">Dark Confidant</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Giant+Solifuge">Giant Solifuge</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Hypnotic+Specter">Hypnotic Specter</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Ink-Eyes%2C+Servant+of+Oni">Ink-Eyes, Servant of Oni</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Llanowar+Elves">Llanowar Elves</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Ohran+Viper">Ohran Viper</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>14 other spells</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Demonfire">Demonfire</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Genju+of+the+Cedars">Genju of the Cedars</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Persecute">Persecute</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Putrefy">Putrefy</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Umezawa%27s+Jitte">Umezawa's Jitte</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (15)</h3>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Carven+Caryatid">Carven Caryatid</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Crime+%2F%2F+Punishment">Crime // Punishment</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Deathmark">Deathmark</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Distress">Distress</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Giant+Solifuge">Giant Solifuge</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Indrik+Stomphowler">Indrik Stomphowler</a></li>
+</ul>
+</div>
+</div>
+</div>
+</section>
 
 I briefly touched upon the deck last week, mistakenly attributing it to the player (guys18) who posted a Premier Event Top 8 finish with the deck then. The deck was actually designed by Ken Ishimaru, who finished in the Top 8 of the Japanese Nationals with his creation, posting a 6-3-1 Standard record overall. The goal of the deck is to accelerate into a turn 2 Hypnotic Specter or Ohran Viper with the help of Birds of Paradise and Llanowar Elves. When this deck wins the die roll and gets out a turn 2 Specter or Viper, a control deck will have basically lost right there. Counterspells can't touch it yet and a Wrath of God is too slow. That is the main strength of the deck.
 
@@ -993,13 +1050,122 @@ I think the deck is a decent choice. It has a game plan (turn 2 Hypnotic Specter
 
 As you might have noticed in the table, a bunch of decks had the word “new” next to them and you can probably guess what that means. I haven't covered those decks in my column before, so I'll just do that now. The first “new” deck, Zoo, is not actually a novelty. This deck is has a very easy and straightforward game plan. Turn 1 Kird Ape, turn 2 Watchwolf, then an assault of Lightning Helix and Char to the face. The deck has been around for like half a year now and it never truly disappears. It may decline in popularity for a while, but people are always going to show up with lions and wolves and burn you out. Another “new” deck that is not really new is Ghost Dad, a White/Black variant that uses a lot of Spirit and Arcane cards to trigger Tallowisp and Thief of Hope. The latest versions also include Celestial Kirin for more spiritcraft fun and goodness. Apart from those old decks that just happened to resurface again, we saw a couple truly original decks last week. 
 
-<table class="deck">&#10;<tbody><tr>&#10;<td></td>&#10;<td></td>&#10;<td></td>&#10;</tr>&#10;<tr>&#10;<td></td>&#10;<td>&#10;<table class="deckcontent">&#10;<tbody><tr>&#10;<td>&#10;<div>Counterbalance Ideal</div>&#10;<div>By Akira Asahara</div>&#10;</td>&#10;<td><a href="https://web.archive.org/web/20070903072433/http://www.wizards.com/magic/samplehand.asp?x=mtgcom/daily/fk4&amp;decknum=2"><img alt="View a sample hand of this deck" src="https://i.ormos.uk/89/ee/89eebd5ce5d06d74c9ba059ac0595ba3e248212a27cb4e6d0fedc5dfc936cb40.gif"></a><a href="https://web.archive.org/web/20060906000000/http://www.wizards.com/magic/decks/fk4_CounterbalanceIdeal.txt"><img alt="Right-click and select 'Save Target As' to download this deck as a Magic Online .txt file" src="https://i.ormos.uk/96/6c/966c29a05cf5f01106411dba2fe3bb7e4a053759c1fb80fb51c866471bc65002.gif"></a></td>&#10;</tr>&#10;<tr>&#10;<td>&#10;<table>&#10;<tbody><tr>&#10;<td colspan="2">&#10;<p>Main Deck</p>&#10;<p>60 cards&#10;                          </p>&#10;</td>&#10;</tr>&#10;<tr>&#10;<td>4 &#10;                            <a>Boreal Shelf</a><br>1 &#10;                            <a>Boseiju, Who Shelters All</a><br>4 &#10;                            <a>Scrying Sheets</a><br>7 &#10;                            <a>Snow-Covered Island</a><br>7 &#10;                            <a>Snow-Covered Plains</a><br><hr>23 lands<br><br><br>4 &#10;                            <a>Court Hussar</a><br><hr>4 creatures</td>&#10;<td>4 &#10;                            <a>Azorius Signet</a><br>3 &#10;                            <a>Coldsteel Heart</a><br>2 &#10;                            <a>Confiscate</a><br>4 &#10;                            <a>Counterbalance</a><br>1 &#10;                            <a>Dovescape</a><br>4 &#10;                            <a>Enduring Ideal</a><br>2 &#10;                            <a>Faith's Fetters</a><br>2 &#10;                            <a>Form of the Dragon</a><br>1 &#10;                            <a>Ivory Mask</a><br>1 &#10;                            <a>Meishin, the Mind Cage</a><br>4 &#10;                            <a>Sensei's Divining Top</a><br>4 &#10;                            <a>Wrath of God</a><br>1 &#10;                            <a>Zur's Weirding</a><br><hr>33 other spells</td>&#10;</tr>&#10;</tbody></table>&#10;</td>&#10;<td>&#10;<table>&#10;<tbody><tr>&#10;<td>&#10;<p>Sideboard</p>&#10;<p></p>&#10;</td>&#10;</tr>&#10;<tr>&#10;<td>3 &#10;                            <a>Boseiju, Who Shelters All</a><br>2 &#10;                            <a>Commandeer</a><br>4 &#10;                            <a>Condemn</a><br>1 &#10;                            <a>Dovescape</a><br>1 &#10;                            <a>Faith's Fetters</a><br>4 &#10;                            <a>Mana Leak</a><br><hr>15 sideboard cards</td>&#10;</tr>&#10;</tbody></table>&#10;</td>&#10;</tr>&#10;</tbody></table>&#10;</td>&#10;<td></td>&#10;</tr>&#10;<tr>&#10;<td></td>&#10;<td></td>&#10;<td></td>&#10;</tr>&#10;</tbody></table>
+<section class="archive-deck" data-deck>
+<h2>Counterbalance Ideal</h2>
+<p class="archive-deck-subtitle">By Akira Asahara</p>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>23 lands</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Boreal+Shelf">Boreal Shelf</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Boseiju%2C+Who+Shelters+All">Boseiju, Who Shelters All</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Scrying+Sheets">Scrying Sheets</a></li>
+<li data-quantity="7"><span class="archive-deck-quantity">7</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Snow-Covered+Island">Snow-Covered Island</a></li>
+<li data-quantity="7"><span class="archive-deck-quantity">7</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Snow-Covered+Plains">Snow-Covered Plains</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>4 creatures</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Court+Hussar">Court Hussar</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>33 other spells</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Azorius+Signet">Azorius Signet</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Coldsteel+Heart">Coldsteel Heart</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Confiscate">Confiscate</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Counterbalance">Counterbalance</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Dovescape">Dovescape</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Enduring+Ideal">Enduring Ideal</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Faith%27s+Fetters">Faith's Fetters</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Form+of+the+Dragon">Form of the Dragon</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Ivory+Mask">Ivory Mask</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Meishin%2C+the+Mind+Cage">Meishin, the Mind Cage</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Sensei%27s+Divining+Top">Sensei's Divining Top</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Wrath+of+God">Wrath of God</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Zur%27s+Weirding">Zur's Weirding</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (15)</h3>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Boseiju%2C+Who+Shelters+All">Boseiju, Who Shelters All</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Commandeer">Commandeer</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Condemn">Condemn</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Dovescape">Dovescape</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Faith%27s+Fetters">Faith's Fetters</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Mana+Leak">Mana Leak</a></li>
+</ul>
+</div>
+</div>
+</div>
+</section>
 
 Akira Asahara is the Enduring Ideal master. He has posted good results with Enduring Ideal variants, culminating in a Top 8 appearance at last year's World Championships. I think everyone who like the epic card should trust his builds, since he knows the deck inside out. Once Enduring Ideal fans online saw the innovative design he played at the Japanese Nationals, they quickly copied it and took it to the Premier Events. The main innovation of this deck is the addition of the trio of Counterbalance, Scrying Sheets, and Sensei's Divining Top. Counterbalance and Scrying Sheets become powerhouses once you can control the top cards of your deck. Counterbalance Ideal is not the only deck that plays those cards. Last week, many players showed up with Blue/White, Blue/Black, of Blue/White/Black control decks, featuring a lot of countermagic, Sensei's Divining Top, Counterbalance and usually Scrying Sheets as well. The [Black/Blue/White Counter Top control deck](https://web.archive.org/web/20060906000000/http://boards1.wizards.com/showpost.php?p=9953858&postcount=15) is probably the best and it took the number 3 popularity slot this week. The Blue/White and Black/Blue variant just dropped a color for better mana consistency. 
 
 But I digress, so let's return the discussion to Akira Asahara's Enduring Ideal deck. His deck does not fool around with typical control elements such as countermagic. The deck has a different game plan. It works like this. In the early game, you dig for an Enduring Ideal with Sensei's Divining Top, Scrying Sheets, and Court Hussar. Wrath of God takes out an opposing assault along the way. Hopefully, you can accelerate into a turn 5-6 Enduring Ideal with Coldsteel Heart or Azorius Signet and then the fun begins. What you search out then depends on the situation, but a Zur's Weirding is often a good start, since that allows you to control your opponent's draws. Or you can go for the combo of Dovescape and Meishin, the Mind Cage, effectively shutting down your opponent's spells. The kill mechanism is Form of the Dragon. Now you might be wondering why Counterbalance is so good in this deck. I saved the best for the last: even though Enduring Ideal prevents you from playing spells, it does not prevent you from countering every card your opponent plays with Counterbalance and Sensei's Divining Top. Counterbalance's effect still works under the Epic restriction!
 
-<table class="deck">&#10;<tbody><tr>&#10;<td></td>&#10;<td></td>&#10;<td></td>&#10;</tr>&#10;<tr>&#10;<td></td>&#10;<td>&#10;<table class="deckcontent">&#10;<tbody><tr>&#10;<td>&#10;<div>SnowWhite</div>&#10;<div>By Snakes on a Plane and brett jayne</div>&#10;</td>&#10;<td><a href="https://web.archive.org/web/20060906000000/http://www.wizards.com/magic/samplehand.asp?x=mtgcom/daily/fk4&amp;decknum=3"><img alt="View a sample hand of this deck" src="https://i.ormos.uk/89/ee/89eebd5ce5d06d74c9ba059ac0595ba3e248212a27cb4e6d0fedc5dfc936cb40.gif"></a><a href="https://web.archive.org/web/20060906000000/http://www.wizards.com/magic/decks/fk4_SnowWhite.txt"><img alt="Right-click and select 'Save Target As' to download this deck as a Magic Online .txt file" src="https://i.ormos.uk/96/6c/966c29a05cf5f01106411dba2fe3bb7e4a053759c1fb80fb51c866471bc65002.gif"></a></td>&#10;</tr>&#10;<tr>&#10;<td>&#10;<table>&#10;<tbody><tr>&#10;<td colspan="2">&#10;<p>Main Deck</p>&#10;<p>60 cards&#10;                          </p>&#10;</td>&#10;</tr>&#10;<tr>&#10;<td>4 &#10;                            <a>Mouth of Ronom</a><br>4 &#10;                            <a>Scrying Sheets</a><br>17 &#10;                            <a>Snow-Covered Plains</a><br><hr>25 lands<br><br><br>2 &#10;                            <a>Adarkar Valkyrie</a><br>3 &#10;                            <a>Kami of False Hope</a><br>3 &#10;                            <a>Martyr of Sands</a><br>2 &#10;                            <a>Yosei, the Morning Star</a><br><hr>10 creatures</td>&#10;<td>4 &#10;                            <a>Coldsteel Heart</a><br>4 &#10;                            <a>Condemn</a><br>1 &#10;                            <a>Debtors' Knell</a><br>4 &#10;                            <a>Faith's Fetters</a><br>4 &#10;                            <a>Proclamation of Rebirth</a><br>4 &#10;                            <a>Sensei's Divining Top</a><br>4 &#10;                            <a>Wrath of God</a><br><hr>25 other spells</td>&#10;</tr>&#10;</tbody></table>&#10;</td>&#10;<td>&#10;<table>&#10;<tbody><tr>&#10;<td>&#10;<p>Sideboard</p>&#10;<p></p>&#10;</td>&#10;</tr>&#10;<tr>&#10;<td>1 &#10;                            <a>Debtors' Knell</a><br>3 &#10;                            <a>Ivory Mask</a><br>2 &#10;                            <a>Millstone</a><br>3 &#10;                            <a>Sacred Ground</a><br>3 &#10;                            <a>Story Circle</a><br>3 &#10;                            <a>Terashi's Grasp</a><br><hr>15 sideboard cards</td>&#10;</tr>&#10;</tbody></table>&#10;</td>&#10;</tr>&#10;</tbody></table>&#10;</td>&#10;<td></td>&#10;</tr>&#10;<tr>&#10;<td></td>&#10;<td></td>&#10;<td></td>&#10;</tr>&#10;</tbody></table>
+<section class="archive-deck" data-deck>
+<h2>SnowWhite</h2>
+<p class="archive-deck-subtitle">By Snakes on a Plane and brett jayne</p>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>25 lands</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Mouth+of+Ronom">Mouth of Ronom</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Scrying+Sheets">Scrying Sheets</a></li>
+<li data-quantity="17"><span class="archive-deck-quantity">17</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Snow-Covered+Plains">Snow-Covered Plains</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>10 creatures</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Adarkar+Valkyrie">Adarkar Valkyrie</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Kami+of+False+Hope">Kami of False Hope</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Martyr+of+Sands">Martyr of Sands</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Yosei%2C+the+Morning+Star">Yosei, the Morning Star</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>25 other spells</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Coldsteel+Heart">Coldsteel Heart</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Condemn">Condemn</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Debtors%27+Knell">Debtors' Knell</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Faith%27s+Fetters">Faith's Fetters</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Proclamation+of+Rebirth">Proclamation of Rebirth</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Sensei%27s+Divining+Top">Sensei's Divining Top</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Wrath+of+God">Wrath of God</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (15)</h3>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Debtors%27+Knell">Debtors' Knell</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Ivory+Mask">Ivory Mask</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Millstone">Millstone</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Sacred+Ground">Sacred Ground</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Story+Circle">Story Circle</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Terashi%27s+Grasp">Terashi's Grasp</a></li>
+</ul>
+</div>
+</div>
+</div>
+</section>
 
 <figure class="card-frame"><a><img alt="Proclamation of Rebirth" src="https://i.ormos.uk/20/6f/206fa76c0b8ce340a774edc0e9c2eadc2d9f7ce0a284a3b04fbdaeb32de7c1e7.jpg"></a></figure>
 
@@ -1007,7 +1173,63 @@ Snakes on a Plane – Amir Salamat in real life – made this deck with his budd
 
 The game plan is to use recurring Martyr of Sands and Kami of False Hope to stay at a high life total. Debtors' Knell, Adarkar Valkyrie, and most importantly the forecast ability of Proclamation of Rebirth allow the deck to reuse the same Kami of False Hope over and over again as a form of Fog-lock. The deck is very good against most aggro decks (Zoo, Hand in Hand, Gruul, Snakes, Satanic Sligh, G/B/r Aggro, etc.). Those decks already have problem overcoming a full suite of Wrath of God, Faith's Fetters, and Condemn. But tagging on a recurring Kami of False Hope and a Martyr of Sands for 18 life is just unfair. How can a creature deck beat that? The deck eventually wins by beating down with Yosei, the Morning Star or Adarkar Valkyrie. By staying mono-white, you can play an all-snow mana base, which allows you to take advantage of Scrying Sheets. To get maximum leverage out of Scrying Sheets, you have Sensei's Divining Top, which will make sure a snow land keeps floating on top. Snakes on a Plane told me that the bad matchups of the deck are Izzetron, Solar Flare, and Sea Stompy, or basically every deck with disruption. Countermagic is not even that problematic, since it can't stop Proclamation of Rebirth's forecast, but a Persecute on white is quite mean. That's why there are Ivory Masks in the sideboard.
 
-<table class="deck">&#10;<tbody><tr>&#10;<td></td>&#10;<td></td>&#10;<td></td>&#10;</tr>&#10;<tr>&#10;<td></td>&#10;<td>&#10;<table class="deckcontent">&#10;<tbody><tr>&#10;<td>&#10;<div>8 Stone Rain Deck</div>&#10;<div>By Shohei Yamamoto, Japanese Nationals Top 8</div>&#10;</td>&#10;<td><a href="https://web.archive.org/web/20060906000000/http://www.wizards.com/magic/samplehand.asp?x=mtgcom/daily/fk4&amp;decknum=4"><img alt="View a sample hand of this deck" src="https://i.ormos.uk/89/ee/89eebd5ce5d06d74c9ba059ac0595ba3e248212a27cb4e6d0fedc5dfc936cb40.gif"></a><a href="https://web.archive.org/web/20060906000000/http://www.wizards.com/magic/decks/fk4_8StoneRain.txt"><img alt="Right-click and select 'Save Target As' to download this deck as a Magic Online .txt file" src="https://i.ormos.uk/96/6c/966c29a05cf5f01106411dba2fe3bb7e4a053759c1fb80fb51c866471bc65002.gif"></a></td>&#10;</tr>&#10;<tr>&#10;<td>&#10;<table>&#10;<tbody><tr>&#10;<td colspan="2">&#10;<p>Main Deck</p>&#10;<p>60 cards&#10;                          </p>&#10;</td>&#10;</tr>&#10;<tr>&#10;<td>4 &#10;                            <a>Breeding Pool</a><br>2 &#10;                            <a>Forest</a><br>2 &#10;                            <a>Karplusan Forest</a><br>2 &#10;                            <a>Shivan Reef</a><br>1 &#10;                            <a>Skarrg, the Rage Pits</a><br>4 &#10;                            <a>Steam Vents</a><br>4 &#10;                            <a>Stomping Ground</a><br>2 &#10;                            <a>Yavimaya Coast</a><br><hr>21 lands<br><br><br>4 &#10;                            <a>Birds of Paradise</a><br>4 &#10;                            <a>Kird Ape</a><br>4 &#10;                            <a>Llanowar Elves</a><br>4 &#10;                            <a>Ninja of the Deep Hours</a><br>4 &#10;                            <a>Rumbling Slum</a><br>4 &#10;                            <a>Trygon Predator</a><br><hr>24 creatures</td>&#10;<td>4 &#10;                            <a>Cryoclasm</a><br>4 &#10;                            <a>Remand</a><br>4 &#10;                            <a>Stone Rain</a><br>3 &#10;                            <a>Umezawa's Jitte</a><br><hr>15 other spells</td>&#10;</tr>&#10;</tbody></table>&#10;</td>&#10;<td>&#10;<table>&#10;<tbody><tr>&#10;<td>&#10;<p>Sideboard</p>&#10;<p></p>&#10;</td>&#10;</tr>&#10;<tr>&#10;<td>4 &#10;                            <a>Giant Solifuge</a><br>2 &#10;                            <a>Iwamori of the Open Fist</a><br>2 &#10;                            <a>Meloku the Clouded Mirror</a><br>4 &#10;                            <a>Savage Twister</a><br>2 &#10;                            <a>Thoughts of Ruin</a><br>1 &#10;                            <a>Umezawa's Jitte</a><br><hr>15 sideboard cards</td>&#10;</tr>&#10;</tbody></table>&#10;</td>&#10;</tr>&#10;</tbody></table>&#10;</td>&#10;<td></td>&#10;</tr>&#10;<tr>&#10;<td></td>&#10;<td></td>&#10;<td></td>&#10;</tr>&#10;</tbody></table>
+<section class="archive-deck" data-deck>
+<h2>8 Stone Rain Deck</h2>
+<p class="archive-deck-subtitle">By Shohei Yamamoto, Japanese Nationals Top 8</p>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>21 lands</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Breeding+Pool">Breeding Pool</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Forest">Forest</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Karplusan+Forest">Karplusan Forest</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Shivan+Reef">Shivan Reef</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Skarrg%2C+the+Rage+Pits">Skarrg, the Rage Pits</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Steam+Vents">Steam Vents</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Stomping+Ground">Stomping Ground</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Yavimaya+Coast">Yavimaya Coast</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>24 creatures</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Birds+of+Paradise">Birds of Paradise</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Kird+Ape">Kird Ape</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Llanowar+Elves">Llanowar Elves</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Ninja+of+the+Deep+Hours">Ninja of the Deep Hours</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Rumbling+Slum">Rumbling Slum</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Trygon+Predator">Trygon Predator</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>15 other spells</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Cryoclasm">Cryoclasm</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Remand">Remand</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Stone+Rain">Stone Rain</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Umezawa%27s+Jitte">Umezawa's Jitte</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (15)</h3>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Giant+Solifuge">Giant Solifuge</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Iwamori+of+the+Open+Fist">Iwamori of the Open Fist</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Meloku+the+Clouded+Mirror">Meloku the Clouded Mirror</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Savage+Twister">Savage Twister</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Thoughts+of+Ruin">Thoughts of Ruin</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Umezawa%27s+Jitte">Umezawa's Jitte</a></li>
+</ul>
+</div>
+</div>
+</div>
+</section>
 
 This deck was designed by Shohei Yamamoto, who finished 2nd at the Japanese Nationals. Once again, the online players caught on pretty fast and tried out the deck in the Premier Events, with good results. The key card of this deck is the maindeck Cryoclasm. It might seem very strange to play a situational card maindeck. In fact, if I ever had to give someone a good example of a typical sideboard card, it would probably be Cryoclasm. However, it does make sense in the current format. Look at the top 20 decks. Crycoclasm is only dead against G/B/r Aggro, Satanic Sligh, and Gruul Aggro. That's only like 20% of the metagame. Yes, most decks play Islands or Plains. The reason why Crycolasm is so good is its mana cost. We've had all kinds of four-mana Stone Rain variants from Demolish to Wrecking Ball, but the casting cost of three mana is key. This deck can now play eight three-mana land destruction spells, which allows you to consistently get the turn 1 Llanowar Elves or Birds of Paradise, turn 2 Cryoclasm or Stone Rain opening. The difference between destroying a land on turn 2 and on turn 3 is huge. It can easily mean the difference between winning and losing. The deck is rounded out with typical aggressive [Sea Stompy](https://web.archive.org/web/20060906000000/http://boards1.wizards.com/showpost.php?p=9953661&postcount=10) cards; some big creatures, utility in Umezawa's Jitte and Remand, and a surprise Ninja of the Deep Hours. Top players such as Kenji Tsumura and fellow writer Mike Flores have praised the deck already, so it is probably a good choice, arguably better than “regular” Sea Stompy.
 
@@ -1015,7 +1237,62 @@ This deck was designed by Shohei Yamamoto, who finished 2nd at the Japanese Nati
 
 This deck was given to me by furnacebaby, who had played his creative new version mostly in 8-mans. He told that me he had won a couple with his deck and that he rarely loses round one.
 
-<table class="deck">&#10;<tbody><tr>&#10;<td></td>&#10;<td></td>&#10;<td></td>&#10;</tr>&#10;<tr>&#10;<td></td>&#10;<td>&#10;<table class="deckcontent">&#10;<tbody><tr>&#10;<td>&#10;<div>Myojin Heartbeat combo</div>&#10;<div>By furnacebaby</div>&#10;</td>&#10;<td><a href="https://web.archive.org/web/20060906000000/http://www.wizards.com/magic/samplehand.asp?x=mtgcom/daily/fk4&amp;decknum=5"><img alt="View a sample hand of this deck" src="https://i.ormos.uk/89/ee/89eebd5ce5d06d74c9ba059ac0595ba3e248212a27cb4e6d0fedc5dfc936cb40.gif"></a><a href="https://web.archive.org/web/20060906000000/http://www.wizards.com/magic/decks/fk4_furnacebaby.txt"><img alt="Right-click and select 'Save Target As' to download this deck as a Magic Online .txt file" src="https://i.ormos.uk/96/6c/966c29a05cf5f01106411dba2fe3bb7e4a053759c1fb80fb51c866471bc65002.gif"></a></td>&#10;</tr>&#10;<tr>&#10;<td>&#10;<table>&#10;<tbody><tr>&#10;<td colspan="2">&#10;<p>Main Deck</p>&#10;<p>60 cards&#10;                          </p>&#10;</td>&#10;</tr>&#10;<tr>&#10;<td>12 &#10;                            <a>Forest</a><br>10 &#10;                            <a>Island</a><br><hr>22 lands<br><br><br>1 &#10;                            <a>Drift of Phantasms</a><br>1 &#10;                            <a>Indrik Stomphowler</a><br>1 &#10;                            <a>Kiki-Jiki, Mirror Breaker</a><br>1 &#10;                            <a>Myojin of Life's Web</a><br>4 &#10;                            <a>Sakura-Tribe Elder</a><br>1 &#10;                            <a>Sky Hussar</a><br><hr>9 creatures</td>&#10;<td>4 &#10;                            <a>Early Harvest</a><br>2 &#10;                            <a>Gigadrowse</a><br>4 &#10;                            <a>Heartbeat of Spring</a><br>4 &#10;                            <a>Kodama's Reach</a><br>4 &#10;                            <a>Muddle the Mixture</a><br>4 &#10;                            <a>Remand</a><br>4 &#10;                            <a>Sensei's Divining Top</a><br>3 &#10;                            <a>Weird Harvest</a><br><hr>29 other spells</td>&#10;</tr>&#10;</tbody></table>&#10;</td>&#10;<td>&#10;<table>&#10;<tbody><tr>&#10;<td>&#10;<p>Sideboard</p>&#10;<p></p>&#10;</td>&#10;</tr>&#10;<tr>&#10;<td>3 &#10;                            <a>Bottled Cloister</a><br>2 &#10;                            <a>Bound // Determined</a><br>3 &#10;                            <a>Carven Caryatid</a><br>1 &#10;                            <a>Dosan the Falling Leaf</a><br>1 &#10;                            <a>Gigadrowse</a><br>1 &#10;                            <a>Research // Development</a><br>4 &#10;                            <a>Spell Snare</a><br><hr>15 sideboard cards</td>&#10;</tr>&#10;</tbody></table>&#10;</td>&#10;</tr>&#10;</tbody></table>&#10;</td>&#10;<td></td>&#10;</tr>&#10;<tr>&#10;<td></td>&#10;<td></td>&#10;<td></td>&#10;</tr>&#10;</tbody></table>
+<section class="archive-deck" data-deck>
+<h2>Myojin Heartbeat combo</h2>
+<p class="archive-deck-subtitle">By furnacebaby</p>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>22 lands</h4>
+<ul>
+<li data-quantity="12"><span class="archive-deck-quantity">12</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Forest">Forest</a></li>
+<li data-quantity="10"><span class="archive-deck-quantity">10</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Island">Island</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>9 creatures</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Drift+of+Phantasms">Drift of Phantasms</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Indrik+Stomphowler">Indrik Stomphowler</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Kiki-Jiki%2C+Mirror+Breaker">Kiki-Jiki, Mirror Breaker</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Myojin+of+Life%27s+Web">Myojin of Life's Web</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Sakura-Tribe+Elder">Sakura-Tribe Elder</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Sky+Hussar">Sky Hussar</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>29 other spells</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Early+Harvest">Early Harvest</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Gigadrowse">Gigadrowse</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Heartbeat+of+Spring">Heartbeat of Spring</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Kodama%27s+Reach">Kodama's Reach</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Muddle+the+Mixture">Muddle the Mixture</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Remand">Remand</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Sensei%27s+Divining+Top">Sensei's Divining Top</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Weird+Harvest">Weird Harvest</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (15)</h3>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Bottled+Cloister">Bottled Cloister</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Bound+%2F%2F+Determined">Bound // Determined</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Carven+Caryatid">Carven Caryatid</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Dosan+the+Falling+Leaf">Dosan the Falling Leaf</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Gigadrowse">Gigadrowse</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Research+%2F%2F+Development">Research // Development</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Spell+Snare">Spell Snare</a></li>
+</ul>
+</div>
+</div>
+</div>
+</section>
 
 ![](https://i.ormos.uk/4b/31/4b31fcf4dc9920df8c61d17d78962e3f9c188a2ccebc966690724267f15ed59c.jpg)
 

@@ -119,112 +119,73 @@ Another Midnight Haunting and a barrage of [Vapor Snag](https://web.archive.org/
 
 Samuele Estratti 2, Ben Stark 0
 
-#### Samuele Estratti's White-Blue Delver
-
-##### 
-
- ![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (13)
-
-4 [Delver of Secrets](https://web.archive.org/web/20120209000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDelver%5D+%5Bof%5D+%5BSecrets%5D) 3 [Geist of Saint Traft](https://web.archive.org/web/20120209000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGeist%5D+%5Bof%5D+%5BSaint%5D+%5BTraft%5D) 2 [Phantasmal Image](https://web.archive.org/web/20120209000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPhantasmal%5D+%5BImage%5D) 4 [Snapcaster Mage](https://web.archive.org/web/20120209000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSnapcaster%5D+%5BMage%5D) 
-
-##### Sorcery (8)
-
-4 [Gitaxian Probe](https://web.archive.org/web/20120209000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGitaxian%5D+%5BProbe%5D) 4 [Ponder](https://web.archive.org/web/20120209000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPonder%5D) 
-
-##### Instant (16)
-
-3 [Gut Shot](https://web.archive.org/web/20120209000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGut%5D+%5BShot%5D) 4 [Vapor Snag](https://web.archive.org/web/20120209000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVapor%5D+%5BSnag%5D) 4 [Mana Leak](https://web.archive.org/web/20120209000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMana%5D+%5BLeak%5D) 3 [Midnight Haunting](https://web.archive.org/web/20120209000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMidnight%5D+%5BHaunting%5D) 2 [Thought Scour](https://web.archive.org/web/20120209000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThought%5D+%5BScour%5D) 
-
-##### Artifact (3)
-
-3 [Runechanter's Pike](https://web.archive.org/web/20120209000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRunechanter%5D+%5BPike%5D) 
-
-##### Land (20)
-
-8 [Island](https://web.archive.org/web/20120209000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 4 [Glacial Fortress](https://web.archive.org/web/20120209000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGlacial%5D+%5BFortress%5D) 4 [Seachrome Coast](https://web.archive.org/web/20120209000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeachrome%5D+%5BCoast%5D) 3 [Moorland Haunt](https://web.archive.org/web/20120209000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMoorland%5D+%5BHaunt%5D) 1 [Plains](https://web.archive.org/web/20120209000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 
-
-60 Cards 
-
-##### Sideboard (15)
-
-1 [Phantasmal Image](https://web.archive.org/web/20120209000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPhantasmal%5D+%5BImage%5D) 1 [Gut Shot](https://web.archive.org/web/20120209000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGut%5D+%5BShot%5D) 1 [Ratchet Bomb](https://web.archive.org/web/20120209000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRatchet%5D+%5BBomb%5D) 1 [Dissipate](https://web.archive.org/web/20120209000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDissipate%5D) 1 [Negate](https://web.archive.org/web/20120209000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNegate%5D) 1 [Divine Offering](https://web.archive.org/web/20120209000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDivine%5D+%5BOffering%5D) 1 [Revoke Existence](https://web.archive.org/web/20120209000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRevoke%5D+%5BExistence%5D) 2 [Timely Reinforcements](https://web.archive.org/web/20120209000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTimely%5D+%5BReinforcements%5D) 2 [Day of Judgment](https://web.archive.org/web/20120209000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDay%5D+%5Bof%5D+%5BJudgment%5D) 2 [Oblivion Ring](https://web.archive.org/web/20120209000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOblivion%5D+%5BRing%5D) 2 [Jace, Memory Adept](https://web.archive.org/web/20120209000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJace,%5D+%5BMemory%5D+%5BAdept%5D) 
-
-##### White (11)
-
-3 [Midnight Haunting](https://web.archive.org/web/20120209000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMidnight%5D+%5BHaunting%5D) 1 [Divine Offering](https://web.archive.org/web/20120209000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDivine%5D+%5BOffering%5D) 1 [Revoke Existence](https://web.archive.org/web/20120209000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRevoke%5D+%5BExistence%5D) 2 [Timely Reinforcements](https://web.archive.org/web/20120209000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTimely%5D+%5BReinforcements%5D) 2 [Day of Judgment](https://web.archive.org/web/20120209000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDay%5D+%5Bof%5D+%5BJudgment%5D) 2 [Oblivion Ring](https://web.archive.org/web/20120209000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOblivion%5D+%5BRing%5D) 
-
-##### Blue (33)
-
-4 [Delver of Secrets](https://web.archive.org/web/20120209000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDelver%5D+%5Bof%5D+%5BSecrets%5D) 3 [Phantasmal Image](https://web.archive.org/web/20120209000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPhantasmal%5D+%5BImage%5D) 4 [Snapcaster Mage](https://web.archive.org/web/20120209000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSnapcaster%5D+%5BMage%5D) 4 [Vapor Snag](https://web.archive.org/web/20120209000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVapor%5D+%5BSnag%5D) 4 [Gitaxian Probe](https://web.archive.org/web/20120209000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGitaxian%5D+%5BProbe%5D) 4 [Mana Leak](https://web.archive.org/web/20120209000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMana%5D+%5BLeak%5D) 4 [Ponder](https://web.archive.org/web/20120209000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPonder%5D) 2 [Thought Scour](https://web.archive.org/web/20120209000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThought%5D+%5BScour%5D) 1 [Dissipate](https://web.archive.org/web/20120209000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDissipate%5D) 1 [Negate](https://web.archive.org/web/20120209000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNegate%5D) 2 [Jace, Memory Adept](https://web.archive.org/web/20120209000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJace,%5D+%5BMemory%5D+%5BAdept%5D) 
-
-##### Red (4)
-
-4 [Gut Shot](https://web.archive.org/web/20120209000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGut%5D+%5BShot%5D) 
-
-##### Multi colored (3)
-
-3 [Geist of Saint Traft](https://web.archive.org/web/20120209000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGeist%5D+%5Bof%5D+%5BSaint%5D+%5BTraft%5D) 
-
-##### Colorless (24)
-
-8 [Island](https://web.archive.org/web/20120209000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 4 [Glacial Fortress](https://web.archive.org/web/20120209000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGlacial%5D+%5BFortress%5D) 4 [Seachrome Coast](https://web.archive.org/web/20120209000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeachrome%5D+%5BCoast%5D) 3 [Moorland Haunt](https://web.archive.org/web/20120209000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMoorland%5D+%5BHaunt%5D) 1 [Plains](https://web.archive.org/web/20120209000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 3 [Runechanter's Pike](https://web.archive.org/web/20120209000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRunechanter%5D+%5BPike%5D) 1 [Ratchet Bomb](https://web.archive.org/web/20120209000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRatchet%5D+%5BBomb%5D) 
-
-75 Cards 
-
-##### 1 (22)
-
-4 [Delver of Secrets](https://web.archive.org/web/20120209000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDelver%5D+%5Bof%5D+%5BSecrets%5D) 4 [Gut Shot](https://web.archive.org/web/20120209000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGut%5D+%5BShot%5D) 4 [Vapor Snag](https://web.archive.org/web/20120209000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVapor%5D+%5BSnag%5D) 4 [Gitaxian Probe](https://web.archive.org/web/20120209000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGitaxian%5D+%5BProbe%5D) 4 [Ponder](https://web.archive.org/web/20120209000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPonder%5D) 2 [Thought Scour](https://web.archive.org/web/20120209000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThought%5D+%5BScour%5D) 
-
-##### 2 (18)
-
-3 [Phantasmal Image](https://web.archive.org/web/20120209000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPhantasmal%5D+%5BImage%5D) 4 [Snapcaster Mage](https://web.archive.org/web/20120209000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSnapcaster%5D+%5BMage%5D) 3 [Runechanter's Pike](https://web.archive.org/web/20120209000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRunechanter%5D+%5BPike%5D) 4 [Mana Leak](https://web.archive.org/web/20120209000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMana%5D+%5BLeak%5D) 1 [Ratchet Bomb](https://web.archive.org/web/20120209000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRatchet%5D+%5BBomb%5D) 1 [Negate](https://web.archive.org/web/20120209000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNegate%5D) 1 [Divine Offering](https://web.archive.org/web/20120209000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDivine%5D+%5BOffering%5D) 1 [Revoke Existence](https://web.archive.org/web/20120209000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRevoke%5D+%5BExistence%5D) 
-
-##### 3 (11)
-
-3 [Geist of Saint Traft](https://web.archive.org/web/20120209000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGeist%5D+%5Bof%5D+%5BSaint%5D+%5BTraft%5D) 3 [Midnight Haunting](https://web.archive.org/web/20120209000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMidnight%5D+%5BHaunting%5D) 1 [Dissipate](https://web.archive.org/web/20120209000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDissipate%5D) 2 [Timely Reinforcements](https://web.archive.org/web/20120209000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTimely%5D+%5BReinforcements%5D) 2 [Oblivion Ring](https://web.archive.org/web/20120209000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOblivion%5D+%5BRing%5D) 
-
-##### 4 (2)
-
-2 [Day of Judgment](https://web.archive.org/web/20120209000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDay%5D+%5Bof%5D+%5BJudgment%5D) 
-
-##### 5 (2)
-
-2 [Jace, Memory Adept](https://web.archive.org/web/20120209000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJace,%5D+%5BMemory%5D+%5BAdept%5D) 
-
-55 Cards 
-
-##### Common (38)
-
-8 [Island](https://web.archive.org/web/20120209000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 1 [Plains](https://web.archive.org/web/20120209000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 4 [Delver of Secrets](https://web.archive.org/web/20120209000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDelver%5D+%5Bof%5D+%5BSecrets%5D) 4 [Gut Shot](https://web.archive.org/web/20120209000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGut%5D+%5BShot%5D) 4 [Vapor Snag](https://web.archive.org/web/20120209000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVapor%5D+%5BSnag%5D) 4 [Gitaxian Probe](https://web.archive.org/web/20120209000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGitaxian%5D+%5BProbe%5D) 4 [Mana Leak](https://web.archive.org/web/20120209000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMana%5D+%5BLeak%5D) 4 [Ponder](https://web.archive.org/web/20120209000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPonder%5D) 2 [Thought Scour](https://web.archive.org/web/20120209000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThought%5D+%5BScour%5D) 1 [Negate](https://web.archive.org/web/20120209000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNegate%5D) 1 [Divine Offering](https://web.archive.org/web/20120209000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDivine%5D+%5BOffering%5D) 1 [Revoke Existence](https://web.archive.org/web/20120209000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRevoke%5D+%5BExistence%5D) 
-
-##### Uncommon (8)
-
-3 [Midnight Haunting](https://web.archive.org/web/20120209000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMidnight%5D+%5BHaunting%5D) 1 [Dissipate](https://web.archive.org/web/20120209000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDissipate%5D) 2 [Timely Reinforcements](https://web.archive.org/web/20120209000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTimely%5D+%5BReinforcements%5D) 2 [Oblivion Ring](https://web.archive.org/web/20120209000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOblivion%5D+%5BRing%5D) 
-
-##### Rare (24)
-
-4 [Glacial Fortress](https://web.archive.org/web/20120209000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGlacial%5D+%5BFortress%5D) 4 [Seachrome Coast](https://web.archive.org/web/20120209000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeachrome%5D+%5BCoast%5D) 3 [Moorland Haunt](https://web.archive.org/web/20120209000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMoorland%5D+%5BHaunt%5D) 3 [Phantasmal Image](https://web.archive.org/web/20120209000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPhantasmal%5D+%5BImage%5D) 4 [Snapcaster Mage](https://web.archive.org/web/20120209000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSnapcaster%5D+%5BMage%5D) 3 [Runechanter's Pike](https://web.archive.org/web/20120209000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRunechanter%5D+%5BPike%5D) 1 [Ratchet Bomb](https://web.archive.org/web/20120209000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRatchet%5D+%5BBomb%5D) 2 [Day of Judgment](https://web.archive.org/web/20120209000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDay%5D+%5Bof%5D+%5BJudgment%5D) 
-
-##### Mythic (5)
-
-3 [Geist of Saint Traft](https://web.archive.org/web/20120209000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGeist%5D+%5Bof%5D+%5BSaint%5D+%5BTraft%5D) 2 [Jace, Memory Adept](https://web.archive.org/web/20120209000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJace,%5D+%5BMemory%5D+%5BAdept%5D) 
-
-75 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-
-[Deal Another Hand](https://web.archive.org/web/20120209000000/http://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Gitaxian+Probe)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Glacial+Fortress)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Seachrome+Coast)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Runechanter%27s+Pike)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Geist+of+Saint+Traft)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Thought+Scour)
+<section class="archive-deck" data-deck id="samuele_estrattis_white-blue_delver">
+<h2>Samuele Estratti's White-Blue Delver</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (13)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDelver%5D+%5Bof%5D+%5BSecrets%5D">Delver of Secrets</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGeist%5D+%5Bof%5D+%5BSaint%5D+%5BTraft%5D">Geist of Saint Traft</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPhantasmal%5D+%5BImage%5D">Phantasmal Image</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSnapcaster%5D+%5BMage%5D">Snapcaster Mage</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (8)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGitaxian%5D+%5BProbe%5D">Gitaxian Probe</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPonder%5D">Ponder</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (16)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGut%5D+%5BShot%5D">Gut Shot</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVapor%5D+%5BSnag%5D">Vapor Snag</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMana%5D+%5BLeak%5D">Mana Leak</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMidnight%5D+%5BHaunting%5D">Midnight Haunting</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThought%5D+%5BScour%5D">Thought Scour</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (3)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRunechanter%5D+%5BPike%5D">Runechanter's Pike</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (20)</h4>
+<ul>
+<li data-quantity="8"><span class="archive-deck-quantity">8</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D">Island</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGlacial%5D+%5BFortress%5D">Glacial Fortress</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeachrome%5D+%5BCoast%5D">Seachrome Coast</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMoorland%5D+%5BHaunt%5D">Moorland Haunt</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D">Plains</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (15)</h3>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPhantasmal%5D+%5BImage%5D">Phantasmal Image</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGut%5D+%5BShot%5D">Gut Shot</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRatchet%5D+%5BBomb%5D">Ratchet Bomb</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDissipate%5D">Dissipate</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNegate%5D">Negate</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDivine%5D+%5BOffering%5D">Divine Offering</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRevoke%5D+%5BExistence%5D">Revoke Existence</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTimely%5D+%5BReinforcements%5D">Timely Reinforcements</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDay%5D+%5Bof%5D+%5BJudgment%5D">Day of Judgment</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOblivion%5D+%5BRing%5D">Oblivion Ring</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJace,%5D+%5BMemory%5D+%5BAdept%5D">Jace, Memory Adept</a></li>
+</ul>
+</div>
+</div>
+</div>
+</section>

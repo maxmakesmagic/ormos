@@ -953,32 +953,489 @@ render_recovery:
 
 *Thanks to tournament organizer Mike Guptil for the decklists.*
 
-<table class="deck">&#10;<tbody><tr>&#10;<td></td>&#10;<td></td>&#10;<td></td>&#10;</tr>&#10;<tr>&#10;<td></td>&#10;<td>&#10;<table class="deckcontent">&#10;<tbody><tr>&#10;<td>&#10;<div>Christopher Adams </div>&#10;<div>1st Place - Pennsylvania - Pittsburgh</div>&#10;</td>&#10;<td><a href="https://web.archive.org/web/20090603152307/https://www.wizards.com/magic/samplehand.asp?x=mtgevent/regionals07/pittsburgh&amp;decknum=1"><img alt="View a sample hand of this deck" src="https://i.ormos.uk/89/ee/89eebd5ce5d06d74c9ba059ac0595ba3e248212a27cb4e6d0fedc5dfc936cb40.gif"></a></td>&#10;</tr>&#10;<tr>&#10;<td>&#10;<table>&#10;<tbody><tr>&#10;<td colspan="2">&#10;<p>Main Deck</p>&#10;<p>60 cards&#10;                          </p>&#10;</td>&#10;</tr>&#10;<tr>&#10;<td>3 &#10;                            <a>Forest</a><br>2 &#10;                            <a>Urborg, Tomb of Yawgmoth</a><br>1 &#10;                            <a>Horizon Canopy</a><br>2 &#10;                            <a>Temple Garden</a><br>3 &#10;                            <a>Swamp</a><br>4 &#10;                            <a>Overgrown Tomb</a><br>2 &#10;                            <a>Plains</a><br>4 &#10;                            <a>Godless Shrine</a><br>2 &#10;                            <a>Vitu-Ghazi, the City-Tree</a><br><hr>23 lands<br><br><br>4 &#10;                            <a>Wall of Roots</a><br>3 &#10;                            <a>Loxodon Hierarch</a><br>2 &#10;                            <a>Teneb, the Harvester</a><br><hr>9 creatures</td>&#10;<td>3 &#10;                            <a>Farseek</a><br>3 &#10;                            <a>Crime // Punishment</a><br>4 &#10;                            <a>Glittering Wish</a><br>3 &#10;                            <a>Sudden Death</a><br>3 &#10;                            <a>Persecute</a><br>2 &#10;                            <a>Mortify</a><br>2 &#10;                            <a>Wrath of God</a><br>2 &#10;                            <a>Damnation</a><br>3 &#10;                            <a>Castigate</a><br>3 &#10;                            <a>Phyrexian Arena</a><br><hr>28 other spells</td>&#10;</tr>&#10;</tbody></table>&#10;</td>&#10;<td>&#10;<table>&#10;<tbody><tr>&#10;<td>&#10;<p>Sideboard</p>&#10;<p></p>&#10;</td>&#10;</tr>&#10;<tr>&#10;<td>4 &#10;                            <a>Leyline of the Void</a><br>1 &#10;                            <a>Crime // Punishment</a><br>1 &#10;                            <a>Debtors' Knell</a><br>1 &#10;                            <a>Loxodon Hierarch</a><br>1 &#10;                            <a>Teneb, the Harvester</a><br>1 &#10;                            <a>Harmonic Sliver</a><br>1 &#10;                            <a>Mortify</a><br>1 &#10;                            <a>Grave-Shell Scarab</a><br>4 &#10;                            <a>Circle of Protection: Black</a><br><hr>15 sideboard cards</td>&#10;</tr>&#10;</tbody></table>&#10;</td>&#10;</tr>&#10;</tbody></table>&#10;</td>&#10;<td></td>&#10;</tr>&#10;<tr>&#10;<td></td>&#10;<td></td>&#10;<td></td>&#10;</tr>&#10;</tbody></table>
+<section class="archive-deck" data-deck>
+<h2>Christopher Adams</h2>
+<p class="archive-deck-subtitle">1st Place - Pennsylvania - Pittsburgh</p>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>23 lands</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Forest">Forest</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Urborg%2C+Tomb+of+Yawgmoth">Urborg, Tomb of Yawgmoth</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Horizon+Canopy">Horizon Canopy</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Temple+Garden">Temple Garden</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Swamp">Swamp</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Overgrown+Tomb">Overgrown Tomb</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Plains">Plains</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Godless+Shrine">Godless Shrine</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Vitu-Ghazi%2C+the+City-Tree">Vitu-Ghazi, the City-Tree</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>9 creatures</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Wall+of+Roots">Wall of Roots</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Loxodon+Hierarch">Loxodon Hierarch</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Teneb%2C+the+Harvester">Teneb, the Harvester</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>28 other spells</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Farseek">Farseek</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Crime+%2F%2F+Punishment">Crime // Punishment</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Glittering+Wish">Glittering Wish</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Sudden+Death">Sudden Death</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Persecute">Persecute</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Mortify">Mortify</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Wrath+of+God">Wrath of God</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Damnation">Damnation</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Castigate">Castigate</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Phyrexian+Arena">Phyrexian Arena</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (15)</h3>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Leyline+of+the+Void">Leyline of the Void</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Crime+%2F%2F+Punishment">Crime // Punishment</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Debtors%27+Knell">Debtors' Knell</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Loxodon+Hierarch">Loxodon Hierarch</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Teneb%2C+the+Harvester">Teneb, the Harvester</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Harmonic+Sliver">Harmonic Sliver</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Mortify">Mortify</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Grave-Shell+Scarab">Grave-Shell Scarab</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Circle+of+Protection%3A+Black">Circle of Protection: Black</a></li>
+</ul>
+</div>
+</div>
+</div>
+</section>
 
-  
 
-<table class="deck">&#10;<tbody><tr>&#10;<td></td>&#10;<td></td>&#10;<td></td>&#10;</tr>&#10;<tr>&#10;<td></td>&#10;<td>&#10;<table class="deckcontent">&#10;<tbody><tr>&#10;<td>&#10;<div>Chris Ripple </div>&#10;<div>2nd Place - Pennsylvania - Pittsburgh</div>&#10;</td>&#10;<td><a href="https://web.archive.org/web/20090603152313/https://www.wizards.com/magic/samplehand.asp?x=mtgevent/regionals07/pittsburgh&amp;decknum=2"><img alt="View a sample hand of this deck" src="https://i.ormos.uk/89/ee/89eebd5ce5d06d74c9ba059ac0595ba3e248212a27cb4e6d0fedc5dfc936cb40.gif"></a></td>&#10;</tr>&#10;<tr>&#10;<td>&#10;<table>&#10;<tbody><tr>&#10;<td colspan="2">&#10;<p>Main Deck</p>&#10;<p>60 cards&#10;                          </p>&#10;</td>&#10;</tr>&#10;<tr>&#10;<td>12 &#10;                            <a>Swamp</a><br>4 &#10;                            <a>Llanowar Wastes</a><br>4 &#10;                            <a>Overgrown Tomb</a><br>1 &#10;                            <a>Pendelhaven</a><br>1 &#10;                            <a>Urborg, Tomb of Yawgmoth</a><br><hr>22 lands<br><br><br>4 &#10;                            <a>Augur of Skulls</a><br>4 &#10;                            <a>Tarmogoyf</a><br>4 &#10;                            <a>Dark Confidant</a><br>3 &#10;                            <a>Withered Wretch</a><br>3 &#10;                            <a>Ravenous Rats</a><br><hr>18 creatures</td>&#10;<td>4 &#10;                            <a>The Rack</a><br>4 &#10;                            <a>Cry of Contrition</a><br>4 &#10;                            <a>Smallpox</a><br>4 &#10;                            <a>Funeral Charm</a><br>2 &#10;                            <a>Call of the Herd</a><br>2 &#10;                            <a>Putrefy</a><br><hr>20 other spells</td>&#10;</tr>&#10;</tbody></table>&#10;</td>&#10;<td>&#10;<table>&#10;<tbody><tr>&#10;<td>&#10;<p>Sideboard</p>&#10;<p></p>&#10;</td>&#10;</tr>&#10;<tr>&#10;<td>4 &#10;                            <a>Extirpate</a><br>4 &#10;                            <a>Deathmark</a><br>2 &#10;                            <a>Quagnoth</a><br>1 &#10;                            <a>Withered Wretch</a><br>1 &#10;                            <a>Call of the Herd</a><br>2 &#10;                            <a>Phyrexian Arena</a><br>1 &#10;                            <a>Leyline of the Void</a><br><hr>15 sideboard cards</td>&#10;</tr>&#10;</tbody></table>&#10;</td>&#10;</tr>&#10;</tbody></table>&#10;</td>&#10;<td></td>&#10;</tr>&#10;<tr>&#10;<td></td>&#10;<td></td>&#10;<td></td>&#10;</tr>&#10;</tbody></table>
 
-  
+<section class="archive-deck" data-deck>
+<h2>Chris Ripple</h2>
+<p class="archive-deck-subtitle">2nd Place - Pennsylvania - Pittsburgh</p>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>22 lands</h4>
+<ul>
+<li data-quantity="12"><span class="archive-deck-quantity">12</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Swamp">Swamp</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Llanowar+Wastes">Llanowar Wastes</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Overgrown+Tomb">Overgrown Tomb</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Pendelhaven">Pendelhaven</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Urborg%2C+Tomb+of+Yawgmoth">Urborg, Tomb of Yawgmoth</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>18 creatures</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Augur+of+Skulls">Augur of Skulls</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Tarmogoyf">Tarmogoyf</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Dark+Confidant">Dark Confidant</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Withered+Wretch">Withered Wretch</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Ravenous+Rats">Ravenous Rats</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>20 other spells</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=The+Rack">The Rack</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Cry+of+Contrition">Cry of Contrition</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Smallpox">Smallpox</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Funeral+Charm">Funeral Charm</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Call+of+the+Herd">Call of the Herd</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Putrefy">Putrefy</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (15)</h3>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Extirpate">Extirpate</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Deathmark">Deathmark</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Quagnoth">Quagnoth</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Withered+Wretch">Withered Wretch</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Call+of+the+Herd">Call of the Herd</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Phyrexian+Arena">Phyrexian Arena</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Leyline+of+the+Void">Leyline of the Void</a></li>
+</ul>
+</div>
+</div>
+</div>
+</section>
 
-<table class="deck">&#10;<tbody><tr>&#10;<td></td>&#10;<td></td>&#10;<td></td>&#10;</tr>&#10;<tr>&#10;<td></td>&#10;<td>&#10;<table class="deckcontent">&#10;<tbody><tr>&#10;<td>&#10;<div>Kory Horn </div>&#10;<div>3rd Place - Pennsylvania - Pittsburgh</div>&#10;</td>&#10;<td><a href="https://web.archive.org/web/20090603152309/https://www.wizards.com/magic/samplehand.asp?x=mtgevent/regionals07/pittsburgh&amp;decknum=3"><img alt="View a sample hand of this deck" src="https://i.ormos.uk/89/ee/89eebd5ce5d06d74c9ba059ac0595ba3e248212a27cb4e6d0fedc5dfc936cb40.gif"></a></td>&#10;</tr>&#10;<tr>&#10;<td>&#10;<table>&#10;<tbody><tr>&#10;<td colspan="2">&#10;<p>Main Deck</p>&#10;<p>60 cards&#10;                          </p>&#10;</td>&#10;</tr>&#10;<tr>&#10;<td>6 &#10;                            <a>Mountain</a><br>6 &#10;                            <a>Forest</a><br>4 &#10;                            <a>Stomping Ground</a><br>4 &#10;                            <a>Karplusan Forest</a><br>2 &#10;                            <a>Skarrg, the Rage Pits</a><br><hr>22 lands<br><br><br>4 &#10;                            <a>Llanowar Elves</a><br>4 &#10;                            <a>Giant Solifuge</a><br>4 &#10;                            <a>Kird Ape</a><br>4 &#10;                            <a>Scab-Clan Mauler</a><br>3 &#10;                            <a>Tin Street Hooligan</a><br>2 &#10;                            <a>Scorched Rusalka</a><br>2 &#10;                            <a>Sulfur Elemental</a><br><hr>23 creatures</td>&#10;<td>4 &#10;                            <a>Char</a><br>3 &#10;                            <a>Seal of Fire</a><br>3 &#10;                            <a>Rift Bolt</a><br>3 &#10;                            <a>Call of the Herd</a><br>2 &#10;                            <a>Stonewood Invocation</a><br><hr>15 other spells</td>&#10;</tr>&#10;</tbody></table>&#10;</td>&#10;<td>&#10;<table>&#10;<tbody><tr>&#10;<td>&#10;<p>Sideboard</p>&#10;<p></p>&#10;</td>&#10;</tr>&#10;<tr>&#10;<td>4 &#10;                            <a>Magus of the Moon</a><br>2 &#10;                            <a>Magus of the Scroll</a><br>2 &#10;                            <a>Tormod's Crypt</a><br>3 &#10;                            <a>Krosan Grip</a><br>2 &#10;                            <a>Leyline of Lifeforce</a><br>1 &#10;                            <a>Sulfur Elemental</a><br>1 &#10;                            <a>Call of the Herd</a><br><hr>15 sideboard cards</td>&#10;</tr>&#10;</tbody></table>&#10;</td>&#10;</tr>&#10;</tbody></table>&#10;</td>&#10;<td></td>&#10;</tr>&#10;<tr>&#10;<td></td>&#10;<td></td>&#10;<td></td>&#10;</tr>&#10;</tbody></table>
 
-  
 
-<table class="deck">&#10;<tbody><tr>&#10;<td></td>&#10;<td></td>&#10;<td></td>&#10;</tr>&#10;<tr>&#10;<td></td>&#10;<td>&#10;<table class="deckcontent">&#10;<tbody><tr>&#10;<td>&#10;<div>Justin Ramano </div>&#10;<div>4th Place - Pennsylvania - Pittsburgh</div>&#10;</td>&#10;<td><a href="https://web.archive.org/web/20090603152309/https://www.wizards.com/magic/samplehand.asp?x=mtgevent/regionals07/pittsburgh&amp;decknum=4"><img alt="View a sample hand of this deck" src="https://i.ormos.uk/89/ee/89eebd5ce5d06d74c9ba059ac0595ba3e248212a27cb4e6d0fedc5dfc936cb40.gif"></a></td>&#10;</tr>&#10;<tr>&#10;<td>&#10;<table>&#10;<tbody><tr>&#10;<td colspan="2">&#10;<p>Main Deck</p>&#10;<p>60 cards&#10;                          </p>&#10;</td>&#10;</tr>&#10;<tr>&#10;<td>2 &#10;                            <a>Hallowed Fountain</a><br>2 &#10;                            <a>Vitu-Ghazi, the City-Tree</a><br>4 &#10;                            <a>Temple Garden</a><br>1 &#10;                            <a>Stomping Ground</a><br>1 &#10;                            <a>Pendelhaven</a><br>4 &#10;                            <a>Yavimaya Coast</a><br>2 &#10;                            <a>Brushland</a><br>1 &#10;                            <a>Forest</a><br>1 &#10;                            <a>Island</a><br>4 &#10;                            <a>Breeding Pool</a><br><hr>22 lands<br><br><br>4 &#10;                            <a>Mystic Snake</a><br>1 &#10;                            <a>Riftwing Cloudskate</a><br>2 &#10;                            <a>Yavimaya Dryad</a><br>4 &#10;                            <a>Loxodon Hierarch</a><br>4 &#10;                            <a>Birds of Paradise</a><br>3 &#10;                            <a>Selesnya Guildmage</a><br>4 &#10;                            <a>Coiling Oracle</a><br>1 &#10;                            <a>Loaming Shaman</a><br>1 &#10;                            <a>Teferi, Mage of Zhalfir</a><br><hr>24 creatures</td>&#10;<td>3 &#10;                            <a>Mana Leak</a><br>4 &#10;                            <a>Chord of Calling</a><br>2 &#10;                            <a>Cloudstone Curio</a><br>4 &#10;                            <a>Momentary Blink</a><br>1 &#10;                            <a>Glare of Subdual</a><br><hr>14 other spells</td>&#10;</tr>&#10;</tbody></table>&#10;</td>&#10;<td>&#10;<table>&#10;<tbody><tr>&#10;<td>&#10;<p>Sideboard</p>&#10;<p></p>&#10;</td>&#10;</tr>&#10;<tr>&#10;<td>1 &#10;                            <a>Glare of Subdual</a><br>1 &#10;                            <a>Mana Leak</a><br>1 &#10;                            <a>Avalanche Riders</a><br>1 &#10;                            <a>Orzhov Pontiff</a><br>1 &#10;                            <a>Harmonic Sliver</a><br>1 &#10;                            <a>Saffi Eriksdotter</a><br>2 &#10;                            <a>Loaming Shaman</a><br>2 &#10;                            <a>Cloudstone Curio</a><br>4 &#10;                            <a>Wrath of God</a><br>1 &#10;                            <a>Fortune Thief</a><br><hr>15 sideboard cards</td>&#10;</tr>&#10;</tbody></table>&#10;</td>&#10;</tr>&#10;</tbody></table>&#10;</td>&#10;<td></td>&#10;</tr>&#10;<tr>&#10;<td></td>&#10;<td></td>&#10;<td></td>&#10;</tr>&#10;</tbody></table>
+<section class="archive-deck" data-deck>
+<h2>Kory Horn</h2>
+<p class="archive-deck-subtitle">3rd Place - Pennsylvania - Pittsburgh</p>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>22 lands</h4>
+<ul>
+<li data-quantity="6"><span class="archive-deck-quantity">6</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Mountain">Mountain</a></li>
+<li data-quantity="6"><span class="archive-deck-quantity">6</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Forest">Forest</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Stomping+Ground">Stomping Ground</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Karplusan+Forest">Karplusan Forest</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Skarrg%2C+the+Rage+Pits">Skarrg, the Rage Pits</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>23 creatures</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Llanowar+Elves">Llanowar Elves</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Giant+Solifuge">Giant Solifuge</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Kird+Ape">Kird Ape</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Scab-Clan+Mauler">Scab-Clan Mauler</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Tin+Street+Hooligan">Tin Street Hooligan</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Scorched+Rusalka">Scorched Rusalka</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Sulfur+Elemental">Sulfur Elemental</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>15 other spells</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Char">Char</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Seal+of+Fire">Seal of Fire</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Rift+Bolt">Rift Bolt</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Call+of+the+Herd">Call of the Herd</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Stonewood+Invocation">Stonewood Invocation</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (15)</h3>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Magus+of+the+Moon">Magus of the Moon</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Magus+of+the+Scroll">Magus of the Scroll</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Tormod%27s+Crypt">Tormod's Crypt</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Krosan+Grip">Krosan Grip</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Leyline+of+Lifeforce">Leyline of Lifeforce</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Sulfur+Elemental">Sulfur Elemental</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Call+of+the+Herd">Call of the Herd</a></li>
+</ul>
+</div>
+</div>
+</div>
+</section>
 
-  
 
-<table class="deck">&#10;<tbody><tr>&#10;<td></td>&#10;<td></td>&#10;<td></td>&#10;</tr>&#10;<tr>&#10;<td></td>&#10;<td>&#10;<table class="deckcontent">&#10;<tbody><tr>&#10;<td>&#10;<div>Joe Warren </div>&#10;<div>5th Place - Pennsylvania - Pittsburgh</div>&#10;</td>&#10;<td><a href="https://web.archive.org/web/20090603152311/https://www.wizards.com/magic/samplehand.asp?x=mtgevent/regionals07/pittsburgh&amp;decknum=5"><img alt="View a sample hand of this deck" src="https://i.ormos.uk/89/ee/89eebd5ce5d06d74c9ba059ac0595ba3e248212a27cb4e6d0fedc5dfc936cb40.gif"></a></td>&#10;</tr>&#10;<tr>&#10;<td>&#10;<table>&#10;<tbody><tr>&#10;<td colspan="2">&#10;<p>Main Deck</p>&#10;<p>60 cards&#10;                          </p>&#10;</td>&#10;</tr>&#10;<tr>&#10;<td>3 &#10;                            <a>Mountain</a><br>8 &#10;                            <a>Island</a><br>4 &#10;                            <a>Steam Vents</a><br>4 &#10;                            <a>Shivan Reef</a><br>3 &#10;                            <a>Calciform Pools</a><br><hr>22 lands<br><br><br>4 &#10;                            <a>Bogardan Hellkite</a><br>1 &#10;                            <a>Tarox Bladewing</a><br>1 &#10;                            <a>Hunted Dragon</a><br><hr>6 creatures</td>&#10;<td>4 &#10;                            <a>Rite of Flame</a><br>4 &#10;                            <a>Telling Time</a><br>4 &#10;                            <a>Sleight of Hand</a><br>4 &#10;                            <a>Dragonstorm</a><br>4 &#10;                            <a>Seething Song</a><br>4 &#10;                            <a>Gigadrowse</a><br>4 &#10;                            <a>Lotus Bloom</a><br>4 &#10;                            <a>Remand</a><br><hr>32 other spells</td>&#10;</tr>&#10;</tbody></table>&#10;</td>&#10;<td>&#10;<table>&#10;<tbody><tr>&#10;<td>&#10;<p>Sideboard</p>&#10;<p></p>&#10;</td>&#10;</tr>&#10;<tr>&#10;<td>2 &#10;                            <a>Trickbind</a><br>3 &#10;                            <a>Sulfur Elemental</a><br>3 &#10;                            <a>Tormod's Crypt</a><br>3 &#10;                            <a>Pyroclasm</a><br>4 &#10;                            <a>Ignorant Bliss</a><br><hr>15 sideboard cards</td>&#10;</tr>&#10;</tbody></table>&#10;</td>&#10;</tr>&#10;</tbody></table>&#10;</td>&#10;<td></td>&#10;</tr>&#10;<tr>&#10;<td></td>&#10;<td></td>&#10;<td></td>&#10;</tr>&#10;</tbody></table>
 
-  
+<section class="archive-deck" data-deck>
+<h2>Justin Ramano</h2>
+<p class="archive-deck-subtitle">4th Place - Pennsylvania - Pittsburgh</p>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>22 lands</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Hallowed+Fountain">Hallowed Fountain</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Vitu-Ghazi%2C+the+City-Tree">Vitu-Ghazi, the City-Tree</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Temple+Garden">Temple Garden</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Stomping+Ground">Stomping Ground</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Pendelhaven">Pendelhaven</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Yavimaya+Coast">Yavimaya Coast</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Brushland">Brushland</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Forest">Forest</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Island">Island</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Breeding+Pool">Breeding Pool</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>24 creatures</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Mystic+Snake">Mystic Snake</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Riftwing+Cloudskate">Riftwing Cloudskate</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Yavimaya+Dryad">Yavimaya Dryad</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Loxodon+Hierarch">Loxodon Hierarch</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Birds+of+Paradise">Birds of Paradise</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Selesnya+Guildmage">Selesnya Guildmage</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Coiling+Oracle">Coiling Oracle</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Loaming+Shaman">Loaming Shaman</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Teferi%2C+Mage+of+Zhalfir">Teferi, Mage of Zhalfir</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>14 other spells</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Mana+Leak">Mana Leak</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Chord+of+Calling">Chord of Calling</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Cloudstone+Curio">Cloudstone Curio</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Momentary+Blink">Momentary Blink</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Glare+of+Subdual">Glare of Subdual</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (15)</h3>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Glare+of+Subdual">Glare of Subdual</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Mana+Leak">Mana Leak</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Avalanche+Riders">Avalanche Riders</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Orzhov+Pontiff">Orzhov Pontiff</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Harmonic+Sliver">Harmonic Sliver</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Saffi+Eriksdotter">Saffi Eriksdotter</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Loaming+Shaman">Loaming Shaman</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Cloudstone+Curio">Cloudstone Curio</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Wrath+of+God">Wrath of God</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Fortune+Thief">Fortune Thief</a></li>
+</ul>
+</div>
+</div>
+</div>
+</section>
 
-<table class="deck">&#10;<tbody><tr>&#10;<td></td>&#10;<td></td>&#10;<td></td>&#10;</tr>&#10;<tr>&#10;<td></td>&#10;<td>&#10;<table class="deckcontent">&#10;<tbody><tr>&#10;<td>&#10;<div>Chris Hartman </div>&#10;<div>6th Place - Pennsylvania - Pittsburgh</div>&#10;</td>&#10;<td><a href="https://web.archive.org/web/20090603152307/https://www.wizards.com/magic/samplehand.asp?x=mtgevent/regionals07/pittsburgh&amp;decknum=6"><img alt="View a sample hand of this deck" src="https://i.ormos.uk/89/ee/89eebd5ce5d06d74c9ba059ac0595ba3e248212a27cb4e6d0fedc5dfc936cb40.gif"></a></td>&#10;</tr>&#10;<tr>&#10;<td>&#10;<table>&#10;<tbody><tr>&#10;<td colspan="2">&#10;<p>Main Deck</p>&#10;<p>60 cards&#10;                          </p>&#10;</td>&#10;</tr>&#10;<tr>&#10;<td>1 &#10;                            <a>Urborg, Tomb of Yawgmoth</a><br>4 &#10;                            <a>Llanowar Wastes</a><br>4 &#10;                            <a>Overgrown Tomb</a><br>1 &#10;                            <a>Pendelhaven</a><br>2 &#10;                            <a>Forest</a><br>10 &#10;                            <a>Swamp</a><br><hr>22 lands<br><br><br>4 &#10;                            <a>Tarmogoyf</a><br>4 &#10;                            <a>Augur of Skulls</a><br>3 &#10;                            <a>Ravenous Rats</a><br>4 &#10;                            <a>Dark Confidant</a><br><hr>15 creatures</td>&#10;<td>2 &#10;                            <a>Stupor</a><br>3 &#10;                            <a>Call of the Herd</a><br>4 &#10;                            <a>Smallpox</a><br>3 &#10;                            <a>Funeral Charm</a><br>3 &#10;                            <a>Putrefy</a><br>4 &#10;                            <a>Cry of Contrition</a><br>4 &#10;                            <a>The Rack</a><br><hr>23 other spells</td>&#10;</tr>&#10;</tbody></table>&#10;</td>&#10;<td>&#10;<table>&#10;<tbody><tr>&#10;<td>&#10;<p>Sideboard</p>&#10;<p></p>&#10;</td>&#10;</tr>&#10;<tr>&#10;<td>4 &#10;                            <a>Yixlid Jailer</a><br>4 &#10;                            <a>Extirpate</a><br>1 &#10;                            <a>Putrefy</a><br>2 &#10;                            <a>Quagnoth</a><br>4 &#10;                            <a>Sudden Death</a><br><hr>15 sideboard cards</td>&#10;</tr>&#10;</tbody></table>&#10;</td>&#10;</tr>&#10;</tbody></table>&#10;</td>&#10;<td></td>&#10;</tr>&#10;<tr>&#10;<td></td>&#10;<td></td>&#10;<td></td>&#10;</tr>&#10;</tbody></table>
 
-  
 
-<table class="deck">&#10;<tbody><tr>&#10;<td></td>&#10;<td></td>&#10;<td></td>&#10;</tr>&#10;<tr>&#10;<td></td>&#10;<td>&#10;<table class="deckcontent">&#10;<tbody><tr>&#10;<td>&#10;<div>Dan Sibley </div>&#10;<div>7th Place - Pennsylvania - Pittsburgh</div>&#10;</td>&#10;<td><a href="https://web.archive.org/web/20090603152308/https://www.wizards.com/magic/samplehand.asp?x=mtgevent/regionals07/pittsburgh&amp;decknum=7"><img alt="View a sample hand of this deck" src="https://i.ormos.uk/89/ee/89eebd5ce5d06d74c9ba059ac0595ba3e248212a27cb4e6d0fedc5dfc936cb40.gif"></a></td>&#10;</tr>&#10;<tr>&#10;<td>&#10;<table>&#10;<tbody><tr>&#10;<td colspan="2">&#10;<p>Main Deck</p>&#10;<p>60 cards&#10;                          </p>&#10;</td>&#10;</tr>&#10;<tr>&#10;<td>2 &#10;                            <a>Skarrg, the Rage Pits</a><br>5 &#10;                            <a>Forest</a><br>4 &#10;                            <a>Karplusan Forest</a><br>5 &#10;                            <a>Mountain</a><br>4 &#10;                            <a>Stomping Ground</a><br>1 &#10;                            <a>Keldon Megaliths</a><br>1 &#10;                            <a>Pendelhaven</a><br><hr>22 lands<br><br><br>3 &#10;                            <a>Magus of the Moon</a><br>4 &#10;                            <a>Kird Ape</a><br>2 &#10;                            <a>Scorched Rusalka</a><br>4 &#10;                            <a>Giant Solifuge</a><br>4 &#10;                            <a>Llanowar Elves</a><br>4 &#10;                            <a>Scab-Clan Mauler</a><br>2 &#10;                            <a>Tin Street Hooligan</a><br><hr>23 creatures</td>&#10;<td>4 &#10;                            <a>Rift Bolt</a><br>3 &#10;                            <a>Seal of Fire</a><br>4 &#10;                            <a>Char</a><br>2 &#10;                            <a>Call of the Herd</a><br>2 &#10;                            <a>Stonewood Invocation</a><br><hr>15 other spells</td>&#10;</tr>&#10;</tbody></table>&#10;</td>&#10;<td>&#10;<table>&#10;<tbody><tr>&#10;<td>&#10;<p>Sideboard</p>&#10;<p></p>&#10;</td>&#10;</tr>&#10;<tr>&#10;<td>3 &#10;                            <a>Tormod's Crypt</a><br>2 &#10;                            <a>Tin Street Hooligan</a><br>4 &#10;                            <a>Sulfur Elemental</a><br>2 &#10;                            <a>Call of the Herd</a><br>2 &#10;                            <a>Krosan Grip</a><br>2 &#10;                            <a>Gaea's Anthem</a><br><hr>15 sideboard cards</td>&#10;</tr>&#10;</tbody></table>&#10;</td>&#10;</tr>&#10;</tbody></table>&#10;</td>&#10;<td></td>&#10;</tr>&#10;<tr>&#10;<td></td>&#10;<td></td>&#10;<td></td>&#10;</tr>&#10;</tbody></table>
+<section class="archive-deck" data-deck>
+<h2>Joe Warren</h2>
+<p class="archive-deck-subtitle">5th Place - Pennsylvania - Pittsburgh</p>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>22 lands</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Mountain">Mountain</a></li>
+<li data-quantity="8"><span class="archive-deck-quantity">8</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Island">Island</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Steam+Vents">Steam Vents</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Shivan+Reef">Shivan Reef</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Calciform+Pools">Calciform Pools</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>6 creatures</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Bogardan+Hellkite">Bogardan Hellkite</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Tarox+Bladewing">Tarox Bladewing</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Hunted+Dragon">Hunted Dragon</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>32 other spells</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Rite+of+Flame">Rite of Flame</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Telling+Time">Telling Time</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Sleight+of+Hand">Sleight of Hand</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Dragonstorm">Dragonstorm</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Seething+Song">Seething Song</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Gigadrowse">Gigadrowse</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Lotus+Bloom">Lotus Bloom</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Remand">Remand</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (15)</h3>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Trickbind">Trickbind</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Sulfur+Elemental">Sulfur Elemental</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Tormod%27s+Crypt">Tormod's Crypt</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Pyroclasm">Pyroclasm</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Ignorant+Bliss">Ignorant Bliss</a></li>
+</ul>
+</div>
+</div>
+</div>
+</section>
 
-  
 
-<table class="deck">&#10;<tbody><tr>&#10;<td></td>&#10;<td></td>&#10;<td></td>&#10;</tr>&#10;<tr>&#10;<td></td>&#10;<td>&#10;<table class="deckcontent">&#10;<tbody><tr>&#10;<td>&#10;<div>Brock Estell</div>&#10;<div>8th Place - Pennsylvania - Pittsburgh</div>&#10;</td>&#10;<td><a href="https://web.archive.org/web/20090603152313/https://www.wizards.com/magic/samplehand.asp?x=mtgevent/regionals07/pittsburgh&amp;decknum=8"><img alt="View a sample hand of this deck" src="https://i.ormos.uk/89/ee/89eebd5ce5d06d74c9ba059ac0595ba3e248212a27cb4e6d0fedc5dfc936cb40.gif"></a></td>&#10;</tr>&#10;<tr>&#10;<td>&#10;<table>&#10;<tbody><tr>&#10;<td colspan="2">&#10;<p>Main Deck</p>&#10;<p>60 cards&#10;                          </p>&#10;</td>&#10;</tr>&#10;<tr>&#10;<td>4 &#10;                            <a>Steam Vents</a><br>5 &#10;                            <a>Mountain</a><br>6 &#10;                            <a>Island</a><br>4 &#10;                            <a>Shivan Reef</a><br>3 &#10;                            <a>Dreadship Reef</a><br><hr>22 lands<br><br><br>1 &#10;                            <a>Grozoth</a><br>2 &#10;                            <a>Hunted Dragon</a><br>4 &#10;                            <a>Bogardan Hellkite</a><br><hr>7 creatures</td>&#10;<td>4 &#10;                            <a>Lotus Bloom</a><br>3 &#10;                            <a>Gigadrowse</a><br>4 &#10;                            <a>Sleight of Hand</a><br>4 &#10;                            <a>Rite of Flame</a><br>4 &#10;                            <a>Remand</a><br>4 &#10;                            <a>Telling Time</a><br>4 &#10;                            <a>Seething Song</a><br>4 &#10;                            <a>Dragonstorm</a><br><hr>31 other spells</td>&#10;</tr>&#10;</tbody></table>&#10;</td>&#10;<td>&#10;<table>&#10;<tbody><tr>&#10;<td>&#10;<p>Sideboard</p>&#10;<p></p>&#10;</td>&#10;</tr>&#10;<tr>&#10;<td>3 &#10;                            <a>Defense Grid</a><br>4 &#10;                            <a>Ignorant Bliss</a><br>1 &#10;                            <a>Empty the Warrens</a><br>4 &#10;                            <a>Repeal</a><br>3 &#10;                            <a>Martyr of Ashes</a><br><hr>15 sideboard cards</td>&#10;</tr>&#10;</tbody></table>&#10;</td>&#10;</tr>&#10;</tbody></table>&#10;</td>&#10;<td></td>&#10;</tr>&#10;<tr>&#10;<td></td>&#10;<td></td>&#10;<td></td>&#10;</tr>&#10;</tbody></table>
+
+<section class="archive-deck" data-deck>
+<h2>Chris Hartman</h2>
+<p class="archive-deck-subtitle">6th Place - Pennsylvania - Pittsburgh</p>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>22 lands</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Urborg%2C+Tomb+of+Yawgmoth">Urborg, Tomb of Yawgmoth</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Llanowar+Wastes">Llanowar Wastes</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Overgrown+Tomb">Overgrown Tomb</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Pendelhaven">Pendelhaven</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Forest">Forest</a></li>
+<li data-quantity="10"><span class="archive-deck-quantity">10</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Swamp">Swamp</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>15 creatures</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Tarmogoyf">Tarmogoyf</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Augur+of+Skulls">Augur of Skulls</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Ravenous+Rats">Ravenous Rats</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Dark+Confidant">Dark Confidant</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>23 other spells</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Stupor">Stupor</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Call+of+the+Herd">Call of the Herd</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Smallpox">Smallpox</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Funeral+Charm">Funeral Charm</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Putrefy">Putrefy</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Cry+of+Contrition">Cry of Contrition</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=The+Rack">The Rack</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (15)</h3>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Yixlid+Jailer">Yixlid Jailer</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Extirpate">Extirpate</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Putrefy">Putrefy</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Quagnoth">Quagnoth</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Sudden+Death">Sudden Death</a></li>
+</ul>
+</div>
+</div>
+</div>
+</section>
+
+
+
+<section class="archive-deck" data-deck>
+<h2>Dan Sibley</h2>
+<p class="archive-deck-subtitle">7th Place - Pennsylvania - Pittsburgh</p>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>22 lands</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Skarrg%2C+the+Rage+Pits">Skarrg, the Rage Pits</a></li>
+<li data-quantity="5"><span class="archive-deck-quantity">5</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Forest">Forest</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Karplusan+Forest">Karplusan Forest</a></li>
+<li data-quantity="5"><span class="archive-deck-quantity">5</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Mountain">Mountain</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Stomping+Ground">Stomping Ground</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Keldon+Megaliths">Keldon Megaliths</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Pendelhaven">Pendelhaven</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>23 creatures</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Magus+of+the+Moon">Magus of the Moon</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Kird+Ape">Kird Ape</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Scorched+Rusalka">Scorched Rusalka</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Giant+Solifuge">Giant Solifuge</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Llanowar+Elves">Llanowar Elves</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Scab-Clan+Mauler">Scab-Clan Mauler</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Tin+Street+Hooligan">Tin Street Hooligan</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>15 other spells</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Rift+Bolt">Rift Bolt</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Seal+of+Fire">Seal of Fire</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Char">Char</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Call+of+the+Herd">Call of the Herd</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Stonewood+Invocation">Stonewood Invocation</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (15)</h3>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Tormod%27s+Crypt">Tormod's Crypt</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Tin+Street+Hooligan">Tin Street Hooligan</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Sulfur+Elemental">Sulfur Elemental</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Call+of+the+Herd">Call of the Herd</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Krosan+Grip">Krosan Grip</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Gaea%27s+Anthem">Gaea's Anthem</a></li>
+</ul>
+</div>
+</div>
+</div>
+</section>
+
+
+
+<section class="archive-deck" data-deck>
+<h2>Brock Estell</h2>
+<p class="archive-deck-subtitle">8th Place - Pennsylvania - Pittsburgh</p>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>22 lands</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Steam+Vents">Steam Vents</a></li>
+<li data-quantity="5"><span class="archive-deck-quantity">5</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Mountain">Mountain</a></li>
+<li data-quantity="6"><span class="archive-deck-quantity">6</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Island">Island</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Shivan+Reef">Shivan Reef</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Dreadship+Reef">Dreadship Reef</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>7 creatures</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Grozoth">Grozoth</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Hunted+Dragon">Hunted Dragon</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Bogardan+Hellkite">Bogardan Hellkite</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>31 other spells</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Lotus+Bloom">Lotus Bloom</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Gigadrowse">Gigadrowse</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Sleight+of+Hand">Sleight of Hand</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Rite+of+Flame">Rite of Flame</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Remand">Remand</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Telling+Time">Telling Time</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Seething+Song">Seething Song</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Dragonstorm">Dragonstorm</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (15)</h3>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Defense+Grid">Defense Grid</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Ignorant+Bliss">Ignorant Bliss</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Empty+the+Warrens">Empty the Warrens</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Repeal">Repeal</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Martyr+of+Ashes">Martyr of Ashes</a></li>
+</ul>
+</div>
+</div>
+</div>
+</section>

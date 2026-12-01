@@ -138,113 +138,81 @@ And when [Divine Verdict](https://web.archive.org/web/20120830000000/https://gat
 
 Finkel 2, Hayne 0
 
-#### Jon Finkel
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (22)
-
-1 [Arctic Aven](https://web.archive.org/web/20120830000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArctic%5D+%5BAven%5D) 2 [Attended Knight](https://web.archive.org/web/20120830000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAttended%5D+%5BKnight%5D) 1 [Crusader of Odric](https://web.archive.org/web/20120830000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrusader%5D+%5Bof%5D+%5BOdric%5D) 2 [Griffin Protector](https://web.archive.org/web/20120830000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGriffin%5D+%5BProtector%5D) 1 [Scroll Thief](https://web.archive.org/web/20120830000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScroll%5D+%5BThief%5D) 1 [Serra Angel](https://web.archive.org/web/20120830000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSerra%5D+%5BAngel%5D) 2 [Silvercoat Lion](https://web.archive.org/web/20120830000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSilvercoat%5D+%5BLion%5D) 3 [War Falcon](https://web.archive.org/web/20120830000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWar%5D+%5BFalcon%5D) 1 [Watercourser](https://web.archive.org/web/20120830000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWatercourser%5D) 1 [Arbor Elf](https://web.archive.org/web/20120830000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArbor%5D+%5BElf%5D) 1 [Battleflight Eagle](https://web.archive.org/web/20120830000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBattleflight%5D+%5BEagle%5D) 1 [Bloodthrone Vampire](https://web.archive.org/web/20120830000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBloodthrone%5D+%5BVampire%5D) 1 [Bond Beetle](https://web.archive.org/web/20120830000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBond%5D+%5BBeetle%5D) 1 [Dragon Hatchling](https://web.archive.org/web/20120830000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDragon%5D+%5BHatchling%5D) 1 [Pillarfield Ox](https://web.archive.org/web/20120830000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPillarfield%5D+%5BOx%5D) 1 [Vedalken Entrancer](https://web.archive.org/web/20120830000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVedalken%5D+%5BEntrancer%5D) 1 [Walking Corpse](https://web.archive.org/web/20120830000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWalking%5D+%5BCorpse%5D) 
-
-##### Sorcery (4)
-
-2 [Captain's Call](https://web.archive.org/web/20120830000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCaptain%5D+%5BCall%5D) 1 [Sleep](https://web.archive.org/web/20120830000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSleep%5D) 1 [Index](https://web.archive.org/web/20120830000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIndex%5D) 
-
-##### Instant (11)
-
-1 [Glorious Charge](https://web.archive.org/web/20120830000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGlorious%5D+%5BCharge%5D) 1 [Show of Valor](https://web.archive.org/web/20120830000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShow%5D+%5Bof%5D+%5BValor%5D) 2 [Unsummon](https://web.archive.org/web/20120830000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUnsummon%5D) 1 [Angel's Mercy](https://web.archive.org/web/20120830000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAngel%5D+%5BMercy%5D) 2 [Divine Verdict](https://web.archive.org/web/20120830000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDivine%5D+%5BVerdict%5D) 1 [Downpour](https://web.archive.org/web/20120830000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDownpour%5D) 1 [Fog](https://web.archive.org/web/20120830000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFog%5D) 1 [Hydrosurge](https://web.archive.org/web/20120830000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHydrosurge%5D) 1 [Safe Passage](https://web.archive.org/web/20120830000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSafe%5D+%5BPassage%5D) 
-
-##### Artifact (1)
-
-1 [Ring of Thune](https://web.archive.org/web/20120830000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRing%5D+%5Bof%5D+%5BThune%5D) 
-
-##### Enchantment (3)
-
-1 [Pacifism](https://web.archive.org/web/20120830000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPacifism%5D) 2 [Encrust](https://web.archive.org/web/20120830000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEncrust%5D) 
-
-##### Land (17)
-
-1 [Evolving Wilds](https://web.archive.org/web/20120830000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEvolving%5D+%5BWilds%5D) 7 [Island](https://web.archive.org/web/20120830000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 9 [Plains](https://web.archive.org/web/20120830000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 
-
-58 Cards 
-
-##### White (22)
-
-2 [Attended Knight](https://web.archive.org/web/20120830000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAttended%5D+%5BKnight%5D) 1 [Crusader of Odric](https://web.archive.org/web/20120830000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrusader%5D+%5Bof%5D+%5BOdric%5D) 2 [Griffin Protector](https://web.archive.org/web/20120830000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGriffin%5D+%5BProtector%5D) 1 [Serra Angel](https://web.archive.org/web/20120830000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSerra%5D+%5BAngel%5D) 2 [Silvercoat Lion](https://web.archive.org/web/20120830000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSilvercoat%5D+%5BLion%5D) 3 [War Falcon](https://web.archive.org/web/20120830000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWar%5D+%5BFalcon%5D) 2 [Captain's Call](https://web.archive.org/web/20120830000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCaptain%5D+%5BCall%5D) 1 [Glorious Charge](https://web.archive.org/web/20120830000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGlorious%5D+%5BCharge%5D) 1 [Pacifism](https://web.archive.org/web/20120830000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPacifism%5D) 1 [Show of Valor](https://web.archive.org/web/20120830000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShow%5D+%5Bof%5D+%5BValor%5D) 1 [Angel's Mercy](https://web.archive.org/web/20120830000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAngel%5D+%5BMercy%5D) 1 [Battleflight Eagle](https://web.archive.org/web/20120830000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBattleflight%5D+%5BEagle%5D) 2 [Divine Verdict](https://web.archive.org/web/20120830000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDivine%5D+%5BVerdict%5D) 1 [Pillarfield Ox](https://web.archive.org/web/20120830000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPillarfield%5D+%5BOx%5D) 1 [Safe Passage](https://web.archive.org/web/20120830000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSafe%5D+%5BPassage%5D) 
-
-##### Blue (12)
-
-1 [Arctic Aven](https://web.archive.org/web/20120830000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArctic%5D+%5BAven%5D) 1 [Scroll Thief](https://web.archive.org/web/20120830000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScroll%5D+%5BThief%5D) 1 [Watercourser](https://web.archive.org/web/20120830000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWatercourser%5D) 1 [Sleep](https://web.archive.org/web/20120830000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSleep%5D) 2 [Unsummon](https://web.archive.org/web/20120830000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUnsummon%5D) 1 [Downpour](https://web.archive.org/web/20120830000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDownpour%5D) 2 [Encrust](https://web.archive.org/web/20120830000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEncrust%5D) 1 [Hydrosurge](https://web.archive.org/web/20120830000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHydrosurge%5D) 1 [Index](https://web.archive.org/web/20120830000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIndex%5D) 1 [Vedalken Entrancer](https://web.archive.org/web/20120830000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVedalken%5D+%5BEntrancer%5D) 
-
-##### Black (2)
-
-1 [Bloodthrone Vampire](https://web.archive.org/web/20120830000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBloodthrone%5D+%5BVampire%5D) 1 [Walking Corpse](https://web.archive.org/web/20120830000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWalking%5D+%5BCorpse%5D) 
-
-##### Red (1)
-
-1 [Dragon Hatchling](https://web.archive.org/web/20120830000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDragon%5D+%5BHatchling%5D) 
-
-##### Green (3)
-
-1 [Arbor Elf](https://web.archive.org/web/20120830000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArbor%5D+%5BElf%5D) 1 [Bond Beetle](https://web.archive.org/web/20120830000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBond%5D+%5BBeetle%5D) 1 [Fog](https://web.archive.org/web/20120830000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFog%5D) 
-
-##### Colorless (18)
-
-1 [Evolving Wilds](https://web.archive.org/web/20120830000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEvolving%5D+%5BWilds%5D) 7 [Island](https://web.archive.org/web/20120830000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 9 [Plains](https://web.archive.org/web/20120830000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 1 [Ring of Thune](https://web.archive.org/web/20120830000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRing%5D+%5Bof%5D+%5BThune%5D) 
-
-58 Cards 
-
-##### 1 (10)
-
-3 [War Falcon](https://web.archive.org/web/20120830000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWar%5D+%5BFalcon%5D) 2 [Unsummon](https://web.archive.org/web/20120830000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUnsummon%5D) 1 [Arbor Elf](https://web.archive.org/web/20120830000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArbor%5D+%5BElf%5D) 1 [Bond Beetle](https://web.archive.org/web/20120830000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBond%5D+%5BBeetle%5D) 1 [Fog](https://web.archive.org/web/20120830000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFog%5D) 1 [Hydrosurge](https://web.archive.org/web/20120830000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHydrosurge%5D) 1 [Index](https://web.archive.org/web/20120830000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIndex%5D) 
-
-##### 2 (10)
-
-2 [Silvercoat Lion](https://web.archive.org/web/20120830000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSilvercoat%5D+%5BLion%5D) 1 [Glorious Charge](https://web.archive.org/web/20120830000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGlorious%5D+%5BCharge%5D) 1 [Pacifism](https://web.archive.org/web/20120830000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPacifism%5D) 1 [Ring of Thune](https://web.archive.org/web/20120830000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRing%5D+%5Bof%5D+%5BThune%5D) 1 [Show of Valor](https://web.archive.org/web/20120830000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShow%5D+%5Bof%5D+%5BValor%5D) 1 [Bloodthrone Vampire](https://web.archive.org/web/20120830000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBloodthrone%5D+%5BVampire%5D) 1 [Downpour](https://web.archive.org/web/20120830000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDownpour%5D) 1 [Dragon Hatchling](https://web.archive.org/web/20120830000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDragon%5D+%5BHatchling%5D) 1 [Walking Corpse](https://web.archive.org/web/20120830000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWalking%5D+%5BCorpse%5D) 
-
-##### 3 (9)
-
-1 [Arctic Aven](https://web.archive.org/web/20120830000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArctic%5D+%5BAven%5D) 2 [Attended Knight](https://web.archive.org/web/20120830000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAttended%5D+%5BKnight%5D) 1 [Crusader of Odric](https://web.archive.org/web/20120830000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrusader%5D+%5Bof%5D+%5BOdric%5D) 1 [Scroll Thief](https://web.archive.org/web/20120830000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScroll%5D+%5BThief%5D) 1 [Watercourser](https://web.archive.org/web/20120830000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWatercourser%5D) 2 [Encrust](https://web.archive.org/web/20120830000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEncrust%5D) 1 [Safe Passage](https://web.archive.org/web/20120830000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSafe%5D+%5BPassage%5D) 
-
-##### 4 (10)
-
-2 [Griffin Protector](https://web.archive.org/web/20120830000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGriffin%5D+%5BProtector%5D) 2 [Captain's Call](https://web.archive.org/web/20120830000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCaptain%5D+%5BCall%5D) 1 [Sleep](https://web.archive.org/web/20120830000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSleep%5D) 1 [Angel's Mercy](https://web.archive.org/web/20120830000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAngel%5D+%5BMercy%5D) 2 [Divine Verdict](https://web.archive.org/web/20120830000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDivine%5D+%5BVerdict%5D) 1 [Pillarfield Ox](https://web.archive.org/web/20120830000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPillarfield%5D+%5BOx%5D) 1 [Vedalken Entrancer](https://web.archive.org/web/20120830000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVedalken%5D+%5BEntrancer%5D) 
-
-##### 5 (2)
-
-1 [Serra Angel](https://web.archive.org/web/20120830000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSerra%5D+%5BAngel%5D) 1 [Battleflight Eagle](https://web.archive.org/web/20120830000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBattleflight%5D+%5BEagle%5D) 
-
-41 Cards 
-
-##### Common (53)
-
-1 [Evolving Wilds](https://web.archive.org/web/20120830000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEvolving%5D+%5BWilds%5D) 7 [Island](https://web.archive.org/web/20120830000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 9 [Plains](https://web.archive.org/web/20120830000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 2 [Attended Knight](https://web.archive.org/web/20120830000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAttended%5D+%5BKnight%5D) 2 [Griffin Protector](https://web.archive.org/web/20120830000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGriffin%5D+%5BProtector%5D) 1 [Scroll Thief](https://web.archive.org/web/20120830000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScroll%5D+%5BThief%5D) 2 [Silvercoat Lion](https://web.archive.org/web/20120830000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSilvercoat%5D+%5BLion%5D) 3 [War Falcon](https://web.archive.org/web/20120830000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWar%5D+%5BFalcon%5D) 1 [Watercourser](https://web.archive.org/web/20120830000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWatercourser%5D) 2 [Captain's Call](https://web.archive.org/web/20120830000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCaptain%5D+%5BCall%5D) 1 [Glorious Charge](https://web.archive.org/web/20120830000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGlorious%5D+%5BCharge%5D) 1 [Pacifism](https://web.archive.org/web/20120830000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPacifism%5D) 1 [Show of Valor](https://web.archive.org/web/20120830000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShow%5D+%5Bof%5D+%5BValor%5D) 2 [Unsummon](https://web.archive.org/web/20120830000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUnsummon%5D) 1 [Angel's Mercy](https://web.archive.org/web/20120830000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAngel%5D+%5BMercy%5D) 1 [Arbor Elf](https://web.archive.org/web/20120830000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArbor%5D+%5BElf%5D) 1 [Battleflight Eagle](https://web.archive.org/web/20120830000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBattleflight%5D+%5BEagle%5D) 1 [Bloodthrone Vampire](https://web.archive.org/web/20120830000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBloodthrone%5D+%5BVampire%5D) 1 [Bond Beetle](https://web.archive.org/web/20120830000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBond%5D+%5BBeetle%5D) 2 [Divine Verdict](https://web.archive.org/web/20120830000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDivine%5D+%5BVerdict%5D) 1 [Downpour](https://web.archive.org/web/20120830000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDownpour%5D) 1 [Dragon Hatchling](https://web.archive.org/web/20120830000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDragon%5D+%5BHatchling%5D) 2 [Encrust](https://web.archive.org/web/20120830000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEncrust%5D) 1 [Fog](https://web.archive.org/web/20120830000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFog%5D) 1 [Hydrosurge](https://web.archive.org/web/20120830000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHydrosurge%5D) 1 [Index](https://web.archive.org/web/20120830000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIndex%5D) 1 [Pillarfield Ox](https://web.archive.org/web/20120830000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPillarfield%5D+%5BOx%5D) 1 [Safe Passage](https://web.archive.org/web/20120830000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSafe%5D+%5BPassage%5D) 1 [Vedalken Entrancer](https://web.archive.org/web/20120830000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVedalken%5D+%5BEntrancer%5D) 1 [Walking Corpse](https://web.archive.org/web/20120830000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWalking%5D+%5BCorpse%5D) 
-
-##### Uncommon (5)
-
-1 [Arctic Aven](https://web.archive.org/web/20120830000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArctic%5D+%5BAven%5D) 1 [Crusader of Odric](https://web.archive.org/web/20120830000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrusader%5D+%5Bof%5D+%5BOdric%5D) 1 [Serra Angel](https://web.archive.org/web/20120830000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSerra%5D+%5BAngel%5D) 1 [Ring of Thune](https://web.archive.org/web/20120830000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRing%5D+%5Bof%5D+%5BThune%5D) 1 [Sleep](https://web.archive.org/web/20120830000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSleep%5D) 
-
-58 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Evolving+Wilds)
-
-[Deal Another Hand](https://web.archive.org/web/20120830000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Griffin+Protector)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Plains)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Ring+of+Thune)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Griffin+Protector)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Plains)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Plains)
-
-a:35:{i:0;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Evolving Wilds";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";}i:1;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Island";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"7";}i:2;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Plains";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"9";}i:3;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Arctic Aven";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:4;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Attended Knight";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";}i:5;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Crusader of Odric";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:6;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Griffin Protector";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";}i:7;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Scroll Thief";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:8;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Serra Angel";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:9;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Silvercoat Lion";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";}i:10;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"War Falcon";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";}i:11;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Watercourser";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:12;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Captain's Call";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"2";}i:13;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Glorious Charge";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";}i:14;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Pacifism";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"1";}i:15;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Ring of Thune";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"1";}i:16;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Show of Valor";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";}i:17;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:5:"Sleep";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";}i:18;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Unsummon";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"2";}i:19;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Angel's Mercy";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";}i:20;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Arbor Elf";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:21;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Battleflight Eagle";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:22;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Bloodthrone Vampire";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:23;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Bond Beetle";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:24;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Divine Verdict";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"2";}i:25;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Downpour";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";}i:26;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Dragon Hatchling";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:27;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:7:"Encrust";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"2";}i:28;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:3:"Fog";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";}i:29;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Hydrosurge";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";}i:30;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:5:"Index";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";}i:31;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Pillarfield Ox";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:32;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Safe Passage";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";}i:33;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Vedalken Entrancer";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:34;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Walking Corpse";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}} 
+<section class="archive-deck" data-deck id="jon_finkel">
+<h2>Jon Finkel</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (58)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (22)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArctic%5D+%5BAven%5D">Arctic Aven</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAttended%5D+%5BKnight%5D">Attended Knight</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrusader%5D+%5Bof%5D+%5BOdric%5D">Crusader of Odric</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGriffin%5D+%5BProtector%5D">Griffin Protector</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScroll%5D+%5BThief%5D">Scroll Thief</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSerra%5D+%5BAngel%5D">Serra Angel</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSilvercoat%5D+%5BLion%5D">Silvercoat Lion</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWar%5D+%5BFalcon%5D">War Falcon</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWatercourser%5D">Watercourser</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArbor%5D+%5BElf%5D">Arbor Elf</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBattleflight%5D+%5BEagle%5D">Battleflight Eagle</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBloodthrone%5D+%5BVampire%5D">Bloodthrone Vampire</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBond%5D+%5BBeetle%5D">Bond Beetle</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDragon%5D+%5BHatchling%5D">Dragon Hatchling</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPillarfield%5D+%5BOx%5D">Pillarfield Ox</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVedalken%5D+%5BEntrancer%5D">Vedalken Entrancer</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWalking%5D+%5BCorpse%5D">Walking Corpse</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (4)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCaptain%5D+%5BCall%5D">Captain's Call</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSleep%5D">Sleep</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIndex%5D">Index</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (11)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGlorious%5D+%5BCharge%5D">Glorious Charge</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShow%5D+%5Bof%5D+%5BValor%5D">Show of Valor</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUnsummon%5D">Unsummon</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAngel%5D+%5BMercy%5D">Angel's Mercy</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDivine%5D+%5BVerdict%5D">Divine Verdict</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDownpour%5D">Downpour</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFog%5D">Fog</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHydrosurge%5D">Hydrosurge</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSafe%5D+%5BPassage%5D">Safe Passage</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (1)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRing%5D+%5Bof%5D+%5BThune%5D">Ring of Thune</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (3)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPacifism%5D">Pacifism</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEncrust%5D">Encrust</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (17)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEvolving%5D+%5BWilds%5D">Evolving Wilds</a></li>
+<li data-quantity="7"><span class="archive-deck-quantity">7</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D">Island</a></li>
+<li data-quantity="9"><span class="archive-deck-quantity">9</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D">Plains</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 #### Paulo Vitor Damo Da Rosa Format: Magic 2013 Draft Commander: 1 Hellion Crucible 10 Mountain 7 Swamp 1 Crimson Muckwader 1 Duskmantle Prowler 2 Fire Elemental 1 Firewing Phoenix 1 Furnace Whelp 1 Knight of Infamy 1 Liliana's Shade 1 Rummaging Goblin 1 Servant of Nefarox 1 Thundermaw Hellkite 2 Wall of Fire 1 Xathrid Gorgon 1 Chandra's Fury 1 Cower in Fear 1 Crippling Blight 1 Krenko's Command 1 Mark of the Vampire 1 Public Execution 1 Searing Spear 1 Turn to Slag 1 Bloodthrone Vampire 1 Canyon Minotaur 1 Craterize 1 Glorious Charge 1 Guardian Lions 1 Mind Rot 1 Mind Sculpt 1 Ranger's Path 3 Reckless Brute 1 Ring of Evos Isle 1 Ring of Valkas 1 Tormented Soul 2 Trumpet Blast 1 Vile Rebirth 1 War Priest of Thune 1 Warclamp Mastiff
 

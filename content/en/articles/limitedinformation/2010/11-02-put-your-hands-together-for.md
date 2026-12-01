@@ -100,93 +100,55 @@ What type of a deck did Martin Juza use to take down this humongous tournament? 
 
 And what an infect deck it was!
 
-#### Martin Juza's Infect
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (13)
-
-2 [Blackcleave Goblin](https://web.archive.org/web/20101102000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlackcleave%5D+%5BGoblin%5D) 3 [Contagious Nim](https://web.archive.org/web/20101102000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BContagious%5D+%5BNim%5D) 1 [Corpse Cur](https://web.archive.org/web/20101102000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCorpse%5D+%5BCur%5D) 1 [Cystbearer](https://web.archive.org/web/20101102000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCystbearer%5D) 1 [Fume Spitter](https://web.archive.org/web/20101102000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFume%5D+%5BSpitter%5D) 2 [Hand of the Praetors](https://web.archive.org/web/20101102000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHand%5D+%5Bof%5D+%5Bthe%5D+%5BPraetors%5D) 1 [Ichor Rats](https://web.archive.org/web/20101102000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIchor%5D+%5BRats%5D) 1 [Ichorclaw Myr](https://web.archive.org/web/20101102000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIchorclaw%5D+%5BMyr%5D) 1 [Plague Stinger](https://web.archive.org/web/20101102000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlague%5D+%5BStinger%5D) 
-
-##### Instant (1)
-
-1 [Instill Infection](https://web.archive.org/web/20101102000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInstill%5D+%5BInfection%5D) 
-
-##### Artifact (8)
-
-2 [Contagion Clasp](https://web.archive.org/web/20101102000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BContagion%5D+%5BClasp%5D) 1 [Darksteel Axe](https://web.archive.org/web/20101102000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDarksteel%5D+%5BAxe%5D) 1 [Infiltration Lens](https://web.archive.org/web/20101102000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInfiltration%5D+%5BLens%5D) 1 [Sylvok Lifestaff](https://web.archive.org/web/20101102000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSylvok%5D+%5BLifestaff%5D) 1 [Throne of Geth](https://web.archive.org/web/20101102000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThrone%5D+%5Bof%5D+%5BGeth%5D) 1 [Trigon of Corruption](https://web.archive.org/web/20101102000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTrigon%5D+%5Bof%5D+%5BCorruption%5D) 1 [Trigon of Infestation](https://web.archive.org/web/20101102000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTrigon%5D+%5Bof%5D+%5BInfestation%5D) 
-
-##### Land (18)
-
-5 [Forest](https://web.archive.org/web/20101102000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 13 [Swamp](https://web.archive.org/web/20101102000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 
-
-40 Cards 
-
-##### Black (11)
-
-2 [Blackcleave Goblin](https://web.archive.org/web/20101102000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlackcleave%5D+%5BGoblin%5D) 3 [Contagious Nim](https://web.archive.org/web/20101102000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BContagious%5D+%5BNim%5D) 1 [Fume Spitter](https://web.archive.org/web/20101102000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFume%5D+%5BSpitter%5D) 2 [Hand of the Praetors](https://web.archive.org/web/20101102000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHand%5D+%5Bof%5D+%5Bthe%5D+%5BPraetors%5D) 1 [Ichor Rats](https://web.archive.org/web/20101102000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIchor%5D+%5BRats%5D) 1 [Plague Stinger](https://web.archive.org/web/20101102000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlague%5D+%5BStinger%5D) 1 [Instill Infection](https://web.archive.org/web/20101102000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInstill%5D+%5BInfection%5D) 
-
-##### Green (1)
-
-1 [Cystbearer](https://web.archive.org/web/20101102000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCystbearer%5D) 
-
-##### Colorless (28)
-
-5 [Forest](https://web.archive.org/web/20101102000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 13 [Swamp](https://web.archive.org/web/20101102000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 1 [Corpse Cur](https://web.archive.org/web/20101102000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCorpse%5D+%5BCur%5D) 1 [Ichorclaw Myr](https://web.archive.org/web/20101102000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIchorclaw%5D+%5BMyr%5D) 2 [Contagion Clasp](https://web.archive.org/web/20101102000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BContagion%5D+%5BClasp%5D) 1 [Darksteel Axe](https://web.archive.org/web/20101102000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDarksteel%5D+%5BAxe%5D) 1 [Infiltration Lens](https://web.archive.org/web/20101102000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInfiltration%5D+%5BLens%5D) 1 [Sylvok Lifestaff](https://web.archive.org/web/20101102000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSylvok%5D+%5BLifestaff%5D) 1 [Throne of Geth](https://web.archive.org/web/20101102000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThrone%5D+%5Bof%5D+%5BGeth%5D) 1 [Trigon of Corruption](https://web.archive.org/web/20101102000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTrigon%5D+%5Bof%5D+%5BCorruption%5D) 1 [Trigon of Infestation](https://web.archive.org/web/20101102000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTrigon%5D+%5Bof%5D+%5BInfestation%5D) 
-
-40 Cards 
-
-##### 1 (4)
-
-1 [Fume Spitter](https://web.archive.org/web/20101102000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFume%5D+%5BSpitter%5D) 1 [Darksteel Axe](https://web.archive.org/web/20101102000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDarksteel%5D+%5BAxe%5D) 1 [Infiltration Lens](https://web.archive.org/web/20101102000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInfiltration%5D+%5BLens%5D) 1 [Sylvok Lifestaff](https://web.archive.org/web/20101102000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSylvok%5D+%5BLifestaff%5D) 
-
-##### 2 (5)
-
-1 [Ichorclaw Myr](https://web.archive.org/web/20101102000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIchorclaw%5D+%5BMyr%5D) 1 [Plague Stinger](https://web.archive.org/web/20101102000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlague%5D+%5BStinger%5D) 2 [Contagion Clasp](https://web.archive.org/web/20101102000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BContagion%5D+%5BClasp%5D) 1 [Throne of Geth](https://web.archive.org/web/20101102000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThrone%5D+%5Bof%5D+%5BGeth%5D) 
-
-##### 3 (5)
-
-3 [Contagious Nim](https://web.archive.org/web/20101102000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BContagious%5D+%5BNim%5D) 1 [Cystbearer](https://web.archive.org/web/20101102000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCystbearer%5D) 1 [Ichor Rats](https://web.archive.org/web/20101102000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIchor%5D+%5BRats%5D) 
-
-##### 4 (8)
-
-2 [Blackcleave Goblin](https://web.archive.org/web/20101102000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlackcleave%5D+%5BGoblin%5D) 1 [Corpse Cur](https://web.archive.org/web/20101102000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCorpse%5D+%5BCur%5D) 2 [Hand of the Praetors](https://web.archive.org/web/20101102000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHand%5D+%5Bof%5D+%5Bthe%5D+%5BPraetors%5D) 1 [Instill Infection](https://web.archive.org/web/20101102000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInstill%5D+%5BInfection%5D) 1 [Trigon of Corruption](https://web.archive.org/web/20101102000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTrigon%5D+%5Bof%5D+%5BCorruption%5D) 1 [Trigon of Infestation](https://web.archive.org/web/20101102000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTrigon%5D+%5Bof%5D+%5BInfestation%5D) 
-
-22 Cards 
-
-##### Common (33)
-
-5 [Forest](https://web.archive.org/web/20101102000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 13 [Swamp](https://web.archive.org/web/20101102000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 2 [Blackcleave Goblin](https://web.archive.org/web/20101102000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlackcleave%5D+%5BGoblin%5D) 3 [Contagious Nim](https://web.archive.org/web/20101102000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BContagious%5D+%5BNim%5D) 1 [Corpse Cur](https://web.archive.org/web/20101102000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCorpse%5D+%5BCur%5D) 1 [Cystbearer](https://web.archive.org/web/20101102000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCystbearer%5D) 1 [Fume Spitter](https://web.archive.org/web/20101102000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFume%5D+%5BSpitter%5D) 1 [Ichorclaw Myr](https://web.archive.org/web/20101102000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIchorclaw%5D+%5BMyr%5D) 1 [Plague Stinger](https://web.archive.org/web/20101102000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlague%5D+%5BStinger%5D) 2 [Contagion Clasp](https://web.archive.org/web/20101102000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BContagion%5D+%5BClasp%5D) 1 [Darksteel Axe](https://web.archive.org/web/20101102000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDarksteel%5D+%5BAxe%5D) 1 [Instill Infection](https://web.archive.org/web/20101102000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInstill%5D+%5BInfection%5D) 1 [Sylvok Lifestaff](https://web.archive.org/web/20101102000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSylvok%5D+%5BLifestaff%5D) 
-
-##### Uncommon (5)
-
-1 [Ichor Rats](https://web.archive.org/web/20101102000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIchor%5D+%5BRats%5D) 1 [Infiltration Lens](https://web.archive.org/web/20101102000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInfiltration%5D+%5BLens%5D) 1 [Throne of Geth](https://web.archive.org/web/20101102000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThrone%5D+%5Bof%5D+%5BGeth%5D) 1 [Trigon of Corruption](https://web.archive.org/web/20101102000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTrigon%5D+%5Bof%5D+%5BCorruption%5D) 1 [Trigon of Infestation](https://web.archive.org/web/20101102000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTrigon%5D+%5Bof%5D+%5BInfestation%5D) 
-
-##### Rare (2)
-
-2 [Hand of the Praetors](https://web.archive.org/web/20101102000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHand%5D+%5Bof%5D+%5Bthe%5D+%5BPraetors%5D) 
-
-40 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-
-[Deal Another Hand](https://web.archive.org/web/20101102000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Trigon+of+Corruption)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Corpse+Cur)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Contagious+Nim)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Contagious+Nim)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Blackcleave+Goblin)
-
-a:19:{i:0;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Forest";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"5";}i:1;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:5:"Swamp";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"13";}i:2;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Blackcleave Goblin";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";}i:3;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Contagious Nim";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";}i:4;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Corpse Cur";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:5;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Cystbearer";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:6;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Fume Spitter";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:7;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Hand of the Praetors";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";}i:8;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Ichor Rats";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:9;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Ichorclaw Myr";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:10;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Plague Stinger";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:11;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Contagion Clasp";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"2";}i:12;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Darksteel Axe";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"1";}i:13;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Infiltration Lens";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"1";}i:14;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Instill Infection";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";}i:15;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Sylvok Lifestaff";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"1";}i:16;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Throne of Geth";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"1";}i:17;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Trigon of Corruption";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"1";}i:18;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:21:"Trigon of Infestation";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"1";}} 
+<section class="archive-deck" data-deck id="martin_juzas_infect">
+<h2>Martin Juza's Infect</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (40)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (13)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlackcleave%5D+%5BGoblin%5D">Blackcleave Goblin</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BContagious%5D+%5BNim%5D">Contagious Nim</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCorpse%5D+%5BCur%5D">Corpse Cur</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCystbearer%5D">Cystbearer</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFume%5D+%5BSpitter%5D">Fume Spitter</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHand%5D+%5Bof%5D+%5Bthe%5D+%5BPraetors%5D">Hand of the Praetors</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIchor%5D+%5BRats%5D">Ichor Rats</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIchorclaw%5D+%5BMyr%5D">Ichorclaw Myr</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlague%5D+%5BStinger%5D">Plague Stinger</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (1)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInstill%5D+%5BInfection%5D">Instill Infection</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (8)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BContagion%5D+%5BClasp%5D">Contagion Clasp</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDarksteel%5D+%5BAxe%5D">Darksteel Axe</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInfiltration%5D+%5BLens%5D">Infiltration Lens</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSylvok%5D+%5BLifestaff%5D">Sylvok Lifestaff</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThrone%5D+%5Bof%5D+%5BGeth%5D">Throne of Geth</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTrigon%5D+%5Bof%5D+%5BCorruption%5D">Trigon of Corruption</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTrigon%5D+%5Bof%5D+%5BInfestation%5D">Trigon of Infestation</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (18)</h4>
+<ul>
+<li data-quantity="5"><span class="archive-deck-quantity">5</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D">Forest</a></li>
+<li data-quantity="13"><span class="archive-deck-quantity">13</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D">Swamp</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
   
 

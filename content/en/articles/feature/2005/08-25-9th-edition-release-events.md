@@ -133,99 +133,60 @@ I particularly like how Hell's Caretaker removes the drawback of [Bloodline Sham
  But tomorrow there'll be Hell's Caretaker to pay!*  
  (taking a little liberty with the lyrics of this fun song by the Squirrel Nut Zippers)
 
-#### Elvish Hell by Bennie Smith (vanguard - extended)
-
-##### 
-
- ![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (29)
-
-1 [Taunting Elf](https://web.archive.org/web/20050825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTaunting%5D+%5BElf%5D) 4 [Birchlore Rangers](https://web.archive.org/web/20050825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBirchlore%5D+%5BRangers%5D) 4 [Llanowar Elves](https://web.archive.org/web/20050825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLlanowar%5D+%5BElves%5D) 4 [Wirewood Herald](https://web.archive.org/web/20050825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWirewood%5D+%5BHerald%5D) 4 [Wirewood Hivemaster](https://web.archive.org/web/20050825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWirewood%5D+%5BHivemaster%5D) 4 [Bloodline Shaman](https://web.archive.org/web/20050825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBloodline%5D+%5BShaman%5D) 2 [Wellwisher](https://web.archive.org/web/20050825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWellwisher%5D) 1 [Viridian Zealot](https://web.archive.org/web/20050825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BViridian%5D+%5BZealot%5D) 2 [Timberwatch Elf](https://web.archive.org/web/20050825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTimberwatch%5D+%5BElf%5D) 1 [Caller of the Claw](https://web.archive.org/web/20050825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCaller%5D+%5Bof%5D+%5Bthe%5D+%5BClaw%5D) 1 [Flamewave Invoker](https://web.archive.org/web/20050825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlamewave%5D+%5BInvoker%5D) 1 [Eternal Witness](https://web.archive.org/web/20050825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEternal%5D+%5BWitness%5D) 
-
-##### Instant (3)
-
-3 [Thirst for Knowledge](https://web.archive.org/web/20050825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThirst%5D+%5Bfor%5D+%5BKnowledge%5D) 
-
-##### Artifact (4)
-
-4 [Sensei's Divining Top](https://web.archive.org/web/20050825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSensei%5D+%5BDivining%5D+%5BTop%5D) 
-
-##### Enchantment (4)
-
-4 [Intruder Alarm](https://web.archive.org/web/20050825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIntruder%5D+%5BAlarm%5D) 
-
-##### Land (20)
-
-4 [Yavimaya Coast](https://web.archive.org/web/20050825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BYavimaya%5D+%5BCoast%5D) 4 [Tendo Ice Bridge](https://web.archive.org/web/20050825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTendo%5D+%5BIce%5D+%5BBridge%5D) 4 [Island](https://web.archive.org/web/20050825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 8 [Forest](https://web.archive.org/web/20050825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 
-
-60 Cards 
-
-##### Blue (7)
-
-4 [Intruder Alarm](https://web.archive.org/web/20050825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIntruder%5D+%5BAlarm%5D) 3 [Thirst for Knowledge](https://web.archive.org/web/20050825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThirst%5D+%5Bfor%5D+%5BKnowledge%5D) 
-
-##### Red (1)
-
-1 [Flamewave Invoker](https://web.archive.org/web/20050825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlamewave%5D+%5BInvoker%5D) 
-
-##### Green (28)
-
-1 [Taunting Elf](https://web.archive.org/web/20050825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTaunting%5D+%5BElf%5D) 4 [Birchlore Rangers](https://web.archive.org/web/20050825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBirchlore%5D+%5BRangers%5D) 4 [Llanowar Elves](https://web.archive.org/web/20050825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLlanowar%5D+%5BElves%5D) 4 [Wirewood Herald](https://web.archive.org/web/20050825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWirewood%5D+%5BHerald%5D) 4 [Wirewood Hivemaster](https://web.archive.org/web/20050825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWirewood%5D+%5BHivemaster%5D) 4 [Bloodline Shaman](https://web.archive.org/web/20050825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBloodline%5D+%5BShaman%5D) 2 [Wellwisher](https://web.archive.org/web/20050825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWellwisher%5D) 1 [Viridian Zealot](https://web.archive.org/web/20050825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BViridian%5D+%5BZealot%5D) 2 [Timberwatch Elf](https://web.archive.org/web/20050825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTimberwatch%5D+%5BElf%5D) 1 [Caller of the Claw](https://web.archive.org/web/20050825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCaller%5D+%5Bof%5D+%5Bthe%5D+%5BClaw%5D) 1 [Eternal Witness](https://web.archive.org/web/20050825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEternal%5D+%5BWitness%5D) 
-
-##### Colorless (24)
-
-4 [Yavimaya Coast](https://web.archive.org/web/20050825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BYavimaya%5D+%5BCoast%5D) 4 [Tendo Ice Bridge](https://web.archive.org/web/20050825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTendo%5D+%5BIce%5D+%5BBridge%5D) 4 [Island](https://web.archive.org/web/20050825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 8 [Forest](https://web.archive.org/web/20050825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 4 [Sensei's Divining Top](https://web.archive.org/web/20050825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSensei%5D+%5BDivining%5D+%5BTop%5D) 
-
-60 Cards 
-
-##### 1 (13)
-
-1 [Taunting Elf](https://web.archive.org/web/20050825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTaunting%5D+%5BElf%5D) 4 [Birchlore Rangers](https://web.archive.org/web/20050825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBirchlore%5D+%5BRangers%5D) 4 [Llanowar Elves](https://web.archive.org/web/20050825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLlanowar%5D+%5BElves%5D) 4 [Sensei's Divining Top](https://web.archive.org/web/20050825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSensei%5D+%5BDivining%5D+%5BTop%5D) 
-
-##### 2 (15)
-
-4 [Wirewood Herald](https://web.archive.org/web/20050825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWirewood%5D+%5BHerald%5D) 4 [Wirewood Hivemaster](https://web.archive.org/web/20050825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWirewood%5D+%5BHivemaster%5D) 4 [Bloodline Shaman](https://web.archive.org/web/20050825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBloodline%5D+%5BShaman%5D) 2 [Wellwisher](https://web.archive.org/web/20050825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWellwisher%5D) 1 [Viridian Zealot](https://web.archive.org/web/20050825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BViridian%5D+%5BZealot%5D) 
-
-##### 3 (12)
-
-2 [Timberwatch Elf](https://web.archive.org/web/20050825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTimberwatch%5D+%5BElf%5D) 1 [Caller of the Claw](https://web.archive.org/web/20050825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCaller%5D+%5Bof%5D+%5Bthe%5D+%5BClaw%5D) 1 [Flamewave Invoker](https://web.archive.org/web/20050825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlamewave%5D+%5BInvoker%5D) 1 [Eternal Witness](https://web.archive.org/web/20050825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEternal%5D+%5BWitness%5D) 4 [Intruder Alarm](https://web.archive.org/web/20050825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIntruder%5D+%5BAlarm%5D) 3 [Thirst for Knowledge](https://web.archive.org/web/20050825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThirst%5D+%5Bfor%5D+%5BKnowledge%5D) 
-
-40 Cards 
-
-##### Common (29)
-
-4 [Island](https://web.archive.org/web/20050825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 8 [Forest](https://web.archive.org/web/20050825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 1 [Taunting Elf](https://web.archive.org/web/20050825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTaunting%5D+%5BElf%5D) 4 [Birchlore Rangers](https://web.archive.org/web/20050825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBirchlore%5D+%5BRangers%5D) 4 [Llanowar Elves](https://web.archive.org/web/20050825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLlanowar%5D+%5BElves%5D) 4 [Wirewood Herald](https://web.archive.org/web/20050825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWirewood%5D+%5BHerald%5D) 2 [Wellwisher](https://web.archive.org/web/20050825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWellwisher%5D) 2 [Timberwatch Elf](https://web.archive.org/web/20050825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTimberwatch%5D+%5BElf%5D) 
-
-##### Uncommon (13)
-
-4 [Wirewood Hivemaster](https://web.archive.org/web/20050825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWirewood%5D+%5BHivemaster%5D) 4 [Bloodline Shaman](https://web.archive.org/web/20050825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBloodline%5D+%5BShaman%5D) 1 [Flamewave Invoker](https://web.archive.org/web/20050825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlamewave%5D+%5BInvoker%5D) 1 [Eternal Witness](https://web.archive.org/web/20050825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEternal%5D+%5BWitness%5D) 3 [Thirst for Knowledge](https://web.archive.org/web/20050825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThirst%5D+%5Bfor%5D+%5BKnowledge%5D) 
-
-##### Rare (14)
-
-4 [Yavimaya Coast](https://web.archive.org/web/20050825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BYavimaya%5D+%5BCoast%5D) 4 [Tendo Ice Bridge](https://web.archive.org/web/20050825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTendo%5D+%5BIce%5D+%5BBridge%5D) 1 [Viridian Zealot](https://web.archive.org/web/20050825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BViridian%5D+%5BZealot%5D) 1 [Caller of the Claw](https://web.archive.org/web/20050825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCaller%5D+%5Bof%5D+%5Bthe%5D+%5BClaw%5D) 4 [Intruder Alarm](https://web.archive.org/web/20050825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIntruder%5D+%5BAlarm%5D) 
-
-##### Mythic (4)
-
-4 [Sensei's Divining Top](https://web.archive.org/web/20050825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSensei%5D+%5BDivining%5D+%5BTop%5D) 
-
-60 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Yavimaya+Coast)
-
-[Deal Another Hand](https://web.archive.org/web/20050825000000/http://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Intruder+Alarm)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Eternal+Witness)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Birchlore+Rangers)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Wirewood+Herald)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Tendo+Ice+Bridge)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Flamewave+Invoker)
+<section class="archive-deck" data-deck id="elvish_hell_by_bennie_smith_vanguard_-_extended">
+<h2>Elvish Hell by Bennie Smith (vanguard - extended)</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (29)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTaunting%5D+%5BElf%5D">Taunting Elf</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBirchlore%5D+%5BRangers%5D">Birchlore Rangers</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLlanowar%5D+%5BElves%5D">Llanowar Elves</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWirewood%5D+%5BHerald%5D">Wirewood Herald</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWirewood%5D+%5BHivemaster%5D">Wirewood Hivemaster</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBloodline%5D+%5BShaman%5D">Bloodline Shaman</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWellwisher%5D">Wellwisher</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BViridian%5D+%5BZealot%5D">Viridian Zealot</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTimberwatch%5D+%5BElf%5D">Timberwatch Elf</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCaller%5D+%5Bof%5D+%5Bthe%5D+%5BClaw%5D">Caller of the Claw</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlamewave%5D+%5BInvoker%5D">Flamewave Invoker</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEternal%5D+%5BWitness%5D">Eternal Witness</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (3)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThirst%5D+%5Bfor%5D+%5BKnowledge%5D">Thirst for Knowledge</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSensei%5D+%5BDivining%5D+%5BTop%5D">Sensei's Divining Top</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIntruder%5D+%5BAlarm%5D">Intruder Alarm</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (20)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BYavimaya%5D+%5BCoast%5D">Yavimaya Coast</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTendo%5D+%5BIce%5D+%5BBridge%5D">Tendo Ice Bridge</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D">Island</a></li>
+<li data-quantity="8"><span class="archive-deck-quantity">8</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D">Forest</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 ![](https://i.ormos.uk/3b/33/3b33e31503129b80dd23758403aa63a4ca60604602f37163e4d327924c7676b1.jpg)***Maro**  
  Hand +1, Life -7  
@@ -237,95 +198,51 @@ Say you're going first and lead with Mountain, [Raging Goblin](https://web.archi
 
 Another take on this avatar is focusing on the ability to pitch cards into the graveyard. Many of *Odyssey's* cards spring to mind, as do reanimation strategies, especially gigantic tramplers that can take advantage of the size boost. I decided to put together a sort of Madness deck, since the Maro avatar essentially makes all of your creatures Madness-enablers. [Genesis](https://web.archive.org/web/20050825000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Genesis), [Concentrate](https://web.archive.org/web/20050825000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Concentrate) and [Groundskeeper](https://web.archive.org/web/20050825000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Groundskeeper) all help keep your hand stocked since with Vanguard Maro, hand size does indeed matter!
 
-#### Mad Maro by Bennie Smith (vanguard - extended)
-
-##### 
-
- ![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (27)
-
-4 [Llanowar Elves](https://web.archive.org/web/20050825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLlanowar%5D+%5BElves%5D) 4 [Birds of Paradise](https://web.archive.org/web/20050825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBirds%5D+%5Bof%5D+%5BParadise%5D) 3 [Groundskeeper](https://web.archive.org/web/20050825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGroundskeeper%5D) 4 [Basking Rootwalla](https://web.archive.org/web/20050825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBasking%5D+%5BRootwalla%5D) 4 [Arrogant Wurm](https://web.archive.org/web/20050825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArrogant%5D+%5BWurm%5D) 4 [Wonder](https://web.archive.org/web/20050825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWonder%5D) 1 [Brawn](https://web.archive.org/web/20050825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrawn%5D) 3 [Génesis](https://web.archive.org/web/20050825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BG%C3%A9nesis%5D) 
-
-##### Sorcery (8)
-
-4 [Roar of the Wurm](https://web.archive.org/web/20050825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRoar%5D+%5Bof%5D+%5Bthe%5D+%5BWurm%5D) 4 [Concentrate](https://web.archive.org/web/20050825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BConcentrate%5D) 
-
-##### Instant (4)
-
-4 [Repulse](https://web.archive.org/web/20050825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRepulse%5D) 
-
-##### Land (21)
-
-4 [Yavimaya Coast](https://web.archive.org/web/20050825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BYavimaya%5D+%5BCoast%5D) 4 [Tendo Ice Bridge](https://web.archive.org/web/20050825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTendo%5D+%5BIce%5D+%5BBridge%5D) 5 [Island](https://web.archive.org/web/20050825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 8 [Forest](https://web.archive.org/web/20050825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 
-
-60 Cards 
-
-##### Blue (12)
-
-4 [Wonder](https://web.archive.org/web/20050825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWonder%5D) 4 [Repulse](https://web.archive.org/web/20050825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRepulse%5D) 4 [Concentrate](https://web.archive.org/web/20050825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BConcentrate%5D) 
-
-##### Green (27)
-
-4 [Llanowar Elves](https://web.archive.org/web/20050825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLlanowar%5D+%5BElves%5D) 4 [Birds of Paradise](https://web.archive.org/web/20050825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBirds%5D+%5Bof%5D+%5BParadise%5D) 3 [Groundskeeper](https://web.archive.org/web/20050825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGroundskeeper%5D) 4 [Basking Rootwalla](https://web.archive.org/web/20050825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBasking%5D+%5BRootwalla%5D) 4 [Arrogant Wurm](https://web.archive.org/web/20050825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArrogant%5D+%5BWurm%5D) 1 [Brawn](https://web.archive.org/web/20050825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrawn%5D) 3 [Génesis](https://web.archive.org/web/20050825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BG%C3%A9nesis%5D) 4 [Roar of the Wurm](https://web.archive.org/web/20050825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRoar%5D+%5Bof%5D+%5Bthe%5D+%5BWurm%5D) 
-
-##### Colorless (21)
-
-4 [Yavimaya Coast](https://web.archive.org/web/20050825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BYavimaya%5D+%5BCoast%5D) 4 [Tendo Ice Bridge](https://web.archive.org/web/20050825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTendo%5D+%5BIce%5D+%5BBridge%5D) 5 [Island](https://web.archive.org/web/20050825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 8 [Forest](https://web.archive.org/web/20050825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 
-
-60 Cards 
-
-##### 1 (15)
-
-4 [Llanowar Elves](https://web.archive.org/web/20050825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLlanowar%5D+%5BElves%5D) 4 [Birds of Paradise](https://web.archive.org/web/20050825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBirds%5D+%5Bof%5D+%5BParadise%5D) 3 [Groundskeeper](https://web.archive.org/web/20050825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGroundskeeper%5D) 4 [Basking Rootwalla](https://web.archive.org/web/20050825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBasking%5D+%5BRootwalla%5D) 
-
-##### 3 (4)
-
-4 [Repulse](https://web.archive.org/web/20050825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRepulse%5D) 
-
-##### 4 (9)
-
-4 [Wonder](https://web.archive.org/web/20050825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWonder%5D) 1 [Brawn](https://web.archive.org/web/20050825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrawn%5D) 4 [Concentrate](https://web.archive.org/web/20050825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BConcentrate%5D) 
-
-##### 5 (7)
-
-4 [Arrogant Wurm](https://web.archive.org/web/20050825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArrogant%5D+%5BWurm%5D) 3 [Génesis](https://web.archive.org/web/20050825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BG%C3%A9nesis%5D) 
-
-##### 7 (4)
-
-4 [Roar of the Wurm](https://web.archive.org/web/20050825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRoar%5D+%5Bof%5D+%5Bthe%5D+%5BWurm%5D) 
-
-39 Cards 
-
-##### Common (29)
-
-5 [Island](https://web.archive.org/web/20050825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 8 [Forest](https://web.archive.org/web/20050825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 4 [Llanowar Elves](https://web.archive.org/web/20050825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLlanowar%5D+%5BElves%5D) 4 [Basking Rootwalla](https://web.archive.org/web/20050825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBasking%5D+%5BRootwalla%5D) 4 [Arrogant Wurm](https://web.archive.org/web/20050825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArrogant%5D+%5BWurm%5D) 4 [Repulse](https://web.archive.org/web/20050825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRepulse%5D) 
-
-##### Uncommon (16)
-
-3 [Groundskeeper](https://web.archive.org/web/20050825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGroundskeeper%5D) 4 [Wonder](https://web.archive.org/web/20050825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWonder%5D) 1 [Brawn](https://web.archive.org/web/20050825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrawn%5D) 4 [Roar of the Wurm](https://web.archive.org/web/20050825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRoar%5D+%5Bof%5D+%5Bthe%5D+%5BWurm%5D) 4 [Concentrate](https://web.archive.org/web/20050825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BConcentrate%5D) 
-
-##### Rare (15)
-
-4 [Yavimaya Coast](https://web.archive.org/web/20050825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BYavimaya%5D+%5BCoast%5D) 4 [Tendo Ice Bridge](https://web.archive.org/web/20050825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTendo%5D+%5BIce%5D+%5BBridge%5D) 4 [Birds of Paradise](https://web.archive.org/web/20050825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBirds%5D+%5Bof%5D+%5BParadise%5D) 3 [Génesis](https://web.archive.org/web/20050825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BG%C3%A9nesis%5D) 
-
-60 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Yavimaya+Coast)
-
-[Deal Another Hand](https://web.archive.org/web/20050825000000/http://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Yavimaya+Coast)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Basking+Rootwalla)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Birds+of+Paradise)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Basking+Rootwalla)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Tendo+Ice+Bridge)
+<section class="archive-deck" data-deck id="mad_maro_by_bennie_smith_vanguard_-_extended">
+<h2>Mad Maro by Bennie Smith (vanguard - extended)</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (27)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLlanowar%5D+%5BElves%5D">Llanowar Elves</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBirds%5D+%5Bof%5D+%5BParadise%5D">Birds of Paradise</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGroundskeeper%5D">Groundskeeper</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBasking%5D+%5BRootwalla%5D">Basking Rootwalla</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArrogant%5D+%5BWurm%5D">Arrogant Wurm</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWonder%5D">Wonder</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrawn%5D">Brawn</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BG%C3%A9nesis%5D">Génesis</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (8)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRoar%5D+%5Bof%5D+%5Bthe%5D+%5BWurm%5D">Roar of the Wurm</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BConcentrate%5D">Concentrate</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRepulse%5D">Repulse</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (21)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BYavimaya%5D+%5BCoast%5D">Yavimaya Coast</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTendo%5D+%5BIce%5D+%5BBridge%5D">Tendo Ice Bridge</a></li>
+<li data-quantity="5"><span class="archive-deck-quantity">5</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D">Island</a></li>
+<li data-quantity="8"><span class="archive-deck-quantity">8</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D">Forest</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 Hm, weird that both of my Vanguard decks have essentially the same mana base!
 
@@ -337,183 +254,107 @@ I don't often get the opportunity to participate in the theme weeks we have here
 
 Okay, so my challenge was to focus on Equipment in a way that was uniquely ***Magic** Online*-esque, and that obviously brings us to Vanguard! Now, when I did the Avatar reviews a few months back, one deck had an equipment focus, namely the really cool legendary Kaldra gear that can summon the Legend token whuppin' stick when all three pieces are in play. Here was the deck:
 
-#### Untouchable Kaldra by Bennie Smith (vanguard - standard)
-
-##### 
-
- ![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (12)
-
-4 [Birds of Paradise](https://web.archive.org/web/20050825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBirds%5D+%5Bof%5D+%5BParadise%5D) 4 [Bottle Gnomes](https://web.archive.org/web/20050825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBottle%5D+%5BGnomes%5D) 4 [Sakura-Tribe Elder](https://web.archive.org/web/20050825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSakura-Tribe%5D+%5BElder%5D) 
-
-##### Sorcery (8)
-
-4 [Steelshaper's Gift](https://web.archive.org/web/20050825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSteelshaper%5D+%5BGift%5D) 4 [Terashi's Grasp](https://web.archive.org/web/20050825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTerashi%5D+%5BGrasp%5D) 
-
-##### Instant (4)
-
-4 [Pulse of the Fields](https://web.archive.org/web/20050825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPulse%5D+%5Bof%5D+%5Bthe%5D+%5BFields%5D) 
-
-##### Artifact (13)
-
-3 [Sword of Kaldra](https://web.archive.org/web/20050825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSword%5D+%5Bof%5D+%5BKaldra%5D) 4 [Shield of Kaldra](https://web.archive.org/web/20050825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShield%5D+%5Bof%5D+%5BKaldra%5D) 3 [Helm of Kaldra](https://web.archive.org/web/20050825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHelm%5D+%5Bof%5D+%5BKaldra%5D) 3 [Sensei's Divining Top](https://web.archive.org/web/20050825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSensei%5D+%5BDivining%5D+%5BTop%5D) 
-
-##### Land (23)
-
-11 [Forest](https://web.archive.org/web/20050825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 7 [Plains](https://web.archive.org/web/20050825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 3 [Tendo Ice Bridge](https://web.archive.org/web/20050825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTendo%5D+%5BIce%5D+%5BBridge%5D) 2 [Tranquil Garden](https://web.archive.org/web/20050825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTranquil%5D+%5BGarden%5D) 
-
-60 Cards 
-
-##### White (12)
-
-4 [Pulse of the Fields](https://web.archive.org/web/20050825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPulse%5D+%5Bof%5D+%5Bthe%5D+%5BFields%5D) 4 [Steelshaper's Gift](https://web.archive.org/web/20050825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSteelshaper%5D+%5BGift%5D) 4 [Terashi's Grasp](https://web.archive.org/web/20050825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTerashi%5D+%5BGrasp%5D) 
-
-##### Green (8)
-
-4 [Birds of Paradise](https://web.archive.org/web/20050825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBirds%5D+%5Bof%5D+%5BParadise%5D) 4 [Sakura-Tribe Elder](https://web.archive.org/web/20050825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSakura-Tribe%5D+%5BElder%5D) 
-
-##### Colorless (40)
-
-11 [Forest](https://web.archive.org/web/20050825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 7 [Plains](https://web.archive.org/web/20050825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 3 [Tendo Ice Bridge](https://web.archive.org/web/20050825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTendo%5D+%5BIce%5D+%5BBridge%5D) 2 [Tranquil Garden](https://web.archive.org/web/20050825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTranquil%5D+%5BGarden%5D) 4 [Bottle Gnomes](https://web.archive.org/web/20050825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBottle%5D+%5BGnomes%5D) 3 [Sword of Kaldra](https://web.archive.org/web/20050825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSword%5D+%5Bof%5D+%5BKaldra%5D) 4 [Shield of Kaldra](https://web.archive.org/web/20050825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShield%5D+%5Bof%5D+%5BKaldra%5D) 3 [Helm of Kaldra](https://web.archive.org/web/20050825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHelm%5D+%5Bof%5D+%5BKaldra%5D) 3 [Sensei's Divining Top](https://web.archive.org/web/20050825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSensei%5D+%5BDivining%5D+%5BTop%5D) 
-
-60 Cards 
-
-##### 1 (11)
-
-4 [Birds of Paradise](https://web.archive.org/web/20050825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBirds%5D+%5Bof%5D+%5BParadise%5D) 4 [Steelshaper's Gift](https://web.archive.org/web/20050825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSteelshaper%5D+%5BGift%5D) 3 [Sensei's Divining Top](https://web.archive.org/web/20050825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSensei%5D+%5BDivining%5D+%5BTop%5D) 
-
-##### 2 (4)
-
-4 [Sakura-Tribe Elder](https://web.archive.org/web/20050825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSakura-Tribe%5D+%5BElder%5D) 
-
-##### 3 (15)
-
-4 [Bottle Gnomes](https://web.archive.org/web/20050825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBottle%5D+%5BGnomes%5D) 4 [Pulse of the Fields](https://web.archive.org/web/20050825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPulse%5D+%5Bof%5D+%5Bthe%5D+%5BFields%5D) 3 [Helm of Kaldra](https://web.archive.org/web/20050825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHelm%5D+%5Bof%5D+%5BKaldra%5D) 4 [Terashi's Grasp](https://web.archive.org/web/20050825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTerashi%5D+%5BGrasp%5D) 
-
-##### 4 (7)
-
-3 [Sword of Kaldra](https://web.archive.org/web/20050825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSword%5D+%5Bof%5D+%5BKaldra%5D) 4 [Shield of Kaldra](https://web.archive.org/web/20050825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShield%5D+%5Bof%5D+%5BKaldra%5D) 
-
-37 Cards 
-
-##### Common (30)
-
-11 [Forest](https://web.archive.org/web/20050825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 7 [Plains](https://web.archive.org/web/20050825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 4 [Bottle Gnomes](https://web.archive.org/web/20050825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBottle%5D+%5BGnomes%5D) 4 [Sakura-Tribe Elder](https://web.archive.org/web/20050825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSakura-Tribe%5D+%5BElder%5D) 4 [Terashi's Grasp](https://web.archive.org/web/20050825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTerashi%5D+%5BGrasp%5D) 
-
-##### Uncommon (6)
-
-2 [Tranquil Garden](https://web.archive.org/web/20050825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTranquil%5D+%5BGarden%5D) 4 [Steelshaper's Gift](https://web.archive.org/web/20050825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSteelshaper%5D+%5BGift%5D) 
-
-##### Rare (21)
-
-3 [Tendo Ice Bridge](https://web.archive.org/web/20050825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTendo%5D+%5BIce%5D+%5BBridge%5D) 4 [Birds of Paradise](https://web.archive.org/web/20050825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBirds%5D+%5Bof%5D+%5BParadise%5D) 3 [Sword of Kaldra](https://web.archive.org/web/20050825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSword%5D+%5Bof%5D+%5BKaldra%5D) 4 [Pulse of the Fields](https://web.archive.org/web/20050825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPulse%5D+%5Bof%5D+%5Bthe%5D+%5BFields%5D) 4 [Shield of Kaldra](https://web.archive.org/web/20050825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShield%5D+%5Bof%5D+%5BKaldra%5D) 3 [Helm of Kaldra](https://web.archive.org/web/20050825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHelm%5D+%5Bof%5D+%5BKaldra%5D) 
-
-##### Mythic (3)
-
-3 [Sensei's Divining Top](https://web.archive.org/web/20050825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSensei%5D+%5BDivining%5D+%5BTop%5D) 
-
-60 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-
-[Deal Another Hand](https://web.archive.org/web/20050825000000/http://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Sakura-Tribe+Elder)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Sensei%27s+Divining+Top)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Shield+of+Kaldra)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Sakura-Tribe+Elder)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Helm+of+Kaldra)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Plains)
+<section class="archive-deck" data-deck id="untouchable_kaldra_by_bennie_smith_vanguard_-_standard">
+<h2>Untouchable Kaldra by Bennie Smith (vanguard - standard)</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (12)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBirds%5D+%5Bof%5D+%5BParadise%5D">Birds of Paradise</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBottle%5D+%5BGnomes%5D">Bottle Gnomes</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSakura-Tribe%5D+%5BElder%5D">Sakura-Tribe Elder</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (8)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSteelshaper%5D+%5BGift%5D">Steelshaper's Gift</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTerashi%5D+%5BGrasp%5D">Terashi's Grasp</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPulse%5D+%5Bof%5D+%5Bthe%5D+%5BFields%5D">Pulse of the Fields</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (13)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSword%5D+%5Bof%5D+%5BKaldra%5D">Sword of Kaldra</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShield%5D+%5Bof%5D+%5BKaldra%5D">Shield of Kaldra</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHelm%5D+%5Bof%5D+%5BKaldra%5D">Helm of Kaldra</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSensei%5D+%5BDivining%5D+%5BTop%5D">Sensei's Divining Top</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (23)</h4>
+<ul>
+<li data-quantity="11"><span class="archive-deck-quantity">11</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D">Forest</a></li>
+<li data-quantity="7"><span class="archive-deck-quantity">7</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D">Plains</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTendo%5D+%5BIce%5D+%5BBridge%5D">Tendo Ice Bridge</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTranquil%5D+%5BGarden%5D">Tranquil Garden</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 The idea was to discourage attackers with Phage's ability and gain life to buy time to assemble the Kaldra pieces and win. In practice, this really didn't work too well. So for Equipment week, I decided to revisit the puzzle of Kaldra equipment and do something different. First, I decided to pick a different avatar, and there's no better avatar for this experiment than the equipment avatar himself, Raksha Golden Cub.
 
-#### Kaldra & the Golden Cub by Bennie Smith (vanguard – extended)
-
-##### 
-
- ![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (20)
-
-4 [True Believer](https://web.archive.org/web/20050825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTrue%5D+%5BBeliever%5D) 4 [Auriok Steelshaper](https://web.archive.org/web/20050825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAuriok%5D+%5BSteelshaper%5D) 4 [Leonin Shikari](https://web.archive.org/web/20050825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLeonin%5D+%5BShikari%5D) 3 [Steelshaper Apprentice](https://web.archive.org/web/20050825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSteelshaper%5D+%5BApprentice%5D) 4 [Bushi Tenderfoot](https://web.archive.org/web/20050825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBushi%5D+%5BTenderfoot%5D) 1 [Opal-Eye, Konda's Yojimbo](https://web.archive.org/web/20050825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOpal-Eye,%5D+%5BKonda%5D+%5BYojimbo%5D) 
-
-##### Sorcery (4)
-
-4 [Steelshaper's Gift](https://web.archive.org/web/20050825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSteelshaper%5D+%5BGift%5D) 
-
-##### Artifact (14)
-
-2 [Lightning Greaves](https://web.archive.org/web/20050825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLightning%5D+%5BGreaves%5D) 1 [Loxodon Warhammer](https://web.archive.org/web/20050825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLoxodon%5D+%5BWarhammer%5D) 2 [Sword of Kaldra](https://web.archive.org/web/20050825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSword%5D+%5Bof%5D+%5BKaldra%5D) 1 [Leonin Bola](https://web.archive.org/web/20050825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLeonin%5D+%5BBola%5D) 4 [Shield of Kaldra](https://web.archive.org/web/20050825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShield%5D+%5Bof%5D+%5BKaldra%5D) 2 [Helm of Kaldra](https://web.archive.org/web/20050825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHelm%5D+%5Bof%5D+%5BKaldra%5D) 1 [Kusari-Gama](https://web.archive.org/web/20050825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKusari-Gama%5D) 1 [Manriki-Gusari](https://web.archive.org/web/20050825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BManriki-Gusari%5D) 
-
-##### Land (23)
-
-14 [Plains](https://web.archive.org/web/20050825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 4 [Secluded Steppe](https://web.archive.org/web/20050825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSecluded%5D+%5BSteppe%5D) 4 [Blinkmoth Nexus](https://web.archive.org/web/20050825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlinkmoth%5D+%5BNexus%5D) 1 [Miren, the Moaning Well](https://web.archive.org/web/20050825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMiren,%5D+%5Bthe%5D+%5BMoaning%5D+%5BWell%5D) 
-
-61 Cards 
-
-##### White (24)
-
-4 [True Believer](https://web.archive.org/web/20050825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTrue%5D+%5BBeliever%5D) 4 [Auriok Steelshaper](https://web.archive.org/web/20050825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAuriok%5D+%5BSteelshaper%5D) 4 [Leonin Shikari](https://web.archive.org/web/20050825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLeonin%5D+%5BShikari%5D) 3 [Steelshaper Apprentice](https://web.archive.org/web/20050825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSteelshaper%5D+%5BApprentice%5D) 4 [Bushi Tenderfoot](https://web.archive.org/web/20050825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBushi%5D+%5BTenderfoot%5D) 1 [Opal-Eye, Konda's Yojimbo](https://web.archive.org/web/20050825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOpal-Eye,%5D+%5BKonda%5D+%5BYojimbo%5D) 4 [Steelshaper's Gift](https://web.archive.org/web/20050825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSteelshaper%5D+%5BGift%5D) 
-
-##### Colorless (37)
-
-14 [Plains](https://web.archive.org/web/20050825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 4 [Secluded Steppe](https://web.archive.org/web/20050825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSecluded%5D+%5BSteppe%5D) 4 [Blinkmoth Nexus](https://web.archive.org/web/20050825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlinkmoth%5D+%5BNexus%5D) 1 [Miren, the Moaning Well](https://web.archive.org/web/20050825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMiren,%5D+%5Bthe%5D+%5BMoaning%5D+%5BWell%5D) 2 [Lightning Greaves](https://web.archive.org/web/20050825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLightning%5D+%5BGreaves%5D) 1 [Loxodon Warhammer](https://web.archive.org/web/20050825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLoxodon%5D+%5BWarhammer%5D) 2 [Sword of Kaldra](https://web.archive.org/web/20050825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSword%5D+%5Bof%5D+%5BKaldra%5D) 1 [Leonin Bola](https://web.archive.org/web/20050825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLeonin%5D+%5BBola%5D) 4 [Shield of Kaldra](https://web.archive.org/web/20050825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShield%5D+%5Bof%5D+%5BKaldra%5D) 2 [Helm of Kaldra](https://web.archive.org/web/20050825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHelm%5D+%5Bof%5D+%5BKaldra%5D) 1 [Kusari-Gama](https://web.archive.org/web/20050825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKusari-Gama%5D) 1 [Manriki-Gusari](https://web.archive.org/web/20050825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BManriki-Gusari%5D) 
-
-61 Cards 
-
-##### 1 (9)
-
-4 [Bushi Tenderfoot](https://web.archive.org/web/20050825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBushi%5D+%5BTenderfoot%5D) 1 [Leonin Bola](https://web.archive.org/web/20050825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLeonin%5D+%5BBola%5D) 4 [Steelshaper's Gift](https://web.archive.org/web/20050825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSteelshaper%5D+%5BGift%5D) 
-
-##### 2 (15)
-
-4 [True Believer](https://web.archive.org/web/20050825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTrue%5D+%5BBeliever%5D) 4 [Auriok Steelshaper](https://web.archive.org/web/20050825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAuriok%5D+%5BSteelshaper%5D) 4 [Leonin Shikari](https://web.archive.org/web/20050825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLeonin%5D+%5BShikari%5D) 2 [Lightning Greaves](https://web.archive.org/web/20050825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLightning%5D+%5BGreaves%5D) 1 [Manriki-Gusari](https://web.archive.org/web/20050825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BManriki-Gusari%5D) 
-
-##### 3 (5)
-
-1 [Opal-Eye, Konda's Yojimbo](https://web.archive.org/web/20050825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOpal-Eye,%5D+%5BKonda%5D+%5BYojimbo%5D) 1 [Loxodon Warhammer](https://web.archive.org/web/20050825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLoxodon%5D+%5BWarhammer%5D) 2 [Helm of Kaldra](https://web.archive.org/web/20050825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHelm%5D+%5Bof%5D+%5BKaldra%5D) 1 [Kusari-Gama](https://web.archive.org/web/20050825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKusari-Gama%5D) 
-
-##### 4 (9)
-
-3 [Steelshaper Apprentice](https://web.archive.org/web/20050825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSteelshaper%5D+%5BApprentice%5D) 2 [Sword of Kaldra](https://web.archive.org/web/20050825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSword%5D+%5Bof%5D+%5BKaldra%5D) 4 [Shield of Kaldra](https://web.archive.org/web/20050825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShield%5D+%5Bof%5D+%5BKaldra%5D) 
-
-38 Cards 
-
-##### Common (19)
-
-14 [Plains](https://web.archive.org/web/20050825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 4 [Secluded Steppe](https://web.archive.org/web/20050825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSecluded%5D+%5BSteppe%5D) 1 [Leonin Bola](https://web.archive.org/web/20050825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLeonin%5D+%5BBola%5D) 
-
-##### Uncommon (11)
-
-4 [Bushi Tenderfoot](https://web.archive.org/web/20050825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBushi%5D+%5BTenderfoot%5D) 2 [Lightning Greaves](https://web.archive.org/web/20050825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLightning%5D+%5BGreaves%5D) 4 [Steelshaper's Gift](https://web.archive.org/web/20050825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSteelshaper%5D+%5BGift%5D) 1 [Manriki-Gusari](https://web.archive.org/web/20050825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BManriki-Gusari%5D) 
-
-##### Rare (31)
-
-4 [Blinkmoth Nexus](https://web.archive.org/web/20050825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlinkmoth%5D+%5BNexus%5D) 1 [Miren, the Moaning Well](https://web.archive.org/web/20050825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMiren,%5D+%5Bthe%5D+%5BMoaning%5D+%5BWell%5D) 4 [True Believer](https://web.archive.org/web/20050825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTrue%5D+%5BBeliever%5D) 4 [Auriok Steelshaper](https://web.archive.org/web/20050825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAuriok%5D+%5BSteelshaper%5D) 4 [Leonin Shikari](https://web.archive.org/web/20050825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLeonin%5D+%5BShikari%5D) 3 [Steelshaper Apprentice](https://web.archive.org/web/20050825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSteelshaper%5D+%5BApprentice%5D) 1 [Opal-Eye, Konda's Yojimbo](https://web.archive.org/web/20050825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOpal-Eye,%5D+%5BKonda%5D+%5BYojimbo%5D) 1 [Loxodon Warhammer](https://web.archive.org/web/20050825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLoxodon%5D+%5BWarhammer%5D) 2 [Sword of Kaldra](https://web.archive.org/web/20050825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSword%5D+%5Bof%5D+%5BKaldra%5D) 4 [Shield of Kaldra](https://web.archive.org/web/20050825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShield%5D+%5Bof%5D+%5BKaldra%5D) 2 [Helm of Kaldra](https://web.archive.org/web/20050825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHelm%5D+%5Bof%5D+%5BKaldra%5D) 1 [Kusari-Gama](https://web.archive.org/web/20050825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKusari-Gama%5D) 
-
-61 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Plains)
-
-[Deal Another Hand](https://web.archive.org/web/20050825000000/http://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Shield+of+Kaldra)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Shield+of+Kaldra)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Plains)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=True+Believer)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=True+Believer)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Secluded+Steppe)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Blinkmoth+Nexus)
+<section class="archive-deck" data-deck id="kaldra_amp_the_golden_cub_by_bennie_smith_vanguard__extended">
+<h2>Kaldra &amp; the Golden Cub by Bennie Smith (vanguard – extended)</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (61)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (20)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTrue%5D+%5BBeliever%5D">True Believer</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAuriok%5D+%5BSteelshaper%5D">Auriok Steelshaper</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLeonin%5D+%5BShikari%5D">Leonin Shikari</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSteelshaper%5D+%5BApprentice%5D">Steelshaper Apprentice</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBushi%5D+%5BTenderfoot%5D">Bushi Tenderfoot</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOpal-Eye,%5D+%5BKonda%5D+%5BYojimbo%5D">Opal-Eye, Konda's Yojimbo</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSteelshaper%5D+%5BGift%5D">Steelshaper's Gift</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (14)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLightning%5D+%5BGreaves%5D">Lightning Greaves</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLoxodon%5D+%5BWarhammer%5D">Loxodon Warhammer</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSword%5D+%5Bof%5D+%5BKaldra%5D">Sword of Kaldra</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLeonin%5D+%5BBola%5D">Leonin Bola</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShield%5D+%5Bof%5D+%5BKaldra%5D">Shield of Kaldra</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHelm%5D+%5Bof%5D+%5BKaldra%5D">Helm of Kaldra</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKusari-Gama%5D">Kusari-Gama</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BManriki-Gusari%5D">Manriki-Gusari</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (23)</h4>
+<ul>
+<li data-quantity="14"><span class="archive-deck-quantity">14</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D">Plains</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSecluded%5D+%5BSteppe%5D">Secluded Steppe</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlinkmoth%5D+%5BNexus%5D">Blinkmoth Nexus</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMiren,%5D+%5Bthe%5D+%5BMoaning%5D+%5BWell%5D">Miren, the Moaning Well</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 Raksha can turn quick weenies and cheap equipment into a really aggressive and fast beatdown deck, and initially my decklist went this route. However, after gold fishing it a few times it became obvious that games would go too fast to ever get the Kaldra pieces searched out and activated. So I decided on a different route, picking creatures that were more utility-based or defensive in nature to buy time. [Bushi Tenderfoot](https://web.archive.org/web/20050825000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bushi+Tenderfoot) was a perfect candidate, benefiting from the toughness boost, and being a soldier benefits from equipping [Auriok Steelshaper](https://web.archive.org/web/20050825000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Auriok+Steelshaper). Opponents don't want to swing their creatures into a [Bushi Tenderfoot](https://web.archive.org/web/20050825000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bushi+Tenderfoot) and risk having him flip and get downright ridiculous. Opal-Eye was also an outstanding defender.
 

@@ -212,20 +212,53 @@ Also, Archmage Ascension offsets Mindmoil's inherent disadvantage of randomizing
 
 What cards are best to tutor up with the Ascension, with a Mindmoil on the battlefield? I've always thought that if Mindmoil could be controlled, it would be great in a storm deck. Well, now that you tutor up lots of cards whenever you cast a spell, you could theoretically run lots of Scattershots and Brain Freezes. Here's the process: Cast a Brain Freeze. Mindmoil triggers, and you slap your hand on the bottom of you library and tutor for more Brain Freezes. Cast another one, and rinse and repeat. This isn't an infinite combo, but it's a great way to get all your storm spells on the stack at the same time. You might not kill your opponent in one go, so I added some Mnemonic Nexuses to restock your library for next turn. This is kind of a weird deck, but what else is new?
 
-Moilmage's Fury 
-
-Legacy
-
-[![View a sample hand of this deck](https://i.ormos.uk/b4/b1/b4b1cd4db83413dd60cb392a5774d1cb699cdbad1c855057956f91e70ab413bc.png)](https://web.archive.org/web/20091019040510/http://www.wizards.com/magic/samplehand.asp?x=mtg/daily/ftl/60&decknum=1) 
-
-[![Download a .dek file for use in Magic Online](https://i.ormos.uk/7d/67/7d67a37edff07800cb466fa53a1880fe4f5a9f5af21d4a85210e22956ee20ec0.png)](https://web.archive.org/web/20091015000000/https://www.wizards.com/magic/mtgdailyftl60x1.dek?x=mtg/daily/ftl/60&decknum=1) 
-
-  
- 
-
-<table>&#10;          <tbody><tr>&#10;            <td colspan="2">&#10;              <p>Main Deck</p>&#10;              <p>60 cards&#10;									</p>&#10;            </td>&#10;            <td>&#10;          </td></tr>&#10;          <tr>&#10;            <td>2 &#10;&#10;		<a>Arid Mesa</a><br>11 &#10;&#10;		<a>Island</a><br>6 &#10;&#10;		<a>Mountain</a><br>1 &#10;&#10;		<a>Plains</a><br>4 &#10;&#10;		<a>Scalding Tarn</a><br><hr>24 lands<br><br>3 &#10;&#10;		<a>Mulldrifter</a><br>1 &#10;&#10;		<a>Spellbound Dragon</a><br><hr>4 creatures<br><br></td>&#10;            <td>4 &#10;&#10;		<a>Archmage Ascension</a><br>4 &#10;&#10;		<a>Brain Freeze</a><br>1 &#10;&#10;		<a>Dismantling Blow</a><br>1 &#10;&#10;		<a>Hindering Light</a><br>4 &#10;&#10;		<a>Ior Ruin Expedition</a><br>4 &#10;&#10;		<a>Lightning Bolt</a><br>4 &#10;&#10;		<a>Mindmoil</a><br>2 &#10;&#10;		<a>Mnemonic Nexus</a><br>1 &#10;&#10;		<a>Repeal</a><br>4 &#10;&#10;		<a>Research // Development</a><br>1 &#10;&#10;		<a>Time Stop</a><br>1 &#10;&#10;		<a>Trapfinder's Trick</a><br>1 &#10;&#10;		<a>Twincast</a><br><hr>32 other spells<br><br></td>&#10;            <td>&#10;              <div>&#10;                &#10;              </div>&#10;              <div>&#10;            </div></td>&#10;          </tr>&#10;        </tbody></table>
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&multiverseid=10100000&type=card) 
+<section class="archive-deck" data-deck>
+<h2>Moilmage's Fury</h2>
+<p class="archive-deck-subtitle">Legacy</p>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>24 lands</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Arid+Mesa">Arid Mesa</a></li>
+<li data-quantity="11"><span class="archive-deck-quantity">11</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Island">Island</a></li>
+<li data-quantity="6"><span class="archive-deck-quantity">6</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Mountain">Mountain</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Plains">Plains</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Scalding+Tarn">Scalding Tarn</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>4 creatures</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Mulldrifter">Mulldrifter</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Spellbound+Dragon">Spellbound Dragon</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>32 other spells</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Archmage+Ascension">Archmage Ascension</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Brain+Freeze">Brain Freeze</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Dismantling+Blow">Dismantling Blow</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Hindering+Light">Hindering Light</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Ior+Ruin+Expedition">Ior Ruin Expedition</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Lightning+Bolt">Lightning Bolt</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Mindmoil">Mindmoil</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Mnemonic+Nexus">Mnemonic Nexus</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Repeal">Repeal</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Research+%2F%2F+Development">Research // Development</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Time+Stop">Time Stop</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Trapfinder%27s+Trick">Trapfinder's Trick</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Twincast">Twincast</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+<p><a href="https://www.wizards.com/magic/mtgdailyftl60x1.dek?x=mtg/daily/ftl/60&amp;decknum=1">Download Magic Online deck</a></p>
+</section>
 
   
  
@@ -238,20 +271,51 @@ There's a small toolbox in case the storm cards don't work out. Hindering Light 
 
 Here's another Archmage Ascension deck. This one loses the Mindmoils and focuses on another synergistic enchantment: Spiteful Visions. It automatically amps your card drawing to the point where you get a quest counter per turn, and once you assemble all six, you start breaking the Spiteful symmetry. Cards like Skyscribing become absurd at this point, as they become a Blaze and "![X Mana](https://i.ormos.uk/6b/b1/6bb1152b0a3305d0a7c2e2eb725b8ebd18620607efc62f6f38b0642b97c8501f.gif): Tutor for X cards" at the same time. Etherwrought Page, among its many talents, can offset the life loss from Spiteful Visions. Truce, meanwhile, is just fun when cast under a fully quested Ascension: You'll tutor for two cards, and since you didn't draw the two, you'll gain 4 life as well!
 
-Visionmage's Spite 
-
-Legacy
-
-[![View a sample hand of this deck](https://i.ormos.uk/b4/b1/b4b1cd4db83413dd60cb392a5774d1cb699cdbad1c855057956f91e70ab413bc.png)](https://web.archive.org/web/20091019135108/http://www.wizards.com/magic/samplehand.asp?x=mtg/daily/ftl/60&decknum=2) 
-
-[![Download a .dek file for use in Magic Online](https://i.ormos.uk/7d/67/7d67a37edff07800cb466fa53a1880fe4f5a9f5af21d4a85210e22956ee20ec0.png)](https://web.archive.org/web/20091015000000/https://www.wizards.com/magic/mtgdailyftl60x2.dek?x=mtg/daily/ftl/60&decknum=2) 
-
-  
- 
-
-<table>&#10;          <tbody><tr>&#10;            <td colspan="2">&#10;              <p>Main Deck</p>&#10;              <p>60 cards&#10;									</p>&#10;            </td>&#10;            <td>&#10;          </td></tr>&#10;          <tr>&#10;            <td>4 &#10;&#10;		<a>Arcane Sanctum</a><br>8 &#10;&#10;		<a>Island</a><br>3 &#10;&#10;		<a>Marsh Flats</a><br>5 &#10;&#10;		<a>Plains</a><br>4 &#10;&#10;		<a>Swamp</a><br><hr>24 lands<br><br>1 &#10;&#10;		<a>Ertai, the Corrupted</a><br>4 &#10;&#10;		<a>Lore Broker</a><br><hr>5 creatures<br><br></td>&#10;            <td>4 &#10;&#10;		<a>Archmage Ascension</a><br>3 &#10;&#10;		<a>Esper Charm</a><br>1 &#10;&#10;		<a>Etherwrought Page</a><br>3 &#10;&#10;		<a>Hindering Light</a><br>3 &#10;&#10;		<a>Ior Ruin Expedition</a><br>1 &#10;&#10;		<a>Kiss of the Amesha</a><br>4 &#10;&#10;		<a>Skyscribing</a><br>4 &#10;&#10;		<a>Spiteful Visions</a><br>3 &#10;&#10;		<a>Truce</a><br>1 &#10;&#10;		<a>Urza's Guilt</a><br>4 &#10;&#10;		<a>Vision Skeins</a><br><hr>31 other spells<br><br></td>&#10;            <td>&#10;              <div>&#10;                &#10;              </div>&#10;              <div>&#10;            </div></td>&#10;          </tr>&#10;        </tbody></table>
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&multiverseid=10100000&type=card) 
+<section class="archive-deck" data-deck>
+<h2>Visionmage's Spite</h2>
+<p class="archive-deck-subtitle">Legacy</p>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>24 lands</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Arcane+Sanctum">Arcane Sanctum</a></li>
+<li data-quantity="8"><span class="archive-deck-quantity">8</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Island">Island</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Marsh+Flats">Marsh Flats</a></li>
+<li data-quantity="5"><span class="archive-deck-quantity">5</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Plains">Plains</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Swamp">Swamp</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>5 creatures</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Ertai%2C+the+Corrupted">Ertai, the Corrupted</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Lore+Broker">Lore Broker</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>31 other spells</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Archmage+Ascension">Archmage Ascension</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Esper+Charm">Esper Charm</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Etherwrought+Page">Etherwrought Page</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Hindering+Light">Hindering Light</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Ior+Ruin+Expedition">Ior Ruin Expedition</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Kiss+of+the+Amesha">Kiss of the Amesha</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Skyscribing">Skyscribing</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Spiteful+Visions">Spiteful Visions</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Truce">Truce</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Urza%27s+Guilt">Urza's Guilt</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Vision+Skeins">Vision Skeins</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+<p><a href="https://www.wizards.com/magic/mtgdailyftl60x2.dek?x=mtg/daily/ftl/60&amp;decknum=2">Download Magic Online deck</a></p>
+</section>
 
   
  
@@ -300,40 +364,93 @@ My favorite method that I found was Maralen of the Mornsong, which is no surpris
 
 I made two different decks, one Standard legal and one Extended.
 
-Murder Mill 
+<section class="archive-deck" data-deck>
+<h2>Murder Mill</h2>
+<p class="archive-deck-subtitle">Standard</p>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>24 lands</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Drowned+Catacomb">Drowned Catacomb</a></li>
+<li data-quantity="7"><span class="archive-deck-quantity">7</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Island">Island</a></li>
+<li data-quantity="9"><span class="archive-deck-quantity">9</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Swamp">Swamp</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Terramorphic+Expanse">Terramorphic Expanse</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>12 creatures</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Blood+Seeker">Blood Seeker</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Tidehollow+Strix">Tidehollow Strix</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Vampire+Nighthawk">Vampire Nighthawk</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>24 other spells</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Archive+Trap">Archive Trap</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Bloodchief+Ascension">Bloodchief Ascension</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Countersquall">Countersquall</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Hideous+End">Hideous End</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Memory+Erosion">Memory Erosion</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Needlebite+Trap">Needlebite Trap</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Trapmaker%27s+Snare">Trapmaker's Snare</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+<p><a href="https://www.wizards.com/magic/mtgdailyftl60x3.dek?x=mtg/daily/ftl/60&amp;decknum=3">Download Magic Online deck</a></p>
+</section>
 
-Standard
 
-[![View a sample hand of this deck](https://i.ormos.uk/b4/b1/b4b1cd4db83413dd60cb392a5774d1cb699cdbad1c855057956f91e70ab413bc.png)](https://web.archive.org/web/20091019040515/http://www.wizards.com/magic/samplehand.asp?x=mtg/daily/ftl/60&decknum=3) 
 
-[![Download a .dek file for use in Magic Online](https://i.ormos.uk/7d/67/7d67a37edff07800cb466fa53a1880fe4f5a9f5af21d4a85210e22956ee20ec0.png)](https://web.archive.org/web/20091015000000/https://www.wizards.com/magic/mtgdailyftl60x3.dek?x=mtg/daily/ftl/60&decknum=3) 
-
-  
- 
-
-<table>&#10;          <tbody><tr>&#10;            <td colspan="2">&#10;              <p>Main Deck</p>&#10;              <p>60 cards&#10;									</p>&#10;            </td>&#10;            <td>&#10;          </td></tr>&#10;          <tr>&#10;            <td>4 &#10;&#10;		<a>Drowned Catacomb</a><br>7 &#10;&#10;		<a>Island</a><br>9 &#10;&#10;		<a>Swamp</a><br>4 &#10;&#10;		<a>Terramorphic Expanse</a><br><hr>24 lands<br><br>4 &#10;&#10;		<a>Blood Seeker</a><br>4 &#10;&#10;		<a>Tidehollow Strix</a><br>4 &#10;&#10;		<a>Vampire Nighthawk</a><br><hr>12 creatures<br><br></td>&#10;            <td>3 &#10;&#10;		<a>Archive Trap</a><br>4 &#10;&#10;		<a>Bloodchief Ascension</a><br>4 &#10;&#10;		<a>Countersquall</a><br>4 &#10;&#10;		<a>Hideous End</a><br>3 &#10;&#10;		<a>Memory Erosion</a><br>4 &#10;&#10;		<a>Needlebite Trap</a><br>2 &#10;&#10;		<a>Trapmaker's Snare</a><br><hr>24 other spells<br><br></td>&#10;            <td>&#10;              <div>&#10;                &#10;              </div>&#10;            </td>&#10;          </tr>&#10;        </tbody></table>
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&multiverseid=10100000&type=card) 
-
-  
- 
-
-  
-
-Bloodsong 
-
-Extended
-
-[![View a sample hand of this deck](https://i.ormos.uk/b4/b1/b4b1cd4db83413dd60cb392a5774d1cb699cdbad1c855057956f91e70ab413bc.png)](https://web.archive.org/web/20091019135118/http://www.wizards.com/magic/samplehand.asp?x=mtg/daily/ftl/60&decknum=4) 
-
-[![Download a .dek file for use in Magic Online](https://i.ormos.uk/7d/67/7d67a37edff07800cb466fa53a1880fe4f5a9f5af21d4a85210e22956ee20ec0.png)](https://web.archive.org/web/20091015000000/https://www.wizards.com/magic/mtgdailyftl60x4.dek?x=mtg/daily/ftl/60&decknum=4) 
-
-  
- 
-
-<table>&#10;          <tbody><tr>&#10;            <td colspan="2">&#10;              <p>Main Deck</p>&#10;              <p>60 cards&#10;									</p>&#10;            </td>&#10;            <td>&#10;          </td></tr>&#10;          <tr>&#10;            <td>4 &#10;&#10;		<a>Island</a><br>4 &#10;&#10;		<a>Sunken Ruins</a><br>12 &#10;&#10;		<a>Swamp</a><br>4 &#10;&#10;		<a>Watery Grave</a><br><hr>24 lands<br><br>4 &#10;&#10;		<a>Blizzard Specter</a><br>4 &#10;&#10;		<a>Inkfathom Infiltrator</a><br>4 &#10;&#10;		<a>Maralen of the Mornsong</a><br>4 &#10;&#10;		<a>Vampire Aristocrat</a><br><hr>16 creatures<br><br></td>&#10;            <td>4 &#10;&#10;		<a>Archive Trap</a><br>4 &#10;&#10;		<a>Bloodchief Ascension</a><br>4 &#10;&#10;		<a>Dimir Signet</a><br>1 &#10;&#10;		<a>Hissing Miasma</a><br>1 &#10;&#10;		<a>Needlebite Trap</a><br>1 &#10;&#10;		<a>Pooling Venom</a><br>4 &#10;&#10;		<a>Smallpox</a><br>1 &#10;&#10;		<a>Sorin Markov</a><br><hr>20 other spells<br><br></td>&#10;            <td>&#10;              <div>&#10;                &#10;              </div>&#10;            </td>&#10;          </tr>&#10;        </tbody></table>
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&multiverseid=10100000&type=card) 
+<section class="archive-deck" data-deck>
+<h2>Bloodsong</h2>
+<p class="archive-deck-subtitle">Extended</p>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>24 lands</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Island">Island</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Sunken+Ruins">Sunken Ruins</a></li>
+<li data-quantity="12"><span class="archive-deck-quantity">12</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Swamp">Swamp</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Watery+Grave">Watery Grave</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>16 creatures</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Blizzard+Specter">Blizzard Specter</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Inkfathom+Infiltrator">Inkfathom Infiltrator</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Maralen+of+the+Mornsong">Maralen of the Mornsong</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Vampire+Aristocrat">Vampire Aristocrat</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>20 other spells</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Archive+Trap">Archive Trap</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Bloodchief+Ascension">Bloodchief Ascension</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Dimir+Signet">Dimir Signet</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Hissing+Miasma">Hissing Miasma</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Needlebite+Trap">Needlebite Trap</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Pooling+Venom">Pooling Venom</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Smallpox">Smallpox</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Sorin+Markov">Sorin Markov</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+<p><a href="https://www.wizards.com/magic/mtgdailyftl60x4.dek?x=mtg/daily/ftl/60&amp;decknum=4">Download Magic Online deck</a></p>
+</section>
 
   
  

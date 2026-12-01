@@ -137,116 +137,77 @@ List after list I spotted sported some number of the darkest of dwellers, which 
 
 [RVNG went 3-1 in a Standard Daily Event on Feb. 22](/en/events/2016/standard-daily-2016-02-23/standard-daily), and did so playing "only" three colors, something of a monumental feat in Standard right now. He chose to ally with the Mardu clan, and battered and bruised and attritioned his way to a winning record. The deck is reminiscent of Jund strategies that use powerful removal and powerful creatures to incrementally gain advantage. However, in the four-color Standard we have, most player have been using [Jace, Vryn's Prodigy](https://web.archive.org/web/20160224000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jace%2C+Vryn%27s+Prodigy) alongside their [Crackling Doom](https://web.archive.org/web/20160224000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Crackling+Doom)s. But not RVNG. He's pretty happy with just Dark-Dwelling them back. That gives him more room for [Hangarback Walker](https://web.archive.org/web/20160224000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hangarback+Walker) and [Ayli, Eternal Pilgrim](https://web.archive.org/web/20160224000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ayli%2C+Eternal+Pilgrim), plus a few [Seeker of the Way](https://web.archive.org/web/20160224000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Seeker+of+the+Way)s and [Pia and Kiran Nalaar](https://web.archive.org/web/20160224000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pia+and+Kiran+Nalaar)s. Main deck [Radiant Flames](https://web.archive.org/web/20160224000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Radiant+Flames) is an intriguing idea, though it both kills several of the deck's creatures and doesn't work with [Goblin Dark-Dwellers](https://web.archive.org/web/20160224000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Dark-Dwellers), so who knows.
 
-#### RVNG's Mardu Midrange—3-1 Standard Daily
-
-##### 
-
- ![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Planeswalker (1)
-
-1 [Chandra, Flamecaller](https://web.archive.org/web/20160224000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChandra,%5D+%5BFlamecaller%5D) 
-
-##### Creature (15)
-
-2 [Ayli, Eternal Pilgrim](https://web.archive.org/web/20160224000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAyli,%5D+%5BEternal%5D+%5BPilgrim%5D) 4 [Goblin Dark-Dwellers](https://web.archive.org/web/20160224000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BDark-Dwellers%5D) 4 [Hangarback Walker](https://web.archive.org/web/20160224000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHangarback%5D+%5BWalker%5D) 1 [Kalitas, Traitor of Ghet](https://web.archive.org/web/20160224000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKalitas,%5D+%5BTraitor%5D+%5Bof%5D+%5BGhet%5D) 2 [Pia and Kiran Nalaar](https://web.archive.org/web/20160224000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPia%5D+%5Band%5D+%5BKiran%5D+%5BNalaar%5D) 2 [Seeker of the Way](https://web.archive.org/web/20160224000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeeker%5D+%5Bof%5D+%5Bthe%5D+%5BWay%5D) 
-
-##### Sorcery (8)
-
-2 [Radiant Flames](https://web.archive.org/web/20160224000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRadiant%5D+%5BFlames%5D) 2 [Read the Bones](https://web.archive.org/web/20160224000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRead%5D+%5Bthe%5D+%5BBones%5D) 2 [Roast](https://web.archive.org/web/20160224000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRoast%5D) 2 [Ruinous Path](https://web.archive.org/web/20160224000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRuinous%5D+%5BPath%5D) 
-
-##### Instant (10)
-
-4 [Crackling Doom](https://web.archive.org/web/20160224000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrackling%5D+%5BDoom%5D) 3 [Fiery Impulse](https://web.archive.org/web/20160224000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFiery%5D+%5BImpulse%5D) 3 [Kolaghan's Command](https://web.archive.org/web/20160224000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKolaghan%5D+%5BCommand%5D) 
-
-##### Land (26)
-
-2 [Battlefield Forge](https://web.archive.org/web/20160224000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBattlefield%5D+%5BForge%5D) 4 [Bloodstained Mire](https://web.archive.org/web/20160224000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBloodstained%5D+%5BMire%5D) 1 [Canopy Vista](https://web.archive.org/web/20160224000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCanopy%5D+%5BVista%5D) 2 [Mountain](https://web.archive.org/web/20160224000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 4 [Nomad Outpost](https://web.archive.org/web/20160224000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNomad%5D+%5BOutpost%5D) 1 [Plains](https://web.archive.org/web/20160224000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 4 [Shambling Vent](https://web.archive.org/web/20160224000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShambling%5D+%5BVent%5D) 2 [Smoldering Marsh](https://web.archive.org/web/20160224000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSmoldering%5D+%5BMarsh%5D) 2 [Swamp](https://web.archive.org/web/20160224000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 4 [Wooded Foothills](https://web.archive.org/web/20160224000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWooded%5D+%5BFoothills%5D) 
-
-60 Cards 
-
-##### Sideboard (15)
-
-1 [Radiant Flames](https://web.archive.org/web/20160224000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRadiant%5D+%5BFlames%5D) 3 [Hallowed Moonlight](https://web.archive.org/web/20160224000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHallowed%5D+%5BMoonlight%5D) 2 [Infinite Obliteration](https://web.archive.org/web/20160224000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInfinite%5D+%5BObliteration%5D) 2 [Mastery of the Unseen](https://web.archive.org/web/20160224000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMastery%5D+%5Bof%5D+%5Bthe%5D+%5BUnseen%5D) 1 [Ob Nixilis Reignited](https://web.archive.org/web/20160224000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOb%5D+%5BNixilis%5D+%5BReignited%5D) 1 [Outpost Siege](https://web.archive.org/web/20160224000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOutpost%5D+%5BSiege%5D) 1 [Planar Outburst](https://web.archive.org/web/20160224000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlanar%5D+%5BOutburst%5D) 4 [Transgress the Mind](https://web.archive.org/web/20160224000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTransgress%5D+%5Bthe%5D+%5BMind%5D) 
-
-##### White (8)
-
-2 [Seeker of the Way](https://web.archive.org/web/20160224000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeeker%5D+%5Bof%5D+%5Bthe%5D+%5BWay%5D) 3 [Hallowed Moonlight](https://web.archive.org/web/20160224000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHallowed%5D+%5BMoonlight%5D) 2 [Mastery of the Unseen](https://web.archive.org/web/20160224000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMastery%5D+%5Bof%5D+%5Bthe%5D+%5BUnseen%5D) 1 [Planar Outburst](https://web.archive.org/web/20160224000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlanar%5D+%5BOutburst%5D) 
-
-##### Black (8)
-
-1 [Kalitas, Traitor of Ghet](https://web.archive.org/web/20160224000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKalitas,%5D+%5BTraitor%5D+%5Bof%5D+%5BGhet%5D) 2 [Read the Bones](https://web.archive.org/web/20160224000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRead%5D+%5Bthe%5D+%5BBones%5D) 2 [Ruinous Path](https://web.archive.org/web/20160224000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRuinous%5D+%5BPath%5D) 2 [Infinite Obliteration](https://web.archive.org/web/20160224000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInfinite%5D+%5BObliteration%5D) 1 [Ob Nixilis Reignited](https://web.archive.org/web/20160224000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOb%5D+%5BNixilis%5D+%5BReignited%5D) 
-
-##### Red (16)
-
-1 [Chandra, Flamecaller](https://web.archive.org/web/20160224000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChandra,%5D+%5BFlamecaller%5D) 4 [Goblin Dark-Dwellers](https://web.archive.org/web/20160224000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BDark-Dwellers%5D) 2 [Pia and Kiran Nalaar](https://web.archive.org/web/20160224000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPia%5D+%5Band%5D+%5BKiran%5D+%5BNalaar%5D) 3 [Radiant Flames](https://web.archive.org/web/20160224000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRadiant%5D+%5BFlames%5D) 2 [Roast](https://web.archive.org/web/20160224000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRoast%5D) 3 [Fiery Impulse](https://web.archive.org/web/20160224000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFiery%5D+%5BImpulse%5D) 1 [Outpost Siege](https://web.archive.org/web/20160224000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOutpost%5D+%5BSiege%5D) 
-
-##### Multi colored (9)
-
-2 [Ayli, Eternal Pilgrim](https://web.archive.org/web/20160224000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAyli,%5D+%5BEternal%5D+%5BPilgrim%5D) 4 [Crackling Doom](https://web.archive.org/web/20160224000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrackling%5D+%5BDoom%5D) 3 [Kolaghan's Command](https://web.archive.org/web/20160224000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKolaghan%5D+%5BCommand%5D) 
-
-##### Colorless (34)
-
-4 [Hangarback Walker](https://web.archive.org/web/20160224000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHangarback%5D+%5BWalker%5D) 2 [Battlefield Forge](https://web.archive.org/web/20160224000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBattlefield%5D+%5BForge%5D) 4 [Bloodstained Mire](https://web.archive.org/web/20160224000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBloodstained%5D+%5BMire%5D) 1 [Canopy Vista](https://web.archive.org/web/20160224000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCanopy%5D+%5BVista%5D) 2 [Mountain](https://web.archive.org/web/20160224000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 4 [Nomad Outpost](https://web.archive.org/web/20160224000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNomad%5D+%5BOutpost%5D) 1 [Plains](https://web.archive.org/web/20160224000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 4 [Shambling Vent](https://web.archive.org/web/20160224000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShambling%5D+%5BVent%5D) 2 [Smoldering Marsh](https://web.archive.org/web/20160224000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSmoldering%5D+%5BMarsh%5D) 2 [Swamp](https://web.archive.org/web/20160224000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 4 [Wooded Foothills](https://web.archive.org/web/20160224000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWooded%5D+%5BFoothills%5D) 4 [Transgress the Mind](https://web.archive.org/web/20160224000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTransgress%5D+%5Bthe%5D+%5BMind%5D) 
-
-75 Cards 
-
-##### 1 (3)
-
-3 [Fiery Impulse](https://web.archive.org/web/20160224000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFiery%5D+%5BImpulse%5D) 
-
-##### 2 (15)
-
-2 [Ayli, Eternal Pilgrim](https://web.archive.org/web/20160224000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAyli,%5D+%5BEternal%5D+%5BPilgrim%5D) 2 [Seeker of the Way](https://web.archive.org/web/20160224000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeeker%5D+%5Bof%5D+%5Bthe%5D+%5BWay%5D) 2 [Roast](https://web.archive.org/web/20160224000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRoast%5D) 3 [Hallowed Moonlight](https://web.archive.org/web/20160224000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHallowed%5D+%5BMoonlight%5D) 2 [Mastery of the Unseen](https://web.archive.org/web/20160224000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMastery%5D+%5Bof%5D+%5Bthe%5D+%5BUnseen%5D) 4 [Transgress the Mind](https://web.archive.org/web/20160224000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTransgress%5D+%5Bthe%5D+%5BMind%5D) 
-
-##### 3 (16)
-
-3 [Radiant Flames](https://web.archive.org/web/20160224000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRadiant%5D+%5BFlames%5D) 2 [Read the Bones](https://web.archive.org/web/20160224000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRead%5D+%5Bthe%5D+%5BBones%5D) 2 [Ruinous Path](https://web.archive.org/web/20160224000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRuinous%5D+%5BPath%5D) 4 [Crackling Doom](https://web.archive.org/web/20160224000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrackling%5D+%5BDoom%5D) 3 [Kolaghan's Command](https://web.archive.org/web/20160224000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKolaghan%5D+%5BCommand%5D) 2 [Infinite Obliteration](https://web.archive.org/web/20160224000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInfinite%5D+%5BObliteration%5D) 
-
-##### 4 (4)
-
-1 [Kalitas, Traitor of Ghet](https://web.archive.org/web/20160224000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKalitas,%5D+%5BTraitor%5D+%5Bof%5D+%5BGhet%5D) 2 [Pia and Kiran Nalaar](https://web.archive.org/web/20160224000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPia%5D+%5Band%5D+%5BKiran%5D+%5BNalaar%5D) 1 [Outpost Siege](https://web.archive.org/web/20160224000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOutpost%5D+%5BSiege%5D) 
-
-##### 5 (6)
-
-4 [Goblin Dark-Dwellers](https://web.archive.org/web/20160224000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BDark-Dwellers%5D) 1 [Ob Nixilis Reignited](https://web.archive.org/web/20160224000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOb%5D+%5BNixilis%5D+%5BReignited%5D) 1 [Planar Outburst](https://web.archive.org/web/20160224000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlanar%5D+%5BOutburst%5D) 
-
-##### 6 (1)
-
-1 [Chandra, Flamecaller](https://web.archive.org/web/20160224000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChandra,%5D+%5BFlamecaller%5D) 
-
-45 Cards 
-
-##### Common (10)
-
-2 [Read the Bones](https://web.archive.org/web/20160224000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRead%5D+%5Bthe%5D+%5BBones%5D) 3 [Fiery Impulse](https://web.archive.org/web/20160224000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFiery%5D+%5BImpulse%5D) 2 [Mountain](https://web.archive.org/web/20160224000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 1 [Plains](https://web.archive.org/web/20160224000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 2 [Swamp](https://web.archive.org/web/20160224000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 
-
-##### Uncommon (12)
-
-2 [Seeker of the Way](https://web.archive.org/web/20160224000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeeker%5D+%5Bof%5D+%5Bthe%5D+%5BWay%5D) 2 [Roast](https://web.archive.org/web/20160224000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRoast%5D) 4 [Nomad Outpost](https://web.archive.org/web/20160224000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNomad%5D+%5BOutpost%5D) 4 [Transgress the Mind](https://web.archive.org/web/20160224000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTransgress%5D+%5Bthe%5D+%5BMind%5D) 
-
-##### Rare (39)
-
-2 [Ayli, Eternal Pilgrim](https://web.archive.org/web/20160224000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAyli,%5D+%5BEternal%5D+%5BPilgrim%5D) 4 [Goblin Dark-Dwellers](https://web.archive.org/web/20160224000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BDark-Dwellers%5D) 4 [Hangarback Walker](https://web.archive.org/web/20160224000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHangarback%5D+%5BWalker%5D) 2 [Pia and Kiran Nalaar](https://web.archive.org/web/20160224000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPia%5D+%5Band%5D+%5BKiran%5D+%5BNalaar%5D) 3 [Radiant Flames](https://web.archive.org/web/20160224000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRadiant%5D+%5BFlames%5D) 2 [Ruinous Path](https://web.archive.org/web/20160224000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRuinous%5D+%5BPath%5D) 4 [Crackling Doom](https://web.archive.org/web/20160224000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrackling%5D+%5BDoom%5D) 3 [Kolaghan's Command](https://web.archive.org/web/20160224000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKolaghan%5D+%5BCommand%5D) 2 [Battlefield Forge](https://web.archive.org/web/20160224000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBattlefield%5D+%5BForge%5D) 4 [Shambling Vent](https://web.archive.org/web/20160224000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShambling%5D+%5BVent%5D) 3 [Hallowed Moonlight](https://web.archive.org/web/20160224000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHallowed%5D+%5BMoonlight%5D) 2 [Infinite Obliteration](https://web.archive.org/web/20160224000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInfinite%5D+%5BObliteration%5D) 2 [Mastery of the Unseen](https://web.archive.org/web/20160224000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMastery%5D+%5Bof%5D+%5Bthe%5D+%5BUnseen%5D) 1 [Outpost Siege](https://web.archive.org/web/20160224000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOutpost%5D+%5BSiege%5D) 1 [Planar Outburst](https://web.archive.org/web/20160224000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlanar%5D+%5BOutburst%5D) 
-
-##### Mythic (14)
-
-1 [Chandra, Flamecaller](https://web.archive.org/web/20160224000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChandra,%5D+%5BFlamecaller%5D) 1 [Kalitas, Traitor of Ghet](https://web.archive.org/web/20160224000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKalitas,%5D+%5BTraitor%5D+%5Bof%5D+%5BGhet%5D) 4 [Bloodstained Mire](https://web.archive.org/web/20160224000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBloodstained%5D+%5BMire%5D) 1 [Canopy Vista](https://web.archive.org/web/20160224000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCanopy%5D+%5BVista%5D) 2 [Smoldering Marsh](https://web.archive.org/web/20160224000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSmoldering%5D+%5BMarsh%5D) 4 [Wooded Foothills](https://web.archive.org/web/20160224000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWooded%5D+%5BFoothills%5D) 1 [Ob Nixilis Reignited](https://web.archive.org/web/20160224000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOb%5D+%5BNixilis%5D+%5BReignited%5D) 
-
-75 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Chandra%2C+Flamecaller)
-
-[Deal Another Hand](https://web.archive.org/web/20160224000000/http://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Radiant+Flames)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Read+the+Bones)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Pia+and+Kiran+Nalaar)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Ruinous+Path)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Hangarback+Walker)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Shambling+Vent)
+<section class="archive-deck" data-deck id="rvngs_mardu_midrange-_standard_daily">
+<h2>RVNG's Mardu Midrange—3-1 Standard Daily</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Planeswalker (1)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChandra,%5D+%5BFlamecaller%5D">Chandra, Flamecaller</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Creature (15)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAyli,%5D+%5BEternal%5D+%5BPilgrim%5D">Ayli, Eternal Pilgrim</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BDark-Dwellers%5D">Goblin Dark-Dwellers</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHangarback%5D+%5BWalker%5D">Hangarback Walker</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKalitas,%5D+%5BTraitor%5D+%5Bof%5D+%5BGhet%5D">Kalitas, Traitor of Ghet</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPia%5D+%5Band%5D+%5BKiran%5D+%5BNalaar%5D">Pia and Kiran Nalaar</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeeker%5D+%5Bof%5D+%5Bthe%5D+%5BWay%5D">Seeker of the Way</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (8)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRadiant%5D+%5BFlames%5D">Radiant Flames</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRead%5D+%5Bthe%5D+%5BBones%5D">Read the Bones</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRoast%5D">Roast</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRuinous%5D+%5BPath%5D">Ruinous Path</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (10)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrackling%5D+%5BDoom%5D">Crackling Doom</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFiery%5D+%5BImpulse%5D">Fiery Impulse</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKolaghan%5D+%5BCommand%5D">Kolaghan's Command</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (26)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBattlefield%5D+%5BForge%5D">Battlefield Forge</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBloodstained%5D+%5BMire%5D">Bloodstained Mire</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCanopy%5D+%5BVista%5D">Canopy Vista</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D">Mountain</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNomad%5D+%5BOutpost%5D">Nomad Outpost</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D">Plains</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShambling%5D+%5BVent%5D">Shambling Vent</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSmoldering%5D+%5BMarsh%5D">Smoldering Marsh</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D">Swamp</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWooded%5D+%5BFoothills%5D">Wooded Foothills</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (15)</h3>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRadiant%5D+%5BFlames%5D">Radiant Flames</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHallowed%5D+%5BMoonlight%5D">Hallowed Moonlight</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInfinite%5D+%5BObliteration%5D">Infinite Obliteration</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMastery%5D+%5Bof%5D+%5Bthe%5D+%5BUnseen%5D">Mastery of the Unseen</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOb%5D+%5BNixilis%5D+%5BReignited%5D">Ob Nixilis Reignited</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOutpost%5D+%5BSiege%5D">Outpost Siege</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlanar%5D+%5BOutburst%5D">Planar Outburst</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTransgress%5D+%5Bthe%5D+%5BMind%5D">Transgress the Mind</a></li>
+</ul>
+</div>
+</div>
+</div>
+</section>

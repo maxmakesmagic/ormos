@@ -109,20 +109,72 @@ Overall, this is a great choice in a control-heavy field, but it also has excell
 
 And if you're interested in joining David Tuite at the World **Magic** Cup this year in Amsterdam, look up your country's next WMCQ on April 20–21 [here](https://web.archive.org/web/20130626034244/https://www.wizards.com/Magic/TCG/Events.aspx?x=mtg/event/worldmagiccup/qualifierlist).
 
-David Tuite's Esper Control 
-
-Standard – Winner, Irish WMCQ, Dublin
-
-[![View a sample hand of this deck](https://i.ormos.uk/b4/b1/b4b1cd4db83413dd60cb392a5774d1cb699cdbad1c855057956f91e70ab413bc.png)](https://web.archive.org/web/20130408000000/https://www.wizards.com/magic/samplehand.asp?x=mtg/daily/deck/1206&decknum=1) 
-
-[![Download a .dek file for use in Magic Online](https://i.ormos.uk/7d/67/7d67a37edff07800cb466fa53a1880fe4f5a9f5af21d4a85210e22956ee20ec0.png)](https://web.archive.org/web/20130408000000/https://www.wizards.com/magic/mtgdailydeck1206x1.dek?x=mtg/daily/deck/1206&decknum=1) 
-
-  
- 
-
-<table>&#10;          <tbody><tr>&#10;            <td colspan="2">&#10;              <p>Main Deck</p>&#10;              <p>60 cards&#10;									</p>&#10;            </td>&#10;            <td>&#10;          </td></tr>&#10;          <tr>&#10;            <td>4 &#10;&#10;		<a>Drowned Catacomb</a><br>4 &#10;&#10;		<a>Glacial Fortress</a><br>3 &#10;&#10;		<a>Hallowed Fountain</a><br>1 &#10;&#10;		<a>Island</a><br>3 &#10;&#10;		<a>Isolated Chapel</a><br>2 &#10;&#10;		<a>Plains</a><br>1 &#10;&#10;		<a>Swamp</a><br>2 &#10;&#10;		<a>Vault of the Archangel</a><br>3 &#10;&#10;		<a>Watery Grave</a><br><hr>23 lands<br><br>2 &#10;&#10;		<a>Obzedat, Ghost Council</a><br>4 &#10;&#10;		<a>Snapcaster Mage</a><br><hr>6 creatures<br><br></td>&#10;            <td>4 &#10;&#10;		<a>Detention Sphere</a><br>3 &#10;&#10;		<a>Dissipate</a><br>4 &#10;&#10;		<a>Lingering Souls</a><br>2 &#10;&#10;		<a>Orzhov Charm</a><br>3 &#10;&#10;		<a>Sphinx's Revelation</a><br>3 &#10;&#10;		<a>Supreme Verdict</a><br>3 &#10;&#10;		<a>Syncopate</a><br>4 &#10;&#10;		<a>Thought Scour</a><br>3 &#10;&#10;		<a>Ultimate Price</a><br><hr>29 other spells<br><br>2 &#10;&#10;		<a>Sorin, Lord of Innistrad</a><br><hr>2 planeswalkers<br><br><div><b><i>Sideboard</i></b></div>3 &#10;&#10;		<a>Appetite for Brains</a><br>2 &#10;&#10;		<a>Azorius Charm</a><br>2 &#10;&#10;		<a>Human Frailty</a><br>3 &#10;&#10;		<a>Purify the Grave</a><br>1 &#10;&#10;		<a>Supreme Verdict</a><br>4 &#10;&#10;		<a>Terminus</a><br><hr>15 sideboard cards<br><br></td>&#10;            <td>&#10;              <div>&#10;                &#10;              </div>&#10;            </td>&#10;          </tr>&#10;        </tbody></table>
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&multiverseid=10100000&type=card) 
+<section class="archive-deck" data-deck>
+<h2>David Tuite's Esper Control</h2>
+<p class="archive-deck-subtitle">Standard – Winner, Irish WMCQ, Dublin</p>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>23 lands</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Drowned+Catacomb">Drowned Catacomb</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Glacial+Fortress">Glacial Fortress</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Hallowed+Fountain">Hallowed Fountain</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Island">Island</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Isolated+Chapel">Isolated Chapel</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Plains">Plains</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Swamp">Swamp</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Vault+of+the+Archangel">Vault of the Archangel</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Watery+Grave">Watery Grave</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>6 creatures</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Obzedat%2C+Ghost+Council">Obzedat, Ghost Council</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Snapcaster+Mage">Snapcaster Mage</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>29 other spells</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Detention+Sphere">Detention Sphere</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Dissipate">Dissipate</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Lingering+Souls">Lingering Souls</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Orzhov+Charm">Orzhov Charm</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Sphinx%27s+Revelation">Sphinx's Revelation</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Supreme+Verdict">Supreme Verdict</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Syncopate">Syncopate</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Thought+Scour">Thought Scour</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Ultimate+Price">Ultimate Price</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>2 planeswalkers</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Sorin%2C+Lord+of+Innistrad">Sorin, Lord of Innistrad</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (15)</h3>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Appetite+for+Brains">Appetite for Brains</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Azorius+Charm">Azorius Charm</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Human+Frailty">Human Frailty</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Purify+the+Grave">Purify the Grave</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Supreme+Verdict">Supreme Verdict</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Terminus">Terminus</a></li>
+</ul>
+</div>
+</div>
+</div>
+<p><a href="https://www.wizards.com/magic/mtgdailydeck1206x1.dek?x=mtg/daily/deck/1206&amp;decknum=1">Download Magic Online deck</a></p>
+</section>
 
   
  

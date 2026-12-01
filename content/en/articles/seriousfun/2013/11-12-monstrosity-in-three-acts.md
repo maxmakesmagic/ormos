@@ -133,20 +133,60 @@ In spite of that, I'm trying to give monstrosity a chance. I've included a coupl
 
 I have been mulling over the possibility of a Gorgon deck. Monstrosity Week is just the impetus I needed to put it together, considering two of the major players in the deck both have monstrosity.
 
-Gorgon-zola Monstrosi-cheese 
-
-Casual
-
-[![View a sample hand of this deck](https://i.ormos.uk/b4/b1/b4b1cd4db83413dd60cb392a5774d1cb699cdbad1c855057956f91e70ab413bc.png)](https://web.archive.org/web/20131112000000/http://www.wizards.com/magic/samplehand.asp?x=mtg/daily/sf/273&decknum=1) 
-
-[![Download a .dek file for use in Magic Online](https://i.ormos.uk/7d/67/7d67a37edff07800cb466fa53a1880fe4f5a9f5af21d4a85210e22956ee20ec0.png)](https://web.archive.org/web/20131112000000/http://www.wizards.com/magic/mtgdailysf273x1.dek?x=mtg/daily/sf/273&decknum=1) 
-
-  
- 
-
-<table>&#10;          <tbody><tr>&#10;            <td colspan="2">&#10;              <p>Main Deck</p>&#10;              <p>60 cards&#10;									</p>&#10;            </td>&#10;            <td>&#10;          </td></tr>&#10;          <tr>&#10;            <td>7 &#10;&#10;		<a>Forest</a><br>4 &#10;&#10;		<a>Golgari Guildgate</a><br>2 &#10;&#10;		<a>Nykthos, Shrine to Nyx</a><br>4 &#10;&#10;		<a>Overgrown Tomb</a><br>7 &#10;&#10;		<a>Swamp</a><br><hr>24 lands<br><br>1 &#10;&#10;		<a>Hythonia the Cruel</a><br>1 &#10;&#10;		<a>Keepsake Gorgon</a><br>4 &#10;&#10;		<a>Moonglove Changeling</a><br>1 &#10;&#10;		<a>Pharika's Mender</a><br>3 &#10;&#10;		<a>Reaper of the Wilds</a><br>4 &#10;&#10;		<a>Sakura-Tribe Elder</a><br>1 &#10;&#10;		<a>Sisters of Stone Death</a><br>3 &#10;&#10;		<a>Skeletal Changeling</a><br>1 &#10;&#10;		<a>Visara the Dreadful</a><br>1 &#10;&#10;		<a>Xathrid Gorgon</a><br><hr>20 creatures<br><br></td>&#10;            <td>3 &#10;&#10;		<a>Abrupt Decay</a><br>3 &#10;&#10;		<a>Belbe's Portal</a><br>1 &#10;&#10;		<a>Coils of the Medusa</a><br>1 &#10;&#10;		<a>Gaze of Granite</a><br>4 &#10;&#10;		<a>Harrow</a><br>2 &#10;&#10;		<a>Rings of Brighthearth</a><br><hr>14 other spells<br><br>2 &#10;&#10;		<a>Vraska the Unseen</a><br><hr>2 planeswalkers<br><br></td>&#10;            <td>&#10;              <div>&#10;                &#10;              </div>&#10;            </td>&#10;          </tr>&#10;        </tbody></table>
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&multiverseid=10100000&type=card) 
+<section class="archive-deck" data-deck>
+<h2>Gorgon-zola Monstrosi-cheese</h2>
+<p class="archive-deck-subtitle">Casual</p>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>24 lands</h4>
+<ul>
+<li data-quantity="7"><span class="archive-deck-quantity">7</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Forest">Forest</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Golgari+Guildgate">Golgari Guildgate</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Nykthos%2C+Shrine+to+Nyx">Nykthos, Shrine to Nyx</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Overgrown+Tomb">Overgrown Tomb</a></li>
+<li data-quantity="7"><span class="archive-deck-quantity">7</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Swamp">Swamp</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>20 creatures</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Hythonia+the+Cruel">Hythonia the Cruel</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Keepsake+Gorgon">Keepsake Gorgon</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Moonglove+Changeling">Moonglove Changeling</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Pharika%27s+Mender">Pharika's Mender</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Reaper+of+the+Wilds">Reaper of the Wilds</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Sakura-Tribe+Elder">Sakura-Tribe Elder</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Sisters+of+Stone+Death">Sisters of Stone Death</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Skeletal+Changeling">Skeletal Changeling</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Visara+the+Dreadful">Visara the Dreadful</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Xathrid+Gorgon">Xathrid Gorgon</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>14 other spells</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Abrupt+Decay">Abrupt Decay</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Belbe%27s+Portal">Belbe's Portal</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Coils+of+the+Medusa">Coils of the Medusa</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Gaze+of+Granite">Gaze of Granite</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Harrow">Harrow</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Rings+of+Brighthearth">Rings of Brighthearth</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>2 planeswalkers</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Vraska+the+Unseen">Vraska the Unseen</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+<p><a href="http://www.wizards.com/magic/mtgdailysf273x1.dek?x=mtg/daily/sf/273&amp;decknum=1">Download Magic Online deck</a></p>
+</section>
 
   
  

@@ -130,85 +130,48 @@ Our package is a pretty persistent Vampire: both sides can reward up with an eve
 
 And, by the way, your reasonably sized Vampire with flying gets even bigger too. That seems pretty useful.
 
-#### Attack of the Vampires
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (21)
-
-3 [Vampire Lacerator](https://web.archive.org/web/20110913000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVampire%5D+%5BLacerator%5D) 4 [Gatekeeper of Malakir](https://web.archive.org/web/20110913000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGatekeeper%5D+%5Bof%5D+%5BMalakir%5D) 3 [Kalastria Highborn](https://web.archive.org/web/20110913000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKalastria%5D+%5BHighborn%5D) 4 [Pulse Tracker](https://web.archive.org/web/20110913000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPulse%5D+%5BTracker%5D) 3 [Bloodghast](https://web.archive.org/web/20110913000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBloodghast%5D) 2 [Vampire Nighthawk](https://web.archive.org/web/20110913000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVampire%5D+%5BNighthawk%5D) 2 [Viscera Seer](https://web.archive.org/web/20110913000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BViscera%5D+%5BSeer%5D) 
-
-##### Sorcery (2)
-
-2 [Sign in Blood](https://web.archive.org/web/20110913000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSign%5D+%5Bin%5D+%5BBlood%5D) 
-
-##### Instant (7)
-
-2 [Doom Blade](https://web.archive.org/web/20110913000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDoom%5D+%5BBlade%5D) 3 [Go for the Throat](https://web.archive.org/web/20110913000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGo%5D+%5Bfor%5D+%5Bthe%5D+%5BThroat%5D) 2 [Dismember](https://web.archive.org/web/20110913000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDismember%5D) 
-
-##### Land (24)
-
-24 [Swamp](https://web.archive.org/web/20110913000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 
-
-54 Cards 
-
-##### Black (30)
-
-3 [Vampire Lacerator](https://web.archive.org/web/20110913000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVampire%5D+%5BLacerator%5D) 4 [Gatekeeper of Malakir](https://web.archive.org/web/20110913000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGatekeeper%5D+%5Bof%5D+%5BMalakir%5D) 3 [Kalastria Highborn](https://web.archive.org/web/20110913000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKalastria%5D+%5BHighborn%5D) 4 [Pulse Tracker](https://web.archive.org/web/20110913000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPulse%5D+%5BTracker%5D) 3 [Bloodghast](https://web.archive.org/web/20110913000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBloodghast%5D) 2 [Vampire Nighthawk](https://web.archive.org/web/20110913000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVampire%5D+%5BNighthawk%5D) 2 [Viscera Seer](https://web.archive.org/web/20110913000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BViscera%5D+%5BSeer%5D) 2 [Doom Blade](https://web.archive.org/web/20110913000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDoom%5D+%5BBlade%5D) 3 [Go for the Throat](https://web.archive.org/web/20110913000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGo%5D+%5Bfor%5D+%5Bthe%5D+%5BThroat%5D) 2 [Dismember](https://web.archive.org/web/20110913000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDismember%5D) 2 [Sign in Blood](https://web.archive.org/web/20110913000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSign%5D+%5Bin%5D+%5BBlood%5D) 
-
-##### Colorless (24)
-
-24 [Swamp](https://web.archive.org/web/20110913000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 
-
-54 Cards 
-
-##### 1 (9)
-
-3 [Vampire Lacerator](https://web.archive.org/web/20110913000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVampire%5D+%5BLacerator%5D) 4 [Pulse Tracker](https://web.archive.org/web/20110913000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPulse%5D+%5BTracker%5D) 2 [Viscera Seer](https://web.archive.org/web/20110913000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BViscera%5D+%5BSeer%5D) 
-
-##### 2 (17)
-
-4 [Gatekeeper of Malakir](https://web.archive.org/web/20110913000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGatekeeper%5D+%5Bof%5D+%5BMalakir%5D) 3 [Kalastria Highborn](https://web.archive.org/web/20110913000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKalastria%5D+%5BHighborn%5D) 3 [Bloodghast](https://web.archive.org/web/20110913000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBloodghast%5D) 2 [Doom Blade](https://web.archive.org/web/20110913000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDoom%5D+%5BBlade%5D) 3 [Go for the Throat](https://web.archive.org/web/20110913000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGo%5D+%5Bfor%5D+%5Bthe%5D+%5BThroat%5D) 2 [Sign in Blood](https://web.archive.org/web/20110913000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSign%5D+%5Bin%5D+%5BBlood%5D) 
-
-##### 3 (4)
-
-2 [Vampire Nighthawk](https://web.archive.org/web/20110913000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVampire%5D+%5BNighthawk%5D) 2 [Dismember](https://web.archive.org/web/20110913000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDismember%5D) 
-
-30 Cards 
-
-##### Common (35)
-
-24 [Swamp](https://web.archive.org/web/20110913000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 3 [Vampire Lacerator](https://web.archive.org/web/20110913000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVampire%5D+%5BLacerator%5D) 4 [Pulse Tracker](https://web.archive.org/web/20110913000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPulse%5D+%5BTracker%5D) 2 [Viscera Seer](https://web.archive.org/web/20110913000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BViscera%5D+%5BSeer%5D) 2 [Dismember](https://web.archive.org/web/20110913000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDismember%5D) 
-
-##### Uncommon (9)
-
-4 [Gatekeeper of Malakir](https://web.archive.org/web/20110913000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGatekeeper%5D+%5Bof%5D+%5BMalakir%5D) 2 [Vampire Nighthawk](https://web.archive.org/web/20110913000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVampire%5D+%5BNighthawk%5D) 3 [Go for the Throat](https://web.archive.org/web/20110913000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGo%5D+%5Bfor%5D+%5Bthe%5D+%5BThroat%5D) 
-
-##### Rare (10)
-
-3 [Kalastria Highborn](https://web.archive.org/web/20110913000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKalastria%5D+%5BHighborn%5D) 3 [Bloodghast](https://web.archive.org/web/20110913000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBloodghast%5D) 2 [Doom Blade](https://web.archive.org/web/20110913000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDoom%5D+%5BBlade%5D) 2 [Sign in Blood](https://web.archive.org/web/20110913000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSign%5D+%5Bin%5D+%5BBlood%5D) 
-
-54 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-
-[Deal Another Hand](https://web.archive.org/web/20110913000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Bloodghast)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Kalastria+Highborn)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Bloodghast)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Gatekeeper+of+Malakir)
-
-a:12:{i:0;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:5:"Swamp";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"24";}i:1;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Vampire Lacerator";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";}i:2;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:21:"Gatekeeper of Malakir";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:3;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Kalastria Highborn";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";}i:4;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Pulse Tracker";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:5;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Bloodghast";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";}i:6;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Vampire Nighthawk";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";}i:7;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Viscera Seer";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";}i:8;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Doom Blade";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"2";}i:9;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Go for the Throat";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"3";}i:10;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Dismember";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"2";}i:11;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Sign in Blood";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"2";}} 
+<section class="archive-deck" data-deck id="attack_of_the_vampires">
+<h2>Attack of the Vampires</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (54)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (21)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVampire%5D+%5BLacerator%5D">Vampire Lacerator</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGatekeeper%5D+%5Bof%5D+%5BMalakir%5D">Gatekeeper of Malakir</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKalastria%5D+%5BHighborn%5D">Kalastria Highborn</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPulse%5D+%5BTracker%5D">Pulse Tracker</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBloodghast%5D">Bloodghast</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVampire%5D+%5BNighthawk%5D">Vampire Nighthawk</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BViscera%5D+%5BSeer%5D">Viscera Seer</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (2)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSign%5D+%5Bin%5D+%5BBlood%5D">Sign in Blood</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (7)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDoom%5D+%5BBlade%5D">Doom Blade</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGo%5D+%5Bfor%5D+%5Bthe%5D+%5BThroat%5D">Go for the Throat</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDismember%5D">Dismember</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (24)</h4>
+<ul>
+<li data-quantity="24"><span class="archive-deck-quantity">24</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D">Swamp</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
   
 
@@ -222,81 +185,48 @@ There are little things that can attack well or add value (such as [Pulse Tracke
 
 Furiously flicking an army of darkness onto the table is a great foil to fellows who bring similar decks in red or white, but there are ways to have even more fun.
 
-#### Grand Theft
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (18)
-
-3 [Captivating Vampire](https://web.archive.org/web/20110913000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCaptivating%5D+%5BVampire%5D) 4 [Skeletal Changeling](https://web.archive.org/web/20110913000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkeletal%5D+%5BChangeling%5D) 4 [Vampire Nighthawk](https://web.archive.org/web/20110913000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVampire%5D+%5BNighthawk%5D) 4 [Child of Night](https://web.archive.org/web/20110913000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChild%5D+%5Bof%5D+%5BNight%5D) 3 [Arrogant Bloodlord](https://web.archive.org/web/20110913000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArrogant%5D+%5BBloodlord%5D) 
-
-##### Instant (4)
-
-4 [Death Denied](https://web.archive.org/web/20110913000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeath%5D+%5BDenied%5D) 
-
-##### Artifact (5)
-
-2 [Armillary Sphere](https://web.archive.org/web/20110913000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArmillary%5D+%5BSphere%5D) 3 [Rakdos Signet](https://web.archive.org/web/20110913000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRakdos%5D+%5BSignet%5D) 
-
-##### Land (27)
-
-4 [Dragonskull Summit](https://web.archive.org/web/20110913000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDragonskull%5D+%5BSummit%5D) 4 [Rakdos Carnarium](https://web.archive.org/web/20110913000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRakdos%5D+%5BCarnarium%5D) 5 [Mountain](https://web.archive.org/web/20110913000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 14 [Swamp](https://web.archive.org/web/20110913000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 
-
-54 Cards 
-
-##### Black (22)
-
-3 [Captivating Vampire](https://web.archive.org/web/20110913000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCaptivating%5D+%5BVampire%5D) 4 [Skeletal Changeling](https://web.archive.org/web/20110913000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkeletal%5D+%5BChangeling%5D) 4 [Vampire Nighthawk](https://web.archive.org/web/20110913000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVampire%5D+%5BNighthawk%5D) 4 [Child of Night](https://web.archive.org/web/20110913000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChild%5D+%5Bof%5D+%5BNight%5D) 3 [Arrogant Bloodlord](https://web.archive.org/web/20110913000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArrogant%5D+%5BBloodlord%5D) 4 [Death Denied](https://web.archive.org/web/20110913000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeath%5D+%5BDenied%5D) 
-
-##### Colorless (32)
-
-4 [Dragonskull Summit](https://web.archive.org/web/20110913000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDragonskull%5D+%5BSummit%5D) 4 [Rakdos Carnarium](https://web.archive.org/web/20110913000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRakdos%5D+%5BCarnarium%5D) 5 [Mountain](https://web.archive.org/web/20110913000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 14 [Swamp](https://web.archive.org/web/20110913000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 2 [Armillary Sphere](https://web.archive.org/web/20110913000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArmillary%5D+%5BSphere%5D) 3 [Rakdos Signet](https://web.archive.org/web/20110913000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRakdos%5D+%5BSignet%5D) 
-
-54 Cards 
-
-##### 2 (17)
-
-4 [Skeletal Changeling](https://web.archive.org/web/20110913000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkeletal%5D+%5BChangeling%5D) 4 [Child of Night](https://web.archive.org/web/20110913000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChild%5D+%5Bof%5D+%5BNight%5D) 2 [Armillary Sphere](https://web.archive.org/web/20110913000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArmillary%5D+%5BSphere%5D) 3 [Rakdos Signet](https://web.archive.org/web/20110913000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRakdos%5D+%5BSignet%5D) 4 [Death Denied](https://web.archive.org/web/20110913000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeath%5D+%5BDenied%5D) 
-
-##### 3 (10)
-
-3 [Captivating Vampire](https://web.archive.org/web/20110913000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCaptivating%5D+%5BVampire%5D) 4 [Vampire Nighthawk](https://web.archive.org/web/20110913000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVampire%5D+%5BNighthawk%5D) 3 [Arrogant Bloodlord](https://web.archive.org/web/20110913000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArrogant%5D+%5BBloodlord%5D) 
-
-27 Cards 
-
-##### Common (37)
-
-4 [Rakdos Carnarium](https://web.archive.org/web/20110913000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRakdos%5D+%5BCarnarium%5D) 5 [Mountain](https://web.archive.org/web/20110913000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 14 [Swamp](https://web.archive.org/web/20110913000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 4 [Skeletal Changeling](https://web.archive.org/web/20110913000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkeletal%5D+%5BChangeling%5D) 4 [Child of Night](https://web.archive.org/web/20110913000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChild%5D+%5Bof%5D+%5BNight%5D) 2 [Armillary Sphere](https://web.archive.org/web/20110913000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArmillary%5D+%5BSphere%5D) 4 [Death Denied](https://web.archive.org/web/20110913000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeath%5D+%5BDenied%5D) 
-
-##### Uncommon (10)
-
-4 [Vampire Nighthawk](https://web.archive.org/web/20110913000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVampire%5D+%5BNighthawk%5D) 3 [Arrogant Bloodlord](https://web.archive.org/web/20110913000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArrogant%5D+%5BBloodlord%5D) 3 [Rakdos Signet](https://web.archive.org/web/20110913000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRakdos%5D+%5BSignet%5D) 
-
-##### Rare (7)
-
-4 [Dragonskull Summit](https://web.archive.org/web/20110913000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDragonskull%5D+%5BSummit%5D) 3 [Captivating Vampire](https://web.archive.org/web/20110913000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCaptivating%5D+%5BVampire%5D) 
-
-54 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Dragonskull+Summit)
-
-[Deal Another Hand](https://web.archive.org/web/20110913000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Death+Denied)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Death+Denied)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Rakdos+Carnarium)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Child+of+Night)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-
-a:12:{i:0;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Dragonskull Summit";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";}i:1;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Rakdos Carnarium";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";}i:2;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Mountain";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"5";}i:3;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:5:"Swamp";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"14";}i:4;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Captivating Vampire";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";}i:5;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Skeletal Changeling";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:6;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Vampire Nighthawk";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:7;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Child of Night";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:8;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Arrogant Bloodlord";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";}i:9;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Armillary Sphere";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"2";}i:10;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Rakdos Signet";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"3";}i:11;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Death Denied";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";}} 
+<section class="archive-deck" data-deck id="grand_theft">
+<h2>Grand Theft</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (54)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (18)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCaptivating%5D+%5BVampire%5D">Captivating Vampire</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkeletal%5D+%5BChangeling%5D">Skeletal Changeling</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVampire%5D+%5BNighthawk%5D">Vampire Nighthawk</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChild%5D+%5Bof%5D+%5BNight%5D">Child of Night</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArrogant%5D+%5BBloodlord%5D">Arrogant Bloodlord</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeath%5D+%5BDenied%5D">Death Denied</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (5)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArmillary%5D+%5BSphere%5D">Armillary Sphere</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRakdos%5D+%5BSignet%5D">Rakdos Signet</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (27)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDragonskull%5D+%5BSummit%5D">Dragonskull Summit</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRakdos%5D+%5BCarnarium%5D">Rakdos Carnarium</a></li>
+<li data-quantity="5"><span class="archive-deck-quantity">5</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D">Mountain</a></li>
+<li data-quantity="14"><span class="archive-deck-quantity">14</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D">Swamp</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
   
 
@@ -318,105 +248,71 @@ But there is one spell that can really push things into overdrive: [Conspiracy](
 
   
 
-#### The Masquerade
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (16)
-
-1 [Rhys the Redeemed](https://web.archive.org/web/20110913000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRhys%5D+%5Bthe%5D+%5BRedeemed%5D) 1 [Nest Invader](https://web.archive.org/web/20110913000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNest%5D+%5BInvader%5D) 1 [Kozilek's Predator](https://web.archive.org/web/20110913000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKozilek%5D+%5BPredator%5D) 1 [Sengir Autocrat](https://web.archive.org/web/20110913000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSengir%5D+%5BAutocrat%5D) 1 [Ant Queen](https://web.archive.org/web/20110913000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAnt%5D+%5BQueen%5D) 1 [Creakwood Liege](https://web.archive.org/web/20110913000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCreakwood%5D+%5BLiege%5D) 1 [Deranged Hermit](https://web.archive.org/web/20110913000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeranged%5D+%5BHermit%5D) 1 [Yavimaya Elder](https://web.archive.org/web/20110913000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BYavimaya%5D+%5BElder%5D) 1 [Sylvan Ranger](https://web.archive.org/web/20110913000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSylvan%5D+%5BRanger%5D) 1 [Borderland Ranger](https://web.archive.org/web/20110913000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBorderland%5D+%5BRanger%5D) 1 [Civic Wayfinder](https://web.archive.org/web/20110913000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCivic%5D+%5BWayfinder%5D) 1 [Viscera Seer](https://web.archive.org/web/20110913000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BViscera%5D+%5BSeer%5D) 1 [Dripping-Tongue Zubera](https://web.archive.org/web/20110913000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDripping-Tongue%5D+%5BZubera%5D) 1 [Mitotic Slime](https://web.archive.org/web/20110913000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMitotic%5D+%5BSlime%5D) 1 [Sakura-Tribe Elder](https://web.archive.org/web/20110913000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSakura-Tribe%5D+%5BElder%5D) 1 [Symbiotic Elf](https://web.archive.org/web/20110913000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSymbiotic%5D+%5BElf%5D) 
-
-##### Sorcery (7)
-
-1 [Bestial Menace](https://web.archive.org/web/20110913000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBestial%5D+%5BMenace%5D) 1 [Chatter of the Squirrel](https://web.archive.org/web/20110913000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChatter%5D+%5Bof%5D+%5Bthe%5D+%5BSquirrel%5D) 1 [Growth Spasm](https://web.archive.org/web/20110913000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrowth%5D+%5BSpasm%5D) 1 [Warren Weirding](https://web.archive.org/web/20110913000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWarren%5D+%5BWeirding%5D) 1 [Rampant Growth](https://web.archive.org/web/20110913000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRampant%5D+%5BGrowth%5D) 1 [Cultivate](https://web.archive.org/web/20110913000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCultivate%5D) 1 [Kodama's Reach](https://web.archive.org/web/20110913000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKodama%5D+%5BReach%5D) 
-
-##### Instant (2)
-
-1 [Go for the Throat](https://web.archive.org/web/20110913000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGo%5D+%5Bfor%5D+%5Bthe%5D+%5BThroat%5D) 1 [Dismember](https://web.archive.org/web/20110913000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDismember%5D) 
-
-##### Enchantment (6)
-
-4 [Conspiracy](https://web.archive.org/web/20110913000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BConspiracy%5D) 1 [Awakening Zone](https://web.archive.org/web/20110913000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAwakening%5D+%5BZone%5D) 1 [Necrogenesis](https://web.archive.org/web/20110913000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNecrogenesis%5D) 
-
-##### Land (21)
-
-13 [Forest](https://web.archive.org/web/20110913000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 8 [Swamp](https://web.archive.org/web/20110913000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 
-
-52 Cards 
-
-##### Black (9)
-
-1 [Sengir Autocrat](https://web.archive.org/web/20110913000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSengir%5D+%5BAutocrat%5D) 1 [Viscera Seer](https://web.archive.org/web/20110913000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BViscera%5D+%5BSeer%5D) 4 [Conspiracy](https://web.archive.org/web/20110913000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BConspiracy%5D) 1 [Warren Weirding](https://web.archive.org/web/20110913000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWarren%5D+%5BWeirding%5D) 1 [Go for the Throat](https://web.archive.org/web/20110913000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGo%5D+%5Bfor%5D+%5Bthe%5D+%5BThroat%5D) 1 [Dismember](https://web.archive.org/web/20110913000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDismember%5D) 
-
-##### Green (19)
-
-1 [Nest Invader](https://web.archive.org/web/20110913000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNest%5D+%5BInvader%5D) 1 [Kozilek's Predator](https://web.archive.org/web/20110913000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKozilek%5D+%5BPredator%5D) 1 [Ant Queen](https://web.archive.org/web/20110913000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAnt%5D+%5BQueen%5D) 1 [Deranged Hermit](https://web.archive.org/web/20110913000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeranged%5D+%5BHermit%5D) 1 [Yavimaya Elder](https://web.archive.org/web/20110913000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BYavimaya%5D+%5BElder%5D) 1 [Sylvan Ranger](https://web.archive.org/web/20110913000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSylvan%5D+%5BRanger%5D) 1 [Borderland Ranger](https://web.archive.org/web/20110913000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBorderland%5D+%5BRanger%5D) 1 [Civic Wayfinder](https://web.archive.org/web/20110913000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCivic%5D+%5BWayfinder%5D) 1 [Dripping-Tongue Zubera](https://web.archive.org/web/20110913000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDripping-Tongue%5D+%5BZubera%5D) 1 [Mitotic Slime](https://web.archive.org/web/20110913000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMitotic%5D+%5BSlime%5D) 1 [Sakura-Tribe Elder](https://web.archive.org/web/20110913000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSakura-Tribe%5D+%5BElder%5D) 1 [Symbiotic Elf](https://web.archive.org/web/20110913000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSymbiotic%5D+%5BElf%5D) 1 [Awakening Zone](https://web.archive.org/web/20110913000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAwakening%5D+%5BZone%5D) 1 [Bestial Menace](https://web.archive.org/web/20110913000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBestial%5D+%5BMenace%5D) 1 [Chatter of the Squirrel](https://web.archive.org/web/20110913000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChatter%5D+%5Bof%5D+%5Bthe%5D+%5BSquirrel%5D) 1 [Growth Spasm](https://web.archive.org/web/20110913000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrowth%5D+%5BSpasm%5D) 1 [Rampant Growth](https://web.archive.org/web/20110913000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRampant%5D+%5BGrowth%5D) 1 [Cultivate](https://web.archive.org/web/20110913000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCultivate%5D) 1 [Kodama's Reach](https://web.archive.org/web/20110913000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKodama%5D+%5BReach%5D) 
-
-##### Multi colored (3)
-
-1 [Rhys the Redeemed](https://web.archive.org/web/20110913000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRhys%5D+%5Bthe%5D+%5BRedeemed%5D) 1 [Creakwood Liege](https://web.archive.org/web/20110913000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCreakwood%5D+%5BLiege%5D) 1 [Necrogenesis](https://web.archive.org/web/20110913000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNecrogenesis%5D) 
-
-##### Colorless (21)
-
-13 [Forest](https://web.archive.org/web/20110913000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 8 [Swamp](https://web.archive.org/web/20110913000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 
-
-52 Cards 
-
-##### 1 (3)
-
-1 [Rhys the Redeemed](https://web.archive.org/web/20110913000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRhys%5D+%5Bthe%5D+%5BRedeemed%5D) 1 [Viscera Seer](https://web.archive.org/web/20110913000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BViscera%5D+%5BSeer%5D) 1 [Chatter of the Squirrel](https://web.archive.org/web/20110913000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChatter%5D+%5Bof%5D+%5Bthe%5D+%5BSquirrel%5D) 
-
-##### 2 (8)
-
-1 [Nest Invader](https://web.archive.org/web/20110913000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNest%5D+%5BInvader%5D) 1 [Sylvan Ranger](https://web.archive.org/web/20110913000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSylvan%5D+%5BRanger%5D) 1 [Dripping-Tongue Zubera](https://web.archive.org/web/20110913000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDripping-Tongue%5D+%5BZubera%5D) 1 [Sakura-Tribe Elder](https://web.archive.org/web/20110913000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSakura-Tribe%5D+%5BElder%5D) 1 [Necrogenesis](https://web.archive.org/web/20110913000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNecrogenesis%5D) 1 [Warren Weirding](https://web.archive.org/web/20110913000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWarren%5D+%5BWeirding%5D) 1 [Go for the Throat](https://web.archive.org/web/20110913000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGo%5D+%5Bfor%5D+%5Bthe%5D+%5BThroat%5D) 1 [Rampant Growth](https://web.archive.org/web/20110913000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRampant%5D+%5BGrowth%5D) 
-
-##### 3 (8)
-
-1 [Yavimaya Elder](https://web.archive.org/web/20110913000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BYavimaya%5D+%5BElder%5D) 1 [Borderland Ranger](https://web.archive.org/web/20110913000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBorderland%5D+%5BRanger%5D) 1 [Civic Wayfinder](https://web.archive.org/web/20110913000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCivic%5D+%5BWayfinder%5D) 1 [Awakening Zone](https://web.archive.org/web/20110913000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAwakening%5D+%5BZone%5D) 1 [Growth Spasm](https://web.archive.org/web/20110913000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrowth%5D+%5BSpasm%5D) 1 [Dismember](https://web.archive.org/web/20110913000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDismember%5D) 1 [Cultivate](https://web.archive.org/web/20110913000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCultivate%5D) 1 [Kodama's Reach](https://web.archive.org/web/20110913000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKodama%5D+%5BReach%5D) 
-
-##### 4 (4)
-
-1 [Kozilek's Predator](https://web.archive.org/web/20110913000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKozilek%5D+%5BPredator%5D) 1 [Sengir Autocrat](https://web.archive.org/web/20110913000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSengir%5D+%5BAutocrat%5D) 1 [Creakwood Liege](https://web.archive.org/web/20110913000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCreakwood%5D+%5BLiege%5D) 1 [Symbiotic Elf](https://web.archive.org/web/20110913000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSymbiotic%5D+%5BElf%5D) 
-
-##### 5 (8)
-
-1 [Ant Queen](https://web.archive.org/web/20110913000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAnt%5D+%5BQueen%5D) 1 [Deranged Hermit](https://web.archive.org/web/20110913000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeranged%5D+%5BHermit%5D) 1 [Mitotic Slime](https://web.archive.org/web/20110913000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMitotic%5D+%5BSlime%5D) 4 [Conspiracy](https://web.archive.org/web/20110913000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BConspiracy%5D) 1 [Bestial Menace](https://web.archive.org/web/20110913000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBestial%5D+%5BMenace%5D) 
-
-31 Cards 
-
-##### Common (42)
-
-13 [Forest](https://web.archive.org/web/20110913000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 8 [Swamp](https://web.archive.org/web/20110913000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 1 [Nest Invader](https://web.archive.org/web/20110913000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNest%5D+%5BInvader%5D) 1 [Kozilek's Predator](https://web.archive.org/web/20110913000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKozilek%5D+%5BPredator%5D) 1 [Sengir Autocrat](https://web.archive.org/web/20110913000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSengir%5D+%5BAutocrat%5D) 1 [Yavimaya Elder](https://web.archive.org/web/20110913000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BYavimaya%5D+%5BElder%5D) 1 [Sylvan Ranger](https://web.archive.org/web/20110913000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSylvan%5D+%5BRanger%5D) 1 [Borderland Ranger](https://web.archive.org/web/20110913000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBorderland%5D+%5BRanger%5D) 1 [Civic Wayfinder](https://web.archive.org/web/20110913000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCivic%5D+%5BWayfinder%5D) 1 [Viscera Seer](https://web.archive.org/web/20110913000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BViscera%5D+%5BSeer%5D) 1 [Dripping-Tongue Zubera](https://web.archive.org/web/20110913000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDripping-Tongue%5D+%5BZubera%5D) 1 [Sakura-Tribe Elder](https://web.archive.org/web/20110913000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSakura-Tribe%5D+%5BElder%5D) 1 [Symbiotic Elf](https://web.archive.org/web/20110913000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSymbiotic%5D+%5BElf%5D) 4 [Conspiracy](https://web.archive.org/web/20110913000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BConspiracy%5D) 1 [Chatter of the Squirrel](https://web.archive.org/web/20110913000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChatter%5D+%5Bof%5D+%5Bthe%5D+%5BSquirrel%5D) 1 [Growth Spasm](https://web.archive.org/web/20110913000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrowth%5D+%5BSpasm%5D) 1 [Warren Weirding](https://web.archive.org/web/20110913000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWarren%5D+%5BWeirding%5D) 1 [Dismember](https://web.archive.org/web/20110913000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDismember%5D) 1 [Rampant Growth](https://web.archive.org/web/20110913000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRampant%5D+%5BGrowth%5D) 1 [Kodama's Reach](https://web.archive.org/web/20110913000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKodama%5D+%5BReach%5D) 
-
-##### Uncommon (4)
-
-1 [Bestial Menace](https://web.archive.org/web/20110913000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBestial%5D+%5BMenace%5D) 1 [Necrogenesis](https://web.archive.org/web/20110913000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNecrogenesis%5D) 1 [Go for the Throat](https://web.archive.org/web/20110913000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGo%5D+%5Bfor%5D+%5Bthe%5D+%5BThroat%5D) 1 [Cultivate](https://web.archive.org/web/20110913000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCultivate%5D) 
-
-##### Rare (6)
-
-1 [Rhys the Redeemed](https://web.archive.org/web/20110913000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRhys%5D+%5Bthe%5D+%5BRedeemed%5D) 1 [Ant Queen](https://web.archive.org/web/20110913000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAnt%5D+%5BQueen%5D) 1 [Creakwood Liege](https://web.archive.org/web/20110913000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCreakwood%5D+%5BLiege%5D) 1 [Deranged Hermit](https://web.archive.org/web/20110913000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeranged%5D+%5BHermit%5D) 1 [Mitotic Slime](https://web.archive.org/web/20110913000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMitotic%5D+%5BSlime%5D) 1 [Awakening Zone](https://web.archive.org/web/20110913000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAwakening%5D+%5BZone%5D) 
-
-52 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-
-[Deal Another Hand](https://web.archive.org/web/20110913000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Nest+Invader)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Creakwood+Liege)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Sakura-Tribe+Elder)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-
-a:30:{i:0;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Forest";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"13";}i:1;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:5:"Swamp";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"8";}i:2;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Rhys the Redeemed";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:3;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Nest Invader";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:4;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Kozilek's Predator";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:5;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Sengir Autocrat";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:6;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Ant Queen";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:7;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Creakwood Liege";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:8;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Deranged Hermit";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:9;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Yavimaya Elder";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:10;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Sylvan Ranger";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:11;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Borderland Ranger";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:12;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Civic Wayfinder";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:13;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Viscera Seer";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:14;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:22:"Dripping-Tongue Zubera";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:15;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Mitotic Slime";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:16;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Sakura-Tribe Elder";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:17;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Symbiotic Elf";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:18;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Conspiracy";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"4";}i:19;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Awakening Zone";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"1";}i:20;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Bestial Menace";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";}i:21;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:23:"Chatter of the Squirrel";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";}i:22;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Growth Spasm";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";}i:23;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Necrogenesis";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"1";}i:24;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Warren Weirding";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";}i:25;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Go for the Throat";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";}i:26;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Dismember";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";}i:27;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Rampant Growth";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";}i:28;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Cultivate";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";}i:29;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Kodama's Reach";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";}} 
+<section class="archive-deck" data-deck id="the_masquerade">
+<h2>The Masquerade</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (52)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (16)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRhys%5D+%5Bthe%5D+%5BRedeemed%5D">Rhys the Redeemed</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNest%5D+%5BInvader%5D">Nest Invader</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKozilek%5D+%5BPredator%5D">Kozilek's Predator</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSengir%5D+%5BAutocrat%5D">Sengir Autocrat</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAnt%5D+%5BQueen%5D">Ant Queen</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCreakwood%5D+%5BLiege%5D">Creakwood Liege</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeranged%5D+%5BHermit%5D">Deranged Hermit</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BYavimaya%5D+%5BElder%5D">Yavimaya Elder</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSylvan%5D+%5BRanger%5D">Sylvan Ranger</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBorderland%5D+%5BRanger%5D">Borderland Ranger</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCivic%5D+%5BWayfinder%5D">Civic Wayfinder</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BViscera%5D+%5BSeer%5D">Viscera Seer</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDripping-Tongue%5D+%5BZubera%5D">Dripping-Tongue Zubera</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMitotic%5D+%5BSlime%5D">Mitotic Slime</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSakura-Tribe%5D+%5BElder%5D">Sakura-Tribe Elder</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSymbiotic%5D+%5BElf%5D">Symbiotic Elf</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (7)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBestial%5D+%5BMenace%5D">Bestial Menace</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChatter%5D+%5Bof%5D+%5Bthe%5D+%5BSquirrel%5D">Chatter of the Squirrel</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrowth%5D+%5BSpasm%5D">Growth Spasm</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWarren%5D+%5BWeirding%5D">Warren Weirding</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRampant%5D+%5BGrowth%5D">Rampant Growth</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCultivate%5D">Cultivate</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKodama%5D+%5BReach%5D">Kodama's Reach</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (2)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGo%5D+%5Bfor%5D+%5Bthe%5D+%5BThroat%5D">Go for the Throat</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDismember%5D">Dismember</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (6)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BConspiracy%5D">Conspiracy</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAwakening%5D+%5BZone%5D">Awakening Zone</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNecrogenesis%5D">Necrogenesis</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (21)</h4>
+<ul>
+<li data-quantity="13"><span class="archive-deck-quantity">13</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D">Forest</a></li>
+<li data-quantity="8"><span class="archive-deck-quantity">8</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D">Swamp</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
   
 

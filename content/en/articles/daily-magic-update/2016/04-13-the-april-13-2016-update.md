@@ -145,88 +145,50 @@ The new addition is [Relentless Dead](https://web.archive.org/web/20160413000000
 
 The deck most often tries to deliver its finishing blow with a [Whirler Rogue](https://web.archive.org/web/20160413000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Whirler+Rogue) making [Nantuko Husk](https://web.archive.org/web/20160413000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nantuko+Husk) unblockable and throwing a ton of damage at the opponent—Rogue and Husk together are already 8 damage on their own. This list managed to take Scott McNamera to 3rd place at a StarCityGames.com Invitational Qualifier. Could we see more at [Pro Tour *Shadows over Innistrad*](/en/articles/event-coverage/undated/pro-tour-shadows-over-innistrad-event-information) in just a week and a half?
 
-#### Scott McNamera's Blue-Black Aristocrats
-
-##### 
-
- ![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (36)
-
-4 [Relentless Dead](https://web.archive.org/web/20160413000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRelentless%5D+%5BDead%5D) 4 [Zulaport Cutthroat](https://web.archive.org/web/20160413000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BZulaport%5D+%5BCutthroat%5D) 4 [Hangarback Walker](https://web.archive.org/web/20160413000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHangarback%5D+%5BWalker%5D) 4 [Whirler Rogue](https://web.archive.org/web/20160413000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWhirler%5D+%5BRogue%5D) 4 [Liliana, Heretical Healer](https://web.archive.org/web/20160413000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLiliana,%5D+%5BHeretical%5D+%5BHealer%5D) 4 [Palace Familiar](https://web.archive.org/web/20160413000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPalace%5D+%5BFamiliar%5D) 4 [Sidisi's Faithful](https://web.archive.org/web/20160413000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSidisi%5D+%5BFaithful%5D) 4 [Fleshbag Marauder](https://web.archive.org/web/20160413000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFleshbag%5D+%5BMarauder%5D) 4 [Nantuko Husk](https://web.archive.org/web/20160413000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNantuko%5D+%5BHusk%5D) 
-
-##### Land (24)
-
-3 [Westvale Abbey](https://web.archive.org/web/20160413000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWestvale%5D+%5BAbbey%5D) 4 [Choked Estuary](https://web.archive.org/web/20160413000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChoked%5D+%5BEstuary%5D) 4 [Sunken Hollow](https://web.archive.org/web/20160413000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSunken%5D+%5BHollow%5D) 5 [Island](https://web.archive.org/web/20160413000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 8 [Swamp](https://web.archive.org/web/20160413000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 
-
-60 Cards 
-
-##### Sideboard (15)
-
-2 [Mindwrack Demon](https://web.archive.org/web/20160413000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMindwrack%5D+%5BDemon%5D) 2 [Kalitas, Traitor of Ghet](https://web.archive.org/web/20160413000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKalitas,%5D+%5BTraitor%5D+%5Bof%5D+%5BGhet%5D) 2 [Minister of Pain](https://web.archive.org/web/20160413000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMinister%5D+%5Bof%5D+%5BPain%5D) 3 [Ultimate Price](https://web.archive.org/web/20160413000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUltimate%5D+%5BPrice%5D) 2 [Dispel](https://web.archive.org/web/20160413000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDispel%5D) 4 [Duress](https://web.archive.org/web/20160413000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDuress%5D) 
-
-##### Blue (14)
-
-4 [Whirler Rogue](https://web.archive.org/web/20160413000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWhirler%5D+%5BRogue%5D) 4 [Palace Familiar](https://web.archive.org/web/20160413000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPalace%5D+%5BFamiliar%5D) 4 [Sidisi's Faithful](https://web.archive.org/web/20160413000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSidisi%5D+%5BFaithful%5D) 2 [Dispel](https://web.archive.org/web/20160413000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDispel%5D) 
-
-##### Black (33)
-
-4 [Relentless Dead](https://web.archive.org/web/20160413000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRelentless%5D+%5BDead%5D) 4 [Zulaport Cutthroat](https://web.archive.org/web/20160413000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BZulaport%5D+%5BCutthroat%5D) 4 [Liliana, Heretical Healer](https://web.archive.org/web/20160413000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLiliana,%5D+%5BHeretical%5D+%5BHealer%5D) 4 [Fleshbag Marauder](https://web.archive.org/web/20160413000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFleshbag%5D+%5BMarauder%5D) 4 [Nantuko Husk](https://web.archive.org/web/20160413000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNantuko%5D+%5BHusk%5D) 2 [Mindwrack Demon](https://web.archive.org/web/20160413000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMindwrack%5D+%5BDemon%5D) 2 [Kalitas, Traitor of Ghet](https://web.archive.org/web/20160413000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKalitas,%5D+%5BTraitor%5D+%5Bof%5D+%5BGhet%5D) 2 [Minister of Pain](https://web.archive.org/web/20160413000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMinister%5D+%5Bof%5D+%5BPain%5D) 3 [Ultimate Price](https://web.archive.org/web/20160413000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUltimate%5D+%5BPrice%5D) 4 [Duress](https://web.archive.org/web/20160413000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDuress%5D) 
-
-##### Colorless (28)
-
-3 [Westvale Abbey](https://web.archive.org/web/20160413000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWestvale%5D+%5BAbbey%5D) 4 [Choked Estuary](https://web.archive.org/web/20160413000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChoked%5D+%5BEstuary%5D) 4 [Sunken Hollow](https://web.archive.org/web/20160413000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSunken%5D+%5BHollow%5D) 4 [Hangarback Walker](https://web.archive.org/web/20160413000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHangarback%5D+%5BWalker%5D) 5 [Island](https://web.archive.org/web/20160413000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 8 [Swamp](https://web.archive.org/web/20160413000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 
-
-75 Cards 
-
-##### 1 (10)
-
-4 [Sidisi's Faithful](https://web.archive.org/web/20160413000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSidisi%5D+%5BFaithful%5D) 2 [Dispel](https://web.archive.org/web/20160413000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDispel%5D) 4 [Duress](https://web.archive.org/web/20160413000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDuress%5D) 
-
-##### 2 (15)
-
-4 [Relentless Dead](https://web.archive.org/web/20160413000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRelentless%5D+%5BDead%5D) 4 [Zulaport Cutthroat](https://web.archive.org/web/20160413000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BZulaport%5D+%5BCutthroat%5D) 4 [Palace Familiar](https://web.archive.org/web/20160413000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPalace%5D+%5BFamiliar%5D) 3 [Ultimate Price](https://web.archive.org/web/20160413000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUltimate%5D+%5BPrice%5D) 
-
-##### 3 (14)
-
-4 [Liliana, Heretical Healer](https://web.archive.org/web/20160413000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLiliana,%5D+%5BHeretical%5D+%5BHealer%5D) 4 [Fleshbag Marauder](https://web.archive.org/web/20160413000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFleshbag%5D+%5BMarauder%5D) 4 [Nantuko Husk](https://web.archive.org/web/20160413000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNantuko%5D+%5BHusk%5D) 2 [Minister of Pain](https://web.archive.org/web/20160413000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMinister%5D+%5Bof%5D+%5BPain%5D) 
-
-##### 4 (8)
-
-4 [Whirler Rogue](https://web.archive.org/web/20160413000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWhirler%5D+%5BRogue%5D) 2 [Mindwrack Demon](https://web.archive.org/web/20160413000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMindwrack%5D+%5BDemon%5D) 2 [Kalitas, Traitor of Ghet](https://web.archive.org/web/20160413000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKalitas,%5D+%5BTraitor%5D+%5Bof%5D+%5BGhet%5D) 
-
-47 Cards 
-
-##### Common (31)
-
-4 [Palace Familiar](https://web.archive.org/web/20160413000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPalace%5D+%5BFamiliar%5D) 4 [Sidisi's Faithful](https://web.archive.org/web/20160413000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSidisi%5D+%5BFaithful%5D) 4 [Nantuko Husk](https://web.archive.org/web/20160413000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNantuko%5D+%5BHusk%5D) 5 [Island](https://web.archive.org/web/20160413000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 8 [Swamp](https://web.archive.org/web/20160413000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 2 [Dispel](https://web.archive.org/web/20160413000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDispel%5D) 4 [Duress](https://web.archive.org/web/20160413000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDuress%5D) 
-
-##### Uncommon (17)
-
-4 [Zulaport Cutthroat](https://web.archive.org/web/20160413000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BZulaport%5D+%5BCutthroat%5D) 4 [Whirler Rogue](https://web.archive.org/web/20160413000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWhirler%5D+%5BRogue%5D) 4 [Fleshbag Marauder](https://web.archive.org/web/20160413000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFleshbag%5D+%5BMarauder%5D) 2 [Minister of Pain](https://web.archive.org/web/20160413000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMinister%5D+%5Bof%5D+%5BPain%5D) 3 [Ultimate Price](https://web.archive.org/web/20160413000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUltimate%5D+%5BPrice%5D) 
-
-##### Rare (11)
-
-3 [Westvale Abbey](https://web.archive.org/web/20160413000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWestvale%5D+%5BAbbey%5D) 4 [Choked Estuary](https://web.archive.org/web/20160413000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChoked%5D+%5BEstuary%5D) 4 [Hangarback Walker](https://web.archive.org/web/20160413000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHangarback%5D+%5BWalker%5D) 
-
-##### Mythic (16)
-
-4 [Relentless Dead](https://web.archive.org/web/20160413000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRelentless%5D+%5BDead%5D) 4 [Sunken Hollow](https://web.archive.org/web/20160413000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSunken%5D+%5BHollow%5D) 4 [Liliana, Heretical Healer](https://web.archive.org/web/20160413000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLiliana,%5D+%5BHeretical%5D+%5BHealer%5D) 2 [Mindwrack Demon](https://web.archive.org/web/20160413000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMindwrack%5D+%5BDemon%5D) 2 [Kalitas, Traitor of Ghet](https://web.archive.org/web/20160413000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKalitas,%5D+%5BTraitor%5D+%5Bof%5D+%5BGhet%5D) 
-
-75 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Relentless+Dead)
-
-[Deal Another Hand](https://web.archive.org/web/20160413000000/http://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Hangarback+Walker)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Whirler+Rogue)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Palace+Familiar)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Zulaport+Cutthroat)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Fleshbag+Marauder)
+<section class="archive-deck" data-deck id="scott_mcnameras_blue-black_aristocrats">
+<h2>Scott McNamera's Blue-Black Aristocrats</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (36)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRelentless%5D+%5BDead%5D">Relentless Dead</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BZulaport%5D+%5BCutthroat%5D">Zulaport Cutthroat</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHangarback%5D+%5BWalker%5D">Hangarback Walker</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWhirler%5D+%5BRogue%5D">Whirler Rogue</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLiliana,%5D+%5BHeretical%5D+%5BHealer%5D">Liliana, Heretical Healer</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPalace%5D+%5BFamiliar%5D">Palace Familiar</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSidisi%5D+%5BFaithful%5D">Sidisi's Faithful</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFleshbag%5D+%5BMarauder%5D">Fleshbag Marauder</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNantuko%5D+%5BHusk%5D">Nantuko Husk</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (24)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWestvale%5D+%5BAbbey%5D">Westvale Abbey</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChoked%5D+%5BEstuary%5D">Choked Estuary</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSunken%5D+%5BHollow%5D">Sunken Hollow</a></li>
+<li data-quantity="5"><span class="archive-deck-quantity">5</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D">Island</a></li>
+<li data-quantity="8"><span class="archive-deck-quantity">8</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D">Swamp</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (15)</h3>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMindwrack%5D+%5BDemon%5D">Mindwrack Demon</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKalitas,%5D+%5BTraitor%5D+%5Bof%5D+%5BGhet%5D">Kalitas, Traitor of Ghet</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMinister%5D+%5Bof%5D+%5BPain%5D">Minister of Pain</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUltimate%5D+%5BPrice%5D">Ultimate Price</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDispel%5D">Dispel</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDuress%5D">Duress</a></li>
+</ul>
+</div>
+</div>
+</div>
+</section>

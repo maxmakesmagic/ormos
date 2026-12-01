@@ -321,18 +321,42 @@ Without further ado, here are the decks from the challenge that I'd like to disc
 
 ### [Deck #1: Hostility Burn Control (Guardian Phoenix, 18.3 Tickets)](http://forums.gleemax.com/showpost.php?p=14445090&postcount=11)
 
-Guardian Phoenix's Hostility Burn Control 
-
-[![View a sample hand of this deck](https://i.ormos.uk/b4/b1/b4b1cd4db83413dd60cb392a5774d1cb699cdbad1c855057956f91e70ab413bc.png)](https://web.archive.org/web/20090604162057/https://www.wizards.com/magic/samplehand.asp?x=mtgcom/daily/bb142&decknum=1) 
-
-[![Download a .dek file for use in Magic Online](https://i.ormos.uk/7d/67/7d67a37edff07800cb466fa53a1880fe4f5a9f5af21d4a85210e22956ee20ec0.png)](https://web.archive.org/web/20071212000000/http://www.wizards.com/magic/mtgcomdailybb142x1.dek?x=mtgcom/daily/bb142&decknum=1) 
-
-  
- 
-
-<table>&#10;          <tbody><tr>&#10;            <td colspan="2">&#10;              <p>Main Deck</p>&#10;              <p>60 cards&#10;									</p>&#10;            </td>&#10;            <td>&#10;          </td></tr>&#10;          <tr>&#10;            <td>24 &#10;&#10;		<a>Mountain</a><br><hr>24 lands<br><br>4 &#10;&#10;		<a>Hostility</a><br><hr>4 creatures<br><br></td>&#10;            <td>4 &#10;&#10;		<a>Beacon of Destruction</a><br>4 &#10;&#10;		<a>Disintegrate</a><br>4 &#10;&#10;		<a>Gauntlet of Power</a><br>4 &#10;&#10;		<a>Incendiary Command</a><br>4 &#10;&#10;		<a>Incinerate</a><br>4 &#10;&#10;		<a>Lash Out</a><br>4 &#10;&#10;		<a>Mind Stone</a><br>4 &#10;&#10;		<a>Sulfurous Blast</a><br><hr>32 other spells<br><br></td>&#10;            <td>&#10;              <div>&#10;                &#10;              </div>&#10;            </td>&#10;          </tr>&#10;        </tbody></table>
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&multiverseid=10100000&type=card) 
+<section class="archive-deck" data-deck>
+<h2>Guardian Phoenix's Hostility Burn Control</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>24 lands</h4>
+<ul>
+<li data-quantity="24"><span class="archive-deck-quantity">24</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Mountain">Mountain</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>4 creatures</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Hostility">Hostility</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>32 other spells</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Beacon+of+Destruction">Beacon of Destruction</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Disintegrate">Disintegrate</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Gauntlet+of+Power">Gauntlet of Power</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Incendiary+Command">Incendiary Command</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Incinerate">Incinerate</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Lash+Out">Lash Out</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Mind+Stone">Mind Stone</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Sulfurous+Blast">Sulfurous Blast</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+<p><a href="http://www.wizards.com/magic/mtgcomdailybb142x1.dek?x=mtgcom/daily/bb142&amp;decknum=1">Download Magic Online deck</a></p>
+</section>
 
   
  
@@ -347,18 +371,45 @@ Ben Says: I intentionally did not include mass-removal spells that only hit crea
 
 ### [Deck #2: Suspend Antics (SparkElemental FTW, 25.5 tickets)](http://forums.gleemax.com/showpost.php?p=14445345&postcount=18)
 
-SparkELemental FTW's Suspend Antics 
-
-[![View a sample hand of this deck](https://i.ormos.uk/b4/b1/b4b1cd4db83413dd60cb392a5774d1cb699cdbad1c855057956f91e70ab413bc.png)](https://web.archive.org/web/20090604162107/https://www.wizards.com/magic/samplehand.asp?x=mtgcom/daily/bb142&decknum=2) 
-
-[![Download a .dek file for use in Magic Online](https://i.ormos.uk/7d/67/7d67a37edff07800cb466fa53a1880fe4f5a9f5af21d4a85210e22956ee20ec0.png)](https://web.archive.org/web/20071212000000/http://www.wizards.com/magic/mtgcomdailybb142x2.dek?x=mtgcom/daily/bb142&decknum=2) 
-
-  
- 
-
-<table>&#10;          <tbody><tr>&#10;            <td colspan="2">&#10;              <p>Main Deck</p>&#10;              <p>60 cards&#10;									</p>&#10;            </td>&#10;            <td>&#10;          </td></tr>&#10;          <tr>&#10;            <td>5 &#10;&#10;		<a>Island</a><br>15 &#10;&#10;		<a>Mountain</a><br>4 &#10;&#10;		<a>Vivid Crag</a><br><hr>24 lands<br><br>4 &#10;&#10;		<a>Hostility</a><br>4 &#10;&#10;		<a>Mulldrifter</a><br>4 &#10;&#10;		<a>Rift Elemental</a><br>4 &#10;&#10;		<a>Smokebraider</a><br><hr>16 creatures<br><br></td>&#10;            <td>4 &#10;&#10;		<a>Arc Blade</a><br>4 &#10;&#10;		<a>Lotus Bloom</a><br>3 &#10;&#10;		<a>Reiterate</a><br>4 &#10;&#10;		<a>Rift Bolt</a><br>3 &#10;&#10;		<a>Twincast</a><br>2 &#10;&#10;		<a>Wheel of Fate</a><br><hr>20 other spells<br><br></td>&#10;            <td>&#10;              <div>&#10;                &#10;              </div>&#10;            </td>&#10;          </tr>&#10;        </tbody></table>
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&multiverseid=10100000&type=card) 
+<section class="archive-deck" data-deck>
+<h2>SparkELemental FTW's Suspend Antics</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>24 lands</h4>
+<ul>
+<li data-quantity="5"><span class="archive-deck-quantity">5</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Island">Island</a></li>
+<li data-quantity="15"><span class="archive-deck-quantity">15</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Mountain">Mountain</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Vivid+Crag">Vivid Crag</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>16 creatures</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Hostility">Hostility</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Mulldrifter">Mulldrifter</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Rift+Elemental">Rift Elemental</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Smokebraider">Smokebraider</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>20 other spells</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Arc+Blade">Arc Blade</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Lotus+Bloom">Lotus Bloom</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Reiterate">Reiterate</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Rift+Bolt">Rift Bolt</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Twincast">Twincast</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Wheel+of+Fate">Wheel of Fate</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+<p><a href="http://www.wizards.com/magic/mtgcomdailybb142x2.dek?x=mtgcom/daily/bb142&amp;decknum=2">Download Magic Online deck</a></p>
+</section>
 
   
  
@@ -369,18 +420,46 @@ Ben Says: This is one of those decks that is slightly light on Smokebraider uses
 
 ### [Deck #3: R/G Elemental Beatdown (EnigmaticMTG, 27.5 Tickets)](http://forums.gleemax.com/showpost.php?p=14445430&postcount=22)
 
-EnigmaticMTG's Red-Green Elemental Beatdown 
-
-[![View a sample hand of this deck](https://i.ormos.uk/b4/b1/b4b1cd4db83413dd60cb392a5774d1cb699cdbad1c855057956f91e70ab413bc.png)](https://web.archive.org/web/20090604162102/https://www.wizards.com/magic/samplehand.asp?x=mtgcom/daily/bb142&decknum=3) 
-
-[![Download a .dek file for use in Magic Online](https://i.ormos.uk/7d/67/7d67a37edff07800cb466fa53a1880fe4f5a9f5af21d4a85210e22956ee20ec0.png)](https://web.archive.org/web/20071212000000/http://www.wizards.com/magic/mtgcomdailybb142x3.dek?x=mtgcom/daily/bb142&decknum=3) 
-
-  
- 
-
-<table>&#10;          <tbody><tr>&#10;            <td colspan="2">&#10;              <p>Main Deck</p>&#10;              <p>60 cards&#10;									</p>&#10;            </td>&#10;            <td>&#10;          </td></tr>&#10;          <tr>&#10;            <td>7 &#10;&#10;		<a>Forest</a><br>2 &#10;&#10;		<a>Grove of the Burnwillows</a><br>11 &#10;&#10;		<a>Mountain</a><br>2 &#10;&#10;		<a>Terramorphic Expanse</a><br><hr>22 lands<br><br>4 &#10;&#10;		<a>Groundbreaker</a><br>4 &#10;&#10;		<a>Hostility</a><br>4 &#10;&#10;		<a>Incandescent Soulstoke</a><br>4 &#10;&#10;		<a>Smokebraider</a><br>4 &#10;&#10;		<a>Spark Elemental</a><br>4 &#10;&#10;		<a>Timbermare</a><br><hr>24 creatures<br><br></td>&#10;            <td>4 &#10;&#10;		<a>Incinerate</a><br>4 &#10;&#10;		<a>Rampant Growth</a><br>4 &#10;&#10;		<a>Rift Bolt</a><br>2 &#10;&#10;		<a>Shock</a><br><hr>14 other spells<br><br></td>&#10;            <td>&#10;              <div>&#10;                &#10;              </div>&#10;            </td>&#10;          </tr>&#10;        </tbody></table>
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&multiverseid=10100000&type=card) 
+<section class="archive-deck" data-deck>
+<h2>EnigmaticMTG's Red-Green Elemental Beatdown</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>22 lands</h4>
+<ul>
+<li data-quantity="7"><span class="archive-deck-quantity">7</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Forest">Forest</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Grove+of+the+Burnwillows">Grove of the Burnwillows</a></li>
+<li data-quantity="11"><span class="archive-deck-quantity">11</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Mountain">Mountain</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Terramorphic+Expanse">Terramorphic Expanse</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>24 creatures</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Groundbreaker">Groundbreaker</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Hostility">Hostility</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Incandescent+Soulstoke">Incandescent Soulstoke</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Smokebraider">Smokebraider</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Spark+Elemental">Spark Elemental</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Timbermare">Timbermare</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>14 other spells</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Incinerate">Incinerate</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Rampant+Growth">Rampant Growth</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Rift+Bolt">Rift Bolt</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Shock">Shock</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+<p><a href="http://www.wizards.com/magic/mtgcomdailybb142x3.dek?x=mtgcom/daily/bb142&amp;decknum=3">Download Magic Online deck</a></p>
+</section>
 
   
  
@@ -391,18 +470,50 @@ Ben Says: If given a choice between Karplusan Forest and Grove of the Burnwillow
 
 ### [Deck #4: Volute Burn (Thorgan, 12.89 tickets)](http://forums.gleemax.com/showpost.php?p=14445666&postcount=32)
 
-Throgan's Hostile Volute 
-
-[![View a sample hand of this deck](https://i.ormos.uk/b4/b1/b4b1cd4db83413dd60cb392a5774d1cb699cdbad1c855057956f91e70ab413bc.png)](https://web.archive.org/web/20090604162104/https://www.wizards.com/magic/samplehand.asp?x=mtgcom/daily/bb142&decknum=4) 
-
-[![Download a .dek file for use in Magic Online](https://i.ormos.uk/7d/67/7d67a37edff07800cb466fa53a1880fe4f5a9f5af21d4a85210e22956ee20ec0.png)](https://web.archive.org/web/20071212000000/http://www.wizards.com/magic/mtgcomdailybb142x4.dek?x=mtgcom/daily/bb142&decknum=4) 
-
-  
- 
-
-<table>&#10;          <tbody><tr>&#10;            <td colspan="2">&#10;              <p>Main Deck</p>&#10;              <p>60 cards&#10;									</p>&#10;            </td>&#10;            <td>&#10;          </td></tr>&#10;          <tr>&#10;            <td>1 &#10;&#10;		<a>Ghitu Encampment</a><br>9 &#10;&#10;		<a>Island</a><br>9 &#10;&#10;		<a>Mountain</a><br>4 &#10;&#10;		<a>Terramorphic Expanse</a><br><hr>23 lands<br><br>2 &#10;&#10;		<a>Hostility</a><br>4 &#10;&#10;		<a>Looter il-Kor</a><br>2 &#10;&#10;		<a>Sparkspitter</a><br><hr>8 creatures<br><br></td>&#10;            <td>2 &#10;&#10;		<a>Arc Blade</a><br>4 &#10;&#10;		<a>Careful Consideration</a><br>1 &#10;&#10;		<a>Conflagrate</a><br>4 &#10;&#10;		<a>Fiery Temper</a><br>3 &#10;&#10;		<a>Incinerate</a><br>4 &#10;&#10;		<a>Mind Stone</a><br>2 &#10;&#10;		<a>Rift Bolt</a><br>2 &#10;&#10;		<a>Spellweaver Volute</a><br>3 &#10;&#10;		<a>Sulfurous Blast</a><br>2 &#10;&#10;		<a>Think Twice</a><br>2 &#10;&#10;		<a>Thunderblade Charge</a><br><hr>29 other spells<br><br></td>&#10;            <td>&#10;              <div>&#10;                &#10;              </div>&#10;              <div>&#10;            </div></td>&#10;          </tr>&#10;        </tbody></table>
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&multiverseid=10100000&type=card) 
+<section class="archive-deck" data-deck>
+<h2>Throgan's Hostile Volute</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>23 lands</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Ghitu+Encampment">Ghitu Encampment</a></li>
+<li data-quantity="9"><span class="archive-deck-quantity">9</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Island">Island</a></li>
+<li data-quantity="9"><span class="archive-deck-quantity">9</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Mountain">Mountain</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Terramorphic+Expanse">Terramorphic Expanse</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>8 creatures</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Hostility">Hostility</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Looter+il-Kor">Looter il-Kor</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Sparkspitter">Sparkspitter</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>29 other spells</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Arc+Blade">Arc Blade</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Careful+Consideration">Careful Consideration</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Conflagrate">Conflagrate</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Fiery+Temper">Fiery Temper</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Incinerate">Incinerate</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Mind+Stone">Mind Stone</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Rift+Bolt">Rift Bolt</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Spellweaver+Volute">Spellweaver Volute</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Sulfurous+Blast">Sulfurous Blast</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Think+Twice">Think Twice</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Thunderblade+Charge">Thunderblade Charge</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+<p><a href="http://www.wizards.com/magic/mtgcomdailybb142x4.dek?x=mtgcom/daily/bb142&amp;decknum=4">Download Magic Online deck</a></p>
+</section>
 
   
  
@@ -421,18 +532,46 @@ Ben says: If this is a Volute Deck, why aren't there more Spellweaver Volutes? E
 
 ### [Deck #5: Counterburn! (randommaster, 17.1 Tickets)](http://forums.gleemax.com/showpost.php?p=14445778&postcount=37)
 
-randommaster's Counterburn 
-
-[![View a sample hand of this deck](https://i.ormos.uk/b4/b1/b4b1cd4db83413dd60cb392a5774d1cb699cdbad1c855057956f91e70ab413bc.png)](https://web.archive.org/web/20090604162100/https://www.wizards.com/magic/samplehand.asp?x=mtgcom/daily/bb142&decknum=5) 
-
-[![Download a .dek file for use in Magic Online](https://i.ormos.uk/7d/67/7d67a37edff07800cb466fa53a1880fe4f5a9f5af21d4a85210e22956ee20ec0.png)](https://web.archive.org/web/20071212000000/http://www.wizards.com/magic/mtgcomdailybb142x5.dek?x=mtgcom/daily/bb142&decknum=5) 
-
-  
- 
-
-<table>&#10;          <tbody><tr>&#10;            <td colspan="2">&#10;              <p>Main Deck</p>&#10;              <p>60 cards&#10;									</p>&#10;            </td>&#10;            <td>&#10;          </td></tr>&#10;          <tr>&#10;            <td>8 &#10;&#10;		<a>Island</a><br>12 &#10;&#10;		<a>Mountain</a><br>2 &#10;&#10;		<a>Terramorphic Expanse</a><br><hr>22 lands<br><br>3 &#10;&#10;		<a>Aethersnipe</a><br>4 &#10;&#10;		<a>Flamekin Harbinger</a><br>2 &#10;&#10;		<a>Hostility</a><br>3 &#10;&#10;		<a>Incandescent Soulstoke</a><br>4 &#10;&#10;		<a>Mulldrifter</a><br>4 &#10;&#10;		<a>Smokebraider</a><br><hr>20 creatures<br><br></td>&#10;            <td>4 &#10;&#10;		<a>Delay</a><br>2 &#10;&#10;		<a>Disintegrate</a><br>4 &#10;&#10;		<a>Incinerate</a><br>4 &#10;&#10;		<a>Rift Bolt</a><br>4 &#10;&#10;		<a>Rune Snag</a><br><hr>18 other spells<br><br></td>&#10;            <td>&#10;              <div>&#10;                &#10;              </div>&#10;            </td>&#10;          </tr>&#10;        </tbody></table>
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&multiverseid=10100000&type=card) 
+<section class="archive-deck" data-deck>
+<h2>randommaster's Counterburn</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>22 lands</h4>
+<ul>
+<li data-quantity="8"><span class="archive-deck-quantity">8</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Island">Island</a></li>
+<li data-quantity="12"><span class="archive-deck-quantity">12</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Mountain">Mountain</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Terramorphic+Expanse">Terramorphic Expanse</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>20 creatures</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Aethersnipe">Aethersnipe</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Flamekin+Harbinger">Flamekin Harbinger</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Hostility">Hostility</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Incandescent+Soulstoke">Incandescent Soulstoke</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Mulldrifter">Mulldrifter</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Smokebraider">Smokebraider</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>18 other spells</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Delay">Delay</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Disintegrate">Disintegrate</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Incinerate">Incinerate</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Rift+Bolt">Rift Bolt</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Rune+Snag">Rune Snag</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+<p><a href="http://www.wizards.com/magic/mtgcomdailybb142x5.dek?x=mtgcom/daily/bb142&amp;decknum=5">Download Magic Online deck</a></p>
+</section>
 
   
  
@@ -457,18 +596,46 @@ Ben says: I think this deck is slightly short on mana – only 20 lands that sti
 
 ### [Deck #6: Wild Pair (Buttered Toad, 16.96 tickets)](http://forums.gleemax.com/showpost.php?p=14445792&postcount=38)
 
-Buttered\_Toad's Wild Pair 
-
-[![View a sample hand of this deck](https://i.ormos.uk/b4/b1/b4b1cd4db83413dd60cb392a5774d1cb699cdbad1c855057956f91e70ab413bc.png)](https://web.archive.org/web/20090604162101/https://www.wizards.com/magic/samplehand.asp?x=mtgcom/daily/bb142&decknum=6) 
-
-[![Download a .dek file for use in Magic Online](https://i.ormos.uk/7d/67/7d67a37edff07800cb466fa53a1880fe4f5a9f5af21d4a85210e22956ee20ec0.png)](https://web.archive.org/web/20071212000000/http://www.wizards.com/magic/mtgcomdailybb142x6.dek?x=mtgcom/daily/bb142&decknum=6) 
-
-  
- 
-
-<table>&#10;          <tbody><tr>&#10;            <td colspan="2">&#10;              <p>Main Deck</p>&#10;              <p>60 cards&#10;									</p>&#10;            </td>&#10;            <td>&#10;          </td></tr>&#10;          <tr>&#10;            <td>5 &#10;&#10;		<a>Forest</a><br>14 &#10;&#10;		<a>Mountain</a><br>4 &#10;&#10;		<a>Terramorphic Expanse</a><br><hr>23 lands<br><br>4 &#10;&#10;		<a>Flamekin Harbinger</a><br>4 &#10;&#10;		<a>Hostility</a><br>2 &#10;&#10;		<a>Nova Chaser</a><br>4 &#10;&#10;		<a>Smokebraider</a><br>2 &#10;&#10;		<a>Vigor</a><br><hr>16 creatures<br><br></td>&#10;            <td>3 &#10;&#10;		<a>Beacon of Destruction</a><br>2 &#10;&#10;		<a>Hurricane</a><br>4 &#10;&#10;		<a>Incinerate</a><br>4 &#10;&#10;		<a>Prismatic Lens</a><br>4 &#10;&#10;		<a>Shock</a><br>4 &#10;&#10;		<a>Wild Pair</a><br><hr>21 other spells<br><br></td>&#10;            <td>&#10;              <div>&#10;                &#10;              </div>&#10;            </td>&#10;          </tr>&#10;        </tbody></table>
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&multiverseid=10100000&type=card) 
+<section class="archive-deck" data-deck>
+<h2>Buttered_Toad's Wild Pair</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>23 lands</h4>
+<ul>
+<li data-quantity="5"><span class="archive-deck-quantity">5</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Forest">Forest</a></li>
+<li data-quantity="14"><span class="archive-deck-quantity">14</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Mountain">Mountain</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Terramorphic+Expanse">Terramorphic Expanse</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>16 creatures</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Flamekin+Harbinger">Flamekin Harbinger</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Hostility">Hostility</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Nova+Chaser">Nova Chaser</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Smokebraider">Smokebraider</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Vigor">Vigor</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>21 other spells</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Beacon+of+Destruction">Beacon of Destruction</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Hurricane">Hurricane</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Incinerate">Incinerate</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Prismatic+Lens">Prismatic Lens</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Shock">Shock</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Wild+Pair">Wild Pair</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+<p><a href="http://www.wizards.com/magic/mtgcomdailybb142x6.dek?x=mtgcom/daily/bb142&amp;decknum=6">Download Magic Online deck</a></p>
+</section>
 
   
  
@@ -483,18 +650,46 @@ Ben says: I'm glad that other people noticed that in addition to Vigor/Hostility
 
 ### [Deck #7: Scryb and Force (King Speen, 29.9 Tickets)](http://forums.gleemax.com/showpost.php?p=14446276&postcount=53)
 
-King Speen's eleMental 
-
-[![View a sample hand of this deck](https://i.ormos.uk/b4/b1/b4b1cd4db83413dd60cb392a5774d1cb699cdbad1c855057956f91e70ab413bc.png)](https://web.archive.org/web/20090604162101/https://www.wizards.com/magic/samplehand.asp?x=mtgcom/daily/bb142&decknum=7) 
-
-[![Download a .dek file for use in Magic Online](https://i.ormos.uk/7d/67/7d67a37edff07800cb466fa53a1880fe4f5a9f5af21d4a85210e22956ee20ec0.png)](https://web.archive.org/web/20071212000000/http://www.wizards.com/magic/mtgcomdailybb142x7.dek?x=mtgcom/daily/bb142&decknum=7) 
-
-  
- 
-
-<table>&#10;          <tbody><tr>&#10;            <td colspan="2">&#10;              <p>Main Deck</p>&#10;              <p>60 cards&#10;									</p>&#10;            </td>&#10;            <td>&#10;          </td></tr>&#10;          <tr>&#10;            <td>10 &#10;&#10;		<a>Forest</a><br>3 &#10;&#10;		<a>Fungal Reaches</a><br>10 &#10;&#10;		<a>Mountain</a><br><hr>23 lands<br><br>2 &#10;&#10;		<a>Birds of Paradise</a><br>2 &#10;&#10;		<a>Gemhide Sliver</a><br>4 &#10;&#10;		<a>Hostility</a><br>3 &#10;&#10;		<a>Lightning Serpent</a><br>4 &#10;&#10;		<a>Scryb Ranger</a><br>4 &#10;&#10;		<a>Smokebraider</a><br>4 &#10;&#10;		<a>Spectral Force</a><br>4 &#10;&#10;		<a>Timbermare</a><br><hr>27 creatures<br><br></td>&#10;            <td>2 &#10;&#10;		<a>Blaze</a><br>4 &#10;&#10;		<a>Harmonize</a><br>4 &#10;&#10;		<a>Incinerate</a><br><hr>10 other spells<br><br></td>&#10;            <td>&#10;              <div>&#10;                &#10;              </div>&#10;            </td>&#10;          </tr>&#10;        </tbody></table>
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&multiverseid=10100000&type=card) 
+<section class="archive-deck" data-deck>
+<h2>King Speen's eleMental</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>23 lands</h4>
+<ul>
+<li data-quantity="10"><span class="archive-deck-quantity">10</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Forest">Forest</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Fungal+Reaches">Fungal Reaches</a></li>
+<li data-quantity="10"><span class="archive-deck-quantity">10</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Mountain">Mountain</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>27 creatures</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Birds+of+Paradise">Birds of Paradise</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Gemhide+Sliver">Gemhide Sliver</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Hostility">Hostility</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Lightning+Serpent">Lightning Serpent</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Scryb+Ranger">Scryb Ranger</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Smokebraider">Smokebraider</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Spectral+Force">Spectral Force</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Timbermare">Timbermare</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>10 other spells</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Blaze">Blaze</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Harmonize">Harmonize</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Incinerate">Incinerate</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+<p><a href="http://www.wizards.com/magic/mtgcomdailybb142x7.dek?x=mtgcom/daily/bb142&amp;decknum=7">Download Magic Online deck</a></p>
+</section>
 
   
  
@@ -505,18 +700,46 @@ Ben says: This deck is capable of pumping out some seriously insane mana early i
 
 ### [Deck #8: Hostility-a-tog (thickasabrick, 28.63 tickets)](http://forums.gleemax.com/showpost.php?p=14446857&postcount=67)
 
-thickasabrick's Hostility-a-Tog 
-
-[![View a sample hand of this deck](https://i.ormos.uk/b4/b1/b4b1cd4db83413dd60cb392a5774d1cb699cdbad1c855057956f91e70ab413bc.png)](https://web.archive.org/web/20090604162109/https://www.wizards.com/magic/samplehand.asp?x=mtgcom/daily/bb142&decknum=8) 
-
-[![Download a .dek file for use in Magic Online](https://i.ormos.uk/7d/67/7d67a37edff07800cb466fa53a1880fe4f5a9f5af21d4a85210e22956ee20ec0.png)](https://web.archive.org/web/20071212000000/http://www.wizards.com/magic/mtgcomdailybb142x8.dek?x=mtgcom/daily/bb142&decknum=8) 
-
-  
- 
-
-<table>&#10;          <tbody><tr>&#10;            <td colspan="2">&#10;              <p>Main Deck</p>&#10;              <p>59 cards&#10;									</p>&#10;            </td>&#10;            <td>&#10;          </td></tr>&#10;          <tr>&#10;            <td>7 &#10;&#10;		<a>Forest</a><br>13 &#10;&#10;		<a>Mountain</a><br>4 &#10;&#10;		<a>Terramorphic Expanse</a><br><hr>24 lands<br><br>3 &#10;&#10;		<a>Flamekin Harbinger</a><br>3 &#10;&#10;		<a>Hostility</a><br>4 &#10;&#10;		<a>Quirion Dryad</a><br>3 &#10;&#10;		<a>Radha, Heir to Keld</a><br>2 &#10;&#10;		<a>Vigor</a><br><hr>15 creatures<br><br></td>&#10;            <td>2 &#10;&#10;		<a>Browbeat</a><br>4 &#10;&#10;		<a>Disintegrate</a><br>4 &#10;&#10;		<a>Fertile Ground</a><br>2 &#10;&#10;		<a>Harmonize</a><br>4 &#10;&#10;		<a>Incinerate</a><br>4 &#10;&#10;		<a>Tarfire</a><br><hr>20 other spells<br><br></td>&#10;            <td>&#10;              <div>&#10;                &#10;              </div>&#10;            </td>&#10;          </tr>&#10;        </tbody></table>
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&multiverseid=10100000&type=card) 
+<section class="archive-deck" data-deck>
+<h2>thickasabrick's Hostility-a-Tog</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (59)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>24 lands</h4>
+<ul>
+<li data-quantity="7"><span class="archive-deck-quantity">7</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Forest">Forest</a></li>
+<li data-quantity="13"><span class="archive-deck-quantity">13</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Mountain">Mountain</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Terramorphic+Expanse">Terramorphic Expanse</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>15 creatures</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Flamekin+Harbinger">Flamekin Harbinger</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Hostility">Hostility</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Quirion+Dryad">Quirion Dryad</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Radha%2C+Heir+to+Keld">Radha, Heir to Keld</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Vigor">Vigor</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>20 other spells</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Browbeat">Browbeat</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Disintegrate">Disintegrate</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Fertile+Ground">Fertile Ground</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Harmonize">Harmonize</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Incinerate">Incinerate</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Tarfire">Tarfire</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+<p><a href="http://www.wizards.com/magic/mtgcomdailybb142x8.dek?x=mtgcom/daily/bb142&amp;decknum=8">Download Magic Online deck</a></p>
+</section>
 
   
  
@@ -533,18 +756,44 @@ Ben says: One of the problems with a pure burn deck is that, as mentioned earlie
 
 ### [Deck #9: Storm (ed\_ification, 29.66 tickets)](http://forums.gleemax.com/showpost.php?p=14446993&postcount=71)
 
-ed\_ification's Storm 
-
-[![View a sample hand of this deck](https://i.ormos.uk/b4/b1/b4b1cd4db83413dd60cb392a5774d1cb699cdbad1c855057956f91e70ab413bc.png)](https://web.archive.org/web/20090604162106/https://www.wizards.com/magic/samplehand.asp?x=mtgcom/daily/bb142&decknum=9) 
-
-[![Download a .dek file for use in Magic Online](https://i.ormos.uk/7d/67/7d67a37edff07800cb466fa53a1880fe4f5a9f5af21d4a85210e22956ee20ec0.png)](https://web.archive.org/web/20071212000000/http://www.wizards.com/magic/mtgcomdailybb142x9.dek?x=mtgcom/daily/bb142&decknum=9) 
-
-  
- 
-
-<table>&#10;          <tbody><tr>&#10;            <td colspan="2">&#10;              <p>Main Deck</p>&#10;              <p>60 cards&#10;									</p>&#10;            </td>&#10;            <td>&#10;          </td></tr>&#10;          <tr>&#10;            <td>21 &#10;&#10;		<a>Mountain</a><br><hr>21 lands<br><br>4 &#10;&#10;		<a>Flamekin Harbinger</a><br>4 &#10;&#10;		<a>Grinning Ignus</a><br>3 &#10;&#10;		<a>Hostility</a><br>4 &#10;&#10;		<a>Smokebraider</a><br><hr>15 creatures<br><br></td>&#10;            <td>4 &#10;&#10;		<a>Arc Blade</a><br>2 &#10;&#10;		<a>Beacon of Destruction</a><br>4 &#10;&#10;		<a>Browbeat</a><br>4 &#10;&#10;		<a>Ignite Memories</a><br>4 &#10;&#10;		<a>Lotus Bloom</a><br>4 &#10;&#10;		<a>Rite of Flame</a><br>2 &#10;&#10;		<a>Thunderblade Charge</a><br><hr>24 other spells<br><br></td>&#10;            <td>&#10;              <div>&#10;                &#10;              </div>&#10;            </td>&#10;          </tr>&#10;        </tbody></table>
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&multiverseid=10100000&type=card) 
+<section class="archive-deck" data-deck>
+<h2>ed_ification's Storm</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>21 lands</h4>
+<ul>
+<li data-quantity="21"><span class="archive-deck-quantity">21</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Mountain">Mountain</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>15 creatures</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Flamekin+Harbinger">Flamekin Harbinger</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Grinning+Ignus">Grinning Ignus</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Hostility">Hostility</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Smokebraider">Smokebraider</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>24 other spells</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Arc+Blade">Arc Blade</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Beacon+of+Destruction">Beacon of Destruction</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Browbeat">Browbeat</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Ignite+Memories">Ignite Memories</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Lotus+Bloom">Lotus Bloom</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Rite+of+Flame">Rite of Flame</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Thunderblade+Charge">Thunderblade Charge</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+<p><a href="http://www.wizards.com/magic/mtgcomdailybb142x9.dek?x=mtgcom/daily/bb142&amp;decknum=9">Download Magic Online deck</a></p>
+</section>
 
   
  
@@ -561,18 +810,43 @@ Ben says: If you're going with the storm route, you might want to consider Pyrom
 
 ### [Deck #10: Elemental Beatdown (jerubbaal07, 23.6 tickets)](http://forums.gleemax.com/showpost.php?p=14447236&postcount=75)
 
-jerubbaal07's Elemental Beatdown 
-
-[![View a sample hand of this deck](https://i.ormos.uk/b4/b1/b4b1cd4db83413dd60cb392a5774d1cb699cdbad1c855057956f91e70ab413bc.png)](https://web.archive.org/web/20090604162105/https://www.wizards.com/magic/samplehand.asp?x=mtgcom/daily/bb142&decknum=10) 
-
-[![Download a .dek file for use in Magic Online](https://i.ormos.uk/7d/67/7d67a37edff07800cb466fa53a1880fe4f5a9f5af21d4a85210e22956ee20ec0.png)](https://web.archive.org/web/20071212000000/http://www.wizards.com/magic/mtgcomdailybb142x10.dek?x=mtgcom/daily/bb142&decknum=10) 
-
-  
- 
-
-<table>&#10;          <tbody><tr>&#10;            <td colspan="2">&#10;              <p>Main Deck</p>&#10;              <p>60 cards&#10;									</p>&#10;            </td>&#10;            <td>&#10;          </td></tr>&#10;          <tr>&#10;            <td>20 &#10;&#10;		<a>Mountain</a><br><hr>20 lands<br><br>4 &#10;&#10;		<a>Flamekin Bladewhirl</a><br>4 &#10;&#10;		<a>Flamekin Harbinger</a><br>4 &#10;&#10;		<a>Hostility</a><br>4 &#10;&#10;		<a>Inner-Flame Acolyte</a><br>4 &#10;&#10;		<a>Nova Chaser</a><br>4 &#10;&#10;		<a>Smokebraider</a><br><hr>24 creatures<br><br></td>&#10;            <td>4 &#10;&#10;		<a>Incinerate</a><br>4 &#10;&#10;		<a>Lotus Bloom</a><br>4 &#10;&#10;		<a>Shock</a><br>4 &#10;&#10;		<a>Tarfire</a><br><hr>16 other spells<br><br></td>&#10;            <td>&#10;              <div>&#10;                &#10;              </div>&#10;            </td>&#10;          </tr>&#10;        </tbody></table>
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&multiverseid=10100000&type=card) 
+<section class="archive-deck" data-deck>
+<h2>jerubbaal07's Elemental Beatdown</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>20 lands</h4>
+<ul>
+<li data-quantity="20"><span class="archive-deck-quantity">20</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Mountain">Mountain</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>24 creatures</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Flamekin+Bladewhirl">Flamekin Bladewhirl</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Flamekin+Harbinger">Flamekin Harbinger</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Hostility">Hostility</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Inner-Flame+Acolyte">Inner-Flame Acolyte</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Nova+Chaser">Nova Chaser</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Smokebraider">Smokebraider</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>16 other spells</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Incinerate">Incinerate</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Lotus+Bloom">Lotus Bloom</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Shock">Shock</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Tarfire">Tarfire</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+<p><a href="http://www.wizards.com/magic/mtgcomdailybb142x10.dek?x=mtgcom/daily/bb142&amp;decknum=10">Download Magic Online deck</a></p>
+</section>
 
   
  
@@ -583,18 +857,46 @@ Ben says: This one is just pure beatdown from turn one onwards. I'd probably lik
 
 ### [Deck #11: X-Burn (Blacker Lotus, 26.77 tickets)](http://forums.gleemax.com/showpost.php?p=14448502&postcount=105)
 
-blacker\_lotus's X-Burn 
-
-[![View a sample hand of this deck](https://i.ormos.uk/b4/b1/b4b1cd4db83413dd60cb392a5774d1cb699cdbad1c855057956f91e70ab413bc.png)](https://web.archive.org/web/20090604162103/https://www.wizards.com/magic/samplehand.asp?x=mtgcom/daily/bb142&decknum=11) 
-
-[![Download a .dek file for use in Magic Online](https://i.ormos.uk/7d/67/7d67a37edff07800cb466fa53a1880fe4f5a9f5af21d4a85210e22956ee20ec0.png)](https://web.archive.org/web/20071212000000/http://www.wizards.com/magic/mtgcomdailybb142x11.dek?x=mtgcom/daily/bb142&decknum=11) 
-
-  
- 
-
-<table>&#10;          <tbody><tr>&#10;            <td colspan="2">&#10;              <p>Main Deck</p>&#10;              <p>60 cards&#10;									</p>&#10;            </td>&#10;            <td>&#10;          </td></tr>&#10;          <tr>&#10;            <td>8 &#10;&#10;		<a>Forest</a><br>2 &#10;&#10;		<a>Karplusan Forest</a><br>11 &#10;&#10;		<a>Mountain</a><br>2 &#10;&#10;		<a>Terramorphic Expanse</a><br><hr>23 lands<br><br>3 &#10;&#10;		<a>Hostility</a><br>4 &#10;&#10;		<a>Seedborn Muse</a><br><hr>7 creatures<br><br></td>&#10;            <td>4 &#10;&#10;		<a>Blaze</a><br>4 &#10;&#10;		<a>Fertile Ground</a><br>4 &#10;&#10;		<a>Gauntlet of Might</a><br>3 &#10;&#10;		<a>Harmonize</a><br>4 &#10;&#10;		<a>Incinerate</a><br>3 &#10;&#10;		<a>Rift Bolt</a><br>4 &#10;&#10;		<a>Search for Tomorrow</a><br>4 &#10;&#10;		<a>Upwelling</a><br><hr>30 other spells<br><br></td>&#10;            <td>&#10;              <div>&#10;                &#10;              </div>&#10;            </td>&#10;          </tr>&#10;        </tbody></table>
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&multiverseid=10100000&type=card) 
+<section class="archive-deck" data-deck>
+<h2>blacker_lotus's X-Burn</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>23 lands</h4>
+<ul>
+<li data-quantity="8"><span class="archive-deck-quantity">8</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Forest">Forest</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Karplusan+Forest">Karplusan Forest</a></li>
+<li data-quantity="11"><span class="archive-deck-quantity">11</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Mountain">Mountain</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Terramorphic+Expanse">Terramorphic Expanse</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>7 creatures</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Hostility">Hostility</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Seedborn+Muse">Seedborn Muse</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>30 other spells</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Blaze">Blaze</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Fertile+Ground">Fertile Ground</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Gauntlet+of+Might">Gauntlet of Might</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Harmonize">Harmonize</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Incinerate">Incinerate</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Rift+Bolt">Rift Bolt</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Search+for+Tomorrow">Search for Tomorrow</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Upwelling">Upwelling</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+<p><a href="http://www.wizards.com/magic/mtgcomdailybb142x11.dek?x=mtgcom/daily/bb142&amp;decknum=11">Download Magic Online deck</a></p>
+</section>
 
   
  
@@ -607,18 +909,48 @@ Ben says: This is the type of deck that can go from being wrecked to winning the
 
 ### [Deck #12: Pickles Lock (Spongy\_Pengwin, 29.6 Tickets)](http://forums.gleemax.com/showpost.php?p=14449046&postcount=114)
 
-Spongy\_Pengwin's Pickles Lock 
-
-[![View a sample hand of this deck](https://i.ormos.uk/b4/b1/b4b1cd4db83413dd60cb392a5774d1cb699cdbad1c855057956f91e70ab413bc.png)](https://web.archive.org/web/20090604162058/https://www.wizards.com/magic/samplehand.asp?x=mtgcom/daily/bb142&decknum=12) 
-
-[![Download a .dek file for use in Magic Online](https://i.ormos.uk/7d/67/7d67a37edff07800cb466fa53a1880fe4f5a9f5af21d4a85210e22956ee20ec0.png)](https://web.archive.org/web/20071212000000/http://www.wizards.com/magic/mtgcomdailybb142x12.dek?x=mtgcom/daily/bb142&decknum=12) 
-
-  
- 
-
-<table>&#10;          <tbody><tr>&#10;            <td colspan="2">&#10;              <p>Main Deck</p>&#10;              <p>60 cards&#10;									</p>&#10;            </td>&#10;            <td>&#10;          </td></tr>&#10;          <tr>&#10;            <td>10 &#10;&#10;		<a>Island</a><br>10 &#10;&#10;		<a>Mountain</a><br>4 &#10;&#10;		<a>Terramorphic Expanse</a><br><hr>24 lands<br><br>1 &#10;&#10;		<a>Aethersnipe</a><br>1 &#10;&#10;		<a>Ashling the Pilgrim</a><br>2 &#10;&#10;		<a>Brine Elemental</a><br>4 &#10;&#10;		<a>Flamekin Harbinger</a><br>1 &#10;&#10;		<a>Hostility</a><br>4 &#10;&#10;		<a>Incandescent Soulstoke</a><br>4 &#10;&#10;		<a>Mulldrifter</a><br>1 &#10;&#10;		<a>Nova Chaser</a><br>4 &#10;&#10;		<a>Smokebraider</a><br>4 &#10;&#10;		<a>Vesuvan Shapeshifter</a><br><hr>26 creatures<br><br></td>&#10;            <td>2 &#10;&#10;		<a>Familiar's Ruse</a><br>4 &#10;&#10;		<a>Incinerate</a><br>4 &#10;&#10;		<a>Rune Snag</a><br><hr>10 other spells<br><br></td>&#10;            <td>&#10;              <div>&#10;                &#10;              </div>&#10;            </td>&#10;          </tr>&#10;        </tbody></table>
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&multiverseid=10100000&type=card) 
+<section class="archive-deck" data-deck>
+<h2>Spongy_Pengwin's Pickles Lock</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>24 lands</h4>
+<ul>
+<li data-quantity="10"><span class="archive-deck-quantity">10</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Island">Island</a></li>
+<li data-quantity="10"><span class="archive-deck-quantity">10</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Mountain">Mountain</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Terramorphic+Expanse">Terramorphic Expanse</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>26 creatures</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Aethersnipe">Aethersnipe</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Ashling+the+Pilgrim">Ashling the Pilgrim</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Brine+Elemental">Brine Elemental</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Flamekin+Harbinger">Flamekin Harbinger</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Hostility">Hostility</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Incandescent+Soulstoke">Incandescent Soulstoke</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Mulldrifter">Mulldrifter</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Nova+Chaser">Nova Chaser</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Smokebraider">Smokebraider</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Vesuvan+Shapeshifter">Vesuvan Shapeshifter</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>10 other spells</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Familiar%27s+Ruse">Familiar's Ruse</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Incinerate">Incinerate</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Rune+Snag">Rune Snag</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+<p><a href="http://www.wizards.com/magic/mtgcomdailybb142x12.dek?x=mtgcom/daily/bb142&amp;decknum=12">Download Magic Online deck</a></p>
+</section>
 
   
  
@@ -629,18 +961,48 @@ Ben says: I threw in the Brine Elemental/Vesuvan Shapeshifter lock for two reaso
 
 ### [Deck #13: Braid of Fire Upkeep (Rallius, 29.81 tickets)](http://forums.gleemax.com/showpost.php?p=14450461&postcount=139)
 
-Rallius's Braid of Fire 
-
-[![View a sample hand of this deck](https://i.ormos.uk/b4/b1/b4b1cd4db83413dd60cb392a5774d1cb699cdbad1c855057956f91e70ab413bc.png)](https://web.archive.org/web/20090604162108/https://www.wizards.com/magic/samplehand.asp?x=mtgcom/daily/bb142&decknum=13) 
-
-[![Download a .dek file for use in Magic Online](https://i.ormos.uk/7d/67/7d67a37edff07800cb466fa53a1880fe4f5a9f5af21d4a85210e22956ee20ec0.png)](https://web.archive.org/web/20071212000000/http://www.wizards.com/magic/mtgcomdailybb142x13.dek?x=mtgcom/daily/bb142&decknum=13) 
-
-  
- 
-
-<table>&#10;          <tbody><tr>&#10;            <td colspan="2">&#10;              <p>Main Deck</p>&#10;              <p>60 cards&#10;									</p>&#10;            </td>&#10;            <td>&#10;          </td></tr>&#10;          <tr>&#10;            <td>3 &#10;&#10;		<a>Forest</a><br>4 &#10;&#10;		<a>Fungal Reaches</a><br>4 &#10;&#10;		<a>Ghitu Encampment</a><br>9 &#10;&#10;		<a>Mountain</a><br>3 &#10;&#10;		<a>Terramorphic Expanse</a><br><hr>23 lands<br><br>4 &#10;&#10;		<a>Ashling the Pilgrim</a><br>3 &#10;&#10;		<a>Hostility</a><br><hr>7 creatures<br><br></td>&#10;            <td>4 &#10;&#10;		<a>Beacon of Destruction</a><br>4 &#10;&#10;		<a>Braid of Fire</a><br>4 &#10;&#10;		<a>Incinerate</a><br>4 &#10;&#10;		<a>Lash Out</a><br>3 &#10;&#10;		<a>Molten Disaster</a><br>4 &#10;&#10;		<a>Rites of Flourishing</a><br>2 &#10;&#10;		<a>Squall Line</a><br>2 &#10;&#10;		<a>Sudden Impact</a><br>3 &#10;&#10;		<a>Sudden Shock</a><br><hr>30 other spells<br><br></td>&#10;            <td>&#10;              <div>&#10;                &#10;              </div>&#10;            </td>&#10;          </tr>&#10;        </tbody></table>
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&multiverseid=10100000&type=card) 
+<section class="archive-deck" data-deck>
+<h2>Rallius's Braid of Fire</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>23 lands</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Forest">Forest</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Fungal+Reaches">Fungal Reaches</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Ghitu+Encampment">Ghitu Encampment</a></li>
+<li data-quantity="9"><span class="archive-deck-quantity">9</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Mountain">Mountain</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Terramorphic+Expanse">Terramorphic Expanse</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>7 creatures</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Ashling+the+Pilgrim">Ashling the Pilgrim</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Hostility">Hostility</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>30 other spells</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Beacon+of+Destruction">Beacon of Destruction</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Braid+of+Fire">Braid of Fire</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Incinerate">Incinerate</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Lash+Out">Lash Out</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Molten+Disaster">Molten Disaster</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Rites+of+Flourishing">Rites of Flourishing</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Squall+Line">Squall Line</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Sudden+Impact">Sudden Impact</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Sudden+Shock">Sudden Shock</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+<p><a href="http://www.wizards.com/magic/mtgcomdailybb142x13.dek?x=mtgcom/daily/bb142&amp;decknum=13">Download Magic Online deck</a></p>
+</section>
 
   
  

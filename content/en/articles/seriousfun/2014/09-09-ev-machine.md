@@ -135,111 +135,62 @@ Ah ah! Don't even think it.[\[3\]](#_ftn3 "")
 
 So what kind of a deck do you want to run with Kheru Lich Lord?
 
-#### Kheru Lich Lord
-
-##### 
-
-[![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)](https://web.archive.org/web/20140909000000/http://magic.wizards.com/de/decklist/deck-list-d803766d0615ff8022863be06ff4abfe?n=Kheru%20Lich%20Lord)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (25)
-
-4 [Kheru Lich Lord](https://web.archive.org/web/20140909000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Kheru]+[Lich]+[Lord]) 4 [Deathrite Shaman](https://web.archive.org/web/20140909000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Deathrite]+[Shaman]) 4 [Grave Titan](https://web.archive.org/web/20140909000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Grave]+[Titan]) 4 [Riptide Entrancer](https://web.archive.org/web/20140909000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Riptide]+[Entrancer]) 4 [Shriekmaw](https://web.archive.org/web/20140909000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Shriekmaw]) 4 [Acidic Slime](https://web.archive.org/web/20140909000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Acidic]+[Slime]) 1 [Griselbrand](https://web.archive.org/web/20140909000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Griselbrand]) 
-
-##### Sorcery (2)
-
-2 [Gaea's Bounty](https://web.archive.org/web/20140909000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Gaea]+[Bounty]) 
-
-##### Instant (6)
-
-4 [Entomb](https://web.archive.org/web/20140909000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Entomb]) 2 [Harrow](https://web.archive.org/web/20140909000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Harrow]) 
-
-##### Enchantment (3)
-
-3 [Deadbridge Chant](https://web.archive.org/web/20140909000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Deadbridge]+[Chant]) 
-
-##### Land (24)
-
-2 [Swamp](https://web.archive.org/web/20140909000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Swamp]) 1 [Island](https://web.archive.org/web/20140909000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Island]) 4 [Forest](https://web.archive.org/web/20140909000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Forest]) 3 [Bojuka Bog](https://web.archive.org/web/20140909000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Bojuka]+[Bog]) 3 [Overgrown Tomb](https://web.archive.org/web/20140909000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Overgrown]+[Tomb]) 2 [Watery Grave](https://web.archive.org/web/20140909000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Watery]+[Grave]) 2 [Breeding Pool](https://web.archive.org/web/20140909000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Breeding]+[Pool]) 3 [Verdant Catacombs](https://web.archive.org/web/20140909000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Verdant]+[Catacombs]) 2 [Misty Rainforest](https://web.archive.org/web/20140909000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Misty]+[Rainforest]) 2 [Polluted Delta](https://web.archive.org/web/20140909000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Polluted]+[Delta]) 
-
-60 Cards 
-
-##### Blue (4)
-
-4 [Riptide Entrancer](https://web.archive.org/web/20140909000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Riptide]+[Entrancer]) 
-
-##### Black (13)
-
-4 [Entomb](https://web.archive.org/web/20140909000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Entomb]) 4 [Grave Titan](https://web.archive.org/web/20140909000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Grave]+[Titan]) 4 [Shriekmaw](https://web.archive.org/web/20140909000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Shriekmaw]) 1 [Griselbrand](https://web.archive.org/web/20140909000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Griselbrand]) 
-
-##### Green (8)
-
-4 [Acidic Slime](https://web.archive.org/web/20140909000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Acidic]+[Slime]) 2 [Harrow](https://web.archive.org/web/20140909000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Harrow]) 2 [Gaea's Bounty](https://web.archive.org/web/20140909000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Gaea]+[Bounty]) 
-
-##### Multi colored (11)
-
-4 [Kheru Lich Lord](https://web.archive.org/web/20140909000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Kheru]+[Lich]+[Lord]) 3 [Deadbridge Chant](https://web.archive.org/web/20140909000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Deadbridge]+[Chant]) 4 [Deathrite Shaman](https://web.archive.org/web/20140909000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Deathrite]+[Shaman]) 
-
-##### Colorless (24)
-
-2 [Swamp](https://web.archive.org/web/20140909000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Swamp]) 1 [Island](https://web.archive.org/web/20140909000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Island]) 4 [Forest](https://web.archive.org/web/20140909000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Forest]) 3 [Bojuka Bog](https://web.archive.org/web/20140909000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Bojuka]+[Bog]) 3 [Overgrown Tomb](https://web.archive.org/web/20140909000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Overgrown]+[Tomb]) 2 [Watery Grave](https://web.archive.org/web/20140909000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Watery]+[Grave]) 2 [Breeding Pool](https://web.archive.org/web/20140909000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Breeding]+[Pool]) 3 [Verdant Catacombs](https://web.archive.org/web/20140909000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Verdant]+[Catacombs]) 2 [Misty Rainforest](https://web.archive.org/web/20140909000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Misty]+[Rainforest]) 2 [Polluted Delta](https://web.archive.org/web/20140909000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Polluted]+[Delta]) 
-
-60 Cards 
-
-##### 1 (8)
-
-4 [Deathrite Shaman](https://web.archive.org/web/20140909000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Deathrite]+[Shaman]) 4 [Entomb](https://web.archive.org/web/20140909000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Entomb]) 
-
-##### 3 (8)
-
-4 [Riptide Entrancer](https://web.archive.org/web/20140909000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Riptide]+[Entrancer]) 2 [Harrow](https://web.archive.org/web/20140909000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Harrow]) 2 [Gaea's Bounty](https://web.archive.org/web/20140909000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Gaea]+[Bounty]) 
-
-##### 5 (8)
-
-4 [Shriekmaw](https://web.archive.org/web/20140909000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Shriekmaw]) 4 [Acidic Slime](https://web.archive.org/web/20140909000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Acidic]+[Slime]) 
-
-##### 6 (11)
-
-4 [Kheru Lich Lord](https://web.archive.org/web/20140909000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Kheru]+[Lich]+[Lord]) 3 [Deadbridge Chant](https://web.archive.org/web/20140909000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Deadbridge]+[Chant]) 4 [Grave Titan](https://web.archive.org/web/20140909000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Grave]+[Titan]) 
-
-##### 8 (1)
-
-1 [Griselbrand](https://web.archive.org/web/20140909000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Griselbrand]) 
-
-36 Cards 
-
-##### Common (14)
-
-2 [Harrow](https://web.archive.org/web/20140909000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Harrow]) 2 [Gaea's Bounty](https://web.archive.org/web/20140909000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Gaea]+[Bounty]) 2 [Swamp](https://web.archive.org/web/20140909000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Swamp]) 1 [Island](https://web.archive.org/web/20140909000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Island]) 4 [Forest](https://web.archive.org/web/20140909000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Forest]) 3 [Bojuka Bog](https://web.archive.org/web/20140909000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Bojuka]+[Bog]) 
-
-##### Uncommon (8)
-
-4 [Shriekmaw](https://web.archive.org/web/20140909000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Shriekmaw]) 4 [Acidic Slime](https://web.archive.org/web/20140909000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Acidic]+[Slime]) 
-
-##### Rare (30)
-
-4 [Kheru Lich Lord](https://web.archive.org/web/20140909000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Kheru]+[Lich]+[Lord]) 4 [Deathrite Shaman](https://web.archive.org/web/20140909000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Deathrite]+[Shaman]) 4 [Entomb](https://web.archive.org/web/20140909000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Entomb]) 4 [Riptide Entrancer](https://web.archive.org/web/20140909000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Riptide]+[Entrancer]) 3 [Overgrown Tomb](https://web.archive.org/web/20140909000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Overgrown]+[Tomb]) 2 [Watery Grave](https://web.archive.org/web/20140909000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Watery]+[Grave]) 2 [Breeding Pool](https://web.archive.org/web/20140909000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Breeding]+[Pool]) 3 [Verdant Catacombs](https://web.archive.org/web/20140909000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Verdant]+[Catacombs]) 2 [Misty Rainforest](https://web.archive.org/web/20140909000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Misty]+[Rainforest]) 2 [Polluted Delta](https://web.archive.org/web/20140909000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Polluted]+[Delta]) 
-
-##### Mythic (8)
-
-3 [Deadbridge Chant](https://web.archive.org/web/20140909000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Deadbridge]+[Chant]) 4 [Grave Titan](https://web.archive.org/web/20140909000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Grave]+[Titan]) 1 [Griselbrand](https://web.archive.org/web/20140909000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Griselbrand]) 
-
-60 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Kheru+Lich+Lord) 
-
-[Deal Another Hand](https://web.archive.org/web/20140909000000/http://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Entomb)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Entomb)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Kheru+Lich+Lord)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Watery+Grave)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Shriekmaw)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Grave+Titan)
+<section class="archive-deck" data-deck id="kheru_lich_lord">
+<h2>Kheru Lich Lord</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (25)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Kheru]+[Lich]+[Lord]">Kheru Lich Lord</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Deathrite]+[Shaman]">Deathrite Shaman</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Grave]+[Titan]">Grave Titan</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Riptide]+[Entrancer]">Riptide Entrancer</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Shriekmaw]">Shriekmaw</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Acidic]+[Slime]">Acidic Slime</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Griselbrand]">Griselbrand</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (2)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Gaea]+[Bounty]">Gaea's Bounty</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (6)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Entomb]">Entomb</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Harrow]">Harrow</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (3)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Deadbridge]+[Chant]">Deadbridge Chant</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (24)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Swamp]">Swamp</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Island]">Island</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Forest]">Forest</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Bojuka]+[Bog]">Bojuka Bog</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Overgrown]+[Tomb]">Overgrown Tomb</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Watery]+[Grave]">Watery Grave</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Breeding]+[Pool]">Breeding Pool</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Verdant]+[Catacombs]">Verdant Catacombs</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Misty]+[Rainforest]">Misty Rainforest</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Polluted]+[Delta]">Polluted Delta</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 I want all of my decks to run some kind of removal. It is just too dangerous to let your opponents play any creatures they want. With the Lich Lord around, I want creatures that kill other creatures when they enter the battlefield or do combat damage to an opponent, since the Lich Lord is going to double their effectiveness.
 

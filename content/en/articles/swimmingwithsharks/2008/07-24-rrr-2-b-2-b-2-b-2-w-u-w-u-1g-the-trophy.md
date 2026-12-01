@@ -668,7 +668,60 @@ Let’s take a look at his “Aussie Assault” deck, also played by four of his
   
   
 
-<table class="deck">&#10;<tbody><tr>&#10;<td></td>&#10;<td></td>&#10;<td></td>&#10;</tr>&#10;<tr>&#10;<td></td>&#10;<td>&#10;<table class="deckcontent">&#10;<tbody><tr>&#10;<td>&#10;<div>Aaron Nicastri - Australian National Championships</div>&#10;<div>Top 8 Aussie Assault</div>&#10;</td>&#10;<td><a href="https://web.archive.org/web/20080729044710/http://www.wizards.com/magic/samplehand.asp?x=mtgcom/daily/mf208&amp;decknum=1"><img alt="View a sample hand of this deck" src="https://i.ormos.uk/89/ee/89eebd5ce5d06d74c9ba059ac0595ba3e248212a27cb4e6d0fedc5dfc936cb40.gif"></a></td>&#10;</tr>&#10;<tr>&#10;<td>&#10;<table>&#10;<tbody><tr>&#10;<td colspan="2">&#10;<p>Main Deck</p>&#10;<p>60 cards&#10;                          </p>&#10;</td>&#10;</tr>&#10;<tr>&#10;<td>4 &#10;                            <a>Dakmor Salvage</a><br>4 &#10;                            <a>Gemstone Mine</a><br>4 &#10;                            <a>Graven Cairns</a><br>4 &#10;                            <a>Reflecting Pool</a><br>4 &#10;                            <a>Shivan Reef</a><br>4 &#10;                            <a>Vivid Creek</a><br>3 &#10;                            <a>Vivid Marsh</a><br><hr>27 lands<br><br><br>4 &#10;                            <a>Swans of Bryn Argoll</a><br>3 &#10;                            <a>Vendilion Clique</a><br><hr>7 creatures</td>&#10;<td>4 &#10;                            <a>Beseech the Queen</a><br>2 &#10;                            <a>Gaea's Blessing</a><br>4 &#10;                            <a>Lotus Bloom</a><br>4 &#10;                            <a>Ponder</a><br>4 &#10;                            <a>Seismic Assault</a><br>4 &#10;                            <a>Telling Time</a><br>4 &#10;                            <a>Thoughtseize</a><br><hr>26 other spells</td>&#10;</tr>&#10;</tbody></table>&#10;</td>&#10;<td>&#10;<table>&#10;<tbody><tr>&#10;<td>&#10;<p>Sideboard</p>&#10;<p></p>&#10;</td>&#10;</tr>&#10;<tr>&#10;<td>3 &#10;                            <a>Damnation</a><br>3 &#10;                            <a>Firespout</a><br>4 &#10;                            <a>Imp's Mischief</a><br>2 &#10;                            <a>Krosan Grip</a><br>3 &#10;                            <a>Pact of Negation</a><br><hr>15 sideboard cards</td>&#10;</tr>&#10;</tbody></table>&#10;</td>&#10;</tr>&#10;</tbody></table>&#10;</td>&#10;<td></td>&#10;</tr>&#10;<tr>&#10;<td></td>&#10;<td></td>&#10;<td></td>&#10;</tr>&#10;</tbody></table>
+<section class="archive-deck" data-deck>
+<h2>Aaron Nicastri - Australian National Championships</h2>
+<p class="archive-deck-subtitle">Top 8 Aussie Assault</p>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>27 lands</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Dakmor+Salvage">Dakmor Salvage</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Gemstone+Mine">Gemstone Mine</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Graven+Cairns">Graven Cairns</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Reflecting+Pool">Reflecting Pool</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Shivan+Reef">Shivan Reef</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Vivid+Creek">Vivid Creek</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Vivid+Marsh">Vivid Marsh</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>7 creatures</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Swans+of+Bryn+Argoll">Swans of Bryn Argoll</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Vendilion+Clique">Vendilion Clique</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>26 other spells</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Beseech+the+Queen">Beseech the Queen</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Gaea%27s+Blessing">Gaea's Blessing</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Lotus+Bloom">Lotus Bloom</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Ponder">Ponder</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Seismic+Assault">Seismic Assault</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Telling+Time">Telling Time</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Thoughtseize">Thoughtseize</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (15)</h3>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Damnation">Damnation</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Firespout">Firespout</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Imp%27s+Mischief">Imp's Mischief</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Krosan+Grip">Krosan Grip</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Pact+of+Negation">Pact of Negation</a></li>
+</ul>
+</div>
+</div>
+</div>
+</section>
 
   
 
@@ -772,13 +825,118 @@ Yours truly can’t resist showing these two awesome Standard decklists (faithfu
 
 Neil Crompton combined a huge number of creatures that happen to be red-green and happen to be Goblins with a huge number of lords that pump red-green creatures, pump Goblins, and are themselves red or green and Goblins. Tattermunge Maniac, Vexing Shusher, Boggart Ram-Gang, Boartusk Liege is a pretty sick curve. Despite all these red-green spells, the deck runs only Mountains, taking advantage of hybrids to play all the two-color spells.
 
-<table class="deck">&#10;<tbody><tr>&#10;<td></td>&#10;<td></td>&#10;<td></td>&#10;</tr>&#10;<tr>&#10;<td></td>&#10;<td>&#10;<table class="deckcontent">&#10;<tbody><tr>&#10;<td>&#10;<div>Neil Crompton</div>&#10;<div>Australian National Championships Last Chance Qualifier / Boartusk Goblins </div>&#10;</td>&#10;<td><a href="https://web.archive.org/web/20080727123051/http://www.wizards.com/magic/samplehand.asp?x=mtgcom/daily/mf208&amp;decknum=2"><img alt="View a sample hand of this deck" src="https://i.ormos.uk/89/ee/89eebd5ce5d06d74c9ba059ac0595ba3e248212a27cb4e6d0fedc5dfc936cb40.gif"></a></td>&#10;</tr>&#10;<tr>&#10;<td>&#10;<table>&#10;<tbody><tr>&#10;<td colspan="2">&#10;<p>Main Deck</p>&#10;<p>60 cards&#10;                          </p>&#10;</td>&#10;</tr>&#10;<tr>&#10;<td>23 &#10;                            <a>Mountain</a><br><hr>23 lands<br><br><br>4 &#10;                            <a>Boartusk Liege</a><br>4 &#10;                            <a>Boggart Ram-Gang</a><br>3 &#10;                            <a>Goblin King</a><br>3 &#10;                            <a>Magus of the Moon</a><br>4 &#10;                            <a>Mogg Fanatic</a><br>4 &#10;                            <a>Tattermunge Maniac</a><br>4 &#10;                            <a>Vexing Shusher</a><br><hr>26 creatures</td>&#10;<td>3 &#10;                            <a>Burn Trail</a><br>4 &#10;                            <a>Flame Javelin</a><br>4 &#10;                            <a>Incinerate</a><br><hr>11 other spells</td>&#10;</tr>&#10;</tbody></table>&#10;</td>&#10;<td>&#10;<table>&#10;<tbody><tr>&#10;<td>&#10;<p>Sideboard</p>&#10;<p></p>&#10;</td>&#10;</tr>&#10;<tr>&#10;<td>3 &#10;                            <a>Dragon's Claw</a><br>3 &#10;                            <a>Everlasting Torment</a><br>4 &#10;                            <a>Faerie Macabre</a><br>4 &#10;                            <a>Firespout</a><br>1 &#10;                            <a>Manabarbs</a><br><hr>15 sideboard cards</td>&#10;</tr>&#10;</tbody></table>&#10;</td>&#10;</tr>&#10;</tbody></table>&#10;</td>&#10;<td></td>&#10;</tr>&#10;<tr>&#10;<td></td>&#10;<td></td>&#10;<td></td>&#10;</tr>&#10;</tbody></table>
+<section class="archive-deck" data-deck>
+<h2>Neil Crompton</h2>
+<p class="archive-deck-subtitle">Australian National Championships Last Chance Qualifier / Boartusk Goblins</p>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>23 lands</h4>
+<ul>
+<li data-quantity="23"><span class="archive-deck-quantity">23</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Mountain">Mountain</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>26 creatures</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Boartusk+Liege">Boartusk Liege</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Boggart+Ram-Gang">Boggart Ram-Gang</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Goblin+King">Goblin King</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Magus+of+the+Moon">Magus of the Moon</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Mogg+Fanatic">Mogg Fanatic</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Tattermunge+Maniac">Tattermunge Maniac</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Vexing+Shusher">Vexing Shusher</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>11 other spells</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Burn+Trail">Burn Trail</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Flame+Javelin">Flame Javelin</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Incinerate">Incinerate</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (15)</h3>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Dragon%27s+Claw">Dragon's Claw</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Everlasting+Torment">Everlasting Torment</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Faerie+Macabre">Faerie Macabre</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Firespout">Firespout</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Manabarbs">Manabarbs</a></li>
+</ul>
+</div>
+</div>
+</div>
+</section>
 
   
 
 Geoffrey Marshall won his LCQ with a take on the classic MBC using Dusk Urchins and Beseech the Queen to fill in the gaps.
 
-<table class="deck">&#10;<tbody><tr>&#10;<td></td>&#10;<td></td>&#10;<td></td>&#10;</tr>&#10;<tr>&#10;<td></td>&#10;<td>&#10;<table class="deckcontent">&#10;<tbody><tr>&#10;<td>&#10;<div>Geoffrey Marshall</div>&#10;<div>Australian National Championships Last Chance Qualifier / MBC (Mono Black Control)</div>&#10;</td>&#10;<td><a href="https://web.archive.org/web/20080727123056/http://www.wizards.com/magic/samplehand.asp?x=mtgcom/daily/mf208&amp;decknum=3"><img alt="View a sample hand of this deck" src="https://i.ormos.uk/89/ee/89eebd5ce5d06d74c9ba059ac0595ba3e248212a27cb4e6d0fedc5dfc936cb40.gif"></a></td>&#10;</tr>&#10;<tr>&#10;<td>&#10;<table>&#10;<tbody><tr>&#10;<td colspan="2">&#10;<p>Main Deck</p>&#10;<p>60 cards&#10;                          </p>&#10;</td>&#10;</tr>&#10;<tr>&#10;<td>3 &#10;                            <a>Leechridden Swamp</a><br>3 &#10;                            <a>Mutavault</a><br>14 &#10;                            <a>Swamp</a><br>1 &#10;                            <a>Urborg, Tomb of Yawgmoth</a><br>2 &#10;                            <a>Urza's Factory</a><br><hr>23 lands<br><br><br>4 &#10;                            <a>Dusk Urchins</a><br>4 &#10;                            <a>Korlash, Heir to Blackblade</a><br>1 &#10;                            <a>Oona, Queen of the Fae</a><br>2 &#10;                            <a>Shriekmaw</a><br><hr>11 creatures</td>&#10;<td>3 &#10;                            <a>Beseech the Queen</a><br>4 &#10;                            <a>Bitterblossom</a><br>4 &#10;                            <a>Damnation</a><br>2 &#10;                            <a>Grim Harvest</a><br>2 &#10;                            <a>Loxodon Warhammer</a><br>1 &#10;                            <a>Mind Shatter</a><br>4 &#10;                            <a>Mind Stone</a><br>3 &#10;                            <a>Profane Command</a><br>3 &#10;                            <a>Tendrils of Corruption</a><br><hr>26 other spells</td>&#10;</tr>&#10;</tbody></table>&#10;</td>&#10;<td>&#10;<table>&#10;<tbody><tr>&#10;<td>&#10;<p>Sideboard</p>&#10;<p></p>&#10;</td>&#10;</tr>&#10;<tr>&#10;<td>2 &#10;                            <a>Extirpate</a><br>3 &#10;                            <a>Fulminator Mage</a><br>1 &#10;                            <a>Mind Shatter</a><br>1 &#10;                            <a>Shriekmaw</a><br>4 &#10;                            <a>Sudden Death</a><br>1 &#10;                            <a>Tendrils of Corruption</a><br>3 &#10;                            <a>Trip Noose</a><br><hr>15 sideboard cards</td>&#10;</tr>&#10;</tbody></table>&#10;</td>&#10;</tr>&#10;</tbody></table>&#10;</td>&#10;<td></td>&#10;</tr>&#10;<tr>&#10;<td></td>&#10;<td></td>&#10;<td></td>&#10;</tr>&#10;</tbody></table>
+<section class="archive-deck" data-deck>
+<h2>Geoffrey Marshall</h2>
+<p class="archive-deck-subtitle">Australian National Championships Last Chance Qualifier / MBC (Mono Black Control)</p>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>23 lands</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Leechridden+Swamp">Leechridden Swamp</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Mutavault">Mutavault</a></li>
+<li data-quantity="14"><span class="archive-deck-quantity">14</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Swamp">Swamp</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Urborg%2C+Tomb+of+Yawgmoth">Urborg, Tomb of Yawgmoth</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Urza%27s+Factory">Urza's Factory</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>11 creatures</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Dusk+Urchins">Dusk Urchins</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Korlash%2C+Heir+to+Blackblade">Korlash, Heir to Blackblade</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Oona%2C+Queen+of+the+Fae">Oona, Queen of the Fae</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Shriekmaw">Shriekmaw</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>26 other spells</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Beseech+the+Queen">Beseech the Queen</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Bitterblossom">Bitterblossom</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Damnation">Damnation</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Grim+Harvest">Grim Harvest</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Loxodon+Warhammer">Loxodon Warhammer</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Mind+Shatter">Mind Shatter</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Mind+Stone">Mind Stone</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Profane+Command">Profane Command</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Tendrils+of+Corruption">Tendrils of Corruption</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (15)</h3>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Extirpate">Extirpate</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Fulminator+Mage">Fulminator Mage</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Mind+Shatter">Mind Shatter</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Shriekmaw">Shriekmaw</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Sudden+Death">Sudden Death</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Tendrils+of+Corruption">Tendrils of Corruption</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Trip+Noose">Trip Noose</a></li>
+</ul>
+</div>
+</div>
+</div>
+</section>
 
 ### This Week’s Block Constructed PTQs
 

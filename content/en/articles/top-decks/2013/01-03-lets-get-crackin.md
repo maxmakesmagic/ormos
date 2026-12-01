@@ -75,101 +75,67 @@ However, **Magic Online** rewards innovation. Over the past two weeks, we've wat
 
 Let's take a look at Jokerstars's 4–0 list from a Daily Event on 12/31/2012.
 
-#### Jokerstars's Black-Red Burn
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (18)
-
-4 [Goblin Guide](https://web.archive.org/web/20130103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BGuide%5D) 3 [Grim Lavamancer](https://web.archive.org/web/20130103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrim%5D+%5BLavamancer%5D) 3 [Hellspark Elemental](https://web.archive.org/web/20130103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHellspark%5D+%5BElemental%5D) 4 [Spark Elemental](https://web.archive.org/web/20130103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpark%5D+%5BElemental%5D) 4 [Vexing Devil](https://web.archive.org/web/20130103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVexing%5D+%5BDevil%5D) 
-
-##### Sorcery (12)
-
-4 [Bump in the Night](https://web.archive.org/web/20130103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBump%5D+%5Bin%5D+%5Bthe%5D+%5BNight%5D) 4 [Lava Spike](https://web.archive.org/web/20130103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLava%5D+%5BSpike%5D) 4 [Rift Bolt](https://web.archive.org/web/20130103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRift%5D+%5BBolt%5D) 
-
-##### Instant (12)
-
-2 [Flames of the Blood Hand](https://web.archive.org/web/20130103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlames%5D+%5Bof%5D+%5Bthe%5D+%5BBlood%5D+%5BHand%5D) 4 [Lightning Bolt](https://web.archive.org/web/20130103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLightning%5D+%5BBolt%5D) 4 [Searing Blaze](https://web.archive.org/web/20130103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSearing%5D+%5BBlaze%5D) 2 [Shard Volley](https://web.archive.org/web/20130103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShard%5D+%5BVolley%5D) 
-
-##### Land (18)
-
-4 [Arid Mesa](https://web.archive.org/web/20130103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArid%5D+%5BMesa%5D) 4 [Blackcleave Cliffs](https://web.archive.org/web/20130103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlackcleave%5D+%5BCliffs%5D) 2 [Blood Crypt](https://web.archive.org/web/20130103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlood%5D+%5BCrypt%5D) 4 [Mountain](https://web.archive.org/web/20130103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 1 [Scalding Tarn](https://web.archive.org/web/20130103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScalding%5D+%5BTarn%5D) 3 [Teetering Peaks](https://web.archive.org/web/20130103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTeetering%5D+%5BPeaks%5D) 
-
-60 Cards 
-
-##### Sideboard (15)
-
-2 [Combust](https://web.archive.org/web/20130103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCombust%5D) 3 [Grafdigger's Cage](https://web.archive.org/web/20130103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrafdigger%5D+%5BCage%5D) 2 [Rakdos Charm](https://web.archive.org/web/20130103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRakdos%5D+%5BCharm%5D) 2 [Relic of Progenitus](https://web.archive.org/web/20130103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRelic%5D+%5Bof%5D+%5BProgenitus%5D) 3 [Smash to Smithereens](https://web.archive.org/web/20130103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSmash%5D+%5Bto%5D+%5BSmithereens%5D) 3 [Sudden Shock](https://web.archive.org/web/20130103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSudden%5D+%5BShock%5D) 
-
-##### Black (4)
-
-4 [Bump in the Night](https://web.archive.org/web/20130103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBump%5D+%5Bin%5D+%5Bthe%5D+%5BNight%5D) 
-
-##### Red (46)
-
-4 [Goblin Guide](https://web.archive.org/web/20130103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BGuide%5D) 3 [Grim Lavamancer](https://web.archive.org/web/20130103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrim%5D+%5BLavamancer%5D) 3 [Hellspark Elemental](https://web.archive.org/web/20130103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHellspark%5D+%5BElemental%5D) 4 [Spark Elemental](https://web.archive.org/web/20130103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpark%5D+%5BElemental%5D) 4 [Vexing Devil](https://web.archive.org/web/20130103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVexing%5D+%5BDevil%5D) 2 [Flames of the Blood Hand](https://web.archive.org/web/20130103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlames%5D+%5Bof%5D+%5Bthe%5D+%5BBlood%5D+%5BHand%5D) 4 [Lava Spike](https://web.archive.org/web/20130103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLava%5D+%5BSpike%5D) 4 [Lightning Bolt](https://web.archive.org/web/20130103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLightning%5D+%5BBolt%5D) 4 [Rift Bolt](https://web.archive.org/web/20130103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRift%5D+%5BBolt%5D) 4 [Searing Blaze](https://web.archive.org/web/20130103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSearing%5D+%5BBlaze%5D) 2 [Shard Volley](https://web.archive.org/web/20130103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShard%5D+%5BVolley%5D) 2 [Combust](https://web.archive.org/web/20130103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCombust%5D) 3 [Smash to Smithereens](https://web.archive.org/web/20130103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSmash%5D+%5Bto%5D+%5BSmithereens%5D) 3 [Sudden Shock](https://web.archive.org/web/20130103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSudden%5D+%5BShock%5D) 
-
-##### Multi colored (2)
-
-2 [Rakdos Charm](https://web.archive.org/web/20130103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRakdos%5D+%5BCharm%5D) 
-
-##### Colorless (23)
-
-4 [Arid Mesa](https://web.archive.org/web/20130103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArid%5D+%5BMesa%5D) 4 [Blackcleave Cliffs](https://web.archive.org/web/20130103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlackcleave%5D+%5BCliffs%5D) 2 [Blood Crypt](https://web.archive.org/web/20130103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlood%5D+%5BCrypt%5D) 4 [Mountain](https://web.archive.org/web/20130103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 1 [Scalding Tarn](https://web.archive.org/web/20130103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScalding%5D+%5BTarn%5D) 3 [Teetering Peaks](https://web.archive.org/web/20130103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTeetering%5D+%5BPeaks%5D) 3 [Grafdigger's Cage](https://web.archive.org/web/20130103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrafdigger%5D+%5BCage%5D) 2 [Relic of Progenitus](https://web.archive.org/web/20130103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRelic%5D+%5Bof%5D+%5BProgenitus%5D) 
-
-75 Cards 
-
-##### 1 (34)
-
-4 [Goblin Guide](https://web.archive.org/web/20130103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BGuide%5D) 3 [Grim Lavamancer](https://web.archive.org/web/20130103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrim%5D+%5BLavamancer%5D) 4 [Spark Elemental](https://web.archive.org/web/20130103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpark%5D+%5BElemental%5D) 4 [Vexing Devil](https://web.archive.org/web/20130103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVexing%5D+%5BDevil%5D) 4 [Bump in the Night](https://web.archive.org/web/20130103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBump%5D+%5Bin%5D+%5Bthe%5D+%5BNight%5D) 4 [Lava Spike](https://web.archive.org/web/20130103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLava%5D+%5BSpike%5D) 4 [Lightning Bolt](https://web.archive.org/web/20130103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLightning%5D+%5BBolt%5D) 2 [Shard Volley](https://web.archive.org/web/20130103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShard%5D+%5BVolley%5D) 3 [Grafdigger's Cage](https://web.archive.org/web/20130103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrafdigger%5D+%5BCage%5D) 2 [Relic of Progenitus](https://web.archive.org/web/20130103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRelic%5D+%5Bof%5D+%5BProgenitus%5D) 
-
-##### 2 (17)
-
-3 [Hellspark Elemental](https://web.archive.org/web/20130103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHellspark%5D+%5BElemental%5D) 4 [Searing Blaze](https://web.archive.org/web/20130103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSearing%5D+%5BBlaze%5D) 2 [Combust](https://web.archive.org/web/20130103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCombust%5D) 2 [Rakdos Charm](https://web.archive.org/web/20130103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRakdos%5D+%5BCharm%5D) 3 [Smash to Smithereens](https://web.archive.org/web/20130103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSmash%5D+%5Bto%5D+%5BSmithereens%5D) 3 [Sudden Shock](https://web.archive.org/web/20130103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSudden%5D+%5BShock%5D) 
-
-##### 3 (6)
-
-2 [Flames of the Blood Hand](https://web.archive.org/web/20130103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlames%5D+%5Bof%5D+%5Bthe%5D+%5BBlood%5D+%5BHand%5D) 4 [Rift Bolt](https://web.archive.org/web/20130103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRift%5D+%5BBolt%5D) 
-
-57 Cards 
-
-##### Common (30)
-
-4 [Mountain](https://web.archive.org/web/20130103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 3 [Teetering Peaks](https://web.archive.org/web/20130103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTeetering%5D+%5BPeaks%5D) 4 [Bump in the Night](https://web.archive.org/web/20130103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBump%5D+%5Bin%5D+%5Bthe%5D+%5BNight%5D) 4 [Lava Spike](https://web.archive.org/web/20130103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLava%5D+%5BSpike%5D) 4 [Rift Bolt](https://web.archive.org/web/20130103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRift%5D+%5BBolt%5D) 4 [Searing Blaze](https://web.archive.org/web/20130103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSearing%5D+%5BBlaze%5D) 2 [Shard Volley](https://web.archive.org/web/20130103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShard%5D+%5BVolley%5D) 2 [Relic of Progenitus](https://web.archive.org/web/20130103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRelic%5D+%5Bof%5D+%5BProgenitus%5D) 3 [Smash to Smithereens](https://web.archive.org/web/20130103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSmash%5D+%5Bto%5D+%5BSmithereens%5D) 
-
-##### Uncommon (16)
-
-3 [Hellspark Elemental](https://web.archive.org/web/20130103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHellspark%5D+%5BElemental%5D) 4 [Spark Elemental](https://web.archive.org/web/20130103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpark%5D+%5BElemental%5D) 2 [Flames of the Blood Hand](https://web.archive.org/web/20130103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlames%5D+%5Bof%5D+%5Bthe%5D+%5BBlood%5D+%5BHand%5D) 2 [Combust](https://web.archive.org/web/20130103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCombust%5D) 2 [Rakdos Charm](https://web.archive.org/web/20130103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRakdos%5D+%5BCharm%5D) 3 [Sudden Shock](https://web.archive.org/web/20130103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSudden%5D+%5BShock%5D) 
-
-##### Rare (25)
-
-4 [Arid Mesa](https://web.archive.org/web/20130103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArid%5D+%5BMesa%5D) 2 [Blood Crypt](https://web.archive.org/web/20130103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlood%5D+%5BCrypt%5D) 1 [Scalding Tarn](https://web.archive.org/web/20130103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScalding%5D+%5BTarn%5D) 4 [Goblin Guide](https://web.archive.org/web/20130103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BGuide%5D) 3 [Grim Lavamancer](https://web.archive.org/web/20130103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrim%5D+%5BLavamancer%5D) 4 [Vexing Devil](https://web.archive.org/web/20130103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVexing%5D+%5BDevil%5D) 4 [Lightning Bolt](https://web.archive.org/web/20130103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLightning%5D+%5BBolt%5D) 3 [Grafdigger's Cage](https://web.archive.org/web/20130103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrafdigger%5D+%5BCage%5D) 
-
-##### Mythic (4)
-
-4 [Blackcleave Cliffs](https://web.archive.org/web/20130103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlackcleave%5D+%5BCliffs%5D) 
-
-75 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Arid+Mesa)
-
-[Deal Another Hand](https://web.archive.org/web/20130103000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Scalding+Tarn)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Bump+in+the+Night)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Goblin+Guide)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Bump+in+the+Night)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Lava+Spike)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Flames+of+the+Blood+Hand)
-
-a:24:{i:0;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Arid Mesa";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";}i:1;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Blackcleave Cliffs";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";}i:2;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Blood Crypt";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"2";}i:3;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Mountain";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";}i:4;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Scalding Tarn";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";}i:5;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Teetering Peaks";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"3";}i:6;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Goblin Guide";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:7;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Grim Lavamancer";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";}i:8;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Hellspark Elemental";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";}i:9;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Spark Elemental";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:10;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Vexing Devil";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:11;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Bump in the Night";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";}i:12;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:24:"Flames of the Blood Hand";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"2";}i:13;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Lava Spike";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";}i:14;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Lightning Bolt";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";}i:15;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Rift Bolt";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";}i:16;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Searing Blaze";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";}i:17;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Shard Volley";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"2";}i:18;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:7:"Combust";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";i:0;}i:19;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Grafdigger's Cage";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"artifact";s:10:"deck\_count";i:0;}i:20;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Rakdos Charm";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";i:0;}i:21;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Relic of Progenitus";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"artifact";s:10:"deck\_count";i:0;}i:22;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Smash to Smithereens";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";i:0;}i:23;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Sudden Shock";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";i:0;}} 
+<section class="archive-deck" data-deck id="jokerstarss_black-red_burn">
+<h2>Jokerstars's Black-Red Burn</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (18)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BGuide%5D">Goblin Guide</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrim%5D+%5BLavamancer%5D">Grim Lavamancer</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHellspark%5D+%5BElemental%5D">Hellspark Elemental</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpark%5D+%5BElemental%5D">Spark Elemental</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVexing%5D+%5BDevil%5D">Vexing Devil</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (12)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBump%5D+%5Bin%5D+%5Bthe%5D+%5BNight%5D">Bump in the Night</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLava%5D+%5BSpike%5D">Lava Spike</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRift%5D+%5BBolt%5D">Rift Bolt</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (12)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlames%5D+%5Bof%5D+%5Bthe%5D+%5BBlood%5D+%5BHand%5D">Flames of the Blood Hand</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLightning%5D+%5BBolt%5D">Lightning Bolt</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSearing%5D+%5BBlaze%5D">Searing Blaze</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShard%5D+%5BVolley%5D">Shard Volley</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (18)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArid%5D+%5BMesa%5D">Arid Mesa</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlackcleave%5D+%5BCliffs%5D">Blackcleave Cliffs</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlood%5D+%5BCrypt%5D">Blood Crypt</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D">Mountain</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScalding%5D+%5BTarn%5D">Scalding Tarn</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTeetering%5D+%5BPeaks%5D">Teetering Peaks</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (15)</h3>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCombust%5D">Combust</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrafdigger%5D+%5BCage%5D">Grafdigger's Cage</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRakdos%5D+%5BCharm%5D">Rakdos Charm</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRelic%5D+%5Bof%5D+%5BProgenitus%5D">Relic of Progenitus</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSmash%5D+%5Bto%5D+%5BSmithereens%5D">Smash to Smithereens</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSudden%5D+%5BShock%5D">Sudden Shock</a></li>
+</ul>
+</div>
+</div>
+</div>
+</section>
 
   
 
@@ -221,93 +187,54 @@ These decisions seem small, but these are the small edges that the better Burn p
 
 We can expect Skullcrack to be present, in some number, in every Burn deck post-*Gatecrash*. After sideboarding, I wouldn't expect a pyromancer to have fewer than four copies. Here's a sample decklist of something I would expect to see on **Magic Online** after *Gatecrash*'s release. 
 
-#### Jake's New Burn
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (17)
-
-4 [Spark Elemental](https://web.archive.org/web/20130103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpark%5D+%5BElemental%5D) 4 [Vexing Devil](https://web.archive.org/web/20130103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVexing%5D+%5BDevil%5D) 4 [Goblin Guide](https://web.archive.org/web/20130103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BGuide%5D) 2 [Hellspark Elemental](https://web.archive.org/web/20130103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHellspark%5D+%5BElemental%5D) 3 [Grim Lavamancer](https://web.archive.org/web/20130103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrim%5D+%5BLavamancer%5D) 
-
-##### Sorcery (12)
-
-4 [Bump in the Night](https://web.archive.org/web/20130103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBump%5D+%5Bin%5D+%5Bthe%5D+%5BNight%5D) 4 [Lava Spike](https://web.archive.org/web/20130103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLava%5D+%5BSpike%5D) 4 [Rift Bolt](https://web.archive.org/web/20130103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRift%5D+%5BBolt%5D) 
-
-##### Instant (14)
-
-4 [Skullcrack](https://web.archive.org/web/20130103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkullcrack%5D) 4 [Lightning Bolt](https://web.archive.org/web/20130103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLightning%5D+%5BBolt%5D) 2 [Shard Volley](https://web.archive.org/web/20130103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShard%5D+%5BVolley%5D) 4 [Searing Blaze](https://web.archive.org/web/20130103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSearing%5D+%5BBlaze%5D) 
-
-##### Land (17)
-
-3 [Teetering Peaks](https://web.archive.org/web/20130103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTeetering%5D+%5BPeaks%5D) 4 [Blackcleave Cliffs](https://web.archive.org/web/20130103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlackcleave%5D+%5BCliffs%5D) 2 [Blood Crypt](https://web.archive.org/web/20130103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlood%5D+%5BCrypt%5D) 2 [Mountain](https://web.archive.org/web/20130103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 3 [Arid Mesa](https://web.archive.org/web/20130103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArid%5D+%5BMesa%5D) 3 [Scalding Tarn](https://web.archive.org/web/20130103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScalding%5D+%5BTarn%5D) 
-
-60 Cards 
-
-##### Black (4)
-
-4 [Bump in the Night](https://web.archive.org/web/20130103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBump%5D+%5Bin%5D+%5Bthe%5D+%5BNight%5D) 
-
-##### Red (39)
-
-4 [Spark Elemental](https://web.archive.org/web/20130103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpark%5D+%5BElemental%5D) 4 [Vexing Devil](https://web.archive.org/web/20130103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVexing%5D+%5BDevil%5D) 4 [Goblin Guide](https://web.archive.org/web/20130103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BGuide%5D) 2 [Hellspark Elemental](https://web.archive.org/web/20130103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHellspark%5D+%5BElemental%5D) 3 [Grim Lavamancer](https://web.archive.org/web/20130103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrim%5D+%5BLavamancer%5D) 4 [Skullcrack](https://web.archive.org/web/20130103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkullcrack%5D) 4 [Lava Spike](https://web.archive.org/web/20130103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLava%5D+%5BSpike%5D) 4 [Lightning Bolt](https://web.archive.org/web/20130103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLightning%5D+%5BBolt%5D) 4 [Rift Bolt](https://web.archive.org/web/20130103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRift%5D+%5BBolt%5D) 2 [Shard Volley](https://web.archive.org/web/20130103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShard%5D+%5BVolley%5D) 4 [Searing Blaze](https://web.archive.org/web/20130103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSearing%5D+%5BBlaze%5D) 
-
-##### Colorless (17)
-
-3 [Teetering Peaks](https://web.archive.org/web/20130103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTeetering%5D+%5BPeaks%5D) 4 [Blackcleave Cliffs](https://web.archive.org/web/20130103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlackcleave%5D+%5BCliffs%5D) 2 [Blood Crypt](https://web.archive.org/web/20130103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlood%5D+%5BCrypt%5D) 2 [Mountain](https://web.archive.org/web/20130103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 3 [Arid Mesa](https://web.archive.org/web/20130103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArid%5D+%5BMesa%5D) 3 [Scalding Tarn](https://web.archive.org/web/20130103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScalding%5D+%5BTarn%5D) 
-
-60 Cards 
-
-##### 1 (29)
-
-4 [Spark Elemental](https://web.archive.org/web/20130103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpark%5D+%5BElemental%5D) 4 [Vexing Devil](https://web.archive.org/web/20130103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVexing%5D+%5BDevil%5D) 4 [Goblin Guide](https://web.archive.org/web/20130103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BGuide%5D) 3 [Grim Lavamancer](https://web.archive.org/web/20130103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrim%5D+%5BLavamancer%5D) 4 [Bump in the Night](https://web.archive.org/web/20130103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBump%5D+%5Bin%5D+%5Bthe%5D+%5BNight%5D) 4 [Lava Spike](https://web.archive.org/web/20130103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLava%5D+%5BSpike%5D) 4 [Lightning Bolt](https://web.archive.org/web/20130103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLightning%5D+%5BBolt%5D) 2 [Shard Volley](https://web.archive.org/web/20130103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShard%5D+%5BVolley%5D) 
-
-##### 2 (10)
-
-2 [Hellspark Elemental](https://web.archive.org/web/20130103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHellspark%5D+%5BElemental%5D) 4 [Skullcrack](https://web.archive.org/web/20130103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkullcrack%5D) 4 [Searing Blaze](https://web.archive.org/web/20130103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSearing%5D+%5BBlaze%5D) 
-
-##### 3 (4)
-
-4 [Rift Bolt](https://web.archive.org/web/20130103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRift%5D+%5BBolt%5D) 
-
-43 Cards 
-
-##### Common (23)
-
-3 [Teetering Peaks](https://web.archive.org/web/20130103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTeetering%5D+%5BPeaks%5D) 2 [Mountain](https://web.archive.org/web/20130103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 4 [Bump in the Night](https://web.archive.org/web/20130103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBump%5D+%5Bin%5D+%5Bthe%5D+%5BNight%5D) 4 [Lava Spike](https://web.archive.org/web/20130103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLava%5D+%5BSpike%5D) 4 [Rift Bolt](https://web.archive.org/web/20130103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRift%5D+%5BBolt%5D) 2 [Shard Volley](https://web.archive.org/web/20130103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShard%5D+%5BVolley%5D) 4 [Searing Blaze](https://web.archive.org/web/20130103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSearing%5D+%5BBlaze%5D) 
-
-##### Uncommon (10)
-
-4 [Spark Elemental](https://web.archive.org/web/20130103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpark%5D+%5BElemental%5D) 2 [Hellspark Elemental](https://web.archive.org/web/20130103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHellspark%5D+%5BElemental%5D) 4 [Skullcrack](https://web.archive.org/web/20130103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkullcrack%5D) 
-
-##### Rare (23)
-
-2 [Blood Crypt](https://web.archive.org/web/20130103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlood%5D+%5BCrypt%5D) 3 [Arid Mesa](https://web.archive.org/web/20130103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArid%5D+%5BMesa%5D) 3 [Scalding Tarn](https://web.archive.org/web/20130103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScalding%5D+%5BTarn%5D) 4 [Vexing Devil](https://web.archive.org/web/20130103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVexing%5D+%5BDevil%5D) 4 [Goblin Guide](https://web.archive.org/web/20130103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BGuide%5D) 3 [Grim Lavamancer](https://web.archive.org/web/20130103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrim%5D+%5BLavamancer%5D) 4 [Lightning Bolt](https://web.archive.org/web/20130103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLightning%5D+%5BBolt%5D) 
-
-##### Mythic (4)
-
-4 [Blackcleave Cliffs](https://web.archive.org/web/20130103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlackcleave%5D+%5BCliffs%5D) 
-
-60 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Teetering+Peaks)
-
-[Deal Another Hand](https://web.archive.org/web/20130103000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Spark+Elemental)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Skullcrack)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Bump+in+the+Night)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Scalding+Tarn)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Grim+Lavamancer)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Scalding+Tarn)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Skullcrack)
-
-a:18:{i:0;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Teetering Peaks";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"3";}i:1;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Blackcleave Cliffs";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";}i:2;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Blood Crypt";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"2";}i:3;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Mountain";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"2";}i:4;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Arid Mesa";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"3";}i:5;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Scalding Tarn";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"3";}i:6;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Spark Elemental";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:7;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Vexing Devil";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:8;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Goblin Guide";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:9;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Hellspark Elemental";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";}i:10;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Grim Lavamancer";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";}i:11;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Skullcrack";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";}i:12;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Bump in the Night";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";}i:13;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Lava Spike";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";}i:14;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Lightning Bolt";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";}i:15;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Rift Bolt";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";}i:16;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Shard Volley";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"2";}i:17;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Searing Blaze";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";}} 
+<section class="archive-deck" data-deck id="jakes_new_burn">
+<h2>Jake's New Burn</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (17)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpark%5D+%5BElemental%5D">Spark Elemental</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVexing%5D+%5BDevil%5D">Vexing Devil</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BGuide%5D">Goblin Guide</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHellspark%5D+%5BElemental%5D">Hellspark Elemental</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrim%5D+%5BLavamancer%5D">Grim Lavamancer</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (12)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBump%5D+%5Bin%5D+%5Bthe%5D+%5BNight%5D">Bump in the Night</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLava%5D+%5BSpike%5D">Lava Spike</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRift%5D+%5BBolt%5D">Rift Bolt</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (14)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkullcrack%5D">Skullcrack</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLightning%5D+%5BBolt%5D">Lightning Bolt</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShard%5D+%5BVolley%5D">Shard Volley</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSearing%5D+%5BBlaze%5D">Searing Blaze</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (17)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTeetering%5D+%5BPeaks%5D">Teetering Peaks</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlackcleave%5D+%5BCliffs%5D">Blackcleave Cliffs</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlood%5D+%5BCrypt%5D">Blood Crypt</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D">Mountain</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArid%5D+%5BMesa%5D">Arid Mesa</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScalding%5D+%5BTarn%5D">Scalding Tarn</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
   
 

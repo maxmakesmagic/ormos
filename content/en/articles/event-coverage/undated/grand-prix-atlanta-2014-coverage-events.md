@@ -663,127 +663,92 @@ Grand Prix Atlanta 2014 - Round 4
 
 GRAND PRIX ATLANTA 2014TOP 8 DECKLISTS
 
-#### TOMOHARU SAITO - GRAND PRIX ATLANTA 2014
-
-##### 
-
-[![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)](https://web.archive.org/web/20141014182849/http://magic.wizards.com/en/decklist/deck-list-5e6891784ad4444d0ca502239707419f.txt?n=TOMOHARU%20SAITO%20-%20GRAND%20PRIX%20ATLANTA%202014)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (16)
-
-3 [Akroan Mastiff](https://web.archive.org/web/20141014182849/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Akroan%2BMastiff) 1 [Bladetusk Boar](https://web.archive.org/web/20141014182849/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Bladetusk%2BBoar) 1 [Eidolon of Countless Battles](https://web.archive.org/web/20141014182849/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Eidolon%2Bof%2BCountless%2BBattles) 1 [Forgeborn Oreads](https://web.archive.org/web/20141014182849/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Forgeborn%2BOreads) 1 [Lagonna-Band Trailblazer](https://web.archive.org/web/20141014182849/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Lagonna-Band%2BTrailblazer) 1 [Leonin Snarecaster](https://web.archive.org/web/20141014182849/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Leonin%2BSnarecaster) 2 [Minotaur Skullcleaver](https://web.archive.org/web/20141014182849/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Minotaur%2BSkullcleaver) 1 [Oreskos Sun Guide](https://web.archive.org/web/20141014182849/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Oreskos%2BSun%2BGuide) 1 [Oreskos Swiftclaw](https://web.archive.org/web/20141014182849/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Oreskos%2BSwiftclaw) 1 [Satyr Hoplite](https://web.archive.org/web/20141014182849/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Satyr%2BHoplite) 1 [Sigiled Skink](https://web.archive.org/web/20141014182849/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Sigiled%2BSkink) 1 [Spearpoint Oread](https://web.archive.org/web/20141014182849/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Spearpoint%2BOread) 1 [Wingsteed Rider](https://web.archive.org/web/20141014182849/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Wingsteed%2BRider) 
-
-##### Sorcery (1)
-
-1 [Bolt of Keranos](https://web.archive.org/web/20141014182849/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Bolt%2Bof%2BKeranos) 
-
-##### Instant (3)
-
-1 [Divine Verdict](https://web.archive.org/web/20141014182849/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Divine%2BVerdict) 2 [Rise to the Challenge](https://web.archive.org/web/20141014182849/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Rise%2Bto%2Bthe%2BChallenge) 
-
-##### Artifact (1)
-
-1 [Spear of Heliod](https://web.archive.org/web/20141014182849/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Spear%2Bof%2BHeliod) 
-
-##### Enchantment (3)
-
-1 [Chained to the Rocks](https://web.archive.org/web/20141014182849/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Chained%2Bto%2Bthe%2BRocks) 1 [Dragon Mantle](https://web.archive.org/web/20141014182849/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Dragon%2BMantle) 1 [Ordeal of Heliod](https://web.archive.org/web/20141014182849/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Ordeal%2Bof%2BHeliod) 
-
-##### Land (16)
-
-7 [Mountain](https://web.archive.org/web/20141014182849/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Mountain) 9 [Plains](https://web.archive.org/web/20141014182849/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Plains) 
-
-40 Cards 
-
-##### Sideboard (18)
-
-1 [Acolyte's Reward](https://web.archive.org/web/20141014182849/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Acolyte%2527s%2BReward) 1 [Akroan Crusader](https://web.archive.org/web/20141014182849/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Akroan%2BCrusader) 1 [Bearer of the Heavens](https://web.archive.org/web/20141014182849/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Bearer%2Bof%2Bthe%2BHeavens) 1 [Dictate of Erebos](https://web.archive.org/web/20141014182849/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Dictate%2Bof%2BErebos) 1 [Elite Skirmisher](https://web.archive.org/web/20141014182849/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Elite%2BSkirmisher) 1 [Nyxborn Rollicker](https://web.archive.org/web/20141014182849/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Nyxborn%2BRollicker) 1 [Peak Eruption](https://web.archive.org/web/20141014182849/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Peak%2BEruption) 1 [Priest of Iroas](https://web.archive.org/web/20141014182849/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Priest%2Bof%2BIroas) 1 [Quarry Colossus](https://web.archive.org/web/20141014182849/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Quarry%2BColossus) 2 [Reckless Reveler](https://web.archive.org/web/20141014182849/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Reckless%2BReveler) 1 [Satyr Wayfinder](https://web.archive.org/web/20141014182849/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Satyr%2BWayfinder) 1 [Searing Blood](https://web.archive.org/web/20141014182849/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Searing%2BBlood) 1 [Silent Artisan](https://web.archive.org/web/20141014182849/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Silent%2BArtisan) 1 [Starfall](https://web.archive.org/web/20141014182849/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Starfall) 1 [Thassa's Rebuff](https://web.archive.org/web/20141014182849/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Thassa%2527s%2BRebuff) 1 [Thunderous Might](https://web.archive.org/web/20141014182849/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Thunderous%2BMight) 1 [Tormented Thoughts](https://web.archive.org/web/20141014182849/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Tormented%2BThoughts) 
-
-##### White (17)
-
-3 [Akroan Mastiff](https://web.archive.org/web/20141014182849/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Akroan%2BMastiff) 1 [Eidolon of Countless Battles](https://web.archive.org/web/20141014182849/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Eidolon%2Bof%2BCountless%2BBattles) 1 [Lagonna-Band Trailblazer](https://web.archive.org/web/20141014182849/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Lagonna-Band%2BTrailblazer) 1 [Leonin Snarecaster](https://web.archive.org/web/20141014182849/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Leonin%2BSnarecaster) 1 [Oreskos Sun Guide](https://web.archive.org/web/20141014182849/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Oreskos%2BSun%2BGuide) 1 [Oreskos Swiftclaw](https://web.archive.org/web/20141014182849/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Oreskos%2BSwiftclaw) 1 [Wingsteed Rider](https://web.archive.org/web/20141014182849/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Wingsteed%2BRider) 1 [Chained to the Rocks](https://web.archive.org/web/20141014182849/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Chained%2Bto%2Bthe%2BRocks) 1 [Divine Verdict](https://web.archive.org/web/20141014182849/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Divine%2BVerdict) 1 [Ordeal of Heliod](https://web.archive.org/web/20141014182849/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Ordeal%2Bof%2BHeliod) 1 [Spear of Heliod](https://web.archive.org/web/20141014182849/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Spear%2Bof%2BHeliod) 1 [Acolyte's Reward](https://web.archive.org/web/20141014182849/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Acolyte%2527s%2BReward) 1 [Elite Skirmisher](https://web.archive.org/web/20141014182849/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Elite%2BSkirmisher) 1 [Quarry Colossus](https://web.archive.org/web/20141014182849/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Quarry%2BColossus) 1 [Silent Artisan](https://web.archive.org/web/20141014182849/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Silent%2BArtisan) 
-
-##### Blue (1)
-
-1 [Thassa's Rebuff](https://web.archive.org/web/20141014182849/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Thassa%2527s%2BRebuff) 
-
-##### Black (2)
-
-1 [Dictate of Erebos](https://web.archive.org/web/20141014182849/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Dictate%2Bof%2BErebos) 1 [Tormented Thoughts](https://web.archive.org/web/20141014182849/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Tormented%2BThoughts) 
-
-##### Red (21)
-
-1 [Bladetusk Boar](https://web.archive.org/web/20141014182849/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Bladetusk%2BBoar) 1 [Forgeborn Oreads](https://web.archive.org/web/20141014182849/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Forgeborn%2BOreads) 2 [Minotaur Skullcleaver](https://web.archive.org/web/20141014182849/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Minotaur%2BSkullcleaver) 1 [Satyr Hoplite](https://web.archive.org/web/20141014182849/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Satyr%2BHoplite) 1 [Sigiled Skink](https://web.archive.org/web/20141014182849/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Sigiled%2BSkink) 1 [Spearpoint Oread](https://web.archive.org/web/20141014182849/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Spearpoint%2BOread) 1 [Bolt of Keranos](https://web.archive.org/web/20141014182849/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Bolt%2Bof%2BKeranos) 1 [Dragon Mantle](https://web.archive.org/web/20141014182849/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Dragon%2BMantle) 2 [Rise to the Challenge](https://web.archive.org/web/20141014182849/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Rise%2Bto%2Bthe%2BChallenge) 1 [Akroan Crusader](https://web.archive.org/web/20141014182849/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Akroan%2BCrusader) 1 [Bearer of the Heavens](https://web.archive.org/web/20141014182849/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Bearer%2Bof%2Bthe%2BHeavens) 1 [Nyxborn Rollicker](https://web.archive.org/web/20141014182849/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Nyxborn%2BRollicker) 1 [Peak Eruption](https://web.archive.org/web/20141014182849/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Peak%2BEruption) 1 [Priest of Iroas](https://web.archive.org/web/20141014182849/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Priest%2Bof%2BIroas) 2 [Reckless Reveler](https://web.archive.org/web/20141014182849/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Reckless%2BReveler) 1 [Searing Blood](https://web.archive.org/web/20141014182849/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Searing%2BBlood) 1 [Starfall](https://web.archive.org/web/20141014182849/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Starfall) 1 [Thunderous Might](https://web.archive.org/web/20141014182849/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Thunderous%2BMight) 
-
-##### Green (1)
-
-1 [Satyr Wayfinder](https://web.archive.org/web/20141014182849/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Satyr%2BWayfinder) 
-
-##### Colorless (16)
-
-7 [Mountain](https://web.archive.org/web/20141014182849/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Mountain) 9 [Plains](https://web.archive.org/web/20141014182849/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Plains) 
-
-58 Cards 
-
-##### 1 (7)
-
-1 [Lagonna-Band Trailblazer](https://web.archive.org/web/20141014182849/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Lagonna-Band%2BTrailblazer) 1 [Satyr Hoplite](https://web.archive.org/web/20141014182849/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Satyr%2BHoplite) 1 [Chained to the Rocks](https://web.archive.org/web/20141014182849/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Chained%2Bto%2Bthe%2BRocks) 1 [Dragon Mantle](https://web.archive.org/web/20141014182849/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Dragon%2BMantle) 1 [Akroan Crusader](https://web.archive.org/web/20141014182849/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Akroan%2BCrusader) 1 [Nyxborn Rollicker](https://web.archive.org/web/20141014182849/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Nyxborn%2BRollicker) 1 [Priest of Iroas](https://web.archive.org/web/20141014182849/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Priest%2Bof%2BIroas) 
-
-##### 2 (14)
-
-1 [Leonin Snarecaster](https://web.archive.org/web/20141014182849/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Leonin%2BSnarecaster) 1 [Oreskos Sun Guide](https://web.archive.org/web/20141014182849/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Oreskos%2BSun%2BGuide) 1 [Oreskos Swiftclaw](https://web.archive.org/web/20141014182849/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Oreskos%2BSwiftclaw) 1 [Sigiled Skink](https://web.archive.org/web/20141014182849/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Sigiled%2BSkink) 1 [Ordeal of Heliod](https://web.archive.org/web/20141014182849/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Ordeal%2Bof%2BHeliod) 2 [Rise to the Challenge](https://web.archive.org/web/20141014182849/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Rise%2Bto%2Bthe%2BChallenge) 1 [Acolyte's Reward](https://web.archive.org/web/20141014182849/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Acolyte%2527s%2BReward) 2 [Reckless Reveler](https://web.archive.org/web/20141014182849/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Reckless%2BReveler) 1 [Satyr Wayfinder](https://web.archive.org/web/20141014182849/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Satyr%2BWayfinder) 1 [Searing Blood](https://web.archive.org/web/20141014182849/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Searing%2BBlood) 1 [Thassa's Rebuff](https://web.archive.org/web/20141014182849/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Thassa%2527s%2BRebuff) 1 [Thunderous Might](https://web.archive.org/web/20141014182849/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Thunderous%2BMight) 
-
-##### 3 (10)
-
-1 [Eidolon of Countless Battles](https://web.archive.org/web/20141014182849/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Eidolon%2Bof%2BCountless%2BBattles) 2 [Minotaur Skullcleaver](https://web.archive.org/web/20141014182849/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Minotaur%2BSkullcleaver) 1 [Spearpoint Oread](https://web.archive.org/web/20141014182849/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Spearpoint%2BOread) 1 [Wingsteed Rider](https://web.archive.org/web/20141014182849/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Wingsteed%2BRider) 1 [Bolt of Keranos](https://web.archive.org/web/20141014182849/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Bolt%2Bof%2BKeranos) 1 [Spear of Heliod](https://web.archive.org/web/20141014182849/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Spear%2Bof%2BHeliod) 1 [Elite Skirmisher](https://web.archive.org/web/20141014182849/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Elite%2BSkirmisher) 1 [Peak Eruption](https://web.archive.org/web/20141014182849/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Peak%2BEruption) 1 [Tormented Thoughts](https://web.archive.org/web/20141014182849/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Tormented%2BThoughts) 
-
-##### 4 (6)
-
-3 [Akroan Mastiff](https://web.archive.org/web/20141014182849/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Akroan%2BMastiff) 1 [Bladetusk Boar](https://web.archive.org/web/20141014182849/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Bladetusk%2BBoar) 1 [Forgeborn Oreads](https://web.archive.org/web/20141014182849/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Forgeborn%2BOreads) 1 [Divine Verdict](https://web.archive.org/web/20141014182849/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Divine%2BVerdict) 
-
-##### 5 (3)
-
-1 [Dictate of Erebos](https://web.archive.org/web/20141014182849/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Dictate%2Bof%2BErebos) 1 [Silent Artisan](https://web.archive.org/web/20141014182849/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Silent%2BArtisan) 1 [Starfall](https://web.archive.org/web/20141014182849/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Starfall) 
-
-##### 7 (1)
-
-1 [Quarry Colossus](https://web.archive.org/web/20141014182849/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Quarry%2BColossus) 
-
-##### 8 (1)
-
-1 [Bearer of the Heavens](https://web.archive.org/web/20141014182849/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Bearer%2Bof%2Bthe%2BHeavens) 
-
-42 Cards 
-
-##### Common (44)
-
-7 [Mountain](https://web.archive.org/web/20141014182849/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Mountain) 9 [Plains](https://web.archive.org/web/20141014182849/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Plains) 3 [Akroan Mastiff](https://web.archive.org/web/20141014182849/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Akroan%2BMastiff) 1 [Bladetusk Boar](https://web.archive.org/web/20141014182849/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Bladetusk%2BBoar) 1 [Lagonna-Band Trailblazer](https://web.archive.org/web/20141014182849/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Lagonna-Band%2BTrailblazer) 1 [Leonin Snarecaster](https://web.archive.org/web/20141014182849/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Leonin%2BSnarecaster) 2 [Minotaur Skullcleaver](https://web.archive.org/web/20141014182849/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Minotaur%2BSkullcleaver) 1 [Oreskos Sun Guide](https://web.archive.org/web/20141014182849/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Oreskos%2BSun%2BGuide) 1 [Oreskos Swiftclaw](https://web.archive.org/web/20141014182849/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Oreskos%2BSwiftclaw) 1 [Satyr Hoplite](https://web.archive.org/web/20141014182849/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Satyr%2BHoplite) 1 [Sigiled Skink](https://web.archive.org/web/20141014182849/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Sigiled%2BSkink) 1 [Spearpoint Oread](https://web.archive.org/web/20141014182849/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Spearpoint%2BOread) 1 [Wingsteed Rider](https://web.archive.org/web/20141014182849/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Wingsteed%2BRider) 1 [Bolt of Keranos](https://web.archive.org/web/20141014182849/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Bolt%2Bof%2BKeranos) 1 [Divine Verdict](https://web.archive.org/web/20141014182849/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Divine%2BVerdict) 1 [Dragon Mantle](https://web.archive.org/web/20141014182849/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Dragon%2BMantle) 2 [Rise to the Challenge](https://web.archive.org/web/20141014182849/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Rise%2Bto%2Bthe%2BChallenge) 1 [Akroan Crusader](https://web.archive.org/web/20141014182849/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Akroan%2BCrusader) 1 [Elite Skirmisher](https://web.archive.org/web/20141014182849/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Elite%2BSkirmisher) 1 [Nyxborn Rollicker](https://web.archive.org/web/20141014182849/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Nyxborn%2BRollicker) 1 [Priest of Iroas](https://web.archive.org/web/20141014182849/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Priest%2Bof%2BIroas) 2 [Reckless Reveler](https://web.archive.org/web/20141014182849/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Reckless%2BReveler) 1 [Satyr Wayfinder](https://web.archive.org/web/20141014182849/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Satyr%2BWayfinder) 1 [Silent Artisan](https://web.archive.org/web/20141014182849/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Silent%2BArtisan) 1 [Starfall](https://web.archive.org/web/20141014182849/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Starfall) 
-
-##### Uncommon (9)
-
-1 [Forgeborn Oreads](https://web.archive.org/web/20141014182849/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Forgeborn%2BOreads) 1 [Ordeal of Heliod](https://web.archive.org/web/20141014182849/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Ordeal%2Bof%2BHeliod) 1 [Acolyte's Reward](https://web.archive.org/web/20141014182849/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Acolyte%2527s%2BReward) 1 [Peak Eruption](https://web.archive.org/web/20141014182849/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Peak%2BEruption) 1 [Quarry Colossus](https://web.archive.org/web/20141014182849/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Quarry%2BColossus) 1 [Searing Blood](https://web.archive.org/web/20141014182849/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Searing%2BBlood) 1 [Thassa's Rebuff](https://web.archive.org/web/20141014182849/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Thassa%2527s%2BRebuff) 1 [Thunderous Might](https://web.archive.org/web/20141014182849/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Thunderous%2BMight) 1 [Tormented Thoughts](https://web.archive.org/web/20141014182849/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Tormented%2BThoughts) 
-
-##### Rare (5)
-
-1 [Eidolon of Countless Battles](https://web.archive.org/web/20141014182849/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Eidolon%2Bof%2BCountless%2BBattles) 1 [Chained to the Rocks](https://web.archive.org/web/20141014182849/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Chained%2Bto%2Bthe%2BRocks) 1 [Spear of Heliod](https://web.archive.org/web/20141014182849/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Spear%2Bof%2BHeliod) 1 [Bearer of the Heavens](https://web.archive.org/web/20141014182849/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Bearer%2Bof%2Bthe%2BHeavens) 1 [Dictate of Erebos](https://web.archive.org/web/20141014182849/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Dictate%2Bof%2BErebos) 
-
-58 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain) 
-
-[Deal Another Hand](https://web.archive.org/web/20141014182849/http://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Plains)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Minotaur+Skullcleaver)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Spearpoint+Oread)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Leonin+Snarecaster)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Spear+of+Heliod)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Plains)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Bolt+of+Keranos)
+<section class="archive-deck" data-deck id="tomoharu_saito_-_grand_prix_atlanta_2014">
+<h2>TOMOHARU SAITO - GRAND PRIX ATLANTA 2014</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (40)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (16)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Akroan%2BMastiff">Akroan Mastiff</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Bladetusk%2BBoar">Bladetusk Boar</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Eidolon%2Bof%2BCountless%2BBattles">Eidolon of Countless Battles</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Forgeborn%2BOreads">Forgeborn Oreads</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Lagonna-Band%2BTrailblazer">Lagonna-Band Trailblazer</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Leonin%2BSnarecaster">Leonin Snarecaster</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Minotaur%2BSkullcleaver">Minotaur Skullcleaver</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Oreskos%2BSun%2BGuide">Oreskos Sun Guide</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Oreskos%2BSwiftclaw">Oreskos Swiftclaw</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Satyr%2BHoplite">Satyr Hoplite</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Sigiled%2BSkink">Sigiled Skink</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Spearpoint%2BOread">Spearpoint Oread</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Wingsteed%2BRider">Wingsteed Rider</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (1)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Bolt%2Bof%2BKeranos">Bolt of Keranos</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (3)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Divine%2BVerdict">Divine Verdict</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Rise%2Bto%2Bthe%2BChallenge">Rise to the Challenge</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (1)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Spear%2Bof%2BHeliod">Spear of Heliod</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (3)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Chained%2Bto%2Bthe%2BRocks">Chained to the Rocks</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Dragon%2BMantle">Dragon Mantle</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Ordeal%2Bof%2BHeliod">Ordeal of Heliod</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (16)</h4>
+<ul>
+<li data-quantity="7"><span class="archive-deck-quantity">7</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Mountain">Mountain</a></li>
+<li data-quantity="9"><span class="archive-deck-quantity">9</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Plains">Plains</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (18)</h3>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Acolyte%2527s%2BReward">Acolyte's Reward</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Akroan%2BCrusader">Akroan Crusader</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Bearer%2Bof%2Bthe%2BHeavens">Bearer of the Heavens</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Dictate%2Bof%2BErebos">Dictate of Erebos</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Elite%2BSkirmisher">Elite Skirmisher</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Nyxborn%2BRollicker">Nyxborn Rollicker</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Peak%2BEruption">Peak Eruption</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Priest%2Bof%2BIroas">Priest of Iroas</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Quarry%2BColossus">Quarry Colossus</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Reckless%2BReveler">Reckless Reveler</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Satyr%2BWayfinder">Satyr Wayfinder</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Searing%2BBlood">Searing Blood</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Silent%2BArtisan">Silent Artisan</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Starfall">Starfall</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Thassa%2527s%2BRebuff">Thassa's Rebuff</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Thunderous%2BMight">Thunderous Might</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Tormented%2BThoughts">Tormented Thoughts</a></li>
+</ul>
+</div>
+</div>
+</div>
+</section>
 
 #### FULL COVERAGE ARCHIVE
 

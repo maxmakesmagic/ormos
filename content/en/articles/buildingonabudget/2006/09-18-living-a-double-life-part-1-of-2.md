@@ -541,7 +541,60 @@ render_recovery:
 
   
 
-<table class="deck">&#10;<tbody><tr>&#10;<td></td>&#10;<td></td>&#10;<td></td>&#10;</tr>&#10;<tr>&#10;<td></td>&#10;<td>&#10;<table class="deckcontent">&#10;<tbody><tr>&#10;<td>&#10;<div>BoaB</div>&#10;<div></div>&#10;</td>&#10;<td><a href="https://web.archive.org/web/20090604161748/https://www.wizards.com/magic/samplehand.asp?x=mtgcom/daily/bb77&amp;decknum=1"><img alt="View a sample hand of this deck" src="https://i.ormos.uk/89/ee/89eebd5ce5d06d74c9ba059ac0595ba3e248212a27cb4e6d0fedc5dfc936cb40.gif"></a><a href="https://web.archive.org/web/20060918000000/http://www.wizards.com/magic/decks/bb77_BoaB.dec"><img alt="Download this deck as a Magic Online .dec file" src="https://i.ormos.uk/48/df/48df5ca14d9b259d6ddc8ba7a6f0967075fc736bb2ea679ec29e4feebe2309cd.gif"></a></td>&#10;</tr>&#10;<tr>&#10;<td>&#10;<table>&#10;<tbody><tr>&#10;<td colspan="2">&#10;<p>Main Deck</p>&#10;<p>60 cards&#10;                          </p>&#10;</td>&#10;</tr>&#10;<tr>&#10;<td>1 &#10;                            <a>Mountain</a><br>16 &#10;                            <a>Plains</a><br>6 &#10;                            <a>Swamp</a><br><hr>23 lands<br><br><br>3 &#10;                            <a>Pristine Angel</a><br><hr>3 creatures</td>&#10;<td>3 &#10;                            <a>Beacon of Immortality</a><br>3 &#10;                            <a>Cranial Extraction</a><br>2 &#10;                            <a>Goblin Charbelcher</a><br>3 &#10;                            <a>Journeyer's Kite</a><br>4 &#10;                            <a>Pulse of the Fields</a><br>4 &#10;                            <a>Sensei's Divining Top</a><br>2 &#10;                            <a>Shining Shoal</a><br>2 &#10;                            <a>Terashi's Grasp</a><br>3 &#10;                            <a>Terror</a><br>4 &#10;                            <a>Wayfarer's Bauble</a><br>4 &#10;                            <a>Wrath of God</a><br><hr>34 other spells</td>&#10;</tr>&#10;</tbody></table>&#10;</td>&#10;<td>&#10;<table>&#10;<tbody><tr>&#10;<td>&#10;<p>Sideboard</p>&#10;<p></p>&#10;</td>&#10;</tr>&#10;<tr>&#10;<td>1 &#10;                            <a>Cranial Extraction</a><br>3 &#10;                            <a>Eradicate</a><br>3 &#10;                            <a>Hideous Laughter</a><br>3 &#10;                            <a>Rend Flesh</a><br>2 &#10;                            <a>Shining Shoal</a><br>2 &#10;                            <a>Terashi's Grasp</a><br>1 &#10;                            <a>Terror</a><br><hr>15 sideboard cards</td>&#10;</tr>&#10;</tbody></table>&#10;</td>&#10;</tr>&#10;</tbody></table>&#10;</td>&#10;<td></td>&#10;</tr>&#10;<tr>&#10;<td></td>&#10;<td></td>&#10;<td></td>&#10;</tr>&#10;</tbody></table>
+<section class="archive-deck" data-deck>
+<h2>BoaB</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>23 lands</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Mountain">Mountain</a></li>
+<li data-quantity="16"><span class="archive-deck-quantity">16</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Plains">Plains</a></li>
+<li data-quantity="6"><span class="archive-deck-quantity">6</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Swamp">Swamp</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>3 creatures</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Pristine+Angel">Pristine Angel</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>34 other spells</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Beacon+of+Immortality">Beacon of Immortality</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Cranial+Extraction">Cranial Extraction</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Goblin+Charbelcher">Goblin Charbelcher</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Journeyer%27s+Kite">Journeyer's Kite</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Pulse+of+the+Fields">Pulse of the Fields</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Sensei%27s+Divining+Top">Sensei's Divining Top</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Shining+Shoal">Shining Shoal</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Terashi%27s+Grasp">Terashi's Grasp</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Terror">Terror</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Wayfarer%27s+Bauble">Wayfarer's Bauble</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Wrath+of+God">Wrath of God</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (15)</h3>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Cranial+Extraction">Cranial Extraction</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Eradicate">Eradicate</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Hideous+Laughter">Hideous Laughter</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Rend+Flesh">Rend Flesh</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Shining+Shoal">Shining Shoal</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Terashi%27s+Grasp">Terashi's Grasp</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Terror">Terror</a></li>
+</ul>
+</div>
+</div>
+</div>
+</section>
 
 > *Does this look budget to you? I count twenty-four rares, most of which cost the same as recharging my diamond-encrusted batteries. One Wrath of God sells for ten to twelve tickets. Hew-mans, bow now before your new idol. BoaB has spoken!*
 
@@ -600,7 +653,45 @@ And that, my friends, was a forty-minute lesson.
 
 I swap out Rain of Gore for Goblin Charbelcher as the kill condition, which leaves the deck looking as follows:
 
-<table class="deck">&#10;<tbody><tr>&#10;<td></td>&#10;<td></td>&#10;<td></td>&#10;</tr>&#10;<tr>&#10;<td></td>&#10;<td>&#10;<table class="deckcontent">&#10;<tbody><tr>&#10;<td>&#10;<div>Double Life 2</div>&#10;<div></div>&#10;</td>&#10;<td><a href="https://web.archive.org/web/20090604161752/https://www.wizards.com/magic/samplehand.asp?x=mtgcom/daily/bb77&amp;decknum=2"><img alt="View a sample hand of this deck" src="https://i.ormos.uk/89/ee/89eebd5ce5d06d74c9ba059ac0595ba3e248212a27cb4e6d0fedc5dfc936cb40.gif"></a><a href="https://web.archive.org/web/20060918000000/http://www.wizards.com/magic/decks/bb77_DoubleLife2.dec"><img alt="Download this deck as a Magic Online .dec file" src="https://i.ormos.uk/48/df/48df5ca14d9b259d6ddc8ba7a6f0967075fc736bb2ea679ec29e4feebe2309cd.gif"></a></td>&#10;</tr>&#10;<tr>&#10;<td colspan="2">&#10;<table>&#10;<tbody><tr>&#10;<td colspan="3">&#10;<p>Main Deck</p>&#10;<p>60 cards&#10;                          </p>&#10;</td>&#10;</tr>&#10;<tr>&#10;<td>4 &#10;                            <a>Mountain</a><br>14 &#10;                            <a>Plains</a><br>6 &#10;                            <a>Swamp</a><br><hr>24 lands</td>&#10;<td>4 &#10;                            <a>Descendant of Kiyomaro</a><br><hr>4 creatures</td>&#10;<td>2 &#10;                            <a>Beacon of Immortality</a><br>3 &#10;                            <a>Castigate</a><br>4 &#10;                            <a>Coldsteel Heart</a><br>4 &#10;                            <a>Duress</a><br>1 &#10;                            <a>Goblin Charbelcher</a><br>3 &#10;                            <a>Journeyer's Kite</a><br>3 &#10;                            <a>Pulse of the Fields</a><br>4 &#10;                            <a>Pyroclasm</a><br>4 &#10;                            <a>Sensei's Divining Top</a><br>4 &#10;                            <a>Wayfarer's Bauble</a><br><hr>32 other spells</td>&#10;</tr>&#10;</tbody></table>&#10;</td>&#10;</tr>&#10;</tbody></table>&#10;</td>&#10;<td></td>&#10;</tr>&#10;<tr>&#10;<td></td>&#10;<td></td>&#10;<td></td>&#10;</tr>&#10;</tbody></table>
+<section class="archive-deck" data-deck>
+<h2>Double Life 2</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>24 lands</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Mountain">Mountain</a></li>
+<li data-quantity="14"><span class="archive-deck-quantity">14</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Plains">Plains</a></li>
+<li data-quantity="6"><span class="archive-deck-quantity">6</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Swamp">Swamp</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>4 creatures</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Descendant+of+Kiyomaro">Descendant of Kiyomaro</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>32 other spells</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Beacon+of+Immortality">Beacon of Immortality</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Castigate">Castigate</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Coldsteel+Heart">Coldsteel Heart</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Duress">Duress</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Goblin+Charbelcher">Goblin Charbelcher</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Journeyer%27s+Kite">Journeyer's Kite</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Pulse+of+the+Fields">Pulse of the Fields</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Pyroclasm">Pyroclasm</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Sensei%27s+Divining+Top">Sensei's Divining Top</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Wayfarer%27s+Bauble">Wayfarer's Bauble</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 The only change between Double Life 1 and Double Life 2 was swapping a single Rain of Gore for a single Goblin Charbelcher. The cost of this deck? Exactly thirty tickets – the first time I've come even close to the upper-limit of a budget deck in this column. The balancing act here is finding how to swap in and out cards as-needed without going over budget.
 
@@ -622,7 +713,47 @@ Goblin Charbelcher can't deliver a kill at this point, especially since he can t
 
 For the third version, I add in a couple of more win conditions (False Cure and Storm Herd – each 1/2 a ticket each) and take out a copy of Descendant of Kiyomaro and Coldsteel Heart. One bystander watching the second game suggested Storm Herd, and I figured “why not?” It'd be fun to create 1,000+ Pegasus tokens.
 
-<table class="deck">&#10;<tbody><tr>&#10;<td></td>&#10;<td></td>&#10;<td></td>&#10;</tr>&#10;<tr>&#10;<td></td>&#10;<td>&#10;<table class="deckcontent">&#10;<tbody><tr>&#10;<td>&#10;<div>Double Life 3</div>&#10;<div></div>&#10;</td>&#10;<td><a href="https://web.archive.org/web/20090604161747/https://www.wizards.com/magic/samplehand.asp?x=mtgcom/daily/bb77&amp;decknum=3"><img alt="View a sample hand of this deck" src="https://i.ormos.uk/89/ee/89eebd5ce5d06d74c9ba059ac0595ba3e248212a27cb4e6d0fedc5dfc936cb40.gif"></a><a href="https://web.archive.org/web/20060918000000/http://www.wizards.com/magic/decks/bb77_DoubleLife3.dec"><img alt="Download this deck as a Magic Online .dec file" src="https://i.ormos.uk/48/df/48df5ca14d9b259d6ddc8ba7a6f0967075fc736bb2ea679ec29e4feebe2309cd.gif"></a></td>&#10;</tr>&#10;<tr>&#10;<td colspan="2">&#10;<table>&#10;<tbody><tr>&#10;<td colspan="3">&#10;<p>Main Deck</p>&#10;<p>60 cards&#10;                          </p>&#10;</td>&#10;</tr>&#10;<tr>&#10;<td>4 &#10;                            <a>Mountain</a><br>14 &#10;                            <a>Plains</a><br>6 &#10;                            <a>Swamp</a><br><hr>24 lands</td>&#10;<td>3 &#10;                            <a>Descendant of Kiyomaro</a><br><hr>3 creatures</td>&#10;<td>2 &#10;                            <a>Beacon of Immortality</a><br>3 &#10;                            <a>Castigate</a><br>3 &#10;                            <a>Coldsteel Heart</a><br>4 &#10;                            <a>Duress</a><br>1 &#10;                            <a>False Cure</a><br>1 &#10;                            <a>Goblin Charbelcher</a><br>3 &#10;                            <a>Journeyer's Kite</a><br>3 &#10;                            <a>Pulse of the Fields</a><br>4 &#10;                            <a>Pyroclasm</a><br>4 &#10;                            <a>Sensei's Divining Top</a><br>1 &#10;                            <a>Storm Herd</a><br>4 &#10;                            <a>Wayfarer's Bauble</a><br><hr>33 other spells</td>&#10;</tr>&#10;</tbody></table>&#10;</td>&#10;</tr>&#10;</tbody></table>&#10;</td>&#10;<td></td>&#10;</tr>&#10;<tr>&#10;<td></td>&#10;<td></td>&#10;<td></td>&#10;</tr>&#10;</tbody></table>
+<section class="archive-deck" data-deck>
+<h2>Double Life 3</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>24 lands</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Mountain">Mountain</a></li>
+<li data-quantity="14"><span class="archive-deck-quantity">14</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Plains">Plains</a></li>
+<li data-quantity="6"><span class="archive-deck-quantity">6</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Swamp">Swamp</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>3 creatures</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Descendant+of+Kiyomaro">Descendant of Kiyomaro</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>33 other spells</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Beacon+of+Immortality">Beacon of Immortality</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Castigate">Castigate</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Coldsteel+Heart">Coldsteel Heart</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Duress">Duress</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=False+Cure">False Cure</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Goblin+Charbelcher">Goblin Charbelcher</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Journeyer%27s+Kite">Journeyer's Kite</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Pulse+of+the+Fields">Pulse of the Fields</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Pyroclasm">Pyroclasm</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Sensei%27s+Divining+Top">Sensei's Divining Top</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Storm+Herd">Storm Herd</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Wayfarer%27s+Bauble">Wayfarer's Bauble</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 **Game 3: TopdeckDan (Temporal Adept/Chittering Rats/Agonizing Memories deck)**
 
@@ -640,7 +771,46 @@ What's more proactive than discard? How about removing cards from your opponent'
 
 Since the cost of my deck has increased by six tickets, I need to take six tickets worth of cards out. I lost one Pulse of the Fields (2 tickets), the four Castigates (.5 tickets), and the Goblin Charbelcher (2 tickets). I add back in the one Coldsteel Heart I took out last build, as it won't push me over thirty tickets.
 
-<table class="deck">&#10;<tbody><tr>&#10;<td></td>&#10;<td></td>&#10;<td></td>&#10;</tr>&#10;<tr>&#10;<td></td>&#10;<td>&#10;<table class="deckcontent">&#10;<tbody><tr>&#10;<td>&#10;<div>Double Life 4</div>&#10;<div></div>&#10;</td>&#10;<td><a href="https://web.archive.org/web/20090604161753/https://www.wizards.com/magic/samplehand.asp?x=mtgcom/daily/bb77&amp;decknum=4"><img alt="View a sample hand of this deck" src="https://i.ormos.uk/89/ee/89eebd5ce5d06d74c9ba059ac0595ba3e248212a27cb4e6d0fedc5dfc936cb40.gif"></a><a href="https://web.archive.org/web/20060918000000/http://www.wizards.com/magic/decks/bb77_DoubleLife4.dec"><img alt="Download this deck as a Magic Online .dec file" src="https://i.ormos.uk/48/df/48df5ca14d9b259d6ddc8ba7a6f0967075fc736bb2ea679ec29e4feebe2309cd.gif"></a></td>&#10;</tr>&#10;<tr>&#10;<td colspan="2">&#10;<table>&#10;<tbody><tr>&#10;<td colspan="3">&#10;<p>Main Deck</p>&#10;<p>60 cards&#10;                          </p>&#10;</td>&#10;</tr>&#10;<tr>&#10;<td>4 &#10;                            <a>Mountain</a><br>14 &#10;                            <a>Plains</a><br>6 &#10;                            <a>Swamp</a><br><hr>24 lands</td>&#10;<td>3 &#10;                            <a>Descendant of Kiyomaro</a><br><hr>3 creatures</td>&#10;<td>2 &#10;                            <a>Beacon of Immortality</a><br>4 &#10;                            <a>Coldsteel Heart</a><br>4 &#10;                            <a>Duress</a><br>1 &#10;                            <a>False Cure</a><br>3 &#10;                            <a>Hide // Seek</a><br>3 &#10;                            <a>Journeyer's Kite</a><br>2 &#10;                            <a>Pulse of the Fields</a><br>4 &#10;                            <a>Pyroclasm</a><br>2 &#10;                            <a>Reito Lantern</a><br>4 &#10;                            <a>Sensei's Divining Top</a><br>4 &#10;                            <a>Wayfarer's Bauble</a><br><hr>33 other spells</td>&#10;</tr>&#10;</tbody></table>&#10;</td>&#10;</tr>&#10;</tbody></table>&#10;</td>&#10;<td></td>&#10;</tr>&#10;<tr>&#10;<td></td>&#10;<td></td>&#10;<td></td>&#10;</tr>&#10;</tbody></table>
+<section class="archive-deck" data-deck>
+<h2>Double Life 4</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>24 lands</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Mountain">Mountain</a></li>
+<li data-quantity="14"><span class="archive-deck-quantity">14</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Plains">Plains</a></li>
+<li data-quantity="6"><span class="archive-deck-quantity">6</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Swamp">Swamp</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>3 creatures</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Descendant+of+Kiyomaro">Descendant of Kiyomaro</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>33 other spells</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Beacon+of+Immortality">Beacon of Immortality</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Coldsteel+Heart">Coldsteel Heart</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Duress">Duress</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=False+Cure">False Cure</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Hide+%2F%2F+Seek">Hide // Seek</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Journeyer%27s+Kite">Journeyer's Kite</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Pulse+of+the+Fields">Pulse of the Fields</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Pyroclasm">Pyroclasm</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Reito+Lantern">Reito Lantern</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Sensei%27s+Divining+Top">Sensei's Divining Top</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Wayfarer%27s+Bauble">Wayfarer's Bauble</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 **Game 4: Dexeo (Evolution Vat/Triskelion)**
 

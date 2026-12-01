@@ -89,97 +89,59 @@ Before I get to the goods, however, I want to mention a couple of ways that Veda
 
 But there are combos that *do* work. Like playing an artifact creature, bouncing it to your hand, and replaying it. That's especially good when the artifact costs a whopping 0 mana. Repeatable bounce is tricky, though. I chose [Erratic Portal](https://web.archive.org/web/20030904000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Erratic+Portal) over [Equilibrium](https://web.archive.org/web/20030904000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Equilibrium) because the Portal's an artifact, and for Equilibrium to work, you need another creature already in play. But you have to tap the Portal to activate it, so the combo doesn't get too far . . . without a way to untap artifacts. Hello, [Aphetto Alchemist](https://web.archive.org/web/20030904000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aphetto+Alchemist)! But you have to tap the Alchemist to activate it, so the combo doesn't get too far . . . without a way to untap creatures. Hello, [Intruder Alarm](https://web.archive.org/web/20030904000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Intruder+Alarm)! (Be warned: This is a sickeningly egregious use of [Intruder Alarm](https://web.archive.org/web/20030904000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Intruder+Alarm).) Since you already have an artifact creature coming into play, the Alarm will keep the merry-go-round spinning for a while. Still, [Erratic Portal](https://web.archive.org/web/20030904000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Erratic+Portal) costs 1 to activate. Without some way to produce mana, you're limiting yourself to only drawing cards equal to the number of lands you have. That's unacceptable! How to produce mana . . . artifacts . . . full hand of cards . . . untapping creatures . . . [Metalworker](https://web.archive.org/web/20030904000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Metalworker)? (Be warned: This is also a sickeningly egregious use of [Metalworker](https://web.archive.org/web/20030904000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Metalworker). Oh, the desecration of such holy combo pieces in such a monstrously goofy deck.) Or how about [Mana Echoes](https://web.archive.org/web/20030904000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mana+Echoes)? At this point, the only two things the deck was missing was a way to take advantage of all the artifact creature bouncing, and any shred of sanity. I had long since abandoned sanity, but an R&D member helped me out with the first part. Unfortunately, said person is so ashamed of suggesting such an awful card for such a ridiculous deck that he or she requested anonymity. I'll begrudgingly respect that wish, but you've gotta admit that using [Furious Assault](https://web.archive.org/web/20030904000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Furious+Assault) as the main victory condition is a divinely low idea.
 
-#### Wall, Rinse, Repeat
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (23)
-
-4 [Aphetto Alchemist](https://web.archive.org/web/20030904000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAphetto%5D+%5BAlchemist%5D) 1 [Latulla, Keldon Overseer](https://web.archive.org/web/20030904000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLatulla,%5D+%5BKeldon%5D+%5BOverseer%5D) 3 [Metalworker](https://web.archive.org/web/20030904000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMetalworker%5D) 4 [Shield Sphere](https://web.archive.org/web/20030904000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShield%5D+%5BSphere%5D) 4 [Shifting Wall](https://web.archive.org/web/20030904000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShifting%5D+%5BWall%5D) 4 [Vedalken Archmage](https://web.archive.org/web/20030904000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVedalken%5D+%5BArchmage%5D) 3 [Wall of Junk](https://web.archive.org/web/20030904000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWall%5D+%5Bof%5D+%5BJunk%5D) 
-
-##### Instant (1)
-
-1 [Stroke of Genius](https://web.archive.org/web/20030904000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStroke%5D+%5Bof%5D+%5BGenius%5D) 
-
-##### Artifact (3)
-
-3 [Erratic Portal](https://web.archive.org/web/20030904000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BErratic%5D+%5BPortal%5D) 
-
-##### Enchantment (9)
-
-3 [Furious Assault](https://web.archive.org/web/20030904000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFurious%5D+%5BAssault%5D) 3 [Intruder Alarm](https://web.archive.org/web/20030904000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIntruder%5D+%5BAlarm%5D) 2 [Mana Echoes](https://web.archive.org/web/20030904000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMana%5D+%5BEchoes%5D) 1 [Seismic Assault](https://web.archive.org/web/20030904000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeismic%5D+%5BAssault%5D) 
-
-##### Land (24)
-
-10 [Island](https://web.archive.org/web/20030904000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 7 [Mountain](https://web.archive.org/web/20030904000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 1 [Crosis's Catacombs](https://web.archive.org/web/20030904000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrosis%5D+%5BCatacombs%5D) 2 [Grand Coliseum](https://web.archive.org/web/20030904000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrand%5D+%5BColiseum%5D) 4 [Shivan Reef](https://web.archive.org/web/20030904000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShivan%5D+%5BReef%5D) 
-
-60 Cards 
-
-##### Blue (12)
-
-4 [Aphetto Alchemist](https://web.archive.org/web/20030904000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAphetto%5D+%5BAlchemist%5D) 4 [Vedalken Archmage](https://web.archive.org/web/20030904000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVedalken%5D+%5BArchmage%5D) 3 [Intruder Alarm](https://web.archive.org/web/20030904000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIntruder%5D+%5BAlarm%5D) 1 [Stroke of Genius](https://web.archive.org/web/20030904000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStroke%5D+%5Bof%5D+%5BGenius%5D) 
-
-##### Red (7)
-
-1 [Latulla, Keldon Overseer](https://web.archive.org/web/20030904000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLatulla,%5D+%5BKeldon%5D+%5BOverseer%5D) 3 [Furious Assault](https://web.archive.org/web/20030904000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFurious%5D+%5BAssault%5D) 2 [Mana Echoes](https://web.archive.org/web/20030904000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMana%5D+%5BEchoes%5D) 1 [Seismic Assault](https://web.archive.org/web/20030904000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeismic%5D+%5BAssault%5D) 
-
-##### Colorless (41)
-
-10 [Island](https://web.archive.org/web/20030904000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 7 [Mountain](https://web.archive.org/web/20030904000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 1 [Crosis's Catacombs](https://web.archive.org/web/20030904000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrosis%5D+%5BCatacombs%5D) 2 [Grand Coliseum](https://web.archive.org/web/20030904000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrand%5D+%5BColiseum%5D) 4 [Shivan Reef](https://web.archive.org/web/20030904000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShivan%5D+%5BReef%5D) 3 [Metalworker](https://web.archive.org/web/20030904000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMetalworker%5D) 4 [Shield Sphere](https://web.archive.org/web/20030904000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShield%5D+%5BSphere%5D) 4 [Shifting Wall](https://web.archive.org/web/20030904000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShifting%5D+%5BWall%5D) 3 [Wall of Junk](https://web.archive.org/web/20030904000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWall%5D+%5Bof%5D+%5BJunk%5D) 3 [Erratic Portal](https://web.archive.org/web/20030904000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BErratic%5D+%5BPortal%5D) 
-
-60 Cards 
-
-##### 2 (7)
-
-4 [Aphetto Alchemist](https://web.archive.org/web/20030904000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAphetto%5D+%5BAlchemist%5D) 3 [Wall of Junk](https://web.archive.org/web/20030904000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWall%5D+%5Bof%5D+%5BJunk%5D) 
-
-##### 3 (11)
-
-3 [Metalworker](https://web.archive.org/web/20030904000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMetalworker%5D) 3 [Furious Assault](https://web.archive.org/web/20030904000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFurious%5D+%5BAssault%5D) 3 [Intruder Alarm](https://web.archive.org/web/20030904000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIntruder%5D+%5BAlarm%5D) 1 [Seismic Assault](https://web.archive.org/web/20030904000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeismic%5D+%5BAssault%5D) 1 [Stroke of Genius](https://web.archive.org/web/20030904000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStroke%5D+%5Bof%5D+%5BGenius%5D) 
-
-##### 4 (9)
-
-4 [Vedalken Archmage](https://web.archive.org/web/20030904000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVedalken%5D+%5BArchmage%5D) 3 [Erratic Portal](https://web.archive.org/web/20030904000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BErratic%5D+%5BPortal%5D) 2 [Mana Echoes](https://web.archive.org/web/20030904000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMana%5D+%5BEchoes%5D) 
-
-##### 5 (1)
-
-1 [Latulla, Keldon Overseer](https://web.archive.org/web/20030904000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLatulla,%5D+%5BKeldon%5D+%5BOverseer%5D) 
-
-28 Cards 
-
-##### Common (24)
-
-10 [Island](https://web.archive.org/web/20030904000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 7 [Mountain](https://web.archive.org/web/20030904000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 4 [Shield Sphere](https://web.archive.org/web/20030904000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShield%5D+%5BSphere%5D) 3 [Furious Assault](https://web.archive.org/web/20030904000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFurious%5D+%5BAssault%5D) 
-
-##### Uncommon (12)
-
-1 [Crosis's Catacombs](https://web.archive.org/web/20030904000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrosis%5D+%5BCatacombs%5D) 4 [Aphetto Alchemist](https://web.archive.org/web/20030904000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAphetto%5D+%5BAlchemist%5D) 4 [Shifting Wall](https://web.archive.org/web/20030904000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShifting%5D+%5BWall%5D) 3 [Wall of Junk](https://web.archive.org/web/20030904000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWall%5D+%5Bof%5D+%5BJunk%5D) 
-
-##### Rare (24)
-
-2 [Grand Coliseum](https://web.archive.org/web/20030904000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrand%5D+%5BColiseum%5D) 4 [Shivan Reef](https://web.archive.org/web/20030904000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShivan%5D+%5BReef%5D) 1 [Latulla, Keldon Overseer](https://web.archive.org/web/20030904000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLatulla,%5D+%5BKeldon%5D+%5BOverseer%5D) 3 [Metalworker](https://web.archive.org/web/20030904000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMetalworker%5D) 4 [Vedalken Archmage](https://web.archive.org/web/20030904000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVedalken%5D+%5BArchmage%5D) 3 [Erratic Portal](https://web.archive.org/web/20030904000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BErratic%5D+%5BPortal%5D) 3 [Intruder Alarm](https://web.archive.org/web/20030904000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIntruder%5D+%5BAlarm%5D) 2 [Mana Echoes](https://web.archive.org/web/20030904000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMana%5D+%5BEchoes%5D) 1 [Seismic Assault](https://web.archive.org/web/20030904000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeismic%5D+%5BAssault%5D) 1 [Stroke of Genius](https://web.archive.org/web/20030904000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStroke%5D+%5Bof%5D+%5BGenius%5D) 
-
-60 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-
-[Deal Another Hand](https://web.archive.org/web/20030904000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Seismic+Assault)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Vedalken+Archmage)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Erratic+Portal)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Shivan+Reef)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Shield+Sphere)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-
-a:18:{i:0;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Island";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"10";}i:1;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Mountain";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"7";}i:2;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Crosis's Catacombs";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";}i:3;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Grand Coliseum";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"2";}i:4;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Shivan Reef";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";}i:5;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Aphetto Alchemist";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:6;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:24:"Latulla, Keldon Overseer";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:7;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Metalworker";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";}i:8;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Shield Sphere";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:9;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Shifting Wall";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:10;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Vedalken Archmage";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:11;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Wall of Junk";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";}i:12;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Erratic Portal";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"3";}i:13;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Furious Assault";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"3";}i:14;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Intruder Alarm";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"3";}i:15;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Mana Echoes";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"2";}i:16;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Seismic Assault";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"1";}i:17;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Stroke of Genius";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";}} 
+<section class="archive-deck" data-deck id="wall_rinse_repeat">
+<h2>Wall, Rinse, Repeat</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (23)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAphetto%5D+%5BAlchemist%5D">Aphetto Alchemist</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLatulla,%5D+%5BKeldon%5D+%5BOverseer%5D">Latulla, Keldon Overseer</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMetalworker%5D">Metalworker</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShield%5D+%5BSphere%5D">Shield Sphere</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShifting%5D+%5BWall%5D">Shifting Wall</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVedalken%5D+%5BArchmage%5D">Vedalken Archmage</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWall%5D+%5Bof%5D+%5BJunk%5D">Wall of Junk</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (1)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStroke%5D+%5Bof%5D+%5BGenius%5D">Stroke of Genius</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (3)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BErratic%5D+%5BPortal%5D">Erratic Portal</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (9)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFurious%5D+%5BAssault%5D">Furious Assault</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIntruder%5D+%5BAlarm%5D">Intruder Alarm</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMana%5D+%5BEchoes%5D">Mana Echoes</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeismic%5D+%5BAssault%5D">Seismic Assault</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (24)</h4>
+<ul>
+<li data-quantity="10"><span class="archive-deck-quantity">10</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D">Island</a></li>
+<li data-quantity="7"><span class="archive-deck-quantity">7</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D">Mountain</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrosis%5D+%5BCatacombs%5D">Crosis's Catacombs</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrand%5D+%5BColiseum%5D">Grand Coliseum</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShivan%5D+%5BReef%5D">Shivan Reef</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 An awful lot has to go your way to assemble the whole machine, but plenty of pieces work in partial combo. Just Archmage, Portal, and one of the Walls will draw extra cards each turn, and the cheap artifacts you draw will lead to more draws. [Metalworker](https://web.archive.org/web/20030904000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Metalworker) plus Alchemist could yield sick amounts of mana (which we'll put to better(?) use in the next deck). Various random victory conditions pepper the deck in case you generate tons of mana ([Stroke of Genius](https://web.archive.org/web/20030904000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stroke+of+Genius)), draw your whole deck ([Seismic Assault](https://web.archive.org/web/20030904000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Seismic+Assault)), or land somewhere in the middle ([Latulla, Keldon Overseer](https://web.archive.org/web/20030904000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Latulla%252C%2BKeldon%2BOverseer)).
 
@@ -193,93 +155,55 @@ The mana-generating capacity of [Metalworker](https://web.archive.org/web/200309
 
 As this engine has the potential, I'm sure, to get speedy and deadly, it's only right to use a patently absurd victory condition: [Magma Mine](https://web.archive.org/web/20030904000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Magma+Mine). Hey, you're producing tons of mana, right? [Magma Mine](https://web.archive.org/web/20030904000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Magma+Mine) only needs 80 mana to win the game! Plus, as a 1-mana artifact, it's great for Archmage purposes. Sure, there are better ways to win the game. Much better ways. But since these decks are merely for demonstration purposes (*Mirrodin* provides plenty of other compelling uses for the Archmage, and even includes upgrades of some cards used in these decks—but I can't tell you which), why not be silly? BOOM!
 
-#### Magmanimous Wizard
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (11)
-
-4 [Aphetto Alchemist](https://web.archive.org/web/20030904000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAphetto%5D+%5BAlchemist%5D) 3 [Metalworker](https://web.archive.org/web/20030904000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMetalworker%5D) 4 [Vedalken Archmage](https://web.archive.org/web/20030904000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVedalken%5D+%5BArchmage%5D) 
-
-##### Artifact (25)
-
-1 [Anvil of Bogardan](https://web.archive.org/web/20030904000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAnvil%5D+%5Bof%5D+%5BBogardan%5D) 2 [Basalt Monolith](https://web.archive.org/web/20030904000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBasalt%5D+%5BMonolith%5D) 3 [Chromatic Sphere](https://web.archive.org/web/20030904000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChromatic%5D+%5BSphere%5D) 1 [Grim Monolith](https://web.archive.org/web/20030904000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrim%5D+%5BMonolith%5D) 4 [Helm of Awakening](https://web.archive.org/web/20030904000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHelm%5D+%5Bof%5D+%5BAwakening%5D) 4 [Magma Mine](https://web.archive.org/web/20030904000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMagma%5D+%5BMine%5D) 2 [Mishra's Helix](https://web.archive.org/web/20030904000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMishra%5D+%5BHelix%5D) 3 [Sky Diamond](https://web.archive.org/web/20030904000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSky%5D+%5BDiamond%5D) 1 [Sol Ring](https://web.archive.org/web/20030904000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSol%5D+%5BRing%5D) 3 [Thran Dynamo](https://web.archive.org/web/20030904000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThran%5D+%5BDynamo%5D) 1 [Thran Turbine](https://web.archive.org/web/20030904000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThran%5D+%5BTurbine%5D) 
-
-##### Enchantment (1)
-
-1 [Power Artifact](https://web.archive.org/web/20030904000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPower%5D+%5BArtifact%5D) 
-
-##### Land (23)
-
-11 [Island](https://web.archive.org/web/20030904000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 4 [Urza's Mine](https://web.archive.org/web/20030904000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUrza%5D+%5BMine%5D) 4 [Urza's Power Plant](https://web.archive.org/web/20030904000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUrza%5D+%5BPower%5D+%5BPlant%5D) 4 [Urza's Tower](https://web.archive.org/web/20030904000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUrza%5D+%5BTower%5D) 
-
-60 Cards 
-
-##### Blue (9)
-
-4 [Aphetto Alchemist](https://web.archive.org/web/20030904000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAphetto%5D+%5BAlchemist%5D) 4 [Vedalken Archmage](https://web.archive.org/web/20030904000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVedalken%5D+%5BArchmage%5D) 1 [Power Artifact](https://web.archive.org/web/20030904000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPower%5D+%5BArtifact%5D) 
-
-##### Colorless (51)
-
-11 [Island](https://web.archive.org/web/20030904000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 4 [Urza's Mine](https://web.archive.org/web/20030904000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUrza%5D+%5BMine%5D) 4 [Urza's Power Plant](https://web.archive.org/web/20030904000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUrza%5D+%5BPower%5D+%5BPlant%5D) 4 [Urza's Tower](https://web.archive.org/web/20030904000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUrza%5D+%5BTower%5D) 3 [Metalworker](https://web.archive.org/web/20030904000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMetalworker%5D) 1 [Anvil of Bogardan](https://web.archive.org/web/20030904000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAnvil%5D+%5Bof%5D+%5BBogardan%5D) 2 [Basalt Monolith](https://web.archive.org/web/20030904000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBasalt%5D+%5BMonolith%5D) 3 [Chromatic Sphere](https://web.archive.org/web/20030904000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChromatic%5D+%5BSphere%5D) 1 [Grim Monolith](https://web.archive.org/web/20030904000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrim%5D+%5BMonolith%5D) 4 [Helm of Awakening](https://web.archive.org/web/20030904000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHelm%5D+%5Bof%5D+%5BAwakening%5D) 4 [Magma Mine](https://web.archive.org/web/20030904000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMagma%5D+%5BMine%5D) 2 [Mishra's Helix](https://web.archive.org/web/20030904000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMishra%5D+%5BHelix%5D) 3 [Sky Diamond](https://web.archive.org/web/20030904000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSky%5D+%5BDiamond%5D) 1 [Sol Ring](https://web.archive.org/web/20030904000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSol%5D+%5BRing%5D) 3 [Thran Dynamo](https://web.archive.org/web/20030904000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThran%5D+%5BDynamo%5D) 1 [Thran Turbine](https://web.archive.org/web/20030904000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThran%5D+%5BTurbine%5D) 
-
-60 Cards 
-
-##### 1 (9)
-
-3 [Chromatic Sphere](https://web.archive.org/web/20030904000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChromatic%5D+%5BSphere%5D) 4 [Magma Mine](https://web.archive.org/web/20030904000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMagma%5D+%5BMine%5D) 1 [Sol Ring](https://web.archive.org/web/20030904000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSol%5D+%5BRing%5D) 1 [Thran Turbine](https://web.archive.org/web/20030904000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThran%5D+%5BTurbine%5D) 
-
-##### 2 (14)
-
-4 [Aphetto Alchemist](https://web.archive.org/web/20030904000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAphetto%5D+%5BAlchemist%5D) 1 [Anvil of Bogardan](https://web.archive.org/web/20030904000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAnvil%5D+%5Bof%5D+%5BBogardan%5D) 1 [Grim Monolith](https://web.archive.org/web/20030904000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrim%5D+%5BMonolith%5D) 4 [Helm of Awakening](https://web.archive.org/web/20030904000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHelm%5D+%5Bof%5D+%5BAwakening%5D) 1 [Power Artifact](https://web.archive.org/web/20030904000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPower%5D+%5BArtifact%5D) 3 [Sky Diamond](https://web.archive.org/web/20030904000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSky%5D+%5BDiamond%5D) 
-
-##### 3 (5)
-
-3 [Metalworker](https://web.archive.org/web/20030904000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMetalworker%5D) 2 [Basalt Monolith](https://web.archive.org/web/20030904000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBasalt%5D+%5BMonolith%5D) 
-
-##### 4 (7)
-
-4 [Vedalken Archmage](https://web.archive.org/web/20030904000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVedalken%5D+%5BArchmage%5D) 3 [Thran Dynamo](https://web.archive.org/web/20030904000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThran%5D+%5BDynamo%5D) 
-
-##### 5 (2)
-
-2 [Mishra's Helix](https://web.archive.org/web/20030904000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMishra%5D+%5BHelix%5D) 
-
-37 Cards 
-
-##### Common (29)
-
-11 [Island](https://web.archive.org/web/20030904000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 4 [Urza's Mine](https://web.archive.org/web/20030904000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUrza%5D+%5BMine%5D) 4 [Urza's Power Plant](https://web.archive.org/web/20030904000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUrza%5D+%5BPower%5D+%5BPlant%5D) 4 [Urza's Tower](https://web.archive.org/web/20030904000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUrza%5D+%5BTower%5D) 3 [Chromatic Sphere](https://web.archive.org/web/20030904000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChromatic%5D+%5BSphere%5D) 3 [Sky Diamond](https://web.archive.org/web/20030904000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSky%5D+%5BDiamond%5D) 
-
-##### Uncommon (19)
-
-4 [Aphetto Alchemist](https://web.archive.org/web/20030904000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAphetto%5D+%5BAlchemist%5D) 2 [Basalt Monolith](https://web.archive.org/web/20030904000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBasalt%5D+%5BMonolith%5D) 4 [Helm of Awakening](https://web.archive.org/web/20030904000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHelm%5D+%5Bof%5D+%5BAwakening%5D) 4 [Magma Mine](https://web.archive.org/web/20030904000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMagma%5D+%5BMine%5D) 1 [Sol Ring](https://web.archive.org/web/20030904000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSol%5D+%5BRing%5D) 3 [Thran Dynamo](https://web.archive.org/web/20030904000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThran%5D+%5BDynamo%5D) 1 [Thran Turbine](https://web.archive.org/web/20030904000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThran%5D+%5BTurbine%5D) 
-
-##### Rare (12)
-
-3 [Metalworker](https://web.archive.org/web/20030904000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMetalworker%5D) 4 [Vedalken Archmage](https://web.archive.org/web/20030904000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVedalken%5D+%5BArchmage%5D) 1 [Anvil of Bogardan](https://web.archive.org/web/20030904000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAnvil%5D+%5Bof%5D+%5BBogardan%5D) 1 [Grim Monolith](https://web.archive.org/web/20030904000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrim%5D+%5BMonolith%5D) 2 [Mishra's Helix](https://web.archive.org/web/20030904000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMishra%5D+%5BHelix%5D) 1 [Power Artifact](https://web.archive.org/web/20030904000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPower%5D+%5BArtifact%5D) 
-
-60 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-
-[Deal Another Hand](https://web.archive.org/web/20030904000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Magma+Mine)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Helm+of+Awakening)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Aphetto+Alchemist)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Magma+Mine)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Chromatic+Sphere)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-
-a:19:{i:0;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Island";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"11";}i:1;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Urza's Mine";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";}i:2;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Urza's Power Plant";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";}i:3;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Urza's Tower";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";}i:4;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Aphetto Alchemist";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:5;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Metalworker";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";}i:6;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Vedalken Archmage";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:7;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Anvil of Bogardan";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"1";}i:8;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Basalt Monolith";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"2";}i:9;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Chromatic Sphere";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"3";}i:10;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Grim Monolith";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"1";}i:11;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Helm of Awakening";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"4";}i:12;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Magma Mine";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"4";}i:13;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Mishra's Helix";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"2";}i:14;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Power Artifact";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"1";}i:15;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Sky Diamond";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"3";}i:16;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Sol Ring";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"1";}i:17;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Thran Dynamo";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"3";}i:18;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Thran Turbine";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"1";}} 
+<section class="archive-deck" data-deck id="magmanimous_wizard">
+<h2>Magmanimous Wizard</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (11)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAphetto%5D+%5BAlchemist%5D">Aphetto Alchemist</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMetalworker%5D">Metalworker</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVedalken%5D+%5BArchmage%5D">Vedalken Archmage</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (25)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAnvil%5D+%5Bof%5D+%5BBogardan%5D">Anvil of Bogardan</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBasalt%5D+%5BMonolith%5D">Basalt Monolith</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChromatic%5D+%5BSphere%5D">Chromatic Sphere</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrim%5D+%5BMonolith%5D">Grim Monolith</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHelm%5D+%5Bof%5D+%5BAwakening%5D">Helm of Awakening</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMagma%5D+%5BMine%5D">Magma Mine</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMishra%5D+%5BHelix%5D">Mishra's Helix</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSky%5D+%5BDiamond%5D">Sky Diamond</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSol%5D+%5BRing%5D">Sol Ring</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThran%5D+%5BDynamo%5D">Thran Dynamo</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThran%5D+%5BTurbine%5D">Thran Turbine</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (1)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPower%5D+%5BArtifact%5D">Power Artifact</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (23)</h4>
+<ul>
+<li data-quantity="11"><span class="archive-deck-quantity">11</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D">Island</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUrza%5D+%5BMine%5D">Urza's Mine</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUrza%5D+%5BPower%5D+%5BPlant%5D">Urza's Power Plant</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUrza%5D+%5BTower%5D">Urza's Tower</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 Until next week, have fun with Archmage combos.
 

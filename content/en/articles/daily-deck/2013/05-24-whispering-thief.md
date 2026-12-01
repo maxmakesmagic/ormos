@@ -107,20 +107,66 @@ It's hard to figure out the best possible draw for this deck, but one that is ve
 
 Stealing your opponent's entire hand on turn three is a bit extreme, and very unlikely to ever actually happen, but the things this deck can do in real games are still impressive.
 
-Grixis Cipher Aggro 
-
-Standard
-
-[![View a sample hand of this deck](https://i.ormos.uk/b4/b1/b4b1cd4db83413dd60cb392a5774d1cb699cdbad1c855057956f91e70ab413bc.png)](https://web.archive.org/web/20130609101558/http://www.wizards.com/magic/samplehand.asp?x=mtg/daily/deck/1240&decknum=1) 
-
-[![Download a .dek file for use in Magic Online](https://i.ormos.uk/7d/67/7d67a37edff07800cb466fa53a1880fe4f5a9f5af21d4a85210e22956ee20ec0.png)](https://web.archive.org/web/20130524000000/http://www.wizards.com/magic/mtgdailydeck1240x1.dek?x=mtg/daily/deck/1240&decknum=1) 
-
-  
- 
-
-<table>&#10;          <tbody><tr>&#10;            <td colspan="2">&#10;              <p>Main Deck</p>&#10;              <p>60 cards&#10;									</p>&#10;            </td>&#10;            <td>&#10;          </td></tr>&#10;          <tr>&#10;            <td>4 &#10;&#10;		<a>Blood Crypt</a><br>4 &#10;&#10;		<a>Drowned Catacomb</a><br>2 &#10;&#10;		<a>Mountain</a><br>4 &#10;&#10;		<a>Steam Vents</a><br>4 &#10;&#10;		<a>Sulfur Falls</a><br>4 &#10;&#10;		<a>Watery Grave</a><br><hr>22 lands<br><br>2 &#10;&#10;		<a>Goblin Electromancer</a><br>3 &#10;&#10;		<a>Invisible Stalker</a><br>4 &#10;&#10;		<a>Nivmagus Elemental</a><br>3 &#10;&#10;		<a>Notion Thief</a><br>4 &#10;&#10;		<a>Snapcaster Mage</a><br><hr>16 creatures<br><br></td>&#10;            <td>1 &#10;&#10;		<a>Far // Away</a><br>4 &#10;&#10;		<a>Hidden Strings</a><br>4 &#10;&#10;		<a>Pillar of Flame</a><br>3 &#10;&#10;		<a>Searing Spear</a><br>2 &#10;&#10;		<a>Think Twice</a><br>4 &#10;&#10;		<a>Thought Scour</a><br>4 &#10;&#10;		<a>Whispering Madness</a><br><hr>22 other spells<br><br><div><b><i>Sideboard</i></b></div>3 &#10;&#10;		<a>Cremate</a><br>1 &#10;&#10;		<a>Cyclonic Rift</a><br>3 &#10;&#10;		<a>Dispel</a><br>1 &#10;&#10;		<a>Dreadbore</a><br>2 &#10;&#10;		<a>Far // Away</a><br>2 &#10;&#10;		<a>Negate</a><br>1 &#10;&#10;		<a>Psychic Spiral</a><br>2 &#10;&#10;		<a>Unsummon</a><br><hr>15 sideboard cards<br><br></td>&#10;            <td>&#10;              <div>&#10;                &#10;              </div>&#10;            </td>&#10;          </tr>&#10;        </tbody></table>
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&multiverseid=10100000&type=card) 
+<section class="archive-deck" data-deck>
+<h2>Grixis Cipher Aggro</h2>
+<p class="archive-deck-subtitle">Standard</p>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>22 lands</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Blood+Crypt">Blood Crypt</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Drowned+Catacomb">Drowned Catacomb</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Mountain">Mountain</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Steam+Vents">Steam Vents</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Sulfur+Falls">Sulfur Falls</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Watery+Grave">Watery Grave</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>16 creatures</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Goblin+Electromancer">Goblin Electromancer</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Invisible+Stalker">Invisible Stalker</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Nivmagus+Elemental">Nivmagus Elemental</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Notion+Thief">Notion Thief</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Snapcaster+Mage">Snapcaster Mage</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>22 other spells</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Far+%2F%2F+Away">Far // Away</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Hidden+Strings">Hidden Strings</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Pillar+of+Flame">Pillar of Flame</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Searing+Spear">Searing Spear</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Think+Twice">Think Twice</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Thought+Scour">Thought Scour</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Whispering+Madness">Whispering Madness</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (15)</h3>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Cremate">Cremate</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Cyclonic+Rift">Cyclonic Rift</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Dispel">Dispel</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Dreadbore">Dreadbore</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Far+%2F%2F+Away">Far // Away</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Negate">Negate</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Psychic+Spiral">Psychic Spiral</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Unsummon">Unsummon</a></li>
+</ul>
+</div>
+</div>
+</div>
+<p><a href="http://www.wizards.com/magic/mtgdailydeck1240x1.dek?x=mtg/daily/deck/1240&amp;decknum=1">Download Magic Online deck</a></p>
+</section>
 
   
  

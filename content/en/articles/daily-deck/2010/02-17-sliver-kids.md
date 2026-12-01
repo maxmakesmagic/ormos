@@ -380,32 +380,101 @@ render_recovery:
   - Wipe Away
   occurrences: 1
 ---
-Jacob Van Lunen's Sliver Kids 
+<section class="archive-deck" data-deck>
+<h2>Jacob Van Lunen's Sliver Kids</h2>
+<p class="archive-deck-subtitle">Time Spiral Block Two-Headed Giant Draft</p>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (40)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>17 lands</h4>
+<ul>
+<li data-quantity="8"><span class="archive-deck-quantity">8</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Forest">Forest</a></li>
+<li data-quantity="9"><span class="archive-deck-quantity">9</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Mountain">Mountain</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>15 creatures</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Bonesplitter+Sliver">Bonesplitter Sliver</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Homing+Sliver">Homing Sliver</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Llanowar+Empath">Llanowar Empath</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Reflex+Sliver">Reflex Sliver</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Spinneret+Sliver">Spinneret Sliver</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Stingscourger">Stingscourger</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Two-Headed+Sliver">Two-Headed Sliver</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Virulent+Sliver">Virulent Sliver</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>8 other spells</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Dead+%2F%2F+Gone">Dead // Gone</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Flowstone+Embrace">Flowstone Embrace</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Ghostfire">Ghostfire</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Grapeshot">Grapeshot</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Orcish+Cannonade">Orcish Cannonade</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Pact+of+the+Titan">Pact of the Titan</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Shivan+Meteor">Shivan Meteor</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
-Time Spiral Block Two-Headed Giant Draft
 
-[![View a sample hand of this deck](https://i.ormos.uk/b4/b1/b4b1cd4db83413dd60cb392a5774d1cb699cdbad1c855057956f91e70ab413bc.png)](https://web.archive.org/web/20100217000000/http://www.wizards.com/magic/samplehand.asp?x=mtg/daily/deck/388&decknum=1) 
 
-  
- 
-
-<table>&#10;        <tbody><tr>&#10;          <td>&#10;            <table>&#10;              <tbody><tr>&#10;                <td colspan="2">&#10;                  <p>Main Deck</p>&#10;                  <p>40 cards&#10;                          </p>&#10;                </td>&#10;              </tr>&#10;              <tr>&#10;                <td>8 &#10;                            <a>Forest</a><br>9 &#10;                            <a>Mountain</a><br><hr>17 lands<br><br><br>1 &#10;                            <a>Bonesplitter Sliver</a><br>2 &#10;                            <a>Homing Sliver</a><br>1 &#10;                            <a>Llanowar Empath</a><br>2 &#10;                            <a>Reflex Sliver</a><br>1 &#10;                            <a>Spinneret Sliver</a><br>2 &#10;                            <a>Stingscourger</a><br>3 &#10;                            <a>Two-Headed Sliver</a><br>3 &#10;                            <a>Virulent Sliver</a><br><hr>15 creatures</td>&#10;                <td>1 &#10;                            <a>Dead // Gone</a><br>1 &#10;                            <a>Flowstone Embrace</a><br>2 &#10;                            <a>Ghostfire</a><br>1 &#10;                            <a>Grapeshot</a><br>1 &#10;                            <a>Orcish Cannonade</a><br>1 &#10;                            <a>Pact of the Titan</a><br>1 &#10;                            <a>Shivan Meteor</a><br><hr>8 other spells</td>&#10;              </tr>&#10;            </tbody></table>&#10;          </td>&#10;          <td>&#10;            <table>&#10;              <tbody><tr>&#10;                <td>&#10;                  <img id="bigcard_1" src="http://gatherer.wizards.com/Handlers/Image.ashx?size=small&amp;multiverseid=10100000&amp;type=card">&#10;                </td>&#10;              </tr>&#10;            </tbody></table>&#10;          </td>&#10;        </tr>&#10;      </tbody></table>
-
-  
- 
-
-  
-
-Chris Lachmann's Sliver Kids 
-
-Time Spiral Block Two-Headed Giant Draft
-
-[![View a sample hand of this deck](https://i.ormos.uk/b4/b1/b4b1cd4db83413dd60cb392a5774d1cb699cdbad1c855057956f91e70ab413bc.png)](https://web.archive.org/web/20100217000000/http://www.wizards.com/magic/samplehand.asp?x=mtg/daily/deck/388&decknum=2) 
-
-  
- 
-
-<table>&#10;        <tbody><tr>&#10;          <td>&#10;            <table>&#10;              <tbody><tr>&#10;                <td colspan="2">&#10;                  <p>Main Deck</p>&#10;                  <p>40 cards&#10;                          </p>&#10;                </td>&#10;              </tr>&#10;              <tr>&#10;                <td>8 &#10;                            <a>Island</a><br>8 &#10;                            <a>Plains</a><br>1 &#10;                            <a>Terramorphic Expanse</a><br><hr>17 lands<br><br><br>1 &#10;                            <a>Aven Riftwatcher</a><br>1 &#10;                            <a>Benalish Cavalry</a><br>1 &#10;                            <a>Essence Sliver</a><br>1 &#10;                            <a>Knight of Sursi</a><br>1 &#10;                            <a>Lymph Sliver</a><br>2 &#10;                            <a>Mesmeric Sliver</a><br>1 &#10;                            <a>Poultice Sliver</a><br>1 &#10;                            <a>Screeching Sliver</a><br>2 &#10;                            <a>Shadow Sliver</a><br>1 &#10;                            <a>Sinew Sliver</a><br>1 &#10;                            <a>Sliversmith</a><br>1 &#10;                            <a>Telekinetic Sliver</a><br>1 &#10;                            <a>Veiling Oddity</a><br><hr>15 creatures</td>&#10;                <td>2 &#10;                            <a>Erratic Mutation</a><br>1 &#10;                            <a>Judge Unworthy</a><br>1 &#10;                            <a>Mana Tithe</a><br>1 &#10;                            <a>Momentary Blink</a><br>1 &#10;                            <a>Piracy Charm</a><br>1 &#10;                            <a>Sunlance</a><br>1 &#10;                            <a>Wipe Away</a><br><hr>8 other spells</td>&#10;              </tr>&#10;            </tbody></table>&#10;          </td>&#10;          <td>&#10;            <table>&#10;              <tbody><tr>&#10;                <td>&#10;                  <img id="bigcard_2" src="http://gatherer.wizards.com/Handlers/Image.ashx?size=small&amp;multiverseid=10100000&amp;type=card">&#10;                </td>&#10;              </tr>&#10;            </tbody></table>&#10;          </td>&#10;        </tr>&#10;      </tbody></table>
+<section class="archive-deck" data-deck>
+<h2>Chris Lachmann's Sliver Kids</h2>
+<p class="archive-deck-subtitle">Time Spiral Block Two-Headed Giant Draft</p>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (40)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>17 lands</h4>
+<ul>
+<li data-quantity="8"><span class="archive-deck-quantity">8</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Island">Island</a></li>
+<li data-quantity="8"><span class="archive-deck-quantity">8</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Plains">Plains</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Terramorphic+Expanse">Terramorphic Expanse</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>15 creatures</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Aven+Riftwatcher">Aven Riftwatcher</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Benalish+Cavalry">Benalish Cavalry</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Essence+Sliver">Essence Sliver</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Knight+of+Sursi">Knight of Sursi</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Lymph+Sliver">Lymph Sliver</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Mesmeric+Sliver">Mesmeric Sliver</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Poultice+Sliver">Poultice Sliver</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Screeching+Sliver">Screeching Sliver</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Shadow+Sliver">Shadow Sliver</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Sinew+Sliver">Sinew Sliver</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Sliversmith">Sliversmith</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Telekinetic+Sliver">Telekinetic Sliver</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Veiling+Oddity">Veiling Oddity</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>8 other spells</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Erratic+Mutation">Erratic Mutation</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Judge+Unworthy">Judge Unworthy</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Mana+Tithe">Mana Tithe</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Momentary+Blink">Momentary Blink</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Piracy+Charm">Piracy Charm</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Sunlance">Sunlance</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Wipe+Away">Wipe Away</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
   
  

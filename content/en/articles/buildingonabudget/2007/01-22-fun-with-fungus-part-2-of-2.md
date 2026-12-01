@@ -1298,7 +1298,52 @@ I also upped the Thallid count to four so I could more consistently have a first
 
 Out: Claws of Gix, Dread Return, Wormwood Dryad, Assassinate, 3 Swamp, 1 Forest In: 4 Golgari Rot Farm, 2 Thallid, 2 Thelon of Havenwood 
 
-<table class="deck">&#10;<tbody><tr>&#10;<td></td>&#10;<td></td>&#10;<td></td>&#10;</tr>&#10;<tr>&#10;<td></td>&#10;<td>&#10;<table class="deckcontent">&#10;<tbody><tr>&#10;<td>&#10;<div>Fun with Fungus, v1</div>&#10;<div></div>&#10;</td>&#10;<td><a href="https://web.archive.org/web/20090604161047/https://www.wizards.com/magic/samplehand.asp?x=mtgcom/daily/bb96&amp;decknum=1"><img alt="View a sample hand of this deck" src="https://i.ormos.uk/89/ee/89eebd5ce5d06d74c9ba059ac0595ba3e248212a27cb4e6d0fedc5dfc936cb40.gif"></a></td>&#10;</tr>&#10;<tr>&#10;<td colspan="2">&#10;<table>&#10;<tbody><tr>&#10;<td colspan="3">&#10;<p>Main Deck</p>&#10;<p>60 cards&#10;                          </p>&#10;</td>&#10;</tr>&#10;<tr>&#10;<td>12 &#10;                            <a>Forest</a><br>4 &#10;                            <a>Golgari Rot Farm</a><br>1 &#10;                            <a>Pendelhaven</a><br>7 &#10;                            <a>Swamp</a><br><hr>24 lands</td>&#10;<td>3 &#10;                            <a>Deathspore Thallid</a><br>2 &#10;                            <a>Herd Gnarr</a><br>2 &#10;                            <a>Pendelhaven Elder</a><br>2 &#10;                            <a>Savage Thallid</a><br>2 &#10;                            <a>Sporesower Thallid</a><br>4 &#10;                            <a>Thallid</a><br>3 &#10;                            <a>Thallid Germinator</a><br>3 &#10;                            <a>Thallid Shell-Dweller</a><br>3 &#10;                            <a>Thelon of Havenwood</a><br><hr>24 creatures</td>&#10;<td>2 &#10;                            <a>Fallen Ideal</a><br>1 &#10;                            <a>Feebleness</a><br>1 &#10;                            <a>Krosan Grip</a><br>1 &#10;                            <a>Might of Old Krosa</a><br>2 &#10;                            <a>Sprout</a><br>2 &#10;                            <a>Strength in Numbers</a><br>2 &#10;                            <a>Sudden Death</a><br>1 &#10;                            <a>Verdant Embrace</a><br><hr>12 other spells</td>&#10;</tr>&#10;</tbody></table>&#10;</td>&#10;</tr>&#10;</tbody></table>&#10;</td>&#10;<td></td>&#10;</tr>&#10;<tr>&#10;<td></td>&#10;<td></td>&#10;<td></td>&#10;</tr>&#10;</tbody></table>
+<section class="archive-deck" data-deck>
+<h2>Fun with Fungus, v1</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>24 lands</h4>
+<ul>
+<li data-quantity="12"><span class="archive-deck-quantity">12</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Forest">Forest</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Golgari+Rot+Farm">Golgari Rot Farm</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Pendelhaven">Pendelhaven</a></li>
+<li data-quantity="7"><span class="archive-deck-quantity">7</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Swamp">Swamp</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>24 creatures</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Deathspore+Thallid">Deathspore Thallid</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Herd+Gnarr">Herd Gnarr</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Pendelhaven+Elder">Pendelhaven Elder</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Savage+Thallid">Savage Thallid</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Sporesower+Thallid">Sporesower Thallid</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Thallid">Thallid</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Thallid+Germinator">Thallid Germinator</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Thallid+Shell-Dweller">Thallid Shell-Dweller</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Thelon+of+Havenwood">Thelon of Havenwood</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>12 other spells</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Fallen+Ideal">Fallen Ideal</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Feebleness">Feebleness</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Krosan+Grip">Krosan Grip</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Might+of+Old+Krosa">Might of Old Krosa</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Sprout">Sprout</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Strength+in+Numbers">Strength in Numbers</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Sudden+Death">Sudden Death</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Verdant+Embrace">Verdant Embrace</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 **Game 1: Andy44 (B/U Discard)**  
  Andy44 sticks with a one-Swamp hand and plays out The Rack. I drop a Sprout token, and he casts Cry of Contrition, haunting my fungus. I drop Sporesower Thallid, and it is met with a Cruel Edict. I sacrifice my token and discard a land, attack for 4, and play Pendelhaven Elder. He casts another Cruel Edict, and away goes my 1/1. On my turn, I enchant Sporesower Thallid with Verdant Embrace, and swing for seven. I get a Saproling on his turn, but he has a third Cruel Edict plus a Smallpox to take out my entire offense. Thankfully, he’s out of creature kill. Herd Gnarr followed by Thelon finishes him off. Losing one of his lands to Smallpox when he was already mana-shy didn’t help.  
@@ -1326,7 +1371,49 @@ Thelonite Hermit is a throwback to Deranged Hermit back from Urza’s Legacy –
 
 Out: 2 Pendelhaven Elder, 2 Strength in Numbers, 1 Feebleness, 2 Savage Thallid In: 2 Sporesower Thallid, 4 Thelonite Hermit, 1 Deathspore Thallid
 
-<table class="deck">&#10;<tbody><tr>&#10;<td></td>&#10;<td></td>&#10;<td></td>&#10;</tr>&#10;<tr>&#10;<td></td>&#10;<td>&#10;<table class="deckcontent">&#10;<tbody><tr>&#10;<td>&#10;<div>Fun with Fungus, v2</div>&#10;<div></div>&#10;</td>&#10;<td><a href="https://web.archive.org/web/20090604161044/https://www.wizards.com/magic/samplehand.asp?x=mtgcom/daily/bb96&amp;decknum=2"><img alt="View a sample hand of this deck" src="https://i.ormos.uk/89/ee/89eebd5ce5d06d74c9ba059ac0595ba3e248212a27cb4e6d0fedc5dfc936cb40.gif"></a></td>&#10;</tr>&#10;<tr>&#10;<td colspan="2">&#10;<table>&#10;<tbody><tr>&#10;<td colspan="3">&#10;<p>Main Deck</p>&#10;<p>60 cards&#10;                          </p>&#10;</td>&#10;</tr>&#10;<tr>&#10;<td>12 &#10;                            <a>Forest</a><br>4 &#10;                            <a>Golgari Rot Farm</a><br>1 &#10;                            <a>Pendelhaven</a><br>7 &#10;                            <a>Swamp</a><br><hr>24 lands</td>&#10;<td>4 &#10;                            <a>Deathspore Thallid</a><br>2 &#10;                            <a>Herd Gnarr</a><br>4 &#10;                            <a>Sporesower Thallid</a><br>4 &#10;                            <a>Thallid</a><br>3 &#10;                            <a>Thallid Germinator</a><br>3 &#10;                            <a>Thallid Shell-Dweller</a><br>3 &#10;                            <a>Thelon of Havenwood</a><br>4 &#10;                            <a>Thelonite Hermit</a><br><hr>27 creatures</td>&#10;<td>2 &#10;                            <a>Fallen Ideal</a><br>1 &#10;                            <a>Krosan Grip</a><br>1 &#10;                            <a>Might of Old Krosa</a><br>2 &#10;                            <a>Sprout</a><br>2 &#10;                            <a>Sudden Death</a><br>1 &#10;                            <a>Verdant Embrace</a><br><hr>9 other spells</td>&#10;</tr>&#10;</tbody></table>&#10;</td>&#10;</tr>&#10;</tbody></table>&#10;</td>&#10;<td></td>&#10;</tr>&#10;<tr>&#10;<td></td>&#10;<td></td>&#10;<td></td>&#10;</tr>&#10;</tbody></table>
+<section class="archive-deck" data-deck>
+<h2>Fun with Fungus, v2</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>24 lands</h4>
+<ul>
+<li data-quantity="12"><span class="archive-deck-quantity">12</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Forest">Forest</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Golgari+Rot+Farm">Golgari Rot Farm</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Pendelhaven">Pendelhaven</a></li>
+<li data-quantity="7"><span class="archive-deck-quantity">7</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Swamp">Swamp</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>27 creatures</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Deathspore+Thallid">Deathspore Thallid</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Herd+Gnarr">Herd Gnarr</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Sporesower+Thallid">Sporesower Thallid</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Thallid">Thallid</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Thallid+Germinator">Thallid Germinator</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Thallid+Shell-Dweller">Thallid Shell-Dweller</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Thelon+of+Havenwood">Thelon of Havenwood</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Thelonite+Hermit">Thelonite Hermit</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>9 other spells</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Fallen+Ideal">Fallen Ideal</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Krosan+Grip">Krosan Grip</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Might+of+Old+Krosa">Might of Old Krosa</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Sprout">Sprout</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Sudden+Death">Sudden Death</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Verdant+Embrace">Verdant Embrace</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
   
   
@@ -1359,7 +1446,46 @@ To make room for these cards, I took out the Might of Old Krosa, the 2 Fallen Id
 
 Out: Krosan Grip, Might of Old Krosa, 2 Sudden Death, 2 Fallen Ideal, 2 Sprout In: 4 Elves of Deep Shadow, 3 Putrefy, 1 Herd Gnarr
 
-<table class="deck">&#10;<tbody><tr>&#10;<td></td>&#10;<td></td>&#10;<td></td>&#10;</tr>&#10;<tr>&#10;<td></td>&#10;<td>&#10;<table class="deckcontent">&#10;<tbody><tr>&#10;<td>&#10;<div>Fun with Fungus, v3</div>&#10;<div></div>&#10;</td>&#10;<td><a href="https://web.archive.org/web/20090604161046/https://www.wizards.com/magic/samplehand.asp?x=mtgcom/daily/bb96&amp;decknum=3"><img alt="View a sample hand of this deck" src="https://i.ormos.uk/89/ee/89eebd5ce5d06d74c9ba059ac0595ba3e248212a27cb4e6d0fedc5dfc936cb40.gif"></a></td>&#10;</tr>&#10;<tr>&#10;<td colspan="2">&#10;<table>&#10;<tbody><tr>&#10;<td colspan="3">&#10;<p>Main Deck</p>&#10;<p>60 cards&#10;                          </p>&#10;</td>&#10;</tr>&#10;<tr>&#10;<td>12 &#10;                            <a>Forest</a><br>4 &#10;                            <a>Golgari Rot Farm</a><br>1 &#10;                            <a>Pendelhaven</a><br>7 &#10;                            <a>Swamp</a><br><hr>24 lands</td>&#10;<td>4 &#10;                            <a>Deathspore Thallid</a><br>4 &#10;                            <a>Elves of Deep Shadow</a><br>3 &#10;                            <a>Herd Gnarr</a><br>4 &#10;                            <a>Sporesower Thallid</a><br>4 &#10;                            <a>Thallid</a><br>3 &#10;                            <a>Thallid Germinator</a><br>3 &#10;                            <a>Thallid Shell-Dweller</a><br>3 &#10;                            <a>Thelon of Havenwood</a><br>4 &#10;                            <a>Thelonite Hermit</a><br><hr>32 creatures</td>&#10;<td>3 &#10;                            <a>Putrefy</a><br>1 &#10;                            <a>Verdant Embrace</a><br><hr>4 other spells</td>&#10;</tr>&#10;</tbody></table>&#10;</td>&#10;</tr>&#10;</tbody></table>&#10;</td>&#10;<td></td>&#10;</tr>&#10;<tr>&#10;<td></td>&#10;<td></td>&#10;<td></td>&#10;</tr>&#10;</tbody></table>
+<section class="archive-deck" data-deck>
+<h2>Fun with Fungus, v3</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>24 lands</h4>
+<ul>
+<li data-quantity="12"><span class="archive-deck-quantity">12</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Forest">Forest</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Golgari+Rot+Farm">Golgari Rot Farm</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Pendelhaven">Pendelhaven</a></li>
+<li data-quantity="7"><span class="archive-deck-quantity">7</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Swamp">Swamp</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>32 creatures</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Deathspore+Thallid">Deathspore Thallid</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Elves+of+Deep+Shadow">Elves of Deep Shadow</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Herd+Gnarr">Herd Gnarr</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Sporesower+Thallid">Sporesower Thallid</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Thallid">Thallid</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Thallid+Germinator">Thallid Germinator</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Thallid+Shell-Dweller">Thallid Shell-Dweller</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Thelon+of+Havenwood">Thelon of Havenwood</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Thelonite+Hermit">Thelonite Hermit</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>4 other spells</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Putrefy">Putrefy</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Verdant+Embrace">Verdant Embrace</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
   
   
@@ -1386,7 +1512,46 @@ When I started the feature to price out the budget cards on Magic Online in my [
 
 Out: Forest, Swamp, Verdant Embrace, Thallid Germinator In: Pendelhaven, 3 Coat of Arms
 
-<table class="deck">&#10;<tbody><tr>&#10;<td></td>&#10;<td></td>&#10;<td></td>&#10;</tr>&#10;<tr>&#10;<td></td>&#10;<td>&#10;<table class="deckcontent">&#10;<tbody><tr>&#10;<td>&#10;<div>Fun with Fungus, v4</div>&#10;<div></div>&#10;</td>&#10;<td><a href="https://web.archive.org/web/20090604161034/https://www.wizards.com/magic/samplehand.asp?x=mtgcom/daily/bb96&amp;decknum=4"><img alt="View a sample hand of this deck" src="https://i.ormos.uk/89/ee/89eebd5ce5d06d74c9ba059ac0595ba3e248212a27cb4e6d0fedc5dfc936cb40.gif"></a></td>&#10;</tr>&#10;<tr>&#10;<td colspan="2">&#10;<table>&#10;<tbody><tr>&#10;<td colspan="3">&#10;<p>Main Deck</p>&#10;<p>60 cards&#10;                          </p>&#10;</td>&#10;</tr>&#10;<tr>&#10;<td>11 &#10;                            <a>Forest</a><br>4 &#10;                            <a>Golgari Rot Farm</a><br>2 &#10;                            <a>Pendelhaven</a><br>6 &#10;                            <a>Swamp</a><br><hr>23 lands</td>&#10;<td>4 &#10;                            <a>Deathspore Thallid</a><br>4 &#10;                            <a>Elves of Deep Shadow</a><br>3 &#10;                            <a>Herd Gnarr</a><br>4 &#10;                            <a>Sporesower Thallid</a><br>4 &#10;                            <a>Thallid</a><br>2 &#10;                            <a>Thallid Germinator</a><br>3 &#10;                            <a>Thallid Shell-Dweller</a><br>3 &#10;                            <a>Thelon of Havenwood</a><br>4 &#10;                            <a>Thelonite Hermit</a><br><hr>31 creatures</td>&#10;<td>3 &#10;                            <a>Coat of Arms</a><br>3 &#10;                            <a>Putrefy</a><br><hr>6 other spells</td>&#10;</tr>&#10;</tbody></table>&#10;</td>&#10;</tr>&#10;</tbody></table>&#10;</td>&#10;<td></td>&#10;</tr>&#10;<tr>&#10;<td></td>&#10;<td></td>&#10;<td></td>&#10;</tr>&#10;</tbody></table>
+<section class="archive-deck" data-deck>
+<h2>Fun with Fungus, v4</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>23 lands</h4>
+<ul>
+<li data-quantity="11"><span class="archive-deck-quantity">11</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Forest">Forest</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Golgari+Rot+Farm">Golgari Rot Farm</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Pendelhaven">Pendelhaven</a></li>
+<li data-quantity="6"><span class="archive-deck-quantity">6</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Swamp">Swamp</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>31 creatures</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Deathspore+Thallid">Deathspore Thallid</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Elves+of+Deep+Shadow">Elves of Deep Shadow</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Herd+Gnarr">Herd Gnarr</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Sporesower+Thallid">Sporesower Thallid</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Thallid">Thallid</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Thallid+Germinator">Thallid Germinator</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Thallid+Shell-Dweller">Thallid Shell-Dweller</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Thelon+of+Havenwood">Thelon of Havenwood</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Thelonite+Hermit">Thelonite Hermit</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>6 other spells</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Coat+of+Arms">Coat of Arms</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Putrefy">Putrefy</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
   
   

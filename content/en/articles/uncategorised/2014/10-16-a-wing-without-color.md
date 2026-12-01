@@ -149,95 +149,51 @@ Sitting at Number One, Emrakul and [his Eldrazi friends](https://web.archive.org
 
 I've included a deck that shows off a few of the cards in the colorless wing of the Multiplayer Hall of Fame:
 
-#### Power of Artifice
-
-##### 
-
-[![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)](https://web.archive.org/web/20141016000000/http://magic.wizards.com/en/decklist/deck-list-af2ec31c9f86e3206de5a3dedc207f3b?n=Power%20of%20Artifice)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (15)
-
-4 [Masticore](https://web.archive.org/web/20141016000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Masticore]) 3 [Glissa, the Traitor](https://web.archive.org/web/20141016000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Glissa,]+[the]+[Traitor]) 2 [Platinum Angel](https://web.archive.org/web/20141016000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Platinum]+[Angel]) 2 [Dauthi Cutthroat](https://web.archive.org/web/20141016000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dauthi]+[Cutthroat]) 4 [Solemn Simulacrum](https://web.archive.org/web/20141016000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Solemn]+[Simulacrum]) 
-
-##### Artifact (21)
-
-4 [Temple Bell](https://web.archive.org/web/20141016000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Temple]+[Bell]) 3 [Phyrexian Splicer](https://web.archive.org/web/20141016000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Phyrexian]+[Splicer]) 4 [Mimic Vat](https://web.archive.org/web/20141016000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mimic]+[Vat]) 2 [Executioner's Capsule](https://web.archive.org/web/20141016000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Executioner]+[Capsule]) 3 [Nevinyrral's Disk](https://web.archive.org/web/20141016000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Nevinyrral]+[Disk]) 3 [Golgari Signet](https://web.archive.org/web/20141016000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Golgari]+[Signet]) 2 [Bonehoard](https://web.archive.org/web/20141016000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Bonehoard]) 
-
-##### Land (24)
-
-2 [Maze of Ith](https://web.archive.org/web/20141016000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Maze]+[of]+[Ith]) 1 [Volrath's Stronghold](https://web.archive.org/web/20141016000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Volrath]+[Stronghold]) 1 [Yavimaya Hollow](https://web.archive.org/web/20141016000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Yavimaya]+[Hollow]) 2 [Verdant Catacombs](https://web.archive.org/web/20141016000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Verdant]+[Catacombs]) 4 [Swamp](https://web.archive.org/web/20141016000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Swamp]) 6 [Forest](https://web.archive.org/web/20141016000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Forest]) 4 [Temple of Malady](https://web.archive.org/web/20141016000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Temple]+[of]+[Malady]) 4 [Overgrown Tomb](https://web.archive.org/web/20141016000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Overgrown]+[Tomb]) 
-
-60 Cards 
-
-##### Black (4)
-
-2 [Dauthi Cutthroat](https://web.archive.org/web/20141016000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dauthi]+[Cutthroat]) 2 [Executioner's Capsule](https://web.archive.org/web/20141016000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Executioner]+[Capsule]) 
-
-##### Multi colored (3)
-
-3 [Glissa, the Traitor](https://web.archive.org/web/20141016000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Glissa,]+[the]+[Traitor]) 
-
-##### Colorless (53)
-
-4 [Temple Bell](https://web.archive.org/web/20141016000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Temple]+[Bell]) 4 [Masticore](https://web.archive.org/web/20141016000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Masticore]) 3 [Phyrexian Splicer](https://web.archive.org/web/20141016000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Phyrexian]+[Splicer]) 4 [Mimic Vat](https://web.archive.org/web/20141016000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mimic]+[Vat]) 2 [Platinum Angel](https://web.archive.org/web/20141016000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Platinum]+[Angel]) 3 [Nevinyrral's Disk](https://web.archive.org/web/20141016000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Nevinyrral]+[Disk]) 3 [Golgari Signet](https://web.archive.org/web/20141016000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Golgari]+[Signet]) 4 [Solemn Simulacrum](https://web.archive.org/web/20141016000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Solemn]+[Simulacrum]) 2 [Bonehoard](https://web.archive.org/web/20141016000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Bonehoard]) 2 [Maze of Ith](https://web.archive.org/web/20141016000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Maze]+[of]+[Ith]) 1 [Volrath's Stronghold](https://web.archive.org/web/20141016000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Volrath]+[Stronghold]) 1 [Yavimaya Hollow](https://web.archive.org/web/20141016000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Yavimaya]+[Hollow]) 2 [Verdant Catacombs](https://web.archive.org/web/20141016000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Verdant]+[Catacombs]) 4 [Swamp](https://web.archive.org/web/20141016000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Swamp]) 6 [Forest](https://web.archive.org/web/20141016000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Forest]) 4 [Temple of Malady](https://web.archive.org/web/20141016000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Temple]+[of]+[Malady]) 4 [Overgrown Tomb](https://web.archive.org/web/20141016000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Overgrown]+[Tomb]) 
-
-60 Cards 
-
-##### 1 (2)
-
-2 [Executioner's Capsule](https://web.archive.org/web/20141016000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Executioner]+[Capsule]) 
-
-##### 2 (8)
-
-3 [Phyrexian Splicer](https://web.archive.org/web/20141016000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Phyrexian]+[Splicer]) 2 [Dauthi Cutthroat](https://web.archive.org/web/20141016000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dauthi]+[Cutthroat]) 3 [Golgari Signet](https://web.archive.org/web/20141016000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Golgari]+[Signet]) 
-
-##### 3 (11)
-
-4 [Temple Bell](https://web.archive.org/web/20141016000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Temple]+[Bell]) 4 [Mimic Vat](https://web.archive.org/web/20141016000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mimic]+[Vat]) 3 [Glissa, the Traitor](https://web.archive.org/web/20141016000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Glissa,]+[the]+[Traitor]) 
-
-##### 4 (13)
-
-4 [Masticore](https://web.archive.org/web/20141016000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Masticore]) 3 [Nevinyrral's Disk](https://web.archive.org/web/20141016000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Nevinyrral]+[Disk]) 4 [Solemn Simulacrum](https://web.archive.org/web/20141016000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Solemn]+[Simulacrum]) 2 [Bonehoard](https://web.archive.org/web/20141016000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Bonehoard]) 
-
-##### 7 (2)
-
-2 [Platinum Angel](https://web.archive.org/web/20141016000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Platinum]+[Angel]) 
-
-36 Cards 
-
-##### Common (15)
-
-2 [Executioner's Capsule](https://web.archive.org/web/20141016000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Executioner]+[Capsule]) 3 [Golgari Signet](https://web.archive.org/web/20141016000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Golgari]+[Signet]) 4 [Swamp](https://web.archive.org/web/20141016000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Swamp]) 6 [Forest](https://web.archive.org/web/20141016000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Forest]) 
-
-##### Uncommon (5)
-
-3 [Phyrexian Splicer](https://web.archive.org/web/20141016000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Phyrexian]+[Splicer]) 2 [Dauthi Cutthroat](https://web.archive.org/web/20141016000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dauthi]+[Cutthroat]) 
-
-##### Rare (36)
-
-4 [Temple Bell](https://web.archive.org/web/20141016000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Temple]+[Bell]) 4 [Masticore](https://web.archive.org/web/20141016000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Masticore]) 4 [Mimic Vat](https://web.archive.org/web/20141016000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mimic]+[Vat]) 2 [Platinum Angel](https://web.archive.org/web/20141016000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Platinum]+[Angel]) 3 [Nevinyrral's Disk](https://web.archive.org/web/20141016000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Nevinyrral]+[Disk]) 4 [Solemn Simulacrum](https://web.archive.org/web/20141016000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Solemn]+[Simulacrum]) 2 [Bonehoard](https://web.archive.org/web/20141016000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Bonehoard]) 2 [Maze of Ith](https://web.archive.org/web/20141016000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Maze]+[of]+[Ith]) 1 [Yavimaya Hollow](https://web.archive.org/web/20141016000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Yavimaya]+[Hollow]) 2 [Verdant Catacombs](https://web.archive.org/web/20141016000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Verdant]+[Catacombs]) 4 [Temple of Malady](https://web.archive.org/web/20141016000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Temple]+[of]+[Malady]) 4 [Overgrown Tomb](https://web.archive.org/web/20141016000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Overgrown]+[Tomb]) 
-
-##### Mythic (4)
-
-3 [Glissa, the Traitor](https://web.archive.org/web/20141016000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Glissa,]+[the]+[Traitor]) 1 [Volrath's Stronghold](https://web.archive.org/web/20141016000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Volrath]+[Stronghold]) 
-
-60 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Temple+Bell) 
-
-[Deal Another Hand](https://web.archive.org/web/20141016000000/http://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Masticore)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Overgrown+Tomb)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mimic+Vat)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Glissa%2C+the+Traitor)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Temple+of+Malady)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Temple+Bell)
+<section class="archive-deck" data-deck id="power_of_artifice">
+<h2>Power of Artifice</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (15)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Masticore]">Masticore</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Glissa,]+[the]+[Traitor]">Glissa, the Traitor</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Platinum]+[Angel]">Platinum Angel</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dauthi]+[Cutthroat]">Dauthi Cutthroat</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Solemn]+[Simulacrum]">Solemn Simulacrum</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (21)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Temple]+[Bell]">Temple Bell</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Phyrexian]+[Splicer]">Phyrexian Splicer</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mimic]+[Vat]">Mimic Vat</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Executioner]+[Capsule]">Executioner's Capsule</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Nevinyrral]+[Disk]">Nevinyrral's Disk</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Golgari]+[Signet]">Golgari Signet</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Bonehoard]">Bonehoard</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (24)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Maze]+[of]+[Ith]">Maze of Ith</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Volrath]+[Stronghold]">Volrath's Stronghold</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Yavimaya]+[Hollow]">Yavimaya Hollow</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Verdant]+[Catacombs]">Verdant Catacombs</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Swamp]">Swamp</a></li>
+<li data-quantity="6"><span class="archive-deck-quantity">6</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Forest]">Forest</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Temple]+[of]+[Malady]">Temple of Malady</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Overgrown]+[Tomb]">Overgrown Tomb</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 [![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Masticore)](https://web.archive.org/web/20141016000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Masticore)
 

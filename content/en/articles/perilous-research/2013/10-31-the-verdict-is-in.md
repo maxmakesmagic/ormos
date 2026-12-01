@@ -163,20 +163,75 @@ The rise of Supreme Verdict strategies has made Blue Devotion strategies signifi
 
 Today, we'll be taking a look at the many faces of control in the new Standard. Most players are familiar with the Esper decks that play one or two Ætherlings as win conditions, but the lesser-known control strategies are enjoying a lot of success under the radar. Let's check out some decklists!
 
-Butakov's Esper Control 
-
-Standard – 4–0, Magic Online Daily #6162840
-
-[![View a sample hand of this deck](https://i.ormos.uk/b4/b1/b4b1cd4db83413dd60cb392a5774d1cb699cdbad1c855057956f91e70ab413bc.png)](https://web.archive.org/web/20131105044228/http://www.wizards.com/magic/samplehand.asp?x=mtg/daily/pr/271&decknum=1) 
-
-[![Download a .dek file for use in Magic Online](https://i.ormos.uk/7d/67/7d67a37edff07800cb466fa53a1880fe4f5a9f5af21d4a85210e22956ee20ec0.png)](https://web.archive.org/web/20131031000000/http://www.wizards.com/magic/mtgdailypr271x1.dek?x=mtg/daily/pr/271&decknum=1) 
-
-  
- 
-
-<table>&#10;          <tbody><tr>&#10;            <td colspan="2">&#10;              <p>Main Deck</p>&#10;              <p>60 cards&#10;									</p>&#10;            </td>&#10;            <td>&#10;          </td></tr>&#10;          <tr>&#10;            <td>4 &#10;&#10;		<a>Godless Shrine</a><br>4 &#10;&#10;		<a>Hallowed Fountain</a><br>5 &#10;&#10;		<a>Island</a><br>4 &#10;&#10;		<a>Plains</a><br>3 &#10;&#10;		<a>Temple of Deceit</a><br>3 &#10;&#10;		<a>Temple of Silence</a><br>4 &#10;&#10;		<a>Watery Grave</a><br><hr>27 lands<br><br>1 &#10;&#10;		<a>Ætherling</a><br><hr>1 creature<br><br></td>&#10;            <td>3 &#10;&#10;		<a>Azorius Charm</a><br>4 &#10;&#10;		<a>Detention Sphere</a><br>2 &#10;&#10;		<a>Dissolve</a><br>1 &#10;&#10;		<a>Doom Blade</a><br>1 &#10;&#10;		<a>Far // Away</a><br>2 &#10;&#10;		<a>Hero's Downfall</a><br>1 &#10;&#10;		<a>Ratchet Bomb</a><br>3 &#10;&#10;		<a>Sphinx's Revelation</a><br>4 &#10;&#10;		<a>Supreme Verdict</a><br>1 &#10;&#10;		<a>Syncopate</a><br>1 &#10;&#10;		<a>Ultimate Price</a><br><hr>23 other spells<br><br>3 &#10;&#10;		<a>Ashiok, Nightmare Weaver</a><br>2 &#10;&#10;		<a>Elspeth, Sun's Champion</a><br>4 &#10;&#10;		<a>Jace, Architect of Thought</a><br><hr>9 planeswalkers<br><br></td>&#10;            <td>&#10;              <div>&#10;                &#10;              </div>&#10;              <div>&#10;                <div>&#10;                  <b>&#10;                    <i>Sideboard</i>&#10;                  </b>&#10;                </div>3 &#10;&#10;		<a>Blood Baron of Vizkopa</a><br>1 &#10;&#10;		<a>Fiendslayer Paladin</a><br>2 &#10;&#10;		<a>Glare of Heresy</a><br>1 &#10;&#10;		<a>Jace, Memory Adept</a><br>2 &#10;&#10;		<a>Negate</a><br>1 &#10;&#10;		<a>Ratchet Bomb</a><br>2 &#10;&#10;		<a>Sin Collector</a><br>3 &#10;&#10;		<a>Thoughtseize</a><br><hr>15 sideboard cards<br><br></div>&#10;            </td>&#10;          </tr>&#10;        </tbody></table>
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&multiverseid=10100000&type=card) 
+<section class="archive-deck" data-deck>
+<h2>Butakov's Esper Control</h2>
+<p class="archive-deck-subtitle">Standard – 4–0, Magic Online Daily #6162840</p>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>27 lands</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Godless+Shrine">Godless Shrine</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Hallowed+Fountain">Hallowed Fountain</a></li>
+<li data-quantity="5"><span class="archive-deck-quantity">5</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Island">Island</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Plains">Plains</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Temple+of+Deceit">Temple of Deceit</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Temple+of+Silence">Temple of Silence</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Watery+Grave">Watery Grave</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>1 creature</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=%C3%86therling">Ætherling</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>23 other spells</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Azorius+Charm">Azorius Charm</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Detention+Sphere">Detention Sphere</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Dissolve">Dissolve</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Doom+Blade">Doom Blade</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Far+%2F%2F+Away">Far // Away</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Hero%27s+Downfall">Hero's Downfall</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Ratchet+Bomb">Ratchet Bomb</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Sphinx%27s+Revelation">Sphinx's Revelation</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Supreme+Verdict">Supreme Verdict</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Syncopate">Syncopate</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Ultimate+Price">Ultimate Price</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>9 planeswalkers</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Ashiok%2C+Nightmare+Weaver">Ashiok, Nightmare Weaver</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Elspeth%2C+Sun%27s+Champion">Elspeth, Sun's Champion</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Jace%2C+Architect+of+Thought">Jace, Architect of Thought</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (15)</h3>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Blood+Baron+of+Vizkopa">Blood Baron of Vizkopa</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Fiendslayer+Paladin">Fiendslayer Paladin</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Glare+of+Heresy">Glare of Heresy</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Jace%2C+Memory+Adept">Jace, Memory Adept</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Negate">Negate</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Ratchet+Bomb">Ratchet Bomb</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Sin+Collector">Sin Collector</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Thoughtseize">Thoughtseize</a></li>
+</ul>
+</div>
+</div>
+</div>
+<p><a href="http://www.wizards.com/magic/mtgdailypr271x1.dek?x=mtg/daily/pr/271&amp;decknum=1">Download Magic Online deck</a></p>
+</section>
 
   
  
@@ -195,20 +250,71 @@ Ashiok, Nightmare Weaver isn't just for control mirrors. The midrange creature s
 
   
 
-sfida's Green-Blue-Black Control 
-
-Standard – 4–0, Magic Online Daily #6162840
-
-[![View a sample hand of this deck](https://i.ormos.uk/b4/b1/b4b1cd4db83413dd60cb392a5774d1cb699cdbad1c855057956f91e70ab413bc.png)](https://web.archive.org/web/20131105043808/http://www.wizards.com/magic/samplehand.asp?x=mtg/daily/pr/271&decknum=2) 
-
-[![Download a .dek file for use in Magic Online](https://i.ormos.uk/7d/67/7d67a37edff07800cb466fa53a1880fe4f5a9f5af21d4a85210e22956ee20ec0.png)](https://web.archive.org/web/20131031000000/http://www.wizards.com/magic/mtgdailypr271x2.dek?x=mtg/daily/pr/271&decknum=2) 
-
-  
- 
-
-<table>&#10;          <tbody><tr>&#10;            <td colspan="2">&#10;              <p>Main Deck</p>&#10;              <p>60 cards&#10;									</p>&#10;            </td>&#10;            <td>&#10;          </td></tr>&#10;          <tr>&#10;            <td>4 &#10;&#10;		<a>Breeding Pool</a><br>3 &#10;&#10;		<a>Forest</a><br>4 &#10;&#10;		<a>Overgrown Tomb</a><br>3 &#10;&#10;		<a>Swamp</a><br>2 &#10;&#10;		<a>Temple of Deceit</a><br>4 &#10;&#10;		<a>Temple of Mystery</a><br>4 &#10;&#10;		<a>Watery Grave</a><br><hr>24 lands<br><br>4 &#10;&#10;		<a>Sylvan Caryatid</a><br><hr>4 creatures<br><br></td>&#10;            <td>4 &#10;&#10;		<a>Abrupt Decay</a><br>1 &#10;&#10;		<a>Bow of Nylea</a><br>3 &#10;&#10;		<a>Devour Flesh</a><br>1 &#10;&#10;		<a>Duress</a><br>3 &#10;&#10;		<a>Far // Away</a><br>4 &#10;&#10;		<a>Hero's Downfall</a><br>4 &#10;&#10;		<a>Psychic Strike</a><br>4 &#10;&#10;		<a>Putrefy</a><br><hr>24 other spells<br><br>3 &#10;&#10;		<a>Ashiok, Nightmare Weaver</a><br>4 &#10;&#10;		<a>Jace, Architect of Thought</a><br>1 &#10;&#10;		<a>Vraska the Unseen</a><br><hr>8 planeswalkers<br><br><div><b><i>Sideboard</i></b></div>3 &#10;&#10;		<a>Desecration Demon</a><br>3 &#10;&#10;		<a>Domestication</a><br>1 &#10;&#10;		<a>Duress</a><br>2 &#10;&#10;		<a>Pack Rat</a><br>1 &#10;&#10;		<a>Progenitor Mimic</a><br>3 &#10;&#10;		<a>Skylasher</a><br>2 &#10;&#10;		<a>Underworld Connections</a><br><hr>15 sideboard cards<br><br></td>&#10;            <td>&#10;              <div>&#10;                &#10;              </div>&#10;            </td>&#10;          </tr>&#10;        </tbody></table>
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&multiverseid=10100000&type=card) 
+<section class="archive-deck" data-deck>
+<h2>sfida's Green-Blue-Black Control</h2>
+<p class="archive-deck-subtitle">Standard – 4–0, Magic Online Daily #6162840</p>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>24 lands</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Breeding+Pool">Breeding Pool</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Forest">Forest</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Overgrown+Tomb">Overgrown Tomb</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Swamp">Swamp</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Temple+of+Deceit">Temple of Deceit</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Temple+of+Mystery">Temple of Mystery</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Watery+Grave">Watery Grave</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>4 creatures</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Sylvan+Caryatid">Sylvan Caryatid</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>24 other spells</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Abrupt+Decay">Abrupt Decay</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Bow+of+Nylea">Bow of Nylea</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Devour+Flesh">Devour Flesh</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Duress">Duress</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Far+%2F%2F+Away">Far // Away</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Hero%27s+Downfall">Hero's Downfall</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Psychic+Strike">Psychic Strike</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Putrefy">Putrefy</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>8 planeswalkers</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Ashiok%2C+Nightmare+Weaver">Ashiok, Nightmare Weaver</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Jace%2C+Architect+of+Thought">Jace, Architect of Thought</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Vraska+the+Unseen">Vraska the Unseen</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (15)</h3>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Desecration+Demon">Desecration Demon</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Domestication">Domestication</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Duress">Duress</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Pack+Rat">Pack Rat</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Progenitor+Mimic">Progenitor Mimic</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Skylasher">Skylasher</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Underworld+Connections">Underworld Connections</a></li>
+</ul>
+</div>
+</div>
+</div>
+<p><a href="http://www.wizards.com/magic/mtgdailypr271x2.dek?x=mtg/daily/pr/271&amp;decknum=2">Download Magic Online deck</a></p>
+</section>
 
   
  
@@ -221,20 +327,73 @@ Here we venture into the **Magic Online** freak show. Green-Blue-Black Control h
 
   
 
-Inglish's Azorius Devotion 
-
-Standard – 4–0, Magic Online Daily #6162840
-
-[![View a sample hand of this deck](https://i.ormos.uk/b4/b1/b4b1cd4db83413dd60cb392a5774d1cb699cdbad1c855057956f91e70ab413bc.png)](https://web.archive.org/web/20131105044232/http://www.wizards.com/magic/samplehand.asp?x=mtg/daily/pr/271&decknum=3) 
-
-[![Download a .dek file for use in Magic Online](https://i.ormos.uk/7d/67/7d67a37edff07800cb466fa53a1880fe4f5a9f5af21d4a85210e22956ee20ec0.png)](https://web.archive.org/web/20131031000000/http://www.wizards.com/magic/mtgdailypr271x3.dek?x=mtg/daily/pr/271&decknum=3) 
-
-  
- 
-
-<table>&#10;          <tbody><tr>&#10;            <td colspan="2">&#10;              <p>Main Deck</p>&#10;              <p>60 cards&#10;									</p>&#10;            </td>&#10;            <td>&#10;          </td></tr>&#10;          <tr>&#10;            <td>4 &#10;&#10;		<a>Azorius Guildgate</a><br>4 &#10;&#10;		<a>Hallowed Fountain</a><br>10 &#10;&#10;		<a>Island</a><br>3 &#10;&#10;		<a>Nykthos, Shrine to Nyx</a><br>4 &#10;&#10;		<a>Plains</a><br><hr>25 lands<br><br>1 &#10;&#10;		<a>Ætherling</a><br>3 &#10;&#10;		<a>Master of Waves</a><br>4 &#10;&#10;		<a>Nightveil Specter</a><br>4 &#10;&#10;		<a>Omenspeaker</a><br>3 &#10;&#10;		<a>Thassa, God of the Sea</a><br><hr>15 creatures<br><br></td>&#10;            <td>2 &#10;&#10;		<a>Azorius Charm</a><br>2 &#10;&#10;		<a>Claustrophobia</a><br>4 &#10;&#10;		<a>Detention Sphere</a><br>1 &#10;&#10;		<a>Dissolve</a><br>3 &#10;&#10;		<a>Sphinx's Revelation</a><br>2 &#10;&#10;		<a>Supreme Verdict</a><br>2 &#10;&#10;		<a>Syncopate</a><br><hr>16 other spells<br><br>4 &#10;&#10;		<a>Jace, Architect of Thought</a><br><hr>4 planeswalkers<br><br><div><b><i>Sideboard</i></b></div>1 &#10;&#10;		<a>Cyclonic Rift</a><br>2 &#10;&#10;		<a>Domestication</a><br>1 &#10;&#10;		<a>Gainsay</a><br>1 &#10;&#10;		<a>Glare of Heresy</a><br>1 &#10;&#10;		<a>Negate</a><br>2 &#10;&#10;		<a>Pithing Needle</a><br>1 &#10;&#10;		<a>Ratchet Bomb</a><br>1 &#10;&#10;		<a>Supreme Verdict</a><br>1 &#10;&#10;		<a>Swan Song</a><br>4 &#10;&#10;		<a>Tidebinder Mage</a><br><hr>15 sideboard cards<br><br></td>&#10;            <td>&#10;              <div>&#10;                &#10;              </div>&#10;            </td>&#10;          </tr>&#10;        </tbody></table>
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&multiverseid=10100000&type=card) 
+<section class="archive-deck" data-deck>
+<h2>Inglish's Azorius Devotion</h2>
+<p class="archive-deck-subtitle">Standard – 4–0, Magic Online Daily #6162840</p>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>25 lands</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Azorius+Guildgate">Azorius Guildgate</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Hallowed+Fountain">Hallowed Fountain</a></li>
+<li data-quantity="10"><span class="archive-deck-quantity">10</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Island">Island</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Nykthos%2C+Shrine+to+Nyx">Nykthos, Shrine to Nyx</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Plains">Plains</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>15 creatures</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=%C3%86therling">Ætherling</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Master+of+Waves">Master of Waves</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Nightveil+Specter">Nightveil Specter</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Omenspeaker">Omenspeaker</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Thassa%2C+God+of+the+Sea">Thassa, God of the Sea</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>16 other spells</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Azorius+Charm">Azorius Charm</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Claustrophobia">Claustrophobia</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Detention+Sphere">Detention Sphere</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Dissolve">Dissolve</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Sphinx%27s+Revelation">Sphinx's Revelation</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Supreme+Verdict">Supreme Verdict</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Syncopate">Syncopate</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>4 planeswalkers</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Jace%2C+Architect+of+Thought">Jace, Architect of Thought</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (15)</h3>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Cyclonic+Rift">Cyclonic Rift</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Domestication">Domestication</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Gainsay">Gainsay</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Glare+of+Heresy">Glare of Heresy</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Negate">Negate</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Pithing+Needle">Pithing Needle</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Ratchet+Bomb">Ratchet Bomb</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Supreme+Verdict">Supreme Verdict</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Swan+Song">Swan Song</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Tidebinder+Mage">Tidebinder Mage</a></li>
+</ul>
+</div>
+</div>
+</div>
+<p><a href="http://www.wizards.com/magic/mtgdailypr271x3.dek?x=mtg/daily/pr/271&amp;decknum=3">Download Magic Online deck</a></p>
+</section>
 
   
  
@@ -253,20 +412,72 @@ This version of Azorius Control can play the Supreme Verdict/Sphinx's Revelation
 
   
 
-GoleadoR9's Esper Control 
-
-Standard – 4–0, Magic Online Daily #6162840
-
-[![View a sample hand of this deck](https://i.ormos.uk/b4/b1/b4b1cd4db83413dd60cb392a5774d1cb699cdbad1c855057956f91e70ab413bc.png)](https://web.archive.org/web/20131105043813/http://www.wizards.com/magic/samplehand.asp?x=mtg/daily/pr/271&decknum=4) 
-
-[![Download a .dek file for use in Magic Online](https://i.ormos.uk/7d/67/7d67a37edff07800cb466fa53a1880fe4f5a9f5af21d4a85210e22956ee20ec0.png)](https://web.archive.org/web/20131031000000/http://www.wizards.com/magic/mtgdailypr271x4.dek?x=mtg/daily/pr/271&decknum=4) 
-
-  
- 
-
-<table>&#10;          <tbody><tr>&#10;            <td colspan="2">&#10;              <p>Main Deck</p>&#10;              <p>60 cards&#10;									</p>&#10;            </td>&#10;            <td>&#10;          </td></tr>&#10;          <tr>&#10;            <td>4 &#10;&#10;		<a>Godless Shrine</a><br>4 &#10;&#10;		<a>Hallowed Fountain</a><br>4 &#10;&#10;		<a>Island</a><br>3 &#10;&#10;		<a>Plains</a><br>4 &#10;&#10;		<a>Temple of Deceit</a><br>4 &#10;&#10;		<a>Temple of Silence</a><br>4 &#10;&#10;		<a>Watery Grave</a><br><hr>27 lands<br><br>1 &#10;&#10;		<a>Ætherling</a><br>2 &#10;&#10;		<a>Blood Baron of Vizkopa</a><br><hr>3 creatures<br><br></td>&#10;            <td>4 &#10;&#10;		<a>Azorius Charm</a><br>4 &#10;&#10;		<a>Detention Sphere</a><br>3 &#10;&#10;		<a>Dissolve</a><br>4 &#10;&#10;		<a>Hero's Downfall</a><br>4 &#10;&#10;		<a>Sphinx's Revelation</a><br>4 &#10;&#10;		<a>Supreme Verdict</a><br>2 &#10;&#10;		<a>Thoughtseize</a><br>1 &#10;&#10;		<a>Ultimate Price</a><br><hr>26 other spells<br><br>1 &#10;&#10;		<a>Elspeth, Sun's Champion</a><br>3 &#10;&#10;		<a>Jace, Architect of Thought</a><br><hr>4 planeswalkers<br><br><div><b><i>Sideboard</i></b></div>1 &#10;&#10;		<a>Blood Baron of Vizkopa</a><br>1 &#10;&#10;		<a>Doom Blade</a><br>3 &#10;&#10;		<a>Gainsay</a><br>2 &#10;&#10;		<a>Glare of Heresy</a><br>2 &#10;&#10;		<a>Jace, Memory Adept</a><br>2 &#10;&#10;		<a>Negate</a><br>2 &#10;&#10;		<a>Ratchet Bomb</a><br>2 &#10;&#10;		<a>Thoughtseize</a><br><hr>15 sideboard cards<br><br></td>&#10;            <td>&#10;              <div>&#10;                &#10;              </div>&#10;            </td>&#10;          </tr>&#10;        </tbody></table>
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&multiverseid=10100000&type=card) 
+<section class="archive-deck" data-deck>
+<h2>GoleadoR9's Esper Control</h2>
+<p class="archive-deck-subtitle">Standard – 4–0, Magic Online Daily #6162840</p>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>27 lands</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Godless+Shrine">Godless Shrine</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Hallowed+Fountain">Hallowed Fountain</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Island">Island</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Plains">Plains</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Temple+of+Deceit">Temple of Deceit</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Temple+of+Silence">Temple of Silence</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Watery+Grave">Watery Grave</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>3 creatures</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=%C3%86therling">Ætherling</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Blood+Baron+of+Vizkopa">Blood Baron of Vizkopa</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>26 other spells</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Azorius+Charm">Azorius Charm</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Detention+Sphere">Detention Sphere</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Dissolve">Dissolve</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Hero%27s+Downfall">Hero's Downfall</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Sphinx%27s+Revelation">Sphinx's Revelation</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Supreme+Verdict">Supreme Verdict</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Thoughtseize">Thoughtseize</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Ultimate+Price">Ultimate Price</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>4 planeswalkers</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Elspeth%2C+Sun%27s+Champion">Elspeth, Sun's Champion</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Jace%2C+Architect+of+Thought">Jace, Architect of Thought</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (15)</h3>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Blood+Baron+of+Vizkopa">Blood Baron of Vizkopa</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Doom+Blade">Doom Blade</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Gainsay">Gainsay</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Glare+of+Heresy">Glare of Heresy</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Jace%2C+Memory+Adept">Jace, Memory Adept</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Negate">Negate</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Ratchet+Bomb">Ratchet Bomb</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Thoughtseize">Thoughtseize</a></li>
+</ul>
+</div>
+</div>
+</div>
+<p><a href="http://www.wizards.com/magic/mtgdailypr271x4.dek?x=mtg/daily/pr/271&amp;decknum=4">Download Magic Online deck</a></p>
+</section>
 
   
  
@@ -285,20 +496,73 @@ That being said, this deck gets a lot of free wins from the Black-White Midrange
 
   
 
-Katsushika's White-Blue-red Control 
-
-Standard – 4–0, Magic Online Daily #6162840
-
-[![View a sample hand of this deck](https://i.ormos.uk/b4/b1/b4b1cd4db83413dd60cb392a5774d1cb699cdbad1c855057956f91e70ab413bc.png)](https://web.archive.org/web/20131105044237/http://www.wizards.com/magic/samplehand.asp?x=mtg/daily/pr/271&decknum=5) 
-
-[![Download a .dek file for use in Magic Online](https://i.ormos.uk/7d/67/7d67a37edff07800cb466fa53a1880fe4f5a9f5af21d4a85210e22956ee20ec0.png)](https://web.archive.org/web/20131031000000/http://www.wizards.com/magic/mtgdailypr271x5.dek?x=mtg/daily/pr/271&decknum=5) 
-
-  
- 
-
-<table>&#10;          <tbody><tr>&#10;            <td colspan="2">&#10;              <p>Main Deck</p>&#10;              <p>60 cards&#10;									</p>&#10;            </td>&#10;            <td>&#10;          </td></tr>&#10;          <tr>&#10;            <td>3 &#10;&#10;		<a>Azorius Guildgate</a><br>4 &#10;&#10;		<a>Hallowed Fountain</a><br>5 &#10;&#10;		<a>Island</a><br>3 &#10;&#10;		<a>Mountain</a><br>4 &#10;&#10;		<a>Sacred Foundry</a><br>4 &#10;&#10;		<a>Steam Vents</a><br>4 &#10;&#10;		<a>Temple of Triumph</a><br><hr>27 lands<br><br>2 &#10;&#10;		<a>Ætherling</a><br><hr>2 creatures<br><br></td>&#10;            <td>2 &#10;&#10;		<a>Assemble the Legion</a><br>4 &#10;&#10;		<a>Azorius Charm</a><br>2 &#10;&#10;		<a>Chained to the Rocks</a><br>3 &#10;&#10;		<a>Detention Sphere</a><br>3 &#10;&#10;		<a>Dissolve</a><br>2 &#10;&#10;		<a>Divination</a><br>2 &#10;&#10;		<a>Ratchet Bomb</a><br>3 &#10;&#10;		<a>Sphinx's Revelation</a><br>4 &#10;&#10;		<a>Supreme Verdict</a><br>1 &#10;&#10;		<a>Warleader's Helix</a><br><hr>26 other spells<br><br>2 &#10;&#10;		<a>Elspeth, Sun's Champion</a><br>3 &#10;&#10;		<a>Jace, Architect of Thought</a><br><hr>5 planeswalkers<br><br><div><b><i>Sideboard</i></b></div>2 &#10;&#10;		<a>Anger of the Gods</a><br>3 &#10;&#10;		<a>Counterflux</a><br>1 &#10;&#10;		<a>Glare of Heresy</a><br>2 &#10;&#10;		<a>Jace, Memory Adept</a><br>3 &#10;&#10;		<a>Negate</a><br>2 &#10;&#10;		<a>Turn // Burn</a><br>1 &#10;&#10;		<a>Warleader's Helix</a><br>1 &#10;&#10;		<a>Wear // Tear</a><br><hr>15 sideboard cards<br><br></td>&#10;            <td>&#10;              <div>&#10;                &#10;              </div>&#10;            </td>&#10;          </tr>&#10;        </tbody></table>
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&multiverseid=10100000&type=card) 
+<section class="archive-deck" data-deck>
+<h2>Katsushika's White-Blue-red Control</h2>
+<p class="archive-deck-subtitle">Standard – 4–0, Magic Online Daily #6162840</p>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>27 lands</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Azorius+Guildgate">Azorius Guildgate</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Hallowed+Fountain">Hallowed Fountain</a></li>
+<li data-quantity="5"><span class="archive-deck-quantity">5</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Island">Island</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Mountain">Mountain</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Sacred+Foundry">Sacred Foundry</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Steam+Vents">Steam Vents</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Temple+of+Triumph">Temple of Triumph</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>2 creatures</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=%C3%86therling">Ætherling</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>26 other spells</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Assemble+the+Legion">Assemble the Legion</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Azorius+Charm">Azorius Charm</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Chained+to+the+Rocks">Chained to the Rocks</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Detention+Sphere">Detention Sphere</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Dissolve">Dissolve</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Divination">Divination</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Ratchet+Bomb">Ratchet Bomb</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Sphinx%27s+Revelation">Sphinx's Revelation</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Supreme+Verdict">Supreme Verdict</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Warleader%27s+Helix">Warleader's Helix</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>5 planeswalkers</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Elspeth%2C+Sun%27s+Champion">Elspeth, Sun's Champion</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Jace%2C+Architect+of+Thought">Jace, Architect of Thought</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (15)</h3>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Anger+of+the+Gods">Anger of the Gods</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Counterflux">Counterflux</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Glare+of+Heresy">Glare of Heresy</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Jace%2C+Memory+Adept">Jace, Memory Adept</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Negate">Negate</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Turn+%2F%2F+Burn">Turn // Burn</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Warleader%27s+Helix">Warleader's Helix</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Wear+%2F%2F+Tear">Wear // Tear</a></li>
+</ul>
+</div>
+</div>
+</div>
+<p><a href="http://www.wizards.com/magic/mtgdailypr271x5.dek?x=mtg/daily/pr/271&amp;decknum=5">Download Magic Online deck</a></p>
+</section>
 
   
  
@@ -317,20 +581,68 @@ Many players have begun playing Naya strategies with all multicolor creatures in
 
   
 
-MR\_Thompson's Esper 
-
-Standard – 4–0, Magic Online Daily #6162795
-
-[![View a sample hand of this deck](https://i.ormos.uk/b4/b1/b4b1cd4db83413dd60cb392a5774d1cb699cdbad1c855057956f91e70ab413bc.png)](https://web.archive.org/web/20131105044242/http://www.wizards.com/magic/samplehand.asp?x=mtg/daily/pr/271&decknum=6) 
-
-[![Download a .dek file for use in Magic Online](https://i.ormos.uk/7d/67/7d67a37edff07800cb466fa53a1880fe4f5a9f5af21d4a85210e22956ee20ec0.png)](https://web.archive.org/web/20131031000000/http://www.wizards.com/magic/mtgdailypr271x6.dek?x=mtg/daily/pr/271&decknum=6) 
-
-  
- 
-
-<table>&#10;          <tbody><tr>&#10;            <td colspan="2">&#10;              <p>Main Deck</p>&#10;              <p>60 cards&#10;									</p>&#10;            </td>&#10;            <td>&#10;          </td></tr>&#10;          <tr>&#10;            <td>4 &#10;&#10;		<a>Godless Shrine</a><br>4 &#10;&#10;		<a>Hallowed Fountain</a><br>5 &#10;&#10;		<a>Island</a><br>4 &#10;&#10;		<a>Plains</a><br>3 &#10;&#10;		<a>Temple of Deceit</a><br>3 &#10;&#10;		<a>Temple of Silence</a><br>4 &#10;&#10;		<a>Watery Grave</a><br><hr>27 lands<br><br><hr>0 creatures<br><br></td>&#10;            <td>3 &#10;&#10;		<a>Azorius Charm</a><br>4 &#10;&#10;		<a>Detention Sphere</a><br>2 &#10;&#10;		<a>Dissolve</a><br>3 &#10;&#10;		<a>Doom Blade</a><br>3 &#10;&#10;		<a>Far // Away</a><br>2 &#10;&#10;		<a>Hero's Downfall</a><br>3 &#10;&#10;		<a>Sphinx's Revelation</a><br>4 &#10;&#10;		<a>Supreme Verdict</a><br>1 &#10;&#10;		<a>Syncopate</a><br><hr>25 other spells<br><br>2 &#10;&#10;		<a>Ashiok, Nightmare Weaver</a><br>2 &#10;&#10;		<a>Elspeth, Sun's Champion</a><br>4 &#10;&#10;		<a>Jace, Architect of Thought</a><br><hr>8 planeswalkers<br><br><div><b><i>Sideboard</i></b></div>1 &#10;&#10;		<a>Ætherling</a><br>2 &#10;&#10;		<a>Blood Baron of Vizkopa</a><br>2 &#10;&#10;		<a>Duress</a><br>1 &#10;&#10;		<a>Far // Away</a><br>1 &#10;&#10;		<a>Gainsay</a><br>1 &#10;&#10;		<a>Hero's Downfall</a><br>2 &#10;&#10;		<a>Negate</a><br>2 &#10;&#10;		<a>Ratchet Bomb</a><br>3 &#10;&#10;		<a>Thoughtseize</a><br><hr>15 sideboard cards<br><br></td>&#10;            <td>&#10;              <div>&#10;                &#10;              </div>&#10;            </td>&#10;          </tr>&#10;        </tbody></table>
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&multiverseid=10100000&type=card) 
+<section class="archive-deck" data-deck>
+<h2>MR_Thompson's Esper</h2>
+<p class="archive-deck-subtitle">Standard – 4–0, Magic Online Daily #6162795</p>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>27 lands</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Godless+Shrine">Godless Shrine</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Hallowed+Fountain">Hallowed Fountain</a></li>
+<li data-quantity="5"><span class="archive-deck-quantity">5</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Island">Island</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Plains">Plains</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Temple+of+Deceit">Temple of Deceit</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Temple+of+Silence">Temple of Silence</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Watery+Grave">Watery Grave</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>25 other spells</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Azorius+Charm">Azorius Charm</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Detention+Sphere">Detention Sphere</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Dissolve">Dissolve</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Doom+Blade">Doom Blade</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Far+%2F%2F+Away">Far // Away</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Hero%27s+Downfall">Hero's Downfall</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Sphinx%27s+Revelation">Sphinx's Revelation</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Supreme+Verdict">Supreme Verdict</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Syncopate">Syncopate</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>8 planeswalkers</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Ashiok%2C+Nightmare+Weaver">Ashiok, Nightmare Weaver</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Elspeth%2C+Sun%27s+Champion">Elspeth, Sun's Champion</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Jace%2C+Architect+of+Thought">Jace, Architect of Thought</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (15)</h3>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=%C3%86therling">Ætherling</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Blood+Baron+of+Vizkopa">Blood Baron of Vizkopa</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Duress">Duress</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Far+%2F%2F+Away">Far // Away</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Gainsay">Gainsay</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Hero%27s+Downfall">Hero's Downfall</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Negate">Negate</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Ratchet+Bomb">Ratchet Bomb</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Thoughtseize">Thoughtseize</a></li>
+</ul>
+</div>
+</div>
+</div>
+<p><a href="http://www.wizards.com/magic/mtgdailypr271x6.dek?x=mtg/daily/pr/271&amp;decknum=6">Download Magic Online deck</a></p>
+</section>
 
   
  
@@ -343,20 +655,70 @@ Creatureless Esper—it's what all the cool kids are doing these days. Here's th
 
   
 
-BGrindborg's Naya Control 
-
-Standard – 4–0, Magic Online Daily #6162795 
-
-[![View a sample hand of this deck](https://i.ormos.uk/b4/b1/b4b1cd4db83413dd60cb392a5774d1cb699cdbad1c855057956f91e70ab413bc.png)](https://web.archive.org/web/20131105044333/http://www.wizards.com/magic/samplehand.asp?x=mtg/daily/pr/271&decknum=7) 
-
-[![Download a .dek file for use in Magic Online](https://i.ormos.uk/7d/67/7d67a37edff07800cb466fa53a1880fe4f5a9f5af21d4a85210e22956ee20ec0.png)](https://web.archive.org/web/20131031000000/http://www.wizards.com/magic/mtgdailypr271x7.dek?x=mtg/daily/pr/271&decknum=7) 
-
-  
- 
-
-<table>&#10;          <tbody><tr>&#10;            <td colspan="2">&#10;              <p>Main Deck</p>&#10;              <p>60 cards&#10;									</p>&#10;            </td>&#10;            <td>&#10;          </td></tr>&#10;          <tr>&#10;            <td>1 &#10;&#10;		<a>Forest</a><br>2 &#10;&#10;		<a>Mountain</a><br>3 &#10;&#10;		<a>Plains</a><br>4 &#10;&#10;		<a>Sacred Foundry</a><br>4 &#10;&#10;		<a>Stomping Ground</a><br>4 &#10;&#10;		<a>Temple Garden</a><br>4 &#10;&#10;		<a>Temple of Abandon</a><br>1 &#10;&#10;		<a>Temple of Mystery</a><br>4 &#10;&#10;		<a>Temple of Triumph</a><br><hr>27 lands<br><br>4 &#10;&#10;		<a>Loxodon Smiter</a><br>4 &#10;&#10;		<a>Stormbreath Dragon</a><br><hr>8 creatures<br><br></td>&#10;            <td>4 &#10;&#10;		<a>Anger of the Gods</a><br>1 &#10;&#10;		<a>Assemble the Legion</a><br>4 &#10;&#10;		<a>Chained to the Rocks</a><br>4 &#10;&#10;		<a>Mizzium Mortars</a><br>4 &#10;&#10;		<a>Selesnya Charm</a><br><hr>17 other spells<br><br>2 &#10;&#10;		<a>Chandra, Pyromaster</a><br>2 &#10;&#10;		<a>Elspeth, Sun's Champion</a><br>4 &#10;&#10;		<a>Xenagos, the Reveler</a><br><hr>8 planeswalkers<br><br><div><b><i>Sideboard</i></b></div>3 &#10;&#10;		<a>Assemble the Legion</a><br>2 &#10;&#10;		<a>Bramblecrush</a><br>3 &#10;&#10;		<a>Centaur Healer</a><br>4 &#10;&#10;		<a>Mistcutter Hydra</a><br>2 &#10;&#10;		<a>Ruric Thar, the Unbowed</a><br>1 &#10;&#10;		<a>Wear // Tear</a><br><hr>15 sideboard cards<br><br></td>&#10;            <td>&#10;              <div>&#10;                &#10;              </div>&#10;            </td>&#10;          </tr>&#10;        </tbody></table>
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&multiverseid=10100000&type=card) 
+<section class="archive-deck" data-deck>
+<h2>BGrindborg's Naya Control</h2>
+<p class="archive-deck-subtitle">Standard – 4–0, Magic Online Daily #6162795</p>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>27 lands</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Forest">Forest</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Mountain">Mountain</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Plains">Plains</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Sacred+Foundry">Sacred Foundry</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Stomping+Ground">Stomping Ground</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Temple+Garden">Temple Garden</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Temple+of+Abandon">Temple of Abandon</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Temple+of+Mystery">Temple of Mystery</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Temple+of+Triumph">Temple of Triumph</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>8 creatures</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Loxodon+Smiter">Loxodon Smiter</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Stormbreath+Dragon">Stormbreath Dragon</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>17 other spells</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Anger+of+the+Gods">Anger of the Gods</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Assemble+the+Legion">Assemble the Legion</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Chained+to+the+Rocks">Chained to the Rocks</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Mizzium+Mortars">Mizzium Mortars</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Selesnya+Charm">Selesnya Charm</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>8 planeswalkers</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Chandra%2C+Pyromaster">Chandra, Pyromaster</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Elspeth%2C+Sun%27s+Champion">Elspeth, Sun's Champion</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Xenagos%2C+the+Reveler">Xenagos, the Reveler</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (15)</h3>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Assemble+the+Legion">Assemble the Legion</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Bramblecrush">Bramblecrush</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Centaur+Healer">Centaur Healer</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Mistcutter+Hydra">Mistcutter Hydra</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Ruric+Thar%2C+the+Unbowed">Ruric Thar, the Unbowed</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Wear+%2F%2F+Tear">Wear // Tear</a></li>
+</ul>
+</div>
+</div>
+</div>
+<p><a href="http://www.wizards.com/magic/mtgdailypr271x7.dek?x=mtg/daily/pr/271&amp;decknum=7">Download Magic Online deck</a></p>
+</section>
 
   
  

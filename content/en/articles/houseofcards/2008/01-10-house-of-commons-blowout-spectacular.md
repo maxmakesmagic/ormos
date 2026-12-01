@@ -1213,79 +1213,560 @@ On top of all that, I thought it would be fun and I wanted to see if I could do 
 
 The first deck has one such module: Facevaulter, Mudbutton Torchrunner, Hornet Harasser, and Lowland Oaf. Your basic collection of willing sacrifices and sacrifice outlets. The deck is about as aggressive as a Goblin deck can be, considering the limitations, and can even play a bit of long game with recurring Torchrunners and Lowland Oaf's ability to break ground stalls. I kind of regret that Boggart Loggers didn't end up in a deck with Amoeboid Changeling, but the deck needed an answer to Bog-Strider Ash, which would otherwise (swamp)walk all over it.
 
-<table class="deck">&#10;<tbody><tr>&#10;<td></td>&#10;<td></td>&#10;<td></td>&#10;</tr>&#10;<tr>&#10;<td></td>&#10;<td>&#10;<table class="deckcontent">&#10;<tbody><tr>&#10;<td>&#10;<div>Black-Red Goblins</div>&#10;<div>Lorwyn Block Constructed Legal</div>&#10;</td>&#10;<td><a href="https://web.archive.org/web/20080116001223/http://www.wizards.com/magic/samplehand.asp?x=mtgcom/daily/cm105&amp;decknum=1"><img alt="View a sample hand of this deck" src="https://i.ormos.uk/89/ee/89eebd5ce5d06d74c9ba059ac0595ba3e248212a27cb4e6d0fedc5dfc936cb40.gif"></a><a href="https://web.archive.org/web/20080110000000/http://www.wizards.com/magic/decks/houseofcards/cm105_Goblins.dec"><img alt="Download this deck as a Magic Online .dec file" src="https://i.ormos.uk/48/df/48df5ca14d9b259d6ddc8ba7a6f0967075fc736bb2ea679ec29e4feebe2309cd.gif"></a></td>&#10;</tr>&#10;<tr>&#10;<td colspan="2">&#10;<table>&#10;<tbody><tr>&#10;<td colspan="3">&#10;<p>Main Deck</p>&#10;<p>61 cards&#10;                          </p>&#10;</td>&#10;</tr>&#10;<tr>&#10;<td>12 &#10;                            <a>Mountain</a><br>12 &#10;                            <a>Swamp</a><br><hr>24 lands</td>&#10;<td>4 &#10;                            <a>Bog Hoodlums</a><br>4 &#10;                            <a>Boggart Forager</a><br>4 &#10;                            <a>Boggart Loggers</a><br>4 &#10;                            <a>Exiled Boggart</a><br>4 &#10;                            <a>Facevaulter</a><br>4 &#10;                            <a>Hornet Harasser</a><br>3 &#10;                            <a>Lowland Oaf</a><br>4 &#10;                            <a>Mudbutton Torchrunner</a><br><hr>31 creatures</td>&#10;<td>4 &#10;                            <a>Boggart Birth Rite</a><br>2 &#10;                            <a>Footbottom Feast</a><br><hr>6 other spells</td>&#10;</tr>&#10;</tbody></table>&#10;</td>&#10;</tr>&#10;</tbody></table>&#10;</td>&#10;<td></td>&#10;</tr>&#10;<tr>&#10;<td></td>&#10;<td></td>&#10;<td></td>&#10;</tr>&#10;</tbody></table>
+<section class="archive-deck" data-deck>
+<h2>Black-Red Goblins</h2>
+<p class="archive-deck-subtitle">Lorwyn Block Constructed Legal</p>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (61)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>24 lands</h4>
+<ul>
+<li data-quantity="12"><span class="archive-deck-quantity">12</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Mountain">Mountain</a></li>
+<li data-quantity="12"><span class="archive-deck-quantity">12</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Swamp">Swamp</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>31 creatures</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Bog+Hoodlums">Bog Hoodlums</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Boggart+Forager">Boggart Forager</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Boggart+Loggers">Boggart Loggers</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Exiled+Boggart">Exiled Boggart</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Facevaulter">Facevaulter</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Hornet+Harasser">Hornet Harasser</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Lowland+Oaf">Lowland Oaf</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Mudbutton+Torchrunner">Mudbutton Torchrunner</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>6 other spells</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Boggart+Birth+Rite">Boggart Birth Rite</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Footbottom+Feast">Footbottom Feast</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 **Deck #2: Black-Red Elementals**
 
 The second deck that I built united a pair of Elemental almost all-stars: Flamekin Brawler and Soulbright Flamekin. Often seen with uncommon compatriot Ceaseless Searblades, these two can smash some serious face once you hit six mana (enough to activate Soulbright Flamekin three times). Inner-Flame Acolyte adds to the aggression, while Spiderwig Boggart and Caterwauling Boggart make blocking difficult. A deck like this wouldn't normally want any seven-drops like Faultgrinder, but they have to go somewhere and you can always play them a turn early with Soulbright Flamekin. Hurly-Burly can be a little awkward since it kills Soulbright Flamekin, but on the other hand, all of your other creatures survive it, it makes Caterwauling Boggart better by clearing out tokens, and it's your only answer to a cloud of Faeries.
 
-<table class="deck">&#10;<tbody><tr>&#10;<td></td>&#10;<td></td>&#10;<td></td>&#10;</tr>&#10;<tr>&#10;<td></td>&#10;<td>&#10;<table class="deckcontent">&#10;<tbody><tr>&#10;<td>&#10;<div>Black-Red Elementals</div>&#10;<div>Lorwyn Block Constructed Legal</div>&#10;</td>&#10;<td><a href="https://web.archive.org/web/20080116001248/http://www.wizards.com/magic/samplehand.asp?x=mtgcom/daily/cm105&amp;decknum=2"><img alt="View a sample hand of this deck" src="https://i.ormos.uk/89/ee/89eebd5ce5d06d74c9ba059ac0595ba3e248212a27cb4e6d0fedc5dfc936cb40.gif"></a><a href="https://web.archive.org/web/20080110000000/http://www.wizards.com/magic/decks/houseofcards/cm105_Elementals1.dec"><img alt="Download this deck as a Magic Online .dec file" src="https://i.ormos.uk/48/df/48df5ca14d9b259d6ddc8ba7a6f0967075fc736bb2ea679ec29e4feebe2309cd.gif"></a></td>&#10;</tr>&#10;<tr>&#10;<td colspan="2">&#10;<table>&#10;<tbody><tr>&#10;<td colspan="3">&#10;<p>Main Deck</p>&#10;<p>60 cards&#10;                          </p>&#10;</td>&#10;</tr>&#10;<tr>&#10;<td>14 &#10;                            <a>Mountain</a><br>10 &#10;                            <a>Swamp</a><br><hr>24 lands</td>&#10;<td>4 &#10;                            <a>Caterwauling Boggart</a><br>4 &#10;                            <a>Faultgrinder</a><br>4 &#10;                            <a>Flamekin Brawler</a><br>2 &#10;                            <a>Ingot Chewer</a><br>4 &#10;                            <a>Inner-Flame Acolyte</a><br>4 &#10;                            <a>Soulbright Flamekin</a><br>4 &#10;                            <a>Spiderwig Boggart</a><br>2 &#10;                            <a>Warren Pilferers</a><br><hr>28 creatures</td>&#10;<td>4 &#10;                            <a>Hurly-Burly</a><br>4 &#10;                            <a>Weed Strangle</a><br><hr>8 other spells</td>&#10;</tr>&#10;</tbody></table>&#10;</td>&#10;</tr>&#10;</tbody></table>&#10;</td>&#10;<td></td>&#10;</tr>&#10;<tr>&#10;<td></td>&#10;<td></td>&#10;<td></td>&#10;</tr>&#10;</tbody></table>
+<section class="archive-deck" data-deck>
+<h2>Black-Red Elementals</h2>
+<p class="archive-deck-subtitle">Lorwyn Block Constructed Legal</p>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>24 lands</h4>
+<ul>
+<li data-quantity="14"><span class="archive-deck-quantity">14</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Mountain">Mountain</a></li>
+<li data-quantity="10"><span class="archive-deck-quantity">10</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Swamp">Swamp</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>28 creatures</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Caterwauling+Boggart">Caterwauling Boggart</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Faultgrinder">Faultgrinder</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Flamekin+Brawler">Flamekin Brawler</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Ingot+Chewer">Ingot Chewer</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Inner-Flame+Acolyte">Inner-Flame Acolyte</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Soulbright+Flamekin">Soulbright Flamekin</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Spiderwig+Boggart">Spiderwig Boggart</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Warren+Pilferers">Warren Pilferers</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>8 other spells</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Hurly-Burly">Hurly-Burly</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Weed+Strangle">Weed Strangle</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 **Deck #3: White(-Black) Kithkin**
 
 The Kithkin deck is pretty straightforward, with tons of early drops including the build-around-me Cenn's Heir. Surge of Thoughtweft pumps up your creature swarm, Triclopean Sight is really, really good with Goldmeadow Harrier, and a small black splash for Quill-Slinger Boggart gives the deck some late-game "reach."
 
-<table class="deck">&#10;<tbody><tr>&#10;<td></td>&#10;<td></td>&#10;<td></td>&#10;</tr>&#10;<tr>&#10;<td></td>&#10;<td>&#10;<table class="deckcontent">&#10;<tbody><tr>&#10;<td>&#10;<div>White(-Black) Kithkin</div>&#10;<div>Lorwyn Block Constructed Legal</div>&#10;</td>&#10;<td><a href="https://web.archive.org/web/20080116001253/http://www.wizards.com/magic/samplehand.asp?x=mtgcom/daily/cm105&amp;decknum=3"><img alt="View a sample hand of this deck" src="https://i.ormos.uk/89/ee/89eebd5ce5d06d74c9ba059ac0595ba3e248212a27cb4e6d0fedc5dfc936cb40.gif"></a><a href="https://web.archive.org/web/20080110000000/http://www.wizards.com/magic/decks/houseofcards/cm105_Kithkin.dec"><img alt="Download this deck as a Magic Online .dec file" src="https://i.ormos.uk/48/df/48df5ca14d9b259d6ddc8ba7a6f0967075fc736bb2ea679ec29e4feebe2309cd.gif"></a></td>&#10;</tr>&#10;<tr>&#10;<td colspan="2">&#10;<table>&#10;<tbody><tr>&#10;<td colspan="3">&#10;<p>Main Deck</p>&#10;<p>60 cards&#10;                          </p>&#10;</td>&#10;</tr>&#10;<tr>&#10;<td>14 &#10;                            <a>Plains</a><br>8 &#10;                            <a>Swamp</a><br><hr>22 lands</td>&#10;<td>4 &#10;                            <a>Cenn's Heir</a><br>4 &#10;                            <a>Goldmeadow Dodger</a><br>4 &#10;                            <a>Goldmeadow Harrier</a><br>2 &#10;                            <a>Kinsbaile Balloonist</a><br>4 &#10;                            <a>Kinsbaile Skirmisher</a><br>2 &#10;                            <a>Kithkin Healer</a><br>2 &#10;                            <a>Plover Knights</a><br>4 &#10;                            <a>Quill-Slinger Boggart</a><br><hr>26 creatures</td>&#10;<td>4 &#10;                            <a>Oblivion Ring</a><br>4 &#10;                            <a>Surge of Thoughtweft</a><br>4 &#10;                            <a>Triclopean Sight</a><br><hr>12 other spells</td>&#10;</tr>&#10;</tbody></table>&#10;</td>&#10;</tr>&#10;</tbody></table>&#10;</td>&#10;<td></td>&#10;</tr>&#10;<tr>&#10;<td></td>&#10;<td></td>&#10;<td></td>&#10;</tr>&#10;</tbody></table>
+<section class="archive-deck" data-deck>
+<h2>White(-Black) Kithkin</h2>
+<p class="archive-deck-subtitle">Lorwyn Block Constructed Legal</p>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>22 lands</h4>
+<ul>
+<li data-quantity="14"><span class="archive-deck-quantity">14</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Plains">Plains</a></li>
+<li data-quantity="8"><span class="archive-deck-quantity">8</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Swamp">Swamp</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>26 creatures</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Cenn%27s+Heir">Cenn's Heir</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Goldmeadow+Dodger">Goldmeadow Dodger</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Goldmeadow+Harrier">Goldmeadow Harrier</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Kinsbaile+Balloonist">Kinsbaile Balloonist</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Kinsbaile+Skirmisher">Kinsbaile Skirmisher</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Kithkin+Healer">Kithkin Healer</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Plover+Knights">Plover Knights</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Quill-Slinger+Boggart">Quill-Slinger Boggart</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>12 other spells</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Oblivion+Ring">Oblivion Ring</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Surge+of+Thoughtweft">Surge of Thoughtweft</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Triclopean+Sight">Triclopean Sight</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 **Deck #4: Mono-Blue Merfolk**
 
 There are enough Merfolk for two solid decks, and I knew one would be aggressive (this one) and one would be more controlling (the next one). I also knew that I wanted the four Zephyr Nets in the deck with all of the islandwalkers, making it into a less-pale imitation of Pacifism. This deck also includes the devastating Stonybrook Angler + Glimmerdust Nap combo. \*cough\*
 
-<table class="deck">&#10;<tbody><tr>&#10;<td></td>&#10;<td></td>&#10;<td></td>&#10;</tr>&#10;<tr>&#10;<td></td>&#10;<td>&#10;<table class="deckcontent">&#10;<tbody><tr>&#10;<td>&#10;<div>Mono-Blue Merfolk</div>&#10;<div>Lorwyn Block Constructed Legal</div>&#10;</td>&#10;<td><a href="https://web.archive.org/web/20080116001258/http://www.wizards.com/magic/samplehand.asp?x=mtgcom/daily/cm105&amp;decknum=4"><img alt="View a sample hand of this deck" src="https://i.ormos.uk/89/ee/89eebd5ce5d06d74c9ba059ac0595ba3e248212a27cb4e6d0fedc5dfc936cb40.gif"></a><a href="https://web.archive.org/web/20080110000000/http://www.wizards.com/magic/decks/houseofcards/cm105_Merfolk1.dec"><img alt="Download this deck as a Magic Online .dec file" src="https://i.ormos.uk/48/df/48df5ca14d9b259d6ddc8ba7a6f0967075fc736bb2ea679ec29e4feebe2309cd.gif"></a></td>&#10;</tr>&#10;<tr>&#10;<td colspan="2">&#10;<table>&#10;<tbody><tr>&#10;<td colspan="3">&#10;<p>Main Deck</p>&#10;<p>60 cards&#10;                          </p>&#10;</td>&#10;</tr>&#10;<tr>&#10;<td>22 &#10;                            <a>Island</a><br><hr>22 lands</td>&#10;<td>4 &#10;                            <a>Deeptread Merrow</a><br>4 &#10;                            <a>Inkfathom Divers</a><br>4 &#10;                            <a>Paperfin Rascal</a><br>2 &#10;                            <a>Stonybrook Angler</a><br>4 &#10;                            <a>Streambed Aquitects</a><br>4 &#10;                            <a>Tideshaper Mystic</a><br><hr>22 creatures</td>&#10;<td>4 &#10;                            <a>Aquitect's Will</a><br>4 &#10;                            <a>Glimmerdust Nap</a><br>4 &#10;                            <a>Wings of Velis Vel</a><br>4 &#10;                            <a>Zephyr Net</a><br><hr>16 other spells</td>&#10;</tr>&#10;</tbody></table>&#10;</td>&#10;</tr>&#10;</tbody></table>&#10;</td>&#10;<td></td>&#10;</tr>&#10;<tr>&#10;<td></td>&#10;<td></td>&#10;<td></td>&#10;</tr>&#10;</tbody></table>
+<section class="archive-deck" data-deck>
+<h2>Mono-Blue Merfolk</h2>
+<p class="archive-deck-subtitle">Lorwyn Block Constructed Legal</p>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>22 lands</h4>
+<ul>
+<li data-quantity="22"><span class="archive-deck-quantity">22</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Island">Island</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>22 creatures</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Deeptread+Merrow">Deeptread Merrow</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Inkfathom+Divers">Inkfathom Divers</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Paperfin+Rascal">Paperfin Rascal</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Stonybrook+Angler">Stonybrook Angler</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Streambed+Aquitects">Streambed Aquitects</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Tideshaper+Mystic">Tideshaper Mystic</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>16 other spells</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Aquitect%27s+Will">Aquitect's Will</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Glimmerdust+Nap">Glimmerdust Nap</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Wings+of+Velis+Vel">Wings of Velis Vel</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Zephyr+Net">Zephyr Net</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 **Deck #5: Blue-White Merfolk**
 
 Hey, more Merfolk! This one comes equipped with scads of ground stall (Silvergill Douser, Stonybrook Angler, Wellgabber Apothecary) and life-gain (Judge of Currents). Control decks like to play powerful finishers, and Plover Knights is practically Meloku in this format. If any of these decks can drag the game into next week, it's this one. In the unlikely event that the game comes down to decking, you've got Broken Ambitions and the potential to shrink your opponent's library by four cards.
 
-<table class="deck">&#10;<tbody><tr>&#10;<td></td>&#10;<td></td>&#10;<td></td>&#10;</tr>&#10;<tr>&#10;<td></td>&#10;<td>&#10;<table class="deckcontent">&#10;<tbody><tr>&#10;<td>&#10;<div>Blue-White Merfolk</div>&#10;<div>Lorwyn Block Constructed Legal</div>&#10;</td>&#10;<td><a href="https://web.archive.org/web/20080116001303/http://www.wizards.com/magic/samplehand.asp?x=mtgcom/daily/cm105&amp;decknum=5"><img alt="View a sample hand of this deck" src="https://i.ormos.uk/89/ee/89eebd5ce5d06d74c9ba059ac0595ba3e248212a27cb4e6d0fedc5dfc936cb40.gif"></a><a href="https://web.archive.org/web/20080110000000/http://www.wizards.com/magic/decks/houseofcards/cm105_Merfolk2.dec"><img alt="Download this deck as a Magic Online .dec file" src="https://i.ormos.uk/48/df/48df5ca14d9b259d6ddc8ba7a6f0967075fc736bb2ea679ec29e4feebe2309cd.gif"></a></td>&#10;</tr>&#10;<tr>&#10;<td colspan="2">&#10;<table>&#10;<tbody><tr>&#10;<td colspan="3">&#10;<p>Main Deck</p>&#10;<p>60 cards&#10;                          </p>&#10;</td>&#10;</tr>&#10;<tr>&#10;<td>13 &#10;                            <a>Island</a><br>11 &#10;                            <a>Plains</a><br><hr>24 lands</td>&#10;<td>4 &#10;                            <a>Amoeboid Changeling</a><br>4 &#10;                            <a>Judge of Currents</a><br>2 &#10;                            <a>Kithkin Healer</a><br>2 &#10;                            <a>Plover Knights</a><br>4 &#10;                            <a>Silvergill Douser</a><br>2 &#10;                            <a>Stonybrook Angler</a><br>4 &#10;                            <a>Wellgabber Apothecary</a><br><hr>22 creatures</td>&#10;<td>4 &#10;                            <a>Broken Ambitions</a><br>4 &#10;                            <a>Neck Snap</a><br>4 &#10;                            <a>Springleaf Drum</a><br>2 &#10;                            <a>Whirlpool Whelm</a><br><hr>14 other spells</td>&#10;</tr>&#10;</tbody></table>&#10;</td>&#10;</tr>&#10;</tbody></table>&#10;</td>&#10;<td></td>&#10;</tr>&#10;<tr>&#10;<td></td>&#10;<td></td>&#10;<td></td>&#10;</tr>&#10;</tbody></table>
+<section class="archive-deck" data-deck>
+<h2>Blue-White Merfolk</h2>
+<p class="archive-deck-subtitle">Lorwyn Block Constructed Legal</p>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>24 lands</h4>
+<ul>
+<li data-quantity="13"><span class="archive-deck-quantity">13</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Island">Island</a></li>
+<li data-quantity="11"><span class="archive-deck-quantity">11</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Plains">Plains</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>22 creatures</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Amoeboid+Changeling">Amoeboid Changeling</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Judge+of+Currents">Judge of Currents</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Kithkin+Healer">Kithkin Healer</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Plover+Knights">Plover Knights</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Silvergill+Douser">Silvergill Douser</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Stonybrook+Angler">Stonybrook Angler</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Wellgabber+Apothecary">Wellgabber Apothecary</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>14 other spells</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Broken+Ambitions">Broken Ambitions</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Neck+Snap">Neck Snap</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Springleaf+Drum">Springleaf Drum</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Whirlpool+Whelm">Whirlpool Whelm</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 **Deck #6: Blue-Black Faeries**
 
 Perhaps the best deck in the bunch, the blue-black Faerie deck is not that far off from a real Standard deck. Dreamspoiler Witches is an incredible beating against many strategies, Pestermite gives you a leg up in any damage race, and Faerie Trickery gives you an answer to anything but changelings (since all of the Faeries are in this deck).
 
-<table class="deck">&#10;<tbody><tr>&#10;<td></td>&#10;<td></td>&#10;<td></td>&#10;</tr>&#10;<tr>&#10;<td></td>&#10;<td>&#10;<table class="deckcontent">&#10;<tbody><tr>&#10;<td>&#10;<div>Blue-Black Faeries</div>&#10;<div>Lorwyn Block Constructed Legal</div>&#10;</td>&#10;<td><a href="https://web.archive.org/web/20080116001311/http://www.wizards.com/magic/samplehand.asp?x=mtgcom/daily/cm105&amp;decknum=6"><img alt="View a sample hand of this deck" src="https://i.ormos.uk/89/ee/89eebd5ce5d06d74c9ba059ac0595ba3e248212a27cb4e6d0fedc5dfc936cb40.gif"></a><a href="https://web.archive.org/web/20080110000000/http://www.wizards.com/magic/decks/houseofcards/cm105_Faeries.dec"><img alt="Download this deck as a Magic Online .dec file" src="https://i.ormos.uk/48/df/48df5ca14d9b259d6ddc8ba7a6f0967075fc736bb2ea679ec29e4feebe2309cd.gif"></a></td>&#10;</tr>&#10;<tr>&#10;<td colspan="2">&#10;<table>&#10;<tbody><tr>&#10;<td colspan="3">&#10;<p>Main Deck</p>&#10;<p>61 cards&#10;                          </p>&#10;</td>&#10;</tr>&#10;<tr>&#10;<td>12 &#10;                            <a>Island</a><br>11 &#10;                            <a>Swamp</a><br><hr>23 lands</td>&#10;<td>4 &#10;                            <a>Dreamspoiler Witches</a><br>4 &#10;                            <a>Nightshade Stinger</a><br>4 &#10;                            <a>Pestermite</a><br>4 &#10;                            <a>Ringskipper</a><br>4 &#10;                            <a>Sentinels of Glen Elendra</a><br>4 &#10;                            <a>Spellstutter Sprite</a><br>4 &#10;                            <a>Thieving Sprite</a><br><hr>28 creatures</td>&#10;<td>4 &#10;                            <a>Faerie Trickery</a><br>4 &#10;                            <a>Peppersmoke</a><br>2 &#10;                            <a>Whirlpool Whelm</a><br><hr>10 other spells</td>&#10;</tr>&#10;</tbody></table>&#10;</td>&#10;</tr>&#10;</tbody></table>&#10;</td>&#10;<td></td>&#10;</tr>&#10;<tr>&#10;<td></td>&#10;<td></td>&#10;<td></td>&#10;</tr>&#10;</tbody></table>
+<section class="archive-deck" data-deck>
+<h2>Blue-Black Faeries</h2>
+<p class="archive-deck-subtitle">Lorwyn Block Constructed Legal</p>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (61)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>23 lands</h4>
+<ul>
+<li data-quantity="12"><span class="archive-deck-quantity">12</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Island">Island</a></li>
+<li data-quantity="11"><span class="archive-deck-quantity">11</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Swamp">Swamp</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>28 creatures</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Dreamspoiler+Witches">Dreamspoiler Witches</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Nightshade+Stinger">Nightshade Stinger</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Pestermite">Pestermite</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Ringskipper">Ringskipper</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Sentinels+of+Glen+Elendra">Sentinels of Glen Elendra</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Spellstutter+Sprite">Spellstutter Sprite</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Thieving+Sprite">Thieving Sprite</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>10 other spells</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Faerie+Trickery">Faerie Trickery</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Peppersmoke">Peppersmoke</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Whirlpool+Whelm">Whirlpool Whelm</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 **Deck #7: Red-White Changelings**
 
 This deck is an adaptation of a fun deck I built [a little while ago](/en/articles/houseofcards/2007/11-15-the-changeling-of-the-guard). Based on the synergy between Kithkin Greatheart or Boggart Sprite-Chaser and Runed Stalactite, the deck can come out of the gates extremely quickly. Even if you don't store your decks in some kind of gated enclosure, the deck still has game, with Oaken Brawler holding down the fort while your air force beats down through the, uh, air.
 
-<table class="deck">&#10;<tbody><tr>&#10;<td></td>&#10;<td></td>&#10;<td></td>&#10;</tr>&#10;<tr>&#10;<td></td>&#10;<td>&#10;<table class="deckcontent">&#10;<tbody><tr>&#10;<td>&#10;<div>Red-White Changelings</div>&#10;<div>Lorwyn Block Constructed Legal</div>&#10;</td>&#10;<td><a href="https://web.archive.org/web/20080116001313/http://www.wizards.com/magic/samplehand.asp?x=mtgcom/daily/cm105&amp;decknum=7"><img alt="View a sample hand of this deck" src="https://i.ormos.uk/89/ee/89eebd5ce5d06d74c9ba059ac0595ba3e248212a27cb4e6d0fedc5dfc936cb40.gif"></a><a href="https://web.archive.org/web/20080110000000/http://www.wizards.com/magic/decks/houseofcards/cm105_Changelings.dec"><img alt="Download this deck as a Magic Online .dec file" src="https://i.ormos.uk/48/df/48df5ca14d9b259d6ddc8ba7a6f0967075fc736bb2ea679ec29e4feebe2309cd.gif"></a></td>&#10;</tr>&#10;<tr>&#10;<td colspan="2">&#10;<table>&#10;<tbody><tr>&#10;<td colspan="3">&#10;<p>Main Deck</p>&#10;<p>60 cards&#10;                          </p>&#10;</td>&#10;</tr>&#10;<tr>&#10;<td>11 &#10;                            <a>Mountain</a><br>11 &#10;                            <a>Plains</a><br><hr>22 lands</td>&#10;<td>4 &#10;                            <a>Avian Changeling</a><br>4 &#10;                            <a>Boggart Sprite-Chaser</a><br>2 &#10;                            <a>Kinsbaile Balloonist</a><br>4 &#10;                            <a>Kithkin Greatheart</a><br>4 &#10;                            <a>Oaken Brawler</a><br>4 &#10;                            <a>Wispmare</a><br><hr>22 creatures</td>&#10;<td>4 &#10;                            <a>Blades of Velis Vel</a><br>4 &#10;                            <a>Runed Stalactite</a><br>4 &#10;                            <a>Shields of Velis Vel</a><br>4 &#10;                            <a>Tarfire</a><br><hr>16 other spells</td>&#10;</tr>&#10;</tbody></table>&#10;</td>&#10;</tr>&#10;</tbody></table>&#10;</td>&#10;<td></td>&#10;</tr>&#10;<tr>&#10;<td></td>&#10;<td></td>&#10;<td></td>&#10;</tr>&#10;</tbody></table>
+<section class="archive-deck" data-deck>
+<h2>Red-White Changelings</h2>
+<p class="archive-deck-subtitle">Lorwyn Block Constructed Legal</p>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>22 lands</h4>
+<ul>
+<li data-quantity="11"><span class="archive-deck-quantity">11</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Mountain">Mountain</a></li>
+<li data-quantity="11"><span class="archive-deck-quantity">11</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Plains">Plains</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>22 creatures</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Avian+Changeling">Avian Changeling</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Boggart+Sprite-Chaser">Boggart Sprite-Chaser</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Kinsbaile+Balloonist">Kinsbaile Balloonist</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Kithkin+Greatheart">Kithkin Greatheart</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Oaken+Brawler">Oaken Brawler</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Wispmare">Wispmare</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>16 other spells</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Blades+of+Velis+Vel">Blades of Velis Vel</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Runed+Stalactite">Runed Stalactite</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Shields+of+Velis+Vel">Shields of Velis Vel</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Tarfire">Tarfire</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 **Deck #8: Red-Green Giants**
 
 It's possible that this deck is the best of them all. It's super-aggressive, great for those of us who like to keep attacking every turn, no matter what. With twelve cheap Giants (as well as Giant's Ire), your Elvish Handservants can grow out of control very quickly. Once your creatures become outclassed, you can turn to your burn. Needle Drop, Moonglove Extract, and Giant's Ire aren't exactly Seal of Fire, Lightning Helix, and Char, but that just makes using them to deal the death blow even funnier.
 
-<table class="deck">&#10;<tbody><tr>&#10;<td></td>&#10;<td></td>&#10;<td></td>&#10;</tr>&#10;<tr>&#10;<td></td>&#10;<td>&#10;<table class="deckcontent">&#10;<tbody><tr>&#10;<td>&#10;<div>Red-Green Giants</div>&#10;<div>Lorwyn Block Constructed Legal</div>&#10;</td>&#10;<td><a href="https://web.archive.org/web/20080116001318/http://www.wizards.com/magic/samplehand.asp?x=mtgcom/daily/cm105&amp;decknum=8"><img alt="View a sample hand of this deck" src="https://i.ormos.uk/89/ee/89eebd5ce5d06d74c9ba059ac0595ba3e248212a27cb4e6d0fedc5dfc936cb40.gif"></a><a href="https://web.archive.org/web/20080110000000/http://www.wizards.com/magic/decks/houseofcards/cm105_Giants1.dec"><img alt="Download this deck as a Magic Online .dec file" src="https://i.ormos.uk/48/df/48df5ca14d9b259d6ddc8ba7a6f0967075fc736bb2ea679ec29e4feebe2309cd.gif"></a></td>&#10;</tr>&#10;<tr>&#10;<td colspan="2">&#10;<table>&#10;<tbody><tr>&#10;<td colspan="3">&#10;<p>Main Deck</p>&#10;<p>60 cards&#10;                          </p>&#10;</td>&#10;</tr>&#10;<tr>&#10;<td>11 &#10;                            <a>Forest</a><br>11 &#10;                            <a>Mountain</a><br><hr>22 lands</td>&#10;<td>4 &#10;                            <a>Blind-Spot Giant</a><br>4 &#10;                            <a>Elvish Handservant</a><br>4 &#10;                            <a>Fire-Belly Changeling</a><br>4 &#10;                            <a>Kithkin Daggerdare</a><br>4 &#10;                            <a>Woodland Changeling</a><br><hr>20 creatures</td>&#10;<td>4 &#10;                            <a>Fistful of Force</a><br>4 &#10;                            <a>Giant's Ire</a><br>4 &#10;                            <a>Moonglove Extract</a><br>4 &#10;                            <a>Needle Drop</a><br>2 &#10;                            <a>Spring Cleaning</a><br><hr>18 other spells</td>&#10;</tr>&#10;</tbody></table>&#10;</td>&#10;</tr>&#10;</tbody></table>&#10;</td>&#10;<td></td>&#10;</tr>&#10;<tr>&#10;<td></td>&#10;<td></td>&#10;<td></td>&#10;</tr>&#10;</tbody></table>
+<section class="archive-deck" data-deck>
+<h2>Red-Green Giants</h2>
+<p class="archive-deck-subtitle">Lorwyn Block Constructed Legal</p>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>22 lands</h4>
+<ul>
+<li data-quantity="11"><span class="archive-deck-quantity">11</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Forest">Forest</a></li>
+<li data-quantity="11"><span class="archive-deck-quantity">11</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Mountain">Mountain</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>20 creatures</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Blind-Spot+Giant">Blind-Spot Giant</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Elvish+Handservant">Elvish Handservant</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Fire-Belly+Changeling">Fire-Belly Changeling</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Kithkin+Daggerdare">Kithkin Daggerdare</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Woodland+Changeling">Woodland Changeling</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>18 other spells</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Fistful+of+Force">Fistful of Force</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Giant%27s+Ire">Giant's Ire</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Moonglove+Extract">Moonglove Extract</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Needle+Drop">Needle Drop</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Spring+Cleaning">Spring Cleaning</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 **Deck #9: Black-Green Treefolk**
 
 Treefolk were are tricky tribe, since they are all fairly expensive and you can't just throw them all into the same deck the way you can with Faeries. My solution was to use the remaining changeling (Skeletal Changeling), Nath's Buffoon, and Fertile Ground to stall the ground early and accelerate you to your big boys. Nath's Buffoon seems a little out of place, but it gives you an answer to an early Elf rush and, since it's a Goblin, it triggers your Bog-Strider Ashes to recoup some of the lost life you will incur from a slow start. Nameless Inversion also triggers Bog-Strider Ash (and Battlewand Oak, for that matter), plus Treefolk is the one tribe where it can act as a pump spell as often as removal.
 
-<table class="deck">&#10;<tbody><tr>&#10;<td></td>&#10;<td></td>&#10;<td></td>&#10;</tr>&#10;<tr>&#10;<td></td>&#10;<td>&#10;<table class="deckcontent">&#10;<tbody><tr>&#10;<td>&#10;<div>Black-Green Treefolk</div>&#10;<div>Lorwyn Block Constructed Legal</div>&#10;</td>&#10;<td><a href="https://web.archive.org/web/20080116001323/http://www.wizards.com/magic/samplehand.asp?x=mtgcom/daily/cm105&amp;decknum=9"><img alt="View a sample hand of this deck" src="https://i.ormos.uk/89/ee/89eebd5ce5d06d74c9ba059ac0595ba3e248212a27cb4e6d0fedc5dfc936cb40.gif"></a><a href="https://web.archive.org/web/20080110000000/http://www.wizards.com/magic/decks/houseofcards/cm105_Treefolk.dec"><img alt="Download this deck as a Magic Online .dec file" src="https://i.ormos.uk/48/df/48df5ca14d9b259d6ddc8ba7a6f0967075fc736bb2ea679ec29e4feebe2309cd.gif"></a></td>&#10;</tr>&#10;<tr>&#10;<td colspan="2">&#10;<table>&#10;<tbody><tr>&#10;<td colspan="3">&#10;<p>Main Deck</p>&#10;<p>60 cards&#10;                          </p>&#10;</td>&#10;</tr>&#10;<tr>&#10;<td>12 &#10;                            <a>Forest</a><br>12 &#10;                            <a>Swamp</a><br><hr>24 lands</td>&#10;<td>4 &#10;                            <a>Battlewand Oak</a><br>4 &#10;                            <a>Black Poplar Shaman</a><br>4 &#10;                            <a>Bog-Strider Ash</a><br>4 &#10;                            <a>Nath's Buffoon</a><br>4 &#10;                            <a>Oakgnarl Warrior</a><br>4 &#10;                            <a>Skeletal Changeling</a><br><hr>24 creatures</td>&#10;<td>4 &#10;                            <a>Fertile Ground</a><br>4 &#10;                            <a>Nameless Inversion</a><br>4 &#10;                            <a>Rootgrapple</a><br><hr>12 other spells</td>&#10;</tr>&#10;</tbody></table>&#10;</td>&#10;</tr>&#10;</tbody></table>&#10;</td>&#10;<td></td>&#10;</tr>&#10;<tr>&#10;<td></td>&#10;<td></td>&#10;<td></td>&#10;</tr>&#10;</tbody></table>
+<section class="archive-deck" data-deck>
+<h2>Black-Green Treefolk</h2>
+<p class="archive-deck-subtitle">Lorwyn Block Constructed Legal</p>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>24 lands</h4>
+<ul>
+<li data-quantity="12"><span class="archive-deck-quantity">12</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Forest">Forest</a></li>
+<li data-quantity="12"><span class="archive-deck-quantity">12</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Swamp">Swamp</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>24 creatures</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Battlewand+Oak">Battlewand Oak</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Black+Poplar+Shaman">Black Poplar Shaman</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Bog-Strider+Ash">Bog-Strider Ash</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Nath%27s+Buffoon">Nath's Buffoon</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Oakgnarl+Warrior">Oakgnarl Warrior</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Skeletal+Changeling">Skeletal Changeling</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>12 other spells</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Fertile+Ground">Fertile Ground</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Nameless+Inversion">Nameless Inversion</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Rootgrapple">Rootgrapple</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 **Deck #10: Red-White Giants**
 
 Giants are the other tribe with potential mana issues, especially since I've already used up many of the cheap ones. Hopefully, between Wanderer's Twig, Stinkdrinker Daredevil, and a ton of clash cards, you will be able to play your Lairwatch and Axegrinder Giants in a timely manner. Springjack Knight and the sorry Soaring Hope are decent Giant enhancers (double strike and flying being good qualities for five- or six-power creature to have), and they have a bit of synergy between them. Soaring Hope's ability to put itself on top of your library makes your hopes of winning a clash, um, soar.
 
-<table class="deck">&#10;<tbody><tr>&#10;<td></td>&#10;<td></td>&#10;<td></td>&#10;</tr>&#10;<tr>&#10;<td></td>&#10;<td>&#10;<table class="deckcontent">&#10;<tbody><tr>&#10;<td>&#10;<div>Red-White Giants</div>&#10;<div>Lorwyn Block Constructed Legal</div>&#10;</td>&#10;<td><a href="https://web.archive.org/web/20080116001228/http://www.wizards.com/magic/samplehand.asp?x=mtgcom/daily/cm105&amp;decknum=10"><img alt="View a sample hand of this deck" src="https://i.ormos.uk/89/ee/89eebd5ce5d06d74c9ba059ac0595ba3e248212a27cb4e6d0fedc5dfc936cb40.gif"></a><a href="https://web.archive.org/web/20080110000000/http://www.wizards.com/magic/decks/houseofcards/cm105_Giants2.dec"><img alt="Download this deck as a Magic Online .dec file" src="https://i.ormos.uk/48/df/48df5ca14d9b259d6ddc8ba7a6f0967075fc736bb2ea679ec29e4feebe2309cd.gif"></a></td>&#10;</tr>&#10;<tr>&#10;<td colspan="2">&#10;<table>&#10;<tbody><tr>&#10;<td colspan="3">&#10;<p>Main Deck</p>&#10;<p>61 cards&#10;                          </p>&#10;</td>&#10;</tr>&#10;<tr>&#10;<td>12 &#10;                            <a>Mountain</a><br>12 &#10;                            <a>Plains</a><br><hr>24 lands</td>&#10;<td>4 &#10;                            <a>Adder-Staff Boggart</a><br>4 &#10;                            <a>Axegrinder Giant</a><br>4 &#10;                            <a>Hillcomber Giant</a><br>4 &#10;                            <a>Lairwatch Giant</a><br>1 &#10;                            <a>Lowland Oaf</a><br>4 &#10;                            <a>Springjack Knight</a><br>4 &#10;                            <a>Stinkdrinker Daredevil</a><br><hr>25 creatures</td>&#10;<td>4 &#10;                            <a>Lash Out</a><br>4 &#10;                            <a>Soaring Hope</a><br>4 &#10;                            <a>Wanderer's Twig</a><br><hr>12 other spells</td>&#10;</tr>&#10;</tbody></table>&#10;</td>&#10;</tr>&#10;</tbody></table>&#10;</td>&#10;<td></td>&#10;</tr>&#10;<tr>&#10;<td></td>&#10;<td></td>&#10;<td></td>&#10;</tr>&#10;</tbody></table>
+<section class="archive-deck" data-deck>
+<h2>Red-White Giants</h2>
+<p class="archive-deck-subtitle">Lorwyn Block Constructed Legal</p>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (61)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>24 lands</h4>
+<ul>
+<li data-quantity="12"><span class="archive-deck-quantity">12</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Mountain">Mountain</a></li>
+<li data-quantity="12"><span class="archive-deck-quantity">12</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Plains">Plains</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>25 creatures</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Adder-Staff+Boggart">Adder-Staff Boggart</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Axegrinder+Giant">Axegrinder Giant</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Hillcomber+Giant">Hillcomber Giant</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Lairwatch+Giant">Lairwatch Giant</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Lowland+Oaf">Lowland Oaf</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Springjack+Knight">Springjack Knight</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Stinkdrinker+Daredevil">Stinkdrinker Daredevil</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>12 other spells</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Lash+Out">Lash Out</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Soaring+Hope">Soaring Hope</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Wanderer%27s+Twig">Wanderer's Twig</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 **Deck #11: Black-Green Elves**
 
 Gilt-Leaf Ambush, Lys Alana Huntmaster, and Elvish Branchbender form another "module," since they produce then count Elves. Scarred Vinebreeder has some clumsy synergy with Elvish Eulogist but is just as happy eating your spent tribal instants. I figured this was the place for Hunt Down, since it works well with Moonglove Winnower and it can allow your tokens to occupy a fearsome defender while your bigger guys make it through.
 
-<table class="deck">&#10;<tbody><tr>&#10;<td></td>&#10;<td></td>&#10;<td></td>&#10;</tr>&#10;<tr>&#10;<td></td>&#10;<td>&#10;<table class="deckcontent">&#10;<tbody><tr>&#10;<td>&#10;<div>Black-Green Elves</div>&#10;<div>Lorwyn Block Constructed Legal</div>&#10;</td>&#10;<td><a href="https://web.archive.org/web/20080116001233/http://www.wizards.com/magic/samplehand.asp?x=mtgcom/daily/cm105&amp;decknum=11"><img alt="View a sample hand of this deck" src="https://i.ormos.uk/89/ee/89eebd5ce5d06d74c9ba059ac0595ba3e248212a27cb4e6d0fedc5dfc936cb40.gif"></a><a href="https://web.archive.org/web/20080110000000/http://www.wizards.com/magic/decks/houseofcards/cm105_Elves1.dec"><img alt="Download this deck as a Magic Online .dec file" src="https://i.ormos.uk/48/df/48df5ca14d9b259d6ddc8ba7a6f0967075fc736bb2ea679ec29e4feebe2309cd.gif"></a></td>&#10;</tr>&#10;<tr>&#10;<td colspan="2">&#10;<table>&#10;<tbody><tr>&#10;<td colspan="3">&#10;<p>Main Deck</p>&#10;<p>60 cards&#10;                          </p>&#10;</td>&#10;</tr>&#10;<tr>&#10;<td>12 &#10;                            <a>Forest</a><br>12 &#10;                            <a>Swamp</a><br><hr>24 lands</td>&#10;<td>4 &#10;                            <a>Elvish Branchbender</a><br>4 &#10;                            <a>Elvish Eulogist</a><br>4 &#10;                            <a>Lys Alana Huntmaster</a><br>4 &#10;                            <a>Moonglove Winnower</a><br>4 &#10;                            <a>Scarred Vinebreeder</a><br><hr>20 creatures</td>&#10;<td>4 &#10;                            <a>Eyeblight's Ending</a><br>2 &#10;                            <a>Footbottom Feast</a><br>4 &#10;                            <a>Gilt-Leaf Ambush</a><br>4 &#10;                            <a>Hunt Down</a><br>2 &#10;                            <a>Spring Cleaning</a><br><hr>16 other spells</td>&#10;</tr>&#10;</tbody></table>&#10;</td>&#10;</tr>&#10;</tbody></table>&#10;</td>&#10;<td></td>&#10;</tr>&#10;<tr>&#10;<td></td>&#10;<td></td>&#10;<td></td>&#10;</tr>&#10;</tbody></table>
+<section class="archive-deck" data-deck>
+<h2>Black-Green Elves</h2>
+<p class="archive-deck-subtitle">Lorwyn Block Constructed Legal</p>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>24 lands</h4>
+<ul>
+<li data-quantity="12"><span class="archive-deck-quantity">12</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Forest">Forest</a></li>
+<li data-quantity="12"><span class="archive-deck-quantity">12</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Swamp">Swamp</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>20 creatures</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Elvish+Branchbender">Elvish Branchbender</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Elvish+Eulogist">Elvish Eulogist</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Lys+Alana+Huntmaster">Lys Alana Huntmaster</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Moonglove+Winnower">Moonglove Winnower</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Scarred+Vinebreeder">Scarred Vinebreeder</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>16 other spells</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Eyeblight%27s+Ending">Eyeblight's Ending</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Footbottom+Feast">Footbottom Feast</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Gilt-Leaf+Ambush">Gilt-Leaf Ambush</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Hunt+Down">Hunt Down</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Spring+Cleaning">Spring Cleaning</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 **Deck #12: Mono-Green Elves**
 
 The other Elf deck is all about Nath's Elite, combining it with the devastating Lace with Moonglove and a whopping eight ways to regenerate it. It's like Thicket Basilisk, Lure, and Regeneration all over again, except more unwieldy and less likely. Gilt-Leaf Seer can help you avoid drawing a handful of Herbal Poultices and Heal the Scars or just dig up more land. One of the problems I've run into with Lure-based decks is that you can lose the game to a single flyer. Cloudcrown Oak should help out in this respect, keeping those pesky flyers back on defense where they can be Lured to their deaths.
 
-<table class="deck">&#10;<tbody><tr>&#10;<td></td>&#10;<td></td>&#10;<td></td>&#10;</tr>&#10;<tr>&#10;<td></td>&#10;<td>&#10;<table class="deckcontent">&#10;<tbody><tr>&#10;<td>&#10;<div>Mono-Green Elves</div>&#10;<div>Lorwyn Block Constructed Legal</div>&#10;</td>&#10;<td><a href="https://web.archive.org/web/20080116001238/http://www.wizards.com/magic/samplehand.asp?x=mtgcom/daily/cm105&amp;decknum=12"><img alt="View a sample hand of this deck" src="https://i.ormos.uk/89/ee/89eebd5ce5d06d74c9ba059ac0595ba3e248212a27cb4e6d0fedc5dfc936cb40.gif"></a><a href="https://web.archive.org/web/20080110000000/http://www.wizards.com/magic/decks/houseofcards/cm105_Elves2.dec"><img alt="Download this deck as a Magic Online .dec file" src="https://i.ormos.uk/48/df/48df5ca14d9b259d6ddc8ba7a6f0967075fc736bb2ea679ec29e4feebe2309cd.gif"></a></td>&#10;</tr>&#10;<tr>&#10;<td colspan="2">&#10;<table>&#10;<tbody><tr>&#10;<td colspan="3">&#10;<p>Main Deck</p>&#10;<p>60 cards&#10;                          </p>&#10;</td>&#10;</tr>&#10;<tr>&#10;<td>24 &#10;                            <a>Forest</a><br><hr>24 lands</td>&#10;<td>4 &#10;                            <a>Cloudcrown Oak</a><br>4 &#10;                            <a>Gilt-Leaf Seer</a><br>4 &#10;                            <a>Leaf Gilder</a><br>4 &#10;                            <a>Nath's Elite</a><br>4 &#10;                            <a>Warren-Scourge Elf</a><br><hr>20 creatures</td>&#10;<td>4 &#10;                            <a>Heal the Scars</a><br>4 &#10;                            <a>Herbal Poultice</a><br>4 &#10;                            <a>Lace with Moonglove</a><br>4 &#10;                            <a>Lignify</a><br><hr>16 other spells</td>&#10;</tr>&#10;</tbody></table>&#10;</td>&#10;</tr>&#10;</tbody></table>&#10;</td>&#10;<td></td>&#10;</tr>&#10;<tr>&#10;<td></td>&#10;<td></td>&#10;<td></td>&#10;</tr>&#10;</tbody></table>
+<section class="archive-deck" data-deck>
+<h2>Mono-Green Elves</h2>
+<p class="archive-deck-subtitle">Lorwyn Block Constructed Legal</p>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>24 lands</h4>
+<ul>
+<li data-quantity="24"><span class="archive-deck-quantity">24</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Forest">Forest</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>20 creatures</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Cloudcrown+Oak">Cloudcrown Oak</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Gilt-Leaf+Seer">Gilt-Leaf Seer</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Leaf+Gilder">Leaf Gilder</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Nath%27s+Elite">Nath's Elite</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Warren-Scourge+Elf">Warren-Scourge Elf</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>16 other spells</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Heal+the+Scars">Heal the Scars</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Herbal+Poultice">Herbal Poultice</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Lace+with+Moonglove">Lace with Moonglove</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Lignify">Lignify</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 **Deck #13: Four-Color Elementals**
 
 I knew I would probably paint myself into a corner at the end of this. That's basically what happened, although if you've been keeping track, you'll have noticed that plenty of excellent cards have thus far gone unused. This is the Smokebraider deck, and it really needs to draw an early Smokebraider. Between Ponder, Mulldrifter, and four copies of ol' Smoky himself, you should have a decent shot to see one early. If you don't, you'll just have to hope to win on the back of your superior card quality, infinite card advantage, and, I guess, unparalleled damage prevention. 
 
-<table class="deck">&#10;<tbody><tr>&#10;<td></td>&#10;<td></td>&#10;<td></td>&#10;</tr>&#10;<tr>&#10;<td></td>&#10;<td>&#10;<table class="deckcontent">&#10;<tbody><tr>&#10;<td>&#10;<div>Four-Color Elementals</div>&#10;<div>Lorwyn Block Constructed Legal</div>&#10;</td>&#10;<td><a href="https://web.archive.org/web/20080116001243/http://www.wizards.com/magic/samplehand.asp?x=mtgcom/daily/cm105&amp;decknum=13"><img alt="View a sample hand of this deck" src="https://i.ormos.uk/89/ee/89eebd5ce5d06d74c9ba059ac0595ba3e248212a27cb4e6d0fedc5dfc936cb40.gif"></a><a href="https://web.archive.org/web/20080110000000/http://www.wizards.com/magic/decks/houseofcards/cm105_Elementals2.dec"><img alt="Download this deck as a Magic Online .dec file" src="https://i.ormos.uk/48/df/48df5ca14d9b259d6ddc8ba7a6f0967075fc736bb2ea679ec29e4feebe2309cd.gif"></a></td>&#10;</tr>&#10;<tr>&#10;<td colspan="2">&#10;<table>&#10;<tbody><tr>&#10;<td colspan="3">&#10;<p>Main Deck</p>&#10;<p>60 cards&#10;                          </p>&#10;</td>&#10;</tr>&#10;<tr>&#10;<td>7 &#10;                            <a>Island</a><br>7 &#10;                            <a>Mountain</a><br>4 &#10;                            <a>Shimmering Grotto</a><br>6 &#10;                            <a>Swamp</a><br><hr>24 lands</td>&#10;<td>4 &#10;                            <a>Aethersnipe</a><br>4 &#10;                            <a>Dawnfluke</a><br>2 &#10;                            <a>Ingot Chewer</a><br>4 &#10;                            <a>Mournwhelk</a><br>4 &#10;                            <a>Mulldrifter</a><br>4 &#10;                            <a>Smokebraider</a><br>2 &#10;                            <a>Warren Pilferers</a><br><hr>24 creatures</td>&#10;<td>4 &#10;                            <a>Consuming Bonfire</a><br>4 &#10;                            <a>Ponder</a><br>4 &#10;                            <a>Protective Bubble</a><br><hr>12 other spells</td>&#10;</tr>&#10;</tbody></table>&#10;</td>&#10;</tr>&#10;</tbody></table>&#10;</td>&#10;<td></td>&#10;</tr>&#10;<tr>&#10;<td></td>&#10;<td></td>&#10;<td></td>&#10;</tr>&#10;</tbody></table>
+<section class="archive-deck" data-deck>
+<h2>Four-Color Elementals</h2>
+<p class="archive-deck-subtitle">Lorwyn Block Constructed Legal</p>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>24 lands</h4>
+<ul>
+<li data-quantity="7"><span class="archive-deck-quantity">7</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Island">Island</a></li>
+<li data-quantity="7"><span class="archive-deck-quantity">7</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Mountain">Mountain</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Shimmering+Grotto">Shimmering Grotto</a></li>
+<li data-quantity="6"><span class="archive-deck-quantity">6</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Swamp">Swamp</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>24 creatures</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Aethersnipe">Aethersnipe</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Dawnfluke">Dawnfluke</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Ingot+Chewer">Ingot Chewer</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Mournwhelk">Mournwhelk</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Mulldrifter">Mulldrifter</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Smokebraider">Smokebraider</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Warren+Pilferers">Warren Pilferers</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>12 other spells</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Consuming+Bonfire">Consuming Bonfire</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Ponder">Ponder</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Protective+Bubble">Protective Bubble</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 ![Deeptread_Merrow](https://i.ormos.uk/5b/b7/5bb78f5d67c4de01fa15fb04d09ed710b230dce0126954b71e527d989034a0e6.jpg)
 

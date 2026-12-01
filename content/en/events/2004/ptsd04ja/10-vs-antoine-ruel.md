@@ -452,29 +452,103 @@ Ruelは《老いざる精体/Ageless Entity》と《クラーク族の兵卒/Kra
 
 **大礒 -2 , Ruel -0** 
 
-Masashi Ooiso 
+<section class="archive-deck" data-deck>
+<h2>Masashi Ooiso</h2>
+<p class="archive-deck-subtitle">Draft 4 Deck</p>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (40)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>17 lands</h4>
+<ul>
+<li data-quantity="7"><span class="archive-deck-quantity">7</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Island">Island</a></li>
+<li data-quantity="10"><span class="archive-deck-quantity">10</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Plains">Plains</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>13 creatures</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Arcbound+Stinger">Arcbound Stinger</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Auriok+Glaivemaster">Auriok Glaivemaster</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Cobalt+Golem">Cobalt Golem</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Gold+Myr">Gold Myr</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Iron+Myr">Iron Myr</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Leonin+Abunas">Leonin Abunas</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Neurok+Spy">Neurok Spy</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Neurok+Transmuter">Neurok Transmuter</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Razor+Golem">Razor Golem</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Skyhunter+Cub">Skyhunter Cub</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Skyhunter+Patrol">Skyhunter Patrol</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Soldier+Replica">Soldier Replica</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>10 other spells</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Arrest">Arrest</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Carry+Away">Carry Away</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Fireshrieker">Fireshrieker</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Leonin+Bola">Leonin Bola</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Neurok+Hoversail">Neurok Hoversail</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Pearl+Shard">Pearl Shard</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Raise+the+Alarm">Raise the Alarm</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Sword+of+Fire+and+Ice">Sword of Fire and Ice</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Vulshok+Morningstar">Vulshok Morningstar</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
-Draft 4 Deck
 
-[![View a sample hand of this deck](https://i.ormos.uk/b4/b1/b4b1cd4db83413dd60cb392a5774d1cb699cdbad1c855057956f91e70ab413bc.png)](https://web.archive.org/web/20090603183149/https://www.wizards.com/magic/samplehand.asp?x=mtgevent/ptsd04ja/fm7&decknum=1) 
 
-  
- 
-
-<table>&#10;        <tbody><tr>&#10;          <td>&#10;            <table>&#10;              <tbody><tr>&#10;                <td colspan="2">&#10;                  <p>Main Deck</p>&#10;                  <p>40 cards&#10;                    </p>&#10;                </td>&#10;              </tr>&#10;              <tr>&#10;                <td>7 &#10;                      <a>Island</a><br>10 &#10;                      <a>Plains</a><br><hr>17 lands<br><br><br>1 &#10;                      <a>Arcbound Stinger</a><br>1 &#10;                      <a>Auriok Glaivemaster</a><br>1 &#10;                      <a>Cobalt Golem</a><br>1 &#10;                      <a>Gold Myr</a><br>1 &#10;                      <a>Iron Myr</a><br>1 &#10;                      <a>Leonin Abunas</a><br>1 &#10;                      <a>Neurok Spy</a><br>1 &#10;                      <a>Neurok Transmuter</a><br>1 &#10;                      <a>Razor Golem</a><br>2 &#10;                      <a>Skyhunter Cub</a><br>1 &#10;                      <a>Skyhunter Patrol</a><br>1 &#10;                      <a>Soldier Replica</a><br><hr>13 creatures</td>&#10;                <td>2 &#10;                      <a>Arrest</a><br>1 &#10;                      <a>Carry Away</a><br>1 &#10;                      <a>Fireshrieker</a><br>1 &#10;                      <a>Leonin Bola</a><br>1 &#10;                      <a>Neurok Hoversail</a><br>1 &#10;                      <a>Pearl Shard</a><br>1 &#10;                      <a>Raise the Alarm</a><br>1 &#10;                      <a>Sword of Fire and Ice</a><br>1 &#10;                      <a>Vulshok Morningstar</a><br><hr>10 other spells</td>&#10;              </tr>&#10;            </tbody></table>&#10;          </td>&#10;          <td>&#10;            <table>&#10;              <tbody><tr>&#10;                <td>&#10;                  <p>Sideboard</p>&#10;                  <p>&#10;                </p></td>&#10;              </tr>&#10;              <tr>&#10;                <td>&#10;                  <hr>&#10;                  0 sideboard cards&#10;                </td>&#10;              </tr>&#10;            </tbody></table>&#10;          </td>&#10;        </tr>&#10;      </tbody></table>
-
-  
- 
-
-  
-
-Antoine Ruel 
-
-Draft 4 Deck
-
-[![View a sample hand of this deck](https://i.ormos.uk/b4/b1/b4b1cd4db83413dd60cb392a5774d1cb699cdbad1c855057956f91e70ab413bc.png)](https://web.archive.org/web/20090603183149/https://www.wizards.com/magic/samplehand.asp?x=mtgevent/ptsd04ja/fm7&decknum=2) 
-
-  
- 
-
-<table>&#10;        <tbody><tr>&#10;          <td>&#10;            <table>&#10;              <tbody><tr>&#10;                <td colspan="2">&#10;                  <p>Main Deck</p>&#10;                  <p>40 cards&#10;                    </p>&#10;                </td>&#10;              </tr>&#10;              <tr>&#10;                <td>8 &#10;                      <a>Forest</a><br>9 &#10;                      <a>Mountain</a><br><hr>17 lands<br><br><br>1 &#10;                      <a>Ageless Entity</a><br>1 &#10;                      <a>Arcbound Hybrid</a><br>1 &#10;                      <a>Elf Replica</a><br>1 &#10;                      <a>Krark-Clan Grunt</a><br>1 &#10;                      <a>Leaden Myr</a><br>1 &#10;                      <a>Oxidda Golem</a><br>1 &#10;                      <a>Silver Myr</a><br>1 &#10;                      <a>Spikeshot Goblin</a><br>1 &#10;                      <a>Tangle Golem</a><br>2 &#10;                      <a>Tangle Spider</a><br>1 &#10;                      <a>Tel-Jilad Exile</a><br>1 &#10;                      <a>Vulshok Berserker</a><br><hr>13 creatures</td>&#10;                <td>2 &#10;                      <a>Barbed Lightning</a><br>1 &#10;                      <a>Echoing Courage</a><br>1 &#10;                      <a>Electrostatic Bolt</a><br>1 &#10;                      <a>Fireball</a><br>1 &#10;                      <a>Leonin Scimitar</a><br>1 &#10;                      <a>One Dozen Eyes</a><br>2 &#10;                      <a>Shatter</a><br>1 &#10;                      <a>Talisman of Dominance</a><br><hr>10 other spells</td>&#10;              </tr>&#10;            </tbody></table>&#10;          </td>&#10;          <td>&#10;            <table>&#10;              <tbody><tr>&#10;                <td>&#10;                  <p>Sideboard</p>&#10;                  <p>&#10;                </p></td>&#10;              </tr>&#10;              <tr>&#10;                <td>&#10;                  <hr>&#10;                  0 sideboard cards&#10;                </td>&#10;              </tr>&#10;            </tbody></table>&#10;          </td>&#10;        </tr>&#10;      </tbody></table>
+<section class="archive-deck" data-deck>
+<h2>Antoine Ruel</h2>
+<p class="archive-deck-subtitle">Draft 4 Deck</p>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (40)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>17 lands</h4>
+<ul>
+<li data-quantity="8"><span class="archive-deck-quantity">8</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Forest">Forest</a></li>
+<li data-quantity="9"><span class="archive-deck-quantity">9</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Mountain">Mountain</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>13 creatures</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Ageless+Entity">Ageless Entity</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Arcbound+Hybrid">Arcbound Hybrid</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Elf+Replica">Elf Replica</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Krark-Clan+Grunt">Krark-Clan Grunt</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Leaden+Myr">Leaden Myr</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Oxidda+Golem">Oxidda Golem</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Silver+Myr">Silver Myr</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Spikeshot+Goblin">Spikeshot Goblin</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Tangle+Golem">Tangle Golem</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Tangle+Spider">Tangle Spider</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Tel-Jilad+Exile">Tel-Jilad Exile</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Vulshok+Berserker">Vulshok Berserker</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>10 other spells</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Barbed+Lightning">Barbed Lightning</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Echoing+Courage">Echoing Courage</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Electrostatic+Bolt">Electrostatic Bolt</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Fireball">Fireball</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Leonin+Scimitar">Leonin Scimitar</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=One+Dozen+Eyes">One Dozen Eyes</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Shatter">Shatter</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Talisman+of+Dominance">Talisman of Dominance</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>

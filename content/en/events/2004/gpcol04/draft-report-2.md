@@ -783,4 +783,52 @@ Asked for some general comments, Kate said, "Playing in New Jersey was like the 
 
 Future opponents would be well-advised not to underestimate Kate based only on her gender. 
 
-<table><tbody><tr><td><img src="https://i.ormos.uk/dc/12/dc12b9c1e939289f6bee35666f67243cf213e7e463c41a5b1bfaaf30fa343ae2.jpg"></td><td><img src="https://i.ormos.uk/38/ff/38ffb626620d9bd97eb2e5a38f393ef8df8f46f3dea283a2c2e2f94cc092773f.jpg"></td><td><img src="https://i.ormos.uk/32/5e/325e174c0225ae0d3af86e47ee0fb571531bf284ace88b2b896e9599fd027c27.jpg"></td></tr>&#10;<tr><td><img src="https://i.ormos.uk/0a/72/0a72a998d97c36b5cf4d1301f2d7ccefceef07606590bfea8079f36a75eb5f74.jpg"></td><td>&#10;<table>&#10;<tbody><tr>&#10;<td colspan="3">&#10;<p><b> Kate Stavola </b><br></p>&#10;</td>&#10;</tr>&#10;<tr>&#10;<td colspan="3"></td>&#10;</tr>&#10;<tr><td colspan="2"><b>Main Deck</b><br>40 cards&#10;</td><td><b>Sideboard</b></td></tr>&#10;<tr>&#10;<td>10 &#10;	<a>Plains</a><br>7 &#10;	<a>Forest</a><br><hr>17 land<br><br>2 &#10;	<a>Razor Golem</a><br>1 &#10;	<a>Tangle Spider</a><br>1 &#10;	<a>Pteron Ghost</a><br>1 &#10;	<a>Leonin Battlemage</a><br>1 &#10;	<a>Emissary of Hope</a><br>1 &#10;	<a>Yotian Soldier</a><br>1 &#10;	<a>Mirror Golem</a><br>1 &#10;	<a>Goblin Dirigible</a><br>1 &#10;	<a>Luminous Angel </a><br>1 &#10;	<a>Skyhunter Patrol</a><br>1 &#10;	<a>Viridian Joiner</a><br>1 &#10;	<a>Tel-Jilad Exile</a><br>1 &#10;	<a>Wurmskin Forger</a><br><hr>14 creatures</td>&#10;<td>1 &#10;	<a>Skullclamp</a><br>1 &#10;	<a>Pulse of the Fields</a><br>1 &#10;	<a>Predator's Strike</a><br>1 &#10;	<a>Deconstruct</a><br>1 &#10;	<a>Blinding Beam </a><br>1 &#10;	<a>Raise the Alarm</a><br>1 &#10;	<a>Leonin Sun Standard</a><br>1 &#10;	<a>Pearl Shard</a><br>1 &#10;	<a>Talisman of Unity</a><br><hr>9 other spells</td>&#10;<td>&#10;<hr>0 sideboard cards</td>&#10;</tr>&#10;</tbody></table>&#10;</td><td><img src="https://i.ormos.uk/67/d9/67d900e12213f689bdf605cf2c381fa91a32dd523050b5c0578e97908ada0ef8.jpg"></td></tr>&#10;<tr><td><img src="https://i.ormos.uk/c6/f8/c6f8d56b8b03dc3f42dd27f8009b8f96f45c517be16c894ba2ba4ed7f5fa26bb.jpg"></td><td><img src="https://i.ormos.uk/cf/28/cf28ee9cfec87fd7f73e406189f200b43515c2fe9faf07bc50acdde49dbd2bbe.jpg"></td><td><img src="https://i.ormos.uk/74/06/740650ba45b3ea48732dd5a4f68e29e4cdf7d6deead7ed98425e1ccdd08bc023.jpg"></td></tr>&#10;</tbody></table>
+<section class="archive-deck" data-deck>
+<h2>Kate Stavola</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (40)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>17 land</h4>
+<ul>
+<li data-quantity="10"><span class="archive-deck-quantity">10</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Plains">Plains</a></li>
+<li data-quantity="7"><span class="archive-deck-quantity">7</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Forest">Forest</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>14 creatures</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Razor+Golem">Razor Golem</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Tangle+Spider">Tangle Spider</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Pteron+Ghost">Pteron Ghost</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Leonin+Battlemage">Leonin Battlemage</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Emissary+of+Hope">Emissary of Hope</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Yotian+Soldier">Yotian Soldier</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Mirror+Golem">Mirror Golem</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Goblin+Dirigible">Goblin Dirigible</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Luminous+Angel">Luminous Angel</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Skyhunter+Patrol">Skyhunter Patrol</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Viridian+Joiner">Viridian Joiner</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Tel-Jilad+Exile">Tel-Jilad Exile</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Wurmskin+Forger">Wurmskin Forger</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>9 other spells</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Skullclamp">Skullclamp</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Pulse+of+the+Fields">Pulse of the Fields</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Predator%27s+Strike">Predator's Strike</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Deconstruct">Deconstruct</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Blinding+Beam">Blinding Beam</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Raise+the+Alarm">Raise the Alarm</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Leonin+Sun+Standard">Leonin Sun Standard</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Pearl+Shard">Pearl Shard</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Talisman+of+Unity">Talisman of Unity</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>

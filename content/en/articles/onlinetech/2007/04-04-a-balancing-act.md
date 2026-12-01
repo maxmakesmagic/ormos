@@ -576,7 +576,70 @@ The last time I wrote about Extended, I said the following:
 
 > *"I would probably switch to another deck for the online Extended events: Balancing Tings. Olivier Ruel's version from the GP Singapore Top 8 is very strong. I have seen it in action, and even though it is incredibly difficult to play correctly (it took Olivier two weeks to understand the deck), it may be the best deck in the format, potential-wise. I saw a game where Olivier's opponent played end-of-turn Fact or Fiction. Before his opponent got his turn, Olivier sacrificed all of his lands and then his Terrarion to get the correct colors of mana. With the Terrarion card draw trigger on the stack, he then played Insidious Dreams for four, putting Quicken, Balancing Act, Lotus Bloom, and Terravore (in that order) on top of his deck. He drew Quicken into Act to leave the board and both players' hands at 0, while a deadly Lotus Bloom and Terravore were still lurking at the top of his deck. A deck that can pull of crazy wins like that should not be underestimated."*
 
-<table><tbody><tr><td><img src="https://i.ormos.uk/dc/12/dc12b9c1e939289f6bee35666f67243cf213e7e463c41a5b1bfaaf30fa343ae2.jpg"></td><td><img src="https://i.ormos.uk/38/ff/38ffb626620d9bd97eb2e5a38f393ef8df8f46f3dea283a2c2e2f94cc092773f.jpg"></td><td><img src="https://i.ormos.uk/32/5e/325e174c0225ae0d3af86e47ee0fb571531bf284ace88b2b896e9599fd027c27.jpg"></td></tr>&#10;<tr><td><img src="https://i.ormos.uk/0a/72/0a72a998d97c36b5cf4d1301f2d7ccefceef07606590bfea8079f36a75eb5f74.jpg"></td><td>&#10;<table>&#10;<tbody><tr>&#10;<td colspan="3"><a href="https://web.archive.org/web/20070404000000/http://www.wizards.com/magic/samplehand.asp?x=mtgcom/daily/fk33&amp;decknum=1"><img alt="View a sample hand of this deck" src="https://i.ormos.uk/89/ee/89eebd5ce5d06d74c9ba059ac0595ba3e248212a27cb4e6d0fedc5dfc936cb40.gif"></a><a href="https://web.archive.org/web/20070404000000/http://www.wizards.com/magic/decks/onlinetech/fk33_BalancingTings.dec"><img alt="Download this deck as a Magic Online .dec file" src="https://i.ormos.uk/48/df/48df5ca14d9b259d6ddc8ba7a6f0967075fc736bb2ea679ec29e4feebe2309cd.gif"></a><p><b>Balancing Tings </b><br></p>&#10;</td>&#10;</tr>&#10;<tr>&#10;<td colspan="3"></td>&#10;</tr>&#10;<tr><td colspan="2"><b>Main Deck</b><br>60 cards&#10;</td><td><b>Sideboard</b></td></tr>&#10;<tr>&#10;<td>4 &#10;	<a>Ancient Spring</a><br>4 &#10;	<a>Archaeological Dig</a><br>4 &#10;	<a>Geothermal Crevice</a><br>4 &#10;	<a>Irrigation Ditch</a><br>2 &#10;	<a>Sulfur Vent</a><br>4 &#10;	<a>Tinder Farm</a><br>2 &#10;	<a>Vesuva</a><br><hr>24 land<br><br>1 &#10;	<a>Anurid Brushhopper</a><br>1 &#10;	<a>Draco</a><br>3 &#10;	<a>Terravore</a><br><hr>5 creatures</td>&#10;<td>4 &#10;	<a>Balancing Act</a><br>1 &#10;	<a>Erratic Explosion</a><br>3 &#10;	<a>Fire // Ice</a><br>4 &#10;	<a>Insidious Dreams</a><br>1 &#10;	<a>Obliterate</a><br>3 &#10;	<a>Orim's Chant</a><br>1 &#10;	<a>Quicken</a><br>2 &#10;	<a>Remand</a><br>1 &#10;	<a>Sensei's Divining Top</a><br>4 &#10;	<a>Terrarion</a><br>3 &#10;	<a>Chromatic Star</a><br>4 &#10;	<a>Lotus Bloom</a><br><hr>31 other spells</td>&#10;<td>2 &#10;	<a>Duress</a><br>2 &#10;	<a>Engineered Plague</a><br>2 &#10;	<a>Moment's Peace</a><br>1 &#10;	<a>Obliterate</a><br>1 &#10;	<a>Quicken</a><br>1 &#10;	<a>Seedtime</a><br>1 &#10;	<a>Swamp</a><br>1 &#10;	<a>Terravore</a><br>2 &#10;	<a>Tormod's Crypt</a><br>2 &#10;	<a>Krosan Grip</a><br><hr>15 sideboard cards</td>&#10;</tr>&#10;</tbody></table>&#10;</td><td><img src="https://i.ormos.uk/67/d9/67d900e12213f689bdf605cf2c381fa91a32dd523050b5c0578e97908ada0ef8.jpg"></td></tr>&#10;<tr><td><img src="https://i.ormos.uk/c6/f8/c6f8d56b8b03dc3f42dd27f8009b8f96f45c517be16c894ba2ba4ed7f5fa26bb.jpg"></td><td><img src="https://i.ormos.uk/cf/28/cf28ee9cfec87fd7f73e406189f200b43515c2fe9faf07bc50acdde49dbd2bbe.jpg"></td><td><img src="https://i.ormos.uk/74/06/740650ba45b3ea48732dd5a4f68e29e4cdf7d6deead7ed98425e1ccdd08bc023.jpg"></td></tr>&#10;</tbody></table>
+<section class="archive-deck" data-deck>
+<h2>Balancing Tings</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>24 land</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Ancient+Spring">Ancient Spring</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Archaeological+Dig">Archaeological Dig</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Geothermal+Crevice">Geothermal Crevice</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Irrigation+Ditch">Irrigation Ditch</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Sulfur+Vent">Sulfur Vent</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Tinder+Farm">Tinder Farm</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Vesuva">Vesuva</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>5 creatures</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Anurid+Brushhopper">Anurid Brushhopper</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Draco">Draco</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Terravore">Terravore</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>31 other spells</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Balancing+Act">Balancing Act</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Erratic+Explosion">Erratic Explosion</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Fire+%2F%2F+Ice">Fire // Ice</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Insidious+Dreams">Insidious Dreams</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Obliterate">Obliterate</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Orim%27s+Chant">Orim's Chant</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Quicken">Quicken</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Remand">Remand</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Sensei%27s+Divining+Top">Sensei's Divining Top</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Terrarion">Terrarion</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Chromatic+Star">Chromatic Star</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Lotus+Bloom">Lotus Bloom</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (15)</h3>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Duress">Duress</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Engineered+Plague">Engineered Plague</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Moment%27s+Peace">Moment's Peace</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Obliterate">Obliterate</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Quicken">Quicken</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Seedtime">Seedtime</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Swamp">Swamp</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Terravore">Terravore</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Tormod%27s+Crypt">Tormod's Crypt</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Krosan+Grip">Krosan Grip</a></li>
+</ul>
+</div>
+</div>
+</div>
+</section>
 
 The above list has been made by combining the best of Ruel's, Kurihara's, and Nakamura's decklists from [GP–Singapore](/en/events/2007/gpsin07/day-2-blog-archive#7), and by using my own personal preferences. This deck resolves around Balancing Act and *Invasion* sac-lands. The goal of the deck is to play some lands on the early turns and pass, and then around turn 4 you sacrifice all your lands in play for mana, filter to the correct mana you need with Chromatic Star and Terrarion, and then play Balancing Act (forcing your opponent to sacrifice all of his permanents, as you have nothing), and a huge Terravore with remaining floating mana in your pool. Insidious Dreams is the latest tech for added consistency, and it can also fetch the Draco-Explosion combo.
 

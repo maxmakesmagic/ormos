@@ -76,116 +76,73 @@ Today's deck is from Justin Gary, who won [Pro Tour Houston in 2002](https://web
 
 Justin's deck is based around one of the most powerful cards ever, [Oath of Druids](https://web.archive.org/web/20140925000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Oath+of+Druids). If your opponent so much as decided to play a creature, Justin's battlefield might shortly contain an [Oath of Druids](https://web.archive.org/web/20140925000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Oath+of+Druids) and a [Cognivore](https://web.archive.org/web/20140925000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cognivore), backed by a huge graveyard. If the opponent was not playing creatures, Justin's deck played like a classic blue deck full of counterspells and card drawing. In fact, the only removal spell in Justin's main deck was [Pernicious Deed](https://web.archive.org/web/20140925000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pernicious+Deed), because [Oath of Druids](https://web.archive.org/web/20140925000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Oath+of+Druids) made it such a bad idea to play creatures.
 
-#### Justin Gary's Sultai Oath of Druids
-
-##### 
-
-[![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)](https://web.archive.org/web/20140925000000/http://magic.wizards.com/en/decklist/deck-list-00d66148b31cba5c399bfd6253fadab4.txt?n=Justin%20Gary%27s%20Sultai%20Oath%20of%20Druids)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (2)
-
-2 [Cognivore](https://web.archive.org/web/20140925000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Cognivore) 
-
-##### Sorcery (2)
-
-2 [Living Wish](https://web.archive.org/web/20140925000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Living%2BWish) 
-
-##### Instant (25)
-
-4 [Brainstorm](https://web.archive.org/web/20140925000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Brainstorm) 4 [Accumulated Knowledge](https://web.archive.org/web/20140925000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Accumulated%2BKnowledge) 2 [Intuition](https://web.archive.org/web/20140925000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Intuition) 3 [Fact or Fiction](https://web.archive.org/web/20140925000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Fact%2Bor%2BFiction) 3 [Force Spike](https://web.archive.org/web/20140925000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Force%2BSpike) 4 [Counterspell](https://web.archive.org/web/20140925000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Counterspell) 2 [Forbid](https://web.archive.org/web/20140925000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Forbid) 1 [Foil](https://web.archive.org/web/20140925000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Foil) 1 [Mana Leak](https://web.archive.org/web/20140925000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Mana%2BLeak) 1 [Krosan Reclamation](https://web.archive.org/web/20140925000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Krosan%2BReclamation) 
-
-##### Enchantment (7)
-
-4 [Oath of Druids](https://web.archive.org/web/20140925000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Oath%2Bof%2BDruids) 3 [Pernicious Deed](https://web.archive.org/web/20140925000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Pernicious%2BDeed) 
-
-##### Land (24)
-
-4 [Treetop Village](https://web.archive.org/web/20140925000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Treetop%2BVillage) 4 [Yavimaya Coast](https://web.archive.org/web/20140925000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Yavimaya%2BCoast) 4 [Polluted Delta](https://web.archive.org/web/20140925000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Polluted%2BDelta) 1 [Swamp](https://web.archive.org/web/20140925000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Swamp) 2 [Forest](https://web.archive.org/web/20140925000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Forest) 2 [Underground River](https://web.archive.org/web/20140925000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Underground%2BRiver) 7 [Island](https://web.archive.org/web/20140925000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Island) 
-
-60 Cards 
-
-##### Sideboard (15)
-
-2 [Palinchron](https://web.archive.org/web/20140925000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Palinchron) 2 [Dust Bowl](https://web.archive.org/web/20140925000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Dust%2BBowl) 2 [Gilded Drake](https://web.archive.org/web/20140925000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Gilded%2BDrake) 2 [Naturalize](https://web.archive.org/web/20140925000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Naturalize) 2 [Powder Keg](https://web.archive.org/web/20140925000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Powder%2BKeg) 2 [Masticore](https://web.archive.org/web/20140925000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Masticore) 3 [Engineered Plague](https://web.archive.org/web/20140925000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Engineered%2BPlague) 
-
-##### Blue (30)
-
-2 [Cognivore](https://web.archive.org/web/20140925000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Cognivore) 4 [Brainstorm](https://web.archive.org/web/20140925000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Brainstorm) 4 [Accumulated Knowledge](https://web.archive.org/web/20140925000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Accumulated%2BKnowledge) 2 [Intuition](https://web.archive.org/web/20140925000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Intuition) 3 [Fact or Fiction](https://web.archive.org/web/20140925000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Fact%2Bor%2BFiction) 3 [Force Spike](https://web.archive.org/web/20140925000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Force%2BSpike) 4 [Counterspell](https://web.archive.org/web/20140925000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Counterspell) 2 [Forbid](https://web.archive.org/web/20140925000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Forbid) 1 [Foil](https://web.archive.org/web/20140925000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Foil) 1 [Mana Leak](https://web.archive.org/web/20140925000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Mana%2BLeak) 2 [Palinchron](https://web.archive.org/web/20140925000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Palinchron) 2 [Gilded Drake](https://web.archive.org/web/20140925000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Gilded%2BDrake) 
-
-##### Black (3)
-
-3 [Engineered Plague](https://web.archive.org/web/20140925000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Engineered%2BPlague) 
-
-##### Green (9)
-
-4 [Oath of Druids](https://web.archive.org/web/20140925000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Oath%2Bof%2BDruids) 2 [Living Wish](https://web.archive.org/web/20140925000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Living%2BWish) 1 [Krosan Reclamation](https://web.archive.org/web/20140925000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Krosan%2BReclamation) 2 [Naturalize](https://web.archive.org/web/20140925000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Naturalize) 
-
-##### Multi colored (3)
-
-3 [Pernicious Deed](https://web.archive.org/web/20140925000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Pernicious%2BDeed) 
-
-##### Colorless (30)
-
-4 [Treetop Village](https://web.archive.org/web/20140925000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Treetop%2BVillage) 4 [Yavimaya Coast](https://web.archive.org/web/20140925000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Yavimaya%2BCoast) 4 [Polluted Delta](https://web.archive.org/web/20140925000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Polluted%2BDelta) 1 [Swamp](https://web.archive.org/web/20140925000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Swamp) 2 [Forest](https://web.archive.org/web/20140925000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Forest) 2 [Underground River](https://web.archive.org/web/20140925000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Underground%2BRiver) 7 [Island](https://web.archive.org/web/20140925000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Island) 2 [Dust Bowl](https://web.archive.org/web/20140925000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Dust%2BBowl) 2 [Powder Keg](https://web.archive.org/web/20140925000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Powder%2BKeg) 2 [Masticore](https://web.archive.org/web/20140925000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Masticore) 
-
-75 Cards 
-
-##### 1 (7)
-
-4 [Brainstorm](https://web.archive.org/web/20140925000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Brainstorm) 3 [Force Spike](https://web.archive.org/web/20140925000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Force%2BSpike) 
-
-##### 2 (22)
-
-4 [Accumulated Knowledge](https://web.archive.org/web/20140925000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Accumulated%2BKnowledge) 4 [Counterspell](https://web.archive.org/web/20140925000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Counterspell) 1 [Mana Leak](https://web.archive.org/web/20140925000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Mana%2BLeak) 4 [Oath of Druids](https://web.archive.org/web/20140925000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Oath%2Bof%2BDruids) 2 [Living Wish](https://web.archive.org/web/20140925000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Living%2BWish) 1 [Krosan Reclamation](https://web.archive.org/web/20140925000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Krosan%2BReclamation) 2 [Gilded Drake](https://web.archive.org/web/20140925000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Gilded%2BDrake) 2 [Naturalize](https://web.archive.org/web/20140925000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Naturalize) 2 [Powder Keg](https://web.archive.org/web/20140925000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Powder%2BKeg) 
-
-##### 3 (10)
-
-2 [Intuition](https://web.archive.org/web/20140925000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Intuition) 2 [Forbid](https://web.archive.org/web/20140925000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Forbid) 3 [Pernicious Deed](https://web.archive.org/web/20140925000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Pernicious%2BDeed) 3 [Engineered Plague](https://web.archive.org/web/20140925000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Engineered%2BPlague) 
-
-##### 4 (6)
-
-3 [Fact or Fiction](https://web.archive.org/web/20140925000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Fact%2Bor%2BFiction) 1 [Foil](https://web.archive.org/web/20140925000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Foil) 2 [Masticore](https://web.archive.org/web/20140925000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Masticore) 
-
-##### 7 (2)
-
-2 [Palinchron](https://web.archive.org/web/20140925000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Palinchron) 
-
-##### 8 (2)
-
-2 [Cognivore](https://web.archive.org/web/20140925000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Cognivore) 
-
-49 Cards 
-
-##### Common (28)
-
-1 [Swamp](https://web.archive.org/web/20140925000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Swamp) 2 [Forest](https://web.archive.org/web/20140925000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Forest) 7 [Island](https://web.archive.org/web/20140925000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Island) 4 [Brainstorm](https://web.archive.org/web/20140925000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Brainstorm) 4 [Accumulated Knowledge](https://web.archive.org/web/20140925000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Accumulated%2BKnowledge) 3 [Force Spike](https://web.archive.org/web/20140925000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Force%2BSpike) 4 [Counterspell](https://web.archive.org/web/20140925000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Counterspell) 1 [Mana Leak](https://web.archive.org/web/20140925000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Mana%2BLeak) 2 [Naturalize](https://web.archive.org/web/20140925000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Naturalize) 
-
-##### Uncommon (14)
-
-4 [Treetop Village](https://web.archive.org/web/20140925000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Treetop%2BVillage) 3 [Fact or Fiction](https://web.archive.org/web/20140925000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Fact%2Bor%2BFiction) 2 [Forbid](https://web.archive.org/web/20140925000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Forbid) 1 [Foil](https://web.archive.org/web/20140925000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Foil) 1 [Krosan Reclamation](https://web.archive.org/web/20140925000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Krosan%2BReclamation) 3 [Engineered Plague](https://web.archive.org/web/20140925000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Engineered%2BPlague) 
-
-##### Rare (26)
-
-4 [Yavimaya Coast](https://web.archive.org/web/20140925000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Yavimaya%2BCoast) 4 [Polluted Delta](https://web.archive.org/web/20140925000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Polluted%2BDelta) 2 [Underground River](https://web.archive.org/web/20140925000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Underground%2BRiver) 2 [Cognivore](https://web.archive.org/web/20140925000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Cognivore) 2 [Intuition](https://web.archive.org/web/20140925000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Intuition) 2 [Living Wish](https://web.archive.org/web/20140925000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Living%2BWish) 2 [Palinchron](https://web.archive.org/web/20140925000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Palinchron) 2 [Dust Bowl](https://web.archive.org/web/20140925000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Dust%2BBowl) 2 [Gilded Drake](https://web.archive.org/web/20140925000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Gilded%2BDrake) 2 [Powder Keg](https://web.archive.org/web/20140925000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Powder%2BKeg) 2 [Masticore](https://web.archive.org/web/20140925000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Masticore) 
-
-##### Mythic (7)
-
-4 [Oath of Druids](https://web.archive.org/web/20140925000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Oath%2Bof%2BDruids) 3 [Pernicious Deed](https://web.archive.org/web/20140925000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Pernicious%2BDeed) 
-
-75 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Treetop+Village) 
-
-[Deal Another Hand](https://web.archive.org/web/20140925000000/http://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Underground+River)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Accumulated+Knowledge)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Cognivore)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Pernicious+Deed)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Brainstorm)
+<section class="archive-deck" data-deck id="justin_garys_sultai_oath_of_druids">
+<h2>Justin Gary's Sultai Oath of Druids</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (2)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Cognivore">Cognivore</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (2)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Living%2BWish">Living Wish</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (25)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Brainstorm">Brainstorm</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Accumulated%2BKnowledge">Accumulated Knowledge</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Intuition">Intuition</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Fact%2Bor%2BFiction">Fact or Fiction</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Force%2BSpike">Force Spike</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Counterspell">Counterspell</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Forbid">Forbid</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Foil">Foil</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Mana%2BLeak">Mana Leak</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Krosan%2BReclamation">Krosan Reclamation</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (7)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Oath%2Bof%2BDruids">Oath of Druids</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Pernicious%2BDeed">Pernicious Deed</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (24)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Treetop%2BVillage">Treetop Village</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Yavimaya%2BCoast">Yavimaya Coast</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Polluted%2BDelta">Polluted Delta</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Swamp">Swamp</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Forest">Forest</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Underground%2BRiver">Underground River</a></li>
+<li data-quantity="7"><span class="archive-deck-quantity">7</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Island">Island</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (15)</h3>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Palinchron">Palinchron</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Dust%2BBowl">Dust Bowl</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Gilded%2BDrake">Gilded Drake</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Naturalize">Naturalize</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Powder%2BKeg">Powder Keg</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Masticore">Masticore</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Engineered%2BPlague">Engineered Plague</a></li>
+</ul>
+</div>
+</div>
+</div>
+</section>

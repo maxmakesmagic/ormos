@@ -170,157 +170,501 @@ render_recovery:
 
 *Thanks to tournament organizer Edward Fox for the deck lists.* 
 
-Aaron McNeely 
-
-1st Place - Texas
-
-[![View a sample hand of this deck](https://i.ormos.uk/b4/b1/b4b1cd4db83413dd60cb392a5774d1cb699cdbad1c855057956f91e70ab413bc.png)](https://web.archive.org/web/20130702013421/https://www.wizards.com/magic/samplehand.asp?x=mtg/daily/eventcoverage/natqual11/texas&decknum=1) 
-
-[![Download a .dek file for use in Magic Online](https://i.ormos.uk/7d/67/7d67a37edff07800cb466fa53a1880fe4f5a9f5af21d4a85210e22956ee20ec0.png)](https://web.archive.org/web/20130702013421/https://www.wizards.com/magic/mtgdailyeventcoveragenatqual11texasx1.dek?x=mtg/daily/eventcoverage/natqual11/texas&decknum=1) 
-
-  
- 
-
-<table>&#10;          <tbody><tr>&#10;            <td colspan="2">&#10;              <p>Main Deck</p>&#10;              <p>60 cards&#10;									</p>&#10;            </td>&#10;            <td>&#10;          </td></tr>&#10;          <tr>&#10;            <td>5 &#10;&#10;		<a>Forest</a><br>1 &#10;&#10;		<a>Khalni Garden</a><br>1 &#10;&#10;		<a>Misty Rainforest</a><br>11 &#10;&#10;		<a>Mountain</a><br>4 &#10;&#10;		<a>Terramorphic Expanse</a><br>4 &#10;&#10;		<a>Valakut, the Molten Pinnacle</a><br>2 &#10;&#10;		<a>Verdant Catacombs</a><br><hr>28 lands<br><br>3 &#10;&#10;		<a>Inferno Titan</a><br>4 &#10;&#10;		<a>Lotus Cobra</a><br>4 &#10;&#10;		<a>Overgrown Battlement</a><br>4 &#10;&#10;		<a>Primeval Titan</a><br><hr>15 creatures<br><br></td>&#10;            <td>4 &#10;&#10;		<a>Explore</a><br>2 &#10;&#10;		<a>Green Sun's Zenith</a><br>4 &#10;&#10;		<a>Harrow</a><br>3 &#10;&#10;		<a>Khalni Heart Expedition</a><br>4 &#10;&#10;		<a>Summoning Trap</a><br><hr>17 other spells<br><br><div><b><i>Sideboard</i></b></div>2 &#10;&#10;		<a>Acidic Slime</a><br>1 &#10;&#10;		<a>Koth of the Hammer</a><br>2 &#10;&#10;		<a>Nature's Claim</a><br>2 &#10;&#10;		<a>Precursor Golem</a><br>4 &#10;&#10;		<a>Pyroclasm</a><br>2 &#10;&#10;		<a>Reverberate</a><br>2 &#10;&#10;		<a>Tumble Magnet</a><br><hr>15 sideboard cards<br><br></td>&#10;            <td>&#10;              <div>&#10;                &#10;              </div>&#10;            </td>&#10;          </tr>&#10;        </tbody></table>
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&multiverseid=10100000&type=card) 
-
-  
- 
-
-  
-
-Timothy Thomason 
-
-2nd Place - Texas
-
-[![View a sample hand of this deck](https://i.ormos.uk/b4/b1/b4b1cd4db83413dd60cb392a5774d1cb699cdbad1c855057956f91e70ab413bc.png)](https://web.archive.org/web/20130702013421/https://www.wizards.com/magic/samplehand.asp?x=mtg/daily/eventcoverage/natqual11/texas&decknum=2) 
-
-[![Download a .dek file for use in Magic Online](https://i.ormos.uk/7d/67/7d67a37edff07800cb466fa53a1880fe4f5a9f5af21d4a85210e22956ee20ec0.png)](https://web.archive.org/web/20130702013421/https://www.wizards.com/magic/mtgdailyeventcoveragenatqual11texasx2.dek?x=mtg/daily/eventcoverage/natqual11/texas&decknum=2) 
-
-  
- 
-
-<table>&#10;          <tbody><tr>&#10;            <td colspan="2">&#10;              <p>Main Deck</p>&#10;              <p>60 cards&#10;									</p>&#10;            </td>&#10;            <td>&#10;          </td></tr>&#10;          <tr>&#10;            <td>4 &#10;&#10;		<a>Celestial Colonnade</a><br>4 &#10;&#10;		<a>Glacial Fortress</a><br>1 &#10;&#10;		<a>Inkmoth Nexus</a><br>4 &#10;&#10;		<a>Island</a><br>1 &#10;&#10;		<a>Marsh Flats</a><br>4 &#10;&#10;		<a>Plains</a><br>4 &#10;&#10;		<a>Seachrome Coast</a><br>4 &#10;&#10;		<a>Tectonic Edge</a><br><hr>26 lands<br><br>4 &#10;&#10;		<a>Squadron Hawk</a><br>4 &#10;&#10;		<a>Stoneforge Mystic</a><br>1 &#10;&#10;		<a>Sun Titan</a><br><hr>9 creatures<br><br></td>&#10;            <td>2 &#10;&#10;		<a>Condemn</a><br>1 &#10;&#10;		<a>Day of Judgment</a><br>3 &#10;&#10;		<a>Gideon Jura</a><br>1 &#10;&#10;		<a>Into the Roil</a><br>4 &#10;&#10;		<a>Jace, the Mind Sculptor</a><br>3 &#10;&#10;		<a>Mana Leak</a><br>1 &#10;&#10;		<a>Mortarpod</a><br>4 &#10;&#10;		<a>Preordain</a><br>3 &#10;&#10;		<a>Spell Pierce</a><br>1 &#10;&#10;		<a>Sword of Feast and Famine</a><br>2 &#10;&#10;		<a>Tumble Magnet</a><br><hr>25 other spells<br><br></td>&#10;            <td>&#10;              <div>&#10;                &#10;              </div>&#10;              <div>&#10;                <div>&#10;                  <b>&#10;                    <i>Sideboard</i>&#10;                  </b>&#10;                </div>2 &#10;&#10;		<a>Condemn</a><br>1 &#10;&#10;		<a>Day of Judgment</a><br>4 &#10;&#10;		<a>Flashfreeze</a><br>2 &#10;&#10;		<a>Jace Beleren</a><br>3 &#10;&#10;		<a>Kor Firewalker</a><br>1 &#10;&#10;		<a>Sun Titan</a><br>1 &#10;&#10;		<a>Sword of Feast and Famine</a><br>1 &#10;&#10;		<a>Volition Reins</a><br><hr>15 sideboard cards<br><br></div>&#10;            </td>&#10;          </tr>&#10;        </tbody></table>
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&multiverseid=10100000&type=card) 
-
-  
- 
-
-  
-
-Robert Berni 
-
-3rd Place - Texas
-
-[![View a sample hand of this deck](https://i.ormos.uk/b4/b1/b4b1cd4db83413dd60cb392a5774d1cb699cdbad1c855057956f91e70ab413bc.png)](https://web.archive.org/web/20130702013421/https://www.wizards.com/magic/samplehand.asp?x=mtg/daily/eventcoverage/natqual11/texas&decknum=3) 
-
-[![Download a .dek file for use in Magic Online](https://i.ormos.uk/7d/67/7d67a37edff07800cb466fa53a1880fe4f5a9f5af21d4a85210e22956ee20ec0.png)](https://web.archive.org/web/20130702013421/https://www.wizards.com/magic/mtgdailyeventcoveragenatqual11texasx3.dek?x=mtg/daily/eventcoverage/natqual11/texas&decknum=3) 
-
-  
- 
-
-<table>&#10;          <tbody><tr>&#10;            <td colspan="2">&#10;              <p>Main Deck</p>&#10;              <p>60 cards&#10;									</p>&#10;            </td>&#10;            <td>&#10;          </td></tr>&#10;          <tr>&#10;            <td>3 &#10;&#10;		<a>Copperline Gorge</a><br>3 &#10;&#10;		<a>Forest</a><br>2 &#10;&#10;		<a>Halimar Depths</a><br>5 &#10;&#10;		<a>Island</a><br>4 &#10;&#10;		<a>Misty Rainforest</a><br>2 &#10;&#10;		<a>Mountain</a><br>4 &#10;&#10;		<a>Raging Ravine</a><br>4 &#10;&#10;		<a>Scalding Tarn</a><br><hr>27 lands<br><br>1 &#10;&#10;		<a>Avenger of Zendikar</a><br>4 &#10;&#10;		<a>Inferno Titan</a><br>4 &#10;&#10;		<a>Lotus Cobra</a><br>1 &#10;&#10;		<a>Oracle of Mul Daya</a><br>3 &#10;&#10;		<a>Precursor Golem</a><br><hr>13 creatures<br><br></td>&#10;            <td>4 &#10;&#10;		<a>Explore</a><br>4 &#10;&#10;		<a>Jace, the Mind Sculptor</a><br>4 &#10;&#10;		<a>Lightning Bolt</a><br>4 &#10;&#10;		<a>Mana Leak</a><br>4 &#10;&#10;		<a>Preordain</a><br><hr>20 other spells<br><br><div><b><i>Sideboard</i></b></div>2 &#10;&#10;		<a>Acidic Slime</a><br>3 &#10;&#10;		<a>Flashfreeze</a><br>3 &#10;&#10;		<a>Obstinate Baloth</a><br>4 &#10;&#10;		<a>Pyroclasm</a><br>1 &#10;&#10;		<a>Sphinx of Jwar Isle</a><br>2 &#10;&#10;		<a>Tumble Magnet</a><br><hr>15 sideboard cards<br><br></td>&#10;            <td>&#10;              <div>&#10;                &#10;              </div>&#10;            </td>&#10;          </tr>&#10;        </tbody></table>
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&multiverseid=10100000&type=card) 
-
-  
- 
-
-  
-
-Andrew Krug 
-
-4th Place - Texas
-
-[![View a sample hand of this deck](https://i.ormos.uk/b4/b1/b4b1cd4db83413dd60cb392a5774d1cb699cdbad1c855057956f91e70ab413bc.png)](https://web.archive.org/web/20130702013421/https://www.wizards.com/magic/samplehand.asp?x=mtg/daily/eventcoverage/natqual11/texas&decknum=4) 
-
-[![Download a .dek file for use in Magic Online](https://i.ormos.uk/7d/67/7d67a37edff07800cb466fa53a1880fe4f5a9f5af21d4a85210e22956ee20ec0.png)](https://web.archive.org/web/20130702013421/https://www.wizards.com/magic/mtgdailyeventcoveragenatqual11texasx4.dek?x=mtg/daily/eventcoverage/natqual11/texas&decknum=4) 
-
-  
- 
-
-<table>&#10;          <tbody><tr>&#10;            <td colspan="2">&#10;              <p>Main Deck</p>&#10;              <p>60 cards&#10;									</p>&#10;            </td>&#10;            <td>&#10;          </td></tr>&#10;          <tr>&#10;            <td>1 &#10;&#10;		<a>Akoum Refuge</a><br>4 &#10;&#10;		<a>Blackcleave Cliffs</a><br>4 &#10;&#10;		<a>Dragonskull Summit</a><br>4 &#10;&#10;		<a>Lavaclaw Reaches</a><br>1 &#10;&#10;		<a>Marsh Flats</a><br>6 &#10;&#10;		<a>Swamp</a><br>4 &#10;&#10;		<a>Verdant Catacombs</a><br><hr>24 lands<br><br>4 &#10;&#10;		<a>Bloodghast</a><br>4 &#10;&#10;		<a>Gatekeeper of Malakir</a><br>3 &#10;&#10;		<a>Hero of Oxid Ridge</a><br>4 &#10;&#10;		<a>Kalastria Highborn</a><br>4 &#10;&#10;		<a>Pulse Tracker</a><br>2 &#10;&#10;		<a>Vampire Hexmage</a><br>4 &#10;&#10;		<a>Vampire Lacerator</a><br>3 &#10;&#10;		<a>Viscera Seer</a><br><hr>28 creatures<br><br></td>&#10;            <td>2 &#10;&#10;		<a>Arc Trail</a><br>4 &#10;&#10;		<a>Lightning Bolt</a><br>2 &#10;&#10;		<a>Staggershock</a><br><hr>8 other spells<br><br><div><b><i>Sideboard</i></b></div>2 &#10;&#10;		<a>Arc Trail</a><br>2 &#10;&#10;		<a>Dark Tutelage</a><br>1 &#10;&#10;		<a>Doom Blade</a><br>1 &#10;&#10;		<a>Go for the Throat</a><br>2 &#10;&#10;		<a>Manic Vandal</a><br>3 &#10;&#10;		<a>Mark of Mutiny</a><br>3 &#10;&#10;		<a>Vampire Nighthawk</a><br>1 &#10;&#10;		<a>Vendetta</a><br><hr>15 sideboard cards<br><br></td>&#10;            <td>&#10;              <div>&#10;                &#10;              </div>&#10;            </td>&#10;          </tr>&#10;        </tbody></table>
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&multiverseid=10100000&type=card) 
-
-  
- 
-
-  
-
-DeQuan Watson 
-
-5th Place - Texas
-
-[![View a sample hand of this deck](https://i.ormos.uk/b4/b1/b4b1cd4db83413dd60cb392a5774d1cb699cdbad1c855057956f91e70ab413bc.png)](https://web.archive.org/web/20130702013421/https://www.wizards.com/magic/samplehand.asp?x=mtg/daily/eventcoverage/natqual11/texas&decknum=5) 
-
-[![Download a .dek file for use in Magic Online](https://i.ormos.uk/7d/67/7d67a37edff07800cb466fa53a1880fe4f5a9f5af21d4a85210e22956ee20ec0.png)](https://web.archive.org/web/20130702013421/https://www.wizards.com/magic/mtgdailyeventcoveragenatqual11texasx5.dek?x=mtg/daily/eventcoverage/natqual11/texas&decknum=5) 
-
-  
- 
-
-<table>&#10;          <tbody><tr>&#10;            <td colspan="2">&#10;              <p>Main Deck</p>&#10;              <p>61 cards&#10;									</p>&#10;            </td>&#10;            <td>&#10;          </td></tr>&#10;          <tr>&#10;            <td>2 &#10;&#10;		<a>Contested War Zone</a><br>4 &#10;&#10;		<a>Copperline Gorge</a><br>5 &#10;&#10;		<a>Forest</a><br>5 &#10;&#10;		<a>Mountain</a><br>4 &#10;&#10;		<a>Raging Ravine</a><br>3 &#10;&#10;		<a>Rootbound Crag</a><br><hr>23 lands<br><br>4 &#10;&#10;		<a>Birds of Paradise</a><br>4 &#10;&#10;		<a>Goblin Bushwhacker</a><br>3 &#10;&#10;		<a>Hero of Oxid Ridge</a><br>4 &#10;&#10;		<a>Inferno Titan</a><br>4 &#10;&#10;		<a>Kozilek's Predator</a><br>4 &#10;&#10;		<a>Nest Invader</a><br><hr>23 creatures<br><br></td>&#10;            <td>3 &#10;&#10;		<a>Awakening Zone</a><br>3 &#10;&#10;		<a>Furnace Celebration</a><br>2 &#10;&#10;		<a>Garruk Wildspeaker</a><br>3 &#10;&#10;		<a>Growth Spasm</a><br>4 &#10;&#10;		<a>Lightning Bolt</a><br><hr>15 other spells<br><br><div><b><i>Sideboard</i></b></div>2 &#10;&#10;		<a>Acidic Slime</a><br>3 &#10;&#10;		<a>Arc Trail</a><br>3 &#10;&#10;		<a>Mark of Mutiny</a><br>2 &#10;&#10;		<a>Sylvok Lifestaff</a><br>3 &#10;&#10;		<a>Tumble Magnet</a><br>2 &#10;&#10;		<a>Wurmcoil Engine</a><br><hr>15 sideboard cards<br><br></td>&#10;            <td>&#10;              <div>&#10;                &#10;              </div>&#10;            </td>&#10;          </tr>&#10;        </tbody></table>
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&multiverseid=10100000&type=card) 
-
-  
- 
-
-  
-
-Jeremy Vela 
-
-6th Place - Texas
-
-[![View a sample hand of this deck](https://i.ormos.uk/b4/b1/b4b1cd4db83413dd60cb392a5774d1cb699cdbad1c855057956f91e70ab413bc.png)](https://web.archive.org/web/20130702013421/https://www.wizards.com/magic/samplehand.asp?x=mtg/daily/eventcoverage/natqual11/texas&decknum=6) 
-
-[![Download a .dek file for use in Magic Online](https://i.ormos.uk/7d/67/7d67a37edff07800cb466fa53a1880fe4f5a9f5af21d4a85210e22956ee20ec0.png)](https://web.archive.org/web/20130702013421/https://www.wizards.com/magic/mtgdailyeventcoveragenatqual11texasx6.dek?x=mtg/daily/eventcoverage/natqual11/texas&decknum=6) 
-
-  
- 
-
-<table>&#10;          <tbody><tr>&#10;            <td colspan="2">&#10;              <p>Main Deck</p>&#10;              <p>60 cards&#10;									</p>&#10;            </td>&#10;            <td>&#10;          </td></tr>&#10;          <tr>&#10;            <td>4 &#10;&#10;		<a>Arid Mesa</a><br>2 &#10;&#10;		<a>Evolving Wilds</a><br>4 &#10;&#10;		<a>Marsh Flats</a><br>5 &#10;&#10;		<a>Mountain</a><br>5 &#10;&#10;		<a>Plains</a><br>4 &#10;&#10;		<a>Scalding Tarn</a><br>1 &#10;&#10;		<a>Teetering Peaks</a><br>1 &#10;&#10;		<a>Terramorphic Expanse</a><br><hr>26 lands<br><br>4 &#10;&#10;		<a>Goblin Guide</a><br>4 &#10;&#10;		<a>Plated Geopede</a><br>1 &#10;&#10;		<a>Spikeshot Elder</a><br>4 &#10;&#10;		<a>Squadron Hawk</a><br>4 &#10;&#10;		<a>Steppe Lynx</a><br>4 &#10;&#10;		<a>Stoneforge Mystic</a><br><hr>21 creatures<br><br></td>&#10;            <td>1 &#10;&#10;		<a>Adventuring Gear</a><br>2 &#10;&#10;		<a>Arc Trail</a><br>1 &#10;&#10;		<a>Bonehoard</a><br>1 &#10;&#10;		<a>Journey to Nowhere</a><br>3 &#10;&#10;		<a>Koth of the Hammer</a><br>4 &#10;&#10;		<a>Lightning Bolt</a><br>1 &#10;&#10;		<a>Sword of Body and Mind</a><br><hr>13 other spells<br><br><div><b><i>Sideboard</i></b></div>1 &#10;&#10;		<a>Basilisk Collar</a><br>4 &#10;&#10;		<a>Cunning Sparkmage</a><br>2 &#10;&#10;		<a>Gideon Jura</a><br>1 &#10;&#10;		<a>Inferno Titan</a><br>4 &#10;&#10;		<a>Kor Firewalker</a><br>1 &#10;&#10;		<a>Koth of the Hammer</a><br>2 &#10;&#10;		<a>Mark of Mutiny</a><br><hr>15 sideboard cards<br><br></td>&#10;            <td>&#10;              <div>&#10;                &#10;              </div>&#10;            </td>&#10;          </tr>&#10;        </tbody></table>
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&multiverseid=10100000&type=card) 
-
-  
- 
-
-  
-
-Ed Novak 
-
-7th Place - Texas
-
-[![View a sample hand of this deck](https://i.ormos.uk/b4/b1/b4b1cd4db83413dd60cb392a5774d1cb699cdbad1c855057956f91e70ab413bc.png)](https://web.archive.org/web/20130702013421/https://www.wizards.com/magic/samplehand.asp?x=mtg/daily/eventcoverage/natqual11/texas&decknum=7) 
-
-[![Download a .dek file for use in Magic Online](https://i.ormos.uk/7d/67/7d67a37edff07800cb466fa53a1880fe4f5a9f5af21d4a85210e22956ee20ec0.png)](https://web.archive.org/web/20130702013421/https://www.wizards.com/magic/mtgdailyeventcoveragenatqual11texasx7.dek?x=mtg/daily/eventcoverage/natqual11/texas&decknum=7) 
-
-  
- 
-
-<table>&#10;          <tbody><tr>&#10;            <td colspan="2">&#10;              <p>Main Deck</p>&#10;              <p>60 cards&#10;									</p>&#10;            </td>&#10;            <td>&#10;          </td></tr>&#10;          <tr>&#10;            <td>4 &#10;&#10;		<a>Eldrazi Temple</a><br>1 &#10;&#10;		<a>Eye of Ugin</a><br>13 &#10;&#10;		<a>Forest</a><br>3 &#10;&#10;		<a>Khalni Garden</a><br>1 &#10;&#10;		<a>Mystifying Maze</a><br>4 &#10;&#10;		<a>Tectonic Edge</a><br>1 &#10;&#10;		<a>Verdant Catacombs</a><br><hr>27 lands<br><br>1 &#10;&#10;		<a>Emrakul, the Aeons Torn</a><br>4 &#10;&#10;		<a>Joraga Treespeaker</a><br>2 &#10;&#10;		<a>Oracle of Mul Daya</a><br>4 &#10;&#10;		<a>Overgrown Battlement</a><br>4 &#10;&#10;		<a>Primeval Titan</a><br>1 &#10;&#10;		<a>Terastodon</a><br>4 &#10;&#10;		<a>Ulamog, the Infinite Gyre</a><br>2 &#10;&#10;		<a>Wall of Tanglecord</a><br><hr>22 creatures<br><br></td>&#10;            <td>4 &#10;&#10;		<a>Explore</a><br>3 &#10;&#10;		<a>Growth Spasm</a><br>4 &#10;&#10;		<a>Summoning Trap</a><br><hr>11 other spells<br><br><div><b><i>Sideboard</i></b></div>1 &#10;&#10;		<a>Blightsteel Colossus</a><br>4 &#10;&#10;		<a>Contagion Clasp</a><br>4 &#10;&#10;		<a>Obstinate Baloth</a><br>2 &#10;&#10;		<a>Terastodon</a><br>2 &#10;&#10;		<a>Tumble Magnet</a><br>2 &#10;&#10;		<a>Wurmcoil Engine</a><br><hr>15 sideboard cards<br><br></td>&#10;            <td>&#10;              <div>&#10;                &#10;              </div>&#10;            </td>&#10;          </tr>&#10;        </tbody></table>
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&multiverseid=10100000&type=card) 
-
-  
- 
-
-  
-
-Tyler Lytle 
-
-8th Place - Texas
-
-[![View a sample hand of this deck](https://i.ormos.uk/b4/b1/b4b1cd4db83413dd60cb392a5774d1cb699cdbad1c855057956f91e70ab413bc.png)](https://web.archive.org/web/20130702013421/https://www.wizards.com/magic/samplehand.asp?x=mtg/daily/eventcoverage/natqual11/texas&decknum=8) 
-
-[![Download a .dek file for use in Magic Online](https://i.ormos.uk/7d/67/7d67a37edff07800cb466fa53a1880fe4f5a9f5af21d4a85210e22956ee20ec0.png)](https://web.archive.org/web/20130702013421/https://www.wizards.com/magic/mtgdailyeventcoveragenatqual11texasx8.dek?x=mtg/daily/eventcoverage/natqual11/texas&decknum=8) 
-
-  
- 
-
-<table>&#10;          <tbody><tr>&#10;            <td colspan="2">&#10;              <p>Main Deck</p>&#10;              <p>60 cards&#10;									</p>&#10;            </td>&#10;            <td>&#10;          </td></tr>&#10;          <tr>&#10;            <td>4 &#10;&#10;		<a>Arid Mesa</a><br>1 &#10;&#10;		<a>Evolving Wilds</a><br>4 &#10;&#10;		<a>Marsh Flats</a><br>5 &#10;&#10;		<a>Mountain</a><br>5 &#10;&#10;		<a>Plains</a><br>4 &#10;&#10;		<a>Scalding Tarn</a><br>2 &#10;&#10;		<a>Teetering Peaks</a><br>1 &#10;&#10;		<a>Terramorphic Expanse</a><br><hr>26 lands<br><br>4 &#10;&#10;		<a>Goblin Guide</a><br>4 &#10;&#10;		<a>Plated Geopede</a><br>2 &#10;&#10;		<a>Spikeshot Elder</a><br>4 &#10;&#10;		<a>Squadron Hawk</a><br>4 &#10;&#10;		<a>Steppe Lynx</a><br>4 &#10;&#10;		<a>Stoneforge Mystic</a><br><hr>22 creatures<br><br></td>&#10;            <td>1 &#10;&#10;		<a>Adventuring Gear</a><br>1 &#10;&#10;		<a>Bonehoard</a><br>4 &#10;&#10;		<a>Koth of the Hammer</a><br>4 &#10;&#10;		<a>Lightning Bolt</a><br>1 &#10;&#10;		<a>Mark of Mutiny</a><br>1 &#10;&#10;		<a>Sword of Body and Mind</a><br><hr>12 other spells<br><br><div><b><i>Sideboard</i></b></div>1 &#10;&#10;		<a>Basilisk Collar</a><br>2 &#10;&#10;		<a>Crush</a><br>4 &#10;&#10;		<a>Cunning Sparkmage</a><br>1 &#10;&#10;		<a>Gideon Jura</a><br>4 &#10;&#10;		<a>Kor Firewalker</a><br>2 &#10;&#10;		<a>Mark of Mutiny</a><br>1 &#10;&#10;		<a>Sword of Feast and Famine</a><br><hr>15 sideboard cards<br><br></td>&#10;            <td>&#10;              <div>&#10;                &#10;              </div>&#10;            </td>&#10;          </tr>&#10;        </tbody></table>
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&multiverseid=10100000&type=card)
+<section class="archive-deck" data-deck>
+<h2>Aaron McNeely</h2>
+<p class="archive-deck-subtitle">1st Place - Texas</p>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>28 lands</h4>
+<ul>
+<li data-quantity="5"><span class="archive-deck-quantity">5</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Forest">Forest</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Khalni+Garden">Khalni Garden</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Misty+Rainforest">Misty Rainforest</a></li>
+<li data-quantity="11"><span class="archive-deck-quantity">11</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Mountain">Mountain</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Terramorphic+Expanse">Terramorphic Expanse</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Valakut%2C+the+Molten+Pinnacle">Valakut, the Molten Pinnacle</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Verdant+Catacombs">Verdant Catacombs</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>15 creatures</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Inferno+Titan">Inferno Titan</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Lotus+Cobra">Lotus Cobra</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Overgrown+Battlement">Overgrown Battlement</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Primeval+Titan">Primeval Titan</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>17 other spells</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Explore">Explore</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Green+Sun%27s+Zenith">Green Sun's Zenith</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Harrow">Harrow</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Khalni+Heart+Expedition">Khalni Heart Expedition</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Summoning+Trap">Summoning Trap</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (15)</h3>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Acidic+Slime">Acidic Slime</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Koth+of+the+Hammer">Koth of the Hammer</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Nature%27s+Claim">Nature's Claim</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Precursor+Golem">Precursor Golem</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Pyroclasm">Pyroclasm</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Reverberate">Reverberate</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Tumble+Magnet">Tumble Magnet</a></li>
+</ul>
+</div>
+</div>
+</div>
+<p><a href="https://www.wizards.com/magic/mtgdailyeventcoveragenatqual11texasx1.dek?x=mtg/daily/eventcoverage/natqual11/texas&amp;decknum=1">Download Magic Online deck</a></p>
+</section>
+
+
+
+<section class="archive-deck" data-deck>
+<h2>Timothy Thomason</h2>
+<p class="archive-deck-subtitle">2nd Place - Texas</p>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>26 lands</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Celestial+Colonnade">Celestial Colonnade</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Glacial+Fortress">Glacial Fortress</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Inkmoth+Nexus">Inkmoth Nexus</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Island">Island</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Marsh+Flats">Marsh Flats</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Plains">Plains</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Seachrome+Coast">Seachrome Coast</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Tectonic+Edge">Tectonic Edge</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>9 creatures</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Squadron+Hawk">Squadron Hawk</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Stoneforge+Mystic">Stoneforge Mystic</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Sun+Titan">Sun Titan</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>25 other spells</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Condemn">Condemn</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Day+of+Judgment">Day of Judgment</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Gideon+Jura">Gideon Jura</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Into+the+Roil">Into the Roil</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Jace%2C+the+Mind+Sculptor">Jace, the Mind Sculptor</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Mana+Leak">Mana Leak</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Mortarpod">Mortarpod</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Preordain">Preordain</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Spell+Pierce">Spell Pierce</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Sword+of+Feast+and+Famine">Sword of Feast and Famine</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Tumble+Magnet">Tumble Magnet</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (15)</h3>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Condemn">Condemn</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Day+of+Judgment">Day of Judgment</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Flashfreeze">Flashfreeze</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Jace+Beleren">Jace Beleren</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Kor+Firewalker">Kor Firewalker</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Sun+Titan">Sun Titan</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Sword+of+Feast+and+Famine">Sword of Feast and Famine</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Volition+Reins">Volition Reins</a></li>
+</ul>
+</div>
+</div>
+</div>
+<p><a href="https://www.wizards.com/magic/mtgdailyeventcoveragenatqual11texasx2.dek?x=mtg/daily/eventcoverage/natqual11/texas&amp;decknum=2">Download Magic Online deck</a></p>
+</section>
+
+
+
+<section class="archive-deck" data-deck>
+<h2>Robert Berni</h2>
+<p class="archive-deck-subtitle">3rd Place - Texas</p>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>27 lands</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Copperline+Gorge">Copperline Gorge</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Forest">Forest</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Halimar+Depths">Halimar Depths</a></li>
+<li data-quantity="5"><span class="archive-deck-quantity">5</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Island">Island</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Misty+Rainforest">Misty Rainforest</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Mountain">Mountain</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Raging+Ravine">Raging Ravine</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Scalding+Tarn">Scalding Tarn</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>13 creatures</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Avenger+of+Zendikar">Avenger of Zendikar</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Inferno+Titan">Inferno Titan</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Lotus+Cobra">Lotus Cobra</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Oracle+of+Mul+Daya">Oracle of Mul Daya</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Precursor+Golem">Precursor Golem</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>20 other spells</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Explore">Explore</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Jace%2C+the+Mind+Sculptor">Jace, the Mind Sculptor</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Lightning+Bolt">Lightning Bolt</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Mana+Leak">Mana Leak</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Preordain">Preordain</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (15)</h3>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Acidic+Slime">Acidic Slime</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Flashfreeze">Flashfreeze</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Obstinate+Baloth">Obstinate Baloth</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Pyroclasm">Pyroclasm</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Sphinx+of+Jwar+Isle">Sphinx of Jwar Isle</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Tumble+Magnet">Tumble Magnet</a></li>
+</ul>
+</div>
+</div>
+</div>
+<p><a href="https://www.wizards.com/magic/mtgdailyeventcoveragenatqual11texasx3.dek?x=mtg/daily/eventcoverage/natqual11/texas&amp;decknum=3">Download Magic Online deck</a></p>
+</section>
+
+
+
+<section class="archive-deck" data-deck>
+<h2>Andrew Krug</h2>
+<p class="archive-deck-subtitle">4th Place - Texas</p>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>24 lands</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Akoum+Refuge">Akoum Refuge</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Blackcleave+Cliffs">Blackcleave Cliffs</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Dragonskull+Summit">Dragonskull Summit</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Lavaclaw+Reaches">Lavaclaw Reaches</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Marsh+Flats">Marsh Flats</a></li>
+<li data-quantity="6"><span class="archive-deck-quantity">6</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Swamp">Swamp</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Verdant+Catacombs">Verdant Catacombs</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>28 creatures</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Bloodghast">Bloodghast</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Gatekeeper+of+Malakir">Gatekeeper of Malakir</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Hero+of+Oxid+Ridge">Hero of Oxid Ridge</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Kalastria+Highborn">Kalastria Highborn</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Pulse+Tracker">Pulse Tracker</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Vampire+Hexmage">Vampire Hexmage</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Vampire+Lacerator">Vampire Lacerator</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Viscera+Seer">Viscera Seer</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>8 other spells</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Arc+Trail">Arc Trail</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Lightning+Bolt">Lightning Bolt</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Staggershock">Staggershock</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (15)</h3>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Arc+Trail">Arc Trail</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Dark+Tutelage">Dark Tutelage</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Doom+Blade">Doom Blade</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Go+for+the+Throat">Go for the Throat</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Manic+Vandal">Manic Vandal</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Mark+of+Mutiny">Mark of Mutiny</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Vampire+Nighthawk">Vampire Nighthawk</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Vendetta">Vendetta</a></li>
+</ul>
+</div>
+</div>
+</div>
+<p><a href="https://www.wizards.com/magic/mtgdailyeventcoveragenatqual11texasx4.dek?x=mtg/daily/eventcoverage/natqual11/texas&amp;decknum=4">Download Magic Online deck</a></p>
+</section>
+
+
+
+<section class="archive-deck" data-deck>
+<h2>DeQuan Watson</h2>
+<p class="archive-deck-subtitle">5th Place - Texas</p>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (61)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>23 lands</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Contested+War+Zone">Contested War Zone</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Copperline+Gorge">Copperline Gorge</a></li>
+<li data-quantity="5"><span class="archive-deck-quantity">5</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Forest">Forest</a></li>
+<li data-quantity="5"><span class="archive-deck-quantity">5</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Mountain">Mountain</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Raging+Ravine">Raging Ravine</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Rootbound+Crag">Rootbound Crag</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>23 creatures</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Birds+of+Paradise">Birds of Paradise</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Goblin+Bushwhacker">Goblin Bushwhacker</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Hero+of+Oxid+Ridge">Hero of Oxid Ridge</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Inferno+Titan">Inferno Titan</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Kozilek%27s+Predator">Kozilek's Predator</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Nest+Invader">Nest Invader</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>15 other spells</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Awakening+Zone">Awakening Zone</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Furnace+Celebration">Furnace Celebration</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Garruk+Wildspeaker">Garruk Wildspeaker</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Growth+Spasm">Growth Spasm</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Lightning+Bolt">Lightning Bolt</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (15)</h3>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Acidic+Slime">Acidic Slime</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Arc+Trail">Arc Trail</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Mark+of+Mutiny">Mark of Mutiny</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Sylvok+Lifestaff">Sylvok Lifestaff</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Tumble+Magnet">Tumble Magnet</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Wurmcoil+Engine">Wurmcoil Engine</a></li>
+</ul>
+</div>
+</div>
+</div>
+<p><a href="https://www.wizards.com/magic/mtgdailyeventcoveragenatqual11texasx5.dek?x=mtg/daily/eventcoverage/natqual11/texas&amp;decknum=5">Download Magic Online deck</a></p>
+</section>
+
+
+
+<section class="archive-deck" data-deck>
+<h2>Jeremy Vela</h2>
+<p class="archive-deck-subtitle">6th Place - Texas</p>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>26 lands</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Arid+Mesa">Arid Mesa</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Evolving+Wilds">Evolving Wilds</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Marsh+Flats">Marsh Flats</a></li>
+<li data-quantity="5"><span class="archive-deck-quantity">5</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Mountain">Mountain</a></li>
+<li data-quantity="5"><span class="archive-deck-quantity">5</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Plains">Plains</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Scalding+Tarn">Scalding Tarn</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Teetering+Peaks">Teetering Peaks</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Terramorphic+Expanse">Terramorphic Expanse</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>21 creatures</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Goblin+Guide">Goblin Guide</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Plated+Geopede">Plated Geopede</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Spikeshot+Elder">Spikeshot Elder</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Squadron+Hawk">Squadron Hawk</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Steppe+Lynx">Steppe Lynx</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Stoneforge+Mystic">Stoneforge Mystic</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>13 other spells</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Adventuring+Gear">Adventuring Gear</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Arc+Trail">Arc Trail</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Bonehoard">Bonehoard</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Journey+to+Nowhere">Journey to Nowhere</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Koth+of+the+Hammer">Koth of the Hammer</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Lightning+Bolt">Lightning Bolt</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Sword+of+Body+and+Mind">Sword of Body and Mind</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (15)</h3>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Basilisk+Collar">Basilisk Collar</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Cunning+Sparkmage">Cunning Sparkmage</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Gideon+Jura">Gideon Jura</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Inferno+Titan">Inferno Titan</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Kor+Firewalker">Kor Firewalker</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Koth+of+the+Hammer">Koth of the Hammer</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Mark+of+Mutiny">Mark of Mutiny</a></li>
+</ul>
+</div>
+</div>
+</div>
+<p><a href="https://www.wizards.com/magic/mtgdailyeventcoveragenatqual11texasx6.dek?x=mtg/daily/eventcoverage/natqual11/texas&amp;decknum=6">Download Magic Online deck</a></p>
+</section>
+
+
+
+<section class="archive-deck" data-deck>
+<h2>Ed Novak</h2>
+<p class="archive-deck-subtitle">7th Place - Texas</p>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>27 lands</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Eldrazi+Temple">Eldrazi Temple</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Eye+of+Ugin">Eye of Ugin</a></li>
+<li data-quantity="13"><span class="archive-deck-quantity">13</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Forest">Forest</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Khalni+Garden">Khalni Garden</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Mystifying+Maze">Mystifying Maze</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Tectonic+Edge">Tectonic Edge</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Verdant+Catacombs">Verdant Catacombs</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>22 creatures</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Emrakul%2C+the+Aeons+Torn">Emrakul, the Aeons Torn</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Joraga+Treespeaker">Joraga Treespeaker</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Oracle+of+Mul+Daya">Oracle of Mul Daya</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Overgrown+Battlement">Overgrown Battlement</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Primeval+Titan">Primeval Titan</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Terastodon">Terastodon</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Ulamog%2C+the+Infinite+Gyre">Ulamog, the Infinite Gyre</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Wall+of+Tanglecord">Wall of Tanglecord</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>11 other spells</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Explore">Explore</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Growth+Spasm">Growth Spasm</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Summoning+Trap">Summoning Trap</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (15)</h3>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Blightsteel+Colossus">Blightsteel Colossus</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Contagion+Clasp">Contagion Clasp</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Obstinate+Baloth">Obstinate Baloth</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Terastodon">Terastodon</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Tumble+Magnet">Tumble Magnet</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Wurmcoil+Engine">Wurmcoil Engine</a></li>
+</ul>
+</div>
+</div>
+</div>
+<p><a href="https://www.wizards.com/magic/mtgdailyeventcoveragenatqual11texasx7.dek?x=mtg/daily/eventcoverage/natqual11/texas&amp;decknum=7">Download Magic Online deck</a></p>
+</section>
+
+
+
+<section class="archive-deck" data-deck>
+<h2>Tyler Lytle</h2>
+<p class="archive-deck-subtitle">8th Place - Texas</p>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>26 lands</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Arid+Mesa">Arid Mesa</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Evolving+Wilds">Evolving Wilds</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Marsh+Flats">Marsh Flats</a></li>
+<li data-quantity="5"><span class="archive-deck-quantity">5</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Mountain">Mountain</a></li>
+<li data-quantity="5"><span class="archive-deck-quantity">5</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Plains">Plains</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Scalding+Tarn">Scalding Tarn</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Teetering+Peaks">Teetering Peaks</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Terramorphic+Expanse">Terramorphic Expanse</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>22 creatures</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Goblin+Guide">Goblin Guide</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Plated+Geopede">Plated Geopede</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Spikeshot+Elder">Spikeshot Elder</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Squadron+Hawk">Squadron Hawk</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Steppe+Lynx">Steppe Lynx</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Stoneforge+Mystic">Stoneforge Mystic</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>12 other spells</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Adventuring+Gear">Adventuring Gear</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Bonehoard">Bonehoard</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Koth+of+the+Hammer">Koth of the Hammer</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Lightning+Bolt">Lightning Bolt</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Mark+of+Mutiny">Mark of Mutiny</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Sword+of+Body+and+Mind">Sword of Body and Mind</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (15)</h3>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Basilisk+Collar">Basilisk Collar</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Crush">Crush</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Cunning+Sparkmage">Cunning Sparkmage</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Gideon+Jura">Gideon Jura</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Kor+Firewalker">Kor Firewalker</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Mark+of+Mutiny">Mark of Mutiny</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Sword+of+Feast+and+Famine">Sword of Feast and Famine</a></li>
+</ul>
+</div>
+</div>
+</div>
+<p><a href="https://www.wizards.com/magic/mtgdailyeventcoveragenatqual11texasx8.dek?x=mtg/daily/eventcoverage/natqual11/texas&amp;decknum=8">Download Magic Online deck</a></p>
+</section>

@@ -192,18 +192,46 @@ If you've wanted fantasy, you get a sleeping Dragon that awakens when enough sma
 
 If you wanted to watch an opponent squirm thinking about attacking, you found a creature that just works hard. Take this deck:
 
-You Want Some of This? 
-
-[![View a sample hand of this deck](https://i.ormos.uk/b4/b1/b4b1cd4db83413dd60cb392a5774d1cb699cdbad1c855057956f91e70ab413bc.png)](https://web.archive.org/web/20120830101809/http://www.wizards.com/magic/samplehand.asp?x=mtg/daily/sf/201&decknum=1) 
-
-[![Download a .dek file for use in Magic Online](https://i.ormos.uk/7d/67/7d67a37edff07800cb466fa53a1880fe4f5a9f5af21d4a85210e22956ee20ec0.png)](https://web.archive.org/web/20120626000000/http://www.wizards.com/magic/mtgdailysf201x1.dek?x=mtg/daily/sf/201&decknum=1) 
-
-  
- 
-
-<table>&#10;          <tbody><tr>&#10;            <td colspan="2">&#10;              <p>Main Deck</p>&#10;              <p>60 cards&#10;									</p>&#10;            </td>&#10;            <td>&#10;          </td></tr>&#10;          <tr>&#10;            <td>25 &#10;&#10;		<a>Mountain</a><br><hr>25 lands<br><br>1 &#10;&#10;		<a>Brimstone Mage</a><br>4 &#10;&#10;		<a>Cunning Sparkmage</a><br>4 &#10;&#10;		<a>Fireslinger</a><br>1 &#10;&#10;		<a>Goblin Sharpshooter</a><br>1 &#10;&#10;		<a>Jeska, Warrior Adept</a><br>1 &#10;&#10;		<a>Kumano, Master Yamabushi</a><br>4 &#10;&#10;		<a>Slumbering Dragon</a><br>4 &#10;&#10;		<a>Spikeshot Elder</a><br>3 &#10;&#10;		<a>Vithian Stinger</a><br>4 &#10;&#10;		<a>Vulshok Sorcerer</a><br><hr>27 creatures<br><br></td>&#10;            <td>4 &#10;&#10;		<a>Basilisk Collar</a><br>2 &#10;&#10;		<a>Gorgon Flail</a><br>2 &#10;&#10;		<a>Ring of Valkas</a><br><hr>8 other spells<br><br></td>&#10;            <td>&#10;              <div>&#10;                &#10;              </div>&#10;            </td>&#10;          </tr>&#10;        </tbody></table>
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&multiverseid=10100000&type=card) 
+<section class="archive-deck" data-deck>
+<h2>You Want Some of This?</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>25 lands</h4>
+<ul>
+<li data-quantity="25"><span class="archive-deck-quantity">25</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Mountain">Mountain</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>27 creatures</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Brimstone+Mage">Brimstone Mage</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Cunning+Sparkmage">Cunning Sparkmage</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Fireslinger">Fireslinger</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Goblin+Sharpshooter">Goblin Sharpshooter</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Jeska%2C+Warrior+Adept">Jeska, Warrior Adept</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Kumano%2C+Master+Yamabushi">Kumano, Master Yamabushi</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Slumbering+Dragon">Slumbering Dragon</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Spikeshot+Elder">Spikeshot Elder</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Vithian+Stinger">Vithian Stinger</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Vulshok+Sorcerer">Vulshok Sorcerer</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>8 other spells</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Basilisk+Collar">Basilisk Collar</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Gorgon+Flail">Gorgon Flail</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Ring+of+Valkas">Ring of Valkas</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+<p><a href="http://www.wizards.com/magic/mtgdailysf201x1.dek?x=mtg/daily/sf/201&amp;decknum=1">Download Magic Online deck</a></p>
+</section>
 
   
  
@@ -238,18 +266,55 @@ While in an odd deck of red death it makes for silly shenanigans, Slumbering Dra
 
 And there are other cards that like to see the same thing.
 
-Get Over Here! 
-
-[![View a sample hand of this deck](https://i.ormos.uk/b4/b1/b4b1cd4db83413dd60cb392a5774d1cb699cdbad1c855057956f91e70ab413bc.png)](https://web.archive.org/web/20120830100406/http://www.wizards.com/magic/samplehand.asp?x=mtg/daily/sf/201&decknum=2) 
-
-[![Download a .dek file for use in Magic Online](https://i.ormos.uk/7d/67/7d67a37edff07800cb466fa53a1880fe4f5a9f5af21d4a85210e22956ee20ec0.png)](https://web.archive.org/web/20120626000000/http://www.wizards.com/magic/mtgdailysf201x2.dek?x=mtg/daily/sf/201&decknum=2) 
-
-  
- 
-
-<table>&#10;          <tbody><tr>&#10;            <td colspan="2">&#10;              <p>Main Deck</p>&#10;              <p>60 cards&#10;									</p>&#10;            </td>&#10;            <td>&#10;          </td></tr>&#10;          <tr>&#10;            <td>4 &#10;&#10;		<a>Battlefield Forge</a><br>4 &#10;&#10;		<a>Boros Garrison</a><br>4 &#10;&#10;		<a>Clifftop Retreat</a><br>10 &#10;&#10;		<a>Mountain</a><br>2 &#10;&#10;		<a>Plains</a><br><hr>24 lands<br><br>2 &#10;&#10;		<a>Basandra, Battle Seraph</a><br>2 &#10;&#10;		<a>Brion Stoutarm</a><br>2 &#10;&#10;		<a>Fumiko the Lowblood</a><br>4 &#10;&#10;		<a>Heckling Fiends</a><br>2 &#10;&#10;		<a>Kazuul, Tyrant of the Cliffs</a><br>3 &#10;&#10;		<a>Rage Nimbus</a><br>4 &#10;&#10;		<a>Slumbering Dragon</a><br><hr>19 creatures<br><br></td>&#10;            <td>1 &#10;&#10;		<a>Bullwhip</a><br>3 &#10;&#10;		<a>Caltrops</a><br>4 &#10;&#10;		<a>Flayer Husk</a><br>2 &#10;&#10;		<a>Incite War</a><br>3 &#10;&#10;		<a>Ring of Valkas</a><br><hr>13 other spells<br><br>4 &#10;&#10;		<a>Gideon Jura</a><br><hr>4 planeswalkers<br><br></td>&#10;            <td>&#10;              <div>&#10;                &#10;              </div>&#10;            </td>&#10;          </tr>&#10;        </tbody></table>
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&multiverseid=10100000&type=card) 
+<section class="archive-deck" data-deck>
+<h2>Get Over Here!</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>24 lands</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Battlefield+Forge">Battlefield Forge</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Boros+Garrison">Boros Garrison</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Clifftop+Retreat">Clifftop Retreat</a></li>
+<li data-quantity="10"><span class="archive-deck-quantity">10</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Mountain">Mountain</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Plains">Plains</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>19 creatures</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Basandra%2C+Battle+Seraph">Basandra, Battle Seraph</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Brion+Stoutarm">Brion Stoutarm</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Fumiko+the+Lowblood">Fumiko the Lowblood</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Heckling+Fiends">Heckling Fiends</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Kazuul%2C+Tyrant+of+the+Cliffs">Kazuul, Tyrant of the Cliffs</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Rage+Nimbus">Rage Nimbus</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Slumbering+Dragon">Slumbering Dragon</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>13 other spells</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Bullwhip">Bullwhip</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Caltrops">Caltrops</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Flayer+Husk">Flayer Husk</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Incite+War">Incite War</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Ring+of+Valkas">Ring of Valkas</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>4 planeswalkers</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Gideon+Jura">Gideon Jura</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+<p><a href="http://www.wizards.com/magic/mtgdailysf201x2.dek?x=mtg/daily/sf/201&amp;decknum=2">Download Magic Online deck</a></p>
+</section>
 
   
  
@@ -270,18 +335,48 @@ Since Slumbering Dragon triggers for *each* creature that is declared as an atta
 
 While multiplayer in general—such as the awesome refresher on *Planechase* that just came out—is a great way to get attacked, there's another format that ensures you *will* be getting the blunt end of the beat stick: *Archenemy*.
 
-Impudent Insects! Do You Not Know My Power? 
-
-[![View a sample hand of this deck](https://i.ormos.uk/b4/b1/b4b1cd4db83413dd60cb392a5774d1cb699cdbad1c855057956f91e70ab413bc.png)](https://web.archive.org/web/20120830100614/http://www.wizards.com/magic/samplehand.asp?x=mtg/daily/sf/201&decknum=3) 
-
-[![Download a .dek file for use in Magic Online](https://i.ormos.uk/7d/67/7d67a37edff07800cb466fa53a1880fe4f5a9f5af21d4a85210e22956ee20ec0.png)](https://web.archive.org/web/20120626000000/http://www.wizards.com/magic/mtgdailysf201x3.dek?x=mtg/daily/sf/201&decknum=3) 
-
-  
- 
-
-<table>&#10;          <tbody><tr>&#10;            <td colspan="2">&#10;              <p>Main Deck</p>&#10;              <p>60 cards&#10;									</p>&#10;            </td>&#10;            <td>&#10;          </td></tr>&#10;          <tr>&#10;            <td>4 &#10;&#10;		<a>Battlefield Forge</a><br>4 &#10;&#10;		<a>Boros Garrison</a><br>4 &#10;&#10;		<a>Clifftop Retreat</a><br>4 &#10;&#10;		<a>Mountain</a><br>9 &#10;&#10;		<a>Plains</a><br><hr>25 lands<br><br>4 &#10;&#10;		<a>Hedron-Field Purists</a><br>2 &#10;&#10;		<a>Kazuul, Tyrant of the Cliffs</a><br>4 &#10;&#10;		<a>Lord of Shatterskull Pass</a><br>4 &#10;&#10;		<a>Slumbering Dragon</a><br>4 &#10;&#10;		<a>Transcendent Master</a><br>2 &#10;&#10;		<a>Windborn Muse</a><br><hr>20 creatures<br><br></td>&#10;            <td>2 &#10;&#10;		<a>Contagion Engine</a><br>4 &#10;&#10;		<a>Ghostly Prison</a><br>2 &#10;&#10;		<a>Lightmine Field</a><br>4 &#10;&#10;		<a>Volt Charge</a><br>3 &#10;&#10;		<a>Whispersilk Cloak</a><br><hr>15 other spells<br><br></td>&#10;            <td>&#10;              <div>&#10;                &#10;              </div>&#10;            </td>&#10;          </tr>&#10;        </tbody></table>
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&multiverseid=10100000&type=card) 
+<section class="archive-deck" data-deck>
+<h2>Impudent Insects! Do You Not Know My Power?</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>25 lands</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Battlefield+Forge">Battlefield Forge</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Boros+Garrison">Boros Garrison</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Clifftop+Retreat">Clifftop Retreat</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Mountain">Mountain</a></li>
+<li data-quantity="9"><span class="archive-deck-quantity">9</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Plains">Plains</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>20 creatures</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Hedron-Field+Purists">Hedron-Field Purists</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Kazuul%2C+Tyrant+of+the+Cliffs">Kazuul, Tyrant of the Cliffs</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Lord+of+Shatterskull+Pass">Lord of Shatterskull Pass</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Slumbering+Dragon">Slumbering Dragon</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Transcendent+Master">Transcendent Master</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Windborn+Muse">Windborn Muse</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>15 other spells</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Contagion+Engine">Contagion Engine</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Ghostly+Prison">Ghostly Prison</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Lightmine+Field">Lightmine Field</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Volt+Charge">Volt Charge</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Whispersilk+Cloak">Whispersilk Cloak</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+<p><a href="http://www.wizards.com/magic/mtgdailysf201x3.dek?x=mtg/daily/sf/201&amp;decknum=3">Download Magic Online deck</a></p>
+</section>
 
   
  

@@ -141,102 +141,48 @@ Imagine leading with a turn-two [Noose Constrictor](https://web.archive.org/web/
 
 This deck can hit hard, which is definitely going to leave your opponent feeling hollow.
 
-#### Red-Green Disco Beats
-
-##### 
-
- ![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (26)
-
-4 [Hollow One](https://web.archive.org/web/20170711000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHollow%5D+%5BOne%5D) 4 [Bomat Courier](https://web.archive.org/web/20170711000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBomat%5D+%5BCourier%5D) 4 [Noose Constrictor](https://web.archive.org/web/20170711000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNoose%5D+%5BConstrictor%5D) 4 [Bloodrage Brawler](https://web.archive.org/web/20170711000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBloodrage%5D+%5BBrawler%5D) 2 [Lupine Prototype](https://web.archive.org/web/20170711000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLupine%5D+%5BPrototype%5D) 4 [Rhonas the Indomitable](https://web.archive.org/web/20170711000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRhonas%5D+%5Bthe%5D+%5BIndomitable%5D) 4 [Honored Hydra](https://web.archive.org/web/20170711000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHonored%5D+%5BHydra%5D) 
-
-##### Sorcery (5)
-
-1 [Mouth // Feed](https://web.archive.org/web/20170711000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMouth%5D+%5B&%5D+%5BFeed%5D) 4 [Cathartic Reunion](https://web.archive.org/web/20170711000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCathartic%5D+%5BReunion%5D) 
-
-##### Instant (6)
-
-4 [Fiery Temper](https://web.archive.org/web/20170711000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFiery%5D+%5BTemper%5D) 2 [Lightning Axe](https://web.archive.org/web/20170711000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLightning%5D+%5BAxe%5D) 
-
-##### Land (23)
-
-4 [Cinder Glade](https://web.archive.org/web/20170711000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCinder%5D+%5BGlade%5D) 4 [Game Trail](https://web.archive.org/web/20170711000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGame%5D+%5BTrail%5D) 5 [Forest](https://web.archive.org/web/20170711000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 10 [Mountain](https://web.archive.org/web/20170711000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 
-
-60 Cards 
-
-##### Red (14)
-
-4 [Bloodrage Brawler](https://web.archive.org/web/20170711000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBloodrage%5D+%5BBrawler%5D) 4 [Fiery Temper](https://web.archive.org/web/20170711000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFiery%5D+%5BTemper%5D) 4 [Cathartic Reunion](https://web.archive.org/web/20170711000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCathartic%5D+%5BReunion%5D) 2 [Lightning Axe](https://web.archive.org/web/20170711000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLightning%5D+%5BAxe%5D) 
-
-##### Green (13)
-
-4 [Noose Constrictor](https://web.archive.org/web/20170711000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNoose%5D+%5BConstrictor%5D) 4 [Rhonas the Indomitable](https://web.archive.org/web/20170711000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRhonas%5D+%5Bthe%5D+%5BIndomitable%5D) 4 [Honored Hydra](https://web.archive.org/web/20170711000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHonored%5D+%5BHydra%5D) 1 [Mouth // Feed](https://web.archive.org/web/20170711000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMouth%5D+%5B&%5D+%5BFeed%5D) 
-
-##### Colorless (33)
-
-4 [Hollow One](https://web.archive.org/web/20170711000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHollow%5D+%5BOne%5D) 4 [Cinder Glade](https://web.archive.org/web/20170711000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCinder%5D+%5BGlade%5D) 4 [Game Trail](https://web.archive.org/web/20170711000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGame%5D+%5BTrail%5D) 5 [Forest](https://web.archive.org/web/20170711000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 10 [Mountain](https://web.archive.org/web/20170711000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 4 [Bomat Courier](https://web.archive.org/web/20170711000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBomat%5D+%5BCourier%5D) 2 [Lupine Prototype](https://web.archive.org/web/20170711000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLupine%5D+%5BPrototype%5D) 
-
-60 Cards 
-
-##### 1 (6)
-
-4 [Bomat Courier](https://web.archive.org/web/20170711000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBomat%5D+%5BCourier%5D) 2 [Lightning Axe](https://web.archive.org/web/20170711000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLightning%5D+%5BAxe%5D) 
-
-##### 2 (14)
-
-4 [Noose Constrictor](https://web.archive.org/web/20170711000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNoose%5D+%5BConstrictor%5D) 4 [Bloodrage Brawler](https://web.archive.org/web/20170711000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBloodrage%5D+%5BBrawler%5D) 2 [Lupine Prototype](https://web.archive.org/web/20170711000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLupine%5D+%5BPrototype%5D) 4 [Cathartic Reunion](https://web.archive.org/web/20170711000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCathartic%5D+%5BReunion%5D) 
-
-##### 3 (8)
-
-4 [Rhonas the Indomitable](https://web.archive.org/web/20170711000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRhonas%5D+%5Bthe%5D+%5BIndomitable%5D) 4 [Fiery Temper](https://web.archive.org/web/20170711000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFiery%5D+%5BTemper%5D) 
-
-##### 4 (1)
-
-1 [Mouth // Feed](https://web.archive.org/web/20170711000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMouth%5D+%5B&%5D+%5BFeed%5D) 
-
-##### 5 (4)
-
-4 [Hollow One](https://web.archive.org/web/20170711000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHollow%5D+%5BOne%5D) 
-
-##### 6 (4)
-
-4 [Honored Hydra](https://web.archive.org/web/20170711000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHonored%5D+%5BHydra%5D) 
-
-37 Cards 
-
-##### Common (27)
-
-5 [Forest](https://web.archive.org/web/20170711000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 10 [Mountain](https://web.archive.org/web/20170711000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 4 [Rhonas the Indomitable](https://web.archive.org/web/20170711000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRhonas%5D+%5Bthe%5D+%5BIndomitable%5D) 4 [Fiery Temper](https://web.archive.org/web/20170711000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFiery%5D+%5BTemper%5D) 4 [Cathartic Reunion](https://web.archive.org/web/20170711000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCathartic%5D+%5BReunion%5D) 
-
-##### Uncommon (10)
-
-4 [Noose Constrictor](https://web.archive.org/web/20170711000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNoose%5D+%5BConstrictor%5D) 4 [Bloodrage Brawler](https://web.archive.org/web/20170711000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBloodrage%5D+%5BBrawler%5D) 2 [Lightning Axe](https://web.archive.org/web/20170711000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLightning%5D+%5BAxe%5D) 
-
-##### Rare (19)
-
-4 [Hollow One](https://web.archive.org/web/20170711000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHollow%5D+%5BOne%5D) 4 [Game Trail](https://web.archive.org/web/20170711000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGame%5D+%5BTrail%5D) 4 [Bomat Courier](https://web.archive.org/web/20170711000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBomat%5D+%5BCourier%5D) 2 [Lupine Prototype](https://web.archive.org/web/20170711000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLupine%5D+%5BPrototype%5D) 4 [Honored Hydra](https://web.archive.org/web/20170711000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHonored%5D+%5BHydra%5D) 1 [Mouth // Feed](https://web.archive.org/web/20170711000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMouth%5D+%5B&%5D+%5BFeed%5D) 
-
-##### Mythic (4)
-
-4 [Cinder Glade](https://web.archive.org/web/20170711000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCinder%5D+%5BGlade%5D) 
-
-60 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Hollow+One)
-
-[Deal Another Hand](https://web.archive.org/web/20170711000000/http://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Bomat+Courier)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Bomat+Courier)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Rhonas+the+Indomitable)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Bloodrage+Brawler)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Noose+Constrictor)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Game+Trail)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Game+Trail)
-
-a:15:{i:0;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Hollow One";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Cinder Glade";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Game Trail";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"5";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Forest";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"10";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Mountain";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Bomat Courier";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Noose Constrictor";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Bloodrage Brawler";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Lupine Prototype";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:22:"Rhonas the Indomitable";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Honored Hydra";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Mouth // Feed";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Fiery Temper";s:22:"field\_card\_image\_front";a:0:{}}}i:13;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Cathartic Reunion";s:22:"field\_card\_image\_front";a:0:{}}}i:14;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Lightning Axe";s:22:"field\_card\_image\_front";a:0:{}}}}
+<section class="archive-deck" data-deck id="red-green_disco_beats">
+<h2>Red-Green Disco Beats</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (26)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHollow%5D+%5BOne%5D">Hollow One</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBomat%5D+%5BCourier%5D">Bomat Courier</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNoose%5D+%5BConstrictor%5D">Noose Constrictor</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBloodrage%5D+%5BBrawler%5D">Bloodrage Brawler</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLupine%5D+%5BPrototype%5D">Lupine Prototype</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRhonas%5D+%5Bthe%5D+%5BIndomitable%5D">Rhonas the Indomitable</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHonored%5D+%5BHydra%5D">Honored Hydra</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (5)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMouth%5D+%5B&amp;%5D+%5BFeed%5D">Mouth // Feed</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCathartic%5D+%5BReunion%5D">Cathartic Reunion</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (6)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFiery%5D+%5BTemper%5D">Fiery Temper</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLightning%5D+%5BAxe%5D">Lightning Axe</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (23)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCinder%5D+%5BGlade%5D">Cinder Glade</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGame%5D+%5BTrail%5D">Game Trail</a></li>
+<li data-quantity="5"><span class="archive-deck-quantity">5</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D">Forest</a></li>
+<li data-quantity="10"><span class="archive-deck-quantity">10</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D">Mountain</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>

@@ -117,102 +117,65 @@ The latest Pro Tour is in full swing in Japan. Join the conversation before it's
 
 This is the deck to beat this weekend. In fact, even this deck is tooled to beat this deck with 3 [Chandra's Defeat](https://web.archive.org/web/20170728000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chandra%27s+Defeat)s in the sideboard. This is *Magic Online* user D00mwake's take on a build, which he took to a 5-0 victory in a recent Competitive Standard Constructed League.
 
-#### D00mwake's Undefeated Mono-Red Aggro
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (27)
-
-4 [Ahn-Crop Crasher](https://web.archive.org/web/20170728000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAhn-Crop%5D+%5BCrasher%5D) 4 [Bomat Courier](https://web.archive.org/web/20170728000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBomat%5D+%5BCourier%5D) 4 [Earthshaker Khenra](https://web.archive.org/web/20170728000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEarthshaker%5D+%5BKhenra%5D) 4 [Falkenrath Gorger](https://web.archive.org/web/20170728000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFalkenrath%5D+%5BGorger%5D) 3 [Hazoret the Fervent](https://web.archive.org/web/20170728000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHazoret%5D+%5Bthe%5D+%5BFervent%5D) 3 [Kari Zev, Skyship Raider](https://web.archive.org/web/20170728000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKari%5D+%5BZev,%5D+%5BSkyship%5D+%5BRaider%5D) 2 [Reckless Bushwhacker](https://web.archive.org/web/20170728000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReckless%5D+%5BBushwhacker%5D) 3 [Village Messenger](https://web.archive.org/web/20170728000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVillage%5D+%5BMessenger%5D) 
-
-##### Sorcery (4)
-
-4 [Incendiary Flow](https://web.archive.org/web/20170728000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIncendiary%5D+%5BFlow%5D) 
-
-##### Instant (4)
-
-4 [Shock](https://web.archive.org/web/20170728000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShock%5D) 
-
-##### Enchantment (4)
-
-4 [Consuming Fervor](https://web.archive.org/web/20170728000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BConsuming%5D+%5BFervor%5D) 
-
-##### Land (21)
-
-4 [Ramunap Ruins](https://web.archive.org/web/20170728000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRamunap%5D+%5BRuins%5D) 13 [Mountain](https://web.archive.org/web/20170728000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 4 [Sunscorched Desert](https://web.archive.org/web/20170728000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSunscorched%5D+%5BDesert%5D) 
-
-60 Cards 
-
-##### Sideboard (15)
-
-4 [Abrade](https://web.archive.org/web/20170728000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAbrade%5D) 2 [Blazing Volley](https://web.archive.org/web/20170728000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlazing%5D+%5BVolley%5D) 3 [Chandra, Torch of Defiance](https://web.archive.org/web/20170728000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChandra,%5D+%5BTorch%5D+%5Bof%5D+%5BDefiance%5D) 3 [Chandra's Defeat](https://web.archive.org/web/20170728000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChandra%5D+%5BDefeat%5D) 2 [Glorybringer](https://web.archive.org/web/20170728000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGlorybringer%5D) 1 [Scavenger Grounds](https://web.archive.org/web/20170728000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScavenger%5D+%5BGrounds%5D) 
-
-##### Red (49)
-
-4 [Ahn-Crop Crasher](https://web.archive.org/web/20170728000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAhn-Crop%5D+%5BCrasher%5D) 4 [Earthshaker Khenra](https://web.archive.org/web/20170728000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEarthshaker%5D+%5BKhenra%5D) 4 [Falkenrath Gorger](https://web.archive.org/web/20170728000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFalkenrath%5D+%5BGorger%5D) 3 [Hazoret the Fervent](https://web.archive.org/web/20170728000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHazoret%5D+%5Bthe%5D+%5BFervent%5D) 3 [Kari Zev, Skyship Raider](https://web.archive.org/web/20170728000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKari%5D+%5BZev,%5D+%5BSkyship%5D+%5BRaider%5D) 2 [Reckless Bushwhacker](https://web.archive.org/web/20170728000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReckless%5D+%5BBushwhacker%5D) 3 [Village Messenger](https://web.archive.org/web/20170728000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVillage%5D+%5BMessenger%5D) 4 [Consuming Fervor](https://web.archive.org/web/20170728000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BConsuming%5D+%5BFervor%5D) 4 [Incendiary Flow](https://web.archive.org/web/20170728000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIncendiary%5D+%5BFlow%5D) 4 [Shock](https://web.archive.org/web/20170728000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShock%5D) 4 [Abrade](https://web.archive.org/web/20170728000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAbrade%5D) 2 [Blazing Volley](https://web.archive.org/web/20170728000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlazing%5D+%5BVolley%5D) 3 [Chandra, Torch of Defiance](https://web.archive.org/web/20170728000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChandra,%5D+%5BTorch%5D+%5Bof%5D+%5BDefiance%5D) 3 [Chandra's Defeat](https://web.archive.org/web/20170728000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChandra%5D+%5BDefeat%5D) 2 [Glorybringer](https://web.archive.org/web/20170728000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGlorybringer%5D) 
-
-##### Colorless (26)
-
-4 [Ramunap Ruins](https://web.archive.org/web/20170728000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRamunap%5D+%5BRuins%5D) 13 [Mountain](https://web.archive.org/web/20170728000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 4 [Sunscorched Desert](https://web.archive.org/web/20170728000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSunscorched%5D+%5BDesert%5D) 4 [Bomat Courier](https://web.archive.org/web/20170728000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBomat%5D+%5BCourier%5D) 1 [Scavenger Grounds](https://web.archive.org/web/20170728000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScavenger%5D+%5BGrounds%5D) 
-
-75 Cards 
-
-##### 1 (24)
-
-4 [Bomat Courier](https://web.archive.org/web/20170728000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBomat%5D+%5BCourier%5D) 4 [Falkenrath Gorger](https://web.archive.org/web/20170728000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFalkenrath%5D+%5BGorger%5D) 3 [Village Messenger](https://web.archive.org/web/20170728000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVillage%5D+%5BMessenger%5D) 4 [Consuming Fervor](https://web.archive.org/web/20170728000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BConsuming%5D+%5BFervor%5D) 4 [Shock](https://web.archive.org/web/20170728000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShock%5D) 2 [Blazing Volley](https://web.archive.org/web/20170728000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlazing%5D+%5BVolley%5D) 3 [Chandra's Defeat](https://web.archive.org/web/20170728000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChandra%5D+%5BDefeat%5D) 
-
-##### 2 (15)
-
-4 [Earthshaker Khenra](https://web.archive.org/web/20170728000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEarthshaker%5D+%5BKhenra%5D) 3 [Kari Zev, Skyship Raider](https://web.archive.org/web/20170728000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKari%5D+%5BZev,%5D+%5BSkyship%5D+%5BRaider%5D) 4 [Incendiary Flow](https://web.archive.org/web/20170728000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIncendiary%5D+%5BFlow%5D) 4 [Abrade](https://web.archive.org/web/20170728000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAbrade%5D) 
-
-##### 3 (6)
-
-4 [Ahn-Crop Crasher](https://web.archive.org/web/20170728000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAhn-Crop%5D+%5BCrasher%5D) 2 [Reckless Bushwhacker](https://web.archive.org/web/20170728000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReckless%5D+%5BBushwhacker%5D) 
-
-##### 4 (6)
-
-3 [Hazoret the Fervent](https://web.archive.org/web/20170728000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHazoret%5D+%5Bthe%5D+%5BFervent%5D) 3 [Chandra, Torch of Defiance](https://web.archive.org/web/20170728000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChandra,%5D+%5BTorch%5D+%5Bof%5D+%5BDefiance%5D) 
-
-##### 5 (2)
-
-2 [Glorybringer](https://web.archive.org/web/20170728000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGlorybringer%5D) 
-
-53 Cards 
-
-##### Common (26)
-
-13 [Mountain](https://web.archive.org/web/20170728000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 4 [Sunscorched Desert](https://web.archive.org/web/20170728000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSunscorched%5D+%5BDesert%5D) 3 [Hazoret the Fervent](https://web.archive.org/web/20170728000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHazoret%5D+%5Bthe%5D+%5BFervent%5D) 4 [Shock](https://web.archive.org/web/20170728000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShock%5D) 2 [Blazing Volley](https://web.archive.org/web/20170728000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlazing%5D+%5BVolley%5D) 
-
-##### Uncommon (28)
-
-4 [Ramunap Ruins](https://web.archive.org/web/20170728000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRamunap%5D+%5BRuins%5D) 4 [Ahn-Crop Crasher](https://web.archive.org/web/20170728000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAhn-Crop%5D+%5BCrasher%5D) 2 [Reckless Bushwhacker](https://web.archive.org/web/20170728000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReckless%5D+%5BBushwhacker%5D) 3 [Village Messenger](https://web.archive.org/web/20170728000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVillage%5D+%5BMessenger%5D) 4 [Consuming Fervor](https://web.archive.org/web/20170728000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BConsuming%5D+%5BFervor%5D) 4 [Incendiary Flow](https://web.archive.org/web/20170728000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIncendiary%5D+%5BFlow%5D) 4 [Abrade](https://web.archive.org/web/20170728000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAbrade%5D) 3 [Chandra's Defeat](https://web.archive.org/web/20170728000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChandra%5D+%5BDefeat%5D) 
-
-##### Rare (18)
-
-4 [Bomat Courier](https://web.archive.org/web/20170728000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBomat%5D+%5BCourier%5D) 4 [Earthshaker Khenra](https://web.archive.org/web/20170728000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEarthshaker%5D+%5BKhenra%5D) 4 [Falkenrath Gorger](https://web.archive.org/web/20170728000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFalkenrath%5D+%5BGorger%5D) 3 [Kari Zev, Skyship Raider](https://web.archive.org/web/20170728000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKari%5D+%5BZev,%5D+%5BSkyship%5D+%5BRaider%5D) 2 [Glorybringer](https://web.archive.org/web/20170728000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGlorybringer%5D) 1 [Scavenger Grounds](https://web.archive.org/web/20170728000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScavenger%5D+%5BGrounds%5D) 
-
-##### Mythic (3)
-
-3 [Chandra, Torch of Defiance](https://web.archive.org/web/20170728000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChandra,%5D+%5BTorch%5D+%5Bof%5D+%5BDefiance%5D) 
-
-75 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Ramunap+Ruins)
-
-[Deal Another Hand](https://web.archive.org/web/20170728000000/https://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Consuming+Fervor)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Earthshaker+Khenra)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Kari+Zev%2C+Skyship+Raider)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Incendiary+Flow)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Bomat+Courier)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Village+Messenger)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Kari+Zev%2C+Skyship+Raider)
-
-a:20:{i:0;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Ramunap Ruins";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"13";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Mountain";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Sunscorched Desert";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Ahn-Crop Crasher";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Bomat Courier";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Earthshaker Khenra";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Falkenrath Gorger";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Hazoret the Fervent";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:24:"Kari Zev, Skyship Raider";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Reckless Bushwhacker";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Village Messenger";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Consuming Fervor";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Incendiary Flow";s:22:"field\_card\_image\_front";a:0:{}}}i:13;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:5:"Shock";s:22:"field\_card\_image\_front";a:0:{}}}i:14;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Abrade";s:22:"field\_card\_image\_front";a:0:{}}}i:15;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Blazing Volley";s:22:"field\_card\_image\_front";a:0:{}}}i:16;O:8:"stdClass":3:{s:4:"type";s:12:"planeswalker";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:26:"Chandra, Torch of Defiance";s:22:"field\_card\_image\_front";a:0:{}}}i:17;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Chandra's Defeat";s:22:"field\_card\_image\_front";a:0:{}}}i:18;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Glorybringer";s:22:"field\_card\_image\_front";a:0:{}}}i:19;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Scavenger Grounds";s:22:"field\_card\_image\_front";a:0:{}}}}
+<section class="archive-deck" data-deck id="dmwakes_undefeated_mono-red_aggro">
+<h2>D00mwake's Undefeated Mono-Red Aggro</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (27)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAhn-Crop%5D+%5BCrasher%5D">Ahn-Crop Crasher</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBomat%5D+%5BCourier%5D">Bomat Courier</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEarthshaker%5D+%5BKhenra%5D">Earthshaker Khenra</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFalkenrath%5D+%5BGorger%5D">Falkenrath Gorger</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHazoret%5D+%5Bthe%5D+%5BFervent%5D">Hazoret the Fervent</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKari%5D+%5BZev,%5D+%5BSkyship%5D+%5BRaider%5D">Kari Zev, Skyship Raider</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReckless%5D+%5BBushwhacker%5D">Reckless Bushwhacker</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVillage%5D+%5BMessenger%5D">Village Messenger</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIncendiary%5D+%5BFlow%5D">Incendiary Flow</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShock%5D">Shock</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BConsuming%5D+%5BFervor%5D">Consuming Fervor</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (21)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRamunap%5D+%5BRuins%5D">Ramunap Ruins</a></li>
+<li data-quantity="13"><span class="archive-deck-quantity">13</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D">Mountain</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSunscorched%5D+%5BDesert%5D">Sunscorched Desert</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (15)</h3>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAbrade%5D">Abrade</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlazing%5D+%5BVolley%5D">Blazing Volley</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChandra,%5D+%5BTorch%5D+%5Bof%5D+%5BDefiance%5D">Chandra, Torch of Defiance</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChandra%5D+%5BDefeat%5D">Chandra's Defeat</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGlorybringer%5D">Glorybringer</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScavenger%5D+%5BGrounds%5D">Scavenger Grounds</a></li>
+</ul>
+</div>
+</div>
+</div>
+</section>

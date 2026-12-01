@@ -229,20 +229,67 @@ One of the most interesting things about Devotion is that it doesn't point you i
 
 ### Jérémy Dezani
 
-Jérémy Dezani's Mono-Blue Devotion 
-
-Standard – Winner, Pro Tour Theros
-
-[![View a sample hand of this deck](https://i.ormos.uk/b4/b1/b4b1cd4db83413dd60cb392a5774d1cb699cdbad1c855057956f91e70ab413bc.png)](https://web.archive.org/web/20131211030420/http://www.wizards.com/magic/samplehand.asp?x=mtg/daily/ld/276&decknum=1) 
-
-[![Download a .dek file for use in Magic Online](https://i.ormos.uk/7d/67/7d67a37edff07800cb466fa53a1880fe4f5a9f5af21d4a85210e22956ee20ec0.png)](https://web.archive.org/web/20131206000000/http://www.wizards.com/magic/mtgdailyld276x1.dek?x=mtg/daily/ld/276&decknum=1) 
-
-  
- 
-
-<table>&#10;          <tbody><tr>&#10;            <td colspan="2">&#10;              <p>Main Deck</p>&#10;              <p>60 cards&#10;									</p>&#10;            </td>&#10;            <td>&#10;          </td></tr>&#10;          <tr>&#10;            <td>21 &#10;&#10;		<a>Island</a><br>3 &#10;&#10;		<a>Mutavault</a><br><hr>24 lands<br><br>4 &#10;&#10;		<a>Cloudfin Raptor</a><br>4 &#10;&#10;		<a>Frostburn Weird</a><br>4 &#10;&#10;		<a>Judge's Familiar</a><br>4 &#10;&#10;		<a>Master of Waves</a><br>4 &#10;&#10;		<a>Nightveil Specter</a><br>2 &#10;&#10;		<a>Omenspeaker</a><br>4 &#10;&#10;		<a>Thassa, God of the Sea</a><br>4 &#10;&#10;		<a>Tidebinder Mage</a><br><hr>30 creatures<br><br></td>&#10;            <td>1 &#10;&#10;		<a>Bident of Thassa</a><br>2 &#10;&#10;		<a>Cyclonic Rift</a><br>1 &#10;&#10;		<a>Disperse</a><br><hr>4 other spells<br><br>2 &#10;&#10;		<a>Jace, Architect of Thought</a><br><hr>2 planeswalkers<br><br><div><b><i>Sideboard</i></b></div>2 &#10;&#10;		<a>Ætherling</a><br>2 &#10;&#10;		<a>Jace, Architect of Thought</a><br>1 &#10;&#10;		<a>Mutavault</a><br>3 &#10;&#10;		<a>Negate</a><br>1 &#10;&#10;		<a>Pithing Needle</a><br>2 &#10;&#10;		<a>Ratchet Bomb</a><br>1 &#10;&#10;		<a>Triton Tactics</a><br>3 &#10;&#10;		<a>Wall of Frost</a><br><hr>15 sideboard cards<br><br></td>&#10;            <td>&#10;              <div>&#10;                &#10;              </div>&#10;            </td>&#10;          </tr>&#10;        </tbody></table>
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&multiverseid=10100000&type=card) 
+<section class="archive-deck" data-deck>
+<h2>Jérémy Dezani's Mono-Blue Devotion</h2>
+<p class="archive-deck-subtitle">Standard – Winner, Pro Tour Theros</p>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>24 lands</h4>
+<ul>
+<li data-quantity="21"><span class="archive-deck-quantity">21</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Island">Island</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Mutavault">Mutavault</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>30 creatures</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Cloudfin+Raptor">Cloudfin Raptor</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Frostburn+Weird">Frostburn Weird</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Judge%27s+Familiar">Judge's Familiar</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Master+of+Waves">Master of Waves</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Nightveil+Specter">Nightveil Specter</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Omenspeaker">Omenspeaker</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Thassa%2C+God+of+the+Sea">Thassa, God of the Sea</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Tidebinder+Mage">Tidebinder Mage</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>4 other spells</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Bident+of+Thassa">Bident of Thassa</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Cyclonic+Rift">Cyclonic Rift</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Disperse">Disperse</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>2 planeswalkers</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Jace%2C+Architect+of+Thought">Jace, Architect of Thought</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (15)</h3>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=%C3%86therling">Ætherling</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Jace%2C+Architect+of+Thought">Jace, Architect of Thought</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Mutavault">Mutavault</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Negate">Negate</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Pithing+Needle">Pithing Needle</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Ratchet+Bomb">Ratchet Bomb</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Triton+Tactics">Triton Tactics</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Wall+of+Frost">Wall of Frost</a></li>
+</ul>
+</div>
+</div>
+</div>
+<p><a href="http://www.wizards.com/magic/mtgdailyld276x1.dek?x=mtg/daily/ld/276&amp;decknum=1">Download Magic Online deck</a></p>
+</section>
 
   
  
@@ -255,20 +302,61 @@ Jérémy Dezani's deck is devoted to blue and Thassa, God of the Sea. With eight
 
 ### Kentarou Yamamoto
 
-Kentarou Yamamoto's Mono-Black Devotion 
-
-Standard – Top 8, Pro Tour Theros
-
-[![View a sample hand of this deck](https://i.ormos.uk/b4/b1/b4b1cd4db83413dd60cb392a5774d1cb699cdbad1c855057956f91e70ab413bc.png)](https://web.archive.org/web/20131211030425/http://www.wizards.com/magic/samplehand.asp?x=mtg/daily/ld/276&decknum=2) 
-
-[![Download a .dek file for use in Magic Online](https://i.ormos.uk/7d/67/7d67a37edff07800cb466fa53a1880fe4f5a9f5af21d4a85210e22956ee20ec0.png)](https://web.archive.org/web/20131206000000/http://www.wizards.com/magic/mtgdailyld276x2.dek?x=mtg/daily/ld/276&decknum=2) 
-
-  
- 
-
-<table>&#10;          <tbody><tr>&#10;            <td colspan="2">&#10;              <p>Main Deck</p>&#10;              <p>60 cards&#10;									</p>&#10;            </td>&#10;            <td>&#10;          </td></tr>&#10;          <tr>&#10;            <td>4 &#10;&#10;		<a>Mutavault</a><br>1 &#10;&#10;		<a>Nykthos, Shrine to Nyx</a><br>16 &#10;&#10;		<a>Swamp</a><br>4 &#10;&#10;		<a>Temple of Silence</a><br><hr>25 lands<br><br>4 &#10;&#10;		<a>Desecration Demon</a><br>1 &#10;&#10;		<a>Erebos, God of the Dead</a><br>4 &#10;&#10;		<a>Gray Merchant of Asphodel</a><br>4 &#10;&#10;		<a>Lifebane Zombie</a><br>2 &#10;&#10;		<a>Pack Rat</a><br><hr>15 creatures<br><br></td>&#10;            <td>2 &#10;&#10;		<a>Devour Flesh</a><br>4 &#10;&#10;		<a>Doom Blade</a><br>4 &#10;&#10;		<a>Hero's Downfall</a><br>4 &#10;&#10;		<a>Thoughtseize</a><br>4 &#10;&#10;		<a>Underworld Connections</a><br>2 &#10;&#10;		<a>Whip of Erebos</a><br><hr>20 other spells<br><br><div><b><i>Sideboard</i></b></div>1 &#10;&#10;		<a>Devour Flesh</a><br>4 &#10;&#10;		<a>Duress</a><br>1 &#10;&#10;		<a>Erebos, God of the Dead</a><br>4 &#10;&#10;		<a>Pharika's Cure</a><br>1 &#10;&#10;		<a>Pithing Needle</a><br>4 &#10;&#10;		<a>Xathrid Necromancer</a><br><hr>15 sideboard cards<br><br></td>&#10;            <td>&#10;              <div>&#10;                &#10;              </div>&#10;            </td>&#10;          </tr>&#10;        </tbody></table>
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&multiverseid=10100000&type=card) 
+<section class="archive-deck" data-deck>
+<h2>Kentarou Yamamoto's Mono-Black Devotion</h2>
+<p class="archive-deck-subtitle">Standard – Top 8, Pro Tour Theros</p>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>25 lands</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Mutavault">Mutavault</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Nykthos%2C+Shrine+to+Nyx">Nykthos, Shrine to Nyx</a></li>
+<li data-quantity="16"><span class="archive-deck-quantity">16</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Swamp">Swamp</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Temple+of+Silence">Temple of Silence</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>15 creatures</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Desecration+Demon">Desecration Demon</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Erebos%2C+God+of+the+Dead">Erebos, God of the Dead</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Gray+Merchant+of+Asphodel">Gray Merchant of Asphodel</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Lifebane+Zombie">Lifebane Zombie</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Pack+Rat">Pack Rat</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>20 other spells</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Devour+Flesh">Devour Flesh</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Doom+Blade">Doom Blade</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Hero%27s+Downfall">Hero's Downfall</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Thoughtseize">Thoughtseize</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Underworld+Connections">Underworld Connections</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Whip+of+Erebos">Whip of Erebos</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (15)</h3>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Devour+Flesh">Devour Flesh</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Duress">Duress</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Erebos%2C+God+of+the+Dead">Erebos, God of the Dead</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Pharika%27s+Cure">Pharika's Cure</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Pithing+Needle">Pithing Needle</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Xathrid+Necromancer">Xathrid Necromancer</a></li>
+</ul>
+</div>
+</div>
+</div>
+<p><a href="http://www.wizards.com/magic/mtgdailyld276x2.dek?x=mtg/daily/ld/276&amp;decknum=2">Download Magic Online deck</a></p>
+</section>
 
   
  
@@ -281,20 +369,65 @@ On the other end of the spectrum, Kentarou Yamamoto's mono-black deck was the mo
 
 ### Makihito Mihara
 
-Makihito Mihara's Colossal Gruul 
-
-Standard – Top 8, Pro Tour Theros
-
-[![View a sample hand of this deck](https://i.ormos.uk/b4/b1/b4b1cd4db83413dd60cb392a5774d1cb699cdbad1c855057956f91e70ab413bc.png)](https://web.archive.org/web/20131211030430/http://www.wizards.com/magic/samplehand.asp?x=mtg/daily/ld/276&decknum=3) 
-
-[![Download a .dek file for use in Magic Online](https://i.ormos.uk/7d/67/7d67a37edff07800cb466fa53a1880fe4f5a9f5af21d4a85210e22956ee20ec0.png)](https://web.archive.org/web/20131206000000/http://www.wizards.com/magic/mtgdailyld276x3.dek?x=mtg/daily/ld/276&decknum=3) 
-
-  
- 
-
-<table>&#10;          <tbody><tr>&#10;            <td colspan="2">&#10;              <p>Main Deck</p>&#10;              <p>60 cards&#10;									</p>&#10;            </td>&#10;            <td>&#10;          </td></tr>&#10;          <tr>&#10;            <td>9 &#10;&#10;		<a>Forest</a><br>2 &#10;&#10;		<a>Mountain</a><br>4 &#10;&#10;		<a>Nykthos, Shrine to Nyx</a><br>4 &#10;&#10;		<a>Stomping Ground</a><br>4 &#10;&#10;		<a>Temple of Abandon</a><br><hr>23 lands<br><br>3 &#10;&#10;		<a>Arbor Colossus</a><br>4 &#10;&#10;		<a>Burning-Tree Emissary</a><br>4 &#10;&#10;		<a>Elvish Mystic</a><br>2 &#10;&#10;		<a>Nylea, God of the Hunt</a><br>4 &#10;&#10;		<a>Polukranos, World Eater</a><br>3 &#10;&#10;		<a>Scavenging Ooze</a><br>4 &#10;&#10;		<a>Sylvan Caryatid</a><br>4 &#10;&#10;		<a>Voyaging Satyr</a><br><hr>28 creatures<br><br></td>&#10;            <td>3 &#10;&#10;		<a>Domri Rade</a><br>4 &#10;&#10;		<a>Garruk, Caller of Beasts</a><br>2 &#10;&#10;		<a>Xenagos, the Reveler</a><br><hr>9 planeswalkers<br><br><div><b><i>Sideboard</i></b></div>2 &#10;&#10;		<a>Burning Earth</a><br>2 &#10;&#10;		<a>Chandra, Pyromaster</a><br>1 &#10;&#10;		<a>Destructive Revelry</a><br>1 &#10;&#10;		<a>Mistcutter Hydra</a><br>3 &#10;&#10;		<a>Mizzium Mortars</a><br>2 &#10;&#10;		<a>Nylea's Disciple</a><br>1 &#10;&#10;		<a>Sylvan Primordial</a><br>2 &#10;&#10;		<a>Wasteland Viper</a><br>1 &#10;&#10;		<a>Xenagos, the Reveler</a><br><hr>15 sideboard cards<br><br></td>&#10;            <td>&#10;              <div>&#10;                &#10;              </div>&#10;            </td>&#10;          </tr>&#10;        </tbody></table>
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&multiverseid=10100000&type=card) 
+<section class="archive-deck" data-deck>
+<h2>Makihito Mihara's Colossal Gruul</h2>
+<p class="archive-deck-subtitle">Standard – Top 8, Pro Tour Theros</p>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>23 lands</h4>
+<ul>
+<li data-quantity="9"><span class="archive-deck-quantity">9</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Forest">Forest</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Mountain">Mountain</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Nykthos%2C+Shrine+to+Nyx">Nykthos, Shrine to Nyx</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Stomping+Ground">Stomping Ground</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Temple+of+Abandon">Temple of Abandon</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>28 creatures</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Arbor+Colossus">Arbor Colossus</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Burning-Tree+Emissary">Burning-Tree Emissary</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Elvish+Mystic">Elvish Mystic</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Nylea%2C+God+of+the+Hunt">Nylea, God of the Hunt</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Polukranos%2C+World+Eater">Polukranos, World Eater</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Scavenging+Ooze">Scavenging Ooze</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Sylvan+Caryatid">Sylvan Caryatid</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Voyaging+Satyr">Voyaging Satyr</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>9 planeswalkers</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Domri+Rade">Domri Rade</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Garruk%2C+Caller+of+Beasts">Garruk, Caller of Beasts</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Xenagos%2C+the+Reveler">Xenagos, the Reveler</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (15)</h3>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Burning+Earth">Burning Earth</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Chandra%2C+Pyromaster">Chandra, Pyromaster</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Destructive+Revelry">Destructive Revelry</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Mistcutter+Hydra">Mistcutter Hydra</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Mizzium+Mortars">Mizzium Mortars</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Nylea%27s+Disciple">Nylea's Disciple</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Sylvan+Primordial">Sylvan Primordial</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Wasteland+Viper">Wasteland Viper</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Xenagos%2C+the+Reveler">Xenagos, the Reveler</a></li>
+</ul>
+</div>
+</div>
+</div>
+<p><a href="http://www.wizards.com/magic/mtgdailyld276x3.dek?x=mtg/daily/ld/276&amp;decknum=3">Download Magic Online deck</a></p>
+</section>
 
   
  

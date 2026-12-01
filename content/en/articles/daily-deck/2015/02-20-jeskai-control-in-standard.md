@@ -87,116 +87,68 @@ Control decks occupy themselves in the early game by paying for removal and coun
 
 There are few cards able to destroy an enchantment played in most mainboards, including [Utter End](https://web.archive.org/web/20150220000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Utter+End) and [Banishing Light](https://web.archive.org/web/20150220000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Banishing+Light). Besides, the enchantment itself is easy to cast, costing only two mana. The final mission now is to find out if four-mana 2/2s can get the job done.
 
-#### DUHAIMINATION's Jeskai Control
-
-##### 
-
-[![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)](https://web.archive.org/web/20150220000000/http://magic.wizards.com/en/decklist/deck-list-4b52078bac500e2ba2526383ecf804e0?n=DUHAIMINATION%27s%20Jeskai%20Control)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Sorcery (9)
-
-3 [Anger of the Gods](https://web.archive.org/web/20150220000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Anger]+[of]+[the]+[Gods]) 3 [Divination](https://web.archive.org/web/20150220000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Divination]) 3 [End Hostilities](https://web.archive.org/web/20150220000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[End]+[Hostilities]) 
-
-##### Instant (19)
-
-3 [Dig Through Time](https://web.archive.org/web/20150220000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dig]+[Through]+[Time]) 3 [Disdainful Stroke](https://web.archive.org/web/20150220000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Disdainful]+[Stroke]) 3 [Dissolve](https://web.archive.org/web/20150220000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dissolve]) 2 [Jace's Ingenuity](https://web.archive.org/web/20150220000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Jace]+[Ingenuity]) 3 [Lightning Strike](https://web.archive.org/web/20150220000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Lightning]+[Strike]) 1 [Negate](https://web.archive.org/web/20150220000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Negate]) 1 [Nullify](https://web.archive.org/web/20150220000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Nullify]) 3 [Wild Slash](https://web.archive.org/web/20150220000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Wild]+[Slash]) 
-
-##### Enchantment (5)
-
-2 [Banishing Light](https://web.archive.org/web/20150220000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Banishing]+[Light]) 3 [Mastery of the Unseen](https://web.archive.org/web/20150220000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mastery]+[of]+[the]+[Unseen]) 
-
-##### Land (27)
-
-4 [Flooded Strand](https://web.archive.org/web/20150220000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Flooded]+[Strand]) 5 [Island](https://web.archive.org/web/20150220000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Island]) 4 [Mountain](https://web.archive.org/web/20150220000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mountain]) 3 [Mystic Monastery](https://web.archive.org/web/20150220000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mystic]+[Monastery]) 3 [Plains](https://web.archive.org/web/20150220000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Plains]) 4 [Temple of Enlightenment](https://web.archive.org/web/20150220000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Temple]+[of]+[Enlightenment]) 4 [Temple of Epiphany](https://web.archive.org/web/20150220000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Temple]+[of]+[Epiphany]) 
-
-60 Cards 
-
-##### Sideboard (15)
-
-3 [Negate](https://web.archive.org/web/20150220000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Negate]) 1 [Wild Slash](https://web.archive.org/web/20150220000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Wild]+[Slash]) 2 [Erase](https://web.archive.org/web/20150220000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Erase]) 2 [Fated Retribution](https://web.archive.org/web/20150220000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Fated]+[Retribution]) 3 [Glare of Heresy](https://web.archive.org/web/20150220000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Glare]+[of]+[Heresy]) 1 [Monastery Siege](https://web.archive.org/web/20150220000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Monastery]+[Siege]) 1 [Narset, Enlightened Master](https://web.archive.org/web/20150220000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Narset,]+[Enlightened]+[Master]) 2 [Prognostic Sphinx](https://web.archive.org/web/20150220000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Prognostic]+[Sphinx]) 
-
-##### White (15)
-
-2 [Banishing Light](https://web.archive.org/web/20150220000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Banishing]+[Light]) 3 [End Hostilities](https://web.archive.org/web/20150220000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[End]+[Hostilities]) 3 [Mastery of the Unseen](https://web.archive.org/web/20150220000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mastery]+[of]+[the]+[Unseen]) 2 [Erase](https://web.archive.org/web/20150220000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Erase]) 2 [Fated Retribution](https://web.archive.org/web/20150220000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Fated]+[Retribution]) 3 [Glare of Heresy](https://web.archive.org/web/20150220000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Glare]+[of]+[Heresy]) 
-
-##### Blue (22)
-
-3 [Dig Through Time](https://web.archive.org/web/20150220000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dig]+[Through]+[Time]) 3 [Disdainful Stroke](https://web.archive.org/web/20150220000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Disdainful]+[Stroke]) 3 [Dissolve](https://web.archive.org/web/20150220000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dissolve]) 3 [Divination](https://web.archive.org/web/20150220000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Divination]) 2 [Jace's Ingenuity](https://web.archive.org/web/20150220000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Jace]+[Ingenuity]) 4 [Negate](https://web.archive.org/web/20150220000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Negate]) 1 [Nullify](https://web.archive.org/web/20150220000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Nullify]) 1 [Monastery Siege](https://web.archive.org/web/20150220000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Monastery]+[Siege]) 2 [Prognostic Sphinx](https://web.archive.org/web/20150220000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Prognostic]+[Sphinx]) 
-
-##### Red (10)
-
-3 [Anger of the Gods](https://web.archive.org/web/20150220000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Anger]+[of]+[the]+[Gods]) 3 [Lightning Strike](https://web.archive.org/web/20150220000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Lightning]+[Strike]) 4 [Wild Slash](https://web.archive.org/web/20150220000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Wild]+[Slash]) 
-
-##### Multi colored (1)
-
-1 [Narset, Enlightened Master](https://web.archive.org/web/20150220000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Narset,]+[Enlightened]+[Master]) 
-
-##### Colorless (27)
-
-4 [Flooded Strand](https://web.archive.org/web/20150220000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Flooded]+[Strand]) 5 [Island](https://web.archive.org/web/20150220000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Island]) 4 [Mountain](https://web.archive.org/web/20150220000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mountain]) 3 [Mystic Monastery](https://web.archive.org/web/20150220000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mystic]+[Monastery]) 3 [Plains](https://web.archive.org/web/20150220000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Plains]) 4 [Temple of Enlightenment](https://web.archive.org/web/20150220000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Temple]+[of]+[Enlightenment]) 4 [Temple of Epiphany](https://web.archive.org/web/20150220000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Temple]+[of]+[Epiphany]) 
-
-75 Cards 
-
-##### 1 (6)
-
-4 [Wild Slash](https://web.archive.org/web/20150220000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Wild]+[Slash]) 2 [Erase](https://web.archive.org/web/20150220000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Erase]) 
-
-##### 2 (17)
-
-3 [Disdainful Stroke](https://web.archive.org/web/20150220000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Disdainful]+[Stroke]) 3 [Lightning Strike](https://web.archive.org/web/20150220000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Lightning]+[Strike]) 3 [Mastery of the Unseen](https://web.archive.org/web/20150220000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mastery]+[of]+[the]+[Unseen]) 4 [Negate](https://web.archive.org/web/20150220000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Negate]) 1 [Nullify](https://web.archive.org/web/20150220000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Nullify]) 3 [Glare of Heresy](https://web.archive.org/web/20150220000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Glare]+[of]+[Heresy]) 
-
-##### 3 (12)
-
-3 [Anger of the Gods](https://web.archive.org/web/20150220000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Anger]+[of]+[the]+[Gods]) 2 [Banishing Light](https://web.archive.org/web/20150220000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Banishing]+[Light]) 3 [Dissolve](https://web.archive.org/web/20150220000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dissolve]) 3 [Divination](https://web.archive.org/web/20150220000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Divination]) 1 [Monastery Siege](https://web.archive.org/web/20150220000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Monastery]+[Siege]) 
-
-##### 5 (7)
-
-3 [End Hostilities](https://web.archive.org/web/20150220000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[End]+[Hostilities]) 2 [Jace's Ingenuity](https://web.archive.org/web/20150220000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Jace]+[Ingenuity]) 2 [Prognostic Sphinx](https://web.archive.org/web/20150220000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Prognostic]+[Sphinx]) 
-
-##### 6 (1)
-
-1 [Narset, Enlightened Master](https://web.archive.org/web/20150220000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Narset,]+[Enlightened]+[Master]) 
-
-##### 7 (2)
-
-2 [Fated Retribution](https://web.archive.org/web/20150220000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Fated]+[Retribution]) 
-
-##### 8 (3)
-
-3 [Dig Through Time](https://web.archive.org/web/20150220000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dig]+[Through]+[Time]) 
-
-48 Cards 
-
-##### Common (28)
-
-5 [Island](https://web.archive.org/web/20150220000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Island]) 4 [Mountain](https://web.archive.org/web/20150220000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mountain]) 3 [Plains](https://web.archive.org/web/20150220000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Plains]) 3 [Disdainful Stroke](https://web.archive.org/web/20150220000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Disdainful]+[Stroke]) 3 [Divination](https://web.archive.org/web/20150220000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Divination]) 3 [Lightning Strike](https://web.archive.org/web/20150220000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Lightning]+[Strike]) 4 [Negate](https://web.archive.org/web/20150220000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Negate]) 1 [Nullify](https://web.archive.org/web/20150220000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Nullify]) 2 [Erase](https://web.archive.org/web/20150220000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Erase]) 
-
-##### Uncommon (17)
-
-3 [Mystic Monastery](https://web.archive.org/web/20150220000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mystic]+[Monastery]) 2 [Banishing Light](https://web.archive.org/web/20150220000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Banishing]+[Light]) 3 [Dissolve](https://web.archive.org/web/20150220000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dissolve]) 2 [Jace's Ingenuity](https://web.archive.org/web/20150220000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Jace]+[Ingenuity]) 4 [Wild Slash](https://web.archive.org/web/20150220000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Wild]+[Slash]) 3 [Glare of Heresy](https://web.archive.org/web/20150220000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Glare]+[of]+[Heresy]) 
-
-##### Rare (29)
-
-4 [Flooded Strand](https://web.archive.org/web/20150220000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Flooded]+[Strand]) 4 [Temple of Enlightenment](https://web.archive.org/web/20150220000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Temple]+[of]+[Enlightenment]) 4 [Temple of Epiphany](https://web.archive.org/web/20150220000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Temple]+[of]+[Epiphany]) 3 [Anger of the Gods](https://web.archive.org/web/20150220000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Anger]+[of]+[the]+[Gods]) 3 [Dig Through Time](https://web.archive.org/web/20150220000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dig]+[Through]+[Time]) 3 [End Hostilities](https://web.archive.org/web/20150220000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[End]+[Hostilities]) 3 [Mastery of the Unseen](https://web.archive.org/web/20150220000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mastery]+[of]+[the]+[Unseen]) 2 [Fated Retribution](https://web.archive.org/web/20150220000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Fated]+[Retribution]) 1 [Monastery Siege](https://web.archive.org/web/20150220000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Monastery]+[Siege]) 2 [Prognostic Sphinx](https://web.archive.org/web/20150220000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Prognostic]+[Sphinx]) 
-
-##### Mythic (1)
-
-1 [Narset, Enlightened Master](https://web.archive.org/web/20150220000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Narset,]+[Enlightened]+[Master]) 
-
-75 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Flooded+Strand) 
-
-[Deal Another Hand](https://web.archive.org/web/20150220000000/http://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Temple+of+Epiphany)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=End+Hostilities)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Anger+of+the+Gods)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=End+Hostilities)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Disdainful+Stroke)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Temple+of+Enlightenment)
+<section class="archive-deck" data-deck id="duhaiminations_jeskai_control">
+<h2>DUHAIMINATION's Jeskai Control</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Sorcery (9)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Anger]+[of]+[the]+[Gods]">Anger of the Gods</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Divination]">Divination</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[End]+[Hostilities]">End Hostilities</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (19)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dig]+[Through]+[Time]">Dig Through Time</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Disdainful]+[Stroke]">Disdainful Stroke</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dissolve]">Dissolve</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Jace]+[Ingenuity]">Jace's Ingenuity</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Lightning]+[Strike]">Lightning Strike</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Negate]">Negate</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Nullify]">Nullify</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Wild]+[Slash]">Wild Slash</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (5)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Banishing]+[Light]">Banishing Light</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mastery]+[of]+[the]+[Unseen]">Mastery of the Unseen</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (27)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Flooded]+[Strand]">Flooded Strand</a></li>
+<li data-quantity="5"><span class="archive-deck-quantity">5</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Island]">Island</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mountain]">Mountain</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mystic]+[Monastery]">Mystic Monastery</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Plains]">Plains</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Temple]+[of]+[Enlightenment]">Temple of Enlightenment</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Temple]+[of]+[Epiphany]">Temple of Epiphany</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (15)</h3>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Negate]">Negate</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Wild]+[Slash]">Wild Slash</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Erase]">Erase</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Fated]+[Retribution]">Fated Retribution</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Glare]+[of]+[Heresy]">Glare of Heresy</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Monastery]+[Siege]">Monastery Siege</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Narset,]+[Enlightened]+[Master]">Narset, Enlightened Master</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Prognostic]+[Sphinx]">Prognostic Sphinx</a></li>
+</ul>
+</div>
+</div>
+</div>
+</section>

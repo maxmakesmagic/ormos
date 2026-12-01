@@ -87,17 +87,54 @@ All this week we're featuring recent successful decks from **Magic Online**. Tod
 
 If you'd like to compete in a Daily Event as well, [download **Magic Online** today](https://web.archive.org/web/20140218004330/http://www.wizards.com/magic/digital/magiconline.aspx?x=mtg/digital/magiconline/download)! 
 
-Mazza's Infect 
-
-Pauper – 4–0, Magic Online Pauper Daily, December 18
-
-[![View a sample hand of this deck](https://i.ormos.uk/b4/b1/b4b1cd4db83413dd60cb392a5774d1cb699cdbad1c855057956f91e70ab413bc.png)](https://web.archive.org/web/20130105061327/http://www.wizards.com/magic/samplehand.asp?x=mtg/daily/deck/1135&decknum=1) 
-
-[![Download a .dek file for use in Magic Online](https://i.ormos.uk/7d/67/7d67a37edff07800cb466fa53a1880fe4f5a9f5af21d4a85210e22956ee20ec0.png)](https://web.archive.org/web/20121228000000/http://www.wizards.com/magic/mtgdailydeck1135x1.dek?x=mtg/daily/deck/1135&decknum=1) 
-
-  
- 
-
-<table>&#10;          <tbody><tr>&#10;            <td colspan="2">&#10;              <p>Main Deck</p>&#10;              <p>60 cards&#10;									</p>&#10;            </td>&#10;            <td>&#10;          </td></tr>&#10;          <tr>&#10;            <td>18 &#10;&#10;		<a>Forest</a><br><hr>18 lands<br><br>4 &#10;&#10;		<a>Blight Mamba</a><br>3 &#10;&#10;		<a>Cystbearer</a><br>4 &#10;&#10;		<a>Glistener Elf</a><br>4 &#10;&#10;		<a>Ichorclaw Myr</a><br><hr>15 creatures<br><br></td>&#10;            <td>3 &#10;&#10;		<a>Apostle's Blessing</a><br>3 &#10;&#10;		<a>Gitaxian Probe</a><br>4 &#10;&#10;		<a>Groundswell</a><br>4 &#10;&#10;		<a>Invigorate</a><br>4 &#10;&#10;		<a>Mutagenic Growth</a><br>1 &#10;&#10;		<a>Predator's Strike</a><br>4 &#10;&#10;		<a>Rancor</a><br>4 &#10;&#10;		<a>Vines of Vastwood</a><br><hr>27 other spells<br><br><div><b><i>Sideboard</i></b></div>4 &#10;&#10;		<a>Fog</a><br>4 &#10;&#10;		<a>Hornet Sting</a><br>4 &#10;&#10;		<a>Nature's Claim</a><br>3 &#10;&#10;		<a>Ranger's Guile</a><br><hr>15 sideboard cards<br><br></td>&#10;            <td>&#10;              <div>&#10;                &#10;              </div>&#10;            </td>&#10;          </tr>&#10;        </tbody></table>
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&multiverseid=10100000&type=card)
+<section class="archive-deck" data-deck>
+<h2>Mazza's Infect</h2>
+<p class="archive-deck-subtitle">Pauper – 4–0, Magic Online Pauper Daily, December 18</p>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>18 lands</h4>
+<ul>
+<li data-quantity="18"><span class="archive-deck-quantity">18</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Forest">Forest</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>15 creatures</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Blight+Mamba">Blight Mamba</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Cystbearer">Cystbearer</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Glistener+Elf">Glistener Elf</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Ichorclaw+Myr">Ichorclaw Myr</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>27 other spells</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Apostle%27s+Blessing">Apostle's Blessing</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Gitaxian+Probe">Gitaxian Probe</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Groundswell">Groundswell</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Invigorate">Invigorate</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Mutagenic+Growth">Mutagenic Growth</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Predator%27s+Strike">Predator's Strike</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Rancor">Rancor</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Vines+of+Vastwood">Vines of Vastwood</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (15)</h3>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Fog">Fog</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Hornet+Sting">Hornet Sting</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Nature%27s+Claim">Nature's Claim</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Ranger%27s+Guile">Ranger's Guile</a></li>
+</ul>
+</div>
+</div>
+</div>
+<p><a href="http://www.wizards.com/magic/mtgdailydeck1135x1.dek?x=mtg/daily/deck/1135&amp;decknum=1">Download Magic Online deck</a></p>
+</section>

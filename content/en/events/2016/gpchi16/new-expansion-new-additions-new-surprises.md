@@ -111,117 +111,69 @@ A lesser-known secret is that Legacy enthusiasts often scour Commander releases 
 
 The "partner" mechanic doesn't work in Legacy because we don't play with a Commander, much less two Commanders. However, [Vial Smasher the Fierce](https://web.archive.org/web/20161126000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vial+Smasher+the+Fierce) is good enough to play on his own, as displayed by Yozo, who went 5-0 at a Competitive Legacy Constructed League on *Magic* Online just yesterday evening!
 
-#### Yozo's Grixis Delver
-
-##### 
-
- ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (14)
-
-4 [Delver of Secrets](https://web.archive.org/web/20161126000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDelver%5D+%5Bof%5D+%5BSecrets%5D) 2 [Gurmag Angler](https://web.archive.org/web/20161126000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGurmag%5D+%5BAngler%5D) 4 [Monastery Swiftspear](https://web.archive.org/web/20161126000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMonastery%5D+%5BSwiftspear%5D) 2 [Vial Smasher the Fierce](https://web.archive.org/web/20161126000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVial%5D+%5BSmasher%5D+%5Bthe%5D+%5BFierce%5D) 2 [Young Pyromancer](https://web.archive.org/web/20161126000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BYoung%5D+%5BPyromancer%5D) 
-
-##### Sorcery (11)
-
-3 [Chain Lightning](https://web.archive.org/web/20161126000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChain%5D+%5BLightning%5D) 4 [Gitaxian Probe](https://web.archive.org/web/20161126000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGitaxian%5D+%5BProbe%5D) 4 [Ponder](https://web.archive.org/web/20161126000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPonder%5D) 
-
-##### Instant (18)
-
-4 [Brainstorm](https://web.archive.org/web/20161126000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrainstorm%5D) 4 [Daze](https://web.archive.org/web/20161126000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDaze%5D) 2 [Fireblast](https://web.archive.org/web/20161126000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFireblast%5D) 4 [Force of Will](https://web.archive.org/web/20161126000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForce%5D+%5Bof%5D+%5BWill%5D) 4 [Lightning Bolt](https://web.archive.org/web/20161126000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLightning%5D+%5BBolt%5D) 
-
-##### Land (17)
-
-2 [Badlands](https://web.archive.org/web/20161126000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBadlands%5D) 4 [Bloodstained Mire](https://web.archive.org/web/20161126000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBloodstained%5D+%5BMire%5D) 4 [Polluted Delta](https://web.archive.org/web/20161126000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPolluted%5D+%5BDelta%5D) 1 [Scalding Tarn](https://web.archive.org/web/20161126000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScalding%5D+%5BTarn%5D) 2 [Underground Sea](https://web.archive.org/web/20161126000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUnderground%5D+%5BSea%5D) 4 [Volcanic Island](https://web.archive.org/web/20161126000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVolcanic%5D+%5BIsland%5D) 
-
-60 Cards 
-
-##### Sideboard (15)
-
-2 [Flusterstorm](https://web.archive.org/web/20161126000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlusterstorm%5D) 3 [Price of Progress](https://web.archive.org/web/20161126000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPrice%5D+%5Bof%5D+%5BProgress%5D) 1 [Pyroblast](https://web.archive.org/web/20161126000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPyroblast%5D) 1 [Red Elemental Blast](https://web.archive.org/web/20161126000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRed%5D+%5BElemental%5D+%5BBlast%5D) 3 [Smash to Smithereens](https://web.archive.org/web/20161126000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSmash%5D+%5Bto%5D+%5BSmithereens%5D) 2 [Sulfuric Vortex](https://web.archive.org/web/20161126000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSulfuric%5D+%5BVortex%5D) 3 [Surgical Extraction](https://web.archive.org/web/20161126000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSurgical%5D+%5BExtraction%5D) 
-
-##### Blue (26)
-
-4 [Delver of Secrets](https://web.archive.org/web/20161126000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDelver%5D+%5Bof%5D+%5BSecrets%5D) 4 [Gitaxian Probe](https://web.archive.org/web/20161126000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGitaxian%5D+%5BProbe%5D) 4 [Ponder](https://web.archive.org/web/20161126000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPonder%5D) 4 [Brainstorm](https://web.archive.org/web/20161126000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrainstorm%5D) 4 [Daze](https://web.archive.org/web/20161126000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDaze%5D) 4 [Force of Will](https://web.archive.org/web/20161126000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForce%5D+%5Bof%5D+%5BWill%5D) 2 [Flusterstorm](https://web.archive.org/web/20161126000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlusterstorm%5D) 
-
-##### Black (5)
-
-2 [Gurmag Angler](https://web.archive.org/web/20161126000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGurmag%5D+%5BAngler%5D) 3 [Surgical Extraction](https://web.archive.org/web/20161126000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSurgical%5D+%5BExtraction%5D) 
-
-##### Red (25)
-
-4 [Monastery Swiftspear](https://web.archive.org/web/20161126000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMonastery%5D+%5BSwiftspear%5D) 2 [Young Pyromancer](https://web.archive.org/web/20161126000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BYoung%5D+%5BPyromancer%5D) 3 [Chain Lightning](https://web.archive.org/web/20161126000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChain%5D+%5BLightning%5D) 2 [Fireblast](https://web.archive.org/web/20161126000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFireblast%5D) 4 [Lightning Bolt](https://web.archive.org/web/20161126000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLightning%5D+%5BBolt%5D) 3 [Price of Progress](https://web.archive.org/web/20161126000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPrice%5D+%5Bof%5D+%5BProgress%5D) 1 [Pyroblast](https://web.archive.org/web/20161126000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPyroblast%5D) 1 [Red Elemental Blast](https://web.archive.org/web/20161126000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRed%5D+%5BElemental%5D+%5BBlast%5D) 3 [Smash to Smithereens](https://web.archive.org/web/20161126000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSmash%5D+%5Bto%5D+%5BSmithereens%5D) 2 [Sulfuric Vortex](https://web.archive.org/web/20161126000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSulfuric%5D+%5BVortex%5D) 
-
-##### Multi colored (2)
-
-2 [Vial Smasher the Fierce](https://web.archive.org/web/20161126000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVial%5D+%5BSmasher%5D+%5Bthe%5D+%5BFierce%5D) 
-
-##### Colorless (17)
-
-2 [Badlands](https://web.archive.org/web/20161126000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBadlands%5D) 4 [Bloodstained Mire](https://web.archive.org/web/20161126000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBloodstained%5D+%5BMire%5D) 4 [Polluted Delta](https://web.archive.org/web/20161126000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPolluted%5D+%5BDelta%5D) 1 [Scalding Tarn](https://web.archive.org/web/20161126000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScalding%5D+%5BTarn%5D) 2 [Underground Sea](https://web.archive.org/web/20161126000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUnderground%5D+%5BSea%5D) 4 [Volcanic Island](https://web.archive.org/web/20161126000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVolcanic%5D+%5BIsland%5D) 
-
-75 Cards 
-
-##### 1 (34)
-
-4 [Delver of Secrets](https://web.archive.org/web/20161126000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDelver%5D+%5Bof%5D+%5BSecrets%5D) 4 [Monastery Swiftspear](https://web.archive.org/web/20161126000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMonastery%5D+%5BSwiftspear%5D) 3 [Chain Lightning](https://web.archive.org/web/20161126000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChain%5D+%5BLightning%5D) 4 [Gitaxian Probe](https://web.archive.org/web/20161126000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGitaxian%5D+%5BProbe%5D) 4 [Ponder](https://web.archive.org/web/20161126000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPonder%5D) 4 [Brainstorm](https://web.archive.org/web/20161126000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrainstorm%5D) 4 [Lightning Bolt](https://web.archive.org/web/20161126000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLightning%5D+%5BBolt%5D) 2 [Flusterstorm](https://web.archive.org/web/20161126000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlusterstorm%5D) 1 [Pyroblast](https://web.archive.org/web/20161126000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPyroblast%5D) 1 [Red Elemental Blast](https://web.archive.org/web/20161126000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRed%5D+%5BElemental%5D+%5BBlast%5D) 3 [Surgical Extraction](https://web.archive.org/web/20161126000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSurgical%5D+%5BExtraction%5D) 
-
-##### 2 (12)
-
-2 [Young Pyromancer](https://web.archive.org/web/20161126000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BYoung%5D+%5BPyromancer%5D) 4 [Daze](https://web.archive.org/web/20161126000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDaze%5D) 3 [Price of Progress](https://web.archive.org/web/20161126000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPrice%5D+%5Bof%5D+%5BProgress%5D) 3 [Smash to Smithereens](https://web.archive.org/web/20161126000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSmash%5D+%5Bto%5D+%5BSmithereens%5D) 
-
-##### 3 (4)
-
-2 [Vial Smasher the Fierce](https://web.archive.org/web/20161126000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVial%5D+%5BSmasher%5D+%5Bthe%5D+%5BFierce%5D) 2 [Sulfuric Vortex](https://web.archive.org/web/20161126000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSulfuric%5D+%5BVortex%5D) 
-
-##### 5 (4)
-
-4 [Force of Will](https://web.archive.org/web/20161126000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForce%5D+%5Bof%5D+%5BWill%5D) 
-
-##### 6 (2)
-
-2 [Fireblast](https://web.archive.org/web/20161126000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFireblast%5D) 
-
-##### 7 (2)
-
-2 [Gurmag Angler](https://web.archive.org/web/20161126000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGurmag%5D+%5BAngler%5D) 
-
-58 Cards 
-
-##### Common (29)
-
-4 [Delver of Secrets](https://web.archive.org/web/20161126000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDelver%5D+%5Bof%5D+%5BSecrets%5D) 2 [Gurmag Angler](https://web.archive.org/web/20161126000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGurmag%5D+%5BAngler%5D) 3 [Chain Lightning](https://web.archive.org/web/20161126000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChain%5D+%5BLightning%5D) 4 [Gitaxian Probe](https://web.archive.org/web/20161126000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGitaxian%5D+%5BProbe%5D) 4 [Ponder](https://web.archive.org/web/20161126000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPonder%5D) 4 [Brainstorm](https://web.archive.org/web/20161126000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrainstorm%5D) 4 [Daze](https://web.archive.org/web/20161126000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDaze%5D) 1 [Pyroblast](https://web.archive.org/web/20161126000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPyroblast%5D) 3 [Smash to Smithereens](https://web.archive.org/web/20161126000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSmash%5D+%5Bto%5D+%5BSmithereens%5D) 
-
-##### Uncommon (16)
-
-4 [Monastery Swiftspear](https://web.archive.org/web/20161126000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMonastery%5D+%5BSwiftspear%5D) 2 [Young Pyromancer](https://web.archive.org/web/20161126000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BYoung%5D+%5BPyromancer%5D) 2 [Fireblast](https://web.archive.org/web/20161126000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFireblast%5D) 4 [Lightning Bolt](https://web.archive.org/web/20161126000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLightning%5D+%5BBolt%5D) 3 [Price of Progress](https://web.archive.org/web/20161126000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPrice%5D+%5Bof%5D+%5BProgress%5D) 1 [Red Elemental Blast](https://web.archive.org/web/20161126000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRed%5D+%5BElemental%5D+%5BBlast%5D) 
-
-##### Rare (19)
-
-4 [Force of Will](https://web.archive.org/web/20161126000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForce%5D+%5Bof%5D+%5BWill%5D) 2 [Badlands](https://web.archive.org/web/20161126000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBadlands%5D) 2 [Underground Sea](https://web.archive.org/web/20161126000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUnderground%5D+%5BSea%5D) 4 [Volcanic Island](https://web.archive.org/web/20161126000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVolcanic%5D+%5BIsland%5D) 2 [Flusterstorm](https://web.archive.org/web/20161126000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlusterstorm%5D) 2 [Sulfuric Vortex](https://web.archive.org/web/20161126000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSulfuric%5D+%5BVortex%5D) 3 [Surgical Extraction](https://web.archive.org/web/20161126000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSurgical%5D+%5BExtraction%5D) 
-
-##### Mythic (11)
-
-2 [Vial Smasher the Fierce](https://web.archive.org/web/20161126000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVial%5D+%5BSmasher%5D+%5Bthe%5D+%5BFierce%5D) 4 [Bloodstained Mire](https://web.archive.org/web/20161126000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBloodstained%5D+%5BMire%5D) 4 [Polluted Delta](https://web.archive.org/web/20161126000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPolluted%5D+%5BDelta%5D) 1 [Scalding Tarn](https://web.archive.org/web/20161126000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScalding%5D+%5BTarn%5D) 
-
-75 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Delver+of+Secrets)
-
-[Deal Another Hand](https://web.archive.org/web/20161126000000/https://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Chain+Lightning)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Chain+Lightning)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Brainstorm)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Ponder)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Brainstorm)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Delver+of+Secrets)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Force+of+Will)
-
-a:26:{i:0;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Delver of Secrets";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Gurmag Angler";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Monastery Swiftspear";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:23:"Vial Smasher the Fierce";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Young Pyromancer";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Chain Lightning";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Gitaxian Probe";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Ponder";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Brainstorm";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:4:"Daze";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Fireblast";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Force of Will";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Lightning Bolt";s:22:"field\_card\_image\_front";a:0:{}}}i:13;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Badlands";s:22:"field\_card\_image\_front";a:0:{}}}i:14;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Bloodstained Mire";s:22:"field\_card\_image\_front";a:0:{}}}i:15;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Polluted Delta";s:22:"field\_card\_image\_front";a:0:{}}}i:16;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Scalding Tarn";s:22:"field\_card\_image\_front";a:0:{}}}i:17;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Underground Sea";s:22:"field\_card\_image\_front";a:0:{}}}i:18;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Volcanic Island";s:22:"field\_card\_image\_front";a:0:{}}}i:19;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Flusterstorm";s:22:"field\_card\_image\_front";a:0:{}}}i:20;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Price of Progress";s:22:"field\_card\_image\_front";a:0:{}}}i:21;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Pyroblast";s:22:"field\_card\_image\_front";a:0:{}}}i:22;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Red Elemental Blast";s:22:"field\_card\_image\_front";a:0:{}}}i:23;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Smash to Smithereens";s:22:"field\_card\_image\_front";a:0:{}}}i:24;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Sulfuric Vortex";s:22:"field\_card\_image\_front";a:0:{}}}i:25;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Surgical Extraction";s:22:"field\_card\_image\_front";a:0:{}}}} 
+<section class="archive-deck" data-deck id="yozos_grixis_delver">
+<h2>Yozo's Grixis Delver</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (14)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDelver%5D+%5Bof%5D+%5BSecrets%5D">Delver of Secrets</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGurmag%5D+%5BAngler%5D">Gurmag Angler</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMonastery%5D+%5BSwiftspear%5D">Monastery Swiftspear</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVial%5D+%5BSmasher%5D+%5Bthe%5D+%5BFierce%5D">Vial Smasher the Fierce</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BYoung%5D+%5BPyromancer%5D">Young Pyromancer</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (11)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChain%5D+%5BLightning%5D">Chain Lightning</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGitaxian%5D+%5BProbe%5D">Gitaxian Probe</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPonder%5D">Ponder</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (18)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrainstorm%5D">Brainstorm</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDaze%5D">Daze</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFireblast%5D">Fireblast</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForce%5D+%5Bof%5D+%5BWill%5D">Force of Will</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLightning%5D+%5BBolt%5D">Lightning Bolt</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (17)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBadlands%5D">Badlands</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBloodstained%5D+%5BMire%5D">Bloodstained Mire</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPolluted%5D+%5BDelta%5D">Polluted Delta</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScalding%5D+%5BTarn%5D">Scalding Tarn</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUnderground%5D+%5BSea%5D">Underground Sea</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVolcanic%5D+%5BIsland%5D">Volcanic Island</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (15)</h3>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlusterstorm%5D">Flusterstorm</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPrice%5D+%5Bof%5D+%5BProgress%5D">Price of Progress</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPyroblast%5D">Pyroblast</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRed%5D+%5BElemental%5D+%5BBlast%5D">Red Elemental Blast</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSmash%5D+%5Bto%5D+%5BSmithereens%5D">Smash to Smithereens</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSulfuric%5D+%5BVortex%5D">Sulfuric Vortex</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSurgical%5D+%5BExtraction%5D">Surgical Extraction</a></li>
+</ul>
+</div>
+</div>
+</div>
+</section>
 
 Since the Goblin Berserker only cares about what the card's converted mana cost is and not how much mana you actually paid for it, this actually means that you're dealing 5 damage to your opponent for casting manaless [Force of Will](https://web.archive.org/web/20161126000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Force+of+Will)s, 7 damage to your opponent for delving out [Gurmag Angler](https://web.archive.org/web/20161126000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gurmag+Angler)s and doling out 10 damage with a single [Fireblast](https://web.archive.org/web/20161126000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fireblast)!
 

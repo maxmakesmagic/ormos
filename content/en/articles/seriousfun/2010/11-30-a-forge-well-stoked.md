@@ -176,18 +176,43 @@ The first in imprint highlight is an epic piece of equipment: Strata Scythe. If 
 
 The most obvious way to leverage the Scythe is to just dump it into any deck based around just one color, preferably a color that wants to make creatures bigger. And we all know what big creatures are good for: attacking. Since we're being a little sentimental let's try another throwback theme that works with creatures who want to attack: shadow.
 
-Shadow Strikers 
-
-[![View a sample hand of this deck](https://i.ormos.uk/b4/b1/b4b1cd4db83413dd60cb392a5774d1cb699cdbad1c855057956f91e70ab413bc.png)](https://web.archive.org/web/20101130000000/http://www.wizards.com/magic/samplehand.asp?x=mtg/daily/sf/119&decknum=1) 
-
-[![Download a .dek file for use in Magic Online](https://i.ormos.uk/7d/67/7d67a37edff07800cb466fa53a1880fe4f5a9f5af21d4a85210e22956ee20ec0.png)](https://web.archive.org/web/20101130000000/http://www.wizards.com/magic/mtgdailysf119x1.dek?x=mtg/daily/sf/119&decknum=1) 
-
-  
- 
-
-<table>&#10;          <tbody><tr>&#10;            <td colspan="2">&#10;              <p>Main Deck</p>&#10;              <p>60 cards&#10;									</p>&#10;            </td>&#10;            <td>&#10;          </td></tr>&#10;          <tr>&#10;            <td>2 &#10;&#10;		<a>Cabal Coffers</a><br>22 &#10;&#10;		<a>Swamp</a><br><hr>24 lands<br><br>4 &#10;&#10;		<a>Dauthi Horror</a><br>4 &#10;&#10;		<a>Dauthi Marauder</a><br>4 &#10;&#10;		<a>Dauthi Mercenary</a><br>4 &#10;&#10;		<a>Dauthi Slayer</a><br>4 &#10;&#10;		<a>Dauthi Warlord</a><br>4 &#10;&#10;		<a>Nether Traitor</a><br>4 &#10;&#10;		<a>Trespasser il-Vec</a><br><hr>28 creatures<br><br></td>&#10;            <td>4 &#10;&#10;		<a>Attrition</a><br>4 &#10;&#10;		<a>Strata Scythe</a><br><hr>8 other spells<br><br></td>&#10;            <td>&#10;              <div>&#10;                &#10;              </div>&#10;            </td>&#10;          </tr>&#10;        </tbody></table>
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&multiverseid=10100000&type=card) 
+<section class="archive-deck" data-deck>
+<h2>Shadow Strikers</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>24 lands</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Cabal+Coffers">Cabal Coffers</a></li>
+<li data-quantity="22"><span class="archive-deck-quantity">22</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Swamp">Swamp</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>28 creatures</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Dauthi+Horror">Dauthi Horror</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Dauthi+Marauder">Dauthi Marauder</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Dauthi+Mercenary">Dauthi Mercenary</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Dauthi+Slayer">Dauthi Slayer</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Dauthi+Warlord">Dauthi Warlord</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Nether+Traitor">Nether Traitor</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Trespasser+il-Vec">Trespasser il-Vec</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>8 other spells</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Attrition">Attrition</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Strata+Scythe">Strata Scythe</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+<p><a href="http://www.wizards.com/magic/mtgdailysf119x1.dek?x=mtg/daily/sf/119&amp;decknum=1">Download Magic Online deck</a></p>
+</section>
 
   
  
@@ -210,18 +235,42 @@ Wait, wait. Shadow creatures and Strata Scythe certainly get the damage through,
 
 Forest to the rescue!
 
-SuperForest 
-
-[![View a sample hand of this deck](https://i.ormos.uk/b4/b1/b4b1cd4db83413dd60cb392a5774d1cb699cdbad1c855057956f91e70ab413bc.png)](https://web.archive.org/web/20101130000000/http://www.wizards.com/magic/samplehand.asp?x=mtg/daily/sf/119&decknum=2) 
-
-[![Download a .dek file for use in Magic Online](https://i.ormos.uk/7d/67/7d67a37edff07800cb466fa53a1880fe4f5a9f5af21d4a85210e22956ee20ec0.png)](https://web.archive.org/web/20101130000000/http://www.wizards.com/magic/mtgdailysf119x2.dek?x=mtg/daily/sf/119&decknum=2) 
-
-  
- 
-
-<table>&#10;          <tbody><tr>&#10;            <td colspan="2">&#10;              <p>Main Deck</p>&#10;              <p>60 cards&#10;									</p>&#10;            </td>&#10;            <td>&#10;          </td></tr>&#10;          <tr>&#10;            <td>28 &#10;&#10;		<a>Forest</a><br><hr>28 lands<br><br>4 &#10;&#10;		<a>Elvish Pioneer</a><br>3 &#10;&#10;		<a>Primeval Titan</a><br>3 &#10;&#10;		<a>Rampaging Baloths</a><br>3 &#10;&#10;		<a>Veteran Explorer</a><br>4 &#10;&#10;		<a>Yavimaya Elder</a><br><hr>17 creatures<br><br></td>&#10;            <td>4 &#10;&#10;		<a>Cultivate</a><br>3 &#10;&#10;		<a>Genesis Wave</a><br>4 &#10;&#10;		<a>Kodama's Reach</a><br>4 &#10;&#10;		<a>Strata Scythe</a><br><hr>15 other spells<br><br></td>&#10;            <td>&#10;              <div>&#10;                &#10;              </div>&#10;            </td>&#10;          </tr>&#10;        </tbody></table>
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&multiverseid=10100000&type=card) 
+<section class="archive-deck" data-deck>
+<h2>SuperForest</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>28 lands</h4>
+<ul>
+<li data-quantity="28"><span class="archive-deck-quantity">28</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Forest">Forest</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>17 creatures</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Elvish+Pioneer">Elvish Pioneer</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Primeval+Titan">Primeval Titan</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Rampaging+Baloths">Rampaging Baloths</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Veteran+Explorer">Veteran Explorer</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Yavimaya+Elder">Yavimaya Elder</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>15 other spells</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Cultivate">Cultivate</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Genesis+Wave">Genesis Wave</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Kodama%27s+Reach">Kodama's Reach</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Strata+Scythe">Strata Scythe</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+<p><a href="http://www.wizards.com/magic/mtgdailysf119x2.dek?x=mtg/daily/sf/119&amp;decknum=2">Download Magic Online deck</a></p>
+</section>
 
   
  
@@ -250,18 +299,49 @@ Clone Shell gets a bad rap. What if you don't have a creature in the top four ca
 
 What if I said we already solved this issue? Remember the Quest for Ula's Temple deck we put together before U.S. Nationals?
 
-A Super-Soaker 2 Adventure 
-
-[![View a sample hand of this deck](https://i.ormos.uk/b4/b1/b4b1cd4db83413dd60cb392a5774d1cb699cdbad1c855057956f91e70ab413bc.png)](https://web.archive.org/web/20101130000000/http://www.wizards.com/magic/samplehand.asp?x=mtg/daily/sf/119&decknum=3) 
-
-[![Download a .dek file for use in Magic Online](https://i.ormos.uk/7d/67/7d67a37edff07800cb466fa53a1880fe4f5a9f5af21d4a85210e22956ee20ec0.png)](https://web.archive.org/web/20101130000000/http://www.wizards.com/magic/mtgdailysf119x3.dek?x=mtg/daily/sf/119&decknum=3) 
-
-  
- 
-
-<table>&#10;          <tbody><tr>&#10;            <td colspan="2">&#10;              <p>Main Deck</p>&#10;              <p>60 cards&#10;									</p>&#10;            </td>&#10;            <td>&#10;          </td></tr>&#10;          <tr>&#10;            <td>4 &#10;&#10;		<a>Drowned Catacomb</a><br>4 &#10;&#10;		<a>Halimar Depths</a><br>13 &#10;&#10;		<a>Island</a><br>2 &#10;&#10;		<a>Swamp</a><br><hr>23 lands<br><br>2 &#10;&#10;		<a>Aethersnipe</a><br>3 &#10;&#10;		<a>Augury Owl</a><br>3 &#10;&#10;		<a>Deep-Sea Kraken</a><br>4 &#10;&#10;		<a>Inkwell Leviathan</a><br>4 &#10;&#10;		<a>Mulldrifter</a><br>4 &#10;&#10;		<a>Stormtide Leviathan</a><br>2 &#10;&#10;		<a>Wrexial, the Risen Deep</a><br><hr>22 creatures<br><br></td>&#10;            <td>4 &#10;&#10;		<a>Brainstorm</a><br>1 &#10;&#10;		<a>Crystal Ball</a><br>2 &#10;&#10;		<a>Oversold Cemetery</a><br>1 &#10;&#10;		<a>Paradox Haze</a><br>3 &#10;&#10;		<a>Preordain</a><br>4 &#10;&#10;		<a>Quest for Ula's Temple</a><br><hr>15 other spells<br><br></td>&#10;            <td>&#10;              <div>&#10;                &#10;              </div>&#10;            </td>&#10;          </tr>&#10;        </tbody></table>
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&multiverseid=10100000&type=card) 
+<section class="archive-deck" data-deck>
+<h2>A Super-Soaker 2 Adventure</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>23 lands</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Drowned+Catacomb">Drowned Catacomb</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Halimar+Depths">Halimar Depths</a></li>
+<li data-quantity="13"><span class="archive-deck-quantity">13</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Island">Island</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Swamp">Swamp</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>22 creatures</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Aethersnipe">Aethersnipe</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Augury+Owl">Augury Owl</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Deep-Sea+Kraken">Deep-Sea Kraken</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Inkwell+Leviathan">Inkwell Leviathan</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Mulldrifter">Mulldrifter</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Stormtide+Leviathan">Stormtide Leviathan</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Wrexial%2C+the+Risen+Deep">Wrexial, the Risen Deep</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>15 other spells</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Brainstorm">Brainstorm</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Crystal+Ball">Crystal Ball</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Oversold+Cemetery">Oversold Cemetery</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Paradox+Haze">Paradox Haze</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Preordain">Preordain</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Quest+for+Ula%27s+Temple">Quest for Ula's Temple</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+<p><a href="http://www.wizards.com/magic/mtgdailysf119x3.dek?x=mtg/daily/sf/119&amp;decknum=3">Download Magic Online deck</a></p>
+</section>
 
   
  
@@ -276,18 +356,50 @@ This little deck is a surprising source of consistency in multiplayer games. But
 
 But since I'm already stacking the top few cards of my deck, thanks to Brainstorm and Crystal Ball, Clone Shell is another way to take advantage of it. And if I'm changing the deck, I think there's room for a few other surprises along the way too.
 
-A Super-Soaker 3 Adventure 
-
-[![View a sample hand of this deck](https://i.ormos.uk/b4/b1/b4b1cd4db83413dd60cb392a5774d1cb699cdbad1c855057956f91e70ab413bc.png)](https://web.archive.org/web/20101130000000/http://www.wizards.com/magic/samplehand.asp?x=mtg/daily/sf/119&decknum=4) 
-
-[![Download a .dek file for use in Magic Online](https://i.ormos.uk/7d/67/7d67a37edff07800cb466fa53a1880fe4f5a9f5af21d4a85210e22956ee20ec0.png)](https://web.archive.org/web/20101130000000/http://www.wizards.com/magic/mtgdailysf119x4.dek?x=mtg/daily/sf/119&decknum=4) 
-
-  
- 
-
-<table>&#10;          <tbody><tr>&#10;            <td colspan="2">&#10;              <p>Main Deck</p>&#10;              <p>60 cards&#10;									</p>&#10;            </td>&#10;            <td>&#10;          </td></tr>&#10;          <tr>&#10;            <td>4 &#10;&#10;		<a>Drowned Catacomb</a><br>4 &#10;&#10;		<a>Halimar Depths</a><br>13 &#10;&#10;		<a>Island</a><br>2 &#10;&#10;		<a>Swamp</a><br><hr>23 lands<br><br>2 &#10;&#10;		<a>Aethersnipe</a><br>3 &#10;&#10;		<a>Augury Owl</a><br>3 &#10;&#10;		<a>Clone Shell</a><br>4 &#10;&#10;		<a>Inkwell Leviathan</a><br>2 &#10;&#10;		<a>Mulldrifter</a><br>4 &#10;&#10;		<a>Stormtide Leviathan</a><br>2 &#10;&#10;		<a>Wrexial, the Risen Deep</a><br><hr>20 creatures<br><br></td>&#10;            <td>4 &#10;&#10;		<a>Brainstorm</a><br>2 &#10;&#10;		<a>Crystal Ball</a><br>2 &#10;&#10;		<a>Culling Dais</a><br>1 &#10;&#10;		<a>Mimic Vat</a><br>2 &#10;&#10;		<a>Oversold Cemetery</a><br>2 &#10;&#10;		<a>Propaganda</a><br>4 &#10;&#10;		<a>Quest for Ula's Temple</a><br><hr>17 other spells<br><br></td>&#10;            <td>&#10;              <div>&#10;                &#10;              </div>&#10;            </td>&#10;          </tr>&#10;        </tbody></table>
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&multiverseid=10100000&type=card) 
+<section class="archive-deck" data-deck>
+<h2>A Super-Soaker 3 Adventure</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>23 lands</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Drowned+Catacomb">Drowned Catacomb</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Halimar+Depths">Halimar Depths</a></li>
+<li data-quantity="13"><span class="archive-deck-quantity">13</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Island">Island</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Swamp">Swamp</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>20 creatures</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Aethersnipe">Aethersnipe</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Augury+Owl">Augury Owl</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Clone+Shell">Clone Shell</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Inkwell+Leviathan">Inkwell Leviathan</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Mulldrifter">Mulldrifter</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Stormtide+Leviathan">Stormtide Leviathan</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Wrexial%2C+the+Risen+Deep">Wrexial, the Risen Deep</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>17 other spells</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Brainstorm">Brainstorm</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Crystal+Ball">Crystal Ball</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Culling+Dais">Culling Dais</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Mimic+Vat">Mimic Vat</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Oversold+Cemetery">Oversold Cemetery</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Propaganda">Propaganda</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Quest+for+Ula%27s+Temple">Quest for Ula's Temple</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+<p><a href="http://www.wizards.com/magic/mtgdailysf119x4.dek?x=mtg/daily/sf/119&amp;decknum=4">Download Magic Online deck</a></p>
+</section>
 
   
  
@@ -306,18 +418,47 @@ And if I suspect right, resident combo constructor Jacob Van Lunen will have som
 
 While we're looking at things that have already been done I'd like to break my promise and go back to Soul Foundry because I'd also like to combine it with the recent *Zendikar* and *Worldwake* creature type Ally. What can this imprint-carrying artifact do?
 
-Copy-Paste 
-
-[![View a sample hand of this deck](https://i.ormos.uk/b4/b1/b4b1cd4db83413dd60cb392a5774d1cb699cdbad1c855057956f91e70ab413bc.png)](https://web.archive.org/web/20101130000000/http://www.wizards.com/magic/samplehand.asp?x=mtg/daily/sf/119&decknum=5) 
-
-[![Download a .dek file for use in Magic Online](https://i.ormos.uk/7d/67/7d67a37edff07800cb466fa53a1880fe4f5a9f5af21d4a85210e22956ee20ec0.png)](https://web.archive.org/web/20101130000000/http://www.wizards.com/magic/mtgdailysf119x5.dek?x=mtg/daily/sf/119&decknum=5) 
-
-  
- 
-
-<table>&#10;          <tbody><tr>&#10;            <td colspan="2">&#10;              <p>Main Deck</p>&#10;              <p>60 cards&#10;									</p>&#10;            </td>&#10;            <td>&#10;          </td></tr>&#10;          <tr>&#10;            <td>4 &#10;&#10;		<a>Breeding Pool</a><br>10 &#10;&#10;		<a>Forest</a><br>6 &#10;&#10;		<a>Island</a><br>2 &#10;&#10;		<a>Oran-Rief, the Vastwood</a><br>4 &#10;&#10;		<a>Simic Growth Chamber</a><br><hr>26 lands<br><br>4 &#10;&#10;		<a>Graypelt Hunter</a><br>3 &#10;&#10;		<a>Harabaz Druid</a><br>3 &#10;&#10;		<a>Jwari Shapeshifter</a><br>4 &#10;&#10;		<a>Oran-Rief Survivalist</a><br>3 &#10;&#10;		<a>Sea Gate Loremaster</a><br>3 &#10;&#10;		<a>Turntimber Ranger</a><br>4 &#10;&#10;		<a>Umara Raptor</a><br><hr>24 creatures<br><br></td>&#10;            <td>4 &#10;&#10;		<a>Deep Analysis</a><br>2 &#10;&#10;		<a>Mimic Vat</a><br>4 &#10;&#10;		<a>Soul Foundry</a><br><hr>10 other spells<br><br></td>&#10;            <td>&#10;              <div>&#10;                &#10;              </div>&#10;            </td>&#10;          </tr>&#10;        </tbody></table>
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&multiverseid=10100000&type=card) 
+<section class="archive-deck" data-deck>
+<h2>Copy-Paste</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>26 lands</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Breeding+Pool">Breeding Pool</a></li>
+<li data-quantity="10"><span class="archive-deck-quantity">10</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Forest">Forest</a></li>
+<li data-quantity="6"><span class="archive-deck-quantity">6</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Island">Island</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Oran-Rief%2C+the+Vastwood">Oran-Rief, the Vastwood</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Simic+Growth+Chamber">Simic Growth Chamber</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>24 creatures</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Graypelt+Hunter">Graypelt Hunter</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Harabaz+Druid">Harabaz Druid</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Jwari+Shapeshifter">Jwari Shapeshifter</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Oran-Rief+Survivalist">Oran-Rief Survivalist</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Sea+Gate+Loremaster">Sea Gate Loremaster</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Turntimber+Ranger">Turntimber Ranger</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Umara+Raptor">Umara Raptor</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>10 other spells</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Deep+Analysis">Deep Analysis</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Mimic+Vat">Mimic Vat</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Soul+Foundry">Soul Foundry</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+<p><a href="http://www.wizards.com/magic/mtgdailysf119x5.dek?x=mtg/daily/sf/119&amp;decknum=5">Download Magic Online deck</a></p>
+</section>
 
   
  

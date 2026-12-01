@@ -129,117 +129,343 @@ render_recovery:
 ---
 *Thanks to Makoto Oobayashi for the decklists.* 
 
-Kenichirou Okita 
+<section class="archive-deck" data-deck>
+<h2>Kenichirou Okita</h2>
+<p class="archive-deck-subtitle">1st Place - Japan - Fukuoka-ken, Fukuoka-shi - 6/29</p>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>24 lands</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Ghitu+Encampment">Ghitu Encampment</a></li>
+<li data-quantity="16"><span class="archive-deck-quantity">16</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Mountain">Mountain</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Mutavault">Mutavault</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>12 creatures</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Keldon+Marauders">Keldon Marauders</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Mogg+Fanatic">Mogg Fanatic</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Tattermunge+Maniac">Tattermunge Maniac</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>24 other spells</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Flame+Javelin">Flame Javelin</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Incinerate">Incinerate</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Lash+Out">Lash Out</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Rift+Bolt">Rift Bolt</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Shard+Volley">Shard Volley</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Sulfurous+Blast">Sulfurous Blast</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (15)</h3>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Avalanche+Riders">Avalanche Riders</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Magus+of+the+Moon">Magus of the Moon</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Molten+Disaster">Molten Disaster</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Razormane+Masticore">Razormane Masticore</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Smash+to+Smithereens">Smash to Smithereens</a></li>
+</ul>
+</div>
+</div>
+</div>
+<p><a href="https://www.wizards.com/magic/mtgeventregionals080629fukuokax1.dek?x=mtgevent/regionals08/0629fukuoka&amp;decknum=1">Download Magic Online deck</a></p>
+</section>
 
-1st Place - Japan - Fukuoka-ken, Fukuoka-shi - 6/29
 
-[![View a sample hand of this deck](https://i.ormos.uk/b4/b1/b4b1cd4db83413dd60cb392a5774d1cb699cdbad1c855057956f91e70ab413bc.png)](https://web.archive.org/web/20090603152152/https://www.wizards.com/magic/samplehand.asp?x=mtgevent/regionals08/0629fukuoka&decknum=1) 
 
-[![Download a .dek file for use in Magic Online](https://i.ormos.uk/7d/67/7d67a37edff07800cb466fa53a1880fe4f5a9f5af21d4a85210e22956ee20ec0.png)](https://web.archive.org/web/20130703032703/https://www.wizards.com/magic/mtgeventregionals080629fukuokax1.dek?x=mtgevent/regionals08/0629fukuoka&decknum=1) 
+<section class="archive-deck" data-deck>
+<h2>Riki Kamo</h2>
+<p class="archive-deck-subtitle">2nd Place - Japan - Fukuoka-ken, Fukuoka-shi - 6/29</p>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>23 lands</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Ghitu+Encampment">Ghitu Encampment</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Keldon+Megaliths">Keldon Megaliths</a></li>
+<li data-quantity="15"><span class="archive-deck-quantity">15</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Mountain">Mountain</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Mutavault">Mutavault</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>16 creatures</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Keldon+Marauders">Keldon Marauders</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Magus+of+the+Moon">Magus of the Moon</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Mogg+Fanatic">Mogg Fanatic</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Spark+Elemental">Spark Elemental</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>21 other spells</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Browbeat">Browbeat</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Flame+Javelin">Flame Javelin</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Furnace+of+Rath">Furnace of Rath</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Incinerate">Incinerate</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Lash+Out">Lash Out</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Rift+Bolt">Rift Bolt</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Shard+Volley">Shard Volley</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (15)</h3>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Dragon%27s+Claw">Dragon's Claw</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Manabarbs">Manabarbs</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Smash+to+Smithereens">Smash to Smithereens</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Sulfurous+Blast">Sulfurous Blast</a></li>
+</ul>
+</div>
+</div>
+</div>
+<p><a href="https://www.wizards.com/magic/mtgeventregionals080629fukuokax2.dek?x=mtgevent/regionals08/0629fukuoka&amp;decknum=2">Download Magic Online deck</a></p>
+</section>
 
-  
- 
 
-<table>&#10;          <tbody><tr>&#10;            <td colspan="2">&#10;              <p>Main Deck</p>&#10;              <p>60 cards&#10;									</p>&#10;            </td>&#10;            <td>&#10;          </td></tr>&#10;          <tr>&#10;            <td>4 &#10;&#10;		<a>Ghitu Encampment</a><br>16 &#10;&#10;		<a>Mountain</a><br>4 &#10;&#10;		<a>Mutavault</a><br><hr>24 lands<br><br>4 &#10;&#10;		<a>Keldon Marauders</a><br>4 &#10;&#10;		<a>Mogg Fanatic</a><br>4 &#10;&#10;		<a>Tattermunge Maniac</a><br><hr>12 creatures<br><br></td>&#10;            <td>4 &#10;&#10;		<a>Flame Javelin</a><br>4 &#10;&#10;		<a>Incinerate</a><br>4 &#10;&#10;		<a>Lash Out</a><br>4 &#10;&#10;		<a>Rift Bolt</a><br>4 &#10;&#10;		<a>Shard Volley</a><br>4 &#10;&#10;		<a>Sulfurous Blast</a><br><hr>24 other spells<br><br><div><b><i>Sideboard</i></b></div>3 &#10;&#10;		<a>Avalanche Riders</a><br>4 &#10;&#10;		<a>Magus of the Moon</a><br>2 &#10;&#10;		<a>Molten Disaster</a><br>2 &#10;&#10;		<a>Razormane Masticore</a><br>4 &#10;&#10;		<a>Smash to Smithereens</a><br><hr>15 sideboard cards<br><br></td>&#10;            <td>&#10;              <div>&#10;                &#10;              </div>&#10;            </td>&#10;          </tr>&#10;        </tbody></table>
 
-![](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&multiverseid=10100000&type=card) 
+<section class="archive-deck" data-deck>
+<h2>Shouta Takao</h2>
+<p class="archive-deck-subtitle">3rd Place - Japan - Fukuoka-ken, Fukuoka-shi - 6/29</p>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>22 lands</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Auntie%27s+Hovel">Auntie's Hovel</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Graven+Cairns">Graven Cairns</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Keldon+Megaliths">Keldon Megaliths</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Mountain">Mountain</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Mutavault">Mutavault</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Pendelhaven">Pendelhaven</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Snow-Covered+Swamp">Snow-Covered Swamp</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Sulfurous+Springs">Sulfurous Springs</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>22 creatures</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Earwig+Squad">Earwig Squad</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Mogg+Fanatic">Mogg Fanatic</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Oona%27s+Blackguard">Oona's Blackguard</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Prickly+Boggart">Prickly Boggart</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Stinkdrinker+Bandit">Stinkdrinker Bandit</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Tattermunge+Maniac">Tattermunge Maniac</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>16 other spells</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Bitterblossom">Bitterblossom</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Dolmen+Gate">Dolmen Gate</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Flame+Javelin">Flame Javelin</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Incinerate">Incinerate</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Rift+Bolt">Rift Bolt</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (15)</h3>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Bottle+Gnomes">Bottle Gnomes</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Deathmark">Deathmark</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Disintegrate">Disintegrate</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Loxodon+Warhammer">Loxodon Warhammer</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Magus+of+the+Moon">Magus of the Moon</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Murderous+Redcap">Murderous Redcap</a></li>
+</ul>
+</div>
+</div>
+</div>
+<p><a href="https://www.wizards.com/magic/mtgeventregionals080629fukuokax3.dek?x=mtgevent/regionals08/0629fukuoka&amp;decknum=3">Download Magic Online deck</a></p>
+</section>
 
-  
- 
 
-  
 
-Riki Kamo 
+<section class="archive-deck" data-deck>
+<h2>Motoki Abe</h2>
+<p class="archive-deck-subtitle">4th Place - Japan - Fukuoka-ken, Fukuoka-shi - 6/29</p>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>24 lands</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Keldon+Megaliths">Keldon Megaliths</a></li>
+<li data-quantity="20"><span class="archive-deck-quantity">20</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Mountain">Mountain</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>24 creatures</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Blood+Knight">Blood Knight</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Demigod+of+Revenge">Demigod of Revenge</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Magus+of+the+Moon">Magus of the Moon</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Magus+of+the+Scroll">Magus of the Scroll</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Mogg+Fanatic">Mogg Fanatic</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Tattermunge+Maniac">Tattermunge Maniac</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>12 other spells</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Flame+Javelin">Flame Javelin</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Incinerate">Incinerate</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Shock">Shock</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (15)</h3>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Ashenmoor+Gouger">Ashenmoor Gouger</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Dragon%27s+Claw">Dragon's Claw</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Lash+Out">Lash Out</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Manabarbs">Manabarbs</a></li>
+</ul>
+</div>
+</div>
+</div>
+<p><a href="https://www.wizards.com/magic/mtgeventregionals080629fukuokax4.dek?x=mtgevent/regionals08/0629fukuoka&amp;decknum=4">Download Magic Online deck</a></p>
+</section>
 
-2nd Place - Japan - Fukuoka-ken, Fukuoka-shi - 6/29
 
-[![View a sample hand of this deck](https://i.ormos.uk/b4/b1/b4b1cd4db83413dd60cb392a5774d1cb699cdbad1c855057956f91e70ab413bc.png)](https://web.archive.org/web/20090603152152/https://www.wizards.com/magic/samplehand.asp?x=mtgevent/regionals08/0629fukuoka&decknum=2) 
 
-[![Download a .dek file for use in Magic Online](https://i.ormos.uk/7d/67/7d67a37edff07800cb466fa53a1880fe4f5a9f5af21d4a85210e22956ee20ec0.png)](https://web.archive.org/web/20130703032703/https://www.wizards.com/magic/mtgeventregionals080629fukuokax2.dek?x=mtgevent/regionals08/0629fukuoka&decknum=2) 
+<section class="archive-deck" data-deck>
+<h2>Takeshi Takagi</h2>
+<p class="archive-deck-subtitle">5th Place - Japan - Fukuoka-ken, Fukuoka-shi - 6/29</p>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>24 lands</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Adarkar+Wastes">Adarkar Wastes</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Faerie+Conclave">Faerie Conclave</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Island">Island</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Mutavault">Mutavault</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Mystic+Gate">Mystic Gate</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Plains">Plains</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Reflecting+Pool">Reflecting Pool</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>23 creatures</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Aven+Riftwatcher">Aven Riftwatcher</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Kitchen+Finks">Kitchen Finks</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Mulldrifter">Mulldrifter</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Reveillark">Reveillark</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Riftwing+Cloudskate">Riftwing Cloudskate</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Sower+of+Temptation">Sower of Temptation</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Venser%2C+Shaper+Savant">Venser, Shaper Savant</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>13 other spells</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Cryptic+Command">Cryptic Command</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Mind+Stone">Mind Stone</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Momentary+Blink">Momentary Blink</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Rune+Snag">Rune Snag</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (15)</h3>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Crovax%2C+Ascendant+Hero">Crovax, Ascendant Hero</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Pithing+Needle">Pithing Needle</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Razormane+Masticore">Razormane Masticore</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Sunlance">Sunlance</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Venser%2C+Shaper+Savant">Venser, Shaper Savant</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Wispmare">Wispmare</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Wrath+of+God">Wrath of God</a></li>
+</ul>
+</div>
+</div>
+</div>
+<p><a href="https://www.wizards.com/magic/mtgeventregionals080629fukuokax5.dek?x=mtgevent/regionals08/0629fukuoka&amp;decknum=5">Download Magic Online deck</a></p>
+</section>
 
-  
- 
 
-<table>&#10;          <tbody><tr>&#10;            <td colspan="2">&#10;              <p>Main Deck</p>&#10;              <p>60 cards&#10;									</p>&#10;            </td>&#10;            <td>&#10;          </td></tr>&#10;          <tr>&#10;            <td>2 &#10;&#10;		<a>Ghitu Encampment</a><br>2 &#10;&#10;		<a>Keldon Megaliths</a><br>15 &#10;&#10;		<a>Mountain</a><br>4 &#10;&#10;		<a>Mutavault</a><br><hr>23 lands<br><br>4 &#10;&#10;		<a>Keldon Marauders</a><br>4 &#10;&#10;		<a>Magus of the Moon</a><br>4 &#10;&#10;		<a>Mogg Fanatic</a><br>4 &#10;&#10;		<a>Spark Elemental</a><br><hr>16 creatures<br><br></td>&#10;            <td>2 &#10;&#10;		<a>Browbeat</a><br>4 &#10;&#10;		<a>Flame Javelin</a><br>1 &#10;&#10;		<a>Furnace of Rath</a><br>4 &#10;&#10;		<a>Incinerate</a><br>3 &#10;&#10;		<a>Lash Out</a><br>4 &#10;&#10;		<a>Rift Bolt</a><br>3 &#10;&#10;		<a>Shard Volley</a><br><hr>21 other spells<br><br><div><b><i>Sideboard</i></b></div>4 &#10;&#10;		<a>Dragon's Claw</a><br>4 &#10;&#10;		<a>Manabarbs</a><br>4 &#10;&#10;		<a>Smash to Smithereens</a><br>3 &#10;&#10;		<a>Sulfurous Blast</a><br><hr>15 sideboard cards<br><br></td>&#10;            <td>&#10;              <div>&#10;                &#10;              </div>&#10;            </td>&#10;          </tr>&#10;        </tbody></table>
 
-![](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&multiverseid=10100000&type=card) 
-
-  
- 
-
-  
-
-Shouta Takao 
-
-3rd Place - Japan - Fukuoka-ken, Fukuoka-shi - 6/29
-
-[![View a sample hand of this deck](https://i.ormos.uk/b4/b1/b4b1cd4db83413dd60cb392a5774d1cb699cdbad1c855057956f91e70ab413bc.png)](https://web.archive.org/web/20090603152156/https://www.wizards.com/magic/samplehand.asp?x=mtgevent/regionals08/0629fukuoka&decknum=3) 
-
-[![Download a .dek file for use in Magic Online](https://i.ormos.uk/7d/67/7d67a37edff07800cb466fa53a1880fe4f5a9f5af21d4a85210e22956ee20ec0.png)](https://web.archive.org/web/20130703032703/https://www.wizards.com/magic/mtgeventregionals080629fukuokax3.dek?x=mtgevent/regionals08/0629fukuoka&decknum=3) 
-
-  
- 
-
-<table>&#10;          <tbody><tr>&#10;            <td colspan="2">&#10;              <p>Main Deck</p>&#10;              <p>60 cards&#10;									</p>&#10;            </td>&#10;            <td>&#10;          </td></tr>&#10;          <tr>&#10;            <td>4 &#10;&#10;		<a>Auntie's Hovel</a><br>1 &#10;&#10;		<a>Graven Cairns</a><br>1 &#10;&#10;		<a>Keldon Megaliths</a><br>4 &#10;&#10;		<a>Mountain</a><br>4 &#10;&#10;		<a>Mutavault</a><br>1 &#10;&#10;		<a>Pendelhaven</a><br>3 &#10;&#10;		<a>Snow-Covered Swamp</a><br>4 &#10;&#10;		<a>Sulfurous Springs</a><br><hr>22 lands<br><br>4 &#10;&#10;		<a>Earwig Squad</a><br>4 &#10;&#10;		<a>Mogg Fanatic</a><br>2 &#10;&#10;		<a>Oona's Blackguard</a><br>4 &#10;&#10;		<a>Prickly Boggart</a><br>4 &#10;&#10;		<a>Stinkdrinker Bandit</a><br>4 &#10;&#10;		<a>Tattermunge Maniac</a><br><hr>22 creatures<br><br></td>&#10;            <td>4 &#10;&#10;		<a>Bitterblossom</a><br>1 &#10;&#10;		<a>Dolmen Gate</a><br>4 &#10;&#10;		<a>Flame Javelin</a><br>4 &#10;&#10;		<a>Incinerate</a><br>3 &#10;&#10;		<a>Rift Bolt</a><br><hr>16 other spells<br><br><div><b><i>Sideboard</i></b></div>3 &#10;&#10;		<a>Bottle Gnomes</a><br>4 &#10;&#10;		<a>Deathmark</a><br>2 &#10;&#10;		<a>Disintegrate</a><br>1 &#10;&#10;		<a>Loxodon Warhammer</a><br>4 &#10;&#10;		<a>Magus of the Moon</a><br>1 &#10;&#10;		<a>Murderous Redcap</a><br><hr>15 sideboard cards<br><br></td>&#10;            <td>&#10;              <div>&#10;                &#10;              </div>&#10;            </td>&#10;          </tr>&#10;        </tbody></table>
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&multiverseid=10100000&type=card) 
-
-  
- 
-
-  
-
-Motoki Abe 
-
-4th Place - Japan - Fukuoka-ken, Fukuoka-shi - 6/29
-
-[![View a sample hand of this deck](https://i.ormos.uk/b4/b1/b4b1cd4db83413dd60cb392a5774d1cb699cdbad1c855057956f91e70ab413bc.png)](https://web.archive.org/web/20090603152154/https://www.wizards.com/magic/samplehand.asp?x=mtgevent/regionals08/0629fukuoka&decknum=4) 
-
-[![Download a .dek file for use in Magic Online](https://i.ormos.uk/7d/67/7d67a37edff07800cb466fa53a1880fe4f5a9f5af21d4a85210e22956ee20ec0.png)](https://web.archive.org/web/20130703032703/https://www.wizards.com/magic/mtgeventregionals080629fukuokax4.dek?x=mtgevent/regionals08/0629fukuoka&decknum=4) 
-
-  
- 
-
-<table>&#10;          <tbody><tr>&#10;            <td colspan="2">&#10;              <p>Main Deck</p>&#10;              <p>60 cards&#10;									</p>&#10;            </td>&#10;            <td>&#10;          </td></tr>&#10;          <tr>&#10;            <td>4 &#10;&#10;		<a>Keldon Megaliths</a><br>20 &#10;&#10;		<a>Mountain</a><br><hr>24 lands<br><br>4 &#10;&#10;		<a>Blood Knight</a><br>4 &#10;&#10;		<a>Demigod of Revenge</a><br>4 &#10;&#10;		<a>Magus of the Moon</a><br>4 &#10;&#10;		<a>Magus of the Scroll</a><br>4 &#10;&#10;		<a>Mogg Fanatic</a><br>4 &#10;&#10;		<a>Tattermunge Maniac</a><br><hr>24 creatures<br><br></td>&#10;            <td>4 &#10;&#10;		<a>Flame Javelin</a><br>4 &#10;&#10;		<a>Incinerate</a><br>4 &#10;&#10;		<a>Shock</a><br><hr>12 other spells<br><br><div><b><i>Sideboard</i></b></div>4 &#10;&#10;		<a>Ashenmoor Gouger</a><br>4 &#10;&#10;		<a>Dragon's Claw</a><br>4 &#10;&#10;		<a>Lash Out</a><br>3 &#10;&#10;		<a>Manabarbs</a><br><hr>15 sideboard cards<br><br></td>&#10;            <td>&#10;              <div>&#10;                &#10;              </div>&#10;            </td>&#10;          </tr>&#10;        </tbody></table>
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&multiverseid=10100000&type=card) 
-
-  
- 
-
-  
-
-Takeshi Takagi 
-
-5th Place - Japan - Fukuoka-ken, Fukuoka-shi - 6/29
-
-[![View a sample hand of this deck](https://i.ormos.uk/b4/b1/b4b1cd4db83413dd60cb392a5774d1cb699cdbad1c855057956f91e70ab413bc.png)](https://web.archive.org/web/20090603152155/https://www.wizards.com/magic/samplehand.asp?x=mtgevent/regionals08/0629fukuoka&decknum=5) 
-
-[![Download a .dek file for use in Magic Online](https://i.ormos.uk/7d/67/7d67a37edff07800cb466fa53a1880fe4f5a9f5af21d4a85210e22956ee20ec0.png)](https://web.archive.org/web/20130703032703/https://www.wizards.com/magic/mtgeventregionals080629fukuokax5.dek?x=mtgevent/regionals08/0629fukuoka&decknum=5) 
-
-  
- 
-
-<table>&#10;          <tbody><tr>&#10;            <td colspan="2">&#10;              <p>Main Deck</p>&#10;              <p>60 cards&#10;									</p>&#10;            </td>&#10;            <td>&#10;          </td></tr>&#10;          <tr>&#10;            <td>4 &#10;&#10;		<a>Adarkar Wastes</a><br>3 &#10;&#10;		<a>Faerie Conclave</a><br>4 &#10;&#10;		<a>Island</a><br>4 &#10;&#10;		<a>Mutavault</a><br>4 &#10;&#10;		<a>Mystic Gate</a><br>4 &#10;&#10;		<a>Plains</a><br>1 &#10;&#10;		<a>Reflecting Pool</a><br><hr>24 lands<br><br>3 &#10;&#10;		<a>Aven Riftwatcher</a><br>3 &#10;&#10;		<a>Kitchen Finks</a><br>4 &#10;&#10;		<a>Mulldrifter</a><br>4 &#10;&#10;		<a>Reveillark</a><br>4 &#10;&#10;		<a>Riftwing Cloudskate</a><br>3 &#10;&#10;		<a>Sower of Temptation</a><br>2 &#10;&#10;		<a>Venser, Shaper Savant</a><br><hr>23 creatures<br><br></td>&#10;            <td>2 &#10;&#10;		<a>Cryptic Command</a><br>4 &#10;&#10;		<a>Mind Stone</a><br>3 &#10;&#10;		<a>Momentary Blink</a><br>4 &#10;&#10;		<a>Rune Snag</a><br><hr>13 other spells<br><br><div><b><i>Sideboard</i></b></div>2 &#10;&#10;		<a>Crovax, Ascendant Hero</a><br>2 &#10;&#10;		<a>Pithing Needle</a><br>2 &#10;&#10;		<a>Razormane Masticore</a><br>3 &#10;&#10;		<a>Sunlance</a><br>1 &#10;&#10;		<a>Venser, Shaper Savant</a><br>3 &#10;&#10;		<a>Wispmare</a><br>2 &#10;&#10;		<a>Wrath of God</a><br><hr>15 sideboard cards<br><br></td>&#10;            <td>&#10;              <div>&#10;                &#10;              </div>&#10;            </td>&#10;          </tr>&#10;        </tbody></table>
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&multiverseid=10100000&type=card) 
-
-  
- 
-
-  
-
-Kenichirou Yamamoto 
-
-6th Place - Japan - Fukuoka-ken, Fukuoka-shi - 6/29
-
-[![View a sample hand of this deck](https://i.ormos.uk/b4/b1/b4b1cd4db83413dd60cb392a5774d1cb699cdbad1c855057956f91e70ab413bc.png)](https://web.archive.org/web/20090603152154/https://www.wizards.com/magic/samplehand.asp?x=mtgevent/regionals08/0629fukuoka&decknum=6) 
-
-[![Download a .dek file for use in Magic Online](https://i.ormos.uk/7d/67/7d67a37edff07800cb466fa53a1880fe4f5a9f5af21d4a85210e22956ee20ec0.png)](https://web.archive.org/web/20130703032703/https://www.wizards.com/magic/mtgeventregionals080629fukuokax6.dek?x=mtgevent/regionals08/0629fukuoka&decknum=6) 
-
-  
- 
-
-<table>&#10;          <tbody><tr>&#10;            <td colspan="2">&#10;              <p>Main Deck</p>&#10;              <p>60 cards&#10;									</p>&#10;            </td>&#10;            <td>&#10;          </td></tr>&#10;          <tr>&#10;            <td>4 &#10;&#10;		<a>Adarkar Wastes</a><br>10 &#10;&#10;		<a>Island</a><br>4 &#10;&#10;		<a>Mutavault</a><br>2 &#10;&#10;		<a>Mystic Gate</a><br>4 &#10;&#10;		<a>Wanderwine Hub</a><br><hr>24 lands<br><br>4 &#10;&#10;		<a>Cursecatcher</a><br>4 &#10;&#10;		<a>Lord of Atlantis</a><br>4 &#10;&#10;		<a>Merrow Reejerey</a><br>4 &#10;&#10;		<a>Silvergill Adept</a><br>3 &#10;&#10;		<a>Sower of Temptation</a><br>4 &#10;&#10;		<a>Stonybrook Banneret</a><br>2 &#10;&#10;		<a>Sygg, River Guide</a><br><hr>25 creatures<br><br></td>&#10;            <td>3 &#10;&#10;		<a>Ancestral Vision</a><br>4 &#10;&#10;		<a>Cryptic Command</a><br>4 &#10;&#10;		<a>Sage's Dousing</a><br><hr>11 other spells<br><br><div><b><i>Sideboard</i></b></div>4 &#10;&#10;		<a>Remove Soul</a><br>3 &#10;&#10;		<a>Reveillark</a><br>1 &#10;&#10;		<a>Sower of Temptation</a><br>4 &#10;&#10;		<a>Sunlance</a><br>3 &#10;&#10;		<a>Wispmare</a><br><hr>15 sideboard cards<br><br></td>&#10;            <td>&#10;              <div>&#10;                &#10;              </div>&#10;            </td>&#10;          </tr>&#10;        </tbody></table>
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&multiverseid=10100000&type=card)
+<section class="archive-deck" data-deck>
+<h2>Kenichirou Yamamoto</h2>
+<p class="archive-deck-subtitle">6th Place - Japan - Fukuoka-ken, Fukuoka-shi - 6/29</p>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>24 lands</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Adarkar+Wastes">Adarkar Wastes</a></li>
+<li data-quantity="10"><span class="archive-deck-quantity">10</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Island">Island</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Mutavault">Mutavault</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Mystic+Gate">Mystic Gate</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Wanderwine+Hub">Wanderwine Hub</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>25 creatures</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Cursecatcher">Cursecatcher</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Lord+of+Atlantis">Lord of Atlantis</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Merrow+Reejerey">Merrow Reejerey</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Silvergill+Adept">Silvergill Adept</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Sower+of+Temptation">Sower of Temptation</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Stonybrook+Banneret">Stonybrook Banneret</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Sygg%2C+River+Guide">Sygg, River Guide</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>11 other spells</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Ancestral+Vision">Ancestral Vision</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Cryptic+Command">Cryptic Command</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Sage%27s+Dousing">Sage's Dousing</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (15)</h3>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Remove+Soul">Remove Soul</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Reveillark">Reveillark</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Sower+of+Temptation">Sower of Temptation</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Sunlance">Sunlance</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Wispmare">Wispmare</a></li>
+</ul>
+</div>
+</div>
+</div>
+<p><a href="https://www.wizards.com/magic/mtgeventregionals080629fukuokax6.dek?x=mtgevent/regionals08/0629fukuoka&amp;decknum=6">Download Magic Online deck</a></p>
+</section>

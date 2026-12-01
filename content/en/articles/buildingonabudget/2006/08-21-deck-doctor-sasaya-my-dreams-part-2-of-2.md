@@ -95,183 +95,92 @@ render_recovery:
 ---
 Welcome back to the second part of my latest Deck Doctor session! For those who missed part one of the article, or who want a quick refresher, [click here](/en/articles/buildingonabudget/2006/08-07-deck-doctor-sasaya-my-dreams-part-1-of-2). A brief recap: ***Magic** Online* player and forum reader Major Domo submitted the following Sasaya deck for my consideration:
 
-#### Sasaya 1.0
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (7)
-
-3 [Azusa, Lost but Seeking](https://web.archive.org/web/20060821000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAzusa,%5D+%5BLost%5D+%5Bbut%5D+%5BSeeking%5D) 4 [Sasaya, Orochi Ascendant](https://web.archive.org/web/20060821000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSasaya,%5D+%5BOrochi%5D+%5BAscendant%5D) 
-
-##### Sorcery (6)
-
-4 [Blaze](https://web.archive.org/web/20060821000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlaze%5D) 2 [Time of Need](https://web.archive.org/web/20060821000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTime%5D+%5Bof%5D+%5BNeed%5D) 
-
-##### Artifact (8)
-
-4 [Howling Mine](https://web.archive.org/web/20060821000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHowling%5D+%5BMine%5D) 4 [Spellbook](https://web.archive.org/web/20060821000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpellbook%5D) 
-
-##### Land (39)
-
-20 [Forest](https://web.archive.org/web/20060821000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 19 [Mountain](https://web.archive.org/web/20060821000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 
-
-60 Cards 
-
-##### Red (4)
-
-4 [Blaze](https://web.archive.org/web/20060821000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlaze%5D) 
-
-##### Green (9)
-
-3 [Azusa, Lost but Seeking](https://web.archive.org/web/20060821000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAzusa,%5D+%5BLost%5D+%5Bbut%5D+%5BSeeking%5D) 4 [Sasaya, Orochi Ascendant](https://web.archive.org/web/20060821000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSasaya,%5D+%5BOrochi%5D+%5BAscendant%5D) 2 [Time of Need](https://web.archive.org/web/20060821000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTime%5D+%5Bof%5D+%5BNeed%5D) 
-
-##### Colorless (47)
-
-20 [Forest](https://web.archive.org/web/20060821000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 19 [Mountain](https://web.archive.org/web/20060821000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 4 [Howling Mine](https://web.archive.org/web/20060821000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHowling%5D+%5BMine%5D) 4 [Spellbook](https://web.archive.org/web/20060821000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpellbook%5D) 
-
-60 Cards 
-
-##### 1 (4)
-
-4 [Blaze](https://web.archive.org/web/20060821000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlaze%5D) 
-
-##### 2 (6)
-
-4 [Howling Mine](https://web.archive.org/web/20060821000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHowling%5D+%5BMine%5D) 2 [Time of Need](https://web.archive.org/web/20060821000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTime%5D+%5Bof%5D+%5BNeed%5D) 
-
-##### 3 (7)
-
-3 [Azusa, Lost but Seeking](https://web.archive.org/web/20060821000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAzusa,%5D+%5BLost%5D+%5Bbut%5D+%5BSeeking%5D) 4 [Sasaya, Orochi Ascendant](https://web.archive.org/web/20060821000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSasaya,%5D+%5BOrochi%5D+%5BAscendant%5D) 
-
-17 Cards 
-
-##### Common (41)
-
-20 [Forest](https://web.archive.org/web/20060821000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 19 [Mountain](https://web.archive.org/web/20060821000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 2 [Time of Need](https://web.archive.org/web/20060821000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTime%5D+%5Bof%5D+%5BNeed%5D) 
-
-##### Uncommon (8)
-
-4 [Blaze](https://web.archive.org/web/20060821000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlaze%5D) 4 [Spellbook](https://web.archive.org/web/20060821000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpellbook%5D) 
-
-##### Rare (11)
-
-3 [Azusa, Lost but Seeking](https://web.archive.org/web/20060821000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAzusa,%5D+%5BLost%5D+%5Bbut%5D+%5BSeeking%5D) 4 [Sasaya, Orochi Ascendant](https://web.archive.org/web/20060821000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSasaya,%5D+%5BOrochi%5D+%5BAscendant%5D) 4 [Howling Mine](https://web.archive.org/web/20060821000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHowling%5D+%5BMine%5D) 
-
-60 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-
-[Deal Another Hand](https://web.archive.org/web/20060821000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Howling+Mine)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Blaze)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Sasaya%2C+Orochi+Ascendant)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-
-a:8:{i:0;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Forest";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"20";}i:1;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Mountain";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"19";}i:2;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:23:"Azusa, Lost but Seeking";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";}i:3;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:24:"Sasaya, Orochi Ascendant";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:4;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:5:"Blaze";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";}i:5;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Howling Mine";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"4";}i:6;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Spellbook";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"4";}i:7;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Time of Need";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"2";}} 
+<section class="archive-deck" data-deck id="sasaya_">
+<h2>Sasaya 1.0</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (7)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAzusa,%5D+%5BLost%5D+%5Bbut%5D+%5BSeeking%5D">Azusa, Lost but Seeking</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSasaya,%5D+%5BOrochi%5D+%5BAscendant%5D">Sasaya, Orochi Ascendant</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (6)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlaze%5D">Blaze</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTime%5D+%5Bof%5D+%5BNeed%5D">Time of Need</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (8)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHowling%5D+%5BMine%5D">Howling Mine</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpellbook%5D">Spellbook</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (39)</h4>
+<ul>
+<li data-quantity="20"><span class="archive-deck-quantity">20</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D">Forest</a></li>
+<li data-quantity="19"><span class="archive-deck-quantity">19</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D">Mountain</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 After much tinkering, we left off with this version (with the slight change of four [Quicksand](https://web.archive.org/web/20060821000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Quicksand)s for four Forests – [Quicksand](https://web.archive.org/web/20060821000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Quicksand)s work quite well with [Life from the Loam](https://web.archive.org/web/20060821000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Life+from+the+Loam)!)
 
-#### Sasaya 4.0
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (12)
-
-4 [Carven Caryatid](https://web.archive.org/web/20060821000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCarven%5D+%5BCaryatid%5D) 3 [Civic Wayfinder](https://web.archive.org/web/20060821000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCivic%5D+%5BWayfinder%5D) 4 [Sasaya, Orochi Ascendant](https://web.archive.org/web/20060821000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSasaya,%5D+%5BOrochi%5D+%5BAscendant%5D) 1 [Selesnya Guildmage](https://web.archive.org/web/20060821000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSelesnya%5D+%5BGuildmage%5D) 
-
-##### Sorcery (18)
-
-4 [Blaze](https://web.archive.org/web/20060821000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlaze%5D) 3 [Life from the Loam](https://web.archive.org/web/20060821000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLife%5D+%5Bfrom%5D+%5Bthe%5D+%5BLoam%5D) 3 [Savage Twister](https://web.archive.org/web/20060821000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSavage%5D+%5BTwister%5D) 4 [Seek the Horizon](https://web.archive.org/web/20060821000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeek%5D+%5Bthe%5D+%5BHorizon%5D) 1 [Stream of Life](https://web.archive.org/web/20060821000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStream%5D+%5Bof%5D+%5BLife%5D) 3 [Time of Need](https://web.archive.org/web/20060821000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTime%5D+%5Bof%5D+%5BNeed%5D) 
-
-##### Artifact (6)
-
-3 [Journeyer's Kite](https://web.archive.org/web/20060821000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJourneyer%5D+%5BKite%5D) 3 [Sensei's Divining Top](https://web.archive.org/web/20060821000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSensei%5D+%5BDivining%5D+%5BTop%5D) 
-
-##### Land (24)
-
-16 [Forest](https://web.archive.org/web/20060821000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 4 [Mountain](https://web.archive.org/web/20060821000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 4 [Quicksand](https://web.archive.org/web/20060821000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BQuicksand%5D) 
-
-60 Cards 
-
-##### Red (4)
-
-4 [Blaze](https://web.archive.org/web/20060821000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlaze%5D) 
-
-##### Green (22)
-
-4 [Carven Caryatid](https://web.archive.org/web/20060821000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCarven%5D+%5BCaryatid%5D) 3 [Civic Wayfinder](https://web.archive.org/web/20060821000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCivic%5D+%5BWayfinder%5D) 4 [Sasaya, Orochi Ascendant](https://web.archive.org/web/20060821000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSasaya,%5D+%5BOrochi%5D+%5BAscendant%5D) 3 [Life from the Loam](https://web.archive.org/web/20060821000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLife%5D+%5Bfrom%5D+%5Bthe%5D+%5BLoam%5D) 4 [Seek the Horizon](https://web.archive.org/web/20060821000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeek%5D+%5Bthe%5D+%5BHorizon%5D) 1 [Stream of Life](https://web.archive.org/web/20060821000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStream%5D+%5Bof%5D+%5BLife%5D) 3 [Time of Need](https://web.archive.org/web/20060821000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTime%5D+%5Bof%5D+%5BNeed%5D) 
-
-##### Multi colored (4)
-
-1 [Selesnya Guildmage](https://web.archive.org/web/20060821000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSelesnya%5D+%5BGuildmage%5D) 3 [Savage Twister](https://web.archive.org/web/20060821000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSavage%5D+%5BTwister%5D) 
-
-##### Colorless (30)
-
-16 [Forest](https://web.archive.org/web/20060821000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 4 [Mountain](https://web.archive.org/web/20060821000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 4 [Quicksand](https://web.archive.org/web/20060821000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BQuicksand%5D) 3 [Journeyer's Kite](https://web.archive.org/web/20060821000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJourneyer%5D+%5BKite%5D) 3 [Sensei's Divining Top](https://web.archive.org/web/20060821000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSensei%5D+%5BDivining%5D+%5BTop%5D) 
-
-60 Cards 
-
-##### 1 (8)
-
-4 [Blaze](https://web.archive.org/web/20060821000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlaze%5D) 3 [Sensei's Divining Top](https://web.archive.org/web/20060821000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSensei%5D+%5BDivining%5D+%5BTop%5D) 1 [Stream of Life](https://web.archive.org/web/20060821000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStream%5D+%5Bof%5D+%5BLife%5D) 
-
-##### 2 (13)
-
-1 [Selesnya Guildmage](https://web.archive.org/web/20060821000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSelesnya%5D+%5BGuildmage%5D) 3 [Journeyer's Kite](https://web.archive.org/web/20060821000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJourneyer%5D+%5BKite%5D) 3 [Life from the Loam](https://web.archive.org/web/20060821000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLife%5D+%5Bfrom%5D+%5Bthe%5D+%5BLoam%5D) 3 [Savage Twister](https://web.archive.org/web/20060821000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSavage%5D+%5BTwister%5D) 3 [Time of Need](https://web.archive.org/web/20060821000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTime%5D+%5Bof%5D+%5BNeed%5D) 
-
-##### 3 (11)
-
-4 [Carven Caryatid](https://web.archive.org/web/20060821000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCarven%5D+%5BCaryatid%5D) 3 [Civic Wayfinder](https://web.archive.org/web/20060821000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCivic%5D+%5BWayfinder%5D) 4 [Sasaya, Orochi Ascendant](https://web.archive.org/web/20060821000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSasaya,%5D+%5BOrochi%5D+%5BAscendant%5D) 
-
-##### 4 (4)
-
-4 [Seek the Horizon](https://web.archive.org/web/20060821000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeek%5D+%5Bthe%5D+%5BHorizon%5D) 
-
-36 Cards 
-
-##### Common (26)
-
-16 [Forest](https://web.archive.org/web/20060821000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 4 [Mountain](https://web.archive.org/web/20060821000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 3 [Civic Wayfinder](https://web.archive.org/web/20060821000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCivic%5D+%5BWayfinder%5D) 3 [Time of Need](https://web.archive.org/web/20060821000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTime%5D+%5Bof%5D+%5BNeed%5D) 
-
-##### Uncommon (21)
-
-4 [Quicksand](https://web.archive.org/web/20060821000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BQuicksand%5D) 4 [Carven Caryatid](https://web.archive.org/web/20060821000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCarven%5D+%5BCaryatid%5D) 1 [Selesnya Guildmage](https://web.archive.org/web/20060821000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSelesnya%5D+%5BGuildmage%5D) 4 [Blaze](https://web.archive.org/web/20060821000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlaze%5D) 3 [Savage Twister](https://web.archive.org/web/20060821000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSavage%5D+%5BTwister%5D) 4 [Seek the Horizon](https://web.archive.org/web/20060821000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeek%5D+%5Bthe%5D+%5BHorizon%5D) 1 [Stream of Life](https://web.archive.org/web/20060821000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStream%5D+%5Bof%5D+%5BLife%5D) 
-
-##### Rare (13)
-
-4 [Sasaya, Orochi Ascendant](https://web.archive.org/web/20060821000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSasaya,%5D+%5BOrochi%5D+%5BAscendant%5D) 3 [Journeyer's Kite](https://web.archive.org/web/20060821000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJourneyer%5D+%5BKite%5D) 3 [Life from the Loam](https://web.archive.org/web/20060821000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLife%5D+%5Bfrom%5D+%5Bthe%5D+%5BLoam%5D) 3 [Sensei's Divining Top](https://web.archive.org/web/20060821000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSensei%5D+%5BDivining%5D+%5BTop%5D) 
-
-60 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-
-[Deal Another Hand](https://web.archive.org/web/20060821000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Blaze)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Seek+the+Horizon)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Quicksand)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Seek+the+Horizon)
-
-a:15:{i:0;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Forest";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"16";}i:1;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Mountain";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";}i:2;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Quicksand";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";}i:3;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Carven Caryatid";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:4;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Civic Wayfinder";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";}i:5;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:24:"Sasaya, Orochi Ascendant";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:6;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Selesnya Guildmage";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:7;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:5:"Blaze";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";}i:8;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Journeyer's Kite";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"3";}i:9;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Life from the Loam";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"3";}i:10;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Savage Twister";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"3";}i:11;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Seek the Horizon";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";}i:12;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:21:"Sensei's Divining Top";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"3";}i:13;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Stream of Life";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";}i:14;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Time of Need";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"3";}} 
+<section class="archive-deck" data-deck id="sasaya_">
+<h2>Sasaya 4.0</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (12)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCarven%5D+%5BCaryatid%5D">Carven Caryatid</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCivic%5D+%5BWayfinder%5D">Civic Wayfinder</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSasaya,%5D+%5BOrochi%5D+%5BAscendant%5D">Sasaya, Orochi Ascendant</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSelesnya%5D+%5BGuildmage%5D">Selesnya Guildmage</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (18)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlaze%5D">Blaze</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLife%5D+%5Bfrom%5D+%5Bthe%5D+%5BLoam%5D">Life from the Loam</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSavage%5D+%5BTwister%5D">Savage Twister</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeek%5D+%5Bthe%5D+%5BHorizon%5D">Seek the Horizon</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStream%5D+%5Bof%5D+%5BLife%5D">Stream of Life</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTime%5D+%5Bof%5D+%5BNeed%5D">Time of Need</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (6)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJourneyer%5D+%5BKite%5D">Journeyer's Kite</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSensei%5D+%5BDivining%5D+%5BTop%5D">Sensei's Divining Top</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (24)</h4>
+<ul>
+<li data-quantity="16"><span class="archive-deck-quantity">16</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D">Forest</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D">Mountain</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BQuicksand%5D">Quicksand</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
  
 
@@ -293,101 +202,52 @@ Aside from the Kites, Wayfinders, and [Seek the Horizon](https://web.archive.org
 
 Here's how the deck looked after being rebuilt as a Spirit/Sasaya deck:
 
-#### Sasaya Spirits
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (15)
-
-3 [Carven Caryatid](https://web.archive.org/web/20060821000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCarven%5D+%5BCaryatid%5D) 4 [Elder Pine of Jukai](https://web.archive.org/web/20060821000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElder%5D+%5BPine%5D+%5Bof%5D+%5BJukai%5D) 4 [Hana Kami](https://web.archive.org/web/20060821000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHana%5D+%5BKami%5D) 1 [Patron of the Orochi](https://web.archive.org/web/20060821000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPatron%5D+%5Bof%5D+%5Bthe%5D+%5BOrochi%5D) 3 [Sasaya, Orochi Ascendant](https://web.archive.org/web/20060821000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSasaya,%5D+%5BOrochi%5D+%5BAscendant%5D) 
-
-##### Sorcery (14)
-
-3 [Blaze](https://web.archive.org/web/20060821000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlaze%5D) 4 [Kodama's Reach](https://web.archive.org/web/20060821000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKodama%5D+%5BReach%5D) 2 [Life from the Loam](https://web.archive.org/web/20060821000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLife%5D+%5Bfrom%5D+%5Bthe%5D+%5BLoam%5D) 3 [Savage Twister](https://web.archive.org/web/20060821000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSavage%5D+%5BTwister%5D) 2 [Time of Need](https://web.archive.org/web/20060821000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTime%5D+%5Bof%5D+%5BNeed%5D) 
-
-##### Instant (7)
-
-4 [Glacial Ray](https://web.archive.org/web/20060821000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGlacial%5D+%5BRay%5D) 3 [Soulless Revival](https://web.archive.org/web/20060821000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoulless%5D+%5BRevival%5D) 
-
-##### Land (24)
-
-12 [Forest](https://web.archive.org/web/20060821000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 7 [Mountain](https://web.archive.org/web/20060821000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 3 [Quicksand](https://web.archive.org/web/20060821000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BQuicksand%5D) 2 [Swamp](https://web.archive.org/web/20060821000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 
-
-60 Cards 
-
-##### Black (3)
-
-3 [Soulless Revival](https://web.archive.org/web/20060821000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoulless%5D+%5BRevival%5D) 
-
-##### Red (7)
-
-3 [Blaze](https://web.archive.org/web/20060821000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlaze%5D) 4 [Glacial Ray](https://web.archive.org/web/20060821000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGlacial%5D+%5BRay%5D) 
-
-##### Green (23)
-
-3 [Carven Caryatid](https://web.archive.org/web/20060821000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCarven%5D+%5BCaryatid%5D) 4 [Elder Pine of Jukai](https://web.archive.org/web/20060821000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElder%5D+%5BPine%5D+%5Bof%5D+%5BJukai%5D) 4 [Hana Kami](https://web.archive.org/web/20060821000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHana%5D+%5BKami%5D) 1 [Patron of the Orochi](https://web.archive.org/web/20060821000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPatron%5D+%5Bof%5D+%5Bthe%5D+%5BOrochi%5D) 3 [Sasaya, Orochi Ascendant](https://web.archive.org/web/20060821000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSasaya,%5D+%5BOrochi%5D+%5BAscendant%5D) 4 [Kodama's Reach](https://web.archive.org/web/20060821000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKodama%5D+%5BReach%5D) 2 [Life from the Loam](https://web.archive.org/web/20060821000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLife%5D+%5Bfrom%5D+%5Bthe%5D+%5BLoam%5D) 2 [Time of Need](https://web.archive.org/web/20060821000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTime%5D+%5Bof%5D+%5BNeed%5D) 
-
-##### Multi colored (3)
-
-3 [Savage Twister](https://web.archive.org/web/20060821000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSavage%5D+%5BTwister%5D) 
-
-##### Colorless (24)
-
-12 [Forest](https://web.archive.org/web/20060821000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 7 [Mountain](https://web.archive.org/web/20060821000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 3 [Quicksand](https://web.archive.org/web/20060821000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BQuicksand%5D) 2 [Swamp](https://web.archive.org/web/20060821000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 
-
-60 Cards 
-
-##### 1 (7)
-
-4 [Hana Kami](https://web.archive.org/web/20060821000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHana%5D+%5BKami%5D) 3 [Blaze](https://web.archive.org/web/20060821000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlaze%5D) 
-
-##### 2 (14)
-
-4 [Glacial Ray](https://web.archive.org/web/20060821000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGlacial%5D+%5BRay%5D) 2 [Life from the Loam](https://web.archive.org/web/20060821000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLife%5D+%5Bfrom%5D+%5Bthe%5D+%5BLoam%5D) 3 [Savage Twister](https://web.archive.org/web/20060821000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSavage%5D+%5BTwister%5D) 3 [Soulless Revival](https://web.archive.org/web/20060821000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoulless%5D+%5BRevival%5D) 2 [Time of Need](https://web.archive.org/web/20060821000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTime%5D+%5Bof%5D+%5BNeed%5D) 
-
-##### 3 (14)
-
-3 [Carven Caryatid](https://web.archive.org/web/20060821000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCarven%5D+%5BCaryatid%5D) 4 [Elder Pine of Jukai](https://web.archive.org/web/20060821000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElder%5D+%5BPine%5D+%5Bof%5D+%5BJukai%5D) 3 [Sasaya, Orochi Ascendant](https://web.archive.org/web/20060821000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSasaya,%5D+%5BOrochi%5D+%5BAscendant%5D) 4 [Kodama's Reach](https://web.archive.org/web/20060821000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKodama%5D+%5BReach%5D) 
-
-##### 8 (1)
-
-1 [Patron of the Orochi](https://web.archive.org/web/20060821000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPatron%5D+%5Bof%5D+%5Bthe%5D+%5BOrochi%5D) 
-
-36 Cards 
-
-##### Common (42)
-
-12 [Forest](https://web.archive.org/web/20060821000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 7 [Mountain](https://web.archive.org/web/20060821000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 2 [Swamp](https://web.archive.org/web/20060821000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 4 [Elder Pine of Jukai](https://web.archive.org/web/20060821000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElder%5D+%5BPine%5D+%5Bof%5D+%5BJukai%5D) 4 [Hana Kami](https://web.archive.org/web/20060821000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHana%5D+%5BKami%5D) 4 [Glacial Ray](https://web.archive.org/web/20060821000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGlacial%5D+%5BRay%5D) 4 [Kodama's Reach](https://web.archive.org/web/20060821000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKodama%5D+%5BReach%5D) 3 [Soulless Revival](https://web.archive.org/web/20060821000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoulless%5D+%5BRevival%5D) 2 [Time of Need](https://web.archive.org/web/20060821000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTime%5D+%5Bof%5D+%5BNeed%5D) 
-
-##### Uncommon (12)
-
-3 [Quicksand](https://web.archive.org/web/20060821000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BQuicksand%5D) 3 [Carven Caryatid](https://web.archive.org/web/20060821000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCarven%5D+%5BCaryatid%5D) 3 [Blaze](https://web.archive.org/web/20060821000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlaze%5D) 3 [Savage Twister](https://web.archive.org/web/20060821000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSavage%5D+%5BTwister%5D) 
-
-##### Rare (6)
-
-1 [Patron of the Orochi](https://web.archive.org/web/20060821000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPatron%5D+%5Bof%5D+%5Bthe%5D+%5BOrochi%5D) 3 [Sasaya, Orochi Ascendant](https://web.archive.org/web/20060821000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSasaya,%5D+%5BOrochi%5D+%5BAscendant%5D) 2 [Life from the Loam](https://web.archive.org/web/20060821000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLife%5D+%5Bfrom%5D+%5Bthe%5D+%5BLoam%5D) 
-
-60 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-
-[Deal Another Hand](https://web.archive.org/web/20060821000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Glacial+Ray)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Savage+Twister)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Sasaya%2C+Orochi+Ascendant)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Elder+Pine+of+Jukai)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Soulless+Revival)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-
-a:16:{i:0;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Forest";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"12";}i:1;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Mountain";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"7";}i:2;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Quicksand";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"3";}i:3;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:5:"Swamp";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"2";}i:4;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Carven Caryatid";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";}i:5;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Elder Pine of Jukai";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:6;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Hana Kami";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:7;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Patron of the Orochi";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:8;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:24:"Sasaya, Orochi Ascendant";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";}i:9;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:5:"Blaze";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"3";}i:10;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Glacial Ray";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";}i:11;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Kodama's Reach";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";}i:12;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Life from the Loam";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"2";}i:13;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Savage Twister";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"3";}i:14;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Soulless Revival";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"3";}i:15;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Time of Need";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"2";}} 
+<section class="archive-deck" data-deck id="sasaya_spirits">
+<h2>Sasaya Spirits</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (15)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCarven%5D+%5BCaryatid%5D">Carven Caryatid</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElder%5D+%5BPine%5D+%5Bof%5D+%5BJukai%5D">Elder Pine of Jukai</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHana%5D+%5BKami%5D">Hana Kami</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPatron%5D+%5Bof%5D+%5Bthe%5D+%5BOrochi%5D">Patron of the Orochi</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSasaya,%5D+%5BOrochi%5D+%5BAscendant%5D">Sasaya, Orochi Ascendant</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (14)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlaze%5D">Blaze</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKodama%5D+%5BReach%5D">Kodama's Reach</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLife%5D+%5Bfrom%5D+%5Bthe%5D+%5BLoam%5D">Life from the Loam</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSavage%5D+%5BTwister%5D">Savage Twister</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTime%5D+%5Bof%5D+%5BNeed%5D">Time of Need</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (7)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGlacial%5D+%5BRay%5D">Glacial Ray</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoulless%5D+%5BRevival%5D">Soulless Revival</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (24)</h4>
+<ul>
+<li data-quantity="12"><span class="archive-deck-quantity">12</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D">Forest</a></li>
+<li data-quantity="7"><span class="archive-deck-quantity">7</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D">Mountain</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BQuicksand%5D">Quicksand</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D">Swamp</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 **In**: 4 [Elder Pine of Jukai](https://web.archive.org/web/20060821000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Elder+Pine+of+Jukai), 4 [Glacial Ray](https://web.archive.org/web/20060821000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Glacial+Ray), 4 [Hana Kami](https://web.archive.org/web/20060821000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hana+Kami), 4 [Kodama's Reach](https://web.archive.org/web/20060821000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kodama%27s+Reach), 3 Mountain, 1 [Patron of the Orochi](https://web.archive.org/web/20060821000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Patron+of+the+Orochi), 3 [Soulless Revival](https://web.archive.org/web/20060821000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Soulless+Revival), 2 Swamp  
 **Out**: 1 [Blaze](https://web.archive.org/web/20060821000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blaze), 1 [Carven Caryatid](https://web.archive.org/web/20060821000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Carven+Caryatid), 3 [Civic Wayfinder](https://web.archive.org/web/20060821000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Civic+Wayfinder), 4 Forest, 3 [Journeyer's Kite](https://web.archive.org/web/20060821000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Journeyer%27s+Kite), 1 [Life from the Loam](https://web.archive.org/web/20060821000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Life+from+the+Loam), 1 [Quicksand](https://web.archive.org/web/20060821000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Quicksand), 1 [Sasaya, Orochi Ascendant](https://web.archive.org/web/20060821000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sasaya%2C+Orochi+Ascendant), 4 [Seek the Horizon](https://web.archive.org/web/20060821000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Seek+the+Horizon), 1 [Selesnya Guildmage](https://web.archive.org/web/20060821000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Selesnya+Guildmage), 3 [Sensei's Divining Top](https://web.archive.org/web/20060821000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sensei%27s+Divining+Top), 1 [Stream of Life](https://web.archive.org/web/20060821000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stream+of+Life), 1 [Time of Need](https://web.archive.org/web/20060821000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Time+of+Need)
@@ -426,97 +286,52 @@ I realize that [Life from the Loam](https://web.archive.org/web/20060821000000/h
 
 In addition, I'm still having problems keeping small creatures down. I decide that I'd rather have [Pyroclasm](https://web.archive.org/web/20060821000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pyroclasm) than [Savage Twister](https://web.archive.org/web/20060821000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Savage+Twister). Although [Savage Twister](https://web.archive.org/web/20060821000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Savage+Twister) offers more flexibility in the late game, it can't kill 2/2 creatures until turn 4. [Pyroclasm](https://web.archive.org/web/20060821000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pyroclasm) sweeps the board of weenies a lot earlier than that. Also, since I'm running [Glacial Ray](https://web.archive.org/web/20060821000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Glacial+Ray), I can combine the two to kill larger creatures if need be.
 
-#### Sasaya Spirits 2.0
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (16)
-
-3 [Carven Caryatid](https://web.archive.org/web/20060821000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCarven%5D+%5BCaryatid%5D) 4 [Elder Pine of Jukai](https://web.archive.org/web/20060821000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElder%5D+%5BPine%5D+%5Bof%5D+%5BJukai%5D) 4 [Hana Kami](https://web.archive.org/web/20060821000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHana%5D+%5BKami%5D) 2 [Patron of the Orochi](https://web.archive.org/web/20060821000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPatron%5D+%5Bof%5D+%5Bthe%5D+%5BOrochi%5D) 3 [Sasaya, Orochi Ascendant](https://web.archive.org/web/20060821000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSasaya,%5D+%5BOrochi%5D+%5BAscendant%5D) 
-
-##### Sorcery (13)
-
-3 [Blaze](https://web.archive.org/web/20060821000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlaze%5D) 4 [Kodama's Reach](https://web.archive.org/web/20060821000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKodama%5D+%5BReach%5D) 1 [Life from the Loam](https://web.archive.org/web/20060821000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLife%5D+%5Bfrom%5D+%5Bthe%5D+%5BLoam%5D) 3 [Pyroclasm](https://web.archive.org/web/20060821000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPyroclasm%5D) 2 [Time of Need](https://web.archive.org/web/20060821000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTime%5D+%5Bof%5D+%5BNeed%5D) 
-
-##### Instant (7)
-
-4 [Glacial Ray](https://web.archive.org/web/20060821000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGlacial%5D+%5BRay%5D) 3 [Soulless Revival](https://web.archive.org/web/20060821000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoulless%5D+%5BRevival%5D) 
-
-##### Land (24)
-
-12 [Forest](https://web.archive.org/web/20060821000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 7 [Mountain](https://web.archive.org/web/20060821000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 3 [Quicksand](https://web.archive.org/web/20060821000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BQuicksand%5D) 2 [Swamp](https://web.archive.org/web/20060821000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 
-
-60 Cards 
-
-##### Black (3)
-
-3 [Soulless Revival](https://web.archive.org/web/20060821000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoulless%5D+%5BRevival%5D) 
-
-##### Red (10)
-
-3 [Blaze](https://web.archive.org/web/20060821000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlaze%5D) 4 [Glacial Ray](https://web.archive.org/web/20060821000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGlacial%5D+%5BRay%5D) 3 [Pyroclasm](https://web.archive.org/web/20060821000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPyroclasm%5D) 
-
-##### Green (23)
-
-3 [Carven Caryatid](https://web.archive.org/web/20060821000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCarven%5D+%5BCaryatid%5D) 4 [Elder Pine of Jukai](https://web.archive.org/web/20060821000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElder%5D+%5BPine%5D+%5Bof%5D+%5BJukai%5D) 4 [Hana Kami](https://web.archive.org/web/20060821000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHana%5D+%5BKami%5D) 2 [Patron of the Orochi](https://web.archive.org/web/20060821000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPatron%5D+%5Bof%5D+%5Bthe%5D+%5BOrochi%5D) 3 [Sasaya, Orochi Ascendant](https://web.archive.org/web/20060821000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSasaya,%5D+%5BOrochi%5D+%5BAscendant%5D) 4 [Kodama's Reach](https://web.archive.org/web/20060821000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKodama%5D+%5BReach%5D) 1 [Life from the Loam](https://web.archive.org/web/20060821000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLife%5D+%5Bfrom%5D+%5Bthe%5D+%5BLoam%5D) 2 [Time of Need](https://web.archive.org/web/20060821000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTime%5D+%5Bof%5D+%5BNeed%5D) 
-
-##### Colorless (24)
-
-12 [Forest](https://web.archive.org/web/20060821000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 7 [Mountain](https://web.archive.org/web/20060821000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 3 [Quicksand](https://web.archive.org/web/20060821000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BQuicksand%5D) 2 [Swamp](https://web.archive.org/web/20060821000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 
-
-60 Cards 
-
-##### 1 (7)
-
-4 [Hana Kami](https://web.archive.org/web/20060821000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHana%5D+%5BKami%5D) 3 [Blaze](https://web.archive.org/web/20060821000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlaze%5D) 
-
-##### 2 (13)
-
-4 [Glacial Ray](https://web.archive.org/web/20060821000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGlacial%5D+%5BRay%5D) 1 [Life from the Loam](https://web.archive.org/web/20060821000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLife%5D+%5Bfrom%5D+%5Bthe%5D+%5BLoam%5D) 3 [Pyroclasm](https://web.archive.org/web/20060821000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPyroclasm%5D) 3 [Soulless Revival](https://web.archive.org/web/20060821000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoulless%5D+%5BRevival%5D) 2 [Time of Need](https://web.archive.org/web/20060821000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTime%5D+%5Bof%5D+%5BNeed%5D) 
-
-##### 3 (14)
-
-3 [Carven Caryatid](https://web.archive.org/web/20060821000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCarven%5D+%5BCaryatid%5D) 4 [Elder Pine of Jukai](https://web.archive.org/web/20060821000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElder%5D+%5BPine%5D+%5Bof%5D+%5BJukai%5D) 3 [Sasaya, Orochi Ascendant](https://web.archive.org/web/20060821000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSasaya,%5D+%5BOrochi%5D+%5BAscendant%5D) 4 [Kodama's Reach](https://web.archive.org/web/20060821000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKodama%5D+%5BReach%5D) 
-
-##### 8 (2)
-
-2 [Patron of the Orochi](https://web.archive.org/web/20060821000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPatron%5D+%5Bof%5D+%5Bthe%5D+%5BOrochi%5D) 
-
-36 Cards 
-
-##### Common (42)
-
-12 [Forest](https://web.archive.org/web/20060821000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 7 [Mountain](https://web.archive.org/web/20060821000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 2 [Swamp](https://web.archive.org/web/20060821000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 4 [Elder Pine of Jukai](https://web.archive.org/web/20060821000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElder%5D+%5BPine%5D+%5Bof%5D+%5BJukai%5D) 4 [Hana Kami](https://web.archive.org/web/20060821000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHana%5D+%5BKami%5D) 4 [Glacial Ray](https://web.archive.org/web/20060821000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGlacial%5D+%5BRay%5D) 4 [Kodama's Reach](https://web.archive.org/web/20060821000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKodama%5D+%5BReach%5D) 3 [Soulless Revival](https://web.archive.org/web/20060821000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoulless%5D+%5BRevival%5D) 2 [Time of Need](https://web.archive.org/web/20060821000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTime%5D+%5Bof%5D+%5BNeed%5D) 
-
-##### Uncommon (12)
-
-3 [Quicksand](https://web.archive.org/web/20060821000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BQuicksand%5D) 3 [Carven Caryatid](https://web.archive.org/web/20060821000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCarven%5D+%5BCaryatid%5D) 3 [Blaze](https://web.archive.org/web/20060821000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlaze%5D) 3 [Pyroclasm](https://web.archive.org/web/20060821000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPyroclasm%5D) 
-
-##### Rare (6)
-
-2 [Patron of the Orochi](https://web.archive.org/web/20060821000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPatron%5D+%5Bof%5D+%5Bthe%5D+%5BOrochi%5D) 3 [Sasaya, Orochi Ascendant](https://web.archive.org/web/20060821000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSasaya,%5D+%5BOrochi%5D+%5BAscendant%5D) 1 [Life from the Loam](https://web.archive.org/web/20060821000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLife%5D+%5Bfrom%5D+%5Bthe%5D+%5BLoam%5D) 
-
-60 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-
-[Deal Another Hand](https://web.archive.org/web/20060821000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Elder+Pine+of+Jukai)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Hana+Kami)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Carven+Caryatid)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Kodama%27s+Reach)
-
-a:16:{i:0;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Forest";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"12";}i:1;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Mountain";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"7";}i:2;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Quicksand";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"3";}i:3;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:5:"Swamp";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"2";}i:4;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Carven Caryatid";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";}i:5;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Elder Pine of Jukai";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:6;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Hana Kami";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:7;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Patron of the Orochi";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";}i:8;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:24:"Sasaya, Orochi Ascendant";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";}i:9;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:5:"Blaze";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"3";}i:10;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Glacial Ray";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";}i:11;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Kodama's Reach";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";}i:12;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Life from the Loam";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";}i:13;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Pyroclasm";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"3";}i:14;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Soulless Revival";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"3";}i:15;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Time of Need";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"2";}} 
+<section class="archive-deck" data-deck id="sasaya_spirits_">
+<h2>Sasaya Spirits 2.0</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (16)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCarven%5D+%5BCaryatid%5D">Carven Caryatid</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElder%5D+%5BPine%5D+%5Bof%5D+%5BJukai%5D">Elder Pine of Jukai</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHana%5D+%5BKami%5D">Hana Kami</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPatron%5D+%5Bof%5D+%5Bthe%5D+%5BOrochi%5D">Patron of the Orochi</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSasaya,%5D+%5BOrochi%5D+%5BAscendant%5D">Sasaya, Orochi Ascendant</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (13)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlaze%5D">Blaze</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKodama%5D+%5BReach%5D">Kodama's Reach</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLife%5D+%5Bfrom%5D+%5Bthe%5D+%5BLoam%5D">Life from the Loam</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPyroclasm%5D">Pyroclasm</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTime%5D+%5Bof%5D+%5BNeed%5D">Time of Need</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (7)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGlacial%5D+%5BRay%5D">Glacial Ray</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoulless%5D+%5BRevival%5D">Soulless Revival</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (24)</h4>
+<ul>
+<li data-quantity="12"><span class="archive-deck-quantity">12</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D">Forest</a></li>
+<li data-quantity="7"><span class="archive-deck-quantity">7</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D">Mountain</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BQuicksand%5D">Quicksand</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D">Swamp</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 **Out**: 1 [Life from the Loam](https://web.archive.org/web/20060821000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Life+from+the+Loam), 3 [Savage Twister](https://web.archive.org/web/20060821000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Savage+Twister)  
 **In**: 1 [Patron of the Orochi](https://web.archive.org/web/20060821000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Patron+of+the+Orochi), 3 [Pyroclasm](https://web.archive.org/web/20060821000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pyroclasm)
@@ -553,101 +368,51 @@ At this point, I haven't even come close to flipping Sasaya with this new versio
 
 I lose the Sasayas, Times of Need (since I no longer need to tutor for Sasaya), and the last [Life from the Loam](https://web.archive.org/web/20060821000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Life+from+the+Loam). I add in a third [Patron of the Orochi](https://web.archive.org/web/20060821000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Patron+of+the+Orochi), three [Sakura-Tribe Elder](https://web.archive.org/web/20060821000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sakura-Tribe+Elder)s (snakes plus mana-fixing) and three [Sosuke, Son of Seshiro](https://web.archive.org/web/20060821000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sosuke%2C+Son+of+Seshiro) (a solid beater, plus good for Snake-offerings).
 
-#### Snake Blaze
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (19)
-
-3 [Carven Caryatid](https://web.archive.org/web/20060821000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCarven%5D+%5BCaryatid%5D) 3 [Elder Pine of Jukai](https://web.archive.org/web/20060821000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElder%5D+%5BPine%5D+%5Bof%5D+%5BJukai%5D) 4 [Hana Kami](https://web.archive.org/web/20060821000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHana%5D+%5BKami%5D) 3 [Patron of the Orochi](https://web.archive.org/web/20060821000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPatron%5D+%5Bof%5D+%5Bthe%5D+%5BOrochi%5D) 3 [Sakura-Tribe Elder](https://web.archive.org/web/20060821000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSakura-Tribe%5D+%5BElder%5D) 3 [Sosuke, Son of Seshiro](https://web.archive.org/web/20060821000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSosuke,%5D+%5BSon%5D+%5Bof%5D+%5BSeshiro%5D) 
-
-##### Sorcery (10)
-
-3 [Blaze](https://web.archive.org/web/20060821000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlaze%5D) 4 [Kodama's Reach](https://web.archive.org/web/20060821000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKodama%5D+%5BReach%5D) 3 [Pyroclasm](https://web.archive.org/web/20060821000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPyroclasm%5D) 
-
-##### Instant (7)
-
-4 [Glacial Ray](https://web.archive.org/web/20060821000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGlacial%5D+%5BRay%5D) 3 [Soulless Revival](https://web.archive.org/web/20060821000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoulless%5D+%5BRevival%5D) 
-
-##### Land (24)
-
-12 [Forest](https://web.archive.org/web/20060821000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 7 [Mountain](https://web.archive.org/web/20060821000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 3 [Quicksand](https://web.archive.org/web/20060821000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BQuicksand%5D) 2 [Swamp](https://web.archive.org/web/20060821000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 
-
-60 Cards 
-
-##### Black (3)
-
-3 [Soulless Revival](https://web.archive.org/web/20060821000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoulless%5D+%5BRevival%5D) 
-
-##### Red (10)
-
-3 [Blaze](https://web.archive.org/web/20060821000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlaze%5D) 4 [Glacial Ray](https://web.archive.org/web/20060821000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGlacial%5D+%5BRay%5D) 3 [Pyroclasm](https://web.archive.org/web/20060821000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPyroclasm%5D) 
-
-##### Green (23)
-
-3 [Carven Caryatid](https://web.archive.org/web/20060821000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCarven%5D+%5BCaryatid%5D) 3 [Elder Pine of Jukai](https://web.archive.org/web/20060821000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElder%5D+%5BPine%5D+%5Bof%5D+%5BJukai%5D) 4 [Hana Kami](https://web.archive.org/web/20060821000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHana%5D+%5BKami%5D) 3 [Patron of the Orochi](https://web.archive.org/web/20060821000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPatron%5D+%5Bof%5D+%5Bthe%5D+%5BOrochi%5D) 3 [Sakura-Tribe Elder](https://web.archive.org/web/20060821000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSakura-Tribe%5D+%5BElder%5D) 3 [Sosuke, Son of Seshiro](https://web.archive.org/web/20060821000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSosuke,%5D+%5BSon%5D+%5Bof%5D+%5BSeshiro%5D) 4 [Kodama's Reach](https://web.archive.org/web/20060821000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKodama%5D+%5BReach%5D) 
-
-##### Colorless (24)
-
-12 [Forest](https://web.archive.org/web/20060821000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 7 [Mountain](https://web.archive.org/web/20060821000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 3 [Quicksand](https://web.archive.org/web/20060821000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BQuicksand%5D) 2 [Swamp](https://web.archive.org/web/20060821000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 
-
-60 Cards 
-
-##### 1 (7)
-
-4 [Hana Kami](https://web.archive.org/web/20060821000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHana%5D+%5BKami%5D) 3 [Blaze](https://web.archive.org/web/20060821000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlaze%5D) 
-
-##### 2 (13)
-
-3 [Sakura-Tribe Elder](https://web.archive.org/web/20060821000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSakura-Tribe%5D+%5BElder%5D) 4 [Glacial Ray](https://web.archive.org/web/20060821000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGlacial%5D+%5BRay%5D) 3 [Pyroclasm](https://web.archive.org/web/20060821000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPyroclasm%5D) 3 [Soulless Revival](https://web.archive.org/web/20060821000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoulless%5D+%5BRevival%5D) 
-
-##### 3 (10)
-
-3 [Carven Caryatid](https://web.archive.org/web/20060821000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCarven%5D+%5BCaryatid%5D) 3 [Elder Pine of Jukai](https://web.archive.org/web/20060821000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElder%5D+%5BPine%5D+%5Bof%5D+%5BJukai%5D) 4 [Kodama's Reach](https://web.archive.org/web/20060821000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKodama%5D+%5BReach%5D) 
-
-##### 4 (3)
-
-3 [Sosuke, Son of Seshiro](https://web.archive.org/web/20060821000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSosuke,%5D+%5BSon%5D+%5Bof%5D+%5BSeshiro%5D) 
-
-##### 8 (3)
-
-3 [Patron of the Orochi](https://web.archive.org/web/20060821000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPatron%5D+%5Bof%5D+%5Bthe%5D+%5BOrochi%5D) 
-
-36 Cards 
-
-##### Common (42)
-
-12 [Forest](https://web.archive.org/web/20060821000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 7 [Mountain](https://web.archive.org/web/20060821000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 2 [Swamp](https://web.archive.org/web/20060821000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 3 [Elder Pine of Jukai](https://web.archive.org/web/20060821000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElder%5D+%5BPine%5D+%5Bof%5D+%5BJukai%5D) 4 [Hana Kami](https://web.archive.org/web/20060821000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHana%5D+%5BKami%5D) 3 [Sakura-Tribe Elder](https://web.archive.org/web/20060821000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSakura-Tribe%5D+%5BElder%5D) 4 [Glacial Ray](https://web.archive.org/web/20060821000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGlacial%5D+%5BRay%5D) 4 [Kodama's Reach](https://web.archive.org/web/20060821000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKodama%5D+%5BReach%5D) 3 [Soulless Revival](https://web.archive.org/web/20060821000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoulless%5D+%5BRevival%5D) 
-
-##### Uncommon (15)
-
-3 [Quicksand](https://web.archive.org/web/20060821000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BQuicksand%5D) 3 [Carven Caryatid](https://web.archive.org/web/20060821000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCarven%5D+%5BCaryatid%5D) 3 [Sosuke, Son of Seshiro](https://web.archive.org/web/20060821000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSosuke,%5D+%5BSon%5D+%5Bof%5D+%5BSeshiro%5D) 3 [Blaze](https://web.archive.org/web/20060821000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlaze%5D) 3 [Pyroclasm](https://web.archive.org/web/20060821000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPyroclasm%5D) 
-
-##### Rare (3)
-
-3 [Patron of the Orochi](https://web.archive.org/web/20060821000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPatron%5D+%5Bof%5D+%5Bthe%5D+%5BOrochi%5D) 
-
-60 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-
-[Deal Another Hand](https://web.archive.org/web/20060821000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Glacial+Ray)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Hana+Kami)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Patron+of+the+Orochi)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Quicksand)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Sosuke%2C+Son+of+Seshiro)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Glacial+Ray)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Carven+Caryatid)
-
-a:15:{i:0;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Forest";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"12";}i:1;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Mountain";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"7";}i:2;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Quicksand";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"3";}i:3;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:5:"Swamp";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"2";}i:4;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Carven Caryatid";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";}i:5;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Elder Pine of Jukai";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";}i:6;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Hana Kami";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:7;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Patron of the Orochi";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";}i:8;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Sakura-Tribe Elder";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";}i:9;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:22:"Sosuke, Son of Seshiro";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";}i:10;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:5:"Blaze";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"3";}i:11;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Glacial Ray";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";}i:12;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Kodama's Reach";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";}i:13;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Pyroclasm";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"3";}i:14;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Soulless Revival";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"3";}} 
+<section class="archive-deck" data-deck id="snake_blaze">
+<h2>Snake Blaze</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (19)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCarven%5D+%5BCaryatid%5D">Carven Caryatid</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElder%5D+%5BPine%5D+%5Bof%5D+%5BJukai%5D">Elder Pine of Jukai</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHana%5D+%5BKami%5D">Hana Kami</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPatron%5D+%5Bof%5D+%5Bthe%5D+%5BOrochi%5D">Patron of the Orochi</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSakura-Tribe%5D+%5BElder%5D">Sakura-Tribe Elder</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSosuke,%5D+%5BSon%5D+%5Bof%5D+%5BSeshiro%5D">Sosuke, Son of Seshiro</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (10)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlaze%5D">Blaze</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKodama%5D+%5BReach%5D">Kodama's Reach</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPyroclasm%5D">Pyroclasm</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (7)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGlacial%5D+%5BRay%5D">Glacial Ray</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoulless%5D+%5BRevival%5D">Soulless Revival</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (24)</h4>
+<ul>
+<li data-quantity="12"><span class="archive-deck-quantity">12</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D">Forest</a></li>
+<li data-quantity="7"><span class="archive-deck-quantity">7</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D">Mountain</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BQuicksand%5D">Quicksand</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D">Swamp</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 **In**: 1 [Patron of the Orochi](https://web.archive.org/web/20060821000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Patron+of+the+Orochi), 3 [Sakura-Tribe Elder](https://web.archive.org/web/20060821000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sakura-Tribe+Elder), 3 [Sosuke, Son of Seshiro](https://web.archive.org/web/20060821000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sosuke%2C+Son+of+Seshiro)  
 **Out**: 1 [Life from the Loam](https://web.archive.org/web/20060821000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Life+from+the+Loam), 3 Sasaya, 1 [Elder Pine of Jukai](https://web.archive.org/web/20060821000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Elder+Pine+of+Jukai), 2 [Time of Need](https://web.archive.org/web/20060821000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Time+of+Need)

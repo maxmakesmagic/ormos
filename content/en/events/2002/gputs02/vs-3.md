@@ -478,29 +478,99 @@ Turn 2、Turn 3 と岡本がアヌーリッドを連続召還。いきなり並�
 
 緑 2 - 黒 1
 
-Tsuyoshi Fujita 
+<section class="archive-deck" data-deck>
+<h2>Tsuyoshi Fujita</h2>
+<p class="archive-deck-subtitle">GP Utsunomiya Final Draft</p>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (40)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>16 lands</h4>
+<ul>
+<li data-quantity="15"><span class="archive-deck-quantity">15</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Forest">Forest</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Tranquil+Thicket">Tranquil Thicket</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>20 creatures</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Birchlore+Rangers">Birchlore Rangers</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Broohatch+Nantuko">Broohatch Nantuko</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Elven+Pathcutter">Elven Pathcutter</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Elven+Riders">Elven Riders</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Elvish+Warrior">Elvish Warrior</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Snarling+Undorak">Snarling Undorak</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Spitting+Gourna">Spitting Gourna</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Symbiotic+Beast">Symbiotic Beast</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Symbiotic+Elf">Symbiotic Elf</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Taunting+Elf">Taunting Elf</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Tempting+Wurm">Tempting Wurm</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Treespring+Lorian">Treespring Lorian</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Venomspout+Brackus">Venomspout Brackus</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Wellwisher">Wellwisher</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Wirewood+Elf">Wirewood Elf</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Wirewood+Herald">Wirewood Herald</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Wirewood+Savage">Wirewood Savage</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>4 other spells</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Crown+of+Vigor">Crown of Vigor</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Explosive+Vegetation">Explosive Vegetation</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Tribal+Unity">Tribal Unity</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Vitality+Charm">Vitality Charm</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
-GP Utsunomiya Final Draft
 
-[![View a sample hand of this deck](https://i.ormos.uk/b4/b1/b4b1cd4db83413dd60cb392a5774d1cb699cdbad1c855057956f91e70ab413bc.png)](https://web.archive.org/web/20090603211304/https://www.wizards.com/magic/samplehand.asp?x=sideboard/gputs02/qf2&decknum=1) 
 
-  
- 
-
-<table>&#10;        <tbody><tr>&#10;          <td>&#10;            <table>&#10;              <tbody><tr>&#10;                <td colspan="2">&#10;                  <p>Main Deck</p>&#10;                  <p>40 cards&#10;                    </p>&#10;                </td>&#10;              </tr>&#10;              <tr>&#10;                <td>15 &#10;                      <a>Forest</a><br>1 &#10;                      <a>Tranquil Thicket</a><br><hr>16 lands<br><br><br>2 &#10;                      <a>Birchlore Rangers</a><br>1 &#10;                      <a>Broohatch Nantuko</a><br>1 &#10;                      <a>Elven Pathcutter</a><br>1 &#10;                      <a>Elven Riders</a><br>1 &#10;                      <a>Elvish Warrior</a><br>1 &#10;                      <a>Snarling Undorak</a><br>1 &#10;                      <a>Spitting Gourna</a><br>1 &#10;                      <a>Symbiotic Beast</a><br>1 &#10;                      <a>Symbiotic Elf</a><br>1 &#10;                      <a>Taunting Elf</a><br>1 &#10;                      <a>Tempting Wurm</a><br>1 &#10;                      <a>Treespring Lorian</a><br>1 &#10;                      <a>Venomspout Brackus</a><br>1 &#10;                      <a>Wellwisher</a><br>1 &#10;                      <a>Wirewood Elf</a><br>2 &#10;                      <a>Wirewood Herald</a><br>2 &#10;                      <a>Wirewood Savage</a><br><hr>20 creatures</td>&#10;                <td>1 &#10;                      <a>Crown of Vigor</a><br>1 &#10;                      <a>Explosive Vegetation</a><br>1 &#10;                      <a>Tribal Unity</a><br>1 &#10;                      <a>Vitality Charm</a><br><hr>4 other spells</td>&#10;              </tr>&#10;            </tbody></table>&#10;          </td>&#10;          <td>&#10;            <table>&#10;              <tbody><tr>&#10;                <td>&#10;                  <p>Sideboard</p>&#10;                  <p>&#10;                </p></td>&#10;              </tr>&#10;              <tr>&#10;                <td>&#10;                  <hr>&#10;                  0 sideboard cards&#10;                </td>&#10;              </tr>&#10;            </tbody></table>&#10;          </td>&#10;        </tr>&#10;      </tbody></table>
-
-  
- 
-
-  
-
-Djinn Okamoto 
-
-GP Utsunomiya Final Draft
-
-[![View a sample hand of this deck](https://i.ormos.uk/b4/b1/b4b1cd4db83413dd60cb392a5774d1cb699cdbad1c855057956f91e70ab413bc.png)](https://web.archive.org/web/20090603211304/https://www.wizards.com/magic/samplehand.asp?x=sideboard/gputs02/qf2&decknum=2) 
-
-  
- 
-
-<table>&#10;        <tbody><tr>&#10;          <td>&#10;            <table>&#10;              <tbody><tr>&#10;                <td colspan="2">&#10;                  <p>Main Deck</p>&#10;                  <p>40 cards&#10;                    </p>&#10;                </td>&#10;              </tr>&#10;              <tr>&#10;                <td>16 &#10;                      <a>Swamp</a><br><hr>16 lands<br><br><br>2 &#10;                      <a>Fallen Cleric</a><br>1 &#10;                      <a>Festering Goblin</a><br>2 &#10;                      <a>Haunted Cadaver</a><br>1 &#10;                      <a>Nantuko Husk</a><br>1 &#10;                      <a>Prowling Pangolin</a><br>1 &#10;                      <a>Screeching Buzzard</a><br>2 &#10;                      <a>Shepherd of Rot</a><br>1 &#10;                      <a>Silent Specter</a><br>1 &#10;                      <a>Spined Basher</a><br>3 &#10;                      <a>Wretched Anurid</a><br><hr>15 creatures</td>&#10;                <td>1 &#10;                      <a>Chain of Smog</a><br>1 &#10;                      <a>Crown of Suspicion</a><br>2 &#10;                      <a>Dirge of Dread</a><br>1 &#10;                      <a>Feeding Frenzy</a><br>1 &#10;                      <a>Misery Charm</a><br>1 &#10;                      <a>Swat</a><br>2 &#10;                      <a>Syphon Soul</a><br><hr>9 other spells</td>&#10;              </tr>&#10;            </tbody></table>&#10;          </td>&#10;          <td>&#10;            <table>&#10;              <tbody><tr>&#10;                <td>&#10;                  <p>Sideboard</p>&#10;                  <p>&#10;                </p></td>&#10;              </tr>&#10;              <tr>&#10;                <td>&#10;                  <hr>&#10;                  0 sideboard cards&#10;                </td>&#10;              </tr>&#10;            </tbody></table>&#10;          </td>&#10;        </tr>&#10;      </tbody></table>
+<section class="archive-deck" data-deck>
+<h2>Djinn Okamoto</h2>
+<p class="archive-deck-subtitle">GP Utsunomiya Final Draft</p>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (40)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>16 lands</h4>
+<ul>
+<li data-quantity="16"><span class="archive-deck-quantity">16</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Swamp">Swamp</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>15 creatures</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Fallen+Cleric">Fallen Cleric</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Festering+Goblin">Festering Goblin</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Haunted+Cadaver">Haunted Cadaver</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Nantuko+Husk">Nantuko Husk</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Prowling+Pangolin">Prowling Pangolin</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Screeching+Buzzard">Screeching Buzzard</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Shepherd+of+Rot">Shepherd of Rot</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Silent+Specter">Silent Specter</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Spined+Basher">Spined Basher</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Wretched+Anurid">Wretched Anurid</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>9 other spells</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Chain+of+Smog">Chain of Smog</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Crown+of+Suspicion">Crown of Suspicion</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Dirge+of+Dread">Dirge of Dread</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Feeding+Frenzy">Feeding Frenzy</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Misery+Charm">Misery Charm</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Swat">Swat</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Syphon+Soul">Syphon Soul</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>

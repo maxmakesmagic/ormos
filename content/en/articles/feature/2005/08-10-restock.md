@@ -142,105 +142,58 @@ Just getting infinite [Restock](https://web.archive.org/web/20050810000000/https
 
 My deck for this week is a casual Legacy-legal land destruction deck. Legacy is still a largely unexplored format, so I don't know exactly what I'm trying to attack. Shooting in the dark, here is what I've come up with (and obviously this one is less budget-minded than some others have been):
 
-#### Restock
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (8)
-
-4 [Birds of Paradise](https://web.archive.org/web/20050810000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBirds%5D+%5Bof%5D+%5BParadise%5D) 4 [Avenging Druid](https://web.archive.org/web/20050810000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAvenging%5D+%5BDruid%5D) 
-
-##### Sorcery (22)
-
-4 [Sinkhole](https://web.archive.org/web/20050810000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSinkhole%5D) 4 [Ice Storm](https://web.archive.org/web/20050810000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIce%5D+%5BStorm%5D) 3 [Plow Under](https://web.archive.org/web/20050810000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlow%5D+%5BUnder%5D) 3 [Restock](https://web.archive.org/web/20050810000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRestock%5D) 4 [Chainer's Edict](https://web.archive.org/web/20050810000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChainer%5D+%5BEdict%5D) 4 [Cabal Therapy](https://web.archive.org/web/20050810000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCabal%5D+%5BTherapy%5D) 
-
-##### Artifact (3)
-
-3 [Spellweaver Helix](https://web.archive.org/web/20050810000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpellweaver%5D+%5BHelix%5D) 
-
-##### Enchantment (4)
-
-4 [Pernicious Deed](https://web.archive.org/web/20050810000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPernicious%5D+%5BDeed%5D) 
-
-##### Land (23)
-
-4 [Llanowar Wastes](https://web.archive.org/web/20050810000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLlanowar%5D+%5BWastes%5D) 4 [Bayou](https://web.archive.org/web/20050810000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBayou%5D) 4 [Wasteland](https://web.archive.org/web/20050810000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWasteland%5D) 3 [Treetop Village](https://web.archive.org/web/20050810000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTreetop%5D+%5BVillage%5D) 2 [Krosan Verge](https://web.archive.org/web/20050810000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKrosan%5D+%5BVerge%5D) 3 [Scrubland](https://web.archive.org/web/20050810000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScrubland%5D) 3 [Savannah](https://web.archive.org/web/20050810000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSavannah%5D) 
-
-60 Cards 
-
-##### Black (12)
-
-4 [Sinkhole](https://web.archive.org/web/20050810000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSinkhole%5D) 4 [Chainer's Edict](https://web.archive.org/web/20050810000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChainer%5D+%5BEdict%5D) 4 [Cabal Therapy](https://web.archive.org/web/20050810000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCabal%5D+%5BTherapy%5D) 
-
-##### Green (18)
-
-4 [Birds of Paradise](https://web.archive.org/web/20050810000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBirds%5D+%5Bof%5D+%5BParadise%5D) 4 [Avenging Druid](https://web.archive.org/web/20050810000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAvenging%5D+%5BDruid%5D) 4 [Ice Storm](https://web.archive.org/web/20050810000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIce%5D+%5BStorm%5D) 3 [Plow Under](https://web.archive.org/web/20050810000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlow%5D+%5BUnder%5D) 3 [Restock](https://web.archive.org/web/20050810000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRestock%5D) 
-
-##### Multi colored (4)
-
-4 [Pernicious Deed](https://web.archive.org/web/20050810000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPernicious%5D+%5BDeed%5D) 
-
-##### Colorless (26)
-
-4 [Llanowar Wastes](https://web.archive.org/web/20050810000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLlanowar%5D+%5BWastes%5D) 4 [Bayou](https://web.archive.org/web/20050810000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBayou%5D) 4 [Wasteland](https://web.archive.org/web/20050810000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWasteland%5D) 3 [Treetop Village](https://web.archive.org/web/20050810000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTreetop%5D+%5BVillage%5D) 2 [Krosan Verge](https://web.archive.org/web/20050810000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKrosan%5D+%5BVerge%5D) 3 [Scrubland](https://web.archive.org/web/20050810000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScrubland%5D) 3 [Savannah](https://web.archive.org/web/20050810000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSavannah%5D) 3 [Spellweaver Helix](https://web.archive.org/web/20050810000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpellweaver%5D+%5BHelix%5D) 
-
-60 Cards 
-
-##### 1 (8)
-
-4 [Birds of Paradise](https://web.archive.org/web/20050810000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBirds%5D+%5Bof%5D+%5BParadise%5D) 4 [Cabal Therapy](https://web.archive.org/web/20050810000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCabal%5D+%5BTherapy%5D) 
-
-##### 2 (8)
-
-4 [Sinkhole](https://web.archive.org/web/20050810000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSinkhole%5D) 4 [Chainer's Edict](https://web.archive.org/web/20050810000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChainer%5D+%5BEdict%5D) 
-
-##### 3 (15)
-
-4 [Avenging Druid](https://web.archive.org/web/20050810000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAvenging%5D+%5BDruid%5D) 4 [Ice Storm](https://web.archive.org/web/20050810000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIce%5D+%5BStorm%5D) 4 [Pernicious Deed](https://web.archive.org/web/20050810000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPernicious%5D+%5BDeed%5D) 3 [Spellweaver Helix](https://web.archive.org/web/20050810000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpellweaver%5D+%5BHelix%5D) 
-
-##### 5 (6)
-
-3 [Plow Under](https://web.archive.org/web/20050810000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlow%5D+%5BUnder%5D) 3 [Restock](https://web.archive.org/web/20050810000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRestock%5D) 
-
-37 Cards 
-
-##### Common (4)
-
-4 [Avenging Druid](https://web.archive.org/web/20050810000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAvenging%5D+%5BDruid%5D) 
-
-##### Uncommon (20)
-
-3 [Treetop Village](https://web.archive.org/web/20050810000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTreetop%5D+%5BVillage%5D) 2 [Krosan Verge](https://web.archive.org/web/20050810000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKrosan%5D+%5BVerge%5D) 4 [Ice Storm](https://web.archive.org/web/20050810000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIce%5D+%5BStorm%5D) 3 [Restock](https://web.archive.org/web/20050810000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRestock%5D) 4 [Chainer's Edict](https://web.archive.org/web/20050810000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChainer%5D+%5BEdict%5D) 4 [Cabal Therapy](https://web.archive.org/web/20050810000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCabal%5D+%5BTherapy%5D) 
-
-##### Rare (32)
-
-4 [Llanowar Wastes](https://web.archive.org/web/20050810000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLlanowar%5D+%5BWastes%5D) 4 [Bayou](https://web.archive.org/web/20050810000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBayou%5D) 3 [Scrubland](https://web.archive.org/web/20050810000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScrubland%5D) 3 [Savannah](https://web.archive.org/web/20050810000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSavannah%5D) 4 [Birds of Paradise](https://web.archive.org/web/20050810000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBirds%5D+%5Bof%5D+%5BParadise%5D) 4 [Sinkhole](https://web.archive.org/web/20050810000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSinkhole%5D) 3 [Plow Under](https://web.archive.org/web/20050810000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlow%5D+%5BUnder%5D) 4 [Pernicious Deed](https://web.archive.org/web/20050810000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPernicious%5D+%5BDeed%5D) 3 [Spellweaver Helix](https://web.archive.org/web/20050810000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpellweaver%5D+%5BHelix%5D) 
-
-##### Mythic (4)
-
-4 [Wasteland](https://web.archive.org/web/20050810000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWasteland%5D) 
-
-60 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Llanowar+Wastes)
-
-[Deal Another Hand](https://web.archive.org/web/20050810000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Krosan+Verge)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Avenging+Druid)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Spellweaver+Helix)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Chainer%27s+Edict)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Savannah)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Pernicious+Deed)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Ice+Storm)
-
-a:17:{i:0;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Llanowar Wastes";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";}i:1;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:5:"Bayou";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";}i:2;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Wasteland";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";}i:3;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Treetop Village";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"3";}i:4;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Krosan Verge";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"2";}i:5;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Scrubland";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"3";}i:6;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Savannah";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"3";}i:7;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Birds of Paradise";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:8;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Avenging Druid";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:9;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Sinkhole";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";}i:10;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Ice Storm";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";}i:11;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Plow Under";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"3";}i:12;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:7:"Restock";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"3";}i:13;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Pernicious Deed";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"4";}i:14;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Spellweaver Helix";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"3";}i:15;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Chainer's Edict";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";}i:16;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Cabal Therapy";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";}} 
+<section class="archive-deck" data-deck id="restock">
+<h2>Restock</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (8)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBirds%5D+%5Bof%5D+%5BParadise%5D">Birds of Paradise</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAvenging%5D+%5BDruid%5D">Avenging Druid</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (22)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSinkhole%5D">Sinkhole</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIce%5D+%5BStorm%5D">Ice Storm</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlow%5D+%5BUnder%5D">Plow Under</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRestock%5D">Restock</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChainer%5D+%5BEdict%5D">Chainer's Edict</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCabal%5D+%5BTherapy%5D">Cabal Therapy</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (3)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpellweaver%5D+%5BHelix%5D">Spellweaver Helix</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPernicious%5D+%5BDeed%5D">Pernicious Deed</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (23)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLlanowar%5D+%5BWastes%5D">Llanowar Wastes</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBayou%5D">Bayou</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWasteland%5D">Wasteland</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTreetop%5D+%5BVillage%5D">Treetop Village</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKrosan%5D+%5BVerge%5D">Krosan Verge</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScrubland%5D">Scrubland</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSavannah%5D">Savannah</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 ![Krosan Verge](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Krosan+Verge)
 

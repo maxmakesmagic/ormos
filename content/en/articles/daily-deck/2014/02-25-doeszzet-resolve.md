@@ -119,20 +119,77 @@ One thing I love about Chris's deck is the use of Brimaz, King of Oreskos alongs
 
 As far as WUx Control decks go, this version looks to be among the best in *Born of the Gods* Standard. 
 
-Chris Yarbrough's RWU Control 
-
-Standard
-
-[![View a sample hand of this deck](https://i.ormos.uk/b4/b1/b4b1cd4db83413dd60cb392a5774d1cb699cdbad1c855057956f91e70ab413bc.png)](https://web.archive.org/web/20140225000000/http://www.wizards.com/magic/samplehand.asp?x=mtg/daily/deck/1437&decknum=1) 
-
-[![Download a .dek file for use in Magic Online](https://i.ormos.uk/7d/67/7d67a37edff07800cb466fa53a1880fe4f5a9f5af21d4a85210e22956ee20ec0.png)](https://web.archive.org/web/20140225000000/http://www.wizards.com/magic/mtgdailydeck1437x1.dek?x=mtg/daily/deck/1437&decknum=1) 
-
-  
- 
-
-<table>&#10;          <tbody><tr>&#10;            <td colspan="2">&#10;              <p>Main Deck</p>&#10;              <p>60 cards&#10;									</p>&#10;            </td>&#10;            <td>&#10;          </td></tr>&#10;          <tr>&#10;            <td>4 &#10;&#10;		<a>Hallowed Fountain</a><br>2 &#10;&#10;		<a>Island</a><br>2 &#10;&#10;		<a>Mountain</a><br>2 &#10;&#10;		<a>Plains</a><br>4 &#10;&#10;		<a>Sacred Foundry</a><br>4 &#10;&#10;		<a>Steam Vents</a><br>4 &#10;&#10;		<a>Temple of Enlightenment</a><br>4 &#10;&#10;		<a>Temple of Triumph</a><br><hr>26 lands<br><br>1 &#10;&#10;		<a>Ætherling</a><br><hr>1 creature<br><br></td>&#10;            <td>2 &#10;&#10;		<a>Assemble the Legion</a><br>2 &#10;&#10;		<a>Azorius Charm</a><br>1 &#10;&#10;		<a>Counterflux</a><br>4 &#10;&#10;		<a>Detention Sphere</a><br>3 &#10;&#10;		<a>Dissolve</a><br>1 &#10;&#10;		<a>Fated Retribution</a><br>2 &#10;&#10;		<a>Izzet Charm</a><br>3 &#10;&#10;		<a>Mizzium Mortars</a><br>1 &#10;&#10;		<a>Revoke Existence</a><br>4 &#10;&#10;		<a>Sphinx's Revelation</a><br>4 &#10;&#10;		<a>Supreme Verdict</a><br>1 &#10;&#10;		<a>Syncopate</a><br><hr>28 other spells<br><br>2 &#10;&#10;		<a>Elspeth, Sun's Champion</a><br>3 &#10;&#10;		<a>Jace, Architect of Thought</a><br><hr>5 planeswalkers<br><br></td>&#10;            <td>&#10;              <div>&#10;                &#10;              </div>&#10;              <div>&#10;                <div>&#10;                  <b>&#10;                    <i>Sideboard</i>&#10;                  </b>&#10;                </div>2 &#10;&#10;		<a>Anger of the Gods</a><br>3 &#10;&#10;		<a>Brimaz, King of Oreskos</a><br>1 &#10;&#10;		<a>Counterflux</a><br>1 &#10;&#10;		<a>Gainsay</a><br>1 &#10;&#10;		<a>Negate</a><br>1 &#10;&#10;		<a>Ratchet Bomb</a><br>3 &#10;&#10;		<a>Renounce the Guilds</a><br>2 &#10;&#10;		<a>Stormbreath Dragon</a><br>1 &#10;&#10;		<a>Wear // Tear</a><br><hr>15 sideboard cards<br><br></div>&#10;            </td>&#10;          </tr>&#10;        </tbody></table>
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&multiverseid=10100000&type=card) 
+<section class="archive-deck" data-deck>
+<h2>Chris Yarbrough's RWU Control</h2>
+<p class="archive-deck-subtitle">Standard</p>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>26 lands</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Hallowed+Fountain">Hallowed Fountain</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Island">Island</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Mountain">Mountain</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Plains">Plains</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Sacred+Foundry">Sacred Foundry</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Steam+Vents">Steam Vents</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Temple+of+Enlightenment">Temple of Enlightenment</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Temple+of+Triumph">Temple of Triumph</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>1 creature</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=%C3%86therling">Ætherling</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>28 other spells</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Assemble+the+Legion">Assemble the Legion</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Azorius+Charm">Azorius Charm</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Counterflux">Counterflux</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Detention+Sphere">Detention Sphere</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Dissolve">Dissolve</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Fated+Retribution">Fated Retribution</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Izzet+Charm">Izzet Charm</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Mizzium+Mortars">Mizzium Mortars</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Revoke+Existence">Revoke Existence</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Sphinx%27s+Revelation">Sphinx's Revelation</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Supreme+Verdict">Supreme Verdict</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Syncopate">Syncopate</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>5 planeswalkers</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Elspeth%2C+Sun%27s+Champion">Elspeth, Sun's Champion</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Jace%2C+Architect+of+Thought">Jace, Architect of Thought</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (15)</h3>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Anger+of+the+Gods">Anger of the Gods</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Brimaz%2C+King+of+Oreskos">Brimaz, King of Oreskos</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Counterflux">Counterflux</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Gainsay">Gainsay</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Negate">Negate</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Ratchet+Bomb">Ratchet Bomb</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Renounce+the+Guilds">Renounce the Guilds</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Stormbreath+Dragon">Stormbreath Dragon</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Wear+%2F%2F+Tear">Wear // Tear</a></li>
+</ul>
+</div>
+</div>
+</div>
+<p><a href="http://www.wizards.com/magic/mtgdailydeck1437x1.dek?x=mtg/daily/deck/1437&amp;decknum=1">Download Magic Online deck</a></p>
+</section>
 
   
  

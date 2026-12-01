@@ -101,99 +101,55 @@ Although the fetch lands were included to trigger Titania, they're also rather g
 
 [Khalni Heart Expedition](https://web.archive.org/web/20141110000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Khalni+Heart+Expedition) also works quite well with landfall. Although it doesn't help you sacrifice lands, it does accelerate you straight to five mana and beyond. Those extra lands can help you cast your creatures without sacrificing all the fetch lands you already have on the battlefield. Similarly, [Lotus Cobra](https://web.archive.org/web/20141110000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lotus+Cobra) can produce an alarming amount of mana very early in the game, allowing you to cast Titania as soon as turn three with no other assistance. 
 
-#### Argothian Exploration
-
-##### 
-
-[![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)](https://web.archive.org/web/20141110000000/http://magic.wizards.com/en/decklist/deck-list-3a6c93959412f871d4d76347574b8808.txt?n=Argothian%20Exploration)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (16)
-
-4 [Titania, Protector of Argoth](https://web.archive.org/web/20141110000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Titania,]+[Protector]+[of]+[Argoth]) 4 [Lotus Cobra](https://web.archive.org/web/20141110000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Lotus]+[Cobra]) 4 [Rampaging Baloths](https://web.archive.org/web/20141110000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Rampaging]+[Baloths]) 4 [Avenger of Zendikar](https://web.archive.org/web/20141110000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Avenger]+[of]+[Zendikar]) 
-
-##### Sorcery (6)
-
-3 [Summer Bloom](https://web.archive.org/web/20141110000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Summer]+[Bloom]) 3 [Life from the Loam](https://web.archive.org/web/20141110000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Life]+[from]+[the]+[Loam]) 
-
-##### Artifact (4)
-
-4 [Crucible of Worlds](https://web.archive.org/web/20141110000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Crucible]+[of]+[Worlds]) 
-
-##### Enchantment (8)
-
-4 [Exploration](https://web.archive.org/web/20141110000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Exploration]) 4 [Khalni Heart Expedition](https://web.archive.org/web/20141110000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Khalni]+[Heart]+[Expedition]) 
-
-##### Land (26)
-
-12 [Forest](https://web.archive.org/web/20141110000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Forest]) 4 [Wooded Foothills](https://web.archive.org/web/20141110000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Wooded]+[Foothills]) 4 [Windswept Heath](https://web.archive.org/web/20141110000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Windswept]+[Heath]) 4 [Verdant Catacombs](https://web.archive.org/web/20141110000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Verdant]+[Catacombs]) 2 [Misty Rainforest](https://web.archive.org/web/20141110000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Misty]+[Rainforest]) 
-
-60 Cards 
-
-##### Green (30)
-
-4 [Titania, Protector of Argoth](https://web.archive.org/web/20141110000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Titania,]+[Protector]+[of]+[Argoth]) 4 [Lotus Cobra](https://web.archive.org/web/20141110000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Lotus]+[Cobra]) 4 [Exploration](https://web.archive.org/web/20141110000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Exploration]) 3 [Summer Bloom](https://web.archive.org/web/20141110000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Summer]+[Bloom]) 4 [Rampaging Baloths](https://web.archive.org/web/20141110000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Rampaging]+[Baloths]) 4 [Avenger of Zendikar](https://web.archive.org/web/20141110000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Avenger]+[of]+[Zendikar]) 4 [Khalni Heart Expedition](https://web.archive.org/web/20141110000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Khalni]+[Heart]+[Expedition]) 3 [Life from the Loam](https://web.archive.org/web/20141110000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Life]+[from]+[the]+[Loam]) 
-
-##### Colorless (30)
-
-4 [Crucible of Worlds](https://web.archive.org/web/20141110000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Crucible]+[of]+[Worlds]) 12 [Forest](https://web.archive.org/web/20141110000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Forest]) 4 [Wooded Foothills](https://web.archive.org/web/20141110000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Wooded]+[Foothills]) 4 [Windswept Heath](https://web.archive.org/web/20141110000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Windswept]+[Heath]) 4 [Verdant Catacombs](https://web.archive.org/web/20141110000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Verdant]+[Catacombs]) 2 [Misty Rainforest](https://web.archive.org/web/20141110000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Misty]+[Rainforest]) 
-
-60 Cards 
-
-##### 1 (4)
-
-4 [Exploration](https://web.archive.org/web/20141110000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Exploration]) 
-
-##### 2 (14)
-
-4 [Lotus Cobra](https://web.archive.org/web/20141110000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Lotus]+[Cobra]) 3 [Summer Bloom](https://web.archive.org/web/20141110000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Summer]+[Bloom]) 4 [Khalni Heart Expedition](https://web.archive.org/web/20141110000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Khalni]+[Heart]+[Expedition]) 3 [Life from the Loam](https://web.archive.org/web/20141110000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Life]+[from]+[the]+[Loam]) 
-
-##### 3 (4)
-
-4 [Crucible of Worlds](https://web.archive.org/web/20141110000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Crucible]+[of]+[Worlds]) 
-
-##### 5 (4)
-
-4 [Titania, Protector of Argoth](https://web.archive.org/web/20141110000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Titania,]+[Protector]+[of]+[Argoth]) 
-
-##### 6 (4)
-
-4 [Rampaging Baloths](https://web.archive.org/web/20141110000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Rampaging]+[Baloths]) 
-
-##### 7 (4)
-
-4 [Avenger of Zendikar](https://web.archive.org/web/20141110000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Avenger]+[of]+[Zendikar]) 
-
-34 Cards 
-
-##### Common (16)
-
-4 [Khalni Heart Expedition](https://web.archive.org/web/20141110000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Khalni]+[Heart]+[Expedition]) 12 [Forest](https://web.archive.org/web/20141110000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Forest]) 
-
-##### Rare (28)
-
-4 [Crucible of Worlds](https://web.archive.org/web/20141110000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Crucible]+[of]+[Worlds]) 4 [Exploration](https://web.archive.org/web/20141110000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Exploration]) 3 [Summer Bloom](https://web.archive.org/web/20141110000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Summer]+[Bloom]) 4 [Wooded Foothills](https://web.archive.org/web/20141110000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Wooded]+[Foothills]) 4 [Windswept Heath](https://web.archive.org/web/20141110000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Windswept]+[Heath]) 4 [Verdant Catacombs](https://web.archive.org/web/20141110000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Verdant]+[Catacombs]) 2 [Misty Rainforest](https://web.archive.org/web/20141110000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Misty]+[Rainforest]) 3 [Life from the Loam](https://web.archive.org/web/20141110000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Life]+[from]+[the]+[Loam]) 
-
-##### Mythic (16)
-
-4 [Titania, Protector of Argoth](https://web.archive.org/web/20141110000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Titania,]+[Protector]+[of]+[Argoth]) 4 [Lotus Cobra](https://web.archive.org/web/20141110000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Lotus]+[Cobra]) 4 [Rampaging Baloths](https://web.archive.org/web/20141110000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Rampaging]+[Baloths]) 4 [Avenger of Zendikar](https://web.archive.org/web/20141110000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Avenger]+[of]+[Zendikar]) 
-
-60 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Titania%2C+Protector+of+Argoth) 
-
-[Deal Another Hand](https://web.archive.org/web/20141110000000/http://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Crucible+of+Worlds)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Khalni+Heart+Expedition)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Windswept+Heath)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Avenger+of+Zendikar)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Khalni+Heart+Expedition)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Lotus+Cobra)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Avenger+of+Zendikar)
+<section class="archive-deck" data-deck id="argothian_exploration">
+<h2>Argothian Exploration</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (16)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Titania,]+[Protector]+[of]+[Argoth]">Titania, Protector of Argoth</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Lotus]+[Cobra]">Lotus Cobra</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Rampaging]+[Baloths]">Rampaging Baloths</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Avenger]+[of]+[Zendikar]">Avenger of Zendikar</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (6)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Summer]+[Bloom]">Summer Bloom</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Life]+[from]+[the]+[Loam]">Life from the Loam</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Crucible]+[of]+[Worlds]">Crucible of Worlds</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (8)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Exploration]">Exploration</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Khalni]+[Heart]+[Expedition]">Khalni Heart Expedition</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (26)</h4>
+<ul>
+<li data-quantity="12"><span class="archive-deck-quantity">12</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Forest]">Forest</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Wooded]+[Foothills]">Wooded Foothills</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Windswept]+[Heath]">Windswept Heath</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Verdant]+[Catacombs]">Verdant Catacombs</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Misty]+[Rainforest]">Misty Rainforest</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 # There's Always a Catch
 
@@ -221,103 +177,55 @@ For that, I'll turn to the card that makes this kind of deck work: [Repercussion
 
 It's always good to have backup, so I'll include some for both pieces. [Idyllic Tutor](https://web.archive.org/web/20141110000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Idyllic+Tutor) can search for [Repercussion](https://web.archive.org/web/20141110000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Repercussion) if you don't draw it, and [Blasphemous Act](https://web.archive.org/web/20141110000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blasphemous+Act) can pump out even more damage than [Incite Rebellion](https://web.archive.org/web/20141110000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Incite+Rebellion), dealing 13 to every creature on the battlefield. To help you cast the deck's expensive spells more easily, [Ruby Medallion](https://web.archive.org/web/20141110000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ruby+Medallion) will reduce their cost by one each time. In addition, [Worn Powerstone](https://web.archive.org/web/20141110000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Worn+Powerstone) gives you two mana straight up, making [Urza's Armor](https://web.archive.org/web/20141110000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Urza%27s+Armor) something you can cast on turn four without too much trouble. 
 
-#### Serious Repercussions
-
-##### 
-
-[![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)](https://web.archive.org/web/20141110000000/http://magic.wizards.com/en/decklist/deck-list-1c22b9a6d84abe5a970a5f414ee9814b.txt?n=Serious%20Repercussions)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (4)
-
-4 [Varchild's War-Riders](https://web.archive.org/web/20141110000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Varchild]+[War-Riders]) 
-
-##### Sorcery (12)
-
-4 [Incite Rebellion](https://web.archive.org/web/20141110000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Incite]+[Rebellion]) 4 [Blasphemous Act](https://web.archive.org/web/20141110000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Blasphemous]+[Act]) 4 [Idyllic Tutor](https://web.archive.org/web/20141110000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Idyllic]+[Tutor]) 
-
-##### Artifact (16)
-
-4 [Urza's Armor](https://web.archive.org/web/20141110000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Urza]+[Armor]) 4 [Worn Powerstone](https://web.archive.org/web/20141110000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Worn]+[Powerstone]) 4 [Ruby Medallion](https://web.archive.org/web/20141110000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ruby]+[Medallion]) 4 [Expedition Map](https://web.archive.org/web/20141110000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Expedition]+[Map]) 
-
-##### Enchantment (4)
-
-4 [Repercussion](https://web.archive.org/web/20141110000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Repercussion]) 
-
-##### Land (24)
-
-4 [Forbidden Orchard](https://web.archive.org/web/20141110000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Forbidden]+[Orchard]) 9 [Mountain](https://web.archive.org/web/20141110000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mountain]) 4 [Sacred Foundry](https://web.archive.org/web/20141110000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sacred]+[Foundry]) 4 [Arid Mesa](https://web.archive.org/web/20141110000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Arid]+[Mesa]) 3 [Rugged Prairie](https://web.archive.org/web/20141110000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Rugged]+[Prairie]) 
-
-60 Cards 
-
-##### White (4)
-
-4 [Idyllic Tutor](https://web.archive.org/web/20141110000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Idyllic]+[Tutor]) 
-
-##### Red (16)
-
-4 [Repercussion](https://web.archive.org/web/20141110000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Repercussion]) 4 [Incite Rebellion](https://web.archive.org/web/20141110000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Incite]+[Rebellion]) 4 [Blasphemous Act](https://web.archive.org/web/20141110000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Blasphemous]+[Act]) 4 [Varchild's War-Riders](https://web.archive.org/web/20141110000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Varchild]+[War-Riders]) 
-
-##### Colorless (40)
-
-4 [Urza's Armor](https://web.archive.org/web/20141110000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Urza]+[Armor]) 4 [Forbidden Orchard](https://web.archive.org/web/20141110000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Forbidden]+[Orchard]) 4 [Worn Powerstone](https://web.archive.org/web/20141110000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Worn]+[Powerstone]) 9 [Mountain](https://web.archive.org/web/20141110000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mountain]) 4 [Ruby Medallion](https://web.archive.org/web/20141110000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ruby]+[Medallion]) 4 [Expedition Map](https://web.archive.org/web/20141110000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Expedition]+[Map]) 4 [Sacred Foundry](https://web.archive.org/web/20141110000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sacred]+[Foundry]) 4 [Arid Mesa](https://web.archive.org/web/20141110000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Arid]+[Mesa]) 3 [Rugged Prairie](https://web.archive.org/web/20141110000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Rugged]+[Prairie]) 
-
-60 Cards 
-
-##### 1 (4)
-
-4 [Expedition Map](https://web.archive.org/web/20141110000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Expedition]+[Map]) 
-
-##### 2 (8)
-
-4 [Varchild's War-Riders](https://web.archive.org/web/20141110000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Varchild]+[War-Riders]) 4 [Ruby Medallion](https://web.archive.org/web/20141110000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ruby]+[Medallion]) 
-
-##### 3 (12)
-
-4 [Repercussion](https://web.archive.org/web/20141110000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Repercussion]) 4 [Worn Powerstone](https://web.archive.org/web/20141110000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Worn]+[Powerstone]) 4 [Idyllic Tutor](https://web.archive.org/web/20141110000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Idyllic]+[Tutor]) 
-
-##### 6 (8)
-
-4 [Incite Rebellion](https://web.archive.org/web/20141110000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Incite]+[Rebellion]) 4 [Urza's Armor](https://web.archive.org/web/20141110000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Urza]+[Armor]) 
-
-##### 9 (4)
-
-4 [Blasphemous Act](https://web.archive.org/web/20141110000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Blasphemous]+[Act]) 
-
-36 Cards 
-
-##### Common (13)
-
-9 [Mountain](https://web.archive.org/web/20141110000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mountain]) 4 [Expedition Map](https://web.archive.org/web/20141110000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Expedition]+[Map]) 
-
-##### Uncommon (8)
-
-4 [Urza's Armor](https://web.archive.org/web/20141110000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Urza]+[Armor]) 4 [Worn Powerstone](https://web.archive.org/web/20141110000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Worn]+[Powerstone]) 
-
-##### Rare (35)
-
-4 [Repercussion](https://web.archive.org/web/20141110000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Repercussion]) 4 [Incite Rebellion](https://web.archive.org/web/20141110000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Incite]+[Rebellion]) 4 [Blasphemous Act](https://web.archive.org/web/20141110000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Blasphemous]+[Act]) 4 [Varchild's War-Riders](https://web.archive.org/web/20141110000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Varchild]+[War-Riders]) 4 [Ruby Medallion](https://web.archive.org/web/20141110000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ruby]+[Medallion]) 4 [Idyllic Tutor](https://web.archive.org/web/20141110000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Idyllic]+[Tutor]) 4 [Sacred Foundry](https://web.archive.org/web/20141110000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sacred]+[Foundry]) 4 [Arid Mesa](https://web.archive.org/web/20141110000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Arid]+[Mesa]) 3 [Rugged Prairie](https://web.archive.org/web/20141110000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Rugged]+[Prairie]) 
-
-##### Mythic (4)
-
-4 [Forbidden Orchard](https://web.archive.org/web/20141110000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Forbidden]+[Orchard]) 
-
-60 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Repercussion) 
-
-[Deal Another Hand](https://web.archive.org/web/20141110000000/http://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Incite+Rebellion)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Idyllic+Tutor)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Incite+Rebellion)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forbidden+Orchard)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Idyllic+Tutor)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Expedition+Map)
+<section class="archive-deck" data-deck id="serious_repercussions">
+<h2>Serious Repercussions</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Varchild]+[War-Riders]">Varchild's War-Riders</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (12)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Incite]+[Rebellion]">Incite Rebellion</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Blasphemous]+[Act]">Blasphemous Act</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Idyllic]+[Tutor]">Idyllic Tutor</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (16)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Urza]+[Armor]">Urza's Armor</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Worn]+[Powerstone]">Worn Powerstone</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ruby]+[Medallion]">Ruby Medallion</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Expedition]+[Map]">Expedition Map</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Repercussion]">Repercussion</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (24)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Forbidden]+[Orchard]">Forbidden Orchard</a></li>
+<li data-quantity="9"><span class="archive-deck-quantity">9</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mountain]">Mountain</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sacred]+[Foundry]">Sacred Foundry</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Arid]+[Mesa]">Arid Mesa</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Rugged]+[Prairie]">Rugged Prairie</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 # Time to Wake Up
 
@@ -343,107 +251,52 @@ However, not every game will go so well, so I'm including some defense as well. 
 
 I'm also including some backup for [Wake the Dead](https://web.archive.org/web/20141110000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wake+the+Dead). [Feldon of the Third Path](https://web.archive.org/web/20141110000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Feldon+of+the+Third+Path) won't kill your opponent all at once, but he can get there with just two activations. Make a hasty copy of a [Bogardan Hellkite](https://web.archive.org/web/20141110000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bogardan+Hellkite) in your graveyard, and you can get in a total of 10 damage. Since nothing happens to the creature card in your graveyard, you can do the same thing again next turn. 
 
-#### Sleeping Dragons
-
-##### 
-
-[![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)](https://web.archive.org/web/20141110000000/http://magic.wizards.com/en/decklist/deck-list-5c07771e517e5ec1c2ac6589bc895f27.txt?n=Sleeping%20Dragons)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (10)
-
-4 [Bogardan Hellkite](https://web.archive.org/web/20141110000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Bogardan]+[Hellkite]) 4 [Flayer of the Hatebound](https://web.archive.org/web/20141110000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Flayer]+[of]+[the]+[Hatebound]) 2 [Feldon of the Third Path](https://web.archive.org/web/20141110000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Feldon]+[of]+[the]+[Third]+[Path]) 
-
-##### Sorcery (15)
-
-4 [Buried Alive](https://web.archive.org/web/20141110000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Buried]+[Alive]) 4 [Faithless Looting](https://web.archive.org/web/20141110000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Faithless]+[Looting]) 4 [Demonic Collusion](https://web.archive.org/web/20141110000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Demonic]+[Collusion]) 3 [Damnation](https://web.archive.org/web/20141110000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Damnation]) 
-
-##### Instant (11)
-
-4 [Wake the Dead](https://web.archive.org/web/20141110000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Wake]+[the]+[Dead]) 4 [Entomb](https://web.archive.org/web/20141110000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Entomb]) 3 [Hero's Downfall](https://web.archive.org/web/20141110000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Hero]+[Downfall]) 
-
-##### Land (24)
-
-4 [Blood Crypt](https://web.archive.org/web/20141110000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Blood]+[Crypt]) 4 [Graven Cairns](https://web.archive.org/web/20141110000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Graven]+[Cairns]) 4 [Temple of Malice](https://web.archive.org/web/20141110000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Temple]+[of]+[Malice]) 4 [Bloodstained Mire](https://web.archive.org/web/20141110000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Bloodstained]+[Mire]) 3 [Mountain](https://web.archive.org/web/20141110000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mountain]) 5 [Swamp](https://web.archive.org/web/20141110000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Swamp]) 
-
-60 Cards 
-
-##### Black (22)
-
-4 [Wake the Dead](https://web.archive.org/web/20141110000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Wake]+[the]+[Dead]) 4 [Buried Alive](https://web.archive.org/web/20141110000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Buried]+[Alive]) 4 [Entomb](https://web.archive.org/web/20141110000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Entomb]) 4 [Demonic Collusion](https://web.archive.org/web/20141110000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Demonic]+[Collusion]) 3 [Hero's Downfall](https://web.archive.org/web/20141110000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Hero]+[Downfall]) 3 [Damnation](https://web.archive.org/web/20141110000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Damnation]) 
-
-##### Red (14)
-
-4 [Bogardan Hellkite](https://web.archive.org/web/20141110000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Bogardan]+[Hellkite]) 4 [Flayer of the Hatebound](https://web.archive.org/web/20141110000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Flayer]+[of]+[the]+[Hatebound]) 4 [Faithless Looting](https://web.archive.org/web/20141110000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Faithless]+[Looting]) 2 [Feldon of the Third Path](https://web.archive.org/web/20141110000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Feldon]+[of]+[the]+[Third]+[Path]) 
-
-##### Colorless (24)
-
-4 [Blood Crypt](https://web.archive.org/web/20141110000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Blood]+[Crypt]) 4 [Graven Cairns](https://web.archive.org/web/20141110000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Graven]+[Cairns]) 4 [Temple of Malice](https://web.archive.org/web/20141110000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Temple]+[of]+[Malice]) 4 [Bloodstained Mire](https://web.archive.org/web/20141110000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Bloodstained]+[Mire]) 3 [Mountain](https://web.archive.org/web/20141110000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mountain]) 5 [Swamp](https://web.archive.org/web/20141110000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Swamp]) 
-
-60 Cards 
-
-##### 1 (8)
-
-4 [Entomb](https://web.archive.org/web/20141110000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Entomb]) 4 [Faithless Looting](https://web.archive.org/web/20141110000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Faithless]+[Looting]) 
-
-##### 2 (4)
-
-4 [Wake the Dead](https://web.archive.org/web/20141110000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Wake]+[the]+[Dead]) 
-
-##### 3 (9)
-
-4 [Buried Alive](https://web.archive.org/web/20141110000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Buried]+[Alive]) 2 [Feldon of the Third Path](https://web.archive.org/web/20141110000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Feldon]+[of]+[the]+[Third]+[Path]) 3 [Hero's Downfall](https://web.archive.org/web/20141110000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Hero]+[Downfall]) 
-
-##### 4 (3)
-
-3 [Damnation](https://web.archive.org/web/20141110000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Damnation]) 
-
-##### 5 (4)
-
-4 [Demonic Collusion](https://web.archive.org/web/20141110000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Demonic]+[Collusion]) 
-
-##### 6 (4)
-
-4 [Flayer of the Hatebound](https://web.archive.org/web/20141110000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Flayer]+[of]+[the]+[Hatebound]) 
-
-##### 8 (4)
-
-4 [Bogardan Hellkite](https://web.archive.org/web/20141110000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Bogardan]+[Hellkite]) 
-
-36 Cards 
-
-##### Common (12)
-
-4 [Faithless Looting](https://web.archive.org/web/20141110000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Faithless]+[Looting]) 3 [Mountain](https://web.archive.org/web/20141110000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mountain]) 5 [Swamp](https://web.archive.org/web/20141110000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Swamp]) 
-
-##### Uncommon (4)
-
-4 [Buried Alive](https://web.archive.org/web/20141110000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Buried]+[Alive]) 
-
-##### Rare (38)
-
-4 [Wake the Dead](https://web.archive.org/web/20141110000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Wake]+[the]+[Dead]) 4 [Entomb](https://web.archive.org/web/20141110000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Entomb]) 4 [Flayer of the Hatebound](https://web.archive.org/web/20141110000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Flayer]+[of]+[the]+[Hatebound]) 4 [Demonic Collusion](https://web.archive.org/web/20141110000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Demonic]+[Collusion]) 3 [Hero's Downfall](https://web.archive.org/web/20141110000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Hero]+[Downfall]) 3 [Damnation](https://web.archive.org/web/20141110000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Damnation]) 4 [Blood Crypt](https://web.archive.org/web/20141110000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Blood]+[Crypt]) 4 [Graven Cairns](https://web.archive.org/web/20141110000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Graven]+[Cairns]) 4 [Temple of Malice](https://web.archive.org/web/20141110000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Temple]+[of]+[Malice]) 4 [Bloodstained Mire](https://web.archive.org/web/20141110000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Bloodstained]+[Mire]) 
-
-##### Mythic (6)
-
-4 [Bogardan Hellkite](https://web.archive.org/web/20141110000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Bogardan]+[Hellkite]) 2 [Feldon of the Third Path](https://web.archive.org/web/20141110000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Feldon]+[of]+[the]+[Third]+[Path]) 
-
-60 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Wake+the+Dead) 
-
-[Deal Another Hand](https://web.archive.org/web/20141110000000/http://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Damnation)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Damnation)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Hero%27s+Downfall)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Buried+Alive)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Graven+Cairns)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Faithless+Looting)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
+<section class="archive-deck" data-deck id="sleeping_dragons">
+<h2>Sleeping Dragons</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (10)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Bogardan]+[Hellkite]">Bogardan Hellkite</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Flayer]+[of]+[the]+[Hatebound]">Flayer of the Hatebound</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Feldon]+[of]+[the]+[Third]+[Path]">Feldon of the Third Path</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (15)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Buried]+[Alive]">Buried Alive</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Faithless]+[Looting]">Faithless Looting</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Demonic]+[Collusion]">Demonic Collusion</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Damnation]">Damnation</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (11)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Wake]+[the]+[Dead]">Wake the Dead</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Entomb]">Entomb</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Hero]+[Downfall]">Hero's Downfall</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (24)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Blood]+[Crypt]">Blood Crypt</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Graven]+[Cairns]">Graven Cairns</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Temple]+[of]+[Malice]">Temple of Malice</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Bloodstained]+[Mire]">Bloodstained Mire</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mountain]">Mountain</a></li>
+<li data-quantity="5"><span class="archive-deck-quantity">5</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Swamp]">Swamp</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 # Either a Newspaper or a Bleeding Zebra
 

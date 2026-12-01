@@ -440,7 +440,55 @@ Antoine opened Gelectrode, Shrieking Grotesque and Dagerclaw Imp. Daggerclaw imp
  If he had taken the Red guy, Antoine's third pack would have been Izzet Signet, 2 Train of thoughts, Izzet chronarch, Stratozepilid, and Orzhov Euthanist. Instead he picked the Imp over the 0/1, Grotesque over one Train of Thoughts, Euthanist is less good in his deck and Chronarch is one of his three splashes.  
  Of course Antoine had two Selesnya Signet, so adding white would have been easier, but in the case he would really have wanted to go UBW, the Grotesque would have been better than Daggerclaw Imp in his deck. Here's Antoine's deck in the end. Pretty solid, with three 4/4 flyers for the kill. The presence of five colors seems a little weird, but the mana can apparently support them.
 
-<table><tbody><tr><td><img src="https://i.ormos.uk/dc/12/dc12b9c1e939289f6bee35666f67243cf213e7e463c41a5b1bfaaf30fa343ae2.jpg"></td><td><img src="https://i.ormos.uk/38/ff/38ffb626620d9bd97eb2e5a38f393ef8df8f46f3dea283a2c2e2f94cc092773f.jpg"></td><td><img src="https://i.ormos.uk/32/5e/325e174c0225ae0d3af86e47ee0fb571531bf284ace88b2b896e9599fd027c27.jpg"></td></tr>&#10;<tr><td><img src="https://i.ormos.uk/0a/72/0a72a998d97c36b5cf4d1301f2d7ccefceef07606590bfea8079f36a75eb5f74.jpg"></td><td>&#10;<table>&#10;<tbody><tr>&#10;<td colspan="3"><a href="https://web.archive.org/web/20060401000000/http://www.wizards.com/magic/samplehand.asp?x=mtgcom/corner/8&amp;decknum=1"><img alt="View a sample hand of this deck" src="https://i.ormos.uk/89/ee/89eebd5ce5d06d74c9ba059ac0595ba3e248212a27cb4e6d0fedc5dfc936cb40.gif"></a><p><b>Antoine Ruel - GP Cardiff top 8</b><br><br>40 cards&#10;</p>&#10;</td>&#10;</tr>&#10;<tr>&#10;<td colspan="3"></td>&#10;</tr>&#10;<tr>&#10;<td>7 &#10;	<a>Island</a><br>7 &#10;	<a>Swamp</a><br>1 &#10;	<a>Boros Garrison</a><br><hr>15 land&#10;&#10; &#10;            </td>&#10;<td>2 &#10;	<a>Dimir House Guard</a><br>1 &#10;	<a>Stinkweed Imp</a><br>1 &#10;	<a>Woebringer Demon</a><br>2 &#10;	<a>Dimir Infiltrator</a><br>1 &#10;	<a>Moroii</a><br>1 &#10;	<a>Shambling Shell</a><br>1 &#10;	<a>Shrieking Grotesque</a><br>1 &#10;	<a>Stratozeppelid</a><br>1 &#10;	<a>Vertigo Spawn</a><br>1 &#10;	<a>Daggerclaw Imp</a><br>1 &#10;	<a>Orzhov Euthanist</a><br>1 &#10;	<a>Izzet Chronarch</a><br>1 &#10;	<a>Petrahydrox</a><br><hr>15 creatures&#10;&#10; &#10;            </td>&#10;<td>1 &#10;	<a>Izzet Signet</a><br>1 &#10;	<a>Shadow Lance</a><br>1 &#10;	<a>Train of Thought</a><br>1 &#10;	<a>Golgari Signet</a><br>2 &#10;	<a>Selesnya Signet</a><br>1 &#10;	<a>Dream Leash</a><br>2 &#10;	<a>Last Gasp</a><br>1 &#10;	<a>Necromantic Thirst</a><br><hr>10 other spells&#10;&#10; &#10;            </td>&#10;</tr>&#10;</tbody></table>&#10;</td><td><img src="https://i.ormos.uk/67/d9/67d900e12213f689bdf605cf2c381fa91a32dd523050b5c0578e97908ada0ef8.jpg"></td></tr>&#10;<tr><td><img src="https://i.ormos.uk/c6/f8/c6f8d56b8b03dc3f42dd27f8009b8f96f45c517be16c894ba2ba4ed7f5fa26bb.jpg"></td><td><img src="https://i.ormos.uk/cf/28/cf28ee9cfec87fd7f73e406189f200b43515c2fe9faf07bc50acdde49dbd2bbe.jpg"></td><td><img src="https://i.ormos.uk/74/06/740650ba45b3ea48732dd5a4f68e29e4cdf7d6deead7ed98425e1ccdd08bc023.jpg"></td></tr>&#10;</tbody></table>
+<section class="archive-deck" data-deck>
+<h2>Antoine Ruel - GP Cardiff top 8</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (40)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>15 land</h4>
+<ul>
+<li data-quantity="7"><span class="archive-deck-quantity">7</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Island">Island</a></li>
+<li data-quantity="7"><span class="archive-deck-quantity">7</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Swamp">Swamp</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Boros+Garrison">Boros Garrison</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>15 creatures</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Dimir+House+Guard">Dimir House Guard</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Stinkweed+Imp">Stinkweed Imp</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Woebringer+Demon">Woebringer Demon</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Dimir+Infiltrator">Dimir Infiltrator</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Moroii">Moroii</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Shambling+Shell">Shambling Shell</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Shrieking+Grotesque">Shrieking Grotesque</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Stratozeppelid">Stratozeppelid</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Vertigo+Spawn">Vertigo Spawn</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Daggerclaw+Imp">Daggerclaw Imp</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Orzhov+Euthanist">Orzhov Euthanist</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Izzet+Chronarch">Izzet Chronarch</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Petrahydrox">Petrahydrox</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>10 other spells</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Izzet+Signet">Izzet Signet</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Shadow+Lance">Shadow Lance</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Train+of+Thought">Train of Thought</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Golgari+Signet">Golgari Signet</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Selesnya+Signet">Selesnya Signet</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Dream+Leash">Dream Leash</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Last+Gasp">Last Gasp</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Necromantic+Thirst">Necromantic Thirst</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 He lost his quarter final to *Julian Jardine* to Master Warcraft on game 1 and to a big mana flood on game 2. I know, for now, all the drafts I covered lost in the quarters, I'll try to talk about a winning deck next time!  
   

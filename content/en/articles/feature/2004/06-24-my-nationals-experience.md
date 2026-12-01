@@ -100,117 +100,71 @@ I ended up going 1-1 but did not get a chance to play a third round. Justin Gary
 
 This is the deck list I submitted on Monday morning:
 
-#### The One-Moxed Wonder by Alex Shvartsman & Justin Gary
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (11)
-
-4 [Furnace Dragon](https://web.archive.org/web/20040624000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFurnace%5D+%5BDragon%5D) 2 [Rorix Bladewing](https://web.archive.org/web/20040624000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRorix%5D+%5BBladewing%5D) 3 [Avarax](https://web.archive.org/web/20040624000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAvarax%5D) 2 [Solemn Simulacrum](https://web.archive.org/web/20040624000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSolemn%5D+%5BSimulacrum%5D) 
-
-##### Sorcery (6)
-
-4 [Pyroclasm](https://web.archive.org/web/20040624000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPyroclasm%5D) 2 [Slice and Dice](https://web.archive.org/web/20040624000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSlice%5D+%5Band%5D+%5BDice%5D) 
-
-##### Instant (10)
-
-2 [Pulse of the Forge](https://web.archive.org/web/20040624000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPulse%5D+%5Bof%5D+%5Bthe%5D+%5BForge%5D) 4 [Seething Song](https://web.archive.org/web/20040624000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeething%5D+%5BSong%5D) 4 [Electrostatic Bolt](https://web.archive.org/web/20040624000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElectrostatic%5D+%5BBolt%5D) 
-
-##### Artifact (9)
-
-4 [Talisman of Impulse](https://web.archive.org/web/20040624000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTalisman%5D+%5Bof%5D+%5BImpulse%5D) 4 [Damping Matrix](https://web.archive.org/web/20040624000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDamping%5D+%5BMatrix%5D) 1 [Chrome Mox](https://web.archive.org/web/20040624000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChrome%5D+%5BMox%5D) 
-
-##### Land (24)
-
-4 [Wooded Foothills](https://web.archive.org/web/20040624000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWooded%5D+%5BFoothills%5D) 2 [Forest](https://web.archive.org/web/20040624000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 4 [Darksteel Citadel](https://web.archive.org/web/20040624000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDarksteel%5D+%5BCitadel%5D) 3 [Great Furnace](https://web.archive.org/web/20040624000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGreat%5D+%5BFurnace%5D) 4 [Blinkmoth Nexus](https://web.archive.org/web/20040624000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlinkmoth%5D+%5BNexus%5D) 7 [Mountain](https://web.archive.org/web/20040624000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 
-
-60 Cards 
-
-##### Sideboard (15)
-
-1 [Pulse of the Forge](https://web.archive.org/web/20040624000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPulse%5D+%5Bof%5D+%5Bthe%5D+%5BForge%5D) 4 [Naturalize](https://web.archive.org/web/20040624000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNaturalize%5D) 4 [Stone Rain](https://web.archive.org/web/20040624000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStone%5D+%5BRain%5D) 4 [Molten Rain](https://web.archive.org/web/20040624000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMolten%5D+%5BRain%5D) 2 [Flashfires](https://web.archive.org/web/20040624000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlashfires%5D) 
-
-##### Red (36)
-
-4 [Furnace Dragon](https://web.archive.org/web/20040624000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFurnace%5D+%5BDragon%5D) 2 [Rorix Bladewing](https://web.archive.org/web/20040624000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRorix%5D+%5BBladewing%5D) 3 [Avarax](https://web.archive.org/web/20040624000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAvarax%5D) 3 [Pulse of the Forge](https://web.archive.org/web/20040624000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPulse%5D+%5Bof%5D+%5Bthe%5D+%5BForge%5D) 4 [Seething Song](https://web.archive.org/web/20040624000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeething%5D+%5BSong%5D) 4 [Pyroclasm](https://web.archive.org/web/20040624000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPyroclasm%5D) 2 [Slice and Dice](https://web.archive.org/web/20040624000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSlice%5D+%5Band%5D+%5BDice%5D) 4 [Electrostatic Bolt](https://web.archive.org/web/20040624000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElectrostatic%5D+%5BBolt%5D) 4 [Stone Rain](https://web.archive.org/web/20040624000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStone%5D+%5BRain%5D) 4 [Molten Rain](https://web.archive.org/web/20040624000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMolten%5D+%5BRain%5D) 2 [Flashfires](https://web.archive.org/web/20040624000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlashfires%5D) 
-
-##### Green (4)
-
-4 [Naturalize](https://web.archive.org/web/20040624000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNaturalize%5D) 
-
-##### Colorless (35)
-
-4 [Wooded Foothills](https://web.archive.org/web/20040624000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWooded%5D+%5BFoothills%5D) 2 [Forest](https://web.archive.org/web/20040624000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 4 [Darksteel Citadel](https://web.archive.org/web/20040624000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDarksteel%5D+%5BCitadel%5D) 3 [Great Furnace](https://web.archive.org/web/20040624000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGreat%5D+%5BFurnace%5D) 4 [Blinkmoth Nexus](https://web.archive.org/web/20040624000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlinkmoth%5D+%5BNexus%5D) 7 [Mountain](https://web.archive.org/web/20040624000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 2 [Solemn Simulacrum](https://web.archive.org/web/20040624000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSolemn%5D+%5BSimulacrum%5D) 4 [Talisman of Impulse](https://web.archive.org/web/20040624000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTalisman%5D+%5Bof%5D+%5BImpulse%5D) 4 [Damping Matrix](https://web.archive.org/web/20040624000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDamping%5D+%5BMatrix%5D) 1 [Chrome Mox](https://web.archive.org/web/20040624000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChrome%5D+%5BMox%5D) 
-
-75 Cards 
-
-##### 1 (4)
-
-4 [Electrostatic Bolt](https://web.archive.org/web/20040624000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElectrostatic%5D+%5BBolt%5D) 
-
-##### 2 (12)
-
-4 [Talisman of Impulse](https://web.archive.org/web/20040624000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTalisman%5D+%5Bof%5D+%5BImpulse%5D) 4 [Pyroclasm](https://web.archive.org/web/20040624000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPyroclasm%5D) 4 [Naturalize](https://web.archive.org/web/20040624000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNaturalize%5D) 
-
-##### 3 (19)
-
-3 [Pulse of the Forge](https://web.archive.org/web/20040624000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPulse%5D+%5Bof%5D+%5Bthe%5D+%5BForge%5D) 4 [Seething Song](https://web.archive.org/web/20040624000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeething%5D+%5BSong%5D) 4 [Damping Matrix](https://web.archive.org/web/20040624000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDamping%5D+%5BMatrix%5D) 4 [Stone Rain](https://web.archive.org/web/20040624000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStone%5D+%5BRain%5D) 4 [Molten Rain](https://web.archive.org/web/20040624000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMolten%5D+%5BRain%5D) 
-
-##### 4 (4)
-
-2 [Solemn Simulacrum](https://web.archive.org/web/20040624000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSolemn%5D+%5BSimulacrum%5D) 2 [Flashfires](https://web.archive.org/web/20040624000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlashfires%5D) 
-
-##### 5 (3)
-
-3 [Avarax](https://web.archive.org/web/20040624000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAvarax%5D) 
-
-##### 6 (4)
-
-2 [Rorix Bladewing](https://web.archive.org/web/20040624000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRorix%5D+%5BBladewing%5D) 2 [Slice and Dice](https://web.archive.org/web/20040624000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSlice%5D+%5Band%5D+%5BDice%5D) 
-
-##### 9 (4)
-
-4 [Furnace Dragon](https://web.archive.org/web/20040624000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFurnace%5D+%5BDragon%5D) 
-
-50 Cards 
-
-##### Common (28)
-
-2 [Forest](https://web.archive.org/web/20040624000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 3 [Great Furnace](https://web.archive.org/web/20040624000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGreat%5D+%5BFurnace%5D) 7 [Mountain](https://web.archive.org/web/20040624000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 4 [Seething Song](https://web.archive.org/web/20040624000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeething%5D+%5BSong%5D) 4 [Electrostatic Bolt](https://web.archive.org/web/20040624000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElectrostatic%5D+%5BBolt%5D) 4 [Naturalize](https://web.archive.org/web/20040624000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNaturalize%5D) 4 [Molten Rain](https://web.archive.org/web/20040624000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMolten%5D+%5BRain%5D) 
-
-##### Uncommon (19)
-
-4 [Darksteel Citadel](https://web.archive.org/web/20040624000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDarksteel%5D+%5BCitadel%5D) 3 [Avarax](https://web.archive.org/web/20040624000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAvarax%5D) 4 [Talisman of Impulse](https://web.archive.org/web/20040624000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTalisman%5D+%5Bof%5D+%5BImpulse%5D) 4 [Pyroclasm](https://web.archive.org/web/20040624000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPyroclasm%5D) 2 [Slice and Dice](https://web.archive.org/web/20040624000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSlice%5D+%5Band%5D+%5BDice%5D) 2 [Flashfires](https://web.archive.org/web/20040624000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlashfires%5D) 
-
-##### Rare (24)
-
-4 [Blinkmoth Nexus](https://web.archive.org/web/20040624000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlinkmoth%5D+%5BNexus%5D) 4 [Furnace Dragon](https://web.archive.org/web/20040624000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFurnace%5D+%5BDragon%5D) 2 [Rorix Bladewing](https://web.archive.org/web/20040624000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRorix%5D+%5BBladewing%5D) 2 [Solemn Simulacrum](https://web.archive.org/web/20040624000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSolemn%5D+%5BSimulacrum%5D) 3 [Pulse of the Forge](https://web.archive.org/web/20040624000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPulse%5D+%5Bof%5D+%5Bthe%5D+%5BForge%5D) 4 [Damping Matrix](https://web.archive.org/web/20040624000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDamping%5D+%5BMatrix%5D) 1 [Chrome Mox](https://web.archive.org/web/20040624000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChrome%5D+%5BMox%5D) 4 [Stone Rain](https://web.archive.org/web/20040624000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStone%5D+%5BRain%5D) 
-
-##### Mythic (4)
-
-4 [Wooded Foothills](https://web.archive.org/web/20040624000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWooded%5D+%5BFoothills%5D) 
-
-75 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Wooded+Foothills)
-
-[Deal Another Hand](https://web.archive.org/web/20040624000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Solemn+Simulacrum)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Slice+and+Dice)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Wooded+Foothills)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Avarax)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Seething+Song)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Seething+Song)
-
-a:22:{i:0;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Wooded Foothills";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";}i:1;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Forest";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"2";}i:2;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Darksteel Citadel";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";}i:3;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Great Furnace";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"3";}i:4;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Blinkmoth Nexus";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";}i:5;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Mountain";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"7";}i:6;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Furnace Dragon";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:7;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Rorix Bladewing";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";}i:8;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Avarax";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";}i:9;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Solemn Simulacrum";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";}i:10;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Pulse of the Forge";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"2";}i:11;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Seething Song";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";}i:12;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Talisman of Impulse";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"4";}i:13;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Damping Matrix";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"4";}i:14;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Pyroclasm";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";}i:15;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Slice and Dice";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"2";}i:16;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Electrostatic Bolt";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";}i:17;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Chrome Mox";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"1";}i:18;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Naturalize";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";i:0;}i:19;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Stone Rain";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";i:0;}i:20;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Molten Rain";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";i:0;}i:21;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Flashfires";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";i:0;}} 
+<section class="archive-deck" data-deck id="the_one-moxed_wonder_by_alex_shvartsman_amp_justin_gary">
+<h2>The One-Moxed Wonder by Alex Shvartsman &amp; Justin Gary</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (11)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFurnace%5D+%5BDragon%5D">Furnace Dragon</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRorix%5D+%5BBladewing%5D">Rorix Bladewing</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAvarax%5D">Avarax</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSolemn%5D+%5BSimulacrum%5D">Solemn Simulacrum</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (6)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPyroclasm%5D">Pyroclasm</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSlice%5D+%5Band%5D+%5BDice%5D">Slice and Dice</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (10)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPulse%5D+%5Bof%5D+%5Bthe%5D+%5BForge%5D">Pulse of the Forge</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeething%5D+%5BSong%5D">Seething Song</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElectrostatic%5D+%5BBolt%5D">Electrostatic Bolt</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (9)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTalisman%5D+%5Bof%5D+%5BImpulse%5D">Talisman of Impulse</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDamping%5D+%5BMatrix%5D">Damping Matrix</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChrome%5D+%5BMox%5D">Chrome Mox</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (24)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWooded%5D+%5BFoothills%5D">Wooded Foothills</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D">Forest</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDarksteel%5D+%5BCitadel%5D">Darksteel Citadel</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGreat%5D+%5BFurnace%5D">Great Furnace</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlinkmoth%5D+%5BNexus%5D">Blinkmoth Nexus</a></li>
+<li data-quantity="7"><span class="archive-deck-quantity">7</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D">Mountain</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (15)</h3>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPulse%5D+%5Bof%5D+%5Bthe%5D+%5BForge%5D">Pulse of the Forge</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNaturalize%5D">Naturalize</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStone%5D+%5BRain%5D">Stone Rain</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMolten%5D+%5BRain%5D">Molten Rain</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlashfires%5D">Flashfires</a></li>
+</ul>
+</div>
+</div>
+</div>
+</section>
 
 I found an Affinity deck in the first round, and things went exactly according to plan. I devastated him with Dragon every time, including a turn three [Furnace Dragon](https://web.archive.org/web/20040624000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Furnace+Dragon) (off a Talisman and [Seething Song](https://web.archive.org/web/20040624000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Seething+Song)). In the second round I found and killed me some Goblins. Third round was not looking so good, as my opponent was playing Forests. I managed to kill enough of his Birds and such to slow him down though and beat him up with my creatures before he could cast [Tooth and Nail](https://web.archive.org/web/20040624000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tooth+and+Nail). In the second game he had a really lame draw, further compounded by my land destruction spells, and so I somehow managed to win this really bad matchup to go 3-0 in constructed against a perfect sample of the metagame.
 

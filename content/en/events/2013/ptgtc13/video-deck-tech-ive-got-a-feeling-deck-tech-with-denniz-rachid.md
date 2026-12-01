@@ -90,17 +90,61 @@ Brian David-Marshall talks with two-time Pro Tour Top 8 competitor Denniz Rachid
 
   
 
-Denniz Rachid 
-
-Pro Tour Gatecrash - Standard
-
-[![View a sample hand of this deck](https://i.ormos.uk/b4/b1/b4b1cd4db83413dd60cb392a5774d1cb699cdbad1c855057956f91e70ab413bc.png)](https://web.archive.org/web/20130224174423/http://www.wizards.com/magic/samplehand.asp?x=mtg/daily/eventcoverage/ptgtc13/video13&decknum=1) 
-
-[![Download a .dek file for use in Magic Online](https://i.ormos.uk/7d/67/7d67a37edff07800cb466fa53a1880fe4f5a9f5af21d4a85210e22956ee20ec0.png)](https://web.archive.org/web/20130216000000/http://www.wizards.com/magic/mtgdailyeventcoverageptgtc13video13x1.dek?x=mtg/daily/eventcoverage/ptgtc13/video13&decknum=1) 
-
-  
- 
-
-<table>&#10;          <tbody><tr>&#10;            <td colspan="2">&#10;              <p>Main Deck</p>&#10;              <p>60 cards&#10;									</p>&#10;            </td>&#10;            <td>&#10;          </td></tr>&#10;          <tr>&#10;            <td>4 &#10;&#10;		<a>Cavern of Souls</a><br>4 &#10;&#10;		<a>Glacial Fortress</a><br>4 &#10;&#10;		<a>Hallowed Fountain</a><br>9 &#10;&#10;		<a>Plains</a><br><hr>21 lands<br><br>4 &#10;&#10;		<a>Boros Elite</a><br>4 &#10;&#10;		<a>Champing of the Parish</a><br>4 &#10;&#10;		<a>Doomed Traveler</a><br>3 &#10;&#10;		<a>Frontline Medic</a><br>4 &#10;&#10;		<a>Lyev Skyknight</a><br>2 &#10;&#10;		<a>Nearheath Pilgrim</a><br>1 &#10;&#10;		<a>Odric, Master Tactician</a><br>4 &#10;&#10;		<a>Precinct Captain</a><br>1 &#10;&#10;		<a>Riders of Gavony</a><br>3 &#10;&#10;		<a>Silverblade Paladin</a><br>4 &#10;&#10;		<a>Thalia, Guardian of Thraben</a><br>2 &#10;&#10;		<a>Wingcrafter</a><br><hr>36 creatures<br><br></td>&#10;            <td>3 &#10;&#10;		<a>Feeling of Dread</a><br><hr>3 other spells<br><br><div><b><i>Sideboard</i></b></div>4 &#10;&#10;		<a>Geist of Saint Traft</a><br>1 &#10;&#10;		<a>Island</a><br>3 &#10;&#10;		<a>Negate</a><br>2 &#10;&#10;		<a>Nevermore</a><br>2 &#10;&#10;		<a>Oblivion Ring</a><br>1 &#10;&#10;		<a>Odric, Master Tactician</a><br>2 &#10;&#10;		<a>Rest in Peace</a><br><hr>15 sideboard cards<br><br></td>&#10;            <td>&#10;              <div>&#10;                &#10;              </div>&#10;            </td>&#10;          </tr>&#10;        </tbody></table>
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&multiverseid=10100000&type=card)
+<section class="archive-deck" data-deck>
+<h2>Denniz Rachid</h2>
+<p class="archive-deck-subtitle">Pro Tour Gatecrash - Standard</p>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>21 lands</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Cavern+of+Souls">Cavern of Souls</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Glacial+Fortress">Glacial Fortress</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Hallowed+Fountain">Hallowed Fountain</a></li>
+<li data-quantity="9"><span class="archive-deck-quantity">9</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Plains">Plains</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>36 creatures</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Boros+Elite">Boros Elite</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Champing+of+the+Parish">Champing of the Parish</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Doomed+Traveler">Doomed Traveler</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Frontline+Medic">Frontline Medic</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Lyev+Skyknight">Lyev Skyknight</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Nearheath+Pilgrim">Nearheath Pilgrim</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Odric%2C+Master+Tactician">Odric, Master Tactician</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Precinct+Captain">Precinct Captain</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Riders+of+Gavony">Riders of Gavony</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Silverblade+Paladin">Silverblade Paladin</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Thalia%2C+Guardian+of+Thraben">Thalia, Guardian of Thraben</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Wingcrafter">Wingcrafter</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>3 other spells</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Feeling+of+Dread">Feeling of Dread</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (15)</h3>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Geist+of+Saint+Traft">Geist of Saint Traft</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Island">Island</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Negate">Negate</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Nevermore">Nevermore</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Oblivion+Ring">Oblivion Ring</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Odric%2C+Master+Tactician">Odric, Master Tactician</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Rest+in+Peace">Rest in Peace</a></li>
+</ul>
+</div>
+</div>
+</div>
+<p><a href="http://www.wizards.com/magic/mtgdailyeventcoverageptgtc13video13x1.dek?x=mtg/daily/eventcoverage/ptgtc13/video13&amp;decknum=1">Download Magic Online deck</a></p>
+</section>

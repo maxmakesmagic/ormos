@@ -123,113 +123,79 @@ There is a reason this card was spoiled so early. It sparked so many conversatio
 
 This card is not sexy. Yet sexy does not always lead us to the path to victory. Speaking of three-mana black (more or less) enchantments, as there ever been an uglier deck than Dennis Bentley's black-red [Necropotence](https://web.archive.org/web/20080501000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Necropotence) deck from U.S. Nationals 1996?
 
-#### Bentley Necro
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (12)
-
-4 [Hypnotic Specter](https://web.archive.org/web/20080501000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHypnotic%5D+%5BSpecter%5D) 4 [Black Knight](https://web.archive.org/web/20080501000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlack%5D+%5BKnight%5D) 4 [Order of the Ebon Hand](https://web.archive.org/web/20080501000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOrder%5D+%5Bof%5D+%5Bthe%5D+%5BEbon%5D+%5BHand%5D) 
-
-##### Sorcery (9)
-
-4 [Hymn to Tourach](https://web.archive.org/web/20080501000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHymn%5D+%5Bto%5D+%5BTourach%5D) 4 [Icequake](https://web.archive.org/web/20080501000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIcequake%5D) 1 [Fireball](https://web.archive.org/web/20080501000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFireball%5D) 
-
-##### Instant (8)
-
-4 [Dark Ritual](https://web.archive.org/web/20080501000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDark%5D+%5BRitual%5D) 4 [Lightning Bolt](https://web.archive.org/web/20080501000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLightning%5D+%5BBolt%5D) 
-
-##### Artifact (3)
-
-1 [Black Vise](https://web.archive.org/web/20080501000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlack%5D+%5BVise%5D) 1 [Zuran Orb](https://web.archive.org/web/20080501000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BZuran%5D+%5BOrb%5D) 1 [Ivory Tower](https://web.archive.org/web/20080501000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIvory%5D+%5BTower%5D) 
-
-##### Enchantment (4)
-
-3 [Necropotence](https://web.archive.org/web/20080501000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNecropotence%5D) 1 [Dystopia](https://web.archive.org/web/20080501000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDystopia%5D) 
-
-##### Land (24)
-
-4 [Sulfurous Springs](https://web.archive.org/web/20080501000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSulfurous%5D+%5BSprings%5D) 4 [Strip Mine](https://web.archive.org/web/20080501000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStrip%5D+%5BMine%5D) 2 [City of Brass](https://web.archive.org/web/20080501000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCity%5D+%5Bof%5D+%5BBrass%5D) 14 [Swamp](https://web.archive.org/web/20080501000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 
-
-60 Cards 
-
-##### Sideboard (15)
-
-3 [Dystopia](https://web.archive.org/web/20080501000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDystopia%5D) 1 [Contagion](https://web.archive.org/web/20080501000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BContagion%5D) 2 [Dance of the Dead](https://web.archive.org/web/20080501000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDance%5D+%5Bof%5D+%5Bthe%5D+%5BDead%5D) 2 [Dark Banishing](https://web.archive.org/web/20080501000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDark%5D+%5BBanishing%5D) 1 [Infernal Darkness](https://web.archive.org/web/20080501000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInfernal%5D+%5BDarkness%5D) 2 [Stromgald Cabal](https://web.archive.org/web/20080501000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStromgald%5D+%5BCabal%5D) 1 [Shatter](https://web.archive.org/web/20080501000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShatter%5D) 1 [Jester's Cap](https://web.archive.org/web/20080501000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJester%5D+%5BCap%5D) 2 [Serrated Arrows](https://web.archive.org/web/20080501000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSerrated%5D+%5BArrows%5D) 
-
-##### Black (39)
-
-4 [Hypnotic Specter](https://web.archive.org/web/20080501000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHypnotic%5D+%5BSpecter%5D) 4 [Black Knight](https://web.archive.org/web/20080501000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlack%5D+%5BKnight%5D) 4 [Order of the Ebon Hand](https://web.archive.org/web/20080501000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOrder%5D+%5Bof%5D+%5Bthe%5D+%5BEbon%5D+%5BHand%5D) 4 [Hymn to Tourach](https://web.archive.org/web/20080501000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHymn%5D+%5Bto%5D+%5BTourach%5D) 4 [Dark Ritual](https://web.archive.org/web/20080501000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDark%5D+%5BRitual%5D) 4 [Icequake](https://web.archive.org/web/20080501000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIcequake%5D) 3 [Necropotence](https://web.archive.org/web/20080501000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNecropotence%5D) 4 [Dystopia](https://web.archive.org/web/20080501000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDystopia%5D) 1 [Contagion](https://web.archive.org/web/20080501000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BContagion%5D) 2 [Dance of the Dead](https://web.archive.org/web/20080501000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDance%5D+%5Bof%5D+%5Bthe%5D+%5BDead%5D) 2 [Dark Banishing](https://web.archive.org/web/20080501000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDark%5D+%5BBanishing%5D) 1 [Infernal Darkness](https://web.archive.org/web/20080501000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInfernal%5D+%5BDarkness%5D) 2 [Stromgald Cabal](https://web.archive.org/web/20080501000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStromgald%5D+%5BCabal%5D) 
-
-##### Red (6)
-
-4 [Lightning Bolt](https://web.archive.org/web/20080501000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLightning%5D+%5BBolt%5D) 1 [Fireball](https://web.archive.org/web/20080501000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFireball%5D) 1 [Shatter](https://web.archive.org/web/20080501000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShatter%5D) 
-
-##### Colorless (30)
-
-4 [Sulfurous Springs](https://web.archive.org/web/20080501000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSulfurous%5D+%5BSprings%5D) 4 [Strip Mine](https://web.archive.org/web/20080501000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStrip%5D+%5BMine%5D) 2 [City of Brass](https://web.archive.org/web/20080501000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCity%5D+%5Bof%5D+%5BBrass%5D) 14 [Swamp](https://web.archive.org/web/20080501000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 1 [Black Vise](https://web.archive.org/web/20080501000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlack%5D+%5BVise%5D) 1 [Zuran Orb](https://web.archive.org/web/20080501000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BZuran%5D+%5BOrb%5D) 1 [Ivory Tower](https://web.archive.org/web/20080501000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIvory%5D+%5BTower%5D) 1 [Jester's Cap](https://web.archive.org/web/20080501000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJester%5D+%5BCap%5D) 2 [Serrated Arrows](https://web.archive.org/web/20080501000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSerrated%5D+%5BArrows%5D) 
-
-75 Cards 
-
-##### 1 (11)
-
-4 [Dark Ritual](https://web.archive.org/web/20080501000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDark%5D+%5BRitual%5D) 4 [Lightning Bolt](https://web.archive.org/web/20080501000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLightning%5D+%5BBolt%5D) 1 [Fireball](https://web.archive.org/web/20080501000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFireball%5D) 1 [Black Vise](https://web.archive.org/web/20080501000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlack%5D+%5BVise%5D) 1 [Ivory Tower](https://web.archive.org/web/20080501000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIvory%5D+%5BTower%5D) 
-
-##### 2 (15)
-
-4 [Black Knight](https://web.archive.org/web/20080501000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlack%5D+%5BKnight%5D) 4 [Order of the Ebon Hand](https://web.archive.org/web/20080501000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOrder%5D+%5Bof%5D+%5Bthe%5D+%5BEbon%5D+%5BHand%5D) 4 [Hymn to Tourach](https://web.archive.org/web/20080501000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHymn%5D+%5Bto%5D+%5BTourach%5D) 2 [Dance of the Dead](https://web.archive.org/web/20080501000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDance%5D+%5Bof%5D+%5Bthe%5D+%5BDead%5D) 1 [Shatter](https://web.archive.org/web/20080501000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShatter%5D) 
-
-##### 3 (19)
-
-4 [Hypnotic Specter](https://web.archive.org/web/20080501000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHypnotic%5D+%5BSpecter%5D) 4 [Icequake](https://web.archive.org/web/20080501000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIcequake%5D) 3 [Necropotence](https://web.archive.org/web/20080501000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNecropotence%5D) 4 [Dystopia](https://web.archive.org/web/20080501000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDystopia%5D) 2 [Dark Banishing](https://web.archive.org/web/20080501000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDark%5D+%5BBanishing%5D) 2 [Stromgald Cabal](https://web.archive.org/web/20080501000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStromgald%5D+%5BCabal%5D) 
-
-##### 4 (4)
-
-1 [Infernal Darkness](https://web.archive.org/web/20080501000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInfernal%5D+%5BDarkness%5D) 1 [Jester's Cap](https://web.archive.org/web/20080501000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJester%5D+%5BCap%5D) 2 [Serrated Arrows](https://web.archive.org/web/20080501000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSerrated%5D+%5BArrows%5D) 
-
-##### 5 (1)
-
-1 [Contagion](https://web.archive.org/web/20080501000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BContagion%5D) 
-
-50 Cards 
-
-##### Common (27)
-
-14 [Swamp](https://web.archive.org/web/20080501000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 4 [Order of the Ebon Hand](https://web.archive.org/web/20080501000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOrder%5D+%5Bof%5D+%5Bthe%5D+%5BEbon%5D+%5BHand%5D) 4 [Icequake](https://web.archive.org/web/20080501000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIcequake%5D) 2 [Dark Banishing](https://web.archive.org/web/20080501000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDark%5D+%5BBanishing%5D) 1 [Shatter](https://web.archive.org/web/20080501000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShatter%5D) 2 [Serrated Arrows](https://web.archive.org/web/20080501000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSerrated%5D+%5BArrows%5D) 
-
-##### Uncommon (13)
-
-4 [Black Knight](https://web.archive.org/web/20080501000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlack%5D+%5BKnight%5D) 4 [Hymn to Tourach](https://web.archive.org/web/20080501000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHymn%5D+%5Bto%5D+%5BTourach%5D) 1 [Fireball](https://web.archive.org/web/20080501000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFireball%5D) 1 [Zuran Orb](https://web.archive.org/web/20080501000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BZuran%5D+%5BOrb%5D) 1 [Ivory Tower](https://web.archive.org/web/20080501000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIvory%5D+%5BTower%5D) 2 [Dance of the Dead](https://web.archive.org/web/20080501000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDance%5D+%5Bof%5D+%5Bthe%5D+%5BDead%5D) 
-
-##### Rare (26)
-
-4 [Sulfurous Springs](https://web.archive.org/web/20080501000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSulfurous%5D+%5BSprings%5D) 2 [City of Brass](https://web.archive.org/web/20080501000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCity%5D+%5Bof%5D+%5BBrass%5D) 4 [Hypnotic Specter](https://web.archive.org/web/20080501000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHypnotic%5D+%5BSpecter%5D) 4 [Dark Ritual](https://web.archive.org/web/20080501000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDark%5D+%5BRitual%5D) 4 [Dystopia](https://web.archive.org/web/20080501000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDystopia%5D) 4 [Lightning Bolt](https://web.archive.org/web/20080501000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLightning%5D+%5BBolt%5D) 1 [Contagion](https://web.archive.org/web/20080501000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BContagion%5D) 1 [Infernal Darkness](https://web.archive.org/web/20080501000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInfernal%5D+%5BDarkness%5D) 2 [Stromgald Cabal](https://web.archive.org/web/20080501000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStromgald%5D+%5BCabal%5D) 
-
-##### Mythic (9)
-
-4 [Strip Mine](https://web.archive.org/web/20080501000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStrip%5D+%5BMine%5D) 3 [Necropotence](https://web.archive.org/web/20080501000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNecropotence%5D) 1 [Black Vise](https://web.archive.org/web/20080501000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlack%5D+%5BVise%5D) 1 [Jester's Cap](https://web.archive.org/web/20080501000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJester%5D+%5BCap%5D) 
-
-75 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Sulfurous+Springs)
-
-[Deal Another Hand](https://web.archive.org/web/20080501000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=City+of+Brass)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Hymn+to+Tourach)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Lightning+Bolt)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Sulfurous+Springs)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Dark+Ritual)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Order+of+the+Ebon+Hand)
-
-a:25:{i:0;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Sulfurous Springs";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Strip Mine";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"City of Brass";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"14";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:5:"Swamp";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Hypnotic Specter";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Black Knight";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:22:"Order of the Ebon Hand";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Hymn to Tourach";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Dark Ritual";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Icequake";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Necropotence";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Dystopia";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Lightning Bolt";s:22:"field\_card\_image\_front";a:0:{}}}i:13;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Fireball";s:22:"field\_card\_image\_front";a:0:{}}}i:14;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Black Vise";s:22:"field\_card\_image\_front";a:0:{}}}i:15;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Zuran Orb";s:22:"field\_card\_image\_front";a:0:{}}}i:16;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Ivory Tower";s:22:"field\_card\_image\_front";a:0:{}}}i:17;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Contagion";s:22:"field\_card\_image\_front";a:0:{}}}i:18;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Dance of the Dead";s:22:"field\_card\_image\_front";a:0:{}}}i:19;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Dark Banishing";s:22:"field\_card\_image\_front";a:0:{}}}i:20;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Infernal Darkness";s:22:"field\_card\_image\_front";a:0:{}}}i:21;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Stromgald Cabal";s:22:"field\_card\_image\_front";a:0:{}}}i:22;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:7:"Shatter";s:22:"field\_card\_image\_front";a:0:{}}}i:23;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Jester's Cap";s:22:"field\_card\_image\_front";a:0:{}}}i:24;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Serrated Arrows";s:22:"field\_card\_image\_front";a:0:{}}}} 
+<section class="archive-deck" data-deck id="bentley_necro">
+<h2>Bentley Necro</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (12)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHypnotic%5D+%5BSpecter%5D">Hypnotic Specter</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlack%5D+%5BKnight%5D">Black Knight</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOrder%5D+%5Bof%5D+%5Bthe%5D+%5BEbon%5D+%5BHand%5D">Order of the Ebon Hand</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (9)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHymn%5D+%5Bto%5D+%5BTourach%5D">Hymn to Tourach</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIcequake%5D">Icequake</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFireball%5D">Fireball</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (8)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDark%5D+%5BRitual%5D">Dark Ritual</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLightning%5D+%5BBolt%5D">Lightning Bolt</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (3)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlack%5D+%5BVise%5D">Black Vise</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BZuran%5D+%5BOrb%5D">Zuran Orb</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIvory%5D+%5BTower%5D">Ivory Tower</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (4)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNecropotence%5D">Necropotence</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDystopia%5D">Dystopia</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (24)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSulfurous%5D+%5BSprings%5D">Sulfurous Springs</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStrip%5D+%5BMine%5D">Strip Mine</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCity%5D+%5Bof%5D+%5BBrass%5D">City of Brass</a></li>
+<li data-quantity="14"><span class="archive-deck-quantity">14</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D">Swamp</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (15)</h3>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDystopia%5D">Dystopia</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BContagion%5D">Contagion</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDance%5D+%5Bof%5D+%5Bthe%5D+%5BDead%5D">Dance of the Dead</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDark%5D+%5BBanishing%5D">Dark Banishing</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInfernal%5D+%5BDarkness%5D">Infernal Darkness</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStromgald%5D+%5BCabal%5D">Stromgald Cabal</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShatter%5D">Shatter</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJester%5D+%5BCap%5D">Jester's Cap</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSerrated%5D+%5BArrows%5D">Serrated Arrows</a></li>
+</ul>
+</div>
+</div>
+</div>
+</section>
 
   
 

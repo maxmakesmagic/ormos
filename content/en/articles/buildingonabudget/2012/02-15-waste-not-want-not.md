@@ -139,93 +139,56 @@ The deck needs a way to kill people. [Burning Vengeance](https://web.archive.org
 
 Here's the final main deck:
 
-#### Waste Not, Want Not
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Sorcery (6)
-
-4 [Whipflare](https://web.archive.org/web/20120215000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWhipflare%5D) 2 [Devil's Play](https://web.archive.org/web/20120215000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDevil%5D+%5BPlay%5D) 
-
-##### Instant (24)
-
-4 [Think Twice](https://web.archive.org/web/20120215000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThink%5D+%5BTwice%5D) 4 [Desperate Ravings](https://web.archive.org/web/20120215000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDesperate%5D+%5BRavings%5D) 4 [Geistflame](https://web.archive.org/web/20120215000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGeistflame%5D) 4 [Mana Leak](https://web.archive.org/web/20120215000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMana%5D+%5BLeak%5D) 2 [Dissipate](https://web.archive.org/web/20120215000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDissipate%5D) 2 [Thought Scour](https://web.archive.org/web/20120215000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThought%5D+%5BScour%5D) 4 [Galvanic Blast](https://web.archive.org/web/20120215000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGalvanic%5D+%5BBlast%5D) 
-
-##### Artifact (3)
-
-3 [Altar of the Lost](https://web.archive.org/web/20120215000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAltar%5D+%5Bof%5D+%5Bthe%5D+%5BLost%5D) 
-
-##### Enchantment (6)
-
-4 [Burning Vengeance](https://web.archive.org/web/20120215000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBurning%5D+%5BVengeance%5D) 2 [Secrets of the Dead](https://web.archive.org/web/20120215000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSecrets%5D+%5Bof%5D+%5Bthe%5D+%5BDead%5D) 
-
-##### Land (21)
-
-4 [Evolving Wilds](https://web.archive.org/web/20120215000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEvolving%5D+%5BWilds%5D) 9 [Mountain](https://web.archive.org/web/20120215000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 8 [Island](https://web.archive.org/web/20120215000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 
-
-60 Cards 
-
-##### Blue (14)
-
-4 [Think Twice](https://web.archive.org/web/20120215000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThink%5D+%5BTwice%5D) 2 [Secrets of the Dead](https://web.archive.org/web/20120215000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSecrets%5D+%5Bof%5D+%5Bthe%5D+%5BDead%5D) 4 [Mana Leak](https://web.archive.org/web/20120215000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMana%5D+%5BLeak%5D) 2 [Dissipate](https://web.archive.org/web/20120215000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDissipate%5D) 2 [Thought Scour](https://web.archive.org/web/20120215000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThought%5D+%5BScour%5D) 
-
-##### Red (22)
-
-4 [Burning Vengeance](https://web.archive.org/web/20120215000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBurning%5D+%5BVengeance%5D) 4 [Desperate Ravings](https://web.archive.org/web/20120215000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDesperate%5D+%5BRavings%5D) 4 [Geistflame](https://web.archive.org/web/20120215000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGeistflame%5D) 4 [Whipflare](https://web.archive.org/web/20120215000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWhipflare%5D) 2 [Devil's Play](https://web.archive.org/web/20120215000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDevil%5D+%5BPlay%5D) 4 [Galvanic Blast](https://web.archive.org/web/20120215000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGalvanic%5D+%5BBlast%5D) 
-
-##### Colorless (24)
-
-4 [Evolving Wilds](https://web.archive.org/web/20120215000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEvolving%5D+%5BWilds%5D) 9 [Mountain](https://web.archive.org/web/20120215000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 8 [Island](https://web.archive.org/web/20120215000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 3 [Altar of the Lost](https://web.archive.org/web/20120215000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAltar%5D+%5Bof%5D+%5Bthe%5D+%5BLost%5D) 
-
-60 Cards 
-
-##### 1 (12)
-
-4 [Geistflame](https://web.archive.org/web/20120215000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGeistflame%5D) 2 [Thought Scour](https://web.archive.org/web/20120215000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThought%5D+%5BScour%5D) 2 [Devil's Play](https://web.archive.org/web/20120215000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDevil%5D+%5BPlay%5D) 4 [Galvanic Blast](https://web.archive.org/web/20120215000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGalvanic%5D+%5BBlast%5D) 
-
-##### 2 (16)
-
-4 [Think Twice](https://web.archive.org/web/20120215000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThink%5D+%5BTwice%5D) 4 [Desperate Ravings](https://web.archive.org/web/20120215000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDesperate%5D+%5BRavings%5D) 4 [Whipflare](https://web.archive.org/web/20120215000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWhipflare%5D) 4 [Mana Leak](https://web.archive.org/web/20120215000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMana%5D+%5BLeak%5D) 
-
-##### 3 (11)
-
-3 [Altar of the Lost](https://web.archive.org/web/20120215000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAltar%5D+%5Bof%5D+%5Bthe%5D+%5BLost%5D) 4 [Burning Vengeance](https://web.archive.org/web/20120215000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBurning%5D+%5BVengeance%5D) 2 [Secrets of the Dead](https://web.archive.org/web/20120215000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSecrets%5D+%5Bof%5D+%5Bthe%5D+%5BDead%5D) 2 [Dissipate](https://web.archive.org/web/20120215000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDissipate%5D) 
-
-39 Cards 
-
-##### Common (39)
-
-4 [Evolving Wilds](https://web.archive.org/web/20120215000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEvolving%5D+%5BWilds%5D) 9 [Mountain](https://web.archive.org/web/20120215000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 8 [Island](https://web.archive.org/web/20120215000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 4 [Think Twice](https://web.archive.org/web/20120215000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThink%5D+%5BTwice%5D) 4 [Geistflame](https://web.archive.org/web/20120215000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGeistflame%5D) 4 [Mana Leak](https://web.archive.org/web/20120215000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMana%5D+%5BLeak%5D) 2 [Thought Scour](https://web.archive.org/web/20120215000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThought%5D+%5BScour%5D) 4 [Galvanic Blast](https://web.archive.org/web/20120215000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGalvanic%5D+%5BBlast%5D) 
-
-##### Uncommon (19)
-
-3 [Altar of the Lost](https://web.archive.org/web/20120215000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAltar%5D+%5Bof%5D+%5Bthe%5D+%5BLost%5D) 4 [Burning Vengeance](https://web.archive.org/web/20120215000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBurning%5D+%5BVengeance%5D) 4 [Desperate Ravings](https://web.archive.org/web/20120215000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDesperate%5D+%5BRavings%5D) 2 [Secrets of the Dead](https://web.archive.org/web/20120215000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSecrets%5D+%5Bof%5D+%5Bthe%5D+%5BDead%5D) 4 [Whipflare](https://web.archive.org/web/20120215000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWhipflare%5D) 2 [Dissipate](https://web.archive.org/web/20120215000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDissipate%5D) 
-
-##### Rare (2)
-
-2 [Devil's Play](https://web.archive.org/web/20120215000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDevil%5D+%5BPlay%5D) 
-
-60 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Evolving+Wilds)
-
-[Deal Another Hand](https://web.archive.org/web/20120215000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mana+Leak)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mana+Leak)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Altar+of+the+Lost)
-
-a:15:{i:0;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Evolving Wilds";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"9";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Mountain";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"8";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Island";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Altar of the Lost";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Burning Vengeance";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Think Twice";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Desperate Ravings";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Secrets of the Dead";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Geistflame";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Whipflare";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Mana Leak";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Dissipate";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Thought Scour";s:22:"field\_card\_image\_front";a:0:{}}}i:13;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Devil's Play";s:22:"field\_card\_image\_front";a:0:{}}}i:14;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Galvanic Blast";s:22:"field\_card\_image\_front";a:0:{}}}} 
+<section class="archive-deck" data-deck id="waste_not_want_not">
+<h2>Waste Not, Want Not</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Sorcery (6)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWhipflare%5D">Whipflare</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDevil%5D+%5BPlay%5D">Devil's Play</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (24)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThink%5D+%5BTwice%5D">Think Twice</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDesperate%5D+%5BRavings%5D">Desperate Ravings</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGeistflame%5D">Geistflame</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMana%5D+%5BLeak%5D">Mana Leak</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDissipate%5D">Dissipate</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThought%5D+%5BScour%5D">Thought Scour</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGalvanic%5D+%5BBlast%5D">Galvanic Blast</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (3)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAltar%5D+%5Bof%5D+%5Bthe%5D+%5BLost%5D">Altar of the Lost</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (6)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBurning%5D+%5BVengeance%5D">Burning Vengeance</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSecrets%5D+%5Bof%5D+%5Bthe%5D+%5BDead%5D">Secrets of the Dead</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (21)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEvolving%5D+%5BWilds%5D">Evolving Wilds</a></li>
+<li data-quantity="9"><span class="archive-deck-quantity">9</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D">Mountain</a></li>
+<li data-quantity="8"><span class="archive-deck-quantity">8</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D">Island</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
   
 

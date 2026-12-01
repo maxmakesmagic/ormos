@@ -103,17 +103,65 @@ Now, traditionally, you probably wouldn't think of a six-mana 5/5 that needs oth
 
 Of course, basing your entire deck around a single card can be tricky if you don't draw that certain card, but Fergus tried to make sure to avoid this trap with the inclusion of Restoration Angel. Now, instead of only four creatures that synergize with your primary plan, you have eight! Of course, its not like any of the creatures in here are bad without a blink effect, making the deck play fine even if you don't draw Angel or Navigator. Throw in some solid removal and mana fixing and you have yourself a Top 8-quality list! 
 
-Fergus Brown-O'Byrne's Deadeye Midrange 
-
-Standard – Top 8, 2012 States: Newfoundland
-
-[![View a sample hand of this deck](https://i.ormos.uk/b4/b1/b4b1cd4db83413dd60cb392a5774d1cb699cdbad1c855057956f91e70ab413bc.png)](https://web.archive.org/web/20121029085628/http://www.wizards.com/magic/samplehand.asp?x=mtg/daily/deck/1089&decknum=1) 
-
-[![Download a .dek file for use in Magic Online](https://i.ormos.uk/7d/67/7d67a37edff07800cb466fa53a1880fe4f5a9f5af21d4a85210e22956ee20ec0.png)](https://web.archive.org/web/20121025000000/http://www.wizards.com/magic/mtgdailydeck1089x1.dek?x=mtg/daily/deck/1089&decknum=1) 
-
-  
- 
-
-<table>&#10;          <tbody><tr>&#10;            <td colspan="2">&#10;              <p>Main Deck</p>&#10;              <p>60 cards&#10;									</p>&#10;            </td>&#10;            <td>&#10;          </td></tr>&#10;          <tr>&#10;            <td>3 &#10;&#10;		<a>Forest</a><br>1 &#10;&#10;		<a>Glacial Fortress</a><br>1 &#10;&#10;		<a>Hallowed Fountain</a><br>4 &#10;&#10;		<a>Hinterland Harbor</a><br>1 &#10;&#10;		<a>Island</a><br>2 &#10;&#10;		<a>Mountain</a><br>1 &#10;&#10;		<a>Plains</a><br>4 &#10;&#10;		<a>Rootbound Crag</a><br>4 &#10;&#10;		<a>Steam Vents</a><br>1 &#10;&#10;		<a>Sulfur Falls</a><br>1 &#10;&#10;		<a>Sunpetal Grove</a><br>1 &#10;&#10;		<a>Temple Garden</a><br><hr>24 lands<br><br>3 &#10;&#10;		<a>Acidic Slime</a><br>2 &#10;&#10;		<a>Borderland Ranger</a><br>4 &#10;&#10;		<a>Deadeye Navigator</a><br>4 &#10;&#10;		<a>Elvish Visionary</a><br>4 &#10;&#10;		<a>Huntmaster of the Fells</a><br>4 &#10;&#10;		<a>Restoration Angel</a><br>4 &#10;&#10;		<a>Thragtusk</a><br><hr>25 creatures<br><br></td>&#10;            <td>4 &#10;&#10;		<a>Farseek</a><br>3 &#10;&#10;		<a>Izzet Charm</a><br>4 &#10;&#10;		<a>Pillar of Flame</a><br><hr>11 other spells<br><br><div><b><i>Sideboard</i></b></div>3 &#10;&#10;		<a>Centaur Healer</a><br>2 &#10;&#10;		<a>Clone</a><br>1 &#10;&#10;		<a>Cyclonic Rift</a><br>4 &#10;&#10;		<a>Negate</a><br>3 &#10;&#10;		<a>Rest in Peace</a><br>2 &#10;&#10;		<a>Zealous Conscripts</a><br><hr>15 sideboard cards<br><br></td>&#10;            <td>&#10;              <div>&#10;                &#10;              </div>&#10;            </td>&#10;          </tr>&#10;        </tbody></table>
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&multiverseid=10100000&type=card)
+<section class="archive-deck" data-deck>
+<h2>Fergus Brown-O'Byrne's Deadeye Midrange</h2>
+<p class="archive-deck-subtitle">Standard – Top 8, 2012 States: Newfoundland</p>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>24 lands</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Forest">Forest</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Glacial+Fortress">Glacial Fortress</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Hallowed+Fountain">Hallowed Fountain</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Hinterland+Harbor">Hinterland Harbor</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Island">Island</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Mountain">Mountain</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Plains">Plains</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Rootbound+Crag">Rootbound Crag</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Steam+Vents">Steam Vents</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Sulfur+Falls">Sulfur Falls</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Sunpetal+Grove">Sunpetal Grove</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Temple+Garden">Temple Garden</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>25 creatures</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Acidic+Slime">Acidic Slime</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Borderland+Ranger">Borderland Ranger</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Deadeye+Navigator">Deadeye Navigator</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Elvish+Visionary">Elvish Visionary</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Huntmaster+of+the+Fells">Huntmaster of the Fells</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Restoration+Angel">Restoration Angel</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Thragtusk">Thragtusk</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>11 other spells</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Farseek">Farseek</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Izzet+Charm">Izzet Charm</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Pillar+of+Flame">Pillar of Flame</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (15)</h3>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Centaur+Healer">Centaur Healer</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Clone">Clone</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Cyclonic+Rift">Cyclonic Rift</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Negate">Negate</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Rest+in+Peace">Rest in Peace</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Zealous+Conscripts">Zealous Conscripts</a></li>
+</ul>
+</div>
+</div>
+</div>
+<p><a href="http://www.wizards.com/magic/mtgdailydeck1089x1.dek?x=mtg/daily/deck/1089&amp;decknum=1">Download Magic Online deck</a></p>
+</section>

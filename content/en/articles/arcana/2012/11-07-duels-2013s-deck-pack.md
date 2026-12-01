@@ -156,20 +156,56 @@ This deck pack has already begun releasing around the world, so check for it on 
 
 The horns sound. To war! With the red and white “Act of War” deck, your heroes will cut a path to the enemy’s door. If they stumble, cast tide-turning spells to light their way!
 
-Act of War 
-
-Duels of the Planeswalkers 2013 Deck Pack 1
-
-[![View a sample hand of this deck](https://i.ormos.uk/b4/b1/b4b1cd4db83413dd60cb392a5774d1cb699cdbad1c855057956f91e70ab413bc.png)](https://web.archive.org/web/20130412024022/http://www.wizards.com/magic/samplehand.asp?x=mtg/daily/arcana/1098&decknum=1) 
-
-[![Download a .dek file for use in Magic Online](https://i.ormos.uk/7d/67/7d67a37edff07800cb466fa53a1880fe4f5a9f5af21d4a85210e22956ee20ec0.png)](https://web.archive.org/web/20121107000000/http://www.wizards.com/magic/mtgdailyarcana1098x1.dek?x=mtg/daily/arcana/1098&decknum=1) 
-
-  
- 
-
-<table>&#10;          <tbody><tr>&#10;            <td colspan="2">&#10;              <p>Main Deck</p>&#10;              <p>60 cards&#10;									</p>&#10;            </td>&#10;            <td>&#10;          </td></tr>&#10;          <tr>&#10;            <td>9 &#10;&#10;		<a>Mountain</a><br>12 &#10;&#10;		<a>Plains</a><br>4 &#10;&#10;		<a>Terramorphic Expanse</a><br><hr>25 lands<br><br>2 &#10;&#10;		<a>Benalish Veteran</a><br>2 &#10;&#10;		<a>Boros Guildmage</a><br>3 &#10;&#10;		<a>Boros Recruit</a><br>2 &#10;&#10;		<a>Boros Swiftblade</a><br>1 &#10;&#10;		<a>Bull Cerodon</a><br>1 &#10;&#10;		<a>Firemane Angel</a><br>2 &#10;&#10;		<a>Flame-Kin Zealot</a><br>1 &#10;&#10;		<a>Hammerfist Giant</a><br>1 &#10;&#10;		<a>Lightwielder Paladin</a><br>1 &#10;&#10;		<a>Mentor of the Meek</a><br>3 &#10;&#10;		<a>Skyknight Legionnaire</a><br>2 &#10;&#10;		<a>Sunhome Enforcer</a><br>4 &#10;&#10;		<a>Veteran Armorer</a><br><hr>25 creatures<br><br></td>&#10;            <td>1 &#10;&#10;		<a>Breath of Fury</a><br>1 &#10;&#10;		<a>Brightflame</a><br>1 &#10;&#10;		<a>Faith's Fetters</a><br>1 &#10;&#10;		<a>Glory of Warfare</a><br>1 &#10;&#10;		<a>Lightning Helix</a><br>3 &#10;&#10;		<a>Rally the Righteous</a><br>2 &#10;&#10;		<a>To Arms!</a><br><hr>10 other spells<br><br></td>&#10;            <td>&#10;              <div>&#10;                &#10;              </div>&#10;            </td>&#10;          </tr>&#10;        </tbody></table>
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&multiverseid=10100000&type=card) 
+<section class="archive-deck" data-deck>
+<h2>Act of War</h2>
+<p class="archive-deck-subtitle">Duels of the Planeswalkers 2013 Deck Pack 1</p>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>25 lands</h4>
+<ul>
+<li data-quantity="9"><span class="archive-deck-quantity">9</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Mountain">Mountain</a></li>
+<li data-quantity="12"><span class="archive-deck-quantity">12</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Plains">Plains</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Terramorphic+Expanse">Terramorphic Expanse</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>25 creatures</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Benalish+Veteran">Benalish Veteran</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Boros+Guildmage">Boros Guildmage</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Boros+Recruit">Boros Recruit</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Boros+Swiftblade">Boros Swiftblade</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Bull+Cerodon">Bull Cerodon</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Firemane+Angel">Firemane Angel</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Flame-Kin+Zealot">Flame-Kin Zealot</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Hammerfist+Giant">Hammerfist Giant</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Lightwielder+Paladin">Lightwielder Paladin</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Mentor+of+the+Meek">Mentor of the Meek</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Skyknight+Legionnaire">Skyknight Legionnaire</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Sunhome+Enforcer">Sunhome Enforcer</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Veteran+Armorer">Veteran Armorer</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>10 other spells</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Breath+of+Fury">Breath of Fury</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Brightflame">Brightflame</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Faith%27s+Fetters">Faith's Fetters</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Glory+of+Warfare">Glory of Warfare</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Lightning+Helix">Lightning Helix</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Rally+the+Righteous">Rally the Righteous</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=To+Arms%21">To Arms!</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+<p><a href="http://www.wizards.com/magic/mtgdailyarcana1098x1.dek?x=mtg/daily/arcana/1098&amp;decknum=1">Download Magic Online deck</a></p>
+</section>
 
   
  
@@ -213,20 +249,56 @@ Duels of the Planeswalkers 2013 Deck Pack 1
 
 Hold your ground and rule the skies with this green and blue deck. “Sky and Scale” starts slow and steady but wins by summoning titanic flying creatures to end your foes’ hopes.
 
-Sky and Scale 
-
-Duels of the Planeswalkers 2013 Deck Pack 1
-
-[![View a sample hand of this deck](https://i.ormos.uk/b4/b1/b4b1cd4db83413dd60cb392a5774d1cb699cdbad1c855057956f91e70ab413bc.png)](https://web.archive.org/web/20130412025909/http://www.wizards.com/magic/samplehand.asp?x=mtg/daily/arcana/1098&decknum=2) 
-
-[![Download a .dek file for use in Magic Online](https://i.ormos.uk/7d/67/7d67a37edff07800cb466fa53a1880fe4f5a9f5af21d4a85210e22956ee20ec0.png)](https://web.archive.org/web/20121107000000/http://www.wizards.com/magic/mtgdailyarcana1098x2.dek?x=mtg/daily/arcana/1098&decknum=2) 
-
-  
- 
-
-<table>&#10;          <tbody><tr>&#10;            <td colspan="2">&#10;              <p>Main Deck</p>&#10;              <p>60 cards&#10;									</p>&#10;            </td>&#10;            <td>&#10;          </td></tr>&#10;          <tr>&#10;            <td>11 &#10;&#10;		<a>Forest</a><br>10 &#10;&#10;		<a>Island</a><br>4 &#10;&#10;		<a>Terramorphic Expanse</a><br><hr>25 lands<br><br>3 &#10;&#10;		<a>Assault Zeppelid</a><br>4 &#10;&#10;		<a>Coiling Oracle</a><br>3 &#10;&#10;		<a>Gaea's Skyfolk</a><br>2 &#10;&#10;		<a>Indrik Stomphowler</a><br>1 &#10;&#10;		<a>Lorescale Coatl</a><br>1 &#10;&#10;		<a>Omnibian</a><br>1 &#10;&#10;		<a>Protean Hulk</a><br>2 &#10;&#10;		<a>Simic Ragworm</a><br>1 &#10;&#10;		<a>Simic Sky Swallower</a><br>1 &#10;&#10;		<a>Tidespout Tyrant</a><br>1 &#10;&#10;		<a>Trygon Predator</a><br>2 &#10;&#10;		<a>Winged Coatl</a><br>1 &#10;&#10;		<a>Wistful Selkie</a><br><hr>23 creatures<br><br></td>&#10;            <td>2 &#10;&#10;		<a>AEther Mutation</a><br>3 &#10;&#10;		<a>Claustrophobia</a><br>1 &#10;&#10;		<a>Fable of Wolf and Owl</a><br>2 &#10;&#10;		<a>Groundswell</a><br>1 &#10;&#10;		<a>Overbeing of Myth</a><br>2 &#10;&#10;		<a>Pongify</a><br>1 &#10;&#10;		<a>Yavimaya's Embrace</a><br><hr>12 other spells<br><br></td>&#10;            <td>&#10;              <div>&#10;                &#10;              </div>&#10;            </td>&#10;          </tr>&#10;        </tbody></table>
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&multiverseid=10100000&type=card) 
+<section class="archive-deck" data-deck>
+<h2>Sky and Scale</h2>
+<p class="archive-deck-subtitle">Duels of the Planeswalkers 2013 Deck Pack 1</p>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>25 lands</h4>
+<ul>
+<li data-quantity="11"><span class="archive-deck-quantity">11</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Forest">Forest</a></li>
+<li data-quantity="10"><span class="archive-deck-quantity">10</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Island">Island</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Terramorphic+Expanse">Terramorphic Expanse</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>23 creatures</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Assault+Zeppelid">Assault Zeppelid</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Coiling+Oracle">Coiling Oracle</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Gaea%27s+Skyfolk">Gaea's Skyfolk</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Indrik+Stomphowler">Indrik Stomphowler</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Lorescale+Coatl">Lorescale Coatl</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Omnibian">Omnibian</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Protean+Hulk">Protean Hulk</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Simic+Ragworm">Simic Ragworm</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Simic+Sky+Swallower">Simic Sky Swallower</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Tidespout+Tyrant">Tidespout Tyrant</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Trygon+Predator">Trygon Predator</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Winged+Coatl">Winged Coatl</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Wistful+Selkie">Wistful Selkie</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>12 other spells</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=AEther+Mutation">AEther Mutation</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Claustrophobia">Claustrophobia</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Fable+of+Wolf+and+Owl">Fable of Wolf and Owl</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Groundswell">Groundswell</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Overbeing+of+Myth">Overbeing of Myth</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Pongify">Pongify</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Yavimaya%27s+Embrace">Yavimaya's Embrace</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+<p><a href="http://www.wizards.com/magic/mtgdailyarcana1098x2.dek?x=mtg/daily/arcana/1098&amp;decknum=2">Download Magic Online deck</a></p>
+</section>
 
   
  

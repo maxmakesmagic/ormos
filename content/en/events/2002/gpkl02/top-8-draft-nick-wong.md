@@ -136,4 +136,81 @@ He started strong, with Faceless Butcher, then Violent Eruption over Crippling F
 
 Overall, Wong was disappointed. His deck has strong removal but very few ways to win. In topdecking situations, such that his deck is good at forcing, he will probably come out the loser. However, he was confident that he did the best with what he'd drafted. Surprisingly, he left the third Demise in the board.
 
-<table>&#10;  <tbody><tr>&#10;    <td>&#10;      <img src="https://i.ormos.uk/dc/12/dc12b9c1e939289f6bee35666f67243cf213e7e463c41a5b1bfaaf30fa343ae2.jpg">&#10;    </td>&#10;    <td>&#10;      <img src="https://i.ormos.uk/38/ff/38ffb626620d9bd97eb2e5a38f393ef8df8f46f3dea283a2c2e2f94cc092773f.jpg">&#10;    </td>&#10;    <td>&#10;      <img src="https://i.ormos.uk/32/5e/325e174c0225ae0d3af86e47ee0fb571531bf284ace88b2b896e9599fd027c27.jpg">&#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td>&#10;      <img src="https://i.ormos.uk/0a/72/0a72a998d97c36b5cf4d1301f2d7ccefceef07606590bfea8079f36a75eb5f74.jpg">&#10;    </td>&#10;    <td>&#10;      <table>&#10;        <tbody><tr>&#10;          <td colspan="3">&#10;            <p>&#10;              <b>&#10;                &#10;                  Nick Wong&#10;                &#10;              </b>&#10;              <br>Top 8 Draft</p>&#10;          </td>&#10;        </tr>&#10;        <tr>&#10;          <td colspan="3">&#10;        </td></tr>&#10;        <tr>&#10;          <td colspan="2">&#10;            <b>Main Deck</b>&#10;          </td>&#10;          <td>&#10;            <b>Sideboard</b>&#10;          </td>&#10;        </tr>&#10;        <tr>&#10;          <td>&#10;            <pre>              &#10;                &#10;8 <a>Mountain</a>&#10;8 <a>Swamp</a>&#10;1 <a>Tainted Peak</a>&#10;                <br>&#10;                &#10;1 <a>Carrion Rats</a>&#10;1 <a>Faceless Butcher</a>&#10;1 <a>Gravegouger</a>&#10;1 <a>Mesmeric Fiend</a>&#10;1 <a>Petravark</a>&#10;1 <a>Pitchstone Wall</a>&#10;1 <a>Dusk Imp</a>&#10;1 <a>Filthy Cur</a>&#10;1 <a>Anarchist</a>&#10;1 <a>Ember Beast</a>&#10;1 <a>Mad Dog</a>&#10;              &#10;            </pre>&#10;          </td>&#10;          <td>&#10;            <pre>              &#10;                &#10;2 <a>Ghastly Demise</a>&#10;1 <a>Fiery Temper</a>&#10;1 <a>Temporary Insanity</a>&#10;1 <a>Violent Eruption</a>&#10;1 <a>Morgue Theft</a>&#10;1 <a>Zombify</a>&#10;1 <a>Engulfing Flames</a>&#10;1 <a>Flame Burst</a>&#10;1 <a>Scorching Missile</a>&#10;1 <a>Thermal Blast</a>&#10;1 <a>Caustic Tar</a>&#10;              &#10;            </pre>&#10;          </td>&#10;          <td>&#10;            <pre>              &#10;                &#10;1 <a>Ghastly Demise</a>&#10;1 <a>Sarcatog</a>&#10;1 <a>Aven Flock</a>&#10;1 <a>Sphere of Reason</a>&#10;1 <a>Aboshan's Desire</a>&#10;1 <a>Screams of the Damned</a>&#10;1 <a>Demoralize</a>&#10;1 <a>Kamahl's Desire</a>&#10;1 <a>Pardic Swordsmith</a>&#10;1 <a>Rites of Initiation</a>&#10;2 <a>Scorching Missile</a>&#10;1 <a>Seize The Day</a>&#10;1 <a>Elephant Ambush</a>&#10;1 <a>Nantuko Elder</a>&#10;1 <a>Woodland Druid</a>&#10;1 <a>Frantic Purification</a>&#10;1 <a>Cephalid Aristocrat</a>&#10;1 <a>Cabal Ritual</a>&#10;1 <a>Rancid Earth</a>&#10;1 <a>Accelerate</a>&#10;              &#10;            </pre>&#10;          </td>&#10;        </tr>&#10;      </tbody></table>&#10;    </td>&#10;    <td>&#10;      <img src="https://i.ormos.uk/67/d9/67d900e12213f689bdf605cf2c381fa91a32dd523050b5c0578e97908ada0ef8.jpg">&#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td>&#10;      <img src="https://i.ormos.uk/c6/f8/c6f8d56b8b03dc3f42dd27f8009b8f96f45c517be16c894ba2ba4ed7f5fa26bb.jpg">&#10;    </td>&#10;    <td>&#10;      <img src="https://i.ormos.uk/cf/28/cf28ee9cfec87fd7f73e406189f200b43515c2fe9faf07bc50acdde49dbd2bbe.jpg">&#10;    </td>&#10;    <td>&#10;      <img src="https://i.ormos.uk/74/06/740650ba45b3ea48732dd5a4f68e29e4cdf7d6deead7ed98425e1ccdd08bc023.jpg">&#10;    </td>&#10;  </tr>&#10;</tbody></table>
+<section class="archive-deck" data-deck>
+<h2>Nick Wong</h2>
+<p class="archive-deck-subtitle">Top 8 Draft</p>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (40)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Lands</h4>
+<ul>
+<li data-quantity="8"><span class="archive-deck-quantity">8</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Mountain">Mountain</a></li>
+<li data-quantity="8"><span class="archive-deck-quantity">8</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Swamp">Swamp</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Tainted+Peak">Tainted Peak</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Creatures</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Carrion+Rats">Carrion Rats</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Faceless+Butcher">Faceless Butcher</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Gravegouger">Gravegouger</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Mesmeric+Fiend">Mesmeric Fiend</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Petravark">Petravark</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Pitchstone+Wall">Pitchstone Wall</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Dusk+Imp">Dusk Imp</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Filthy+Cur">Filthy Cur</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Anarchist">Anarchist</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Ember+Beast">Ember Beast</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Mad+Dog">Mad Dog</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Other spells</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Ghastly+Demise">Ghastly Demise</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Fiery+Temper">Fiery Temper</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Temporary+Insanity">Temporary Insanity</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Violent+Eruption">Violent Eruption</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Morgue+Theft">Morgue Theft</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Zombify">Zombify</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Engulfing+Flames">Engulfing Flames</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Flame+Burst">Flame Burst</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Scorching+Missile">Scorching Missile</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Thermal+Blast">Thermal Blast</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Caustic+Tar">Caustic Tar</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (21)</h3>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Ghastly+Demise">Ghastly Demise</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Sarcatog">Sarcatog</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Aven+Flock">Aven Flock</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Sphere+of+Reason">Sphere of Reason</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Aboshan%27s+Desire">Aboshan's Desire</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Screams+of+the+Damned">Screams of the Damned</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Demoralize">Demoralize</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Kamahl%27s+Desire">Kamahl's Desire</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Pardic+Swordsmith">Pardic Swordsmith</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Rites+of+Initiation">Rites of Initiation</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Scorching+Missile">Scorching Missile</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Seize+The+Day">Seize The Day</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Elephant+Ambush">Elephant Ambush</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Nantuko+Elder">Nantuko Elder</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Woodland+Druid">Woodland Druid</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Frantic+Purification">Frantic Purification</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Cephalid+Aristocrat">Cephalid Aristocrat</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Cabal+Ritual">Cabal Ritual</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Rancid+Earth">Rancid Earth</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Accelerate">Accelerate</a></li>
+</ul>
+</div>
+</div>
+</div>
+</section>

@@ -133,20 +133,53 @@ render_recovery:
 ---
 The first format for the World **Magic** Cup competitors is **Magic** 2014 Team Sealed. With twelve boosters in total to build three decks out of, it is much more likely to get multiples of a certain card than in a six-booster individual Sealed event. Moreover, there tend to be more interesting synergies and combos to choose from. As I walked around the room during deck construction, I saw a bunch of sweet decks being built. Here are my highlights. 
 
-Spain - Mario Zuñiga's Slivers 
-
-Magic 2014 Team Sealed – World Magic Cup
-
-[![View a sample hand of this deck](https://i.ormos.uk/b4/b1/b4b1cd4db83413dd60cb392a5774d1cb699cdbad1c855057956f91e70ab413bc.png)](https://web.archive.org/web/20130802000000/http://www.wizards.com/magic/samplehand.asp?x=mtg/daily/eventcoverage/wmc13/M14TeamSealedDecks&decknum=1) 
-
-[![Download a .dek file for use in Magic Online](https://i.ormos.uk/7d/67/7d67a37edff07800cb466fa53a1880fe4f5a9f5af21d4a85210e22956ee20ec0.png)](https://web.archive.org/web/20130802000000/http://www.wizards.com/magic/mtgdailyeventcoveragewmc13M14TeamSealedDecksx1.dek?x=mtg/daily/eventcoverage/wmc13/M14TeamSealedDecks&decknum=1) 
-
-  
- 
-
-<table>&#10;          <tbody><tr>&#10;            <td colspan="2">&#10;              <p>Main Deck</p>&#10;              <p>40 cards&#10;									</p>&#10;            </td>&#10;            <td>&#10;          </td></tr>&#10;          <tr>&#10;            <td>9 &#10;&#10;		<a>Forest</a><br>3 &#10;&#10;		<a>Mountain</a><br>1 &#10;&#10;		<a>Mutavault</a><br>4 &#10;&#10;		<a>Plains</a><br><hr>17 lands<br><br>1 &#10;&#10;		<a>Battle Sliver</a><br>2 &#10;&#10;		<a>Blur Sliver</a><br>1 &#10;&#10;		<a>Giant Spider</a><br>1 &#10;&#10;		<a>Manaweft Sliver</a><br>1 &#10;&#10;		<a>Megantic Sliver</a><br>4 &#10;&#10;		<a>Predatory Sliver</a><br>1 &#10;&#10;		<a>Rootwalla</a><br>2 &#10;&#10;		<a>Sentinel Sliver</a><br>1 &#10;&#10;		<a>Sliver Construct</a><br>1 &#10;&#10;		<a>Steelform Sliver</a><br>1 &#10;&#10;		<a>Woodborn Behemoth</a><br><hr>16 creatures<br><br></td>&#10;            <td>1 &#10;&#10;		<a>Door of Destinies</a><br>1 &#10;&#10;		<a>Hive Stirrings</a><br>3 &#10;&#10;		<a>Hunt the Weak</a><br>1 &#10;&#10;		<a>Lay of the Land</a><br>1 &#10;&#10;		<a>Verdant Haven</a><br><hr>7 other spells<br><br></td>&#10;            <td>&#10;              <div>&#10;                &#10;              </div>&#10;            </td>&#10;          </tr>&#10;        </tbody></table>
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&multiverseid=10100000&type=card) 
+<section class="archive-deck" data-deck>
+<h2>Spain - Mario Zuñiga's Slivers</h2>
+<p class="archive-deck-subtitle">Magic 2014 Team Sealed – World Magic Cup</p>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (40)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>17 lands</h4>
+<ul>
+<li data-quantity="9"><span class="archive-deck-quantity">9</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Forest">Forest</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Mountain">Mountain</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Mutavault">Mutavault</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Plains">Plains</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>16 creatures</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Battle+Sliver">Battle Sliver</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Blur+Sliver">Blur Sliver</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Giant+Spider">Giant Spider</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Manaweft+Sliver">Manaweft Sliver</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Megantic+Sliver">Megantic Sliver</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Predatory+Sliver">Predatory Sliver</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Rootwalla">Rootwalla</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Sentinel+Sliver">Sentinel Sliver</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Sliver+Construct">Sliver Construct</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Steelform+Sliver">Steelform Sliver</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Woodborn+Behemoth">Woodborn Behemoth</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>7 other spells</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Door+of+Destinies">Door of Destinies</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Hive+Stirrings">Hive Stirrings</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Hunt+the+Weak">Hunt the Weak</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Lay+of+the+Land">Lay of the Land</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Verdant+Haven">Verdant Haven</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+<p><a href="http://www.wizards.com/magic/mtgdailyeventcoveragewmc13M14TeamSealedDecksx1.dek?x=mtg/daily/eventcoverage/wmc13/M14TeamSealedDecks&amp;decknum=1">Download Magic Online deck</a></p>
+</section>
 
   
  
@@ -157,20 +190,56 @@ The Spanish team opened as many as four Predatory Sliver and two Blur Sliver. An
 
 But that Mutavault could get even bigger. Did you see the Door of Destinies lingering in Mario's pool? Now that typically is a hard card to pull off, but it fit perfectly with the multitude of Slivers in Zuñiga's deck. 
 
-USA - Daniel Cecchetti's Mono-Green Howl 
-
-Magic 2014 Team Sealed – World Magic Cup
-
-[![View a sample hand of this deck](https://i.ormos.uk/b4/b1/b4b1cd4db83413dd60cb392a5774d1cb699cdbad1c855057956f91e70ab413bc.png)](https://web.archive.org/web/20130802000000/http://www.wizards.com/magic/samplehand.asp?x=mtg/daily/eventcoverage/wmc13/M14TeamSealedDecks&decknum=2) 
-
-[![Download a .dek file for use in Magic Online](https://i.ormos.uk/7d/67/7d67a37edff07800cb466fa53a1880fe4f5a9f5af21d4a85210e22956ee20ec0.png)](https://web.archive.org/web/20130802000000/http://www.wizards.com/magic/mtgdailyeventcoveragewmc13M14TeamSealedDecksx2.dek?x=mtg/daily/eventcoverage/wmc13/M14TeamSealedDecks&decknum=2) 
-
-  
- 
-
-<table>&#10;          <tbody><tr>&#10;            <td colspan="2">&#10;              <p>Main Deck</p>&#10;              <p>40 cards&#10;									</p>&#10;            </td>&#10;            <td>&#10;          </td></tr>&#10;          <tr>&#10;            <td>16 &#10;&#10;		<a>Forest</a><br><hr>16 lands<br><br>2 &#10;&#10;		<a>Advocate of the Beast</a><br>1 &#10;&#10;		<a>Deadly Recluse</a><br>2 &#10;&#10;		<a>Elvish Mystic</a><br>2 &#10;&#10;		<a>Giant Spider</a><br>1 &#10;&#10;		<a>Kalonian Tusker</a><br>2 &#10;&#10;		<a>Manaweft Sliver</a><br>2 &#10;&#10;		<a>Rootwalla</a><br>1 &#10;&#10;		<a>Rumbling Baloth</a><br>2 &#10;&#10;		<a>Sporemound</a><br>2 &#10;&#10;		<a>Voracious Wurm</a><br>1 &#10;&#10;		<a>Woodborn Behemoth</a><br><hr>18 creatures<br><br></td>&#10;            <td>1 &#10;&#10;		<a>Bubbling Cauldron</a><br>1 &#10;&#10;		<a>Howl of the Night Pack</a><br>1 &#10;&#10;		<a>Hunt the Weak</a><br>1 &#10;&#10;		<a>Ring of Three Wishes</a><br>1 &#10;&#10;		<a>Trading Post</a><br><hr>5 other spells<br><br>1 &#10;&#10;		<a>Garruk, Caller of Beasts</a><br><hr>1 planeswalker<br><br></td>&#10;            <td>&#10;              <div>&#10;                &#10;              </div>&#10;            </td>&#10;          </tr>&#10;        </tbody></table>
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&multiverseid=10100000&type=card) 
+<section class="archive-deck" data-deck>
+<h2>USA - Daniel Cecchetti's Mono-Green Howl</h2>
+<p class="archive-deck-subtitle">Magic 2014 Team Sealed – World Magic Cup</p>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (40)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>16 lands</h4>
+<ul>
+<li data-quantity="16"><span class="archive-deck-quantity">16</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Forest">Forest</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>18 creatures</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Advocate+of+the+Beast">Advocate of the Beast</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Deadly+Recluse">Deadly Recluse</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Elvish+Mystic">Elvish Mystic</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Giant+Spider">Giant Spider</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Kalonian+Tusker">Kalonian Tusker</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Manaweft+Sliver">Manaweft Sliver</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Rootwalla">Rootwalla</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Rumbling+Baloth">Rumbling Baloth</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Sporemound">Sporemound</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Voracious+Wurm">Voracious Wurm</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Woodborn+Behemoth">Woodborn Behemoth</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>5 other spells</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Bubbling+Cauldron">Bubbling Cauldron</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Howl+of+the+Night+Pack">Howl of the Night Pack</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Hunt+the+Weak">Hunt the Weak</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Ring+of+Three+Wishes">Ring of Three Wishes</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Trading+Post">Trading Post</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>1 planeswalker</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Garruk%2C+Caller+of+Beasts">Garruk, Caller of Beasts</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+<p><a href="http://www.wizards.com/magic/mtgdailyeventcoveragewmc13M14TeamSealedDecksx2.dek?x=mtg/daily/eventcoverage/wmc13/M14TeamSealedDecks&amp;decknum=2">Download Magic Online deck</a></p>
+</section>
 
   
  
@@ -179,20 +248,50 @@ Magic 2014 Team Sealed – World Magic Cup
 
 Going mono-green without splashing any other color has two advantages. First off all, it ensures that you can always cast Kalonian Tusker on turn two. But more importantly, it turns Howl of the Night Pack from merely decent into insanely powerful. It's like getting an extra rare. Accordingly, many teams who opened Howl of the Night Pack tried to build a mono-green deck. Of all those decks, Team USA built the most interesting one, as it featured Bubbling Cauldron and Trading Post, which could combine very nicely with Voracious Wurm. Two mana for a 6/6 creature? Not bad! 
 
-China - Yi-liu Liu's Mono-Black Prophecy 
-
-Magic 2014 Team Sealed – World Magic Cup
-
-[![View a sample hand of this deck](https://i.ormos.uk/b4/b1/b4b1cd4db83413dd60cb392a5774d1cb699cdbad1c855057956f91e70ab413bc.png)](https://web.archive.org/web/20130802000000/http://www.wizards.com/magic/samplehand.asp?x=mtg/daily/eventcoverage/wmc13/M14TeamSealedDecks&decknum=3) 
-
-[![Download a .dek file for use in Magic Online](https://i.ormos.uk/7d/67/7d67a37edff07800cb466fa53a1880fe4f5a9f5af21d4a85210e22956ee20ec0.png)](https://web.archive.org/web/20130802000000/http://www.wizards.com/magic/mtgdailyeventcoveragewmc13M14TeamSealedDecksx3.dek?x=mtg/daily/eventcoverage/wmc13/M14TeamSealedDecks&decknum=3) 
-
-  
- 
-
-<table>&#10;          <tbody><tr>&#10;            <td colspan="2">&#10;              <p>Main Deck</p>&#10;              <p>41 cards&#10;									</p>&#10;            </td>&#10;            <td>&#10;          </td></tr>&#10;          <tr>&#10;            <td>17 &#10;&#10;		<a>Swamp</a><br><hr>17 lands<br><br>1 &#10;&#10;		<a>Blightcaster</a><br>1 &#10;&#10;		<a>Blood Bairn</a><br>2 &#10;&#10;		<a>Child of Night</a><br>2 &#10;&#10;		<a>Deathgaze Cockatrice</a><br>3 &#10;&#10;		<a>Festering Newt</a><br>1 &#10;&#10;		<a>Gnawing Zombie</a><br>1 &#10;&#10;		<a>Liliana's Reaver</a><br>1 &#10;&#10;		<a>Nightwing Shade</a><br>2 &#10;&#10;		<a>Tenacious Dead</a><br><hr>14 creatures<br><br></td>&#10;            <td>1 &#10;&#10;		<a>Altar's Reap</a><br>1 &#10;&#10;		<a>Bubbling Cauldron</a><br>2 &#10;&#10;		<a>Corrupt</a><br>2 &#10;&#10;		<a>Dark Prophecy</a><br>1 &#10;&#10;		<a>Doom Blade</a><br>1 &#10;&#10;		<a>Liturgy of Blood</a><br>2 &#10;&#10;		<a>Quag Sickness</a><br><hr>10 other spells<br><br></td>&#10;            <td>&#10;              <div>&#10;                &#10;              </div>&#10;            </td>&#10;          </tr>&#10;        </tbody></table>
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&multiverseid=10100000&type=card) 
+<section class="archive-deck" data-deck>
+<h2>China - Yi-liu Liu's Mono-Black Prophecy</h2>
+<p class="archive-deck-subtitle">Magic 2014 Team Sealed – World Magic Cup</p>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (41)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>17 lands</h4>
+<ul>
+<li data-quantity="17"><span class="archive-deck-quantity">17</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Swamp">Swamp</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>14 creatures</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Blightcaster">Blightcaster</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Blood+Bairn">Blood Bairn</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Child+of+Night">Child of Night</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Deathgaze+Cockatrice">Deathgaze Cockatrice</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Festering+Newt">Festering Newt</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Gnawing+Zombie">Gnawing Zombie</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Liliana%27s+Reaver">Liliana's Reaver</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Nightwing+Shade">Nightwing Shade</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Tenacious+Dead">Tenacious Dead</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>10 other spells</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Altar%27s+Reap">Altar's Reap</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Bubbling+Cauldron">Bubbling Cauldron</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Corrupt">Corrupt</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Dark+Prophecy">Dark Prophecy</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Doom+Blade">Doom Blade</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Liturgy+of+Blood">Liturgy of Blood</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Quag+Sickness">Quag Sickness</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+<p><a href="http://www.wizards.com/magic/mtgdailyeventcoveragewmc13M14TeamSealedDecksx3.dek?x=mtg/daily/eventcoverage/wmc13/M14TeamSealedDecks&amp;decknum=3">Download Magic Online deck</a></p>
+</section>
 
   
  
@@ -201,20 +300,50 @@ Magic 2014 Team Sealed – World Magic Cup
 
 Two Corrupt and two Quag Sickness is already a great start to a mono-black deck. But the double Dark Prophecy is what really makes this deck tick. The dream is to assemble the combo of Tenacious Dead, Blood Bairn, and Dark Prophecy. When you get all three out simultaneously, you can draw a fresh card for every two mana you have. Although this would reduce your life total in the process, you will usually draw into Bubbling Cauldron, Child of Night, or Corrupt to gain it all back. 
 
-Hong Kong - Derek Charm's Red-Green Hexproof 
-
-Magic 2014 Team Sealed – World Magic Cup
-
-[![View a sample hand of this deck](https://i.ormos.uk/b4/b1/b4b1cd4db83413dd60cb392a5774d1cb699cdbad1c855057956f91e70ab413bc.png)](https://web.archive.org/web/20130802000000/http://www.wizards.com/magic/samplehand.asp?x=mtg/daily/eventcoverage/wmc13/M14TeamSealedDecks&decknum=4) 
-
-[![Download a .dek file for use in Magic Online](https://i.ormos.uk/7d/67/7d67a37edff07800cb466fa53a1880fe4f5a9f5af21d4a85210e22956ee20ec0.png)](https://web.archive.org/web/20130802000000/http://www.wizards.com/magic/mtgdailyeventcoveragewmc13M14TeamSealedDecksx4.dek?x=mtg/daily/eventcoverage/wmc13/M14TeamSealedDecks&decknum=4) 
-
-  
- 
-
-<table>&#10;          <tbody><tr>&#10;            <td colspan="2">&#10;              <p>Main Deck</p>&#10;              <p>40 cards&#10;									</p>&#10;            </td>&#10;            <td>&#10;          </td></tr>&#10;          <tr>&#10;            <td>8 &#10;&#10;		<a>Forest</a><br>8 &#10;&#10;		<a>Mountain</a><br><hr>16 lands<br><br>1 &#10;&#10;		<a>Academy Raider</a><br>3 &#10;&#10;		<a>Gladecover Scout</a><br>1 &#10;&#10;		<a>Goblin Shortcutter</a><br>1 &#10;&#10;		<a>Kalonian Tusker</a><br>2 &#10;&#10;		<a>Marauding Maulhorn</a><br>2 &#10;&#10;		<a>Predatory Sliver</a><br>2 &#10;&#10;		<a>Regathan Firecat</a><br>1 &#10;&#10;		<a>Rumbling Baloth</a><br>1 &#10;&#10;		<a>Sliver Construct</a><br><hr>14 creatures<br><br></td>&#10;            <td>2 &#10;&#10;		<a>Chandra's Outrage</a><br>1 &#10;&#10;		<a>Giant Growth</a><br>2 &#10;&#10;		<a>Lava Axe</a><br>2 &#10;&#10;		<a>Lightning Talons</a><br>1 &#10;&#10;		<a>Shock</a><br>2 &#10;&#10;		<a>Trollhide</a><br><hr>10 other spells<br><br></td>&#10;            <td>&#10;              <div>&#10;                &#10;              </div>&#10;            </td>&#10;          </tr>&#10;        </tbody></table>
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&multiverseid=10100000&type=card) 
+<section class="archive-deck" data-deck>
+<h2>Hong Kong - Derek Charm's Red-Green Hexproof</h2>
+<p class="archive-deck-subtitle">Magic 2014 Team Sealed – World Magic Cup</p>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (40)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>16 lands</h4>
+<ul>
+<li data-quantity="8"><span class="archive-deck-quantity">8</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Forest">Forest</a></li>
+<li data-quantity="8"><span class="archive-deck-quantity">8</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Mountain">Mountain</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>14 creatures</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Academy+Raider">Academy Raider</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Gladecover+Scout">Gladecover Scout</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Goblin+Shortcutter">Goblin Shortcutter</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Kalonian+Tusker">Kalonian Tusker</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Marauding+Maulhorn">Marauding Maulhorn</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Predatory+Sliver">Predatory Sliver</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Regathan+Firecat">Regathan Firecat</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Rumbling+Baloth">Rumbling Baloth</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Sliver+Construct">Sliver Construct</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>10 other spells</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Chandra%27s+Outrage">Chandra's Outrage</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Giant+Growth">Giant Growth</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Lava+Axe">Lava Axe</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Lightning+Talons">Lightning Talons</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Shock">Shock</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Trollhide">Trollhide</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+<p><a href="http://www.wizards.com/magic/mtgdailyeventcoveragewmc13M14TeamSealedDecksx4.dek?x=mtg/daily/eventcoverage/wmc13/M14TeamSealedDecks&amp;decknum=4">Download Magic Online deck</a></p>
+</section>
 
   
  
@@ -223,20 +352,53 @@ Magic 2014 Team Sealed – World Magic Cup
 
 Gladecover Scout is a card that regularly goes as a last pick in draft. After all, it's just a fragile 1/1 creature for one mana, and hexproof rarely matters on a 1/1. Unless, of course, you combine it with two Lightning Talons and two Trollhide. With those enchantments, Gladecover Scout suddenly turns into an imposing, hard-to-deal-with threat. Team Hong Kong saw the interaction and made sure to put all those cards in the same deck. 
 
-France - Raphaël Lévy's Black-Red Act of Treason 
-
-Magic 2014 Team Sealed – World Magic Cup
-
-[![View a sample hand of this deck](https://i.ormos.uk/b4/b1/b4b1cd4db83413dd60cb392a5774d1cb699cdbad1c855057956f91e70ab413bc.png)](https://web.archive.org/web/20130802000000/http://www.wizards.com/magic/samplehand.asp?x=mtg/daily/eventcoverage/wmc13/M14TeamSealedDecks&decknum=5) 
-
-[![Download a .dek file for use in Magic Online](https://i.ormos.uk/7d/67/7d67a37edff07800cb466fa53a1880fe4f5a9f5af21d4a85210e22956ee20ec0.png)](https://web.archive.org/web/20130802000000/http://www.wizards.com/magic/mtgdailyeventcoveragewmc13M14TeamSealedDecksx5.dek?x=mtg/daily/eventcoverage/wmc13/M14TeamSealedDecks&decknum=5) 
-
-  
- 
-
-<table>&#10;          <tbody><tr>&#10;            <td colspan="2">&#10;              <p>Main Deck</p>&#10;              <p>40 cards&#10;									</p>&#10;            </td>&#10;            <td>&#10;          </td></tr>&#10;          <tr>&#10;            <td>9 &#10;&#10;		<a>Mountain</a><br>8 &#10;&#10;		<a>Swamp</a><br><hr>17 lands<br><br>1 &#10;&#10;		<a>Accursed Spirit</a><br>2 &#10;&#10;		<a>Blood Bairn</a><br>2 &#10;&#10;		<a>Corpse Hauler</a><br>1 &#10;&#10;		<a>Dragon Egg</a><br>1 &#10;&#10;		<a>Fleshpulper Giant</a><br>2 &#10;&#10;		<a>Gnawing Zombie</a><br>1 &#10;&#10;		<a>Ogre Battledriver</a><br>1 &#10;&#10;		<a>Pitchburn Devils</a><br>1 &#10;&#10;		<a>Tenacious Dead</a><br><hr>12 creatures<br><br></td>&#10;            <td>2 &#10;&#10;		<a>Act of Treason</a><br>1 &#10;&#10;		<a>Altar's Reap</a><br>1 &#10;&#10;		<a>Chandra's Outrage</a><br>1 &#10;&#10;		<a>Flames of the Firebrand</a><br>1 &#10;&#10;		<a>Molten Birth</a><br>1 &#10;&#10;		<a>Ratchet Bomb</a><br>2 &#10;&#10;		<a>Shock</a><br>1 &#10;&#10;		<a>Trading Post</a><br>1 &#10;&#10;		<a>Volcanic Geyser</a><br><hr>11 other spells<br><br></td>&#10;            <td>&#10;              <div>&#10;                &#10;              </div>&#10;            </td>&#10;          </tr>&#10;        </tbody></table>
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&multiverseid=10100000&type=card) 
+<section class="archive-deck" data-deck>
+<h2>France - Raphaël Lévy's Black-Red Act of Treason</h2>
+<p class="archive-deck-subtitle">Magic 2014 Team Sealed – World Magic Cup</p>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (40)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>17 lands</h4>
+<ul>
+<li data-quantity="9"><span class="archive-deck-quantity">9</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Mountain">Mountain</a></li>
+<li data-quantity="8"><span class="archive-deck-quantity">8</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Swamp">Swamp</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>12 creatures</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Accursed+Spirit">Accursed Spirit</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Blood+Bairn">Blood Bairn</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Corpse+Hauler">Corpse Hauler</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Dragon+Egg">Dragon Egg</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Fleshpulper+Giant">Fleshpulper Giant</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Gnawing+Zombie">Gnawing Zombie</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Ogre+Battledriver">Ogre Battledriver</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Pitchburn+Devils">Pitchburn Devils</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Tenacious+Dead">Tenacious Dead</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>11 other spells</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Act+of+Treason">Act of Treason</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Altar%27s+Reap">Altar's Reap</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Chandra%27s+Outrage">Chandra's Outrage</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Flames+of+the+Firebrand">Flames of the Firebrand</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Molten+Birth">Molten Birth</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Ratchet+Bomb">Ratchet Bomb</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Shock">Shock</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Trading+Post">Trading Post</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Volcanic+Geyser">Volcanic Geyser</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+<p><a href="http://www.wizards.com/magic/mtgdailyeventcoveragewmc13M14TeamSealedDecksx5.dek?x=mtg/daily/eventcoverage/wmc13/M14TeamSealedDecks&amp;decknum=5">Download Magic Online deck</a></p>
+</section>
 
   
  

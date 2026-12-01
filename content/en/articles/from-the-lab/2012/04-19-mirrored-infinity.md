@@ -171,97 +171,53 @@ Reverting to a mass swing is ultimately the plan, but ideally my creatures have 
 
 Whilst searching for Elves to round out the deck, I stumbled across [Cylian Sunsinger](https://web.archive.org/web/20120419000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cylian+Sunsinger). My heart was transported back to fond memories of this card ([I once devoted an entire article to it](https://web.archive.org/web/20120419000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/ftl/23)) and I knew it had to make the deck. An incoming army of pumped Sunsingers is my kind of hilarious.
 
-#### Tribal Reflection
-
-##### 
-
- ![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (25)
-
-4 [Llanowar Elves](https://web.archive.org/web/20120419000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLlanowar%5D+%5BElves%5D) 3 [Sylvan Ranger](https://web.archive.org/web/20120419000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSylvan%5D+%5BRanger%5D) 4 [Wood Elves](https://web.archive.org/web/20120419000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWood%5D+%5BElves%5D) 3 [Elvish Harbinger](https://web.archive.org/web/20120419000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElvish%5D+%5BHarbinger%5D) 4 [Cylian Sunsinger](https://web.archive.org/web/20120419000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCylian%5D+%5BSunsinger%5D) 4 [Elvish Archdruid](https://web.archive.org/web/20120419000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElvish%5D+%5BArchdruid%5D) 3 [Heedless One](https://web.archive.org/web/20120419000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHeedless%5D+%5BOne%5D) 
-
-##### Sorcery (3)
-
-3 [Genesis Wave](https://web.archive.org/web/20120419000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGenesis%5D+%5BWave%5D) 
-
-##### Instant (6)
-
-4 [Æther Tradewinds](https://web.archive.org/web/20120419000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%C3%86ther%5D+%5BTradewinds%5D) 2 [Seedling Charm](https://web.archive.org/web/20120419000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeedling%5D+%5BCharm%5D) 
-
-##### Land (22)
-
-4 [Vivid Grove](https://web.archive.org/web/20120419000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVivid%5D+%5BGrove%5D) 4 [Misty Rainforest](https://web.archive.org/web/20120419000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMisty%5D+%5BRainforest%5D) 4 [Forest](https://web.archive.org/web/20120419000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 3 [Stomping Ground](https://web.archive.org/web/20120419000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStomping%5D+%5BGround%5D) 3 [Temple Garden](https://web.archive.org/web/20120419000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTemple%5D+%5BGarden%5D) 3 [Breeding Pool](https://web.archive.org/web/20120419000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBreeding%5D+%5BPool%5D) 1 [High Market](https://web.archive.org/web/20120419000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHigh%5D+%5BMarket%5D) 
-
-56 Cards 
-
-##### Blue (4)
-
-4 [Æther Tradewinds](https://web.archive.org/web/20120419000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%C3%86ther%5D+%5BTradewinds%5D) 
-
-##### Green (30)
-
-4 [Llanowar Elves](https://web.archive.org/web/20120419000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLlanowar%5D+%5BElves%5D) 3 [Sylvan Ranger](https://web.archive.org/web/20120419000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSylvan%5D+%5BRanger%5D) 4 [Wood Elves](https://web.archive.org/web/20120419000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWood%5D+%5BElves%5D) 3 [Elvish Harbinger](https://web.archive.org/web/20120419000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElvish%5D+%5BHarbinger%5D) 4 [Cylian Sunsinger](https://web.archive.org/web/20120419000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCylian%5D+%5BSunsinger%5D) 4 [Elvish Archdruid](https://web.archive.org/web/20120419000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElvish%5D+%5BArchdruid%5D) 3 [Heedless One](https://web.archive.org/web/20120419000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHeedless%5D+%5BOne%5D) 3 [Genesis Wave](https://web.archive.org/web/20120419000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGenesis%5D+%5BWave%5D) 2 [Seedling Charm](https://web.archive.org/web/20120419000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeedling%5D+%5BCharm%5D) 
-
-##### Colorless (22)
-
-4 [Vivid Grove](https://web.archive.org/web/20120419000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVivid%5D+%5BGrove%5D) 4 [Misty Rainforest](https://web.archive.org/web/20120419000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMisty%5D+%5BRainforest%5D) 4 [Forest](https://web.archive.org/web/20120419000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 3 [Stomping Ground](https://web.archive.org/web/20120419000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStomping%5D+%5BGround%5D) 3 [Temple Garden](https://web.archive.org/web/20120419000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTemple%5D+%5BGarden%5D) 3 [Breeding Pool](https://web.archive.org/web/20120419000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBreeding%5D+%5BPool%5D) 1 [High Market](https://web.archive.org/web/20120419000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHigh%5D+%5BMarket%5D) 
-
-56 Cards 
-
-##### 1 (6)
-
-4 [Llanowar Elves](https://web.archive.org/web/20120419000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLlanowar%5D+%5BElves%5D) 2 [Seedling Charm](https://web.archive.org/web/20120419000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeedling%5D+%5BCharm%5D) 
-
-##### 2 (7)
-
-3 [Sylvan Ranger](https://web.archive.org/web/20120419000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSylvan%5D+%5BRanger%5D) 4 [Cylian Sunsinger](https://web.archive.org/web/20120419000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCylian%5D+%5BSunsinger%5D) 
-
-##### 3 (18)
-
-4 [Wood Elves](https://web.archive.org/web/20120419000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWood%5D+%5BElves%5D) 3 [Elvish Harbinger](https://web.archive.org/web/20120419000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElvish%5D+%5BHarbinger%5D) 4 [Elvish Archdruid](https://web.archive.org/web/20120419000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElvish%5D+%5BArchdruid%5D) 4 [Æther Tradewinds](https://web.archive.org/web/20120419000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%C3%86ther%5D+%5BTradewinds%5D) 3 [Genesis Wave](https://web.archive.org/web/20120419000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGenesis%5D+%5BWave%5D) 
-
-##### 4 (3)
-
-3 [Heedless One](https://web.archive.org/web/20120419000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHeedless%5D+%5BOne%5D) 
-
-34 Cards 
-
-##### Common (21)
-
-4 [Forest](https://web.archive.org/web/20120419000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 4 [Llanowar Elves](https://web.archive.org/web/20120419000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLlanowar%5D+%5BElves%5D) 3 [Sylvan Ranger](https://web.archive.org/web/20120419000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSylvan%5D+%5BRanger%5D) 4 [Wood Elves](https://web.archive.org/web/20120419000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWood%5D+%5BElves%5D) 4 [Æther Tradewinds](https://web.archive.org/web/20120419000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%C3%86ther%5D+%5BTradewinds%5D) 2 [Seedling Charm](https://web.archive.org/web/20120419000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeedling%5D+%5BCharm%5D) 
-
-##### Uncommon (10)
-
-4 [Vivid Grove](https://web.archive.org/web/20120419000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVivid%5D+%5BGrove%5D) 3 [Elvish Harbinger](https://web.archive.org/web/20120419000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElvish%5D+%5BHarbinger%5D) 3 [Heedless One](https://web.archive.org/web/20120419000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHeedless%5D+%5BOne%5D) 
-
-##### Rare (12)
-
-1 [High Market](https://web.archive.org/web/20120419000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHigh%5D+%5BMarket%5D) 4 [Cylian Sunsinger](https://web.archive.org/web/20120419000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCylian%5D+%5BSunsinger%5D) 4 [Elvish Archdruid](https://web.archive.org/web/20120419000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElvish%5D+%5BArchdruid%5D) 3 [Genesis Wave](https://web.archive.org/web/20120419000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGenesis%5D+%5BWave%5D) 
-
-##### Mythic (13)
-
-4 [Misty Rainforest](https://web.archive.org/web/20120419000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMisty%5D+%5BRainforest%5D) 3 [Stomping Ground](https://web.archive.org/web/20120419000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStomping%5D+%5BGround%5D) 3 [Temple Garden](https://web.archive.org/web/20120419000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTemple%5D+%5BGarden%5D) 3 [Breeding Pool](https://web.archive.org/web/20120419000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBreeding%5D+%5BPool%5D) 
-
-56 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Vivid+Grove)
-
-[Deal Another Hand](https://web.archive.org/web/20120419000000/http://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Breeding+Pool)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Cylian+Sunsinger)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Vivid+Grove)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Elvish+Archdruid)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Elvish+Archdruid)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Wood+Elves)
-
-a:17:{i:0;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Vivid Grove";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Misty Rainforest";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Forest";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Stomping Ground";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Temple Garden";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Breeding Pool";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"High Market";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Llanowar Elves";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Sylvan Ranger";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Wood Elves";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Elvish Harbinger";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Cylian Sunsinger";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Elvish Archdruid";s:22:"field\_card\_image\_front";a:0:{}}}i:13;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Heedless One";s:22:"field\_card\_image\_front";a:0:{}}}i:14;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Æther Tradewinds";s:22:"field\_card\_image\_front";a:0:{}}}i:15;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Genesis Wave";s:22:"field\_card\_image\_front";a:0:{}}}i:16;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Seedling Charm";s:22:"field\_card\_image\_front";a:0:{}}}} 
+<section class="archive-deck" data-deck id="tribal_reflection">
+<h2>Tribal Reflection</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (56)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (25)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLlanowar%5D+%5BElves%5D">Llanowar Elves</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSylvan%5D+%5BRanger%5D">Sylvan Ranger</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWood%5D+%5BElves%5D">Wood Elves</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElvish%5D+%5BHarbinger%5D">Elvish Harbinger</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCylian%5D+%5BSunsinger%5D">Cylian Sunsinger</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElvish%5D+%5BArchdruid%5D">Elvish Archdruid</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHeedless%5D+%5BOne%5D">Heedless One</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (3)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGenesis%5D+%5BWave%5D">Genesis Wave</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (6)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%C3%86ther%5D+%5BTradewinds%5D">Æther Tradewinds</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeedling%5D+%5BCharm%5D">Seedling Charm</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (22)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVivid%5D+%5BGrove%5D">Vivid Grove</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMisty%5D+%5BRainforest%5D">Misty Rainforest</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D">Forest</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStomping%5D+%5BGround%5D">Stomping Ground</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTemple%5D+%5BGarden%5D">Temple Garden</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBreeding%5D+%5BPool%5D">Breeding Pool</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHigh%5D+%5BMarket%5D">High Market</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
   
   
@@ -272,97 +228,44 @@ I liked the way that last deck wound up, so I took a similar approach on my seco
 
 Giant decks can be very slow, so I opted for a defensive shell. [Æther Tradewinds](https://web.archive.org/web/20120419000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=%C3%86ther+Tradewinds) returns as a bouncer and [Magma Jet](https://web.archive.org/web/20120419000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Magma+Jet) is a solid burn spell. I knew I wanted some cheaper creatures to cast post-Giant-Reflection, and in a sluggish red build, I went with [Martyr of Ashes](https://web.archive.org/web/20120419000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Martyr+of+Ashes), one of **Magic**'s many invisible diamonds. [Ember Hauler](https://web.archive.org/web/20120419000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ember+Hauler) punctuates the early red damage feel, a vibe that seemed necessary to stabilize. Finally, [Stinkdrinker Daredevil](https://web.archive.org/web/20120419000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stinkdrinker+Daredevil) was an odd Giant accelerator with legs, so in it went.
 
-#### Giant Numbers
-
-##### 
-
- ![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (26)
-
-4 [Martyr of Ashes](https://web.archive.org/web/20120419000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMartyr%5D+%5Bof%5D+%5BAshes%5D) 4 [Ember Hauler](https://web.archive.org/web/20120419000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEmber%5D+%5BHauler%5D) 3 [Stinkdrinker Daredevil](https://web.archive.org/web/20120419000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStinkdrinker%5D+%5BDaredevil%5D) 4 [Thundercloud Shaman](https://web.archive.org/web/20120419000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThundercloud%5D+%5BShaman%5D) 4 [Giant Harbinger](https://web.archive.org/web/20120419000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGiant%5D+%5BHarbinger%5D) 4 [Sunrise Sovereign](https://web.archive.org/web/20120419000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSunrise%5D+%5BSovereign%5D) 3 [Inferno Titan](https://web.archive.org/web/20120419000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInferno%5D+%5BTitan%5D) 
-
-##### Instant (7)
-
-4 [Magma Jet](https://web.archive.org/web/20120419000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMagma%5D+%5BJet%5D) 3 [Æther Tradewinds](https://web.archive.org/web/20120419000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%C3%86ther%5D+%5BTradewinds%5D) 
-
-##### Land (22)
-
-4 [Sulfur Falls](https://web.archive.org/web/20120419000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSulfur%5D+%5BFalls%5D) 4 [Scalding Tarn](https://web.archive.org/web/20120419000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScalding%5D+%5BTarn%5D) 2 [Island](https://web.archive.org/web/20120419000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 12 [Mountain](https://web.archive.org/web/20120419000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 
-
-55 Cards 
-
-##### Blue (3)
-
-3 [Æther Tradewinds](https://web.archive.org/web/20120419000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%C3%86ther%5D+%5BTradewinds%5D) 
-
-##### Red (30)
-
-4 [Martyr of Ashes](https://web.archive.org/web/20120419000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMartyr%5D+%5Bof%5D+%5BAshes%5D) 4 [Ember Hauler](https://web.archive.org/web/20120419000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEmber%5D+%5BHauler%5D) 3 [Stinkdrinker Daredevil](https://web.archive.org/web/20120419000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStinkdrinker%5D+%5BDaredevil%5D) 4 [Thundercloud Shaman](https://web.archive.org/web/20120419000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThundercloud%5D+%5BShaman%5D) 4 [Giant Harbinger](https://web.archive.org/web/20120419000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGiant%5D+%5BHarbinger%5D) 4 [Sunrise Sovereign](https://web.archive.org/web/20120419000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSunrise%5D+%5BSovereign%5D) 3 [Inferno Titan](https://web.archive.org/web/20120419000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInferno%5D+%5BTitan%5D) 4 [Magma Jet](https://web.archive.org/web/20120419000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMagma%5D+%5BJet%5D) 
-
-##### Colorless (22)
-
-4 [Sulfur Falls](https://web.archive.org/web/20120419000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSulfur%5D+%5BFalls%5D) 4 [Scalding Tarn](https://web.archive.org/web/20120419000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScalding%5D+%5BTarn%5D) 2 [Island](https://web.archive.org/web/20120419000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 12 [Mountain](https://web.archive.org/web/20120419000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 
-
-55 Cards 
-
-##### 1 (4)
-
-4 [Martyr of Ashes](https://web.archive.org/web/20120419000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMartyr%5D+%5Bof%5D+%5BAshes%5D) 
-
-##### 2 (8)
-
-4 [Ember Hauler](https://web.archive.org/web/20120419000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEmber%5D+%5BHauler%5D) 4 [Magma Jet](https://web.archive.org/web/20120419000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMagma%5D+%5BJet%5D) 
-
-##### 3 (6)
-
-3 [Stinkdrinker Daredevil](https://web.archive.org/web/20120419000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStinkdrinker%5D+%5BDaredevil%5D) 3 [Æther Tradewinds](https://web.archive.org/web/20120419000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%C3%86ther%5D+%5BTradewinds%5D) 
-
-##### 5 (8)
-
-4 [Thundercloud Shaman](https://web.archive.org/web/20120419000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThundercloud%5D+%5BShaman%5D) 4 [Giant Harbinger](https://web.archive.org/web/20120419000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGiant%5D+%5BHarbinger%5D) 
-
-##### 6 (7)
-
-4 [Sunrise Sovereign](https://web.archive.org/web/20120419000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSunrise%5D+%5BSovereign%5D) 3 [Inferno Titan](https://web.archive.org/web/20120419000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInferno%5D+%5BTitan%5D) 
-
-33 Cards 
-
-##### Common (24)
-
-2 [Island](https://web.archive.org/web/20120419000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 12 [Mountain](https://web.archive.org/web/20120419000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 4 [Martyr of Ashes](https://web.archive.org/web/20120419000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMartyr%5D+%5Bof%5D+%5BAshes%5D) 3 [Stinkdrinker Daredevil](https://web.archive.org/web/20120419000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStinkdrinker%5D+%5BDaredevil%5D) 3 [Æther Tradewinds](https://web.archive.org/web/20120419000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%C3%86ther%5D+%5BTradewinds%5D) 
-
-##### Uncommon (16)
-
-4 [Ember Hauler](https://web.archive.org/web/20120419000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEmber%5D+%5BHauler%5D) 4 [Thundercloud Shaman](https://web.archive.org/web/20120419000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThundercloud%5D+%5BShaman%5D) 4 [Giant Harbinger](https://web.archive.org/web/20120419000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGiant%5D+%5BHarbinger%5D) 4 [Magma Jet](https://web.archive.org/web/20120419000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMagma%5D+%5BJet%5D) 
-
-##### Rare (8)
-
-4 [Sulfur Falls](https://web.archive.org/web/20120419000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSulfur%5D+%5BFalls%5D) 4 [Sunrise Sovereign](https://web.archive.org/web/20120419000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSunrise%5D+%5BSovereign%5D) 
-
-##### Mythic (7)
-
-4 [Scalding Tarn](https://web.archive.org/web/20120419000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScalding%5D+%5BTarn%5D) 3 [Inferno Titan](https://web.archive.org/web/20120419000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInferno%5D+%5BTitan%5D) 
-
-55 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Sulfur+Falls)
-
-[Deal Another Hand](https://web.archive.org/web/20120419000000/http://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Magma+Jet)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Stinkdrinker+Daredevil)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Sulfur+Falls)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Ember+Hauler)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Stinkdrinker+Daredevil)
-
-a:13:{i:0;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Sulfur Falls";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Scalding Tarn";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Island";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"12";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Mountain";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Martyr of Ashes";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Ember Hauler";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:22:"Stinkdrinker Daredevil";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Thundercloud Shaman";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Giant Harbinger";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Sunrise Sovereign";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Inferno Titan";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Magma Jet";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Æther Tradewinds";s:22:"field\_card\_image\_front";a:0:{}}}} 
+<section class="archive-deck" data-deck id="giant_numbers">
+<h2>Giant Numbers</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (55)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (26)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMartyr%5D+%5Bof%5D+%5BAshes%5D">Martyr of Ashes</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEmber%5D+%5BHauler%5D">Ember Hauler</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStinkdrinker%5D+%5BDaredevil%5D">Stinkdrinker Daredevil</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThundercloud%5D+%5BShaman%5D">Thundercloud Shaman</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGiant%5D+%5BHarbinger%5D">Giant Harbinger</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSunrise%5D+%5BSovereign%5D">Sunrise Sovereign</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInferno%5D+%5BTitan%5D">Inferno Titan</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (7)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMagma%5D+%5BJet%5D">Magma Jet</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%C3%86ther%5D+%5BTradewinds%5D">Æther Tradewinds</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (22)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSulfur%5D+%5BFalls%5D">Sulfur Falls</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScalding%5D+%5BTarn%5D">Scalding Tarn</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D">Island</a></li>
+<li data-quantity="12"><span class="archive-deck-quantity">12</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D">Mountain</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
   
   
@@ -391,105 +294,50 @@ Instead of [Æther Tradewinds](https://web.archive.org/web/20120419000000/http:/
 
   
 
-#### Reflect the Kraken!
-
-##### 
-
- ![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (29)
-
-4 [Æther Adept](https://web.archive.org/web/20120419000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%C3%86ther%5D+%5BAdept%5D) 4 [Sage of Epityr](https://web.archive.org/web/20120419000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSage%5D+%5Bof%5D+%5BEpityr%5D) 4 [Silver Myr](https://web.archive.org/web/20120419000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSilver%5D+%5BMyr%5D) 4 [Civilized Scholar](https://web.archive.org/web/20120419000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCivilized%5D+%5BScholar%5D) 4 [Riftwing Cloudskate](https://web.archive.org/web/20120419000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRiftwing%5D+%5BCloudskate%5D) 4 [Errant Ephemeron](https://web.archive.org/web/20120419000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BErrant%5D+%5BEphemeron%5D) 4 [Deep-Sea Kraken](https://web.archive.org/web/20120419000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeep-Sea%5D+%5BKraken%5D) 1 [Veiling Oddity](https://web.archive.org/web/20120419000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVeiling%5D+%5BOddity%5D) 
-
-##### Instant (1)
-
-1 [Quicksilver Geyser](https://web.archive.org/web/20120419000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BQuicksilver%5D+%5BGeyser%5D) 
-
-##### Enchantment (4)
-
-4 [Mark of Eviction](https://web.archive.org/web/20120419000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMark%5D+%5Bof%5D+%5BEviction%5D) 
-
-##### Land (22)
-
-4 [Halimar Depths](https://web.archive.org/web/20120419000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHalimar%5D+%5BDepths%5D) 4 [Scalding Tarn](https://web.archive.org/web/20120419000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScalding%5D+%5BTarn%5D) 4 [Lonely Sandbar](https://web.archive.org/web/20120419000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLonely%5D+%5BSandbar%5D) 10 [Island](https://web.archive.org/web/20120419000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 
-
-56 Cards 
-
-##### Blue (30)
-
-4 [Æther Adept](https://web.archive.org/web/20120419000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%C3%86ther%5D+%5BAdept%5D) 4 [Sage of Epityr](https://web.archive.org/web/20120419000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSage%5D+%5Bof%5D+%5BEpityr%5D) 4 [Civilized Scholar](https://web.archive.org/web/20120419000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCivilized%5D+%5BScholar%5D) 4 [Riftwing Cloudskate](https://web.archive.org/web/20120419000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRiftwing%5D+%5BCloudskate%5D) 4 [Errant Ephemeron](https://web.archive.org/web/20120419000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BErrant%5D+%5BEphemeron%5D) 4 [Deep-Sea Kraken](https://web.archive.org/web/20120419000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeep-Sea%5D+%5BKraken%5D) 1 [Veiling Oddity](https://web.archive.org/web/20120419000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVeiling%5D+%5BOddity%5D) 4 [Mark of Eviction](https://web.archive.org/web/20120419000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMark%5D+%5Bof%5D+%5BEviction%5D) 1 [Quicksilver Geyser](https://web.archive.org/web/20120419000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BQuicksilver%5D+%5BGeyser%5D) 
-
-##### Colorless (26)
-
-4 [Halimar Depths](https://web.archive.org/web/20120419000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHalimar%5D+%5BDepths%5D) 4 [Scalding Tarn](https://web.archive.org/web/20120419000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScalding%5D+%5BTarn%5D) 4 [Lonely Sandbar](https://web.archive.org/web/20120419000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLonely%5D+%5BSandbar%5D) 10 [Island](https://web.archive.org/web/20120419000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 4 [Silver Myr](https://web.archive.org/web/20120419000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSilver%5D+%5BMyr%5D) 
-
-56 Cards 
-
-##### 1 (8)
-
-4 [Sage of Epityr](https://web.archive.org/web/20120419000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSage%5D+%5Bof%5D+%5BEpityr%5D) 4 [Mark of Eviction](https://web.archive.org/web/20120419000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMark%5D+%5Bof%5D+%5BEviction%5D) 
-
-##### 2 (4)
-
-4 [Silver Myr](https://web.archive.org/web/20120419000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSilver%5D+%5BMyr%5D) 
-
-##### 3 (8)
-
-4 [Æther Adept](https://web.archive.org/web/20120419000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%C3%86ther%5D+%5BAdept%5D) 4 [Civilized Scholar](https://web.archive.org/web/20120419000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCivilized%5D+%5BScholar%5D) 
-
-##### 4 (1)
-
-1 [Veiling Oddity](https://web.archive.org/web/20120419000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVeiling%5D+%5BOddity%5D) 
-
-##### 5 (5)
-
-4 [Riftwing Cloudskate](https://web.archive.org/web/20120419000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRiftwing%5D+%5BCloudskate%5D) 1 [Quicksilver Geyser](https://web.archive.org/web/20120419000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BQuicksilver%5D+%5BGeyser%5D) 
-
-##### 7 (4)
-
-4 [Errant Ephemeron](https://web.archive.org/web/20120419000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BErrant%5D+%5BEphemeron%5D) 
-
-##### 10 (4)
-
-4 [Deep-Sea Kraken](https://web.archive.org/web/20120419000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeep-Sea%5D+%5BKraken%5D) 
-
-34 Cards 
-
-##### Common (36)
-
-4 [Halimar Depths](https://web.archive.org/web/20120419000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHalimar%5D+%5BDepths%5D) 4 [Lonely Sandbar](https://web.archive.org/web/20120419000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLonely%5D+%5BSandbar%5D) 10 [Island](https://web.archive.org/web/20120419000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 4 [Æther Adept](https://web.archive.org/web/20120419000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%C3%86ther%5D+%5BAdept%5D) 4 [Sage of Epityr](https://web.archive.org/web/20120419000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSage%5D+%5Bof%5D+%5BEpityr%5D) 4 [Silver Myr](https://web.archive.org/web/20120419000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSilver%5D+%5BMyr%5D) 4 [Errant Ephemeron](https://web.archive.org/web/20120419000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BErrant%5D+%5BEphemeron%5D) 1 [Veiling Oddity](https://web.archive.org/web/20120419000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVeiling%5D+%5BOddity%5D) 1 [Quicksilver Geyser](https://web.archive.org/web/20120419000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BQuicksilver%5D+%5BGeyser%5D) 
-
-##### Uncommon (12)
-
-4 [Civilized Scholar](https://web.archive.org/web/20120419000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCivilized%5D+%5BScholar%5D) 4 [Riftwing Cloudskate](https://web.archive.org/web/20120419000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRiftwing%5D+%5BCloudskate%5D) 4 [Mark of Eviction](https://web.archive.org/web/20120419000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMark%5D+%5Bof%5D+%5BEviction%5D) 
-
-##### Rare (4)
-
-4 [Deep-Sea Kraken](https://web.archive.org/web/20120419000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeep-Sea%5D+%5BKraken%5D) 
-
-##### Mythic (4)
-
-4 [Scalding Tarn](https://web.archive.org/web/20120419000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScalding%5D+%5BTarn%5D) 
-
-56 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Halimar+Depths)
-
-[Deal Another Hand](https://web.archive.org/web/20120419000000/http://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mark+of+Eviction)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Silver+Myr)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Lonely+Sandbar)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Sage+of+Epityr)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Deep-Sea+Kraken)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Veiling+Oddity)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-
-a:14:{i:0;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Halimar Depths";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Scalding Tarn";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Lonely Sandbar";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"10";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Island";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Æther Adept";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Sage of Epityr";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Silver Myr";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Civilized Scholar";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Riftwing Cloudskate";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Errant Ephemeron";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Deep-Sea Kraken";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Veiling Oddity";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Mark of Eviction";s:22:"field\_card\_image\_front";a:0:{}}}i:13;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Quicksilver Geyser";s:22:"field\_card\_image\_front";a:0:{}}}} 
+<section class="archive-deck" data-deck id="reflect_the_kraken">
+<h2>Reflect the Kraken!</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (56)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (29)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%C3%86ther%5D+%5BAdept%5D">Æther Adept</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSage%5D+%5Bof%5D+%5BEpityr%5D">Sage of Epityr</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSilver%5D+%5BMyr%5D">Silver Myr</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCivilized%5D+%5BScholar%5D">Civilized Scholar</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRiftwing%5D+%5BCloudskate%5D">Riftwing Cloudskate</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BErrant%5D+%5BEphemeron%5D">Errant Ephemeron</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeep-Sea%5D+%5BKraken%5D">Deep-Sea Kraken</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVeiling%5D+%5BOddity%5D">Veiling Oddity</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (1)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BQuicksilver%5D+%5BGeyser%5D">Quicksilver Geyser</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMark%5D+%5Bof%5D+%5BEviction%5D">Mark of Eviction</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (22)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHalimar%5D+%5BDepths%5D">Halimar Depths</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScalding%5D+%5BTarn%5D">Scalding Tarn</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLonely%5D+%5BSandbar%5D">Lonely Sandbar</a></li>
+<li data-quantity="10"><span class="archive-deck-quantity">10</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D">Island</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
   
 

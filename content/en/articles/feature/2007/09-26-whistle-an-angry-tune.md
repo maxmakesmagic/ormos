@@ -106,97 +106,50 @@ Now, I don't know what other Elementals are coming down the pike (besides Dread,
 
 There are plenty of excellent uses for eight mana using the Standard card pool. [Bogardan Hellkite](https://web.archive.org/web/20070926000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bogardan+Hellkite) and [Akroma, Angel of Fury](https://web.archive.org/web/20070926000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Akroma%2C+Angel+of+Fury) are two of the best, but we'll let Spike have those for now. Instead, I'm going to use Hamletback Goliath ([previewed by The Ferrett](https://web.archive.org/web/20070926000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/daily/tf5)), a creature, like [Greater Gargadon](https://web.archive.org/web/20070926000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Greater+Gargadon), just crying out for trample, as well as a great card to pair with [Grinning Ignus](https://web.archive.org/web/20070926000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grinning+Ignus).
 
-#### Soulbright Elementals
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (29)
-
-4 [Soulbright Flamekin](https://web.archive.org/web/20070926000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoulbright%5D+%5BFlamekin%5D) 3 [Hamletback Goliath](https://web.archive.org/web/20070926000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHamletback%5D+%5BGoliath%5D) 4 [Rift Elemental](https://web.archive.org/web/20070926000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRift%5D+%5BElemental%5D) 1 [Lightning Serpent](https://web.archive.org/web/20070926000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLightning%5D+%5BSerpent%5D) 3 [Storm Entity](https://web.archive.org/web/20070926000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStorm%5D+%5BEntity%5D) 4 [Grinning Ignus](https://web.archive.org/web/20070926000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrinning%5D+%5BIgnus%5D) 3 [Bogardan Firefiend](https://web.archive.org/web/20070926000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBogardan%5D+%5BFirefiend%5D) 3 [Char-Rumbler](https://web.archive.org/web/20070926000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChar-Rumbler%5D) 4 [Greater Gargadon](https://web.archive.org/web/20070926000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGreater%5D+%5BGargadon%5D) 
-
-##### Sorcery (3)
-
-3 [Rift Bolt](https://web.archive.org/web/20070926000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRift%5D+%5BBolt%5D) 
-
-##### Artifact (4)
-
-4 [Lotus Bloom](https://web.archive.org/web/20070926000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLotus%5D+%5BBloom%5D) 
-
-##### Land (24)
-
-22 [Mountain](https://web.archive.org/web/20070926000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 1 [Kher Keep](https://web.archive.org/web/20070926000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKher%5D+%5BKeep%5D) 1 [Dark Depths](https://web.archive.org/web/20070926000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDark%5D+%5BDepths%5D) 
-
-60 Cards 
-
-##### Red (32)
-
-4 [Soulbright Flamekin](https://web.archive.org/web/20070926000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoulbright%5D+%5BFlamekin%5D) 3 [Hamletback Goliath](https://web.archive.org/web/20070926000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHamletback%5D+%5BGoliath%5D) 4 [Rift Elemental](https://web.archive.org/web/20070926000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRift%5D+%5BElemental%5D) 1 [Lightning Serpent](https://web.archive.org/web/20070926000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLightning%5D+%5BSerpent%5D) 3 [Storm Entity](https://web.archive.org/web/20070926000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStorm%5D+%5BEntity%5D) 4 [Grinning Ignus](https://web.archive.org/web/20070926000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrinning%5D+%5BIgnus%5D) 3 [Bogardan Firefiend](https://web.archive.org/web/20070926000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBogardan%5D+%5BFirefiend%5D) 3 [Char-Rumbler](https://web.archive.org/web/20070926000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChar-Rumbler%5D) 4 [Greater Gargadon](https://web.archive.org/web/20070926000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGreater%5D+%5BGargadon%5D) 3 [Rift Bolt](https://web.archive.org/web/20070926000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRift%5D+%5BBolt%5D) 
-
-##### Colorless (28)
-
-22 [Mountain](https://web.archive.org/web/20070926000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 1 [Kher Keep](https://web.archive.org/web/20070926000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKher%5D+%5BKeep%5D) 1 [Dark Depths](https://web.archive.org/web/20070926000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDark%5D+%5BDepths%5D) 4 [Lotus Bloom](https://web.archive.org/web/20070926000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLotus%5D+%5BBloom%5D) 
-
-60 Cards 
-
-##### 1 (5)
-
-4 [Rift Elemental](https://web.archive.org/web/20070926000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRift%5D+%5BElemental%5D) 1 [Lightning Serpent](https://web.archive.org/web/20070926000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLightning%5D+%5BSerpent%5D) 
-
-##### 2 (7)
-
-4 [Soulbright Flamekin](https://web.archive.org/web/20070926000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoulbright%5D+%5BFlamekin%5D) 3 [Storm Entity](https://web.archive.org/web/20070926000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStorm%5D+%5BEntity%5D) 
-
-##### 3 (10)
-
-4 [Grinning Ignus](https://web.archive.org/web/20070926000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrinning%5D+%5BIgnus%5D) 3 [Bogardan Firefiend](https://web.archive.org/web/20070926000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBogardan%5D+%5BFirefiend%5D) 3 [Rift Bolt](https://web.archive.org/web/20070926000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRift%5D+%5BBolt%5D) 
-
-##### 4 (3)
-
-3 [Char-Rumbler](https://web.archive.org/web/20070926000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChar-Rumbler%5D) 
-
-##### 7 (3)
-
-3 [Hamletback Goliath](https://web.archive.org/web/20070926000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHamletback%5D+%5BGoliath%5D) 
-
-##### 10 (4)
-
-4 [Greater Gargadon](https://web.archive.org/web/20070926000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGreater%5D+%5BGargadon%5D) 
-
-32 Cards 
-
-##### Common (36)
-
-22 [Mountain](https://web.archive.org/web/20070926000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 4 [Soulbright Flamekin](https://web.archive.org/web/20070926000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoulbright%5D+%5BFlamekin%5D) 4 [Rift Elemental](https://web.archive.org/web/20070926000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRift%5D+%5BElemental%5D) 3 [Bogardan Firefiend](https://web.archive.org/web/20070926000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBogardan%5D+%5BFirefiend%5D) 3 [Rift Bolt](https://web.archive.org/web/20070926000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRift%5D+%5BBolt%5D) 
-
-##### Uncommon (10)
-
-3 [Storm Entity](https://web.archive.org/web/20070926000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStorm%5D+%5BEntity%5D) 4 [Grinning Ignus](https://web.archive.org/web/20070926000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrinning%5D+%5BIgnus%5D) 3 [Char-Rumbler](https://web.archive.org/web/20070926000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChar-Rumbler%5D) 
-
-##### Rare (14)
-
-1 [Kher Keep](https://web.archive.org/web/20070926000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKher%5D+%5BKeep%5D) 1 [Dark Depths](https://web.archive.org/web/20070926000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDark%5D+%5BDepths%5D) 3 [Hamletback Goliath](https://web.archive.org/web/20070926000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHamletback%5D+%5BGoliath%5D) 1 [Lightning Serpent](https://web.archive.org/web/20070926000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLightning%5D+%5BSerpent%5D) 4 [Greater Gargadon](https://web.archive.org/web/20070926000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGreater%5D+%5BGargadon%5D) 4 [Lotus Bloom](https://web.archive.org/web/20070926000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLotus%5D+%5BBloom%5D) 
-
-60 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-
-[Deal Another Hand](https://web.archive.org/web/20070926000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Rift+Elemental)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Storm+Entity)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Soulbright+Flamekin)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Bogardan+Firefiend)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Soulbright+Flamekin)
-
-a:14:{i:0;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"22";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Mountain";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Kher Keep";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Dark Depths";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Soulbright Flamekin";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Hamletback Goliath";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Rift Elemental";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Lightning Serpent";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Storm Entity";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Grinning Ignus";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Bogardan Firefiend";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Char-Rumbler";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Greater Gargadon";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Lotus Bloom";s:22:"field\_card\_image\_front";a:0:{}}}i:13;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Rift Bolt";s:22:"field\_card\_image\_front";a:0:{}}}} 
+<section class="archive-deck" data-deck id="soulbright_elementals">
+<h2>Soulbright Elementals</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (29)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoulbright%5D+%5BFlamekin%5D">Soulbright Flamekin</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHamletback%5D+%5BGoliath%5D">Hamletback Goliath</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRift%5D+%5BElemental%5D">Rift Elemental</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLightning%5D+%5BSerpent%5D">Lightning Serpent</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStorm%5D+%5BEntity%5D">Storm Entity</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrinning%5D+%5BIgnus%5D">Grinning Ignus</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBogardan%5D+%5BFirefiend%5D">Bogardan Firefiend</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChar-Rumbler%5D">Char-Rumbler</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGreater%5D+%5BGargadon%5D">Greater Gargadon</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (3)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRift%5D+%5BBolt%5D">Rift Bolt</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLotus%5D+%5BBloom%5D">Lotus Bloom</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (24)</h4>
+<ul>
+<li data-quantity="22"><span class="archive-deck-quantity">22</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D">Mountain</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKher%5D+%5BKeep%5D">Kher Keep</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDark%5D+%5BDepths%5D">Dark Depths</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 As I said, there are plenty of good red Elementals in Standard right now, and we haven't even seen all of *Lorwyn* yet. [Sulfur Elemental](https://web.archive.org/web/20070926000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sulfur+Elemental) is perhaps the most powerful (at least against certain strategies), [Coal Stoker](https://web.archive.org/web/20070926000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Coal+Stoker) is another potential storm enabler, and [Bogardan Rager](https://web.archive.org/web/20070926000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bogardan+Rager) is, uh, an okay Limited card.
 
@@ -210,109 +163,56 @@ But what about all those wimpy little 1/1 mana makers? Since you don't see too m
 
 I rounded things out with a couple of mana-intensive and trample-loving fatties: [Ivy Elemental](https://web.archive.org/web/20070926000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ivy+Elemental) and [Rockshard Elemental](https://web.archive.org/web/20070926000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rockshard+Elemental). I chose a pair of Elementals to narrow the deck's range of creature types for [Tribal Unity](https://web.archive.org/web/20070926000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tribal+Unity), but in the absence of that card you could use any number of big monsters, such as [Shivan Hellkite](https://web.archive.org/web/20070926000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shivan+Hellkite), [Excruciator](https://web.archive.org/web/20070926000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Excruciator), [Scourge of Kher Ridges](https://web.archive.org/web/20070926000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scourge+of+Kher+Ridges), or [Boldwyr Intimidator](https://web.archive.org/web/20070926000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Boldwyr+Intimidator).
 
-#### Soulbright Shamans
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (30)
-
-4 [Soulbright Flamekin](https://web.archive.org/web/20070926000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoulbright%5D+%5BFlamekin%5D) 4 [Sakura-Tribe Scout](https://web.archive.org/web/20070926000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSakura-Tribe%5D+%5BScout%5D) 2 [Orochi Leafcaller](https://web.archive.org/web/20070926000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOrochi%5D+%5BLeafcaller%5D) 4 [Sakura-Tribe Elder](https://web.archive.org/web/20070926000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSakura-Tribe%5D+%5BElder%5D) 4 [Feral Animist](https://web.archive.org/web/20070926000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFeral%5D+%5BAnimist%5D) 4 [Sachi, Daughter of Seshiro](https://web.archive.org/web/20070926000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSachi,%5D+%5BDaughter%5D+%5Bof%5D+%5BSeshiro%5D) 2 [Sokenzan Spellblade](https://web.archive.org/web/20070926000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSokenzan%5D+%5BSpellblade%5D) 3 [Stonebrow, Krosan Hero](https://web.archive.org/web/20070926000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStonebrow,%5D+%5BKrosan%5D+%5BHero%5D) 1 [Kumano, Master Yamabushi](https://web.archive.org/web/20070926000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKumano,%5D+%5BMaster%5D+%5BYamabushi%5D) 1 [Rockshard Elemental](https://web.archive.org/web/20070926000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRockshard%5D+%5BElemental%5D) 1 [Ivy Elemental](https://web.archive.org/web/20070926000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIvy%5D+%5BElemental%5D) 
-
-##### Sorcery (3)
-
-3 [Harmonize](https://web.archive.org/web/20070926000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHarmonize%5D) 
-
-##### Instant (4)
-
-3 [Tribal Unity](https://web.archive.org/web/20070926000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTribal%5D+%5BUnity%5D) 1 [Savage Beating](https://web.archive.org/web/20070926000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSavage%5D+%5BBeating%5D) 
-
-##### Land (23)
-
-7 [Forest](https://web.archive.org/web/20070926000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 6 [Mountain](https://web.archive.org/web/20070926000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 4 [Wooded Foothills](https://web.archive.org/web/20070926000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWooded%5D+%5BFoothills%5D) 4 [Gruul Turf](https://web.archive.org/web/20070926000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGruul%5D+%5BTurf%5D) 1 [Skarrg, the Rage Pits](https://web.archive.org/web/20070926000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkarrg,%5D+%5Bthe%5D+%5BRage%5D+%5BPits%5D) 1 [Kher Keep](https://web.archive.org/web/20070926000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKher%5D+%5BKeep%5D) 
-
-60 Cards 
-
-##### Red (9)
-
-4 [Soulbright Flamekin](https://web.archive.org/web/20070926000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoulbright%5D+%5BFlamekin%5D) 2 [Sokenzan Spellblade](https://web.archive.org/web/20070926000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSokenzan%5D+%5BSpellblade%5D) 1 [Kumano, Master Yamabushi](https://web.archive.org/web/20070926000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKumano,%5D+%5BMaster%5D+%5BYamabushi%5D) 1 [Rockshard Elemental](https://web.archive.org/web/20070926000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRockshard%5D+%5BElemental%5D) 1 [Savage Beating](https://web.archive.org/web/20070926000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSavage%5D+%5BBeating%5D) 
-
-##### Green (21)
-
-4 [Sakura-Tribe Scout](https://web.archive.org/web/20070926000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSakura-Tribe%5D+%5BScout%5D) 2 [Orochi Leafcaller](https://web.archive.org/web/20070926000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOrochi%5D+%5BLeafcaller%5D) 4 [Sakura-Tribe Elder](https://web.archive.org/web/20070926000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSakura-Tribe%5D+%5BElder%5D) 4 [Sachi, Daughter of Seshiro](https://web.archive.org/web/20070926000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSachi,%5D+%5BDaughter%5D+%5Bof%5D+%5BSeshiro%5D) 1 [Ivy Elemental](https://web.archive.org/web/20070926000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIvy%5D+%5BElemental%5D) 3 [Harmonize](https://web.archive.org/web/20070926000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHarmonize%5D) 3 [Tribal Unity](https://web.archive.org/web/20070926000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTribal%5D+%5BUnity%5D) 
-
-##### Multi colored (7)
-
-4 [Feral Animist](https://web.archive.org/web/20070926000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFeral%5D+%5BAnimist%5D) 3 [Stonebrow, Krosan Hero](https://web.archive.org/web/20070926000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStonebrow,%5D+%5BKrosan%5D+%5BHero%5D) 
-
-##### Colorless (23)
-
-7 [Forest](https://web.archive.org/web/20070926000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 6 [Mountain](https://web.archive.org/web/20070926000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 4 [Wooded Foothills](https://web.archive.org/web/20070926000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWooded%5D+%5BFoothills%5D) 4 [Gruul Turf](https://web.archive.org/web/20070926000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGruul%5D+%5BTurf%5D) 1 [Skarrg, the Rage Pits](https://web.archive.org/web/20070926000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkarrg,%5D+%5Bthe%5D+%5BRage%5D+%5BPits%5D) 1 [Kher Keep](https://web.archive.org/web/20070926000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKher%5D+%5BKeep%5D) 
-
-60 Cards 
-
-##### 1 (7)
-
-4 [Sakura-Tribe Scout](https://web.archive.org/web/20070926000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSakura-Tribe%5D+%5BScout%5D) 2 [Orochi Leafcaller](https://web.archive.org/web/20070926000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOrochi%5D+%5BLeafcaller%5D) 1 [Ivy Elemental](https://web.archive.org/web/20070926000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIvy%5D+%5BElemental%5D) 
-
-##### 2 (8)
-
-4 [Soulbright Flamekin](https://web.archive.org/web/20070926000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoulbright%5D+%5BFlamekin%5D) 4 [Sakura-Tribe Elder](https://web.archive.org/web/20070926000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSakura-Tribe%5D+%5BElder%5D) 
-
-##### 3 (7)
-
-4 [Feral Animist](https://web.archive.org/web/20070926000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFeral%5D+%5BAnimist%5D) 3 [Tribal Unity](https://web.archive.org/web/20070926000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTribal%5D+%5BUnity%5D) 
-
-##### 4 (7)
-
-4 [Sachi, Daughter of Seshiro](https://web.archive.org/web/20070926000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSachi,%5D+%5BDaughter%5D+%5Bof%5D+%5BSeshiro%5D) 3 [Harmonize](https://web.archive.org/web/20070926000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHarmonize%5D) 
-
-##### 5 (7)
-
-2 [Sokenzan Spellblade](https://web.archive.org/web/20070926000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSokenzan%5D+%5BSpellblade%5D) 3 [Stonebrow, Krosan Hero](https://web.archive.org/web/20070926000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStonebrow,%5D+%5BKrosan%5D+%5BHero%5D) 1 [Kumano, Master Yamabushi](https://web.archive.org/web/20070926000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKumano,%5D+%5BMaster%5D+%5BYamabushi%5D) 1 [Savage Beating](https://web.archive.org/web/20070926000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSavage%5D+%5BBeating%5D) 
-
-##### 7 (1)
-
-1 [Rockshard Elemental](https://web.archive.org/web/20070926000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRockshard%5D+%5BElemental%5D) 
-
-37 Cards 
-
-##### Common (29)
-
-7 [Forest](https://web.archive.org/web/20070926000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 6 [Mountain](https://web.archive.org/web/20070926000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 4 [Soulbright Flamekin](https://web.archive.org/web/20070926000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoulbright%5D+%5BFlamekin%5D) 4 [Sakura-Tribe Scout](https://web.archive.org/web/20070926000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSakura-Tribe%5D+%5BScout%5D) 2 [Orochi Leafcaller](https://web.archive.org/web/20070926000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOrochi%5D+%5BLeafcaller%5D) 4 [Sakura-Tribe Elder](https://web.archive.org/web/20070926000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSakura-Tribe%5D+%5BElder%5D) 2 [Sokenzan Spellblade](https://web.archive.org/web/20070926000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSokenzan%5D+%5BSpellblade%5D) 
-
-##### Uncommon (17)
-
-4 [Gruul Turf](https://web.archive.org/web/20070926000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGruul%5D+%5BTurf%5D) 1 [Skarrg, the Rage Pits](https://web.archive.org/web/20070926000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkarrg,%5D+%5Bthe%5D+%5BRage%5D+%5BPits%5D) 4 [Feral Animist](https://web.archive.org/web/20070926000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFeral%5D+%5BAnimist%5D) 4 [Sachi, Daughter of Seshiro](https://web.archive.org/web/20070926000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSachi,%5D+%5BDaughter%5D+%5Bof%5D+%5BSeshiro%5D) 1 [Ivy Elemental](https://web.archive.org/web/20070926000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIvy%5D+%5BElemental%5D) 3 [Tribal Unity](https://web.archive.org/web/20070926000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTribal%5D+%5BUnity%5D) 
-
-##### Rare (10)
-
-1 [Kher Keep](https://web.archive.org/web/20070926000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKher%5D+%5BKeep%5D) 3 [Stonebrow, Krosan Hero](https://web.archive.org/web/20070926000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStonebrow,%5D+%5BKrosan%5D+%5BHero%5D) 1 [Kumano, Master Yamabushi](https://web.archive.org/web/20070926000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKumano,%5D+%5BMaster%5D+%5BYamabushi%5D) 1 [Rockshard Elemental](https://web.archive.org/web/20070926000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRockshard%5D+%5BElemental%5D) 3 [Harmonize](https://web.archive.org/web/20070926000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHarmonize%5D) 1 [Savage Beating](https://web.archive.org/web/20070926000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSavage%5D+%5BBeating%5D) 
-
-##### Mythic (4)
-
-4 [Wooded Foothills](https://web.archive.org/web/20070926000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWooded%5D+%5BFoothills%5D) 
-
-60 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-
-[Deal Another Hand](https://web.archive.org/web/20070926000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Wooded+Foothills)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Sakura-Tribe+Elder)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Harmonize)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Feral+Animist)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Gruul+Turf)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Gruul+Turf)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Kumano%2C+Master+Yamabushi)
-
-a:20:{i:0;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"7";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Forest";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"6";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Mountain";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Wooded Foothills";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Gruul Turf";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:21:"Skarrg, the Rage Pits";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Kher Keep";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Soulbright Flamekin";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Sakura-Tribe Scout";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Orochi Leafcaller";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Sakura-Tribe Elder";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Feral Animist";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:26:"Sachi, Daughter of Seshiro";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Sokenzan Spellblade";s:22:"field\_card\_image\_front";a:0:{}}}i:13;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:22:"Stonebrow, Krosan Hero";s:22:"field\_card\_image\_front";a:0:{}}}i:14;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:24:"Kumano, Master Yamabushi";s:22:"field\_card\_image\_front";a:0:{}}}i:15;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Rockshard Elemental";s:22:"field\_card\_image\_front";a:0:{}}}i:16;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Ivy Elemental";s:22:"field\_card\_image\_front";a:0:{}}}i:17;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Harmonize";s:22:"field\_card\_image\_front";a:0:{}}}i:18;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Tribal Unity";s:22:"field\_card\_image\_front";a:0:{}}}i:19;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Savage Beating";s:22:"field\_card\_image\_front";a:0:{}}}} 
+<section class="archive-deck" data-deck id="soulbright_shamans">
+<h2>Soulbright Shamans</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (30)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoulbright%5D+%5BFlamekin%5D">Soulbright Flamekin</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSakura-Tribe%5D+%5BScout%5D">Sakura-Tribe Scout</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOrochi%5D+%5BLeafcaller%5D">Orochi Leafcaller</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSakura-Tribe%5D+%5BElder%5D">Sakura-Tribe Elder</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFeral%5D+%5BAnimist%5D">Feral Animist</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSachi,%5D+%5BDaughter%5D+%5Bof%5D+%5BSeshiro%5D">Sachi, Daughter of Seshiro</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSokenzan%5D+%5BSpellblade%5D">Sokenzan Spellblade</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStonebrow,%5D+%5BKrosan%5D+%5BHero%5D">Stonebrow, Krosan Hero</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKumano,%5D+%5BMaster%5D+%5BYamabushi%5D">Kumano, Master Yamabushi</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRockshard%5D+%5BElemental%5D">Rockshard Elemental</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIvy%5D+%5BElemental%5D">Ivy Elemental</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (3)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHarmonize%5D">Harmonize</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (4)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTribal%5D+%5BUnity%5D">Tribal Unity</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSavage%5D+%5BBeating%5D">Savage Beating</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (23)</h4>
+<ul>
+<li data-quantity="7"><span class="archive-deck-quantity">7</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D">Forest</a></li>
+<li data-quantity="6"><span class="archive-deck-quantity">6</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D">Mountain</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWooded%5D+%5BFoothills%5D">Wooded Foothills</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGruul%5D+%5BTurf%5D">Gruul Turf</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkarrg,%5D+%5Bthe%5D+%5BRage%5D+%5BPits%5D">Skarrg, the Rage Pits</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKher%5D+%5BKeep%5D">Kher Keep</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 One more deck and then I promise I'll leave you alone for the rest of the week. When I first saw Soulbright Flamekin in the list of cards we were previewing, my thoughts immediately turned to dragons and Stonebrow. Those are both fine ways to use the card, but the coolest tag-team partner for the little "powder house" was a card that was slated to appear after my Flamekin preview. We did a little schedule flip-flop with [my other preview](/en/articles/feature/2007/09-12-one-ring-that-totally-rules), Rings of Brighthearth, just so I could refer to [Mark Rosewater's Monday card](/en/articles/makingmagic/2007/09-24-lorwyn-one-for-the-team)—the awesome and incredibly creepy Mirror Entity.
 
@@ -324,101 +224,52 @@ Since both creatures have activated abilities requiring a payment of mana, I fig
 
 [Moggcatcher](https://web.archive.org/web/20070926000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Moggcatcher) is great with [Heartstone](https://web.archive.org/web/20070926000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Heartstone), but, more importantly, it can fetch Mirror Entity as well as the aforementioned Dynamo (the latter at a significant discount). Once you've got an Entity in play and the ability to make your creatures into X/Xs, the two Goblins with abilities that key off their power ([Spikeshot Goblin](https://web.archive.org/web/20070926000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spikeshot+Goblin) and [Rabble-Rouser](https://web.archive.org/web/20070926000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rabble-Rouser)) become pretty absurd. The last creature I added isn't a Goblin, but since the deck is red and white I figured I'd use him anyway. How could I not use [Boros Swiftblade](https://web.archive.org/web/20070926000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Boros+Swiftblade)? Not only is it completely ridiculous with Mirror Entity, but it's not bad with [Captive Flame](https://web.archive.org/web/20070926000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Captive+Flame), either.
 
-#### Soulbright Changelings
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (31)
-
-4 [Soulbright Flamekin](https://web.archive.org/web/20070926000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoulbright%5D+%5BFlamekin%5D) 4 [Mirror Entity](https://web.archive.org/web/20070926000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMirror%5D+%5BEntity%5D) 4 [Warbreak Trumpeter](https://web.archive.org/web/20070926000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWarbreak%5D+%5BTrumpeter%5D) 4 [Goblin Taskmaster](https://web.archive.org/web/20070926000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BTaskmaster%5D) 3 [Boros Swiftblade](https://web.archive.org/web/20070926000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBoros%5D+%5BSwiftblade%5D) 1 [Spitfire Handler](https://web.archive.org/web/20070926000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpitfire%5D+%5BHandler%5D) 3 [Spikeshot Goblin](https://web.archive.org/web/20070926000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpikeshot%5D+%5BGoblin%5D) 4 [Moggcatcher](https://web.archive.org/web/20070926000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMoggcatcher%5D) 2 [Rabble-Rouser](https://web.archive.org/web/20070926000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRabble-Rouser%5D) 2 [Goblin Dynamo](https://web.archive.org/web/20070926000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BDynamo%5D) 
-
-##### Artifact (4)
-
-4 [Heartstone](https://web.archive.org/web/20070926000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHeartstone%5D) 
-
-##### Enchantment (2)
-
-2 [Captive Flame](https://web.archive.org/web/20070926000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCaptive%5D+%5BFlame%5D) 
-
-##### Land (23)
-
-14 [Mountain](https://web.archive.org/web/20070926000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 4 [Battlefield Forge](https://web.archive.org/web/20070926000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBattlefield%5D+%5BForge%5D) 4 [Plateau](https://web.archive.org/web/20070926000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlateau%5D) 1 [Goblin Burrows](https://web.archive.org/web/20070926000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BBurrows%5D) 
-
-60 Cards 
-
-##### White (4)
-
-4 [Mirror Entity](https://web.archive.org/web/20070926000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMirror%5D+%5BEntity%5D) 
-
-##### Red (26)
-
-4 [Soulbright Flamekin](https://web.archive.org/web/20070926000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoulbright%5D+%5BFlamekin%5D) 4 [Warbreak Trumpeter](https://web.archive.org/web/20070926000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWarbreak%5D+%5BTrumpeter%5D) 4 [Goblin Taskmaster](https://web.archive.org/web/20070926000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BTaskmaster%5D) 1 [Spitfire Handler](https://web.archive.org/web/20070926000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpitfire%5D+%5BHandler%5D) 3 [Spikeshot Goblin](https://web.archive.org/web/20070926000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpikeshot%5D+%5BGoblin%5D) 4 [Moggcatcher](https://web.archive.org/web/20070926000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMoggcatcher%5D) 2 [Rabble-Rouser](https://web.archive.org/web/20070926000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRabble-Rouser%5D) 2 [Goblin Dynamo](https://web.archive.org/web/20070926000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BDynamo%5D) 2 [Captive Flame](https://web.archive.org/web/20070926000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCaptive%5D+%5BFlame%5D) 
-
-##### Multi colored (3)
-
-3 [Boros Swiftblade](https://web.archive.org/web/20070926000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBoros%5D+%5BSwiftblade%5D) 
-
-##### Colorless (27)
-
-14 [Mountain](https://web.archive.org/web/20070926000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 4 [Battlefield Forge](https://web.archive.org/web/20070926000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBattlefield%5D+%5BForge%5D) 4 [Plateau](https://web.archive.org/web/20070926000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlateau%5D) 1 [Goblin Burrows](https://web.archive.org/web/20070926000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BBurrows%5D) 4 [Heartstone](https://web.archive.org/web/20070926000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHeartstone%5D) 
-
-60 Cards 
-
-##### 1 (8)
-
-4 [Warbreak Trumpeter](https://web.archive.org/web/20070926000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWarbreak%5D+%5BTrumpeter%5D) 4 [Goblin Taskmaster](https://web.archive.org/web/20070926000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BTaskmaster%5D) 
-
-##### 2 (8)
-
-4 [Soulbright Flamekin](https://web.archive.org/web/20070926000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoulbright%5D+%5BFlamekin%5D) 3 [Boros Swiftblade](https://web.archive.org/web/20070926000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBoros%5D+%5BSwiftblade%5D) 1 [Spitfire Handler](https://web.archive.org/web/20070926000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpitfire%5D+%5BHandler%5D) 
-
-##### 3 (13)
-
-4 [Mirror Entity](https://web.archive.org/web/20070926000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMirror%5D+%5BEntity%5D) 3 [Spikeshot Goblin](https://web.archive.org/web/20070926000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpikeshot%5D+%5BGoblin%5D) 4 [Heartstone](https://web.archive.org/web/20070926000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHeartstone%5D) 2 [Captive Flame](https://web.archive.org/web/20070926000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCaptive%5D+%5BFlame%5D) 
-
-##### 4 (6)
-
-4 [Moggcatcher](https://web.archive.org/web/20070926000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMoggcatcher%5D) 2 [Rabble-Rouser](https://web.archive.org/web/20070926000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRabble-Rouser%5D) 
-
-##### 7 (2)
-
-2 [Goblin Dynamo](https://web.archive.org/web/20070926000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BDynamo%5D) 
-
-37 Cards 
-
-##### Common (22)
-
-14 [Mountain](https://web.archive.org/web/20070926000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 4 [Soulbright Flamekin](https://web.archive.org/web/20070926000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoulbright%5D+%5BFlamekin%5D) 4 [Goblin Taskmaster](https://web.archive.org/web/20070926000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BTaskmaster%5D) 
-
-##### Uncommon (22)
-
-1 [Goblin Burrows](https://web.archive.org/web/20070926000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BBurrows%5D) 4 [Warbreak Trumpeter](https://web.archive.org/web/20070926000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWarbreak%5D+%5BTrumpeter%5D) 3 [Boros Swiftblade](https://web.archive.org/web/20070926000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBoros%5D+%5BSwiftblade%5D) 1 [Spitfire Handler](https://web.archive.org/web/20070926000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpitfire%5D+%5BHandler%5D) 3 [Spikeshot Goblin](https://web.archive.org/web/20070926000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpikeshot%5D+%5BGoblin%5D) 2 [Rabble-Rouser](https://web.archive.org/web/20070926000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRabble-Rouser%5D) 2 [Goblin Dynamo](https://web.archive.org/web/20070926000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BDynamo%5D) 4 [Heartstone](https://web.archive.org/web/20070926000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHeartstone%5D) 2 [Captive Flame](https://web.archive.org/web/20070926000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCaptive%5D+%5BFlame%5D) 
-
-##### Rare (16)
-
-4 [Battlefield Forge](https://web.archive.org/web/20070926000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBattlefield%5D+%5BForge%5D) 4 [Plateau](https://web.archive.org/web/20070926000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlateau%5D) 4 [Mirror Entity](https://web.archive.org/web/20070926000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMirror%5D+%5BEntity%5D) 4 [Moggcatcher](https://web.archive.org/web/20070926000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMoggcatcher%5D) 
-
-60 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-
-[Deal Another Hand](https://web.archive.org/web/20070926000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Warbreak+Trumpeter)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mirror+Entity)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Spitfire+Handler)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Heartstone)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Goblin+Taskmaster)
-
-a:16:{i:0;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"14";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Mountain";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Battlefield Forge";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:7:"Plateau";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Goblin Burrows";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Soulbright Flamekin";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Mirror Entity";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Warbreak Trumpeter";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Goblin Taskmaster";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Boros Swiftblade";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Spitfire Handler";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Spikeshot Goblin";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Moggcatcher";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Rabble-Rouser";s:22:"field\_card\_image\_front";a:0:{}}}i:13;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Goblin Dynamo";s:22:"field\_card\_image\_front";a:0:{}}}i:14;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Heartstone";s:22:"field\_card\_image\_front";a:0:{}}}i:15;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Captive Flame";s:22:"field\_card\_image\_front";a:0:{}}}} 
+<section class="archive-deck" data-deck id="soulbright_changelings">
+<h2>Soulbright Changelings</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (31)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoulbright%5D+%5BFlamekin%5D">Soulbright Flamekin</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMirror%5D+%5BEntity%5D">Mirror Entity</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWarbreak%5D+%5BTrumpeter%5D">Warbreak Trumpeter</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BTaskmaster%5D">Goblin Taskmaster</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBoros%5D+%5BSwiftblade%5D">Boros Swiftblade</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpitfire%5D+%5BHandler%5D">Spitfire Handler</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpikeshot%5D+%5BGoblin%5D">Spikeshot Goblin</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMoggcatcher%5D">Moggcatcher</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRabble-Rouser%5D">Rabble-Rouser</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BDynamo%5D">Goblin Dynamo</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHeartstone%5D">Heartstone</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (2)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCaptive%5D+%5BFlame%5D">Captive Flame</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (23)</h4>
+<ul>
+<li data-quantity="14"><span class="archive-deck-quantity">14</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D">Mountain</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBattlefield%5D+%5BForge%5D">Battlefield Forge</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlateau%5D">Plateau</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BBurrows%5D">Goblin Burrows</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 I hope I didn't just blow all of my Changeling Week material.
 

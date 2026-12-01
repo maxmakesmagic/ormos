@@ -79,17 +79,34 @@ You'll notice that basic lands aren't included in the packet list. That's anothe
 
 # Jumpstart: Historic Horizons Packet Lists
 
-***(Editor's Note: The packet lists below pull the newest printing of each card automatically from*** [***Gatherer***](https://web.archive.org/web/20210726000000/https://gatherer.wizards.com/Pages/Default.aspx)***, including printings which are not in this product. These packet lists are not card-for-card product displays but rather interactive lists of the cards included in each packet. Additionally, card images for new* Jumpstart: Historic Horizons *cards will appear in packet lists at a later time.)*** Title: Above the Clouds Format: Jumpstart: Historic Horizons 1 Spectral Sailor  
- 1 Kitesail Corsair  
- 1 Waterkin Shaman  
- 1 Ghost-Lit Drifter  
- 1 Bounty of the Deep  
- 1 Tide Skimmer  
- 1 Aeromoeba  
- 1 Wonder  
- 1 Roaming Ghostlight  
- 1 Recalibrate  
- 1 Capture Sphere
+***(Editor's Note: The packet lists below pull the newest printing of each card automatically from*** [***Gatherer***](https://web.archive.org/web/20210726000000/https://gatherer.wizards.com/Pages/Default.aspx)***, including printings which are not in this product. These packet lists are not card-for-card product displays but rather interactive lists of the cards included in each packet. Additionally, card images for new* Jumpstart: Historic Horizons *cards will appear in packet lists at a later time.)***
+
+<section class="archive-deck" data-deck>
+<h2>Above the Clouds</h2>
+<p class="archive-deck-subtitle">Jumpstart: Historic Horizons</p>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (11)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Spectral+Sailor">Spectral Sailor</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Kitesail+Corsair">Kitesail Corsair</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Waterkin+Shaman">Waterkin Shaman</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Ghost-Lit+Drifter">Ghost-Lit Drifter</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Bounty+of+the+Deep">Bounty of the Deep</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Tide+Skimmer">Tide Skimmer</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Aeromoeba">Aeromoeba</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Wonder">Wonder</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Roaming+Ghostlight">Roaming Ghostlight</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Recalibrate">Recalibrate</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Capture+Sphere">Capture Sphere</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 | Card | Appears | Card | Appears | Card | Appears | Card | Appears |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -102,7 +119,32 @@ You'll notice that basic lands aren't included in the packet list. That's anothe
 
 * * *
 
-Title: Animated Format: Jumpstart: Historic Horizons 1 Floodhound 1 Witching Well 1 Burdened Aerialist 1 Hard Evidence 1 Resculpt 1 Animating Faerie 1 Skilled Animator 1 Rise and Shine 1 Giant's Amulet 1 Icy Manipulator 1 Ethereal Grasp
+<section class="archive-deck" data-deck>
+<h2>Animated</h2>
+<p class="archive-deck-subtitle">Jumpstart: Historic Horizons</p>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (11)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Floodhound">Floodhound</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Witching+Well">Witching Well</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Burdened+Aerialist">Burdened Aerialist</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Hard+Evidence">Hard Evidence</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Resculpt">Resculpt</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Animating+Faerie">Animating Faerie</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Skilled+Animator">Skilled Animator</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Rise+and+Shine">Rise and Shine</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Giant%27s+Amulet">Giant's Amulet</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Icy+Manipulator">Icy Manipulator</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Ethereal+Grasp">Ethereal Grasp</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 | Card | Appears | Card | Appears | Card | Appears | Card | Appears |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -113,17 +155,32 @@ Title: Animated Format: Jumpstart: Historic Horizons 1 Floodhound 1 Witching Wel
 
 * * *
 
-Title: Bears Format: Jumpstart: Historic Horizons 1 Mother Bear  
- 1 Grizzly Bears  
- 1 Vivien's Grizzly  
- 1 Bloodline Pretender  
- 1 Faceless Agent  
- 1 Professor of Zoomancy  
- 1 Littjara Glade-Warden  
- 1 Webweaver Changeling  
- 1 Incremental Growth  
- 1 Ayula, Queen Among Bears  
- 1 Skyshroud Ambush
+<section class="archive-deck" data-deck>
+<h2>Bears</h2>
+<p class="archive-deck-subtitle">Jumpstart: Historic Horizons</p>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (11)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Mother+Bear">Mother Bear</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Grizzly+Bears">Grizzly Bears</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Vivien%27s+Grizzly">Vivien's Grizzly</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Bloodline+Pretender">Bloodline Pretender</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Faceless+Agent">Faceless Agent</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Professor+of+Zoomancy">Professor of Zoomancy</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Littjara+Glade-Warden">Littjara Glade-Warden</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Webweaver+Changeling">Webweaver Changeling</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Incremental+Growth">Incremental Growth</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Ayula%2C+Queen+Among+Bears">Ayula, Queen Among Bears</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Skyshroud+Ambush">Skyshroud Ambush</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 | Card | Appears | Card | Appears | Card | Appears | Card | Appears |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -137,7 +194,32 @@ Title: Bears Format: Jumpstart: Historic Horizons 1 Mother Bear
 
 * * *
 
-Title: Cycling Format: Jumpstart: Historic Horizons 1 Flourishing Fox 1 Drannith Healer 1 Snare Tactician 1 Leonin Sanctifier 1 Oketra's Attendant 1 Imposing Vantasaur 1 Valiant Rescuer 1 Wingsteed Trainer 1 Benalish Partisan 1 Pacifism 1 Forsake the Worldly
+<section class="archive-deck" data-deck>
+<h2>Cycling</h2>
+<p class="archive-deck-subtitle">Jumpstart: Historic Horizons</p>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (11)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Flourishing+Fox">Flourishing Fox</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Drannith+Healer">Drannith Healer</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Snare+Tactician">Snare Tactician</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Leonin+Sanctifier">Leonin Sanctifier</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Oketra%27s+Attendant">Oketra's Attendant</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Imposing+Vantasaur">Imposing Vantasaur</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Valiant+Rescuer">Valiant Rescuer</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Wingsteed+Trainer">Wingsteed Trainer</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Benalish+Partisan">Benalish Partisan</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Pacifism">Pacifism</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Forsake+the+Worldly">Forsake the Worldly</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 | Card | Appears | Card | Appears | Card | Appears | Card | Appears |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -148,18 +230,33 @@ Title: Cycling Format: Jumpstart: Historic Horizons 1 Flourishing Fox 1 Drannith
 
 * * *
 
-Title: Davriel Format: Jumpstart: Historic Horizons 1 Drainpipe Vermin  
- 1 Plaguecrafter's Familiar  
- 1 Black Cat  
- 1 Manor Guardian  
- 1 Fell Specter  
- 1 Goremand  
- 1 Reaper of Night  
- 1 Murder  
- 1 Davriel, Rogue Shadowmage  
- 1 Davriel's Withering  
- 1 Davriel, Soul Broker  
- 1 Pelakka Predation
+<section class="archive-deck" data-deck>
+<h2>Davriel</h2>
+<p class="archive-deck-subtitle">Jumpstart: Historic Horizons</p>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (12)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Drainpipe+Vermin">Drainpipe Vermin</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Plaguecrafter%27s+Familiar">Plaguecrafter's Familiar</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Black+Cat">Black Cat</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Manor+Guardian">Manor Guardian</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Fell+Specter">Fell Specter</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Goremand">Goremand</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Reaper+of+Night">Reaper of Night</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Murder">Murder</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Davriel%2C+Rogue+Shadowmage">Davriel, Rogue Shadowmage</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Davriel%27s+Withering">Davriel's Withering</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Davriel%2C+Soul+Broker">Davriel, Soul Broker</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Pelakka+Predation">Pelakka Predation</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 | Card | Appears | Card | Appears | Card | Appears | Card | Appears |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -172,18 +269,33 @@ Title: Davriel Format: Jumpstart: Historic Horizons 1 Drainpipe Vermin
 
 * * *
 
-Title: Delirium Format: Jumpstart: Historic Horizons 1 Foul Watcher  
- 1 Raving Visionary  
- 1 Scuttletide  
- 1 Gouged Zealot  
- 1 Unholy Heat  
- 1 Dragon's Rage Channeler  
- 1 Bloodbraid Marauder  
- 1 Prophetic Titan  
- 1 Thrill of Possibility  
- 1 Sarkhan's Scorn  
- 1 Chromatic Sphere  
- 1 Cycling Land
+<section class="archive-deck" data-deck>
+<h2>Delirium</h2>
+<p class="archive-deck-subtitle">Jumpstart: Historic Horizons</p>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (12)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Foul+Watcher">Foul Watcher</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Raving+Visionary">Raving Visionary</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Scuttletide">Scuttletide</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Gouged+Zealot">Gouged Zealot</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Unholy+Heat">Unholy Heat</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Dragon%27s+Rage+Channeler">Dragon's Rage Channeler</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Bloodbraid+Marauder">Bloodbraid Marauder</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Prophetic+Titan">Prophetic Titan</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Thrill+of+Possibility">Thrill of Possibility</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Sarkhan%27s+Scorn">Sarkhan's Scorn</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Chromatic+Sphere">Chromatic Sphere</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Cycling+Land">Cycling Land</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 | Card | Appears | Card | Appears | Card | Appears | Card | Appears |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -197,18 +309,33 @@ Title: Delirium Format: Jumpstart: Historic Horizons 1 Foul Watcher
 
 * * *
 
-Title: Enchanted Format: Jumpstart: Historic Horizons 1 Squirrel Sanctuary  
- 1 Setessan Skirmisher  
- 1 Destiny Spinner  
- 1 Omen of the Sun  
- 1 Veteran Charger  
- 1 Lagonna-Band Storyteller  
- 1 Captivating Unicorn  
- 1 Fall of the Imposter  
- 1 Reprobation  
- 1 Captured by Lagacs  
- 1 Sythis, Harvest's Hand  
- 1 Cycling Land
+<section class="archive-deck" data-deck>
+<h2>Enchanted</h2>
+<p class="archive-deck-subtitle">Jumpstart: Historic Horizons</p>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (12)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Squirrel+Sanctuary">Squirrel Sanctuary</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Setessan+Skirmisher">Setessan Skirmisher</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Destiny+Spinner">Destiny Spinner</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Omen+of+the+Sun">Omen of the Sun</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Veteran+Charger">Veteran Charger</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Lagonna-Band+Storyteller">Lagonna-Band Storyteller</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Captivating+Unicorn">Captivating Unicorn</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Fall+of+the+Imposter">Fall of the Imposter</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Reprobation">Reprobation</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Captured+by+Lagacs">Captured by Lagacs</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Sythis%2C+Harvest%27s+Hand">Sythis, Harvest's Hand</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Cycling+Land">Cycling Land</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 | Card | Appears | Card | Appears | Card | Appears | Card | Appears |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -221,17 +348,32 @@ Title: Enchanted Format: Jumpstart: Historic Horizons 1 Squirrel Sanctuary
 
 * * *
 
-Title: Energy Format: Jumpstart: Historic Horizons 1 Longtusk Stalker  
- 1 Servant of the Conduit  
- 1 Sage of Shaila's Claim  
- 1 Thriving Rhino  
- 1 Veteran Charger  
- 1 Peema Aether-Seer  
- 1 Urban Daggertooth  
- 1 Wren's Run Hydra  
- 1 Courage in Crisis  
- 1 Pool of Vigorous Growth  
- 1 Smell Fear
+<section class="archive-deck" data-deck>
+<h2>Energy</h2>
+<p class="archive-deck-subtitle">Jumpstart: Historic Horizons</p>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (11)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Longtusk+Stalker">Longtusk Stalker</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Servant+of+the+Conduit">Servant of the Conduit</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Sage+of+Shaila%27s+Claim">Sage of Shaila's Claim</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Thriving+Rhino">Thriving Rhino</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Veteran+Charger">Veteran Charger</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Peema+Aether-Seer">Peema Aether-Seer</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Urban+Daggertooth">Urban Daggertooth</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Wren%27s+Run+Hydra">Wren's Run Hydra</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Courage+in+Crisis">Courage in Crisis</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Pool+of+Vigorous+Growth">Pool of Vigorous Growth</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Smell+Fear">Smell Fear</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 | Card | Appears | Card | Appears | Card | Appears | Card | Appears |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -245,18 +387,33 @@ Title: Energy Format: Jumpstart: Historic Horizons 1 Longtusk Stalker
 
 * * *
 
-Title: Evolving Format: Jumpstart: Historic Horizons 1 Sauroform Hybrid  
- 1 Shambleshark  
- 1 Mentor of Evos Isle  
- 1 Elusive Krasis  
- 1 Urban Daggertooth  
- 1 Sharktocrab  
- 1 Adaptive Snapjaw  
- 1 Wren's Run Hydra  
- 1 Simic Ascendancy  
- 1 Smell Fear  
- 1 Bred for the Hunt  
- 1 Cycling Land
+<section class="archive-deck" data-deck>
+<h2>Evolving</h2>
+<p class="archive-deck-subtitle">Jumpstart: Historic Horizons</p>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (12)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Sauroform+Hybrid">Sauroform Hybrid</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Shambleshark">Shambleshark</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Mentor+of+Evos+Isle">Mentor of Evos Isle</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Elusive+Krasis">Elusive Krasis</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Urban+Daggertooth">Urban Daggertooth</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Sharktocrab">Sharktocrab</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Adaptive+Snapjaw">Adaptive Snapjaw</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Wren%27s+Run+Hydra">Wren's Run Hydra</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Simic+Ascendancy">Simic Ascendancy</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Smell+Fear">Smell Fear</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Bred+for+the+Hunt">Bred for the Hunt</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Cycling+Land">Cycling Land</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 | Card | Appears | Card | Appears | Card | Appears | Card | Appears |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -270,18 +427,33 @@ Title: Evolving Format: Jumpstart: Historic Horizons 1 Sauroform Hybrid
 
 * * *
 
-Title: Flickering Format: Jumpstart: Historic Horizons 1 Restoration Angel  
- 1 Soulherder  
- 1 Vesperlark  
- 1 Specimen Collector  
- 1 Leonin Sanctifier  
- 1 Irregular Cohort  
- 1 Faerie Seer  
- 1 Monoskelion  
- 1 Baffling Defenses  
- 1 Cloudshift  
- 1 Pacifism  
- 1 Cycling Land
+<section class="archive-deck" data-deck>
+<h2>Flickering</h2>
+<p class="archive-deck-subtitle">Jumpstart: Historic Horizons</p>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (12)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Restoration+Angel">Restoration Angel</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Soulherder">Soulherder</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Vesperlark">Vesperlark</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Specimen+Collector">Specimen Collector</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Leonin+Sanctifier">Leonin Sanctifier</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Irregular+Cohort">Irregular Cohort</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Faerie+Seer">Faerie Seer</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Monoskelion">Monoskelion</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Baffling+Defenses">Baffling Defenses</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Cloudshift">Cloudshift</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Pacifism">Pacifism</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Cycling+Land">Cycling Land</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 | Card | Appears | Card | Appears | Card | Appears | Card | Appears |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -294,18 +466,33 @@ Title: Flickering Format: Jumpstart: Historic Horizons 1 Restoration Angel
 
 * * *
 
-Title: Freyalise Format: Jumpstart: Historic Horizons 1 Llanowar Elves  
- 1 Skyshroud Lookout  
- 1 Paradise Druid  
- 1 Faceless Agent  
- 1 Ghirapur Guide  
- 1 Wildheart Invoker  
- 1 Elderleaf Mentor  
- 1 Grizzled Outrider  
- 1 Song of Freyalise  
- 1 Skyshroud Ambush  
- 1 Freyalise, Skyshroud Partisan  
- 1 Arbor Armament
+<section class="archive-deck" data-deck>
+<h2>Freyalise</h2>
+<p class="archive-deck-subtitle">Jumpstart: Historic Horizons</p>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (12)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Llanowar+Elves">Llanowar Elves</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Skyshroud+Lookout">Skyshroud Lookout</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Paradise+Druid">Paradise Druid</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Faceless+Agent">Faceless Agent</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Ghirapur+Guide">Ghirapur Guide</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Wildheart+Invoker">Wildheart Invoker</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Elderleaf+Mentor">Elderleaf Mentor</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Grizzled+Outrider">Grizzled Outrider</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Song+of+Freyalise">Song of Freyalise</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Skyshroud+Ambush">Skyshroud Ambush</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Freyalise%2C+Skyshroud+Partisan">Freyalise, Skyshroud Partisan</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Arbor+Armament">Arbor Armament</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 | Card | Appears | Card | Appears | Card | Appears | Card | Appears |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -317,17 +504,32 @@ Title: Freyalise Format: Jumpstart: Historic Horizons 1 Llanowar Elves
 
 * * *
 
-Title: Goblins Format: Jumpstart: Historic Horizons 1 Reckless Ringleader  
- 1 Fissure Wizard  
- 1 Dragon Fodder  
- 1 Krenko's Command  
- 1 Gempalm Incinerator  
- 1 Hordeling Outburst  
- 1 Battle-Rattle Shaman  
- 1 Battle Squadron  
- 1 Sarkhan's Scorn  
- 1 Goblin Oriflamme  
- 1 Goblin Dark-Dwellers
+<section class="archive-deck" data-deck>
+<h2>Goblins</h2>
+<p class="archive-deck-subtitle">Jumpstart: Historic Horizons</p>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (11)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Reckless+Ringleader">Reckless Ringleader</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Fissure+Wizard">Fissure Wizard</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Dragon+Fodder">Dragon Fodder</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Krenko%27s+Command">Krenko's Command</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Gempalm+Incinerator">Gempalm Incinerator</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Hordeling+Outburst">Hordeling Outburst</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Battle-Rattle+Shaman">Battle-Rattle Shaman</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Battle+Squadron">Battle Squadron</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Sarkhan%27s+Scorn">Sarkhan's Scorn</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Goblin+Oriflamme">Goblin Oriflamme</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Goblin+Dark-Dwellers">Goblin Dark-Dwellers</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 | Card | Appears | Card | Appears | Card | Appears | Card | Appears |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -341,18 +543,33 @@ Title: Goblins Format: Jumpstart: Historic Horizons 1 Reckless Ringleader
 
 * * *
 
-Title: Goblin Fodder Format: Jumpstart: Historic Horizons 1 Pashalik Mons  
- 1 Sling-Gang Lieutenant  
- 1Goblin Rally  
- 1 Reckless Ringleader  
- 1 Munitions Expert  
- 1 Krenko's Command  
- 1 Warteye Witch  
- 1 Mob  
- 1 Raise the Draugr  
- 1 Sure Strike  
- 1 Goatnap  
- 1 Cycling Land
+<section class="archive-deck" data-deck>
+<h2>Goblin Fodder</h2>
+<p class="archive-deck-subtitle">Jumpstart: Historic Horizons</p>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (12)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Pashalik+Mons">Pashalik Mons</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Sling-Gang+Lieutenant">Sling-Gang Lieutenant</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Goblin+Rally">Goblin Rally</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Reckless+Ringleader">Reckless Ringleader</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Munitions+Expert">Munitions Expert</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Krenko%27s+Command">Krenko's Command</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Warteye+Witch">Warteye Witch</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Mob">Mob</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Raise+the+Draugr">Raise the Draugr</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Sure+Strike">Sure Strike</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Goatnap">Goatnap</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Cycling+Land">Cycling Land</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 | Card | Appears | Card | Appears | Card | Appears | Card | Appears |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -365,7 +582,32 @@ Title: Goblin Fodder Format: Jumpstart: Historic Horizons 1 Pashalik Mons
 
 * * *
 
-Title: Humans Format: Jumpstart: Historic Horizons 1 Anointed Chorister 1 Thalia's Lieutenant 1 Zhalfirin Decoy 1 Faceless Agent 1 Steadfast Sentry 1 Dueling Coach 1 Wingsteed Trainer 1 Disciple of the Sun 1 Battlefield Promotion 1 Fight as One 1 Bonds of Faith
+<section class="archive-deck" data-deck>
+<h2>Humans</h2>
+<p class="archive-deck-subtitle">Jumpstart: Historic Horizons</p>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (11)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Anointed+Chorister">Anointed Chorister</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Thalia%27s+Lieutenant">Thalia's Lieutenant</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Zhalfirin+Decoy">Zhalfirin Decoy</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Faceless+Agent">Faceless Agent</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Steadfast+Sentry">Steadfast Sentry</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Dueling+Coach">Dueling Coach</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Wingsteed+Trainer">Wingsteed Trainer</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Disciple+of+the+Sun">Disciple of the Sun</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Battlefield+Promotion">Battlefield Promotion</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Fight+as+One">Fight as One</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Bonds+of+Faith">Bonds of Faith</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 | Card | Appears | Card | Appears | Card | Appears | Card | Appears |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -379,18 +621,33 @@ Title: Humans Format: Jumpstart: Historic Horizons 1 Anointed Chorister 1 Thalia
 
 * * *
 
-Title: In the Machine Format: Jumpstart: Historic Horizons 1 Arcbound Mouser  
- 1 Fairgrounds Patrol  
- 1 Barbed Spike  
- 1 Chrome Courier  
- 1 Steelfin Whale  
- 1 Etherium Spinner  
- 1 Nettlecyst  
- 1 Glass Casket  
- 1 Icy Manipulator  
- 1 Baffling Defenses  
- 1 Filligree Attendent  
- 1 Cycling Land
+<section class="archive-deck" data-deck>
+<h2>In the Machine</h2>
+<p class="archive-deck-subtitle">Jumpstart: Historic Horizons</p>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (12)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Arcbound+Mouser">Arcbound Mouser</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Fairgrounds+Patrol">Fairgrounds Patrol</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Barbed+Spike">Barbed Spike</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Chrome+Courier">Chrome Courier</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Steelfin+Whale">Steelfin Whale</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Etherium+Spinner">Etherium Spinner</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Nettlecyst">Nettlecyst</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Glass+Casket">Glass Casket</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Icy+Manipulator">Icy Manipulator</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Baffling+Defenses">Baffling Defenses</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Filligree+Attendent">Filligree Attendent</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Cycling+Land">Cycling Land</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 | Card | Appears | Card | Appears | Card | Appears | Card | Appears |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -403,17 +660,32 @@ Title: In the Machine Format: Jumpstart: Historic Horizons 1 Arcbound Mouser
 
 * * *
 
-Title: Junkyard Format: Jumpstart: Historic Horizons 1 Sparring Construct  
- 1 Ravenous Intruder  
- 1 Myr Sire  
- 1 Breya's Apprentice  
- 1 Destructive Digger  
- 1 Treasure Keeper  
- 1 Slag Strider  
- 1 Kuldotha Flamefiend  
- 1 Lightning Spear  
- 1 Ichor Wellspring  
- 1 Sarkhan's Scorn
+<section class="archive-deck" data-deck>
+<h2>Junkyard</h2>
+<p class="archive-deck-subtitle">Jumpstart: Historic Horizons</p>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (11)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Sparring+Construct">Sparring Construct</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Ravenous+Intruder">Ravenous Intruder</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Myr+Sire">Myr Sire</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Breya%27s+Apprentice">Breya's Apprentice</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Destructive+Digger">Destructive Digger</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Treasure+Keeper">Treasure Keeper</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Slag+Strider">Slag Strider</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Kuldotha+Flamefiend">Kuldotha Flamefiend</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Lightning+Spear">Lightning Spear</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Ichor+Wellspring">Ichor Wellspring</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Sarkhan%27s+Scorn">Sarkhan's Scorn</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 | Card | Appears | Card | Appears | Card | Appears | Card | Appears |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -427,7 +699,32 @@ Title: Junkyard Format: Jumpstart: Historic Horizons 1 Sparring Construct
 
 * * *
 
-Title: Kiora Format: Jumpstart: Historic Horizons 1 Shoreline Scout 1 Sigiled Starfish 1 Coralhelm Guide 1 Man-o'-War 1 Mentor of Evos Isle 1 Waterknot 1 Oneirophage 1 Tolarian Kraken 1 Kiora, the Tide's Fury 1 Tightening Coils 1 Bounty of the Deep
+<section class="archive-deck" data-deck>
+<h2>Kiora</h2>
+<p class="archive-deck-subtitle">Jumpstart: Historic Horizons</p>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (11)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Shoreline+Scout">Shoreline Scout</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Sigiled+Starfish">Sigiled Starfish</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Coralhelm+Guide">Coralhelm Guide</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Man-o%27-War">Man-o'-War</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Mentor+of+Evos+Isle">Mentor of Evos Isle</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Waterknot">Waterknot</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Oneirophage">Oneirophage</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Tolarian+Kraken">Tolarian Kraken</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Kiora%2C+the+Tide%27s+Fury">Kiora, the Tide's Fury</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Tightening+Coils">Tightening Coils</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Bounty+of+the+Deep">Bounty of the Deep</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 | Card | Appears | Card | Appears | Card | Appears | Card | Appears |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -441,7 +738,32 @@ Title: Kiora Format: Jumpstart: Historic Horizons 1 Shoreline Scout 1 Sigiled St
 
 * * *
 
-Title: Legion Format: Jumpstart: Historic Horizons 1 Thraben Inspector 1 Selfless Savior 1 Anointed Chorister 1 Healer's Hawk 1 Law-Rune Enforcer 1 Lumbering Lightshield 1 Ranger-Captain of Eos 1 Thraben Watcher 1 Abiding Grace 1 Conclave Tribunal 1 Stirring Address
+<section class="archive-deck" data-deck>
+<h2>Legion</h2>
+<p class="archive-deck-subtitle">Jumpstart: Historic Horizons</p>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (11)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Thraben+Inspector">Thraben Inspector</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Selfless+Savior">Selfless Savior</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Anointed+Chorister">Anointed Chorister</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Healer%27s+Hawk">Healer's Hawk</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Law-Rune+Enforcer">Law-Rune Enforcer</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Lumbering+Lightshield">Lumbering Lightshield</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Ranger-Captain+of+Eos">Ranger-Captain of Eos</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Thraben+Watcher">Thraben Watcher</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Abiding+Grace">Abiding Grace</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Conclave+Tribunal">Conclave Tribunal</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Stirring+Address">Stirring Address</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 | Card | Appears | Card | Appears | Card | Appears | Card | Appears |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -455,18 +777,33 @@ Title: Legion Format: Jumpstart: Historic Horizons 1 Thraben Inspector 1 Selfles
 
 * * *
 
-Title: Lost and Found Format: Jumpstart: Historic Horizons 1 Necrogoyf  
- 1 Cabal Initiate  
- 1 Lazotep Chancellor  
- 1 Gilt-Blade Prowler  
- 1 Hell Mongrel  
- 1 Raving Visionary  
- 1 Necromancer's Familiar  
- 1 Rousing Read  
- 1 Bone Shards  
- 1 Recalibrate  
- 1 Rain of Revelation  
- 1 Cycling Land
+<section class="archive-deck" data-deck>
+<h2>Lost and Found</h2>
+<p class="archive-deck-subtitle">Jumpstart: Historic Horizons</p>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (12)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Necrogoyf">Necrogoyf</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Cabal+Initiate">Cabal Initiate</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Lazotep+Chancellor">Lazotep Chancellor</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Gilt-Blade+Prowler">Gilt-Blade Prowler</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Hell+Mongrel">Hell Mongrel</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Raving+Visionary">Raving Visionary</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Necromancer%27s+Familiar">Necromancer's Familiar</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Rousing+Read">Rousing Read</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Bone+Shards">Bone Shards</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Recalibrate">Recalibrate</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Rain+of+Revelation">Rain of Revelation</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Cycling+Land">Cycling Land</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 | Card | Appears | Card | Appears | Card | Appears | Card | Appears |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -479,17 +816,32 @@ Title: Lost and Found Format: Jumpstart: Historic Horizons 1 Necrogoyf
 
 * * *
 
-Title: Madness Format: Jumpstart: Historic Horizons 1 Cabal Initiate  
- 1 Skophos Reaver  
- 1 Macabre Waltz  
- 1 Terminal Agony  
- 1 Revolutionist  
- 1 Hell Mongrel  
- 1 Chainer, Nightmare Adept  
- 1 Blazing Rootwalla  
- 1 Rakdos Headliner  
- 2 Static Discharge  
- 1 Cycling Land
+<section class="archive-deck" data-deck>
+<h2>Madness</h2>
+<p class="archive-deck-subtitle">Jumpstart: Historic Horizons</p>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (12)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Cabal+Initiate">Cabal Initiate</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Skophos+Reaver">Skophos Reaver</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Macabre+Waltz">Macabre Waltz</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Terminal+Agony">Terminal Agony</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Revolutionist">Revolutionist</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Hell+Mongrel">Hell Mongrel</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Chainer%2C+Nightmare+Adept">Chainer, Nightmare Adept</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Blazing+Rootwalla">Blazing Rootwalla</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Rakdos+Headliner">Rakdos Headliner</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Static+Discharge">Static Discharge</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Cycling+Land">Cycling Land</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 | Card | Appears | Card | Appears | Card | Appears | Card | Appears |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -500,18 +852,33 @@ Title: Madness Format: Jumpstart: Historic Horizons 1 Cabal Initiate
 
 * * *
 
-Title: Many Faced Format: Jumpstart: Historic Horizons 1 Imposter of the Sixth Pride  
- 1 Irregular Cohort  
- 1 King of the Pride  
- 1 Graveshifter  
- 1 Venomous Changeling  
- 1 Changeling Outcast  
- 1 Etchings of the Chosen  
- 1 Thwart the Grave  
- 1 Davriel's Withering  
- 1 Blade Splicer  
- 1 Deadly Alliance  
- 1 Cycling Land
+<section class="archive-deck" data-deck>
+<h2>Many Faced</h2>
+<p class="archive-deck-subtitle">Jumpstart: Historic Horizons</p>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (12)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Imposter+of+the+Sixth+Pride">Imposter of the Sixth Pride</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Irregular+Cohort">Irregular Cohort</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=King+of+the+Pride">King of the Pride</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Graveshifter">Graveshifter</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Venomous+Changeling">Venomous Changeling</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Changeling+Outcast">Changeling Outcast</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Etchings+of+the+Chosen">Etchings of the Chosen</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Thwart+the+Grave">Thwart the Grave</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Davriel%27s+Withering">Davriel's Withering</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Blade+Splicer">Blade Splicer</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Deadly+Alliance">Deadly Alliance</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Cycling+Land">Cycling Land</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 | Card | Appears | Card | Appears | Card | Appears | Card | Appears |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -525,17 +892,32 @@ Title: Many Faced Format: Jumpstart: Historic Horizons 1 Imposter of the Sixth P
 
 * * *
 
-Title: Merfolk Format: Jumpstart: Historic Horizons 1 Shoreline Scout  
- 1 Raving Visionary  
- 1 Shaper Apprentice  
- 1 Faceless Agent  
- 1 Merrow Reejerey  
- 1 Expedition Diviner  
- 1 Merfolk Falconer  
- 1 Svyelun of Sea and Sky  
- 1 Phantasmal Form  
- 1 Ethereal Grasp  
- 1 Into the Roil
+<section class="archive-deck" data-deck>
+<h2>Merfolk</h2>
+<p class="archive-deck-subtitle">Jumpstart: Historic Horizons</p>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (11)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Shoreline+Scout">Shoreline Scout</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Raving+Visionary">Raving Visionary</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Shaper+Apprentice">Shaper Apprentice</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Faceless+Agent">Faceless Agent</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Merrow+Reejerey">Merrow Reejerey</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Expedition+Diviner">Expedition Diviner</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Merfolk+Falconer">Merfolk Falconer</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Svyelun+of+Sea+and+Sky">Svyelun of Sea and Sky</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Phantasmal+Form">Phantasmal Form</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Ethereal+Grasp">Ethereal Grasp</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Into+the+Roil">Into the Roil</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 | Card | Appears | Card | Appears | Card | Appears | Card | Appears |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -548,17 +930,32 @@ Title: Merfolk Format: Jumpstart: Historic Horizons 1 Shoreline Scout
 
 * * *
 
-Title: Modular Format: Jumpstart: Historic Horizons 1 Arcbound Mouser  
- 1 Arcbound Prototype  
- 1 Battlefield Promotion  
- 1 Steadfast Sentry  
- 1 Arcbound Slasher  
- 1 Dueling Coach  
- 1 Arcbound Shikari  
- 1 Zabaz, the Glimmerwasp  
- 2 Static Discharge  
- 1 Destructive Digger  
- 1 Cycling Land
+<section class="archive-deck" data-deck>
+<h2>Modular</h2>
+<p class="archive-deck-subtitle">Jumpstart: Historic Horizons</p>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (12)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Arcbound+Mouser">Arcbound Mouser</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Arcbound+Prototype">Arcbound Prototype</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Battlefield+Promotion">Battlefield Promotion</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Steadfast+Sentry">Steadfast Sentry</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Arcbound+Slasher">Arcbound Slasher</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Dueling+Coach">Dueling Coach</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Arcbound+Shikari">Arcbound Shikari</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Zabaz%2C+the+Glimmerwasp">Zabaz, the Glimmerwasp</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Static+Discharge">Static Discharge</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Destructive+Digger">Destructive Digger</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Cycling+Land">Cycling Land</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 | Card | Appears | Card | Appears | Card | Appears | Card | Appears |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -571,18 +968,33 @@ Title: Modular Format: Jumpstart: Historic Horizons 1 Arcbound Mouser
 
 * * *
 
-Title: Ninjas Format: Jumpstart: Historic Horizons 1 Faerie Seer  
- 1 Passwall Adept  
- 1 Plaguecrafter's Familiar  
- 1 Throatseeker  
- 1 Venomous Changeling  
- 1 Moonblade Shinobi  
- 1 Ingenious Infiltrator  
- 1 Mist-Syndicate Naga  
- 1 Choking Tethers  
- 1 Feed the Serpent  
- 1 Sudden Edict  
- 1 Cycling Land
+<section class="archive-deck" data-deck>
+<h2>Ninjas</h2>
+<p class="archive-deck-subtitle">Jumpstart: Historic Horizons</p>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (12)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Faerie+Seer">Faerie Seer</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Passwall+Adept">Passwall Adept</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Plaguecrafter%27s+Familiar">Plaguecrafter's Familiar</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Throatseeker">Throatseeker</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Venomous+Changeling">Venomous Changeling</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Moonblade+Shinobi">Moonblade Shinobi</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Ingenious+Infiltrator">Ingenious Infiltrator</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Mist-Syndicate+Naga">Mist-Syndicate Naga</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Choking+Tethers">Choking Tethers</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Feed+the+Serpent">Feed the Serpent</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Sudden+Edict">Sudden Edict</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Cycling+Land">Cycling Land</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 | Card | Appears | Card | Appears | Card | Appears | Card | Appears |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -596,19 +1008,34 @@ Title: Ninjas Format: Jumpstart: Historic Horizons 1 Faerie Seer
 
 * * *
 
-Title: On the Draw Format: Jumpstart: Historic Horizons 1 Faerie Vandal  
- 1 Pondering Mage  
- 1 Oneirophage  
- 1 Scour all Possibilities  
- 1 Fists of Flame  
- 1 Seasoned Pyromancer  
- 1 Thundering Djinn  
- 1 Spinehorn Minotaur  
- 1 Bloodhaze Wolverine  
- 1 Ethereal Grasp  
- 1 Fire Prophecy  
- 1 Cycling Land  
- 1 Improbable Alliance
+<section class="archive-deck" data-deck>
+<h2>On the Draw</h2>
+<p class="archive-deck-subtitle">Jumpstart: Historic Horizons</p>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (13)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Faerie+Vandal">Faerie Vandal</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Pondering+Mage">Pondering Mage</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Oneirophage">Oneirophage</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Scour+all+Possibilities">Scour all Possibilities</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Fists+of+Flame">Fists of Flame</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Seasoned+Pyromancer">Seasoned Pyromancer</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Thundering+Djinn">Thundering Djinn</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Spinehorn+Minotaur">Spinehorn Minotaur</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Bloodhaze+Wolverine">Bloodhaze Wolverine</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Ethereal+Grasp">Ethereal Grasp</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Fire+Prophecy">Fire Prophecy</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Cycling+Land">Cycling Land</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Improbable+Alliance">Improbable Alliance</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 | Card | Appears | Card | Appears | Card | Appears | Card | Appears |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -624,17 +1051,32 @@ Title: On the Draw Format: Jumpstart: Historic Horizons 1 Faerie Vandal
 
 * * *
 
-Title: Plague Format: Jumpstart: Historic Horizons 1 Shambling Goblin  
- 1 Plaguecrafter's Familiar  
- 1 Plague Wight  
- 1 Manor Guardian  
- 1 Plaguecrafter  
- 1 Boneyard Aberration  
- 1 First-Sphere Gargantua  
- 1 Archfiend of Sorrows  
- 1 Ob Nixilis's Cruelty  
- 1 Yawgmoth, Thran Physician  
- 1 Davriel's Withering
+<section class="archive-deck" data-deck>
+<h2>Plague</h2>
+<p class="archive-deck-subtitle">Jumpstart: Historic Horizons</p>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (11)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Shambling+Goblin">Shambling Goblin</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Plaguecrafter%27s+Familiar">Plaguecrafter's Familiar</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Plague+Wight">Plague Wight</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Manor+Guardian">Manor Guardian</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Plaguecrafter">Plaguecrafter</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Boneyard+Aberration">Boneyard Aberration</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=First-Sphere+Gargantua">First-Sphere Gargantua</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Archfiend+of+Sorrows">Archfiend of Sorrows</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Ob+Nixilis%27s+Cruelty">Ob Nixilis's Cruelty</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Yawgmoth%2C+Thran+Physician">Yawgmoth, Thran Physician</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Davriel%27s+Withering">Davriel's Withering</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 | Card | Appears | Card | Appears | Card | Appears | Card | Appears |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -647,18 +1089,33 @@ Title: Plague Format: Jumpstart: Historic Horizons 1 Shambling Goblin
 
 * * *
 
-Title: Pumped Up Format: Jumpstart: Historic Horizons 1 Rishkar, Peema Renegade  
- 1 Good-Fortune Unicorn  
- 1 Herd Baloth  
- 1 Arcus Acolyte  
- 1 Wildwood Scourge  
- 1 Knight of Autumn  
- 1 Pollenbright Druid  
- 1 Leonin Sanctifier  
- 1 Wild Onslaught  
- 1 Hunter's Edge  
- 1 Captured by Lagacs  
- 1 Cycling Land
+<section class="archive-deck" data-deck>
+<h2>Pumped Up</h2>
+<p class="archive-deck-subtitle">Jumpstart: Historic Horizons</p>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (12)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Rishkar%2C+Peema+Renegade">Rishkar, Peema Renegade</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Good-Fortune+Unicorn">Good-Fortune Unicorn</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Herd+Baloth">Herd Baloth</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Arcus+Acolyte">Arcus Acolyte</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Wildwood+Scourge">Wildwood Scourge</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Knight+of+Autumn">Knight of Autumn</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Pollenbright+Druid">Pollenbright Druid</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Leonin+Sanctifier">Leonin Sanctifier</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Wild+Onslaught">Wild Onslaught</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Hunter%27s+Edge">Hunter's Edge</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Captured+by+Lagacs">Captured by Lagacs</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Cycling+Land">Cycling Land</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 | Card | Appears | Card | Appears | Card | Appears | Card | Appears |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -672,16 +1129,31 @@ Title: Pumped Up Format: Jumpstart: Historic Horizons 1 Rishkar, Peema Renegade
 
 * * *
 
-Title: Rats Format: Jumpstart: Historic Horizons 1 Drainpipe Vermin  
- 1 Plaguecrafter's Familiar  
- 2 Rat Colony  
- 1 Faceless Agent  
- 1 Graveshifter  
- 1 Boneyard Aberration  
- 1 Marrow-Gnawer  
- 1 Raise the Draugr  
- 1 Feed the Swarm  
- 1 Mob
+<section class="archive-deck" data-deck>
+<h2>Rats</h2>
+<p class="archive-deck-subtitle">Jumpstart: Historic Horizons</p>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (11)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Drainpipe+Vermin">Drainpipe Vermin</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Plaguecrafter%27s+Familiar">Plaguecrafter's Familiar</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Rat+Colony">Rat Colony</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Faceless+Agent">Faceless Agent</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Graveshifter">Graveshifter</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Boneyard+Aberration">Boneyard Aberration</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Marrow-Gnawer">Marrow-Gnawer</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Raise+the+Draugr">Raise the Draugr</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Feed+the+Swarm">Feed the Swarm</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Mob">Mob</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 | Card | Appears | Card | Appears | Card | Appears | Card | Appears |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -693,18 +1165,33 @@ Title: Rats Format: Jumpstart: Historic Horizons 1 Drainpipe Vermin
 
 * * *
 
-Title: Reanimated Format: Jumpstart: Historic Horizons 1 Baffling Defenses  
- 1 Late to Dinner  
- 1 Young Necromancer  
- 1 Archfiend of Sorrows  
- 1 Priest of Fell Rites  
- 1 Graceful Restoration  
- 1 Breathless Knight  
- 1 Void Beckoner  
- 1 Miasmic Mummy  
- 1 Bone Shards  
- 1 Imposing Vantasaur  
- 1 Cycling Land
+<section class="archive-deck" data-deck>
+<h2>Reanimated</h2>
+<p class="archive-deck-subtitle">Jumpstart: Historic Horizons</p>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (12)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Baffling+Defenses">Baffling Defenses</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Late+to+Dinner">Late to Dinner</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Young+Necromancer">Young Necromancer</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Archfiend+of+Sorrows">Archfiend of Sorrows</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Priest+of+Fell+Rites">Priest of Fell Rites</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Graceful+Restoration">Graceful Restoration</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Breathless+Knight">Breathless Knight</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Void+Beckoner">Void Beckoner</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Miasmic+Mummy">Miasmic Mummy</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Bone+Shards">Bone Shards</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Imposing+Vantasaur">Imposing Vantasaur</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Cycling+Land">Cycling Land</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 | Card | Appears | Card | Appears | Card | Appears | Card | Appears |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -716,18 +1203,33 @@ Title: Reanimated Format: Jumpstart: Historic Horizons 1 Baffling Defenses
 
 * * *
 
-Title: Relentless Format: Jumpstart: Historic Horizons 1 Excavating Anurid  
- 1 Mother Bear  
- 1 Rotwidow Pack  
- 1 Ransack the Lab  
- 1 Winding Way  
- 1 Feed the Serpent  
- 1 Jungle Creeper  
- 1 Cabal Initiate  
- 1 Pool of Vigorous Growth  
- 1 Timeless Witness  
- 1 Altar of the Goyf  
- 1 Cycling Land
+<section class="archive-deck" data-deck>
+<h2>Relentless</h2>
+<p class="archive-deck-subtitle">Jumpstart: Historic Horizons</p>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (12)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Excavating+Anurid">Excavating Anurid</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Mother+Bear">Mother Bear</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Rotwidow+Pack">Rotwidow Pack</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Ransack+the+Lab">Ransack the Lab</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Winding+Way">Winding Way</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Feed+the+Serpent">Feed the Serpent</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Jungle+Creeper">Jungle Creeper</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Cabal+Initiate">Cabal Initiate</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Pool+of+Vigorous+Growth">Pool of Vigorous Growth</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Timeless+Witness">Timeless Witness</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Altar+of+the+Goyf">Altar of the Goyf</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Cycling+Land">Cycling Land</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 | Card | Appears | Card | Appears | Card | Appears | Card | Appears |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -741,17 +1243,32 @@ Title: Relentless Format: Jumpstart: Historic Horizons 1 Excavating Anurid
 
 * * *
 
-Title: Sarkhan Format: Jumpstart: Historic Horizons 1 Dragon Fodder  
- 1 Kargan Dragonrider  
- 1 Bogardan Dragonheart  
- 1 Dragon Egg  
- 1 Scion of Shiv  
- 1 Rapacious Dragon  
- 1 Volcanic Dragon  
- 1 Hellkite Punisher  
- 1 Sarkhan's Scorn  
- 1 Scorching Dragonfire  
- 1 Sarkhan, Wanderer to Shiv
+<section class="archive-deck" data-deck>
+<h2>Sarkhan</h2>
+<p class="archive-deck-subtitle">Jumpstart: Historic Horizons</p>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (11)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Dragon+Fodder">Dragon Fodder</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Kargan+Dragonrider">Kargan Dragonrider</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Bogardan+Dragonheart">Bogardan Dragonheart</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Dragon+Egg">Dragon Egg</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Scion+of+Shiv">Scion of Shiv</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Rapacious+Dragon">Rapacious Dragon</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Volcanic+Dragon">Volcanic Dragon</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Hellkite+Punisher">Hellkite Punisher</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Sarkhan%27s+Scorn">Sarkhan's Scorn</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Scorching+Dragonfire">Scorching Dragonfire</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Sarkhan%2C+Wanderer+to+Shiv">Sarkhan, Wanderer to Shiv</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 | Card | Appears | Card | Appears | Card | Appears | Card | Appears |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -765,18 +1282,33 @@ Title: Sarkhan Format: Jumpstart: Historic Horizons 1 Dragon Fodder
 
 * * *
 
-Title: Scaled Up Format: Jumpstart: Historic Horizons 1 Myr Scrapling  
- 1 Duskshell Crawler  
- 1 Deepwood Denizen  
- 1 Veteran Charger  
- 1 Sabertooth Mauler  
- 1 Bannerhide Krushok  
- 1 Herd Baloth  
- 1 Wren's Run Hydra  
- 1 Hardened Scales  
- 1 Smell Fear  
- 1 Scale Up  
- 1 Vastwood Fortification
+<section class="archive-deck" data-deck>
+<h2>Scaled Up</h2>
+<p class="archive-deck-subtitle">Jumpstart: Historic Horizons</p>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (12)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Myr+Scrapling">Myr Scrapling</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Duskshell+Crawler">Duskshell Crawler</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Deepwood+Denizen">Deepwood Denizen</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Veteran+Charger">Veteran Charger</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Sabertooth+Mauler">Sabertooth Mauler</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Bannerhide+Krushok">Bannerhide Krushok</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Herd+Baloth">Herd Baloth</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Wren%27s+Run+Hydra">Wren's Run Hydra</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Hardened+Scales">Hardened Scales</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Smell+Fear">Smell Fear</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Scale+Up">Scale Up</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Vastwood+Fortification">Vastwood Fortification</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 | Card | Appears | Card | Appears | Card | Appears | Card | Appears |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -789,17 +1321,32 @@ Title: Scaled Up Format: Jumpstart: Historic Horizons 1 Myr Scrapling
 
 * * *
 
-Title: Scavenger Format: Jumpstart: Historic Horizons 1 Blazing Rootwalla  
- 1 Fissure Wizard  
- 1 Hollowhead Sliver  
- 1 Merchant of the Vale  
- 1 Mad Prophet  
- 1 Incorrigible Youths  
- 1 Revolutionist  
- 1 Lightning Axe  
- 1 Fiery Temper  
- 1 Faithless Salvaging  
- 1 Managorger Phoenix
+<section class="archive-deck" data-deck>
+<h2>Scavenger</h2>
+<p class="archive-deck-subtitle">Jumpstart: Historic Horizons</p>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (11)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Blazing+Rootwalla">Blazing Rootwalla</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Fissure+Wizard">Fissure Wizard</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Hollowhead+Sliver">Hollowhead Sliver</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Merchant+of+the+Vale">Merchant of the Vale</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Mad+Prophet">Mad Prophet</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Incorrigible+Youths">Incorrigible Youths</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Revolutionist">Revolutionist</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Lightning+Axe">Lightning Axe</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Fiery+Temper">Fiery Temper</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Faithless+Salvaging">Faithless Salvaging</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Managorger+Phoenix">Managorger Phoenix</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 | Card | Appears | Card | Appears | Card | Appears | Card | Appears |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -814,18 +1361,33 @@ Title: Scavenger Format: Jumpstart: Historic Horizons 1 Blazing Rootwalla
 
 * * *
 
-Title: Scorched Earth Format: Jumpstart: Historic Horizons 1 Ruination Rioter  
- 1 Territorial Kavu  
- 1 Springbloom Druid  
- 1 Igneous Elemental  
- 1 Excavating Anurid  
- 1 Murasa Behemoth  
- 1 Throes of Chaos  
- 1 Sarkhan's Scorn  
- 1 Harrow  
- 1 Fast // Furious  
- 1 Timeless Witness  
- 1 Cycling Land
+<section class="archive-deck" data-deck>
+<h2>Scorched Earth</h2>
+<p class="archive-deck-subtitle">Jumpstart: Historic Horizons</p>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (12)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Ruination+Rioter">Ruination Rioter</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Territorial+Kavu">Territorial Kavu</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Springbloom+Druid">Springbloom Druid</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Igneous+Elemental">Igneous Elemental</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Excavating+Anurid">Excavating Anurid</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Murasa+Behemoth">Murasa Behemoth</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Throes+of+Chaos">Throes of Chaos</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Sarkhan%27s+Scorn">Sarkhan's Scorn</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Harrow">Harrow</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Fast+%2F%2F+Furious">Fast // Furious</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Timeless+Witness">Timeless Witness</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Cycling+Land">Cycling Land</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 | Card | Appears | Card | Appears | Card | Appears | Card | Appears |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -839,7 +1401,32 @@ Title: Scorched Earth Format: Jumpstart: Historic Horizons 1 Ruination Rioter
 
 * * *
 
-Title: Serra's Realm Format: Jumpstart: Historic Horizons 1 Segovian Angel 1 Youthful Valkyrie 1 Leonin Sanctifier 1 Angelheart Protector 1 Stalwart Valkyrie 1 Serra Angel 1 Soul of Migration 1 Pacifism 1 Valkyrie's Sword 1 On Serra's Wings 1 Serra, the Benevolent
+<section class="archive-deck" data-deck>
+<h2>Serra's Realm</h2>
+<p class="archive-deck-subtitle">Jumpstart: Historic Horizons</p>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (11)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Segovian+Angel">Segovian Angel</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Youthful+Valkyrie">Youthful Valkyrie</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Leonin+Sanctifier">Leonin Sanctifier</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Angelheart+Protector">Angelheart Protector</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Stalwart+Valkyrie">Stalwart Valkyrie</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Serra+Angel">Serra Angel</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Soul+of+Migration">Soul of Migration</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Pacifism">Pacifism</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Valkyrie%27s+Sword">Valkyrie's Sword</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=On+Serra%27s+Wings">On Serra's Wings</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Serra%2C+the+Benevolent">Serra, the Benevolent</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 | Card | Appears | Card | Appears | Card | Appears | Card | Appears |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -853,18 +1440,33 @@ Title: Serra's Realm Format: Jumpstart: Historic Horizons 1 Segovian Angel 1 You
 
 * * *
 
-Title: Sliver Assault Format: Jumpstart: Historic Horizons 1 Bladeback Sliver  
- 1 Cleaving Sliver  
- 1 Cloudshredder Sliver  
- 1 Enduring Sliver  
- 1 First Sliver's Chosen  
- 1 Hollowhead Sliver  
- 1 Lancer Sliver  
- 1 Lavabelly Sliver  
- 1 Pacifism  
- 1 Rip Apart  
- 1 Baffling Defenses  
- 1 Cycling Land
+<section class="archive-deck" data-deck>
+<h2>Sliver Assault</h2>
+<p class="archive-deck-subtitle">Jumpstart: Historic Horizons</p>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (12)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Bladeback+Sliver">Bladeback Sliver</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Cleaving+Sliver">Cleaving Sliver</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Cloudshredder+Sliver">Cloudshredder Sliver</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Enduring+Sliver">Enduring Sliver</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=First+Sliver%27s+Chosen">First Sliver's Chosen</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Hollowhead+Sliver">Hollowhead Sliver</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Lancer+Sliver">Lancer Sliver</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Lavabelly+Sliver">Lavabelly Sliver</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Pacifism">Pacifism</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Rip+Apart">Rip Apart</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Baffling+Defenses">Baffling Defenses</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Cycling+Land">Cycling Land</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 | Card | Appears | Card | Appears | Card | Appears | Card | Appears |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -878,26 +1480,41 @@ Title: Sliver Assault Format: Jumpstart: Historic Horizons 1 Bladeback Sliver
 
 * * *
 
-Title: Sliver Hive Format: Jumpstart: Historic Horizons 1 Manaweft Sliver  
- 1 Diffusion Sliver  
- 1 Dregscape Sliver  
- 1 Hollowhead Sliver  
- 1 Faceless Agent  
- 1 Cleaving Sliver  
- 1 First Sliver's Chosen  
- 1 Heartless Act  
- 1 Raise the Draugr  
- 1 Prophetic Prism  
- 1 The First Sliver  
- 1 Sliver Hive  
- 1 Evolving Wilds  
- 1 Unknown Shores  
- 1 Rupture Spire  
- 1 Plains  
- 1 Island  
- 1 Swamp  
- 1 Mountain  
- 1 Forest
+<section class="archive-deck" data-deck>
+<h2>Sliver Hive</h2>
+<p class="archive-deck-subtitle">Jumpstart: Historic Horizons</p>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (20)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Manaweft+Sliver">Manaweft Sliver</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Diffusion+Sliver">Diffusion Sliver</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Dregscape+Sliver">Dregscape Sliver</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Hollowhead+Sliver">Hollowhead Sliver</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Faceless+Agent">Faceless Agent</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Cleaving+Sliver">Cleaving Sliver</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=First+Sliver%27s+Chosen">First Sliver's Chosen</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Heartless+Act">Heartless Act</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Raise+the+Draugr">Raise the Draugr</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Prophetic+Prism">Prophetic Prism</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=The+First+Sliver">The First Sliver</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Sliver+Hive">Sliver Hive</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Evolving+Wilds">Evolving Wilds</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Unknown+Shores">Unknown Shores</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Rupture+Spire">Rupture Spire</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Plains">Plains</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Island">Island</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Swamp">Swamp</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Mountain">Mountain</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Forest">Forest</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 | Card | Appears | Card | Appears | Card | Appears | Card | Appears |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -909,17 +1526,32 @@ Title: Sliver Hive Format: Jumpstart: Historic Horizons 1 Manaweft Sliver
 
 * * *
 
-Title: Spellcasting Format: Jumpstart: Historic Horizons 1 Lightning Visionary  
- 1 Thermo-Alchemist  
- 1 Storm Caller  
- 1 Rage Forger  
- 1 Living Lightning  
- 1 Battle-Rattle Shaman  
- 1 Faithless Salvaging  
- 1 Static Discharge  
- 1 Static Discharge  
- 1 Harmonic Prodigy  
- 1 Reckless Charge
+<section class="archive-deck" data-deck>
+<h2>Spellcasting</h2>
+<p class="archive-deck-subtitle">Jumpstart: Historic Horizons</p>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (11)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Lightning+Visionary">Lightning Visionary</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Thermo-Alchemist">Thermo-Alchemist</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Storm+Caller">Storm Caller</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Rage+Forger">Rage Forger</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Living+Lightning">Living Lightning</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Battle-Rattle+Shaman">Battle-Rattle Shaman</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Faithless+Salvaging">Faithless Salvaging</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Static+Discharge">Static Discharge</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Static+Discharge">Static Discharge</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Harmonic+Prodigy">Harmonic Prodigy</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Reckless+Charge">Reckless Charge</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 | Card | Appears | Card | Appears | Card | Appears | Card | Appears |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -932,18 +1564,33 @@ Title: Spellcasting Format: Jumpstart: Historic Horizons 1 Lightning Visionary
 
 * * *
 
-Title: Squirrels Format: Jumpstart: Historic Horizons 1 Squirrel Sovereign  
- 1 Ravenous Squirrel  
- 1 Faceless Agent  
- 1 Nested Shambler  
- 1 Scurry Oak  
- 1 Chatterfang, Squirrel General  
- 1 Drey Keeper  
- 1 Webweaver Changeling  
- 1 Might of the Masses  
- 1 Bone Shards  
- 1 Mob  
- 1 Cycling Land
+<section class="archive-deck" data-deck>
+<h2>Squirrels</h2>
+<p class="archive-deck-subtitle">Jumpstart: Historic Horizons</p>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (12)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Squirrel+Sovereign">Squirrel Sovereign</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Ravenous+Squirrel">Ravenous Squirrel</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Faceless+Agent">Faceless Agent</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Nested+Shambler">Nested Shambler</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Scurry+Oak">Scurry Oak</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Chatterfang%2C+Squirrel+General">Chatterfang, Squirrel General</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Drey+Keeper">Drey Keeper</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Webweaver+Changeling">Webweaver Changeling</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Might+of+the+Masses">Might of the Masses</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Bone+Shards">Bone Shards</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Mob">Mob</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Cycling+Land">Cycling Land</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 | Card | Appears | Card | Appears | Card | Appears | Card | Appears |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -955,18 +1602,33 @@ Title: Squirrels Format: Jumpstart: Historic Horizons 1 Squirrel Sovereign
 
 * * *
 
-Title: Storm Format: Jumpstart: Historic Horizons 1 Goblin Anarchomancer  
- 1 Chatterstorm  
- 1 Faithless Salvaging  
- 1 Captain Ripley Vance  
- 1 Trumpeting Herd  
- 1 Hunting Pack  
- 1 Dragonsguard Elite  
- 1 Sarkhan's Scorn  
- 1 Prey's Vengeance  
- 1 Strike it Rich  
- 1 Spreading Insurrection  
- 1 Cycling Land
+<section class="archive-deck" data-deck>
+<h2>Storm</h2>
+<p class="archive-deck-subtitle">Jumpstart: Historic Horizons</p>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (12)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Goblin+Anarchomancer">Goblin Anarchomancer</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Chatterstorm">Chatterstorm</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Faithless+Salvaging">Faithless Salvaging</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Captain+Ripley+Vance">Captain Ripley Vance</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Trumpeting+Herd">Trumpeting Herd</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Hunting+Pack">Hunting Pack</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Dragonsguard+Elite">Dragonsguard Elite</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Sarkhan%27s+Scorn">Sarkhan's Scorn</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Prey%27s+Vengeance">Prey's Vengeance</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Strike+it+Rich">Strike it Rich</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Spreading+Insurrection">Spreading Insurrection</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Cycling+Land">Cycling Land</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 | Card | Appears | Card | Appears | Card | Appears | Card | Appears |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -980,7 +1642,32 @@ Title: Storm Format: Jumpstart: Historic Horizons 1 Goblin Anarchomancer
 
 * * *
 
-Title: Teyo Format: Jumpstart: Historic Horizons 1 Thraben Inspector 1 Lumbering Lightshield 1 Kor Skyfisher 1 Roc Egg 1 Teyo, the Shieldmage 1 Wingsteed Trainer 1 Scour the Desert 1 Wall of One Thousand Cuts 1 Teyo, Aegis Adept 1 Pacifism 1 Baffling Defenses
+<section class="archive-deck" data-deck>
+<h2>Teyo</h2>
+<p class="archive-deck-subtitle">Jumpstart: Historic Horizons</p>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (11)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Thraben+Inspector">Thraben Inspector</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Lumbering+Lightshield">Lumbering Lightshield</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Kor+Skyfisher">Kor Skyfisher</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Roc+Egg">Roc Egg</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Teyo%2C+the+Shieldmage">Teyo, the Shieldmage</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Wingsteed+Trainer">Wingsteed Trainer</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Scour+the+Desert">Scour the Desert</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Wall+of+One+Thousand+Cuts">Wall of One Thousand Cuts</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Teyo%2C+Aegis+Adept">Teyo, Aegis Adept</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Pacifism">Pacifism</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Baffling+Defenses">Baffling Defenses</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 | Card | Appears | Card | Appears | Card | Appears | Card | Appears |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -989,19 +1676,34 @@ Title: Teyo Format: Jumpstart: Historic Horizons 1 Thraben Inspector 1 Lumbering
 
 * * *
 
-Title: Tinkerer Format: Jumpstart: Historic Horizons 1 Mother Bear  
- 1 Lonis, Cryptozoologist  
- 1 Hard Evidence  
- 1 So Shiny  
- 1 Specimen Collector  
- 1 Junk Winder  
- 1 Glimmer Bairn  
- 1 Wavesifter  
- 1 Funnel-Web Recluse  
- 1 Tireless Provisioner  
- 1 Sanctuary Raptor  
- 1 Cycling Land  
- 1 Skyshroud Ambush
+<section class="archive-deck" data-deck>
+<h2>Tinkerer</h2>
+<p class="archive-deck-subtitle">Jumpstart: Historic Horizons</p>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (13)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Mother+Bear">Mother Bear</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Lonis%2C+Cryptozoologist">Lonis, Cryptozoologist</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Hard+Evidence">Hard Evidence</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=So+Shiny">So Shiny</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Specimen+Collector">Specimen Collector</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Junk+Winder">Junk Winder</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Glimmer+Bairn">Glimmer Bairn</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Wavesifter">Wavesifter</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Funnel-Web+Recluse">Funnel-Web Recluse</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Tireless+Provisioner">Tireless Provisioner</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Sanctuary+Raptor">Sanctuary Raptor</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Cycling+Land">Cycling Land</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Skyshroud+Ambush">Skyshroud Ambush</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 | Card | Appears | Card | Appears | Card | Appears | Card | Appears |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1016,7 +1718,33 @@ Title: Tinkerer Format: Jumpstart: Historic Horizons 1 Mother Bear
 
 * * *
 
-Title: Undone Format: Jumpstart: Historic Horizons 1 Floodhound 1 Burrog Befuddler 1 Brineborn Cutthroat 1 Exclusion Mage 1 Vexing Gull 1 Pondering Mage 1 Aeromoeba 1 Ethereal Grasp 1 Archmage's Charm 1 Supreme Will 1 Exclude 1 Jwari Disruption
+<section class="archive-deck" data-deck>
+<h2>Undone</h2>
+<p class="archive-deck-subtitle">Jumpstart: Historic Horizons</p>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (12)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Floodhound">Floodhound</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Burrog+Befuddler">Burrog Befuddler</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Brineborn+Cutthroat">Brineborn Cutthroat</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Exclusion+Mage">Exclusion Mage</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Vexing+Gull">Vexing Gull</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Pondering+Mage">Pondering Mage</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Aeromoeba">Aeromoeba</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Ethereal+Grasp">Ethereal Grasp</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Archmage%27s+Charm">Archmage's Charm</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Supreme+Will">Supreme Will</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Exclude">Exclude</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Jwari+Disruption">Jwari Disruption</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 | Card | Appears | Card | Appears | Card | Appears | Card | Appears |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1028,17 +1756,32 @@ Title: Undone Format: Jumpstart: Historic Horizons 1 Floodhound 1 Burrog Befuddl
 
 * * *
 
-Title: Vampire Format: Jumpstart: Historic Horizons 1 Vampire of the Dire Moon  
- 1 Blood Artist  
- 1 Vermin Gorger  
- 1 Skymarch Bloodletter  
- 1 Faceless Agent  
- 1 Graveshifter  
- 1 Blood Glutton  
- 1 Bloodchief's Thirst  
- 1 Davriel's Withering  
- 1 Cordial Vampire  
- 1 Mark of the Vampire
+<section class="archive-deck" data-deck>
+<h2>Vampire</h2>
+<p class="archive-deck-subtitle">Jumpstart: Historic Horizons</p>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (11)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Vampire+of+the+Dire+Moon">Vampire of the Dire Moon</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Blood+Artist">Blood Artist</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Vermin+Gorger">Vermin Gorger</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Skymarch+Bloodletter">Skymarch Bloodletter</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Faceless+Agent">Faceless Agent</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Graveshifter">Graveshifter</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Blood+Glutton">Blood Glutton</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Bloodchief%27s+Thirst">Bloodchief's Thirst</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Davriel%27s+Withering">Davriel's Withering</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Cordial+Vampire">Cordial Vampire</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Mark+of+the+Vampire">Mark of the Vampire</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 | Card | Appears | Card | Appears | Card | Appears | Card | Appears |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1052,17 +1795,32 @@ Title: Vampire Format: Jumpstart: Historic Horizons 1 Vampire of the Dire Moon
 
 * * *
 
-Title: Zombie Format: Jumpstart: Historic Horizons 1 Nested Shambler  
- 1 Putrid Goblin  
- 1 Undead Augur  
- 1 Mire Triton  
- 1 Lord of the Accursed  
- 1 Fleshbag Marauder  
- 1 Endling  
- 1 Karfell Kennel-Master  
- 1 Davriel's Withering  
- 1 Abnormal Endurance  
- 1 Raise the Draugr
+<section class="archive-deck" data-deck>
+<h2>Zombie</h2>
+<p class="archive-deck-subtitle">Jumpstart: Historic Horizons</p>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (11)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Nested+Shambler">Nested Shambler</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Putrid+Goblin">Putrid Goblin</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Undead+Augur">Undead Augur</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Mire+Triton">Mire Triton</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Lord+of+the+Accursed">Lord of the Accursed</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Fleshbag+Marauder">Fleshbag Marauder</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Endling">Endling</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Karfell+Kennel-Master">Karfell Kennel-Master</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Davriel%27s+Withering">Davriel's Withering</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Abnormal+Endurance">Abnormal Endurance</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Raise+the+Draugr">Raise the Draugr</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 | Card | Appears | Card | Appears | Card | Appears | Card | Appears |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1078,17 +1836,32 @@ Title: Zombie Format: Jumpstart: Historic Horizons 1 Nested Shambler
 
 * * *
 
-Title: Zoologist Format: Jumpstart: Historic Horizons 1 Squirrel Sanctuary  
- 1 Glimmer Bairn  
- 1 Mother Bear  
- 1 Woodland Champion  
- 1 Yavimaya Sapherd  
- 1 Scurry Oak  
- 1 Trumpeting Herd  
- 1 Bestial Menace  
- 1 Chitterspitter  
- 1 Skyshroud Ambush  
- 1 Overcome
+<section class="archive-deck" data-deck>
+<h2>Zoologist</h2>
+<p class="archive-deck-subtitle">Jumpstart: Historic Horizons</p>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (11)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Squirrel+Sanctuary">Squirrel Sanctuary</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Glimmer+Bairn">Glimmer Bairn</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Mother+Bear">Mother Bear</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Woodland+Champion">Woodland Champion</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Yavimaya+Sapherd">Yavimaya Sapherd</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Scurry+Oak">Scurry Oak</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Trumpeting+Herd">Trumpeting Herd</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Bestial+Menace">Bestial Menace</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Chitterspitter">Chitterspitter</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Skyshroud+Ambush">Skyshroud Ambush</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Overcome">Overcome</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 | Card | Appears | Card | Appears | Card | Appears | Card | Appears |
 | --- | --- | --- | --- | --- | --- | --- | --- |

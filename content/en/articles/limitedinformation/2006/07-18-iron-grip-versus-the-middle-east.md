@@ -2348,7 +2348,85 @@ Doesn't anyone know this spell can cause multiple creatures to perish!?
 
 Here's the final deck:
 
-<table class="deck">&#10;<tbody><tr>&#10;<td></td>&#10;<td></td>&#10;<td></td>&#10;</tr>&#10;<tr>&#10;<td></td>&#10;<td>&#10;<table class="deckcontent">&#10;<tbody><tr>&#10;<td>&#10;<div>Limited Information RGD Draft</div>&#10;<div></div>&#10;</td>&#10;<td><a href="https://web.archive.org/web/20060718000000/http://www.wizards.com/magic/samplehand.asp?x=mtgcom/daily/nw12&amp;decknum=1"><img alt="View a sample hand of this deck" src="https://i.ormos.uk/89/ee/89eebd5ce5d06d74c9ba059ac0595ba3e248212a27cb4e6d0fedc5dfc936cb40.gif"></a></td>&#10;</tr>&#10;<tr>&#10;<td>&#10;<table>&#10;<tbody><tr>&#10;<td colspan="2">&#10;<p>Main Deck</p>&#10;<p>40 cards&#10;                          </p>&#10;</td>&#10;</tr>&#10;<tr>&#10;<td>4 &#10;                            <a>Forest</a><br>1 &#10;                            <a>Gruul Turf</a><br>5 &#10;                            <a>Island</a><br>6 &#10;                            <a>Mountain</a><br><hr>16 lands<br><br><br>1 &#10;                            <a>Assault Zeppelid</a><br>1 &#10;                            <a>Bramble Elemental</a><br>1 &#10;                            <a>Cytoplast Root-Kin</a><br>1 &#10;                            <a>Drift of Phantasms</a><br>1 &#10;                            <a>Gelectrode</a><br>1 &#10;                            <a>Goblin Spelunkers</a><br>1 &#10;                            <a>Helium Squirter</a><br>1 &#10;                            <a>Izzet Guildmage</a><br>1 &#10;                            <a>Silhana Starfletcher</a><br>1 &#10;                            <a>Steamcore Weird</a><br>1 &#10;                            <a>Stormscale Anarch</a><br>1 &#10;                            <a>Terraformer</a><br>1 &#10;                            <a>Utvara Scalper</a><br>1 &#10;                            <a>Vedalken Plotter</a><br>1 &#10;                            <a>Viashino Fangtail</a><br><hr>15 creatures</td>&#10;<td>1 &#10;                            <a>Cackling Flames</a><br>1 &#10;                            <a>Compulsive Research</a><br>1 &#10;                            <a>Fists of Ironwood</a><br>1 &#10;                            <a>Ignorant Bliss</a><br>1 &#10;                            <a>Izzet Signet</a><br>1 &#10;                            <a>Mark of Eviction</a><br>2 &#10;                            <a>Ocular Halo</a><br>1 &#10;                            <a>Pyromatics</a><br><hr>9 other spells</td>&#10;</tr>&#10;</tbody></table>&#10;</td>&#10;<td>&#10;<table>&#10;<tbody><tr>&#10;<td>&#10;<p>Sideboard</p>&#10;<p></p>&#10;</td>&#10;</tr>&#10;<tr>&#10;<td>1 &#10;                            <a>Bond of Agony</a><br>1 &#10;                            <a>Coalhauler Swine</a><br>1 &#10;                            <a>Convolute</a><br>1 &#10;                            <a>Crystal Seer</a><br>1 &#10;                            <a>Dogpile</a><br>1 &#10;                            <a>Drowned Rusalka</a><br>1 &#10;                            <a>Fencer's Magemark</a><br>1 &#10;                            <a>Flight of Fancy</a><br>1 &#10;                            <a>Gate Hound</a><br>1 &#10;                            <a>Guardian's Magemark</a><br>1 &#10;                            <a>Incite Hysteria</a><br>1 &#10;                            <a>Infiltrator's Magemark</a><br>1 &#10;                            <a>Leap of Flame</a><br>1 &#10;                            <a>Novijen, Heart of Progress</a><br>1 &#10;                            <a>Stitch in Time</a><br>1 &#10;                            <a>Valor Made Real</a><br>1 &#10;                            <a>Verdant Eidolon</a><br>1 &#10;                            <a>Vesper Ghoul</a><br>1 &#10;                            <a>Vigean Intuition</a><br>1 &#10;                            <a>Wojek Apothecary</a><br><hr>20 sideboard cards</td>&#10;</tr>&#10;</tbody></table>&#10;</td>&#10;</tr>&#10;</tbody></table>&#10;</td>&#10;<td></td>&#10;</tr>&#10;<tr>&#10;<td></td>&#10;<td></td>&#10;<td></td>&#10;</tr>&#10;</tbody></table>
+<section class="archive-deck" data-deck>
+<h2>Limited Information RGD Draft</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (40)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>16 lands</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Forest">Forest</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Gruul+Turf">Gruul Turf</a></li>
+<li data-quantity="5"><span class="archive-deck-quantity">5</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Island">Island</a></li>
+<li data-quantity="6"><span class="archive-deck-quantity">6</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Mountain">Mountain</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>15 creatures</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Assault+Zeppelid">Assault Zeppelid</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Bramble+Elemental">Bramble Elemental</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Cytoplast+Root-Kin">Cytoplast Root-Kin</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Drift+of+Phantasms">Drift of Phantasms</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Gelectrode">Gelectrode</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Goblin+Spelunkers">Goblin Spelunkers</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Helium+Squirter">Helium Squirter</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Izzet+Guildmage">Izzet Guildmage</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Silhana+Starfletcher">Silhana Starfletcher</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Steamcore+Weird">Steamcore Weird</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Stormscale+Anarch">Stormscale Anarch</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Terraformer">Terraformer</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Utvara+Scalper">Utvara Scalper</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Vedalken+Plotter">Vedalken Plotter</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Viashino+Fangtail">Viashino Fangtail</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>9 other spells</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Cackling+Flames">Cackling Flames</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Compulsive+Research">Compulsive Research</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Fists+of+Ironwood">Fists of Ironwood</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Ignorant+Bliss">Ignorant Bliss</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Izzet+Signet">Izzet Signet</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Mark+of+Eviction">Mark of Eviction</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Ocular+Halo">Ocular Halo</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Pyromatics">Pyromatics</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (20)</h3>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Bond+of+Agony">Bond of Agony</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Coalhauler+Swine">Coalhauler Swine</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Convolute">Convolute</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Crystal+Seer">Crystal Seer</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Dogpile">Dogpile</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Drowned+Rusalka">Drowned Rusalka</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Fencer%27s+Magemark">Fencer's Magemark</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Flight+of+Fancy">Flight of Fancy</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Gate+Hound">Gate Hound</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Guardian%27s+Magemark">Guardian's Magemark</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Incite+Hysteria">Incite Hysteria</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Infiltrator%27s+Magemark">Infiltrator's Magemark</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Leap+of+Flame">Leap of Flame</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Novijen%2C+Heart+of+Progress">Novijen, Heart of Progress</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Stitch+in+Time">Stitch in Time</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Valor+Made+Real">Valor Made Real</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Verdant+Eidolon">Verdant Eidolon</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Vesper+Ghoul">Vesper Ghoul</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Vigean+Intuition">Vigean Intuition</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Wojek+Apothecary">Wojek Apothecary</a></li>
+</ul>
+</div>
+</div>
+</div>
+</section>
 
 Overall, I was disappointed. First of all, there were some mistakes in the draft. Then the packs had the annoying habit of being either full of picks or completely lacking them. The final build is a deck that had some power, some card advantage, some evasion, but not enough in any one category. The mana issues in particular were unfortunate, especially the two double-Green spells in what turned out to be my lightest color. On a good day this deck could win, it just wasn't a build I was excited about. That Drift of Phantasms from way back when turned out to be the right card; I was very happy to have a little early game defense while I tried to put the mana together.
 

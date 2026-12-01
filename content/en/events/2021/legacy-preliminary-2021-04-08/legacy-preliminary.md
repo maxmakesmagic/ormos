@@ -64,593 +64,401 @@ render_recovery:
 
 ## Decklists
 
-#### ACG88 (4-0)
-
-##### Legacy Preliminary #12280421 on 04/07/2021
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (25)
-
-4 [Bloodghast](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBloodghast%5D) 1 [Carrion Feeder](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCarrion%5D+%5BFeeder%5D) 4 [Gravecrawler](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGravecrawler%5D) 4 [Hedron Crab](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHedron%5D+%5BCrab%5D) 4 [Hogaak, Arisen Necropolis](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHogaak,%5D+%5BArisen%5D+%5BNecropolis%5D) 4 [Stitcher's Supplier](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStitcher%5D+%5BSupplier%5D) 4 [Vengevine](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVengevine%5D) 
-
-##### Sorcery (8)
-
-4 [Cabal Therapy](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCabal%5D+%5BTherapy%5D) 4 [Careful Study](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCareful%5D+%5BStudy%5D) 
-
-##### Artifact (4)
-
-4 [Altar of Dementia](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAltar%5D+%5Bof%5D+%5BDementia%5D) 
-
-##### Enchantment (4)
-
-4 [Bridge from Below](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBridge%5D+%5Bfrom%5D+%5BBelow%5D) 
-
-##### Land (19)
-
-3 [Bayou](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBayou%5D) 1 [Dryad Arbor](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDryad%5D+%5BArbor%5D) 3 [Misty Rainforest](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMisty%5D+%5BRainforest%5D) 4 [Polluted Delta](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPolluted%5D+%5BDelta%5D) 1 [Swamp](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 3 [Underground Sea](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUnderground%5D+%5BSea%5D) 4 [Verdant Catacombs](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVerdant%5D+%5BCatacombs%5D) 
-
-60 Cards 
-
-##### Sideboard (15)
-
-2 [Abrupt Decay](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAbrupt%5D+%5BDecay%5D) 2 [Assassin's Trophy](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAssassin%5D+%5BTrophy%5D) 4 [Force of Vigor](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForce%5D+%5Bof%5D+%5BVigor%5D) 4 [Leyline of the Void](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLeyline%5D+%5Bof%5D+%5Bthe%5D+%5BVoid%5D) 3 [Thoughtseize](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThoughtseize%5D) 
-
-##### Blue (8)
-
-4 [Hedron Crab](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHedron%5D+%5BCrab%5D) 4 [Careful Study](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCareful%5D+%5BStudy%5D) 
-
-##### Black (28)
-
-4 [Bloodghast](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBloodghast%5D) 1 [Carrion Feeder](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCarrion%5D+%5BFeeder%5D) 4 [Gravecrawler](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGravecrawler%5D) 4 [Stitcher's Supplier](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStitcher%5D+%5BSupplier%5D) 4 [Bridge from Below](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBridge%5D+%5Bfrom%5D+%5BBelow%5D) 4 [Cabal Therapy](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCabal%5D+%5BTherapy%5D) 4 [Leyline of the Void](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLeyline%5D+%5Bof%5D+%5Bthe%5D+%5BVoid%5D) 3 [Thoughtseize](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThoughtseize%5D) 
-
-##### Green (9)
-
-1 [Dryad Arbor](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDryad%5D+%5BArbor%5D) 4 [Vengevine](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVengevine%5D) 4 [Force of Vigor](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForce%5D+%5Bof%5D+%5BVigor%5D) 
-
-##### Multi colored (8)
-
-4 [Hogaak, Arisen Necropolis](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHogaak,%5D+%5BArisen%5D+%5BNecropolis%5D) 2 [Abrupt Decay](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAbrupt%5D+%5BDecay%5D) 2 [Assassin's Trophy](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAssassin%5D+%5BTrophy%5D) 
-
-##### Colorless (22)
-
-3 [Bayou](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBayou%5D) 3 [Misty Rainforest](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMisty%5D+%5BRainforest%5D) 4 [Polluted Delta](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPolluted%5D+%5BDelta%5D) 1 [Swamp](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 3 [Underground Sea](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUnderground%5D+%5BSea%5D) 4 [Verdant Catacombs](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVerdant%5D+%5BCatacombs%5D) 4 [Altar of Dementia](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAltar%5D+%5Bof%5D+%5BDementia%5D) 
-
-75 Cards 
-
-##### 1 (24)
-
-1 [Carrion Feeder](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCarrion%5D+%5BFeeder%5D) 4 [Gravecrawler](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGravecrawler%5D) 4 [Hedron Crab](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHedron%5D+%5BCrab%5D) 4 [Stitcher's Supplier](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStitcher%5D+%5BSupplier%5D) 4 [Cabal Therapy](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCabal%5D+%5BTherapy%5D) 4 [Careful Study](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCareful%5D+%5BStudy%5D) 3 [Thoughtseize](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThoughtseize%5D) 
-
-##### 2 (12)
-
-4 [Bloodghast](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBloodghast%5D) 4 [Altar of Dementia](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAltar%5D+%5Bof%5D+%5BDementia%5D) 2 [Abrupt Decay](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAbrupt%5D+%5BDecay%5D) 2 [Assassin's Trophy](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAssassin%5D+%5BTrophy%5D) 
-
-##### 3 (4)
-
-4 [Bridge from Below](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBridge%5D+%5Bfrom%5D+%5BBelow%5D) 
-
-##### 4 (12)
-
-4 [Vengevine](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVengevine%5D) 4 [Force of Vigor](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForce%5D+%5Bof%5D+%5BVigor%5D) 4 [Leyline of the Void](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLeyline%5D+%5Bof%5D+%5Bthe%5D+%5BVoid%5D) 
-
-##### 7 (4)
-
-4 [Hogaak, Arisen Necropolis](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHogaak,%5D+%5BArisen%5D+%5BNecropolis%5D) 
-
-56 Cards 
-
-##### Common (14)
-
-1 [Swamp](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 4 [Careful Study](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCareful%5D+%5BStudy%5D) 2 [Abrupt Decay](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAbrupt%5D+%5BDecay%5D) 4 [Leyline of the Void](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLeyline%5D+%5Bof%5D+%5Bthe%5D+%5BVoid%5D) 3 [Thoughtseize](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThoughtseize%5D) 
-
-##### Uncommon (13)
-
-1 [Carrion Feeder](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCarrion%5D+%5BFeeder%5D) 4 [Hedron Crab](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHedron%5D+%5BCrab%5D) 4 [Stitcher's Supplier](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStitcher%5D+%5BSupplier%5D) 4 [Cabal Therapy](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCabal%5D+%5BTherapy%5D) 
-
-##### Rare (40)
-
-3 [Bayou](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBayou%5D) 1 [Dryad Arbor](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDryad%5D+%5BArbor%5D) 3 [Misty Rainforest](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMisty%5D+%5BRainforest%5D) 3 [Underground Sea](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUnderground%5D+%5BSea%5D) 4 [Verdant Catacombs](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVerdant%5D+%5BCatacombs%5D) 4 [Bloodghast](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBloodghast%5D) 4 [Gravecrawler](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGravecrawler%5D) 4 [Hogaak, Arisen Necropolis](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHogaak,%5D+%5BArisen%5D+%5BNecropolis%5D) 4 [Altar of Dementia](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAltar%5D+%5Bof%5D+%5BDementia%5D) 4 [Bridge from Below](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBridge%5D+%5Bfrom%5D+%5BBelow%5D) 2 [Assassin's Trophy](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAssassin%5D+%5BTrophy%5D) 4 [Force of Vigor](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForce%5D+%5Bof%5D+%5BVigor%5D) 
-
-##### Mythic (8)
-
-4 [Polluted Delta](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPolluted%5D+%5BDelta%5D) 4 [Vengevine](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVengevine%5D) 
-
-75 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Bayou)
-
-[Deal Another Hand](https://web.archive.org/web/20210408000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Bloodghast)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Vengevine)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Bayou)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Gravecrawler)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Underground+Sea)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Underground+Sea)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Verdant+Catacombs)
-
-a:23:{i:0;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:5:"Bayou";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Dryad Arbor";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Misty Rainforest";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Polluted Delta";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:5:"Swamp";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Underground Sea";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Verdant Catacombs";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Bloodghast";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Carrion Feeder";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Gravecrawler";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Hedron Crab";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:25:"Hogaak, Arisen Necropolis";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Stitcher's Supplier";s:22:"field\_card\_image\_front";a:0:{}}}i:13;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Vengevine";s:22:"field\_card\_image\_front";a:0:{}}}i:14;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Altar of Dementia";s:22:"field\_card\_image\_front";a:0:{}}}i:15;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Bridge from Below";s:22:"field\_card\_image\_front";a:0:{}}}i:16;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Cabal Therapy";s:22:"field\_card\_image\_front";a:0:{}}}i:17;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Careful Study";s:22:"field\_card\_image\_front";a:0:{}}}i:18;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Abrupt Decay";s:22:"field\_card\_image\_front";a:0:{}}}i:19;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Assassin's Trophy";s:22:"field\_card\_image\_front";a:0:{}}}i:20;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Force of Vigor";s:22:"field\_card\_image\_front";a:0:{}}}i:21;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Leyline of the Void";s:22:"field\_card\_image\_front";a:0:{}}}i:22;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Thoughtseize";s:22:"field\_card\_image\_front";a:0:{}}}} 
-
-#### Beenew (3-1)
-
-##### Legacy Preliminary #12280421 on 04/07/2021
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (12)
-
-1 [Bonecrusher Giant](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBonecrusher%5D+%5BGiant%5D) 1 [Brazen Borrower](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrazen%5D+%5BBorrower%5D) 4 [Delver of Secrets](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDelver%5D+%5Bof%5D+%5BSecrets%5D) 3 [Tarmogoyf](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTarmogoyf%5D) 3 [Uro, Titan of Nature's Wrath](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUro,%5D+%5BTitan%5D+%5Bof%5D+%5BNature%5D+%5BWrath%5D) 
-
-##### Sorcery (4)
-
-4 [Ponder](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPonder%5D) 
-
-##### Instant (21)
-
-2 [Abrade](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAbrade%5D) 4 [Brainstorm](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrainstorm%5D) 4 [Daze](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDaze%5D) 1 [Dead // Gone](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDead%5D+%5B&%5D+%5BGone%5D) 2 [Force of Negation](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForce%5D+%5Bof%5D+%5BNegation%5D) 4 [Force of Will](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForce%5D+%5Bof%5D+%5BWill%5D) 4 [Lightning Bolt](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLightning%5D+%5BBolt%5D) 
-
-##### Enchantment (3)
-
-3 [Sylvan Library](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSylvan%5D+%5BLibrary%5D) 
-
-##### Land (20)
-
-3 [Misty Rainforest](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMisty%5D+%5BRainforest%5D) 3 [Scalding Tarn](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScalding%5D+%5BTarn%5D) 1 [Taiga](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTaiga%5D) 3 [Tropical Island](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTropical%5D+%5BIsland%5D) 3 [Volcanic Island](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVolcanic%5D+%5BIsland%5D) 4 [Wasteland](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWasteland%5D) 3 [Wooded Foothills](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWooded%5D+%5BFoothills%5D) 
-
-60 Cards 
-
-##### Sideboard (15)
-
-1 [Engineered Explosives](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEngineered%5D+%5BExplosives%5D) 1 [Force of Vigor](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForce%5D+%5Bof%5D+%5BVigor%5D) 2 [Klothys, God of Destiny](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKlothys,%5D+%5BGod%5D+%5Bof%5D+%5BDestiny%5D) 2 [Pyroblast](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPyroblast%5D) 1 [Red Elemental Blast](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRed%5D+%5BElemental%5D+%5BBlast%5D) 1 [Return to Nature](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReturn%5D+%5Bto%5D+%5BNature%5D) 1 [Rough // Tumble](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRough%5D+%5B&%5D+%5BTumble%5D) 2 [Submerge](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSubmerge%5D) 2 [Surgical Extraction](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSurgical%5D+%5BExtraction%5D) 2 [Veil of Summer](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVeil%5D+%5Bof%5D+%5BSummer%5D) 
-
-##### Blue (25)
-
-1 [Brazen Borrower](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrazen%5D+%5BBorrower%5D) 4 [Delver of Secrets](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDelver%5D+%5Bof%5D+%5BSecrets%5D) 4 [Brainstorm](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrainstorm%5D) 4 [Daze](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDaze%5D) 2 [Force of Negation](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForce%5D+%5Bof%5D+%5BNegation%5D) 4 [Force of Will](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForce%5D+%5Bof%5D+%5BWill%5D) 4 [Ponder](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPonder%5D) 2 [Submerge](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSubmerge%5D) 
-
-##### Black (2)
-
-2 [Surgical Extraction](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSurgical%5D+%5BExtraction%5D) 
-
-##### Red (12)
-
-1 [Bonecrusher Giant](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBonecrusher%5D+%5BGiant%5D) 2 [Abrade](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAbrade%5D) 1 [Dead // Gone](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDead%5D+%5B&%5D+%5BGone%5D) 4 [Lightning Bolt](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLightning%5D+%5BBolt%5D) 2 [Pyroblast](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPyroblast%5D) 1 [Red Elemental Blast](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRed%5D+%5BElemental%5D+%5BBlast%5D) 1 [Rough // Tumble](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRough%5D+%5B&%5D+%5BTumble%5D) 
-
-##### Green (10)
-
-3 [Tarmogoyf](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTarmogoyf%5D) 3 [Sylvan Library](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSylvan%5D+%5BLibrary%5D) 1 [Force of Vigor](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForce%5D+%5Bof%5D+%5BVigor%5D) 1 [Return to Nature](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReturn%5D+%5Bto%5D+%5BNature%5D) 2 [Veil of Summer](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVeil%5D+%5Bof%5D+%5BSummer%5D) 
-
-##### Multi colored (5)
-
-3 [Uro, Titan of Nature's Wrath](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUro,%5D+%5BTitan%5D+%5Bof%5D+%5BNature%5D+%5BWrath%5D) 2 [Klothys, God of Destiny](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKlothys,%5D+%5BGod%5D+%5Bof%5D+%5BDestiny%5D) 
-
-##### Colorless (21)
-
-3 [Misty Rainforest](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMisty%5D+%5BRainforest%5D) 3 [Scalding Tarn](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScalding%5D+%5BTarn%5D) 1 [Taiga](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTaiga%5D) 3 [Tropical Island](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTropical%5D+%5BIsland%5D) 3 [Volcanic Island](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVolcanic%5D+%5BIsland%5D) 4 [Wasteland](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWasteland%5D) 3 [Wooded Foothills](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWooded%5D+%5BFoothills%5D) 1 [Engineered Explosives](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEngineered%5D+%5BExplosives%5D) 
-
-75 Cards 
-
-##### 1 (23)
-
-4 [Delver of Secrets](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDelver%5D+%5Bof%5D+%5BSecrets%5D) 4 [Brainstorm](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrainstorm%5D) 4 [Lightning Bolt](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLightning%5D+%5BBolt%5D) 4 [Ponder](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPonder%5D) 2 [Pyroblast](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPyroblast%5D) 1 [Red Elemental Blast](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRed%5D+%5BElemental%5D+%5BBlast%5D) 2 [Surgical Extraction](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSurgical%5D+%5BExtraction%5D) 2 [Veil of Summer](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVeil%5D+%5Bof%5D+%5BSummer%5D) 
-
-##### 2 (13)
-
-3 [Tarmogoyf](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTarmogoyf%5D) 2 [Abrade](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAbrade%5D) 4 [Daze](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDaze%5D) 3 [Sylvan Library](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSylvan%5D+%5BLibrary%5D) 1 [Return to Nature](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReturn%5D+%5Bto%5D+%5BNature%5D) 
-
-##### 3 (10)
-
-1 [Bonecrusher Giant](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBonecrusher%5D+%5BGiant%5D) 1 [Brazen Borrower](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrazen%5D+%5BBorrower%5D) 3 [Uro, Titan of Nature's Wrath](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUro,%5D+%5BTitan%5D+%5Bof%5D+%5BNature%5D+%5BWrath%5D) 1 [Dead // Gone](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDead%5D+%5B&%5D+%5BGone%5D) 2 [Force of Negation](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForce%5D+%5Bof%5D+%5BNegation%5D) 2 [Klothys, God of Destiny](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKlothys,%5D+%5BGod%5D+%5Bof%5D+%5BDestiny%5D) 
-
-##### 4 (1)
-
-1 [Force of Vigor](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForce%5D+%5Bof%5D+%5BVigor%5D) 
-
-##### 5 (6)
-
-4 [Force of Will](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForce%5D+%5Bof%5D+%5BWill%5D) 2 [Submerge](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSubmerge%5D) 
-
-##### 6 (1)
-
-1 [Rough // Tumble](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRough%5D+%5B&%5D+%5BTumble%5D) 
-
-54 Cards 
-
-##### Common (20)
-
-4 [Brainstorm](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrainstorm%5D) 4 [Daze](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDaze%5D) 1 [Dead // Gone](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDead%5D+%5B&%5D+%5BGone%5D) 4 [Force of Will](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForce%5D+%5Bof%5D+%5BWill%5D) 4 [Ponder](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPonder%5D) 2 [Pyroblast](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPyroblast%5D) 1 [Return to Nature](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReturn%5D+%5Bto%5D+%5BNature%5D) 
-
-##### Uncommon (12)
-
-4 [Delver of Secrets](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDelver%5D+%5Bof%5D+%5BSecrets%5D) 2 [Abrade](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAbrade%5D) 1 [Red Elemental Blast](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRed%5D+%5BElemental%5D+%5BBlast%5D) 1 [Rough // Tumble](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRough%5D+%5B&%5D+%5BTumble%5D) 2 [Submerge](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSubmerge%5D) 2 [Veil of Summer](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVeil%5D+%5Bof%5D+%5BSummer%5D) 
-
-##### Rare (27)
-
-3 [Misty Rainforest](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMisty%5D+%5BRainforest%5D) 3 [Scalding Tarn](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScalding%5D+%5BTarn%5D) 1 [Taiga](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTaiga%5D) 3 [Tropical Island](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTropical%5D+%5BIsland%5D) 3 [Volcanic Island](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVolcanic%5D+%5BIsland%5D) 1 [Bonecrusher Giant](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBonecrusher%5D+%5BGiant%5D) 2 [Force of Negation](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForce%5D+%5Bof%5D+%5BNegation%5D) 4 [Lightning Bolt](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLightning%5D+%5BBolt%5D) 3 [Sylvan Library](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSylvan%5D+%5BLibrary%5D) 1 [Engineered Explosives](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEngineered%5D+%5BExplosives%5D) 1 [Force of Vigor](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForce%5D+%5Bof%5D+%5BVigor%5D) 2 [Surgical Extraction](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSurgical%5D+%5BExtraction%5D) 
-
-##### Mythic (16)
-
-4 [Wasteland](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWasteland%5D) 3 [Wooded Foothills](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWooded%5D+%5BFoothills%5D) 1 [Brazen Borrower](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrazen%5D+%5BBorrower%5D) 3 [Tarmogoyf](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTarmogoyf%5D) 3 [Uro, Titan of Nature's Wrath](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUro,%5D+%5BTitan%5D+%5Bof%5D+%5BNature%5D+%5BWrath%5D) 2 [Klothys, God of Destiny](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKlothys,%5D+%5BGod%5D+%5Bof%5D+%5BDestiny%5D) 
-
-75 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Misty+Rainforest)
-
-[Deal Another Hand](https://web.archive.org/web/20210408000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Daze)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Force+of+Will)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Delver+of+Secrets)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Scalding+Tarn)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Delver+of+Secrets)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Ponder)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Wooded+Foothills)
-
-a:31:{i:0;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Misty Rainforest";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Scalding Tarn";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:5:"Taiga";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Tropical Island";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Volcanic Island";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Wasteland";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Wooded Foothills";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Bonecrusher Giant";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Brazen Borrower";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Delver of Secrets";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Tarmogoyf";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:28:"Uro, Titan of Nature's Wrath";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Abrade";s:22:"field\_card\_image\_front";a:0:{}}}i:13;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Brainstorm";s:22:"field\_card\_image\_front";a:0:{}}}i:14;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:4:"Daze";s:22:"field\_card\_image\_front";a:0:{}}}i:15;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Dead // Gone";s:22:"field\_card\_image\_front";a:0:{}}}i:16;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Force of Negation";s:22:"field\_card\_image\_front";a:0:{}}}i:17;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Force of Will";s:22:"field\_card\_image\_front";a:0:{}}}i:18;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Lightning Bolt";s:22:"field\_card\_image\_front";a:0:{}}}i:19;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Ponder";s:22:"field\_card\_image\_front";a:0:{}}}i:20;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Sylvan Library";s:22:"field\_card\_image\_front";a:0:{}}}i:21;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:21:"Engineered Explosives";s:22:"field\_card\_image\_front";a:0:{}}}i:22;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Force of Vigor";s:22:"field\_card\_image\_front";a:0:{}}}i:23;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:23:"Klothys, God of Destiny";s:22:"field\_card\_image\_front";a:0:{}}}i:24;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Pyroblast";s:22:"field\_card\_image\_front";a:0:{}}}i:25;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Red Elemental Blast";s:22:"field\_card\_image\_front";a:0:{}}}i:26;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Return to Nature";s:22:"field\_card\_image\_front";a:0:{}}}i:27;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Rough // Tumble";s:22:"field\_card\_image\_front";a:0:{}}}i:28;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Submerge";s:22:"field\_card\_image\_front";a:0:{}}}i:29;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Surgical Extraction";s:22:"field\_card\_image\_front";a:0:{}}}i:30;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Veil of Summer";s:22:"field\_card\_image\_front";a:0:{}}}} 
-
-#### audio336 (3-1)
-
-##### Legacy Preliminary #12280421 on 04/07/2021
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (16)
-
-1 [Brazen Borrower](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrazen%5D+%5BBorrower%5D) 2 [Changeling Outcast](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChangeling%5D+%5BOutcast%5D) 4 [Ingenious Infiltrator](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIngenious%5D+%5BInfiltrator%5D) 4 [Ornithopter](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOrnithopter%5D) 2 [Snapcaster Mage](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSnapcaster%5D+%5BMage%5D) 3 [Yuriko, the Tiger's Shadow](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BYuriko,%5D+%5Bthe%5D+%5BTiger%5D+%5BShadow%5D) 
-
-##### Sorcery (6)
-
-2 [Hymn to Tourach](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHymn%5D+%5Bto%5D+%5BTourach%5D) 4 [Ponder](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPonder%5D) 
-
-##### Instant (15)
-
-4 [Brainstorm](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrainstorm%5D) 1 [Cling to Dust](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCling%5D+%5Bto%5D+%5BDust%5D) 2 [Fatal Push](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFatal%5D+%5BPush%5D) 1 [Force of Negation](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForce%5D+%5Bof%5D+%5BNegation%5D) 4 [Force of Will](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForce%5D+%5Bof%5D+%5BWill%5D) 1 [Kolaghan's Command](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKolaghan%5D+%5BCommand%5D) 2 [Lightning Bolt](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLightning%5D+%5BBolt%5D) 
-
-##### Artifact (4)
-
-4 [Retrofitter Foundry](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRetrofitter%5D+%5BFoundry%5D) 
-
-##### Land (19)
-
-1 [Badlands](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBadlands%5D) 3 [Bloodstained Mire](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBloodstained%5D+%5BMire%5D) 2 [Island](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 4 [Polluted Delta](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPolluted%5D+%5BDelta%5D) 3 [Scalding Tarn](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScalding%5D+%5BTarn%5D) 2 [Swamp](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 2 [Underground Sea](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUnderground%5D+%5BSea%5D) 2 [Volcanic Island](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVolcanic%5D+%5BIsland%5D) 
-
-60 Cards 
-
-##### Sideboard (15)
-
-1 [Abrade](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAbrade%5D) 2 [Blood Moon](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlood%5D+%5BMoon%5D) 1 [Liliana's Triumph](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLiliana%5D+%5BTriumph%5D) 1 [Narset, Parter of Veils](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNarset,%5D+%5BParter%5D+%5Bof%5D+%5BVeils%5D) 2 [Nihil Spellbomb](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNihil%5D+%5BSpellbomb%5D) 2 [Plague Engineer](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlague%5D+%5BEngineer%5D) 2 [Pyroblast](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPyroblast%5D) 1 [Red Elemental Blast](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRed%5D+%5BElemental%5D+%5BBlast%5D) 1 [Surgical Extraction](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSurgical%5D+%5BExtraction%5D) 2 [Thoughtseize](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThoughtseize%5D) 
-
-##### Blue (17)
-
-1 [Brazen Borrower](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrazen%5D+%5BBorrower%5D) 2 [Snapcaster Mage](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSnapcaster%5D+%5BMage%5D) 4 [Brainstorm](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrainstorm%5D) 1 [Force of Negation](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForce%5D+%5Bof%5D+%5BNegation%5D) 4 [Force of Will](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForce%5D+%5Bof%5D+%5BWill%5D) 4 [Ponder](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPonder%5D) 1 [Narset, Parter of Veils](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNarset,%5D+%5BParter%5D+%5Bof%5D+%5BVeils%5D) 
-
-##### Black (13)
-
-2 [Changeling Outcast](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChangeling%5D+%5BOutcast%5D) 1 [Cling to Dust](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCling%5D+%5Bto%5D+%5BDust%5D) 2 [Fatal Push](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFatal%5D+%5BPush%5D) 2 [Hymn to Tourach](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHymn%5D+%5Bto%5D+%5BTourach%5D) 1 [Liliana's Triumph](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLiliana%5D+%5BTriumph%5D) 2 [Plague Engineer](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlague%5D+%5BEngineer%5D) 1 [Surgical Extraction](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSurgical%5D+%5BExtraction%5D) 2 [Thoughtseize](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThoughtseize%5D) 
-
-##### Red (8)
-
-2 [Lightning Bolt](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLightning%5D+%5BBolt%5D) 1 [Abrade](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAbrade%5D) 2 [Blood Moon](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlood%5D+%5BMoon%5D) 2 [Pyroblast](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPyroblast%5D) 1 [Red Elemental Blast](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRed%5D+%5BElemental%5D+%5BBlast%5D) 
-
-##### Multi colored (8)
-
-4 [Ingenious Infiltrator](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIngenious%5D+%5BInfiltrator%5D) 3 [Yuriko, the Tiger's Shadow](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BYuriko,%5D+%5Bthe%5D+%5BTiger%5D+%5BShadow%5D) 1 [Kolaghan's Command](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKolaghan%5D+%5BCommand%5D) 
-
-##### Colorless (29)
-
-1 [Badlands](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBadlands%5D) 3 [Bloodstained Mire](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBloodstained%5D+%5BMire%5D) 2 [Island](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 4 [Polluted Delta](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPolluted%5D+%5BDelta%5D) 3 [Scalding Tarn](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScalding%5D+%5BTarn%5D) 2 [Swamp](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 2 [Underground Sea](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUnderground%5D+%5BSea%5D) 2 [Volcanic Island](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVolcanic%5D+%5BIsland%5D) 4 [Ornithopter](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOrnithopter%5D) 4 [Retrofitter Foundry](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRetrofitter%5D+%5BFoundry%5D) 2 [Nihil Spellbomb](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNihil%5D+%5BSpellbomb%5D) 
-
-75 Cards 
-
-##### 1 (27)
-
-2 [Changeling Outcast](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChangeling%5D+%5BOutcast%5D) 4 [Brainstorm](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrainstorm%5D) 1 [Cling to Dust](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCling%5D+%5Bto%5D+%5BDust%5D) 2 [Fatal Push](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFatal%5D+%5BPush%5D) 2 [Lightning Bolt](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLightning%5D+%5BBolt%5D) 4 [Ponder](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPonder%5D) 4 [Retrofitter Foundry](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRetrofitter%5D+%5BFoundry%5D) 2 [Nihil Spellbomb](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNihil%5D+%5BSpellbomb%5D) 2 [Pyroblast](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPyroblast%5D) 1 [Red Elemental Blast](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRed%5D+%5BElemental%5D+%5BBlast%5D) 1 [Surgical Extraction](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSurgical%5D+%5BExtraction%5D) 2 [Thoughtseize](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThoughtseize%5D) 
-
-##### 2 (6)
-
-2 [Snapcaster Mage](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSnapcaster%5D+%5BMage%5D) 2 [Hymn to Tourach](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHymn%5D+%5Bto%5D+%5BTourach%5D) 1 [Abrade](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAbrade%5D) 1 [Liliana's Triumph](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLiliana%5D+%5BTriumph%5D) 
-
-##### 3 (11)
-
-1 [Brazen Borrower](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrazen%5D+%5BBorrower%5D) 3 [Yuriko, the Tiger's Shadow](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BYuriko,%5D+%5Bthe%5D+%5BTiger%5D+%5BShadow%5D) 1 [Force of Negation](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForce%5D+%5Bof%5D+%5BNegation%5D) 1 [Kolaghan's Command](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKolaghan%5D+%5BCommand%5D) 2 [Blood Moon](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlood%5D+%5BMoon%5D) 1 [Narset, Parter of Veils](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNarset,%5D+%5BParter%5D+%5Bof%5D+%5BVeils%5D) 2 [Plague Engineer](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlague%5D+%5BEngineer%5D) 
-
-##### 4 (4)
-
-4 [Ingenious Infiltrator](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIngenious%5D+%5BInfiltrator%5D) 
-
-##### 5 (4)
-
-4 [Force of Will](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForce%5D+%5Bof%5D+%5BWill%5D) 
-
-52 Cards 
-
-##### Common (25)
-
-2 [Island](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 2 [Swamp](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 2 [Changeling Outcast](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChangeling%5D+%5BOutcast%5D) 4 [Brainstorm](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrainstorm%5D) 4 [Force of Will](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForce%5D+%5Bof%5D+%5BWill%5D) 4 [Ponder](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPonder%5D) 1 [Liliana's Triumph](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLiliana%5D+%5BTriumph%5D) 2 [Nihil Spellbomb](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNihil%5D+%5BSpellbomb%5D) 2 [Pyroblast](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPyroblast%5D) 2 [Thoughtseize](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThoughtseize%5D) 
-
-##### Uncommon (14)
-
-4 [Ingenious Infiltrator](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIngenious%5D+%5BInfiltrator%5D) 4 [Ornithopter](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOrnithopter%5D) 1 [Cling to Dust](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCling%5D+%5Bto%5D+%5BDust%5D) 2 [Hymn to Tourach](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHymn%5D+%5Bto%5D+%5BTourach%5D) 1 [Abrade](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAbrade%5D) 1 [Narset, Parter of Veils](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNarset,%5D+%5BParter%5D+%5Bof%5D+%5BVeils%5D) 1 [Red Elemental Blast](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRed%5D+%5BElemental%5D+%5BBlast%5D) 
-
-##### Rare (25)
-
-1 [Badlands](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBadlands%5D) 3 [Scalding Tarn](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScalding%5D+%5BTarn%5D) 2 [Underground Sea](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUnderground%5D+%5BSea%5D) 2 [Volcanic Island](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVolcanic%5D+%5BIsland%5D) 2 [Snapcaster Mage](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSnapcaster%5D+%5BMage%5D) 2 [Fatal Push](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFatal%5D+%5BPush%5D) 1 [Force of Negation](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForce%5D+%5Bof%5D+%5BNegation%5D) 1 [Kolaghan's Command](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKolaghan%5D+%5BCommand%5D) 2 [Lightning Bolt](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLightning%5D+%5BBolt%5D) 4 [Retrofitter Foundry](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRetrofitter%5D+%5BFoundry%5D) 2 [Blood Moon](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlood%5D+%5BMoon%5D) 2 [Plague Engineer](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlague%5D+%5BEngineer%5D) 1 [Surgical Extraction](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSurgical%5D+%5BExtraction%5D) 
-
-##### Mythic (11)
-
-3 [Bloodstained Mire](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBloodstained%5D+%5BMire%5D) 4 [Polluted Delta](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPolluted%5D+%5BDelta%5D) 1 [Brazen Borrower](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrazen%5D+%5BBorrower%5D) 3 [Yuriko, the Tiger's Shadow](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BYuriko,%5D+%5Bthe%5D+%5BTiger%5D+%5BShadow%5D) 
-
-75 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Badlands)
-
-[Deal Another Hand](https://web.archive.org/web/20210408000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Fatal+Push)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Lightning+Bolt)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Cling+to+Dust)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Volcanic+Island)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Bloodstained+Mire)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Brainstorm)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Scalding+Tarn)
-
-a:34:{i:0;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Badlands";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Bloodstained Mire";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Island";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Polluted Delta";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Scalding Tarn";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:5:"Swamp";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Underground Sea";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Volcanic Island";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Brazen Borrower";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Changeling Outcast";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:21:"Ingenious Infiltrator";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Ornithopter";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Snapcaster Mage";s:22:"field\_card\_image\_front";a:0:{}}}i:13;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:26:"Yuriko, the Tiger's Shadow";s:22:"field\_card\_image\_front";a:0:{}}}i:14;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Brainstorm";s:22:"field\_card\_image\_front";a:0:{}}}i:15;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Cling to Dust";s:22:"field\_card\_image\_front";a:0:{}}}i:16;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Fatal Push";s:22:"field\_card\_image\_front";a:0:{}}}i:17;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Force of Negation";s:22:"field\_card\_image\_front";a:0:{}}}i:18;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Force of Will";s:22:"field\_card\_image\_front";a:0:{}}}i:19;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Hymn to Tourach";s:22:"field\_card\_image\_front";a:0:{}}}i:20;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Kolaghan's Command";s:22:"field\_card\_image\_front";a:0:{}}}i:21;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Lightning Bolt";s:22:"field\_card\_image\_front";a:0:{}}}i:22;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Ponder";s:22:"field\_card\_image\_front";a:0:{}}}i:23;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Retrofitter Foundry";s:22:"field\_card\_image\_front";a:0:{}}}i:24;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Abrade";s:22:"field\_card\_image\_front";a:0:{}}}i:25;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Blood Moon";s:22:"field\_card\_image\_front";a:0:{}}}i:26;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Liliana's Triumph";s:22:"field\_card\_image\_front";a:0:{}}}i:27;O:8:"stdClass":3:{s:4:"type";s:12:"planeswalker";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:23:"Narset, Parter of Veils";s:22:"field\_card\_image\_front";a:0:{}}}i:28;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Nihil Spellbomb";s:22:"field\_card\_image\_front";a:0:{}}}i:29;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Plague Engineer";s:22:"field\_card\_image\_front";a:0:{}}}i:30;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Pyroblast";s:22:"field\_card\_image\_front";a:0:{}}}i:31;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Red Elemental Blast";s:22:"field\_card\_image\_front";a:0:{}}}i:32;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Surgical Extraction";s:22:"field\_card\_image\_front";a:0:{}}}i:33;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Thoughtseize";s:22:"field\_card\_image\_front";a:0:{}}}} 
-
-#### howa (3-1)
-
-##### Legacy Preliminary #12280421 on 04/07/2021
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (14)
-
-1 [Brazen Borrower](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrazen%5D+%5BBorrower%5D) 4 [Delver of Secrets](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDelver%5D+%5Bof%5D+%5BSecrets%5D) 2 [Ethereal Forager](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEthereal%5D+%5BForager%5D) 2 [Sprite Dragon](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSprite%5D+%5BDragon%5D) 1 [True-Name Nemesis](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTrue-Name%5D+%5BNemesis%5D) 4 [Young Pyromancer](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BYoung%5D+%5BPyromancer%5D) 
-
-##### Sorcery (5)
-
-1 [Forked Bolt](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForked%5D+%5BBolt%5D) 4 [Ponder](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPonder%5D) 
-
-##### Instant (22)
-
-4 [Brainstorm](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrainstorm%5D) 4 [Daze](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDaze%5D) 1 [Dismember](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDismember%5D) 2 [Force of Negation](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForce%5D+%5Bof%5D+%5BNegation%5D) 4 [Force of Will](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForce%5D+%5Bof%5D+%5BWill%5D) 4 [Lightning Bolt](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLightning%5D+%5BBolt%5D) 3 [Stifle](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStifle%5D) 
-
-##### Land (19)
-
-1 [Flooded Strand](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlooded%5D+%5BStrand%5D) 1 [Misty Rainforest](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMisty%5D+%5BRainforest%5D) 2 [Polluted Delta](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPolluted%5D+%5BDelta%5D) 4 [Scalding Tarn](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScalding%5D+%5BTarn%5D) 1 [Snow-Covered Island](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSnow-Covered%5D+%5BIsland%5D) 1 [Snow-Covered Mountain](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSnow-Covered%5D+%5BMountain%5D) 1 [Tropical Island](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTropical%5D+%5BIsland%5D) 3 [Volcanic Island](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVolcanic%5D+%5BIsland%5D) 4 [Wasteland](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWasteland%5D) 1 [Wooded Foothills](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWooded%5D+%5BFoothills%5D) 
-
-60 Cards 
-
-##### Sideboard (15)
-
-1 [Abrade](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAbrade%5D) 2 [Blazing Volley](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlazing%5D+%5BVolley%5D) 1 [Fall from Favor](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFall%5D+%5Bfrom%5D+%5BFavor%5D) 1 [Flusterstorm](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlusterstorm%5D) 2 [Klothys, God of Destiny](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKlothys,%5D+%5BGod%5D+%5Bof%5D+%5BDestiny%5D) 1 [Null Rod](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNull%5D+%5BRod%5D) 3 [Pyroblast](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPyroblast%5D) 1 [Submerge](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSubmerge%5D) 2 [Surgical Extraction](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSurgical%5D+%5BExtraction%5D) 1 [Sylvan Library](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSylvan%5D+%5BLibrary%5D) 
-
-##### Blue (32)
-
-1 [Brazen Borrower](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrazen%5D+%5BBorrower%5D) 4 [Delver of Secrets](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDelver%5D+%5Bof%5D+%5BSecrets%5D) 2 [Ethereal Forager](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEthereal%5D+%5BForager%5D) 1 [True-Name Nemesis](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTrue-Name%5D+%5BNemesis%5D) 4 [Brainstorm](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrainstorm%5D) 4 [Daze](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDaze%5D) 2 [Force of Negation](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForce%5D+%5Bof%5D+%5BNegation%5D) 4 [Force of Will](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForce%5D+%5Bof%5D+%5BWill%5D) 4 [Ponder](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPonder%5D) 3 [Stifle](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStifle%5D) 1 [Fall from Favor](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFall%5D+%5Bfrom%5D+%5BFavor%5D) 1 [Flusterstorm](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlusterstorm%5D) 1 [Submerge](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSubmerge%5D) 
-
-##### Black (3)
-
-1 [Dismember](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDismember%5D) 2 [Surgical Extraction](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSurgical%5D+%5BExtraction%5D) 
-
-##### Red (15)
-
-4 [Young Pyromancer](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BYoung%5D+%5BPyromancer%5D) 1 [Forked Bolt](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForked%5D+%5BBolt%5D) 4 [Lightning Bolt](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLightning%5D+%5BBolt%5D) 1 [Abrade](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAbrade%5D) 2 [Blazing Volley](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlazing%5D+%5BVolley%5D) 3 [Pyroblast](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPyroblast%5D) 
-
-##### Green (1)
-
-1 [Sylvan Library](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSylvan%5D+%5BLibrary%5D) 
-
-##### Multi colored (4)
-
-2 [Sprite Dragon](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSprite%5D+%5BDragon%5D) 2 [Klothys, God of Destiny](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKlothys,%5D+%5BGod%5D+%5Bof%5D+%5BDestiny%5D) 
-
-##### Colorless (20)
-
-1 [Flooded Strand](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlooded%5D+%5BStrand%5D) 1 [Misty Rainforest](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMisty%5D+%5BRainforest%5D) 2 [Polluted Delta](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPolluted%5D+%5BDelta%5D) 4 [Scalding Tarn](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScalding%5D+%5BTarn%5D) 1 [Snow-Covered Island](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSnow-Covered%5D+%5BIsland%5D) 1 [Snow-Covered Mountain](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSnow-Covered%5D+%5BMountain%5D) 1 [Tropical Island](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTropical%5D+%5BIsland%5D) 3 [Volcanic Island](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVolcanic%5D+%5BIsland%5D) 4 [Wasteland](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWasteland%5D) 1 [Wooded Foothills](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWooded%5D+%5BFoothills%5D) 1 [Null Rod](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNull%5D+%5BRod%5D) 
-
-75 Cards 
-
-##### 1 (28)
-
-4 [Delver of Secrets](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDelver%5D+%5Bof%5D+%5BSecrets%5D) 4 [Brainstorm](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrainstorm%5D) 1 [Forked Bolt](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForked%5D+%5BBolt%5D) 4 [Lightning Bolt](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLightning%5D+%5BBolt%5D) 4 [Ponder](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPonder%5D) 3 [Stifle](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStifle%5D) 2 [Blazing Volley](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlazing%5D+%5BVolley%5D) 1 [Flusterstorm](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlusterstorm%5D) 3 [Pyroblast](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPyroblast%5D) 2 [Surgical Extraction](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSurgical%5D+%5BExtraction%5D) 
-
-##### 2 (13)
-
-2 [Sprite Dragon](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSprite%5D+%5BDragon%5D) 4 [Young Pyromancer](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BYoung%5D+%5BPyromancer%5D) 4 [Daze](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDaze%5D) 1 [Abrade](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAbrade%5D) 1 [Null Rod](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNull%5D+%5BRod%5D) 1 [Sylvan Library](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSylvan%5D+%5BLibrary%5D) 
-
-##### 3 (8)
-
-1 [Brazen Borrower](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrazen%5D+%5BBorrower%5D) 1 [True-Name Nemesis](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTrue-Name%5D+%5BNemesis%5D) 1 [Dismember](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDismember%5D) 2 [Force of Negation](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForce%5D+%5Bof%5D+%5BNegation%5D) 1 [Fall from Favor](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFall%5D+%5Bfrom%5D+%5BFavor%5D) 2 [Klothys, God of Destiny](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKlothys,%5D+%5BGod%5D+%5Bof%5D+%5BDestiny%5D) 
-
-##### 5 (5)
-
-4 [Force of Will](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForce%5D+%5Bof%5D+%5BWill%5D) 1 [Submerge](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSubmerge%5D) 
-
-##### 6 (2)
-
-2 [Ethereal Forager](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEthereal%5D+%5BForager%5D) 
-
-56 Cards 
-
-##### Common (34)
-
-1 [Snow-Covered Island](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSnow-Covered%5D+%5BIsland%5D) 1 [Snow-Covered Mountain](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSnow-Covered%5D+%5BMountain%5D) 1 [True-Name Nemesis](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTrue-Name%5D+%5BNemesis%5D) 4 [Young Pyromancer](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BYoung%5D+%5BPyromancer%5D) 4 [Brainstorm](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrainstorm%5D) 4 [Daze](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDaze%5D) 1 [Dismember](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDismember%5D) 4 [Force of Will](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForce%5D+%5Bof%5D+%5BWill%5D) 1 [Forked Bolt](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForked%5D+%5BBolt%5D) 4 [Ponder](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPonder%5D) 3 [Stifle](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStifle%5D) 2 [Blazing Volley](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlazing%5D+%5BVolley%5D) 1 [Fall from Favor](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFall%5D+%5Bfrom%5D+%5BFavor%5D) 3 [Pyroblast](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPyroblast%5D) 
-
-##### Uncommon (8)
-
-4 [Delver of Secrets](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDelver%5D+%5Bof%5D+%5BSecrets%5D) 2 [Sprite Dragon](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSprite%5D+%5BDragon%5D) 1 [Abrade](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAbrade%5D) 1 [Submerge](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSubmerge%5D) 
-
-##### Rare (22)
-
-1 [Misty Rainforest](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMisty%5D+%5BRainforest%5D) 4 [Scalding Tarn](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScalding%5D+%5BTarn%5D) 1 [Tropical Island](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTropical%5D+%5BIsland%5D) 3 [Volcanic Island](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVolcanic%5D+%5BIsland%5D) 2 [Ethereal Forager](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEthereal%5D+%5BForager%5D) 2 [Force of Negation](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForce%5D+%5Bof%5D+%5BNegation%5D) 4 [Lightning Bolt](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLightning%5D+%5BBolt%5D) 1 [Flusterstorm](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlusterstorm%5D) 1 [Null Rod](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNull%5D+%5BRod%5D) 2 [Surgical Extraction](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSurgical%5D+%5BExtraction%5D) 1 [Sylvan Library](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSylvan%5D+%5BLibrary%5D) 
-
-##### Mythic (11)
-
-1 [Flooded Strand](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlooded%5D+%5BStrand%5D) 2 [Polluted Delta](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPolluted%5D+%5BDelta%5D) 4 [Wasteland](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWasteland%5D) 1 [Wooded Foothills](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWooded%5D+%5BFoothills%5D) 1 [Brazen Borrower](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrazen%5D+%5BBorrower%5D) 2 [Klothys, God of Destiny](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKlothys,%5D+%5BGod%5D+%5Bof%5D+%5BDestiny%5D) 
-
-75 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Flooded+Strand)
-
-[Deal Another Hand](https://web.archive.org/web/20210408000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Daze)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Young+Pyromancer)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Sprite+Dragon)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Force+of+Will)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Wasteland)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Delver+of+Secrets)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Brainstorm)
-
-a:35:{i:0;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Flooded Strand";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Misty Rainforest";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Polluted Delta";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Scalding Tarn";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Snow-Covered Island";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:21:"Snow-Covered Mountain";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Tropical Island";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Volcanic Island";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Wasteland";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Wooded Foothills";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Brazen Borrower";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Delver of Secrets";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Ethereal Forager";s:22:"field\_card\_image\_front";a:0:{}}}i:13;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Sprite Dragon";s:22:"field\_card\_image\_front";a:0:{}}}i:14;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"True-Name Nemesis";s:22:"field\_card\_image\_front";a:0:{}}}i:15;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Young Pyromancer";s:22:"field\_card\_image\_front";a:0:{}}}i:16;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Brainstorm";s:22:"field\_card\_image\_front";a:0:{}}}i:17;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:4:"Daze";s:22:"field\_card\_image\_front";a:0:{}}}i:18;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Dismember";s:22:"field\_card\_image\_front";a:0:{}}}i:19;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Force of Negation";s:22:"field\_card\_image\_front";a:0:{}}}i:20;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Force of Will";s:22:"field\_card\_image\_front";a:0:{}}}i:21;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Forked Bolt";s:22:"field\_card\_image\_front";a:0:{}}}i:22;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Lightning Bolt";s:22:"field\_card\_image\_front";a:0:{}}}i:23;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Ponder";s:22:"field\_card\_image\_front";a:0:{}}}i:24;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Stifle";s:22:"field\_card\_image\_front";a:0:{}}}i:25;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Abrade";s:22:"field\_card\_image\_front";a:0:{}}}i:26;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Blazing Volley";s:22:"field\_card\_image\_front";a:0:{}}}i:27;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Fall from Favor";s:22:"field\_card\_image\_front";a:0:{}}}i:28;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Flusterstorm";s:22:"field\_card\_image\_front";a:0:{}}}i:29;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:23:"Klothys, God of Destiny";s:22:"field\_card\_image\_front";a:0:{}}}i:30;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Null Rod";s:22:"field\_card\_image\_front";a:0:{}}}i:31;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Pyroblast";s:22:"field\_card\_image\_front";a:0:{}}}i:32;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Submerge";s:22:"field\_card\_image\_front";a:0:{}}}i:33;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Surgical Extraction";s:22:"field\_card\_image\_front";a:0:{}}}i:34;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Sylvan Library";s:22:"field\_card\_image\_front";a:0:{}}}} 
-
-#### ZYURYO (3-1)
-
-##### Legacy Preliminary #12280421 on 04/07/2021
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Planeswalker (6)
-
-2 [Jace, the Mind Sculptor](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJace,%5D+%5Bthe%5D+%5BMind%5D+%5BSculptor%5D) 2 [Narset, Parter of Veils](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNarset,%5D+%5BParter%5D+%5Bof%5D+%5BVeils%5D) 2 [Teferi, Time Raveler](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTeferi,%5D+%5BTime%5D+%5BRaveler%5D) 
-
-##### Creature (8)
-
-3 [Ice-Fang Coatl](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIce-Fang%5D+%5BCoatl%5D) 2 [Monastery Mentor](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMonastery%5D+%5BMentor%5D) 3 [Uro, Titan of Nature's Wrath](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUro,%5D+%5BTitan%5D+%5Bof%5D+%5BNature%5D+%5BWrath%5D) 
-
-##### Sorcery (11)
-
-4 [Ponder](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPonder%5D) 2 [Preordain](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPreordain%5D) 1 [Sevinne's Reclamation](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSevinne%5D+%5BReclamation%5D) 4 [Terminus](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTerminus%5D) 
-
-##### Instant (17)
-
-4 [Brainstorm](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrainstorm%5D) 2 [Counterspell](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCounterspell%5D) 2 [Force of Negation](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForce%5D+%5Bof%5D+%5BNegation%5D) 4 [Force of Will](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForce%5D+%5Bof%5D+%5BWill%5D) 1 [Pyroblast](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPyroblast%5D) 4 [Swords to Plowshares](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwords%5D+%5Bto%5D+%5BPlowshares%5D) 
-
-##### Artifact (3)
-
-1 [Engineered Explosives](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEngineered%5D+%5BExplosives%5D) 2 [Prophetic Prism](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BProphetic%5D+%5BPrism%5D) 
-
-##### Enchantment (8)
-
-4 [Abundant Growth](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAbundant%5D+%5BGrowth%5D) 1 [Back to Basics](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBack%5D+%5Bto%5D+%5BBasics%5D) 1 [Carpet of Flowers](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCarpet%5D+%5Bof%5D+%5BFlowers%5D) 2 [Sylvan Library](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSylvan%5D+%5BLibrary%5D) 
-
-##### Land (27)
-
-4 [Flooded Strand](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlooded%5D+%5BStrand%5D) 1 [Karakas](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKarakas%5D) 4 [Misty Rainforest](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMisty%5D+%5BRainforest%5D) 1 [Mystic Sanctuary](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMystic%5D+%5BSanctuary%5D) 3 [Prismatic Vista](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPrismatic%5D+%5BVista%5D) 2 [Scalding Tarn](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScalding%5D+%5BTarn%5D) 2 [Snow-Covered Forest](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSnow-Covered%5D+%5BForest%5D) 5 [Snow-Covered Island](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSnow-Covered%5D+%5BIsland%5D) 1 [Snow-Covered Mountain](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSnow-Covered%5D+%5BMountain%5D) 1 [Snow-Covered Plains](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSnow-Covered%5D+%5BPlains%5D) 1 [Tropical Island](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTropical%5D+%5BIsland%5D) 1 [Tundra](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTundra%5D) 1 [Volcanic Island](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVolcanic%5D+%5BIsland%5D) 
-
-80 Cards 
-
-##### Sideboard (15)
-
-1 [Carpet of Flowers](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCarpet%5D+%5Bof%5D+%5BFlowers%5D) 1 [Pyroblast](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPyroblast%5D) 1 [Ancient Grudge](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAncient%5D+%5BGrudge%5D) 1 [Celestial Purge](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCelestial%5D+%5BPurge%5D) 1 [Flusterstorm](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlusterstorm%5D) 1 [From the Ashes](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFrom%5D+%5Bthe%5D+%5BAshes%5D) 1 [Hullbreacher](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHullbreacher%5D) 1 [Path to Exile](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPath%5D+%5Bto%5D+%5BExile%5D) 1 [Red Elemental Blast](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRed%5D+%5BElemental%5D+%5BBlast%5D) 1 [Return to Nature](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReturn%5D+%5Bto%5D+%5BNature%5D) 2 [Surgical Extraction](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSurgical%5D+%5BExtraction%5D) 2 [Veil of Summer](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVeil%5D+%5Bof%5D+%5BSummer%5D) 1 [Yorion, Sky Nomad](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BYorion,%5D+%5BSky%5D+%5BNomad%5D) 
-
-##### White (13)
-
-2 [Monastery Mentor](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMonastery%5D+%5BMentor%5D) 1 [Sevinne's Reclamation](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSevinne%5D+%5BReclamation%5D) 4 [Swords to Plowshares](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwords%5D+%5Bto%5D+%5BPlowshares%5D) 4 [Terminus](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTerminus%5D) 1 [Celestial Purge](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCelestial%5D+%5BPurge%5D) 1 [Path to Exile](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPath%5D+%5Bto%5D+%5BExile%5D) 
-
-##### Blue (25)
-
-1 [Back to Basics](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBack%5D+%5Bto%5D+%5BBasics%5D) 4 [Brainstorm](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrainstorm%5D) 2 [Counterspell](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCounterspell%5D) 2 [Force of Negation](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForce%5D+%5Bof%5D+%5BNegation%5D) 4 [Force of Will](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForce%5D+%5Bof%5D+%5BWill%5D) 2 [Jace, the Mind Sculptor](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJace,%5D+%5Bthe%5D+%5BMind%5D+%5BSculptor%5D) 2 [Narset, Parter of Veils](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNarset,%5D+%5BParter%5D+%5Bof%5D+%5BVeils%5D) 4 [Ponder](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPonder%5D) 2 [Preordain](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPreordain%5D) 1 [Flusterstorm](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlusterstorm%5D) 1 [Hullbreacher](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHullbreacher%5D) 
-
-##### Black (2)
-
-2 [Surgical Extraction](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSurgical%5D+%5BExtraction%5D) 
-
-##### Red (5)
-
-2 [Pyroblast](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPyroblast%5D) 1 [Ancient Grudge](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAncient%5D+%5BGrudge%5D) 1 [From the Ashes](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFrom%5D+%5Bthe%5D+%5BAshes%5D) 1 [Red Elemental Blast](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRed%5D+%5BElemental%5D+%5BBlast%5D) 
-
-##### Green (11)
-
-4 [Abundant Growth](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAbundant%5D+%5BGrowth%5D) 2 [Carpet of Flowers](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCarpet%5D+%5Bof%5D+%5BFlowers%5D) 2 [Sylvan Library](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSylvan%5D+%5BLibrary%5D) 1 [Return to Nature](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReturn%5D+%5Bto%5D+%5BNature%5D) 2 [Veil of Summer](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVeil%5D+%5Bof%5D+%5BSummer%5D) 
-
-##### Multi colored (9)
-
-3 [Ice-Fang Coatl](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIce-Fang%5D+%5BCoatl%5D) 3 [Uro, Titan of Nature's Wrath](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUro,%5D+%5BTitan%5D+%5Bof%5D+%5BNature%5D+%5BWrath%5D) 2 [Teferi, Time Raveler](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTeferi,%5D+%5BTime%5D+%5BRaveler%5D) 1 [Yorion, Sky Nomad](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BYorion,%5D+%5BSky%5D+%5BNomad%5D) 
-
-##### Colorless (30)
-
-4 [Flooded Strand](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlooded%5D+%5BStrand%5D) 1 [Karakas](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKarakas%5D) 4 [Misty Rainforest](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMisty%5D+%5BRainforest%5D) 1 [Mystic Sanctuary](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMystic%5D+%5BSanctuary%5D) 3 [Prismatic Vista](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPrismatic%5D+%5BVista%5D) 2 [Scalding Tarn](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScalding%5D+%5BTarn%5D) 2 [Snow-Covered Forest](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSnow-Covered%5D+%5BForest%5D) 5 [Snow-Covered Island](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSnow-Covered%5D+%5BIsland%5D) 1 [Snow-Covered Mountain](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSnow-Covered%5D+%5BMountain%5D) 1 [Snow-Covered Plains](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSnow-Covered%5D+%5BPlains%5D) 1 [Tropical Island](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTropical%5D+%5BIsland%5D) 1 [Tundra](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTundra%5D) 1 [Volcanic Island](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVolcanic%5D+%5BIsland%5D) 1 [Engineered Explosives](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEngineered%5D+%5BExplosives%5D) 2 [Prophetic Prism](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BProphetic%5D+%5BPrism%5D) 
-
-95 Cards 
-
-##### 1 (29)
-
-4 [Abundant Growth](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAbundant%5D+%5BGrowth%5D) 4 [Brainstorm](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrainstorm%5D) 2 [Carpet of Flowers](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCarpet%5D+%5Bof%5D+%5BFlowers%5D) 4 [Ponder](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPonder%5D) 2 [Preordain](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPreordain%5D) 2 [Pyroblast](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPyroblast%5D) 4 [Swords to Plowshares](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwords%5D+%5Bto%5D+%5BPlowshares%5D) 1 [Flusterstorm](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlusterstorm%5D) 1 [Path to Exile](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPath%5D+%5Bto%5D+%5BExile%5D) 1 [Red Elemental Blast](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRed%5D+%5BElemental%5D+%5BBlast%5D) 2 [Surgical Extraction](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSurgical%5D+%5BExtraction%5D) 2 [Veil of Summer](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVeil%5D+%5Bof%5D+%5BSummer%5D) 
-
-##### 2 (12)
-
-3 [Ice-Fang Coatl](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIce-Fang%5D+%5BCoatl%5D) 2 [Counterspell](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCounterspell%5D) 2 [Prophetic Prism](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BProphetic%5D+%5BPrism%5D) 2 [Sylvan Library](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSylvan%5D+%5BLibrary%5D) 1 [Ancient Grudge](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAncient%5D+%5BGrudge%5D) 1 [Celestial Purge](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCelestial%5D+%5BPurge%5D) 1 [Return to Nature](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReturn%5D+%5Bto%5D+%5BNature%5D) 
-
-##### 3 (14)
-
-2 [Monastery Mentor](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMonastery%5D+%5BMentor%5D) 3 [Uro, Titan of Nature's Wrath](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUro,%5D+%5BTitan%5D+%5Bof%5D+%5BNature%5D+%5BWrath%5D) 1 [Back to Basics](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBack%5D+%5Bto%5D+%5BBasics%5D) 2 [Force of Negation](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForce%5D+%5Bof%5D+%5BNegation%5D) 2 [Narset, Parter of Veils](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNarset,%5D+%5BParter%5D+%5Bof%5D+%5BVeils%5D) 1 [Sevinne's Reclamation](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSevinne%5D+%5BReclamation%5D) 2 [Teferi, Time Raveler](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTeferi,%5D+%5BTime%5D+%5BRaveler%5D) 1 [Hullbreacher](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHullbreacher%5D) 
-
-##### 4 (3)
-
-2 [Jace, the Mind Sculptor](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJace,%5D+%5Bthe%5D+%5BMind%5D+%5BSculptor%5D) 1 [From the Ashes](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFrom%5D+%5Bthe%5D+%5BAshes%5D) 
-
-##### 5 (5)
-
-4 [Force of Will](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForce%5D+%5Bof%5D+%5BWill%5D) 1 [Yorion, Sky Nomad](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BYorion,%5D+%5BSky%5D+%5BNomad%5D) 
-
-##### 6 (4)
-
-4 [Terminus](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTerminus%5D) 
-
-67 Cards 
-
-##### Common (35)
-
-1 [Mystic Sanctuary](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMystic%5D+%5BSanctuary%5D) 2 [Snow-Covered Forest](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSnow-Covered%5D+%5BForest%5D) 5 [Snow-Covered Island](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSnow-Covered%5D+%5BIsland%5D) 1 [Snow-Covered Mountain](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSnow-Covered%5D+%5BMountain%5D) 1 [Snow-Covered Plains](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSnow-Covered%5D+%5BPlains%5D) 4 [Abundant Growth](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAbundant%5D+%5BGrowth%5D) 4 [Brainstorm](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrainstorm%5D) 4 [Force of Will](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForce%5D+%5Bof%5D+%5BWill%5D) 4 [Ponder](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPonder%5D) 2 [Preordain](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPreordain%5D) 2 [Prophetic Prism](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BProphetic%5D+%5BPrism%5D) 2 [Pyroblast](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPyroblast%5D) 1 [Ancient Grudge](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAncient%5D+%5BGrudge%5D) 1 [Path to Exile](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPath%5D+%5Bto%5D+%5BExile%5D) 1 [Return to Nature](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReturn%5D+%5Bto%5D+%5BNature%5D) 
-
-##### Uncommon (14)
-
-2 [Carpet of Flowers](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCarpet%5D+%5Bof%5D+%5BFlowers%5D) 2 [Counterspell](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCounterspell%5D) 2 [Narset, Parter of Veils](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNarset,%5D+%5BParter%5D+%5Bof%5D+%5BVeils%5D) 4 [Swords to Plowshares](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwords%5D+%5Bto%5D+%5BPlowshares%5D) 1 [Celestial Purge](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCelestial%5D+%5BPurge%5D) 1 [Red Elemental Blast](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRed%5D+%5BElemental%5D+%5BBlast%5D) 2 [Veil of Summer](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVeil%5D+%5Bof%5D+%5BSummer%5D) 
-
-##### Rare (32)
-
-1 [Karakas](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKarakas%5D) 4 [Misty Rainforest](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMisty%5D+%5BRainforest%5D) 2 [Scalding Tarn](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScalding%5D+%5BTarn%5D) 1 [Tropical Island](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTropical%5D+%5BIsland%5D) 1 [Tundra](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTundra%5D) 1 [Volcanic Island](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVolcanic%5D+%5BIsland%5D) 3 [Ice-Fang Coatl](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIce-Fang%5D+%5BCoatl%5D) 1 [Back to Basics](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBack%5D+%5Bto%5D+%5BBasics%5D) 1 [Engineered Explosives](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEngineered%5D+%5BExplosives%5D) 2 [Force of Negation](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForce%5D+%5Bof%5D+%5BNegation%5D) 1 [Sevinne's Reclamation](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSevinne%5D+%5BReclamation%5D) 2 [Sylvan Library](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSylvan%5D+%5BLibrary%5D) 2 [Teferi, Time Raveler](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTeferi,%5D+%5BTime%5D+%5BRaveler%5D) 4 [Terminus](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTerminus%5D) 1 [Flusterstorm](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlusterstorm%5D) 1 [From the Ashes](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFrom%5D+%5Bthe%5D+%5BAshes%5D) 1 [Hullbreacher](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHullbreacher%5D) 2 [Surgical Extraction](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSurgical%5D+%5BExtraction%5D) 1 [Yorion, Sky Nomad](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BYorion,%5D+%5BSky%5D+%5BNomad%5D) 
-
-##### Mythic (14)
-
-4 [Flooded Strand](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlooded%5D+%5BStrand%5D) 3 [Prismatic Vista](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPrismatic%5D+%5BVista%5D) 2 [Monastery Mentor](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMonastery%5D+%5BMentor%5D) 3 [Uro, Titan of Nature's Wrath](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUro,%5D+%5BTitan%5D+%5Bof%5D+%5BNature%5D+%5BWrath%5D) 2 [Jace, the Mind Sculptor](https://web.archive.org/web/20210408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJace,%5D+%5Bthe%5D+%5BMind%5D+%5BSculptor%5D) 
-
-95 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Flooded+Strand)
-
-[Deal Another Hand](https://web.archive.org/web/20210408000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Snow-Covered+Plains)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Monastery+Mentor)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Prismatic+Vista)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Sevinne%27s+Reclamation)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Preordain)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Abundant+Growth)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Scalding+Tarn)
-
-a:46:{i:0;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Flooded Strand";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:7:"Karakas";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Misty Rainforest";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Mystic Sanctuary";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Prismatic Vista";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Scalding Tarn";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Snow-Covered Forest";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"5";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Snow-Covered Island";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:21:"Snow-Covered Mountain";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Snow-Covered Plains";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Tropical Island";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Tundra";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Volcanic Island";s:22:"field\_card\_image\_front";a:0:{}}}i:13;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Ice-Fang Coatl";s:22:"field\_card\_image\_front";a:0:{}}}i:14;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Monastery Mentor";s:22:"field\_card\_image\_front";a:0:{}}}i:15;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:28:"Uro, Titan of Nature's Wrath";s:22:"field\_card\_image\_front";a:0:{}}}i:16;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Abundant Growth";s:22:"field\_card\_image\_front";a:0:{}}}i:17;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Back to Basics";s:22:"field\_card\_image\_front";a:0:{}}}i:18;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Brainstorm";s:22:"field\_card\_image\_front";a:0:{}}}i:19;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Carpet of Flowers";s:22:"field\_card\_image\_front";a:0:{}}}i:20;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Counterspell";s:22:"field\_card\_image\_front";a:0:{}}}i:21;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:21:"Engineered Explosives";s:22:"field\_card\_image\_front";a:0:{}}}i:22;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Force of Negation";s:22:"field\_card\_image\_front";a:0:{}}}i:23;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Force of Will";s:22:"field\_card\_image\_front";a:0:{}}}i:24;O:8:"stdClass":3:{s:4:"type";s:12:"planeswalker";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:23:"Jace, the Mind Sculptor";s:22:"field\_card\_image\_front";a:0:{}}}i:25;O:8:"stdClass":3:{s:4:"type";s:12:"planeswalker";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:23:"Narset, Parter of Veils";s:22:"field\_card\_image\_front";a:0:{}}}i:26;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Ponder";s:22:"field\_card\_image\_front";a:0:{}}}i:27;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Preordain";s:22:"field\_card\_image\_front";a:0:{}}}i:28;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Prophetic Prism";s:22:"field\_card\_image\_front";a:0:{}}}i:29;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Pyroblast";s:22:"field\_card\_image\_front";a:0:{}}}i:30;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:21:"Sevinne's Reclamation";s:22:"field\_card\_image\_front";a:0:{}}}i:31;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Swords to Plowshares";s:22:"field\_card\_image\_front";a:0:{}}}i:32;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Sylvan Library";s:22:"field\_card\_image\_front";a:0:{}}}i:33;O:8:"stdClass":3:{s:4:"type";s:12:"planeswalker";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Teferi, Time Raveler";s:22:"field\_card\_image\_front";a:0:{}}}i:34;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Terminus";s:22:"field\_card\_image\_front";a:0:{}}}i:35;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Ancient Grudge";s:22:"field\_card\_image\_front";a:0:{}}}i:36;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Celestial Purge";s:22:"field\_card\_image\_front";a:0:{}}}i:37;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Flusterstorm";s:22:"field\_card\_image\_front";a:0:{}}}i:38;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"From the Ashes";s:22:"field\_card\_image\_front";a:0:{}}}i:39;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Hullbreacher";s:22:"field\_card\_image\_front";a:0:{}}}i:40;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Path to Exile";s:22:"field\_card\_image\_front";a:0:{}}}i:41;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Red Elemental Blast";s:22:"field\_card\_image\_front";a:0:{}}}i:42;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Return to Nature";s:22:"field\_card\_image\_front";a:0:{}}}i:43;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Surgical Extraction";s:22:"field\_card\_image\_front";a:0:{}}}i:44;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Veil of Summer";s:22:"field\_card\_image\_front";a:0:{}}}i:45;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Yorion, Sky Nomad";s:22:"field\_card\_image\_front";a:0:{}}}} 
+<section class="archive-deck" data-deck id="acg_-">
+<h2>ACG88 (4-0)</h2>
+<p class="archive-deck-subtitle">Legacy Preliminary #12280421 on 04/07/2021</p>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (25)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBloodghast%5D">Bloodghast</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCarrion%5D+%5BFeeder%5D">Carrion Feeder</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGravecrawler%5D">Gravecrawler</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHedron%5D+%5BCrab%5D">Hedron Crab</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHogaak,%5D+%5BArisen%5D+%5BNecropolis%5D">Hogaak, Arisen Necropolis</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStitcher%5D+%5BSupplier%5D">Stitcher's Supplier</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVengevine%5D">Vengevine</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (8)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCabal%5D+%5BTherapy%5D">Cabal Therapy</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCareful%5D+%5BStudy%5D">Careful Study</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAltar%5D+%5Bof%5D+%5BDementia%5D">Altar of Dementia</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBridge%5D+%5Bfrom%5D+%5BBelow%5D">Bridge from Below</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (19)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBayou%5D">Bayou</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDryad%5D+%5BArbor%5D">Dryad Arbor</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMisty%5D+%5BRainforest%5D">Misty Rainforest</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPolluted%5D+%5BDelta%5D">Polluted Delta</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D">Swamp</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUnderground%5D+%5BSea%5D">Underground Sea</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVerdant%5D+%5BCatacombs%5D">Verdant Catacombs</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (15)</h3>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAbrupt%5D+%5BDecay%5D">Abrupt Decay</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAssassin%5D+%5BTrophy%5D">Assassin's Trophy</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForce%5D+%5Bof%5D+%5BVigor%5D">Force of Vigor</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLeyline%5D+%5Bof%5D+%5Bthe%5D+%5BVoid%5D">Leyline of the Void</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThoughtseize%5D">Thoughtseize</a></li>
+</ul>
+</div>
+</div>
+</div>
+</section>
+
+<section class="archive-deck" data-deck id="beenew_-">
+<h2>Beenew (3-1)</h2>
+<p class="archive-deck-subtitle">Legacy Preliminary #12280421 on 04/07/2021</p>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (12)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBonecrusher%5D+%5BGiant%5D">Bonecrusher Giant</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrazen%5D+%5BBorrower%5D">Brazen Borrower</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDelver%5D+%5Bof%5D+%5BSecrets%5D">Delver of Secrets</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTarmogoyf%5D">Tarmogoyf</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUro,%5D+%5BTitan%5D+%5Bof%5D+%5BNature%5D+%5BWrath%5D">Uro, Titan of Nature's Wrath</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPonder%5D">Ponder</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (21)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAbrade%5D">Abrade</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrainstorm%5D">Brainstorm</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDaze%5D">Daze</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDead%5D+%5B&amp;%5D+%5BGone%5D">Dead // Gone</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForce%5D+%5Bof%5D+%5BNegation%5D">Force of Negation</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForce%5D+%5Bof%5D+%5BWill%5D">Force of Will</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLightning%5D+%5BBolt%5D">Lightning Bolt</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (3)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSylvan%5D+%5BLibrary%5D">Sylvan Library</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (20)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMisty%5D+%5BRainforest%5D">Misty Rainforest</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScalding%5D+%5BTarn%5D">Scalding Tarn</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTaiga%5D">Taiga</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTropical%5D+%5BIsland%5D">Tropical Island</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVolcanic%5D+%5BIsland%5D">Volcanic Island</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWasteland%5D">Wasteland</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWooded%5D+%5BFoothills%5D">Wooded Foothills</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (15)</h3>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEngineered%5D+%5BExplosives%5D">Engineered Explosives</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForce%5D+%5Bof%5D+%5BVigor%5D">Force of Vigor</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKlothys,%5D+%5BGod%5D+%5Bof%5D+%5BDestiny%5D">Klothys, God of Destiny</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPyroblast%5D">Pyroblast</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRed%5D+%5BElemental%5D+%5BBlast%5D">Red Elemental Blast</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReturn%5D+%5Bto%5D+%5BNature%5D">Return to Nature</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRough%5D+%5B&amp;%5D+%5BTumble%5D">Rough // Tumble</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSubmerge%5D">Submerge</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSurgical%5D+%5BExtraction%5D">Surgical Extraction</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVeil%5D+%5Bof%5D+%5BSummer%5D">Veil of Summer</a></li>
+</ul>
+</div>
+</div>
+</div>
+</section>
+
+<section class="archive-deck" data-deck id="audio_-">
+<h2>audio336 (3-1)</h2>
+<p class="archive-deck-subtitle">Legacy Preliminary #12280421 on 04/07/2021</p>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (16)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrazen%5D+%5BBorrower%5D">Brazen Borrower</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChangeling%5D+%5BOutcast%5D">Changeling Outcast</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIngenious%5D+%5BInfiltrator%5D">Ingenious Infiltrator</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOrnithopter%5D">Ornithopter</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSnapcaster%5D+%5BMage%5D">Snapcaster Mage</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BYuriko,%5D+%5Bthe%5D+%5BTiger%5D+%5BShadow%5D">Yuriko, the Tiger's Shadow</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (6)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHymn%5D+%5Bto%5D+%5BTourach%5D">Hymn to Tourach</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPonder%5D">Ponder</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (15)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrainstorm%5D">Brainstorm</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCling%5D+%5Bto%5D+%5BDust%5D">Cling to Dust</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFatal%5D+%5BPush%5D">Fatal Push</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForce%5D+%5Bof%5D+%5BNegation%5D">Force of Negation</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForce%5D+%5Bof%5D+%5BWill%5D">Force of Will</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKolaghan%5D+%5BCommand%5D">Kolaghan's Command</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLightning%5D+%5BBolt%5D">Lightning Bolt</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRetrofitter%5D+%5BFoundry%5D">Retrofitter Foundry</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (19)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBadlands%5D">Badlands</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBloodstained%5D+%5BMire%5D">Bloodstained Mire</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D">Island</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPolluted%5D+%5BDelta%5D">Polluted Delta</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScalding%5D+%5BTarn%5D">Scalding Tarn</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D">Swamp</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUnderground%5D+%5BSea%5D">Underground Sea</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVolcanic%5D+%5BIsland%5D">Volcanic Island</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (15)</h3>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAbrade%5D">Abrade</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlood%5D+%5BMoon%5D">Blood Moon</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLiliana%5D+%5BTriumph%5D">Liliana's Triumph</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNarset,%5D+%5BParter%5D+%5Bof%5D+%5BVeils%5D">Narset, Parter of Veils</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNihil%5D+%5BSpellbomb%5D">Nihil Spellbomb</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlague%5D+%5BEngineer%5D">Plague Engineer</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPyroblast%5D">Pyroblast</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRed%5D+%5BElemental%5D+%5BBlast%5D">Red Elemental Blast</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSurgical%5D+%5BExtraction%5D">Surgical Extraction</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThoughtseize%5D">Thoughtseize</a></li>
+</ul>
+</div>
+</div>
+</div>
+</section>
+
+<section class="archive-deck" data-deck id="howa_-">
+<h2>howa (3-1)</h2>
+<p class="archive-deck-subtitle">Legacy Preliminary #12280421 on 04/07/2021</p>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (14)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrazen%5D+%5BBorrower%5D">Brazen Borrower</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDelver%5D+%5Bof%5D+%5BSecrets%5D">Delver of Secrets</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEthereal%5D+%5BForager%5D">Ethereal Forager</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSprite%5D+%5BDragon%5D">Sprite Dragon</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTrue-Name%5D+%5BNemesis%5D">True-Name Nemesis</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BYoung%5D+%5BPyromancer%5D">Young Pyromancer</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (5)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForked%5D+%5BBolt%5D">Forked Bolt</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPonder%5D">Ponder</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (22)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrainstorm%5D">Brainstorm</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDaze%5D">Daze</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDismember%5D">Dismember</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForce%5D+%5Bof%5D+%5BNegation%5D">Force of Negation</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForce%5D+%5Bof%5D+%5BWill%5D">Force of Will</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLightning%5D+%5BBolt%5D">Lightning Bolt</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStifle%5D">Stifle</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (19)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlooded%5D+%5BStrand%5D">Flooded Strand</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMisty%5D+%5BRainforest%5D">Misty Rainforest</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPolluted%5D+%5BDelta%5D">Polluted Delta</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScalding%5D+%5BTarn%5D">Scalding Tarn</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSnow-Covered%5D+%5BIsland%5D">Snow-Covered Island</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSnow-Covered%5D+%5BMountain%5D">Snow-Covered Mountain</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTropical%5D+%5BIsland%5D">Tropical Island</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVolcanic%5D+%5BIsland%5D">Volcanic Island</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWasteland%5D">Wasteland</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWooded%5D+%5BFoothills%5D">Wooded Foothills</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (15)</h3>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAbrade%5D">Abrade</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlazing%5D+%5BVolley%5D">Blazing Volley</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFall%5D+%5Bfrom%5D+%5BFavor%5D">Fall from Favor</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlusterstorm%5D">Flusterstorm</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKlothys,%5D+%5BGod%5D+%5Bof%5D+%5BDestiny%5D">Klothys, God of Destiny</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNull%5D+%5BRod%5D">Null Rod</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPyroblast%5D">Pyroblast</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSubmerge%5D">Submerge</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSurgical%5D+%5BExtraction%5D">Surgical Extraction</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSylvan%5D+%5BLibrary%5D">Sylvan Library</a></li>
+</ul>
+</div>
+</div>
+</div>
+</section>
+
+<section class="archive-deck" data-deck id="zyuryo_-">
+<h2>ZYURYO (3-1)</h2>
+<p class="archive-deck-subtitle">Legacy Preliminary #12280421 on 04/07/2021</p>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (80)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Planeswalker (6)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJace,%5D+%5Bthe%5D+%5BMind%5D+%5BSculptor%5D">Jace, the Mind Sculptor</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNarset,%5D+%5BParter%5D+%5Bof%5D+%5BVeils%5D">Narset, Parter of Veils</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTeferi,%5D+%5BTime%5D+%5BRaveler%5D">Teferi, Time Raveler</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Creature (8)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIce-Fang%5D+%5BCoatl%5D">Ice-Fang Coatl</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMonastery%5D+%5BMentor%5D">Monastery Mentor</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUro,%5D+%5BTitan%5D+%5Bof%5D+%5BNature%5D+%5BWrath%5D">Uro, Titan of Nature's Wrath</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (11)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPonder%5D">Ponder</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPreordain%5D">Preordain</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSevinne%5D+%5BReclamation%5D">Sevinne's Reclamation</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTerminus%5D">Terminus</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (17)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrainstorm%5D">Brainstorm</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCounterspell%5D">Counterspell</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForce%5D+%5Bof%5D+%5BNegation%5D">Force of Negation</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForce%5D+%5Bof%5D+%5BWill%5D">Force of Will</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPyroblast%5D">Pyroblast</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwords%5D+%5Bto%5D+%5BPlowshares%5D">Swords to Plowshares</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (3)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEngineered%5D+%5BExplosives%5D">Engineered Explosives</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BProphetic%5D+%5BPrism%5D">Prophetic Prism</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (8)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAbundant%5D+%5BGrowth%5D">Abundant Growth</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBack%5D+%5Bto%5D+%5BBasics%5D">Back to Basics</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCarpet%5D+%5Bof%5D+%5BFlowers%5D">Carpet of Flowers</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSylvan%5D+%5BLibrary%5D">Sylvan Library</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (27)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlooded%5D+%5BStrand%5D">Flooded Strand</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKarakas%5D">Karakas</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMisty%5D+%5BRainforest%5D">Misty Rainforest</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMystic%5D+%5BSanctuary%5D">Mystic Sanctuary</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPrismatic%5D+%5BVista%5D">Prismatic Vista</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScalding%5D+%5BTarn%5D">Scalding Tarn</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSnow-Covered%5D+%5BForest%5D">Snow-Covered Forest</a></li>
+<li data-quantity="5"><span class="archive-deck-quantity">5</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSnow-Covered%5D+%5BIsland%5D">Snow-Covered Island</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSnow-Covered%5D+%5BMountain%5D">Snow-Covered Mountain</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSnow-Covered%5D+%5BPlains%5D">Snow-Covered Plains</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTropical%5D+%5BIsland%5D">Tropical Island</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTundra%5D">Tundra</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVolcanic%5D+%5BIsland%5D">Volcanic Island</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (15)</h3>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCarpet%5D+%5Bof%5D+%5BFlowers%5D">Carpet of Flowers</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPyroblast%5D">Pyroblast</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAncient%5D+%5BGrudge%5D">Ancient Grudge</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCelestial%5D+%5BPurge%5D">Celestial Purge</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlusterstorm%5D">Flusterstorm</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFrom%5D+%5Bthe%5D+%5BAshes%5D">From the Ashes</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHullbreacher%5D">Hullbreacher</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPath%5D+%5Bto%5D+%5BExile%5D">Path to Exile</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRed%5D+%5BElemental%5D+%5BBlast%5D">Red Elemental Blast</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReturn%5D+%5Bto%5D+%5BNature%5D">Return to Nature</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSurgical%5D+%5BExtraction%5D">Surgical Extraction</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVeil%5D+%5Bof%5D+%5BSummer%5D">Veil of Summer</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BYorion,%5D+%5BSky%5D+%5BNomad%5D">Yorion, Sky Nomad</a></li>
+</ul>
+</div>
+</div>
+</div>
+</section>
 
 ## Standings
 

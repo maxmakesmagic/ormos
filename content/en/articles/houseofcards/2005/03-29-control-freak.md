@@ -1062,7 +1062,53 @@ Ertai is white, blue, and black. The token generators it feeds off of are green 
 
 There are dangers inherent in this deck. Once you have one of the two legendary creatures on the table, Reweaving a token carries the danger that you'll find its one other copy of that legend in the deck, thus annihilating them both. Oops. I know I'll get a dozen emails suggesting Mirror Gallery (multiple Ertais can counter multiple spells a turn), so I'll beat everyone to the punch and suggest it myself. But I didn't use it; I felt I'd have to pull out something better to make room for it. The other danger in the Ertai plan is that your opponent might have two really good spells in her hand. If you tap Ertai to counter the first one, the second one might knock you out—you'd have just lost control. That sets up an interesting quandary—although you *can* counter a spell a turn, you *should* counter only when absolutely necessary. If you've found a Minamo, you'll naturally be in much better shape; after all, Ertai was at his best at wizard school.
 
-<table><tbody><tr><td><img src="https://i.ormos.uk/dc/12/dc12b9c1e939289f6bee35666f67243cf213e7e463c41a5b1bfaaf30fa343ae2.jpg"></td><td><img src="https://i.ormos.uk/38/ff/38ffb626620d9bd97eb2e5a38f393ef8df8f46f3dea283a2c2e2f94cc092773f.jpg"></td><td><img src="https://i.ormos.uk/32/5e/325e174c0225ae0d3af86e47ee0fb571531bf284ace88b2b896e9599fd027c27.jpg"></td></tr>&#10;<tr><td><img src="https://i.ormos.uk/0a/72/0a72a998d97c36b5cf4d1301f2d7ccefceef07606590bfea8079f36a75eb5f74.jpg"></td><td>&#10;<table>&#10;<tbody><tr>&#10;<td colspan="3"><a href="https://web.archive.org/web/20090604144452/https://www.wizards.com/magic/samplehand.asp?x=mtgcom/daily/mg169&amp;decknum=1"><img alt="View a sample hand of this deck" src="https://i.ormos.uk/89/ee/89eebd5ce5d06d74c9ba059ac0595ba3e248212a27cb4e6d0fedc5dfc936cb40.gif"></a><a href="https://web.archive.org/web/20050329000000/http://www.wizards.com/magic/decks/HoC_032905_ErtaisWeave.txt"><img alt="Right-click and select 'Save Target As' to download this deck as a Magic Online .txt file" src="https://i.ormos.uk/96/6c/966c29a05cf5f01106411dba2fe3bb7e4a053759c1fb80fb51c866471bc65002.gif"></a><p><b>Ertai's Weave</b><br> Online Extended Reweave deck<br>60 cards&#10;</p>&#10;</td>&#10;</tr>&#10;<tr>&#10;<td colspan="3"></td>&#10;</tr>&#10;<tr>&#10;<td>1 &#10;	<a>Plains</a><br>5 &#10;	<a>Island</a><br>1 &#10;	<a>Swamp</a><br>7 &#10;	<a>Forest</a><br>2 &#10;	<a>Minamo, School at Water's Edge</a><br>2 &#10;	<a>Mirrodin's Core</a><br>2 &#10;	<a>Tendo Ice Bridge</a><br>4 &#10;	<a>Yavimaya Coast</a><br><hr>24 land&#10;&#10; &#10;            </td>&#10;<td>2 &#10;	<a>Ertai, the Corrupted</a><br>2 &#10;	<a>Meloku the Clouded Mirror</a><br>4 &#10;	<a>Solemn Simulacrum</a><br><hr>8 creatures&#10;&#10; &#10;            </td>&#10;<td>4 &#10;	<a>Consuming Vortex</a><br>4 &#10;	<a>Kodama's Reach</a><br>1 &#10;	<a>Nuisance Engine</a><br>4 &#10;	<a>Rampant Growth</a><br>4 &#10;	<a>Reach Through Mists</a><br>4 &#10;	<a>Reweave</a><br>2 &#10;	<a>Squirrel Nest</a><br>2 &#10;	<a>Summoning Station</a><br>2 &#10;	<a>Trade Routes</a><br>1 &#10;	<a>Words of Wilding</a><br><hr>28 other spells&#10;&#10; &#10;            </td>&#10;</tr>&#10;</tbody></table>&#10;</td><td><img src="https://i.ormos.uk/67/d9/67d900e12213f689bdf605cf2c381fa91a32dd523050b5c0578e97908ada0ef8.jpg"></td></tr>&#10;<tr><td><img src="https://i.ormos.uk/c6/f8/c6f8d56b8b03dc3f42dd27f8009b8f96f45c517be16c894ba2ba4ed7f5fa26bb.jpg"></td><td><img src="https://i.ormos.uk/cf/28/cf28ee9cfec87fd7f73e406189f200b43515c2fe9faf07bc50acdde49dbd2bbe.jpg"></td><td><img src="https://i.ormos.uk/74/06/740650ba45b3ea48732dd5a4f68e29e4cdf7d6deead7ed98425e1ccdd08bc023.jpg"></td></tr>&#10;</tbody></table>
+<section class="archive-deck" data-deck>
+<h2>Ertai's Weave</h2>
+<p class="archive-deck-subtitle">Online Extended Reweave deck</p>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>24 land</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Plains">Plains</a></li>
+<li data-quantity="5"><span class="archive-deck-quantity">5</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Island">Island</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Swamp">Swamp</a></li>
+<li data-quantity="7"><span class="archive-deck-quantity">7</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Forest">Forest</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Minamo%2C+School+at+Water%27s+Edge">Minamo, School at Water's Edge</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Mirrodin%27s+Core">Mirrodin's Core</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Tendo+Ice+Bridge">Tendo Ice Bridge</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Yavimaya+Coast">Yavimaya Coast</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>8 creatures</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Ertai%2C+the+Corrupted">Ertai, the Corrupted</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Meloku+the+Clouded+Mirror">Meloku the Clouded Mirror</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Solemn+Simulacrum">Solemn Simulacrum</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>28 other spells</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Consuming+Vortex">Consuming Vortex</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Kodama%27s+Reach">Kodama's Reach</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Nuisance+Engine">Nuisance Engine</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Rampant+Growth">Rampant Growth</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Reach+Through+Mists">Reach Through Mists</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Reweave">Reweave</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Squirrel+Nest">Squirrel Nest</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Summoning+Station">Summoning Station</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Trade+Routes">Trade Routes</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Words+of+Wilding">Words of Wilding</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 Look—a deck that would rather have Rampant Growths than Sakura-Tribe Elders! You don't want to Reweave into an Elder while hunting for Ertai.
 
@@ -1094,7 +1140,101 @@ Deck components:
 
 So it turns out that only 4 cards mill away a giant deck? Yup. Mesmeric Orb does a ridiculous amount of work for a tiny artifact. It helps me as well: Ancestral Tribute, Holistic Wisdom, Recoup, and Deep Analysis like a fat graveyard. Tower of Murmurs whaling away at a deck with 250 cards is very similar to Prodigal Sorcerer pinging away at an opponent with 20 life. Traumatize is the breadwinner, of course, as it will take down 100+ cards on the first shot. Recoup on Traumatize is nice, but the real combo is with Holistic Wisdom. After the game is under control, I can start pitching those sorcery-speed Wraths to bring back Traumatize over and over, often twice a turn. Haunting Echoes is cleans up the mess started by any of the three other cards—and it takes care of any pesky cards you've put in your opponent's graveyard (Anger? Genesis?) along the way.
 
-<table><tbody><tr><td><img src="https://i.ormos.uk/dc/12/dc12b9c1e939289f6bee35666f67243cf213e7e463c41a5b1bfaaf30fa343ae2.jpg"></td><td><img src="https://i.ormos.uk/38/ff/38ffb626620d9bd97eb2e5a38f393ef8df8f46f3dea283a2c2e2f94cc092773f.jpg"></td><td><img src="https://i.ormos.uk/32/5e/325e174c0225ae0d3af86e47ee0fb571531bf284ace88b2b896e9599fd027c27.jpg"></td></tr>&#10;<tr><td><img src="https://i.ormos.uk/0a/72/0a72a998d97c36b5cf4d1301f2d7ccefceef07606590bfea8079f36a75eb5f74.jpg"></td><td>&#10;<table>&#10;<tbody><tr>&#10;<td colspan="3"><a href="https://web.archive.org/web/20090604144450/https://www.wizards.com/magic/samplehand.asp?x=mtgcom/daily/mg169&amp;decknum=2"><img alt="View a sample hand of this deck" src="https://i.ormos.uk/89/ee/89eebd5ce5d06d74c9ba059ac0595ba3e248212a27cb4e6d0fedc5dfc936cb40.gif"></a><a href="https://web.archive.org/web/20050329000000/http://www.wizards.com/magic/decks/HoC_032905_DeckEmAll.txt"><img alt="Right-click and select 'Save Target As' to download this deck as a Magic Online .txt file" src="https://i.ormos.uk/96/6c/966c29a05cf5f01106411dba2fe3bb7e4a053759c1fb80fb51c866471bc65002.gif"></a><p><b>Deck 'Em All</b><br> Prismatic milling deck<br>250 cards&#10;</p>&#10;</td>&#10;</tr>&#10;<tr>&#10;<td colspan="3"></td>&#10;</tr>&#10;<tr>&#10;<td>11 &#10;	<a>Plains</a><br>13 &#10;	<a>Island</a><br>7 &#10;	<a>Swamp</a><br>6 &#10;	<a>Mountain</a><br>7 &#10;	<a>Forest</a><br>1 &#10;	<a>Adarkar Wastes</a><br>1 &#10;	<a>Barren Moor</a><br>2 &#10;	<a>Blinkmoth Nexus</a><br>1 &#10;	<a>Bloodstained Mire</a><br>1 &#10;	<a>Brushland</a><br>4 &#10;	<a>Coastal Tower</a><br>4 &#10;	<a>Elfhame Palace</a><br>3 &#10;	<a>Flooded Strand</a><br>4 &#10;	<a>Grand Coliseum</a><br>4 &#10;	<a>Krosan Verge</a><br>1 &#10;	<a>Lonely Sandbar</a><br>4 &#10;	<a>Mirrodin's Core</a><br>1 &#10;	<a>Nantuko Monastery</a><br>1 &#10;	<a>Polluted Delta</a><br>2 &#10;	<a>Riftstone Portal</a><br>4 &#10;	<a>Salt Marsh</a><br>1 &#10;	<a>Secluded Steppe</a><br>4 &#10;	<a>Shivan Oasis</a><br>4 &#10;	<a>Terminal Moraine</a><br>1 &#10;	<a>Tranquil Thicket</a><br>4 &#10;	<a>Urborg Volcano</a><br>1 &#10;	<a>Windswept Heath</a><br>1 &#10;	<a>Wooded Foothills</a><br><hr>98 land&#10;&#10; &#10;            </td>&#10;<td>2 &#10;	<a>Ambassador Laquatus</a><br>2 &#10;	<a>Ancestor's Chosen</a><br>4 &#10;	<a>Sakura-Tribe Elder</a><br>2 &#10;	<a>Solemn Simulacrum</a><br><hr>10 creatures&#10;&#10; &#10;            </td>&#10;<td>4 &#10;	<a>Akroma's Vengeance</a><br>4 &#10;	<a>Allied Strategies</a><br>4 &#10;	<a>Ancestral Tribute</a><br>4 &#10;	<a>Compulsion</a><br>4 &#10;	<a>Darksteel Ingot</a><br>4 &#10;	<a>Deep Analysis</a><br>2 &#10;	<a>Dismantling Blow</a><br>4 &#10;	<a>Evacuation</a><br>4 &#10;	<a>Explosive Vegetation</a><br>4 &#10;	<a>Fact or Fiction</a><br>4 &#10;	<a>Far Wanderings</a><br>4 &#10;	<a>Final Judgment</a><br>2 &#10;	<a>Fire/Ice</a><br>4 &#10;	<a>Haunting Echoes</a><br>4 &#10;	<a>Holistic Wisdom</a><br>4 &#10;	<a>Honden of Cleansing Fire</a><br>4 &#10;	<a>Honden of Night's Reach</a><br>4 &#10;	<a>Honden of Seeing Winds</a><br>2 &#10;	<a>Hull Breach</a><br>4 &#10;	<a>Kirtar's Wrath</a><br>4 &#10;	<a>Kodama's Reach</a><br>4 &#10;	<a>Mesmeric Orb</a><br>4 &#10;	<a>Mind's Eye</a><br>4 &#10;	<a>Pernicious Deed</a><br>4 &#10;	<a>Prophetic Bolt</a><br>4 &#10;	<a>Recoup</a><br>4 &#10;	<a>Repulse</a><br>4 &#10;	<a>Rout</a><br>4 &#10;	<a>Sensei's Divining Top</a><br>4 &#10;	<a>Serum Visions</a><br>4 &#10;	<a>Spite/Malice</a><br>4 &#10;	<a>Terminate</a><br>4 &#10;	<a>Tower of Murmurs</a><br>4 &#10;	<a>Traumatize</a><br>4 &#10;	<a>Vindicate</a><br>4 &#10;	<a>Void</a><br>4 &#10;	<a>Wrath of God</a><br><hr>142 other spells&#10;&#10; &#10;            </td>&#10;</tr>&#10;</tbody></table>&#10;</td><td><img src="https://i.ormos.uk/67/d9/67d900e12213f689bdf605cf2c381fa91a32dd523050b5c0578e97908ada0ef8.jpg"></td></tr>&#10;<tr><td><img src="https://i.ormos.uk/c6/f8/c6f8d56b8b03dc3f42dd27f8009b8f96f45c517be16c894ba2ba4ed7f5fa26bb.jpg"></td><td><img src="https://i.ormos.uk/cf/28/cf28ee9cfec87fd7f73e406189f200b43515c2fe9faf07bc50acdde49dbd2bbe.jpg"></td><td><img src="https://i.ormos.uk/74/06/740650ba45b3ea48732dd5a4f68e29e4cdf7d6deead7ed98425e1ccdd08bc023.jpg"></td></tr>&#10;</tbody></table>
+<section class="archive-deck" data-deck>
+<h2>Deck 'Em All</h2>
+<p class="archive-deck-subtitle">Prismatic milling deck</p>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (250)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>98 land</h4>
+<ul>
+<li data-quantity="11"><span class="archive-deck-quantity">11</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Plains">Plains</a></li>
+<li data-quantity="13"><span class="archive-deck-quantity">13</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Island">Island</a></li>
+<li data-quantity="7"><span class="archive-deck-quantity">7</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Swamp">Swamp</a></li>
+<li data-quantity="6"><span class="archive-deck-quantity">6</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Mountain">Mountain</a></li>
+<li data-quantity="7"><span class="archive-deck-quantity">7</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Forest">Forest</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Adarkar+Wastes">Adarkar Wastes</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Barren+Moor">Barren Moor</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Blinkmoth+Nexus">Blinkmoth Nexus</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Bloodstained+Mire">Bloodstained Mire</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Brushland">Brushland</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Coastal+Tower">Coastal Tower</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Elfhame+Palace">Elfhame Palace</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Flooded+Strand">Flooded Strand</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Grand+Coliseum">Grand Coliseum</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Krosan+Verge">Krosan Verge</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Lonely+Sandbar">Lonely Sandbar</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Mirrodin%27s+Core">Mirrodin's Core</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Nantuko+Monastery">Nantuko Monastery</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Polluted+Delta">Polluted Delta</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Riftstone+Portal">Riftstone Portal</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Salt+Marsh">Salt Marsh</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Secluded+Steppe">Secluded Steppe</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Shivan+Oasis">Shivan Oasis</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Terminal+Moraine">Terminal Moraine</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Tranquil+Thicket">Tranquil Thicket</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Urborg+Volcano">Urborg Volcano</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Windswept+Heath">Windswept Heath</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Wooded+Foothills">Wooded Foothills</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>10 creatures</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Ambassador+Laquatus">Ambassador Laquatus</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Ancestor%27s+Chosen">Ancestor's Chosen</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Sakura-Tribe+Elder">Sakura-Tribe Elder</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Solemn+Simulacrum">Solemn Simulacrum</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>142 other spells</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Akroma%27s+Vengeance">Akroma's Vengeance</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Allied+Strategies">Allied Strategies</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Ancestral+Tribute">Ancestral Tribute</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Compulsion">Compulsion</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Darksteel+Ingot">Darksteel Ingot</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Deep+Analysis">Deep Analysis</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Dismantling+Blow">Dismantling Blow</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Evacuation">Evacuation</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Explosive+Vegetation">Explosive Vegetation</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Fact+or+Fiction">Fact or Fiction</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Far+Wanderings">Far Wanderings</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Final+Judgment">Final Judgment</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Fire%2FIce">Fire/Ice</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Haunting+Echoes">Haunting Echoes</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Holistic+Wisdom">Holistic Wisdom</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Honden+of+Cleansing+Fire">Honden of Cleansing Fire</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Honden+of+Night%27s+Reach">Honden of Night's Reach</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Honden+of+Seeing+Winds">Honden of Seeing Winds</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Hull+Breach">Hull Breach</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Kirtar%27s+Wrath">Kirtar's Wrath</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Kodama%27s+Reach">Kodama's Reach</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Mesmeric+Orb">Mesmeric Orb</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Mind%27s+Eye">Mind's Eye</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Pernicious+Deed">Pernicious Deed</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Prophetic+Bolt">Prophetic Bolt</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Recoup">Recoup</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Repulse">Repulse</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Rout">Rout</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Sensei%27s+Divining+Top">Sensei's Divining Top</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Serum+Visions">Serum Visions</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Spite%2FMalice">Spite/Malice</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Terminate">Terminate</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Tower+of+Murmurs">Tower of Murmurs</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Traumatize">Traumatize</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Vindicate">Vindicate</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Void">Void</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Wrath+of+God">Wrath of God</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 The control card Spite/Malice was a recent addition because while the deck could handle Rude Awakening (Rout, Evacuation, or Pernicious Deed all do the trick), it was consistently destroyed by Upheaval. Now, at least, I have a prayer.
 

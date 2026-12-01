@@ -87,97 +87,42 @@ Let's start things off with a little flashback from [last column](/en/articles/i
 
 First off, let me say I got a great response from you all on the deck challenge for coming up with a Vanguard deck for the Viridian Zealot avatar from last week. I can safely say that even if only a fraction of you actually have the Viridian Zealot avatar, there's going to be some wild Vanguard games to be had! It was tough coming up with a “best deck” from the bunch, but this one in particular made me smile. Not only does it have the near-ubiquitous poster child of Vanguard—[Myr Servitor](https://web.archive.org/web/20050428000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Myr+Servitor)—but also it's got both [Mycosynth Golem](https://web.archive.org/web/20050428000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mycosynth+Golem) *and* Lattice!
 
-#### Mycosynthesis
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (28)
-
-4 [Ornithopter](https://web.archive.org/web/20050428000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOrnithopter%5D) 4 [Myr Servitor](https://web.archive.org/web/20050428000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMyr%5D+%5BServitor%5D) 4 [Myr Retriever](https://web.archive.org/web/20050428000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMyr%5D+%5BRetriever%5D) 4 [Frogmite](https://web.archive.org/web/20050428000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFrogmite%5D) 4 [Myr Landshaper](https://web.archive.org/web/20050428000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMyr%5D+%5BLandshaper%5D) 4 [Neurok Transmuter](https://web.archive.org/web/20050428000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNeurok%5D+%5BTransmuter%5D) 4 [Mycosynth Golem](https://web.archive.org/web/20050428000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMycosynth%5D+%5BGolem%5D) 
-
-##### Artifact (8)
-
-4 [Krark-Clan Ironworks](https://web.archive.org/web/20050428000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKrark-Clan%5D+%5BIronworks%5D) 4 [Mycosynth Lattice](https://web.archive.org/web/20050428000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMycosynth%5D+%5BLattice%5D) 
-
-##### Land (24)
-
-4 [Darksteel Citadel](https://web.archive.org/web/20050428000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDarksteel%5D+%5BCitadel%5D) 20 [Island](https://web.archive.org/web/20050428000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 
-
-60 Cards 
-
-##### Blue (4)
-
-4 [Neurok Transmuter](https://web.archive.org/web/20050428000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNeurok%5D+%5BTransmuter%5D) 
-
-##### Colorless (56)
-
-4 [Darksteel Citadel](https://web.archive.org/web/20050428000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDarksteel%5D+%5BCitadel%5D) 20 [Island](https://web.archive.org/web/20050428000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 4 [Ornithopter](https://web.archive.org/web/20050428000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOrnithopter%5D) 4 [Myr Servitor](https://web.archive.org/web/20050428000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMyr%5D+%5BServitor%5D) 4 [Myr Retriever](https://web.archive.org/web/20050428000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMyr%5D+%5BRetriever%5D) 4 [Frogmite](https://web.archive.org/web/20050428000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFrogmite%5D) 4 [Myr Landshaper](https://web.archive.org/web/20050428000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMyr%5D+%5BLandshaper%5D) 4 [Mycosynth Golem](https://web.archive.org/web/20050428000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMycosynth%5D+%5BGolem%5D) 4 [Krark-Clan Ironworks](https://web.archive.org/web/20050428000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKrark-Clan%5D+%5BIronworks%5D) 4 [Mycosynth Lattice](https://web.archive.org/web/20050428000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMycosynth%5D+%5BLattice%5D) 
-
-60 Cards 
-
-##### 1 (4)
-
-4 [Myr Servitor](https://web.archive.org/web/20050428000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMyr%5D+%5BServitor%5D) 
-
-##### 2 (4)
-
-4 [Myr Retriever](https://web.archive.org/web/20050428000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMyr%5D+%5BRetriever%5D) 
-
-##### 3 (8)
-
-4 [Myr Landshaper](https://web.archive.org/web/20050428000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMyr%5D+%5BLandshaper%5D) 4 [Neurok Transmuter](https://web.archive.org/web/20050428000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNeurok%5D+%5BTransmuter%5D) 
-
-##### 4 (8)
-
-4 [Frogmite](https://web.archive.org/web/20050428000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFrogmite%5D) 4 [Krark-Clan Ironworks](https://web.archive.org/web/20050428000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKrark-Clan%5D+%5BIronworks%5D) 
-
-##### 6 (4)
-
-4 [Mycosynth Lattice](https://web.archive.org/web/20050428000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMycosynth%5D+%5BLattice%5D) 
-
-##### 11 (4)
-
-4 [Mycosynth Golem](https://web.archive.org/web/20050428000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMycosynth%5D+%5BGolem%5D) 
-
-32 Cards 
-
-##### Common (32)
-
-20 [Island](https://web.archive.org/web/20050428000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 4 [Myr Servitor](https://web.archive.org/web/20050428000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMyr%5D+%5BServitor%5D) 4 [Frogmite](https://web.archive.org/web/20050428000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFrogmite%5D) 4 [Myr Landshaper](https://web.archive.org/web/20050428000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMyr%5D+%5BLandshaper%5D) 
-
-##### Uncommon (20)
-
-4 [Darksteel Citadel](https://web.archive.org/web/20050428000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDarksteel%5D+%5BCitadel%5D) 4 [Ornithopter](https://web.archive.org/web/20050428000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOrnithopter%5D) 4 [Myr Retriever](https://web.archive.org/web/20050428000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMyr%5D+%5BRetriever%5D) 4 [Neurok Transmuter](https://web.archive.org/web/20050428000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNeurok%5D+%5BTransmuter%5D) 4 [Krark-Clan Ironworks](https://web.archive.org/web/20050428000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKrark-Clan%5D+%5BIronworks%5D) 
-
-##### Rare (4)
-
-4 [Mycosynth Golem](https://web.archive.org/web/20050428000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMycosynth%5D+%5BGolem%5D) 
-
-##### Mythic (4)
-
-4 [Mycosynth Lattice](https://web.archive.org/web/20050428000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMycosynth%5D+%5BLattice%5D) 
-
-60 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Darksteel+Citadel)
-
-[Deal Another Hand](https://web.archive.org/web/20050428000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Myr+Landshaper)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Myr+Servitor)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mycosynth+Lattice)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Neurok+Transmuter)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Myr+Retriever)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Myr+Retriever)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Myr+Servitor)
-
-a:11:{i:0;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Darksteel Citadel";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"20";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Island";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Ornithopter";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Myr Servitor";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Myr Retriever";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Frogmite";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Myr Landshaper";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Neurok Transmuter";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Mycosynth Golem";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Krark-Clan Ironworks";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Mycosynth Lattice";s:22:"field\_card\_image\_front";a:0:{}}}} 
+<section class="archive-deck" data-deck id="mycosynthesis">
+<h2>Mycosynthesis</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (28)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOrnithopter%5D">Ornithopter</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMyr%5D+%5BServitor%5D">Myr Servitor</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMyr%5D+%5BRetriever%5D">Myr Retriever</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFrogmite%5D">Frogmite</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMyr%5D+%5BLandshaper%5D">Myr Landshaper</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNeurok%5D+%5BTransmuter%5D">Neurok Transmuter</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMycosynth%5D+%5BGolem%5D">Mycosynth Golem</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (8)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKrark-Clan%5D+%5BIronworks%5D">Krark-Clan Ironworks</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMycosynth%5D+%5BLattice%5D">Mycosynth Lattice</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (24)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDarksteel%5D+%5BCitadel%5D">Darksteel Citadel</a></li>
+<li data-quantity="20"><span class="archive-deck-quantity">20</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D">Island</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 Bill Bailey sent this deck in and had this to say: “The object is to turn whatever you can and/or everything into artifacts with either the transmuter, the landshaper, or the Lattice, then take advantage of the fact that KCI gives you 2 mana for sacking artifacts. The [Mycosynth Golem](https://web.archive.org/web/20050428000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mycosynth+Golem)s and the [Myr Retriever](https://web.archive.org/web/20050428000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Myr+Retriever)s are especially good at the killing. If you have even one golem in play with a KCI (and the Lattice of course ^\_^) all you need is one Myr to start waylaying your opponents entire board.” Thanks, Bill!
 
@@ -191,101 +136,55 @@ Okay, now on to the final bunch of Avatars -- and incidentally, a complete archi
 
 The amazing thing about the Phage abilities is that they do not cost mana to activate; for a simple life payment you get to call in an awesome board-controlling ability. Since you start with a relatively low life you'll need to pack plenty of life gaining spells to make up the difference. Okay, so you're gaining a bunch of life, killing stuff, buying plenty of time... what now? Well, since you have the time, why not go for something wacky and fun you've never had the luxury of doing because your opponent was always bothering you by attacking early and often. What springs to *my* twisted mind is summoning up Kaldra from his various equipment, the first of which has to be the Shield in order to make all the pieces indestructible.
 
-#### Untouchable Kaldra
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (12)
-
-4 [Birds of Paradise](https://web.archive.org/web/20050428000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBirds%5D+%5Bof%5D+%5BParadise%5D) 4 [Sakura-Tribe Elder](https://web.archive.org/web/20050428000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSakura-Tribe%5D+%5BElder%5D) 4 [Bottle Gnomes](https://web.archive.org/web/20050428000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBottle%5D+%5BGnomes%5D) 
-
-##### Sorcery (4)
-
-4 [Steelshaper's Gift](https://web.archive.org/web/20050428000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSteelshaper%5D+%5BGift%5D) 
-
-##### Instant (8)
-
-4 [Nourish](https://web.archive.org/web/20050428000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNourish%5D) 4 [Pulse of the Fields](https://web.archive.org/web/20050428000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPulse%5D+%5Bof%5D+%5Bthe%5D+%5BFields%5D) 
-
-##### Artifact (13)
-
-3 [Sensei's Divining Top](https://web.archive.org/web/20050428000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSensei%5D+%5BDivining%5D+%5BTop%5D) 3 [Helm of Kaldra](https://web.archive.org/web/20050428000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHelm%5D+%5Bof%5D+%5BKaldra%5D) 4 [Shield of Kaldra](https://web.archive.org/web/20050428000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShield%5D+%5Bof%5D+%5BKaldra%5D) 3 [Sword of Kaldra](https://web.archive.org/web/20050428000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSword%5D+%5Bof%5D+%5BKaldra%5D) 
-
-##### Land (23)
-
-3 [Tendo Ice Bridge](https://web.archive.org/web/20050428000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTendo%5D+%5BIce%5D+%5BBridge%5D) 2 [Tranquil Garden](https://web.archive.org/web/20050428000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTranquil%5D+%5BGarden%5D) 7 [Plains](https://web.archive.org/web/20050428000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 11 [Forest](https://web.archive.org/web/20050428000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 
-
-60 Cards 
-
-##### White (8)
-
-4 [Steelshaper's Gift](https://web.archive.org/web/20050428000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSteelshaper%5D+%5BGift%5D) 4 [Pulse of the Fields](https://web.archive.org/web/20050428000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPulse%5D+%5Bof%5D+%5Bthe%5D+%5BFields%5D) 
-
-##### Green (12)
-
-4 [Birds of Paradise](https://web.archive.org/web/20050428000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBirds%5D+%5Bof%5D+%5BParadise%5D) 4 [Sakura-Tribe Elder](https://web.archive.org/web/20050428000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSakura-Tribe%5D+%5BElder%5D) 4 [Nourish](https://web.archive.org/web/20050428000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNourish%5D) 
-
-##### Colorless (40)
-
-3 [Tendo Ice Bridge](https://web.archive.org/web/20050428000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTendo%5D+%5BIce%5D+%5BBridge%5D) 2 [Tranquil Garden](https://web.archive.org/web/20050428000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTranquil%5D+%5BGarden%5D) 7 [Plains](https://web.archive.org/web/20050428000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 11 [Forest](https://web.archive.org/web/20050428000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 4 [Bottle Gnomes](https://web.archive.org/web/20050428000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBottle%5D+%5BGnomes%5D) 3 [Sensei's Divining Top](https://web.archive.org/web/20050428000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSensei%5D+%5BDivining%5D+%5BTop%5D) 3 [Helm of Kaldra](https://web.archive.org/web/20050428000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHelm%5D+%5Bof%5D+%5BKaldra%5D) 4 [Shield of Kaldra](https://web.archive.org/web/20050428000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShield%5D+%5Bof%5D+%5BKaldra%5D) 3 [Sword of Kaldra](https://web.archive.org/web/20050428000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSword%5D+%5Bof%5D+%5BKaldra%5D) 
-
-60 Cards 
-
-##### 1 (11)
-
-4 [Birds of Paradise](https://web.archive.org/web/20050428000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBirds%5D+%5Bof%5D+%5BParadise%5D) 3 [Sensei's Divining Top](https://web.archive.org/web/20050428000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSensei%5D+%5BDivining%5D+%5BTop%5D) 4 [Steelshaper's Gift](https://web.archive.org/web/20050428000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSteelshaper%5D+%5BGift%5D) 
-
-##### 2 (8)
-
-4 [Sakura-Tribe Elder](https://web.archive.org/web/20050428000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSakura-Tribe%5D+%5BElder%5D) 4 [Nourish](https://web.archive.org/web/20050428000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNourish%5D) 
-
-##### 3 (11)
-
-4 [Bottle Gnomes](https://web.archive.org/web/20050428000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBottle%5D+%5BGnomes%5D) 4 [Pulse of the Fields](https://web.archive.org/web/20050428000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPulse%5D+%5Bof%5D+%5Bthe%5D+%5BFields%5D) 3 [Helm of Kaldra](https://web.archive.org/web/20050428000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHelm%5D+%5Bof%5D+%5BKaldra%5D) 
-
-##### 4 (7)
-
-4 [Shield of Kaldra](https://web.archive.org/web/20050428000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShield%5D+%5Bof%5D+%5BKaldra%5D) 3 [Sword of Kaldra](https://web.archive.org/web/20050428000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSword%5D+%5Bof%5D+%5BKaldra%5D) 
-
-37 Cards 
-
-##### Common (34)
-
-7 [Plains](https://web.archive.org/web/20050428000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 11 [Forest](https://web.archive.org/web/20050428000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 4 [Sakura-Tribe Elder](https://web.archive.org/web/20050428000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSakura-Tribe%5D+%5BElder%5D) 4 [Bottle Gnomes](https://web.archive.org/web/20050428000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBottle%5D+%5BGnomes%5D) 4 [Nourish](https://web.archive.org/web/20050428000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNourish%5D) 4 [Shield of Kaldra](https://web.archive.org/web/20050428000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShield%5D+%5Bof%5D+%5BKaldra%5D) 
-
-##### Uncommon (6)
-
-2 [Tranquil Garden](https://web.archive.org/web/20050428000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTranquil%5D+%5BGarden%5D) 4 [Steelshaper's Gift](https://web.archive.org/web/20050428000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSteelshaper%5D+%5BGift%5D) 
-
-##### Rare (17)
-
-3 [Tendo Ice Bridge](https://web.archive.org/web/20050428000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTendo%5D+%5BIce%5D+%5BBridge%5D) 4 [Birds of Paradise](https://web.archive.org/web/20050428000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBirds%5D+%5Bof%5D+%5BParadise%5D) 4 [Pulse of the Fields](https://web.archive.org/web/20050428000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPulse%5D+%5Bof%5D+%5Bthe%5D+%5BFields%5D) 3 [Helm of Kaldra](https://web.archive.org/web/20050428000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHelm%5D+%5Bof%5D+%5BKaldra%5D) 3 [Sword of Kaldra](https://web.archive.org/web/20050428000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSword%5D+%5Bof%5D+%5BKaldra%5D) 
-
-##### Mythic (3)
-
-3 [Sensei's Divining Top](https://web.archive.org/web/20050428000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSensei%5D+%5BDivining%5D+%5BTop%5D) 
-
-60 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Tendo+Ice+Bridge)
-
-[Deal Another Hand](https://web.archive.org/web/20050428000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Birds+of+Paradise)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Helm+of+Kaldra)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Birds+of+Paradise)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Pulse+of+the+Fields)
-
-a:14:{i:0;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Tendo Ice Bridge";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Tranquil Garden";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"7";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Plains";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"11";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Forest";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Birds of Paradise";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Sakura-Tribe Elder";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Bottle Gnomes";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:21:"Sensei's Divining Top";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Steelshaper's Gift";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:7:"Nourish";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Pulse of the Fields";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Helm of Kaldra";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Shield of Kaldra";s:22:"field\_card\_image\_front";a:0:{}}}i:13;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Sword of Kaldra";s:22:"field\_card\_image\_front";a:0:{}}}} 
+<section class="archive-deck" data-deck id="untouchable_kaldra">
+<h2>Untouchable Kaldra</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (12)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBirds%5D+%5Bof%5D+%5BParadise%5D">Birds of Paradise</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSakura-Tribe%5D+%5BElder%5D">Sakura-Tribe Elder</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBottle%5D+%5BGnomes%5D">Bottle Gnomes</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSteelshaper%5D+%5BGift%5D">Steelshaper's Gift</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (8)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNourish%5D">Nourish</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPulse%5D+%5Bof%5D+%5Bthe%5D+%5BFields%5D">Pulse of the Fields</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (13)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSensei%5D+%5BDivining%5D+%5BTop%5D">Sensei's Divining Top</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHelm%5D+%5Bof%5D+%5BKaldra%5D">Helm of Kaldra</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShield%5D+%5Bof%5D+%5BKaldra%5D">Shield of Kaldra</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSword%5D+%5Bof%5D+%5BKaldra%5D">Sword of Kaldra</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (23)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTendo%5D+%5BIce%5D+%5BBridge%5D">Tendo Ice Bridge</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTranquil%5D+%5BGarden%5D">Tranquil Garden</a></li>
+<li data-quantity="7"><span class="archive-deck-quantity">7</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D">Plains</a></li>
+<li data-quantity="11"><span class="archive-deck-quantity">11</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D">Forest</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 ### Karona, False God
 
@@ -303,93 +202,49 @@ Sadly, I didn't get nearly the response to the “mystery” avatar (which most 
 > 
 > “[Swarm of Rats](https://web.archive.org/web/20050428000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Swarm+of+Rats) - Very likely to be good on your side with unblockability and many rats, but if traded away are a small threat.”
 
-#### Random, Filthy Rats!
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (22)
-
-4 [Filth](https://web.archive.org/web/20050428000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFilth%5D) 4 [Ravenous Rats](https://web.archive.org/web/20050428000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRavenous%5D+%5BRats%5D) 4 [Swarm of Rats](https://web.archive.org/web/20050428000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwarm%5D+%5Bof%5D+%5BRats%5D) 2 [Okiba-Gang Shinobi](https://web.archive.org/web/20050428000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOkiba-Gang%5D+%5BShinobi%5D) 2 [Ink-Eyes, Servant of Oni](https://web.archive.org/web/20050428000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInk-Eyes,%5D+%5BServant%5D+%5Bof%5D+%5BOni%5D) 2 [Marrow-Gnawer](https://web.archive.org/web/20050428000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMarrow-Gnawer%5D) 2 [Nezumi Cutthroat](https://web.archive.org/web/20050428000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNezumi%5D+%5BCutthroat%5D) 2 [Throat Slitter](https://web.archive.org/web/20050428000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThroat%5D+%5BSlitter%5D) 
-
-##### Sorcery (12)
-
-4 [Night's Whisper](https://web.archive.org/web/20050428000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNight%5D+%5BWhisper%5D) 4 [Aphetto Dredging](https://web.archive.org/web/20050428000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAphetto%5D+%5BDredging%5D) 4 [Corrupt](https://web.archive.org/web/20050428000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCorrupt%5D) 
-
-##### Instant (2)
-
-2 [Entomb](https://web.archive.org/web/20050428000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEntomb%5D) 
-
-##### Land (24)
-
-24 [Swamp](https://web.archive.org/web/20050428000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 
-
-60 Cards 
-
-##### Black (36)
-
-4 [Filth](https://web.archive.org/web/20050428000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFilth%5D) 4 [Ravenous Rats](https://web.archive.org/web/20050428000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRavenous%5D+%5BRats%5D) 4 [Swarm of Rats](https://web.archive.org/web/20050428000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwarm%5D+%5Bof%5D+%5BRats%5D) 2 [Okiba-Gang Shinobi](https://web.archive.org/web/20050428000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOkiba-Gang%5D+%5BShinobi%5D) 2 [Ink-Eyes, Servant of Oni](https://web.archive.org/web/20050428000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInk-Eyes,%5D+%5BServant%5D+%5Bof%5D+%5BOni%5D) 2 [Marrow-Gnawer](https://web.archive.org/web/20050428000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMarrow-Gnawer%5D) 2 [Nezumi Cutthroat](https://web.archive.org/web/20050428000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNezumi%5D+%5BCutthroat%5D) 2 [Throat Slitter](https://web.archive.org/web/20050428000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThroat%5D+%5BSlitter%5D) 2 [Entomb](https://web.archive.org/web/20050428000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEntomb%5D) 4 [Night's Whisper](https://web.archive.org/web/20050428000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNight%5D+%5BWhisper%5D) 4 [Aphetto Dredging](https://web.archive.org/web/20050428000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAphetto%5D+%5BDredging%5D) 4 [Corrupt](https://web.archive.org/web/20050428000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCorrupt%5D) 
-
-##### Colorless (24)
-
-24 [Swamp](https://web.archive.org/web/20050428000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 
-
-60 Cards 
-
-##### 1 (2)
-
-2 [Entomb](https://web.archive.org/web/20050428000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEntomb%5D) 
-
-##### 2 (14)
-
-4 [Ravenous Rats](https://web.archive.org/web/20050428000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRavenous%5D+%5BRats%5D) 4 [Swarm of Rats](https://web.archive.org/web/20050428000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwarm%5D+%5Bof%5D+%5BRats%5D) 2 [Nezumi Cutthroat](https://web.archive.org/web/20050428000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNezumi%5D+%5BCutthroat%5D) 4 [Night's Whisper](https://web.archive.org/web/20050428000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNight%5D+%5BWhisper%5D) 
-
-##### 4 (8)
-
-4 [Filth](https://web.archive.org/web/20050428000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFilth%5D) 4 [Aphetto Dredging](https://web.archive.org/web/20050428000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAphetto%5D+%5BDredging%5D) 
-
-##### 5 (6)
-
-2 [Okiba-Gang Shinobi](https://web.archive.org/web/20050428000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOkiba-Gang%5D+%5BShinobi%5D) 2 [Marrow-Gnawer](https://web.archive.org/web/20050428000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMarrow-Gnawer%5D) 2 [Throat Slitter](https://web.archive.org/web/20050428000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThroat%5D+%5BSlitter%5D) 
-
-##### 6 (6)
-
-2 [Ink-Eyes, Servant of Oni](https://web.archive.org/web/20050428000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInk-Eyes,%5D+%5BServant%5D+%5Bof%5D+%5BOni%5D) 4 [Corrupt](https://web.archive.org/web/20050428000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCorrupt%5D) 
-
-36 Cards 
-
-##### Common (42)
-
-24 [Swamp](https://web.archive.org/web/20050428000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 4 [Ravenous Rats](https://web.archive.org/web/20050428000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRavenous%5D+%5BRats%5D) 2 [Okiba-Gang Shinobi](https://web.archive.org/web/20050428000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOkiba-Gang%5D+%5BShinobi%5D) 2 [Nezumi Cutthroat](https://web.archive.org/web/20050428000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNezumi%5D+%5BCutthroat%5D) 2 [Entomb](https://web.archive.org/web/20050428000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEntomb%5D) 4 [Night's Whisper](https://web.archive.org/web/20050428000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNight%5D+%5BWhisper%5D) 4 [Aphetto Dredging](https://web.archive.org/web/20050428000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAphetto%5D+%5BDredging%5D) 
-
-##### Uncommon (14)
-
-4 [Filth](https://web.archive.org/web/20050428000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFilth%5D) 4 [Swarm of Rats](https://web.archive.org/web/20050428000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwarm%5D+%5Bof%5D+%5BRats%5D) 2 [Throat Slitter](https://web.archive.org/web/20050428000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThroat%5D+%5BSlitter%5D) 4 [Corrupt](https://web.archive.org/web/20050428000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCorrupt%5D) 
-
-##### Rare (4)
-
-2 [Ink-Eyes, Servant of Oni](https://web.archive.org/web/20050428000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInk-Eyes,%5D+%5BServant%5D+%5Bof%5D+%5BOni%5D) 2 [Marrow-Gnawer](https://web.archive.org/web/20050428000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMarrow-Gnawer%5D) 
-
-60 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-
-[Deal Another Hand](https://web.archive.org/web/20050428000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Filth)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Nezumi+Cutthroat)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Ravenous+Rats)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Okiba-Gang+Shinobi)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-
-a:13:{i:0;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"24";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:5:"Swamp";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:5:"Filth";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Ravenous Rats";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Swarm of Rats";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Okiba-Gang Shinobi";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:24:"Ink-Eyes, Servant of Oni";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Marrow-Gnawer";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Nezumi Cutthroat";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Throat Slitter";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Entomb";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Night's Whisper";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Aphetto Dredging";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:7:"Corrupt";s:22:"field\_card\_image\_front";a:0:{}}}} 
+<section class="archive-deck" data-deck id="random_filthy_rats">
+<h2>Random, Filthy Rats!</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (22)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFilth%5D">Filth</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRavenous%5D+%5BRats%5D">Ravenous Rats</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwarm%5D+%5Bof%5D+%5BRats%5D">Swarm of Rats</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOkiba-Gang%5D+%5BShinobi%5D">Okiba-Gang Shinobi</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInk-Eyes,%5D+%5BServant%5D+%5Bof%5D+%5BOni%5D">Ink-Eyes, Servant of Oni</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMarrow-Gnawer%5D">Marrow-Gnawer</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNezumi%5D+%5BCutthroat%5D">Nezumi Cutthroat</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThroat%5D+%5BSlitter%5D">Throat Slitter</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (12)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNight%5D+%5BWhisper%5D">Night's Whisper</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAphetto%5D+%5BDredging%5D">Aphetto Dredging</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCorrupt%5D">Corrupt</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (2)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEntomb%5D">Entomb</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (24)</h4>
+<ul>
+<li data-quantity="24"><span class="archive-deck-quantity">24</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D">Swamp</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 It occurs to me that many of *Odyssey's* themes would work nicely with Karona, especially the Incarnations and threshold creatures.
 
@@ -399,105 +254,55 @@ It occurs to me that many of *Odyssey's* themes would work nicely with Karona, e
 
 Being able to get into twice as many creature fights led me to think about creatures that do bad things to creatures when they get into fights. Which of course led me to snakes. The *Kamigawa* block snake ability of tapping down creatures they fight with seemed perfect. Earlier snakes like [Tangle Asp](https://web.archive.org/web/20050428000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tangle+Asp) and [Voracious Cobra](https://web.archive.org/web/20050428000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Voracious+Cobra) are even more deadly; [Voracious Cobra](https://web.archive.org/web/20050428000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Voracious+Cobra) in particular can take out *two* creatures and destroy them with first strike before they take any damage. And of course, any snake deck needs Seshiro leading the way. I also thought it would be handy to get “combo” with this Avatar's ability and play [Familiar Ground](https://web.archive.org/web/20050428000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Familiar+Ground), making all of your creatures unblockable. This is particularly potent with Seshiro in play and can get downright nasty with Shisato. When going on offense like this, [Sosuke's Summons](https://web.archive.org/web/20050428000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sosuke%27s+Summons) token creatures become super chump blockers, really holding back counteroffensives.
 
-#### Two-Headed Snakessss
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (22)
-
-4 [Voracious Cobra](https://web.archive.org/web/20050428000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVoracious%5D+%5BCobra%5D) 4 [Tangle Asp](https://web.archive.org/web/20050428000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTangle%5D+%5BAsp%5D) 4 [Matsu-Tribe Sniper](https://web.archive.org/web/20050428000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMatsu-Tribe%5D+%5BSniper%5D) 4 [Orochi Ranger](https://web.archive.org/web/20050428000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOrochi%5D+%5BRanger%5D) 4 [Seshiro the Anointed](https://web.archive.org/web/20050428000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeshiro%5D+%5Bthe%5D+%5BAnointed%5D) 1 [Shisato, Whispering Hunter](https://web.archive.org/web/20050428000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShisato,%5D+%5BWhispering%5D+%5BHunter%5D) 1 [Sosuke, Son of Seshiro](https://web.archive.org/web/20050428000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSosuke,%5D+%5BSon%5D+%5Bof%5D+%5BSeshiro%5D) 
-
-##### Sorcery (6)
-
-4 [Sosuke's Summons](https://web.archive.org/web/20050428000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSosuke%5D+%5BSummons%5D) 2 [Time of Need](https://web.archive.org/web/20050428000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTime%5D+%5Bof%5D+%5BNeed%5D) 
-
-##### Instant (4)
-
-4 [Shock](https://web.archive.org/web/20050428000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShock%5D) 
-
-##### Enchantment (4)
-
-4 [Familiar Ground](https://web.archive.org/web/20050428000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFamiliar%5D+%5BGround%5D) 
-
-##### Land (24)
-
-14 [Forest](https://web.archive.org/web/20050428000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 6 [Mountain](https://web.archive.org/web/20050428000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 4 [Karplusan Forest](https://web.archive.org/web/20050428000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKarplusan%5D+%5BForest%5D) 
-
-60 Cards 
-
-##### Red (4)
-
-4 [Shock](https://web.archive.org/web/20050428000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShock%5D) 
-
-##### Green (28)
-
-4 [Tangle Asp](https://web.archive.org/web/20050428000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTangle%5D+%5BAsp%5D) 4 [Matsu-Tribe Sniper](https://web.archive.org/web/20050428000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMatsu-Tribe%5D+%5BSniper%5D) 4 [Orochi Ranger](https://web.archive.org/web/20050428000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOrochi%5D+%5BRanger%5D) 4 [Seshiro the Anointed](https://web.archive.org/web/20050428000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeshiro%5D+%5Bthe%5D+%5BAnointed%5D) 1 [Shisato, Whispering Hunter](https://web.archive.org/web/20050428000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShisato,%5D+%5BWhispering%5D+%5BHunter%5D) 1 [Sosuke, Son of Seshiro](https://web.archive.org/web/20050428000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSosuke,%5D+%5BSon%5D+%5Bof%5D+%5BSeshiro%5D) 4 [Familiar Ground](https://web.archive.org/web/20050428000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFamiliar%5D+%5BGround%5D) 4 [Sosuke's Summons](https://web.archive.org/web/20050428000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSosuke%5D+%5BSummons%5D) 2 [Time of Need](https://web.archive.org/web/20050428000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTime%5D+%5Bof%5D+%5BNeed%5D) 
-
-##### Multi colored (4)
-
-4 [Voracious Cobra](https://web.archive.org/web/20050428000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVoracious%5D+%5BCobra%5D) 
-
-##### Colorless (24)
-
-14 [Forest](https://web.archive.org/web/20050428000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 6 [Mountain](https://web.archive.org/web/20050428000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 4 [Karplusan Forest](https://web.archive.org/web/20050428000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKarplusan%5D+%5BForest%5D) 
-
-60 Cards 
-
-##### 1 (4)
-
-4 [Shock](https://web.archive.org/web/20050428000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShock%5D) 
-
-##### 2 (14)
-
-4 [Tangle Asp](https://web.archive.org/web/20050428000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTangle%5D+%5BAsp%5D) 4 [Matsu-Tribe Sniper](https://web.archive.org/web/20050428000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMatsu-Tribe%5D+%5BSniper%5D) 4 [Orochi Ranger](https://web.archive.org/web/20050428000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOrochi%5D+%5BRanger%5D) 2 [Time of Need](https://web.archive.org/web/20050428000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTime%5D+%5Bof%5D+%5BNeed%5D) 
-
-##### 3 (8)
-
-4 [Familiar Ground](https://web.archive.org/web/20050428000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFamiliar%5D+%5BGround%5D) 4 [Sosuke's Summons](https://web.archive.org/web/20050428000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSosuke%5D+%5BSummons%5D) 
-
-##### 4 (6)
-
-4 [Voracious Cobra](https://web.archive.org/web/20050428000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVoracious%5D+%5BCobra%5D) 1 [Shisato, Whispering Hunter](https://web.archive.org/web/20050428000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShisato,%5D+%5BWhispering%5D+%5BHunter%5D) 1 [Sosuke, Son of Seshiro](https://web.archive.org/web/20050428000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSosuke,%5D+%5BSon%5D+%5Bof%5D+%5BSeshiro%5D) 
-
-##### 6 (4)
-
-4 [Seshiro the Anointed](https://web.archive.org/web/20050428000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeshiro%5D+%5Bthe%5D+%5BAnointed%5D) 
-
-36 Cards 
-
-##### Common (38)
-
-14 [Forest](https://web.archive.org/web/20050428000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 6 [Mountain](https://web.archive.org/web/20050428000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 4 [Tangle Asp](https://web.archive.org/web/20050428000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTangle%5D+%5BAsp%5D) 4 [Matsu-Tribe Sniper](https://web.archive.org/web/20050428000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMatsu-Tribe%5D+%5BSniper%5D) 4 [Orochi Ranger](https://web.archive.org/web/20050428000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOrochi%5D+%5BRanger%5D) 4 [Shock](https://web.archive.org/web/20050428000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShock%5D) 2 [Time of Need](https://web.archive.org/web/20050428000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTime%5D+%5Bof%5D+%5BNeed%5D) 
-
-##### Uncommon (13)
-
-4 [Voracious Cobra](https://web.archive.org/web/20050428000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVoracious%5D+%5BCobra%5D) 1 [Sosuke, Son of Seshiro](https://web.archive.org/web/20050428000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSosuke,%5D+%5BSon%5D+%5Bof%5D+%5BSeshiro%5D) 4 [Familiar Ground](https://web.archive.org/web/20050428000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFamiliar%5D+%5BGround%5D) 4 [Sosuke's Summons](https://web.archive.org/web/20050428000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSosuke%5D+%5BSummons%5D) 
-
-##### Rare (9)
-
-4 [Karplusan Forest](https://web.archive.org/web/20050428000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKarplusan%5D+%5BForest%5D) 4 [Seshiro the Anointed](https://web.archive.org/web/20050428000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeshiro%5D+%5Bthe%5D+%5BAnointed%5D) 1 [Shisato, Whispering Hunter](https://web.archive.org/web/20050428000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShisato,%5D+%5BWhispering%5D+%5BHunter%5D) 
-
-60 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-
-[Deal Another Hand](https://web.archive.org/web/20050428000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Matsu-Tribe+Sniper)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Familiar+Ground)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Voracious+Cobra)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Familiar+Ground)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-
-a:14:{i:0;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"14";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Forest";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"6";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Mountain";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Karplusan Forest";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Voracious Cobra";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Tangle Asp";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Matsu-Tribe Sniper";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Orochi Ranger";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Seshiro the Anointed";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:26:"Shisato, Whispering Hunter";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:22:"Sosuke, Son of Seshiro";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Familiar Ground";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:5:"Shock";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Sosuke's Summons";s:22:"field\_card\_image\_front";a:0:{}}}i:13;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Time of Need";s:22:"field\_card\_image\_front";a:0:{}}}} 
+<section class="archive-deck" data-deck id="two-headed_snakessss">
+<h2>Two-Headed Snakessss</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (22)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVoracious%5D+%5BCobra%5D">Voracious Cobra</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTangle%5D+%5BAsp%5D">Tangle Asp</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMatsu-Tribe%5D+%5BSniper%5D">Matsu-Tribe Sniper</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOrochi%5D+%5BRanger%5D">Orochi Ranger</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeshiro%5D+%5Bthe%5D+%5BAnointed%5D">Seshiro the Anointed</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShisato,%5D+%5BWhispering%5D+%5BHunter%5D">Shisato, Whispering Hunter</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSosuke,%5D+%5BSon%5D+%5Bof%5D+%5BSeshiro%5D">Sosuke, Son of Seshiro</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (6)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSosuke%5D+%5BSummons%5D">Sosuke's Summons</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTime%5D+%5Bof%5D+%5BNeed%5D">Time of Need</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShock%5D">Shock</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFamiliar%5D+%5BGround%5D">Familiar Ground</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (24)</h4>
+<ul>
+<li data-quantity="14"><span class="archive-deck-quantity">14</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D">Forest</a></li>
+<li data-quantity="6"><span class="archive-deck-quantity">6</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D">Mountain</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKarplusan%5D+%5BForest%5D">Karplusan Forest</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 ### Elvish Champion
 
@@ -505,77 +310,40 @@ a:14:{i:0;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"14";s:
 
 Combo lovers will be thrilled to be able to get a huge jump-start on their mana, but I just couldn't bring myself to go there. This was the *Elvish Champion*, starting the game with a free [Llanowar Elves](https://web.archive.org/web/20050428000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Llanowar+Elves) to turbo charge the swarm! With a hand size of eight I imagine this deck can just explode a ton of elves into play in the early turns.
 
-#### Turbo Elves
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (40)
-
-4 [Taunting Elf](https://web.archive.org/web/20050428000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTaunting%5D+%5BElf%5D) 4 [Llanowar Elves](https://web.archive.org/web/20050428000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLlanowar%5D+%5BElves%5D) 3 [Wirewood Symbiote](https://web.archive.org/web/20050428000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWirewood%5D+%5BSymbiote%5D) 4 [Bloodline Shaman](https://web.archive.org/web/20050428000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBloodline%5D+%5BShaman%5D) 4 [Wirewood Hivemaster](https://web.archive.org/web/20050428000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWirewood%5D+%5BHivemaster%5D) 4 [Wirewood Herald](https://web.archive.org/web/20050428000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWirewood%5D+%5BHerald%5D) 3 [Tribal Forcemage](https://web.archive.org/web/20050428000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTribal%5D+%5BForcemage%5D) 4 [Viridian Zealot](https://web.archive.org/web/20050428000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BViridian%5D+%5BZealot%5D) 3 [Gempalm Strider](https://web.archive.org/web/20050428000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGempalm%5D+%5BStrider%5D) 1 [Caller of the Claw](https://web.archive.org/web/20050428000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCaller%5D+%5Bof%5D+%5Bthe%5D+%5BClaw%5D) 2 [Viridian Shaman](https://web.archive.org/web/20050428000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BViridian%5D+%5BShaman%5D) 4 [Timberwatch Elf](https://web.archive.org/web/20050428000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTimberwatch%5D+%5BElf%5D) 
-
-##### Land (20)
-
-4 [Wirewood Lodge](https://web.archive.org/web/20050428000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWirewood%5D+%5BLodge%5D) 16 [Forest](https://web.archive.org/web/20050428000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 
-
-60 Cards 
-
-##### Green (40)
-
-4 [Taunting Elf](https://web.archive.org/web/20050428000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTaunting%5D+%5BElf%5D) 4 [Llanowar Elves](https://web.archive.org/web/20050428000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLlanowar%5D+%5BElves%5D) 3 [Wirewood Symbiote](https://web.archive.org/web/20050428000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWirewood%5D+%5BSymbiote%5D) 4 [Bloodline Shaman](https://web.archive.org/web/20050428000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBloodline%5D+%5BShaman%5D) 4 [Wirewood Hivemaster](https://web.archive.org/web/20050428000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWirewood%5D+%5BHivemaster%5D) 4 [Wirewood Herald](https://web.archive.org/web/20050428000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWirewood%5D+%5BHerald%5D) 3 [Tribal Forcemage](https://web.archive.org/web/20050428000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTribal%5D+%5BForcemage%5D) 4 [Viridian Zealot](https://web.archive.org/web/20050428000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BViridian%5D+%5BZealot%5D) 3 [Gempalm Strider](https://web.archive.org/web/20050428000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGempalm%5D+%5BStrider%5D) 1 [Caller of the Claw](https://web.archive.org/web/20050428000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCaller%5D+%5Bof%5D+%5Bthe%5D+%5BClaw%5D) 2 [Viridian Shaman](https://web.archive.org/web/20050428000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BViridian%5D+%5BShaman%5D) 4 [Timberwatch Elf](https://web.archive.org/web/20050428000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTimberwatch%5D+%5BElf%5D) 
-
-##### Colorless (20)
-
-4 [Wirewood Lodge](https://web.archive.org/web/20050428000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWirewood%5D+%5BLodge%5D) 16 [Forest](https://web.archive.org/web/20050428000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 
-
-60 Cards 
-
-##### 1 (11)
-
-4 [Taunting Elf](https://web.archive.org/web/20050428000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTaunting%5D+%5BElf%5D) 4 [Llanowar Elves](https://web.archive.org/web/20050428000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLlanowar%5D+%5BElves%5D) 3 [Wirewood Symbiote](https://web.archive.org/web/20050428000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWirewood%5D+%5BSymbiote%5D) 
-
-##### 2 (22)
-
-4 [Bloodline Shaman](https://web.archive.org/web/20050428000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBloodline%5D+%5BShaman%5D) 4 [Wirewood Hivemaster](https://web.archive.org/web/20050428000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWirewood%5D+%5BHivemaster%5D) 4 [Wirewood Herald](https://web.archive.org/web/20050428000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWirewood%5D+%5BHerald%5D) 3 [Tribal Forcemage](https://web.archive.org/web/20050428000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTribal%5D+%5BForcemage%5D) 4 [Viridian Zealot](https://web.archive.org/web/20050428000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BViridian%5D+%5BZealot%5D) 3 [Gempalm Strider](https://web.archive.org/web/20050428000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGempalm%5D+%5BStrider%5D) 
-
-##### 3 (7)
-
-1 [Caller of the Claw](https://web.archive.org/web/20050428000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCaller%5D+%5Bof%5D+%5Bthe%5D+%5BClaw%5D) 2 [Viridian Shaman](https://web.archive.org/web/20050428000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BViridian%5D+%5BShaman%5D) 4 [Timberwatch Elf](https://web.archive.org/web/20050428000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTimberwatch%5D+%5BElf%5D) 
-
-40 Cards 
-
-##### Common (32)
-
-16 [Forest](https://web.archive.org/web/20050428000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 4 [Taunting Elf](https://web.archive.org/web/20050428000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTaunting%5D+%5BElf%5D) 4 [Llanowar Elves](https://web.archive.org/web/20050428000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLlanowar%5D+%5BElves%5D) 4 [Wirewood Herald](https://web.archive.org/web/20050428000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWirewood%5D+%5BHerald%5D) 4 [Timberwatch Elf](https://web.archive.org/web/20050428000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTimberwatch%5D+%5BElf%5D) 
-
-##### Uncommon (20)
-
-4 [Wirewood Lodge](https://web.archive.org/web/20050428000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWirewood%5D+%5BLodge%5D) 3 [Wirewood Symbiote](https://web.archive.org/web/20050428000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWirewood%5D+%5BSymbiote%5D) 4 [Bloodline Shaman](https://web.archive.org/web/20050428000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBloodline%5D+%5BShaman%5D) 4 [Wirewood Hivemaster](https://web.archive.org/web/20050428000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWirewood%5D+%5BHivemaster%5D) 3 [Gempalm Strider](https://web.archive.org/web/20050428000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGempalm%5D+%5BStrider%5D) 2 [Viridian Shaman](https://web.archive.org/web/20050428000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BViridian%5D+%5BShaman%5D) 
-
-##### Rare (8)
-
-3 [Tribal Forcemage](https://web.archive.org/web/20050428000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTribal%5D+%5BForcemage%5D) 4 [Viridian Zealot](https://web.archive.org/web/20050428000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BViridian%5D+%5BZealot%5D) 1 [Caller of the Claw](https://web.archive.org/web/20050428000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCaller%5D+%5Bof%5D+%5Bthe%5D+%5BClaw%5D) 
-
-60 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Wirewood+Lodge)
-
-[Deal Another Hand](https://web.archive.org/web/20050428000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Timberwatch+Elf)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Wirewood+Lodge)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Wirewood+Hivemaster)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Llanowar+Elves)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Timberwatch+Elf)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Wirewood+Hivemaster)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Wirewood+Herald)
-
-a:14:{i:0;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Wirewood Lodge";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"16";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Forest";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Taunting Elf";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Llanowar Elves";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Wirewood Symbiote";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Bloodline Shaman";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Wirewood Hivemaster";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Wirewood Herald";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Tribal Forcemage";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Viridian Zealot";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Gempalm Strider";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Caller of the Claw";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Viridian Shaman";s:22:"field\_card\_image\_front";a:0:{}}}i:13;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Timberwatch Elf";s:22:"field\_card\_image\_front";a:0:{}}}} 
+<section class="archive-deck" data-deck id="turbo_elves">
+<h2>Turbo Elves</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (40)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTaunting%5D+%5BElf%5D">Taunting Elf</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLlanowar%5D+%5BElves%5D">Llanowar Elves</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWirewood%5D+%5BSymbiote%5D">Wirewood Symbiote</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBloodline%5D+%5BShaman%5D">Bloodline Shaman</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWirewood%5D+%5BHivemaster%5D">Wirewood Hivemaster</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWirewood%5D+%5BHerald%5D">Wirewood Herald</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTribal%5D+%5BForcemage%5D">Tribal Forcemage</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BViridian%5D+%5BZealot%5D">Viridian Zealot</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGempalm%5D+%5BStrider%5D">Gempalm Strider</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCaller%5D+%5Bof%5D+%5Bthe%5D+%5BClaw%5D">Caller of the Claw</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BViridian%5D+%5BShaman%5D">Viridian Shaman</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTimberwatch%5D+%5BElf%5D">Timberwatch Elf</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (20)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWirewood%5D+%5BLodge%5D">Wirewood Lodge</a></li>
+<li data-quantity="16"><span class="archive-deck-quantity">16</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D">Forest</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 ### Royal Assassin
 
@@ -583,81 +351,44 @@ a:14:{i:0;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9
 
 Interestingly, this reminded me a little bit of the old Vanguard Gerrard, for which I had a nice, fast goblin deck that took advantage of the extra draw power each turn. I decided to update that and make this a front-loaded Goblin deck that is designed to just spit out tons of fast, cheap Goblins and just win before the life loss kills you. Suicidal? Oh yes! *CHARGE!!!*
 
-#### Royal Goblin Mob
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (38)
-
-4 [Skirk Prospector](https://web.archive.org/web/20050428000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkirk%5D+%5BProspector%5D) 4 [Goblin Sledder](https://web.archive.org/web/20050428000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BSledder%5D) 4 [Goblin Grappler](https://web.archive.org/web/20050428000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BGrappler%5D) 4 [Akki Avalanchers](https://web.archive.org/web/20050428000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAkki%5D+%5BAvalanchers%5D) 4 [Goblin Piledriver](https://web.archive.org/web/20050428000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BPiledriver%5D) 4 [Akki Raider](https://web.archive.org/web/20050428000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAkki%5D+%5BRaider%5D) 3 [Goblin Brigand](https://web.archive.org/web/20050428000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BBrigand%5D) 3 [Goblin Raider](https://web.archive.org/web/20050428000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BRaider%5D) 4 [Gempalm Incinerator](https://web.archive.org/web/20050428000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGempalm%5D+%5BIncinerator%5D) 4 [Goblin Sharpshooter](https://web.archive.org/web/20050428000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BSharpshooter%5D) 
-
-##### Artifact (4)
-
-4 [Aether Vial](https://web.archive.org/web/20050428000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAether%5D+%5BVial%5D) 
-
-##### Land (18)
-
-2 [Goblin Burrows](https://web.archive.org/web/20050428000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BBurrows%5D) 16 [Mountain](https://web.archive.org/web/20050428000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 
-
-60 Cards 
-
-##### Red (38)
-
-4 [Skirk Prospector](https://web.archive.org/web/20050428000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkirk%5D+%5BProspector%5D) 4 [Goblin Sledder](https://web.archive.org/web/20050428000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BSledder%5D) 4 [Goblin Grappler](https://web.archive.org/web/20050428000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BGrappler%5D) 4 [Akki Avalanchers](https://web.archive.org/web/20050428000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAkki%5D+%5BAvalanchers%5D) 4 [Goblin Piledriver](https://web.archive.org/web/20050428000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BPiledriver%5D) 4 [Akki Raider](https://web.archive.org/web/20050428000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAkki%5D+%5BRaider%5D) 3 [Goblin Brigand](https://web.archive.org/web/20050428000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BBrigand%5D) 3 [Goblin Raider](https://web.archive.org/web/20050428000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BRaider%5D) 4 [Gempalm Incinerator](https://web.archive.org/web/20050428000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGempalm%5D+%5BIncinerator%5D) 4 [Goblin Sharpshooter](https://web.archive.org/web/20050428000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BSharpshooter%5D) 
-
-##### Colorless (22)
-
-2 [Goblin Burrows](https://web.archive.org/web/20050428000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BBurrows%5D) 16 [Mountain](https://web.archive.org/web/20050428000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 4 [Aether Vial](https://web.archive.org/web/20050428000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAether%5D+%5BVial%5D) 
-
-60 Cards 
-
-##### 1 (20)
-
-4 [Skirk Prospector](https://web.archive.org/web/20050428000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkirk%5D+%5BProspector%5D) 4 [Goblin Sledder](https://web.archive.org/web/20050428000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BSledder%5D) 4 [Goblin Grappler](https://web.archive.org/web/20050428000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BGrappler%5D) 4 [Akki Avalanchers](https://web.archive.org/web/20050428000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAkki%5D+%5BAvalanchers%5D) 4 [Aether Vial](https://web.archive.org/web/20050428000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAether%5D+%5BVial%5D) 
-
-##### 2 (14)
-
-4 [Goblin Piledriver](https://web.archive.org/web/20050428000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BPiledriver%5D) 4 [Akki Raider](https://web.archive.org/web/20050428000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAkki%5D+%5BRaider%5D) 3 [Goblin Brigand](https://web.archive.org/web/20050428000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BBrigand%5D) 3 [Goblin Raider](https://web.archive.org/web/20050428000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BRaider%5D) 
-
-##### 3 (8)
-
-4 [Gempalm Incinerator](https://web.archive.org/web/20050428000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGempalm%5D+%5BIncinerator%5D) 4 [Goblin Sharpshooter](https://web.archive.org/web/20050428000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BSharpshooter%5D) 
-
-42 Cards 
-
-##### Common (38)
-
-16 [Mountain](https://web.archive.org/web/20050428000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 4 [Skirk Prospector](https://web.archive.org/web/20050428000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkirk%5D+%5BProspector%5D) 4 [Goblin Sledder](https://web.archive.org/web/20050428000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BSledder%5D) 4 [Goblin Grappler](https://web.archive.org/web/20050428000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BGrappler%5D) 4 [Akki Avalanchers](https://web.archive.org/web/20050428000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAkki%5D+%5BAvalanchers%5D) 3 [Goblin Brigand](https://web.archive.org/web/20050428000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BBrigand%5D) 3 [Goblin Raider](https://web.archive.org/web/20050428000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BRaider%5D) 
-
-##### Uncommon (10)
-
-2 [Goblin Burrows](https://web.archive.org/web/20050428000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BBurrows%5D) 4 [Akki Raider](https://web.archive.org/web/20050428000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAkki%5D+%5BRaider%5D) 4 [Gempalm Incinerator](https://web.archive.org/web/20050428000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGempalm%5D+%5BIncinerator%5D) 
-
-##### Rare (12)
-
-4 [Goblin Piledriver](https://web.archive.org/web/20050428000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BPiledriver%5D) 4 [Goblin Sharpshooter](https://web.archive.org/web/20050428000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BSharpshooter%5D) 4 [Aether Vial](https://web.archive.org/web/20050428000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAether%5D+%5BVial%5D) 
-
-60 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Goblin+Burrows)
-
-[Deal Another Hand](https://web.archive.org/web/20050428000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Goblin+Raider)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Akki+Raider)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Akki+Avalanchers)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Goblin+Piledriver)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Aether+Vial)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Goblin+Grappler)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-
-a:13:{i:0;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Goblin Burrows";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"16";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Mountain";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Skirk Prospector";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Goblin Sledder";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Goblin Grappler";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Akki Avalanchers";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Goblin Piledriver";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Akki Raider";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Goblin Brigand";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Goblin Raider";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Gempalm Incinerator";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Goblin Sharpshooter";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Aether Vial";s:22:"field\_card\_image\_front";a:0:{}}}} 
+<section class="archive-deck" data-deck id="royal_goblin_mob">
+<h2>Royal Goblin Mob</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (38)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkirk%5D+%5BProspector%5D">Skirk Prospector</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BSledder%5D">Goblin Sledder</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BGrappler%5D">Goblin Grappler</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAkki%5D+%5BAvalanchers%5D">Akki Avalanchers</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BPiledriver%5D">Goblin Piledriver</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAkki%5D+%5BRaider%5D">Akki Raider</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BBrigand%5D">Goblin Brigand</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BRaider%5D">Goblin Raider</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGempalm%5D+%5BIncinerator%5D">Gempalm Incinerator</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BSharpshooter%5D">Goblin Sharpshooter</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAether%5D+%5BVial%5D">Aether Vial</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (18)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BBurrows%5D">Goblin Burrows</a></li>
+<li data-quantity="16"><span class="archive-deck-quantity">16</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D">Mountain</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 ### Akroma, Angel of Wrath
 
@@ -665,97 +396,48 @@ a:13:{i:0;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"2";s:9
 
 Green's already got some of the best creatures in the game, so why not make them that much better? A first-striking, protection from red [Sakura-Tribe Elder](https://web.archive.org/web/20050428000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sakura-Tribe+Elder) can certainly put a crimp in your opponent's [Slith Firewalker](https://web.archive.org/web/20050428000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Slith+Firewalker) plans. A trampling, regenerating, cannot be targeted by your opponent [Troll Ascetic](https://web.archive.org/web/20050428000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Troll+Ascetic) with Vigilance equipped with an [Umezawa's Jitte](https://web.archive.org/web/20050428000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Umezawa%27s+Jitte) has got to be scary. What about a flying, hasted [Kodama of the North Tree](https://web.archive.org/web/20050428000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kodama+of+the+North+Tree)? What's really going to be fun is casting [Beacon of Creation](https://web.archive.org/web/20050428000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Beacon+of+Creation) for six or seven insects, each with two random abilities!
 
-#### Green Critters of Wrath
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (25)
-
-4 [Birds of Paradise](https://web.archive.org/web/20050428000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBirds%5D+%5Bof%5D+%5BParadise%5D) 4 [Sakura-Tribe Elder](https://web.archive.org/web/20050428000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSakura-Tribe%5D+%5BElder%5D) 3 [Viridian Zealot](https://web.archive.org/web/20050428000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BViridian%5D+%5BZealot%5D) 4 [Troll Ascetic](https://web.archive.org/web/20050428000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTroll%5D+%5BAscetic%5D) 4 [Eternal Witness](https://web.archive.org/web/20050428000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEternal%5D+%5BWitness%5D) 3 [Solemn Simulacrum](https://web.archive.org/web/20050428000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSolemn%5D+%5BSimulacrum%5D) 3 [Kodama of the North Tree](https://web.archive.org/web/20050428000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKodama%5D+%5Bof%5D+%5Bthe%5D+%5BNorth%5D+%5BTree%5D) 
-
-##### Sorcery (4)
-
-4 [Beacon of Creation](https://web.archive.org/web/20050428000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBeacon%5D+%5Bof%5D+%5BCreation%5D) 
-
-##### Artifact (9)
-
-3 [Sensei's Divining Top](https://web.archive.org/web/20050428000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSensei%5D+%5BDivining%5D+%5BTop%5D) 4 [Umezawa's Jitte](https://web.archive.org/web/20050428000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUmezawa%5D+%5BJitte%5D) 2 [Sword of Fire and Ice](https://web.archive.org/web/20050428000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSword%5D+%5Bof%5D+%5BFire%5D+%5Band%5D+%5BIce%5D) 
-
-##### Land (22)
-
-22 [Forest](https://web.archive.org/web/20050428000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 
-
-60 Cards 
-
-##### Green (26)
-
-4 [Birds of Paradise](https://web.archive.org/web/20050428000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBirds%5D+%5Bof%5D+%5BParadise%5D) 4 [Sakura-Tribe Elder](https://web.archive.org/web/20050428000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSakura-Tribe%5D+%5BElder%5D) 3 [Viridian Zealot](https://web.archive.org/web/20050428000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BViridian%5D+%5BZealot%5D) 4 [Troll Ascetic](https://web.archive.org/web/20050428000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTroll%5D+%5BAscetic%5D) 4 [Eternal Witness](https://web.archive.org/web/20050428000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEternal%5D+%5BWitness%5D) 3 [Kodama of the North Tree](https://web.archive.org/web/20050428000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKodama%5D+%5Bof%5D+%5Bthe%5D+%5BNorth%5D+%5BTree%5D) 4 [Beacon of Creation](https://web.archive.org/web/20050428000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBeacon%5D+%5Bof%5D+%5BCreation%5D) 
-
-##### Colorless (34)
-
-22 [Forest](https://web.archive.org/web/20050428000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 3 [Solemn Simulacrum](https://web.archive.org/web/20050428000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSolemn%5D+%5BSimulacrum%5D) 3 [Sensei's Divining Top](https://web.archive.org/web/20050428000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSensei%5D+%5BDivining%5D+%5BTop%5D) 4 [Umezawa's Jitte](https://web.archive.org/web/20050428000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUmezawa%5D+%5BJitte%5D) 2 [Sword of Fire and Ice](https://web.archive.org/web/20050428000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSword%5D+%5Bof%5D+%5BFire%5D+%5Band%5D+%5BIce%5D) 
-
-60 Cards 
-
-##### 1 (7)
-
-4 [Birds of Paradise](https://web.archive.org/web/20050428000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBirds%5D+%5Bof%5D+%5BParadise%5D) 3 [Sensei's Divining Top](https://web.archive.org/web/20050428000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSensei%5D+%5BDivining%5D+%5BTop%5D) 
-
-##### 2 (11)
-
-4 [Sakura-Tribe Elder](https://web.archive.org/web/20050428000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSakura-Tribe%5D+%5BElder%5D) 3 [Viridian Zealot](https://web.archive.org/web/20050428000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BViridian%5D+%5BZealot%5D) 4 [Umezawa's Jitte](https://web.archive.org/web/20050428000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUmezawa%5D+%5BJitte%5D) 
-
-##### 3 (10)
-
-4 [Troll Ascetic](https://web.archive.org/web/20050428000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTroll%5D+%5BAscetic%5D) 4 [Eternal Witness](https://web.archive.org/web/20050428000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEternal%5D+%5BWitness%5D) 2 [Sword of Fire and Ice](https://web.archive.org/web/20050428000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSword%5D+%5Bof%5D+%5BFire%5D+%5Band%5D+%5BIce%5D) 
-
-##### 4 (7)
-
-3 [Solemn Simulacrum](https://web.archive.org/web/20050428000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSolemn%5D+%5BSimulacrum%5D) 4 [Beacon of Creation](https://web.archive.org/web/20050428000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBeacon%5D+%5Bof%5D+%5BCreation%5D) 
-
-##### 5 (3)
-
-3 [Kodama of the North Tree](https://web.archive.org/web/20050428000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKodama%5D+%5Bof%5D+%5Bthe%5D+%5BNorth%5D+%5BTree%5D) 
-
-38 Cards 
-
-##### Common (26)
-
-22 [Forest](https://web.archive.org/web/20050428000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 4 [Sakura-Tribe Elder](https://web.archive.org/web/20050428000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSakura-Tribe%5D+%5BElder%5D) 
-
-##### Uncommon (4)
-
-4 [Eternal Witness](https://web.archive.org/web/20050428000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEternal%5D+%5BWitness%5D) 
-
-##### Rare (25)
-
-4 [Birds of Paradise](https://web.archive.org/web/20050428000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBirds%5D+%5Bof%5D+%5BParadise%5D) 3 [Viridian Zealot](https://web.archive.org/web/20050428000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BViridian%5D+%5BZealot%5D) 4 [Troll Ascetic](https://web.archive.org/web/20050428000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTroll%5D+%5BAscetic%5D) 3 [Solemn Simulacrum](https://web.archive.org/web/20050428000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSolemn%5D+%5BSimulacrum%5D) 3 [Kodama of the North Tree](https://web.archive.org/web/20050428000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKodama%5D+%5Bof%5D+%5Bthe%5D+%5BNorth%5D+%5BTree%5D) 4 [Umezawa's Jitte](https://web.archive.org/web/20050428000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUmezawa%5D+%5BJitte%5D) 4 [Beacon of Creation](https://web.archive.org/web/20050428000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBeacon%5D+%5Bof%5D+%5BCreation%5D) 
-
-##### Mythic (5)
-
-3 [Sensei's Divining Top](https://web.archive.org/web/20050428000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSensei%5D+%5BDivining%5D+%5BTop%5D) 2 [Sword of Fire and Ice](https://web.archive.org/web/20050428000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSword%5D+%5Bof%5D+%5BFire%5D+%5Band%5D+%5BIce%5D) 
-
-60 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-
-[Deal Another Hand](https://web.archive.org/web/20050428000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Beacon+of+Creation)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Viridian+Zealot)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Troll+Ascetic)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-
-a:12:{i:0;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"22";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Forest";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Birds of Paradise";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Sakura-Tribe Elder";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Viridian Zealot";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Troll Ascetic";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Eternal Witness";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Solemn Simulacrum";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:24:"Kodama of the North Tree";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:21:"Sensei's Divining Top";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Umezawa's Jitte";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:21:"Sword of Fire and Ice";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Beacon of Creation";s:22:"field\_card\_image\_front";a:0:{}}}} 
+<section class="archive-deck" data-deck id="green_critters_of_wrath">
+<h2>Green Critters of Wrath</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (25)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBirds%5D+%5Bof%5D+%5BParadise%5D">Birds of Paradise</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSakura-Tribe%5D+%5BElder%5D">Sakura-Tribe Elder</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BViridian%5D+%5BZealot%5D">Viridian Zealot</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTroll%5D+%5BAscetic%5D">Troll Ascetic</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEternal%5D+%5BWitness%5D">Eternal Witness</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSolemn%5D+%5BSimulacrum%5D">Solemn Simulacrum</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKodama%5D+%5Bof%5D+%5Bthe%5D+%5BNorth%5D+%5BTree%5D">Kodama of the North Tree</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBeacon%5D+%5Bof%5D+%5BCreation%5D">Beacon of Creation</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (9)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSensei%5D+%5BDivining%5D+%5BTop%5D">Sensei's Divining Top</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUmezawa%5D+%5BJitte%5D">Umezawa's Jitte</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSword%5D+%5Bof%5D+%5BFire%5D+%5Band%5D+%5BIce%5D">Sword of Fire and Ice</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (22)</h4>
+<ul>
+<li data-quantity="22"><span class="archive-deck-quantity">22</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D">Forest</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 ### And now… A New Avatar Unveiled!
 
@@ -769,113 +451,56 @@ So what does the Birds ability do? It's not hard to guess!
 
 So you start the game with three hits from a [City of Brass](https://web.archive.org/web/20050428000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=City+of+Brass) and then you never have to worry about getting color screwed again! There are so many options here, putting together color-intensive cards that were never meant to be played together, it's hard to know where to begin. I know the Kiki-Jiki/Opposition/Mystic Snake deck I played in Extended would have *loved* to eliminate the color requirements. For my first Birds deck though, I decided to just pick good stuff on up the mana curve regardless of color, taking advantage of Sunburst (especially [Etched Oracle](https://web.archive.org/web/20050428000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Etched+Oracle)) and the Bringers' alternative casting cost.
 
-#### Gather 'Round the Goodstuff
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (28)
-
-4 [Frostling](https://web.archive.org/web/20050428000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFrostling%5D) 4 [Auriok Champion](https://web.archive.org/web/20050428000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAuriok%5D+%5BChampion%5D) 4 [Troll Ascetic](https://web.archive.org/web/20050428000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTroll%5D+%5BAscetic%5D) 4 [Eternal Witness](https://web.archive.org/web/20050428000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEternal%5D+%5BWitness%5D) 4 [Etched Oracle](https://web.archive.org/web/20050428000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEtched%5D+%5BOracle%5D) 4 [Bringer of the Blue Dawn](https://web.archive.org/web/20050428000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBringer%5D+%5Bof%5D+%5Bthe%5D+%5BBlue%5D+%5BDawn%5D) 4 [Kokusho, the Evening Star](https://web.archive.org/web/20050428000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKokusho,%5D+%5Bthe%5D+%5BEvening%5D+%5BStar%5D) 
-
-##### Instant (4)
-
-4 [Magma Jet](https://web.archive.org/web/20050428000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMagma%5D+%5BJet%5D) 
-
-##### Artifact (4)
-
-4 [Engineered Explosives](https://web.archive.org/web/20050428000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEngineered%5D+%5BExplosives%5D) 
-
-##### Land (24)
-
-4 [Blinkmoth Nexus](https://web.archive.org/web/20050428000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlinkmoth%5D+%5BNexus%5D) 1 [Minamo, School at Water's Edge](https://web.archive.org/web/20050428000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMinamo,%5D+%5BSchool%5D+%5Bat%5D+%5BWater%5D+%5BEdge%5D) 1 [Okina, Temple to the Grandfathers](https://web.archive.org/web/20050428000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOkina,%5D+%5BTemple%5D+%5Bto%5D+%5Bthe%5D+%5BGrandfathers%5D) 1 [Shinka, the Bloodsoaked Keep](https://web.archive.org/web/20050428000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShinka,%5D+%5Bthe%5D+%5BBloodsoaked%5D+%5BKeep%5D) 1 [Shizo, Death's Storehouse](https://web.archive.org/web/20050428000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShizo,%5D+%5BDeath%5D+%5BStorehouse%5D) 1 [Eiganjo Castle](https://web.archive.org/web/20050428000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEiganjo%5D+%5BCastle%5D) 3 [Plains](https://web.archive.org/web/20050428000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 3 [Island](https://web.archive.org/web/20050428000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 3 [Swamp](https://web.archive.org/web/20050428000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 3 [Forest](https://web.archive.org/web/20050428000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 3 [Mountain](https://web.archive.org/web/20050428000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 
-
-60 Cards 
-
-##### White (4)
-
-4 [Auriok Champion](https://web.archive.org/web/20050428000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAuriok%5D+%5BChampion%5D) 
-
-##### Blue (4)
-
-4 [Bringer of the Blue Dawn](https://web.archive.org/web/20050428000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBringer%5D+%5Bof%5D+%5Bthe%5D+%5BBlue%5D+%5BDawn%5D) 
-
-##### Black (4)
-
-4 [Kokusho, the Evening Star](https://web.archive.org/web/20050428000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKokusho,%5D+%5Bthe%5D+%5BEvening%5D+%5BStar%5D) 
-
-##### Red (8)
-
-4 [Frostling](https://web.archive.org/web/20050428000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFrostling%5D) 4 [Magma Jet](https://web.archive.org/web/20050428000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMagma%5D+%5BJet%5D) 
-
-##### Green (8)
-
-4 [Troll Ascetic](https://web.archive.org/web/20050428000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTroll%5D+%5BAscetic%5D) 4 [Eternal Witness](https://web.archive.org/web/20050428000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEternal%5D+%5BWitness%5D) 
-
-##### Colorless (32)
-
-4 [Blinkmoth Nexus](https://web.archive.org/web/20050428000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlinkmoth%5D+%5BNexus%5D) 1 [Minamo, School at Water's Edge](https://web.archive.org/web/20050428000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMinamo,%5D+%5BSchool%5D+%5Bat%5D+%5BWater%5D+%5BEdge%5D) 1 [Okina, Temple to the Grandfathers](https://web.archive.org/web/20050428000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOkina,%5D+%5BTemple%5D+%5Bto%5D+%5Bthe%5D+%5BGrandfathers%5D) 1 [Shinka, the Bloodsoaked Keep](https://web.archive.org/web/20050428000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShinka,%5D+%5Bthe%5D+%5BBloodsoaked%5D+%5BKeep%5D) 1 [Shizo, Death's Storehouse](https://web.archive.org/web/20050428000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShizo,%5D+%5BDeath%5D+%5BStorehouse%5D) 1 [Eiganjo Castle](https://web.archive.org/web/20050428000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEiganjo%5D+%5BCastle%5D) 3 [Plains](https://web.archive.org/web/20050428000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 3 [Island](https://web.archive.org/web/20050428000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 3 [Swamp](https://web.archive.org/web/20050428000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 3 [Forest](https://web.archive.org/web/20050428000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 3 [Mountain](https://web.archive.org/web/20050428000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 4 [Etched Oracle](https://web.archive.org/web/20050428000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEtched%5D+%5BOracle%5D) 4 [Engineered Explosives](https://web.archive.org/web/20050428000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEngineered%5D+%5BExplosives%5D) 
-
-60 Cards 
-
-##### 1 (4)
-
-4 [Frostling](https://web.archive.org/web/20050428000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFrostling%5D) 
-
-##### 2 (8)
-
-4 [Auriok Champion](https://web.archive.org/web/20050428000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAuriok%5D+%5BChampion%5D) 4 [Magma Jet](https://web.archive.org/web/20050428000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMagma%5D+%5BJet%5D) 
-
-##### 3 (8)
-
-4 [Troll Ascetic](https://web.archive.org/web/20050428000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTroll%5D+%5BAscetic%5D) 4 [Eternal Witness](https://web.archive.org/web/20050428000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEternal%5D+%5BWitness%5D) 
-
-##### 4 (4)
-
-4 [Etched Oracle](https://web.archive.org/web/20050428000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEtched%5D+%5BOracle%5D) 
-
-##### 6 (4)
-
-4 [Kokusho, the Evening Star](https://web.archive.org/web/20050428000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKokusho,%5D+%5Bthe%5D+%5BEvening%5D+%5BStar%5D) 
-
-##### 9 (4)
-
-4 [Bringer of the Blue Dawn](https://web.archive.org/web/20050428000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBringer%5D+%5Bof%5D+%5Bthe%5D+%5BBlue%5D+%5BDawn%5D) 
-
-32 Cards 
-
-##### Common (19)
-
-3 [Plains](https://web.archive.org/web/20050428000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 3 [Island](https://web.archive.org/web/20050428000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 3 [Swamp](https://web.archive.org/web/20050428000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 3 [Forest](https://web.archive.org/web/20050428000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 3 [Mountain](https://web.archive.org/web/20050428000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 4 [Frostling](https://web.archive.org/web/20050428000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFrostling%5D) 
-
-##### Uncommon (12)
-
-4 [Eternal Witness](https://web.archive.org/web/20050428000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEternal%5D+%5BWitness%5D) 4 [Etched Oracle](https://web.archive.org/web/20050428000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEtched%5D+%5BOracle%5D) 4 [Magma Jet](https://web.archive.org/web/20050428000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMagma%5D+%5BJet%5D) 
-
-##### Rare (29)
-
-4 [Blinkmoth Nexus](https://web.archive.org/web/20050428000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlinkmoth%5D+%5BNexus%5D) 1 [Minamo, School at Water's Edge](https://web.archive.org/web/20050428000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMinamo,%5D+%5BSchool%5D+%5Bat%5D+%5BWater%5D+%5BEdge%5D) 1 [Okina, Temple to the Grandfathers](https://web.archive.org/web/20050428000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOkina,%5D+%5BTemple%5D+%5Bto%5D+%5Bthe%5D+%5BGrandfathers%5D) 1 [Shinka, the Bloodsoaked Keep](https://web.archive.org/web/20050428000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShinka,%5D+%5Bthe%5D+%5BBloodsoaked%5D+%5BKeep%5D) 1 [Shizo, Death's Storehouse](https://web.archive.org/web/20050428000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShizo,%5D+%5BDeath%5D+%5BStorehouse%5D) 1 [Eiganjo Castle](https://web.archive.org/web/20050428000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEiganjo%5D+%5BCastle%5D) 4 [Auriok Champion](https://web.archive.org/web/20050428000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAuriok%5D+%5BChampion%5D) 4 [Troll Ascetic](https://web.archive.org/web/20050428000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTroll%5D+%5BAscetic%5D) 4 [Bringer of the Blue Dawn](https://web.archive.org/web/20050428000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBringer%5D+%5Bof%5D+%5Bthe%5D+%5BBlue%5D+%5BDawn%5D) 4 [Kokusho, the Evening Star](https://web.archive.org/web/20050428000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKokusho,%5D+%5Bthe%5D+%5BEvening%5D+%5BStar%5D) 4 [Engineered Explosives](https://web.archive.org/web/20050428000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEngineered%5D+%5BExplosives%5D) 
-
-60 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Blinkmoth+Nexus)
-
-[Deal Another Hand](https://web.archive.org/web/20050428000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Frostling)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Eternal+Witness)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Kokusho%2C+the+Evening+Star)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Eternal+Witness)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Shizo%2C+Death%27s+Storehouse)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-
-a:20:{i:0;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Blinkmoth Nexus";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:30:"Minamo, School at Water's Edge";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:33:"Okina, Temple to the Grandfathers";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:28:"Shinka, the Bloodsoaked Keep";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:25:"Shizo, Death's Storehouse";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Eiganjo Castle";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Plains";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Island";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:5:"Swamp";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Forest";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Mountain";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Frostling";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Auriok Champion";s:22:"field\_card\_image\_front";a:0:{}}}i:13;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Troll Ascetic";s:22:"field\_card\_image\_front";a:0:{}}}i:14;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Eternal Witness";s:22:"field\_card\_image\_front";a:0:{}}}i:15;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Etched Oracle";s:22:"field\_card\_image\_front";a:0:{}}}i:16;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:24:"Bringer of the Blue Dawn";s:22:"field\_card\_image\_front";a:0:{}}}i:17;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:25:"Kokusho, the Evening Star";s:22:"field\_card\_image\_front";a:0:{}}}i:18;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:21:"Engineered Explosives";s:22:"field\_card\_image\_front";a:0:{}}}i:19;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Magma Jet";s:22:"field\_card\_image\_front";a:0:{}}}} 
+<section class="archive-deck" data-deck id="gather_round_the_goodstuff">
+<h2>Gather 'Round the Goodstuff</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (28)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFrostling%5D">Frostling</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAuriok%5D+%5BChampion%5D">Auriok Champion</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTroll%5D+%5BAscetic%5D">Troll Ascetic</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEternal%5D+%5BWitness%5D">Eternal Witness</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEtched%5D+%5BOracle%5D">Etched Oracle</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBringer%5D+%5Bof%5D+%5Bthe%5D+%5BBlue%5D+%5BDawn%5D">Bringer of the Blue Dawn</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKokusho,%5D+%5Bthe%5D+%5BEvening%5D+%5BStar%5D">Kokusho, the Evening Star</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMagma%5D+%5BJet%5D">Magma Jet</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEngineered%5D+%5BExplosives%5D">Engineered Explosives</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (24)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlinkmoth%5D+%5BNexus%5D">Blinkmoth Nexus</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMinamo,%5D+%5BSchool%5D+%5Bat%5D+%5BWater%5D+%5BEdge%5D">Minamo, School at Water's Edge</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOkina,%5D+%5BTemple%5D+%5Bto%5D+%5Bthe%5D+%5BGrandfathers%5D">Okina, Temple to the Grandfathers</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShinka,%5D+%5Bthe%5D+%5BBloodsoaked%5D+%5BKeep%5D">Shinka, the Bloodsoaked Keep</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShizo,%5D+%5BDeath%5D+%5BStorehouse%5D">Shizo, Death's Storehouse</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEiganjo%5D+%5BCastle%5D">Eiganjo Castle</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D">Plains</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D">Island</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D">Swamp</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D">Forest</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D">Mountain</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 ### Behind the Curtain: Notes from MTGO's Developers
 

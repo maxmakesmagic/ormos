@@ -159,108 +159,73 @@ And then there's [Bone Saw](https://web.archive.org/web/20160330000000/http://ga
 
 The deck looks oddly synergistic and fun, which is not something I often say about Boros-flavored aggressive decks. It's quirky and new, and maybe we finally have enough pieces to turn this Draft archetype into a real contender.
 
-#### Brian DeMars' Red-White Equipment
-
-##### 
-
- ![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Planeswalker (4)
-
-4 [Gideon, Ally of Zendikar](https://web.archive.org/web/20160330000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGideon,%5D+%5BAlly%5D+%5Bof%5D+%5BZendikar%5D) 
-
-##### Creature (16)
-
-4 [Weapons Trainer](https://web.archive.org/web/20160330000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWeapons%5D+%5BTrainer%5D) 4 [Stoneforge Acolyte](https://web.archive.org/web/20160330000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStoneforge%5D+%5BAcolyte%5D) 4 [Stone Haven Outfitter](https://web.archive.org/web/20160330000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStone%5D+%5BHaven%5D+%5BOutfitter%5D) 4 [Reckless Bushwhacker](https://web.archive.org/web/20160330000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReckless%5D+%5BBushwhacker%5D) 
-
-##### Instant (4)
-
-2 [Strength of Arms](https://web.archive.org/web/20160330000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStrength%5D+%5Bof%5D+%5BArms%5D) 2 [Secure the Wastes](https://web.archive.org/web/20160330000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSecure%5D+%5Bthe%5D+%5BWastes%5D) 
-
-##### Artifact (10)
-
-4 [Bone Saw](https://web.archive.org/web/20160330000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBone%5D+%5BSaw%5D) 4 [Captain's Claws](https://web.archive.org/web/20160330000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCaptain%5D+%5BClaws%5D) 2 [Stoneforge Masterwork](https://web.archive.org/web/20160330000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStoneforge%5D+%5BMasterwork%5D) 
-
-##### Enchantment (4)
-
-4 [Oath of Gideon](https://web.archive.org/web/20160330000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOath%5D+%5Bof%5D+%5BGideon%5D) 
-
-##### Land (22)
-
-2 [Stone Quarry](https://web.archive.org/web/20160330000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStone%5D+%5BQuarry%5D) 4 [Needle Spires](https://web.archive.org/web/20160330000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNeedle%5D+%5BSpires%5D) 4 [Battlefield Forge](https://web.archive.org/web/20160330000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBattlefield%5D+%5BForge%5D) 2 [Mountain](https://web.archive.org/web/20160330000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 2 [Ally Encampment](https://web.archive.org/web/20160330000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAlly%5D+%5BEncampment%5D) 8 [Plains](https://web.archive.org/web/20160330000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 
-
-60 Cards 
-
-##### Sideboard (15)
-
-1 [Plains](https://web.archive.org/web/20160330000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 3 [Outnumber](https://web.archive.org/web/20160330000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOutnumber%5D) 2 [Declaration in Stone](https://web.archive.org/web/20160330000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeclaration%5D+%5Bin%5D+%5BStone%5D) 4 [Hallowed Moonlight](https://web.archive.org/web/20160330000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHallowed%5D+%5BMoonlight%5D) 4 [Archangel of Tithes](https://web.archive.org/web/20160330000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArchangel%5D+%5Bof%5D+%5BTithes%5D) 1 [Nahiri, the Harbinger](https://web.archive.org/web/20160330000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNahiri,%5D+%5Bthe%5D+%5BHarbinger%5D) 
-
-##### White (30)
-
-4 [Stoneforge Acolyte](https://web.archive.org/web/20160330000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStoneforge%5D+%5BAcolyte%5D) 4 [Stone Haven Outfitter](https://web.archive.org/web/20160330000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStone%5D+%5BHaven%5D+%5BOutfitter%5D) 2 [Strength of Arms](https://web.archive.org/web/20160330000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStrength%5D+%5Bof%5D+%5BArms%5D) 4 [Oath of Gideon](https://web.archive.org/web/20160330000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOath%5D+%5Bof%5D+%5BGideon%5D) 4 [Gideon, Ally of Zendikar](https://web.archive.org/web/20160330000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGideon,%5D+%5BAlly%5D+%5Bof%5D+%5BZendikar%5D) 2 [Secure the Wastes](https://web.archive.org/web/20160330000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSecure%5D+%5Bthe%5D+%5BWastes%5D) 2 [Declaration in Stone](https://web.archive.org/web/20160330000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeclaration%5D+%5Bin%5D+%5BStone%5D) 4 [Hallowed Moonlight](https://web.archive.org/web/20160330000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHallowed%5D+%5BMoonlight%5D) 4 [Archangel of Tithes](https://web.archive.org/web/20160330000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArchangel%5D+%5Bof%5D+%5BTithes%5D) 
-
-##### Red (7)
-
-4 [Reckless Bushwhacker](https://web.archive.org/web/20160330000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReckless%5D+%5BBushwhacker%5D) 3 [Outnumber](https://web.archive.org/web/20160330000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOutnumber%5D) 
-
-##### Multi colored (5)
-
-4 [Weapons Trainer](https://web.archive.org/web/20160330000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWeapons%5D+%5BTrainer%5D) 1 [Nahiri, the Harbinger](https://web.archive.org/web/20160330000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNahiri,%5D+%5Bthe%5D+%5BHarbinger%5D) 
-
-##### Colorless (33)
-
-2 [Stone Quarry](https://web.archive.org/web/20160330000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStone%5D+%5BQuarry%5D) 4 [Needle Spires](https://web.archive.org/web/20160330000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNeedle%5D+%5BSpires%5D) 4 [Battlefield Forge](https://web.archive.org/web/20160330000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBattlefield%5D+%5BForge%5D) 2 [Mountain](https://web.archive.org/web/20160330000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 2 [Ally Encampment](https://web.archive.org/web/20160330000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAlly%5D+%5BEncampment%5D) 9 [Plains](https://web.archive.org/web/20160330000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 4 [Bone Saw](https://web.archive.org/web/20160330000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBone%5D+%5BSaw%5D) 4 [Captain's Claws](https://web.archive.org/web/20160330000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCaptain%5D+%5BClaws%5D) 2 [Stoneforge Masterwork](https://web.archive.org/web/20160330000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStoneforge%5D+%5BMasterwork%5D) 
-
-75 Cards 
-
-##### 1 (13)
-
-4 [Stoneforge Acolyte](https://web.archive.org/web/20160330000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStoneforge%5D+%5BAcolyte%5D) 2 [Stoneforge Masterwork](https://web.archive.org/web/20160330000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStoneforge%5D+%5BMasterwork%5D) 2 [Strength of Arms](https://web.archive.org/web/20160330000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStrength%5D+%5Bof%5D+%5BArms%5D) 2 [Secure the Wastes](https://web.archive.org/web/20160330000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSecure%5D+%5Bthe%5D+%5BWastes%5D) 3 [Outnumber](https://web.archive.org/web/20160330000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOutnumber%5D) 
-
-##### 2 (18)
-
-4 [Weapons Trainer](https://web.archive.org/web/20160330000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWeapons%5D+%5BTrainer%5D) 4 [Stone Haven Outfitter](https://web.archive.org/web/20160330000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStone%5D+%5BHaven%5D+%5BOutfitter%5D) 4 [Captain's Claws](https://web.archive.org/web/20160330000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCaptain%5D+%5BClaws%5D) 2 [Declaration in Stone](https://web.archive.org/web/20160330000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeclaration%5D+%5Bin%5D+%5BStone%5D) 4 [Hallowed Moonlight](https://web.archive.org/web/20160330000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHallowed%5D+%5BMoonlight%5D) 
-
-##### 3 (8)
-
-4 [Reckless Bushwhacker](https://web.archive.org/web/20160330000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReckless%5D+%5BBushwhacker%5D) 4 [Oath of Gideon](https://web.archive.org/web/20160330000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOath%5D+%5Bof%5D+%5BGideon%5D) 
-
-##### 4 (9)
-
-4 [Gideon, Ally of Zendikar](https://web.archive.org/web/20160330000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGideon,%5D+%5BAlly%5D+%5Bof%5D+%5BZendikar%5D) 4 [Archangel of Tithes](https://web.archive.org/web/20160330000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArchangel%5D+%5Bof%5D+%5BTithes%5D) 1 [Nahiri, the Harbinger](https://web.archive.org/web/20160330000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNahiri,%5D+%5Bthe%5D+%5BHarbinger%5D) 
-
-48 Cards 
-
-##### Common (20)
-
-2 [Mountain](https://web.archive.org/web/20160330000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 9 [Plains](https://web.archive.org/web/20160330000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 4 [Bone Saw](https://web.archive.org/web/20160330000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBone%5D+%5BSaw%5D) 2 [Strength of Arms](https://web.archive.org/web/20160330000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStrength%5D+%5Bof%5D+%5BArms%5D) 3 [Outnumber](https://web.archive.org/web/20160330000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOutnumber%5D) 
-
-##### Uncommon (14)
-
-4 [Weapons Trainer](https://web.archive.org/web/20160330000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWeapons%5D+%5BTrainer%5D) 2 [Stone Quarry](https://web.archive.org/web/20160330000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStone%5D+%5BQuarry%5D) 4 [Stoneforge Acolyte](https://web.archive.org/web/20160330000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStoneforge%5D+%5BAcolyte%5D) 4 [Reckless Bushwhacker](https://web.archive.org/web/20160330000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReckless%5D+%5BBushwhacker%5D) 
-
-##### Rare (32)
-
-4 [Needle Spires](https://web.archive.org/web/20160330000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNeedle%5D+%5BSpires%5D) 4 [Battlefield Forge](https://web.archive.org/web/20160330000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBattlefield%5D+%5BForge%5D) 2 [Ally Encampment](https://web.archive.org/web/20160330000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAlly%5D+%5BEncampment%5D) 4 [Stone Haven Outfitter](https://web.archive.org/web/20160330000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStone%5D+%5BHaven%5D+%5BOutfitter%5D) 4 [Captain's Claws](https://web.archive.org/web/20160330000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCaptain%5D+%5BClaws%5D) 2 [Stoneforge Masterwork](https://web.archive.org/web/20160330000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStoneforge%5D+%5BMasterwork%5D) 4 [Oath of Gideon](https://web.archive.org/web/20160330000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOath%5D+%5Bof%5D+%5BGideon%5D) 2 [Secure the Wastes](https://web.archive.org/web/20160330000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSecure%5D+%5Bthe%5D+%5BWastes%5D) 2 [Declaration in Stone](https://web.archive.org/web/20160330000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeclaration%5D+%5Bin%5D+%5BStone%5D) 4 [Hallowed Moonlight](https://web.archive.org/web/20160330000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHallowed%5D+%5BMoonlight%5D) 
-
-##### Mythic (9)
-
-4 [Gideon, Ally of Zendikar](https://web.archive.org/web/20160330000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGideon,%5D+%5BAlly%5D+%5Bof%5D+%5BZendikar%5D) 4 [Archangel of Tithes](https://web.archive.org/web/20160330000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArchangel%5D+%5Bof%5D+%5BTithes%5D) 1 [Nahiri, the Harbinger](https://web.archive.org/web/20160330000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNahiri,%5D+%5Bthe%5D+%5BHarbinger%5D) 
-
-75 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Weapons+Trainer)
-
-[Deal Another Hand](https://web.archive.org/web/20160330000000/http://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Stone+Haven+Outfitter)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Captain%27s+Claws)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Stone+Haven+Outfitter)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Oath+of+Gideon)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Oath+of+Gideon)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Bone+Saw)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Captain%27s+Claws)
+<section class="archive-deck" data-deck id="brian_demars_red-white_equipment">
+<h2>Brian DeMars' Red-White Equipment</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Planeswalker (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGideon,%5D+%5BAlly%5D+%5Bof%5D+%5BZendikar%5D">Gideon, Ally of Zendikar</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Creature (16)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWeapons%5D+%5BTrainer%5D">Weapons Trainer</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStoneforge%5D+%5BAcolyte%5D">Stoneforge Acolyte</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStone%5D+%5BHaven%5D+%5BOutfitter%5D">Stone Haven Outfitter</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReckless%5D+%5BBushwhacker%5D">Reckless Bushwhacker</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (4)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStrength%5D+%5Bof%5D+%5BArms%5D">Strength of Arms</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSecure%5D+%5Bthe%5D+%5BWastes%5D">Secure the Wastes</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (10)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBone%5D+%5BSaw%5D">Bone Saw</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCaptain%5D+%5BClaws%5D">Captain's Claws</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStoneforge%5D+%5BMasterwork%5D">Stoneforge Masterwork</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOath%5D+%5Bof%5D+%5BGideon%5D">Oath of Gideon</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (22)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStone%5D+%5BQuarry%5D">Stone Quarry</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNeedle%5D+%5BSpires%5D">Needle Spires</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBattlefield%5D+%5BForge%5D">Battlefield Forge</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D">Mountain</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAlly%5D+%5BEncampment%5D">Ally Encampment</a></li>
+<li data-quantity="8"><span class="archive-deck-quantity">8</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D">Plains</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (15)</h3>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D">Plains</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOutnumber%5D">Outnumber</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeclaration%5D+%5Bin%5D+%5BStone%5D">Declaration in Stone</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHallowed%5D+%5BMoonlight%5D">Hallowed Moonlight</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArchangel%5D+%5Bof%5D+%5BTithes%5D">Archangel of Tithes</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNahiri,%5D+%5Bthe%5D+%5BHarbinger%5D">Nahiri, the Harbinger</a></li>
+</ul>
+</div>
+</div>
+</div>
+</section>

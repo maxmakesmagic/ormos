@@ -261,105 +261,51 @@ As you can see, those are my five picks for most underrated 1-damage dealers. Mo
 
 To cap off my indulgence in my love of burn, here's a deck I use in real life that contains some of my favorite burn spells. It's a straightforward red-green madness deck.
 
-#### Noel's Wurmy Burn
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (18)
-
-1 [Borborygmos](https://web.archive.org/web/20101125000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBorborygmos%5D) 4 [Greenseeker](https://web.archive.org/web/20101125000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGreenseeker%5D) 4 [Wild Mongrel](https://web.archive.org/web/20101125000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWild%5D+%5BMongrel%5D) 3 [Eternal Witness](https://web.archive.org/web/20101125000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEternal%5D+%5BWitness%5D) 3 [Arrogant Wurm](https://web.archive.org/web/20101125000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArrogant%5D+%5BWurm%5D) 3 [Reckless Wurm](https://web.archive.org/web/20101125000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReckless%5D+%5BWurm%5D) 
-
-##### Sorcery (6)
-
-3 [Roar of the Wurm](https://web.archive.org/web/20101125000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRoar%5D+%5Bof%5D+%5Bthe%5D+%5BWurm%5D) 3 [Harmonize](https://web.archive.org/web/20101125000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHarmonize%5D) 
-
-##### Instant (14)
-
-4 [Fiery Temper](https://web.archive.org/web/20101125000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFiery%5D+%5BTemper%5D) 3 [Violent Eruption](https://web.archive.org/web/20101125000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BViolent%5D+%5BEruption%5D) 3 [Lightning Axe](https://web.archive.org/web/20101125000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLightning%5D+%5BAxe%5D) 4 [Magma Jet](https://web.archive.org/web/20101125000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMagma%5D+%5BJet%5D) 
-
-##### Land (22)
-
-9 [Forest](https://web.archive.org/web/20101125000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 9 [Mountain](https://web.archive.org/web/20101125000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 4 [Evolving Wilds](https://web.archive.org/web/20101125000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEvolving%5D+%5BWilds%5D) 
-
-60 Cards 
-
-##### Red (17)
-
-3 [Reckless Wurm](https://web.archive.org/web/20101125000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReckless%5D+%5BWurm%5D) 4 [Fiery Temper](https://web.archive.org/web/20101125000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFiery%5D+%5BTemper%5D) 3 [Violent Eruption](https://web.archive.org/web/20101125000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BViolent%5D+%5BEruption%5D) 3 [Lightning Axe](https://web.archive.org/web/20101125000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLightning%5D+%5BAxe%5D) 4 [Magma Jet](https://web.archive.org/web/20101125000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMagma%5D+%5BJet%5D) 
-
-##### Green (20)
-
-4 [Greenseeker](https://web.archive.org/web/20101125000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGreenseeker%5D) 4 [Wild Mongrel](https://web.archive.org/web/20101125000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWild%5D+%5BMongrel%5D) 3 [Eternal Witness](https://web.archive.org/web/20101125000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEternal%5D+%5BWitness%5D) 3 [Arrogant Wurm](https://web.archive.org/web/20101125000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArrogant%5D+%5BWurm%5D) 3 [Roar of the Wurm](https://web.archive.org/web/20101125000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRoar%5D+%5Bof%5D+%5Bthe%5D+%5BWurm%5D) 3 [Harmonize](https://web.archive.org/web/20101125000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHarmonize%5D) 
-
-##### Multi colored (1)
-
-1 [Borborygmos](https://web.archive.org/web/20101125000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBorborygmos%5D) 
-
-##### Colorless (22)
-
-9 [Forest](https://web.archive.org/web/20101125000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 9 [Mountain](https://web.archive.org/web/20101125000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 4 [Evolving Wilds](https://web.archive.org/web/20101125000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEvolving%5D+%5BWilds%5D) 
-
-60 Cards 
-
-##### 1 (7)
-
-4 [Greenseeker](https://web.archive.org/web/20101125000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGreenseeker%5D) 3 [Lightning Axe](https://web.archive.org/web/20101125000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLightning%5D+%5BAxe%5D) 
-
-##### 2 (8)
-
-4 [Wild Mongrel](https://web.archive.org/web/20101125000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWild%5D+%5BMongrel%5D) 4 [Magma Jet](https://web.archive.org/web/20101125000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMagma%5D+%5BJet%5D) 
-
-##### 3 (7)
-
-3 [Eternal Witness](https://web.archive.org/web/20101125000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEternal%5D+%5BWitness%5D) 4 [Fiery Temper](https://web.archive.org/web/20101125000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFiery%5D+%5BTemper%5D) 
-
-##### 4 (6)
-
-3 [Violent Eruption](https://web.archive.org/web/20101125000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BViolent%5D+%5BEruption%5D) 3 [Harmonize](https://web.archive.org/web/20101125000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHarmonize%5D) 
-
-##### 5 (6)
-
-3 [Arrogant Wurm](https://web.archive.org/web/20101125000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArrogant%5D+%5BWurm%5D) 3 [Reckless Wurm](https://web.archive.org/web/20101125000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReckless%5D+%5BWurm%5D) 
-
-##### 7 (4)
-
-1 [Borborygmos](https://web.archive.org/web/20101125000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBorborygmos%5D) 3 [Roar of the Wurm](https://web.archive.org/web/20101125000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRoar%5D+%5Bof%5D+%5Bthe%5D+%5BWurm%5D) 
-
-38 Cards 
-
-##### Common (40)
-
-9 [Forest](https://web.archive.org/web/20101125000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 9 [Mountain](https://web.archive.org/web/20101125000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 4 [Evolving Wilds](https://web.archive.org/web/20101125000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEvolving%5D+%5BWilds%5D) 4 [Greenseeker](https://web.archive.org/web/20101125000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGreenseeker%5D) 4 [Wild Mongrel](https://web.archive.org/web/20101125000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWild%5D+%5BMongrel%5D) 3 [Arrogant Wurm](https://web.archive.org/web/20101125000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArrogant%5D+%5BWurm%5D) 3 [Reckless Wurm](https://web.archive.org/web/20101125000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReckless%5D+%5BWurm%5D) 4 [Fiery Temper](https://web.archive.org/web/20101125000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFiery%5D+%5BTemper%5D) 
-
-##### Uncommon (16)
-
-3 [Eternal Witness](https://web.archive.org/web/20101125000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEternal%5D+%5BWitness%5D) 3 [Violent Eruption](https://web.archive.org/web/20101125000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BViolent%5D+%5BEruption%5D) 3 [Lightning Axe](https://web.archive.org/web/20101125000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLightning%5D+%5BAxe%5D) 4 [Magma Jet](https://web.archive.org/web/20101125000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMagma%5D+%5BJet%5D) 3 [Roar of the Wurm](https://web.archive.org/web/20101125000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRoar%5D+%5Bof%5D+%5Bthe%5D+%5BWurm%5D) 
-
-##### Rare (4)
-
-1 [Borborygmos](https://web.archive.org/web/20101125000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBorborygmos%5D) 3 [Harmonize](https://web.archive.org/web/20101125000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHarmonize%5D) 
-
-60 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-
-[Deal Another Hand](https://web.archive.org/web/20101125000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Evolving+Wilds)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Greenseeker)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Evolving+Wilds)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Greenseeker)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Harmonize)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Fiery+Temper)
-
-a:15:{i:0;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"9";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Forest";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"9";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Mountain";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Evolving Wilds";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Borborygmos";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Greenseeker";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Wild Mongrel";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Eternal Witness";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Arrogant Wurm";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Reckless Wurm";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Fiery Temper";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Violent Eruption";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Lightning Axe";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Magma Jet";s:22:"field\_card\_image\_front";a:0:{}}}i:13;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Roar of the Wurm";s:22:"field\_card\_image\_front";a:0:{}}}i:14;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Harmonize";s:22:"field\_card\_image\_front";a:0:{}}}} 
+<section class="archive-deck" data-deck id="noels_wurmy_burn">
+<h2>Noel's Wurmy Burn</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (18)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBorborygmos%5D">Borborygmos</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGreenseeker%5D">Greenseeker</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWild%5D+%5BMongrel%5D">Wild Mongrel</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEternal%5D+%5BWitness%5D">Eternal Witness</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArrogant%5D+%5BWurm%5D">Arrogant Wurm</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReckless%5D+%5BWurm%5D">Reckless Wurm</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (6)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRoar%5D+%5Bof%5D+%5Bthe%5D+%5BWurm%5D">Roar of the Wurm</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHarmonize%5D">Harmonize</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (14)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFiery%5D+%5BTemper%5D">Fiery Temper</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BViolent%5D+%5BEruption%5D">Violent Eruption</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLightning%5D+%5BAxe%5D">Lightning Axe</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMagma%5D+%5BJet%5D">Magma Jet</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (22)</h4>
+<ul>
+<li data-quantity="9"><span class="archive-deck-quantity">9</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D">Forest</a></li>
+<li data-quantity="9"><span class="archive-deck-quantity">9</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D">Mountain</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEvolving%5D+%5BWilds%5D">Evolving Wilds</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
  
 

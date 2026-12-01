@@ -228,16 +228,47 @@ render_recovery:
   - Desert
   occurrences: 1
 ---
-Xwalk 
-
-Just for fun
-
-[![View a sample hand of this deck](https://i.ormos.uk/b4/b1/b4b1cd4db83413dd60cb392a5774d1cb699cdbad1c855057956f91e70ab413bc.png)](https://web.archive.org/web/20091027135523/http://www.wizards.com/magic/samplehand.asp?x=mtg/daily/deck/260&decknum=1) 
-
-  
- 
-
-<table>&#10;        <tbody><tr>&#10;          <td colspan="3">&#10;            <p>Main Deck</p>&#10;            <p>60 cards&#10;                    </p>&#10;          </td>&#10;        </tr>&#10;        <tr>&#10;          <td>7 &#10;                      <a>Forest</a><br>1 &#10;                      <a>Hammerheim</a><br>1 &#10;                      <a>Jund Panorama</a><br>1 &#10;                      <a>Karplusan Forest</a><br>8 &#10;                      <a>Mountain</a><br>1 &#10;                      <a>Naya Panorama</a><br>1 &#10;                      <a>Shivan Oasis</a><br>1 &#10;                      <a>Stomping Ground</a><br>1 &#10;                      <a>Taiga</a><br>1 &#10;                      <a>Urborg</a><br>1 &#10;                      <a>Wooded Foothills</a><br><hr>24 lands</td>&#10;          <td>4 &#10;                      <a>Ayumi, the Last Visitor</a><br>4 &#10;                      <a>Barbarian Guides</a><br>4 &#10;                      <a>Desert Nomads</a><br>4 &#10;                      <a>Dryad Sophisticate</a><br>4 &#10;                      <a>Hurloon Wrangler</a><br>4 &#10;                      <a>Legions of Lim-Dul</a><br>4 &#10;                      <a>Livonya Silone</a><br>4 &#10;                      <a>Old Fogey</a><br>4 &#10;                      <a>Rime Dryad</a><br><hr>36 creatures</td>&#10;          <td>&#10;            <hr>&#10;            0 other spells&#10;          </td>&#10;        </tr>&#10;      </tbody></table>
+<section class="archive-deck" data-deck>
+<h2>Xwalk</h2>
+<p class="archive-deck-subtitle">Just for fun</p>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>24 lands</h4>
+<ul>
+<li data-quantity="7"><span class="archive-deck-quantity">7</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Forest">Forest</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Hammerheim">Hammerheim</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Jund+Panorama">Jund Panorama</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Karplusan+Forest">Karplusan Forest</a></li>
+<li data-quantity="8"><span class="archive-deck-quantity">8</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Mountain">Mountain</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Naya+Panorama">Naya Panorama</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Shivan+Oasis">Shivan Oasis</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Stomping+Ground">Stomping Ground</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Taiga">Taiga</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Urborg">Urborg</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Wooded+Foothills">Wooded Foothills</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>36 creatures</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Ayumi%2C+the+Last+Visitor">Ayumi, the Last Visitor</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Barbarian+Guides">Barbarian Guides</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Desert+Nomads">Desert Nomads</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Dryad+Sophisticate">Dryad Sophisticate</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Hurloon+Wrangler">Hurloon Wrangler</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Legions+of+Lim-Dul">Legions of Lim-Dul</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Livonya+Silone">Livonya Silone</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Old+Fogey">Old Fogey</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Rime+Dryad">Rime Dryad</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
   
  

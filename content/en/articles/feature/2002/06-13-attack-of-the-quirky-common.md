@@ -98,101 +98,58 @@ Two different kinds of decks come to mind using [Arcane Teachings](https://web.a
 
 The second, and slightly weirder, idea is to use [Arcane Teachings](https://web.archive.org/web/20020613000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Arcane+Teachings) in a wall deck. Who cares if your walls can’t attack? The Teachings make your walls more impenetrable and allow you to inflict Death By Pinging. This idea becomes even more alluring if the deck is blue/red and can also use [Quicksilver Dagger](https://web.archive.org/web/20020613000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Quicksilver+Dagger):
 
-#### Death By Pinging
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (16)
-
-4 [Glacial Wall](https://web.archive.org/web/20020613000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGlacial%5D+%5BWall%5D) 4 [Pitchstone Wall](https://web.archive.org/web/20020613000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPitchstone%5D+%5BWall%5D) 4 [Wall of Air](https://web.archive.org/web/20020613000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWall%5D+%5Bof%5D+%5BAir%5D) 4 [Flametongue Kavu](https://web.archive.org/web/20020613000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlametongue%5D+%5BKavu%5D) 
-
-##### Sorcery (2)
-
-2 [Blaze](https://web.archive.org/web/20020613000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlaze%5D) 
-
-##### Instant (7)
-
-4 [Counterspell](https://web.archive.org/web/20020613000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCounterspell%5D) 3 [Repulse](https://web.archive.org/web/20020613000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRepulse%5D) 
-
-##### Enchantment (8)
-
-4 [Arcane Teachings](https://web.archive.org/web/20020613000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArcane%5D+%5BTeachings%5D) 4 [Quicksilver Dagger](https://web.archive.org/web/20020613000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BQuicksilver%5D+%5BDagger%5D) 
-
-##### Land (23)
-
-13 [Island](https://web.archive.org/web/20020613000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 10 [Mountain](https://web.archive.org/web/20020613000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 
-
-##### Other (4)
-
-4 Fire/Ice 
-
-60 Cards 
-
-##### Blue (15)
-
-4 [Glacial Wall](https://web.archive.org/web/20020613000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGlacial%5D+%5BWall%5D) 4 [Wall of Air](https://web.archive.org/web/20020613000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWall%5D+%5Bof%5D+%5BAir%5D) 4 [Counterspell](https://web.archive.org/web/20020613000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCounterspell%5D) 3 [Repulse](https://web.archive.org/web/20020613000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRepulse%5D) 
-
-##### Red (14)
-
-4 [Pitchstone Wall](https://web.archive.org/web/20020613000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPitchstone%5D+%5BWall%5D) 4 [Flametongue Kavu](https://web.archive.org/web/20020613000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlametongue%5D+%5BKavu%5D) 4 [Arcane Teachings](https://web.archive.org/web/20020613000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArcane%5D+%5BTeachings%5D) 2 [Blaze](https://web.archive.org/web/20020613000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlaze%5D) 
-
-##### Multi colored (4)
-
-4 [Quicksilver Dagger](https://web.archive.org/web/20020613000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BQuicksilver%5D+%5BDagger%5D) 
-
-##### Colorless (27)
-
-13 [Island](https://web.archive.org/web/20020613000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 10 [Mountain](https://web.archive.org/web/20020613000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 4 Fire/Ice 
-
-60 Cards 
-
-##### 1 (2)
-
-2 [Blaze](https://web.archive.org/web/20020613000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlaze%5D) 
-
-##### 2 (4)
-
-4 [Counterspell](https://web.archive.org/web/20020613000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCounterspell%5D) 
-
-##### 3 (23)
-
-4 [Glacial Wall](https://web.archive.org/web/20020613000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGlacial%5D+%5BWall%5D) 4 [Pitchstone Wall](https://web.archive.org/web/20020613000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPitchstone%5D+%5BWall%5D) 4 [Wall of Air](https://web.archive.org/web/20020613000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWall%5D+%5Bof%5D+%5BAir%5D) 4 [Arcane Teachings](https://web.archive.org/web/20020613000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArcane%5D+%5BTeachings%5D) 4 [Quicksilver Dagger](https://web.archive.org/web/20020613000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BQuicksilver%5D+%5BDagger%5D) 3 [Repulse](https://web.archive.org/web/20020613000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRepulse%5D) 
-
-##### 4 (4)
-
-4 [Flametongue Kavu](https://web.archive.org/web/20020613000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlametongue%5D+%5BKavu%5D) 
-
-33 Cards 
-
-##### Common (30)
-
-13 [Island](https://web.archive.org/web/20020613000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 10 [Mountain](https://web.archive.org/web/20020613000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 4 Fire/Ice 3 [Repulse](https://web.archive.org/web/20020613000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRepulse%5D) 
-
-##### Uncommon (30)
-
-4 [Glacial Wall](https://web.archive.org/web/20020613000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGlacial%5D+%5BWall%5D) 4 [Pitchstone Wall](https://web.archive.org/web/20020613000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPitchstone%5D+%5BWall%5D) 4 [Wall of Air](https://web.archive.org/web/20020613000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWall%5D+%5Bof%5D+%5BAir%5D) 4 [Flametongue Kavu](https://web.archive.org/web/20020613000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlametongue%5D+%5BKavu%5D) 4 [Counterspell](https://web.archive.org/web/20020613000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCounterspell%5D) 4 [Arcane Teachings](https://web.archive.org/web/20020613000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArcane%5D+%5BTeachings%5D) 4 [Quicksilver Dagger](https://web.archive.org/web/20020613000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BQuicksilver%5D+%5BDagger%5D) 2 [Blaze](https://web.archive.org/web/20020613000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlaze%5D) 
-
-60 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-
-[Deal Another Hand](https://web.archive.org/web/20020613000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Arcane+Teachings)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Flametongue+Kavu)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Counterspell)
-
-a:12:{i:0;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"13";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Island";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"10";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Mountain";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Glacial Wall";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Pitchstone Wall";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Wall of Air";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Flametongue Kavu";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:5:"Other";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";N;s:22:"field\_card\_image\_front";N;}}i:7;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Counterspell";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Arcane Teachings";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Quicksilver Dagger";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:7:"Repulse";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:5:"Blaze";s:22:"field\_card\_image\_front";a:0:{}}}} 
+<section class="archive-deck" data-deck id="death_by_pinging">
+<h2>Death By Pinging</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (16)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGlacial%5D+%5BWall%5D">Glacial Wall</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPitchstone%5D+%5BWall%5D">Pitchstone Wall</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWall%5D+%5Bof%5D+%5BAir%5D">Wall of Air</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlametongue%5D+%5BKavu%5D">Flametongue Kavu</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (2)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlaze%5D">Blaze</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (7)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCounterspell%5D">Counterspell</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRepulse%5D">Repulse</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (8)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArcane%5D+%5BTeachings%5D">Arcane Teachings</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BQuicksilver%5D+%5BDagger%5D">Quicksilver Dagger</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (23)</h4>
+<ul>
+<li data-quantity="13"><span class="archive-deck-quantity">13</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D">Island</a></li>
+<li data-quantity="10"><span class="archive-deck-quantity">10</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D">Mountain</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Other (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Fire%2FIce">Fire/Ice</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 ### Book Burning
 
@@ -202,85 +159,44 @@ a:12:{i:0;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"13";s:
 
 Well, okay, the deck doesn’t *actually* scream... that would be freaky.
 
-#### Mystic Fire
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (20)
-
-4 [Dega Disciple](https://web.archive.org/web/20020613000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDega%5D+%5BDisciple%5D) 4 [Mystic Penitent](https://web.archive.org/web/20020613000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMystic%5D+%5BPenitent%5D) 4 [Mystic Visionary](https://web.archive.org/web/20020613000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMystic%5D+%5BVisionary%5D) 4 [Mystic Zealot](https://web.archive.org/web/20020613000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMystic%5D+%5BZealot%5D) 4 [Pardic Arsonist](https://web.archive.org/web/20020613000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPardic%5D+%5BArsonist%5D) 
-
-##### Sorcery (20)
-
-4 [Firebolt](https://web.archive.org/web/20020613000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFirebolt%5D) 4 [Book Burning](https://web.archive.org/web/20020613000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBook%5D+%5BBurning%5D) 4 [Volcanic Hammer](https://web.archive.org/web/20020613000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVolcanic%5D+%5BHammer%5D) 4 [Browbeat](https://web.archive.org/web/20020613000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrowbeat%5D) 4 [Battle Screech](https://web.archive.org/web/20020613000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBattle%5D+%5BScreech%5D) 
-
-##### Land (20)
-
-10 [Plains](https://web.archive.org/web/20020613000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 6 [Mountain](https://web.archive.org/web/20020613000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 4 [Barbarian Ring](https://web.archive.org/web/20020613000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBarbarian%5D+%5BRing%5D) 
-
-60 Cards 
-
-##### White (20)
-
-4 [Dega Disciple](https://web.archive.org/web/20020613000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDega%5D+%5BDisciple%5D) 4 [Mystic Penitent](https://web.archive.org/web/20020613000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMystic%5D+%5BPenitent%5D) 4 [Mystic Visionary](https://web.archive.org/web/20020613000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMystic%5D+%5BVisionary%5D) 4 [Mystic Zealot](https://web.archive.org/web/20020613000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMystic%5D+%5BZealot%5D) 4 [Battle Screech](https://web.archive.org/web/20020613000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBattle%5D+%5BScreech%5D) 
-
-##### Red (20)
-
-4 [Pardic Arsonist](https://web.archive.org/web/20020613000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPardic%5D+%5BArsonist%5D) 4 [Firebolt](https://web.archive.org/web/20020613000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFirebolt%5D) 4 [Book Burning](https://web.archive.org/web/20020613000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBook%5D+%5BBurning%5D) 4 [Volcanic Hammer](https://web.archive.org/web/20020613000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVolcanic%5D+%5BHammer%5D) 4 [Browbeat](https://web.archive.org/web/20020613000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrowbeat%5D) 
-
-##### Colorless (20)
-
-10 [Plains](https://web.archive.org/web/20020613000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 6 [Mountain](https://web.archive.org/web/20020613000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 4 [Barbarian Ring](https://web.archive.org/web/20020613000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBarbarian%5D+%5BRing%5D) 
-
-60 Cards 
-
-##### 1 (12)
-
-4 [Dega Disciple](https://web.archive.org/web/20020613000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDega%5D+%5BDisciple%5D) 4 [Mystic Penitent](https://web.archive.org/web/20020613000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMystic%5D+%5BPenitent%5D) 4 [Firebolt](https://web.archive.org/web/20020613000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFirebolt%5D) 
-
-##### 2 (12)
-
-4 [Mystic Visionary](https://web.archive.org/web/20020613000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMystic%5D+%5BVisionary%5D) 4 [Book Burning](https://web.archive.org/web/20020613000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBook%5D+%5BBurning%5D) 4 [Volcanic Hammer](https://web.archive.org/web/20020613000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVolcanic%5D+%5BHammer%5D) 
-
-##### 3 (4)
-
-4 [Browbeat](https://web.archive.org/web/20020613000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrowbeat%5D) 
-
-##### 4 (12)
-
-4 [Mystic Zealot](https://web.archive.org/web/20020613000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMystic%5D+%5BZealot%5D) 4 [Pardic Arsonist](https://web.archive.org/web/20020613000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPardic%5D+%5BArsonist%5D) 4 [Battle Screech](https://web.archive.org/web/20020613000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBattle%5D+%5BScreech%5D) 
-
-40 Cards 
-
-##### Common (32)
-
-10 [Plains](https://web.archive.org/web/20020613000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 6 [Mountain](https://web.archive.org/web/20020613000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 4 [Dega Disciple](https://web.archive.org/web/20020613000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDega%5D+%5BDisciple%5D) 4 [Mystic Visionary](https://web.archive.org/web/20020613000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMystic%5D+%5BVisionary%5D) 4 [Book Burning](https://web.archive.org/web/20020613000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBook%5D+%5BBurning%5D) 4 [Volcanic Hammer](https://web.archive.org/web/20020613000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVolcanic%5D+%5BHammer%5D) 
-
-##### Uncommon (28)
-
-4 [Barbarian Ring](https://web.archive.org/web/20020613000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBarbarian%5D+%5BRing%5D) 4 [Mystic Penitent](https://web.archive.org/web/20020613000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMystic%5D+%5BPenitent%5D) 4 [Mystic Zealot](https://web.archive.org/web/20020613000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMystic%5D+%5BZealot%5D) 4 [Pardic Arsonist](https://web.archive.org/web/20020613000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPardic%5D+%5BArsonist%5D) 4 [Firebolt](https://web.archive.org/web/20020613000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFirebolt%5D) 4 [Browbeat](https://web.archive.org/web/20020613000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrowbeat%5D) 4 [Battle Screech](https://web.archive.org/web/20020613000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBattle%5D+%5BScreech%5D) 
-
-60 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Plains)
-
-[Deal Another Hand](https://web.archive.org/web/20020613000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Plains)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Plains)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Firebolt)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Dega+Disciple)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Pardic+Arsonist)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mystic+Visionary)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mystic+Zealot)
-
-a:13:{i:0;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"10";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Plains";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"6";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Mountain";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Barbarian Ring";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Dega Disciple";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Mystic Penitent";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Mystic Visionary";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Mystic Zealot";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Pardic Arsonist";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Firebolt";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Book Burning";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Volcanic Hammer";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Browbeat";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Battle Screech";s:22:"field\_card\_image\_front";a:0:{}}}} 
+<section class="archive-deck" data-deck id="mystic_fire">
+<h2>Mystic Fire</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (20)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDega%5D+%5BDisciple%5D">Dega Disciple</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMystic%5D+%5BPenitent%5D">Mystic Penitent</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMystic%5D+%5BVisionary%5D">Mystic Visionary</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMystic%5D+%5BZealot%5D">Mystic Zealot</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPardic%5D+%5BArsonist%5D">Pardic Arsonist</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (20)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFirebolt%5D">Firebolt</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBook%5D+%5BBurning%5D">Book Burning</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVolcanic%5D+%5BHammer%5D">Volcanic Hammer</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrowbeat%5D">Browbeat</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBattle%5D+%5BScreech%5D">Battle Screech</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (20)</h4>
+<ul>
+<li data-quantity="10"><span class="archive-deck-quantity">10</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D">Plains</a></li>
+<li data-quantity="6"><span class="archive-deck-quantity">6</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D">Mountain</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBarbarian%5D+%5BRing%5D">Barbarian Ring</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 ### Wormfang Drake
 
@@ -292,85 +208,44 @@ And [Wormfang Drake](https://web.archive.org/web/20020613000000/https://gatherer
 
 In blue/black, you can try a lot of wacky discard and bounce tricks with something like:
 
-#### Play It Again, Sam
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (28)
-
-4 [Ravenous Rats](https://web.archive.org/web/20020613000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRavenous%5D+%5BRats%5D) 4 [Sage Owl](https://web.archive.org/web/20020613000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSage%5D+%5BOwl%5D) 4 [Cavern Harpy](https://web.archive.org/web/20020613000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCavern%5D+%5BHarpy%5D) 4 [Phyrexian Rager](https://web.archive.org/web/20020613000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPhyrexian%5D+%5BRager%5D) 4 [Wormfang Drake](https://web.archive.org/web/20020613000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWormfang%5D+%5BDrake%5D) 4 [Gravedigger](https://web.archive.org/web/20020613000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGravedigger%5D) 2 [Nightscape Battlemage](https://web.archive.org/web/20020613000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNightscape%5D+%5BBattlemage%5D) 2 [Stormscape Battlemage](https://web.archive.org/web/20020613000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStormscape%5D+%5BBattlemage%5D) 
-
-##### Instant (8)
-
-4 [Repulse](https://web.archive.org/web/20020613000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRepulse%5D) 4 [Recoil](https://web.archive.org/web/20020613000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRecoil%5D) 
-
-##### Land (24)
-
-10 [Island](https://web.archive.org/web/20020613000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 10 [Swamp](https://web.archive.org/web/20020613000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 4 [Salt Marsh](https://web.archive.org/web/20020613000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSalt%5D+%5BMarsh%5D) 
-
-60 Cards 
-
-##### Blue (14)
-
-4 [Sage Owl](https://web.archive.org/web/20020613000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSage%5D+%5BOwl%5D) 4 [Wormfang Drake](https://web.archive.org/web/20020613000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWormfang%5D+%5BDrake%5D) 2 [Stormscape Battlemage](https://web.archive.org/web/20020613000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStormscape%5D+%5BBattlemage%5D) 4 [Repulse](https://web.archive.org/web/20020613000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRepulse%5D) 
-
-##### Black (14)
-
-4 [Ravenous Rats](https://web.archive.org/web/20020613000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRavenous%5D+%5BRats%5D) 4 [Phyrexian Rager](https://web.archive.org/web/20020613000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPhyrexian%5D+%5BRager%5D) 4 [Gravedigger](https://web.archive.org/web/20020613000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGravedigger%5D) 2 [Nightscape Battlemage](https://web.archive.org/web/20020613000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNightscape%5D+%5BBattlemage%5D) 
-
-##### Multi colored (8)
-
-4 [Cavern Harpy](https://web.archive.org/web/20020613000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCavern%5D+%5BHarpy%5D) 4 [Recoil](https://web.archive.org/web/20020613000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRecoil%5D) 
-
-##### Colorless (24)
-
-10 [Island](https://web.archive.org/web/20020613000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 10 [Swamp](https://web.archive.org/web/20020613000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 4 [Salt Marsh](https://web.archive.org/web/20020613000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSalt%5D+%5BMarsh%5D) 
-
-60 Cards 
-
-##### 2 (12)
-
-4 [Ravenous Rats](https://web.archive.org/web/20020613000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRavenous%5D+%5BRats%5D) 4 [Sage Owl](https://web.archive.org/web/20020613000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSage%5D+%5BOwl%5D) 4 [Cavern Harpy](https://web.archive.org/web/20020613000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCavern%5D+%5BHarpy%5D) 
-
-##### 3 (20)
-
-4 [Phyrexian Rager](https://web.archive.org/web/20020613000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPhyrexian%5D+%5BRager%5D) 4 [Wormfang Drake](https://web.archive.org/web/20020613000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWormfang%5D+%5BDrake%5D) 2 [Nightscape Battlemage](https://web.archive.org/web/20020613000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNightscape%5D+%5BBattlemage%5D) 2 [Stormscape Battlemage](https://web.archive.org/web/20020613000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStormscape%5D+%5BBattlemage%5D) 4 [Repulse](https://web.archive.org/web/20020613000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRepulse%5D) 4 [Recoil](https://web.archive.org/web/20020613000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRecoil%5D) 
-
-##### 4 (4)
-
-4 [Gravedigger](https://web.archive.org/web/20020613000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGravedigger%5D) 
-
-36 Cards 
-
-##### Common (48)
-
-10 [Island](https://web.archive.org/web/20020613000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 10 [Swamp](https://web.archive.org/web/20020613000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 4 [Ravenous Rats](https://web.archive.org/web/20020613000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRavenous%5D+%5BRats%5D) 4 [Sage Owl](https://web.archive.org/web/20020613000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSage%5D+%5BOwl%5D) 4 [Cavern Harpy](https://web.archive.org/web/20020613000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCavern%5D+%5BHarpy%5D) 4 [Phyrexian Rager](https://web.archive.org/web/20020613000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPhyrexian%5D+%5BRager%5D) 4 [Wormfang Drake](https://web.archive.org/web/20020613000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWormfang%5D+%5BDrake%5D) 4 [Repulse](https://web.archive.org/web/20020613000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRepulse%5D) 4 [Recoil](https://web.archive.org/web/20020613000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRecoil%5D) 
-
-##### Uncommon (12)
-
-4 [Salt Marsh](https://web.archive.org/web/20020613000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSalt%5D+%5BMarsh%5D) 4 [Gravedigger](https://web.archive.org/web/20020613000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGravedigger%5D) 2 [Nightscape Battlemage](https://web.archive.org/web/20020613000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNightscape%5D+%5BBattlemage%5D) 2 [Stormscape Battlemage](https://web.archive.org/web/20020613000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStormscape%5D+%5BBattlemage%5D) 
-
-60 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-
-[Deal Another Hand](https://web.archive.org/web/20020613000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Sage+Owl)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Cavern+Harpy)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Wormfang+Drake)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Salt+Marsh)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Stormscape+Battlemage)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Repulse)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Ravenous+Rats)
-
-a:13:{i:0;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"10";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Island";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"10";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:5:"Swamp";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Salt Marsh";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Ravenous Rats";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Sage Owl";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Cavern Harpy";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Phyrexian Rager";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Wormfang Drake";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Gravedigger";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:21:"Nightscape Battlemage";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:21:"Stormscape Battlemage";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:7:"Repulse";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Recoil";s:22:"field\_card\_image\_front";a:0:{}}}} 
+<section class="archive-deck" data-deck id="play_it_again_sam">
+<h2>Play It Again, Sam</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (28)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRavenous%5D+%5BRats%5D">Ravenous Rats</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSage%5D+%5BOwl%5D">Sage Owl</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCavern%5D+%5BHarpy%5D">Cavern Harpy</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPhyrexian%5D+%5BRager%5D">Phyrexian Rager</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWormfang%5D+%5BDrake%5D">Wormfang Drake</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGravedigger%5D">Gravedigger</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNightscape%5D+%5BBattlemage%5D">Nightscape Battlemage</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStormscape%5D+%5BBattlemage%5D">Stormscape Battlemage</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (8)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRepulse%5D">Repulse</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRecoil%5D">Recoil</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (24)</h4>
+<ul>
+<li data-quantity="10"><span class="archive-deck-quantity">10</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D">Island</a></li>
+<li data-quantity="10"><span class="archive-deck-quantity">10</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D">Swamp</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSalt%5D+%5BMarsh%5D">Salt Marsh</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 ### Shieldmage Advocate
 
@@ -380,97 +255,54 @@ Several people, upon seeing the new cards from *Judgment*, wrote me about the po
 
 Only two common Advocates exist: [Nullmage Advocate](https://web.archive.org/web/20020613000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nullmage+Advocate) and [Shieldmage Advocate](https://web.archive.org/web/20020613000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shieldmage+Advocate). [Nullmage Advocate](https://web.archive.org/web/20020613000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nullmage+Advocate) has an effect that is difficult to use every turn (destroying an artifact or enchantment), and returns two cards to an opponent’s hand. [Shieldmage Advocate](https://web.archive.org/web/20020613000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shieldmage+Advocate), on the other hand, returns a single card -- which is easier to force back into a graveyard -- and an effect that can actually be useful on every one of your turns. Thus [Shieldmage Advocate](https://web.archive.org/web/20020613000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shieldmage+Advocate) seems to make the perfect compliment to [Megrim](https://web.archive.org/web/20020613000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Megrim).
 
-#### Grim
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (17)
-
-4 [Confessor](https://web.archive.org/web/20020613000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BConfessor%5D) 4 [Ravenous Rats](https://web.archive.org/web/20020613000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRavenous%5D+%5BRats%5D) 4 [Shieldmage Advocate](https://web.archive.org/web/20020613000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShieldmage%5D+%5BAdvocate%5D) 4 [Abyssal Specter](https://web.archive.org/web/20020613000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAbyssal%5D+%5BSpecter%5D) 1 [Earsplitting Rats](https://web.archive.org/web/20020613000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEarsplitting%5D+%5BRats%5D) 
-
-##### Sorcery (9)
-
-4 [Duress](https://web.archive.org/web/20020613000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDuress%5D) 4 [Gerrard's Verdict](https://web.archive.org/web/20020613000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGerrard%5D+%5BVerdict%5D) 1 [Recover](https://web.archive.org/web/20020613000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRecover%5D) 
-
-##### Instant (6)
-
-4 [Cremate](https://web.archive.org/web/20020613000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCremate%5D) 2 [Disenchant](https://web.archive.org/web/20020613000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDisenchant%5D) 
-
-##### Enchantment (4)
-
-4 [Megrim](https://web.archive.org/web/20020613000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMegrim%5D) 
-
-##### Land (24)
-
-15 [Swamp](https://web.archive.org/web/20020613000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 9 [Plains](https://web.archive.org/web/20020613000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 
-
-60 Cards 
-
-##### White (10)
-
-4 [Confessor](https://web.archive.org/web/20020613000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BConfessor%5D) 4 [Shieldmage Advocate](https://web.archive.org/web/20020613000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShieldmage%5D+%5BAdvocate%5D) 2 [Disenchant](https://web.archive.org/web/20020613000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDisenchant%5D) 
-
-##### Black (22)
-
-4 [Ravenous Rats](https://web.archive.org/web/20020613000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRavenous%5D+%5BRats%5D) 4 [Abyssal Specter](https://web.archive.org/web/20020613000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAbyssal%5D+%5BSpecter%5D) 1 [Earsplitting Rats](https://web.archive.org/web/20020613000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEarsplitting%5D+%5BRats%5D) 4 [Cremate](https://web.archive.org/web/20020613000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCremate%5D) 4 [Duress](https://web.archive.org/web/20020613000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDuress%5D) 4 [Megrim](https://web.archive.org/web/20020613000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMegrim%5D) 1 [Recover](https://web.archive.org/web/20020613000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRecover%5D) 
-
-##### Multi colored (4)
-
-4 [Gerrard's Verdict](https://web.archive.org/web/20020613000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGerrard%5D+%5BVerdict%5D) 
-
-##### Colorless (24)
-
-15 [Swamp](https://web.archive.org/web/20020613000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 9 [Plains](https://web.archive.org/web/20020613000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 
-
-60 Cards 
-
-##### 1 (12)
-
-4 [Confessor](https://web.archive.org/web/20020613000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BConfessor%5D) 4 [Cremate](https://web.archive.org/web/20020613000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCremate%5D) 4 [Duress](https://web.archive.org/web/20020613000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDuress%5D) 
-
-##### 2 (10)
-
-4 [Ravenous Rats](https://web.archive.org/web/20020613000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRavenous%5D+%5BRats%5D) 4 [Gerrard's Verdict](https://web.archive.org/web/20020613000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGerrard%5D+%5BVerdict%5D) 2 [Disenchant](https://web.archive.org/web/20020613000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDisenchant%5D) 
-
-##### 3 (9)
-
-4 [Shieldmage Advocate](https://web.archive.org/web/20020613000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShieldmage%5D+%5BAdvocate%5D) 4 [Megrim](https://web.archive.org/web/20020613000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMegrim%5D) 1 [Recover](https://web.archive.org/web/20020613000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRecover%5D) 
-
-##### 4 (5)
-
-4 [Abyssal Specter](https://web.archive.org/web/20020613000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAbyssal%5D+%5BSpecter%5D) 1 [Earsplitting Rats](https://web.archive.org/web/20020613000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEarsplitting%5D+%5BRats%5D) 
-
-36 Cards 
-
-##### Common (48)
-
-15 [Swamp](https://web.archive.org/web/20020613000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 9 [Plains](https://web.archive.org/web/20020613000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 4 [Confessor](https://web.archive.org/web/20020613000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BConfessor%5D) 4 [Ravenous Rats](https://web.archive.org/web/20020613000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRavenous%5D+%5BRats%5D) 4 [Shieldmage Advocate](https://web.archive.org/web/20020613000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShieldmage%5D+%5BAdvocate%5D) 1 [Earsplitting Rats](https://web.archive.org/web/20020613000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEarsplitting%5D+%5BRats%5D) 4 [Cremate](https://web.archive.org/web/20020613000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCremate%5D) 4 [Duress](https://web.archive.org/web/20020613000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDuress%5D) 2 [Disenchant](https://web.archive.org/web/20020613000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDisenchant%5D) 1 [Recover](https://web.archive.org/web/20020613000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRecover%5D) 
-
-##### Uncommon (12)
-
-4 [Abyssal Specter](https://web.archive.org/web/20020613000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAbyssal%5D+%5BSpecter%5D) 4 [Gerrard's Verdict](https://web.archive.org/web/20020613000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGerrard%5D+%5BVerdict%5D) 4 [Megrim](https://web.archive.org/web/20020613000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMegrim%5D) 
-
-60 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-
-[Deal Another Hand](https://web.archive.org/web/20020613000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Ravenous+Rats)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Duress)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Gerrard%27s+Verdict)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Megrim)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Shieldmage+Advocate)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Duress)
-
-a:13:{i:0;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"15";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:5:"Swamp";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"9";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Plains";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Confessor";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Ravenous Rats";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Shieldmage Advocate";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Abyssal Specter";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Earsplitting Rats";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:7:"Cremate";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Duress";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Gerrard's Verdict";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Megrim";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Disenchant";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:7:"Recover";s:22:"field\_card\_image\_front";a:0:{}}}} 
+<section class="archive-deck" data-deck id="grim">
+<h2>Grim</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (17)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BConfessor%5D">Confessor</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRavenous%5D+%5BRats%5D">Ravenous Rats</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShieldmage%5D+%5BAdvocate%5D">Shieldmage Advocate</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAbyssal%5D+%5BSpecter%5D">Abyssal Specter</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEarsplitting%5D+%5BRats%5D">Earsplitting Rats</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (9)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDuress%5D">Duress</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGerrard%5D+%5BVerdict%5D">Gerrard's Verdict</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRecover%5D">Recover</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (6)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCremate%5D">Cremate</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDisenchant%5D">Disenchant</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMegrim%5D">Megrim</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (24)</h4>
+<ul>
+<li data-quantity="15"><span class="archive-deck-quantity">15</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D">Swamp</a></li>
+<li data-quantity="9"><span class="archive-deck-quantity">9</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D">Plains</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 Note, too, that you can make a fun Advocates deck along with [Sudden Impact](https://web.archive.org/web/20020613000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sudden+Impact) for another rare-less “lite” deck.
 

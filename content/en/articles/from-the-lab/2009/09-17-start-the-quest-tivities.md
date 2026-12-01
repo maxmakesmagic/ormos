@@ -196,97 +196,48 @@ Whaaaaaaaaaaaaat. This is just perfect in a burn happy Pyromancer Ascension. Fir
 
 The following deck is built around these two insane *Zendikar* red cards, surrounded by a crazy wave of burn spells. There's also a lone [Stuffy Doll](https://web.archive.org/web/20090917000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stuffy+Doll), just in case your opponent doesn't have a creature out when a doubled [Fiery Fall](https://web.archive.org/web/20090917000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fiery+Fall) gets put on the stack. Ouch!
 
-#### Ablazin' Ascension
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (1)
-
-1 [Stuffy Doll](https://web.archive.org/web/20090917000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStuffy%5D+%5BDoll%5D) 
-
-##### Sorcery (13)
-
-4 [Rift Bolt](https://web.archive.org/web/20090917000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRift%5D+%5BBolt%5D) 3 [Hammer of Bogardan](https://web.archive.org/web/20090917000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHammer%5D+%5Bof%5D+%5BBogardan%5D) 1 [Fossil Find](https://web.archive.org/web/20090917000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFossil%5D+%5BFind%5D) 3 [Slice and Dice](https://web.archive.org/web/20090917000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSlice%5D+%5Band%5D+%5BDice%5D) 2 [Conflagrate](https://web.archive.org/web/20090917000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BConflagrate%5D) 
-
-##### Instant (15)
-
-4 [Magma Jet](https://web.archive.org/web/20090917000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMagma%5D+%5BJet%5D) 4 [Fiery Fall](https://web.archive.org/web/20090917000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFiery%5D+%5BFall%5D) 3 [Fiery Temper](https://web.archive.org/web/20090917000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFiery%5D+%5BTemper%5D) 4 [Flame Javelin](https://web.archive.org/web/20090917000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlame%5D+%5BJavelin%5D) 
-
-##### Land (23)
-
-21 [Mountain](https://web.archive.org/web/20090917000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 2 [Keldon Megaliths](https://web.archive.org/web/20090917000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKeldon%5D+%5BMegaliths%5D) 
-
-52 Cards 
-
-##### Red (27)
-
-4 [Rift Bolt](https://web.archive.org/web/20090917000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRift%5D+%5BBolt%5D) 4 [Magma Jet](https://web.archive.org/web/20090917000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMagma%5D+%5BJet%5D) 4 [Fiery Fall](https://web.archive.org/web/20090917000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFiery%5D+%5BFall%5D) 3 [Fiery Temper](https://web.archive.org/web/20090917000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFiery%5D+%5BTemper%5D) 3 [Hammer of Bogardan](https://web.archive.org/web/20090917000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHammer%5D+%5Bof%5D+%5BBogardan%5D) 4 [Flame Javelin](https://web.archive.org/web/20090917000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlame%5D+%5BJavelin%5D) 3 [Slice and Dice](https://web.archive.org/web/20090917000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSlice%5D+%5Band%5D+%5BDice%5D) 2 [Conflagrate](https://web.archive.org/web/20090917000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BConflagrate%5D) 
-
-##### Multi colored (1)
-
-1 [Fossil Find](https://web.archive.org/web/20090917000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFossil%5D+%5BFind%5D) 
-
-##### Colorless (24)
-
-21 [Mountain](https://web.archive.org/web/20090917000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 2 [Keldon Megaliths](https://web.archive.org/web/20090917000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKeldon%5D+%5BMegaliths%5D) 1 [Stuffy Doll](https://web.archive.org/web/20090917000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStuffy%5D+%5BDoll%5D) 
-
-52 Cards 
-
-##### 1 (3)
-
-1 [Fossil Find](https://web.archive.org/web/20090917000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFossil%5D+%5BFind%5D) 2 [Conflagrate](https://web.archive.org/web/20090917000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BConflagrate%5D) 
-
-##### 2 (4)
-
-4 [Magma Jet](https://web.archive.org/web/20090917000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMagma%5D+%5BJet%5D) 
-
-##### 3 (10)
-
-4 [Rift Bolt](https://web.archive.org/web/20090917000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRift%5D+%5BBolt%5D) 3 [Fiery Temper](https://web.archive.org/web/20090917000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFiery%5D+%5BTemper%5D) 3 [Hammer of Bogardan](https://web.archive.org/web/20090917000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHammer%5D+%5Bof%5D+%5BBogardan%5D) 
-
-##### 5 (1)
-
-1 [Stuffy Doll](https://web.archive.org/web/20090917000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStuffy%5D+%5BDoll%5D) 
-
-##### 6 (11)
-
-4 [Fiery Fall](https://web.archive.org/web/20090917000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFiery%5D+%5BFall%5D) 4 [Flame Javelin](https://web.archive.org/web/20090917000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlame%5D+%5BJavelin%5D) 3 [Slice and Dice](https://web.archive.org/web/20090917000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSlice%5D+%5Band%5D+%5BDice%5D) 
-
-29 Cards 
-
-##### Common (32)
-
-21 [Mountain](https://web.archive.org/web/20090917000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 4 [Rift Bolt](https://web.archive.org/web/20090917000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRift%5D+%5BBolt%5D) 4 [Fiery Fall](https://web.archive.org/web/20090917000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFiery%5D+%5BFall%5D) 3 [Fiery Temper](https://web.archive.org/web/20090917000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFiery%5D+%5BTemper%5D) 
-
-##### Uncommon (16)
-
-2 [Keldon Megaliths](https://web.archive.org/web/20090917000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKeldon%5D+%5BMegaliths%5D) 4 [Magma Jet](https://web.archive.org/web/20090917000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMagma%5D+%5BJet%5D) 4 [Flame Javelin](https://web.archive.org/web/20090917000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlame%5D+%5BJavelin%5D) 1 [Fossil Find](https://web.archive.org/web/20090917000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFossil%5D+%5BFind%5D) 3 [Slice and Dice](https://web.archive.org/web/20090917000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSlice%5D+%5Band%5D+%5BDice%5D) 2 [Conflagrate](https://web.archive.org/web/20090917000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BConflagrate%5D) 
-
-##### Rare (4)
-
-1 [Stuffy Doll](https://web.archive.org/web/20090917000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStuffy%5D+%5BDoll%5D) 3 [Hammer of Bogardan](https://web.archive.org/web/20090917000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHammer%5D+%5Bof%5D+%5BBogardan%5D) 
-
-52 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-
-[Deal Another Hand](https://web.archive.org/web/20090917000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Flame+Javelin)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Keldon+Megaliths)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Fiery+Fall)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Magma+Jet)
-
-a:12:{i:0;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"21";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Mountain";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Keldon Megaliths";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Stuffy Doll";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Rift Bolt";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Magma Jet";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Fiery Fall";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Fiery Temper";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Hammer of Bogardan";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Flame Javelin";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Fossil Find";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Slice and Dice";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Conflagrate";s:22:"field\_card\_image\_front";a:0:{}}}} 
+<section class="archive-deck" data-deck id="ablazin_ascension">
+<h2>Ablazin' Ascension</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (52)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (1)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStuffy%5D+%5BDoll%5D">Stuffy Doll</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (13)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRift%5D+%5BBolt%5D">Rift Bolt</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHammer%5D+%5Bof%5D+%5BBogardan%5D">Hammer of Bogardan</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFossil%5D+%5BFind%5D">Fossil Find</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSlice%5D+%5Band%5D+%5BDice%5D">Slice and Dice</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BConflagrate%5D">Conflagrate</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (15)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMagma%5D+%5BJet%5D">Magma Jet</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFiery%5D+%5BFall%5D">Fiery Fall</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFiery%5D+%5BTemper%5D">Fiery Temper</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlame%5D+%5BJavelin%5D">Flame Javelin</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (23)</h4>
+<ul>
+<li data-quantity="21"><span class="archive-deck-quantity">21</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D">Mountain</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKeldon%5D+%5BMegaliths%5D">Keldon Megaliths</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
   
 

@@ -105,107 +105,69 @@ Despite never having played in a Modern Grand Prix before, Malone had a lot of e
 
 "I was playing Modern every week because our local stores and community support the format pretty well. Modern was a format that I didn't test often because I almost exclusively played [Scapeshift](https://web.archive.org/web/20150619000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scapeshift) at competitive tournaments. However, this changed recently since the banning of [Birthing Pod](https://web.archive.org/web/20150619000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Birthing+Pod), and I was looking for a new deck to pick up," said Malone who found solace for his banned [Birthing Pod](https://web.archive.org/web/20150619000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Birthing+Pod) in the Company of Elves.
 
-#### Michael Malone's Elves
-
-##### 
-
- ![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (34)
-
-4 [Elvish Archdruid](https://web.archive.org/web/20150619000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElvish%5D+%5BArchdruid%5D) 4 [Nettle Sentinel](https://web.archive.org/web/20150619000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNettle%5D+%5BSentinel%5D) 4 [Elvish Mystic](https://web.archive.org/web/20150619000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElvish%5D+%5BMystic%5D) 4 [Llanowar Elves](https://web.archive.org/web/20150619000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLlanowar%5D+%5BElves%5D) 4 [Heritage Druid](https://web.archive.org/web/20150619000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHeritage%5D+%5BDruid%5D) 4 [Elvish Visionary](https://web.archive.org/web/20150619000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElvish%5D+%5BVisionary%5D) 3 [Ezuri, Renegade Leader](https://web.archive.org/web/20150619000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEzuri,%5D+%5BRenegade%5D+%5BLeader%5D) 1 [Spellskite](https://web.archive.org/web/20150619000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpellskite%5D) 1 [Scavenging Ooze](https://web.archive.org/web/20150619000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScavenging%5D+%5BOoze%5D) 1 [Fauna Shaman](https://web.archive.org/web/20150619000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFauna%5D+%5BShaman%5D) 1 [Eternal Witness](https://web.archive.org/web/20150619000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEternal%5D+%5BWitness%5D) 1 [Reclamation Sage](https://web.archive.org/web/20150619000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReclamation%5D+%5BSage%5D) 1 [Elvish Champion](https://web.archive.org/web/20150619000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElvish%5D+%5BChampion%5D) 1 [Thragtusk](https://web.archive.org/web/20150619000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThragtusk%5D) 
-
-##### Instant (8)
-
-4 [Collected Company](https://web.archive.org/web/20150619000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCollected%5D+%5BCompany%5D) 4 [Chord of Calling](https://web.archive.org/web/20150619000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChord%5D+%5Bof%5D+%5BCalling%5D) 
-
-##### Land (18)
-
-5 [Forest](https://web.archive.org/web/20150619000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 4 [Razorverge Thicket](https://web.archive.org/web/20150619000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRazorverge%5D+%5BThicket%5D) 4 [Cavern of Souls](https://web.archive.org/web/20150619000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCavern%5D+%5Bof%5D+%5BSouls%5D) 3 [Nykthos, Shrine to Nyx](https://web.archive.org/web/20150619000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNykthos,%5D+%5BShrine%5D+%5Bto%5D+%5BNyx%5D) 1 [Okina, Temple to the Grandfathers](https://web.archive.org/web/20150619000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOkina,%5D+%5BTemple%5D+%5Bto%5D+%5Bthe%5D+%5BGrandfathers%5D) 1 [Pendelhaven](https://web.archive.org/web/20150619000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPendelhaven%5D) 
-
-60 Cards 
-
-##### Sideboard (15)
-
-1 [Spellskite](https://web.archive.org/web/20150619000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpellskite%5D) 1 [Reclamation Sage](https://web.archive.org/web/20150619000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReclamation%5D+%5BSage%5D) 3 [Kitchen Finks](https://web.archive.org/web/20150619000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKitchen%5D+%5BFinks%5D) 3 [Beast Within](https://web.archive.org/web/20150619000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBeast%5D+%5BWithin%5D) 2 [Fracturing Gust](https://web.archive.org/web/20150619000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFracturing%5D+%5BGust%5D) 2 [Dismember](https://web.archive.org/web/20150619000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDismember%5D) 1 [Bow of Nylea](https://web.archive.org/web/20150619000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBow%5D+%5Bof%5D+%5BNylea%5D) 1 [Hushwing Gryff](https://web.archive.org/web/20150619000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHushwing%5D+%5BGryff%5D) 1 [Burrenton Forge-Tender](https://web.archive.org/web/20150619000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBurrenton%5D+%5BForge-Tender%5D) 
-
-##### White (2)
-
-1 [Hushwing Gryff](https://web.archive.org/web/20150619000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHushwing%5D+%5BGryff%5D) 1 [Burrenton Forge-Tender](https://web.archive.org/web/20150619000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBurrenton%5D+%5BForge-Tender%5D) 
-
-##### Black (2)
-
-2 [Dismember](https://web.archive.org/web/20150619000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDismember%5D) 
-
-##### Green (46)
-
-4 [Elvish Archdruid](https://web.archive.org/web/20150619000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElvish%5D+%5BArchdruid%5D) 4 [Nettle Sentinel](https://web.archive.org/web/20150619000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNettle%5D+%5BSentinel%5D) 4 [Elvish Mystic](https://web.archive.org/web/20150619000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElvish%5D+%5BMystic%5D) 4 [Llanowar Elves](https://web.archive.org/web/20150619000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLlanowar%5D+%5BElves%5D) 4 [Heritage Druid](https://web.archive.org/web/20150619000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHeritage%5D+%5BDruid%5D) 4 [Elvish Visionary](https://web.archive.org/web/20150619000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElvish%5D+%5BVisionary%5D) 3 [Ezuri, Renegade Leader](https://web.archive.org/web/20150619000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEzuri,%5D+%5BRenegade%5D+%5BLeader%5D) 1 [Scavenging Ooze](https://web.archive.org/web/20150619000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScavenging%5D+%5BOoze%5D) 1 [Fauna Shaman](https://web.archive.org/web/20150619000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFauna%5D+%5BShaman%5D) 1 [Eternal Witness](https://web.archive.org/web/20150619000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEternal%5D+%5BWitness%5D) 2 [Reclamation Sage](https://web.archive.org/web/20150619000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReclamation%5D+%5BSage%5D) 1 [Elvish Champion](https://web.archive.org/web/20150619000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElvish%5D+%5BChampion%5D) 1 [Thragtusk](https://web.archive.org/web/20150619000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThragtusk%5D) 4 [Collected Company](https://web.archive.org/web/20150619000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCollected%5D+%5BCompany%5D) 4 [Chord of Calling](https://web.archive.org/web/20150619000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChord%5D+%5Bof%5D+%5BCalling%5D) 3 [Beast Within](https://web.archive.org/web/20150619000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBeast%5D+%5BWithin%5D) 1 [Bow of Nylea](https://web.archive.org/web/20150619000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBow%5D+%5Bof%5D+%5BNylea%5D) 
-
-##### Multi colored (5)
-
-3 [Kitchen Finks](https://web.archive.org/web/20150619000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKitchen%5D+%5BFinks%5D) 2 [Fracturing Gust](https://web.archive.org/web/20150619000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFracturing%5D+%5BGust%5D) 
-
-##### Colorless (20)
-
-2 [Spellskite](https://web.archive.org/web/20150619000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpellskite%5D) 5 [Forest](https://web.archive.org/web/20150619000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 4 [Razorverge Thicket](https://web.archive.org/web/20150619000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRazorverge%5D+%5BThicket%5D) 4 [Cavern of Souls](https://web.archive.org/web/20150619000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCavern%5D+%5Bof%5D+%5BSouls%5D) 3 [Nykthos, Shrine to Nyx](https://web.archive.org/web/20150619000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNykthos,%5D+%5BShrine%5D+%5Bto%5D+%5BNyx%5D) 1 [Okina, Temple to the Grandfathers](https://web.archive.org/web/20150619000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOkina,%5D+%5BTemple%5D+%5Bto%5D+%5Bthe%5D+%5BGrandfathers%5D) 1 [Pendelhaven](https://web.archive.org/web/20150619000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPendelhaven%5D) 
-
-75 Cards 
-
-##### 1 (17)
-
-4 [Nettle Sentinel](https://web.archive.org/web/20150619000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNettle%5D+%5BSentinel%5D) 4 [Elvish Mystic](https://web.archive.org/web/20150619000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElvish%5D+%5BMystic%5D) 4 [Llanowar Elves](https://web.archive.org/web/20150619000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLlanowar%5D+%5BElves%5D) 4 [Heritage Druid](https://web.archive.org/web/20150619000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHeritage%5D+%5BDruid%5D) 1 [Burrenton Forge-Tender](https://web.archive.org/web/20150619000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBurrenton%5D+%5BForge-Tender%5D) 
-
-##### 2 (8)
-
-4 [Elvish Visionary](https://web.archive.org/web/20150619000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElvish%5D+%5BVisionary%5D) 2 [Spellskite](https://web.archive.org/web/20150619000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpellskite%5D) 1 [Scavenging Ooze](https://web.archive.org/web/20150619000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScavenging%5D+%5BOoze%5D) 1 [Fauna Shaman](https://web.archive.org/web/20150619000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFauna%5D+%5BShaman%5D) 
-
-##### 3 (25)
-
-4 [Elvish Archdruid](https://web.archive.org/web/20150619000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElvish%5D+%5BArchdruid%5D) 3 [Ezuri, Renegade Leader](https://web.archive.org/web/20150619000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEzuri,%5D+%5BRenegade%5D+%5BLeader%5D) 1 [Eternal Witness](https://web.archive.org/web/20150619000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEternal%5D+%5BWitness%5D) 2 [Reclamation Sage](https://web.archive.org/web/20150619000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReclamation%5D+%5BSage%5D) 1 [Elvish Champion](https://web.archive.org/web/20150619000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElvish%5D+%5BChampion%5D) 4 [Chord of Calling](https://web.archive.org/web/20150619000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChord%5D+%5Bof%5D+%5BCalling%5D) 3 [Kitchen Finks](https://web.archive.org/web/20150619000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKitchen%5D+%5BFinks%5D) 3 [Beast Within](https://web.archive.org/web/20150619000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBeast%5D+%5BWithin%5D) 2 [Dismember](https://web.archive.org/web/20150619000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDismember%5D) 1 [Bow of Nylea](https://web.archive.org/web/20150619000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBow%5D+%5Bof%5D+%5BNylea%5D) 1 [Hushwing Gryff](https://web.archive.org/web/20150619000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHushwing%5D+%5BGryff%5D) 
-
-##### 4 (4)
-
-4 [Collected Company](https://web.archive.org/web/20150619000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCollected%5D+%5BCompany%5D) 
-
-##### 5 (3)
-
-1 [Thragtusk](https://web.archive.org/web/20150619000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThragtusk%5D) 2 [Fracturing Gust](https://web.archive.org/web/20150619000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFracturing%5D+%5BGust%5D) 
-
-57 Cards 
-
-##### Common (22)
-
-4 [Nettle Sentinel](https://web.archive.org/web/20150619000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNettle%5D+%5BSentinel%5D) 4 [Elvish Mystic](https://web.archive.org/web/20150619000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElvish%5D+%5BMystic%5D) 4 [Llanowar Elves](https://web.archive.org/web/20150619000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLlanowar%5D+%5BElves%5D) 4 [Elvish Visionary](https://web.archive.org/web/20150619000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElvish%5D+%5BVisionary%5D) 5 [Forest](https://web.archive.org/web/20150619000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 1 [Pendelhaven](https://web.archive.org/web/20150619000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPendelhaven%5D) 
-
-##### Uncommon (16)
-
-4 [Heritage Druid](https://web.archive.org/web/20150619000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHeritage%5D+%5BDruid%5D) 1 [Eternal Witness](https://web.archive.org/web/20150619000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEternal%5D+%5BWitness%5D) 2 [Reclamation Sage](https://web.archive.org/web/20150619000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReclamation%5D+%5BSage%5D) 3 [Kitchen Finks](https://web.archive.org/web/20150619000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKitchen%5D+%5BFinks%5D) 3 [Beast Within](https://web.archive.org/web/20150619000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBeast%5D+%5BWithin%5D) 2 [Dismember](https://web.archive.org/web/20150619000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDismember%5D) 1 [Burrenton Forge-Tender](https://web.archive.org/web/20150619000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBurrenton%5D+%5BForge-Tender%5D) 
-
-##### Rare (35)
-
-4 [Elvish Archdruid](https://web.archive.org/web/20150619000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElvish%5D+%5BArchdruid%5D) 3 [Ezuri, Renegade Leader](https://web.archive.org/web/20150619000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEzuri,%5D+%5BRenegade%5D+%5BLeader%5D) 2 [Spellskite](https://web.archive.org/web/20150619000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpellskite%5D) 1 [Scavenging Ooze](https://web.archive.org/web/20150619000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScavenging%5D+%5BOoze%5D) 1 [Fauna Shaman](https://web.archive.org/web/20150619000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFauna%5D+%5BShaman%5D) 1 [Elvish Champion](https://web.archive.org/web/20150619000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElvish%5D+%5BChampion%5D) 1 [Thragtusk](https://web.archive.org/web/20150619000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThragtusk%5D) 4 [Collected Company](https://web.archive.org/web/20150619000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCollected%5D+%5BCompany%5D) 4 [Chord of Calling](https://web.archive.org/web/20150619000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChord%5D+%5Bof%5D+%5BCalling%5D) 4 [Razorverge Thicket](https://web.archive.org/web/20150619000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRazorverge%5D+%5BThicket%5D) 4 [Cavern of Souls](https://web.archive.org/web/20150619000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCavern%5D+%5Bof%5D+%5BSouls%5D) 3 [Nykthos, Shrine to Nyx](https://web.archive.org/web/20150619000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNykthos,%5D+%5BShrine%5D+%5Bto%5D+%5BNyx%5D) 1 [Okina, Temple to the Grandfathers](https://web.archive.org/web/20150619000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOkina,%5D+%5BTemple%5D+%5Bto%5D+%5Bthe%5D+%5BGrandfathers%5D) 1 [Bow of Nylea](https://web.archive.org/web/20150619000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBow%5D+%5Bof%5D+%5BNylea%5D) 1 [Hushwing Gryff](https://web.archive.org/web/20150619000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHushwing%5D+%5BGryff%5D) 
-
-##### Mythic (2)
-
-2 [Fracturing Gust](https://web.archive.org/web/20150619000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFracturing%5D+%5BGust%5D) 
-
-75 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Elvish+Archdruid)
-
-[Deal Another Hand](https://web.archive.org/web/20150619000000/http://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Nettle+Sentinel)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Ezuri%2C+Renegade+Leader)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Cavern+of+Souls)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Elvish+Visionary)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Nykthos%2C+Shrine+to+Nyx)
+<section class="archive-deck" data-deck id="michael_malones_elves">
+<h2>Michael Malone's Elves</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (34)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElvish%5D+%5BArchdruid%5D">Elvish Archdruid</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNettle%5D+%5BSentinel%5D">Nettle Sentinel</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElvish%5D+%5BMystic%5D">Elvish Mystic</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLlanowar%5D+%5BElves%5D">Llanowar Elves</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHeritage%5D+%5BDruid%5D">Heritage Druid</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElvish%5D+%5BVisionary%5D">Elvish Visionary</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEzuri,%5D+%5BRenegade%5D+%5BLeader%5D">Ezuri, Renegade Leader</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpellskite%5D">Spellskite</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScavenging%5D+%5BOoze%5D">Scavenging Ooze</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFauna%5D+%5BShaman%5D">Fauna Shaman</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEternal%5D+%5BWitness%5D">Eternal Witness</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReclamation%5D+%5BSage%5D">Reclamation Sage</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElvish%5D+%5BChampion%5D">Elvish Champion</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThragtusk%5D">Thragtusk</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (8)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCollected%5D+%5BCompany%5D">Collected Company</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChord%5D+%5Bof%5D+%5BCalling%5D">Chord of Calling</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (18)</h4>
+<ul>
+<li data-quantity="5"><span class="archive-deck-quantity">5</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D">Forest</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRazorverge%5D+%5BThicket%5D">Razorverge Thicket</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCavern%5D+%5Bof%5D+%5BSouls%5D">Cavern of Souls</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNykthos,%5D+%5BShrine%5D+%5Bto%5D+%5BNyx%5D">Nykthos, Shrine to Nyx</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOkina,%5D+%5BTemple%5D+%5Bto%5D+%5Bthe%5D+%5BGrandfathers%5D">Okina, Temple to the Grandfathers</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPendelhaven%5D">Pendelhaven</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (15)</h3>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpellskite%5D">Spellskite</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReclamation%5D+%5BSage%5D">Reclamation Sage</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKitchen%5D+%5BFinks%5D">Kitchen Finks</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBeast%5D+%5BWithin%5D">Beast Within</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFracturing%5D+%5BGust%5D">Fracturing Gust</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDismember%5D">Dismember</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBow%5D+%5Bof%5D+%5BNylea%5D">Bow of Nylea</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHushwing%5D+%5BGryff%5D">Hushwing Gryff</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBurrenton%5D+%5BForge-Tender%5D">Burrenton Forge-Tender</a></li>
+</ul>
+</div>
+</div>
+</div>
+</section>
 
 "I have played the deck for about five weeks, ever since I saw similar versions doing well on *Magic Online*. The deck is great against all of the "Rock" style decks in the format, as well as Burn, Affinity, random Zoo decks, and other creature-based decks," Malone, who appreciated how punishing the deck could be against opponents who stumble, explained. "I won a PPTQ the weekend before the GP and managed to Top 8 two IQs the previous two weeks before that. I know it doesn't sound like much, but I felt as though I knew the deck very well and I believe that Modern is a very 'play what you know' format. I used the results from the Invitational to tweak the last few slots of my sideboard."
 

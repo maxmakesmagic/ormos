@@ -92,115 +92,80 @@ When it comes to the future of Modern, and what he is hoping to play in Copenhag
 
 If you're curious what Patrick Dickmann's [Splinter Twin](https://web.archive.org/web/20150530000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Splinter+Twin) decks looks like. Here are the decklists from when the won Grand Prix Antwerp 2013 and when he made top 4 at Pro Tour *Born of the Gods* in 2014.
 
-#### Patrick Dickmann, Blue/Red Splinter Twin, Grand Prix Antwerp 2013
-
-##### 
-
- ![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (15)
-
-2 [Deceiver Exarch](https://web.archive.org/web/20150530000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeceiver%5D+%5BExarch%5D) 2 [Grim Lavamancer](https://web.archive.org/web/20150530000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrim%5D+%5BLavamancer%5D) 1 [Kiki-Jiki, Mirror Breaker](https://web.archive.org/web/20150530000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKiki-Jiki,%5D+%5BMirror%5D+%5BBreaker%5D) 4 [Pestermite](https://web.archive.org/web/20150530000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPestermite%5D) 4 [Snapcaster Mage](https://web.archive.org/web/20150530000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSnapcaster%5D+%5BMage%5D) 2 [Vendilion Clique](https://web.archive.org/web/20150530000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVendilion%5D+%5BClique%5D) 
-
-##### Sorcery (4)
-
-4 [Serum Visions](https://web.archive.org/web/20150530000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSerum%5D+%5BVisions%5D) 
-
-##### Instant (14)
-
-2 [Cryptic Command](https://web.archive.org/web/20150530000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCryptic%5D+%5BCommand%5D) 1 [Dispel](https://web.archive.org/web/20150530000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDispel%5D) 2 [Izzet Charm](https://web.archive.org/web/20150530000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIzzet%5D+%5BCharm%5D) 4 [Lightning Bolt](https://web.archive.org/web/20150530000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLightning%5D+%5BBolt%5D) 2 [Peek](https://web.archive.org/web/20150530000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPeek%5D) 3 [Remand](https://web.archive.org/web/20150530000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRemand%5D) 
-
-##### Enchantment (4)
-
-4 [Splinter Twin](https://web.archive.org/web/20150530000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSplinter%5D+%5BTwin%5D) 
-
-##### Land (23)
-
-1 [Breeding Pool](https://web.archive.org/web/20150530000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBreeding%5D+%5BPool%5D) 1 [Desolate Lighthouse](https://web.archive.org/web/20150530000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDesolate%5D+%5BLighthouse%5D) 3 [Island](https://web.archive.org/web/20150530000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 4 [Misty Rainforest](https://web.archive.org/web/20150530000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMisty%5D+%5BRainforest%5D) 1 [Mountain](https://web.archive.org/web/20150530000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 4 [Scalding Tarn](https://web.archive.org/web/20150530000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScalding%5D+%5BTarn%5D) 3 [Steam Vents](https://web.archive.org/web/20150530000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSteam%5D+%5BVents%5D) 4 [Sulfur Falls](https://web.archive.org/web/20150530000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSulfur%5D+%5BFalls%5D) 2 [Tectonic Edge](https://web.archive.org/web/20150530000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTectonic%5D+%5BEdge%5D) 
-
-60 Cards 
-
-##### Sideboard (15)
-
-1 [Grim Lavamancer](https://web.archive.org/web/20150530000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrim%5D+%5BLavamancer%5D) 1 [Dispel](https://web.archive.org/web/20150530000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDispel%5D) 2 [Ancient Grudge](https://web.archive.org/web/20150530000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAncient%5D+%5BGrudge%5D) 2 [Batterskull](https://web.archive.org/web/20150530000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBatterskull%5D) 1 [Dismember](https://web.archive.org/web/20150530000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDismember%5D) 1 [Engineered Explosives](https://web.archive.org/web/20150530000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEngineered%5D+%5BExplosives%5D) 3 [Molten Rain](https://web.archive.org/web/20150530000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMolten%5D+%5BRain%5D) 2 [Relic of Progenitus](https://web.archive.org/web/20150530000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRelic%5D+%5Bof%5D+%5BProgenitus%5D) 2 [Threads of Disloyalty](https://web.archive.org/web/20150530000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThreads%5D+%5Bof%5D+%5BDisloyalty%5D) 
-
-##### Blue (27)
-
-2 [Deceiver Exarch](https://web.archive.org/web/20150530000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeceiver%5D+%5BExarch%5D) 4 [Pestermite](https://web.archive.org/web/20150530000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPestermite%5D) 4 [Snapcaster Mage](https://web.archive.org/web/20150530000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSnapcaster%5D+%5BMage%5D) 2 [Vendilion Clique](https://web.archive.org/web/20150530000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVendilion%5D+%5BClique%5D) 2 [Cryptic Command](https://web.archive.org/web/20150530000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCryptic%5D+%5BCommand%5D) 2 [Dispel](https://web.archive.org/web/20150530000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDispel%5D) 2 [Peek](https://web.archive.org/web/20150530000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPeek%5D) 3 [Remand](https://web.archive.org/web/20150530000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRemand%5D) 4 [Serum Visions](https://web.archive.org/web/20150530000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSerum%5D+%5BVisions%5D) 2 [Threads of Disloyalty](https://web.archive.org/web/20150530000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThreads%5D+%5Bof%5D+%5BDisloyalty%5D) 
-
-##### Black (1)
-
-1 [Dismember](https://web.archive.org/web/20150530000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDismember%5D) 
-
-##### Red (17)
-
-3 [Grim Lavamancer](https://web.archive.org/web/20150530000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrim%5D+%5BLavamancer%5D) 1 [Kiki-Jiki, Mirror Breaker](https://web.archive.org/web/20150530000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKiki-Jiki,%5D+%5BMirror%5D+%5BBreaker%5D) 4 [Lightning Bolt](https://web.archive.org/web/20150530000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLightning%5D+%5BBolt%5D) 4 [Splinter Twin](https://web.archive.org/web/20150530000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSplinter%5D+%5BTwin%5D) 2 [Ancient Grudge](https://web.archive.org/web/20150530000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAncient%5D+%5BGrudge%5D) 3 [Molten Rain](https://web.archive.org/web/20150530000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMolten%5D+%5BRain%5D) 
-
-##### Multi colored (2)
-
-2 [Izzet Charm](https://web.archive.org/web/20150530000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIzzet%5D+%5BCharm%5D) 
-
-##### Colorless (28)
-
-1 [Breeding Pool](https://web.archive.org/web/20150530000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBreeding%5D+%5BPool%5D) 1 [Desolate Lighthouse](https://web.archive.org/web/20150530000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDesolate%5D+%5BLighthouse%5D) 3 [Island](https://web.archive.org/web/20150530000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 4 [Misty Rainforest](https://web.archive.org/web/20150530000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMisty%5D+%5BRainforest%5D) 1 [Mountain](https://web.archive.org/web/20150530000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 4 [Scalding Tarn](https://web.archive.org/web/20150530000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScalding%5D+%5BTarn%5D) 3 [Steam Vents](https://web.archive.org/web/20150530000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSteam%5D+%5BVents%5D) 4 [Sulfur Falls](https://web.archive.org/web/20150530000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSulfur%5D+%5BFalls%5D) 2 [Tectonic Edge](https://web.archive.org/web/20150530000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTectonic%5D+%5BEdge%5D) 2 [Batterskull](https://web.archive.org/web/20150530000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBatterskull%5D) 1 [Engineered Explosives](https://web.archive.org/web/20150530000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEngineered%5D+%5BExplosives%5D) 2 [Relic of Progenitus](https://web.archive.org/web/20150530000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRelic%5D+%5Bof%5D+%5BProgenitus%5D) 
-
-75 Cards 
-
-##### 1 (17)
-
-3 [Grim Lavamancer](https://web.archive.org/web/20150530000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrim%5D+%5BLavamancer%5D) 2 [Dispel](https://web.archive.org/web/20150530000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDispel%5D) 4 [Lightning Bolt](https://web.archive.org/web/20150530000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLightning%5D+%5BBolt%5D) 2 [Peek](https://web.archive.org/web/20150530000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPeek%5D) 4 [Serum Visions](https://web.archive.org/web/20150530000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSerum%5D+%5BVisions%5D) 2 [Relic of Progenitus](https://web.archive.org/web/20150530000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRelic%5D+%5Bof%5D+%5BProgenitus%5D) 
-
-##### 2 (11)
-
-4 [Snapcaster Mage](https://web.archive.org/web/20150530000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSnapcaster%5D+%5BMage%5D) 2 [Izzet Charm](https://web.archive.org/web/20150530000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIzzet%5D+%5BCharm%5D) 3 [Remand](https://web.archive.org/web/20150530000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRemand%5D) 2 [Ancient Grudge](https://web.archive.org/web/20150530000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAncient%5D+%5BGrudge%5D) 
-
-##### 3 (14)
-
-2 [Deceiver Exarch](https://web.archive.org/web/20150530000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeceiver%5D+%5BExarch%5D) 4 [Pestermite](https://web.archive.org/web/20150530000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPestermite%5D) 2 [Vendilion Clique](https://web.archive.org/web/20150530000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVendilion%5D+%5BClique%5D) 1 [Dismember](https://web.archive.org/web/20150530000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDismember%5D) 3 [Molten Rain](https://web.archive.org/web/20150530000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMolten%5D+%5BRain%5D) 2 [Threads of Disloyalty](https://web.archive.org/web/20150530000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThreads%5D+%5Bof%5D+%5BDisloyalty%5D) 
-
-##### 4 (6)
-
-2 [Cryptic Command](https://web.archive.org/web/20150530000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCryptic%5D+%5BCommand%5D) 4 [Splinter Twin](https://web.archive.org/web/20150530000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSplinter%5D+%5BTwin%5D) 
-
-##### 5 (3)
-
-1 [Kiki-Jiki, Mirror Breaker](https://web.archive.org/web/20150530000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKiki-Jiki,%5D+%5BMirror%5D+%5BBreaker%5D) 2 [Batterskull](https://web.archive.org/web/20150530000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBatterskull%5D) 
-
-51 Cards 
-
-##### Common (21)
-
-4 [Pestermite](https://web.archive.org/web/20150530000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPestermite%5D) 2 [Dispel](https://web.archive.org/web/20150530000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDispel%5D) 2 [Peek](https://web.archive.org/web/20150530000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPeek%5D) 4 [Serum Visions](https://web.archive.org/web/20150530000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSerum%5D+%5BVisions%5D) 3 [Island](https://web.archive.org/web/20150530000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 1 [Mountain](https://web.archive.org/web/20150530000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 2 [Ancient Grudge](https://web.archive.org/web/20150530000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAncient%5D+%5BGrudge%5D) 3 [Molten Rain](https://web.archive.org/web/20150530000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMolten%5D+%5BRain%5D) 
-
-##### Uncommon (16)
-
-2 [Deceiver Exarch](https://web.archive.org/web/20150530000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeceiver%5D+%5BExarch%5D) 2 [Izzet Charm](https://web.archive.org/web/20150530000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIzzet%5D+%5BCharm%5D) 4 [Lightning Bolt](https://web.archive.org/web/20150530000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLightning%5D+%5BBolt%5D) 3 [Remand](https://web.archive.org/web/20150530000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRemand%5D) 2 [Tectonic Edge](https://web.archive.org/web/20150530000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTectonic%5D+%5BEdge%5D) 1 [Dismember](https://web.archive.org/web/20150530000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDismember%5D) 2 [Relic of Progenitus](https://web.archive.org/web/20150530000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRelic%5D+%5Bof%5D+%5BProgenitus%5D) 
-
-##### Rare (33)
-
-3 [Grim Lavamancer](https://web.archive.org/web/20150530000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrim%5D+%5BLavamancer%5D) 4 [Snapcaster Mage](https://web.archive.org/web/20150530000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSnapcaster%5D+%5BMage%5D) 2 [Cryptic Command](https://web.archive.org/web/20150530000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCryptic%5D+%5BCommand%5D) 4 [Splinter Twin](https://web.archive.org/web/20150530000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSplinter%5D+%5BTwin%5D) 1 [Breeding Pool](https://web.archive.org/web/20150530000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBreeding%5D+%5BPool%5D) 1 [Desolate Lighthouse](https://web.archive.org/web/20150530000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDesolate%5D+%5BLighthouse%5D) 4 [Misty Rainforest](https://web.archive.org/web/20150530000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMisty%5D+%5BRainforest%5D) 4 [Scalding Tarn](https://web.archive.org/web/20150530000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScalding%5D+%5BTarn%5D) 3 [Steam Vents](https://web.archive.org/web/20150530000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSteam%5D+%5BVents%5D) 4 [Sulfur Falls](https://web.archive.org/web/20150530000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSulfur%5D+%5BFalls%5D) 1 [Engineered Explosives](https://web.archive.org/web/20150530000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEngineered%5D+%5BExplosives%5D) 2 [Threads of Disloyalty](https://web.archive.org/web/20150530000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThreads%5D+%5Bof%5D+%5BDisloyalty%5D) 
-
-##### Mythic (5)
-
-1 [Kiki-Jiki, Mirror Breaker](https://web.archive.org/web/20150530000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKiki-Jiki,%5D+%5BMirror%5D+%5BBreaker%5D) 2 [Vendilion Clique](https://web.archive.org/web/20150530000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVendilion%5D+%5BClique%5D) 2 [Batterskull](https://web.archive.org/web/20150530000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBatterskull%5D) 
-
-75 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Deceiver+Exarch)
-
-[Deal Another Hand](https://web.archive.org/web/20150530000000/http://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Sulfur+Falls)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Pestermite)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Tectonic+Edge)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Steam+Vents)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Deceiver+Exarch)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Breeding+Pool)
+<section class="archive-deck" data-deck id="patrick_dickmann_bluered_splinter_twin_grand_prix_antwerp_">
+<h2>Patrick Dickmann, Blue/Red Splinter Twin, Grand Prix Antwerp 2013</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (15)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeceiver%5D+%5BExarch%5D">Deceiver Exarch</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrim%5D+%5BLavamancer%5D">Grim Lavamancer</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKiki-Jiki,%5D+%5BMirror%5D+%5BBreaker%5D">Kiki-Jiki, Mirror Breaker</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPestermite%5D">Pestermite</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSnapcaster%5D+%5BMage%5D">Snapcaster Mage</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVendilion%5D+%5BClique%5D">Vendilion Clique</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSerum%5D+%5BVisions%5D">Serum Visions</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (14)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCryptic%5D+%5BCommand%5D">Cryptic Command</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDispel%5D">Dispel</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIzzet%5D+%5BCharm%5D">Izzet Charm</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLightning%5D+%5BBolt%5D">Lightning Bolt</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPeek%5D">Peek</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRemand%5D">Remand</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSplinter%5D+%5BTwin%5D">Splinter Twin</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (23)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBreeding%5D+%5BPool%5D">Breeding Pool</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDesolate%5D+%5BLighthouse%5D">Desolate Lighthouse</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D">Island</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMisty%5D+%5BRainforest%5D">Misty Rainforest</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D">Mountain</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScalding%5D+%5BTarn%5D">Scalding Tarn</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSteam%5D+%5BVents%5D">Steam Vents</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSulfur%5D+%5BFalls%5D">Sulfur Falls</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTectonic%5D+%5BEdge%5D">Tectonic Edge</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (15)</h3>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrim%5D+%5BLavamancer%5D">Grim Lavamancer</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDispel%5D">Dispel</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAncient%5D+%5BGrudge%5D">Ancient Grudge</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBatterskull%5D">Batterskull</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDismember%5D">Dismember</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEngineered%5D+%5BExplosives%5D">Engineered Explosives</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMolten%5D+%5BRain%5D">Molten Rain</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRelic%5D+%5Bof%5D+%5BProgenitus%5D">Relic of Progenitus</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThreads%5D+%5Bof%5D+%5BDisloyalty%5D">Threads of Disloyalty</a></li>
+</ul>
+</div>
+</div>
+</div>
+</section>
 
 #### Patrick Dickmann's Tarmotwin, Pro Tour Born of the Gods 2014 Format: 3 Deceiver Exarch 3 Pestermite 2 Scavenging Ooze 4 Snapcaster Mage 4 Tarmogoyf 1 Breeding Pool 1 Forest 2 Hinterland Harbor 2 Island 4 Misty Rainforest 1 Mountain 4 Scalding Tarn 3 Steam Vents 1 Stomping Ground 2 Sulfur Falls 2 Cryptic Command 1 Electrolyze 2 Flame Slash 2 Gitaxian Probe 4 Lightning Bolt 4 Remand 4 Serum Visions 4 Splinter Twin \*2 Ancient Grudge \*2 Anger of the Gods \*1 Batterskull \*1 Combust \*1 Counterflux \*1 Dismember \*1 Dispel \*1 Engineered Explosives \*1 Nature's Claim \*1 Negate \*1 Scavenging Ooze \*1 Spellskite
 

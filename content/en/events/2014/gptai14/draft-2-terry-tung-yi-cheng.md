@@ -91,134 +91,91 @@ As Cheng assembled his deck, I asked him if he thought it was capable of getting
 
   
 
-#### Tung Yi Chang
-
-##### 
-
-[![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)](https://web.archive.org/web/20140727000000/http://magic.wizards.com/en/decklist/deck-list-7c978eef5d318df018f9c43e8e402ea6.txt?n=Tung%20Yi%20Chang)
-
-[Decklist](#none)[Stats](#none)[Sample Hand](#none)
-
-Sort by: 
-
-##### Creature (14)
-
-1 [Kinsbaile Skirmisher](https://web.archive.org/web/20140727000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Kinsbaile%2BSkirmisher)2 [Oreskos Swiftclaw](https://web.archive.org/web/20140727000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Oreskos%2BSwiftclaw)1 [Razorfoot Griffin](https://web.archive.org/web/20140727000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Razorfoot%2BGriffin)1 [Seraph of the Masses](https://web.archive.org/web/20140727000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Seraph%2Bof%2Bthe%2BMasses)1 [Soul of Theros](https://web.archive.org/web/20140727000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Soul%2Bof%2BTheros)1 [Sungrace Pegasus](https://web.archive.org/web/20140727000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Sungrace%2BPegasus)1 [Warden of the Beyond](https://web.archive.org/web/20140727000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Warden%2Bof%2Bthe%2BBeyond)1 [Carrion Crow](https://web.archive.org/web/20140727000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Carrion%2BCrow)2 [Rotfeaster Maggot](https://web.archive.org/web/20140727000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Rotfeaster%2BMaggot)3 [Typhoid Rats](https://web.archive.org/web/20140727000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Typhoid%2BRats)
-
-##### Sorcery (1)
-
-1 [Sign in Blood](https://web.archive.org/web/20140727000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Sign%2Bin%2BBlood)
-
-##### Instant (1)
-
-1 [Flesh to Dust](https://web.archive.org/web/20140727000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Flesh%2Bto%2BDust)
-
-##### Enchantment (4)
-
-2 [Divine Favor](https://web.archive.org/web/20140727000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Divine%2BFavor)1 [Spirit Bonds](https://web.archive.org/web/20140727000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Spirit%2BBonds)1 [Crippling Blight](https://web.archive.org/web/20140727000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Crippling%2BBlight)
-
-##### Land (17)
-
-8 [Plains](https://web.archive.org/web/20140727000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Plains)8 [Swamp](https://web.archive.org/web/20140727000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Swamp)1 [Evolving Wilds](https://web.archive.org/web/20140727000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Evolving%2BWilds)
-
-##### Other (3)
-
-1 Ajani’s Pridemate1 Heliod’s Pilgrim1 Spectral Ward
-
-40 Cards
-
-##### Sideboard (18)
-
-1 [Divine Favor](https://web.archive.org/web/20140727000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Divine%2BFavor)1 [Blastfire Bolt](https://web.archive.org/web/20140727000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Blastfire%2BBolt)1 [Foundry Street Denizen](https://web.archive.org/web/20140727000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Foundry%2BStreet%2BDenizen)1 [Heat Ray](https://web.archive.org/web/20140727000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Heat%2BRay)1 [Wall of Mulch](https://web.archive.org/web/20140727000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Wall%2Bof%2BMulch)1 [Mind Rot](https://web.archive.org/web/20140727000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Mind%2BRot)1 [Eternal Thirst](https://web.archive.org/web/20140727000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Eternal%2BThirst)1 [Amphin Pathmage](https://web.archive.org/web/20140727000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Amphin%2BPathmage)1 [Diffusion Sliver](https://web.archive.org/web/20140727000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Diffusion%2BSliver)1 [Research Assistant](https://web.archive.org/web/20140727000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Research%2BAssistant)1 [Statute of Denial](https://web.archive.org/web/20140727000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Statute%2Bof%2BDenial)1 [Welkin Tern](https://web.archive.org/web/20140727000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Welkin%2BTern)1 [Tireless Missionaries](https://web.archive.org/web/20140727000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Tireless%2BMissionaries)1 [Wall of Essence](https://web.archive.org/web/20140727000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Wall%2Bof%2BEssence)1 [Sanctified Charge](https://web.archive.org/web/20140727000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Sanctified%2BCharge)1 [Midnight Guard](https://web.archive.org/web/20140727000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Midnight%2BGuard)1 [Dauntless River Marshal](https://web.archive.org/web/20140727000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Dauntless%2BRiver%2BMarshal)1 [Radiant Fountain](https://web.archive.org/web/20140727000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Radiant%2BFountain)
-
-##### White (17)
-
-3 [Divine Favor](https://web.archive.org/web/20140727000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Divine%2BFavor)1 [Kinsbaile Skirmisher](https://web.archive.org/web/20140727000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Kinsbaile%2BSkirmisher)2 [Oreskos Swiftclaw](https://web.archive.org/web/20140727000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Oreskos%2BSwiftclaw)1 [Razorfoot Griffin](https://web.archive.org/web/20140727000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Razorfoot%2BGriffin)1 [Seraph of the Masses](https://web.archive.org/web/20140727000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Seraph%2Bof%2Bthe%2BMasses)1 [Soul of Theros](https://web.archive.org/web/20140727000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Soul%2Bof%2BTheros)1 [Spirit Bonds](https://web.archive.org/web/20140727000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Spirit%2BBonds)1 [Sungrace Pegasus](https://web.archive.org/web/20140727000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Sungrace%2BPegasus)1 [Warden of the Beyond](https://web.archive.org/web/20140727000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Warden%2Bof%2Bthe%2BBeyond)1 [Tireless Missionaries](https://web.archive.org/web/20140727000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Tireless%2BMissionaries)1 [Wall of Essence](https://web.archive.org/web/20140727000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Wall%2Bof%2BEssence)1 [Sanctified Charge](https://web.archive.org/web/20140727000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Sanctified%2BCharge)1 [Midnight Guard](https://web.archive.org/web/20140727000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Midnight%2BGuard)1 [Dauntless River Marshal](https://web.archive.org/web/20140727000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Dauntless%2BRiver%2BMarshal)
-
-##### Blue (5)
-
-1 [Amphin Pathmage](https://web.archive.org/web/20140727000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Amphin%2BPathmage)1 [Diffusion Sliver](https://web.archive.org/web/20140727000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Diffusion%2BSliver)1 [Research Assistant](https://web.archive.org/web/20140727000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Research%2BAssistant)1 [Statute of Denial](https://web.archive.org/web/20140727000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Statute%2Bof%2BDenial)1 [Welkin Tern](https://web.archive.org/web/20140727000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Welkin%2BTern)
-
-##### Black (11)
-
-1 [Carrion Crow](https://web.archive.org/web/20140727000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Carrion%2BCrow)1 [Crippling Blight](https://web.archive.org/web/20140727000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Crippling%2BBlight)1 [Flesh to Dust](https://web.archive.org/web/20140727000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Flesh%2Bto%2BDust)2 [Rotfeaster Maggot](https://web.archive.org/web/20140727000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Rotfeaster%2BMaggot)1 [Sign in Blood](https://web.archive.org/web/20140727000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Sign%2Bin%2BBlood)3 [Typhoid Rats](https://web.archive.org/web/20140727000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Typhoid%2BRats)1 [Mind Rot](https://web.archive.org/web/20140727000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Mind%2BRot)1 [Eternal Thirst](https://web.archive.org/web/20140727000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Eternal%2BThirst)
-
-##### Red (3)
-
-1 [Blastfire Bolt](https://web.archive.org/web/20140727000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Blastfire%2BBolt)1 [Foundry Street Denizen](https://web.archive.org/web/20140727000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Foundry%2BStreet%2BDenizen)1 [Heat Ray](https://web.archive.org/web/20140727000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Heat%2BRay)
-
-##### Green (1)
-
-1 [Wall of Mulch](https://web.archive.org/web/20140727000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Wall%2Bof%2BMulch)
-
-##### Colorless (21)
-
-8 [Plains](https://web.archive.org/web/20140727000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Plains)8 [Swamp](https://web.archive.org/web/20140727000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Swamp)1 [Evolving Wilds](https://web.archive.org/web/20140727000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Evolving%2BWilds)1 Ajani’s Pridemate1 Heliod’s Pilgrim1 Spectral Ward1 [Radiant Fountain](https://web.archive.org/web/20140727000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Radiant%2BFountain)
-
-58 Cards
-
-##### (3)
-
-1 Ajani’s Pridemate1 Heliod’s Pilgrim1 Spectral Ward
-
-##### 1 (6)
-
-1 [Crippling Blight](https://web.archive.org/web/20140727000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Crippling%2BBlight)3 [Typhoid Rats](https://web.archive.org/web/20140727000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Typhoid%2BRats)1 [Foundry Street Denizen](https://web.archive.org/web/20140727000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Foundry%2BStreet%2BDenizen)1 [Heat Ray](https://web.archive.org/web/20140727000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Heat%2BRay)
-
-##### 2 (16)
-
-3 [Divine Favor](https://web.archive.org/web/20140727000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Divine%2BFavor)1 [Kinsbaile Skirmisher](https://web.archive.org/web/20140727000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Kinsbaile%2BSkirmisher)2 [Oreskos Swiftclaw](https://web.archive.org/web/20140727000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Oreskos%2BSwiftclaw)1 [Spirit Bonds](https://web.archive.org/web/20140727000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Spirit%2BBonds)1 [Sungrace Pegasus](https://web.archive.org/web/20140727000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Sungrace%2BPegasus)1 [Sign in Blood](https://web.archive.org/web/20140727000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Sign%2Bin%2BBlood)1 [Wall of Mulch](https://web.archive.org/web/20140727000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Wall%2Bof%2BMulch)1 [Eternal Thirst](https://web.archive.org/web/20140727000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Eternal%2BThirst)1 [Diffusion Sliver](https://web.archive.org/web/20140727000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Diffusion%2BSliver)1 [Research Assistant](https://web.archive.org/web/20140727000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Research%2BAssistant)1 [Welkin Tern](https://web.archive.org/web/20140727000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Welkin%2BTern)1 [Wall of Essence](https://web.archive.org/web/20140727000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Wall%2Bof%2BEssence)1 [Dauntless River Marshal](https://web.archive.org/web/20140727000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Dauntless%2BRiver%2BMarshal)
-
-##### 3 (4)
-
-1 [Warden of the Beyond](https://web.archive.org/web/20140727000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Warden%2Bof%2Bthe%2BBeyond)1 [Carrion Crow](https://web.archive.org/web/20140727000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Carrion%2BCrow)1 [Mind Rot](https://web.archive.org/web/20140727000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Mind%2BRot)1 [Midnight Guard](https://web.archive.org/web/20140727000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Midnight%2BGuard)
-
-##### 4 (3)
-
-1 [Razorfoot Griffin](https://web.archive.org/web/20140727000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Razorfoot%2BGriffin)1 [Amphin Pathmage](https://web.archive.org/web/20140727000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Amphin%2BPathmage)1 [Statute of Denial](https://web.archive.org/web/20140727000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Statute%2Bof%2BDenial)
-
-##### 5 (5)
-
-1 [Flesh to Dust](https://web.archive.org/web/20140727000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Flesh%2Bto%2BDust)2 [Rotfeaster Maggot](https://web.archive.org/web/20140727000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Rotfeaster%2BMaggot)1 [Tireless Missionaries](https://web.archive.org/web/20140727000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Tireless%2BMissionaries)1 [Sanctified Charge](https://web.archive.org/web/20140727000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Sanctified%2BCharge)
-
-##### 6 (2)
-
-1 [Soul of Theros](https://web.archive.org/web/20140727000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Soul%2Bof%2BTheros)1 [Blastfire Bolt](https://web.archive.org/web/20140727000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Blastfire%2BBolt)
-
-##### 7 (1)
-
-1 [Seraph of the Masses](https://web.archive.org/web/20140727000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Seraph%2Bof%2Bthe%2BMasses)
-
-40 Cards
-
-##### Common (49)
-
-8 [Plains](https://web.archive.org/web/20140727000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Plains)8 [Swamp](https://web.archive.org/web/20140727000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Swamp)1 [Evolving Wilds](https://web.archive.org/web/20140727000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Evolving%2BWilds)1 Ajani’s Pridemate3 [Divine Favor](https://web.archive.org/web/20140727000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Divine%2BFavor)1 Heliod’s Pilgrim1 [Kinsbaile Skirmisher](https://web.archive.org/web/20140727000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Kinsbaile%2BSkirmisher)2 [Oreskos Swiftclaw](https://web.archive.org/web/20140727000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Oreskos%2BSwiftclaw)1 [Razorfoot Griffin](https://web.archive.org/web/20140727000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Razorfoot%2BGriffin)1 Spectral Ward1 [Sungrace Pegasus](https://web.archive.org/web/20140727000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Sungrace%2BPegasus)1 [Carrion Crow](https://web.archive.org/web/20140727000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Carrion%2BCrow)1 [Crippling Blight](https://web.archive.org/web/20140727000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Crippling%2BBlight)1 [Flesh to Dust](https://web.archive.org/web/20140727000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Flesh%2Bto%2BDust)2 [Rotfeaster Maggot](https://web.archive.org/web/20140727000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Rotfeaster%2BMaggot)1 [Sign in Blood](https://web.archive.org/web/20140727000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Sign%2Bin%2BBlood)3 [Typhoid Rats](https://web.archive.org/web/20140727000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Typhoid%2BRats)1 [Blastfire Bolt](https://web.archive.org/web/20140727000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Blastfire%2BBolt)1 [Foundry Street Denizen](https://web.archive.org/web/20140727000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Foundry%2BStreet%2BDenizen)1 [Mind Rot](https://web.archive.org/web/20140727000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Mind%2BRot)1 [Eternal Thirst](https://web.archive.org/web/20140727000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Eternal%2BThirst)1 [Amphin Pathmage](https://web.archive.org/web/20140727000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Amphin%2BPathmage)1 [Research Assistant](https://web.archive.org/web/20140727000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Research%2BAssistant)1 [Statute of Denial](https://web.archive.org/web/20140727000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Statute%2Bof%2BDenial)1 [Welkin Tern](https://web.archive.org/web/20140727000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Welkin%2BTern)1 [Tireless Missionaries](https://web.archive.org/web/20140727000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Tireless%2BMissionaries)1 [Sanctified Charge](https://web.archive.org/web/20140727000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Sanctified%2BCharge)1 [Midnight Guard](https://web.archive.org/web/20140727000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Midnight%2BGuard)1 [Radiant Fountain](https://web.archive.org/web/20140727000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Radiant%2BFountain)
-
-##### Uncommon (7)
-
-1 [Seraph of the Masses](https://web.archive.org/web/20140727000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Seraph%2Bof%2Bthe%2BMasses)1 [Warden of the Beyond](https://web.archive.org/web/20140727000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Warden%2Bof%2Bthe%2BBeyond)1 [Heat Ray](https://web.archive.org/web/20140727000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Heat%2BRay)1 [Wall of Mulch](https://web.archive.org/web/20140727000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Wall%2Bof%2BMulch)1 [Diffusion Sliver](https://web.archive.org/web/20140727000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Diffusion%2BSliver)1 [Wall of Essence](https://web.archive.org/web/20140727000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Wall%2Bof%2BEssence)1 [Dauntless River Marshal](https://web.archive.org/web/20140727000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Dauntless%2BRiver%2BMarshal)
-
-##### Rare (1)
-
-1 [Spirit Bonds](https://web.archive.org/web/20140727000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Spirit%2BBonds)
-
-##### Mythic (1)
-
-1 [Soul of Theros](https://web.archive.org/web/20140727000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Soul%2Bof%2BTheros)
-
-58 Cards
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Plains)
-
-[Deal Another Hand](https://web.archive.org/web/20140727000000/http://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Typhoid+Rats)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Sign+in+Blood)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Plains)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Typhoid+Rats)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Oreskos+Swiftclaw)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Plains)
+<section class="archive-deck" data-deck id="tung_yi_chang">
+<h2>Tung Yi Chang</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (40)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (14)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Kinsbaile%2BSkirmisher">Kinsbaile Skirmisher</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Oreskos%2BSwiftclaw">Oreskos Swiftclaw</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Razorfoot%2BGriffin">Razorfoot Griffin</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Seraph%2Bof%2Bthe%2BMasses">Seraph of the Masses</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Soul%2Bof%2BTheros">Soul of Theros</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Sungrace%2BPegasus">Sungrace Pegasus</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Warden%2Bof%2Bthe%2BBeyond">Warden of the Beyond</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Carrion%2BCrow">Carrion Crow</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Rotfeaster%2BMaggot">Rotfeaster Maggot</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Typhoid%2BRats">Typhoid Rats</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (1)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Sign%2Bin%2BBlood">Sign in Blood</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (1)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Flesh%2Bto%2BDust">Flesh to Dust</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (4)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Divine%2BFavor">Divine Favor</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Spirit%2BBonds">Spirit Bonds</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Crippling%2BBlight">Crippling Blight</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (17)</h4>
+<ul>
+<li data-quantity="8"><span class="archive-deck-quantity">8</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Plains">Plains</a></li>
+<li data-quantity="8"><span class="archive-deck-quantity">8</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Swamp">Swamp</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Evolving%2BWilds">Evolving Wilds</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Other (3)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Ajani%E2%80%99s+Pridemate">Ajani’s Pridemate</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Heliod%E2%80%99s+Pilgrim">Heliod’s Pilgrim</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Spectral+Ward">Spectral Ward</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (18)</h3>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Divine%2BFavor">Divine Favor</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Blastfire%2BBolt">Blastfire Bolt</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Foundry%2BStreet%2BDenizen">Foundry Street Denizen</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Heat%2BRay">Heat Ray</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Wall%2Bof%2BMulch">Wall of Mulch</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Mind%2BRot">Mind Rot</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Eternal%2BThirst">Eternal Thirst</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Amphin%2BPathmage">Amphin Pathmage</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Diffusion%2BSliver">Diffusion Sliver</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Research%2BAssistant">Research Assistant</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Statute%2Bof%2BDenial">Statute of Denial</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Welkin%2BTern">Welkin Tern</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Tireless%2BMissionaries">Tireless Missionaries</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Wall%2Bof%2BEssence">Wall of Essence</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Sanctified%2BCharge">Sanctified Charge</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Midnight%2BGuard">Midnight Guard</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Dauntless%2BRiver%2BMarshal">Dauntless River Marshal</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Radiant%2BFountain">Radiant Fountain</a></li>
+</ul>
+</div>
+</div>
+</div>
+</section>
 
 *   [Complete coverage of Grand Prix Taipei 2014](/en/articles/event-coverage/undated/grand-prix-taipei-2014-coverage-events)

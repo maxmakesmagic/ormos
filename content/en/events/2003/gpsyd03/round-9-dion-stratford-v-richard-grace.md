@@ -148,38 +148,110 @@ With his removal used and Dion's 2/3 flier being given a set of Vulshok Gauntlet
 
 Stratford 2 defeats Grace 1
 
-Richard Grace 
+<section class="archive-deck" data-deck>
+<h2>Richard Grace</h2>
+<p class="archive-deck-subtitle">Pod #2, Draft #1</p>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (40)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>17 lands</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Ancient+Den">Ancient Den</a></li>
+<li data-quantity="10"><span class="archive-deck-quantity">10</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Plains">Plains</a></li>
+<li data-quantity="6"><span class="archive-deck-quantity">6</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Swamps">Swamps</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>14 creatures</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Disciple+of+the+Vault">Disciple of the Vault</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Leaden+Myr">Leaden Myr</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Leonin+Den-Guard">Leonin Den-Guard</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Leonin+Skyhunter">Leonin Skyhunter</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Moriok+Scavenger">Moriok Scavenger</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Nim+Replica">Nim Replica</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Pewter+Golem">Pewter Golem</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Silver+Myr">Silver Myr</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Skyhunter+Cub">Skyhunter Cub</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Slith+Ascendant">Slith Ascendant</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Soldier+Replica">Soldier Replica</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Titanium+Golem">Titanium Golem</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Wizard+Replica">Wizard Replica</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>9 other spells</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Arrest">Arrest</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Barter+in+Blood">Barter in Blood</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Icy+Manipulator">Icy Manipulator</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Irridate">Irridate</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Leonin+Sun+Standard">Leonin Sun Standard</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Mask+of+Memory">Mask of Memory</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Razor+Barrier">Razor Barrier</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Terror">Terror</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+<p><a href="https://www.wizards.com/magic/sideboardgpsyd03fm9stratfordgracex1.dek?x=sideboard/gpsyd03/fm9stratfordgrace&amp;decknum=1">Download Magic Online deck</a></p>
+</section>
 
-Pod #2, Draft #1
 
-[![View a sample hand of this deck](https://i.ormos.uk/b4/b1/b4b1cd4db83413dd60cb392a5774d1cb699cdbad1c855057956f91e70ab413bc.png)](https://web.archive.org/web/20090604044139/https://www.wizards.com/magic/samplehand.asp?x=sideboard/gpsyd03/fm9stratfordgrace&decknum=1) 
 
-[![Download a .dek file for use in Magic Online](https://i.ormos.uk/7d/67/7d67a37edff07800cb466fa53a1880fe4f5a9f5af21d4a85210e22956ee20ec0.png)](https://web.archive.org/web/20130701013812/https://www.wizards.com/magic/sideboardgpsyd03fm9stratfordgracex1.dek?x=sideboard/gpsyd03/fm9stratfordgrace&decknum=1) 
 
-  
- 
-
-<table>&#10;          <tbody><tr>&#10;            <td colspan="2">&#10;              <p>Main Deck</p>&#10;              <p>40 cards&#10;									</p>&#10;            </td>&#10;            <td>&#10;          </td></tr>&#10;          <tr>&#10;            <td>1 &#10;&#10;		<a>Ancient Den</a><br>10 &#10;&#10;		<a>Plains</a><br>6 &#10;&#10;		<a>Swamps</a><br><hr>17 lands<br><br>1 &#10;&#10;		<a>Disciple of the Vault</a><br>1 &#10;&#10;		<a>Leaden Myr</a><br>2 &#10;&#10;		<a>Leonin Den-Guard</a><br>1 &#10;&#10;		<a>Leonin Skyhunter</a><br>1 &#10;&#10;		<a>Moriok Scavenger</a><br>1 &#10;&#10;		<a>Nim Replica</a><br>1 &#10;&#10;		<a>Pewter Golem</a><br>1 &#10;&#10;		<a>Silver Myr</a><br>1 &#10;&#10;		<a>Skyhunter Cub</a><br>1 &#10;&#10;		<a>Slith Ascendant</a><br>1 &#10;&#10;		<a>Soldier Replica</a><br>1 &#10;&#10;		<a>Titanium Golem</a><br>1 &#10;&#10;		<a>Wizard Replica</a><br><hr>14 creatures<br><br></td>&#10;            <td>2 &#10;&#10;		<a>Arrest</a><br>1 &#10;&#10;		<a>Barter in Blood</a><br>1 &#10;&#10;		<a>Icy Manipulator</a><br>1 &#10;&#10;		<a>Irridate</a><br>1 &#10;&#10;		<a>Leonin Sun Standard</a><br>1 &#10;&#10;		<a>Mask of Memory</a><br>1 &#10;&#10;		<a>Razor Barrier</a><br>1 &#10;&#10;		<a>Terror</a><br><hr>9 other spells<br><br></td>&#10;            <td>&#10;              <div>&#10;                &#10;              </div>&#10;            </td>&#10;          </tr>&#10;        </tbody></table>
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&multiverseid=10100000&type=card) 
-
-  
- 
-
-  
-  
-
-Dion Stratford 
-
-Pod #2, Draft #1
-
-[![View a sample hand of this deck](https://i.ormos.uk/b4/b1/b4b1cd4db83413dd60cb392a5774d1cb699cdbad1c855057956f91e70ab413bc.png)](https://web.archive.org/web/20090604044137/https://www.wizards.com/magic/samplehand.asp?x=sideboard/gpsyd03/fm9stratfordgrace&decknum=2) 
-
-[![Download a .dek file for use in Magic Online](https://i.ormos.uk/7d/67/7d67a37edff07800cb466fa53a1880fe4f5a9f5af21d4a85210e22956ee20ec0.png)](https://web.archive.org/web/20130701013812/https://www.wizards.com/magic/sideboardgpsyd03fm9stratfordgracex2.dek?x=sideboard/gpsyd03/fm9stratfordgrace&decknum=2) 
-
-  
- 
-
-<table>&#10;          <tbody><tr>&#10;            <td colspan="2">&#10;              <p>Main Deck</p>&#10;              <p>40 cards&#10;									</p>&#10;            </td>&#10;            <td>&#10;          </td></tr>&#10;          <tr>&#10;            <td>2 &#10;&#10;		<a>Ancient Den</a><br>6 &#10;&#10;		<a>Mountians</a><br>8 &#10;&#10;		<a>Plains</a><br>1 &#10;&#10;		<a>Stalking Stones</a><br><hr>17 lands<br><br>1 &#10;&#10;		<a>Auriok Steelshaper</a><br>1 &#10;&#10;		<a>Goblin Replica</a><br>1 &#10;&#10;		<a>Goblin War Wagon</a><br>1 &#10;&#10;		<a>Gold Myr</a><br>2 &#10;&#10;		<a>Iron Myr</a><br>1 &#10;&#10;		<a>Leonin Abunus</a><br>1 &#10;&#10;		<a>Leonin Den-Guard</a><br>1 &#10;&#10;		<a>Mirror Golem</a><br>1 &#10;&#10;		<a>Ogre Leadfoot</a><br>1 &#10;&#10;		<a>Skyhunter Patrol</a><br>1 &#10;&#10;		<a>Slith Ascendant</a><br>1 &#10;&#10;		<a>Soldier Replica</a><br>1 &#10;&#10;		<a>Titanium Golem</a><br><hr>14 creatures<br><br></td>&#10;            <td>1 &#10;&#10;		<a>Altar's Light</a><br>1 &#10;&#10;		<a>Arrest</a><br>2 &#10;&#10;		<a>Blinding Beam</a><br>1 &#10;&#10;		<a>Detonate</a><br>1 &#10;&#10;		<a>Loxodon Warhammer</a><br>1 &#10;&#10;		<a>Raise the Alarm</a><br>1 &#10;&#10;		<a>Viridian Longbow</a><br>1 &#10;&#10;		<a>Vulshok Gauntlets</a><br><hr>9 other spells<br><br></td>&#10;            <td>&#10;              <div>&#10;                &#10;              </div>&#10;            </td>&#10;          </tr>&#10;        </tbody></table>
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&multiverseid=10100000&type=card)
+<section class="archive-deck" data-deck>
+<h2>Dion Stratford</h2>
+<p class="archive-deck-subtitle">Pod #2, Draft #1</p>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (40)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>17 lands</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Ancient+Den">Ancient Den</a></li>
+<li data-quantity="6"><span class="archive-deck-quantity">6</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Mountians">Mountians</a></li>
+<li data-quantity="8"><span class="archive-deck-quantity">8</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Plains">Plains</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Stalking+Stones">Stalking Stones</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>14 creatures</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Auriok+Steelshaper">Auriok Steelshaper</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Goblin+Replica">Goblin Replica</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Goblin+War+Wagon">Goblin War Wagon</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Gold+Myr">Gold Myr</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Iron+Myr">Iron Myr</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Leonin+Abunus">Leonin Abunus</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Leonin+Den-Guard">Leonin Den-Guard</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Mirror+Golem">Mirror Golem</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Ogre+Leadfoot">Ogre Leadfoot</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Skyhunter+Patrol">Skyhunter Patrol</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Slith+Ascendant">Slith Ascendant</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Soldier+Replica">Soldier Replica</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Titanium+Golem">Titanium Golem</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>9 other spells</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Altar%27s+Light">Altar's Light</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Arrest">Arrest</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Blinding+Beam">Blinding Beam</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Detonate">Detonate</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Loxodon+Warhammer">Loxodon Warhammer</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Raise+the+Alarm">Raise the Alarm</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Viridian+Longbow">Viridian Longbow</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Vulshok+Gauntlets">Vulshok Gauntlets</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+<p><a href="https://www.wizards.com/magic/sideboardgpsyd03fm9stratfordgracex2.dek?x=sideboard/gpsyd03/fm9stratfordgrace&amp;decknum=2">Download Magic Online deck</a></p>
+</section>

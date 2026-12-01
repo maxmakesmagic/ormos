@@ -140,102 +140,72 @@ So, yes, you could tweak and play with the numbers a bunch and find the perfect 
 
 At least that's what I'll keep telling myself as I create endless variations of [Panharmonicon](https://web.archive.org/web/20161201000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Panharmonicon)/[Cloudblazer](https://web.archive.org/web/20161201000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cloudblazer).
 
-#### Colorless Emerge Aggro
-
-##### 
-
- ![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (26)
-
-2 [Bearer of Silence](https://web.archive.org/web/20161201000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBearer%5D+%5Bof%5D+%5BSilence%5D) 4 [Scrapheap Scrounger](https://web.archive.org/web/20161201000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScrapheap%5D+%5BScrounger%5D) 3 [Abundant Maw](https://web.archive.org/web/20161201000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAbundant%5D+%5BMaw%5D) 3 [Carrier Thrall](https://web.archive.org/web/20161201000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCarrier%5D+%5BThrall%5D) 1 [Distended Mindbender](https://web.archive.org/web/20161201000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDistended%5D+%5BMindbender%5D) 1 [Drana, Liberator of Malakir](https://web.archive.org/web/20161201000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDrana,%5D+%5BLiberator%5D+%5Bof%5D+%5BMalakir%5D) 4 [Eternal Scourge](https://web.archive.org/web/20161201000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEternal%5D+%5BScourge%5D) 4 [Reaver Drone](https://web.archive.org/web/20161201000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReaver%5D+%5BDrone%5D) 4 [Weaponcraft Enthusiast](https://web.archive.org/web/20161201000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWeaponcraft%5D+%5BEnthusiast%5D) 
-
-##### Sorcery (4)
-
-2 [Harsh Scrutiny](https://web.archive.org/web/20161201000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHarsh%5D+%5BScrutiny%5D) 2 [Swarm Surge](https://web.archive.org/web/20161201000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwarm%5D+%5BSurge%5D) 
-
-##### Instant (4)
-
-2 [Grasp of Darkness](https://web.archive.org/web/20161201000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrasp%5D+%5Bof%5D+%5BDarkness%5D) 2 [Murder](https://web.archive.org/web/20161201000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMurder%5D) 
-
-##### Artifact (3)
-
-1 [Key to the City](https://web.archive.org/web/20161201000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKey%5D+%5Bto%5D+%5Bthe%5D+%5BCity%5D) 2 [Smuggler's Copter](https://web.archive.org/web/20161201000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSmuggler%5D+%5BCopter%5D) 
-
-##### Land (23)
-
-4 [Blighted Fen](https://web.archive.org/web/20161201000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlighted%5D+%5BFen%5D) 1 [Geier Reach Sanitarium](https://web.archive.org/web/20161201000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGeier%5D+%5BReach%5D+%5BSanitarium%5D) 1 [Spawning Bed](https://web.archive.org/web/20161201000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpawning%5D+%5BBed%5D) 17 [Swamp](https://web.archive.org/web/20161201000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 
-
-60 Cards 
-
-##### Sideboard (15)
-
-1 [Harsh Scrutiny](https://web.archive.org/web/20161201000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHarsh%5D+%5BScrutiny%5D) 2 [Dead Weight](https://web.archive.org/web/20161201000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDead%5D+%5BWeight%5D) 1 [Eliminate the Competition](https://web.archive.org/web/20161201000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEliminate%5D+%5Bthe%5D+%5BCompetition%5D) 3 [Filigree Familiar](https://web.archive.org/web/20161201000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFiligree%5D+%5BFamiliar%5D) 2 [Flaying Tendrils](https://web.archive.org/web/20161201000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlaying%5D+%5BTendrils%5D) 1 [Remorseless Punishment](https://web.archive.org/web/20161201000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRemorseless%5D+%5BPunishment%5D) 2 [Ruinous Path](https://web.archive.org/web/20161201000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRuinous%5D+%5BPath%5D) 3 [Transgress the Mind](https://web.archive.org/web/20161201000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTransgress%5D+%5Bthe%5D+%5BMind%5D) 
-
-##### Black (21)
-
-3 [Carrier Thrall](https://web.archive.org/web/20161201000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCarrier%5D+%5BThrall%5D) 1 [Drana, Liberator of Malakir](https://web.archive.org/web/20161201000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDrana,%5D+%5BLiberator%5D+%5Bof%5D+%5BMalakir%5D) 4 [Weaponcraft Enthusiast](https://web.archive.org/web/20161201000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWeaponcraft%5D+%5BEnthusiast%5D) 2 [Grasp of Darkness](https://web.archive.org/web/20161201000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrasp%5D+%5Bof%5D+%5BDarkness%5D) 2 [Murder](https://web.archive.org/web/20161201000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMurder%5D) 3 [Harsh Scrutiny](https://web.archive.org/web/20161201000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHarsh%5D+%5BScrutiny%5D) 2 [Dead Weight](https://web.archive.org/web/20161201000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDead%5D+%5BWeight%5D) 1 [Eliminate the Competition](https://web.archive.org/web/20161201000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEliminate%5D+%5Bthe%5D+%5BCompetition%5D) 1 [Remorseless Punishment](https://web.archive.org/web/20161201000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRemorseless%5D+%5BPunishment%5D) 2 [Ruinous Path](https://web.archive.org/web/20161201000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRuinous%5D+%5BPath%5D) 
-
-##### Colorless (54)
-
-2 [Bearer of Silence](https://web.archive.org/web/20161201000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBearer%5D+%5Bof%5D+%5BSilence%5D) 1 [Key to the City](https://web.archive.org/web/20161201000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKey%5D+%5Bto%5D+%5Bthe%5D+%5BCity%5D) 2 [Smuggler's Copter](https://web.archive.org/web/20161201000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSmuggler%5D+%5BCopter%5D) 4 [Scrapheap Scrounger](https://web.archive.org/web/20161201000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScrapheap%5D+%5BScrounger%5D) 3 [Abundant Maw](https://web.archive.org/web/20161201000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAbundant%5D+%5BMaw%5D) 1 [Distended Mindbender](https://web.archive.org/web/20161201000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDistended%5D+%5BMindbender%5D) 4 [Eternal Scourge](https://web.archive.org/web/20161201000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEternal%5D+%5BScourge%5D) 4 [Reaver Drone](https://web.archive.org/web/20161201000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReaver%5D+%5BDrone%5D) 2 [Swarm Surge](https://web.archive.org/web/20161201000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwarm%5D+%5BSurge%5D) 4 [Blighted Fen](https://web.archive.org/web/20161201000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlighted%5D+%5BFen%5D) 1 [Geier Reach Sanitarium](https://web.archive.org/web/20161201000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGeier%5D+%5BReach%5D+%5BSanitarium%5D) 1 [Spawning Bed](https://web.archive.org/web/20161201000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpawning%5D+%5BBed%5D) 17 [Swamp](https://web.archive.org/web/20161201000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 3 [Filigree Familiar](https://web.archive.org/web/20161201000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFiligree%5D+%5BFamiliar%5D) 2 [Flaying Tendrils](https://web.archive.org/web/20161201000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlaying%5D+%5BTendrils%5D) 3 [Transgress the Mind](https://web.archive.org/web/20161201000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTransgress%5D+%5Bthe%5D+%5BMind%5D) 
-
-75 Cards 
-
-##### 1 (9)
-
-4 [Reaver Drone](https://web.archive.org/web/20161201000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReaver%5D+%5BDrone%5D) 3 [Harsh Scrutiny](https://web.archive.org/web/20161201000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHarsh%5D+%5BScrutiny%5D) 2 [Dead Weight](https://web.archive.org/web/20161201000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDead%5D+%5BWeight%5D) 
-
-##### 2 (17)
-
-2 [Bearer of Silence](https://web.archive.org/web/20161201000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBearer%5D+%5Bof%5D+%5BSilence%5D) 1 [Key to the City](https://web.archive.org/web/20161201000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKey%5D+%5Bto%5D+%5Bthe%5D+%5BCity%5D) 2 [Smuggler's Copter](https://web.archive.org/web/20161201000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSmuggler%5D+%5BCopter%5D) 4 [Scrapheap Scrounger](https://web.archive.org/web/20161201000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScrapheap%5D+%5BScrounger%5D) 3 [Carrier Thrall](https://web.archive.org/web/20161201000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCarrier%5D+%5BThrall%5D) 2 [Grasp of Darkness](https://web.archive.org/web/20161201000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrasp%5D+%5Bof%5D+%5BDarkness%5D) 3 [Transgress the Mind](https://web.archive.org/web/20161201000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTransgress%5D+%5Bthe%5D+%5BMind%5D) 
-
-##### 3 (20)
-
-1 [Drana, Liberator of Malakir](https://web.archive.org/web/20161201000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDrana,%5D+%5BLiberator%5D+%5Bof%5D+%5BMalakir%5D) 4 [Eternal Scourge](https://web.archive.org/web/20161201000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEternal%5D+%5BScourge%5D) 4 [Weaponcraft Enthusiast](https://web.archive.org/web/20161201000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWeaponcraft%5D+%5BEnthusiast%5D) 2 [Murder](https://web.archive.org/web/20161201000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMurder%5D) 2 [Swarm Surge](https://web.archive.org/web/20161201000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwarm%5D+%5BSurge%5D) 3 [Filigree Familiar](https://web.archive.org/web/20161201000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFiligree%5D+%5BFamiliar%5D) 2 [Flaying Tendrils](https://web.archive.org/web/20161201000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlaying%5D+%5BTendrils%5D) 2 [Ruinous Path](https://web.archive.org/web/20161201000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRuinous%5D+%5BPath%5D) 
-
-##### 5 (2)
-
-1 [Eliminate the Competition](https://web.archive.org/web/20161201000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEliminate%5D+%5Bthe%5D+%5BCompetition%5D) 1 [Remorseless Punishment](https://web.archive.org/web/20161201000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRemorseless%5D+%5BPunishment%5D) 
-
-##### 8 (4)
-
-3 [Abundant Maw](https://web.archive.org/web/20161201000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAbundant%5D+%5BMaw%5D) 1 [Distended Mindbender](https://web.archive.org/web/20161201000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDistended%5D+%5BMindbender%5D) 
-
-52 Cards 
-
-##### Common (23)
-
-2 [Murder](https://web.archive.org/web/20161201000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMurder%5D) 2 [Swarm Surge](https://web.archive.org/web/20161201000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwarm%5D+%5BSurge%5D) 17 [Swamp](https://web.archive.org/web/20161201000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 2 [Dead Weight](https://web.archive.org/web/20161201000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDead%5D+%5BWeight%5D) 
-
-##### Uncommon (32)
-
-3 [Abundant Maw](https://web.archive.org/web/20161201000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAbundant%5D+%5BMaw%5D) 3 [Carrier Thrall](https://web.archive.org/web/20161201000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCarrier%5D+%5BThrall%5D) 4 [Reaver Drone](https://web.archive.org/web/20161201000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReaver%5D+%5BDrone%5D) 4 [Weaponcraft Enthusiast](https://web.archive.org/web/20161201000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWeaponcraft%5D+%5BEnthusiast%5D) 2 [Grasp of Darkness](https://web.archive.org/web/20161201000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrasp%5D+%5Bof%5D+%5BDarkness%5D) 3 [Harsh Scrutiny](https://web.archive.org/web/20161201000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHarsh%5D+%5BScrutiny%5D) 4 [Blighted Fen](https://web.archive.org/web/20161201000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlighted%5D+%5BFen%5D) 1 [Spawning Bed](https://web.archive.org/web/20161201000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpawning%5D+%5BBed%5D) 3 [Filigree Familiar](https://web.archive.org/web/20161201000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFiligree%5D+%5BFamiliar%5D) 2 [Flaying Tendrils](https://web.archive.org/web/20161201000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlaying%5D+%5BTendrils%5D) 3 [Transgress the Mind](https://web.archive.org/web/20161201000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTransgress%5D+%5Bthe%5D+%5BMind%5D) 
-
-##### Rare (19)
-
-2 [Bearer of Silence](https://web.archive.org/web/20161201000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBearer%5D+%5Bof%5D+%5BSilence%5D) 1 [Key to the City](https://web.archive.org/web/20161201000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKey%5D+%5Bto%5D+%5Bthe%5D+%5BCity%5D) 2 [Smuggler's Copter](https://web.archive.org/web/20161201000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSmuggler%5D+%5BCopter%5D) 4 [Scrapheap Scrounger](https://web.archive.org/web/20161201000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScrapheap%5D+%5BScrounger%5D) 1 [Distended Mindbender](https://web.archive.org/web/20161201000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDistended%5D+%5BMindbender%5D) 4 [Eternal Scourge](https://web.archive.org/web/20161201000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEternal%5D+%5BScourge%5D) 1 [Geier Reach Sanitarium](https://web.archive.org/web/20161201000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGeier%5D+%5BReach%5D+%5BSanitarium%5D) 1 [Eliminate the Competition](https://web.archive.org/web/20161201000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEliminate%5D+%5Bthe%5D+%5BCompetition%5D) 1 [Remorseless Punishment](https://web.archive.org/web/20161201000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRemorseless%5D+%5BPunishment%5D) 2 [Ruinous Path](https://web.archive.org/web/20161201000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRuinous%5D+%5BPath%5D) 
-
-##### Mythic (1)
-
-1 [Drana, Liberator of Malakir](https://web.archive.org/web/20161201000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDrana,%5D+%5BLiberator%5D+%5Bof%5D+%5BMalakir%5D) 
-
-75 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Bearer+of+Silence)
-
-[Deal Another Hand](https://web.archive.org/web/20161201000000/http://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Blighted+Fen)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Scrapheap+Scrounger)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Grasp+of+Darkness)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Geier+Reach+Sanitarium)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Blighted+Fen)
-
-a:26:{i:0;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Bearer of Silence";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Key to the City";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Smuggler's Copter";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Scrapheap Scrounger";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Abundant Maw";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Carrier Thrall";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Distended Mindbender";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:27:"Drana, Liberator of Malakir";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Eternal Scourge";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Reaver Drone";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:22:"Weaponcraft Enthusiast";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Grasp of Darkness";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Murder";s:22:"field\_card\_image\_front";a:0:{}}}i:13;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Harsh Scrutiny";s:22:"field\_card\_image\_front";a:0:{}}}i:14;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Swarm Surge";s:22:"field\_card\_image\_front";a:0:{}}}i:15;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Blighted Fen";s:22:"field\_card\_image\_front";a:0:{}}}i:16;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:22:"Geier Reach Sanitarium";s:22:"field\_card\_image\_front";a:0:{}}}i:17;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Spawning Bed";s:22:"field\_card\_image\_front";a:0:{}}}i:18;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"17";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:5:"Swamp";s:22:"field\_card\_image\_front";a:0:{}}}i:19;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Dead Weight";s:22:"field\_card\_image\_front";a:0:{}}}i:20;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:25:"Eliminate the Competition";s:22:"field\_card\_image\_front";a:0:{}}}i:21;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Filigree Familiar";s:22:"field\_card\_image\_front";a:0:{}}}i:22;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Flaying Tendrils";s:22:"field\_card\_image\_front";a:0:{}}}i:23;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:22:"Remorseless Punishment";s:22:"field\_card\_image\_front";a:0:{}}}i:24;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Ruinous Path";s:22:"field\_card\_image\_front";a:0:{}}}i:25;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Transgress the Mind";s:22:"field\_card\_image\_front";a:0:{}}}}
+<section class="archive-deck" data-deck id="colorless_emerge_aggro">
+<h2>Colorless Emerge Aggro</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (26)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBearer%5D+%5Bof%5D+%5BSilence%5D">Bearer of Silence</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScrapheap%5D+%5BScrounger%5D">Scrapheap Scrounger</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAbundant%5D+%5BMaw%5D">Abundant Maw</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCarrier%5D+%5BThrall%5D">Carrier Thrall</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDistended%5D+%5BMindbender%5D">Distended Mindbender</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDrana,%5D+%5BLiberator%5D+%5Bof%5D+%5BMalakir%5D">Drana, Liberator of Malakir</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEternal%5D+%5BScourge%5D">Eternal Scourge</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReaver%5D+%5BDrone%5D">Reaver Drone</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWeaponcraft%5D+%5BEnthusiast%5D">Weaponcraft Enthusiast</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (4)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHarsh%5D+%5BScrutiny%5D">Harsh Scrutiny</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwarm%5D+%5BSurge%5D">Swarm Surge</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (4)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrasp%5D+%5Bof%5D+%5BDarkness%5D">Grasp of Darkness</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMurder%5D">Murder</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (3)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKey%5D+%5Bto%5D+%5Bthe%5D+%5BCity%5D">Key to the City</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSmuggler%5D+%5BCopter%5D">Smuggler's Copter</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (23)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlighted%5D+%5BFen%5D">Blighted Fen</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGeier%5D+%5BReach%5D+%5BSanitarium%5D">Geier Reach Sanitarium</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpawning%5D+%5BBed%5D">Spawning Bed</a></li>
+<li data-quantity="17"><span class="archive-deck-quantity">17</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D">Swamp</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (15)</h3>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHarsh%5D+%5BScrutiny%5D">Harsh Scrutiny</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDead%5D+%5BWeight%5D">Dead Weight</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEliminate%5D+%5Bthe%5D+%5BCompetition%5D">Eliminate the Competition</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFiligree%5D+%5BFamiliar%5D">Filigree Familiar</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlaying%5D+%5BTendrils%5D">Flaying Tendrils</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRemorseless%5D+%5BPunishment%5D">Remorseless Punishment</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRuinous%5D+%5BPath%5D">Ruinous Path</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTransgress%5D+%5Bthe%5D+%5BMind%5D">Transgress the Mind</a></li>
+</ul>
+</div>
+</div>
+</div>
+</section>

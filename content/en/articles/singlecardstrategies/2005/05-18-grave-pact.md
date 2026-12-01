@@ -138,97 +138,55 @@ One non-stack trick involves collaborative deckbuilding for group games. If your
 
 For your consideration, a monoblack Online-Extended Grave Pact deck.
 
-#### Grave Pact
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (20)
-
-4 [Ravenous Rats](https://web.archive.org/web/20050518000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRavenous%5D+%5BRats%5D) 4 [Nezumi Shortfang](https://web.archive.org/web/20050518000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNezumi%5D+%5BShortfang%5D) 2 [Balthor the Defiled](https://web.archive.org/web/20050518000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBalthor%5D+%5Bthe%5D+%5BDefiled%5D) 2 [Marrow-Gnawer](https://web.archive.org/web/20050518000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMarrow-Gnawer%5D) 3 [Phyrexian Plaguelord](https://web.archive.org/web/20050518000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPhyrexian%5D+%5BPlaguelord%5D) 2 [Patron of the Nezumi](https://web.archive.org/web/20050518000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPatron%5D+%5Bof%5D+%5Bthe%5D+%5BNezumi%5D) 3 [Braids, Cabal Minion](https://web.archive.org/web/20050518000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBraids,%5D+%5BCabal%5D+%5BMinion%5D) 
-
-##### Sorcery (8)
-
-4 [Cabal Therapy](https://web.archive.org/web/20050518000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCabal%5D+%5BTherapy%5D) 4 [Duress](https://web.archive.org/web/20050518000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDuress%5D) 
-
-##### Artifact (4)
-
-4 [Talisman of Indulgence](https://web.archive.org/web/20050518000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTalisman%5D+%5Bof%5D+%5BIndulgence%5D) 
-
-##### Enchantment (4)
-
-4 [Grave Pact](https://web.archive.org/web/20050518000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrave%5D+%5BPact%5D) 
-
-##### Land (24)
-
-20 [Swamp](https://web.archive.org/web/20050518000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 1 [Shizo, Death's Storehouse](https://web.archive.org/web/20050518000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShizo,%5D+%5BDeath%5D+%5BStorehouse%5D) 3 [Gods' Eye, Gate to the Reikai](https://web.archive.org/web/20050518000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGods%27%5D+%5BEye,%5D+%5BGate%5D+%5Bto%5D+%5Bthe%5D+%5BReikai%5D) 
-
-60 Cards 
-
-##### Black (32)
-
-4 [Ravenous Rats](https://web.archive.org/web/20050518000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRavenous%5D+%5BRats%5D) 4 [Nezumi Shortfang](https://web.archive.org/web/20050518000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNezumi%5D+%5BShortfang%5D) 2 [Balthor the Defiled](https://web.archive.org/web/20050518000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBalthor%5D+%5Bthe%5D+%5BDefiled%5D) 2 [Marrow-Gnawer](https://web.archive.org/web/20050518000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMarrow-Gnawer%5D) 3 [Phyrexian Plaguelord](https://web.archive.org/web/20050518000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPhyrexian%5D+%5BPlaguelord%5D) 2 [Patron of the Nezumi](https://web.archive.org/web/20050518000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPatron%5D+%5Bof%5D+%5Bthe%5D+%5BNezumi%5D) 3 [Braids, Cabal Minion](https://web.archive.org/web/20050518000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBraids,%5D+%5BCabal%5D+%5BMinion%5D) 4 [Grave Pact](https://web.archive.org/web/20050518000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrave%5D+%5BPact%5D) 4 [Cabal Therapy](https://web.archive.org/web/20050518000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCabal%5D+%5BTherapy%5D) 4 [Duress](https://web.archive.org/web/20050518000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDuress%5D) 
-
-##### Colorless (28)
-
-20 [Swamp](https://web.archive.org/web/20050518000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 1 [Shizo, Death's Storehouse](https://web.archive.org/web/20050518000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShizo,%5D+%5BDeath%5D+%5BStorehouse%5D) 3 [Gods' Eye, Gate to the Reikai](https://web.archive.org/web/20050518000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGods%27%5D+%5BEye,%5D+%5BGate%5D+%5Bto%5D+%5Bthe%5D+%5BReikai%5D) 4 [Talisman of Indulgence](https://web.archive.org/web/20050518000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTalisman%5D+%5Bof%5D+%5BIndulgence%5D) 
-
-60 Cards 
-
-##### 1 (8)
-
-4 [Cabal Therapy](https://web.archive.org/web/20050518000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCabal%5D+%5BTherapy%5D) 4 [Duress](https://web.archive.org/web/20050518000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDuress%5D) 
-
-##### 2 (12)
-
-4 [Ravenous Rats](https://web.archive.org/web/20050518000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRavenous%5D+%5BRats%5D) 4 [Nezumi Shortfang](https://web.archive.org/web/20050518000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNezumi%5D+%5BShortfang%5D) 4 [Talisman of Indulgence](https://web.archive.org/web/20050518000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTalisman%5D+%5Bof%5D+%5BIndulgence%5D) 
-
-##### 4 (9)
-
-2 [Balthor the Defiled](https://web.archive.org/web/20050518000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBalthor%5D+%5Bthe%5D+%5BDefiled%5D) 3 [Braids, Cabal Minion](https://web.archive.org/web/20050518000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBraids,%5D+%5BCabal%5D+%5BMinion%5D) 4 [Grave Pact](https://web.archive.org/web/20050518000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrave%5D+%5BPact%5D) 
-
-##### 5 (5)
-
-2 [Marrow-Gnawer](https://web.archive.org/web/20050518000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMarrow-Gnawer%5D) 3 [Phyrexian Plaguelord](https://web.archive.org/web/20050518000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPhyrexian%5D+%5BPlaguelord%5D) 
-
-##### 7 (2)
-
-2 [Patron of the Nezumi](https://web.archive.org/web/20050518000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPatron%5D+%5Bof%5D+%5Bthe%5D+%5BNezumi%5D) 
-
-36 Cards 
-
-##### Common (28)
-
-20 [Swamp](https://web.archive.org/web/20050518000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 4 [Ravenous Rats](https://web.archive.org/web/20050518000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRavenous%5D+%5BRats%5D) 4 [Duress](https://web.archive.org/web/20050518000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDuress%5D) 
-
-##### Uncommon (11)
-
-3 [Gods' Eye, Gate to the Reikai](https://web.archive.org/web/20050518000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGods%27%5D+%5BEye,%5D+%5BGate%5D+%5Bto%5D+%5Bthe%5D+%5BReikai%5D) 4 [Cabal Therapy](https://web.archive.org/web/20050518000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCabal%5D+%5BTherapy%5D) 4 [Talisman of Indulgence](https://web.archive.org/web/20050518000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTalisman%5D+%5Bof%5D+%5BIndulgence%5D) 
-
-##### Rare (21)
-
-1 [Shizo, Death's Storehouse](https://web.archive.org/web/20050518000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShizo,%5D+%5BDeath%5D+%5BStorehouse%5D) 4 [Nezumi Shortfang](https://web.archive.org/web/20050518000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNezumi%5D+%5BShortfang%5D) 2 [Balthor the Defiled](https://web.archive.org/web/20050518000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBalthor%5D+%5Bthe%5D+%5BDefiled%5D) 2 [Marrow-Gnawer](https://web.archive.org/web/20050518000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMarrow-Gnawer%5D) 3 [Phyrexian Plaguelord](https://web.archive.org/web/20050518000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPhyrexian%5D+%5BPlaguelord%5D) 2 [Patron of the Nezumi](https://web.archive.org/web/20050518000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPatron%5D+%5Bof%5D+%5Bthe%5D+%5BNezumi%5D) 3 [Braids, Cabal Minion](https://web.archive.org/web/20050518000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBraids,%5D+%5BCabal%5D+%5BMinion%5D) 4 [Grave Pact](https://web.archive.org/web/20050518000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrave%5D+%5BPact%5D) 
-
-60 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-
-[Deal Another Hand](https://web.archive.org/web/20050518000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Duress)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Grave+Pact)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Grave+Pact)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Duress)
-
-a:14:{i:0;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:5:"Swamp";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"20";}i:1;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:25:"Shizo, Death's Storehouse";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";}i:2;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:29:"Gods' Eye, Gate to the Reikai";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"3";}i:3;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Ravenous Rats";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:4;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Nezumi Shortfang";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:5;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Balthor the Defiled";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";}i:6;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Marrow-Gnawer";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";}i:7;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Phyrexian Plaguelord";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";}i:8;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Patron of the Nezumi";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";}i:9;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Braids, Cabal Minion";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";}i:10;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Grave Pact";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"4";}i:11;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Cabal Therapy";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";}i:12;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Duress";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";}i:13;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:22:"Talisman of Indulgence";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"4";}} 
+<section class="archive-deck" data-deck id="grave_pact">
+<h2>Grave Pact</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (20)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRavenous%5D+%5BRats%5D">Ravenous Rats</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNezumi%5D+%5BShortfang%5D">Nezumi Shortfang</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBalthor%5D+%5Bthe%5D+%5BDefiled%5D">Balthor the Defiled</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMarrow-Gnawer%5D">Marrow-Gnawer</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPhyrexian%5D+%5BPlaguelord%5D">Phyrexian Plaguelord</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPatron%5D+%5Bof%5D+%5Bthe%5D+%5BNezumi%5D">Patron of the Nezumi</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBraids,%5D+%5BCabal%5D+%5BMinion%5D">Braids, Cabal Minion</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (8)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCabal%5D+%5BTherapy%5D">Cabal Therapy</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDuress%5D">Duress</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTalisman%5D+%5Bof%5D+%5BIndulgence%5D">Talisman of Indulgence</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrave%5D+%5BPact%5D">Grave Pact</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (24)</h4>
+<ul>
+<li data-quantity="20"><span class="archive-deck-quantity">20</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D">Swamp</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShizo,%5D+%5BDeath%5D+%5BStorehouse%5D">Shizo, Death's Storehouse</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGods%27%5D+%5BEye,%5D+%5BGate%5D+%5Bto%5D+%5Bthe%5D+%5BReikai%5D">Gods' Eye, Gate to the Reikai</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 This deck uses [Ravenous Rats](https://web.archive.org/web/20050518000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ravenous+Rats) and [Nezumi Shortfang](https://web.archive.org/web/20050518000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nezumi+Shortfang) to get ahead in cards and also to make the other discard that much more potent. While there aren't many rats, [Marrow-Gnawer](https://web.archive.org/web/20050518000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Marrow-Gnawer) doesn't need much to create a sacrifice engine for the [Grave Pact](https://web.archive.org/web/20050518000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grave+Pact). [Phyrexian Plaguelord](https://web.archive.org/web/20050518000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Phyrexian+Plaguelord) and Braids are both potentially able to be used for [Grave Pact](https://web.archive.org/web/20050518000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grave+Pact) triggers, and also help give the deck a bit more oomph if you haven't drawn the [Grave Pact](https://web.archive.org/web/20050518000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grave+Pact).
 

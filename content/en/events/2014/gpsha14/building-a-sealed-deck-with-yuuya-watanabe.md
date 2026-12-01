@@ -79,117 +79,68 @@ When trying to build the five-color control deck, Watanabe explains that he will
 
 Balancing the number of Delve cards are also important. "I don't think I will ever play more than three. It's very risky and makes your deck very high curve." True to his word, he ran only two [Sultai Scavenger](https://web.archive.org/web/20141005000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sultai+Scavenger)s and one [Shambling Attendants](https://web.archive.org/web/20141005000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shambling+Attendants) in his maindeck, boarding in [Treasure Cruise](https://web.archive.org/web/20141005000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Treasure+Cruise) only against slower decks. 
 
-#### Yuuya Watanabe-Grand Prix Shanghai 2014 (Day One Sealed Deck 7-2)
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (16)
-
-1 [Abzan Battle Priest](https://web.archive.org/web/20141005000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAbzan%5D+%5BBattle%5D+%5BPriest%5D) 1 [Alabaster Kirin](https://web.archive.org/web/20141005000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAlabaster%5D+%5BKirin%5D) 1 [Dazzling Ramparts](https://web.archive.org/web/20141005000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDazzling%5D+%5BRamparts%5D) 1 [Shambling Attendants](https://web.archive.org/web/20141005000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShambling%5D+%5BAttendants%5D) 2 [Sultai Scavenger](https://web.archive.org/web/20141005000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSultai%5D+%5BScavenger%5D) 1 [Rattleclaw Mystic](https://web.archive.org/web/20141005000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRattleclaw%5D+%5BMystic%5D) 2 [Abomination of Gudul](https://web.archive.org/web/20141005000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAbomination%5D+%5Bof%5D+%5BGudul%5D) 2 [Abzan Guide](https://web.archive.org/web/20141005000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAbzan%5D+%5BGuide%5D) 1 [Icefeather Aven](https://web.archive.org/web/20141005000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIcefeather%5D+%5BAven%5D) 1 [Rakshasa Vizier](https://web.archive.org/web/20141005000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRakshasa%5D+%5BVizier%5D) 1 [Sultai Soothsayer](https://web.archive.org/web/20141005000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSultai%5D+%5BSoothsayer%5D) 1 [Glacial Stalker](https://web.archive.org/web/20141005000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGlacial%5D+%5BStalker%5D) 1 [Mystic of the Hidden Way](https://web.archive.org/web/20141005000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMystic%5D+%5Bof%5D+%5Bthe%5D+%5BHidden%5D+%5BWay%5D) 
-
-##### Sorcery (4)
-
-1 [Rite of the Serpent](https://web.archive.org/web/20141005000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRite%5D+%5Bof%5D+%5Bthe%5D+%5BSerpent%5D) 2 [Savage Punch](https://web.archive.org/web/20141005000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSavage%5D+%5BPunch%5D) 1 [See the Unwritten](https://web.archive.org/web/20141005000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSee%5D+%5Bthe%5D+%5BUnwritten%5D) 
-
-##### Instant (1)
-
-1 [Smite the Monstrous](https://web.archive.org/web/20141005000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSmite%5D+%5Bthe%5D+%5BMonstrous%5D) 
-
-##### Enchantment (2)
-
-2 [Debilitating Injury](https://web.archive.org/web/20141005000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDebilitating%5D+%5BInjury%5D) 
-
-##### Land (17)
-
-6 [Forest](https://web.archive.org/web/20141005000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 1 [Island](https://web.archive.org/web/20141005000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 1 [Plains](https://web.archive.org/web/20141005000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 3 [Swamp](https://web.archive.org/web/20141005000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 1 [Dismal Backwater](https://web.archive.org/web/20141005000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDismal%5D+%5BBackwater%5D) 1 [Mystic Monastery](https://web.archive.org/web/20141005000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMystic%5D+%5BMonastery%5D) 1 [Sandsteppe Citadel](https://web.archive.org/web/20141005000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSandsteppe%5D+%5BCitadel%5D) 1 [Scoured Barrens](https://web.archive.org/web/20141005000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScoured%5D+%5BBarrens%5D) 2 [Tranquil Cove](https://web.archive.org/web/20141005000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTranquil%5D+%5BCove%5D) 
-
-40 Cards 
-
-##### White (4)
-
-1 [Abzan Battle Priest](https://web.archive.org/web/20141005000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAbzan%5D+%5BBattle%5D+%5BPriest%5D) 1 [Alabaster Kirin](https://web.archive.org/web/20141005000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAlabaster%5D+%5BKirin%5D) 1 [Dazzling Ramparts](https://web.archive.org/web/20141005000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDazzling%5D+%5BRamparts%5D) 1 [Smite the Monstrous](https://web.archive.org/web/20141005000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSmite%5D+%5Bthe%5D+%5BMonstrous%5D) 
-
-##### Blue (2)
-
-1 [Glacial Stalker](https://web.archive.org/web/20141005000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGlacial%5D+%5BStalker%5D) 1 [Mystic of the Hidden Way](https://web.archive.org/web/20141005000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMystic%5D+%5Bof%5D+%5Bthe%5D+%5BHidden%5D+%5BWay%5D) 
-
-##### Black (6)
-
-2 [Debilitating Injury](https://web.archive.org/web/20141005000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDebilitating%5D+%5BInjury%5D) 1 [Rite of the Serpent](https://web.archive.org/web/20141005000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRite%5D+%5Bof%5D+%5Bthe%5D+%5BSerpent%5D) 1 [Shambling Attendants](https://web.archive.org/web/20141005000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShambling%5D+%5BAttendants%5D) 2 [Sultai Scavenger](https://web.archive.org/web/20141005000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSultai%5D+%5BScavenger%5D) 
-
-##### Green (4)
-
-1 [Rattleclaw Mystic](https://web.archive.org/web/20141005000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRattleclaw%5D+%5BMystic%5D) 2 [Savage Punch](https://web.archive.org/web/20141005000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSavage%5D+%5BPunch%5D) 1 [See the Unwritten](https://web.archive.org/web/20141005000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSee%5D+%5Bthe%5D+%5BUnwritten%5D) 
-
-##### Multi colored (7)
-
-2 [Abomination of Gudul](https://web.archive.org/web/20141005000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAbomination%5D+%5Bof%5D+%5BGudul%5D) 2 [Abzan Guide](https://web.archive.org/web/20141005000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAbzan%5D+%5BGuide%5D) 1 [Icefeather Aven](https://web.archive.org/web/20141005000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIcefeather%5D+%5BAven%5D) 1 [Rakshasa Vizier](https://web.archive.org/web/20141005000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRakshasa%5D+%5BVizier%5D) 1 [Sultai Soothsayer](https://web.archive.org/web/20141005000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSultai%5D+%5BSoothsayer%5D) 
-
-##### Colorless (17)
-
-6 [Forest](https://web.archive.org/web/20141005000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 1 [Island](https://web.archive.org/web/20141005000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 1 [Plains](https://web.archive.org/web/20141005000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 3 [Swamp](https://web.archive.org/web/20141005000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 1 [Dismal Backwater](https://web.archive.org/web/20141005000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDismal%5D+%5BBackwater%5D) 1 [Mystic Monastery](https://web.archive.org/web/20141005000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMystic%5D+%5BMonastery%5D) 1 [Sandsteppe Citadel](https://web.archive.org/web/20141005000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSandsteppe%5D+%5BCitadel%5D) 1 [Scoured Barrens](https://web.archive.org/web/20141005000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScoured%5D+%5BBarrens%5D) 2 [Tranquil Cove](https://web.archive.org/web/20141005000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTranquil%5D+%5BCove%5D) 
-
-40 Cards 
-
-##### 2 (6)
-
-2 [Debilitating Injury](https://web.archive.org/web/20141005000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDebilitating%5D+%5BInjury%5D) 1 [Rattleclaw Mystic](https://web.archive.org/web/20141005000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRattleclaw%5D+%5BMystic%5D) 2 [Savage Punch](https://web.archive.org/web/20141005000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSavage%5D+%5BPunch%5D) 1 [Icefeather Aven](https://web.archive.org/web/20141005000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIcefeather%5D+%5BAven%5D) 
-
-##### 4 (3)
-
-1 [Abzan Battle Priest](https://web.archive.org/web/20141005000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAbzan%5D+%5BBattle%5D+%5BPriest%5D) 1 [Alabaster Kirin](https://web.archive.org/web/20141005000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAlabaster%5D+%5BKirin%5D) 1 [Smite the Monstrous](https://web.archive.org/web/20141005000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSmite%5D+%5Bthe%5D+%5BMonstrous%5D) 
-
-##### 5 (4)
-
-1 [Dazzling Ramparts](https://web.archive.org/web/20141005000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDazzling%5D+%5BRamparts%5D) 1 [Rakshasa Vizier](https://web.archive.org/web/20141005000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRakshasa%5D+%5BVizier%5D) 1 [Sultai Soothsayer](https://web.archive.org/web/20141005000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSultai%5D+%5BSoothsayer%5D) 1 [Mystic of the Hidden Way](https://web.archive.org/web/20141005000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMystic%5D+%5Bof%5D+%5Bthe%5D+%5BHidden%5D+%5BWay%5D) 
-
-##### 6 (9)
-
-1 [Rite of the Serpent](https://web.archive.org/web/20141005000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRite%5D+%5Bof%5D+%5Bthe%5D+%5BSerpent%5D) 2 [Sultai Scavenger](https://web.archive.org/web/20141005000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSultai%5D+%5BScavenger%5D) 1 [See the Unwritten](https://web.archive.org/web/20141005000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSee%5D+%5Bthe%5D+%5BUnwritten%5D) 2 [Abomination of Gudul](https://web.archive.org/web/20141005000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAbomination%5D+%5Bof%5D+%5BGudul%5D) 2 [Abzan Guide](https://web.archive.org/web/20141005000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAbzan%5D+%5BGuide%5D) 1 [Glacial Stalker](https://web.archive.org/web/20141005000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGlacial%5D+%5BStalker%5D) 
-
-##### 8 (1)
-
-1 [Shambling Attendants](https://web.archive.org/web/20141005000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShambling%5D+%5BAttendants%5D) 
-
-23 Cards 
-
-##### Common (31)
-
-6 [Forest](https://web.archive.org/web/20141005000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 1 [Island](https://web.archive.org/web/20141005000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 1 [Plains](https://web.archive.org/web/20141005000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 3 [Swamp](https://web.archive.org/web/20141005000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 1 [Dismal Backwater](https://web.archive.org/web/20141005000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDismal%5D+%5BBackwater%5D) 1 [Scoured Barrens](https://web.archive.org/web/20141005000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScoured%5D+%5BBarrens%5D) 2 [Tranquil Cove](https://web.archive.org/web/20141005000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTranquil%5D+%5BCove%5D) 1 [Alabaster Kirin](https://web.archive.org/web/20141005000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAlabaster%5D+%5BKirin%5D) 1 [Smite the Monstrous](https://web.archive.org/web/20141005000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSmite%5D+%5Bthe%5D+%5BMonstrous%5D) 2 [Debilitating Injury](https://web.archive.org/web/20141005000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDebilitating%5D+%5BInjury%5D) 1 [Rite of the Serpent](https://web.archive.org/web/20141005000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRite%5D+%5Bof%5D+%5Bthe%5D+%5BSerpent%5D) 1 [Shambling Attendants](https://web.archive.org/web/20141005000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShambling%5D+%5BAttendants%5D) 2 [Sultai Scavenger](https://web.archive.org/web/20141005000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSultai%5D+%5BScavenger%5D) 2 [Savage Punch](https://web.archive.org/web/20141005000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSavage%5D+%5BPunch%5D) 2 [Abomination of Gudul](https://web.archive.org/web/20141005000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAbomination%5D+%5Bof%5D+%5BGudul%5D) 2 [Abzan Guide](https://web.archive.org/web/20141005000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAbzan%5D+%5BGuide%5D) 1 [Glacial Stalker](https://web.archive.org/web/20141005000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGlacial%5D+%5BStalker%5D) 1 [Mystic of the Hidden Way](https://web.archive.org/web/20141005000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMystic%5D+%5Bof%5D+%5Bthe%5D+%5BHidden%5D+%5BWay%5D) 
-
-##### Uncommon (6)
-
-1 [Mystic Monastery](https://web.archive.org/web/20141005000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMystic%5D+%5BMonastery%5D) 1 [Sandsteppe Citadel](https://web.archive.org/web/20141005000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSandsteppe%5D+%5BCitadel%5D) 1 [Abzan Battle Priest](https://web.archive.org/web/20141005000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAbzan%5D+%5BBattle%5D+%5BPriest%5D) 1 [Dazzling Ramparts](https://web.archive.org/web/20141005000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDazzling%5D+%5BRamparts%5D) 1 [Icefeather Aven](https://web.archive.org/web/20141005000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIcefeather%5D+%5BAven%5D) 1 [Sultai Soothsayer](https://web.archive.org/web/20141005000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSultai%5D+%5BSoothsayer%5D) 
-
-##### Rare (2)
-
-1 [Rattleclaw Mystic](https://web.archive.org/web/20141005000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRattleclaw%5D+%5BMystic%5D) 1 [Rakshasa Vizier](https://web.archive.org/web/20141005000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRakshasa%5D+%5BVizier%5D) 
-
-##### Mythic (1)
-
-1 [See the Unwritten](https://web.archive.org/web/20141005000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSee%5D+%5Bthe%5D+%5BUnwritten%5D) 
-
-40 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-
-[Deal Another Hand](https://web.archive.org/web/20141005000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Sultai+Soothsayer)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Tranquil+Cove)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Abomination+of+Gudul)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Savage+Punch)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-
-a:27:{i:0;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"6";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Forest";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Island";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Plains";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:5:"Swamp";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Dismal Backwater";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Mystic Monastery";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Sandsteppe Citadel";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Scoured Barrens";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Tranquil Cove";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Abzan Battle Priest";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Alabaster Kirin";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Dazzling Ramparts";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Smite the Monstrous";s:22:"field\_card\_image\_front";a:0:{}}}i:13;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Debilitating Injury";s:22:"field\_card\_image\_front";a:0:{}}}i:14;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Rite of the Serpent";s:22:"field\_card\_image\_front";a:0:{}}}i:15;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Shambling Attendants";s:22:"field\_card\_image\_front";a:0:{}}}i:16;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Sultai Scavenger";s:22:"field\_card\_image\_front";a:0:{}}}i:17;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Rattleclaw Mystic";s:22:"field\_card\_image\_front";a:0:{}}}i:18;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Savage Punch";s:22:"field\_card\_image\_front";a:0:{}}}i:19;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"See the Unwritten";s:22:"field\_card\_image\_front";a:0:{}}}i:20;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Abomination of Gudul";s:22:"field\_card\_image\_front";a:0:{}}}i:21;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Abzan Guide";s:22:"field\_card\_image\_front";a:0:{}}}i:22;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Icefeather Aven";s:22:"field\_card\_image\_front";a:0:{}}}i:23;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Rakshasa Vizier";s:22:"field\_card\_image\_front";a:0:{}}}i:24;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Sultai Soothsayer";s:22:"field\_card\_image\_front";a:0:{}}}i:25;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Glacial Stalker";s:22:"field\_card\_image\_front";a:0:{}}}i:26;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:24:"Mystic of the Hidden Way";s:22:"field\_card\_image\_front";a:0:{}}}} 
+<section class="archive-deck" data-deck id="yuuya_watanabe-grand_prix_shanghai__day_one_sealed_deck_-">
+<h2>Yuuya Watanabe-Grand Prix Shanghai 2014 (Day One Sealed Deck 7-2)</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (40)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (16)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAbzan%5D+%5BBattle%5D+%5BPriest%5D">Abzan Battle Priest</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAlabaster%5D+%5BKirin%5D">Alabaster Kirin</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDazzling%5D+%5BRamparts%5D">Dazzling Ramparts</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShambling%5D+%5BAttendants%5D">Shambling Attendants</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSultai%5D+%5BScavenger%5D">Sultai Scavenger</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRattleclaw%5D+%5BMystic%5D">Rattleclaw Mystic</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAbomination%5D+%5Bof%5D+%5BGudul%5D">Abomination of Gudul</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAbzan%5D+%5BGuide%5D">Abzan Guide</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIcefeather%5D+%5BAven%5D">Icefeather Aven</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRakshasa%5D+%5BVizier%5D">Rakshasa Vizier</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSultai%5D+%5BSoothsayer%5D">Sultai Soothsayer</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGlacial%5D+%5BStalker%5D">Glacial Stalker</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMystic%5D+%5Bof%5D+%5Bthe%5D+%5BHidden%5D+%5BWay%5D">Mystic of the Hidden Way</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (4)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRite%5D+%5Bof%5D+%5Bthe%5D+%5BSerpent%5D">Rite of the Serpent</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSavage%5D+%5BPunch%5D">Savage Punch</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSee%5D+%5Bthe%5D+%5BUnwritten%5D">See the Unwritten</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (1)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSmite%5D+%5Bthe%5D+%5BMonstrous%5D">Smite the Monstrous</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (2)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDebilitating%5D+%5BInjury%5D">Debilitating Injury</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (17)</h4>
+<ul>
+<li data-quantity="6"><span class="archive-deck-quantity">6</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D">Forest</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D">Island</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D">Plains</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D">Swamp</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDismal%5D+%5BBackwater%5D">Dismal Backwater</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMystic%5D+%5BMonastery%5D">Mystic Monastery</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSandsteppe%5D+%5BCitadel%5D">Sandsteppe Citadel</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScoured%5D+%5BBarrens%5D">Scoured Barrens</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTranquil%5D+%5BCove%5D">Tranquil Cove</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 "I'm such a bad player and I misbuilt my deck! I can't believe I didn't include [Crater's Claws](https://web.archive.org/web/20141005000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Crater%27s+Claws) in my maindeck. I have [Bloodfell Caves](https://web.archive.org/web/20141005000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bloodfell+Caves) and two Rugged Highlands in the sideboard for the splash. I think you should always play [Crater's Claws](https://web.archive.org/web/20141005000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Crater%27s+Claws) in Sealed Deck because the format is so slow. But I'm happy with 7-2, my deck isn't very good." 
 

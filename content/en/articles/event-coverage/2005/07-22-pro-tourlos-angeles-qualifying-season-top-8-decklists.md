@@ -53,896 +53,573 @@ render_recovery:
 ---
 Thanks to tournament organizer Makoto Obayashi for the decklists.
 
-#### Makihito Mihara - Gifts Ungiven
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (12)
-
-1 [Myojin of Seeing Winds](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMyojin%5D+%5Bof%5D+%5BSeeing%5D+%5BWinds%5D) 1 [Myojin of Night's Reach](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMyojin%5D+%5Bof%5D+%5BNight%5D+%5BReach%5D) 1 [Meloku the Clouded Mirror](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMeloku%5D+%5Bthe%5D+%5BClouded%5D+%5BMirror%5D) 4 [Sakura-Tribe Elder](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSakura-Tribe%5D+%5BElder%5D) 4 [Kagemaro, First to Suffer](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKagemaro,%5D+%5BFirst%5D+%5Bto%5D+%5BSuffer%5D) 1 [Hana Kami](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHana%5D+%5BKami%5D) 
-
-##### Sorcery (6)
-
-4 [Kodama's Reach](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKodama%5D+%5BReach%5D) 1 [Time of Need](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTime%5D+%5Bof%5D+%5BNeed%5D) 1 [Cranial Extraction](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCranial%5D+%5BExtraction%5D) 
-
-##### Instant (12)
-
-1 [Soulless Revival](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoulless%5D+%5BRevival%5D) 2 [Time Stop](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTime%5D+%5BStop%5D) 1 [Wear Away](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWear%5D+%5BAway%5D) 3 [Hideous Laughter](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHideous%5D+%5BLaughter%5D) 1 [Death Denied](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeath%5D+%5BDenied%5D) 3 [Gifts Ungiven](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGifts%5D+%5BUngiven%5D) 1 [Horobi's Whisper](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHorobi%5D+%5BWhisper%5D) 
-
-##### Artifact (4)
-
-4 [Sensei's Divining Top](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSensei%5D+%5BDivining%5D+%5BTop%5D) 
-
-##### Enchantment (3)
-
-3 [Heartbeat of Spring](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHeartbeat%5D+%5Bof%5D+%5BSpring%5D) 
-
-##### Land (23)
-
-8 [Forest](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 7 [Swamp](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 3 [Island](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 4 [Tendo Ice Bridge](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTendo%5D+%5BIce%5D+%5BBridge%5D) 1 [Shizo, Death's Storehouse](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShizo,%5D+%5BDeath%5D+%5BStorehouse%5D) 
-
-60 Cards 
-
-##### Sideboard (15)
-
-2 [Cranial Extraction](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCranial%5D+%5BExtraction%5D) 2 [Rending Vines](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRending%5D+%5BVines%5D) 4 [Nezumi Graverobber](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNezumi%5D+%5BGraverobber%5D) 1 [Kodama of the North Tree](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKodama%5D+%5Bof%5D+%5Bthe%5D+%5BNorth%5D+%5BTree%5D) 3 [Kokusho, the Evening Star](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKokusho,%5D+%5Bthe%5D+%5BEvening%5D+%5BStar%5D) 1 [Ink-Eyes, Servant of Oni](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInk-Eyes,%5D+%5BServant%5D+%5Bof%5D+%5BOni%5D) 2 [Sickening Shoal](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSickening%5D+%5BShoal%5D) 
-
-##### Blue (7)
-
-1 [Myojin of Seeing Winds](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMyojin%5D+%5Bof%5D+%5BSeeing%5D+%5BWinds%5D) 1 [Meloku the Clouded Mirror](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMeloku%5D+%5Bthe%5D+%5BClouded%5D+%5BMirror%5D) 2 [Time Stop](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTime%5D+%5BStop%5D) 3 [Gifts Ungiven](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGifts%5D+%5BUngiven%5D) 
-
-##### Black (24)
-
-1 [Myojin of Night's Reach](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMyojin%5D+%5Bof%5D+%5BNight%5D+%5BReach%5D) 4 [Kagemaro, First to Suffer](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKagemaro,%5D+%5BFirst%5D+%5Bto%5D+%5BSuffer%5D) 1 [Soulless Revival](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoulless%5D+%5BRevival%5D) 3 [Hideous Laughter](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHideous%5D+%5BLaughter%5D) 1 [Death Denied](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeath%5D+%5BDenied%5D) 1 [Horobi's Whisper](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHorobi%5D+%5BWhisper%5D) 3 [Cranial Extraction](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCranial%5D+%5BExtraction%5D) 4 [Nezumi Graverobber](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNezumi%5D+%5BGraverobber%5D) 3 [Kokusho, the Evening Star](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKokusho,%5D+%5Bthe%5D+%5BEvening%5D+%5BStar%5D) 1 [Ink-Eyes, Servant of Oni](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInk-Eyes,%5D+%5BServant%5D+%5Bof%5D+%5BOni%5D) 2 [Sickening Shoal](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSickening%5D+%5BShoal%5D) 
-
-##### Green (17)
-
-4 [Sakura-Tribe Elder](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSakura-Tribe%5D+%5BElder%5D) 1 [Hana Kami](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHana%5D+%5BKami%5D) 4 [Kodama's Reach](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKodama%5D+%5BReach%5D) 1 [Wear Away](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWear%5D+%5BAway%5D) 3 [Heartbeat of Spring](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHeartbeat%5D+%5Bof%5D+%5BSpring%5D) 1 [Time of Need](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTime%5D+%5Bof%5D+%5BNeed%5D) 2 [Rending Vines](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRending%5D+%5BVines%5D) 1 [Kodama of the North Tree](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKodama%5D+%5Bof%5D+%5Bthe%5D+%5BNorth%5D+%5BTree%5D) 
-
-##### Colorless (27)
-
-8 [Forest](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 7 [Swamp](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 3 [Island](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 4 [Tendo Ice Bridge](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTendo%5D+%5BIce%5D+%5BBridge%5D) 1 [Shizo, Death's Storehouse](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShizo,%5D+%5BDeath%5D+%5BStorehouse%5D) 4 [Sensei's Divining Top](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSensei%5D+%5BDivining%5D+%5BTop%5D) 
-
-75 Cards 
-
-##### 1 (5)
-
-1 [Hana Kami](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHana%5D+%5BKami%5D) 4 [Sensei's Divining Top](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSensei%5D+%5BDivining%5D+%5BTop%5D) 
-
-##### 2 (14)
-
-4 [Sakura-Tribe Elder](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSakura-Tribe%5D+%5BElder%5D) 1 [Soulless Revival](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoulless%5D+%5BRevival%5D) 1 [Wear Away](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWear%5D+%5BAway%5D) 1 [Death Denied](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeath%5D+%5BDenied%5D) 1 [Time of Need](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTime%5D+%5Bof%5D+%5BNeed%5D) 4 [Nezumi Graverobber](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNezumi%5D+%5BGraverobber%5D) 2 [Sickening Shoal](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSickening%5D+%5BShoal%5D) 
-
-##### 3 (10)
-
-4 [Kodama's Reach](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKodama%5D+%5BReach%5D) 3 [Heartbeat of Spring](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHeartbeat%5D+%5Bof%5D+%5BSpring%5D) 1 [Horobi's Whisper](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHorobi%5D+%5BWhisper%5D) 2 [Rending Vines](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRending%5D+%5BVines%5D) 
-
-##### 4 (9)
-
-3 [Hideous Laughter](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHideous%5D+%5BLaughter%5D) 3 [Gifts Ungiven](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGifts%5D+%5BUngiven%5D) 3 [Cranial Extraction](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCranial%5D+%5BExtraction%5D) 
-
-##### 5 (6)
-
-1 [Meloku the Clouded Mirror](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMeloku%5D+%5Bthe%5D+%5BClouded%5D+%5BMirror%5D) 4 [Kagemaro, First to Suffer](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKagemaro,%5D+%5BFirst%5D+%5Bto%5D+%5BSuffer%5D) 1 [Kodama of the North Tree](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKodama%5D+%5Bof%5D+%5Bthe%5D+%5BNorth%5D+%5BTree%5D) 
-
-##### 6 (6)
-
-2 [Time Stop](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTime%5D+%5BStop%5D) 3 [Kokusho, the Evening Star](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKokusho,%5D+%5Bthe%5D+%5BEvening%5D+%5BStar%5D) 1 [Ink-Eyes, Servant of Oni](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInk-Eyes,%5D+%5BServant%5D+%5Bof%5D+%5BOni%5D) 
-
-##### 8 (1)
-
-1 [Myojin of Night's Reach](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMyojin%5D+%5Bof%5D+%5BNight%5D+%5BReach%5D) 
-
-##### 10 (1)
-
-1 [Myojin of Seeing Winds](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMyojin%5D+%5Bof%5D+%5BSeeing%5D+%5BWinds%5D) 
-
-52 Cards 
-
-##### Common (33)
-
-8 [Forest](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 7 [Swamp](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 3 [Island](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 4 [Sakura-Tribe Elder](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSakura-Tribe%5D+%5BElder%5D) 1 [Hana Kami](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHana%5D+%5BKami%5D) 1 [Soulless Revival](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoulless%5D+%5BRevival%5D) 4 [Kodama's Reach](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKodama%5D+%5BReach%5D) 1 [Wear Away](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWear%5D+%5BAway%5D) 1 [Death Denied](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeath%5D+%5BDenied%5D) 1 [Time of Need](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTime%5D+%5Bof%5D+%5BNeed%5D) 2 [Rending Vines](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRending%5D+%5BVines%5D) 
-
-##### Uncommon (8)
-
-3 [Hideous Laughter](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHideous%5D+%5BLaughter%5D) 1 [Horobi's Whisper](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHorobi%5D+%5BWhisper%5D) 4 [Nezumi Graverobber](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNezumi%5D+%5BGraverobber%5D) 
-
-##### Rare (30)
-
-4 [Tendo Ice Bridge](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTendo%5D+%5BIce%5D+%5BBridge%5D) 1 [Shizo, Death's Storehouse](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShizo,%5D+%5BDeath%5D+%5BStorehouse%5D) 1 [Myojin of Seeing Winds](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMyojin%5D+%5Bof%5D+%5BSeeing%5D+%5BWinds%5D) 1 [Myojin of Night's Reach](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMyojin%5D+%5Bof%5D+%5BNight%5D+%5BReach%5D) 1 [Meloku the Clouded Mirror](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMeloku%5D+%5Bthe%5D+%5BClouded%5D+%5BMirror%5D) 4 [Kagemaro, First to Suffer](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKagemaro,%5D+%5BFirst%5D+%5Bto%5D+%5BSuffer%5D) 2 [Time Stop](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTime%5D+%5BStop%5D) 3 [Heartbeat of Spring](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHeartbeat%5D+%5Bof%5D+%5BSpring%5D) 3 [Gifts Ungiven](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGifts%5D+%5BUngiven%5D) 3 [Cranial Extraction](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCranial%5D+%5BExtraction%5D) 1 [Kodama of the North Tree](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKodama%5D+%5Bof%5D+%5Bthe%5D+%5BNorth%5D+%5BTree%5D) 3 [Kokusho, the Evening Star](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKokusho,%5D+%5Bthe%5D+%5BEvening%5D+%5BStar%5D) 1 [Ink-Eyes, Servant of Oni](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInk-Eyes,%5D+%5BServant%5D+%5Bof%5D+%5BOni%5D) 2 [Sickening Shoal](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSickening%5D+%5BShoal%5D) 
-
-##### Mythic (4)
-
-4 [Sensei's Divining Top](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSensei%5D+%5BDivining%5D+%5BTop%5D) 
-
-75 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-
-[Deal Another Hand](https://web.archive.org/web/20050722000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Kodama%27s+Reach)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Kagemaro%2C+First+to+Suffer)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Heartbeat+of+Spring)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Myojin+of+Night%27s+Reach)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Hideous+Laughter)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Tendo+Ice+Bridge)
-
-a:29:{i:0;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"8";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Forest";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"7";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:5:"Swamp";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Island";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Tendo Ice Bridge";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:25:"Shizo, Death's Storehouse";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:22:"Myojin of Seeing Winds";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:23:"Myojin of Night's Reach";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:25:"Meloku the Clouded Mirror";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Sakura-Tribe Elder";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:25:"Kagemaro, First to Suffer";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Hana Kami";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Soulless Revival";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Kodama's Reach";s:22:"field\_card\_image\_front";a:0:{}}}i:13;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Time Stop";s:22:"field\_card\_image\_front";a:0:{}}}i:14;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Wear Away";s:22:"field\_card\_image\_front";a:0:{}}}i:15;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Heartbeat of Spring";s:22:"field\_card\_image\_front";a:0:{}}}i:16;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Hideous Laughter";s:22:"field\_card\_image\_front";a:0:{}}}i:17;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Death Denied";s:22:"field\_card\_image\_front";a:0:{}}}i:18;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Gifts Ungiven";s:22:"field\_card\_image\_front";a:0:{}}}i:19;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Time of Need";s:22:"field\_card\_image\_front";a:0:{}}}i:20;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Horobi's Whisper";s:22:"field\_card\_image\_front";a:0:{}}}i:21;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Cranial Extraction";s:22:"field\_card\_image\_front";a:0:{}}}i:22;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:21:"Sensei's Divining Top";s:22:"field\_card\_image\_front";a:0:{}}}i:23;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Rending Vines";s:22:"field\_card\_image\_front";a:0:{}}}i:24;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Nezumi Graverobber";s:22:"field\_card\_image\_front";a:0:{}}}i:25;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:24:"Kodama of the North Tree";s:22:"field\_card\_image\_front";a:0:{}}}i:26;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:25:"Kokusho, the Evening Star";s:22:"field\_card\_image\_front";a:0:{}}}i:27;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:24:"Ink-Eyes, Servant of Oni";s:22:"field\_card\_image\_front";a:0:{}}}i:28;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Sickening Shoal";s:22:"field\_card\_image\_front";a:0:{}}}} 
-
-  
-
-#### Manabu Taniguchi - Gifts Ungiven
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (14)
-
-4 [Sakura-Tribe Elder](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSakura-Tribe%5D+%5BElder%5D) 2 [Meloku the Clouded Mirror](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMeloku%5D+%5Bthe%5D+%5BClouded%5D+%5BMirror%5D) 1 [Myojin of Night's Reach](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMyojin%5D+%5Bof%5D+%5BNight%5D+%5BReach%5D) 2 [Kokusho, the Evening Star](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKokusho,%5D+%5Bthe%5D+%5BEvening%5D+%5BStar%5D) 2 [Kagemaro, First to Suffer](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKagemaro,%5D+%5BFirst%5D+%5Bto%5D+%5BSuffer%5D) 2 [Nezumi Graverobber](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNezumi%5D+%5BGraverobber%5D) 1 [Hana Kami](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHana%5D+%5BKami%5D) 
-
-##### Sorcery (6)
-
-4 [Kodama's Reach](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKodama%5D+%5BReach%5D) 1 [Stir the Grave](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStir%5D+%5Bthe%5D+%5BGrave%5D) 1 [Cranial Extraction](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCranial%5D+%5BExtraction%5D) 
-
-##### Instant (12)
-
-1 [Goryo's Vengeance](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoryo%5D+%5BVengeance%5D) 2 [Sickening Shoal](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSickening%5D+%5BShoal%5D) 1 [Soulless Revival](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoulless%5D+%5BRevival%5D) 3 [Hideous Laughter](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHideous%5D+%5BLaughter%5D) 4 [Gifts Ungiven](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGifts%5D+%5BUngiven%5D) 1 [Rending Vines](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRending%5D+%5BVines%5D) 
-
-##### Artifact (4)
-
-4 [Sensei's Divining Top](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSensei%5D+%5BDivining%5D+%5BTop%5D) 
-
-##### Land (24)
-
-10 [Forest](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 7 [Swamp](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 1 [Island](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 4 [Tendo Ice Bridge](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTendo%5D+%5BIce%5D+%5BBridge%5D) 1 [Okina, Temple to the Grandfathers](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOkina,%5D+%5BTemple%5D+%5Bto%5D+%5Bthe%5D+%5BGrandfathers%5D) 1 [Shizo, Death's Storehouse](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShizo,%5D+%5BDeath%5D+%5BStorehouse%5D) 
-
-60 Cards 
-
-##### Sideboard (15)
-
-2 [Kokusho, the Evening Star](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKokusho,%5D+%5Bthe%5D+%5BEvening%5D+%5BStar%5D) 2 [Nezumi Graverobber](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNezumi%5D+%5BGraverobber%5D) 2 [Rending Vines](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRending%5D+%5BVines%5D) 3 [Kodama of the North Tree](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKodama%5D+%5Bof%5D+%5Bthe%5D+%5BNorth%5D+%5BTree%5D) 2 [Keiga, the Tide Star](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKeiga,%5D+%5Bthe%5D+%5BTide%5D+%5BStar%5D) 3 [Hero's Demise](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHero%5D+%5BDemise%5D) 1 [Wear Away](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWear%5D+%5BAway%5D) 
-
-##### Blue (8)
-
-2 [Meloku the Clouded Mirror](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMeloku%5D+%5Bthe%5D+%5BClouded%5D+%5BMirror%5D) 4 [Gifts Ungiven](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGifts%5D+%5BUngiven%5D) 2 [Keiga, the Tide Star](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKeiga,%5D+%5Bthe%5D+%5BTide%5D+%5BStar%5D) 
-
-##### Black (23)
-
-1 [Myojin of Night's Reach](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMyojin%5D+%5Bof%5D+%5BNight%5D+%5BReach%5D) 4 [Kokusho, the Evening Star](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKokusho,%5D+%5Bthe%5D+%5BEvening%5D+%5BStar%5D) 2 [Kagemaro, First to Suffer](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKagemaro,%5D+%5BFirst%5D+%5Bto%5D+%5BSuffer%5D) 4 [Nezumi Graverobber](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNezumi%5D+%5BGraverobber%5D) 1 [Goryo's Vengeance](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoryo%5D+%5BVengeance%5D) 2 [Sickening Shoal](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSickening%5D+%5BShoal%5D) 1 [Stir the Grave](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStir%5D+%5Bthe%5D+%5BGrave%5D) 1 [Cranial Extraction](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCranial%5D+%5BExtraction%5D) 1 [Soulless Revival](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoulless%5D+%5BRevival%5D) 3 [Hideous Laughter](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHideous%5D+%5BLaughter%5D) 3 [Hero's Demise](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHero%5D+%5BDemise%5D) 
-
-##### Green (16)
-
-4 [Sakura-Tribe Elder](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSakura-Tribe%5D+%5BElder%5D) 1 [Hana Kami](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHana%5D+%5BKami%5D) 4 [Kodama's Reach](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKodama%5D+%5BReach%5D) 3 [Rending Vines](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRending%5D+%5BVines%5D) 3 [Kodama of the North Tree](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKodama%5D+%5Bof%5D+%5Bthe%5D+%5BNorth%5D+%5BTree%5D) 1 [Wear Away](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWear%5D+%5BAway%5D) 
-
-##### Colorless (28)
-
-10 [Forest](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 7 [Swamp](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 1 [Island](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 4 [Tendo Ice Bridge](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTendo%5D+%5BIce%5D+%5BBridge%5D) 1 [Okina, Temple to the Grandfathers](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOkina,%5D+%5BTemple%5D+%5Bto%5D+%5Bthe%5D+%5BGrandfathers%5D) 1 [Shizo, Death's Storehouse](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShizo,%5D+%5BDeath%5D+%5BStorehouse%5D) 4 [Sensei's Divining Top](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSensei%5D+%5BDivining%5D+%5BTop%5D) 
-
-75 Cards 
-
-##### 1 (6)
-
-1 [Hana Kami](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHana%5D+%5BKami%5D) 1 [Stir the Grave](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStir%5D+%5Bthe%5D+%5BGrave%5D) 4 [Sensei's Divining Top](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSensei%5D+%5BDivining%5D+%5BTop%5D) 
-
-##### 2 (16)
-
-4 [Sakura-Tribe Elder](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSakura-Tribe%5D+%5BElder%5D) 4 [Nezumi Graverobber](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNezumi%5D+%5BGraverobber%5D) 1 [Goryo's Vengeance](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoryo%5D+%5BVengeance%5D) 2 [Sickening Shoal](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSickening%5D+%5BShoal%5D) 1 [Soulless Revival](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoulless%5D+%5BRevival%5D) 3 [Hero's Demise](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHero%5D+%5BDemise%5D) 1 [Wear Away](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWear%5D+%5BAway%5D) 
-
-##### 3 (7)
-
-4 [Kodama's Reach](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKodama%5D+%5BReach%5D) 3 [Rending Vines](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRending%5D+%5BVines%5D) 
-
-##### 4 (8)
-
-1 [Cranial Extraction](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCranial%5D+%5BExtraction%5D) 3 [Hideous Laughter](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHideous%5D+%5BLaughter%5D) 4 [Gifts Ungiven](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGifts%5D+%5BUngiven%5D) 
-
-##### 5 (7)
-
-2 [Meloku the Clouded Mirror](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMeloku%5D+%5Bthe%5D+%5BClouded%5D+%5BMirror%5D) 2 [Kagemaro, First to Suffer](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKagemaro,%5D+%5BFirst%5D+%5Bto%5D+%5BSuffer%5D) 3 [Kodama of the North Tree](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKodama%5D+%5Bof%5D+%5Bthe%5D+%5BNorth%5D+%5BTree%5D) 
-
-##### 6 (6)
-
-4 [Kokusho, the Evening Star](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKokusho,%5D+%5Bthe%5D+%5BEvening%5D+%5BStar%5D) 2 [Keiga, the Tide Star](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKeiga,%5D+%5Bthe%5D+%5BTide%5D+%5BStar%5D) 
-
-##### 8 (1)
-
-1 [Myojin of Night's Reach](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMyojin%5D+%5Bof%5D+%5BNight%5D+%5BReach%5D) 
-
-51 Cards 
-
-##### Common (33)
-
-10 [Forest](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 7 [Swamp](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 1 [Island](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 4 [Sakura-Tribe Elder](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSakura-Tribe%5D+%5BElder%5D) 1 [Hana Kami](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHana%5D+%5BKami%5D) 4 [Kodama's Reach](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKodama%5D+%5BReach%5D) 1 [Stir the Grave](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStir%5D+%5Bthe%5D+%5BGrave%5D) 1 [Soulless Revival](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoulless%5D+%5BRevival%5D) 3 [Rending Vines](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRending%5D+%5BVines%5D) 1 [Wear Away](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWear%5D+%5BAway%5D) 
-
-##### Uncommon (7)
-
-4 [Nezumi Graverobber](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNezumi%5D+%5BGraverobber%5D) 3 [Hideous Laughter](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHideous%5D+%5BLaughter%5D) 
-
-##### Rare (31)
-
-4 [Tendo Ice Bridge](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTendo%5D+%5BIce%5D+%5BBridge%5D) 1 [Okina, Temple to the Grandfathers](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOkina,%5D+%5BTemple%5D+%5Bto%5D+%5Bthe%5D+%5BGrandfathers%5D) 1 [Shizo, Death's Storehouse](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShizo,%5D+%5BDeath%5D+%5BStorehouse%5D) 2 [Meloku the Clouded Mirror](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMeloku%5D+%5Bthe%5D+%5BClouded%5D+%5BMirror%5D) 1 [Myojin of Night's Reach](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMyojin%5D+%5Bof%5D+%5BNight%5D+%5BReach%5D) 4 [Kokusho, the Evening Star](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKokusho,%5D+%5Bthe%5D+%5BEvening%5D+%5BStar%5D) 2 [Kagemaro, First to Suffer](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKagemaro,%5D+%5BFirst%5D+%5Bto%5D+%5BSuffer%5D) 1 [Goryo's Vengeance](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoryo%5D+%5BVengeance%5D) 2 [Sickening Shoal](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSickening%5D+%5BShoal%5D) 1 [Cranial Extraction](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCranial%5D+%5BExtraction%5D) 4 [Gifts Ungiven](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGifts%5D+%5BUngiven%5D) 3 [Kodama of the North Tree](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKodama%5D+%5Bof%5D+%5Bthe%5D+%5BNorth%5D+%5BTree%5D) 2 [Keiga, the Tide Star](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKeiga,%5D+%5Bthe%5D+%5BTide%5D+%5BStar%5D) 3 [Hero's Demise](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHero%5D+%5BDemise%5D) 
-
-##### Mythic (4)
-
-4 [Sensei's Divining Top](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSensei%5D+%5BDivining%5D+%5BTop%5D) 
-
-75 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-
-[Deal Another Hand](https://web.archive.org/web/20050722000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Kagemaro%2C+First+to+Suffer)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Hideous+Laughter)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Sakura-Tribe+Elder)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-
-a:27:{i:0;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"10";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Forest";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"7";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:5:"Swamp";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Island";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Tendo Ice Bridge";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:33:"Okina, Temple to the Grandfathers";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:25:"Shizo, Death's Storehouse";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Sakura-Tribe Elder";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:25:"Meloku the Clouded Mirror";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:23:"Myojin of Night's Reach";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:25:"Kokusho, the Evening Star";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:25:"Kagemaro, First to Suffer";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Nezumi Graverobber";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Hana Kami";s:22:"field\_card\_image\_front";a:0:{}}}i:13;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Goryo's Vengeance";s:22:"field\_card\_image\_front";a:0:{}}}i:14;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Kodama's Reach";s:22:"field\_card\_image\_front";a:0:{}}}i:15;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Sickening Shoal";s:22:"field\_card\_image\_front";a:0:{}}}i:16;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Stir the Grave";s:22:"field\_card\_image\_front";a:0:{}}}i:17;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Cranial Extraction";s:22:"field\_card\_image\_front";a:0:{}}}i:18;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Soulless Revival";s:22:"field\_card\_image\_front";a:0:{}}}i:19;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Hideous Laughter";s:22:"field\_card\_image\_front";a:0:{}}}i:20;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Gifts Ungiven";s:22:"field\_card\_image\_front";a:0:{}}}i:21;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:21:"Sensei's Divining Top";s:22:"field\_card\_image\_front";a:0:{}}}i:22;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Rending Vines";s:22:"field\_card\_image\_front";a:0:{}}}i:23;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:24:"Kodama of the North Tree";s:22:"field\_card\_image\_front";a:0:{}}}i:24;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Keiga, the Tide Star";s:22:"field\_card\_image\_front";a:0:{}}}i:25;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Hero's Demise";s:22:"field\_card\_image\_front";a:0:{}}}i:26;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Wear Away";s:22:"field\_card\_image\_front";a:0:{}}}} 
-
-  
-
-#### Takeshi Takagi - Black Hand
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (21)
-
-4 [Hand of Cruelty](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHand%5D+%5Bof%5D+%5BCruelty%5D) 4 [Nezumi Graverobber](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNezumi%5D+%5BGraverobber%5D) 4 [Nezumi Shortfang](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNezumi%5D+%5BShortfang%5D) 4 [Takenuma Bleeder](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTakenuma%5D+%5BBleeder%5D) 3 [Meloku the Clouded Mirror](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMeloku%5D+%5Bthe%5D+%5BClouded%5D+%5BMirror%5D) 2 [Ink-Eyes, Servant of Oni](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInk-Eyes,%5D+%5BServant%5D+%5Bof%5D+%5BOni%5D) 
-
-##### Sorcery (4)
-
-4 [Distress](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDistress%5D) 
-
-##### Instant (3)
-
-3 [Hero's Demise](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHero%5D+%5BDemise%5D) 
-
-##### Artifact (8)
-
-4 [Umezawa's Jitte](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUmezawa%5D+%5BJitte%5D) 4 [Manriki-Gusari](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BManriki-Gusari%5D) 
-
-##### Land (24)
-
-14 [Swamp](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 4 [Tendo Ice Bridge](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTendo%5D+%5BIce%5D+%5BBridge%5D) 4 [Waterveil Cavern](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWaterveil%5D+%5BCavern%5D) 1 [Shizo, Death's Storehouse](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShizo,%5D+%5BDeath%5D+%5BStorehouse%5D) 1 [Tomb of Urami](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTomb%5D+%5Bof%5D+%5BUrami%5D) 
-
-60 Cards 
-
-##### Sideboard (15)
-
-4 [Raving Oni-Slave](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRaving%5D+%5BOni-Slave%5D) 3 [Razorjaw Oni](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRazorjaw%5D+%5BOni%5D) 3 [Cranial Extraction](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCranial%5D+%5BExtraction%5D) 3 [Hideous Laughter](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHideous%5D+%5BLaughter%5D) 2 [Pithing Needle](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPithing%5D+%5BNeedle%5D) 
-
-##### Blue (3)
-
-3 [Meloku the Clouded Mirror](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMeloku%5D+%5Bthe%5D+%5BClouded%5D+%5BMirror%5D) 
-
-##### Black (38)
-
-4 [Hand of Cruelty](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHand%5D+%5Bof%5D+%5BCruelty%5D) 4 [Nezumi Graverobber](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNezumi%5D+%5BGraverobber%5D) 4 [Nezumi Shortfang](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNezumi%5D+%5BShortfang%5D) 4 [Takenuma Bleeder](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTakenuma%5D+%5BBleeder%5D) 2 [Ink-Eyes, Servant of Oni](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInk-Eyes,%5D+%5BServant%5D+%5Bof%5D+%5BOni%5D) 4 [Distress](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDistress%5D) 3 [Hero's Demise](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHero%5D+%5BDemise%5D) 4 [Raving Oni-Slave](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRaving%5D+%5BOni-Slave%5D) 3 [Razorjaw Oni](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRazorjaw%5D+%5BOni%5D) 3 [Cranial Extraction](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCranial%5D+%5BExtraction%5D) 3 [Hideous Laughter](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHideous%5D+%5BLaughter%5D) 
-
-##### Colorless (34)
-
-14 [Swamp](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 4 [Tendo Ice Bridge](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTendo%5D+%5BIce%5D+%5BBridge%5D) 4 [Waterveil Cavern](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWaterveil%5D+%5BCavern%5D) 1 [Shizo, Death's Storehouse](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShizo,%5D+%5BDeath%5D+%5BStorehouse%5D) 1 [Tomb of Urami](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTomb%5D+%5Bof%5D+%5BUrami%5D) 4 [Umezawa's Jitte](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUmezawa%5D+%5BJitte%5D) 4 [Manriki-Gusari](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BManriki-Gusari%5D) 2 [Pithing Needle](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPithing%5D+%5BNeedle%5D) 
-
-75 Cards 
-
-##### 1 (2)
-
-2 [Pithing Needle](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPithing%5D+%5BNeedle%5D) 
-
-##### 2 (31)
-
-4 [Hand of Cruelty](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHand%5D+%5Bof%5D+%5BCruelty%5D) 4 [Nezumi Graverobber](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNezumi%5D+%5BGraverobber%5D) 4 [Nezumi Shortfang](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNezumi%5D+%5BShortfang%5D) 4 [Umezawa's Jitte](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUmezawa%5D+%5BJitte%5D) 4 [Distress](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDistress%5D) 4 [Manriki-Gusari](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BManriki-Gusari%5D) 3 [Hero's Demise](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHero%5D+%5BDemise%5D) 4 [Raving Oni-Slave](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRaving%5D+%5BOni-Slave%5D) 
-
-##### 3 (4)
-
-4 [Takenuma Bleeder](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTakenuma%5D+%5BBleeder%5D) 
-
-##### 4 (9)
-
-3 [Razorjaw Oni](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRazorjaw%5D+%5BOni%5D) 3 [Cranial Extraction](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCranial%5D+%5BExtraction%5D) 3 [Hideous Laughter](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHideous%5D+%5BLaughter%5D) 
-
-##### 5 (3)
-
-3 [Meloku the Clouded Mirror](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMeloku%5D+%5Bthe%5D+%5BClouded%5D+%5BMirror%5D) 
-
-##### 6 (2)
-
-2 [Ink-Eyes, Servant of Oni](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInk-Eyes,%5D+%5BServant%5D+%5Bof%5D+%5BOni%5D) 
-
-51 Cards 
-
-##### Common (26)
-
-14 [Swamp](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 4 [Takenuma Bleeder](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTakenuma%5D+%5BBleeder%5D) 4 [Distress](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDistress%5D) 4 [Raving Oni-Slave](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRaving%5D+%5BOni-Slave%5D) 
-
-##### Uncommon (22)
-
-4 [Waterveil Cavern](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWaterveil%5D+%5BCavern%5D) 4 [Hand of Cruelty](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHand%5D+%5Bof%5D+%5BCruelty%5D) 4 [Nezumi Graverobber](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNezumi%5D+%5BGraverobber%5D) 4 [Manriki-Gusari](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BManriki-Gusari%5D) 3 [Razorjaw Oni](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRazorjaw%5D+%5BOni%5D) 3 [Hideous Laughter](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHideous%5D+%5BLaughter%5D) 
-
-##### Rare (27)
-
-4 [Tendo Ice Bridge](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTendo%5D+%5BIce%5D+%5BBridge%5D) 1 [Shizo, Death's Storehouse](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShizo,%5D+%5BDeath%5D+%5BStorehouse%5D) 1 [Tomb of Urami](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTomb%5D+%5Bof%5D+%5BUrami%5D) 4 [Nezumi Shortfang](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNezumi%5D+%5BShortfang%5D) 3 [Meloku the Clouded Mirror](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMeloku%5D+%5Bthe%5D+%5BClouded%5D+%5BMirror%5D) 2 [Ink-Eyes, Servant of Oni](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInk-Eyes,%5D+%5BServant%5D+%5Bof%5D+%5BOni%5D) 4 [Umezawa's Jitte](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUmezawa%5D+%5BJitte%5D) 3 [Hero's Demise](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHero%5D+%5BDemise%5D) 3 [Cranial Extraction](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCranial%5D+%5BExtraction%5D) 2 [Pithing Needle](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPithing%5D+%5BNeedle%5D) 
-
-75 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-
-[Deal Another Hand](https://web.archive.org/web/20050722000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Nezumi+Graverobber)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Hand+of+Cruelty)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Waterveil+Cavern)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Nezumi+Graverobber)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Meloku+the+Clouded+Mirror)
-
-a:20:{i:0;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"14";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:5:"Swamp";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Tendo Ice Bridge";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Waterveil Cavern";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:25:"Shizo, Death's Storehouse";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Tomb of Urami";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Hand of Cruelty";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Nezumi Graverobber";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Nezumi Shortfang";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Takenuma Bleeder";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:25:"Meloku the Clouded Mirror";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:24:"Ink-Eyes, Servant of Oni";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Umezawa's Jitte";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Distress";s:22:"field\_card\_image\_front";a:0:{}}}i:13;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Manriki-Gusari";s:22:"field\_card\_image\_front";a:0:{}}}i:14;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Hero's Demise";s:22:"field\_card\_image\_front";a:0:{}}}i:15;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Raving Oni-Slave";s:22:"field\_card\_image\_front";a:0:{}}}i:16;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Razorjaw Oni";s:22:"field\_card\_image\_front";a:0:{}}}i:17;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Cranial Extraction";s:22:"field\_card\_image\_front";a:0:{}}}i:18;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Hideous Laughter";s:22:"field\_card\_image\_front";a:0:{}}}i:19;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Pithing Needle";s:22:"field\_card\_image\_front";a:0:{}}}} 
-
-  
-
-#### Yuuki Iwahashi - Black Hand
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (24)
-
-4 [Hand of Cruelty](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHand%5D+%5Bof%5D+%5BCruelty%5D) 4 [Nezumi Graverobber](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNezumi%5D+%5BGraverobber%5D) 4 [Nezumi Shortfang](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNezumi%5D+%5BShortfang%5D) 3 [Skullsnatcher](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkullsnatcher%5D) 3 [Okiba-Gang Shinobi](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOkiba-Gang%5D+%5BShinobi%5D) 3 [Throat Slitter](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThroat%5D+%5BSlitter%5D) 2 [Ink-Eyes, Servant of Oni](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInk-Eyes,%5D+%5BServant%5D+%5Bof%5D+%5BOni%5D) 1 [Patron of the Nezumi](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPatron%5D+%5Bof%5D+%5Bthe%5D+%5BNezumi%5D) 
-
-##### Sorcery (1)
-
-1 [Cranial Extraction](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCranial%5D+%5BExtraction%5D) 
-
-##### Instant (3)
-
-3 [Sickening Shoal](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSickening%5D+%5BShoal%5D) 
-
-##### Artifact (8)
-
-2 [Pithing Needle](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPithing%5D+%5BNeedle%5D) 3 [Manriki-Gusari](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BManriki-Gusari%5D) 3 [Umezawa's Jitte](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUmezawa%5D+%5BJitte%5D) 
-
-##### Land (24)
-
-1 [Shizo, Death's Storehouse](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShizo,%5D+%5BDeath%5D+%5BStorehouse%5D) 23 [Swamp](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 
-
-60 Cards 
-
-##### Sideboard (15)
-
-3 [Cranial Extraction](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCranial%5D+%5BExtraction%5D) 2 [Eradicate](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEradicate%5D) 2 [Kiku's Shadow](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKiku%5D+%5BShadow%5D) 2 [Hero's Demise](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHero%5D+%5BDemise%5D) 3 [Exile into Darkness](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BExile%5D+%5Binto%5D+%5BDarkness%5D) 3 [Marrow-Gnawer](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMarrow-Gnawer%5D) 
-
-##### Black (43)
-
-4 [Hand of Cruelty](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHand%5D+%5Bof%5D+%5BCruelty%5D) 4 [Nezumi Graverobber](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNezumi%5D+%5BGraverobber%5D) 4 [Nezumi Shortfang](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNezumi%5D+%5BShortfang%5D) 3 [Skullsnatcher](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkullsnatcher%5D) 3 [Okiba-Gang Shinobi](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOkiba-Gang%5D+%5BShinobi%5D) 3 [Throat Slitter](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThroat%5D+%5BSlitter%5D) 2 [Ink-Eyes, Servant of Oni](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInk-Eyes,%5D+%5BServant%5D+%5Bof%5D+%5BOni%5D) 1 [Patron of the Nezumi](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPatron%5D+%5Bof%5D+%5Bthe%5D+%5BNezumi%5D) 3 [Sickening Shoal](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSickening%5D+%5BShoal%5D) 4 [Cranial Extraction](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCranial%5D+%5BExtraction%5D) 2 [Eradicate](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEradicate%5D) 2 [Kiku's Shadow](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKiku%5D+%5BShadow%5D) 2 [Hero's Demise](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHero%5D+%5BDemise%5D) 3 [Exile into Darkness](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BExile%5D+%5Binto%5D+%5BDarkness%5D) 3 [Marrow-Gnawer](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMarrow-Gnawer%5D) 
-
-##### Colorless (32)
-
-1 [Shizo, Death's Storehouse](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShizo,%5D+%5BDeath%5D+%5BStorehouse%5D) 23 [Swamp](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 2 [Pithing Needle](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPithing%5D+%5BNeedle%5D) 3 [Manriki-Gusari](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BManriki-Gusari%5D) 3 [Umezawa's Jitte](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUmezawa%5D+%5BJitte%5D) 
-
-75 Cards 
-
-##### 1 (2)
-
-2 [Pithing Needle](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPithing%5D+%5BNeedle%5D) 
-
-##### 2 (28)
-
-4 [Hand of Cruelty](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHand%5D+%5Bof%5D+%5BCruelty%5D) 4 [Nezumi Graverobber](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNezumi%5D+%5BGraverobber%5D) 4 [Nezumi Shortfang](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNezumi%5D+%5BShortfang%5D) 3 [Skullsnatcher](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkullsnatcher%5D) 3 [Manriki-Gusari](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BManriki-Gusari%5D) 3 [Umezawa's Jitte](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUmezawa%5D+%5BJitte%5D) 3 [Sickening Shoal](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSickening%5D+%5BShoal%5D) 2 [Kiku's Shadow](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKiku%5D+%5BShadow%5D) 2 [Hero's Demise](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHero%5D+%5BDemise%5D) 
-
-##### 4 (6)
-
-4 [Cranial Extraction](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCranial%5D+%5BExtraction%5D) 2 [Eradicate](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEradicate%5D) 
-
-##### 5 (12)
-
-3 [Okiba-Gang Shinobi](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOkiba-Gang%5D+%5BShinobi%5D) 3 [Throat Slitter](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThroat%5D+%5BSlitter%5D) 3 [Exile into Darkness](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BExile%5D+%5Binto%5D+%5BDarkness%5D) 3 [Marrow-Gnawer](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMarrow-Gnawer%5D) 
-
-##### 6 (2)
-
-2 [Ink-Eyes, Servant of Oni](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInk-Eyes,%5D+%5BServant%5D+%5Bof%5D+%5BOni%5D) 
-
-##### 7 (1)
-
-1 [Patron of the Nezumi](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPatron%5D+%5Bof%5D+%5Bthe%5D+%5BNezumi%5D) 
-
-51 Cards 
-
-##### Common (29)
-
-23 [Swamp](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 3 [Skullsnatcher](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkullsnatcher%5D) 3 [Okiba-Gang Shinobi](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOkiba-Gang%5D+%5BShinobi%5D) 
-
-##### Uncommon (21)
-
-4 [Hand of Cruelty](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHand%5D+%5Bof%5D+%5BCruelty%5D) 4 [Nezumi Graverobber](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNezumi%5D+%5BGraverobber%5D) 3 [Throat Slitter](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThroat%5D+%5BSlitter%5D) 3 [Manriki-Gusari](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BManriki-Gusari%5D) 2 [Eradicate](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEradicate%5D) 2 [Kiku's Shadow](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKiku%5D+%5BShadow%5D) 3 [Exile into Darkness](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BExile%5D+%5Binto%5D+%5BDarkness%5D) 
-
-##### Rare (25)
-
-1 [Shizo, Death's Storehouse](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShizo,%5D+%5BDeath%5D+%5BStorehouse%5D) 4 [Nezumi Shortfang](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNezumi%5D+%5BShortfang%5D) 2 [Ink-Eyes, Servant of Oni](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInk-Eyes,%5D+%5BServant%5D+%5Bof%5D+%5BOni%5D) 1 [Patron of the Nezumi](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPatron%5D+%5Bof%5D+%5Bthe%5D+%5BNezumi%5D) 2 [Pithing Needle](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPithing%5D+%5BNeedle%5D) 3 [Umezawa's Jitte](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUmezawa%5D+%5BJitte%5D) 3 [Sickening Shoal](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSickening%5D+%5BShoal%5D) 4 [Cranial Extraction](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCranial%5D+%5BExtraction%5D) 2 [Hero's Demise](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHero%5D+%5BDemise%5D) 3 [Marrow-Gnawer](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMarrow-Gnawer%5D) 
-
-75 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Shizo%2C+Death%27s+Storehouse)
-
-[Deal Another Hand](https://web.archive.org/web/20050722000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Skullsnatcher)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Throat+Slitter)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Pithing+Needle)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Throat+Slitter)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Umezawa%27s+Jitte)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Hand+of+Cruelty)
-
-a:20:{i:0;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:25:"Shizo, Death's Storehouse";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"23";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:5:"Swamp";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Hand of Cruelty";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Nezumi Graverobber";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Nezumi Shortfang";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Skullsnatcher";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Okiba-Gang Shinobi";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Throat Slitter";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:24:"Ink-Eyes, Servant of Oni";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Patron of the Nezumi";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Pithing Needle";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Manriki-Gusari";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Umezawa's Jitte";s:22:"field\_card\_image\_front";a:0:{}}}i:13;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Sickening Shoal";s:22:"field\_card\_image\_front";a:0:{}}}i:14;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Cranial Extraction";s:22:"field\_card\_image\_front";a:0:{}}}i:15;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Eradicate";s:22:"field\_card\_image\_front";a:0:{}}}i:16;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Kiku's Shadow";s:22:"field\_card\_image\_front";a:0:{}}}i:17;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Hero's Demise";s:22:"field\_card\_image\_front";a:0:{}}}i:18;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Exile into Darkness";s:22:"field\_card\_image\_front";a:0:{}}}i:19;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Marrow-Gnawer";s:22:"field\_card\_image\_front";a:0:{}}}} 
-
-  
-
-#### Atsushi Tanaka - Paddletech
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (13)
-
-1 [Ryusei, the Falling Star](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRyusei,%5D+%5Bthe%5D+%5BFalling%5D+%5BStar%5D) 1 [Godo, Bandit Warlord](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGodo,%5D+%5BBandit%5D+%5BWarlord%5D) 4 [Meloku the Clouded Mirror](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMeloku%5D+%5Bthe%5D+%5BClouded%5D+%5BMirror%5D) 3 [Sakura-Tribe Scout](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSakura-Tribe%5D+%5BScout%5D) 4 [Sakura-Tribe Elder](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSakura-Tribe%5D+%5BElder%5D) 
-
-##### Sorcery (6)
-
-2 [Time of Need](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTime%5D+%5Bof%5D+%5BNeed%5D) 4 [Kodama's Reach](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKodama%5D+%5BReach%5D) 
-
-##### Instant (4)
-
-4 [Hinder](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHinder%5D) 
-
-##### Artifact (12)
-
-1 [Tatsumasa, the Dragon's Fang](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTatsumasa,%5D+%5Bthe%5D+%5BDragon%5D+%5BFang%5D) 1 [Manriki-Gusari](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BManriki-Gusari%5D) 4 [Umezawa's Jitte](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUmezawa%5D+%5BJitte%5D) 4 [Sensei's Divining Top](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSensei%5D+%5BDivining%5D+%5BTop%5D) 2 [Honor-Worn Shaku](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHonor-Worn%5D+%5BShaku%5D) 
-
-##### Land (25)
-
-4 [Tendo Ice Bridge](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTendo%5D+%5BIce%5D+%5BBridge%5D) 6 [Island](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 11 [Forest](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 1 [Mountain](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 1 [Minamo, School at Water's Edge](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMinamo,%5D+%5BSchool%5D+%5Bat%5D+%5BWater%5D+%5BEdge%5D) 1 [Okina, Temple to the Grandfathers](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOkina,%5D+%5BTemple%5D+%5Bto%5D+%5Bthe%5D+%5BGrandfathers%5D) 1 [Miren, the Moaning Well](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMiren,%5D+%5Bthe%5D+%5BMoaning%5D+%5BWell%5D) 
-
-60 Cards 
-
-##### Sideboard (15)
-
-1 [Godo, Bandit Warlord](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGodo,%5D+%5BBandit%5D+%5BWarlord%5D) 3 [Manriki-Gusari](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BManriki-Gusari%5D) 3 [Wear Away](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWear%5D+%5BAway%5D) 4 [Threads of Disloyalty](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThreads%5D+%5Bof%5D+%5BDisloyalty%5D) 2 [Moonring Mirror](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMoonring%5D+%5BMirror%5D) 1 [Honden of Seeing Winds](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHonden%5D+%5Bof%5D+%5BSeeing%5D+%5BWinds%5D) 1 [Keiga, the Tide Star](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKeiga,%5D+%5Bthe%5D+%5BTide%5D+%5BStar%5D) 
-
-##### Blue (14)
-
-4 [Meloku the Clouded Mirror](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMeloku%5D+%5Bthe%5D+%5BClouded%5D+%5BMirror%5D) 4 [Hinder](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHinder%5D) 4 [Threads of Disloyalty](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThreads%5D+%5Bof%5D+%5BDisloyalty%5D) 1 [Honden of Seeing Winds](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHonden%5D+%5Bof%5D+%5BSeeing%5D+%5BWinds%5D) 1 [Keiga, the Tide Star](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKeiga,%5D+%5Bthe%5D+%5BTide%5D+%5BStar%5D) 
-
-##### Red (3)
-
-1 [Ryusei, the Falling Star](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRyusei,%5D+%5Bthe%5D+%5BFalling%5D+%5BStar%5D) 2 [Godo, Bandit Warlord](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGodo,%5D+%5BBandit%5D+%5BWarlord%5D) 
-
-##### Green (16)
-
-3 [Sakura-Tribe Scout](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSakura-Tribe%5D+%5BScout%5D) 4 [Sakura-Tribe Elder](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSakura-Tribe%5D+%5BElder%5D) 2 [Time of Need](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTime%5D+%5Bof%5D+%5BNeed%5D) 4 [Kodama's Reach](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKodama%5D+%5BReach%5D) 3 [Wear Away](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWear%5D+%5BAway%5D) 
-
-##### Colorless (42)
-
-4 [Tendo Ice Bridge](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTendo%5D+%5BIce%5D+%5BBridge%5D) 6 [Island](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 11 [Forest](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 1 [Mountain](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 1 [Minamo, School at Water's Edge](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMinamo,%5D+%5BSchool%5D+%5Bat%5D+%5BWater%5D+%5BEdge%5D) 1 [Okina, Temple to the Grandfathers](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOkina,%5D+%5BTemple%5D+%5Bto%5D+%5Bthe%5D+%5BGrandfathers%5D) 1 [Miren, the Moaning Well](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMiren,%5D+%5Bthe%5D+%5BMoaning%5D+%5BWell%5D) 1 [Tatsumasa, the Dragon's Fang](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTatsumasa,%5D+%5Bthe%5D+%5BDragon%5D+%5BFang%5D) 4 [Manriki-Gusari](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BManriki-Gusari%5D) 4 [Umezawa's Jitte](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUmezawa%5D+%5BJitte%5D) 4 [Sensei's Divining Top](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSensei%5D+%5BDivining%5D+%5BTop%5D) 2 [Honor-Worn Shaku](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHonor-Worn%5D+%5BShaku%5D) 2 [Moonring Mirror](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMoonring%5D+%5BMirror%5D) 
-
-75 Cards 
-
-##### 1 (7)
-
-3 [Sakura-Tribe Scout](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSakura-Tribe%5D+%5BScout%5D) 4 [Sensei's Divining Top](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSensei%5D+%5BDivining%5D+%5BTop%5D) 
-
-##### 2 (17)
-
-4 [Sakura-Tribe Elder](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSakura-Tribe%5D+%5BElder%5D) 4 [Manriki-Gusari](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BManriki-Gusari%5D) 2 [Time of Need](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTime%5D+%5Bof%5D+%5BNeed%5D) 4 [Umezawa's Jitte](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUmezawa%5D+%5BJitte%5D) 3 [Wear Away](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWear%5D+%5BAway%5D) 
-
-##### 3 (14)
-
-2 [Honor-Worn Shaku](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHonor-Worn%5D+%5BShaku%5D) 4 [Hinder](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHinder%5D) 4 [Kodama's Reach](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKodama%5D+%5BReach%5D) 4 [Threads of Disloyalty](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThreads%5D+%5Bof%5D+%5BDisloyalty%5D) 
-
-##### 5 (7)
-
-4 [Meloku the Clouded Mirror](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMeloku%5D+%5Bthe%5D+%5BClouded%5D+%5BMirror%5D) 2 [Moonring Mirror](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMoonring%5D+%5BMirror%5D) 1 [Honden of Seeing Winds](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHonden%5D+%5Bof%5D+%5BSeeing%5D+%5BWinds%5D) 
-
-##### 6 (5)
-
-1 [Ryusei, the Falling Star](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRyusei,%5D+%5Bthe%5D+%5BFalling%5D+%5BStar%5D) 2 [Godo, Bandit Warlord](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGodo,%5D+%5BBandit%5D+%5BWarlord%5D) 1 [Tatsumasa, the Dragon's Fang](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTatsumasa,%5D+%5Bthe%5D+%5BDragon%5D+%5BFang%5D) 1 [Keiga, the Tide Star](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKeiga,%5D+%5Bthe%5D+%5BTide%5D+%5BStar%5D) 
-
-50 Cards 
-
-##### Common (38)
-
-6 [Island](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 11 [Forest](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 1 [Mountain](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 3 [Sakura-Tribe Scout](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSakura-Tribe%5D+%5BScout%5D) 4 [Sakura-Tribe Elder](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSakura-Tribe%5D+%5BElder%5D) 2 [Time of Need](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTime%5D+%5Bof%5D+%5BNeed%5D) 4 [Kodama's Reach](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKodama%5D+%5BReach%5D) 3 [Wear Away](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWear%5D+%5BAway%5D) 4 [Threads of Disloyalty](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThreads%5D+%5Bof%5D+%5BDisloyalty%5D) 
-
-##### Uncommon (11)
-
-4 [Manriki-Gusari](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BManriki-Gusari%5D) 2 [Honor-Worn Shaku](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHonor-Worn%5D+%5BShaku%5D) 4 [Hinder](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHinder%5D) 1 [Honden of Seeing Winds](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHonden%5D+%5Bof%5D+%5BSeeing%5D+%5BWinds%5D) 
-
-##### Rare (22)
-
-4 [Tendo Ice Bridge](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTendo%5D+%5BIce%5D+%5BBridge%5D) 1 [Minamo, School at Water's Edge](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMinamo,%5D+%5BSchool%5D+%5Bat%5D+%5BWater%5D+%5BEdge%5D) 1 [Okina, Temple to the Grandfathers](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOkina,%5D+%5BTemple%5D+%5Bto%5D+%5Bthe%5D+%5BGrandfathers%5D) 1 [Miren, the Moaning Well](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMiren,%5D+%5Bthe%5D+%5BMoaning%5D+%5BWell%5D) 1 [Ryusei, the Falling Star](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRyusei,%5D+%5Bthe%5D+%5BFalling%5D+%5BStar%5D) 2 [Godo, Bandit Warlord](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGodo,%5D+%5BBandit%5D+%5BWarlord%5D) 4 [Meloku the Clouded Mirror](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMeloku%5D+%5Bthe%5D+%5BClouded%5D+%5BMirror%5D) 1 [Tatsumasa, the Dragon's Fang](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTatsumasa,%5D+%5Bthe%5D+%5BDragon%5D+%5BFang%5D) 4 [Umezawa's Jitte](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUmezawa%5D+%5BJitte%5D) 2 [Moonring Mirror](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMoonring%5D+%5BMirror%5D) 1 [Keiga, the Tide Star](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKeiga,%5D+%5Bthe%5D+%5BTide%5D+%5BStar%5D) 
-
-##### Mythic (4)
-
-4 [Sensei's Divining Top](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSensei%5D+%5BDivining%5D+%5BTop%5D) 
-
-75 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Tendo+Ice+Bridge)
-
-[Deal Another Hand](https://web.archive.org/web/20050722000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Hinder)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Meloku+the+Clouded+Mirror)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Meloku+the+Clouded+Mirror)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Sakura-Tribe+Elder)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Honor-Worn+Shaku)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Tendo+Ice+Bridge)
-
-a:25:{i:0;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Tendo Ice Bridge";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"6";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Island";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"11";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Forest";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Mountain";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:30:"Minamo, School at Water's Edge";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:33:"Okina, Temple to the Grandfathers";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:23:"Miren, the Moaning Well";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:24:"Ryusei, the Falling Star";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Godo, Bandit Warlord";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:25:"Meloku the Clouded Mirror";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Sakura-Tribe Scout";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Sakura-Tribe Elder";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:28:"Tatsumasa, the Dragon's Fang";s:22:"field\_card\_image\_front";a:0:{}}}i:13;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Manriki-Gusari";s:22:"field\_card\_image\_front";a:0:{}}}i:14;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Time of Need";s:22:"field\_card\_image\_front";a:0:{}}}i:15;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Umezawa's Jitte";s:22:"field\_card\_image\_front";a:0:{}}}i:16;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:21:"Sensei's Divining Top";s:22:"field\_card\_image\_front";a:0:{}}}i:17;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Honor-Worn Shaku";s:22:"field\_card\_image\_front";a:0:{}}}i:18;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Hinder";s:22:"field\_card\_image\_front";a:0:{}}}i:19;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Kodama's Reach";s:22:"field\_card\_image\_front";a:0:{}}}i:20;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Wear Away";s:22:"field\_card\_image\_front";a:0:{}}}i:21;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:21:"Threads of Disloyalty";s:22:"field\_card\_image\_front";a:0:{}}}i:22;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Moonring Mirror";s:22:"field\_card\_image\_front";a:0:{}}}i:23;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:22:"Honden of Seeing Winds";s:22:"field\_card\_image\_front";a:0:{}}}i:24;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Keiga, the Tide Star";s:22:"field\_card\_image\_front";a:0:{}}}} 
-
-  
-
-#### Hirotomo Fukushima - Gifts Ungiven
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (16)
-
-4 [Sakura-Tribe Elder](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSakura-Tribe%5D+%5BElder%5D) 4 [Kagemaro, First to Suffer](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKagemaro,%5D+%5BFirst%5D+%5Bto%5D+%5BSuffer%5D) 1 [Meloku the Clouded Mirror](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMeloku%5D+%5Bthe%5D+%5BClouded%5D+%5BMirror%5D) 1 [Myojin of Night's Reach](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMyojin%5D+%5Bof%5D+%5BNight%5D+%5BReach%5D) 3 [Nezumi Graverobber](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNezumi%5D+%5BGraverobber%5D) 2 [Kokusho, the Evening Star](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKokusho,%5D+%5Bthe%5D+%5BEvening%5D+%5BStar%5D) 1 [Hana Kami](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHana%5D+%5BKami%5D) 
-
-##### Sorcery (5)
-
-4 [Kodama's Reach](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKodama%5D+%5BReach%5D) 1 [Cranial Extraction](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCranial%5D+%5BExtraction%5D) 
-
-##### Instant (12)
-
-4 [Sickening Shoal](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSickening%5D+%5BShoal%5D) 4 [Gifts Ungiven](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGifts%5D+%5BUngiven%5D) 1 [Death Denied](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeath%5D+%5BDenied%5D) 1 [Soulless Revival](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoulless%5D+%5BRevival%5D) 1 [Wear Away](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWear%5D+%5BAway%5D) 1 [Hideous Laughter](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHideous%5D+%5BLaughter%5D) 
-
-##### Artifact (4)
-
-4 [Sensei's Divining Top](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSensei%5D+%5BDivining%5D+%5BTop%5D) 
-
-##### Land (23)
-
-9 [Forest](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 7 [Swamp](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 1 [Island](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 4 [Tendo Ice Bridge](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTendo%5D+%5BIce%5D+%5BBridge%5D) 1 [Okina, Temple to the Grandfathers](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOkina,%5D+%5BTemple%5D+%5Bto%5D+%5Bthe%5D+%5BGrandfathers%5D) 1 [Shizo, Death's Storehouse](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShizo,%5D+%5BDeath%5D+%5BStorehouse%5D) 
-
-60 Cards 
-
-##### Sideboard (15)
-
-1 [Meloku the Clouded Mirror](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMeloku%5D+%5Bthe%5D+%5BClouded%5D+%5BMirror%5D) 1 [Nezumi Graverobber](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNezumi%5D+%5BGraverobber%5D) 1 [Wear Away](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWear%5D+%5BAway%5D) 1 [Cranial Extraction](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCranial%5D+%5BExtraction%5D) 2 [Hideous Laughter](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHideous%5D+%5BLaughter%5D) 2 [Hero's Demise](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHero%5D+%5BDemise%5D) 2 [Mark of the Oni](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMark%5D+%5Bof%5D+%5Bthe%5D+%5BOni%5D) 3 [Kodama of the North Tree](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKodama%5D+%5Bof%5D+%5Bthe%5D+%5BNorth%5D+%5BTree%5D) 1 [Horobi's Whisper](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHorobi%5D+%5BWhisper%5D) 1 [Pithing Needle](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPithing%5D+%5BNeedle%5D) 
-
-##### Blue (6)
-
-2 [Meloku the Clouded Mirror](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMeloku%5D+%5Bthe%5D+%5BClouded%5D+%5BMirror%5D) 4 [Gifts Ungiven](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGifts%5D+%5BUngiven%5D) 
-
-##### Black (27)
-
-4 [Kagemaro, First to Suffer](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKagemaro,%5D+%5BFirst%5D+%5Bto%5D+%5BSuffer%5D) 1 [Myojin of Night's Reach](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMyojin%5D+%5Bof%5D+%5BNight%5D+%5BReach%5D) 4 [Nezumi Graverobber](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNezumi%5D+%5BGraverobber%5D) 2 [Kokusho, the Evening Star](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKokusho,%5D+%5Bthe%5D+%5BEvening%5D+%5BStar%5D) 4 [Sickening Shoal](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSickening%5D+%5BShoal%5D) 1 [Death Denied](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeath%5D+%5BDenied%5D) 1 [Soulless Revival](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoulless%5D+%5BRevival%5D) 2 [Cranial Extraction](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCranial%5D+%5BExtraction%5D) 3 [Hideous Laughter](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHideous%5D+%5BLaughter%5D) 2 [Hero's Demise](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHero%5D+%5BDemise%5D) 2 [Mark of the Oni](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMark%5D+%5Bof%5D+%5Bthe%5D+%5BOni%5D) 1 [Horobi's Whisper](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHorobi%5D+%5BWhisper%5D) 
-
-##### Green (14)
-
-4 [Sakura-Tribe Elder](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSakura-Tribe%5D+%5BElder%5D) 1 [Hana Kami](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHana%5D+%5BKami%5D) 4 [Kodama's Reach](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKodama%5D+%5BReach%5D) 2 [Wear Away](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWear%5D+%5BAway%5D) 3 [Kodama of the North Tree](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKodama%5D+%5Bof%5D+%5Bthe%5D+%5BNorth%5D+%5BTree%5D) 
-
-##### Colorless (28)
-
-9 [Forest](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 7 [Swamp](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 1 [Island](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 4 [Tendo Ice Bridge](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTendo%5D+%5BIce%5D+%5BBridge%5D) 1 [Okina, Temple to the Grandfathers](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOkina,%5D+%5BTemple%5D+%5Bto%5D+%5Bthe%5D+%5BGrandfathers%5D) 1 [Shizo, Death's Storehouse](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShizo,%5D+%5BDeath%5D+%5BStorehouse%5D) 4 [Sensei's Divining Top](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSensei%5D+%5BDivining%5D+%5BTop%5D) 1 [Pithing Needle](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPithing%5D+%5BNeedle%5D) 
-
-75 Cards 
-
-##### 1 (6)
-
-1 [Hana Kami](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHana%5D+%5BKami%5D) 4 [Sensei's Divining Top](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSensei%5D+%5BDivining%5D+%5BTop%5D) 1 [Pithing Needle](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPithing%5D+%5BNeedle%5D) 
-
-##### 2 (18)
-
-4 [Sakura-Tribe Elder](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSakura-Tribe%5D+%5BElder%5D) 4 [Nezumi Graverobber](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNezumi%5D+%5BGraverobber%5D) 4 [Sickening Shoal](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSickening%5D+%5BShoal%5D) 1 [Death Denied](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeath%5D+%5BDenied%5D) 1 [Soulless Revival](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoulless%5D+%5BRevival%5D) 2 [Wear Away](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWear%5D+%5BAway%5D) 2 [Hero's Demise](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHero%5D+%5BDemise%5D) 
-
-##### 3 (7)
-
-4 [Kodama's Reach](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKodama%5D+%5BReach%5D) 2 [Mark of the Oni](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMark%5D+%5Bof%5D+%5Bthe%5D+%5BOni%5D) 1 [Horobi's Whisper](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHorobi%5D+%5BWhisper%5D) 
-
-##### 4 (9)
-
-4 [Gifts Ungiven](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGifts%5D+%5BUngiven%5D) 2 [Cranial Extraction](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCranial%5D+%5BExtraction%5D) 3 [Hideous Laughter](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHideous%5D+%5BLaughter%5D) 
-
-##### 5 (9)
-
-4 [Kagemaro, First to Suffer](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKagemaro,%5D+%5BFirst%5D+%5Bto%5D+%5BSuffer%5D) 2 [Meloku the Clouded Mirror](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMeloku%5D+%5Bthe%5D+%5BClouded%5D+%5BMirror%5D) 3 [Kodama of the North Tree](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKodama%5D+%5Bof%5D+%5Bthe%5D+%5BNorth%5D+%5BTree%5D) 
-
-##### 6 (2)
-
-2 [Kokusho, the Evening Star](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKokusho,%5D+%5Bthe%5D+%5BEvening%5D+%5BStar%5D) 
-
-##### 8 (1)
-
-1 [Myojin of Night's Reach](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMyojin%5D+%5Bof%5D+%5BNight%5D+%5BReach%5D) 
-
-52 Cards 
-
-##### Common (30)
-
-9 [Forest](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 7 [Swamp](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 1 [Island](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 4 [Sakura-Tribe Elder](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSakura-Tribe%5D+%5BElder%5D) 1 [Hana Kami](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHana%5D+%5BKami%5D) 4 [Kodama's Reach](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKodama%5D+%5BReach%5D) 1 [Death Denied](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeath%5D+%5BDenied%5D) 1 [Soulless Revival](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoulless%5D+%5BRevival%5D) 2 [Wear Away](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWear%5D+%5BAway%5D) 
-
-##### Uncommon (10)
-
-4 [Nezumi Graverobber](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNezumi%5D+%5BGraverobber%5D) 3 [Hideous Laughter](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHideous%5D+%5BLaughter%5D) 2 [Mark of the Oni](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMark%5D+%5Bof%5D+%5Bthe%5D+%5BOni%5D) 1 [Horobi's Whisper](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHorobi%5D+%5BWhisper%5D) 
-
-##### Rare (31)
-
-4 [Tendo Ice Bridge](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTendo%5D+%5BIce%5D+%5BBridge%5D) 1 [Okina, Temple to the Grandfathers](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOkina,%5D+%5BTemple%5D+%5Bto%5D+%5Bthe%5D+%5BGrandfathers%5D) 1 [Shizo, Death's Storehouse](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShizo,%5D+%5BDeath%5D+%5BStorehouse%5D) 4 [Kagemaro, First to Suffer](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKagemaro,%5D+%5BFirst%5D+%5Bto%5D+%5BSuffer%5D) 2 [Meloku the Clouded Mirror](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMeloku%5D+%5Bthe%5D+%5BClouded%5D+%5BMirror%5D) 1 [Myojin of Night's Reach](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMyojin%5D+%5Bof%5D+%5BNight%5D+%5BReach%5D) 2 [Kokusho, the Evening Star](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKokusho,%5D+%5Bthe%5D+%5BEvening%5D+%5BStar%5D) 4 [Sickening Shoal](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSickening%5D+%5BShoal%5D) 4 [Gifts Ungiven](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGifts%5D+%5BUngiven%5D) 2 [Cranial Extraction](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCranial%5D+%5BExtraction%5D) 2 [Hero's Demise](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHero%5D+%5BDemise%5D) 3 [Kodama of the North Tree](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKodama%5D+%5Bof%5D+%5Bthe%5D+%5BNorth%5D+%5BTree%5D) 1 [Pithing Needle](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPithing%5D+%5BNeedle%5D) 
-
-##### Mythic (4)
-
-4 [Sensei's Divining Top](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSensei%5D+%5BDivining%5D+%5BTop%5D) 
-
-75 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-
-[Deal Another Hand](https://web.archive.org/web/20050722000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Sickening+Shoal)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Hideous+Laughter)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Nezumi+Graverobber)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Nezumi+Graverobber)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Hana+Kami)
-
-a:27:{i:0;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"9";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Forest";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"7";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:5:"Swamp";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Island";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Tendo Ice Bridge";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:33:"Okina, Temple to the Grandfathers";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:25:"Shizo, Death's Storehouse";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Sakura-Tribe Elder";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:25:"Kagemaro, First to Suffer";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:25:"Meloku the Clouded Mirror";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:23:"Myojin of Night's Reach";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Nezumi Graverobber";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:25:"Kokusho, the Evening Star";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Hana Kami";s:22:"field\_card\_image\_front";a:0:{}}}i:13;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:21:"Sensei's Divining Top";s:22:"field\_card\_image\_front";a:0:{}}}i:14;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Sickening Shoal";s:22:"field\_card\_image\_front";a:0:{}}}i:15;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Gifts Ungiven";s:22:"field\_card\_image\_front";a:0:{}}}i:16;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Kodama's Reach";s:22:"field\_card\_image\_front";a:0:{}}}i:17;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Death Denied";s:22:"field\_card\_image\_front";a:0:{}}}i:18;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Soulless Revival";s:22:"field\_card\_image\_front";a:0:{}}}i:19;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Wear Away";s:22:"field\_card\_image\_front";a:0:{}}}i:20;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Cranial Extraction";s:22:"field\_card\_image\_front";a:0:{}}}i:21;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Hideous Laughter";s:22:"field\_card\_image\_front";a:0:{}}}i:22;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Hero's Demise";s:22:"field\_card\_image\_front";a:0:{}}}i:23;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Mark of the Oni";s:22:"field\_card\_image\_front";a:0:{}}}i:24;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:24:"Kodama of the North Tree";s:22:"field\_card\_image\_front";a:0:{}}}i:25;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Horobi's Whisper";s:22:"field\_card\_image\_front";a:0:{}}}i:26;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Pithing Needle";s:22:"field\_card\_image\_front";a:0:{}}}} 
-
-  
-
-#### Tetsuya Hori - Gifts Ungiven
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (14)
-
-4 [Sakura-Tribe Elder](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSakura-Tribe%5D+%5BElder%5D) 1 [Hana Kami](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHana%5D+%5BKami%5D) 1 [Kodama of the North Tree](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKodama%5D+%5Bof%5D+%5Bthe%5D+%5BNorth%5D+%5BTree%5D) 2 [Kokusho, the Evening Star](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKokusho,%5D+%5Bthe%5D+%5BEvening%5D+%5BStar%5D) 3 [Kagemaro, First to Suffer](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKagemaro,%5D+%5BFirst%5D+%5Bto%5D+%5BSuffer%5D) 2 [Nezumi Graverobber](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNezumi%5D+%5BGraverobber%5D) 1 [Meloku the Clouded Mirror](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMeloku%5D+%5Bthe%5D+%5BClouded%5D+%5BMirror%5D) 
-
-##### Sorcery (6)
-
-4 [Kodama's Reach](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKodama%5D+%5BReach%5D) 1 [Cranial Extraction](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCranial%5D+%5BExtraction%5D) 1 [Footsteps of the Goryo](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFootsteps%5D+%5Bof%5D+%5Bthe%5D+%5BGoryo%5D) 
-
-##### Instant (13)
-
-4 [Gifts Ungiven](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGifts%5D+%5BUngiven%5D) 4 [Sickening Shoal](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSickening%5D+%5BShoal%5D) 1 [Hideous Laughter](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHideous%5D+%5BLaughter%5D) 1 [Death Denied](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeath%5D+%5BDenied%5D) 1 [Soulless Revival](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoulless%5D+%5BRevival%5D) 1 [Horobi's Whisper](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHorobi%5D+%5BWhisper%5D) 1 [Wear Away](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWear%5D+%5BAway%5D) 
-
-##### Artifact (4)
-
-4 [Sensei's Divining Top](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSensei%5D+%5BDivining%5D+%5BTop%5D) 
-
-##### Land (23)
-
-4 [Tendo Ice Bridge](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTendo%5D+%5BIce%5D+%5BBridge%5D) 1 [Okina, Temple to the Grandfathers](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOkina,%5D+%5BTemple%5D+%5Bto%5D+%5Bthe%5D+%5BGrandfathers%5D) 1 [Shizo, Death's Storehouse](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShizo,%5D+%5BDeath%5D+%5BStorehouse%5D) 9 [Forest](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 7 [Swamp](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 1 [Island](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 
-
-60 Cards 
-
-##### Sideboard (15)
-
-2 [Kodama of the North Tree](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKodama%5D+%5Bof%5D+%5Bthe%5D+%5BNorth%5D+%5BTree%5D) 3 [Hideous Laughter](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHideous%5D+%5BLaughter%5D) 2 [Cranial Extraction](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCranial%5D+%5BExtraction%5D) 1 [Horobi's Whisper](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHorobi%5D+%5BWhisper%5D) 2 [Wear Away](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWear%5D+%5BAway%5D) 4 [Nezumi Shortfang](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNezumi%5D+%5BShortfang%5D) 1 [Hero's Demise](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHero%5D+%5BDemise%5D) 
-
-##### Blue (5)
-
-1 [Meloku the Clouded Mirror](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMeloku%5D+%5Bthe%5D+%5BClouded%5D+%5BMirror%5D) 4 [Gifts Ungiven](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGifts%5D+%5BUngiven%5D) 
-
-##### Black (28)
-
-2 [Kokusho, the Evening Star](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKokusho,%5D+%5Bthe%5D+%5BEvening%5D+%5BStar%5D) 3 [Kagemaro, First to Suffer](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKagemaro,%5D+%5BFirst%5D+%5Bto%5D+%5BSuffer%5D) 2 [Nezumi Graverobber](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNezumi%5D+%5BGraverobber%5D) 4 [Sickening Shoal](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSickening%5D+%5BShoal%5D) 4 [Hideous Laughter](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHideous%5D+%5BLaughter%5D) 3 [Cranial Extraction](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCranial%5D+%5BExtraction%5D) 1 [Death Denied](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeath%5D+%5BDenied%5D) 1 [Soulless Revival](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoulless%5D+%5BRevival%5D) 2 [Horobi's Whisper](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHorobi%5D+%5BWhisper%5D) 1 [Footsteps of the Goryo](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFootsteps%5D+%5Bof%5D+%5Bthe%5D+%5BGoryo%5D) 4 [Nezumi Shortfang](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNezumi%5D+%5BShortfang%5D) 1 [Hero's Demise](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHero%5D+%5BDemise%5D) 
-
-##### Green (15)
-
-4 [Sakura-Tribe Elder](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSakura-Tribe%5D+%5BElder%5D) 1 [Hana Kami](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHana%5D+%5BKami%5D) 3 [Kodama of the North Tree](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKodama%5D+%5Bof%5D+%5Bthe%5D+%5BNorth%5D+%5BTree%5D) 4 [Kodama's Reach](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKodama%5D+%5BReach%5D) 3 [Wear Away](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWear%5D+%5BAway%5D) 
-
-##### Colorless (27)
-
-4 [Tendo Ice Bridge](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTendo%5D+%5BIce%5D+%5BBridge%5D) 1 [Okina, Temple to the Grandfathers](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOkina,%5D+%5BTemple%5D+%5Bto%5D+%5Bthe%5D+%5BGrandfathers%5D) 1 [Shizo, Death's Storehouse](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShizo,%5D+%5BDeath%5D+%5BStorehouse%5D) 9 [Forest](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 7 [Swamp](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 1 [Island](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 4 [Sensei's Divining Top](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSensei%5D+%5BDivining%5D+%5BTop%5D) 
-
-75 Cards 
-
-##### 1 (5)
-
-1 [Hana Kami](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHana%5D+%5BKami%5D) 4 [Sensei's Divining Top](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSensei%5D+%5BDivining%5D+%5BTop%5D) 
-
-##### 2 (20)
-
-4 [Sakura-Tribe Elder](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSakura-Tribe%5D+%5BElder%5D) 2 [Nezumi Graverobber](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNezumi%5D+%5BGraverobber%5D) 4 [Sickening Shoal](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSickening%5D+%5BShoal%5D) 1 [Death Denied](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeath%5D+%5BDenied%5D) 1 [Soulless Revival](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoulless%5D+%5BRevival%5D) 3 [Wear Away](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWear%5D+%5BAway%5D) 4 [Nezumi Shortfang](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNezumi%5D+%5BShortfang%5D) 1 [Hero's Demise](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHero%5D+%5BDemise%5D) 
-
-##### 3 (7)
-
-4 [Kodama's Reach](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKodama%5D+%5BReach%5D) 2 [Horobi's Whisper](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHorobi%5D+%5BWhisper%5D) 1 [Footsteps of the Goryo](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFootsteps%5D+%5Bof%5D+%5Bthe%5D+%5BGoryo%5D) 
-
-##### 4 (11)
-
-4 [Gifts Ungiven](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGifts%5D+%5BUngiven%5D) 4 [Hideous Laughter](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHideous%5D+%5BLaughter%5D) 3 [Cranial Extraction](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCranial%5D+%5BExtraction%5D) 
-
-##### 5 (7)
-
-3 [Kodama of the North Tree](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKodama%5D+%5Bof%5D+%5Bthe%5D+%5BNorth%5D+%5BTree%5D) 3 [Kagemaro, First to Suffer](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKagemaro,%5D+%5BFirst%5D+%5Bto%5D+%5BSuffer%5D) 1 [Meloku the Clouded Mirror](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMeloku%5D+%5Bthe%5D+%5BClouded%5D+%5BMirror%5D) 
-
-##### 6 (2)
-
-2 [Kokusho, the Evening Star](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKokusho,%5D+%5Bthe%5D+%5BEvening%5D+%5BStar%5D) 
-
-52 Cards 
-
-##### Common (31)
-
-9 [Forest](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 7 [Swamp](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 1 [Island](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 4 [Sakura-Tribe Elder](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSakura-Tribe%5D+%5BElder%5D) 1 [Hana Kami](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHana%5D+%5BKami%5D) 4 [Kodama's Reach](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKodama%5D+%5BReach%5D) 1 [Death Denied](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeath%5D+%5BDenied%5D) 1 [Soulless Revival](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoulless%5D+%5BRevival%5D) 3 [Wear Away](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWear%5D+%5BAway%5D) 
-
-##### Uncommon (9)
-
-2 [Nezumi Graverobber](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNezumi%5D+%5BGraverobber%5D) 4 [Hideous Laughter](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHideous%5D+%5BLaughter%5D) 2 [Horobi's Whisper](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHorobi%5D+%5BWhisper%5D) 1 [Footsteps of the Goryo](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFootsteps%5D+%5Bof%5D+%5Bthe%5D+%5BGoryo%5D) 
-
-##### Rare (31)
-
-4 [Tendo Ice Bridge](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTendo%5D+%5BIce%5D+%5BBridge%5D) 1 [Okina, Temple to the Grandfathers](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOkina,%5D+%5BTemple%5D+%5Bto%5D+%5Bthe%5D+%5BGrandfathers%5D) 1 [Shizo, Death's Storehouse](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShizo,%5D+%5BDeath%5D+%5BStorehouse%5D) 3 [Kodama of the North Tree](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKodama%5D+%5Bof%5D+%5Bthe%5D+%5BNorth%5D+%5BTree%5D) 2 [Kokusho, the Evening Star](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKokusho,%5D+%5Bthe%5D+%5BEvening%5D+%5BStar%5D) 3 [Kagemaro, First to Suffer](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKagemaro,%5D+%5BFirst%5D+%5Bto%5D+%5BSuffer%5D) 1 [Meloku the Clouded Mirror](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMeloku%5D+%5Bthe%5D+%5BClouded%5D+%5BMirror%5D) 4 [Gifts Ungiven](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGifts%5D+%5BUngiven%5D) 4 [Sickening Shoal](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSickening%5D+%5BShoal%5D) 3 [Cranial Extraction](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCranial%5D+%5BExtraction%5D) 4 [Nezumi Shortfang](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNezumi%5D+%5BShortfang%5D) 1 [Hero's Demise](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHero%5D+%5BDemise%5D) 
-
-##### Mythic (4)
-
-4 [Sensei's Divining Top](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSensei%5D+%5BDivining%5D+%5BTop%5D) 
-
-75 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Tendo+Ice+Bridge)
-
-[Deal Another Hand](https://web.archive.org/web/20050722000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Meloku+the+Clouded+Mirror)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Gifts+Ungiven)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Sickening+Shoal)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Sakura-Tribe+Elder)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Kokusho%2C+the+Evening+Star)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-
-a:26:{i:0;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Tendo Ice Bridge";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:33:"Okina, Temple to the Grandfathers";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:25:"Shizo, Death's Storehouse";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"9";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Forest";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"7";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:5:"Swamp";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Island";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Sakura-Tribe Elder";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Hana Kami";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:24:"Kodama of the North Tree";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:25:"Kokusho, the Evening Star";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:25:"Kagemaro, First to Suffer";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Nezumi Graverobber";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:25:"Meloku the Clouded Mirror";s:22:"field\_card\_image\_front";a:0:{}}}i:13;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:21:"Sensei's Divining Top";s:22:"field\_card\_image\_front";a:0:{}}}i:14;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Gifts Ungiven";s:22:"field\_card\_image\_front";a:0:{}}}i:15;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Kodama's Reach";s:22:"field\_card\_image\_front";a:0:{}}}i:16;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Sickening Shoal";s:22:"field\_card\_image\_front";a:0:{}}}i:17;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Hideous Laughter";s:22:"field\_card\_image\_front";a:0:{}}}i:18;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Cranial Extraction";s:22:"field\_card\_image\_front";a:0:{}}}i:19;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Death Denied";s:22:"field\_card\_image\_front";a:0:{}}}i:20;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Soulless Revival";s:22:"field\_card\_image\_front";a:0:{}}}i:21;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Horobi's Whisper";s:22:"field\_card\_image\_front";a:0:{}}}i:22;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:22:"Footsteps of the Goryo";s:22:"field\_card\_image\_front";a:0:{}}}i:23;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Wear Away";s:22:"field\_card\_image\_front";a:0:{}}}i:24;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Nezumi Shortfang";s:22:"field\_card\_image\_front";a:0:{}}}i:25;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Hero's Demise";s:22:"field\_card\_image\_front";a:0:{}}}} 
-
-  
-
-#### Kazuhide Yasukawa - Black Hand
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (23)
-
-4 [Nezumi Graverobber](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNezumi%5D+%5BGraverobber%5D) 4 [Hand of Cruelty](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHand%5D+%5Bof%5D+%5BCruelty%5D) 4 [Nezumi Shortfang](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNezumi%5D+%5BShortfang%5D) 4 [Throat Slitter](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThroat%5D+%5BSlitter%5D) 4 [Okiba-Gang Shinobi](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOkiba-Gang%5D+%5BShinobi%5D) 1 [Patron of the Nezumi](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPatron%5D+%5Bof%5D+%5Bthe%5D+%5BNezumi%5D) 2 [Ink-Eyes, Servant of Oni](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInk-Eyes,%5D+%5BServant%5D+%5Bof%5D+%5BOni%5D) 
-
-##### Instant (3)
-
-1 [Hero's Demise](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHero%5D+%5BDemise%5D) 2 [Sickening Shoal](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSickening%5D+%5BShoal%5D) 
-
-##### Artifact (10)
-
-4 [Umezawa's Jitte](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUmezawa%5D+%5BJitte%5D) 3 [Manriki-Gusari](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BManriki-Gusari%5D) 3 [Pithing Needle](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPithing%5D+%5BNeedle%5D) 
-
-##### Land (24)
-
-23 [Swamp](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 1 [Shizo, Death's Storehouse](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShizo,%5D+%5BDeath%5D+%5BStorehouse%5D) 
-
-60 Cards 
-
-##### Sideboard (15)
-
-1 [Patron of the Nezumi](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPatron%5D+%5Bof%5D+%5Bthe%5D+%5BNezumi%5D) 1 [Pithing Needle](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPithing%5D+%5BNeedle%5D) 2 [Kiku, Night's Flower](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKiku,%5D+%5BNight%5D+%5BFlower%5D) 2 [Hideous Laughter](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHideous%5D+%5BLaughter%5D) 2 [Horobi's Whisper](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHorobi%5D+%5BWhisper%5D) 1 [Kiku's Shadow](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKiku%5D+%5BShadow%5D) 4 [Distress](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDistress%5D) 2 [Cranial Extraction](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCranial%5D+%5BExtraction%5D) 
-
-##### Black (40)
-
-4 [Nezumi Graverobber](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNezumi%5D+%5BGraverobber%5D) 4 [Hand of Cruelty](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHand%5D+%5Bof%5D+%5BCruelty%5D) 4 [Nezumi Shortfang](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNezumi%5D+%5BShortfang%5D) 4 [Throat Slitter](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThroat%5D+%5BSlitter%5D) 4 [Okiba-Gang Shinobi](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOkiba-Gang%5D+%5BShinobi%5D) 2 [Patron of the Nezumi](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPatron%5D+%5Bof%5D+%5Bthe%5D+%5BNezumi%5D) 2 [Ink-Eyes, Servant of Oni](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInk-Eyes,%5D+%5BServant%5D+%5Bof%5D+%5BOni%5D) 1 [Hero's Demise](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHero%5D+%5BDemise%5D) 2 [Sickening Shoal](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSickening%5D+%5BShoal%5D) 2 [Kiku, Night's Flower](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKiku,%5D+%5BNight%5D+%5BFlower%5D) 2 [Hideous Laughter](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHideous%5D+%5BLaughter%5D) 2 [Horobi's Whisper](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHorobi%5D+%5BWhisper%5D) 1 [Kiku's Shadow](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKiku%5D+%5BShadow%5D) 4 [Distress](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDistress%5D) 2 [Cranial Extraction](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCranial%5D+%5BExtraction%5D) 
-
-##### Colorless (35)
-
-23 [Swamp](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 1 [Shizo, Death's Storehouse](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShizo,%5D+%5BDeath%5D+%5BStorehouse%5D) 4 [Umezawa's Jitte](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUmezawa%5D+%5BJitte%5D) 3 [Manriki-Gusari](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BManriki-Gusari%5D) 4 [Pithing Needle](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPithing%5D+%5BNeedle%5D) 
-
-75 Cards 
-
-##### 1 (4)
-
-4 [Pithing Needle](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPithing%5D+%5BNeedle%5D) 
-
-##### 2 (29)
-
-4 [Nezumi Graverobber](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNezumi%5D+%5BGraverobber%5D) 4 [Hand of Cruelty](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHand%5D+%5Bof%5D+%5BCruelty%5D) 4 [Nezumi Shortfang](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNezumi%5D+%5BShortfang%5D) 4 [Umezawa's Jitte](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUmezawa%5D+%5BJitte%5D) 3 [Manriki-Gusari](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BManriki-Gusari%5D) 1 [Hero's Demise](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHero%5D+%5BDemise%5D) 2 [Sickening Shoal](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSickening%5D+%5BShoal%5D) 2 [Kiku, Night's Flower](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKiku,%5D+%5BNight%5D+%5BFlower%5D) 1 [Kiku's Shadow](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKiku%5D+%5BShadow%5D) 4 [Distress](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDistress%5D) 
-
-##### 3 (2)
-
-2 [Horobi's Whisper](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHorobi%5D+%5BWhisper%5D) 
-
-##### 4 (4)
-
-2 [Hideous Laughter](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHideous%5D+%5BLaughter%5D) 2 [Cranial Extraction](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCranial%5D+%5BExtraction%5D) 
-
-##### 5 (8)
-
-4 [Throat Slitter](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThroat%5D+%5BSlitter%5D) 4 [Okiba-Gang Shinobi](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOkiba-Gang%5D+%5BShinobi%5D) 
-
-##### 6 (2)
-
-2 [Ink-Eyes, Servant of Oni](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInk-Eyes,%5D+%5BServant%5D+%5Bof%5D+%5BOni%5D) 
-
-##### 7 (2)
-
-2 [Patron of the Nezumi](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPatron%5D+%5Bof%5D+%5Bthe%5D+%5BNezumi%5D) 
-
-51 Cards 
-
-##### Common (31)
-
-23 [Swamp](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 4 [Okiba-Gang Shinobi](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOkiba-Gang%5D+%5BShinobi%5D) 4 [Distress](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDistress%5D) 
-
-##### Uncommon (20)
-
-4 [Nezumi Graverobber](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNezumi%5D+%5BGraverobber%5D) 4 [Hand of Cruelty](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHand%5D+%5Bof%5D+%5BCruelty%5D) 4 [Throat Slitter](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThroat%5D+%5BSlitter%5D) 3 [Manriki-Gusari](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BManriki-Gusari%5D) 2 [Hideous Laughter](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHideous%5D+%5BLaughter%5D) 2 [Horobi's Whisper](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHorobi%5D+%5BWhisper%5D) 1 [Kiku's Shadow](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKiku%5D+%5BShadow%5D) 
-
-##### Rare (24)
-
-1 [Shizo, Death's Storehouse](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShizo,%5D+%5BDeath%5D+%5BStorehouse%5D) 4 [Nezumi Shortfang](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNezumi%5D+%5BShortfang%5D) 2 [Patron of the Nezumi](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPatron%5D+%5Bof%5D+%5Bthe%5D+%5BNezumi%5D) 2 [Ink-Eyes, Servant of Oni](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInk-Eyes,%5D+%5BServant%5D+%5Bof%5D+%5BOni%5D) 4 [Umezawa's Jitte](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUmezawa%5D+%5BJitte%5D) 4 [Pithing Needle](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPithing%5D+%5BNeedle%5D) 1 [Hero's Demise](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHero%5D+%5BDemise%5D) 2 [Sickening Shoal](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSickening%5D+%5BShoal%5D) 2 [Kiku, Night's Flower](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKiku,%5D+%5BNight%5D+%5BFlower%5D) 2 [Cranial Extraction](https://web.archive.org/web/20050722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCranial%5D+%5BExtraction%5D) 
-
-75 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-
-[Deal Another Hand](https://web.archive.org/web/20050722000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Sickening+Shoal)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Pithing+Needle)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Umezawa%27s+Jitte)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Umezawa%27s+Jitte)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-
-a:20:{i:0;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"23";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:5:"Swamp";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:25:"Shizo, Death's Storehouse";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Nezumi Graverobber";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Hand of Cruelty";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Nezumi Shortfang";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Throat Slitter";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Okiba-Gang Shinobi";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Patron of the Nezumi";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:24:"Ink-Eyes, Servant of Oni";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Umezawa's Jitte";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Manriki-Gusari";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Pithing Needle";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Hero's Demise";s:22:"field\_card\_image\_front";a:0:{}}}i:13;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Sickening Shoal";s:22:"field\_card\_image\_front";a:0:{}}}i:14;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Kiku, Night's Flower";s:22:"field\_card\_image\_front";a:0:{}}}i:15;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Hideous Laughter";s:22:"field\_card\_image\_front";a:0:{}}}i:16;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Horobi's Whisper";s:22:"field\_card\_image\_front";a:0:{}}}i:17;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Kiku's Shadow";s:22:"field\_card\_image\_front";a:0:{}}}i:18;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Distress";s:22:"field\_card\_image\_front";a:0:{}}}i:19;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Cranial Extraction";s:22:"field\_card\_image\_front";a:0:{}}}}
+<section class="archive-deck" data-deck id="makihito_mihara_-_gifts_ungiven">
+<h2>Makihito Mihara - Gifts Ungiven</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (12)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMyojin%5D+%5Bof%5D+%5BSeeing%5D+%5BWinds%5D">Myojin of Seeing Winds</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMyojin%5D+%5Bof%5D+%5BNight%5D+%5BReach%5D">Myojin of Night's Reach</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMeloku%5D+%5Bthe%5D+%5BClouded%5D+%5BMirror%5D">Meloku the Clouded Mirror</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSakura-Tribe%5D+%5BElder%5D">Sakura-Tribe Elder</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKagemaro,%5D+%5BFirst%5D+%5Bto%5D+%5BSuffer%5D">Kagemaro, First to Suffer</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHana%5D+%5BKami%5D">Hana Kami</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (6)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKodama%5D+%5BReach%5D">Kodama's Reach</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTime%5D+%5Bof%5D+%5BNeed%5D">Time of Need</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCranial%5D+%5BExtraction%5D">Cranial Extraction</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (12)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoulless%5D+%5BRevival%5D">Soulless Revival</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTime%5D+%5BStop%5D">Time Stop</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWear%5D+%5BAway%5D">Wear Away</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHideous%5D+%5BLaughter%5D">Hideous Laughter</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeath%5D+%5BDenied%5D">Death Denied</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGifts%5D+%5BUngiven%5D">Gifts Ungiven</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHorobi%5D+%5BWhisper%5D">Horobi's Whisper</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSensei%5D+%5BDivining%5D+%5BTop%5D">Sensei's Divining Top</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (3)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHeartbeat%5D+%5Bof%5D+%5BSpring%5D">Heartbeat of Spring</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (23)</h4>
+<ul>
+<li data-quantity="8"><span class="archive-deck-quantity">8</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D">Forest</a></li>
+<li data-quantity="7"><span class="archive-deck-quantity">7</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D">Swamp</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D">Island</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTendo%5D+%5BIce%5D+%5BBridge%5D">Tendo Ice Bridge</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShizo,%5D+%5BDeath%5D+%5BStorehouse%5D">Shizo, Death's Storehouse</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (15)</h3>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCranial%5D+%5BExtraction%5D">Cranial Extraction</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRending%5D+%5BVines%5D">Rending Vines</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNezumi%5D+%5BGraverobber%5D">Nezumi Graverobber</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKodama%5D+%5Bof%5D+%5Bthe%5D+%5BNorth%5D+%5BTree%5D">Kodama of the North Tree</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKokusho,%5D+%5Bthe%5D+%5BEvening%5D+%5BStar%5D">Kokusho, the Evening Star</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInk-Eyes,%5D+%5BServant%5D+%5Bof%5D+%5BOni%5D">Ink-Eyes, Servant of Oni</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSickening%5D+%5BShoal%5D">Sickening Shoal</a></li>
+</ul>
+</div>
+</div>
+</div>
+</section>
+
+
+
+<section class="archive-deck" data-deck id="manabu_taniguchi_-_gifts_ungiven">
+<h2>Manabu Taniguchi - Gifts Ungiven</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (14)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSakura-Tribe%5D+%5BElder%5D">Sakura-Tribe Elder</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMeloku%5D+%5Bthe%5D+%5BClouded%5D+%5BMirror%5D">Meloku the Clouded Mirror</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMyojin%5D+%5Bof%5D+%5BNight%5D+%5BReach%5D">Myojin of Night's Reach</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKokusho,%5D+%5Bthe%5D+%5BEvening%5D+%5BStar%5D">Kokusho, the Evening Star</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKagemaro,%5D+%5BFirst%5D+%5Bto%5D+%5BSuffer%5D">Kagemaro, First to Suffer</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNezumi%5D+%5BGraverobber%5D">Nezumi Graverobber</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHana%5D+%5BKami%5D">Hana Kami</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (6)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKodama%5D+%5BReach%5D">Kodama's Reach</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStir%5D+%5Bthe%5D+%5BGrave%5D">Stir the Grave</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCranial%5D+%5BExtraction%5D">Cranial Extraction</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (12)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoryo%5D+%5BVengeance%5D">Goryo's Vengeance</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSickening%5D+%5BShoal%5D">Sickening Shoal</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoulless%5D+%5BRevival%5D">Soulless Revival</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHideous%5D+%5BLaughter%5D">Hideous Laughter</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGifts%5D+%5BUngiven%5D">Gifts Ungiven</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRending%5D+%5BVines%5D">Rending Vines</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSensei%5D+%5BDivining%5D+%5BTop%5D">Sensei's Divining Top</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (24)</h4>
+<ul>
+<li data-quantity="10"><span class="archive-deck-quantity">10</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D">Forest</a></li>
+<li data-quantity="7"><span class="archive-deck-quantity">7</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D">Swamp</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D">Island</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTendo%5D+%5BIce%5D+%5BBridge%5D">Tendo Ice Bridge</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOkina,%5D+%5BTemple%5D+%5Bto%5D+%5Bthe%5D+%5BGrandfathers%5D">Okina, Temple to the Grandfathers</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShizo,%5D+%5BDeath%5D+%5BStorehouse%5D">Shizo, Death's Storehouse</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (15)</h3>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKokusho,%5D+%5Bthe%5D+%5BEvening%5D+%5BStar%5D">Kokusho, the Evening Star</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNezumi%5D+%5BGraverobber%5D">Nezumi Graverobber</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRending%5D+%5BVines%5D">Rending Vines</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKodama%5D+%5Bof%5D+%5Bthe%5D+%5BNorth%5D+%5BTree%5D">Kodama of the North Tree</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKeiga,%5D+%5Bthe%5D+%5BTide%5D+%5BStar%5D">Keiga, the Tide Star</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHero%5D+%5BDemise%5D">Hero's Demise</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWear%5D+%5BAway%5D">Wear Away</a></li>
+</ul>
+</div>
+</div>
+</div>
+</section>
+
+
+
+<section class="archive-deck" data-deck id="takeshi_takagi_-_black_hand">
+<h2>Takeshi Takagi - Black Hand</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (21)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHand%5D+%5Bof%5D+%5BCruelty%5D">Hand of Cruelty</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNezumi%5D+%5BGraverobber%5D">Nezumi Graverobber</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNezumi%5D+%5BShortfang%5D">Nezumi Shortfang</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTakenuma%5D+%5BBleeder%5D">Takenuma Bleeder</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMeloku%5D+%5Bthe%5D+%5BClouded%5D+%5BMirror%5D">Meloku the Clouded Mirror</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInk-Eyes,%5D+%5BServant%5D+%5Bof%5D+%5BOni%5D">Ink-Eyes, Servant of Oni</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDistress%5D">Distress</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (3)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHero%5D+%5BDemise%5D">Hero's Demise</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (8)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUmezawa%5D+%5BJitte%5D">Umezawa's Jitte</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BManriki-Gusari%5D">Manriki-Gusari</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (24)</h4>
+<ul>
+<li data-quantity="14"><span class="archive-deck-quantity">14</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D">Swamp</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTendo%5D+%5BIce%5D+%5BBridge%5D">Tendo Ice Bridge</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWaterveil%5D+%5BCavern%5D">Waterveil Cavern</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShizo,%5D+%5BDeath%5D+%5BStorehouse%5D">Shizo, Death's Storehouse</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTomb%5D+%5Bof%5D+%5BUrami%5D">Tomb of Urami</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (15)</h3>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRaving%5D+%5BOni-Slave%5D">Raving Oni-Slave</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRazorjaw%5D+%5BOni%5D">Razorjaw Oni</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCranial%5D+%5BExtraction%5D">Cranial Extraction</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHideous%5D+%5BLaughter%5D">Hideous Laughter</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPithing%5D+%5BNeedle%5D">Pithing Needle</a></li>
+</ul>
+</div>
+</div>
+</div>
+</section>
+
+
+
+<section class="archive-deck" data-deck id="yuuki_iwahashi_-_black_hand">
+<h2>Yuuki Iwahashi - Black Hand</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (24)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHand%5D+%5Bof%5D+%5BCruelty%5D">Hand of Cruelty</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNezumi%5D+%5BGraverobber%5D">Nezumi Graverobber</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNezumi%5D+%5BShortfang%5D">Nezumi Shortfang</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkullsnatcher%5D">Skullsnatcher</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOkiba-Gang%5D+%5BShinobi%5D">Okiba-Gang Shinobi</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThroat%5D+%5BSlitter%5D">Throat Slitter</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInk-Eyes,%5D+%5BServant%5D+%5Bof%5D+%5BOni%5D">Ink-Eyes, Servant of Oni</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPatron%5D+%5Bof%5D+%5Bthe%5D+%5BNezumi%5D">Patron of the Nezumi</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (1)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCranial%5D+%5BExtraction%5D">Cranial Extraction</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (3)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSickening%5D+%5BShoal%5D">Sickening Shoal</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (8)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPithing%5D+%5BNeedle%5D">Pithing Needle</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BManriki-Gusari%5D">Manriki-Gusari</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUmezawa%5D+%5BJitte%5D">Umezawa's Jitte</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (24)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShizo,%5D+%5BDeath%5D+%5BStorehouse%5D">Shizo, Death's Storehouse</a></li>
+<li data-quantity="23"><span class="archive-deck-quantity">23</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D">Swamp</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (15)</h3>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCranial%5D+%5BExtraction%5D">Cranial Extraction</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEradicate%5D">Eradicate</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKiku%5D+%5BShadow%5D">Kiku's Shadow</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHero%5D+%5BDemise%5D">Hero's Demise</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BExile%5D+%5Binto%5D+%5BDarkness%5D">Exile into Darkness</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMarrow-Gnawer%5D">Marrow-Gnawer</a></li>
+</ul>
+</div>
+</div>
+</div>
+</section>
+
+
+
+<section class="archive-deck" data-deck id="atsushi_tanaka_-_paddletech">
+<h2>Atsushi Tanaka - Paddletech</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (13)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRyusei,%5D+%5Bthe%5D+%5BFalling%5D+%5BStar%5D">Ryusei, the Falling Star</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGodo,%5D+%5BBandit%5D+%5BWarlord%5D">Godo, Bandit Warlord</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMeloku%5D+%5Bthe%5D+%5BClouded%5D+%5BMirror%5D">Meloku the Clouded Mirror</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSakura-Tribe%5D+%5BScout%5D">Sakura-Tribe Scout</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSakura-Tribe%5D+%5BElder%5D">Sakura-Tribe Elder</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (6)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTime%5D+%5Bof%5D+%5BNeed%5D">Time of Need</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKodama%5D+%5BReach%5D">Kodama's Reach</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHinder%5D">Hinder</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (12)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTatsumasa,%5D+%5Bthe%5D+%5BDragon%5D+%5BFang%5D">Tatsumasa, the Dragon's Fang</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BManriki-Gusari%5D">Manriki-Gusari</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUmezawa%5D+%5BJitte%5D">Umezawa's Jitte</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSensei%5D+%5BDivining%5D+%5BTop%5D">Sensei's Divining Top</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHonor-Worn%5D+%5BShaku%5D">Honor-Worn Shaku</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (25)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTendo%5D+%5BIce%5D+%5BBridge%5D">Tendo Ice Bridge</a></li>
+<li data-quantity="6"><span class="archive-deck-quantity">6</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D">Island</a></li>
+<li data-quantity="11"><span class="archive-deck-quantity">11</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D">Forest</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D">Mountain</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMinamo,%5D+%5BSchool%5D+%5Bat%5D+%5BWater%5D+%5BEdge%5D">Minamo, School at Water's Edge</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOkina,%5D+%5BTemple%5D+%5Bto%5D+%5Bthe%5D+%5BGrandfathers%5D">Okina, Temple to the Grandfathers</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMiren,%5D+%5Bthe%5D+%5BMoaning%5D+%5BWell%5D">Miren, the Moaning Well</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (15)</h3>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGodo,%5D+%5BBandit%5D+%5BWarlord%5D">Godo, Bandit Warlord</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BManriki-Gusari%5D">Manriki-Gusari</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWear%5D+%5BAway%5D">Wear Away</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThreads%5D+%5Bof%5D+%5BDisloyalty%5D">Threads of Disloyalty</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMoonring%5D+%5BMirror%5D">Moonring Mirror</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHonden%5D+%5Bof%5D+%5BSeeing%5D+%5BWinds%5D">Honden of Seeing Winds</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKeiga,%5D+%5Bthe%5D+%5BTide%5D+%5BStar%5D">Keiga, the Tide Star</a></li>
+</ul>
+</div>
+</div>
+</div>
+</section>
+
+
+
+<section class="archive-deck" data-deck id="hirotomo_fukushima_-_gifts_ungiven">
+<h2>Hirotomo Fukushima - Gifts Ungiven</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (16)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSakura-Tribe%5D+%5BElder%5D">Sakura-Tribe Elder</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKagemaro,%5D+%5BFirst%5D+%5Bto%5D+%5BSuffer%5D">Kagemaro, First to Suffer</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMeloku%5D+%5Bthe%5D+%5BClouded%5D+%5BMirror%5D">Meloku the Clouded Mirror</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMyojin%5D+%5Bof%5D+%5BNight%5D+%5BReach%5D">Myojin of Night's Reach</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNezumi%5D+%5BGraverobber%5D">Nezumi Graverobber</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKokusho,%5D+%5Bthe%5D+%5BEvening%5D+%5BStar%5D">Kokusho, the Evening Star</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHana%5D+%5BKami%5D">Hana Kami</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (5)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKodama%5D+%5BReach%5D">Kodama's Reach</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCranial%5D+%5BExtraction%5D">Cranial Extraction</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (12)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSickening%5D+%5BShoal%5D">Sickening Shoal</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGifts%5D+%5BUngiven%5D">Gifts Ungiven</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeath%5D+%5BDenied%5D">Death Denied</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoulless%5D+%5BRevival%5D">Soulless Revival</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWear%5D+%5BAway%5D">Wear Away</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHideous%5D+%5BLaughter%5D">Hideous Laughter</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSensei%5D+%5BDivining%5D+%5BTop%5D">Sensei's Divining Top</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (23)</h4>
+<ul>
+<li data-quantity="9"><span class="archive-deck-quantity">9</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D">Forest</a></li>
+<li data-quantity="7"><span class="archive-deck-quantity">7</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D">Swamp</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D">Island</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTendo%5D+%5BIce%5D+%5BBridge%5D">Tendo Ice Bridge</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOkina,%5D+%5BTemple%5D+%5Bto%5D+%5Bthe%5D+%5BGrandfathers%5D">Okina, Temple to the Grandfathers</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShizo,%5D+%5BDeath%5D+%5BStorehouse%5D">Shizo, Death's Storehouse</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (15)</h3>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMeloku%5D+%5Bthe%5D+%5BClouded%5D+%5BMirror%5D">Meloku the Clouded Mirror</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNezumi%5D+%5BGraverobber%5D">Nezumi Graverobber</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWear%5D+%5BAway%5D">Wear Away</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCranial%5D+%5BExtraction%5D">Cranial Extraction</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHideous%5D+%5BLaughter%5D">Hideous Laughter</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHero%5D+%5BDemise%5D">Hero's Demise</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMark%5D+%5Bof%5D+%5Bthe%5D+%5BOni%5D">Mark of the Oni</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKodama%5D+%5Bof%5D+%5Bthe%5D+%5BNorth%5D+%5BTree%5D">Kodama of the North Tree</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHorobi%5D+%5BWhisper%5D">Horobi's Whisper</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPithing%5D+%5BNeedle%5D">Pithing Needle</a></li>
+</ul>
+</div>
+</div>
+</div>
+</section>
+
+
+
+<section class="archive-deck" data-deck id="tetsuya_hori_-_gifts_ungiven">
+<h2>Tetsuya Hori - Gifts Ungiven</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (14)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSakura-Tribe%5D+%5BElder%5D">Sakura-Tribe Elder</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHana%5D+%5BKami%5D">Hana Kami</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKodama%5D+%5Bof%5D+%5Bthe%5D+%5BNorth%5D+%5BTree%5D">Kodama of the North Tree</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKokusho,%5D+%5Bthe%5D+%5BEvening%5D+%5BStar%5D">Kokusho, the Evening Star</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKagemaro,%5D+%5BFirst%5D+%5Bto%5D+%5BSuffer%5D">Kagemaro, First to Suffer</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNezumi%5D+%5BGraverobber%5D">Nezumi Graverobber</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMeloku%5D+%5Bthe%5D+%5BClouded%5D+%5BMirror%5D">Meloku the Clouded Mirror</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (6)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKodama%5D+%5BReach%5D">Kodama's Reach</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCranial%5D+%5BExtraction%5D">Cranial Extraction</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFootsteps%5D+%5Bof%5D+%5Bthe%5D+%5BGoryo%5D">Footsteps of the Goryo</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (13)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGifts%5D+%5BUngiven%5D">Gifts Ungiven</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSickening%5D+%5BShoal%5D">Sickening Shoal</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHideous%5D+%5BLaughter%5D">Hideous Laughter</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeath%5D+%5BDenied%5D">Death Denied</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoulless%5D+%5BRevival%5D">Soulless Revival</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHorobi%5D+%5BWhisper%5D">Horobi's Whisper</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWear%5D+%5BAway%5D">Wear Away</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSensei%5D+%5BDivining%5D+%5BTop%5D">Sensei's Divining Top</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (23)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTendo%5D+%5BIce%5D+%5BBridge%5D">Tendo Ice Bridge</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOkina,%5D+%5BTemple%5D+%5Bto%5D+%5Bthe%5D+%5BGrandfathers%5D">Okina, Temple to the Grandfathers</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShizo,%5D+%5BDeath%5D+%5BStorehouse%5D">Shizo, Death's Storehouse</a></li>
+<li data-quantity="9"><span class="archive-deck-quantity">9</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D">Forest</a></li>
+<li data-quantity="7"><span class="archive-deck-quantity">7</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D">Swamp</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D">Island</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (15)</h3>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKodama%5D+%5Bof%5D+%5Bthe%5D+%5BNorth%5D+%5BTree%5D">Kodama of the North Tree</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHideous%5D+%5BLaughter%5D">Hideous Laughter</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCranial%5D+%5BExtraction%5D">Cranial Extraction</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHorobi%5D+%5BWhisper%5D">Horobi's Whisper</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWear%5D+%5BAway%5D">Wear Away</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNezumi%5D+%5BShortfang%5D">Nezumi Shortfang</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHero%5D+%5BDemise%5D">Hero's Demise</a></li>
+</ul>
+</div>
+</div>
+</div>
+</section>
+
+
+
+<section class="archive-deck" data-deck id="kazuhide_yasukawa_-_black_hand">
+<h2>Kazuhide Yasukawa - Black Hand</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (23)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNezumi%5D+%5BGraverobber%5D">Nezumi Graverobber</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHand%5D+%5Bof%5D+%5BCruelty%5D">Hand of Cruelty</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNezumi%5D+%5BShortfang%5D">Nezumi Shortfang</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThroat%5D+%5BSlitter%5D">Throat Slitter</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOkiba-Gang%5D+%5BShinobi%5D">Okiba-Gang Shinobi</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPatron%5D+%5Bof%5D+%5Bthe%5D+%5BNezumi%5D">Patron of the Nezumi</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInk-Eyes,%5D+%5BServant%5D+%5Bof%5D+%5BOni%5D">Ink-Eyes, Servant of Oni</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (3)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHero%5D+%5BDemise%5D">Hero's Demise</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSickening%5D+%5BShoal%5D">Sickening Shoal</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (10)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUmezawa%5D+%5BJitte%5D">Umezawa's Jitte</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BManriki-Gusari%5D">Manriki-Gusari</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPithing%5D+%5BNeedle%5D">Pithing Needle</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (24)</h4>
+<ul>
+<li data-quantity="23"><span class="archive-deck-quantity">23</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D">Swamp</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShizo,%5D+%5BDeath%5D+%5BStorehouse%5D">Shizo, Death's Storehouse</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (15)</h3>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPatron%5D+%5Bof%5D+%5Bthe%5D+%5BNezumi%5D">Patron of the Nezumi</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPithing%5D+%5BNeedle%5D">Pithing Needle</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKiku,%5D+%5BNight%5D+%5BFlower%5D">Kiku, Night's Flower</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHideous%5D+%5BLaughter%5D">Hideous Laughter</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHorobi%5D+%5BWhisper%5D">Horobi's Whisper</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKiku%5D+%5BShadow%5D">Kiku's Shadow</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDistress%5D">Distress</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCranial%5D+%5BExtraction%5D">Cranial Extraction</a></li>
+</ul>
+</div>
+</div>
+</div>
+</section>

@@ -144,89 +144,51 @@ Speaking of doming opponents, [Brimstone Volley](https://web.archive.org/web/201
 
 Here's the decklist once we mash it all together:
 
-#### Red-Green Werewolves
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Instant (10)
-
-4 [Incinerate](https://web.archive.org/web/20111026000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIncinerate%5D) 4 [Moonmist](https://web.archive.org/web/20111026000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMoonmist%5D) 2 [Brimstone Volley](https://web.archive.org/web/20111026000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrimstone%5D+%5BVolley%5D) 
-
-##### Enchantment (4)
-
-4 [Full Moon's Rise](https://web.archive.org/web/20111026000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFull%5D+%5BMoon%5D+%5BRise%5D) 
-
-##### Land (24)
-
-4 [Copperline Gorge](https://web.archive.org/web/20111026000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCopperline%5D+%5BGorge%5D) 4 [Rootbound Crag](https://web.archive.org/web/20111026000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRootbound%5D+%5BCrag%5D) 1 [Kessig Wolf Run](https://web.archive.org/web/20111026000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKessig%5D+%5BWolf%5D+%5BRun%5D) 8 [Mountain](https://web.archive.org/web/20111026000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 7 [Forest](https://web.archive.org/web/20111026000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 
-
-##### Other (23)
-
-4 Reckless Waif++Merciless Predator 4 Daybreak Ranger++Nightfall Predator 4 Mayor of Avabruck++Howlpack Alpha 4 Gatstaf Shepherd++Gatstaf Howler 4 Instigator Gang++Wildblood Pack 3 Kruin Outlaw++Terror of Kruin Pass 
-
-61 Cards 
-
-##### Red (6)
-
-4 [Incinerate](https://web.archive.org/web/20111026000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIncinerate%5D) 2 [Brimstone Volley](https://web.archive.org/web/20111026000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrimstone%5D+%5BVolley%5D) 
-
-##### Green (8)
-
-4 [Full Moon's Rise](https://web.archive.org/web/20111026000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFull%5D+%5BMoon%5D+%5BRise%5D) 4 [Moonmist](https://web.archive.org/web/20111026000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMoonmist%5D) 
-
-##### Colorless (47)
-
-4 [Copperline Gorge](https://web.archive.org/web/20111026000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCopperline%5D+%5BGorge%5D) 4 [Rootbound Crag](https://web.archive.org/web/20111026000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRootbound%5D+%5BCrag%5D) 1 [Kessig Wolf Run](https://web.archive.org/web/20111026000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKessig%5D+%5BWolf%5D+%5BRun%5D) 8 [Mountain](https://web.archive.org/web/20111026000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 7 [Forest](https://web.archive.org/web/20111026000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 4 Reckless Waif++Merciless Predator 4 Daybreak Ranger++Nightfall Predator 4 Mayor of Avabruck++Howlpack Alpha 4 Gatstaf Shepherd++Gatstaf Howler 4 Instigator Gang++Wildblood Pack 3 Kruin Outlaw++Terror of Kruin Pass 
-
-61 Cards 
-
-##### 2 (12)
-
-4 [Incinerate](https://web.archive.org/web/20111026000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIncinerate%5D) 4 [Full Moon's Rise](https://web.archive.org/web/20111026000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFull%5D+%5BMoon%5D+%5BRise%5D) 4 [Moonmist](https://web.archive.org/web/20111026000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMoonmist%5D) 
-
-##### 3 (2)
-
-2 [Brimstone Volley](https://web.archive.org/web/20111026000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrimstone%5D+%5BVolley%5D) 
-
-14 Cards 
-
-##### Common (48)
-
-8 [Mountain](https://web.archive.org/web/20111026000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 7 [Forest](https://web.archive.org/web/20111026000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 4 Reckless Waif++Merciless Predator 4 Daybreak Ranger++Nightfall Predator 4 Mayor of Avabruck++Howlpack Alpha 4 Gatstaf Shepherd++Gatstaf Howler 4 Instigator Gang++Wildblood Pack 3 Kruin Outlaw++Terror of Kruin Pass 4 [Incinerate](https://web.archive.org/web/20111026000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIncinerate%5D) 4 [Moonmist](https://web.archive.org/web/20111026000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMoonmist%5D) 2 [Brimstone Volley](https://web.archive.org/web/20111026000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrimstone%5D+%5BVolley%5D) 
-
-##### Uncommon (4)
-
-4 [Full Moon's Rise](https://web.archive.org/web/20111026000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFull%5D+%5BMoon%5D+%5BRise%5D) 
-
-##### Rare (5)
-
-4 [Rootbound Crag](https://web.archive.org/web/20111026000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRootbound%5D+%5BCrag%5D) 1 [Kessig Wolf Run](https://web.archive.org/web/20111026000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKessig%5D+%5BWolf%5D+%5BRun%5D) 
-
-##### Mythic (4)
-
-4 [Copperline Gorge](https://web.archive.org/web/20111026000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCopperline%5D+%5BGorge%5D) 
-
-61 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Copperline+Gorge)
-
-[Deal Another Hand](https://web.archive.org/web/20111026000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Moonmist)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Incinerate)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Full+Moon%27s+Rise)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Full+Moon%27s+Rise)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Rootbound+Crag)
-
-a:15:{i:0;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Copperline Gorge";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";}i:1;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Rootbound Crag";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";}i:2;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Kessig Wolf Run";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";}i:3;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Mountain";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"8";}i:4;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Forest";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"7";}i:5;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":0:{}s:4:"type";s:5:"Other";s:10:"deck\_count";s:1:"4";}i:6;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":0:{}s:4:"type";s:5:"Other";s:10:"deck\_count";s:1:"4";}i:7;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":0:{}s:4:"type";s:5:"Other";s:10:"deck\_count";s:1:"4";}i:8;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":0:{}s:4:"type";s:5:"Other";s:10:"deck\_count";s:1:"4";}i:9;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":0:{}s:4:"type";s:5:"Other";s:10:"deck\_count";s:1:"4";}i:10;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":0:{}s:4:"type";s:5:"Other";s:10:"deck\_count";s:1:"3";}i:11;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Incinerate";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";}i:12;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Full Moon's Rise";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"4";}i:13;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Moonmist";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";}i:14;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Brimstone Volley";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"2";}} 
+<section class="archive-deck" data-deck id="red-green_werewolves">
+<h2>Red-Green Werewolves</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (61)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Instant (10)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIncinerate%5D">Incinerate</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMoonmist%5D">Moonmist</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrimstone%5D+%5BVolley%5D">Brimstone Volley</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFull%5D+%5BMoon%5D+%5BRise%5D">Full Moon's Rise</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (24)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCopperline%5D+%5BGorge%5D">Copperline Gorge</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRootbound%5D+%5BCrag%5D">Rootbound Crag</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKessig%5D+%5BWolf%5D+%5BRun%5D">Kessig Wolf Run</a></li>
+<li data-quantity="8"><span class="archive-deck-quantity">8</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D">Mountain</a></li>
+<li data-quantity="7"><span class="archive-deck-quantity">7</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D">Forest</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Other (23)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Reckless+Waif%2B%2BMerciless+Predator">Reckless Waif++Merciless Predator</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Daybreak+Ranger%2B%2BNightfall+Predator">Daybreak Ranger++Nightfall Predator</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Mayor+of+Avabruck%2B%2BHowlpack+Alpha">Mayor of Avabruck++Howlpack Alpha</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Gatstaf+Shepherd%2B%2BGatstaf+Howler">Gatstaf Shepherd++Gatstaf Howler</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Instigator+Gang%2B%2BWildblood+Pack">Instigator Gang++Wildblood Pack</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Kruin+Outlaw%2B%2BTerror+of+Kruin+Pass">Kruin Outlaw++Terror of Kruin Pass</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
   
 

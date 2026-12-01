@@ -97,20 +97,55 @@ Today, we're going to use Arcana to show you the decklist for one of them. Behol
 
   
 
-Teeth of the Predator– the Garruk Wildspeaker Deck 
-
-Duels of the Planeswalkers Physical Deck
-
-[![View a sample hand of this deck](https://i.ormos.uk/b4/b1/b4b1cd4db83413dd60cb392a5774d1cb699cdbad1c855057956f91e70ab413bc.png)](https://web.archive.org/web/20100703115535/http://www.wizards.com/magic/samplehand.asp?x=mtg/daily/arcana/439&decknum=1) 
-
-[![Download a .dek file for use in Magic Online](https://i.ormos.uk/7d/67/7d67a37edff07800cb466fa53a1880fe4f5a9f5af21d4a85210e22956ee20ec0.png)](https://web.archive.org/web/20100429000000/http://www.wizards.com/magic/mtgdailyarcana439x1.dek?x=mtg/daily/arcana/439&decknum=1) 
-
-  
- 
-
-<table>&#10;          <tbody><tr>&#10;            <td colspan="2">&#10;              <p>Main Deck</p>&#10;              <p>60 cards&#10;									</p>&#10;            </td>&#10;            <td>&#10;          </td></tr>&#10;          <tr>&#10;            <td>24 &#10;&#10;		<a>Forest</a><br><hr>24 lands<br><br>4 &#10;&#10;		<a>Civic Wayfinder</a><br>1 &#10;&#10;		<a>Duskdale Wurm</a><br>2 &#10;&#10;		<a>Giant Spider</a><br>1 &#10;&#10;		<a>Molimo, Maro-Sorcerer</a><br>1 &#10;&#10;		<a>River Boa</a><br>1 &#10;&#10;		<a>Roughshod Mentor</a><br>3 &#10;&#10;		<a>Runeclaw Bear</a><br>2 &#10;&#10;		<a>Spined Wurm</a><br>2 &#10;&#10;		<a>Trained Armodon</a><br>1 &#10;&#10;		<a>Troll Ascetic</a><br>1 &#10;&#10;		<a>Verdant Force</a><br>1 &#10;&#10;		<a>Vigor</a><br>2 &#10;&#10;		<a>Wall of Wood</a><br><hr>22 creatures<br><br></td>&#10;            <td>2 &#10;&#10;		<a>Blanchwood Armor</a><br>3 &#10;&#10;		<a>Giant Growth</a><br>1 &#10;&#10;		<a>Howl of the Night Pack</a><br>1 &#10;&#10;		<a>Loxodon Warhammer</a><br>1 &#10;&#10;		<a>Natural Spring</a><br>2 &#10;&#10;		<a>Overrun</a><br>2 &#10;&#10;		<a>Rampant Growth</a><br>2 &#10;&#10;		<a>Wurm's Tooth</a><br><hr>14 other spells<br><br></td>&#10;            <td>&#10;              <div>&#10;                &#10;              </div>&#10;            </td>&#10;          </tr>&#10;        </tbody></table>
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&multiverseid=10100000&type=card) 
+<section class="archive-deck" data-deck>
+<h2>Teeth of the Predator– the Garruk Wildspeaker Deck</h2>
+<p class="archive-deck-subtitle">Duels of the Planeswalkers Physical Deck</p>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>24 lands</h4>
+<ul>
+<li data-quantity="24"><span class="archive-deck-quantity">24</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Forest">Forest</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>22 creatures</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Civic+Wayfinder">Civic Wayfinder</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Duskdale+Wurm">Duskdale Wurm</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Giant+Spider">Giant Spider</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Molimo%2C+Maro-Sorcerer">Molimo, Maro-Sorcerer</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=River+Boa">River Boa</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Roughshod+Mentor">Roughshod Mentor</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Runeclaw+Bear">Runeclaw Bear</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Spined+Wurm">Spined Wurm</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Trained+Armodon">Trained Armodon</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Troll+Ascetic">Troll Ascetic</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Verdant+Force">Verdant Force</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Vigor">Vigor</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Wall+of+Wood">Wall of Wood</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>14 other spells</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Blanchwood+Armor">Blanchwood Armor</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Giant+Growth">Giant Growth</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Howl+of+the+Night+Pack">Howl of the Night Pack</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Loxodon+Warhammer">Loxodon Warhammer</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Natural+Spring">Natural Spring</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Overrun">Overrun</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Rampant+Growth">Rampant Growth</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Wurm%27s+Tooth">Wurm's Tooth</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+<p><a href="http://www.wizards.com/magic/mtgdailyarcana439x1.dek?x=mtg/daily/arcana/439&amp;decknum=1">Download Magic Online deck</a></p>
+</section>
 
   
  

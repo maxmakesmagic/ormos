@@ -1862,125 +1862,626 @@ Wanna see the Bracket? Click here!
 
 Wanna see the decks they made? Click here!
 
-Artemis\_Entreri\_ (1st Place) 
+<section class="archive-deck" data-deck>
+<h2>Artemis_Entreri_ (1st Place)</h2>
+<p class="archive-deck-subtitle">Draft ZEN ZEN WWK Boosters Premier #1085735 on 04/02/2010</p>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (40)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>17 lands</h4>
+<ul>
+<li data-quantity="6"><span class="archive-deck-quantity">6</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Mountain">Mountain</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Quicksand">Quicksand</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Smoldering+Spires">Smoldering Spires</a></li>
+<li data-quantity="8"><span class="archive-deck-quantity">8</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Swamp">Swamp</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Teetering+Peaks">Teetering Peaks</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>14 creatures</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Bladetusk+Boar">Bladetusk Boar</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Blood+Seeker">Blood Seeker</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Bog+Tatters">Bog Tatters</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Grotag+Thrasher">Grotag Thrasher</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Hagra+Crocodile">Hagra Crocodile</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Highland+Berserker">Highland Berserker</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Jagwasp+Swarm">Jagwasp Swarm</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Murasa+Pyromancer">Murasa Pyromancer</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Ruinous+Minotaur">Ruinous Minotaur</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Stonework+Puma">Stonework Puma</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Tuktuk+Grunts">Tuktuk Grunts</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Vampire+Nighthawk">Vampire Nighthawk</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>9 other spells</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Burst+Lightning">Burst Lightning</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Claws+of+Valakut">Claws of Valakut</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Corrupted+Zendikon">Corrupted Zendikon</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Disfigure">Disfigure</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Hammer+of+Ruin">Hammer of Ruin</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Magma+Rift">Magma Rift</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Tomb+Hex">Tomb Hex</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Zektar+Shrine+Expedition">Zektar Shrine Expedition</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (17)</h3>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Forest">Forest</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Island">Island</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Kor+Duelist">Kor Duelist</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Lethargy+Trap">Lethargy Trap</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Mark+of+Mutiny">Mark of Mutiny</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Mold+Shambler">Mold Shambler</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Molten+Ravager">Molten Ravager</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Mountain">Mountain</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Mysteries+of+the+Deep">Mysteries of the Deep</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Nimbus+Wings">Nimbus Wings</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Plains">Plains</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Quest+for+the+Holy+Relic">Quest for the Holy Relic</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Runeflare+Trap">Runeflare Trap</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Soaring+Seacliff">Soaring Seacliff</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Tempest+Owl">Tempest Owl</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Walking+Atlas">Walking Atlas</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Whiplash+Trap">Whiplash Trap</a></li>
+</ul>
+</div>
+</div>
+</div>
+</section>
 
-Draft ZEN ZEN WWK Boosters Premier #1085735 on 04/02/2010
 
-[![View a sample hand of this deck](https://i.ormos.uk/b4/b1/b4b1cd4db83413dd60cb392a5774d1cb699cdbad1c855057956f91e70ab413bc.png)](https://web.archive.org/web/20100407000000/http://www.wizards.com/magic/samplehand.asp?x=mtg/daily/activity/423&decknum=1) 
 
-  
- 
+<section class="archive-deck" data-deck>
+<h2>MAGETAs_ (2nd Place)</h2>
+<p class="archive-deck-subtitle">Draft ZEN ZEN WWK Boosters Premier #1085735 on 04/02/2010</p>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (40)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>18 lands</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Dread+Statuary">Dread Statuary</a></li>
+<li data-quantity="8"><span class="archive-deck-quantity">8</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Forest">Forest</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Mountain">Mountain</a></li>
+<li data-quantity="7"><span class="archive-deck-quantity">7</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Plains">Plains</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Raging+Ravine">Raging Ravine</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>16 creatures</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Cliff+Threader">Cliff Threader</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Emeria+Angel">Emeria Angel</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Gnarlid+Pack">Gnarlid Pack</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Greenweaver+Druid">Greenweaver Druid</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Kitesail+Apprentice">Kitesail Apprentice</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Kor+Skyfisher">Kor Skyfisher</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Loam+Lion">Loam Lion</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Nissa%27s+Chosen">Nissa's Chosen</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Shepherd+of+the+Lost">Shepherd of the Lost</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Snapping+Creeper">Snapping Creeper</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Summit+Apes">Summit Apes</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Terra+Stomper">Terra Stomper</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Timbermaw+Larva">Timbermaw Larva</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Turntimber+Basilisk">Turntimber Basilisk</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Vastwood+Gorger">Vastwood Gorger</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>6 other spells</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Blade+of+the+Bloodchief">Blade of the Bloodchief</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Burst+Lightning">Burst Lightning</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Expedition+Map">Expedition Map</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Feral+Contest">Feral Contest</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Groundswell">Groundswell</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Luminarch+Ascension">Luminarch Ascension</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (21)</h3>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Blood+Tribute">Blood Tribute</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Carnage+Altar">Carnage Altar</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Dispel">Dispel</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Guardian+Zendikon">Guardian Zendikon</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Hagra+Diabolist">Hagra Diabolist</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Heartstabber+Mosquito">Heartstabber Mosquito</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Ior+Ruin+Expedition">Ior Ruin Expedition</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Island">Island</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Jwari+Shapeshifter">Jwari Shapeshifter</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Kabira+Crossroads">Kabira Crossroads</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Lavaball+Trap">Lavaball Trap</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Mire+Blight">Mire Blight</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Mire%27s+Toll">Mire's Toll</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Scythe+Tiger">Scythe Tiger</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Seismic+Shudder">Seismic Shudder</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Spell+Pierce">Spell Pierce</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Swamp">Swamp</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Teetering+Peaks">Teetering Peaks</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Trailblazer%27s+Boots">Trailblazer's Boots</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Zektar+Shrine+Expedition">Zektar Shrine Expedition</a></li>
+</ul>
+</div>
+</div>
+</div>
+</section>
 
-<table>&#10;          <tbody><tr>&#10;            <td>&#10;              <table>&#10;                <tbody><tr>&#10;                  <td colspan="2">&#10;                    <p>Main Deck</p>&#10;                    <p>40 cards&#10;                          </p>&#10;                  </td>&#10;                </tr>&#10;                <tr>&#10;                  <td>6 &#10;                            <a>Mountain</a><br>1 &#10;                            <a>Quicksand</a><br>1 &#10;                            <a>Smoldering Spires</a><br>8 &#10;                            <a>Swamp</a><br>1 &#10;                            <a>Teetering Peaks</a><br><hr>17 lands<br><br><br>1 &#10;                            <a>Bladetusk Boar</a><br>1 &#10;                            <a>Blood Seeker</a><br>1 &#10;                            <a>Bog Tatters</a><br>1 &#10;                            <a>Grotag Thrasher</a><br>2 &#10;                            <a>Hagra Crocodile</a><br>1 &#10;                            <a>Highland Berserker</a><br>2 &#10;                            <a>Jagwasp Swarm</a><br>1 &#10;                            <a>Murasa Pyromancer</a><br>1 &#10;                            <a>Ruinous Minotaur</a><br>1 &#10;                            <a>Stonework Puma</a><br>1 &#10;                            <a>Tuktuk Grunts</a><br>1 &#10;                            <a>Vampire Nighthawk</a><br><hr>14 creatures</td>&#10;                  <td>1 &#10;                            <a>Burst Lightning</a><br>1 &#10;                            <a>Claws of Valakut</a><br>1 &#10;                            <a>Corrupted Zendikon</a><br>1 &#10;                            <a>Disfigure</a><br>1 &#10;                            <a>Hammer of Ruin</a><br>1 &#10;                            <a>Magma Rift</a><br>2 &#10;                            <a>Tomb Hex</a><br>1 &#10;                            <a>Zektar Shrine Expedition</a><br><hr>9 other spells</td>&#10;                </tr>&#10;              </tbody></table>&#10;            </td>&#10;            <td>&#10;              <table>&#10;                <tbody><tr>&#10;                  <td>&#10;                    <p>Sideboard</p>&#10;                    <p>&#10;                  </p></td>&#10;                </tr>&#10;                <tr>&#10;                  <td>1 &#10;                            <a>Forest</a><br>1 &#10;                            <a>Island</a><br>1 &#10;                            <a>Kor Duelist</a><br>1 &#10;                            <a>Lethargy Trap</a><br>1 &#10;                            <a>Mark of Mutiny</a><br>1 &#10;                            <a>Mold Shambler</a><br>1 &#10;                            <a>Molten Ravager</a><br>1 &#10;                            <a>Mountain</a><br>1 &#10;                            <a>Mysteries of the Deep</a><br>1 &#10;                            <a>Nimbus Wings</a><br>1 &#10;                            <a>Plains</a><br>1 &#10;                            <a>Quest for the Holy Relic</a><br>1 &#10;                            <a>Runeflare Trap</a><br>1 &#10;                            <a>Soaring Seacliff</a><br>1 &#10;                            <a>Tempest Owl</a><br>1 &#10;                            <a>Walking Atlas</a><br>1 &#10;                            <a>Whiplash Trap</a><br><hr>17 sideboard cards</td>&#10;                </tr>&#10;              </tbody></table>&#10;            </td>&#10;          </tr>&#10;        </tbody></table>
 
-  
- 
 
-  
+<section class="archive-deck" data-deck>
+<h2>Crisp_Od_Lag_Error (3rd Place)</h2>
+<p class="archive-deck-subtitle">Draft ZEN ZEN WWK Boosters Premier #1085735 on 04/02/2010</p>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (40)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>18 lands</h4>
+<ul>
+<li data-quantity="8"><span class="archive-deck-quantity">8</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Island">Island</a></li>
+<li data-quantity="10"><span class="archive-deck-quantity">10</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Swamp">Swamp</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>14 creatures</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Crypt+Ripper">Crypt Ripper</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Guul+Draz+Vampire">Guul Draz Vampire</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Reckless+Scholar">Reckless Scholar</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Ruthless+Cullblade">Ruthless Cullblade</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Shoreline+Salvager">Shoreline Salvager</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Tideforce+Elemental">Tideforce Elemental</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Vampire+Lacerator">Vampire Lacerator</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>8 other spells</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Disfigure">Disfigure</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Into+the+Roil">Into the Roil</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Kitesail">Kitesail</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Mind+Sludge">Mind Sludge</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Quest+for+the+Gravelord">Quest for the Gravelord</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Tomb+Hex">Tomb Hex</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Whiplash+Trap">Whiplash Trap</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (23)</h3>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=%C3%86ther+Tradewinds">Æther Tradewinds</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Bog+Tatters">Bog Tatters</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Cosi%27s+Ravager">Cosi's Ravager</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Emeria+Angel">Emeria Angel</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Forest">Forest</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Hedron+Scrabbler">Hedron Scrabbler</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Kitesail">Kitesail</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Merfolk+Wayfinder">Merfolk Wayfinder</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Plains">Plains</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Quest+for+the+Nihil+Stone">Quest for the Nihil Stone</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Ravenous+Trap">Ravenous Trap</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Roiling+Terrain">Roiling Terrain</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Sea+Gate+Loremaster">Sea Gate Loremaster</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Sejiri+Refuge">Sejiri Refuge</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Sejiri+Steppe">Sejiri Steppe</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Spell+Pierce">Spell Pierce</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Summoner%27s+Bane">Summoner's Bane</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Tempest+Owl">Tempest Owl</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Vampire%27s+Bite">Vampire's Bite</a></li>
+</ul>
+</div>
+</div>
+</div>
+</section>
 
-MAGETAs\_ (2nd Place) 
 
-Draft ZEN ZEN WWK Boosters Premier #1085735 on 04/02/2010
 
-[![View a sample hand of this deck](https://i.ormos.uk/b4/b1/b4b1cd4db83413dd60cb392a5774d1cb699cdbad1c855057956f91e70ab413bc.png)](https://web.archive.org/web/20100407000000/http://www.wizards.com/magic/samplehand.asp?x=mtg/daily/activity/423&decknum=2) 
+<section class="archive-deck" data-deck>
+<h2>Mm_MalkiTech (4th Place)</h2>
+<p class="archive-deck-subtitle">Draft ZEN ZEN WWK Boosters Premier #1085735 on 04/02/2010</p>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (40)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>18 lands</h4>
+<ul>
+<li data-quantity="9"><span class="archive-deck-quantity">9</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Mountain">Mountain</a></li>
+<li data-quantity="9"><span class="archive-deck-quantity">9</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Plains">Plains</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>16 creatures</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Goblin+Bushwhacker">Goblin Bushwhacker</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Goblin+Ruinblaster">Goblin Ruinblaster</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Hedron+Rover">Hedron Rover</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Highland+Berserker">Highland Berserker</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Kitesail+Apprentice">Kitesail Apprentice</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Kor+Skyfisher">Kor Skyfisher</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Lightkeeper+of+Emeria">Lightkeeper of Emeria</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Marsh+Threader">Marsh Threader</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Mordant+Dragon">Mordant Dragon</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Ruin+Ghost">Ruin Ghost</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Steppe+Lynx">Steppe Lynx</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Torch+Slinger">Torch Slinger</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Warren+Instigator">Warren Instigator</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>6 other spells</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Crusher+Zendikon">Crusher Zendikon</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Explorer%27s+Scope">Explorer's Scope</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Hammer+of+Ruin">Hammer of Ruin</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Magma+Rift">Magma Rift</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Punishing+Fire">Punishing Fire</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Windborne+Charge">Windborne Charge</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (23)</h3>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Battle+Hurda">Battle Hurda</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Bazaar+Trader">Bazaar Trader</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Bold+Defense">Bold Defense</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Day+of+Judgment">Day of Judgment</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Demolish">Demolish</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Feast+of+Blood">Feast of Blood</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Goblin+War+Paint">Goblin War Paint</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Hedron+Scrabbler">Hedron Scrabbler</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Khalni+Gem">Khalni Gem</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Mountain">Mountain</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Plains">Plains</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Quest+for+Renewal">Quest for Renewal</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Rest+for+the+Weary">Rest for the Weary</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Sejiri+Steppe">Sejiri Steppe</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Shieldmate%27s+Blessing">Shieldmate's Blessing</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Shoal+Serpent">Shoal Serpent</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Slaughter+Cry">Slaughter Cry</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Swamp">Swamp</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Teetering+Peaks">Teetering Peaks</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Trapfinder%27s+Trick">Trapfinder's Trick</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Vastwood+Gorger">Vastwood Gorger</a></li>
+</ul>
+</div>
+</div>
+</div>
+</section>
 
-  
- 
 
-<table>&#10;          <tbody><tr>&#10;            <td>&#10;              <table>&#10;                <tbody><tr>&#10;                  <td colspan="2">&#10;                    <p>Main Deck</p>&#10;                    <p>40 cards&#10;                          </p>&#10;                  </td>&#10;                </tr>&#10;                <tr>&#10;                  <td>1 &#10;                            <a>Dread Statuary</a><br>8 &#10;                            <a>Forest</a><br>1 &#10;                            <a>Mountain</a><br>7 &#10;                            <a>Plains</a><br>1 &#10;                            <a>Raging Ravine</a><br><hr>18 lands<br><br><br>1 &#10;                            <a>Cliff Threader</a><br>1 &#10;                            <a>Emeria Angel</a><br>1 &#10;                            <a>Gnarlid Pack</a><br>1 &#10;                            <a>Greenweaver Druid</a><br>1 &#10;                            <a>Kitesail Apprentice</a><br>1 &#10;                            <a>Kor Skyfisher</a><br>1 &#10;                            <a>Loam Lion</a><br>1 &#10;                            <a>Nissa's Chosen</a><br>1 &#10;                            <a>Shepherd of the Lost</a><br>1 &#10;                            <a>Snapping Creeper</a><br>2 &#10;                            <a>Summit Apes</a><br>1 &#10;                            <a>Terra Stomper</a><br>1 &#10;                            <a>Timbermaw Larva</a><br>1 &#10;                            <a>Turntimber Basilisk</a><br>1 &#10;                            <a>Vastwood Gorger</a><br><hr>16 creatures</td>&#10;                  <td>1 &#10;                            <a>Blade of the Bloodchief</a><br>1 &#10;                            <a>Burst Lightning</a><br>1 &#10;                            <a>Expedition Map</a><br>1 &#10;                            <a>Feral Contest</a><br>1 &#10;                            <a>Groundswell</a><br>1 &#10;                            <a>Luminarch Ascension</a><br><hr>6 other spells</td>&#10;                </tr>&#10;              </tbody></table>&#10;            </td>&#10;            <td>&#10;              <table>&#10;                <tbody><tr>&#10;                  <td>&#10;                    <p>Sideboard</p>&#10;                    <p>&#10;                  </p></td>&#10;                </tr>&#10;                <tr>&#10;                  <td>1 &#10;                            <a>Blood Tribute</a><br>1 &#10;                            <a>Carnage Altar</a><br>1 &#10;                            <a>Dispel</a><br>1 &#10;                            <a>Guardian Zendikon</a><br>1 &#10;                            <a>Hagra Diabolist</a><br>1 &#10;                            <a>Heartstabber Mosquito</a><br>1 &#10;                            <a>Ior Ruin Expedition</a><br>1 &#10;                            <a>Island</a><br>1 &#10;                            <a>Jwari Shapeshifter</a><br>1 &#10;                            <a>Kabira Crossroads</a><br>1 &#10;                            <a>Lavaball Trap</a><br>1 &#10;                            <a>Mire Blight</a><br>1 &#10;                            <a>Mire's Toll</a><br>1 &#10;                            <a>Scythe Tiger</a><br>1 &#10;                            <a>Seismic Shudder</a><br>1 &#10;                            <a>Spell Pierce</a><br>1 &#10;                            <a>Swamp</a><br>2 &#10;                            <a>Teetering Peaks</a><br>1 &#10;                            <a>Trailblazer's Boots</a><br>1 &#10;                            <a>Zektar Shrine Expedition</a><br><hr>21 sideboard cards</td>&#10;                </tr>&#10;              </tbody></table>&#10;            </td>&#10;          </tr>&#10;        </tbody></table>
 
-  
- 
+<section class="archive-deck" data-deck>
+<h2>Turbostasis (5th Place)</h2>
+<p class="archive-deck-subtitle">Draft ZEN ZEN WWK Boosters Premier #1085735 on 04/02/2010</p>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (40)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>18 lands</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Arid+Mesa">Arid Mesa</a></li>
+<li data-quantity="6"><span class="archive-deck-quantity">6</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Forest">Forest</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Kabira+Crossroads">Kabira Crossroads</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Mountain">Mountain</a></li>
+<li data-quantity="6"><span class="archive-deck-quantity">6</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Plains">Plains</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>12 creatures</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Bladetusk+Boar">Bladetusk Boar</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Grappler+Spider">Grappler Spider</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Graypelt+Hunter">Graypelt Hunter</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Grotag+Thrasher">Grotag Thrasher</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Mold+Shambler">Mold Shambler</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Ondu+Cleric">Ondu Cleric</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Oran-Rief+Survivalist">Oran-Rief Survivalist</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Tuktuk+Grunts">Tuktuk Grunts</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Tuktuk+Scrapper">Tuktuk Scrapper</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>10 other spells</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Bestial+Menace">Bestial Menace</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Expedition+Map">Expedition Map</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Join+the+Ranks">Join the Ranks</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Narrow+Escape">Narrow Escape</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Pitfall+Trap">Pitfall Trap</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Refraction+Trap">Refraction Trap</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Windborne+Charge">Windborne Charge</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Zektar+Shrine+Expedition">Zektar Shrine Expedition</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (21)</h3>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Beast+Hunt">Beast Hunt</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Blood+Tribute">Blood Tribute</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Explorer%27s+Scope">Explorer's Scope</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Mindbreak+Trap">Mindbreak Trap</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Mire+Blight">Mire Blight</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Mountain">Mountain</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Noble+Vestige">Noble Vestige</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Piranha+Marsh">Piranha Marsh</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Razor+Boomerang">Razor Boomerang</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Relic+Crush">Relic Crush</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Rest+for+the+Weary">Rest for the Weary</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Ruin+Ghost">Ruin Ghost</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Scrib+Nibblers">Scrib Nibblers</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Seascape+Aerialist">Seascape Aerialist</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Soaring+Seacliff">Soaring Seacliff</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Spidersilk+Net">Spidersilk Net</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Swamp">Swamp</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Twitch">Twitch</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Umara+Raptor">Umara Raptor</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Vastwood+Gorger">Vastwood Gorger</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Zendikar+Farguide">Zendikar Farguide</a></li>
+</ul>
+</div>
+</div>
+</div>
+</section>
 
-  
 
-Crisp\_Od\_Lag\_Error (3rd Place) 
 
-Draft ZEN ZEN WWK Boosters Premier #1085735 on 04/02/2010
+<section class="archive-deck" data-deck>
+<h2>Heinrick_A_Payaso (6th Place)</h2>
+<p class="archive-deck-subtitle">Draft ZEN ZEN WWK Boosters Premier #1085735 on 04/02/2010</p>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (40)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>17 lands</h4>
+<ul>
+<li data-quantity="9"><span class="archive-deck-quantity">9</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Forest">Forest</a></li>
+<li data-quantity="8"><span class="archive-deck-quantity">8</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Swamp">Swamp</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>10 creatures</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Arbor+Elf">Arbor Elf</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Baloth+Woodcrasher">Baloth Woodcrasher</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Bloodhusk+Ritualist">Bloodhusk Ritualist</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Frontier+Guide">Frontier Guide</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Greenweaver+Druid">Greenweaver Druid</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Mold+Shambler">Mold Shambler</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Pilgrim%27s+Eye">Pilgrim's Eye</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Territorial+Baloth">Territorial Baloth</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Turntimber+Ranger">Turntimber Ranger</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Vampire+Nighthawk">Vampire Nighthawk</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>13 other spells</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Baloth+Cage+Trap">Baloth Cage Trap</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Blazing+Torch">Blazing Torch</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Dead+Reckoning">Dead Reckoning</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Explore">Explore</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Explorer%27s+Scope">Explorer's Scope</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Groundswell">Groundswell</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Harrow">Harrow</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Primal+Bellow">Primal Bellow</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Quest+for+the+Gravelord">Quest for the Gravelord</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Savage+Silhouette">Savage Silhouette</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Seer%27s+Sundial">Seer's Sundial</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Vastwood+Zendikon">Vastwood Zendikon</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (22)</h3>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Archive+Trap">Archive Trap</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Bala+Ged+Thief">Bala Ged Thief</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Bog+Tatters">Bog Tatters</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Claws+of+Valakut">Claws of Valakut</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Guardian+Zendikon">Guardian Zendikon</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Joraga+Bard">Joraga Bard</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Khalni+Heart+Expedition">Khalni Heart Expedition</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Landbind+Ritual">Landbind Ritual</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Mountain">Mountain</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Mysteries+of+the+Deep">Mysteries of the Deep</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Nature%27s+Claim">Nature's Claim</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Oran-Rief+Recluse">Oran-Rief Recluse</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Relic+Crush">Relic Crush</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Roiling+Terrain">Roiling Terrain</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Scythe+Tiger">Scythe Tiger</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Sunspring+Expedition">Sunspring Expedition</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Tajuru+Archer">Tajuru Archer</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Valakut%2C+the+Molten+Pinnacle">Valakut, the Molten Pinnacle</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Zendikar+Farguide">Zendikar Farguide</a></li>
+</ul>
+</div>
+</div>
+</div>
+</section>
 
-[![View a sample hand of this deck](https://i.ormos.uk/b4/b1/b4b1cd4db83413dd60cb392a5774d1cb699cdbad1c855057956f91e70ab413bc.png)](https://web.archive.org/web/20100407000000/http://www.wizards.com/magic/samplehand.asp?x=mtg/daily/activity/423&decknum=3) 
 
-  
- 
 
-<table>&#10;          <tbody><tr>&#10;            <td>&#10;              <table>&#10;                <tbody><tr>&#10;                  <td colspan="2">&#10;                    <p>Main Deck</p>&#10;                    <p>40 cards&#10;                          </p>&#10;                  </td>&#10;                </tr>&#10;                <tr>&#10;                  <td>8 &#10;                            <a>Island</a><br>10 &#10;                            <a>Swamp</a><br><hr>18 lands<br><br><br>3 &#10;                            <a>Crypt Ripper</a><br>1 &#10;                            <a>Guul Draz Vampire</a><br>3 &#10;                            <a>Reckless Scholar</a><br>1 &#10;                            <a>Ruthless Cullblade</a><br>1 &#10;                            <a>Shoreline Salvager</a><br>3 &#10;                            <a>Tideforce Elemental</a><br>2 &#10;                            <a>Vampire Lacerator</a><br><hr>14 creatures</td>&#10;                  <td>2 &#10;                            <a>Disfigure</a><br>1 &#10;                            <a>Into the Roil</a><br>1 &#10;                            <a>Kitesail</a><br>1 &#10;                            <a>Mind Sludge</a><br>1 &#10;                            <a>Quest for the Gravelord</a><br>1 &#10;                            <a>Tomb Hex</a><br>1 &#10;                            <a>Whiplash Trap</a><br><hr>8 other spells</td>&#10;                </tr>&#10;              </tbody></table>&#10;            </td>&#10;            <td>&#10;              <table>&#10;                <tbody><tr>&#10;                  <td>&#10;                    <p>Sideboard</p>&#10;                    <p>&#10;                  </p></td>&#10;                </tr>&#10;                <tr>&#10;                  <td>1 &#10;                            <a>Æther Tradewinds</a><br>1 &#10;                            <a>Bog Tatters</a><br>1 &#10;                            <a>Cosi's Ravager</a><br>1 &#10;                            <a>Emeria Angel</a><br>2 &#10;                            <a>Forest</a><br>1 &#10;                            <a>Hedron Scrabbler</a><br>2 &#10;                            <a>Kitesail</a><br>1 &#10;                            <a>Merfolk Wayfinder</a><br>2 &#10;                            <a>Plains</a><br>1 &#10;                            <a>Quest for the Nihil Stone</a><br>1 &#10;                            <a>Ravenous Trap</a><br>1 &#10;                            <a>Roiling Terrain</a><br>1 &#10;                            <a>Sea Gate Loremaster</a><br>1 &#10;                            <a>Sejiri Refuge</a><br>1 &#10;                            <a>Sejiri Steppe</a><br>2 &#10;                            <a>Spell Pierce</a><br>1 &#10;                            <a>Summoner's Bane</a><br>1 &#10;                            <a>Tempest Owl</a><br>1 &#10;                            <a>Vampire's Bite</a><br><hr>23 sideboard cards</td>&#10;                </tr>&#10;              </tbody></table>&#10;            </td>&#10;          </tr>&#10;        </tbody></table>
+<section class="archive-deck" data-deck>
+<h2>Agame (7th Place)</h2>
+<p class="archive-deck-subtitle">Draft ZEN ZEN WWK Boosters Premier #1085735 on 04/02/2010</p>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (40)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>18 lands</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Akoum+Refuge">Akoum Refuge</a></li>
+<li data-quantity="6"><span class="archive-deck-quantity">6</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Mountain">Mountain</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Smoldering+Spires">Smoldering Spires</a></li>
+<li data-quantity="10"><span class="archive-deck-quantity">10</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Swamp">Swamp</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>14 creatures</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Bala+Ged+Thief">Bala Ged Thief</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Death%27s+Shadow">Death's Shadow</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Geyser+Glider">Geyser Glider</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Goblin+Roughrider">Goblin Roughrider</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Goblin+Shortcutter">Goblin Shortcutter</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Grotag+Thrasher">Grotag Thrasher</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Heartstabber+Mosquito">Heartstabber Mosquito</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Hedron+Scrabbler">Hedron Scrabbler</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Hellfire+Mongrel">Hellfire Mongrel</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Nimana+Sell-Sword">Nimana Sell-Sword</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Plated+Geopede">Plated Geopede</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Quag+Vampires">Quag Vampires</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Surrakar+Marauder">Surrakar Marauder</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Vampire+Hexmage">Vampire Hexmage</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>8 other spells</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Adventuring+Gear">Adventuring Gear</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Corrupted+Zendikon">Corrupted Zendikon</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Crusher+Zendikon">Crusher Zendikon</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Hideous+End">Hideous End</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Smother">Smother</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Unstable+Footing">Unstable Footing</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Vampire%27s+Bite">Vampire's Bite</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (23)</h3>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Brave+the+Elements">Brave the Elements</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Brink+of+Disaster">Brink of Disaster</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Calcite+Snapper">Calcite Snapper</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Cosi%27s+Ravager">Cosi's Ravager</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Goblin+War+Paint">Goblin War Paint</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Grim+Discovery">Grim Discovery</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Island">Island</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Jwar+Isle+Refuge">Jwar Isle Refuge</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Kabira+Crossroads">Kabira Crossroads</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Mindless+Null">Mindless Null</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Mire+Blight">Mire Blight</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Mountain">Mountain</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Quest+for+Pure+Flame">Quest for Pure Flame</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Quest+for+the+Goblin+Lord">Quest for the Goblin Lord</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Roiling+Terrain">Roiling Terrain</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Swamp">Swamp</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Talus+Paladin">Talus Paladin</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Tempest+Owl">Tempest Owl</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Vastwood+Gorger">Vastwood Gorger</a></li>
+</ul>
+</div>
+</div>
+</div>
+</section>
 
-  
- 
 
-  
 
-Mm\_MalkiTech (4th Place) 
-
-Draft ZEN ZEN WWK Boosters Premier #1085735 on 04/02/2010
-
-[![View a sample hand of this deck](https://i.ormos.uk/b4/b1/b4b1cd4db83413dd60cb392a5774d1cb699cdbad1c855057956f91e70ab413bc.png)](https://web.archive.org/web/20100407000000/http://www.wizards.com/magic/samplehand.asp?x=mtg/daily/activity/423&decknum=4) 
-
-  
- 
-
-<table>&#10;          <tbody><tr>&#10;            <td>&#10;              <table>&#10;                <tbody><tr>&#10;                  <td colspan="2">&#10;                    <p>Main Deck</p>&#10;                    <p>40 cards&#10;                          </p>&#10;                  </td>&#10;                </tr>&#10;                <tr>&#10;                  <td>9 &#10;                            <a>Mountain</a><br>9 &#10;                            <a>Plains</a><br><hr>18 lands<br><br><br>1 &#10;                            <a>Goblin Bushwhacker</a><br>1 &#10;                            <a>Goblin Ruinblaster</a><br>1 &#10;                            <a>Hedron Rover</a><br>1 &#10;                            <a>Highland Berserker</a><br>1 &#10;                            <a>Kitesail Apprentice</a><br>2 &#10;                            <a>Kor Skyfisher</a><br>1 &#10;                            <a>Lightkeeper of Emeria</a><br>2 &#10;                            <a>Marsh Threader</a><br>1 &#10;                            <a>Mordant Dragon</a><br>1 &#10;                            <a>Ruin Ghost</a><br>2 &#10;                            <a>Steppe Lynx</a><br>1 &#10;                            <a>Torch Slinger</a><br>1 &#10;                            <a>Warren Instigator</a><br><hr>16 creatures</td>&#10;                  <td>1 &#10;                            <a>Crusher Zendikon</a><br>1 &#10;                            <a>Explorer's Scope</a><br>1 &#10;                            <a>Hammer of Ruin</a><br>1 &#10;                            <a>Magma Rift</a><br>1 &#10;                            <a>Punishing Fire</a><br>1 &#10;                            <a>Windborne Charge</a><br><hr>6 other spells</td>&#10;                </tr>&#10;              </tbody></table>&#10;            </td>&#10;            <td>&#10;              <table>&#10;                <tbody><tr>&#10;                  <td>&#10;                    <p>Sideboard</p>&#10;                    <p>&#10;                  </p></td>&#10;                </tr>&#10;                <tr>&#10;                  <td>1 &#10;                            <a>Battle Hurda</a><br>1 &#10;                            <a>Bazaar Trader</a><br>1 &#10;                            <a>Bold Defense</a><br>1 &#10;                            <a>Day of Judgment</a><br>1 &#10;                            <a>Demolish</a><br>1 &#10;                            <a>Feast of Blood</a><br>1 &#10;                            <a>Goblin War Paint</a><br>1 &#10;                            <a>Hedron Scrabbler</a><br>1 &#10;                            <a>Khalni Gem</a><br>1 &#10;                            <a>Mountain</a><br>2 &#10;                            <a>Plains</a><br>1 &#10;                            <a>Quest for Renewal</a><br>1 &#10;                            <a>Rest for the Weary</a><br>1 &#10;                            <a>Sejiri Steppe</a><br>1 &#10;                            <a>Shieldmate's Blessing</a><br>1 &#10;                            <a>Shoal Serpent</a><br>2 &#10;                            <a>Slaughter Cry</a><br>1 &#10;                            <a>Swamp</a><br>1 &#10;                            <a>Teetering Peaks</a><br>1 &#10;                            <a>Trapfinder's Trick</a><br>1 &#10;                            <a>Vastwood Gorger</a><br><hr>23 sideboard cards</td>&#10;                </tr>&#10;              </tbody></table>&#10;            </td>&#10;          </tr>&#10;        </tbody></table>
-
-  
- 
-
-  
-
-Turbostasis (5th Place) 
-
-Draft ZEN ZEN WWK Boosters Premier #1085735 on 04/02/2010
-
-[![View a sample hand of this deck](https://i.ormos.uk/b4/b1/b4b1cd4db83413dd60cb392a5774d1cb699cdbad1c855057956f91e70ab413bc.png)](https://web.archive.org/web/20100407000000/http://www.wizards.com/magic/samplehand.asp?x=mtg/daily/activity/423&decknum=5) 
-
-  
- 
-
-<table>&#10;          <tbody><tr>&#10;            <td>&#10;              <table>&#10;                <tbody><tr>&#10;                  <td colspan="2">&#10;                    <p>Main Deck</p>&#10;                    <p>40 cards&#10;                          </p>&#10;                  </td>&#10;                </tr>&#10;                <tr>&#10;                  <td>1 &#10;                            <a>Arid Mesa</a><br>6 &#10;                            <a>Forest</a><br>1 &#10;                            <a>Kabira Crossroads</a><br>4 &#10;                            <a>Mountain</a><br>6 &#10;                            <a>Plains</a><br><hr>18 lands<br><br><br>1 &#10;                            <a>Bladetusk Boar</a><br>1 &#10;                            <a>Grappler Spider</a><br>1 &#10;                            <a>Graypelt Hunter</a><br>1 &#10;                            <a>Grotag Thrasher</a><br>1 &#10;                            <a>Mold Shambler</a><br>2 &#10;                            <a>Ondu Cleric</a><br>2 &#10;                            <a>Oran-Rief Survivalist</a><br>2 &#10;                            <a>Tuktuk Grunts</a><br>1 &#10;                            <a>Tuktuk Scrapper</a><br><hr>12 creatures</td>&#10;                  <td>1 &#10;                            <a>Bestial Menace</a><br>1 &#10;                            <a>Expedition Map</a><br>3 &#10;                            <a>Join the Ranks</a><br>1 &#10;                            <a>Narrow Escape</a><br>1 &#10;                            <a>Pitfall Trap</a><br>1 &#10;                            <a>Refraction Trap</a><br>1 &#10;                            <a>Windborne Charge</a><br>1 &#10;                            <a>Zektar Shrine Expedition</a><br><hr>10 other spells</td>&#10;                </tr>&#10;              </tbody></table>&#10;            </td>&#10;            <td>&#10;              <table>&#10;                <tbody><tr>&#10;                  <td>&#10;                    <p>Sideboard</p>&#10;                    <p>&#10;                  </p></td>&#10;                </tr>&#10;                <tr>&#10;                  <td>1 &#10;                            <a>Beast Hunt</a><br>1 &#10;                            <a>Blood Tribute</a><br>1 &#10;                            <a>Explorer's Scope</a><br>1 &#10;                            <a>Mindbreak Trap</a><br>1 &#10;                            <a>Mire Blight</a><br>1 &#10;                            <a>Mountain</a><br>1 &#10;                            <a>Noble Vestige</a><br>1 &#10;                            <a>Piranha Marsh</a><br>1 &#10;                            <a>Razor Boomerang</a><br>1 &#10;                            <a>Relic Crush</a><br>1 &#10;                            <a>Rest for the Weary</a><br>1 &#10;                            <a>Ruin Ghost</a><br>1 &#10;                            <a>Scrib Nibblers</a><br>1 &#10;                            <a>Seascape Aerialist</a><br>1 &#10;                            <a>Soaring Seacliff</a><br>1 &#10;                            <a>Spidersilk Net</a><br>1 &#10;                            <a>Swamp</a><br>1 &#10;                            <a>Twitch</a><br>1 &#10;                            <a>Umara Raptor</a><br>1 &#10;                            <a>Vastwood Gorger</a><br>1 &#10;                            <a>Zendikar Farguide</a><br><hr>21 sideboard cards</td>&#10;                </tr>&#10;              </tbody></table>&#10;            </td>&#10;          </tr>&#10;        </tbody></table>
-
-  
- 
-
-  
-
-Heinrick\_A\_Payaso (6th Place) 
-
-Draft ZEN ZEN WWK Boosters Premier #1085735 on 04/02/2010
-
-[![View a sample hand of this deck](https://i.ormos.uk/b4/b1/b4b1cd4db83413dd60cb392a5774d1cb699cdbad1c855057956f91e70ab413bc.png)](https://web.archive.org/web/20100407000000/http://www.wizards.com/magic/samplehand.asp?x=mtg/daily/activity/423&decknum=6) 
-
-  
- 
-
-<table>&#10;          <tbody><tr>&#10;            <td>&#10;              <table>&#10;                <tbody><tr>&#10;                  <td colspan="2">&#10;                    <p>Main Deck</p>&#10;                    <p>40 cards&#10;                          </p>&#10;                  </td>&#10;                </tr>&#10;                <tr>&#10;                  <td>9 &#10;                            <a>Forest</a><br>8 &#10;                            <a>Swamp</a><br><hr>17 lands<br><br><br>1 &#10;                            <a>Arbor Elf</a><br>1 &#10;                            <a>Baloth Woodcrasher</a><br>1 &#10;                            <a>Bloodhusk Ritualist</a><br>1 &#10;                            <a>Frontier Guide</a><br>1 &#10;                            <a>Greenweaver Druid</a><br>1 &#10;                            <a>Mold Shambler</a><br>1 &#10;                            <a>Pilgrim's Eye</a><br>1 &#10;                            <a>Territorial Baloth</a><br>1 &#10;                            <a>Turntimber Ranger</a><br>1 &#10;                            <a>Vampire Nighthawk</a><br><hr>10 creatures</td>&#10;                  <td>1 &#10;                            <a>Baloth Cage Trap</a><br>1 &#10;                            <a>Blazing Torch</a><br>1 &#10;                            <a>Dead Reckoning</a><br>1 &#10;                            <a>Explore</a><br>1 &#10;                            <a>Explorer's Scope</a><br>1 &#10;                            <a>Groundswell</a><br>1 &#10;                            <a>Harrow</a><br>1 &#10;                            <a>Primal Bellow</a><br>1 &#10;                            <a>Quest for the Gravelord</a><br>1 &#10;                            <a>Savage Silhouette</a><br>1 &#10;                            <a>Seer's Sundial</a><br>2 &#10;                            <a>Vastwood Zendikon</a><br><hr>13 other spells</td>&#10;                </tr>&#10;              </tbody></table>&#10;            </td>&#10;            <td>&#10;              <table>&#10;                <tbody><tr>&#10;                  <td>&#10;                    <p>Sideboard</p>&#10;                    <p>&#10;                  </p></td>&#10;                </tr>&#10;                <tr>&#10;                  <td>1 &#10;                            <a>Archive Trap</a><br>1 &#10;                            <a>Bala Ged Thief</a><br>1 &#10;                            <a>Bog Tatters</a><br>1 &#10;                            <a>Claws of Valakut</a><br>1 &#10;                            <a>Guardian Zendikon</a><br>1 &#10;                            <a>Joraga Bard</a><br>1 &#10;                            <a>Khalni Heart Expedition</a><br>1 &#10;                            <a>Landbind Ritual</a><br>1 &#10;                            <a>Mountain</a><br>1 &#10;                            <a>Mysteries of the Deep</a><br>2 &#10;                            <a>Nature's Claim</a><br>1 &#10;                            <a>Oran-Rief Recluse</a><br>2 &#10;                            <a>Relic Crush</a><br>1 &#10;                            <a>Roiling Terrain</a><br>2 &#10;                            <a>Scythe Tiger</a><br>1 &#10;                            <a>Sunspring Expedition</a><br>1 &#10;                            <a>Tajuru Archer</a><br>1 &#10;                            <a>Valakut, the Molten Pinnacle</a><br>1 &#10;                            <a>Zendikar Farguide</a><br><hr>22 sideboard cards</td>&#10;                </tr>&#10;              </tbody></table>&#10;            </td>&#10;          </tr>&#10;        </tbody></table>
-
-  
- 
-
-  
-
-Agame (7th Place) 
-
-Draft ZEN ZEN WWK Boosters Premier #1085735 on 04/02/2010
-
-[![View a sample hand of this deck](https://i.ormos.uk/b4/b1/b4b1cd4db83413dd60cb392a5774d1cb699cdbad1c855057956f91e70ab413bc.png)](https://web.archive.org/web/20100407000000/http://www.wizards.com/magic/samplehand.asp?x=mtg/daily/activity/423&decknum=7) 
-
-  
- 
-
-<table>&#10;          <tbody><tr>&#10;            <td>&#10;              <table>&#10;                <tbody><tr>&#10;                  <td colspan="2">&#10;                    <p>Main Deck</p>&#10;                    <p>40 cards&#10;                          </p>&#10;                  </td>&#10;                </tr>&#10;                <tr>&#10;                  <td>1 &#10;                            <a>Akoum Refuge</a><br>6 &#10;                            <a>Mountain</a><br>1 &#10;                            <a>Smoldering Spires</a><br>10 &#10;                            <a>Swamp</a><br><hr>18 lands<br><br><br>1 &#10;                            <a>Bala Ged Thief</a><br>1 &#10;                            <a>Death's Shadow</a><br>1 &#10;                            <a>Geyser Glider</a><br>1 &#10;                            <a>Goblin Roughrider</a><br>1 &#10;                            <a>Goblin Shortcutter</a><br>1 &#10;                            <a>Grotag Thrasher</a><br>1 &#10;                            <a>Heartstabber Mosquito</a><br>1 &#10;                            <a>Hedron Scrabbler</a><br>1 &#10;                            <a>Hellfire Mongrel</a><br>1 &#10;                            <a>Nimana Sell-Sword</a><br>1 &#10;                            <a>Plated Geopede</a><br>1 &#10;                            <a>Quag Vampires</a><br>1 &#10;                            <a>Surrakar Marauder</a><br>1 &#10;                            <a>Vampire Hexmage</a><br><hr>14 creatures</td>&#10;                  <td>1 &#10;                            <a>Adventuring Gear</a><br>1 &#10;                            <a>Corrupted Zendikon</a><br>1 &#10;                            <a>Crusher Zendikon</a><br>2 &#10;                            <a>Hideous End</a><br>1 &#10;                            <a>Smother</a><br>1 &#10;                            <a>Unstable Footing</a><br>1 &#10;                            <a>Vampire's Bite</a><br><hr>8 other spells</td>&#10;                </tr>&#10;              </tbody></table>&#10;            </td>&#10;            <td>&#10;              <table>&#10;                <tbody><tr>&#10;                  <td>&#10;                    <p>Sideboard</p>&#10;                    <p>&#10;                  </p></td>&#10;                </tr>&#10;                <tr>&#10;                  <td>1 &#10;                            <a>Brave the Elements</a><br>1 &#10;                            <a>Brink of Disaster</a><br>1 &#10;                            <a>Calcite Snapper</a><br>1 &#10;                            <a>Cosi's Ravager</a><br>1 &#10;                            <a>Goblin War Paint</a><br>1 &#10;                            <a>Grim Discovery</a><br>1 &#10;                            <a>Island</a><br>1 &#10;                            <a>Jwar Isle Refuge</a><br>1 &#10;                            <a>Kabira Crossroads</a><br>2 &#10;                            <a>Mindless Null</a><br>2 &#10;                            <a>Mire Blight</a><br>1 &#10;                            <a>Mountain</a><br>1 &#10;                            <a>Quest for Pure Flame</a><br>1 &#10;                            <a>Quest for the Goblin Lord</a><br>1 &#10;                            <a>Roiling Terrain</a><br>3 &#10;                            <a>Swamp</a><br>1 &#10;                            <a>Talus Paladin</a><br>1 &#10;                            <a>Tempest Owl</a><br>1 &#10;                            <a>Vastwood Gorger</a><br><hr>23 sideboard cards</td>&#10;                </tr>&#10;              </tbody></table>&#10;            </td>&#10;          </tr>&#10;        </tbody></table>
-
-  
- 
-
-  
-
-tmoney846 (8th Place) 
-
-Draft ZEN ZEN WWK Boosters Premier #1085735 on 04/02/2010
-
-[![View a sample hand of this deck](https://i.ormos.uk/b4/b1/b4b1cd4db83413dd60cb392a5774d1cb699cdbad1c855057956f91e70ab413bc.png)](https://web.archive.org/web/20100407000000/http://www.wizards.com/magic/samplehand.asp?x=mtg/daily/activity/423&decknum=8) 
-
-  
- 
-
-<table>&#10;          <tbody><tr>&#10;            <td>&#10;              <table>&#10;                <tbody><tr>&#10;                  <td colspan="2">&#10;                    <p>Main Deck</p>&#10;                    <p>40 cards&#10;                          </p>&#10;                  </td>&#10;                </tr>&#10;                <tr>&#10;                  <td>9 &#10;                            <a>Island</a><br>1 &#10;                            <a>Kabira Crossroads</a><br>8 &#10;                            <a>Plains</a><br><hr>18 lands<br><br><br>1 &#10;                            <a>Apex Hawks</a><br>1 &#10;                            <a>Gomazoa</a><br>1 &#10;                            <a>Horizon Drake</a><br>2 &#10;                            <a>Kor Hookmaster</a><br>1 &#10;                            <a>Kor Outfitter</a><br>2 &#10;                            <a>Kor Sanctifiers</a><br>1 &#10;                            <a>Marsh Threader</a><br>1 &#10;                            <a>Steppe Lynx</a><br>1 &#10;                            <a>Surrakar Banisher</a><br>1 &#10;                            <a>Windrider Eel</a><br><hr>12 creatures</td>&#10;                  <td>1 &#10;                            <a>Dispel</a><br>1 &#10;                            <a>Into the Roil</a><br>1 &#10;                            <a>Iona's Judgment</a><br>1 &#10;                            <a>Mysteries of the Deep</a><br>1 &#10;                            <a>Pitfall Trap</a><br>1 &#10;                            <a>Treasure Hunt</a><br>1 &#10;                            <a>Whiplash Trap</a><br>3 &#10;                            <a>Wind Zendikon</a><br><hr>10 other spells</td>&#10;                </tr>&#10;              </tbody></table>&#10;            </td>&#10;            <td>&#10;              <table>&#10;                <tbody><tr>&#10;                  <td>&#10;                    <p>Sideboard</p>&#10;                    <p>&#10;                  </p></td>&#10;                </tr>&#10;                <tr>&#10;                  <td>1 &#10;                            <a>Bojuka Bog</a><br>1 &#10;                            <a>Cobra Trap</a><br>1 &#10;                            <a>Enclave Elite</a><br>1 &#10;                            <a>Forest</a><br>1 &#10;                            <a>Hedron Crab</a><br>2 &#10;                            <a>Ior Ruin Expedition</a><br>1 &#10;                            <a>Kor Outfitter</a><br>1 &#10;                            <a>Merfolk Wayfinder</a><br>1 &#10;                            <a>Mountain</a><br>1 &#10;                            <a>Nature's Claim</a><br>1 &#10;                            <a>Nimbus Wings</a><br>1 &#10;                            <a>Oran-Rief Recluse</a><br>1 &#10;                            <a>Pillarfield Ox</a><br>1 &#10;                            <a>Plains</a><br>1 &#10;                            <a>Reckless Scholar</a><br>1 &#10;                            <a>Savage Silhouette</a><br>1 &#10;                            <a>Scrib Nibblers</a><br>1 &#10;                            <a>Slaughter Cry</a><br>1 &#10;                            <a>Spire Barrage</a><br>1 &#10;                            <a>Tanglesap</a><br>1 &#10;                            <a>Timbermaw Larva</a><br>1 &#10;                            <a>Trapmaker's Snare</a><br><hr>23 sideboard cards</td>&#10;                </tr>&#10;              </tbody></table>&#10;            </td>&#10;          </tr>&#10;        </tbody></table>
+<section class="archive-deck" data-deck>
+<h2>tmoney846 (8th Place)</h2>
+<p class="archive-deck-subtitle">Draft ZEN ZEN WWK Boosters Premier #1085735 on 04/02/2010</p>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (40)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>18 lands</h4>
+<ul>
+<li data-quantity="9"><span class="archive-deck-quantity">9</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Island">Island</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Kabira+Crossroads">Kabira Crossroads</a></li>
+<li data-quantity="8"><span class="archive-deck-quantity">8</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Plains">Plains</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>12 creatures</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Apex+Hawks">Apex Hawks</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Gomazoa">Gomazoa</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Horizon+Drake">Horizon Drake</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Kor+Hookmaster">Kor Hookmaster</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Kor+Outfitter">Kor Outfitter</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Kor+Sanctifiers">Kor Sanctifiers</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Marsh+Threader">Marsh Threader</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Steppe+Lynx">Steppe Lynx</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Surrakar+Banisher">Surrakar Banisher</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Windrider+Eel">Windrider Eel</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>10 other spells</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Dispel">Dispel</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Into+the+Roil">Into the Roil</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Iona%27s+Judgment">Iona's Judgment</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Mysteries+of+the+Deep">Mysteries of the Deep</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Pitfall+Trap">Pitfall Trap</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Treasure+Hunt">Treasure Hunt</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Whiplash+Trap">Whiplash Trap</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Wind+Zendikon">Wind Zendikon</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (23)</h3>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Bojuka+Bog">Bojuka Bog</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Cobra+Trap">Cobra Trap</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Enclave+Elite">Enclave Elite</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Forest">Forest</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Hedron+Crab">Hedron Crab</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Ior+Ruin+Expedition">Ior Ruin Expedition</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Kor+Outfitter">Kor Outfitter</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Merfolk+Wayfinder">Merfolk Wayfinder</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Mountain">Mountain</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Nature%27s+Claim">Nature's Claim</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Nimbus+Wings">Nimbus Wings</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Oran-Rief+Recluse">Oran-Rief Recluse</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Pillarfield+Ox">Pillarfield Ox</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Plains">Plains</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Reckless+Scholar">Reckless Scholar</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Savage+Silhouette">Savage Silhouette</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Scrib+Nibblers">Scrib Nibblers</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Slaughter+Cry">Slaughter Cry</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Spire+Barrage">Spire Barrage</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Tanglesap">Tanglesap</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Timbermaw+Larva">Timbermaw Larva</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Trapmaker%27s+Snare">Trapmaker's Snare</a></li>
+</ul>
+</div>
+</div>
+</div>
+</section>

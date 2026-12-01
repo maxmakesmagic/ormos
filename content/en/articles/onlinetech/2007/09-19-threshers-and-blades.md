@@ -145,101 +145,57 @@ And then at some point it struck me. Wasn't there a card once that was very good
 
  
 
-#### Dakkon Blackblade
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (8)
-
-4 [Dimir House Guard](https://web.archive.org/web/20070919000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDimir%5D+%5BHouse%5D+%5BGuard%5D) 4 [Simian Spirit Guide](https://web.archive.org/web/20070919000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSimian%5D+%5BSpirit%5D+%5BGuide%5D) 
-
-##### Sorcery (12)
-
-4 [Infernal Tutor](https://web.archive.org/web/20070919000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInfernal%5D+%5BTutor%5D) 4 [Inner Fire](https://web.archive.org/web/20070919000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInner%5D+%5BFire%5D) 4 [Rite of Flame](https://web.archive.org/web/20070919000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRite%5D+%5Bof%5D+%5BFlame%5D) 
-
-##### Instant (24)
-
-4 [Cabal Ritual](https://web.archive.org/web/20070919000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCabal%5D+%5BRitual%5D) 4 [Dark Ritual](https://web.archive.org/web/20070919000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDark%5D+%5BRitual%5D) 4 [Desperate Ritual](https://web.archive.org/web/20070919000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDesperate%5D+%5BRitual%5D) 4 [Seething Song](https://web.archive.org/web/20070919000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeething%5D+%5BSong%5D) 4 [Spoils of the Vault](https://web.archive.org/web/20070919000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpoils%5D+%5Bof%5D+%5Bthe%5D+%5BVault%5D) 4 [Vampiric Tutor](https://web.archive.org/web/20070919000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVampiric%5D+%5BTutor%5D) 
-
-##### Artifact (16)
-
-4 [Chromatic Star](https://web.archive.org/web/20070919000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChromatic%5D+%5BStar%5D) 4 [Chrome Mox](https://web.archive.org/web/20070919000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChrome%5D+%5BMox%5D) 4 [Goblin Charbelcher](https://web.archive.org/web/20070919000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BCharbelcher%5D) 4 [Lion's Eye Diamond](https://web.archive.org/web/20070919000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLion%5D+%5BEye%5D+%5BDiamond%5D) 
-
-##### Other (1)
-
-1 Avatar - Dakkon Blackblade 
-
-61 Cards 
-
-##### Black (24)
-
-4 [Dimir House Guard](https://web.archive.org/web/20070919000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDimir%5D+%5BHouse%5D+%5BGuard%5D) 4 [Cabal Ritual](https://web.archive.org/web/20070919000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCabal%5D+%5BRitual%5D) 4 [Dark Ritual](https://web.archive.org/web/20070919000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDark%5D+%5BRitual%5D) 4 [Infernal Tutor](https://web.archive.org/web/20070919000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInfernal%5D+%5BTutor%5D) 4 [Spoils of the Vault](https://web.archive.org/web/20070919000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpoils%5D+%5Bof%5D+%5Bthe%5D+%5BVault%5D) 4 [Vampiric Tutor](https://web.archive.org/web/20070919000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVampiric%5D+%5BTutor%5D) 
-
-##### Red (20)
-
-4 [Simian Spirit Guide](https://web.archive.org/web/20070919000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSimian%5D+%5BSpirit%5D+%5BGuide%5D) 4 [Desperate Ritual](https://web.archive.org/web/20070919000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDesperate%5D+%5BRitual%5D) 4 [Inner Fire](https://web.archive.org/web/20070919000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInner%5D+%5BFire%5D) 4 [Seething Song](https://web.archive.org/web/20070919000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeething%5D+%5BSong%5D) 4 [Rite of Flame](https://web.archive.org/web/20070919000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRite%5D+%5Bof%5D+%5BFlame%5D) 
-
-##### Colorless (17)
-
-1 Avatar - Dakkon Blackblade 4 [Chromatic Star](https://web.archive.org/web/20070919000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChromatic%5D+%5BStar%5D) 4 [Chrome Mox](https://web.archive.org/web/20070919000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChrome%5D+%5BMox%5D) 4 [Goblin Charbelcher](https://web.archive.org/web/20070919000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BCharbelcher%5D) 4 [Lion's Eye Diamond](https://web.archive.org/web/20070919000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLion%5D+%5BEye%5D+%5BDiamond%5D) 
-
-61 Cards 
-
-##### 1 (20)
-
-4 [Chromatic Star](https://web.archive.org/web/20070919000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChromatic%5D+%5BStar%5D) 4 [Dark Ritual](https://web.archive.org/web/20070919000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDark%5D+%5BRitual%5D) 4 [Spoils of the Vault](https://web.archive.org/web/20070919000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpoils%5D+%5Bof%5D+%5Bthe%5D+%5BVault%5D) 4 [Vampiric Tutor](https://web.archive.org/web/20070919000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVampiric%5D+%5BTutor%5D) 4 [Rite of Flame](https://web.archive.org/web/20070919000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRite%5D+%5Bof%5D+%5BFlame%5D) 
-
-##### 2 (12)
-
-4 [Cabal Ritual](https://web.archive.org/web/20070919000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCabal%5D+%5BRitual%5D) 4 [Desperate Ritual](https://web.archive.org/web/20070919000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDesperate%5D+%5BRitual%5D) 4 [Infernal Tutor](https://web.archive.org/web/20070919000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInfernal%5D+%5BTutor%5D) 
-
-##### 3 (8)
-
-4 [Simian Spirit Guide](https://web.archive.org/web/20070919000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSimian%5D+%5BSpirit%5D+%5BGuide%5D) 4 [Seething Song](https://web.archive.org/web/20070919000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeething%5D+%5BSong%5D) 
-
-##### 4 (12)
-
-4 [Dimir House Guard](https://web.archive.org/web/20070919000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDimir%5D+%5BHouse%5D+%5BGuard%5D) 4 [Goblin Charbelcher](https://web.archive.org/web/20070919000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BCharbelcher%5D) 4 [Inner Fire](https://web.archive.org/web/20070919000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInner%5D+%5BFire%5D) 
-
-52 Cards 
-
-##### Common (25)
-
-4 [Dimir House Guard](https://web.archive.org/web/20070919000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDimir%5D+%5BHouse%5D+%5BGuard%5D) 4 [Simian Spirit Guide](https://web.archive.org/web/20070919000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSimian%5D+%5BSpirit%5D+%5BGuide%5D) 1 Avatar - Dakkon Blackblade 4 [Chromatic Star](https://web.archive.org/web/20070919000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChromatic%5D+%5BStar%5D) 4 [Inner Fire](https://web.archive.org/web/20070919000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInner%5D+%5BFire%5D) 4 [Seething Song](https://web.archive.org/web/20070919000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeething%5D+%5BSong%5D) 4 [Rite of Flame](https://web.archive.org/web/20070919000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRite%5D+%5Bof%5D+%5BFlame%5D) 
-
-##### Uncommon (8)
-
-4 [Cabal Ritual](https://web.archive.org/web/20070919000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCabal%5D+%5BRitual%5D) 4 [Desperate Ritual](https://web.archive.org/web/20070919000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDesperate%5D+%5BRitual%5D) 
-
-##### Rare (20)
-
-4 [Chrome Mox](https://web.archive.org/web/20070919000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChrome%5D+%5BMox%5D) 4 [Dark Ritual](https://web.archive.org/web/20070919000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDark%5D+%5BRitual%5D) 4 [Goblin Charbelcher](https://web.archive.org/web/20070919000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BCharbelcher%5D) 4 [Infernal Tutor](https://web.archive.org/web/20070919000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInfernal%5D+%5BTutor%5D) 4 [Spoils of the Vault](https://web.archive.org/web/20070919000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpoils%5D+%5Bof%5D+%5Bthe%5D+%5BVault%5D) 
-
-##### Mythic (8)
-
-4 [Lion's Eye Diamond](https://web.archive.org/web/20070919000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLion%5D+%5BEye%5D+%5BDiamond%5D) 4 [Vampiric Tutor](https://web.archive.org/web/20070919000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVampiric%5D+%5BTutor%5D) 
-
-61 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Dimir+House+Guard)
-
-[Deal Another Hand](https://web.archive.org/web/20070919000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Dark+Ritual)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Vampiric+Tutor)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Dimir+House+Guard)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Goblin+Charbelcher)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Seething+Song)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Cabal+Ritual)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Infernal+Tutor)
-
-a:16:{i:0;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Dimir House Guard";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Simian Spirit Guide";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:5:"Other";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";N;s:22:"field\_card\_image\_front";N;}}i:3;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Chromatic Star";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Chrome Mox";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Cabal Ritual";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Dark Ritual";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Desperate Ritual";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Goblin Charbelcher";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Infernal Tutor";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Inner Fire";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Lion's Eye Diamond";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Seething Song";s:22:"field\_card\_image\_front";a:0:{}}}i:13;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Spoils of the Vault";s:22:"field\_card\_image\_front";a:0:{}}}i:14;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Vampiric Tutor";s:22:"field\_card\_image\_front";a:0:{}}}i:15;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Rite of Flame";s:22:"field\_card\_image\_front";a:0:{}}}} 
+<section class="archive-deck" data-deck id="dakkon_blackblade">
+<h2>Dakkon Blackblade</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (61)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (8)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDimir%5D+%5BHouse%5D+%5BGuard%5D">Dimir House Guard</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSimian%5D+%5BSpirit%5D+%5BGuide%5D">Simian Spirit Guide</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (12)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInfernal%5D+%5BTutor%5D">Infernal Tutor</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInner%5D+%5BFire%5D">Inner Fire</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRite%5D+%5Bof%5D+%5BFlame%5D">Rite of Flame</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (24)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCabal%5D+%5BRitual%5D">Cabal Ritual</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDark%5D+%5BRitual%5D">Dark Ritual</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDesperate%5D+%5BRitual%5D">Desperate Ritual</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeething%5D+%5BSong%5D">Seething Song</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpoils%5D+%5Bof%5D+%5Bthe%5D+%5BVault%5D">Spoils of the Vault</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVampiric%5D+%5BTutor%5D">Vampiric Tutor</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (16)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChromatic%5D+%5BStar%5D">Chromatic Star</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChrome%5D+%5BMox%5D">Chrome Mox</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BCharbelcher%5D">Goblin Charbelcher</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLion%5D+%5BEye%5D+%5BDiamond%5D">Lion's Eye Diamond</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Other (1)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Avatar+-+Dakkon+Blackblade">Avatar - Dakkon Blackblade</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 ### Fond Farewells
 

@@ -125,102 +125,63 @@ Apparently so! The deck below went just 2-2 at a Standard Showdown, but man thos
 
 This just shows you that you can play whatever you want. Sure this player went 2-2, but I guarantee they were cackling with every destroyed land. You do you, land destruction person. The Standard Showdown is a pretty good spot for that.
 
-#### Red-Green Land Destruction
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (14)
-
-4 [Deathcap Cultivator](https://web.archive.org/web/20161209000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeathcap%5D+%5BCultivator%5D) 4 [Servant of the Conduit](https://web.archive.org/web/20161209000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BServant%5D+%5Bof%5D+%5Bthe%5D+%5BConduit%5D) 2 [Ulvenwald Captive](https://web.archive.org/web/20161209000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUlvenwald%5D+%5BCaptive%5D) 4 [World Breaker](https://web.archive.org/web/20161209000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWorld%5D+%5BBreaker%5D) 
-
-##### Sorcery (14)
-
-3 [Creeping Mold](https://web.archive.org/web/20161209000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCreeping%5D+%5BMold%5D) 1 [Reclaiming Vines](https://web.archive.org/web/20161209000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReclaiming%5D+%5BVines%5D) 4 [Demolish](https://web.archive.org/web/20161209000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDemolish%5D) 4 [Structural Distortion](https://web.archive.org/web/20161209000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStructural%5D+%5BDistortion%5D) 2 [Crumble to Dust](https://web.archive.org/web/20161209000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrumble%5D+%5Bto%5D+%5BDust%5D) 
-
-##### Instant (8)
-
-4 [Kozilek's Return](https://web.archive.org/web/20161209000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKozilek%5D+%5BReturn%5D) 4 [Volcanic Upheaval](https://web.archive.org/web/20161209000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVolcanic%5D+%5BUpheaval%5D) 
-
-##### Land (24)
-
-4 [Aether Hub](https://web.archive.org/web/20161209000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAether%5D+%5BHub%5D) 4 [Cinder Glade](https://web.archive.org/web/20161209000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCinder%5D+%5BGlade%5D) 4 [Game Trail](https://web.archive.org/web/20161209000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGame%5D+%5BTrail%5D) 4 [Forest](https://web.archive.org/web/20161209000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 4 [Mountain](https://web.archive.org/web/20161209000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 4 [Sanctum of Ugin](https://web.archive.org/web/20161209000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSanctum%5D+%5Bof%5D+%5BUgin%5D) 
-
-60 Cards 
-
-##### Sideboard (15)
-
-2 [Crumble to Dust](https://web.archive.org/web/20161209000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrumble%5D+%5Bto%5D+%5BDust%5D) 4 [Harnessed Lightning](https://web.archive.org/web/20161209000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHarnessed%5D+%5BLightning%5D) 2 [Tears of Valakut](https://web.archive.org/web/20161209000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTears%5D+%5Bof%5D+%5BValakut%5D) 4 [Chandra, Torch of Defiance](https://web.archive.org/web/20161209000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChandra,%5D+%5BTorch%5D+%5Bof%5D+%5BDefiance%5D) 1 [Nissa, Vital Force](https://web.archive.org/web/20161209000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNissa,%5D+%5BVital%5D+%5BForce%5D) 2 [Verdurous Gearhulk](https://web.archive.org/web/20161209000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVerdurous%5D+%5BGearhulk%5D) 
-
-##### Red (22)
-
-4 [Demolish](https://web.archive.org/web/20161209000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDemolish%5D) 4 [Structural Distortion](https://web.archive.org/web/20161209000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStructural%5D+%5BDistortion%5D) 4 [Volcanic Upheaval](https://web.archive.org/web/20161209000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVolcanic%5D+%5BUpheaval%5D) 4 [Harnessed Lightning](https://web.archive.org/web/20161209000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHarnessed%5D+%5BLightning%5D) 2 [Tears of Valakut](https://web.archive.org/web/20161209000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTears%5D+%5Bof%5D+%5BValakut%5D) 4 [Chandra, Torch of Defiance](https://web.archive.org/web/20161209000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChandra,%5D+%5BTorch%5D+%5Bof%5D+%5BDefiance%5D) 
-
-##### Green (17)
-
-4 [Deathcap Cultivator](https://web.archive.org/web/20161209000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeathcap%5D+%5BCultivator%5D) 4 [Servant of the Conduit](https://web.archive.org/web/20161209000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BServant%5D+%5Bof%5D+%5Bthe%5D+%5BConduit%5D) 2 [Ulvenwald Captive](https://web.archive.org/web/20161209000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUlvenwald%5D+%5BCaptive%5D) 3 [Creeping Mold](https://web.archive.org/web/20161209000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCreeping%5D+%5BMold%5D) 1 [Reclaiming Vines](https://web.archive.org/web/20161209000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReclaiming%5D+%5BVines%5D) 1 [Nissa, Vital Force](https://web.archive.org/web/20161209000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNissa,%5D+%5BVital%5D+%5BForce%5D) 2 [Verdurous Gearhulk](https://web.archive.org/web/20161209000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVerdurous%5D+%5BGearhulk%5D) 
-
-##### Colorless (36)
-
-4 [World Breaker](https://web.archive.org/web/20161209000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWorld%5D+%5BBreaker%5D) 4 [Kozilek's Return](https://web.archive.org/web/20161209000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKozilek%5D+%5BReturn%5D) 4 [Crumble to Dust](https://web.archive.org/web/20161209000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrumble%5D+%5Bto%5D+%5BDust%5D) 4 [Aether Hub](https://web.archive.org/web/20161209000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAether%5D+%5BHub%5D) 4 [Cinder Glade](https://web.archive.org/web/20161209000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCinder%5D+%5BGlade%5D) 4 [Game Trail](https://web.archive.org/web/20161209000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGame%5D+%5BTrail%5D) 4 [Forest](https://web.archive.org/web/20161209000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 4 [Mountain](https://web.archive.org/web/20161209000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 4 [Sanctum of Ugin](https://web.archive.org/web/20161209000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSanctum%5D+%5Bof%5D+%5BUgin%5D) 
-
-75 Cards 
-
-##### 2 (16)
-
-4 [Deathcap Cultivator](https://web.archive.org/web/20161209000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeathcap%5D+%5BCultivator%5D) 4 [Servant of the Conduit](https://web.archive.org/web/20161209000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BServant%5D+%5Bof%5D+%5Bthe%5D+%5BConduit%5D) 2 [Ulvenwald Captive](https://web.archive.org/web/20161209000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUlvenwald%5D+%5BCaptive%5D) 4 [Harnessed Lightning](https://web.archive.org/web/20161209000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHarnessed%5D+%5BLightning%5D) 2 [Tears of Valakut](https://web.archive.org/web/20161209000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTears%5D+%5Bof%5D+%5BValakut%5D) 
-
-##### 3 (4)
-
-4 [Kozilek's Return](https://web.archive.org/web/20161209000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKozilek%5D+%5BReturn%5D) 
-
-##### 4 (24)
-
-3 [Creeping Mold](https://web.archive.org/web/20161209000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCreeping%5D+%5BMold%5D) 1 [Reclaiming Vines](https://web.archive.org/web/20161209000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReclaiming%5D+%5BVines%5D) 4 [Demolish](https://web.archive.org/web/20161209000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDemolish%5D) 4 [Structural Distortion](https://web.archive.org/web/20161209000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStructural%5D+%5BDistortion%5D) 4 [Volcanic Upheaval](https://web.archive.org/web/20161209000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVolcanic%5D+%5BUpheaval%5D) 4 [Crumble to Dust](https://web.archive.org/web/20161209000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrumble%5D+%5Bto%5D+%5BDust%5D) 4 [Chandra, Torch of Defiance](https://web.archive.org/web/20161209000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChandra,%5D+%5BTorch%5D+%5Bof%5D+%5BDefiance%5D) 
-
-##### 5 (3)
-
-1 [Nissa, Vital Force](https://web.archive.org/web/20161209000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNissa,%5D+%5BVital%5D+%5BForce%5D) 2 [Verdurous Gearhulk](https://web.archive.org/web/20161209000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVerdurous%5D+%5BGearhulk%5D) 
-
-##### 7 (4)
-
-4 [World Breaker](https://web.archive.org/web/20161209000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWorld%5D+%5BBreaker%5D) 
-
-51 Cards 
-
-##### Common (23)
-
-2 [Ulvenwald Captive](https://web.archive.org/web/20161209000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUlvenwald%5D+%5BCaptive%5D) 1 [Reclaiming Vines](https://web.archive.org/web/20161209000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReclaiming%5D+%5BVines%5D) 4 [Demolish](https://web.archive.org/web/20161209000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDemolish%5D) 4 [Structural Distortion](https://web.archive.org/web/20161209000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStructural%5D+%5BDistortion%5D) 4 [Volcanic Upheaval](https://web.archive.org/web/20161209000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVolcanic%5D+%5BUpheaval%5D) 4 [Forest](https://web.archive.org/web/20161209000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 4 [Mountain](https://web.archive.org/web/20161209000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 
-
-##### Uncommon (21)
-
-4 [Servant of the Conduit](https://web.archive.org/web/20161209000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BServant%5D+%5Bof%5D+%5Bthe%5D+%5BConduit%5D) 3 [Creeping Mold](https://web.archive.org/web/20161209000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCreeping%5D+%5BMold%5D) 4 [Crumble to Dust](https://web.archive.org/web/20161209000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrumble%5D+%5Bto%5D+%5BDust%5D) 4 [Aether Hub](https://web.archive.org/web/20161209000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAether%5D+%5BHub%5D) 4 [Harnessed Lightning](https://web.archive.org/web/20161209000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHarnessed%5D+%5BLightning%5D) 2 [Tears of Valakut](https://web.archive.org/web/20161209000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTears%5D+%5Bof%5D+%5BValakut%5D) 
-
-##### Rare (16)
-
-4 [Deathcap Cultivator](https://web.archive.org/web/20161209000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeathcap%5D+%5BCultivator%5D) 4 [Cinder Glade](https://web.archive.org/web/20161209000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCinder%5D+%5BGlade%5D) 4 [Game Trail](https://web.archive.org/web/20161209000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGame%5D+%5BTrail%5D) 4 [Sanctum of Ugin](https://web.archive.org/web/20161209000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSanctum%5D+%5Bof%5D+%5BUgin%5D) 
-
-##### Mythic (15)
-
-4 [World Breaker](https://web.archive.org/web/20161209000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWorld%5D+%5BBreaker%5D) 4 [Kozilek's Return](https://web.archive.org/web/20161209000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKozilek%5D+%5BReturn%5D) 4 [Chandra, Torch of Defiance](https://web.archive.org/web/20161209000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChandra,%5D+%5BTorch%5D+%5Bof%5D+%5BDefiance%5D) 1 [Nissa, Vital Force](https://web.archive.org/web/20161209000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNissa,%5D+%5BVital%5D+%5BForce%5D) 2 [Verdurous Gearhulk](https://web.archive.org/web/20161209000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVerdurous%5D+%5BGearhulk%5D) 
-
-75 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Deathcap+Cultivator)
-
-[Deal Another Hand](https://web.archive.org/web/20161209000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Sanctum+of+Ugin)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Crumble+to+Dust)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=World+Breaker)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Deathcap+Cultivator)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Demolish)
-
-a:22:{i:0;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Deathcap Cultivator";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:22:"Servant of the Conduit";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Ulvenwald Captive";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"World Breaker";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Kozilek's Return";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Creeping Mold";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Reclaiming Vines";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Demolish";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:21:"Structural Distortion";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Volcanic Upheaval";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Crumble to Dust";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Aether Hub";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Cinder Glade";s:22:"field\_card\_image\_front";a:0:{}}}i:13;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Game Trail";s:22:"field\_card\_image\_front";a:0:{}}}i:14;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Forest";s:22:"field\_card\_image\_front";a:0:{}}}i:15;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Mountain";s:22:"field\_card\_image\_front";a:0:{}}}i:16;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Sanctum of Ugin";s:22:"field\_card\_image\_front";a:0:{}}}i:17;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Harnessed Lightning";s:22:"field\_card\_image\_front";a:0:{}}}i:18;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Tears of Valakut";s:22:"field\_card\_image\_front";a:0:{}}}i:19;O:8:"stdClass":3:{s:4:"type";s:12:"planeswalker";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:26:"Chandra, Torch of Defiance";s:22:"field\_card\_image\_front";a:0:{}}}i:20;O:8:"stdClass":3:{s:4:"type";s:12:"planeswalker";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Nissa, Vital Force";s:22:"field\_card\_image\_front";a:0:{}}}i:21;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Verdurous Gearhulk";s:22:"field\_card\_image\_front";a:0:{}}}}
+<section class="archive-deck" data-deck id="red-green_land_destruction">
+<h2>Red-Green Land Destruction</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (14)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeathcap%5D+%5BCultivator%5D">Deathcap Cultivator</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BServant%5D+%5Bof%5D+%5Bthe%5D+%5BConduit%5D">Servant of the Conduit</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUlvenwald%5D+%5BCaptive%5D">Ulvenwald Captive</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWorld%5D+%5BBreaker%5D">World Breaker</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (14)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCreeping%5D+%5BMold%5D">Creeping Mold</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReclaiming%5D+%5BVines%5D">Reclaiming Vines</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDemolish%5D">Demolish</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStructural%5D+%5BDistortion%5D">Structural Distortion</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrumble%5D+%5Bto%5D+%5BDust%5D">Crumble to Dust</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (8)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKozilek%5D+%5BReturn%5D">Kozilek's Return</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVolcanic%5D+%5BUpheaval%5D">Volcanic Upheaval</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (24)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAether%5D+%5BHub%5D">Aether Hub</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCinder%5D+%5BGlade%5D">Cinder Glade</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGame%5D+%5BTrail%5D">Game Trail</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D">Forest</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D">Mountain</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSanctum%5D+%5Bof%5D+%5BUgin%5D">Sanctum of Ugin</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (15)</h3>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrumble%5D+%5Bto%5D+%5BDust%5D">Crumble to Dust</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHarnessed%5D+%5BLightning%5D">Harnessed Lightning</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTears%5D+%5Bof%5D+%5BValakut%5D">Tears of Valakut</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChandra,%5D+%5BTorch%5D+%5Bof%5D+%5BDefiance%5D">Chandra, Torch of Defiance</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNissa,%5D+%5BVital%5D+%5BForce%5D">Nissa, Vital Force</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVerdurous%5D+%5BGearhulk%5D">Verdurous Gearhulk</a></li>
+</ul>
+</div>
+</div>
+</div>
+</section>

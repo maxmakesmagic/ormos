@@ -147,20 +147,63 @@ Your sideboard can take your deck in different directions. Playing against a con
 
 You can also evolve the main deck in a variety of ways. If you max out with four copies of Grand Architect and add some bombs like Wurmcoil Engine and Mindslaver (and maybe a Treasure Mage or two to go find them!), you could be plopping giant monsters onto the battlefield as early as turn three. Alternatively, if you prefer a more swarming approach to combat, additional copies of Lord of the Unreal and Phantasmal Image can overwhelm your opponent with wave after wave of Illusions, while cards like Frost Titan stand by and mop up whatever's left.
 
-Illusionary Might 
-
-Magic 2012 Event Deck
-
-[![View a sample hand of this deck](https://i.ormos.uk/b4/b1/b4b1cd4db83413dd60cb392a5774d1cb699cdbad1c855057956f91e70ab413bc.png)](https://web.archive.org/web/20110930034440/http://www.wizards.com/magic/samplehand.asp?x=mtg/daily/arcana/766&decknum=1) 
-
-[![Download a .dek file for use in Magic Online](https://i.ormos.uk/7d/67/7d67a37edff07800cb466fa53a1880fe4f5a9f5af21d4a85210e22956ee20ec0.png)](https://web.archive.org/web/20110801000000/http://www.wizards.com/magic/mtgdailyarcana766x1.dek?x=mtg/daily/arcana/766&decknum=1) 
-
-  
- 
-
-<table>&#10;          <tbody><tr>&#10;            <td colspan="2">&#10;              <p>Main Deck</p>&#10;              <p>60 cards&#10;									</p>&#10;            </td>&#10;            <td>&#10;          </td></tr>&#10;          <tr>&#10;            <td>1 &#10;&#10;		<a>Glacial Fortress</a><br>4 &#10;&#10;		<a>Glimmerpost</a><br>19 &#10;&#10;		<a>Island</a><br><hr>24 lands<br><br>4 &#10;&#10;		<a>Æther Adept</a><br>2 &#10;&#10;		<a>Grand Architect</a><br>1 &#10;&#10;		<a>Lord of the Unreal</a><br>4 &#10;&#10;		<a>Phantasmal Bear</a><br>3 &#10;&#10;		<a>Phantasmal Dragon</a><br>1 &#10;&#10;		<a>Phantasmal Image</a><br>4 &#10;&#10;		<a>Porcelain Legionnaire</a><br>1 &#10;&#10;		<a>Precursor Golem</a><br>4 &#10;&#10;		<a>Spined Thopter</a><br>1 &#10;&#10;		<a>Steel Hellkite</a><br><hr>25 creatures<br><br></td>&#10;            <td>4 &#10;&#10;		<a>Mana Leak</a><br>3 &#10;&#10;		<a>Mind Control</a><br>4 &#10;&#10;		<a>Preordain</a><br><hr>11 other spells<br><br><div><b><i>Sideboard</i></b></div>2 &#10;&#10;		<a>Flashfreeze</a><br>2 &#10;&#10;		<a>Frost Breath</a><br>3 &#10;&#10;		<a>Master Thief</a><br>1 &#10;&#10;		<a>Mind Control</a><br>2 &#10;&#10;		<a>Negate</a><br>4 &#10;&#10;		<a>Neurok Commando</a><br>1 &#10;&#10;		<a>Stoic Rebuttal</a><br><hr>15 sideboard cards<br><br></td>&#10;            <td>&#10;              <div>&#10;                &#10;              </div>&#10;            </td>&#10;          </tr>&#10;        </tbody></table>
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&multiverseid=10100000&type=card) 
+<section class="archive-deck" data-deck>
+<h2>Illusionary Might</h2>
+<p class="archive-deck-subtitle">Magic 2012 Event Deck</p>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>24 lands</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Glacial+Fortress">Glacial Fortress</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Glimmerpost">Glimmerpost</a></li>
+<li data-quantity="19"><span class="archive-deck-quantity">19</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Island">Island</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>25 creatures</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=%C3%86ther+Adept">Æther Adept</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Grand+Architect">Grand Architect</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Lord+of+the+Unreal">Lord of the Unreal</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Phantasmal+Bear">Phantasmal Bear</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Phantasmal+Dragon">Phantasmal Dragon</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Phantasmal+Image">Phantasmal Image</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Porcelain+Legionnaire">Porcelain Legionnaire</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Precursor+Golem">Precursor Golem</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Spined+Thopter">Spined Thopter</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Steel+Hellkite">Steel Hellkite</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>11 other spells</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Mana+Leak">Mana Leak</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Mind+Control">Mind Control</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Preordain">Preordain</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (15)</h3>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Flashfreeze">Flashfreeze</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Frost+Breath">Frost Breath</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Master+Thief">Master Thief</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Mind+Control">Mind Control</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Negate">Negate</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Neurok+Commando">Neurok Commando</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Stoic+Rebuttal">Stoic Rebuttal</a></li>
+</ul>
+</div>
+</div>
+</div>
+<p><a href="http://www.wizards.com/magic/mtgdailyarcana766x1.dek?x=mtg/daily/arcana/766&amp;decknum=1">Download Magic Online deck</a></p>
+</section>
 
   
  
@@ -181,17 +224,57 @@ Your sideboard allows you to tailor your deck to beat what you're up against in 
 
 After you get more familiar with the deck, you might decide to amp up its combo elements. One way to do that is to max out on Bloodghast, Kalastria Highborn, and Blade of the Bloodchief. Alternatively, you might decide to focus on the beatdown approach. If so, you'll want to cut the higher-end spells for faster threats. You could decide to build a dedicated Vampire deck with cards like Malakir Bloodwitch from the *Zendikar* set or the brand-new Bloodlord of Vaasgoth from ***Magic** 2012*.
 
-Vampire Onslaught 
-
-Magic 2012 Event Deck
-
-[![View a sample hand of this deck](https://i.ormos.uk/b4/b1/b4b1cd4db83413dd60cb392a5774d1cb699cdbad1c855057956f91e70ab413bc.png)](https://web.archive.org/web/20110930035234/http://www.wizards.com/magic/samplehand.asp?x=mtg/daily/arcana/766&decknum=2) 
-
-[![Download a .dek file for use in Magic Online](https://i.ormos.uk/7d/67/7d67a37edff07800cb466fa53a1880fe4f5a9f5af21d4a85210e22956ee20ec0.png)](https://web.archive.org/web/20110801000000/http://www.wizards.com/magic/mtgdailyarcana766x2.dek?x=mtg/daily/arcana/766&decknum=2) 
-
-  
- 
-
-<table>&#10;          <tbody><tr>&#10;            <td colspan="2">&#10;              <p>Main Deck</p>&#10;              <p>60 cards&#10;									</p>&#10;            </td>&#10;            <td>&#10;          </td></tr>&#10;          <tr>&#10;            <td>23 &#10;&#10;		<a>Swamp</a><br>1 &#10;&#10;		<a>Verdant Catacombs</a><br><hr>24 lands<br><br>2 &#10;&#10;		<a>Bloodghast</a><br>4 &#10;&#10;		<a>Bloodthrone Vampire</a><br>4 &#10;&#10;		<a>Gatekeeper of Malakir</a><br>1 &#10;&#10;		<a>Kalastria Highborn</a><br>4 &#10;&#10;		<a>Pawn of Ulamog</a><br>1 &#10;&#10;		<a>Vampire Hexmage</a><br>4 &#10;&#10;		<a>Vampire Lacerator</a><br>2 &#10;&#10;		<a>Vampire Nighthawk</a><br>3 &#10;&#10;		<a>Vampire Outcasts</a><br>4 &#10;&#10;		<a>Viscera Seer</a><br><hr>29 creatures<br><br></td>&#10;            <td>2 &#10;&#10;		<a>Blade of the Bloodchief</a><br>4 &#10;&#10;		<a>Dismember</a><br>1 &#10;&#10;		<a>Mimic Vat</a><br><hr>7 other spells<br><br><div><b><i>Sideboard</i></b></div>4 &#10;&#10;		<a>Distress</a><br>2 &#10;&#10;		<a>Go for the Throat</a><br>4 &#10;&#10;		<a>Skinrender</a><br>3 &#10;&#10;		<a>Vampire Hexmage</a><br>2 &#10;&#10;		<a>Vampire Nighthawk</a><br><hr>15 sideboard cards<br><br></td>&#10;            <td>&#10;              <div>&#10;                &#10;              </div>&#10;            </td>&#10;          </tr>&#10;        </tbody></table>
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&multiverseid=10100000&type=card)
+<section class="archive-deck" data-deck>
+<h2>Vampire Onslaught</h2>
+<p class="archive-deck-subtitle">Magic 2012 Event Deck</p>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>24 lands</h4>
+<ul>
+<li data-quantity="23"><span class="archive-deck-quantity">23</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Swamp">Swamp</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Verdant+Catacombs">Verdant Catacombs</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>29 creatures</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Bloodghast">Bloodghast</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Bloodthrone+Vampire">Bloodthrone Vampire</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Gatekeeper+of+Malakir">Gatekeeper of Malakir</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Kalastria+Highborn">Kalastria Highborn</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Pawn+of+Ulamog">Pawn of Ulamog</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Vampire+Hexmage">Vampire Hexmage</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Vampire+Lacerator">Vampire Lacerator</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Vampire+Nighthawk">Vampire Nighthawk</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Vampire+Outcasts">Vampire Outcasts</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Viscera+Seer">Viscera Seer</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>7 other spells</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Blade+of+the+Bloodchief">Blade of the Bloodchief</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Dismember">Dismember</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Mimic+Vat">Mimic Vat</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (15)</h3>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Distress">Distress</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Go+for+the+Throat">Go for the Throat</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Skinrender">Skinrender</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Vampire+Hexmage">Vampire Hexmage</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Vampire+Nighthawk">Vampire Nighthawk</a></li>
+</ul>
+</div>
+</div>
+</div>
+<p><a href="http://www.wizards.com/magic/mtgdailyarcana766x2.dek?x=mtg/daily/arcana/766&amp;decknum=2">Download Magic Online deck</a></p>
+</section>

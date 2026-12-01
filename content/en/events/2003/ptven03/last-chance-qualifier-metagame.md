@@ -163,143 +163,466 @@ Best of luck to everyone preparing for Regionals!
 
 <table>&#10;  <tbody><tr>&#10;    <td>&#10;      <a href="/en/events/2003/ptven03/last-chance-qualifier-metagame">&#10;        <b>Colors</b>&#10;      </a>&#10;    </td>&#10;    <td>&#10;      <a href="/en/events/2003/ptven03/last-chance-qualifier-metagame">&#10;        <b>Deck</b>&#10;      </a>&#10;    </td>&#10;    <td>&#10;      <a href="/en/events/2003/ptven03/last-chance-qualifier-metagame">&#10;        <b># played</b>&#10;      </a>&#10;    </td>&#10;    <td>&#10;      <a href="/en/events/2003/ptven03/last-chance-qualifier-metagame">&#10;        <b># Top 8</b>&#10;      </a>&#10;    </td>&#10;  </tr>&#10;  <tr>&#10;    <td>r/g</td>&#10;    <td>Beatdown</td>&#10;    <td>48</td>&#10;    <td>4</td>&#10;  </tr>&#10;  <tr>&#10;    <td>r/g/b</td>&#10;    <td>Beasts</td>&#10;    <td>1</td>&#10;    <td> </td>&#10;  </tr>&#10;  <tr>&#10;    <td>r/g/b</td>&#10;    <td>Madness Infestation</td>&#10;    <td>1</td>&#10;    <td> </td>&#10;  </tr>&#10;  <tr>&#10;    <td>u/g</td>&#10;    <td>Madness</td>&#10;    <td>5</td>&#10;    <td> </td>&#10;  </tr>&#10;  <tr>&#10;    <td>u/g</td>&#10;    <td>Threshold</td>&#10;    <td>3</td>&#10;    <td> </td>&#10;  </tr>&#10;  <tr>&#10;    <td>u/g</td>&#10;    <td>Quiet Spec</td>&#10;    <td>16</td>&#10;    <td>2</td>&#10;  </tr>&#10;  <tr>&#10;    <td>u/g/w</td>&#10;    <td>Madness</td>&#10;    <td>1</td>&#10;    <td> </td>&#10;  </tr>&#10;  <tr>&#10;    <td>u/g/b</td>&#10;    <td>Madness</td>&#10;    <td>1</td>&#10;    <td> </td>&#10;  </tr>&#10;  <tr>&#10;    <td>u/g</td>&#10;    <td>Opposition</td>&#10;    <td>4</td>&#10;    <td> </td>&#10;  </tr>&#10;  <tr>&#10;    <td>b</td>&#10;    <td>Beatdown</td>&#10;    <td>2</td>&#10;    <td> </td>&#10;  </tr>&#10;  <tr>&#10;    <td>b</td>&#10;    <td>Control</td>&#10;    <td>7</td>&#10;    <td>1</td>&#10;  </tr>&#10;  <tr>&#10;    <td>u/g/w</td>&#10;    <td>Wake</td>&#10;    <td>8</td>&#10;    <td> </td>&#10;  </tr>&#10;  <tr>&#10;    <td>u/g/b</td>&#10;    <td>Madness Infestation</td>&#10;    <td>1</td>&#10;    <td> </td>&#10;  </tr>&#10;  <tr>&#10;    <td>w/b</td>&#10;    <td>Clerics</td>&#10;    <td>1</td>&#10;    <td> </td>&#10;  </tr>&#10;  <tr>&#10;    <td>b/g</td>&#10;    <td>Beasts</td>&#10;    <td>1</td>&#10;    <td> </td>&#10;  </tr>&#10;  <tr>&#10;    <td>u/g/b</td>&#10;    <td>Opposition</td>&#10;    <td>3</td>&#10;    <td> </td>&#10;  </tr>&#10;  <tr>&#10;    <td>u/g/b</td>&#10;    <td>Madness with Tog</td>&#10;    <td>5</td>&#10;    <td> </td>&#10;  </tr>&#10;  <tr>&#10;    <td>w/g</td>&#10;    <td>Beatdown</td>&#10;    <td>3</td>&#10;    <td> </td>&#10;  </tr>&#10;  <tr>&#10;    <td>w/g/r</td>&#10;    <td>Beasts</td>&#10;    <td>15</td>&#10;    <td>1</td>&#10;  </tr>&#10;  <tr>&#10;    <td>w/g</td>&#10;    <td>Enchantress</td>&#10;    <td>1</td>&#10;    <td> </td>&#10;  </tr>&#10;  <tr>&#10;    <td>u/b</td>&#10;    <td>Tog, Cunning</td>&#10;    <td>15</td>&#10;    <td> </td>&#10;  </tr>&#10;  <tr>&#10;    <td>u/b/w</td>&#10;    <td>Tog, WOGatog</td>&#10;    <td>2</td>&#10;    <td> </td>&#10;  </tr>&#10;  <tr>&#10;    <td>u/b</td>&#10;    <td>Tog, no Wish</td>&#10;    <td>1</td>&#10;    <td> </td>&#10;  </tr>&#10;  <tr>&#10;    <td>r/b</td>&#10;    <td>Reanimator</td>&#10;    <td>7</td>&#10;    <td> </td>&#10;  </tr>&#10;  <tr>&#10;    <td>b/g</td>&#10;    <td>Reanimator</td>&#10;    <td>1</td>&#10;    <td> </td>&#10;  </tr>&#10;  <tr>&#10;    <td>u/b</td>&#10;    <td>Braids</td>&#10;    <td>1</td>&#10;    <td> </td>&#10;  </tr>&#10;  <tr>&#10;    <td>u/b</td>&#10;    <td>Infestation Upheaval</td>&#10;    <td>3</td>&#10;    <td> </td>&#10;  </tr>&#10;  <tr>&#10;    <td>r</td>&#10;    <td>Goblins</td>&#10;    <td>7</td>&#10;    <td> </td>&#10;  </tr>&#10;  <tr>&#10;    <td>u/w</td>&#10;    <td>Punisher</td>&#10;    <td>2</td>&#10;    <td> </td>&#10;  </tr>&#10;  <tr>&#10;    <td>u/w</td>&#10;    <td>Windborn Opposition</td>&#10;    <td>1</td>&#10;    <td> </td>&#10;  </tr>&#10;  <tr>&#10;    <td>w/r</td>&#10;    <td>Slide</td>&#10;    <td>5</td>&#10;    <td> </td>&#10;  </tr>&#10;  <tr>&#10;    <td>w/r/g</td>&#10;    <td>Slide</td>&#10;    <td>1</td>&#10;  </tr>&#10;  <tr>&#10;    <td>u/g</td>&#10;    <td>Tight Sight</td>&#10;    <td>1</td>&#10;  </tr>&#10;  <tr>&#10;    <td>u/g/w/r</td>&#10;    <td>Hunting Grounds</td>&#10;    <td>1</td>&#10;  </tr>&#10;</tbody></table>
 
-Stefano Fedriga 
+<section class="archive-deck" data-deck>
+<h2>Stefano Fedriga</h2>
+<p class="archive-deck-subtitle">Top 8 Monoblack Control</p>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (59)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>26 lands</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Cabal+Coffers">Cabal Coffers</a></li>
+<li data-quantity="23"><span class="archive-deck-quantity">23</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Swamp">Swamp</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>3 creatures</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Nantuko+Shade">Nantuko Shade</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Undead+Gladiator">Undead Gladiator</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>30 other spells</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Chainer%27s+Edict">Chainer's Edict</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Corrupt">Corrupt</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Diabolic+Tutor">Diabolic Tutor</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Duress">Duress</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Engineered+Plague">Engineered Plague</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Haunting+Echoes">Haunting Echoes</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Mind+Sludge">Mind Sludge</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Mutilate">Mutilate</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Riptide+Replicator">Riptide Replicator</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Skeletal+Scrying">Skeletal Scrying</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Smother">Smother</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (15)</h3>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Braids%2C+Cabal+Minion">Braids, Cabal Minion</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Cabal+Therapy">Cabal Therapy</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Disrupting+Scepter">Disrupting Scepter</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Engineered+Plague">Engineered Plague</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Haunting+Echoes">Haunting Echoes</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Melelolent+Awakening">Melelolent Awakening</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Mutilate">Mutilate</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Nantuko+Shade">Nantuko Shade</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Visara+the+Dreadful">Visara the Dreadful</a></li>
+</ul>
+</div>
+</div>
+</div>
+<p><a href="http://www.wizards.com/magic/sideboardptven03lcqdecksx1.dek?x=sideboard/ptven03/lcqdecks&amp;decknum=1">Download Magic Online deck</a></p>
+</section>
 
-Top 8 Monoblack Control
+<section class="archive-deck" data-deck>
+<h2>Joao Barracha</h2>
+<p class="archive-deck-subtitle">Top 8 Beasts</p>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (61)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>25 lands</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Brushland">Brushland</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Contested+Cliffs">Contested Cliffs</a></li>
+<li data-quantity="8"><span class="archive-deck-quantity">8</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Forest">Forest</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Moutain">Moutain</a></li>
+<li data-quantity="5"><span class="archive-deck-quantity">5</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Plains">Plains</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Windswept+Heath">Windswept Heath</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Wooded+Foothills">Wooded Foothills</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>30 creatures</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Anger">Anger</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Anurid+Brushhopper">Anurid Brushhopper</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Birds+of+Paradise">Birds of Paradise</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Exalted+Angel">Exalted Angel</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Glory">Glory</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Llanowar+Elves">Llanowar Elves</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Phantom+Centaur">Phantom Centaur</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Ravenous+Baloth">Ravenous Baloth</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Wild+Mongrel">Wild Mongrel</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>6 other spells</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Call+of+the+Herd">Call of the Herd</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Living+Wish">Living Wish</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (15)</h3>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Caller+of+the+Claw">Caller of the Claw</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=City+of+Brass">City of Brass</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Compost">Compost</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Goblin+Sharpshooter">Goblin Sharpshooter</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Krosan+Reclamation">Krosan Reclamation</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Natralize">Natralize</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Ray+of+Revelation">Ray of Revelation</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Reprisal">Reprisal</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Silklash+Spider">Silklash Spider</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Windborn+Muse">Windborn Muse</a></li>
+</ul>
+</div>
+</div>
+</div>
+<p><a href="http://www.wizards.com/magic/sideboardptven03lcqdecksx2.dek?x=sideboard/ptven03/lcqdecks&amp;decknum=2">Download Magic Online deck</a></p>
+</section>
 
-[![View a sample hand of this deck](https://i.ormos.uk/b4/b1/b4b1cd4db83413dd60cb392a5774d1cb699cdbad1c855057956f91e70ab413bc.png)](https://web.archive.org/web/20090604064024/https://www.wizards.com/magic/samplehand.asp?x=sideboard/ptven03/lcqdecks&decknum=1) 
+<section class="archive-deck" data-deck>
+<h2>Angeli Alessio</h2>
+<p class="archive-deck-subtitle">Pro Tour Slot Blue-Green</p>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>22 lands</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=City+of+Brass">City of Brass</a></li>
+<li data-quantity="9"><span class="archive-deck-quantity">9</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Forest">Forest</a></li>
+<li data-quantity="10"><span class="archive-deck-quantity">10</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Island">Island</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>21 creatures</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Aquamoeba">Aquamoeba</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Arrogant+Wurm">Arrogant Wurm</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Basking+Rootwalla">Basking Rootwalla</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Merfolk+Looter">Merfolk Looter</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Wild+Mongrel">Wild Mongrel</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Wonder">Wonder</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>17 other spells</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Careful+Study">Careful Study</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Circular+Logic">Circular Logic</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Deep+Analysis">Deep Analysis</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Quiet+Speculation">Quiet Speculation</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Roar+of+the+Wurm">Roar of the Wurm</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Unsummon">Unsummon</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (13)</h3>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Caller+of+the+Claw">Caller of the Claw</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Callous+Oppressor">Callous Oppressor</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Compost">Compost</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Ray+of+Revelation">Ray of Revelation</a></li>
+</ul>
+</div>
+</div>
+</div>
+<p><a href="http://www.wizards.com/magic/sideboardptven03lcqdecksx3.dek?x=sideboard/ptven03/lcqdecks&amp;decknum=3">Download Magic Online deck</a></p>
+</section>
 
-[![Download a .dek file for use in Magic Online](https://i.ormos.uk/7d/67/7d67a37edff07800cb466fa53a1880fe4f5a9f5af21d4a85210e22956ee20ec0.png)](https://web.archive.org/web/20130701132238/http://www.wizards.com/magic/sideboardptven03lcqdecksx1.dek?x=sideboard/ptven03/lcqdecks&decknum=1) 
+<section class="archive-deck" data-deck>
+<h2>Maukus Koenigstein</h2>
+<p class="archive-deck-subtitle">Pro Tour Slot Red-Green</p>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (56)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>18 lands</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Barbarian+Ring">Barbarian Ring</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Forest">Forest</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Mossfire+Valley">Mossfire Valley</a></li>
+<li data-quantity="5"><span class="archive-deck-quantity">5</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Moutain">Moutain</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Windswept+Heath">Windswept Heath</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Wooded+Foothills">Wooded Foothills</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>18 creatures</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Basking+Rootwalla">Basking Rootwalla</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Grim+Lavamancer">Grim Lavamancer</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Llanowar+Elves">Llanowar Elves</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Phantom+Centaur">Phantom Centaur</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Wild+Mongrel">Wild Mongrel</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>20 other spells</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Call+of+the+Herd">Call of the Herd</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Elephant+Guide">Elephant Guide</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Firebolt">Firebolt</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Violent+Eruption">Violent Eruption</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Volcanic+Hammer">Volcanic Hammer</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (15)</h3>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Compost">Compost</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Naturalize">Naturalize</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Phantom+Centaur">Phantom Centaur</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Stone+Rain">Stone Rain</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Threaten">Threaten</a></li>
+</ul>
+</div>
+</div>
+</div>
+<p><a href="http://www.wizards.com/magic/sideboardptven03lcqdecksx4.dek?x=sideboard/ptven03/lcqdecks&amp;decknum=4">Download Magic Online deck</a></p>
+</section>
 
-  
- 
+<section class="archive-deck" data-deck>
+<h2>Antonio Cassells</h2>
+<p class="archive-deck-subtitle">Top 8 Red-Green</p>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>23 lands</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Barbarian+Ring">Barbarian Ring</a></li>
+<li data-quantity="7"><span class="archive-deck-quantity">7</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Forest">Forest</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Karplusian+Forest">Karplusian Forest</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Mossfire+Valley">Mossfire Valley</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Mountain">Mountain</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Wooded+Foothills">Wooded Foothills</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>19 creatures</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Basking+Rootwalla">Basking Rootwalla</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Grim+Lavamancer">Grim Lavamancer</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Llanowar+Elves">Llanowar Elves</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Nantuko+Vigilante">Nantuko Vigilante</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Phantom+Centaur">Phantom Centaur</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Wild+Mongrel">Wild Mongrel</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>18 other spells</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Call+of+the+Herd">Call of the Herd</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Elephant+Guide">Elephant Guide</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Firebolt">Firebolt</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Violent+Eruption">Violent Eruption</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Volcanic+Hammer">Volcanic Hammer</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (15)</h3>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Caller+of+the+Claw">Caller of the Claw</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Compost">Compost</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Ensaring+Bridge">Ensaring Bridge</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Krosan+Reclamation">Krosan Reclamation</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Nantuko+Vigilante">Nantuko Vigilante</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Naturalize">Naturalize</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Pyroclasm">Pyroclasm</a></li>
+</ul>
+</div>
+</div>
+</div>
+<p><a href="http://www.wizards.com/magic/sideboardptven03lcqdecksx5.dek?x=sideboard/ptven03/lcqdecks&amp;decknum=5">Download Magic Online deck</a></p>
+</section>
 
-<table>&#10;          <tbody><tr>&#10;            <td colspan="2">&#10;              <p>Main Deck</p>&#10;              <p>59 cards&#10;									</p>&#10;            </td>&#10;            <td>&#10;          </td></tr>&#10;          <tr>&#10;            <td>3 &#10;&#10;		<a>Cabal Coffers</a><br>23 &#10;&#10;		<a>Swamp</a><br><hr>26 lands<br><br>2 &#10;&#10;		<a>Nantuko Shade</a><br>1 &#10;&#10;		<a>Undead Gladiator</a><br><hr>3 creatures<br><br></td>&#10;            <td>4 &#10;&#10;		<a>Chainer's Edict</a><br>4 &#10;&#10;		<a>Corrupt</a><br>4 &#10;&#10;		<a>Diabolic Tutor</a><br>4 &#10;&#10;		<a>Duress</a><br>1 &#10;&#10;		<a>Engineered Plague</a><br>1 &#10;&#10;		<a>Haunting Echoes</a><br>1 &#10;&#10;		<a>Mind Sludge</a><br>3 &#10;&#10;		<a>Mutilate</a><br>1 &#10;&#10;		<a>Riptide Replicator</a><br>3 &#10;&#10;		<a>Skeletal Scrying</a><br>4 &#10;&#10;		<a>Smother</a><br><hr>30 other spells<br><br></td>&#10;            <td>&#10;              <div>&#10;                &#10;              </div>&#10;              <div>&#10;                <div>&#10;                  <b>&#10;                    <i>Sideboard</i>&#10;                  </b>&#10;                </div>1 &#10;&#10;		<a>Braids, Cabal Minion</a><br>4 &#10;&#10;		<a>Cabal Therapy</a><br>2 &#10;&#10;		<a>Disrupting Scepter</a><br>2 &#10;&#10;		<a>Engineered Plague</a><br>1 &#10;&#10;		<a>Haunting Echoes</a><br>1 &#10;&#10;		<a>Melelolent Awakening</a><br>1 &#10;&#10;		<a>Mutilate</a><br>2 &#10;&#10;		<a>Nantuko Shade</a><br>1 &#10;&#10;		<a>Visara the Dreadful</a><br><hr>15 sideboard cards<br><br></div>&#10;            </td>&#10;          </tr>&#10;        </tbody></table>
+<section class="archive-deck" data-deck>
+<h2>Marvaldi Alessandro</h2>
+<p class="archive-deck-subtitle">Top 8 Red-Green</p>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (61)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>23 lands</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Barbarian+Ring">Barbarian Ring</a></li>
+<li data-quantity="5"><span class="archive-deck-quantity">5</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Forest">Forest</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Karplusian+Forest">Karplusian Forest</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Mossfire+Valley">Mossfire Valley</a></li>
+<li data-quantity="5"><span class="archive-deck-quantity">5</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Mountain">Mountain</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Windswept+Heath">Windswept Heath</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Wooded+Foothills">Wooded Foothills</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>18 creatures</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Basking+Rootwalla">Basking Rootwalla</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Grim+Lavamancer">Grim Lavamancer</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Llanowar+Elves">Llanowar Elves</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Phantom+Centaur">Phantom Centaur</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Wild+Mongrel">Wild Mongrel</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>20 other spells</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Call+of+the+Herd">Call of the Herd</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Elephant+Guide">Elephant Guide</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Firebolt">Firebolt</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Violent+Eruption">Violent Eruption</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Volcanic+Hammer">Volcanic Hammer</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (15)</h3>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Call+of+the+Claw">Call of the Claw</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Compost">Compost</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Ensnaring+Bridge">Ensnaring Bridge</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Naturalize">Naturalize</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Phantom+Centaur">Phantom Centaur</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Ravenous+Baloth">Ravenous Baloth</a></li>
+</ul>
+</div>
+</div>
+</div>
+<p><a href="http://www.wizards.com/magic/sideboardptven03lcqdecksx6.dek?x=sideboard/ptven03/lcqdecks&amp;decknum=6">Download Magic Online deck</a></p>
+</section>
 
-![](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&multiverseid=10100000&type=card) 
+<section class="archive-deck" data-deck>
+<h2>Luca Berruti</h2>
+<p class="archive-deck-subtitle">Top 8 Red-Green</p>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>22 lands</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Barbarian+Ring">Barbarian Ring</a></li>
+<li data-quantity="6"><span class="archive-deck-quantity">6</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Forest">Forest</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Karplusian+Forest">Karplusian Forest</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Mossfire+Valley">Mossfire Valley</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Moutain">Moutain</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Wooded+Foothills">Wooded Foothills</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>20 creatures</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Basking+Rootwalla">Basking Rootwalla</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Grim+Lavamancer">Grim Lavamancer</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Llanowar+Elves">Llanowar Elves</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Phantom+Centaur">Phantom Centaur</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Skirk+Marauder">Skirk Marauder</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Wild+Mongrel">Wild Mongrel</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>18 other spells</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Call+of+the+Herd">Call of the Herd</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Elephant+Guide">Elephant Guide</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Firebolt">Firebolt</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Violent+Eruption">Violent Eruption</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Volcanic+Hammer">Volcanic Hammer</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (15)</h3>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Caller+of+the+Claw">Caller of the Claw</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Compost">Compost</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Ensnaring+Bridge">Ensnaring Bridge</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Naturalize">Naturalize</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Phantom+Centaur">Phantom Centaur</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Violent+Eruption">Violent Eruption</a></li>
+</ul>
+</div>
+</div>
+</div>
+<p><a href="http://www.wizards.com/magic/sideboardptven03lcqdecksx7.dek?x=sideboard/ptven03/lcqdecks&amp;decknum=7">Download Magic Online deck</a></p>
+</section>
 
-  
- 
-
-Joao Barracha 
-
-Top 8 Beasts
-
-[![View a sample hand of this deck](https://i.ormos.uk/b4/b1/b4b1cd4db83413dd60cb392a5774d1cb699cdbad1c855057956f91e70ab413bc.png)](https://web.archive.org/web/20090604064029/https://www.wizards.com/magic/samplehand.asp?x=sideboard/ptven03/lcqdecks&decknum=2) 
-
-[![Download a .dek file for use in Magic Online](https://i.ormos.uk/7d/67/7d67a37edff07800cb466fa53a1880fe4f5a9f5af21d4a85210e22956ee20ec0.png)](https://web.archive.org/web/20130701132238/http://www.wizards.com/magic/sideboardptven03lcqdecksx2.dek?x=sideboard/ptven03/lcqdecks&decknum=2) 
-
-  
- 
-
-<table>&#10;          <tbody><tr>&#10;            <td colspan="2">&#10;              <p>Main Deck</p>&#10;              <p>61 cards&#10;									</p>&#10;            </td>&#10;            <td>&#10;          </td></tr>&#10;          <tr>&#10;            <td>3 &#10;&#10;		<a>Brushland</a><br>1 &#10;&#10;		<a>Contested Cliffs</a><br>8 &#10;&#10;		<a>Forest</a><br>1 &#10;&#10;		<a>Moutain</a><br>5 &#10;&#10;		<a>Plains</a><br>3 &#10;&#10;		<a>Windswept Heath</a><br>4 &#10;&#10;		<a>Wooded Foothills</a><br><hr>25 lands<br><br>2 &#10;&#10;		<a>Anger</a><br>4 &#10;&#10;		<a>Anurid Brushhopper</a><br>4 &#10;&#10;		<a>Birds of Paradise</a><br>3 &#10;&#10;		<a>Exalted Angel</a><br>3 &#10;&#10;		<a>Glory</a><br>3 &#10;&#10;		<a>Llanowar Elves</a><br>3 &#10;&#10;		<a>Phantom Centaur</a><br>4 &#10;&#10;		<a>Ravenous Baloth</a><br>4 &#10;&#10;		<a>Wild Mongrel</a><br><hr>30 creatures<br><br></td>&#10;            <td>4 &#10;&#10;		<a>Call of the Herd</a><br>2 &#10;&#10;		<a>Living Wish</a><br><hr>6 other spells<br><br><div><b><i>Sideboard</i></b></div>2 &#10;&#10;		<a>Caller of the Claw</a><br>1 &#10;&#10;		<a>City of Brass</a><br>3 &#10;&#10;		<a>Compost</a><br>1 &#10;&#10;		<a>Goblin Sharpshooter</a><br>1 &#10;&#10;		<a>Krosan Reclamation</a><br>3 &#10;&#10;		<a>Natralize</a><br>1 &#10;&#10;		<a>Ray of Revelation</a><br>1 &#10;&#10;		<a>Reprisal</a><br>1 &#10;&#10;		<a>Silklash Spider</a><br>1 &#10;&#10;		<a>Windborn Muse</a><br><hr>15 sideboard cards<br><br></td>&#10;            <td>&#10;              <div>&#10;                &#10;              </div>&#10;            </td>&#10;          </tr>&#10;        </tbody></table>
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&multiverseid=10100000&type=card) 
-
-  
- 
-
-Angeli Alessio 
-
-Pro Tour Slot Blue-Green
-
-[![View a sample hand of this deck](https://i.ormos.uk/b4/b1/b4b1cd4db83413dd60cb392a5774d1cb699cdbad1c855057956f91e70ab413bc.png)](https://web.archive.org/web/20090604064026/https://www.wizards.com/magic/samplehand.asp?x=sideboard/ptven03/lcqdecks&decknum=3) 
-
-[![Download a .dek file for use in Magic Online](https://i.ormos.uk/7d/67/7d67a37edff07800cb466fa53a1880fe4f5a9f5af21d4a85210e22956ee20ec0.png)](https://web.archive.org/web/20130701132238/http://www.wizards.com/magic/sideboardptven03lcqdecksx3.dek?x=sideboard/ptven03/lcqdecks&decknum=3) 
-
-  
- 
-
-<table>&#10;          <tbody><tr>&#10;            <td colspan="2">&#10;              <p>Main Deck</p>&#10;              <p>60 cards&#10;									</p>&#10;            </td>&#10;            <td>&#10;          </td></tr>&#10;          <tr>&#10;            <td>3 &#10;&#10;		<a>City of Brass</a><br>9 &#10;&#10;		<a>Forest</a><br>10 &#10;&#10;		<a>Island</a><br><hr>22 lands<br><br>3 &#10;&#10;		<a>Aquamoeba</a><br>4 &#10;&#10;		<a>Arrogant Wurm</a><br>4 &#10;&#10;		<a>Basking Rootwalla</a><br>3 &#10;&#10;		<a>Merfolk Looter</a><br>4 &#10;&#10;		<a>Wild Mongrel</a><br>3 &#10;&#10;		<a>Wonder</a><br><hr>21 creatures<br><br></td>&#10;            <td>4 &#10;&#10;		<a>Careful Study</a><br>4 &#10;&#10;		<a>Circular Logic</a><br>1 &#10;&#10;		<a>Deep Analysis</a><br>2 &#10;&#10;		<a>Quiet Speculation</a><br>3 &#10;&#10;		<a>Roar of the Wurm</a><br>3 &#10;&#10;		<a>Unsummon</a><br><hr>17 other spells<br><br><div><b><i>Sideboard</i></b></div>3 &#10;&#10;		<a>Caller of the Claw</a><br>3 &#10;&#10;		<a>Callous Oppressor</a><br>4 &#10;&#10;		<a>Compost</a><br>3 &#10;&#10;		<a>Ray of Revelation</a><br><hr>13 sideboard cards<br><br></td>&#10;            <td>&#10;              <div>&#10;                &#10;              </div>&#10;            </td>&#10;          </tr>&#10;        </tbody></table>
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&multiverseid=10100000&type=card) 
-
-  
- 
-
-Maukus Koenigstein 
-
-Pro Tour Slot Red-Green
-
-[![View a sample hand of this deck](https://i.ormos.uk/b4/b1/b4b1cd4db83413dd60cb392a5774d1cb699cdbad1c855057956f91e70ab413bc.png)](https://web.archive.org/web/20090604064024/https://www.wizards.com/magic/samplehand.asp?x=sideboard/ptven03/lcqdecks&decknum=4) 
-
-[![Download a .dek file for use in Magic Online](https://i.ormos.uk/7d/67/7d67a37edff07800cb466fa53a1880fe4f5a9f5af21d4a85210e22956ee20ec0.png)](https://web.archive.org/web/20130701132238/http://www.wizards.com/magic/sideboardptven03lcqdecksx4.dek?x=sideboard/ptven03/lcqdecks&decknum=4) 
-
-  
- 
-
-<table>&#10;          <tbody><tr>&#10;            <td colspan="2">&#10;              <p>Main Deck</p>&#10;              <p>56 cards&#10;									</p>&#10;            </td>&#10;            <td>&#10;          </td></tr>&#10;          <tr>&#10;            <td>2 &#10;&#10;		<a>Barbarian Ring</a><br>4 &#10;&#10;		<a>Forest</a><br>1 &#10;&#10;		<a>Mossfire Valley</a><br>5 &#10;&#10;		<a>Moutain</a><br>2 &#10;&#10;		<a>Windswept Heath</a><br>4 &#10;&#10;		<a>Wooded Foothills</a><br><hr>18 lands<br><br>4 &#10;&#10;		<a>Basking Rootwalla</a><br>4 &#10;&#10;		<a>Grim Lavamancer</a><br>4 &#10;&#10;		<a>Llanowar Elves</a><br>2 &#10;&#10;		<a>Phantom Centaur</a><br>4 &#10;&#10;		<a>Wild Mongrel</a><br><hr>18 creatures<br><br></td>&#10;            <td>4 &#10;&#10;		<a>Call of the Herd</a><br>4 &#10;&#10;		<a>Elephant Guide</a><br>4 &#10;&#10;		<a>Firebolt</a><br>4 &#10;&#10;		<a>Violent Eruption</a><br>4 &#10;&#10;		<a>Volcanic Hammer</a><br><hr>20 other spells<br><br><div><b><i>Sideboard</i></b></div>4 &#10;&#10;		<a>Compost</a><br>3 &#10;&#10;		<a>Naturalize</a><br>2 &#10;&#10;		<a>Phantom Centaur</a><br>3 &#10;&#10;		<a>Stone Rain</a><br>3 &#10;&#10;		<a>Threaten</a><br><hr>15 sideboard cards<br><br></td>&#10;            <td>&#10;              <div>&#10;                &#10;              </div>&#10;            </td>&#10;          </tr>&#10;        </tbody></table>
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&multiverseid=10100000&type=card) 
-
-  
- 
-
-Antonio Cassells 
-
-Top 8 Red-Green
-
-[![View a sample hand of this deck](https://i.ormos.uk/b4/b1/b4b1cd4db83413dd60cb392a5774d1cb699cdbad1c855057956f91e70ab413bc.png)](https://web.archive.org/web/20090604064027/https://www.wizards.com/magic/samplehand.asp?x=sideboard/ptven03/lcqdecks&decknum=5) 
-
-[![Download a .dek file for use in Magic Online](https://i.ormos.uk/7d/67/7d67a37edff07800cb466fa53a1880fe4f5a9f5af21d4a85210e22956ee20ec0.png)](https://web.archive.org/web/20130701132238/http://www.wizards.com/magic/sideboardptven03lcqdecksx5.dek?x=sideboard/ptven03/lcqdecks&decknum=5) 
-
-  
- 
-
-<table>&#10;          <tbody><tr>&#10;            <td colspan="2">&#10;              <p>Main Deck</p>&#10;              <p>60 cards&#10;									</p>&#10;            </td>&#10;            <td>&#10;          </td></tr>&#10;          <tr>&#10;            <td>2 &#10;&#10;		<a>Barbarian Ring</a><br>7 &#10;&#10;		<a>Forest</a><br>4 &#10;&#10;		<a>Karplusian Forest</a><br>2 &#10;&#10;		<a>Mossfire Valley</a><br>4 &#10;&#10;		<a>Mountain</a><br>4 &#10;&#10;		<a>Wooded Foothills</a><br><hr>23 lands<br><br>4 &#10;&#10;		<a>Basking Rootwalla</a><br>4 &#10;&#10;		<a>Grim Lavamancer</a><br>4 &#10;&#10;		<a>Llanowar Elves</a><br>1 &#10;&#10;		<a>Nantuko Vigilante</a><br>2 &#10;&#10;		<a>Phantom Centaur</a><br>4 &#10;&#10;		<a>Wild Mongrel</a><br><hr>19 creatures<br><br></td>&#10;            <td>4 &#10;&#10;		<a>Call of the Herd</a><br>3 &#10;&#10;		<a>Elephant Guide</a><br>4 &#10;&#10;		<a>Firebolt</a><br>4 &#10;&#10;		<a>Violent Eruption</a><br>3 &#10;&#10;		<a>Volcanic Hammer</a><br><hr>18 other spells<br><br><div><b><i>Sideboard</i></b></div>2 &#10;&#10;		<a>Caller of the Claw</a><br>3 &#10;&#10;		<a>Compost</a><br>3 &#10;&#10;		<a>Ensaring Bridge</a><br>2 &#10;&#10;		<a>Krosan Reclamation</a><br>1 &#10;&#10;		<a>Nantuko Vigilante</a><br>2 &#10;&#10;		<a>Naturalize</a><br>2 &#10;&#10;		<a>Pyroclasm</a><br><hr>15 sideboard cards<br><br></td>&#10;            <td>&#10;              <div>&#10;                &#10;              </div>&#10;            </td>&#10;          </tr>&#10;        </tbody></table>
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&multiverseid=10100000&type=card) 
-
-  
- 
-
-Marvaldi Alessandro 
-
-Top 8 Red-Green 
-
-[![View a sample hand of this deck](https://i.ormos.uk/b4/b1/b4b1cd4db83413dd60cb392a5774d1cb699cdbad1c855057956f91e70ab413bc.png)](https://web.archive.org/web/20090604064029/https://www.wizards.com/magic/samplehand.asp?x=sideboard/ptven03/lcqdecks&decknum=6) 
-
-[![Download a .dek file for use in Magic Online](https://i.ormos.uk/7d/67/7d67a37edff07800cb466fa53a1880fe4f5a9f5af21d4a85210e22956ee20ec0.png)](https://web.archive.org/web/20130701132238/http://www.wizards.com/magic/sideboardptven03lcqdecksx6.dek?x=sideboard/ptven03/lcqdecks&decknum=6) 
-
-  
- 
-
-<table>&#10;          <tbody><tr>&#10;            <td colspan="2">&#10;              <p>Main Deck</p>&#10;              <p>61 cards&#10;									</p>&#10;            </td>&#10;            <td>&#10;          </td></tr>&#10;          <tr>&#10;            <td>3 &#10;&#10;		<a>Barbarian Ring</a><br>5 &#10;&#10;		<a>Forest</a><br>4 &#10;&#10;		<a>Karplusian Forest</a><br>1 &#10;&#10;		<a>Mossfire Valley</a><br>5 &#10;&#10;		<a>Mountain</a><br>1 &#10;&#10;		<a>Windswept Heath</a><br>4 &#10;&#10;		<a>Wooded Foothills</a><br><hr>23 lands<br><br>4 &#10;&#10;		<a>Basking Rootwalla</a><br>4 &#10;&#10;		<a>Grim Lavamancer</a><br>4 &#10;&#10;		<a>Llanowar Elves</a><br>2 &#10;&#10;		<a>Phantom Centaur</a><br>4 &#10;&#10;		<a>Wild Mongrel</a><br><hr>18 creatures<br><br></td>&#10;            <td>4 &#10;&#10;		<a>Call of the Herd</a><br>4 &#10;&#10;		<a>Elephant Guide</a><br>4 &#10;&#10;		<a>Firebolt</a><br>4 &#10;&#10;		<a>Violent Eruption</a><br>4 &#10;&#10;		<a>Volcanic Hammer</a><br><hr>20 other spells<br><br><div><b><i>Sideboard</i></b></div>3 &#10;&#10;		<a>Call of the Claw</a><br>3 &#10;&#10;		<a>Compost</a><br>3 &#10;&#10;		<a>Ensnaring Bridge</a><br>3 &#10;&#10;		<a>Naturalize</a><br>1 &#10;&#10;		<a>Phantom Centaur</a><br>2 &#10;&#10;		<a>Ravenous Baloth</a><br><hr>15 sideboard cards<br><br></td>&#10;            <td>&#10;              <div>&#10;                &#10;              </div>&#10;            </td>&#10;          </tr>&#10;        </tbody></table>
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&multiverseid=10100000&type=card) 
-
-  
- 
-
-Luca Berruti 
-
-Top 8 Red-Green
-
-[![View a sample hand of this deck](https://i.ormos.uk/b4/b1/b4b1cd4db83413dd60cb392a5774d1cb699cdbad1c855057956f91e70ab413bc.png)](https://web.archive.org/web/20090604064025/https://www.wizards.com/magic/samplehand.asp?x=sideboard/ptven03/lcqdecks&decknum=7) 
-
-[![Download a .dek file for use in Magic Online](https://i.ormos.uk/7d/67/7d67a37edff07800cb466fa53a1880fe4f5a9f5af21d4a85210e22956ee20ec0.png)](https://web.archive.org/web/20130701132238/http://www.wizards.com/magic/sideboardptven03lcqdecksx7.dek?x=sideboard/ptven03/lcqdecks&decknum=7) 
-
-  
- 
-
-<table>&#10;          <tbody><tr>&#10;            <td colspan="2">&#10;              <p>Main Deck</p>&#10;              <p>60 cards&#10;									</p>&#10;            </td>&#10;            <td>&#10;          </td></tr>&#10;          <tr>&#10;            <td>2 &#10;&#10;		<a>Barbarian Ring</a><br>6 &#10;&#10;		<a>Forest</a><br>4 &#10;&#10;		<a>Karplusian Forest</a><br>2 &#10;&#10;		<a>Mossfire Valley</a><br>4 &#10;&#10;		<a>Moutain</a><br>4 &#10;&#10;		<a>Wooded Foothills</a><br><hr>22 lands<br><br>4 &#10;&#10;		<a>Basking Rootwalla</a><br>4 &#10;&#10;		<a>Grim Lavamancer</a><br>4 &#10;&#10;		<a>Llanowar Elves</a><br>2 &#10;&#10;		<a>Phantom Centaur</a><br>2 &#10;&#10;		<a>Skirk Marauder</a><br>4 &#10;&#10;		<a>Wild Mongrel</a><br><hr>20 creatures<br><br></td>&#10;            <td>4 &#10;&#10;		<a>Call of the Herd</a><br>4 &#10;&#10;		<a>Elephant Guide</a><br>4 &#10;&#10;		<a>Firebolt</a><br>3 &#10;&#10;		<a>Violent Eruption</a><br>3 &#10;&#10;		<a>Volcanic Hammer</a><br><hr>18 other spells<br><br><div><b><i>Sideboard</i></b></div>3 &#10;&#10;		<a>Caller of the Claw</a><br>4 &#10;&#10;		<a>Compost</a><br>4 &#10;&#10;		<a>Ensnaring Bridge</a><br>2 &#10;&#10;		<a>Naturalize</a><br>1 &#10;&#10;		<a>Phantom Centaur</a><br>1 &#10;&#10;		<a>Violent Eruption</a><br><hr>15 sideboard cards<br><br></td>&#10;            <td>&#10;              <div>&#10;                &#10;              </div>&#10;            </td>&#10;          </tr>&#10;        </tbody></table>
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&multiverseid=10100000&type=card) 
-
-  
- 
-
-Gianluca Bevere 
-
-Pro Tour Slot Green-Blue
-
-[![View a sample hand of this deck](https://i.ormos.uk/b4/b1/b4b1cd4db83413dd60cb392a5774d1cb699cdbad1c855057956f91e70ab413bc.png)](https://web.archive.org/web/20090604064030/https://www.wizards.com/magic/samplehand.asp?x=sideboard/ptven03/lcqdecks&decknum=8) 
-
-[![Download a .dek file for use in Magic Online](https://i.ormos.uk/7d/67/7d67a37edff07800cb466fa53a1880fe4f5a9f5af21d4a85210e22956ee20ec0.png)](https://web.archive.org/web/20130701132238/http://www.wizards.com/magic/sideboardptven03lcqdecksx8.dek?x=sideboard/ptven03/lcqdecks&decknum=8) 
-
-  
- 
-
-<table>&#10;          <tbody><tr>&#10;            <td colspan="2">&#10;              <p>Main Deck</p>&#10;              <p>60 cards&#10;									</p>&#10;            </td>&#10;            <td>&#10;          </td></tr>&#10;          <tr>&#10;            <td>3 &#10;&#10;		<a>City of Brass</a><br>9 &#10;&#10;		<a>Forest</a><br>10 &#10;&#10;		<a>Island</a><br><hr>22 lands<br><br>4 &#10;&#10;		<a>Aquamoeba</a><br>4 &#10;&#10;		<a>Arrogant Wurm</a><br>4 &#10;&#10;		<a>Basking Rootwalla</a><br>3 &#10;&#10;		<a>Merfolk Looter</a><br>4 &#10;&#10;		<a>Wild Mongrel</a><br>3 &#10;&#10;		<a>Wonder</a><br><hr>22 creatures<br><br></td>&#10;            <td>4 &#10;&#10;		<a>Careful Study</a><br>4 &#10;&#10;		<a>Circular Logic</a><br>1 &#10;&#10;		<a>Deep Analysis</a><br>3 &#10;&#10;		<a>Quiet Speculation</a><br>3 &#10;&#10;		<a>Roar of Wurm</a><br>1 &#10;&#10;		<a>Upheaval</a><br><hr>16 other spells<br><br><div><b><i>Sideboard</i></b></div>2 &#10;&#10;		<a>Bearscape</a><br>1 &#10;&#10;		<a>Callous Oppressor</a><br>1 &#10;&#10;		<a>Naturalize</a><br>1 &#10;&#10;		<a>Ray of Revelation</a><br>1 &#10;&#10;		<a>Turbolent Dreams</a><br>3 &#10;&#10;		<a>Unsummon</a><br>1 &#10;&#10;		<a>Upheaval</a><br><hr>10 sideboard cards<br><br></td>&#10;            <td>&#10;              <div>&#10;                &#10;              </div>&#10;            </td>&#10;          </tr>&#10;        </tbody></table>
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&multiverseid=10100000&type=card)
+<section class="archive-deck" data-deck>
+<h2>Gianluca Bevere</h2>
+<p class="archive-deck-subtitle">Pro Tour Slot Green-Blue</p>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>22 lands</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=City+of+Brass">City of Brass</a></li>
+<li data-quantity="9"><span class="archive-deck-quantity">9</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Forest">Forest</a></li>
+<li data-quantity="10"><span class="archive-deck-quantity">10</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Island">Island</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>22 creatures</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Aquamoeba">Aquamoeba</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Arrogant+Wurm">Arrogant Wurm</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Basking+Rootwalla">Basking Rootwalla</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Merfolk+Looter">Merfolk Looter</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Wild+Mongrel">Wild Mongrel</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Wonder">Wonder</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>16 other spells</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Careful+Study">Careful Study</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Circular+Logic">Circular Logic</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Deep+Analysis">Deep Analysis</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Quiet+Speculation">Quiet Speculation</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Roar+of+Wurm">Roar of Wurm</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Upheaval">Upheaval</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (10)</h3>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Bearscape">Bearscape</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Callous+Oppressor">Callous Oppressor</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Naturalize">Naturalize</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Ray+of+Revelation">Ray of Revelation</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Turbolent+Dreams">Turbolent Dreams</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Unsummon">Unsummon</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Upheaval">Upheaval</a></li>
+</ul>
+</div>
+</div>
+</div>
+<p><a href="http://www.wizards.com/magic/sideboardptven03lcqdecksx8.dek?x=sideboard/ptven03/lcqdecks&amp;decknum=8">Download Magic Online deck</a></p>
+</section>

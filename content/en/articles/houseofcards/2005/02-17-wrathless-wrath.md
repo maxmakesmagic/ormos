@@ -612,7 +612,50 @@ Adam went a step farther. It's never enough to just tap down all opposing creatu
 
 I put a deck together based around the combo. There's nothing about the Cliffrider-Neko-Te party that Godo, Bandit Warlord doesn't like, and in a green-red Samurai deck, Isao has got to tag along. Some more Samurai, an Oathkeeper, and more stuff that like it when you attack and we're all set.
 
-<table><tbody><tr><td><img src="https://i.ormos.uk/dc/12/dc12b9c1e939289f6bee35666f67243cf213e7e463c41a5b1bfaaf30fa343ae2.jpg"></td><td><img src="https://i.ormos.uk/38/ff/38ffb626620d9bd97eb2e5a38f393ef8df8f46f3dea283a2c2e2f94cc092773f.jpg"></td><td><img src="https://i.ormos.uk/32/5e/325e174c0225ae0d3af86e47ee0fb571531bf284ace88b2b896e9599fd027c27.jpg"></td></tr>&#10;<tr><td><img src="https://i.ormos.uk/0a/72/0a72a998d97c36b5cf4d1301f2d7ccefceef07606590bfea8079f36a75eb5f74.jpg"></td><td>&#10;<table>&#10;<tbody><tr>&#10;<td colspan="3"><a href="https://web.archive.org/web/20090604144351/https://www.wizards.com/magic/samplehand.asp?x=mtgcom/daily/mg163&amp;decknum=1"><img alt="View a sample hand of this deck" src="https://i.ormos.uk/89/ee/89eebd5ce5d06d74c9ba059ac0595ba3e248212a27cb4e6d0fedc5dfc936cb40.gif"></a><p><b>Ronin Along</b><br> Online Extended Ronin Cliffrider deck<br>58 cards&#10;</p>&#10;</td>&#10;</tr>&#10;<tr>&#10;<td colspan="3"></td>&#10;</tr>&#10;<tr>&#10;<td>6 &#10;	<a>Mountain</a><br>6 &#10;	<a>Forest</a><br>4 &#10;	<a>Karplusan Forest</a><br>1 &#10;	<a>Okina, Temple to the Grandfathers</a><br>1 &#10;	<a>Shinka, the Bloodsoaked Keep</a><br>4 &#10;	<a>Shivan Oasis</a><br><hr>22 land&#10;&#10; &#10;            </td>&#10;<td>1 &#10;	<a>Fumiko the Lowblood</a><br>3 &#10;	<a>Godo, Bandit Warlord</a><br>4 &#10;	<a>Isao, Enlightened Bushi</a><br>4 &#10;	<a>Ronin Cliffrider</a><br>4 &#10;	<a>Ronin Houndmaster</a><br>4 &#10;	<a>Sakura-Tribe Elder</a><br><hr>20 creatures&#10;&#10; &#10;            </td>&#10;<td>1 &#10;	<a>Extra Arms</a><br>2 &#10;	<a>In the Web of War</a><br>4 &#10;	<a>Nature's Revolt</a><br>4 &#10;	<a>Neko-Te</a><br>1 &#10;	<a>Oathkeeper, Takeno's Daisho</a><br>4 &#10;	<a>Talisman of Impulse</a><br><hr>16 other spells&#10;&#10; &#10;            </td>&#10;</tr>&#10;</tbody></table>&#10;</td><td><img src="https://i.ormos.uk/67/d9/67d900e12213f689bdf605cf2c381fa91a32dd523050b5c0578e97908ada0ef8.jpg"></td></tr>&#10;<tr><td><img src="https://i.ormos.uk/c6/f8/c6f8d56b8b03dc3f42dd27f8009b8f96f45c517be16c894ba2ba4ed7f5fa26bb.jpg"></td><td><img src="https://i.ormos.uk/cf/28/cf28ee9cfec87fd7f73e406189f200b43515c2fe9faf07bc50acdde49dbd2bbe.jpg"></td><td><img src="https://i.ormos.uk/74/06/740650ba45b3ea48732dd5a4f68e29e4cdf7d6deead7ed98425e1ccdd08bc023.jpg"></td></tr>&#10;</tbody></table>
+<section class="archive-deck" data-deck>
+<h2>Ronin Along</h2>
+<p class="archive-deck-subtitle">Online Extended Ronin Cliffrider deck</p>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (58)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>22 land</h4>
+<ul>
+<li data-quantity="6"><span class="archive-deck-quantity">6</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Mountain">Mountain</a></li>
+<li data-quantity="6"><span class="archive-deck-quantity">6</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Forest">Forest</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Karplusan+Forest">Karplusan Forest</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Okina%2C+Temple+to+the+Grandfathers">Okina, Temple to the Grandfathers</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Shinka%2C+the+Bloodsoaked+Keep">Shinka, the Bloodsoaked Keep</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Shivan+Oasis">Shivan Oasis</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>20 creatures</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Fumiko+the+Lowblood">Fumiko the Lowblood</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Godo%2C+Bandit+Warlord">Godo, Bandit Warlord</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Isao%2C+Enlightened+Bushi">Isao, Enlightened Bushi</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Ronin+Cliffrider">Ronin Cliffrider</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Ronin+Houndmaster">Ronin Houndmaster</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Sakura-Tribe+Elder">Sakura-Tribe Elder</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>16 other spells</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Extra+Arms">Extra Arms</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=In+the+Web+of+War">In the Web of War</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Nature%27s+Revolt">Nature's Revolt</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Neko-Te">Neko-Te</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Oathkeeper%2C+Takeno%27s+Daisho">Oathkeeper, Takeno's Daisho</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Talisman+of+Impulse">Talisman of Impulse</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 An interesting consideration is the Talisman of Impulse inclusion. Those could easily be Rampant Growths or Wayfarer's Baubles. The more lands you have, the happier Nature's Revolt is. On the other hand, the more lands you fish out of your deck, the fewer there are to draw, and this deck has its share of 5- and 6-mana spells. I don't know which is better; what you include in your version is up to you.
 
@@ -628,7 +671,46 @@ Since you can't build an Imp deck with just one Imp, Travis made it tribal, then
 
 Unnatural Selection (for now, at least) interacts with Maddening Imp to destroy Walls as well. In the sweep through Oracle that changed things that cared about Walls to things that cared about whether a creature has “defender,” the Imp seems to have been overlooked. So Kaijin of the Vanishing Touch is very vulnerable to the Imp. And you can Unnaturally Select your opponent's Walls into Singing-Trees so that the Imp nails them too.
 
-<table><tbody><tr><td><img src="https://i.ormos.uk/dc/12/dc12b9c1e939289f6bee35666f67243cf213e7e463c41a5b1bfaaf30fa343ae2.jpg"></td><td><img src="https://i.ormos.uk/38/ff/38ffb626620d9bd97eb2e5a38f393ef8df8f46f3dea283a2c2e2f94cc092773f.jpg"></td><td><img src="https://i.ormos.uk/32/5e/325e174c0225ae0d3af86e47ee0fb571531bf284ace88b2b896e9599fd027c27.jpg"></td></tr>&#10;<tr><td><img src="https://i.ormos.uk/0a/72/0a72a998d97c36b5cf4d1301f2d7ccefceef07606590bfea8079f36a75eb5f74.jpg"></td><td>&#10;<table>&#10;<tbody><tr>&#10;<td colspan="3"><a href="https://web.archive.org/web/20090604144353/https://www.wizards.com/magic/samplehand.asp?x=mtgcom/daily/mg163&amp;decknum=2"><img alt="View a sample hand of this deck" src="https://i.ormos.uk/89/ee/89eebd5ce5d06d74c9ba059ac0595ba3e248212a27cb4e6d0fedc5dfc936cb40.gif"></a><p><b>Impwrath</b><br> Extended Imp deck<br>60 cards&#10;</p>&#10;</td>&#10;</tr>&#10;<tr>&#10;<td colspan="3"></td>&#10;</tr>&#10;<tr>&#10;<td>5 &#10;	<a>Island</a><br>11 &#10;	<a>Swamp</a><br>4 &#10;	<a>Polluted Delta</a><br>4 &#10;	<a>Tainted Isle</a><br><hr>24 land&#10;&#10; &#10;            </td>&#10;<td>4 &#10;	<a>Foul Imp</a><br>4 &#10;	<a>Maddening Imp</a><br>4 &#10;	<a>Ravenous Skirge</a><br>4 &#10;	<a>Tethered Skirge</a><br><hr>16 creatures&#10;&#10; &#10;            </td>&#10;<td>4 &#10;	<a>Lurking Skirge</a><br>4 &#10;	<a>Deluge</a><br>3 &#10;	<a>Peer Pressure</a><br>4 &#10;	<a>Terror</a><br>3 &#10;	<a>Unnatural Selection</a><br>2 &#10;	<a>Urza's Incubator</a><br><hr>20 other spells&#10;&#10; &#10;            </td>&#10;</tr>&#10;</tbody></table>&#10;</td><td><img src="https://i.ormos.uk/67/d9/67d900e12213f689bdf605cf2c381fa91a32dd523050b5c0578e97908ada0ef8.jpg"></td></tr>&#10;<tr><td><img src="https://i.ormos.uk/c6/f8/c6f8d56b8b03dc3f42dd27f8009b8f96f45c517be16c894ba2ba4ed7f5fa26bb.jpg"></td><td><img src="https://i.ormos.uk/cf/28/cf28ee9cfec87fd7f73e406189f200b43515c2fe9faf07bc50acdde49dbd2bbe.jpg"></td><td><img src="https://i.ormos.uk/74/06/740650ba45b3ea48732dd5a4f68e29e4cdf7d6deead7ed98425e1ccdd08bc023.jpg"></td></tr>&#10;</tbody></table>
+<section class="archive-deck" data-deck>
+<h2>Impwrath</h2>
+<p class="archive-deck-subtitle">Extended Imp deck</p>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>24 land</h4>
+<ul>
+<li data-quantity="5"><span class="archive-deck-quantity">5</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Island">Island</a></li>
+<li data-quantity="11"><span class="archive-deck-quantity">11</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Swamp">Swamp</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Polluted+Delta">Polluted Delta</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Tainted+Isle">Tainted Isle</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>16 creatures</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Foul+Imp">Foul Imp</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Maddening+Imp">Maddening Imp</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Ravenous+Skirge">Ravenous Skirge</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Tethered+Skirge">Tethered Skirge</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>20 other spells</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Lurking+Skirge">Lurking Skirge</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Deluge">Deluge</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Peer+Pressure">Peer Pressure</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Terror">Terror</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Unnatural+Selection">Unnatural Selection</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Urza%27s+Incubator">Urza's Incubator</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 What? No room for Chimney Imp?
 
@@ -646,7 +728,51 @@ That Which Was Taken can add divinity counters (yes, the very same ones) onto yo
 
 A word about the confusing nature of counter abilities. Look at Sensei Golden-Tail. Its counter-adding ability specifies that the target creature gets bushido 1 and is a Samurai. Since that's all wrapped up in the same ability, it's true forever after the ability resolves. Sensei Golden-Tail can leave play and it's still true. The counter can leave the creature and it's still true. This is not the case, however, for That Which Was Taken. This artifact has two separate abilities. One adds counters. The other grants an ability to creatures with that type of counter. If That Which Was Taken leaves play, the divinity counters it spread around are suddenly meaningless. An Elvish Piper with a divinity counter is a regular Elvish Piper—it's not indestructible if there isn't anything in play that says “Each permanent with a divinity counter on it is indestructible.” The Myojin are an exception. Each one defines what having a divinity counter on it means, so they'll still be indestructible even if That Which Was Taken leaves play.
 
-<table><tbody><tr><td><img src="https://i.ormos.uk/dc/12/dc12b9c1e939289f6bee35666f67243cf213e7e463c41a5b1bfaaf30fa343ae2.jpg"></td><td><img src="https://i.ormos.uk/38/ff/38ffb626620d9bd97eb2e5a38f393ef8df8f46f3dea283a2c2e2f94cc092773f.jpg"></td><td><img src="https://i.ormos.uk/32/5e/325e174c0225ae0d3af86e47ee0fb571531bf284ace88b2b896e9599fd027c27.jpg"></td></tr>&#10;<tr><td><img src="https://i.ormos.uk/0a/72/0a72a998d97c36b5cf4d1301f2d7ccefceef07606590bfea8079f36a75eb5f74.jpg"></td><td>&#10;<table>&#10;<tbody><tr>&#10;<td colspan="3"><a href="https://web.archive.org/web/20090604144354/https://www.wizards.com/magic/samplehand.asp?x=mtgcom/daily/mg163&amp;decknum=3"><img alt="View a sample hand of this deck" src="https://i.ormos.uk/89/ee/89eebd5ce5d06d74c9ba059ac0595ba3e248212a27cb4e6d0fedc5dfc936cb40.gif"></a><p><b>Divinity Infinity</b><br> Standard Myojin deck<br>60 cards&#10;</p>&#10;</td>&#10;</tr>&#10;<tr>&#10;<td colspan="3"></td>&#10;</tr>&#10;<tr>&#10;<td>11 &#10;	<a>Forest</a><br>1 &#10;	<a>Okina, Temple to the Grandfathers</a><br>4 &#10;	<a>Urza's Mine</a><br>4 &#10;	<a>Urza's Power Plant</a><br>4 &#10;	<a>Urza's Tower</a><br><hr>24 land&#10;&#10; &#10;            </td>&#10;<td>1 &#10;	<a>Darksteel Colossus</a><br>4 &#10;	<a>Elvish Piper</a><br>2 &#10;	<a>Myojin of Cleansing Fire</a><br>2 &#10;	<a>Myojin of Infinite Rage</a><br>4 &#10;	<a>Myojin of Life's Web</a><br>2 &#10;	<a>Myojin of Seeing Winds</a><br>1 &#10;	<a>Platinum Angel</a><br>2 &#10;	<a>Summoner's Egg</a><br><hr>18 creatures&#10;&#10; &#10;            </td>&#10;<td>3 &#10;	<a>Enshrined Memories</a><br>2 &#10;	<a>Reap and Sow</a><br>4 &#10;	<a>Sylvan Scrying</a><br>4 &#10;	<a>That Which Was Taken</a><br>4 &#10;	<a>Time of Need</a><br>1 &#10;	<a>Tooth and Nail</a><br><hr>18 other spells&#10;&#10; &#10;            </td>&#10;</tr>&#10;</tbody></table>&#10;</td><td><img src="https://i.ormos.uk/67/d9/67d900e12213f689bdf605cf2c381fa91a32dd523050b5c0578e97908ada0ef8.jpg"></td></tr>&#10;<tr><td><img src="https://i.ormos.uk/c6/f8/c6f8d56b8b03dc3f42dd27f8009b8f96f45c517be16c894ba2ba4ed7f5fa26bb.jpg"></td><td><img src="https://i.ormos.uk/cf/28/cf28ee9cfec87fd7f73e406189f200b43515c2fe9faf07bc50acdde49dbd2bbe.jpg"></td><td><img src="https://i.ormos.uk/74/06/740650ba45b3ea48732dd5a4f68e29e4cdf7d6deead7ed98425e1ccdd08bc023.jpg"></td></tr>&#10;</tbody></table>
+<section class="archive-deck" data-deck>
+<h2>Divinity Infinity</h2>
+<p class="archive-deck-subtitle">Standard Myojin deck</p>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>24 land</h4>
+<ul>
+<li data-quantity="11"><span class="archive-deck-quantity">11</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Forest">Forest</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Okina%2C+Temple+to+the+Grandfathers">Okina, Temple to the Grandfathers</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Urza%27s+Mine">Urza's Mine</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Urza%27s+Power+Plant">Urza's Power Plant</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Urza%27s+Tower">Urza's Tower</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>18 creatures</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Darksteel+Colossus">Darksteel Colossus</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Elvish+Piper">Elvish Piper</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Myojin+of+Cleansing+Fire">Myojin of Cleansing Fire</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Myojin+of+Infinite+Rage">Myojin of Infinite Rage</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Myojin+of+Life%27s+Web">Myojin of Life's Web</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Myojin+of+Seeing+Winds">Myojin of Seeing Winds</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Platinum+Angel">Platinum Angel</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Summoner%27s+Egg">Summoner's Egg</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>18 other spells</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Enshrined+Memories">Enshrined Memories</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Reap+and+Sow">Reap and Sow</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Sylvan+Scrying">Sylvan Scrying</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=That+Which+Was+Taken">That Which Was Taken</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Time+of+Need">Time of Need</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Tooth+and+Nail">Tooth and Nail</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 What's superfun is to add multiple divinity counters to the same Myojin. Say your Myojin of Cleansing Fire has three divinity counters on it. You can remove a counter to destroy all other creatures and still have it be indestructible twice over. Dare your opponent to play any new creatures.
 

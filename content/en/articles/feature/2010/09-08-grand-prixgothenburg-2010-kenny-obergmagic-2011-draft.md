@@ -68,113 +68,68 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
-#### Kenny Oberg
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (15)
-
-2 [Acidic Slime](https://web.archive.org/web/20100908000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAcidic%5D+%5BSlime%5D) 1 [Awakener Druid](https://web.archive.org/web/20100908000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAwakener%5D+%5BDruid%5D) 2 [Canyon Minotaur](https://web.archive.org/web/20100908000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCanyon%5D+%5BMinotaur%5D) 2 [Cudgel Troll](https://web.archive.org/web/20100908000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCudgel%5D+%5BTroll%5D) 1 [Garruk's Companion](https://web.archive.org/web/20100908000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGarruk%5D+%5BCompanion%5D) 1 [Greater Basilisk](https://web.archive.org/web/20100908000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGreater%5D+%5BBasilisk%5D) 1 [Mitotic Slime](https://web.archive.org/web/20100908000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMitotic%5D+%5BSlime%5D) 1 [Prodigal Pyromancer](https://web.archive.org/web/20100908000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BProdigal%5D+%5BPyromancer%5D) 2 [Sacred Wolf](https://web.archive.org/web/20100908000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSacred%5D+%5BWolf%5D) 1 [Sylvan Ranger](https://web.archive.org/web/20100908000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSylvan%5D+%5BRanger%5D) 1 [Yavimaya Wurm](https://web.archive.org/web/20100908000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BYavimaya%5D+%5BWurm%5D) 
-
-##### Sorcery (2)
-
-1 [Fireball](https://web.archive.org/web/20100908000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFireball%5D) 1 [Pyroclasm](https://web.archive.org/web/20100908000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPyroclasm%5D) 
-
-##### Instant (4)
-
-1 [Combust](https://web.archive.org/web/20100908000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCombust%5D) 1 [Doom Blade](https://web.archive.org/web/20100908000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDoom%5D+%5BBlade%5D) 1 [Fling](https://web.archive.org/web/20100908000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFling%5D) 1 [Plummet](https://web.archive.org/web/20100908000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlummet%5D) 
-
-##### Artifact (1)
-
-1 [Sorcerer's Strongbox](https://web.archive.org/web/20100908000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSorcerer%5D+%5BStrongbox%5D) 
-
-##### Enchantment (1)
-
-1 [Volcanic Strength](https://web.archive.org/web/20100908000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVolcanic%5D+%5BStrength%5D) 
-
-##### Land (17)
-
-10 [Forest](https://web.archive.org/web/20100908000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 6 [Mountain](https://web.archive.org/web/20100908000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 1 [Swamp](https://web.archive.org/web/20100908000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 
-
-40 Cards 
-
-##### Black (1)
-
-1 [Doom Blade](https://web.archive.org/web/20100908000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDoom%5D+%5BBlade%5D) 
-
-##### Red (8)
-
-2 [Canyon Minotaur](https://web.archive.org/web/20100908000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCanyon%5D+%5BMinotaur%5D) 1 [Prodigal Pyromancer](https://web.archive.org/web/20100908000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BProdigal%5D+%5BPyromancer%5D) 1 [Combust](https://web.archive.org/web/20100908000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCombust%5D) 1 [Fireball](https://web.archive.org/web/20100908000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFireball%5D) 1 [Fling](https://web.archive.org/web/20100908000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFling%5D) 1 [Pyroclasm](https://web.archive.org/web/20100908000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPyroclasm%5D) 1 [Volcanic Strength](https://web.archive.org/web/20100908000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVolcanic%5D+%5BStrength%5D) 
-
-##### Green (13)
-
-2 [Acidic Slime](https://web.archive.org/web/20100908000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAcidic%5D+%5BSlime%5D) 1 [Awakener Druid](https://web.archive.org/web/20100908000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAwakener%5D+%5BDruid%5D) 2 [Cudgel Troll](https://web.archive.org/web/20100908000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCudgel%5D+%5BTroll%5D) 1 [Garruk's Companion](https://web.archive.org/web/20100908000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGarruk%5D+%5BCompanion%5D) 1 [Greater Basilisk](https://web.archive.org/web/20100908000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGreater%5D+%5BBasilisk%5D) 1 [Mitotic Slime](https://web.archive.org/web/20100908000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMitotic%5D+%5BSlime%5D) 2 [Sacred Wolf](https://web.archive.org/web/20100908000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSacred%5D+%5BWolf%5D) 1 [Sylvan Ranger](https://web.archive.org/web/20100908000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSylvan%5D+%5BRanger%5D) 1 [Yavimaya Wurm](https://web.archive.org/web/20100908000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BYavimaya%5D+%5BWurm%5D) 1 [Plummet](https://web.archive.org/web/20100908000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlummet%5D) 
-
-##### Colorless (18)
-
-10 [Forest](https://web.archive.org/web/20100908000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 6 [Mountain](https://web.archive.org/web/20100908000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 1 [Swamp](https://web.archive.org/web/20100908000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 1 [Sorcerer's Strongbox](https://web.archive.org/web/20100908000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSorcerer%5D+%5BStrongbox%5D) 
-
-40 Cards 
-
-##### 1 (1)
-
-1 [Fireball](https://web.archive.org/web/20100908000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFireball%5D) 
-
-##### 2 (8)
-
-1 [Garruk's Companion](https://web.archive.org/web/20100908000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGarruk%5D+%5BCompanion%5D) 1 [Sylvan Ranger](https://web.archive.org/web/20100908000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSylvan%5D+%5BRanger%5D) 1 [Combust](https://web.archive.org/web/20100908000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCombust%5D) 1 [Doom Blade](https://web.archive.org/web/20100908000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDoom%5D+%5BBlade%5D) 1 [Fling](https://web.archive.org/web/20100908000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFling%5D) 1 [Plummet](https://web.archive.org/web/20100908000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlummet%5D) 1 [Pyroclasm](https://web.archive.org/web/20100908000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPyroclasm%5D) 1 [Volcanic Strength](https://web.archive.org/web/20100908000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVolcanic%5D+%5BStrength%5D) 
-
-##### 3 (4)
-
-1 [Awakener Druid](https://web.archive.org/web/20100908000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAwakener%5D+%5BDruid%5D) 1 [Prodigal Pyromancer](https://web.archive.org/web/20100908000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BProdigal%5D+%5BPyromancer%5D) 2 [Sacred Wolf](https://web.archive.org/web/20100908000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSacred%5D+%5BWolf%5D) 
-
-##### 4 (5)
-
-2 [Canyon Minotaur](https://web.archive.org/web/20100908000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCanyon%5D+%5BMinotaur%5D) 2 [Cudgel Troll](https://web.archive.org/web/20100908000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCudgel%5D+%5BTroll%5D) 1 [Sorcerer's Strongbox](https://web.archive.org/web/20100908000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSorcerer%5D+%5BStrongbox%5D) 
-
-##### 5 (4)
-
-2 [Acidic Slime](https://web.archive.org/web/20100908000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAcidic%5D+%5BSlime%5D) 1 [Greater Basilisk](https://web.archive.org/web/20100908000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGreater%5D+%5BBasilisk%5D) 1 [Mitotic Slime](https://web.archive.org/web/20100908000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMitotic%5D+%5BSlime%5D) 
-
-##### 6 (1)
-
-1 [Yavimaya Wurm](https://web.archive.org/web/20100908000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BYavimaya%5D+%5BWurm%5D) 
-
-23 Cards 
-
-##### Common (28)
-
-10 [Forest](https://web.archive.org/web/20100908000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 6 [Mountain](https://web.archive.org/web/20100908000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 1 [Swamp](https://web.archive.org/web/20100908000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 2 [Canyon Minotaur](https://web.archive.org/web/20100908000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCanyon%5D+%5BMinotaur%5D) 1 [Garruk's Companion](https://web.archive.org/web/20100908000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGarruk%5D+%5BCompanion%5D) 1 [Greater Basilisk](https://web.archive.org/web/20100908000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGreater%5D+%5BBasilisk%5D) 2 [Sacred Wolf](https://web.archive.org/web/20100908000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSacred%5D+%5BWolf%5D) 1 [Sylvan Ranger](https://web.archive.org/web/20100908000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSylvan%5D+%5BRanger%5D) 1 [Yavimaya Wurm](https://web.archive.org/web/20100908000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BYavimaya%5D+%5BWurm%5D) 1 [Fling](https://web.archive.org/web/20100908000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFling%5D) 1 [Plummet](https://web.archive.org/web/20100908000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlummet%5D) 1 [Volcanic Strength](https://web.archive.org/web/20100908000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVolcanic%5D+%5BStrength%5D) 
-
-##### Uncommon (10)
-
-2 [Acidic Slime](https://web.archive.org/web/20100908000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAcidic%5D+%5BSlime%5D) 1 [Awakener Druid](https://web.archive.org/web/20100908000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAwakener%5D+%5BDruid%5D) 2 [Cudgel Troll](https://web.archive.org/web/20100908000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCudgel%5D+%5BTroll%5D) 1 [Prodigal Pyromancer](https://web.archive.org/web/20100908000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BProdigal%5D+%5BPyromancer%5D) 1 [Combust](https://web.archive.org/web/20100908000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCombust%5D) 1 [Fireball](https://web.archive.org/web/20100908000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFireball%5D) 1 [Pyroclasm](https://web.archive.org/web/20100908000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPyroclasm%5D) 1 [Sorcerer's Strongbox](https://web.archive.org/web/20100908000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSorcerer%5D+%5BStrongbox%5D) 
-
-##### Rare (2)
-
-1 [Mitotic Slime](https://web.archive.org/web/20100908000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMitotic%5D+%5BSlime%5D) 1 [Doom Blade](https://web.archive.org/web/20100908000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDoom%5D+%5BBlade%5D) 
-
-40 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-
-[Deal Another Hand](https://web.archive.org/web/20100908000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Canyon+Minotaur)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Volcanic+Strength)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-
-a:22:{i:0;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"10";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Forest";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"6";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Mountain";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:5:"Swamp";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Acidic Slime";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Awakener Druid";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Canyon Minotaur";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Cudgel Troll";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Garruk's Companion";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Greater Basilisk";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Mitotic Slime";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Prodigal Pyromancer";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Sacred Wolf";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Sylvan Ranger";s:22:"field\_card\_image\_front";a:0:{}}}i:13;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Yavimaya Wurm";s:22:"field\_card\_image\_front";a:0:{}}}i:14;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:7:"Combust";s:22:"field\_card\_image\_front";a:0:{}}}i:15;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Doom Blade";s:22:"field\_card\_image\_front";a:0:{}}}i:16;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Fireball";s:22:"field\_card\_image\_front";a:0:{}}}i:17;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:5:"Fling";s:22:"field\_card\_image\_front";a:0:{}}}i:18;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:7:"Plummet";s:22:"field\_card\_image\_front";a:0:{}}}i:19;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Pyroclasm";s:22:"field\_card\_image\_front";a:0:{}}}i:20;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Sorcerer's Strongbox";s:22:"field\_card\_image\_front";a:0:{}}}i:21;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Volcanic Strength";s:22:"field\_card\_image\_front";a:0:{}}}} 
+<section class="archive-deck" data-deck id="kenny_oberg">
+<h2>Kenny Oberg</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (40)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (15)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAcidic%5D+%5BSlime%5D">Acidic Slime</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAwakener%5D+%5BDruid%5D">Awakener Druid</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCanyon%5D+%5BMinotaur%5D">Canyon Minotaur</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCudgel%5D+%5BTroll%5D">Cudgel Troll</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGarruk%5D+%5BCompanion%5D">Garruk's Companion</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGreater%5D+%5BBasilisk%5D">Greater Basilisk</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMitotic%5D+%5BSlime%5D">Mitotic Slime</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BProdigal%5D+%5BPyromancer%5D">Prodigal Pyromancer</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSacred%5D+%5BWolf%5D">Sacred Wolf</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSylvan%5D+%5BRanger%5D">Sylvan Ranger</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BYavimaya%5D+%5BWurm%5D">Yavimaya Wurm</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (2)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFireball%5D">Fireball</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPyroclasm%5D">Pyroclasm</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (4)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCombust%5D">Combust</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDoom%5D+%5BBlade%5D">Doom Blade</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFling%5D">Fling</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlummet%5D">Plummet</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (1)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSorcerer%5D+%5BStrongbox%5D">Sorcerer's Strongbox</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (1)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVolcanic%5D+%5BStrength%5D">Volcanic Strength</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (17)</h4>
+<ul>
+<li data-quantity="10"><span class="archive-deck-quantity">10</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D">Forest</a></li>
+<li data-quantity="6"><span class="archive-deck-quantity">6</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D">Mountain</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D">Swamp</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
   
 

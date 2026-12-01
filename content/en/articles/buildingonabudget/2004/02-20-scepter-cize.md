@@ -105,97 +105,58 @@ So once all these cool little tricks get going, what will the win condition be? 
 
 Are you ready to Scepter –cize? It is quite a workout!
 
-#### Building on a Budget: Scepter-cize!
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Sorcery (5)
-
-2 [Fabricate](https://web.archive.org/web/20040220000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFabricate%5D) 3 [Merchant Scroll](https://web.archive.org/web/20040220000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMerchant%5D+%5BScroll%5D) 
-
-##### Instant (20)
-
-4 [Boomerang](https://web.archive.org/web/20040220000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBoomerang%5D) 4 [Holy Day](https://web.archive.org/web/20040220000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHoly%5D+%5BDay%5D) 1 [Brain Freeze](https://web.archive.org/web/20040220000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrain%5D+%5BFreeze%5D) 1 [Dream's Grip](https://web.archive.org/web/20040220000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDream%5D+%5BGrip%5D) 1 [Flash Counter](https://web.archive.org/web/20040220000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlash%5D+%5BCounter%5D) 1 [Metamorphose](https://web.archive.org/web/20040220000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMetamorphose%5D) 4 [Rewind](https://web.archive.org/web/20040220000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRewind%5D) 4 [Mana Leak](https://web.archive.org/web/20040220000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMana%5D+%5BLeak%5D) 
-
-##### Artifact (8)
-
-4 [Isochron Scepter](https://web.archive.org/web/20040220000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsochron%5D+%5BScepter%5D) 4 [Sun Droplet](https://web.archive.org/web/20040220000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSun%5D+%5BDroplet%5D) 
-
-##### Enchantment (2)
-
-2 [Mobilization](https://web.archive.org/web/20040220000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMobilization%5D) 
-
-##### Land (25)
-
-14 [Island](https://web.archive.org/web/20040220000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 5 [Plains](https://web.archive.org/web/20040220000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 2 [Temple of the False God](https://web.archive.org/web/20040220000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTemple%5D+%5Bof%5D+%5Bthe%5D+%5BFalse%5D+%5BGod%5D) 4 [Coastal Tower](https://web.archive.org/web/20040220000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCoastal%5D+%5BTower%5D) 
-
-60 Cards 
-
-##### White (6)
-
-4 [Holy Day](https://web.archive.org/web/20040220000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHoly%5D+%5BDay%5D) 2 [Mobilization](https://web.archive.org/web/20040220000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMobilization%5D) 
-
-##### Blue (21)
-
-4 [Boomerang](https://web.archive.org/web/20040220000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBoomerang%5D) 1 [Brain Freeze](https://web.archive.org/web/20040220000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrain%5D+%5BFreeze%5D) 1 [Dream's Grip](https://web.archive.org/web/20040220000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDream%5D+%5BGrip%5D) 1 [Flash Counter](https://web.archive.org/web/20040220000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlash%5D+%5BCounter%5D) 1 [Metamorphose](https://web.archive.org/web/20040220000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMetamorphose%5D) 2 [Fabricate](https://web.archive.org/web/20040220000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFabricate%5D) 4 [Rewind](https://web.archive.org/web/20040220000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRewind%5D) 4 [Mana Leak](https://web.archive.org/web/20040220000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMana%5D+%5BLeak%5D) 3 [Merchant Scroll](https://web.archive.org/web/20040220000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMerchant%5D+%5BScroll%5D) 
-
-##### Colorless (33)
-
-14 [Island](https://web.archive.org/web/20040220000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 5 [Plains](https://web.archive.org/web/20040220000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 2 [Temple of the False God](https://web.archive.org/web/20040220000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTemple%5D+%5Bof%5D+%5Bthe%5D+%5BFalse%5D+%5BGod%5D) 4 [Coastal Tower](https://web.archive.org/web/20040220000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCoastal%5D+%5BTower%5D) 4 [Isochron Scepter](https://web.archive.org/web/20040220000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsochron%5D+%5BScepter%5D) 4 [Sun Droplet](https://web.archive.org/web/20040220000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSun%5D+%5BDroplet%5D) 
-
-60 Cards 
-
-##### 1 (5)
-
-4 [Holy Day](https://web.archive.org/web/20040220000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHoly%5D+%5BDay%5D) 1 [Dream's Grip](https://web.archive.org/web/20040220000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDream%5D+%5BGrip%5D) 
-
-##### 2 (22)
-
-4 [Boomerang](https://web.archive.org/web/20040220000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBoomerang%5D) 1 [Brain Freeze](https://web.archive.org/web/20040220000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrain%5D+%5BFreeze%5D) 1 [Flash Counter](https://web.archive.org/web/20040220000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlash%5D+%5BCounter%5D) 1 [Metamorphose](https://web.archive.org/web/20040220000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMetamorphose%5D) 4 [Isochron Scepter](https://web.archive.org/web/20040220000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsochron%5D+%5BScepter%5D) 4 [Mana Leak](https://web.archive.org/web/20040220000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMana%5D+%5BLeak%5D) 3 [Merchant Scroll](https://web.archive.org/web/20040220000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMerchant%5D+%5BScroll%5D) 4 [Sun Droplet](https://web.archive.org/web/20040220000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSun%5D+%5BDroplet%5D) 
-
-##### 3 (4)
-
-2 [Fabricate](https://web.archive.org/web/20040220000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFabricate%5D) 2 [Mobilization](https://web.archive.org/web/20040220000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMobilization%5D) 
-
-##### 4 (4)
-
-4 [Rewind](https://web.archive.org/web/20040220000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRewind%5D) 
-
-35 Cards 
-
-##### Common (33)
-
-14 [Island](https://web.archive.org/web/20040220000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 5 [Plains](https://web.archive.org/web/20040220000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 4 [Boomerang](https://web.archive.org/web/20040220000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBoomerang%5D) 4 [Holy Day](https://web.archive.org/web/20040220000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHoly%5D+%5BDay%5D) 1 [Dream's Grip](https://web.archive.org/web/20040220000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDream%5D+%5BGrip%5D) 1 [Flash Counter](https://web.archive.org/web/20040220000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlash%5D+%5BCounter%5D) 4 [Mana Leak](https://web.archive.org/web/20040220000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMana%5D+%5BLeak%5D) 
-
-##### Uncommon (25)
-
-2 [Temple of the False God](https://web.archive.org/web/20040220000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTemple%5D+%5Bof%5D+%5Bthe%5D+%5BFalse%5D+%5BGod%5D) 4 [Coastal Tower](https://web.archive.org/web/20040220000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCoastal%5D+%5BTower%5D) 1 [Brain Freeze](https://web.archive.org/web/20040220000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrain%5D+%5BFreeze%5D) 1 [Metamorphose](https://web.archive.org/web/20040220000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMetamorphose%5D) 4 [Isochron Scepter](https://web.archive.org/web/20040220000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsochron%5D+%5BScepter%5D) 2 [Fabricate](https://web.archive.org/web/20040220000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFabricate%5D) 4 [Rewind](https://web.archive.org/web/20040220000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRewind%5D) 3 [Merchant Scroll](https://web.archive.org/web/20040220000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMerchant%5D+%5BScroll%5D) 4 [Sun Droplet](https://web.archive.org/web/20040220000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSun%5D+%5BDroplet%5D) 
-
-##### Rare (2)
-
-2 [Mobilization](https://web.archive.org/web/20040220000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMobilization%5D) 
-
-60 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-
-[Deal Another Hand](https://web.archive.org/web/20040220000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Flash+Counter)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Rewind)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Merchant+Scroll)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Coastal+Tower)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Sun+Droplet)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Plains)
-
-a:17:{i:0;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"14";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Island";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"5";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Plains";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:23:"Temple of the False God";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Coastal Tower";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Boomerang";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Holy Day";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Brain Freeze";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Dream's Grip";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Flash Counter";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Metamorphose";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Isochron Scepter";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Fabricate";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Rewind";s:22:"field\_card\_image\_front";a:0:{}}}i:13;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Mana Leak";s:22:"field\_card\_image\_front";a:0:{}}}i:14;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Mobilization";s:22:"field\_card\_image\_front";a:0:{}}}i:15;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Merchant Scroll";s:22:"field\_card\_image\_front";a:0:{}}}i:16;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Sun Droplet";s:22:"field\_card\_image\_front";a:0:{}}}} 
+<section class="archive-deck" data-deck id="building_on_a_budget_scepter-cize">
+<h2>Building on a Budget: Scepter-cize!</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Sorcery (5)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFabricate%5D">Fabricate</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMerchant%5D+%5BScroll%5D">Merchant Scroll</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (20)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBoomerang%5D">Boomerang</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHoly%5D+%5BDay%5D">Holy Day</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrain%5D+%5BFreeze%5D">Brain Freeze</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDream%5D+%5BGrip%5D">Dream's Grip</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlash%5D+%5BCounter%5D">Flash Counter</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMetamorphose%5D">Metamorphose</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRewind%5D">Rewind</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMana%5D+%5BLeak%5D">Mana Leak</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (8)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsochron%5D+%5BScepter%5D">Isochron Scepter</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSun%5D+%5BDroplet%5D">Sun Droplet</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (2)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMobilization%5D">Mobilization</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (25)</h4>
+<ul>
+<li data-quantity="14"><span class="archive-deck-quantity">14</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D">Island</a></li>
+<li data-quantity="5"><span class="archive-deck-quantity">5</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D">Plains</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTemple%5D+%5Bof%5D+%5Bthe%5D+%5BFalse%5D+%5BGod%5D">Temple of the False God</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCoastal%5D+%5BTower%5D">Coastal Tower</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 This deck is all about control. You use countermagic and [Sun Droplet](https://web.archive.org/web/20040220000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sun+Droplet) to help buffer the beats until you can cast a Scepter with some goodie on it – hopefully something that is especially good against whatever deck you are playing against. There are a lot of 1-of targets because you can merchant Scroll up whichever one is good for you (minus the [Holy Day](https://web.archive.org/web/20040220000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Holy+Day) because it is White). I will go through the list of targets and what they are good for against various decks.
 

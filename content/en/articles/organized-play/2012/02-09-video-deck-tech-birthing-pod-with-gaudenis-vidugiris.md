@@ -74,108 +74,73 @@ render_recovery:
 ---
 Gaudenis Vidugiris shares his Standard deck from Pro Tour Dark Ascension, a Birthing Pod deck that took him to a 4-1 record in Friday's five Constructed rounds. 
 
-#### Gaudenis Vidugiris
-
-##### 
-
-[![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)](https://web.archive.org/web/20120209000000/http://magic.wizards.com/en/decklist/deck-list-fbee316a43de469a607526c7132293fc?n=Gaudenis%20Vidugiris)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (33)
-
-2 [Llanowar Elves](https://web.archive.org/web/20120209000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Llanowar]+[Elves]) 4 [Birds of Paradise](https://web.archive.org/web/20120209000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Birds]+[of]+[Paradise]) 4 [Avacyn's Pilgrim](https://web.archive.org/web/20120209000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Avacyn]+[Pilgrim]) 3 [Phantasmal Image](https://web.archive.org/web/20120209000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Phantasmal]+[Image]) 1 [Viridian Corrupter](https://web.archive.org/web/20120209000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Viridian]+[Corrupter]) 3 [Blade Splicer](https://web.archive.org/web/20120209000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Blade]+[Splicer]) 1 [Fiend Hunter](https://web.archive.org/web/20120209000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Fiend]+[Hunter]) 1 [Phyrexian Metamorph](https://web.archive.org/web/20120209000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Phyrexian]+[Metamorph]) 1 [Stonehorn Dignitary](https://web.archive.org/web/20120209000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Stonehorn]+[Dignitary]) 2 [Solemn Simulacrum](https://web.archive.org/web/20120209000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Solemn]+[Simulacrum]) 1 [Archon of Justice](https://web.archive.org/web/20120209000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Archon]+[of]+[Justice]) 1 [Geist-Honored Monk](https://web.archive.org/web/20120209000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Geist-Honored]+[Monk]) 1 [Acidic Slime](https://web.archive.org/web/20120209000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Acidic]+[Slime]) 1 [Sunblast Angel](https://web.archive.org/web/20120209000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sunblast]+[Angel]) 1 [Wurmcoil Engine](https://web.archive.org/web/20120209000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Wurmcoil]+[Engine]) 2 [Sun Titan](https://web.archive.org/web/20120209000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sun]+[Titan]) 1 [Elesh Norn, Grand Cenobite](https://web.archive.org/web/20120209000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Elesh]+[Norn,]+[Grand]+[Cenobite]) 1 [Strangleroot Geist](https://web.archive.org/web/20120209000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Strangleroot]+[Geist]) 2 [Viridian Emissary](https://web.archive.org/web/20120209000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Viridian]+[Emissary]) 
-
-##### Artifact (4)
-
-4 [Birthing Pod](https://web.archive.org/web/20120209000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Birthing]+[Pod]) 
-
-##### Land (23)
-
-1 [Sunpetal Grove](https://web.archive.org/web/20120209000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sunpetal]+[Grove]) 2 [Hinterland Harbor](https://web.archive.org/web/20120209000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Hinterland]+[Harbor]) 4 [Seachrome Coast](https://web.archive.org/web/20120209000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Seachrome]+[Coast]) 4 [Razorverge Thicket](https://web.archive.org/web/20120209000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Razorverge]+[Thicket]) 2 [Plains](https://web.archive.org/web/20120209000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Plains]) 1 [Island](https://web.archive.org/web/20120209000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Island]) 9 [Forest](https://web.archive.org/web/20120209000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Forest]) 
-
-60 Cards 
-
-##### Sideboard (15)
-
-1 [Viridian Corrupter](https://web.archive.org/web/20120209000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Viridian]+[Corrupter]) 1 [Acidic Slime](https://web.archive.org/web/20120209000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Acidic]+[Slime]) 1 [Sun Titan](https://web.archive.org/web/20120209000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sun]+[Titan]) 1 [Batterskull](https://web.archive.org/web/20120209000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Batterskull]) 1 [Leonin Relic-Warder](https://web.archive.org/web/20120209000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Leonin]+[Relic-Warder]) 1 [Karn Liberated](https://web.archive.org/web/20120209000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Karn]+[Liberated]) 2 [Timely Reinforcements](https://web.archive.org/web/20120209000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Timely]+[Reinforcements]) 4 [Ratchet Bomb](https://web.archive.org/web/20120209000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ratchet]+[Bomb]) 1 [Daybreak Ranger](https://web.archive.org/web/20120209000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Daybreak]+[Ranger]) 1 [Ray of Revelation](https://web.archive.org/web/20120209000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ray]+[of]+[Revelation]) 1 [Hollowhenge Scavenger](https://web.archive.org/web/20120209000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Hollowhenge]+[Scavenger]) 
-
-##### White (16)
-
-3 [Blade Splicer](https://web.archive.org/web/20120209000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Blade]+[Splicer]) 1 [Fiend Hunter](https://web.archive.org/web/20120209000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Fiend]+[Hunter]) 1 [Stonehorn Dignitary](https://web.archive.org/web/20120209000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Stonehorn]+[Dignitary]) 1 [Archon of Justice](https://web.archive.org/web/20120209000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Archon]+[of]+[Justice]) 1 [Geist-Honored Monk](https://web.archive.org/web/20120209000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Geist-Honored]+[Monk]) 1 [Sunblast Angel](https://web.archive.org/web/20120209000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sunblast]+[Angel]) 3 [Sun Titan](https://web.archive.org/web/20120209000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sun]+[Titan]) 1 [Elesh Norn, Grand Cenobite](https://web.archive.org/web/20120209000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Elesh]+[Norn,]+[Grand]+[Cenobite]) 1 [Leonin Relic-Warder](https://web.archive.org/web/20120209000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Leonin]+[Relic-Warder]) 2 [Timely Reinforcements](https://web.archive.org/web/20120209000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Timely]+[Reinforcements]) 1 [Ray of Revelation](https://web.archive.org/web/20120209000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ray]+[of]+[Revelation]) 
-
-##### Blue (4)
-
-3 [Phantasmal Image](https://web.archive.org/web/20120209000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Phantasmal]+[Image]) 1 [Phyrexian Metamorph](https://web.archive.org/web/20120209000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Phyrexian]+[Metamorph]) 
-
-##### Green (23)
-
-2 [Llanowar Elves](https://web.archive.org/web/20120209000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Llanowar]+[Elves]) 4 [Birds of Paradise](https://web.archive.org/web/20120209000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Birds]+[of]+[Paradise]) 4 [Avacyn's Pilgrim](https://web.archive.org/web/20120209000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Avacyn]+[Pilgrim]) 2 [Viridian Corrupter](https://web.archive.org/web/20120209000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Viridian]+[Corrupter]) 2 [Acidic Slime](https://web.archive.org/web/20120209000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Acidic]+[Slime]) 1 [Strangleroot Geist](https://web.archive.org/web/20120209000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Strangleroot]+[Geist]) 2 [Viridian Emissary](https://web.archive.org/web/20120209000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Viridian]+[Emissary]) 4 [Birthing Pod](https://web.archive.org/web/20120209000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Birthing]+[Pod]) 1 [Daybreak Ranger](https://web.archive.org/web/20120209000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Daybreak]+[Ranger]) 1 [Hollowhenge Scavenger](https://web.archive.org/web/20120209000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Hollowhenge]+[Scavenger]) 
-
-##### Colorless (32)
-
-1 [Sunpetal Grove](https://web.archive.org/web/20120209000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sunpetal]+[Grove]) 2 [Hinterland Harbor](https://web.archive.org/web/20120209000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Hinterland]+[Harbor]) 4 [Seachrome Coast](https://web.archive.org/web/20120209000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Seachrome]+[Coast]) 4 [Razorverge Thicket](https://web.archive.org/web/20120209000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Razorverge]+[Thicket]) 2 [Plains](https://web.archive.org/web/20120209000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Plains]) 1 [Island](https://web.archive.org/web/20120209000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Island]) 9 [Forest](https://web.archive.org/web/20120209000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Forest]) 2 [Solemn Simulacrum](https://web.archive.org/web/20120209000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Solemn]+[Simulacrum]) 1 [Wurmcoil Engine](https://web.archive.org/web/20120209000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Wurmcoil]+[Engine]) 1 [Batterskull](https://web.archive.org/web/20120209000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Batterskull]) 1 [Karn Liberated](https://web.archive.org/web/20120209000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Karn]+[Liberated]) 4 [Ratchet Bomb](https://web.archive.org/web/20120209000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ratchet]+[Bomb]) 
-
-75 Cards 
-
-##### 1 (10)
-
-2 [Llanowar Elves](https://web.archive.org/web/20120209000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Llanowar]+[Elves]) 4 [Birds of Paradise](https://web.archive.org/web/20120209000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Birds]+[of]+[Paradise]) 4 [Avacyn's Pilgrim](https://web.archive.org/web/20120209000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Avacyn]+[Pilgrim]) 
-
-##### 2 (12)
-
-3 [Phantasmal Image](https://web.archive.org/web/20120209000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Phantasmal]+[Image]) 1 [Strangleroot Geist](https://web.archive.org/web/20120209000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Strangleroot]+[Geist]) 2 [Viridian Emissary](https://web.archive.org/web/20120209000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Viridian]+[Emissary]) 1 [Leonin Relic-Warder](https://web.archive.org/web/20120209000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Leonin]+[Relic-Warder]) 4 [Ratchet Bomb](https://web.archive.org/web/20120209000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ratchet]+[Bomb]) 1 [Ray of Revelation](https://web.archive.org/web/20120209000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ray]+[of]+[Revelation]) 
-
-##### 3 (9)
-
-2 [Viridian Corrupter](https://web.archive.org/web/20120209000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Viridian]+[Corrupter]) 3 [Blade Splicer](https://web.archive.org/web/20120209000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Blade]+[Splicer]) 1 [Fiend Hunter](https://web.archive.org/web/20120209000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Fiend]+[Hunter]) 2 [Timely Reinforcements](https://web.archive.org/web/20120209000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Timely]+[Reinforcements]) 1 [Daybreak Ranger](https://web.archive.org/web/20120209000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Daybreak]+[Ranger]) 
-
-##### 4 (8)
-
-1 [Phyrexian Metamorph](https://web.archive.org/web/20120209000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Phyrexian]+[Metamorph]) 1 [Stonehorn Dignitary](https://web.archive.org/web/20120209000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Stonehorn]+[Dignitary]) 2 [Solemn Simulacrum](https://web.archive.org/web/20120209000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Solemn]+[Simulacrum]) 4 [Birthing Pod](https://web.archive.org/web/20120209000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Birthing]+[Pod]) 
-
-##### 5 (6)
-
-1 [Archon of Justice](https://web.archive.org/web/20120209000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Archon]+[of]+[Justice]) 1 [Geist-Honored Monk](https://web.archive.org/web/20120209000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Geist-Honored]+[Monk]) 2 [Acidic Slime](https://web.archive.org/web/20120209000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Acidic]+[Slime]) 1 [Batterskull](https://web.archive.org/web/20120209000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Batterskull]) 1 [Hollowhenge Scavenger](https://web.archive.org/web/20120209000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Hollowhenge]+[Scavenger]) 
-
-##### 6 (5)
-
-1 [Sunblast Angel](https://web.archive.org/web/20120209000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sunblast]+[Angel]) 1 [Wurmcoil Engine](https://web.archive.org/web/20120209000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Wurmcoil]+[Engine]) 3 [Sun Titan](https://web.archive.org/web/20120209000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sun]+[Titan]) 
-
-##### 7 (2)
-
-1 [Elesh Norn, Grand Cenobite](https://web.archive.org/web/20120209000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Elesh]+[Norn,]+[Grand]+[Cenobite]) 1 [Karn Liberated](https://web.archive.org/web/20120209000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Karn]+[Liberated]) 
-
-52 Cards 
-
-##### Common (22)
-
-2 [Plains](https://web.archive.org/web/20120209000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Plains]) 1 [Island](https://web.archive.org/web/20120209000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Island]) 9 [Forest](https://web.archive.org/web/20120209000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Forest]) 2 [Llanowar Elves](https://web.archive.org/web/20120209000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Llanowar]+[Elves]) 4 [Avacyn's Pilgrim](https://web.archive.org/web/20120209000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Avacyn]+[Pilgrim]) 1 [Stonehorn Dignitary](https://web.archive.org/web/20120209000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Stonehorn]+[Dignitary]) 2 [Viridian Emissary](https://web.archive.org/web/20120209000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Viridian]+[Emissary]) 1 [Ray of Revelation](https://web.archive.org/web/20120209000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ray]+[of]+[Revelation]) 
-
-##### Uncommon (10)
-
-2 [Viridian Corrupter](https://web.archive.org/web/20120209000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Viridian]+[Corrupter]) 1 [Fiend Hunter](https://web.archive.org/web/20120209000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Fiend]+[Hunter]) 2 [Acidic Slime](https://web.archive.org/web/20120209000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Acidic]+[Slime]) 1 [Strangleroot Geist](https://web.archive.org/web/20120209000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Strangleroot]+[Geist]) 1 [Leonin Relic-Warder](https://web.archive.org/web/20120209000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Leonin]+[Relic-Warder]) 2 [Timely Reinforcements](https://web.archive.org/web/20120209000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Timely]+[Reinforcements]) 1 [Hollowhenge Scavenger](https://web.archive.org/web/20120209000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Hollowhenge]+[Scavenger]) 
-
-##### Rare (36)
-
-1 [Sunpetal Grove](https://web.archive.org/web/20120209000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sunpetal]+[Grove]) 2 [Hinterland Harbor](https://web.archive.org/web/20120209000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Hinterland]+[Harbor]) 4 [Seachrome Coast](https://web.archive.org/web/20120209000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Seachrome]+[Coast]) 4 [Razorverge Thicket](https://web.archive.org/web/20120209000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Razorverge]+[Thicket]) 4 [Birds of Paradise](https://web.archive.org/web/20120209000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Birds]+[of]+[Paradise]) 3 [Phantasmal Image](https://web.archive.org/web/20120209000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Phantasmal]+[Image]) 3 [Blade Splicer](https://web.archive.org/web/20120209000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Blade]+[Splicer]) 1 [Phyrexian Metamorph](https://web.archive.org/web/20120209000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Phyrexian]+[Metamorph]) 2 [Solemn Simulacrum](https://web.archive.org/web/20120209000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Solemn]+[Simulacrum]) 1 [Archon of Justice](https://web.archive.org/web/20120209000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Archon]+[of]+[Justice]) 1 [Geist-Honored Monk](https://web.archive.org/web/20120209000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Geist-Honored]+[Monk]) 1 [Sunblast Angel](https://web.archive.org/web/20120209000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sunblast]+[Angel]) 4 [Birthing Pod](https://web.archive.org/web/20120209000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Birthing]+[Pod]) 4 [Ratchet Bomb](https://web.archive.org/web/20120209000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ratchet]+[Bomb]) 1 [Daybreak Ranger](https://web.archive.org/web/20120209000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Daybreak]+[Ranger]) 
-
-##### Mythic (7)
-
-1 [Wurmcoil Engine](https://web.archive.org/web/20120209000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Wurmcoil]+[Engine]) 3 [Sun Titan](https://web.archive.org/web/20120209000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sun]+[Titan]) 1 [Elesh Norn, Grand Cenobite](https://web.archive.org/web/20120209000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Elesh]+[Norn,]+[Grand]+[Cenobite]) 1 [Batterskull](https://web.archive.org/web/20120209000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Batterskull]) 1 [Karn Liberated](https://web.archive.org/web/20120209000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Karn]+[Liberated]) 
-
-75 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Sunpetal+Grove) 
-
-[Deal Another Hand](https://web.archive.org/web/20120209000000/http://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Blade+Splicer)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Phyrexian+Metamorph)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Razorverge+Thicket)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Sun+Titan)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Plains)
+<section class="archive-deck" data-deck id="gaudenis_vidugiris">
+<h2>Gaudenis Vidugiris</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (33)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Llanowar]+[Elves]">Llanowar Elves</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Birds]+[of]+[Paradise]">Birds of Paradise</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Avacyn]+[Pilgrim]">Avacyn's Pilgrim</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Phantasmal]+[Image]">Phantasmal Image</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Viridian]+[Corrupter]">Viridian Corrupter</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Blade]+[Splicer]">Blade Splicer</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Fiend]+[Hunter]">Fiend Hunter</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Phyrexian]+[Metamorph]">Phyrexian Metamorph</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Stonehorn]+[Dignitary]">Stonehorn Dignitary</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Solemn]+[Simulacrum]">Solemn Simulacrum</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Archon]+[of]+[Justice]">Archon of Justice</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Geist-Honored]+[Monk]">Geist-Honored Monk</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Acidic]+[Slime]">Acidic Slime</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sunblast]+[Angel]">Sunblast Angel</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Wurmcoil]+[Engine]">Wurmcoil Engine</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sun]+[Titan]">Sun Titan</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Elesh]+[Norn,]+[Grand]+[Cenobite]">Elesh Norn, Grand Cenobite</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Strangleroot]+[Geist]">Strangleroot Geist</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Viridian]+[Emissary]">Viridian Emissary</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Birthing]+[Pod]">Birthing Pod</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (23)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sunpetal]+[Grove]">Sunpetal Grove</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Hinterland]+[Harbor]">Hinterland Harbor</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Seachrome]+[Coast]">Seachrome Coast</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Razorverge]+[Thicket]">Razorverge Thicket</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Plains]">Plains</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Island]">Island</a></li>
+<li data-quantity="9"><span class="archive-deck-quantity">9</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Forest]">Forest</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (15)</h3>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Viridian]+[Corrupter]">Viridian Corrupter</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Acidic]+[Slime]">Acidic Slime</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sun]+[Titan]">Sun Titan</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Batterskull]">Batterskull</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Leonin]+[Relic-Warder]">Leonin Relic-Warder</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Karn]+[Liberated]">Karn Liberated</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Timely]+[Reinforcements]">Timely Reinforcements</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ratchet]+[Bomb]">Ratchet Bomb</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Daybreak]+[Ranger]">Daybreak Ranger</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ray]+[of]+[Revelation]">Ray of Revelation</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Hollowhenge]+[Scavenger]">Hollowhenge Scavenger</a></li>
+</ul>
+</div>
+</div>
+</div>
+</section>

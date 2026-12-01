@@ -103,89 +103,49 @@ Today's deck pays homage to those monsters we all know and love. Using three in 
 
 [Lava Hounds](https://web.archive.org/web/20040723000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lava+Hounds) brings up the rear as my classic red monster. This was always one of my favorite red creatures. 4 damage to me and 4 damage to you? Good deal, considering I get a giant hound out of the deal.
 
-#### Building on a Budget: Red Head (about 30 tickets)
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (20)
-
-4 [Slith Firewalker](https://web.archive.org/web/20040723000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSlith%5D+%5BFirewalker%5D) 4 [Iron Myr](https://web.archive.org/web/20040723000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIron%5D+%5BMyr%5D) 4 [Lava Hounds](https://web.archive.org/web/20040723000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLava%5D+%5BHounds%5D) 4 [Vulshok War Boar](https://web.archive.org/web/20040723000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVulshok%5D+%5BWar%5D+%5BBoar%5D) 4 [Arc-Slogger](https://web.archive.org/web/20040723000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArc-Slogger%5D) 
-
-##### Sorcery (8)
-
-4 [Volcanic Hammer](https://web.archive.org/web/20040723000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVolcanic%5D+%5BHammer%5D) 4 [Fireball](https://web.archive.org/web/20040723000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFireball%5D) 
-
-##### Instant (10)
-
-4 [Shrapnel Blast](https://web.archive.org/web/20040723000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShrapnel%5D+%5BBlast%5D) 2 [Beacon of Destruction](https://web.archive.org/web/20040723000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBeacon%5D+%5Bof%5D+%5BDestruction%5D) 4 [Magma Jet](https://web.archive.org/web/20040723000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMagma%5D+%5BJet%5D) 
-
-##### Land (22)
-
-14 [Mountain](https://web.archive.org/web/20040723000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 4 [Darksteel Citadel](https://web.archive.org/web/20040723000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDarksteel%5D+%5BCitadel%5D) 4 [Great Furnace](https://web.archive.org/web/20040723000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGreat%5D+%5BFurnace%5D) 
-
-60 Cards 
-
-##### Red (34)
-
-4 [Slith Firewalker](https://web.archive.org/web/20040723000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSlith%5D+%5BFirewalker%5D) 4 [Lava Hounds](https://web.archive.org/web/20040723000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLava%5D+%5BHounds%5D) 4 [Vulshok War Boar](https://web.archive.org/web/20040723000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVulshok%5D+%5BWar%5D+%5BBoar%5D) 4 [Arc-Slogger](https://web.archive.org/web/20040723000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArc-Slogger%5D) 4 [Shrapnel Blast](https://web.archive.org/web/20040723000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShrapnel%5D+%5BBlast%5D) 4 [Volcanic Hammer](https://web.archive.org/web/20040723000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVolcanic%5D+%5BHammer%5D) 2 [Beacon of Destruction](https://web.archive.org/web/20040723000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBeacon%5D+%5Bof%5D+%5BDestruction%5D) 4 [Fireball](https://web.archive.org/web/20040723000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFireball%5D) 4 [Magma Jet](https://web.archive.org/web/20040723000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMagma%5D+%5BJet%5D) 
-
-##### Colorless (26)
-
-14 [Mountain](https://web.archive.org/web/20040723000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 4 [Darksteel Citadel](https://web.archive.org/web/20040723000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDarksteel%5D+%5BCitadel%5D) 4 [Great Furnace](https://web.archive.org/web/20040723000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGreat%5D+%5BFurnace%5D) 4 [Iron Myr](https://web.archive.org/web/20040723000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIron%5D+%5BMyr%5D) 
-
-60 Cards 
-
-##### 1 (4)
-
-4 [Fireball](https://web.archive.org/web/20040723000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFireball%5D) 
-
-##### 2 (20)
-
-4 [Slith Firewalker](https://web.archive.org/web/20040723000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSlith%5D+%5BFirewalker%5D) 4 [Iron Myr](https://web.archive.org/web/20040723000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIron%5D+%5BMyr%5D) 4 [Shrapnel Blast](https://web.archive.org/web/20040723000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShrapnel%5D+%5BBlast%5D) 4 [Volcanic Hammer](https://web.archive.org/web/20040723000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVolcanic%5D+%5BHammer%5D) 4 [Magma Jet](https://web.archive.org/web/20040723000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMagma%5D+%5BJet%5D) 
-
-##### 4 (8)
-
-4 [Lava Hounds](https://web.archive.org/web/20040723000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLava%5D+%5BHounds%5D) 4 [Vulshok War Boar](https://web.archive.org/web/20040723000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVulshok%5D+%5BWar%5D+%5BBoar%5D) 
-
-##### 5 (6)
-
-4 [Arc-Slogger](https://web.archive.org/web/20040723000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArc-Slogger%5D) 2 [Beacon of Destruction](https://web.archive.org/web/20040723000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBeacon%5D+%5Bof%5D+%5BDestruction%5D) 
-
-38 Cards 
-
-##### Common (26)
-
-14 [Mountain](https://web.archive.org/web/20040723000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 4 [Great Furnace](https://web.archive.org/web/20040723000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGreat%5D+%5BFurnace%5D) 4 [Iron Myr](https://web.archive.org/web/20040723000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIron%5D+%5BMyr%5D) 4 [Volcanic Hammer](https://web.archive.org/web/20040723000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVolcanic%5D+%5BHammer%5D) 
-
-##### Uncommon (24)
-
-4 [Darksteel Citadel](https://web.archive.org/web/20040723000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDarksteel%5D+%5BCitadel%5D) 4 [Slith Firewalker](https://web.archive.org/web/20040723000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSlith%5D+%5BFirewalker%5D) 4 [Vulshok War Boar](https://web.archive.org/web/20040723000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVulshok%5D+%5BWar%5D+%5BBoar%5D) 4 [Shrapnel Blast](https://web.archive.org/web/20040723000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShrapnel%5D+%5BBlast%5D) 4 [Fireball](https://web.archive.org/web/20040723000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFireball%5D) 4 [Magma Jet](https://web.archive.org/web/20040723000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMagma%5D+%5BJet%5D) 
-
-##### Rare (10)
-
-4 [Lava Hounds](https://web.archive.org/web/20040723000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLava%5D+%5BHounds%5D) 4 [Arc-Slogger](https://web.archive.org/web/20040723000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArc-Slogger%5D) 2 [Beacon of Destruction](https://web.archive.org/web/20040723000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBeacon%5D+%5Bof%5D+%5BDestruction%5D) 
-
-60 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-
-[Deal Another Hand](https://web.archive.org/web/20040723000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Lava+Hounds)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Vulshok+War+Boar)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Fireball)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Magma+Jet)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Magma+Jet)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Arc-Slogger)
-
-a:13:{i:0;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"14";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Mountain";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Darksteel Citadel";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Great Furnace";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Slith Firewalker";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Iron Myr";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Lava Hounds";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Vulshok War Boar";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Arc-Slogger";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Shrapnel Blast";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Volcanic Hammer";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:21:"Beacon of Destruction";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Fireball";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Magma Jet";s:22:"field\_card\_image\_front";a:0:{}}}} 
+<section class="archive-deck" data-deck id="building_on_a_budget_red_head_about__tickets">
+<h2>Building on a Budget: Red Head (about 30 tickets)</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (20)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSlith%5D+%5BFirewalker%5D">Slith Firewalker</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIron%5D+%5BMyr%5D">Iron Myr</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLava%5D+%5BHounds%5D">Lava Hounds</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVulshok%5D+%5BWar%5D+%5BBoar%5D">Vulshok War Boar</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArc-Slogger%5D">Arc-Slogger</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (8)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVolcanic%5D+%5BHammer%5D">Volcanic Hammer</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFireball%5D">Fireball</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (10)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShrapnel%5D+%5BBlast%5D">Shrapnel Blast</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBeacon%5D+%5Bof%5D+%5BDestruction%5D">Beacon of Destruction</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMagma%5D+%5BJet%5D">Magma Jet</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (22)</h4>
+<ul>
+<li data-quantity="14"><span class="archive-deck-quantity">14</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D">Mountain</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDarksteel%5D+%5BCitadel%5D">Darksteel Citadel</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGreat%5D+%5BFurnace%5D">Great Furnace</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
  
 

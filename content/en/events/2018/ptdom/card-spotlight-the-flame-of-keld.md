@@ -65,205 +65,130 @@ The archetype was something of a spiritual successor to Blue-Red Wizards: more s
 
 The first name on my list was Reed Alexander. I looked for him during the Booster Draft rounds, and when I arrived at the table where he was playing, I didn't even need to check who was who. To my delight, Alexander was attacking with [Ghitu Lavarunner](https://web.archive.org/web/20180601000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ghitu+Lavarunner) and then cast [The Flame of Keld](https://web.archive.org/web/20180601000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=The+Flame+of+Keld).
 
-#### Reed Alexander's Blue-Red Draft Deck
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (13)
-
-1 [Adeliz, the Cinder Wind](https://web.archive.org/web/20180601000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAdeliz,%5D+%5Bthe%5D+%5BCinder%5D+%5BWind%5D) 1 [Academy Drake](https://web.archive.org/web/20180601000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAcademy%5D+%5BDrake%5D) 2 [Academy Journeymage](https://web.archive.org/web/20180601000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAcademy%5D+%5BJourneymage%5D) 1 [Vodalian Arcanist](https://web.archive.org/web/20180601000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVodalian%5D+%5BArcanist%5D) 4 [Ghitu Lavarunner](https://web.archive.org/web/20180601000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGhitu%5D+%5BLavarunner%5D) 2 [Ghitu Journeymage](https://web.archive.org/web/20180601000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGhitu%5D+%5BJourneymage%5D) 1 [Skizzik](https://web.archive.org/web/20180601000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkizzik%5D) 1 [Warcry Phoenix](https://web.archive.org/web/20180601000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWarcry%5D+%5BPhoenix%5D) 
-
-##### Sorcery (2)
-
-1 [Fight with Fire](https://web.archive.org/web/20180601000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFight%5D+%5Bwith%5D+%5BFire%5D) 1 [Warlord's Fury](https://web.archive.org/web/20180601000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWarlord%5D+%5BFury%5D) 
-
-##### Instant (6)
-
-2 [Opt](https://web.archive.org/web/20180601000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOpt%5D) 1 [Syncopate](https://web.archive.org/web/20180601000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSyncopate%5D) 1 [Shivan Fire](https://web.archive.org/web/20180601000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShivan%5D+%5BFire%5D) 2 [Run Amok](https://web.archive.org/web/20180601000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRun%5D+%5BAmok%5D) 
-
-##### Artifact (1)
-
-1 [Short Sword](https://web.archive.org/web/20180601000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShort%5D+%5BSword%5D) 
-
-##### Enchantment (2)
-
-1 [Time of Ice](https://web.archive.org/web/20180601000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTime%5D+%5Bof%5D+%5BIce%5D) 1 [The Flame of Keld](https://web.archive.org/web/20180601000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThe%5D+%5BFlame%5D+%5Bof%5D+%5BKeld%5D) 
-
-##### Land (16)
-
-7 [Island](https://web.archive.org/web/20180601000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 9 [Mountain](https://web.archive.org/web/20180601000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 
-
-40 Cards 
-
-##### Blue (8)
-
-1 [Academy Drake](https://web.archive.org/web/20180601000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAcademy%5D+%5BDrake%5D) 2 [Academy Journeymage](https://web.archive.org/web/20180601000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAcademy%5D+%5BJourneymage%5D) 2 [Opt](https://web.archive.org/web/20180601000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOpt%5D) 1 [Syncopate](https://web.archive.org/web/20180601000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSyncopate%5D) 1 [Time of Ice](https://web.archive.org/web/20180601000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTime%5D+%5Bof%5D+%5BIce%5D) 1 [Vodalian Arcanist](https://web.archive.org/web/20180601000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVodalian%5D+%5BArcanist%5D) 
-
-##### Red (14)
-
-1 [The Flame of Keld](https://web.archive.org/web/20180601000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThe%5D+%5BFlame%5D+%5Bof%5D+%5BKeld%5D) 4 [Ghitu Lavarunner](https://web.archive.org/web/20180601000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGhitu%5D+%5BLavarunner%5D) 2 [Ghitu Journeymage](https://web.archive.org/web/20180601000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGhitu%5D+%5BJourneymage%5D) 1 [Shivan Fire](https://web.archive.org/web/20180601000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShivan%5D+%5BFire%5D) 1 [Fight with Fire](https://web.archive.org/web/20180601000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFight%5D+%5Bwith%5D+%5BFire%5D) 1 [Warlord's Fury](https://web.archive.org/web/20180601000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWarlord%5D+%5BFury%5D) 2 [Run Amok](https://web.archive.org/web/20180601000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRun%5D+%5BAmok%5D) 1 [Skizzik](https://web.archive.org/web/20180601000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkizzik%5D) 1 [Warcry Phoenix](https://web.archive.org/web/20180601000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWarcry%5D+%5BPhoenix%5D) 
-
-##### Multi colored (1)
-
-1 [Adeliz, the Cinder Wind](https://web.archive.org/web/20180601000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAdeliz,%5D+%5Bthe%5D+%5BCinder%5D+%5BWind%5D) 
-
-##### Colorless (17)
-
-7 [Island](https://web.archive.org/web/20180601000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 9 [Mountain](https://web.archive.org/web/20180601000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 1 [Short Sword](https://web.archive.org/web/20180601000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShort%5D+%5BSword%5D) 
-
-40 Cards 
-
-##### 1 (10)
-
-1 [Short Sword](https://web.archive.org/web/20180601000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShort%5D+%5BSword%5D) 2 [Opt](https://web.archive.org/web/20180601000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOpt%5D) 1 [Syncopate](https://web.archive.org/web/20180601000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSyncopate%5D) 4 [Ghitu Lavarunner](https://web.archive.org/web/20180601000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGhitu%5D+%5BLavarunner%5D) 1 [Shivan Fire](https://web.archive.org/web/20180601000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShivan%5D+%5BFire%5D) 1 [Warlord's Fury](https://web.archive.org/web/20180601000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWarlord%5D+%5BFury%5D) 
-
-##### 2 (4)
-
-1 [Vodalian Arcanist](https://web.archive.org/web/20180601000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVodalian%5D+%5BArcanist%5D) 1 [The Flame of Keld](https://web.archive.org/web/20180601000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThe%5D+%5BFlame%5D+%5Bof%5D+%5BKeld%5D) 2 [Run Amok](https://web.archive.org/web/20180601000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRun%5D+%5BAmok%5D) 
-
-##### 3 (5)
-
-1 [Adeliz, the Cinder Wind](https://web.archive.org/web/20180601000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAdeliz,%5D+%5Bthe%5D+%5BCinder%5D+%5BWind%5D) 1 [Academy Drake](https://web.archive.org/web/20180601000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAcademy%5D+%5BDrake%5D) 2 [Ghitu Journeymage](https://web.archive.org/web/20180601000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGhitu%5D+%5BJourneymage%5D) 1 [Fight with Fire](https://web.archive.org/web/20180601000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFight%5D+%5Bwith%5D+%5BFire%5D) 
-
-##### 4 (3)
-
-1 [Time of Ice](https://web.archive.org/web/20180601000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTime%5D+%5Bof%5D+%5BIce%5D) 1 [Skizzik](https://web.archive.org/web/20180601000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkizzik%5D) 1 [Warcry Phoenix](https://web.archive.org/web/20180601000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWarcry%5D+%5BPhoenix%5D) 
-
-##### 5 (2)
-
-2 [Academy Journeymage](https://web.archive.org/web/20180601000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAcademy%5D+%5BJourneymage%5D) 
-
-24 Cards 
-
-##### Common (32)
-
-7 [Island](https://web.archive.org/web/20180601000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 9 [Mountain](https://web.archive.org/web/20180601000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 1 [Short Sword](https://web.archive.org/web/20180601000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShort%5D+%5BSword%5D) 1 [Academy Drake](https://web.archive.org/web/20180601000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAcademy%5D+%5BDrake%5D) 2 [Academy Journeymage](https://web.archive.org/web/20180601000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAcademy%5D+%5BJourneymage%5D) 1 [Syncopate](https://web.archive.org/web/20180601000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSyncopate%5D) 1 [Vodalian Arcanist](https://web.archive.org/web/20180601000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVodalian%5D+%5BArcanist%5D) 4 [Ghitu Lavarunner](https://web.archive.org/web/20180601000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGhitu%5D+%5BLavarunner%5D) 2 [Ghitu Journeymage](https://web.archive.org/web/20180601000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGhitu%5D+%5BJourneymage%5D) 1 [Shivan Fire](https://web.archive.org/web/20180601000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShivan%5D+%5BFire%5D) 1 [Warlord's Fury](https://web.archive.org/web/20180601000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWarlord%5D+%5BFury%5D) 2 [Run Amok](https://web.archive.org/web/20180601000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRun%5D+%5BAmok%5D) 
-
-##### Uncommon (8)
-
-1 [Adeliz, the Cinder Wind](https://web.archive.org/web/20180601000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAdeliz,%5D+%5Bthe%5D+%5BCinder%5D+%5BWind%5D) 2 [Opt](https://web.archive.org/web/20180601000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOpt%5D) 1 [Time of Ice](https://web.archive.org/web/20180601000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTime%5D+%5Bof%5D+%5BIce%5D) 1 [The Flame of Keld](https://web.archive.org/web/20180601000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThe%5D+%5BFlame%5D+%5Bof%5D+%5BKeld%5D) 1 [Fight with Fire](https://web.archive.org/web/20180601000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFight%5D+%5Bwith%5D+%5BFire%5D) 1 [Skizzik](https://web.archive.org/web/20180601000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkizzik%5D) 1 [Warcry Phoenix](https://web.archive.org/web/20180601000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWarcry%5D+%5BPhoenix%5D) 
-
-40 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-
-[Deal Another Hand](https://web.archive.org/web/20180601000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Time+of+Ice)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Run+Amok)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Run+Amok)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Academy+Journeymage)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Short+Sword)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-
-a:19:{i:0;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"7";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Island";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"9";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Mountain";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:23:"Adeliz, the Cinder Wind";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Short Sword";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Academy Drake";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Academy Journeymage";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:3:"Opt";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Syncopate";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Time of Ice";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Vodalian Arcanist";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"The Flame of Keld";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Ghitu Lavarunner";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Ghitu Journeymage";s:22:"field\_card\_image\_front";a:0:{}}}i:13;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Shivan Fire";s:22:"field\_card\_image\_front";a:0:{}}}i:14;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Fight with Fire";s:22:"field\_card\_image\_front";a:0:{}}}i:15;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Warlord's Fury";s:22:"field\_card\_image\_front";a:0:{}}}i:16;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Run Amok";s:22:"field\_card\_image\_front";a:0:{}}}i:17;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:7:"Skizzik";s:22:"field\_card\_image\_front";a:0:{}}}i:18;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Warcry Phoenix";s:22:"field\_card\_image\_front";a:0:{}}}} 
+<section class="archive-deck" data-deck id="reed_alexanders_blue-red_draft_deck">
+<h2>Reed Alexander's Blue-Red Draft Deck</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (40)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (13)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAdeliz,%5D+%5Bthe%5D+%5BCinder%5D+%5BWind%5D">Adeliz, the Cinder Wind</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAcademy%5D+%5BDrake%5D">Academy Drake</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAcademy%5D+%5BJourneymage%5D">Academy Journeymage</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVodalian%5D+%5BArcanist%5D">Vodalian Arcanist</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGhitu%5D+%5BLavarunner%5D">Ghitu Lavarunner</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGhitu%5D+%5BJourneymage%5D">Ghitu Journeymage</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkizzik%5D">Skizzik</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWarcry%5D+%5BPhoenix%5D">Warcry Phoenix</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (2)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFight%5D+%5Bwith%5D+%5BFire%5D">Fight with Fire</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWarlord%5D+%5BFury%5D">Warlord's Fury</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (6)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOpt%5D">Opt</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSyncopate%5D">Syncopate</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShivan%5D+%5BFire%5D">Shivan Fire</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRun%5D+%5BAmok%5D">Run Amok</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (1)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShort%5D+%5BSword%5D">Short Sword</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (2)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTime%5D+%5Bof%5D+%5BIce%5D">Time of Ice</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThe%5D+%5BFlame%5D+%5Bof%5D+%5BKeld%5D">The Flame of Keld</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (16)</h4>
+<ul>
+<li data-quantity="7"><span class="archive-deck-quantity">7</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D">Island</a></li>
+<li data-quantity="9"><span class="archive-deck-quantity">9</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D">Mountain</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 "That's right, I basically drafted my Standard deck," he chuckled, when I talked to him after the match. I was interested to hear whether the draft strategy had influenced his choice for Standard or the other way around?
 
 "The Standard deck came first. We got it from an online league, and then built upon that."
 
-#### Akerlund's Mono-Red Flame, 5-0 in a Competitive Standard League
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (16)
-
-4 [Bomat Courier](https://web.archive.org/web/20180601000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBomat%5D+%5BCourier%5D) 4 [Ghitu Lavarunner](https://web.archive.org/web/20180601000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGhitu%5D+%5BLavarunner%5D) 4 [Goblin Chainwhirler](https://web.archive.org/web/20180601000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BChainwhirler%5D) 4 [Soul-Scar Mage](https://web.archive.org/web/20180601000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoul-Scar%5D+%5BMage%5D) 
-
-##### Sorcery (2)
-
-2 [Warlord's Fury](https://web.archive.org/web/20180601000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWarlord%5D+%5BFury%5D) 
-
-##### Instant (18)
-
-4 [Abrade](https://web.archive.org/web/20180601000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAbrade%5D) 2 [Built to Smash](https://web.archive.org/web/20180601000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBuilt%5D+%5Bto%5D+%5BSmash%5D) 4 [Lightning Strike](https://web.archive.org/web/20180601000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLightning%5D+%5BStrike%5D) 4 [Shock](https://web.archive.org/web/20180601000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShock%5D) 4 [Wizard's Lightning](https://web.archive.org/web/20180601000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWizard%5D+%5BLightning%5D) 
-
-##### Enchantment (4)
-
-4 [The Flame of Keld](https://web.archive.org/web/20180601000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThe%5D+%5BFlame%5D+%5Bof%5D+%5BKeld%5D) 
-
-##### Land (20)
-
-20 [Mountain](https://web.archive.org/web/20180601000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 
-
-60 Cards 
-
-##### Sideboard (15)
-
-2 [Mountain](https://web.archive.org/web/20180601000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 1 [Chandra, Torch of Defiance](https://web.archive.org/web/20180601000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChandra,%5D+%5BTorch%5D+%5Bof%5D+%5BDefiance%5D) 2 [Chandra's Defeat](https://web.archive.org/web/20180601000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChandra%5D+%5BDefeat%5D) 3 [Fight with Fire](https://web.archive.org/web/20180601000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFight%5D+%5Bwith%5D+%5BFire%5D) 3 [Hazoret the Fervent](https://web.archive.org/web/20180601000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHazoret%5D+%5Bthe%5D+%5BFervent%5D) 4 [Magma Spray](https://web.archive.org/web/20180601000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMagma%5D+%5BSpray%5D) 
-
-##### Red (49)
-
-4 [Ghitu Lavarunner](https://web.archive.org/web/20180601000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGhitu%5D+%5BLavarunner%5D) 4 [Goblin Chainwhirler](https://web.archive.org/web/20180601000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BChainwhirler%5D) 4 [Soul-Scar Mage](https://web.archive.org/web/20180601000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoul-Scar%5D+%5BMage%5D) 2 [Warlord's Fury](https://web.archive.org/web/20180601000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWarlord%5D+%5BFury%5D) 4 [Abrade](https://web.archive.org/web/20180601000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAbrade%5D) 2 [Built to Smash](https://web.archive.org/web/20180601000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBuilt%5D+%5Bto%5D+%5BSmash%5D) 4 [Lightning Strike](https://web.archive.org/web/20180601000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLightning%5D+%5BStrike%5D) 4 [Shock](https://web.archive.org/web/20180601000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShock%5D) 4 [Wizard's Lightning](https://web.archive.org/web/20180601000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWizard%5D+%5BLightning%5D) 4 [The Flame of Keld](https://web.archive.org/web/20180601000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThe%5D+%5BFlame%5D+%5Bof%5D+%5BKeld%5D) 1 [Chandra, Torch of Defiance](https://web.archive.org/web/20180601000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChandra,%5D+%5BTorch%5D+%5Bof%5D+%5BDefiance%5D) 2 [Chandra's Defeat](https://web.archive.org/web/20180601000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChandra%5D+%5BDefeat%5D) 3 [Fight with Fire](https://web.archive.org/web/20180601000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFight%5D+%5Bwith%5D+%5BFire%5D) 3 [Hazoret the Fervent](https://web.archive.org/web/20180601000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHazoret%5D+%5Bthe%5D+%5BFervent%5D) 4 [Magma Spray](https://web.archive.org/web/20180601000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMagma%5D+%5BSpray%5D) 
-
-##### Colorless (26)
-
-4 [Bomat Courier](https://web.archive.org/web/20180601000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBomat%5D+%5BCourier%5D) 22 [Mountain](https://web.archive.org/web/20180601000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 
-
-75 Cards 
-
-##### 1 (26)
-
-4 [Bomat Courier](https://web.archive.org/web/20180601000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBomat%5D+%5BCourier%5D) 4 [Ghitu Lavarunner](https://web.archive.org/web/20180601000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGhitu%5D+%5BLavarunner%5D) 4 [Soul-Scar Mage](https://web.archive.org/web/20180601000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoul-Scar%5D+%5BMage%5D) 2 [Warlord's Fury](https://web.archive.org/web/20180601000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWarlord%5D+%5BFury%5D) 2 [Built to Smash](https://web.archive.org/web/20180601000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBuilt%5D+%5Bto%5D+%5BSmash%5D) 4 [Shock](https://web.archive.org/web/20180601000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShock%5D) 2 [Chandra's Defeat](https://web.archive.org/web/20180601000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChandra%5D+%5BDefeat%5D) 4 [Magma Spray](https://web.archive.org/web/20180601000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMagma%5D+%5BSpray%5D) 
-
-##### 2 (12)
-
-4 [Abrade](https://web.archive.org/web/20180601000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAbrade%5D) 4 [Lightning Strike](https://web.archive.org/web/20180601000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLightning%5D+%5BStrike%5D) 4 [The Flame of Keld](https://web.archive.org/web/20180601000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThe%5D+%5BFlame%5D+%5Bof%5D+%5BKeld%5D) 
-
-##### 3 (11)
-
-4 [Goblin Chainwhirler](https://web.archive.org/web/20180601000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BChainwhirler%5D) 4 [Wizard's Lightning](https://web.archive.org/web/20180601000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWizard%5D+%5BLightning%5D) 3 [Fight with Fire](https://web.archive.org/web/20180601000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFight%5D+%5Bwith%5D+%5BFire%5D) 
-
-##### 4 (4)
-
-1 [Chandra, Torch of Defiance](https://web.archive.org/web/20180601000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChandra,%5D+%5BTorch%5D+%5Bof%5D+%5BDefiance%5D) 3 [Hazoret the Fervent](https://web.archive.org/web/20180601000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHazoret%5D+%5Bthe%5D+%5BFervent%5D) 
-
-53 Cards 
-
-##### Common (41)
-
-4 [Ghitu Lavarunner](https://web.archive.org/web/20180601000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGhitu%5D+%5BLavarunner%5D) 2 [Warlord's Fury](https://web.archive.org/web/20180601000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWarlord%5D+%5BFury%5D) 2 [Built to Smash](https://web.archive.org/web/20180601000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBuilt%5D+%5Bto%5D+%5BSmash%5D) 4 [Lightning Strike](https://web.archive.org/web/20180601000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLightning%5D+%5BStrike%5D) 22 [Mountain](https://web.archive.org/web/20180601000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 3 [Hazoret the Fervent](https://web.archive.org/web/20180601000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHazoret%5D+%5Bthe%5D+%5BFervent%5D) 4 [Magma Spray](https://web.archive.org/web/20180601000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMagma%5D+%5BSpray%5D) 
-
-##### Uncommon (21)
-
-4 [Abrade](https://web.archive.org/web/20180601000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAbrade%5D) 4 [Shock](https://web.archive.org/web/20180601000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShock%5D) 4 [Wizard's Lightning](https://web.archive.org/web/20180601000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWizard%5D+%5BLightning%5D) 4 [The Flame of Keld](https://web.archive.org/web/20180601000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThe%5D+%5BFlame%5D+%5Bof%5D+%5BKeld%5D) 2 [Chandra's Defeat](https://web.archive.org/web/20180601000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChandra%5D+%5BDefeat%5D) 3 [Fight with Fire](https://web.archive.org/web/20180601000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFight%5D+%5Bwith%5D+%5BFire%5D) 
-
-##### Rare (12)
-
-4 [Bomat Courier](https://web.archive.org/web/20180601000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBomat%5D+%5BCourier%5D) 4 [Goblin Chainwhirler](https://web.archive.org/web/20180601000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BChainwhirler%5D) 4 [Soul-Scar Mage](https://web.archive.org/web/20180601000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoul-Scar%5D+%5BMage%5D) 
-
-##### Mythic (1)
-
-1 [Chandra, Torch of Defiance](https://web.archive.org/web/20180601000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChandra,%5D+%5BTorch%5D+%5Bof%5D+%5BDefiance%5D) 
-
-75 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Bomat+Courier)
-
-[Deal Another Hand](https://web.archive.org/web/20180601000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Built+to+Smash)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Lightning+Strike)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Shock)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Goblin+Chainwhirler)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Abrade)
-
-a:17:{i:0;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Bomat Courier";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Ghitu Lavarunner";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Goblin Chainwhirler";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Soul-Scar Mage";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Warlord's Fury";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Abrade";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Built to Smash";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Lightning Strike";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:5:"Shock";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Wizard's Lightning";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"The Flame of Keld";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"20";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Mountain";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:12:"planeswalker";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:26:"Chandra, Torch of Defiance";s:22:"field\_card\_image\_front";a:0:{}}}i:13;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Chandra's Defeat";s:22:"field\_card\_image\_front";a:0:{}}}i:14;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Fight with Fire";s:22:"field\_card\_image\_front";a:0:{}}}i:15;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Hazoret the Fervent";s:22:"field\_card\_image\_front";a:0:{}}}i:16;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Magma Spray";s:22:"field\_card\_image\_front";a:0:{}}}} 
+<section class="archive-deck" data-deck id="akerlunds_mono-red_flame_-_in_a_competitive_standard_league">
+<h2>Akerlund's Mono-Red Flame, 5-0 in a Competitive Standard League</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (16)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBomat%5D+%5BCourier%5D">Bomat Courier</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGhitu%5D+%5BLavarunner%5D">Ghitu Lavarunner</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BChainwhirler%5D">Goblin Chainwhirler</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoul-Scar%5D+%5BMage%5D">Soul-Scar Mage</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (2)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWarlord%5D+%5BFury%5D">Warlord's Fury</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (18)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAbrade%5D">Abrade</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBuilt%5D+%5Bto%5D+%5BSmash%5D">Built to Smash</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLightning%5D+%5BStrike%5D">Lightning Strike</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShock%5D">Shock</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWizard%5D+%5BLightning%5D">Wizard's Lightning</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThe%5D+%5BFlame%5D+%5Bof%5D+%5BKeld%5D">The Flame of Keld</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (20)</h4>
+<ul>
+<li data-quantity="20"><span class="archive-deck-quantity">20</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D">Mountain</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (15)</h3>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D">Mountain</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChandra,%5D+%5BTorch%5D+%5Bof%5D+%5BDefiance%5D">Chandra, Torch of Defiance</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChandra%5D+%5BDefeat%5D">Chandra's Defeat</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFight%5D+%5Bwith%5D+%5BFire%5D">Fight with Fire</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHazoret%5D+%5Bthe%5D+%5BFervent%5D">Hazoret the Fervent</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMagma%5D+%5BSpray%5D">Magma Spray</a></li>
+</ul>
+</div>
+</div>
+</div>
+</section>
 
 "For example, we decided to run fewer [Abrade](https://web.archive.org/web/20180601000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Abrade) and we found the perfect replacement in [Hungry Flames](https://web.archive.org/web/20180601000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hungry+Flames). Now only one of my spells doesn't deal damage to the opponent," Alexander said. "[Hungry Flames](https://web.archive.org/web/20180601000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hungry+Flames) is of course amazing with the Flame of Keld, as is [Goblin Chainwhirler](https://web.archive.org/web/20180601000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Chainwhirler), obviously."
 

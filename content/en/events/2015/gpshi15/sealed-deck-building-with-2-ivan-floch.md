@@ -93,107 +93,65 @@ The final product looked like this:
 ![](http://media.wizards.com/2015/events/gpshi15/Ivan-Flochs-final-RWb-deck.jpg)  
 *Ivan Floch’s final R/W/b deck.* 
 
-#### Ivan Floch – RWb Sealed deck, Grand Prix Shizuoka 2015
-
-##### 
-
- ![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (17)
-
-2 [Ainok Bond-Kin](https://web.archive.org/web/20150110000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAinok%5D+%5BBond-Kin%5D) 1 [Seeker of the Way](https://web.archive.org/web/20150110000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeeker%5D+%5Bof%5D+%5Bthe%5D+%5BWay%5D) 2 [Horde Ambusher](https://web.archive.org/web/20150110000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHorde%5D+%5BAmbusher%5D) 2 [Mardu Hordechief](https://web.archive.org/web/20150110000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMardu%5D+%5BHordechief%5D) 1 [Master of Pearls](https://web.archive.org/web/20150110000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMaster%5D+%5Bof%5D+%5BPearls%5D) 1 [Canyon Lurkers](https://web.archive.org/web/20150110000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCanyon%5D+%5BLurkers%5D) 1 [Ainok Tracker](https://web.archive.org/web/20150110000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAinok%5D+%5BTracker%5D) 1 [Ponyback Brigade](https://web.archive.org/web/20150110000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPonyback%5D+%5BBrigade%5D) 1 [Watcher of the Roost](https://web.archive.org/web/20150110000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWatcher%5D+%5Bof%5D+%5Bthe%5D+%5BRoost%5D) 1 [Timely Hordemate](https://web.archive.org/web/20150110000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTimely%5D+%5BHordemate%5D) 1 [Summit Prowler](https://web.archive.org/web/20150110000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSummit%5D+%5BProwler%5D) 2 [Alabaster Kirin](https://web.archive.org/web/20150110000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAlabaster%5D+%5BKirin%5D) 1 [Mardu Warshrieker](https://web.archive.org/web/20150110000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMardu%5D+%5BWarshrieker%5D) 
-
-##### Sorcery (2)
-
-1 [Tormenting Voice](https://web.archive.org/web/20150110000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTormenting%5D+%5BVoice%5D) 1 [Arrow Storm](https://web.archive.org/web/20150110000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArrow%5D+%5BStorm%5D) 
-
-##### Instant (3)
-
-1 [Defiant Strike](https://web.archive.org/web/20150110000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDefiant%5D+%5BStrike%5D) 1 [Mardu Charm](https://web.archive.org/web/20150110000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMardu%5D+%5BCharm%5D) 1 [Smite the Monstrous](https://web.archive.org/web/20150110000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSmite%5D+%5Bthe%5D+%5BMonstrous%5D) 
-
-##### Enchantment (1)
-
-1 [Suspension Field](https://web.archive.org/web/20150110000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSuspension%5D+%5BField%5D) 
-
-##### Land (17)
-
-1 [Bloodfell Caves](https://web.archive.org/web/20150110000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBloodfell%5D+%5BCaves%5D) 1 [Sandsteppe Citadel](https://web.archive.org/web/20150110000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSandsteppe%5D+%5BCitadel%5D) 1 [Swamp](https://web.archive.org/web/20150110000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 7 [Mountain](https://web.archive.org/web/20150110000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 7 [Plains](https://web.archive.org/web/20150110000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 
-
-40 Cards 
-
-##### White (13)
-
-2 [Ainok Bond-Kin](https://web.archive.org/web/20150110000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAinok%5D+%5BBond-Kin%5D) 1 [Seeker of the Way](https://web.archive.org/web/20150110000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeeker%5D+%5Bof%5D+%5Bthe%5D+%5BWay%5D) 2 [Mardu Hordechief](https://web.archive.org/web/20150110000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMardu%5D+%5BHordechief%5D) 1 [Master of Pearls](https://web.archive.org/web/20150110000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMaster%5D+%5Bof%5D+%5BPearls%5D) 1 [Watcher of the Roost](https://web.archive.org/web/20150110000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWatcher%5D+%5Bof%5D+%5Bthe%5D+%5BRoost%5D) 1 [Timely Hordemate](https://web.archive.org/web/20150110000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTimely%5D+%5BHordemate%5D) 2 [Alabaster Kirin](https://web.archive.org/web/20150110000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAlabaster%5D+%5BKirin%5D) 1 [Defiant Strike](https://web.archive.org/web/20150110000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDefiant%5D+%5BStrike%5D) 1 [Suspension Field](https://web.archive.org/web/20150110000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSuspension%5D+%5BField%5D) 1 [Smite the Monstrous](https://web.archive.org/web/20150110000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSmite%5D+%5Bthe%5D+%5BMonstrous%5D) 
-
-##### Red (8)
-
-2 [Horde Ambusher](https://web.archive.org/web/20150110000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHorde%5D+%5BAmbusher%5D) 1 [Canyon Lurkers](https://web.archive.org/web/20150110000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCanyon%5D+%5BLurkers%5D) 1 [Ainok Tracker](https://web.archive.org/web/20150110000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAinok%5D+%5BTracker%5D) 1 [Summit Prowler](https://web.archive.org/web/20150110000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSummit%5D+%5BProwler%5D) 1 [Mardu Warshrieker](https://web.archive.org/web/20150110000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMardu%5D+%5BWarshrieker%5D) 1 [Tormenting Voice](https://web.archive.org/web/20150110000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTormenting%5D+%5BVoice%5D) 1 [Arrow Storm](https://web.archive.org/web/20150110000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArrow%5D+%5BStorm%5D) 
-
-##### Multi colored (2)
-
-1 [Ponyback Brigade](https://web.archive.org/web/20150110000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPonyback%5D+%5BBrigade%5D) 1 [Mardu Charm](https://web.archive.org/web/20150110000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMardu%5D+%5BCharm%5D) 
-
-##### Colorless (17)
-
-1 [Bloodfell Caves](https://web.archive.org/web/20150110000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBloodfell%5D+%5BCaves%5D) 1 [Sandsteppe Citadel](https://web.archive.org/web/20150110000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSandsteppe%5D+%5BCitadel%5D) 1 [Swamp](https://web.archive.org/web/20150110000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 7 [Mountain](https://web.archive.org/web/20150110000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 7 [Plains](https://web.archive.org/web/20150110000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 
-
-40 Cards 
-
-##### 1 (1)
-
-1 [Defiant Strike](https://web.archive.org/web/20150110000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDefiant%5D+%5BStrike%5D) 
-
-##### 2 (8)
-
-2 [Ainok Bond-Kin](https://web.archive.org/web/20150110000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAinok%5D+%5BBond-Kin%5D) 1 [Seeker of the Way](https://web.archive.org/web/20150110000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeeker%5D+%5Bof%5D+%5Bthe%5D+%5BWay%5D) 2 [Horde Ambusher](https://web.archive.org/web/20150110000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHorde%5D+%5BAmbusher%5D) 1 [Master of Pearls](https://web.archive.org/web/20150110000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMaster%5D+%5Bof%5D+%5BPearls%5D) 1 [Tormenting Voice](https://web.archive.org/web/20150110000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTormenting%5D+%5BVoice%5D) 1 [Suspension Field](https://web.archive.org/web/20150110000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSuspension%5D+%5BField%5D) 
-
-##### 3 (4)
-
-2 [Mardu Hordechief](https://web.archive.org/web/20150110000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMardu%5D+%5BHordechief%5D) 1 [Watcher of the Roost](https://web.archive.org/web/20150110000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWatcher%5D+%5Bof%5D+%5Bthe%5D+%5BRoost%5D) 1 [Mardu Charm](https://web.archive.org/web/20150110000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMardu%5D+%5BCharm%5D) 
-
-##### 4 (6)
-
-1 [Timely Hordemate](https://web.archive.org/web/20150110000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTimely%5D+%5BHordemate%5D) 1 [Summit Prowler](https://web.archive.org/web/20150110000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSummit%5D+%5BProwler%5D) 2 [Alabaster Kirin](https://web.archive.org/web/20150110000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAlabaster%5D+%5BKirin%5D) 1 [Mardu Warshrieker](https://web.archive.org/web/20150110000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMardu%5D+%5BWarshrieker%5D) 1 [Smite the Monstrous](https://web.archive.org/web/20150110000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSmite%5D+%5Bthe%5D+%5BMonstrous%5D) 
-
-##### 5 (2)
-
-1 [Canyon Lurkers](https://web.archive.org/web/20150110000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCanyon%5D+%5BLurkers%5D) 1 [Arrow Storm](https://web.archive.org/web/20150110000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArrow%5D+%5BStorm%5D) 
-
-##### 6 (2)
-
-1 [Ainok Tracker](https://web.archive.org/web/20150110000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAinok%5D+%5BTracker%5D) 1 [Ponyback Brigade](https://web.archive.org/web/20150110000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPonyback%5D+%5BBrigade%5D) 
-
-23 Cards 
-
-##### Common (31)
-
-2 [Ainok Bond-Kin](https://web.archive.org/web/20150110000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAinok%5D+%5BBond-Kin%5D) 2 [Mardu Hordechief](https://web.archive.org/web/20150110000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMardu%5D+%5BHordechief%5D) 1 [Canyon Lurkers](https://web.archive.org/web/20150110000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCanyon%5D+%5BLurkers%5D) 1 [Ainok Tracker](https://web.archive.org/web/20150110000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAinok%5D+%5BTracker%5D) 1 [Ponyback Brigade](https://web.archive.org/web/20150110000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPonyback%5D+%5BBrigade%5D) 1 [Summit Prowler](https://web.archive.org/web/20150110000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSummit%5D+%5BProwler%5D) 2 [Alabaster Kirin](https://web.archive.org/web/20150110000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAlabaster%5D+%5BKirin%5D) 1 [Mardu Warshrieker](https://web.archive.org/web/20150110000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMardu%5D+%5BWarshrieker%5D) 1 [Defiant Strike](https://web.archive.org/web/20150110000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDefiant%5D+%5BStrike%5D) 1 [Tormenting Voice](https://web.archive.org/web/20150110000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTormenting%5D+%5BVoice%5D) 1 [Smite the Monstrous](https://web.archive.org/web/20150110000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSmite%5D+%5Bthe%5D+%5BMonstrous%5D) 1 [Arrow Storm](https://web.archive.org/web/20150110000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArrow%5D+%5BStorm%5D) 1 [Bloodfell Caves](https://web.archive.org/web/20150110000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBloodfell%5D+%5BCaves%5D) 1 [Swamp](https://web.archive.org/web/20150110000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 7 [Mountain](https://web.archive.org/web/20150110000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 7 [Plains](https://web.archive.org/web/20150110000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 
-
-##### Uncommon (8)
-
-1 [Seeker of the Way](https://web.archive.org/web/20150110000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeeker%5D+%5Bof%5D+%5Bthe%5D+%5BWay%5D) 2 [Horde Ambusher](https://web.archive.org/web/20150110000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHorde%5D+%5BAmbusher%5D) 1 [Watcher of the Roost](https://web.archive.org/web/20150110000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWatcher%5D+%5Bof%5D+%5Bthe%5D+%5BRoost%5D) 1 [Timely Hordemate](https://web.archive.org/web/20150110000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTimely%5D+%5BHordemate%5D) 1 [Suspension Field](https://web.archive.org/web/20150110000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSuspension%5D+%5BField%5D) 1 [Mardu Charm](https://web.archive.org/web/20150110000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMardu%5D+%5BCharm%5D) 1 [Sandsteppe Citadel](https://web.archive.org/web/20150110000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSandsteppe%5D+%5BCitadel%5D) 
-
-##### Rare (1)
-
-1 [Master of Pearls](https://web.archive.org/web/20150110000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMaster%5D+%5Bof%5D+%5BPearls%5D) 
-
-40 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Ainok+Bond-Kin)
-
-[Deal Another Hand](https://web.archive.org/web/20150110000000/http://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Alabaster+Kirin)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Plains)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Ainok+Tracker)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Sandsteppe+Citadel)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mardu+Warshrieker)
+<section class="archive-deck" data-deck id="ivan_floch__rwb_sealed_deck_grand_prix_shizuoka_">
+<h2>Ivan Floch – RWb Sealed deck, Grand Prix Shizuoka 2015</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (40)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (17)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAinok%5D+%5BBond-Kin%5D">Ainok Bond-Kin</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeeker%5D+%5Bof%5D+%5Bthe%5D+%5BWay%5D">Seeker of the Way</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHorde%5D+%5BAmbusher%5D">Horde Ambusher</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMardu%5D+%5BHordechief%5D">Mardu Hordechief</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMaster%5D+%5Bof%5D+%5BPearls%5D">Master of Pearls</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCanyon%5D+%5BLurkers%5D">Canyon Lurkers</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAinok%5D+%5BTracker%5D">Ainok Tracker</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPonyback%5D+%5BBrigade%5D">Ponyback Brigade</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWatcher%5D+%5Bof%5D+%5Bthe%5D+%5BRoost%5D">Watcher of the Roost</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTimely%5D+%5BHordemate%5D">Timely Hordemate</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSummit%5D+%5BProwler%5D">Summit Prowler</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAlabaster%5D+%5BKirin%5D">Alabaster Kirin</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMardu%5D+%5BWarshrieker%5D">Mardu Warshrieker</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (2)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTormenting%5D+%5BVoice%5D">Tormenting Voice</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArrow%5D+%5BStorm%5D">Arrow Storm</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (3)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDefiant%5D+%5BStrike%5D">Defiant Strike</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMardu%5D+%5BCharm%5D">Mardu Charm</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSmite%5D+%5Bthe%5D+%5BMonstrous%5D">Smite the Monstrous</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (1)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSuspension%5D+%5BField%5D">Suspension Field</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (17)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBloodfell%5D+%5BCaves%5D">Bloodfell Caves</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSandsteppe%5D+%5BCitadel%5D">Sandsteppe Citadel</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D">Swamp</a></li>
+<li data-quantity="7"><span class="archive-deck-quantity">7</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D">Mountain</a></li>
+<li data-quantity="7"><span class="archive-deck-quantity">7</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D">Plains</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 “For my 22nd and 23rd card, I had to choose between [Canyon Lurkers](https://web.archive.org/web/20150110000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Canyon+Lurkers), [Ainok Tracker](https://web.archive.org/web/20150110000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ainok+Tracker), [Kill Shot](https://web.archive.org/web/20150110000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kill+Shot), [Hordeling Outburst](https://web.archive.org/web/20150110000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hordeling+Outburst), and [Bloodfire Expert](https://web.archive.org/web/20150110000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bloodfire+Expert),” Floch said. He eventually went with the pair of morphs. Although they are not the strongest morphs, his opponents wouldn’t know that, and the bluffing potential is always there. 
 

@@ -157,89 +157,43 @@ A couple of strategic notes:
 
 My suggested turkey deck:
 
-#### CeleryStuffing.deq
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (28)
-
-4 [Rofellos, Llanowar Emissary](https://web.archive.org/web/20041123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRofellos,%5D+%5BLlanowar%5D+%5BEmissary%5D) 4 [Viridian Zealot](https://web.archive.org/web/20041123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BViridian%5D+%5BZealot%5D) 4 [Seedborn Muse](https://web.archive.org/web/20041123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeedborn%5D+%5BMuse%5D) 4 [Multani, Maro-Sorcerer](https://web.archive.org/web/20041123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMultani,%5D+%5BMaro-Sorcerer%5D) 4 [Jugan, the Rising Star](https://web.archive.org/web/20041123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJugan,%5D+%5Bthe%5D+%5BRising%5D+%5BStar%5D) 4 [Tornado Elemental](https://web.archive.org/web/20041123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTornado%5D+%5BElemental%5D) 4 [Verdant Force](https://web.archive.org/web/20041123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVerdant%5D+%5BForce%5D) 
-
-##### Artifact (8)
-
-4 [Staff of Domination](https://web.archive.org/web/20041123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStaff%5D+%5Bof%5D+%5BDomination%5D) 4 [Mind's Eye](https://web.archive.org/web/20041123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMind%5D+%5BEye%5D) 
-
-##### Land (24)
-
-1 [Gaea's Cradle](https://web.archive.org/web/20041123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGaea%5D+%5BCradle%5D) 4 [Tranquil Thicket](https://web.archive.org/web/20041123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTranquil%5D+%5BThicket%5D) 19 [Forest](https://web.archive.org/web/20041123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 
-
-60 Cards 
-
-##### Green (28)
-
-4 [Rofellos, Llanowar Emissary](https://web.archive.org/web/20041123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRofellos,%5D+%5BLlanowar%5D+%5BEmissary%5D) 4 [Viridian Zealot](https://web.archive.org/web/20041123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BViridian%5D+%5BZealot%5D) 4 [Seedborn Muse](https://web.archive.org/web/20041123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeedborn%5D+%5BMuse%5D) 4 [Multani, Maro-Sorcerer](https://web.archive.org/web/20041123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMultani,%5D+%5BMaro-Sorcerer%5D) 4 [Jugan, the Rising Star](https://web.archive.org/web/20041123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJugan,%5D+%5Bthe%5D+%5BRising%5D+%5BStar%5D) 4 [Tornado Elemental](https://web.archive.org/web/20041123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTornado%5D+%5BElemental%5D) 4 [Verdant Force](https://web.archive.org/web/20041123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVerdant%5D+%5BForce%5D) 
-
-##### Colorless (32)
-
-1 [Gaea's Cradle](https://web.archive.org/web/20041123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGaea%5D+%5BCradle%5D) 4 [Tranquil Thicket](https://web.archive.org/web/20041123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTranquil%5D+%5BThicket%5D) 19 [Forest](https://web.archive.org/web/20041123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 4 [Staff of Domination](https://web.archive.org/web/20041123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStaff%5D+%5Bof%5D+%5BDomination%5D) 4 [Mind's Eye](https://web.archive.org/web/20041123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMind%5D+%5BEye%5D) 
-
-60 Cards 
-
-##### 2 (8)
-
-4 [Rofellos, Llanowar Emissary](https://web.archive.org/web/20041123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRofellos,%5D+%5BLlanowar%5D+%5BEmissary%5D) 4 [Viridian Zealot](https://web.archive.org/web/20041123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BViridian%5D+%5BZealot%5D) 
-
-##### 3 (4)
-
-4 [Staff of Domination](https://web.archive.org/web/20041123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStaff%5D+%5Bof%5D+%5BDomination%5D) 
-
-##### 5 (8)
-
-4 [Seedborn Muse](https://web.archive.org/web/20041123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeedborn%5D+%5BMuse%5D) 4 [Mind's Eye](https://web.archive.org/web/20041123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMind%5D+%5BEye%5D) 
-
-##### 6 (8)
-
-4 [Multani, Maro-Sorcerer](https://web.archive.org/web/20041123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMultani,%5D+%5BMaro-Sorcerer%5D) 4 [Jugan, the Rising Star](https://web.archive.org/web/20041123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJugan,%5D+%5Bthe%5D+%5BRising%5D+%5BStar%5D) 
-
-##### 7 (4)
-
-4 [Tornado Elemental](https://web.archive.org/web/20041123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTornado%5D+%5BElemental%5D) 
-
-##### 8 (4)
-
-4 [Verdant Force](https://web.archive.org/web/20041123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVerdant%5D+%5BForce%5D) 
-
-36 Cards 
-
-##### Common (23)
-
-4 [Tranquil Thicket](https://web.archive.org/web/20041123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTranquil%5D+%5BThicket%5D) 19 [Forest](https://web.archive.org/web/20041123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 
-
-##### Rare (37)
-
-1 [Gaea's Cradle](https://web.archive.org/web/20041123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGaea%5D+%5BCradle%5D) 4 [Rofellos, Llanowar Emissary](https://web.archive.org/web/20041123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRofellos,%5D+%5BLlanowar%5D+%5BEmissary%5D) 4 [Viridian Zealot](https://web.archive.org/web/20041123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BViridian%5D+%5BZealot%5D) 4 [Seedborn Muse](https://web.archive.org/web/20041123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeedborn%5D+%5BMuse%5D) 4 [Multani, Maro-Sorcerer](https://web.archive.org/web/20041123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMultani,%5D+%5BMaro-Sorcerer%5D) 4 [Jugan, the Rising Star](https://web.archive.org/web/20041123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJugan,%5D+%5Bthe%5D+%5BRising%5D+%5BStar%5D) 4 [Tornado Elemental](https://web.archive.org/web/20041123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTornado%5D+%5BElemental%5D) 4 [Verdant Force](https://web.archive.org/web/20041123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVerdant%5D+%5BForce%5D) 4 [Staff of Domination](https://web.archive.org/web/20041123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStaff%5D+%5Bof%5D+%5BDomination%5D) 4 [Mind's Eye](https://web.archive.org/web/20041123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMind%5D+%5BEye%5D) 
-
-60 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Gaea%27s+Cradle)
-
-[Deal Another Hand](https://web.archive.org/web/20041123000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Rofellos%2C+Llanowar+Emissary)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Staff+of+Domination)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Tranquil+Thicket)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mind%27s+Eye)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Seedborn+Muse)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Multani%2C+Maro-Sorcerer)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Verdant+Force)
-
-a:12:{i:0;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Gaea's Cradle";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Tranquil Thicket";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"19";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Forest";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:27:"Rofellos, Llanowar Emissary";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Viridian Zealot";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Seedborn Muse";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:22:"Multani, Maro-Sorcerer";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:22:"Jugan, the Rising Star";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Tornado Elemental";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Verdant Force";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Staff of Domination";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Mind's Eye";s:22:"field\_card\_image\_front";a:0:{}}}} 
+<section class="archive-deck" data-deck id="celerystuffingdeq">
+<h2>CeleryStuffing.deq</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (28)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRofellos,%5D+%5BLlanowar%5D+%5BEmissary%5D">Rofellos, Llanowar Emissary</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BViridian%5D+%5BZealot%5D">Viridian Zealot</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeedborn%5D+%5BMuse%5D">Seedborn Muse</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMultani,%5D+%5BMaro-Sorcerer%5D">Multani, Maro-Sorcerer</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJugan,%5D+%5Bthe%5D+%5BRising%5D+%5BStar%5D">Jugan, the Rising Star</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTornado%5D+%5BElemental%5D">Tornado Elemental</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVerdant%5D+%5BForce%5D">Verdant Force</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (8)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStaff%5D+%5Bof%5D+%5BDomination%5D">Staff of Domination</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMind%5D+%5BEye%5D">Mind's Eye</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (24)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGaea%5D+%5BCradle%5D">Gaea's Cradle</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTranquil%5D+%5BThicket%5D">Tranquil Thicket</a></li>
+<li data-quantity="19"><span class="archive-deck-quantity">19</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D">Forest</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 ![Rofellos, Llanowar Emissary](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Rofellos%2C+Llanowar+Emissary)
 

@@ -89,119 +89,76 @@ For more on Abzan Control, check out [coverage of the World Championship](/en/ar
 
 [![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Jace%2C+Vryn%27s+Prodigy)](https://web.archive.org/web/20150904000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jace%2C+Vryn%27s+Prodigy)[![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Jace%2C+Telepath+Unbound)](https://web.archive.org/web/20150904000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jace%2C+Telepath+Unbound)
 
-#### LSV's Jeskai Tokens
-
-##### 
-
-[![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)](https://web.archive.org/web/20150904000000/http://magic.wizards.com/en/decklist/deck-list-0d1a57d58fac26c5a07bd90e875668ba?n=LSV%27s%20Jeskai%20Tokens)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (9)
-
-4 [Jace, Vryn's Prodigy](https://web.archive.org/web/20150904000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJace,%5D+%5BVryn%5D+%5BProdigy%5D) 4 [Hangarback Walker](https://web.archive.org/web/20150904000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHangarback%5D+%5BWalker%5D) 1 [Soulfire Grand Master](https://web.archive.org/web/20150904000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoulfire%5D+%5BGrand%5D+%5BMaster%5D) 
-
-##### Sorcery (8)
-
-4 [Treasure Cruise](https://web.archive.org/web/20150904000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTreasure%5D+%5BCruise%5D) 4 [Hordeling Outburst](https://web.archive.org/web/20150904000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHordeling%5D+%5BOutburst%5D) 
-
-##### Instant (14)
-
-4 [Stoke the Flames](https://web.archive.org/web/20150904000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStoke%5D+%5Bthe%5D+%5BFlames%5D) 3 [Raise the Alarm](https://web.archive.org/web/20150904000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRaise%5D+%5Bthe%5D+%5BAlarm%5D) 1 [Secure the Wastes](https://web.archive.org/web/20150904000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSecure%5D+%5Bthe%5D+%5BWastes%5D) 3 [Wild Slash](https://web.archive.org/web/20150904000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWild%5D+%5BSlash%5D) 2 [Valorous Stance](https://web.archive.org/web/20150904000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BValorous%5D+%5BStance%5D) 1 [Ojutai's Command](https://web.archive.org/web/20150904000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOjutai%5D+%5BCommand%5D) 
-
-##### Enchantment (4)
-
-4 [Jeskai Ascendancy](https://web.archive.org/web/20150904000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJeskai%5D+%5BAscendancy%5D) 
-
-##### Land (25)
-
-4 [Mystic Monastery](https://web.archive.org/web/20150904000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMystic%5D+%5BMonastery%5D) 3 [Shivan Reef](https://web.archive.org/web/20150904000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShivan%5D+%5BReef%5D) 3 [Battlefield Forge](https://web.archive.org/web/20150904000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBattlefield%5D+%5BForge%5D) 3 [Temple of Triumph](https://web.archive.org/web/20150904000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTemple%5D+%5Bof%5D+%5BTriumph%5D) 2 [Temple of Epiphany](https://web.archive.org/web/20150904000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTemple%5D+%5Bof%5D+%5BEpiphany%5D) 4 [Flooded Strand](https://web.archive.org/web/20150904000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlooded%5D+%5BStrand%5D) 2 [Island](https://web.archive.org/web/20150904000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 2 [Mountain](https://web.archive.org/web/20150904000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 2 [Plains](https://web.archive.org/web/20150904000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 
-
-60 Cards 
-
-##### Sideboard (15)
-
-3 [Sphinx's Tutelage](https://web.archive.org/web/20150904000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSphinx%5D+%5BTutelage%5D) 3 [Disdainful Stroke](https://web.archive.org/web/20150904000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDisdainful%5D+%5BStroke%5D) 2 [Negate](https://web.archive.org/web/20150904000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNegate%5D) 2 [Roast](https://web.archive.org/web/20150904000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRoast%5D) 2 [Dragonlord Ojutai](https://web.archive.org/web/20150904000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDragonlord%5D+%5BOjutai%5D) 2 [Anger of the Gods](https://web.archive.org/web/20150904000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAnger%5D+%5Bof%5D+%5Bthe%5D+%5BGods%5D) 1 [Arashin Cleric](https://web.archive.org/web/20150904000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArashin%5D+%5BCleric%5D) 
-
-##### White (8)
-
-3 [Raise the Alarm](https://web.archive.org/web/20150904000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRaise%5D+%5Bthe%5D+%5BAlarm%5D) 1 [Secure the Wastes](https://web.archive.org/web/20150904000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSecure%5D+%5Bthe%5D+%5BWastes%5D) 2 [Valorous Stance](https://web.archive.org/web/20150904000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BValorous%5D+%5BStance%5D) 1 [Soulfire Grand Master](https://web.archive.org/web/20150904000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoulfire%5D+%5BGrand%5D+%5BMaster%5D) 1 [Arashin Cleric](https://web.archive.org/web/20150904000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArashin%5D+%5BCleric%5D) 
-
-##### Blue (16)
-
-4 [Treasure Cruise](https://web.archive.org/web/20150904000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTreasure%5D+%5BCruise%5D) 4 [Jace, Vryn's Prodigy](https://web.archive.org/web/20150904000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJace,%5D+%5BVryn%5D+%5BProdigy%5D) 3 [Sphinx's Tutelage](https://web.archive.org/web/20150904000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSphinx%5D+%5BTutelage%5D) 3 [Disdainful Stroke](https://web.archive.org/web/20150904000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDisdainful%5D+%5BStroke%5D) 2 [Negate](https://web.archive.org/web/20150904000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNegate%5D) 
-
-##### Red (15)
-
-4 [Stoke the Flames](https://web.archive.org/web/20150904000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStoke%5D+%5Bthe%5D+%5BFlames%5D) 4 [Hordeling Outburst](https://web.archive.org/web/20150904000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHordeling%5D+%5BOutburst%5D) 3 [Wild Slash](https://web.archive.org/web/20150904000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWild%5D+%5BSlash%5D) 2 [Roast](https://web.archive.org/web/20150904000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRoast%5D) 2 [Anger of the Gods](https://web.archive.org/web/20150904000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAnger%5D+%5Bof%5D+%5Bthe%5D+%5BGods%5D) 
-
-##### Multi colored (7)
-
-4 [Jeskai Ascendancy](https://web.archive.org/web/20150904000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJeskai%5D+%5BAscendancy%5D) 1 [Ojutai's Command](https://web.archive.org/web/20150904000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOjutai%5D+%5BCommand%5D) 2 [Dragonlord Ojutai](https://web.archive.org/web/20150904000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDragonlord%5D+%5BOjutai%5D) 
-
-##### Colorless (29)
-
-4 [Mystic Monastery](https://web.archive.org/web/20150904000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMystic%5D+%5BMonastery%5D) 3 [Shivan Reef](https://web.archive.org/web/20150904000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShivan%5D+%5BReef%5D) 3 [Battlefield Forge](https://web.archive.org/web/20150904000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBattlefield%5D+%5BForge%5D) 3 [Temple of Triumph](https://web.archive.org/web/20150904000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTemple%5D+%5Bof%5D+%5BTriumph%5D) 2 [Temple of Epiphany](https://web.archive.org/web/20150904000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTemple%5D+%5Bof%5D+%5BEpiphany%5D) 4 [Flooded Strand](https://web.archive.org/web/20150904000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlooded%5D+%5BStrand%5D) 2 [Island](https://web.archive.org/web/20150904000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 2 [Mountain](https://web.archive.org/web/20150904000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 2 [Plains](https://web.archive.org/web/20150904000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 4 [Hangarback Walker](https://web.archive.org/web/20150904000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHangarback%5D+%5BWalker%5D) 
-
-75 Cards 
-
-##### 1 (4)
-
-1 [Secure the Wastes](https://web.archive.org/web/20150904000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSecure%5D+%5Bthe%5D+%5BWastes%5D) 3 [Wild Slash](https://web.archive.org/web/20150904000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWild%5D+%5BSlash%5D) 
-
-##### 2 (18)
-
-4 [Jace, Vryn's Prodigy](https://web.archive.org/web/20150904000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJace,%5D+%5BVryn%5D+%5BProdigy%5D) 3 [Raise the Alarm](https://web.archive.org/web/20150904000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRaise%5D+%5Bthe%5D+%5BAlarm%5D) 2 [Valorous Stance](https://web.archive.org/web/20150904000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BValorous%5D+%5BStance%5D) 1 [Soulfire Grand Master](https://web.archive.org/web/20150904000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoulfire%5D+%5BGrand%5D+%5BMaster%5D) 3 [Disdainful Stroke](https://web.archive.org/web/20150904000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDisdainful%5D+%5BStroke%5D) 2 [Negate](https://web.archive.org/web/20150904000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNegate%5D) 2 [Roast](https://web.archive.org/web/20150904000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRoast%5D) 1 [Arashin Cleric](https://web.archive.org/web/20150904000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArashin%5D+%5BCleric%5D) 
-
-##### 3 (13)
-
-4 [Jeskai Ascendancy](https://web.archive.org/web/20150904000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJeskai%5D+%5BAscendancy%5D) 4 [Hordeling Outburst](https://web.archive.org/web/20150904000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHordeling%5D+%5BOutburst%5D) 3 [Sphinx's Tutelage](https://web.archive.org/web/20150904000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSphinx%5D+%5BTutelage%5D) 2 [Anger of the Gods](https://web.archive.org/web/20150904000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAnger%5D+%5Bof%5D+%5Bthe%5D+%5BGods%5D) 
-
-##### 4 (5)
-
-4 [Stoke the Flames](https://web.archive.org/web/20150904000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStoke%5D+%5Bthe%5D+%5BFlames%5D) 1 [Ojutai's Command](https://web.archive.org/web/20150904000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOjutai%5D+%5BCommand%5D) 
-
-##### 5 (2)
-
-2 [Dragonlord Ojutai](https://web.archive.org/web/20150904000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDragonlord%5D+%5BOjutai%5D) 
-
-##### 8 (4)
-
-4 [Treasure Cruise](https://web.archive.org/web/20150904000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTreasure%5D+%5BCruise%5D) 
-
-46 Cards 
-
-##### Common (19)
-
-2 [Island](https://web.archive.org/web/20150904000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 2 [Mountain](https://web.archive.org/web/20150904000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 2 [Plains](https://web.archive.org/web/20150904000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 4 [Treasure Cruise](https://web.archive.org/web/20150904000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTreasure%5D+%5BCruise%5D) 3 [Raise the Alarm](https://web.archive.org/web/20150904000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRaise%5D+%5Bthe%5D+%5BAlarm%5D) 3 [Disdainful Stroke](https://web.archive.org/web/20150904000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDisdainful%5D+%5BStroke%5D) 2 [Negate](https://web.archive.org/web/20150904000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNegate%5D) 1 [Arashin Cleric](https://web.archive.org/web/20150904000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArashin%5D+%5BCleric%5D) 
-
-##### Uncommon (22)
-
-4 [Mystic Monastery](https://web.archive.org/web/20150904000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMystic%5D+%5BMonastery%5D) 4 [Stoke the Flames](https://web.archive.org/web/20150904000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStoke%5D+%5Bthe%5D+%5BFlames%5D) 4 [Hordeling Outburst](https://web.archive.org/web/20150904000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHordeling%5D+%5BOutburst%5D) 3 [Wild Slash](https://web.archive.org/web/20150904000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWild%5D+%5BSlash%5D) 2 [Valorous Stance](https://web.archive.org/web/20150904000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BValorous%5D+%5BStance%5D) 3 [Sphinx's Tutelage](https://web.archive.org/web/20150904000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSphinx%5D+%5BTutelage%5D) 2 [Roast](https://web.archive.org/web/20150904000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRoast%5D) 
-
-##### Rare (27)
-
-4 [Jeskai Ascendancy](https://web.archive.org/web/20150904000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJeskai%5D+%5BAscendancy%5D) 3 [Shivan Reef](https://web.archive.org/web/20150904000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShivan%5D+%5BReef%5D) 3 [Battlefield Forge](https://web.archive.org/web/20150904000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBattlefield%5D+%5BForge%5D) 3 [Temple of Triumph](https://web.archive.org/web/20150904000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTemple%5D+%5Bof%5D+%5BTriumph%5D) 2 [Temple of Epiphany](https://web.archive.org/web/20150904000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTemple%5D+%5Bof%5D+%5BEpiphany%5D) 4 [Flooded Strand](https://web.archive.org/web/20150904000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlooded%5D+%5BStrand%5D) 4 [Hangarback Walker](https://web.archive.org/web/20150904000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHangarback%5D+%5BWalker%5D) 1 [Secure the Wastes](https://web.archive.org/web/20150904000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSecure%5D+%5Bthe%5D+%5BWastes%5D) 1 [Ojutai's Command](https://web.archive.org/web/20150904000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOjutai%5D+%5BCommand%5D) 2 [Anger of the Gods](https://web.archive.org/web/20150904000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAnger%5D+%5Bof%5D+%5Bthe%5D+%5BGods%5D) 
-
-##### Mythic (7)
-
-4 [Jace, Vryn's Prodigy](https://web.archive.org/web/20150904000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJace,%5D+%5BVryn%5D+%5BProdigy%5D) 1 [Soulfire Grand Master](https://web.archive.org/web/20150904000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoulfire%5D+%5BGrand%5D+%5BMaster%5D) 2 [Dragonlord Ojutai](https://web.archive.org/web/20150904000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDragonlord%5D+%5BOjutai%5D) 
-
-75 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Jeskai+Ascendancy)
-
-[Deal Another Hand](https://web.archive.org/web/20150904000000/http://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Temple+of+Epiphany)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Jace%2C+Vryn%27s+Prodigy)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Jeskai+Ascendancy)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Stoke+the+Flames)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Valorous+Stance)
+<section class="archive-deck" data-deck id="lsvs_jeskai_tokens">
+<h2>LSV's Jeskai Tokens</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (9)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJace,%5D+%5BVryn%5D+%5BProdigy%5D">Jace, Vryn's Prodigy</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHangarback%5D+%5BWalker%5D">Hangarback Walker</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoulfire%5D+%5BGrand%5D+%5BMaster%5D">Soulfire Grand Master</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (8)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTreasure%5D+%5BCruise%5D">Treasure Cruise</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHordeling%5D+%5BOutburst%5D">Hordeling Outburst</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (14)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStoke%5D+%5Bthe%5D+%5BFlames%5D">Stoke the Flames</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRaise%5D+%5Bthe%5D+%5BAlarm%5D">Raise the Alarm</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSecure%5D+%5Bthe%5D+%5BWastes%5D">Secure the Wastes</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWild%5D+%5BSlash%5D">Wild Slash</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BValorous%5D+%5BStance%5D">Valorous Stance</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOjutai%5D+%5BCommand%5D">Ojutai's Command</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJeskai%5D+%5BAscendancy%5D">Jeskai Ascendancy</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (25)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMystic%5D+%5BMonastery%5D">Mystic Monastery</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShivan%5D+%5BReef%5D">Shivan Reef</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBattlefield%5D+%5BForge%5D">Battlefield Forge</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTemple%5D+%5Bof%5D+%5BTriumph%5D">Temple of Triumph</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTemple%5D+%5Bof%5D+%5BEpiphany%5D">Temple of Epiphany</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlooded%5D+%5BStrand%5D">Flooded Strand</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D">Island</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D">Mountain</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D">Plains</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (15)</h3>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSphinx%5D+%5BTutelage%5D">Sphinx's Tutelage</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDisdainful%5D+%5BStroke%5D">Disdainful Stroke</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNegate%5D">Negate</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRoast%5D">Roast</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDragonlord%5D+%5BOjutai%5D">Dragonlord Ojutai</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAnger%5D+%5Bof%5D+%5Bthe%5D+%5BGods%5D">Anger of the Gods</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArashin%5D+%5BCleric%5D">Arashin Cleric</a></li>
+</ul>
+</div>
+</div>
+</div>
+</section>
 
 Here is the list I've been playing on *Magic Online*, and I've been pretty happy with it. The game plan with Tokens is pretty simple: Cast [Treasure Cruise](https://web.archive.org/web/20150904000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Treasure+Cruise) early and often, preferably with [Jeskai Ascendancy](https://web.archive.org/web/20150904000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jeskai+Ascendancy) in play. Once you stick Ascendancy, rip through your deck and kill the opponent with a bunch of 4/4 Goblins or Soldiers, primarily fueled by [Stoke the Flames](https://web.archive.org/web/20150904000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stoke+the+Flames) and [Treasure Cruise](https://web.archive.org/web/20150904000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Treasure+Cruise)s. I tend to like playing Jeskai Tokens as a control deck, especially because opponents are usually worried about dying so much they naturally take the defensive role, which suits me quite nicely. Tokens has four [Treasure Cruise](https://web.archive.org/web/20150904000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Treasure+Cruise)s, four Jaces, and four Ascendancys, so it draws a ton of cards while still being able to affect the board.
 

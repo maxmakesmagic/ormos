@@ -116,105 +116,67 @@ Perhaps the most exciting "lord" to copy is the recently previewed [Wilt-Leaf Li
 
   
 
-#### Thou Wilt Beat Down
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (23)
-
-4 [Rhys the Redeemed](https://web.archive.org/web/20080410000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRhys%5D+%5Bthe%5D+%5BRedeemed%5D) 4 [Selesnya Guildmage](https://web.archive.org/web/20080410000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSelesnya%5D+%5BGuildmage%5D) 3 [Selesnya Evangel](https://web.archive.org/web/20080410000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSelesnya%5D+%5BEvangel%5D) 1 [Harmonic Sliver](https://web.archive.org/web/20080410000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHarmonic%5D+%5BSliver%5D) 4 [Imperious Perfect](https://web.archive.org/web/20080410000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BImperious%5D+%5BPerfect%5D) 1 [Centaur Safeguard](https://web.archive.org/web/20080410000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCentaur%5D+%5BSafeguard%5D) 1 [Scion of the Wild](https://web.archive.org/web/20080410000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScion%5D+%5Bof%5D+%5Bthe%5D+%5BWild%5D) 4 [Wilt-Leaf Liege](https://web.archive.org/web/20080410000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWilt-Leaf%5D+%5BLiege%5D) 1 [Greatbow Doyen](https://web.archive.org/web/20080410000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGreatbow%5D+%5BDoyen%5D) 
-
-##### Sorcery (2)
-
-2 [Supply // Demand](https://web.archive.org/web/20080410000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSupply%5D+%5B&%5D+%5BDemand%5D) 
-
-##### Instant (5)
-
-4 [Mirrorweave](https://web.archive.org/web/20080410000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMirrorweave%5D) 1 [Congregation at Dawn](https://web.archive.org/web/20080410000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCongregation%5D+%5Bat%5D+%5BDawn%5D) 
-
-##### Enchantment (4)
-
-4 [Shield of the Oversoul](https://web.archive.org/web/20080410000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShield%5D+%5Bof%5D+%5Bthe%5D+%5BOversoul%5D) 
-
-##### Land (23)
-
-5 [Plains](https://web.archive.org/web/20080410000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 6 [Forest](https://web.archive.org/web/20080410000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 2 [Selesnya Sanctuary](https://web.archive.org/web/20080410000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSelesnya%5D+%5BSanctuary%5D) 2 [Azorius Chancery](https://web.archive.org/web/20080410000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAzorius%5D+%5BChancery%5D) 4 [Terramorphic Expanse](https://web.archive.org/web/20080410000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTerramorphic%5D+%5BExpanse%5D) 3 [Vitu-Ghazi, the City-Tree](https://web.archive.org/web/20080410000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVitu-Ghazi,%5D+%5Bthe%5D+%5BCity-Tree%5D) 1 [Island](https://web.archive.org/web/20080410000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 
-
-##### Other (3)
-
-3 Wilt-Leaf Cavalier 
-
-60 Cards 
-
-##### Green (6)
-
-4 [Imperious Perfect](https://web.archive.org/web/20080410000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BImperious%5D+%5BPerfect%5D) 1 [Scion of the Wild](https://web.archive.org/web/20080410000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScion%5D+%5Bof%5D+%5Bthe%5D+%5BWild%5D) 1 [Greatbow Doyen](https://web.archive.org/web/20080410000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGreatbow%5D+%5BDoyen%5D) 
-
-##### Multi colored (28)
-
-4 [Rhys the Redeemed](https://web.archive.org/web/20080410000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRhys%5D+%5Bthe%5D+%5BRedeemed%5D) 4 [Selesnya Guildmage](https://web.archive.org/web/20080410000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSelesnya%5D+%5BGuildmage%5D) 3 [Selesnya Evangel](https://web.archive.org/web/20080410000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSelesnya%5D+%5BEvangel%5D) 1 [Harmonic Sliver](https://web.archive.org/web/20080410000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHarmonic%5D+%5BSliver%5D) 1 [Centaur Safeguard](https://web.archive.org/web/20080410000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCentaur%5D+%5BSafeguard%5D) 4 [Wilt-Leaf Liege](https://web.archive.org/web/20080410000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWilt-Leaf%5D+%5BLiege%5D) 4 [Shield of the Oversoul](https://web.archive.org/web/20080410000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShield%5D+%5Bof%5D+%5Bthe%5D+%5BOversoul%5D) 4 [Mirrorweave](https://web.archive.org/web/20080410000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMirrorweave%5D) 2 [Supply // Demand](https://web.archive.org/web/20080410000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSupply%5D+%5B&%5D+%5BDemand%5D) 1 [Congregation at Dawn](https://web.archive.org/web/20080410000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCongregation%5D+%5Bat%5D+%5BDawn%5D) 
-
-##### Colorless (26)
-
-5 [Plains](https://web.archive.org/web/20080410000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 6 [Forest](https://web.archive.org/web/20080410000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 2 [Selesnya Sanctuary](https://web.archive.org/web/20080410000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSelesnya%5D+%5BSanctuary%5D) 2 [Azorius Chancery](https://web.archive.org/web/20080410000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAzorius%5D+%5BChancery%5D) 4 [Terramorphic Expanse](https://web.archive.org/web/20080410000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTerramorphic%5D+%5BExpanse%5D) 3 [Vitu-Ghazi, the City-Tree](https://web.archive.org/web/20080410000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVitu-Ghazi,%5D+%5Bthe%5D+%5BCity-Tree%5D) 1 [Island](https://web.archive.org/web/20080410000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 3 Wilt-Leaf Cavalier 
-
-60 Cards 
-
-##### 1 (4)
-
-4 [Rhys the Redeemed](https://web.archive.org/web/20080410000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRhys%5D+%5Bthe%5D+%5BRedeemed%5D) 
-
-##### 2 (7)
-
-4 [Selesnya Guildmage](https://web.archive.org/web/20080410000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSelesnya%5D+%5BGuildmage%5D) 3 [Selesnya Evangel](https://web.archive.org/web/20080410000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSelesnya%5D+%5BEvangel%5D) 
-
-##### 3 (14)
-
-1 [Harmonic Sliver](https://web.archive.org/web/20080410000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHarmonic%5D+%5BSliver%5D) 4 [Imperious Perfect](https://web.archive.org/web/20080410000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BImperious%5D+%5BPerfect%5D) 1 [Centaur Safeguard](https://web.archive.org/web/20080410000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCentaur%5D+%5BSafeguard%5D) 1 [Scion of the Wild](https://web.archive.org/web/20080410000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScion%5D+%5Bof%5D+%5Bthe%5D+%5BWild%5D) 4 [Shield of the Oversoul](https://web.archive.org/web/20080410000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShield%5D+%5Bof%5D+%5Bthe%5D+%5BOversoul%5D) 2 [Supply // Demand](https://web.archive.org/web/20080410000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSupply%5D+%5B&%5D+%5BDemand%5D) 1 [Congregation at Dawn](https://web.archive.org/web/20080410000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCongregation%5D+%5Bat%5D+%5BDawn%5D) 
-
-##### 4 (8)
-
-4 [Wilt-Leaf Liege](https://web.archive.org/web/20080410000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWilt-Leaf%5D+%5BLiege%5D) 4 [Mirrorweave](https://web.archive.org/web/20080410000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMirrorweave%5D) 
-
-##### 5 (1)
-
-1 [Greatbow Doyen](https://web.archive.org/web/20080410000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGreatbow%5D+%5BDoyen%5D) 
-
-34 Cards 
-
-##### Common (28)
-
-5 [Plains](https://web.archive.org/web/20080410000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 6 [Forest](https://web.archive.org/web/20080410000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 4 [Terramorphic Expanse](https://web.archive.org/web/20080410000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTerramorphic%5D+%5BExpanse%5D) 1 [Island](https://web.archive.org/web/20080410000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 3 [Selesnya Evangel](https://web.archive.org/web/20080410000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSelesnya%5D+%5BEvangel%5D) 3 Wilt-Leaf Cavalier 1 [Centaur Safeguard](https://web.archive.org/web/20080410000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCentaur%5D+%5BSafeguard%5D) 1 [Scion of the Wild](https://web.archive.org/web/20080410000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScion%5D+%5Bof%5D+%5Bthe%5D+%5BWild%5D) 4 [Shield of the Oversoul](https://web.archive.org/web/20080410000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShield%5D+%5Bof%5D+%5Bthe%5D+%5BOversoul%5D) 
-
-##### Uncommon (19)
-
-2 [Selesnya Sanctuary](https://web.archive.org/web/20080410000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSelesnya%5D+%5BSanctuary%5D) 2 [Azorius Chancery](https://web.archive.org/web/20080410000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAzorius%5D+%5BChancery%5D) 3 [Vitu-Ghazi, the City-Tree](https://web.archive.org/web/20080410000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVitu-Ghazi,%5D+%5Bthe%5D+%5BCity-Tree%5D) 4 [Selesnya Guildmage](https://web.archive.org/web/20080410000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSelesnya%5D+%5BGuildmage%5D) 1 [Harmonic Sliver](https://web.archive.org/web/20080410000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHarmonic%5D+%5BSliver%5D) 4 [Imperious Perfect](https://web.archive.org/web/20080410000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BImperious%5D+%5BPerfect%5D) 2 [Supply // Demand](https://web.archive.org/web/20080410000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSupply%5D+%5B&%5D+%5BDemand%5D) 1 [Congregation at Dawn](https://web.archive.org/web/20080410000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCongregation%5D+%5Bat%5D+%5BDawn%5D) 
-
-##### Rare (13)
-
-4 [Rhys the Redeemed](https://web.archive.org/web/20080410000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRhys%5D+%5Bthe%5D+%5BRedeemed%5D) 4 [Wilt-Leaf Liege](https://web.archive.org/web/20080410000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWilt-Leaf%5D+%5BLiege%5D) 1 [Greatbow Doyen](https://web.archive.org/web/20080410000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGreatbow%5D+%5BDoyen%5D) 4 [Mirrorweave](https://web.archive.org/web/20080410000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMirrorweave%5D) 
-
-60 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Plains)
-
-[Deal Another Hand](https://web.archive.org/web/20080410000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Shield+of+the+Oversoul)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Selesnya+Evangel)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Rhys+the+Redeemed)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Wilt-Leaf+Liege)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Shield+of+the+Oversoul)
-
-a:21:{i:0;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"5";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Plains";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"6";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Forest";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Selesnya Sanctuary";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Azorius Chancery";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Terramorphic Expanse";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:25:"Vitu-Ghazi, the City-Tree";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Island";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Rhys the Redeemed";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Selesnya Guildmage";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Selesnya Evangel";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Harmonic Sliver";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Imperious Perfect";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:5:"Other";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";N;s:22:"field\_card\_image\_front";N;}}i:13;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Centaur Safeguard";s:22:"field\_card\_image\_front";a:0:{}}}i:14;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Scion of the Wild";s:22:"field\_card\_image\_front";a:0:{}}}i:15;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Wilt-Leaf Liege";s:22:"field\_card\_image\_front";a:0:{}}}i:16;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Greatbow Doyen";s:22:"field\_card\_image\_front";a:0:{}}}i:17;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:22:"Shield of the Oversoul";s:22:"field\_card\_image\_front";a:0:{}}}i:18;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Mirrorweave";s:22:"field\_card\_image\_front";a:0:{}}}i:19;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Supply // Demand";s:22:"field\_card\_image\_front";a:0:{}}}i:20;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Congregation at Dawn";s:22:"field\_card\_image\_front";a:0:{}}}} 
+<section class="archive-deck" data-deck id="thou_wilt_beat_down">
+<h2>Thou Wilt Beat Down</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (23)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRhys%5D+%5Bthe%5D+%5BRedeemed%5D">Rhys the Redeemed</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSelesnya%5D+%5BGuildmage%5D">Selesnya Guildmage</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSelesnya%5D+%5BEvangel%5D">Selesnya Evangel</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHarmonic%5D+%5BSliver%5D">Harmonic Sliver</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BImperious%5D+%5BPerfect%5D">Imperious Perfect</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCentaur%5D+%5BSafeguard%5D">Centaur Safeguard</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScion%5D+%5Bof%5D+%5Bthe%5D+%5BWild%5D">Scion of the Wild</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWilt-Leaf%5D+%5BLiege%5D">Wilt-Leaf Liege</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGreatbow%5D+%5BDoyen%5D">Greatbow Doyen</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (2)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSupply%5D+%5B&amp;%5D+%5BDemand%5D">Supply // Demand</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (5)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMirrorweave%5D">Mirrorweave</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCongregation%5D+%5Bat%5D+%5BDawn%5D">Congregation at Dawn</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShield%5D+%5Bof%5D+%5Bthe%5D+%5BOversoul%5D">Shield of the Oversoul</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (23)</h4>
+<ul>
+<li data-quantity="5"><span class="archive-deck-quantity">5</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D">Plains</a></li>
+<li data-quantity="6"><span class="archive-deck-quantity">6</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D">Forest</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSelesnya%5D+%5BSanctuary%5D">Selesnya Sanctuary</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAzorius%5D+%5BChancery%5D">Azorius Chancery</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTerramorphic%5D+%5BExpanse%5D">Terramorphic Expanse</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVitu-Ghazi,%5D+%5Bthe%5D+%5BCity-Tree%5D">Vitu-Ghazi, the City-Tree</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D">Island</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Other (3)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Wilt-Leaf+Cavalier">Wilt-Leaf Cavalier</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 ### Thwarting Sweepers
 
@@ -238,101 +200,56 @@ If you Mirrorweave a [Covetous Dragon](https://web.archive.org/web/2008041000000
 
 Whenever it attacks, it deals one damage to each other creature without flying. To truly clear the board, you'd have to turn each creature into a non-flying, one-toughness creature. Oh, wait, [Scalding Salamander](https://web.archive.org/web/20080410000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scalding+Salamander) is a 2/1! Here's a deck using some of these tricks:
 
-#### Newt Technology
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (23)
-
-4 [Tethered Griffin](https://web.archive.org/web/20080410000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTethered%5D+%5BGriffin%5D) 4 [Mogg War Marshal](https://web.archive.org/web/20080410000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMogg%5D+%5BWar%5D+%5BMarshal%5D) 4 [Scalding Salamander](https://web.archive.org/web/20080410000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScalding%5D+%5BSalamander%5D) 2 [Blistering Firecat](https://web.archive.org/web/20080410000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlistering%5D+%5BFirecat%5D) 1 [Goblin King](https://web.archive.org/web/20080410000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BKing%5D) 1 [Field Marshal](https://web.archive.org/web/20080410000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BField%5D+%5BMarshal%5D) 2 [Skizzik](https://web.archive.org/web/20080410000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkizzik%5D) 2 [Siege-Gang Commander](https://web.archive.org/web/20080410000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSiege-Gang%5D+%5BCommander%5D) 1 [Spitting Hydra](https://web.archive.org/web/20080410000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpitting%5D+%5BHydra%5D) 2 [Covetous Dragon](https://web.archive.org/web/20080410000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCovetous%5D+%5BDragon%5D) 
-
-##### Instant (4)
-
-4 [Mirrorweave](https://web.archive.org/web/20080410000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMirrorweave%5D) 
-
-##### Enchantment (9)
-
-4 [Pacifism](https://web.archive.org/web/20080410000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPacifism%5D) 3 [Glorious Anthem](https://web.archive.org/web/20080410000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGlorious%5D+%5BAnthem%5D) 2 [Goblin Trenches](https://web.archive.org/web/20080410000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BTrenches%5D) 
-
-##### Land (24)
-
-5 [Mountain](https://web.archive.org/web/20080410000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 4 [Plains](https://web.archive.org/web/20080410000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 3 [Boros Garrison](https://web.archive.org/web/20080410000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBoros%5D+%5BGarrison%5D) 4 [Ancient Den](https://web.archive.org/web/20080410000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAncient%5D+%5BDen%5D) 4 [Great Furnace](https://web.archive.org/web/20080410000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGreat%5D+%5BFurnace%5D) 4 [Terramorphic Expanse](https://web.archive.org/web/20080410000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTerramorphic%5D+%5BExpanse%5D) 
-
-60 Cards 
-
-##### White (12)
-
-4 [Tethered Griffin](https://web.archive.org/web/20080410000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTethered%5D+%5BGriffin%5D) 1 [Field Marshal](https://web.archive.org/web/20080410000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BField%5D+%5BMarshal%5D) 4 [Pacifism](https://web.archive.org/web/20080410000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPacifism%5D) 3 [Glorious Anthem](https://web.archive.org/web/20080410000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGlorious%5D+%5BAnthem%5D) 
-
-##### Red (18)
-
-4 [Mogg War Marshal](https://web.archive.org/web/20080410000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMogg%5D+%5BWar%5D+%5BMarshal%5D) 4 [Scalding Salamander](https://web.archive.org/web/20080410000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScalding%5D+%5BSalamander%5D) 2 [Blistering Firecat](https://web.archive.org/web/20080410000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlistering%5D+%5BFirecat%5D) 1 [Goblin King](https://web.archive.org/web/20080410000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BKing%5D) 2 [Skizzik](https://web.archive.org/web/20080410000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkizzik%5D) 2 [Siege-Gang Commander](https://web.archive.org/web/20080410000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSiege-Gang%5D+%5BCommander%5D) 1 [Spitting Hydra](https://web.archive.org/web/20080410000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpitting%5D+%5BHydra%5D) 2 [Covetous Dragon](https://web.archive.org/web/20080410000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCovetous%5D+%5BDragon%5D) 
-
-##### Multi colored (6)
-
-4 [Mirrorweave](https://web.archive.org/web/20080410000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMirrorweave%5D) 2 [Goblin Trenches](https://web.archive.org/web/20080410000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BTrenches%5D) 
-
-##### Colorless (24)
-
-5 [Mountain](https://web.archive.org/web/20080410000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 4 [Plains](https://web.archive.org/web/20080410000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 3 [Boros Garrison](https://web.archive.org/web/20080410000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBoros%5D+%5BGarrison%5D) 4 [Ancient Den](https://web.archive.org/web/20080410000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAncient%5D+%5BDen%5D) 4 [Great Furnace](https://web.archive.org/web/20080410000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGreat%5D+%5BFurnace%5D) 4 [Terramorphic Expanse](https://web.archive.org/web/20080410000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTerramorphic%5D+%5BExpanse%5D) 
-
-60 Cards 
-
-##### 1 (4)
-
-4 [Tethered Griffin](https://web.archive.org/web/20080410000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTethered%5D+%5BGriffin%5D) 
-
-##### 2 (8)
-
-4 [Mogg War Marshal](https://web.archive.org/web/20080410000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMogg%5D+%5BWar%5D+%5BMarshal%5D) 4 [Pacifism](https://web.archive.org/web/20080410000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPacifism%5D) 
-
-##### 3 (11)
-
-4 [Scalding Salamander](https://web.archive.org/web/20080410000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScalding%5D+%5BSalamander%5D) 1 [Goblin King](https://web.archive.org/web/20080410000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BKing%5D) 1 [Field Marshal](https://web.archive.org/web/20080410000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BField%5D+%5BMarshal%5D) 3 [Glorious Anthem](https://web.archive.org/web/20080410000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGlorious%5D+%5BAnthem%5D) 2 [Goblin Trenches](https://web.archive.org/web/20080410000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BTrenches%5D) 
-
-##### 4 (8)
-
-2 [Blistering Firecat](https://web.archive.org/web/20080410000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlistering%5D+%5BFirecat%5D) 2 [Skizzik](https://web.archive.org/web/20080410000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkizzik%5D) 4 [Mirrorweave](https://web.archive.org/web/20080410000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMirrorweave%5D) 
-
-##### 5 (5)
-
-2 [Siege-Gang Commander](https://web.archive.org/web/20080410000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSiege-Gang%5D+%5BCommander%5D) 1 [Spitting Hydra](https://web.archive.org/web/20080410000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpitting%5D+%5BHydra%5D) 2 [Covetous Dragon](https://web.archive.org/web/20080410000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCovetous%5D+%5BDragon%5D) 
-
-36 Cards 
-
-##### Common (29)
-
-5 [Mountain](https://web.archive.org/web/20080410000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 4 [Plains](https://web.archive.org/web/20080410000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 4 [Ancient Den](https://web.archive.org/web/20080410000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAncient%5D+%5BDen%5D) 4 [Great Furnace](https://web.archive.org/web/20080410000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGreat%5D+%5BFurnace%5D) 4 [Terramorphic Expanse](https://web.archive.org/web/20080410000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTerramorphic%5D+%5BExpanse%5D) 4 [Mogg War Marshal](https://web.archive.org/web/20080410000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMogg%5D+%5BWar%5D+%5BMarshal%5D) 4 [Pacifism](https://web.archive.org/web/20080410000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPacifism%5D) 
-
-##### Uncommon (11)
-
-3 [Boros Garrison](https://web.archive.org/web/20080410000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBoros%5D+%5BGarrison%5D) 4 [Scalding Salamander](https://web.archive.org/web/20080410000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScalding%5D+%5BSalamander%5D) 2 [Skizzik](https://web.archive.org/web/20080410000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkizzik%5D) 2 [Goblin Trenches](https://web.archive.org/web/20080410000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BTrenches%5D) 
-
-##### Rare (20)
-
-4 [Tethered Griffin](https://web.archive.org/web/20080410000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTethered%5D+%5BGriffin%5D) 2 [Blistering Firecat](https://web.archive.org/web/20080410000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlistering%5D+%5BFirecat%5D) 1 [Goblin King](https://web.archive.org/web/20080410000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BKing%5D) 1 [Field Marshal](https://web.archive.org/web/20080410000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BField%5D+%5BMarshal%5D) 2 [Siege-Gang Commander](https://web.archive.org/web/20080410000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSiege-Gang%5D+%5BCommander%5D) 1 [Spitting Hydra](https://web.archive.org/web/20080410000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpitting%5D+%5BHydra%5D) 2 [Covetous Dragon](https://web.archive.org/web/20080410000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCovetous%5D+%5BDragon%5D) 3 [Glorious Anthem](https://web.archive.org/web/20080410000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGlorious%5D+%5BAnthem%5D) 4 [Mirrorweave](https://web.archive.org/web/20080410000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMirrorweave%5D) 
-
-60 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-
-[Deal Another Hand](https://web.archive.org/web/20080410000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Field+Marshal)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Great+Furnace)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Covetous+Dragon)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Goblin+Trenches)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Boros+Garrison)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Ancient+Den)
-
-a:20:{i:0;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"5";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Mountain";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Plains";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Boros Garrison";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Ancient Den";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Great Furnace";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Terramorphic Expanse";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Tethered Griffin";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Mogg War Marshal";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Scalding Salamander";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Blistering Firecat";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Goblin King";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Field Marshal";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:7:"Skizzik";s:22:"field\_card\_image\_front";a:0:{}}}i:13;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Siege-Gang Commander";s:22:"field\_card\_image\_front";a:0:{}}}i:14;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Spitting Hydra";s:22:"field\_card\_image\_front";a:0:{}}}i:15;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Covetous Dragon";s:22:"field\_card\_image\_front";a:0:{}}}i:16;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Pacifism";s:22:"field\_card\_image\_front";a:0:{}}}i:17;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Glorious Anthem";s:22:"field\_card\_image\_front";a:0:{}}}i:18;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Mirrorweave";s:22:"field\_card\_image\_front";a:0:{}}}i:19;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Goblin Trenches";s:22:"field\_card\_image\_front";a:0:{}}}} 
+<section class="archive-deck" data-deck id="newt_technology">
+<h2>Newt Technology</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (23)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTethered%5D+%5BGriffin%5D">Tethered Griffin</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMogg%5D+%5BWar%5D+%5BMarshal%5D">Mogg War Marshal</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScalding%5D+%5BSalamander%5D">Scalding Salamander</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlistering%5D+%5BFirecat%5D">Blistering Firecat</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BKing%5D">Goblin King</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BField%5D+%5BMarshal%5D">Field Marshal</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkizzik%5D">Skizzik</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSiege-Gang%5D+%5BCommander%5D">Siege-Gang Commander</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpitting%5D+%5BHydra%5D">Spitting Hydra</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCovetous%5D+%5BDragon%5D">Covetous Dragon</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMirrorweave%5D">Mirrorweave</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (9)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPacifism%5D">Pacifism</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGlorious%5D+%5BAnthem%5D">Glorious Anthem</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BTrenches%5D">Goblin Trenches</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (24)</h4>
+<ul>
+<li data-quantity="5"><span class="archive-deck-quantity">5</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D">Mountain</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D">Plains</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBoros%5D+%5BGarrison%5D">Boros Garrison</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAncient%5D+%5BDen%5D">Ancient Den</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGreat%5D+%5BFurnace%5D">Great Furnace</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTerramorphic%5D+%5BExpanse%5D">Terramorphic Expanse</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 ### Paradox Haze + Mirrorweave
 

@@ -419,14 +419,49 @@ Setting Pernicious Deed aside, how would we build a deck with the Engineered Exp
 
 Here's one way you could go: since an ideal Engineered Explosives will go off for four or five, we could set up our deck to avoid major losses at that point. That doesn't mean we necessarily sacrifice power:
 
-DestructiveDomain.deq 
-
-[![View a sample hand of this deck](https://i.ormos.uk/b4/b1/b4b1cd4db83413dd60cb392a5774d1cb699cdbad1c855057956f91e70ab413bc.png)](https://web.archive.org/web/20040511000000/https://www.wizards.com/magic/samplehand.asp?x=mtgcom/daily/aa123&decknum=1) 
-
-  
- 
-
-<table>&#10;        <tbody><tr>&#10;          <td colspan="3">&#10;            <p>Main Deck</p>&#10;            <p>60 cards&#10;                    </p>&#10;          </td>&#10;        </tr>&#10;        <tr>&#10;          <td>1 &#10;                      <a>Dust Bowl</a><br>7 &#10;                      <a>Forest</a><br>2 &#10;                      <a>Island</a><br>5 &#10;                      <a>Mountain</a><br>2 &#10;                      <a>Plains</a><br>7 &#10;                      <a>Plains</a><br><hr>24 lands</td>&#10;          <td>2 &#10;                      <a>Arcbound Slith</a><br>2 &#10;                      <a>Draco</a><br>4 &#10;                      <a>Emblazoned Golem</a><br>4 &#10;                      <a>Rukh Egg</a><br>2 &#10;                      <a>Stratadon</a><br>4 &#10;                      <a>Thornscape Battlemage</a><br>3 &#10;                      <a>Veteran Explorer</a><br>3 &#10;                      <a>Weathered Wayfarer</a><br><hr>24 creatures</td>&#10;          <td>3 &#10;                      <a>Collective Restraint</a><br>4 &#10;                      Engineered Explosives<br>1 &#10;                      <a>Enlightened Tutor</a><br>4 &#10;                      <a>Harrow</a><br><hr>12 other spells</td>&#10;        </tr>&#10;      </tbody></table>
+<section class="archive-deck" data-deck>
+<h2>DestructiveDomain.deq</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>24 lands</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Dust+Bowl">Dust Bowl</a></li>
+<li data-quantity="7"><span class="archive-deck-quantity">7</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Forest">Forest</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Island">Island</a></li>
+<li data-quantity="5"><span class="archive-deck-quantity">5</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Mountain">Mountain</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Plains">Plains</a></li>
+<li data-quantity="7"><span class="archive-deck-quantity">7</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Plains">Plains</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>24 creatures</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Arcbound+Slith">Arcbound Slith</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Draco">Draco</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Emblazoned+Golem">Emblazoned Golem</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Rukh+Egg">Rukh Egg</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Stratadon">Stratadon</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Thornscape+Battlemage">Thornscape Battlemage</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Veteran+Explorer">Veteran Explorer</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Weathered+Wayfarer">Weathered Wayfarer</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>12 other spells</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Collective+Restraint">Collective Restraint</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Engineered+Explosives">Engineered Explosives</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Enlightened+Tutor">Enlightened Tutor</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Harrow">Harrow</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
   
  

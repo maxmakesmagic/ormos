@@ -78,106 +78,76 @@ Antoine's Darksteel pack gave him a [Barbed Lightning](https://web.archive.org/w
 
 His deck ended up quite solid, with a strong Blue creature base and great removal in Red. Antoine hoped to 2-1 with the deck, although he felt 1-2 was also a possibility if his draws weren't strong. Basically the plan was to just "take it and see what happens."
 
-#### Antoine Ruel
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (15)
-
-1 [Neurok Familiar](https://web.archive.org/web/20040515000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNeurok%5D+%5BFamiliar%5D) 2 [Neurok Spy](https://web.archive.org/web/20040515000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNeurok%5D+%5BSpy%5D) 2 [Somber Hoverguard](https://web.archive.org/web/20040515000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSomber%5D+%5BHoverguard%5D) 1 [Cobalt Golem](https://web.archive.org/web/20040515000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCobalt%5D+%5BGolem%5D) 1 [Copper Myr](https://web.archive.org/web/20040515000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCopper%5D+%5BMyr%5D) 1 [Iron Myr](https://web.archive.org/web/20040515000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIron%5D+%5BMyr%5D) 1 [Mirror Golem](https://web.archive.org/web/20040515000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMirror%5D+%5BGolem%5D) 1 [Rust Elemental](https://web.archive.org/web/20040515000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRust%5D+%5BElemental%5D) 1 [Silver Myr](https://web.archive.org/web/20040515000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSilver%5D+%5BMyr%5D) 1 [Neurok Prodigy](https://web.archive.org/web/20040515000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNeurok%5D+%5BProdigy%5D) 1 [Vedalken Engineer](https://web.archive.org/web/20040515000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVedalken%5D+%5BEngineer%5D) 2 [Spire Golem](https://web.archive.org/web/20040515000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpire%5D+%5BGolem%5D) 
-
-##### Sorcery (2)
-
-1 [Thoughtcast](https://web.archive.org/web/20040515000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThoughtcast%5D) 1 [Echoing Ruin](https://web.archive.org/web/20040515000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEchoing%5D+%5BRuin%5D) 
-
-##### Instant (4)
-
-1 [Electrostatic Bolt](https://web.archive.org/web/20040515000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElectrostatic%5D+%5BBolt%5D) 1 [Shrapnel Blast](https://web.archive.org/web/20040515000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShrapnel%5D+%5BBlast%5D) 1 [Echoing Truth](https://web.archive.org/web/20040515000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEchoing%5D+%5BTruth%5D) 1 [Barbed Lightning](https://web.archive.org/web/20040515000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBarbed%5D+%5BLightning%5D) 
-
-##### Artifact (3)
-
-1 [Necrogen Spellbomb](https://web.archive.org/web/20040515000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNecrogen%5D+%5BSpellbomb%5D) 1 [Darksteel Ingot](https://web.archive.org/web/20040515000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDarksteel%5D+%5BIngot%5D) 1 [Darksteel Pendant](https://web.archive.org/web/20040515000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDarksteel%5D+%5BPendant%5D) 
-
-##### Land (16)
-
-8 [Island](https://web.archive.org/web/20040515000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 4 [Mountain](https://web.archive.org/web/20040515000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 1 [Great Furnace](https://web.archive.org/web/20040515000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGreat%5D+%5BFurnace%5D) 1 [Seat of the Synod](https://web.archive.org/web/20040515000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeat%5D+%5Bof%5D+%5Bthe%5D+%5BSynod%5D) 1 [Stalking Stones](https://web.archive.org/web/20040515000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStalking%5D+%5BStones%5D) 1 [Tree of Tales](https://web.archive.org/web/20040515000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTree%5D+%5Bof%5D+%5BTales%5D) 
-
-40 Cards 
-
-##### Sideboard (5)
-
-1 [Inertia Bubble](https://web.archive.org/web/20040515000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInertia%5D+%5BBubble%5D) 1 [Soldier Replica](https://web.archive.org/web/20040515000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoldier%5D+%5BReplica%5D) 2 [Hallow](https://web.archive.org/web/20040515000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHallow%5D) 1 [Auriok Transfixer](https://web.archive.org/web/20040515000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAuriok%5D+%5BTransfixer%5D) 
-
-##### White (3)
-
-2 [Hallow](https://web.archive.org/web/20040515000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHallow%5D) 1 [Auriok Transfixer](https://web.archive.org/web/20040515000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAuriok%5D+%5BTransfixer%5D) 
-
-##### Blue (10)
-
-1 [Neurok Familiar](https://web.archive.org/web/20040515000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNeurok%5D+%5BFamiliar%5D) 2 [Neurok Spy](https://web.archive.org/web/20040515000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNeurok%5D+%5BSpy%5D) 2 [Somber Hoverguard](https://web.archive.org/web/20040515000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSomber%5D+%5BHoverguard%5D) 1 [Neurok Prodigy](https://web.archive.org/web/20040515000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNeurok%5D+%5BProdigy%5D) 1 [Vedalken Engineer](https://web.archive.org/web/20040515000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVedalken%5D+%5BEngineer%5D) 1 [Thoughtcast](https://web.archive.org/web/20040515000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThoughtcast%5D) 1 [Echoing Truth](https://web.archive.org/web/20040515000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEchoing%5D+%5BTruth%5D) 1 [Inertia Bubble](https://web.archive.org/web/20040515000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInertia%5D+%5BBubble%5D) 
-
-##### Red (4)
-
-1 [Electrostatic Bolt](https://web.archive.org/web/20040515000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElectrostatic%5D+%5BBolt%5D) 1 [Shrapnel Blast](https://web.archive.org/web/20040515000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShrapnel%5D+%5BBlast%5D) 1 [Barbed Lightning](https://web.archive.org/web/20040515000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBarbed%5D+%5BLightning%5D) 1 [Echoing Ruin](https://web.archive.org/web/20040515000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEchoing%5D+%5BRuin%5D) 
-
-##### Colorless (28)
-
-8 [Island](https://web.archive.org/web/20040515000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 4 [Mountain](https://web.archive.org/web/20040515000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 1 [Great Furnace](https://web.archive.org/web/20040515000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGreat%5D+%5BFurnace%5D) 1 [Seat of the Synod](https://web.archive.org/web/20040515000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeat%5D+%5Bof%5D+%5Bthe%5D+%5BSynod%5D) 1 [Stalking Stones](https://web.archive.org/web/20040515000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStalking%5D+%5BStones%5D) 1 [Tree of Tales](https://web.archive.org/web/20040515000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTree%5D+%5Bof%5D+%5BTales%5D) 1 [Cobalt Golem](https://web.archive.org/web/20040515000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCobalt%5D+%5BGolem%5D) 1 [Copper Myr](https://web.archive.org/web/20040515000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCopper%5D+%5BMyr%5D) 1 [Iron Myr](https://web.archive.org/web/20040515000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIron%5D+%5BMyr%5D) 1 [Mirror Golem](https://web.archive.org/web/20040515000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMirror%5D+%5BGolem%5D) 1 [Rust Elemental](https://web.archive.org/web/20040515000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRust%5D+%5BElemental%5D) 1 [Silver Myr](https://web.archive.org/web/20040515000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSilver%5D+%5BMyr%5D) 2 [Spire Golem](https://web.archive.org/web/20040515000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpire%5D+%5BGolem%5D) 1 [Necrogen Spellbomb](https://web.archive.org/web/20040515000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNecrogen%5D+%5BSpellbomb%5D) 1 [Darksteel Ingot](https://web.archive.org/web/20040515000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDarksteel%5D+%5BIngot%5D) 1 [Darksteel Pendant](https://web.archive.org/web/20040515000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDarksteel%5D+%5BPendant%5D) 1 [Soldier Replica](https://web.archive.org/web/20040515000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoldier%5D+%5BReplica%5D) 
-
-45 Cards 
-
-##### 1 (5)
-
-1 [Electrostatic Bolt](https://web.archive.org/web/20040515000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElectrostatic%5D+%5BBolt%5D) 1 [Necrogen Spellbomb](https://web.archive.org/web/20040515000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNecrogen%5D+%5BSpellbomb%5D) 2 [Hallow](https://web.archive.org/web/20040515000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHallow%5D) 1 [Auriok Transfixer](https://web.archive.org/web/20040515000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAuriok%5D+%5BTransfixer%5D) 
-
-##### 2 (10)
-
-1 [Neurok Familiar](https://web.archive.org/web/20040515000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNeurok%5D+%5BFamiliar%5D) 1 [Copper Myr](https://web.archive.org/web/20040515000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCopper%5D+%5BMyr%5D) 1 [Iron Myr](https://web.archive.org/web/20040515000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIron%5D+%5BMyr%5D) 1 [Silver Myr](https://web.archive.org/web/20040515000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSilver%5D+%5BMyr%5D) 1 [Vedalken Engineer](https://web.archive.org/web/20040515000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVedalken%5D+%5BEngineer%5D) 1 [Shrapnel Blast](https://web.archive.org/web/20040515000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShrapnel%5D+%5BBlast%5D) 1 [Echoing Truth](https://web.archive.org/web/20040515000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEchoing%5D+%5BTruth%5D) 1 [Echoing Ruin](https://web.archive.org/web/20040515000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEchoing%5D+%5BRuin%5D) 1 [Darksteel Pendant](https://web.archive.org/web/20040515000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDarksteel%5D+%5BPendant%5D) 1 [Inertia Bubble](https://web.archive.org/web/20040515000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInertia%5D+%5BBubble%5D) 
-
-##### 3 (6)
-
-2 [Neurok Spy](https://web.archive.org/web/20040515000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNeurok%5D+%5BSpy%5D) 1 [Neurok Prodigy](https://web.archive.org/web/20040515000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNeurok%5D+%5BProdigy%5D) 1 [Barbed Lightning](https://web.archive.org/web/20040515000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBarbed%5D+%5BLightning%5D) 1 [Darksteel Ingot](https://web.archive.org/web/20040515000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDarksteel%5D+%5BIngot%5D) 1 [Soldier Replica](https://web.archive.org/web/20040515000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoldier%5D+%5BReplica%5D) 
-
-##### 4 (2)
-
-1 [Cobalt Golem](https://web.archive.org/web/20040515000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCobalt%5D+%5BGolem%5D) 1 [Rust Elemental](https://web.archive.org/web/20040515000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRust%5D+%5BElemental%5D) 
-
-##### 5 (1)
-
-1 [Thoughtcast](https://web.archive.org/web/20040515000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThoughtcast%5D) 
-
-##### 6 (5)
-
-2 [Somber Hoverguard](https://web.archive.org/web/20040515000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSomber%5D+%5BHoverguard%5D) 1 [Mirror Golem](https://web.archive.org/web/20040515000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMirror%5D+%5BGolem%5D) 2 [Spire Golem](https://web.archive.org/web/20040515000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpire%5D+%5BGolem%5D) 
-
-29 Cards 
-
-##### Common (40)
-
-8 [Island](https://web.archive.org/web/20040515000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 4 [Mountain](https://web.archive.org/web/20040515000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 1 [Great Furnace](https://web.archive.org/web/20040515000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGreat%5D+%5BFurnace%5D) 1 [Seat of the Synod](https://web.archive.org/web/20040515000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeat%5D+%5Bof%5D+%5Bthe%5D+%5BSynod%5D) 1 [Tree of Tales](https://web.archive.org/web/20040515000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTree%5D+%5Bof%5D+%5BTales%5D) 1 [Neurok Familiar](https://web.archive.org/web/20040515000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNeurok%5D+%5BFamiliar%5D) 2 [Neurok Spy](https://web.archive.org/web/20040515000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNeurok%5D+%5BSpy%5D) 2 [Somber Hoverguard](https://web.archive.org/web/20040515000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSomber%5D+%5BHoverguard%5D) 1 [Cobalt Golem](https://web.archive.org/web/20040515000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCobalt%5D+%5BGolem%5D) 1 [Copper Myr](https://web.archive.org/web/20040515000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCopper%5D+%5BMyr%5D) 1 [Iron Myr](https://web.archive.org/web/20040515000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIron%5D+%5BMyr%5D) 1 [Silver Myr](https://web.archive.org/web/20040515000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSilver%5D+%5BMyr%5D) 1 [Neurok Prodigy](https://web.archive.org/web/20040515000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNeurok%5D+%5BProdigy%5D) 1 [Vedalken Engineer](https://web.archive.org/web/20040515000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVedalken%5D+%5BEngineer%5D) 2 [Spire Golem](https://web.archive.org/web/20040515000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpire%5D+%5BGolem%5D) 1 [Thoughtcast](https://web.archive.org/web/20040515000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThoughtcast%5D) 1 [Electrostatic Bolt](https://web.archive.org/web/20040515000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElectrostatic%5D+%5BBolt%5D) 1 [Necrogen Spellbomb](https://web.archive.org/web/20040515000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNecrogen%5D+%5BSpellbomb%5D) 1 [Echoing Truth](https://web.archive.org/web/20040515000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEchoing%5D+%5BTruth%5D) 1 [Barbed Lightning](https://web.archive.org/web/20040515000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBarbed%5D+%5BLightning%5D) 1 [Echoing Ruin](https://web.archive.org/web/20040515000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEchoing%5D+%5BRuin%5D) 1 [Darksteel Pendant](https://web.archive.org/web/20040515000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDarksteel%5D+%5BPendant%5D) 1 [Inertia Bubble](https://web.archive.org/web/20040515000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInertia%5D+%5BBubble%5D) 1 [Soldier Replica](https://web.archive.org/web/20040515000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoldier%5D+%5BReplica%5D) 2 [Hallow](https://web.archive.org/web/20040515000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHallow%5D) 1 [Auriok Transfixer](https://web.archive.org/web/20040515000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAuriok%5D+%5BTransfixer%5D) 
-
-##### Uncommon (5)
-
-1 [Stalking Stones](https://web.archive.org/web/20040515000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStalking%5D+%5BStones%5D) 1 [Mirror Golem](https://web.archive.org/web/20040515000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMirror%5D+%5BGolem%5D) 1 [Rust Elemental](https://web.archive.org/web/20040515000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRust%5D+%5BElemental%5D) 1 [Shrapnel Blast](https://web.archive.org/web/20040515000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShrapnel%5D+%5BBlast%5D) 1 [Darksteel Ingot](https://web.archive.org/web/20040515000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDarksteel%5D+%5BIngot%5D) 
-
-45 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-
-[Deal Another Hand](https://web.archive.org/web/20040515000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Neurok+Spy)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Neurok+Prodigy)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Tree+of+Tales)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Seat+of+the+Synod)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Spire+Golem)
-
-a:31:{i:0;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"8";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Island";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Mountain";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Great Furnace";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Seat of the Synod";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Stalking Stones";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Tree of Tales";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Neurok Familiar";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Neurok Spy";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Somber Hoverguard";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Cobalt Golem";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Copper Myr";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Iron Myr";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Mirror Golem";s:22:"field\_card\_image\_front";a:0:{}}}i:13;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Rust Elemental";s:22:"field\_card\_image\_front";a:0:{}}}i:14;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Silver Myr";s:22:"field\_card\_image\_front";a:0:{}}}i:15;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Neurok Prodigy";s:22:"field\_card\_image\_front";a:0:{}}}i:16;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Vedalken Engineer";s:22:"field\_card\_image\_front";a:0:{}}}i:17;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Spire Golem";s:22:"field\_card\_image\_front";a:0:{}}}i:18;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Thoughtcast";s:22:"field\_card\_image\_front";a:0:{}}}i:19;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Electrostatic Bolt";s:22:"field\_card\_image\_front";a:0:{}}}i:20;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Shrapnel Blast";s:22:"field\_card\_image\_front";a:0:{}}}i:21;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Necrogen Spellbomb";s:22:"field\_card\_image\_front";a:0:{}}}i:22;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Echoing Truth";s:22:"field\_card\_image\_front";a:0:{}}}i:23;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Barbed Lightning";s:22:"field\_card\_image\_front";a:0:{}}}i:24;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Echoing Ruin";s:22:"field\_card\_image\_front";a:0:{}}}i:25;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Darksteel Ingot";s:22:"field\_card\_image\_front";a:0:{}}}i:26;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Darksteel Pendant";s:22:"field\_card\_image\_front";a:0:{}}}i:27;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Inertia Bubble";s:22:"field\_card\_image\_front";a:0:{}}}i:28;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Soldier Replica";s:22:"field\_card\_image\_front";a:0:{}}}i:29;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Hallow";s:22:"field\_card\_image\_front";a:0:{}}}i:30;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Auriok Transfixer";s:22:"field\_card\_image\_front";a:0:{}}}}
+<section class="archive-deck" data-deck id="antoine_ruel">
+<h2>Antoine Ruel</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (40)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (15)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNeurok%5D+%5BFamiliar%5D">Neurok Familiar</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNeurok%5D+%5BSpy%5D">Neurok Spy</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSomber%5D+%5BHoverguard%5D">Somber Hoverguard</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCobalt%5D+%5BGolem%5D">Cobalt Golem</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCopper%5D+%5BMyr%5D">Copper Myr</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIron%5D+%5BMyr%5D">Iron Myr</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMirror%5D+%5BGolem%5D">Mirror Golem</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRust%5D+%5BElemental%5D">Rust Elemental</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSilver%5D+%5BMyr%5D">Silver Myr</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNeurok%5D+%5BProdigy%5D">Neurok Prodigy</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVedalken%5D+%5BEngineer%5D">Vedalken Engineer</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpire%5D+%5BGolem%5D">Spire Golem</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (2)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThoughtcast%5D">Thoughtcast</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEchoing%5D+%5BRuin%5D">Echoing Ruin</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (4)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElectrostatic%5D+%5BBolt%5D">Electrostatic Bolt</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShrapnel%5D+%5BBlast%5D">Shrapnel Blast</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEchoing%5D+%5BTruth%5D">Echoing Truth</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBarbed%5D+%5BLightning%5D">Barbed Lightning</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (3)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNecrogen%5D+%5BSpellbomb%5D">Necrogen Spellbomb</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDarksteel%5D+%5BIngot%5D">Darksteel Ingot</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDarksteel%5D+%5BPendant%5D">Darksteel Pendant</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (16)</h4>
+<ul>
+<li data-quantity="8"><span class="archive-deck-quantity">8</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D">Island</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D">Mountain</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGreat%5D+%5BFurnace%5D">Great Furnace</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeat%5D+%5Bof%5D+%5Bthe%5D+%5BSynod%5D">Seat of the Synod</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStalking%5D+%5BStones%5D">Stalking Stones</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTree%5D+%5Bof%5D+%5BTales%5D">Tree of Tales</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (5)</h3>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInertia%5D+%5BBubble%5D">Inertia Bubble</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoldier%5D+%5BReplica%5D">Soldier Replica</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHallow%5D">Hallow</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAuriok%5D+%5BTransfixer%5D">Auriok Transfixer</a></li>
+</ul>
+</div>
+</div>
+</div>
+</section>

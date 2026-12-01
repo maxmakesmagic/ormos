@@ -77,97 +77,49 @@ Without [Skullclamp](https://web.archive.org/web/20040604000000/https://gatherer
 
 One problem that Elves always had was that in some games, you would just draw too many lands. In **Magic**, this happens on occasion and the players chalk it up to statistics. But you can change those statistics drastically by adding a card like [Seismic Assault](https://web.archive.org/web/20040604000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Seismic+Assault+) to the deck, changing every land you draw into a free [Shock](https://web.archive.org/web/20040604000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shock). This also allows cards like [Sprouting Vines](https://web.archive.org/web/20040604000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sprouting+Vines) and [Krosan Tusker](https://web.archive.org/web/20040604000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Krosan+Tusker) to become extra powerful, thinning your deck of land and netting card advantage. The Assault also solves the last problem Elves had…the inability to remove unwanted creatures from the table ([Sparksmith](https://web.archive.org/web/20040604000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sparksmith), [Goblin Sharpshooter](https://web.archive.org/web/20040604000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Sharpshooter)) and deal those last few points of damage. The [Hystrodon](https://web.archive.org/web/20040604000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hystrodon) is an all purpose beater, acting as a trampler for your [Timberwatch Elf](https://web.archive.org/web/20040604000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Timberwatch+Elf) and a card drawing engine so your [Seismic Assault](https://web.archive.org/web/20040604000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Seismic+Assault) will not run dry…not to mention I have a habit of putting at least one type of morph creature in my Elf decks – they add so much to the suspense of a morphed [Birchlore Rangers](https://web.archive.org/web/20040604000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Birchlore+Rangers).
 
-#### Building on a Budget: Elf Assault (under 30 tickets)
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (28)
-
-4 [Krosan Tusker](https://web.archive.org/web/20040604000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKrosan%5D+%5BTusker%5D) 3 [Timberwatch Elf](https://web.archive.org/web/20040604000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTimberwatch%5D+%5BElf%5D) 4 [Hystrodon](https://web.archive.org/web/20040604000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHystrodon%5D) 4 [Wirewood Herald](https://web.archive.org/web/20040604000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWirewood%5D+%5BHerald%5D) 4 [Birchlore Rangers](https://web.archive.org/web/20040604000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBirchlore%5D+%5BRangers%5D) 1 [Caller of the Claw](https://web.archive.org/web/20040604000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCaller%5D+%5Bof%5D+%5Bthe%5D+%5BClaw%5D) 1 [Viridian Shaman](https://web.archive.org/web/20040604000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BViridian%5D+%5BShaman%5D) 4 [Wellwisher](https://web.archive.org/web/20040604000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWellwisher%5D) 3 [Wirewood Symbiote](https://web.archive.org/web/20040604000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWirewood%5D+%5BSymbiote%5D) 
-
-##### Instant (4)
-
-4 [Sprouting Vines](https://web.archive.org/web/20040604000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSprouting%5D+%5BVines%5D) 
-
-##### Enchantment (4)
-
-4 [Seismic Assault](https://web.archive.org/web/20040604000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeismic%5D+%5BAssault%5D) 
-
-##### Land (24)
-
-9 [Mountain](https://web.archive.org/web/20040604000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 15 [Forest](https://web.archive.org/web/20040604000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 
-
-60 Cards 
-
-##### Red (4)
-
-4 [Seismic Assault](https://web.archive.org/web/20040604000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeismic%5D+%5BAssault%5D) 
-
-##### Green (32)
-
-4 [Krosan Tusker](https://web.archive.org/web/20040604000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKrosan%5D+%5BTusker%5D) 3 [Timberwatch Elf](https://web.archive.org/web/20040604000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTimberwatch%5D+%5BElf%5D) 4 [Hystrodon](https://web.archive.org/web/20040604000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHystrodon%5D) 4 [Wirewood Herald](https://web.archive.org/web/20040604000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWirewood%5D+%5BHerald%5D) 4 [Birchlore Rangers](https://web.archive.org/web/20040604000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBirchlore%5D+%5BRangers%5D) 1 [Caller of the Claw](https://web.archive.org/web/20040604000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCaller%5D+%5Bof%5D+%5Bthe%5D+%5BClaw%5D) 1 [Viridian Shaman](https://web.archive.org/web/20040604000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BViridian%5D+%5BShaman%5D) 4 [Wellwisher](https://web.archive.org/web/20040604000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWellwisher%5D) 3 [Wirewood Symbiote](https://web.archive.org/web/20040604000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWirewood%5D+%5BSymbiote%5D) 4 [Sprouting Vines](https://web.archive.org/web/20040604000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSprouting%5D+%5BVines%5D) 
-
-##### Colorless (24)
-
-9 [Mountain](https://web.archive.org/web/20040604000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 15 [Forest](https://web.archive.org/web/20040604000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 
-
-60 Cards 
-
-##### 1 (7)
-
-4 [Birchlore Rangers](https://web.archive.org/web/20040604000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBirchlore%5D+%5BRangers%5D) 3 [Wirewood Symbiote](https://web.archive.org/web/20040604000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWirewood%5D+%5BSymbiote%5D) 
-
-##### 2 (8)
-
-4 [Wirewood Herald](https://web.archive.org/web/20040604000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWirewood%5D+%5BHerald%5D) 4 [Wellwisher](https://web.archive.org/web/20040604000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWellwisher%5D) 
-
-##### 3 (13)
-
-3 [Timberwatch Elf](https://web.archive.org/web/20040604000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTimberwatch%5D+%5BElf%5D) 1 [Caller of the Claw](https://web.archive.org/web/20040604000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCaller%5D+%5Bof%5D+%5Bthe%5D+%5BClaw%5D) 1 [Viridian Shaman](https://web.archive.org/web/20040604000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BViridian%5D+%5BShaman%5D) 4 [Sprouting Vines](https://web.archive.org/web/20040604000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSprouting%5D+%5BVines%5D) 4 [Seismic Assault](https://web.archive.org/web/20040604000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeismic%5D+%5BAssault%5D) 
-
-##### 5 (4)
-
-4 [Hystrodon](https://web.archive.org/web/20040604000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHystrodon%5D) 
-
-##### 7 (4)
-
-4 [Krosan Tusker](https://web.archive.org/web/20040604000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKrosan%5D+%5BTusker%5D) 
-
-36 Cards 
-
-##### Common (47)
-
-9 [Mountain](https://web.archive.org/web/20040604000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 15 [Forest](https://web.archive.org/web/20040604000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 4 [Krosan Tusker](https://web.archive.org/web/20040604000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKrosan%5D+%5BTusker%5D) 3 [Timberwatch Elf](https://web.archive.org/web/20040604000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTimberwatch%5D+%5BElf%5D) 4 [Wirewood Herald](https://web.archive.org/web/20040604000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWirewood%5D+%5BHerald%5D) 4 [Birchlore Rangers](https://web.archive.org/web/20040604000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBirchlore%5D+%5BRangers%5D) 4 [Wellwisher](https://web.archive.org/web/20040604000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWellwisher%5D) 4 [Sprouting Vines](https://web.archive.org/web/20040604000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSprouting%5D+%5BVines%5D) 
-
-##### Uncommon (4)
-
-1 [Viridian Shaman](https://web.archive.org/web/20040604000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BViridian%5D+%5BShaman%5D) 3 [Wirewood Symbiote](https://web.archive.org/web/20040604000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWirewood%5D+%5BSymbiote%5D) 
-
-##### Rare (9)
-
-4 [Hystrodon](https://web.archive.org/web/20040604000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHystrodon%5D) 1 [Caller of the Claw](https://web.archive.org/web/20040604000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCaller%5D+%5Bof%5D+%5Bthe%5D+%5BClaw%5D) 4 [Seismic Assault](https://web.archive.org/web/20040604000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeismic%5D+%5BAssault%5D) 
-
-60 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-
-[Deal Another Hand](https://web.archive.org/web/20040604000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Sprouting+Vines)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Hystrodon)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Birchlore+Rangers)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Hystrodon)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Seismic+Assault)
-
-a:13:{i:0;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"9";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Mountain";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"15";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Forest";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Krosan Tusker";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Timberwatch Elf";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Hystrodon";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Wirewood Herald";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Birchlore Rangers";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Caller of the Claw";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Viridian Shaman";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Wellwisher";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Wirewood Symbiote";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Sprouting Vines";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Seismic Assault";s:22:"field\_card\_image\_front";a:0:{}}}} 
+<section class="archive-deck" data-deck id="building_on_a_budget_elf_assault_under__tickets">
+<h2>Building on a Budget: Elf Assault (under 30 tickets)</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (28)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKrosan%5D+%5BTusker%5D">Krosan Tusker</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTimberwatch%5D+%5BElf%5D">Timberwatch Elf</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHystrodon%5D">Hystrodon</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWirewood%5D+%5BHerald%5D">Wirewood Herald</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBirchlore%5D+%5BRangers%5D">Birchlore Rangers</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCaller%5D+%5Bof%5D+%5Bthe%5D+%5BClaw%5D">Caller of the Claw</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BViridian%5D+%5BShaman%5D">Viridian Shaman</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWellwisher%5D">Wellwisher</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWirewood%5D+%5BSymbiote%5D">Wirewood Symbiote</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSprouting%5D+%5BVines%5D">Sprouting Vines</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeismic%5D+%5BAssault%5D">Seismic Assault</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (24)</h4>
+<ul>
+<li data-quantity="9"><span class="archive-deck-quantity">9</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D">Mountain</a></li>
+<li data-quantity="15"><span class="archive-deck-quantity">15</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D">Forest</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
   
 

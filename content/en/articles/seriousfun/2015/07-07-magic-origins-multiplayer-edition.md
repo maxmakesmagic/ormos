@@ -127,111 +127,65 @@ A less obvious benefit to a card like Tainted Remedy is the effect it has on the
 
 Tainted Remedy also offers up the opportunity to really take your opponents' life gain to the next level. [Kavu Predator](https://web.archive.org/web/20150707000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kavu+Predator) is a card from way back that also took advantage of the times when your opponent would gain life. A friend of mine built the deck and included all sorts of ways to give his opponents life to make the Predator huge. He could then take away all the gains he'd given you in a single swing, and take you out of the game in the next swing. While Tainted Remedy and [Kavu Predator](https://web.archive.org/web/20150707000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kavu+Predator) don't work well together, the idea still shines.
 
-#### The Gift of Life
-
-##### 
-
-[![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)](https://web.archive.org/web/20150707000000/http://magic.wizards.com/en/decklist/deck-list-d18866d7de24d5fb970479c0566319ef?n=The%20Gift%20of%20Life)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (18)
-
-4 [Skyshroud Cutter](https://web.archive.org/web/20150707000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Skyshroud]+[Cutter]) 4 [Wall of Shards](https://web.archive.org/web/20150707000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Wall]+[of]+[Shards]) 4 [Vampire Nighthawk](https://web.archive.org/web/20150707000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Vampire]+[Nighthawk]) 4 [Siege Rhino](https://web.archive.org/web/20150707000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Siege]+[Rhino]) 2 [Luminate Primordial](https://web.archive.org/web/20150707000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Luminate]+[Primordial]) 
-
-##### Sorcery (6)
-
-4 [Reverent Silence](https://web.archive.org/web/20150707000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Reverent]+[Silence]) 2 [Primal Command](https://web.archive.org/web/20150707000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Primal]+[Command]) 
-
-##### Instant (6)
-
-2 [Butcher's Glee](https://web.archive.org/web/20150707000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Butcher]+[Glee]) 2 [Refreshing Rain](https://web.archive.org/web/20150707000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Refreshing]+[Rain]) 2 [Congregate](https://web.archive.org/web/20150707000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Congregate]) 
-
-##### Artifact (2)
-
-2 [Chromatic Lantern](https://web.archive.org/web/20150707000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Chromatic]+[Lantern]) 
-
-##### Enchantment (4)
-
-4 [Tainted Remedy](https://web.archive.org/web/20150707000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Tainted]+[Remedy]) 
-
-##### Land (24)
-
-4 [Sandsteppe Citadel](https://web.archive.org/web/20150707000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sandsteppe]+[Citadel]) 4 [Temple Garden](https://web.archive.org/web/20150707000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Temple]+[Garden]) 4 [Overgrown Tomb](https://web.archive.org/web/20150707000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Overgrown]+[Tomb]) 4 [Godless Shrine](https://web.archive.org/web/20150707000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Godless]+[Shrine]) 3 [Forest](https://web.archive.org/web/20150707000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Forest]) 2 [Swamp](https://web.archive.org/web/20150707000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Swamp]) 3 [Plains](https://web.archive.org/web/20150707000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Plains]) 
-
-60 Cards 
-
-##### White (8)
-
-4 [Wall of Shards](https://web.archive.org/web/20150707000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Wall]+[of]+[Shards]) 2 [Congregate](https://web.archive.org/web/20150707000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Congregate]) 2 [Luminate Primordial](https://web.archive.org/web/20150707000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Luminate]+[Primordial]) 
-
-##### Black (10)
-
-4 [Tainted Remedy](https://web.archive.org/web/20150707000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Tainted]+[Remedy]) 2 [Butcher's Glee](https://web.archive.org/web/20150707000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Butcher]+[Glee]) 4 [Vampire Nighthawk](https://web.archive.org/web/20150707000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Vampire]+[Nighthawk]) 
-
-##### Green (12)
-
-4 [Reverent Silence](https://web.archive.org/web/20150707000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Reverent]+[Silence]) 4 [Skyshroud Cutter](https://web.archive.org/web/20150707000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Skyshroud]+[Cutter]) 2 [Refreshing Rain](https://web.archive.org/web/20150707000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Refreshing]+[Rain]) 2 [Primal Command](https://web.archive.org/web/20150707000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Primal]+[Command]) 
-
-##### Multi colored (4)
-
-4 [Siege Rhino](https://web.archive.org/web/20150707000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Siege]+[Rhino]) 
-
-##### Colorless (26)
-
-2 [Chromatic Lantern](https://web.archive.org/web/20150707000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Chromatic]+[Lantern]) 4 [Sandsteppe Citadel](https://web.archive.org/web/20150707000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sandsteppe]+[Citadel]) 4 [Temple Garden](https://web.archive.org/web/20150707000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Temple]+[Garden]) 4 [Overgrown Tomb](https://web.archive.org/web/20150707000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Overgrown]+[Tomb]) 4 [Godless Shrine](https://web.archive.org/web/20150707000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Godless]+[Shrine]) 3 [Forest](https://web.archive.org/web/20150707000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Forest]) 2 [Swamp](https://web.archive.org/web/20150707000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Swamp]) 3 [Plains](https://web.archive.org/web/20150707000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Plains]) 
-
-60 Cards 
-
-##### 2 (4)
-
-4 [Wall of Shards](https://web.archive.org/web/20150707000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Wall]+[of]+[Shards]) 
-
-##### 3 (12)
-
-4 [Tainted Remedy](https://web.archive.org/web/20150707000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Tainted]+[Remedy]) 2 [Butcher's Glee](https://web.archive.org/web/20150707000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Butcher]+[Glee]) 4 [Vampire Nighthawk](https://web.archive.org/web/20150707000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Vampire]+[Nighthawk]) 2 [Chromatic Lantern](https://web.archive.org/web/20150707000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Chromatic]+[Lantern]) 
-
-##### 4 (16)
-
-4 [Reverent Silence](https://web.archive.org/web/20150707000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Reverent]+[Silence]) 4 [Skyshroud Cutter](https://web.archive.org/web/20150707000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Skyshroud]+[Cutter]) 4 [Siege Rhino](https://web.archive.org/web/20150707000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Siege]+[Rhino]) 2 [Refreshing Rain](https://web.archive.org/web/20150707000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Refreshing]+[Rain]) 2 [Congregate](https://web.archive.org/web/20150707000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Congregate]) 
-
-##### 5 (2)
-
-2 [Primal Command](https://web.archive.org/web/20150707000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Primal]+[Command]) 
-
-##### 7 (2)
-
-2 [Luminate Primordial](https://web.archive.org/web/20150707000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Luminate]+[Primordial]) 
-
-36 Cards 
-
-##### Common (20)
-
-4 [Reverent Silence](https://web.archive.org/web/20150707000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Reverent]+[Silence]) 4 [Skyshroud Cutter](https://web.archive.org/web/20150707000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Skyshroud]+[Cutter]) 2 [Butcher's Glee](https://web.archive.org/web/20150707000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Butcher]+[Glee]) 2 [Congregate](https://web.archive.org/web/20150707000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Congregate]) 3 [Forest](https://web.archive.org/web/20150707000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Forest]) 2 [Swamp](https://web.archive.org/web/20150707000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Swamp]) 3 [Plains](https://web.archive.org/web/20150707000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Plains]) 
-
-##### Uncommon (14)
-
-4 [Wall of Shards](https://web.archive.org/web/20150707000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Wall]+[of]+[Shards]) 4 [Vampire Nighthawk](https://web.archive.org/web/20150707000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Vampire]+[Nighthawk]) 2 [Refreshing Rain](https://web.archive.org/web/20150707000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Refreshing]+[Rain]) 4 [Sandsteppe Citadel](https://web.archive.org/web/20150707000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sandsteppe]+[Citadel]) 
-
-##### Rare (26)
-
-4 [Tainted Remedy](https://web.archive.org/web/20150707000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Tainted]+[Remedy]) 4 [Siege Rhino](https://web.archive.org/web/20150707000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Siege]+[Rhino]) 2 [Chromatic Lantern](https://web.archive.org/web/20150707000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Chromatic]+[Lantern]) 2 [Primal Command](https://web.archive.org/web/20150707000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Primal]+[Command]) 2 [Luminate Primordial](https://web.archive.org/web/20150707000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Luminate]+[Primordial]) 4 [Temple Garden](https://web.archive.org/web/20150707000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Temple]+[Garden]) 4 [Overgrown Tomb](https://web.archive.org/web/20150707000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Overgrown]+[Tomb]) 4 [Godless Shrine](https://web.archive.org/web/20150707000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Godless]+[Shrine]) 
-
-60 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Tainted+Remedy) 
-
-[Deal Another Hand](https://web.archive.org/web/20150707000000/http://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Overgrown+Tomb)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Sandsteppe+Citadel)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Tainted+Remedy)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Chromatic+Lantern)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Sandsteppe+Citadel)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
+<section class="archive-deck" data-deck id="the_gift_of_life">
+<h2>The Gift of Life</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (18)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Skyshroud]+[Cutter]">Skyshroud Cutter</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Wall]+[of]+[Shards]">Wall of Shards</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Vampire]+[Nighthawk]">Vampire Nighthawk</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Siege]+[Rhino]">Siege Rhino</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Luminate]+[Primordial]">Luminate Primordial</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (6)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Reverent]+[Silence]">Reverent Silence</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Primal]+[Command]">Primal Command</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (6)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Butcher]+[Glee]">Butcher's Glee</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Refreshing]+[Rain]">Refreshing Rain</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Congregate]">Congregate</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (2)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Chromatic]+[Lantern]">Chromatic Lantern</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Tainted]+[Remedy]">Tainted Remedy</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (24)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sandsteppe]+[Citadel]">Sandsteppe Citadel</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Temple]+[Garden]">Temple Garden</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Overgrown]+[Tomb]">Overgrown Tomb</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Godless]+[Shrine]">Godless Shrine</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Forest]">Forest</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Swamp]">Swamp</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Plains]">Plains</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 With Tainted Remedy in play, [Luminate Primordial](https://web.archive.org/web/20150707000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Luminate+Primordial) is miserable and a slap in the face! [Congregate](https://web.archive.org/web/20150707000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Congregate)—a card despised in many multiplayer circles—gets a new lease on life as a direct damage spell that eliminates players from the game for only 4 mana!
 

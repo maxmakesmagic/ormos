@@ -108,121 +108,67 @@ To me, though, that's boring. Yawn. Double yawn. The problem is that [Saproling 
 
 (Rumours of my propensity for hyperbole have been greatly exaggerated.)
 
-#### Spirit of the Season – Standard Legal
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (12)
-
-4 [Dripping-Tongue Zubera](https://web.archive.org/web/20060117000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDripping-Tongue%5D+%5BZubera%5D) 3 [Twilight Drover](https://web.archive.org/web/20060117000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTwilight%5D+%5BDrover%5D) 1 [Lifespinner](https://web.archive.org/web/20060117000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLifespinner%5D) 1 [Sekki, Seasons' Guide](https://web.archive.org/web/20060117000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSekki,%5D+%5BSeasons%27%5D+%5BGuide%5D) 1 [Kodama of the Center Tree](https://web.archive.org/web/20060117000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKodama%5D+%5Bof%5D+%5Bthe%5D+%5BCenter%5D+%5BTree%5D) 1 [Jugan, the Rising Star](https://web.archive.org/web/20060117000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJugan,%5D+%5Bthe%5D+%5BRising%5D+%5BStar%5D) 1 [Oyobi, Who Split the Heavens](https://web.archive.org/web/20060117000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOyobi,%5D+%5BWho%5D+%5BSplit%5D+%5Bthe%5D+%5BHeavens%5D) 
-
-##### Sorcery (4)
-
-4 [Kodama's Reach](https://web.archive.org/web/20060117000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKodama%5D+%5BReach%5D) 
-
-##### Instant (12)
-
-4 [Spiritual Visit](https://web.archive.org/web/20060117000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpiritual%5D+%5BVisit%5D) 3 [Otherworldly Journey](https://web.archive.org/web/20060117000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOtherworldly%5D+%5BJourney%5D) 2 [Ethereal Haze](https://web.archive.org/web/20060117000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEthereal%5D+%5BHaze%5D) 2 [Wear Away](https://web.archive.org/web/20060117000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWear%5D+%5BAway%5D) 1 [Charge Across the Araba](https://web.archive.org/web/20060117000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCharge%5D+%5BAcross%5D+%5Bthe%5D+%5BAraba%5D) 
-
-##### Artifact (4)
-
-4 [Baku Altar](https://web.archive.org/web/20060117000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBaku%5D+%5BAltar%5D) 
-
-##### Enchantment (4)
-
-4 [Doubling Season](https://web.archive.org/web/20060117000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDoubling%5D+%5BSeason%5D) 
-
-##### Land (24)
-
-8 [Forest](https://web.archive.org/web/20060117000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 7 [Plains](https://web.archive.org/web/20060117000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 4 [Temple Garden](https://web.archive.org/web/20060117000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTemple%5D+%5BGarden%5D) 2 [Selesnya Sanctuary](https://web.archive.org/web/20060117000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSelesnya%5D+%5BSanctuary%5D) 2 [Vitu-Ghazi, the City-Tree](https://web.archive.org/web/20060117000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVitu-Ghazi,%5D+%5Bthe%5D+%5BCity-Tree%5D) 1 [Miren, the Moaning Well](https://web.archive.org/web/20060117000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMiren,%5D+%5Bthe%5D+%5BMoaning%5D+%5BWell%5D) 
-
-60 Cards 
-
-##### White (14)
-
-3 [Twilight Drover](https://web.archive.org/web/20060117000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTwilight%5D+%5BDrover%5D) 1 [Oyobi, Who Split the Heavens](https://web.archive.org/web/20060117000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOyobi,%5D+%5BWho%5D+%5BSplit%5D+%5Bthe%5D+%5BHeavens%5D) 4 [Spiritual Visit](https://web.archive.org/web/20060117000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpiritual%5D+%5BVisit%5D) 3 [Otherworldly Journey](https://web.archive.org/web/20060117000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOtherworldly%5D+%5BJourney%5D) 2 [Ethereal Haze](https://web.archive.org/web/20060117000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEthereal%5D+%5BHaze%5D) 1 [Charge Across the Araba](https://web.archive.org/web/20060117000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCharge%5D+%5BAcross%5D+%5Bthe%5D+%5BAraba%5D) 
-
-##### Green (18)
-
-4 [Dripping-Tongue Zubera](https://web.archive.org/web/20060117000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDripping-Tongue%5D+%5BZubera%5D) 1 [Lifespinner](https://web.archive.org/web/20060117000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLifespinner%5D) 1 [Sekki, Seasons' Guide](https://web.archive.org/web/20060117000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSekki,%5D+%5BSeasons%27%5D+%5BGuide%5D) 1 [Kodama of the Center Tree](https://web.archive.org/web/20060117000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKodama%5D+%5Bof%5D+%5Bthe%5D+%5BCenter%5D+%5BTree%5D) 1 [Jugan, the Rising Star](https://web.archive.org/web/20060117000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJugan,%5D+%5Bthe%5D+%5BRising%5D+%5BStar%5D) 4 [Doubling Season](https://web.archive.org/web/20060117000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDoubling%5D+%5BSeason%5D) 4 [Kodama's Reach](https://web.archive.org/web/20060117000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKodama%5D+%5BReach%5D) 2 [Wear Away](https://web.archive.org/web/20060117000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWear%5D+%5BAway%5D) 
-
-##### Colorless (28)
-
-8 [Forest](https://web.archive.org/web/20060117000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 7 [Plains](https://web.archive.org/web/20060117000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 4 [Temple Garden](https://web.archive.org/web/20060117000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTemple%5D+%5BGarden%5D) 2 [Selesnya Sanctuary](https://web.archive.org/web/20060117000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSelesnya%5D+%5BSanctuary%5D) 2 [Vitu-Ghazi, the City-Tree](https://web.archive.org/web/20060117000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVitu-Ghazi,%5D+%5Bthe%5D+%5BCity-Tree%5D) 1 [Miren, the Moaning Well](https://web.archive.org/web/20060117000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMiren,%5D+%5Bthe%5D+%5BMoaning%5D+%5BWell%5D) 4 [Baku Altar](https://web.archive.org/web/20060117000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBaku%5D+%5BAltar%5D) 
-
-60 Cards 
-
-##### 1 (6)
-
-4 [Spiritual Visit](https://web.archive.org/web/20060117000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpiritual%5D+%5BVisit%5D) 2 [Ethereal Haze](https://web.archive.org/web/20060117000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEthereal%5D+%5BHaze%5D) 
-
-##### 2 (13)
-
-4 [Dripping-Tongue Zubera](https://web.archive.org/web/20060117000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDripping-Tongue%5D+%5BZubera%5D) 4 [Baku Altar](https://web.archive.org/web/20060117000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBaku%5D+%5BAltar%5D) 3 [Otherworldly Journey](https://web.archive.org/web/20060117000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOtherworldly%5D+%5BJourney%5D) 2 [Wear Away](https://web.archive.org/web/20060117000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWear%5D+%5BAway%5D) 
-
-##### 3 (7)
-
-3 [Twilight Drover](https://web.archive.org/web/20060117000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTwilight%5D+%5BDrover%5D) 4 [Kodama's Reach](https://web.archive.org/web/20060117000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKodama%5D+%5BReach%5D) 
-
-##### 4 (1)
-
-1 [Lifespinner](https://web.archive.org/web/20060117000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLifespinner%5D) 
-
-##### 5 (6)
-
-1 [Kodama of the Center Tree](https://web.archive.org/web/20060117000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKodama%5D+%5Bof%5D+%5Bthe%5D+%5BCenter%5D+%5BTree%5D) 4 [Doubling Season](https://web.archive.org/web/20060117000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDoubling%5D+%5BSeason%5D) 1 [Charge Across the Araba](https://web.archive.org/web/20060117000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCharge%5D+%5BAcross%5D+%5Bthe%5D+%5BAraba%5D) 
-
-##### 6 (1)
-
-1 [Jugan, the Rising Star](https://web.archive.org/web/20060117000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJugan,%5D+%5Bthe%5D+%5BRising%5D+%5BStar%5D) 
-
-##### 7 (1)
-
-1 [Oyobi, Who Split the Heavens](https://web.archive.org/web/20060117000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOyobi,%5D+%5BWho%5D+%5BSplit%5D+%5Bthe%5D+%5BHeavens%5D) 
-
-##### 8 (1)
-
-1 [Sekki, Seasons' Guide](https://web.archive.org/web/20060117000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSekki,%5D+%5BSeasons%27%5D+%5BGuide%5D) 
-
-36 Cards 
-
-##### Common (34)
-
-8 [Forest](https://web.archive.org/web/20060117000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 7 [Plains](https://web.archive.org/web/20060117000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 4 [Dripping-Tongue Zubera](https://web.archive.org/web/20060117000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDripping-Tongue%5D+%5BZubera%5D) 4 [Kodama's Reach](https://web.archive.org/web/20060117000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKodama%5D+%5BReach%5D) 4 [Spiritual Visit](https://web.archive.org/web/20060117000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpiritual%5D+%5BVisit%5D) 3 [Otherworldly Journey](https://web.archive.org/web/20060117000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOtherworldly%5D+%5BJourney%5D) 2 [Ethereal Haze](https://web.archive.org/web/20060117000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEthereal%5D+%5BHaze%5D) 2 [Wear Away](https://web.archive.org/web/20060117000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWear%5D+%5BAway%5D) 
-
-##### Uncommon (6)
-
-2 [Selesnya Sanctuary](https://web.archive.org/web/20060117000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSelesnya%5D+%5BSanctuary%5D) 2 [Vitu-Ghazi, the City-Tree](https://web.archive.org/web/20060117000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVitu-Ghazi,%5D+%5Bthe%5D+%5BCity-Tree%5D) 1 [Lifespinner](https://web.archive.org/web/20060117000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLifespinner%5D) 1 [Charge Across the Araba](https://web.archive.org/web/20060117000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCharge%5D+%5BAcross%5D+%5Bthe%5D+%5BAraba%5D) 
-
-##### Rare (16)
-
-4 [Temple Garden](https://web.archive.org/web/20060117000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTemple%5D+%5BGarden%5D) 1 [Miren, the Moaning Well](https://web.archive.org/web/20060117000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMiren,%5D+%5Bthe%5D+%5BMoaning%5D+%5BWell%5D) 3 [Twilight Drover](https://web.archive.org/web/20060117000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTwilight%5D+%5BDrover%5D) 1 [Sekki, Seasons' Guide](https://web.archive.org/web/20060117000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSekki,%5D+%5BSeasons%27%5D+%5BGuide%5D) 1 [Kodama of the Center Tree](https://web.archive.org/web/20060117000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKodama%5D+%5Bof%5D+%5Bthe%5D+%5BCenter%5D+%5BTree%5D) 1 [Jugan, the Rising Star](https://web.archive.org/web/20060117000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJugan,%5D+%5Bthe%5D+%5BRising%5D+%5BStar%5D) 1 [Oyobi, Who Split the Heavens](https://web.archive.org/web/20060117000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOyobi,%5D+%5BWho%5D+%5BSplit%5D+%5Bthe%5D+%5BHeavens%5D) 4 [Baku Altar](https://web.archive.org/web/20060117000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBaku%5D+%5BAltar%5D) 
-
-##### Mythic (4)
-
-4 [Doubling Season](https://web.archive.org/web/20060117000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDoubling%5D+%5BSeason%5D) 
-
-60 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-
-[Deal Another Hand](https://web.archive.org/web/20060117000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Baku+Altar)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Ethereal+Haze)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Wear+Away)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Dripping-Tongue+Zubera)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Ethereal+Haze)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-
-a:21:{i:0;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"8";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Forest";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"7";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Plains";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Temple Garden";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Selesnya Sanctuary";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:25:"Vitu-Ghazi, the City-Tree";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:23:"Miren, the Moaning Well";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:22:"Dripping-Tongue Zubera";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Twilight Drover";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Lifespinner";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:21:"Sekki, Seasons' Guide";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:25:"Kodama of the Center Tree";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:22:"Jugan, the Rising Star";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:28:"Oyobi, Who Split the Heavens";s:22:"field\_card\_image\_front";a:0:{}}}i:13;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Doubling Season";s:22:"field\_card\_image\_front";a:0:{}}}i:14;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Baku Altar";s:22:"field\_card\_image\_front";a:0:{}}}i:15;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Kodama's Reach";s:22:"field\_card\_image\_front";a:0:{}}}i:16;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Spiritual Visit";s:22:"field\_card\_image\_front";a:0:{}}}i:17;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Otherworldly Journey";s:22:"field\_card\_image\_front";a:0:{}}}i:18;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Ethereal Haze";s:22:"field\_card\_image\_front";a:0:{}}}i:19;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Wear Away";s:22:"field\_card\_image\_front";a:0:{}}}i:20;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:23:"Charge Across the Araba";s:22:"field\_card\_image\_front";a:0:{}}}} 
+<section class="archive-deck" data-deck id="spirit_of_the_season__standard_legal">
+<h2>Spirit of the Season – Standard Legal</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (12)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDripping-Tongue%5D+%5BZubera%5D">Dripping-Tongue Zubera</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTwilight%5D+%5BDrover%5D">Twilight Drover</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLifespinner%5D">Lifespinner</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSekki,%5D+%5BSeasons%27%5D+%5BGuide%5D">Sekki, Seasons' Guide</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKodama%5D+%5Bof%5D+%5Bthe%5D+%5BCenter%5D+%5BTree%5D">Kodama of the Center Tree</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJugan,%5D+%5Bthe%5D+%5BRising%5D+%5BStar%5D">Jugan, the Rising Star</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOyobi,%5D+%5BWho%5D+%5BSplit%5D+%5Bthe%5D+%5BHeavens%5D">Oyobi, Who Split the Heavens</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKodama%5D+%5BReach%5D">Kodama's Reach</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (12)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpiritual%5D+%5BVisit%5D">Spiritual Visit</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOtherworldly%5D+%5BJourney%5D">Otherworldly Journey</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEthereal%5D+%5BHaze%5D">Ethereal Haze</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWear%5D+%5BAway%5D">Wear Away</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCharge%5D+%5BAcross%5D+%5Bthe%5D+%5BAraba%5D">Charge Across the Araba</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBaku%5D+%5BAltar%5D">Baku Altar</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDoubling%5D+%5BSeason%5D">Doubling Season</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (24)</h4>
+<ul>
+<li data-quantity="8"><span class="archive-deck-quantity">8</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D">Forest</a></li>
+<li data-quantity="7"><span class="archive-deck-quantity">7</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D">Plains</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTemple%5D+%5BGarden%5D">Temple Garden</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSelesnya%5D+%5BSanctuary%5D">Selesnya Sanctuary</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVitu-Ghazi,%5D+%5Bthe%5D+%5BCity-Tree%5D">Vitu-Ghazi, the City-Tree</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMiren,%5D+%5Bthe%5D+%5BMoaning%5D+%5BWell%5D">Miren, the Moaning Well</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 ### Drover Crazy
 
@@ -256,93 +202,53 @@ I started with the power-toughness swapping package of [Mannichi, the Fevered Dr
 
 I really wanted [Kitsune Loreweaver](https://web.archive.org/web/20060117000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kitsune+Loreweaver) to be good in this deck. Unfortunately, it's just too mana-intensive. I'm sorry, I meant, waaaaaay too mana intensive. And even if you have the mana, you have to have a full hand, too. This situation almost never arose, even when the deck sported a full set of Boros “Mr.” Garrisons and [Gift of Estates](https://web.archive.org/web/20060117000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gift+of+Estates). It can still be randomly good (I had him up to 2/17 once), but in the end I cut most of them in favour of [Veteran Armorer](https://web.archive.org/web/20060117000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Veteran+Armorer)s. [Promise of Bunrei](https://web.archive.org/web/20060117000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Promise+of+Bunrei), meanwhile, helps you recover from mass removal while powering up your [Conclave's Blessing](https://web.archive.org/web/20060117000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Conclave%27s+Blessing)s. As if they needed it!
 
-#### The Doublingers – Standard Legal
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (23)
-
-4 [Boros Swiftblade](https://web.archive.org/web/20060117000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBoros%5D+%5BSwiftblade%5D) 3 [Veteran Armorer](https://web.archive.org/web/20060117000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVeteran%5D+%5BArmorer%5D) 1 [Kitsune Loreweaver](https://web.archive.org/web/20060117000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKitsune%5D+%5BLoreweaver%5D) 4 [Tallowisp](https://web.archive.org/web/20060117000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTallowisp%5D) 4 [Kabuto Moth](https://web.archive.org/web/20060117000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKabuto%5D+%5BMoth%5D) 4 [Mannichi, the Fevered Dream](https://web.archive.org/web/20060117000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMannichi,%5D+%5Bthe%5D+%5BFevered%5D+%5BDream%5D) 3 [Moonlit Strider](https://web.archive.org/web/20060117000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMoonlit%5D+%5BStrider%5D) 
-
-##### Instant (4)
-
-4 [Strange Inversion](https://web.archive.org/web/20060117000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStrange%5D+%5BInversion%5D) 
-
-##### Enchantment (10)
-
-3 [Conclave's Blessing](https://web.archive.org/web/20060117000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BConclave%5D+%5BBlessing%5D) 2 [Pacifism](https://web.archive.org/web/20060117000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPacifism%5D) 1 [Galvanic Arc](https://web.archive.org/web/20060117000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGalvanic%5D+%5BArc%5D) 1 [Indomitable Will](https://web.archive.org/web/20060117000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIndomitable%5D+%5BWill%5D) 3 [Promise of Bunrei](https://web.archive.org/web/20060117000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPromise%5D+%5Bof%5D+%5BBunrei%5D) 
-
-##### Land (23)
-
-9 [Plains](https://web.archive.org/web/20060117000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 8 [Mountain](https://web.archive.org/web/20060117000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 4 [Sacred Foundry](https://web.archive.org/web/20060117000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSacred%5D+%5BFoundry%5D) 2 [Sunhome, Fortress of the Legion](https://web.archive.org/web/20060117000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSunhome,%5D+%5BFortress%5D+%5Bof%5D+%5Bthe%5D+%5BLegion%5D) 
-
-60 Cards 
-
-##### White (24)
-
-3 [Veteran Armorer](https://web.archive.org/web/20060117000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVeteran%5D+%5BArmorer%5D) 1 [Kitsune Loreweaver](https://web.archive.org/web/20060117000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKitsune%5D+%5BLoreweaver%5D) 4 [Tallowisp](https://web.archive.org/web/20060117000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTallowisp%5D) 4 [Kabuto Moth](https://web.archive.org/web/20060117000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKabuto%5D+%5BMoth%5D) 3 [Moonlit Strider](https://web.archive.org/web/20060117000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMoonlit%5D+%5BStrider%5D) 3 [Conclave's Blessing](https://web.archive.org/web/20060117000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BConclave%5D+%5BBlessing%5D) 2 [Pacifism](https://web.archive.org/web/20060117000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPacifism%5D) 1 [Indomitable Will](https://web.archive.org/web/20060117000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIndomitable%5D+%5BWill%5D) 3 [Promise of Bunrei](https://web.archive.org/web/20060117000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPromise%5D+%5Bof%5D+%5BBunrei%5D) 
-
-##### Red (9)
-
-4 [Mannichi, the Fevered Dream](https://web.archive.org/web/20060117000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMannichi,%5D+%5Bthe%5D+%5BFevered%5D+%5BDream%5D) 4 [Strange Inversion](https://web.archive.org/web/20060117000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStrange%5D+%5BInversion%5D) 1 [Galvanic Arc](https://web.archive.org/web/20060117000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGalvanic%5D+%5BArc%5D) 
-
-##### Multi colored (4)
-
-4 [Boros Swiftblade](https://web.archive.org/web/20060117000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBoros%5D+%5BSwiftblade%5D) 
-
-##### Colorless (23)
-
-9 [Plains](https://web.archive.org/web/20060117000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 8 [Mountain](https://web.archive.org/web/20060117000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 4 [Sacred Foundry](https://web.archive.org/web/20060117000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSacred%5D+%5BFoundry%5D) 2 [Sunhome, Fortress of the Legion](https://web.archive.org/web/20060117000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSunhome,%5D+%5BFortress%5D+%5Bof%5D+%5Bthe%5D+%5BLegion%5D) 
-
-60 Cards 
-
-##### 2 (15)
-
-4 [Boros Swiftblade](https://web.archive.org/web/20060117000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBoros%5D+%5BSwiftblade%5D) 3 [Veteran Armorer](https://web.archive.org/web/20060117000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVeteran%5D+%5BArmorer%5D) 1 [Kitsune Loreweaver](https://web.archive.org/web/20060117000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKitsune%5D+%5BLoreweaver%5D) 4 [Tallowisp](https://web.archive.org/web/20060117000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTallowisp%5D) 2 [Pacifism](https://web.archive.org/web/20060117000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPacifism%5D) 1 [Indomitable Will](https://web.archive.org/web/20060117000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIndomitable%5D+%5BWill%5D) 
-
-##### 3 (16)
-
-4 [Kabuto Moth](https://web.archive.org/web/20060117000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKabuto%5D+%5BMoth%5D) 4 [Mannichi, the Fevered Dream](https://web.archive.org/web/20060117000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMannichi,%5D+%5Bthe%5D+%5BFevered%5D+%5BDream%5D) 4 [Strange Inversion](https://web.archive.org/web/20060117000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStrange%5D+%5BInversion%5D) 1 [Galvanic Arc](https://web.archive.org/web/20060117000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGalvanic%5D+%5BArc%5D) 3 [Promise of Bunrei](https://web.archive.org/web/20060117000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPromise%5D+%5Bof%5D+%5BBunrei%5D) 
-
-##### 4 (6)
-
-3 [Moonlit Strider](https://web.archive.org/web/20060117000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMoonlit%5D+%5BStrider%5D) 3 [Conclave's Blessing](https://web.archive.org/web/20060117000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BConclave%5D+%5BBlessing%5D) 
-
-37 Cards 
-
-##### Common (35)
-
-9 [Plains](https://web.archive.org/web/20060117000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 8 [Mountain](https://web.archive.org/web/20060117000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 3 [Veteran Armorer](https://web.archive.org/web/20060117000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVeteran%5D+%5BArmorer%5D) 1 [Kitsune Loreweaver](https://web.archive.org/web/20060117000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKitsune%5D+%5BLoreweaver%5D) 4 [Kabuto Moth](https://web.archive.org/web/20060117000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKabuto%5D+%5BMoth%5D) 3 [Moonlit Strider](https://web.archive.org/web/20060117000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMoonlit%5D+%5BStrider%5D) 3 [Conclave's Blessing](https://web.archive.org/web/20060117000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BConclave%5D+%5BBlessing%5D) 2 [Pacifism](https://web.archive.org/web/20060117000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPacifism%5D) 1 [Galvanic Arc](https://web.archive.org/web/20060117000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGalvanic%5D+%5BArc%5D) 1 [Indomitable Will](https://web.archive.org/web/20060117000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIndomitable%5D+%5BWill%5D) 
-
-##### Uncommon (14)
-
-2 [Sunhome, Fortress of the Legion](https://web.archive.org/web/20060117000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSunhome,%5D+%5BFortress%5D+%5Bof%5D+%5Bthe%5D+%5BLegion%5D) 4 [Boros Swiftblade](https://web.archive.org/web/20060117000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBoros%5D+%5BSwiftblade%5D) 4 [Tallowisp](https://web.archive.org/web/20060117000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTallowisp%5D) 4 [Strange Inversion](https://web.archive.org/web/20060117000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStrange%5D+%5BInversion%5D) 
-
-##### Rare (11)
-
-4 [Sacred Foundry](https://web.archive.org/web/20060117000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSacred%5D+%5BFoundry%5D) 4 [Mannichi, the Fevered Dream](https://web.archive.org/web/20060117000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMannichi,%5D+%5Bthe%5D+%5BFevered%5D+%5BDream%5D) 3 [Promise of Bunrei](https://web.archive.org/web/20060117000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPromise%5D+%5Bof%5D+%5BBunrei%5D) 
-
-60 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Plains)
-
-[Deal Another Hand](https://web.archive.org/web/20060117000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Kabuto+Moth)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Boros+Swiftblade)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Veteran+Armorer)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Tallowisp)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Moonlit+Strider)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Promise+of+Bunrei)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Pacifism)
-
-a:17:{i:0;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"9";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Plains";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"8";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Mountain";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Sacred Foundry";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:31:"Sunhome, Fortress of the Legion";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Boros Swiftblade";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Veteran Armorer";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Kitsune Loreweaver";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Tallowisp";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Kabuto Moth";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:27:"Mannichi, the Fevered Dream";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Moonlit Strider";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Strange Inversion";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Conclave's Blessing";s:22:"field\_card\_image\_front";a:0:{}}}i:13;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Pacifism";s:22:"field\_card\_image\_front";a:0:{}}}i:14;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Galvanic Arc";s:22:"field\_card\_image\_front";a:0:{}}}i:15;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Indomitable Will";s:22:"field\_card\_image\_front";a:0:{}}}i:16;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Promise of Bunrei";s:22:"field\_card\_image\_front";a:0:{}}}} 
+<section class="archive-deck" data-deck id="the_doublingers__standard_legal">
+<h2>The Doublingers – Standard Legal</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (23)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBoros%5D+%5BSwiftblade%5D">Boros Swiftblade</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVeteran%5D+%5BArmorer%5D">Veteran Armorer</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKitsune%5D+%5BLoreweaver%5D">Kitsune Loreweaver</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTallowisp%5D">Tallowisp</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKabuto%5D+%5BMoth%5D">Kabuto Moth</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMannichi,%5D+%5Bthe%5D+%5BFevered%5D+%5BDream%5D">Mannichi, the Fevered Dream</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMoonlit%5D+%5BStrider%5D">Moonlit Strider</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStrange%5D+%5BInversion%5D">Strange Inversion</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (10)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BConclave%5D+%5BBlessing%5D">Conclave's Blessing</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPacifism%5D">Pacifism</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGalvanic%5D+%5BArc%5D">Galvanic Arc</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIndomitable%5D+%5BWill%5D">Indomitable Will</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPromise%5D+%5Bof%5D+%5BBunrei%5D">Promise of Bunrei</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (23)</h4>
+<ul>
+<li data-quantity="9"><span class="archive-deck-quantity">9</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D">Plains</a></li>
+<li data-quantity="8"><span class="archive-deck-quantity">8</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D">Mountain</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSacred%5D+%5BFoundry%5D">Sacred Foundry</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSunhome,%5D+%5BFortress%5D+%5Bof%5D+%5Bthe%5D+%5BLegion%5D">Sunhome, Fortress of the Legion</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 I skipped out on [Kami of Old Stone](https://web.archive.org/web/20060117000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kami+of+Old+Stone) mostly to be iconoclastic, but at the same time I feel that for four-mana, [Moonlit Strider](https://web.archive.org/web/20060117000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Moonlit+Strider) does more for me by protecting creatures from removal, getting Mannichi back via soulshift, or by letting someone sneak past defenders by giving them protection from the relevant colour.
 
@@ -368,101 +274,49 @@ They *beat* people.
 
 They beat people with what I like to call The Ugly Stick (also known as [Gaze of the Gorgon](https://web.archive.org/web/20060117000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gaze+of+the+Gorgon)).
 
-#### The Ugly Stick - Standard Legal
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (25)
-
-4 [Elves of Deep Shadow](https://web.archive.org/web/20060117000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElves%5D+%5Bof%5D+%5BDeep%5D+%5BShadow%5D) 3 [Llanowar Elves](https://web.archive.org/web/20060117000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLlanowar%5D+%5BElves%5D) 4 [Shinen of Life's Roar](https://web.archive.org/web/20060117000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShinen%5D+%5Bof%5D+%5BLife%5D+%5BRoar%5D) 4 [Golgari Guildmage](https://web.archive.org/web/20060117000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGolgari%5D+%5BGuildmage%5D) 4 [Civic Wayfinder](https://web.archive.org/web/20060117000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCivic%5D+%5BWayfinder%5D) 3 [Stinkweed Imp](https://web.archive.org/web/20060117000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStinkweed%5D+%5BImp%5D) 3 [Elvish Bard](https://web.archive.org/web/20060117000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElvish%5D+%5BBard%5D) 
-
-##### Instant (7)
-
-4 [Gaze of the Gorgon](https://web.archive.org/web/20060117000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGaze%5D+%5Bof%5D+%5Bthe%5D+%5BGorgon%5D) 3 [Natural Affinity](https://web.archive.org/web/20060117000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNatural%5D+%5BAffinity%5D) 
-
-##### Artifact (4)
-
-4 [Vulshok Morningstar](https://web.archive.org/web/20060117000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVulshok%5D+%5BMorningstar%5D) 
-
-##### Land (24)
-
-18 [Forest](https://web.archive.org/web/20060117000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 4 [Swamp](https://web.archive.org/web/20060117000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 2 [Svogthos, the Restless Tomb](https://web.archive.org/web/20060117000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSvogthos,%5D+%5Bthe%5D+%5BRestless%5D+%5BTomb%5D) 
-
-60 Cards 
-
-##### Black (3)
-
-3 [Stinkweed Imp](https://web.archive.org/web/20060117000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStinkweed%5D+%5BImp%5D) 
-
-##### Green (21)
-
-4 [Elves of Deep Shadow](https://web.archive.org/web/20060117000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElves%5D+%5Bof%5D+%5BDeep%5D+%5BShadow%5D) 3 [Llanowar Elves](https://web.archive.org/web/20060117000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLlanowar%5D+%5BElves%5D) 4 [Shinen of Life's Roar](https://web.archive.org/web/20060117000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShinen%5D+%5Bof%5D+%5BLife%5D+%5BRoar%5D) 4 [Civic Wayfinder](https://web.archive.org/web/20060117000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCivic%5D+%5BWayfinder%5D) 3 [Elvish Bard](https://web.archive.org/web/20060117000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElvish%5D+%5BBard%5D) 3 [Natural Affinity](https://web.archive.org/web/20060117000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNatural%5D+%5BAffinity%5D) 
-
-##### Multi colored (8)
-
-4 [Golgari Guildmage](https://web.archive.org/web/20060117000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGolgari%5D+%5BGuildmage%5D) 4 [Gaze of the Gorgon](https://web.archive.org/web/20060117000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGaze%5D+%5Bof%5D+%5Bthe%5D+%5BGorgon%5D) 
-
-##### Colorless (28)
-
-18 [Forest](https://web.archive.org/web/20060117000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 4 [Swamp](https://web.archive.org/web/20060117000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 2 [Svogthos, the Restless Tomb](https://web.archive.org/web/20060117000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSvogthos,%5D+%5Bthe%5D+%5BRestless%5D+%5BTomb%5D) 4 [Vulshok Morningstar](https://web.archive.org/web/20060117000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVulshok%5D+%5BMorningstar%5D) 
-
-60 Cards 
-
-##### 1 (7)
-
-4 [Elves of Deep Shadow](https://web.archive.org/web/20060117000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElves%5D+%5Bof%5D+%5BDeep%5D+%5BShadow%5D) 3 [Llanowar Elves](https://web.archive.org/web/20060117000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLlanowar%5D+%5BElves%5D) 
-
-##### 2 (12)
-
-4 [Shinen of Life's Roar](https://web.archive.org/web/20060117000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShinen%5D+%5Bof%5D+%5BLife%5D+%5BRoar%5D) 4 [Golgari Guildmage](https://web.archive.org/web/20060117000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGolgari%5D+%5BGuildmage%5D) 4 [Vulshok Morningstar](https://web.archive.org/web/20060117000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVulshok%5D+%5BMorningstar%5D) 
-
-##### 3 (10)
-
-4 [Civic Wayfinder](https://web.archive.org/web/20060117000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCivic%5D+%5BWayfinder%5D) 3 [Stinkweed Imp](https://web.archive.org/web/20060117000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStinkweed%5D+%5BImp%5D) 3 [Natural Affinity](https://web.archive.org/web/20060117000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNatural%5D+%5BAffinity%5D) 
-
-##### 4 (4)
-
-4 [Gaze of the Gorgon](https://web.archive.org/web/20060117000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGaze%5D+%5Bof%5D+%5Bthe%5D+%5BGorgon%5D) 
-
-##### 5 (3)
-
-3 [Elvish Bard](https://web.archive.org/web/20060117000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElvish%5D+%5BBard%5D) 
-
-36 Cards 
-
-##### Common (44)
-
-18 [Forest](https://web.archive.org/web/20060117000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 4 [Swamp](https://web.archive.org/web/20060117000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 4 [Elves of Deep Shadow](https://web.archive.org/web/20060117000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElves%5D+%5Bof%5D+%5BDeep%5D+%5BShadow%5D) 3 [Llanowar Elves](https://web.archive.org/web/20060117000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLlanowar%5D+%5BElves%5D) 4 [Shinen of Life's Roar](https://web.archive.org/web/20060117000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShinen%5D+%5Bof%5D+%5BLife%5D+%5BRoar%5D) 4 [Civic Wayfinder](https://web.archive.org/web/20060117000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCivic%5D+%5BWayfinder%5D) 3 [Stinkweed Imp](https://web.archive.org/web/20060117000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStinkweed%5D+%5BImp%5D) 4 [Gaze of the Gorgon](https://web.archive.org/web/20060117000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGaze%5D+%5Bof%5D+%5Bthe%5D+%5BGorgon%5D) 
-
-##### Uncommon (13)
-
-2 [Svogthos, the Restless Tomb](https://web.archive.org/web/20060117000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSvogthos,%5D+%5Bthe%5D+%5BRestless%5D+%5BTomb%5D) 4 [Golgari Guildmage](https://web.archive.org/web/20060117000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGolgari%5D+%5BGuildmage%5D) 3 [Elvish Bard](https://web.archive.org/web/20060117000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElvish%5D+%5BBard%5D) 4 [Vulshok Morningstar](https://web.archive.org/web/20060117000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVulshok%5D+%5BMorningstar%5D) 
-
-##### Rare (3)
-
-3 [Natural Affinity](https://web.archive.org/web/20060117000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNatural%5D+%5BAffinity%5D) 
-
-60 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-
-[Deal Another Hand](https://web.archive.org/web/20060117000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Golgari+Guildmage)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Vulshok+Morningstar)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Elvish+Bard)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Gaze+of+the+Gorgon)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Shinen+of+Life%27s+Roar)
-
-a:13:{i:0;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"18";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Forest";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:5:"Swamp";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:27:"Svogthos, the Restless Tomb";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Elves of Deep Shadow";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Llanowar Elves";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:21:"Shinen of Life's Roar";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Golgari Guildmage";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Civic Wayfinder";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Stinkweed Imp";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Elvish Bard";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Gaze of the Gorgon";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Vulshok Morningstar";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Natural Affinity";s:22:"field\_card\_image\_front";a:0:{}}}} 
+<section class="archive-deck" data-deck id="the_ugly_stick_-_standard_legal">
+<h2>The Ugly Stick - Standard Legal</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (25)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElves%5D+%5Bof%5D+%5BDeep%5D+%5BShadow%5D">Elves of Deep Shadow</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLlanowar%5D+%5BElves%5D">Llanowar Elves</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShinen%5D+%5Bof%5D+%5BLife%5D+%5BRoar%5D">Shinen of Life's Roar</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGolgari%5D+%5BGuildmage%5D">Golgari Guildmage</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCivic%5D+%5BWayfinder%5D">Civic Wayfinder</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStinkweed%5D+%5BImp%5D">Stinkweed Imp</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElvish%5D+%5BBard%5D">Elvish Bard</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (7)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGaze%5D+%5Bof%5D+%5Bthe%5D+%5BGorgon%5D">Gaze of the Gorgon</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNatural%5D+%5BAffinity%5D">Natural Affinity</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVulshok%5D+%5BMorningstar%5D">Vulshok Morningstar</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (24)</h4>
+<ul>
+<li data-quantity="18"><span class="archive-deck-quantity">18</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D">Forest</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D">Swamp</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSvogthos,%5D+%5Bthe%5D+%5BRestless%5D+%5BTomb%5D">Svogthos, the Restless Tomb</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 By now, many of you have no doubt picked up on the synergy between [Gaze of the Gorgon](https://web.archive.org/web/20060117000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gaze+of+the+Gorgon) and creatures like [Elvish Bard](https://web.archive.org/web/20060117000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Elvish+Bard). It's like a one-sided [Wrath of God](https://web.archive.org/web/20060117000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wrath+of+God)!
 

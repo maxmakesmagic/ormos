@@ -154,104 +154,68 @@ The deck works by lining up [Hardened Scales](https://web.archive.org/web/201603
 
 Ultimately, two copies made [the Top 8 of Grand Prix Houston](https://web.archive.org/web/20160613222352/http://magic.wizards.com/en/events/coverage/gphou16/top-8-decklists-2016-02-28), so we're not quite looking at a revolution in the format, but we definitely have a new player on the scene.
 
-#### Marc Jacobson's Hardened Scales—Top 8, Grand Prix Houston
-
-##### 
-
- ![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Planeswalker (4)
-
-4 [Nissa, Voice of Zendikar](https://web.archive.org/web/20160301000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNissa,%5D+%5BVoice%5D+%5Bof%5D+%5BZendikar%5D) 
-
-##### Creature (24)
-
-4 [Servant of the Scale](https://web.archive.org/web/20160301000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BServant%5D+%5Bof%5D+%5Bthe%5D+%5BScale%5D) 4 [Avatar of the Resolute](https://web.archive.org/web/20160301000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAvatar%5D+%5Bof%5D+%5Bthe%5D+%5BResolute%5D) 4 [Hangarback Walker](https://web.archive.org/web/20160301000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHangarback%5D+%5BWalker%5D) 4 [Endless One](https://web.archive.org/web/20160301000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEndless%5D+%5BOne%5D) 4 [Abzan Falconer](https://web.archive.org/web/20160301000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAbzan%5D+%5BFalconer%5D) 4 [Managorger Hydra](https://web.archive.org/web/20160301000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BManagorger%5D+%5BHydra%5D) 
-
-##### Instant (5)
-
-4 [Dromoka's Command](https://web.archive.org/web/20160301000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDromoka%5D+%5BCommand%5D) 1 [Valorous Stance](https://web.archive.org/web/20160301000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BValorous%5D+%5BStance%5D) 
-
-##### Enchantment (4)
-
-4 [Hardened Scales](https://web.archive.org/web/20160301000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHardened%5D+%5BScales%5D) 
-
-##### Land (23)
-
-4 [Wooded Foothills](https://web.archive.org/web/20160301000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWooded%5D+%5BFoothills%5D) 4 [Windswept Heath](https://web.archive.org/web/20160301000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWindswept%5D+%5BHeath%5D) 2 [Flooded Strand](https://web.archive.org/web/20160301000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlooded%5D+%5BStrand%5D) 2 [Canopy Vista](https://web.archive.org/web/20160301000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCanopy%5D+%5BVista%5D) 1 [Plains](https://web.archive.org/web/20160301000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 10 [Forest](https://web.archive.org/web/20160301000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 
-
-60 Cards 
-
-##### Sideboard (15)
-
-2 [Valorous Stance](https://web.archive.org/web/20160301000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BValorous%5D+%5BStance%5D) 4 [Silkwrap](https://web.archive.org/web/20160301000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSilkwrap%5D) 2 [Evolutionary Leap](https://web.archive.org/web/20160301000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEvolutionary%5D+%5BLeap%5D) 1 [Secure the Wastes](https://web.archive.org/web/20160301000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSecure%5D+%5Bthe%5D+%5BWastes%5D) 3 [Hallowed Moonlight](https://web.archive.org/web/20160301000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHallowed%5D+%5BMoonlight%5D) 1 [Gideon, Ally of Zendikar](https://web.archive.org/web/20160301000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGideon,%5D+%5BAlly%5D+%5Bof%5D+%5BZendikar%5D) 2 [Abzan Battle Priest](https://web.archive.org/web/20160301000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAbzan%5D+%5BBattle%5D+%5BPriest%5D) 
-
-##### White (18)
-
-4 [Abzan Falconer](https://web.archive.org/web/20160301000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAbzan%5D+%5BFalconer%5D) 3 [Valorous Stance](https://web.archive.org/web/20160301000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BValorous%5D+%5BStance%5D) 4 [Silkwrap](https://web.archive.org/web/20160301000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSilkwrap%5D) 1 [Secure the Wastes](https://web.archive.org/web/20160301000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSecure%5D+%5Bthe%5D+%5BWastes%5D) 3 [Hallowed Moonlight](https://web.archive.org/web/20160301000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHallowed%5D+%5BMoonlight%5D) 1 [Gideon, Ally of Zendikar](https://web.archive.org/web/20160301000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGideon,%5D+%5BAlly%5D+%5Bof%5D+%5BZendikar%5D) 2 [Abzan Battle Priest](https://web.archive.org/web/20160301000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAbzan%5D+%5BBattle%5D+%5BPriest%5D) 
-
-##### Green (22)
-
-4 [Nissa, Voice of Zendikar](https://web.archive.org/web/20160301000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNissa,%5D+%5BVoice%5D+%5Bof%5D+%5BZendikar%5D) 4 [Servant of the Scale](https://web.archive.org/web/20160301000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BServant%5D+%5Bof%5D+%5Bthe%5D+%5BScale%5D) 4 [Avatar of the Resolute](https://web.archive.org/web/20160301000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAvatar%5D+%5Bof%5D+%5Bthe%5D+%5BResolute%5D) 4 [Managorger Hydra](https://web.archive.org/web/20160301000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BManagorger%5D+%5BHydra%5D) 4 [Hardened Scales](https://web.archive.org/web/20160301000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHardened%5D+%5BScales%5D) 2 [Evolutionary Leap](https://web.archive.org/web/20160301000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEvolutionary%5D+%5BLeap%5D) 
-
-##### Multi colored (4)
-
-4 [Dromoka's Command](https://web.archive.org/web/20160301000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDromoka%5D+%5BCommand%5D) 
-
-##### Colorless (31)
-
-4 [Hangarback Walker](https://web.archive.org/web/20160301000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHangarback%5D+%5BWalker%5D) 4 [Endless One](https://web.archive.org/web/20160301000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEndless%5D+%5BOne%5D) 4 [Wooded Foothills](https://web.archive.org/web/20160301000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWooded%5D+%5BFoothills%5D) 4 [Windswept Heath](https://web.archive.org/web/20160301000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWindswept%5D+%5BHeath%5D) 2 [Flooded Strand](https://web.archive.org/web/20160301000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlooded%5D+%5BStrand%5D) 2 [Canopy Vista](https://web.archive.org/web/20160301000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCanopy%5D+%5BVista%5D) 1 [Plains](https://web.archive.org/web/20160301000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 10 [Forest](https://web.archive.org/web/20160301000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 
-
-75 Cards 
-
-##### 1 (9)
-
-4 [Servant of the Scale](https://web.archive.org/web/20160301000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BServant%5D+%5Bof%5D+%5Bthe%5D+%5BScale%5D) 4 [Hardened Scales](https://web.archive.org/web/20160301000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHardened%5D+%5BScales%5D) 1 [Secure the Wastes](https://web.archive.org/web/20160301000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSecure%5D+%5Bthe%5D+%5BWastes%5D) 
-
-##### 2 (20)
-
-4 [Avatar of the Resolute](https://web.archive.org/web/20160301000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAvatar%5D+%5Bof%5D+%5Bthe%5D+%5BResolute%5D) 4 [Dromoka's Command](https://web.archive.org/web/20160301000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDromoka%5D+%5BCommand%5D) 3 [Valorous Stance](https://web.archive.org/web/20160301000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BValorous%5D+%5BStance%5D) 4 [Silkwrap](https://web.archive.org/web/20160301000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSilkwrap%5D) 2 [Evolutionary Leap](https://web.archive.org/web/20160301000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEvolutionary%5D+%5BLeap%5D) 3 [Hallowed Moonlight](https://web.archive.org/web/20160301000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHallowed%5D+%5BMoonlight%5D) 
-
-##### 3 (12)
-
-4 [Nissa, Voice of Zendikar](https://web.archive.org/web/20160301000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNissa,%5D+%5BVoice%5D+%5Bof%5D+%5BZendikar%5D) 4 [Abzan Falconer](https://web.archive.org/web/20160301000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAbzan%5D+%5BFalconer%5D) 4 [Managorger Hydra](https://web.archive.org/web/20160301000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BManagorger%5D+%5BHydra%5D) 
-
-##### 4 (3)
-
-1 [Gideon, Ally of Zendikar](https://web.archive.org/web/20160301000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGideon,%5D+%5BAlly%5D+%5Bof%5D+%5BZendikar%5D) 2 [Abzan Battle Priest](https://web.archive.org/web/20160301000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAbzan%5D+%5BBattle%5D+%5BPriest%5D) 
-
-44 Cards 
-
-##### Common (15)
-
-4 [Servant of the Scale](https://web.archive.org/web/20160301000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BServant%5D+%5Bof%5D+%5Bthe%5D+%5BScale%5D) 1 [Plains](https://web.archive.org/web/20160301000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 10 [Forest](https://web.archive.org/web/20160301000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 
-
-##### Uncommon (13)
-
-4 [Abzan Falconer](https://web.archive.org/web/20160301000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAbzan%5D+%5BFalconer%5D) 3 [Valorous Stance](https://web.archive.org/web/20160301000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BValorous%5D+%5BStance%5D) 4 [Silkwrap](https://web.archive.org/web/20160301000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSilkwrap%5D) 2 [Abzan Battle Priest](https://web.archive.org/web/20160301000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAbzan%5D+%5BBattle%5D+%5BPriest%5D) 
-
-##### Rare (30)
-
-4 [Avatar of the Resolute](https://web.archive.org/web/20160301000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAvatar%5D+%5Bof%5D+%5Bthe%5D+%5BResolute%5D) 4 [Hangarback Walker](https://web.archive.org/web/20160301000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHangarback%5D+%5BWalker%5D) 4 [Endless One](https://web.archive.org/web/20160301000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEndless%5D+%5BOne%5D) 4 [Managorger Hydra](https://web.archive.org/web/20160301000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BManagorger%5D+%5BHydra%5D) 4 [Dromoka's Command](https://web.archive.org/web/20160301000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDromoka%5D+%5BCommand%5D) 4 [Hardened Scales](https://web.archive.org/web/20160301000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHardened%5D+%5BScales%5D) 2 [Evolutionary Leap](https://web.archive.org/web/20160301000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEvolutionary%5D+%5BLeap%5D) 1 [Secure the Wastes](https://web.archive.org/web/20160301000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSecure%5D+%5Bthe%5D+%5BWastes%5D) 3 [Hallowed Moonlight](https://web.archive.org/web/20160301000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHallowed%5D+%5BMoonlight%5D) 
-
-##### Mythic (17)
-
-4 [Nissa, Voice of Zendikar](https://web.archive.org/web/20160301000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNissa,%5D+%5BVoice%5D+%5Bof%5D+%5BZendikar%5D) 4 [Wooded Foothills](https://web.archive.org/web/20160301000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWooded%5D+%5BFoothills%5D) 4 [Windswept Heath](https://web.archive.org/web/20160301000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWindswept%5D+%5BHeath%5D) 2 [Flooded Strand](https://web.archive.org/web/20160301000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlooded%5D+%5BStrand%5D) 2 [Canopy Vista](https://web.archive.org/web/20160301000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCanopy%5D+%5BVista%5D) 1 [Gideon, Ally of Zendikar](https://web.archive.org/web/20160301000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGideon,%5D+%5BAlly%5D+%5Bof%5D+%5BZendikar%5D) 
-
-75 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Nissa%2C+Voice+of+Zendikar)
-
-[Deal Another Hand](https://web.archive.org/web/20160301000000/http://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Abzan+Falconer)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Nissa%2C+Voice+of+Zendikar)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Managorger+Hydra)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Hardened+Scales)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Valorous+Stance)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
+<section class="archive-deck" data-deck id="marc_jacobsons_hardened_scalestop__grand_prix_houston">
+<h2>Marc Jacobson's Hardened Scales—Top 8, Grand Prix Houston</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Planeswalker (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNissa,%5D+%5BVoice%5D+%5Bof%5D+%5BZendikar%5D">Nissa, Voice of Zendikar</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Creature (24)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BServant%5D+%5Bof%5D+%5Bthe%5D+%5BScale%5D">Servant of the Scale</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAvatar%5D+%5Bof%5D+%5Bthe%5D+%5BResolute%5D">Avatar of the Resolute</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHangarback%5D+%5BWalker%5D">Hangarback Walker</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEndless%5D+%5BOne%5D">Endless One</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAbzan%5D+%5BFalconer%5D">Abzan Falconer</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BManagorger%5D+%5BHydra%5D">Managorger Hydra</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (5)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDromoka%5D+%5BCommand%5D">Dromoka's Command</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BValorous%5D+%5BStance%5D">Valorous Stance</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHardened%5D+%5BScales%5D">Hardened Scales</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (23)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWooded%5D+%5BFoothills%5D">Wooded Foothills</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWindswept%5D+%5BHeath%5D">Windswept Heath</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlooded%5D+%5BStrand%5D">Flooded Strand</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCanopy%5D+%5BVista%5D">Canopy Vista</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D">Plains</a></li>
+<li data-quantity="10"><span class="archive-deck-quantity">10</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D">Forest</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (15)</h3>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BValorous%5D+%5BStance%5D">Valorous Stance</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSilkwrap%5D">Silkwrap</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEvolutionary%5D+%5BLeap%5D">Evolutionary Leap</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSecure%5D+%5Bthe%5D+%5BWastes%5D">Secure the Wastes</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHallowed%5D+%5BMoonlight%5D">Hallowed Moonlight</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGideon,%5D+%5BAlly%5D+%5Bof%5D+%5BZendikar%5D">Gideon, Ally of Zendikar</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAbzan%5D+%5BBattle%5D+%5BPriest%5D">Abzan Battle Priest</a></li>
+</ul>
+</div>
+</div>
+</div>
+</section>

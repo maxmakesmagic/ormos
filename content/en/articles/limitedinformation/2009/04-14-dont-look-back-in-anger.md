@@ -235,133 +235,77 @@ Only a single pack of [Branching Bolt](https://web.archive.org/web/2009041400000
 
 A friend of mine recently sent out this deck to my draft mailing list and asked the people on the list how they would build it. So many interesting questions and points of contention came up that I felt I had to share it with you.
 
-#### Draft Pool
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (21)
-
-3 [Sanctum Gargoyle](https://web.archive.org/web/20090414000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSanctum%5D+%5BGargoyle%5D) 1 [Rockcaster Platoon](https://web.archive.org/web/20090414000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRockcaster%5D+%5BPlatoon%5D) 2 [Etherium Sculptor](https://web.archive.org/web/20090414000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEtherium%5D+%5BSculptor%5D) 1 [Esperzoa](https://web.archive.org/web/20090414000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEsperzoa%5D) 1 [Faerie Mechanist](https://web.archive.org/web/20090414000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFaerie%5D+%5BMechanist%5D) 1 [Fatestitcher](https://web.archive.org/web/20090414000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFatestitcher%5D) 1 [Sedraxis Alchemist](https://web.archive.org/web/20090414000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSedraxis%5D+%5BAlchemist%5D) 1 [Salvage Slasher](https://web.archive.org/web/20090414000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSalvage%5D+%5BSlasher%5D) 1 [Progenitus](https://web.archive.org/web/20090414000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BProgenitus%5D) 1 [Rhox Bodyguard](https://web.archive.org/web/20090414000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRhox%5D+%5BBodyguard%5D) 1 [Vedalken Outlander](https://web.archive.org/web/20090414000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVedalken%5D+%5BOutlander%5D) 2 [Tidehollow Strix](https://web.archive.org/web/20090414000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTidehollow%5D+%5BStrix%5D) 1 [Vectis Agents](https://web.archive.org/web/20090414000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVectis%5D+%5BAgents%5D) 1 [Windwright Mage](https://web.archive.org/web/20090414000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWindwright%5D+%5BMage%5D) 2 [Sludge Strider](https://web.archive.org/web/20090414000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSludge%5D+%5BStrider%5D) 1 [Sphinx Sovereign](https://web.archive.org/web/20090414000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSphinx%5D+%5BSovereign%5D) 
-
-##### Sorcery (2)
-
-1 [Bone Splinters](https://web.archive.org/web/20090414000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBone%5D+%5BSplinters%5D) 1 [Brilliant Ultimatum](https://web.archive.org/web/20090414000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrilliant%5D+%5BUltimatum%5D) 
-
-##### Instant (7)
-
-1 [Lapse of Certainty](https://web.archive.org/web/20090414000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLapse%5D+%5Bof%5D+%5BCertainty%5D) 1 [Soul's Grace](https://web.archive.org/web/20090414000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoul%5D+%5BGrace%5D) 1 [Call to Heel](https://web.archive.org/web/20090414000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCall%5D+%5Bto%5D+%5BHeel%5D) 1 [Cancel](https://web.archive.org/web/20090414000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCancel%5D) 1 [Unsummon](https://web.archive.org/web/20090414000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUnsummon%5D) 2 [Resounding Wave](https://web.archive.org/web/20090414000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BResounding%5D+%5BWave%5D) 
-
-##### Artifact (7)
-
-2 [Courier's Capsule](https://web.archive.org/web/20090414000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCourier%5D+%5BCapsule%5D) 1 [Cumber Stone](https://web.archive.org/web/20090414000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCumber%5D+%5BStone%5D) 1 [Scepter of Insight](https://web.archive.org/web/20090414000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScepter%5D+%5Bof%5D+%5BInsight%5D) 1 [Onyx Goblet](https://web.archive.org/web/20090414000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOnyx%5D+%5BGoblet%5D) 2 [Obelisk of Esper](https://web.archive.org/web/20090414000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BObelisk%5D+%5Bof%5D+%5BEsper%5D) 
-
-##### Enchantment (1)
-
-1 [Mighty Emergence](https://web.archive.org/web/20090414000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMighty%5D+%5BEmergence%5D) 
-
-##### Land (1)
-
-1 [Bant Panorama](https://web.archive.org/web/20090414000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBant%5D+%5BPanorama%5D) 
-
-39 Cards 
-
-##### White (6)
-
-3 [Sanctum Gargoyle](https://web.archive.org/web/20090414000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSanctum%5D+%5BGargoyle%5D) 1 [Rockcaster Platoon](https://web.archive.org/web/20090414000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRockcaster%5D+%5BPlatoon%5D) 1 [Lapse of Certainty](https://web.archive.org/web/20090414000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLapse%5D+%5Bof%5D+%5BCertainty%5D) 1 [Soul's Grace](https://web.archive.org/web/20090414000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoul%5D+%5BGrace%5D) 
-
-##### Blue (14)
-
-2 [Etherium Sculptor](https://web.archive.org/web/20090414000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEtherium%5D+%5BSculptor%5D) 2 [Courier's Capsule](https://web.archive.org/web/20090414000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCourier%5D+%5BCapsule%5D) 1 [Call to Heel](https://web.archive.org/web/20090414000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCall%5D+%5Bto%5D+%5BHeel%5D) 1 [Esperzoa](https://web.archive.org/web/20090414000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEsperzoa%5D) 1 [Cancel](https://web.archive.org/web/20090414000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCancel%5D) 1 [Unsummon](https://web.archive.org/web/20090414000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUnsummon%5D) 2 [Resounding Wave](https://web.archive.org/web/20090414000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BResounding%5D+%5BWave%5D) 1 [Cumber Stone](https://web.archive.org/web/20090414000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCumber%5D+%5BStone%5D) 1 [Faerie Mechanist](https://web.archive.org/web/20090414000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFaerie%5D+%5BMechanist%5D) 1 [Fatestitcher](https://web.archive.org/web/20090414000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFatestitcher%5D) 1 [Scepter of Insight](https://web.archive.org/web/20090414000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScepter%5D+%5Bof%5D+%5BInsight%5D) 
-
-##### Black (4)
-
-1 [Bone Splinters](https://web.archive.org/web/20090414000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBone%5D+%5BSplinters%5D) 1 [Sedraxis Alchemist](https://web.archive.org/web/20090414000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSedraxis%5D+%5BAlchemist%5D) 1 [Onyx Goblet](https://web.archive.org/web/20090414000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOnyx%5D+%5BGoblet%5D) 1 [Salvage Slasher](https://web.archive.org/web/20090414000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSalvage%5D+%5BSlasher%5D) 
-
-##### Green (1)
-
-1 [Mighty Emergence](https://web.archive.org/web/20090414000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMighty%5D+%5BEmergence%5D) 
-
-##### Multi colored (11)
-
-1 [Progenitus](https://web.archive.org/web/20090414000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BProgenitus%5D) 1 [Brilliant Ultimatum](https://web.archive.org/web/20090414000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrilliant%5D+%5BUltimatum%5D) 1 [Rhox Bodyguard](https://web.archive.org/web/20090414000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRhox%5D+%5BBodyguard%5D) 1 [Vedalken Outlander](https://web.archive.org/web/20090414000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVedalken%5D+%5BOutlander%5D) 2 [Tidehollow Strix](https://web.archive.org/web/20090414000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTidehollow%5D+%5BStrix%5D) 1 [Vectis Agents](https://web.archive.org/web/20090414000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVectis%5D+%5BAgents%5D) 1 [Windwright Mage](https://web.archive.org/web/20090414000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWindwright%5D+%5BMage%5D) 2 [Sludge Strider](https://web.archive.org/web/20090414000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSludge%5D+%5BStrider%5D) 1 [Sphinx Sovereign](https://web.archive.org/web/20090414000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSphinx%5D+%5BSovereign%5D) 
-
-##### Colorless (3)
-
-2 [Obelisk of Esper](https://web.archive.org/web/20090414000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BObelisk%5D+%5Bof%5D+%5BEsper%5D) 1 [Bant Panorama](https://web.archive.org/web/20090414000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBant%5D+%5BPanorama%5D) 
-
-39 Cards 
-
-##### 1 (2)
-
-1 [Unsummon](https://web.archive.org/web/20090414000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUnsummon%5D) 1 [Bone Splinters](https://web.archive.org/web/20090414000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBone%5D+%5BSplinters%5D) 
-
-##### 2 (10)
-
-1 [Soul's Grace](https://web.archive.org/web/20090414000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoul%5D+%5BGrace%5D) 2 [Etherium Sculptor](https://web.archive.org/web/20090414000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEtherium%5D+%5BSculptor%5D) 2 [Courier's Capsule](https://web.archive.org/web/20090414000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCourier%5D+%5BCapsule%5D) 1 [Call to Heel](https://web.archive.org/web/20090414000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCall%5D+%5Bto%5D+%5BHeel%5D) 1 [Salvage Slasher](https://web.archive.org/web/20090414000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSalvage%5D+%5BSlasher%5D) 1 [Vedalken Outlander](https://web.archive.org/web/20090414000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVedalken%5D+%5BOutlander%5D) 2 [Tidehollow Strix](https://web.archive.org/web/20090414000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTidehollow%5D+%5BStrix%5D) 
-
-##### 3 (12)
-
-1 [Lapse of Certainty](https://web.archive.org/web/20090414000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLapse%5D+%5Bof%5D+%5BCertainty%5D) 1 [Esperzoa](https://web.archive.org/web/20090414000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEsperzoa%5D) 1 [Cancel](https://web.archive.org/web/20090414000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCancel%5D) 2 [Resounding Wave](https://web.archive.org/web/20090414000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BResounding%5D+%5BWave%5D) 1 [Scepter of Insight](https://web.archive.org/web/20090414000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScepter%5D+%5Bof%5D+%5BInsight%5D) 1 [Sedraxis Alchemist](https://web.archive.org/web/20090414000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSedraxis%5D+%5BAlchemist%5D) 1 [Onyx Goblet](https://web.archive.org/web/20090414000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOnyx%5D+%5BGoblet%5D) 1 [Mighty Emergence](https://web.archive.org/web/20090414000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMighty%5D+%5BEmergence%5D) 1 [Windwright Mage](https://web.archive.org/web/20090414000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWindwright%5D+%5BMage%5D) 2 [Obelisk of Esper](https://web.archive.org/web/20090414000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BObelisk%5D+%5Bof%5D+%5BEsper%5D) 
-
-##### 4 (8)
-
-3 [Sanctum Gargoyle](https://web.archive.org/web/20090414000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSanctum%5D+%5BGargoyle%5D) 1 [Cumber Stone](https://web.archive.org/web/20090414000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCumber%5D+%5BStone%5D) 1 [Faerie Mechanist](https://web.archive.org/web/20090414000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFaerie%5D+%5BMechanist%5D) 1 [Fatestitcher](https://web.archive.org/web/20090414000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFatestitcher%5D) 2 [Sludge Strider](https://web.archive.org/web/20090414000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSludge%5D+%5BStrider%5D) 
-
-##### 5 (2)
-
-1 [Rhox Bodyguard](https://web.archive.org/web/20090414000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRhox%5D+%5BBodyguard%5D) 1 [Vectis Agents](https://web.archive.org/web/20090414000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVectis%5D+%5BAgents%5D) 
-
-##### 7 (2)
-
-1 [Rockcaster Platoon](https://web.archive.org/web/20090414000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRockcaster%5D+%5BPlatoon%5D) 1 [Brilliant Ultimatum](https://web.archive.org/web/20090414000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrilliant%5D+%5BUltimatum%5D) 
-
-##### 8 (1)
-
-1 [Sphinx Sovereign](https://web.archive.org/web/20090414000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSphinx%5D+%5BSovereign%5D) 
-
-##### 10 (1)
-
-1 [Progenitus](https://web.archive.org/web/20090414000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BProgenitus%5D) 
-
-38 Cards 
-
-##### Common (28)
-
-3 [Sanctum Gargoyle](https://web.archive.org/web/20090414000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSanctum%5D+%5BGargoyle%5D) 1 [Lapse of Certainty](https://web.archive.org/web/20090414000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLapse%5D+%5Bof%5D+%5BCertainty%5D) 1 [Soul's Grace](https://web.archive.org/web/20090414000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoul%5D+%5BGrace%5D) 2 [Etherium Sculptor](https://web.archive.org/web/20090414000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEtherium%5D+%5BSculptor%5D) 2 [Courier's Capsule](https://web.archive.org/web/20090414000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCourier%5D+%5BCapsule%5D) 1 [Call to Heel](https://web.archive.org/web/20090414000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCall%5D+%5Bto%5D+%5BHeel%5D) 1 [Cancel](https://web.archive.org/web/20090414000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCancel%5D) 1 [Unsummon](https://web.archive.org/web/20090414000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUnsummon%5D) 2 [Resounding Wave](https://web.archive.org/web/20090414000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BResounding%5D+%5BWave%5D) 1 [Faerie Mechanist](https://web.archive.org/web/20090414000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFaerie%5D+%5BMechanist%5D) 1 [Bone Splinters](https://web.archive.org/web/20090414000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBone%5D+%5BSplinters%5D) 1 [Sedraxis Alchemist](https://web.archive.org/web/20090414000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSedraxis%5D+%5BAlchemist%5D) 1 [Onyx Goblet](https://web.archive.org/web/20090414000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOnyx%5D+%5BGoblet%5D) 1 [Salvage Slasher](https://web.archive.org/web/20090414000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSalvage%5D+%5BSlasher%5D) 1 [Rhox Bodyguard](https://web.archive.org/web/20090414000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRhox%5D+%5BBodyguard%5D) 1 [Vedalken Outlander](https://web.archive.org/web/20090414000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVedalken%5D+%5BOutlander%5D) 2 [Tidehollow Strix](https://web.archive.org/web/20090414000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTidehollow%5D+%5BStrix%5D) 1 [Vectis Agents](https://web.archive.org/web/20090414000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVectis%5D+%5BAgents%5D) 1 [Windwright Mage](https://web.archive.org/web/20090414000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWindwright%5D+%5BMage%5D) 2 [Obelisk of Esper](https://web.archive.org/web/20090414000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BObelisk%5D+%5Bof%5D+%5BEsper%5D) 1 [Bant Panorama](https://web.archive.org/web/20090414000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBant%5D+%5BPanorama%5D) 
-
-##### Uncommon (7)
-
-1 [Rockcaster Platoon](https://web.archive.org/web/20090414000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRockcaster%5D+%5BPlatoon%5D) 1 [Esperzoa](https://web.archive.org/web/20090414000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEsperzoa%5D) 1 [Cumber Stone](https://web.archive.org/web/20090414000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCumber%5D+%5BStone%5D) 1 [Fatestitcher](https://web.archive.org/web/20090414000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFatestitcher%5D) 1 [Mighty Emergence](https://web.archive.org/web/20090414000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMighty%5D+%5BEmergence%5D) 2 [Sludge Strider](https://web.archive.org/web/20090414000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSludge%5D+%5BStrider%5D) 
-
-##### Rare (2)
-
-1 [Scepter of Insight](https://web.archive.org/web/20090414000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScepter%5D+%5Bof%5D+%5BInsight%5D) 1 [Brilliant Ultimatum](https://web.archive.org/web/20090414000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrilliant%5D+%5BUltimatum%5D) 
-
-##### Mythic (2)
-
-1 [Progenitus](https://web.archive.org/web/20090414000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BProgenitus%5D) 1 [Sphinx Sovereign](https://web.archive.org/web/20090414000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSphinx%5D+%5BSovereign%5D) 
-
-39 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Sanctum+Gargoyle)
-
-[Deal Another Hand](https://web.archive.org/web/20090414000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Sanctum+Gargoyle)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Courier%27s+Capsule)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Windwright+Mage)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Call+to+Heel)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Obelisk+of+Esper)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Sphinx+Sovereign)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Unsummon)
-
-a:31:{i:0;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Sanctum Gargoyle";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";}i:1;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Rockcaster Platoon";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:2;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Lapse of Certainty";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";}i:3;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Soul's Grace";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";}i:4;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Etherium Sculptor";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";}i:5;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Courier's Capsule";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"2";}i:6;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Call to Heel";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";}i:7;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Esperzoa";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:8;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Cancel";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";}i:9;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Unsummon";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";}i:10;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Resounding Wave";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"2";}i:11;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Cumber Stone";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"1";}i:12;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Faerie Mechanist";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:13;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Fatestitcher";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:14;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Scepter of Insight";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"1";}i:15;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Bone Splinters";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";}i:16;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Sedraxis Alchemist";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:17;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Onyx Goblet";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"1";}i:18;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Salvage Slasher";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:19;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Mighty Emergence";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"1";}i:20;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Progenitus";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:21;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Brilliant Ultimatum";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";}i:22;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Rhox Bodyguard";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:23;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Vedalken Outlander";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:24;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Tidehollow Strix";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";}i:25;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Vectis Agents";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:26;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Windwright Mage";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:27;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Sludge Strider";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";}i:28;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Sphinx Sovereign";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:29;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Obelisk of Esper";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"2";}i:30;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Bant Panorama";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";}} 
+<section class="archive-deck" data-deck id="draft_pool">
+<h2>Draft Pool</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (39)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (21)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSanctum%5D+%5BGargoyle%5D">Sanctum Gargoyle</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRockcaster%5D+%5BPlatoon%5D">Rockcaster Platoon</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEtherium%5D+%5BSculptor%5D">Etherium Sculptor</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEsperzoa%5D">Esperzoa</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFaerie%5D+%5BMechanist%5D">Faerie Mechanist</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFatestitcher%5D">Fatestitcher</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSedraxis%5D+%5BAlchemist%5D">Sedraxis Alchemist</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSalvage%5D+%5BSlasher%5D">Salvage Slasher</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BProgenitus%5D">Progenitus</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRhox%5D+%5BBodyguard%5D">Rhox Bodyguard</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVedalken%5D+%5BOutlander%5D">Vedalken Outlander</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTidehollow%5D+%5BStrix%5D">Tidehollow Strix</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVectis%5D+%5BAgents%5D">Vectis Agents</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWindwright%5D+%5BMage%5D">Windwright Mage</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSludge%5D+%5BStrider%5D">Sludge Strider</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSphinx%5D+%5BSovereign%5D">Sphinx Sovereign</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (2)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBone%5D+%5BSplinters%5D">Bone Splinters</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrilliant%5D+%5BUltimatum%5D">Brilliant Ultimatum</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (7)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLapse%5D+%5Bof%5D+%5BCertainty%5D">Lapse of Certainty</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoul%5D+%5BGrace%5D">Soul's Grace</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCall%5D+%5Bto%5D+%5BHeel%5D">Call to Heel</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCancel%5D">Cancel</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUnsummon%5D">Unsummon</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BResounding%5D+%5BWave%5D">Resounding Wave</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (7)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCourier%5D+%5BCapsule%5D">Courier's Capsule</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCumber%5D+%5BStone%5D">Cumber Stone</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScepter%5D+%5Bof%5D+%5BInsight%5D">Scepter of Insight</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOnyx%5D+%5BGoblet%5D">Onyx Goblet</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BObelisk%5D+%5Bof%5D+%5BEsper%5D">Obelisk of Esper</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (1)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMighty%5D+%5BEmergence%5D">Mighty Emergence</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (1)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBant%5D+%5BPanorama%5D">Bant Panorama</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
   
 

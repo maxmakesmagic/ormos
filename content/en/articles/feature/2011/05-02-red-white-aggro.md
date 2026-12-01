@@ -68,117 +68,69 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
-#### qj\_wong's Red-White Aggro
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Planeswalker (4)
-
-4 [Koth of the Hammer](https://web.archive.org/web/20110502000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKoth%5D+%5Bof%5D+%5Bthe%5D+%5BHammer%5D) 
-
-##### Creature (15)
-
-4 [Hero of Bladehold](https://web.archive.org/web/20110502000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHero%5D+%5Bof%5D+%5BBladehold%5D) 4 [Hero of Oxid Ridge](https://web.archive.org/web/20110502000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHero%5D+%5Bof%5D+%5BOxid%5D+%5BRidge%5D) 4 [Kuldotha Phoenix](https://web.archive.org/web/20110502000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKuldotha%5D+%5BPhoenix%5D) 3 [Wurmcoil Engine](https://web.archive.org/web/20110502000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWurmcoil%5D+%5BEngine%5D) 
-
-##### Sorcery (4)
-
-4 [Red Sun's Zenith](https://web.archive.org/web/20110502000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRed%5D+%5BSun%5D+%5BZenith%5D) 
-
-##### Instant (7)
-
-3 [Divine Offering](https://web.archive.org/web/20110502000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDivine%5D+%5BOffering%5D) 4 [Galvanic Blast](https://web.archive.org/web/20110502000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGalvanic%5D+%5BBlast%5D) 
-
-##### Artifact (4)
-
-4 [Sphere of the Suns](https://web.archive.org/web/20110502000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSphere%5D+%5Bof%5D+%5Bthe%5D+%5BSuns%5D) 
-
-##### Land (26)
-
-14 [Mountain](https://web.archive.org/web/20110502000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 12 [Plains](https://web.archive.org/web/20110502000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 
-
-60 Cards 
-
-##### Sideboard (15)
-
-1 [Divine Offering](https://web.archive.org/web/20110502000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDivine%5D+%5BOffering%5D) 4 [Dispense Justice](https://web.archive.org/web/20110502000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDispense%5D+%5BJustice%5D) 2 [Mirran Crusader](https://web.archive.org/web/20110502000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMirran%5D+%5BCrusader%5D) 4 [Revoke Existence](https://web.archive.org/web/20110502000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRevoke%5D+%5BExistence%5D) 4 [Slagstorm](https://web.archive.org/web/20110502000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSlagstorm%5D) 
-
-##### White (18)
-
-4 [Hero of Bladehold](https://web.archive.org/web/20110502000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHero%5D+%5Bof%5D+%5BBladehold%5D) 4 [Divine Offering](https://web.archive.org/web/20110502000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDivine%5D+%5BOffering%5D) 4 [Dispense Justice](https://web.archive.org/web/20110502000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDispense%5D+%5BJustice%5D) 2 [Mirran Crusader](https://web.archive.org/web/20110502000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMirran%5D+%5BCrusader%5D) 4 [Revoke Existence](https://web.archive.org/web/20110502000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRevoke%5D+%5BExistence%5D) 
-
-##### Red (24)
-
-4 [Hero of Oxid Ridge](https://web.archive.org/web/20110502000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHero%5D+%5Bof%5D+%5BOxid%5D+%5BRidge%5D) 4 [Kuldotha Phoenix](https://web.archive.org/web/20110502000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKuldotha%5D+%5BPhoenix%5D) 4 [Galvanic Blast](https://web.archive.org/web/20110502000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGalvanic%5D+%5BBlast%5D) 4 [Koth of the Hammer](https://web.archive.org/web/20110502000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKoth%5D+%5Bof%5D+%5Bthe%5D+%5BHammer%5D) 4 [Red Sun's Zenith](https://web.archive.org/web/20110502000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRed%5D+%5BSun%5D+%5BZenith%5D) 4 [Slagstorm](https://web.archive.org/web/20110502000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSlagstorm%5D) 
-
-##### Colorless (33)
-
-14 [Mountain](https://web.archive.org/web/20110502000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 12 [Plains](https://web.archive.org/web/20110502000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 3 [Wurmcoil Engine](https://web.archive.org/web/20110502000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWurmcoil%5D+%5BEngine%5D) 4 [Sphere of the Suns](https://web.archive.org/web/20110502000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSphere%5D+%5Bof%5D+%5Bthe%5D+%5BSuns%5D) 
-
-75 Cards 
-
-##### 1 (8)
-
-4 [Galvanic Blast](https://web.archive.org/web/20110502000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGalvanic%5D+%5BBlast%5D) 4 [Red Sun's Zenith](https://web.archive.org/web/20110502000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRed%5D+%5BSun%5D+%5BZenith%5D) 
-
-##### 2 (12)
-
-4 [Divine Offering](https://web.archive.org/web/20110502000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDivine%5D+%5BOffering%5D) 4 [Sphere of the Suns](https://web.archive.org/web/20110502000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSphere%5D+%5Bof%5D+%5Bthe%5D+%5BSuns%5D) 4 [Revoke Existence](https://web.archive.org/web/20110502000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRevoke%5D+%5BExistence%5D) 
-
-##### 3 (10)
-
-4 [Dispense Justice](https://web.archive.org/web/20110502000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDispense%5D+%5BJustice%5D) 2 [Mirran Crusader](https://web.archive.org/web/20110502000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMirran%5D+%5BCrusader%5D) 4 [Slagstorm](https://web.archive.org/web/20110502000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSlagstorm%5D) 
-
-##### 4 (12)
-
-4 [Hero of Bladehold](https://web.archive.org/web/20110502000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHero%5D+%5Bof%5D+%5BBladehold%5D) 4 [Hero of Oxid Ridge](https://web.archive.org/web/20110502000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHero%5D+%5Bof%5D+%5BOxid%5D+%5BRidge%5D) 4 [Koth of the Hammer](https://web.archive.org/web/20110502000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKoth%5D+%5Bof%5D+%5Bthe%5D+%5BHammer%5D) 
-
-##### 5 (4)
-
-4 [Kuldotha Phoenix](https://web.archive.org/web/20110502000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKuldotha%5D+%5BPhoenix%5D) 
-
-##### 6 (3)
-
-3 [Wurmcoil Engine](https://web.archive.org/web/20110502000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWurmcoil%5D+%5BEngine%5D) 
-
-49 Cards 
-
-##### Common (42)
-
-14 [Mountain](https://web.archive.org/web/20110502000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 12 [Plains](https://web.archive.org/web/20110502000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 4 [Divine Offering](https://web.archive.org/web/20110502000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDivine%5D+%5BOffering%5D) 4 [Galvanic Blast](https://web.archive.org/web/20110502000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGalvanic%5D+%5BBlast%5D) 4 [Sphere of the Suns](https://web.archive.org/web/20110502000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSphere%5D+%5Bof%5D+%5Bthe%5D+%5BSuns%5D) 4 [Revoke Existence](https://web.archive.org/web/20110502000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRevoke%5D+%5BExistence%5D) 
-
-##### Uncommon (4)
-
-4 [Dispense Justice](https://web.archive.org/web/20110502000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDispense%5D+%5BJustice%5D) 
-
-##### Rare (14)
-
-4 [Kuldotha Phoenix](https://web.archive.org/web/20110502000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKuldotha%5D+%5BPhoenix%5D) 4 [Red Sun's Zenith](https://web.archive.org/web/20110502000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRed%5D+%5BSun%5D+%5BZenith%5D) 2 [Mirran Crusader](https://web.archive.org/web/20110502000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMirran%5D+%5BCrusader%5D) 4 [Slagstorm](https://web.archive.org/web/20110502000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSlagstorm%5D) 
-
-##### Mythic (15)
-
-4 [Hero of Bladehold](https://web.archive.org/web/20110502000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHero%5D+%5Bof%5D+%5BBladehold%5D) 4 [Hero of Oxid Ridge](https://web.archive.org/web/20110502000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHero%5D+%5Bof%5D+%5BOxid%5D+%5BRidge%5D) 3 [Wurmcoil Engine](https://web.archive.org/web/20110502000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWurmcoil%5D+%5BEngine%5D) 4 [Koth of the Hammer](https://web.archive.org/web/20110502000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKoth%5D+%5Bof%5D+%5Bthe%5D+%5BHammer%5D) 
-
-75 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-
-[Deal Another Hand](https://web.archive.org/web/20110502000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Galvanic+Blast)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Koth+of+the+Hammer)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Plains)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Hero+of+Bladehold)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Koth+of+the+Hammer)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Koth+of+the+Hammer)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Kuldotha+Phoenix)
-
-a:15:{i:0;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"14";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Mountain";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"12";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Plains";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Hero of Bladehold";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Hero of Oxid Ridge";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Kuldotha Phoenix";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Wurmcoil Engine";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Divine Offering";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Galvanic Blast";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:12:"planeswalker";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Koth of the Hammer";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Red Sun's Zenith";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Sphere of the Suns";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Dispense Justice";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Mirran Crusader";s:22:"field\_card\_image\_front";a:0:{}}}i:13;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Revoke Existence";s:22:"field\_card\_image\_front";a:0:{}}}i:14;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Slagstorm";s:22:"field\_card\_image\_front";a:0:{}}}} 
+<section class="archive-deck" data-deck id="qj_wongs_red-white_aggro">
+<h2>qj_wong's Red-White Aggro</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Planeswalker (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKoth%5D+%5Bof%5D+%5Bthe%5D+%5BHammer%5D">Koth of the Hammer</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Creature (15)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHero%5D+%5Bof%5D+%5BBladehold%5D">Hero of Bladehold</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHero%5D+%5Bof%5D+%5BOxid%5D+%5BRidge%5D">Hero of Oxid Ridge</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKuldotha%5D+%5BPhoenix%5D">Kuldotha Phoenix</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWurmcoil%5D+%5BEngine%5D">Wurmcoil Engine</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRed%5D+%5BSun%5D+%5BZenith%5D">Red Sun's Zenith</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (7)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDivine%5D+%5BOffering%5D">Divine Offering</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGalvanic%5D+%5BBlast%5D">Galvanic Blast</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSphere%5D+%5Bof%5D+%5Bthe%5D+%5BSuns%5D">Sphere of the Suns</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (26)</h4>
+<ul>
+<li data-quantity="14"><span class="archive-deck-quantity">14</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D">Mountain</a></li>
+<li data-quantity="12"><span class="archive-deck-quantity">12</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D">Plains</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (15)</h3>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDivine%5D+%5BOffering%5D">Divine Offering</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDispense%5D+%5BJustice%5D">Dispense Justice</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMirran%5D+%5BCrusader%5D">Mirran Crusader</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRevoke%5D+%5BExistence%5D">Revoke Existence</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSlagstorm%5D">Slagstorm</a></li>
+</ul>
+</div>
+</div>
+</div>
+</section>
 
   
 

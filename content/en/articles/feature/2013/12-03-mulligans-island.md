@@ -93,17 +93,45 @@ This is when we finally get to the cards you have in hand. Didn't expect that, d
 
 In this section I'm going to cover some of the specific types of hands you will want to mulligan and then show some close, but keepable hands as well. Since the devil is in the details here, we'll need to have a specific deck to work from. The [aggressive Red/Green deck we constructed a while back](https://web.archive.org/web/20131203000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/academy/3) should serve this purpose just fine.
 
-Magic Academy
-
- 
-
-[![View a sample hand of this deck](http://archive.wizards.com/magic/assets/decklist/handIcon.png)](https://web.archive.org/web/20131203000000/http://archive.wizards.com/magic/samplehand.asp?x=mtgcom/academy/10&decknum=1)
-
-[![Download a .dek file for use in Magic Online](http://archive.wizards.com/magic/assets/decklist/dekdownload.png)](https://web.archive.org/web/20131203000000/http://archive.wizards.com/magic/mtgcomacademy10x1.dek?x=mtgcom/academy/10&decknum=1)
-
-<table><tbody><tr><td colspan="2">&#10;			<p>Main Deck</p>&#10;&#10;			<p>60 cards</p>&#10;			</td>&#10;			<td> </td>&#10;		</tr><tr><td>16  <a>Forest</a><br>&#10;			8  <a>Mountain</a>&#10;			<hr>24 lands<br><br>&#10;			4  <a>Elvish Warrior</a><br>&#10;			4  <a>Grizzly Bears</a><br>&#10;			2  <a>Llanowar Behemoth</a><br>&#10;			4  <a>Llanowar Elves</a><br>&#10;			3  <a>Order of the Sacred Bell</a><br>&#10;			2  <a>Shivan Dragon</a><br>&#10;			4  <a>Trained Armodon</a><br>&#10;			1  <a>Verdant Force</a>&#10;&#10;			<hr>24 creatures<br>&#10;			 </td>&#10;			<td>4  <a>Blanchwood Armor</a><br>&#10;			4  <a>Shock</a><br>&#10;			4  <a>Volcanic Hammer</a>&#10;			<hr>12 other spells<br>&#10;			 </td>&#10;			<td>&#10;			<div> </div>&#10;			</td>&#10;		</tr></tbody></table>
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&multiverseid=10100000&type=card)
+<section class="archive-deck" data-deck>
+<h2>Magic Academy</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>24 lands</h4>
+<ul>
+<li data-quantity="16"><span class="archive-deck-quantity">16</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Forest">Forest</a></li>
+<li data-quantity="8"><span class="archive-deck-quantity">8</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Mountain">Mountain</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>24 creatures</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Elvish+Warrior">Elvish Warrior</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Grizzly+Bears">Grizzly Bears</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Llanowar+Behemoth">Llanowar Behemoth</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Llanowar+Elves">Llanowar Elves</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Order+of+the+Sacred+Bell">Order of the Sacred Bell</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Shivan+Dragon">Shivan Dragon</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Trained+Armodon">Trained Armodon</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Verdant+Force">Verdant Force</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>12 other spells</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Blanchwood+Armor">Blanchwood Armor</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Shock">Shock</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Volcanic+Hammer">Volcanic Hammer</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+<p><a href="http://archive.wizards.com/magic/mtgcomacademy10x1.dek?x=mtgcom/academy/10&amp;decknum=1">Download Magic Online deck</a></p>
+</section>
 
 *Mana Flood*
 

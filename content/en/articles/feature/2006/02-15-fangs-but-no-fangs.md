@@ -84,109 +84,63 @@ The Blue, Red, Artifact, and non-basic land cards were selected on a “I'm the 
 
 Conveniently for this article, one of the cards that I was very impressed with was [Sengir Vampire](https://web.archive.org/web/20060215000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sengir+Vampire). Maybe it was my bad blond dye-job, or my love-hate relationship with the cheerleaders, but back in the day, playing with Vampires made me think that I was a real Spike. Through some less-than-shrewd trading with my classmates, and some frantic sifting through cereal boxes (“There's a [Norritt](https://web.archive.org/web/20060215000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Norritt) in my Corn Flakes!”), I managed to assemble the following deck. I alluded to its non-brilliant construction in my first article. If you've got eyes, I would recommend that you avert them now.
 
-#### Major Blood
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (17)
-
-4 [Prodigal Sorcerer](https://web.archive.org/web/20060215000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BProdigal%5D+%5BSorcerer%5D) 3 [Sorceress Queen](https://web.archive.org/web/20060215000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSorceress%5D+%5BQueen%5D) 2 [Merfolk Assassin](https://web.archive.org/web/20060215000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMerfolk%5D+%5BAssassin%5D) 2 [Nettling Imp](https://web.archive.org/web/20060215000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNettling%5D+%5BImp%5D) 1 [Norritt](https://web.archive.org/web/20060215000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNorritt%5D) 1 [Royal Assassin](https://web.archive.org/web/20060215000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRoyal%5D+%5BAssassin%5D) 4 [Sengir Vampire](https://web.archive.org/web/20060215000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSengir%5D+%5BVampire%5D) 
-
-##### Sorcery (1)
-
-1 [Demonic Tutor](https://web.archive.org/web/20060215000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDemonic%5D+%5BTutor%5D) 
-
-##### Instant (12)
-
-4 [Terror](https://web.archive.org/web/20060215000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTerror%5D) 4 [Counterspell](https://web.archive.org/web/20060215000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCounterspell%5D) 4 [Dark Ritual](https://web.archive.org/web/20060215000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDark%5D+%5BRitual%5D) 
-
-##### Artifact (3)
-
-2 [War Barge](https://web.archive.org/web/20060215000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWar%5D+%5BBarge%5D) 1 [Jandor's Saddlebags](https://web.archive.org/web/20060215000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJandor%5D+%5BSaddlebags%5D) 
-
-##### Enchantment (3)
-
-3 [Animate Dead](https://web.archive.org/web/20060215000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAnimate%5D+%5BDead%5D) 
-
-##### Land (24)
-
-11 [Swamp](https://web.archive.org/web/20060215000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 11 [Island](https://web.archive.org/web/20060215000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 2 [Underground Sea](https://web.archive.org/web/20060215000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUnderground%5D+%5BSea%5D) 
-
-60 Cards 
-
-##### Blue (10)
-
-4 [Prodigal Sorcerer](https://web.archive.org/web/20060215000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BProdigal%5D+%5BSorcerer%5D) 2 [Merfolk Assassin](https://web.archive.org/web/20060215000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMerfolk%5D+%5BAssassin%5D) 4 [Counterspell](https://web.archive.org/web/20060215000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCounterspell%5D) 
-
-##### Black (23)
-
-3 [Sorceress Queen](https://web.archive.org/web/20060215000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSorceress%5D+%5BQueen%5D) 2 [Nettling Imp](https://web.archive.org/web/20060215000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNettling%5D+%5BImp%5D) 1 [Norritt](https://web.archive.org/web/20060215000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNorritt%5D) 1 [Royal Assassin](https://web.archive.org/web/20060215000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRoyal%5D+%5BAssassin%5D) 4 [Sengir Vampire](https://web.archive.org/web/20060215000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSengir%5D+%5BVampire%5D) 4 [Terror](https://web.archive.org/web/20060215000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTerror%5D) 4 [Dark Ritual](https://web.archive.org/web/20060215000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDark%5D+%5BRitual%5D) 3 [Animate Dead](https://web.archive.org/web/20060215000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAnimate%5D+%5BDead%5D) 1 [Demonic Tutor](https://web.archive.org/web/20060215000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDemonic%5D+%5BTutor%5D) 
-
-##### Colorless (27)
-
-11 [Swamp](https://web.archive.org/web/20060215000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 11 [Island](https://web.archive.org/web/20060215000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 2 [Underground Sea](https://web.archive.org/web/20060215000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUnderground%5D+%5BSea%5D) 2 [War Barge](https://web.archive.org/web/20060215000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWar%5D+%5BBarge%5D) 1 [Jandor's Saddlebags](https://web.archive.org/web/20060215000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJandor%5D+%5BSaddlebags%5D) 
-
-60 Cards 
-
-##### 1 (4)
-
-4 [Dark Ritual](https://web.archive.org/web/20060215000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDark%5D+%5BRitual%5D) 
-
-##### 2 (15)
-
-2 [Merfolk Assassin](https://web.archive.org/web/20060215000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMerfolk%5D+%5BAssassin%5D) 4 [Terror](https://web.archive.org/web/20060215000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTerror%5D) 4 [Counterspell](https://web.archive.org/web/20060215000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCounterspell%5D) 3 [Animate Dead](https://web.archive.org/web/20060215000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAnimate%5D+%5BDead%5D) 1 [Jandor's Saddlebags](https://web.archive.org/web/20060215000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJandor%5D+%5BSaddlebags%5D) 1 [Demonic Tutor](https://web.archive.org/web/20060215000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDemonic%5D+%5BTutor%5D) 
-
-##### 3 (10)
-
-4 [Prodigal Sorcerer](https://web.archive.org/web/20060215000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BProdigal%5D+%5BSorcerer%5D) 3 [Sorceress Queen](https://web.archive.org/web/20060215000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSorceress%5D+%5BQueen%5D) 2 [Nettling Imp](https://web.archive.org/web/20060215000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNettling%5D+%5BImp%5D) 1 [Royal Assassin](https://web.archive.org/web/20060215000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRoyal%5D+%5BAssassin%5D) 
-
-##### 4 (3)
-
-1 [Norritt](https://web.archive.org/web/20060215000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNorritt%5D) 2 [War Barge](https://web.archive.org/web/20060215000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWar%5D+%5BBarge%5D) 
-
-##### 5 (4)
-
-4 [Sengir Vampire](https://web.archive.org/web/20060215000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSengir%5D+%5BVampire%5D) 
-
-36 Cards 
-
-##### Common (31)
-
-11 [Swamp](https://web.archive.org/web/20060215000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 11 [Island](https://web.archive.org/web/20060215000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 2 [Merfolk Assassin](https://web.archive.org/web/20060215000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMerfolk%5D+%5BAssassin%5D) 1 [Norritt](https://web.archive.org/web/20060215000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNorritt%5D) 4 [Terror](https://web.archive.org/web/20060215000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTerror%5D) 2 [War Barge](https://web.archive.org/web/20060215000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWar%5D+%5BBarge%5D) 
-
-##### Uncommon (17)
-
-4 [Prodigal Sorcerer](https://web.archive.org/web/20060215000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BProdigal%5D+%5BSorcerer%5D) 2 [Nettling Imp](https://web.archive.org/web/20060215000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNettling%5D+%5BImp%5D) 4 [Sengir Vampire](https://web.archive.org/web/20060215000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSengir%5D+%5BVampire%5D) 4 [Counterspell](https://web.archive.org/web/20060215000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCounterspell%5D) 3 [Animate Dead](https://web.archive.org/web/20060215000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAnimate%5D+%5BDead%5D) 
-
-##### Rare (11)
-
-2 [Underground Sea](https://web.archive.org/web/20060215000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUnderground%5D+%5BSea%5D) 3 [Sorceress Queen](https://web.archive.org/web/20060215000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSorceress%5D+%5BQueen%5D) 1 [Royal Assassin](https://web.archive.org/web/20060215000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRoyal%5D+%5BAssassin%5D) 4 [Dark Ritual](https://web.archive.org/web/20060215000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDark%5D+%5BRitual%5D) 1 [Jandor's Saddlebags](https://web.archive.org/web/20060215000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJandor%5D+%5BSaddlebags%5D) 
-
-##### Mythic (1)
-
-1 [Demonic Tutor](https://web.archive.org/web/20060215000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDemonic%5D+%5BTutor%5D) 
-
-60 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-
-[Deal Another Hand](https://web.archive.org/web/20060215000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Sorceress+Queen)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Merfolk+Assassin)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Sengir+Vampire)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Merfolk+Assassin)
-
-a:17:{i:0;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"11";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:5:"Swamp";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"11";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Island";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Underground Sea";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Prodigal Sorcerer";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Sorceress Queen";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Merfolk Assassin";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Nettling Imp";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:7:"Norritt";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Royal Assassin";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Sengir Vampire";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Terror";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Counterspell";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Dark Ritual";s:22:"field\_card\_image\_front";a:0:{}}}i:13;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Animate Dead";s:22:"field\_card\_image\_front";a:0:{}}}i:14;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"War Barge";s:22:"field\_card\_image\_front";a:0:{}}}i:15;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Jandor's Saddlebags";s:22:"field\_card\_image\_front";a:0:{}}}i:16;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Demonic Tutor";s:22:"field\_card\_image\_front";a:0:{}}}} 
+<section class="archive-deck" data-deck id="major_blood">
+<h2>Major Blood</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (17)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BProdigal%5D+%5BSorcerer%5D">Prodigal Sorcerer</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSorceress%5D+%5BQueen%5D">Sorceress Queen</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMerfolk%5D+%5BAssassin%5D">Merfolk Assassin</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNettling%5D+%5BImp%5D">Nettling Imp</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNorritt%5D">Norritt</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRoyal%5D+%5BAssassin%5D">Royal Assassin</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSengir%5D+%5BVampire%5D">Sengir Vampire</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (1)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDemonic%5D+%5BTutor%5D">Demonic Tutor</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (12)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTerror%5D">Terror</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCounterspell%5D">Counterspell</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDark%5D+%5BRitual%5D">Dark Ritual</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (3)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWar%5D+%5BBarge%5D">War Barge</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJandor%5D+%5BSaddlebags%5D">Jandor's Saddlebags</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (3)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAnimate%5D+%5BDead%5D">Animate Dead</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (24)</h4>
+<ul>
+<li data-quantity="11"><span class="archive-deck-quantity">11</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D">Swamp</a></li>
+<li data-quantity="11"><span class="archive-deck-quantity">11</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D">Island</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUnderground%5D+%5BSea%5D">Underground Sea</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 ![](http://archive.wizards.com/global/images/mtgcom_daily_cm6_picMain_en.jpg)
 
@@ -221,101 +175,59 @@ Out of necessity, the updated deck will be a little different. Luckily, [Sengir 
 
 Anyway, here's the deck. It's definitely new, and you'd better believe it's *fang*led.
 
-#### Major Blood Re-Vamped
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (21)
-
-4 [Hand of Cruelty](https://web.archive.org/web/20060215000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHand%5D+%5Bof%5D+%5BCruelty%5D) 3 [Royal Assassin](https://web.archive.org/web/20060215000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRoyal%5D+%5BAssassin%5D) 4 [Stinkweed Imp](https://web.archive.org/web/20060215000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStinkweed%5D+%5BImp%5D) 3 [Toshiro Umezawa](https://web.archive.org/web/20060215000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BToshiro%5D+%5BUmezawa%5D) 3 [Fumiko the Lowblood](https://web.archive.org/web/20060215000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFumiko%5D+%5Bthe%5D+%5BLowblood%5D) 4 [Sengir Vampire](https://web.archive.org/web/20060215000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSengir%5D+%5BVampire%5D) 
-
-##### Sorcery (1)
-
-1 [Brainspoil](https://web.archive.org/web/20060215000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrainspoil%5D) 
-
-##### Instant (12)
-
-4 [Shock](https://web.archive.org/web/20060215000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShock%5D) 4 [Last Gasp](https://web.archive.org/web/20060215000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLast%5D+%5BGasp%5D) 2 [Smash](https://web.archive.org/web/20060215000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSmash%5D) 2 [Death Denied](https://web.archive.org/web/20060215000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeath%5D+%5BDenied%5D) 
-
-##### Artifact (2)
-
-2 [Fellwar Stone](https://web.archive.org/web/20060215000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFellwar%5D+%5BStone%5D) 
-
-##### Land (24)
-
-9 [Swamp](https://web.archive.org/web/20060215000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 7 [Mountain](https://web.archive.org/web/20060215000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 4 [Sulfurous Springs](https://web.archive.org/web/20060215000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSulfurous%5D+%5BSprings%5D) 2 [Quicksand](https://web.archive.org/web/20060215000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BQuicksand%5D) 1 [Shinka, the Bloodsoaked Keep](https://web.archive.org/web/20060215000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShinka,%5D+%5Bthe%5D+%5BBloodsoaked%5D+%5BKeep%5D) 1 [Shizo, Death's Storehouse](https://web.archive.org/web/20060215000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShizo,%5D+%5BDeath%5D+%5BStorehouse%5D) 
-
-60 Cards 
-
-##### Black (25)
-
-4 [Hand of Cruelty](https://web.archive.org/web/20060215000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHand%5D+%5Bof%5D+%5BCruelty%5D) 3 [Royal Assassin](https://web.archive.org/web/20060215000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRoyal%5D+%5BAssassin%5D) 4 [Stinkweed Imp](https://web.archive.org/web/20060215000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStinkweed%5D+%5BImp%5D) 3 [Toshiro Umezawa](https://web.archive.org/web/20060215000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BToshiro%5D+%5BUmezawa%5D) 4 [Sengir Vampire](https://web.archive.org/web/20060215000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSengir%5D+%5BVampire%5D) 4 [Last Gasp](https://web.archive.org/web/20060215000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLast%5D+%5BGasp%5D) 2 [Death Denied](https://web.archive.org/web/20060215000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeath%5D+%5BDenied%5D) 1 [Brainspoil](https://web.archive.org/web/20060215000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrainspoil%5D) 
-
-##### Red (9)
-
-3 [Fumiko the Lowblood](https://web.archive.org/web/20060215000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFumiko%5D+%5Bthe%5D+%5BLowblood%5D) 4 [Shock](https://web.archive.org/web/20060215000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShock%5D) 2 [Smash](https://web.archive.org/web/20060215000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSmash%5D) 
-
-##### Colorless (26)
-
-9 [Swamp](https://web.archive.org/web/20060215000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 7 [Mountain](https://web.archive.org/web/20060215000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 4 [Sulfurous Springs](https://web.archive.org/web/20060215000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSulfurous%5D+%5BSprings%5D) 2 [Quicksand](https://web.archive.org/web/20060215000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BQuicksand%5D) 1 [Shinka, the Bloodsoaked Keep](https://web.archive.org/web/20060215000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShinka,%5D+%5Bthe%5D+%5BBloodsoaked%5D+%5BKeep%5D) 1 [Shizo, Death's Storehouse](https://web.archive.org/web/20060215000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShizo,%5D+%5BDeath%5D+%5BStorehouse%5D) 2 [Fellwar Stone](https://web.archive.org/web/20060215000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFellwar%5D+%5BStone%5D) 
-
-60 Cards 
-
-##### 1 (4)
-
-4 [Shock](https://web.archive.org/web/20060215000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShock%5D) 
-
-##### 2 (12)
-
-4 [Hand of Cruelty](https://web.archive.org/web/20060215000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHand%5D+%5Bof%5D+%5BCruelty%5D) 4 [Last Gasp](https://web.archive.org/web/20060215000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLast%5D+%5BGasp%5D) 2 [Death Denied](https://web.archive.org/web/20060215000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeath%5D+%5BDenied%5D) 2 [Fellwar Stone](https://web.archive.org/web/20060215000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFellwar%5D+%5BStone%5D) 
-
-##### 3 (12)
-
-3 [Royal Assassin](https://web.archive.org/web/20060215000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRoyal%5D+%5BAssassin%5D) 4 [Stinkweed Imp](https://web.archive.org/web/20060215000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStinkweed%5D+%5BImp%5D) 3 [Toshiro Umezawa](https://web.archive.org/web/20060215000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BToshiro%5D+%5BUmezawa%5D) 2 [Smash](https://web.archive.org/web/20060215000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSmash%5D) 
-
-##### 4 (3)
-
-3 [Fumiko the Lowblood](https://web.archive.org/web/20060215000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFumiko%5D+%5Bthe%5D+%5BLowblood%5D) 
-
-##### 5 (5)
-
-4 [Sengir Vampire](https://web.archive.org/web/20060215000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSengir%5D+%5BVampire%5D) 1 [Brainspoil](https://web.archive.org/web/20060215000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrainspoil%5D) 
-
-36 Cards 
-
-##### Common (33)
-
-9 [Swamp](https://web.archive.org/web/20060215000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 7 [Mountain](https://web.archive.org/web/20060215000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 4 [Stinkweed Imp](https://web.archive.org/web/20060215000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStinkweed%5D+%5BImp%5D) 4 [Shock](https://web.archive.org/web/20060215000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShock%5D) 4 [Last Gasp](https://web.archive.org/web/20060215000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLast%5D+%5BGasp%5D) 2 [Smash](https://web.archive.org/web/20060215000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSmash%5D) 2 [Death Denied](https://web.archive.org/web/20060215000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeath%5D+%5BDenied%5D) 1 [Brainspoil](https://web.archive.org/web/20060215000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrainspoil%5D) 
-
-##### Uncommon (12)
-
-2 [Quicksand](https://web.archive.org/web/20060215000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BQuicksand%5D) 4 [Hand of Cruelty](https://web.archive.org/web/20060215000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHand%5D+%5Bof%5D+%5BCruelty%5D) 4 [Sengir Vampire](https://web.archive.org/web/20060215000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSengir%5D+%5BVampire%5D) 2 [Fellwar Stone](https://web.archive.org/web/20060215000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFellwar%5D+%5BStone%5D) 
-
-##### Rare (15)
-
-4 [Sulfurous Springs](https://web.archive.org/web/20060215000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSulfurous%5D+%5BSprings%5D) 1 [Shinka, the Bloodsoaked Keep](https://web.archive.org/web/20060215000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShinka,%5D+%5Bthe%5D+%5BBloodsoaked%5D+%5BKeep%5D) 1 [Shizo, Death's Storehouse](https://web.archive.org/web/20060215000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShizo,%5D+%5BDeath%5D+%5BStorehouse%5D) 3 [Royal Assassin](https://web.archive.org/web/20060215000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRoyal%5D+%5BAssassin%5D) 3 [Toshiro Umezawa](https://web.archive.org/web/20060215000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BToshiro%5D+%5BUmezawa%5D) 3 [Fumiko the Lowblood](https://web.archive.org/web/20060215000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFumiko%5D+%5Bthe%5D+%5BLowblood%5D) 
-
-60 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-
-[Deal Another Hand](https://web.archive.org/web/20060215000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Last+Gasp)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Royal+Assassin)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Sulfurous+Springs)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-
-a:18:{i:0;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"9";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:5:"Swamp";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"7";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Mountain";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Sulfurous Springs";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Quicksand";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:28:"Shinka, the Bloodsoaked Keep";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:25:"Shizo, Death's Storehouse";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Hand of Cruelty";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Royal Assassin";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Stinkweed Imp";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Toshiro Umezawa";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Fumiko the Lowblood";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Sengir Vampire";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:5:"Shock";s:22:"field\_card\_image\_front";a:0:{}}}i:13;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Last Gasp";s:22:"field\_card\_image\_front";a:0:{}}}i:14;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:5:"Smash";s:22:"field\_card\_image\_front";a:0:{}}}i:15;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Death Denied";s:22:"field\_card\_image\_front";a:0:{}}}i:16;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Fellwar Stone";s:22:"field\_card\_image\_front";a:0:{}}}i:17;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Brainspoil";s:22:"field\_card\_image\_front";a:0:{}}}} 
+<section class="archive-deck" data-deck id="major_blood_re-vamped">
+<h2>Major Blood Re-Vamped</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (21)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHand%5D+%5Bof%5D+%5BCruelty%5D">Hand of Cruelty</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRoyal%5D+%5BAssassin%5D">Royal Assassin</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStinkweed%5D+%5BImp%5D">Stinkweed Imp</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BToshiro%5D+%5BUmezawa%5D">Toshiro Umezawa</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFumiko%5D+%5Bthe%5D+%5BLowblood%5D">Fumiko the Lowblood</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSengir%5D+%5BVampire%5D">Sengir Vampire</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (1)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrainspoil%5D">Brainspoil</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (12)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShock%5D">Shock</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLast%5D+%5BGasp%5D">Last Gasp</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSmash%5D">Smash</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeath%5D+%5BDenied%5D">Death Denied</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (2)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFellwar%5D+%5BStone%5D">Fellwar Stone</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (24)</h4>
+<ul>
+<li data-quantity="9"><span class="archive-deck-quantity">9</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D">Swamp</a></li>
+<li data-quantity="7"><span class="archive-deck-quantity">7</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D">Mountain</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSulfurous%5D+%5BSprings%5D">Sulfurous Springs</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BQuicksand%5D">Quicksand</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShinka,%5D+%5Bthe%5D+%5BBloodsoaked%5D+%5BKeep%5D">Shinka, the Bloodsoaked Keep</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShizo,%5D+%5BDeath%5D+%5BStorehouse%5D">Shizo, Death's Storehouse</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 [Stinkweed Imp](https://web.archive.org/web/20060215000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stinkweed+Imp)'s Dredge ability works pretty well with Toshiro. [Quicksand](https://web.archive.org/web/20060215000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Quicksand) provides you with another way to punish attacking creatures, and it's also your only out against [Paladin en-Vec](https://web.archive.org/web/20060215000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Paladin+en-Vec). If you face a lot of them, you might try adding some [Icy Manipulator](https://web.archive.org/web/20060215000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Icy+Manipulator)s to the deck. They can keep the Protection creatures at bay, while also tag-teaming nicely with [Royal Assassin](https://web.archive.org/web/20060215000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Royal+Assassin) for more old school comboliciousness.
 
@@ -342,121 +254,62 @@ Turn 1: Land, [Serum Visions](https://web.archive.org/web/20060215000000/https:/
 
 Good Gravy! Of course, that's with the proverbial “God draw.” Even without it, your opponent is in for plenty of nasty surprises.
 
-#### Terra Ridiculis
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (13)
-
-4 [Sakura-Tribe Elder](https://web.archive.org/web/20060215000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSakura-Tribe%5D+%5BElder%5D) 4 [Terraformer](https://web.archive.org/web/20060215000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTerraformer%5D) 3 [Eternal Witness](https://web.archive.org/web/20060215000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEternal%5D+%5BWitness%5D) 1 [Nightmare](https://web.archive.org/web/20060215000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNightmare%5D) 1 [Uktabi Wildcats](https://web.archive.org/web/20060215000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUktabi%5D+%5BWildcats%5D) 
-
-##### Sorcery (20)
-
-4 [Serum Visions](https://web.archive.org/web/20060215000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSerum%5D+%5BVisions%5D) 4 [Kodama's Reach](https://web.archive.org/web/20060215000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKodama%5D+%5BReach%5D) 3 [Beacon of Creation](https://web.archive.org/web/20060215000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBeacon%5D+%5Bof%5D+%5BCreation%5D) 3 [Flow of Ideas](https://web.archive.org/web/20060215000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlow%5D+%5Bof%5D+%5BIdeas%5D) 2 [Mind Sludge](https://web.archive.org/web/20060215000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMind%5D+%5BSludge%5D) 2 [Spitting Earth](https://web.archive.org/web/20060215000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpitting%5D+%5BEarth%5D) 2 [Last Stand](https://web.archive.org/web/20060215000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLast%5D+%5BStand%5D) 
-
-##### Artifact (1)
-
-1 [Nightmare Lash](https://web.archive.org/web/20060215000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNightmare%5D+%5BLash%5D) 
-
-##### Enchantment (1)
-
-1 [Blanchwood Armor](https://web.archive.org/web/20060215000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlanchwood%5D+%5BArmor%5D) 
-
-##### Land (25)
-
-10 [Forest](https://web.archive.org/web/20060215000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 8 [Island](https://web.archive.org/web/20060215000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 3 [Swamp](https://web.archive.org/web/20060215000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 1 [Mountain](https://web.archive.org/web/20060215000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 1 [Plains](https://web.archive.org/web/20060215000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 1 [Cabal Coffers](https://web.archive.org/web/20060215000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCabal%5D+%5BCoffers%5D) 1 [Crystal Quarry](https://web.archive.org/web/20060215000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrystal%5D+%5BQuarry%5D) 
-
-60 Cards 
-
-##### Blue (11)
-
-4 [Terraformer](https://web.archive.org/web/20060215000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTerraformer%5D) 4 [Serum Visions](https://web.archive.org/web/20060215000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSerum%5D+%5BVisions%5D) 3 [Flow of Ideas](https://web.archive.org/web/20060215000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlow%5D+%5Bof%5D+%5BIdeas%5D) 
-
-##### Black (3)
-
-1 [Nightmare](https://web.archive.org/web/20060215000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNightmare%5D) 2 [Mind Sludge](https://web.archive.org/web/20060215000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMind%5D+%5BSludge%5D) 
-
-##### Red (2)
-
-2 [Spitting Earth](https://web.archive.org/web/20060215000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpitting%5D+%5BEarth%5D) 
-
-##### Green (16)
-
-4 [Sakura-Tribe Elder](https://web.archive.org/web/20060215000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSakura-Tribe%5D+%5BElder%5D) 3 [Eternal Witness](https://web.archive.org/web/20060215000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEternal%5D+%5BWitness%5D) 1 [Uktabi Wildcats](https://web.archive.org/web/20060215000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUktabi%5D+%5BWildcats%5D) 4 [Kodama's Reach](https://web.archive.org/web/20060215000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKodama%5D+%5BReach%5D) 3 [Beacon of Creation](https://web.archive.org/web/20060215000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBeacon%5D+%5Bof%5D+%5BCreation%5D) 1 [Blanchwood Armor](https://web.archive.org/web/20060215000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlanchwood%5D+%5BArmor%5D) 
-
-##### Multi colored (2)
-
-2 [Last Stand](https://web.archive.org/web/20060215000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLast%5D+%5BStand%5D) 
-
-##### Colorless (26)
-
-10 [Forest](https://web.archive.org/web/20060215000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 8 [Island](https://web.archive.org/web/20060215000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 3 [Swamp](https://web.archive.org/web/20060215000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 1 [Mountain](https://web.archive.org/web/20060215000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 1 [Plains](https://web.archive.org/web/20060215000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 1 [Cabal Coffers](https://web.archive.org/web/20060215000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCabal%5D+%5BCoffers%5D) 1 [Crystal Quarry](https://web.archive.org/web/20060215000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrystal%5D+%5BQuarry%5D) 1 [Nightmare Lash](https://web.archive.org/web/20060215000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNightmare%5D+%5BLash%5D) 
-
-60 Cards 
-
-##### 1 (4)
-
-4 [Serum Visions](https://web.archive.org/web/20060215000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSerum%5D+%5BVisions%5D) 
-
-##### 2 (6)
-
-4 [Sakura-Tribe Elder](https://web.archive.org/web/20060215000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSakura-Tribe%5D+%5BElder%5D) 2 [Spitting Earth](https://web.archive.org/web/20060215000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpitting%5D+%5BEarth%5D) 
-
-##### 3 (12)
-
-4 [Terraformer](https://web.archive.org/web/20060215000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTerraformer%5D) 3 [Eternal Witness](https://web.archive.org/web/20060215000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEternal%5D+%5BWitness%5D) 4 [Kodama's Reach](https://web.archive.org/web/20060215000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKodama%5D+%5BReach%5D) 1 [Blanchwood Armor](https://web.archive.org/web/20060215000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlanchwood%5D+%5BArmor%5D) 
-
-##### 4 (4)
-
-3 [Beacon of Creation](https://web.archive.org/web/20060215000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBeacon%5D+%5Bof%5D+%5BCreation%5D) 1 [Nightmare Lash](https://web.archive.org/web/20060215000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNightmare%5D+%5BLash%5D) 
-
-##### 5 (5)
-
-1 [Uktabi Wildcats](https://web.archive.org/web/20060215000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUktabi%5D+%5BWildcats%5D) 2 [Mind Sludge](https://web.archive.org/web/20060215000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMind%5D+%5BSludge%5D) 2 [Last Stand](https://web.archive.org/web/20060215000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLast%5D+%5BStand%5D) 
-
-##### 6 (4)
-
-1 [Nightmare](https://web.archive.org/web/20060215000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNightmare%5D) 3 [Flow of Ideas](https://web.archive.org/web/20060215000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlow%5D+%5Bof%5D+%5BIdeas%5D) 
-
-35 Cards 
-
-##### Common (37)
-
-10 [Forest](https://web.archive.org/web/20060215000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 8 [Island](https://web.archive.org/web/20060215000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 3 [Swamp](https://web.archive.org/web/20060215000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 1 [Mountain](https://web.archive.org/web/20060215000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 1 [Plains](https://web.archive.org/web/20060215000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 4 [Sakura-Tribe Elder](https://web.archive.org/web/20060215000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSakura-Tribe%5D+%5BElder%5D) 4 [Terraformer](https://web.archive.org/web/20060215000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTerraformer%5D) 4 [Kodama's Reach](https://web.archive.org/web/20060215000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKodama%5D+%5BReach%5D) 2 [Spitting Earth](https://web.archive.org/web/20060215000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpitting%5D+%5BEarth%5D) 
-
-##### Uncommon (13)
-
-3 [Eternal Witness](https://web.archive.org/web/20060215000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEternal%5D+%5BWitness%5D) 4 [Serum Visions](https://web.archive.org/web/20060215000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSerum%5D+%5BVisions%5D) 3 [Flow of Ideas](https://web.archive.org/web/20060215000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlow%5D+%5Bof%5D+%5BIdeas%5D) 2 [Mind Sludge](https://web.archive.org/web/20060215000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMind%5D+%5BSludge%5D) 1 [Blanchwood Armor](https://web.archive.org/web/20060215000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlanchwood%5D+%5BArmor%5D) 
-
-##### Rare (9)
-
-1 [Crystal Quarry](https://web.archive.org/web/20060215000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrystal%5D+%5BQuarry%5D) 1 [Nightmare](https://web.archive.org/web/20060215000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNightmare%5D) 1 [Uktabi Wildcats](https://web.archive.org/web/20060215000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUktabi%5D+%5BWildcats%5D) 3 [Beacon of Creation](https://web.archive.org/web/20060215000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBeacon%5D+%5Bof%5D+%5BCreation%5D) 2 [Last Stand](https://web.archive.org/web/20060215000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLast%5D+%5BStand%5D) 1 [Nightmare Lash](https://web.archive.org/web/20060215000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNightmare%5D+%5BLash%5D) 
-
-##### Mythic (1)
-
-1 [Cabal Coffers](https://web.archive.org/web/20060215000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCabal%5D+%5BCoffers%5D) 
-
-60 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-
-[Deal Another Hand](https://web.archive.org/web/20060215000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Cabal+Coffers)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Uktabi+Wildcats)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Beacon+of+Creation)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Flow+of+Ideas)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Flow+of+Ideas)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Beacon+of+Creation)
-
-a:21:{i:0;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"10";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Forest";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"8";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Island";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:5:"Swamp";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Mountain";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Plains";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Cabal Coffers";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Crystal Quarry";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Sakura-Tribe Elder";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Terraformer";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Eternal Witness";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Nightmare";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Uktabi Wildcats";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Serum Visions";s:22:"field\_card\_image\_front";a:0:{}}}i:13;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Kodama's Reach";s:22:"field\_card\_image\_front";a:0:{}}}i:14;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Beacon of Creation";s:22:"field\_card\_image\_front";a:0:{}}}i:15;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Flow of Ideas";s:22:"field\_card\_image\_front";a:0:{}}}i:16;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Mind Sludge";s:22:"field\_card\_image\_front";a:0:{}}}i:17;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Spitting Earth";s:22:"field\_card\_image\_front";a:0:{}}}i:18;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Last Stand";s:22:"field\_card\_image\_front";a:0:{}}}i:19;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Nightmare Lash";s:22:"field\_card\_image\_front";a:0:{}}}i:20;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Blanchwood Armor";s:22:"field\_card\_image\_front";a:0:{}}}} 
+<section class="archive-deck" data-deck id="terra_ridiculis">
+<h2>Terra Ridiculis</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (13)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSakura-Tribe%5D+%5BElder%5D">Sakura-Tribe Elder</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTerraformer%5D">Terraformer</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEternal%5D+%5BWitness%5D">Eternal Witness</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNightmare%5D">Nightmare</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUktabi%5D+%5BWildcats%5D">Uktabi Wildcats</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (20)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSerum%5D+%5BVisions%5D">Serum Visions</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKodama%5D+%5BReach%5D">Kodama's Reach</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBeacon%5D+%5Bof%5D+%5BCreation%5D">Beacon of Creation</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlow%5D+%5Bof%5D+%5BIdeas%5D">Flow of Ideas</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMind%5D+%5BSludge%5D">Mind Sludge</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpitting%5D+%5BEarth%5D">Spitting Earth</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLast%5D+%5BStand%5D">Last Stand</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (1)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNightmare%5D+%5BLash%5D">Nightmare Lash</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (1)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlanchwood%5D+%5BArmor%5D">Blanchwood Armor</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (25)</h4>
+<ul>
+<li data-quantity="10"><span class="archive-deck-quantity">10</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D">Forest</a></li>
+<li data-quantity="8"><span class="archive-deck-quantity">8</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D">Island</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D">Swamp</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D">Mountain</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D">Plains</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCabal%5D+%5BCoffers%5D">Cabal Coffers</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrystal%5D+%5BQuarry%5D">Crystal Quarry</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 [Last Stand](https://web.archive.org/web/20060215000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Last+Stand) and [Crystal Quarry](https://web.archive.org/web/20060215000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Crystal+Quarry) is a trick that some old Mono-Black Control decks would use. Since all of your non-[Crystal Quarry](https://web.archive.org/web/20060215000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Crystal+Quarry) lands were Swamps, a [Last Stand](https://web.archive.org/web/20060215000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Last+Stand) would cause massive life-loss for your opponent. [Terraformer](https://web.archive.org/web/20060215000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Terraformer) makes this trick even more versatile. [Nightmare](https://web.archive.org/web/20060215000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nightmare) and [Uktabi Wildcats](https://web.archive.org/web/20060215000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Uktabi+Wildcats) are in the deck mostly for fun. The problem is, they will die the minute you change your lands to something other than Forests or Swamps. One way to keep them alive, is to put a [Blanchwood Armor](https://web.archive.org/web/20060215000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blanchwood+Armor) on the [Nightmare](https://web.archive.org/web/20060215000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nightmare), or [Nightmare Lash](https://web.archive.org/web/20060215000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nightmare+Lash) on the Wildcats. That way, you can have them both at “full strength” at the same time.
 
@@ -472,121 +325,61 @@ One of my favourite *Ravnica* cards is [Congregation at Dawn](https://web.archiv
 
 The “Maro” cycle from *Saviors of Kamigawa* hasn't had too much exposure (at least in the articles I've been reading), but they are perfect in this deck. [Masumaro, First to Live](https://web.archive.org/web/20060215000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Masumaro%2C+First+to+Live) can become enormous, but its lack of evasion is a problem. Enter [Flight of Fancy](https://web.archive.org/web/20060215000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Flight+of+Fancy), Masumaro's best friend. Seriously, I think [Flight of Fancy](https://web.archive.org/web/20060215000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Flight+of+Fancy) was the Best Man at Masumaro's wedding. That might be completely made up.
 
-#### Heed of the Congregation
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (20)
-
-4 [Sakura-Tribe Elder](https://web.archive.org/web/20060215000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSakura-Tribe%5D+%5BElder%5D) 4 [Carven Caryatid](https://web.archive.org/web/20060215000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCarven%5D+%5BCaryatid%5D) 2 [Drift of Phantasms](https://web.archive.org/web/20060215000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDrift%5D+%5Bof%5D+%5BPhantasms%5D) 3 [Soramaro, First to Dream](https://web.archive.org/web/20060215000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoramaro,%5D+%5BFirst%5D+%5Bto%5D+%5BDream%5D) 3 [Masumaro, First to Live](https://web.archive.org/web/20060215000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMasumaro,%5D+%5BFirst%5D+%5Bto%5D+%5BLive%5D) 1 [Myojin of Life's Web](https://web.archive.org/web/20060215000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMyojin%5D+%5Bof%5D+%5BLife%5D+%5BWeb%5D) 1 [Myojin of Seeing Winds](https://web.archive.org/web/20060215000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMyojin%5D+%5Bof%5D+%5BSeeing%5D+%5BWinds%5D) 1 [The Unspeakable](https://web.archive.org/web/20060215000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThe%5D+%5BUnspeakable%5D) 1 [Autochthon Wurm](https://web.archive.org/web/20060215000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAutochthon%5D+%5BWurm%5D) 
-
-##### Sorcery (8)
-
-4 [Heed the Mists](https://web.archive.org/web/20060215000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHeed%5D+%5Bthe%5D+%5BMists%5D) 3 [Farseek](https://web.archive.org/web/20060215000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFarseek%5D) 1 [Eerie Procession](https://web.archive.org/web/20060215000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEerie%5D+%5BProcession%5D) 
-
-##### Instant (5)
-
-4 [Congregation at Dawn](https://web.archive.org/web/20060215000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCongregation%5D+%5Bat%5D+%5BDawn%5D) 1 [Reclaim](https://web.archive.org/web/20060215000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReclaim%5D) 
-
-##### Enchantment (3)
-
-3 [Flight of Fancy](https://web.archive.org/web/20060215000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlight%5D+%5Bof%5D+%5BFancy%5D) 
-
-##### Land (24)
-
-8 [Forest](https://web.archive.org/web/20060215000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 7 [Island](https://web.archive.org/web/20060215000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 4 [Temple Garden](https://web.archive.org/web/20060215000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTemple%5D+%5BGarden%5D) 4 [Yavimaya Coast](https://web.archive.org/web/20060215000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BYavimaya%5D+%5BCoast%5D) 1 [Plains](https://web.archive.org/web/20060215000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 
-
-60 Cards 
-
-##### Blue (15)
-
-2 [Drift of Phantasms](https://web.archive.org/web/20060215000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDrift%5D+%5Bof%5D+%5BPhantasms%5D) 3 [Soramaro, First to Dream](https://web.archive.org/web/20060215000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoramaro,%5D+%5BFirst%5D+%5Bto%5D+%5BDream%5D) 1 [Myojin of Seeing Winds](https://web.archive.org/web/20060215000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMyojin%5D+%5Bof%5D+%5BSeeing%5D+%5BWinds%5D) 1 [The Unspeakable](https://web.archive.org/web/20060215000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThe%5D+%5BUnspeakable%5D) 4 [Heed the Mists](https://web.archive.org/web/20060215000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHeed%5D+%5Bthe%5D+%5BMists%5D) 3 [Flight of Fancy](https://web.archive.org/web/20060215000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlight%5D+%5Bof%5D+%5BFancy%5D) 1 [Eerie Procession](https://web.archive.org/web/20060215000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEerie%5D+%5BProcession%5D) 
-
-##### Green (16)
-
-4 [Sakura-Tribe Elder](https://web.archive.org/web/20060215000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSakura-Tribe%5D+%5BElder%5D) 4 [Carven Caryatid](https://web.archive.org/web/20060215000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCarven%5D+%5BCaryatid%5D) 3 [Masumaro, First to Live](https://web.archive.org/web/20060215000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMasumaro,%5D+%5BFirst%5D+%5Bto%5D+%5BLive%5D) 1 [Myojin of Life's Web](https://web.archive.org/web/20060215000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMyojin%5D+%5Bof%5D+%5BLife%5D+%5BWeb%5D) 3 [Farseek](https://web.archive.org/web/20060215000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFarseek%5D) 1 [Reclaim](https://web.archive.org/web/20060215000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReclaim%5D) 
-
-##### Multi colored (5)
-
-1 [Autochthon Wurm](https://web.archive.org/web/20060215000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAutochthon%5D+%5BWurm%5D) 4 [Congregation at Dawn](https://web.archive.org/web/20060215000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCongregation%5D+%5Bat%5D+%5BDawn%5D) 
-
-##### Colorless (24)
-
-8 [Forest](https://web.archive.org/web/20060215000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 7 [Island](https://web.archive.org/web/20060215000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 4 [Temple Garden](https://web.archive.org/web/20060215000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTemple%5D+%5BGarden%5D) 4 [Yavimaya Coast](https://web.archive.org/web/20060215000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BYavimaya%5D+%5BCoast%5D) 1 [Plains](https://web.archive.org/web/20060215000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 
-
-60 Cards 
-
-##### 1 (1)
-
-1 [Reclaim](https://web.archive.org/web/20060215000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReclaim%5D) 
-
-##### 2 (7)
-
-4 [Sakura-Tribe Elder](https://web.archive.org/web/20060215000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSakura-Tribe%5D+%5BElder%5D) 3 [Farseek](https://web.archive.org/web/20060215000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFarseek%5D) 
-
-##### 3 (11)
-
-4 [Carven Caryatid](https://web.archive.org/web/20060215000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCarven%5D+%5BCaryatid%5D) 2 [Drift of Phantasms](https://web.archive.org/web/20060215000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDrift%5D+%5Bof%5D+%5BPhantasms%5D) 4 [Congregation at Dawn](https://web.archive.org/web/20060215000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCongregation%5D+%5Bat%5D+%5BDawn%5D) 1 [Eerie Procession](https://web.archive.org/web/20060215000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEerie%5D+%5BProcession%5D) 
-
-##### 4 (3)
-
-3 [Flight of Fancy](https://web.archive.org/web/20060215000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlight%5D+%5Bof%5D+%5BFancy%5D) 
-
-##### 5 (4)
-
-4 [Heed the Mists](https://web.archive.org/web/20060215000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHeed%5D+%5Bthe%5D+%5BMists%5D) 
-
-##### 6 (6)
-
-3 [Soramaro, First to Dream](https://web.archive.org/web/20060215000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoramaro,%5D+%5BFirst%5D+%5Bto%5D+%5BDream%5D) 3 [Masumaro, First to Live](https://web.archive.org/web/20060215000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMasumaro,%5D+%5BFirst%5D+%5Bto%5D+%5BLive%5D) 
-
-##### 9 (2)
-
-1 [Myojin of Life's Web](https://web.archive.org/web/20060215000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMyojin%5D+%5Bof%5D+%5BLife%5D+%5BWeb%5D) 1 [The Unspeakable](https://web.archive.org/web/20060215000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThe%5D+%5BUnspeakable%5D) 
-
-##### 10 (1)
-
-1 [Myojin of Seeing Winds](https://web.archive.org/web/20060215000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMyojin%5D+%5Bof%5D+%5BSeeing%5D+%5BWinds%5D) 
-
-##### 15 (1)
-
-1 [Autochthon Wurm](https://web.archive.org/web/20060215000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAutochthon%5D+%5BWurm%5D) 
-
-36 Cards 
-
-##### Common (29)
-
-8 [Forest](https://web.archive.org/web/20060215000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 7 [Island](https://web.archive.org/web/20060215000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 1 [Plains](https://web.archive.org/web/20060215000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 4 [Sakura-Tribe Elder](https://web.archive.org/web/20060215000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSakura-Tribe%5D+%5BElder%5D) 2 [Drift of Phantasms](https://web.archive.org/web/20060215000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDrift%5D+%5Bof%5D+%5BPhantasms%5D) 3 [Farseek](https://web.archive.org/web/20060215000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFarseek%5D) 3 [Flight of Fancy](https://web.archive.org/web/20060215000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlight%5D+%5Bof%5D+%5BFancy%5D) 1 [Reclaim](https://web.archive.org/web/20060215000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReclaim%5D) 
-
-##### Uncommon (13)
-
-4 [Carven Caryatid](https://web.archive.org/web/20060215000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCarven%5D+%5BCaryatid%5D) 4 [Congregation at Dawn](https://web.archive.org/web/20060215000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCongregation%5D+%5Bat%5D+%5BDawn%5D) 4 [Heed the Mists](https://web.archive.org/web/20060215000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHeed%5D+%5Bthe%5D+%5BMists%5D) 1 [Eerie Procession](https://web.archive.org/web/20060215000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEerie%5D+%5BProcession%5D) 
-
-##### Rare (18)
-
-4 [Temple Garden](https://web.archive.org/web/20060215000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTemple%5D+%5BGarden%5D) 4 [Yavimaya Coast](https://web.archive.org/web/20060215000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BYavimaya%5D+%5BCoast%5D) 3 [Soramaro, First to Dream](https://web.archive.org/web/20060215000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoramaro,%5D+%5BFirst%5D+%5Bto%5D+%5BDream%5D) 3 [Masumaro, First to Live](https://web.archive.org/web/20060215000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMasumaro,%5D+%5BFirst%5D+%5Bto%5D+%5BLive%5D) 1 [Myojin of Life's Web](https://web.archive.org/web/20060215000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMyojin%5D+%5Bof%5D+%5BLife%5D+%5BWeb%5D) 1 [Myojin of Seeing Winds](https://web.archive.org/web/20060215000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMyojin%5D+%5Bof%5D+%5BSeeing%5D+%5BWinds%5D) 1 [The Unspeakable](https://web.archive.org/web/20060215000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThe%5D+%5BUnspeakable%5D) 1 [Autochthon Wurm](https://web.archive.org/web/20060215000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAutochthon%5D+%5BWurm%5D) 
-
-60 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-
-[Deal Another Hand](https://web.archive.org/web/20060215000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Sakura-Tribe+Elder)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Heed+the+Mists)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=The+Unspeakable)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Yavimaya+Coast)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Temple+Garden)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Yavimaya+Coast)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-
-a:20:{i:0;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"8";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Forest";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"7";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Island";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Temple Garden";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Yavimaya Coast";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Plains";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Sakura-Tribe Elder";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Carven Caryatid";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Drift of Phantasms";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:24:"Soramaro, First to Dream";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:23:"Masumaro, First to Live";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Myojin of Life's Web";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:22:"Myojin of Seeing Winds";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"The Unspeakable";s:22:"field\_card\_image\_front";a:0:{}}}i:13;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Autochthon Wurm";s:22:"field\_card\_image\_front";a:0:{}}}i:14;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Congregation at Dawn";s:22:"field\_card\_image\_front";a:0:{}}}i:15;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Heed the Mists";s:22:"field\_card\_image\_front";a:0:{}}}i:16;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:7:"Farseek";s:22:"field\_card\_image\_front";a:0:{}}}i:17;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Flight of Fancy";s:22:"field\_card\_image\_front";a:0:{}}}i:18;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Eerie Procession";s:22:"field\_card\_image\_front";a:0:{}}}i:19;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:7:"Reclaim";s:22:"field\_card\_image\_front";a:0:{}}}} 
+<section class="archive-deck" data-deck id="heed_of_the_congregation">
+<h2>Heed of the Congregation</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (20)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSakura-Tribe%5D+%5BElder%5D">Sakura-Tribe Elder</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCarven%5D+%5BCaryatid%5D">Carven Caryatid</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDrift%5D+%5Bof%5D+%5BPhantasms%5D">Drift of Phantasms</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoramaro,%5D+%5BFirst%5D+%5Bto%5D+%5BDream%5D">Soramaro, First to Dream</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMasumaro,%5D+%5BFirst%5D+%5Bto%5D+%5BLive%5D">Masumaro, First to Live</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMyojin%5D+%5Bof%5D+%5BLife%5D+%5BWeb%5D">Myojin of Life's Web</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMyojin%5D+%5Bof%5D+%5BSeeing%5D+%5BWinds%5D">Myojin of Seeing Winds</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThe%5D+%5BUnspeakable%5D">The Unspeakable</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAutochthon%5D+%5BWurm%5D">Autochthon Wurm</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (8)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHeed%5D+%5Bthe%5D+%5BMists%5D">Heed the Mists</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFarseek%5D">Farseek</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEerie%5D+%5BProcession%5D">Eerie Procession</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (5)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCongregation%5D+%5Bat%5D+%5BDawn%5D">Congregation at Dawn</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReclaim%5D">Reclaim</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (3)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlight%5D+%5Bof%5D+%5BFancy%5D">Flight of Fancy</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (24)</h4>
+<ul>
+<li data-quantity="8"><span class="archive-deck-quantity">8</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D">Forest</a></li>
+<li data-quantity="7"><span class="archive-deck-quantity">7</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D">Island</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTemple%5D+%5BGarden%5D">Temple Garden</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BYavimaya%5D+%5BCoast%5D">Yavimaya Coast</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D">Plains</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 [Drift of Phantasms](https://web.archive.org/web/20060215000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Drift+of+Phantasms) can Transmute for [Congregation at Dawn](https://web.archive.org/web/20060215000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Congregation+at+Dawn), but it can also fetch [Heed the Mists](https://web.archive.org/web/20060215000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Heed+the+Mists), by way of [Eerie Procession](https://web.archive.org/web/20060215000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Eerie+Procession). [Sakura-Tribe Elder](https://web.archive.org/web/20060215000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sakura-Tribe+Elder) and [Carven Caryatid](https://web.archive.org/web/20060215000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Carven+Caryatid) can keep all sorts of nasty critters at bay while accelerating your mana and keeping your hand full.
 

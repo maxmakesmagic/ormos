@@ -68,1750 +68,1041 @@ render_recovery:
   - Decklist
   occurrences: 17
 ---
-#### jroleksy (4-0)
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Planeswalker (4)
-
-4 [Garruk Relentless](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGarruk%5D+%5BRelentless%5D) 
-
-##### Creature (25)
-
-4 [Dawntreader Elk](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDawntreader%5D+%5BElk%5D) 2 [Daybreak Ranger](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDaybreak%5D+%5BRanger%5D) 2 [Flayer of the Hatebound](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlayer%5D+%5Bof%5D+%5Bthe%5D+%5BHatebound%5D) 4 [Huntmaster of the Fells](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHuntmaster%5D+%5Bof%5D+%5Bthe%5D+%5BFells%5D) 2 [Mayor of Avabruck](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMayor%5D+%5Bof%5D+%5BAvabruck%5D) 3 [Predator Ooze](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPredator%5D+%5BOoze%5D) 4 [Strangleroot Geist](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStrangleroot%5D+%5BGeist%5D) 4 [Vorapede](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVorapede%5D) 
-
-##### Sorcery (5)
-
-2 [Blasphemous Act](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlasphemous%5D+%5BAct%5D) 3 [Devil's Play](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDevil%5D+%5BPlay%5D) 
-
-##### Land (26)
-
-4 [Evolving Wilds](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEvolving%5D+%5BWilds%5D) 15 [Forest](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 2 [Kessig Wolf Run](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKessig%5D+%5BWolf%5D+%5BRun%5D) 5 [Mountain](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 
-
-60 Cards 
-
-##### Sideboard (15)
-
-2 [Blasphemous Act](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlasphemous%5D+%5BAct%5D) 1 [Devil's Play](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDevil%5D+%5BPlay%5D) 2 [Bramblecrush](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBramblecrush%5D) 2 [Heretic's Punishment](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHeretic%5D+%5BPunishment%5D) 1 [Island](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 1 [Naturalize](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNaturalize%5D) 2 [Rolling Temblor](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRolling%5D+%5BTemblor%5D) 4 [Undead Alchemist](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUndead%5D+%5BAlchemist%5D) 
-
-##### Blue (4)
-
-4 [Undead Alchemist](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUndead%5D+%5BAlchemist%5D) 
-
-##### Red (14)
-
-2 [Flayer of the Hatebound](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlayer%5D+%5Bof%5D+%5Bthe%5D+%5BHatebound%5D) 4 [Blasphemous Act](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlasphemous%5D+%5BAct%5D) 4 [Devil's Play](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDevil%5D+%5BPlay%5D) 2 [Heretic's Punishment](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHeretic%5D+%5BPunishment%5D) 2 [Rolling Temblor](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRolling%5D+%5BTemblor%5D) 
-
-##### Green (26)
-
-4 [Dawntreader Elk](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDawntreader%5D+%5BElk%5D) 2 [Daybreak Ranger](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDaybreak%5D+%5BRanger%5D) 2 [Mayor of Avabruck](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMayor%5D+%5Bof%5D+%5BAvabruck%5D) 3 [Predator Ooze](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPredator%5D+%5BOoze%5D) 4 [Strangleroot Geist](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStrangleroot%5D+%5BGeist%5D) 4 [Vorapede](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVorapede%5D) 4 [Garruk Relentless](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGarruk%5D+%5BRelentless%5D) 2 [Bramblecrush](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBramblecrush%5D) 1 [Naturalize](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNaturalize%5D) 
-
-##### Multi colored (4)
-
-4 [Huntmaster of the Fells](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHuntmaster%5D+%5Bof%5D+%5Bthe%5D+%5BFells%5D) 
-
-##### Colorless (27)
-
-4 [Evolving Wilds](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEvolving%5D+%5BWilds%5D) 15 [Forest](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 2 [Kessig Wolf Run](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKessig%5D+%5BWolf%5D+%5BRun%5D) 5 [Mountain](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 1 [Island](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 
-
-75 Cards 
-
-##### 1 (4)
-
-4 [Devil's Play](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDevil%5D+%5BPlay%5D) 
-
-##### 2 (11)
-
-4 [Dawntreader Elk](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDawntreader%5D+%5BElk%5D) 2 [Mayor of Avabruck](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMayor%5D+%5Bof%5D+%5BAvabruck%5D) 4 [Strangleroot Geist](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStrangleroot%5D+%5BGeist%5D) 1 [Naturalize](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNaturalize%5D) 
-
-##### 3 (7)
-
-2 [Daybreak Ranger](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDaybreak%5D+%5BRanger%5D) 3 [Predator Ooze](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPredator%5D+%5BOoze%5D) 2 [Rolling Temblor](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRolling%5D+%5BTemblor%5D) 
-
-##### 4 (14)
-
-4 [Huntmaster of the Fells](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHuntmaster%5D+%5Bof%5D+%5Bthe%5D+%5BFells%5D) 4 [Garruk Relentless](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGarruk%5D+%5BRelentless%5D) 2 [Bramblecrush](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBramblecrush%5D) 4 [Undead Alchemist](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUndead%5D+%5BAlchemist%5D) 
-
-##### 5 (6)
-
-4 [Vorapede](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVorapede%5D) 2 [Heretic's Punishment](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHeretic%5D+%5BPunishment%5D) 
-
-##### 6 (2)
-
-2 [Flayer of the Hatebound](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlayer%5D+%5Bof%5D+%5Bthe%5D+%5BHatebound%5D) 
-
-##### 9 (4)
-
-4 [Blasphemous Act](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlasphemous%5D+%5BAct%5D) 
-
-48 Cards 
-
-##### Common (30)
-
-4 [Evolving Wilds](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEvolving%5D+%5BWilds%5D) 15 [Forest](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 5 [Mountain](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 4 [Dawntreader Elk](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDawntreader%5D+%5BElk%5D) 1 [Island](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 1 [Naturalize](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNaturalize%5D) 
-
-##### Uncommon (8)
-
-4 [Strangleroot Geist](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStrangleroot%5D+%5BGeist%5D) 2 [Bramblecrush](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBramblecrush%5D) 2 [Rolling Temblor](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRolling%5D+%5BTemblor%5D) 
-
-##### Rare (25)
-
-2 [Kessig Wolf Run](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKessig%5D+%5BWolf%5D+%5BRun%5D) 2 [Daybreak Ranger](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDaybreak%5D+%5BRanger%5D) 2 [Flayer of the Hatebound](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlayer%5D+%5Bof%5D+%5Bthe%5D+%5BHatebound%5D) 2 [Mayor of Avabruck](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMayor%5D+%5Bof%5D+%5BAvabruck%5D) 3 [Predator Ooze](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPredator%5D+%5BOoze%5D) 4 [Blasphemous Act](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlasphemous%5D+%5BAct%5D) 4 [Devil's Play](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDevil%5D+%5BPlay%5D) 2 [Heretic's Punishment](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHeretic%5D+%5BPunishment%5D) 4 [Undead Alchemist](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUndead%5D+%5BAlchemist%5D) 
-
-##### Mythic (12)
-
-4 [Huntmaster of the Fells](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHuntmaster%5D+%5Bof%5D+%5Bthe%5D+%5BFells%5D) 4 [Vorapede](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVorapede%5D) 4 [Garruk Relentless](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGarruk%5D+%5BRelentless%5D) 
-
-75 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Evolving+Wilds)
-
-[Deal Another Hand](https://web.archive.org/web/20120416000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Dawntreader+Elk)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Dawntreader+Elk)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Huntmaster+of+the+Fells)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-
-a:21:{i:0;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Evolving Wilds";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";}i:1;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Forest";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"15";}i:2;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Kessig Wolf Run";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"2";}i:3;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Mountain";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"5";}i:4;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Dawntreader Elk";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:5;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Daybreak Ranger";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";}i:6;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:23:"Flayer of the Hatebound";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";}i:7;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:23:"Huntmaster of the Fells";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:8;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Mayor of Avabruck";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";}i:9;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Predator Ooze";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";}i:10;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Strangleroot Geist";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:11;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Vorapede";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:12;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Blasphemous Act";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"2";}i:13;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Devil's Play";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"3";}i:14;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Garruk Relentless";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:12:"planeswalker";s:10:"deck\_count";s:1:"4";}i:15;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Bramblecrush";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";i:0;}i:16;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Heretic's Punishment";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:11:"enchantment";s:10:"deck\_count";i:0;}i:17;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Island";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";i:0;}i:18;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Naturalize";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";i:0;}i:19;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Rolling Temblor";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";i:0;}i:20;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Undead Alchemist";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";i:0;}} 
-
-#### Meppage (4-0)
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (21)
-
-4 [Champion of the Parish](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChampion%5D+%5Bof%5D+%5Bthe%5D+%5BParish%5D) 4 [Doomed Traveler](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDoomed%5D+%5BTraveler%5D) 4 [Elite Inquisitor](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElite%5D+%5BInquisitor%5D) 2 [Fiend Hunter](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFiend%5D+%5BHunter%5D) 4 [Hellrider](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHellrider%5D) 3 [Thalia, Guardian of Thraben](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThalia,%5D+%5BGuardian%5D+%5Bof%5D+%5BThraben%5D) 
-
-##### Sorcery (7)
-
-3 [Devil's Play](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDevil%5D+%5BPlay%5D) 4 [Gather the Townsfolk](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGather%5D+%5Bthe%5D+%5BTownsfolk%5D) 
-
-##### Instant (8)
-
-4 [Brimstone Volley](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrimstone%5D+%5BVolley%5D) 4 [Midnight Haunting](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMidnight%5D+%5BHaunting%5D) 
-
-##### Land (24)
-
-4 [Clifftop Retreat](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BClifftop%5D+%5BRetreat%5D) 8 [Mountain](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 12 [Plains](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 
-
-60 Cards 
-
-##### Sideboard (15)
-
-2 [Fiend Hunter](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFiend%5D+%5BHunter%5D) 4 [Geistflame](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGeistflame%5D) 3 [Purify the Grave](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPurify%5D+%5Bthe%5D+%5BGrave%5D) 4 [Slayer of the Wicked](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSlayer%5D+%5Bof%5D+%5Bthe%5D+%5BWicked%5D) 2 [Urgent Exorcism](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUrgent%5D+%5BExorcism%5D) 
-
-##### White (36)
-
-4 [Champion of the Parish](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChampion%5D+%5Bof%5D+%5Bthe%5D+%5BParish%5D) 4 [Doomed Traveler](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDoomed%5D+%5BTraveler%5D) 4 [Elite Inquisitor](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElite%5D+%5BInquisitor%5D) 4 [Fiend Hunter](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFiend%5D+%5BHunter%5D) 3 [Thalia, Guardian of Thraben](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThalia,%5D+%5BGuardian%5D+%5Bof%5D+%5BThraben%5D) 4 [Gather the Townsfolk](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGather%5D+%5Bthe%5D+%5BTownsfolk%5D) 4 [Midnight Haunting](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMidnight%5D+%5BHaunting%5D) 3 [Purify the Grave](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPurify%5D+%5Bthe%5D+%5BGrave%5D) 4 [Slayer of the Wicked](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSlayer%5D+%5Bof%5D+%5Bthe%5D+%5BWicked%5D) 2 [Urgent Exorcism](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUrgent%5D+%5BExorcism%5D) 
-
-##### Red (15)
-
-4 [Hellrider](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHellrider%5D) 4 [Brimstone Volley](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrimstone%5D+%5BVolley%5D) 3 [Devil's Play](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDevil%5D+%5BPlay%5D) 4 [Geistflame](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGeistflame%5D) 
-
-##### Colorless (24)
-
-4 [Clifftop Retreat](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BClifftop%5D+%5BRetreat%5D) 8 [Mountain](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 12 [Plains](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 
-
-75 Cards 
-
-##### 1 (18)
-
-4 [Champion of the Parish](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChampion%5D+%5Bof%5D+%5Bthe%5D+%5BParish%5D) 4 [Doomed Traveler](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDoomed%5D+%5BTraveler%5D) 3 [Devil's Play](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDevil%5D+%5BPlay%5D) 4 [Geistflame](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGeistflame%5D) 3 [Purify the Grave](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPurify%5D+%5Bthe%5D+%5BGrave%5D) 
-
-##### 2 (13)
-
-4 [Elite Inquisitor](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElite%5D+%5BInquisitor%5D) 3 [Thalia, Guardian of Thraben](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThalia,%5D+%5BGuardian%5D+%5Bof%5D+%5BThraben%5D) 4 [Gather the Townsfolk](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGather%5D+%5Bthe%5D+%5BTownsfolk%5D) 2 [Urgent Exorcism](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUrgent%5D+%5BExorcism%5D) 
-
-##### 3 (12)
-
-4 [Fiend Hunter](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFiend%5D+%5BHunter%5D) 4 [Brimstone Volley](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrimstone%5D+%5BVolley%5D) 4 [Midnight Haunting](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMidnight%5D+%5BHaunting%5D) 
-
-##### 4 (8)
-
-4 [Hellrider](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHellrider%5D) 4 [Slayer of the Wicked](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSlayer%5D+%5Bof%5D+%5Bthe%5D+%5BWicked%5D) 
-
-51 Cards 
-
-##### Common (38)
-
-8 [Mountain](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 12 [Plains](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 4 [Doomed Traveler](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDoomed%5D+%5BTraveler%5D) 4 [Brimstone Volley](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrimstone%5D+%5BVolley%5D) 4 [Gather the Townsfolk](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGather%5D+%5Bthe%5D+%5BTownsfolk%5D) 4 [Geistflame](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGeistflame%5D) 2 [Urgent Exorcism](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUrgent%5D+%5BExorcism%5D) 
-
-##### Uncommon (15)
-
-4 [Fiend Hunter](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFiend%5D+%5BHunter%5D) 4 [Midnight Haunting](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMidnight%5D+%5BHaunting%5D) 3 [Purify the Grave](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPurify%5D+%5Bthe%5D+%5BGrave%5D) 4 [Slayer of the Wicked](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSlayer%5D+%5Bof%5D+%5Bthe%5D+%5BWicked%5D) 
-
-##### Rare (22)
-
-4 [Clifftop Retreat](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BClifftop%5D+%5BRetreat%5D) 4 [Champion of the Parish](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChampion%5D+%5Bof%5D+%5Bthe%5D+%5BParish%5D) 4 [Elite Inquisitor](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElite%5D+%5BInquisitor%5D) 4 [Hellrider](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHellrider%5D) 3 [Thalia, Guardian of Thraben](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThalia,%5D+%5BGuardian%5D+%5Bof%5D+%5BThraben%5D) 3 [Devil's Play](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDevil%5D+%5BPlay%5D) 
-
-75 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Clifftop+Retreat)
-
-[Deal Another Hand](https://web.archive.org/web/20120416000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Plains)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Plains)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Plains)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Plains)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Thalia%2C+Guardian+of+Thraben)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-
-a:17:{i:0;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Clifftop Retreat";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";}i:1;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Mountain";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"8";}i:2;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Plains";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"12";}i:3;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:22:"Champion of the Parish";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:4;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Doomed Traveler";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:5;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Elite Inquisitor";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:6;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Fiend Hunter";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";}i:7;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Hellrider";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:8;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:27:"Thalia, Guardian of Thraben";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";}i:9;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Brimstone Volley";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";}i:10;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Devil's Play";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"3";}i:11;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Gather the Townsfolk";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";}i:12;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Midnight Haunting";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";}i:13;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Geistflame";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";i:0;}i:14;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Purify the Grave";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";i:0;}i:15;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Slayer of the Wicked";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";i:0;}i:16;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Urgent Exorcism";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";i:0;}} 
-
-#### n1nja\_k1ller (4-0)
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (21)
-
-4 [Champion of the Parish](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChampion%5D+%5Bof%5D+%5Bthe%5D+%5BParish%5D) 4 [Cloistered Youth](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCloistered%5D+%5BYouth%5D) 4 [Doomed Traveler](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDoomed%5D+%5BTraveler%5D) 3 [Fiend Hunter](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFiend%5D+%5BHunter%5D) 2 [Geist-Honored Monk](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGeist-Honored%5D+%5BMonk%5D) 4 [Hellrider](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHellrider%5D) 
-
-##### Sorcery (7)
-
-3 [Devil's Play](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDevil%5D+%5BPlay%5D) 4 [Gather the Townsfolk](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGather%5D+%5Bthe%5D+%5BTownsfolk%5D) 
-
-##### Instant (8)
-
-4 [Brimstone Volley](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrimstone%5D+%5BVolley%5D) 4 [Midnight Haunting](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMidnight%5D+%5BHaunting%5D) 
-
-##### Land (24)
-
-4 [Clifftop Retreat](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BClifftop%5D+%5BRetreat%5D) 8 [Mountain](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 12 [Plains](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 
-
-60 Cards 
-
-##### Sideboard (15)
-
-1 [Fiend Hunter](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFiend%5D+%5BHunter%5D) 3 [Elite Inquisitor](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElite%5D+%5BInquisitor%5D) 4 [Geistflame](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGeistflame%5D) 2 [Purify the Grave](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPurify%5D+%5Bthe%5D+%5BGrave%5D) 2 [Silverchase Fox](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSilverchase%5D+%5BFox%5D) 3 [Slayer of the Wicked](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSlayer%5D+%5Bof%5D+%5Bthe%5D+%5BWicked%5D) 
-
-##### White (36)
-
-4 [Champion of the Parish](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChampion%5D+%5Bof%5D+%5Bthe%5D+%5BParish%5D) 4 [Cloistered Youth](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCloistered%5D+%5BYouth%5D) 4 [Doomed Traveler](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDoomed%5D+%5BTraveler%5D) 4 [Fiend Hunter](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFiend%5D+%5BHunter%5D) 2 [Geist-Honored Monk](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGeist-Honored%5D+%5BMonk%5D) 4 [Gather the Townsfolk](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGather%5D+%5Bthe%5D+%5BTownsfolk%5D) 4 [Midnight Haunting](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMidnight%5D+%5BHaunting%5D) 3 [Elite Inquisitor](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElite%5D+%5BInquisitor%5D) 2 [Purify the Grave](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPurify%5D+%5Bthe%5D+%5BGrave%5D) 2 [Silverchase Fox](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSilverchase%5D+%5BFox%5D) 3 [Slayer of the Wicked](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSlayer%5D+%5Bof%5D+%5Bthe%5D+%5BWicked%5D) 
-
-##### Red (15)
-
-4 [Hellrider](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHellrider%5D) 4 [Brimstone Volley](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrimstone%5D+%5BVolley%5D) 3 [Devil's Play](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDevil%5D+%5BPlay%5D) 4 [Geistflame](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGeistflame%5D) 
-
-##### Colorless (24)
-
-4 [Clifftop Retreat](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BClifftop%5D+%5BRetreat%5D) 8 [Mountain](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 12 [Plains](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 
-
-75 Cards 
-
-##### 1 (17)
-
-4 [Champion of the Parish](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChampion%5D+%5Bof%5D+%5Bthe%5D+%5BParish%5D) 4 [Doomed Traveler](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDoomed%5D+%5BTraveler%5D) 3 [Devil's Play](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDevil%5D+%5BPlay%5D) 4 [Geistflame](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGeistflame%5D) 2 [Purify the Grave](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPurify%5D+%5Bthe%5D+%5BGrave%5D) 
-
-##### 2 (13)
-
-4 [Cloistered Youth](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCloistered%5D+%5BYouth%5D) 4 [Gather the Townsfolk](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGather%5D+%5Bthe%5D+%5BTownsfolk%5D) 3 [Elite Inquisitor](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElite%5D+%5BInquisitor%5D) 2 [Silverchase Fox](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSilverchase%5D+%5BFox%5D) 
-
-##### 3 (12)
-
-4 [Fiend Hunter](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFiend%5D+%5BHunter%5D) 4 [Brimstone Volley](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrimstone%5D+%5BVolley%5D) 4 [Midnight Haunting](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMidnight%5D+%5BHaunting%5D) 
-
-##### 4 (7)
-
-4 [Hellrider](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHellrider%5D) 3 [Slayer of the Wicked](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSlayer%5D+%5Bof%5D+%5Bthe%5D+%5BWicked%5D) 
-
-##### 5 (2)
-
-2 [Geist-Honored Monk](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGeist-Honored%5D+%5BMonk%5D) 
-
-51 Cards 
-
-##### Common (38)
-
-8 [Mountain](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 12 [Plains](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 4 [Doomed Traveler](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDoomed%5D+%5BTraveler%5D) 4 [Brimstone Volley](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrimstone%5D+%5BVolley%5D) 4 [Gather the Townsfolk](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGather%5D+%5Bthe%5D+%5BTownsfolk%5D) 4 [Geistflame](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGeistflame%5D) 2 [Silverchase Fox](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSilverchase%5D+%5BFox%5D) 
-
-##### Uncommon (17)
-
-4 [Cloistered Youth](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCloistered%5D+%5BYouth%5D) 4 [Fiend Hunter](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFiend%5D+%5BHunter%5D) 4 [Midnight Haunting](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMidnight%5D+%5BHaunting%5D) 2 [Purify the Grave](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPurify%5D+%5Bthe%5D+%5BGrave%5D) 3 [Slayer of the Wicked](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSlayer%5D+%5Bof%5D+%5Bthe%5D+%5BWicked%5D) 
-
-##### Rare (20)
-
-4 [Clifftop Retreat](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BClifftop%5D+%5BRetreat%5D) 4 [Champion of the Parish](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChampion%5D+%5Bof%5D+%5Bthe%5D+%5BParish%5D) 2 [Geist-Honored Monk](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGeist-Honored%5D+%5BMonk%5D) 4 [Hellrider](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHellrider%5D) 3 [Devil's Play](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDevil%5D+%5BPlay%5D) 3 [Elite Inquisitor](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElite%5D+%5BInquisitor%5D) 
-
-75 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Clifftop+Retreat)
-
-[Deal Another Hand](https://web.archive.org/web/20120416000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Gather+the+Townsfolk)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Cloistered+Youth)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Gather+the+Townsfolk)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Devil%27s+Play)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Plains)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Midnight+Haunting)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Devil%27s+Play)
-
-a:18:{i:0;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Clifftop Retreat";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";}i:1;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Mountain";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"8";}i:2;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Plains";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"12";}i:3;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:22:"Champion of the Parish";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:4;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Cloistered Youth";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:5;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Doomed Traveler";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:6;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Fiend Hunter";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";}i:7;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Geist-Honored Monk";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";}i:8;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Hellrider";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:9;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Brimstone Volley";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";}i:10;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Devil's Play";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"3";}i:11;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Gather the Townsfolk";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";}i:12;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Midnight Haunting";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";}i:13;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Elite Inquisitor";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";i:0;}i:14;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Geistflame";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";i:0;}i:15;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Purify the Grave";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";i:0;}i:16;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Silverchase Fox";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";i:0;}i:17;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Slayer of the Wicked";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";i:0;}} 
-
-#### Morandicebl (4-0)
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (25)
-
-4 [Armored Skaab](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArmored%5D+%5BSkaab%5D) 4 [Avacyn's Pilgrim](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAvacyn%5D+%5BPilgrim%5D) 4 [Boneyard Wurm](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBoneyard%5D+%5BWurm%5D) 4 [Deranged Assistant](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeranged%5D+%5BAssistant%5D) 4 [Ghoultree](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGhoultree%5D) 2 [Kessig Cagebreakers](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKessig%5D+%5BCagebreakers%5D) 1 [Skaab Ruinator](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkaab%5D+%5BRuinator%5D) 2 [Splinterfright](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSplinterfright%5D) 
-
-##### Sorcery (11)
-
-3 [Blasphemous Act](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlasphemous%5D+%5BAct%5D) 4 [Mulch](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMulch%5D) 4 [Tracker's Instincts](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTracker%5D+%5BInstincts%5D) 
-
-##### Instant (3)
-
-3 [Gnaw to the Bone](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGnaw%5D+%5Bto%5D+%5Bthe%5D+%5BBone%5D) 
-
-##### Land (22)
-
-7 [Forest](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 4 [Hinterland Harbor](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHinterland%5D+%5BHarbor%5D) 2 [Island](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 2 [Kessig Wolf Run](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKessig%5D+%5BWolf%5D+%5BRun%5D) 1 [Mountain](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 2 [Shimmering Grotto](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShimmering%5D+%5BGrotto%5D) 4 [Sulfur Falls](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSulfur%5D+%5BFalls%5D) 
-
-61 Cards 
-
-##### Sideboard (15)
-
-1 [Splinterfright](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSplinterfright%5D) 1 [Blasphemous Act](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlasphemous%5D+%5BAct%5D) 2 [Ambush Viper](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAmbush%5D+%5BViper%5D) 2 [Brimstone Volley](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrimstone%5D+%5BVolley%5D) 2 [Garruk Relentless](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGarruk%5D+%5BRelentless%5D) 2 [Naturalize](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNaturalize%5D) 3 [Ranger's Guile](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRanger%5D+%5BGuile%5D) 2 [Undead Alchemist](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUndead%5D+%5BAlchemist%5D) 
-
-##### Blue (11)
-
-4 [Armored Skaab](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArmored%5D+%5BSkaab%5D) 4 [Deranged Assistant](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeranged%5D+%5BAssistant%5D) 1 [Skaab Ruinator](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkaab%5D+%5BRuinator%5D) 2 [Undead Alchemist](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUndead%5D+%5BAlchemist%5D) 
-
-##### Red (6)
-
-4 [Blasphemous Act](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlasphemous%5D+%5BAct%5D) 2 [Brimstone Volley](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrimstone%5D+%5BVolley%5D) 
-
-##### Green (37)
-
-4 [Avacyn's Pilgrim](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAvacyn%5D+%5BPilgrim%5D) 4 [Boneyard Wurm](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBoneyard%5D+%5BWurm%5D) 4 [Ghoultree](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGhoultree%5D) 2 [Kessig Cagebreakers](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKessig%5D+%5BCagebreakers%5D) 3 [Splinterfright](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSplinterfright%5D) 3 [Gnaw to the Bone](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGnaw%5D+%5Bto%5D+%5Bthe%5D+%5BBone%5D) 4 [Mulch](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMulch%5D) 4 [Tracker's Instincts](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTracker%5D+%5BInstincts%5D) 2 [Ambush Viper](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAmbush%5D+%5BViper%5D) 2 [Garruk Relentless](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGarruk%5D+%5BRelentless%5D) 2 [Naturalize](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNaturalize%5D) 3 [Ranger's Guile](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRanger%5D+%5BGuile%5D) 
-
-##### Colorless (22)
-
-7 [Forest](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 4 [Hinterland Harbor](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHinterland%5D+%5BHarbor%5D) 2 [Island](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 2 [Kessig Wolf Run](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKessig%5D+%5BWolf%5D+%5BRun%5D) 1 [Mountain](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 2 [Shimmering Grotto](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShimmering%5D+%5BGrotto%5D) 4 [Sulfur Falls](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSulfur%5D+%5BFalls%5D) 
-
-76 Cards 
-
-##### 1 (7)
-
-4 [Avacyn's Pilgrim](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAvacyn%5D+%5BPilgrim%5D) 3 [Ranger's Guile](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRanger%5D+%5BGuile%5D) 
-
-##### 2 (20)
-
-4 [Boneyard Wurm](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBoneyard%5D+%5BWurm%5D) 4 [Deranged Assistant](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeranged%5D+%5BAssistant%5D) 4 [Mulch](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMulch%5D) 4 [Tracker's Instincts](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTracker%5D+%5BInstincts%5D) 2 [Ambush Viper](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAmbush%5D+%5BViper%5D) 2 [Naturalize](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNaturalize%5D) 
-
-##### 3 (13)
-
-4 [Armored Skaab](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArmored%5D+%5BSkaab%5D) 1 [Skaab Ruinator](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkaab%5D+%5BRuinator%5D) 3 [Splinterfright](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSplinterfright%5D) 3 [Gnaw to the Bone](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGnaw%5D+%5Bto%5D+%5Bthe%5D+%5BBone%5D) 2 [Brimstone Volley](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrimstone%5D+%5BVolley%5D) 
-
-##### 4 (4)
-
-2 [Garruk Relentless](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGarruk%5D+%5BRelentless%5D) 2 [Undead Alchemist](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUndead%5D+%5BAlchemist%5D) 
-
-##### 5 (2)
-
-2 [Kessig Cagebreakers](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKessig%5D+%5BCagebreakers%5D) 
-
-##### 8 (4)
-
-4 [Ghoultree](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGhoultree%5D) 
-
-##### 9 (4)
-
-4 [Blasphemous Act](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlasphemous%5D+%5BAct%5D) 
-
-54 Cards 
-
-##### Common (40)
-
-7 [Forest](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 2 [Island](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 1 [Mountain](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 2 [Shimmering Grotto](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShimmering%5D+%5BGrotto%5D) 4 [Armored Skaab](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArmored%5D+%5BSkaab%5D) 4 [Avacyn's Pilgrim](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAvacyn%5D+%5BPilgrim%5D) 4 [Deranged Assistant](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeranged%5D+%5BAssistant%5D) 3 [Gnaw to the Bone](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGnaw%5D+%5Bto%5D+%5Bthe%5D+%5BBone%5D) 4 [Mulch](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMulch%5D) 2 [Ambush Viper](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAmbush%5D+%5BViper%5D) 2 [Brimstone Volley](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrimstone%5D+%5BVolley%5D) 2 [Naturalize](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNaturalize%5D) 3 [Ranger's Guile](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRanger%5D+%5BGuile%5D) 
-
-##### Uncommon (8)
-
-4 [Boneyard Wurm](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBoneyard%5D+%5BWurm%5D) 4 [Tracker's Instincts](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTracker%5D+%5BInstincts%5D) 
-
-##### Rare (25)
-
-4 [Hinterland Harbor](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHinterland%5D+%5BHarbor%5D) 2 [Kessig Wolf Run](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKessig%5D+%5BWolf%5D+%5BRun%5D) 4 [Sulfur Falls](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSulfur%5D+%5BFalls%5D) 4 [Ghoultree](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGhoultree%5D) 2 [Kessig Cagebreakers](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKessig%5D+%5BCagebreakers%5D) 3 [Splinterfright](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSplinterfright%5D) 4 [Blasphemous Act](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlasphemous%5D+%5BAct%5D) 2 [Undead Alchemist](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUndead%5D+%5BAlchemist%5D) 
-
-##### Mythic (3)
-
-1 [Skaab Ruinator](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkaab%5D+%5BRuinator%5D) 2 [Garruk Relentless](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGarruk%5D+%5BRelentless%5D) 
-
-76 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-
-[Deal Another Hand](https://web.archive.org/web/20120416000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mulch)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Deranged+Assistant)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mulch)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Skaab+Ruinator)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Kessig+Wolf+Run)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Deranged+Assistant)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Kessig+Wolf+Run)
-
-a:25:{i:0;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Forest";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"7";}i:1;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Hinterland Harbor";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";}i:2;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Island";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"2";}i:3;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Kessig Wolf Run";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"2";}i:4;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Mountain";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";}i:5;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Shimmering Grotto";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"2";}i:6;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Sulfur Falls";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";}i:7;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Armored Skaab";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:8;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Avacyn's Pilgrim";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:9;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Boneyard Wurm";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:10;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Deranged Assistant";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:11;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Ghoultree";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:12;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Kessig Cagebreakers";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";}i:13;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Skaab Ruinator";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:14;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Splinterfright";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";}i:15;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Blasphemous Act";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"3";}i:16;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Gnaw to the Bone";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"3";}i:17;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:5:"Mulch";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";}i:18;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Tracker's Instincts";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";}i:19;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Ambush Viper";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";i:0;}i:20;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Brimstone Volley";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";i:0;}i:21;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Garruk Relentless";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:12:"planeswalker";s:10:"deck\_count";i:0;}i:22;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Naturalize";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";i:0;}i:23;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Ranger's Guile";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";i:0;}i:24;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Undead Alchemist";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";i:0;}} 
-
-#### Strategized (3-1)
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Planeswalker (4)
-
-4 [Garruk Relentless](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGarruk%5D+%5BRelentless%5D) 
-
-##### Creature (26)
-
-4 [Dawntreader Elk](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDawntreader%5D+%5BElk%5D) 4 [Daybreak Ranger](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDaybreak%5D+%5BRanger%5D) 2 [Flayer of the Hatebound](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlayer%5D+%5Bof%5D+%5Bthe%5D+%5BHatebound%5D) 4 [Huntmaster of the Fells](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHuntmaster%5D+%5Bof%5D+%5Bthe%5D+%5BFells%5D) 4 [Predator Ooze](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPredator%5D+%5BOoze%5D) 4 [Strangleroot Geist](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStrangleroot%5D+%5BGeist%5D) 4 [Vorapede](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVorapede%5D) 
-
-##### Sorcery (4)
-
-2 [Blasphemous Act](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlasphemous%5D+%5BAct%5D) 2 [Devil's Play](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDevil%5D+%5BPlay%5D) 
-
-##### Land (26)
-
-4 [Evolving Wilds](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEvolving%5D+%5BWilds%5D) 15 [Forest](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 2 [Kessig Wolf Run](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKessig%5D+%5BWolf%5D+%5BRun%5D) 5 [Mountain](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 
-
-60 Cards 
-
-##### Sideboard (15)
-
-2 [Blasphemous Act](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlasphemous%5D+%5BAct%5D) 2 [Devil's Play](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDevil%5D+%5BPlay%5D) 2 [Heretic's Punishment](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHeretic%5D+%5BPunishment%5D) 1 [Island](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 2 [Rolling Temblor](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRolling%5D+%5BTemblor%5D) 2 [Tree of Redemption](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTree%5D+%5Bof%5D+%5BRedemption%5D) 4 [Undead Alchemist](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUndead%5D+%5BAlchemist%5D) 
-
-##### Blue (4)
-
-4 [Undead Alchemist](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUndead%5D+%5BAlchemist%5D) 
-
-##### Red (14)
-
-2 [Flayer of the Hatebound](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlayer%5D+%5Bof%5D+%5Bthe%5D+%5BHatebound%5D) 4 [Blasphemous Act](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlasphemous%5D+%5BAct%5D) 4 [Devil's Play](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDevil%5D+%5BPlay%5D) 2 [Heretic's Punishment](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHeretic%5D+%5BPunishment%5D) 2 [Rolling Temblor](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRolling%5D+%5BTemblor%5D) 
-
-##### Green (26)
-
-4 [Dawntreader Elk](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDawntreader%5D+%5BElk%5D) 4 [Daybreak Ranger](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDaybreak%5D+%5BRanger%5D) 4 [Predator Ooze](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPredator%5D+%5BOoze%5D) 4 [Strangleroot Geist](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStrangleroot%5D+%5BGeist%5D) 4 [Vorapede](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVorapede%5D) 4 [Garruk Relentless](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGarruk%5D+%5BRelentless%5D) 2 [Tree of Redemption](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTree%5D+%5Bof%5D+%5BRedemption%5D) 
-
-##### Multi colored (4)
-
-4 [Huntmaster of the Fells](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHuntmaster%5D+%5Bof%5D+%5Bthe%5D+%5BFells%5D) 
-
-##### Colorless (27)
-
-4 [Evolving Wilds](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEvolving%5D+%5BWilds%5D) 15 [Forest](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 2 [Kessig Wolf Run](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKessig%5D+%5BWolf%5D+%5BRun%5D) 5 [Mountain](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 1 [Island](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 
-
-75 Cards 
-
-##### 1 (4)
-
-4 [Devil's Play](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDevil%5D+%5BPlay%5D) 
-
-##### 2 (8)
-
-4 [Dawntreader Elk](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDawntreader%5D+%5BElk%5D) 4 [Strangleroot Geist](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStrangleroot%5D+%5BGeist%5D) 
-
-##### 3 (10)
-
-4 [Daybreak Ranger](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDaybreak%5D+%5BRanger%5D) 4 [Predator Ooze](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPredator%5D+%5BOoze%5D) 2 [Rolling Temblor](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRolling%5D+%5BTemblor%5D) 
-
-##### 4 (14)
-
-4 [Huntmaster of the Fells](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHuntmaster%5D+%5Bof%5D+%5Bthe%5D+%5BFells%5D) 4 [Garruk Relentless](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGarruk%5D+%5BRelentless%5D) 2 [Tree of Redemption](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTree%5D+%5Bof%5D+%5BRedemption%5D) 4 [Undead Alchemist](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUndead%5D+%5BAlchemist%5D) 
-
-##### 5 (6)
-
-4 [Vorapede](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVorapede%5D) 2 [Heretic's Punishment](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHeretic%5D+%5BPunishment%5D) 
-
-##### 6 (2)
-
-2 [Flayer of the Hatebound](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlayer%5D+%5Bof%5D+%5Bthe%5D+%5BHatebound%5D) 
-
-##### 9 (4)
-
-4 [Blasphemous Act](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlasphemous%5D+%5BAct%5D) 
-
-48 Cards 
-
-##### Common (29)
-
-4 [Evolving Wilds](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEvolving%5D+%5BWilds%5D) 15 [Forest](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 5 [Mountain](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 4 [Dawntreader Elk](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDawntreader%5D+%5BElk%5D) 1 [Island](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 
-
-##### Uncommon (6)
-
-4 [Strangleroot Geist](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStrangleroot%5D+%5BGeist%5D) 2 [Rolling Temblor](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRolling%5D+%5BTemblor%5D) 
-
-##### Rare (26)
-
-2 [Kessig Wolf Run](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKessig%5D+%5BWolf%5D+%5BRun%5D) 4 [Daybreak Ranger](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDaybreak%5D+%5BRanger%5D) 2 [Flayer of the Hatebound](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlayer%5D+%5Bof%5D+%5Bthe%5D+%5BHatebound%5D) 4 [Predator Ooze](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPredator%5D+%5BOoze%5D) 4 [Blasphemous Act](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlasphemous%5D+%5BAct%5D) 4 [Devil's Play](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDevil%5D+%5BPlay%5D) 2 [Heretic's Punishment](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHeretic%5D+%5BPunishment%5D) 4 [Undead Alchemist](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUndead%5D+%5BAlchemist%5D) 
-
-##### Mythic (14)
-
-4 [Huntmaster of the Fells](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHuntmaster%5D+%5Bof%5D+%5Bthe%5D+%5BFells%5D) 4 [Vorapede](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVorapede%5D) 4 [Garruk Relentless](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGarruk%5D+%5BRelentless%5D) 2 [Tree of Redemption](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTree%5D+%5Bof%5D+%5BRedemption%5D) 
-
-75 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Evolving+Wilds)
-
-[Deal Another Hand](https://web.archive.org/web/20120416000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Vorapede)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Vorapede)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Dawntreader+Elk)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Flayer+of+the+Hatebound)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Huntmaster+of+the+Fells)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Blasphemous+Act)
-
-a:19:{i:0;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Evolving Wilds";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";}i:1;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Forest";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"15";}i:2;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Kessig Wolf Run";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"2";}i:3;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Mountain";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"5";}i:4;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Dawntreader Elk";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:5;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Daybreak Ranger";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:6;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:23:"Flayer of the Hatebound";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";}i:7;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:23:"Huntmaster of the Fells";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:8;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Predator Ooze";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:9;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Strangleroot Geist";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:10;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Vorapede";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:11;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Blasphemous Act";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"2";}i:12;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Devil's Play";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"2";}i:13;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Garruk Relentless";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:12:"planeswalker";s:10:"deck\_count";s:1:"4";}i:14;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Heretic's Punishment";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:11:"enchantment";s:10:"deck\_count";i:0;}i:15;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Island";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";i:0;}i:16;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Rolling Temblor";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";i:0;}i:17;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Tree of Redemption";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";i:0;}i:18;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Undead Alchemist";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";i:0;}} 
-
-#### ticki (3-1)
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (21)
-
-4 [Champion of the Parish](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChampion%5D+%5Bof%5D+%5Bthe%5D+%5BParish%5D) 4 [Cloistered Youth](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCloistered%5D+%5BYouth%5D) 4 [Doomed Traveler](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDoomed%5D+%5BTraveler%5D) 2 [Fiend Hunter](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFiend%5D+%5BHunter%5D) 4 [Hellrider](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHellrider%5D) 3 [Thalia, Guardian of Thraben](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThalia,%5D+%5BGuardian%5D+%5Bof%5D+%5BThraben%5D) 
-
-##### Sorcery (7)
-
-3 [Devil's Play](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDevil%5D+%5BPlay%5D) 4 [Gather the Townsfolk](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGather%5D+%5Bthe%5D+%5BTownsfolk%5D) 
-
-##### Instant (8)
-
-4 [Brimstone Volley](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrimstone%5D+%5BVolley%5D) 4 [Midnight Haunting](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMidnight%5D+%5BHaunting%5D) 
-
-##### Land (24)
-
-4 [Clifftop Retreat](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BClifftop%5D+%5BRetreat%5D) 8 [Mountain](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 12 [Plains](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 
-
-60 Cards 
-
-##### Sideboard (15)
-
-2 [Fiend Hunter](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFiend%5D+%5BHunter%5D) 3 [Geistflame](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGeistflame%5D) 2 [Purify the Grave](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPurify%5D+%5Bthe%5D+%5BGrave%5D) 4 [Slayer of the Wicked](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSlayer%5D+%5Bof%5D+%5Bthe%5D+%5BWicked%5D) 2 [Thraben Heretic](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThraben%5D+%5BHeretic%5D) 2 [Urgent Exorcism](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUrgent%5D+%5BExorcism%5D) 
-
-##### White (37)
-
-4 [Champion of the Parish](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChampion%5D+%5Bof%5D+%5Bthe%5D+%5BParish%5D) 4 [Cloistered Youth](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCloistered%5D+%5BYouth%5D) 4 [Doomed Traveler](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDoomed%5D+%5BTraveler%5D) 4 [Fiend Hunter](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFiend%5D+%5BHunter%5D) 3 [Thalia, Guardian of Thraben](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThalia,%5D+%5BGuardian%5D+%5Bof%5D+%5BThraben%5D) 4 [Gather the Townsfolk](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGather%5D+%5Bthe%5D+%5BTownsfolk%5D) 4 [Midnight Haunting](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMidnight%5D+%5BHaunting%5D) 2 [Purify the Grave](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPurify%5D+%5Bthe%5D+%5BGrave%5D) 4 [Slayer of the Wicked](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSlayer%5D+%5Bof%5D+%5Bthe%5D+%5BWicked%5D) 2 [Thraben Heretic](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThraben%5D+%5BHeretic%5D) 2 [Urgent Exorcism](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUrgent%5D+%5BExorcism%5D) 
-
-##### Red (14)
-
-4 [Hellrider](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHellrider%5D) 4 [Brimstone Volley](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrimstone%5D+%5BVolley%5D) 3 [Devil's Play](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDevil%5D+%5BPlay%5D) 3 [Geistflame](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGeistflame%5D) 
-
-##### Colorless (24)
-
-4 [Clifftop Retreat](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BClifftop%5D+%5BRetreat%5D) 8 [Mountain](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 12 [Plains](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 
-
-75 Cards 
-
-##### 1 (16)
-
-4 [Champion of the Parish](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChampion%5D+%5Bof%5D+%5Bthe%5D+%5BParish%5D) 4 [Doomed Traveler](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDoomed%5D+%5BTraveler%5D) 3 [Devil's Play](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDevil%5D+%5BPlay%5D) 3 [Geistflame](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGeistflame%5D) 2 [Purify the Grave](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPurify%5D+%5Bthe%5D+%5BGrave%5D) 
-
-##### 2 (15)
-
-4 [Cloistered Youth](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCloistered%5D+%5BYouth%5D) 3 [Thalia, Guardian of Thraben](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThalia,%5D+%5BGuardian%5D+%5Bof%5D+%5BThraben%5D) 4 [Gather the Townsfolk](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGather%5D+%5Bthe%5D+%5BTownsfolk%5D) 2 [Thraben Heretic](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThraben%5D+%5BHeretic%5D) 2 [Urgent Exorcism](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUrgent%5D+%5BExorcism%5D) 
-
-##### 3 (12)
-
-4 [Fiend Hunter](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFiend%5D+%5BHunter%5D) 4 [Brimstone Volley](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrimstone%5D+%5BVolley%5D) 4 [Midnight Haunting](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMidnight%5D+%5BHaunting%5D) 
-
-##### 4 (8)
-
-4 [Hellrider](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHellrider%5D) 4 [Slayer of the Wicked](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSlayer%5D+%5Bof%5D+%5Bthe%5D+%5BWicked%5D) 
-
-51 Cards 
-
-##### Common (37)
-
-8 [Mountain](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 12 [Plains](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 4 [Doomed Traveler](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDoomed%5D+%5BTraveler%5D) 4 [Brimstone Volley](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrimstone%5D+%5BVolley%5D) 4 [Gather the Townsfolk](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGather%5D+%5Bthe%5D+%5BTownsfolk%5D) 3 [Geistflame](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGeistflame%5D) 2 [Urgent Exorcism](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUrgent%5D+%5BExorcism%5D) 
-
-##### Uncommon (20)
-
-4 [Cloistered Youth](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCloistered%5D+%5BYouth%5D) 4 [Fiend Hunter](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFiend%5D+%5BHunter%5D) 4 [Midnight Haunting](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMidnight%5D+%5BHaunting%5D) 2 [Purify the Grave](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPurify%5D+%5Bthe%5D+%5BGrave%5D) 4 [Slayer of the Wicked](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSlayer%5D+%5Bof%5D+%5Bthe%5D+%5BWicked%5D) 2 [Thraben Heretic](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThraben%5D+%5BHeretic%5D) 
-
-##### Rare (18)
-
-4 [Clifftop Retreat](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BClifftop%5D+%5BRetreat%5D) 4 [Champion of the Parish](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChampion%5D+%5Bof%5D+%5Bthe%5D+%5BParish%5D) 4 [Hellrider](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHellrider%5D) 3 [Thalia, Guardian of Thraben](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThalia,%5D+%5BGuardian%5D+%5Bof%5D+%5BThraben%5D) 3 [Devil's Play](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDevil%5D+%5BPlay%5D) 
-
-75 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Clifftop+Retreat)
-
-[Deal Another Hand](https://web.archive.org/web/20120416000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Cloistered+Youth)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Thalia%2C+Guardian+of+Thraben)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Midnight+Haunting)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Gather+the+Townsfolk)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Plains)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Plains)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Midnight+Haunting)
-
-a:18:{i:0;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Clifftop Retreat";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";}i:1;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Mountain";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"8";}i:2;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Plains";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"12";}i:3;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:22:"Champion of the Parish";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:4;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Cloistered Youth";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:5;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Doomed Traveler";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:6;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Fiend Hunter";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";}i:7;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Hellrider";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:8;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:27:"Thalia, Guardian of Thraben";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";}i:9;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Brimstone Volley";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";}i:10;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Devil's Play";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"3";}i:11;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Gather the Townsfolk";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";}i:12;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Midnight Haunting";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";}i:13;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Geistflame";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";i:0;}i:14;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Purify the Grave";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";i:0;}i:15;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Slayer of the Wicked";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";i:0;}i:16;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Thraben Heretic";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";i:0;}i:17;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Urgent Exorcism";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";i:0;}} 
-
-#### Ansonmoon (3-1)
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Planeswalker (4)
-
-4 [Garruk Relentless](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGarruk%5D+%5BRelentless%5D) 
-
-##### Creature (6)
-
-4 [Huntmaster of the Fells](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHuntmaster%5D+%5Bof%5D+%5Bthe%5D+%5BFells%5D) 2 [Olivia Voldaren](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOlivia%5D+%5BVoldaren%5D) 
-
-##### Sorcery (9)
-
-4 [Faithless Looting](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFaithless%5D+%5BLooting%5D) 3 [Rolling Temblor](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRolling%5D+%5BTemblor%5D) 2 [Sever the Bloodline](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSever%5D+%5Bthe%5D+%5BBloodline%5D) 
-
-##### Instant (10)
-
-4 [Brimstone Volley](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrimstone%5D+%5BVolley%5D) 4 [Geistflame](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGeistflame%5D) 2 [Tragic Slip](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTragic%5D+%5BSlip%5D) 
-
-##### Artifact (2)
-
-2 [Witchbane Orb](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWitchbane%5D+%5BOrb%5D) 
-
-##### Enchantment (3)
-
-3 [Curse of Death's Hold](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCurse%5D+%5Bof%5D+%5BDeath%5D+%5BHold%5D) 
-
-##### Land (26)
-
-4 [Evolving Wilds](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEvolving%5D+%5BWilds%5D) 1 [Forest](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 9 [Mountain](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 2 [Shimmering Grotto](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShimmering%5D+%5BGrotto%5D) 6 [Swamp](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 4 [Woodland Cemetery](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWoodland%5D+%5BCemetery%5D) 
-
-60 Cards 
-
-##### Sideboard (15)
-
-2 [Sever the Bloodline](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSever%5D+%5Bthe%5D+%5BBloodline%5D) 2 [Daybreak Ranger](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDaybreak%5D+%5BRanger%5D) 3 [Devil's Play](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDevil%5D+%5BPlay%5D) 3 [Falkenrath Aristocrat](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFalkenrath%5D+%5BAristocrat%5D) 2 [Naturalize](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNaturalize%5D) 3 [Night Terrors](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNight%5D+%5BTerrors%5D) 
-
-##### Black (12)
-
-3 [Curse of Death's Hold](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCurse%5D+%5Bof%5D+%5BDeath%5D+%5BHold%5D) 4 [Sever the Bloodline](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSever%5D+%5Bthe%5D+%5BBloodline%5D) 2 [Tragic Slip](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTragic%5D+%5BSlip%5D) 3 [Night Terrors](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNight%5D+%5BTerrors%5D) 
-
-##### Red (18)
-
-4 [Brimstone Volley](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrimstone%5D+%5BVolley%5D) 4 [Faithless Looting](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFaithless%5D+%5BLooting%5D) 4 [Geistflame](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGeistflame%5D) 3 [Rolling Temblor](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRolling%5D+%5BTemblor%5D) 3 [Devil's Play](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDevil%5D+%5BPlay%5D) 
-
-##### Green (8)
-
-4 [Garruk Relentless](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGarruk%5D+%5BRelentless%5D) 2 [Daybreak Ranger](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDaybreak%5D+%5BRanger%5D) 2 [Naturalize](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNaturalize%5D) 
-
-##### Multi colored (9)
-
-4 [Huntmaster of the Fells](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHuntmaster%5D+%5Bof%5D+%5Bthe%5D+%5BFells%5D) 2 [Olivia Voldaren](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOlivia%5D+%5BVoldaren%5D) 3 [Falkenrath Aristocrat](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFalkenrath%5D+%5BAristocrat%5D) 
-
-##### Colorless (28)
-
-4 [Evolving Wilds](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEvolving%5D+%5BWilds%5D) 1 [Forest](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 9 [Mountain](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 2 [Shimmering Grotto](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShimmering%5D+%5BGrotto%5D) 6 [Swamp](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 4 [Woodland Cemetery](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWoodland%5D+%5BCemetery%5D) 2 [Witchbane Orb](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWitchbane%5D+%5BOrb%5D) 
-
-75 Cards 
-
-##### 1 (13)
-
-4 [Faithless Looting](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFaithless%5D+%5BLooting%5D) 4 [Geistflame](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGeistflame%5D) 2 [Tragic Slip](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTragic%5D+%5BSlip%5D) 3 [Devil's Play](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDevil%5D+%5BPlay%5D) 
-
-##### 2 (2)
-
-2 [Naturalize](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNaturalize%5D) 
-
-##### 3 (12)
-
-4 [Brimstone Volley](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrimstone%5D+%5BVolley%5D) 3 [Rolling Temblor](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRolling%5D+%5BTemblor%5D) 2 [Daybreak Ranger](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDaybreak%5D+%5BRanger%5D) 3 [Night Terrors](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNight%5D+%5BTerrors%5D) 
-
-##### 4 (19)
-
-4 [Huntmaster of the Fells](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHuntmaster%5D+%5Bof%5D+%5Bthe%5D+%5BFells%5D) 2 [Olivia Voldaren](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOlivia%5D+%5BVoldaren%5D) 4 [Garruk Relentless](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGarruk%5D+%5BRelentless%5D) 4 [Sever the Bloodline](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSever%5D+%5Bthe%5D+%5BBloodline%5D) 2 [Witchbane Orb](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWitchbane%5D+%5BOrb%5D) 3 [Falkenrath Aristocrat](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFalkenrath%5D+%5BAristocrat%5D) 
-
-##### 5 (3)
-
-3 [Curse of Death's Hold](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCurse%5D+%5Bof%5D+%5BDeath%5D+%5BHold%5D) 
-
-49 Cards 
-
-##### Common (41)
-
-4 [Evolving Wilds](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEvolving%5D+%5BWilds%5D) 1 [Forest](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 9 [Mountain](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 2 [Shimmering Grotto](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShimmering%5D+%5BGrotto%5D) 6 [Swamp](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 4 [Brimstone Volley](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrimstone%5D+%5BVolley%5D) 4 [Faithless Looting](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFaithless%5D+%5BLooting%5D) 4 [Geistflame](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGeistflame%5D) 2 [Tragic Slip](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTragic%5D+%5BSlip%5D) 2 [Naturalize](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNaturalize%5D) 3 [Night Terrors](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNight%5D+%5BTerrors%5D) 
-
-##### Uncommon (3)
-
-3 [Rolling Temblor](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRolling%5D+%5BTemblor%5D) 
-
-##### Rare (18)
-
-4 [Woodland Cemetery](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWoodland%5D+%5BCemetery%5D) 3 [Curse of Death's Hold](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCurse%5D+%5Bof%5D+%5BDeath%5D+%5BHold%5D) 4 [Sever the Bloodline](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSever%5D+%5Bthe%5D+%5BBloodline%5D) 2 [Witchbane Orb](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWitchbane%5D+%5BOrb%5D) 2 [Daybreak Ranger](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDaybreak%5D+%5BRanger%5D) 3 [Devil's Play](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDevil%5D+%5BPlay%5D) 
-
-##### Mythic (13)
-
-4 [Huntmaster of the Fells](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHuntmaster%5D+%5Bof%5D+%5Bthe%5D+%5BFells%5D) 2 [Olivia Voldaren](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOlivia%5D+%5BVoldaren%5D) 4 [Garruk Relentless](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGarruk%5D+%5BRelentless%5D) 3 [Falkenrath Aristocrat](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFalkenrath%5D+%5BAristocrat%5D) 
-
-75 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Evolving+Wilds)
-
-[Deal Another Hand](https://web.archive.org/web/20120416000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Shimmering+Grotto)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Woodland+Cemetery)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Woodland+Cemetery)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Brimstone+Volley)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-
-a:22:{i:0;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Evolving Wilds";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";}i:1;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Forest";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";}i:2;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Mountain";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"9";}i:3;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Shimmering Grotto";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"2";}i:4;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:5:"Swamp";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"6";}i:5;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Woodland Cemetery";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";}i:6;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:23:"Huntmaster of the Fells";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:7;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Olivia Voldaren";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";}i:8;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Brimstone Volley";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";}i:9;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:21:"Curse of Death's Hold";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"3";}i:10;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Faithless Looting";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";}i:11;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Garruk Relentless";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:12:"planeswalker";s:10:"deck\_count";s:1:"4";}i:12;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Geistflame";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";}i:13;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Rolling Temblor";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"3";}i:14;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Sever the Bloodline";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"2";}i:15;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Tragic Slip";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"2";}i:16;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Witchbane Orb";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"2";}i:17;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Daybreak Ranger";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";i:0;}i:18;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Devil's Play";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";i:0;}i:19;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:21:"Falkenrath Aristocrat";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";i:0;}i:20;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Naturalize";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";i:0;}i:21;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Night Terrors";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";i:0;}} 
-
-#### toshiki\_ogi (3-1)
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (24)
-
-4 [Champion of the Parish](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChampion%5D+%5Bof%5D+%5Bthe%5D+%5BParish%5D) 4 [Cloistered Youth](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCloistered%5D+%5BYouth%5D) 4 [Elite Inquisitor](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElite%5D+%5BInquisitor%5D) 4 [Fiend Hunter](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFiend%5D+%5BHunter%5D) 4 [Geist-Honored Monk](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGeist-Honored%5D+%5BMonk%5D) 4 [Hellrider](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHellrider%5D) 
-
-##### Sorcery (7)
-
-3 [Devil's Play](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDevil%5D+%5BPlay%5D) 4 [Gather the Townsfolk](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGather%5D+%5Bthe%5D+%5BTownsfolk%5D) 
-
-##### Instant (4)
-
-4 [Brimstone Volley](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrimstone%5D+%5BVolley%5D) 
-
-##### Land (25)
-
-4 [Clifftop Retreat](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BClifftop%5D+%5BRetreat%5D) 8 [Mountain](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 13 [Plains](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 
-
-60 Cards 
-
-##### Sideboard (15)
-
-1 [Plains](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 4 [Blasphemous Act](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlasphemous%5D+%5BAct%5D) 3 [Heretic's Punishment](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHeretic%5D+%5BPunishment%5D) 3 [Increasing Devotion](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIncreasing%5D+%5BDevotion%5D) 4 [Slayer of the Wicked](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSlayer%5D+%5Bof%5D+%5Bthe%5D+%5BWicked%5D) 
-
-##### White (31)
-
-4 [Champion of the Parish](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChampion%5D+%5Bof%5D+%5Bthe%5D+%5BParish%5D) 4 [Cloistered Youth](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCloistered%5D+%5BYouth%5D) 4 [Elite Inquisitor](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElite%5D+%5BInquisitor%5D) 4 [Fiend Hunter](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFiend%5D+%5BHunter%5D) 4 [Geist-Honored Monk](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGeist-Honored%5D+%5BMonk%5D) 4 [Gather the Townsfolk](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGather%5D+%5Bthe%5D+%5BTownsfolk%5D) 3 [Increasing Devotion](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIncreasing%5D+%5BDevotion%5D) 4 [Slayer of the Wicked](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSlayer%5D+%5Bof%5D+%5Bthe%5D+%5BWicked%5D) 
-
-##### Red (18)
-
-4 [Hellrider](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHellrider%5D) 4 [Brimstone Volley](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrimstone%5D+%5BVolley%5D) 3 [Devil's Play](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDevil%5D+%5BPlay%5D) 4 [Blasphemous Act](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlasphemous%5D+%5BAct%5D) 3 [Heretic's Punishment](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHeretic%5D+%5BPunishment%5D) 
-
-##### Colorless (26)
-
-4 [Clifftop Retreat](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BClifftop%5D+%5BRetreat%5D) 8 [Mountain](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 14 [Plains](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 
-
-75 Cards 
-
-##### 1 (7)
-
-4 [Champion of the Parish](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChampion%5D+%5Bof%5D+%5Bthe%5D+%5BParish%5D) 3 [Devil's Play](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDevil%5D+%5BPlay%5D) 
-
-##### 2 (12)
-
-4 [Cloistered Youth](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCloistered%5D+%5BYouth%5D) 4 [Elite Inquisitor](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElite%5D+%5BInquisitor%5D) 4 [Gather the Townsfolk](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGather%5D+%5Bthe%5D+%5BTownsfolk%5D) 
-
-##### 3 (8)
-
-4 [Fiend Hunter](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFiend%5D+%5BHunter%5D) 4 [Brimstone Volley](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrimstone%5D+%5BVolley%5D) 
-
-##### 4 (8)
-
-4 [Hellrider](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHellrider%5D) 4 [Slayer of the Wicked](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSlayer%5D+%5Bof%5D+%5Bthe%5D+%5BWicked%5D) 
-
-##### 5 (10)
-
-4 [Geist-Honored Monk](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGeist-Honored%5D+%5BMonk%5D) 3 [Heretic's Punishment](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHeretic%5D+%5BPunishment%5D) 3 [Increasing Devotion](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIncreasing%5D+%5BDevotion%5D) 
-
-##### 9 (4)
-
-4 [Blasphemous Act](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlasphemous%5D+%5BAct%5D) 
-
-49 Cards 
-
-##### Common (30)
-
-8 [Mountain](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 14 [Plains](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 4 [Brimstone Volley](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrimstone%5D+%5BVolley%5D) 4 [Gather the Townsfolk](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGather%5D+%5Bthe%5D+%5BTownsfolk%5D) 
-
-##### Uncommon (12)
-
-4 [Cloistered Youth](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCloistered%5D+%5BYouth%5D) 4 [Fiend Hunter](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFiend%5D+%5BHunter%5D) 4 [Slayer of the Wicked](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSlayer%5D+%5Bof%5D+%5Bthe%5D+%5BWicked%5D) 
-
-##### Rare (33)
-
-4 [Clifftop Retreat](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BClifftop%5D+%5BRetreat%5D) 4 [Champion of the Parish](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChampion%5D+%5Bof%5D+%5Bthe%5D+%5BParish%5D) 4 [Elite Inquisitor](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElite%5D+%5BInquisitor%5D) 4 [Geist-Honored Monk](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGeist-Honored%5D+%5BMonk%5D) 4 [Hellrider](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHellrider%5D) 3 [Devil's Play](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDevil%5D+%5BPlay%5D) 4 [Blasphemous Act](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlasphemous%5D+%5BAct%5D) 3 [Heretic's Punishment](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHeretic%5D+%5BPunishment%5D) 3 [Increasing Devotion](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIncreasing%5D+%5BDevotion%5D) 
-
-75 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Clifftop+Retreat)
-
-[Deal Another Hand](https://web.archive.org/web/20120416000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Plains)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Gather+the+Townsfolk)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Plains)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Devil%27s+Play)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Champion+of+the+Parish)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Plains)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Geist-Honored+Monk)
-
-a:16:{i:0;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Clifftop Retreat";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";}i:1;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Mountain";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"8";}i:2;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Plains";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"13";}i:3;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:22:"Champion of the Parish";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:4;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Cloistered Youth";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:5;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Elite Inquisitor";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:6;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Fiend Hunter";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:7;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Geist-Honored Monk";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:8;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Hellrider";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:9;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Brimstone Volley";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";}i:10;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Devil's Play";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"3";}i:11;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Gather the Townsfolk";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";}i:12;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Blasphemous Act";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";i:0;}i:13;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Heretic's Punishment";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:11:"enchantment";s:10:"deck\_count";i:0;}i:14;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Increasing Devotion";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";i:0;}i:15;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Slayer of the Wicked";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";i:0;}} 
-
-#### Knepps (3-1)
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (18)
-
-4 [Champion of the Parish](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChampion%5D+%5Bof%5D+%5Bthe%5D+%5BParish%5D) 4 [Doomed Traveler](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDoomed%5D+%5BTraveler%5D) 3 [Fiend Hunter](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFiend%5D+%5BHunter%5D) 3 [Geist-Honored Monk](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGeist-Honored%5D+%5BMonk%5D) 4 [Hellrider](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHellrider%5D) 
-
-##### Sorcery (8)
-
-4 [Devil's Play](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDevil%5D+%5BPlay%5D) 4 [Gather the Townsfolk](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGather%5D+%5Bthe%5D+%5BTownsfolk%5D) 
-
-##### Instant (10)
-
-4 [Brimstone Volley](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrimstone%5D+%5BVolley%5D) 4 [Midnight Haunting](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMidnight%5D+%5BHaunting%5D) 2 [Rally the Peasants](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRally%5D+%5Bthe%5D+%5BPeasants%5D) 
-
-##### Land (24)
-
-4 [Clifftop Retreat](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BClifftop%5D+%5BRetreat%5D) 8 [Mountain](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 12 [Plains](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 
-
-60 Cards 
-
-##### Sideboard (15)
-
-1 [Fiend Hunter](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFiend%5D+%5BHunter%5D) 4 [Elite Inquisitor](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElite%5D+%5BInquisitor%5D) 2 [Geistflame](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGeistflame%5D) 2 [Purify the Grave](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPurify%5D+%5Bthe%5D+%5BGrave%5D) 3 [Slayer of the Wicked](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSlayer%5D+%5Bof%5D+%5Bthe%5D+%5BWicked%5D) 3 [Witchbane Orb](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWitchbane%5D+%5BOrb%5D) 
-
-##### White (34)
-
-4 [Champion of the Parish](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChampion%5D+%5Bof%5D+%5Bthe%5D+%5BParish%5D) 4 [Doomed Traveler](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDoomed%5D+%5BTraveler%5D) 4 [Fiend Hunter](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFiend%5D+%5BHunter%5D) 3 [Geist-Honored Monk](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGeist-Honored%5D+%5BMonk%5D) 4 [Gather the Townsfolk](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGather%5D+%5Bthe%5D+%5BTownsfolk%5D) 4 [Midnight Haunting](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMidnight%5D+%5BHaunting%5D) 2 [Rally the Peasants](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRally%5D+%5Bthe%5D+%5BPeasants%5D) 4 [Elite Inquisitor](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElite%5D+%5BInquisitor%5D) 2 [Purify the Grave](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPurify%5D+%5Bthe%5D+%5BGrave%5D) 3 [Slayer of the Wicked](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSlayer%5D+%5Bof%5D+%5Bthe%5D+%5BWicked%5D) 
-
-##### Red (14)
-
-4 [Hellrider](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHellrider%5D) 4 [Brimstone Volley](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrimstone%5D+%5BVolley%5D) 4 [Devil's Play](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDevil%5D+%5BPlay%5D) 2 [Geistflame](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGeistflame%5D) 
-
-##### Colorless (27)
-
-4 [Clifftop Retreat](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BClifftop%5D+%5BRetreat%5D) 8 [Mountain](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 12 [Plains](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 3 [Witchbane Orb](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWitchbane%5D+%5BOrb%5D) 
-
-75 Cards 
-
-##### 1 (16)
-
-4 [Champion of the Parish](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChampion%5D+%5Bof%5D+%5Bthe%5D+%5BParish%5D) 4 [Doomed Traveler](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDoomed%5D+%5BTraveler%5D) 4 [Devil's Play](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDevil%5D+%5BPlay%5D) 2 [Geistflame](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGeistflame%5D) 2 [Purify the Grave](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPurify%5D+%5Bthe%5D+%5BGrave%5D) 
-
-##### 2 (8)
-
-4 [Gather the Townsfolk](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGather%5D+%5Bthe%5D+%5BTownsfolk%5D) 4 [Elite Inquisitor](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElite%5D+%5BInquisitor%5D) 
-
-##### 3 (14)
-
-4 [Fiend Hunter](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFiend%5D+%5BHunter%5D) 4 [Brimstone Volley](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrimstone%5D+%5BVolley%5D) 4 [Midnight Haunting](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMidnight%5D+%5BHaunting%5D) 2 [Rally the Peasants](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRally%5D+%5Bthe%5D+%5BPeasants%5D) 
-
-##### 4 (10)
-
-4 [Hellrider](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHellrider%5D) 3 [Slayer of the Wicked](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSlayer%5D+%5Bof%5D+%5Bthe%5D+%5BWicked%5D) 3 [Witchbane Orb](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWitchbane%5D+%5BOrb%5D) 
-
-##### 5 (3)
-
-3 [Geist-Honored Monk](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGeist-Honored%5D+%5BMonk%5D) 
-
-51 Cards 
-
-##### Common (34)
-
-8 [Mountain](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 12 [Plains](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 4 [Doomed Traveler](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDoomed%5D+%5BTraveler%5D) 4 [Brimstone Volley](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrimstone%5D+%5BVolley%5D) 4 [Gather the Townsfolk](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGather%5D+%5Bthe%5D+%5BTownsfolk%5D) 2 [Geistflame](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGeistflame%5D) 
-
-##### Uncommon (15)
-
-4 [Fiend Hunter](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFiend%5D+%5BHunter%5D) 4 [Midnight Haunting](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMidnight%5D+%5BHaunting%5D) 2 [Rally the Peasants](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRally%5D+%5Bthe%5D+%5BPeasants%5D) 2 [Purify the Grave](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPurify%5D+%5Bthe%5D+%5BGrave%5D) 3 [Slayer of the Wicked](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSlayer%5D+%5Bof%5D+%5Bthe%5D+%5BWicked%5D) 
-
-##### Rare (26)
-
-4 [Clifftop Retreat](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BClifftop%5D+%5BRetreat%5D) 4 [Champion of the Parish](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChampion%5D+%5Bof%5D+%5Bthe%5D+%5BParish%5D) 3 [Geist-Honored Monk](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGeist-Honored%5D+%5BMonk%5D) 4 [Hellrider](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHellrider%5D) 4 [Devil's Play](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDevil%5D+%5BPlay%5D) 4 [Elite Inquisitor](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElite%5D+%5BInquisitor%5D) 3 [Witchbane Orb](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWitchbane%5D+%5BOrb%5D) 
-
-75 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Clifftop+Retreat)
-
-[Deal Another Hand](https://web.archive.org/web/20120416000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Hellrider)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Brimstone+Volley)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Hellrider)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Midnight+Haunting)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Clifftop+Retreat)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Hellrider)
-
-a:18:{i:0;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Clifftop Retreat";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";}i:1;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Mountain";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"8";}i:2;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Plains";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"12";}i:3;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:22:"Champion of the Parish";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:4;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Doomed Traveler";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:5;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Fiend Hunter";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";}i:6;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Geist-Honored Monk";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";}i:7;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Hellrider";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:8;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Brimstone Volley";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";}i:9;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Devil's Play";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";}i:10;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Gather the Townsfolk";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";}i:11;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Midnight Haunting";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";}i:12;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Rally the Peasants";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"2";}i:13;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Elite Inquisitor";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";i:0;}i:14;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Geistflame";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";i:0;}i:15;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Purify the Grave";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";i:0;}i:16;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Slayer of the Wicked";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";i:0;}i:17;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Witchbane Orb";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"artifact";s:10:"deck\_count";i:0;}} 
-
-#### KarateKi24 (3-1)
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (18)
-
-4 [Champion of the Parish](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChampion%5D+%5Bof%5D+%5Bthe%5D+%5BParish%5D) 4 [Doomed Traveler](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDoomed%5D+%5BTraveler%5D) 3 [Fiend Hunter](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFiend%5D+%5BHunter%5D) 3 [Geist-Honored Monk](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGeist-Honored%5D+%5BMonk%5D) 4 [Hellrider](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHellrider%5D) 
-
-##### Sorcery (8)
-
-4 [Devil's Play](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDevil%5D+%5BPlay%5D) 4 [Gather the Townsfolk](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGather%5D+%5Bthe%5D+%5BTownsfolk%5D) 
-
-##### Instant (10)
-
-4 [Brimstone Volley](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrimstone%5D+%5BVolley%5D) 4 [Midnight Haunting](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMidnight%5D+%5BHaunting%5D) 2 [Rally the Peasants](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRally%5D+%5Bthe%5D+%5BPeasants%5D) 
-
-##### Land (24)
-
-4 [Clifftop Retreat](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BClifftop%5D+%5BRetreat%5D) 8 [Mountain](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 12 [Plains](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 
-
-60 Cards 
-
-##### Sideboard (15)
-
-1 [Fiend Hunter](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFiend%5D+%5BHunter%5D) 4 [Elite Inquisitor](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElite%5D+%5BInquisitor%5D) 2 [Geistflame](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGeistflame%5D) 2 [Purify the Grave](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPurify%5D+%5Bthe%5D+%5BGrave%5D) 3 [Slayer of the Wicked](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSlayer%5D+%5Bof%5D+%5Bthe%5D+%5BWicked%5D) 3 [Witchbane Orb](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWitchbane%5D+%5BOrb%5D) 
-
-##### White (34)
-
-4 [Champion of the Parish](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChampion%5D+%5Bof%5D+%5Bthe%5D+%5BParish%5D) 4 [Doomed Traveler](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDoomed%5D+%5BTraveler%5D) 4 [Fiend Hunter](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFiend%5D+%5BHunter%5D) 3 [Geist-Honored Monk](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGeist-Honored%5D+%5BMonk%5D) 4 [Gather the Townsfolk](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGather%5D+%5Bthe%5D+%5BTownsfolk%5D) 4 [Midnight Haunting](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMidnight%5D+%5BHaunting%5D) 2 [Rally the Peasants](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRally%5D+%5Bthe%5D+%5BPeasants%5D) 4 [Elite Inquisitor](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElite%5D+%5BInquisitor%5D) 2 [Purify the Grave](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPurify%5D+%5Bthe%5D+%5BGrave%5D) 3 [Slayer of the Wicked](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSlayer%5D+%5Bof%5D+%5Bthe%5D+%5BWicked%5D) 
-
-##### Red (14)
-
-4 [Hellrider](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHellrider%5D) 4 [Brimstone Volley](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrimstone%5D+%5BVolley%5D) 4 [Devil's Play](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDevil%5D+%5BPlay%5D) 2 [Geistflame](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGeistflame%5D) 
-
-##### Colorless (27)
-
-4 [Clifftop Retreat](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BClifftop%5D+%5BRetreat%5D) 8 [Mountain](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 12 [Plains](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 3 [Witchbane Orb](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWitchbane%5D+%5BOrb%5D) 
-
-75 Cards 
-
-##### 1 (16)
-
-4 [Champion of the Parish](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChampion%5D+%5Bof%5D+%5Bthe%5D+%5BParish%5D) 4 [Doomed Traveler](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDoomed%5D+%5BTraveler%5D) 4 [Devil's Play](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDevil%5D+%5BPlay%5D) 2 [Geistflame](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGeistflame%5D) 2 [Purify the Grave](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPurify%5D+%5Bthe%5D+%5BGrave%5D) 
-
-##### 2 (8)
-
-4 [Gather the Townsfolk](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGather%5D+%5Bthe%5D+%5BTownsfolk%5D) 4 [Elite Inquisitor](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElite%5D+%5BInquisitor%5D) 
-
-##### 3 (14)
-
-4 [Fiend Hunter](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFiend%5D+%5BHunter%5D) 4 [Brimstone Volley](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrimstone%5D+%5BVolley%5D) 4 [Midnight Haunting](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMidnight%5D+%5BHaunting%5D) 2 [Rally the Peasants](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRally%5D+%5Bthe%5D+%5BPeasants%5D) 
-
-##### 4 (10)
-
-4 [Hellrider](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHellrider%5D) 3 [Slayer of the Wicked](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSlayer%5D+%5Bof%5D+%5Bthe%5D+%5BWicked%5D) 3 [Witchbane Orb](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWitchbane%5D+%5BOrb%5D) 
-
-##### 5 (3)
-
-3 [Geist-Honored Monk](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGeist-Honored%5D+%5BMonk%5D) 
-
-51 Cards 
-
-##### Common (34)
-
-8 [Mountain](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 12 [Plains](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 4 [Doomed Traveler](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDoomed%5D+%5BTraveler%5D) 4 [Brimstone Volley](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrimstone%5D+%5BVolley%5D) 4 [Gather the Townsfolk](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGather%5D+%5Bthe%5D+%5BTownsfolk%5D) 2 [Geistflame](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGeistflame%5D) 
-
-##### Uncommon (15)
-
-4 [Fiend Hunter](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFiend%5D+%5BHunter%5D) 4 [Midnight Haunting](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMidnight%5D+%5BHaunting%5D) 2 [Rally the Peasants](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRally%5D+%5Bthe%5D+%5BPeasants%5D) 2 [Purify the Grave](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPurify%5D+%5Bthe%5D+%5BGrave%5D) 3 [Slayer of the Wicked](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSlayer%5D+%5Bof%5D+%5Bthe%5D+%5BWicked%5D) 
-
-##### Rare (26)
-
-4 [Clifftop Retreat](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BClifftop%5D+%5BRetreat%5D) 4 [Champion of the Parish](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChampion%5D+%5Bof%5D+%5Bthe%5D+%5BParish%5D) 3 [Geist-Honored Monk](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGeist-Honored%5D+%5BMonk%5D) 4 [Hellrider](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHellrider%5D) 4 [Devil's Play](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDevil%5D+%5BPlay%5D) 4 [Elite Inquisitor](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElite%5D+%5BInquisitor%5D) 3 [Witchbane Orb](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWitchbane%5D+%5BOrb%5D) 
-
-75 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Clifftop+Retreat)
-
-[Deal Another Hand](https://web.archive.org/web/20120416000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Hellrider)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Hellrider)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Geist-Honored+Monk)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Midnight+Haunting)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Doomed+Traveler)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Clifftop+Retreat)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Plains)
-
-a:18:{i:0;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Clifftop Retreat";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";}i:1;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Mountain";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"8";}i:2;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Plains";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"12";}i:3;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:22:"Champion of the Parish";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:4;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Doomed Traveler";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:5;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Fiend Hunter";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";}i:6;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Geist-Honored Monk";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";}i:7;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Hellrider";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:8;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Brimstone Volley";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";}i:9;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Devil's Play";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";}i:10;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Gather the Townsfolk";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";}i:11;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Midnight Haunting";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";}i:12;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Rally the Peasants";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"2";}i:13;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Elite Inquisitor";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";i:0;}i:14;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Geistflame";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";i:0;}i:15;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Purify the Grave";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";i:0;}i:16;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Slayer of the Wicked";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";i:0;}i:17;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Witchbane Orb";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"artifact";s:10:"deck\_count";i:0;}} 
-
-#### CountryCrock8288 (3-1)
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Planeswalker (4)
-
-4 [Garruk Relentless](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGarruk%5D+%5BRelentless%5D) 
-
-##### Creature (8)
-
-4 [Huntmaster of the Fells](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHuntmaster%5D+%5Bof%5D+%5Bthe%5D+%5BFells%5D) 4 [Snapcaster Mage](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSnapcaster%5D+%5BMage%5D) 
-
-##### Sorcery (6)
-
-2 [Blasphemous Act](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlasphemous%5D+%5BAct%5D) 4 [Devil's Play](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDevil%5D+%5BPlay%5D) 
-
-##### Instant (16)
-
-4 [Brimstone Volley](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrimstone%5D+%5BVolley%5D) 2 [Desperate Ravings](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDesperate%5D+%5BRavings%5D) 2 [Dissipate](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDissipate%5D) 4 [Geistflame](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGeistflame%5D) 4 [Thought Scour](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThought%5D+%5BScour%5D) 
-
-##### Land (26)
-
-4 [Evolving Wilds](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEvolving%5D+%5BWilds%5D) 2 [Forest](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 4 [Hinterland Harbor](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHinterland%5D+%5BHarbor%5D) 3 [Island](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 2 [Kessig Wolf Run](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKessig%5D+%5BWolf%5D+%5BRun%5D) 7 [Mountain](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 4 [Sulfur Falls](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSulfur%5D+%5BFalls%5D) 
-
-60 Cards 
-
-##### Sideboard (15)
-
-2 [Dissipate](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDissipate%5D) 4 [Daybreak Ranger](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDaybreak%5D+%5BRanger%5D) 3 [Dungeon Geists](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDungeon%5D+%5BGeists%5D) 2 [Memory's Journey](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMemory%5D+%5BJourney%5D) 2 [Tree of Redemption](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTree%5D+%5Bof%5D+%5BRedemption%5D) 2 [Witchbane Orb](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWitchbane%5D+%5BOrb%5D) 
-
-##### Blue (17)
-
-4 [Snapcaster Mage](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSnapcaster%5D+%5BMage%5D) 4 [Dissipate](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDissipate%5D) 4 [Thought Scour](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThought%5D+%5BScour%5D) 3 [Dungeon Geists](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDungeon%5D+%5BGeists%5D) 2 [Memory's Journey](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMemory%5D+%5BJourney%5D) 
-
-##### Red (16)
-
-2 [Blasphemous Act](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlasphemous%5D+%5BAct%5D) 4 [Brimstone Volley](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrimstone%5D+%5BVolley%5D) 2 [Desperate Ravings](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDesperate%5D+%5BRavings%5D) 4 [Devil's Play](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDevil%5D+%5BPlay%5D) 4 [Geistflame](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGeistflame%5D) 
-
-##### Green (10)
-
-4 [Garruk Relentless](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGarruk%5D+%5BRelentless%5D) 4 [Daybreak Ranger](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDaybreak%5D+%5BRanger%5D) 2 [Tree of Redemption](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTree%5D+%5Bof%5D+%5BRedemption%5D) 
-
-##### Multi colored (4)
-
-4 [Huntmaster of the Fells](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHuntmaster%5D+%5Bof%5D+%5Bthe%5D+%5BFells%5D) 
-
-##### Colorless (28)
-
-4 [Evolving Wilds](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEvolving%5D+%5BWilds%5D) 2 [Forest](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 4 [Hinterland Harbor](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHinterland%5D+%5BHarbor%5D) 3 [Island](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 2 [Kessig Wolf Run](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKessig%5D+%5BWolf%5D+%5BRun%5D) 7 [Mountain](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 4 [Sulfur Falls](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSulfur%5D+%5BFalls%5D) 2 [Witchbane Orb](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWitchbane%5D+%5BOrb%5D) 
-
-75 Cards 
-
-##### 1 (12)
-
-4 [Devil's Play](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDevil%5D+%5BPlay%5D) 4 [Geistflame](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGeistflame%5D) 4 [Thought Scour](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThought%5D+%5BScour%5D) 
-
-##### 2 (8)
-
-4 [Snapcaster Mage](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSnapcaster%5D+%5BMage%5D) 2 [Desperate Ravings](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDesperate%5D+%5BRavings%5D) 2 [Memory's Journey](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMemory%5D+%5BJourney%5D) 
-
-##### 3 (12)
-
-4 [Brimstone Volley](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrimstone%5D+%5BVolley%5D) 4 [Dissipate](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDissipate%5D) 4 [Daybreak Ranger](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDaybreak%5D+%5BRanger%5D) 
-
-##### 4 (15)
-
-4 [Huntmaster of the Fells](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHuntmaster%5D+%5Bof%5D+%5Bthe%5D+%5BFells%5D) 4 [Garruk Relentless](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGarruk%5D+%5BRelentless%5D) 3 [Dungeon Geists](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDungeon%5D+%5BGeists%5D) 2 [Tree of Redemption](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTree%5D+%5Bof%5D+%5BRedemption%5D) 2 [Witchbane Orb](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWitchbane%5D+%5BOrb%5D) 
-
-##### 9 (2)
-
-2 [Blasphemous Act](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlasphemous%5D+%5BAct%5D) 
-
-49 Cards 
-
-##### Common (28)
-
-4 [Evolving Wilds](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEvolving%5D+%5BWilds%5D) 2 [Forest](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 3 [Island](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 7 [Mountain](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 4 [Brimstone Volley](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrimstone%5D+%5BVolley%5D) 4 [Geistflame](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGeistflame%5D) 4 [Thought Scour](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThought%5D+%5BScour%5D) 
-
-##### Uncommon (8)
-
-2 [Desperate Ravings](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDesperate%5D+%5BRavings%5D) 4 [Dissipate](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDissipate%5D) 2 [Memory's Journey](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMemory%5D+%5BJourney%5D) 
-
-##### Rare (29)
-
-4 [Hinterland Harbor](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHinterland%5D+%5BHarbor%5D) 2 [Kessig Wolf Run](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKessig%5D+%5BWolf%5D+%5BRun%5D) 4 [Sulfur Falls](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSulfur%5D+%5BFalls%5D) 4 [Snapcaster Mage](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSnapcaster%5D+%5BMage%5D) 2 [Blasphemous Act](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlasphemous%5D+%5BAct%5D) 4 [Devil's Play](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDevil%5D+%5BPlay%5D) 4 [Daybreak Ranger](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDaybreak%5D+%5BRanger%5D) 3 [Dungeon Geists](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDungeon%5D+%5BGeists%5D) 2 [Witchbane Orb](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWitchbane%5D+%5BOrb%5D) 
-
-##### Mythic (10)
-
-4 [Huntmaster of the Fells](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHuntmaster%5D+%5Bof%5D+%5Bthe%5D+%5BFells%5D) 4 [Garruk Relentless](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGarruk%5D+%5BRelentless%5D) 2 [Tree of Redemption](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTree%5D+%5Bof%5D+%5BRedemption%5D) 
-
-75 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Evolving+Wilds)
-
-[Deal Another Hand](https://web.archive.org/web/20120416000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Sulfur+Falls)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Thought+Scour)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Snapcaster+Mage)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Sulfur+Falls)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Dissipate)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Huntmaster+of+the+Fells)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Sulfur+Falls)
-
-a:22:{i:0;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Evolving Wilds";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";}i:1;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Forest";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"2";}i:2;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Hinterland Harbor";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";}i:3;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Island";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"3";}i:4;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Kessig Wolf Run";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"2";}i:5;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Mountain";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"7";}i:6;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Sulfur Falls";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";}i:7;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:23:"Huntmaster of the Fells";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:8;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Snapcaster Mage";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:9;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Blasphemous Act";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"2";}i:10;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Brimstone Volley";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";}i:11;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Desperate Ravings";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"2";}i:12;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Devil's Play";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";}i:13;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Dissipate";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"2";}i:14;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Garruk Relentless";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:12:"planeswalker";s:10:"deck\_count";s:1:"4";}i:15;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Geistflame";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";}i:16;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Thought Scour";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";}i:17;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Daybreak Ranger";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";i:0;}i:18;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Dungeon Geists";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";i:0;}i:19;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Memory's Journey";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";i:0;}i:20;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Tree of Redemption";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";i:0;}i:21;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Witchbane Orb";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"artifact";s:10:"deck\_count";i:0;}} 
-
-#### BBD (3-1)
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Planeswalker (4)
-
-4 [Garruk Relentless](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGarruk%5D+%5BRelentless%5D) 
-
-##### Creature (8)
-
-4 [Huntmaster of the Fells](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHuntmaster%5D+%5Bof%5D+%5Bthe%5D+%5BFells%5D) 4 [Snapcaster Mage](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSnapcaster%5D+%5BMage%5D) 
-
-##### Sorcery (6)
-
-2 [Blasphemous Act](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlasphemous%5D+%5BAct%5D) 4 [Devil's Play](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDevil%5D+%5BPlay%5D) 
-
-##### Instant (16)
-
-4 [Brimstone Volley](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrimstone%5D+%5BVolley%5D) 2 [Desperate Ravings](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDesperate%5D+%5BRavings%5D) 2 [Dissipate](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDissipate%5D) 4 [Geistflame](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGeistflame%5D) 4 [Thought Scour](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThought%5D+%5BScour%5D) 
-
-##### Land (26)
-
-4 [Evolving Wilds](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEvolving%5D+%5BWilds%5D) 2 [Forest](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 4 [Hinterland Harbor](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHinterland%5D+%5BHarbor%5D) 3 [Island](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 2 [Kessig Wolf Run](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKessig%5D+%5BWolf%5D+%5BRun%5D) 7 [Mountain](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 4 [Sulfur Falls](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSulfur%5D+%5BFalls%5D) 
-
-60 Cards 
-
-##### Sideboard (15)
-
-2 [Dissipate](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDissipate%5D) 4 [Daybreak Ranger](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDaybreak%5D+%5BRanger%5D) 3 [Dungeon Geists](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDungeon%5D+%5BGeists%5D) 2 [Memory's Journey](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMemory%5D+%5BJourney%5D) 2 [Tree of Redemption](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTree%5D+%5Bof%5D+%5BRedemption%5D) 2 [Witchbane Orb](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWitchbane%5D+%5BOrb%5D) 
-
-##### Blue (17)
-
-4 [Snapcaster Mage](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSnapcaster%5D+%5BMage%5D) 4 [Dissipate](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDissipate%5D) 4 [Thought Scour](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThought%5D+%5BScour%5D) 3 [Dungeon Geists](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDungeon%5D+%5BGeists%5D) 2 [Memory's Journey](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMemory%5D+%5BJourney%5D) 
-
-##### Red (16)
-
-2 [Blasphemous Act](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlasphemous%5D+%5BAct%5D) 4 [Brimstone Volley](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrimstone%5D+%5BVolley%5D) 2 [Desperate Ravings](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDesperate%5D+%5BRavings%5D) 4 [Devil's Play](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDevil%5D+%5BPlay%5D) 4 [Geistflame](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGeistflame%5D) 
-
-##### Green (10)
-
-4 [Garruk Relentless](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGarruk%5D+%5BRelentless%5D) 4 [Daybreak Ranger](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDaybreak%5D+%5BRanger%5D) 2 [Tree of Redemption](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTree%5D+%5Bof%5D+%5BRedemption%5D) 
-
-##### Multi colored (4)
-
-4 [Huntmaster of the Fells](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHuntmaster%5D+%5Bof%5D+%5Bthe%5D+%5BFells%5D) 
-
-##### Colorless (28)
-
-4 [Evolving Wilds](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEvolving%5D+%5BWilds%5D) 2 [Forest](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 4 [Hinterland Harbor](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHinterland%5D+%5BHarbor%5D) 3 [Island](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 2 [Kessig Wolf Run](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKessig%5D+%5BWolf%5D+%5BRun%5D) 7 [Mountain](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 4 [Sulfur Falls](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSulfur%5D+%5BFalls%5D) 2 [Witchbane Orb](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWitchbane%5D+%5BOrb%5D) 
-
-75 Cards 
-
-##### 1 (12)
-
-4 [Devil's Play](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDevil%5D+%5BPlay%5D) 4 [Geistflame](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGeistflame%5D) 4 [Thought Scour](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThought%5D+%5BScour%5D) 
-
-##### 2 (8)
-
-4 [Snapcaster Mage](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSnapcaster%5D+%5BMage%5D) 2 [Desperate Ravings](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDesperate%5D+%5BRavings%5D) 2 [Memory's Journey](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMemory%5D+%5BJourney%5D) 
-
-##### 3 (12)
-
-4 [Brimstone Volley](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrimstone%5D+%5BVolley%5D) 4 [Dissipate](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDissipate%5D) 4 [Daybreak Ranger](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDaybreak%5D+%5BRanger%5D) 
-
-##### 4 (15)
-
-4 [Huntmaster of the Fells](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHuntmaster%5D+%5Bof%5D+%5Bthe%5D+%5BFells%5D) 4 [Garruk Relentless](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGarruk%5D+%5BRelentless%5D) 3 [Dungeon Geists](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDungeon%5D+%5BGeists%5D) 2 [Tree of Redemption](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTree%5D+%5Bof%5D+%5BRedemption%5D) 2 [Witchbane Orb](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWitchbane%5D+%5BOrb%5D) 
-
-##### 9 (2)
-
-2 [Blasphemous Act](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlasphemous%5D+%5BAct%5D) 
-
-49 Cards 
-
-##### Common (28)
-
-4 [Evolving Wilds](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEvolving%5D+%5BWilds%5D) 2 [Forest](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 3 [Island](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 7 [Mountain](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 4 [Brimstone Volley](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrimstone%5D+%5BVolley%5D) 4 [Geistflame](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGeistflame%5D) 4 [Thought Scour](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThought%5D+%5BScour%5D) 
-
-##### Uncommon (8)
-
-2 [Desperate Ravings](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDesperate%5D+%5BRavings%5D) 4 [Dissipate](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDissipate%5D) 2 [Memory's Journey](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMemory%5D+%5BJourney%5D) 
-
-##### Rare (29)
-
-4 [Hinterland Harbor](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHinterland%5D+%5BHarbor%5D) 2 [Kessig Wolf Run](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKessig%5D+%5BWolf%5D+%5BRun%5D) 4 [Sulfur Falls](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSulfur%5D+%5BFalls%5D) 4 [Snapcaster Mage](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSnapcaster%5D+%5BMage%5D) 2 [Blasphemous Act](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlasphemous%5D+%5BAct%5D) 4 [Devil's Play](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDevil%5D+%5BPlay%5D) 4 [Daybreak Ranger](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDaybreak%5D+%5BRanger%5D) 3 [Dungeon Geists](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDungeon%5D+%5BGeists%5D) 2 [Witchbane Orb](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWitchbane%5D+%5BOrb%5D) 
-
-##### Mythic (10)
-
-4 [Huntmaster of the Fells](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHuntmaster%5D+%5Bof%5D+%5Bthe%5D+%5BFells%5D) 4 [Garruk Relentless](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGarruk%5D+%5BRelentless%5D) 2 [Tree of Redemption](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTree%5D+%5Bof%5D+%5BRedemption%5D) 
-
-75 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Evolving+Wilds)
-
-[Deal Another Hand](https://web.archive.org/web/20120416000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Blasphemous+Act)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Sulfur+Falls)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Geistflame)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Snapcaster+Mage)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Huntmaster+of+the+Fells)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Garruk+Relentless)
-
-a:22:{i:0;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Evolving Wilds";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";}i:1;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Forest";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"2";}i:2;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Hinterland Harbor";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";}i:3;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Island";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"3";}i:4;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Kessig Wolf Run";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"2";}i:5;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Mountain";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"7";}i:6;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Sulfur Falls";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";}i:7;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:23:"Huntmaster of the Fells";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:8;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Snapcaster Mage";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:9;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Blasphemous Act";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"2";}i:10;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Brimstone Volley";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";}i:11;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Desperate Ravings";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"2";}i:12;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Devil's Play";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";}i:13;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Dissipate";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"2";}i:14;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Garruk Relentless";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:12:"planeswalker";s:10:"deck\_count";s:1:"4";}i:15;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Geistflame";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";}i:16;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Thought Scour";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";}i:17;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Daybreak Ranger";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";i:0;}i:18;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Dungeon Geists";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";i:0;}i:19;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Memory's Journey";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";i:0;}i:20;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Tree of Redemption";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";i:0;}i:21;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Witchbane Orb";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"artifact";s:10:"deck\_count";i:0;}} 
-
-#### AlgoFlotaEnElWater (3-1)
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (23)
-
-4 [Champion of the Parish](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChampion%5D+%5Bof%5D+%5Bthe%5D+%5BParish%5D) 4 [Cloistered Youth](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCloistered%5D+%5BYouth%5D) 4 [Doomed Traveler](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDoomed%5D+%5BTraveler%5D) 3 [Fiend Hunter](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFiend%5D+%5BHunter%5D) 2 [Geist-Honored Monk](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGeist-Honored%5D+%5BMonk%5D) 4 [Hellrider](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHellrider%5D) 2 [Silverchase Fox](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSilverchase%5D+%5BFox%5D) 
-
-##### Sorcery (5)
-
-1 [Devil's Play](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDevil%5D+%5BPlay%5D) 4 [Gather the Townsfolk](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGather%5D+%5Bthe%5D+%5BTownsfolk%5D) 
-
-##### Instant (8)
-
-4 [Brimstone Volley](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrimstone%5D+%5BVolley%5D) 4 [Midnight Haunting](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMidnight%5D+%5BHaunting%5D) 
-
-##### Land (24)
-
-4 [Clifftop Retreat](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BClifftop%5D+%5BRetreat%5D) 8 [Mountain](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 12 [Plains](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 
-
-60 Cards 
-
-##### Sideboard (15)
-
-1 [Fiend Hunter](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFiend%5D+%5BHunter%5D) 2 [Blasphemous Act](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlasphemous%5D+%5BAct%5D) 3 [Elite Inquisitor](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElite%5D+%5BInquisitor%5D) 2 [Purify the Grave](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPurify%5D+%5Bthe%5D+%5BGrave%5D) 3 [Slayer of the Wicked](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSlayer%5D+%5Bof%5D+%5Bthe%5D+%5BWicked%5D) 2 [Tribute to Hunger](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTribute%5D+%5Bto%5D+%5BHunger%5D) 2 [Voiceless Spirit](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVoiceless%5D+%5BSpirit%5D) 
-
-##### White (38)
-
-4 [Champion of the Parish](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChampion%5D+%5Bof%5D+%5Bthe%5D+%5BParish%5D) 4 [Cloistered Youth](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCloistered%5D+%5BYouth%5D) 4 [Doomed Traveler](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDoomed%5D+%5BTraveler%5D) 4 [Fiend Hunter](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFiend%5D+%5BHunter%5D) 2 [Geist-Honored Monk](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGeist-Honored%5D+%5BMonk%5D) 2 [Silverchase Fox](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSilverchase%5D+%5BFox%5D) 4 [Gather the Townsfolk](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGather%5D+%5Bthe%5D+%5BTownsfolk%5D) 4 [Midnight Haunting](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMidnight%5D+%5BHaunting%5D) 3 [Elite Inquisitor](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElite%5D+%5BInquisitor%5D) 2 [Purify the Grave](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPurify%5D+%5Bthe%5D+%5BGrave%5D) 3 [Slayer of the Wicked](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSlayer%5D+%5Bof%5D+%5Bthe%5D+%5BWicked%5D) 2 [Voiceless Spirit](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVoiceless%5D+%5BSpirit%5D) 
-
-##### Black (2)
-
-2 [Tribute to Hunger](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTribute%5D+%5Bto%5D+%5BHunger%5D) 
-
-##### Red (11)
-
-4 [Hellrider](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHellrider%5D) 4 [Brimstone Volley](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrimstone%5D+%5BVolley%5D) 1 [Devil's Play](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDevil%5D+%5BPlay%5D) 2 [Blasphemous Act](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlasphemous%5D+%5BAct%5D) 
-
-##### Colorless (24)
-
-4 [Clifftop Retreat](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BClifftop%5D+%5BRetreat%5D) 8 [Mountain](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 12 [Plains](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 
-
-75 Cards 
-
-##### 1 (11)
-
-4 [Champion of the Parish](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChampion%5D+%5Bof%5D+%5Bthe%5D+%5BParish%5D) 4 [Doomed Traveler](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDoomed%5D+%5BTraveler%5D) 1 [Devil's Play](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDevil%5D+%5BPlay%5D) 2 [Purify the Grave](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPurify%5D+%5Bthe%5D+%5BGrave%5D) 
-
-##### 2 (13)
-
-4 [Cloistered Youth](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCloistered%5D+%5BYouth%5D) 2 [Silverchase Fox](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSilverchase%5D+%5BFox%5D) 4 [Gather the Townsfolk](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGather%5D+%5Bthe%5D+%5BTownsfolk%5D) 3 [Elite Inquisitor](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElite%5D+%5BInquisitor%5D) 
-
-##### 3 (16)
-
-4 [Fiend Hunter](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFiend%5D+%5BHunter%5D) 4 [Brimstone Volley](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrimstone%5D+%5BVolley%5D) 4 [Midnight Haunting](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMidnight%5D+%5BHaunting%5D) 2 [Tribute to Hunger](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTribute%5D+%5Bto%5D+%5BHunger%5D) 2 [Voiceless Spirit](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVoiceless%5D+%5BSpirit%5D) 
-
-##### 4 (7)
-
-4 [Hellrider](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHellrider%5D) 3 [Slayer of the Wicked](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSlayer%5D+%5Bof%5D+%5Bthe%5D+%5BWicked%5D) 
-
-##### 5 (2)
-
-2 [Geist-Honored Monk](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGeist-Honored%5D+%5BMonk%5D) 
-
-##### 9 (2)
-
-2 [Blasphemous Act](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlasphemous%5D+%5BAct%5D) 
-
-51 Cards 
-
-##### Common (36)
-
-8 [Mountain](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 12 [Plains](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 4 [Doomed Traveler](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDoomed%5D+%5BTraveler%5D) 2 [Silverchase Fox](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSilverchase%5D+%5BFox%5D) 4 [Brimstone Volley](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrimstone%5D+%5BVolley%5D) 4 [Gather the Townsfolk](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGather%5D+%5Bthe%5D+%5BTownsfolk%5D) 2 [Voiceless Spirit](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVoiceless%5D+%5BSpirit%5D) 
-
-##### Uncommon (19)
-
-4 [Cloistered Youth](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCloistered%5D+%5BYouth%5D) 4 [Fiend Hunter](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFiend%5D+%5BHunter%5D) 4 [Midnight Haunting](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMidnight%5D+%5BHaunting%5D) 2 [Purify the Grave](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPurify%5D+%5Bthe%5D+%5BGrave%5D) 3 [Slayer of the Wicked](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSlayer%5D+%5Bof%5D+%5Bthe%5D+%5BWicked%5D) 2 [Tribute to Hunger](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTribute%5D+%5Bto%5D+%5BHunger%5D) 
-
-##### Rare (20)
-
-4 [Clifftop Retreat](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BClifftop%5D+%5BRetreat%5D) 4 [Champion of the Parish](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChampion%5D+%5Bof%5D+%5Bthe%5D+%5BParish%5D) 2 [Geist-Honored Monk](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGeist-Honored%5D+%5BMonk%5D) 4 [Hellrider](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHellrider%5D) 1 [Devil's Play](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDevil%5D+%5BPlay%5D) 2 [Blasphemous Act](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlasphemous%5D+%5BAct%5D) 3 [Elite Inquisitor](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElite%5D+%5BInquisitor%5D) 
-
-75 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Clifftop+Retreat)
-
-[Deal Another Hand](https://web.archive.org/web/20120416000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Midnight+Haunting)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Fiend+Hunter)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Hellrider)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Clifftop+Retreat)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Cloistered+Youth)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Hellrider)
-
-a:20:{i:0;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Clifftop Retreat";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";}i:1;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Mountain";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"8";}i:2;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Plains";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"12";}i:3;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:22:"Champion of the Parish";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:4;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Cloistered Youth";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:5;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Doomed Traveler";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:6;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Fiend Hunter";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";}i:7;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Geist-Honored Monk";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";}i:8;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Hellrider";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:9;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Silverchase Fox";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";}i:10;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Brimstone Volley";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";}i:11;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Devil's Play";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";}i:12;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Gather the Townsfolk";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";}i:13;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Midnight Haunting";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";}i:14;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Blasphemous Act";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";i:0;}i:15;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Elite Inquisitor";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";i:0;}i:16;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Purify the Grave";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";i:0;}i:17;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Slayer of the Wicked";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";i:0;}i:18;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Tribute to Hunger";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";i:0;}i:19;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Voiceless Spirit";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";i:0;}} 
-
-#### Gravitylord (3-1)
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Planeswalker (3)
-
-3 [Garruk Relentless](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGarruk%5D+%5BRelentless%5D) 
-
-##### Creature (23)
-
-3 [Dawntreader Elk](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDawntreader%5D+%5BElk%5D) 4 [Huntmaster of the Fells](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHuntmaster%5D+%5Bof%5D+%5Bthe%5D+%5BFells%5D) 4 [Predator Ooze](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPredator%5D+%5BOoze%5D) 4 [Strangleroot Geist](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStrangleroot%5D+%5BGeist%5D) 4 [Vorapede](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVorapede%5D) 4 [Young Wolf](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BYoung%5D+%5BWolf%5D) 
-
-##### Sorcery (6)
-
-4 [Blasphemous Act](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlasphemous%5D+%5BAct%5D) 2 [Devil's Play](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDevil%5D+%5BPlay%5D) 
-
-##### Instant (3)
-
-3 [Geistflame](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGeistflame%5D) 
-
-##### Land (25)
-
-4 [Evolving Wilds](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEvolving%5D+%5BWilds%5D) 12 [Forest](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 2 [Kessig Wolf Run](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKessig%5D+%5BWolf%5D+%5BRun%5D) 7 [Mountain](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 
-
-60 Cards 
-
-##### Sideboard (15)
-
-2 [Devil's Play](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDevil%5D+%5BPlay%5D) 1 [Heretic's Punishment](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHeretic%5D+%5BPunishment%5D) 4 [Mayor of Avabruck](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMayor%5D+%5Bof%5D+%5BAvabruck%5D) 3 [Naturalize](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNaturalize%5D) 2 [Rolling Temblor](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRolling%5D+%5BTemblor%5D) 1 [Tree of Redemption](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTree%5D+%5Bof%5D+%5BRedemption%5D) 2 [Witchbane Orb](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWitchbane%5D+%5BOrb%5D) 
-
-##### Red (14)
-
-4 [Blasphemous Act](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlasphemous%5D+%5BAct%5D) 4 [Devil's Play](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDevil%5D+%5BPlay%5D) 3 [Geistflame](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGeistflame%5D) 1 [Heretic's Punishment](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHeretic%5D+%5BPunishment%5D) 2 [Rolling Temblor](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRolling%5D+%5BTemblor%5D) 
-
-##### Green (30)
-
-3 [Dawntreader Elk](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDawntreader%5D+%5BElk%5D) 4 [Predator Ooze](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPredator%5D+%5BOoze%5D) 4 [Strangleroot Geist](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStrangleroot%5D+%5BGeist%5D) 4 [Vorapede](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVorapede%5D) 4 [Young Wolf](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BYoung%5D+%5BWolf%5D) 3 [Garruk Relentless](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGarruk%5D+%5BRelentless%5D) 4 [Mayor of Avabruck](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMayor%5D+%5Bof%5D+%5BAvabruck%5D) 3 [Naturalize](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNaturalize%5D) 1 [Tree of Redemption](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTree%5D+%5Bof%5D+%5BRedemption%5D) 
-
-##### Multi colored (4)
-
-4 [Huntmaster of the Fells](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHuntmaster%5D+%5Bof%5D+%5Bthe%5D+%5BFells%5D) 
-
-##### Colorless (27)
-
-4 [Evolving Wilds](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEvolving%5D+%5BWilds%5D) 12 [Forest](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 2 [Kessig Wolf Run](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKessig%5D+%5BWolf%5D+%5BRun%5D) 7 [Mountain](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 2 [Witchbane Orb](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWitchbane%5D+%5BOrb%5D) 
-
-75 Cards 
-
-##### 1 (11)
-
-4 [Young Wolf](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BYoung%5D+%5BWolf%5D) 4 [Devil's Play](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDevil%5D+%5BPlay%5D) 3 [Geistflame](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGeistflame%5D) 
-
-##### 2 (14)
-
-3 [Dawntreader Elk](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDawntreader%5D+%5BElk%5D) 4 [Strangleroot Geist](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStrangleroot%5D+%5BGeist%5D) 4 [Mayor of Avabruck](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMayor%5D+%5Bof%5D+%5BAvabruck%5D) 3 [Naturalize](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNaturalize%5D) 
-
-##### 3 (6)
-
-4 [Predator Ooze](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPredator%5D+%5BOoze%5D) 2 [Rolling Temblor](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRolling%5D+%5BTemblor%5D) 
-
-##### 4 (10)
-
-4 [Huntmaster of the Fells](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHuntmaster%5D+%5Bof%5D+%5Bthe%5D+%5BFells%5D) 3 [Garruk Relentless](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGarruk%5D+%5BRelentless%5D) 1 [Tree of Redemption](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTree%5D+%5Bof%5D+%5BRedemption%5D) 2 [Witchbane Orb](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWitchbane%5D+%5BOrb%5D) 
-
-##### 5 (5)
-
-4 [Vorapede](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVorapede%5D) 1 [Heretic's Punishment](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHeretic%5D+%5BPunishment%5D) 
-
-##### 9 (4)
-
-4 [Blasphemous Act](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlasphemous%5D+%5BAct%5D) 
-
-50 Cards 
-
-##### Common (36)
-
-4 [Evolving Wilds](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEvolving%5D+%5BWilds%5D) 12 [Forest](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 7 [Mountain](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 3 [Dawntreader Elk](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDawntreader%5D+%5BElk%5D) 4 [Young Wolf](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BYoung%5D+%5BWolf%5D) 3 [Geistflame](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGeistflame%5D) 3 [Naturalize](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNaturalize%5D) 
-
-##### Uncommon (6)
-
-4 [Strangleroot Geist](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStrangleroot%5D+%5BGeist%5D) 2 [Rolling Temblor](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRolling%5D+%5BTemblor%5D) 
-
-##### Rare (21)
-
-2 [Kessig Wolf Run](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKessig%5D+%5BWolf%5D+%5BRun%5D) 4 [Predator Ooze](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPredator%5D+%5BOoze%5D) 4 [Blasphemous Act](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlasphemous%5D+%5BAct%5D) 4 [Devil's Play](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDevil%5D+%5BPlay%5D) 1 [Heretic's Punishment](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHeretic%5D+%5BPunishment%5D) 4 [Mayor of Avabruck](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMayor%5D+%5Bof%5D+%5BAvabruck%5D) 2 [Witchbane Orb](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWitchbane%5D+%5BOrb%5D) 
-
-##### Mythic (12)
-
-4 [Huntmaster of the Fells](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHuntmaster%5D+%5Bof%5D+%5Bthe%5D+%5BFells%5D) 4 [Vorapede](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVorapede%5D) 3 [Garruk Relentless](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGarruk%5D+%5BRelentless%5D) 1 [Tree of Redemption](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTree%5D+%5Bof%5D+%5BRedemption%5D) 
-
-75 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Evolving+Wilds)
-
-[Deal Another Hand](https://web.archive.org/web/20120416000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Huntmaster+of+the+Fells)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Devil%27s+Play)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Vorapede)
-
-a:20:{i:0;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Evolving Wilds";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";}i:1;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Forest";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"12";}i:2;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Kessig Wolf Run";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"2";}i:3;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Mountain";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"7";}i:4;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Dawntreader Elk";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";}i:5;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:23:"Huntmaster of the Fells";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:6;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Predator Ooze";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:7;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Strangleroot Geist";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:8;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Vorapede";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:9;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Young Wolf";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:10;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Blasphemous Act";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";}i:11;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Devil's Play";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"2";}i:12;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Garruk Relentless";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:12:"planeswalker";s:10:"deck\_count";s:1:"3";}i:13;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Geistflame";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"3";}i:14;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Heretic's Punishment";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:11:"enchantment";s:10:"deck\_count";i:0;}i:15;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Mayor of Avabruck";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";i:0;}i:16;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Naturalize";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";i:0;}i:17;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Rolling Temblor";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";i:0;}i:18;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Tree of Redemption";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";i:0;}i:19;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Witchbane Orb";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"artifact";s:10:"deck\_count";i:0;}} 
-
-#### blaster27 (3-1)
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (12)
-
-4 [Delver of Secrets](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDelver%5D+%5Bof%5D+%5BSecrets%5D) 4 [Invisible Stalker](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInvisible%5D+%5BStalker%5D) 4 [Stromkirk Noble](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStromkirk%5D+%5BNoble%5D) 
-
-##### Sorcery (4)
-
-4 [Devil's Play](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDevil%5D+%5BPlay%5D) 
-
-##### Instant (11)
-
-4 [Brimstone Volley](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrimstone%5D+%5BVolley%5D) 3 [Dissipate](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDissipate%5D) 4 [Geistflame](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGeistflame%5D) 
-
-##### Artifact (2)
-
-2 [Butcher's Cleaver](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BButcher%5D+%5BCleaver%5D) 
-
-##### Enchantment (8)
-
-4 [Furor of the Bitten](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFuror%5D+%5Bof%5D+%5Bthe%5D+%5BBitten%5D) 4 [Spectral Flight](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpectral%5D+%5BFlight%5D) 
-
-##### Land (23)
-
-2 [Hinterland Harbor](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHinterland%5D+%5BHarbor%5D) 6 [Island](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 11 [Mountain](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 4 [Sulfur Falls](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSulfur%5D+%5BFalls%5D) 
-
-60 Cards 
-
-##### Sideboard (15)
-
-1 [Butcher's Cleaver](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BButcher%5D+%5BCleaver%5D) 2 [Ancient Grudge](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAncient%5D+%5BGrudge%5D) 3 [Memory's Journey](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMemory%5D+%5BJourney%5D) 3 [Rolling Temblor](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRolling%5D+%5BTemblor%5D) 2 [Silent Departure](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSilent%5D+%5BDeparture%5D) 4 [Witchbane Orb](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWitchbane%5D+%5BOrb%5D) 
-
-##### Blue (20)
-
-4 [Delver of Secrets](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDelver%5D+%5Bof%5D+%5BSecrets%5D) 4 [Invisible Stalker](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInvisible%5D+%5BStalker%5D) 3 [Dissipate](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDissipate%5D) 4 [Spectral Flight](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpectral%5D+%5BFlight%5D) 3 [Memory's Journey](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMemory%5D+%5BJourney%5D) 2 [Silent Departure](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSilent%5D+%5BDeparture%5D) 
-
-##### Red (25)
-
-4 [Stromkirk Noble](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStromkirk%5D+%5BNoble%5D) 4 [Brimstone Volley](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrimstone%5D+%5BVolley%5D) 4 [Devil's Play](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDevil%5D+%5BPlay%5D) 4 [Furor of the Bitten](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFuror%5D+%5Bof%5D+%5Bthe%5D+%5BBitten%5D) 4 [Geistflame](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGeistflame%5D) 2 [Ancient Grudge](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAncient%5D+%5BGrudge%5D) 3 [Rolling Temblor](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRolling%5D+%5BTemblor%5D) 
-
-##### Colorless (30)
-
-2 [Hinterland Harbor](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHinterland%5D+%5BHarbor%5D) 6 [Island](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 11 [Mountain](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 4 [Sulfur Falls](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSulfur%5D+%5BFalls%5D) 3 [Butcher's Cleaver](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BButcher%5D+%5BCleaver%5D) 4 [Witchbane Orb](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWitchbane%5D+%5BOrb%5D) 
-
-75 Cards 
-
-##### 1 (22)
-
-4 [Delver of Secrets](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDelver%5D+%5Bof%5D+%5BSecrets%5D) 4 [Stromkirk Noble](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStromkirk%5D+%5BNoble%5D) 4 [Devil's Play](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDevil%5D+%5BPlay%5D) 4 [Furor of the Bitten](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFuror%5D+%5Bof%5D+%5Bthe%5D+%5BBitten%5D) 4 [Geistflame](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGeistflame%5D) 2 [Silent Departure](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSilent%5D+%5BDeparture%5D) 
-
-##### 2 (13)
-
-4 [Invisible Stalker](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInvisible%5D+%5BStalker%5D) 4 [Spectral Flight](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpectral%5D+%5BFlight%5D) 2 [Ancient Grudge](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAncient%5D+%5BGrudge%5D) 3 [Memory's Journey](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMemory%5D+%5BJourney%5D) 
-
-##### 3 (13)
-
-4 [Brimstone Volley](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrimstone%5D+%5BVolley%5D) 3 [Butcher's Cleaver](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BButcher%5D+%5BCleaver%5D) 3 [Dissipate](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDissipate%5D) 3 [Rolling Temblor](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRolling%5D+%5BTemblor%5D) 
-
-##### 4 (4)
-
-4 [Witchbane Orb](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWitchbane%5D+%5BOrb%5D) 
-
-52 Cards 
-
-##### Common (37)
-
-6 [Island](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 11 [Mountain](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 4 [Brimstone Volley](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrimstone%5D+%5BVolley%5D) 4 [Furor of the Bitten](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFuror%5D+%5Bof%5D+%5Bthe%5D+%5BBitten%5D) 4 [Geistflame](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGeistflame%5D) 4 [Spectral Flight](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpectral%5D+%5BFlight%5D) 2 [Ancient Grudge](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAncient%5D+%5BGrudge%5D) 2 [Silent Departure](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSilent%5D+%5BDeparture%5D) 
-
-##### Uncommon (20)
-
-4 [Delver of Secrets](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDelver%5D+%5Bof%5D+%5BSecrets%5D) 4 [Invisible Stalker](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInvisible%5D+%5BStalker%5D) 3 [Butcher's Cleaver](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BButcher%5D+%5BCleaver%5D) 3 [Dissipate](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDissipate%5D) 3 [Memory's Journey](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMemory%5D+%5BJourney%5D) 3 [Rolling Temblor](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRolling%5D+%5BTemblor%5D) 
-
-##### Rare (18)
-
-2 [Hinterland Harbor](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHinterland%5D+%5BHarbor%5D) 4 [Sulfur Falls](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSulfur%5D+%5BFalls%5D) 4 [Stromkirk Noble](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStromkirk%5D+%5BNoble%5D) 4 [Devil's Play](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDevil%5D+%5BPlay%5D) 4 [Witchbane Orb](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWitchbane%5D+%5BOrb%5D) 
-
-75 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Hinterland+Harbor)
-
-[Deal Another Hand](https://web.archive.org/web/20120416000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Invisible+Stalker)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Sulfur+Falls)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Stromkirk+Noble)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Delver+of+Secrets)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-
-a:19:{i:0;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Hinterland Harbor";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"2";}i:1;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Island";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"6";}i:2;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Mountain";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"11";}i:3;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Sulfur Falls";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";}i:4;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Delver of Secrets";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:5;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Invisible Stalker";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:6;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Stromkirk Noble";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:7;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Brimstone Volley";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";}i:8;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Butcher's Cleaver";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"2";}i:9;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Devil's Play";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";}i:10;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Dissipate";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"3";}i:11;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Furor of the Bitten";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"4";}i:12;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Geistflame";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";}i:13;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Spectral Flight";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"4";}i:14;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Ancient Grudge";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";i:0;}i:15;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Memory's Journey";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";i:0;}i:16;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Rolling Temblor";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";i:0;}i:17;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Silent Departure";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";i:0;}i:18;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Witchbane Orb";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"artifact";s:10:"deck\_count";i:0;}} 
-
-#### duncan21 (3-1)
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (29)
-
-4 [Armored Skaab](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArmored%5D+%5BSkaab%5D) 4 [Avacyn's Pilgrim](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAvacyn%5D+%5BPilgrim%5D) 4 [Boneyard Wurm](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBoneyard%5D+%5BWurm%5D) 4 [Deranged Assistant](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeranged%5D+%5BAssistant%5D) 4 [Ghoultree](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGhoultree%5D) 4 [Screeching Skaab](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScreeching%5D+%5BSkaab%5D) 1 [Skaab Ruinator](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkaab%5D+%5BRuinator%5D) 4 [Splinterfright](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSplinterfright%5D) 
-
-##### Sorcery (8)
-
-4 [Mulch](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMulch%5D) 4 [Tracker's Instincts](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTracker%5D+%5BInstincts%5D) 
-
-##### Instant (3)
-
-3 [Gnaw to the Bone](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGnaw%5D+%5Bto%5D+%5Bthe%5D+%5BBone%5D) 
-
-##### Land (20)
-
-1 [Evolving Wilds](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEvolving%5D+%5BWilds%5D) 7 [Forest](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 4 [Hinterland Harbor](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHinterland%5D+%5BHarbor%5D) 6 [Island](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 2 [Shimmering Grotto](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShimmering%5D+%5BGrotto%5D) 
-
-60 Cards 
-
-##### Sideboard (15)
-
-1 [Gnaw to the Bone](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGnaw%5D+%5Bto%5D+%5Bthe%5D+%5BBone%5D) 3 [Dungeon Geists](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDungeon%5D+%5BGeists%5D) 3 [Garruk Relentless](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGarruk%5D+%5BRelentless%5D) 4 [Ranger's Guile](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRanger%5D+%5BGuile%5D) 4 [Undead Alchemist](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUndead%5D+%5BAlchemist%5D) 
-
-##### Blue (20)
-
-4 [Armored Skaab](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArmored%5D+%5BSkaab%5D) 4 [Deranged Assistant](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeranged%5D+%5BAssistant%5D) 4 [Screeching Skaab](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScreeching%5D+%5BSkaab%5D) 1 [Skaab Ruinator](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkaab%5D+%5BRuinator%5D) 3 [Dungeon Geists](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDungeon%5D+%5BGeists%5D) 4 [Undead Alchemist](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUndead%5D+%5BAlchemist%5D) 
-
-##### Green (35)
-
-4 [Avacyn's Pilgrim](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAvacyn%5D+%5BPilgrim%5D) 4 [Boneyard Wurm](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBoneyard%5D+%5BWurm%5D) 4 [Ghoultree](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGhoultree%5D) 4 [Splinterfright](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSplinterfright%5D) 4 [Gnaw to the Bone](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGnaw%5D+%5Bto%5D+%5Bthe%5D+%5BBone%5D) 4 [Mulch](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMulch%5D) 4 [Tracker's Instincts](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTracker%5D+%5BInstincts%5D) 3 [Garruk Relentless](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGarruk%5D+%5BRelentless%5D) 4 [Ranger's Guile](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRanger%5D+%5BGuile%5D) 
-
-##### Colorless (20)
-
-1 [Evolving Wilds](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEvolving%5D+%5BWilds%5D) 7 [Forest](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 4 [Hinterland Harbor](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHinterland%5D+%5BHarbor%5D) 6 [Island](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 2 [Shimmering Grotto](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShimmering%5D+%5BGrotto%5D) 
-
-75 Cards 
-
-##### 1 (8)
-
-4 [Avacyn's Pilgrim](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAvacyn%5D+%5BPilgrim%5D) 4 [Ranger's Guile](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRanger%5D+%5BGuile%5D) 
-
-##### 2 (20)
-
-4 [Boneyard Wurm](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBoneyard%5D+%5BWurm%5D) 4 [Deranged Assistant](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeranged%5D+%5BAssistant%5D) 4 [Screeching Skaab](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScreeching%5D+%5BSkaab%5D) 4 [Mulch](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMulch%5D) 4 [Tracker's Instincts](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTracker%5D+%5BInstincts%5D) 
-
-##### 3 (13)
-
-4 [Armored Skaab](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArmored%5D+%5BSkaab%5D) 1 [Skaab Ruinator](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkaab%5D+%5BRuinator%5D) 4 [Splinterfright](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSplinterfright%5D) 4 [Gnaw to the Bone](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGnaw%5D+%5Bto%5D+%5Bthe%5D+%5BBone%5D) 
-
-##### 4 (10)
-
-3 [Dungeon Geists](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDungeon%5D+%5BGeists%5D) 3 [Garruk Relentless](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGarruk%5D+%5BRelentless%5D) 4 [Undead Alchemist](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUndead%5D+%5BAlchemist%5D) 
-
-##### 8 (4)
-
-4 [Ghoultree](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGhoultree%5D) 
-
-55 Cards 
-
-##### Common (44)
-
-1 [Evolving Wilds](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEvolving%5D+%5BWilds%5D) 7 [Forest](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 6 [Island](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 2 [Shimmering Grotto](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShimmering%5D+%5BGrotto%5D) 4 [Armored Skaab](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArmored%5D+%5BSkaab%5D) 4 [Avacyn's Pilgrim](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAvacyn%5D+%5BPilgrim%5D) 4 [Deranged Assistant](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeranged%5D+%5BAssistant%5D) 4 [Screeching Skaab](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScreeching%5D+%5BSkaab%5D) 4 [Gnaw to the Bone](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGnaw%5D+%5Bto%5D+%5Bthe%5D+%5BBone%5D) 4 [Mulch](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMulch%5D) 4 [Ranger's Guile](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRanger%5D+%5BGuile%5D) 
-
-##### Uncommon (8)
-
-4 [Boneyard Wurm](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBoneyard%5D+%5BWurm%5D) 4 [Tracker's Instincts](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTracker%5D+%5BInstincts%5D) 
-
-##### Rare (19)
-
-4 [Hinterland Harbor](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHinterland%5D+%5BHarbor%5D) 4 [Ghoultree](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGhoultree%5D) 4 [Splinterfright](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSplinterfright%5D) 3 [Dungeon Geists](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDungeon%5D+%5BGeists%5D) 4 [Undead Alchemist](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUndead%5D+%5BAlchemist%5D) 
-
-##### Mythic (4)
-
-1 [Skaab Ruinator](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkaab%5D+%5BRuinator%5D) 3 [Garruk Relentless](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGarruk%5D+%5BRelentless%5D) 
-
-75 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Evolving+Wilds)
-
-[Deal Another Hand](https://web.archive.org/web/20120416000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Hinterland+Harbor)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Gnaw+to+the+Bone)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Ghoultree)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Evolving+Wilds)
-
-a:20:{i:0;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Evolving Wilds";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";}i:1;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Forest";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"7";}i:2;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Hinterland Harbor";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";}i:3;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Island";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"6";}i:4;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Shimmering Grotto";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"2";}i:5;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Armored Skaab";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:6;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Avacyn's Pilgrim";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:7;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Boneyard Wurm";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:8;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Deranged Assistant";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:9;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Ghoultree";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:10;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Screeching Skaab";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:11;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Skaab Ruinator";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:12;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Splinterfright";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:13;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Gnaw to the Bone";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"3";}i:14;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:5:"Mulch";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";}i:15;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Tracker's Instincts";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";}i:16;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Dungeon Geists";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";i:0;}i:17;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Garruk Relentless";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:12:"planeswalker";s:10:"deck\_count";i:0;}i:18;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Ranger's Guile";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";i:0;}i:19;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Undead Alchemist";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";i:0;}} 
-
-#### bparis15 (3-1)
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (18)
-
-4 [Champion of the Parish](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChampion%5D+%5Bof%5D+%5Bthe%5D+%5BParish%5D) 4 [Doomed Traveler](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDoomed%5D+%5BTraveler%5D) 3 [Fiend Hunter](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFiend%5D+%5BHunter%5D) 3 [Geist-Honored Monk](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGeist-Honored%5D+%5BMonk%5D) 4 [Hellrider](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHellrider%5D) 
-
-##### Sorcery (8)
-
-4 [Devil's Play](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDevil%5D+%5BPlay%5D) 4 [Gather the Townsfolk](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGather%5D+%5Bthe%5D+%5BTownsfolk%5D) 
-
-##### Instant (10)
-
-4 [Brimstone Volley](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrimstone%5D+%5BVolley%5D) 4 [Midnight Haunting](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMidnight%5D+%5BHaunting%5D) 2 [Rally the Peasants](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRally%5D+%5Bthe%5D+%5BPeasants%5D) 
-
-##### Land (24)
-
-4 [Clifftop Retreat](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BClifftop%5D+%5BRetreat%5D) 8 [Mountain](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 12 [Plains](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 
-
-60 Cards 
-
-##### Sideboard (15)
-
-1 [Fiend Hunter](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFiend%5D+%5BHunter%5D) 4 [Elite Inquisitor](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElite%5D+%5BInquisitor%5D) 2 [Geistflame](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGeistflame%5D) 2 [Purify the Grave](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPurify%5D+%5Bthe%5D+%5BGrave%5D) 3 [Slayer of the Wicked](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSlayer%5D+%5Bof%5D+%5Bthe%5D+%5BWicked%5D) 3 [Witchbane Orb](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWitchbane%5D+%5BOrb%5D) 
-
-##### White (34)
-
-4 [Champion of the Parish](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChampion%5D+%5Bof%5D+%5Bthe%5D+%5BParish%5D) 4 [Doomed Traveler](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDoomed%5D+%5BTraveler%5D) 4 [Fiend Hunter](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFiend%5D+%5BHunter%5D) 3 [Geist-Honored Monk](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGeist-Honored%5D+%5BMonk%5D) 4 [Gather the Townsfolk](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGather%5D+%5Bthe%5D+%5BTownsfolk%5D) 4 [Midnight Haunting](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMidnight%5D+%5BHaunting%5D) 2 [Rally the Peasants](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRally%5D+%5Bthe%5D+%5BPeasants%5D) 4 [Elite Inquisitor](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElite%5D+%5BInquisitor%5D) 2 [Purify the Grave](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPurify%5D+%5Bthe%5D+%5BGrave%5D) 3 [Slayer of the Wicked](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSlayer%5D+%5Bof%5D+%5Bthe%5D+%5BWicked%5D) 
-
-##### Red (14)
-
-4 [Hellrider](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHellrider%5D) 4 [Brimstone Volley](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrimstone%5D+%5BVolley%5D) 4 [Devil's Play](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDevil%5D+%5BPlay%5D) 2 [Geistflame](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGeistflame%5D) 
-
-##### Colorless (27)
-
-4 [Clifftop Retreat](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BClifftop%5D+%5BRetreat%5D) 8 [Mountain](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 12 [Plains](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 3 [Witchbane Orb](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWitchbane%5D+%5BOrb%5D) 
-
-75 Cards 
-
-##### 1 (16)
-
-4 [Champion of the Parish](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChampion%5D+%5Bof%5D+%5Bthe%5D+%5BParish%5D) 4 [Doomed Traveler](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDoomed%5D+%5BTraveler%5D) 4 [Devil's Play](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDevil%5D+%5BPlay%5D) 2 [Geistflame](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGeistflame%5D) 2 [Purify the Grave](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPurify%5D+%5Bthe%5D+%5BGrave%5D) 
-
-##### 2 (8)
-
-4 [Gather the Townsfolk](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGather%5D+%5Bthe%5D+%5BTownsfolk%5D) 4 [Elite Inquisitor](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElite%5D+%5BInquisitor%5D) 
-
-##### 3 (14)
-
-4 [Fiend Hunter](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFiend%5D+%5BHunter%5D) 4 [Brimstone Volley](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrimstone%5D+%5BVolley%5D) 4 [Midnight Haunting](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMidnight%5D+%5BHaunting%5D) 2 [Rally the Peasants](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRally%5D+%5Bthe%5D+%5BPeasants%5D) 
-
-##### 4 (10)
-
-4 [Hellrider](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHellrider%5D) 3 [Slayer of the Wicked](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSlayer%5D+%5Bof%5D+%5Bthe%5D+%5BWicked%5D) 3 [Witchbane Orb](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWitchbane%5D+%5BOrb%5D) 
-
-##### 5 (3)
-
-3 [Geist-Honored Monk](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGeist-Honored%5D+%5BMonk%5D) 
-
-51 Cards 
-
-##### Common (34)
-
-8 [Mountain](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 12 [Plains](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 4 [Doomed Traveler](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDoomed%5D+%5BTraveler%5D) 4 [Brimstone Volley](https://web.archive.org/web/20120416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrimstone%5D+%5BVolley%5D) 4
+<section class="archive-deck" data-deck id="jroleksy_-">
+<h2>jroleksy (4-0)</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Planeswalker (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGarruk%5D+%5BRelentless%5D">Garruk Relentless</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Creature (25)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDawntreader%5D+%5BElk%5D">Dawntreader Elk</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDaybreak%5D+%5BRanger%5D">Daybreak Ranger</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlayer%5D+%5Bof%5D+%5Bthe%5D+%5BHatebound%5D">Flayer of the Hatebound</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHuntmaster%5D+%5Bof%5D+%5Bthe%5D+%5BFells%5D">Huntmaster of the Fells</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMayor%5D+%5Bof%5D+%5BAvabruck%5D">Mayor of Avabruck</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPredator%5D+%5BOoze%5D">Predator Ooze</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStrangleroot%5D+%5BGeist%5D">Strangleroot Geist</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVorapede%5D">Vorapede</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (5)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlasphemous%5D+%5BAct%5D">Blasphemous Act</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDevil%5D+%5BPlay%5D">Devil's Play</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (26)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEvolving%5D+%5BWilds%5D">Evolving Wilds</a></li>
+<li data-quantity="15"><span class="archive-deck-quantity">15</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D">Forest</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKessig%5D+%5BWolf%5D+%5BRun%5D">Kessig Wolf Run</a></li>
+<li data-quantity="5"><span class="archive-deck-quantity">5</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D">Mountain</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (15)</h3>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlasphemous%5D+%5BAct%5D">Blasphemous Act</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDevil%5D+%5BPlay%5D">Devil's Play</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBramblecrush%5D">Bramblecrush</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHeretic%5D+%5BPunishment%5D">Heretic's Punishment</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D">Island</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNaturalize%5D">Naturalize</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRolling%5D+%5BTemblor%5D">Rolling Temblor</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUndead%5D+%5BAlchemist%5D">Undead Alchemist</a></li>
+</ul>
+</div>
+</div>
+</div>
+</section>
+
+<section class="archive-deck" data-deck id="meppage_-">
+<h2>Meppage (4-0)</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (21)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChampion%5D+%5Bof%5D+%5Bthe%5D+%5BParish%5D">Champion of the Parish</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDoomed%5D+%5BTraveler%5D">Doomed Traveler</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElite%5D+%5BInquisitor%5D">Elite Inquisitor</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFiend%5D+%5BHunter%5D">Fiend Hunter</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHellrider%5D">Hellrider</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThalia,%5D+%5BGuardian%5D+%5Bof%5D+%5BThraben%5D">Thalia, Guardian of Thraben</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (7)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDevil%5D+%5BPlay%5D">Devil's Play</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGather%5D+%5Bthe%5D+%5BTownsfolk%5D">Gather the Townsfolk</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (8)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrimstone%5D+%5BVolley%5D">Brimstone Volley</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMidnight%5D+%5BHaunting%5D">Midnight Haunting</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (24)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BClifftop%5D+%5BRetreat%5D">Clifftop Retreat</a></li>
+<li data-quantity="8"><span class="archive-deck-quantity">8</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D">Mountain</a></li>
+<li data-quantity="12"><span class="archive-deck-quantity">12</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D">Plains</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (15)</h3>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFiend%5D+%5BHunter%5D">Fiend Hunter</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGeistflame%5D">Geistflame</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPurify%5D+%5Bthe%5D+%5BGrave%5D">Purify the Grave</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSlayer%5D+%5Bof%5D+%5Bthe%5D+%5BWicked%5D">Slayer of the Wicked</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUrgent%5D+%5BExorcism%5D">Urgent Exorcism</a></li>
+</ul>
+</div>
+</div>
+</div>
+</section>
+
+<section class="archive-deck" data-deck id="nnja_kller_-">
+<h2>n1nja_k1ller (4-0)</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (21)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChampion%5D+%5Bof%5D+%5Bthe%5D+%5BParish%5D">Champion of the Parish</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCloistered%5D+%5BYouth%5D">Cloistered Youth</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDoomed%5D+%5BTraveler%5D">Doomed Traveler</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFiend%5D+%5BHunter%5D">Fiend Hunter</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGeist-Honored%5D+%5BMonk%5D">Geist-Honored Monk</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHellrider%5D">Hellrider</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (7)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDevil%5D+%5BPlay%5D">Devil's Play</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGather%5D+%5Bthe%5D+%5BTownsfolk%5D">Gather the Townsfolk</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (8)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrimstone%5D+%5BVolley%5D">Brimstone Volley</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMidnight%5D+%5BHaunting%5D">Midnight Haunting</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (24)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BClifftop%5D+%5BRetreat%5D">Clifftop Retreat</a></li>
+<li data-quantity="8"><span class="archive-deck-quantity">8</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D">Mountain</a></li>
+<li data-quantity="12"><span class="archive-deck-quantity">12</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D">Plains</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (15)</h3>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFiend%5D+%5BHunter%5D">Fiend Hunter</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElite%5D+%5BInquisitor%5D">Elite Inquisitor</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGeistflame%5D">Geistflame</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPurify%5D+%5Bthe%5D+%5BGrave%5D">Purify the Grave</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSilverchase%5D+%5BFox%5D">Silverchase Fox</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSlayer%5D+%5Bof%5D+%5Bthe%5D+%5BWicked%5D">Slayer of the Wicked</a></li>
+</ul>
+</div>
+</div>
+</div>
+</section>
+
+<section class="archive-deck" data-deck id="morandicebl_-">
+<h2>Morandicebl (4-0)</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (61)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (25)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArmored%5D+%5BSkaab%5D">Armored Skaab</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAvacyn%5D+%5BPilgrim%5D">Avacyn's Pilgrim</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBoneyard%5D+%5BWurm%5D">Boneyard Wurm</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeranged%5D+%5BAssistant%5D">Deranged Assistant</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGhoultree%5D">Ghoultree</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKessig%5D+%5BCagebreakers%5D">Kessig Cagebreakers</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkaab%5D+%5BRuinator%5D">Skaab Ruinator</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSplinterfright%5D">Splinterfright</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (11)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlasphemous%5D+%5BAct%5D">Blasphemous Act</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMulch%5D">Mulch</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTracker%5D+%5BInstincts%5D">Tracker's Instincts</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (3)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGnaw%5D+%5Bto%5D+%5Bthe%5D+%5BBone%5D">Gnaw to the Bone</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (22)</h4>
+<ul>
+<li data-quantity="7"><span class="archive-deck-quantity">7</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D">Forest</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHinterland%5D+%5BHarbor%5D">Hinterland Harbor</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D">Island</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKessig%5D+%5BWolf%5D+%5BRun%5D">Kessig Wolf Run</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D">Mountain</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShimmering%5D+%5BGrotto%5D">Shimmering Grotto</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSulfur%5D+%5BFalls%5D">Sulfur Falls</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (15)</h3>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSplinterfright%5D">Splinterfright</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlasphemous%5D+%5BAct%5D">Blasphemous Act</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAmbush%5D+%5BViper%5D">Ambush Viper</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrimstone%5D+%5BVolley%5D">Brimstone Volley</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGarruk%5D+%5BRelentless%5D">Garruk Relentless</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNaturalize%5D">Naturalize</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRanger%5D+%5BGuile%5D">Ranger's Guile</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUndead%5D+%5BAlchemist%5D">Undead Alchemist</a></li>
+</ul>
+</div>
+</div>
+</div>
+</section>
+
+<section class="archive-deck" data-deck id="strategized_-">
+<h2>Strategized (3-1)</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Planeswalker (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGarruk%5D+%5BRelentless%5D">Garruk Relentless</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Creature (26)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDawntreader%5D+%5BElk%5D">Dawntreader Elk</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDaybreak%5D+%5BRanger%5D">Daybreak Ranger</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlayer%5D+%5Bof%5D+%5Bthe%5D+%5BHatebound%5D">Flayer of the Hatebound</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHuntmaster%5D+%5Bof%5D+%5Bthe%5D+%5BFells%5D">Huntmaster of the Fells</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPredator%5D+%5BOoze%5D">Predator Ooze</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStrangleroot%5D+%5BGeist%5D">Strangleroot Geist</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVorapede%5D">Vorapede</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (4)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlasphemous%5D+%5BAct%5D">Blasphemous Act</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDevil%5D+%5BPlay%5D">Devil's Play</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (26)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEvolving%5D+%5BWilds%5D">Evolving Wilds</a></li>
+<li data-quantity="15"><span class="archive-deck-quantity">15</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D">Forest</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKessig%5D+%5BWolf%5D+%5BRun%5D">Kessig Wolf Run</a></li>
+<li data-quantity="5"><span class="archive-deck-quantity">5</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D">Mountain</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (15)</h3>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlasphemous%5D+%5BAct%5D">Blasphemous Act</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDevil%5D+%5BPlay%5D">Devil's Play</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHeretic%5D+%5BPunishment%5D">Heretic's Punishment</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D">Island</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRolling%5D+%5BTemblor%5D">Rolling Temblor</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTree%5D+%5Bof%5D+%5BRedemption%5D">Tree of Redemption</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUndead%5D+%5BAlchemist%5D">Undead Alchemist</a></li>
+</ul>
+</div>
+</div>
+</div>
+</section>
+
+<section class="archive-deck" data-deck id="ticki_-">
+<h2>ticki (3-1)</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (21)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChampion%5D+%5Bof%5D+%5Bthe%5D+%5BParish%5D">Champion of the Parish</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCloistered%5D+%5BYouth%5D">Cloistered Youth</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDoomed%5D+%5BTraveler%5D">Doomed Traveler</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFiend%5D+%5BHunter%5D">Fiend Hunter</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHellrider%5D">Hellrider</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThalia,%5D+%5BGuardian%5D+%5Bof%5D+%5BThraben%5D">Thalia, Guardian of Thraben</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (7)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDevil%5D+%5BPlay%5D">Devil's Play</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGather%5D+%5Bthe%5D+%5BTownsfolk%5D">Gather the Townsfolk</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (8)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrimstone%5D+%5BVolley%5D">Brimstone Volley</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMidnight%5D+%5BHaunting%5D">Midnight Haunting</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (24)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BClifftop%5D+%5BRetreat%5D">Clifftop Retreat</a></li>
+<li data-quantity="8"><span class="archive-deck-quantity">8</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D">Mountain</a></li>
+<li data-quantity="12"><span class="archive-deck-quantity">12</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D">Plains</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (15)</h3>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFiend%5D+%5BHunter%5D">Fiend Hunter</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGeistflame%5D">Geistflame</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPurify%5D+%5Bthe%5D+%5BGrave%5D">Purify the Grave</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSlayer%5D+%5Bof%5D+%5Bthe%5D+%5BWicked%5D">Slayer of the Wicked</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThraben%5D+%5BHeretic%5D">Thraben Heretic</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUrgent%5D+%5BExorcism%5D">Urgent Exorcism</a></li>
+</ul>
+</div>
+</div>
+</div>
+</section>
+
+<section class="archive-deck" data-deck id="ansonmoon_-">
+<h2>Ansonmoon (3-1)</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Planeswalker (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGarruk%5D+%5BRelentless%5D">Garruk Relentless</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Creature (6)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHuntmaster%5D+%5Bof%5D+%5Bthe%5D+%5BFells%5D">Huntmaster of the Fells</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOlivia%5D+%5BVoldaren%5D">Olivia Voldaren</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (9)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFaithless%5D+%5BLooting%5D">Faithless Looting</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRolling%5D+%5BTemblor%5D">Rolling Temblor</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSever%5D+%5Bthe%5D+%5BBloodline%5D">Sever the Bloodline</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (10)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrimstone%5D+%5BVolley%5D">Brimstone Volley</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGeistflame%5D">Geistflame</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTragic%5D+%5BSlip%5D">Tragic Slip</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (2)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWitchbane%5D+%5BOrb%5D">Witchbane Orb</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (3)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCurse%5D+%5Bof%5D+%5BDeath%5D+%5BHold%5D">Curse of Death's Hold</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (26)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEvolving%5D+%5BWilds%5D">Evolving Wilds</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D">Forest</a></li>
+<li data-quantity="9"><span class="archive-deck-quantity">9</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D">Mountain</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShimmering%5D+%5BGrotto%5D">Shimmering Grotto</a></li>
+<li data-quantity="6"><span class="archive-deck-quantity">6</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D">Swamp</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWoodland%5D+%5BCemetery%5D">Woodland Cemetery</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (15)</h3>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSever%5D+%5Bthe%5D+%5BBloodline%5D">Sever the Bloodline</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDaybreak%5D+%5BRanger%5D">Daybreak Ranger</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDevil%5D+%5BPlay%5D">Devil's Play</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFalkenrath%5D+%5BAristocrat%5D">Falkenrath Aristocrat</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNaturalize%5D">Naturalize</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNight%5D+%5BTerrors%5D">Night Terrors</a></li>
+</ul>
+</div>
+</div>
+</div>
+</section>
+
+<section class="archive-deck" data-deck id="toshiki_ogi_-">
+<h2>toshiki_ogi (3-1)</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (24)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChampion%5D+%5Bof%5D+%5Bthe%5D+%5BParish%5D">Champion of the Parish</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCloistered%5D+%5BYouth%5D">Cloistered Youth</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElite%5D+%5BInquisitor%5D">Elite Inquisitor</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFiend%5D+%5BHunter%5D">Fiend Hunter</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGeist-Honored%5D+%5BMonk%5D">Geist-Honored Monk</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHellrider%5D">Hellrider</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (7)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDevil%5D+%5BPlay%5D">Devil's Play</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGather%5D+%5Bthe%5D+%5BTownsfolk%5D">Gather the Townsfolk</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrimstone%5D+%5BVolley%5D">Brimstone Volley</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (25)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BClifftop%5D+%5BRetreat%5D">Clifftop Retreat</a></li>
+<li data-quantity="8"><span class="archive-deck-quantity">8</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D">Mountain</a></li>
+<li data-quantity="13"><span class="archive-deck-quantity">13</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D">Plains</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (15)</h3>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D">Plains</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlasphemous%5D+%5BAct%5D">Blasphemous Act</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHeretic%5D+%5BPunishment%5D">Heretic's Punishment</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIncreasing%5D+%5BDevotion%5D">Increasing Devotion</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSlayer%5D+%5Bof%5D+%5Bthe%5D+%5BWicked%5D">Slayer of the Wicked</a></li>
+</ul>
+</div>
+</div>
+</div>
+</section>
+
+<section class="archive-deck" data-deck id="knepps_-">
+<h2>Knepps (3-1)</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (18)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChampion%5D+%5Bof%5D+%5Bthe%5D+%5BParish%5D">Champion of the Parish</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDoomed%5D+%5BTraveler%5D">Doomed Traveler</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFiend%5D+%5BHunter%5D">Fiend Hunter</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGeist-Honored%5D+%5BMonk%5D">Geist-Honored Monk</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHellrider%5D">Hellrider</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (8)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDevil%5D+%5BPlay%5D">Devil's Play</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGather%5D+%5Bthe%5D+%5BTownsfolk%5D">Gather the Townsfolk</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (10)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrimstone%5D+%5BVolley%5D">Brimstone Volley</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMidnight%5D+%5BHaunting%5D">Midnight Haunting</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRally%5D+%5Bthe%5D+%5BPeasants%5D">Rally the Peasants</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (24)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BClifftop%5D+%5BRetreat%5D">Clifftop Retreat</a></li>
+<li data-quantity="8"><span class="archive-deck-quantity">8</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D">Mountain</a></li>
+<li data-quantity="12"><span class="archive-deck-quantity">12</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D">Plains</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (15)</h3>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFiend%5D+%5BHunter%5D">Fiend Hunter</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElite%5D+%5BInquisitor%5D">Elite Inquisitor</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGeistflame%5D">Geistflame</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPurify%5D+%5Bthe%5D+%5BGrave%5D">Purify the Grave</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSlayer%5D+%5Bof%5D+%5Bthe%5D+%5BWicked%5D">Slayer of the Wicked</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWitchbane%5D+%5BOrb%5D">Witchbane Orb</a></li>
+</ul>
+</div>
+</div>
+</div>
+</section>
+
+<section class="archive-deck" data-deck id="karateki_-">
+<h2>KarateKi24 (3-1)</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (18)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChampion%5D+%5Bof%5D+%5Bthe%5D+%5BParish%5D">Champion of the Parish</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDoomed%5D+%5BTraveler%5D">Doomed Traveler</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFiend%5D+%5BHunter%5D">Fiend Hunter</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGeist-Honored%5D+%5BMonk%5D">Geist-Honored Monk</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHellrider%5D">Hellrider</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (8)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDevil%5D+%5BPlay%5D">Devil's Play</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGather%5D+%5Bthe%5D+%5BTownsfolk%5D">Gather the Townsfolk</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (10)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrimstone%5D+%5BVolley%5D">Brimstone Volley</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMidnight%5D+%5BHaunting%5D">Midnight Haunting</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRally%5D+%5Bthe%5D+%5BPeasants%5D">Rally the Peasants</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (24)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BClifftop%5D+%5BRetreat%5D">Clifftop Retreat</a></li>
+<li data-quantity="8"><span class="archive-deck-quantity">8</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D">Mountain</a></li>
+<li data-quantity="12"><span class="archive-deck-quantity">12</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D">Plains</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (15)</h3>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFiend%5D+%5BHunter%5D">Fiend Hunter</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElite%5D+%5BInquisitor%5D">Elite Inquisitor</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGeistflame%5D">Geistflame</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPurify%5D+%5Bthe%5D+%5BGrave%5D">Purify the Grave</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSlayer%5D+%5Bof%5D+%5Bthe%5D+%5BWicked%5D">Slayer of the Wicked</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWitchbane%5D+%5BOrb%5D">Witchbane Orb</a></li>
+</ul>
+</div>
+</div>
+</div>
+</section>
+
+<section class="archive-deck" data-deck id="countrycrock_-">
+<h2>CountryCrock8288 (3-1)</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Planeswalker (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGarruk%5D+%5BRelentless%5D">Garruk Relentless</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Creature (8)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHuntmaster%5D+%5Bof%5D+%5Bthe%5D+%5BFells%5D">Huntmaster of the Fells</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSnapcaster%5D+%5BMage%5D">Snapcaster Mage</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (6)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlasphemous%5D+%5BAct%5D">Blasphemous Act</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDevil%5D+%5BPlay%5D">Devil's Play</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (16)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrimstone%5D+%5BVolley%5D">Brimstone Volley</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDesperate%5D+%5BRavings%5D">Desperate Ravings</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDissipate%5D">Dissipate</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGeistflame%5D">Geistflame</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThought%5D+%5BScour%5D">Thought Scour</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (26)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEvolving%5D+%5BWilds%5D">Evolving Wilds</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D">Forest</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHinterland%5D+%5BHarbor%5D">Hinterland Harbor</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D">Island</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKessig%5D+%5BWolf%5D+%5BRun%5D">Kessig Wolf Run</a></li>
+<li data-quantity="7"><span class="archive-deck-quantity">7</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D">Mountain</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSulfur%5D+%5BFalls%5D">Sulfur Falls</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (15)</h3>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDissipate%5D">Dissipate</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDaybreak%5D+%5BRanger%5D">Daybreak Ranger</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDungeon%5D+%5BGeists%5D">Dungeon Geists</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMemory%5D+%5BJourney%5D">Memory's Journey</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTree%5D+%5Bof%5D+%5BRedemption%5D">Tree of Redemption</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWitchbane%5D+%5BOrb%5D">Witchbane Orb</a></li>
+</ul>
+</div>
+</div>
+</div>
+</section>
+
+<section class="archive-deck" data-deck id="bbd_-">
+<h2>BBD (3-1)</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Planeswalker (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGarruk%5D+%5BRelentless%5D">Garruk Relentless</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Creature (8)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHuntmaster%5D+%5Bof%5D+%5Bthe%5D+%5BFells%5D">Huntmaster of the Fells</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSnapcaster%5D+%5BMage%5D">Snapcaster Mage</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (6)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlasphemous%5D+%5BAct%5D">Blasphemous Act</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDevil%5D+%5BPlay%5D">Devil's Play</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (16)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrimstone%5D+%5BVolley%5D">Brimstone Volley</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDesperate%5D+%5BRavings%5D">Desperate Ravings</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDissipate%5D">Dissipate</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGeistflame%5D">Geistflame</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThought%5D+%5BScour%5D">Thought Scour</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (26)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEvolving%5D+%5BWilds%5D">Evolving Wilds</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D">Forest</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHinterland%5D+%5BHarbor%5D">Hinterland Harbor</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D">Island</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKessig%5D+%5BWolf%5D+%5BRun%5D">Kessig Wolf Run</a></li>
+<li data-quantity="7"><span class="archive-deck-quantity">7</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D">Mountain</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSulfur%5D+%5BFalls%5D">Sulfur Falls</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (15)</h3>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDissipate%5D">Dissipate</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDaybreak%5D+%5BRanger%5D">Daybreak Ranger</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDungeon%5D+%5BGeists%5D">Dungeon Geists</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMemory%5D+%5BJourney%5D">Memory's Journey</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTree%5D+%5Bof%5D+%5BRedemption%5D">Tree of Redemption</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWitchbane%5D+%5BOrb%5D">Witchbane Orb</a></li>
+</ul>
+</div>
+</div>
+</div>
+</section>
+
+<section class="archive-deck" data-deck id="algoflotaenelwater_-">
+<h2>AlgoFlotaEnElWater (3-1)</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (23)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChampion%5D+%5Bof%5D+%5Bthe%5D+%5BParish%5D">Champion of the Parish</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCloistered%5D+%5BYouth%5D">Cloistered Youth</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDoomed%5D+%5BTraveler%5D">Doomed Traveler</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFiend%5D+%5BHunter%5D">Fiend Hunter</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGeist-Honored%5D+%5BMonk%5D">Geist-Honored Monk</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHellrider%5D">Hellrider</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSilverchase%5D+%5BFox%5D">Silverchase Fox</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (5)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDevil%5D+%5BPlay%5D">Devil's Play</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGather%5D+%5Bthe%5D+%5BTownsfolk%5D">Gather the Townsfolk</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (8)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrimstone%5D+%5BVolley%5D">Brimstone Volley</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMidnight%5D+%5BHaunting%5D">Midnight Haunting</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (24)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BClifftop%5D+%5BRetreat%5D">Clifftop Retreat</a></li>
+<li data-quantity="8"><span class="archive-deck-quantity">8</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D">Mountain</a></li>
+<li data-quantity="12"><span class="archive-deck-quantity">12</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D">Plains</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (15)</h3>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFiend%5D+%5BHunter%5D">Fiend Hunter</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlasphemous%5D+%5BAct%5D">Blasphemous Act</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElite%5D+%5BInquisitor%5D">Elite Inquisitor</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPurify%5D+%5Bthe%5D+%5BGrave%5D">Purify the Grave</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSlayer%5D+%5Bof%5D+%5Bthe%5D+%5BWicked%5D">Slayer of the Wicked</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTribute%5D+%5Bto%5D+%5BHunger%5D">Tribute to Hunger</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVoiceless%5D+%5BSpirit%5D">Voiceless Spirit</a></li>
+</ul>
+</div>
+</div>
+</div>
+</section>
+
+<section class="archive-deck" data-deck id="gravitylord_-">
+<h2>Gravitylord (3-1)</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Planeswalker (3)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGarruk%5D+%5BRelentless%5D">Garruk Relentless</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Creature (23)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDawntreader%5D+%5BElk%5D">Dawntreader Elk</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHuntmaster%5D+%5Bof%5D+%5Bthe%5D+%5BFells%5D">Huntmaster of the Fells</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPredator%5D+%5BOoze%5D">Predator Ooze</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStrangleroot%5D+%5BGeist%5D">Strangleroot Geist</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVorapede%5D">Vorapede</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BYoung%5D+%5BWolf%5D">Young Wolf</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (6)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlasphemous%5D+%5BAct%5D">Blasphemous Act</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDevil%5D+%5BPlay%5D">Devil's Play</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (3)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGeistflame%5D">Geistflame</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (25)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEvolving%5D+%5BWilds%5D">Evolving Wilds</a></li>
+<li data-quantity="12"><span class="archive-deck-quantity">12</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D">Forest</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKessig%5D+%5BWolf%5D+%5BRun%5D">Kessig Wolf Run</a></li>
+<li data-quantity="7"><span class="archive-deck-quantity">7</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D">Mountain</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (15)</h3>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDevil%5D+%5BPlay%5D">Devil's Play</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHeretic%5D+%5BPunishment%5D">Heretic's Punishment</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMayor%5D+%5Bof%5D+%5BAvabruck%5D">Mayor of Avabruck</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNaturalize%5D">Naturalize</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRolling%5D+%5BTemblor%5D">Rolling Temblor</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTree%5D+%5Bof%5D+%5BRedemption%5D">Tree of Redemption</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWitchbane%5D+%5BOrb%5D">Witchbane Orb</a></li>
+</ul>
+</div>
+</div>
+</div>
+</section>
+
+<section class="archive-deck" data-deck id="blaster_-">
+<h2>blaster27 (3-1)</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (12)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDelver%5D+%5Bof%5D+%5BSecrets%5D">Delver of Secrets</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInvisible%5D+%5BStalker%5D">Invisible Stalker</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStromkirk%5D+%5BNoble%5D">Stromkirk Noble</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDevil%5D+%5BPlay%5D">Devil's Play</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (11)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrimstone%5D+%5BVolley%5D">Brimstone Volley</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDissipate%5D">Dissipate</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGeistflame%5D">Geistflame</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (2)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BButcher%5D+%5BCleaver%5D">Butcher's Cleaver</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (8)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFuror%5D+%5Bof%5D+%5Bthe%5D+%5BBitten%5D">Furor of the Bitten</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpectral%5D+%5BFlight%5D">Spectral Flight</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (23)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHinterland%5D+%5BHarbor%5D">Hinterland Harbor</a></li>
+<li data-quantity="6"><span class="archive-deck-quantity">6</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D">Island</a></li>
+<li data-quantity="11"><span class="archive-deck-quantity">11</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D">Mountain</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSulfur%5D+%5BFalls%5D">Sulfur Falls</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (15)</h3>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BButcher%5D+%5BCleaver%5D">Butcher's Cleaver</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAncient%5D+%5BGrudge%5D">Ancient Grudge</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMemory%5D+%5BJourney%5D">Memory's Journey</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRolling%5D+%5BTemblor%5D">Rolling Temblor</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSilent%5D+%5BDeparture%5D">Silent Departure</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWitchbane%5D+%5BOrb%5D">Witchbane Orb</a></li>
+</ul>
+</div>
+</div>
+</div>
+</section>
+
+<section class="archive-deck" data-deck id="duncan_-">
+<h2>duncan21 (3-1)</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (29)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArmored%5D+%5BSkaab%5D">Armored Skaab</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAvacyn%5D+%5BPilgrim%5D">Avacyn's Pilgrim</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBoneyard%5D+%5BWurm%5D">Boneyard Wurm</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeranged%5D+%5BAssistant%5D">Deranged Assistant</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGhoultree%5D">Ghoultree</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScreeching%5D+%5BSkaab%5D">Screeching Skaab</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkaab%5D+%5BRuinator%5D">Skaab Ruinator</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSplinterfright%5D">Splinterfright</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (8)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMulch%5D">Mulch</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTracker%5D+%5BInstincts%5D">Tracker's Instincts</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (3)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGnaw%5D+%5Bto%5D+%5Bthe%5D+%5BBone%5D">Gnaw to the Bone</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (20)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEvolving%5D+%5BWilds%5D">Evolving Wilds</a></li>
+<li data-quantity="7"><span class="archive-deck-quantity">7</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D">Forest</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHinterland%5D+%5BHarbor%5D">Hinterland Harbor</a></li>
+<li data-quantity="6"><span class="archive-deck-quantity">6</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D">Island</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShimmering%5D+%5BGrotto%5D">Shimmering Grotto</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (15)</h3>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGnaw%5D+%5Bto%5D+%5Bthe%5D+%5BBone%5D">Gnaw to the Bone</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDungeon%5D+%5BGeists%5D">Dungeon Geists</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGarruk%5D+%5BRelentless%5D">Garruk Relentless</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRanger%5D+%5BGuile%5D">Ranger's Guile</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUndead%5D+%5BAlchemist%5D">Undead Alchemist</a></li>
+</ul>
+</div>
+</div>
+</div>
+</section>
+
+<section class="archive-deck" data-deck id="bparis_-">
+<h2>bparis15 (3-1)</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (18)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChampion%5D+%5Bof%5D+%5Bthe%5D+%5BParish%5D">Champion of the Parish</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDoomed%5D+%5BTraveler%5D">Doomed Traveler</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFiend%5D+%5BHunter%5D">Fiend Hunter</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGeist-Honored%5D+%5BMonk%5D">Geist-Honored Monk</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHellrider%5D">Hellrider</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (8)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDevil%5D+%5BPlay%5D">Devil's Play</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGather%5D+%5Bthe%5D+%5BTownsfolk%5D">Gather the Townsfolk</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (10)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrimstone%5D+%5BVolley%5D">Brimstone Volley</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMidnight%5D+%5BHaunting%5D">Midnight Haunting</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRally%5D+%5Bthe%5D+%5BPeasants%5D">Rally the Peasants</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (24)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BClifftop%5D+%5BRetreat%5D">Clifftop Retreat</a></li>
+<li data-quantity="8"><span class="archive-deck-quantity">8</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D">Mountain</a></li>
+<li data-quantity="12"><span class="archive-deck-quantity">12</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D">Plains</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (15)</h3>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFiend%5D+%5BHunter%5D">Fiend Hunter</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElite%5D+%5BInquisitor%5D">Elite Inquisitor</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGeistflame%5D">Geistflame</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPurify%5D+%5Bthe%5D+%5BGrave%5D">Purify the Grave</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSlayer%5D+%5Bof%5D+%5Bthe%5D+%5BWicked%5D">Slayer of the Wicked</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWitchbane%5D+%5BOrb%5D">Witchbane Orb</a></li>
+</ul>
+</div>
+</div>
+</div>
+</section>

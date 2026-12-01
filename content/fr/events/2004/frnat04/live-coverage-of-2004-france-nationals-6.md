@@ -85,32 +85,55 @@ C'est son 8e championnat de France, autant dire qu'il fait parti des dinosaures 
 
 Pour le construit, il a testé 2h en tout et pour tout et le seul deck qu'il a trouvé sympa à jouer fut Tooth and Nail. De plus, il l'avait un peu testé par le passé (pour le CR) donc il sait le jouer correctement. C'est pourquoi il le joue aujourd'hui.
 
-[![View a sample hand of this deck](https://i.ormos.uk/b4/b1/b4b1cd4db83413dd60cb392a5774d1cb699cdbad1c855057956f91e70ab413bc.png)](https://web.archive.org/web/20090603234157/https://www.wizards.com/magic/samplehand.asp?x=mtgevent/frnat04/feat4&decknum=1) 
-
-[![Download a .dek file for use in Magic Online](https://i.ormos.uk/7d/67/7d67a37edff07800cb466fa53a1880fe4f5a9f5af21d4a85210e22956ee20ec0.png)](https://web.archive.org/web/20130629232036/https://www.wizards.com/magic/mtgeventfrnat04feat4x1.dek?x=mtgevent/frnat04/feat4&decknum=1) 
-
-  
- 
-
-<table>&#10;          <tbody><tr>&#10;            <td colspan="2">&#10;              <p>Main Deck</p>&#10;              <p>60 cards&#10;									</p>&#10;            </td>&#10;            <td>&#10;          </td></tr>&#10;          <tr>&#10;            <td>6 &#10;&#10;		<a>foret</a><br><hr>6 lands<br><br><hr>0 creatures<br><br></td>&#10;            <td>4 &#10;&#10;		<a>bibule du voyageur</a><br>4 &#10;&#10;		<a>centrale énergétique d’urza</a><br>2 &#10;&#10;		<a>colosse de sombracier</a><br>4 &#10;&#10;		<a>contreforts boisés</a><br>1 &#10;&#10;		<a>duplicant</a><br>4 &#10;&#10;		<a>eternal witness</a><br>4 &#10;&#10;		<a>fenaison et semance</a><br>4 &#10;&#10;		<a>mine d’urza</a><br>1 &#10;&#10;		<a>montagne</a><br>2 &#10;&#10;		<a>oblivion stone</a><br>3 &#10;&#10;		<a>pyroclasm</a><br>3 &#10;&#10;		<a>simulacre solennel</a><br>4 &#10;&#10;		<a>sylvan scrying</a><br>4 &#10;&#10;		<a>tooth and nail</a><br>4 &#10;&#10;		<a>tour d’urza</a><br>1 &#10;&#10;		<a>triskellion</a><br>1 &#10;&#10;		<a>vampire de méphidross</a><br>4 &#10;&#10;		<a>viridian shaman</a><br><hr>54 other spells<br><br></td>&#10;            <td>&#10;              <div>&#10;                &#10;              </div>&#10;              <div>&#10;                <div>&#10;                  <b>&#10;                    <i>Sideboard</i>&#10;                  </b>&#10;                </div>2 &#10;&#10;		<a>duplicant</a><br>4 &#10;&#10;		<a>mindslaver</a><br>4 &#10;&#10;		<a>naturalisation</a><br>4 &#10;&#10;		<a>oxidise</a><br>1 &#10;&#10;		<a>pyroclasm</a><br><hr>15 sideboard cards<br><br></div>&#10;            </td>&#10;          </tr>&#10;        </tbody></table>
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&multiverseid=10100000&type=card) 
-
-  
- 
-
-  
-
-Pour le type 3, sa préparation consiste en 3 drafts.
-
-Ses conseils de sioux : tester plus que lui.
-
-Ses pronostics pour le top 8 : David Norgeot, si personne ne remarque l'aboshan dans son draft.  
- Jozef Goldberg, s'il était qualifié.  
- Lionel Benezech, s'il était venu.  
- Kipik (Thierry Tregaro), si tous les autres se font disqualifier.  
- Stéphane Blanchon, s'il n'arbitrait pas.  
- Antoine Ruel, si ce n'est lui, c'est donc son frère.  
- Karim Aouidad, si tous les supporters de la Main Rouge sont avec lui.  
- Lui-même, si le plan se déroule sans accroc.  
- Stéphane Manaranche, si c'était un top 9.
+<section class="archive-deck" data-deck>
+<h2>Deck</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>6 lands</h4>
+<ul>
+<li data-quantity="6"><span class="archive-deck-quantity">6</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=foret">foret</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>54 other spells</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=bibule+du+voyageur">bibule du voyageur</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=centrale+%C3%A9nerg%C3%A9tique+d%E2%80%99urza">centrale énergétique d’urza</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=colosse+de+sombracier">colosse de sombracier</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=contreforts+bois%C3%A9s">contreforts boisés</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=duplicant">duplicant</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=eternal+witness">eternal witness</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=fenaison+et+semance">fenaison et semance</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=mine+d%E2%80%99urza">mine d’urza</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=montagne">montagne</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=oblivion+stone">oblivion stone</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=pyroclasm">pyroclasm</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=simulacre+solennel">simulacre solennel</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=sylvan+scrying">sylvan scrying</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=tooth+and+nail">tooth and nail</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=tour+d%E2%80%99urza">tour d’urza</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=triskellion">triskellion</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=vampire+de+m%C3%A9phidross">vampire de méphidross</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=viridian+shaman">viridian shaman</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (15)</h3>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=duplicant">duplicant</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=mindslaver">mindslaver</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=naturalisation">naturalisation</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=oxidise">oxidise</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=pyroclasm">pyroclasm</a></li>
+</ul>
+</div>
+</div>
+</div>
+<p><a href="https://www.wizards.com/magic/mtgeventfrnat04feat4x1.dek?x=mtgevent/frnat04/feat4&amp;decknum=1">Download Magic Online deck</a></p>
+</section>

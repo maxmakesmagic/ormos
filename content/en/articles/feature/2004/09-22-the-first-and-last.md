@@ -78,113 +78,68 @@ In honor of Combo Week, I thought that we'd go over some of history's most iconi
 
 Now many legends of the game have been successful with decks that at least LOOK like combo decks and kind of function that way. Marc Hernandez nearly won the World Championships with an [Icy Manipulator](https://web.archive.org/web/20040922000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Icy+Manipulator) + [Winter Orb](https://web.archive.org/web/20040922000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Winter+Orb) lock and the 1996 US National Championships was dominated by a number of familiar names all piloting a deck that fed its Stasis with multiple Howling Mine draws per turn; but to my mind, these decks were control decks that could lock the board. That they did it in a certain way doesn't distinguish that plan from Brian Weissman's locking an opponent down with [Moat](https://web.archive.org/web/20040922000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Moat) and [Disrupting Scepter](https://web.archive.org/web/20040922000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Disrupting+Scepter) in my mind. To me, the first great combination deck is this one:
 
-#### ProsBloom
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Sorcery (14)
-
-1 [Drain Life](https://web.archive.org/web/20040922000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDrain%5D+%5BLife%5D) 4 [Infernal Contract](https://web.archive.org/web/20040922000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInfernal%5D+%5BContract%5D) 1 [Elven Cache](https://web.archive.org/web/20040922000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElven%5D+%5BCache%5D) 4 [Natural Balance](https://web.archive.org/web/20040922000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNatural%5D+%5BBalance%5D) 4 [Prosperity](https://web.archive.org/web/20040922000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BProsperity%5D) 
-
-##### Instant (13)
-
-4 [Impulse](https://web.archive.org/web/20040922000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BImpulse%5D) 4 [Vampiric Tutor](https://web.archive.org/web/20040922000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVampiric%5D+%5BTutor%5D) 1 [Three Wishes](https://web.archive.org/web/20040922000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThree%5D+%5BWishes%5D) 2 [Memory Lapse](https://web.archive.org/web/20040922000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMemory%5D+%5BLapse%5D) 1 [Power Sink](https://web.archive.org/web/20040922000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPower%5D+%5BSink%5D) 1 [Emerald Charm](https://web.archive.org/web/20040922000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEmerald%5D+%5BCharm%5D) 
-
-##### Enchantment (8)
-
-4 [Cadaverous Bloom](https://web.archive.org/web/20040922000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCadaverous%5D+%5BBloom%5D) 4 [Squandered Resources](https://web.archive.org/web/20040922000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSquandered%5D+%5BResources%5D) 
-
-##### Land (25)
-
-4 [Undiscovered Paradise](https://web.archive.org/web/20040922000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUndiscovered%5D+%5BParadise%5D) 3 [Bad River](https://web.archive.org/web/20040922000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBad%5D+%5BRiver%5D) 7 [Forest](https://web.archive.org/web/20040922000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 6 [Swamp](https://web.archive.org/web/20040922000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 5 [Island](https://web.archive.org/web/20040922000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 
-
-60 Cards 
-
-##### Sideboard (15)
-
-1 [Memory Lapse](https://web.archive.org/web/20040922000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMemory%5D+%5BLapse%5D) 1 [Power Sink](https://web.archive.org/web/20040922000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPower%5D+%5BSink%5D) 1 [Elven Cache](https://web.archive.org/web/20040922000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElven%5D+%5BCache%5D) 3 [Emerald Charm](https://web.archive.org/web/20040922000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEmerald%5D+%5BCharm%5D) 3 [City of Solitude](https://web.archive.org/web/20040922000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCity%5D+%5Bof%5D+%5BSolitude%5D) 4 [Elephant Grass](https://web.archive.org/web/20040922000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElephant%5D+%5BGrass%5D) 2 [Wall of Roots](https://web.archive.org/web/20040922000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWall%5D+%5Bof%5D+%5BRoots%5D) 
-
-##### Blue (14)
-
-4 [Impulse](https://web.archive.org/web/20040922000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BImpulse%5D) 1 [Three Wishes](https://web.archive.org/web/20040922000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThree%5D+%5BWishes%5D) 3 [Memory Lapse](https://web.archive.org/web/20040922000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMemory%5D+%5BLapse%5D) 2 [Power Sink](https://web.archive.org/web/20040922000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPower%5D+%5BSink%5D) 4 [Prosperity](https://web.archive.org/web/20040922000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BProsperity%5D) 
-
-##### Black (9)
-
-1 [Drain Life](https://web.archive.org/web/20040922000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDrain%5D+%5BLife%5D) 4 [Infernal Contract](https://web.archive.org/web/20040922000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInfernal%5D+%5BContract%5D) 4 [Vampiric Tutor](https://web.archive.org/web/20040922000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVampiric%5D+%5BTutor%5D) 
-
-##### Green (19)
-
-2 [Elven Cache](https://web.archive.org/web/20040922000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElven%5D+%5BCache%5D) 4 [Emerald Charm](https://web.archive.org/web/20040922000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEmerald%5D+%5BCharm%5D) 4 [Natural Balance](https://web.archive.org/web/20040922000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNatural%5D+%5BBalance%5D) 3 [City of Solitude](https://web.archive.org/web/20040922000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCity%5D+%5Bof%5D+%5BSolitude%5D) 4 [Elephant Grass](https://web.archive.org/web/20040922000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElephant%5D+%5BGrass%5D) 2 [Wall of Roots](https://web.archive.org/web/20040922000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWall%5D+%5Bof%5D+%5BRoots%5D) 
-
-##### Multi colored (8)
-
-4 [Cadaverous Bloom](https://web.archive.org/web/20040922000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCadaverous%5D+%5BBloom%5D) 4 [Squandered Resources](https://web.archive.org/web/20040922000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSquandered%5D+%5BResources%5D) 
-
-##### Colorless (25)
-
-4 [Undiscovered Paradise](https://web.archive.org/web/20040922000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUndiscovered%5D+%5BParadise%5D) 3 [Bad River](https://web.archive.org/web/20040922000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBad%5D+%5BRiver%5D) 7 [Forest](https://web.archive.org/web/20040922000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 6 [Swamp](https://web.archive.org/web/20040922000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 5 [Island](https://web.archive.org/web/20040922000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 
-
-75 Cards 
-
-##### 1 (18)
-
-4 [Vampiric Tutor](https://web.archive.org/web/20040922000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVampiric%5D+%5BTutor%5D) 2 [Power Sink](https://web.archive.org/web/20040922000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPower%5D+%5BSink%5D) 4 [Emerald Charm](https://web.archive.org/web/20040922000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEmerald%5D+%5BCharm%5D) 4 [Prosperity](https://web.archive.org/web/20040922000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BProsperity%5D) 4 [Elephant Grass](https://web.archive.org/web/20040922000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElephant%5D+%5BGrass%5D) 
-
-##### 2 (14)
-
-1 [Drain Life](https://web.archive.org/web/20040922000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDrain%5D+%5BLife%5D) 4 [Impulse](https://web.archive.org/web/20040922000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BImpulse%5D) 3 [Memory Lapse](https://web.archive.org/web/20040922000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMemory%5D+%5BLapse%5D) 4 [Squandered Resources](https://web.archive.org/web/20040922000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSquandered%5D+%5BResources%5D) 2 [Wall of Roots](https://web.archive.org/web/20040922000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWall%5D+%5Bof%5D+%5BRoots%5D) 
-
-##### 3 (8)
-
-4 [Infernal Contract](https://web.archive.org/web/20040922000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInfernal%5D+%5BContract%5D) 1 [Three Wishes](https://web.archive.org/web/20040922000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThree%5D+%5BWishes%5D) 3 [City of Solitude](https://web.archive.org/web/20040922000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCity%5D+%5Bof%5D+%5BSolitude%5D) 
-
-##### 4 (6)
-
-2 [Elven Cache](https://web.archive.org/web/20040922000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElven%5D+%5BCache%5D) 4 [Natural Balance](https://web.archive.org/web/20040922000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNatural%5D+%5BBalance%5D) 
-
-##### 5 (4)
-
-4 [Cadaverous Bloom](https://web.archive.org/web/20040922000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCadaverous%5D+%5BBloom%5D) 
-
-50 Cards 
-
-##### Common (31)
-
-7 [Forest](https://web.archive.org/web/20040922000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 6 [Swamp](https://web.archive.org/web/20040922000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 5 [Island](https://web.archive.org/web/20040922000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 1 [Drain Life](https://web.archive.org/web/20040922000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDrain%5D+%5BLife%5D) 4 [Impulse](https://web.archive.org/web/20040922000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BImpulse%5D) 2 [Elven Cache](https://web.archive.org/web/20040922000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElven%5D+%5BCache%5D) 4 [Emerald Charm](https://web.archive.org/web/20040922000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEmerald%5D+%5BCharm%5D) 2 [Wall of Roots](https://web.archive.org/web/20040922000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWall%5D+%5Bof%5D+%5BRoots%5D) 
-
-##### Uncommon (13)
-
-3 [Bad River](https://web.archive.org/web/20040922000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBad%5D+%5BRiver%5D) 2 [Power Sink](https://web.archive.org/web/20040922000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPower%5D+%5BSink%5D) 4 [Prosperity](https://web.archive.org/web/20040922000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BProsperity%5D) 4 [Elephant Grass](https://web.archive.org/web/20040922000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElephant%5D+%5BGrass%5D) 
-
-##### Rare (27)
-
-4 [Undiscovered Paradise](https://web.archive.org/web/20040922000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUndiscovered%5D+%5BParadise%5D) 4 [Cadaverous Bloom](https://web.archive.org/web/20040922000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCadaverous%5D+%5BBloom%5D) 4 [Infernal Contract](https://web.archive.org/web/20040922000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInfernal%5D+%5BContract%5D) 1 [Three Wishes](https://web.archive.org/web/20040922000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThree%5D+%5BWishes%5D) 3 [Memory Lapse](https://web.archive.org/web/20040922000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMemory%5D+%5BLapse%5D) 4 [Natural Balance](https://web.archive.org/web/20040922000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNatural%5D+%5BBalance%5D) 4 [Squandered Resources](https://web.archive.org/web/20040922000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSquandered%5D+%5BResources%5D) 3 [City of Solitude](https://web.archive.org/web/20040922000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCity%5D+%5Bof%5D+%5BSolitude%5D) 
-
-##### Mythic (4)
-
-4 [Vampiric Tutor](https://web.archive.org/web/20040922000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVampiric%5D+%5BTutor%5D) 
-
-75 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Undiscovered+Paradise)
-
-[Deal Another Hand](https://web.archive.org/web/20040922000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Prosperity)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Bad+River)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Memory+Lapse)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Squandered+Resources)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Squandered+Resources)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Natural+Balance)
-
-a:21:{i:0;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:21:"Undiscovered Paradise";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Bad River";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"7";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Forest";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"6";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:5:"Swamp";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"5";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Island";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Cadaverous Bloom";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Drain Life";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Infernal Contract";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:7:"Impulse";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Vampiric Tutor";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Three Wishes";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Memory Lapse";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Power Sink";s:22:"field\_card\_image\_front";a:0:{}}}i:13;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Elven Cache";s:22:"field\_card\_image\_front";a:0:{}}}i:14;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Emerald Charm";s:22:"field\_card\_image\_front";a:0:{}}}i:15;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Natural Balance";s:22:"field\_card\_image\_front";a:0:{}}}i:16;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Prosperity";s:22:"field\_card\_image\_front";a:0:{}}}i:17;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Squandered Resources";s:22:"field\_card\_image\_front";a:0:{}}}i:18;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"City of Solitude";s:22:"field\_card\_image\_front";a:0:{}}}i:19;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Elephant Grass";s:22:"field\_card\_image\_front";a:0:{}}}i:20;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Wall of Roots";s:22:"field\_card\_image\_front";a:0:{}}}} 
+<section class="archive-deck" data-deck id="prosbloom">
+<h2>ProsBloom</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Sorcery (14)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDrain%5D+%5BLife%5D">Drain Life</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInfernal%5D+%5BContract%5D">Infernal Contract</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElven%5D+%5BCache%5D">Elven Cache</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNatural%5D+%5BBalance%5D">Natural Balance</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BProsperity%5D">Prosperity</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (13)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BImpulse%5D">Impulse</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVampiric%5D+%5BTutor%5D">Vampiric Tutor</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThree%5D+%5BWishes%5D">Three Wishes</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMemory%5D+%5BLapse%5D">Memory Lapse</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPower%5D+%5BSink%5D">Power Sink</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEmerald%5D+%5BCharm%5D">Emerald Charm</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (8)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCadaverous%5D+%5BBloom%5D">Cadaverous Bloom</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSquandered%5D+%5BResources%5D">Squandered Resources</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (25)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUndiscovered%5D+%5BParadise%5D">Undiscovered Paradise</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBad%5D+%5BRiver%5D">Bad River</a></li>
+<li data-quantity="7"><span class="archive-deck-quantity">7</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D">Forest</a></li>
+<li data-quantity="6"><span class="archive-deck-quantity">6</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D">Swamp</a></li>
+<li data-quantity="5"><span class="archive-deck-quantity">5</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D">Island</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (15)</h3>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMemory%5D+%5BLapse%5D">Memory Lapse</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPower%5D+%5BSink%5D">Power Sink</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElven%5D+%5BCache%5D">Elven Cache</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEmerald%5D+%5BCharm%5D">Emerald Charm</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCity%5D+%5Bof%5D+%5BSolitude%5D">City of Solitude</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElephant%5D+%5BGrass%5D">Elephant Grass</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWall%5D+%5Bof%5D+%5BRoots%5D">Wall of Roots</a></li>
+</ul>
+</div>
+</div>
+</div>
+</section>
 
 Mike Long won PT Paris in 1997 with one of the most innovative decks in the history of **Magic**. This deck taught us much about how to correctly build decks of a particular plan, and its principles continue to guide design today. If you don't know how Mike's deck works, its goal is to power out a lethal Drain Life as the last spell. Typically this is done by having a [Cadaverous Bloom](https://web.archive.org/web/20040922000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cadaverous+Bloom) in play and enough cards in hand to make sufficient black mana to kill the opponent. Cards in hand are fueled by [Prosperity](https://web.archive.org/web/20040922000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Prosperity) and [Infernal Contract](https://web.archive.org/web/20040922000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Infernal+Contract). [Cadaverous Bloom](https://web.archive.org/web/20040922000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cadaverous+Bloom), for its part, gets in play as early as turn three with the help of [Squandered Resources](https://web.archive.org/web/20040922000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Squandered+Resources) and [Natural Balance](https://web.archive.org/web/20040922000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Natural+Balance). One of the pureset combinations in the deck, [Squandered Resources](https://web.archive.org/web/20040922000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Squandered+Resources) on turn two would imply the four mana necessary to cast [Natural Balance](https://web.archive.org/web/20040922000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Natural+Balance)... as well as a full ten mana from the (first) [Natural Balance](https://web.archive.org/web/20040922000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Natural+Balance). This would be followed up by another [Natural Balance](https://web.archive.org/web/20040922000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Natural+Balance) (if available), or just a move into the [Cadaverous Bloom](https://web.archive.org/web/20040922000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cadaverous+Bloom) portion of the play sequence. 
 
@@ -194,105 +149,62 @@ Cadaverous Bloom wasn't a particularly difficult deck to play, but it rewarded m
 
 Now Mike's deck was notorious because it required so many parts to function. Most combinations work with just three components. For some reason, three is a magic number in **Magic**, from [Icy Manipulator](https://web.archive.org/web/20040922000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Icy+Manipulator) + [Icy Manipulator](https://web.archive.org/web/20040922000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Icy+Manipulator) + [Winter Orb](https://web.archive.org/web/20040922000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Winter+Orb) to [Kismet](https://web.archive.org/web/20040922000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kismet) + [Stasis](https://web.archive.org/web/20040922000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stasis) + [Time Elemental](https://web.archive.org/web/20040922000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Time+Elemental) to this deck:
 
-#### Dred Panda Roberts
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (4)
-
-4 [Phyrexian Dreadnought](https://web.archive.org/web/20040922000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPhyrexian%5D+%5BDreadnought%5D) 
-
-##### Sorcery (7)
-
-3 [Duress](https://web.archive.org/web/20040922000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDuress%5D) 4 [Reanimate](https://web.archive.org/web/20040922000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReanimate%5D) 
-
-##### Instant (13)
-
-4 [Dark Ritual](https://web.archive.org/web/20040922000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDark%5D+%5BRitual%5D) 4 [Demonic Consultation](https://web.archive.org/web/20040922000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDemonic%5D+%5BConsultation%5D) 2 [Vampiric Tutor](https://web.archive.org/web/20040922000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVampiric%5D+%5BTutor%5D) 3 [Final Fortune](https://web.archive.org/web/20040922000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFinal%5D+%5BFortune%5D) 
-
-##### Artifact (8)
-
-4 [Lotus Petal](https://web.archive.org/web/20040922000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLotus%5D+%5BPetal%5D) 4 [Mana Vault](https://web.archive.org/web/20040922000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMana%5D+%5BVault%5D) 
-
-##### Enchantment (8)
-
-4 [Necropotence](https://web.archive.org/web/20040922000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNecropotence%5D) 4 [Pandemonium](https://web.archive.org/web/20040922000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPandemonium%5D) 
-
-##### Land (20)
-
-4 [Badlands](https://web.archive.org/web/20040922000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBadlands%5D) 4 [Sulfurous Springs](https://web.archive.org/web/20040922000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSulfurous%5D+%5BSprings%5D) 4 [Gemstone Mine](https://web.archive.org/web/20040922000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGemstone%5D+%5BMine%5D) 3 [City of Brass](https://web.archive.org/web/20040922000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCity%5D+%5Bof%5D+%5BBrass%5D) 5 [Swamp](https://web.archive.org/web/20040922000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 
-
-60 Cards 
-
-##### Black (21)
-
-4 [Dark Ritual](https://web.archive.org/web/20040922000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDark%5D+%5BRitual%5D) 4 [Demonic Consultation](https://web.archive.org/web/20040922000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDemonic%5D+%5BConsultation%5D) 3 [Duress](https://web.archive.org/web/20040922000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDuress%5D) 4 [Necropotence](https://web.archive.org/web/20040922000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNecropotence%5D) 4 [Reanimate](https://web.archive.org/web/20040922000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReanimate%5D) 2 [Vampiric Tutor](https://web.archive.org/web/20040922000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVampiric%5D+%5BTutor%5D) 
-
-##### Red (7)
-
-3 [Final Fortune](https://web.archive.org/web/20040922000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFinal%5D+%5BFortune%5D) 4 [Pandemonium](https://web.archive.org/web/20040922000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPandemonium%5D) 
-
-##### Colorless (32)
-
-4 [Badlands](https://web.archive.org/web/20040922000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBadlands%5D) 4 [Sulfurous Springs](https://web.archive.org/web/20040922000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSulfurous%5D+%5BSprings%5D) 4 [Gemstone Mine](https://web.archive.org/web/20040922000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGemstone%5D+%5BMine%5D) 3 [City of Brass](https://web.archive.org/web/20040922000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCity%5D+%5Bof%5D+%5BBrass%5D) 5 [Swamp](https://web.archive.org/web/20040922000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 4 [Phyrexian Dreadnought](https://web.archive.org/web/20040922000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPhyrexian%5D+%5BDreadnought%5D) 4 [Lotus Petal](https://web.archive.org/web/20040922000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLotus%5D+%5BPetal%5D) 4 [Mana Vault](https://web.archive.org/web/20040922000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMana%5D+%5BVault%5D) 
-
-60 Cards 
-
-##### 1 (25)
-
-4 [Phyrexian Dreadnought](https://web.archive.org/web/20040922000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPhyrexian%5D+%5BDreadnought%5D) 4 [Mana Vault](https://web.archive.org/web/20040922000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMana%5D+%5BVault%5D) 4 [Dark Ritual](https://web.archive.org/web/20040922000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDark%5D+%5BRitual%5D) 4 [Demonic Consultation](https://web.archive.org/web/20040922000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDemonic%5D+%5BConsultation%5D) 3 [Duress](https://web.archive.org/web/20040922000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDuress%5D) 4 [Reanimate](https://web.archive.org/web/20040922000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReanimate%5D) 2 [Vampiric Tutor](https://web.archive.org/web/20040922000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVampiric%5D+%5BTutor%5D) 
-
-##### 2 (3)
-
-3 [Final Fortune](https://web.archive.org/web/20040922000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFinal%5D+%5BFortune%5D) 
-
-##### 3 (4)
-
-4 [Necropotence](https://web.archive.org/web/20040922000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNecropotence%5D) 
-
-##### 4 (4)
-
-4 [Pandemonium](https://web.archive.org/web/20040922000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPandemonium%5D) 
-
-36 Cards 
-
-##### Common (12)
-
-4 [Gemstone Mine](https://web.archive.org/web/20040922000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGemstone%5D+%5BMine%5D) 5 [Swamp](https://web.archive.org/web/20040922000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 3 [Duress](https://web.archive.org/web/20040922000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDuress%5D) 
-
-##### Uncommon (8)
-
-4 [Lotus Petal](https://web.archive.org/web/20040922000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLotus%5D+%5BPetal%5D) 4 [Demonic Consultation](https://web.archive.org/web/20040922000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDemonic%5D+%5BConsultation%5D) 
-
-##### Rare (34)
-
-4 [Badlands](https://web.archive.org/web/20040922000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBadlands%5D) 4 [Sulfurous Springs](https://web.archive.org/web/20040922000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSulfurous%5D+%5BSprings%5D) 3 [City of Brass](https://web.archive.org/web/20040922000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCity%5D+%5Bof%5D+%5BBrass%5D) 4 [Phyrexian Dreadnought](https://web.archive.org/web/20040922000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPhyrexian%5D+%5BDreadnought%5D) 4 [Mana Vault](https://web.archive.org/web/20040922000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMana%5D+%5BVault%5D) 4 [Dark Ritual](https://web.archive.org/web/20040922000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDark%5D+%5BRitual%5D) 4 [Reanimate](https://web.archive.org/web/20040922000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReanimate%5D) 3 [Final Fortune](https://web.archive.org/web/20040922000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFinal%5D+%5BFortune%5D) 4 [Pandemonium](https://web.archive.org/web/20040922000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPandemonium%5D) 
-
-##### Mythic (6)
-
-4 [Necropotence](https://web.archive.org/web/20040922000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNecropotence%5D) 2 [Vampiric Tutor](https://web.archive.org/web/20040922000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVampiric%5D+%5BTutor%5D) 
-
-60 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Badlands)
-
-[Deal Another Hand](https://web.archive.org/web/20040922000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Sulfurous+Springs)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Demonic+Consultation)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Badlands)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Phyrexian+Dreadnought)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Reanimate)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Lotus+Petal)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Dark+Ritual)
-
-a:16:{i:0;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Badlands";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Sulfurous Springs";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Gemstone Mine";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"City of Brass";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"5";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:5:"Swamp";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:21:"Phyrexian Dreadnought";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Lotus Petal";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Mana Vault";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Dark Ritual";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Demonic Consultation";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Duress";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Necropotence";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Reanimate";s:22:"field\_card\_image\_front";a:0:{}}}i:13;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Vampiric Tutor";s:22:"field\_card\_image\_front";a:0:{}}}i:14;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Final Fortune";s:22:"field\_card\_image\_front";a:0:{}}}i:15;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Pandemonium";s:22:"field\_card\_image\_front";a:0:{}}}} 
+<section class="archive-deck" data-deck id="dred_panda_roberts">
+<h2>Dred Panda Roberts</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPhyrexian%5D+%5BDreadnought%5D">Phyrexian Dreadnought</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (7)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDuress%5D">Duress</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReanimate%5D">Reanimate</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (13)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDark%5D+%5BRitual%5D">Dark Ritual</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDemonic%5D+%5BConsultation%5D">Demonic Consultation</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVampiric%5D+%5BTutor%5D">Vampiric Tutor</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFinal%5D+%5BFortune%5D">Final Fortune</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (8)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLotus%5D+%5BPetal%5D">Lotus Petal</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMana%5D+%5BVault%5D">Mana Vault</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (8)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNecropotence%5D">Necropotence</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPandemonium%5D">Pandemonium</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (20)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBadlands%5D">Badlands</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSulfurous%5D+%5BSprings%5D">Sulfurous Springs</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGemstone%5D+%5BMine%5D">Gemstone Mine</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCity%5D+%5Bof%5D+%5BBrass%5D">City of Brass</a></li>
+<li data-quantity="5"><span class="archive-deck-quantity">5</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D">Swamp</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 Easily the best deck ever built by my Wednesday co-columnist [Adrian Sullivan](https://web.archive.org/web/20040922000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/authorarchive&author=adriansullivan), “Dred Panda Roberts” was at once a repeat of a (then) well known combination and a totally new way to build decks. The combination in question was [Phyrexian Dreadnought](https://web.archive.org/web/20040922000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Phyrexian+Dreadnought) + [Pandemonium](https://web.archive.org/web/20040922000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pandemonium), with an extra copy of either thrown in. The reason that this was a strong combination was that [Phyrexian Dreadnought](https://web.archive.org/web/20040922000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Phyrexian+Dreadnought) was so cheap. The hard part was ramping up to [Pandemonium](https://web.archive.org/web/20040922000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pandemonium) mana, which Adrian accomplished with [Lotus Petal](https://web.archive.org/web/20040922000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lotus+Petal) and [Dark Ritual](https://web.archive.org/web/20040922000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dark+Ritual). Assuming that he was always under pressure, the Dred Panda Roberts player could follow up with a lethal play, with turn three kills routine. Sometimes he would have to use [Final Fortune](https://web.archive.org/web/20040922000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Final+Fortune) to win the next turn, but oftentimes, he would just have two mana left and play either two [Phyrexian Dreadnought](https://web.archive.org/web/20040922000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Phyrexian+Dreadnought)s for 24 damage or a [Phyrexian Dreadnought](https://web.archive.org/web/20040922000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Phyrexian+Dreadnought) (which would die) and a [Reanimate](https://web.archive.org/web/20040922000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Reanimate) with his spare mana. A second [Pandemonium](https://web.archive.org/web/20040922000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pandemonium) would do the trick, but came up far less often due to its comparatively prohibitive mana cost of four over one.
 
@@ -302,105 +214,58 @@ Easily the best deck ever built by my Wednesday co-columnist [Adrian Sullivan](h
 
 Now what makes this deck really innovative is the use of [Necropotence](https://web.archive.org/web/20040922000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Necropotence). Mike's deck may have taught sharks that they had another real option besides U/W control decks and single-minded aggression, but Adrian's deck took combination theory to a new place. [Necropotence](https://web.archive.org/web/20040922000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Necropotence) is widely considered the most powerful card-drawing engine of all time, and it is near its best in this deck. Adrian would often burn resources, from [Demonic Consultation](https://web.archive.org/web/20040922000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Demonic+Consultation) to [Dark Ritual](https://web.archive.org/web/20040922000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dark+Ritual), just to get [Necropotence](https://web.archive.org/web/20040922000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Necropotence) into play. He would then calculate how much damage his opponent could do the next turn, and then [Necropotence](https://web.archive.org/web/20040922000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Necropotence) for just enough to leave himself at one life, factoring in that potential damage. He would invariably have a huge hand and have to discard down to seven... but those seven cards would almost always have some way to win. Those cards would be heavy with combination pieces, or ways to find them the next turn. They would, for example, incorporate a [Mana Vault](https://web.archive.org/web/20040922000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mana+Vault) to play the expensive [Pandemonium](https://web.archive.org/web/20040922000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pandemonium) and a [Demonic Consultation](https://web.archive.org/web/20040922000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Demonic+Consultation) to find the missing Reanimate. Adrian finished only Top 32 at PT Rome with this work of genius, but his innovation contributed to perhaps the most hated deck in recent memory:
 
-#### Trix
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Sorcery (8)
-
-4 [Duress](https://web.archive.org/web/20040922000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDuress%5D) 4 [Donate](https://web.archive.org/web/20040922000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDonate%5D) 
-
-##### Instant (19)
-
-1 [Contagion](https://web.archive.org/web/20040922000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BContagion%5D) 4 [Dark Ritual](https://web.archive.org/web/20040922000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDark%5D+%5BRitual%5D) 4 [Demonic Consultation](https://web.archive.org/web/20040922000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDemonic%5D+%5BConsultation%5D) 3 [Vampiric Tutor](https://web.archive.org/web/20040922000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVampiric%5D+%5BTutor%5D) 2 [Brainstorm](https://web.archive.org/web/20040922000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrainstorm%5D) 4 [Force of Will](https://web.archive.org/web/20040922000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForce%5D+%5Bof%5D+%5BWill%5D) 1 [Hoodwink](https://web.archive.org/web/20040922000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHoodwink%5D) 
-
-##### Artifact (4)
-
-4 [Mana Vault](https://web.archive.org/web/20040922000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMana%5D+%5BVault%5D) 
-
-##### Enchantment (8)
-
-4 [Necropotence](https://web.archive.org/web/20040922000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNecropotence%5D) 4 [Illusions of Grandeur](https://web.archive.org/web/20040922000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIllusions%5D+%5Bof%5D+%5BGrandeur%5D) 
-
-##### Land (21)
-
-4 [Gemstone Mine](https://web.archive.org/web/20040922000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGemstone%5D+%5BMine%5D) 3 [Island](https://web.archive.org/web/20040922000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 6 [Swamp](https://web.archive.org/web/20040922000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 4 [Underground River](https://web.archive.org/web/20040922000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUnderground%5D+%5BRiver%5D) 4 [Underground Sea](https://web.archive.org/web/20040922000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUnderground%5D+%5BSea%5D) 
-
-60 Cards 
-
-##### Blue (15)
-
-2 [Brainstorm](https://web.archive.org/web/20040922000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrainstorm%5D) 4 [Donate](https://web.archive.org/web/20040922000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDonate%5D) 4 [Force of Will](https://web.archive.org/web/20040922000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForce%5D+%5Bof%5D+%5BWill%5D) 1 [Hoodwink](https://web.archive.org/web/20040922000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHoodwink%5D) 4 [Illusions of Grandeur](https://web.archive.org/web/20040922000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIllusions%5D+%5Bof%5D+%5BGrandeur%5D) 
-
-##### Black (20)
-
-1 [Contagion](https://web.archive.org/web/20040922000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BContagion%5D) 4 [Dark Ritual](https://web.archive.org/web/20040922000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDark%5D+%5BRitual%5D) 4 [Demonic Consultation](https://web.archive.org/web/20040922000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDemonic%5D+%5BConsultation%5D) 4 [Duress](https://web.archive.org/web/20040922000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDuress%5D) 4 [Necropotence](https://web.archive.org/web/20040922000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNecropotence%5D) 3 [Vampiric Tutor](https://web.archive.org/web/20040922000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVampiric%5D+%5BTutor%5D) 
-
-##### Colorless (25)
-
-4 [Gemstone Mine](https://web.archive.org/web/20040922000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGemstone%5D+%5BMine%5D) 3 [Island](https://web.archive.org/web/20040922000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 6 [Swamp](https://web.archive.org/web/20040922000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 4 [Underground River](https://web.archive.org/web/20040922000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUnderground%5D+%5BRiver%5D) 4 [Underground Sea](https://web.archive.org/web/20040922000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUnderground%5D+%5BSea%5D) 4 [Mana Vault](https://web.archive.org/web/20040922000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMana%5D+%5BVault%5D) 
-
-60 Cards 
-
-##### 1 (21)
-
-4 [Mana Vault](https://web.archive.org/web/20040922000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMana%5D+%5BVault%5D) 4 [Dark Ritual](https://web.archive.org/web/20040922000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDark%5D+%5BRitual%5D) 4 [Demonic Consultation](https://web.archive.org/web/20040922000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDemonic%5D+%5BConsultation%5D) 4 [Duress](https://web.archive.org/web/20040922000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDuress%5D) 3 [Vampiric Tutor](https://web.archive.org/web/20040922000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVampiric%5D+%5BTutor%5D) 2 [Brainstorm](https://web.archive.org/web/20040922000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrainstorm%5D) 
-
-##### 2 (1)
-
-1 [Hoodwink](https://web.archive.org/web/20040922000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHoodwink%5D) 
-
-##### 3 (8)
-
-4 [Necropotence](https://web.archive.org/web/20040922000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNecropotence%5D) 4 [Donate](https://web.archive.org/web/20040922000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDonate%5D) 
-
-##### 4 (4)
-
-4 [Illusions of Grandeur](https://web.archive.org/web/20040922000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIllusions%5D+%5Bof%5D+%5BGrandeur%5D) 
-
-##### 5 (5)
-
-1 [Contagion](https://web.archive.org/web/20040922000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BContagion%5D) 4 [Force of Will](https://web.archive.org/web/20040922000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForce%5D+%5Bof%5D+%5BWill%5D) 
-
-39 Cards 
-
-##### Common (24)
-
-4 [Gemstone Mine](https://web.archive.org/web/20040922000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGemstone%5D+%5BMine%5D) 3 [Island](https://web.archive.org/web/20040922000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 6 [Swamp](https://web.archive.org/web/20040922000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 4 [Duress](https://web.archive.org/web/20040922000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDuress%5D) 2 [Brainstorm](https://web.archive.org/web/20040922000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrainstorm%5D) 4 [Force of Will](https://web.archive.org/web/20040922000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForce%5D+%5Bof%5D+%5BWill%5D) 1 [Hoodwink](https://web.archive.org/web/20040922000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHoodwink%5D) 
-
-##### Uncommon (4)
-
-4 [Demonic Consultation](https://web.archive.org/web/20040922000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDemonic%5D+%5BConsultation%5D) 
-
-##### Rare (25)
-
-4 [Underground River](https://web.archive.org/web/20040922000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUnderground%5D+%5BRiver%5D) 4 [Underground Sea](https://web.archive.org/web/20040922000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUnderground%5D+%5BSea%5D) 4 [Mana Vault](https://web.archive.org/web/20040922000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMana%5D+%5BVault%5D) 1 [Contagion](https://web.archive.org/web/20040922000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BContagion%5D) 4 [Dark Ritual](https://web.archive.org/web/20040922000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDark%5D+%5BRitual%5D) 4 [Donate](https://web.archive.org/web/20040922000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDonate%5D) 4 [Illusions of Grandeur](https://web.archive.org/web/20040922000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIllusions%5D+%5Bof%5D+%5BGrandeur%5D) 
-
-##### Mythic (7)
-
-4 [Necropotence](https://web.archive.org/web/20040922000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNecropotence%5D) 3 [Vampiric Tutor](https://web.archive.org/web/20040922000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVampiric%5D+%5BTutor%5D) 
-
-60 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Gemstone+Mine)
-
-[Deal Another Hand](https://web.archive.org/web/20040922000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Demonic+Consultation)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Underground+Sea)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Necropotence)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Underground+River)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Duress)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Donate)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Vampiric+Tutor)
-
-a:17:{i:0;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Gemstone Mine";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Island";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"6";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:5:"Swamp";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Underground River";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Underground Sea";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Mana Vault";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Contagion";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Dark Ritual";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Demonic Consultation";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Duress";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Necropotence";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Vampiric Tutor";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Brainstorm";s:22:"field\_card\_image\_front";a:0:{}}}i:13;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Donate";s:22:"field\_card\_image\_front";a:0:{}}}i:14;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Force of Will";s:22:"field\_card\_image\_front";a:0:{}}}i:15;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Hoodwink";s:22:"field\_card\_image\_front";a:0:{}}}i:16;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:21:"Illusions of Grandeur";s:22:"field\_card\_image\_front";a:0:{}}}} 
+<section class="archive-deck" data-deck id="trix">
+<h2>Trix</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Sorcery (8)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDuress%5D">Duress</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDonate%5D">Donate</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (19)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BContagion%5D">Contagion</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDark%5D+%5BRitual%5D">Dark Ritual</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDemonic%5D+%5BConsultation%5D">Demonic Consultation</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVampiric%5D+%5BTutor%5D">Vampiric Tutor</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrainstorm%5D">Brainstorm</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForce%5D+%5Bof%5D+%5BWill%5D">Force of Will</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHoodwink%5D">Hoodwink</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMana%5D+%5BVault%5D">Mana Vault</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (8)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNecropotence%5D">Necropotence</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIllusions%5D+%5Bof%5D+%5BGrandeur%5D">Illusions of Grandeur</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (21)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGemstone%5D+%5BMine%5D">Gemstone Mine</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D">Island</a></li>
+<li data-quantity="6"><span class="archive-deck-quantity">6</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D">Swamp</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUnderground%5D+%5BRiver%5D">Underground River</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUnderground%5D+%5BSea%5D">Underground Sea</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 The funny thing about combination decks is that everyone, from Timmy to Johnny to Spike, any and all kinds of casual players and sharks, agrees on them... except when they don't. Almost everyone loves a great combination, and appreciates the wonder of seeing a cool and especially effective sequence play out... at least the firt time around. Timmy may love huge effects, Johnny may love figuring out how to make the smartest version, and Spike may just love winning, but when anyone has to go up against a deck like Trix, that is faster than the fastest beatdown deck and draws more cards and is more consistent than any control deck, "uphill battle" becomes an understatement.
 

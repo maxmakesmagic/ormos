@@ -89,350 +89,226 @@ render_recovery:
  　志村　5-0 白緑  
  　大礒　4-2 白緑
 
-#### Godo-Ghazi version 2
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (10)
-
-4 [Sakura-Tribe Elder](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSakura-Tribe%5D+%5BElder%5D) 3 [Grave-Shell Scarab](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrave-Shell%5D+%5BScarab%5D) 2 [Godo, Bandit Warlord](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGodo,%5D+%5BBandit%5D+%5BWarlord%5D) 1 [Ink-Eyes, Servant of Oni](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInk-Eyes,%5D+%5BServant%5D+%5Bof%5D+%5BOni%5D) 
-
-##### Sorcery (8)
-
-4 [Wrath of God](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWrath%5D+%5Bof%5D+%5BGod%5D) 4 [Kodama's Reach](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKodama%5D+%5BReach%5D) 
-
-##### Instant (8)
-
-4 [Last Gasp](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLast%5D+%5BGasp%5D) 4 [Putrefy](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPutrefy%5D) 
-
-##### Artifact (7)
-
-4 [Sensei's Divining Top](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSensei%5D+%5BDivining%5D+%5BTop%5D) 2 [Umezawa's Jitte](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUmezawa%5D+%5BJitte%5D) 1 [Tatsumasa, the Dragon's Fang](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTatsumasa,%5D+%5Bthe%5D+%5BDragon%5D+%5BFang%5D) 
-
-##### Enchantment (4)
-
-4 [Faith's Fetters](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFaith%5D+%5BFetters%5D) 
-
-##### Land (23)
-
-4 [Forest](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 2 [Plains](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 2 [Swamp](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 1 [Mountain](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 2 [Brushland](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrushland%5D) 1 [Caves of Koilos](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCaves%5D+%5Bof%5D+%5BKoilos%5D) 2 [Temple Garden](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTemple%5D+%5BGarden%5D) 4 [Overgrown Tomb](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOvergrown%5D+%5BTomb%5D) 4 [Vitu-Ghazi, the City-Tree](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVitu-Ghazi,%5D+%5Bthe%5D+%5BCity-Tree%5D) 1 [Shizo, Death's Storehouse](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShizo,%5D+%5BDeath%5D+%5BStorehouse%5D) 
-
-60 Cards 
-
-##### Sideboard (15)
-
-3 [Loxodon Hierarch](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLoxodon%5D+%5BHierarch%5D) 3 [Nezumi Shortfang](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNezumi%5D+%5BShortfang%5D) 3 [Cranial Extraction](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCranial%5D+%5BExtraction%5D) 2 [Ivory Mask](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIvory%5D+%5BMask%5D) 2 [Naturalize](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNaturalize%5D) 2 [Eradicate](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEradicate%5D) 
-
-##### White (10)
-
-4 [Wrath of God](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWrath%5D+%5Bof%5D+%5BGod%5D) 4 [Faith's Fetters](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFaith%5D+%5BFetters%5D) 2 [Ivory Mask](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIvory%5D+%5BMask%5D) 
-
-##### Black (13)
-
-1 [Ink-Eyes, Servant of Oni](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInk-Eyes,%5D+%5BServant%5D+%5Bof%5D+%5BOni%5D) 4 [Last Gasp](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLast%5D+%5BGasp%5D) 3 [Nezumi Shortfang](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNezumi%5D+%5BShortfang%5D) 3 [Cranial Extraction](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCranial%5D+%5BExtraction%5D) 2 [Eradicate](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEradicate%5D) 
-
-##### Red (2)
-
-2 [Godo, Bandit Warlord](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGodo,%5D+%5BBandit%5D+%5BWarlord%5D) 
-
-##### Green (10)
-
-4 [Sakura-Tribe Elder](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSakura-Tribe%5D+%5BElder%5D) 4 [Kodama's Reach](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKodama%5D+%5BReach%5D) 2 [Naturalize](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNaturalize%5D) 
-
-##### Multi colored (10)
-
-3 [Grave-Shell Scarab](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrave-Shell%5D+%5BScarab%5D) 4 [Putrefy](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPutrefy%5D) 3 [Loxodon Hierarch](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLoxodon%5D+%5BHierarch%5D) 
-
-##### Colorless (30)
-
-4 [Forest](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 2 [Plains](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 2 [Swamp](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 1 [Mountain](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 2 [Brushland](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrushland%5D) 1 [Caves of Koilos](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCaves%5D+%5Bof%5D+%5BKoilos%5D) 2 [Temple Garden](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTemple%5D+%5BGarden%5D) 4 [Overgrown Tomb](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOvergrown%5D+%5BTomb%5D) 4 [Vitu-Ghazi, the City-Tree](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVitu-Ghazi,%5D+%5Bthe%5D+%5BCity-Tree%5D) 1 [Shizo, Death's Storehouse](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShizo,%5D+%5BDeath%5D+%5BStorehouse%5D) 4 [Sensei's Divining Top](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSensei%5D+%5BDivining%5D+%5BTop%5D) 2 [Umezawa's Jitte](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUmezawa%5D+%5BJitte%5D) 1 [Tatsumasa, the Dragon's Fang](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTatsumasa,%5D+%5Bthe%5D+%5BDragon%5D+%5BFang%5D) 
-
-75 Cards 
-
-##### 1 (4)
-
-4 [Sensei's Divining Top](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSensei%5D+%5BDivining%5D+%5BTop%5D) 
-
-##### 2 (15)
-
-4 [Sakura-Tribe Elder](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSakura-Tribe%5D+%5BElder%5D) 4 [Last Gasp](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLast%5D+%5BGasp%5D) 2 [Umezawa's Jitte](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUmezawa%5D+%5BJitte%5D) 3 [Nezumi Shortfang](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNezumi%5D+%5BShortfang%5D) 2 [Naturalize](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNaturalize%5D) 
-
-##### 3 (8)
-
-4 [Kodama's Reach](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKodama%5D+%5BReach%5D) 4 [Putrefy](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPutrefy%5D) 
-
-##### 4 (18)
-
-4 [Wrath of God](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWrath%5D+%5Bof%5D+%5BGod%5D) 4 [Faith's Fetters](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFaith%5D+%5BFetters%5D) 3 [Loxodon Hierarch](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLoxodon%5D+%5BHierarch%5D) 3 [Cranial Extraction](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCranial%5D+%5BExtraction%5D) 2 [Ivory Mask](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIvory%5D+%5BMask%5D) 2 [Eradicate](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEradicate%5D) 
-
-##### 5 (3)
-
-3 [Grave-Shell Scarab](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrave-Shell%5D+%5BScarab%5D) 
-
-##### 6 (4)
-
-2 [Godo, Bandit Warlord](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGodo,%5D+%5BBandit%5D+%5BWarlord%5D) 1 [Ink-Eyes, Servant of Oni](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInk-Eyes,%5D+%5BServant%5D+%5Bof%5D+%5BOni%5D) 1 [Tatsumasa, the Dragon's Fang](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTatsumasa,%5D+%5Bthe%5D+%5BDragon%5D+%5BFang%5D) 
-
-52 Cards 
-
-##### Common (23)
-
-4 [Forest](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 2 [Plains](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 2 [Swamp](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 1 [Mountain](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 4 [Sakura-Tribe Elder](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSakura-Tribe%5D+%5BElder%5D) 4 [Last Gasp](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLast%5D+%5BGasp%5D) 4 [Kodama's Reach](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKodama%5D+%5BReach%5D) 2 [Naturalize](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNaturalize%5D) 
-
-##### Uncommon (10)
-
-4 [Vitu-Ghazi, the City-Tree](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVitu-Ghazi,%5D+%5Bthe%5D+%5BCity-Tree%5D) 4 [Faith's Fetters](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFaith%5D+%5BFetters%5D) 2 [Eradicate](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEradicate%5D) 
-
-##### Rare (38)
-
-2 [Brushland](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrushland%5D) 1 [Caves of Koilos](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCaves%5D+%5Bof%5D+%5BKoilos%5D) 2 [Temple Garden](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTemple%5D+%5BGarden%5D) 4 [Overgrown Tomb](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOvergrown%5D+%5BTomb%5D) 1 [Shizo, Death's Storehouse](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShizo,%5D+%5BDeath%5D+%5BStorehouse%5D) 3 [Grave-Shell Scarab](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrave-Shell%5D+%5BScarab%5D) 2 [Godo, Bandit Warlord](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGodo,%5D+%5BBandit%5D+%5BWarlord%5D) 1 [Ink-Eyes, Servant of Oni](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInk-Eyes,%5D+%5BServant%5D+%5Bof%5D+%5BOni%5D) 4 [Wrath of God](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWrath%5D+%5Bof%5D+%5BGod%5D) 2 [Umezawa's Jitte](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUmezawa%5D+%5BJitte%5D) 1 [Tatsumasa, the Dragon's Fang](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTatsumasa,%5D+%5Bthe%5D+%5BDragon%5D+%5BFang%5D) 4 [Putrefy](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPutrefy%5D) 3 [Loxodon Hierarch](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLoxodon%5D+%5BHierarch%5D) 3 [Nezumi Shortfang](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNezumi%5D+%5BShortfang%5D) 3 [Cranial Extraction](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCranial%5D+%5BExtraction%5D) 2 [Ivory Mask](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIvory%5D+%5BMask%5D) 
-
-##### Mythic (4)
-
-4 [Sensei's Divining Top](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSensei%5D+%5BDivining%5D+%5BTop%5D) 
-
-75 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-
-[Deal Another Hand](https://web.archive.org/web/20051130000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Brushland)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Grave-Shell+Scarab)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Faith%27s+Fetters)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Faith%27s+Fetters)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Kodama%27s+Reach)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Kodama%27s+Reach)
-
-a:28:{i:0;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Forest";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Plains";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:5:"Swamp";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Mountain";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Brushland";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Caves of Koilos";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Temple Garden";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Overgrown Tomb";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:25:"Vitu-Ghazi, the City-Tree";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:25:"Shizo, Death's Storehouse";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Sakura-Tribe Elder";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Grave-Shell Scarab";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Godo, Bandit Warlord";s:22:"field\_card\_image\_front";a:0:{}}}i:13;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:24:"Ink-Eyes, Servant of Oni";s:22:"field\_card\_image\_front";a:0:{}}}i:14;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Wrath of God";s:22:"field\_card\_image\_front";a:0:{}}}i:15;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Faith's Fetters";s:22:"field\_card\_image\_front";a:0:{}}}i:16;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Last Gasp";s:22:"field\_card\_image\_front";a:0:{}}}i:17;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Kodama's Reach";s:22:"field\_card\_image\_front";a:0:{}}}i:18;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:21:"Sensei's Divining Top";s:22:"field\_card\_image\_front";a:0:{}}}i:19;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Umezawa's Jitte";s:22:"field\_card\_image\_front";a:0:{}}}i:20;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:28:"Tatsumasa, the Dragon's Fang";s:22:"field\_card\_image\_front";a:0:{}}}i:21;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:7:"Putrefy";s:22:"field\_card\_image\_front";a:0:{}}}i:22;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Loxodon Hierarch";s:22:"field\_card\_image\_front";a:0:{}}}i:23;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Nezumi Shortfang";s:22:"field\_card\_image\_front";a:0:{}}}i:24;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Cranial Extraction";s:22:"field\_card\_image\_front";a:0:{}}}i:25;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Ivory Mask";s:22:"field\_card\_image\_front";a:0:{}}}i:26;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Naturalize";s:22:"field\_card\_image\_front";a:0:{}}}i:27;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Eradicate";s:22:"field\_card\_image\_front";a:0:{}}}} 
+<section class="archive-deck" data-deck id="godo-ghazi_version_">
+<h2>Godo-Ghazi version 2</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (10)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSakura-Tribe%5D+%5BElder%5D">Sakura-Tribe Elder</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrave-Shell%5D+%5BScarab%5D">Grave-Shell Scarab</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGodo,%5D+%5BBandit%5D+%5BWarlord%5D">Godo, Bandit Warlord</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInk-Eyes,%5D+%5BServant%5D+%5Bof%5D+%5BOni%5D">Ink-Eyes, Servant of Oni</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (8)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWrath%5D+%5Bof%5D+%5BGod%5D">Wrath of God</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKodama%5D+%5BReach%5D">Kodama's Reach</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (8)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLast%5D+%5BGasp%5D">Last Gasp</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPutrefy%5D">Putrefy</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (7)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSensei%5D+%5BDivining%5D+%5BTop%5D">Sensei's Divining Top</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUmezawa%5D+%5BJitte%5D">Umezawa's Jitte</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTatsumasa,%5D+%5Bthe%5D+%5BDragon%5D+%5BFang%5D">Tatsumasa, the Dragon's Fang</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFaith%5D+%5BFetters%5D">Faith's Fetters</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (23)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D">Forest</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D">Plains</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D">Swamp</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D">Mountain</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrushland%5D">Brushland</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCaves%5D+%5Bof%5D+%5BKoilos%5D">Caves of Koilos</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTemple%5D+%5BGarden%5D">Temple Garden</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOvergrown%5D+%5BTomb%5D">Overgrown Tomb</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVitu-Ghazi,%5D+%5Bthe%5D+%5BCity-Tree%5D">Vitu-Ghazi, the City-Tree</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShizo,%5D+%5BDeath%5D+%5BStorehouse%5D">Shizo, Death's Storehouse</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (15)</h3>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLoxodon%5D+%5BHierarch%5D">Loxodon Hierarch</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNezumi%5D+%5BShortfang%5D">Nezumi Shortfang</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCranial%5D+%5BExtraction%5D">Cranial Extraction</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIvory%5D+%5BMask%5D">Ivory Mask</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNaturalize%5D">Naturalize</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEradicate%5D">Eradicate</a></li>
+</ul>
+</div>
+</div>
+</div>
+</section>
 
 当日渡されたデッキを、即座に使いこなすマジックセンスはまさに非凡。本人は翌日のドラフトに関して「全くわからないんですよ～」といつもも困ったと弱ったとのんびりを混ぜ合わせた口調で語っていたが、きっと今日と同じ調子で乗り切ってくれるに違いない。
 
 一方、やる気のイデア、志村もいつも通りの真摯で攻撃的な姿勢を見せながら快進撃。惜しくも最終戦では負けたものの、十分今後を期待できる成績だ。
 
-#### Kikoushi - Selesnya
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (23)
-
-4 [Llanowar Elves](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLlanowar%5D+%5BElves%5D) 4 [Wood Elves](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWood%5D+%5BElves%5D) 4 [Selesnya Guildmage](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSelesnya%5D+%5BGuildmage%5D) 4 [Loxodon Hierarch](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLoxodon%5D+%5BHierarch%5D) 3 [Kodama of the North Tree](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKodama%5D+%5Bof%5D+%5Bthe%5D+%5BNorth%5D+%5BTree%5D) 2 [Arashi, the Sky Asunder](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArashi,%5D+%5Bthe%5D+%5BSky%5D+%5BAsunder%5D) 2 [Yosei, the Morning Star](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BYosei,%5D+%5Bthe%5D+%5BMorning%5D+%5BStar%5D) 
-
-##### Instant (4)
-
-2 [Congregation at Dawn](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCongregation%5D+%5Bat%5D+%5BDawn%5D) 2 [Seed Spark](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeed%5D+%5BSpark%5D) 
-
-##### Artifact (7)
-
-3 [Pithing Needle](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPithing%5D+%5BNeedle%5D) 4 [Umezawa's Jitte](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUmezawa%5D+%5BJitte%5D) 
-
-##### Enchantment (3)
-
-3 [Glare of Subdual](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGlare%5D+%5Bof%5D+%5BSubdual%5D) 
-
-##### Land (23)
-
-4 [Brushland](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrushland%5D) 4 [Temple Garden](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTemple%5D+%5BGarden%5D) 4 [Selesnya Sanctuary](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSelesnya%5D+%5BSanctuary%5D) 4 [Vitu-Ghazi, the City-Tree](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVitu-Ghazi,%5D+%5Bthe%5D+%5BCity-Tree%5D) 1 [Okina, Temple to the Grandfathers](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOkina,%5D+%5BTemple%5D+%5Bto%5D+%5Bthe%5D+%5BGrandfathers%5D) 6 [Forest](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 
-
-60 Cards 
-
-##### Sideboard (15)
-
-2 [Arashi, the Sky Asunder](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArashi,%5D+%5Bthe%5D+%5BSky%5D+%5BAsunder%5D) 2 [Yosei, the Morning Star](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BYosei,%5D+%5Bthe%5D+%5BMorning%5D+%5BStar%5D) 2 [Naturalize](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNaturalize%5D) 1 [Hokori, Dust Drinker](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHokori,%5D+%5BDust%5D+%5BDrinker%5D) 1 [Seedborn Muse](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeedborn%5D+%5BMuse%5D) 3 [Greater Good](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGreater%5D+%5BGood%5D) 4 [Carven Caryatid](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCarven%5D+%5BCaryatid%5D) 
-
-##### White (7)
-
-4 [Yosei, the Morning Star](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BYosei,%5D+%5Bthe%5D+%5BMorning%5D+%5BStar%5D) 2 [Seed Spark](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeed%5D+%5BSpark%5D) 1 [Hokori, Dust Drinker](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHokori,%5D+%5BDust%5D+%5BDrinker%5D) 
-
-##### Green (25)
-
-4 [Llanowar Elves](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLlanowar%5D+%5BElves%5D) 4 [Wood Elves](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWood%5D+%5BElves%5D) 3 [Kodama of the North Tree](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKodama%5D+%5Bof%5D+%5Bthe%5D+%5BNorth%5D+%5BTree%5D) 4 [Arashi, the Sky Asunder](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArashi,%5D+%5Bthe%5D+%5BSky%5D+%5BAsunder%5D) 2 [Naturalize](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNaturalize%5D) 1 [Seedborn Muse](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeedborn%5D+%5BMuse%5D) 3 [Greater Good](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGreater%5D+%5BGood%5D) 4 [Carven Caryatid](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCarven%5D+%5BCaryatid%5D) 
-
-##### Multi colored (13)
-
-4 [Selesnya Guildmage](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSelesnya%5D+%5BGuildmage%5D) 4 [Loxodon Hierarch](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLoxodon%5D+%5BHierarch%5D) 3 [Glare of Subdual](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGlare%5D+%5Bof%5D+%5BSubdual%5D) 2 [Congregation at Dawn](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCongregation%5D+%5Bat%5D+%5BDawn%5D) 
-
-##### Colorless (30)
-
-4 [Brushland](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrushland%5D) 4 [Temple Garden](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTemple%5D+%5BGarden%5D) 4 [Selesnya Sanctuary](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSelesnya%5D+%5BSanctuary%5D) 4 [Vitu-Ghazi, the City-Tree](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVitu-Ghazi,%5D+%5Bthe%5D+%5BCity-Tree%5D) 1 [Okina, Temple to the Grandfathers](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOkina,%5D+%5BTemple%5D+%5Bto%5D+%5Bthe%5D+%5BGrandfathers%5D) 6 [Forest](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 3 [Pithing Needle](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPithing%5D+%5BNeedle%5D) 4 [Umezawa's Jitte](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUmezawa%5D+%5BJitte%5D) 
-
-75 Cards 
-
-##### 1 (7)
-
-4 [Llanowar Elves](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLlanowar%5D+%5BElves%5D) 3 [Pithing Needle](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPithing%5D+%5BNeedle%5D) 
-
-##### 2 (10)
-
-4 [Selesnya Guildmage](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSelesnya%5D+%5BGuildmage%5D) 4 [Umezawa's Jitte](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUmezawa%5D+%5BJitte%5D) 2 [Naturalize](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNaturalize%5D) 
-
-##### 3 (10)
-
-4 [Wood Elves](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWood%5D+%5BElves%5D) 2 [Congregation at Dawn](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCongregation%5D+%5Bat%5D+%5BDawn%5D) 4 [Carven Caryatid](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCarven%5D+%5BCaryatid%5D) 
-
-##### 4 (13)
-
-4 [Loxodon Hierarch](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLoxodon%5D+%5BHierarch%5D) 3 [Glare of Subdual](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGlare%5D+%5Bof%5D+%5BSubdual%5D) 2 [Seed Spark](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeed%5D+%5BSpark%5D) 1 [Hokori, Dust Drinker](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHokori,%5D+%5BDust%5D+%5BDrinker%5D) 3 [Greater Good](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGreater%5D+%5BGood%5D) 
-
-##### 5 (8)
-
-3 [Kodama of the North Tree](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKodama%5D+%5Bof%5D+%5Bthe%5D+%5BNorth%5D+%5BTree%5D) 4 [Arashi, the Sky Asunder](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArashi,%5D+%5Bthe%5D+%5BSky%5D+%5BAsunder%5D) 1 [Seedborn Muse](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeedborn%5D+%5BMuse%5D) 
-
-##### 6 (4)
-
-4 [Yosei, the Morning Star](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BYosei,%5D+%5Bthe%5D+%5BMorning%5D+%5BStar%5D) 
-
-52 Cards 
-
-##### Common (16)
-
-6 [Forest](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 4 [Llanowar Elves](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLlanowar%5D+%5BElves%5D) 4 [Wood Elves](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWood%5D+%5BElves%5D) 2 [Naturalize](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNaturalize%5D) 
-
-##### Uncommon (20)
-
-4 [Selesnya Sanctuary](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSelesnya%5D+%5BSanctuary%5D) 4 [Vitu-Ghazi, the City-Tree](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVitu-Ghazi,%5D+%5Bthe%5D+%5BCity-Tree%5D) 4 [Selesnya Guildmage](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSelesnya%5D+%5BGuildmage%5D) 2 [Congregation at Dawn](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCongregation%5D+%5Bat%5D+%5BDawn%5D) 2 [Seed Spark](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeed%5D+%5BSpark%5D) 4 [Carven Caryatid](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCarven%5D+%5BCaryatid%5D) 
-
-##### Rare (39)
-
-4 [Brushland](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrushland%5D) 4 [Temple Garden](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTemple%5D+%5BGarden%5D) 1 [Okina, Temple to the Grandfathers](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOkina,%5D+%5BTemple%5D+%5Bto%5D+%5Bthe%5D+%5BGrandfathers%5D) 4 [Loxodon Hierarch](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLoxodon%5D+%5BHierarch%5D) 3 [Kodama of the North Tree](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKodama%5D+%5Bof%5D+%5Bthe%5D+%5BNorth%5D+%5BTree%5D) 4 [Arashi, the Sky Asunder](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArashi,%5D+%5Bthe%5D+%5BSky%5D+%5BAsunder%5D) 4 [Yosei, the Morning Star](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BYosei,%5D+%5Bthe%5D+%5BMorning%5D+%5BStar%5D) 3 [Pithing Needle](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPithing%5D+%5BNeedle%5D) 4 [Umezawa's Jitte](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUmezawa%5D+%5BJitte%5D) 3 [Glare of Subdual](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGlare%5D+%5Bof%5D+%5BSubdual%5D) 1 [Hokori, Dust Drinker](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHokori,%5D+%5BDust%5D+%5BDrinker%5D) 1 [Seedborn Muse](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeedborn%5D+%5BMuse%5D) 3 [Greater Good](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGreater%5D+%5BGood%5D) 
-
-75 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Brushland)
-
-[Deal Another Hand](https://web.archive.org/web/20051130000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Yosei%2C+the+Morning+Star)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Selesnya+Sanctuary)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Arashi%2C+the+Sky+Asunder)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Seed+Spark)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Loxodon+Hierarch)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Temple+Garden)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Umezawa%27s+Jitte)
-
-a:23:{i:0;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Brushland";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Temple Garden";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Selesnya Sanctuary";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:25:"Vitu-Ghazi, the City-Tree";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:33:"Okina, Temple to the Grandfathers";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"6";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Forest";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Llanowar Elves";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Wood Elves";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Selesnya Guildmage";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Loxodon Hierarch";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:24:"Kodama of the North Tree";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:23:"Arashi, the Sky Asunder";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:23:"Yosei, the Morning Star";s:22:"field\_card\_image\_front";a:0:{}}}i:13;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Pithing Needle";s:22:"field\_card\_image\_front";a:0:{}}}i:14;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Umezawa's Jitte";s:22:"field\_card\_image\_front";a:0:{}}}i:15;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Glare of Subdual";s:22:"field\_card\_image\_front";a:0:{}}}i:16;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Congregation at Dawn";s:22:"field\_card\_image\_front";a:0:{}}}i:17;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Seed Spark";s:22:"field\_card\_image\_front";a:0:{}}}i:18;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Naturalize";s:22:"field\_card\_image\_front";a:0:{}}}i:19;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Hokori, Dust Drinker";s:22:"field\_card\_image\_front";a:0:{}}}i:20;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Seedborn Muse";s:22:"field\_card\_image\_front";a:0:{}}}i:21;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Greater Good";s:22:"field\_card\_image\_front";a:0:{}}}i:22;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Carven Caryatid";s:22:"field\_card\_image\_front";a:0:{}}}} 
+<section class="archive-deck" data-deck id="kikoushi_-_selesnya">
+<h2>Kikoushi - Selesnya</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (23)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLlanowar%5D+%5BElves%5D">Llanowar Elves</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWood%5D+%5BElves%5D">Wood Elves</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSelesnya%5D+%5BGuildmage%5D">Selesnya Guildmage</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLoxodon%5D+%5BHierarch%5D">Loxodon Hierarch</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKodama%5D+%5Bof%5D+%5Bthe%5D+%5BNorth%5D+%5BTree%5D">Kodama of the North Tree</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArashi,%5D+%5Bthe%5D+%5BSky%5D+%5BAsunder%5D">Arashi, the Sky Asunder</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BYosei,%5D+%5Bthe%5D+%5BMorning%5D+%5BStar%5D">Yosei, the Morning Star</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (4)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCongregation%5D+%5Bat%5D+%5BDawn%5D">Congregation at Dawn</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeed%5D+%5BSpark%5D">Seed Spark</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (7)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPithing%5D+%5BNeedle%5D">Pithing Needle</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUmezawa%5D+%5BJitte%5D">Umezawa's Jitte</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (3)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGlare%5D+%5Bof%5D+%5BSubdual%5D">Glare of Subdual</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (23)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrushland%5D">Brushland</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTemple%5D+%5BGarden%5D">Temple Garden</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSelesnya%5D+%5BSanctuary%5D">Selesnya Sanctuary</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVitu-Ghazi,%5D+%5Bthe%5D+%5BCity-Tree%5D">Vitu-Ghazi, the City-Tree</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOkina,%5D+%5BTemple%5D+%5Bto%5D+%5Bthe%5D+%5BGrandfathers%5D">Okina, Temple to the Grandfathers</a></li>
+<li data-quantity="6"><span class="archive-deck-quantity">6</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D">Forest</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (15)</h3>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArashi,%5D+%5Bthe%5D+%5BSky%5D+%5BAsunder%5D">Arashi, the Sky Asunder</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BYosei,%5D+%5Bthe%5D+%5BMorning%5D+%5BStar%5D">Yosei, the Morning Star</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNaturalize%5D">Naturalize</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHokori,%5D+%5BDust%5D+%5BDrinker%5D">Hokori, Dust Drinker</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeedborn%5D+%5BMuse%5D">Seedborn Muse</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGreater%5D+%5BGood%5D">Greater Good</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCarven%5D+%5BCaryatid%5D">Carven Caryatid</a></li>
+</ul>
+</div>
+</div>
+</div>
+</section>
 
 逆に、見る側からすると少し物足りない成績で終わってしまったのが大礒。だが、大礒の安定性は天井知らず。きっと二日目以降に巻き返しを見せてくれるはずだ。「どこかで５－１を作らないと」とは本人の弁。「明日の目標は？」という問いには落ち着いた声で「４－２」と答えていたが、きっと内心では期する物があるはずだ。
 
-#### BEAMS Subdual
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (24)
-
-3 [Llanowar Elves](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLlanowar%5D+%5BElves%5D) 1 [Birds of Paradise](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBirds%5D+%5Bof%5D+%5BParadise%5D) 4 [Selesnya Guildmage](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSelesnya%5D+%5BGuildmage%5D) 4 [Wood Elves](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWood%5D+%5BElves%5D) 4 [Loxodon Hierarch](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLoxodon%5D+%5BHierarch%5D) 3 [Arashi, the Sky Asunder](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArashi,%5D+%5Bthe%5D+%5BSky%5D+%5BAsunder%5D) 3 [Kodama of the North Tree](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKodama%5D+%5Bof%5D+%5Bthe%5D+%5BNorth%5D+%5BTree%5D) 2 [Yosei, the Morning Star](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BYosei,%5D+%5Bthe%5D+%5BMorning%5D+%5BStar%5D) 
-
-##### Instant (4)
-
-2 [Congregation at Dawn](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCongregation%5D+%5Bat%5D+%5BDawn%5D) 2 [Seed Spark](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeed%5D+%5BSpark%5D) 
-
-##### Artifact (6)
-
-3 [Pithing Needle](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPithing%5D+%5BNeedle%5D) 3 [Umezawa's Jitte](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUmezawa%5D+%5BJitte%5D) 
-
-##### Enchantment (3)
-
-3 [Glare of Subdual](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGlare%5D+%5Bof%5D+%5BSubdual%5D) 
-
-##### Land (23)
-
-5 [Forest](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 1 [Plains](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 1 [Okina, Temple to the Grandfathers](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOkina,%5D+%5BTemple%5D+%5Bto%5D+%5Bthe%5D+%5BGrandfathers%5D) 4 [Temple Garden](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTemple%5D+%5BGarden%5D) 4 [Selesnya Sanctuary](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSelesnya%5D+%5BSanctuary%5D) 4 [Brushland](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrushland%5D) 4 [Vitu-Ghazi, the City-Tree](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVitu-Ghazi,%5D+%5Bthe%5D+%5BCity-Tree%5D) 
-
-60 Cards 
-
-##### Sideboard (15)
-
-1 [Kodama of the North Tree](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKodama%5D+%5Bof%5D+%5Bthe%5D+%5BNorth%5D+%5BTree%5D) 2 [Yosei, the Morning Star](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BYosei,%5D+%5Bthe%5D+%5BMorning%5D+%5BStar%5D) 3 [Hokori, Dust Drinker](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHokori,%5D+%5BDust%5D+%5BDrinker%5D) 2 [Carven Caryatid](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCarven%5D+%5BCaryatid%5D) 1 [Seedborn Muse](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeedborn%5D+%5BMuse%5D) 2 [Naturalize](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNaturalize%5D) 2 [Greater Good](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGreater%5D+%5BGood%5D) 1 [Wrath of God](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWrath%5D+%5Bof%5D+%5BGod%5D) 1 [Kodama's Reach](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKodama%5D+%5BReach%5D) 
-
-##### White (10)
-
-4 [Yosei, the Morning Star](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BYosei,%5D+%5Bthe%5D+%5BMorning%5D+%5BStar%5D) 2 [Seed Spark](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeed%5D+%5BSpark%5D) 3 [Hokori, Dust Drinker](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHokori,%5D+%5BDust%5D+%5BDrinker%5D) 1 [Wrath of God](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWrath%5D+%5Bof%5D+%5BGod%5D) 
-
-##### Green (23)
-
-3 [Llanowar Elves](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLlanowar%5D+%5BElves%5D) 1 [Birds of Paradise](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBirds%5D+%5Bof%5D+%5BParadise%5D) 4 [Wood Elves](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWood%5D+%5BElves%5D) 3 [Arashi, the Sky Asunder](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArashi,%5D+%5Bthe%5D+%5BSky%5D+%5BAsunder%5D) 4 [Kodama of the North Tree](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKodama%5D+%5Bof%5D+%5Bthe%5D+%5BNorth%5D+%5BTree%5D) 2 [Carven Caryatid](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCarven%5D+%5BCaryatid%5D) 1 [Seedborn Muse](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeedborn%5D+%5BMuse%5D) 2 [Naturalize](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNaturalize%5D) 2 [Greater Good](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGreater%5D+%5BGood%5D) 1 [Kodama's Reach](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKodama%5D+%5BReach%5D) 
-
-##### Multi colored (13)
-
-4 [Selesnya Guildmage](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSelesnya%5D+%5BGuildmage%5D) 4 [Loxodon Hierarch](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLoxodon%5D+%5BHierarch%5D) 2 [Congregation at Dawn](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCongregation%5D+%5Bat%5D+%5BDawn%5D) 3 [Glare of Subdual](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGlare%5D+%5Bof%5D+%5BSubdual%5D) 
-
-##### Colorless (29)
-
-5 [Forest](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 1 [Plains](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 1 [Okina, Temple to the Grandfathers](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOkina,%5D+%5BTemple%5D+%5Bto%5D+%5Bthe%5D+%5BGrandfathers%5D) 4 [Temple Garden](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTemple%5D+%5BGarden%5D) 4 [Selesnya Sanctuary](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSelesnya%5D+%5BSanctuary%5D) 4 [Brushland](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrushland%5D) 4 [Vitu-Ghazi, the City-Tree](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVitu-Ghazi,%5D+%5Bthe%5D+%5BCity-Tree%5D) 3 [Pithing Needle](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPithing%5D+%5BNeedle%5D) 3 [Umezawa's Jitte](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUmezawa%5D+%5BJitte%5D) 
-
-75 Cards 
-
-##### 1 (7)
-
-3 [Llanowar Elves](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLlanowar%5D+%5BElves%5D) 1 [Birds of Paradise](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBirds%5D+%5Bof%5D+%5BParadise%5D) 3 [Pithing Needle](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPithing%5D+%5BNeedle%5D) 
-
-##### 2 (9)
-
-4 [Selesnya Guildmage](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSelesnya%5D+%5BGuildmage%5D) 3 [Umezawa's Jitte](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUmezawa%5D+%5BJitte%5D) 2 [Naturalize](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNaturalize%5D) 
-
-##### 3 (9)
-
-4 [Wood Elves](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWood%5D+%5BElves%5D) 2 [Congregation at Dawn](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCongregation%5D+%5Bat%5D+%5BDawn%5D) 2 [Carven Caryatid](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCarven%5D+%5BCaryatid%5D) 1 [Kodama's Reach](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKodama%5D+%5BReach%5D) 
-
-##### 4 (15)
-
-4 [Loxodon Hierarch](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLoxodon%5D+%5BHierarch%5D) 3 [Glare of Subdual](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGlare%5D+%5Bof%5D+%5BSubdual%5D) 2 [Seed Spark](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeed%5D+%5BSpark%5D) 3 [Hokori, Dust Drinker](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHokori,%5D+%5BDust%5D+%5BDrinker%5D) 2 [Greater Good](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGreater%5D+%5BGood%5D) 1 [Wrath of God](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWrath%5D+%5Bof%5D+%5BGod%5D) 
-
-##### 5 (8)
-
-3 [Arashi, the Sky Asunder](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArashi,%5D+%5Bthe%5D+%5BSky%5D+%5BAsunder%5D) 4 [Kodama of the North Tree](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKodama%5D+%5Bof%5D+%5Bthe%5D+%5BNorth%5D+%5BTree%5D) 1 [Seedborn Muse](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeedborn%5D+%5BMuse%5D) 
-
-##### 6 (4)
-
-4 [Yosei, the Morning Star](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BYosei,%5D+%5Bthe%5D+%5BMorning%5D+%5BStar%5D) 
-
-52 Cards 
-
-##### Common (16)
-
-5 [Forest](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 1 [Plains](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 3 [Llanowar Elves](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLlanowar%5D+%5BElves%5D) 4 [Wood Elves](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWood%5D+%5BElves%5D) 2 [Naturalize](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNaturalize%5D) 1 [Kodama's Reach](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKodama%5D+%5BReach%5D) 
-
-##### Uncommon (18)
-
-4 [Selesnya Sanctuary](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSelesnya%5D+%5BSanctuary%5D) 4 [Vitu-Ghazi, the City-Tree](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVitu-Ghazi,%5D+%5Bthe%5D+%5BCity-Tree%5D) 4 [Selesnya Guildmage](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSelesnya%5D+%5BGuildmage%5D) 2 [Congregation at Dawn](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCongregation%5D+%5Bat%5D+%5BDawn%5D) 2 [Seed Spark](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeed%5D+%5BSpark%5D) 2 [Carven Caryatid](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCarven%5D+%5BCaryatid%5D) 
-
-##### Rare (41)
-
-1 [Okina, Temple to the Grandfathers](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOkina,%5D+%5BTemple%5D+%5Bto%5D+%5Bthe%5D+%5BGrandfathers%5D) 4 [Temple Garden](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTemple%5D+%5BGarden%5D) 4 [Brushland](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrushland%5D) 1 [Birds of Paradise](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBirds%5D+%5Bof%5D+%5BParadise%5D) 4 [Loxodon Hierarch](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLoxodon%5D+%5BHierarch%5D) 3 [Arashi, the Sky Asunder](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArashi,%5D+%5Bthe%5D+%5BSky%5D+%5BAsunder%5D) 4 [Kodama of the North Tree](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKodama%5D+%5Bof%5D+%5Bthe%5D+%5BNorth%5D+%5BTree%5D) 4 [Yosei, the Morning Star](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BYosei,%5D+%5Bthe%5D+%5BMorning%5D+%5BStar%5D) 3 [Pithing Needle](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPithing%5D+%5BNeedle%5D) 3 [Umezawa's Jitte](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUmezawa%5D+%5BJitte%5D) 3 [Glare of Subdual](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGlare%5D+%5Bof%5D+%5BSubdual%5D) 3 [Hokori, Dust Drinker](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHokori,%5D+%5BDust%5D+%5BDrinker%5D) 1 [Seedborn Muse](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeedborn%5D+%5BMuse%5D) 2 [Greater Good](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGreater%5D+%5BGood%5D) 1 [Wrath of God](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWrath%5D+%5Bof%5D+%5BGod%5D) 
-
-75 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-
-[Deal Another Hand](https://web.archive.org/web/20051130000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Selesnya+Guildmage)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Temple+Garden)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Seed+Spark)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Selesnya+Sanctuary)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Vitu-Ghazi%2C+the+City-Tree)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Arashi%2C+the+Sky+Asunder)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Brushland)
-
-a:27:{i:0;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"5";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Forest";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Plains";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:33:"Okina, Temple to the Grandfathers";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Temple Garden";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Selesnya Sanctuary";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Brushland";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:25:"Vitu-Ghazi, the City-Tree";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Llanowar Elves";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Birds of Paradise";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Selesnya Guildmage";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Wood Elves";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Loxodon Hierarch";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:23:"Arashi, the Sky Asunder";s:22:"field\_card\_image\_front";a:0:{}}}i:13;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:24:"Kodama of the North Tree";s:22:"field\_card\_image\_front";a:0:{}}}i:14;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:23:"Yosei, the Morning Star";s:22:"field\_card\_image\_front";a:0:{}}}i:15;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Pithing Needle";s:22:"field\_card\_image\_front";a:0:{}}}i:16;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Umezawa's Jitte";s:22:"field\_card\_image\_front";a:0:{}}}i:17;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Congregation at Dawn";s:22:"field\_card\_image\_front";a:0:{}}}i:18;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Glare of Subdual";s:22:"field\_card\_image\_front";a:0:{}}}i:19;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Seed Spark";s:22:"field\_card\_image\_front";a:0:{}}}i:20;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Hokori, Dust Drinker";s:22:"field\_card\_image\_front";a:0:{}}}i:21;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Carven Caryatid";s:22:"field\_card\_image\_front";a:0:{}}}i:22;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Seedborn Muse";s:22:"field\_card\_image\_front";a:0:{}}}i:23;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Naturalize";s:22:"field\_card\_image\_front";a:0:{}}}i:24;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Greater Good";s:22:"field\_card\_image\_front";a:0:{}}}i:25;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Wrath of God";s:22:"field\_card\_image\_front";a:0:{}}}i:26;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Kodama's Reach";s:22:"field\_card\_image\_front";a:0:{}}}} 
+<section class="archive-deck" data-deck id="beams_subdual">
+<h2>BEAMS Subdual</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (24)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLlanowar%5D+%5BElves%5D">Llanowar Elves</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBirds%5D+%5Bof%5D+%5BParadise%5D">Birds of Paradise</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSelesnya%5D+%5BGuildmage%5D">Selesnya Guildmage</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWood%5D+%5BElves%5D">Wood Elves</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLoxodon%5D+%5BHierarch%5D">Loxodon Hierarch</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArashi,%5D+%5Bthe%5D+%5BSky%5D+%5BAsunder%5D">Arashi, the Sky Asunder</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKodama%5D+%5Bof%5D+%5Bthe%5D+%5BNorth%5D+%5BTree%5D">Kodama of the North Tree</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BYosei,%5D+%5Bthe%5D+%5BMorning%5D+%5BStar%5D">Yosei, the Morning Star</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (4)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCongregation%5D+%5Bat%5D+%5BDawn%5D">Congregation at Dawn</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeed%5D+%5BSpark%5D">Seed Spark</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (6)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPithing%5D+%5BNeedle%5D">Pithing Needle</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUmezawa%5D+%5BJitte%5D">Umezawa's Jitte</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (3)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGlare%5D+%5Bof%5D+%5BSubdual%5D">Glare of Subdual</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (23)</h4>
+<ul>
+<li data-quantity="5"><span class="archive-deck-quantity">5</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D">Forest</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D">Plains</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOkina,%5D+%5BTemple%5D+%5Bto%5D+%5Bthe%5D+%5BGrandfathers%5D">Okina, Temple to the Grandfathers</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTemple%5D+%5BGarden%5D">Temple Garden</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSelesnya%5D+%5BSanctuary%5D">Selesnya Sanctuary</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrushland%5D">Brushland</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVitu-Ghazi,%5D+%5Bthe%5D+%5BCity-Tree%5D">Vitu-Ghazi, the City-Tree</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (15)</h3>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKodama%5D+%5Bof%5D+%5Bthe%5D+%5BNorth%5D+%5BTree%5D">Kodama of the North Tree</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BYosei,%5D+%5Bthe%5D+%5BMorning%5D+%5BStar%5D">Yosei, the Morning Star</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHokori,%5D+%5BDust%5D+%5BDrinker%5D">Hokori, Dust Drinker</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCarven%5D+%5BCaryatid%5D">Carven Caryatid</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeedborn%5D+%5BMuse%5D">Seedborn Muse</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNaturalize%5D">Naturalize</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGreater%5D+%5BGood%5D">Greater Good</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWrath%5D+%5Bof%5D+%5BGod%5D">Wrath of God</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKodama%5D+%5BReach%5D">Kodama's Reach</a></li>
+</ul>
+</div>
+</div>
+</div>
+</section>
 
 この激戦は日曜日まで続く。是非、時間を作って最高峰の戦いを会場でご覧下さい。

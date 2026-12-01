@@ -103,123 +103,77 @@ According to him, the best cards in the deck are [Angel of Serenity](https://web
 
 "[Hornet Queen](https://web.archive.org/web/20140810000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hornet+Queen) is the best new addition *Magic 2015*; it makes the deck a lot stronger. Before, I had problem with [Blood Baron of Vizkopa](https://web.archive.org/web/20140810000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blood+Baron+of+Vizkopa) and [Stormbreath Dragon](https://web.archive.org/web/20140810000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stormbreath+Dragon) and it can deal with both of them!"
 
-#### Dennis Spenner's Graveyard Deck
-
-##### 
-
- ![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (25)
-
-2 [Ashen Rider](https://web.archive.org/web/20140810000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAshen%5D+%5BRider%5D) 3 [Angel of Serenity](https://web.archive.org/web/20140810000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAngel%5D+%5Bof%5D+%5BSerenity%5D) 2 [Hornet Queen](https://web.archive.org/web/20140810000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHornet%5D+%5BQueen%5D) 2 [Shadowborn Demon](https://web.archive.org/web/20140810000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShadowborn%5D+%5BDemon%5D) 1 [Obzedat, Ghost Council](https://web.archive.org/web/20140810000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BObzedat,%5D+%5BGhost%5D+%5BCouncil%5D) 2 [Centaur Healer](https://web.archive.org/web/20140810000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCentaur%5D+%5BHealer%5D) 1 [Nyx Weaver](https://web.archive.org/web/20140810000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNyx%5D+%5BWeaver%5D) 4 [Sylvan Caryatid](https://web.archive.org/web/20140810000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSylvan%5D+%5BCaryatid%5D) 4 [Satyr Wayfinder](https://web.archive.org/web/20140810000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSatyr%5D+%5BWayfinder%5D) 2 [Lotleth Troll](https://web.archive.org/web/20140810000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLotleth%5D+%5BTroll%5D) 2 [Deathrite Shaman](https://web.archive.org/web/20140810000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeathrite%5D+%5BShaman%5D) 
-
-##### Sorcery (4)
-
-4 [Obzedat's Aid](https://web.archive.org/web/20140810000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BObzedat%5D+%5BAid%5D) 
-
-##### Instant (7)
-
-4 [Grisly Salvage](https://web.archive.org/web/20140810000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrisly%5D+%5BSalvage%5D) 3 [Abrupt Decay](https://web.archive.org/web/20140810000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAbrupt%5D+%5BDecay%5D) 
-
-##### Artifact (2)
-
-2 [Whip of Erebos](https://web.archive.org/web/20140810000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWhip%5D+%5Bof%5D+%5BErebos%5D) 
-
-##### Land (23)
-
-4 [Overgrown Tomb](https://web.archive.org/web/20140810000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOvergrown%5D+%5BTomb%5D) 4 [Temple Garden](https://web.archive.org/web/20140810000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTemple%5D+%5BGarden%5D) 4 [Temple of Plenty](https://web.archive.org/web/20140810000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTemple%5D+%5Bof%5D+%5BPlenty%5D) 3 [Temple of Malady](https://web.archive.org/web/20140810000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTemple%5D+%5Bof%5D+%5BMalady%5D) 2 [Temple of Silence](https://web.archive.org/web/20140810000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTemple%5D+%5Bof%5D+%5BSilence%5D) 4 [Caves of Koilos](https://web.archive.org/web/20140810000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCaves%5D+%5Bof%5D+%5BKoilos%5D) 2 [Llanowar Wastes](https://web.archive.org/web/20140810000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLlanowar%5D+%5BWastes%5D) 
-
-61 Cards 
-
-##### Sideboard (15)
-
-1 [Centaur Healer](https://web.archive.org/web/20140810000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCentaur%5D+%5BHealer%5D) 1 [Abrupt Decay](https://web.archive.org/web/20140810000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAbrupt%5D+%5BDecay%5D) 4 [Sin Collector](https://web.archive.org/web/20140810000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSin%5D+%5BCollector%5D) 2 [Blood Baron of Vizkopa](https://web.archive.org/web/20140810000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlood%5D+%5BBaron%5D+%5Bof%5D+%5BVizkopa%5D) 3 [Hero's Downfall](https://web.archive.org/web/20140810000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHero%5D+%5BDownfall%5D) 3 [Golgari Charm](https://web.archive.org/web/20140810000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGolgari%5D+%5BCharm%5D) 1 [Vraska the Unseen](https://web.archive.org/web/20140810000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVraska%5D+%5Bthe%5D+%5BUnseen%5D) 
-
-##### White (3)
-
-3 [Angel of Serenity](https://web.archive.org/web/20140810000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAngel%5D+%5Bof%5D+%5BSerenity%5D) 
-
-##### Black (7)
-
-2 [Shadowborn Demon](https://web.archive.org/web/20140810000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShadowborn%5D+%5BDemon%5D) 2 [Whip of Erebos](https://web.archive.org/web/20140810000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWhip%5D+%5Bof%5D+%5BErebos%5D) 3 [Hero's Downfall](https://web.archive.org/web/20140810000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHero%5D+%5BDownfall%5D) 
-
-##### Green (10)
-
-2 [Hornet Queen](https://web.archive.org/web/20140810000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHornet%5D+%5BQueen%5D) 4 [Sylvan Caryatid](https://web.archive.org/web/20140810000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSylvan%5D+%5BCaryatid%5D) 4 [Satyr Wayfinder](https://web.archive.org/web/20140810000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSatyr%5D+%5BWayfinder%5D) 
-
-##### Multi colored (33)
-
-2 [Ashen Rider](https://web.archive.org/web/20140810000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAshen%5D+%5BRider%5D) 1 [Obzedat, Ghost Council](https://web.archive.org/web/20140810000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BObzedat,%5D+%5BGhost%5D+%5BCouncil%5D) 3 [Centaur Healer](https://web.archive.org/web/20140810000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCentaur%5D+%5BHealer%5D) 1 [Nyx Weaver](https://web.archive.org/web/20140810000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNyx%5D+%5BWeaver%5D) 2 [Lotleth Troll](https://web.archive.org/web/20140810000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLotleth%5D+%5BTroll%5D) 2 [Deathrite Shaman](https://web.archive.org/web/20140810000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeathrite%5D+%5BShaman%5D) 4 [Obzedat's Aid](https://web.archive.org/web/20140810000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BObzedat%5D+%5BAid%5D) 4 [Grisly Salvage](https://web.archive.org/web/20140810000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrisly%5D+%5BSalvage%5D) 4 [Abrupt Decay](https://web.archive.org/web/20140810000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAbrupt%5D+%5BDecay%5D) 4 [Sin Collector](https://web.archive.org/web/20140810000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSin%5D+%5BCollector%5D) 2 [Blood Baron of Vizkopa](https://web.archive.org/web/20140810000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlood%5D+%5BBaron%5D+%5Bof%5D+%5BVizkopa%5D) 3 [Golgari Charm](https://web.archive.org/web/20140810000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGolgari%5D+%5BCharm%5D) 1 [Vraska the Unseen](https://web.archive.org/web/20140810000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVraska%5D+%5Bthe%5D+%5BUnseen%5D) 
-
-##### Colorless (23)
-
-4 [Overgrown Tomb](https://web.archive.org/web/20140810000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOvergrown%5D+%5BTomb%5D) 4 [Temple Garden](https://web.archive.org/web/20140810000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTemple%5D+%5BGarden%5D) 4 [Temple of Plenty](https://web.archive.org/web/20140810000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTemple%5D+%5Bof%5D+%5BPlenty%5D) 3 [Temple of Malady](https://web.archive.org/web/20140810000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTemple%5D+%5Bof%5D+%5BMalady%5D) 2 [Temple of Silence](https://web.archive.org/web/20140810000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTemple%5D+%5Bof%5D+%5BSilence%5D) 4 [Caves of Koilos](https://web.archive.org/web/20140810000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCaves%5D+%5Bof%5D+%5BKoilos%5D) 2 [Llanowar Wastes](https://web.archive.org/web/20140810000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLlanowar%5D+%5BWastes%5D) 
-
-76 Cards 
-
-##### 1 (2)
-
-2 [Deathrite Shaman](https://web.archive.org/web/20140810000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeathrite%5D+%5BShaman%5D) 
-
-##### 2 (21)
-
-4 [Sylvan Caryatid](https://web.archive.org/web/20140810000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSylvan%5D+%5BCaryatid%5D) 4 [Satyr Wayfinder](https://web.archive.org/web/20140810000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSatyr%5D+%5BWayfinder%5D) 2 [Lotleth Troll](https://web.archive.org/web/20140810000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLotleth%5D+%5BTroll%5D) 4 [Grisly Salvage](https://web.archive.org/web/20140810000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrisly%5D+%5BSalvage%5D) 4 [Abrupt Decay](https://web.archive.org/web/20140810000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAbrupt%5D+%5BDecay%5D) 3 [Golgari Charm](https://web.archive.org/web/20140810000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGolgari%5D+%5BCharm%5D) 
-
-##### 3 (11)
-
-3 [Centaur Healer](https://web.archive.org/web/20140810000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCentaur%5D+%5BHealer%5D) 1 [Nyx Weaver](https://web.archive.org/web/20140810000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNyx%5D+%5BWeaver%5D) 4 [Sin Collector](https://web.archive.org/web/20140810000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSin%5D+%5BCollector%5D) 3 [Hero's Downfall](https://web.archive.org/web/20140810000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHero%5D+%5BDownfall%5D) 
-
-##### 4 (2)
-
-2 [Whip of Erebos](https://web.archive.org/web/20140810000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWhip%5D+%5Bof%5D+%5BErebos%5D) 
-
-##### 5 (10)
-
-2 [Shadowborn Demon](https://web.archive.org/web/20140810000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShadowborn%5D+%5BDemon%5D) 1 [Obzedat, Ghost Council](https://web.archive.org/web/20140810000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BObzedat,%5D+%5BGhost%5D+%5BCouncil%5D) 4 [Obzedat's Aid](https://web.archive.org/web/20140810000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BObzedat%5D+%5BAid%5D) 2 [Blood Baron of Vizkopa](https://web.archive.org/web/20140810000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlood%5D+%5BBaron%5D+%5Bof%5D+%5BVizkopa%5D) 1 [Vraska the Unseen](https://web.archive.org/web/20140810000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVraska%5D+%5Bthe%5D+%5BUnseen%5D) 
-
-##### 7 (5)
-
-3 [Angel of Serenity](https://web.archive.org/web/20140810000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAngel%5D+%5Bof%5D+%5BSerenity%5D) 2 [Hornet Queen](https://web.archive.org/web/20140810000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHornet%5D+%5BQueen%5D) 
-
-##### 8 (2)
-
-2 [Ashen Rider](https://web.archive.org/web/20140810000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAshen%5D+%5BRider%5D) 
-
-53 Cards 
-
-##### Common (11)
-
-3 [Centaur Healer](https://web.archive.org/web/20140810000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCentaur%5D+%5BHealer%5D) 4 [Satyr Wayfinder](https://web.archive.org/web/20140810000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSatyr%5D+%5BWayfinder%5D) 4 [Grisly Salvage](https://web.archive.org/web/20140810000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrisly%5D+%5BSalvage%5D) 
-
-##### Uncommon (8)
-
-1 [Nyx Weaver](https://web.archive.org/web/20140810000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNyx%5D+%5BWeaver%5D) 4 [Sin Collector](https://web.archive.org/web/20140810000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSin%5D+%5BCollector%5D) 3 [Golgari Charm](https://web.archive.org/web/20140810000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGolgari%5D+%5BCharm%5D) 
-
-##### Rare (38)
-
-2 [Hornet Queen](https://web.archive.org/web/20140810000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHornet%5D+%5BQueen%5D) 4 [Sylvan Caryatid](https://web.archive.org/web/20140810000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSylvan%5D+%5BCaryatid%5D) 2 [Lotleth Troll](https://web.archive.org/web/20140810000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLotleth%5D+%5BTroll%5D) 2 [Deathrite Shaman](https://web.archive.org/web/20140810000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeathrite%5D+%5BShaman%5D) 4 [Obzedat's Aid](https://web.archive.org/web/20140810000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BObzedat%5D+%5BAid%5D) 2 [Whip of Erebos](https://web.archive.org/web/20140810000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWhip%5D+%5Bof%5D+%5BErebos%5D) 4 [Abrupt Decay](https://web.archive.org/web/20140810000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAbrupt%5D+%5BDecay%5D) 4 [Temple of Plenty](https://web.archive.org/web/20140810000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTemple%5D+%5Bof%5D+%5BPlenty%5D) 3 [Temple of Malady](https://web.archive.org/web/20140810000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTemple%5D+%5Bof%5D+%5BMalady%5D) 2 [Temple of Silence](https://web.archive.org/web/20140810000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTemple%5D+%5Bof%5D+%5BSilence%5D) 4 [Caves of Koilos](https://web.archive.org/web/20140810000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCaves%5D+%5Bof%5D+%5BKoilos%5D) 2 [Llanowar Wastes](https://web.archive.org/web/20140810000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLlanowar%5D+%5BWastes%5D) 3 [Hero's Downfall](https://web.archive.org/web/20140810000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHero%5D+%5BDownfall%5D) 
-
-##### Mythic (19)
-
-2 [Ashen Rider](https://web.archive.org/web/20140810000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAshen%5D+%5BRider%5D) 3 [Angel of Serenity](https://web.archive.org/web/20140810000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAngel%5D+%5Bof%5D+%5BSerenity%5D) 2 [Shadowborn Demon](https://web.archive.org/web/20140810000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShadowborn%5D+%5BDemon%5D) 1 [Obzedat, Ghost Council](https://web.archive.org/web/20140810000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BObzedat,%5D+%5BGhost%5D+%5BCouncil%5D) 4 [Overgrown Tomb](https://web.archive.org/web/20140810000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOvergrown%5D+%5BTomb%5D) 4 [Temple Garden](https://web.archive.org/web/20140810000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTemple%5D+%5BGarden%5D) 2 [Blood Baron of Vizkopa](https://web.archive.org/web/20140810000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlood%5D+%5BBaron%5D+%5Bof%5D+%5BVizkopa%5D) 1 [Vraska the Unseen](https://web.archive.org/web/20140810000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVraska%5D+%5Bthe%5D+%5BUnseen%5D) 
-
-76 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Ashen+Rider)
-
-[Deal Another Hand](https://web.archive.org/web/20140810000000/http://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Centaur+Healer)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Temple+of+Malady)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Sylvan+Caryatid)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Nyx+Weaver)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Llanowar+Wastes)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Sylvan+Caryatid)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Angel+of+Serenity)
+<section class="archive-deck" data-deck id="dennis_spenners_graveyard_deck">
+<h2>Dennis Spenner's Graveyard Deck</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (61)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (25)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAshen%5D+%5BRider%5D">Ashen Rider</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAngel%5D+%5Bof%5D+%5BSerenity%5D">Angel of Serenity</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHornet%5D+%5BQueen%5D">Hornet Queen</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShadowborn%5D+%5BDemon%5D">Shadowborn Demon</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BObzedat,%5D+%5BGhost%5D+%5BCouncil%5D">Obzedat, Ghost Council</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCentaur%5D+%5BHealer%5D">Centaur Healer</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNyx%5D+%5BWeaver%5D">Nyx Weaver</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSylvan%5D+%5BCaryatid%5D">Sylvan Caryatid</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSatyr%5D+%5BWayfinder%5D">Satyr Wayfinder</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLotleth%5D+%5BTroll%5D">Lotleth Troll</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeathrite%5D+%5BShaman%5D">Deathrite Shaman</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BObzedat%5D+%5BAid%5D">Obzedat's Aid</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (7)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrisly%5D+%5BSalvage%5D">Grisly Salvage</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAbrupt%5D+%5BDecay%5D">Abrupt Decay</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (2)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWhip%5D+%5Bof%5D+%5BErebos%5D">Whip of Erebos</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (23)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOvergrown%5D+%5BTomb%5D">Overgrown Tomb</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTemple%5D+%5BGarden%5D">Temple Garden</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTemple%5D+%5Bof%5D+%5BPlenty%5D">Temple of Plenty</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTemple%5D+%5Bof%5D+%5BMalady%5D">Temple of Malady</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTemple%5D+%5Bof%5D+%5BSilence%5D">Temple of Silence</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCaves%5D+%5Bof%5D+%5BKoilos%5D">Caves of Koilos</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLlanowar%5D+%5BWastes%5D">Llanowar Wastes</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (15)</h3>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCentaur%5D+%5BHealer%5D">Centaur Healer</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAbrupt%5D+%5BDecay%5D">Abrupt Decay</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSin%5D+%5BCollector%5D">Sin Collector</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlood%5D+%5BBaron%5D+%5Bof%5D+%5BVizkopa%5D">Blood Baron of Vizkopa</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHero%5D+%5BDownfall%5D">Hero's Downfall</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGolgari%5D+%5BCharm%5D">Golgari Charm</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVraska%5D+%5Bthe%5D+%5BUnseen%5D">Vraska the Unseen</a></li>
+</ul>
+</div>
+</div>
+</div>
+</section>
 
 There is yet another player that went with a graveyard-based strategy this weekend, although his approach was rather different compared to Spenner's. We didn't find the time to sit down and talk strategy with him, but here is his list:
 

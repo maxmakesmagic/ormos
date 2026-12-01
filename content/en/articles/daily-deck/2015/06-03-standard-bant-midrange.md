@@ -81,116 +81,73 @@ One of my favorite interactions in this deck is [Hornet Nest](https://web.archiv
 
 [Temur Sabertooth](https://web.archive.org/web/20150603000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Temur+Sabertooth) is a nice addition to this deck as well. It's a super-late-game card but it does a lot of work. This deck plays many of creatures that you wouldn't mind returning to your hand to recast for extra card advantage, like [Den Protector](https://web.archive.org/web/20150603000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Den+Protector) and [Stratus Dancer](https://web.archive.org/web/20150603000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stratus+Dancer). It also saves your creatures from removal, provided you have the mana.
 
-#### Rosettus Weeks’s Bant Midrange
-
-##### 
-
- ![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (22)
-
-4 [Deathmist Raptor](https://web.archive.org/web/20150603000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeathmist%5D+%5BRaptor%5D) 4 [Den Protector](https://web.archive.org/web/20150603000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDen%5D+%5BProtector%5D) 3 [Elvish Mystic](https://web.archive.org/web/20150603000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElvish%5D+%5BMystic%5D) 2 [Hornet Nest](https://web.archive.org/web/20150603000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHornet%5D+%5BNest%5D) 2 [Rattleclaw Mystic](https://web.archive.org/web/20150603000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRattleclaw%5D+%5BMystic%5D) 3 [Stratus Dancer](https://web.archive.org/web/20150603000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStratus%5D+%5BDancer%5D) 1 [Temur Sabertooth](https://web.archive.org/web/20150603000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTemur%5D+%5BSabertooth%5D) 3 [Whisperwood Elemental](https://web.archive.org/web/20150603000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWhisperwood%5D+%5BElemental%5D) 
-
-##### Sorcery (2)
-
-2 [Commune with the Gods](https://web.archive.org/web/20150603000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCommune%5D+%5Bwith%5D+%5Bthe%5D+%5BGods%5D) 
-
-##### Instant (9)
-
-3 [Anticipate](https://web.archive.org/web/20150603000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAnticipate%5D) 1 [Dig Through Time](https://web.archive.org/web/20150603000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDig%5D+%5BThrough%5D+%5BTime%5D) 3 [Dromoka's Command](https://web.archive.org/web/20150603000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDromoka%5D+%5BCommand%5D) 2 [Negate](https://web.archive.org/web/20150603000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNegate%5D) 
-
-##### Enchantment (3)
-
-3 [Mastery of the Unseen](https://web.archive.org/web/20150603000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMastery%5D+%5Bof%5D+%5Bthe%5D+%5BUnseen%5D) 
-
-##### Land (24)
-
-4 [Flooded Strand](https://web.archive.org/web/20150603000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlooded%5D+%5BStrand%5D) 3 [Forest](https://web.archive.org/web/20150603000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 3 [Island](https://web.archive.org/web/20150603000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 2 [Plains](https://web.archive.org/web/20150603000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 4 [Temple of Mystery](https://web.archive.org/web/20150603000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTemple%5D+%5Bof%5D+%5BMystery%5D) 4 [Windswept Heath](https://web.archive.org/web/20150603000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWindswept%5D+%5BHeath%5D) 4 [Yavimaya Coast](https://web.archive.org/web/20150603000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BYavimaya%5D+%5BCoast%5D) 
-
-60 Cards 
-
-##### Sideboard (15)
-
-1 [Hornet Nest](https://web.archive.org/web/20150603000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHornet%5D+%5BNest%5D) 3 [Arashin Cleric](https://web.archive.org/web/20150603000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArashin%5D+%5BCleric%5D) 2 [Disdainful Stroke](https://web.archive.org/web/20150603000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDisdainful%5D+%5BStroke%5D) 2 [Dissolve](https://web.archive.org/web/20150603000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDissolve%5D) 3 [Encase in Ice](https://web.archive.org/web/20150603000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEncase%5D+%5Bin%5D+%5BIce%5D) 3 [Valorous Stance](https://web.archive.org/web/20150603000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BValorous%5D+%5BStance%5D) 1 [Windstorm](https://web.archive.org/web/20150603000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWindstorm%5D) 
-
-##### White (9)
-
-3 [Mastery of the Unseen](https://web.archive.org/web/20150603000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMastery%5D+%5Bof%5D+%5Bthe%5D+%5BUnseen%5D) 3 [Arashin Cleric](https://web.archive.org/web/20150603000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArashin%5D+%5BCleric%5D) 3 [Valorous Stance](https://web.archive.org/web/20150603000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BValorous%5D+%5BStance%5D) 
-
-##### Blue (16)
-
-3 [Anticipate](https://web.archive.org/web/20150603000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAnticipate%5D) 1 [Dig Through Time](https://web.archive.org/web/20150603000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDig%5D+%5BThrough%5D+%5BTime%5D) 2 [Negate](https://web.archive.org/web/20150603000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNegate%5D) 3 [Stratus Dancer](https://web.archive.org/web/20150603000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStratus%5D+%5BDancer%5D) 2 [Disdainful Stroke](https://web.archive.org/web/20150603000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDisdainful%5D+%5BStroke%5D) 2 [Dissolve](https://web.archive.org/web/20150603000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDissolve%5D) 3 [Encase in Ice](https://web.archive.org/web/20150603000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEncase%5D+%5Bin%5D+%5BIce%5D) 
-
-##### Green (23)
-
-2 [Commune with the Gods](https://web.archive.org/web/20150603000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCommune%5D+%5Bwith%5D+%5Bthe%5D+%5BGods%5D) 4 [Deathmist Raptor](https://web.archive.org/web/20150603000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeathmist%5D+%5BRaptor%5D) 4 [Den Protector](https://web.archive.org/web/20150603000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDen%5D+%5BProtector%5D) 3 [Elvish Mystic](https://web.archive.org/web/20150603000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElvish%5D+%5BMystic%5D) 3 [Hornet Nest](https://web.archive.org/web/20150603000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHornet%5D+%5BNest%5D) 2 [Rattleclaw Mystic](https://web.archive.org/web/20150603000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRattleclaw%5D+%5BMystic%5D) 1 [Temur Sabertooth](https://web.archive.org/web/20150603000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTemur%5D+%5BSabertooth%5D) 3 [Whisperwood Elemental](https://web.archive.org/web/20150603000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWhisperwood%5D+%5BElemental%5D) 1 [Windstorm](https://web.archive.org/web/20150603000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWindstorm%5D) 
-
-##### Multi colored (3)
-
-3 [Dromoka's Command](https://web.archive.org/web/20150603000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDromoka%5D+%5BCommand%5D) 
-
-##### Colorless (24)
-
-4 [Flooded Strand](https://web.archive.org/web/20150603000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlooded%5D+%5BStrand%5D) 3 [Forest](https://web.archive.org/web/20150603000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 3 [Island](https://web.archive.org/web/20150603000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 2 [Plains](https://web.archive.org/web/20150603000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 4 [Temple of Mystery](https://web.archive.org/web/20150603000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTemple%5D+%5Bof%5D+%5BMystery%5D) 4 [Windswept Heath](https://web.archive.org/web/20150603000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWindswept%5D+%5BHeath%5D) 4 [Yavimaya Coast](https://web.archive.org/web/20150603000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BYavimaya%5D+%5BCoast%5D) 
-
-75 Cards 
-
-##### 1 (4)
-
-3 [Elvish Mystic](https://web.archive.org/web/20150603000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElvish%5D+%5BMystic%5D) 1 [Windstorm](https://web.archive.org/web/20150603000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWindstorm%5D) 
-
-##### 2 (33)
-
-3 [Anticipate](https://web.archive.org/web/20150603000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAnticipate%5D) 2 [Commune with the Gods](https://web.archive.org/web/20150603000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCommune%5D+%5Bwith%5D+%5Bthe%5D+%5BGods%5D) 4 [Den Protector](https://web.archive.org/web/20150603000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDen%5D+%5BProtector%5D) 3 [Dromoka's Command](https://web.archive.org/web/20150603000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDromoka%5D+%5BCommand%5D) 3 [Mastery of the Unseen](https://web.archive.org/web/20150603000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMastery%5D+%5Bof%5D+%5Bthe%5D+%5BUnseen%5D) 2 [Negate](https://web.archive.org/web/20150603000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNegate%5D) 2 [Rattleclaw Mystic](https://web.archive.org/web/20150603000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRattleclaw%5D+%5BMystic%5D) 3 [Stratus Dancer](https://web.archive.org/web/20150603000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStratus%5D+%5BDancer%5D) 3 [Arashin Cleric](https://web.archive.org/web/20150603000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArashin%5D+%5BCleric%5D) 2 [Disdainful Stroke](https://web.archive.org/web/20150603000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDisdainful%5D+%5BStroke%5D) 3 [Encase in Ice](https://web.archive.org/web/20150603000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEncase%5D+%5Bin%5D+%5BIce%5D) 3 [Valorous Stance](https://web.archive.org/web/20150603000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BValorous%5D+%5BStance%5D) 
-
-##### 3 (9)
-
-4 [Deathmist Raptor](https://web.archive.org/web/20150603000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeathmist%5D+%5BRaptor%5D) 3 [Hornet Nest](https://web.archive.org/web/20150603000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHornet%5D+%5BNest%5D) 2 [Dissolve](https://web.archive.org/web/20150603000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDissolve%5D) 
-
-##### 4 (1)
-
-1 [Temur Sabertooth](https://web.archive.org/web/20150603000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTemur%5D+%5BSabertooth%5D) 
-
-##### 5 (3)
-
-3 [Whisperwood Elemental](https://web.archive.org/web/20150603000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWhisperwood%5D+%5BElemental%5D) 
-
-##### 8 (1)
-
-1 [Dig Through Time](https://web.archive.org/web/20150603000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDig%5D+%5BThrough%5D+%5BTime%5D) 
-
-51 Cards 
-
-##### Common (23)
-
-3 [Anticipate](https://web.archive.org/web/20150603000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAnticipate%5D) 2 [Commune with the Gods](https://web.archive.org/web/20150603000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCommune%5D+%5Bwith%5D+%5Bthe%5D+%5BGods%5D) 3 [Elvish Mystic](https://web.archive.org/web/20150603000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElvish%5D+%5BMystic%5D) 3 [Forest](https://web.archive.org/web/20150603000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 3 [Island](https://web.archive.org/web/20150603000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 2 [Negate](https://web.archive.org/web/20150603000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNegate%5D) 2 [Plains](https://web.archive.org/web/20150603000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 3 [Arashin Cleric](https://web.archive.org/web/20150603000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArashin%5D+%5BCleric%5D) 2 [Disdainful Stroke](https://web.archive.org/web/20150603000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDisdainful%5D+%5BStroke%5D) 
-
-##### Uncommon (10)
-
-1 [Temur Sabertooth](https://web.archive.org/web/20150603000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTemur%5D+%5BSabertooth%5D) 2 [Dissolve](https://web.archive.org/web/20150603000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDissolve%5D) 3 [Encase in Ice](https://web.archive.org/web/20150603000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEncase%5D+%5Bin%5D+%5BIce%5D) 3 [Valorous Stance](https://web.archive.org/web/20150603000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BValorous%5D+%5BStance%5D) 1 [Windstorm](https://web.archive.org/web/20150603000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWindstorm%5D) 
-
-##### Rare (27)
-
-4 [Den Protector](https://web.archive.org/web/20150603000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDen%5D+%5BProtector%5D) 1 [Dig Through Time](https://web.archive.org/web/20150603000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDig%5D+%5BThrough%5D+%5BTime%5D) 3 [Dromoka's Command](https://web.archive.org/web/20150603000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDromoka%5D+%5BCommand%5D) 3 [Hornet Nest](https://web.archive.org/web/20150603000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHornet%5D+%5BNest%5D) 3 [Mastery of the Unseen](https://web.archive.org/web/20150603000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMastery%5D+%5Bof%5D+%5Bthe%5D+%5BUnseen%5D) 2 [Rattleclaw Mystic](https://web.archive.org/web/20150603000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRattleclaw%5D+%5BMystic%5D) 3 [Stratus Dancer](https://web.archive.org/web/20150603000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStratus%5D+%5BDancer%5D) 4 [Temple of Mystery](https://web.archive.org/web/20150603000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTemple%5D+%5Bof%5D+%5BMystery%5D) 4 [Yavimaya Coast](https://web.archive.org/web/20150603000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BYavimaya%5D+%5BCoast%5D) 
-
-##### Mythic (15)
-
-4 [Deathmist Raptor](https://web.archive.org/web/20150603000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeathmist%5D+%5BRaptor%5D) 4 [Flooded Strand](https://web.archive.org/web/20150603000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlooded%5D+%5BStrand%5D) 3 [Whisperwood Elemental](https://web.archive.org/web/20150603000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWhisperwood%5D+%5BElemental%5D) 4 [Windswept Heath](https://web.archive.org/web/20150603000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWindswept%5D+%5BHeath%5D) 
-
-75 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Anticipate)
-
-[Deal Another Hand](https://web.archive.org/web/20150603000000/http://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Temple+of+Mystery)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Yavimaya+Coast)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Stratus+Dancer)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Stratus+Dancer)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Windswept+Heath)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Windswept+Heath)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Deathmist+Raptor)
+<section class="archive-deck" data-deck id="rosettus_weekss_bant_midrange">
+<h2>Rosettus Weeks’s Bant Midrange</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (22)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeathmist%5D+%5BRaptor%5D">Deathmist Raptor</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDen%5D+%5BProtector%5D">Den Protector</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElvish%5D+%5BMystic%5D">Elvish Mystic</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHornet%5D+%5BNest%5D">Hornet Nest</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRattleclaw%5D+%5BMystic%5D">Rattleclaw Mystic</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStratus%5D+%5BDancer%5D">Stratus Dancer</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTemur%5D+%5BSabertooth%5D">Temur Sabertooth</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWhisperwood%5D+%5BElemental%5D">Whisperwood Elemental</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (2)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCommune%5D+%5Bwith%5D+%5Bthe%5D+%5BGods%5D">Commune with the Gods</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (9)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAnticipate%5D">Anticipate</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDig%5D+%5BThrough%5D+%5BTime%5D">Dig Through Time</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDromoka%5D+%5BCommand%5D">Dromoka's Command</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNegate%5D">Negate</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (3)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMastery%5D+%5Bof%5D+%5Bthe%5D+%5BUnseen%5D">Mastery of the Unseen</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (24)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlooded%5D+%5BStrand%5D">Flooded Strand</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D">Forest</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D">Island</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D">Plains</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTemple%5D+%5Bof%5D+%5BMystery%5D">Temple of Mystery</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWindswept%5D+%5BHeath%5D">Windswept Heath</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BYavimaya%5D+%5BCoast%5D">Yavimaya Coast</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (15)</h3>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHornet%5D+%5BNest%5D">Hornet Nest</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArashin%5D+%5BCleric%5D">Arashin Cleric</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDisdainful%5D+%5BStroke%5D">Disdainful Stroke</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDissolve%5D">Dissolve</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEncase%5D+%5Bin%5D+%5BIce%5D">Encase in Ice</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BValorous%5D+%5BStance%5D">Valorous Stance</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWindstorm%5D">Windstorm</a></li>
+</ul>
+</div>
+</div>
+</div>
+</section>

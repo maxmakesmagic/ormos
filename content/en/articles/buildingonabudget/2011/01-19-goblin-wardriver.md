@@ -95,195 +95,102 @@ Let's take a look at Goblin Wardriver:
 
 Remember, battle cry is the perfect mechanic for team formats. All your creatures with battle cry will pump your teammates attacking creatures too. Have your teammate play an aggressive white deck sporting cards like [Spectral Procession](https://web.archive.org/web/20110119000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spectral+Procession) and [Raise the Alarm](https://web.archive.org/web/20110119000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Raise+the+Alarm) to get the most value out of your battle cry creatures. Here's a pair of decks that could do very well in a casual Two-Headed Giant game. 
 
-#### Player A deck
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (11)
-
-4 [Accorder Paladin](https://web.archive.org/web/20110119000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAccorder%5D+%5BPaladin%5D) 4 [Icatian Crier](https://web.archive.org/web/20110119000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIcatian%5D+%5BCrier%5D) 1 [Captain of the Watch](https://web.archive.org/web/20110119000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCaptain%5D+%5Bof%5D+%5Bthe%5D+%5BWatch%5D) 2 [Mother of Runes](https://web.archive.org/web/20110119000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMother%5D+%5Bof%5D+%5BRunes%5D) 
-
-##### Sorcery (9)
-
-4 [Spectral Procession](https://web.archive.org/web/20110119000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpectral%5D+%5BProcession%5D) 4 [Conqueror's Pledge](https://web.archive.org/web/20110119000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BConqueror%5D+%5BPledge%5D) 1 [Cenn's Enlistment](https://web.archive.org/web/20110119000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCenn%5D+%5BEnlistment%5D) 
-
-##### Instant (12)
-
-4 [Raise the Alarm](https://web.archive.org/web/20110119000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRaise%5D+%5Bthe%5D+%5BAlarm%5D) 4 [Disenchant](https://web.archive.org/web/20110119000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDisenchant%5D) 4 [Swords to Plowshares](https://web.archive.org/web/20110119000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwords%5D+%5Bto%5D+%5BPlowshares%5D) 
-
-##### Enchantment (3)
-
-3 [Promise of Bunrei](https://web.archive.org/web/20110119000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPromise%5D+%5Bof%5D+%5BBunrei%5D) 
-
-##### Land (25)
-
-21 [Plains](https://web.archive.org/web/20110119000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 4 [Windbrisk Heights](https://web.archive.org/web/20110119000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWindbrisk%5D+%5BHeights%5D) 
-
-60 Cards 
-
-##### White (35)
-
-4 [Accorder Paladin](https://web.archive.org/web/20110119000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAccorder%5D+%5BPaladin%5D) 4 [Icatian Crier](https://web.archive.org/web/20110119000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIcatian%5D+%5BCrier%5D) 1 [Captain of the Watch](https://web.archive.org/web/20110119000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCaptain%5D+%5Bof%5D+%5Bthe%5D+%5BWatch%5D) 2 [Mother of Runes](https://web.archive.org/web/20110119000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMother%5D+%5Bof%5D+%5BRunes%5D) 4 [Raise the Alarm](https://web.archive.org/web/20110119000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRaise%5D+%5Bthe%5D+%5BAlarm%5D) 4 [Spectral Procession](https://web.archive.org/web/20110119000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpectral%5D+%5BProcession%5D) 4 [Conqueror's Pledge](https://web.archive.org/web/20110119000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BConqueror%5D+%5BPledge%5D) 1 [Cenn's Enlistment](https://web.archive.org/web/20110119000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCenn%5D+%5BEnlistment%5D) 3 [Promise of Bunrei](https://web.archive.org/web/20110119000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPromise%5D+%5Bof%5D+%5BBunrei%5D) 4 [Disenchant](https://web.archive.org/web/20110119000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDisenchant%5D) 4 [Swords to Plowshares](https://web.archive.org/web/20110119000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwords%5D+%5Bto%5D+%5BPlowshares%5D) 
-
-##### Colorless (25)
-
-21 [Plains](https://web.archive.org/web/20110119000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 4 [Windbrisk Heights](https://web.archive.org/web/20110119000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWindbrisk%5D+%5BHeights%5D) 
-
-60 Cards 
-
-##### 1 (6)
-
-2 [Mother of Runes](https://web.archive.org/web/20110119000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMother%5D+%5Bof%5D+%5BRunes%5D) 4 [Swords to Plowshares](https://web.archive.org/web/20110119000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwords%5D+%5Bto%5D+%5BPlowshares%5D) 
-
-##### 2 (12)
-
-4 [Accorder Paladin](https://web.archive.org/web/20110119000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAccorder%5D+%5BPaladin%5D) 4 [Raise the Alarm](https://web.archive.org/web/20110119000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRaise%5D+%5Bthe%5D+%5BAlarm%5D) 4 [Disenchant](https://web.archive.org/web/20110119000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDisenchant%5D) 
-
-##### 3 (7)
-
-4 [Icatian Crier](https://web.archive.org/web/20110119000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIcatian%5D+%5BCrier%5D) 3 [Promise of Bunrei](https://web.archive.org/web/20110119000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPromise%5D+%5Bof%5D+%5BBunrei%5D) 
-
-##### 4 (1)
-
-1 [Cenn's Enlistment](https://web.archive.org/web/20110119000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCenn%5D+%5BEnlistment%5D) 
-
-##### 5 (4)
-
-4 [Conqueror's Pledge](https://web.archive.org/web/20110119000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BConqueror%5D+%5BPledge%5D) 
-
-##### 6 (5)
-
-1 [Captain of the Watch](https://web.archive.org/web/20110119000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCaptain%5D+%5Bof%5D+%5Bthe%5D+%5BWatch%5D) 4 [Spectral Procession](https://web.archive.org/web/20110119000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpectral%5D+%5BProcession%5D) 
-
-35 Cards 
-
-##### Common (34)
-
-21 [Plains](https://web.archive.org/web/20110119000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 4 [Icatian Crier](https://web.archive.org/web/20110119000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIcatian%5D+%5BCrier%5D) 4 [Raise the Alarm](https://web.archive.org/web/20110119000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRaise%5D+%5Bthe%5D+%5BAlarm%5D) 1 [Cenn's Enlistment](https://web.archive.org/web/20110119000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCenn%5D+%5BEnlistment%5D) 4 [Disenchant](https://web.archive.org/web/20110119000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDisenchant%5D) 
-
-##### Uncommon (14)
-
-4 [Accorder Paladin](https://web.archive.org/web/20110119000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAccorder%5D+%5BPaladin%5D) 2 [Mother of Runes](https://web.archive.org/web/20110119000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMother%5D+%5Bof%5D+%5BRunes%5D) 4 [Spectral Procession](https://web.archive.org/web/20110119000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpectral%5D+%5BProcession%5D) 4 [Swords to Plowshares](https://web.archive.org/web/20110119000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwords%5D+%5Bto%5D+%5BPlowshares%5D) 
-
-##### Rare (12)
-
-4 [Windbrisk Heights](https://web.archive.org/web/20110119000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWindbrisk%5D+%5BHeights%5D) 1 [Captain of the Watch](https://web.archive.org/web/20110119000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCaptain%5D+%5Bof%5D+%5Bthe%5D+%5BWatch%5D) 4 [Conqueror's Pledge](https://web.archive.org/web/20110119000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BConqueror%5D+%5BPledge%5D) 3 [Promise of Bunrei](https://web.archive.org/web/20110119000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPromise%5D+%5Bof%5D+%5BBunrei%5D) 
-
-60 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Plains)
-
-[Deal Another Hand](https://web.archive.org/web/20110119000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Windbrisk+Heights)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swords+to+Plowshares)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Icatian+Crier)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Accorder+Paladin)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Plains)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Plains)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mother+of+Runes)
-
-a:13:{i:0;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"21";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Plains";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Windbrisk Heights";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Accorder Paladin";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Icatian Crier";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Captain of the Watch";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Mother of Runes";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Raise the Alarm";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Spectral Procession";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Conqueror's Pledge";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Cenn's Enlistment";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Promise of Bunrei";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Disenchant";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Swords to Plowshares";s:22:"field\_card\_image\_front";a:0:{}}}} 
-
-  
-
-#### Player B deck
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (16)
-
-4 [Goblin Wardriver](https://web.archive.org/web/20110119000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BWardriver%5D) 4 [Mogg War Marshal](https://web.archive.org/web/20110119000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMogg%5D+%5BWar%5D+%5BMarshal%5D) 4 [Siege-Gang Commander](https://web.archive.org/web/20110119000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSiege-Gang%5D+%5BCommander%5D) 4 [Goblin King](https://web.archive.org/web/20110119000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BKing%5D) 
-
-##### Sorcery (12)
-
-4 [Dragon Fodder](https://web.archive.org/web/20110119000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDragon%5D+%5BFodder%5D) 4 [Arc Lightning](https://web.archive.org/web/20110119000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArc%5D+%5BLightning%5D) 4 [Empty the Warrens](https://web.archive.org/web/20110119000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEmpty%5D+%5Bthe%5D+%5BWarrens%5D) 
-
-##### Instant (4)
-
-4 [Lightning Bolt](https://web.archive.org/web/20110119000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLightning%5D+%5BBolt%5D) 
-
-##### Enchantment (4)
-
-4 [Goblin Assault](https://web.archive.org/web/20110119000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BAssault%5D) 
-
-##### Land (24)
-
-24 [Mountain](https://web.archive.org/web/20110119000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 
-
-60 Cards 
-
-##### Red (36)
-
-4 [Goblin Wardriver](https://web.archive.org/web/20110119000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BWardriver%5D) 4 [Mogg War Marshal](https://web.archive.org/web/20110119000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMogg%5D+%5BWar%5D+%5BMarshal%5D) 4 [Siege-Gang Commander](https://web.archive.org/web/20110119000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSiege-Gang%5D+%5BCommander%5D) 4 [Goblin King](https://web.archive.org/web/20110119000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BKing%5D) 4 [Dragon Fodder](https://web.archive.org/web/20110119000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDragon%5D+%5BFodder%5D) 4 [Goblin Assault](https://web.archive.org/web/20110119000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BAssault%5D) 4 [Arc Lightning](https://web.archive.org/web/20110119000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArc%5D+%5BLightning%5D) 4 [Lightning Bolt](https://web.archive.org/web/20110119000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLightning%5D+%5BBolt%5D) 4 [Empty the Warrens](https://web.archive.org/web/20110119000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEmpty%5D+%5Bthe%5D+%5BWarrens%5D) 
-
-##### Colorless (24)
-
-24 [Mountain](https://web.archive.org/web/20110119000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 
-
-60 Cards 
-
-##### 1 (4)
-
-4 [Lightning Bolt](https://web.archive.org/web/20110119000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLightning%5D+%5BBolt%5D) 
-
-##### 2 (12)
-
-4 [Goblin Wardriver](https://web.archive.org/web/20110119000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BWardriver%5D) 4 [Mogg War Marshal](https://web.archive.org/web/20110119000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMogg%5D+%5BWar%5D+%5BMarshal%5D) 4 [Dragon Fodder](https://web.archive.org/web/20110119000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDragon%5D+%5BFodder%5D) 
-
-##### 3 (12)
-
-4 [Goblin King](https://web.archive.org/web/20110119000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BKing%5D) 4 [Goblin Assault](https://web.archive.org/web/20110119000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BAssault%5D) 4 [Arc Lightning](https://web.archive.org/web/20110119000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArc%5D+%5BLightning%5D) 
-
-##### 4 (4)
-
-4 [Empty the Warrens](https://web.archive.org/web/20110119000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEmpty%5D+%5Bthe%5D+%5BWarrens%5D) 
-
-##### 5 (4)
-
-4 [Siege-Gang Commander](https://web.archive.org/web/20110119000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSiege-Gang%5D+%5BCommander%5D) 
-
-36 Cards 
-
-##### Common (36)
-
-24 [Mountain](https://web.archive.org/web/20110119000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 4 [Mogg War Marshal](https://web.archive.org/web/20110119000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMogg%5D+%5BWar%5D+%5BMarshal%5D) 4 [Dragon Fodder](https://web.archive.org/web/20110119000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDragon%5D+%5BFodder%5D) 4 [Empty the Warrens](https://web.archive.org/web/20110119000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEmpty%5D+%5Bthe%5D+%5BWarrens%5D) 
-
-##### Uncommon (8)
-
-4 [Goblin Wardriver](https://web.archive.org/web/20110119000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BWardriver%5D) 4 [Arc Lightning](https://web.archive.org/web/20110119000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArc%5D+%5BLightning%5D) 
-
-##### Rare (16)
-
-4 [Siege-Gang Commander](https://web.archive.org/web/20110119000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSiege-Gang%5D+%5BCommander%5D) 4 [Goblin King](https://web.archive.org/web/20110119000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BKing%5D) 4 [Goblin Assault](https://web.archive.org/web/20110119000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BAssault%5D) 4 [Lightning Bolt](https://web.archive.org/web/20110119000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLightning%5D+%5BBolt%5D) 
-
-60 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-
-[Deal Another Hand](https://web.archive.org/web/20110119000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Arc+Lightning)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Empty+the+Warrens)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Arc+Lightning)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Goblin+King)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Empty+the+Warrens)
-
-a:10:{i:0;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"24";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Mountain";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Goblin Wardriver";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Mogg War Marshal";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Siege-Gang Commander";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Goblin King";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Dragon Fodder";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Goblin Assault";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Arc Lightning";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Lightning Bolt";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Empty the Warrens";s:22:"field\_card\_image\_front";a:0:{}}}} 
+<section class="archive-deck" data-deck id="player_a_deck">
+<h2>Player A deck</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (11)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAccorder%5D+%5BPaladin%5D">Accorder Paladin</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIcatian%5D+%5BCrier%5D">Icatian Crier</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCaptain%5D+%5Bof%5D+%5Bthe%5D+%5BWatch%5D">Captain of the Watch</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMother%5D+%5Bof%5D+%5BRunes%5D">Mother of Runes</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (9)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpectral%5D+%5BProcession%5D">Spectral Procession</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BConqueror%5D+%5BPledge%5D">Conqueror's Pledge</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCenn%5D+%5BEnlistment%5D">Cenn's Enlistment</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (12)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRaise%5D+%5Bthe%5D+%5BAlarm%5D">Raise the Alarm</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDisenchant%5D">Disenchant</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwords%5D+%5Bto%5D+%5BPlowshares%5D">Swords to Plowshares</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (3)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPromise%5D+%5Bof%5D+%5BBunrei%5D">Promise of Bunrei</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (25)</h4>
+<ul>
+<li data-quantity="21"><span class="archive-deck-quantity">21</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D">Plains</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWindbrisk%5D+%5BHeights%5D">Windbrisk Heights</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
+
+
+
+<section class="archive-deck" data-deck id="player_b_deck">
+<h2>Player B deck</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (16)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BWardriver%5D">Goblin Wardriver</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMogg%5D+%5BWar%5D+%5BMarshal%5D">Mogg War Marshal</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSiege-Gang%5D+%5BCommander%5D">Siege-Gang Commander</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BKing%5D">Goblin King</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (12)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDragon%5D+%5BFodder%5D">Dragon Fodder</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArc%5D+%5BLightning%5D">Arc Lightning</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEmpty%5D+%5Bthe%5D+%5BWarrens%5D">Empty the Warrens</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLightning%5D+%5BBolt%5D">Lightning Bolt</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BAssault%5D">Goblin Assault</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (24)</h4>
+<ul>
+<li data-quantity="24"><span class="archive-deck-quantity">24</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D">Mountain</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
   
 
@@ -295,105 +202,56 @@ A few copies of Hero of Bladehold would also work very well here if you're lucky
 
 Goblin Wardriver may not seem like the most exciting card for sanctioned play upon first glance, but battle cry becomes a lot more appealing in a world of Eldrazi Spawn tokens. One of my favorite ways to abuse tokens is [Beastmaster Ascension](https://web.archive.org/web/20110119000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Beastmaster+Ascension). It's very difficult to interact with a [Beastmaster Ascension](https://web.archive.org/web/20110119000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Beastmaster+Ascension) in the current Standard. [Into the Roil](https://web.archive.org/web/20110119000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Into+the+Roil) is the only card that might be interacting with you, especially in Game 1. 
 
-#### Eldrazi Wardriver
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Planeswalker (3)
-
-3 [Garruk Wildspeaker](https://web.archive.org/web/20110119000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGarruk%5D+%5BWildspeaker%5D) 
-
-##### Creature (24)
-
-4 [Goblin Wardriver](https://web.archive.org/web/20110119000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BWardriver%5D) 4 [Nest Invader](https://web.archive.org/web/20110119000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNest%5D+%5BInvader%5D) 4 [Emrakul's Hatcher](https://web.archive.org/web/20110119000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEmrakul%5D+%5BHatcher%5D) 4 [Kozilek's Predator](https://web.archive.org/web/20110119000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKozilek%5D+%5BPredator%5D) 4 [Llanowar Elves](https://web.archive.org/web/20110119000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLlanowar%5D+%5BElves%5D) 4 [Joraga Treespeaker](https://web.archive.org/web/20110119000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJoraga%5D+%5BTreespeaker%5D) 
-
-##### Instant (4)
-
-4 [Lightning Bolt](https://web.archive.org/web/20110119000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLightning%5D+%5BBolt%5D) 
-
-##### Enchantment (5)
-
-4 [Beastmaster Ascension](https://web.archive.org/web/20110119000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBeastmaster%5D+%5BAscension%5D) 1 [Awakening Zone](https://web.archive.org/web/20110119000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAwakening%5D+%5BZone%5D) 
-
-##### Land (24)
-
-4 [Copperline Gorge](https://web.archive.org/web/20110119000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCopperline%5D+%5BGorge%5D) 4 [Kazandu Refuge](https://web.archive.org/web/20110119000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKazandu%5D+%5BRefuge%5D) 4 [Raging Ravine](https://web.archive.org/web/20110119000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRaging%5D+%5BRavine%5D) 6 [Mountain](https://web.archive.org/web/20110119000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 6 [Forest](https://web.archive.org/web/20110119000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 
-
-60 Cards 
-
-##### Red (12)
-
-4 [Goblin Wardriver](https://web.archive.org/web/20110119000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BWardriver%5D) 4 [Emrakul's Hatcher](https://web.archive.org/web/20110119000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEmrakul%5D+%5BHatcher%5D) 4 [Lightning Bolt](https://web.archive.org/web/20110119000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLightning%5D+%5BBolt%5D) 
-
-##### Green (24)
-
-4 [Nest Invader](https://web.archive.org/web/20110119000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNest%5D+%5BInvader%5D) 4 [Kozilek's Predator](https://web.archive.org/web/20110119000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKozilek%5D+%5BPredator%5D) 4 [Llanowar Elves](https://web.archive.org/web/20110119000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLlanowar%5D+%5BElves%5D) 4 [Joraga Treespeaker](https://web.archive.org/web/20110119000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJoraga%5D+%5BTreespeaker%5D) 3 [Garruk Wildspeaker](https://web.archive.org/web/20110119000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGarruk%5D+%5BWildspeaker%5D) 4 [Beastmaster Ascension](https://web.archive.org/web/20110119000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBeastmaster%5D+%5BAscension%5D) 1 [Awakening Zone](https://web.archive.org/web/20110119000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAwakening%5D+%5BZone%5D) 
-
-##### Colorless (24)
-
-4 [Copperline Gorge](https://web.archive.org/web/20110119000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCopperline%5D+%5BGorge%5D) 4 [Kazandu Refuge](https://web.archive.org/web/20110119000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKazandu%5D+%5BRefuge%5D) 4 [Raging Ravine](https://web.archive.org/web/20110119000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRaging%5D+%5BRavine%5D) 6 [Mountain](https://web.archive.org/web/20110119000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 6 [Forest](https://web.archive.org/web/20110119000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 
-
-60 Cards 
-
-##### 1 (12)
-
-4 [Llanowar Elves](https://web.archive.org/web/20110119000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLlanowar%5D+%5BElves%5D) 4 [Joraga Treespeaker](https://web.archive.org/web/20110119000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJoraga%5D+%5BTreespeaker%5D) 4 [Lightning Bolt](https://web.archive.org/web/20110119000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLightning%5D+%5BBolt%5D) 
-
-##### 2 (8)
-
-4 [Goblin Wardriver](https://web.archive.org/web/20110119000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BWardriver%5D) 4 [Nest Invader](https://web.archive.org/web/20110119000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNest%5D+%5BInvader%5D) 
-
-##### 3 (5)
-
-4 [Beastmaster Ascension](https://web.archive.org/web/20110119000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBeastmaster%5D+%5BAscension%5D) 1 [Awakening Zone](https://web.archive.org/web/20110119000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAwakening%5D+%5BZone%5D) 
-
-##### 4 (7)
-
-4 [Kozilek's Predator](https://web.archive.org/web/20110119000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKozilek%5D+%5BPredator%5D) 3 [Garruk Wildspeaker](https://web.archive.org/web/20110119000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGarruk%5D+%5BWildspeaker%5D) 
-
-##### 5 (4)
-
-4 [Emrakul's Hatcher](https://web.archive.org/web/20110119000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEmrakul%5D+%5BHatcher%5D) 
-
-36 Cards 
-
-##### Common (28)
-
-6 [Mountain](https://web.archive.org/web/20110119000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 6 [Forest](https://web.archive.org/web/20110119000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 4 [Nest Invader](https://web.archive.org/web/20110119000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNest%5D+%5BInvader%5D) 4 [Emrakul's Hatcher](https://web.archive.org/web/20110119000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEmrakul%5D+%5BHatcher%5D) 4 [Kozilek's Predator](https://web.archive.org/web/20110119000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKozilek%5D+%5BPredator%5D) 4 [Llanowar Elves](https://web.archive.org/web/20110119000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLlanowar%5D+%5BElves%5D) 
-
-##### Uncommon (12)
-
-4 [Kazandu Refuge](https://web.archive.org/web/20110119000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKazandu%5D+%5BRefuge%5D) 4 [Goblin Wardriver](https://web.archive.org/web/20110119000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BWardriver%5D) 4 [Joraga Treespeaker](https://web.archive.org/web/20110119000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJoraga%5D+%5BTreespeaker%5D) 
-
-##### Rare (13)
-
-4 [Raging Ravine](https://web.archive.org/web/20110119000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRaging%5D+%5BRavine%5D) 4 [Beastmaster Ascension](https://web.archive.org/web/20110119000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBeastmaster%5D+%5BAscension%5D) 4 [Lightning Bolt](https://web.archive.org/web/20110119000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLightning%5D+%5BBolt%5D) 1 [Awakening Zone](https://web.archive.org/web/20110119000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAwakening%5D+%5BZone%5D) 
-
-##### Mythic (7)
-
-4 [Copperline Gorge](https://web.archive.org/web/20110119000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCopperline%5D+%5BGorge%5D) 3 [Garruk Wildspeaker](https://web.archive.org/web/20110119000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGarruk%5D+%5BWildspeaker%5D) 
-
-60 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Copperline+Gorge)
-
-[Deal Another Hand](https://web.archive.org/web/20110119000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Beastmaster+Ascension)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Llanowar+Elves)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Beastmaster+Ascension)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Copperline+Gorge)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Joraga+Treespeaker)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Kazandu+Refuge)
-
-a:15:{i:0;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Copperline Gorge";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Kazandu Refuge";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Raging Ravine";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"6";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Mountain";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"6";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Forest";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Goblin Wardriver";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Nest Invader";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Emrakul's Hatcher";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Kozilek's Predator";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Llanowar Elves";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Joraga Treespeaker";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:12:"planeswalker";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Garruk Wildspeaker";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:21:"Beastmaster Ascension";s:22:"field\_card\_image\_front";a:0:{}}}i:13;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Lightning Bolt";s:22:"field\_card\_image\_front";a:0:{}}}i:14;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Awakening Zone";s:22:"field\_card\_image\_front";a:0:{}}}} 
+<section class="archive-deck" data-deck id="eldrazi_wardriver">
+<h2>Eldrazi Wardriver</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Planeswalker (3)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGarruk%5D+%5BWildspeaker%5D">Garruk Wildspeaker</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Creature (24)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BWardriver%5D">Goblin Wardriver</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNest%5D+%5BInvader%5D">Nest Invader</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEmrakul%5D+%5BHatcher%5D">Emrakul's Hatcher</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKozilek%5D+%5BPredator%5D">Kozilek's Predator</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLlanowar%5D+%5BElves%5D">Llanowar Elves</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJoraga%5D+%5BTreespeaker%5D">Joraga Treespeaker</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLightning%5D+%5BBolt%5D">Lightning Bolt</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (5)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBeastmaster%5D+%5BAscension%5D">Beastmaster Ascension</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAwakening%5D+%5BZone%5D">Awakening Zone</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (24)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCopperline%5D+%5BGorge%5D">Copperline Gorge</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKazandu%5D+%5BRefuge%5D">Kazandu Refuge</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRaging%5D+%5BRavine%5D">Raging Ravine</a></li>
+<li data-quantity="6"><span class="archive-deck-quantity">6</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D">Mountain</a></li>
+<li data-quantity="6"><span class="archive-deck-quantity">6</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D">Forest</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
   
 
@@ -454,89 +312,54 @@ My brother quickly learned that the six-drops of today are impressive enough to 
 
 [Galvanic Blast](https://web.archive.org/web/20110119000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Galvanic+Blast) is more of a [Shock](https://web.archive.org/web/20110119000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shock), not that there's anything wrong with that. Fortunately for [Galvanic Blast](https://web.archive.org/web/20110119000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Galvanic+Blast), it can do some serious burn to the face if you're lucky enough to have three artifacts in play. 
 
-#### Future Red Deck Wins
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (20)
-
-4 [Goblin Wardriver](https://web.archive.org/web/20110119000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BWardriver%5D) 4 [Memnite](https://web.archive.org/web/20110119000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMemnite%5D) 4 [Goblin Guide](https://web.archive.org/web/20110119000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BGuide%5D) 4 [Goblin Bushwhacker](https://web.archive.org/web/20110119000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BBushwhacker%5D) 4 [Goblin Chieftain](https://web.archive.org/web/20110119000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BChieftain%5D) 
-
-##### Sorcery (4)
-
-4 [Kuldotha Rebirth](https://web.archive.org/web/20110119000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKuldotha%5D+%5BRebirth%5D) 
-
-##### Instant (8)
-
-4 [Lightning Bolt](https://web.archive.org/web/20110119000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLightning%5D+%5BBolt%5D) 4 [Galvanic Blast](https://web.archive.org/web/20110119000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGalvanic%5D+%5BBlast%5D) 
-
-##### Artifact (8)
-
-4 [Panic Spellbomb](https://web.archive.org/web/20110119000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPanic%5D+%5BSpellbomb%5D) 3 [Darksteel Axe](https://web.archive.org/web/20110119000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDarksteel%5D+%5BAxe%5D) 1 [Infiltration Lens](https://web.archive.org/web/20110119000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInfiltration%5D+%5BLens%5D) 
-
-##### Land (20)
-
-4 [Teetering Peaks](https://web.archive.org/web/20110119000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTeetering%5D+%5BPeaks%5D) 16 [Mountain](https://web.archive.org/web/20110119000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 
-
-60 Cards 
-
-##### Red (28)
-
-4 [Goblin Wardriver](https://web.archive.org/web/20110119000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BWardriver%5D) 4 [Goblin Guide](https://web.archive.org/web/20110119000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BGuide%5D) 4 [Goblin Bushwhacker](https://web.archive.org/web/20110119000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BBushwhacker%5D) 4 [Goblin Chieftain](https://web.archive.org/web/20110119000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BChieftain%5D) 4 [Kuldotha Rebirth](https://web.archive.org/web/20110119000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKuldotha%5D+%5BRebirth%5D) 4 [Lightning Bolt](https://web.archive.org/web/20110119000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLightning%5D+%5BBolt%5D) 4 [Galvanic Blast](https://web.archive.org/web/20110119000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGalvanic%5D+%5BBlast%5D) 
-
-##### Colorless (32)
-
-4 [Teetering Peaks](https://web.archive.org/web/20110119000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTeetering%5D+%5BPeaks%5D) 16 [Mountain](https://web.archive.org/web/20110119000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 4 [Memnite](https://web.archive.org/web/20110119000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMemnite%5D) 4 [Panic Spellbomb](https://web.archive.org/web/20110119000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPanic%5D+%5BSpellbomb%5D) 3 [Darksteel Axe](https://web.archive.org/web/20110119000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDarksteel%5D+%5BAxe%5D) 1 [Infiltration Lens](https://web.archive.org/web/20110119000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInfiltration%5D+%5BLens%5D) 
-
-60 Cards 
-
-##### 1 (28)
-
-4 [Goblin Guide](https://web.archive.org/web/20110119000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BGuide%5D) 4 [Goblin Bushwhacker](https://web.archive.org/web/20110119000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BBushwhacker%5D) 4 [Kuldotha Rebirth](https://web.archive.org/web/20110119000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKuldotha%5D+%5BRebirth%5D) 4 [Panic Spellbomb](https://web.archive.org/web/20110119000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPanic%5D+%5BSpellbomb%5D) 3 [Darksteel Axe](https://web.archive.org/web/20110119000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDarksteel%5D+%5BAxe%5D) 1 [Infiltration Lens](https://web.archive.org/web/20110119000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInfiltration%5D+%5BLens%5D) 4 [Lightning Bolt](https://web.archive.org/web/20110119000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLightning%5D+%5BBolt%5D) 4 [Galvanic Blast](https://web.archive.org/web/20110119000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGalvanic%5D+%5BBlast%5D) 
-
-##### 2 (4)
-
-4 [Goblin Wardriver](https://web.archive.org/web/20110119000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BWardriver%5D) 
-
-##### 3 (4)
-
-4 [Goblin Chieftain](https://web.archive.org/web/20110119000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BChieftain%5D) 
-
-36 Cards 
-
-##### Common (35)
-
-4 [Teetering Peaks](https://web.archive.org/web/20110119000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTeetering%5D+%5BPeaks%5D) 16 [Mountain](https://web.archive.org/web/20110119000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 4 [Kuldotha Rebirth](https://web.archive.org/web/20110119000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKuldotha%5D+%5BRebirth%5D) 4 [Panic Spellbomb](https://web.archive.org/web/20110119000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPanic%5D+%5BSpellbomb%5D) 3 [Darksteel Axe](https://web.archive.org/web/20110119000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDarksteel%5D+%5BAxe%5D) 4 [Galvanic Blast](https://web.archive.org/web/20110119000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGalvanic%5D+%5BBlast%5D) 
-
-##### Uncommon (9)
-
-4 [Goblin Wardriver](https://web.archive.org/web/20110119000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BWardriver%5D) 4 [Memnite](https://web.archive.org/web/20110119000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMemnite%5D) 1 [Infiltration Lens](https://web.archive.org/web/20110119000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInfiltration%5D+%5BLens%5D) 
-
-##### Rare (16)
-
-4 [Goblin Guide](https://web.archive.org/web/20110119000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BGuide%5D) 4 [Goblin Bushwhacker](https://web.archive.org/web/20110119000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BBushwhacker%5D) 4 [Goblin Chieftain](https://web.archive.org/web/20110119000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BChieftain%5D) 4 [Lightning Bolt](https://web.archive.org/web/20110119000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLightning%5D+%5BBolt%5D) 
-
-60 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Teetering+Peaks)
-
-[Deal Another Hand](https://web.archive.org/web/20110119000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Goblin+Bushwhacker)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Goblin+Bushwhacker)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Galvanic+Blast)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Goblin+Wardriver)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Goblin+Guide)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Memnite)
-
-a:13:{i:0;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Teetering Peaks";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"16";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Mountain";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Goblin Wardriver";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:7:"Memnite";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Goblin Guide";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Goblin Bushwhacker";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Goblin Chieftain";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Kuldotha Rebirth";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Panic Spellbomb";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Darksteel Axe";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Infiltration Lens";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Lightning Bolt";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Galvanic Blast";s:22:"field\_card\_image\_front";a:0:{}}}} 
+<section class="archive-deck" data-deck id="future_red_deck_wins">
+<h2>Future Red Deck Wins</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (20)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BWardriver%5D">Goblin Wardriver</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMemnite%5D">Memnite</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BGuide%5D">Goblin Guide</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BBushwhacker%5D">Goblin Bushwhacker</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BChieftain%5D">Goblin Chieftain</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKuldotha%5D+%5BRebirth%5D">Kuldotha Rebirth</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (8)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLightning%5D+%5BBolt%5D">Lightning Bolt</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGalvanic%5D+%5BBlast%5D">Galvanic Blast</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (8)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPanic%5D+%5BSpellbomb%5D">Panic Spellbomb</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDarksteel%5D+%5BAxe%5D">Darksteel Axe</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInfiltration%5D+%5BLens%5D">Infiltration Lens</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (20)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTeetering%5D+%5BPeaks%5D">Teetering Peaks</a></li>
+<li data-quantity="16"><span class="archive-deck-quantity">16</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D">Mountain</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
   
 

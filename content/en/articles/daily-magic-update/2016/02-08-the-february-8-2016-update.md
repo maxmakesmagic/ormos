@@ -97,107 +97,64 @@ And, of course, you can check out the entire playlist of videos on our [*Oath of
 
 What else other than the Pro Tour winning deck? And what a deck it was. Featuring Draft all-stars [Ruination Guide](https://web.archive.org/web/20160208000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ruination+Guide), [Vile Aggregate](https://web.archive.org/web/20160208000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vile+Aggregate), and [Eldrazi Skyspawner](https://web.archive.org/web/20160208000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Eldrazi+Skyspawner), this list went beyond the colorless lists played to near perfection by Ivan Floch, Luis Scott-Vargas, and Shuhei Nakamura. It may look like a pile of draft leftovers—but it sure didn't play like one.
 
-#### Jiachen Tao's Blue-Red Eldrazi—Winner, Pro Tour Oath of the Gatewatch
-
-##### 
-
- ![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (33)
-
-4 [Drowner of Hope](https://web.archive.org/web/20160208000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDrowner%5D+%5Bof%5D+%5BHope%5D) 4 [Eldrazi Mimic](https://web.archive.org/web/20160208000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEldrazi%5D+%5BMimic%5D) 3 [Eldrazi Obligator](https://web.archive.org/web/20160208000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEldrazi%5D+%5BObligator%5D) 4 [Eldrazi Skyspawner](https://web.archive.org/web/20160208000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEldrazi%5D+%5BSkyspawner%5D) 4 [Endless One](https://web.archive.org/web/20160208000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEndless%5D+%5BOne%5D) 4 [Reality Smasher](https://web.archive.org/web/20160208000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReality%5D+%5BSmasher%5D) 2 [Ruination Guide](https://web.archive.org/web/20160208000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRuination%5D+%5BGuide%5D) 4 [Thought-Knot Seer](https://web.archive.org/web/20160208000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThought-Knot%5D+%5BSeer%5D) 4 [Vile Aggregate](https://web.archive.org/web/20160208000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVile%5D+%5BAggregate%5D) 
-
-##### Instant (3)
-
-3 [Dismember](https://web.archive.org/web/20160208000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDismember%5D) 
-
-##### Land (24)
-
-3 [Cavern of Souls](https://web.archive.org/web/20160208000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCavern%5D+%5Bof%5D+%5BSouls%5D) 4 [Eldrazi Temple](https://web.archive.org/web/20160208000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEldrazi%5D+%5BTemple%5D) 4 [Eye of Ugin](https://web.archive.org/web/20160208000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=397726) 1 [Gemstone Caverns](https://web.archive.org/web/20160208000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGemstone%5D+%5BCaverns%5D) 2 [Island](https://web.archive.org/web/20160208000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 4 [Scalding Tarn](https://web.archive.org/web/20160208000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=190393) 4 [Shivan Reef](https://web.archive.org/web/20160208000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShivan%5D+%5BReef%5D) 2 [Steam Vents](https://web.archive.org/web/20160208000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=253682) 
-
-60 Cards 
-
-##### Sideboard (15)
-
-1 [Spellskite](https://web.archive.org/web/20160208000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpellskite%5D) 2 [Chalice of the Void](https://web.archive.org/web/20160208000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChalice%5D+%5Bof%5D+%5Bthe%5D+%5BVoid%5D) 2 [Gut Shot](https://web.archive.org/web/20160208000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGut%5D+%5BShot%5D) 3 [Hurkyl's Recall](https://web.archive.org/web/20160208000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHurkyl%5D+%5BRecall%5D) 1 [Ratchet Bomb](https://web.archive.org/web/20160208000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRatchet%5D+%5BBomb%5D) 2 [Relic of Progenitus](https://web.archive.org/web/20160208000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRelic%5D+%5Bof%5D+%5BProgenitus%5D) 3 [Stubborn Denial](https://web.archive.org/web/20160208000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStubborn%5D+%5BDenial%5D) 1 [Tomb of the Spirit Dragon](https://web.archive.org/web/20160208000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTomb%5D+%5Bof%5D+%5Bthe%5D+%5BSpirit%5D+%5BDragon%5D) 
-
-##### Blue (6)
-
-3 [Hurkyl's Recall](https://web.archive.org/web/20160208000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHurkyl%5D+%5BRecall%5D) 3 [Stubborn Denial](https://web.archive.org/web/20160208000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStubborn%5D+%5BDenial%5D) 
-
-##### Black (3)
-
-3 [Dismember](https://web.archive.org/web/20160208000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDismember%5D) 
-
-##### Red (2)
-
-2 [Gut Shot](https://web.archive.org/web/20160208000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGut%5D+%5BShot%5D) 
-
-##### Colorless (64)
-
-4 [Drowner of Hope](https://web.archive.org/web/20160208000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDrowner%5D+%5Bof%5D+%5BHope%5D) 4 [Eldrazi Mimic](https://web.archive.org/web/20160208000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEldrazi%5D+%5BMimic%5D) 3 [Eldrazi Obligator](https://web.archive.org/web/20160208000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEldrazi%5D+%5BObligator%5D) 4 [Eldrazi Skyspawner](https://web.archive.org/web/20160208000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEldrazi%5D+%5BSkyspawner%5D) 4 [Endless One](https://web.archive.org/web/20160208000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEndless%5D+%5BOne%5D) 4 [Reality Smasher](https://web.archive.org/web/20160208000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReality%5D+%5BSmasher%5D) 2 [Ruination Guide](https://web.archive.org/web/20160208000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRuination%5D+%5BGuide%5D) 4 [Thought-Knot Seer](https://web.archive.org/web/20160208000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThought-Knot%5D+%5BSeer%5D) 4 [Vile Aggregate](https://web.archive.org/web/20160208000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVile%5D+%5BAggregate%5D) 3 [Cavern of Souls](https://web.archive.org/web/20160208000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCavern%5D+%5Bof%5D+%5BSouls%5D) 4 [Eldrazi Temple](https://web.archive.org/web/20160208000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEldrazi%5D+%5BTemple%5D) 4 [Eye of Ugin](https://web.archive.org/web/20160208000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=397726) 1 [Gemstone Caverns](https://web.archive.org/web/20160208000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGemstone%5D+%5BCaverns%5D) 2 [Island](https://web.archive.org/web/20160208000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 4 [Scalding Tarn](https://web.archive.org/web/20160208000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=190393) 4 [Shivan Reef](https://web.archive.org/web/20160208000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShivan%5D+%5BReef%5D) 2 [Steam Vents](https://web.archive.org/web/20160208000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=253682) 1 [Spellskite](https://web.archive.org/web/20160208000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpellskite%5D) 2 [Chalice of the Void](https://web.archive.org/web/20160208000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChalice%5D+%5Bof%5D+%5Bthe%5D+%5BVoid%5D) 1 [Ratchet Bomb](https://web.archive.org/web/20160208000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRatchet%5D+%5BBomb%5D) 2 [Relic of Progenitus](https://web.archive.org/web/20160208000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRelic%5D+%5Bof%5D+%5BProgenitus%5D) 1 [Tomb of the Spirit Dragon](https://web.archive.org/web/20160208000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTomb%5D+%5Bof%5D+%5Bthe%5D+%5BSpirit%5D+%5BDragon%5D) 
-
-75 Cards 
-
-##### 1 (7)
-
-2 [Gut Shot](https://web.archive.org/web/20160208000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGut%5D+%5BShot%5D) 2 [Relic of Progenitus](https://web.archive.org/web/20160208000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRelic%5D+%5Bof%5D+%5BProgenitus%5D) 3 [Stubborn Denial](https://web.archive.org/web/20160208000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStubborn%5D+%5BDenial%5D) 
-
-##### 2 (9)
-
-4 [Eldrazi Mimic](https://web.archive.org/web/20160208000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEldrazi%5D+%5BMimic%5D) 1 [Spellskite](https://web.archive.org/web/20160208000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpellskite%5D) 3 [Hurkyl's Recall](https://web.archive.org/web/20160208000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHurkyl%5D+%5BRecall%5D) 1 [Ratchet Bomb](https://web.archive.org/web/20160208000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRatchet%5D+%5BBomb%5D) 
-
-##### 3 (16)
-
-3 [Eldrazi Obligator](https://web.archive.org/web/20160208000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEldrazi%5D+%5BObligator%5D) 4 [Eldrazi Skyspawner](https://web.archive.org/web/20160208000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEldrazi%5D+%5BSkyspawner%5D) 2 [Ruination Guide](https://web.archive.org/web/20160208000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRuination%5D+%5BGuide%5D) 4 [Vile Aggregate](https://web.archive.org/web/20160208000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVile%5D+%5BAggregate%5D) 3 [Dismember](https://web.archive.org/web/20160208000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDismember%5D) 
-
-##### 4 (4)
-
-4 [Thought-Knot Seer](https://web.archive.org/web/20160208000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThought-Knot%5D+%5BSeer%5D) 
-
-##### 5 (4)
-
-4 [Reality Smasher](https://web.archive.org/web/20160208000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReality%5D+%5BSmasher%5D) 
-
-##### 6 (4)
-
-4 [Drowner of Hope](https://web.archive.org/web/20160208000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDrowner%5D+%5Bof%5D+%5BHope%5D) 
-
-44 Cards 
-
-##### Common (8)
-
-4 [Eldrazi Skyspawner](https://web.archive.org/web/20160208000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEldrazi%5D+%5BSkyspawner%5D) 2 [Island](https://web.archive.org/web/20160208000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 2 [Gut Shot](https://web.archive.org/web/20160208000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGut%5D+%5BShot%5D) 
-
-##### Uncommon (19)
-
-2 [Ruination Guide](https://web.archive.org/web/20160208000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRuination%5D+%5BGuide%5D) 4 [Vile Aggregate](https://web.archive.org/web/20160208000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVile%5D+%5BAggregate%5D) 3 [Dismember](https://web.archive.org/web/20160208000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDismember%5D) 4 [Eldrazi Temple](https://web.archive.org/web/20160208000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEldrazi%5D+%5BTemple%5D) 2 [Relic of Progenitus](https://web.archive.org/web/20160208000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRelic%5D+%5Bof%5D+%5BProgenitus%5D) 3 [Stubborn Denial](https://web.archive.org/web/20160208000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStubborn%5D+%5BDenial%5D) 1 [Tomb of the Spirit Dragon](https://web.archive.org/web/20160208000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTomb%5D+%5Bof%5D+%5Bthe%5D+%5BSpirit%5D+%5BDragon%5D) 
-
-##### Rare (38)
-
-4 [Drowner of Hope](https://web.archive.org/web/20160208000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDrowner%5D+%5Bof%5D+%5BHope%5D) 4 [Eldrazi Mimic](https://web.archive.org/web/20160208000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEldrazi%5D+%5BMimic%5D) 3 [Eldrazi Obligator](https://web.archive.org/web/20160208000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEldrazi%5D+%5BObligator%5D) 4 [Endless One](https://web.archive.org/web/20160208000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEndless%5D+%5BOne%5D) 4 [Reality Smasher](https://web.archive.org/web/20160208000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReality%5D+%5BSmasher%5D) 4 [Thought-Knot Seer](https://web.archive.org/web/20160208000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThought-Knot%5D+%5BSeer%5D) 3 [Cavern of Souls](https://web.archive.org/web/20160208000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCavern%5D+%5Bof%5D+%5BSouls%5D) 1 [Gemstone Caverns](https://web.archive.org/web/20160208000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGemstone%5D+%5BCaverns%5D) 4 [Shivan Reef](https://web.archive.org/web/20160208000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShivan%5D+%5BReef%5D) 1 [Spellskite](https://web.archive.org/web/20160208000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpellskite%5D) 2 [Chalice of the Void](https://web.archive.org/web/20160208000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChalice%5D+%5Bof%5D+%5Bthe%5D+%5BVoid%5D) 3 [Hurkyl's Recall](https://web.archive.org/web/20160208000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHurkyl%5D+%5BRecall%5D) 1 [Ratchet Bomb](https://web.archive.org/web/20160208000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRatchet%5D+%5BBomb%5D) 
-
-##### Mythic (10)
-
-4 [Eye of Ugin](https://web.archive.org/web/20160208000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=397726) 4 [Scalding Tarn](https://web.archive.org/web/20160208000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=190393) 2 [Steam Vents](https://web.archive.org/web/20160208000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=253682) 
-
-75 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Drowner+of+Hope)
-
-[Deal Another Hand](https://web.archive.org/web/20160208000000/http://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Drowner+of+Hope)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Eldrazi+Mimic)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Dismember)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Shivan+Reef)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Shivan+Reef)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Eldrazi+Skyspawner)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Eldrazi+Skyspawner)
+<section class="archive-deck" data-deck id="jiachen_taos_blue-red_eldraziwinner_pro_tour_oath_of_the_gatewatch">
+<h2>Jiachen Tao's Blue-Red Eldrazi—Winner, Pro Tour Oath of the Gatewatch</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (33)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDrowner%5D+%5Bof%5D+%5BHope%5D">Drowner of Hope</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEldrazi%5D+%5BMimic%5D">Eldrazi Mimic</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEldrazi%5D+%5BObligator%5D">Eldrazi Obligator</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEldrazi%5D+%5BSkyspawner%5D">Eldrazi Skyspawner</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEndless%5D+%5BOne%5D">Endless One</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReality%5D+%5BSmasher%5D">Reality Smasher</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRuination%5D+%5BGuide%5D">Ruination Guide</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThought-Knot%5D+%5BSeer%5D">Thought-Knot Seer</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVile%5D+%5BAggregate%5D">Vile Aggregate</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (3)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDismember%5D">Dismember</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (24)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCavern%5D+%5Bof%5D+%5BSouls%5D">Cavern of Souls</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEldrazi%5D+%5BTemple%5D">Eldrazi Temple</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=397726">Eye of Ugin</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGemstone%5D+%5BCaverns%5D">Gemstone Caverns</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D">Island</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=190393">Scalding Tarn</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShivan%5D+%5BReef%5D">Shivan Reef</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=253682">Steam Vents</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (15)</h3>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpellskite%5D">Spellskite</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChalice%5D+%5Bof%5D+%5Bthe%5D+%5BVoid%5D">Chalice of the Void</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGut%5D+%5BShot%5D">Gut Shot</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHurkyl%5D+%5BRecall%5D">Hurkyl's Recall</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRatchet%5D+%5BBomb%5D">Ratchet Bomb</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRelic%5D+%5Bof%5D+%5BProgenitus%5D">Relic of Progenitus</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStubborn%5D+%5BDenial%5D">Stubborn Denial</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTomb%5D+%5Bof%5D+%5Bthe%5D+%5BSpirit%5D+%5BDragon%5D">Tomb of the Spirit Dragon</a></li>
+</ul>
+</div>
+</div>
+</div>
+</section>
 
 # After Those, Read, Watch, or Listen to These
 

@@ -105,115 +105,66 @@ Looking over what green had to offer took Utter-Leyton in a different direction.
 
 "I'm probably just building Jeskai and splashing black cards," Utter-Leyton said. "I want to splash [Utter End](https://web.archive.org/web/20141213000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Utter+End) and [Murderous Cut](https://web.archive.org/web/20141213000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Murderous+Cut). The deck definitely needs removal that just kills anything. I could play [Kill Shot](https://web.archive.org/web/20141213000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kill+Shot) and [Smite the Monstrous](https://web.archive.org/web/20141213000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Smite+the+Monstrous), but the other cards are just absurdly good. I also want to play the [Bitter Revelation](https://web.archive.org/web/20141213000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bitter+Revelation). I'm building this as a control deck to just kill all their creatures and draw extra cards along the way. It's why I'm not too interesting in all these [Force Away](https://web.archive.org/web/20141213000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Force+Away)s and [Set Adrift](https://web.archive.org/web/20141213000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Set+Adrift): I'd rather just have removal at that point."
 
-#### Utter-Leyton’s Sample Sealed #1 Build
-
-##### 
-
-[![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)](https://web.archive.org/web/20141213000000/http://magic.wizards.com/en/decklist/deck-list-9d7a79873d794f502dd3125446171488?n=Utter-Leyton%E2%80%99s%20Sample%20Sealed%20%231%20Build)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (14)
-
-2 [Ainok Bond-Kin](https://web.archive.org/web/20141213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ainok]+[Bond-Kin]) 1 [Leaping Master](https://web.archive.org/web/20141213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Leaping]+[Master]) 1 [War Behemoth](https://web.archive.org/web/20141213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[War]+[Behemoth]) 1 [Grim Haruspex](https://web.archive.org/web/20141213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Grim]+[Haruspex]) 1 [Ponyback Brigade](https://web.archive.org/web/20141213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ponyback]+[Brigade]) 1 [Efreet Weaponmaster](https://web.archive.org/web/20141213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Efreet]+[Weaponmaster]) 2 [Glacial Stalker](https://web.archive.org/web/20141213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Glacial]+[Stalker]) 1 [Kheru Spellsnatcher](https://web.archive.org/web/20141213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Kheru]+[Spellsnatcher]) 1 [Mistfire Weaver](https://web.archive.org/web/20141213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mistfire]+[Weaver]) 1 [Mardu Warshrieker](https://web.archive.org/web/20141213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mardu]+[Warshrieker]) 1 [Ashcloud Phoenix](https://web.archive.org/web/20141213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ashcloud]+[Phoenix]) 1 [Warden of the Eye](https://web.archive.org/web/20141213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Warden]+[of]+[the]+[Eye]) 
-
-##### Sorcery (3)
-
-1 [Arc Lightning](https://web.archive.org/web/20141213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Arc]+[Lightning]) 1 [Bitter Revelation](https://web.archive.org/web/20141213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Bitter]+[Revelation]) 1 [Treasure Cruise](https://web.archive.org/web/20141213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Treasure]+[Cruise]) 
-
-##### Instant (5)
-
-1 [Force Away](https://web.archive.org/web/20141213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Force]+[Away]) 1 [Kill Shot](https://web.archive.org/web/20141213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Kill]+[Shot]) 1 [Smite the Monstrous](https://web.archive.org/web/20141213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Smite]+[the]+[Monstrous]) 1 [Utter End](https://web.archive.org/web/20141213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Utter]+[End]) 1 [Murderous Cut](https://web.archive.org/web/20141213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Murderous]+[Cut]) 
-
-##### Land (18)
-
-1 [Swamp](https://web.archive.org/web/20141213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Swamp]) 3 [Island](https://web.archive.org/web/20141213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Island]) 3 [Plains](https://web.archive.org/web/20141213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Plains]) 4 [Mountain](https://web.archive.org/web/20141213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mountain]) 1 [Tranquil Cove](https://web.archive.org/web/20141213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Tranquil]+[Cove]) 2 [Wind-Scarred Crag](https://web.archive.org/web/20141213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Wind-Scarred]+[Crag]) 1 [Mystic Monastery](https://web.archive.org/web/20141213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mystic]+[Monastery]) 1 [Nomad Outpost](https://web.archive.org/web/20141213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Nomad]+[Outpost]) 1 [Dismal Backwater](https://web.archive.org/web/20141213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dismal]+[Backwater]) 1 [Bloodfell Caves](https://web.archive.org/web/20141213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Bloodfell]+[Caves]) 
-
-40 Cards 
-
-##### White (5)
-
-1 [Kill Shot](https://web.archive.org/web/20141213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Kill]+[Shot]) 1 [Smite the Monstrous](https://web.archive.org/web/20141213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Smite]+[the]+[Monstrous]) 2 [Ainok Bond-Kin](https://web.archive.org/web/20141213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ainok]+[Bond-Kin]) 1 [War Behemoth](https://web.archive.org/web/20141213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[War]+[Behemoth]) 
-
-##### Blue (6)
-
-1 [Force Away](https://web.archive.org/web/20141213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Force]+[Away]) 1 [Treasure Cruise](https://web.archive.org/web/20141213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Treasure]+[Cruise]) 2 [Glacial Stalker](https://web.archive.org/web/20141213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Glacial]+[Stalker]) 1 [Kheru Spellsnatcher](https://web.archive.org/web/20141213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Kheru]+[Spellsnatcher]) 1 [Mistfire Weaver](https://web.archive.org/web/20141213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mistfire]+[Weaver]) 
-
-##### Black (3)
-
-1 [Bitter Revelation](https://web.archive.org/web/20141213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Bitter]+[Revelation]) 1 [Murderous Cut](https://web.archive.org/web/20141213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Murderous]+[Cut]) 1 [Grim Haruspex](https://web.archive.org/web/20141213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Grim]+[Haruspex]) 
-
-##### Red (4)
-
-1 [Arc Lightning](https://web.archive.org/web/20141213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Arc]+[Lightning]) 1 [Leaping Master](https://web.archive.org/web/20141213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Leaping]+[Master]) 1 [Mardu Warshrieker](https://web.archive.org/web/20141213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mardu]+[Warshrieker]) 1 [Ashcloud Phoenix](https://web.archive.org/web/20141213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ashcloud]+[Phoenix]) 
-
-##### Multi colored (4)
-
-1 [Utter End](https://web.archive.org/web/20141213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Utter]+[End]) 1 [Ponyback Brigade](https://web.archive.org/web/20141213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ponyback]+[Brigade]) 1 [Efreet Weaponmaster](https://web.archive.org/web/20141213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Efreet]+[Weaponmaster]) 1 [Warden of the Eye](https://web.archive.org/web/20141213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Warden]+[of]+[the]+[Eye]) 
-
-##### Colorless (18)
-
-1 [Swamp](https://web.archive.org/web/20141213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Swamp]) 3 [Island](https://web.archive.org/web/20141213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Island]) 3 [Plains](https://web.archive.org/web/20141213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Plains]) 4 [Mountain](https://web.archive.org/web/20141213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mountain]) 1 [Tranquil Cove](https://web.archive.org/web/20141213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Tranquil]+[Cove]) 2 [Wind-Scarred Crag](https://web.archive.org/web/20141213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Wind-Scarred]+[Crag]) 1 [Mystic Monastery](https://web.archive.org/web/20141213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mystic]+[Monastery]) 1 [Nomad Outpost](https://web.archive.org/web/20141213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Nomad]+[Outpost]) 1 [Dismal Backwater](https://web.archive.org/web/20141213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dismal]+[Backwater]) 1 [Bloodfell Caves](https://web.archive.org/web/20141213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Bloodfell]+[Caves]) 
-
-40 Cards 
-
-##### 2 (4)
-
-1 [Force Away](https://web.archive.org/web/20141213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Force]+[Away]) 2 [Ainok Bond-Kin](https://web.archive.org/web/20141213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ainok]+[Bond-Kin]) 1 [Leaping Master](https://web.archive.org/web/20141213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Leaping]+[Master]) 
-
-##### 3 (3)
-
-1 [Kill Shot](https://web.archive.org/web/20141213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Kill]+[Shot]) 1 [Arc Lightning](https://web.archive.org/web/20141213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Arc]+[Lightning]) 1 [Grim Haruspex](https://web.archive.org/web/20141213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Grim]+[Haruspex]) 
-
-##### 4 (7)
-
-1 [Smite the Monstrous](https://web.archive.org/web/20141213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Smite]+[the]+[Monstrous]) 1 [Bitter Revelation](https://web.archive.org/web/20141213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Bitter]+[Revelation]) 1 [Utter End](https://web.archive.org/web/20141213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Utter]+[End]) 1 [Kheru Spellsnatcher](https://web.archive.org/web/20141213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Kheru]+[Spellsnatcher]) 1 [Mistfire Weaver](https://web.archive.org/web/20141213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mistfire]+[Weaver]) 1 [Mardu Warshrieker](https://web.archive.org/web/20141213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mardu]+[Warshrieker]) 1 [Ashcloud Phoenix](https://web.archive.org/web/20141213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ashcloud]+[Phoenix]) 
-
-##### 5 (2)
-
-1 [Murderous Cut](https://web.archive.org/web/20141213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Murderous]+[Cut]) 1 [Warden of the Eye](https://web.archive.org/web/20141213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Warden]+[of]+[the]+[Eye]) 
-
-##### 6 (5)
-
-1 [War Behemoth](https://web.archive.org/web/20141213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[War]+[Behemoth]) 1 [Ponyback Brigade](https://web.archive.org/web/20141213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ponyback]+[Brigade]) 1 [Efreet Weaponmaster](https://web.archive.org/web/20141213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Efreet]+[Weaponmaster]) 2 [Glacial Stalker](https://web.archive.org/web/20141213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Glacial]+[Stalker]) 
-
-##### 8 (1)
-
-1 [Treasure Cruise](https://web.archive.org/web/20141213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Treasure]+[Cruise]) 
-
-22 Cards 
-
-##### Common (30)
-
-1 [Swamp](https://web.archive.org/web/20141213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Swamp]) 3 [Island](https://web.archive.org/web/20141213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Island]) 3 [Plains](https://web.archive.org/web/20141213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Plains]) 4 [Mountain](https://web.archive.org/web/20141213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mountain]) 1 [Tranquil Cove](https://web.archive.org/web/20141213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Tranquil]+[Cove]) 2 [Wind-Scarred Crag](https://web.archive.org/web/20141213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Wind-Scarred]+[Crag]) 1 [Dismal Backwater](https://web.archive.org/web/20141213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dismal]+[Backwater]) 1 [Bloodfell Caves](https://web.archive.org/web/20141213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Bloodfell]+[Caves]) 1 [Force Away](https://web.archive.org/web/20141213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Force]+[Away]) 1 [Kill Shot](https://web.archive.org/web/20141213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Kill]+[Shot]) 1 [Smite the Monstrous](https://web.archive.org/web/20141213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Smite]+[the]+[Monstrous]) 1 [Bitter Revelation](https://web.archive.org/web/20141213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Bitter]+[Revelation]) 1 [Treasure Cruise](https://web.archive.org/web/20141213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Treasure]+[Cruise]) 2 [Ainok Bond-Kin](https://web.archive.org/web/20141213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ainok]+[Bond-Kin]) 1 [Leaping Master](https://web.archive.org/web/20141213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Leaping]+[Master]) 1 [War Behemoth](https://web.archive.org/web/20141213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[War]+[Behemoth]) 1 [Ponyback Brigade](https://web.archive.org/web/20141213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ponyback]+[Brigade]) 1 [Efreet Weaponmaster](https://web.archive.org/web/20141213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Efreet]+[Weaponmaster]) 2 [Glacial Stalker](https://web.archive.org/web/20141213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Glacial]+[Stalker]) 1 [Mardu Warshrieker](https://web.archive.org/web/20141213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mardu]+[Warshrieker]) 
-
-##### Uncommon (6)
-
-1 [Mystic Monastery](https://web.archive.org/web/20141213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mystic]+[Monastery]) 1 [Nomad Outpost](https://web.archive.org/web/20141213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Nomad]+[Outpost]) 1 [Arc Lightning](https://web.archive.org/web/20141213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Arc]+[Lightning]) 1 [Murderous Cut](https://web.archive.org/web/20141213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Murderous]+[Cut]) 1 [Mistfire Weaver](https://web.archive.org/web/20141213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mistfire]+[Weaver]) 1 [Warden of the Eye](https://web.archive.org/web/20141213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Warden]+[of]+[the]+[Eye]) 
-
-##### Rare (3)
-
-1 [Utter End](https://web.archive.org/web/20141213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Utter]+[End]) 1 [Grim Haruspex](https://web.archive.org/web/20141213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Grim]+[Haruspex]) 1 [Kheru Spellsnatcher](https://web.archive.org/web/20141213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Kheru]+[Spellsnatcher]) 
-
-##### Mythic (1)
-
-1 [Ashcloud Phoenix](https://web.archive.org/web/20141213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ashcloud]+[Phoenix]) 
-
-40 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp) 
-
-[Deal Another Hand](https://web.archive.org/web/20141213000000/http://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Kill+Shot)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=War+Behemoth)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Warden+of+the+Eye)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Plains)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Ponyback+Brigade)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
+<section class="archive-deck" data-deck id="utter-leytons_sample_sealed__build">
+<h2>Utter-Leyton’s Sample Sealed #1 Build</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (40)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (14)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ainok]+[Bond-Kin]">Ainok Bond-Kin</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Leaping]+[Master]">Leaping Master</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[War]+[Behemoth]">War Behemoth</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Grim]+[Haruspex]">Grim Haruspex</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ponyback]+[Brigade]">Ponyback Brigade</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Efreet]+[Weaponmaster]">Efreet Weaponmaster</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Glacial]+[Stalker]">Glacial Stalker</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Kheru]+[Spellsnatcher]">Kheru Spellsnatcher</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mistfire]+[Weaver]">Mistfire Weaver</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mardu]+[Warshrieker]">Mardu Warshrieker</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ashcloud]+[Phoenix]">Ashcloud Phoenix</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Warden]+[of]+[the]+[Eye]">Warden of the Eye</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (3)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Arc]+[Lightning]">Arc Lightning</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Bitter]+[Revelation]">Bitter Revelation</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Treasure]+[Cruise]">Treasure Cruise</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (5)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Force]+[Away]">Force Away</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Kill]+[Shot]">Kill Shot</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Smite]+[the]+[Monstrous]">Smite the Monstrous</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Utter]+[End]">Utter End</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Murderous]+[Cut]">Murderous Cut</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (18)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Swamp]">Swamp</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Island]">Island</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Plains]">Plains</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mountain]">Mountain</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Tranquil]+[Cove]">Tranquil Cove</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Wind-Scarred]+[Crag]">Wind-Scarred Crag</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mystic]+[Monastery]">Mystic Monastery</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Nomad]+[Outpost]">Nomad Outpost</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dismal]+[Backwater]">Dismal Backwater</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Bloodfell]+[Caves]">Bloodfell Caves</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 "This \[deck\] is like a six out of ten. I'd certainly trade my deck for it!" Utter-Leyton said. "This deck is about the norm in that had a bunch of lands and can cast a bunch of morphs. Its removal is good. It's not the [Duneblast](https://web.archive.org/web/20141213000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Duneblast) and [Wingmate Roc](https://web.archive.org/web/20141213000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wingmate+Roc) deck, but it's above the average. I'd be interest to see how somebody would build the green deck: It'd probably be better cards but with worse mana. I'd definitely look at that before submitting this."
 

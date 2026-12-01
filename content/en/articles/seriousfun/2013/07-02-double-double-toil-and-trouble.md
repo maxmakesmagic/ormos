@@ -147,113 +147,55 @@ I love the flavorful references to other cards. We last saw this in ***Magic 201
 
 While these cards do have some interesting play in multiplayer games, for me, they have kicked my Vorthos into high gear. It is time for a Shakespeare-themed deck:[2](#2) 
 
-#### Double, Double Toil and Trouble
-
-##### 
-
- ![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (24)
-
-4 [Bogbrew Witch](https://web.archive.org/web/20130702000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBogbrew%5D+%5BWitch%5D) 4 [Festering Newt](https://web.archive.org/web/20130702000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFestering%5D+%5BNewt%5D) 3 [Bloodhunter Bat](https://web.archive.org/web/20130702000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBloodhunter%5D+%5BBat%5D) 3 [Noxious Toad](https://web.archive.org/web/20130702000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNoxious%5D+%5BToad%5D) 3 [Plague Dogs](https://web.archive.org/web/20130702000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlague%5D+%5BDogs%5D) 3 [Mold Adder](https://web.archive.org/web/20130702000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMold%5D+%5BAdder%5D) 4 [Gravedigger](https://web.archive.org/web/20130702000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGravedigger%5D) 
-
-##### Sorcery (4)
-
-4 [Worm Harvest](https://web.archive.org/web/20130702000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWorm%5D+%5BHarvest%5D) 
-
-##### Artifact (4)
-
-4 [Bubbling Cauldron](https://web.archive.org/web/20130702000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBubbling%5D+%5BCauldron%5D) 
-
-##### Enchantment (4)
-
-4 [Deadbridge Chant](https://web.archive.org/web/20130702000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeadbridge%5D+%5BChant%5D) 
-
-##### Land (24)
-
-4 [Overgrown Tomb](https://web.archive.org/web/20130702000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOvergrown%5D+%5BTomb%5D) 4 [Golgari Guildgate](https://web.archive.org/web/20130702000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGolgari%5D+%5BGuildgate%5D) 4 [Forest](https://web.archive.org/web/20130702000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 12 [Swamp](https://web.archive.org/web/20130702000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 
-
-60 Cards 
-
-##### Black (21)
-
-4 [Bogbrew Witch](https://web.archive.org/web/20130702000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBogbrew%5D+%5BWitch%5D) 4 [Festering Newt](https://web.archive.org/web/20130702000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFestering%5D+%5BNewt%5D) 3 [Bloodhunter Bat](https://web.archive.org/web/20130702000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBloodhunter%5D+%5BBat%5D) 3 [Noxious Toad](https://web.archive.org/web/20130702000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNoxious%5D+%5BToad%5D) 3 [Plague Dogs](https://web.archive.org/web/20130702000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlague%5D+%5BDogs%5D) 4 [Gravedigger](https://web.archive.org/web/20130702000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGravedigger%5D) 
-
-##### Green (3)
-
-3 [Mold Adder](https://web.archive.org/web/20130702000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMold%5D+%5BAdder%5D) 
-
-##### Multi colored (8)
-
-4 [Worm Harvest](https://web.archive.org/web/20130702000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWorm%5D+%5BHarvest%5D) 4 [Deadbridge Chant](https://web.archive.org/web/20130702000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeadbridge%5D+%5BChant%5D) 
-
-##### Colorless (28)
-
-4 [Overgrown Tomb](https://web.archive.org/web/20130702000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOvergrown%5D+%5BTomb%5D) 4 [Golgari Guildgate](https://web.archive.org/web/20130702000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGolgari%5D+%5BGuildgate%5D) 4 [Forest](https://web.archive.org/web/20130702000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 12 [Swamp](https://web.archive.org/web/20130702000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 4 [Bubbling Cauldron](https://web.archive.org/web/20130702000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBubbling%5D+%5BCauldron%5D) 
-
-60 Cards 
-
-##### 1 (7)
-
-4 [Festering Newt](https://web.archive.org/web/20130702000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFestering%5D+%5BNewt%5D) 3 [Mold Adder](https://web.archive.org/web/20130702000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMold%5D+%5BAdder%5D) 
-
-##### 2 (4)
-
-4 [Bubbling Cauldron](https://web.archive.org/web/20130702000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBubbling%5D+%5BCauldron%5D) 
-
-##### 3 (3)
-
-3 [Noxious Toad](https://web.archive.org/web/20130702000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNoxious%5D+%5BToad%5D) 
-
-##### 4 (11)
-
-4 [Bogbrew Witch](https://web.archive.org/web/20130702000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBogbrew%5D+%5BWitch%5D) 3 [Bloodhunter Bat](https://web.archive.org/web/20130702000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBloodhunter%5D+%5BBat%5D) 4 [Gravedigger](https://web.archive.org/web/20130702000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGravedigger%5D) 
-
-##### 5 (7)
-
-3 [Plague Dogs](https://web.archive.org/web/20130702000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlague%5D+%5BDogs%5D) 4 [Worm Harvest](https://web.archive.org/web/20130702000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWorm%5D+%5BHarvest%5D) 
-
-##### 6 (4)
-
-4 [Deadbridge Chant](https://web.archive.org/web/20130702000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeadbridge%5D+%5BChant%5D) 
-
-36 Cards 
-
-##### Common (31)
-
-4 [Golgari Guildgate](https://web.archive.org/web/20130702000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGolgari%5D+%5BGuildgate%5D) 4 [Forest](https://web.archive.org/web/20130702000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 12 [Swamp](https://web.archive.org/web/20130702000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 4 [Festering Newt](https://web.archive.org/web/20130702000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFestering%5D+%5BNewt%5D) 3 [Bloodhunter Bat](https://web.archive.org/web/20130702000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBloodhunter%5D+%5BBat%5D) 4 [Gravedigger](https://web.archive.org/web/20130702000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGravedigger%5D) 
-
-##### Uncommon (13)
-
-3 [Noxious Toad](https://web.archive.org/web/20130702000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNoxious%5D+%5BToad%5D) 3 [Plague Dogs](https://web.archive.org/web/20130702000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlague%5D+%5BDogs%5D) 3 [Mold Adder](https://web.archive.org/web/20130702000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMold%5D+%5BAdder%5D) 4 [Bubbling Cauldron](https://web.archive.org/web/20130702000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBubbling%5D+%5BCauldron%5D) 
-
-##### Rare (8)
-
-4 [Bogbrew Witch](https://web.archive.org/web/20130702000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBogbrew%5D+%5BWitch%5D) 4 [Worm Harvest](https://web.archive.org/web/20130702000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWorm%5D+%5BHarvest%5D) 
-
-##### Mythic (8)
-
-4 [Overgrown Tomb](https://web.archive.org/web/20130702000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOvergrown%5D+%5BTomb%5D) 4 [Deadbridge Chant](https://web.archive.org/web/20130702000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeadbridge%5D+%5BChant%5D) 
-
-60 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Overgrown+Tomb)
-
-[Deal Another Hand](https://web.archive.org/web/20130702000000/http://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Bloodhunter+Bat)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Overgrown+Tomb)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Gravedigger)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Deadbridge+Chant)
-
-a:14:{i:0;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Overgrown Tomb";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Golgari Guildgate";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Forest";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"12";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:5:"Swamp";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Bogbrew Witch";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Festering Newt";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Bloodhunter Bat";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Noxious Toad";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Plague Dogs";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Mold Adder";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Gravedigger";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Bubbling Cauldron";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Worm Harvest";s:22:"field\_card\_image\_front";a:0:{}}}i:13;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Deadbridge Chant";s:22:"field\_card\_image\_front";a:0:{}}}} 
+<section class="archive-deck" data-deck id="double_double_toil_and_trouble">
+<h2>Double, Double Toil and Trouble</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (24)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBogbrew%5D+%5BWitch%5D">Bogbrew Witch</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFestering%5D+%5BNewt%5D">Festering Newt</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBloodhunter%5D+%5BBat%5D">Bloodhunter Bat</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNoxious%5D+%5BToad%5D">Noxious Toad</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlague%5D+%5BDogs%5D">Plague Dogs</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMold%5D+%5BAdder%5D">Mold Adder</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGravedigger%5D">Gravedigger</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWorm%5D+%5BHarvest%5D">Worm Harvest</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBubbling%5D+%5BCauldron%5D">Bubbling Cauldron</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeadbridge%5D+%5BChant%5D">Deadbridge Chant</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (24)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOvergrown%5D+%5BTomb%5D">Overgrown Tomb</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGolgari%5D+%5BGuildgate%5D">Golgari Guildgate</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D">Forest</a></li>
+<li data-quantity="12"><span class="archive-deck-quantity">12</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D">Swamp</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 [Deadbridge Chant](https://web.archive.org/web/20130702000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Deadbridge+Chant) and [Gravedigger](https://web.archive.org/web/20130702000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gravedigger) aren't perfectly on theme, but the poem itself could be considered a chant, and the [Gravedigger](https://web.archive.org/web/20130702000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gravedigger) from *Tempest* reminds me of the "alas, poor Yorick" [scene from *Hamlet*](http://shakespeare.mit.edu/hamlet/hamlet.5.1.html) . I can't promise it will be an all-star in your next game, but the rest of the cards stay on theme: 
 

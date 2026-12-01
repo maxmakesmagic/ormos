@@ -68,105 +68,67 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
-#### Lars Hofmann's Ten-Land Green
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (31)
-
-3 [Ghazbán Ogre](https://web.archive.org/web/20100730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGhazb%C3%A1n%5D+%5BOgre%5D) 4 [Elvish Spirit Guide](https://web.archive.org/web/20100730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElvish%5D+%5BSpirit%5D+%5BGuide%5D) 4 [Quirion Ranger](https://web.archive.org/web/20100730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BQuirion%5D+%5BRanger%5D) 4 [River Boa](https://web.archive.org/web/20100730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRiver%5D+%5BBoa%5D) 4 [Rogue Elephant](https://web.archive.org/web/20100730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRogue%5D+%5BElephant%5D) 4 [Skarrgan Pit-Skulk](https://web.archive.org/web/20100730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkarrgan%5D+%5BPit-Skulk%5D) 4 [Skyshroud Elite](https://web.archive.org/web/20100730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkyshroud%5D+%5BElite%5D) 4 [Vine Dryad](https://web.archive.org/web/20100730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVine%5D+%5BDryad%5D) 
-
-##### Sorcery (4)
-
-4 [Land Grant](https://web.archive.org/web/20100730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLand%5D+%5BGrant%5D) 
-
-##### Instant (8)
-
-2 [Berserk](https://web.archive.org/web/20100730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBerserk%5D) 3 [Bounty of the Hunt](https://web.archive.org/web/20100730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBounty%5D+%5Bof%5D+%5Bthe%5D+%5BHunt%5D) 3 [Giant Growth](https://web.archive.org/web/20100730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGiant%5D+%5BGrowth%5D) 
-
-##### Enchantment (7)
-
-3 [Briar Shield](https://web.archive.org/web/20100730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBriar%5D+%5BShield%5D) 4 [Rancor](https://web.archive.org/web/20100730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRancor%5D) 
-
-##### Land (10)
-
-10 [Forest](https://web.archive.org/web/20100730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 
-
-60 Cards 
-
-##### Sideboard (12)
-
-3 [Naturalize](https://web.archive.org/web/20100730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNaturalize%5D) 4 [Oxidize](https://web.archive.org/web/20100730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOxidize%5D) 2 [Compost](https://web.archive.org/web/20100730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCompost%5D) 3 [Tormod's Crypt](https://web.archive.org/web/20100730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTormod%5D+%5BCrypt%5D) 
-
-##### Green (59)
-
-3 [Ghazbán Ogre](https://web.archive.org/web/20100730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGhazb%C3%A1n%5D+%5BOgre%5D) 4 [Elvish Spirit Guide](https://web.archive.org/web/20100730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElvish%5D+%5BSpirit%5D+%5BGuide%5D) 4 [Quirion Ranger](https://web.archive.org/web/20100730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BQuirion%5D+%5BRanger%5D) 4 [River Boa](https://web.archive.org/web/20100730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRiver%5D+%5BBoa%5D) 4 [Rogue Elephant](https://web.archive.org/web/20100730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRogue%5D+%5BElephant%5D) 4 [Skarrgan Pit-Skulk](https://web.archive.org/web/20100730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkarrgan%5D+%5BPit-Skulk%5D) 4 [Skyshroud Elite](https://web.archive.org/web/20100730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkyshroud%5D+%5BElite%5D) 4 [Vine Dryad](https://web.archive.org/web/20100730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVine%5D+%5BDryad%5D) 2 [Berserk](https://web.archive.org/web/20100730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBerserk%5D) 3 [Bounty of the Hunt](https://web.archive.org/web/20100730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBounty%5D+%5Bof%5D+%5Bthe%5D+%5BHunt%5D) 3 [Giant Growth](https://web.archive.org/web/20100730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGiant%5D+%5BGrowth%5D) 4 [Land Grant](https://web.archive.org/web/20100730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLand%5D+%5BGrant%5D) 3 [Briar Shield](https://web.archive.org/web/20100730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBriar%5D+%5BShield%5D) 4 [Rancor](https://web.archive.org/web/20100730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRancor%5D) 3 [Naturalize](https://web.archive.org/web/20100730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNaturalize%5D) 4 [Oxidize](https://web.archive.org/web/20100730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOxidize%5D) 2 [Compost](https://web.archive.org/web/20100730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCompost%5D) 
-
-##### Colorless (13)
-
-10 [Forest](https://web.archive.org/web/20100730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 3 [Tormod's Crypt](https://web.archive.org/web/20100730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTormod%5D+%5BCrypt%5D) 
-
-72 Cards 
-
-##### 1 (35)
-
-3 [Ghazbán Ogre](https://web.archive.org/web/20100730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGhazb%C3%A1n%5D+%5BOgre%5D) 4 [Quirion Ranger](https://web.archive.org/web/20100730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BQuirion%5D+%5BRanger%5D) 4 [Rogue Elephant](https://web.archive.org/web/20100730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRogue%5D+%5BElephant%5D) 4 [Skarrgan Pit-Skulk](https://web.archive.org/web/20100730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkarrgan%5D+%5BPit-Skulk%5D) 4 [Skyshroud Elite](https://web.archive.org/web/20100730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkyshroud%5D+%5BElite%5D) 2 [Berserk](https://web.archive.org/web/20100730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBerserk%5D) 3 [Giant Growth](https://web.archive.org/web/20100730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGiant%5D+%5BGrowth%5D) 3 [Briar Shield](https://web.archive.org/web/20100730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBriar%5D+%5BShield%5D) 4 [Rancor](https://web.archive.org/web/20100730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRancor%5D) 4 [Oxidize](https://web.archive.org/web/20100730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOxidize%5D) 
-
-##### 2 (13)
-
-4 [River Boa](https://web.archive.org/web/20100730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRiver%5D+%5BBoa%5D) 4 [Land Grant](https://web.archive.org/web/20100730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLand%5D+%5BGrant%5D) 3 [Naturalize](https://web.archive.org/web/20100730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNaturalize%5D) 2 [Compost](https://web.archive.org/web/20100730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCompost%5D) 
-
-##### 3 (4)
-
-4 [Elvish Spirit Guide](https://web.archive.org/web/20100730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElvish%5D+%5BSpirit%5D+%5BGuide%5D) 
-
-##### 4 (4)
-
-4 [Vine Dryad](https://web.archive.org/web/20100730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVine%5D+%5BDryad%5D) 
-
-##### 5 (3)
-
-3 [Bounty of the Hunt](https://web.archive.org/web/20100730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBounty%5D+%5Bof%5D+%5Bthe%5D+%5BHunt%5D) 
-
-59 Cards 
-
-##### Common (34)
-
-10 [Forest](https://web.archive.org/web/20100730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 3 [Ghazbán Ogre](https://web.archive.org/web/20100730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGhazb%C3%A1n%5D+%5BOgre%5D) 4 [Rogue Elephant](https://web.archive.org/web/20100730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRogue%5D+%5BElephant%5D) 4 [Skarrgan Pit-Skulk](https://web.archive.org/web/20100730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkarrgan%5D+%5BPit-Skulk%5D) 3 [Giant Growth](https://web.archive.org/web/20100730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGiant%5D+%5BGrowth%5D) 4 [Land Grant](https://web.archive.org/web/20100730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLand%5D+%5BGrant%5D) 3 [Briar Shield](https://web.archive.org/web/20100730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBriar%5D+%5BShield%5D) 3 [Naturalize](https://web.archive.org/web/20100730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNaturalize%5D) 
-
-##### Uncommon (29)
-
-4 [Elvish Spirit Guide](https://web.archive.org/web/20100730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElvish%5D+%5BSpirit%5D+%5BGuide%5D) 4 [Quirion Ranger](https://web.archive.org/web/20100730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BQuirion%5D+%5BRanger%5D) 4 [River Boa](https://web.archive.org/web/20100730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRiver%5D+%5BBoa%5D) 4 [Skyshroud Elite](https://web.archive.org/web/20100730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkyshroud%5D+%5BElite%5D) 4 [Rancor](https://web.archive.org/web/20100730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRancor%5D) 4 [Oxidize](https://web.archive.org/web/20100730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOxidize%5D) 2 [Compost](https://web.archive.org/web/20100730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCompost%5D) 3 [Tormod's Crypt](https://web.archive.org/web/20100730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTormod%5D+%5BCrypt%5D) 
-
-##### Rare (7)
-
-4 [Vine Dryad](https://web.archive.org/web/20100730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVine%5D+%5BDryad%5D) 3 [Bounty of the Hunt](https://web.archive.org/web/20100730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBounty%5D+%5Bof%5D+%5Bthe%5D+%5BHunt%5D) 
-
-##### Mythic (2)
-
-2 [Berserk](https://web.archive.org/web/20100730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBerserk%5D) 
-
-72 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-
-[Deal Another Hand](https://web.archive.org/web/20100730000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Skyshroud+Elite)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Bounty+of+the+Hunt)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Quirion+Ranger)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Skyshroud+Elite)
-
-a:19:{i:0;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Forest";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"10";}i:1;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Ghazbán Ogre";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";}i:2;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Elvish Spirit Guide";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:3;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Quirion Ranger";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:4;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"River Boa";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:5;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Rogue Elephant";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:6;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Skarrgan Pit-Skulk";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:7;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Skyshroud Elite";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:8;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Vine Dryad";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:9;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:7:"Berserk";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"2";}i:10;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Bounty of the Hunt";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"3";}i:11;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Giant Growth";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"3";}i:12;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Land Grant";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";}i:13;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Briar Shield";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"3";}i:14;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Rancor";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"4";}i:15;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Naturalize";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";i:0;}i:16;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:7:"Oxidize";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";i:0;}i:17;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:7:"Compost";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:11:"enchantment";s:10:"deck\_count";i:0;}i:18;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Tormod's Crypt";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"artifact";s:10:"deck\_count";i:0;}} 
+<section class="archive-deck" data-deck id="lars_hofmanns_ten-land_green">
+<h2>Lars Hofmann's Ten-Land Green</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (31)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGhazb%C3%A1n%5D+%5BOgre%5D">Ghazbán Ogre</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElvish%5D+%5BSpirit%5D+%5BGuide%5D">Elvish Spirit Guide</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BQuirion%5D+%5BRanger%5D">Quirion Ranger</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRiver%5D+%5BBoa%5D">River Boa</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRogue%5D+%5BElephant%5D">Rogue Elephant</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkarrgan%5D+%5BPit-Skulk%5D">Skarrgan Pit-Skulk</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkyshroud%5D+%5BElite%5D">Skyshroud Elite</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVine%5D+%5BDryad%5D">Vine Dryad</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLand%5D+%5BGrant%5D">Land Grant</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (8)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBerserk%5D">Berserk</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBounty%5D+%5Bof%5D+%5Bthe%5D+%5BHunt%5D">Bounty of the Hunt</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGiant%5D+%5BGrowth%5D">Giant Growth</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (7)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBriar%5D+%5BShield%5D">Briar Shield</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRancor%5D">Rancor</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (10)</h4>
+<ul>
+<li data-quantity="10"><span class="archive-deck-quantity">10</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D">Forest</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (12)</h3>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNaturalize%5D">Naturalize</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOxidize%5D">Oxidize</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCompost%5D">Compost</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTormod%5D+%5BCrypt%5D">Tormod's Crypt</a></li>
+</ul>
+</div>
+</div>
+</div>
+</section>
 
   
 

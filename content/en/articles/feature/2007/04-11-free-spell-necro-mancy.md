@@ -135,229 +135,112 @@ Here's a deck using many of the easily played sorceries that I mentioned above. 
 
  
 
-#### UR Draw-Burn
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (2)
-
-2 [Niv-Mizzet, the Firemind](https://web.archive.org/web/20070411000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNiv-Mizzet,%5D+%5Bthe%5D+%5BFiremind%5D) 
-
-##### Sorcery (9)
-
-1 [Beacon of Tomorrows](https://web.archive.org/web/20070411000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBeacon%5D+%5Bof%5D+%5BTomorrows%5D) 4 [Compulsive Research](https://web.archive.org/web/20070411000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCompulsive%5D+%5BResearch%5D) 3 [Hammer of Bogardan](https://web.archive.org/web/20070411000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHammer%5D+%5Bof%5D+%5BBogardan%5D) 1 [Petals of Insight](https://web.archive.org/web/20070411000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPetals%5D+%5Bof%5D+%5BInsight%5D) 
-
-##### Instant (21)
-
-3 [Careful Consideration](https://web.archive.org/web/20070411000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCareful%5D+%5BConsideration%5D) 2 [Char](https://web.archive.org/web/20070411000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChar%5D) 4 [Electrolyze](https://web.archive.org/web/20070411000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElectrolyze%5D) 1 [Inferno](https://web.archive.org/web/20070411000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInferno%5D) 1 [Opportunity](https://web.archive.org/web/20070411000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOpportunity%5D) 4 [Searing Wind](https://web.archive.org/web/20070411000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSearing%5D+%5BWind%5D) 4 [Shock](https://web.archive.org/web/20070411000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShock%5D) 2 [Sulfurous Blast](https://web.archive.org/web/20070411000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSulfurous%5D+%5BBlast%5D) 
-
-##### Enchantment (4)
-
-4 [Spellweaver Volute](https://web.archive.org/web/20070411000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpellweaver%5D+%5BVolute%5D) 
-
-##### Land (24)
-
-11 [Mountain](https://web.archive.org/web/20070411000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 9 [Island](https://web.archive.org/web/20070411000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 4 [Shivan Reef](https://web.archive.org/web/20070411000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShivan%5D+%5BReef%5D) 
-
-60 Cards 
-
-##### Blue (14)
-
-4 [Spellweaver Volute](https://web.archive.org/web/20070411000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpellweaver%5D+%5BVolute%5D) 1 [Beacon of Tomorrows](https://web.archive.org/web/20070411000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBeacon%5D+%5Bof%5D+%5BTomorrows%5D) 3 [Careful Consideration](https://web.archive.org/web/20070411000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCareful%5D+%5BConsideration%5D) 4 [Compulsive Research](https://web.archive.org/web/20070411000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCompulsive%5D+%5BResearch%5D) 1 [Opportunity](https://web.archive.org/web/20070411000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOpportunity%5D) 1 [Petals of Insight](https://web.archive.org/web/20070411000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPetals%5D+%5Bof%5D+%5BInsight%5D) 
-
-##### Red (16)
-
-2 [Char](https://web.archive.org/web/20070411000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChar%5D) 3 [Hammer of Bogardan](https://web.archive.org/web/20070411000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHammer%5D+%5Bof%5D+%5BBogardan%5D) 1 [Inferno](https://web.archive.org/web/20070411000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInferno%5D) 4 [Searing Wind](https://web.archive.org/web/20070411000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSearing%5D+%5BWind%5D) 4 [Shock](https://web.archive.org/web/20070411000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShock%5D) 2 [Sulfurous Blast](https://web.archive.org/web/20070411000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSulfurous%5D+%5BBlast%5D) 
-
-##### Multi colored (6)
-
-2 [Niv-Mizzet, the Firemind](https://web.archive.org/web/20070411000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNiv-Mizzet,%5D+%5Bthe%5D+%5BFiremind%5D) 4 [Electrolyze](https://web.archive.org/web/20070411000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElectrolyze%5D) 
-
-##### Colorless (24)
-
-11 [Mountain](https://web.archive.org/web/20070411000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 9 [Island](https://web.archive.org/web/20070411000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 4 [Shivan Reef](https://web.archive.org/web/20070411000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShivan%5D+%5BReef%5D) 
-
-60 Cards 
-
-##### 1 (4)
-
-4 [Shock](https://web.archive.org/web/20070411000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShock%5D) 
-
-##### 3 (13)
-
-2 [Char](https://web.archive.org/web/20070411000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChar%5D) 4 [Compulsive Research](https://web.archive.org/web/20070411000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCompulsive%5D+%5BResearch%5D) 4 [Electrolyze](https://web.archive.org/web/20070411000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElectrolyze%5D) 3 [Hammer of Bogardan](https://web.archive.org/web/20070411000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHammer%5D+%5Bof%5D+%5BBogardan%5D) 
-
-##### 4 (5)
-
-3 [Careful Consideration](https://web.archive.org/web/20070411000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCareful%5D+%5BConsideration%5D) 2 [Sulfurous Blast](https://web.archive.org/web/20070411000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSulfurous%5D+%5BBlast%5D) 
-
-##### 5 (5)
-
-4 [Spellweaver Volute](https://web.archive.org/web/20070411000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpellweaver%5D+%5BVolute%5D) 1 [Petals of Insight](https://web.archive.org/web/20070411000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPetals%5D+%5Bof%5D+%5BInsight%5D) 
-
-##### 6 (3)
-
-2 [Niv-Mizzet, the Firemind](https://web.archive.org/web/20070411000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNiv-Mizzet,%5D+%5Bthe%5D+%5BFiremind%5D) 1 [Opportunity](https://web.archive.org/web/20070411000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOpportunity%5D) 
-
-##### 7 (1)
-
-1 [Inferno](https://web.archive.org/web/20070411000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInferno%5D) 
-
-##### 8 (1)
-
-1 [Beacon of Tomorrows](https://web.archive.org/web/20070411000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBeacon%5D+%5Bof%5D+%5BTomorrows%5D) 
-
-##### 9 (4)
-
-4 [Searing Wind](https://web.archive.org/web/20070411000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSearing%5D+%5BWind%5D) 
-
-36 Cards 
-
-##### Common (21)
-
-11 [Mountain](https://web.archive.org/web/20070411000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 9 [Island](https://web.archive.org/web/20070411000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 1 [Petals of Insight](https://web.archive.org/web/20070411000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPetals%5D+%5Bof%5D+%5BInsight%5D) 
-
-##### Uncommon (10)
-
-3 [Careful Consideration](https://web.archive.org/web/20070411000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCareful%5D+%5BConsideration%5D) 1 [Opportunity](https://web.archive.org/web/20070411000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOpportunity%5D) 4 [Shock](https://web.archive.org/web/20070411000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShock%5D) 2 [Sulfurous Blast](https://web.archive.org/web/20070411000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSulfurous%5D+%5BBlast%5D) 
-
-##### Rare (27)
-
-4 [Shivan Reef](https://web.archive.org/web/20070411000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShivan%5D+%5BReef%5D) 2 [Niv-Mizzet, the Firemind](https://web.archive.org/web/20070411000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNiv-Mizzet,%5D+%5Bthe%5D+%5BFiremind%5D) 4 [Spellweaver Volute](https://web.archive.org/web/20070411000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpellweaver%5D+%5BVolute%5D) 1 [Beacon of Tomorrows](https://web.archive.org/web/20070411000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBeacon%5D+%5Bof%5D+%5BTomorrows%5D) 4 [Compulsive Research](https://web.archive.org/web/20070411000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCompulsive%5D+%5BResearch%5D) 4 [Electrolyze](https://web.archive.org/web/20070411000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElectrolyze%5D) 3 [Hammer of Bogardan](https://web.archive.org/web/20070411000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHammer%5D+%5Bof%5D+%5BBogardan%5D) 1 [Inferno](https://web.archive.org/web/20070411000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInferno%5D) 4 [Searing Wind](https://web.archive.org/web/20070411000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSearing%5D+%5BWind%5D) 
-
-##### Mythic (2)
-
-2 [Char](https://web.archive.org/web/20070411000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChar%5D) 
-
-60 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-
-[Deal Another Hand](https://web.archive.org/web/20070411000000/https://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Careful+Consideration)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Niv-Mizzet%2C+the+Firemind)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Shock)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Searing+Wind)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Inferno)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Shock)
-
-a:17:{i:0;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"11";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Mountain";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"9";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Island";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Shivan Reef";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:24:"Niv-Mizzet, the Firemind";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Spellweaver Volute";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Beacon of Tomorrows";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:21:"Careful Consideration";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:4:"Char";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Compulsive Research";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Electrolyze";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Hammer of Bogardan";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:7:"Inferno";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Opportunity";s:22:"field\_card\_image\_front";a:0:{}}}i:13;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Petals of Insight";s:22:"field\_card\_image\_front";a:0:{}}}i:14;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Searing Wind";s:22:"field\_card\_image\_front";a:0:{}}}i:15;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:5:"Shock";s:22:"field\_card\_image\_front";a:0:{}}}i:16;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Sulfurous Blast";s:22:"field\_card\_image\_front";a:0:{}}}} 
+<section class="archive-deck" data-deck id="ur_draw-burn">
+<h2>UR Draw-Burn</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (2)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNiv-Mizzet,%5D+%5Bthe%5D+%5BFiremind%5D">Niv-Mizzet, the Firemind</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (9)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBeacon%5D+%5Bof%5D+%5BTomorrows%5D">Beacon of Tomorrows</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCompulsive%5D+%5BResearch%5D">Compulsive Research</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHammer%5D+%5Bof%5D+%5BBogardan%5D">Hammer of Bogardan</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPetals%5D+%5Bof%5D+%5BInsight%5D">Petals of Insight</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (21)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCareful%5D+%5BConsideration%5D">Careful Consideration</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChar%5D">Char</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElectrolyze%5D">Electrolyze</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInferno%5D">Inferno</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOpportunity%5D">Opportunity</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSearing%5D+%5BWind%5D">Searing Wind</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShock%5D">Shock</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSulfurous%5D+%5BBlast%5D">Sulfurous Blast</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpellweaver%5D+%5BVolute%5D">Spellweaver Volute</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (24)</h4>
+<ul>
+<li data-quantity="11"><span class="archive-deck-quantity">11</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D">Mountain</a></li>
+<li data-quantity="9"><span class="archive-deck-quantity">9</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D">Island</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShivan%5D+%5BReef%5D">Shivan Reef</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 Another high-cost instant that I wanted to use with Spellweaver Volute is [Hunting Pack](https://web.archive.org/web/20070411000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hunting+Pack). Since you actually get to *play* the copied instants, you can use Spellweaver Volute to help you up your storm count. With the tokens from [Pulse of the Tangle](https://web.archive.org/web/20070411000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pulse+of+the+Tangle) and [Hunting Pack](https://web.archive.org/web/20070411000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hunting+Pack), it shouldn't take much more than a timely [Decree of Savagery](https://web.archive.org/web/20070411000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Decree+of+Savagery) to end things. [Mental Note](https://web.archive.org/web/20070411000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mental+Note) and [Fact or Fiction](https://web.archive.org/web/20070411000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fact+or+Fiction) fill up your graveyard with goodies, while [Life from the Loam](https://web.archive.org/web/20070411000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Life+from+the+Loam) and the Pulse ensure that you will always be able to play a sorcery.
 
  
 
-#### UG Hunting Pack
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (4)
-
-4 [Sakura-Tribe Elder](https://web.archive.org/web/20070411000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSakura-Tribe%5D+%5BElder%5D) 
-
-##### Sorcery (8)
-
-4 [Life from the Loam](https://web.archive.org/web/20070411000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLife%5D+%5Bfrom%5D+%5Bthe%5D+%5BLoam%5D) 4 [Pulse of the Tangle](https://web.archive.org/web/20070411000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPulse%5D+%5Bof%5D+%5Bthe%5D+%5BTangle%5D) 
-
-##### Instant (22)
-
-2 [Decree of Savagery](https://web.archive.org/web/20070411000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDecree%5D+%5Bof%5D+%5BSavagery%5D) 4 [Fact or Fiction](https://web.archive.org/web/20070411000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFact%5D+%5Bor%5D+%5BFiction%5D) 4 [Harrow](https://web.archive.org/web/20070411000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHarrow%5D) 4 [Hunting Pack](https://web.archive.org/web/20070411000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHunting%5D+%5BPack%5D) 4 [Mental Note](https://web.archive.org/web/20070411000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMental%5D+%5BNote%5D) 4 [Opt](https://web.archive.org/web/20070411000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOpt%5D) 
-
-##### Enchantment (4)
-
-4 [Spellweaver Volute](https://web.archive.org/web/20070411000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpellweaver%5D+%5BVolute%5D) 
-
-##### Land (22)
-
-9 [Forest](https://web.archive.org/web/20070411000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 7 [Island](https://web.archive.org/web/20070411000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 3 [Lonely Sandbar](https://web.archive.org/web/20070411000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLonely%5D+%5BSandbar%5D) 3 [Tranquil Thicket](https://web.archive.org/web/20070411000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTranquil%5D+%5BThicket%5D) 
-
-60 Cards 
-
-##### Blue (16)
-
-4 [Spellweaver Volute](https://web.archive.org/web/20070411000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpellweaver%5D+%5BVolute%5D) 4 [Fact or Fiction](https://web.archive.org/web/20070411000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFact%5D+%5Bor%5D+%5BFiction%5D) 4 [Mental Note](https://web.archive.org/web/20070411000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMental%5D+%5BNote%5D) 4 [Opt](https://web.archive.org/web/20070411000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOpt%5D) 
-
-##### Green (22)
-
-4 [Sakura-Tribe Elder](https://web.archive.org/web/20070411000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSakura-Tribe%5D+%5BElder%5D) 2 [Decree of Savagery](https://web.archive.org/web/20070411000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDecree%5D+%5Bof%5D+%5BSavagery%5D) 4 [Harrow](https://web.archive.org/web/20070411000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHarrow%5D) 4 [Hunting Pack](https://web.archive.org/web/20070411000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHunting%5D+%5BPack%5D) 4 [Life from the Loam](https://web.archive.org/web/20070411000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLife%5D+%5Bfrom%5D+%5Bthe%5D+%5BLoam%5D) 4 [Pulse of the Tangle](https://web.archive.org/web/20070411000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPulse%5D+%5Bof%5D+%5Bthe%5D+%5BTangle%5D) 
-
-##### Colorless (22)
-
-9 [Forest](https://web.archive.org/web/20070411000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 7 [Island](https://web.archive.org/web/20070411000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 3 [Lonely Sandbar](https://web.archive.org/web/20070411000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLonely%5D+%5BSandbar%5D) 3 [Tranquil Thicket](https://web.archive.org/web/20070411000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTranquil%5D+%5BThicket%5D) 
-
-60 Cards 
-
-##### 1 (8)
-
-4 [Mental Note](https://web.archive.org/web/20070411000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMental%5D+%5BNote%5D) 4 [Opt](https://web.archive.org/web/20070411000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOpt%5D) 
-
-##### 2 (8)
-
-4 [Sakura-Tribe Elder](https://web.archive.org/web/20070411000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSakura-Tribe%5D+%5BElder%5D) 4 [Life from the Loam](https://web.archive.org/web/20070411000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLife%5D+%5Bfrom%5D+%5Bthe%5D+%5BLoam%5D) 
-
-##### 3 (8)
-
-4 [Harrow](https://web.archive.org/web/20070411000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHarrow%5D) 4 [Pulse of the Tangle](https://web.archive.org/web/20070411000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPulse%5D+%5Bof%5D+%5Bthe%5D+%5BTangle%5D) 
-
-##### 4 (4)
-
-4 [Fact or Fiction](https://web.archive.org/web/20070411000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFact%5D+%5Bor%5D+%5BFiction%5D) 
-
-##### 5 (4)
-
-4 [Spellweaver Volute](https://web.archive.org/web/20070411000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpellweaver%5D+%5BVolute%5D) 
-
-##### 7 (4)
-
-4 [Hunting Pack](https://web.archive.org/web/20070411000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHunting%5D+%5BPack%5D) 
-
-##### 9 (2)
-
-2 [Decree of Savagery](https://web.archive.org/web/20070411000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDecree%5D+%5Bof%5D+%5BSavagery%5D) 
-
-38 Cards 
-
-##### Common (31)
-
-9 [Forest](https://web.archive.org/web/20070411000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 7 [Island](https://web.archive.org/web/20070411000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 3 [Tranquil Thicket](https://web.archive.org/web/20070411000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTranquil%5D+%5BThicket%5D) 4 [Sakura-Tribe Elder](https://web.archive.org/web/20070411000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSakura-Tribe%5D+%5BElder%5D) 4 [Harrow](https://web.archive.org/web/20070411000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHarrow%5D) 4 [Mental Note](https://web.archive.org/web/20070411000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMental%5D+%5BNote%5D) 
-
-##### Uncommon (15)
-
-3 [Lonely Sandbar](https://web.archive.org/web/20070411000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLonely%5D+%5BSandbar%5D) 4 [Fact or Fiction](https://web.archive.org/web/20070411000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFact%5D+%5Bor%5D+%5BFiction%5D) 4 [Hunting Pack](https://web.archive.org/web/20070411000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHunting%5D+%5BPack%5D) 4 [Opt](https://web.archive.org/web/20070411000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOpt%5D) 
-
-##### Rare (14)
-
-4 [Spellweaver Volute](https://web.archive.org/web/20070411000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpellweaver%5D+%5BVolute%5D) 2 [Decree of Savagery](https://web.archive.org/web/20070411000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDecree%5D+%5Bof%5D+%5BSavagery%5D) 4 [Life from the Loam](https://web.archive.org/web/20070411000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLife%5D+%5Bfrom%5D+%5Bthe%5D+%5BLoam%5D) 4 [Pulse of the Tangle](https://web.archive.org/web/20070411000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPulse%5D+%5Bof%5D+%5Bthe%5D+%5BTangle%5D) 
-
-60 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-
-[Deal Another Hand](https://web.archive.org/web/20070411000000/https://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Opt)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Fact+or+Fiction)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Fact+or+Fiction)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Life+from+the+Loam)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Decree+of+Savagery)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-
-a:14:{i:0;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"9";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Forest";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"7";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Island";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Lonely Sandbar";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Tranquil Thicket";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Sakura-Tribe Elder";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Spellweaver Volute";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Decree of Savagery";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Fact or Fiction";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Harrow";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Hunting Pack";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Life from the Loam";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Mental Note";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:3:"Opt";s:22:"field\_card\_image\_front";a:0:{}}}i:13;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Pulse of the Tangle";s:22:"field\_card\_image\_front";a:0:{}}}} 
+<section class="archive-deck" data-deck id="ug_hunting_pack">
+<h2>UG Hunting Pack</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSakura-Tribe%5D+%5BElder%5D">Sakura-Tribe Elder</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (8)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLife%5D+%5Bfrom%5D+%5Bthe%5D+%5BLoam%5D">Life from the Loam</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPulse%5D+%5Bof%5D+%5Bthe%5D+%5BTangle%5D">Pulse of the Tangle</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (22)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDecree%5D+%5Bof%5D+%5BSavagery%5D">Decree of Savagery</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFact%5D+%5Bor%5D+%5BFiction%5D">Fact or Fiction</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHarrow%5D">Harrow</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHunting%5D+%5BPack%5D">Hunting Pack</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMental%5D+%5BNote%5D">Mental Note</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOpt%5D">Opt</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpellweaver%5D+%5BVolute%5D">Spellweaver Volute</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (22)</h4>
+<ul>
+<li data-quantity="9"><span class="archive-deck-quantity">9</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D">Forest</a></li>
+<li data-quantity="7"><span class="archive-deck-quantity">7</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D">Island</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLonely%5D+%5BSandbar%5D">Lonely Sandbar</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTranquil%5D+%5BThicket%5D">Tranquil Thicket</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 Until next time, have fun enchanting your instants!
 

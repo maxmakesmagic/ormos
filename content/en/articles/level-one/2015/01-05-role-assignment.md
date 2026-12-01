@@ -101,115 +101,76 @@ Looking at things from the opposite perspective, the question is also closely ti
 
 Let's take a look at the Temur deck that Jeremy Frye played to the Top 8 of [Grand Prix San Antonio](/en/articles/event-coverage/undated/grand-prix-san-antonio-2014-coverage-events).
 
-#### Jeremy Frye's Temur—Top 8, Grand Prix San Antonio
-
-##### 
-
-[![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)](https://web.archive.org/web/20150105000000/http://magic.wizards.com/en/decklist/deck-list-f0f247f5c9dad33449ab1e8dd5c6d784?n=Jeremy%20Frye%27s%20Temur%E2%80%94Top%208%2C%20Grand%20Prix%20San%20Antonio)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (25)
-
-3 [Rattleclaw Mystic](https://web.archive.org/web/20150105000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRattleclaw%5D+%5BMystic%5D) 4 [Sylvan Caryatid](https://web.archive.org/web/20150105000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSylvan%5D+%5BCaryatid%5D) 4 [Courser of Kruphix](https://web.archive.org/web/20150105000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCourser%5D+%5Bof%5D+%5BKruphix%5D) 4 [Savage Knuckleblade](https://web.archive.org/web/20150105000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSavage%5D+%5BKnuckleblade%5D) 3 [Polukranos, World Eater](https://web.archive.org/web/20150105000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPolukranos,%5D+%5BWorld%5D+%5BEater%5D) 2 [Ashcloud Phoenix](https://web.archive.org/web/20150105000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAshcloud%5D+%5BPhoenix%5D) 1 [Surrak Dragonclaw](https://web.archive.org/web/20150105000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSurrak%5D+%5BDragonclaw%5D) 4 [Stormbreath Dragon](https://web.archive.org/web/20150105000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStormbreath%5D+%5BDragon%5D) 
-
-##### Sorcery (3)
-
-3 [Crater's Claws](https://web.archive.org/web/20150105000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrater%5D+%5BClaws%5D) 
-
-##### Instant (7)
-
-3 [Lightning Strike](https://web.archive.org/web/20150105000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLightning%5D+%5BStrike%5D) 1 [Temur Charm](https://web.archive.org/web/20150105000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTemur%5D+%5BCharm%5D) 3 [Stubborn Denial](https://web.archive.org/web/20150105000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStubborn%5D+%5BDenial%5D) 
-
-##### Enchantment (1)
-
-1 [Temur Ascendancy](https://web.archive.org/web/20150105000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTemur%5D+%5BAscendancy%5D) 
-
-##### Land (24)
-
-4 [Frontier Bivouac](https://web.archive.org/web/20150105000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFrontier%5D+%5BBivouac%5D) 2 [Temple of Abandon](https://web.archive.org/web/20150105000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTemple%5D+%5Bof%5D+%5BAbandon%5D) 2 [Temple of Mystery](https://web.archive.org/web/20150105000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTemple%5D+%5Bof%5D+%5BMystery%5D) 4 [Wooded Foothills](https://web.archive.org/web/20150105000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWooded%5D+%5BFoothills%5D) 3 [Forest](https://web.archive.org/web/20150105000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 3 [Mountain](https://web.archive.org/web/20150105000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 4 [Yavimaya Coast](https://web.archive.org/web/20150105000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BYavimaya%5D+%5BCoast%5D) 2 [Shivan Reef](https://web.archive.org/web/20150105000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShivan%5D+%5BReef%5D) 
-
-60 Cards 
-
-##### Sideboard (15)
-
-1 [Stubborn Denial](https://web.archive.org/web/20150105000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStubborn%5D+%5BDenial%5D) 2 [Destructive Revelry](https://web.archive.org/web/20150105000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDestructive%5D+%5BRevelry%5D) 2 [Magma Spray](https://web.archive.org/web/20150105000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMagma%5D+%5BSpray%5D) 4 [Anger of the Gods](https://web.archive.org/web/20150105000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAnger%5D+%5Bof%5D+%5Bthe%5D+%5BGods%5D) 1 [Chandra, Pyromaster](https://web.archive.org/web/20150105000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChandra,%5D+%5BPyromaster%5D) 3 [Disdainful Stroke](https://web.archive.org/web/20150105000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDisdainful%5D+%5BStroke%5D) 2 [Savage Punch](https://web.archive.org/web/20150105000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSavage%5D+%5BPunch%5D) 
-
-##### Blue (7)
-
-4 [Stubborn Denial](https://web.archive.org/web/20150105000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStubborn%5D+%5BDenial%5D) 3 [Disdainful Stroke](https://web.archive.org/web/20150105000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDisdainful%5D+%5BStroke%5D) 
-
-##### Red (19)
-
-3 [Lightning Strike](https://web.archive.org/web/20150105000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLightning%5D+%5BStrike%5D) 3 [Crater's Claws](https://web.archive.org/web/20150105000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrater%5D+%5BClaws%5D) 2 [Ashcloud Phoenix](https://web.archive.org/web/20150105000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAshcloud%5D+%5BPhoenix%5D) 4 [Stormbreath Dragon](https://web.archive.org/web/20150105000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStormbreath%5D+%5BDragon%5D) 2 [Magma Spray](https://web.archive.org/web/20150105000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMagma%5D+%5BSpray%5D) 4 [Anger of the Gods](https://web.archive.org/web/20150105000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAnger%5D+%5Bof%5D+%5Bthe%5D+%5BGods%5D) 1 [Chandra, Pyromaster](https://web.archive.org/web/20150105000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChandra,%5D+%5BPyromaster%5D) 
-
-##### Green (16)
-
-3 [Rattleclaw Mystic](https://web.archive.org/web/20150105000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRattleclaw%5D+%5BMystic%5D) 4 [Sylvan Caryatid](https://web.archive.org/web/20150105000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSylvan%5D+%5BCaryatid%5D) 4 [Courser of Kruphix](https://web.archive.org/web/20150105000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCourser%5D+%5Bof%5D+%5BKruphix%5D) 3 [Polukranos, World Eater](https://web.archive.org/web/20150105000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPolukranos,%5D+%5BWorld%5D+%5BEater%5D) 2 [Savage Punch](https://web.archive.org/web/20150105000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSavage%5D+%5BPunch%5D) 
-
-##### Multi colored (9)
-
-1 [Temur Charm](https://web.archive.org/web/20150105000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTemur%5D+%5BCharm%5D) 1 [Temur Ascendancy](https://web.archive.org/web/20150105000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTemur%5D+%5BAscendancy%5D) 4 [Savage Knuckleblade](https://web.archive.org/web/20150105000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSavage%5D+%5BKnuckleblade%5D) 1 [Surrak Dragonclaw](https://web.archive.org/web/20150105000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSurrak%5D+%5BDragonclaw%5D) 2 [Destructive Revelry](https://web.archive.org/web/20150105000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDestructive%5D+%5BRevelry%5D) 
-
-##### Colorless (24)
-
-4 [Frontier Bivouac](https://web.archive.org/web/20150105000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFrontier%5D+%5BBivouac%5D) 2 [Temple of Abandon](https://web.archive.org/web/20150105000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTemple%5D+%5Bof%5D+%5BAbandon%5D) 2 [Temple of Mystery](https://web.archive.org/web/20150105000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTemple%5D+%5Bof%5D+%5BMystery%5D) 4 [Wooded Foothills](https://web.archive.org/web/20150105000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWooded%5D+%5BFoothills%5D) 3 [Forest](https://web.archive.org/web/20150105000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 3 [Mountain](https://web.archive.org/web/20150105000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 4 [Yavimaya Coast](https://web.archive.org/web/20150105000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BYavimaya%5D+%5BCoast%5D) 2 [Shivan Reef](https://web.archive.org/web/20150105000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShivan%5D+%5BReef%5D) 
-
-75 Cards 
-
-##### 1 (9)
-
-3 [Crater's Claws](https://web.archive.org/web/20150105000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrater%5D+%5BClaws%5D) 4 [Stubborn Denial](https://web.archive.org/web/20150105000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStubborn%5D+%5BDenial%5D) 2 [Magma Spray](https://web.archive.org/web/20150105000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMagma%5D+%5BSpray%5D) 
-
-##### 2 (17)
-
-3 [Lightning Strike](https://web.archive.org/web/20150105000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLightning%5D+%5BStrike%5D) 3 [Rattleclaw Mystic](https://web.archive.org/web/20150105000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRattleclaw%5D+%5BMystic%5D) 4 [Sylvan Caryatid](https://web.archive.org/web/20150105000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSylvan%5D+%5BCaryatid%5D) 2 [Destructive Revelry](https://web.archive.org/web/20150105000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDestructive%5D+%5BRevelry%5D) 3 [Disdainful Stroke](https://web.archive.org/web/20150105000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDisdainful%5D+%5BStroke%5D) 2 [Savage Punch](https://web.archive.org/web/20150105000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSavage%5D+%5BPunch%5D) 
-
-##### 3 (14)
-
-1 [Temur Charm](https://web.archive.org/web/20150105000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTemur%5D+%5BCharm%5D) 1 [Temur Ascendancy](https://web.archive.org/web/20150105000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTemur%5D+%5BAscendancy%5D) 4 [Courser of Kruphix](https://web.archive.org/web/20150105000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCourser%5D+%5Bof%5D+%5BKruphix%5D) 4 [Savage Knuckleblade](https://web.archive.org/web/20150105000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSavage%5D+%5BKnuckleblade%5D) 4 [Anger of the Gods](https://web.archive.org/web/20150105000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAnger%5D+%5Bof%5D+%5Bthe%5D+%5BGods%5D) 
-
-##### 4 (6)
-
-3 [Polukranos, World Eater](https://web.archive.org/web/20150105000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPolukranos,%5D+%5BWorld%5D+%5BEater%5D) 2 [Ashcloud Phoenix](https://web.archive.org/web/20150105000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAshcloud%5D+%5BPhoenix%5D) 1 [Chandra, Pyromaster](https://web.archive.org/web/20150105000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChandra,%5D+%5BPyromaster%5D) 
-
-##### 5 (5)
-
-1 [Surrak Dragonclaw](https://web.archive.org/web/20150105000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSurrak%5D+%5BDragonclaw%5D) 4 [Stormbreath Dragon](https://web.archive.org/web/20150105000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStormbreath%5D+%5BDragon%5D) 
-
-51 Cards 
-
-##### Common (16)
-
-3 [Forest](https://web.archive.org/web/20150105000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 3 [Mountain](https://web.archive.org/web/20150105000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 3 [Lightning Strike](https://web.archive.org/web/20150105000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLightning%5D+%5BStrike%5D) 2 [Magma Spray](https://web.archive.org/web/20150105000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMagma%5D+%5BSpray%5D) 3 [Disdainful Stroke](https://web.archive.org/web/20150105000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDisdainful%5D+%5BStroke%5D) 2 [Savage Punch](https://web.archive.org/web/20150105000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSavage%5D+%5BPunch%5D) 
-
-##### Uncommon (11)
-
-4 [Frontier Bivouac](https://web.archive.org/web/20150105000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFrontier%5D+%5BBivouac%5D) 1 [Temur Charm](https://web.archive.org/web/20150105000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTemur%5D+%5BCharm%5D) 4 [Stubborn Denial](https://web.archive.org/web/20150105000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStubborn%5D+%5BDenial%5D) 2 [Destructive Revelry](https://web.archive.org/web/20150105000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDestructive%5D+%5BRevelry%5D) 
-
-##### Rare (37)
-
-2 [Temple of Abandon](https://web.archive.org/web/20150105000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTemple%5D+%5Bof%5D+%5BAbandon%5D) 2 [Temple of Mystery](https://web.archive.org/web/20150105000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTemple%5D+%5Bof%5D+%5BMystery%5D) 4 [Wooded Foothills](https://web.archive.org/web/20150105000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWooded%5D+%5BFoothills%5D) 4 [Yavimaya Coast](https://web.archive.org/web/20150105000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BYavimaya%5D+%5BCoast%5D) 2 [Shivan Reef](https://web.archive.org/web/20150105000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShivan%5D+%5BReef%5D) 3 [Crater's Claws](https://web.archive.org/web/20150105000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrater%5D+%5BClaws%5D) 1 [Temur Ascendancy](https://web.archive.org/web/20150105000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTemur%5D+%5BAscendancy%5D) 3 [Rattleclaw Mystic](https://web.archive.org/web/20150105000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRattleclaw%5D+%5BMystic%5D) 4 [Sylvan Caryatid](https://web.archive.org/web/20150105000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSylvan%5D+%5BCaryatid%5D) 4 [Courser of Kruphix](https://web.archive.org/web/20150105000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCourser%5D+%5Bof%5D+%5BKruphix%5D) 4 [Savage Knuckleblade](https://web.archive.org/web/20150105000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSavage%5D+%5BKnuckleblade%5D) 4 [Anger of the Gods](https://web.archive.org/web/20150105000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAnger%5D+%5Bof%5D+%5Bthe%5D+%5BGods%5D) 
-
-##### Mythic (11)
-
-3 [Polukranos, World Eater](https://web.archive.org/web/20150105000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPolukranos,%5D+%5BWorld%5D+%5BEater%5D) 2 [Ashcloud Phoenix](https://web.archive.org/web/20150105000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAshcloud%5D+%5BPhoenix%5D) 1 [Surrak Dragonclaw](https://web.archive.org/web/20150105000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSurrak%5D+%5BDragonclaw%5D) 4 [Stormbreath Dragon](https://web.archive.org/web/20150105000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStormbreath%5D+%5BDragon%5D) 1 [Chandra, Pyromaster](https://web.archive.org/web/20150105000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChandra,%5D+%5BPyromaster%5D) 
-
-75 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Frontier+Bivouac)
-
-[Deal Another Hand](https://web.archive.org/web/20150105000000/http://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Sylvan+Caryatid)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Savage+Knuckleblade)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Savage+Knuckleblade)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Polukranos%2C+World+Eater)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Stubborn+Denial)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Yavimaya+Coast)
+<section class="archive-deck" data-deck id="jeremy_fryes_temurtop__grand_prix_san_antonio">
+<h2>Jeremy Frye's Temur—Top 8, Grand Prix San Antonio</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (25)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRattleclaw%5D+%5BMystic%5D">Rattleclaw Mystic</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSylvan%5D+%5BCaryatid%5D">Sylvan Caryatid</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCourser%5D+%5Bof%5D+%5BKruphix%5D">Courser of Kruphix</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSavage%5D+%5BKnuckleblade%5D">Savage Knuckleblade</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPolukranos,%5D+%5BWorld%5D+%5BEater%5D">Polukranos, World Eater</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAshcloud%5D+%5BPhoenix%5D">Ashcloud Phoenix</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSurrak%5D+%5BDragonclaw%5D">Surrak Dragonclaw</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStormbreath%5D+%5BDragon%5D">Stormbreath Dragon</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (3)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrater%5D+%5BClaws%5D">Crater's Claws</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (7)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLightning%5D+%5BStrike%5D">Lightning Strike</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTemur%5D+%5BCharm%5D">Temur Charm</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStubborn%5D+%5BDenial%5D">Stubborn Denial</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (1)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTemur%5D+%5BAscendancy%5D">Temur Ascendancy</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (24)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFrontier%5D+%5BBivouac%5D">Frontier Bivouac</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTemple%5D+%5Bof%5D+%5BAbandon%5D">Temple of Abandon</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTemple%5D+%5Bof%5D+%5BMystery%5D">Temple of Mystery</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWooded%5D+%5BFoothills%5D">Wooded Foothills</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D">Forest</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D">Mountain</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BYavimaya%5D+%5BCoast%5D">Yavimaya Coast</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShivan%5D+%5BReef%5D">Shivan Reef</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (15)</h3>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStubborn%5D+%5BDenial%5D">Stubborn Denial</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDestructive%5D+%5BRevelry%5D">Destructive Revelry</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMagma%5D+%5BSpray%5D">Magma Spray</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAnger%5D+%5Bof%5D+%5Bthe%5D+%5BGods%5D">Anger of the Gods</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChandra,%5D+%5BPyromaster%5D">Chandra, Pyromaster</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDisdainful%5D+%5BStroke%5D">Disdainful Stroke</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSavage%5D+%5BPunch%5D">Savage Punch</a></li>
+</ul>
+</div>
+</div>
+</div>
+</section>
 
 This deck uses the early turns to develop its mana via [Sylvan Caryatid](https://web.archive.org/web/20150105000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sylvan+Caryatid) or [Rattleclaw Mystic](https://web.archive.org/web/20150105000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rattleclaw+Mystic), and then begins to deploy single creatures capable of unloading lots of damage very quickly.
 

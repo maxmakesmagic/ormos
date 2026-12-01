@@ -127,177 +127,95 @@ How each of make choices during our games is open to a lot of discussion. What's
 
 It takes a bigger player to choose decks that can allow either one to win. The *Duel Decks* series, two Intro Decks, two Sealed decks, or any other myriad of ways to level the playing field is in your, *and* your friend's, best interests. One of those myriad of ways is to build your own themed decks custom tailored to share among friends.
 
-#### In the Black
-
-##### 
-
-[![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)](https://web.archive.org/web/20110718000000/http://magic.wizards.com/en/decklist/deck-list-ddda6840ca3fd49055861120b7ecda3b.txt?n=In%20the%20Black)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (24)
-
-4 [Bog Imp](https://web.archive.org/web/20110718000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Bog%2BImp) 4 [Festering Goblin](https://web.archive.org/web/20110718000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Festering%2BGoblin) 4 [Gravedigger](https://web.archive.org/web/20110718000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Gravedigger) 4 [Highway Robber](https://web.archive.org/web/20110718000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Highway%2BRobber) 4 [Hollow Dogs](https://web.archive.org/web/20110718000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Hollow%2BDogs) 4 [Looming Shade](https://web.archive.org/web/20110718000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Looming%2BShade) 
-
-##### Sorcery (7)
-
-3 [Consume Spirit](https://web.archive.org/web/20110718000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Consume%2BSpirit) 4 [Raise Dead](https://web.archive.org/web/20110718000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Raise%2BDead) 
-
-##### Instant (4)
-
-4 [Dark Banishing](https://web.archive.org/web/20110718000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Dark%2BBanishing) 
-
-##### Land (25)
-
-25 [Swamp](https://web.archive.org/web/20110718000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Swamp) 
-
-60 Cards 
-
-##### Black (35)
-
-4 [Bog Imp](https://web.archive.org/web/20110718000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Bog%2BImp) 4 [Festering Goblin](https://web.archive.org/web/20110718000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Festering%2BGoblin) 4 [Gravedigger](https://web.archive.org/web/20110718000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Gravedigger) 4 [Highway Robber](https://web.archive.org/web/20110718000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Highway%2BRobber) 4 [Hollow Dogs](https://web.archive.org/web/20110718000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Hollow%2BDogs) 4 [Looming Shade](https://web.archive.org/web/20110718000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Looming%2BShade) 3 [Consume Spirit](https://web.archive.org/web/20110718000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Consume%2BSpirit) 4 [Dark Banishing](https://web.archive.org/web/20110718000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Dark%2BBanishing) 4 [Raise Dead](https://web.archive.org/web/20110718000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Raise%2BDead) 
-
-##### Colorless (25)
-
-25 [Swamp](https://web.archive.org/web/20110718000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Swamp) 
-
-60 Cards 
-
-##### 1 (8)
-
-4 [Festering Goblin](https://web.archive.org/web/20110718000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Festering%2BGoblin) 4 [Raise Dead](https://web.archive.org/web/20110718000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Raise%2BDead) 
-
-##### 2 (7)
-
-4 [Bog Imp](https://web.archive.org/web/20110718000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Bog%2BImp) 3 [Consume Spirit](https://web.archive.org/web/20110718000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Consume%2BSpirit) 
-
-##### 3 (8)
-
-4 [Looming Shade](https://web.archive.org/web/20110718000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Looming%2BShade) 4 [Dark Banishing](https://web.archive.org/web/20110718000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Dark%2BBanishing) 
-
-##### 4 (8)
-
-4 [Gravedigger](https://web.archive.org/web/20110718000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Gravedigger) 4 [Highway Robber](https://web.archive.org/web/20110718000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Highway%2BRobber) 
-
-##### 5 (4)
-
-4 [Hollow Dogs](https://web.archive.org/web/20110718000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Hollow%2BDogs) 
-
-35 Cards 
-
-##### Common (53)
-
-25 [Swamp](https://web.archive.org/web/20110718000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Swamp) 4 [Bog Imp](https://web.archive.org/web/20110718000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Bog%2BImp) 4 [Festering Goblin](https://web.archive.org/web/20110718000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Festering%2BGoblin) 4 [Highway Robber](https://web.archive.org/web/20110718000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Highway%2BRobber) 4 [Hollow Dogs](https://web.archive.org/web/20110718000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Hollow%2BDogs) 4 [Looming Shade](https://web.archive.org/web/20110718000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Looming%2BShade) 4 [Dark Banishing](https://web.archive.org/web/20110718000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Dark%2BBanishing) 4 [Raise Dead](https://web.archive.org/web/20110718000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Raise%2BDead) 
-
-##### Uncommon (7)
-
-4 [Gravedigger](https://web.archive.org/web/20110718000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Gravedigger) 3 [Consume Spirit](https://web.archive.org/web/20110718000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Consume%2BSpirit) 
-
-60 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp) 
-
-[Deal Another Hand](https://web.archive.org/web/20110718000000/http://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Hollow+Dogs)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Bog+Imp)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Bog+Imp)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Festering+Goblin)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Hollow+Dogs)
+<section class="archive-deck" data-deck id="in_the_black">
+<h2>In the Black</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (24)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Bog%2BImp">Bog Imp</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Festering%2BGoblin">Festering Goblin</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Gravedigger">Gravedigger</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Highway%2BRobber">Highway Robber</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Hollow%2BDogs">Hollow Dogs</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Looming%2BShade">Looming Shade</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (7)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Consume%2BSpirit">Consume Spirit</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Raise%2BDead">Raise Dead</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Dark%2BBanishing">Dark Banishing</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (25)</h4>
+<ul>
+<li data-quantity="25"><span class="archive-deck-quantity">25</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Swamp">Swamp</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
   
 
 Almost two years ago, when I first [shared it](https://web.archive.org/web/20110718000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/sf/64), that deck was a little dated. It's still serviceable, and certainly plays all the same, but freshening it up couldn't hurt.
 
-#### Still in the Black
-
-##### 
-
-[![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)](https://web.archive.org/web/20110718000000/http://magic.wizards.com/en/decklist/deck-list-cae76d6d6f49aae879728c663bd1b62f.txt?n=Still%20in%20the%20Black)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (23)
-
-4 [Tormented Soul](https://web.archive.org/web/20110718000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Tormented%2BSoul) 4 [Duskhunter Bat](https://web.archive.org/web/20110718000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Duskhunter%2BBat) 4 [Gravedigger](https://web.archive.org/web/20110718000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Gravedigger) 3 [Vampire Outcasts](https://web.archive.org/web/20110718000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Vampire%2BOutcasts) 3 [Drifting Shade](https://web.archive.org/web/20110718000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Drifting%2BShade) 4 [Mortis Dogs](https://web.archive.org/web/20110718000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Mortis%2BDogs) 1 [Nightmare](https://web.archive.org/web/20110718000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Nightmare) 
-
-##### Sorcery (6)
-
-1 [Diabolic Tutor](https://web.archive.org/web/20110718000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Diabolic%2BTutor) 1 [Sorin's Vengeance](https://web.archive.org/web/20110718000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Sorin%2527s%2BVengeance) 4 [Disentomb](https://web.archive.org/web/20110718000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Disentomb) 
-
-##### Instant (6)
-
-2 [Tendrils of Corruption](https://web.archive.org/web/20110718000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Tendrils%2Bof%2BCorruption) 4 [Doom Blade](https://web.archive.org/web/20110718000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Doom%2BBlade) 
-
-##### Land (25)
-
-24 [Swamp](https://web.archive.org/web/20110718000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Swamp) 1 [Crypt of Agadeem](https://web.archive.org/web/20110718000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Crypt%2Bof%2BAgadeem) 
-
-60 Cards 
-
-##### Black (35)
-
-4 [Tormented Soul](https://web.archive.org/web/20110718000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Tormented%2BSoul) 4 [Duskhunter Bat](https://web.archive.org/web/20110718000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Duskhunter%2BBat) 4 [Gravedigger](https://web.archive.org/web/20110718000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Gravedigger) 3 [Vampire Outcasts](https://web.archive.org/web/20110718000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Vampire%2BOutcasts) 3 [Drifting Shade](https://web.archive.org/web/20110718000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Drifting%2BShade) 4 [Mortis Dogs](https://web.archive.org/web/20110718000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Mortis%2BDogs) 1 [Nightmare](https://web.archive.org/web/20110718000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Nightmare) 2 [Tendrils of Corruption](https://web.archive.org/web/20110718000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Tendrils%2Bof%2BCorruption) 1 [Diabolic Tutor](https://web.archive.org/web/20110718000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Diabolic%2BTutor) 1 [Sorin's Vengeance](https://web.archive.org/web/20110718000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Sorin%2527s%2BVengeance) 4 [Doom Blade](https://web.archive.org/web/20110718000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Doom%2BBlade) 4 [Disentomb](https://web.archive.org/web/20110718000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Disentomb) 
-
-##### Colorless (25)
-
-24 [Swamp](https://web.archive.org/web/20110718000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Swamp) 1 [Crypt of Agadeem](https://web.archive.org/web/20110718000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Crypt%2Bof%2BAgadeem) 
-
-60 Cards 
-
-##### 1 (8)
-
-4 [Tormented Soul](https://web.archive.org/web/20110718000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Tormented%2BSoul) 4 [Disentomb](https://web.archive.org/web/20110718000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Disentomb) 
-
-##### 2 (8)
-
-4 [Duskhunter Bat](https://web.archive.org/web/20110718000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Duskhunter%2BBat) 4 [Doom Blade](https://web.archive.org/web/20110718000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Doom%2BBlade) 
-
-##### 4 (17)
-
-4 [Gravedigger](https://web.archive.org/web/20110718000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Gravedigger) 3 [Vampire Outcasts](https://web.archive.org/web/20110718000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Vampire%2BOutcasts) 3 [Drifting Shade](https://web.archive.org/web/20110718000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Drifting%2BShade) 4 [Mortis Dogs](https://web.archive.org/web/20110718000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Mortis%2BDogs) 2 [Tendrils of Corruption](https://web.archive.org/web/20110718000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Tendrils%2Bof%2BCorruption) 1 [Diabolic Tutor](https://web.archive.org/web/20110718000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Diabolic%2BTutor) 
-
-##### 6 (1)
-
-1 [Nightmare](https://web.archive.org/web/20110718000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Nightmare) 
-
-##### 7 (1)
-
-1 [Sorin's Vengeance](https://web.archive.org/web/20110718000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Sorin%2527s%2BVengeance) 
-
-35 Cards 
-
-##### Common (45)
-
-24 [Swamp](https://web.archive.org/web/20110718000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Swamp) 4 [Tormented Soul](https://web.archive.org/web/20110718000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Tormented%2BSoul) 4 [Duskhunter Bat](https://web.archive.org/web/20110718000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Duskhunter%2BBat) 3 [Drifting Shade](https://web.archive.org/web/20110718000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Drifting%2BShade) 4 [Mortis Dogs](https://web.archive.org/web/20110718000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Mortis%2BDogs) 2 [Tendrils of Corruption](https://web.archive.org/web/20110718000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Tendrils%2Bof%2BCorruption) 4 [Disentomb](https://web.archive.org/web/20110718000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Disentomb) 
-
-##### Uncommon (12)
-
-4 [Gravedigger](https://web.archive.org/web/20110718000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Gravedigger) 3 [Vampire Outcasts](https://web.archive.org/web/20110718000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Vampire%2BOutcasts) 1 [Diabolic Tutor](https://web.archive.org/web/20110718000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Diabolic%2BTutor) 4 [Doom Blade](https://web.archive.org/web/20110718000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Doom%2BBlade) 
-
-##### Rare (3)
-
-1 [Crypt of Agadeem](https://web.archive.org/web/20110718000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Crypt%2Bof%2BAgadeem) 1 [Nightmare](https://web.archive.org/web/20110718000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Nightmare) 1 [Sorin's Vengeance](https://web.archive.org/web/20110718000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Sorin%2527s%2BVengeance) 
-
-60 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp) 
-
-[Deal Another Hand](https://web.archive.org/web/20110718000000/http://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Tormented+Soul)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Disentomb)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Doom+Blade)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Doom+Blade)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Doom+Blade)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
+<section class="archive-deck" data-deck id="still_in_the_black">
+<h2>Still in the Black</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (23)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Tormented%2BSoul">Tormented Soul</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Duskhunter%2BBat">Duskhunter Bat</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Gravedigger">Gravedigger</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Vampire%2BOutcasts">Vampire Outcasts</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Drifting%2BShade">Drifting Shade</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Mortis%2BDogs">Mortis Dogs</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Nightmare">Nightmare</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (6)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Diabolic%2BTutor">Diabolic Tutor</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Sorin%2527s%2BVengeance">Sorin's Vengeance</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Disentomb">Disentomb</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (6)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Tendrils%2Bof%2BCorruption">Tendrils of Corruption</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Doom%2BBlade">Doom Blade</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (25)</h4>
+<ul>
+<li data-quantity="24"><span class="archive-deck-quantity">24</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Swamp">Swamp</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Crypt%2Bof%2BAgadeem">Crypt of Agadeem</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
   
 

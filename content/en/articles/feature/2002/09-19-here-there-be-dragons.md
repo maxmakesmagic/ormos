@@ -126,105 +126,63 @@ On the offensive side of things, I have already mentioned [Firecat Blitz](https:
 
 Here is one of many ways you can go in monored:
 
-#### Red Rooster
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (13)
-
-4 [Patchwork Gnomes](https://web.archive.org/web/20020919000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPatchwork%5D+%5BGnomes%5D) 4 [Pitchstone Wall](https://web.archive.org/web/20020919000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPitchstone%5D+%5BWall%5D) 4 [Anger](https://web.archive.org/web/20020919000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAnger%5D) 1 [Shivan Dragon](https://web.archive.org/web/20020919000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShivan%5D+%5BDragon%5D) 
-
-##### Sorcery (8)
-
-4 [Browbeat](https://web.archive.org/web/20020919000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrowbeat%5D) 4 [Breaking Point](https://web.archive.org/web/20020919000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBreaking%5D+%5BPoint%5D) 
-
-##### Instant (4)
-
-4 [Shock](https://web.archive.org/web/20020919000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShock%5D) 
-
-##### Artifact (4)
-
-4 [Fire Diamond](https://web.archive.org/web/20020919000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFire%5D+%5BDiamond%5D) 
-
-##### Enchantment (3)
-
-3 [Dragon Roost](https://web.archive.org/web/20020919000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDragon%5D+%5BRoost%5D) 
-
-##### Land (24)
-
-22 [Mountain](https://web.archive.org/web/20020919000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 2 [Barbarian Ring](https://web.archive.org/web/20020919000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBarbarian%5D+%5BRing%5D) 
-
-##### Other (4)
-
-4 AEther Flash 
-
-60 Cards 
-
-##### Red (24)
-
-4 [Pitchstone Wall](https://web.archive.org/web/20020919000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPitchstone%5D+%5BWall%5D) 4 [Anger](https://web.archive.org/web/20020919000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAnger%5D) 1 [Shivan Dragon](https://web.archive.org/web/20020919000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShivan%5D+%5BDragon%5D) 4 [Shock](https://web.archive.org/web/20020919000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShock%5D) 4 [Browbeat](https://web.archive.org/web/20020919000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrowbeat%5D) 4 [Breaking Point](https://web.archive.org/web/20020919000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBreaking%5D+%5BPoint%5D) 3 [Dragon Roost](https://web.archive.org/web/20020919000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDragon%5D+%5BRoost%5D) 
-
-##### Colorless (36)
-
-22 [Mountain](https://web.archive.org/web/20020919000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 2 [Barbarian Ring](https://web.archive.org/web/20020919000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBarbarian%5D+%5BRing%5D) 4 [Patchwork Gnomes](https://web.archive.org/web/20020919000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPatchwork%5D+%5BGnomes%5D) 4 [Fire Diamond](https://web.archive.org/web/20020919000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFire%5D+%5BDiamond%5D) 4 AEther Flash 
-
-60 Cards 
-
-##### 1 (4)
-
-4 [Shock](https://web.archive.org/web/20020919000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShock%5D) 
-
-##### 2 (4)
-
-4 [Fire Diamond](https://web.archive.org/web/20020919000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFire%5D+%5BDiamond%5D) 
-
-##### 3 (16)
-
-4 [Patchwork Gnomes](https://web.archive.org/web/20020919000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPatchwork%5D+%5BGnomes%5D) 4 [Pitchstone Wall](https://web.archive.org/web/20020919000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPitchstone%5D+%5BWall%5D) 4 [Browbeat](https://web.archive.org/web/20020919000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrowbeat%5D) 4 [Breaking Point](https://web.archive.org/web/20020919000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBreaking%5D+%5BPoint%5D) 
-
-##### 4 (4)
-
-4 [Anger](https://web.archive.org/web/20020919000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAnger%5D) 
-
-##### 6 (4)
-
-1 [Shivan Dragon](https://web.archive.org/web/20020919000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShivan%5D+%5BDragon%5D) 3 [Dragon Roost](https://web.archive.org/web/20020919000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDragon%5D+%5BRoost%5D) 
-
-32 Cards 
-
-##### Common (34)
-
-22 [Mountain](https://web.archive.org/web/20020919000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 4 [Shock](https://web.archive.org/web/20020919000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShock%5D) 4 [Fire Diamond](https://web.archive.org/web/20020919000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFire%5D+%5BDiamond%5D) 4 AEther Flash 
-
-##### Uncommon (18)
-
-2 [Barbarian Ring](https://web.archive.org/web/20020919000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBarbarian%5D+%5BRing%5D) 4 [Patchwork Gnomes](https://web.archive.org/web/20020919000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPatchwork%5D+%5BGnomes%5D) 4 [Pitchstone Wall](https://web.archive.org/web/20020919000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPitchstone%5D+%5BWall%5D) 4 [Anger](https://web.archive.org/web/20020919000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAnger%5D) 4 [Browbeat](https://web.archive.org/web/20020919000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrowbeat%5D) 
-
-##### Rare (8)
-
-1 [Shivan Dragon](https://web.archive.org/web/20020919000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShivan%5D+%5BDragon%5D) 4 [Breaking Point](https://web.archive.org/web/20020919000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBreaking%5D+%5BPoint%5D) 3 [Dragon Roost](https://web.archive.org/web/20020919000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDragon%5D+%5BRoost%5D) 
-
-60 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-
-[Deal Another Hand](https://web.archive.org/web/20020919000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Dragon+Roost)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Browbeat)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Breaking+Point)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-
-a:12:{i:0;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"22";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Mountain";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Barbarian Ring";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Patchwork Gnomes";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Pitchstone Wall";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:5:"Anger";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Shivan Dragon";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:5:"Shock";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Fire Diamond";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Browbeat";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Breaking Point";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:5:"Other";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";N;s:22:"field\_card\_image\_front";N;}}i:11;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Dragon Roost";s:22:"field\_card\_image\_front";a:0:{}}}} 
+<section class="archive-deck" data-deck id="red_rooster">
+<h2>Red Rooster</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (13)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPatchwork%5D+%5BGnomes%5D">Patchwork Gnomes</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPitchstone%5D+%5BWall%5D">Pitchstone Wall</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAnger%5D">Anger</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShivan%5D+%5BDragon%5D">Shivan Dragon</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (8)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrowbeat%5D">Browbeat</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBreaking%5D+%5BPoint%5D">Breaking Point</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShock%5D">Shock</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFire%5D+%5BDiamond%5D">Fire Diamond</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (3)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDragon%5D+%5BRoost%5D">Dragon Roost</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (24)</h4>
+<ul>
+<li data-quantity="22"><span class="archive-deck-quantity">22</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D">Mountain</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBarbarian%5D+%5BRing%5D">Barbarian Ring</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Other (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=AEther+Flash">AEther Flash</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 ### GREEN DRAGONS
 
@@ -232,105 +190,55 @@ Green's best addition to Dragon Roost is its explosiveness in mana production. M
 
 Two other benefits from green exist as well. The first is that green *loves* using its gluttonous mana for big, beefy creatures. Pick your favorite and I'm sure it will fit in a [Dragon Roost](https://web.archive.org/web/20020919000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dragon+Roost) deck. The second benefit is a myriad of [Fog](https://web.archive.org/web/20020919000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fog) cards that can buy you time. The best of these in Standard is probably Moment's Peace.
 
-#### Dragon Blitz
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (8)
-
-4 [Birds of Paradise](https://web.archive.org/web/20020919000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBirds%5D+%5Bof%5D+%5BParadise%5D) 4 [Hystrodon](https://web.archive.org/web/20020919000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHystrodon%5D) 
-
-##### Sorcery (23)
-
-4 [Rampant Growth](https://web.archive.org/web/20020919000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRampant%5D+%5BGrowth%5D) 4 [Browbeat](https://web.archive.org/web/20020919000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrowbeat%5D) 4 [Deep Reconnaissance](https://web.archive.org/web/20020919000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeep%5D+%5BReconnaissance%5D) 4 [Breaking Point](https://web.archive.org/web/20020919000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBreaking%5D+%5BPoint%5D) 3 [Firecat Blitz](https://web.archive.org/web/20020919000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFirecat%5D+%5BBlitz%5D) 3 [Far Wanderings](https://web.archive.org/web/20020919000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFar%5D+%5BWanderings%5D) 1 [Crush of Wurms](https://web.archive.org/web/20020919000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrush%5D+%5Bof%5D+%5BWurms%5D) 
-
-##### Instant (4)
-
-4 [Moment's Peace](https://web.archive.org/web/20020919000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMoment%5D+%5BPeace%5D) 
-
-##### Enchantment (3)
-
-3 [Dragon Roost](https://web.archive.org/web/20020919000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDragon%5D+%5BRoost%5D) 
-
-##### Land (22)
-
-10 [Forest](https://web.archive.org/web/20020919000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 8 [Mountain](https://web.archive.org/web/20020919000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 4 [Karplusan Forest](https://web.archive.org/web/20020919000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKarplusan%5D+%5BForest%5D) 
-
-60 Cards 
-
-##### Red (14)
-
-4 [Browbeat](https://web.archive.org/web/20020919000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrowbeat%5D) 4 [Breaking Point](https://web.archive.org/web/20020919000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBreaking%5D+%5BPoint%5D) 3 [Firecat Blitz](https://web.archive.org/web/20020919000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFirecat%5D+%5BBlitz%5D) 3 [Dragon Roost](https://web.archive.org/web/20020919000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDragon%5D+%5BRoost%5D) 
-
-##### Green (24)
-
-4 [Birds of Paradise](https://web.archive.org/web/20020919000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBirds%5D+%5Bof%5D+%5BParadise%5D) 4 [Hystrodon](https://web.archive.org/web/20020919000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHystrodon%5D) 4 [Moment's Peace](https://web.archive.org/web/20020919000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMoment%5D+%5BPeace%5D) 4 [Rampant Growth](https://web.archive.org/web/20020919000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRampant%5D+%5BGrowth%5D) 4 [Deep Reconnaissance](https://web.archive.org/web/20020919000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeep%5D+%5BReconnaissance%5D) 3 [Far Wanderings](https://web.archive.org/web/20020919000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFar%5D+%5BWanderings%5D) 1 [Crush of Wurms](https://web.archive.org/web/20020919000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrush%5D+%5Bof%5D+%5BWurms%5D) 
-
-##### Colorless (22)
-
-10 [Forest](https://web.archive.org/web/20020919000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 8 [Mountain](https://web.archive.org/web/20020919000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 4 [Karplusan Forest](https://web.archive.org/web/20020919000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKarplusan%5D+%5BForest%5D) 
-
-60 Cards 
-
-##### 1 (4)
-
-4 [Birds of Paradise](https://web.archive.org/web/20020919000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBirds%5D+%5Bof%5D+%5BParadise%5D) 
-
-##### 2 (11)
-
-4 [Moment's Peace](https://web.archive.org/web/20020919000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMoment%5D+%5BPeace%5D) 4 [Rampant Growth](https://web.archive.org/web/20020919000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRampant%5D+%5BGrowth%5D) 3 [Firecat Blitz](https://web.archive.org/web/20020919000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFirecat%5D+%5BBlitz%5D) 
-
-##### 3 (15)
-
-4 [Browbeat](https://web.archive.org/web/20020919000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrowbeat%5D) 4 [Deep Reconnaissance](https://web.archive.org/web/20020919000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeep%5D+%5BReconnaissance%5D) 4 [Breaking Point](https://web.archive.org/web/20020919000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBreaking%5D+%5BPoint%5D) 3 [Far Wanderings](https://web.archive.org/web/20020919000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFar%5D+%5BWanderings%5D) 
-
-##### 5 (4)
-
-4 [Hystrodon](https://web.archive.org/web/20020919000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHystrodon%5D) 
-
-##### 6 (3)
-
-3 [Dragon Roost](https://web.archive.org/web/20020919000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDragon%5D+%5BRoost%5D) 
-
-##### 9 (1)
-
-1 [Crush of Wurms](https://web.archive.org/web/20020919000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrush%5D+%5Bof%5D+%5BWurms%5D) 
-
-38 Cards 
-
-##### Common (29)
-
-10 [Forest](https://web.archive.org/web/20020919000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 8 [Mountain](https://web.archive.org/web/20020919000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 4 [Moment's Peace](https://web.archive.org/web/20020919000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMoment%5D+%5BPeace%5D) 4 [Rampant Growth](https://web.archive.org/web/20020919000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRampant%5D+%5BGrowth%5D) 3 [Far Wanderings](https://web.archive.org/web/20020919000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFar%5D+%5BWanderings%5D) 
-
-##### Uncommon (11)
-
-4 [Browbeat](https://web.archive.org/web/20020919000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrowbeat%5D) 4 [Deep Reconnaissance](https://web.archive.org/web/20020919000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeep%5D+%5BReconnaissance%5D) 3 [Firecat Blitz](https://web.archive.org/web/20020919000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFirecat%5D+%5BBlitz%5D) 
-
-##### Rare (20)
-
-4 [Karplusan Forest](https://web.archive.org/web/20020919000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKarplusan%5D+%5BForest%5D) 4 [Birds of Paradise](https://web.archive.org/web/20020919000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBirds%5D+%5Bof%5D+%5BParadise%5D) 4 [Hystrodon](https://web.archive.org/web/20020919000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHystrodon%5D) 4 [Breaking Point](https://web.archive.org/web/20020919000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBreaking%5D+%5BPoint%5D) 3 [Dragon Roost](https://web.archive.org/web/20020919000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDragon%5D+%5BRoost%5D) 1 [Crush of Wurms](https://web.archive.org/web/20020919000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrush%5D+%5Bof%5D+%5BWurms%5D) 
-
-60 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-
-[Deal Another Hand](https://web.archive.org/web/20020919000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Breaking+Point)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Moment%27s+Peace)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Karplusan+Forest)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-
-a:14:{i:0;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"10";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Forest";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"8";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Mountain";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Karplusan Forest";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Birds of Paradise";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Hystrodon";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Moment's Peace";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Rampant Growth";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Browbeat";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Deep Reconnaissance";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Breaking Point";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Firecat Blitz";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Far Wanderings";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Dragon Roost";s:22:"field\_card\_image\_front";a:0:{}}}i:13;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Crush of Wurms";s:22:"field\_card\_image\_front";a:0:{}}}} 
+<section class="archive-deck" data-deck id="dragon_blitz">
+<h2>Dragon Blitz</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (8)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBirds%5D+%5Bof%5D+%5BParadise%5D">Birds of Paradise</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHystrodon%5D">Hystrodon</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (23)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRampant%5D+%5BGrowth%5D">Rampant Growth</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrowbeat%5D">Browbeat</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeep%5D+%5BReconnaissance%5D">Deep Reconnaissance</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBreaking%5D+%5BPoint%5D">Breaking Point</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFirecat%5D+%5BBlitz%5D">Firecat Blitz</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFar%5D+%5BWanderings%5D">Far Wanderings</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrush%5D+%5Bof%5D+%5BWurms%5D">Crush of Wurms</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMoment%5D+%5BPeace%5D">Moment's Peace</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (3)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDragon%5D+%5BRoost%5D">Dragon Roost</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (22)</h4>
+<ul>
+<li data-quantity="10"><span class="archive-deck-quantity">10</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D">Forest</a></li>
+<li data-quantity="8"><span class="archive-deck-quantity">8</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D">Mountain</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKarplusan%5D+%5BForest%5D">Karplusan Forest</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 Yes, I know this deck has 22 land. It also has 37 cards dedicated to mana (he says defensively).
 
@@ -340,113 +248,64 @@ Black has a more proactive view of defense than many other colors. You can load 
 
 Cards like [Corrupt](https://web.archive.org/web/20020919000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Corrupt), [Faceless Butcher](https://web.archive.org/web/20020919000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Faceless+Butcher), and [Cabal Coffers](https://web.archive.org/web/20020919000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cabal+Coffers) can be tremendously useful in a [Dragon Roost](https://web.archive.org/web/20020919000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dragon+Roost) deck if the focus is heavily on black. Thanks to *Torment*, any dragon deck dipping into black probably should consider doing so heavily.
 
-#### Vampire Roost
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (9)
-
-4 [Pitchstone Wall](https://web.archive.org/web/20020919000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPitchstone%5D+%5BWall%5D) 4 [Faceless Butcher](https://web.archive.org/web/20020919000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFaceless%5D+%5BButcher%5D) 1 [Vampiric Dragon](https://web.archive.org/web/20020919000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVampiric%5D+%5BDragon%5D) 
-
-##### Sorcery (16)
-
-4 [Duress](https://web.archive.org/web/20020919000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDuress%5D) 4 [Chainer's Edict](https://web.archive.org/web/20020919000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChainer%5D+%5BEdict%5D) 4 [Rancid Earth](https://web.archive.org/web/20020919000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRancid%5D+%5BEarth%5D) 2 [Mutilate](https://web.archive.org/web/20020919000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMutilate%5D) 1 [Recoup](https://web.archive.org/web/20020919000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRecoup%5D) 1 [Diabolic Tutor](https://web.archive.org/web/20020919000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDiabolic%5D+%5BTutor%5D) 
-
-##### Instant (5)
-
-4 [Smother](https://web.archive.org/web/20020919000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSmother%5D) 1 [Skeletal Scrying](https://web.archive.org/web/20020919000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkeletal%5D+%5BScrying%5D) 
-
-##### Artifact (2)
-
-2 [Shadowblood Egg](https://web.archive.org/web/20020919000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShadowblood%5D+%5BEgg%5D) 
-
-##### Enchantment (2)
-
-2 [Dragon Roost](https://web.archive.org/web/20020919000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDragon%5D+%5BRoost%5D) 
-
-##### Land (26)
-
-12 [Swamp](https://web.archive.org/web/20020919000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 4 [Mountain](https://web.archive.org/web/20020919000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 4 [Sulfurous Springs](https://web.archive.org/web/20020919000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSulfurous%5D+%5BSprings%5D) 4 [Tainted Peak](https://web.archive.org/web/20020919000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTainted%5D+%5BPeak%5D) 2 [Shadowblood Ridge](https://web.archive.org/web/20020919000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShadowblood%5D+%5BRidge%5D) 
-
-60 Cards 
-
-##### Black (24)
-
-4 [Faceless Butcher](https://web.archive.org/web/20020919000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFaceless%5D+%5BButcher%5D) 4 [Duress](https://web.archive.org/web/20020919000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDuress%5D) 4 [Chainer's Edict](https://web.archive.org/web/20020919000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChainer%5D+%5BEdict%5D) 4 [Smother](https://web.archive.org/web/20020919000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSmother%5D) 4 [Rancid Earth](https://web.archive.org/web/20020919000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRancid%5D+%5BEarth%5D) 2 [Mutilate](https://web.archive.org/web/20020919000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMutilate%5D) 1 [Skeletal Scrying](https://web.archive.org/web/20020919000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkeletal%5D+%5BScrying%5D) 1 [Diabolic Tutor](https://web.archive.org/web/20020919000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDiabolic%5D+%5BTutor%5D) 
-
-##### Red (7)
-
-4 [Pitchstone Wall](https://web.archive.org/web/20020919000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPitchstone%5D+%5BWall%5D) 2 [Dragon Roost](https://web.archive.org/web/20020919000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDragon%5D+%5BRoost%5D) 1 [Recoup](https://web.archive.org/web/20020919000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRecoup%5D) 
-
-##### Multi colored (1)
-
-1 [Vampiric Dragon](https://web.archive.org/web/20020919000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVampiric%5D+%5BDragon%5D) 
-
-##### Colorless (28)
-
-12 [Swamp](https://web.archive.org/web/20020919000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 4 [Mountain](https://web.archive.org/web/20020919000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 4 [Sulfurous Springs](https://web.archive.org/web/20020919000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSulfurous%5D+%5BSprings%5D) 4 [Tainted Peak](https://web.archive.org/web/20020919000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTainted%5D+%5BPeak%5D) 2 [Shadowblood Ridge](https://web.archive.org/web/20020919000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShadowblood%5D+%5BRidge%5D) 2 [Shadowblood Egg](https://web.archive.org/web/20020919000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShadowblood%5D+%5BEgg%5D) 
-
-60 Cards 
-
-##### 1 (7)
-
-4 [Duress](https://web.archive.org/web/20020919000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDuress%5D) 2 [Shadowblood Egg](https://web.archive.org/web/20020919000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShadowblood%5D+%5BEgg%5D) 1 [Skeletal Scrying](https://web.archive.org/web/20020919000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkeletal%5D+%5BScrying%5D) 
-
-##### 2 (9)
-
-4 [Chainer's Edict](https://web.archive.org/web/20020919000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChainer%5D+%5BEdict%5D) 4 [Smother](https://web.archive.org/web/20020919000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSmother%5D) 1 [Recoup](https://web.archive.org/web/20020919000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRecoup%5D) 
-
-##### 3 (8)
-
-4 [Pitchstone Wall](https://web.archive.org/web/20020919000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPitchstone%5D+%5BWall%5D) 4 [Rancid Earth](https://web.archive.org/web/20020919000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRancid%5D+%5BEarth%5D) 
-
-##### 4 (7)
-
-4 [Faceless Butcher](https://web.archive.org/web/20020919000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFaceless%5D+%5BButcher%5D) 2 [Mutilate](https://web.archive.org/web/20020919000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMutilate%5D) 1 [Diabolic Tutor](https://web.archive.org/web/20020919000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDiabolic%5D+%5BTutor%5D) 
-
-##### 6 (2)
-
-2 [Dragon Roost](https://web.archive.org/web/20020919000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDragon%5D+%5BRoost%5D) 
-
-##### 8 (1)
-
-1 [Vampiric Dragon](https://web.archive.org/web/20020919000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVampiric%5D+%5BDragon%5D) 
-
-34 Cards 
-
-##### Common (28)
-
-12 [Swamp](https://web.archive.org/web/20020919000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 4 [Mountain](https://web.archive.org/web/20020919000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 4 [Faceless Butcher](https://web.archive.org/web/20020919000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFaceless%5D+%5BButcher%5D) 4 [Duress](https://web.archive.org/web/20020919000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDuress%5D) 4 [Rancid Earth](https://web.archive.org/web/20020919000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRancid%5D+%5BEarth%5D) 
-
-##### Uncommon (21)
-
-4 [Tainted Peak](https://web.archive.org/web/20020919000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTainted%5D+%5BPeak%5D) 4 [Pitchstone Wall](https://web.archive.org/web/20020919000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPitchstone%5D+%5BWall%5D) 4 [Chainer's Edict](https://web.archive.org/web/20020919000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChainer%5D+%5BEdict%5D) 4 [Smother](https://web.archive.org/web/20020919000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSmother%5D) 2 [Shadowblood Egg](https://web.archive.org/web/20020919000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShadowblood%5D+%5BEgg%5D) 1 [Skeletal Scrying](https://web.archive.org/web/20020919000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkeletal%5D+%5BScrying%5D) 1 [Recoup](https://web.archive.org/web/20020919000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRecoup%5D) 1 [Diabolic Tutor](https://web.archive.org/web/20020919000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDiabolic%5D+%5BTutor%5D) 
-
-##### Rare (11)
-
-4 [Sulfurous Springs](https://web.archive.org/web/20020919000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSulfurous%5D+%5BSprings%5D) 2 [Shadowblood Ridge](https://web.archive.org/web/20020919000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShadowblood%5D+%5BRidge%5D) 1 [Vampiric Dragon](https://web.archive.org/web/20020919000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVampiric%5D+%5BDragon%5D) 2 [Mutilate](https://web.archive.org/web/20020919000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMutilate%5D) 2 [Dragon Roost](https://web.archive.org/web/20020919000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDragon%5D+%5BRoost%5D) 
-
-60 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-
-[Deal Another Hand](https://web.archive.org/web/20020919000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Sulfurous+Springs)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Chainer%27s+Edict)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Chainer%27s+Edict)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Faceless+Butcher)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Faceless+Butcher)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Tainted+Peak)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Sulfurous+Springs)
-
-a:18:{i:0;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"12";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:5:"Swamp";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Mountain";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Sulfurous Springs";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Tainted Peak";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Shadowblood Ridge";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Pitchstone Wall";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Faceless Butcher";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Vampiric Dragon";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Duress";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Chainer's Edict";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:7:"Smother";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Rancid Earth";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Shadowblood Egg";s:22:"field\_card\_image\_front";a:0:{}}}i:13;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Mutilate";s:22:"field\_card\_image\_front";a:0:{}}}i:14;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Dragon Roost";s:22:"field\_card\_image\_front";a:0:{}}}i:15;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Skeletal Scrying";s:22:"field\_card\_image\_front";a:0:{}}}i:16;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Recoup";s:22:"field\_card\_image\_front";a:0:{}}}i:17;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Diabolic Tutor";s:22:"field\_card\_image\_front";a:0:{}}}} 
+<section class="archive-deck" data-deck id="vampire_roost">
+<h2>Vampire Roost</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (9)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPitchstone%5D+%5BWall%5D">Pitchstone Wall</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFaceless%5D+%5BButcher%5D">Faceless Butcher</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVampiric%5D+%5BDragon%5D">Vampiric Dragon</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (16)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDuress%5D">Duress</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChainer%5D+%5BEdict%5D">Chainer's Edict</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRancid%5D+%5BEarth%5D">Rancid Earth</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMutilate%5D">Mutilate</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRecoup%5D">Recoup</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDiabolic%5D+%5BTutor%5D">Diabolic Tutor</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (5)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSmother%5D">Smother</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkeletal%5D+%5BScrying%5D">Skeletal Scrying</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (2)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShadowblood%5D+%5BEgg%5D">Shadowblood Egg</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (2)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDragon%5D+%5BRoost%5D">Dragon Roost</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (26)</h4>
+<ul>
+<li data-quantity="12"><span class="archive-deck-quantity">12</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D">Swamp</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D">Mountain</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSulfurous%5D+%5BSprings%5D">Sulfurous Springs</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTainted%5D+%5BPeak%5D">Tainted Peak</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShadowblood%5D+%5BRidge%5D">Shadowblood Ridge</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 ### WHITE DRAGONS
 
@@ -454,109 +313,59 @@ White's claim to fame is board-sweeping effects and defense. [Wrath of God](http
 
 Another benefit of white is its access to enchantment removal (this is true for green as well). [Dragon Roost](https://web.archive.org/web/20020919000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dragon+Roost) grinds to a halt with [Worship](https://web.archive.org/web/20020919000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Worship) or [Circle of Protection: Red](https://web.archive.org/web/20020919000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Circle+of+Protection%3A+Red) on the table, and white gives you an answer to these annoying cards.
 
-#### A Dragon's Life
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (6)
-
-4 [Spurnmage Advocate](https://web.archive.org/web/20020919000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpurnmage%5D+%5BAdvocate%5D) 2 [Glory](https://web.archive.org/web/20020919000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGlory%5D) 
-
-##### Sorcery (11)
-
-4 [Wrath of God](https://web.archive.org/web/20020919000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWrath%5D+%5Bof%5D+%5BGod%5D) 3 [Gerrard's Wisdom](https://web.archive.org/web/20020919000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGerrard%5D+%5BWisdom%5D) 3 [Kirtar's Wrath](https://web.archive.org/web/20020919000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKirtar%5D+%5BWrath%5D) 1 [Ancestral Tribute](https://web.archive.org/web/20020919000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAncestral%5D+%5BTribute%5D) 
-
-##### Instant (4)
-
-4 [Life Burst](https://web.archive.org/web/20020919000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLife%5D+%5BBurst%5D) 
-
-##### Artifact (10)
-
-4 [Fire Diamond](https://web.archive.org/web/20020919000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFire%5D+%5BDiamond%5D) 4 [Howling Mine](https://web.archive.org/web/20020919000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHowling%5D+%5BMine%5D) 2 [Marble Diamond](https://web.archive.org/web/20020919000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMarble%5D+%5BDiamond%5D) 
-
-##### Enchantment (3)
-
-3 [Dragon Roost](https://web.archive.org/web/20020919000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDragon%5D+%5BRoost%5D) 
-
-##### Land (26)
-
-19 [Plains](https://web.archive.org/web/20020919000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 7 [Mountain](https://web.archive.org/web/20020919000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 
-
-60 Cards 
-
-##### White (21)
-
-4 [Spurnmage Advocate](https://web.archive.org/web/20020919000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpurnmage%5D+%5BAdvocate%5D) 2 [Glory](https://web.archive.org/web/20020919000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGlory%5D) 4 [Life Burst](https://web.archive.org/web/20020919000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLife%5D+%5BBurst%5D) 4 [Wrath of God](https://web.archive.org/web/20020919000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWrath%5D+%5Bof%5D+%5BGod%5D) 3 [Gerrard's Wisdom](https://web.archive.org/web/20020919000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGerrard%5D+%5BWisdom%5D) 3 [Kirtar's Wrath](https://web.archive.org/web/20020919000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKirtar%5D+%5BWrath%5D) 1 [Ancestral Tribute](https://web.archive.org/web/20020919000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAncestral%5D+%5BTribute%5D) 
-
-##### Red (3)
-
-3 [Dragon Roost](https://web.archive.org/web/20020919000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDragon%5D+%5BRoost%5D) 
-
-##### Colorless (36)
-
-19 [Plains](https://web.archive.org/web/20020919000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 7 [Mountain](https://web.archive.org/web/20020919000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 4 [Fire Diamond](https://web.archive.org/web/20020919000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFire%5D+%5BDiamond%5D) 4 [Howling Mine](https://web.archive.org/web/20020919000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHowling%5D+%5BMine%5D) 2 [Marble Diamond](https://web.archive.org/web/20020919000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMarble%5D+%5BDiamond%5D) 
-
-60 Cards 
-
-##### 1 (4)
-
-4 [Spurnmage Advocate](https://web.archive.org/web/20020919000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpurnmage%5D+%5BAdvocate%5D) 
-
-##### 2 (14)
-
-4 [Fire Diamond](https://web.archive.org/web/20020919000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFire%5D+%5BDiamond%5D) 4 [Howling Mine](https://web.archive.org/web/20020919000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHowling%5D+%5BMine%5D) 4 [Life Burst](https://web.archive.org/web/20020919000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLife%5D+%5BBurst%5D) 2 [Marble Diamond](https://web.archive.org/web/20020919000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMarble%5D+%5BDiamond%5D) 
-
-##### 4 (7)
-
-4 [Wrath of God](https://web.archive.org/web/20020919000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWrath%5D+%5Bof%5D+%5BGod%5D) 3 [Gerrard's Wisdom](https://web.archive.org/web/20020919000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGerrard%5D+%5BWisdom%5D) 
-
-##### 5 (2)
-
-2 [Glory](https://web.archive.org/web/20020919000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGlory%5D) 
-
-##### 6 (6)
-
-3 [Kirtar's Wrath](https://web.archive.org/web/20020919000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKirtar%5D+%5BWrath%5D) 3 [Dragon Roost](https://web.archive.org/web/20020919000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDragon%5D+%5BRoost%5D) 
-
-##### 7 (1)
-
-1 [Ancestral Tribute](https://web.archive.org/web/20020919000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAncestral%5D+%5BTribute%5D) 
-
-34 Cards 
-
-##### Common (36)
-
-19 [Plains](https://web.archive.org/web/20020919000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 7 [Mountain](https://web.archive.org/web/20020919000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 4 [Fire Diamond](https://web.archive.org/web/20020919000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFire%5D+%5BDiamond%5D) 4 [Life Burst](https://web.archive.org/web/20020919000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLife%5D+%5BBurst%5D) 2 [Marble Diamond](https://web.archive.org/web/20020919000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMarble%5D+%5BDiamond%5D) 
-
-##### Uncommon (4)
-
-4 [Spurnmage Advocate](https://web.archive.org/web/20020919000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpurnmage%5D+%5BAdvocate%5D) 
-
-##### Rare (20)
-
-2 [Glory](https://web.archive.org/web/20020919000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGlory%5D) 4 [Howling Mine](https://web.archive.org/web/20020919000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHowling%5D+%5BMine%5D) 4 [Wrath of God](https://web.archive.org/web/20020919000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWrath%5D+%5Bof%5D+%5BGod%5D) 3 [Gerrard's Wisdom](https://web.archive.org/web/20020919000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGerrard%5D+%5BWisdom%5D) 3 [Kirtar's Wrath](https://web.archive.org/web/20020919000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKirtar%5D+%5BWrath%5D) 3 [Dragon Roost](https://web.archive.org/web/20020919000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDragon%5D+%5BRoost%5D) 1 [Ancestral Tribute](https://web.archive.org/web/20020919000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAncestral%5D+%5BTribute%5D) 
-
-60 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Plains)
-
-[Deal Another Hand](https://web.archive.org/web/20020919000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Ancestral+Tribute)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Gerrard%27s+Wisdom)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Life+Burst)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Plains)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Spurnmage+Advocate)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Kirtar%27s+Wrath)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Plains)
-
-a:13:{i:0;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"19";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Plains";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"7";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Mountain";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Spurnmage Advocate";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:5:"Glory";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Fire Diamond";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Howling Mine";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Life Burst";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Wrath of God";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Gerrard's Wisdom";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Kirtar's Wrath";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Dragon Roost";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Marble Diamond";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Ancestral Tribute";s:22:"field\_card\_image\_front";a:0:{}}}} 
+<section class="archive-deck" data-deck id="a_dragons_life">
+<h2>A Dragon's Life</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (6)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpurnmage%5D+%5BAdvocate%5D">Spurnmage Advocate</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGlory%5D">Glory</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (11)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWrath%5D+%5Bof%5D+%5BGod%5D">Wrath of God</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGerrard%5D+%5BWisdom%5D">Gerrard's Wisdom</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKirtar%5D+%5BWrath%5D">Kirtar's Wrath</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAncestral%5D+%5BTribute%5D">Ancestral Tribute</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLife%5D+%5BBurst%5D">Life Burst</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (10)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFire%5D+%5BDiamond%5D">Fire Diamond</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHowling%5D+%5BMine%5D">Howling Mine</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMarble%5D+%5BDiamond%5D">Marble Diamond</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (3)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDragon%5D+%5BRoost%5D">Dragon Roost</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (26)</h4>
+<ul>
+<li data-quantity="19"><span class="archive-deck-quantity">19</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D">Plains</a></li>
+<li data-quantity="7"><span class="archive-deck-quantity">7</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D">Mountain</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 ### BLUE DRAGONS
 
@@ -564,105 +373,54 @@ Blue has traditionally been the best support color to *any* strategy because of 
 
 I don't know if a deck like this would work, but here is a guess at blue/red dragon deck...
 
-#### Dragon Mist
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (4)
-
-4 [Wall of Air](https://web.archive.org/web/20020919000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWall%5D+%5Bof%5D+%5BAir%5D) 
-
-##### Sorcery (6)
-
-4 [Deep Analysis](https://web.archive.org/web/20020919000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeep%5D+%5BAnalysis%5D) 2 [Burning Wish](https://web.archive.org/web/20020919000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBurning%5D+%5BWish%5D) 
-
-##### Instant (13)
-
-4 [Shock](https://web.archive.org/web/20020919000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShock%5D) 4 [Grip of Amnesia](https://web.archive.org/web/20020919000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrip%5D+%5Bof%5D+%5BAmnesia%5D) 3 [Counterspell](https://web.archive.org/web/20020919000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCounterspell%5D) 2 [Cunning Wish](https://web.archive.org/web/20020919000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCunning%5D+%5BWish%5D) 
-
-##### Enchantment (11)
-
-4 [Web of Inertia](https://web.archive.org/web/20020919000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWeb%5D+%5Bof%5D+%5BInertia%5D) 3 [Mist of Stagnation](https://web.archive.org/web/20020919000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMist%5D+%5Bof%5D+%5BStagnation%5D) 2 [Lost in Thought](https://web.archive.org/web/20020919000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLost%5D+%5Bin%5D+%5BThought%5D) 2 [Dragon Roost](https://web.archive.org/web/20020919000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDragon%5D+%5BRoost%5D) 
-
-##### Land (26)
-
-17 [Island](https://web.archive.org/web/20020919000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 9 [Mountain](https://web.archive.org/web/20020919000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 
-
-60 Cards 
-
-##### Blue (26)
-
-4 [Wall of Air](https://web.archive.org/web/20020919000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWall%5D+%5Bof%5D+%5BAir%5D) 4 [Grip of Amnesia](https://web.archive.org/web/20020919000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrip%5D+%5Bof%5D+%5BAmnesia%5D) 4 [Web of Inertia](https://web.archive.org/web/20020919000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWeb%5D+%5Bof%5D+%5BInertia%5D) 4 [Deep Analysis](https://web.archive.org/web/20020919000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeep%5D+%5BAnalysis%5D) 3 [Counterspell](https://web.archive.org/web/20020919000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCounterspell%5D) 3 [Mist of Stagnation](https://web.archive.org/web/20020919000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMist%5D+%5Bof%5D+%5BStagnation%5D) 2 [Lost in Thought](https://web.archive.org/web/20020919000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLost%5D+%5Bin%5D+%5BThought%5D) 2 [Cunning Wish](https://web.archive.org/web/20020919000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCunning%5D+%5BWish%5D) 
-
-##### Red (8)
-
-4 [Shock](https://web.archive.org/web/20020919000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShock%5D) 2 [Burning Wish](https://web.archive.org/web/20020919000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBurning%5D+%5BWish%5D) 2 [Dragon Roost](https://web.archive.org/web/20020919000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDragon%5D+%5BRoost%5D) 
-
-##### Colorless (26)
-
-17 [Island](https://web.archive.org/web/20020919000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 9 [Mountain](https://web.archive.org/web/20020919000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 
-
-60 Cards 
-
-##### 1 (4)
-
-4 [Shock](https://web.archive.org/web/20020919000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShock%5D) 
-
-##### 2 (11)
-
-4 [Grip of Amnesia](https://web.archive.org/web/20020919000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrip%5D+%5Bof%5D+%5BAmnesia%5D) 3 [Counterspell](https://web.archive.org/web/20020919000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCounterspell%5D) 2 [Lost in Thought](https://web.archive.org/web/20020919000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLost%5D+%5Bin%5D+%5BThought%5D) 2 [Burning Wish](https://web.archive.org/web/20020919000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBurning%5D+%5BWish%5D) 
-
-##### 3 (10)
-
-4 [Wall of Air](https://web.archive.org/web/20020919000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWall%5D+%5Bof%5D+%5BAir%5D) 4 [Web of Inertia](https://web.archive.org/web/20020919000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWeb%5D+%5Bof%5D+%5BInertia%5D) 2 [Cunning Wish](https://web.archive.org/web/20020919000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCunning%5D+%5BWish%5D) 
-
-##### 4 (4)
-
-4 [Deep Analysis](https://web.archive.org/web/20020919000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeep%5D+%5BAnalysis%5D) 
-
-##### 5 (3)
-
-3 [Mist of Stagnation](https://web.archive.org/web/20020919000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMist%5D+%5Bof%5D+%5BStagnation%5D) 
-
-##### 6 (2)
-
-2 [Dragon Roost](https://web.archive.org/web/20020919000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDragon%5D+%5BRoost%5D) 
-
-34 Cards 
-
-##### Common (40)
-
-17 [Island](https://web.archive.org/web/20020919000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 9 [Mountain](https://web.archive.org/web/20020919000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 4 [Shock](https://web.archive.org/web/20020919000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShock%5D) 4 [Grip of Amnesia](https://web.archive.org/web/20020919000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrip%5D+%5Bof%5D+%5BAmnesia%5D) 4 [Deep Analysis](https://web.archive.org/web/20020919000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeep%5D+%5BAnalysis%5D) 2 [Lost in Thought](https://web.archive.org/web/20020919000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLost%5D+%5Bin%5D+%5BThought%5D) 
-
-##### Uncommon (11)
-
-4 [Wall of Air](https://web.archive.org/web/20020919000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWall%5D+%5Bof%5D+%5BAir%5D) 4 [Web of Inertia](https://web.archive.org/web/20020919000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWeb%5D+%5Bof%5D+%5BInertia%5D) 3 [Counterspell](https://web.archive.org/web/20020919000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCounterspell%5D) 
-
-##### Rare (9)
-
-3 [Mist of Stagnation](https://web.archive.org/web/20020919000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMist%5D+%5Bof%5D+%5BStagnation%5D) 2 [Burning Wish](https://web.archive.org/web/20020919000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBurning%5D+%5BWish%5D) 2 [Cunning Wish](https://web.archive.org/web/20020919000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCunning%5D+%5BWish%5D) 2 [Dragon Roost](https://web.archive.org/web/20020919000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDragon%5D+%5BRoost%5D) 
-
-60 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-
-[Deal Another Hand](https://web.archive.org/web/20020919000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Burning+Wish)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Lost+in+Thought)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Web+of+Inertia)
-
-a:13:{i:0;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"17";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Island";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"9";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Mountain";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Wall of Air";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:5:"Shock";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Grip of Amnesia";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Web of Inertia";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Deep Analysis";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Counterspell";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Mist of Stagnation";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Lost in Thought";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Burning Wish";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Cunning Wish";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Dragon Roost";s:22:"field\_card\_image\_front";a:0:{}}}} 
+<section class="archive-deck" data-deck id="dragon_mist">
+<h2>Dragon Mist</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWall%5D+%5Bof%5D+%5BAir%5D">Wall of Air</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (6)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeep%5D+%5BAnalysis%5D">Deep Analysis</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBurning%5D+%5BWish%5D">Burning Wish</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (13)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShock%5D">Shock</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrip%5D+%5Bof%5D+%5BAmnesia%5D">Grip of Amnesia</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCounterspell%5D">Counterspell</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCunning%5D+%5BWish%5D">Cunning Wish</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (11)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWeb%5D+%5Bof%5D+%5BInertia%5D">Web of Inertia</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMist%5D+%5Bof%5D+%5BStagnation%5D">Mist of Stagnation</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLost%5D+%5Bin%5D+%5BThought%5D">Lost in Thought</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDragon%5D+%5BRoost%5D">Dragon Roost</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (26)</h4>
+<ul>
+<li data-quantity="17"><span class="archive-deck-quantity">17</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D">Island</a></li>
+<li data-quantity="9"><span class="archive-deck-quantity">9</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D">Mountain</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 Hopefully I have at least begun to stimulate your dragon tastebuds. [Dragon Roost](https://web.archive.org/web/20020919000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dragon+Roost) is a difficult card to use, which is appropriate given what it does. If you are a fantasy geek like me, though, the idea of summoning an endless stream of dragons to hack an opponent limb from limb is enough to overcome a silly disability like “too expensive.” The sheer volume of cool figurines you can use as tokens should drive true dragon lovers to use the Roost as well. And the sound effects you can use when attacking! Ooooooo... I can't wait!
 

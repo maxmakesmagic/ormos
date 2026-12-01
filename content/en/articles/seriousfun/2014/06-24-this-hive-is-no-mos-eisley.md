@@ -132,197 +132,87 @@ In the end, though, why debate which is better? Just run them both! Sliver Hive 
 
 I tend to prefer three-color Sliver decks. The mana base is easier to deal with, and there are plenty to choose from among three colors. This is a low-cost, high-aggression option.
 
-#### Sliver Bullet Band
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (36)
-
-4 [Heart Sliver](https://web.archive.org/web/20140624000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHeart%5D+%5BSliver%5D) 4 [Striking Sliver](https://web.archive.org/web/20140624000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStriking%5D+%5BSliver%5D) 4 [Galerider Sliver](https://web.archive.org/web/20140624000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGalerider%5D+%5BSliver%5D) 4 [Magma Sliver](https://web.archive.org/web/20140624000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMagma%5D+%5BSliver%5D) 4 [Muscle Sliver](https://web.archive.org/web/20140624000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMuscle%5D+%5BSliver%5D) 4 [Predatory Sliver](https://web.archive.org/web/20140624000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPredatory%5D+%5BSliver%5D) 4 [Manaweft Sliver](https://web.archive.org/web/20140624000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BManaweft%5D+%5BSliver%5D) 4 [Blade Sliver](https://web.archive.org/web/20140624000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlade%5D+%5BSliver%5D) 4 [Two-Headed Sliver](https://web.archive.org/web/20140624000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTwo-Headed%5D+%5BSliver%5D) 
-
-##### Land (24)
-
-4 [Stomping Ground](https://web.archive.org/web/20140624000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStomping%5D+%5BGround%5D) 4 [Breeding Pool](https://web.archive.org/web/20140624000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBreeding%5D+%5BPool%5D) 4 [Forest](https://web.archive.org/web/20140624000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 8 [Mountain](https://web.archive.org/web/20140624000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 4 [Sliver Hive](https://web.archive.org/web/20140624000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSliver%5D+%5BHive%5D) 
-
-60 Cards 
-
-##### Blue (4)
-
-4 [Galerider Sliver](https://web.archive.org/web/20140624000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGalerider%5D+%5BSliver%5D) 
-
-##### Red (20)
-
-4 [Heart Sliver](https://web.archive.org/web/20140624000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHeart%5D+%5BSliver%5D) 4 [Striking Sliver](https://web.archive.org/web/20140624000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStriking%5D+%5BSliver%5D) 4 [Magma Sliver](https://web.archive.org/web/20140624000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMagma%5D+%5BSliver%5D) 4 [Blade Sliver](https://web.archive.org/web/20140624000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlade%5D+%5BSliver%5D) 4 [Two-Headed Sliver](https://web.archive.org/web/20140624000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTwo-Headed%5D+%5BSliver%5D) 
-
-##### Green (12)
-
-4 [Muscle Sliver](https://web.archive.org/web/20140624000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMuscle%5D+%5BSliver%5D) 4 [Predatory Sliver](https://web.archive.org/web/20140624000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPredatory%5D+%5BSliver%5D) 4 [Manaweft Sliver](https://web.archive.org/web/20140624000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BManaweft%5D+%5BSliver%5D) 
-
-##### Colorless (24)
-
-4 [Stomping Ground](https://web.archive.org/web/20140624000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStomping%5D+%5BGround%5D) 4 [Breeding Pool](https://web.archive.org/web/20140624000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBreeding%5D+%5BPool%5D) 4 [Forest](https://web.archive.org/web/20140624000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 8 [Mountain](https://web.archive.org/web/20140624000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 4 [Sliver Hive](https://web.archive.org/web/20140624000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSliver%5D+%5BHive%5D) 
-
-60 Cards 
-
-##### 1 (8)
-
-4 [Striking Sliver](https://web.archive.org/web/20140624000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStriking%5D+%5BSliver%5D) 4 [Galerider Sliver](https://web.archive.org/web/20140624000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGalerider%5D+%5BSliver%5D) 
-
-##### 2 (20)
-
-4 [Heart Sliver](https://web.archive.org/web/20140624000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHeart%5D+%5BSliver%5D) 4 [Muscle Sliver](https://web.archive.org/web/20140624000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMuscle%5D+%5BSliver%5D) 4 [Predatory Sliver](https://web.archive.org/web/20140624000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPredatory%5D+%5BSliver%5D) 4 [Manaweft Sliver](https://web.archive.org/web/20140624000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BManaweft%5D+%5BSliver%5D) 4 [Two-Headed Sliver](https://web.archive.org/web/20140624000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTwo-Headed%5D+%5BSliver%5D) 
-
-##### 3 (4)
-
-4 [Blade Sliver](https://web.archive.org/web/20140624000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlade%5D+%5BSliver%5D) 
-
-##### 4 (4)
-
-4 [Magma Sliver](https://web.archive.org/web/20140624000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMagma%5D+%5BSliver%5D) 
-
-36 Cards 
-
-##### Common (32)
-
-4 [Heart Sliver](https://web.archive.org/web/20140624000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHeart%5D+%5BSliver%5D) 4 [Striking Sliver](https://web.archive.org/web/20140624000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStriking%5D+%5BSliver%5D) 4 [Muscle Sliver](https://web.archive.org/web/20140624000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMuscle%5D+%5BSliver%5D) 4 [Predatory Sliver](https://web.archive.org/web/20140624000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPredatory%5D+%5BSliver%5D) 4 [Two-Headed Sliver](https://web.archive.org/web/20140624000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTwo-Headed%5D+%5BSliver%5D) 4 [Forest](https://web.archive.org/web/20140624000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 8 [Mountain](https://web.archive.org/web/20140624000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 
-
-##### Uncommon (8)
-
-4 [Manaweft Sliver](https://web.archive.org/web/20140624000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BManaweft%5D+%5BSliver%5D) 4 [Blade Sliver](https://web.archive.org/web/20140624000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlade%5D+%5BSliver%5D) 
-
-##### Rare (20)
-
-4 [Galerider Sliver](https://web.archive.org/web/20140624000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGalerider%5D+%5BSliver%5D) 4 [Magma Sliver](https://web.archive.org/web/20140624000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMagma%5D+%5BSliver%5D) 4 [Stomping Ground](https://web.archive.org/web/20140624000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStomping%5D+%5BGround%5D) 4 [Breeding Pool](https://web.archive.org/web/20140624000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBreeding%5D+%5BPool%5D) 4 [Sliver Hive](https://web.archive.org/web/20140624000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSliver%5D+%5BHive%5D) 
-
-60 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Heart+Sliver)
-
-[Deal Another Hand](https://web.archive.org/web/20140624000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Galerider+Sliver)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Manaweft+Sliver)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Striking+Sliver)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Breeding+Pool)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Blade+Sliver)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-
-a:14:{i:0;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Heart Sliver";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Striking Sliver";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Galerider Sliver";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Magma Sliver";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Muscle Sliver";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Predatory Sliver";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Manaweft Sliver";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Blade Sliver";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Two-Headed Sliver";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Stomping Ground";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Breeding Pool";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Forest";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"8";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Mountain";s:22:"field\_card\_image\_front";a:0:{}}}i:13;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Sliver Hive";s:22:"field\_card\_image\_front";a:0:{}}}} 
+<section class="archive-deck" data-deck id="sliver_bullet_band">
+<h2>Sliver Bullet Band</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (36)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHeart%5D+%5BSliver%5D">Heart Sliver</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStriking%5D+%5BSliver%5D">Striking Sliver</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGalerider%5D+%5BSliver%5D">Galerider Sliver</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMagma%5D+%5BSliver%5D">Magma Sliver</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMuscle%5D+%5BSliver%5D">Muscle Sliver</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPredatory%5D+%5BSliver%5D">Predatory Sliver</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BManaweft%5D+%5BSliver%5D">Manaweft Sliver</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlade%5D+%5BSliver%5D">Blade Sliver</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTwo-Headed%5D+%5BSliver%5D">Two-Headed Sliver</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (24)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStomping%5D+%5BGround%5D">Stomping Ground</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBreeding%5D+%5BPool%5D">Breeding Pool</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D">Forest</a></li>
+<li data-quantity="8"><span class="archive-deck-quantity">8</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D">Mountain</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSliver%5D+%5BHive%5D">Sliver Hive</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 This deck comes roaring out of the gate! Once you have four flying Slivers that are at least 3/3, stop playing them and start stockpiling your hand. Someone is going to kill all the creatures and you don't want to be left with nothing in your hand. You will want to be able to reapply the pressure as quickly as possible. Once you have the mana, start using your Sliver Hive Sliver tokens instead of your cards in hand wherever possible. If you can apply pressure with the tokens and force your opponents to use up cards to deal with them, you'll be more able to reassert your strength faster than you would otherwise. The primary weakness of Sliver decks is the tendency to want to go all in, leaving you with no cards in hand and a board that was just wiped out. A deck like this requires a balance in knowing how quickly to attack the other players in the game and how much to hold back so you aren't repeatedly destroyed.
 
 This version is something a little different.
 
-#### You Have a Sliver? Let Me Get that for You
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (28)
-
-4 [Sliver Overlord](https://web.archive.org/web/20140624000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSliver%5D+%5BOverlord%5D) 4 [Blur Sliver](https://web.archive.org/web/20140624000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlur%5D+%5BSliver%5D) 4 [Mnemonic Sliver](https://web.archive.org/web/20140624000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMnemonic%5D+%5BSliver%5D) 4 [Necrotic Sliver](https://web.archive.org/web/20140624000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNecrotic%5D+%5BSliver%5D) 4 [Manaweft Sliver](https://web.archive.org/web/20140624000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BManaweft%5D+%5BSliver%5D) 4 [Galerider Sliver](https://web.archive.org/web/20140624000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGalerider%5D+%5BSliver%5D) 4 [Telekinetic Sliver](https://web.archive.org/web/20140624000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTelekinetic%5D+%5BSliver%5D) 
-
-##### Land (24)
-
-3 [Temple Garden](https://web.archive.org/web/20140624000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTemple%5D+%5BGarden%5D) 1 [Stomping Ground](https://web.archive.org/web/20140624000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStomping%5D+%5BGround%5D) 3 [Breeding Pool](https://web.archive.org/web/20140624000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBreeding%5D+%5BPool%5D) 1 [Overgrown Tomb](https://web.archive.org/web/20140624000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOvergrown%5D+%5BTomb%5D) 4 [Mana Confluence](https://web.archive.org/web/20140624000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMana%5D+%5BConfluence%5D) 4 [Transguild Promenade](https://web.archive.org/web/20140624000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTransguild%5D+%5BPromenade%5D) 4 [Mutavault](https://web.archive.org/web/20140624000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMutavault%5D) 4 [Sliver Hive](https://web.archive.org/web/20140624000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSliver%5D+%5BHive%5D) 
-
-##### Tribal instant (8)
-
-4 [Blades of Velis Vel](https://web.archive.org/web/20140624000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlades%5D+%5Bof%5D+%5BVelis%5D+%5BVel%5D) 4 [Shields of Velis Vel](https://web.archive.org/web/20140624000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShields%5D+%5Bof%5D+%5BVelis%5D+%5BVel%5D) 
-
-60 Cards 
-
-##### White (4)
-
-4 [Shields of Velis Vel](https://web.archive.org/web/20140624000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShields%5D+%5Bof%5D+%5BVelis%5D+%5BVel%5D) 
-
-##### Blue (12)
-
-4 [Mnemonic Sliver](https://web.archive.org/web/20140624000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMnemonic%5D+%5BSliver%5D) 4 [Galerider Sliver](https://web.archive.org/web/20140624000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGalerider%5D+%5BSliver%5D) 4 [Telekinetic Sliver](https://web.archive.org/web/20140624000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTelekinetic%5D+%5BSliver%5D) 
-
-##### Red (8)
-
-4 [Blades of Velis Vel](https://web.archive.org/web/20140624000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlades%5D+%5Bof%5D+%5BVelis%5D+%5BVel%5D) 4 [Blur Sliver](https://web.archive.org/web/20140624000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlur%5D+%5BSliver%5D) 
-
-##### Green (4)
-
-4 [Manaweft Sliver](https://web.archive.org/web/20140624000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BManaweft%5D+%5BSliver%5D) 
-
-##### Multi colored (8)
-
-4 [Sliver Overlord](https://web.archive.org/web/20140624000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSliver%5D+%5BOverlord%5D) 4 [Necrotic Sliver](https://web.archive.org/web/20140624000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNecrotic%5D+%5BSliver%5D) 
-
-##### Colorless (24)
-
-3 [Temple Garden](https://web.archive.org/web/20140624000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTemple%5D+%5BGarden%5D) 1 [Stomping Ground](https://web.archive.org/web/20140624000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStomping%5D+%5BGround%5D) 3 [Breeding Pool](https://web.archive.org/web/20140624000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBreeding%5D+%5BPool%5D) 1 [Overgrown Tomb](https://web.archive.org/web/20140624000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOvergrown%5D+%5BTomb%5D) 4 [Mana Confluence](https://web.archive.org/web/20140624000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMana%5D+%5BConfluence%5D) 4 [Transguild Promenade](https://web.archive.org/web/20140624000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTransguild%5D+%5BPromenade%5D) 4 [Mutavault](https://web.archive.org/web/20140624000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMutavault%5D) 4 [Sliver Hive](https://web.archive.org/web/20140624000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSliver%5D+%5BHive%5D) 
-
-60 Cards 
-
-##### 1 (8)
-
-4 [Shields of Velis Vel](https://web.archive.org/web/20140624000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShields%5D+%5Bof%5D+%5BVelis%5D+%5BVel%5D) 4 [Galerider Sliver](https://web.archive.org/web/20140624000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGalerider%5D+%5BSliver%5D) 
-
-##### 2 (8)
-
-4 [Blades of Velis Vel](https://web.archive.org/web/20140624000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlades%5D+%5Bof%5D+%5BVelis%5D+%5BVel%5D) 4 [Manaweft Sliver](https://web.archive.org/web/20140624000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BManaweft%5D+%5BSliver%5D) 
-
-##### 3 (12)
-
-4 [Blur Sliver](https://web.archive.org/web/20140624000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlur%5D+%5BSliver%5D) 4 [Mnemonic Sliver](https://web.archive.org/web/20140624000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMnemonic%5D+%5BSliver%5D) 4 [Necrotic Sliver](https://web.archive.org/web/20140624000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNecrotic%5D+%5BSliver%5D) 
-
-##### 4 (4)
-
-4 [Telekinetic Sliver](https://web.archive.org/web/20140624000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTelekinetic%5D+%5BSliver%5D) 
-
-##### 5 (4)
-
-4 [Sliver Overlord](https://web.archive.org/web/20140624000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSliver%5D+%5BOverlord%5D) 
-
-36 Cards 
-
-##### Common (20)
-
-4 [Blades of Velis Vel](https://web.archive.org/web/20140624000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlades%5D+%5Bof%5D+%5BVelis%5D+%5BVel%5D) 4 [Shields of Velis Vel](https://web.archive.org/web/20140624000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShields%5D+%5Bof%5D+%5BVelis%5D+%5BVel%5D) 4 [Blur Sliver](https://web.archive.org/web/20140624000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlur%5D+%5BSliver%5D) 4 [Mnemonic Sliver](https://web.archive.org/web/20140624000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMnemonic%5D+%5BSliver%5D) 4 [Transguild Promenade](https://web.archive.org/web/20140624000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTransguild%5D+%5BPromenade%5D) 
-
-##### Uncommon (12)
-
-4 [Necrotic Sliver](https://web.archive.org/web/20140624000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNecrotic%5D+%5BSliver%5D) 4 [Manaweft Sliver](https://web.archive.org/web/20140624000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BManaweft%5D+%5BSliver%5D) 4 [Telekinetic Sliver](https://web.archive.org/web/20140624000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTelekinetic%5D+%5BSliver%5D) 
-
-##### Rare (24)
-
-4 [Sliver Overlord](https://web.archive.org/web/20140624000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSliver%5D+%5BOverlord%5D) 4 [Galerider Sliver](https://web.archive.org/web/20140624000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGalerider%5D+%5BSliver%5D) 3 [Temple Garden](https://web.archive.org/web/20140624000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTemple%5D+%5BGarden%5D) 1 [Stomping Ground](https://web.archive.org/web/20140624000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStomping%5D+%5BGround%5D) 3 [Breeding Pool](https://web.archive.org/web/20140624000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBreeding%5D+%5BPool%5D) 1 [Overgrown Tomb](https://web.archive.org/web/20140624000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOvergrown%5D+%5BTomb%5D) 4 [Mutavault](https://web.archive.org/web/20140624000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMutavault%5D) 4 [Sliver Hive](https://web.archive.org/web/20140624000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSliver%5D+%5BHive%5D) 
-
-##### Mythic (4)
-
-4 [Mana Confluence](https://web.archive.org/web/20140624000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMana%5D+%5BConfluence%5D) 
-
-60 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Sliver+Overlord)
-
-[Deal Another Hand](https://web.archive.org/web/20140624000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Blur+Sliver)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Necrotic+Sliver)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Sliver+Hive)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Sliver+Overlord)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Blades+of+Velis+Vel)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Sliver+Hive)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Sliver+Hive)
-
-a:17:{i:0;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Sliver Overlord";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:14:"tribal instant";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Blades of Velis Vel";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:14:"tribal instant";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Shields of Velis Vel";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Blur Sliver";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Mnemonic Sliver";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Necrotic Sliver";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Manaweft Sliver";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Galerider Sliver";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Telekinetic Sliver";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Temple Garden";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Stomping Ground";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Breeding Pool";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Overgrown Tomb";s:22:"field\_card\_image\_front";a:0:{}}}i:13;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Mana Confluence";s:22:"field\_card\_image\_front";a:0:{}}}i:14;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Transguild Promenade";s:22:"field\_card\_image\_front";a:0:{}}}i:15;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Mutavault";s:22:"field\_card\_image\_front";a:0:{}}}i:16;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Sliver Hive";s:22:"field\_card\_image\_front";a:0:{}}}} 
+<section class="archive-deck" data-deck id="you_have_a_sliver_let_me_get_that_for_you">
+<h2>You Have a Sliver? Let Me Get that for You</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (28)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSliver%5D+%5BOverlord%5D">Sliver Overlord</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlur%5D+%5BSliver%5D">Blur Sliver</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMnemonic%5D+%5BSliver%5D">Mnemonic Sliver</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNecrotic%5D+%5BSliver%5D">Necrotic Sliver</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BManaweft%5D+%5BSliver%5D">Manaweft Sliver</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGalerider%5D+%5BSliver%5D">Galerider Sliver</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTelekinetic%5D+%5BSliver%5D">Telekinetic Sliver</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (24)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTemple%5D+%5BGarden%5D">Temple Garden</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStomping%5D+%5BGround%5D">Stomping Ground</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBreeding%5D+%5BPool%5D">Breeding Pool</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOvergrown%5D+%5BTomb%5D">Overgrown Tomb</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMana%5D+%5BConfluence%5D">Mana Confluence</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTransguild%5D+%5BPromenade%5D">Transguild Promenade</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMutavault%5D">Mutavault</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSliver%5D+%5BHive%5D">Sliver Hive</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Tribal instant (8)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlades%5D+%5Bof%5D+%5BVelis%5D+%5BVel%5D">Blades of Velis Vel</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShields%5D+%5Bof%5D+%5BVelis%5D+%5BVel%5D">Shields of Velis Vel</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 This is a deck that puts Sliver Hive to maximum use. Every spell in the deck is a Sliver spell, and this is a full-on five color special! The Blades and [Shields of Velis Vel](https://web.archive.org/web/20140624000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shields+of+Velis+Vel) are Changeling spells, which are treated as every creature type, so Sliver Hive can be used to cast those as well. This deck looks to stall things on the battlefield until there is a creature worth stealing. When you see the chance, cast one of your Velis Vel cards and turn an opponent's creature into a Sliver. At this point, you can use [Sliver Overlord](https://web.archive.org/web/20140624000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sliver+Overlord) to steal it from your opponent!
 

@@ -103,207 +103,122 @@ There's a long precedent in **Magic** for naming/making decks around a central t
 
 Back to the deck itself! We started with the Rakdos Bloodsport theme deck:
 
-#### Rakdos Bloodsport
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (21)
-
-2 [Sadistic Augermage](https://web.archive.org/web/20060911000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSadistic%5D+%5BAugermage%5D) 2 [Scorched Rusalka](https://web.archive.org/web/20060911000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScorched%5D+%5BRusalka%5D) 2 [Torpid Moloch](https://web.archive.org/web/20060911000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTorpid%5D+%5BMoloch%5D) 2 [Demon's Jester](https://web.archive.org/web/20060911000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDemon%5D+%5BJester%5D) 2 [Drekavac](https://web.archive.org/web/20060911000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDrekavac%5D) 3 [Gobhobbler Rats](https://web.archive.org/web/20060911000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGobhobbler%5D+%5BRats%5D) 1 [Lyzolda, the Blood Witch](https://web.archive.org/web/20060911000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLyzolda,%5D+%5Bthe%5D+%5BBlood%5D+%5BWitch%5D) 2 [Ragamuffyn](https://web.archive.org/web/20060911000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRagamuffyn%5D) 1 [Rakdos Guildmage](https://web.archive.org/web/20060911000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRakdos%5D+%5BGuildmage%5D) 1 [Rakdos Ickspitter](https://web.archive.org/web/20060911000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRakdos%5D+%5BIckspitter%5D) 1 [Slaughterhouse Bouncer](https://web.archive.org/web/20060911000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSlaughterhouse%5D+%5BBouncer%5D) 2 [Slithering Shade](https://web.archive.org/web/20060911000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSlithering%5D+%5BShade%5D) 
-
-##### Instant (7)
-
-1 [Douse in Gloom](https://web.archive.org/web/20060911000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDouse%5D+%5Bin%5D+%5BGloom%5D) 2 [Cackling Flames](https://web.archive.org/web/20060911000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCackling%5D+%5BFlames%5D) 2 [Ignorant Bliss](https://web.archive.org/web/20060911000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIgnorant%5D+%5BBliss%5D) 1 [Twinstrike](https://web.archive.org/web/20060911000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTwinstrike%5D) 1 [Wrecking Ball](https://web.archive.org/web/20060911000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWrecking%5D+%5BBall%5D) 
-
-##### Artifact (2)
-
-2 [Rakdos Signet](https://web.archive.org/web/20060911000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRakdos%5D+%5BSignet%5D) 
-
-##### Enchantment (6)
-
-3 [Seal of Fire](https://web.archive.org/web/20060911000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeal%5D+%5Bof%5D+%5BFire%5D) 1 [Nihilistic Glee](https://web.archive.org/web/20060911000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNihilistic%5D+%5BGlee%5D) 2 [Taste for Mayhem](https://web.archive.org/web/20060911000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTaste%5D+%5Bfor%5D+%5BMayhem%5D) 
-
-##### Land (24)
-
-11 [Mountain](https://web.archive.org/web/20060911000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 12 [Swamp](https://web.archive.org/web/20060911000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 1 [Rix Maadi, Dungeon Palace](https://web.archive.org/web/20060911000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRix%5D+%5BMaadi,%5D+%5BDungeon%5D+%5BPalace%5D) 
-
-60 Cards 
-
-##### Black (13)
-
-2 [Sadistic Augermage](https://web.archive.org/web/20060911000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSadistic%5D+%5BAugermage%5D) 2 [Demon's Jester](https://web.archive.org/web/20060911000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDemon%5D+%5BJester%5D) 2 [Drekavac](https://web.archive.org/web/20060911000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDrekavac%5D) 2 [Ragamuffyn](https://web.archive.org/web/20060911000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRagamuffyn%5D) 1 [Slaughterhouse Bouncer](https://web.archive.org/web/20060911000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSlaughterhouse%5D+%5BBouncer%5D) 2 [Slithering Shade](https://web.archive.org/web/20060911000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSlithering%5D+%5BShade%5D) 1 [Douse in Gloom](https://web.archive.org/web/20060911000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDouse%5D+%5Bin%5D+%5BGloom%5D) 1 [Nihilistic Glee](https://web.archive.org/web/20060911000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNihilistic%5D+%5BGlee%5D) 
-
-##### Red (13)
-
-2 [Scorched Rusalka](https://web.archive.org/web/20060911000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScorched%5D+%5BRusalka%5D) 2 [Torpid Moloch](https://web.archive.org/web/20060911000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTorpid%5D+%5BMoloch%5D) 3 [Seal of Fire](https://web.archive.org/web/20060911000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeal%5D+%5Bof%5D+%5BFire%5D) 2 [Cackling Flames](https://web.archive.org/web/20060911000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCackling%5D+%5BFlames%5D) 2 [Ignorant Bliss](https://web.archive.org/web/20060911000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIgnorant%5D+%5BBliss%5D) 2 [Taste for Mayhem](https://web.archive.org/web/20060911000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTaste%5D+%5Bfor%5D+%5BMayhem%5D) 
-
-##### Multi colored (8)
-
-3 [Gobhobbler Rats](https://web.archive.org/web/20060911000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGobhobbler%5D+%5BRats%5D) 1 [Lyzolda, the Blood Witch](https://web.archive.org/web/20060911000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLyzolda,%5D+%5Bthe%5D+%5BBlood%5D+%5BWitch%5D) 1 [Rakdos Guildmage](https://web.archive.org/web/20060911000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRakdos%5D+%5BGuildmage%5D) 1 [Rakdos Ickspitter](https://web.archive.org/web/20060911000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRakdos%5D+%5BIckspitter%5D) 1 [Twinstrike](https://web.archive.org/web/20060911000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTwinstrike%5D) 1 [Wrecking Ball](https://web.archive.org/web/20060911000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWrecking%5D+%5BBall%5D) 
-
-##### Colorless (26)
-
-11 [Mountain](https://web.archive.org/web/20060911000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 12 [Swamp](https://web.archive.org/web/20060911000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 1 [Rix Maadi, Dungeon Palace](https://web.archive.org/web/20060911000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRix%5D+%5BMaadi,%5D+%5BDungeon%5D+%5BPalace%5D) 2 [Rakdos Signet](https://web.archive.org/web/20060911000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRakdos%5D+%5BSignet%5D) 
-
-60 Cards 
-
-##### 1 (11)
-
-2 [Scorched Rusalka](https://web.archive.org/web/20060911000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScorched%5D+%5BRusalka%5D) 2 [Torpid Moloch](https://web.archive.org/web/20060911000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTorpid%5D+%5BMoloch%5D) 2 [Slithering Shade](https://web.archive.org/web/20060911000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSlithering%5D+%5BShade%5D) 3 [Seal of Fire](https://web.archive.org/web/20060911000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeal%5D+%5Bof%5D+%5BFire%5D) 2 [Taste for Mayhem](https://web.archive.org/web/20060911000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTaste%5D+%5Bfor%5D+%5BMayhem%5D) 
-
-##### 2 (10)
-
-2 [Drekavac](https://web.archive.org/web/20060911000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDrekavac%5D) 3 [Gobhobbler Rats](https://web.archive.org/web/20060911000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGobhobbler%5D+%5BRats%5D) 1 [Rakdos Guildmage](https://web.archive.org/web/20060911000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRakdos%5D+%5BGuildmage%5D) 2 [Ignorant Bliss](https://web.archive.org/web/20060911000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIgnorant%5D+%5BBliss%5D) 2 [Rakdos Signet](https://web.archive.org/web/20060911000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRakdos%5D+%5BSignet%5D) 
-
-##### 3 (7)
-
-2 [Sadistic Augermage](https://web.archive.org/web/20060911000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSadistic%5D+%5BAugermage%5D) 1 [Lyzolda, the Blood Witch](https://web.archive.org/web/20060911000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLyzolda,%5D+%5Bthe%5D+%5BBlood%5D+%5BWitch%5D) 2 [Ragamuffyn](https://web.archive.org/web/20060911000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRagamuffyn%5D) 1 [Rakdos Ickspitter](https://web.archive.org/web/20060911000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRakdos%5D+%5BIckspitter%5D) 1 [Douse in Gloom](https://web.archive.org/web/20060911000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDouse%5D+%5Bin%5D+%5BGloom%5D) 
-
-##### 4 (6)
-
-2 [Demon's Jester](https://web.archive.org/web/20060911000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDemon%5D+%5BJester%5D) 2 [Cackling Flames](https://web.archive.org/web/20060911000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCackling%5D+%5BFlames%5D) 1 [Nihilistic Glee](https://web.archive.org/web/20060911000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNihilistic%5D+%5BGlee%5D) 1 [Wrecking Ball](https://web.archive.org/web/20060911000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWrecking%5D+%5BBall%5D) 
-
-##### 5 (2)
-
-1 [Slaughterhouse Bouncer](https://web.archive.org/web/20060911000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSlaughterhouse%5D+%5BBouncer%5D) 1 [Twinstrike](https://web.archive.org/web/20060911000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTwinstrike%5D) 
-
-36 Cards 
-
-##### Common (44)
-
-11 [Mountain](https://web.archive.org/web/20060911000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 12 [Swamp](https://web.archive.org/web/20060911000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 2 [Sadistic Augermage](https://web.archive.org/web/20060911000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSadistic%5D+%5BAugermage%5D) 2 [Torpid Moloch](https://web.archive.org/web/20060911000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTorpid%5D+%5BMoloch%5D) 2 [Demon's Jester](https://web.archive.org/web/20060911000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDemon%5D+%5BJester%5D) 3 [Gobhobbler Rats](https://web.archive.org/web/20060911000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGobhobbler%5D+%5BRats%5D) 1 [Rakdos Ickspitter](https://web.archive.org/web/20060911000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRakdos%5D+%5BIckspitter%5D) 1 [Slaughterhouse Bouncer](https://web.archive.org/web/20060911000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSlaughterhouse%5D+%5BBouncer%5D) 1 [Douse in Gloom](https://web.archive.org/web/20060911000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDouse%5D+%5Bin%5D+%5BGloom%5D) 3 [Seal of Fire](https://web.archive.org/web/20060911000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeal%5D+%5Bof%5D+%5BFire%5D) 2 [Cackling Flames](https://web.archive.org/web/20060911000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCackling%5D+%5BFlames%5D) 2 [Rakdos Signet](https://web.archive.org/web/20060911000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRakdos%5D+%5BSignet%5D) 2 [Taste for Mayhem](https://web.archive.org/web/20060911000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTaste%5D+%5Bfor%5D+%5BMayhem%5D) 
-
-##### Uncommon (14)
-
-1 [Rix Maadi, Dungeon Palace](https://web.archive.org/web/20060911000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRix%5D+%5BMaadi,%5D+%5BDungeon%5D+%5BPalace%5D) 2 [Scorched Rusalka](https://web.archive.org/web/20060911000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScorched%5D+%5BRusalka%5D) 2 [Drekavac](https://web.archive.org/web/20060911000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDrekavac%5D) 2 [Ragamuffyn](https://web.archive.org/web/20060911000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRagamuffyn%5D) 1 [Rakdos Guildmage](https://web.archive.org/web/20060911000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRakdos%5D+%5BGuildmage%5D) 2 [Slithering Shade](https://web.archive.org/web/20060911000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSlithering%5D+%5BShade%5D) 2 [Ignorant Bliss](https://web.archive.org/web/20060911000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIgnorant%5D+%5BBliss%5D) 1 [Twinstrike](https://web.archive.org/web/20060911000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTwinstrike%5D) 1 [Wrecking Ball](https://web.archive.org/web/20060911000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWrecking%5D+%5BBall%5D) 
-
-##### Rare (2)
-
-1 [Lyzolda, the Blood Witch](https://web.archive.org/web/20060911000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLyzolda,%5D+%5Bthe%5D+%5BBlood%5D+%5BWitch%5D) 1 [Nihilistic Glee](https://web.archive.org/web/20060911000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNihilistic%5D+%5BGlee%5D) 
-
-60 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-
-[Deal Another Hand](https://web.archive.org/web/20060911000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Lyzolda%2C+the+Blood+Witch)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Ignorant+Bliss)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Ragamuffyn)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-
-a:24:{i:0;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"11";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Mountain";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"12";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:5:"Swamp";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:25:"Rix Maadi, Dungeon Palace";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Sadistic Augermage";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Scorched Rusalka";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Torpid Moloch";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Demon's Jester";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Drekavac";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Gobhobbler Rats";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:24:"Lyzolda, the Blood Witch";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Ragamuffyn";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Rakdos Guildmage";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Rakdos Ickspitter";s:22:"field\_card\_image\_front";a:0:{}}}i:13;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:22:"Slaughterhouse Bouncer";s:22:"field\_card\_image\_front";a:0:{}}}i:14;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Slithering Shade";s:22:"field\_card\_image\_front";a:0:{}}}i:15;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Douse in Gloom";s:22:"field\_card\_image\_front";a:0:{}}}i:16;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Seal of Fire";s:22:"field\_card\_image\_front";a:0:{}}}i:17;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Cackling Flames";s:22:"field\_card\_image\_front";a:0:{}}}i:18;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Ignorant Bliss";s:22:"field\_card\_image\_front";a:0:{}}}i:19;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Nihilistic Glee";s:22:"field\_card\_image\_front";a:0:{}}}i:20;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Rakdos Signet";s:22:"field\_card\_image\_front";a:0:{}}}i:21;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Taste for Mayhem";s:22:"field\_card\_image\_front";a:0:{}}}i:22;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Twinstrike";s:22:"field\_card\_image\_front";a:0:{}}}i:23;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Wrecking Ball";s:22:"field\_card\_image\_front";a:0:{}}}} 
+<section class="archive-deck" data-deck id="rakdos_bloodsport">
+<h2>Rakdos Bloodsport</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (21)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSadistic%5D+%5BAugermage%5D">Sadistic Augermage</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScorched%5D+%5BRusalka%5D">Scorched Rusalka</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTorpid%5D+%5BMoloch%5D">Torpid Moloch</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDemon%5D+%5BJester%5D">Demon's Jester</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDrekavac%5D">Drekavac</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGobhobbler%5D+%5BRats%5D">Gobhobbler Rats</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLyzolda,%5D+%5Bthe%5D+%5BBlood%5D+%5BWitch%5D">Lyzolda, the Blood Witch</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRagamuffyn%5D">Ragamuffyn</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRakdos%5D+%5BGuildmage%5D">Rakdos Guildmage</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRakdos%5D+%5BIckspitter%5D">Rakdos Ickspitter</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSlaughterhouse%5D+%5BBouncer%5D">Slaughterhouse Bouncer</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSlithering%5D+%5BShade%5D">Slithering Shade</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (7)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDouse%5D+%5Bin%5D+%5BGloom%5D">Douse in Gloom</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCackling%5D+%5BFlames%5D">Cackling Flames</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIgnorant%5D+%5BBliss%5D">Ignorant Bliss</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTwinstrike%5D">Twinstrike</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWrecking%5D+%5BBall%5D">Wrecking Ball</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (2)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRakdos%5D+%5BSignet%5D">Rakdos Signet</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (6)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeal%5D+%5Bof%5D+%5BFire%5D">Seal of Fire</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNihilistic%5D+%5BGlee%5D">Nihilistic Glee</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTaste%5D+%5Bfor%5D+%5BMayhem%5D">Taste for Mayhem</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (24)</h4>
+<ul>
+<li data-quantity="11"><span class="archive-deck-quantity">11</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D">Mountain</a></li>
+<li data-quantity="12"><span class="archive-deck-quantity">12</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D">Swamp</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRix%5D+%5BMaadi,%5D+%5BDungeon%5D+%5BPalace%5D">Rix Maadi, Dungeon Palace</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 I'm going to try an experiment this week. Instead of going through the changes from start to finish, I'm going to show you the final version of the deck, and work my way backwards to explain the changes made over the course of playtesting. I present to you, the final version of Rakdos Control!
 
-#### Rakdos Control 4
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (12)
-
-4 [Jagged Poppet](https://web.archive.org/web/20060911000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJagged%5D+%5BPoppet%5D) 4 [Rakdos Guildmage](https://web.archive.org/web/20060911000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRakdos%5D+%5BGuildmage%5D) 4 [Rakdos Pit Dragon](https://web.archive.org/web/20060911000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRakdos%5D+%5BPit%5D+%5BDragon%5D) 
-
-##### Sorcery (3)
-
-3 [Delirium Skeins](https://web.archive.org/web/20060911000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDelirium%5D+%5BSkeins%5D) 
-
-##### Instant (3)
-
-3 [Hit // Run](https://web.archive.org/web/20060911000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHit%5D+%5B&%5D+%5BRun%5D) 
-
-##### Artifact (14)
-
-3 [Bottled Cloister](https://web.archive.org/web/20060911000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBottled%5D+%5BCloister%5D) 3 [Loxodon Warhammer](https://web.archive.org/web/20060911000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLoxodon%5D+%5BWarhammer%5D) 4 [Coldsteel Heart](https://web.archive.org/web/20060911000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BColdsteel%5D+%5BHeart%5D) 4 [Rakdos Signet](https://web.archive.org/web/20060911000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRakdos%5D+%5BSignet%5D) 
-
-##### Enchantment (6)
-
-3 [Seal of Doom](https://web.archive.org/web/20060911000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeal%5D+%5Bof%5D+%5BDoom%5D) 3 [Seal of Fire](https://web.archive.org/web/20060911000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeal%5D+%5Bof%5D+%5BFire%5D) 
-
-##### Land (22)
-
-9 [Mountain](https://web.archive.org/web/20060911000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 10 [Swamp](https://web.archive.org/web/20060911000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 3 [Rakdos Carnarium](https://web.archive.org/web/20060911000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRakdos%5D+%5BCarnarium%5D) 
-
-60 Cards 
-
-##### Black (6)
-
-3 [Seal of Doom](https://web.archive.org/web/20060911000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeal%5D+%5Bof%5D+%5BDoom%5D) 3 [Delirium Skeins](https://web.archive.org/web/20060911000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDelirium%5D+%5BSkeins%5D) 
-
-##### Red (7)
-
-4 [Rakdos Pit Dragon](https://web.archive.org/web/20060911000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRakdos%5D+%5BPit%5D+%5BDragon%5D) 3 [Seal of Fire](https://web.archive.org/web/20060911000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeal%5D+%5Bof%5D+%5BFire%5D) 
-
-##### Multi colored (11)
-
-4 [Jagged Poppet](https://web.archive.org/web/20060911000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJagged%5D+%5BPoppet%5D) 4 [Rakdos Guildmage](https://web.archive.org/web/20060911000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRakdos%5D+%5BGuildmage%5D) 3 [Hit // Run](https://web.archive.org/web/20060911000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHit%5D+%5B&%5D+%5BRun%5D) 
-
-##### Colorless (36)
-
-9 [Mountain](https://web.archive.org/web/20060911000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 10 [Swamp](https://web.archive.org/web/20060911000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 3 [Rakdos Carnarium](https://web.archive.org/web/20060911000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRakdos%5D+%5BCarnarium%5D) 3 [Bottled Cloister](https://web.archive.org/web/20060911000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBottled%5D+%5BCloister%5D) 3 [Loxodon Warhammer](https://web.archive.org/web/20060911000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLoxodon%5D+%5BWarhammer%5D) 4 [Coldsteel Heart](https://web.archive.org/web/20060911000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BColdsteel%5D+%5BHeart%5D) 4 [Rakdos Signet](https://web.archive.org/web/20060911000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRakdos%5D+%5BSignet%5D) 
-
-60 Cards 
-
-##### 1 (3)
-
-3 [Seal of Fire](https://web.archive.org/web/20060911000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeal%5D+%5Bof%5D+%5BFire%5D) 
-
-##### 2 (12)
-
-4 [Rakdos Guildmage](https://web.archive.org/web/20060911000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRakdos%5D+%5BGuildmage%5D) 4 [Coldsteel Heart](https://web.archive.org/web/20060911000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BColdsteel%5D+%5BHeart%5D) 4 [Rakdos Signet](https://web.archive.org/web/20060911000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRakdos%5D+%5BSignet%5D) 
-
-##### 3 (16)
-
-4 [Jagged Poppet](https://web.archive.org/web/20060911000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJagged%5D+%5BPoppet%5D) 3 [Loxodon Warhammer](https://web.archive.org/web/20060911000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLoxodon%5D+%5BWarhammer%5D) 3 [Seal of Doom](https://web.archive.org/web/20060911000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeal%5D+%5Bof%5D+%5BDoom%5D) 3 [Delirium Skeins](https://web.archive.org/web/20060911000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDelirium%5D+%5BSkeins%5D) 3 [Hit // Run](https://web.archive.org/web/20060911000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHit%5D+%5B&%5D+%5BRun%5D) 
-
-##### 4 (7)
-
-4 [Rakdos Pit Dragon](https://web.archive.org/web/20060911000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRakdos%5D+%5BPit%5D+%5BDragon%5D) 3 [Bottled Cloister](https://web.archive.org/web/20060911000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBottled%5D+%5BCloister%5D) 
-
-38 Cards 
-
-##### Common (32)
-
-9 [Mountain](https://web.archive.org/web/20060911000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 10 [Swamp](https://web.archive.org/web/20060911000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 3 [Seal of Doom](https://web.archive.org/web/20060911000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeal%5D+%5Bof%5D+%5BDoom%5D) 3 [Seal of Fire](https://web.archive.org/web/20060911000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeal%5D+%5Bof%5D+%5BFire%5D) 3 [Delirium Skeins](https://web.archive.org/web/20060911000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDelirium%5D+%5BSkeins%5D) 4 [Rakdos Signet](https://web.archive.org/web/20060911000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRakdos%5D+%5BSignet%5D) 
-
-##### Uncommon (18)
-
-3 [Rakdos Carnarium](https://web.archive.org/web/20060911000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRakdos%5D+%5BCarnarium%5D) 4 [Jagged Poppet](https://web.archive.org/web/20060911000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJagged%5D+%5BPoppet%5D) 4 [Rakdos Guildmage](https://web.archive.org/web/20060911000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRakdos%5D+%5BGuildmage%5D) 4 [Coldsteel Heart](https://web.archive.org/web/20060911000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BColdsteel%5D+%5BHeart%5D) 3 [Hit // Run](https://web.archive.org/web/20060911000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHit%5D+%5B&%5D+%5BRun%5D) 
-
-##### Rare (10)
-
-4 [Rakdos Pit Dragon](https://web.archive.org/web/20060911000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRakdos%5D+%5BPit%5D+%5BDragon%5D) 3 [Bottled Cloister](https://web.archive.org/web/20060911000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBottled%5D+%5BCloister%5D) 3 [Loxodon Warhammer](https://web.archive.org/web/20060911000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLoxodon%5D+%5BWarhammer%5D) 
-
-60 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-
-[Deal Another Hand](https://web.archive.org/web/20060911000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Rakdos+Pit+Dragon)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Coldsteel+Heart)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Bottled+Cloister)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Rakdos+Carnarium)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Delirium+Skeins)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Hit+%2F%2F+Run)
-
-a:14:{i:0;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"9";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Mountain";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"10";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:5:"Swamp";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Rakdos Carnarium";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Jagged Poppet";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Rakdos Guildmage";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Rakdos Pit Dragon";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Bottled Cloister";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Loxodon Warhammer";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Seal of Doom";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Seal of Fire";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Coldsteel Heart";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Delirium Skeins";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Hit // Run";s:22:"field\_card\_image\_front";a:0:{}}}i:13;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Rakdos Signet";s:22:"field\_card\_image\_front";a:0:{}}}} 
+<section class="archive-deck" data-deck id="rakdos_control_">
+<h2>Rakdos Control 4</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (12)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJagged%5D+%5BPoppet%5D">Jagged Poppet</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRakdos%5D+%5BGuildmage%5D">Rakdos Guildmage</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRakdos%5D+%5BPit%5D+%5BDragon%5D">Rakdos Pit Dragon</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (3)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDelirium%5D+%5BSkeins%5D">Delirium Skeins</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (3)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHit%5D+%5B&amp;%5D+%5BRun%5D">Hit // Run</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (14)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBottled%5D+%5BCloister%5D">Bottled Cloister</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLoxodon%5D+%5BWarhammer%5D">Loxodon Warhammer</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BColdsteel%5D+%5BHeart%5D">Coldsteel Heart</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRakdos%5D+%5BSignet%5D">Rakdos Signet</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (6)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeal%5D+%5Bof%5D+%5BDoom%5D">Seal of Doom</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeal%5D+%5Bof%5D+%5BFire%5D">Seal of Fire</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (22)</h4>
+<ul>
+<li data-quantity="9"><span class="archive-deck-quantity">9</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D">Mountain</a></li>
+<li data-quantity="10"><span class="archive-deck-quantity">10</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D">Swamp</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRakdos%5D+%5BCarnarium%5D">Rakdos Carnarium</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 As you'll notice, there ended up being only twelve total creatures in the deck – four copies of [Rakdos Pit Dragon](https://web.archive.org/web/20060911000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rakdos+Pit+Dragon), [Rakdos Guildmage](https://web.archive.org/web/20060911000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rakdos+Guildmage), and [Jagged Poppet](https://web.archive.org/web/20060911000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jagged+Poppet). I ended up with eight acceleration cards (four [Coldsteel Heart](https://web.archive.org/web/20060911000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Coldsteel+Heart) and four [Rakdos Signet](https://web.archive.org/web/20060911000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rakdos+Signet)) and twenty-two lands. Normally this would be a low count for a control deck, but most of the cards in this deck have a low mana cost. 
 
@@ -359,105 +274,59 @@ He gets two [Llanowar Elves](https://web.archive.org/web/20060911000000/https://
 
 Games 10-16 were played with the final version of my Rakdos Control deck. As you'll notice, three of the seven games were decided by [Loxodon Warhammer](https://web.archive.org/web/20060911000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Loxodon+Warhammer). Unlike creature enchantments, equipment allows you to enhance your creatures without running the risk of losing two-for-one card disadvantage. My choices for this slot were either [O-Naginata](https://web.archive.org/web/20060911000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=O-Naginata) or [Loxodon Warhammer](https://web.archive.org/web/20060911000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Loxodon+Warhammer) – both give the creatures I care about trample ([Jagged Poppet](https://web.archive.org/web/20060911000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jagged+Poppet) and [Rakdos Pit Dragon](https://web.archive.org/web/20060911000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rakdos+Pit+Dragon)). In the end, I decided that the swing in life totals with the Warhammer was more important than dropping a first-turn piece of equipment, thus helping the Hellbent cause out.
 
-#### Rakdos Control 3
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (12)
-
-4 [Jagged Poppet](https://web.archive.org/web/20060911000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJagged%5D+%5BPoppet%5D) 4 [Rakdos Guildmage](https://web.archive.org/web/20060911000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRakdos%5D+%5BGuildmage%5D) 4 [Rakdos Pit Dragon](https://web.archive.org/web/20060911000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRakdos%5D+%5BPit%5D+%5BDragon%5D) 
-
-##### Sorcery (3)
-
-3 [Delirium Skeins](https://web.archive.org/web/20060911000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDelirium%5D+%5BSkeins%5D) 
-
-##### Instant (4)
-
-4 [Hit // Run](https://web.archive.org/web/20060911000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHit%5D+%5B&%5D+%5BRun%5D) 
-
-##### Artifact (11)
-
-3 [Bottled Cloister](https://web.archive.org/web/20060911000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBottled%5D+%5BCloister%5D) 4 [Coldsteel Heart](https://web.archive.org/web/20060911000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BColdsteel%5D+%5BHeart%5D) 4 [Rakdos Signet](https://web.archive.org/web/20060911000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRakdos%5D+%5BSignet%5D) 
-
-##### Enchantment (8)
-
-4 [Seal of Doom](https://web.archive.org/web/20060911000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeal%5D+%5Bof%5D+%5BDoom%5D) 4 [Seal of Fire](https://web.archive.org/web/20060911000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeal%5D+%5Bof%5D+%5BFire%5D) 
-
-##### Land (22)
-
-9 [Mountain](https://web.archive.org/web/20060911000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 10 [Swamp](https://web.archive.org/web/20060911000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 3 [Rakdos Carnarium](https://web.archive.org/web/20060911000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRakdos%5D+%5BCarnarium%5D) 
-
-60 Cards 
-
-##### Black (7)
-
-4 [Seal of Doom](https://web.archive.org/web/20060911000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeal%5D+%5Bof%5D+%5BDoom%5D) 3 [Delirium Skeins](https://web.archive.org/web/20060911000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDelirium%5D+%5BSkeins%5D) 
-
-##### Red (8)
-
-4 [Rakdos Pit Dragon](https://web.archive.org/web/20060911000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRakdos%5D+%5BPit%5D+%5BDragon%5D) 4 [Seal of Fire](https://web.archive.org/web/20060911000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeal%5D+%5Bof%5D+%5BFire%5D) 
-
-##### Multi colored (12)
-
-4 [Jagged Poppet](https://web.archive.org/web/20060911000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJagged%5D+%5BPoppet%5D) 4 [Rakdos Guildmage](https://web.archive.org/web/20060911000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRakdos%5D+%5BGuildmage%5D) 4 [Hit // Run](https://web.archive.org/web/20060911000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHit%5D+%5B&%5D+%5BRun%5D) 
-
-##### Colorless (33)
-
-9 [Mountain](https://web.archive.org/web/20060911000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 10 [Swamp](https://web.archive.org/web/20060911000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 3 [Rakdos Carnarium](https://web.archive.org/web/20060911000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRakdos%5D+%5BCarnarium%5D) 3 [Bottled Cloister](https://web.archive.org/web/20060911000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBottled%5D+%5BCloister%5D) 4 [Coldsteel Heart](https://web.archive.org/web/20060911000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BColdsteel%5D+%5BHeart%5D) 4 [Rakdos Signet](https://web.archive.org/web/20060911000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRakdos%5D+%5BSignet%5D) 
-
-60 Cards 
-
-##### 1 (4)
-
-4 [Seal of Fire](https://web.archive.org/web/20060911000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeal%5D+%5Bof%5D+%5BFire%5D) 
-
-##### 2 (12)
-
-4 [Rakdos Guildmage](https://web.archive.org/web/20060911000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRakdos%5D+%5BGuildmage%5D) 4 [Coldsteel Heart](https://web.archive.org/web/20060911000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BColdsteel%5D+%5BHeart%5D) 4 [Rakdos Signet](https://web.archive.org/web/20060911000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRakdos%5D+%5BSignet%5D) 
-
-##### 3 (15)
-
-4 [Jagged Poppet](https://web.archive.org/web/20060911000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJagged%5D+%5BPoppet%5D) 4 [Seal of Doom](https://web.archive.org/web/20060911000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeal%5D+%5Bof%5D+%5BDoom%5D) 3 [Delirium Skeins](https://web.archive.org/web/20060911000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDelirium%5D+%5BSkeins%5D) 4 [Hit // Run](https://web.archive.org/web/20060911000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHit%5D+%5B&%5D+%5BRun%5D) 
-
-##### 4 (7)
-
-4 [Rakdos Pit Dragon](https://web.archive.org/web/20060911000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRakdos%5D+%5BPit%5D+%5BDragon%5D) 3 [Bottled Cloister](https://web.archive.org/web/20060911000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBottled%5D+%5BCloister%5D) 
-
-38 Cards 
-
-##### Common (34)
-
-9 [Mountain](https://web.archive.org/web/20060911000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 10 [Swamp](https://web.archive.org/web/20060911000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 4 [Seal of Doom](https://web.archive.org/web/20060911000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeal%5D+%5Bof%5D+%5BDoom%5D) 4 [Seal of Fire](https://web.archive.org/web/20060911000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeal%5D+%5Bof%5D+%5BFire%5D) 3 [Delirium Skeins](https://web.archive.org/web/20060911000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDelirium%5D+%5BSkeins%5D) 4 [Rakdos Signet](https://web.archive.org/web/20060911000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRakdos%5D+%5BSignet%5D) 
-
-##### Uncommon (19)
-
-3 [Rakdos Carnarium](https://web.archive.org/web/20060911000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRakdos%5D+%5BCarnarium%5D) 4 [Jagged Poppet](https://web.archive.org/web/20060911000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJagged%5D+%5BPoppet%5D) 4 [Rakdos Guildmage](https://web.archive.org/web/20060911000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRakdos%5D+%5BGuildmage%5D) 4 [Coldsteel Heart](https://web.archive.org/web/20060911000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BColdsteel%5D+%5BHeart%5D) 4 [Hit // Run](https://web.archive.org/web/20060911000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHit%5D+%5B&%5D+%5BRun%5D) 
-
-##### Rare (7)
-
-4 [Rakdos Pit Dragon](https://web.archive.org/web/20060911000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRakdos%5D+%5BPit%5D+%5BDragon%5D) 3 [Bottled Cloister](https://web.archive.org/web/20060911000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBottled%5D+%5BCloister%5D) 
-
-60 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-
-[Deal Another Hand](https://web.archive.org/web/20060911000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Seal+of+Doom)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Rakdos+Carnarium)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Rakdos+Guildmage)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Seal+of+Fire)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Rakdos+Carnarium)
-
-a:13:{i:0;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"9";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Mountain";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"10";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:5:"Swamp";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Rakdos Carnarium";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Jagged Poppet";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Rakdos Guildmage";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Rakdos Pit Dragon";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Bottled Cloister";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Seal of Doom";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Seal of Fire";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Coldsteel Heart";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Delirium Skeins";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Hit // Run";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Rakdos Signet";s:22:"field\_card\_image\_front";a:0:{}}}} 
+<section class="archive-deck" data-deck id="rakdos_control_">
+<h2>Rakdos Control 3</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (12)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJagged%5D+%5BPoppet%5D">Jagged Poppet</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRakdos%5D+%5BGuildmage%5D">Rakdos Guildmage</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRakdos%5D+%5BPit%5D+%5BDragon%5D">Rakdos Pit Dragon</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (3)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDelirium%5D+%5BSkeins%5D">Delirium Skeins</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHit%5D+%5B&amp;%5D+%5BRun%5D">Hit // Run</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (11)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBottled%5D+%5BCloister%5D">Bottled Cloister</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BColdsteel%5D+%5BHeart%5D">Coldsteel Heart</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRakdos%5D+%5BSignet%5D">Rakdos Signet</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (8)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeal%5D+%5Bof%5D+%5BDoom%5D">Seal of Doom</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeal%5D+%5Bof%5D+%5BFire%5D">Seal of Fire</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (22)</h4>
+<ul>
+<li data-quantity="9"><span class="archive-deck-quantity">9</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D">Mountain</a></li>
+<li data-quantity="10"><span class="archive-deck-quantity">10</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D">Swamp</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRakdos%5D+%5BCarnarium%5D">Rakdos Carnarium</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 **Out**: [Hit // Run](https://web.archive.org/web/20060911000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hit+%2F%2F+Run), [Seal of Doom](https://web.archive.org/web/20060911000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Seal+of+Doom), [Seal of Fire](https://web.archive.org/web/20060911000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Seal+of+Fire)  
 **In**: 3 [Loxodon Warhammer](https://web.archive.org/web/20060911000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Loxodon+Warhammer)
@@ -500,105 +369,60 @@ He gets [Surveilling Sprite](https://web.archive.org/web/20060911000000/https://
 
 Prior to this game, I had made some major changes to my deck. I went up to four of each Seal and each Hellbent creature in my deck, and added in four [Coldsteel Heart](https://web.archive.org/web/20060911000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Coldsteel+Heart). I really liked how [Rakdos Signet](https://web.archive.org/web/20060911000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rakdos+Signet) accelerated me toward four mana (for Guildmage activation and to cast [Rakdos Pit Dragon](https://web.archive.org/web/20060911000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rakdos+Pit+Dragon)). Let's see how version 2.0 of Rakdos Control looked.
 
-#### Rakdos Control 2
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (17)
-
-3 [Gobhobbler Rats](https://web.archive.org/web/20060911000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGobhobbler%5D+%5BRats%5D) 4 [Hellhole Rats](https://web.archive.org/web/20060911000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHellhole%5D+%5BRats%5D) 3 [Jagged Poppet](https://web.archive.org/web/20060911000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJagged%5D+%5BPoppet%5D) 4 [Rakdos Guildmage](https://web.archive.org/web/20060911000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRakdos%5D+%5BGuildmage%5D) 3 [Rakdos Pit Dragon](https://web.archive.org/web/20060911000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRakdos%5D+%5BPit%5D+%5BDragon%5D) 
-
-##### Sorcery (3)
-
-3 [Delirium Skeins](https://web.archive.org/web/20060911000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDelirium%5D+%5BSkeins%5D) 
-
-##### Instant (4)
-
-4 [Hit // Run](https://web.archive.org/web/20060911000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHit%5D+%5B&%5D+%5BRun%5D) 
-
-##### Artifact (7)
-
-3 [Bottled Cloister](https://web.archive.org/web/20060911000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBottled%5D+%5BCloister%5D) 4 [Rakdos Signet](https://web.archive.org/web/20060911000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRakdos%5D+%5BSignet%5D) 
-
-##### Enchantment (6)
-
-3 [Seal of Doom](https://web.archive.org/web/20060911000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeal%5D+%5Bof%5D+%5BDoom%5D) 3 [Seal of Fire](https://web.archive.org/web/20060911000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeal%5D+%5Bof%5D+%5BFire%5D) 
-
-##### Land (23)
-
-9 [Mountain](https://web.archive.org/web/20060911000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 10 [Swamp](https://web.archive.org/web/20060911000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 4 [Rakdos Carnarium](https://web.archive.org/web/20060911000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRakdos%5D+%5BCarnarium%5D) 
-
-60 Cards 
-
-##### Black (6)
-
-3 [Seal of Doom](https://web.archive.org/web/20060911000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeal%5D+%5Bof%5D+%5BDoom%5D) 3 [Delirium Skeins](https://web.archive.org/web/20060911000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDelirium%5D+%5BSkeins%5D) 
-
-##### Red (6)
-
-3 [Rakdos Pit Dragon](https://web.archive.org/web/20060911000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRakdos%5D+%5BPit%5D+%5BDragon%5D) 3 [Seal of Fire](https://web.archive.org/web/20060911000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeal%5D+%5Bof%5D+%5BFire%5D) 
-
-##### Multi colored (18)
-
-3 [Gobhobbler Rats](https://web.archive.org/web/20060911000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGobhobbler%5D+%5BRats%5D) 4 [Hellhole Rats](https://web.archive.org/web/20060911000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHellhole%5D+%5BRats%5D) 3 [Jagged Poppet](https://web.archive.org/web/20060911000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJagged%5D+%5BPoppet%5D) 4 [Rakdos Guildmage](https://web.archive.org/web/20060911000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRakdos%5D+%5BGuildmage%5D) 4 [Hit // Run](https://web.archive.org/web/20060911000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHit%5D+%5B&%5D+%5BRun%5D) 
-
-##### Colorless (30)
-
-9 [Mountain](https://web.archive.org/web/20060911000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 10 [Swamp](https://web.archive.org/web/20060911000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 4 [Rakdos Carnarium](https://web.archive.org/web/20060911000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRakdos%5D+%5BCarnarium%5D) 3 [Bottled Cloister](https://web.archive.org/web/20060911000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBottled%5D+%5BCloister%5D) 4 [Rakdos Signet](https://web.archive.org/web/20060911000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRakdos%5D+%5BSignet%5D) 
-
-60 Cards 
-
-##### 1 (3)
-
-3 [Seal of Fire](https://web.archive.org/web/20060911000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeal%5D+%5Bof%5D+%5BFire%5D) 
-
-##### 2 (11)
-
-3 [Gobhobbler Rats](https://web.archive.org/web/20060911000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGobhobbler%5D+%5BRats%5D) 4 [Rakdos Guildmage](https://web.archive.org/web/20060911000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRakdos%5D+%5BGuildmage%5D) 4 [Rakdos Signet](https://web.archive.org/web/20060911000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRakdos%5D+%5BSignet%5D) 
-
-##### 3 (13)
-
-3 [Jagged Poppet](https://web.archive.org/web/20060911000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJagged%5D+%5BPoppet%5D) 3 [Seal of Doom](https://web.archive.org/web/20060911000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeal%5D+%5Bof%5D+%5BDoom%5D) 3 [Delirium Skeins](https://web.archive.org/web/20060911000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDelirium%5D+%5BSkeins%5D) 4 [Hit // Run](https://web.archive.org/web/20060911000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHit%5D+%5B&%5D+%5BRun%5D) 
-
-##### 4 (10)
-
-4 [Hellhole Rats](https://web.archive.org/web/20060911000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHellhole%5D+%5BRats%5D) 3 [Rakdos Pit Dragon](https://web.archive.org/web/20060911000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRakdos%5D+%5BPit%5D+%5BDragon%5D) 3 [Bottled Cloister](https://web.archive.org/web/20060911000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBottled%5D+%5BCloister%5D) 
-
-37 Cards 
-
-##### Common (35)
-
-9 [Mountain](https://web.archive.org/web/20060911000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 10 [Swamp](https://web.archive.org/web/20060911000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 3 [Gobhobbler Rats](https://web.archive.org/web/20060911000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGobhobbler%5D+%5BRats%5D) 3 [Seal of Doom](https://web.archive.org/web/20060911000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeal%5D+%5Bof%5D+%5BDoom%5D) 3 [Seal of Fire](https://web.archive.org/web/20060911000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeal%5D+%5Bof%5D+%5BFire%5D) 3 [Delirium Skeins](https://web.archive.org/web/20060911000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDelirium%5D+%5BSkeins%5D) 4 [Rakdos Signet](https://web.archive.org/web/20060911000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRakdos%5D+%5BSignet%5D) 
-
-##### Uncommon (19)
-
-4 [Rakdos Carnarium](https://web.archive.org/web/20060911000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRakdos%5D+%5BCarnarium%5D) 4 [Hellhole Rats](https://web.archive.org/web/20060911000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHellhole%5D+%5BRats%5D) 3 [Jagged Poppet](https://web.archive.org/web/20060911000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJagged%5D+%5BPoppet%5D) 4 [Rakdos Guildmage](https://web.archive.org/web/20060911000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRakdos%5D+%5BGuildmage%5D) 4 [Hit // Run](https://web.archive.org/web/20060911000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHit%5D+%5B&%5D+%5BRun%5D) 
-
-##### Rare (6)
-
-3 [Rakdos Pit Dragon](https://web.archive.org/web/20060911000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRakdos%5D+%5BPit%5D+%5BDragon%5D) 3 [Bottled Cloister](https://web.archive.org/web/20060911000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBottled%5D+%5BCloister%5D) 
-
-60 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-
-[Deal Another Hand](https://web.archive.org/web/20060911000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Delirium+Skeins)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Rakdos+Signet)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Hellhole+Rats)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Delirium+Skeins)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Rakdos+Pit+Dragon)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Rakdos+Signet)
-
-a:14:{i:0;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"9";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Mountain";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"10";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:5:"Swamp";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Rakdos Carnarium";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Gobhobbler Rats";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Hellhole Rats";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Jagged Poppet";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Rakdos Guildmage";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Rakdos Pit Dragon";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Bottled Cloister";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Seal of Doom";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Seal of Fire";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Delirium Skeins";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Hit // Run";s:22:"field\_card\_image\_front";a:0:{}}}i:13;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Rakdos Signet";s:22:"field\_card\_image\_front";a:0:{}}}} 
+<section class="archive-deck" data-deck id="rakdos_control_">
+<h2>Rakdos Control 2</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (17)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGobhobbler%5D+%5BRats%5D">Gobhobbler Rats</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHellhole%5D+%5BRats%5D">Hellhole Rats</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJagged%5D+%5BPoppet%5D">Jagged Poppet</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRakdos%5D+%5BGuildmage%5D">Rakdos Guildmage</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRakdos%5D+%5BPit%5D+%5BDragon%5D">Rakdos Pit Dragon</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (3)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDelirium%5D+%5BSkeins%5D">Delirium Skeins</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHit%5D+%5B&amp;%5D+%5BRun%5D">Hit // Run</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (7)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBottled%5D+%5BCloister%5D">Bottled Cloister</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRakdos%5D+%5BSignet%5D">Rakdos Signet</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (6)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeal%5D+%5Bof%5D+%5BDoom%5D">Seal of Doom</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeal%5D+%5Bof%5D+%5BFire%5D">Seal of Fire</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (23)</h4>
+<ul>
+<li data-quantity="9"><span class="archive-deck-quantity">9</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D">Mountain</a></li>
+<li data-quantity="10"><span class="archive-deck-quantity">10</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D">Swamp</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRakdos%5D+%5BCarnarium%5D">Rakdos Carnarium</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 **Out**: 3 [Gobhobbler Rats](https://web.archive.org/web/20060911000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gobhobbler+Rats), 4 [Hellhole Rats](https://web.archive.org/web/20060911000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hellhole+Rats), 1 [Rakdos Carnarium](https://web.archive.org/web/20060911000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rakdos+Carnarium)  
 **In**: [Jagged Poppet](https://web.archive.org/web/20060911000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jagged+Poppet), [Seal of Doom](https://web.archive.org/web/20060911000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Seal+of+Doom), [Seal of Fire](https://web.archive.org/web/20060911000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Seal+of+Fire), [Rakdos Pit Dragon](https://web.archive.org/web/20060911000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rakdos+Pit+Dragon), 4 [Coldsteel Heart](https://web.archive.org/web/20060911000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Coldsteel+Heart)
@@ -615,109 +439,62 @@ He gets down a quick [Tidespout Tyrant](https://web.archive.org/web/200609110000
 
 I had made a couple of changes the previous game. Here was Rakdos Control version 1.0.
 
-#### Rakdos Control 1
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (18)
-
-3 [Gobhobbler Rats](https://web.archive.org/web/20060911000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGobhobbler%5D+%5BRats%5D) 4 [Hellhole Rats](https://web.archive.org/web/20060911000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHellhole%5D+%5BRats%5D) 3 [Jagged Poppet](https://web.archive.org/web/20060911000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJagged%5D+%5BPoppet%5D) 1 [Lyzolda, the Blood Witch](https://web.archive.org/web/20060911000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLyzolda,%5D+%5Bthe%5D+%5BBlood%5D+%5BWitch%5D) 4 [Rakdos Guildmage](https://web.archive.org/web/20060911000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRakdos%5D+%5BGuildmage%5D) 3 [Rakdos Pit Dragon](https://web.archive.org/web/20060911000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRakdos%5D+%5BPit%5D+%5BDragon%5D) 
-
-##### Sorcery (3)
-
-3 [Delirium Skeins](https://web.archive.org/web/20060911000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDelirium%5D+%5BSkeins%5D) 
-
-##### Instant (8)
-
-4 [Hit // Run](https://web.archive.org/web/20060911000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHit%5D+%5B&%5D+%5BRun%5D) 1 [Twinstrike](https://web.archive.org/web/20060911000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTwinstrike%5D) 3 [Wrecking Ball](https://web.archive.org/web/20060911000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWrecking%5D+%5BBall%5D) 
-
-##### Artifact (2)
-
-2 [Rakdos Signet](https://web.archive.org/web/20060911000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRakdos%5D+%5BSignet%5D) 
-
-##### Enchantment (6)
-
-3 [Seal of Doom](https://web.archive.org/web/20060911000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeal%5D+%5Bof%5D+%5BDoom%5D) 3 [Seal of Fire](https://web.archive.org/web/20060911000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeal%5D+%5Bof%5D+%5BFire%5D) 
-
-##### Land (23)
-
-9 [Mountain](https://web.archive.org/web/20060911000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 10 [Swamp](https://web.archive.org/web/20060911000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 4 [Rakdos Carnarium](https://web.archive.org/web/20060911000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRakdos%5D+%5BCarnarium%5D) 
-
-60 Cards 
-
-##### Black (6)
-
-3 [Seal of Doom](https://web.archive.org/web/20060911000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeal%5D+%5Bof%5D+%5BDoom%5D) 3 [Delirium Skeins](https://web.archive.org/web/20060911000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDelirium%5D+%5BSkeins%5D) 
-
-##### Red (6)
-
-3 [Rakdos Pit Dragon](https://web.archive.org/web/20060911000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRakdos%5D+%5BPit%5D+%5BDragon%5D) 3 [Seal of Fire](https://web.archive.org/web/20060911000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeal%5D+%5Bof%5D+%5BFire%5D) 
-
-##### Multi colored (23)
-
-3 [Gobhobbler Rats](https://web.archive.org/web/20060911000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGobhobbler%5D+%5BRats%5D) 4 [Hellhole Rats](https://web.archive.org/web/20060911000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHellhole%5D+%5BRats%5D) 3 [Jagged Poppet](https://web.archive.org/web/20060911000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJagged%5D+%5BPoppet%5D) 1 [Lyzolda, the Blood Witch](https://web.archive.org/web/20060911000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLyzolda,%5D+%5Bthe%5D+%5BBlood%5D+%5BWitch%5D) 4 [Rakdos Guildmage](https://web.archive.org/web/20060911000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRakdos%5D+%5BGuildmage%5D) 4 [Hit // Run](https://web.archive.org/web/20060911000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHit%5D+%5B&%5D+%5BRun%5D) 1 [Twinstrike](https://web.archive.org/web/20060911000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTwinstrike%5D) 3 [Wrecking Ball](https://web.archive.org/web/20060911000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWrecking%5D+%5BBall%5D) 
-
-##### Colorless (25)
-
-9 [Mountain](https://web.archive.org/web/20060911000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 10 [Swamp](https://web.archive.org/web/20060911000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 4 [Rakdos Carnarium](https://web.archive.org/web/20060911000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRakdos%5D+%5BCarnarium%5D) 2 [Rakdos Signet](https://web.archive.org/web/20060911000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRakdos%5D+%5BSignet%5D) 
-
-60 Cards 
-
-##### 1 (3)
-
-3 [Seal of Fire](https://web.archive.org/web/20060911000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeal%5D+%5Bof%5D+%5BFire%5D) 
-
-##### 2 (9)
-
-3 [Gobhobbler Rats](https://web.archive.org/web/20060911000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGobhobbler%5D+%5BRats%5D) 4 [Rakdos Guildmage](https://web.archive.org/web/20060911000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRakdos%5D+%5BGuildmage%5D) 2 [Rakdos Signet](https://web.archive.org/web/20060911000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRakdos%5D+%5BSignet%5D) 
-
-##### 3 (14)
-
-3 [Jagged Poppet](https://web.archive.org/web/20060911000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJagged%5D+%5BPoppet%5D) 1 [Lyzolda, the Blood Witch](https://web.archive.org/web/20060911000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLyzolda,%5D+%5Bthe%5D+%5BBlood%5D+%5BWitch%5D) 3 [Seal of Doom](https://web.archive.org/web/20060911000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeal%5D+%5Bof%5D+%5BDoom%5D) 3 [Delirium Skeins](https://web.archive.org/web/20060911000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDelirium%5D+%5BSkeins%5D) 4 [Hit // Run](https://web.archive.org/web/20060911000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHit%5D+%5B&%5D+%5BRun%5D) 
-
-##### 4 (10)
-
-4 [Hellhole Rats](https://web.archive.org/web/20060911000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHellhole%5D+%5BRats%5D) 3 [Rakdos Pit Dragon](https://web.archive.org/web/20060911000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRakdos%5D+%5BPit%5D+%5BDragon%5D) 3 [Wrecking Ball](https://web.archive.org/web/20060911000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWrecking%5D+%5BBall%5D) 
-
-##### 5 (1)
-
-1 [Twinstrike](https://web.archive.org/web/20060911000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTwinstrike%5D) 
-
-37 Cards 
-
-##### Common (33)
-
-9 [Mountain](https://web.archive.org/web/20060911000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 10 [Swamp](https://web.archive.org/web/20060911000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 3 [Gobhobbler Rats](https://web.archive.org/web/20060911000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGobhobbler%5D+%5BRats%5D) 3 [Seal of Doom](https://web.archive.org/web/20060911000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeal%5D+%5Bof%5D+%5BDoom%5D) 3 [Seal of Fire](https://web.archive.org/web/20060911000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeal%5D+%5Bof%5D+%5BFire%5D) 3 [Delirium Skeins](https://web.archive.org/web/20060911000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDelirium%5D+%5BSkeins%5D) 2 [Rakdos Signet](https://web.archive.org/web/20060911000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRakdos%5D+%5BSignet%5D) 
-
-##### Uncommon (23)
-
-4 [Rakdos Carnarium](https://web.archive.org/web/20060911000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRakdos%5D+%5BCarnarium%5D) 4 [Hellhole Rats](https://web.archive.org/web/20060911000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHellhole%5D+%5BRats%5D) 3 [Jagged Poppet](https://web.archive.org/web/20060911000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJagged%5D+%5BPoppet%5D) 4 [Rakdos Guildmage](https://web.archive.org/web/20060911000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRakdos%5D+%5BGuildmage%5D) 4 [Hit // Run](https://web.archive.org/web/20060911000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHit%5D+%5B&%5D+%5BRun%5D) 1 [Twinstrike](https://web.archive.org/web/20060911000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTwinstrike%5D) 3 [Wrecking Ball](https://web.archive.org/web/20060911000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWrecking%5D+%5BBall%5D) 
-
-##### Rare (4)
-
-1 [Lyzolda, the Blood Witch](https://web.archive.org/web/20060911000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLyzolda,%5D+%5Bthe%5D+%5BBlood%5D+%5BWitch%5D) 3 [Rakdos Pit Dragon](https://web.archive.org/web/20060911000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRakdos%5D+%5BPit%5D+%5BDragon%5D) 
-
-60 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-
-[Deal Another Hand](https://web.archive.org/web/20060911000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Delirium+Skeins)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Seal+of+Doom)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Rakdos+Signet)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-
-a:16:{i:0;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"9";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Mountain";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"10";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:5:"Swamp";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Rakdos Carnarium";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Gobhobbler Rats";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Hellhole Rats";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Jagged Poppet";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:24:"Lyzolda, the Blood Witch";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Rakdos Guildmage";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Rakdos Pit Dragon";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Seal of Doom";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Seal of Fire";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Delirium Skeins";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Hit // Run";s:22:"field\_card\_image\_front";a:0:{}}}i:13;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Rakdos Signet";s:22:"field\_card\_image\_front";a:0:{}}}i:14;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Twinstrike";s:22:"field\_card\_image\_front";a:0:{}}}i:15;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Wrecking Ball";s:22:"field\_card\_image\_front";a:0:{}}}} 
+<section class="archive-deck" data-deck id="rakdos_control_">
+<h2>Rakdos Control 1</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (18)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGobhobbler%5D+%5BRats%5D">Gobhobbler Rats</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHellhole%5D+%5BRats%5D">Hellhole Rats</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJagged%5D+%5BPoppet%5D">Jagged Poppet</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLyzolda,%5D+%5Bthe%5D+%5BBlood%5D+%5BWitch%5D">Lyzolda, the Blood Witch</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRakdos%5D+%5BGuildmage%5D">Rakdos Guildmage</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRakdos%5D+%5BPit%5D+%5BDragon%5D">Rakdos Pit Dragon</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (3)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDelirium%5D+%5BSkeins%5D">Delirium Skeins</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (8)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHit%5D+%5B&amp;%5D+%5BRun%5D">Hit // Run</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTwinstrike%5D">Twinstrike</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWrecking%5D+%5BBall%5D">Wrecking Ball</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (2)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRakdos%5D+%5BSignet%5D">Rakdos Signet</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (6)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeal%5D+%5Bof%5D+%5BDoom%5D">Seal of Doom</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeal%5D+%5Bof%5D+%5BFire%5D">Seal of Fire</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (23)</h4>
+<ul>
+<li data-quantity="9"><span class="archive-deck-quantity">9</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D">Mountain</a></li>
+<li data-quantity="10"><span class="archive-deck-quantity">10</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D">Swamp</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRakdos%5D+%5BCarnarium%5D">Rakdos Carnarium</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 **Out**: Lyzolda, [Twinstrike](https://web.archive.org/web/20060911000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Twinstrike), 3 [Wrecking Ball](https://web.archive.org/web/20060911000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wrecking+Ball)  
 **In**: 2 [Rakdos Signet](https://web.archive.org/web/20060911000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rakdos+Signet), 3 [Bottled Cloister](https://web.archive.org/web/20060911000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bottled+Cloister)
@@ -754,105 +531,65 @@ This is my absolute nightmare matchup. He [Pyroclasm](https://web.archive.org/we
 
 *Record: 0-1*
 
-#### Rakdos Bloodsport
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (21)
-
-2 [Sadistic Augermage](https://web.archive.org/web/20060911000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSadistic%5D+%5BAugermage%5D) 2 [Scorched Rusalka](https://web.archive.org/web/20060911000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScorched%5D+%5BRusalka%5D) 2 [Torpid Moloch](https://web.archive.org/web/20060911000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTorpid%5D+%5BMoloch%5D) 2 [Demon's Jester](https://web.archive.org/web/20060911000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDemon%5D+%5BJester%5D) 2 [Drekavac](https://web.archive.org/web/20060911000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDrekavac%5D) 3 [Gobhobbler Rats](https://web.archive.org/web/20060911000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGobhobbler%5D+%5BRats%5D) 1 [Lyzolda, the Blood Witch](https://web.archive.org/web/20060911000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLyzolda,%5D+%5Bthe%5D+%5BBlood%5D+%5BWitch%5D) 2 [Ragamuffyn](https://web.archive.org/web/20060911000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRagamuffyn%5D) 1 [Rakdos Guildmage](https://web.archive.org/web/20060911000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRakdos%5D+%5BGuildmage%5D) 1 [Rakdos Ickspitter](https://web.archive.org/web/20060911000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRakdos%5D+%5BIckspitter%5D) 1 [Slaughterhouse Bouncer](https://web.archive.org/web/20060911000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSlaughterhouse%5D+%5BBouncer%5D) 2 [Slithering Shade](https://web.archive.org/web/20060911000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSlithering%5D+%5BShade%5D) 
-
-##### Instant (7)
-
-1 [Douse in Gloom](https://web.archive.org/web/20060911000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDouse%5D+%5Bin%5D+%5BGloom%5D) 2 [Cackling Flames](https://web.archive.org/web/20060911000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCackling%5D+%5BFlames%5D) 2 [Ignorant Bliss](https://web.archive.org/web/20060911000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIgnorant%5D+%5BBliss%5D) 1 [Twinstrike](https://web.archive.org/web/20060911000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTwinstrike%5D) 1 [Wrecking Ball](https://web.archive.org/web/20060911000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWrecking%5D+%5BBall%5D) 
-
-##### Artifact (2)
-
-2 [Rakdos Signet](https://web.archive.org/web/20060911000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRakdos%5D+%5BSignet%5D) 
-
-##### Enchantment (6)
-
-3 [Seal of Fire](https://web.archive.org/web/20060911000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeal%5D+%5Bof%5D+%5BFire%5D) 1 [Nihilistic Glee](https://web.archive.org/web/20060911000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNihilistic%5D+%5BGlee%5D) 2 [Taste for Mayhem](https://web.archive.org/web/20060911000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTaste%5D+%5Bfor%5D+%5BMayhem%5D) 
-
-##### Land (24)
-
-11 [Mountain](https://web.archive.org/web/20060911000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 12 [Swamp](https://web.archive.org/web/20060911000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 1 [Rix Maadi, Dungeon Palace](https://web.archive.org/web/20060911000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRix%5D+%5BMaadi,%5D+%5BDungeon%5D+%5BPalace%5D) 
-
-60 Cards 
-
-##### Black (13)
-
-2 [Sadistic Augermage](https://web.archive.org/web/20060911000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSadistic%5D+%5BAugermage%5D) 2 [Demon's Jester](https://web.archive.org/web/20060911000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDemon%5D+%5BJester%5D) 2 [Drekavac](https://web.archive.org/web/20060911000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDrekavac%5D) 2 [Ragamuffyn](https://web.archive.org/web/20060911000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRagamuffyn%5D) 1 [Slaughterhouse Bouncer](https://web.archive.org/web/20060911000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSlaughterhouse%5D+%5BBouncer%5D) 2 [Slithering Shade](https://web.archive.org/web/20060911000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSlithering%5D+%5BShade%5D) 1 [Douse in Gloom](https://web.archive.org/web/20060911000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDouse%5D+%5Bin%5D+%5BGloom%5D) 1 [Nihilistic Glee](https://web.archive.org/web/20060911000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNihilistic%5D+%5BGlee%5D) 
-
-##### Red (13)
-
-2 [Scorched Rusalka](https://web.archive.org/web/20060911000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScorched%5D+%5BRusalka%5D) 2 [Torpid Moloch](https://web.archive.org/web/20060911000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTorpid%5D+%5BMoloch%5D) 3 [Seal of Fire](https://web.archive.org/web/20060911000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeal%5D+%5Bof%5D+%5BFire%5D) 2 [Cackling Flames](https://web.archive.org/web/20060911000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCackling%5D+%5BFlames%5D) 2 [Ignorant Bliss](https://web.archive.org/web/20060911000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIgnorant%5D+%5BBliss%5D) 2 [Taste for Mayhem](https://web.archive.org/web/20060911000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTaste%5D+%5Bfor%5D+%5BMayhem%5D) 
-
-##### Multi colored (8)
-
-3 [Gobhobbler Rats](https://web.archive.org/web/20060911000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGobhobbler%5D+%5BRats%5D) 1 [Lyzolda, the Blood Witch](https://web.archive.org/web/20060911000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLyzolda,%5D+%5Bthe%5D+%5BBlood%5D+%5BWitch%5D) 1 [Rakdos Guildmage](https://web.archive.org/web/20060911000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRakdos%5D+%5BGuildmage%5D) 1 [Rakdos Ickspitter](https://web.archive.org/web/20060911000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRakdos%5D+%5BIckspitter%5D) 1 [Twinstrike](https://web.archive.org/web/20060911000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTwinstrike%5D) 1 [Wrecking Ball](https://web.archive.org/web/20060911000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWrecking%5D+%5BBall%5D) 
-
-##### Colorless (26)
-
-11 [Mountain](https://web.archive.org/web/20060911000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 12 [Swamp](https://web.archive.org/web/20060911000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 1 [Rix Maadi, Dungeon Palace](https://web.archive.org/web/20060911000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRix%5D+%5BMaadi,%5D+%5BDungeon%5D+%5BPalace%5D) 2 [Rakdos Signet](https://web.archive.org/web/20060911000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRakdos%5D+%5BSignet%5D) 
-
-60 Cards 
-
-##### 1 (11)
-
-2 [Scorched Rusalka](https://web.archive.org/web/20060911000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScorched%5D+%5BRusalka%5D) 2 [Torpid Moloch](https://web.archive.org/web/20060911000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTorpid%5D+%5BMoloch%5D) 2 [Slithering Shade](https://web.archive.org/web/20060911000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSlithering%5D+%5BShade%5D) 3 [Seal of Fire](https://web.archive.org/web/20060911000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeal%5D+%5Bof%5D+%5BFire%5D) 2 [Taste for Mayhem](https://web.archive.org/web/20060911000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTaste%5D+%5Bfor%5D+%5BMayhem%5D) 
-
-##### 2 (10)
-
-2 [Drekavac](https://web.archive.org/web/20060911000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDrekavac%5D) 3 [Gobhobbler Rats](https://web.archive.org/web/20060911000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGobhobbler%5D+%5BRats%5D) 1 [Rakdos Guildmage](https://web.archive.org/web/20060911000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRakdos%5D+%5BGuildmage%5D) 2 [Ignorant Bliss](https://web.archive.org/web/20060911000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIgnorant%5D+%5BBliss%5D) 2 [Rakdos Signet](https://web.archive.org/web/20060911000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRakdos%5D+%5BSignet%5D) 
-
-##### 3 (7)
-
-2 [Sadistic Augermage](https://web.archive.org/web/20060911000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSadistic%5D+%5BAugermage%5D) 1 [Lyzolda, the Blood Witch](https://web.archive.org/web/20060911000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLyzolda,%5D+%5Bthe%5D+%5BBlood%5D+%5BWitch%5D) 2 [Ragamuffyn](https://web.archive.org/web/20060911000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRagamuffyn%5D) 1 [Rakdos Ickspitter](https://web.archive.org/web/20060911000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRakdos%5D+%5BIckspitter%5D) 1 [Douse in Gloom](https://web.archive.org/web/20060911000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDouse%5D+%5Bin%5D+%5BGloom%5D) 
-
-##### 4 (6)
-
-2 [Demon's Jester](https://web.archive.org/web/20060911000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDemon%5D+%5BJester%5D) 2 [Cackling Flames](https://web.archive.org/web/20060911000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCackling%5D+%5BFlames%5D) 1 [Nihilistic Glee](https://web.archive.org/web/20060911000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNihilistic%5D+%5BGlee%5D) 1 [Wrecking Ball](https://web.archive.org/web/20060911000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWrecking%5D+%5BBall%5D) 
-
-##### 5 (2)
-
-1 [Slaughterhouse Bouncer](https://web.archive.org/web/20060911000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSlaughterhouse%5D+%5BBouncer%5D) 1 [Twinstrike](https://web.archive.org/web/20060911000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTwinstrike%5D) 
-
-36 Cards 
-
-##### Common (44)
-
-11 [Mountain](https://web.archive.org/web/20060911000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 12 [Swamp](https://web.archive.org/web/20060911000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 2 [Sadistic Augermage](https://web.archive.org/web/20060911000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSadistic%5D+%5BAugermage%5D) 2 [Torpid Moloch](https://web.archive.org/web/20060911000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTorpid%5D+%5BMoloch%5D) 2 [Demon's Jester](https://web.archive.org/web/20060911000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDemon%5D+%5BJester%5D) 3 [Gobhobbler Rats](https://web.archive.org/web/20060911000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGobhobbler%5D+%5BRats%5D) 1 [Rakdos Ickspitter](https://web.archive.org/web/20060911000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRakdos%5D+%5BIckspitter%5D) 1 [Slaughterhouse Bouncer](https://web.archive.org/web/20060911000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSlaughterhouse%5D+%5BBouncer%5D) 1 [Douse in Gloom](https://web.archive.org/web/20060911000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDouse%5D+%5Bin%5D+%5BGloom%5D) 3 [Seal of Fire](https://web.archive.org/web/20060911000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeal%5D+%5Bof%5D+%5BFire%5D) 2 [Cackling Flames](https://web.archive.org/web/20060911000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCackling%5D+%5BFlames%5D) 2 [Rakdos Signet](https://web.archive.org/web/20060911000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRakdos%5D+%5BSignet%5D) 2 [Taste for Mayhem](https://web.archive.org/web/20060911000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTaste%5D+%5Bfor%5D+%5BMayhem%5D) 
-
-##### Uncommon (14)
-
-1 [Rix Maadi, Dungeon Palace](https://web.archive.org/web/20060911000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRix%5D+%5BMaadi,%5D+%5BDungeon%5D+%5BPalace%5D) 2 [Scorched Rusalka](https://web.archive.org/web/20060911000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScorched%5D+%5BRusalka%5D) 2 [Drekavac](https://web.archive.org/web/20060911000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDrekavac%5D) 2 [Ragamuffyn](https://web.archive.org/web/20060911000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRagamuffyn%5D) 1 [Rakdos Guildmage](https://web.archive.org/web/20060911000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRakdos%5D+%5BGuildmage%5D) 2 [Slithering Shade](https://web.archive.org/web/20060911000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSlithering%5D+%5BShade%5D) 2 [Ignorant Bliss](https://web.archive.org/web/20060911000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIgnorant%5D+%5BBliss%5D) 1 [Twinstrike](https://web.archive.org/web/20060911000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTwinstrike%5D) 1 [Wrecking Ball](https://web.archive.org/web/20060911000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWrecking%5D+%5BBall%5D) 
-
-##### Rare (2)
-
-1 [Lyzolda, the Blood Witch](https://web.archive.org/web/20060911000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLyzolda,%5D+%5Bthe%5D+%5BBlood%5D+%5BWitch%5D) 1 [Nihilistic Glee](https://web.archive.org/web/20060911000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNihilistic%5D+%5BGlee%5D) 
-
-60 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-
-[Deal Another Hand](https://web.archive.org/web/20060911000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Lyzolda%2C+the+Blood+Witch)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Ignorant+Bliss)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Ragamuffyn)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-
-a:24:{i:0;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"11";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Mountain";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"12";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:5:"Swamp";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:25:"Rix Maadi, Dungeon Palace";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Sadistic Augermage";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Scorched Rusalka";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Torpid Moloch";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Demon's Jester";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Drekavac";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Gobhobbler Rats";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:24:"Lyzolda, the Blood Witch";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Ragamuffyn";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Rakdos Guildmage";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Rakdos Ickspitter";s:22:"field\_card\_image\_front";a:0:{}}}i:13;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:22:"Slaughterhouse Bouncer";s:22:"field\_card\_image\_front";a:0:{}}}i:14;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Slithering Shade";s:22:"field\_card\_image\_front";a:0:{}}}i:15;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Douse in Gloom";s:22:"field\_card\_image\_front";a:0:{}}}i:16;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Seal of Fire";s:22:"field\_card\_image\_front";a:0:{}}}i:17;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Cackling Flames";s:22:"field\_card\_image\_front";a:0:{}}}i:18;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Ignorant Bliss";s:22:"field\_card\_image\_front";a:0:{}}}i:19;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Nihilistic Glee";s:22:"field\_card\_image\_front";a:0:{}}}i:20;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Rakdos Signet";s:22:"field\_card\_image\_front";a:0:{}}}i:21;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Taste for Mayhem";s:22:"field\_card\_image\_front";a:0:{}}}i:22;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Twinstrike";s:22:"field\_card\_image\_front";a:0:{}}}i:23;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Wrecking Ball";s:22:"field\_card\_image\_front";a:0:{}}}} 
+<section class="archive-deck" data-deck id="rakdos_bloodsport">
+<h2>Rakdos Bloodsport</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (21)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSadistic%5D+%5BAugermage%5D">Sadistic Augermage</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScorched%5D+%5BRusalka%5D">Scorched Rusalka</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTorpid%5D+%5BMoloch%5D">Torpid Moloch</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDemon%5D+%5BJester%5D">Demon's Jester</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDrekavac%5D">Drekavac</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGobhobbler%5D+%5BRats%5D">Gobhobbler Rats</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLyzolda,%5D+%5Bthe%5D+%5BBlood%5D+%5BWitch%5D">Lyzolda, the Blood Witch</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRagamuffyn%5D">Ragamuffyn</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRakdos%5D+%5BGuildmage%5D">Rakdos Guildmage</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRakdos%5D+%5BIckspitter%5D">Rakdos Ickspitter</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSlaughterhouse%5D+%5BBouncer%5D">Slaughterhouse Bouncer</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSlithering%5D+%5BShade%5D">Slithering Shade</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (7)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDouse%5D+%5Bin%5D+%5BGloom%5D">Douse in Gloom</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCackling%5D+%5BFlames%5D">Cackling Flames</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIgnorant%5D+%5BBliss%5D">Ignorant Bliss</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTwinstrike%5D">Twinstrike</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWrecking%5D+%5BBall%5D">Wrecking Ball</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (2)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRakdos%5D+%5BSignet%5D">Rakdos Signet</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (6)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeal%5D+%5Bof%5D+%5BFire%5D">Seal of Fire</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNihilistic%5D+%5BGlee%5D">Nihilistic Glee</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTaste%5D+%5Bfor%5D+%5BMayhem%5D">Taste for Mayhem</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (24)</h4>
+<ul>
+<li data-quantity="11"><span class="archive-deck-quantity">11</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D">Mountain</a></li>
+<li data-quantity="12"><span class="archive-deck-quantity">12</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D">Swamp</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRix%5D+%5BMaadi,%5D+%5BDungeon%5D+%5BPalace%5D">Rix Maadi, Dungeon Palace</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 For the sake of completeness, here were the changes I made to the Rakdos Bloodsport deck for version 1.0 of the Rakdos Hellbent Control deck. 
 

@@ -81,100 +81,76 @@ David's game plan is to gain card advantage with his lands and [Life from the Lo
 
 This deck also plays a lot of cool utility lands to get you out of tough spots. [The Tabernacle at Pendrell Vale](https://web.archive.org/web/20150602000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=The+Tabernacle+at+Pendrell+Vale) deals with creatures, [Glacial Chasm](https://web.archive.org/web/20150602000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Glacial+Chasm) stops damage, and [Wasteland](https://web.archive.org/web/20150602000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wasteland) can lock your opponent out of the game. The deck is pretty fun to play and has so much inevitability. Even if your opponent deals with your Marit Lage, it's only a matter of time before it comes right back with your land recursion.
 
-#### David Long’s Lands
-
-##### 
-
- ![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Sorcery (8)
-
-4 [Life from the Loam](https://web.archive.org/web/20150602000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLife%5D+%5Bfrom%5D+%5Bthe%5D+%5BLoam%5D) 4 [Gamble](https://web.archive.org/web/20150602000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGamble%5D) 
-
-##### Instant (8)
-
-4 [Punishing Fire](https://web.archive.org/web/20150602000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPunishing%5D+%5BFire%5D) 4 [Crop Rotation](https://web.archive.org/web/20150602000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrop%5D+%5BRotation%5D) 
-
-##### Artifact (4)
-
-4 [Mox Diamond](https://web.archive.org/web/20150602000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMox%5D+%5BDiamond%5D) 
-
-##### Enchantment (6)
-
-4 [Exploration](https://web.archive.org/web/20150602000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BExploration%5D) 2 [Manabond](https://web.archive.org/web/20150602000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BManabond%5D) 
-
-##### Land (34)
-
-4 [Thespian's Stage](https://web.archive.org/web/20150602000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThespian%5D+%5BStage%5D) 1 [Verdant Catacombs](https://web.archive.org/web/20150602000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVerdant%5D+%5BCatacombs%5D) 1 [Misty Rainforest](https://web.archive.org/web/20150602000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMisty%5D+%5BRainforest%5D) 4 [Grove of the Burnwillows](https://web.archive.org/web/20150602000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrove%5D+%5Bof%5D+%5Bthe%5D+%5BBurnwillows%5D) 3 [Dark Depths](https://web.archive.org/web/20150602000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDark%5D+%5BDepths%5D) 2 [Tranquil Thicket](https://web.archive.org/web/20150602000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTranquil%5D+%5BThicket%5D) 1 [Windswept Heath](https://web.archive.org/web/20150602000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWindswept%5D+%5BHeath%5D) 1 [Wooded Foothills](https://web.archive.org/web/20150602000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWooded%5D+%5BFoothills%5D) 1 [Forest](https://web.archive.org/web/20150602000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 4 [Rishadan Port](https://web.archive.org/web/20150602000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRishadan%5D+%5BPort%5D) 4 [Wasteland](https://web.archive.org/web/20150602000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWasteland%5D) 1 [Glacial Chasm](https://web.archive.org/web/20150602000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGlacial%5D+%5BChasm%5D) 3 [Maze of Ith](https://web.archive.org/web/20150602000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMaze%5D+%5Bof%5D+%5BIth%5D) 1 [Karakas](https://web.archive.org/web/20150602000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKarakas%5D) 1 [The Tabernacle at Pendrell Vale](https://web.archive.org/web/20150602000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThe%5D+%5BTabernacle%5D+%5Bat%5D+%5BPendrell%5D+%5BVale%5D) 2 [Taiga](https://web.archive.org/web/20150602000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTaiga%5D) 
-
-60 Cards 
-
-##### Sideboard (15)
-
-1 [Dark Depths](https://web.archive.org/web/20150602000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDark%5D+%5BDepths%5D) 1 [Emrakul, the Aeons Torn](https://web.archive.org/web/20150602000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEmrakul,%5D+%5Bthe%5D+%5BAeons%5D+%5BTorn%5D) 1 [Bojuka Bog](https://web.archive.org/web/20150602000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBojuka%5D+%5BBog%5D) 4 [Krosan Grip](https://web.archive.org/web/20150602000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKrosan%5D+%5BGrip%5D) 1 [Boseiju, Who Shelters All](https://web.archive.org/web/20150602000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBoseiju,%5D+%5BWho%5D+%5BShelters%5D+%5BAll%5D) 2 [Trinisphère](https://web.archive.org/web/20150602000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTrinisph%C3%A8re%5D) 4 [Sphere of Resistance](https://web.archive.org/web/20150602000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSphere%5D+%5Bof%5D+%5BResistance%5D) 1 [Choke](https://web.archive.org/web/20150602000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChoke%5D) 
-
-##### Red (8)
-
-4 [Punishing Fire](https://web.archive.org/web/20150602000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPunishing%5D+%5BFire%5D) 4 [Gamble](https://web.archive.org/web/20150602000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGamble%5D) 
-
-##### Green (19)
-
-4 [Life from the Loam](https://web.archive.org/web/20150602000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLife%5D+%5Bfrom%5D+%5Bthe%5D+%5BLoam%5D) 4 [Crop Rotation](https://web.archive.org/web/20150602000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrop%5D+%5BRotation%5D) 4 [Exploration](https://web.archive.org/web/20150602000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BExploration%5D) 2 [Manabond](https://web.archive.org/web/20150602000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BManabond%5D) 4 [Krosan Grip](https://web.archive.org/web/20150602000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKrosan%5D+%5BGrip%5D) 1 [Choke](https://web.archive.org/web/20150602000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChoke%5D) 
-
-##### Colorless (48)
-
-4 [Thespian's Stage](https://web.archive.org/web/20150602000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThespian%5D+%5BStage%5D) 1 [Verdant Catacombs](https://web.archive.org/web/20150602000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVerdant%5D+%5BCatacombs%5D) 1 [Misty Rainforest](https://web.archive.org/web/20150602000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMisty%5D+%5BRainforest%5D) 4 [Grove of the Burnwillows](https://web.archive.org/web/20150602000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrove%5D+%5Bof%5D+%5Bthe%5D+%5BBurnwillows%5D) 4 [Dark Depths](https://web.archive.org/web/20150602000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDark%5D+%5BDepths%5D) 2 [Tranquil Thicket](https://web.archive.org/web/20150602000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTranquil%5D+%5BThicket%5D) 1 [Windswept Heath](https://web.archive.org/web/20150602000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWindswept%5D+%5BHeath%5D) 1 [Wooded Foothills](https://web.archive.org/web/20150602000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWooded%5D+%5BFoothills%5D) 1 [Forest](https://web.archive.org/web/20150602000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 4 [Rishadan Port](https://web.archive.org/web/20150602000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRishadan%5D+%5BPort%5D) 4 [Mox Diamond](https://web.archive.org/web/20150602000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMox%5D+%5BDiamond%5D) 4 [Wasteland](https://web.archive.org/web/20150602000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWasteland%5D) 1 [Glacial Chasm](https://web.archive.org/web/20150602000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGlacial%5D+%5BChasm%5D) 3 [Maze of Ith](https://web.archive.org/web/20150602000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMaze%5D+%5Bof%5D+%5BIth%5D) 1 [Karakas](https://web.archive.org/web/20150602000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKarakas%5D) 1 [The Tabernacle at Pendrell Vale](https://web.archive.org/web/20150602000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThe%5D+%5BTabernacle%5D+%5Bat%5D+%5BPendrell%5D+%5BVale%5D) 2 [Taiga](https://web.archive.org/web/20150602000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTaiga%5D) 1 [Emrakul, the Aeons Torn](https://web.archive.org/web/20150602000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEmrakul,%5D+%5Bthe%5D+%5BAeons%5D+%5BTorn%5D) 1 [Bojuka Bog](https://web.archive.org/web/20150602000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBojuka%5D+%5BBog%5D) 1 [Boseiju, Who Shelters All](https://web.archive.org/web/20150602000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBoseiju,%5D+%5BWho%5D+%5BShelters%5D+%5BAll%5D) 2 [Trinisphère](https://web.archive.org/web/20150602000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTrinisph%C3%A8re%5D) 4 [Sphere of Resistance](https://web.archive.org/web/20150602000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSphere%5D+%5Bof%5D+%5BResistance%5D) 
-
-75 Cards 
-
-##### 1 (14)
-
-4 [Crop Rotation](https://web.archive.org/web/20150602000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrop%5D+%5BRotation%5D) 4 [Gamble](https://web.archive.org/web/20150602000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGamble%5D) 4 [Exploration](https://web.archive.org/web/20150602000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BExploration%5D) 2 [Manabond](https://web.archive.org/web/20150602000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BManabond%5D) 
-
-##### 2 (12)
-
-4 [Punishing Fire](https://web.archive.org/web/20150602000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPunishing%5D+%5BFire%5D) 4 [Life from the Loam](https://web.archive.org/web/20150602000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLife%5D+%5Bfrom%5D+%5Bthe%5D+%5BLoam%5D) 4 [Sphere of Resistance](https://web.archive.org/web/20150602000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSphere%5D+%5Bof%5D+%5BResistance%5D) 
-
-##### 3 (7)
-
-4 [Krosan Grip](https://web.archive.org/web/20150602000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKrosan%5D+%5BGrip%5D) 2 [Trinisphère](https://web.archive.org/web/20150602000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTrinisph%C3%A8re%5D) 1 [Choke](https://web.archive.org/web/20150602000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChoke%5D) 
-
-##### 15 (1)
-
-1 [Emrakul, the Aeons Torn](https://web.archive.org/web/20150602000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEmrakul,%5D+%5Bthe%5D+%5BAeons%5D+%5BTorn%5D) 
-
-34 Cards 
-
-##### Common (8)
-
-2 [Tranquil Thicket](https://web.archive.org/web/20150602000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTranquil%5D+%5BThicket%5D) 1 [Forest](https://web.archive.org/web/20150602000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 4 [Crop Rotation](https://web.archive.org/web/20150602000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrop%5D+%5BRotation%5D) 1 [Bojuka Bog](https://web.archive.org/web/20150602000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBojuka%5D+%5BBog%5D) 
-
-##### Uncommon (9)
-
-4 [Punishing Fire](https://web.archive.org/web/20150602000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPunishing%5D+%5BFire%5D) 4 [Krosan Grip](https://web.archive.org/web/20150602000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKrosan%5D+%5BGrip%5D) 1 [Choke](https://web.archive.org/web/20150602000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChoke%5D) 
-
-##### Rare (49)
-
-4 [Thespian's Stage](https://web.archive.org/web/20150602000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThespian%5D+%5BStage%5D) 1 [Verdant Catacombs](https://web.archive.org/web/20150602000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVerdant%5D+%5BCatacombs%5D) 1 [Misty Rainforest](https://web.archive.org/web/20150602000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMisty%5D+%5BRainforest%5D) 4 [Dark Depths](https://web.archive.org/web/20150602000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDark%5D+%5BDepths%5D) 4 [Life from the Loam](https://web.archive.org/web/20150602000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLife%5D+%5Bfrom%5D+%5Bthe%5D+%5BLoam%5D) 1 [Windswept Heath](https://web.archive.org/web/20150602000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWindswept%5D+%5BHeath%5D) 1 [Wooded Foothills](https://web.archive.org/web/20150602000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWooded%5D+%5BFoothills%5D) 4 [Rishadan Port](https://web.archive.org/web/20150602000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRishadan%5D+%5BPort%5D) 4 [Gamble](https://web.archive.org/web/20150602000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGamble%5D) 4 [Exploration](https://web.archive.org/web/20150602000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BExploration%5D) 2 [Manabond](https://web.archive.org/web/20150602000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BManabond%5D) 4 [Wasteland](https://web.archive.org/web/20150602000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWasteland%5D) 1 [Glacial Chasm](https://web.archive.org/web/20150602000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGlacial%5D+%5BChasm%5D) 3 [Maze of Ith](https://web.archive.org/web/20150602000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMaze%5D+%5Bof%5D+%5BIth%5D) 1 [Karakas](https://web.archive.org/web/20150602000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKarakas%5D) 1 [The Tabernacle at Pendrell Vale](https://web.archive.org/web/20150602000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThe%5D+%5BTabernacle%5D+%5Bat%5D+%5BPendrell%5D+%5BVale%5D) 2 [Taiga](https://web.archive.org/web/20150602000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTaiga%5D) 1 [Boseiju, Who Shelters All](https://web.archive.org/web/20150602000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBoseiju,%5D+%5BWho%5D+%5BShelters%5D+%5BAll%5D) 2 [Trinisphère](https://web.archive.org/web/20150602000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTrinisph%C3%A8re%5D) 4 [Sphere of Resistance](https://web.archive.org/web/20150602000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSphere%5D+%5Bof%5D+%5BResistance%5D) 
-
-##### Mythic (9)
-
-4 [Grove of the Burnwillows](https://web.archive.org/web/20150602000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrove%5D+%5Bof%5D+%5Bthe%5D+%5BBurnwillows%5D) 4 [Mox Diamond](https://web.archive.org/web/20150602000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMox%5D+%5BDiamond%5D) 1 [Emrakul, the Aeons Torn](https://web.archive.org/web/20150602000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEmrakul,%5D+%5Bthe%5D+%5BAeons%5D+%5BTorn%5D) 
-
-75 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Thespian%27s+Stage)
-
-[Deal Another Hand](https://web.archive.org/web/20150602000000/http://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Wasteland)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Exploration)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Maze+of+Ith)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Crop+Rotation)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Exploration)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Life+from+the+Loam)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Wasteland)
+<section class="archive-deck" data-deck id="david_longs_lands">
+<h2>David Long’s Lands</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Sorcery (8)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLife%5D+%5Bfrom%5D+%5Bthe%5D+%5BLoam%5D">Life from the Loam</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGamble%5D">Gamble</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (8)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPunishing%5D+%5BFire%5D">Punishing Fire</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrop%5D+%5BRotation%5D">Crop Rotation</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMox%5D+%5BDiamond%5D">Mox Diamond</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (6)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BExploration%5D">Exploration</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BManabond%5D">Manabond</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (34)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThespian%5D+%5BStage%5D">Thespian's Stage</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVerdant%5D+%5BCatacombs%5D">Verdant Catacombs</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMisty%5D+%5BRainforest%5D">Misty Rainforest</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrove%5D+%5Bof%5D+%5Bthe%5D+%5BBurnwillows%5D">Grove of the Burnwillows</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDark%5D+%5BDepths%5D">Dark Depths</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTranquil%5D+%5BThicket%5D">Tranquil Thicket</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWindswept%5D+%5BHeath%5D">Windswept Heath</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWooded%5D+%5BFoothills%5D">Wooded Foothills</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D">Forest</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRishadan%5D+%5BPort%5D">Rishadan Port</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWasteland%5D">Wasteland</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGlacial%5D+%5BChasm%5D">Glacial Chasm</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMaze%5D+%5Bof%5D+%5BIth%5D">Maze of Ith</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKarakas%5D">Karakas</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThe%5D+%5BTabernacle%5D+%5Bat%5D+%5BPendrell%5D+%5BVale%5D">The Tabernacle at Pendrell Vale</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTaiga%5D">Taiga</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (15)</h3>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDark%5D+%5BDepths%5D">Dark Depths</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEmrakul,%5D+%5Bthe%5D+%5BAeons%5D+%5BTorn%5D">Emrakul, the Aeons Torn</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBojuka%5D+%5BBog%5D">Bojuka Bog</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKrosan%5D+%5BGrip%5D">Krosan Grip</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBoseiju,%5D+%5BWho%5D+%5BShelters%5D+%5BAll%5D">Boseiju, Who Shelters All</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTrinisph%C3%A8re%5D">Trinisphère</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSphere%5D+%5Bof%5D+%5BResistance%5D">Sphere of Resistance</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChoke%5D">Choke</a></li>
+</ul>
+</div>
+</div>
+</div>
+</section>

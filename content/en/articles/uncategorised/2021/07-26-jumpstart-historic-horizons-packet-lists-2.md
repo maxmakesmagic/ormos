@@ -95,93 +95,52 @@ If you haven't acquired these lands before, they'll also be added to your collec
 
 ***(Editor's Note: The packet lists below pull the newest printing of each card automatically from*** [***Gatherer***](https://web.archive.org/web/20210726000000/https://gatherer.wizards.com/Pages/Default.aspx)***, including printings which are not in this product. These packet lists are not card-for-card product displays but rather interactive lists of the cards included in each packet. Additionally, card images for new* Jumpstart: Historic Horizons *cards will appear in packet lists at a later time.)***
 
-#### Animated
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (4)
-
-1 [Floodhound](https://web.archive.org/web/20210726000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFloodhound%5D) 1 [Burdened Aerialist](https://web.archive.org/web/20210726000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBurdened%5D+%5BAerialist%5D) 1 [Animating Faerie](https://web.archive.org/web/20210726000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAnimating%5D+%5BFaerie%5D) 1 [Skilled Animator](https://web.archive.org/web/20210726000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkilled%5D+%5BAnimator%5D) 
-
-##### Sorcery (2)
-
-1 [Hard Evidence](https://web.archive.org/web/20210726000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHard%5D+%5BEvidence%5D) 1 [Rise and Shine](https://web.archive.org/web/20210726000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRise%5D+%5Band%5D+%5BShine%5D) 
-
-##### Instant (1)
-
-1 [Resculpt](https://web.archive.org/web/20210726000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BResculpt%5D) 
-
-##### Artifact (3)
-
-1 [Witching Well](https://web.archive.org/web/20210726000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWitching%5D+%5BWell%5D) 1 [Giant's Amulet](https://web.archive.org/web/20210726000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGiant%5D+%5BAmulet%5D) 1 [Icy Manipulator](https://web.archive.org/web/20210726000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIcy%5D+%5BManipulator%5D) 
-
-##### Other (1)
-
-1 Ethereal Grasp 
-
-11 Cards 
-
-##### Blue (9)
-
-1 [Floodhound](https://web.archive.org/web/20210726000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFloodhound%5D) 1 [Witching Well](https://web.archive.org/web/20210726000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWitching%5D+%5BWell%5D) 1 [Burdened Aerialist](https://web.archive.org/web/20210726000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBurdened%5D+%5BAerialist%5D) 1 [Hard Evidence](https://web.archive.org/web/20210726000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHard%5D+%5BEvidence%5D) 1 [Resculpt](https://web.archive.org/web/20210726000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BResculpt%5D) 1 [Animating Faerie](https://web.archive.org/web/20210726000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAnimating%5D+%5BFaerie%5D) 1 [Skilled Animator](https://web.archive.org/web/20210726000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkilled%5D+%5BAnimator%5D) 1 [Rise and Shine](https://web.archive.org/web/20210726000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRise%5D+%5Band%5D+%5BShine%5D) 1 [Giant's Amulet](https://web.archive.org/web/20210726000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGiant%5D+%5BAmulet%5D) 
-
-##### Colorless (2)
-
-1 [Icy Manipulator](https://web.archive.org/web/20210726000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIcy%5D+%5BManipulator%5D) 1 Ethereal Grasp 
-
-11 Cards 
-
-##### 1 (4)
-
-1 [Floodhound](https://web.archive.org/web/20210726000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFloodhound%5D) 1 [Witching Well](https://web.archive.org/web/20210726000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWitching%5D+%5BWell%5D) 1 [Hard Evidence](https://web.archive.org/web/20210726000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHard%5D+%5BEvidence%5D) 1 [Giant's Amulet](https://web.archive.org/web/20210726000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGiant%5D+%5BAmulet%5D) 
-
-##### 2 (2)
-
-1 [Resculpt](https://web.archive.org/web/20210726000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BResculpt%5D) 1 [Rise and Shine](https://web.archive.org/web/20210726000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRise%5D+%5Band%5D+%5BShine%5D) 
-
-##### 3 (3)
-
-1 [Burdened Aerialist](https://web.archive.org/web/20210726000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBurdened%5D+%5BAerialist%5D) 1 [Animating Faerie](https://web.archive.org/web/20210726000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAnimating%5D+%5BFaerie%5D) 1 [Skilled Animator](https://web.archive.org/web/20210726000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkilled%5D+%5BAnimator%5D) 
-
-##### 4 (1)
-
-1 [Icy Manipulator](https://web.archive.org/web/20210726000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIcy%5D+%5BManipulator%5D) 
-
-10 Cards 
-
-##### Common (6)
-
-1 [Floodhound](https://web.archive.org/web/20210726000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFloodhound%5D) 1 [Witching Well](https://web.archive.org/web/20210726000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWitching%5D+%5BWell%5D) 1 [Burdened Aerialist](https://web.archive.org/web/20210726000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBurdened%5D+%5BAerialist%5D) 1 [Hard Evidence](https://web.archive.org/web/20210726000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHard%5D+%5BEvidence%5D) 1 [Resculpt](https://web.archive.org/web/20210726000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BResculpt%5D) 1 Ethereal Grasp 
-
-##### Uncommon (4)
-
-1 [Animating Faerie](https://web.archive.org/web/20210726000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAnimating%5D+%5BFaerie%5D) 1 [Skilled Animator](https://web.archive.org/web/20210726000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkilled%5D+%5BAnimator%5D) 1 [Giant's Amulet](https://web.archive.org/web/20210726000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGiant%5D+%5BAmulet%5D) 1 [Icy Manipulator](https://web.archive.org/web/20210726000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIcy%5D+%5BManipulator%5D) 
-
-##### Rare (1)
-
-1 [Rise and Shine](https://web.archive.org/web/20210726000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRise%5D+%5Band%5D+%5BShine%5D) 
-
-11 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Floodhound)
-
-[Deal Another Hand](https://web.archive.org/web/20210726000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Resculpt)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Icy+Manipulator)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Burdened+Aerialist)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Animating+Faerie)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Hard+Evidence)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Floodhound)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Giant%27s+Amulet)
-
-a:11:{i:0;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Floodhound";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Witching Well";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Burdened Aerialist";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Hard Evidence";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Resculpt";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Animating Faerie";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Skilled Animator";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Rise and Shine";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Giant's Amulet";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Icy Manipulator";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:5:"Other";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";N;s:22:"field\_card\_image\_front";N;}}} 
+<section class="archive-deck" data-deck id="animated">
+<h2>Animated</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (11)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (4)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFloodhound%5D">Floodhound</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBurdened%5D+%5BAerialist%5D">Burdened Aerialist</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAnimating%5D+%5BFaerie%5D">Animating Faerie</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkilled%5D+%5BAnimator%5D">Skilled Animator</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (2)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHard%5D+%5BEvidence%5D">Hard Evidence</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRise%5D+%5Band%5D+%5BShine%5D">Rise and Shine</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (1)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BResculpt%5D">Resculpt</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (3)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWitching%5D+%5BWell%5D">Witching Well</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGiant%5D+%5BAmulet%5D">Giant's Amulet</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIcy%5D+%5BManipulator%5D">Icy Manipulator</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Other (1)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Ethereal+Grasp">Ethereal Grasp</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 <table><thead><tr><th>Card</th>&#10;			<th>Appears</th>&#10;			<th>Card</th>&#10;			<th>Appears</th>&#10;			<th>Card</th>&#10;			<th>Appears</th>&#10;			<th>Card</th>&#10;			<th>Appears</th>&#10;		</tr></thead><tbody><tr><td><a href="https://web.archive.org/web/20210726000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Witching+Well">Witching Well</a></td>&#10;			<td>50%</td>&#10;			<td><a href="https://web.archive.org/web/20210726000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Weapon+Rack">Weapon Rack</a></td>&#10;			<td>50%</td>&#10;			<td>–</td>&#10;			<td>–</td>&#10;			<td>–</td>&#10;			<td>–</td>&#10;		</tr><tr><td><a href="https://web.archive.org/web/20210726000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Burdened+Aerialist">Burdened Aerialist</a></td>&#10;			<td>50%</td>&#10;			<td><a href="https://web.archive.org/web/20210726000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sailor+of+Means">Sailor of Means</a></td>&#10;			<td>25%</td>&#10;			<td><a href="https://web.archive.org/web/20210726000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aviation+Pioneer">Aviation Pioneer</a></td>&#10;			<td>25%</td>&#10;			<td>–</td>&#10;			<td>–</td>&#10;		</tr><tr><td><a href="https://web.archive.org/web/20210726000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Icy+Manipulator">Icy Manipulator</a></td>&#10;			<td>50%</td>&#10;			<td><a href="https://web.archive.org/web/20210726000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Turn+into+a+Pumpkin">Turn into a Pumpkin</a></td>&#10;			<td>50%</td>&#10;			<td>–</td>&#10;			<td>–</td>&#10;			<td>–</td>&#10;			<td>–</td>&#10;		</tr><tr><td><a href="https://web.archive.org/web/20210726000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ethereal+Grasp">Ethereal Grasp</a></td>&#10;			<td>67%</td>&#10;			<td><a href="https://web.archive.org/web/20210726000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tome+of+the+Infinite">Tome of the Infinite</a></td>&#10;			<td>33%</td>&#10;			<td>–</td>&#10;			<td>–</td>&#10;			<td>–</td>&#10;			<td>–</td>&#10;		</tr></tbody></table>
 

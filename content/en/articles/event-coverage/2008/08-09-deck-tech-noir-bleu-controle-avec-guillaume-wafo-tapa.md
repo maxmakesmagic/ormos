@@ -61,118 +61,75 @@ Comme ce précédent *deck*, il est basé autour de [Teferi, Mage of Zhalfir](ht
 
 Guillaume Wafo-Tapa savait déjà qu'il voulait jouer un *deck* contrôle, sa technique favorite, et hésitait entre cette version et le fameux *deck* Quick 'n Toast qu'il a popularisé il y a quelques semaines. Mais estimant que les réponses de Quick 'n Toast n'étaient pas adaptées au format (rempli de *decks* mono rouge et comptant trop de créatures résistantes), et attiré par la carte [Remove Soul](https://web.archive.org/web/20080809000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Remove+Soul) (Retrait d'âme), il a suivi la piste du noir-bleu et est arrivé à ce *deck*. Sa grande faiblesse reste cependant, selon lui, mono-rouge, qu'il espère éviter de trop rencontrer ce week-end.
 
-#### Guillaume Wafo-Tapa
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (5)
-
-1 [Platinum Angel](https://web.archive.org/web/20080809000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlatinum%5D+%5BAngel%5D) 2 [Oona, Queen of the Fae](https://web.archive.org/web/20080809000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOona,%5D+%5BQueen%5D+%5Bof%5D+%5Bthe%5D+%5BFae%5D) 2 [Teferi, Mage of Zhalfir](https://web.archive.org/web/20080809000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTeferi,%5D+%5BMage%5D+%5Bof%5D+%5BZhalfir%5D) 
-
-##### Sorcery (7)
-
-4 [Ancestral Vision](https://web.archive.org/web/20080809000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAncestral%5D+%5BVision%5D) 3 [Damnation](https://web.archive.org/web/20080809000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDamnation%5D) 
-
-##### Instant (21)
-
-3 [Mystical Teachings](https://web.archive.org/web/20080809000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMystical%5D+%5BTeachings%5D) 4 [Rune Snag](https://web.archive.org/web/20080809000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRune%5D+%5BSnag%5D) 4 [Remove Soul](https://web.archive.org/web/20080809000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRemove%5D+%5BSoul%5D) 4 [Cryptic Command](https://web.archive.org/web/20080809000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCryptic%5D+%5BCommand%5D) 2 [Pact of Negation](https://web.archive.org/web/20080809000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPact%5D+%5Bof%5D+%5BNegation%5D) 3 [Terror](https://web.archive.org/web/20080809000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTerror%5D) 1 [Slaughter Pact](https://web.archive.org/web/20080809000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSlaughter%5D+%5BPact%5D) 
-
-##### Land (26)
-
-3 [Desert](https://web.archive.org/web/20080809000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDesert%5D) 3 [Secluded Glen](https://web.archive.org/web/20080809000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSecluded%5D+%5BGlen%5D) 3 [Underground River](https://web.archive.org/web/20080809000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUnderground%5D+%5BRiver%5D) 3 [Sunken Ruins](https://web.archive.org/web/20080809000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSunken%5D+%5BRuins%5D) 4 [Dreadship Reef](https://web.archive.org/web/20080809000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDreadship%5D+%5BReef%5D) 2 [Reflecting Pool](https://web.archive.org/web/20080809000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReflecting%5D+%5BPool%5D) 8 [Island](https://web.archive.org/web/20080809000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 
-
-##### Tribal instant (1)
-
-1 [Nameless Inversion](https://web.archive.org/web/20080809000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNameless%5D+%5BInversion%5D) 
-
-60 Cards 
-
-##### Sideboard (15)
-
-1 [Oona, Queen of the Fae](https://web.archive.org/web/20080809000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOona,%5D+%5BQueen%5D+%5Bof%5D+%5Bthe%5D+%5BFae%5D) 1 [Pact of Negation](https://web.archive.org/web/20080809000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPact%5D+%5Bof%5D+%5BNegation%5D) 1 [Damnation](https://web.archive.org/web/20080809000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDamnation%5D) 4 [Consign to Dream](https://web.archive.org/web/20080809000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BConsign%5D+%5Bto%5D+%5BDream%5D) 2 [Flashfreeze](https://web.archive.org/web/20080809000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlashfreeze%5D) 1 [Haunting Hymn](https://web.archive.org/web/20080809000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHaunting%5D+%5BHymn%5D) 1 [Mind Shatter](https://web.archive.org/web/20080809000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMind%5D+%5BShatter%5D) 1 [Extirpate](https://web.archive.org/web/20080809000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BExtirpate%5D) 1 [Eyeblight's Ending](https://web.archive.org/web/20080809000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEyeblight%5D+%5BEnding%5D) 2 [Vendilion Clique](https://web.archive.org/web/20080809000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVendilion%5D+%5BClique%5D) 
-
-##### Blue (32)
-
-2 [Teferi, Mage of Zhalfir](https://web.archive.org/web/20080809000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTeferi,%5D+%5BMage%5D+%5Bof%5D+%5BZhalfir%5D) 3 [Mystical Teachings](https://web.archive.org/web/20080809000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMystical%5D+%5BTeachings%5D) 4 [Ancestral Vision](https://web.archive.org/web/20080809000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAncestral%5D+%5BVision%5D) 4 [Rune Snag](https://web.archive.org/web/20080809000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRune%5D+%5BSnag%5D) 4 [Remove Soul](https://web.archive.org/web/20080809000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRemove%5D+%5BSoul%5D) 4 [Cryptic Command](https://web.archive.org/web/20080809000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCryptic%5D+%5BCommand%5D) 3 [Pact of Negation](https://web.archive.org/web/20080809000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPact%5D+%5Bof%5D+%5BNegation%5D) 4 [Consign to Dream](https://web.archive.org/web/20080809000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BConsign%5D+%5Bto%5D+%5BDream%5D) 2 [Flashfreeze](https://web.archive.org/web/20080809000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlashfreeze%5D) 2 [Vendilion Clique](https://web.archive.org/web/20080809000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVendilion%5D+%5BClique%5D) 
-
-##### Black (13)
-
-3 [Terror](https://web.archive.org/web/20080809000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTerror%5D) 1 [Nameless Inversion](https://web.archive.org/web/20080809000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNameless%5D+%5BInversion%5D) 4 [Damnation](https://web.archive.org/web/20080809000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDamnation%5D) 1 [Slaughter Pact](https://web.archive.org/web/20080809000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSlaughter%5D+%5BPact%5D) 1 [Haunting Hymn](https://web.archive.org/web/20080809000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHaunting%5D+%5BHymn%5D) 1 [Mind Shatter](https://web.archive.org/web/20080809000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMind%5D+%5BShatter%5D) 1 [Extirpate](https://web.archive.org/web/20080809000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BExtirpate%5D) 1 [Eyeblight's Ending](https://web.archive.org/web/20080809000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEyeblight%5D+%5BEnding%5D) 
-
-##### Multi colored (3)
-
-3 [Oona, Queen of the Fae](https://web.archive.org/web/20080809000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOona,%5D+%5BQueen%5D+%5Bof%5D+%5Bthe%5D+%5BFae%5D) 
-
-##### Colorless (27)
-
-3 [Desert](https://web.archive.org/web/20080809000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDesert%5D) 3 [Secluded Glen](https://web.archive.org/web/20080809000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSecluded%5D+%5BGlen%5D) 3 [Underground River](https://web.archive.org/web/20080809000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUnderground%5D+%5BRiver%5D) 3 [Sunken Ruins](https://web.archive.org/web/20080809000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSunken%5D+%5BRuins%5D) 4 [Dreadship Reef](https://web.archive.org/web/20080809000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDreadship%5D+%5BReef%5D) 2 [Reflecting Pool](https://web.archive.org/web/20080809000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReflecting%5D+%5BPool%5D) 8 [Island](https://web.archive.org/web/20080809000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 1 [Platinum Angel](https://web.archive.org/web/20080809000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlatinum%5D+%5BAngel%5D) 
-
-75 Cards 
-
-##### 1 (1)
-
-1 [Extirpate](https://web.archive.org/web/20080809000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BExtirpate%5D) 
-
-##### 2 (15)
-
-4 [Rune Snag](https://web.archive.org/web/20080809000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRune%5D+%5BSnag%5D) 4 [Remove Soul](https://web.archive.org/web/20080809000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRemove%5D+%5BSoul%5D) 3 [Terror](https://web.archive.org/web/20080809000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTerror%5D) 1 [Nameless Inversion](https://web.archive.org/web/20080809000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNameless%5D+%5BInversion%5D) 2 [Flashfreeze](https://web.archive.org/web/20080809000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlashfreeze%5D) 1 [Mind Shatter](https://web.archive.org/web/20080809000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMind%5D+%5BShatter%5D) 
-
-##### 3 (7)
-
-4 [Consign to Dream](https://web.archive.org/web/20080809000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BConsign%5D+%5Bto%5D+%5BDream%5D) 1 [Eyeblight's Ending](https://web.archive.org/web/20080809000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEyeblight%5D+%5BEnding%5D) 2 [Vendilion Clique](https://web.archive.org/web/20080809000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVendilion%5D+%5BClique%5D) 
-
-##### 4 (11)
-
-3 [Mystical Teachings](https://web.archive.org/web/20080809000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMystical%5D+%5BTeachings%5D) 4 [Cryptic Command](https://web.archive.org/web/20080809000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCryptic%5D+%5BCommand%5D) 4 [Damnation](https://web.archive.org/web/20080809000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDamnation%5D) 
-
-##### 5 (2)
-
-2 [Teferi, Mage of Zhalfir](https://web.archive.org/web/20080809000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTeferi,%5D+%5BMage%5D+%5Bof%5D+%5BZhalfir%5D) 
-
-##### 6 (4)
-
-3 [Oona, Queen of the Fae](https://web.archive.org/web/20080809000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOona,%5D+%5BQueen%5D+%5Bof%5D+%5Bthe%5D+%5BFae%5D) 1 [Haunting Hymn](https://web.archive.org/web/20080809000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHaunting%5D+%5BHymn%5D) 
-
-##### 7 (1)
-
-1 [Platinum Angel](https://web.archive.org/web/20080809000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlatinum%5D+%5BAngel%5D) 
-
-41 Cards 
-
-##### Common (25)
-
-8 [Island](https://web.archive.org/web/20080809000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 4 [Rune Snag](https://web.archive.org/web/20080809000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRune%5D+%5BSnag%5D) 4 [Remove Soul](https://web.archive.org/web/20080809000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRemove%5D+%5BSoul%5D) 3 [Terror](https://web.archive.org/web/20080809000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTerror%5D) 1 [Nameless Inversion](https://web.archive.org/web/20080809000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNameless%5D+%5BInversion%5D) 4 [Consign to Dream](https://web.archive.org/web/20080809000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BConsign%5D+%5Bto%5D+%5BDream%5D) 1 [Eyeblight's Ending](https://web.archive.org/web/20080809000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEyeblight%5D+%5BEnding%5D) 
-
-##### Uncommon (13)
-
-3 [Desert](https://web.archive.org/web/20080809000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDesert%5D) 4 [Dreadship Reef](https://web.archive.org/web/20080809000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDreadship%5D+%5BReef%5D) 3 [Mystical Teachings](https://web.archive.org/web/20080809000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMystical%5D+%5BTeachings%5D) 2 [Flashfreeze](https://web.archive.org/web/20080809000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlashfreeze%5D) 1 [Haunting Hymn](https://web.archive.org/web/20080809000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHaunting%5D+%5BHymn%5D) 
-
-##### Rare (22)
-
-3 [Secluded Glen](https://web.archive.org/web/20080809000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSecluded%5D+%5BGlen%5D) 3 [Underground River](https://web.archive.org/web/20080809000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUnderground%5D+%5BRiver%5D) 2 [Reflecting Pool](https://web.archive.org/web/20080809000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReflecting%5D+%5BPool%5D) 1 [Platinum Angel](https://web.archive.org/web/20080809000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlatinum%5D+%5BAngel%5D) 3 [Oona, Queen of the Fae](https://web.archive.org/web/20080809000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOona,%5D+%5BQueen%5D+%5Bof%5D+%5Bthe%5D+%5BFae%5D) 4 [Cryptic Command](https://web.archive.org/web/20080809000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCryptic%5D+%5BCommand%5D) 3 [Pact of Negation](https://web.archive.org/web/20080809000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPact%5D+%5Bof%5D+%5BNegation%5D) 1 [Slaughter Pact](https://web.archive.org/web/20080809000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSlaughter%5D+%5BPact%5D) 1 [Mind Shatter](https://web.archive.org/web/20080809000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMind%5D+%5BShatter%5D) 1 [Extirpate](https://web.archive.org/web/20080809000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BExtirpate%5D) 
-
-##### Mythic (15)
-
-3 [Sunken Ruins](https://web.archive.org/web/20080809000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSunken%5D+%5BRuins%5D) 2 [Teferi, Mage of Zhalfir](https://web.archive.org/web/20080809000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTeferi,%5D+%5BMage%5D+%5Bof%5D+%5BZhalfir%5D) 4 [Ancestral Vision](https://web.archive.org/web/20080809000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAncestral%5D+%5BVision%5D) 4 [Damnation](https://web.archive.org/web/20080809000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDamnation%5D) 2 [Vendilion Clique](https://web.archive.org/web/20080809000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVendilion%5D+%5BClique%5D) 
-
-75 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Desert)
-
-[Deal Another Hand](https://web.archive.org/web/20080809000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Cryptic+Command)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Damnation)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Cryptic+Command)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Rune+Snag)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mystical+Teachings)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mystical+Teachings)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Dreadship+Reef)
-
-a:27:{i:0;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Desert";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"3";}i:1;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Secluded Glen";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"3";}i:2;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Underground River";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"3";}i:3;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Sunken Ruins";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"3";}i:4;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Dreadship Reef";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";}i:5;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Reflecting Pool";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"2";}i:6;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Island";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"8";}i:7;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Platinum Angel";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:8;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:22:"Oona, Queen of the Fae";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";}i:9;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:23:"Teferi, Mage of Zhalfir";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";}i:10;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Mystical Teachings";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"3";}i:11;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Ancestral Vision";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";}i:12;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Rune Snag";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";}i:13;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Remove Soul";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";}i:14;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Cryptic Command";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";}i:15;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Pact of Negation";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"2";}i:16;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Terror";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"3";}i:17;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Nameless Inversion";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:14:"tribal instant";s:10:"deck\_count";s:1:"1";}i:18;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Damnation";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"3";}i:19;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Slaughter Pact";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";}i:20;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Consign to Dream";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";i:0;}i:21;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Flashfreeze";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";i:0;}i:22;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Haunting Hymn";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";i:0;}i:23;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Mind Shatter";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";i:0;}i:24;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Extirpate";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";i:0;}i:25;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Eyeblight's Ending";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:14:"tribal instant";s:10:"deck\_count";i:0;}i:26;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Vendilion Clique";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";i:0;}}
+<section class="archive-deck" data-deck id="guillaume_wafo-tapa">
+<h2>Guillaume Wafo-Tapa</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (5)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlatinum%5D+%5BAngel%5D">Platinum Angel</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOona,%5D+%5BQueen%5D+%5Bof%5D+%5Bthe%5D+%5BFae%5D">Oona, Queen of the Fae</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTeferi,%5D+%5BMage%5D+%5Bof%5D+%5BZhalfir%5D">Teferi, Mage of Zhalfir</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (7)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAncestral%5D+%5BVision%5D">Ancestral Vision</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDamnation%5D">Damnation</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (21)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMystical%5D+%5BTeachings%5D">Mystical Teachings</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRune%5D+%5BSnag%5D">Rune Snag</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRemove%5D+%5BSoul%5D">Remove Soul</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCryptic%5D+%5BCommand%5D">Cryptic Command</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPact%5D+%5Bof%5D+%5BNegation%5D">Pact of Negation</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTerror%5D">Terror</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSlaughter%5D+%5BPact%5D">Slaughter Pact</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (26)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDesert%5D">Desert</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSecluded%5D+%5BGlen%5D">Secluded Glen</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUnderground%5D+%5BRiver%5D">Underground River</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSunken%5D+%5BRuins%5D">Sunken Ruins</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDreadship%5D+%5BReef%5D">Dreadship Reef</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReflecting%5D+%5BPool%5D">Reflecting Pool</a></li>
+<li data-quantity="8"><span class="archive-deck-quantity">8</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D">Island</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Tribal instant (1)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNameless%5D+%5BInversion%5D">Nameless Inversion</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (15)</h3>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOona,%5D+%5BQueen%5D+%5Bof%5D+%5Bthe%5D+%5BFae%5D">Oona, Queen of the Fae</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPact%5D+%5Bof%5D+%5BNegation%5D">Pact of Negation</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDamnation%5D">Damnation</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BConsign%5D+%5Bto%5D+%5BDream%5D">Consign to Dream</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlashfreeze%5D">Flashfreeze</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHaunting%5D+%5BHymn%5D">Haunting Hymn</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMind%5D+%5BShatter%5D">Mind Shatter</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BExtirpate%5D">Extirpate</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEyeblight%5D+%5BEnding%5D">Eyeblight's Ending</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVendilion%5D+%5BClique%5D">Vendilion Clique</a></li>
+</ul>
+</div>
+</div>
+</div>
+</section>

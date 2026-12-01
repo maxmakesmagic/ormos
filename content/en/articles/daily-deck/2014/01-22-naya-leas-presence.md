@@ -77,119 +77,71 @@ When a Block deck finishes well in a Standard tournament, it’s time to take a 
 
   
 
-#### JonteB's Naya Midrange
-
-##### 
-
-[![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)](https://web.archive.org/web/20140122000000/http://magic.wizards.com/en/decklist/deck-list-5024202b47486b5b686b9b1b8c1fdd63.txt?n=JonteB%27s%20Naya%20Midrange)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Planeswalker (8)
-
-4 [Elspeth, Sun's Champion](https://web.archive.org/web/20140122000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Elspeth,]+[Sun]+[Champion]) 4 [Xenagos, the Reveler](https://web.archive.org/web/20140122000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Xenagos,]+[the]+[Reveler]) 
-
-##### Creature (17)
-
-1 [Arbor Colossus](https://web.archive.org/web/20140122000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Arbor]+[Colossus]) 4 [Polukranos, World Eater](https://web.archive.org/web/20140122000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Polukranos,]+[World]+[Eater]) 4 [Stormbreath Dragon](https://web.archive.org/web/20140122000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Stormbreath]+[Dragon]) 4 [Sylvan Caryatid](https://web.archive.org/web/20140122000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sylvan]+[Caryatid]) 4 [Voyaging Satyr](https://web.archive.org/web/20140122000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Voyaging]+[Satyr]) 
-
-##### Instant (4)
-
-2 [Lightning Strike](https://web.archive.org/web/20140122000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Lightning]+[Strike]) 2 [Magma Jet](https://web.archive.org/web/20140122000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Magma]+[Jet]) 
-
-##### Enchantment (7)
-
-3 [Chained to the Rocks](https://web.archive.org/web/20140122000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Chained]+[to]+[the]+[Rocks]) 4 [Nylea's Presence](https://web.archive.org/web/20140122000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Nylea]+[Presence]) 
-
-##### Land (24)
-
-8 [Forest](https://web.archive.org/web/20140122000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Forest]) 5 [Mountain](https://web.archive.org/web/20140122000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mountain]) 3 [Plains](https://web.archive.org/web/20140122000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Plains]) 4 [Temple of Abandon](https://web.archive.org/web/20140122000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Temple]+[of]+[Abandon]) 4 [Temple of Triumph](https://web.archive.org/web/20140122000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Temple]+[of]+[Triumph]) 
-
-60 Cards 
-
-##### Sideboard (15)
-
-1 [Chained to the Rocks](https://web.archive.org/web/20140122000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Chained]+[to]+[the]+[Rocks]) 1 [Lightning Strike](https://web.archive.org/web/20140122000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Lightning]+[Strike]) 1 [Bow of Nylea](https://web.archive.org/web/20140122000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Bow]+[of]+[Nylea]) 3 [Destructive Revelry](https://web.archive.org/web/20140122000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Destructive]+[Revelry]) 2 [Glare of Heresy](https://web.archive.org/web/20140122000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Glare]+[of]+[Heresy]) 4 [Mistcutter Hydra](https://web.archive.org/web/20140122000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mistcutter]+[Hydra]) 3 [Peak Eruption](https://web.archive.org/web/20140122000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Peak]+[Eruption]) 
-
-##### White (10)
-
-4 [Chained to the Rocks](https://web.archive.org/web/20140122000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Chained]+[to]+[the]+[Rocks]) 4 [Elspeth, Sun's Champion](https://web.archive.org/web/20140122000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Elspeth,]+[Sun]+[Champion]) 2 [Glare of Heresy](https://web.archive.org/web/20140122000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Glare]+[of]+[Heresy]) 
-
-##### Red (12)
-
-4 [Stormbreath Dragon](https://web.archive.org/web/20140122000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Stormbreath]+[Dragon]) 3 [Lightning Strike](https://web.archive.org/web/20140122000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Lightning]+[Strike]) 2 [Magma Jet](https://web.archive.org/web/20140122000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Magma]+[Jet]) 3 [Peak Eruption](https://web.archive.org/web/20140122000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Peak]+[Eruption]) 
-
-##### Green (22)
-
-1 [Arbor Colossus](https://web.archive.org/web/20140122000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Arbor]+[Colossus]) 4 [Polukranos, World Eater](https://web.archive.org/web/20140122000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Polukranos,]+[World]+[Eater]) 4 [Sylvan Caryatid](https://web.archive.org/web/20140122000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sylvan]+[Caryatid]) 4 [Voyaging Satyr](https://web.archive.org/web/20140122000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Voyaging]+[Satyr]) 4 [Nylea's Presence](https://web.archive.org/web/20140122000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Nylea]+[Presence]) 1 [Bow of Nylea](https://web.archive.org/web/20140122000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Bow]+[of]+[Nylea]) 4 [Mistcutter Hydra](https://web.archive.org/web/20140122000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mistcutter]+[Hydra]) 
-
-##### Multi colored (7)
-
-4 [Xenagos, the Reveler](https://web.archive.org/web/20140122000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Xenagos,]+[the]+[Reveler]) 3 [Destructive Revelry](https://web.archive.org/web/20140122000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Destructive]+[Revelry]) 
-
-##### Colorless (24)
-
-8 [Forest](https://web.archive.org/web/20140122000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Forest]) 5 [Mountain](https://web.archive.org/web/20140122000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mountain]) 3 [Plains](https://web.archive.org/web/20140122000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Plains]) 4 [Temple of Abandon](https://web.archive.org/web/20140122000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Temple]+[of]+[Abandon]) 4 [Temple of Triumph](https://web.archive.org/web/20140122000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Temple]+[of]+[Triumph]) 
-
-75 Cards 
-
-##### 1 (8)
-
-4 [Chained to the Rocks](https://web.archive.org/web/20140122000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Chained]+[to]+[the]+[Rocks]) 4 [Mistcutter Hydra](https://web.archive.org/web/20140122000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mistcutter]+[Hydra]) 
-
-##### 2 (22)
-
-4 [Sylvan Caryatid](https://web.archive.org/web/20140122000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sylvan]+[Caryatid]) 4 [Voyaging Satyr](https://web.archive.org/web/20140122000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Voyaging]+[Satyr]) 3 [Lightning Strike](https://web.archive.org/web/20140122000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Lightning]+[Strike]) 2 [Magma Jet](https://web.archive.org/web/20140122000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Magma]+[Jet]) 4 [Nylea's Presence](https://web.archive.org/web/20140122000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Nylea]+[Presence]) 3 [Destructive Revelry](https://web.archive.org/web/20140122000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Destructive]+[Revelry]) 2 [Glare of Heresy](https://web.archive.org/web/20140122000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Glare]+[of]+[Heresy]) 
-
-##### 3 (4)
-
-1 [Bow of Nylea](https://web.archive.org/web/20140122000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Bow]+[of]+[Nylea]) 3 [Peak Eruption](https://web.archive.org/web/20140122000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Peak]+[Eruption]) 
-
-##### 4 (8)
-
-4 [Polukranos, World Eater](https://web.archive.org/web/20140122000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Polukranos,]+[World]+[Eater]) 4 [Xenagos, the Reveler](https://web.archive.org/web/20140122000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Xenagos,]+[the]+[Reveler]) 
-
-##### 5 (5)
-
-1 [Arbor Colossus](https://web.archive.org/web/20140122000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Arbor]+[Colossus]) 4 [Stormbreath Dragon](https://web.archive.org/web/20140122000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Stormbreath]+[Dragon]) 
-
-##### 6 (4)
-
-4 [Elspeth, Sun's Champion](https://web.archive.org/web/20140122000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Elspeth,]+[Sun]+[Champion]) 
-
-51 Cards 
-
-##### Common (27)
-
-8 [Forest](https://web.archive.org/web/20140122000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Forest]) 5 [Mountain](https://web.archive.org/web/20140122000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mountain]) 3 [Plains](https://web.archive.org/web/20140122000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Plains]) 4 [Voyaging Satyr](https://web.archive.org/web/20140122000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Voyaging]+[Satyr]) 3 [Lightning Strike](https://web.archive.org/web/20140122000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Lightning]+[Strike]) 4 [Nylea's Presence](https://web.archive.org/web/20140122000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Nylea]+[Presence]) 
-
-##### Uncommon (10)
-
-2 [Magma Jet](https://web.archive.org/web/20140122000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Magma]+[Jet]) 3 [Destructive Revelry](https://web.archive.org/web/20140122000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Destructive]+[Revelry]) 2 [Glare of Heresy](https://web.archive.org/web/20140122000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Glare]+[of]+[Heresy]) 3 [Peak Eruption](https://web.archive.org/web/20140122000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Peak]+[Eruption]) 
-
-##### Rare (22)
-
-4 [Temple of Abandon](https://web.archive.org/web/20140122000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Temple]+[of]+[Abandon]) 4 [Temple of Triumph](https://web.archive.org/web/20140122000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Temple]+[of]+[Triumph]) 1 [Arbor Colossus](https://web.archive.org/web/20140122000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Arbor]+[Colossus]) 4 [Sylvan Caryatid](https://web.archive.org/web/20140122000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sylvan]+[Caryatid]) 4 [Chained to the Rocks](https://web.archive.org/web/20140122000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Chained]+[to]+[the]+[Rocks]) 1 [Bow of Nylea](https://web.archive.org/web/20140122000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Bow]+[of]+[Nylea]) 4 [Mistcutter Hydra](https://web.archive.org/web/20140122000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mistcutter]+[Hydra]) 
-
-##### Mythic (16)
-
-4 [Polukranos, World Eater](https://web.archive.org/web/20140122000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Polukranos,]+[World]+[Eater]) 4 [Stormbreath Dragon](https://web.archive.org/web/20140122000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Stormbreath]+[Dragon]) 4 [Elspeth, Sun's Champion](https://web.archive.org/web/20140122000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Elspeth,]+[Sun]+[Champion]) 4 [Xenagos, the Reveler](https://web.archive.org/web/20140122000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Xenagos,]+[the]+[Reveler]) 
-
-75 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest) 
-
-[Deal Another Hand](https://web.archive.org/web/20140122000000/http://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Voyaging+Satyr)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Magma+Jet)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Elspeth%2C+Sun%27s+Champion)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Stormbreath+Dragon)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Sylvan+Caryatid)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Chained+to+the+Rocks)
+<section class="archive-deck" data-deck id="jontebs_naya_midrange">
+<h2>JonteB's Naya Midrange</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Planeswalker (8)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Elspeth,]+[Sun]+[Champion]">Elspeth, Sun's Champion</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Xenagos,]+[the]+[Reveler]">Xenagos, the Reveler</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Creature (17)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Arbor]+[Colossus]">Arbor Colossus</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Polukranos,]+[World]+[Eater]">Polukranos, World Eater</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Stormbreath]+[Dragon]">Stormbreath Dragon</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sylvan]+[Caryatid]">Sylvan Caryatid</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Voyaging]+[Satyr]">Voyaging Satyr</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (4)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Lightning]+[Strike]">Lightning Strike</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Magma]+[Jet]">Magma Jet</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (7)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Chained]+[to]+[the]+[Rocks]">Chained to the Rocks</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Nylea]+[Presence]">Nylea's Presence</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (24)</h4>
+<ul>
+<li data-quantity="8"><span class="archive-deck-quantity">8</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Forest]">Forest</a></li>
+<li data-quantity="5"><span class="archive-deck-quantity">5</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mountain]">Mountain</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Plains]">Plains</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Temple]+[of]+[Abandon]">Temple of Abandon</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Temple]+[of]+[Triumph]">Temple of Triumph</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (15)</h3>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Chained]+[to]+[the]+[Rocks]">Chained to the Rocks</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Lightning]+[Strike]">Lightning Strike</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Bow]+[of]+[Nylea]">Bow of Nylea</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Destructive]+[Revelry]">Destructive Revelry</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Glare]+[of]+[Heresy]">Glare of Heresy</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mistcutter]+[Hydra]">Mistcutter Hydra</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Peak]+[Eruption]">Peak Eruption</a></li>
+</ul>
+</div>
+</div>
+</div>
+</section>
 
   
   

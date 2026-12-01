@@ -81,27 +81,51 @@ Il a beaucoup testé le draft lorsqu'il était à Seattle (pour le Pro Tour en t
 
 Pour les rondes de construit il a choisit de jouer goblin/bidding. 
 
-[![View a sample hand of this deck](https://i.ormos.uk/b4/b1/b4b1cd4db83413dd60cb392a5774d1cb699cdbad1c855057956f91e70ab413bc.png)](https://web.archive.org/web/20090603234057/https://www.wizards.com/magic/samplehand.asp?x=mtgevent/frnat04/feat1&decknum=1) 
-
-[![Download a .dek file for use in Magic Online](https://i.ormos.uk/7d/67/7d67a37edff07800cb466fa53a1880fe4f5a9f5af21d4a85210e22956ee20ec0.png)](https://web.archive.org/web/20130628001352/https://www.wizards.com/magic/mtgeventfrnat04feat1x1.dek?x=mtgevent/frnat04/feat1&decknum=1) 
-
-  
- 
-
-<table>&#10;          <tbody><tr>&#10;            <td colspan="2">&#10;              <p>Main Deck</p>&#10;              <p>60 cards&#10;									</p>&#10;            </td>&#10;            <td>&#10;          </td></tr>&#10;          <tr>&#10;            <td>13 &#10;&#10;		<a>montagne</a><br><hr>13 lands<br><br><hr>0 creatures<br><br></td>&#10;            <td>4 &#10;&#10;		<a>bloodstained mire</a><br>4 &#10;&#10;		<a>chef de guerre gobelin</a><br>3 &#10;&#10;		<a>cité d’airain</a><br>4 &#10;&#10;		<a>cliquetteur rampant</a><br>4 &#10;&#10;		<a>commandant des assiégeant</a><br>3 &#10;&#10;		<a>electrostatic bolt</a><br>4 &#10;&#10;		<a>goblin sharpshooter</a><br>4 &#10;&#10;		<a>lugeur gobelin</a><br>3 &#10;&#10;		<a>marais</a><br>2 &#10;&#10;		<a>patriarch’s bidding</a><br>4 &#10;&#10;		<a>piledriver</a><br>4 &#10;&#10;		<a>prospecteur skirkien</a><br>4 &#10;&#10;		<a>sparksmith</a><br><hr>47 other spells<br><br></td>&#10;            <td>&#10;              <div>&#10;                &#10;              </div>&#10;              <div>&#10;                <div>&#10;                  <b>&#10;                    <i>Sideboard</i>&#10;                  </b>&#10;                </div>4 &#10;&#10;		<a>detonate</a><br>3 &#10;&#10;		<a>dwarfen blastminer</a><br>1 &#10;&#10;		<a>electrostatic bolt</a><br>2 &#10;&#10;		<a>fracasser</a><br>2 &#10;&#10;		<a>patriarch’s bidding</a><br>3 &#10;&#10;		<a>vortex sulfureux</a><br><hr>15 sideboard cards<br><br></div>&#10;            </td>&#10;          </tr>&#10;        </tbody></table>
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&multiverseid=10100000&type=card) 
-
-  
- 
-
-Sa motivation : il a trouvé tous les decks qu'il a testé ennuyeux , il a donc choisit le seul non testé. Il semble s'apercevoir aujourd'hui que ce n'est pas forcément le choix optimal, son deck ne peut gagner que contre blanc/vert contrôle.  
- Il a quand même gagné ses deux premières rondes. Il précise que c'est avec beaucoup de chance. Son 1er adversaire a fait de très mauvaises sorties, en jouant affinity/modular. Sa 2e adversaire a manqué de mana, elle jouait aussi affinity, mais elle a posé 3 cité d'airain comme seuls terrains et ne jouait pas pyroclasm en réserve. 
-
-Ses conseils de sioux pour le draft : bien estimer les cartes (et être aidé par la chance quand même). Le draft a énormément changé depuis la parution de 5e Aube, ainsi ceux qui ont beaucoup testé avant cette extension, mais pas après, risquent d'être très destabilisé : la valeur des cartes a changé.  
- Il déconseille de drafter vert ou affinity. 
-
-Son archétype préféré : blanc/rouge.  
- Sa commune préféré : gobelin pointecoup (spikeshot goblin)
-
-Ses pronostics pour le top 8 : Antoine Ruel, Nicolas Labarre, Yann Hamon, Alexandre Rivière, Marmoth (Kevin Desprez), Maxime Hermès (parce qu'il y a toujours des rigolos dans le top 8), Ranquo Bongo (Wilfried Ranque) et Jean-Charles Salvin.
+<section class="archive-deck" data-deck>
+<h2>Deck</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>13 lands</h4>
+<ul>
+<li data-quantity="13"><span class="archive-deck-quantity">13</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=montagne">montagne</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>47 other spells</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=bloodstained+mire">bloodstained mire</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=chef+de+guerre+gobelin">chef de guerre gobelin</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=cit%C3%A9+d%E2%80%99airain">cité d’airain</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=cliquetteur+rampant">cliquetteur rampant</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=commandant+des+assi%C3%A9geant">commandant des assiégeant</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=electrostatic+bolt">electrostatic bolt</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=goblin+sharpshooter">goblin sharpshooter</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=lugeur+gobelin">lugeur gobelin</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=marais">marais</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=patriarch%E2%80%99s+bidding">patriarch’s bidding</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=piledriver">piledriver</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=prospecteur+skirkien">prospecteur skirkien</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=sparksmith">sparksmith</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (15)</h3>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=detonate">detonate</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=dwarfen+blastminer">dwarfen blastminer</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=electrostatic+bolt">electrostatic bolt</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=fracasser">fracasser</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=patriarch%E2%80%99s+bidding">patriarch’s bidding</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=vortex+sulfureux">vortex sulfureux</a></li>
+</ul>
+</div>
+</div>
+</div>
+<p><a href="https://www.wizards.com/magic/mtgeventfrnat04feat1x1.dek?x=mtgevent/frnat04/feat1&amp;decknum=1">Download Magic Online deck</a></p>
+</section>

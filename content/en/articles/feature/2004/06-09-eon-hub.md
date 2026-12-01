@@ -166,103 +166,60 @@ There are a ton of other tricks that could be talked about. Here are a few of my
 
 There are a ton of ways to apply the card. If you think that you'd like to avoid an upkeep cost to yourself, that is the most obvious. To illustrate things this week I'm going to show you a new “Stasis” deck I built, just because I miss the card so much. A million, trillion years ago, I gave some Stasis decks to some friends for the Masters event in New York, and they did okay with them. Here's my new take on the deck with these newer cards, legal for Extended.
 
-#### New "Stasis"
-
-##### 
-
- ![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (2)
-
-2 [Morphling](https://web.archive.org/web/20040609000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMorphling%5D) 
-
-##### Sorcery (4)
-
-4 [Serum Visions](https://web.archive.org/web/20040609000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSerum%5D+%5BVisions%5D) 
-
-##### Instant (17)
-
-3 [Boomerang](https://web.archive.org/web/20040609000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBoomerang%5D) 4 [Condescend](https://web.archive.org/web/20040609000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCondescend%5D) 4 [Thwart](https://web.archive.org/web/20040609000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThwart%5D) 2 [Daze](https://web.archive.org/web/20040609000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDaze%5D) 4 [Gush](https://web.archive.org/web/20040609000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGush%5D) 
-
-##### Artifact (9)
-
-3 [Eon Hub](https://web.archive.org/web/20040609000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEon%5D+%5BHub%5D) 2 [Spellbook](https://web.archive.org/web/20040609000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpellbook%5D) 4 [Chrome Mox](https://web.archive.org/web/20040609000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChrome%5D+%5BMox%5D) 
-
-##### Enchantment (10)
-
-4 [Temporal Distortion](https://web.archive.org/web/20040609000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTemporal%5D+%5BDistortion%5D) 2 [Mist of Stagnation](https://web.archive.org/web/20040609000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMist%5D+%5Bof%5D+%5BStagnation%5D) 4 [Propaganda](https://web.archive.org/web/20040609000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPropaganda%5D) 
-
-##### Land (18)
-
-18 [Island](https://web.archive.org/web/20040609000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 
-
-60 Cards 
-
-##### Blue (33)
-
-2 [Morphling](https://web.archive.org/web/20040609000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMorphling%5D) 4 [Temporal Distortion](https://web.archive.org/web/20040609000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTemporal%5D+%5BDistortion%5D) 3 [Boomerang](https://web.archive.org/web/20040609000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBoomerang%5D) 4 [Condescend](https://web.archive.org/web/20040609000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCondescend%5D) 2 [Mist of Stagnation](https://web.archive.org/web/20040609000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMist%5D+%5Bof%5D+%5BStagnation%5D) 4 [Thwart](https://web.archive.org/web/20040609000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThwart%5D) 2 [Daze](https://web.archive.org/web/20040609000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDaze%5D) 4 [Gush](https://web.archive.org/web/20040609000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGush%5D) 4 [Serum Visions](https://web.archive.org/web/20040609000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSerum%5D+%5BVisions%5D) 4 [Propaganda](https://web.archive.org/web/20040609000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPropaganda%5D) 
-
-##### Colorless (27)
-
-18 [Island](https://web.archive.org/web/20040609000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 3 [Eon Hub](https://web.archive.org/web/20040609000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEon%5D+%5BHub%5D) 2 [Spellbook](https://web.archive.org/web/20040609000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpellbook%5D) 4 [Chrome Mox](https://web.archive.org/web/20040609000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChrome%5D+%5BMox%5D) 
-
-60 Cards 
-
-##### 1 (8)
-
-4 [Condescend](https://web.archive.org/web/20040609000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCondescend%5D) 4 [Serum Visions](https://web.archive.org/web/20040609000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSerum%5D+%5BVisions%5D) 
-
-##### 2 (5)
-
-3 [Boomerang](https://web.archive.org/web/20040609000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBoomerang%5D) 2 [Daze](https://web.archive.org/web/20040609000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDaze%5D) 
-
-##### 3 (4)
-
-4 [Propaganda](https://web.archive.org/web/20040609000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPropaganda%5D) 
-
-##### 4 (4)
-
-4 [Thwart](https://web.archive.org/web/20040609000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThwart%5D) 
-
-##### 5 (15)
-
-2 [Morphling](https://web.archive.org/web/20040609000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMorphling%5D) 4 [Temporal Distortion](https://web.archive.org/web/20040609000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTemporal%5D+%5BDistortion%5D) 3 [Eon Hub](https://web.archive.org/web/20040609000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEon%5D+%5BHub%5D) 2 [Mist of Stagnation](https://web.archive.org/web/20040609000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMist%5D+%5Bof%5D+%5BStagnation%5D) 4 [Gush](https://web.archive.org/web/20040609000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGush%5D) 
-
-36 Cards 
-
-##### Common (31)
-
-18 [Island](https://web.archive.org/web/20040609000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 3 [Boomerang](https://web.archive.org/web/20040609000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBoomerang%5D) 4 [Condescend](https://web.archive.org/web/20040609000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCondescend%5D) 2 [Daze](https://web.archive.org/web/20040609000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDaze%5D) 4 [Serum Visions](https://web.archive.org/web/20040609000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSerum%5D+%5BVisions%5D) 
-
-##### Uncommon (14)
-
-4 [Thwart](https://web.archive.org/web/20040609000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThwart%5D) 4 [Gush](https://web.archive.org/web/20040609000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGush%5D) 4 [Propaganda](https://web.archive.org/web/20040609000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPropaganda%5D) 2 [Spellbook](https://web.archive.org/web/20040609000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpellbook%5D) 
-
-##### Rare (13)
-
-4 [Temporal Distortion](https://web.archive.org/web/20040609000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTemporal%5D+%5BDistortion%5D) 3 [Eon Hub](https://web.archive.org/web/20040609000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEon%5D+%5BHub%5D) 2 [Mist of Stagnation](https://web.archive.org/web/20040609000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMist%5D+%5Bof%5D+%5BStagnation%5D) 4 [Chrome Mox](https://web.archive.org/web/20040609000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChrome%5D+%5BMox%5D) 
-
-##### Mythic (2)
-
-2 [Morphling](https://web.archive.org/web/20040609000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMorphling%5D) 
-
-60 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-
-[Deal Another Hand](https://web.archive.org/web/20040609000000/http://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Temporal+Distortion)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Spellbook)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Gush)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mist+of+Stagnation)
+<section class="archive-deck" data-deck id="new_stasis">
+<h2>New &quot;Stasis&quot;</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (2)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMorphling%5D">Morphling</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSerum%5D+%5BVisions%5D">Serum Visions</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (17)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBoomerang%5D">Boomerang</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCondescend%5D">Condescend</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThwart%5D">Thwart</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDaze%5D">Daze</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGush%5D">Gush</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (9)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEon%5D+%5BHub%5D">Eon Hub</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpellbook%5D">Spellbook</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChrome%5D+%5BMox%5D">Chrome Mox</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (10)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTemporal%5D+%5BDistortion%5D">Temporal Distortion</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMist%5D+%5Bof%5D+%5BStagnation%5D">Mist of Stagnation</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPropaganda%5D">Propaganda</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (18)</h4>
+<ul>
+<li data-quantity="18"><span class="archive-deck-quantity">18</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D">Island</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
   
 

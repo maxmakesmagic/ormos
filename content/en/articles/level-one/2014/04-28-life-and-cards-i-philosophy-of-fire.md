@@ -113,47 +113,47 @@ Remember when we said that just having the strategic framework of The Philosophy
 
 (By the way, you start with seven cards.)
 
-#### Patrick Sullivan's Red Deck Wins
-
-##### 
-
- ![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Other (60)
-
-3   Arid Mesa 3   Bloodstained Mire 9   Mountain 3   Scalding Tarn 3   Wooded Foothills 4   Goblin Guide 4   Grim Lavamancer 4   Chain Lightning 4   Fireblast 4   Flame Rift 4   Lava Spike 4   Lightning Bolt 4   Price of Progress 4   Rift Bolt 3   Sulfuric Vortex 
-
-60 Cards 
-
-##### Sideboard (15)
-
-3   Ensnaring Bridge 4   Mindbreak Trap 4   Searing Blaze 4   Vexing Shusher 
-
-##### Colorless (75)
-
-3   Arid Mesa 3   Bloodstained Mire 9   Mountain 3   Scalding Tarn 3   Wooded Foothills 4   Goblin Guide 4   Grim Lavamancer 4   Chain Lightning 4   Fireblast 4   Flame Rift 4   Lava Spike 4   Lightning Bolt 4   Price of Progress 4   Rift Bolt 3   Sulfuric Vortex 3   Ensnaring Bridge 4   Mindbreak Trap 4   Searing Blaze 4   Vexing Shusher 
-
-75 Cards 
-
-##### (75)
-
-3   Arid Mesa 3   Bloodstained Mire 9   Mountain 3   Scalding Tarn 3   Wooded Foothills 4   Goblin Guide 4   Grim Lavamancer 4   Chain Lightning 4   Fireblast 4   Flame Rift 4   Lava Spike 4   Lightning Bolt 4   Price of Progress 4   Rift Bolt 3   Sulfuric Vortex 3   Ensnaring Bridge 4   Mindbreak Trap 4   Searing Blaze 4   Vexing Shusher 
-
-75 Cards 
-
-##### Common (75)
-
-3   Arid Mesa 3   Bloodstained Mire 9   Mountain 3   Scalding Tarn 3   Wooded Foothills 4   Goblin Guide 4   Grim Lavamancer 4   Chain Lightning 4   Fireblast 4   Flame Rift 4   Lava Spike 4   Lightning Bolt 4   Price of Progress 4   Rift Bolt 3   Sulfuric Vortex 3   Ensnaring Bridge 4   Mindbreak Trap 4   Searing Blaze 4   Vexing Shusher 
-
-75 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=%C2%A0+Arid+Mesa)
-
-[Deal Another Hand](https://web.archive.org/web/20140428000000/http://magic.wizards.com/en)
+<section class="archive-deck" data-deck id="patrick_sullivans_red_deck_wins">
+<h2>Patrick Sullivan's Red Deck Wins</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Other (60)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Arid+Mesa">Arid Mesa</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Bloodstained+Mire">Bloodstained Mire</a></li>
+<li data-quantity="9"><span class="archive-deck-quantity">9</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Mountain">Mountain</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Scalding+Tarn">Scalding Tarn</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Wooded+Foothills">Wooded Foothills</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Goblin+Guide">Goblin Guide</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Grim+Lavamancer">Grim Lavamancer</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Chain+Lightning">Chain Lightning</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Fireblast">Fireblast</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Flame+Rift">Flame Rift</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Lava+Spike">Lava Spike</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Lightning+Bolt">Lightning Bolt</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Price+of+Progress">Price of Progress</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Rift+Bolt">Rift Bolt</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Sulfuric+Vortex">Sulfuric Vortex</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (15)</h3>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Ensnaring+Bridge">Ensnaring Bridge</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Mindbreak+Trap">Mindbreak Trap</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Searing+Blaze">Searing Blaze</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Vexing+Shusher">Vexing Shusher</a></li>
+</ul>
+</div>
+</div>
+</div>
+</section>
 
 This deck features outstanding redundancy around [Lightning Bolt](https://web.archive.org/web/20140428000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Bolt). [Lava Spike](https://web.archive.org/web/20140428000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lava+Spike), [Chain Lightning](https://web.archive.org/web/20140428000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chain+Lightning), and [Rift Bolt](https://web.archive.org/web/20140428000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rift+Bolt) all do about the same thing. Remember, you only have to deal 20 damage, and with cards like [Flame Rift](https://web.archive.org/web/20140428000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Flame+Rift) and [Fireblast](https://web.archive.org/web/20140428000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fireblast), you might need fewer than seven burn spells to do your bloody burning work.
 
@@ -189,47 +189,48 @@ A card like [Annihilate](https://web.archive.org/web/20140428000000/http://gathe
 
 How about current Standard option [Searing Blood](https://web.archive.org/web/20140428000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Searing+Blood)? When you are putting together a hit squad on the opponent's life total, [Searing Blood](https://web.archive.org/web/20140428000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Searing+Blood) becomes like a red [Annihilate](https://web.archive.org/web/20140428000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Annihilate). You kill a creature and the upside of damaging the opponent gives you something you can build toward with six other [Lightning Bolt](https://web.archive.org/web/20140428000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Bolt)s.
 
-#### Vidianto Wijaya's Boros Burn
-
-##### 
-
- ![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Other (60)
-
-2   Boros Guildgate 9   Mountain 4   Mutavault 4   Sacred Foundry 4   Temple of Triumph 4   Ash Zealot 4   Chandra's Phoenix 4   Boros Charm 2   Chained to the Rocks 4   Lightning Strike 4   Magma Jet 4   Searing Blood 3   Shock 4   Skullcrack 4   Warleader's Helix 
-
-60 Cards 
-
-##### Sideboard (15)
-
-2   Chained to the Rocks 2   Blind Obedience 4   Firedrinker Satyr 4   Satyr Firedancer 3   Viashino Firstblade 
-
-##### Colorless (75)
-
-2   Boros Guildgate 9   Mountain 4   Mutavault 4   Sacred Foundry 4   Temple of Triumph 4   Ash Zealot 4   Chandra's Phoenix 4   Boros Charm 4   Chained to the Rocks 4   Lightning Strike 4   Magma Jet 4   Searing Blood 3   Shock 4   Skullcrack 4   Warleader's Helix 2   Blind Obedience 4   Firedrinker Satyr 4   Satyr Firedancer 3   Viashino Firstblade 
-
-75 Cards 
-
-##### (75)
-
-2   Boros Guildgate 9   Mountain 4   Mutavault 4   Sacred Foundry 4   Temple of Triumph 4   Ash Zealot 4   Chandra's Phoenix 4   Boros Charm 4   Chained to the Rocks 4   Lightning Strike 4   Magma Jet 4   Searing Blood 3   Shock 4   Skullcrack 4   Warleader's Helix 2   Blind Obedience 4   Firedrinker Satyr 4   Satyr Firedancer 3   Viashino Firstblade 
-
-75 Cards 
-
-##### Common (75)
-
-2   Boros Guildgate 9   Mountain 4   Mutavault 4   Sacred Foundry 4   Temple of Triumph 4   Ash Zealot 4   Chandra's Phoenix 4   Boros Charm 4   Chained to the Rocks 4   Lightning Strike 4   Magma Jet 4   Searing Blood 3   Shock 4   Skullcrack 4   Warleader's Helix 2   Blind Obedience 4   Firedrinker Satyr 4   Satyr Firedancer 3   Viashino Firstblade 
-
-75 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=%C2%A0+Boros+Guildgate)
-
-[Deal Another Hand](https://web.archive.org/web/20140428000000/http://magic.wizards.com/en)
+<section class="archive-deck" data-deck id="vidianto_wijayas_boros_burn">
+<h2>Vidianto Wijaya's Boros Burn</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Other (60)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Boros+Guildgate">Boros Guildgate</a></li>
+<li data-quantity="9"><span class="archive-deck-quantity">9</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Mountain">Mountain</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Mutavault">Mutavault</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Sacred+Foundry">Sacred Foundry</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Temple+of+Triumph">Temple of Triumph</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Ash+Zealot">Ash Zealot</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Chandra%27s+Phoenix">Chandra's Phoenix</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Boros+Charm">Boros Charm</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Chained+to+the+Rocks">Chained to the Rocks</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Lightning+Strike">Lightning Strike</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Magma+Jet">Magma Jet</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Searing+Blood">Searing Blood</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Shock">Shock</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Skullcrack">Skullcrack</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Warleader%27s+Helix">Warleader's Helix</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (15)</h3>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Chained+to+the+Rocks">Chained to the Rocks</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Blind+Obedience">Blind Obedience</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Firedrinker+Satyr">Firedrinker Satyr</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Satyr+Firedancer">Satyr Firedancer</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Viashino+Firstblade">Viashino Firstblade</a></li>
+</ul>
+</div>
+</div>
+</div>
+</section>
 
 [Searing Blood](https://web.archive.org/web/20140428000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Searing+Blood) is just one card that has some notorious upside in Vidi's recent Open Series Top 8 deck. How might you characterize [Skullcrack](https://web.archive.org/web/20140428000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Skullcrack)?
 

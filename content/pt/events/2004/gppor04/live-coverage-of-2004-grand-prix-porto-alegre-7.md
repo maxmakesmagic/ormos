@@ -169,123 +169,359 @@ render_recovery:
   - Incubadora Orochi
   occurrences: 156
 ---
-José Barbero 
+<section class="archive-deck" data-deck>
+<h2>José Barbero</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (40)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>17 lands</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Castelo+Eiganjo">Castelo Eiganjo</a></li>
+<li data-quantity="7"><span class="archive-deck-quantity">7</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Plains">Plains</a></li>
+<li data-quantity="9"><span class="archive-deck-quantity">9</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Swamp">Swamp</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>17 creatures</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Adivinha+Kitsune">Adivinha Kitsune</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Akuba+In%C3%ADquo">Akuba Iníquo</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Degolador+Nezumi">Degolador Nezumi</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Impostor+Cruel">Impostor Cruel</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Impostor+Rigoroso">Impostor Rigoroso</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Kami+da+Insanidade">Kami da Insanidade</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Kami+da+Lanterna">Kami da Lanterna</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Kami+da+Lei+Antiga">Kami da Lei Antiga</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Ladr%C3%A3o+da+Esperan%C3%A7a">Ladrão da Esperança</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Mestre+das+L%C3%A2minas+Kitsune">Mestre das Lâminas Kitsune</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Ogre+Torpe">Ogre Torpe</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Osteomante+Nezumi">Osteomante Nezumi</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Yosei%2C+a+estrela+da+Manh%C3%A3">Yosei, a estrela da Manhã</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>6 other spells</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Choro+de+Terashi">Choro de Terashi</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Extenuar">Extenuar</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Jornada+de+Al%C3%A9m-T%C3%BAmulo">Jornada de Além-Túmulo</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Lacerar+o+Esp%C3%ADrito">Lacerar o Espírito</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Riso+Medonho">Riso Medonho</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Vontade+Indom%C3%A1vel">Vontade Indomável</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+<p><a href="http://www.wizards.com/magic/mtgeventgppor04d1decksx1.dek?x=mtgevent/gppor04/d1decks&amp;decknum=1">Download Magic Online deck</a></p>
+</section>
 
-[![View a sample hand of this deck](https://i.ormos.uk/b4/b1/b4b1cd4db83413dd60cb392a5774d1cb699cdbad1c855057956f91e70ab413bc.png)](https://web.archive.org/web/20090603215507/https://www.wizards.com/magic/samplehand.asp?x=mtgevent/gppor04/d1decks&decknum=1) 
 
-[![Download a .dek file for use in Magic Online](https://i.ormos.uk/7d/67/7d67a37edff07800cb466fa53a1880fe4f5a9f5af21d4a85210e22956ee20ec0.png)](https://web.archive.org/web/20130701180652/http://www.wizards.com/magic/mtgeventgppor04d1decksx1.dek?x=mtgevent/gppor04/d1decks&decknum=1) 
 
-  
- 
+<section class="archive-deck" data-deck>
+<h2>Roberto Edo Jr.</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (40)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>17 lands</h4>
+<ul>
+<li data-quantity="8"><span class="archive-deck-quantity">8</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Forest">Forest</a></li>
+<li data-quantity="5"><span class="archive-deck-quantity">5</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Plains">Plains</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Swamp">Swamp</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>14 creatures</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Anci%C3%A3o+da+Tribo+Sakura">Ancião da Tribo Sakura</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Degolador+Nezumi">Degolador Nezumi</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Impositores+Samurai">Impositores Samurai</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Kami+Limo">Kami Limo</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Kodama+da+%C3%81rvore+do+Sul">Kodama da Árvore do Sul</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Mariposa+Kabuto">Mariposa Kabuto</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Masako%2C+a+Desanimada">Masako, a Desanimada</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Nagao%2C+Crompometido+pela+Honra">Nagao, Crompometido pela Honra</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Nezumi+de+Presas+Curtas">Nezumi de Presas Curtas</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Rizo-Corredor">Rizo-Corredor</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Ronin+Nezumi">Ronin Nezumi</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Samurai+Ginete+de+Mariposas">Samurai Ginete de Mariposas</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>9 other spells</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Honden+da+Teia+Vital">Honden da Teia Vital</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Honden+do+Alcance+Noturno">Honden do Alcance Noturno</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Pele+de+Serpente">Pele de Serpente</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Poder+do+Kodama">Poder do Kodama</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Reciprocar">Reciprocar</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Tampo+de+Adivinha%C3%A7%C3%A3o+do+Sensei">Tampo de Adivinhação do Sensei</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Vontade+Indom%C3%A1vel">Vontade Indomável</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+<p><a href="http://www.wizards.com/magic/mtgeventgppor04d1decksx2.dek?x=mtgevent/gppor04/d1decks&amp;decknum=2">Download Magic Online deck</a></p>
+</section>
 
-<table>&#10;          <tbody><tr>&#10;            <td colspan="2">&#10;              <p>Main Deck</p>&#10;              <p>40 cards&#10;									</p>&#10;            </td>&#10;            <td>&#10;          </td></tr>&#10;          <tr>&#10;            <td>1 &#10;&#10;		<a>Castelo Eiganjo</a><br>7 &#10;&#10;		<a>Plains</a><br>9 &#10;&#10;		<a>Swamp</a><br><hr>17 lands<br><br>2 &#10;&#10;		<a>Adivinha Kitsune</a><br>2 &#10;&#10;		<a>Akuba Iníquo</a><br>1 &#10;&#10;		<a>Degolador Nezumi</a><br>1 &#10;&#10;		<a>Impostor Cruel</a><br>1 &#10;&#10;		<a>Impostor Rigoroso</a><br>1 &#10;&#10;		<a>Kami da Insanidade</a><br>1 &#10;&#10;		<a>Kami da Lanterna</a><br>2 &#10;&#10;		<a>Kami da Lei Antiga</a><br>1 &#10;&#10;		<a>Ladrão da Esperança</a><br>1 &#10;&#10;		<a>Mestre das Lâminas Kitsune</a><br>2 &#10;&#10;		<a>Ogre Torpe</a><br>1 &#10;&#10;		<a>Osteomante Nezumi</a><br>1 &#10;&#10;		<a>Yosei, a estrela da Manhã</a><br><hr>17 creatures<br><br></td>&#10;            <td>1 &#10;&#10;		<a>Choro de Terashi</a><br>1 &#10;&#10;		<a>Extenuar</a><br>1 &#10;&#10;		<a>Jornada de Além-Túmulo</a><br>1 &#10;&#10;		<a>Lacerar o Espírito</a><br>1 &#10;&#10;		<a>Riso Medonho</a><br>1 &#10;&#10;		<a>Vontade Indomável</a><br><hr>6 other spells<br><br></td>&#10;            <td>&#10;              <div>&#10;                &#10;              </div>&#10;            </td>&#10;          </tr>&#10;        </tbody></table>
 
-![](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&multiverseid=10100000&type=card) 
 
-  
- 
+<section class="archive-deck" data-deck>
+<h2>Lucas Ramirez</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (40)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>18 lands</h4>
+<ul>
+<li data-quantity="7"><span class="archive-deck-quantity">7</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Forest">Forest</a></li>
+<li data-quantity="7"><span class="archive-deck-quantity">7</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Island">Island</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Mountain">Mountain</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>16 creatures</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Budoka+Modesto">Budoka Modesto</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Desliza-Nuvens+Soratami">Desliza-Nuvens Soratami</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Guerrerios+da+Tribo+do+Kashi">Guerrerios da Tribo do Kashi</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Impostor+Indiferente">Impostor Indiferente</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Jugan%2C+a+Estrela+Ascendente">Jugan, a Estrela Ascendente</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Kami+da+Ca%C3%A7a">Kami da Caça</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Kami+das+Vinhas">Kami das Vinhas</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Kami+do+Reflexo+Distorcido">Kami do Reflexo Distorcido</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Molda-Chuva+Soratami">Molda-Chuva Soratami</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Molda-Solo">Molda-Solo</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Patrulheiro+Orochi">Patrulheiro Orochi</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Provedor+Orochi">Provedor Orochi</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Rizo-Corredor">Rizo-Corredor</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Zubera+do+Sonho+Flutuante">Zubera do Sonho Flutuante</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>6 other spells</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Cego+de+Raiva">Cego de Raiva</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Chama+de+Yamabushi">Chama de Yamabushi</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Honden+dos+Ventos+Observadores">Honden dos Ventos Observadores</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Poder+do+Kodama">Poder do Kodama</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Raio+Glacial">Raio Glacial</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+<p><a href="http://www.wizards.com/magic/mtgeventgppor04d1decksx3.dek?x=mtgevent/gppor04/d1decks&amp;decknum=3">Download Magic Online deck</a></p>
+</section>
 
-  
 
-Roberto Edo Jr. 
 
-[![View a sample hand of this deck](https://i.ormos.uk/b4/b1/b4b1cd4db83413dd60cb392a5774d1cb699cdbad1c855057956f91e70ab413bc.png)](https://web.archive.org/web/20090603215502/https://www.wizards.com/magic/samplehand.asp?x=mtgevent/gppor04/d1decks&decknum=2) 
+<section class="archive-deck" data-deck>
+<h2>Marco Marcelo Zimmer</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (40)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>18 lands</h4>
+<ul>
+<li data-quantity="6"><span class="archive-deck-quantity">6</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Forest">Forest</a></li>
+<li data-quantity="5"><span class="archive-deck-quantity">5</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Island">Island</a></li>
+<li data-quantity="7"><span class="archive-deck-quantity">7</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Mountain">Mountain</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>15 creatures</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Akki+Atirua-Hulha">Akki Atirua-Hulha</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Anci%C3%A3o+da+Tribo+Sakura">Ancião da Tribo Sakura</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Guarda+do+Espelho+Soratami">Guarda do Espelho Soratami</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Impostor+Brutal">Impostor Brutal</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Impostor+Indiferente">Impostor Indiferente</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Kami+do+Rugido+do+Fogo">Kami do Rugido do Fogo</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Kodama+da+%C3%81rvore+do+Sul">Kodama da Árvore do Sul</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Kumano%2C+Mestre+Yamabushi">Kumano, Mestre Yamabushi</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Mago+do+Espelho+Soratami">Mago do Espelho Soratami</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Molda-Chuva+Soratami">Molda-Chuva Soratami</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Ordem+do+Sino+Sagrado">Ordem do Sino Sagrado</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Orochi+Chama-Folhas">Orochi Chama-Folhas</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Patrulheiros+Orochi">Patrulheiros Orochi</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>7 other spells</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Detentora+do+Juramento%2C+Daisho+de+Takeno">Detentora do Juramento, Daisho de Takeno</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Dor+Esmagadora">Dor Esmagadora</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=For%C3%A7a+dos+Cedros">Força dos Cedros</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Honden+dos+Ventos+Observadores">Honden dos Ventos Observadores</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Raio+Glacial">Raio Glacial</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+<p><a href="http://www.wizards.com/magic/mtgeventgppor04d1decksx4.dek?x=mtgevent/gppor04/d1decks&amp;decknum=4">Download Magic Online deck</a></p>
+</section>
 
-[![Download a .dek file for use in Magic Online](https://i.ormos.uk/7d/67/7d67a37edff07800cb466fa53a1880fe4f5a9f5af21d4a85210e22956ee20ec0.png)](https://web.archive.org/web/20130701180652/http://www.wizards.com/magic/mtgeventgppor04d1decksx2.dek?x=mtgevent/gppor04/d1decks&decknum=2) 
 
-  
- 
 
-<table>&#10;          <tbody><tr>&#10;            <td colspan="2">&#10;              <p>Main Deck</p>&#10;              <p>40 cards&#10;									</p>&#10;            </td>&#10;            <td>&#10;          </td></tr>&#10;          <tr>&#10;            <td>8 &#10;&#10;		<a>Forest</a><br>5 &#10;&#10;		<a>Plains</a><br>4 &#10;&#10;		<a>Swamp</a><br><hr>17 lands<br><br>2 &#10;&#10;		<a>Ancião da Tribo Sakura</a><br>1 &#10;&#10;		<a>Degolador Nezumi</a><br>1 &#10;&#10;		<a>Impositores Samurai</a><br>1 &#10;&#10;		<a>Kami Limo</a><br>2 &#10;&#10;		<a>Kodama da Árvore do Sul</a><br>1 &#10;&#10;		<a>Mariposa Kabuto</a><br>1 &#10;&#10;		<a>Masako, a Desanimada</a><br>1 &#10;&#10;		<a>Nagao, Crompometido pela Honra</a><br>1 &#10;&#10;		<a>Nezumi de Presas Curtas</a><br>1 &#10;&#10;		<a>Rizo-Corredor</a><br>1 &#10;&#10;		<a>Ronin Nezumi</a><br>1 &#10;&#10;		<a>Samurai Ginete de Mariposas</a><br><hr>14 creatures<br><br></td>&#10;            <td>1 &#10;&#10;		<a>Honden da Teia Vital</a><br>1 &#10;&#10;		<a>Honden do Alcance Noturno</a><br>1 &#10;&#10;		<a>Pele de Serpente</a><br>2 &#10;&#10;		<a>Poder do Kodama</a><br>1 &#10;&#10;		<a>Reciprocar</a><br>1 &#10;&#10;		<a>Tampo de Adivinhação do Sensei</a><br>2 &#10;&#10;		<a>Vontade Indomável</a><br><hr>9 other spells<br><br></td>&#10;            <td>&#10;              <div>&#10;                &#10;              </div>&#10;            </td>&#10;          </tr>&#10;        </tbody></table>
+<section class="archive-deck" data-deck>
+<h2>Rafael dos Santos Coqueiro</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (41)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>17 lands</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Cordilheira+do+Pinhal">Cordilheira do Pinhal</a></li>
+<li data-quantity="5"><span class="archive-deck-quantity">5</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Forest">Forest</a></li>
+<li data-quantity="6"><span class="archive-deck-quantity">6</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Mountain">Mountain</a></li>
+<li data-quantity="5"><span class="archive-deck-quantity">5</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Swamp">Swamp</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>15 creatures</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Chamariz+da+Tribo+Matsu">Chamariz da Tribo Matsu</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Controlador+do+Frio">Controlador do Frio</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Impostor+Cruel">Impostor Cruel</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Impostor+Selvagem">Impostor Selvagem</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Kami+Algazarrento">Kami Algazarrento</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Kami+do+Lume">Kami do Lume</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Kami+Limo">Kami Limo</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Kumo+Vener%C3%A1vel">Kumo Venerável</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Ogre+Torpe">Ogre Torpe</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Provedor+Orochi">Provedor Orochi</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Ronin+Mestre+dos+Sabujos">Ronin Mestre dos Sabujos</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Ronin+Nezumi">Ronin Nezumi</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Ryusei%2C+a+Estrela+Cadente">Ryusei, a Estrela Cadente</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Sosuke%2C+Filho+de+Seshiro">Sosuke, Filho de Seshiro</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>9 other spells</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Cego+de+Raiva">Cego de Raiva</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Enxerta-Buril">Enxerta-Buril</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Ira+Incontrol%C3%A1vel">Ira Incontrolável</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Lacerar+a+Carne">Lacerar a Carne</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Pele+de+Serpente">Pele de Serpente</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Renascimento+Desalmado">Renascimento Desalmado</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Ritos+de+Sangue">Ritos de Sangue</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Tampo+de+Adivinha%C3%A7%C3%A3o+do+Sensei">Tampo de Adivinhação do Sensei</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+<p><a href="http://www.wizards.com/magic/mtgeventgppor04d1decksx5.dek?x=mtgevent/gppor04/d1decks&amp;decknum=5">Download Magic Online deck</a></p>
+</section>
 
-![](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&multiverseid=10100000&type=card) 
 
-  
- 
 
-  
+<section class="archive-deck" data-deck>
+<h2>Mauro Kina</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (39)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>17 lands</h4>
+<ul>
+<li data-quantity="9"><span class="archive-deck-quantity">9</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Plains">Plains</a></li>
+<li data-quantity="8"><span class="archive-deck-quantity">8</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Swamp">Swamp</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>13 creatures</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Hamamoto+de+Konda">Hamamoto de Konda</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Impositor+Rigoroso">Impositor Rigoroso</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Impositores+Samurai">Impositores Samurai</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Impostor+Cruel">Impostor Cruel</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Kitsune+Caminhante+da+Fenda">Kitsune Caminhante da Fenda</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Ladr%C3%A3o+de+Esperan%C3%A7a">Ladrão de Esperança</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Ladr%C3%A3o+de+T%C3%BAmulos+Nezumi">Ladrão de Túmulos Nezumi</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Mariposa+Kabuto">Mariposa Kabuto</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Ogre+Torpe">Ogre Torpe</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Ronin+Mezumi">Ronin Mezumi</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Samurai+Ginete+de+Mariposas">Samurai Ginete de Mariposas</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Yosei%2C+Estrela+da+Manh%C3%A3">Yosei, Estrela da Manhã</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>9 other spells</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Chamado+%C3%A0+Gl%C3%B3ria">Chamado à Glória</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Jaula+de+M%C3%A3os">Jaula de Mãos</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Jornada+do+Al%C3%A9m-T%C3%BAmulo">Jornada do Além-Túmulo</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Lacerar+a+Carne">Lacerar a Carne</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Lacerar+o+Espir%C3%ADto">Lacerar o Espiríto</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Pipa+do+Viajante">Pipa do Viajante</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Riso+Medonho">Riso Medonho</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Sopro+Aben%C3%A7oado">Sopro Abençoado</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Tampo+de+Adivinha%C3%A7%C3%A3o+do+Sensei">Tampo de Adivinhação do Sensei</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+<p><a href="http://www.wizards.com/magic/mtgeventgppor04d1decksx6.dek?x=mtgevent/gppor04/d1decks&amp;decknum=6">Download Magic Online deck</a></p>
+</section>
 
-Lucas Ramirez 
 
-[![View a sample hand of this deck](https://i.ormos.uk/b4/b1/b4b1cd4db83413dd60cb392a5774d1cb699cdbad1c855057956f91e70ab413bc.png)](https://web.archive.org/web/20090603215506/https://www.wizards.com/magic/samplehand.asp?x=mtgevent/gppor04/d1decks&decknum=3) 
 
-[![Download a .dek file for use in Magic Online](https://i.ormos.uk/7d/67/7d67a37edff07800cb466fa53a1880fe4f5a9f5af21d4a85210e22956ee20ec0.png)](https://web.archive.org/web/20130701180652/http://www.wizards.com/magic/mtgeventgppor04d1decksx3.dek?x=mtgevent/gppor04/d1decks&decknum=3) 
-
-  
- 
-
-<table>&#10;          <tbody><tr>&#10;            <td colspan="2">&#10;              <p>Main Deck</p>&#10;              <p>40 cards&#10;									</p>&#10;            </td>&#10;            <td>&#10;          </td></tr>&#10;          <tr>&#10;            <td>7 &#10;&#10;		<a>Forest</a><br>7 &#10;&#10;		<a>Island</a><br>4 &#10;&#10;		<a>Mountain</a><br><hr>18 lands<br><br>1 &#10;&#10;		<a>Budoka Modesto</a><br>1 &#10;&#10;		<a>Desliza-Nuvens Soratami</a><br>1 &#10;&#10;		<a>Guerrerios da Tribo do Kashi</a><br>1 &#10;&#10;		<a>Impostor Indiferente</a><br>1 &#10;&#10;		<a>Jugan, a Estrela Ascendente</a><br>1 &#10;&#10;		<a>Kami da Caça</a><br>1 &#10;&#10;		<a>Kami das Vinhas</a><br>1 &#10;&#10;		<a>Kami do Reflexo Distorcido</a><br>3 &#10;&#10;		<a>Molda-Chuva Soratami</a><br>1 &#10;&#10;		<a>Molda-Solo</a><br>1 &#10;&#10;		<a>Patrulheiro Orochi</a><br>1 &#10;&#10;		<a>Provedor Orochi</a><br>1 &#10;&#10;		<a>Rizo-Corredor</a><br>1 &#10;&#10;		<a>Zubera do Sonho Flutuante</a><br><hr>16 creatures<br><br></td>&#10;            <td>1 &#10;&#10;		<a>Cego de Raiva</a><br>2 &#10;&#10;		<a>Chama de Yamabushi</a><br>1 &#10;&#10;		<a>Honden dos Ventos Observadores</a><br>1 &#10;&#10;		<a>Poder do Kodama</a><br>1 &#10;&#10;		<a>Raio Glacial</a><br><hr>6 other spells<br><br></td>&#10;            <td>&#10;              <div>&#10;                &#10;              </div>&#10;            </td>&#10;          </tr>&#10;        </tbody></table>
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&multiverseid=10100000&type=card) 
-
-  
- 
-
-  
-
-Marco Marcelo Zimmer 
-
-[![View a sample hand of this deck](https://i.ormos.uk/b4/b1/b4b1cd4db83413dd60cb392a5774d1cb699cdbad1c855057956f91e70ab413bc.png)](https://web.archive.org/web/20090603215503/https://www.wizards.com/magic/samplehand.asp?x=mtgevent/gppor04/d1decks&decknum=4) 
-
-[![Download a .dek file for use in Magic Online](https://i.ormos.uk/7d/67/7d67a37edff07800cb466fa53a1880fe4f5a9f5af21d4a85210e22956ee20ec0.png)](https://web.archive.org/web/20130701180652/http://www.wizards.com/magic/mtgeventgppor04d1decksx4.dek?x=mtgevent/gppor04/d1decks&decknum=4) 
-
-  
- 
-
-<table>&#10;          <tbody><tr>&#10;            <td colspan="2">&#10;              <p>Main Deck</p>&#10;              <p>40 cards&#10;									</p>&#10;            </td>&#10;            <td>&#10;          </td></tr>&#10;          <tr>&#10;            <td>6 &#10;&#10;		<a>Forest</a><br>5 &#10;&#10;		<a>Island</a><br>7 &#10;&#10;		<a>Mountain</a><br><hr>18 lands<br><br>1 &#10;&#10;		<a>Akki Atirua-Hulha</a><br>1 &#10;&#10;		<a>Ancião da Tribo Sakura</a><br>2 &#10;&#10;		<a>Guarda do Espelho Soratami</a><br>1 &#10;&#10;		<a>Impostor Brutal</a><br>1 &#10;&#10;		<a>Impostor Indiferente</a><br>1 &#10;&#10;		<a>Kami do Rugido do Fogo</a><br>1 &#10;&#10;		<a>Kodama da Árvore do Sul</a><br>1 &#10;&#10;		<a>Kumano, Mestre Yamabushi</a><br>1 &#10;&#10;		<a>Mago do Espelho Soratami</a><br>1 &#10;&#10;		<a>Molda-Chuva Soratami</a><br>1 &#10;&#10;		<a>Ordem do Sino Sagrado</a><br>1 &#10;&#10;		<a>Orochi Chama-Folhas</a><br>2 &#10;&#10;		<a>Patrulheiros Orochi</a><br><hr>15 creatures<br><br></td>&#10;            <td>1 &#10;&#10;		<a>Detentora do Juramento, Daisho de Takeno</a><br>1 &#10;&#10;		<a>Dor Esmagadora</a><br>1 &#10;&#10;		<a>Força dos Cedros</a><br>1 &#10;&#10;		<a>Honden dos Ventos Observadores</a><br>3 &#10;&#10;		<a>Raio Glacial</a><br><hr>7 other spells<br><br></td>&#10;            <td>&#10;              <div>&#10;                &#10;              </div>&#10;            </td>&#10;          </tr>&#10;        </tbody></table>
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&multiverseid=10100000&type=card) 
-
-  
- 
-
-  
-
-Rafael dos Santos Coqueiro 
-
-[![View a sample hand of this deck](https://i.ormos.uk/b4/b1/b4b1cd4db83413dd60cb392a5774d1cb699cdbad1c855057956f91e70ab413bc.png)](https://web.archive.org/web/20090603215501/https://www.wizards.com/magic/samplehand.asp?x=mtgevent/gppor04/d1decks&decknum=5) 
-
-[![Download a .dek file for use in Magic Online](https://i.ormos.uk/7d/67/7d67a37edff07800cb466fa53a1880fe4f5a9f5af21d4a85210e22956ee20ec0.png)](https://web.archive.org/web/20130701180652/http://www.wizards.com/magic/mtgeventgppor04d1decksx5.dek?x=mtgevent/gppor04/d1decks&decknum=5) 
-
-  
- 
-
-<table>&#10;          <tbody><tr>&#10;            <td colspan="2">&#10;              <p>Main Deck</p>&#10;              <p>41 cards&#10;									</p>&#10;            </td>&#10;            <td>&#10;          </td></tr>&#10;          <tr>&#10;            <td>1 &#10;&#10;		<a>Cordilheira do Pinhal</a><br>5 &#10;&#10;		<a>Forest</a><br>6 &#10;&#10;		<a>Mountain</a><br>5 &#10;&#10;		<a>Swamp</a><br><hr>17 lands<br><br>1 &#10;&#10;		<a>Chamariz da Tribo Matsu</a><br>1 &#10;&#10;		<a>Controlador do Frio</a><br>1 &#10;&#10;		<a>Impostor Cruel</a><br>1 &#10;&#10;		<a>Impostor Selvagem</a><br>1 &#10;&#10;		<a>Kami Algazarrento</a><br>1 &#10;&#10;		<a>Kami do Lume</a><br>1 &#10;&#10;		<a>Kami Limo</a><br>1 &#10;&#10;		<a>Kumo Venerável</a><br>1 &#10;&#10;		<a>Ogre Torpe</a><br>1 &#10;&#10;		<a>Provedor Orochi</a><br>2 &#10;&#10;		<a>Ronin Mestre dos Sabujos</a><br>1 &#10;&#10;		<a>Ronin Nezumi</a><br>1 &#10;&#10;		<a>Ryusei, a Estrela Cadente</a><br>1 &#10;&#10;		<a>Sosuke, Filho de Seshiro</a><br><hr>15 creatures<br><br></td>&#10;            <td>1 &#10;&#10;		<a>Cego de Raiva</a><br>1 &#10;&#10;		<a>Enxerta-Buril</a><br>1 &#10;&#10;		<a>Ira Incontrolável</a><br>2 &#10;&#10;		<a>Lacerar a Carne</a><br>1 &#10;&#10;		<a>Pele de Serpente</a><br>1 &#10;&#10;		<a>Renascimento Desalmado</a><br>1 &#10;&#10;		<a>Ritos de Sangue</a><br>1 &#10;&#10;		<a>Tampo de Adivinhação do Sensei</a><br><hr>9 other spells<br><br></td>&#10;            <td>&#10;              <div>&#10;                &#10;              </div>&#10;            </td>&#10;          </tr>&#10;        </tbody></table>
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&multiverseid=10100000&type=card) 
-
-  
- 
-
-  
-
-Mauro Kina 
-
-[![View a sample hand of this deck](https://i.ormos.uk/b4/b1/b4b1cd4db83413dd60cb392a5774d1cb699cdbad1c855057956f91e70ab413bc.png)](https://web.archive.org/web/20090603215507/https://www.wizards.com/magic/samplehand.asp?x=mtgevent/gppor04/d1decks&decknum=6) 
-
-[![Download a .dek file for use in Magic Online](https://i.ormos.uk/7d/67/7d67a37edff07800cb466fa53a1880fe4f5a9f5af21d4a85210e22956ee20ec0.png)](https://web.archive.org/web/20130701180652/http://www.wizards.com/magic/mtgeventgppor04d1decksx6.dek?x=mtgevent/gppor04/d1decks&decknum=6) 
-
-  
- 
-
-<table>&#10;          <tbody><tr>&#10;            <td colspan="2">&#10;              <p>Main Deck</p>&#10;              <p>39 cards&#10;									</p>&#10;            </td>&#10;            <td>&#10;          </td></tr>&#10;          <tr>&#10;            <td>9 &#10;&#10;		<a>Plains</a><br>8 &#10;&#10;		<a>Swamp</a><br><hr>17 lands<br><br>1 &#10;&#10;		<a>Hamamoto de Konda</a><br>1 &#10;&#10;		<a>Impositor Rigoroso</a><br>1 &#10;&#10;		<a>Impositores Samurai</a><br>1 &#10;&#10;		<a>Impostor Cruel</a><br>1 &#10;&#10;		<a>Kitsune Caminhante da Fenda</a><br>1 &#10;&#10;		<a>Ladrão de Esperança</a><br>1 &#10;&#10;		<a>Ladrão de Túmulos Nezumi</a><br>1 &#10;&#10;		<a>Mariposa Kabuto</a><br>1 &#10;&#10;		<a>Ogre Torpe</a><br>1 &#10;&#10;		<a>Ronin Mezumi</a><br>2 &#10;&#10;		<a>Samurai Ginete de Mariposas</a><br>1 &#10;&#10;		<a>Yosei, Estrela da Manhã</a><br><hr>13 creatures<br><br></td>&#10;            <td>1 &#10;&#10;		<a>Chamado à Glória</a><br>1 &#10;&#10;		<a>Jaula de Mãos</a><br>1 &#10;&#10;		<a>Jornada do Além-Túmulo</a><br>1 &#10;&#10;		<a>Lacerar a Carne</a><br>1 &#10;&#10;		<a>Lacerar o Espiríto</a><br>1 &#10;&#10;		<a>Pipa do Viajante</a><br>1 &#10;&#10;		<a>Riso Medonho</a><br>1 &#10;&#10;		<a>Sopro Abençoado</a><br>1 &#10;&#10;		<a>Tampo de Adivinhação do Sensei</a><br><hr>9 other spells<br><br></td>&#10;            <td>&#10;              <div>&#10;                &#10;              </div>&#10;            </td>&#10;          </tr>&#10;        </tbody></table>
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&multiverseid=10100000&type=card) 
-
-  
- 
-
-  
-
-Eduardo dos Santos Vieira 
-
-[![View a sample hand of this deck](https://i.ormos.uk/b4/b1/b4b1cd4db83413dd60cb392a5774d1cb699cdbad1c855057956f91e70ab413bc.png)](https://web.archive.org/web/20090603215504/https://www.wizards.com/magic/samplehand.asp?x=mtgevent/gppor04/d1decks&decknum=7) 
-
-[![Download a .dek file for use in Magic Online](https://i.ormos.uk/7d/67/7d67a37edff07800cb466fa53a1880fe4f5a9f5af21d4a85210e22956ee20ec0.png)](https://web.archive.org/web/20130701180652/http://www.wizards.com/magic/mtgeventgppor04d1decksx7.dek?x=mtgevent/gppor04/d1decks&decknum=7) 
-
-  
- 
-
-<table>&#10;          <tbody><tr>&#10;            <td colspan="2">&#10;              <p>Main Deck</p>&#10;              <p>40 cards&#10;									</p>&#10;            </td>&#10;            <td>&#10;          </td></tr>&#10;          <tr>&#10;            <td>7 &#10;&#10;		<a>Mountain</a><br>9 &#10;&#10;		<a>Plains</a><br><hr>16 lands<br><br>1 &#10;&#10;		<a>Akki Atira-Hulha</a><br>1 &#10;&#10;		<a>Curandeiro Kitsune</a><br>1 &#10;&#10;		<a>Esmagador de Sokenzan</a><br>1 &#10;&#10;		<a>Hamamoto de Konda</a><br>1 &#10;&#10;		<a>Impositor Brutal</a><br>2 &#10;&#10;		<a>Kami da Dor</a><br>2 &#10;&#10;		<a>Kami das Cem Garras</a><br>1 &#10;&#10;		<a>Lacaio Devotado</a><br>2 &#10;&#10;		<a>Nagao, Comprometido pela Honra</a><br>1 &#10;&#10;		<a>Oito-Caudas-e-Meia</a><br>2 &#10;&#10;		<a>Samurai Ginete de Mariposas</a><br><hr>15 creatures<br><br></td>&#10;            <td>3 &#10;&#10;		<a>Chama de Yamabushi</a><br>1 &#10;&#10;		<a>Fulgor da Vela</a><br>1 &#10;&#10;		<a>Incubadora Orochi</a><br>1 &#10;&#10;		<a>Jaula de Mãos</a><br>1 &#10;&#10;		<a>Reciprocar</a><br>1 &#10;&#10;		<a>Ritos de Sangue</a><br>1 &#10;&#10;		<a>Sopro Abençoado</a><br><hr>9 other spells<br><br></td>&#10;            <td>&#10;              <div>&#10;                &#10;              </div>&#10;            </td>&#10;          </tr>&#10;        </tbody></table>
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&multiverseid=10100000&type=card)
+<section class="archive-deck" data-deck>
+<h2>Eduardo dos Santos Vieira</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (40)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>16 lands</h4>
+<ul>
+<li data-quantity="7"><span class="archive-deck-quantity">7</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Mountain">Mountain</a></li>
+<li data-quantity="9"><span class="archive-deck-quantity">9</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Plains">Plains</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>15 creatures</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Akki+Atira-Hulha">Akki Atira-Hulha</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Curandeiro+Kitsune">Curandeiro Kitsune</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Esmagador+de+Sokenzan">Esmagador de Sokenzan</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Hamamoto+de+Konda">Hamamoto de Konda</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Impositor+Brutal">Impositor Brutal</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Kami+da+Dor">Kami da Dor</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Kami+das+Cem+Garras">Kami das Cem Garras</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Lacaio+Devotado">Lacaio Devotado</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Nagao%2C+Comprometido+pela+Honra">Nagao, Comprometido pela Honra</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Oito-Caudas-e-Meia">Oito-Caudas-e-Meia</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Samurai+Ginete+de+Mariposas">Samurai Ginete de Mariposas</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>9 other spells</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Chama+de+Yamabushi">Chama de Yamabushi</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Fulgor+da+Vela">Fulgor da Vela</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Incubadora+Orochi">Incubadora Orochi</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Jaula+de+M%C3%A3os">Jaula de Mãos</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Reciprocar">Reciprocar</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Ritos+de+Sangue">Ritos de Sangue</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Sopro+Aben%C3%A7oado">Sopro Abençoado</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+<p><a href="http://www.wizards.com/magic/mtgeventgppor04d1decksx7.dek?x=mtgevent/gppor04/d1decks&amp;decknum=7">Download Magic Online deck</a></p>
+</section>

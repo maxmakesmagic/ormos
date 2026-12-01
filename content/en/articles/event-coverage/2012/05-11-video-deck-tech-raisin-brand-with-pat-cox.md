@@ -58,120 +58,63 @@ render_recovery:
 ---
 Brian David-Marshall sits down with Pat Cox to get the inside story on his reanimator deck focused on using Unburial Rites to bring Griselbrand and Gisela, Blade of Goldnight back from the graveyard.
 
-#### Pat Cox - Raisin' Brand
-
-##### 
-
-[![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)](https://web.archive.org/web/20120511000000/http://magic.wizards.com/en/decklist/deck-list-81c70824c32a79118855810281d1e1ca?n=Pat%20Cox%20-%20Raisin%27%20Brand)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (18)
-
-1 [Angel of Glory's Rise](https://web.archive.org/web/20120511000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Angel]+[of]+[Glory]+[Rise]) 4 [Avacyn's Pilgrim](https://web.archive.org/web/20120511000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Avacyn]+[Pilgrim]) 3 [Borderland Ranger](https://web.archive.org/web/20120511000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Borderland]+[Ranger]) 2 [Gisela, Blade of Goldnight](https://web.archive.org/web/20120511000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Gisela,]+[Blade]+[of]+[Goldnight]) 4 [Griselbrand](https://web.archive.org/web/20120511000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Griselbrand]) 4 [Huntmaster of the Fells](https://web.archive.org/web/20120511000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Huntmaster]+[of]+[the]+[Fells]) 
-
-##### Sorcery (19)
-
-1 [Devil's Play](https://web.archive.org/web/20120511000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Devil]+[Play]) 4 [Faithless Looting](https://web.archive.org/web/20120511000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Faithless]+[Looting]) 4 [Mulch](https://web.archive.org/web/20120511000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mulch]) 2 [Pillar of Flame](https://web.archive.org/web/20120511000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Pillar]+[of]+[Flame]) 4 [Tracker's Instincts](https://web.archive.org/web/20120511000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Tracker]+[Instincts]) 4 [Unburial Rites](https://web.archive.org/web/20120511000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Unburial]+[Rites]) 
-
-##### Land (23)
-
-4 [Clifftop Retreat](https://web.archive.org/web/20120511000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Clifftop]+[Retreat]) 4 [Evolving Wilds](https://web.archive.org/web/20120511000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Evolving]+[Wilds]) 7 [Forest](https://web.archive.org/web/20120511000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Forest]) 1 [Island](https://web.archive.org/web/20120511000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Island]) 4 [Mountain](https://web.archive.org/web/20120511000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mountain]) 2 [Plains](https://web.archive.org/web/20120511000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Plains]) 1 [Swamp](https://web.archive.org/web/20120511000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Swamp]) 
-
-60 Cards 
-
-##### Sideboard (15)
-
-1 [Plains](https://web.archive.org/web/20120511000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Plains]) 1 [Devil's Play](https://web.archive.org/web/20120511000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Devil]+[Play]) 1 [Pillar of Flame](https://web.archive.org/web/20120511000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Pillar]+[of]+[Flame]) 1 [Angelic Overseer](https://web.archive.org/web/20120511000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Angelic]+[Overseer]) 1 [Blasphemous Act](https://web.archive.org/web/20120511000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Blasphemous]+[Act]) 2 [Bonfire of the Damned](https://web.archive.org/web/20120511000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Bonfire]+[of]+[the]+[Damned]) 3 [Restoration Angel](https://web.archive.org/web/20120511000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Restoration]+[Angel]) 3 [Sigarda, Host of Herons](https://web.archive.org/web/20120511000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sigarda,]+[Host]+[of]+[Herons]) 2 [Tree of Redemption](https://web.archive.org/web/20120511000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Tree]+[of]+[Redemption]) 
-
-##### White (5)
-
-1 [Angel of Glory's Rise](https://web.archive.org/web/20120511000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Angel]+[of]+[Glory]+[Rise]) 1 [Angelic Overseer](https://web.archive.org/web/20120511000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Angelic]+[Overseer]) 3 [Restoration Angel](https://web.archive.org/web/20120511000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Restoration]+[Angel]) 
-
-##### Black (8)
-
-4 [Griselbrand](https://web.archive.org/web/20120511000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Griselbrand]) 4 [Unburial Rites](https://web.archive.org/web/20120511000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Unburial]+[Rites]) 
-
-##### Red (12)
-
-2 [Devil's Play](https://web.archive.org/web/20120511000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Devil]+[Play]) 4 [Faithless Looting](https://web.archive.org/web/20120511000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Faithless]+[Looting]) 3 [Pillar of Flame](https://web.archive.org/web/20120511000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Pillar]+[of]+[Flame]) 1 [Blasphemous Act](https://web.archive.org/web/20120511000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Blasphemous]+[Act]) 2 [Bonfire of the Damned](https://web.archive.org/web/20120511000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Bonfire]+[of]+[the]+[Damned]) 
-
-##### Green (17)
-
-4 [Avacyn's Pilgrim](https://web.archive.org/web/20120511000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Avacyn]+[Pilgrim]) 3 [Borderland Ranger](https://web.archive.org/web/20120511000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Borderland]+[Ranger]) 4 [Mulch](https://web.archive.org/web/20120511000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mulch]) 4 [Tracker's Instincts](https://web.archive.org/web/20120511000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Tracker]+[Instincts]) 2 [Tree of Redemption](https://web.archive.org/web/20120511000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Tree]+[of]+[Redemption]) 
-
-##### Multi colored (9)
-
-2 [Gisela, Blade of Goldnight](https://web.archive.org/web/20120511000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Gisela,]+[Blade]+[of]+[Goldnight]) 4 [Huntmaster of the Fells](https://web.archive.org/web/20120511000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Huntmaster]+[of]+[the]+[Fells]) 3 [Sigarda, Host of Herons](https://web.archive.org/web/20120511000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sigarda,]+[Host]+[of]+[Herons]) 
-
-##### Colorless (24)
-
-4 [Clifftop Retreat](https://web.archive.org/web/20120511000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Clifftop]+[Retreat]) 4 [Evolving Wilds](https://web.archive.org/web/20120511000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Evolving]+[Wilds]) 7 [Forest](https://web.archive.org/web/20120511000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Forest]) 1 [Island](https://web.archive.org/web/20120511000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Island]) 4 [Mountain](https://web.archive.org/web/20120511000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mountain]) 3 [Plains](https://web.archive.org/web/20120511000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Plains]) 1 [Swamp](https://web.archive.org/web/20120511000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Swamp]) 
-
-75 Cards 
-
-##### 1 (15)
-
-4 [Avacyn's Pilgrim](https://web.archive.org/web/20120511000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Avacyn]+[Pilgrim]) 2 [Devil's Play](https://web.archive.org/web/20120511000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Devil]+[Play]) 4 [Faithless Looting](https://web.archive.org/web/20120511000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Faithless]+[Looting]) 3 [Pillar of Flame](https://web.archive.org/web/20120511000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Pillar]+[of]+[Flame]) 2 [Bonfire of the Damned](https://web.archive.org/web/20120511000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Bonfire]+[of]+[the]+[Damned]) 
-
-##### 2 (8)
-
-4 [Mulch](https://web.archive.org/web/20120511000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mulch]) 4 [Tracker's Instincts](https://web.archive.org/web/20120511000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Tracker]+[Instincts]) 
-
-##### 3 (3)
-
-3 [Borderland Ranger](https://web.archive.org/web/20120511000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Borderland]+[Ranger]) 
-
-##### 4 (9)
-
-4 [Huntmaster of the Fells](https://web.archive.org/web/20120511000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Huntmaster]+[of]+[the]+[Fells]) 3 [Restoration Angel](https://web.archive.org/web/20120511000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Restoration]+[Angel]) 2 [Tree of Redemption](https://web.archive.org/web/20120511000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Tree]+[of]+[Redemption]) 
-
-##### 5 (8)
-
-4 [Unburial Rites](https://web.archive.org/web/20120511000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Unburial]+[Rites]) 1 [Angelic Overseer](https://web.archive.org/web/20120511000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Angelic]+[Overseer]) 3 [Sigarda, Host of Herons](https://web.archive.org/web/20120511000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sigarda,]+[Host]+[of]+[Herons]) 
-
-##### 7 (3)
-
-1 [Angel of Glory's Rise](https://web.archive.org/web/20120511000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Angel]+[of]+[Glory]+[Rise]) 2 [Gisela, Blade of Goldnight](https://web.archive.org/web/20120511000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Gisela,]+[Blade]+[of]+[Goldnight]) 
-
-##### 8 (4)
-
-4 [Griselbrand](https://web.archive.org/web/20120511000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Griselbrand]) 
-
-##### 9 (1)
-
-1 [Blasphemous Act](https://web.archive.org/web/20120511000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Blasphemous]+[Act]) 
-
-51 Cards 
-
-##### Common (38)
-
-4 [Evolving Wilds](https://web.archive.org/web/20120511000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Evolving]+[Wilds]) 7 [Forest](https://web.archive.org/web/20120511000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Forest]) 1 [Island](https://web.archive.org/web/20120511000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Island]) 4 [Mountain](https://web.archive.org/web/20120511000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mountain]) 3 [Plains](https://web.archive.org/web/20120511000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Plains]) 1 [Swamp](https://web.archive.org/web/20120511000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Swamp]) 4 [Avacyn's Pilgrim](https://web.archive.org/web/20120511000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Avacyn]+[Pilgrim]) 3 [Borderland Ranger](https://web.archive.org/web/20120511000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Borderland]+[Ranger]) 4 [Faithless Looting](https://web.archive.org/web/20120511000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Faithless]+[Looting]) 4 [Mulch](https://web.archive.org/web/20120511000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mulch]) 3 [Pillar of Flame](https://web.archive.org/web/20120511000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Pillar]+[of]+[Flame]) 
-
-##### Uncommon (8)
-
-4 [Tracker's Instincts](https://web.archive.org/web/20120511000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Tracker]+[Instincts]) 4 [Unburial Rites](https://web.archive.org/web/20120511000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Unburial]+[Rites]) 
-
-##### Rare (11)
-
-4 [Clifftop Retreat](https://web.archive.org/web/20120511000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Clifftop]+[Retreat]) 1 [Angel of Glory's Rise](https://web.archive.org/web/20120511000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Angel]+[of]+[Glory]+[Rise]) 2 [Devil's Play](https://web.archive.org/web/20120511000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Devil]+[Play]) 1 [Blasphemous Act](https://web.archive.org/web/20120511000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Blasphemous]+[Act]) 3 [Restoration Angel](https://web.archive.org/web/20120511000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Restoration]+[Angel]) 
-
-##### Mythic (18)
-
-2 [Gisela, Blade of Goldnight](https://web.archive.org/web/20120511000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Gisela,]+[Blade]+[of]+[Goldnight]) 4 [Griselbrand](https://web.archive.org/web/20120511000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Griselbrand]) 4 [Huntmaster of the Fells](https://web.archive.org/web/20120511000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Huntmaster]+[of]+[the]+[Fells]) 1 [Angelic Overseer](https://web.archive.org/web/20120511000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Angelic]+[Overseer]) 2 [Bonfire of the Damned](https://web.archive.org/web/20120511000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Bonfire]+[of]+[the]+[Damned]) 3 [Sigarda, Host of Herons](https://web.archive.org/web/20120511000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sigarda,]+[Host]+[of]+[Herons]) 2 [Tree of Redemption](https://web.archive.org/web/20120511000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Tree]+[of]+[Redemption]) 
-
-75 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Clifftop+Retreat) 
-
-[Deal Another Hand](https://web.archive.org/web/20120511000000/http://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Faithless+Looting)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Huntmaster+of+the+Fells)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Plains)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mulch)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Huntmaster+of+the+Fells)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Gisela%2C+Blade+of+Goldnight)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Angel+of+Glory%27s+Rise)
+<section class="archive-deck" data-deck id="pat_cox_-_raisin_brand">
+<h2>Pat Cox - Raisin' Brand</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (18)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Angel]+[of]+[Glory]+[Rise]">Angel of Glory's Rise</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Avacyn]+[Pilgrim]">Avacyn's Pilgrim</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Borderland]+[Ranger]">Borderland Ranger</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Gisela,]+[Blade]+[of]+[Goldnight]">Gisela, Blade of Goldnight</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Griselbrand]">Griselbrand</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Huntmaster]+[of]+[the]+[Fells]">Huntmaster of the Fells</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (19)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Devil]+[Play]">Devil's Play</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Faithless]+[Looting]">Faithless Looting</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mulch]">Mulch</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Pillar]+[of]+[Flame]">Pillar of Flame</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Tracker]+[Instincts]">Tracker's Instincts</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Unburial]+[Rites]">Unburial Rites</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (23)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Clifftop]+[Retreat]">Clifftop Retreat</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Evolving]+[Wilds]">Evolving Wilds</a></li>
+<li data-quantity="7"><span class="archive-deck-quantity">7</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Forest]">Forest</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Island]">Island</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mountain]">Mountain</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Plains]">Plains</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Swamp]">Swamp</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (15)</h3>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Plains]">Plains</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Devil]+[Play]">Devil's Play</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Pillar]+[of]+[Flame]">Pillar of Flame</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Angelic]+[Overseer]">Angelic Overseer</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Blasphemous]+[Act]">Blasphemous Act</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Bonfire]+[of]+[the]+[Damned]">Bonfire of the Damned</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Restoration]+[Angel]">Restoration Angel</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sigarda,]+[Host]+[of]+[Herons]">Sigarda, Host of Herons</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Tree]+[of]+[Redemption]">Tree of Redemption</a></li>
+</ul>
+</div>
+</div>
+</div>
+</section>

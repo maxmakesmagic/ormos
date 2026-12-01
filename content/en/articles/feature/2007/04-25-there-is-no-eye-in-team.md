@@ -86,113 +86,60 @@ However, if you just have a [Hivestone](https://web.archive.org/web/200704250000
 
 Just in case the whole Eye-Sliver cross-breeding thing doesn't work out, you can always use [Basal Sliver](https://web.archive.org/web/20070425000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Basal+Sliver) to power up a [Demonfire](https://web.archive.org/web/20070425000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Demonfire). You can make extra Slivers to sacrifice with [Kher Keep](https://web.archive.org/web/20070425000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kher+Keep), once you get either [Hivestone](https://web.archive.org/web/20070425000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hivestone) or [Conspiracy](https://web.archive.org/web/20070425000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Conspiracy) and [Hivestone](https://web.archive.org/web/20070425000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hivestone) in play.
 
-#### Squint – Standard Legal
-
-##### 
-
- ![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (21)
-
-4 [Ghostflame Sliver](https://web.archive.org/web/20070425000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGhostflame%5D+%5BSliver%5D) 3 [Sedge Sliver](https://web.archive.org/web/20070425000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSedge%5D+%5BSliver%5D) 1 [Basal Sliver](https://web.archive.org/web/20070425000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBasal%5D+%5BSliver%5D) 3 [Bonesplitter Sliver](https://web.archive.org/web/20070425000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBonesplitter%5D+%5BSliver%5D) 4 [Evil Eye of Orms-By-Gore](https://web.archive.org/web/20070425000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEvil%5D+%5BEye%5D+%5Bof%5D+%5BOrms-By-Gore%5D) 4 [Evil Eye of Urborg](https://web.archive.org/web/20070425000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEvil%5D+%5BEye%5D+%5Bof%5D+%5BUrborg%5D) 2 [Fury Sliver](https://web.archive.org/web/20070425000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFury%5D+%5BSliver%5D) 
-
-##### Sorcery (5)
-
-3 [Rough // Tumble](https://web.archive.org/web/20070425000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRough%5D+%5B&%5D+%5BTumble%5D) 2 [Demonfire](https://web.archive.org/web/20070425000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDemonfire%5D) 
-
-##### Artifact (8)
-
-1 [Foriysian Totem](https://web.archive.org/web/20070425000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForiysian%5D+%5BTotem%5D) 4 [Rakdos Signet](https://web.archive.org/web/20070425000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRakdos%5D+%5BSignet%5D) 3 [Hivestone](https://web.archive.org/web/20070425000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHivestone%5D) 
-
-##### Enchantment (3)
-
-3 [Conspiracy](https://web.archive.org/web/20070425000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BConspiracy%5D) 
-
-##### Land (23)
-
-6 [Mountain](https://web.archive.org/web/20070425000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 6 [Swamp](https://web.archive.org/web/20070425000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 4 [Blood Crypt](https://web.archive.org/web/20070425000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlood%5D+%5BCrypt%5D) 4 [Rakdos Carnarium](https://web.archive.org/web/20070425000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRakdos%5D+%5BCarnarium%5D) 2 [Urborg, Tomb of Yawgmoth](https://web.archive.org/web/20070425000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUrborg,%5D+%5BTomb%5D+%5Bof%5D+%5BYawgmoth%5D) 1 [Kher Keep](https://web.archive.org/web/20070425000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKher%5D+%5BKeep%5D) 
-
-60 Cards 
-
-##### Black (12)
-
-1 [Basal Sliver](https://web.archive.org/web/20070425000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBasal%5D+%5BSliver%5D) 4 [Evil Eye of Orms-By-Gore](https://web.archive.org/web/20070425000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEvil%5D+%5BEye%5D+%5Bof%5D+%5BOrms-By-Gore%5D) 4 [Evil Eye of Urborg](https://web.archive.org/web/20070425000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEvil%5D+%5BEye%5D+%5Bof%5D+%5BUrborg%5D) 3 [Conspiracy](https://web.archive.org/web/20070425000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BConspiracy%5D) 
-
-##### Red (13)
-
-3 [Sedge Sliver](https://web.archive.org/web/20070425000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSedge%5D+%5BSliver%5D) 3 [Bonesplitter Sliver](https://web.archive.org/web/20070425000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBonesplitter%5D+%5BSliver%5D) 2 [Fury Sliver](https://web.archive.org/web/20070425000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFury%5D+%5BSliver%5D) 3 [Rough // Tumble](https://web.archive.org/web/20070425000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRough%5D+%5B&%5D+%5BTumble%5D) 2 [Demonfire](https://web.archive.org/web/20070425000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDemonfire%5D) 
-
-##### Multi colored (4)
-
-4 [Ghostflame Sliver](https://web.archive.org/web/20070425000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGhostflame%5D+%5BSliver%5D) 
-
-##### Colorless (31)
-
-6 [Mountain](https://web.archive.org/web/20070425000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 6 [Swamp](https://web.archive.org/web/20070425000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 4 [Blood Crypt](https://web.archive.org/web/20070425000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlood%5D+%5BCrypt%5D) 4 [Rakdos Carnarium](https://web.archive.org/web/20070425000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRakdos%5D+%5BCarnarium%5D) 2 [Urborg, Tomb of Yawgmoth](https://web.archive.org/web/20070425000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUrborg,%5D+%5BTomb%5D+%5Bof%5D+%5BYawgmoth%5D) 1 [Kher Keep](https://web.archive.org/web/20070425000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKher%5D+%5BKeep%5D) 1 [Foriysian Totem](https://web.archive.org/web/20070425000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForiysian%5D+%5BTotem%5D) 4 [Rakdos Signet](https://web.archive.org/web/20070425000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRakdos%5D+%5BSignet%5D) 3 [Hivestone](https://web.archive.org/web/20070425000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHivestone%5D) 
-
-60 Cards 
-
-##### 1 (2)
-
-2 [Demonfire](https://web.archive.org/web/20070425000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDemonfire%5D) 
-
-##### 2 (14)
-
-4 [Ghostflame Sliver](https://web.archive.org/web/20070425000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGhostflame%5D+%5BSliver%5D) 4 [Rakdos Signet](https://web.archive.org/web/20070425000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRakdos%5D+%5BSignet%5D) 3 [Rough // Tumble](https://web.archive.org/web/20070425000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRough%5D+%5B&%5D+%5BTumble%5D) 3 [Hivestone](https://web.archive.org/web/20070425000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHivestone%5D) 
-
-##### 3 (5)
-
-3 [Sedge Sliver](https://web.archive.org/web/20070425000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSedge%5D+%5BSliver%5D) 1 [Basal Sliver](https://web.archive.org/web/20070425000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBasal%5D+%5BSliver%5D) 1 [Foriysian Totem](https://web.archive.org/web/20070425000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForiysian%5D+%5BTotem%5D) 
-
-##### 4 (3)
-
-3 [Bonesplitter Sliver](https://web.archive.org/web/20070425000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBonesplitter%5D+%5BSliver%5D) 
-
-##### 5 (11)
-
-4 [Evil Eye of Orms-By-Gore](https://web.archive.org/web/20070425000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEvil%5D+%5BEye%5D+%5Bof%5D+%5BOrms-By-Gore%5D) 4 [Evil Eye of Urborg](https://web.archive.org/web/20070425000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEvil%5D+%5BEye%5D+%5Bof%5D+%5BUrborg%5D) 3 [Conspiracy](https://web.archive.org/web/20070425000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BConspiracy%5D) 
-
-##### 6 (2)
-
-2 [Fury Sliver](https://web.archive.org/web/20070425000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFury%5D+%5BSliver%5D) 
-
-37 Cards 
-
-##### Common (23)
-
-6 [Mountain](https://web.archive.org/web/20070425000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 6 [Swamp](https://web.archive.org/web/20070425000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 1 [Basal Sliver](https://web.archive.org/web/20070425000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBasal%5D+%5BSliver%5D) 3 [Bonesplitter Sliver](https://web.archive.org/web/20070425000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBonesplitter%5D+%5BSliver%5D) 4 [Rakdos Signet](https://web.archive.org/web/20070425000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRakdos%5D+%5BSignet%5D) 3 [Conspiracy](https://web.archive.org/web/20070425000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BConspiracy%5D) 
-
-##### Uncommon (22)
-
-4 [Rakdos Carnarium](https://web.archive.org/web/20070425000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRakdos%5D+%5BCarnarium%5D) 4 [Ghostflame Sliver](https://web.archive.org/web/20070425000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGhostflame%5D+%5BSliver%5D) 4 [Evil Eye of Orms-By-Gore](https://web.archive.org/web/20070425000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEvil%5D+%5BEye%5D+%5Bof%5D+%5BOrms-By-Gore%5D) 4 [Evil Eye of Urborg](https://web.archive.org/web/20070425000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEvil%5D+%5BEye%5D+%5Bof%5D+%5BUrborg%5D) 2 [Fury Sliver](https://web.archive.org/web/20070425000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFury%5D+%5BSliver%5D) 1 [Foriysian Totem](https://web.archive.org/web/20070425000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForiysian%5D+%5BTotem%5D) 3 [Rough // Tumble](https://web.archive.org/web/20070425000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRough%5D+%5B&%5D+%5BTumble%5D) 
-
-##### Rare (11)
-
-2 [Urborg, Tomb of Yawgmoth](https://web.archive.org/web/20070425000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUrborg,%5D+%5BTomb%5D+%5Bof%5D+%5BYawgmoth%5D) 1 [Kher Keep](https://web.archive.org/web/20070425000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKher%5D+%5BKeep%5D) 3 [Sedge Sliver](https://web.archive.org/web/20070425000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSedge%5D+%5BSliver%5D) 3 [Hivestone](https://web.archive.org/web/20070425000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHivestone%5D) 2 [Demonfire](https://web.archive.org/web/20070425000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDemonfire%5D) 
-
-##### Mythic (4)
-
-4 [Blood Crypt](https://web.archive.org/web/20070425000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlood%5D+%5BCrypt%5D) 
-
-60 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-
-[Deal Another Hand](https://web.archive.org/web/20070425000000/http://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Ghostflame+Sliver)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Sedge+Sliver)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Ghostflame+Sliver)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Fury+Sliver)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Evil+Eye+of+Urborg)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Conspiracy)
-
-a:19:{i:0;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"6";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Mountain";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"6";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:5:"Swamp";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Blood Crypt";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Rakdos Carnarium";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:24:"Urborg, Tomb of Yawgmoth";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Kher Keep";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Ghostflame Sliver";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Sedge Sliver";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Basal Sliver";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Bonesplitter Sliver";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:24:"Evil Eye of Orms-By-Gore";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Evil Eye of Urborg";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Fury Sliver";s:22:"field\_card\_image\_front";a:0:{}}}i:13;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Foriysian Totem";s:22:"field\_card\_image\_front";a:0:{}}}i:14;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Rakdos Signet";s:22:"field\_card\_image\_front";a:0:{}}}i:15;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Rough // Tumble";s:22:"field\_card\_image\_front";a:0:{}}}i:16;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Hivestone";s:22:"field\_card\_image\_front";a:0:{}}}i:17;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Conspiracy";s:22:"field\_card\_image\_front";a:0:{}}}i:18;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Demonfire";s:22:"field\_card\_image\_front";a:0:{}}}} 
+<section class="archive-deck" data-deck id="squint__standard_legal">
+<h2>Squint – Standard Legal</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (21)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGhostflame%5D+%5BSliver%5D">Ghostflame Sliver</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSedge%5D+%5BSliver%5D">Sedge Sliver</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBasal%5D+%5BSliver%5D">Basal Sliver</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBonesplitter%5D+%5BSliver%5D">Bonesplitter Sliver</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEvil%5D+%5BEye%5D+%5Bof%5D+%5BOrms-By-Gore%5D">Evil Eye of Orms-By-Gore</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEvil%5D+%5BEye%5D+%5Bof%5D+%5BUrborg%5D">Evil Eye of Urborg</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFury%5D+%5BSliver%5D">Fury Sliver</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (5)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRough%5D+%5B&amp;%5D+%5BTumble%5D">Rough // Tumble</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDemonfire%5D">Demonfire</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (8)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForiysian%5D+%5BTotem%5D">Foriysian Totem</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRakdos%5D+%5BSignet%5D">Rakdos Signet</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHivestone%5D">Hivestone</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (3)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BConspiracy%5D">Conspiracy</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (23)</h4>
+<ul>
+<li data-quantity="6"><span class="archive-deck-quantity">6</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D">Mountain</a></li>
+<li data-quantity="6"><span class="archive-deck-quantity">6</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D">Swamp</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlood%5D+%5BCrypt%5D">Blood Crypt</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRakdos%5D+%5BCarnarium%5D">Rakdos Carnarium</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUrborg,%5D+%5BTomb%5D+%5Bof%5D+%5BYawgmoth%5D">Urborg, Tomb of Yawgmoth</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKher%5D+%5BKeep%5D">Kher Keep</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 *Future Sight* definitely has some goodies for this deck, including [Frenzy Sliver](https://web.archive.org/web/20070425000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Frenzy+Sliver) and the Slivercycling [Homing Sliver](https://web.archive.org/web/20070425000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Homing+Sliver).
 
@@ -210,109 +157,60 @@ Another card that fits the deck (and the loose theme) is colour-manipulating *In
 
 To avoid losing too many of your own creatures to [Spreading Plague](https://web.archive.org/web/20070425000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spreading+Plague), you can simply play with colourless creatures, which are almost always artifact creatures. I wanted to use something big and fun as a finisher, so I picked Bosh over [Sundering Titan](https://web.archive.org/web/20070425000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sundering+Titan). Not only can Bosh chuck stray artifacts at your opponent's noggin (he really likes throwing books), and not only can he (hopefully) lead the Toronto Raptors to victory over the New Jersey Nets, but he also fits the theme. How? He's an EYE-ron Golem, of course. Er. Moving along. Here's the deck:
 
-#### Glint Eastwood – Extended Legal
-
-##### 
-
- ![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (14)
-
-4 [Steel Wall](https://web.archive.org/web/20070425000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSteel%5D+%5BWall%5D) 3 [Solemn Simulacrum](https://web.archive.org/web/20070425000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSolemn%5D+%5BSimulacrum%5D) 2 [Transguild Courier](https://web.archive.org/web/20070425000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTransguild%5D+%5BCourier%5D) 2 [Blind Seer](https://web.archive.org/web/20070425000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlind%5D+%5BSeer%5D) 1 [Glint-Eye Nephilim](https://web.archive.org/web/20070425000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGlint-Eye%5D+%5BNephilim%5D) 2 [Bosh, Iron Golem](https://web.archive.org/web/20070425000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBosh,%5D+%5BIron%5D+%5BGolem%5D) 
-
-##### Instant (4)
-
-4 [Thirst for Knowledge](https://web.archive.org/web/20070425000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThirst%5D+%5Bfor%5D+%5BKnowledge%5D) 
-
-##### Artifact (15)
-
-4 [Wayfarer's Bauble](https://web.archive.org/web/20070425000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWayfarer%5D+%5BBauble%5D) 3 [Coldsteel Heart](https://web.archive.org/web/20070425000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BColdsteel%5D+%5BHeart%5D) 4 [Sarpadian Empires, Vol. VII](https://web.archive.org/web/20070425000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSarpadian%5D+%5BEmpires,%5D+%5BVol.%5D+%5BVII%5D) 3 [Crystal Shard](https://web.archive.org/web/20070425000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrystal%5D+%5BShard%5D) 1 [Skeleton Shard](https://web.archive.org/web/20070425000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkeleton%5D+%5BShard%5D) 
-
-##### Enchantment (3)
-
-3 [Spreading Plague](https://web.archive.org/web/20070425000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpreading%5D+%5BPlague%5D) 
-
-##### Land (24)
-
-10 [Island](https://web.archive.org/web/20070425000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 7 [Swamp](https://web.archive.org/web/20070425000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 4 [Mirrodin's Core](https://web.archive.org/web/20070425000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMirrodin%5D+%5BCore%5D) 1 [Mountain](https://web.archive.org/web/20070425000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 1 [Academy Ruins](https://web.archive.org/web/20070425000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAcademy%5D+%5BRuins%5D) 1 [Kher Keep](https://web.archive.org/web/20070425000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKher%5D+%5BKeep%5D) 
-
-60 Cards 
-
-##### Blue (6)
-
-2 [Blind Seer](https://web.archive.org/web/20070425000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlind%5D+%5BSeer%5D) 4 [Thirst for Knowledge](https://web.archive.org/web/20070425000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThirst%5D+%5Bfor%5D+%5BKnowledge%5D) 
-
-##### Black (3)
-
-3 [Spreading Plague](https://web.archive.org/web/20070425000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpreading%5D+%5BPlague%5D) 
-
-##### Multi colored (1)
-
-1 [Glint-Eye Nephilim](https://web.archive.org/web/20070425000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGlint-Eye%5D+%5BNephilim%5D) 
-
-##### Colorless (50)
-
-10 [Island](https://web.archive.org/web/20070425000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 7 [Swamp](https://web.archive.org/web/20070425000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 4 [Mirrodin's Core](https://web.archive.org/web/20070425000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMirrodin%5D+%5BCore%5D) 1 [Mountain](https://web.archive.org/web/20070425000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 1 [Academy Ruins](https://web.archive.org/web/20070425000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAcademy%5D+%5BRuins%5D) 1 [Kher Keep](https://web.archive.org/web/20070425000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKher%5D+%5BKeep%5D) 4 [Steel Wall](https://web.archive.org/web/20070425000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSteel%5D+%5BWall%5D) 3 [Solemn Simulacrum](https://web.archive.org/web/20070425000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSolemn%5D+%5BSimulacrum%5D) 2 [Transguild Courier](https://web.archive.org/web/20070425000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTransguild%5D+%5BCourier%5D) 2 [Bosh, Iron Golem](https://web.archive.org/web/20070425000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBosh,%5D+%5BIron%5D+%5BGolem%5D) 4 [Wayfarer's Bauble](https://web.archive.org/web/20070425000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWayfarer%5D+%5BBauble%5D) 3 [Coldsteel Heart](https://web.archive.org/web/20070425000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BColdsteel%5D+%5BHeart%5D) 4 [Sarpadian Empires, Vol. VII](https://web.archive.org/web/20070425000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSarpadian%5D+%5BEmpires,%5D+%5BVol.%5D+%5BVII%5D) 3 [Crystal Shard](https://web.archive.org/web/20070425000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrystal%5D+%5BShard%5D) 1 [Skeleton Shard](https://web.archive.org/web/20070425000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkeleton%5D+%5BShard%5D) 
-
-60 Cards 
-
-##### 1 (8)
-
-4 [Steel Wall](https://web.archive.org/web/20070425000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSteel%5D+%5BWall%5D) 4 [Wayfarer's Bauble](https://web.archive.org/web/20070425000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWayfarer%5D+%5BBauble%5D) 
-
-##### 2 (3)
-
-3 [Coldsteel Heart](https://web.archive.org/web/20070425000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BColdsteel%5D+%5BHeart%5D) 
-
-##### 3 (12)
-
-4 [Sarpadian Empires, Vol. VII](https://web.archive.org/web/20070425000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSarpadian%5D+%5BEmpires,%5D+%5BVol.%5D+%5BVII%5D) 4 [Thirst for Knowledge](https://web.archive.org/web/20070425000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThirst%5D+%5Bfor%5D+%5BKnowledge%5D) 3 [Crystal Shard](https://web.archive.org/web/20070425000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrystal%5D+%5BShard%5D) 1 [Skeleton Shard](https://web.archive.org/web/20070425000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkeleton%5D+%5BShard%5D) 
-
-##### 4 (8)
-
-3 [Solemn Simulacrum](https://web.archive.org/web/20070425000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSolemn%5D+%5BSimulacrum%5D) 2 [Transguild Courier](https://web.archive.org/web/20070425000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTransguild%5D+%5BCourier%5D) 2 [Blind Seer](https://web.archive.org/web/20070425000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlind%5D+%5BSeer%5D) 1 [Glint-Eye Nephilim](https://web.archive.org/web/20070425000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGlint-Eye%5D+%5BNephilim%5D) 
-
-##### 5 (3)
-
-3 [Spreading Plague](https://web.archive.org/web/20070425000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpreading%5D+%5BPlague%5D) 
-
-##### 8 (2)
-
-2 [Bosh, Iron Golem](https://web.archive.org/web/20070425000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBosh,%5D+%5BIron%5D+%5BGolem%5D) 
-
-36 Cards 
-
-##### Common (26)
-
-10 [Island](https://web.archive.org/web/20070425000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 7 [Swamp](https://web.archive.org/web/20070425000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 1 [Mountain](https://web.archive.org/web/20070425000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 4 [Steel Wall](https://web.archive.org/web/20070425000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSteel%5D+%5BWall%5D) 4 [Wayfarer's Bauble](https://web.archive.org/web/20070425000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWayfarer%5D+%5BBauble%5D) 
-
-##### Uncommon (17)
-
-4 [Mirrodin's Core](https://web.archive.org/web/20070425000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMirrodin%5D+%5BCore%5D) 2 [Transguild Courier](https://web.archive.org/web/20070425000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTransguild%5D+%5BCourier%5D) 3 [Coldsteel Heart](https://web.archive.org/web/20070425000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BColdsteel%5D+%5BHeart%5D) 4 [Thirst for Knowledge](https://web.archive.org/web/20070425000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThirst%5D+%5Bfor%5D+%5BKnowledge%5D) 3 [Crystal Shard](https://web.archive.org/web/20070425000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrystal%5D+%5BShard%5D) 1 [Skeleton Shard](https://web.archive.org/web/20070425000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkeleton%5D+%5BShard%5D) 
-
-##### Rare (17)
-
-1 [Academy Ruins](https://web.archive.org/web/20070425000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAcademy%5D+%5BRuins%5D) 1 [Kher Keep](https://web.archive.org/web/20070425000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKher%5D+%5BKeep%5D) 3 [Solemn Simulacrum](https://web.archive.org/web/20070425000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSolemn%5D+%5BSimulacrum%5D) 2 [Blind Seer](https://web.archive.org/web/20070425000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlind%5D+%5BSeer%5D) 1 [Glint-Eye Nephilim](https://web.archive.org/web/20070425000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGlint-Eye%5D+%5BNephilim%5D) 2 [Bosh, Iron Golem](https://web.archive.org/web/20070425000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBosh,%5D+%5BIron%5D+%5BGolem%5D) 4 [Sarpadian Empires, Vol. VII](https://web.archive.org/web/20070425000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSarpadian%5D+%5BEmpires,%5D+%5BVol.%5D+%5BVII%5D) 3 [Spreading Plague](https://web.archive.org/web/20070425000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpreading%5D+%5BPlague%5D) 
-
-60 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-
-[Deal Another Hand](https://web.archive.org/web/20070425000000/http://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Academy+Ruins)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Sarpadian+Empires%2C+Vol.+VII)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Glint-Eye+Nephilim)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Coldsteel+Heart)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Thirst+for+Knowledge)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-
-a:19:{i:0;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"10";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Island";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"7";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:5:"Swamp";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Mirrodin's Core";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Mountain";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Academy Ruins";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Kher Keep";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Steel Wall";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Solemn Simulacrum";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Transguild Courier";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Blind Seer";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Glint-Eye Nephilim";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Bosh, Iron Golem";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Wayfarer's Bauble";s:22:"field\_card\_image\_front";a:0:{}}}i:13;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Coldsteel Heart";s:22:"field\_card\_image\_front";a:0:{}}}i:14;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:27:"Sarpadian Empires, Vol. VII";s:22:"field\_card\_image\_front";a:0:{}}}i:15;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Thirst for Knowledge";s:22:"field\_card\_image\_front";a:0:{}}}i:16;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Crystal Shard";s:22:"field\_card\_image\_front";a:0:{}}}i:17;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Skeleton Shard";s:22:"field\_card\_image\_front";a:0:{}}}i:18;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Spreading Plague";s:22:"field\_card\_image\_front";a:0:{}}}} 
+<section class="archive-deck" data-deck id="glint_eastwood__extended_legal">
+<h2>Glint Eastwood – Extended Legal</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (14)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSteel%5D+%5BWall%5D">Steel Wall</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSolemn%5D+%5BSimulacrum%5D">Solemn Simulacrum</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTransguild%5D+%5BCourier%5D">Transguild Courier</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlind%5D+%5BSeer%5D">Blind Seer</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGlint-Eye%5D+%5BNephilim%5D">Glint-Eye Nephilim</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBosh,%5D+%5BIron%5D+%5BGolem%5D">Bosh, Iron Golem</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThirst%5D+%5Bfor%5D+%5BKnowledge%5D">Thirst for Knowledge</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (15)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWayfarer%5D+%5BBauble%5D">Wayfarer's Bauble</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BColdsteel%5D+%5BHeart%5D">Coldsteel Heart</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSarpadian%5D+%5BEmpires,%5D+%5BVol.%5D+%5BVII%5D">Sarpadian Empires, Vol. VII</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrystal%5D+%5BShard%5D">Crystal Shard</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkeleton%5D+%5BShard%5D">Skeleton Shard</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (3)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpreading%5D+%5BPlague%5D">Spreading Plague</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (24)</h4>
+<ul>
+<li data-quantity="10"><span class="archive-deck-quantity">10</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D">Island</a></li>
+<li data-quantity="7"><span class="archive-deck-quantity">7</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D">Swamp</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMirrodin%5D+%5BCore%5D">Mirrodin's Core</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D">Mountain</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAcademy%5D+%5BRuins%5D">Academy Ruins</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKher%5D+%5BKeep%5D">Kher Keep</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 ### As Far as the Scry Can See
 
@@ -326,121 +224,60 @@ Lastly, I included a single copy of [Eye of the Storm](https://web.archive.org/w
 
 I would've included some [Sensei's Divining Top](https://web.archive.org/web/20070425000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sensei%27s+Divining+Top)s in the deck, but I'm neither a masochist nor a sadist. Feel free to use 'em if you got 'em, because they'd definitely be effective.
 
-#### Shifty-Eyed – Extended Legal
-
-##### 
-
- ![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (1)
-
-1 [Uyo, Silent Prophet](https://web.archive.org/web/20070425000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUyo,%5D+%5BSilent%5D+%5BProphet%5D) 
-
-##### Sorcery (12)
-
-4 [Serum Visions](https://web.archive.org/web/20070425000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSerum%5D+%5BVisions%5D) 3 [Wrath of God](https://web.archive.org/web/20070425000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWrath%5D+%5Bof%5D+%5BGod%5D) 3 [Storm Herd](https://web.archive.org/web/20070425000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStorm%5D+%5BHerd%5D) 1 [Time Stretch](https://web.archive.org/web/20070425000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTime%5D+%5BStretch%5D) 1 [Heroes Remembered](https://web.archive.org/web/20070425000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHeroes%5D+%5BRemembered%5D) 
-
-##### Instant (19)
-
-4 [Opt](https://web.archive.org/web/20070425000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOpt%5D) 4 [Condescend](https://web.archive.org/web/20070425000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCondescend%5D) 4 [Telling Time](https://web.archive.org/web/20070425000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTelling%5D+%5BTime%5D) 3 [Pulse of the Fields](https://web.archive.org/web/20070425000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPulse%5D+%5Bof%5D+%5Bthe%5D+%5BFields%5D) 4 [Spellshift](https://web.archive.org/web/20070425000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpellshift%5D) 
-
-##### Enchantment (5)
-
-2 [Eyes of the Watcher](https://web.archive.org/web/20070425000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEyes%5D+%5Bof%5D+%5Bthe%5D+%5BWatcher%5D) 2 [Future Sight](https://web.archive.org/web/20070425000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFuture%5D+%5BSight%5D) 1 [Eye of the Storm](https://web.archive.org/web/20070425000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEye%5D+%5Bof%5D+%5Bthe%5D+%5BStorm%5D) 
-
-##### Land (26)
-
-8 [Snow-Covered Island](https://web.archive.org/web/20070425000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSnow-Covered%5D+%5BIsland%5D) 7 [Snow-Covered Plains](https://web.archive.org/web/20070425000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSnow-Covered%5D+%5BPlains%5D) 4 [Flooded Strand](https://web.archive.org/web/20070425000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlooded%5D+%5BStrand%5D) 4 [Boreal Shelf](https://web.archive.org/web/20070425000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBoreal%5D+%5BShelf%5D) 3 [Scrying Sheets](https://web.archive.org/web/20070425000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScrying%5D+%5BSheets%5D) 
-
-63 Cards 
-
-##### White (10)
-
-3 [Pulse of the Fields](https://web.archive.org/web/20070425000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPulse%5D+%5Bof%5D+%5Bthe%5D+%5BFields%5D) 3 [Wrath of God](https://web.archive.org/web/20070425000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWrath%5D+%5Bof%5D+%5BGod%5D) 3 [Storm Herd](https://web.archive.org/web/20070425000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStorm%5D+%5BHerd%5D) 1 [Heroes Remembered](https://web.archive.org/web/20070425000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHeroes%5D+%5BRemembered%5D) 
-
-##### Blue (27)
-
-1 [Uyo, Silent Prophet](https://web.archive.org/web/20070425000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUyo,%5D+%5BSilent%5D+%5BProphet%5D) 4 [Opt](https://web.archive.org/web/20070425000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOpt%5D) 4 [Serum Visions](https://web.archive.org/web/20070425000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSerum%5D+%5BVisions%5D) 4 [Condescend](https://web.archive.org/web/20070425000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCondescend%5D) 4 [Telling Time](https://web.archive.org/web/20070425000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTelling%5D+%5BTime%5D) 4 [Spellshift](https://web.archive.org/web/20070425000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpellshift%5D) 1 [Time Stretch](https://web.archive.org/web/20070425000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTime%5D+%5BStretch%5D) 2 [Eyes of the Watcher](https://web.archive.org/web/20070425000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEyes%5D+%5Bof%5D+%5Bthe%5D+%5BWatcher%5D) 2 [Future Sight](https://web.archive.org/web/20070425000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFuture%5D+%5BSight%5D) 1 [Eye of the Storm](https://web.archive.org/web/20070425000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEye%5D+%5Bof%5D+%5Bthe%5D+%5BStorm%5D) 
-
-##### Colorless (26)
-
-8 [Snow-Covered Island](https://web.archive.org/web/20070425000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSnow-Covered%5D+%5BIsland%5D) 7 [Snow-Covered Plains](https://web.archive.org/web/20070425000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSnow-Covered%5D+%5BPlains%5D) 4 [Flooded Strand](https://web.archive.org/web/20070425000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlooded%5D+%5BStrand%5D) 4 [Boreal Shelf](https://web.archive.org/web/20070425000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBoreal%5D+%5BShelf%5D) 3 [Scrying Sheets](https://web.archive.org/web/20070425000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScrying%5D+%5BSheets%5D) 
-
-63 Cards 
-
-##### 1 (12)
-
-4 [Opt](https://web.archive.org/web/20070425000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOpt%5D) 4 [Serum Visions](https://web.archive.org/web/20070425000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSerum%5D+%5BVisions%5D) 4 [Condescend](https://web.archive.org/web/20070425000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCondescend%5D) 
-
-##### 2 (4)
-
-4 [Telling Time](https://web.archive.org/web/20070425000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTelling%5D+%5BTime%5D) 
-
-##### 3 (5)
-
-3 [Pulse of the Fields](https://web.archive.org/web/20070425000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPulse%5D+%5Bof%5D+%5Bthe%5D+%5BFields%5D) 2 [Eyes of the Watcher](https://web.archive.org/web/20070425000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEyes%5D+%5Bof%5D+%5Bthe%5D+%5BWatcher%5D) 
-
-##### 4 (7)
-
-4 [Spellshift](https://web.archive.org/web/20070425000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpellshift%5D) 3 [Wrath of God](https://web.archive.org/web/20070425000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWrath%5D+%5Bof%5D+%5BGod%5D) 
-
-##### 5 (2)
-
-2 [Future Sight](https://web.archive.org/web/20070425000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFuture%5D+%5BSight%5D) 
-
-##### 6 (1)
-
-1 [Uyo, Silent Prophet](https://web.archive.org/web/20070425000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUyo,%5D+%5BSilent%5D+%5BProphet%5D) 
-
-##### 7 (1)
-
-1 [Eye of the Storm](https://web.archive.org/web/20070425000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEye%5D+%5Bof%5D+%5Bthe%5D+%5BStorm%5D) 
-
-##### 9 (1)
-
-1 [Heroes Remembered](https://web.archive.org/web/20070425000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHeroes%5D+%5BRemembered%5D) 
-
-##### 10 (4)
-
-3 [Storm Herd](https://web.archive.org/web/20070425000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStorm%5D+%5BHerd%5D) 1 [Time Stretch](https://web.archive.org/web/20070425000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTime%5D+%5BStretch%5D) 
-
-37 Cards 
-
-##### Common (27)
-
-8 [Snow-Covered Island](https://web.archive.org/web/20070425000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSnow-Covered%5D+%5BIsland%5D) 7 [Snow-Covered Plains](https://web.archive.org/web/20070425000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSnow-Covered%5D+%5BPlains%5D) 4 [Opt](https://web.archive.org/web/20070425000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOpt%5D) 4 [Condescend](https://web.archive.org/web/20070425000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCondescend%5D) 4 [Telling Time](https://web.archive.org/web/20070425000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTelling%5D+%5BTime%5D) 
-
-##### Uncommon (10)
-
-4 [Boreal Shelf](https://web.archive.org/web/20070425000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBoreal%5D+%5BShelf%5D) 4 [Serum Visions](https://web.archive.org/web/20070425000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSerum%5D+%5BVisions%5D) 2 [Eyes of the Watcher](https://web.archive.org/web/20070425000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEyes%5D+%5Bof%5D+%5Bthe%5D+%5BWatcher%5D) 
-
-##### Rare (19)
-
-3 [Scrying Sheets](https://web.archive.org/web/20070425000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScrying%5D+%5BSheets%5D) 1 [Uyo, Silent Prophet](https://web.archive.org/web/20070425000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUyo,%5D+%5BSilent%5D+%5BProphet%5D) 3 [Pulse of the Fields](https://web.archive.org/web/20070425000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPulse%5D+%5Bof%5D+%5Bthe%5D+%5BFields%5D) 4 [Spellshift](https://web.archive.org/web/20070425000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpellshift%5D) 3 [Storm Herd](https://web.archive.org/web/20070425000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStorm%5D+%5BHerd%5D) 1 [Time Stretch](https://web.archive.org/web/20070425000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTime%5D+%5BStretch%5D) 1 [Heroes Remembered](https://web.archive.org/web/20070425000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHeroes%5D+%5BRemembered%5D) 2 [Future Sight](https://web.archive.org/web/20070425000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFuture%5D+%5BSight%5D) 1 [Eye of the Storm](https://web.archive.org/web/20070425000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEye%5D+%5Bof%5D+%5Bthe%5D+%5BStorm%5D) 
-
-##### Mythic (7)
-
-4 [Flooded Strand](https://web.archive.org/web/20070425000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlooded%5D+%5BStrand%5D) 3 [Wrath of God](https://web.archive.org/web/20070425000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWrath%5D+%5Bof%5D+%5BGod%5D) 
-
-63 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Snow-Covered+Island)
-
-[Deal Another Hand](https://web.archive.org/web/20070425000000/http://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Time+Stretch)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Snow-Covered+Plains)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Telling+Time)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Serum+Visions)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Future+Sight)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Snow-Covered+Island)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Boreal+Shelf)
-
-a:19:{i:0;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"8";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Snow-Covered Island";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"7";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Snow-Covered Plains";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Flooded Strand";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Boreal Shelf";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Scrying Sheets";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Uyo, Silent Prophet";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:3:"Opt";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Serum Visions";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Condescend";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Telling Time";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Pulse of the Fields";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Spellshift";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Wrath of God";s:22:"field\_card\_image\_front";a:0:{}}}i:13;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Storm Herd";s:22:"field\_card\_image\_front";a:0:{}}}i:14;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Time Stretch";s:22:"field\_card\_image\_front";a:0:{}}}i:15;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Heroes Remembered";s:22:"field\_card\_image\_front";a:0:{}}}i:16;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Eyes of the Watcher";s:22:"field\_card\_image\_front";a:0:{}}}i:17;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Future Sight";s:22:"field\_card\_image\_front";a:0:{}}}i:18;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Eye of the Storm";s:22:"field\_card\_image\_front";a:0:{}}}} 
+<section class="archive-deck" data-deck id="shifty-eyed__extended_legal">
+<h2>Shifty-Eyed – Extended Legal</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (63)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (1)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUyo,%5D+%5BSilent%5D+%5BProphet%5D">Uyo, Silent Prophet</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (12)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSerum%5D+%5BVisions%5D">Serum Visions</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWrath%5D+%5Bof%5D+%5BGod%5D">Wrath of God</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStorm%5D+%5BHerd%5D">Storm Herd</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTime%5D+%5BStretch%5D">Time Stretch</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHeroes%5D+%5BRemembered%5D">Heroes Remembered</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (19)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOpt%5D">Opt</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCondescend%5D">Condescend</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTelling%5D+%5BTime%5D">Telling Time</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPulse%5D+%5Bof%5D+%5Bthe%5D+%5BFields%5D">Pulse of the Fields</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpellshift%5D">Spellshift</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (5)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEyes%5D+%5Bof%5D+%5Bthe%5D+%5BWatcher%5D">Eyes of the Watcher</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFuture%5D+%5BSight%5D">Future Sight</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEye%5D+%5Bof%5D+%5Bthe%5D+%5BStorm%5D">Eye of the Storm</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (26)</h4>
+<ul>
+<li data-quantity="8"><span class="archive-deck-quantity">8</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSnow-Covered%5D+%5BIsland%5D">Snow-Covered Island</a></li>
+<li data-quantity="7"><span class="archive-deck-quantity">7</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSnow-Covered%5D+%5BPlains%5D">Snow-Covered Plains</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlooded%5D+%5BStrand%5D">Flooded Strand</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBoreal%5D+%5BShelf%5D">Boreal Shelf</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScrying%5D+%5BSheets%5D">Scrying Sheets</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 My first instinct was to use black in that deck, because it gives you [Lose Hope](https://web.archive.org/web/20070425000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lose+Hope) and, more importantly, the deck-stacking of [Insidious Dreams](https://web.archive.org/web/20070425000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Insidious+Dreams). I'm just not sure what you would want to [Spellshift](https://web.archive.org/web/20070425000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spellshift) into. Red would also be a fine choice, with [Magma Jet](https://web.archive.org/web/20070425000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Magma+Jet) and perhaps [Searing Wind](https://web.archive.org/web/20070425000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Searing+Wind) as the [Spellshift](https://web.archive.org/web/20070425000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spellshift)-able win condition.
 

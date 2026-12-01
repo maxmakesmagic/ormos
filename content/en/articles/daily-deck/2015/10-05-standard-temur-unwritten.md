@@ -75,120 +75,69 @@ The planeswalkers in this deck both do similar things: They either ramp your man
 
 There are a lot of really interesting choices for finishers. Ali could have played powerful Eldrazi such as [Ulamog, the Ceaseless Hunger](https://web.archive.org/web/20151005000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ulamog%2C+the+Ceaseless+Hunger) or [Desolation Twin](https://web.archive.org/web/20151005000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Desolation+Twin), but instead he's playing a little more of a fair game. [Woodland Wanderer](https://web.archive.org/web/20151005000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Woodland+Wanderer) is a card that is capable of being a 6/6 creature when you factor in that [Sarkhan Unbroken](https://web.archive.org/web/20151005000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sarkhan+Unbroken) and [Shaman of Forgotten Ways](https://web.archive.org/web/20151005000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shaman+of+Forgotten+Ways) can add a mana of any color, but it doesn't interact so well with [See the Unwritten](https://web.archive.org/web/20151005000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=See+the+Unwritten). [Greenwarden of Murasa](https://web.archive.org/web/20151005000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Greenwarden+of+Murasa) is another great new card from *Battle for Zendikar* that can get back any creature that may have died in earlier turns. Ali's deck is a great example of a ramp deck with powerful effects that rarely runs out of things to do.
 
-#### Ali Aintrazi's Temur Unwritten
-
-##### 
-
- ![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Planeswalker (3)
-
-2 [Kiora, Master of the Depths](https://web.archive.org/web/20151005000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKiora,%5D+%5BMaster%5D+%5Bof%5D+%5Bthe%5D+%5BDepths%5D) 1 [Sarkhan Unbroken](https://web.archive.org/web/20151005000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSarkhan%5D+%5BUnbroken%5D) 
-
-##### Creature (28)
-
-4 [Bane of Bala Ged](https://web.archive.org/web/20151005000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBane%5D+%5Bof%5D+%5BBala%5D+%5BGed%5D) 3 [Dragonlord Atarka](https://web.archive.org/web/20151005000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDragonlord%5D+%5BAtarka%5D) 2 [Greenwarden of Murasa](https://web.archive.org/web/20151005000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGreenwarden%5D+%5Bof%5D+%5BMurasa%5D) 4 [Rattleclaw Mystic](https://web.archive.org/web/20151005000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRattleclaw%5D+%5BMystic%5D) 4 [Shaman of Forgotten Ways](https://web.archive.org/web/20151005000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShaman%5D+%5Bof%5D+%5BForgotten%5D+%5BWays%5D) 3 [Surrak, the Hunt Caller](https://web.archive.org/web/20151005000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSurrak,%5D+%5Bthe%5D+%5BHunt%5D+%5BCaller%5D) 4 [Whisperer of the Wilds](https://web.archive.org/web/20151005000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWhisperer%5D+%5Bof%5D+%5Bthe%5D+%5BWilds%5D) 4 [Woodland Wanderer](https://web.archive.org/web/20151005000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWoodland%5D+%5BWanderer%5D) 
-
-##### Sorcery (4)
-
-4 [See the Unwritten](https://web.archive.org/web/20151005000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSee%5D+%5Bthe%5D+%5BUnwritten%5D) 
-
-##### Enchantment (2)
-
-2 [Temur Ascendancy](https://web.archive.org/web/20151005000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTemur%5D+%5BAscendancy%5D) 
-
-##### Land (24)
-
-2 [Blighted Woodland](https://web.archive.org/web/20151005000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlighted%5D+%5BWoodland%5D) 4 [Cinder Glade](https://web.archive.org/web/20151005000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCinder%5D+%5BGlade%5D) 6 [Forest](https://web.archive.org/web/20151005000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 2 [Island](https://web.archive.org/web/20151005000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 4 [Lumbering Falls](https://web.archive.org/web/20151005000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLumbering%5D+%5BFalls%5D) 2 [Mountain](https://web.archive.org/web/20151005000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 4 [Wooded Foothills](https://web.archive.org/web/20151005000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWooded%5D+%5BFoothills%5D) 
-
-61 Cards 
-
-##### Sideboard (15)
-
-2 [Feed the Clan](https://web.archive.org/web/20151005000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFeed%5D+%5Bthe%5D+%5BClan%5D) 2 [Gaea's Revenge](https://web.archive.org/web/20151005000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGaea%5D+%5BRevenge%5D) 4 [Radiant Flames](https://web.archive.org/web/20151005000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRadiant%5D+%5BFlames%5D) 3 [Stubborn Denial](https://web.archive.org/web/20151005000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStubborn%5D+%5BDenial%5D) 4 [Whisperwood Elemental](https://web.archive.org/web/20151005000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWhisperwood%5D+%5BElemental%5D) 
-
-##### Blue (3)
-
-3 [Stubborn Denial](https://web.archive.org/web/20151005000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStubborn%5D+%5BDenial%5D) 
-
-##### Red (4)
-
-4 [Radiant Flames](https://web.archive.org/web/20151005000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRadiant%5D+%5BFlames%5D) 
-
-##### Green (33)
-
-2 [Greenwarden of Murasa](https://web.archive.org/web/20151005000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGreenwarden%5D+%5Bof%5D+%5BMurasa%5D) 4 [Rattleclaw Mystic](https://web.archive.org/web/20151005000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRattleclaw%5D+%5BMystic%5D) 4 [Shaman of Forgotten Ways](https://web.archive.org/web/20151005000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShaman%5D+%5Bof%5D+%5BForgotten%5D+%5BWays%5D) 3 [Surrak, the Hunt Caller](https://web.archive.org/web/20151005000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSurrak,%5D+%5Bthe%5D+%5BHunt%5D+%5BCaller%5D) 4 [Whisperer of the Wilds](https://web.archive.org/web/20151005000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWhisperer%5D+%5Bof%5D+%5Bthe%5D+%5BWilds%5D) 4 [Woodland Wanderer](https://web.archive.org/web/20151005000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWoodland%5D+%5BWanderer%5D) 4 [See the Unwritten](https://web.archive.org/web/20151005000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSee%5D+%5Bthe%5D+%5BUnwritten%5D) 2 [Feed the Clan](https://web.archive.org/web/20151005000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFeed%5D+%5Bthe%5D+%5BClan%5D) 2 [Gaea's Revenge](https://web.archive.org/web/20151005000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGaea%5D+%5BRevenge%5D) 4 [Whisperwood Elemental](https://web.archive.org/web/20151005000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWhisperwood%5D+%5BElemental%5D) 
-
-##### Multi colored (8)
-
-3 [Dragonlord Atarka](https://web.archive.org/web/20151005000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDragonlord%5D+%5BAtarka%5D) 2 [Kiora, Master of the Depths](https://web.archive.org/web/20151005000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKiora,%5D+%5BMaster%5D+%5Bof%5D+%5Bthe%5D+%5BDepths%5D) 1 [Sarkhan Unbroken](https://web.archive.org/web/20151005000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSarkhan%5D+%5BUnbroken%5D) 2 [Temur Ascendancy](https://web.archive.org/web/20151005000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTemur%5D+%5BAscendancy%5D) 
-
-##### Colorless (28)
-
-4 [Bane of Bala Ged](https://web.archive.org/web/20151005000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBane%5D+%5Bof%5D+%5BBala%5D+%5BGed%5D) 2 [Blighted Woodland](https://web.archive.org/web/20151005000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlighted%5D+%5BWoodland%5D) 4 [Cinder Glade](https://web.archive.org/web/20151005000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCinder%5D+%5BGlade%5D) 6 [Forest](https://web.archive.org/web/20151005000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 2 [Island](https://web.archive.org/web/20151005000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 4 [Lumbering Falls](https://web.archive.org/web/20151005000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLumbering%5D+%5BFalls%5D) 2 [Mountain](https://web.archive.org/web/20151005000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 4 [Wooded Foothills](https://web.archive.org/web/20151005000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWooded%5D+%5BFoothills%5D) 
-
-76 Cards 
-
-##### 1 (3)
-
-3 [Stubborn Denial](https://web.archive.org/web/20151005000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStubborn%5D+%5BDenial%5D) 
-
-##### 2 (10)
-
-4 [Rattleclaw Mystic](https://web.archive.org/web/20151005000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRattleclaw%5D+%5BMystic%5D) 4 [Whisperer of the Wilds](https://web.archive.org/web/20151005000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWhisperer%5D+%5Bof%5D+%5Bthe%5D+%5BWilds%5D) 2 [Feed the Clan](https://web.archive.org/web/20151005000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFeed%5D+%5Bthe%5D+%5BClan%5D) 
-
-##### 3 (10)
-
-4 [Shaman of Forgotten Ways](https://web.archive.org/web/20151005000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShaman%5D+%5Bof%5D+%5BForgotten%5D+%5BWays%5D) 2 [Temur Ascendancy](https://web.archive.org/web/20151005000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTemur%5D+%5BAscendancy%5D) 4 [Radiant Flames](https://web.archive.org/web/20151005000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRadiant%5D+%5BFlames%5D) 
-
-##### 4 (9)
-
-3 [Surrak, the Hunt Caller](https://web.archive.org/web/20151005000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSurrak,%5D+%5Bthe%5D+%5BHunt%5D+%5BCaller%5D) 4 [Woodland Wanderer](https://web.archive.org/web/20151005000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWoodland%5D+%5BWanderer%5D) 2 [Kiora, Master of the Depths](https://web.archive.org/web/20151005000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKiora,%5D+%5BMaster%5D+%5Bof%5D+%5Bthe%5D+%5BDepths%5D) 
-
-##### 5 (5)
-
-1 [Sarkhan Unbroken](https://web.archive.org/web/20151005000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSarkhan%5D+%5BUnbroken%5D) 4 [Whisperwood Elemental](https://web.archive.org/web/20151005000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWhisperwood%5D+%5BElemental%5D) 
-
-##### 6 (6)
-
-2 [Greenwarden of Murasa](https://web.archive.org/web/20151005000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGreenwarden%5D+%5Bof%5D+%5BMurasa%5D) 4 [See the Unwritten](https://web.archive.org/web/20151005000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSee%5D+%5Bthe%5D+%5BUnwritten%5D) 
-
-##### 7 (9)
-
-4 [Bane of Bala Ged](https://web.archive.org/web/20151005000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBane%5D+%5Bof%5D+%5BBala%5D+%5BGed%5D) 3 [Dragonlord Atarka](https://web.archive.org/web/20151005000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDragonlord%5D+%5BAtarka%5D) 2 [Gaea's Revenge](https://web.archive.org/web/20151005000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGaea%5D+%5BRevenge%5D) 
-
-52 Cards 
-
-##### Common (16)
-
-4 [Whisperer of the Wilds](https://web.archive.org/web/20151005000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWhisperer%5D+%5Bof%5D+%5Bthe%5D+%5BWilds%5D) 6 [Forest](https://web.archive.org/web/20151005000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 2 [Island](https://web.archive.org/web/20151005000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 2 [Mountain](https://web.archive.org/web/20151005000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 2 [Feed the Clan](https://web.archive.org/web/20151005000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFeed%5D+%5Bthe%5D+%5BClan%5D) 
-
-##### Uncommon (9)
-
-4 [Bane of Bala Ged](https://web.archive.org/web/20151005000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBane%5D+%5Bof%5D+%5BBala%5D+%5BGed%5D) 2 [Blighted Woodland](https://web.archive.org/web/20151005000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlighted%5D+%5BWoodland%5D) 3 [Stubborn Denial](https://web.archive.org/web/20151005000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStubborn%5D+%5BDenial%5D) 
-
-##### Rare (23)
-
-4 [Rattleclaw Mystic](https://web.archive.org/web/20151005000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRattleclaw%5D+%5BMystic%5D) 3 [Surrak, the Hunt Caller](https://web.archive.org/web/20151005000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSurrak,%5D+%5Bthe%5D+%5BHunt%5D+%5BCaller%5D) 4 [Woodland Wanderer](https://web.archive.org/web/20151005000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWoodland%5D+%5BWanderer%5D) 2 [Temur Ascendancy](https://web.archive.org/web/20151005000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTemur%5D+%5BAscendancy%5D) 4 [Lumbering Falls](https://web.archive.org/web/20151005000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLumbering%5D+%5BFalls%5D) 2 [Gaea's Revenge](https://web.archive.org/web/20151005000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGaea%5D+%5BRevenge%5D) 4 [Radiant Flames](https://web.archive.org/web/20151005000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRadiant%5D+%5BFlames%5D) 
-
-##### Mythic (28)
-
-3 [Dragonlord Atarka](https://web.archive.org/web/20151005000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDragonlord%5D+%5BAtarka%5D) 2 [Greenwarden of Murasa](https://web.archive.org/web/20151005000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGreenwarden%5D+%5Bof%5D+%5BMurasa%5D) 4 [Shaman of Forgotten Ways](https://web.archive.org/web/20151005000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShaman%5D+%5Bof%5D+%5BForgotten%5D+%5BWays%5D) 2 [Kiora, Master of the Depths](https://web.archive.org/web/20151005000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKiora,%5D+%5BMaster%5D+%5Bof%5D+%5Bthe%5D+%5BDepths%5D) 1 [Sarkhan Unbroken](https://web.archive.org/web/20151005000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSarkhan%5D+%5BUnbroken%5D) 4 [See the Unwritten](https://web.archive.org/web/20151005000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSee%5D+%5Bthe%5D+%5BUnwritten%5D) 4 [Cinder Glade](https://web.archive.org/web/20151005000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCinder%5D+%5BGlade%5D) 4 [Wooded Foothills](https://web.archive.org/web/20151005000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWooded%5D+%5BFoothills%5D) 4 [Whisperwood Elemental](https://web.archive.org/web/20151005000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWhisperwood%5D+%5BElemental%5D) 
-
-76 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Bane+of+Bala+Ged)
-
-[Deal Another Hand](https://web.archive.org/web/20151005000000/http://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Shaman+of+Forgotten+Ways)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Whisperer+of+the+Wilds)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Shaman+of+Forgotten+Ways)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Lumbering+Falls)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Woodland+Wanderer)
+<section class="archive-deck" data-deck id="ali_aintrazis_temur_unwritten">
+<h2>Ali Aintrazi's Temur Unwritten</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (61)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Planeswalker (3)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKiora,%5D+%5BMaster%5D+%5Bof%5D+%5Bthe%5D+%5BDepths%5D">Kiora, Master of the Depths</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSarkhan%5D+%5BUnbroken%5D">Sarkhan Unbroken</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Creature (28)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBane%5D+%5Bof%5D+%5BBala%5D+%5BGed%5D">Bane of Bala Ged</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDragonlord%5D+%5BAtarka%5D">Dragonlord Atarka</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGreenwarden%5D+%5Bof%5D+%5BMurasa%5D">Greenwarden of Murasa</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRattleclaw%5D+%5BMystic%5D">Rattleclaw Mystic</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShaman%5D+%5Bof%5D+%5BForgotten%5D+%5BWays%5D">Shaman of Forgotten Ways</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSurrak,%5D+%5Bthe%5D+%5BHunt%5D+%5BCaller%5D">Surrak, the Hunt Caller</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWhisperer%5D+%5Bof%5D+%5Bthe%5D+%5BWilds%5D">Whisperer of the Wilds</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWoodland%5D+%5BWanderer%5D">Woodland Wanderer</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSee%5D+%5Bthe%5D+%5BUnwritten%5D">See the Unwritten</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (2)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTemur%5D+%5BAscendancy%5D">Temur Ascendancy</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (24)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlighted%5D+%5BWoodland%5D">Blighted Woodland</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCinder%5D+%5BGlade%5D">Cinder Glade</a></li>
+<li data-quantity="6"><span class="archive-deck-quantity">6</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D">Forest</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D">Island</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLumbering%5D+%5BFalls%5D">Lumbering Falls</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D">Mountain</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWooded%5D+%5BFoothills%5D">Wooded Foothills</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (15)</h3>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFeed%5D+%5Bthe%5D+%5BClan%5D">Feed the Clan</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGaea%5D+%5BRevenge%5D">Gaea's Revenge</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRadiant%5D+%5BFlames%5D">Radiant Flames</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStubborn%5D+%5BDenial%5D">Stubborn Denial</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWhisperwood%5D+%5BElemental%5D">Whisperwood Elemental</a></li>
+</ul>
+</div>
+</div>
+</div>
+</section>

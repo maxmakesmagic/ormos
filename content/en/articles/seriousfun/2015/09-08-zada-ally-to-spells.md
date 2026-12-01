@@ -132,107 +132,54 @@ Swinging with bigger creatures is great, but what about the truly crazy stuff? W
 
 Since Zada, Hedron Grinder is an Ally, my thought was to pair the card with other Allies. I could list off several Allies that would love to get the benefits that Zada can offer. Unfortunately, as I write this, I know there will be Allies in *Battle for Zendikar*, but I don't know what they do. So that amazing Ally that was revealed just yesterday? I don't know about that card yet. My preview card for next week? Well, yes, I do know what that card is, but I'm not sharing it just yet. I could pair Zada with Allies from the original *Zendikar* block, but I think I'd rather see Zada's ability shine through.
 
-#### Grinding Hedrons
-
-##### 
-
- ![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (21)
-
-2 [Charmbreaker Devils](https://web.archive.org/web/20150908000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCharmbreaker%5D+%5BDevils%5D) 4 [Zada, Hedron Grinder](https://web.archive.org/web/20150908000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BZada,%5D+%5BHedron%5D+%5BGrinder%5D) 2 [Djinn Illuminatus](https://web.archive.org/web/20150908000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDjinn%5D+%5BIlluminatus%5D) 2 [Echo Mage](https://web.archive.org/web/20150908000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEcho%5D+%5BMage%5D) 2 [Hypersonic Dragon](https://web.archive.org/web/20150908000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHypersonic%5D+%5BDragon%5D) 2 [Izzet Chronarch](https://web.archive.org/web/20150908000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIzzet%5D+%5BChronarch%5D) 3 [Nivix Guildmage](https://web.archive.org/web/20150908000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNivix%5D+%5BGuildmage%5D) 4 [Wee Dragonauts](https://web.archive.org/web/20150908000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWee%5D+%5BDragonauts%5D) 
-
-##### Sorcery (10)
-
-2 [Rite of Replication](https://web.archive.org/web/20150908000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRite%5D+%5Bof%5D+%5BReplication%5D) 3 [Artful Dodge](https://web.archive.org/web/20150908000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArtful%5D+%5BDodge%5D) 3 [Assault Strobe](https://web.archive.org/web/20150908000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAssault%5D+%5BStrobe%5D) 2 [Tempt with Reflections](https://web.archive.org/web/20150908000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTempt%5D+%5Bwith%5D+%5BReflections%5D) 
-
-##### Instant (6)
-
-2 [Balduvian Rage](https://web.archive.org/web/20150908000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBalduvian%5D+%5BRage%5D) 4 [Titan's Strength](https://web.archive.org/web/20150908000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTitan%5D+%5BStrength%5D) 
-
-##### Land (23)
-
-4 [Izzet Boilerworks](https://web.archive.org/web/20150908000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIzzet%5D+%5BBoilerworks%5D) 4 [Temple of Epiphany](https://web.archive.org/web/20150908000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTemple%5D+%5Bof%5D+%5BEpiphany%5D) 9 [Mountain](https://web.archive.org/web/20150908000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 6 [Island](https://web.archive.org/web/20150908000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 
-
-60 Cards 
-
-##### Blue (9)
-
-2 [Echo Mage](https://web.archive.org/web/20150908000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEcho%5D+%5BMage%5D) 2 [Rite of Replication](https://web.archive.org/web/20150908000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRite%5D+%5Bof%5D+%5BReplication%5D) 3 [Artful Dodge](https://web.archive.org/web/20150908000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArtful%5D+%5BDodge%5D) 2 [Tempt with Reflections](https://web.archive.org/web/20150908000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTempt%5D+%5Bwith%5D+%5BReflections%5D) 
-
-##### Red (15)
-
-2 [Charmbreaker Devils](https://web.archive.org/web/20150908000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCharmbreaker%5D+%5BDevils%5D) 4 [Zada, Hedron Grinder](https://web.archive.org/web/20150908000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BZada,%5D+%5BHedron%5D+%5BGrinder%5D) 3 [Assault Strobe](https://web.archive.org/web/20150908000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAssault%5D+%5BStrobe%5D) 2 [Balduvian Rage](https://web.archive.org/web/20150908000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBalduvian%5D+%5BRage%5D) 4 [Titan's Strength](https://web.archive.org/web/20150908000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTitan%5D+%5BStrength%5D) 
-
-##### Multi colored (13)
-
-2 [Djinn Illuminatus](https://web.archive.org/web/20150908000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDjinn%5D+%5BIlluminatus%5D) 2 [Hypersonic Dragon](https://web.archive.org/web/20150908000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHypersonic%5D+%5BDragon%5D) 2 [Izzet Chronarch](https://web.archive.org/web/20150908000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIzzet%5D+%5BChronarch%5D) 3 [Nivix Guildmage](https://web.archive.org/web/20150908000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNivix%5D+%5BGuildmage%5D) 4 [Wee Dragonauts](https://web.archive.org/web/20150908000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWee%5D+%5BDragonauts%5D) 
-
-##### Colorless (23)
-
-4 [Izzet Boilerworks](https://web.archive.org/web/20150908000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIzzet%5D+%5BBoilerworks%5D) 4 [Temple of Epiphany](https://web.archive.org/web/20150908000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTemple%5D+%5Bof%5D+%5BEpiphany%5D) 9 [Mountain](https://web.archive.org/web/20150908000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 6 [Island](https://web.archive.org/web/20150908000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 
-
-60 Cards 
-
-##### 1 (12)
-
-3 [Artful Dodge](https://web.archive.org/web/20150908000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArtful%5D+%5BDodge%5D) 3 [Assault Strobe](https://web.archive.org/web/20150908000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAssault%5D+%5BStrobe%5D) 2 [Balduvian Rage](https://web.archive.org/web/20150908000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBalduvian%5D+%5BRage%5D) 4 [Titan's Strength](https://web.archive.org/web/20150908000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTitan%5D+%5BStrength%5D) 
-
-##### 2 (3)
-
-3 [Nivix Guildmage](https://web.archive.org/web/20150908000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNivix%5D+%5BGuildmage%5D) 
-
-##### 3 (6)
-
-2 [Echo Mage](https://web.archive.org/web/20150908000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEcho%5D+%5BMage%5D) 4 [Wee Dragonauts](https://web.archive.org/web/20150908000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWee%5D+%5BDragonauts%5D) 
-
-##### 4 (8)
-
-4 [Zada, Hedron Grinder](https://web.archive.org/web/20150908000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BZada,%5D+%5BHedron%5D+%5BGrinder%5D) 2 [Rite of Replication](https://web.archive.org/web/20150908000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRite%5D+%5Bof%5D+%5BReplication%5D) 2 [Tempt with Reflections](https://web.archive.org/web/20150908000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTempt%5D+%5Bwith%5D+%5BReflections%5D) 
-
-##### 5 (4)
-
-2 [Hypersonic Dragon](https://web.archive.org/web/20150908000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHypersonic%5D+%5BDragon%5D) 2 [Izzet Chronarch](https://web.archive.org/web/20150908000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIzzet%5D+%5BChronarch%5D) 
-
-##### 6 (2)
-
-2 [Charmbreaker Devils](https://web.archive.org/web/20150908000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCharmbreaker%5D+%5BDevils%5D) 
-
-##### 7 (2)
-
-2 [Djinn Illuminatus](https://web.archive.org/web/20150908000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDjinn%5D+%5BIlluminatus%5D) 
-
-37 Cards 
-
-##### Common (35)
-
-2 [Izzet Chronarch](https://web.archive.org/web/20150908000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIzzet%5D+%5BChronarch%5D) 4 [Wee Dragonauts](https://web.archive.org/web/20150908000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWee%5D+%5BDragonauts%5D) 3 [Artful Dodge](https://web.archive.org/web/20150908000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArtful%5D+%5BDodge%5D) 3 [Assault Strobe](https://web.archive.org/web/20150908000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAssault%5D+%5BStrobe%5D) 4 [Titan's Strength](https://web.archive.org/web/20150908000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTitan%5D+%5BStrength%5D) 4 [Izzet Boilerworks](https://web.archive.org/web/20150908000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIzzet%5D+%5BBoilerworks%5D) 9 [Mountain](https://web.archive.org/web/20150908000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 6 [Island](https://web.archive.org/web/20150908000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 
-
-##### Uncommon (5)
-
-3 [Nivix Guildmage](https://web.archive.org/web/20150908000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNivix%5D+%5BGuildmage%5D) 2 [Balduvian Rage](https://web.archive.org/web/20150908000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBalduvian%5D+%5BRage%5D) 
-
-##### Rare (20)
-
-2 [Charmbreaker Devils](https://web.archive.org/web/20150908000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCharmbreaker%5D+%5BDevils%5D) 4 [Zada, Hedron Grinder](https://web.archive.org/web/20150908000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BZada,%5D+%5BHedron%5D+%5BGrinder%5D) 2 [Djinn Illuminatus](https://web.archive.org/web/20150908000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDjinn%5D+%5BIlluminatus%5D) 2 [Echo Mage](https://web.archive.org/web/20150908000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEcho%5D+%5BMage%5D) 2 [Hypersonic Dragon](https://web.archive.org/web/20150908000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHypersonic%5D+%5BDragon%5D) 2 [Rite of Replication](https://web.archive.org/web/20150908000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRite%5D+%5Bof%5D+%5BReplication%5D) 2 [Tempt with Reflections](https://web.archive.org/web/20150908000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTempt%5D+%5Bwith%5D+%5BReflections%5D) 4 [Temple of Epiphany](https://web.archive.org/web/20150908000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTemple%5D+%5Bof%5D+%5BEpiphany%5D) 
-
-60 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Charmbreaker+Devils)
-
-[Deal Another Hand](https://web.archive.org/web/20150908000000/http://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Djinn+Illuminatus)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Hypersonic+Dragon)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Izzet+Boilerworks)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Temple+of+Epiphany)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
+<section class="archive-deck" data-deck id="grinding_hedrons">
+<h2>Grinding Hedrons</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (21)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCharmbreaker%5D+%5BDevils%5D">Charmbreaker Devils</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BZada,%5D+%5BHedron%5D+%5BGrinder%5D">Zada, Hedron Grinder</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDjinn%5D+%5BIlluminatus%5D">Djinn Illuminatus</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEcho%5D+%5BMage%5D">Echo Mage</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHypersonic%5D+%5BDragon%5D">Hypersonic Dragon</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIzzet%5D+%5BChronarch%5D">Izzet Chronarch</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNivix%5D+%5BGuildmage%5D">Nivix Guildmage</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWee%5D+%5BDragonauts%5D">Wee Dragonauts</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (10)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRite%5D+%5Bof%5D+%5BReplication%5D">Rite of Replication</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArtful%5D+%5BDodge%5D">Artful Dodge</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAssault%5D+%5BStrobe%5D">Assault Strobe</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTempt%5D+%5Bwith%5D+%5BReflections%5D">Tempt with Reflections</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (6)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBalduvian%5D+%5BRage%5D">Balduvian Rage</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTitan%5D+%5BStrength%5D">Titan's Strength</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (23)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIzzet%5D+%5BBoilerworks%5D">Izzet Boilerworks</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTemple%5D+%5Bof%5D+%5BEpiphany%5D">Temple of Epiphany</a></li>
+<li data-quantity="9"><span class="archive-deck-quantity">9</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D">Mountain</a></li>
+<li data-quantity="6"><span class="archive-deck-quantity">6</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D">Island</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 The deck includes [Rite of Replication](https://web.archive.org/web/20150908000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rite+of+Replication) to give us all sorts of craziness. [Artful Dodge](https://web.archive.org/web/20150908000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Artful+Dodge) helps the creatures break through stalemates while [Assault Strobe](https://web.archive.org/web/20150908000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Assault+Strobe) doubles the damage your creatures deal out for only one mana. [Balduvian Rage](https://web.archive.org/web/20150908000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Balduvian+Rage) multiplies your damage, giving you an X spell that is copied for every creature you control! I considered [Isochron Scepter](https://web.archive.org/web/20150908000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Isochron+Scepter) here, but I like to have a few more options than that would offer.
 

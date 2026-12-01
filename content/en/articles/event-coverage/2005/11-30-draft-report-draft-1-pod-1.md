@@ -125,117 +125,67 @@ render_recovery:
 
 それでも何とか仕上げたデッキは以下の通り。
 
-#### Katsuhiro Mori - Seat 8
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (11)
-
-1 [Belltower Sphinx](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBelltower%5D+%5BSphinx%5D) 1 [Drift of Phantasms](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDrift%5D+%5Bof%5D+%5BPhantasms%5D) 2 [Tidewater Minion](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTidewater%5D+%5BMinion%5D) 2 [Vedalken Dismisser](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVedalken%5D+%5BDismisser%5D) 1 [Keening Banshee](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKeening%5D+%5BBanshee%5D) 2 [Sadistic Augermage](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSadistic%5D+%5BAugermage%5D) 1 [Sparkmage Apprentice](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSparkmage%5D+%5BApprentice%5D) 1 [Szadek, Lord of Secrets](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSzadek,%5D+%5BLord%5D+%5Bof%5D+%5BSecrets%5D) 
-
-##### Sorcery (2)
-
-1 [Compulsive Research](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCompulsive%5D+%5BResearch%5D) 1 [Psychic Drain](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPsychic%5D+%5BDrain%5D) 
-
-##### Instant (4)
-
-1 [Induce Paranoia](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInduce%5D+%5BParanoia%5D) 2 [Peel from Reality](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPeel%5D+%5Bfrom%5D+%5BReality%5D) 1 [Last Gasp](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLast%5D+%5BGasp%5D) 
-
-##### Artifact (1)
-
-1 [Golgari Signet](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGolgari%5D+%5BSignet%5D) 
-
-##### Enchantment (4)
-
-2 [Clinging Darkness](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BClinging%5D+%5BDarkness%5D) 2 [Galvanic Arc](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGalvanic%5D+%5BArc%5D) 
-
-##### Land (17)
-
-6 [Island](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 3 [Mountain](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 5 [Swamp](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 2 [Dimir Aqueduct](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDimir%5D+%5BAqueduct%5D) 1 [Duskmantle, House of Shadow](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDuskmantle,%5D+%5BHouse%5D+%5Bof%5D+%5BShadow%5D) 
-
-39 Cards 
-
-##### Blue (10)
-
-1 [Belltower Sphinx](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBelltower%5D+%5BSphinx%5D) 1 [Drift of Phantasms](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDrift%5D+%5Bof%5D+%5BPhantasms%5D) 2 [Tidewater Minion](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTidewater%5D+%5BMinion%5D) 2 [Vedalken Dismisser](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVedalken%5D+%5BDismisser%5D) 1 [Compulsive Research](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCompulsive%5D+%5BResearch%5D) 1 [Induce Paranoia](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInduce%5D+%5BParanoia%5D) 2 [Peel from Reality](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPeel%5D+%5Bfrom%5D+%5BReality%5D) 
-
-##### Black (6)
-
-1 [Keening Banshee](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKeening%5D+%5BBanshee%5D) 2 [Sadistic Augermage](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSadistic%5D+%5BAugermage%5D) 2 [Clinging Darkness](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BClinging%5D+%5BDarkness%5D) 1 [Last Gasp](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLast%5D+%5BGasp%5D) 
-
-##### Red (3)
-
-1 [Sparkmage Apprentice](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSparkmage%5D+%5BApprentice%5D) 2 [Galvanic Arc](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGalvanic%5D+%5BArc%5D) 
-
-##### Multi colored (2)
-
-1 [Szadek, Lord of Secrets](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSzadek,%5D+%5BLord%5D+%5Bof%5D+%5BSecrets%5D) 1 [Psychic Drain](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPsychic%5D+%5BDrain%5D) 
-
-##### Colorless (18)
-
-6 [Island](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 3 [Mountain](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 5 [Swamp](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 2 [Dimir Aqueduct](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDimir%5D+%5BAqueduct%5D) 1 [Duskmantle, House of Shadow](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDuskmantle,%5D+%5BHouse%5D+%5Bof%5D+%5BShadow%5D) 1 [Golgari Signet](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGolgari%5D+%5BSignet%5D) 
-
-39 Cards 
-
-##### 2 (8)
-
-1 [Sparkmage Apprentice](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSparkmage%5D+%5BApprentice%5D) 1 [Golgari Signet](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGolgari%5D+%5BSignet%5D) 2 [Peel from Reality](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPeel%5D+%5Bfrom%5D+%5BReality%5D) 2 [Clinging Darkness](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BClinging%5D+%5BDarkness%5D) 1 [Last Gasp](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLast%5D+%5BGasp%5D) 1 [Psychic Drain](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPsychic%5D+%5BDrain%5D) 
-
-##### 3 (6)
-
-1 [Drift of Phantasms](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDrift%5D+%5Bof%5D+%5BPhantasms%5D) 2 [Sadistic Augermage](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSadistic%5D+%5BAugermage%5D) 1 [Compulsive Research](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCompulsive%5D+%5BResearch%5D) 2 [Galvanic Arc](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGalvanic%5D+%5BArc%5D) 
-
-##### 4 (2)
-
-1 [Keening Banshee](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKeening%5D+%5BBanshee%5D) 1 [Induce Paranoia](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInduce%5D+%5BParanoia%5D) 
-
-##### 5 (3)
-
-1 [Belltower Sphinx](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBelltower%5D+%5BSphinx%5D) 2 [Tidewater Minion](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTidewater%5D+%5BMinion%5D) 
-
-##### 6 (2)
-
-2 [Vedalken Dismisser](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVedalken%5D+%5BDismisser%5D) 
-
-##### 7 (1)
-
-1 [Szadek, Lord of Secrets](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSzadek,%5D+%5BLord%5D+%5Bof%5D+%5BSecrets%5D) 
-
-22 Cards 
-
-##### Common (31)
-
-6 [Island](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 3 [Mountain](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 5 [Swamp](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 1 [Drift of Phantasms](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDrift%5D+%5Bof%5D+%5BPhantasms%5D) 2 [Tidewater Minion](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTidewater%5D+%5BMinion%5D) 2 [Vedalken Dismisser](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVedalken%5D+%5BDismisser%5D) 2 [Sadistic Augermage](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSadistic%5D+%5BAugermage%5D) 1 [Sparkmage Apprentice](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSparkmage%5D+%5BApprentice%5D) 1 [Golgari Signet](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGolgari%5D+%5BSignet%5D) 1 [Induce Paranoia](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInduce%5D+%5BParanoia%5D) 2 [Peel from Reality](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPeel%5D+%5Bfrom%5D+%5BReality%5D) 2 [Clinging Darkness](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BClinging%5D+%5BDarkness%5D) 1 [Last Gasp](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLast%5D+%5BGasp%5D) 2 [Galvanic Arc](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGalvanic%5D+%5BArc%5D) 
-
-##### Uncommon (6)
-
-2 [Dimir Aqueduct](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDimir%5D+%5BAqueduct%5D) 1 [Duskmantle, House of Shadow](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDuskmantle,%5D+%5BHouse%5D+%5Bof%5D+%5BShadow%5D) 1 [Belltower Sphinx](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBelltower%5D+%5BSphinx%5D) 1 [Keening Banshee](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKeening%5D+%5BBanshee%5D) 1 [Psychic Drain](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPsychic%5D+%5BDrain%5D) 
-
-##### Rare (2)
-
-1 [Szadek, Lord of Secrets](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSzadek,%5D+%5BLord%5D+%5Bof%5D+%5BSecrets%5D) 1 [Compulsive Research](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCompulsive%5D+%5BResearch%5D) 
-
-39 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-
-[Deal Another Hand](https://web.archive.org/web/20051130000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Vedalken+Dismisser)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Last+Gasp)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Drift+of+Phantasms)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Sadistic+Augermage)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Vedalken+Dismisser)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-
-a:21:{i:0;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"6";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Island";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Mountain";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"5";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:5:"Swamp";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Dimir Aqueduct";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:27:"Duskmantle, House of Shadow";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Belltower Sphinx";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Drift of Phantasms";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Tidewater Minion";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Vedalken Dismisser";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Keening Banshee";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Sadistic Augermage";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Sparkmage Apprentice";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:23:"Szadek, Lord of Secrets";s:22:"field\_card\_image\_front";a:0:{}}}i:13;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Golgari Signet";s:22:"field\_card\_image\_front";a:0:{}}}i:14;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Compulsive Research";s:22:"field\_card\_image\_front";a:0:{}}}i:15;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Induce Paranoia";s:22:"field\_card\_image\_front";a:0:{}}}i:16;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Peel from Reality";s:22:"field\_card\_image\_front";a:0:{}}}i:17;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Clinging Darkness";s:22:"field\_card\_image\_front";a:0:{}}}i:18;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Last Gasp";s:22:"field\_card\_image\_front";a:0:{}}}i:19;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Galvanic Arc";s:22:"field\_card\_image\_front";a:0:{}}}i:20;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Psychic Drain";s:22:"field\_card\_image\_front";a:0:{}}}} 
+<section class="archive-deck" data-deck id="katsuhiro_mori_-_seat_">
+<h2>Katsuhiro Mori - Seat 8</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (39)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (11)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBelltower%5D+%5BSphinx%5D">Belltower Sphinx</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDrift%5D+%5Bof%5D+%5BPhantasms%5D">Drift of Phantasms</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTidewater%5D+%5BMinion%5D">Tidewater Minion</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVedalken%5D+%5BDismisser%5D">Vedalken Dismisser</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKeening%5D+%5BBanshee%5D">Keening Banshee</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSadistic%5D+%5BAugermage%5D">Sadistic Augermage</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSparkmage%5D+%5BApprentice%5D">Sparkmage Apprentice</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSzadek,%5D+%5BLord%5D+%5Bof%5D+%5BSecrets%5D">Szadek, Lord of Secrets</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (2)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCompulsive%5D+%5BResearch%5D">Compulsive Research</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPsychic%5D+%5BDrain%5D">Psychic Drain</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (4)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInduce%5D+%5BParanoia%5D">Induce Paranoia</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPeel%5D+%5Bfrom%5D+%5BReality%5D">Peel from Reality</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLast%5D+%5BGasp%5D">Last Gasp</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (1)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGolgari%5D+%5BSignet%5D">Golgari Signet</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (4)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BClinging%5D+%5BDarkness%5D">Clinging Darkness</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGalvanic%5D+%5BArc%5D">Galvanic Arc</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (17)</h4>
+<ul>
+<li data-quantity="6"><span class="archive-deck-quantity">6</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D">Island</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D">Mountain</a></li>
+<li data-quantity="5"><span class="archive-deck-quantity">5</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D">Swamp</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDimir%5D+%5BAqueduct%5D">Dimir Aqueduct</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDuskmantle,%5D+%5BHouse%5D+%5Bof%5D+%5BShadow%5D">Duskmantle, House of Shadow</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 率直なところ、あまり強いデッキには思えない、厳しいバランスのデッキになってしまった。《ヴィダルケンの幻惑者/[Vedalken Entrancer](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vedalken+Entrancer)》もないので勝ち筋の薄さも気になる。
 

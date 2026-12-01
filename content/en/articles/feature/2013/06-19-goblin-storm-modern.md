@@ -76,104 +76,63 @@ Today I'm going to look at a possible Modern deck that could be built after the 
 
 Since Young Pyromancer doesn't exist yet, it's hard for me to test this deck. At the moment, it's just built to play Young Pyromancer on turn two and empty its hand (and, ideally, the Warrens) on turn three, and win either that turn or over the next few turns by attacking with tokens. I'm not sure if this deck needs some other card-draw spell, like [Faithless Looting](https://web.archive.org/web/20130619000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Faithless+Looting), [Desperate Ravings](https://web.archive.org/web/20130619000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Desperate+Ravings), [Goblin Lore](https://web.archive.org/web/20130619000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Lore), or [Reforge the Soul](https://web.archive.org/web/20130619000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Reforge+the+Soul). It's entirely possible that it does, but I think this is a good starting point to make the deck as fast as possible. 
 
-#### Goblin Storm
-
-##### 
-
- ![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (12)
-
-4 [Young Pyromancer](https://web.archive.org/web/20130619000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BYoung%5D+%5BPyromancer%5D) 4 [Goblin Bushwhacker](https://web.archive.org/web/20130619000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BBushwhacker%5D) 4 [Goblin Electromancer](https://web.archive.org/web/20130619000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BElectromancer%5D) 
-
-##### Sorcery (14)
-
-4 [Gitaxian Probe](https://web.archive.org/web/20130619000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGitaxian%5D+%5BProbe%5D) 4 [Dragon Fodder](https://web.archive.org/web/20130619000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDragon%5D+%5BFodder%5D) 4 [Empty the Warrens](https://web.archive.org/web/20130619000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEmpty%5D+%5Bthe%5D+%5BWarrens%5D) 2 [Past in Flames](https://web.archive.org/web/20130619000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPast%5D+%5Bin%5D+%5BFlames%5D) 
-
-##### Instant (16)
-
-4 [Manamorphose](https://web.archive.org/web/20130619000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BManamorphose%5D) 4 [Battle Hymn](https://web.archive.org/web/20130619000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBattle%5D+%5BHymn%5D) 4 [Desperate Ritual](https://web.archive.org/web/20130619000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDesperate%5D+%5BRitual%5D) 4 [Pyretic Ritual](https://web.archive.org/web/20130619000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPyretic%5D+%5BRitual%5D) 
-
-##### Land (18)
-
-4 [Khalni Garden](https://web.archive.org/web/20130619000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKhalni%5D+%5BGarden%5D) 4 [Scalding Tarn](https://web.archive.org/web/20130619000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScalding%5D+%5BTarn%5D) 4 [Arid Mesa](https://web.archive.org/web/20130619000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArid%5D+%5BMesa%5D) 2 [Steam Vents](https://web.archive.org/web/20130619000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSteam%5D+%5BVents%5D) 4 [Mountain](https://web.archive.org/web/20130619000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 
-
-60 Cards 
-
-##### Sideboard (15)
-
-4 [Lightning Bolt](https://web.archive.org/web/20130619000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLightning%5D+%5BBolt%5D) 4 [Grapeshot](https://web.archive.org/web/20130619000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrapeshot%5D) 4 [Desperate Ravings](https://web.archive.org/web/20130619000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDesperate%5D+%5BRavings%5D) 2 [Shatterstorm](https://web.archive.org/web/20130619000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShatterstorm%5D) 1 [Burn at the Stake](https://web.archive.org/web/20130619000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBurn%5D+%5Bat%5D+%5Bthe%5D+%5BStake%5D) 
-
-##### Blue (4)
-
-4 [Gitaxian Probe](https://web.archive.org/web/20130619000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGitaxian%5D+%5BProbe%5D) 
-
-##### Red (45)
-
-4 [Young Pyromancer](https://web.archive.org/web/20130619000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BYoung%5D+%5BPyromancer%5D) 4 [Goblin Bushwhacker](https://web.archive.org/web/20130619000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BBushwhacker%5D) 4 [Battle Hymn](https://web.archive.org/web/20130619000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBattle%5D+%5BHymn%5D) 4 [Desperate Ritual](https://web.archive.org/web/20130619000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDesperate%5D+%5BRitual%5D) 4 [Pyretic Ritual](https://web.archive.org/web/20130619000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPyretic%5D+%5BRitual%5D) 4 [Dragon Fodder](https://web.archive.org/web/20130619000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDragon%5D+%5BFodder%5D) 4 [Empty the Warrens](https://web.archive.org/web/20130619000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEmpty%5D+%5Bthe%5D+%5BWarrens%5D) 2 [Past in Flames](https://web.archive.org/web/20130619000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPast%5D+%5Bin%5D+%5BFlames%5D) 4 [Lightning Bolt](https://web.archive.org/web/20130619000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLightning%5D+%5BBolt%5D) 4 [Grapeshot](https://web.archive.org/web/20130619000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrapeshot%5D) 4 [Desperate Ravings](https://web.archive.org/web/20130619000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDesperate%5D+%5BRavings%5D) 2 [Shatterstorm](https://web.archive.org/web/20130619000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShatterstorm%5D) 1 [Burn at the Stake](https://web.archive.org/web/20130619000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBurn%5D+%5Bat%5D+%5Bthe%5D+%5BStake%5D) 
-
-##### Multi colored (8)
-
-4 [Goblin Electromancer](https://web.archive.org/web/20130619000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BElectromancer%5D) 4 [Manamorphose](https://web.archive.org/web/20130619000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BManamorphose%5D) 
-
-##### Colorless (18)
-
-4 [Khalni Garden](https://web.archive.org/web/20130619000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKhalni%5D+%5BGarden%5D) 4 [Scalding Tarn](https://web.archive.org/web/20130619000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScalding%5D+%5BTarn%5D) 4 [Arid Mesa](https://web.archive.org/web/20130619000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArid%5D+%5BMesa%5D) 2 [Steam Vents](https://web.archive.org/web/20130619000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSteam%5D+%5BVents%5D) 4 [Mountain](https://web.archive.org/web/20130619000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 
-
-75 Cards 
-
-##### 1 (12)
-
-4 [Goblin Bushwhacker](https://web.archive.org/web/20130619000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BBushwhacker%5D) 4 [Gitaxian Probe](https://web.archive.org/web/20130619000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGitaxian%5D+%5BProbe%5D) 4 [Lightning Bolt](https://web.archive.org/web/20130619000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLightning%5D+%5BBolt%5D) 
-
-##### 2 (36)
-
-4 [Young Pyromancer](https://web.archive.org/web/20130619000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BYoung%5D+%5BPyromancer%5D) 4 [Goblin Electromancer](https://web.archive.org/web/20130619000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BElectromancer%5D) 4 [Manamorphose](https://web.archive.org/web/20130619000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BManamorphose%5D) 4 [Battle Hymn](https://web.archive.org/web/20130619000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBattle%5D+%5BHymn%5D) 4 [Desperate Ritual](https://web.archive.org/web/20130619000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDesperate%5D+%5BRitual%5D) 4 [Pyretic Ritual](https://web.archive.org/web/20130619000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPyretic%5D+%5BRitual%5D) 4 [Dragon Fodder](https://web.archive.org/web/20130619000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDragon%5D+%5BFodder%5D) 4 [Grapeshot](https://web.archive.org/web/20130619000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrapeshot%5D) 4 [Desperate Ravings](https://web.archive.org/web/20130619000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDesperate%5D+%5BRavings%5D) 
-
-##### 4 (8)
-
-4 [Empty the Warrens](https://web.archive.org/web/20130619000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEmpty%5D+%5Bthe%5D+%5BWarrens%5D) 2 [Past in Flames](https://web.archive.org/web/20130619000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPast%5D+%5Bin%5D+%5BFlames%5D) 2 [Shatterstorm](https://web.archive.org/web/20130619000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShatterstorm%5D) 
-
-##### 5 (1)
-
-1 [Burn at the Stake](https://web.archive.org/web/20130619000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBurn%5D+%5Bat%5D+%5Bthe%5D+%5BStake%5D) 
-
-57 Cards 
-
-##### Common (40)
-
-4 [Khalni Garden](https://web.archive.org/web/20130619000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKhalni%5D+%5BGarden%5D) 4 [Mountain](https://web.archive.org/web/20130619000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 4 [Goblin Bushwhacker](https://web.archive.org/web/20130619000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BBushwhacker%5D) 4 [Goblin Electromancer](https://web.archive.org/web/20130619000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BElectromancer%5D) 4 [Gitaxian Probe](https://web.archive.org/web/20130619000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGitaxian%5D+%5BProbe%5D) 4 [Battle Hymn](https://web.archive.org/web/20130619000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBattle%5D+%5BHymn%5D) 4 [Pyretic Ritual](https://web.archive.org/web/20130619000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPyretic%5D+%5BRitual%5D) 4 [Dragon Fodder](https://web.archive.org/web/20130619000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDragon%5D+%5BFodder%5D) 4 [Empty the Warrens](https://web.archive.org/web/20130619000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEmpty%5D+%5Bthe%5D+%5BWarrens%5D) 4 [Grapeshot](https://web.archive.org/web/20130619000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrapeshot%5D) 
-
-##### Uncommon (22)
-
-4 [Young Pyromancer](https://web.archive.org/web/20130619000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BYoung%5D+%5BPyromancer%5D) 4 [Manamorphose](https://web.archive.org/web/20130619000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BManamorphose%5D) 4 [Desperate Ritual](https://web.archive.org/web/20130619000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDesperate%5D+%5BRitual%5D) 4 [Lightning Bolt](https://web.archive.org/web/20130619000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLightning%5D+%5BBolt%5D) 4 [Desperate Ravings](https://web.archive.org/web/20130619000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDesperate%5D+%5BRavings%5D) 2 [Shatterstorm](https://web.archive.org/web/20130619000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShatterstorm%5D) 
-
-##### Rare (1)
-
-1 [Burn at the Stake](https://web.archive.org/web/20130619000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBurn%5D+%5Bat%5D+%5Bthe%5D+%5BStake%5D) 
-
-##### Mythic (12)
-
-4 [Scalding Tarn](https://web.archive.org/web/20130619000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScalding%5D+%5BTarn%5D) 4 [Arid Mesa](https://web.archive.org/web/20130619000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArid%5D+%5BMesa%5D) 2 [Steam Vents](https://web.archive.org/web/20130619000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSteam%5D+%5BVents%5D) 2 [Past in Flames](https://web.archive.org/web/20130619000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPast%5D+%5Bin%5D+%5BFlames%5D) 
-
-75 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Khalni+Garden)
-
-[Deal Another Hand](https://web.archive.org/web/20130619000000/http://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Steam+Vents)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Scalding+Tarn)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Gitaxian+Probe)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Goblin+Electromancer)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Pyretic+Ritual)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Goblin+Bushwhacker)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Arid+Mesa)
-
-a:21:{i:0;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Khalni Garden";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Scalding Tarn";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Arid Mesa";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Steam Vents";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Mountain";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Young Pyromancer";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Goblin Bushwhacker";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Goblin Electromancer";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Manamorphose";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Gitaxian Probe";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Battle Hymn";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Desperate Ritual";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Pyretic Ritual";s:22:"field\_card\_image\_front";a:0:{}}}i:13;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Dragon Fodder";s:22:"field\_card\_image\_front";a:0:{}}}i:14;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Empty the Warrens";s:22:"field\_card\_image\_front";a:0:{}}}i:15;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Past in Flames";s:22:"field\_card\_image\_front";a:0:{}}}i:16;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Lightning Bolt";s:22:"field\_card\_image\_front";a:0:{}}}i:17;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Grapeshot";s:22:"field\_card\_image\_front";a:0:{}}}i:18;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Desperate Ravings";s:22:"field\_card\_image\_front";a:0:{}}}i:19;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Shatterstorm";s:22:"field\_card\_image\_front";a:0:{}}}i:20;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Burn at the Stake";s:22:"field\_card\_image\_front";a:0:{}}}} 
+<section class="archive-deck" data-deck id="goblin_storm">
+<h2>Goblin Storm</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (12)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BYoung%5D+%5BPyromancer%5D">Young Pyromancer</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BBushwhacker%5D">Goblin Bushwhacker</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BElectromancer%5D">Goblin Electromancer</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (14)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGitaxian%5D+%5BProbe%5D">Gitaxian Probe</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDragon%5D+%5BFodder%5D">Dragon Fodder</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEmpty%5D+%5Bthe%5D+%5BWarrens%5D">Empty the Warrens</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPast%5D+%5Bin%5D+%5BFlames%5D">Past in Flames</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (16)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BManamorphose%5D">Manamorphose</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBattle%5D+%5BHymn%5D">Battle Hymn</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDesperate%5D+%5BRitual%5D">Desperate Ritual</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPyretic%5D+%5BRitual%5D">Pyretic Ritual</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (18)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKhalni%5D+%5BGarden%5D">Khalni Garden</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScalding%5D+%5BTarn%5D">Scalding Tarn</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArid%5D+%5BMesa%5D">Arid Mesa</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSteam%5D+%5BVents%5D">Steam Vents</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D">Mountain</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (15)</h3>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLightning%5D+%5BBolt%5D">Lightning Bolt</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrapeshot%5D">Grapeshot</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDesperate%5D+%5BRavings%5D">Desperate Ravings</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShatterstorm%5D">Shatterstorm</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBurn%5D+%5Bat%5D+%5Bthe%5D+%5BStake%5D">Burn at the Stake</a></li>
+</ul>
+</div>
+</div>
+</div>
+</section>
 
 ![](https://i.ormos.uk/fe/09/fe097f0534f2f349ad9ffb786d37b5cc20927d6a21bddde474b70c5c865e22df.jpg)

@@ -124,122 +124,74 @@ After failing spectacularly at Pro Tour *Amonkhet*, [New Perspectives](https://w
 
 The other big upgrade was [Nimble Obstructionist](https://web.archive.org/web/20170825000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nimble+Obstructionist), which actually does things in Standard right now. Shutting off [Gate to the Afterlife](https://web.archive.org/web/20170825000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gate+to+the+Afterlife), for example, is no small feat. Also, funnily enough, [Nimble Obstructionist](https://web.archive.org/web/20170825000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nimble+Obstructionist) can be used to break up other [New Perspectives](https://web.archive.org/web/20170825000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=New+Perspectives) decks if they have exactly seven cards in hand when they cycle. [Nimble Obstructionist](https://web.archive.org/web/20170825000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nimble+Obstructionist) can counter the card drawing ability of cycling, since it's activated, keeping your opponent off seven cards and shutting off [New Perspectives](https://web.archive.org/web/20170825000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=New+Perspectives)' cycling discount.
 
-#### Melv.P's New Perspectives
-
-##### 
-
- ![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (10)
-
-2 [Nimble Obstructionist](https://web.archive.org/web/20170825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNimble%5D+%5BObstructionist%5D) 4 [Shefet Monitor](https://web.archive.org/web/20170825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShefet%5D+%5BMonitor%5D) 4 [Vizier of Tumbling Sands](https://web.archive.org/web/20170825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVizier%5D+%5Bof%5D+%5BTumbling%5D+%5BSands%5D) 
-
-##### Sorcery (4)
-
-2 [Fumigate](https://web.archive.org/web/20170825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFumigate%5D) 2 [Traverse the Ulvenwald](https://web.archive.org/web/20170825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTraverse%5D+%5Bthe%5D+%5BUlvenwald%5D) 
-
-##### Instant (11)
-
-4 [Haze of Pollen](https://web.archive.org/web/20170825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHaze%5D+%5Bof%5D+%5BPollen%5D) 3 [Renewed Faith](https://web.archive.org/web/20170825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRenewed%5D+%5BFaith%5D) 4 [Shadow of the Grave](https://web.archive.org/web/20170825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShadow%5D+%5Bof%5D+%5Bthe%5D+%5BGrave%5D) 
-
-##### Enchantment (11)
-
-2 [Cast Out](https://web.archive.org/web/20170825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCast%5D+%5BOut%5D) 1 [Faith of the Devoted](https://web.archive.org/web/20170825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFaith%5D+%5Bof%5D+%5Bthe%5D+%5BDevoted%5D) 4 [New Perspectives](https://web.archive.org/web/20170825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNew%5D+%5BPerspectives%5D) 4 [Weirding Wood](https://web.archive.org/web/20170825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWeirding%5D+%5BWood%5D) 
-
-##### Land (24)
-
-4 [Fetid Pools](https://web.archive.org/web/20170825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFetid%5D+%5BPools%5D) 5 [Forest](https://web.archive.org/web/20170825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 4 [Irrigated Farmland](https://web.archive.org/web/20170825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIrrigated%5D+%5BFarmland%5D) 1 [Island](https://web.archive.org/web/20170825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 1 [Plains](https://web.archive.org/web/20170825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 4 [Scattered Groves](https://web.archive.org/web/20170825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScattered%5D+%5BGroves%5D) 4 [Sheltered Thicket](https://web.archive.org/web/20170825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSheltered%5D+%5BThicket%5D) 1 [Swamp](https://web.archive.org/web/20170825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 
-
-60 Cards 
-
-##### Sideboard (15)
-
-2 [Nimble Obstructionist](https://web.archive.org/web/20170825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNimble%5D+%5BObstructionist%5D) 1 [Archfiend of Ifnir](https://web.archive.org/web/20170825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArchfiend%5D+%5Bof%5D+%5BIfnir%5D) 3 [Authority of the Consuls](https://web.archive.org/web/20170825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAuthority%5D+%5Bof%5D+%5Bthe%5D+%5BConsuls%5D) 1 [Commit // Memory](https://web.archive.org/web/20170825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCommit%5D+%5B&%5D+%5BMemory%5D) 2 [Countervailing Winds](https://web.archive.org/web/20170825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCountervailing%5D+%5BWinds%5D) 2 [Dispel](https://web.archive.org/web/20170825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDispel%5D) 1 [Dissenter's Deliverance](https://web.archive.org/web/20170825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDissenter%5D+%5BDeliverance%5D) 2 [Gift of Paradise](https://web.archive.org/web/20170825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGift%5D+%5Bof%5D+%5BParadise%5D) 1 [The Locust God](https://web.archive.org/web/20170825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThe%5D+%5BLocust%5D+%5BGod%5D) 
-
-##### White (10)
-
-2 [Fumigate](https://web.archive.org/web/20170825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFumigate%5D) 3 [Renewed Faith](https://web.archive.org/web/20170825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRenewed%5D+%5BFaith%5D) 2 [Cast Out](https://web.archive.org/web/20170825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCast%5D+%5BOut%5D) 3 [Authority of the Consuls](https://web.archive.org/web/20170825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAuthority%5D+%5Bof%5D+%5Bthe%5D+%5BConsuls%5D) 
-
-##### Blue (17)
-
-4 [Nimble Obstructionist](https://web.archive.org/web/20170825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNimble%5D+%5BObstructionist%5D) 4 [Vizier of Tumbling Sands](https://web.archive.org/web/20170825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVizier%5D+%5Bof%5D+%5BTumbling%5D+%5BSands%5D) 4 [New Perspectives](https://web.archive.org/web/20170825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNew%5D+%5BPerspectives%5D) 1 [Commit // Memory](https://web.archive.org/web/20170825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCommit%5D+%5B&%5D+%5BMemory%5D) 2 [Countervailing Winds](https://web.archive.org/web/20170825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCountervailing%5D+%5BWinds%5D) 2 [Dispel](https://web.archive.org/web/20170825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDispel%5D) 
-
-##### Black (6)
-
-4 [Shadow of the Grave](https://web.archive.org/web/20170825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShadow%5D+%5Bof%5D+%5Bthe%5D+%5BGrave%5D) 1 [Faith of the Devoted](https://web.archive.org/web/20170825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFaith%5D+%5Bof%5D+%5Bthe%5D+%5BDevoted%5D) 1 [Archfiend of Ifnir](https://web.archive.org/web/20170825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArchfiend%5D+%5Bof%5D+%5BIfnir%5D) 
-
-##### Green (17)
-
-4 [Shefet Monitor](https://web.archive.org/web/20170825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShefet%5D+%5BMonitor%5D) 2 [Traverse the Ulvenwald](https://web.archive.org/web/20170825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTraverse%5D+%5Bthe%5D+%5BUlvenwald%5D) 4 [Haze of Pollen](https://web.archive.org/web/20170825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHaze%5D+%5Bof%5D+%5BPollen%5D) 4 [Weirding Wood](https://web.archive.org/web/20170825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWeirding%5D+%5BWood%5D) 1 [Dissenter's Deliverance](https://web.archive.org/web/20170825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDissenter%5D+%5BDeliverance%5D) 2 [Gift of Paradise](https://web.archive.org/web/20170825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGift%5D+%5Bof%5D+%5BParadise%5D) 
-
-##### Multi colored (1)
-
-1 [The Locust God](https://web.archive.org/web/20170825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThe%5D+%5BLocust%5D+%5BGod%5D) 
-
-##### Colorless (24)
-
-4 [Fetid Pools](https://web.archive.org/web/20170825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFetid%5D+%5BPools%5D) 5 [Forest](https://web.archive.org/web/20170825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 4 [Irrigated Farmland](https://web.archive.org/web/20170825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIrrigated%5D+%5BFarmland%5D) 1 [Island](https://web.archive.org/web/20170825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 1 [Plains](https://web.archive.org/web/20170825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 4 [Scattered Groves](https://web.archive.org/web/20170825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScattered%5D+%5BGroves%5D) 4 [Sheltered Thicket](https://web.archive.org/web/20170825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSheltered%5D+%5BThicket%5D) 1 [Swamp](https://web.archive.org/web/20170825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 
-
-75 Cards 
-
-##### 1 (7)
-
-2 [Traverse the Ulvenwald](https://web.archive.org/web/20170825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTraverse%5D+%5Bthe%5D+%5BUlvenwald%5D) 3 [Authority of the Consuls](https://web.archive.org/web/20170825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAuthority%5D+%5Bof%5D+%5Bthe%5D+%5BConsuls%5D) 2 [Dispel](https://web.archive.org/web/20170825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDispel%5D) 
-
-##### 2 (9)
-
-4 [Haze of Pollen](https://web.archive.org/web/20170825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHaze%5D+%5Bof%5D+%5BPollen%5D) 4 [Shadow of the Grave](https://web.archive.org/web/20170825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShadow%5D+%5Bof%5D+%5Bthe%5D+%5BGrave%5D) 1 [Dissenter's Deliverance](https://web.archive.org/web/20170825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDissenter%5D+%5BDeliverance%5D) 
-
-##### 3 (20)
-
-4 [Nimble Obstructionist](https://web.archive.org/web/20170825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNimble%5D+%5BObstructionist%5D) 4 [Vizier of Tumbling Sands](https://web.archive.org/web/20170825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVizier%5D+%5Bof%5D+%5BTumbling%5D+%5BSands%5D) 3 [Renewed Faith](https://web.archive.org/web/20170825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRenewed%5D+%5BFaith%5D) 1 [Faith of the Devoted](https://web.archive.org/web/20170825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFaith%5D+%5Bof%5D+%5Bthe%5D+%5BDevoted%5D) 4 [Weirding Wood](https://web.archive.org/web/20170825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWeirding%5D+%5BWood%5D) 2 [Countervailing Winds](https://web.archive.org/web/20170825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCountervailing%5D+%5BWinds%5D) 2 [Gift of Paradise](https://web.archive.org/web/20170825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGift%5D+%5Bof%5D+%5BParadise%5D) 
-
-##### 4 (3)
-
-2 [Cast Out](https://web.archive.org/web/20170825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCast%5D+%5BOut%5D) 1 [Commit // Memory](https://web.archive.org/web/20170825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCommit%5D+%5B&%5D+%5BMemory%5D) 
-
-##### 5 (3)
-
-2 [Fumigate](https://web.archive.org/web/20170825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFumigate%5D) 1 [Archfiend of Ifnir](https://web.archive.org/web/20170825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArchfiend%5D+%5Bof%5D+%5BIfnir%5D) 
-
-##### 6 (9)
-
-4 [Shefet Monitor](https://web.archive.org/web/20170825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShefet%5D+%5BMonitor%5D) 4 [New Perspectives](https://web.archive.org/web/20170825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNew%5D+%5BPerspectives%5D) 1 [The Locust God](https://web.archive.org/web/20170825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThe%5D+%5BLocust%5D+%5BGod%5D) 
-
-51 Cards 
-
-##### Common (22)
-
-4 [Haze of Pollen](https://web.archive.org/web/20170825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHaze%5D+%5Bof%5D+%5BPollen%5D) 3 [Renewed Faith](https://web.archive.org/web/20170825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRenewed%5D+%5BFaith%5D) 5 [Forest](https://web.archive.org/web/20170825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 1 [Island](https://web.archive.org/web/20170825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 1 [Plains](https://web.archive.org/web/20170825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 1 [Swamp](https://web.archive.org/web/20170825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 2 [Countervailing Winds](https://web.archive.org/web/20170825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCountervailing%5D+%5BWinds%5D) 2 [Dispel](https://web.archive.org/web/20170825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDispel%5D) 1 [Dissenter's Deliverance](https://web.archive.org/web/20170825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDissenter%5D+%5BDeliverance%5D) 2 [Gift of Paradise](https://web.archive.org/web/20170825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGift%5D+%5Bof%5D+%5BParadise%5D) 
-
-##### Uncommon (15)
-
-4 [Shefet Monitor](https://web.archive.org/web/20170825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShefet%5D+%5BMonitor%5D) 4 [Vizier of Tumbling Sands](https://web.archive.org/web/20170825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVizier%5D+%5Bof%5D+%5BTumbling%5D+%5BSands%5D) 2 [Cast Out](https://web.archive.org/web/20170825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCast%5D+%5BOut%5D) 1 [Faith of the Devoted](https://web.archive.org/web/20170825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFaith%5D+%5Bof%5D+%5Bthe%5D+%5BDevoted%5D) 4 [Weirding Wood](https://web.archive.org/web/20170825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWeirding%5D+%5BWood%5D) 
-
-##### Rare (37)
-
-4 [Nimble Obstructionist](https://web.archive.org/web/20170825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNimble%5D+%5BObstructionist%5D) 2 [Fumigate](https://web.archive.org/web/20170825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFumigate%5D) 2 [Traverse the Ulvenwald](https://web.archive.org/web/20170825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTraverse%5D+%5Bthe%5D+%5BUlvenwald%5D) 4 [Shadow of the Grave](https://web.archive.org/web/20170825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShadow%5D+%5Bof%5D+%5Bthe%5D+%5BGrave%5D) 4 [New Perspectives](https://web.archive.org/web/20170825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNew%5D+%5BPerspectives%5D) 4 [Fetid Pools](https://web.archive.org/web/20170825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFetid%5D+%5BPools%5D) 4 [Irrigated Farmland](https://web.archive.org/web/20170825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIrrigated%5D+%5BFarmland%5D) 4 [Scattered Groves](https://web.archive.org/web/20170825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScattered%5D+%5BGroves%5D) 4 [Sheltered Thicket](https://web.archive.org/web/20170825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSheltered%5D+%5BThicket%5D) 1 [Archfiend of Ifnir](https://web.archive.org/web/20170825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArchfiend%5D+%5Bof%5D+%5BIfnir%5D) 3 [Authority of the Consuls](https://web.archive.org/web/20170825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAuthority%5D+%5Bof%5D+%5Bthe%5D+%5BConsuls%5D) 1 [Commit // Memory](https://web.archive.org/web/20170825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCommit%5D+%5B&%5D+%5BMemory%5D) 
-
-##### Mythic (1)
-
-1 [The Locust God](https://web.archive.org/web/20170825000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThe%5D+%5BLocust%5D+%5BGod%5D) 
-
-75 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Nimble+Obstructionist)
-
-[Deal Another Hand](https://web.archive.org/web/20170825000000/http://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Shefet+Monitor)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Irrigated+Farmland)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Renewed+Faith)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Renewed+Faith)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Fumigate)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Renewed+Faith)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-
-a:28:{i:0;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:21:"Nimble Obstructionist";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Shefet Monitor";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:24:"Vizier of Tumbling Sands";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Fumigate";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:22:"Traverse the Ulvenwald";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Haze of Pollen";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Renewed Faith";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Shadow of the Grave";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Cast Out";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Faith of the Devoted";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"New Perspectives";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Weirding Wood";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Fetid Pools";s:22:"field\_card\_image\_front";a:0:{}}}i:13;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"5";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Forest";s:22:"field\_card\_image\_front";a:0:{}}}i:14;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Irrigated Farmland";s:22:"field\_card\_image\_front";a:0:{}}}i:15;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Island";s:22:"field\_card\_image\_front";a:0:{}}}i:16;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Plains";s:22:"field\_card\_image\_front";a:0:{}}}i:17;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Scattered Groves";s:22:"field\_card\_image\_front";a:0:{}}}i:18;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Sheltered Thicket";s:22:"field\_card\_image\_front";a:0:{}}}i:19;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:5:"Swamp";s:22:"field\_card\_image\_front";a:0:{}}}i:20;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Archfiend of Ifnir";s:22:"field\_card\_image\_front";a:0:{}}}i:21;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:24:"Authority of the Consuls";s:22:"field\_card\_image\_front";a:0:{}}}i:22;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Commit // Memory";s:22:"field\_card\_image\_front";a:0:{}}}i:23;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Countervailing Winds";s:22:"field\_card\_image\_front";a:0:{}}}i:24;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Dispel";s:22:"field\_card\_image\_front";a:0:{}}}i:25;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:23:"Dissenter's Deliverance";s:22:"field\_card\_image\_front";a:0:{}}}i:26;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Gift of Paradise";s:22:"field\_card\_image\_front";a:0:{}}}i:27;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"The Locust God";s:22:"field\_card\_image\_front";a:0:{}}}}
+<section class="archive-deck" data-deck id="melvps_new_perspectives">
+<h2>Melv.P's New Perspectives</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (10)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNimble%5D+%5BObstructionist%5D">Nimble Obstructionist</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShefet%5D+%5BMonitor%5D">Shefet Monitor</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVizier%5D+%5Bof%5D+%5BTumbling%5D+%5BSands%5D">Vizier of Tumbling Sands</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (4)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFumigate%5D">Fumigate</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTraverse%5D+%5Bthe%5D+%5BUlvenwald%5D">Traverse the Ulvenwald</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (11)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHaze%5D+%5Bof%5D+%5BPollen%5D">Haze of Pollen</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRenewed%5D+%5BFaith%5D">Renewed Faith</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShadow%5D+%5Bof%5D+%5Bthe%5D+%5BGrave%5D">Shadow of the Grave</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (11)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCast%5D+%5BOut%5D">Cast Out</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFaith%5D+%5Bof%5D+%5Bthe%5D+%5BDevoted%5D">Faith of the Devoted</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNew%5D+%5BPerspectives%5D">New Perspectives</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWeirding%5D+%5BWood%5D">Weirding Wood</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (24)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFetid%5D+%5BPools%5D">Fetid Pools</a></li>
+<li data-quantity="5"><span class="archive-deck-quantity">5</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D">Forest</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIrrigated%5D+%5BFarmland%5D">Irrigated Farmland</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D">Island</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D">Plains</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScattered%5D+%5BGroves%5D">Scattered Groves</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSheltered%5D+%5BThicket%5D">Sheltered Thicket</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D">Swamp</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (15)</h3>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNimble%5D+%5BObstructionist%5D">Nimble Obstructionist</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArchfiend%5D+%5Bof%5D+%5BIfnir%5D">Archfiend of Ifnir</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAuthority%5D+%5Bof%5D+%5Bthe%5D+%5BConsuls%5D">Authority of the Consuls</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCommit%5D+%5B&amp;%5D+%5BMemory%5D">Commit // Memory</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCountervailing%5D+%5BWinds%5D">Countervailing Winds</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDispel%5D">Dispel</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDissenter%5D+%5BDeliverance%5D">Dissenter's Deliverance</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGift%5D+%5Bof%5D+%5BParadise%5D">Gift of Paradise</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThe%5D+%5BLocust%5D+%5BGod%5D">The Locust God</a></li>
+</ul>
+</div>
+</div>
+</div>
+</section>

@@ -91,105 +91,55 @@ Now, back to the final installment of my [Blood Clock](https://web.archive.org/w
 
 If you need a refresher, [go here](/en/articles/buildingonabudget/2005/08-08-blood-clock-five-bloody-clocks) and read about why I'm focusing on [Blood Clock](https://web.archive.org/web/20050822000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blood+Clock), then [go here](https://web.archive.org/web/20050822000000/http://boards1.wizards.com/showthread.php?t=481725) to see where the deck has meandered up until today. What you'll see is that I took a Monoblack [Blood Clock](https://web.archive.org/web/20050822000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blood+Clock) deck focused on discard and [Thief of Hope](https://web.archive.org/web/20050822000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thief+of+Hope) and added [Choice of Damnations](https://web.archive.org/web/20050822000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Choice+of+Damnations) and Green for mana-acceleration, yielding this decklist: 
 
-#### Black Clock v.2.0
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (18)
-
-4 [Sakura-Tribe Elder](https://web.archive.org/web/20050822000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSakura-Tribe%5D+%5BElder%5D) 4 [Wicked Akuba](https://web.archive.org/web/20050822000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWicked%5D+%5BAkuba%5D) 4 [Thief of Hope](https://web.archive.org/web/20050822000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThief%5D+%5Bof%5D+%5BHope%5D) 3 [Ghost-Lit Stalker](https://web.archive.org/web/20050822000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGhost-Lit%5D+%5BStalker%5D) 3 [Kemuri-Onna](https://web.archive.org/web/20050822000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKemuri-Onna%5D) 
-
-##### Sorcery (9)
-
-4 [Kodama's Reach](https://web.archive.org/web/20050822000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKodama%5D+%5BReach%5D) 3 [Waking Nightmare](https://web.archive.org/web/20050822000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWaking%5D+%5BNightmare%5D) 2 [Choice of Damnations](https://web.archive.org/web/20050822000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChoice%5D+%5Bof%5D+%5BDamnations%5D) 
-
-##### Instant (6)
-
-3 [Horobi's Whisper](https://web.archive.org/web/20050822000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHorobi%5D+%5BWhisper%5D) 2 [Soulless Revival](https://web.archive.org/web/20050822000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoulless%5D+%5BRevival%5D) 1 [Death of a Thousand Stings](https://web.archive.org/web/20050822000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeath%5D+%5Bof%5D+%5Ba%5D+%5BThousand%5D+%5BStings%5D) 
-
-##### Artifact (4)
-
-4 [Blood Clock](https://web.archive.org/web/20050822000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlood%5D+%5BClock%5D) 
-
-##### Land (23)
-
-13 [Swamp](https://web.archive.org/web/20050822000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 10 [Forest](https://web.archive.org/web/20050822000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 
-
-60 Cards 
-
-##### Black (25)
-
-4 [Wicked Akuba](https://web.archive.org/web/20050822000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWicked%5D+%5BAkuba%5D) 4 [Thief of Hope](https://web.archive.org/web/20050822000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThief%5D+%5Bof%5D+%5BHope%5D) 3 [Ghost-Lit Stalker](https://web.archive.org/web/20050822000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGhost-Lit%5D+%5BStalker%5D) 3 [Kemuri-Onna](https://web.archive.org/web/20050822000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKemuri-Onna%5D) 3 [Waking Nightmare](https://web.archive.org/web/20050822000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWaking%5D+%5BNightmare%5D) 3 [Horobi's Whisper](https://web.archive.org/web/20050822000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHorobi%5D+%5BWhisper%5D) 2 [Soulless Revival](https://web.archive.org/web/20050822000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoulless%5D+%5BRevival%5D) 2 [Choice of Damnations](https://web.archive.org/web/20050822000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChoice%5D+%5Bof%5D+%5BDamnations%5D) 1 [Death of a Thousand Stings](https://web.archive.org/web/20050822000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeath%5D+%5Bof%5D+%5Ba%5D+%5BThousand%5D+%5BStings%5D) 
-
-##### Green (8)
-
-4 [Sakura-Tribe Elder](https://web.archive.org/web/20050822000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSakura-Tribe%5D+%5BElder%5D) 4 [Kodama's Reach](https://web.archive.org/web/20050822000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKodama%5D+%5BReach%5D) 
-
-##### Colorless (27)
-
-13 [Swamp](https://web.archive.org/web/20050822000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 10 [Forest](https://web.archive.org/web/20050822000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 4 [Blood Clock](https://web.archive.org/web/20050822000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlood%5D+%5BClock%5D) 
-
-60 Cards 
-
-##### 1 (3)
-
-3 [Ghost-Lit Stalker](https://web.archive.org/web/20050822000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGhost-Lit%5D+%5BStalker%5D) 
-
-##### 2 (10)
-
-4 [Sakura-Tribe Elder](https://web.archive.org/web/20050822000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSakura-Tribe%5D+%5BElder%5D) 4 [Wicked Akuba](https://web.archive.org/web/20050822000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWicked%5D+%5BAkuba%5D) 2 [Soulless Revival](https://web.archive.org/web/20050822000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoulless%5D+%5BRevival%5D) 
-
-##### 3 (14)
-
-4 [Thief of Hope](https://web.archive.org/web/20050822000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThief%5D+%5Bof%5D+%5BHope%5D) 4 [Kodama's Reach](https://web.archive.org/web/20050822000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKodama%5D+%5BReach%5D) 3 [Waking Nightmare](https://web.archive.org/web/20050822000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWaking%5D+%5BNightmare%5D) 3 [Horobi's Whisper](https://web.archive.org/web/20050822000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHorobi%5D+%5BWhisper%5D) 
-
-##### 4 (4)
-
-4 [Blood Clock](https://web.archive.org/web/20050822000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlood%5D+%5BClock%5D) 
-
-##### 5 (4)
-
-3 [Kemuri-Onna](https://web.archive.org/web/20050822000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKemuri-Onna%5D) 1 [Death of a Thousand Stings](https://web.archive.org/web/20050822000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeath%5D+%5Bof%5D+%5Ba%5D+%5BThousand%5D+%5BStings%5D) 
-
-##### 6 (2)
-
-2 [Choice of Damnations](https://web.archive.org/web/20050822000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChoice%5D+%5Bof%5D+%5BDamnations%5D) 
-
-37 Cards 
-
-##### Common (45)
-
-13 [Swamp](https://web.archive.org/web/20050822000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 10 [Forest](https://web.archive.org/web/20050822000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 4 [Sakura-Tribe Elder](https://web.archive.org/web/20050822000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSakura-Tribe%5D+%5BElder%5D) 4 [Wicked Akuba](https://web.archive.org/web/20050822000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWicked%5D+%5BAkuba%5D) 4 [Thief of Hope](https://web.archive.org/web/20050822000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThief%5D+%5Bof%5D+%5BHope%5D) 4 [Kodama's Reach](https://web.archive.org/web/20050822000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKodama%5D+%5BReach%5D) 3 [Waking Nightmare](https://web.archive.org/web/20050822000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWaking%5D+%5BNightmare%5D) 2 [Soulless Revival](https://web.archive.org/web/20050822000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoulless%5D+%5BRevival%5D) 1 [Death of a Thousand Stings](https://web.archive.org/web/20050822000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeath%5D+%5Bof%5D+%5Ba%5D+%5BThousand%5D+%5BStings%5D) 
-
-##### Uncommon (9)
-
-3 [Ghost-Lit Stalker](https://web.archive.org/web/20050822000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGhost-Lit%5D+%5BStalker%5D) 3 [Kemuri-Onna](https://web.archive.org/web/20050822000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKemuri-Onna%5D) 3 [Horobi's Whisper](https://web.archive.org/web/20050822000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHorobi%5D+%5BWhisper%5D) 
-
-##### Rare (6)
-
-4 [Blood Clock](https://web.archive.org/web/20050822000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlood%5D+%5BClock%5D) 2 [Choice of Damnations](https://web.archive.org/web/20050822000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChoice%5D+%5Bof%5D+%5BDamnations%5D) 
-
-60 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-
-[Deal Another Hand](https://web.archive.org/web/20050822000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Ghost-Lit+Stalker)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Sakura-Tribe+Elder)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Death+of+a+Thousand+Stings)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Soulless+Revival)
-
-a:14:{i:0;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"13";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:5:"Swamp";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"10";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Forest";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Sakura-Tribe Elder";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Wicked Akuba";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Thief of Hope";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Ghost-Lit Stalker";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Kemuri-Onna";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Kodama's Reach";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Blood Clock";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Waking Nightmare";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Horobi's Whisper";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Soulless Revival";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Choice of Damnations";s:22:"field\_card\_image\_front";a:0:{}}}i:13;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:26:"Death of a Thousand Stings";s:22:"field\_card\_image\_front";a:0:{}}}} 
+<section class="archive-deck" data-deck id="black_clock_v">
+<h2>Black Clock v.2.0</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (18)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSakura-Tribe%5D+%5BElder%5D">Sakura-Tribe Elder</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWicked%5D+%5BAkuba%5D">Wicked Akuba</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThief%5D+%5Bof%5D+%5BHope%5D">Thief of Hope</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGhost-Lit%5D+%5BStalker%5D">Ghost-Lit Stalker</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKemuri-Onna%5D">Kemuri-Onna</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (9)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKodama%5D+%5BReach%5D">Kodama's Reach</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWaking%5D+%5BNightmare%5D">Waking Nightmare</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChoice%5D+%5Bof%5D+%5BDamnations%5D">Choice of Damnations</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (6)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHorobi%5D+%5BWhisper%5D">Horobi's Whisper</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoulless%5D+%5BRevival%5D">Soulless Revival</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeath%5D+%5Bof%5D+%5Ba%5D+%5BThousand%5D+%5BStings%5D">Death of a Thousand Stings</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlood%5D+%5BClock%5D">Blood Clock</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (23)</h4>
+<ul>
+<li data-quantity="13"><span class="archive-deck-quantity">13</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D">Swamp</a></li>
+<li data-quantity="10"><span class="archive-deck-quantity">10</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D">Forest</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 Last week I played ten games with this decklist and made the following observations:
 
@@ -229,105 +179,56 @@ When mana flooded, start lowering your mana sources and see what happens. I don'
 
 I'm now here:
 
-#### Black Clock v.2.1
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (19)
-
-4 [Sakura-Tribe Elder](https://web.archive.org/web/20050822000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSakura-Tribe%5D+%5BElder%5D) 4 [Thief of Hope](https://web.archive.org/web/20050822000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThief%5D+%5Bof%5D+%5BHope%5D) 3 [Hana Kami](https://web.archive.org/web/20050822000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHana%5D+%5BKami%5D) 3 [Ghost-Lit Stalker](https://web.archive.org/web/20050822000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGhost-Lit%5D+%5BStalker%5D) 3 [Kemuri-Onna](https://web.archive.org/web/20050822000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKemuri-Onna%5D) 2 [Wicked Akuba](https://web.archive.org/web/20050822000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWicked%5D+%5BAkuba%5D) 
-
-##### Sorcery (12)
-
-4 [Kodama's Reach](https://web.archive.org/web/20050822000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKodama%5D+%5BReach%5D) 3 [Swallowing Plague](https://web.archive.org/web/20050822000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwallowing%5D+%5BPlague%5D) 3 [Waking Nightmare](https://web.archive.org/web/20050822000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWaking%5D+%5BNightmare%5D) 2 [Choice of Damnations](https://web.archive.org/web/20050822000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChoice%5D+%5Bof%5D+%5BDamnations%5D) 
-
-##### Instant (3)
-
-2 [Soulless Revival](https://web.archive.org/web/20050822000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoulless%5D+%5BRevival%5D) 1 [Death of a Thousand Stings](https://web.archive.org/web/20050822000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeath%5D+%5Bof%5D+%5Ba%5D+%5BThousand%5D+%5BStings%5D) 
-
-##### Artifact (4)
-
-4 [Blood Clock](https://web.archive.org/web/20050822000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlood%5D+%5BClock%5D) 
-
-##### Land (22)
-
-12 [Swamp](https://web.archive.org/web/20050822000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 10 [Forest](https://web.archive.org/web/20050822000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 
-
-60 Cards 
-
-##### Black (23)
-
-4 [Thief of Hope](https://web.archive.org/web/20050822000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThief%5D+%5Bof%5D+%5BHope%5D) 3 [Ghost-Lit Stalker](https://web.archive.org/web/20050822000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGhost-Lit%5D+%5BStalker%5D) 3 [Kemuri-Onna](https://web.archive.org/web/20050822000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKemuri-Onna%5D) 2 [Wicked Akuba](https://web.archive.org/web/20050822000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWicked%5D+%5BAkuba%5D) 3 [Swallowing Plague](https://web.archive.org/web/20050822000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwallowing%5D+%5BPlague%5D) 3 [Waking Nightmare](https://web.archive.org/web/20050822000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWaking%5D+%5BNightmare%5D) 2 [Soulless Revival](https://web.archive.org/web/20050822000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoulless%5D+%5BRevival%5D) 2 [Choice of Damnations](https://web.archive.org/web/20050822000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChoice%5D+%5Bof%5D+%5BDamnations%5D) 1 [Death of a Thousand Stings](https://web.archive.org/web/20050822000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeath%5D+%5Bof%5D+%5Ba%5D+%5BThousand%5D+%5BStings%5D) 
-
-##### Green (11)
-
-4 [Sakura-Tribe Elder](https://web.archive.org/web/20050822000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSakura-Tribe%5D+%5BElder%5D) 3 [Hana Kami](https://web.archive.org/web/20050822000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHana%5D+%5BKami%5D) 4 [Kodama's Reach](https://web.archive.org/web/20050822000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKodama%5D+%5BReach%5D) 
-
-##### Colorless (26)
-
-12 [Swamp](https://web.archive.org/web/20050822000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 10 [Forest](https://web.archive.org/web/20050822000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 4 [Blood Clock](https://web.archive.org/web/20050822000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlood%5D+%5BClock%5D) 
-
-60 Cards 
-
-##### 1 (6)
-
-3 [Hana Kami](https://web.archive.org/web/20050822000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHana%5D+%5BKami%5D) 3 [Ghost-Lit Stalker](https://web.archive.org/web/20050822000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGhost-Lit%5D+%5BStalker%5D) 
-
-##### 2 (11)
-
-4 [Sakura-Tribe Elder](https://web.archive.org/web/20050822000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSakura-Tribe%5D+%5BElder%5D) 2 [Wicked Akuba](https://web.archive.org/web/20050822000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWicked%5D+%5BAkuba%5D) 3 [Swallowing Plague](https://web.archive.org/web/20050822000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwallowing%5D+%5BPlague%5D) 2 [Soulless Revival](https://web.archive.org/web/20050822000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoulless%5D+%5BRevival%5D) 
-
-##### 3 (11)
-
-4 [Thief of Hope](https://web.archive.org/web/20050822000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThief%5D+%5Bof%5D+%5BHope%5D) 4 [Kodama's Reach](https://web.archive.org/web/20050822000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKodama%5D+%5BReach%5D) 3 [Waking Nightmare](https://web.archive.org/web/20050822000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWaking%5D+%5BNightmare%5D) 
-
-##### 4 (4)
-
-4 [Blood Clock](https://web.archive.org/web/20050822000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlood%5D+%5BClock%5D) 
-
-##### 5 (4)
-
-3 [Kemuri-Onna](https://web.archive.org/web/20050822000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKemuri-Onna%5D) 1 [Death of a Thousand Stings](https://web.archive.org/web/20050822000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeath%5D+%5Bof%5D+%5Ba%5D+%5BThousand%5D+%5BStings%5D) 
-
-##### 6 (2)
-
-2 [Choice of Damnations](https://web.archive.org/web/20050822000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChoice%5D+%5Bof%5D+%5BDamnations%5D) 
-
-38 Cards 
-
-##### Common (45)
-
-12 [Swamp](https://web.archive.org/web/20050822000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 10 [Forest](https://web.archive.org/web/20050822000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 4 [Sakura-Tribe Elder](https://web.archive.org/web/20050822000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSakura-Tribe%5D+%5BElder%5D) 4 [Thief of Hope](https://web.archive.org/web/20050822000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThief%5D+%5Bof%5D+%5BHope%5D) 3 [Hana Kami](https://web.archive.org/web/20050822000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHana%5D+%5BKami%5D) 2 [Wicked Akuba](https://web.archive.org/web/20050822000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWicked%5D+%5BAkuba%5D) 4 [Kodama's Reach](https://web.archive.org/web/20050822000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKodama%5D+%5BReach%5D) 3 [Waking Nightmare](https://web.archive.org/web/20050822000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWaking%5D+%5BNightmare%5D) 2 [Soulless Revival](https://web.archive.org/web/20050822000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoulless%5D+%5BRevival%5D) 1 [Death of a Thousand Stings](https://web.archive.org/web/20050822000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeath%5D+%5Bof%5D+%5Ba%5D+%5BThousand%5D+%5BStings%5D) 
-
-##### Uncommon (9)
-
-3 [Ghost-Lit Stalker](https://web.archive.org/web/20050822000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGhost-Lit%5D+%5BStalker%5D) 3 [Kemuri-Onna](https://web.archive.org/web/20050822000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKemuri-Onna%5D) 3 [Swallowing Plague](https://web.archive.org/web/20050822000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwallowing%5D+%5BPlague%5D) 
-
-##### Rare (6)
-
-4 [Blood Clock](https://web.archive.org/web/20050822000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlood%5D+%5BClock%5D) 2 [Choice of Damnations](https://web.archive.org/web/20050822000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChoice%5D+%5Bof%5D+%5BDamnations%5D) 
-
-60 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-
-[Deal Another Hand](https://web.archive.org/web/20050822000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Waking+Nightmare)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Thief+of+Hope)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Blood+Clock)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Kodama%27s+Reach)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Kemuri-Onna)
-
-a:15:{i:0;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"12";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:5:"Swamp";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"10";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Forest";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Sakura-Tribe Elder";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Thief of Hope";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Hana Kami";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Ghost-Lit Stalker";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Kemuri-Onna";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Wicked Akuba";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Kodama's Reach";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Blood Clock";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Swallowing Plague";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Waking Nightmare";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Soulless Revival";s:22:"field\_card\_image\_front";a:0:{}}}i:13;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Choice of Damnations";s:22:"field\_card\_image\_front";a:0:{}}}i:14;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:26:"Death of a Thousand Stings";s:22:"field\_card\_image\_front";a:0:{}}}} 
+<section class="archive-deck" data-deck id="black_clock_v">
+<h2>Black Clock v.2.1</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (19)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSakura-Tribe%5D+%5BElder%5D">Sakura-Tribe Elder</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThief%5D+%5Bof%5D+%5BHope%5D">Thief of Hope</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHana%5D+%5BKami%5D">Hana Kami</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGhost-Lit%5D+%5BStalker%5D">Ghost-Lit Stalker</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKemuri-Onna%5D">Kemuri-Onna</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWicked%5D+%5BAkuba%5D">Wicked Akuba</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (12)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKodama%5D+%5BReach%5D">Kodama's Reach</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwallowing%5D+%5BPlague%5D">Swallowing Plague</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWaking%5D+%5BNightmare%5D">Waking Nightmare</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChoice%5D+%5Bof%5D+%5BDamnations%5D">Choice of Damnations</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (3)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoulless%5D+%5BRevival%5D">Soulless Revival</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeath%5D+%5Bof%5D+%5Ba%5D+%5BThousand%5D+%5BStings%5D">Death of a Thousand Stings</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlood%5D+%5BClock%5D">Blood Clock</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (22)</h4>
+<ul>
+<li data-quantity="12"><span class="archive-deck-quantity">12</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D">Swamp</a></li>
+<li data-quantity="10"><span class="archive-deck-quantity">10</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D">Forest</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 Let's see how this sucker plays...
 
@@ -402,109 +303,57 @@ It's a shame. I was really committed to keeping [Death of a Thousand Stings](htt
 
 My deck now looks thus: 
 
-#### Black Clock v.2.2
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (17)
-
-4 [Hana Kami](https://web.archive.org/web/20050822000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHana%5D+%5BKami%5D) 4 [Sakura-Tribe Elder](https://web.archive.org/web/20050822000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSakura-Tribe%5D+%5BElder%5D) 4 [Thief of Hope](https://web.archive.org/web/20050822000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThief%5D+%5Bof%5D+%5BHope%5D) 3 [Kemuri-Onna](https://web.archive.org/web/20050822000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKemuri-Onna%5D) 2 [Ghost-Lit Stalker](https://web.archive.org/web/20050822000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGhost-Lit%5D+%5BStalker%5D) 
-
-##### Sorcery (14)
-
-4 [Kodama's Reach](https://web.archive.org/web/20050822000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKodama%5D+%5BReach%5D) 3 [Swallowing Plague](https://web.archive.org/web/20050822000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwallowing%5D+%5BPlague%5D) 3 [Waking Nightmare](https://web.archive.org/web/20050822000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWaking%5D+%5BNightmare%5D) 2 [Eerie Procession](https://web.archive.org/web/20050822000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEerie%5D+%5BProcession%5D) 2 [Choice of Damnations](https://web.archive.org/web/20050822000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChoice%5D+%5Bof%5D+%5BDamnations%5D) 
-
-##### Instant (3)
-
-2 [Soulless Revival](https://web.archive.org/web/20050822000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoulless%5D+%5BRevival%5D) 1 [Wear Away](https://web.archive.org/web/20050822000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWear%5D+%5BAway%5D) 
-
-##### Artifact (4)
-
-4 [Blood Clock](https://web.archive.org/web/20050822000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlood%5D+%5BClock%5D) 
-
-##### Land (22)
-
-11 [Swamp](https://web.archive.org/web/20050822000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 10 [Forest](https://web.archive.org/web/20050822000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 1 [Island](https://web.archive.org/web/20050822000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 
-
-60 Cards 
-
-##### Blue (2)
-
-2 [Eerie Procession](https://web.archive.org/web/20050822000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEerie%5D+%5BProcession%5D) 
-
-##### Black (19)
-
-4 [Thief of Hope](https://web.archive.org/web/20050822000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThief%5D+%5Bof%5D+%5BHope%5D) 3 [Kemuri-Onna](https://web.archive.org/web/20050822000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKemuri-Onna%5D) 2 [Ghost-Lit Stalker](https://web.archive.org/web/20050822000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGhost-Lit%5D+%5BStalker%5D) 3 [Swallowing Plague](https://web.archive.org/web/20050822000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwallowing%5D+%5BPlague%5D) 3 [Waking Nightmare](https://web.archive.org/web/20050822000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWaking%5D+%5BNightmare%5D) 2 [Soulless Revival](https://web.archive.org/web/20050822000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoulless%5D+%5BRevival%5D) 2 [Choice of Damnations](https://web.archive.org/web/20050822000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChoice%5D+%5Bof%5D+%5BDamnations%5D) 
-
-##### Green (13)
-
-4 [Hana Kami](https://web.archive.org/web/20050822000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHana%5D+%5BKami%5D) 4 [Sakura-Tribe Elder](https://web.archive.org/web/20050822000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSakura-Tribe%5D+%5BElder%5D) 4 [Kodama's Reach](https://web.archive.org/web/20050822000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKodama%5D+%5BReach%5D) 1 [Wear Away](https://web.archive.org/web/20050822000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWear%5D+%5BAway%5D) 
-
-##### Colorless (26)
-
-11 [Swamp](https://web.archive.org/web/20050822000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 10 [Forest](https://web.archive.org/web/20050822000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 1 [Island](https://web.archive.org/web/20050822000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 4 [Blood Clock](https://web.archive.org/web/20050822000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlood%5D+%5BClock%5D) 
-
-60 Cards 
-
-##### 1 (6)
-
-4 [Hana Kami](https://web.archive.org/web/20050822000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHana%5D+%5BKami%5D) 2 [Ghost-Lit Stalker](https://web.archive.org/web/20050822000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGhost-Lit%5D+%5BStalker%5D) 
-
-##### 2 (10)
-
-4 [Sakura-Tribe Elder](https://web.archive.org/web/20050822000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSakura-Tribe%5D+%5BElder%5D) 3 [Swallowing Plague](https://web.archive.org/web/20050822000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwallowing%5D+%5BPlague%5D) 2 [Soulless Revival](https://web.archive.org/web/20050822000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoulless%5D+%5BRevival%5D) 1 [Wear Away](https://web.archive.org/web/20050822000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWear%5D+%5BAway%5D) 
-
-##### 3 (13)
-
-4 [Thief of Hope](https://web.archive.org/web/20050822000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThief%5D+%5Bof%5D+%5BHope%5D) 4 [Kodama's Reach](https://web.archive.org/web/20050822000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKodama%5D+%5BReach%5D) 3 [Waking Nightmare](https://web.archive.org/web/20050822000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWaking%5D+%5BNightmare%5D) 2 [Eerie Procession](https://web.archive.org/web/20050822000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEerie%5D+%5BProcession%5D) 
-
-##### 4 (4)
-
-4 [Blood Clock](https://web.archive.org/web/20050822000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlood%5D+%5BClock%5D) 
-
-##### 5 (3)
-
-3 [Kemuri-Onna](https://web.archive.org/web/20050822000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKemuri-Onna%5D) 
-
-##### 6 (2)
-
-2 [Choice of Damnations](https://web.archive.org/web/20050822000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChoice%5D+%5Bof%5D+%5BDamnations%5D) 
-
-38 Cards 
-
-##### Common (44)
-
-11 [Swamp](https://web.archive.org/web/20050822000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 10 [Forest](https://web.archive.org/web/20050822000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 1 [Island](https://web.archive.org/web/20050822000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 4 [Hana Kami](https://web.archive.org/web/20050822000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHana%5D+%5BKami%5D) 4 [Sakura-Tribe Elder](https://web.archive.org/web/20050822000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSakura-Tribe%5D+%5BElder%5D) 4 [Thief of Hope](https://web.archive.org/web/20050822000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThief%5D+%5Bof%5D+%5BHope%5D) 4 [Kodama's Reach](https://web.archive.org/web/20050822000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKodama%5D+%5BReach%5D) 3 [Waking Nightmare](https://web.archive.org/web/20050822000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWaking%5D+%5BNightmare%5D) 2 [Soulless Revival](https://web.archive.org/web/20050822000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoulless%5D+%5BRevival%5D) 1 [Wear Away](https://web.archive.org/web/20050822000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWear%5D+%5BAway%5D) 
-
-##### Uncommon (10)
-
-3 [Kemuri-Onna](https://web.archive.org/web/20050822000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKemuri-Onna%5D) 2 [Ghost-Lit Stalker](https://web.archive.org/web/20050822000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGhost-Lit%5D+%5BStalker%5D) 3 [Swallowing Plague](https://web.archive.org/web/20050822000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwallowing%5D+%5BPlague%5D) 2 [Eerie Procession](https://web.archive.org/web/20050822000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEerie%5D+%5BProcession%5D) 
-
-##### Rare (6)
-
-4 [Blood Clock](https://web.archive.org/web/20050822000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlood%5D+%5BClock%5D) 2 [Choice of Damnations](https://web.archive.org/web/20050822000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChoice%5D+%5Bof%5D+%5BDamnations%5D) 
-
-60 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-
-[Deal Another Hand](https://web.archive.org/web/20050822000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Ghost-Lit+Stalker)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Kodama%27s+Reach)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Thief+of+Hope)
-
-a:16:{i:0;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"11";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:5:"Swamp";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"10";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Forest";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Island";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Hana Kami";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Sakura-Tribe Elder";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Thief of Hope";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Kemuri-Onna";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Ghost-Lit Stalker";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Kodama's Reach";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Blood Clock";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Swallowing Plague";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Waking Nightmare";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Soulless Revival";s:22:"field\_card\_image\_front";a:0:{}}}i:13;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Eerie Procession";s:22:"field\_card\_image\_front";a:0:{}}}i:14;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Choice of Damnations";s:22:"field\_card\_image\_front";a:0:{}}}i:15;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Wear Away";s:22:"field\_card\_image\_front";a:0:{}}}} 
+<section class="archive-deck" data-deck id="black_clock_v">
+<h2>Black Clock v.2.2</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (17)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHana%5D+%5BKami%5D">Hana Kami</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSakura-Tribe%5D+%5BElder%5D">Sakura-Tribe Elder</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThief%5D+%5Bof%5D+%5BHope%5D">Thief of Hope</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKemuri-Onna%5D">Kemuri-Onna</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGhost-Lit%5D+%5BStalker%5D">Ghost-Lit Stalker</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (14)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKodama%5D+%5BReach%5D">Kodama's Reach</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwallowing%5D+%5BPlague%5D">Swallowing Plague</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWaking%5D+%5BNightmare%5D">Waking Nightmare</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEerie%5D+%5BProcession%5D">Eerie Procession</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChoice%5D+%5Bof%5D+%5BDamnations%5D">Choice of Damnations</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (3)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoulless%5D+%5BRevival%5D">Soulless Revival</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWear%5D+%5BAway%5D">Wear Away</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlood%5D+%5BClock%5D">Blood Clock</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (22)</h4>
+<ul>
+<li data-quantity="11"><span class="archive-deck-quantity">11</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D">Swamp</a></li>
+<li data-quantity="10"><span class="archive-deck-quantity">10</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D">Forest</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D">Island</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 Boy howdy, my decklist is looking weird! 
 
@@ -550,113 +399,58 @@ I don't like dropping [Waking Nightmare](https://web.archive.org/web/20050822000
 
 This is, for my purposes, the final decklist:
 
-#### Black Clock v.2.3
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (17)
-
-4 [Hana Kami](https://web.archive.org/web/20050822000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHana%5D+%5BKami%5D) 4 [Sakura-Tribe Elder](https://web.archive.org/web/20050822000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSakura-Tribe%5D+%5BElder%5D) 4 [Thief of Hope](https://web.archive.org/web/20050822000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThief%5D+%5Bof%5D+%5BHope%5D) 3 [Kemuri-Onna](https://web.archive.org/web/20050822000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKemuri-Onna%5D) 2 [Ghost-Lit Stalker](https://web.archive.org/web/20050822000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGhost-Lit%5D+%5BStalker%5D) 
-
-##### Sorcery (11)
-
-4 [Kodama's Reach](https://web.archive.org/web/20050822000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKodama%5D+%5BReach%5D) 3 [Swallowing Plague](https://web.archive.org/web/20050822000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwallowing%5D+%5BPlague%5D) 2 [Eerie Procession](https://web.archive.org/web/20050822000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEerie%5D+%5BProcession%5D) 2 [Choice of Damnations](https://web.archive.org/web/20050822000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChoice%5D+%5Bof%5D+%5BDamnations%5D) 
-
-##### Instant (4)
-
-2 [Soulless Revival](https://web.archive.org/web/20050822000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoulless%5D+%5BRevival%5D) 1 [Wear Away](https://web.archive.org/web/20050822000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWear%5D+%5BAway%5D) 1 [Hideous Laughter](https://web.archive.org/web/20050822000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHideous%5D+%5BLaughter%5D) 
-
-##### Artifact (6)
-
-4 [Blood Clock](https://web.archive.org/web/20050822000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlood%5D+%5BClock%5D) 2 [Sensei's Divining Top](https://web.archive.org/web/20050822000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSensei%5D+%5BDivining%5D+%5BTop%5D) 
-
-##### Land (22)
-
-11 [Swamp](https://web.archive.org/web/20050822000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 10 [Forest](https://web.archive.org/web/20050822000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 1 [Island](https://web.archive.org/web/20050822000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 
-
-60 Cards 
-
-##### Blue (2)
-
-2 [Eerie Procession](https://web.archive.org/web/20050822000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEerie%5D+%5BProcession%5D) 
-
-##### Black (17)
-
-4 [Thief of Hope](https://web.archive.org/web/20050822000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThief%5D+%5Bof%5D+%5BHope%5D) 3 [Kemuri-Onna](https://web.archive.org/web/20050822000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKemuri-Onna%5D) 2 [Ghost-Lit Stalker](https://web.archive.org/web/20050822000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGhost-Lit%5D+%5BStalker%5D) 3 [Swallowing Plague](https://web.archive.org/web/20050822000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwallowing%5D+%5BPlague%5D) 2 [Soulless Revival](https://web.archive.org/web/20050822000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoulless%5D+%5BRevival%5D) 2 [Choice of Damnations](https://web.archive.org/web/20050822000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChoice%5D+%5Bof%5D+%5BDamnations%5D) 1 [Hideous Laughter](https://web.archive.org/web/20050822000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHideous%5D+%5BLaughter%5D) 
-
-##### Green (13)
-
-4 [Hana Kami](https://web.archive.org/web/20050822000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHana%5D+%5BKami%5D) 4 [Sakura-Tribe Elder](https://web.archive.org/web/20050822000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSakura-Tribe%5D+%5BElder%5D) 4 [Kodama's Reach](https://web.archive.org/web/20050822000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKodama%5D+%5BReach%5D) 1 [Wear Away](https://web.archive.org/web/20050822000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWear%5D+%5BAway%5D) 
-
-##### Colorless (28)
-
-11 [Swamp](https://web.archive.org/web/20050822000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 10 [Forest](https://web.archive.org/web/20050822000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 1 [Island](https://web.archive.org/web/20050822000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 4 [Blood Clock](https://web.archive.org/web/20050822000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlood%5D+%5BClock%5D) 2 [Sensei's Divining Top](https://web.archive.org/web/20050822000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSensei%5D+%5BDivining%5D+%5BTop%5D) 
-
-60 Cards 
-
-##### 1 (8)
-
-4 [Hana Kami](https://web.archive.org/web/20050822000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHana%5D+%5BKami%5D) 2 [Ghost-Lit Stalker](https://web.archive.org/web/20050822000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGhost-Lit%5D+%5BStalker%5D) 2 [Sensei's Divining Top](https://web.archive.org/web/20050822000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSensei%5D+%5BDivining%5D+%5BTop%5D) 
-
-##### 2 (10)
-
-4 [Sakura-Tribe Elder](https://web.archive.org/web/20050822000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSakura-Tribe%5D+%5BElder%5D) 3 [Swallowing Plague](https://web.archive.org/web/20050822000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwallowing%5D+%5BPlague%5D) 2 [Soulless Revival](https://web.archive.org/web/20050822000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoulless%5D+%5BRevival%5D) 1 [Wear Away](https://web.archive.org/web/20050822000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWear%5D+%5BAway%5D) 
-
-##### 3 (10)
-
-4 [Thief of Hope](https://web.archive.org/web/20050822000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThief%5D+%5Bof%5D+%5BHope%5D) 4 [Kodama's Reach](https://web.archive.org/web/20050822000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKodama%5D+%5BReach%5D) 2 [Eerie Procession](https://web.archive.org/web/20050822000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEerie%5D+%5BProcession%5D) 
-
-##### 4 (5)
-
-4 [Blood Clock](https://web.archive.org/web/20050822000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlood%5D+%5BClock%5D) 1 [Hideous Laughter](https://web.archive.org/web/20050822000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHideous%5D+%5BLaughter%5D) 
-
-##### 5 (3)
-
-3 [Kemuri-Onna](https://web.archive.org/web/20050822000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKemuri-Onna%5D) 
-
-##### 6 (2)
-
-2 [Choice of Damnations](https://web.archive.org/web/20050822000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChoice%5D+%5Bof%5D+%5BDamnations%5D) 
-
-38 Cards 
-
-##### Common (41)
-
-11 [Swamp](https://web.archive.org/web/20050822000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 10 [Forest](https://web.archive.org/web/20050822000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 1 [Island](https://web.archive.org/web/20050822000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 4 [Hana Kami](https://web.archive.org/web/20050822000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHana%5D+%5BKami%5D) 4 [Sakura-Tribe Elder](https://web.archive.org/web/20050822000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSakura-Tribe%5D+%5BElder%5D) 4 [Thief of Hope](https://web.archive.org/web/20050822000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThief%5D+%5Bof%5D+%5BHope%5D) 4 [Kodama's Reach](https://web.archive.org/web/20050822000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKodama%5D+%5BReach%5D) 2 [Soulless Revival](https://web.archive.org/web/20050822000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoulless%5D+%5BRevival%5D) 1 [Wear Away](https://web.archive.org/web/20050822000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWear%5D+%5BAway%5D) 
-
-##### Uncommon (11)
-
-3 [Kemuri-Onna](https://web.archive.org/web/20050822000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKemuri-Onna%5D) 2 [Ghost-Lit Stalker](https://web.archive.org/web/20050822000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGhost-Lit%5D+%5BStalker%5D) 3 [Swallowing Plague](https://web.archive.org/web/20050822000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwallowing%5D+%5BPlague%5D) 2 [Eerie Procession](https://web.archive.org/web/20050822000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEerie%5D+%5BProcession%5D) 1 [Hideous Laughter](https://web.archive.org/web/20050822000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHideous%5D+%5BLaughter%5D) 
-
-##### Rare (6)
-
-4 [Blood Clock](https://web.archive.org/web/20050822000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlood%5D+%5BClock%5D) 2 [Choice of Damnations](https://web.archive.org/web/20050822000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChoice%5D+%5Bof%5D+%5BDamnations%5D) 
-
-##### Mythic (2)
-
-2 [Sensei's Divining Top](https://web.archive.org/web/20050822000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSensei%5D+%5BDivining%5D+%5BTop%5D) 
-
-60 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-
-[Deal Another Hand](https://web.archive.org/web/20050822000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Thief+of+Hope)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Sensei%27s+Divining+Top)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Kodama%27s+Reach)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Kemuri-Onna)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-
-a:17:{i:0;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"11";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:5:"Swamp";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"10";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Forest";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Island";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Hana Kami";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Sakura-Tribe Elder";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Thief of Hope";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Kemuri-Onna";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Ghost-Lit Stalker";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Kodama's Reach";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Blood Clock";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Swallowing Plague";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Soulless Revival";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:21:"Sensei's Divining Top";s:22:"field\_card\_image\_front";a:0:{}}}i:13;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Eerie Procession";s:22:"field\_card\_image\_front";a:0:{}}}i:14;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Choice of Damnations";s:22:"field\_card\_image\_front";a:0:{}}}i:15;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Wear Away";s:22:"field\_card\_image\_front";a:0:{}}}i:16;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Hideous Laughter";s:22:"field\_card\_image\_front";a:0:{}}}} 
+<section class="archive-deck" data-deck id="black_clock_v">
+<h2>Black Clock v.2.3</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (17)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHana%5D+%5BKami%5D">Hana Kami</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSakura-Tribe%5D+%5BElder%5D">Sakura-Tribe Elder</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThief%5D+%5Bof%5D+%5BHope%5D">Thief of Hope</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKemuri-Onna%5D">Kemuri-Onna</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGhost-Lit%5D+%5BStalker%5D">Ghost-Lit Stalker</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (11)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKodama%5D+%5BReach%5D">Kodama's Reach</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwallowing%5D+%5BPlague%5D">Swallowing Plague</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEerie%5D+%5BProcession%5D">Eerie Procession</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChoice%5D+%5Bof%5D+%5BDamnations%5D">Choice of Damnations</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (4)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoulless%5D+%5BRevival%5D">Soulless Revival</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWear%5D+%5BAway%5D">Wear Away</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHideous%5D+%5BLaughter%5D">Hideous Laughter</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (6)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlood%5D+%5BClock%5D">Blood Clock</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSensei%5D+%5BDivining%5D+%5BTop%5D">Sensei's Divining Top</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (22)</h4>
+<ul>
+<li data-quantity="11"><span class="archive-deck-quantity">11</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D">Swamp</a></li>
+<li data-quantity="10"><span class="archive-deck-quantity">10</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D">Forest</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D">Island</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 It's ironic that a deck that started out with a lot more four-ofs turned into a deck with several one- and two-of copies. It's like I reverse-engineering a preconstructed deck! Seriously, though, single-copy cards are the hallmark of “toolbox” approaches like the one I'm using with [Eerie Procession](https://web.archive.org/web/20050822000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Eerie+Procession). Double-copy cards are the hallmark of slow decks that can expect to see a good portion of their libraries. Tight decks with almost all four copies of their cards tend to be aggressive decks. It's no wonder, then, that most of my preconstructed experiments have evolved into four-copy editions since most have become beatdown decks. This time you get a deck that expects to see a lot more of its library over the course of a game.
 

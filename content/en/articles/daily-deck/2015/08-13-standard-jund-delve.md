@@ -77,112 +77,60 @@ This Jund deck was piloted by Luke Mulcahey to a 33rd-place finish at Pro Tour *
 
 This is a very cool take on self-mill, because while it wants to get a lot of cards in its graveyard, it's not doing any actual reanimating. Instead, it's using the cards for mana to fuel delve spells. It's pretty clear that delve is a very strong ability, and this deck proves just how powerful the strategy can be.
 
-#### Luke Mulcahey's Jund Delve
-
-##### 
-
- ![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (23)
-
-4 [Satyr Wayfinder](https://web.archive.org/web/20150813000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSatyr%5D+%5BWayfinder%5D) 4 [Tasigur, the Golden Fang](https://web.archive.org/web/20150813000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTasigur,%5D+%5Bthe%5D+%5BGolden%5D+%5BFang%5D) 4 [Gurmag Angler](https://web.archive.org/web/20150813000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGurmag%5D+%5BAngler%5D) 4 [Reaper of the Wilds](https://web.archive.org/web/20150813000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReaper%5D+%5Bof%5D+%5Bthe%5D+%5BWilds%5D) 1 [Herald of Torment](https://web.archive.org/web/20150813000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHerald%5D+%5Bof%5D+%5BTorment%5D) 4 [Flamewake Phoenix](https://web.archive.org/web/20150813000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlamewake%5D+%5BPhoenix%5D) 1 [Kolaghan, the Storm's Fury](https://web.archive.org/web/20150813000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKolaghan,%5D+%5Bthe%5D+%5BStorm%5D+%5BFury%5D) 1 [Dragonlord Kolaghan](https://web.archive.org/web/20150813000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDragonlord%5D+%5BKolaghan%5D) 
-
-##### Sorcery (12)
-
-4 [Commune with the Gods](https://web.archive.org/web/20150813000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCommune%5D+%5Bwith%5D+%5Bthe%5D+%5BGods%5D) 4 [Gather the Pack](https://web.archive.org/web/20150813000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGather%5D+%5Bthe%5D+%5BPack%5D) 4 [Languish](https://web.archive.org/web/20150813000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLanguish%5D) 
-
-##### Land (25)
-
-4 [Wooded Foothills](https://web.archive.org/web/20150813000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWooded%5D+%5BFoothills%5D) 4 [Bloodstained Mire](https://web.archive.org/web/20150813000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBloodstained%5D+%5BMire%5D) 4 [Temple of Malady](https://web.archive.org/web/20150813000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTemple%5D+%5Bof%5D+%5BMalady%5D) 4 [Llanowar Wastes](https://web.archive.org/web/20150813000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLlanowar%5D+%5BWastes%5D) 3 [Mountain](https://web.archive.org/web/20150813000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 3 [Swamp](https://web.archive.org/web/20150813000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 3 [Forest](https://web.archive.org/web/20150813000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 
-
-60 Cards 
-
-##### Sideboard (15)
-
-2 [Herald of Torment](https://web.archive.org/web/20150813000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHerald%5D+%5Bof%5D+%5BTorment%5D) 2 [Crux of Fate](https://web.archive.org/web/20150813000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrux%5D+%5Bof%5D+%5BFate%5D) 1 [Fleshbag Marauder](https://web.archive.org/web/20150813000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFleshbag%5D+%5BMarauder%5D) 1 [Reclamation Sage](https://web.archive.org/web/20150813000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReclamation%5D+%5BSage%5D) 4 [Seismic Rupture](https://web.archive.org/web/20150813000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeismic%5D+%5BRupture%5D) 1 [Whip of Erebos](https://web.archive.org/web/20150813000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWhip%5D+%5Bof%5D+%5BErebos%5D) 4 [Bloodsoaked Champion](https://web.archive.org/web/20150813000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBloodsoaked%5D+%5BChampion%5D) 
-
-##### Black (23)
-
-4 [Tasigur, the Golden Fang](https://web.archive.org/web/20150813000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTasigur,%5D+%5Bthe%5D+%5BGolden%5D+%5BFang%5D) 4 [Gurmag Angler](https://web.archive.org/web/20150813000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGurmag%5D+%5BAngler%5D) 4 [Languish](https://web.archive.org/web/20150813000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLanguish%5D) 3 [Herald of Torment](https://web.archive.org/web/20150813000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHerald%5D+%5Bof%5D+%5BTorment%5D) 2 [Crux of Fate](https://web.archive.org/web/20150813000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrux%5D+%5Bof%5D+%5BFate%5D) 1 [Fleshbag Marauder](https://web.archive.org/web/20150813000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFleshbag%5D+%5BMarauder%5D) 1 [Whip of Erebos](https://web.archive.org/web/20150813000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWhip%5D+%5Bof%5D+%5BErebos%5D) 4 [Bloodsoaked Champion](https://web.archive.org/web/20150813000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBloodsoaked%5D+%5BChampion%5D) 
-
-##### Red (8)
-
-4 [Flamewake Phoenix](https://web.archive.org/web/20150813000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlamewake%5D+%5BPhoenix%5D) 4 [Seismic Rupture](https://web.archive.org/web/20150813000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeismic%5D+%5BRupture%5D) 
-
-##### Green (13)
-
-4 [Commune with the Gods](https://web.archive.org/web/20150813000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCommune%5D+%5Bwith%5D+%5Bthe%5D+%5BGods%5D) 4 [Gather the Pack](https://web.archive.org/web/20150813000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGather%5D+%5Bthe%5D+%5BPack%5D) 4 [Satyr Wayfinder](https://web.archive.org/web/20150813000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSatyr%5D+%5BWayfinder%5D) 1 [Reclamation Sage](https://web.archive.org/web/20150813000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReclamation%5D+%5BSage%5D) 
-
-##### Multi colored (6)
-
-4 [Reaper of the Wilds](https://web.archive.org/web/20150813000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReaper%5D+%5Bof%5D+%5Bthe%5D+%5BWilds%5D) 1 [Kolaghan, the Storm's Fury](https://web.archive.org/web/20150813000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKolaghan,%5D+%5Bthe%5D+%5BStorm%5D+%5BFury%5D) 1 [Dragonlord Kolaghan](https://web.archive.org/web/20150813000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDragonlord%5D+%5BKolaghan%5D) 
-
-##### Colorless (25)
-
-4 [Wooded Foothills](https://web.archive.org/web/20150813000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWooded%5D+%5BFoothills%5D) 4 [Bloodstained Mire](https://web.archive.org/web/20150813000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBloodstained%5D+%5BMire%5D) 4 [Temple of Malady](https://web.archive.org/web/20150813000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTemple%5D+%5Bof%5D+%5BMalady%5D) 4 [Llanowar Wastes](https://web.archive.org/web/20150813000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLlanowar%5D+%5BWastes%5D) 3 [Mountain](https://web.archive.org/web/20150813000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 3 [Swamp](https://web.archive.org/web/20150813000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 3 [Forest](https://web.archive.org/web/20150813000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 
-
-75 Cards 
-
-##### 1 (4)
-
-4 [Bloodsoaked Champion](https://web.archive.org/web/20150813000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBloodsoaked%5D+%5BChampion%5D) 
-
-##### 2 (12)
-
-4 [Commune with the Gods](https://web.archive.org/web/20150813000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCommune%5D+%5Bwith%5D+%5Bthe%5D+%5BGods%5D) 4 [Gather the Pack](https://web.archive.org/web/20150813000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGather%5D+%5Bthe%5D+%5BPack%5D) 4 [Satyr Wayfinder](https://web.archive.org/web/20150813000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSatyr%5D+%5BWayfinder%5D) 
-
-##### 3 (13)
-
-3 [Herald of Torment](https://web.archive.org/web/20150813000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHerald%5D+%5Bof%5D+%5BTorment%5D) 4 [Flamewake Phoenix](https://web.archive.org/web/20150813000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlamewake%5D+%5BPhoenix%5D) 1 [Fleshbag Marauder](https://web.archive.org/web/20150813000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFleshbag%5D+%5BMarauder%5D) 1 [Reclamation Sage](https://web.archive.org/web/20150813000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReclamation%5D+%5BSage%5D) 4 [Seismic Rupture](https://web.archive.org/web/20150813000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeismic%5D+%5BRupture%5D) 
-
-##### 4 (9)
-
-4 [Languish](https://web.archive.org/web/20150813000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLanguish%5D) 4 [Reaper of the Wilds](https://web.archive.org/web/20150813000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReaper%5D+%5Bof%5D+%5Bthe%5D+%5BWilds%5D) 1 [Whip of Erebos](https://web.archive.org/web/20150813000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWhip%5D+%5Bof%5D+%5BErebos%5D) 
-
-##### 5 (3)
-
-1 [Kolaghan, the Storm's Fury](https://web.archive.org/web/20150813000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKolaghan,%5D+%5Bthe%5D+%5BStorm%5D+%5BFury%5D) 2 [Crux of Fate](https://web.archive.org/web/20150813000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrux%5D+%5Bof%5D+%5BFate%5D) 
-
-##### 6 (5)
-
-4 [Tasigur, the Golden Fang](https://web.archive.org/web/20150813000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTasigur,%5D+%5Bthe%5D+%5BGolden%5D+%5BFang%5D) 1 [Dragonlord Kolaghan](https://web.archive.org/web/20150813000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDragonlord%5D+%5BKolaghan%5D) 
-
-##### 7 (4)
-
-4 [Gurmag Angler](https://web.archive.org/web/20150813000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGurmag%5D+%5BAngler%5D) 
-
-50 Cards 
-
-##### Common (21)
-
-4 [Commune with the Gods](https://web.archive.org/web/20150813000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCommune%5D+%5Bwith%5D+%5Bthe%5D+%5BGods%5D) 4 [Satyr Wayfinder](https://web.archive.org/web/20150813000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSatyr%5D+%5BWayfinder%5D) 4 [Gurmag Angler](https://web.archive.org/web/20150813000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGurmag%5D+%5BAngler%5D) 3 [Mountain](https://web.archive.org/web/20150813000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 3 [Swamp](https://web.archive.org/web/20150813000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 3 [Forest](https://web.archive.org/web/20150813000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 
-
-##### Uncommon (10)
-
-4 [Gather the Pack](https://web.archive.org/web/20150813000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGather%5D+%5Bthe%5D+%5BPack%5D) 1 [Fleshbag Marauder](https://web.archive.org/web/20150813000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFleshbag%5D+%5BMarauder%5D) 1 [Reclamation Sage](https://web.archive.org/web/20150813000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReclamation%5D+%5BSage%5D) 4 [Seismic Rupture](https://web.archive.org/web/20150813000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeismic%5D+%5BRupture%5D) 
-
-##### Rare (35)
-
-4 [Tasigur, the Golden Fang](https://web.archive.org/web/20150813000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTasigur,%5D+%5Bthe%5D+%5BGolden%5D+%5BFang%5D) 4 [Languish](https://web.archive.org/web/20150813000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLanguish%5D) 4 [Reaper of the Wilds](https://web.archive.org/web/20150813000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReaper%5D+%5Bof%5D+%5Bthe%5D+%5BWilds%5D) 3 [Herald of Torment](https://web.archive.org/web/20150813000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHerald%5D+%5Bof%5D+%5BTorment%5D) 4 [Flamewake Phoenix](https://web.archive.org/web/20150813000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlamewake%5D+%5BPhoenix%5D) 1 [Kolaghan, the Storm's Fury](https://web.archive.org/web/20150813000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKolaghan,%5D+%5Bthe%5D+%5BStorm%5D+%5BFury%5D) 4 [Temple of Malady](https://web.archive.org/web/20150813000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTemple%5D+%5Bof%5D+%5BMalady%5D) 4 [Llanowar Wastes](https://web.archive.org/web/20150813000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLlanowar%5D+%5BWastes%5D) 2 [Crux of Fate](https://web.archive.org/web/20150813000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrux%5D+%5Bof%5D+%5BFate%5D) 1 [Whip of Erebos](https://web.archive.org/web/20150813000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWhip%5D+%5Bof%5D+%5BErebos%5D) 4 [Bloodsoaked Champion](https://web.archive.org/web/20150813000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBloodsoaked%5D+%5BChampion%5D) 
-
-##### Mythic (9)
-
-1 [Dragonlord Kolaghan](https://web.archive.org/web/20150813000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDragonlord%5D+%5BKolaghan%5D) 4 [Wooded Foothills](https://web.archive.org/web/20150813000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWooded%5D+%5BFoothills%5D) 4 [Bloodstained Mire](https://web.archive.org/web/20150813000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBloodstained%5D+%5BMire%5D) 
-
-75 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Commune+with+the+Gods)
-
-[Deal Another Hand](https://web.archive.org/web/20150813000000/http://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Llanowar+Wastes)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Gather+the+Pack)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Flamewake+Phoenix)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Gather+the+Pack)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Languish)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Herald+of+Torment)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Tasigur%2C+the+Golden+Fang)
+<section class="archive-deck" data-deck id="luke_mulcaheys_jund_delve">
+<h2>Luke Mulcahey's Jund Delve</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (23)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSatyr%5D+%5BWayfinder%5D">Satyr Wayfinder</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTasigur,%5D+%5Bthe%5D+%5BGolden%5D+%5BFang%5D">Tasigur, the Golden Fang</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGurmag%5D+%5BAngler%5D">Gurmag Angler</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReaper%5D+%5Bof%5D+%5Bthe%5D+%5BWilds%5D">Reaper of the Wilds</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHerald%5D+%5Bof%5D+%5BTorment%5D">Herald of Torment</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlamewake%5D+%5BPhoenix%5D">Flamewake Phoenix</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKolaghan,%5D+%5Bthe%5D+%5BStorm%5D+%5BFury%5D">Kolaghan, the Storm's Fury</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDragonlord%5D+%5BKolaghan%5D">Dragonlord Kolaghan</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (12)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCommune%5D+%5Bwith%5D+%5Bthe%5D+%5BGods%5D">Commune with the Gods</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGather%5D+%5Bthe%5D+%5BPack%5D">Gather the Pack</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLanguish%5D">Languish</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (25)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWooded%5D+%5BFoothills%5D">Wooded Foothills</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBloodstained%5D+%5BMire%5D">Bloodstained Mire</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTemple%5D+%5Bof%5D+%5BMalady%5D">Temple of Malady</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLlanowar%5D+%5BWastes%5D">Llanowar Wastes</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D">Mountain</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D">Swamp</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D">Forest</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (15)</h3>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHerald%5D+%5Bof%5D+%5BTorment%5D">Herald of Torment</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrux%5D+%5Bof%5D+%5BFate%5D">Crux of Fate</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFleshbag%5D+%5BMarauder%5D">Fleshbag Marauder</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReclamation%5D+%5BSage%5D">Reclamation Sage</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeismic%5D+%5BRupture%5D">Seismic Rupture</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWhip%5D+%5Bof%5D+%5BErebos%5D">Whip of Erebos</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBloodsoaked%5D+%5BChampion%5D">Bloodsoaked Champion</a></li>
+</ul>
+</div>
+</div>
+</div>
+</section>

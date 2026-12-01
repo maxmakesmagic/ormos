@@ -81,92 +81,60 @@ This deck also plays the powerful combination of [Deathmist Raptor](https://web.
 
 My favorite card in the deck however is [Avatar of the Resolute](https://web.archive.org/web/20150513000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Avatar+of+the+Resolute). We played a decent amount of this card in our FFL (Future Future League, our internal Standard league) and I was always impressed at how good it was. Many players tend to forget that this guy has reach. Most of the time it can block and trade with 4-toughness Dragons such as [Dragonlord Ojutai](https://web.archive.org/web/20150513000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dragonlord+Ojutai) and [Thunderbreak Regent](https://web.archive.org/web/20150513000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thunderbreak+Regent).
 
-#### Steve Girdner’s Mono-Green Aggro
-
-##### 
-
-[![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)](https://web.archive.org/web/20150513000000/http://magic.wizards.com/en/decklist/deck-list-6c02eb5330bfbfb9738297a1e0b8f152?n=Steve%20Girdner%E2%80%99s%20Mono-Green%20Aggro)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (32)
-
-4 [Avatar of the Resolute](https://web.archive.org/web/20150513000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Avatar]+[of]+[the]+[Resolute]) 4 [Deathmist Raptor](https://web.archive.org/web/20150513000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Deathmist]+[Raptor]) 4 [Surrak, the Hunt Caller](https://web.archive.org/web/20150513000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Surrak,]+[the]+[Hunt]+[Caller]) 2 [Servant of the Scale](https://web.archive.org/web/20150513000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Servant]+[of]+[the]+[Scale]) 4 [Den Protector](https://web.archive.org/web/20150513000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Den]+[Protector]) 1 [Rattleclaw Mystic](https://web.archive.org/web/20150513000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Rattleclaw]+[Mystic]) 2 [Swordwise Centaur](https://web.archive.org/web/20150513000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Swordwise]+[Centaur]) 3 [Reverent Hunter](https://web.archive.org/web/20150513000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Reverent]+[Hunter]) 4 [Boon Satyr](https://web.archive.org/web/20150513000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Boon]+[Satyr]) 4 [Elvish Mystic](https://web.archive.org/web/20150513000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Elvish]+[Mystic]) 
-
-##### Instant (6)
-
-1 [Become Immense](https://web.archive.org/web/20150513000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Become]+[Immense]) 4 [Aspect of Hydra](https://web.archive.org/web/20150513000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Aspect]+[of]+[Hydra]) 1 [Ranger's Guile](https://web.archive.org/web/20150513000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ranger]+[Guile]) 
-
-##### Land (22)
-
-2 [Nykthos, Shrine to Nyx](https://web.archive.org/web/20150513000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Nykthos,]+[Shrine]+[to]+[Nyx]) 4 [Windswept Heath](https://web.archive.org/web/20150513000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Windswept]+[Heath]) 4 [Wooded Foothills](https://web.archive.org/web/20150513000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Wooded]+[Foothills]) 12 [Forest](https://web.archive.org/web/20150513000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Forest]) 
-
-60 Cards 
-
-##### Sideboard (15)
-
-3 [Ranger's Guile](https://web.archive.org/web/20150513000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ranger]+[Guile]) 1 [Feed the Clan](https://web.archive.org/web/20150513000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Feed]+[the]+[Clan]) 3 [Mistcutter Hydra](https://web.archive.org/web/20150513000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mistcutter]+[Hydra]) 2 [Nylea's Disciple](https://web.archive.org/web/20150513000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Nylea]+[Disciple]) 1 [Hunt the Hunter](https://web.archive.org/web/20150513000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Hunt]+[the]+[Hunter]) 2 [Back to Nature](https://web.archive.org/web/20150513000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Back]+[to]+[Nature]) 2 [Gather Courage](https://web.archive.org/web/20150513000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Gather]+[Courage]) 1 [Reclamation Sage](https://web.archive.org/web/20150513000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Reclamation]+[Sage]) 
-
-##### Green (53)
-
-4 [Avatar of the Resolute](https://web.archive.org/web/20150513000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Avatar]+[of]+[the]+[Resolute]) 4 [Deathmist Raptor](https://web.archive.org/web/20150513000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Deathmist]+[Raptor]) 4 [Surrak, the Hunt Caller](https://web.archive.org/web/20150513000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Surrak,]+[the]+[Hunt]+[Caller]) 2 [Servant of the Scale](https://web.archive.org/web/20150513000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Servant]+[of]+[the]+[Scale]) 4 [Den Protector](https://web.archive.org/web/20150513000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Den]+[Protector]) 1 [Rattleclaw Mystic](https://web.archive.org/web/20150513000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Rattleclaw]+[Mystic]) 1 [Become Immense](https://web.archive.org/web/20150513000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Become]+[Immense]) 4 [Aspect of Hydra](https://web.archive.org/web/20150513000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Aspect]+[of]+[Hydra]) 2 [Swordwise Centaur](https://web.archive.org/web/20150513000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Swordwise]+[Centaur]) 3 [Reverent Hunter](https://web.archive.org/web/20150513000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Reverent]+[Hunter]) 4 [Boon Satyr](https://web.archive.org/web/20150513000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Boon]+[Satyr]) 4 [Elvish Mystic](https://web.archive.org/web/20150513000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Elvish]+[Mystic]) 4 [Ranger's Guile](https://web.archive.org/web/20150513000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ranger]+[Guile]) 1 [Feed the Clan](https://web.archive.org/web/20150513000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Feed]+[the]+[Clan]) 3 [Mistcutter Hydra](https://web.archive.org/web/20150513000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mistcutter]+[Hydra]) 2 [Nylea's Disciple](https://web.archive.org/web/20150513000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Nylea]+[Disciple]) 1 [Hunt the Hunter](https://web.archive.org/web/20150513000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Hunt]+[the]+[Hunter]) 2 [Back to Nature](https://web.archive.org/web/20150513000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Back]+[to]+[Nature]) 2 [Gather Courage](https://web.archive.org/web/20150513000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Gather]+[Courage]) 1 [Reclamation Sage](https://web.archive.org/web/20150513000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Reclamation]+[Sage]) 
-
-##### Colorless (22)
-
-2 [Nykthos, Shrine to Nyx](https://web.archive.org/web/20150513000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Nykthos,]+[Shrine]+[to]+[Nyx]) 4 [Windswept Heath](https://web.archive.org/web/20150513000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Windswept]+[Heath]) 4 [Wooded Foothills](https://web.archive.org/web/20150513000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Wooded]+[Foothills]) 12 [Forest](https://web.archive.org/web/20150513000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Forest]) 
-
-75 Cards 
-
-##### 1 (20)
-
-2 [Servant of the Scale](https://web.archive.org/web/20150513000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Servant]+[of]+[the]+[Scale]) 4 [Aspect of Hydra](https://web.archive.org/web/20150513000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Aspect]+[of]+[Hydra]) 4 [Elvish Mystic](https://web.archive.org/web/20150513000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Elvish]+[Mystic]) 4 [Ranger's Guile](https://web.archive.org/web/20150513000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ranger]+[Guile]) 3 [Mistcutter Hydra](https://web.archive.org/web/20150513000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mistcutter]+[Hydra]) 1 [Hunt the Hunter](https://web.archive.org/web/20150513000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Hunt]+[the]+[Hunter]) 2 [Gather Courage](https://web.archive.org/web/20150513000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Gather]+[Courage]) 
-
-##### 2 (14)
-
-4 [Avatar of the Resolute](https://web.archive.org/web/20150513000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Avatar]+[of]+[the]+[Resolute]) 4 [Den Protector](https://web.archive.org/web/20150513000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Den]+[Protector]) 1 [Rattleclaw Mystic](https://web.archive.org/web/20150513000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Rattleclaw]+[Mystic]) 2 [Swordwise Centaur](https://web.archive.org/web/20150513000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Swordwise]+[Centaur]) 1 [Feed the Clan](https://web.archive.org/web/20150513000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Feed]+[the]+[Clan]) 2 [Back to Nature](https://web.archive.org/web/20150513000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Back]+[to]+[Nature]) 
-
-##### 3 (12)
-
-4 [Deathmist Raptor](https://web.archive.org/web/20150513000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Deathmist]+[Raptor]) 3 [Reverent Hunter](https://web.archive.org/web/20150513000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Reverent]+[Hunter]) 4 [Boon Satyr](https://web.archive.org/web/20150513000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Boon]+[Satyr]) 1 [Reclamation Sage](https://web.archive.org/web/20150513000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Reclamation]+[Sage]) 
-
-##### 4 (6)
-
-4 [Surrak, the Hunt Caller](https://web.archive.org/web/20150513000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Surrak,]+[the]+[Hunt]+[Caller]) 2 [Nylea's Disciple](https://web.archive.org/web/20150513000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Nylea]+[Disciple]) 
-
-##### 6 (1)
-
-1 [Become Immense](https://web.archive.org/web/20150513000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Become]+[Immense]) 
-
-53 Cards 
-
-##### Common (31)
-
-2 [Servant of the Scale](https://web.archive.org/web/20150513000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Servant]+[of]+[the]+[Scale]) 4 [Aspect of Hydra](https://web.archive.org/web/20150513000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Aspect]+[of]+[Hydra]) 2 [Swordwise Centaur](https://web.archive.org/web/20150513000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Swordwise]+[Centaur]) 4 [Elvish Mystic](https://web.archive.org/web/20150513000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Elvish]+[Mystic]) 4 [Ranger's Guile](https://web.archive.org/web/20150513000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ranger]+[Guile]) 12 [Forest](https://web.archive.org/web/20150513000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Forest]) 1 [Feed the Clan](https://web.archive.org/web/20150513000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Feed]+[the]+[Clan]) 2 [Nylea's Disciple](https://web.archive.org/web/20150513000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Nylea]+[Disciple]) 
-
-##### Uncommon (7)
-
-1 [Become Immense](https://web.archive.org/web/20150513000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Become]+[Immense]) 1 [Hunt the Hunter](https://web.archive.org/web/20150513000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Hunt]+[the]+[Hunter]) 2 [Back to Nature](https://web.archive.org/web/20150513000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Back]+[to]+[Nature]) 2 [Gather Courage](https://web.archive.org/web/20150513000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Gather]+[Courage]) 1 [Reclamation Sage](https://web.archive.org/web/20150513000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Reclamation]+[Sage]) 
-
-##### Rare (33)
-
-4 [Avatar of the Resolute](https://web.archive.org/web/20150513000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Avatar]+[of]+[the]+[Resolute]) 4 [Surrak, the Hunt Caller](https://web.archive.org/web/20150513000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Surrak,]+[the]+[Hunt]+[Caller]) 4 [Den Protector](https://web.archive.org/web/20150513000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Den]+[Protector]) 1 [Rattleclaw Mystic](https://web.archive.org/web/20150513000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Rattleclaw]+[Mystic]) 3 [Reverent Hunter](https://web.archive.org/web/20150513000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Reverent]+[Hunter]) 2 [Nykthos, Shrine to Nyx](https://web.archive.org/web/20150513000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Nykthos,]+[Shrine]+[to]+[Nyx]) 4 [Boon Satyr](https://web.archive.org/web/20150513000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Boon]+[Satyr]) 4 [Windswept Heath](https://web.archive.org/web/20150513000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Windswept]+[Heath]) 4 [Wooded Foothills](https://web.archive.org/web/20150513000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Wooded]+[Foothills]) 3 [Mistcutter Hydra](https://web.archive.org/web/20150513000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mistcutter]+[Hydra]) 
-
-##### Mythic (4)
-
-4 [Deathmist Raptor](https://web.archive.org/web/20150513000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Deathmist]+[Raptor]) 
-
-75 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Avatar+of+the+Resolute) 
-
-[Deal Another Hand](https://web.archive.org/web/20150513000000/http://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Surrak%2C+the+Hunt+Caller)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Den+Protector)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Aspect+of+Hydra)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Deathmist+Raptor)
+<section class="archive-deck" data-deck id="steve_girdners_mono-green_aggro">
+<h2>Steve Girdner’s Mono-Green Aggro</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (32)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Avatar]+[of]+[the]+[Resolute]">Avatar of the Resolute</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Deathmist]+[Raptor]">Deathmist Raptor</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Surrak,]+[the]+[Hunt]+[Caller]">Surrak, the Hunt Caller</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Servant]+[of]+[the]+[Scale]">Servant of the Scale</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Den]+[Protector]">Den Protector</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Rattleclaw]+[Mystic]">Rattleclaw Mystic</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Swordwise]+[Centaur]">Swordwise Centaur</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Reverent]+[Hunter]">Reverent Hunter</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Boon]+[Satyr]">Boon Satyr</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Elvish]+[Mystic]">Elvish Mystic</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (6)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Become]+[Immense]">Become Immense</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Aspect]+[of]+[Hydra]">Aspect of Hydra</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ranger]+[Guile]">Ranger's Guile</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (22)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Nykthos,]+[Shrine]+[to]+[Nyx]">Nykthos, Shrine to Nyx</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Windswept]+[Heath]">Windswept Heath</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Wooded]+[Foothills]">Wooded Foothills</a></li>
+<li data-quantity="12"><span class="archive-deck-quantity">12</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Forest]">Forest</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (15)</h3>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ranger]+[Guile]">Ranger's Guile</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Feed]+[the]+[Clan]">Feed the Clan</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mistcutter]+[Hydra]">Mistcutter Hydra</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Nylea]+[Disciple]">Nylea's Disciple</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Hunt]+[the]+[Hunter]">Hunt the Hunter</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Back]+[to]+[Nature]">Back to Nature</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Gather]+[Courage]">Gather Courage</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Reclamation]+[Sage]">Reclamation Sage</a></li>
+</ul>
+</div>
+</div>
+</div>
+</section>

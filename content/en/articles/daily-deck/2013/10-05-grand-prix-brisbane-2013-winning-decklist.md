@@ -69,112 +69,69 @@ render_recovery:
 ---
 Congratulations to Justin Robb, the winner of Grand Prix Brisbane 2013. Check out the complete event coverage right [here](https://web.archive.org/web/20131005000000/http://magic.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/eventcoverage/gpbri13/welcome).
 
-#### Justin Robb
-
-##### 
-
-[![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)](https://web.archive.org/web/20131005000000/http://magic.wizards.com/en/decklist/deck-list-1a0353e7c90077712eae548f13ab4789?n=Justin%20Robb)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (24)
-
-4 [Arcbound Ravager](https://web.archive.org/web/20131005000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Arcbound]+[Ravager]) 2 [Memnite](https://web.archive.org/web/20131005000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Memnite]) 4 [Signal Pest](https://web.archive.org/web/20131005000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Signal]+[Pest]) 3 [Etched Champion](https://web.archive.org/web/20131005000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Etched]+[Champion]) 4 [Ornithopter](https://web.archive.org/web/20131005000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ornithopter]) 3 [Steel Overseer](https://web.archive.org/web/20131005000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Steel]+[Overseer]) 4 [Vault Skirge](https://web.archive.org/web/20131005000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Vault]+[Skirge]) 
-
-##### Sorcery (4)
-
-4 [Thoughtcast](https://web.archive.org/web/20131005000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Thoughtcast]) 
-
-##### Instant (4)
-
-4 [Galvanic Blast](https://web.archive.org/web/20131005000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Galvanic]+[Blast]) 
-
-##### Artifact (16)
-
-4 [Darksteel Citadel](https://web.archive.org/web/20131005000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Darksteel]+[Citadel]) 4 [Cranial Plating](https://web.archive.org/web/20131005000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Cranial]+[Plating]) 4 [Springleaf Drum](https://web.archive.org/web/20131005000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Springleaf]+[Drum]) 4 [Mox Opal](https://web.archive.org/web/20131005000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mox]+[Opal]) 
-
-##### Land (12)
-
-3 [Glimmervoid](https://web.archive.org/web/20131005000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Glimmervoid]) 4 [Inkmoth Nexus](https://web.archive.org/web/20131005000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Inkmoth]+[Nexus]) 1 [Island](https://web.archive.org/web/20131005000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Island]) 4 [Blinkmoth Nexus](https://web.archive.org/web/20131005000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Blinkmoth]+[Nexus]) 
-
-60 Cards 
-
-##### Sideboard (15)
-
-2 [Spellskite](https://web.archive.org/web/20131005000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Spellskite]) 3 [Blood Moon](https://web.archive.org/web/20131005000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Blood]+[Moon]) 2 [Thoughtseize](https://web.archive.org/web/20131005000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Thoughtseize]) 3 [Ancient Grudge](https://web.archive.org/web/20131005000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ancient]+[Grudge]) 1 Wear amp; Tear 2 [Dispatch](https://web.archive.org/web/20131005000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dispatch]) 2 [Whipflare](https://web.archive.org/web/20131005000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Whipflare]) 
-
-##### White (2)
-
-2 [Dispatch](https://web.archive.org/web/20131005000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dispatch]) 
-
-##### Blue (4)
-
-4 [Thoughtcast](https://web.archive.org/web/20131005000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Thoughtcast]) 
-
-##### Black (6)
-
-4 [Vault Skirge](https://web.archive.org/web/20131005000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Vault]+[Skirge]) 2 [Thoughtseize](https://web.archive.org/web/20131005000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Thoughtseize]) 
-
-##### Red (12)
-
-4 [Galvanic Blast](https://web.archive.org/web/20131005000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Galvanic]+[Blast]) 3 [Blood Moon](https://web.archive.org/web/20131005000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Blood]+[Moon]) 3 [Ancient Grudge](https://web.archive.org/web/20131005000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ancient]+[Grudge]) 2 [Whipflare](https://web.archive.org/web/20131005000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Whipflare]) 
-
-##### Colorless (51)
-
-3 [Glimmervoid](https://web.archive.org/web/20131005000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Glimmervoid]) 4 [Inkmoth Nexus](https://web.archive.org/web/20131005000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Inkmoth]+[Nexus]) 4 [Darksteel Citadel](https://web.archive.org/web/20131005000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Darksteel]+[Citadel]) 1 [Island](https://web.archive.org/web/20131005000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Island]) 4 [Blinkmoth Nexus](https://web.archive.org/web/20131005000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Blinkmoth]+[Nexus]) 4 [Arcbound Ravager](https://web.archive.org/web/20131005000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Arcbound]+[Ravager]) 2 [Memnite](https://web.archive.org/web/20131005000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Memnite]) 4 [Signal Pest](https://web.archive.org/web/20131005000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Signal]+[Pest]) 3 [Etched Champion](https://web.archive.org/web/20131005000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Etched]+[Champion]) 4 [Ornithopter](https://web.archive.org/web/20131005000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ornithopter]) 3 [Steel Overseer](https://web.archive.org/web/20131005000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Steel]+[Overseer]) 4 [Cranial Plating](https://web.archive.org/web/20131005000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Cranial]+[Plating]) 4 [Springleaf Drum](https://web.archive.org/web/20131005000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Springleaf]+[Drum]) 4 [Mox Opal](https://web.archive.org/web/20131005000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mox]+[Opal]) 2 [Spellskite](https://web.archive.org/web/20131005000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Spellskite]) 1 Wear amp; Tear 
-
-75 Cards 
-
-##### (1)
-
-1 Wear amp; Tear 
-
-##### 1 (16)
-
-4 [Signal Pest](https://web.archive.org/web/20131005000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Signal]+[Pest]) 4 [Springleaf Drum](https://web.archive.org/web/20131005000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Springleaf]+[Drum]) 4 [Galvanic Blast](https://web.archive.org/web/20131005000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Galvanic]+[Blast]) 2 [Thoughtseize](https://web.archive.org/web/20131005000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Thoughtseize]) 2 [Dispatch](https://web.archive.org/web/20131005000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dispatch]) 
-
-##### 2 (22)
-
-4 [Arcbound Ravager](https://web.archive.org/web/20131005000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Arcbound]+[Ravager]) 3 [Steel Overseer](https://web.archive.org/web/20131005000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Steel]+[Overseer]) 4 [Vault Skirge](https://web.archive.org/web/20131005000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Vault]+[Skirge]) 4 [Cranial Plating](https://web.archive.org/web/20131005000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Cranial]+[Plating]) 2 [Spellskite](https://web.archive.org/web/20131005000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Spellskite]) 3 [Ancient Grudge](https://web.archive.org/web/20131005000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ancient]+[Grudge]) 2 [Whipflare](https://web.archive.org/web/20131005000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Whipflare]) 
-
-##### 3 (6)
-
-3 [Etched Champion](https://web.archive.org/web/20131005000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Etched]+[Champion]) 3 [Blood Moon](https://web.archive.org/web/20131005000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Blood]+[Moon]) 
-
-##### 5 (4)
-
-4 [Thoughtcast](https://web.archive.org/web/20131005000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Thoughtcast]) 
-
-49 Cards 
-
-##### Common (29)
-
-4 [Darksteel Citadel](https://web.archive.org/web/20131005000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Darksteel]+[Citadel]) 1 [Island](https://web.archive.org/web/20131005000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Island]) 4 [Ornithopter](https://web.archive.org/web/20131005000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ornithopter]) 4 [Vault Skirge](https://web.archive.org/web/20131005000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Vault]+[Skirge]) 4 [Springleaf Drum](https://web.archive.org/web/20131005000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Springleaf]+[Drum]) 4 [Thoughtcast](https://web.archive.org/web/20131005000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Thoughtcast]) 4 [Galvanic Blast](https://web.archive.org/web/20131005000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Galvanic]+[Blast]) 3 [Ancient Grudge](https://web.archive.org/web/20131005000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ancient]+[Grudge]) 1 Wear amp; Tear 
-
-##### Uncommon (14)
-
-2 [Memnite](https://web.archive.org/web/20131005000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Memnite]) 4 [Signal Pest](https://web.archive.org/web/20131005000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Signal]+[Pest]) 4 [Cranial Plating](https://web.archive.org/web/20131005000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Cranial]+[Plating]) 2 [Dispatch](https://web.archive.org/web/20131005000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dispatch]) 2 [Whipflare](https://web.archive.org/web/20131005000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Whipflare]) 
-
-##### Rare (28)
-
-3 [Glimmervoid](https://web.archive.org/web/20131005000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Glimmervoid]) 4 [Inkmoth Nexus](https://web.archive.org/web/20131005000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Inkmoth]+[Nexus]) 4 [Blinkmoth Nexus](https://web.archive.org/web/20131005000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Blinkmoth]+[Nexus]) 4 [Arcbound Ravager](https://web.archive.org/web/20131005000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Arcbound]+[Ravager]) 3 [Etched Champion](https://web.archive.org/web/20131005000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Etched]+[Champion]) 3 [Steel Overseer](https://web.archive.org/web/20131005000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Steel]+[Overseer]) 2 [Spellskite](https://web.archive.org/web/20131005000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Spellskite]) 3 [Blood Moon](https://web.archive.org/web/20131005000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Blood]+[Moon]) 2 [Thoughtseize](https://web.archive.org/web/20131005000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Thoughtseize]) 
-
-##### Mythic (4)
-
-4 [Mox Opal](https://web.archive.org/web/20131005000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mox]+[Opal]) 
-
-75 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Glimmervoid) 
-
-[Deal Another Hand](https://web.archive.org/web/20131005000000/http://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Signal+Pest)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Inkmoth+Nexus)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Arcbound+Ravager)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Blinkmoth+Nexus)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Thoughtcast)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mox+Opal)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Springleaf+Drum)
+<section class="archive-deck" data-deck id="justin_robb">
+<h2>Justin Robb</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (24)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Arcbound]+[Ravager]">Arcbound Ravager</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Memnite]">Memnite</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Signal]+[Pest]">Signal Pest</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Etched]+[Champion]">Etched Champion</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ornithopter]">Ornithopter</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Steel]+[Overseer]">Steel Overseer</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Vault]+[Skirge]">Vault Skirge</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Thoughtcast]">Thoughtcast</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Galvanic]+[Blast]">Galvanic Blast</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (16)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Darksteel]+[Citadel]">Darksteel Citadel</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Cranial]+[Plating]">Cranial Plating</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Springleaf]+[Drum]">Springleaf Drum</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mox]+[Opal]">Mox Opal</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (12)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Glimmervoid]">Glimmervoid</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Inkmoth]+[Nexus]">Inkmoth Nexus</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Island]">Island</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Blinkmoth]+[Nexus]">Blinkmoth Nexus</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (15)</h3>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Spellskite]">Spellskite</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Blood]+[Moon]">Blood Moon</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Thoughtseize]">Thoughtseize</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ancient]+[Grudge]">Ancient Grudge</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Wear+amp%3B+Tear">Wear amp; Tear</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dispatch]">Dispatch</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Whipflare]">Whipflare</a></li>
+</ul>
+</div>
+</div>
+</div>
+</section>

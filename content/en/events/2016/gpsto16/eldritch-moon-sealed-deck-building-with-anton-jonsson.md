@@ -93,105 +93,65 @@ An [Explosive Apparatus](https://web.archive.org/web/20160730000000/https://gath
 
 The lesson here is that you don't have to include all of your removal. It's better to have the right balance of creatures and spells rather than try to cram in every direct damage spell at your disposal (although it saddens the red mage inside me to say it. Burn it! Burn everything!).
 
-#### Anton Jonsson's Sealed Deck, GP Stockholm 2016
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (15)
-
-1 [Cathar's Companion](https://web.archive.org/web/20160730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCathar%5D+%5BCompanion%5D) 1 [Inspiring Captain](https://web.archive.org/web/20160730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInspiring%5D+%5BCaptain%5D) 1 [Paranoid Parish-Blade](https://web.archive.org/web/20160730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BParanoid%5D+%5BParish-Blade%5D) 1 [Thalia's Lieutenant](https://web.archive.org/web/20160730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThalia%5D+%5BLieutenant%5D) 1 [Gatstaf Arsonists](https://web.archive.org/web/20160730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGatstaf%5D+%5BArsonists%5D) 2 [Dawn Gryff](https://web.archive.org/web/20160730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDawn%5D+%5BGryff%5D) 1 [Extricator of Sin](https://web.archive.org/web/20160730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BExtricator%5D+%5Bof%5D+%5BSin%5D) 2 [Fiend Binder](https://web.archive.org/web/20160730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFiend%5D+%5BBinder%5D) 1 [Guardian of Pilgrims](https://web.archive.org/web/20160730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGuardian%5D+%5Bof%5D+%5BPilgrims%5D) 1 [Brazen Wolves](https://web.archive.org/web/20160730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrazen%5D+%5BWolves%5D) 1 [Deranged Whelp](https://web.archive.org/web/20160730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeranged%5D+%5BWhelp%5D) 1 [Falkenrath Reaver](https://web.archive.org/web/20160730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFalkenrath%5D+%5BReaver%5D) 1 [Impetuous Devils](https://web.archive.org/web/20160730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BImpetuous%5D+%5BDevils%5D) 
-
-##### Sorcery (1)
-
-1 [Collective Defiance](https://web.archive.org/web/20160730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCollective%5D+%5BDefiance%5D) 
-
-##### Instant (6)
-
-1 [Puncturing Light](https://web.archive.org/web/20160730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPuncturing%5D+%5BLight%5D) 1 [Fiery Temper](https://web.archive.org/web/20160730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFiery%5D+%5BTemper%5D) 1 [Abandon Reason](https://web.archive.org/web/20160730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAbandon%5D+%5BReason%5D) 1 [Galvanic Bombardment](https://web.archive.org/web/20160730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGalvanic%5D+%5BBombardment%5D) 1 [Savage Alliance](https://web.archive.org/web/20160730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSavage%5D+%5BAlliance%5D) 1 [Ride Down](https://web.archive.org/web/20160730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRide%5D+%5BDown%5D) 
-
-##### Enchantment (2)
-
-1 [Choking Restraints](https://web.archive.org/web/20160730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChoking%5D+%5BRestraints%5D) 1 [Faith Unbroken](https://web.archive.org/web/20160730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFaith%5D+%5BUnbroken%5D) 
-
-##### Land (16)
-
-8 [Plains](https://web.archive.org/web/20160730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 8 [Mountain](https://web.archive.org/web/20160730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 
-
-40 Cards 
-
-##### White (13)
-
-1 [Cathar's Companion](https://web.archive.org/web/20160730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCathar%5D+%5BCompanion%5D) 1 [Inspiring Captain](https://web.archive.org/web/20160730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInspiring%5D+%5BCaptain%5D) 1 [Paranoid Parish-Blade](https://web.archive.org/web/20160730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BParanoid%5D+%5BParish-Blade%5D) 1 [Puncturing Light](https://web.archive.org/web/20160730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPuncturing%5D+%5BLight%5D) 1 [Thalia's Lieutenant](https://web.archive.org/web/20160730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThalia%5D+%5BLieutenant%5D) 1 [Choking Restraints](https://web.archive.org/web/20160730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChoking%5D+%5BRestraints%5D) 2 [Dawn Gryff](https://web.archive.org/web/20160730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDawn%5D+%5BGryff%5D) 1 [Extricator of Sin](https://web.archive.org/web/20160730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BExtricator%5D+%5Bof%5D+%5BSin%5D) 1 [Faith Unbroken](https://web.archive.org/web/20160730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFaith%5D+%5BUnbroken%5D) 2 [Fiend Binder](https://web.archive.org/web/20160730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFiend%5D+%5BBinder%5D) 1 [Guardian of Pilgrims](https://web.archive.org/web/20160730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGuardian%5D+%5Bof%5D+%5BPilgrims%5D) 
-
-##### Red (10)
-
-1 [Fiery Temper](https://web.archive.org/web/20160730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFiery%5D+%5BTemper%5D) 1 [Gatstaf Arsonists](https://web.archive.org/web/20160730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGatstaf%5D+%5BArsonists%5D) 1 [Abandon Reason](https://web.archive.org/web/20160730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAbandon%5D+%5BReason%5D) 1 [Brazen Wolves](https://web.archive.org/web/20160730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrazen%5D+%5BWolves%5D) 1 [Collective Defiance](https://web.archive.org/web/20160730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCollective%5D+%5BDefiance%5D) 1 [Deranged Whelp](https://web.archive.org/web/20160730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeranged%5D+%5BWhelp%5D) 1 [Falkenrath Reaver](https://web.archive.org/web/20160730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFalkenrath%5D+%5BReaver%5D) 1 [Galvanic Bombardment](https://web.archive.org/web/20160730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGalvanic%5D+%5BBombardment%5D) 1 [Impetuous Devils](https://web.archive.org/web/20160730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BImpetuous%5D+%5BDevils%5D) 1 [Savage Alliance](https://web.archive.org/web/20160730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSavage%5D+%5BAlliance%5D) 
-
-##### Multi colored (1)
-
-1 [Ride Down](https://web.archive.org/web/20160730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRide%5D+%5BDown%5D) 
-
-##### Colorless (16)
-
-8 [Plains](https://web.archive.org/web/20160730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 8 [Mountain](https://web.archive.org/web/20160730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 
-
-40 Cards 
-
-##### 1 (1)
-
-1 [Galvanic Bombardment](https://web.archive.org/web/20160730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGalvanic%5D+%5BBombardment%5D) 
-
-##### 2 (6)
-
-1 [Puncturing Light](https://web.archive.org/web/20160730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPuncturing%5D+%5BLight%5D) 1 [Thalia's Lieutenant](https://web.archive.org/web/20160730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThalia%5D+%5BLieutenant%5D) 1 [Guardian of Pilgrims](https://web.archive.org/web/20160730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGuardian%5D+%5Bof%5D+%5BPilgrims%5D) 1 [Deranged Whelp](https://web.archive.org/web/20160730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeranged%5D+%5BWhelp%5D) 1 [Falkenrath Reaver](https://web.archive.org/web/20160730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFalkenrath%5D+%5BReaver%5D) 1 [Ride Down](https://web.archive.org/web/20160730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRide%5D+%5BDown%5D) 
-
-##### 3 (11)
-
-1 [Cathar's Companion](https://web.archive.org/web/20160730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCathar%5D+%5BCompanion%5D) 1 [Paranoid Parish-Blade](https://web.archive.org/web/20160730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BParanoid%5D+%5BParish-Blade%5D) 1 [Fiery Temper](https://web.archive.org/web/20160730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFiery%5D+%5BTemper%5D) 1 [Choking Restraints](https://web.archive.org/web/20160730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChoking%5D+%5BRestraints%5D) 2 [Dawn Gryff](https://web.archive.org/web/20160730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDawn%5D+%5BGryff%5D) 1 [Extricator of Sin](https://web.archive.org/web/20160730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BExtricator%5D+%5Bof%5D+%5BSin%5D) 1 [Abandon Reason](https://web.archive.org/web/20160730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAbandon%5D+%5BReason%5D) 1 [Brazen Wolves](https://web.archive.org/web/20160730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrazen%5D+%5BWolves%5D) 1 [Collective Defiance](https://web.archive.org/web/20160730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCollective%5D+%5BDefiance%5D) 1 [Savage Alliance](https://web.archive.org/web/20160730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSavage%5D+%5BAlliance%5D) 
-
-##### 4 (5)
-
-1 [Inspiring Captain](https://web.archive.org/web/20160730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInspiring%5D+%5BCaptain%5D) 1 [Faith Unbroken](https://web.archive.org/web/20160730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFaith%5D+%5BUnbroken%5D) 2 [Fiend Binder](https://web.archive.org/web/20160730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFiend%5D+%5BBinder%5D) 1 [Impetuous Devils](https://web.archive.org/web/20160730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BImpetuous%5D+%5BDevils%5D) 
-
-##### 5 (1)
-
-1 [Gatstaf Arsonists](https://web.archive.org/web/20160730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGatstaf%5D+%5BArsonists%5D) 
-
-24 Cards 
-
-##### Common (30)
-
-1 [Cathar's Companion](https://web.archive.org/web/20160730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCathar%5D+%5BCompanion%5D) 1 [Inspiring Captain](https://web.archive.org/web/20160730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInspiring%5D+%5BCaptain%5D) 1 [Puncturing Light](https://web.archive.org/web/20160730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPuncturing%5D+%5BLight%5D) 1 [Fiery Temper](https://web.archive.org/web/20160730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFiery%5D+%5BTemper%5D) 1 [Gatstaf Arsonists](https://web.archive.org/web/20160730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGatstaf%5D+%5BArsonists%5D) 1 [Choking Restraints](https://web.archive.org/web/20160730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChoking%5D+%5BRestraints%5D) 2 [Dawn Gryff](https://web.archive.org/web/20160730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDawn%5D+%5BGryff%5D) 2 [Fiend Binder](https://web.archive.org/web/20160730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFiend%5D+%5BBinder%5D) 1 [Guardian of Pilgrims](https://web.archive.org/web/20160730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGuardian%5D+%5Bof%5D+%5BPilgrims%5D) 1 [Brazen Wolves](https://web.archive.org/web/20160730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrazen%5D+%5BWolves%5D) 1 [Falkenrath Reaver](https://web.archive.org/web/20160730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFalkenrath%5D+%5BReaver%5D) 1 [Galvanic Bombardment](https://web.archive.org/web/20160730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGalvanic%5D+%5BBombardment%5D) 8 [Plains](https://web.archive.org/web/20160730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 8 [Mountain](https://web.archive.org/web/20160730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 
-
-##### Uncommon (7)
-
-1 [Paranoid Parish-Blade](https://web.archive.org/web/20160730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BParanoid%5D+%5BParish-Blade%5D) 1 [Extricator of Sin](https://web.archive.org/web/20160730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BExtricator%5D+%5Bof%5D+%5BSin%5D) 1 [Faith Unbroken](https://web.archive.org/web/20160730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFaith%5D+%5BUnbroken%5D) 1 [Abandon Reason](https://web.archive.org/web/20160730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAbandon%5D+%5BReason%5D) 1 [Deranged Whelp](https://web.archive.org/web/20160730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeranged%5D+%5BWhelp%5D) 1 [Savage Alliance](https://web.archive.org/web/20160730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSavage%5D+%5BAlliance%5D) 1 [Ride Down](https://web.archive.org/web/20160730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRide%5D+%5BDown%5D) 
-
-##### Rare (3)
-
-1 [Thalia's Lieutenant](https://web.archive.org/web/20160730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThalia%5D+%5BLieutenant%5D) 1 [Collective Defiance](https://web.archive.org/web/20160730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCollective%5D+%5BDefiance%5D) 1 [Impetuous Devils](https://web.archive.org/web/20160730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BImpetuous%5D+%5BDevils%5D) 
-
-40 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Cathar%27s+Companion)
-
-[Deal Another Hand](https://web.archive.org/web/20160730000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Savage+Alliance)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Dawn+Gryff)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Extricator+of+Sin)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Galvanic+Bombardment)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Fiery+Temper)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Choking+Restraints)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Impetuous+Devils)
-
-a:24:{i:0;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Cathar's Companion";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Inspiring Captain";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:21:"Paranoid Parish-Blade";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Puncturing Light";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Thalia's Lieutenant";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Fiery Temper";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Gatstaf Arsonists";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Choking Restraints";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Dawn Gryff";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Extricator of Sin";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Faith Unbroken";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Fiend Binder";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Guardian of Pilgrims";s:22:"field\_card\_image\_front";a:0:{}}}i:13;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Abandon Reason";s:22:"field\_card\_image\_front";a:0:{}}}i:14;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Brazen Wolves";s:22:"field\_card\_image\_front";a:0:{}}}i:15;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Collective Defiance";s:22:"field\_card\_image\_front";a:0:{}}}i:16;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Deranged Whelp";s:22:"field\_card\_image\_front";a:0:{}}}i:17;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Falkenrath Reaver";s:22:"field\_card\_image\_front";a:0:{}}}i:18;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Galvanic Bombardment";s:22:"field\_card\_image\_front";a:0:{}}}i:19;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Impetuous Devils";s:22:"field\_card\_image\_front";a:0:{}}}i:20;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Savage Alliance";s:22:"field\_card\_image\_front";a:0:{}}}i:21;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Ride Down";s:22:"field\_card\_image\_front";a:0:{}}}i:22;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"8";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Plains";s:22:"field\_card\_image\_front";a:0:{}}}i:23;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"8";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Mountain";s:22:"field\_card\_image\_front";a:0:{}}}} 
+<section class="archive-deck" data-deck id="anton_jonssons_sealed_deck_gp_stockholm_">
+<h2>Anton Jonsson's Sealed Deck, GP Stockholm 2016</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (40)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (15)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCathar%5D+%5BCompanion%5D">Cathar's Companion</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInspiring%5D+%5BCaptain%5D">Inspiring Captain</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BParanoid%5D+%5BParish-Blade%5D">Paranoid Parish-Blade</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThalia%5D+%5BLieutenant%5D">Thalia's Lieutenant</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGatstaf%5D+%5BArsonists%5D">Gatstaf Arsonists</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDawn%5D+%5BGryff%5D">Dawn Gryff</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BExtricator%5D+%5Bof%5D+%5BSin%5D">Extricator of Sin</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFiend%5D+%5BBinder%5D">Fiend Binder</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGuardian%5D+%5Bof%5D+%5BPilgrims%5D">Guardian of Pilgrims</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrazen%5D+%5BWolves%5D">Brazen Wolves</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeranged%5D+%5BWhelp%5D">Deranged Whelp</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFalkenrath%5D+%5BReaver%5D">Falkenrath Reaver</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BImpetuous%5D+%5BDevils%5D">Impetuous Devils</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (1)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCollective%5D+%5BDefiance%5D">Collective Defiance</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (6)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPuncturing%5D+%5BLight%5D">Puncturing Light</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFiery%5D+%5BTemper%5D">Fiery Temper</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAbandon%5D+%5BReason%5D">Abandon Reason</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGalvanic%5D+%5BBombardment%5D">Galvanic Bombardment</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSavage%5D+%5BAlliance%5D">Savage Alliance</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRide%5D+%5BDown%5D">Ride Down</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (2)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChoking%5D+%5BRestraints%5D">Choking Restraints</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFaith%5D+%5BUnbroken%5D">Faith Unbroken</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (16)</h4>
+<ul>
+<li data-quantity="8"><span class="archive-deck-quantity">8</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D">Plains</a></li>
+<li data-quantity="8"><span class="archive-deck-quantity">8</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D">Mountain</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 Normally we don't bother including the full sealed deck pools, but personally I believe that sometimes seeing what has been omitted can be as useful as seeing what made the cut, so here are the remaining cards Jonsson had at his disposal.
 

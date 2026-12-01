@@ -84,117 +84,78 @@ Gruul is still the default aggro deck. Pretty much all versions play [Tarmogoyf]
 
 I have also spotted two interesting "new" decks putting up good results. Here they are.
 
-#### The Great Black Hope's W/B Control
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (6)
-
-3 [Angel of Despair](https://web.archive.org/web/20070718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAngel%5D+%5Bof%5D+%5BDespair%5D) 3 [Skeletal Vampire](https://web.archive.org/web/20070718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkeletal%5D+%5BVampire%5D) 
-
-##### Sorcery (11)
-
-4 [Castigate](https://web.archive.org/web/20070718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCastigate%5D) 3 [Persecute](https://web.archive.org/web/20070718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPersecute%5D) 4 [Damnation](https://web.archive.org/web/20070718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDamnation%5D) 
-
-##### Instant (3)
-
-3 [Sudden Death](https://web.archive.org/web/20070718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSudden%5D+%5BDeath%5D) 
-
-##### Artifact (7)
-
-4 [Orzhov Signet](https://web.archive.org/web/20070718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOrzhov%5D+%5BSignet%5D) 3 [Phyrexian Totem](https://web.archive.org/web/20070718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPhyrexian%5D+%5BTotem%5D) 
-
-##### Enchantment (8)
-
-4 [Faith's Fetters](https://web.archive.org/web/20070718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFaith%5D+%5BFetters%5D) 4 [Phyrexian Arena](https://web.archive.org/web/20070718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPhyrexian%5D+%5BArena%5D) 
-
-##### Land (25)
-
-4 [Caves of Koilos](https://web.archive.org/web/20070718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCaves%5D+%5Bof%5D+%5BKoilos%5D) 4 [Godless Shrine](https://web.archive.org/web/20070718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGodless%5D+%5BShrine%5D) 1 [Orzhova, the Church of Deals](https://web.archive.org/web/20070718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOrzhova,%5D+%5Bthe%5D+%5BChurch%5D+%5Bof%5D+%5BDeals%5D) 3 [Orzhov Basilica](https://web.archive.org/web/20070718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOrzhov%5D+%5BBasilica%5D) 2 [Plains](https://web.archive.org/web/20070718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 7 [Swamp](https://web.archive.org/web/20070718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 1 [Flagstones of Trokair](https://web.archive.org/web/20070718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlagstones%5D+%5Bof%5D+%5BTrokair%5D) 1 [Urborg, Tomb of Yawgmoth](https://web.archive.org/web/20070718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUrborg,%5D+%5BTomb%5D+%5Bof%5D+%5BYawgmoth%5D) 2 [Urza's Factory](https://web.archive.org/web/20070718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUrza%5D+%5BFactory%5D) 
-
-60 Cards 
-
-##### Sideboard (15)
-
-1 [Skeletal Vampire](https://web.archive.org/web/20070718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkeletal%5D+%5BVampire%5D) 1 [Sudden Death](https://web.archive.org/web/20070718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSudden%5D+%5BDeath%5D) 4 [Circle of Protection: Red](https://web.archive.org/web/20070718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCircle%5D+%5Bof%5D+%5BProtection:%5D+%5BRed%5D) 4 [Wrath of God](https://web.archive.org/web/20070718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWrath%5D+%5Bof%5D+%5BGod%5D) 3 [Extirpate](https://web.archive.org/web/20070718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BExtirpate%5D) 2 [Plague Sliver](https://web.archive.org/web/20070718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlague%5D+%5BSliver%5D) 
-
-##### White (12)
-
-4 [Faith's Fetters](https://web.archive.org/web/20070718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFaith%5D+%5BFetters%5D) 4 [Circle of Protection: Red](https://web.archive.org/web/20070718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCircle%5D+%5Bof%5D+%5BProtection:%5D+%5BRed%5D) 4 [Wrath of God](https://web.archive.org/web/20070718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWrath%5D+%5Bof%5D+%5BGod%5D) 
-
-##### Black (24)
-
-4 [Skeletal Vampire](https://web.archive.org/web/20070718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkeletal%5D+%5BVampire%5D) 3 [Persecute](https://web.archive.org/web/20070718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPersecute%5D) 4 [Phyrexian Arena](https://web.archive.org/web/20070718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPhyrexian%5D+%5BArena%5D) 4 [Damnation](https://web.archive.org/web/20070718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDamnation%5D) 4 [Sudden Death](https://web.archive.org/web/20070718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSudden%5D+%5BDeath%5D) 3 [Extirpate](https://web.archive.org/web/20070718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BExtirpate%5D) 2 [Plague Sliver](https://web.archive.org/web/20070718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlague%5D+%5BSliver%5D) 
-
-##### Multi colored (7)
-
-3 [Angel of Despair](https://web.archive.org/web/20070718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAngel%5D+%5Bof%5D+%5BDespair%5D) 4 [Castigate](https://web.archive.org/web/20070718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCastigate%5D) 
-
-##### Colorless (32)
-
-4 [Caves of Koilos](https://web.archive.org/web/20070718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCaves%5D+%5Bof%5D+%5BKoilos%5D) 4 [Godless Shrine](https://web.archive.org/web/20070718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGodless%5D+%5BShrine%5D) 1 [Orzhova, the Church of Deals](https://web.archive.org/web/20070718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOrzhova,%5D+%5Bthe%5D+%5BChurch%5D+%5Bof%5D+%5BDeals%5D) 3 [Orzhov Basilica](https://web.archive.org/web/20070718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOrzhov%5D+%5BBasilica%5D) 2 [Plains](https://web.archive.org/web/20070718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 7 [Swamp](https://web.archive.org/web/20070718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 1 [Flagstones of Trokair](https://web.archive.org/web/20070718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlagstones%5D+%5Bof%5D+%5BTrokair%5D) 1 [Urborg, Tomb of Yawgmoth](https://web.archive.org/web/20070718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUrborg,%5D+%5BTomb%5D+%5Bof%5D+%5BYawgmoth%5D) 2 [Urza's Factory](https://web.archive.org/web/20070718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUrza%5D+%5BFactory%5D) 4 [Orzhov Signet](https://web.archive.org/web/20070718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOrzhov%5D+%5BSignet%5D) 3 [Phyrexian Totem](https://web.archive.org/web/20070718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPhyrexian%5D+%5BTotem%5D) 
-
-75 Cards 
-
-##### 1 (3)
-
-3 [Extirpate](https://web.archive.org/web/20070718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BExtirpate%5D) 
-
-##### 2 (12)
-
-4 [Castigate](https://web.archive.org/web/20070718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCastigate%5D) 4 [Orzhov Signet](https://web.archive.org/web/20070718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOrzhov%5D+%5BSignet%5D) 4 [Circle of Protection: Red](https://web.archive.org/web/20070718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCircle%5D+%5Bof%5D+%5BProtection:%5D+%5BRed%5D) 
-
-##### 3 (11)
-
-4 [Phyrexian Arena](https://web.archive.org/web/20070718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPhyrexian%5D+%5BArena%5D) 3 [Phyrexian Totem](https://web.archive.org/web/20070718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPhyrexian%5D+%5BTotem%5D) 4 [Sudden Death](https://web.archive.org/web/20070718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSudden%5D+%5BDeath%5D) 
-
-##### 4 (17)
-
-4 [Faith's Fetters](https://web.archive.org/web/20070718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFaith%5D+%5BFetters%5D) 3 [Persecute](https://web.archive.org/web/20070718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPersecute%5D) 4 [Damnation](https://web.archive.org/web/20070718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDamnation%5D) 4 [Wrath of God](https://web.archive.org/web/20070718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWrath%5D+%5Bof%5D+%5BGod%5D) 2 [Plague Sliver](https://web.archive.org/web/20070718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlague%5D+%5BSliver%5D) 
-
-##### 6 (4)
-
-4 [Skeletal Vampire](https://web.archive.org/web/20070718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkeletal%5D+%5BVampire%5D) 
-
-##### 7 (3)
-
-3 [Angel of Despair](https://web.archive.org/web/20070718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAngel%5D+%5Bof%5D+%5BDespair%5D) 
-
-50 Cards 
-
-##### Common (17)
-
-2 [Plains](https://web.archive.org/web/20070718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 7 [Swamp](https://web.archive.org/web/20070718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 4 [Castigate](https://web.archive.org/web/20070718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCastigate%5D) 4 [Orzhov Signet](https://web.archive.org/web/20070718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOrzhov%5D+%5BSignet%5D) 
-
-##### Uncommon (21)
-
-1 [Orzhova, the Church of Deals](https://web.archive.org/web/20070718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOrzhova,%5D+%5Bthe%5D+%5BChurch%5D+%5Bof%5D+%5BDeals%5D) 3 [Orzhov Basilica](https://web.archive.org/web/20070718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOrzhov%5D+%5BBasilica%5D) 2 [Urza's Factory](https://web.archive.org/web/20070718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUrza%5D+%5BFactory%5D) 4 [Faith's Fetters](https://web.archive.org/web/20070718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFaith%5D+%5BFetters%5D) 3 [Phyrexian Totem](https://web.archive.org/web/20070718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPhyrexian%5D+%5BTotem%5D) 4 [Sudden Death](https://web.archive.org/web/20070718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSudden%5D+%5BDeath%5D) 4 [Circle of Protection: Red](https://web.archive.org/web/20070718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCircle%5D+%5Bof%5D+%5BProtection:%5D+%5BRed%5D) 
-
-##### Rare (37)
-
-4 [Caves of Koilos](https://web.archive.org/web/20070718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCaves%5D+%5Bof%5D+%5BKoilos%5D) 4 [Godless Shrine](https://web.archive.org/web/20070718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGodless%5D+%5BShrine%5D) 1 [Flagstones of Trokair](https://web.archive.org/web/20070718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlagstones%5D+%5Bof%5D+%5BTrokair%5D) 1 [Urborg, Tomb of Yawgmoth](https://web.archive.org/web/20070718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUrborg,%5D+%5BTomb%5D+%5Bof%5D+%5BYawgmoth%5D) 3 [Angel of Despair](https://web.archive.org/web/20070718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAngel%5D+%5Bof%5D+%5BDespair%5D) 4 [Skeletal Vampire](https://web.archive.org/web/20070718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkeletal%5D+%5BVampire%5D) 3 [Persecute](https://web.archive.org/web/20070718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPersecute%5D) 4 [Phyrexian Arena](https://web.archive.org/web/20070718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPhyrexian%5D+%5BArena%5D) 4 [Damnation](https://web.archive.org/web/20070718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDamnation%5D) 4 [Wrath of God](https://web.archive.org/web/20070718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWrath%5D+%5Bof%5D+%5BGod%5D) 3 [Extirpate](https://web.archive.org/web/20070718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BExtirpate%5D) 2 [Plague Sliver](https://web.archive.org/web/20070718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlague%5D+%5BSliver%5D) 
-
-75 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Caves+of+Koilos)
-
-[Deal Another Hand](https://web.archive.org/web/20070718000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Godless+Shrine)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Orzhova%2C+the+Church+of+Deals)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Sudden+Death)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Damnation)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-
-a:23:{i:0;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Caves of Koilos";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";}i:1;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Godless Shrine";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";}i:2;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:28:"Orzhova, the Church of Deals";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";}i:3;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Orzhov Basilica";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"3";}i:4;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Plains";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"2";}i:5;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:5:"Swamp";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"7";}i:6;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:21:"Flagstones of Trokair";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";}i:7;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:24:"Urborg, Tomb of Yawgmoth";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";}i:8;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Urza's Factory";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"2";}i:9;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Angel of Despair";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";}i:10;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Skeletal Vampire";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";}i:11;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Castigate";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";}i:12;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Faith's Fetters";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"4";}i:13;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Orzhov Signet";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"4";}i:14;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Persecute";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"3";}i:15;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Phyrexian Arena";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"4";}i:16;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Damnation";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";}i:17;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Phyrexian Totem";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"3";}i:18;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Sudden Death";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"3";}i:19;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:25:"Circle of Protection: Red";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:11:"enchantment";s:10:"deck\_count";i:0;}i:20;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Wrath of God";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";i:0;}i:21;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Extirpate";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";i:0;}i:22;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Plague Sliver";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";i:0;}} 
+<section class="archive-deck" data-deck id="the_great_black_hopes_wb_control">
+<h2>The Great Black Hope's W/B Control</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (6)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAngel%5D+%5Bof%5D+%5BDespair%5D">Angel of Despair</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkeletal%5D+%5BVampire%5D">Skeletal Vampire</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (11)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCastigate%5D">Castigate</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPersecute%5D">Persecute</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDamnation%5D">Damnation</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (3)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSudden%5D+%5BDeath%5D">Sudden Death</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (7)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOrzhov%5D+%5BSignet%5D">Orzhov Signet</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPhyrexian%5D+%5BTotem%5D">Phyrexian Totem</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (8)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFaith%5D+%5BFetters%5D">Faith's Fetters</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPhyrexian%5D+%5BArena%5D">Phyrexian Arena</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (25)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCaves%5D+%5Bof%5D+%5BKoilos%5D">Caves of Koilos</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGodless%5D+%5BShrine%5D">Godless Shrine</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOrzhova,%5D+%5Bthe%5D+%5BChurch%5D+%5Bof%5D+%5BDeals%5D">Orzhova, the Church of Deals</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOrzhov%5D+%5BBasilica%5D">Orzhov Basilica</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D">Plains</a></li>
+<li data-quantity="7"><span class="archive-deck-quantity">7</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D">Swamp</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlagstones%5D+%5Bof%5D+%5BTrokair%5D">Flagstones of Trokair</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUrborg,%5D+%5BTomb%5D+%5Bof%5D+%5BYawgmoth%5D">Urborg, Tomb of Yawgmoth</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUrza%5D+%5BFactory%5D">Urza's Factory</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (15)</h3>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkeletal%5D+%5BVampire%5D">Skeletal Vampire</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSudden%5D+%5BDeath%5D">Sudden Death</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCircle%5D+%5Bof%5D+%5BProtection:%5D+%5BRed%5D">Circle of Protection: Red</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWrath%5D+%5Bof%5D+%5BGod%5D">Wrath of God</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BExtirpate%5D">Extirpate</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlague%5D+%5BSliver%5D">Plague Sliver</a></li>
+</ul>
+</div>
+</div>
+</div>
+</section>
 
 The Great Black Hope, a.k.a. Jesse H., had been winning Premier Event over the past 3 weeks with this deck, but it probably didn't catch on because it was too "new" for the metagame. [Phyrexian Arena](https://web.archive.org/web/20070718000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Phyrexian+Arena) plus [Wrath of God](https://web.archive.org/web/20070718000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wrath+of+God) is not an innovative new design, but it just hadn't been part of the metagame lately. But when he finally won a 4x prize event, people seemed to finally understand how good the deck was. 
 
@@ -206,117 +167,69 @@ He had been running it alongside his friend Peter C., a.k.a. K1llaK1dd, whose ve
 
 I think this deck will unfortunately die out with the advent of *Tenth Edition*, as it loses [Phyrexian Arena](https://web.archive.org/web/20070718000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Phyrexian+Arena) and [Persecute](https://web.archive.org/web/20070718000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Persecute) (more on that later). The next deck, however, seems like a lot of fun to play, and it doesn't lose anything from *Ninth Edition*.
 
-#### shoktroopa's Touch-Blink
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (21)
-
-3 [Angel of Despair](https://web.archive.org/web/20070718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAngel%5D+%5Bof%5D+%5BDespair%5D) 3 [Skeletal Vampire](https://web.archive.org/web/20070718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkeletal%5D+%5BVampire%5D) 4 [Court Hussar](https://web.archive.org/web/20070718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCourt%5D+%5BHussar%5D) 4 [Grand Arbiter Augustin IV](https://web.archive.org/web/20070718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrand%5D+%5BArbiter%5D+%5BAugustin%5D+%5BIV%5D) 4 [Riftwing Cloudskate](https://web.archive.org/web/20070718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRiftwing%5D+%5BCloudskate%5D) 3 [Venser, Shaper Savant](https://web.archive.org/web/20070718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVenser,%5D+%5BShaper%5D+%5BSavant%5D) 
-
-##### Instant (12)
-
-4 [Remand](https://web.archive.org/web/20070718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRemand%5D) 4 [Momentary Blink](https://web.archive.org/web/20070718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMomentary%5D+%5BBlink%5D) 4 [Aethermage's Touch](https://web.archive.org/web/20070718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAethermage%5D+%5BTouch%5D) 
-
-##### Artifact (4)
-
-4 [Azorius Signet](https://web.archive.org/web/20070718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAzorius%5D+%5BSignet%5D) 
-
-##### Land (23)
-
-1 [Urza's Factory](https://web.archive.org/web/20070718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUrza%5D+%5BFactory%5D) 2 [Dimir Aqueduct](https://web.archive.org/web/20070718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDimir%5D+%5BAqueduct%5D) 2 [Adarkar Wastes](https://web.archive.org/web/20070718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAdarkar%5D+%5BWastes%5D) 3 [Godless Shrine](https://web.archive.org/web/20070718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGodless%5D+%5BShrine%5D) 3 [Island](https://web.archive.org/web/20070718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 1 [Plains](https://web.archive.org/web/20070718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 1 [Swamp](https://web.archive.org/web/20070718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 4 [Watery Grave](https://web.archive.org/web/20070718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWatery%5D+%5BGrave%5D) 2 [Azorius Chancery](https://web.archive.org/web/20070718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAzorius%5D+%5BChancery%5D) 3 [Hallowed Fountain](https://web.archive.org/web/20070718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHallowed%5D+%5BFountain%5D) 1 [Nimbus Maze](https://web.archive.org/web/20070718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNimbus%5D+%5BMaze%5D) 
-
-60 Cards 
-
-##### Sideboard (15)
-
-4 [Dimir Cutpurse](https://web.archive.org/web/20070718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDimir%5D+%5BCutpurse%5D) 2 [Wrath of God](https://web.archive.org/web/20070718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWrath%5D+%5Bof%5D+%5BGod%5D) 2 [Aeon Chronicler](https://web.archive.org/web/20070718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAeon%5D+%5BChronicler%5D) 4 [Aven Riftwatcher](https://web.archive.org/web/20070718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAven%5D+%5BRiftwatcher%5D) 3 [Extirpate](https://web.archive.org/web/20070718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BExtirpate%5D) 
-
-##### White (10)
-
-4 [Momentary Blink](https://web.archive.org/web/20070718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMomentary%5D+%5BBlink%5D) 2 [Wrath of God](https://web.archive.org/web/20070718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWrath%5D+%5Bof%5D+%5BGod%5D) 4 [Aven Riftwatcher](https://web.archive.org/web/20070718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAven%5D+%5BRiftwatcher%5D) 
-
-##### Blue (17)
-
-4 [Court Hussar](https://web.archive.org/web/20070718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCourt%5D+%5BHussar%5D) 4 [Riftwing Cloudskate](https://web.archive.org/web/20070718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRiftwing%5D+%5BCloudskate%5D) 3 [Venser, Shaper Savant](https://web.archive.org/web/20070718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVenser,%5D+%5BShaper%5D+%5BSavant%5D) 4 [Remand](https://web.archive.org/web/20070718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRemand%5D) 2 [Aeon Chronicler](https://web.archive.org/web/20070718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAeon%5D+%5BChronicler%5D) 
-
-##### Black (6)
-
-3 [Skeletal Vampire](https://web.archive.org/web/20070718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkeletal%5D+%5BVampire%5D) 3 [Extirpate](https://web.archive.org/web/20070718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BExtirpate%5D) 
-
-##### Multi colored (15)
-
-3 [Angel of Despair](https://web.archive.org/web/20070718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAngel%5D+%5Bof%5D+%5BDespair%5D) 4 [Grand Arbiter Augustin IV](https://web.archive.org/web/20070718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrand%5D+%5BArbiter%5D+%5BAugustin%5D+%5BIV%5D) 4 [Aethermage's Touch](https://web.archive.org/web/20070718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAethermage%5D+%5BTouch%5D) 4 [Dimir Cutpurse](https://web.archive.org/web/20070718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDimir%5D+%5BCutpurse%5D) 
-
-##### Colorless (27)
-
-1 [Urza's Factory](https://web.archive.org/web/20070718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUrza%5D+%5BFactory%5D) 2 [Dimir Aqueduct](https://web.archive.org/web/20070718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDimir%5D+%5BAqueduct%5D) 2 [Adarkar Wastes](https://web.archive.org/web/20070718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAdarkar%5D+%5BWastes%5D) 3 [Godless Shrine](https://web.archive.org/web/20070718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGodless%5D+%5BShrine%5D) 3 [Island](https://web.archive.org/web/20070718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 1 [Plains](https://web.archive.org/web/20070718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 1 [Swamp](https://web.archive.org/web/20070718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 4 [Watery Grave](https://web.archive.org/web/20070718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWatery%5D+%5BGrave%5D) 2 [Azorius Chancery](https://web.archive.org/web/20070718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAzorius%5D+%5BChancery%5D) 3 [Hallowed Fountain](https://web.archive.org/web/20070718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHallowed%5D+%5BFountain%5D) 1 [Nimbus Maze](https://web.archive.org/web/20070718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNimbus%5D+%5BMaze%5D) 4 [Azorius Signet](https://web.archive.org/web/20070718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAzorius%5D+%5BSignet%5D) 
-
-75 Cards 
-
-##### 1 (3)
-
-3 [Extirpate](https://web.archive.org/web/20070718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BExtirpate%5D) 
-
-##### 2 (12)
-
-4 [Remand](https://web.archive.org/web/20070718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRemand%5D) 4 [Azorius Signet](https://web.archive.org/web/20070718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAzorius%5D+%5BSignet%5D) 4 [Momentary Blink](https://web.archive.org/web/20070718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMomentary%5D+%5BBlink%5D) 
-
-##### 3 (12)
-
-4 [Court Hussar](https://web.archive.org/web/20070718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCourt%5D+%5BHussar%5D) 4 [Dimir Cutpurse](https://web.archive.org/web/20070718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDimir%5D+%5BCutpurse%5D) 4 [Aven Riftwatcher](https://web.archive.org/web/20070718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAven%5D+%5BRiftwatcher%5D) 
-
-##### 4 (13)
-
-4 [Grand Arbiter Augustin IV](https://web.archive.org/web/20070718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrand%5D+%5BArbiter%5D+%5BAugustin%5D+%5BIV%5D) 3 [Venser, Shaper Savant](https://web.archive.org/web/20070718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVenser,%5D+%5BShaper%5D+%5BSavant%5D) 4 [Aethermage's Touch](https://web.archive.org/web/20070718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAethermage%5D+%5BTouch%5D) 2 [Wrath of God](https://web.archive.org/web/20070718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWrath%5D+%5Bof%5D+%5BGod%5D) 
-
-##### 5 (6)
-
-4 [Riftwing Cloudskate](https://web.archive.org/web/20070718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRiftwing%5D+%5BCloudskate%5D) 2 [Aeon Chronicler](https://web.archive.org/web/20070718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAeon%5D+%5BChronicler%5D) 
-
-##### 6 (3)
-
-3 [Skeletal Vampire](https://web.archive.org/web/20070718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkeletal%5D+%5BVampire%5D) 
-
-##### 7 (3)
-
-3 [Angel of Despair](https://web.archive.org/web/20070718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAngel%5D+%5Bof%5D+%5BDespair%5D) 
-
-52 Cards 
-
-##### Common (21)
-
-3 [Island](https://web.archive.org/web/20070718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 1 [Plains](https://web.archive.org/web/20070718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 1 [Swamp](https://web.archive.org/web/20070718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 4 [Court Hussar](https://web.archive.org/web/20070718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCourt%5D+%5BHussar%5D) 4 [Remand](https://web.archive.org/web/20070718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRemand%5D) 4 [Momentary Blink](https://web.archive.org/web/20070718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMomentary%5D+%5BBlink%5D) 4 [Aven Riftwatcher](https://web.archive.org/web/20070718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAven%5D+%5BRiftwatcher%5D) 
-
-##### Uncommon (17)
-
-1 [Urza's Factory](https://web.archive.org/web/20070718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUrza%5D+%5BFactory%5D) 2 [Dimir Aqueduct](https://web.archive.org/web/20070718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDimir%5D+%5BAqueduct%5D) 2 [Azorius Chancery](https://web.archive.org/web/20070718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAzorius%5D+%5BChancery%5D) 4 [Riftwing Cloudskate](https://web.archive.org/web/20070718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRiftwing%5D+%5BCloudskate%5D) 4 [Azorius Signet](https://web.archive.org/web/20070718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAzorius%5D+%5BSignet%5D) 4 [Aethermage's Touch](https://web.archive.org/web/20070718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAethermage%5D+%5BTouch%5D) 
-
-##### Rare (37)
-
-2 [Adarkar Wastes](https://web.archive.org/web/20070718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAdarkar%5D+%5BWastes%5D) 3 [Godless Shrine](https://web.archive.org/web/20070718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGodless%5D+%5BShrine%5D) 4 [Watery Grave](https://web.archive.org/web/20070718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWatery%5D+%5BGrave%5D) 3 [Hallowed Fountain](https://web.archive.org/web/20070718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHallowed%5D+%5BFountain%5D) 1 [Nimbus Maze](https://web.archive.org/web/20070718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNimbus%5D+%5BMaze%5D) 3 [Angel of Despair](https://web.archive.org/web/20070718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAngel%5D+%5Bof%5D+%5BDespair%5D) 3 [Skeletal Vampire](https://web.archive.org/web/20070718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkeletal%5D+%5BVampire%5D) 4 [Grand Arbiter Augustin IV](https://web.archive.org/web/20070718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrand%5D+%5BArbiter%5D+%5BAugustin%5D+%5BIV%5D) 3 [Venser, Shaper Savant](https://web.archive.org/web/20070718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVenser,%5D+%5BShaper%5D+%5BSavant%5D) 4 [Dimir Cutpurse](https://web.archive.org/web/20070718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDimir%5D+%5BCutpurse%5D) 2 [Wrath of God](https://web.archive.org/web/20070718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWrath%5D+%5Bof%5D+%5BGod%5D) 2 [Aeon Chronicler](https://web.archive.org/web/20070718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAeon%5D+%5BChronicler%5D) 3 [Extirpate](https://web.archive.org/web/20070718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BExtirpate%5D) 
-
-75 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Urza%27s+Factory)
-
-[Deal Another Hand](https://web.archive.org/web/20070718000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Hallowed+Fountain)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Court+Hussar)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Adarkar+Wastes)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Azorius+Signet)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Remand)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Grand+Arbiter+Augustin+IV)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Grand+Arbiter+Augustin+IV)
-
-a:26:{i:0;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Urza's Factory";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";}i:1;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Dimir Aqueduct";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"2";}i:2;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Adarkar Wastes";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"2";}i:3;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Godless Shrine";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"3";}i:4;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Island";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"3";}i:5;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Plains";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";}i:6;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:5:"Swamp";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";}i:7;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Watery Grave";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";}i:8;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Azorius Chancery";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"2";}i:9;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Hallowed Fountain";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"3";}i:10;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Nimbus Maze";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";}i:11;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Angel of Despair";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";}i:12;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Skeletal Vampire";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";}i:13;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Court Hussar";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:14;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:25:"Grand Arbiter Augustin IV";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:15;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Riftwing Cloudskate";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:16;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:21:"Venser, Shaper Savant";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";}i:17;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Remand";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";}i:18;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Azorius Signet";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"4";}i:19;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Momentary Blink";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";}i:20;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Aethermage's Touch";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";}i:21;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Dimir Cutpurse";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";i:0;}i:22;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Wrath of God";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";i:0;}i:23;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Aeon Chronicler";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";i:0;}i:24;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Aven Riftwatcher";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";i:0;}i:25;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Extirpate";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";i:0;}} 
+<section class="archive-deck" data-deck id="shoktroopas_touch-blink">
+<h2>shoktroopa's Touch-Blink</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (21)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAngel%5D+%5Bof%5D+%5BDespair%5D">Angel of Despair</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkeletal%5D+%5BVampire%5D">Skeletal Vampire</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCourt%5D+%5BHussar%5D">Court Hussar</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrand%5D+%5BArbiter%5D+%5BAugustin%5D+%5BIV%5D">Grand Arbiter Augustin IV</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRiftwing%5D+%5BCloudskate%5D">Riftwing Cloudskate</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVenser,%5D+%5BShaper%5D+%5BSavant%5D">Venser, Shaper Savant</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (12)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRemand%5D">Remand</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMomentary%5D+%5BBlink%5D">Momentary Blink</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAethermage%5D+%5BTouch%5D">Aethermage's Touch</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAzorius%5D+%5BSignet%5D">Azorius Signet</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (23)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUrza%5D+%5BFactory%5D">Urza's Factory</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDimir%5D+%5BAqueduct%5D">Dimir Aqueduct</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAdarkar%5D+%5BWastes%5D">Adarkar Wastes</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGodless%5D+%5BShrine%5D">Godless Shrine</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D">Island</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D">Plains</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D">Swamp</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWatery%5D+%5BGrave%5D">Watery Grave</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAzorius%5D+%5BChancery%5D">Azorius Chancery</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHallowed%5D+%5BFountain%5D">Hallowed Fountain</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNimbus%5D+%5BMaze%5D">Nimbus Maze</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (15)</h3>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDimir%5D+%5BCutpurse%5D">Dimir Cutpurse</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWrath%5D+%5Bof%5D+%5BGod%5D">Wrath of God</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAeon%5D+%5BChronicler%5D">Aeon Chronicler</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAven%5D+%5BRiftwatcher%5D">Aven Riftwatcher</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BExtirpate%5D">Extirpate</a></li>
+</ul>
+</div>
+</div>
+</div>
+</section>
 
 I love the [Aethermage's Touch](https://web.archive.org/web/20070718000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aethermage%27s+Touch) plus [Momentary Blink](https://web.archive.org/web/20070718000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Momentary+Blink) synergies. You can start pretty sick things with an [Aethermage's Touch](https://web.archive.org/web/20070718000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aethermage%27s+Touch) at the end of your opponent's third turn (on the back of Signet acceleration). Imagine you hit an [Angel of Despair](https://web.archive.org/web/20070718000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Angel+of+Despair), nuking one of your opponent's permanents. Then you attack with the 5/5 flyer on your turn, and Blink it out after damage. Living the dream! You get to destroy another permanent and you the Angel will stick on the board, since when it comes back in play it is a "new" creature without the annoying [Aethermage's Touch](https://web.archive.org/web/20070718000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aethermage%27s+Touch) trigger.
 
@@ -334,121 +247,67 @@ According to shoktroopa, Dralnu du Louvre is arguably the worst matchup. [Persec
 
 The week before Regionals, I played a ton of Standard and made a NarcoBridge version that I liked. I wrote about my version and card choices [here](/en/articles/onlinetech/2007/06-06-preparing-for-regionals), and I think that the version I made back then is still very solid. The majority of the online versions run green discard enablers like [Llanowar Mentor](https://web.archive.org/web/20070718000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Llanowar+Mentor), but I still don't like those, because I want all of my discard enablers to draw cards, and thus, dredge. That speeds up the combo significantly. The blue enablers may not help in the mana department like [Llanowar Mentor](https://web.archive.org/web/20070718000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Llanowar+Mentor) does, and they can't create token creature fodder for [Dread Return](https://web.archive.org/web/20070718000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dread+Return) flashback, and they come down a turn later, but a card like [Thought Courier](https://web.archive.org/web/20070718000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thought+Courier) gives you one extra dredge each turn. Since that's what the deck is truly all about, it outweighs the downsides in my opinion. Hence, I felt no need to change that version and just loaded up the list to battle in some 8-mans. This is the deck, for reference:
 
-#### Frank Karsten's NarcoBridge
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (28)
-
-4 [Drowned Rusalka](https://web.archive.org/web/20070718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDrowned%5D+%5BRusalka%5D) 2 [Flame-Kin Zealot](https://web.archive.org/web/20070718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlame-Kin%5D+%5BZealot%5D) 4 [Golgari Grave-Troll](https://web.archive.org/web/20070718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGolgari%5D+%5BGrave-Troll%5D) 4 [Stinkweed Imp](https://web.archive.org/web/20070718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStinkweed%5D+%5BImp%5D) 4 [Thought Courier](https://web.archive.org/web/20070718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThought%5D+%5BCourier%5D) 2 [Bonded Fetch](https://web.archive.org/web/20070718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBonded%5D+%5BFetch%5D) 4 [Magus of the Bazaar](https://web.archive.org/web/20070718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMagus%5D+%5Bof%5D+%5Bthe%5D+%5BBazaar%5D) 4 [Narcomoeba](https://web.archive.org/web/20070718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNarcomoeba%5D) 
-
-##### Sorcery (6)
-
-2 [Life from the Loam](https://web.archive.org/web/20070718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLife%5D+%5Bfrom%5D+%5Bthe%5D+%5BLoam%5D) 4 [Dread Return](https://web.archive.org/web/20070718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDread%5D+%5BReturn%5D) 
-
-##### Enchantment (4)
-
-4 [Bridge from Below](https://web.archive.org/web/20070718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBridge%5D+%5Bfrom%5D+%5BBelow%5D) 
-
-##### Land (22)
-
-6 [Island](https://web.archive.org/web/20070718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 1 [Svogthos, the Restless Tomb](https://web.archive.org/web/20070718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSvogthos,%5D+%5Bthe%5D+%5BRestless%5D+%5BTomb%5D) 2 [Underground River](https://web.archive.org/web/20070718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUnderground%5D+%5BRiver%5D) 4 [Watery Grave](https://web.archive.org/web/20070718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWatery%5D+%5BGrave%5D) 4 [Breeding Pool](https://web.archive.org/web/20070718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBreeding%5D+%5BPool%5D) 3 [Gemstone Caverns](https://web.archive.org/web/20070718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGemstone%5D+%5BCaverns%5D) 2 [Horizon Canopy](https://web.archive.org/web/20070718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHorizon%5D+%5BCanopy%5D) 
-
-60 Cards 
-
-##### Sideboard (15)
-
-1 [Svogthos, the Restless Tomb](https://web.archive.org/web/20070718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSvogthos,%5D+%5Bthe%5D+%5BRestless%5D+%5BTomb%5D) 2 [Blazing Archon](https://web.archive.org/web/20070718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlazing%5D+%5BArchon%5D) 2 [Darkblast](https://web.archive.org/web/20070718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDarkblast%5D) 4 [Leyline of the Void](https://web.archive.org/web/20070718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLeyline%5D+%5Bof%5D+%5Bthe%5D+%5BVoid%5D) 2 [Shadow of Doubt](https://web.archive.org/web/20070718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShadow%5D+%5Bof%5D+%5BDoubt%5D) 4 [Krosan Grip](https://web.archive.org/web/20070718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKrosan%5D+%5BGrip%5D) 
-
-##### White (2)
-
-2 [Blazing Archon](https://web.archive.org/web/20070718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlazing%5D+%5BArchon%5D) 
-
-##### Blue (18)
-
-4 [Drowned Rusalka](https://web.archive.org/web/20070718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDrowned%5D+%5BRusalka%5D) 4 [Thought Courier](https://web.archive.org/web/20070718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThought%5D+%5BCourier%5D) 2 [Bonded Fetch](https://web.archive.org/web/20070718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBonded%5D+%5BFetch%5D) 4 [Magus of the Bazaar](https://web.archive.org/web/20070718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMagus%5D+%5Bof%5D+%5Bthe%5D+%5BBazaar%5D) 4 [Narcomoeba](https://web.archive.org/web/20070718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNarcomoeba%5D) 
-
-##### Black (18)
-
-4 [Stinkweed Imp](https://web.archive.org/web/20070718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStinkweed%5D+%5BImp%5D) 4 [Bridge from Below](https://web.archive.org/web/20070718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBridge%5D+%5Bfrom%5D+%5BBelow%5D) 4 [Dread Return](https://web.archive.org/web/20070718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDread%5D+%5BReturn%5D) 2 [Darkblast](https://web.archive.org/web/20070718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDarkblast%5D) 4 [Leyline of the Void](https://web.archive.org/web/20070718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLeyline%5D+%5Bof%5D+%5Bthe%5D+%5BVoid%5D) 
-
-##### Green (10)
-
-4 [Golgari Grave-Troll](https://web.archive.org/web/20070718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGolgari%5D+%5BGrave-Troll%5D) 2 [Life from the Loam](https://web.archive.org/web/20070718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLife%5D+%5Bfrom%5D+%5Bthe%5D+%5BLoam%5D) 4 [Krosan Grip](https://web.archive.org/web/20070718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKrosan%5D+%5BGrip%5D) 
-
-##### Multi colored (4)
-
-2 [Flame-Kin Zealot](https://web.archive.org/web/20070718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlame-Kin%5D+%5BZealot%5D) 2 [Shadow of Doubt](https://web.archive.org/web/20070718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShadow%5D+%5Bof%5D+%5BDoubt%5D) 
-
-##### Colorless (23)
-
-6 [Island](https://web.archive.org/web/20070718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 2 [Svogthos, the Restless Tomb](https://web.archive.org/web/20070718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSvogthos,%5D+%5Bthe%5D+%5BRestless%5D+%5BTomb%5D) 2 [Underground River](https://web.archive.org/web/20070718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUnderground%5D+%5BRiver%5D) 4 [Watery Grave](https://web.archive.org/web/20070718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWatery%5D+%5BGrave%5D) 4 [Breeding Pool](https://web.archive.org/web/20070718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBreeding%5D+%5BPool%5D) 3 [Gemstone Caverns](https://web.archive.org/web/20070718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGemstone%5D+%5BCaverns%5D) 2 [Horizon Canopy](https://web.archive.org/web/20070718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHorizon%5D+%5BCanopy%5D) 
-
-75 Cards 
-
-##### 1 (6)
-
-4 [Drowned Rusalka](https://web.archive.org/web/20070718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDrowned%5D+%5BRusalka%5D) 2 [Darkblast](https://web.archive.org/web/20070718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDarkblast%5D) 
-
-##### 2 (16)
-
-4 [Thought Courier](https://web.archive.org/web/20070718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThought%5D+%5BCourier%5D) 4 [Magus of the Bazaar](https://web.archive.org/web/20070718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMagus%5D+%5Bof%5D+%5Bthe%5D+%5BBazaar%5D) 4 [Narcomoeba](https://web.archive.org/web/20070718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNarcomoeba%5D) 2 [Life from the Loam](https://web.archive.org/web/20070718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLife%5D+%5Bfrom%5D+%5Bthe%5D+%5BLoam%5D) 2 [Shadow of Doubt](https://web.archive.org/web/20070718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShadow%5D+%5Bof%5D+%5BDoubt%5D) 
-
-##### 3 (14)
-
-4 [Stinkweed Imp](https://web.archive.org/web/20070718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStinkweed%5D+%5BImp%5D) 2 [Bonded Fetch](https://web.archive.org/web/20070718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBonded%5D+%5BFetch%5D) 4 [Bridge from Below](https://web.archive.org/web/20070718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBridge%5D+%5Bfrom%5D+%5BBelow%5D) 4 [Krosan Grip](https://web.archive.org/web/20070718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKrosan%5D+%5BGrip%5D) 
-
-##### 4 (10)
-
-2 [Flame-Kin Zealot](https://web.archive.org/web/20070718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlame-Kin%5D+%5BZealot%5D) 4 [Dread Return](https://web.archive.org/web/20070718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDread%5D+%5BReturn%5D) 4 [Leyline of the Void](https://web.archive.org/web/20070718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLeyline%5D+%5Bof%5D+%5Bthe%5D+%5BVoid%5D) 
-
-##### 5 (4)
-
-4 [Golgari Grave-Troll](https://web.archive.org/web/20070718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGolgari%5D+%5BGrave-Troll%5D) 
-
-##### 9 (2)
-
-2 [Blazing Archon](https://web.archive.org/web/20070718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlazing%5D+%5BArchon%5D) 
-
-52 Cards 
-
-##### Common (14)
-
-6 [Island](https://web.archive.org/web/20070718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 4 [Stinkweed Imp](https://web.archive.org/web/20070718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStinkweed%5D+%5BImp%5D) 4 [Leyline of the Void](https://web.archive.org/web/20070718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLeyline%5D+%5Bof%5D+%5Bthe%5D+%5BVoid%5D) 
-
-##### Uncommon (24)
-
-2 [Svogthos, the Restless Tomb](https://web.archive.org/web/20070718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSvogthos,%5D+%5Bthe%5D+%5BRestless%5D+%5BTomb%5D) 4 [Drowned Rusalka](https://web.archive.org/web/20070718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDrowned%5D+%5BRusalka%5D) 2 [Flame-Kin Zealot](https://web.archive.org/web/20070718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlame-Kin%5D+%5BZealot%5D) 4 [Thought Courier](https://web.archive.org/web/20070718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThought%5D+%5BCourier%5D) 2 [Bonded Fetch](https://web.archive.org/web/20070718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBonded%5D+%5BFetch%5D) 4 [Dread Return](https://web.archive.org/web/20070718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDread%5D+%5BReturn%5D) 2 [Darkblast](https://web.archive.org/web/20070718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDarkblast%5D) 4 [Krosan Grip](https://web.archive.org/web/20070718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKrosan%5D+%5BGrip%5D) 
-
-##### Rare (32)
-
-2 [Underground River](https://web.archive.org/web/20070718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUnderground%5D+%5BRiver%5D) 4 [Watery Grave](https://web.archive.org/web/20070718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWatery%5D+%5BGrave%5D) 4 [Breeding Pool](https://web.archive.org/web/20070718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBreeding%5D+%5BPool%5D) 4 [Golgari Grave-Troll](https://web.archive.org/web/20070718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGolgari%5D+%5BGrave-Troll%5D) 4 [Magus of the Bazaar](https://web.archive.org/web/20070718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMagus%5D+%5Bof%5D+%5Bthe%5D+%5BBazaar%5D) 4 [Narcomoeba](https://web.archive.org/web/20070718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNarcomoeba%5D) 2 [Life from the Loam](https://web.archive.org/web/20070718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLife%5D+%5Bfrom%5D+%5Bthe%5D+%5BLoam%5D) 4 [Bridge from Below](https://web.archive.org/web/20070718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBridge%5D+%5Bfrom%5D+%5BBelow%5D) 2 [Blazing Archon](https://web.archive.org/web/20070718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlazing%5D+%5BArchon%5D) 2 [Shadow of Doubt](https://web.archive.org/web/20070718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShadow%5D+%5Bof%5D+%5BDoubt%5D) 
-
-##### Mythic (5)
-
-3 [Gemstone Caverns](https://web.archive.org/web/20070718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGemstone%5D+%5BCaverns%5D) 2 [Horizon Canopy](https://web.archive.org/web/20070718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHorizon%5D+%5BCanopy%5D) 
-
-75 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-
-[Deal Another Hand](https://web.archive.org/web/20070718000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Bonded+Fetch)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Narcomoeba)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Underground+River)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Gemstone+Caverns)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Magus+of+the+Bazaar)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Bridge+from+Below)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Stinkweed+Imp)
-
-a:23:{i:0;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Island";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"6";}i:1;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:27:"Svogthos, the Restless Tomb";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";}i:2;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Underground River";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"2";}i:3;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Watery Grave";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";}i:4;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Breeding Pool";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";}i:5;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Gemstone Caverns";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"3";}i:6;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Horizon Canopy";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"2";}i:7;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Drowned Rusalka";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:8;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Flame-Kin Zealot";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";}i:9;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Golgari Grave-Troll";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:10;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Stinkweed Imp";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:11;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Thought Courier";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:12;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Bonded Fetch";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";}i:13;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Magus of the Bazaar";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:14;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Narcomoeba";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:15;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Life from the Loam";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"2";}i:16;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Bridge from Below";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"4";}i:17;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Dread Return";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";}i:18;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Blazing Archon";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";i:0;}i:19;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Darkblast";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";i:0;}i:20;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Leyline of the Void";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:11:"enchantment";s:10:"deck\_count";i:0;}i:21;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Shadow of Doubt";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";i:0;}i:22;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Krosan Grip";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";i:0;}} 
+<section class="archive-deck" data-deck id="frank_karstens_narcobridge">
+<h2>Frank Karsten's NarcoBridge</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (28)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDrowned%5D+%5BRusalka%5D">Drowned Rusalka</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlame-Kin%5D+%5BZealot%5D">Flame-Kin Zealot</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGolgari%5D+%5BGrave-Troll%5D">Golgari Grave-Troll</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStinkweed%5D+%5BImp%5D">Stinkweed Imp</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThought%5D+%5BCourier%5D">Thought Courier</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBonded%5D+%5BFetch%5D">Bonded Fetch</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMagus%5D+%5Bof%5D+%5Bthe%5D+%5BBazaar%5D">Magus of the Bazaar</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNarcomoeba%5D">Narcomoeba</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (6)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLife%5D+%5Bfrom%5D+%5Bthe%5D+%5BLoam%5D">Life from the Loam</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDread%5D+%5BReturn%5D">Dread Return</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBridge%5D+%5Bfrom%5D+%5BBelow%5D">Bridge from Below</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (22)</h4>
+<ul>
+<li data-quantity="6"><span class="archive-deck-quantity">6</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D">Island</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSvogthos,%5D+%5Bthe%5D+%5BRestless%5D+%5BTomb%5D">Svogthos, the Restless Tomb</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUnderground%5D+%5BRiver%5D">Underground River</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWatery%5D+%5BGrave%5D">Watery Grave</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBreeding%5D+%5BPool%5D">Breeding Pool</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGemstone%5D+%5BCaverns%5D">Gemstone Caverns</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHorizon%5D+%5BCanopy%5D">Horizon Canopy</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (15)</h3>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSvogthos,%5D+%5Bthe%5D+%5BRestless%5D+%5BTomb%5D">Svogthos, the Restless Tomb</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlazing%5D+%5BArchon%5D">Blazing Archon</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDarkblast%5D">Darkblast</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLeyline%5D+%5Bof%5D+%5Bthe%5D+%5BVoid%5D">Leyline of the Void</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShadow%5D+%5Bof%5D+%5BDoubt%5D">Shadow of Doubt</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKrosan%5D+%5BGrip%5D">Krosan Grip</a></li>
+</ul>
+</div>
+</div>
+</div>
+</section>
 
 I'll assume you are somewhat familiar with this archetype already. I played two 8-man tournaments, and lost in the finals of both. I lost one match to a red-green aggro deck, one game because he burned my discard enablers, and one game because his [Greater Gargadon](https://web.archive.org/web/20070718000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Greater+Gargadon)s prevented me from going for the combo aggressively, since he could sacrifice a creature to Gargadon at any time to remove all my Bridges. I had to change my game plan to go for a control long game with [Stinkweed Imp](https://web.archive.org/web/20070718000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stinkweed+Imp) and [Golgari Grave-Troll](https://web.archive.org/web/20070718000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Golgari+Grave-Troll) recursion, but he had just enough burn to take me down. I lost another match to Izzetron, one game due to a mulligan to four (you have to mulligan aggressively with the deck, but this can easily backfire) and one game because he had 2 [Tormod's Crypt](https://web.archive.org/web/20070718000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tormod%27s+Crypt)s backed up with other business spells. That was the only match where I faced graveyard hate, though. I don't know if my six matches are representative, but if merely one in six players has kept [Tormod's Crypt](https://web.archive.org/web/20070718000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tormod%27s+Crypt)s in their sideboard (did I always board in my [Krosan Grip](https://web.archive.org/web/20070718000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Krosan+Grip)s for naught?), then NarcoBridge should be a strong choice. The combo is consistent and powerful; it just has a major vulnerability in graveyard removal, and if no one has that anymore... well, you can fill in the blanks.
 
@@ -545,105 +404,58 @@ I think that the metagame is going to significantly change post *Tenth*. I don't
 
 And if I had to play a Standard tournament this weekend with *Tenth*, I would probably pick a fast aggro deck, since I'd expect many players to come up with untuned decks with funky synergies that you can smash quickly. Furthermore, the one-turn-faster [Dragonstorm](https://web.archive.org/web/20070718000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dragonstorm) combo and [Circle of Protection: Red](https://web.archive.org/web/20070718000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Circle+of+Protection%3A+Red) are not concerns anymore, which should favor the aggro decks. Moreover, [Incinerate](https://web.archive.org/web/20070718000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Incinerate) and [Mogg Fanatic](https://web.archive.org/web/20070718000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mogg+Fanatic) are nice additions. However, without [Savannah Lions](https://web.archive.org/web/20070718000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Savannah+Lions) and [Kird Ape](https://web.archive.org/web/20070718000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kird+Ape) I see less incentive to run green or white. So, I turn to the dark side and channel Satanic Sligh again. This is a very rough list, modeled after Steve Locke's winning deck from the Nebraska Regionals. 
 
-#### Satanic Sligh
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (19)
-
-4 [Dark Confidant](https://web.archive.org/web/20070718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDark%5D+%5BConfidant%5D) 3 [Giant Solifuge](https://web.archive.org/web/20070718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGiant%5D+%5BSolifuge%5D) 4 [Shadow Guildmage](https://web.archive.org/web/20070718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShadow%5D+%5BGuildmage%5D) 4 [Mogg Fanatic](https://web.archive.org/web/20070718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMogg%5D+%5BFanatic%5D) 4 [Withered Wretch](https://web.archive.org/web/20070718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWithered%5D+%5BWretch%5D) 
-
-##### Sorcery (4)
-
-4 [Rift Bolt](https://web.archive.org/web/20070718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRift%5D+%5BBolt%5D) 
-
-##### Instant (11)
-
-4 [Char](https://web.archive.org/web/20070718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChar%5D) 4 [Incinerate](https://web.archive.org/web/20070718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIncinerate%5D) 3 [Hit // Run](https://web.archive.org/web/20070718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHit%5D+%5B&%5D+%5BRun%5D) 
-
-##### Enchantment (4)
-
-4 [Seal of Fire](https://web.archive.org/web/20070718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeal%5D+%5Bof%5D+%5BFire%5D) 
-
-##### Land (22)
-
-1 [Urborg, Tomb of Yawgmoth](https://web.archive.org/web/20070718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUrborg,%5D+%5BTomb%5D+%5Bof%5D+%5BYawgmoth%5D) 6 [Mountain](https://web.archive.org/web/20070718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 3 [Swamp](https://web.archive.org/web/20070718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 4 [Sulfurous Springs](https://web.archive.org/web/20070718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSulfurous%5D+%5BSprings%5D) 4 [Blood Crypt](https://web.archive.org/web/20070718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlood%5D+%5BCrypt%5D) 2 [Graven Cairns](https://web.archive.org/web/20070718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGraven%5D+%5BCairns%5D) 2 [Rakdos Carnarium](https://web.archive.org/web/20070718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRakdos%5D+%5BCarnarium%5D) 
-
-60 Cards 
-
-##### Black (12)
-
-4 [Dark Confidant](https://web.archive.org/web/20070718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDark%5D+%5BConfidant%5D) 4 [Shadow Guildmage](https://web.archive.org/web/20070718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShadow%5D+%5BGuildmage%5D) 4 [Withered Wretch](https://web.archive.org/web/20070718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWithered%5D+%5BWretch%5D) 
-
-##### Red (20)
-
-4 [Mogg Fanatic](https://web.archive.org/web/20070718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMogg%5D+%5BFanatic%5D) 4 [Char](https://web.archive.org/web/20070718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChar%5D) 4 [Seal of Fire](https://web.archive.org/web/20070718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeal%5D+%5Bof%5D+%5BFire%5D) 4 [Incinerate](https://web.archive.org/web/20070718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIncinerate%5D) 4 [Rift Bolt](https://web.archive.org/web/20070718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRift%5D+%5BBolt%5D) 
-
-##### Multi colored (6)
-
-3 [Giant Solifuge](https://web.archive.org/web/20070718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGiant%5D+%5BSolifuge%5D) 3 [Hit // Run](https://web.archive.org/web/20070718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHit%5D+%5B&%5D+%5BRun%5D) 
-
-##### Colorless (22)
-
-1 [Urborg, Tomb of Yawgmoth](https://web.archive.org/web/20070718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUrborg,%5D+%5BTomb%5D+%5Bof%5D+%5BYawgmoth%5D) 6 [Mountain](https://web.archive.org/web/20070718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 3 [Swamp](https://web.archive.org/web/20070718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 4 [Sulfurous Springs](https://web.archive.org/web/20070718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSulfurous%5D+%5BSprings%5D) 4 [Blood Crypt](https://web.archive.org/web/20070718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlood%5D+%5BCrypt%5D) 2 [Graven Cairns](https://web.archive.org/web/20070718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGraven%5D+%5BCairns%5D) 2 [Rakdos Carnarium](https://web.archive.org/web/20070718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRakdos%5D+%5BCarnarium%5D) 
-
-60 Cards 
-
-##### 1 (12)
-
-4 [Shadow Guildmage](https://web.archive.org/web/20070718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShadow%5D+%5BGuildmage%5D) 4 [Mogg Fanatic](https://web.archive.org/web/20070718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMogg%5D+%5BFanatic%5D) 4 [Seal of Fire](https://web.archive.org/web/20070718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeal%5D+%5Bof%5D+%5BFire%5D) 
-
-##### 2 (12)
-
-4 [Dark Confidant](https://web.archive.org/web/20070718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDark%5D+%5BConfidant%5D) 4 [Withered Wretch](https://web.archive.org/web/20070718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWithered%5D+%5BWretch%5D) 4 [Incinerate](https://web.archive.org/web/20070718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIncinerate%5D) 
-
-##### 3 (11)
-
-4 [Char](https://web.archive.org/web/20070718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChar%5D) 3 [Hit // Run](https://web.archive.org/web/20070718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHit%5D+%5B&%5D+%5BRun%5D) 4 [Rift Bolt](https://web.archive.org/web/20070718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRift%5D+%5BBolt%5D) 
-
-##### 4 (3)
-
-3 [Giant Solifuge](https://web.archive.org/web/20070718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGiant%5D+%5BSolifuge%5D) 
-
-38 Cards 
-
-##### Common (29)
-
-6 [Mountain](https://web.archive.org/web/20070718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 3 [Swamp](https://web.archive.org/web/20070718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 4 [Shadow Guildmage](https://web.archive.org/web/20070718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShadow%5D+%5BGuildmage%5D) 4 [Mogg Fanatic](https://web.archive.org/web/20070718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMogg%5D+%5BFanatic%5D) 4 [Seal of Fire](https://web.archive.org/web/20070718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeal%5D+%5Bof%5D+%5BFire%5D) 4 [Incinerate](https://web.archive.org/web/20070718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIncinerate%5D) 4 [Rift Bolt](https://web.archive.org/web/20070718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRift%5D+%5BBolt%5D) 
-
-##### Uncommon (9)
-
-2 [Rakdos Carnarium](https://web.archive.org/web/20070718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRakdos%5D+%5BCarnarium%5D) 4 [Withered Wretch](https://web.archive.org/web/20070718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWithered%5D+%5BWretch%5D) 3 [Hit // Run](https://web.archive.org/web/20070718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHit%5D+%5B&%5D+%5BRun%5D) 
-
-##### Rare (14)
-
-1 [Urborg, Tomb of Yawgmoth](https://web.archive.org/web/20070718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUrborg,%5D+%5BTomb%5D+%5Bof%5D+%5BYawgmoth%5D) 4 [Sulfurous Springs](https://web.archive.org/web/20070718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSulfurous%5D+%5BSprings%5D) 4 [Blood Crypt](https://web.archive.org/web/20070718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlood%5D+%5BCrypt%5D) 2 [Graven Cairns](https://web.archive.org/web/20070718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGraven%5D+%5BCairns%5D) 3 [Giant Solifuge](https://web.archive.org/web/20070718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGiant%5D+%5BSolifuge%5D) 
-
-##### Mythic (8)
-
-4 [Dark Confidant](https://web.archive.org/web/20070718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDark%5D+%5BConfidant%5D) 4 [Char](https://web.archive.org/web/20070718000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChar%5D) 
-
-60 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Urborg%2C+Tomb+of+Yawgmoth)
-
-[Deal Another Hand](https://web.archive.org/web/20070718000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Blood+Crypt)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Incinerate)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Sulfurous+Springs)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Shadow+Guildmage)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Graven+Cairns)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Char)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-
-a:17:{i:0;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:24:"Urborg, Tomb of Yawgmoth";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";}i:1;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Mountain";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"6";}i:2;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:5:"Swamp";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"3";}i:3;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Sulfurous Springs";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";}i:4;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Blood Crypt";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";}i:5;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Graven Cairns";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"2";}i:6;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Rakdos Carnarium";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"2";}i:7;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Dark Confidant";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:8;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Giant Solifuge";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";}i:9;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Shadow Guildmage";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:10;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Mogg Fanatic";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:11;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Withered Wretch";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:12;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:4:"Char";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";}i:13;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Seal of Fire";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"4";}i:14;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Incinerate";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";}i:15;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Hit // Run";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"3";}i:16;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Rift Bolt";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";}} 
+<section class="archive-deck" data-deck id="satanic_sligh">
+<h2>Satanic Sligh</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (19)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDark%5D+%5BConfidant%5D">Dark Confidant</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGiant%5D+%5BSolifuge%5D">Giant Solifuge</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShadow%5D+%5BGuildmage%5D">Shadow Guildmage</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMogg%5D+%5BFanatic%5D">Mogg Fanatic</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWithered%5D+%5BWretch%5D">Withered Wretch</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRift%5D+%5BBolt%5D">Rift Bolt</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (11)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChar%5D">Char</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIncinerate%5D">Incinerate</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHit%5D+%5B&amp;%5D+%5BRun%5D">Hit // Run</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeal%5D+%5Bof%5D+%5BFire%5D">Seal of Fire</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (22)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUrborg,%5D+%5BTomb%5D+%5Bof%5D+%5BYawgmoth%5D">Urborg, Tomb of Yawgmoth</a></li>
+<li data-quantity="6"><span class="archive-deck-quantity">6</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D">Mountain</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D">Swamp</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSulfurous%5D+%5BSprings%5D">Sulfurous Springs</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlood%5D+%5BCrypt%5D">Blood Crypt</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGraven%5D+%5BCairns%5D">Graven Cairns</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRakdos%5D+%5BCarnarium%5D">Rakdos Carnarium</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 You have all the good red burn elements, complemented with the still awesome [Dark Confidant](https://web.archive.org/web/20070718000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dark+Confidant). [Withered Wretch](https://web.archive.org/web/20070718000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Withered+Wretch) might become neat in the expected metagame full of NarcoBridge, Tarmogoyf, and Assault/Loam decks. I think that a black/red deck like this could become quite potent in the months to come. I wouldn't be surprised if this something like this would become the staple aggro deck of the format.
 

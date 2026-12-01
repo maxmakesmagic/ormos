@@ -82,104 +82,61 @@ Here is the process:
 
 The next question is what to do with this mana. Having [Temur Sabertooth](https://web.archive.org/web/20150213000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Temur+Sabertooth), you should have a couple of choices how to kill your opponent. You have unlimited resources with [Eidolon of Blossoms](https://web.archive.org/web/20150213000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Eidolon+of+Blossoms) and [Primordial Hydra](https://web.archive.org/web/20150213000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Primordial+Hydra); infinite pump plus trample with [Nylea, God of the Hunt](https://web.archive.org/web/20150213000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nylea%2C+God+of+the+Hunt); infinite Hornet tokens with [Hornet Queen](https://web.archive.org/web/20150213000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hornet+Queen); and/or the ability to wipe your opponent's board with Polukranos's monstrosity. Your choice.
 
-#### Mark Toepfner's Temur Ascendancy
-
-##### 
-
- ![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (34)
-
-2 [Arbor Colossus](https://web.archive.org/web/20150213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArbor%5D+%5BColossus%5D) 4 [Elvish Mystic](https://web.archive.org/web/20150213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElvish%5D+%5BMystic%5D) 4 [Genesis Hydra](https://web.archive.org/web/20150213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGenesis%5D+%5BHydra%5D) 1 [Hornet Queen](https://web.archive.org/web/20150213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHornet%5D+%5BQueen%5D) 2 [Sylvan Caryatid](https://web.archive.org/web/20150213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSylvan%5D+%5BCaryatid%5D) 4 [Temur Sabertooth](https://web.archive.org/web/20150213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTemur%5D+%5BSabertooth%5D) 4 [Voyaging Satyr](https://web.archive.org/web/20150213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVoyaging%5D+%5BSatyr%5D) 2 [Boon Satyr](https://web.archive.org/web/20150213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBoon%5D+%5BSatyr%5D) 4 [Courser of Kruphix](https://web.archive.org/web/20150213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCourser%5D+%5Bof%5D+%5BKruphix%5D) 4 [Eidolon of Blossoms](https://web.archive.org/web/20150213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEidolon%5D+%5Bof%5D+%5BBlossoms%5D) 2 [Polukranos, World Eater](https://web.archive.org/web/20150213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPolukranos,%5D+%5BWorld%5D+%5BEater%5D) 1 [Nylea, God of the Hunt](https://web.archive.org/web/20150213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNylea,%5D+%5BGod%5D+%5Bof%5D+%5Bthe%5D+%5BHunt%5D) 
-
-##### Enchantment (3)
-
-3 [Temur Ascendancy](https://web.archive.org/web/20150213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTemur%5D+%5BAscendancy%5D) 
-
-##### Land (23)
-
-6 [Forest](https://web.archive.org/web/20150213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 1 [Mountain](https://web.archive.org/web/20150213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 4 [Frontier Bivouac](https://web.archive.org/web/20150213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFrontier%5D+%5BBivouac%5D) 4 [Wooded Foothills](https://web.archive.org/web/20150213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWooded%5D+%5BFoothills%5D) 4 [Yavimaya Coast](https://web.archive.org/web/20150213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BYavimaya%5D+%5BCoast%5D) 4 [Nykthos, Shrine to Nyx](https://web.archive.org/web/20150213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNykthos,%5D+%5BShrine%5D+%5Bto%5D+%5BNyx%5D) 
-
-60 Cards 
-
-##### Sideboard (15)
-
-1 [Hornet Queen](https://web.archive.org/web/20150213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHornet%5D+%5BQueen%5D) 3 [Hornet Nest](https://web.archive.org/web/20150213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHornet%5D+%5BNest%5D) 4 [Nylea's Disciple](https://web.archive.org/web/20150213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNylea%5D+%5BDisciple%5D) 2 [Reclamation Sage](https://web.archive.org/web/20150213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReclamation%5D+%5BSage%5D) 1 [Whisperwood Elemental](https://web.archive.org/web/20150213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWhisperwood%5D+%5BElemental%5D) 3 [Ranger's Guile](https://web.archive.org/web/20150213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRanger%5D+%5BGuile%5D) 1 [Ugin, the Spirit Dragon](https://web.archive.org/web/20150213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUgin,%5D+%5Bthe%5D+%5BSpirit%5D+%5BDragon%5D) 
-
-##### Green (48)
-
-2 [Arbor Colossus](https://web.archive.org/web/20150213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArbor%5D+%5BColossus%5D) 4 [Elvish Mystic](https://web.archive.org/web/20150213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElvish%5D+%5BMystic%5D) 4 [Genesis Hydra](https://web.archive.org/web/20150213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGenesis%5D+%5BHydra%5D) 2 [Hornet Queen](https://web.archive.org/web/20150213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHornet%5D+%5BQueen%5D) 2 [Sylvan Caryatid](https://web.archive.org/web/20150213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSylvan%5D+%5BCaryatid%5D) 4 [Temur Sabertooth](https://web.archive.org/web/20150213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTemur%5D+%5BSabertooth%5D) 4 [Voyaging Satyr](https://web.archive.org/web/20150213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVoyaging%5D+%5BSatyr%5D) 2 [Boon Satyr](https://web.archive.org/web/20150213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBoon%5D+%5BSatyr%5D) 4 [Courser of Kruphix](https://web.archive.org/web/20150213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCourser%5D+%5Bof%5D+%5BKruphix%5D) 4 [Eidolon of Blossoms](https://web.archive.org/web/20150213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEidolon%5D+%5Bof%5D+%5BBlossoms%5D) 2 [Polukranos, World Eater](https://web.archive.org/web/20150213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPolukranos,%5D+%5BWorld%5D+%5BEater%5D) 1 [Nylea, God of the Hunt](https://web.archive.org/web/20150213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNylea,%5D+%5BGod%5D+%5Bof%5D+%5Bthe%5D+%5BHunt%5D) 3 [Hornet Nest](https://web.archive.org/web/20150213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHornet%5D+%5BNest%5D) 4 [Nylea's Disciple](https://web.archive.org/web/20150213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNylea%5D+%5BDisciple%5D) 2 [Reclamation Sage](https://web.archive.org/web/20150213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReclamation%5D+%5BSage%5D) 1 [Whisperwood Elemental](https://web.archive.org/web/20150213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWhisperwood%5D+%5BElemental%5D) 3 [Ranger's Guile](https://web.archive.org/web/20150213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRanger%5D+%5BGuile%5D) 
-
-##### Multi colored (3)
-
-3 [Temur Ascendancy](https://web.archive.org/web/20150213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTemur%5D+%5BAscendancy%5D) 
-
-##### Colorless (24)
-
-6 [Forest](https://web.archive.org/web/20150213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 1 [Mountain](https://web.archive.org/web/20150213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 4 [Frontier Bivouac](https://web.archive.org/web/20150213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFrontier%5D+%5BBivouac%5D) 4 [Wooded Foothills](https://web.archive.org/web/20150213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWooded%5D+%5BFoothills%5D) 4 [Yavimaya Coast](https://web.archive.org/web/20150213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BYavimaya%5D+%5BCoast%5D) 4 [Nykthos, Shrine to Nyx](https://web.archive.org/web/20150213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNykthos,%5D+%5BShrine%5D+%5Bto%5D+%5BNyx%5D) 1 [Ugin, the Spirit Dragon](https://web.archive.org/web/20150213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUgin,%5D+%5Bthe%5D+%5BSpirit%5D+%5BDragon%5D) 
-
-75 Cards 
-
-##### 1 (7)
-
-4 [Elvish Mystic](https://web.archive.org/web/20150213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElvish%5D+%5BMystic%5D) 3 [Ranger's Guile](https://web.archive.org/web/20150213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRanger%5D+%5BGuile%5D) 
-
-##### 2 (10)
-
-4 [Genesis Hydra](https://web.archive.org/web/20150213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGenesis%5D+%5BHydra%5D) 2 [Sylvan Caryatid](https://web.archive.org/web/20150213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSylvan%5D+%5BCaryatid%5D) 4 [Voyaging Satyr](https://web.archive.org/web/20150213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVoyaging%5D+%5BSatyr%5D) 
-
-##### 3 (14)
-
-2 [Boon Satyr](https://web.archive.org/web/20150213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBoon%5D+%5BSatyr%5D) 4 [Courser of Kruphix](https://web.archive.org/web/20150213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCourser%5D+%5Bof%5D+%5BKruphix%5D) 3 [Temur Ascendancy](https://web.archive.org/web/20150213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTemur%5D+%5BAscendancy%5D) 3 [Hornet Nest](https://web.archive.org/web/20150213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHornet%5D+%5BNest%5D) 2 [Reclamation Sage](https://web.archive.org/web/20150213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReclamation%5D+%5BSage%5D) 
-
-##### 4 (15)
-
-4 [Temur Sabertooth](https://web.archive.org/web/20150213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTemur%5D+%5BSabertooth%5D) 4 [Eidolon of Blossoms](https://web.archive.org/web/20150213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEidolon%5D+%5Bof%5D+%5BBlossoms%5D) 2 [Polukranos, World Eater](https://web.archive.org/web/20150213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPolukranos,%5D+%5BWorld%5D+%5BEater%5D) 1 [Nylea, God of the Hunt](https://web.archive.org/web/20150213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNylea,%5D+%5BGod%5D+%5Bof%5D+%5Bthe%5D+%5BHunt%5D) 4 [Nylea's Disciple](https://web.archive.org/web/20150213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNylea%5D+%5BDisciple%5D) 
-
-##### 5 (3)
-
-2 [Arbor Colossus](https://web.archive.org/web/20150213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArbor%5D+%5BColossus%5D) 1 [Whisperwood Elemental](https://web.archive.org/web/20150213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWhisperwood%5D+%5BElemental%5D) 
-
-##### 7 (2)
-
-2 [Hornet Queen](https://web.archive.org/web/20150213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHornet%5D+%5BQueen%5D) 
-
-##### 8 (1)
-
-1 [Ugin, the Spirit Dragon](https://web.archive.org/web/20150213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUgin,%5D+%5Bthe%5D+%5BSpirit%5D+%5BDragon%5D) 
-
-52 Cards 
-
-##### Common (22)
-
-6 [Forest](https://web.archive.org/web/20150213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 1 [Mountain](https://web.archive.org/web/20150213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 4 [Elvish Mystic](https://web.archive.org/web/20150213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElvish%5D+%5BMystic%5D) 4 [Voyaging Satyr](https://web.archive.org/web/20150213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVoyaging%5D+%5BSatyr%5D) 4 [Nylea's Disciple](https://web.archive.org/web/20150213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNylea%5D+%5BDisciple%5D) 3 [Ranger's Guile](https://web.archive.org/web/20150213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRanger%5D+%5BGuile%5D) 
-
-##### Uncommon (10)
-
-4 [Frontier Bivouac](https://web.archive.org/web/20150213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFrontier%5D+%5BBivouac%5D) 4 [Temur Sabertooth](https://web.archive.org/web/20150213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTemur%5D+%5BSabertooth%5D) 2 [Reclamation Sage](https://web.archive.org/web/20150213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReclamation%5D+%5BSage%5D) 
-
-##### Rare (38)
-
-4 [Wooded Foothills](https://web.archive.org/web/20150213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWooded%5D+%5BFoothills%5D) 4 [Yavimaya Coast](https://web.archive.org/web/20150213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BYavimaya%5D+%5BCoast%5D) 4 [Nykthos, Shrine to Nyx](https://web.archive.org/web/20150213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNykthos,%5D+%5BShrine%5D+%5Bto%5D+%5BNyx%5D) 2 [Arbor Colossus](https://web.archive.org/web/20150213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArbor%5D+%5BColossus%5D) 4 [Genesis Hydra](https://web.archive.org/web/20150213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGenesis%5D+%5BHydra%5D) 2 [Hornet Queen](https://web.archive.org/web/20150213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHornet%5D+%5BQueen%5D) 2 [Sylvan Caryatid](https://web.archive.org/web/20150213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSylvan%5D+%5BCaryatid%5D) 2 [Boon Satyr](https://web.archive.org/web/20150213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBoon%5D+%5BSatyr%5D) 4 [Courser of Kruphix](https://web.archive.org/web/20150213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCourser%5D+%5Bof%5D+%5BKruphix%5D) 4 [Eidolon of Blossoms](https://web.archive.org/web/20150213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEidolon%5D+%5Bof%5D+%5BBlossoms%5D) 3 [Temur Ascendancy](https://web.archive.org/web/20150213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTemur%5D+%5BAscendancy%5D) 3 [Hornet Nest](https://web.archive.org/web/20150213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHornet%5D+%5BNest%5D) 
-
-##### Mythic (5)
-
-2 [Polukranos, World Eater](https://web.archive.org/web/20150213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPolukranos,%5D+%5BWorld%5D+%5BEater%5D) 1 [Nylea, God of the Hunt](https://web.archive.org/web/20150213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNylea,%5D+%5BGod%5D+%5Bof%5D+%5Bthe%5D+%5BHunt%5D) 1 [Whisperwood Elemental](https://web.archive.org/web/20150213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWhisperwood%5D+%5BElemental%5D) 1 [Ugin, the Spirit Dragon](https://web.archive.org/web/20150213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUgin,%5D+%5Bthe%5D+%5BSpirit%5D+%5BDragon%5D) 
-
-75 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-
-[Deal Another Hand](https://web.archive.org/web/20150213000000/http://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Frontier+Bivouac)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Genesis+Hydra)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Arbor+Colossus)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Eidolon+of+Blossoms)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Temur+Ascendancy)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Temur+Sabertooth)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Genesis+Hydra)
+<section class="archive-deck" data-deck id="mark_toepfners_temur_ascendancy">
+<h2>Mark Toepfner's Temur Ascendancy</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (34)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArbor%5D+%5BColossus%5D">Arbor Colossus</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElvish%5D+%5BMystic%5D">Elvish Mystic</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGenesis%5D+%5BHydra%5D">Genesis Hydra</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHornet%5D+%5BQueen%5D">Hornet Queen</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSylvan%5D+%5BCaryatid%5D">Sylvan Caryatid</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTemur%5D+%5BSabertooth%5D">Temur Sabertooth</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVoyaging%5D+%5BSatyr%5D">Voyaging Satyr</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBoon%5D+%5BSatyr%5D">Boon Satyr</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCourser%5D+%5Bof%5D+%5BKruphix%5D">Courser of Kruphix</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEidolon%5D+%5Bof%5D+%5BBlossoms%5D">Eidolon of Blossoms</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPolukranos,%5D+%5BWorld%5D+%5BEater%5D">Polukranos, World Eater</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNylea,%5D+%5BGod%5D+%5Bof%5D+%5Bthe%5D+%5BHunt%5D">Nylea, God of the Hunt</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (3)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTemur%5D+%5BAscendancy%5D">Temur Ascendancy</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (23)</h4>
+<ul>
+<li data-quantity="6"><span class="archive-deck-quantity">6</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D">Forest</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D">Mountain</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFrontier%5D+%5BBivouac%5D">Frontier Bivouac</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWooded%5D+%5BFoothills%5D">Wooded Foothills</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BYavimaya%5D+%5BCoast%5D">Yavimaya Coast</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNykthos,%5D+%5BShrine%5D+%5Bto%5D+%5BNyx%5D">Nykthos, Shrine to Nyx</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (15)</h3>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHornet%5D+%5BQueen%5D">Hornet Queen</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHornet%5D+%5BNest%5D">Hornet Nest</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNylea%5D+%5BDisciple%5D">Nylea's Disciple</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReclamation%5D+%5BSage%5D">Reclamation Sage</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWhisperwood%5D+%5BElemental%5D">Whisperwood Elemental</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRanger%5D+%5BGuile%5D">Ranger's Guile</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUgin,%5D+%5Bthe%5D+%5BSpirit%5D+%5BDragon%5D">Ugin, the Spirit Dragon</a></li>
+</ul>
+</div>
+</div>
+</div>
+</section>

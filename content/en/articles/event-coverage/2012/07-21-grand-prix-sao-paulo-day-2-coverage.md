@@ -308,97 +308,63 @@ From there the pickings were fairly slim, especially for creatures. [Guardians o
 
 Here's the deck he put together.
 
-#### Juliano Souza
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (10)
-
-1 [War Falcon](https://web.archive.org/web/20120721000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWar%5D+%5BFalcon%5D) 1 [Chronomaton](https://web.archive.org/web/20120721000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChronomaton%5D) 2 [Aven Squire](https://web.archive.org/web/20120721000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAven%5D+%5BSquire%5D) 1 [Fog Bank](https://web.archive.org/web/20120721000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFog%5D+%5BBank%5D) 1 [Crusader of Odric](https://web.archive.org/web/20120721000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrusader%5D+%5Bof%5D+%5BOdric%5D) 1 [Guardians of Akrasa](https://web.archive.org/web/20120721000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGuardians%5D+%5Bof%5D+%5BAkrasa%5D) 1 [Scroll Thief](https://web.archive.org/web/20120721000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScroll%5D+%5BThief%5D) 1 [Watercourser](https://web.archive.org/web/20120721000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWatercourser%5D) 1 [Rhox Faithmender](https://web.archive.org/web/20120721000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRhox%5D+%5BFaithmender%5D) 
-
-##### Sorcery (5)
-
-2 [Divination](https://web.archive.org/web/20120721000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDivination%5D) 2 [Captain's Call](https://web.archive.org/web/20120721000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCaptain%5D+%5BCall%5D) 1 [Talrand's Invocation](https://web.archive.org/web/20120721000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTalrand%5D+%5BInvocation%5D) 
-
-##### Instant (4)
-
-2 [Unsummon](https://web.archive.org/web/20120721000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUnsummon%5D) 1 [Show of Valor](https://web.archive.org/web/20120721000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShow%5D+%5Bof%5D+%5BValor%5D) 1 [Safe Passage](https://web.archive.org/web/20120721000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSafe%5D+%5BPassage%5D) 
-
-##### Enchantment (4)
-
-1 [Oblivion Ring](https://web.archive.org/web/20120721000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOblivion%5D+%5BRing%5D) 1 [Encrust](https://web.archive.org/web/20120721000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEncrust%5D) 1 [Angelic Benediction](https://web.archive.org/web/20120721000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAngelic%5D+%5BBenediction%5D) 1 [Tricks of the Trade](https://web.archive.org/web/20120721000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTricks%5D+%5Bof%5D+%5Bthe%5D+%5BTrade%5D) 
-
-##### Land (17)
-
-1 [Evolving Wilds](https://web.archive.org/web/20120721000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEvolving%5D+%5BWilds%5D) 8 [Plains](https://web.archive.org/web/20120721000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 8 [Island](https://web.archive.org/web/20120721000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 
-
-40 Cards 
-
-##### White (12)
-
-1 [War Falcon](https://web.archive.org/web/20120721000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWar%5D+%5BFalcon%5D) 2 [Aven Squire](https://web.archive.org/web/20120721000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAven%5D+%5BSquire%5D) 1 [Crusader of Odric](https://web.archive.org/web/20120721000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrusader%5D+%5Bof%5D+%5BOdric%5D) 1 [Guardians of Akrasa](https://web.archive.org/web/20120721000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGuardians%5D+%5Bof%5D+%5BAkrasa%5D) 1 [Rhox Faithmender](https://web.archive.org/web/20120721000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRhox%5D+%5BFaithmender%5D) 1 [Show of Valor](https://web.archive.org/web/20120721000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShow%5D+%5Bof%5D+%5BValor%5D) 1 [Safe Passage](https://web.archive.org/web/20120721000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSafe%5D+%5BPassage%5D) 1 [Oblivion Ring](https://web.archive.org/web/20120721000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOblivion%5D+%5BRing%5D) 2 [Captain's Call](https://web.archive.org/web/20120721000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCaptain%5D+%5BCall%5D) 1 [Angelic Benediction](https://web.archive.org/web/20120721000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAngelic%5D+%5BBenediction%5D) 
-
-##### Blue (10)
-
-1 [Fog Bank](https://web.archive.org/web/20120721000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFog%5D+%5BBank%5D) 1 [Scroll Thief](https://web.archive.org/web/20120721000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScroll%5D+%5BThief%5D) 1 [Watercourser](https://web.archive.org/web/20120721000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWatercourser%5D) 2 [Unsummon](https://web.archive.org/web/20120721000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUnsummon%5D) 2 [Divination](https://web.archive.org/web/20120721000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDivination%5D) 1 [Encrust](https://web.archive.org/web/20120721000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEncrust%5D) 1 [Talrand's Invocation](https://web.archive.org/web/20120721000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTalrand%5D+%5BInvocation%5D) 1 [Tricks of the Trade](https://web.archive.org/web/20120721000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTricks%5D+%5Bof%5D+%5Bthe%5D+%5BTrade%5D) 
-
-##### Colorless (18)
-
-1 [Evolving Wilds](https://web.archive.org/web/20120721000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEvolving%5D+%5BWilds%5D) 8 [Plains](https://web.archive.org/web/20120721000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 8 [Island](https://web.archive.org/web/20120721000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 1 [Chronomaton](https://web.archive.org/web/20120721000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChronomaton%5D) 
-
-40 Cards 
-
-##### 1 (4)
-
-1 [War Falcon](https://web.archive.org/web/20120721000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWar%5D+%5BFalcon%5D) 1 [Chronomaton](https://web.archive.org/web/20120721000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChronomaton%5D) 2 [Unsummon](https://web.archive.org/web/20120721000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUnsummon%5D) 
-
-##### 2 (4)
-
-2 [Aven Squire](https://web.archive.org/web/20120721000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAven%5D+%5BSquire%5D) 1 [Fog Bank](https://web.archive.org/web/20120721000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFog%5D+%5BBank%5D) 1 [Show of Valor](https://web.archive.org/web/20120721000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShow%5D+%5Bof%5D+%5BValor%5D) 
-
-##### 3 (9)
-
-1 [Crusader of Odric](https://web.archive.org/web/20120721000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrusader%5D+%5Bof%5D+%5BOdric%5D) 1 [Guardians of Akrasa](https://web.archive.org/web/20120721000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGuardians%5D+%5Bof%5D+%5BAkrasa%5D) 1 [Scroll Thief](https://web.archive.org/web/20120721000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScroll%5D+%5BThief%5D) 1 [Watercourser](https://web.archive.org/web/20120721000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWatercourser%5D) 1 [Safe Passage](https://web.archive.org/web/20120721000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSafe%5D+%5BPassage%5D) 1 [Oblivion Ring](https://web.archive.org/web/20120721000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOblivion%5D+%5BRing%5D) 2 [Divination](https://web.archive.org/web/20120721000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDivination%5D) 1 [Encrust](https://web.archive.org/web/20120721000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEncrust%5D) 
-
-##### 4 (6)
-
-1 [Rhox Faithmender](https://web.archive.org/web/20120721000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRhox%5D+%5BFaithmender%5D) 2 [Captain's Call](https://web.archive.org/web/20120721000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCaptain%5D+%5BCall%5D) 1 [Talrand's Invocation](https://web.archive.org/web/20120721000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTalrand%5D+%5BInvocation%5D) 1 [Angelic Benediction](https://web.archive.org/web/20120721000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAngelic%5D+%5BBenediction%5D) 1 [Tricks of the Trade](https://web.archive.org/web/20120721000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTricks%5D+%5Bof%5D+%5Bthe%5D+%5BTrade%5D) 
-
-23 Cards 
-
-##### Common (33)
-
-1 [Evolving Wilds](https://web.archive.org/web/20120721000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEvolving%5D+%5BWilds%5D) 8 [Plains](https://web.archive.org/web/20120721000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 8 [Island](https://web.archive.org/web/20120721000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 1 [War Falcon](https://web.archive.org/web/20120721000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWar%5D+%5BFalcon%5D) 2 [Aven Squire](https://web.archive.org/web/20120721000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAven%5D+%5BSquire%5D) 1 [Guardians of Akrasa](https://web.archive.org/web/20120721000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGuardians%5D+%5Bof%5D+%5BAkrasa%5D) 1 [Scroll Thief](https://web.archive.org/web/20120721000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScroll%5D+%5BThief%5D) 1 [Watercourser](https://web.archive.org/web/20120721000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWatercourser%5D) 2 [Unsummon](https://web.archive.org/web/20120721000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUnsummon%5D) 1 [Show of Valor](https://web.archive.org/web/20120721000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShow%5D+%5Bof%5D+%5BValor%5D) 1 [Safe Passage](https://web.archive.org/web/20120721000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSafe%5D+%5BPassage%5D) 2 [Divination](https://web.archive.org/web/20120721000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDivination%5D) 1 [Encrust](https://web.archive.org/web/20120721000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEncrust%5D) 2 [Captain's Call](https://web.archive.org/web/20120721000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCaptain%5D+%5BCall%5D) 1 [Tricks of the Trade](https://web.archive.org/web/20120721000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTricks%5D+%5Bof%5D+%5Bthe%5D+%5BTrade%5D) 
-
-##### Uncommon (6)
-
-1 [Chronomaton](https://web.archive.org/web/20120721000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChronomaton%5D) 1 [Fog Bank](https://web.archive.org/web/20120721000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFog%5D+%5BBank%5D) 1 [Crusader of Odric](https://web.archive.org/web/20120721000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrusader%5D+%5Bof%5D+%5BOdric%5D) 1 [Oblivion Ring](https://web.archive.org/web/20120721000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOblivion%5D+%5BRing%5D) 1 [Talrand's Invocation](https://web.archive.org/web/20120721000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTalrand%5D+%5BInvocation%5D) 1 [Angelic Benediction](https://web.archive.org/web/20120721000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAngelic%5D+%5BBenediction%5D) 
-
-##### Rare (1)
-
-1 [Rhox Faithmender](https://web.archive.org/web/20120721000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRhox%5D+%5BFaithmender%5D) 
-
-40 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Evolving+Wilds)
-
-[Deal Another Hand](https://web.archive.org/web/20120721000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Scroll+Thief)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Talrand%27s+Invocation)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Evolving+Wilds)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Plains)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Tricks+of+the+Trade)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Plains)
-
-a:22:{i:0;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Evolving Wilds";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";}i:1;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Plains";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"8";}i:2;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Island";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"8";}i:3;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"War Falcon";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:4;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Chronomaton";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:5;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Aven Squire";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";}i:6;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Fog Bank";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:7;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Crusader of Odric";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:8;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Guardians of Akrasa";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:9;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Scroll Thief";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:10;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Watercourser";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:11;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Rhox Faithmender";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:12;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Unsummon";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"2";}i:13;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Show of Valor";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";}i:14;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Safe Passage";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";}i:15;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Oblivion Ring";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"1";}i:16;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Divination";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"2";}i:17;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:7:"Encrust";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"1";}i:18;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Captain's Call";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"2";}i:19;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Talrand's Invocation";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";}i:20;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Angelic Benediction";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"1";}i:21;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Tricks of the Trade";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"1";}} 
+<section class="archive-deck" data-deck id="juliano_souza">
+<h2>Juliano Souza</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (40)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (10)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWar%5D+%5BFalcon%5D">War Falcon</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChronomaton%5D">Chronomaton</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAven%5D+%5BSquire%5D">Aven Squire</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFog%5D+%5BBank%5D">Fog Bank</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrusader%5D+%5Bof%5D+%5BOdric%5D">Crusader of Odric</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGuardians%5D+%5Bof%5D+%5BAkrasa%5D">Guardians of Akrasa</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScroll%5D+%5BThief%5D">Scroll Thief</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWatercourser%5D">Watercourser</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRhox%5D+%5BFaithmender%5D">Rhox Faithmender</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (5)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDivination%5D">Divination</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCaptain%5D+%5BCall%5D">Captain's Call</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTalrand%5D+%5BInvocation%5D">Talrand's Invocation</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (4)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUnsummon%5D">Unsummon</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShow%5D+%5Bof%5D+%5BValor%5D">Show of Valor</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSafe%5D+%5BPassage%5D">Safe Passage</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (4)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOblivion%5D+%5BRing%5D">Oblivion Ring</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEncrust%5D">Encrust</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAngelic%5D+%5BBenediction%5D">Angelic Benediction</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTricks%5D+%5Bof%5D+%5Bthe%5D+%5BTrade%5D">Tricks of the Trade</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (17)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEvolving%5D+%5BWilds%5D">Evolving Wilds</a></li>
+<li data-quantity="8"><span class="archive-deck-quantity">8</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D">Plains</a></li>
+<li data-quantity="8"><span class="archive-deck-quantity">8</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D">Island</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 I asked him about [Tricks of the Trade](https://web.archive.org/web/20120721000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tricks+of+the+Trade) after he had assembled the list, as most players tend to shy away from enchantments that open them up to two for ones, but he pointed to several combos the card opened him up to. One hit with [Scroll Thief](https://web.archive.org/web/20120721000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scroll+Thief), for example, and the Tricks paid for themselves, and putting it on a [Rhox Faithmender](https://web.archive.org/web/20120721000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rhox+Faithmender) could make racing impossible for his opponent.
 

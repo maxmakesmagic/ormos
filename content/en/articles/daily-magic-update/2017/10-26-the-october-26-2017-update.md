@@ -122,106 +122,68 @@ This 5-0 list from *Magic Online* player Stenberg1 has some obvious similarities
 
 For one, the combination of [Night Market Lookout](https://web.archive.org/web/20171026000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Night+Market+Lookout) and [Aethersphere Harvester](https://web.archive.org/web/20171026000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aethersphere+Harvester) seems like a great way to keep your life total stable even as you go all-in on your aggressive plan. [Vance's Blasting Cannons](https://web.archive.org/web/20171026000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vance%27s+Blasting+Cannons) in the sideboard is another interesting inclusion, and a great way to stay heckbent (having one or fewer cards in hand) for [Dread Wanderer](https://web.archive.org/web/20171026000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dread+Wanderer) without running out of resources. Overall, the deck looks like a great combination of proactive and reactive, and I'll be interested to see if this is the beginning of a black-red resurgence.
 
-#### Stenberg1's Black-Red Aggro
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (26)
-
-4 [Dread Wanderer](https://web.archive.org/web/20171026000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDread%5D+%5BWanderer%5D) 4 [Glint-Sleeve Siphoner](https://web.archive.org/web/20171026000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGlint-Sleeve%5D+%5BSiphoner%5D) 3 [Hazoret the Fervent](https://web.archive.org/web/20171026000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHazoret%5D+%5Bthe%5D+%5BFervent%5D) 4 [Night Market Lookout](https://web.archive.org/web/20171026000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNight%5D+%5BMarket%5D+%5BLookout%5D) 4 [Scrapheap Scrounger](https://web.archive.org/web/20171026000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScrapheap%5D+%5BScrounger%5D) 4 [Vicious Conquistador](https://web.archive.org/web/20171026000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVicious%5D+%5BConquistador%5D) 3 [Yahenni, Undying Partisan](https://web.archive.org/web/20171026000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BYahenni,%5D+%5BUndying%5D+%5BPartisan%5D) 
-
-##### Sorcery (1)
-
-1 [Bontu's Last Reckoning](https://web.archive.org/web/20171026000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBontu%5D+%5BLast%5D+%5BReckoning%5D) 
-
-##### Instant (8)
-
-4 [Fatal Push](https://web.archive.org/web/20171026000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFatal%5D+%5BPush%5D) 4 [Lightning Strike](https://web.archive.org/web/20171026000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLightning%5D+%5BStrike%5D) 
-
-##### Artifact (2)
-
-2 [Aethersphere Harvester](https://web.archive.org/web/20171026000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAethersphere%5D+%5BHarvester%5D) 
-
-##### Land (23)
-
-4 [Aether Hub](https://web.archive.org/web/20171026000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAether%5D+%5BHub%5D) 2 [Canyon Slough](https://web.archive.org/web/20171026000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCanyon%5D+%5BSlough%5D) 4 [Dragonskull Summit](https://web.archive.org/web/20171026000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDragonskull%5D+%5BSummit%5D) 1 [Mountain](https://web.archive.org/web/20171026000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 12 [Swamp](https://web.archive.org/web/20171026000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 
-
-60 Cards 
-
-##### Sideboard (15)
-
-1 [Bontu's Last Reckoning](https://web.archive.org/web/20171026000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBontu%5D+%5BLast%5D+%5BReckoning%5D) 2 [Doomfall](https://web.archive.org/web/20171026000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDoomfall%5D) 4 [Duress](https://web.archive.org/web/20171026000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDuress%5D) 4 [Gifted Aetherborn](https://web.archive.org/web/20171026000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGifted%5D+%5BAetherborn%5D) 2 [Unlicensed Disintegration](https://web.archive.org/web/20171026000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUnlicensed%5D+%5BDisintegration%5D) 1 [Vance's Blasting Cannons](https://web.archive.org/web/20171026000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVance%5D+%5BBlasting%5D+%5BCannons%5D) 1 [Vraska's Contempt](https://web.archive.org/web/20171026000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVraska%5D+%5BContempt%5D) 
-
-##### Black (36)
-
-4 [Dread Wanderer](https://web.archive.org/web/20171026000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDread%5D+%5BWanderer%5D) 4 [Glint-Sleeve Siphoner](https://web.archive.org/web/20171026000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGlint-Sleeve%5D+%5BSiphoner%5D) 4 [Night Market Lookout](https://web.archive.org/web/20171026000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNight%5D+%5BMarket%5D+%5BLookout%5D) 4 [Vicious Conquistador](https://web.archive.org/web/20171026000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVicious%5D+%5BConquistador%5D) 3 [Yahenni, Undying Partisan](https://web.archive.org/web/20171026000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BYahenni,%5D+%5BUndying%5D+%5BPartisan%5D) 2 [Bontu's Last Reckoning](https://web.archive.org/web/20171026000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBontu%5D+%5BLast%5D+%5BReckoning%5D) 4 [Fatal Push](https://web.archive.org/web/20171026000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFatal%5D+%5BPush%5D) 2 [Doomfall](https://web.archive.org/web/20171026000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDoomfall%5D) 4 [Duress](https://web.archive.org/web/20171026000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDuress%5D) 4 [Gifted Aetherborn](https://web.archive.org/web/20171026000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGifted%5D+%5BAetherborn%5D) 1 [Vraska's Contempt](https://web.archive.org/web/20171026000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVraska%5D+%5BContempt%5D) 
-
-##### Red (8)
-
-3 [Hazoret the Fervent](https://web.archive.org/web/20171026000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHazoret%5D+%5Bthe%5D+%5BFervent%5D) 4 [Lightning Strike](https://web.archive.org/web/20171026000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLightning%5D+%5BStrike%5D) 1 [Vance's Blasting Cannons](https://web.archive.org/web/20171026000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVance%5D+%5BBlasting%5D+%5BCannons%5D) 
-
-##### Multi colored (2)
-
-2 [Unlicensed Disintegration](https://web.archive.org/web/20171026000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUnlicensed%5D+%5BDisintegration%5D) 
-
-##### Colorless (29)
-
-4 [Scrapheap Scrounger](https://web.archive.org/web/20171026000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScrapheap%5D+%5BScrounger%5D) 2 [Aethersphere Harvester](https://web.archive.org/web/20171026000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAethersphere%5D+%5BHarvester%5D) 4 [Aether Hub](https://web.archive.org/web/20171026000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAether%5D+%5BHub%5D) 2 [Canyon Slough](https://web.archive.org/web/20171026000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCanyon%5D+%5BSlough%5D) 4 [Dragonskull Summit](https://web.archive.org/web/20171026000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDragonskull%5D+%5BSummit%5D) 1 [Mountain](https://web.archive.org/web/20171026000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 12 [Swamp](https://web.archive.org/web/20171026000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 
-
-75 Cards 
-
-##### 1 (20)
-
-4 [Dread Wanderer](https://web.archive.org/web/20171026000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDread%5D+%5BWanderer%5D) 4 [Night Market Lookout](https://web.archive.org/web/20171026000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNight%5D+%5BMarket%5D+%5BLookout%5D) 4 [Vicious Conquistador](https://web.archive.org/web/20171026000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVicious%5D+%5BConquistador%5D) 4 [Fatal Push](https://web.archive.org/web/20171026000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFatal%5D+%5BPush%5D) 4 [Duress](https://web.archive.org/web/20171026000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDuress%5D) 
-
-##### 2 (16)
-
-4 [Glint-Sleeve Siphoner](https://web.archive.org/web/20171026000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGlint-Sleeve%5D+%5BSiphoner%5D) 4 [Scrapheap Scrounger](https://web.archive.org/web/20171026000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScrapheap%5D+%5BScrounger%5D) 4 [Lightning Strike](https://web.archive.org/web/20171026000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLightning%5D+%5BStrike%5D) 4 [Gifted Aetherborn](https://web.archive.org/web/20171026000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGifted%5D+%5BAetherborn%5D) 
-
-##### 3 (11)
-
-3 [Yahenni, Undying Partisan](https://web.archive.org/web/20171026000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BYahenni,%5D+%5BUndying%5D+%5BPartisan%5D) 2 [Bontu's Last Reckoning](https://web.archive.org/web/20171026000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBontu%5D+%5BLast%5D+%5BReckoning%5D) 2 [Aethersphere Harvester](https://web.archive.org/web/20171026000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAethersphere%5D+%5BHarvester%5D) 2 [Doomfall](https://web.archive.org/web/20171026000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDoomfall%5D) 2 [Unlicensed Disintegration](https://web.archive.org/web/20171026000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUnlicensed%5D+%5BDisintegration%5D) 
-
-##### 4 (5)
-
-3 [Hazoret the Fervent](https://web.archive.org/web/20171026000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHazoret%5D+%5Bthe%5D+%5BFervent%5D) 1 [Vance's Blasting Cannons](https://web.archive.org/web/20171026000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVance%5D+%5BBlasting%5D+%5BCannons%5D) 1 [Vraska's Contempt](https://web.archive.org/web/20171026000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVraska%5D+%5BContempt%5D) 
-
-52 Cards 
-
-##### Common (25)
-
-4 [Night Market Lookout](https://web.archive.org/web/20171026000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNight%5D+%5BMarket%5D+%5BLookout%5D) 4 [Lightning Strike](https://web.archive.org/web/20171026000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLightning%5D+%5BStrike%5D) 1 [Mountain](https://web.archive.org/web/20171026000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 12 [Swamp](https://web.archive.org/web/20171026000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 4 [Duress](https://web.archive.org/web/20171026000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDuress%5D) 
-
-##### Uncommon (20)
-
-4 [Vicious Conquistador](https://web.archive.org/web/20171026000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVicious%5D+%5BConquistador%5D) 4 [Fatal Push](https://web.archive.org/web/20171026000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFatal%5D+%5BPush%5D) 4 [Aether Hub](https://web.archive.org/web/20171026000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAether%5D+%5BHub%5D) 2 [Doomfall](https://web.archive.org/web/20171026000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDoomfall%5D) 4 [Gifted Aetherborn](https://web.archive.org/web/20171026000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGifted%5D+%5BAetherborn%5D) 2 [Unlicensed Disintegration](https://web.archive.org/web/20171026000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUnlicensed%5D+%5BDisintegration%5D) 
-
-##### Rare (27)
-
-4 [Dread Wanderer](https://web.archive.org/web/20171026000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDread%5D+%5BWanderer%5D) 4 [Glint-Sleeve Siphoner](https://web.archive.org/web/20171026000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGlint-Sleeve%5D+%5BSiphoner%5D) 4 [Scrapheap Scrounger](https://web.archive.org/web/20171026000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScrapheap%5D+%5BScrounger%5D) 3 [Yahenni, Undying Partisan](https://web.archive.org/web/20171026000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BYahenni,%5D+%5BUndying%5D+%5BPartisan%5D) 2 [Bontu's Last Reckoning](https://web.archive.org/web/20171026000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBontu%5D+%5BLast%5D+%5BReckoning%5D) 2 [Aethersphere Harvester](https://web.archive.org/web/20171026000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAethersphere%5D+%5BHarvester%5D) 2 [Canyon Slough](https://web.archive.org/web/20171026000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCanyon%5D+%5BSlough%5D) 4 [Dragonskull Summit](https://web.archive.org/web/20171026000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDragonskull%5D+%5BSummit%5D) 1 [Vance's Blasting Cannons](https://web.archive.org/web/20171026000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVance%5D+%5BBlasting%5D+%5BCannons%5D) 1 [Vraska's Contempt](https://web.archive.org/web/20171026000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVraska%5D+%5BContempt%5D) 
-
-##### Mythic (3)
-
-3 [Hazoret the Fervent](https://web.archive.org/web/20171026000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHazoret%5D+%5Bthe%5D+%5BFervent%5D) 
-
-75 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Dread+Wanderer)
-
-[Deal Another Hand](https://web.archive.org/web/20171026000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Aethersphere+Harvester)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Night+Market+Lookout)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Dragonskull+Summit)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Glint-Sleeve+Siphoner)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Vicious+Conquistador)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Yahenni%2C+Undying+Partisan)
-
-a:22:{i:0;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Dread Wanderer";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:1;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:21:"Glint-Sleeve Siphoner";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:2;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Hazoret the Fervent";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";}i:3;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Night Market Lookout";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:4;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Scrapheap Scrounger";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:5;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Vicious Conquistador";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:6;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:25:"Yahenni, Undying Partisan";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";}i:7;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:22:"Bontu's Last Reckoning";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";}i:8;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Fatal Push";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";}i:9;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Lightning Strike";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";}i:10;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:22:"Aethersphere Harvester";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"2";}i:11;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Aether Hub";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";}i:12;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Canyon Slough";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"2";}i:13;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Dragonskull Summit";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";}i:14;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Mountain";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";}i:15;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:5:"Swamp";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"12";}i:16;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Doomfall";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";i:0;}i:17;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Duress";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";i:0;}i:18;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Gifted Aetherborn";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";i:0;}i:19;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:25:"Unlicensed Disintegration";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";i:0;}i:20;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:24:"Vance's Blasting Cannons";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:11:"enchantment";s:10:"deck\_count";i:0;}i:21;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Vraska's Contempt";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";i:0;}}
+<section class="archive-deck" data-deck id="stenbergs_black-red_aggro">
+<h2>Stenberg1's Black-Red Aggro</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (26)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDread%5D+%5BWanderer%5D">Dread Wanderer</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGlint-Sleeve%5D+%5BSiphoner%5D">Glint-Sleeve Siphoner</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHazoret%5D+%5Bthe%5D+%5BFervent%5D">Hazoret the Fervent</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNight%5D+%5BMarket%5D+%5BLookout%5D">Night Market Lookout</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScrapheap%5D+%5BScrounger%5D">Scrapheap Scrounger</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVicious%5D+%5BConquistador%5D">Vicious Conquistador</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BYahenni,%5D+%5BUndying%5D+%5BPartisan%5D">Yahenni, Undying Partisan</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (1)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBontu%5D+%5BLast%5D+%5BReckoning%5D">Bontu's Last Reckoning</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (8)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFatal%5D+%5BPush%5D">Fatal Push</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLightning%5D+%5BStrike%5D">Lightning Strike</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (2)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAethersphere%5D+%5BHarvester%5D">Aethersphere Harvester</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (23)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAether%5D+%5BHub%5D">Aether Hub</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCanyon%5D+%5BSlough%5D">Canyon Slough</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDragonskull%5D+%5BSummit%5D">Dragonskull Summit</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D">Mountain</a></li>
+<li data-quantity="12"><span class="archive-deck-quantity">12</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D">Swamp</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (15)</h3>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBontu%5D+%5BLast%5D+%5BReckoning%5D">Bontu's Last Reckoning</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDoomfall%5D">Doomfall</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDuress%5D">Duress</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGifted%5D+%5BAetherborn%5D">Gifted Aetherborn</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUnlicensed%5D+%5BDisintegration%5D">Unlicensed Disintegration</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVance%5D+%5BBlasting%5D+%5BCannons%5D">Vance's Blasting Cannons</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVraska%5D+%5BContempt%5D">Vraska's Contempt</a></li>
+</ul>
+</div>
+</div>
+</div>
+</section>

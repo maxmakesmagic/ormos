@@ -305,7 +305,47 @@ You heard me right. Thrumming Stone. That's why he is a Hall of Famer, people �
 
 “The engine is Sensei's Divining Top and Thrumming Stone. The combo…well that is not really in the deck yet. I will find something to do with it sooner or later and I am open to any ideas. Once you get a Thrumming Stone down and keep casting Sensei's Divining Top until you find another. Then you cast your second Top and put your first Top on top of the deck, drawing a card. Then the ripple puts the one on top of your deck back into play. Very rapidly you find all four Tops and for every mana you can convert you draw three cards. Effectively you can run through your deck really quickly. Currently I am using Heartbeat of Spring and Early Harvest so I can have enough mana to run through the deck. I think the kill mechanism – Reminisce and Electrolyze – is the weakness. Plus, it needs a couple more lands.”
 
-<table class="deck">&#10;<tbody><tr>&#10;<td></td>&#10;<td></td>&#10;<td></td>&#10;</tr>&#10;<tr>&#10;<td></td>&#10;<td>&#10;<table class="deckcontent">&#10;<tbody><tr>&#10;<td>&#10;<div>Alan Comer -- How to Keep a Thrumming Stone Busy </div>&#10;<div>Post-Coldsnap Standard </div>&#10;</td>&#10;<td><a href="https://web.archive.org/web/20090604030412/https://www.wizards.com/magic/samplehand.asp?x=mtgcom/daily/bd238&amp;decknum=1"><img alt="View a sample hand of this deck" src="https://i.ormos.uk/89/ee/89eebd5ce5d06d74c9ba059ac0595ba3e248212a27cb4e6d0fedc5dfc936cb40.gif"></a></td>&#10;</tr>&#10;<tr>&#10;<td colspan="2">&#10;<table>&#10;<tbody><tr>&#10;<td colspan="3">&#10;<p>Main Deck</p>&#10;<p>61 cards&#10;                          </p>&#10;</td>&#10;</tr>&#10;<tr>&#10;<td>11 &#10;                            <a>Forest</a><br>6 &#10;                            <a>Island</a><br>1 &#10;                            <a>Mountain</a><br><hr>18 lands</td>&#10;<td>4 &#10;                            <a>Birds of Paradise</a><br>4 &#10;                            <a>Carven Caryatid</a><br>4 &#10;                            <a>Coiling Oracle</a><br>4 &#10;                            <a>Sakura-Tribe Elder</a><br><hr>16 creatures</td>&#10;<td>1 &#10;                            <a>Counterbalance</a><br>4 &#10;                            <a>Early Harvest</a><br>4 &#10;                            <a>Electrolyze</a><br>4 &#10;                            <a>Heartbeat of Spring</a><br>2 &#10;                            <a>Reminisce</a><br>4 &#10;                            <a>Sensei's Divining Top</a><br>4 &#10;                            <a>Telling Time</a><br>4 &#10;                            <a>Thrumming Stone</a><br><hr>27 other spells</td>&#10;</tr>&#10;</tbody></table>&#10;</td>&#10;</tr>&#10;</tbody></table>&#10;</td>&#10;<td></td>&#10;</tr>&#10;<tr>&#10;<td></td>&#10;<td></td>&#10;<td></td>&#10;</tr>&#10;</tbody></table>
+<section class="archive-deck" data-deck>
+<h2>Alan Comer -- How to Keep a Thrumming Stone Busy</h2>
+<p class="archive-deck-subtitle">Post-Coldsnap Standard</p>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (61)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>18 lands</h4>
+<ul>
+<li data-quantity="11"><span class="archive-deck-quantity">11</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Forest">Forest</a></li>
+<li data-quantity="6"><span class="archive-deck-quantity">6</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Island">Island</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Mountain">Mountain</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>16 creatures</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Birds+of+Paradise">Birds of Paradise</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Carven+Caryatid">Carven Caryatid</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Coiling+Oracle">Coiling Oracle</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Sakura-Tribe+Elder">Sakura-Tribe Elder</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>27 other spells</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Counterbalance">Counterbalance</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Early+Harvest">Early Harvest</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Electrolyze">Electrolyze</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Heartbeat+of+Spring">Heartbeat of Spring</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Reminisce">Reminisce</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Sensei%27s+Divining+Top">Sensei's Divining Top</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Telling+Time">Telling Time</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Thrumming+Stone">Thrumming Stone</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
   
 

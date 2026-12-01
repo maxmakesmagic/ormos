@@ -124,127 +124,63 @@ To reduce the deck's reliance on Soulflayer, I added [Cairn Wanderer](https://we
 
 ![](http://gatherer.wizards.com/Handlers/Image.ashx?multiverseid=87995&type=card)![](http://gatherer.wizards.com/Handlers/Image.ashx?multiverseid=140171&type=card)
 
-#### Words are Key
-
-##### 
-
-[![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)](https://web.archive.org/web/20141229000000/http://magic.wizards.com/en/decklist/deck-list-195d35507ded9fb460fc32ac8b8f248a?n=Words%20are%20Key)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (26)
-
-4 [Soulflayer](https://web.archive.org/web/20141229000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Soulflayer]) 4 [Cairn Wanderer](https://web.archive.org/web/20141229000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Cairn]+[Wanderer]) 1 [Akroma, Angel of Wrath](https://web.archive.org/web/20141229000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Akroma,]+[Angel]+[of]+[Wrath]) 1 [Dragon Tyrant](https://web.archive.org/web/20141229000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dragon]+[Tyrant]) 1 [Drogskol Reaver](https://web.archive.org/web/20141229000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Drogskol]+[Reaver]) 1 [Wurmcoil Engine](https://web.archive.org/web/20141229000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Wurmcoil]+[Engine]) 4 [Mwonvuli Beast Tracker](https://web.archive.org/web/20141229000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mwonvuli]+[Beast]+[Tracker]) 4 [Millikin](https://web.archive.org/web/20141229000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Millikin]) 4 [Deranged Assistant](https://web.archive.org/web/20141229000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Deranged]+[Assistant]) 1 [Sagu Mauler](https://web.archive.org/web/20141229000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sagu]+[Mauler]) 1 [Avacyn, Angel of Hope](https://web.archive.org/web/20141229000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Avacyn,]+[Angel]+[of]+[Hope]) 
-
-##### Sorcery (4)
-
-4 [Buried Alive](https://web.archive.org/web/20141229000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Buried]+[Alive]) 
-
-##### Instant (4)
-
-4 [Congregation at Dawn](https://web.archive.org/web/20141229000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Congregation]+[at]+[Dawn]) 
-
-##### Artifact (2)
-
-2 [Sphere of Resistance](https://web.archive.org/web/20141229000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sphere]+[of]+[Resistance]) 
-
-##### Land (24)
-
-3 [Sandsteppe Citadel](https://web.archive.org/web/20141229000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sandsteppe]+[Citadel]) 3 [Overgrown Tomb](https://web.archive.org/web/20141229000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Overgrown]+[Tomb]) 3 [Temple Garden](https://web.archive.org/web/20141229000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Temple]+[Garden]) 4 [Windswept Heath](https://web.archive.org/web/20141229000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Windswept]+[Heath]) 4 [Verdant Catacombs](https://web.archive.org/web/20141229000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Verdant]+[Catacombs]) 2 [Plains](https://web.archive.org/web/20141229000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Plains]) 2 [Swamp](https://web.archive.org/web/20141229000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Swamp]) 3 [Forest](https://web.archive.org/web/20141229000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Forest]) 
-
-60 Cards 
-
-##### White (2)
-
-1 [Akroma, Angel of Wrath](https://web.archive.org/web/20141229000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Akroma,]+[Angel]+[of]+[Wrath]) 1 [Avacyn, Angel of Hope](https://web.archive.org/web/20141229000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Avacyn,]+[Angel]+[of]+[Hope]) 
-
-##### Blue (4)
-
-4 [Deranged Assistant](https://web.archive.org/web/20141229000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Deranged]+[Assistant]) 
-
-##### Black (12)
-
-4 [Soulflayer](https://web.archive.org/web/20141229000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Soulflayer]) 4 [Cairn Wanderer](https://web.archive.org/web/20141229000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Cairn]+[Wanderer]) 4 [Buried Alive](https://web.archive.org/web/20141229000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Buried]+[Alive]) 
-
-##### Red (1)
-
-1 [Dragon Tyrant](https://web.archive.org/web/20141229000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dragon]+[Tyrant]) 
-
-##### Green (4)
-
-4 [Mwonvuli Beast Tracker](https://web.archive.org/web/20141229000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mwonvuli]+[Beast]+[Tracker]) 
-
-##### Multi colored (6)
-
-1 [Drogskol Reaver](https://web.archive.org/web/20141229000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Drogskol]+[Reaver]) 1 [Sagu Mauler](https://web.archive.org/web/20141229000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sagu]+[Mauler]) 4 [Congregation at Dawn](https://web.archive.org/web/20141229000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Congregation]+[at]+[Dawn]) 
-
-##### Colorless (31)
-
-1 [Wurmcoil Engine](https://web.archive.org/web/20141229000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Wurmcoil]+[Engine]) 4 [Millikin](https://web.archive.org/web/20141229000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Millikin]) 3 [Sandsteppe Citadel](https://web.archive.org/web/20141229000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sandsteppe]+[Citadel]) 2 [Sphere of Resistance](https://web.archive.org/web/20141229000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sphere]+[of]+[Resistance]) 3 [Overgrown Tomb](https://web.archive.org/web/20141229000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Overgrown]+[Tomb]) 3 [Temple Garden](https://web.archive.org/web/20141229000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Temple]+[Garden]) 4 [Windswept Heath](https://web.archive.org/web/20141229000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Windswept]+[Heath]) 4 [Verdant Catacombs](https://web.archive.org/web/20141229000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Verdant]+[Catacombs]) 2 [Plains](https://web.archive.org/web/20141229000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Plains]) 2 [Swamp](https://web.archive.org/web/20141229000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Swamp]) 3 [Forest](https://web.archive.org/web/20141229000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Forest]) 
-
-60 Cards 
-
-##### 2 (10)
-
-4 [Millikin](https://web.archive.org/web/20141229000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Millikin]) 4 [Deranged Assistant](https://web.archive.org/web/20141229000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Deranged]+[Assistant]) 2 [Sphere of Resistance](https://web.archive.org/web/20141229000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sphere]+[of]+[Resistance]) 
-
-##### 3 (12)
-
-4 [Buried Alive](https://web.archive.org/web/20141229000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Buried]+[Alive]) 4 [Mwonvuli Beast Tracker](https://web.archive.org/web/20141229000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mwonvuli]+[Beast]+[Tracker]) 4 [Congregation at Dawn](https://web.archive.org/web/20141229000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Congregation]+[at]+[Dawn]) 
-
-##### 5 (4)
-
-4 [Cairn Wanderer](https://web.archive.org/web/20141229000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Cairn]+[Wanderer]) 
-
-##### 6 (6)
-
-4 [Soulflayer](https://web.archive.org/web/20141229000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Soulflayer]) 1 [Wurmcoil Engine](https://web.archive.org/web/20141229000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Wurmcoil]+[Engine]) 1 [Sagu Mauler](https://web.archive.org/web/20141229000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sagu]+[Mauler]) 
-
-##### 7 (1)
-
-1 [Drogskol Reaver](https://web.archive.org/web/20141229000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Drogskol]+[Reaver]) 
-
-##### 8 (2)
-
-1 [Akroma, Angel of Wrath](https://web.archive.org/web/20141229000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Akroma,]+[Angel]+[of]+[Wrath]) 1 [Avacyn, Angel of Hope](https://web.archive.org/web/20141229000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Avacyn,]+[Angel]+[of]+[Hope]) 
-
-##### 10 (1)
-
-1 [Dragon Tyrant](https://web.archive.org/web/20141229000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dragon]+[Tyrant]) 
-
-36 Cards 
-
-##### Common (12)
-
-1 [Akroma, Angel of Wrath](https://web.archive.org/web/20141229000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Akroma,]+[Angel]+[of]+[Wrath]) 4 [Deranged Assistant](https://web.archive.org/web/20141229000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Deranged]+[Assistant]) 2 [Plains](https://web.archive.org/web/20141229000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Plains]) 2 [Swamp](https://web.archive.org/web/20141229000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Swamp]) 3 [Forest](https://web.archive.org/web/20141229000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Forest]) 
-
-##### Uncommon (19)
-
-4 [Buried Alive](https://web.archive.org/web/20141229000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Buried]+[Alive]) 4 [Mwonvuli Beast Tracker](https://web.archive.org/web/20141229000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mwonvuli]+[Beast]+[Tracker]) 4 [Millikin](https://web.archive.org/web/20141229000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Millikin]) 4 [Congregation at Dawn](https://web.archive.org/web/20141229000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Congregation]+[at]+[Dawn]) 3 [Sandsteppe Citadel](https://web.archive.org/web/20141229000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sandsteppe]+[Citadel]) 
-
-##### Rare (26)
-
-4 [Soulflayer](https://web.archive.org/web/20141229000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Soulflayer]) 4 [Cairn Wanderer](https://web.archive.org/web/20141229000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Cairn]+[Wanderer]) 1 [Dragon Tyrant](https://web.archive.org/web/20141229000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dragon]+[Tyrant]) 1 [Sagu Mauler](https://web.archive.org/web/20141229000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sagu]+[Mauler]) 2 [Sphere of Resistance](https://web.archive.org/web/20141229000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sphere]+[of]+[Resistance]) 3 [Overgrown Tomb](https://web.archive.org/web/20141229000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Overgrown]+[Tomb]) 3 [Temple Garden](https://web.archive.org/web/20141229000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Temple]+[Garden]) 4 [Windswept Heath](https://web.archive.org/web/20141229000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Windswept]+[Heath]) 4 [Verdant Catacombs](https://web.archive.org/web/20141229000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Verdant]+[Catacombs]) 
-
-##### Mythic (3)
-
-1 [Drogskol Reaver](https://web.archive.org/web/20141229000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Drogskol]+[Reaver]) 1 [Wurmcoil Engine](https://web.archive.org/web/20141229000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Wurmcoil]+[Engine]) 1 [Avacyn, Angel of Hope](https://web.archive.org/web/20141229000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Avacyn,]+[Angel]+[of]+[Hope]) 
-
-60 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Soulflayer) 
-
-[Deal Another Hand](https://web.archive.org/web/20141229000000/http://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Congregation+at+Dawn)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Millikin)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Deranged+Assistant)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Congregation+at+Dawn)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Windswept+Heath)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Buried+Alive)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Buried+Alive)
+<section class="archive-deck" data-deck id="words_are_key">
+<h2>Words are Key</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (26)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Soulflayer]">Soulflayer</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Cairn]+[Wanderer]">Cairn Wanderer</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Akroma,]+[Angel]+[of]+[Wrath]">Akroma, Angel of Wrath</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dragon]+[Tyrant]">Dragon Tyrant</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Drogskol]+[Reaver]">Drogskol Reaver</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Wurmcoil]+[Engine]">Wurmcoil Engine</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mwonvuli]+[Beast]+[Tracker]">Mwonvuli Beast Tracker</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Millikin]">Millikin</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Deranged]+[Assistant]">Deranged Assistant</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sagu]+[Mauler]">Sagu Mauler</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Avacyn,]+[Angel]+[of]+[Hope]">Avacyn, Angel of Hope</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Buried]+[Alive]">Buried Alive</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Congregation]+[at]+[Dawn]">Congregation at Dawn</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (2)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sphere]+[of]+[Resistance]">Sphere of Resistance</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (24)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sandsteppe]+[Citadel]">Sandsteppe Citadel</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Overgrown]+[Tomb]">Overgrown Tomb</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Temple]+[Garden]">Temple Garden</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Windswept]+[Heath]">Windswept Heath</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Verdant]+[Catacombs]">Verdant Catacombs</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Plains]">Plains</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Swamp]">Swamp</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Forest]">Forest</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 # Don't Hate the Flayer, Hate the Game
 
@@ -268,103 +204,58 @@ When combined with [Concerted Effort](https://web.archive.org/web/20141229000000
 
 ![](http://gatherer.wizards.com/Handlers/Image.ashx?multiverseid=270464&type=card)![](http://gatherer.wizards.com/Handlers/Image.ashx?multiverseid=89088&type=card)![](http://gatherer.wizards.com/Handlers/Image.ashx?multiverseid=386711&type=card)
 
-#### Soul Effort
-
-##### 
-
-[![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)](https://web.archive.org/web/20141229000000/http://magic.wizards.com/en/decklist/deck-list-ded73963ad87f46ea9ea78074aaad2d7?n=Soul%20Effort)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (25)
-
-4 [Soulflayer](https://web.archive.org/web/20141229000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Soulflayer]) 4 [Mirran Crusader](https://web.archive.org/web/20141229000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mirran]+[Crusader]) 4 [Cairn Wanderer](https://web.archive.org/web/20141229000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Cairn]+[Wanderer]) 4 [Voice of All](https://web.archive.org/web/20141229000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Voice]+[of]+[All]) 4 [Vampire Nighthawk](https://web.archive.org/web/20141229000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Vampire]+[Nighthawk]) 4 [Hidden Horror](https://web.archive.org/web/20141229000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Hidden]+[Horror]) 1 [Akroma, Angel of Wrath](https://web.archive.org/web/20141229000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Akroma,]+[Angel]+[of]+[Wrath]) 
-
-##### Sorcery (2)
-
-2 [Buried Alive](https://web.archive.org/web/20141229000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Buried]+[Alive]) 
-
-##### Instant (5)
-
-2 [Utter End](https://web.archive.org/web/20141229000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Utter]+[End]) 3 [Moonlight Bargain](https://web.archive.org/web/20141229000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Moonlight]+[Bargain]) 
-
-##### Enchantment (4)
-
-4 [Concerted Effort](https://web.archive.org/web/20141229000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Concerted]+[Effort]) 
-
-##### Land (24)
-
-4 [Godless Shrine](https://web.archive.org/web/20141229000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Godless]+[Shrine]) 4 [Fetid Heath](https://web.archive.org/web/20141229000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Fetid]+[Heath]) 4 [Marsh Flats](https://web.archive.org/web/20141229000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Marsh]+[Flats]) 4 [Isolated Chapel](https://web.archive.org/web/20141229000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Isolated]+[Chapel]) 5 [Plains](https://web.archive.org/web/20141229000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Plains]) 3 [Swamp](https://web.archive.org/web/20141229000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Swamp]) 
-
-60 Cards 
-
-##### White (13)
-
-4 [Concerted Effort](https://web.archive.org/web/20141229000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Concerted]+[Effort]) 4 [Mirran Crusader](https://web.archive.org/web/20141229000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mirran]+[Crusader]) 4 [Voice of All](https://web.archive.org/web/20141229000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Voice]+[of]+[All]) 1 [Akroma, Angel of Wrath](https://web.archive.org/web/20141229000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Akroma,]+[Angel]+[of]+[Wrath]) 
-
-##### Black (21)
-
-4 [Soulflayer](https://web.archive.org/web/20141229000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Soulflayer]) 4 [Cairn Wanderer](https://web.archive.org/web/20141229000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Cairn]+[Wanderer]) 4 [Vampire Nighthawk](https://web.archive.org/web/20141229000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Vampire]+[Nighthawk]) 4 [Hidden Horror](https://web.archive.org/web/20141229000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Hidden]+[Horror]) 2 [Buried Alive](https://web.archive.org/web/20141229000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Buried]+[Alive]) 3 [Moonlight Bargain](https://web.archive.org/web/20141229000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Moonlight]+[Bargain]) 
-
-##### Multi colored (2)
-
-2 [Utter End](https://web.archive.org/web/20141229000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Utter]+[End]) 
-
-##### Colorless (24)
-
-4 [Godless Shrine](https://web.archive.org/web/20141229000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Godless]+[Shrine]) 4 [Fetid Heath](https://web.archive.org/web/20141229000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Fetid]+[Heath]) 4 [Marsh Flats](https://web.archive.org/web/20141229000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Marsh]+[Flats]) 4 [Isolated Chapel](https://web.archive.org/web/20141229000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Isolated]+[Chapel]) 5 [Plains](https://web.archive.org/web/20141229000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Plains]) 3 [Swamp](https://web.archive.org/web/20141229000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Swamp]) 
-
-60 Cards 
-
-##### 3 (14)
-
-4 [Mirran Crusader](https://web.archive.org/web/20141229000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mirran]+[Crusader]) 4 [Vampire Nighthawk](https://web.archive.org/web/20141229000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Vampire]+[Nighthawk]) 4 [Hidden Horror](https://web.archive.org/web/20141229000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Hidden]+[Horror]) 2 [Buried Alive](https://web.archive.org/web/20141229000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Buried]+[Alive]) 
-
-##### 4 (10)
-
-4 [Concerted Effort](https://web.archive.org/web/20141229000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Concerted]+[Effort]) 4 [Voice of All](https://web.archive.org/web/20141229000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Voice]+[of]+[All]) 2 [Utter End](https://web.archive.org/web/20141229000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Utter]+[End]) 
-
-##### 5 (7)
-
-4 [Cairn Wanderer](https://web.archive.org/web/20141229000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Cairn]+[Wanderer]) 3 [Moonlight Bargain](https://web.archive.org/web/20141229000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Moonlight]+[Bargain]) 
-
-##### 6 (4)
-
-4 [Soulflayer](https://web.archive.org/web/20141229000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Soulflayer]) 
-
-##### 8 (1)
-
-1 [Akroma, Angel of Wrath](https://web.archive.org/web/20141229000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Akroma,]+[Angel]+[of]+[Wrath]) 
-
-36 Cards 
-
-##### Common (9)
-
-5 [Plains](https://web.archive.org/web/20141229000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Plains]) 3 [Swamp](https://web.archive.org/web/20141229000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Swamp]) 1 [Akroma, Angel of Wrath](https://web.archive.org/web/20141229000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Akroma,]+[Angel]+[of]+[Wrath]) 
-
-##### Uncommon (10)
-
-4 [Vampire Nighthawk](https://web.archive.org/web/20141229000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Vampire]+[Nighthawk]) 4 [Hidden Horror](https://web.archive.org/web/20141229000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Hidden]+[Horror]) 2 [Buried Alive](https://web.archive.org/web/20141229000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Buried]+[Alive]) 
-
-##### Rare (41)
-
-4 [Soulflayer](https://web.archive.org/web/20141229000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Soulflayer]) 4 [Concerted Effort](https://web.archive.org/web/20141229000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Concerted]+[Effort]) 4 [Mirran Crusader](https://web.archive.org/web/20141229000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mirran]+[Crusader]) 4 [Cairn Wanderer](https://web.archive.org/web/20141229000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Cairn]+[Wanderer]) 4 [Voice of All](https://web.archive.org/web/20141229000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Voice]+[of]+[All]) 2 [Utter End](https://web.archive.org/web/20141229000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Utter]+[End]) 4 [Godless Shrine](https://web.archive.org/web/20141229000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Godless]+[Shrine]) 4 [Fetid Heath](https://web.archive.org/web/20141229000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Fetid]+[Heath]) 4 [Marsh Flats](https://web.archive.org/web/20141229000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Marsh]+[Flats]) 4 [Isolated Chapel](https://web.archive.org/web/20141229000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Isolated]+[Chapel]) 3 [Moonlight Bargain](https://web.archive.org/web/20141229000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Moonlight]+[Bargain]) 
-
-60 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Soulflayer) 
-
-[Deal Another Hand](https://web.archive.org/web/20141229000000/http://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Fetid+Heath)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Cairn+Wanderer)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Concerted+Effort)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Godless+Shrine)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mirran+Crusader)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Isolated+Chapel)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Voice+of+All)
+<section class="archive-deck" data-deck id="soul_effort">
+<h2>Soul Effort</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (25)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Soulflayer]">Soulflayer</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mirran]+[Crusader]">Mirran Crusader</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Cairn]+[Wanderer]">Cairn Wanderer</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Voice]+[of]+[All]">Voice of All</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Vampire]+[Nighthawk]">Vampire Nighthawk</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Hidden]+[Horror]">Hidden Horror</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Akroma,]+[Angel]+[of]+[Wrath]">Akroma, Angel of Wrath</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (2)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Buried]+[Alive]">Buried Alive</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (5)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Utter]+[End]">Utter End</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Moonlight]+[Bargain]">Moonlight Bargain</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Concerted]+[Effort]">Concerted Effort</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (24)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Godless]+[Shrine]">Godless Shrine</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Fetid]+[Heath]">Fetid Heath</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Marsh]+[Flats]">Marsh Flats</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Isolated]+[Chapel]">Isolated Chapel</a></li>
+<li data-quantity="5"><span class="archive-deck-quantity">5</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Plains]">Plains</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Swamp]">Swamp</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 # Fate Reforging Ahead
 

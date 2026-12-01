@@ -141,110 +141,65 @@ Obviously, after that performance, Nass was pumped going into the final rounds. 
 
 Pardee shrugged, realized he was got, and said, "Yeah, that's completely accurate." Pardee might have had some fun with Nass in the interview, but Matt definitely got the last laugh.
 
-#### Matt Nass's Black-Red – 2018 World Championship
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (13)
-
-1 [Darigaaz Reincarnated](https://web.archive.org/web/20180923000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDarigaaz%5D+%5BReincarnated%5D) 1 [Garna, the Bloodflame](https://web.archive.org/web/20180923000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGarna,%5D+%5Bthe%5D+%5BBloodflame%5D) 1 [Aesthir Glider](https://web.archive.org/web/20180923000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAesthir%5D+%5BGlider%5D) 2 [Deathbloom Thallid](https://web.archive.org/web/20180923000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeathbloom%5D+%5BThallid%5D) 1 [Knight of Malice](https://web.archive.org/web/20180923000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKnight%5D+%5Bof%5D+%5BMalice%5D) 1 [Thallid Omnivore](https://web.archive.org/web/20180923000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThallid%5D+%5BOmnivore%5D) 2 [Champion of the Flame](https://web.archive.org/web/20180923000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChampion%5D+%5Bof%5D+%5Bthe%5D+%5BFlame%5D) 2 [Skizzik](https://web.archive.org/web/20180923000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkizzik%5D) 1 [Valduk, Keeper of the Flame](https://web.archive.org/web/20180923000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BValduk,%5D+%5BKeeper%5D+%5Bof%5D+%5Bthe%5D+%5BFlame%5D) 1 [Skittering Surveyor](https://web.archive.org/web/20180923000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkittering%5D+%5BSurveyor%5D) 
-
-##### Sorcery (5)
-
-1 [Eviscerate](https://web.archive.org/web/20180923000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEviscerate%5D) 1 [Settle the Score](https://web.archive.org/web/20180923000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSettle%5D+%5Bthe%5D+%5BScore%5D) 2 [Fiery Intervention](https://web.archive.org/web/20180923000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFiery%5D+%5BIntervention%5D) 1 [Fight with Fire](https://web.archive.org/web/20180923000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFight%5D+%5Bwith%5D+%5BFire%5D) 
-
-##### Instant (1)
-
-1 [Shivan Fire](https://web.archive.org/web/20180923000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShivan%5D+%5BFire%5D) 
-
-##### Artifact (2)
-
-1 [Shield of the Realm](https://web.archive.org/web/20180923000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShield%5D+%5Bof%5D+%5Bthe%5D+%5BRealm%5D) 1 [Short Sword](https://web.archive.org/web/20180923000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShort%5D+%5BSword%5D) 
-
-##### Enchantment (2)
-
-1 [Demonic Vigor](https://web.archive.org/web/20180923000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDemonic%5D+%5BVigor%5D) 1 [Frenzied Rage](https://web.archive.org/web/20180923000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFrenzied%5D+%5BRage%5D) 
-
-##### Land (17)
-
-1 [Forest](https://web.archive.org/web/20180923000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 8 [Mountain](https://web.archive.org/web/20180923000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 8 [Swamp](https://web.archive.org/web/20180923000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 
-
-40 Cards 
-
-##### Black (7)
-
-2 [Deathbloom Thallid](https://web.archive.org/web/20180923000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeathbloom%5D+%5BThallid%5D) 1 [Demonic Vigor](https://web.archive.org/web/20180923000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDemonic%5D+%5BVigor%5D) 1 [Eviscerate](https://web.archive.org/web/20180923000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEviscerate%5D) 1 [Knight of Malice](https://web.archive.org/web/20180923000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKnight%5D+%5Bof%5D+%5BMalice%5D) 1 [Settle the Score](https://web.archive.org/web/20180923000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSettle%5D+%5Bthe%5D+%5BScore%5D) 1 [Thallid Omnivore](https://web.archive.org/web/20180923000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThallid%5D+%5BOmnivore%5D) 
-
-##### Red (10)
-
-2 [Champion of the Flame](https://web.archive.org/web/20180923000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChampion%5D+%5Bof%5D+%5Bthe%5D+%5BFlame%5D) 2 [Fiery Intervention](https://web.archive.org/web/20180923000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFiery%5D+%5BIntervention%5D) 1 [Fight with Fire](https://web.archive.org/web/20180923000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFight%5D+%5Bwith%5D+%5BFire%5D) 1 [Frenzied Rage](https://web.archive.org/web/20180923000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFrenzied%5D+%5BRage%5D) 1 [Shivan Fire](https://web.archive.org/web/20180923000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShivan%5D+%5BFire%5D) 2 [Skizzik](https://web.archive.org/web/20180923000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkizzik%5D) 1 [Valduk, Keeper of the Flame](https://web.archive.org/web/20180923000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BValduk,%5D+%5BKeeper%5D+%5Bof%5D+%5Bthe%5D+%5BFlame%5D) 
-
-##### Multi colored (2)
-
-1 [Darigaaz Reincarnated](https://web.archive.org/web/20180923000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDarigaaz%5D+%5BReincarnated%5D) 1 [Garna, the Bloodflame](https://web.archive.org/web/20180923000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGarna,%5D+%5Bthe%5D+%5BBloodflame%5D) 
-
-##### Colorless (21)
-
-1 [Forest](https://web.archive.org/web/20180923000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 8 [Mountain](https://web.archive.org/web/20180923000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 8 [Swamp](https://web.archive.org/web/20180923000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 1 [Aesthir Glider](https://web.archive.org/web/20180923000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAesthir%5D+%5BGlider%5D) 1 [Shield of the Realm](https://web.archive.org/web/20180923000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShield%5D+%5Bof%5D+%5Bthe%5D+%5BRealm%5D) 1 [Short Sword](https://web.archive.org/web/20180923000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShort%5D+%5BSword%5D) 1 [Skittering Surveyor](https://web.archive.org/web/20180923000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkittering%5D+%5BSurveyor%5D) 
-
-40 Cards 
-
-##### 1 (3)
-
-1 [Demonic Vigor](https://web.archive.org/web/20180923000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDemonic%5D+%5BVigor%5D) 1 [Shivan Fire](https://web.archive.org/web/20180923000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShivan%5D+%5BFire%5D) 1 [Short Sword](https://web.archive.org/web/20180923000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShort%5D+%5BSword%5D) 
-
-##### 2 (5)
-
-1 [Knight of Malice](https://web.archive.org/web/20180923000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKnight%5D+%5Bof%5D+%5BMalice%5D) 2 [Champion of the Flame](https://web.archive.org/web/20180923000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChampion%5D+%5Bof%5D+%5Bthe%5D+%5BFlame%5D) 1 [Frenzied Rage](https://web.archive.org/web/20180923000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFrenzied%5D+%5BRage%5D) 1 [Shield of the Realm](https://web.archive.org/web/20180923000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShield%5D+%5Bof%5D+%5Bthe%5D+%5BRealm%5D) 
-
-##### 3 (6)
-
-1 [Aesthir Glider](https://web.archive.org/web/20180923000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAesthir%5D+%5BGlider%5D) 2 [Deathbloom Thallid](https://web.archive.org/web/20180923000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeathbloom%5D+%5BThallid%5D) 1 [Fight with Fire](https://web.archive.org/web/20180923000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFight%5D+%5Bwith%5D+%5BFire%5D) 1 [Valduk, Keeper of the Flame](https://web.archive.org/web/20180923000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BValduk,%5D+%5BKeeper%5D+%5Bof%5D+%5Bthe%5D+%5BFlame%5D) 1 [Skittering Surveyor](https://web.archive.org/web/20180923000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkittering%5D+%5BSurveyor%5D) 
-
-##### 4 (5)
-
-1 [Eviscerate](https://web.archive.org/web/20180923000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEviscerate%5D) 1 [Settle the Score](https://web.archive.org/web/20180923000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSettle%5D+%5Bthe%5D+%5BScore%5D) 1 [Thallid Omnivore](https://web.archive.org/web/20180923000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThallid%5D+%5BOmnivore%5D) 2 [Skizzik](https://web.archive.org/web/20180923000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkizzik%5D) 
-
-##### 5 (3)
-
-1 [Garna, the Bloodflame](https://web.archive.org/web/20180923000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGarna,%5D+%5Bthe%5D+%5BBloodflame%5D) 2 [Fiery Intervention](https://web.archive.org/web/20180923000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFiery%5D+%5BIntervention%5D) 
-
-##### 7 (1)
-
-1 [Darigaaz Reincarnated](https://web.archive.org/web/20180923000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDarigaaz%5D+%5BReincarnated%5D) 
-
-23 Cards 
-
-##### Common (29)
-
-1 [Forest](https://web.archive.org/web/20180923000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 8 [Mountain](https://web.archive.org/web/20180923000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 8 [Swamp](https://web.archive.org/web/20180923000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 1 [Aesthir Glider](https://web.archive.org/web/20180923000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAesthir%5D+%5BGlider%5D) 2 [Deathbloom Thallid](https://web.archive.org/web/20180923000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeathbloom%5D+%5BThallid%5D) 1 [Demonic Vigor](https://web.archive.org/web/20180923000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDemonic%5D+%5BVigor%5D) 1 [Eviscerate](https://web.archive.org/web/20180923000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEviscerate%5D) 1 [Thallid Omnivore](https://web.archive.org/web/20180923000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThallid%5D+%5BOmnivore%5D) 2 [Fiery Intervention](https://web.archive.org/web/20180923000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFiery%5D+%5BIntervention%5D) 1 [Frenzied Rage](https://web.archive.org/web/20180923000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFrenzied%5D+%5BRage%5D) 1 [Shivan Fire](https://web.archive.org/web/20180923000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShivan%5D+%5BFire%5D) 1 [Short Sword](https://web.archive.org/web/20180923000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShort%5D+%5BSword%5D) 1 [Skittering Surveyor](https://web.archive.org/web/20180923000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkittering%5D+%5BSurveyor%5D) 
-
-##### Uncommon (10)
-
-1 [Garna, the Bloodflame](https://web.archive.org/web/20180923000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGarna,%5D+%5Bthe%5D+%5BBloodflame%5D) 1 [Knight of Malice](https://web.archive.org/web/20180923000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKnight%5D+%5Bof%5D+%5BMalice%5D) 1 [Settle the Score](https://web.archive.org/web/20180923000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSettle%5D+%5Bthe%5D+%5BScore%5D) 2 [Champion of the Flame](https://web.archive.org/web/20180923000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChampion%5D+%5Bof%5D+%5Bthe%5D+%5BFlame%5D) 1 [Fight with Fire](https://web.archive.org/web/20180923000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFight%5D+%5Bwith%5D+%5BFire%5D) 2 [Skizzik](https://web.archive.org/web/20180923000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkizzik%5D) 1 [Valduk, Keeper of the Flame](https://web.archive.org/web/20180923000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BValduk,%5D+%5BKeeper%5D+%5Bof%5D+%5Bthe%5D+%5BFlame%5D) 1 [Shield of the Realm](https://web.archive.org/web/20180923000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShield%5D+%5Bof%5D+%5Bthe%5D+%5BRealm%5D) 
-
-##### Mythic (1)
-
-1 [Darigaaz Reincarnated](https://web.archive.org/web/20180923000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDarigaaz%5D+%5BReincarnated%5D) 
-
-40 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Darigaaz+Reincarnated)
-
-[Deal Another Hand](https://web.archive.org/web/20180923000000/https://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Settle+the+Score)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Valduk%2C+Keeper+of+the+Flame)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Fight+with+Fire)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Garna%2C+the+Bloodflame)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Short+Sword)
-
-a:22:{i:0;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:21:"Darigaaz Reincarnated";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Forest";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"8";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Mountain";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"8";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:5:"Swamp";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:21:"Garna, the Bloodflame";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Aesthir Glider";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Deathbloom Thallid";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Demonic Vigor";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Eviscerate";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Knight of Malice";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Settle the Score";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Thallid Omnivore";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:21:"Champion of the Flame";s:22:"field\_card\_image\_front";a:0:{}}}i:13;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Fiery Intervention";s:22:"field\_card\_image\_front";a:0:{}}}i:14;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Fight with Fire";s:22:"field\_card\_image\_front";a:0:{}}}i:15;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Frenzied Rage";s:22:"field\_card\_image\_front";a:0:{}}}i:16;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Shivan Fire";s:22:"field\_card\_image\_front";a:0:{}}}i:17;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:7:"Skizzik";s:22:"field\_card\_image\_front";a:0:{}}}i:18;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:27:"Valduk, Keeper of the Flame";s:22:"field\_card\_image\_front";a:0:{}}}i:19;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Shield of the Realm";s:22:"field\_card\_image\_front";a:0:{}}}i:20;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Short Sword";s:22:"field\_card\_image\_front";a:0:{}}}i:21;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Skittering Surveyor";s:22:"field\_card\_image\_front";a:0:{}}}}
+<section class="archive-deck" data-deck id="matt_nasss_black-red___world_championship">
+<h2>Matt Nass's Black-Red – 2018 World Championship</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (40)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (13)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDarigaaz%5D+%5BReincarnated%5D">Darigaaz Reincarnated</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGarna,%5D+%5Bthe%5D+%5BBloodflame%5D">Garna, the Bloodflame</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAesthir%5D+%5BGlider%5D">Aesthir Glider</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeathbloom%5D+%5BThallid%5D">Deathbloom Thallid</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKnight%5D+%5Bof%5D+%5BMalice%5D">Knight of Malice</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThallid%5D+%5BOmnivore%5D">Thallid Omnivore</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChampion%5D+%5Bof%5D+%5Bthe%5D+%5BFlame%5D">Champion of the Flame</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkizzik%5D">Skizzik</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BValduk,%5D+%5BKeeper%5D+%5Bof%5D+%5Bthe%5D+%5BFlame%5D">Valduk, Keeper of the Flame</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkittering%5D+%5BSurveyor%5D">Skittering Surveyor</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (5)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEviscerate%5D">Eviscerate</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSettle%5D+%5Bthe%5D+%5BScore%5D">Settle the Score</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFiery%5D+%5BIntervention%5D">Fiery Intervention</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFight%5D+%5Bwith%5D+%5BFire%5D">Fight with Fire</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (1)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShivan%5D+%5BFire%5D">Shivan Fire</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (2)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShield%5D+%5Bof%5D+%5Bthe%5D+%5BRealm%5D">Shield of the Realm</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShort%5D+%5BSword%5D">Short Sword</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (2)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDemonic%5D+%5BVigor%5D">Demonic Vigor</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFrenzied%5D+%5BRage%5D">Frenzied Rage</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (17)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D">Forest</a></li>
+<li data-quantity="8"><span class="archive-deck-quantity">8</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D">Mountain</a></li>
+<li data-quantity="8"><span class="archive-deck-quantity">8</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D">Swamp</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>

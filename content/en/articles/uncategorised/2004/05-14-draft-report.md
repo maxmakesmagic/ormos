@@ -238,110 +238,64 @@ render_recovery:
 **SB:**そうですか。なんとか頑張って2-1以上の成績となるよう祈っています。  
 **志村:**ありがとうございます。なんとかやってみます（笑）
 
-#### Ichiro Shimura
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (15)
-
-4 [Krark-Clan Grunt](https://web.archive.org/web/20040514000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKrark-Clan%5D+%5BGrunt%5D) 1 [Spikeshot Goblin](https://web.archive.org/web/20040514000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpikeshot%5D+%5BGoblin%5D) 1 [Vulshok Berserker](https://web.archive.org/web/20040514000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVulshok%5D+%5BBerserker%5D) 1 [Tel-Jilad Archers](https://web.archive.org/web/20040514000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTel-Jilad%5D+%5BArchers%5D) 1 [Tel-Jilad Chosen](https://web.archive.org/web/20040514000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTel-Jilad%5D+%5BChosen%5D) 2 [Viridian Joiner](https://web.archive.org/web/20040514000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BViridian%5D+%5BJoiner%5D) 1 [Viridian Shaman](https://web.archive.org/web/20040514000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BViridian%5D+%5BShaman%5D) 1 [Cathodion](https://web.archive.org/web/20040514000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCathodion%5D) 1 [Elf Replica](https://web.archive.org/web/20040514000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElf%5D+%5BReplica%5D) 1 [Leaden Myr](https://web.archive.org/web/20040514000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLeaden%5D+%5BMyr%5D) 1 [Tangle Golem](https://web.archive.org/web/20040514000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTangle%5D+%5BGolem%5D) 
-
-##### Sorcery (1)
-
-1 [One Dozen Eyes](https://web.archive.org/web/20040514000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOne%5D+%5BDozen%5D+%5BEyes%5D) 
-
-##### Instant (1)
-
-1 [Echoing Courage](https://web.archive.org/web/20040514000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEchoing%5D+%5BCourage%5D) 
-
-##### Artifact (5)
-
-1 [Specter's Shroud](https://web.archive.org/web/20040514000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpecter%5D+%5BShroud%5D) 1 [Sculpting Steel](https://web.archive.org/web/20040514000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSculpting%5D+%5BSteel%5D) 1 [Leonin Bola](https://web.archive.org/web/20040514000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLeonin%5D+%5BBola%5D) 1 [Vulshok Morningstar](https://web.archive.org/web/20040514000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVulshok%5D+%5BMorningstar%5D) 1 [Whispersilk Cloak](https://web.archive.org/web/20040514000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWhispersilk%5D+%5BCloak%5D) 
-
-##### Land (16)
-
-8 [Forest](https://web.archive.org/web/20040514000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 8 [Mountain](https://web.archive.org/web/20040514000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 
-
-##### Other (2)
-
-2 Oxida Golem 
-
-40 Cards 
-
-##### Red (6)
-
-4 [Krark-Clan Grunt](https://web.archive.org/web/20040514000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKrark-Clan%5D+%5BGrunt%5D) 1 [Spikeshot Goblin](https://web.archive.org/web/20040514000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpikeshot%5D+%5BGoblin%5D) 1 [Vulshok Berserker](https://web.archive.org/web/20040514000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVulshok%5D+%5BBerserker%5D) 
-
-##### Green (7)
-
-1 [Tel-Jilad Archers](https://web.archive.org/web/20040514000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTel-Jilad%5D+%5BArchers%5D) 1 [Tel-Jilad Chosen](https://web.archive.org/web/20040514000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTel-Jilad%5D+%5BChosen%5D) 2 [Viridian Joiner](https://web.archive.org/web/20040514000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BViridian%5D+%5BJoiner%5D) 1 [Viridian Shaman](https://web.archive.org/web/20040514000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BViridian%5D+%5BShaman%5D) 1 [One Dozen Eyes](https://web.archive.org/web/20040514000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOne%5D+%5BDozen%5D+%5BEyes%5D) 1 [Echoing Courage](https://web.archive.org/web/20040514000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEchoing%5D+%5BCourage%5D) 
-
-##### Colorless (27)
-
-8 [Forest](https://web.archive.org/web/20040514000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 8 [Mountain](https://web.archive.org/web/20040514000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 2 Oxida Golem 1 [Cathodion](https://web.archive.org/web/20040514000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCathodion%5D) 1 [Elf Replica](https://web.archive.org/web/20040514000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElf%5D+%5BReplica%5D) 1 [Leaden Myr](https://web.archive.org/web/20040514000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLeaden%5D+%5BMyr%5D) 1 [Tangle Golem](https://web.archive.org/web/20040514000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTangle%5D+%5BGolem%5D) 1 [Specter's Shroud](https://web.archive.org/web/20040514000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpecter%5D+%5BShroud%5D) 1 [Sculpting Steel](https://web.archive.org/web/20040514000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSculpting%5D+%5BSteel%5D) 1 [Leonin Bola](https://web.archive.org/web/20040514000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLeonin%5D+%5BBola%5D) 1 [Vulshok Morningstar](https://web.archive.org/web/20040514000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVulshok%5D+%5BMorningstar%5D) 1 [Whispersilk Cloak](https://web.archive.org/web/20040514000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWhispersilk%5D+%5BCloak%5D) 
-
-40 Cards 
-
-##### 1 (1)
-
-1 [Leonin Bola](https://web.archive.org/web/20040514000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLeonin%5D+%5BBola%5D) 
-
-##### 2 (5)
-
-1 [Tel-Jilad Chosen](https://web.archive.org/web/20040514000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTel-Jilad%5D+%5BChosen%5D) 1 [Leaden Myr](https://web.archive.org/web/20040514000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLeaden%5D+%5BMyr%5D) 1 [Specter's Shroud](https://web.archive.org/web/20040514000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpecter%5D+%5BShroud%5D) 1 [Echoing Courage](https://web.archive.org/web/20040514000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEchoing%5D+%5BCourage%5D) 1 [Vulshok Morningstar](https://web.archive.org/web/20040514000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVulshok%5D+%5BMorningstar%5D) 
-
-##### 3 (12)
-
-4 [Krark-Clan Grunt](https://web.archive.org/web/20040514000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKrark-Clan%5D+%5BGrunt%5D) 1 [Spikeshot Goblin](https://web.archive.org/web/20040514000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpikeshot%5D+%5BGoblin%5D) 2 [Viridian Joiner](https://web.archive.org/web/20040514000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BViridian%5D+%5BJoiner%5D) 1 [Viridian Shaman](https://web.archive.org/web/20040514000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BViridian%5D+%5BShaman%5D) 1 [Cathodion](https://web.archive.org/web/20040514000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCathodion%5D) 1 [Elf Replica](https://web.archive.org/web/20040514000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElf%5D+%5BReplica%5D) 1 [Sculpting Steel](https://web.archive.org/web/20040514000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSculpting%5D+%5BSteel%5D) 1 [Whispersilk Cloak](https://web.archive.org/web/20040514000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWhispersilk%5D+%5BCloak%5D) 
-
-##### 4 (1)
-
-1 [Vulshok Berserker](https://web.archive.org/web/20040514000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVulshok%5D+%5BBerserker%5D) 
-
-##### 5 (1)
-
-1 [Tel-Jilad Archers](https://web.archive.org/web/20040514000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTel-Jilad%5D+%5BArchers%5D) 
-
-##### 6 (1)
-
-1 [One Dozen Eyes](https://web.archive.org/web/20040514000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOne%5D+%5BDozen%5D+%5BEyes%5D) 
-
-##### 7 (1)
-
-1 [Tangle Golem](https://web.archive.org/web/20040514000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTangle%5D+%5BGolem%5D) 
-
-22 Cards 
-
-##### Common (33)
-
-8 [Forest](https://web.archive.org/web/20040514000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 8 [Mountain](https://web.archive.org/web/20040514000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 2 Oxida Golem 4 [Krark-Clan Grunt](https://web.archive.org/web/20040514000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKrark-Clan%5D+%5BGrunt%5D) 1 [Vulshok Berserker](https://web.archive.org/web/20040514000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVulshok%5D+%5BBerserker%5D) 1 [Tel-Jilad Archers](https://web.archive.org/web/20040514000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTel-Jilad%5D+%5BArchers%5D) 1 [Tel-Jilad Chosen](https://web.archive.org/web/20040514000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTel-Jilad%5D+%5BChosen%5D) 2 [Viridian Joiner](https://web.archive.org/web/20040514000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BViridian%5D+%5BJoiner%5D) 1 [Cathodion](https://web.archive.org/web/20040514000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCathodion%5D) 1 [Elf Replica](https://web.archive.org/web/20040514000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElf%5D+%5BReplica%5D) 1 [Leaden Myr](https://web.archive.org/web/20040514000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLeaden%5D+%5BMyr%5D) 1 [Tangle Golem](https://web.archive.org/web/20040514000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTangle%5D+%5BGolem%5D) 1 [Echoing Courage](https://web.archive.org/web/20040514000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEchoing%5D+%5BCourage%5D) 1 [Leonin Bola](https://web.archive.org/web/20040514000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLeonin%5D+%5BBola%5D) 
-
-##### Uncommon (6)
-
-1 [Spikeshot Goblin](https://web.archive.org/web/20040514000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpikeshot%5D+%5BGoblin%5D) 1 [Viridian Shaman](https://web.archive.org/web/20040514000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BViridian%5D+%5BShaman%5D) 1 [Specter's Shroud](https://web.archive.org/web/20040514000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpecter%5D+%5BShroud%5D) 1 [One Dozen Eyes](https://web.archive.org/web/20040514000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOne%5D+%5BDozen%5D+%5BEyes%5D) 1 [Vulshok Morningstar](https://web.archive.org/web/20040514000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVulshok%5D+%5BMorningstar%5D) 1 [Whispersilk Cloak](https://web.archive.org/web/20040514000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWhispersilk%5D+%5BCloak%5D) 
-
-##### Mythic (1)
-
-1 [Sculpting Steel](https://web.archive.org/web/20040514000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSculpting%5D+%5BSteel%5D) 
-
-40 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-
-[Deal Another Hand](https://web.archive.org/web/20040514000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Viridian+Joiner)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Sculpting+Steel)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Cathodion)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Tel-Jilad+Chosen)
-
-a:21:{i:0;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Forest";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"8";}i:1;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Mountain";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"8";}i:2;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":0:{}s:4:"type";s:5:"Other";s:10:"deck\_count";s:1:"2";}i:3;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Krark-Clan Grunt";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:4;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Spikeshot Goblin";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:5;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Vulshok Berserker";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:6;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Tel-Jilad Archers";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:7;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Tel-Jilad Chosen";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:8;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Viridian Joiner";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";}i:9;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Viridian Shaman";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:10;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Cathodion";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:11;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Elf Replica";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:12;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Leaden Myr";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:13;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Tangle Golem";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:14;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Specter's Shroud";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"1";}i:15;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"One Dozen Eyes";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";}i:16;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Sculpting Steel";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"1";}i:17;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Echoing Courage";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";}i:18;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Leonin Bola";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"1";}i:19;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Vulshok Morningstar";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"1";}i:20;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Whispersilk Cloak";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"1";}}
+<section class="archive-deck" data-deck id="ichiro_shimura">
+<h2>Ichiro Shimura</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (40)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (15)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKrark-Clan%5D+%5BGrunt%5D">Krark-Clan Grunt</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpikeshot%5D+%5BGoblin%5D">Spikeshot Goblin</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVulshok%5D+%5BBerserker%5D">Vulshok Berserker</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTel-Jilad%5D+%5BArchers%5D">Tel-Jilad Archers</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTel-Jilad%5D+%5BChosen%5D">Tel-Jilad Chosen</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BViridian%5D+%5BJoiner%5D">Viridian Joiner</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BViridian%5D+%5BShaman%5D">Viridian Shaman</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCathodion%5D">Cathodion</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElf%5D+%5BReplica%5D">Elf Replica</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLeaden%5D+%5BMyr%5D">Leaden Myr</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTangle%5D+%5BGolem%5D">Tangle Golem</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (1)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOne%5D+%5BDozen%5D+%5BEyes%5D">One Dozen Eyes</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (1)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEchoing%5D+%5BCourage%5D">Echoing Courage</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (5)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpecter%5D+%5BShroud%5D">Specter's Shroud</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSculpting%5D+%5BSteel%5D">Sculpting Steel</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLeonin%5D+%5BBola%5D">Leonin Bola</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVulshok%5D+%5BMorningstar%5D">Vulshok Morningstar</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWhispersilk%5D+%5BCloak%5D">Whispersilk Cloak</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (16)</h4>
+<ul>
+<li data-quantity="8"><span class="archive-deck-quantity">8</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D">Forest</a></li>
+<li data-quantity="8"><span class="archive-deck-quantity">8</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D">Mountain</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Other (2)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Oxida+Golem">Oxida Golem</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>

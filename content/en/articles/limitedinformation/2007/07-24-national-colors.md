@@ -392,101 +392,65 @@ Pick: [Bogardan Lancer](https://web.archive.org/web/20070724000000/https://gathe
 
  
 
-#### Block Draft Deck
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (13)
-
-1 [Mogg War Marshal](https://web.archive.org/web/20070724000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMogg%5D+%5BWar%5D+%5BMarshal%5D) 1 [Torchling](https://web.archive.org/web/20070724000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTorchling%5D) 2 [Citanul Woodreaders](https://web.archive.org/web/20070724000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCitanul%5D+%5BWoodreaders%5D) 1 [Gemhide Sliver](https://web.archive.org/web/20070724000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGemhide%5D+%5BSliver%5D) 1 [Imperiosaur](https://web.archive.org/web/20070724000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BImperiosaur%5D) 1 [Nessian Courser](https://web.archive.org/web/20070724000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNessian%5D+%5BCourser%5D) 1 [Penumbra Spider](https://web.archive.org/web/20070724000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPenumbra%5D+%5BSpider%5D) 1 [Spectral Force](https://web.archive.org/web/20070724000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpectral%5D+%5BForce%5D) 1 [Thallid Germinator](https://web.archive.org/web/20070724000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThallid%5D+%5BGerminator%5D) 1 [Thornweald Archer](https://web.archive.org/web/20070724000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThornweald%5D+%5BArcher%5D) 1 [Uktabi Drake](https://web.archive.org/web/20070724000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUktabi%5D+%5BDrake%5D) 1 [Wormwood Dryad](https://web.archive.org/web/20070724000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWormwood%5D+%5BDryad%5D) 
-
-##### Sorcery (3)
-
-1 [Edge of Autumn](https://web.archive.org/web/20070724000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEdge%5D+%5Bof%5D+%5BAutumn%5D) 1 [Harmonize](https://web.archive.org/web/20070724000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHarmonize%5D) 1 [Mwonvuli Acid-Moss](https://web.archive.org/web/20070724000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMwonvuli%5D+%5BAcid-Moss%5D) 
-
-##### Instant (4)
-
-1 [Riddle of Lightning](https://web.archive.org/web/20070724000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRiddle%5D+%5Bof%5D+%5BLightning%5D) 2 [Evolution Charm](https://web.archive.org/web/20070724000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEvolution%5D+%5BCharm%5D) 1 [Wrap in Vigor](https://web.archive.org/web/20070724000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWrap%5D+%5Bin%5D+%5BVigor%5D) 
-
-##### Enchantment (2)
-
-1 [Flowstone Embrace](https://web.archive.org/web/20070724000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlowstone%5D+%5BEmbrace%5D) 1 [Utopia Vow](https://web.archive.org/web/20070724000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUtopia%5D+%5BVow%5D) 
-
-##### Land (18)
-
-1 [Arena](https://web.archive.org/web/20070724000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArena%5D) 7 [Mountain](https://web.archive.org/web/20070724000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 9 [Forest](https://web.archive.org/web/20070724000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 1 [Llanowar Reborn](https://web.archive.org/web/20070724000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLlanowar%5D+%5BReborn%5D) 
-
-40 Cards 
-
-##### Red (4)
-
-1 [Mogg War Marshal](https://web.archive.org/web/20070724000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMogg%5D+%5BWar%5D+%5BMarshal%5D) 1 [Torchling](https://web.archive.org/web/20070724000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTorchling%5D) 1 [Flowstone Embrace](https://web.archive.org/web/20070724000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlowstone%5D+%5BEmbrace%5D) 1 [Riddle of Lightning](https://web.archive.org/web/20070724000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRiddle%5D+%5Bof%5D+%5BLightning%5D) 
-
-##### Green (18)
-
-2 [Citanul Woodreaders](https://web.archive.org/web/20070724000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCitanul%5D+%5BWoodreaders%5D) 1 [Gemhide Sliver](https://web.archive.org/web/20070724000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGemhide%5D+%5BSliver%5D) 1 [Imperiosaur](https://web.archive.org/web/20070724000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BImperiosaur%5D) 1 [Nessian Courser](https://web.archive.org/web/20070724000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNessian%5D+%5BCourser%5D) 1 [Penumbra Spider](https://web.archive.org/web/20070724000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPenumbra%5D+%5BSpider%5D) 1 [Spectral Force](https://web.archive.org/web/20070724000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpectral%5D+%5BForce%5D) 1 [Thallid Germinator](https://web.archive.org/web/20070724000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThallid%5D+%5BGerminator%5D) 1 [Thornweald Archer](https://web.archive.org/web/20070724000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThornweald%5D+%5BArcher%5D) 1 [Uktabi Drake](https://web.archive.org/web/20070724000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUktabi%5D+%5BDrake%5D) 1 [Wormwood Dryad](https://web.archive.org/web/20070724000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWormwood%5D+%5BDryad%5D) 1 [Edge of Autumn](https://web.archive.org/web/20070724000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEdge%5D+%5Bof%5D+%5BAutumn%5D) 2 [Evolution Charm](https://web.archive.org/web/20070724000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEvolution%5D+%5BCharm%5D) 1 [Harmonize](https://web.archive.org/web/20070724000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHarmonize%5D) 1 [Mwonvuli Acid-Moss](https://web.archive.org/web/20070724000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMwonvuli%5D+%5BAcid-Moss%5D) 1 [Utopia Vow](https://web.archive.org/web/20070724000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUtopia%5D+%5BVow%5D) 1 [Wrap in Vigor](https://web.archive.org/web/20070724000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWrap%5D+%5Bin%5D+%5BVigor%5D) 
-
-##### Colorless (18)
-
-1 [Arena](https://web.archive.org/web/20070724000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArena%5D) 7 [Mountain](https://web.archive.org/web/20070724000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 9 [Forest](https://web.archive.org/web/20070724000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 1 [Llanowar Reborn](https://web.archive.org/web/20070724000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLlanowar%5D+%5BReborn%5D) 
-
-40 Cards 
-
-##### 1 (1)
-
-1 [Uktabi Drake](https://web.archive.org/web/20070724000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUktabi%5D+%5BDrake%5D) 
-
-##### 2 (9)
-
-1 [Mogg War Marshal](https://web.archive.org/web/20070724000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMogg%5D+%5BWar%5D+%5BMarshal%5D) 1 [Gemhide Sliver](https://web.archive.org/web/20070724000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGemhide%5D+%5BSliver%5D) 1 [Thornweald Archer](https://web.archive.org/web/20070724000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThornweald%5D+%5BArcher%5D) 1 [Flowstone Embrace](https://web.archive.org/web/20070724000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlowstone%5D+%5BEmbrace%5D) 1 [Edge of Autumn](https://web.archive.org/web/20070724000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEdge%5D+%5Bof%5D+%5BAutumn%5D) 2 [Evolution Charm](https://web.archive.org/web/20070724000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEvolution%5D+%5BCharm%5D) 1 [Utopia Vow](https://web.archive.org/web/20070724000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUtopia%5D+%5BVow%5D) 1 [Wrap in Vigor](https://web.archive.org/web/20070724000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWrap%5D+%5Bin%5D+%5BVigor%5D) 
-
-##### 3 (5)
-
-2 [Citanul Woodreaders](https://web.archive.org/web/20070724000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCitanul%5D+%5BWoodreaders%5D) 1 [Nessian Courser](https://web.archive.org/web/20070724000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNessian%5D+%5BCourser%5D) 1 [Thallid Germinator](https://web.archive.org/web/20070724000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThallid%5D+%5BGerminator%5D) 1 [Wormwood Dryad](https://web.archive.org/web/20070724000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWormwood%5D+%5BDryad%5D) 
-
-##### 4 (4)
-
-1 [Imperiosaur](https://web.archive.org/web/20070724000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BImperiosaur%5D) 1 [Penumbra Spider](https://web.archive.org/web/20070724000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPenumbra%5D+%5BSpider%5D) 1 [Harmonize](https://web.archive.org/web/20070724000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHarmonize%5D) 1 [Mwonvuli Acid-Moss](https://web.archive.org/web/20070724000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMwonvuli%5D+%5BAcid-Moss%5D) 
-
-##### 5 (3)
-
-1 [Torchling](https://web.archive.org/web/20070724000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTorchling%5D) 1 [Spectral Force](https://web.archive.org/web/20070724000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpectral%5D+%5BForce%5D) 1 [Riddle of Lightning](https://web.archive.org/web/20070724000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRiddle%5D+%5Bof%5D+%5BLightning%5D) 
-
-22 Cards 
-
-##### Common (35)
-
-1 [Arena](https://web.archive.org/web/20070724000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArena%5D) 7 [Mountain](https://web.archive.org/web/20070724000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 9 [Forest](https://web.archive.org/web/20070724000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 1 [Mogg War Marshal](https://web.archive.org/web/20070724000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMogg%5D+%5BWar%5D+%5BMarshal%5D) 2 [Citanul Woodreaders](https://web.archive.org/web/20070724000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCitanul%5D+%5BWoodreaders%5D) 1 [Gemhide Sliver](https://web.archive.org/web/20070724000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGemhide%5D+%5BSliver%5D) 1 [Nessian Courser](https://web.archive.org/web/20070724000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNessian%5D+%5BCourser%5D) 1 [Penumbra Spider](https://web.archive.org/web/20070724000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPenumbra%5D+%5BSpider%5D) 1 [Thallid Germinator](https://web.archive.org/web/20070724000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThallid%5D+%5BGerminator%5D) 1 [Thornweald Archer](https://web.archive.org/web/20070724000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThornweald%5D+%5BArcher%5D) 1 [Uktabi Drake](https://web.archive.org/web/20070724000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUktabi%5D+%5BDrake%5D) 1 [Wormwood Dryad](https://web.archive.org/web/20070724000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWormwood%5D+%5BDryad%5D) 1 [Flowstone Embrace](https://web.archive.org/web/20070724000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlowstone%5D+%5BEmbrace%5D) 1 [Riddle of Lightning](https://web.archive.org/web/20070724000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRiddle%5D+%5Bof%5D+%5BLightning%5D) 1 [Edge of Autumn](https://web.archive.org/web/20070724000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEdge%5D+%5Bof%5D+%5BAutumn%5D) 2 [Evolution Charm](https://web.archive.org/web/20070724000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEvolution%5D+%5BCharm%5D) 1 [Mwonvuli Acid-Moss](https://web.archive.org/web/20070724000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMwonvuli%5D+%5BAcid-Moss%5D) 1 [Utopia Vow](https://web.archive.org/web/20070724000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUtopia%5D+%5BVow%5D) 1 [Wrap in Vigor](https://web.archive.org/web/20070724000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWrap%5D+%5Bin%5D+%5BVigor%5D) 
-
-##### Uncommon (2)
-
-1 [Llanowar Reborn](https://web.archive.org/web/20070724000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLlanowar%5D+%5BReborn%5D) 1 [Imperiosaur](https://web.archive.org/web/20070724000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BImperiosaur%5D) 
-
-##### Rare (3)
-
-1 [Torchling](https://web.archive.org/web/20070724000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTorchling%5D) 1 [Spectral Force](https://web.archive.org/web/20070724000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpectral%5D+%5BForce%5D) 1 [Harmonize](https://web.archive.org/web/20070724000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHarmonize%5D) 
-
-40 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Arena)
-
-[Deal Another Hand](https://web.archive.org/web/20070724000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Evolution+Charm)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Penumbra+Spider)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Thornweald+Archer)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Evolution+Charm)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Wormwood+Dryad)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Riddle+of+Lightning)
-
-a:24:{i:0;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:5:"Arena";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"7";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Mountain";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"9";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Forest";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Llanowar Reborn";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Mogg War Marshal";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Torchling";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Citanul Woodreaders";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Gemhide Sliver";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Imperiosaur";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Nessian Courser";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Penumbra Spider";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Spectral Force";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Thallid Germinator";s:22:"field\_card\_image\_front";a:0:{}}}i:13;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Thornweald Archer";s:22:"field\_card\_image\_front";a:0:{}}}i:14;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Uktabi Drake";s:22:"field\_card\_image\_front";a:0:{}}}i:15;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Wormwood Dryad";s:22:"field\_card\_image\_front";a:0:{}}}i:16;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Flowstone Embrace";s:22:"field\_card\_image\_front";a:0:{}}}i:17;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Riddle of Lightning";s:22:"field\_card\_image\_front";a:0:{}}}i:18;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Edge of Autumn";s:22:"field\_card\_image\_front";a:0:{}}}i:19;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Evolution Charm";s:22:"field\_card\_image\_front";a:0:{}}}i:20;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Harmonize";s:22:"field\_card\_image\_front";a:0:{}}}i:21;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Mwonvuli Acid-Moss";s:22:"field\_card\_image\_front";a:0:{}}}i:22;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Utopia Vow";s:22:"field\_card\_image\_front";a:0:{}}}i:23;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Wrap in Vigor";s:22:"field\_card\_image\_front";a:0:{}}}} 
+<section class="archive-deck" data-deck id="block_draft_deck">
+<h2>Block Draft Deck</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (40)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (13)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMogg%5D+%5BWar%5D+%5BMarshal%5D">Mogg War Marshal</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTorchling%5D">Torchling</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCitanul%5D+%5BWoodreaders%5D">Citanul Woodreaders</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGemhide%5D+%5BSliver%5D">Gemhide Sliver</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BImperiosaur%5D">Imperiosaur</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNessian%5D+%5BCourser%5D">Nessian Courser</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPenumbra%5D+%5BSpider%5D">Penumbra Spider</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpectral%5D+%5BForce%5D">Spectral Force</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThallid%5D+%5BGerminator%5D">Thallid Germinator</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThornweald%5D+%5BArcher%5D">Thornweald Archer</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUktabi%5D+%5BDrake%5D">Uktabi Drake</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWormwood%5D+%5BDryad%5D">Wormwood Dryad</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (3)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEdge%5D+%5Bof%5D+%5BAutumn%5D">Edge of Autumn</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHarmonize%5D">Harmonize</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMwonvuli%5D+%5BAcid-Moss%5D">Mwonvuli Acid-Moss</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (4)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRiddle%5D+%5Bof%5D+%5BLightning%5D">Riddle of Lightning</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEvolution%5D+%5BCharm%5D">Evolution Charm</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWrap%5D+%5Bin%5D+%5BVigor%5D">Wrap in Vigor</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (2)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlowstone%5D+%5BEmbrace%5D">Flowstone Embrace</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUtopia%5D+%5BVow%5D">Utopia Vow</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (18)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArena%5D">Arena</a></li>
+<li data-quantity="7"><span class="archive-deck-quantity">7</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D">Mountain</a></li>
+<li data-quantity="9"><span class="archive-deck-quantity">9</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D">Forest</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLlanowar%5D+%5BReborn%5D">Llanowar Reborn</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 The rest of the draft was an auto-pilot, without any decisions to make. I managed to pick up a crucial [Edge of Autumn](https://web.archive.org/web/20070724000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Edge+of+Autumn) and the ever-pleasing, slot-filling [Nessian Courser](https://web.archive.org/web/20070724000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nessian+Courser). The land wheeled and a late [Wrap in Vigor](https://web.archive.org/web/20070724000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wrap+in+Vigor) made it into the deck as its sole combat trick. I cut the [Grinning Ignus](https://web.archive.org/web/20070724000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grinning+Ignus) in favour of the [Mwonvuli Acid-Moss](https://web.archive.org/web/20070724000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mwonvuli+Acid-Moss) as I feel it has less impact on the game.
 

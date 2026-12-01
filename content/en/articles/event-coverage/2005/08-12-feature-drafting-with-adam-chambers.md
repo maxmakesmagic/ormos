@@ -106,109 +106,69 @@ Chambers' picks in all caps, other key cards listed.
 
 This is the main deck that he decided to play in the end after about 30 seconds of deck building:
 
-#### Adam Chambers
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (16)
-
-1 [Kiku, Night's Flower](https://web.archive.org/web/20050812000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKiku,%5D+%5BNight%5D+%5BFlower%5D) 1 [Kami of Empty Graves](https://web.archive.org/web/20050812000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKami%5D+%5Bof%5D+%5BEmpty%5D+%5BGraves%5D) 1 [Teller of Tales](https://web.archive.org/web/20050812000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTeller%5D+%5Bof%5D+%5BTales%5D) 1 [Nezumi Graverobber](https://web.archive.org/web/20050812000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNezumi%5D+%5BGraverobber%5D) 1 [Kami of the Waning Moon](https://web.archive.org/web/20050812000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKami%5D+%5Bof%5D+%5Bthe%5D+%5BWaning%5D+%5BMoon%5D) 1 [Takenuma Bleeder](https://web.archive.org/web/20050812000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTakenuma%5D+%5BBleeder%5D) 1 [Mistblade Shinobi](https://web.archive.org/web/20050812000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMistblade%5D+%5BShinobi%5D) 1 [Skullsnatcher](https://web.archive.org/web/20050812000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkullsnatcher%5D) 1 [Ninja of the Deep Hours](https://web.archive.org/web/20050812000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNinja%5D+%5Bof%5D+%5Bthe%5D+%5BDeep%5D+%5BHours%5D) 1 [Hired Muscle](https://web.archive.org/web/20050812000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHired%5D+%5BMuscle%5D) 2 [Quillmane Baku](https://web.archive.org/web/20050812000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BQuillmane%5D+%5BBaku%5D) 1 [Crawling Filth](https://web.archive.org/web/20050812000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrawling%5D+%5BFilth%5D) 1 [Ghost-Lit Stalker](https://web.archive.org/web/20050812000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGhost-Lit%5D+%5BStalker%5D) 1 [Deathmask Nezumi](https://web.archive.org/web/20050812000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeathmask%5D+%5BNezumi%5D) 1 [Kuro's Taken](https://web.archive.org/web/20050812000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKuro%5D+%5BTaken%5D) 
-
-##### Sorcery (1)
-
-1 [Sink into Takenuma](https://web.archive.org/web/20050812000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSink%5D+%5Binto%5D+%5BTakenuma%5D) 
-
-##### Instant (2)
-
-1 [Rend Spirit](https://web.archive.org/web/20050812000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRend%5D+%5BSpirit%5D) 1 [Hisoka's Defiance](https://web.archive.org/web/20050812000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHisoka%5D+%5BDefiance%5D) 
-
-##### Artifact (1)
-
-1 [No-Dachi](https://web.archive.org/web/20050812000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNo-Dachi%5D) 
-
-##### Enchantment (2)
-
-1 [Phantom Wings](https://web.archive.org/web/20050812000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPhantom%5D+%5BWings%5D) 1 [Kagemaro's Clutch](https://web.archive.org/web/20050812000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKagemaro%5D+%5BClutch%5D) 
-
-##### Land (18)
-
-10 [Swamp](https://web.archive.org/web/20050812000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 8 [Island](https://web.archive.org/web/20050812000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 
-
-40 Cards 
-
-##### Blue (7)
-
-1 [Teller of Tales](https://web.archive.org/web/20050812000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTeller%5D+%5Bof%5D+%5BTales%5D) 1 [Mistblade Shinobi](https://web.archive.org/web/20050812000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMistblade%5D+%5BShinobi%5D) 1 [Ninja of the Deep Hours](https://web.archive.org/web/20050812000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNinja%5D+%5Bof%5D+%5Bthe%5D+%5BDeep%5D+%5BHours%5D) 2 [Quillmane Baku](https://web.archive.org/web/20050812000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BQuillmane%5D+%5BBaku%5D) 1 [Hisoka's Defiance](https://web.archive.org/web/20050812000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHisoka%5D+%5BDefiance%5D) 1 [Phantom Wings](https://web.archive.org/web/20050812000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPhantom%5D+%5BWings%5D) 
-
-##### Black (14)
-
-1 [Kiku, Night's Flower](https://web.archive.org/web/20050812000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKiku,%5D+%5BNight%5D+%5BFlower%5D) 1 [Kami of Empty Graves](https://web.archive.org/web/20050812000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKami%5D+%5Bof%5D+%5BEmpty%5D+%5BGraves%5D) 1 [Nezumi Graverobber](https://web.archive.org/web/20050812000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNezumi%5D+%5BGraverobber%5D) 1 [Kami of the Waning Moon](https://web.archive.org/web/20050812000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKami%5D+%5Bof%5D+%5Bthe%5D+%5BWaning%5D+%5BMoon%5D) 1 [Takenuma Bleeder](https://web.archive.org/web/20050812000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTakenuma%5D+%5BBleeder%5D) 1 [Skullsnatcher](https://web.archive.org/web/20050812000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkullsnatcher%5D) 1 [Hired Muscle](https://web.archive.org/web/20050812000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHired%5D+%5BMuscle%5D) 1 [Crawling Filth](https://web.archive.org/web/20050812000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrawling%5D+%5BFilth%5D) 1 [Ghost-Lit Stalker](https://web.archive.org/web/20050812000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGhost-Lit%5D+%5BStalker%5D) 1 [Deathmask Nezumi](https://web.archive.org/web/20050812000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeathmask%5D+%5BNezumi%5D) 1 [Kuro's Taken](https://web.archive.org/web/20050812000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKuro%5D+%5BTaken%5D) 1 [Rend Spirit](https://web.archive.org/web/20050812000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRend%5D+%5BSpirit%5D) 1 [Kagemaro's Clutch](https://web.archive.org/web/20050812000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKagemaro%5D+%5BClutch%5D) 1 [Sink into Takenuma](https://web.archive.org/web/20050812000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSink%5D+%5Binto%5D+%5BTakenuma%5D) 
-
-##### Colorless (19)
-
-10 [Swamp](https://web.archive.org/web/20050812000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 8 [Island](https://web.archive.org/web/20050812000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 1 [No-Dachi](https://web.archive.org/web/20050812000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNo-Dachi%5D) 
-
-40 Cards 
-
-##### 1 (1)
-
-1 [Ghost-Lit Stalker](https://web.archive.org/web/20050812000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGhost-Lit%5D+%5BStalker%5D) 
-
-##### 2 (7)
-
-1 [Kiku, Night's Flower](https://web.archive.org/web/20050812000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKiku,%5D+%5BNight%5D+%5BFlower%5D) 1 [Nezumi Graverobber](https://web.archive.org/web/20050812000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNezumi%5D+%5BGraverobber%5D) 1 [Skullsnatcher](https://web.archive.org/web/20050812000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkullsnatcher%5D) 1 [Kuro's Taken](https://web.archive.org/web/20050812000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKuro%5D+%5BTaken%5D) 1 [Hisoka's Defiance](https://web.archive.org/web/20050812000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHisoka%5D+%5BDefiance%5D) 1 [No-Dachi](https://web.archive.org/web/20050812000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNo-Dachi%5D) 1 [Phantom Wings](https://web.archive.org/web/20050812000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPhantom%5D+%5BWings%5D) 
-
-##### 3 (6)
-
-1 [Kami of the Waning Moon](https://web.archive.org/web/20050812000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKami%5D+%5Bof%5D+%5Bthe%5D+%5BWaning%5D+%5BMoon%5D) 1 [Takenuma Bleeder](https://web.archive.org/web/20050812000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTakenuma%5D+%5BBleeder%5D) 1 [Mistblade Shinobi](https://web.archive.org/web/20050812000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMistblade%5D+%5BShinobi%5D) 1 [Hired Muscle](https://web.archive.org/web/20050812000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHired%5D+%5BMuscle%5D) 1 [Deathmask Nezumi](https://web.archive.org/web/20050812000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeathmask%5D+%5BNezumi%5D) 1 [Rend Spirit](https://web.archive.org/web/20050812000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRend%5D+%5BSpirit%5D) 
-
-##### 4 (4)
-
-1 [Kami of Empty Graves](https://web.archive.org/web/20050812000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKami%5D+%5Bof%5D+%5BEmpty%5D+%5BGraves%5D) 1 [Ninja of the Deep Hours](https://web.archive.org/web/20050812000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNinja%5D+%5Bof%5D+%5Bthe%5D+%5BDeep%5D+%5BHours%5D) 1 [Kagemaro's Clutch](https://web.archive.org/web/20050812000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKagemaro%5D+%5BClutch%5D) 1 [Sink into Takenuma](https://web.archive.org/web/20050812000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSink%5D+%5Binto%5D+%5BTakenuma%5D) 
-
-##### 5 (3)
-
-1 [Teller of Tales](https://web.archive.org/web/20050812000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTeller%5D+%5Bof%5D+%5BTales%5D) 2 [Quillmane Baku](https://web.archive.org/web/20050812000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BQuillmane%5D+%5BBaku%5D) 
-
-##### 6 (1)
-
-1 [Crawling Filth](https://web.archive.org/web/20050812000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrawling%5D+%5BFilth%5D) 
-
-22 Cards 
-
-##### Common (35)
-
-10 [Swamp](https://web.archive.org/web/20050812000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 8 [Island](https://web.archive.org/web/20050812000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 1 [Kami of Empty Graves](https://web.archive.org/web/20050812000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKami%5D+%5Bof%5D+%5BEmpty%5D+%5BGraves%5D) 1 [Teller of Tales](https://web.archive.org/web/20050812000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTeller%5D+%5Bof%5D+%5BTales%5D) 1 [Kami of the Waning Moon](https://web.archive.org/web/20050812000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKami%5D+%5Bof%5D+%5Bthe%5D+%5BWaning%5D+%5BMoon%5D) 1 [Takenuma Bleeder](https://web.archive.org/web/20050812000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTakenuma%5D+%5BBleeder%5D) 1 [Mistblade Shinobi](https://web.archive.org/web/20050812000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMistblade%5D+%5BShinobi%5D) 1 [Skullsnatcher](https://web.archive.org/web/20050812000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkullsnatcher%5D) 1 [Ninja of the Deep Hours](https://web.archive.org/web/20050812000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNinja%5D+%5Bof%5D+%5Bthe%5D+%5BDeep%5D+%5BHours%5D) 2 [Quillmane Baku](https://web.archive.org/web/20050812000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BQuillmane%5D+%5BBaku%5D) 1 [Crawling Filth](https://web.archive.org/web/20050812000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrawling%5D+%5BFilth%5D) 1 [Deathmask Nezumi](https://web.archive.org/web/20050812000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeathmask%5D+%5BNezumi%5D) 1 [Kuro's Taken](https://web.archive.org/web/20050812000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKuro%5D+%5BTaken%5D) 1 [Rend Spirit](https://web.archive.org/web/20050812000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRend%5D+%5BSpirit%5D) 1 [Hisoka's Defiance](https://web.archive.org/web/20050812000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHisoka%5D+%5BDefiance%5D) 1 [Phantom Wings](https://web.archive.org/web/20050812000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPhantom%5D+%5BWings%5D) 1 [Kagemaro's Clutch](https://web.archive.org/web/20050812000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKagemaro%5D+%5BClutch%5D) 1 [Sink into Takenuma](https://web.archive.org/web/20050812000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSink%5D+%5Binto%5D+%5BTakenuma%5D) 
-
-##### Uncommon (4)
-
-1 [Nezumi Graverobber](https://web.archive.org/web/20050812000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNezumi%5D+%5BGraverobber%5D) 1 [Hired Muscle](https://web.archive.org/web/20050812000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHired%5D+%5BMuscle%5D) 1 [Ghost-Lit Stalker](https://web.archive.org/web/20050812000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGhost-Lit%5D+%5BStalker%5D) 1 [No-Dachi](https://web.archive.org/web/20050812000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNo-Dachi%5D) 
-
-##### Rare (1)
-
-1 [Kiku, Night's Flower](https://web.archive.org/web/20050812000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKiku,%5D+%5BNight%5D+%5BFlower%5D) 
-
-40 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-
-[Deal Another Hand](https://web.archive.org/web/20050812000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=No-Dachi)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Nezumi+Graverobber)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Kagemaro%27s+Clutch)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Rend+Spirit)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-
-a:23:{i:0;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"10";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:5:"Swamp";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"8";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Island";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Kiku, Night's Flower";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Kami of Empty Graves";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Teller of Tales";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Nezumi Graverobber";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:23:"Kami of the Waning Moon";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Takenuma Bleeder";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Mistblade Shinobi";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Skullsnatcher";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:23:"Ninja of the Deep Hours";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Hired Muscle";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Quillmane Baku";s:22:"field\_card\_image\_front";a:0:{}}}i:13;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Crawling Filth";s:22:"field\_card\_image\_front";a:0:{}}}i:14;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Ghost-Lit Stalker";s:22:"field\_card\_image\_front";a:0:{}}}i:15;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Deathmask Nezumi";s:22:"field\_card\_image\_front";a:0:{}}}i:16;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Kuro's Taken";s:22:"field\_card\_image\_front";a:0:{}}}i:17;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Rend Spirit";s:22:"field\_card\_image\_front";a:0:{}}}i:18;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Hisoka's Defiance";s:22:"field\_card\_image\_front";a:0:{}}}i:19;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"No-Dachi";s:22:"field\_card\_image\_front";a:0:{}}}i:20;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Phantom Wings";s:22:"field\_card\_image\_front";a:0:{}}}i:21;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Kagemaro's Clutch";s:22:"field\_card\_image\_front";a:0:{}}}i:22;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Sink into Takenuma";s:22:"field\_card\_image\_front";a:0:{}}}} 
+<section class="archive-deck" data-deck id="adam_chambers">
+<h2>Adam Chambers</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (40)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (16)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKiku,%5D+%5BNight%5D+%5BFlower%5D">Kiku, Night's Flower</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKami%5D+%5Bof%5D+%5BEmpty%5D+%5BGraves%5D">Kami of Empty Graves</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTeller%5D+%5Bof%5D+%5BTales%5D">Teller of Tales</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNezumi%5D+%5BGraverobber%5D">Nezumi Graverobber</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKami%5D+%5Bof%5D+%5Bthe%5D+%5BWaning%5D+%5BMoon%5D">Kami of the Waning Moon</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTakenuma%5D+%5BBleeder%5D">Takenuma Bleeder</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMistblade%5D+%5BShinobi%5D">Mistblade Shinobi</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkullsnatcher%5D">Skullsnatcher</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNinja%5D+%5Bof%5D+%5Bthe%5D+%5BDeep%5D+%5BHours%5D">Ninja of the Deep Hours</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHired%5D+%5BMuscle%5D">Hired Muscle</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BQuillmane%5D+%5BBaku%5D">Quillmane Baku</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrawling%5D+%5BFilth%5D">Crawling Filth</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGhost-Lit%5D+%5BStalker%5D">Ghost-Lit Stalker</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeathmask%5D+%5BNezumi%5D">Deathmask Nezumi</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKuro%5D+%5BTaken%5D">Kuro's Taken</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (1)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSink%5D+%5Binto%5D+%5BTakenuma%5D">Sink into Takenuma</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (2)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRend%5D+%5BSpirit%5D">Rend Spirit</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHisoka%5D+%5BDefiance%5D">Hisoka's Defiance</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (1)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNo-Dachi%5D">No-Dachi</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (2)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPhantom%5D+%5BWings%5D">Phantom Wings</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKagemaro%5D+%5BClutch%5D">Kagemaro's Clutch</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (18)</h4>
+<ul>
+<li data-quantity="10"><span class="archive-deck-quantity">10</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D">Swamp</a></li>
+<li data-quantity="8"><span class="archive-deck-quantity">8</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D">Island</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 So his deck isn't too hot but it doesn't seem like there is much more he could have done. Black was obviously the best colour for him to be in, as the fourth-pick Kiku shows, and also the fifth-pick Clutch in pack 3, he was just very unlucky that there were no powerful black cards opened in pack 3 by the guys seated in all four spaces to his right.
 

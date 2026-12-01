@@ -172,121 +172,78 @@ Three of [the Wishes from *Judgment*](https://web.archive.org/web/20040929000000
 
 With all of this in mind, I give you an Extended deck that is tourney legal for the format that will be played at the upcoming Pro-Tour Columbus. I know that this is a rough-cut version of what could be done with [Uyo, Silent Prophet](https://web.archive.org/web/20040929000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Uyo%2C+Silent+Prophet), but it is an excellent first draft. I used some of the ideas of Twin Cities' **Magic**-man “Haji” Mark Haase. Hopefully, he won't mind me stealing from him a little bit.
 
-#### Turbo-Uyo-Land
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (9)
-
-3 [Uyo, Silent Prophet](https://web.archive.org/web/20040929000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUyo,%5D+%5BSilent%5D+%5BProphet%5D) 3 [Azusa, Lost but Seeking](https://web.archive.org/web/20040929000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAzusa,%5D+%5BLost%5D+%5Bbut%5D+%5BSeeking%5D) 3 [Eternal Witness](https://web.archive.org/web/20040929000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEternal%5D+%5BWitness%5D) 
-
-##### Sorcery (11)
-
-4 [Living Wish](https://web.archive.org/web/20040929000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLiving%5D+%5BWish%5D) 4 [Time Warp](https://web.archive.org/web/20040929000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTime%5D+%5BWarp%5D) 3 [Nostalgic Dreams](https://web.archive.org/web/20040929000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNostalgic%5D+%5BDreams%5D) 
-
-##### Instant (8)
-
-4 [Intuition](https://web.archive.org/web/20040929000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIntuition%5D) 4 [Accumulated Knowledge](https://web.archive.org/web/20040929000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAccumulated%5D+%5BKnowledge%5D) 
-
-##### Artifact (4)
-
-4 [Horn of Greed](https://web.archive.org/web/20040929000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHorn%5D+%5Bof%5D+%5BGreed%5D) 
-
-##### Enchantment (4)
-
-4 [Exploration](https://web.archive.org/web/20040929000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BExploration%5D) 
-
-##### Land (24)
-
-4 [Yavimaya Coast](https://web.archive.org/web/20040929000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BYavimaya%5D+%5BCoast%5D) 11 [Forest](https://web.archive.org/web/20040929000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 9 [Island](https://web.archive.org/web/20040929000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 
-
-60 Cards 
-
-##### Sideboard (15)
-
-1 [Uyo, Silent Prophet](https://web.archive.org/web/20040929000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUyo,%5D+%5BSilent%5D+%5BProphet%5D) 1 [Azusa, Lost but Seeking](https://web.archive.org/web/20040929000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAzusa,%5D+%5BLost%5D+%5Bbut%5D+%5BSeeking%5D) 1 [Eternal Witness](https://web.archive.org/web/20040929000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEternal%5D+%5BWitness%5D) 1 [Nantuko Cultivator](https://web.archive.org/web/20040929000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNantuko%5D+%5BCultivator%5D) 1 [Dust Bowl](https://web.archive.org/web/20040929000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDust%5D+%5BBowl%5D) 1 [Masticore](https://web.archive.org/web/20040929000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMasticore%5D) 1 [Silklash Spider](https://web.archive.org/web/20040929000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSilklash%5D+%5BSpider%5D) 1 [Palinchron](https://web.archive.org/web/20040929000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPalinchron%5D) 4 [Waterfront Bouncer](https://web.archive.org/web/20040929000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWaterfront%5D+%5BBouncer%5D) 1 [Boseiju, Who Shelters All](https://web.archive.org/web/20040929000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBoseiju,%5D+%5BWho%5D+%5BShelters%5D+%5BAll%5D) 1 [Dosan the Falling Leaf](https://web.archive.org/web/20040929000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDosan%5D+%5Bthe%5D+%5BFalling%5D+%5BLeaf%5D) 1 [Genesis](https://web.archive.org/web/20040929000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGenesis%5D) 
-
-##### Blue (21)
-
-4 [Uyo, Silent Prophet](https://web.archive.org/web/20040929000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUyo,%5D+%5BSilent%5D+%5BProphet%5D) 4 [Time Warp](https://web.archive.org/web/20040929000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTime%5D+%5BWarp%5D) 4 [Intuition](https://web.archive.org/web/20040929000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIntuition%5D) 4 [Accumulated Knowledge](https://web.archive.org/web/20040929000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAccumulated%5D+%5BKnowledge%5D) 1 [Palinchron](https://web.archive.org/web/20040929000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPalinchron%5D) 4 [Waterfront Bouncer](https://web.archive.org/web/20040929000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWaterfront%5D+%5BBouncer%5D) 
-
-##### Green (23)
-
-4 [Azusa, Lost but Seeking](https://web.archive.org/web/20040929000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAzusa,%5D+%5BLost%5D+%5Bbut%5D+%5BSeeking%5D) 4 [Eternal Witness](https://web.archive.org/web/20040929000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEternal%5D+%5BWitness%5D) 4 [Exploration](https://web.archive.org/web/20040929000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BExploration%5D) 4 [Living Wish](https://web.archive.org/web/20040929000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLiving%5D+%5BWish%5D) 3 [Nostalgic Dreams](https://web.archive.org/web/20040929000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNostalgic%5D+%5BDreams%5D) 1 [Nantuko Cultivator](https://web.archive.org/web/20040929000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNantuko%5D+%5BCultivator%5D) 1 [Silklash Spider](https://web.archive.org/web/20040929000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSilklash%5D+%5BSpider%5D) 1 [Dosan the Falling Leaf](https://web.archive.org/web/20040929000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDosan%5D+%5Bthe%5D+%5BFalling%5D+%5BLeaf%5D) 1 [Genesis](https://web.archive.org/web/20040929000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGenesis%5D) 
-
-##### Colorless (31)
-
-4 [Yavimaya Coast](https://web.archive.org/web/20040929000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BYavimaya%5D+%5BCoast%5D) 11 [Forest](https://web.archive.org/web/20040929000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 9 [Island](https://web.archive.org/web/20040929000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 4 [Horn of Greed](https://web.archive.org/web/20040929000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHorn%5D+%5Bof%5D+%5BGreed%5D) 1 [Dust Bowl](https://web.archive.org/web/20040929000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDust%5D+%5BBowl%5D) 1 [Masticore](https://web.archive.org/web/20040929000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMasticore%5D) 1 [Boseiju, Who Shelters All](https://web.archive.org/web/20040929000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBoseiju,%5D+%5BWho%5D+%5BShelters%5D+%5BAll%5D) 
-
-75 Cards 
-
-##### 1 (4)
-
-4 [Exploration](https://web.archive.org/web/20040929000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BExploration%5D) 
-
-##### 2 (15)
-
-4 [Living Wish](https://web.archive.org/web/20040929000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLiving%5D+%5BWish%5D) 4 [Accumulated Knowledge](https://web.archive.org/web/20040929000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAccumulated%5D+%5BKnowledge%5D) 3 [Nostalgic Dreams](https://web.archive.org/web/20040929000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNostalgic%5D+%5BDreams%5D) 4 [Waterfront Bouncer](https://web.archive.org/web/20040929000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWaterfront%5D+%5BBouncer%5D) 
-
-##### 3 (17)
-
-4 [Azusa, Lost but Seeking](https://web.archive.org/web/20040929000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAzusa,%5D+%5BLost%5D+%5Bbut%5D+%5BSeeking%5D) 4 [Eternal Witness](https://web.archive.org/web/20040929000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEternal%5D+%5BWitness%5D) 4 [Horn of Greed](https://web.archive.org/web/20040929000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHorn%5D+%5Bof%5D+%5BGreed%5D) 4 [Intuition](https://web.archive.org/web/20040929000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIntuition%5D) 1 [Dosan the Falling Leaf](https://web.archive.org/web/20040929000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDosan%5D+%5Bthe%5D+%5BFalling%5D+%5BLeaf%5D) 
-
-##### 4 (2)
-
-1 [Nantuko Cultivator](https://web.archive.org/web/20040929000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNantuko%5D+%5BCultivator%5D) 1 [Masticore](https://web.archive.org/web/20040929000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMasticore%5D) 
-
-##### 5 (6)
-
-4 [Time Warp](https://web.archive.org/web/20040929000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTime%5D+%5BWarp%5D) 1 [Silklash Spider](https://web.archive.org/web/20040929000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSilklash%5D+%5BSpider%5D) 1 [Genesis](https://web.archive.org/web/20040929000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGenesis%5D) 
-
-##### 6 (4)
-
-4 [Uyo, Silent Prophet](https://web.archive.org/web/20040929000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUyo,%5D+%5BSilent%5D+%5BProphet%5D) 
-
-##### 7 (1)
-
-1 [Palinchron](https://web.archive.org/web/20040929000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPalinchron%5D) 
-
-49 Cards 
-
-##### Common (24)
-
-11 [Forest](https://web.archive.org/web/20040929000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 9 [Island](https://web.archive.org/web/20040929000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 4 [Accumulated Knowledge](https://web.archive.org/web/20040929000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAccumulated%5D+%5BKnowledge%5D) 
-
-##### Uncommon (12)
-
-4 [Eternal Witness](https://web.archive.org/web/20040929000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEternal%5D+%5BWitness%5D) 3 [Nostalgic Dreams](https://web.archive.org/web/20040929000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNostalgic%5D+%5BDreams%5D) 1 [Nantuko Cultivator](https://web.archive.org/web/20040929000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNantuko%5D+%5BCultivator%5D) 4 [Waterfront Bouncer](https://web.archive.org/web/20040929000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWaterfront%5D+%5BBouncer%5D) 
-
-##### Rare (33)
-
-4 [Yavimaya Coast](https://web.archive.org/web/20040929000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BYavimaya%5D+%5BCoast%5D) 4 [Uyo, Silent Prophet](https://web.archive.org/web/20040929000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUyo,%5D+%5BSilent%5D+%5BProphet%5D) 4 [Azusa, Lost but Seeking](https://web.archive.org/web/20040929000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAzusa,%5D+%5BLost%5D+%5Bbut%5D+%5BSeeking%5D) 4 [Exploration](https://web.archive.org/web/20040929000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BExploration%5D) 4 [Horn of Greed](https://web.archive.org/web/20040929000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHorn%5D+%5Bof%5D+%5BGreed%5D) 4 [Living Wish](https://web.archive.org/web/20040929000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLiving%5D+%5BWish%5D) 4 [Intuition](https://web.archive.org/web/20040929000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIntuition%5D) 1 [Masticore](https://web.archive.org/web/20040929000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMasticore%5D) 1 [Silklash Spider](https://web.archive.org/web/20040929000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSilklash%5D+%5BSpider%5D) 1 [Palinchron](https://web.archive.org/web/20040929000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPalinchron%5D) 1 [Dosan the Falling Leaf](https://web.archive.org/web/20040929000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDosan%5D+%5Bthe%5D+%5BFalling%5D+%5BLeaf%5D) 1 [Genesis](https://web.archive.org/web/20040929000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGenesis%5D) 
-
-##### Mythic (6)
-
-4 [Time Warp](https://web.archive.org/web/20040929000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTime%5D+%5BWarp%5D) 1 [Dust Bowl](https://web.archive.org/web/20040929000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDust%5D+%5BBowl%5D) 1 [Boseiju, Who Shelters All](https://web.archive.org/web/20040929000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBoseiju,%5D+%5BWho%5D+%5BShelters%5D+%5BAll%5D) 
-
-75 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Yavimaya+Coast)
-
-[Deal Another Hand](https://web.archive.org/web/20040929000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Azusa%2C+Lost+but+Seeking)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Accumulated+Knowledge)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Exploration)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Eternal+Witness)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Intuition)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Yavimaya+Coast)
-
-a:22:{i:0;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Yavimaya Coast";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";}i:1;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Forest";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"11";}i:2;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Island";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"9";}i:3;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Uyo, Silent Prophet";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";}i:4;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:23:"Azusa, Lost but Seeking";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";}i:5;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Eternal Witness";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";}i:6;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Exploration";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"4";}i:7;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Horn of Greed";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"4";}i:8;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Living Wish";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";}i:9;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Time Warp";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";}i:10;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Intuition";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";}i:11;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:21:"Accumulated Knowledge";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";}i:12;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Nostalgic Dreams";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"3";}i:13;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Nantuko Cultivator";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";i:0;}i:14;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Dust Bowl";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";i:0;}i:15;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Masticore";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";i:0;}i:16;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Silklash Spider";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";i:0;}i:17;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Palinchron";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";i:0;}i:18;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Waterfront Bouncer";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";i:0;}i:19;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:25:"Boseiju, Who Shelters All";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";i:0;}i:20;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:22:"Dosan the Falling Leaf";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";i:0;}i:21;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:7:"Genesis";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";i:0;}} 
+<section class="archive-deck" data-deck id="turbo-uyo-land">
+<h2>Turbo-Uyo-Land</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (9)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUyo,%5D+%5BSilent%5D+%5BProphet%5D">Uyo, Silent Prophet</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAzusa,%5D+%5BLost%5D+%5Bbut%5D+%5BSeeking%5D">Azusa, Lost but Seeking</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEternal%5D+%5BWitness%5D">Eternal Witness</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (11)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLiving%5D+%5BWish%5D">Living Wish</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTime%5D+%5BWarp%5D">Time Warp</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNostalgic%5D+%5BDreams%5D">Nostalgic Dreams</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (8)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIntuition%5D">Intuition</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAccumulated%5D+%5BKnowledge%5D">Accumulated Knowledge</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHorn%5D+%5Bof%5D+%5BGreed%5D">Horn of Greed</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BExploration%5D">Exploration</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (24)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BYavimaya%5D+%5BCoast%5D">Yavimaya Coast</a></li>
+<li data-quantity="11"><span class="archive-deck-quantity">11</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D">Forest</a></li>
+<li data-quantity="9"><span class="archive-deck-quantity">9</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D">Island</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (15)</h3>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUyo,%5D+%5BSilent%5D+%5BProphet%5D">Uyo, Silent Prophet</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAzusa,%5D+%5BLost%5D+%5Bbut%5D+%5BSeeking%5D">Azusa, Lost but Seeking</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEternal%5D+%5BWitness%5D">Eternal Witness</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNantuko%5D+%5BCultivator%5D">Nantuko Cultivator</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDust%5D+%5BBowl%5D">Dust Bowl</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMasticore%5D">Masticore</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSilklash%5D+%5BSpider%5D">Silklash Spider</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPalinchron%5D">Palinchron</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWaterfront%5D+%5BBouncer%5D">Waterfront Bouncer</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBoseiju,%5D+%5BWho%5D+%5BShelters%5D+%5BAll%5D">Boseiju, Who Shelters All</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDosan%5D+%5Bthe%5D+%5BFalling%5D+%5BLeaf%5D">Dosan the Falling Leaf</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGenesis%5D">Genesis</a></li>
+</ul>
+</div>
+</div>
+</div>
+</section>
 
 This deck works on a lot of different levels. First of all, the Wish board allows it to effectively run seven copies of Uyo, [Eternal Witness](https://web.archive.org/web/20040929000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Eternal+Witness), and Azusa. Wishes also give the deck access to a lot of “answer” cards, depending on the situation.
 

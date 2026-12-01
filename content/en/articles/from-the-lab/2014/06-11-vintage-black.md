@@ -109,113 +109,62 @@ If you have [Necropotence](https://web.archive.org/web/20140611000000/https://ga
 
 Finally, [Coalition Relic](https://web.archive.org/web/20140611000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Coalition+Relic) and [Dark Ritual](https://web.archive.org/web/20140611000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dark+Ritual) help you get the six mana to cast [Yawgmoth's Bargain](https://web.archive.org/web/20140611000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Yawgmoth%27s+Bargain) on turn four, which could potentially allow you to kill your opponent immediately. You can also wait until the following turn so you have the mana to cast [Artful Dodge](https://web.archive.org/web/20140611000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Artful+Dodge) if necessary.
 
-#### Yawgmatog
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (8)
-
-4 [Psychatog](https://web.archive.org/web/20140611000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPsychatog%5D) 4 [Wild Mongrel](https://web.archive.org/web/20140611000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWild%5D+%5BMongrel%5D) 
-
-##### Sorcery (4)
-
-4 [Artful Dodge](https://web.archive.org/web/20140611000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArtful%5D+%5BDodge%5D) 
-
-##### Instant (12)
-
-4 [Dark Ritual](https://web.archive.org/web/20140611000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDark%5D+%5BRitual%5D) 4 [Darkness](https://web.archive.org/web/20140611000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDarkness%5D) 4 [Fog](https://web.archive.org/web/20140611000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFog%5D) 
-
-##### Artifact (4)
-
-4 [Coalition Relic](https://web.archive.org/web/20140611000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCoalition%5D+%5BRelic%5D) 
-
-##### Enchantment (8)
-
-4 [Necropotence](https://web.archive.org/web/20140611000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNecropotence%5D) 4 [Yawgmoth's Bargain](https://web.archive.org/web/20140611000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BYawgmoth%5D+%5BBargain%5D) 
-
-##### Land (24)
-
-4 [Bayou](https://web.archive.org/web/20140611000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBayou%5D) 2 [Misty Rainforest](https://web.archive.org/web/20140611000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMisty%5D+%5BRainforest%5D) 4 [Polluted Delta](https://web.archive.org/web/20140611000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPolluted%5D+%5BDelta%5D) 4 [Reliquary Tower](https://web.archive.org/web/20140611000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReliquary%5D+%5BTower%5D) 2 [Tropical Island](https://web.archive.org/web/20140611000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTropical%5D+%5BIsland%5D) 4 [Underground Sea](https://web.archive.org/web/20140611000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUnderground%5D+%5BSea%5D) 4 [Verdant Catacombs](https://web.archive.org/web/20140611000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVerdant%5D+%5BCatacombs%5D) 
-
-60 Cards 
-
-##### Blue (4)
-
-4 [Artful Dodge](https://web.archive.org/web/20140611000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArtful%5D+%5BDodge%5D) 
-
-##### Black (16)
-
-4 [Dark Ritual](https://web.archive.org/web/20140611000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDark%5D+%5BRitual%5D) 4 [Darkness](https://web.archive.org/web/20140611000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDarkness%5D) 4 [Necropotence](https://web.archive.org/web/20140611000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNecropotence%5D) 4 [Yawgmoth's Bargain](https://web.archive.org/web/20140611000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BYawgmoth%5D+%5BBargain%5D) 
-
-##### Green (8)
-
-4 [Wild Mongrel](https://web.archive.org/web/20140611000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWild%5D+%5BMongrel%5D) 4 [Fog](https://web.archive.org/web/20140611000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFog%5D) 
-
-##### Multi colored (4)
-
-4 [Psychatog](https://web.archive.org/web/20140611000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPsychatog%5D) 
-
-##### Colorless (28)
-
-4 [Bayou](https://web.archive.org/web/20140611000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBayou%5D) 2 [Misty Rainforest](https://web.archive.org/web/20140611000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMisty%5D+%5BRainforest%5D) 4 [Polluted Delta](https://web.archive.org/web/20140611000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPolluted%5D+%5BDelta%5D) 4 [Reliquary Tower](https://web.archive.org/web/20140611000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReliquary%5D+%5BTower%5D) 2 [Tropical Island](https://web.archive.org/web/20140611000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTropical%5D+%5BIsland%5D) 4 [Underground Sea](https://web.archive.org/web/20140611000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUnderground%5D+%5BSea%5D) 4 [Verdant Catacombs](https://web.archive.org/web/20140611000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVerdant%5D+%5BCatacombs%5D) 4 [Coalition Relic](https://web.archive.org/web/20140611000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCoalition%5D+%5BRelic%5D) 
-
-60 Cards 
-
-##### 1 (16)
-
-4 [Artful Dodge](https://web.archive.org/web/20140611000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArtful%5D+%5BDodge%5D) 4 [Dark Ritual](https://web.archive.org/web/20140611000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDark%5D+%5BRitual%5D) 4 [Darkness](https://web.archive.org/web/20140611000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDarkness%5D) 4 [Fog](https://web.archive.org/web/20140611000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFog%5D) 
-
-##### 2 (4)
-
-4 [Wild Mongrel](https://web.archive.org/web/20140611000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWild%5D+%5BMongrel%5D) 
-
-##### 3 (12)
-
-4 [Psychatog](https://web.archive.org/web/20140611000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPsychatog%5D) 4 [Coalition Relic](https://web.archive.org/web/20140611000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCoalition%5D+%5BRelic%5D) 4 [Necropotence](https://web.archive.org/web/20140611000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNecropotence%5D) 
-
-##### 6 (4)
-
-4 [Yawgmoth's Bargain](https://web.archive.org/web/20140611000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BYawgmoth%5D+%5BBargain%5D) 
-
-36 Cards 
-
-##### Common (16)
-
-4 [Wild Mongrel](https://web.archive.org/web/20140611000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWild%5D+%5BMongrel%5D) 4 [Artful Dodge](https://web.archive.org/web/20140611000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArtful%5D+%5BDodge%5D) 4 [Darkness](https://web.archive.org/web/20140611000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDarkness%5D) 4 [Fog](https://web.archive.org/web/20140611000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFog%5D) 
-
-##### Uncommon (8)
-
-4 [Reliquary Tower](https://web.archive.org/web/20140611000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReliquary%5D+%5BTower%5D) 4 [Psychatog](https://web.archive.org/web/20140611000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPsychatog%5D) 
-
-##### Rare (24)
-
-4 [Bayou](https://web.archive.org/web/20140611000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBayou%5D) 2 [Misty Rainforest](https://web.archive.org/web/20140611000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMisty%5D+%5BRainforest%5D) 2 [Tropical Island](https://web.archive.org/web/20140611000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTropical%5D+%5BIsland%5D) 4 [Underground Sea](https://web.archive.org/web/20140611000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUnderground%5D+%5BSea%5D) 4 [Verdant Catacombs](https://web.archive.org/web/20140611000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVerdant%5D+%5BCatacombs%5D) 4 [Coalition Relic](https://web.archive.org/web/20140611000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCoalition%5D+%5BRelic%5D) 4 [Dark Ritual](https://web.archive.org/web/20140611000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDark%5D+%5BRitual%5D) 
-
-##### Mythic (12)
-
-4 [Polluted Delta](https://web.archive.org/web/20140611000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPolluted%5D+%5BDelta%5D) 4 [Necropotence](https://web.archive.org/web/20140611000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNecropotence%5D) 4 [Yawgmoth's Bargain](https://web.archive.org/web/20140611000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BYawgmoth%5D+%5BBargain%5D) 
-
-60 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Bayou)
-
-[Deal Another Hand](https://web.archive.org/web/20140611000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Psychatog)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Bayou)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Polluted+Delta)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Dark+Ritual)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Yawgmoth%27s+Bargain)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Coalition+Relic)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Necropotence)
-
-a:16:{i:0;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:5:"Bayou";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";}i:1;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Misty Rainforest";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"2";}i:2;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Polluted Delta";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";}i:3;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Reliquary Tower";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";}i:4;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Tropical Island";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"2";}i:5;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Underground Sea";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";}i:6;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Verdant Catacombs";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";}i:7;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Psychatog";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:8;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Wild Mongrel";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:9;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Artful Dodge";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";}i:10;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Coalition Relic";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"4";}i:11;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Dark Ritual";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";}i:12;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Darkness";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";}i:13;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:3:"Fog";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";}i:14;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Necropotence";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"4";}i:15;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Yawgmoth's Bargain";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"4";}} 
+<section class="archive-deck" data-deck id="yawgmatog">
+<h2>Yawgmatog</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (8)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPsychatog%5D">Psychatog</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWild%5D+%5BMongrel%5D">Wild Mongrel</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArtful%5D+%5BDodge%5D">Artful Dodge</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (12)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDark%5D+%5BRitual%5D">Dark Ritual</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDarkness%5D">Darkness</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFog%5D">Fog</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCoalition%5D+%5BRelic%5D">Coalition Relic</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (8)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNecropotence%5D">Necropotence</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BYawgmoth%5D+%5BBargain%5D">Yawgmoth's Bargain</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (24)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBayou%5D">Bayou</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMisty%5D+%5BRainforest%5D">Misty Rainforest</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPolluted%5D+%5BDelta%5D">Polluted Delta</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReliquary%5D+%5BTower%5D">Reliquary Tower</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTropical%5D+%5BIsland%5D">Tropical Island</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUnderground%5D+%5BSea%5D">Underground Sea</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVerdant%5D+%5BCatacombs%5D">Verdant Catacombs</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 ### Not Staying Alive
 
@@ -243,117 +192,69 @@ If you need [Living Death](https://web.archive.org/web/20140611000000/https://ga
 
 If you just need a win condition and sacrifice outlet, you can grab [Goblin Bombardment](https://web.archive.org/web/20140611000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Bombardment), [Blasting Station](https://web.archive.org/web/20140611000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blasting+Station) and [Altar of Dementia](https://web.archive.org/web/20140611000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Altar+of+Dementia) to ensure one of the three goes to your hand. If you're really short on combo pieces you can even tutor for tutors by grabbing [Gifts Ungiven](https://web.archive.org/web/20140611000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gifts+Ungiven), [Mystical Tutor](https://web.archive.org/web/20140611000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mystical+Tutor), [Gamble](https://web.archive.org/web/20140611000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gamble), and [Buried Alive](https://web.archive.org/web/20140611000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Buried+Alive), or substitute any you don't need for [Anarchist](https://web.archive.org/web/20140611000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Anarchist) to get back the ones you do.
 
-#### Death Gifts
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (9)
-
-1 [Anarchist](https://web.archive.org/web/20140611000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAnarchist%5D) 1 [Basal Sliver](https://web.archive.org/web/20140611000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBasal%5D+%5BSliver%5D) 1 [Blistergrub](https://web.archive.org/web/20140611000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlistergrub%5D) 1 [Blood Vassal](https://web.archive.org/web/20140611000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlood%5D+%5BVassal%5D) 1 [Cathodion](https://web.archive.org/web/20140611000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCathodion%5D) 1 [Izzet Chronarch](https://web.archive.org/web/20140611000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIzzet%5D+%5BChronarch%5D) 1 [Mnemonic Wall](https://web.archive.org/web/20140611000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMnemonic%5D+%5BWall%5D) 1 [Priest of Gix](https://web.archive.org/web/20140611000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPriest%5D+%5Bof%5D+%5BGix%5D) 1 [Viscera Seer](https://web.archive.org/web/20140611000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BViscera%5D+%5BSeer%5D) 
-
-##### Sorcery (12)
-
-4 [Buried Alive](https://web.archive.org/web/20140611000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBuried%5D+%5BAlive%5D) 4 [Gamble](https://web.archive.org/web/20140611000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGamble%5D) 4 [Living Death](https://web.archive.org/web/20140611000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLiving%5D+%5BDeath%5D) 
-
-##### Instant (8)
-
-4 [Gifts Ungiven](https://web.archive.org/web/20140611000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGifts%5D+%5BUngiven%5D) 4 [Mystical Tutor](https://web.archive.org/web/20140611000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMystical%5D+%5BTutor%5D) 
-
-##### Artifact (3)
-
-1 [Altar of Dementia](https://web.archive.org/web/20140611000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAltar%5D+%5Bof%5D+%5BDementia%5D) 2 [Blasting Station](https://web.archive.org/web/20140611000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlasting%5D+%5BStation%5D) 
-
-##### Enchantment (4)
-
-4 [Goblin Bombardment](https://web.archive.org/web/20140611000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BBombardment%5D) 
-
-##### Land (24)
-
-4 [Badlands](https://web.archive.org/web/20140611000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBadlands%5D) 4 [Bloodstained Mire](https://web.archive.org/web/20140611000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBloodstained%5D+%5BMire%5D) 4 [Polluted Delta](https://web.archive.org/web/20140611000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPolluted%5D+%5BDelta%5D) 4 [Scalding Tarn](https://web.archive.org/web/20140611000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScalding%5D+%5BTarn%5D) 4 [Underground Sea](https://web.archive.org/web/20140611000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUnderground%5D+%5BSea%5D) 4 [Volcanic Island](https://web.archive.org/web/20140611000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVolcanic%5D+%5BIsland%5D) 
-
-60 Cards 
-
-##### Blue (9)
-
-1 [Mnemonic Wall](https://web.archive.org/web/20140611000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMnemonic%5D+%5BWall%5D) 4 [Gifts Ungiven](https://web.archive.org/web/20140611000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGifts%5D+%5BUngiven%5D) 4 [Mystical Tutor](https://web.archive.org/web/20140611000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMystical%5D+%5BTutor%5D) 
-
-##### Black (13)
-
-1 [Basal Sliver](https://web.archive.org/web/20140611000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBasal%5D+%5BSliver%5D) 1 [Blistergrub](https://web.archive.org/web/20140611000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlistergrub%5D) 1 [Blood Vassal](https://web.archive.org/web/20140611000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlood%5D+%5BVassal%5D) 1 [Priest of Gix](https://web.archive.org/web/20140611000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPriest%5D+%5Bof%5D+%5BGix%5D) 1 [Viscera Seer](https://web.archive.org/web/20140611000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BViscera%5D+%5BSeer%5D) 4 [Buried Alive](https://web.archive.org/web/20140611000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBuried%5D+%5BAlive%5D) 4 [Living Death](https://web.archive.org/web/20140611000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLiving%5D+%5BDeath%5D) 
-
-##### Red (9)
-
-1 [Anarchist](https://web.archive.org/web/20140611000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAnarchist%5D) 4 [Gamble](https://web.archive.org/web/20140611000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGamble%5D) 4 [Goblin Bombardment](https://web.archive.org/web/20140611000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BBombardment%5D) 
-
-##### Multi colored (1)
-
-1 [Izzet Chronarch](https://web.archive.org/web/20140611000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIzzet%5D+%5BChronarch%5D) 
-
-##### Colorless (28)
-
-4 [Badlands](https://web.archive.org/web/20140611000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBadlands%5D) 4 [Bloodstained Mire](https://web.archive.org/web/20140611000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBloodstained%5D+%5BMire%5D) 4 [Polluted Delta](https://web.archive.org/web/20140611000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPolluted%5D+%5BDelta%5D) 4 [Scalding Tarn](https://web.archive.org/web/20140611000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScalding%5D+%5BTarn%5D) 4 [Underground Sea](https://web.archive.org/web/20140611000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUnderground%5D+%5BSea%5D) 4 [Volcanic Island](https://web.archive.org/web/20140611000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVolcanic%5D+%5BIsland%5D) 1 [Cathodion](https://web.archive.org/web/20140611000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCathodion%5D) 1 [Altar of Dementia](https://web.archive.org/web/20140611000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAltar%5D+%5Bof%5D+%5BDementia%5D) 2 [Blasting Station](https://web.archive.org/web/20140611000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlasting%5D+%5BStation%5D) 
-
-60 Cards 
-
-##### 1 (9)
-
-1 [Viscera Seer](https://web.archive.org/web/20140611000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BViscera%5D+%5BSeer%5D) 4 [Gamble](https://web.archive.org/web/20140611000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGamble%5D) 4 [Mystical Tutor](https://web.archive.org/web/20140611000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMystical%5D+%5BTutor%5D) 
-
-##### 2 (5)
-
-1 [Altar of Dementia](https://web.archive.org/web/20140611000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAltar%5D+%5Bof%5D+%5BDementia%5D) 4 [Goblin Bombardment](https://web.archive.org/web/20140611000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BBombardment%5D) 
-
-##### 3 (11)
-
-1 [Basal Sliver](https://web.archive.org/web/20140611000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBasal%5D+%5BSliver%5D) 1 [Blistergrub](https://web.archive.org/web/20140611000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlistergrub%5D) 1 [Blood Vassal](https://web.archive.org/web/20140611000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlood%5D+%5BVassal%5D) 1 [Cathodion](https://web.archive.org/web/20140611000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCathodion%5D) 1 [Priest of Gix](https://web.archive.org/web/20140611000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPriest%5D+%5Bof%5D+%5BGix%5D) 2 [Blasting Station](https://web.archive.org/web/20140611000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlasting%5D+%5BStation%5D) 4 [Buried Alive](https://web.archive.org/web/20140611000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBuried%5D+%5BAlive%5D) 
-
-##### 4 (4)
-
-4 [Gifts Ungiven](https://web.archive.org/web/20140611000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGifts%5D+%5BUngiven%5D) 
-
-##### 5 (7)
-
-1 [Anarchist](https://web.archive.org/web/20140611000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAnarchist%5D) 1 [Izzet Chronarch](https://web.archive.org/web/20140611000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIzzet%5D+%5BChronarch%5D) 1 [Mnemonic Wall](https://web.archive.org/web/20140611000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMnemonic%5D+%5BWall%5D) 4 [Living Death](https://web.archive.org/web/20140611000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLiving%5D+%5BDeath%5D) 
-
-36 Cards 
-
-##### Common (8)
-
-1 [Anarchist](https://web.archive.org/web/20140611000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAnarchist%5D) 1 [Basal Sliver](https://web.archive.org/web/20140611000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBasal%5D+%5BSliver%5D) 1 [Blistergrub](https://web.archive.org/web/20140611000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlistergrub%5D) 1 [Blood Vassal](https://web.archive.org/web/20140611000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlood%5D+%5BVassal%5D) 1 [Cathodion](https://web.archive.org/web/20140611000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCathodion%5D) 1 [Izzet Chronarch](https://web.archive.org/web/20140611000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIzzet%5D+%5BChronarch%5D) 1 [Mnemonic Wall](https://web.archive.org/web/20140611000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMnemonic%5D+%5BWall%5D) 1 [Viscera Seer](https://web.archive.org/web/20140611000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BViscera%5D+%5BSeer%5D) 
-
-##### Uncommon (7)
-
-1 [Priest of Gix](https://web.archive.org/web/20140611000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPriest%5D+%5Bof%5D+%5BGix%5D) 2 [Blasting Station](https://web.archive.org/web/20140611000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlasting%5D+%5BStation%5D) 4 [Buried Alive](https://web.archive.org/web/20140611000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBuried%5D+%5BAlive%5D) 
-
-##### Rare (33)
-
-4 [Badlands](https://web.archive.org/web/20140611000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBadlands%5D) 4 [Scalding Tarn](https://web.archive.org/web/20140611000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScalding%5D+%5BTarn%5D) 4 [Underground Sea](https://web.archive.org/web/20140611000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUnderground%5D+%5BSea%5D) 4 [Volcanic Island](https://web.archive.org/web/20140611000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVolcanic%5D+%5BIsland%5D) 1 [Altar of Dementia](https://web.archive.org/web/20140611000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAltar%5D+%5Bof%5D+%5BDementia%5D) 4 [Gamble](https://web.archive.org/web/20140611000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGamble%5D) 4 [Gifts Ungiven](https://web.archive.org/web/20140611000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGifts%5D+%5BUngiven%5D) 4 [Goblin Bombardment](https://web.archive.org/web/20140611000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BBombardment%5D) 4 [Living Death](https://web.archive.org/web/20140611000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLiving%5D+%5BDeath%5D) 
-
-##### Mythic (12)
-
-4 [Bloodstained Mire](https://web.archive.org/web/20140611000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBloodstained%5D+%5BMire%5D) 4 [Polluted Delta](https://web.archive.org/web/20140611000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPolluted%5D+%5BDelta%5D) 4 [Mystical Tutor](https://web.archive.org/web/20140611000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMystical%5D+%5BTutor%5D) 
-
-60 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Badlands)
-
-[Deal Another Hand](https://web.archive.org/web/20140611000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Polluted+Delta)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Badlands)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Gifts+Ungiven)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mystical+Tutor)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Living+Death)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Living+Death)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mystical+Tutor)
-
-a:23:{i:0;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Badlands";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";}i:1;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Bloodstained Mire";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";}i:2;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Polluted Delta";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";}i:3;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Scalding Tarn";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";}i:4;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Underground Sea";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";}i:5;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Volcanic Island";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";}i:6;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Anarchist";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:7;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Basal Sliver";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:8;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Blistergrub";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:9;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Blood Vassal";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:10;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Cathodion";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:11;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Izzet Chronarch";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:12;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Mnemonic Wall";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:13;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Priest of Gix";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:14;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Viscera Seer";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:15;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Altar of Dementia";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"1";}i:16;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Blasting Station";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"2";}i:17;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Buried Alive";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";}i:18;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Gamble";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";}i:19;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Gifts Ungiven";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";}i:20;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Goblin Bombardment";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"4";}i:21;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Living Death";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";}i:22;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Mystical Tutor";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";}} 
+<section class="archive-deck" data-deck id="death_gifts">
+<h2>Death Gifts</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (9)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAnarchist%5D">Anarchist</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBasal%5D+%5BSliver%5D">Basal Sliver</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlistergrub%5D">Blistergrub</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlood%5D+%5BVassal%5D">Blood Vassal</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCathodion%5D">Cathodion</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIzzet%5D+%5BChronarch%5D">Izzet Chronarch</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMnemonic%5D+%5BWall%5D">Mnemonic Wall</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPriest%5D+%5Bof%5D+%5BGix%5D">Priest of Gix</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BViscera%5D+%5BSeer%5D">Viscera Seer</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (12)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBuried%5D+%5BAlive%5D">Buried Alive</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGamble%5D">Gamble</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLiving%5D+%5BDeath%5D">Living Death</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (8)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGifts%5D+%5BUngiven%5D">Gifts Ungiven</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMystical%5D+%5BTutor%5D">Mystical Tutor</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (3)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAltar%5D+%5Bof%5D+%5BDementia%5D">Altar of Dementia</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlasting%5D+%5BStation%5D">Blasting Station</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BBombardment%5D">Goblin Bombardment</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (24)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBadlands%5D">Badlands</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBloodstained%5D+%5BMire%5D">Bloodstained Mire</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPolluted%5D+%5BDelta%5D">Polluted Delta</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScalding%5D+%5BTarn%5D">Scalding Tarn</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUnderground%5D+%5BSea%5D">Underground Sea</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVolcanic%5D+%5BIsland%5D">Volcanic Island</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 ### An Old-School Brawl
 

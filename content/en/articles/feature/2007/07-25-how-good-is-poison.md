@@ -78,105 +78,65 @@ The metagame is relatively stable, which is evident from the similarities in per
 
 Mono Blue Pickles has slowly but steadily risen to the top ranks. I would still prefer U/B/w/r Teachings Control as my deck of choice – [Damnation](https://web.archive.org/web/20070725000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Damnation) is too strong to pass up, in my opinion – but other top players have voiced their support for the [Brine Elemental](https://web.archive.org/web/20070725000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Brine+Elemental) plan. Kenji Tsumura's version from the Grand Prix Montreal Top 8 is the most prevalent build online, and he himself has won a 100 man *Time Spiral* Block Constructed IPA Qualifier with Mono Blue Pickles. This is how a typical build looks:
 
-#### Kenji Tsumura's Mono Blue Pickles
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (19)
-
-4 [Brine Elemental](https://web.archive.org/web/20070725000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrine%5D+%5BElemental%5D) 4 [Riftwing Cloudskate](https://web.archive.org/web/20070725000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRiftwing%5D+%5BCloudskate%5D) 4 [Vesuvan Shapeshifter](https://web.archive.org/web/20070725000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVesuvan%5D+%5BShapeshifter%5D) 2 [Willbender](https://web.archive.org/web/20070725000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWillbender%5D) 3 [Teferi, Mage of Zhalfir](https://web.archive.org/web/20070725000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTeferi,%5D+%5BMage%5D+%5Bof%5D+%5BZhalfir%5D) 2 [Venser, Shaper Savant](https://web.archive.org/web/20070725000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVenser,%5D+%5BShaper%5D+%5BSavant%5D) 
-
-##### Sorcery (4)
-
-4 [Ancestral Vision](https://web.archive.org/web/20070725000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAncestral%5D+%5BVision%5D) 
-
-##### Instant (9)
-
-3 [Cancel](https://web.archive.org/web/20070725000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCancel%5D) 4 [Delay](https://web.archive.org/web/20070725000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDelay%5D) 2 [Snapback](https://web.archive.org/web/20070725000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSnapback%5D) 
-
-##### Land (28)
-
-17 [Island](https://web.archive.org/web/20070725000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 1 [Calciform Pools](https://web.archive.org/web/20070725000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCalciform%5D+%5BPools%5D) 4 [Desert](https://web.archive.org/web/20070725000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDesert%5D) 4 [Dreadship Reef](https://web.archive.org/web/20070725000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDreadship%5D+%5BReef%5D) 2 [Urza's Factory](https://web.archive.org/web/20070725000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUrza%5D+%5BFactory%5D) 
-
-60 Cards 
-
-##### Sideboard (15)
-
-2 [Willbender](https://web.archive.org/web/20070725000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWillbender%5D) 1 [Venser, Shaper Savant](https://web.archive.org/web/20070725000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVenser,%5D+%5BShaper%5D+%5BSavant%5D) 1 [Cancel](https://web.archive.org/web/20070725000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCancel%5D) 1 [Snapback](https://web.archive.org/web/20070725000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSnapback%5D) 4 [Serrated Arrows](https://web.archive.org/web/20070725000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSerrated%5D+%5BArrows%5D) 3 [Aeon Chronicler](https://web.archive.org/web/20070725000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAeon%5D+%5BChronicler%5D) 3 [Take Possession](https://web.archive.org/web/20070725000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTake%5D+%5BPossession%5D) 
-
-##### Blue (43)
-
-4 [Brine Elemental](https://web.archive.org/web/20070725000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrine%5D+%5BElemental%5D) 4 [Riftwing Cloudskate](https://web.archive.org/web/20070725000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRiftwing%5D+%5BCloudskate%5D) 4 [Vesuvan Shapeshifter](https://web.archive.org/web/20070725000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVesuvan%5D+%5BShapeshifter%5D) 4 [Willbender](https://web.archive.org/web/20070725000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWillbender%5D) 3 [Teferi, Mage of Zhalfir](https://web.archive.org/web/20070725000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTeferi,%5D+%5BMage%5D+%5Bof%5D+%5BZhalfir%5D) 3 [Venser, Shaper Savant](https://web.archive.org/web/20070725000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVenser,%5D+%5BShaper%5D+%5BSavant%5D) 4 [Cancel](https://web.archive.org/web/20070725000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCancel%5D) 4 [Delay](https://web.archive.org/web/20070725000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDelay%5D) 3 [Snapback](https://web.archive.org/web/20070725000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSnapback%5D) 4 [Ancestral Vision](https://web.archive.org/web/20070725000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAncestral%5D+%5BVision%5D) 3 [Aeon Chronicler](https://web.archive.org/web/20070725000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAeon%5D+%5BChronicler%5D) 3 [Take Possession](https://web.archive.org/web/20070725000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTake%5D+%5BPossession%5D) 
-
-##### Colorless (32)
-
-17 [Island](https://web.archive.org/web/20070725000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 1 [Calciform Pools](https://web.archive.org/web/20070725000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCalciform%5D+%5BPools%5D) 4 [Desert](https://web.archive.org/web/20070725000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDesert%5D) 4 [Dreadship Reef](https://web.archive.org/web/20070725000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDreadship%5D+%5BReef%5D) 2 [Urza's Factory](https://web.archive.org/web/20070725000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUrza%5D+%5BFactory%5D) 4 [Serrated Arrows](https://web.archive.org/web/20070725000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSerrated%5D+%5BArrows%5D) 
-
-75 Cards 
-
-##### 2 (11)
-
-4 [Willbender](https://web.archive.org/web/20070725000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWillbender%5D) 4 [Delay](https://web.archive.org/web/20070725000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDelay%5D) 3 [Snapback](https://web.archive.org/web/20070725000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSnapback%5D) 
-
-##### 3 (4)
-
-4 [Cancel](https://web.archive.org/web/20070725000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCancel%5D) 
-
-##### 4 (7)
-
-3 [Venser, Shaper Savant](https://web.archive.org/web/20070725000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVenser,%5D+%5BShaper%5D+%5BSavant%5D) 4 [Serrated Arrows](https://web.archive.org/web/20070725000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSerrated%5D+%5BArrows%5D) 
-
-##### 5 (14)
-
-4 [Riftwing Cloudskate](https://web.archive.org/web/20070725000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRiftwing%5D+%5BCloudskate%5D) 4 [Vesuvan Shapeshifter](https://web.archive.org/web/20070725000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVesuvan%5D+%5BShapeshifter%5D) 3 [Teferi, Mage of Zhalfir](https://web.archive.org/web/20070725000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTeferi,%5D+%5BMage%5D+%5Bof%5D+%5BZhalfir%5D) 3 [Aeon Chronicler](https://web.archive.org/web/20070725000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAeon%5D+%5BChronicler%5D) 
-
-##### 6 (4)
-
-4 [Brine Elemental](https://web.archive.org/web/20070725000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrine%5D+%5BElemental%5D) 
-
-##### 7 (3)
-
-3 [Take Possession](https://web.archive.org/web/20070725000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTake%5D+%5BPossession%5D) 
-
-43 Cards 
-
-##### Common (28)
-
-17 [Island](https://web.archive.org/web/20070725000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 4 [Cancel](https://web.archive.org/web/20070725000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCancel%5D) 3 [Snapback](https://web.archive.org/web/20070725000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSnapback%5D) 4 [Serrated Arrows](https://web.archive.org/web/20070725000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSerrated%5D+%5BArrows%5D) 
-
-##### Uncommon (30)
-
-1 [Calciform Pools](https://web.archive.org/web/20070725000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCalciform%5D+%5BPools%5D) 4 [Desert](https://web.archive.org/web/20070725000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDesert%5D) 4 [Dreadship Reef](https://web.archive.org/web/20070725000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDreadship%5D+%5BReef%5D) 2 [Urza's Factory](https://web.archive.org/web/20070725000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUrza%5D+%5BFactory%5D) 4 [Brine Elemental](https://web.archive.org/web/20070725000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrine%5D+%5BElemental%5D) 4 [Riftwing Cloudskate](https://web.archive.org/web/20070725000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRiftwing%5D+%5BCloudskate%5D) 4 [Willbender](https://web.archive.org/web/20070725000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWillbender%5D) 4 [Delay](https://web.archive.org/web/20070725000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDelay%5D) 3 [Take Possession](https://web.archive.org/web/20070725000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTake%5D+%5BPossession%5D) 
-
-##### Rare (10)
-
-4 [Vesuvan Shapeshifter](https://web.archive.org/web/20070725000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVesuvan%5D+%5BShapeshifter%5D) 3 [Venser, Shaper Savant](https://web.archive.org/web/20070725000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVenser,%5D+%5BShaper%5D+%5BSavant%5D) 3 [Aeon Chronicler](https://web.archive.org/web/20070725000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAeon%5D+%5BChronicler%5D) 
-
-##### Mythic (7)
-
-3 [Teferi, Mage of Zhalfir](https://web.archive.org/web/20070725000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTeferi,%5D+%5BMage%5D+%5Bof%5D+%5BZhalfir%5D) 4 [Ancestral Vision](https://web.archive.org/web/20070725000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAncestral%5D+%5BVision%5D) 
-
-75 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-
-[Deal Another Hand](https://web.archive.org/web/20070725000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Dreadship+Reef)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Ancestral+Vision)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Willbender)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Vesuvan+Shapeshifter)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Ancestral+Vision)
-
-a:18:{i:0;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Island";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"17";}i:1;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Calciform Pools";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";}i:2;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Desert";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";}i:3;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Dreadship Reef";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";}i:4;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Urza's Factory";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"2";}i:5;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Brine Elemental";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:6;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Riftwing Cloudskate";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:7;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Vesuvan Shapeshifter";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:8;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Willbender";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";}i:9;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:23:"Teferi, Mage of Zhalfir";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";}i:10;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:21:"Venser, Shaper Savant";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";}i:11;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Cancel";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"3";}i:12;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:5:"Delay";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";}i:13;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Snapback";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"2";}i:14;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Ancestral Vision";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";}i:15;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Serrated Arrows";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"artifact";s:10:"deck\_count";i:0;}i:16;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Aeon Chronicler";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";i:0;}i:17;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Take Possession";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:11:"enchantment";s:10:"deck\_count";i:0;}} 
+<section class="archive-deck" data-deck id="kenji_tsumuras_mono_blue_pickles">
+<h2>Kenji Tsumura's Mono Blue Pickles</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (19)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrine%5D+%5BElemental%5D">Brine Elemental</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRiftwing%5D+%5BCloudskate%5D">Riftwing Cloudskate</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVesuvan%5D+%5BShapeshifter%5D">Vesuvan Shapeshifter</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWillbender%5D">Willbender</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTeferi,%5D+%5BMage%5D+%5Bof%5D+%5BZhalfir%5D">Teferi, Mage of Zhalfir</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVenser,%5D+%5BShaper%5D+%5BSavant%5D">Venser, Shaper Savant</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAncestral%5D+%5BVision%5D">Ancestral Vision</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (9)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCancel%5D">Cancel</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDelay%5D">Delay</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSnapback%5D">Snapback</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (28)</h4>
+<ul>
+<li data-quantity="17"><span class="archive-deck-quantity">17</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D">Island</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCalciform%5D+%5BPools%5D">Calciform Pools</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDesert%5D">Desert</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDreadship%5D+%5BReef%5D">Dreadship Reef</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUrza%5D+%5BFactory%5D">Urza's Factory</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (15)</h3>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWillbender%5D">Willbender</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVenser,%5D+%5BShaper%5D+%5BSavant%5D">Venser, Shaper Savant</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCancel%5D">Cancel</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSnapback%5D">Snapback</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSerrated%5D+%5BArrows%5D">Serrated Arrows</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAeon%5D+%5BChronicler%5D">Aeon Chronicler</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTake%5D+%5BPossession%5D">Take Possession</a></li>
+</ul>
+</div>
+</div>
+</div>
+</section>
 
 It is certainly one of the most powerful and consistent decks around. It plays 8 bounce spells, so it can play a good tempo game. It plays 7 counterspells, so it can take a control stance as well. It has 4 [Vesuvan Shapeshifter](https://web.archive.org/web/20070725000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vesuvan+Shapeshifter) and 4 [Brine Elemental](https://web.archive.org/web/20070725000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Brine+Elemental), so it can lock you down easily. And when you point a removal spell to a morph, fearing that it might be [Brine Elemental](https://web.archive.org/web/20070725000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Brine+Elemental), suddenly a [Willbender](https://web.archive.org/web/20070725000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Willbender) can surprise you by turning that removal spell on your own creatures. From my experience – mostly based on a lot of games against Kenji in Montreal – the match-up with U/B/w/r Teachings Control is very close and heavily dependent on playing skill. I don't believe people who claim that Mono Blue Pickles smashes U/B/w/r Teachings Control, but I also admit that Pickles is one of the match-ups I want to face the least if I am playing Teachings.
 
@@ -184,105 +144,63 @@ It is certainly one of the most powerful and consistent decks around. It plays 8
 
 I took up this stock version and played a couple games in the Tournament Practice room in order to learn how it worked.
 
-#### wrapter and mikeman29's Poison Slivers
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (33)
-
-4 [Dormant Sliver](https://web.archive.org/web/20070725000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDormant%5D+%5BSliver%5D) 4 [Firewake Sliver](https://web.archive.org/web/20070725000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFirewake%5D+%5BSliver%5D) 4 [Frenetic Sliver](https://web.archive.org/web/20070725000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFrenetic%5D+%5BSliver%5D) 4 [Gemhide Sliver](https://web.archive.org/web/20070725000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGemhide%5D+%5BSliver%5D) 1 [Harmonic Sliver](https://web.archive.org/web/20070725000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHarmonic%5D+%5BSliver%5D) 3 [Homing Sliver](https://web.archive.org/web/20070725000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHoming%5D+%5BSliver%5D) 4 [Screeching Sliver](https://web.archive.org/web/20070725000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScreeching%5D+%5BSliver%5D) 1 [Telekinetic Sliver](https://web.archive.org/web/20070725000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTelekinetic%5D+%5BSliver%5D) 4 [Two-Headed Sliver](https://web.archive.org/web/20070725000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTwo-Headed%5D+%5BSliver%5D) 4 [Virulent Sliver](https://web.archive.org/web/20070725000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVirulent%5D+%5BSliver%5D) 
-
-##### Instant (4)
-
-2 [Delay](https://web.archive.org/web/20070725000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDelay%5D) 2 [Summoner's Pact](https://web.archive.org/web/20070725000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSummoner%5D+%5BPact%5D) 
-
-##### Land (23)
-
-5 [Forest](https://web.archive.org/web/20070725000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 4 [Gemstone Mine](https://web.archive.org/web/20070725000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGemstone%5D+%5BMine%5D) 4 [Island](https://web.archive.org/web/20070725000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 1 [Mountain](https://web.archive.org/web/20070725000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 1 [Pendelhaven](https://web.archive.org/web/20070725000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPendelhaven%5D) 4 [Grove of the Burnwillows](https://web.archive.org/web/20070725000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrove%5D+%5Bof%5D+%5Bthe%5D+%5BBurnwillows%5D) 4 [Terramorphic Expanse](https://web.archive.org/web/20070725000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTerramorphic%5D+%5BExpanse%5D) 
-
-60 Cards 
-
-##### Sideboard (15)
-
-3 [Telekinetic Sliver](https://web.archive.org/web/20070725000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTelekinetic%5D+%5BSliver%5D) 2 [Delay](https://web.archive.org/web/20070725000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDelay%5D) 2 [Ancient Grudge](https://web.archive.org/web/20070725000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAncient%5D+%5BGrudge%5D) 3 [Boom // Bust](https://web.archive.org/web/20070725000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBoom%5D+%5B&%5D+%5BBust%5D) 4 [Dead // Gone](https://web.archive.org/web/20070725000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDead%5D+%5B&%5D+%5BGone%5D) 1 [Shadow Sliver](https://web.archive.org/web/20070725000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShadow%5D+%5BSliver%5D) 
-
-##### Blue (13)
-
-4 [Screeching Sliver](https://web.archive.org/web/20070725000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScreeching%5D+%5BSliver%5D) 4 [Telekinetic Sliver](https://web.archive.org/web/20070725000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTelekinetic%5D+%5BSliver%5D) 4 [Delay](https://web.archive.org/web/20070725000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDelay%5D) 1 [Shadow Sliver](https://web.archive.org/web/20070725000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShadow%5D+%5BSliver%5D) 
-
-##### Red (16)
-
-3 [Homing Sliver](https://web.archive.org/web/20070725000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHoming%5D+%5BSliver%5D) 4 [Two-Headed Sliver](https://web.archive.org/web/20070725000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTwo-Headed%5D+%5BSliver%5D) 2 [Ancient Grudge](https://web.archive.org/web/20070725000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAncient%5D+%5BGrudge%5D) 3 [Boom // Bust](https://web.archive.org/web/20070725000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBoom%5D+%5B&%5D+%5BBust%5D) 4 [Dead // Gone](https://web.archive.org/web/20070725000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDead%5D+%5B&%5D+%5BGone%5D) 
-
-##### Green (10)
-
-4 [Gemhide Sliver](https://web.archive.org/web/20070725000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGemhide%5D+%5BSliver%5D) 4 [Virulent Sliver](https://web.archive.org/web/20070725000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVirulent%5D+%5BSliver%5D) 2 [Summoner's Pact](https://web.archive.org/web/20070725000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSummoner%5D+%5BPact%5D) 
-
-##### Multi colored (13)
-
-4 [Dormant Sliver](https://web.archive.org/web/20070725000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDormant%5D+%5BSliver%5D) 4 [Firewake Sliver](https://web.archive.org/web/20070725000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFirewake%5D+%5BSliver%5D) 4 [Frenetic Sliver](https://web.archive.org/web/20070725000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFrenetic%5D+%5BSliver%5D) 1 [Harmonic Sliver](https://web.archive.org/web/20070725000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHarmonic%5D+%5BSliver%5D) 
-
-##### Colorless (23)
-
-5 [Forest](https://web.archive.org/web/20070725000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 4 [Gemstone Mine](https://web.archive.org/web/20070725000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGemstone%5D+%5BMine%5D) 4 [Island](https://web.archive.org/web/20070725000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 1 [Mountain](https://web.archive.org/web/20070725000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 1 [Pendelhaven](https://web.archive.org/web/20070725000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPendelhaven%5D) 4 [Grove of the Burnwillows](https://web.archive.org/web/20070725000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrove%5D+%5Bof%5D+%5Bthe%5D+%5BBurnwillows%5D) 4 [Terramorphic Expanse](https://web.archive.org/web/20070725000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTerramorphic%5D+%5BExpanse%5D) 
-
-75 Cards 
-
-##### 1 (8)
-
-4 [Screeching Sliver](https://web.archive.org/web/20070725000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScreeching%5D+%5BSliver%5D) 4 [Virulent Sliver](https://web.archive.org/web/20070725000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVirulent%5D+%5BSliver%5D) 
-
-##### 2 (17)
-
-4 [Gemhide Sliver](https://web.archive.org/web/20070725000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGemhide%5D+%5BSliver%5D) 4 [Two-Headed Sliver](https://web.archive.org/web/20070725000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTwo-Headed%5D+%5BSliver%5D) 4 [Delay](https://web.archive.org/web/20070725000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDelay%5D) 2 [Ancient Grudge](https://web.archive.org/web/20070725000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAncient%5D+%5BGrudge%5D) 3 [Boom // Bust](https://web.archive.org/web/20070725000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBoom%5D+%5B&%5D+%5BBust%5D) 
-
-##### 3 (17)
-
-4 [Firewake Sliver](https://web.archive.org/web/20070725000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFirewake%5D+%5BSliver%5D) 4 [Frenetic Sliver](https://web.archive.org/web/20070725000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFrenetic%5D+%5BSliver%5D) 1 [Harmonic Sliver](https://web.archive.org/web/20070725000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHarmonic%5D+%5BSliver%5D) 3 [Homing Sliver](https://web.archive.org/web/20070725000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHoming%5D+%5BSliver%5D) 4 [Dead // Gone](https://web.archive.org/web/20070725000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDead%5D+%5B&%5D+%5BGone%5D) 1 [Shadow Sliver](https://web.archive.org/web/20070725000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShadow%5D+%5BSliver%5D) 
-
-##### 4 (8)
-
-4 [Dormant Sliver](https://web.archive.org/web/20070725000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDormant%5D+%5BSliver%5D) 4 [Telekinetic Sliver](https://web.archive.org/web/20070725000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTelekinetic%5D+%5BSliver%5D) 
-
-50 Cards 
-
-##### Common (44)
-
-5 [Forest](https://web.archive.org/web/20070725000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 4 [Gemstone Mine](https://web.archive.org/web/20070725000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGemstone%5D+%5BMine%5D) 4 [Island](https://web.archive.org/web/20070725000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 1 [Mountain](https://web.archive.org/web/20070725000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 4 [Terramorphic Expanse](https://web.archive.org/web/20070725000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTerramorphic%5D+%5BExpanse%5D) 4 [Gemhide Sliver](https://web.archive.org/web/20070725000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGemhide%5D+%5BSliver%5D) 3 [Homing Sliver](https://web.archive.org/web/20070725000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHoming%5D+%5BSliver%5D) 4 [Screeching Sliver](https://web.archive.org/web/20070725000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScreeching%5D+%5BSliver%5D) 4 [Two-Headed Sliver](https://web.archive.org/web/20070725000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTwo-Headed%5D+%5BSliver%5D) 4 [Virulent Sliver](https://web.archive.org/web/20070725000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVirulent%5D+%5BSliver%5D) 2 [Ancient Grudge](https://web.archive.org/web/20070725000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAncient%5D+%5BGrudge%5D) 4 [Dead // Gone](https://web.archive.org/web/20070725000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDead%5D+%5B&%5D+%5BGone%5D) 1 [Shadow Sliver](https://web.archive.org/web/20070725000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShadow%5D+%5BSliver%5D) 
-
-##### Uncommon (21)
-
-4 [Dormant Sliver](https://web.archive.org/web/20070725000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDormant%5D+%5BSliver%5D) 4 [Firewake Sliver](https://web.archive.org/web/20070725000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFirewake%5D+%5BSliver%5D) 4 [Frenetic Sliver](https://web.archive.org/web/20070725000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFrenetic%5D+%5BSliver%5D) 1 [Harmonic Sliver](https://web.archive.org/web/20070725000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHarmonic%5D+%5BSliver%5D) 4 [Telekinetic Sliver](https://web.archive.org/web/20070725000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTelekinetic%5D+%5BSliver%5D) 4 [Delay](https://web.archive.org/web/20070725000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDelay%5D) 
-
-##### Rare (6)
-
-1 [Pendelhaven](https://web.archive.org/web/20070725000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPendelhaven%5D) 2 [Summoner's Pact](https://web.archive.org/web/20070725000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSummoner%5D+%5BPact%5D) 3 [Boom // Bust](https://web.archive.org/web/20070725000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBoom%5D+%5B&%5D+%5BBust%5D) 
-
-##### Mythic (4)
-
-4 [Grove of the Burnwillows](https://web.archive.org/web/20070725000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrove%5D+%5Bof%5D+%5Bthe%5D+%5BBurnwillows%5D) 
-
-75 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-
-[Deal Another Hand](https://web.archive.org/web/20070725000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Gemhide+Sliver)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Frenetic+Sliver)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Frenetic+Sliver)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Telekinetic+Sliver)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Gemhide+Sliver)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Virulent+Sliver)
-
-a:23:{i:0;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Forest";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"5";}i:1;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Gemstone Mine";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";}i:2;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Island";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";}i:3;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Mountain";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";}i:4;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Pendelhaven";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";}i:5;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:24:"Grove of the Burnwillows";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";}i:6;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Terramorphic Expanse";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";}i:7;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Dormant Sliver";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:8;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Firewake Sliver";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:9;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Frenetic Sliver";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:10;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Gemhide Sliver";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:11;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Harmonic Sliver";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:12;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Homing Sliver";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";}i:13;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Screeching Sliver";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:14;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Telekinetic Sliver";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:15;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Two-Headed Sliver";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:16;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Virulent Sliver";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:17;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:5:"Delay";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"2";}i:18;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Summoner's Pact";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"2";}i:19;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Ancient Grudge";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";i:0;}i:20;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Boom // Bust";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";i:0;}i:21;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Dead // Gone";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";i:0;}i:22;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Shadow Sliver";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";i:0;}} 
+<section class="archive-deck" data-deck id="wrapter_and_mikemans_poison_slivers">
+<h2>wrapter and mikeman29's Poison Slivers</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (33)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDormant%5D+%5BSliver%5D">Dormant Sliver</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFirewake%5D+%5BSliver%5D">Firewake Sliver</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFrenetic%5D+%5BSliver%5D">Frenetic Sliver</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGemhide%5D+%5BSliver%5D">Gemhide Sliver</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHarmonic%5D+%5BSliver%5D">Harmonic Sliver</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHoming%5D+%5BSliver%5D">Homing Sliver</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScreeching%5D+%5BSliver%5D">Screeching Sliver</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTelekinetic%5D+%5BSliver%5D">Telekinetic Sliver</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTwo-Headed%5D+%5BSliver%5D">Two-Headed Sliver</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVirulent%5D+%5BSliver%5D">Virulent Sliver</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (4)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDelay%5D">Delay</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSummoner%5D+%5BPact%5D">Summoner's Pact</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (23)</h4>
+<ul>
+<li data-quantity="5"><span class="archive-deck-quantity">5</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D">Forest</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGemstone%5D+%5BMine%5D">Gemstone Mine</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D">Island</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D">Mountain</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPendelhaven%5D">Pendelhaven</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrove%5D+%5Bof%5D+%5Bthe%5D+%5BBurnwillows%5D">Grove of the Burnwillows</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTerramorphic%5D+%5BExpanse%5D">Terramorphic Expanse</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (15)</h3>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTelekinetic%5D+%5BSliver%5D">Telekinetic Sliver</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDelay%5D">Delay</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAncient%5D+%5BGrudge%5D">Ancient Grudge</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBoom%5D+%5B&amp;%5D+%5BBust%5D">Boom // Bust</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDead%5D+%5B&amp;%5D+%5BGone%5D">Dead // Gone</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShadow%5D+%5BSliver%5D">Shadow Sliver</a></li>
+</ul>
+</div>
+</div>
+</div>
+</section>
 
 I then played in two Premier Events. I kept track of the games I played, and I will go over them round-by-round to offer some highlights and to give you an idea of how this deck plays out. On to the first tournament I played in; #1001827.
 
@@ -484,113 +402,63 @@ Would I recommend the deck if winning is your main goal? No, in all honesty I th
 
 This is how I would play the deck now:
 
-#### Poison Slivers Update
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (34)
-
-4 [Dormant Sliver](https://web.archive.org/web/20070725000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDormant%5D+%5BSliver%5D) 4 [Firewake Sliver](https://web.archive.org/web/20070725000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFirewake%5D+%5BSliver%5D) 4 [Frenetic Sliver](https://web.archive.org/web/20070725000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFrenetic%5D+%5BSliver%5D) 4 [Gemhide Sliver](https://web.archive.org/web/20070725000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGemhide%5D+%5BSliver%5D) 3 [Homing Sliver](https://web.archive.org/web/20070725000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHoming%5D+%5BSliver%5D) 1 [Psionic Sliver](https://web.archive.org/web/20070725000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPsionic%5D+%5BSliver%5D) 3 [Screeching Sliver](https://web.archive.org/web/20070725000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScreeching%5D+%5BSliver%5D) 3 [Telekinetic Sliver](https://web.archive.org/web/20070725000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTelekinetic%5D+%5BSliver%5D) 4 [Two-Headed Sliver](https://web.archive.org/web/20070725000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTwo-Headed%5D+%5BSliver%5D) 4 [Virulent Sliver](https://web.archive.org/web/20070725000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVirulent%5D+%5BSliver%5D) 
-
-##### Instant (2)
-
-2 [Summoner's Pact](https://web.archive.org/web/20070725000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSummoner%5D+%5BPact%5D) 
-
-##### Land (24)
-
-3 [Forest](https://web.archive.org/web/20070725000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 4 [Gemstone Mine](https://web.archive.org/web/20070725000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGemstone%5D+%5BMine%5D) 6 [Island](https://web.archive.org/web/20070725000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 2 [Mountain](https://web.archive.org/web/20070725000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 1 [Pendelhaven](https://web.archive.org/web/20070725000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPendelhaven%5D) 4 [Grove of the Burnwillows](https://web.archive.org/web/20070725000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrove%5D+%5Bof%5D+%5Bthe%5D+%5BBurnwillows%5D) 4 [Terramorphic Expanse](https://web.archive.org/web/20070725000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTerramorphic%5D+%5BExpanse%5D) 
-
-60 Cards 
-
-##### Sideboard (15)
-
-1 [Telekinetic Sliver](https://web.archive.org/web/20070725000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTelekinetic%5D+%5BSliver%5D) 1 [Essence Sliver](https://web.archive.org/web/20070725000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEssence%5D+%5BSliver%5D) 2 [Ancient Grudge](https://web.archive.org/web/20070725000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAncient%5D+%5BGrudge%5D) 2 [Boom // Bust](https://web.archive.org/web/20070725000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBoom%5D+%5B&%5D+%5BBust%5D) 4 [Dead // Gone](https://web.archive.org/web/20070725000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDead%5D+%5B&%5D+%5BGone%5D) 3 [Delay](https://web.archive.org/web/20070725000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDelay%5D) 2 [Harmonic Sliver](https://web.archive.org/web/20070725000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHarmonic%5D+%5BSliver%5D) 
-
-##### White (1)
-
-1 [Essence Sliver](https://web.archive.org/web/20070725000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEssence%5D+%5BSliver%5D) 
-
-##### Blue (11)
-
-1 [Psionic Sliver](https://web.archive.org/web/20070725000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPsionic%5D+%5BSliver%5D) 3 [Screeching Sliver](https://web.archive.org/web/20070725000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScreeching%5D+%5BSliver%5D) 4 [Telekinetic Sliver](https://web.archive.org/web/20070725000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTelekinetic%5D+%5BSliver%5D) 3 [Delay](https://web.archive.org/web/20070725000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDelay%5D) 
-
-##### Red (15)
-
-3 [Homing Sliver](https://web.archive.org/web/20070725000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHoming%5D+%5BSliver%5D) 4 [Two-Headed Sliver](https://web.archive.org/web/20070725000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTwo-Headed%5D+%5BSliver%5D) 2 [Ancient Grudge](https://web.archive.org/web/20070725000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAncient%5D+%5BGrudge%5D) 2 [Boom // Bust](https://web.archive.org/web/20070725000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBoom%5D+%5B&%5D+%5BBust%5D) 4 [Dead // Gone](https://web.archive.org/web/20070725000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDead%5D+%5B&%5D+%5BGone%5D) 
-
-##### Green (10)
-
-4 [Gemhide Sliver](https://web.archive.org/web/20070725000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGemhide%5D+%5BSliver%5D) 4 [Virulent Sliver](https://web.archive.org/web/20070725000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVirulent%5D+%5BSliver%5D) 2 [Summoner's Pact](https://web.archive.org/web/20070725000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSummoner%5D+%5BPact%5D) 
-
-##### Multi colored (14)
-
-4 [Dormant Sliver](https://web.archive.org/web/20070725000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDormant%5D+%5BSliver%5D) 4 [Firewake Sliver](https://web.archive.org/web/20070725000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFirewake%5D+%5BSliver%5D) 4 [Frenetic Sliver](https://web.archive.org/web/20070725000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFrenetic%5D+%5BSliver%5D) 2 [Harmonic Sliver](https://web.archive.org/web/20070725000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHarmonic%5D+%5BSliver%5D) 
-
-##### Colorless (24)
-
-3 [Forest](https://web.archive.org/web/20070725000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 4 [Gemstone Mine](https://web.archive.org/web/20070725000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGemstone%5D+%5BMine%5D) 6 [Island](https://web.archive.org/web/20070725000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 2 [Mountain](https://web.archive.org/web/20070725000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 1 [Pendelhaven](https://web.archive.org/web/20070725000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPendelhaven%5D) 4 [Grove of the Burnwillows](https://web.archive.org/web/20070725000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrove%5D+%5Bof%5D+%5Bthe%5D+%5BBurnwillows%5D) 4 [Terramorphic Expanse](https://web.archive.org/web/20070725000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTerramorphic%5D+%5BExpanse%5D) 
-
-75 Cards 
-
-##### 1 (7)
-
-3 [Screeching Sliver](https://web.archive.org/web/20070725000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScreeching%5D+%5BSliver%5D) 4 [Virulent Sliver](https://web.archive.org/web/20070725000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVirulent%5D+%5BSliver%5D) 
-
-##### 2 (15)
-
-4 [Gemhide Sliver](https://web.archive.org/web/20070725000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGemhide%5D+%5BSliver%5D) 4 [Two-Headed Sliver](https://web.archive.org/web/20070725000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTwo-Headed%5D+%5BSliver%5D) 2 [Ancient Grudge](https://web.archive.org/web/20070725000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAncient%5D+%5BGrudge%5D) 2 [Boom // Bust](https://web.archive.org/web/20070725000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBoom%5D+%5B&%5D+%5BBust%5D) 3 [Delay](https://web.archive.org/web/20070725000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDelay%5D) 
-
-##### 3 (17)
-
-4 [Firewake Sliver](https://web.archive.org/web/20070725000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFirewake%5D+%5BSliver%5D) 4 [Frenetic Sliver](https://web.archive.org/web/20070725000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFrenetic%5D+%5BSliver%5D) 3 [Homing Sliver](https://web.archive.org/web/20070725000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHoming%5D+%5BSliver%5D) 4 [Dead // Gone](https://web.archive.org/web/20070725000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDead%5D+%5B&%5D+%5BGone%5D) 2 [Harmonic Sliver](https://web.archive.org/web/20070725000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHarmonic%5D+%5BSliver%5D) 
-
-##### 4 (9)
-
-4 [Dormant Sliver](https://web.archive.org/web/20070725000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDormant%5D+%5BSliver%5D) 4 [Telekinetic Sliver](https://web.archive.org/web/20070725000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTelekinetic%5D+%5BSliver%5D) 1 [Essence Sliver](https://web.archive.org/web/20070725000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEssence%5D+%5BSliver%5D) 
-
-##### 5 (1)
-
-1 [Psionic Sliver](https://web.archive.org/web/20070725000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPsionic%5D+%5BSliver%5D) 
-
-49 Cards 
-
-##### Common (44)
-
-3 [Forest](https://web.archive.org/web/20070725000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 4 [Gemstone Mine](https://web.archive.org/web/20070725000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGemstone%5D+%5BMine%5D) 6 [Island](https://web.archive.org/web/20070725000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 2 [Mountain](https://web.archive.org/web/20070725000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 4 [Terramorphic Expanse](https://web.archive.org/web/20070725000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTerramorphic%5D+%5BExpanse%5D) 4 [Gemhide Sliver](https://web.archive.org/web/20070725000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGemhide%5D+%5BSliver%5D) 3 [Homing Sliver](https://web.archive.org/web/20070725000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHoming%5D+%5BSliver%5D) 3 [Screeching Sliver](https://web.archive.org/web/20070725000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScreeching%5D+%5BSliver%5D) 4 [Two-Headed Sliver](https://web.archive.org/web/20070725000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTwo-Headed%5D+%5BSliver%5D) 4 [Virulent Sliver](https://web.archive.org/web/20070725000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVirulent%5D+%5BSliver%5D) 1 [Essence Sliver](https://web.archive.org/web/20070725000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEssence%5D+%5BSliver%5D) 2 [Ancient Grudge](https://web.archive.org/web/20070725000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAncient%5D+%5BGrudge%5D) 4 [Dead // Gone](https://web.archive.org/web/20070725000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDead%5D+%5B&%5D+%5BGone%5D) 
-
-##### Uncommon (21)
-
-4 [Dormant Sliver](https://web.archive.org/web/20070725000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDormant%5D+%5BSliver%5D) 4 [Firewake Sliver](https://web.archive.org/web/20070725000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFirewake%5D+%5BSliver%5D) 4 [Frenetic Sliver](https://web.archive.org/web/20070725000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFrenetic%5D+%5BSliver%5D) 4 [Telekinetic Sliver](https://web.archive.org/web/20070725000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTelekinetic%5D+%5BSliver%5D) 3 [Delay](https://web.archive.org/web/20070725000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDelay%5D) 2 [Harmonic Sliver](https://web.archive.org/web/20070725000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHarmonic%5D+%5BSliver%5D) 
-
-##### Rare (6)
-
-1 [Pendelhaven](https://web.archive.org/web/20070725000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPendelhaven%5D) 1 [Psionic Sliver](https://web.archive.org/web/20070725000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPsionic%5D+%5BSliver%5D) 2 [Summoner's Pact](https://web.archive.org/web/20070725000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSummoner%5D+%5BPact%5D) 2 [Boom // Bust](https://web.archive.org/web/20070725000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBoom%5D+%5B&%5D+%5BBust%5D) 
-
-##### Mythic (4)
-
-4 [Grove of the Burnwillows](https://web.archive.org/web/20070725000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrove%5D+%5Bof%5D+%5Bthe%5D+%5BBurnwillows%5D) 
-
-75 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-
-[Deal Another Hand](https://web.archive.org/web/20070725000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Homing+Sliver)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Gemhide+Sliver)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Frenetic+Sliver)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Frenetic+Sliver)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Homing+Sliver)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Frenetic+Sliver)
-
-a:24:{i:0;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Forest";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"3";}i:1;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Gemstone Mine";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";}i:2;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Island";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"6";}i:3;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Mountain";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"2";}i:4;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Pendelhaven";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";}i:5;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:24:"Grove of the Burnwillows";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";}i:6;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Terramorphic Expanse";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";}i:7;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Dormant Sliver";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:8;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Firewake Sliver";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:9;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Frenetic Sliver";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:10;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Gemhide Sliver";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:11;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Homing Sliver";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";}i:12;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Psionic Sliver";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:13;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Screeching Sliver";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";}i:14;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Telekinetic Sliver";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";}i:15;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Two-Headed Sliver";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:16;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Virulent Sliver";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:17;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Summoner's Pact";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"2";}i:18;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Essence Sliver";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";i:0;}i:19;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Ancient Grudge";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";i:0;}i:20;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Boom // Bust";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";i:0;}i:21;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Dead // Gone";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";i:0;}i:22;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:5:"Delay";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";i:0;}i:23;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Harmonic Sliver";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";i:0;}} 
+<section class="archive-deck" data-deck id="poison_slivers_update">
+<h2>Poison Slivers Update</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (34)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDormant%5D+%5BSliver%5D">Dormant Sliver</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFirewake%5D+%5BSliver%5D">Firewake Sliver</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFrenetic%5D+%5BSliver%5D">Frenetic Sliver</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGemhide%5D+%5BSliver%5D">Gemhide Sliver</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHoming%5D+%5BSliver%5D">Homing Sliver</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPsionic%5D+%5BSliver%5D">Psionic Sliver</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScreeching%5D+%5BSliver%5D">Screeching Sliver</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTelekinetic%5D+%5BSliver%5D">Telekinetic Sliver</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTwo-Headed%5D+%5BSliver%5D">Two-Headed Sliver</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVirulent%5D+%5BSliver%5D">Virulent Sliver</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (2)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSummoner%5D+%5BPact%5D">Summoner's Pact</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (24)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D">Forest</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGemstone%5D+%5BMine%5D">Gemstone Mine</a></li>
+<li data-quantity="6"><span class="archive-deck-quantity">6</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D">Island</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D">Mountain</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPendelhaven%5D">Pendelhaven</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrove%5D+%5Bof%5D+%5Bthe%5D+%5BBurnwillows%5D">Grove of the Burnwillows</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTerramorphic%5D+%5BExpanse%5D">Terramorphic Expanse</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (15)</h3>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTelekinetic%5D+%5BSliver%5D">Telekinetic Sliver</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEssence%5D+%5BSliver%5D">Essence Sliver</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAncient%5D+%5BGrudge%5D">Ancient Grudge</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBoom%5D+%5B&amp;%5D+%5BBust%5D">Boom // Bust</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDead%5D+%5B&amp;%5D+%5BGone%5D">Dead // Gone</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDelay%5D">Delay</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHarmonic%5D+%5BSliver%5D">Harmonic Sliver</a></li>
+</ul>
+</div>
+</div>
+</div>
+</section>
 
 I made a couple updates to the original. I added a 24th land because I was often screwed, and cut some [Forest](https://web.archive.org/web/20070725000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Forest)s for [Island](https://web.archive.org/web/20070725000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Island)s to balance out the mana better. Furthermore, I cut a [Screeching Sliver](https://web.archive.org/web/20070725000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Screeching+Sliver) because it often did not do much and I always boarded it out. Furthermore, I moved the [Harmonic Sliver](https://web.archive.org/web/20070725000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Harmonic+Sliver) to the board as the current metagame does not see that many artifacts or enchantments. I added two Telekinetics because it is good against every deck – often your main game plan – and a [Psionic Sliver](https://web.archive.org/web/20070725000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Psionic+Sliver) so that I can kill opposing [Dormant Sliver](https://web.archive.org/web/20070725000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dormant+Sliver)s in game 1, which can swing mirror matches and helps against [Vesuvan Shapeshifter](https://web.archive.org/web/20070725000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vesuvan+Shapeshifter)s or [Take Possession](https://web.archive.org/web/20070725000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Take+Possession)s that give their owners Dormants as well. I moved the [Delay](https://web.archive.org/web/20070725000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Delay)s to the board, because I don't like it much against aggro decks, and there are too many of those. In the sideboard I tweaked the numbers a little bit, and cut the [Shadow Sliver](https://web.archive.org/web/20070725000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shadow+Sliver) that never did much for me in favor of an [Essence Sliver](https://web.archive.org/web/20070725000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Essence+Sliver) that in theory should be good against Red Deck Wins.
 

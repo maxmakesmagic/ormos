@@ -172,101 +172,61 @@ I included a couple copies of [Dispatch](https://web.archive.org/web/20110907000
 
 Once we put all the cards together our deck looks like this:
 
-#### Curse of Stalked Prey
-
-##### 
-
- ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (22)
-
-4 [Myrsmith](https://web.archive.org/web/20110907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMyrsmith%5D) 4 [Memnite](https://web.archive.org/web/20110907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMemnite%5D) 2 [Porcelain Legionnaire](https://web.archive.org/web/20110907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPorcelain%5D+%5BLegionnaire%5D) 4 [Vault Skirge](https://web.archive.org/web/20110907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVault%5D+%5BSkirge%5D) 4 [Glint Hawk](https://web.archive.org/web/20110907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGlint%5D+%5BHawk%5D) 4 [Signal Pest](https://web.archive.org/web/20110907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSignal%5D+%5BPest%5D) 
-
-##### Sorcery (4)
-
-4 [Kuldotha Rebirth](https://web.archive.org/web/20110907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKuldotha%5D+%5BRebirth%5D) 
-
-##### Instant (2)
-
-2 [Dispatch](https://web.archive.org/web/20110907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDispatch%5D) 
-
-##### Artifact (8)
-
-4 [Origin Spellbomb](https://web.archive.org/web/20110907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOrigin%5D+%5BSpellbomb%5D) 4 [Shrine of Loyal Legions](https://web.archive.org/web/20110907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShrine%5D+%5Bof%5D+%5BLoyal%5D+%5BLegions%5D) 
-
-##### Enchantment (4)
-
-4 [Curse of Stalked Prey](https://web.archive.org/web/20110907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCurse%5D+%5Bof%5D+%5BStalked%5D+%5BPrey%5D) 
-
-##### Land (20)
-
-4 [Contested War Zone](https://web.archive.org/web/20110907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BContested%5D+%5BWar%5D+%5BZone%5D) 6 [Plains](https://web.archive.org/web/20110907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 6 [Mountain](https://web.archive.org/web/20110907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 4 [Clifftop Retreat](https://web.archive.org/web/20110907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BClifftop%5D+%5BRetreat%5D) 
-
-60 Cards 
-
-##### White (12)
-
-4 [Myrsmith](https://web.archive.org/web/20110907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMyrsmith%5D) 2 [Porcelain Legionnaire](https://web.archive.org/web/20110907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPorcelain%5D+%5BLegionnaire%5D) 4 [Glint Hawk](https://web.archive.org/web/20110907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGlint%5D+%5BHawk%5D) 2 [Dispatch](https://web.archive.org/web/20110907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDispatch%5D) 
-
-##### Black (4)
-
-4 [Vault Skirge](https://web.archive.org/web/20110907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVault%5D+%5BSkirge%5D) 
-
-##### Red (8)
-
-4 [Curse of Stalked Prey](https://web.archive.org/web/20110907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCurse%5D+%5Bof%5D+%5BStalked%5D+%5BPrey%5D) 4 [Kuldotha Rebirth](https://web.archive.org/web/20110907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKuldotha%5D+%5BRebirth%5D) 
-
-##### Colorless (36)
-
-4 [Contested War Zone](https://web.archive.org/web/20110907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BContested%5D+%5BWar%5D+%5BZone%5D) 6 [Plains](https://web.archive.org/web/20110907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 6 [Mountain](https://web.archive.org/web/20110907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 4 [Clifftop Retreat](https://web.archive.org/web/20110907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BClifftop%5D+%5BRetreat%5D) 4 [Memnite](https://web.archive.org/web/20110907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMemnite%5D) 4 [Signal Pest](https://web.archive.org/web/20110907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSignal%5D+%5BPest%5D) 4 [Origin Spellbomb](https://web.archive.org/web/20110907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOrigin%5D+%5BSpellbomb%5D) 4 [Shrine of Loyal Legions](https://web.archive.org/web/20110907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShrine%5D+%5Bof%5D+%5BLoyal%5D+%5BLegions%5D) 
-
-60 Cards 
-
-##### 1 (18)
-
-4 [Glint Hawk](https://web.archive.org/web/20110907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGlint%5D+%5BHawk%5D) 4 [Signal Pest](https://web.archive.org/web/20110907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSignal%5D+%5BPest%5D) 4 [Origin Spellbomb](https://web.archive.org/web/20110907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOrigin%5D+%5BSpellbomb%5D) 4 [Kuldotha Rebirth](https://web.archive.org/web/20110907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKuldotha%5D+%5BRebirth%5D) 2 [Dispatch](https://web.archive.org/web/20110907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDispatch%5D) 
-
-##### 2 (16)
-
-4 [Myrsmith](https://web.archive.org/web/20110907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMyrsmith%5D) 4 [Vault Skirge](https://web.archive.org/web/20110907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVault%5D+%5BSkirge%5D) 4 [Curse of Stalked Prey](https://web.archive.org/web/20110907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCurse%5D+%5Bof%5D+%5BStalked%5D+%5BPrey%5D) 4 [Shrine of Loyal Legions](https://web.archive.org/web/20110907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShrine%5D+%5Bof%5D+%5BLoyal%5D+%5BLegions%5D) 
-
-##### 3 (2)
-
-2 [Porcelain Legionnaire](https://web.archive.org/web/20110907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPorcelain%5D+%5BLegionnaire%5D) 
-
-36 Cards 
-
-##### Common (30)
-
-6 [Plains](https://web.archive.org/web/20110907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 6 [Mountain](https://web.archive.org/web/20110907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 2 [Porcelain Legionnaire](https://web.archive.org/web/20110907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPorcelain%5D+%5BLegionnaire%5D) 4 [Vault Skirge](https://web.archive.org/web/20110907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVault%5D+%5BSkirge%5D) 4 [Glint Hawk](https://web.archive.org/web/20110907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGlint%5D+%5BHawk%5D) 4 [Origin Spellbomb](https://web.archive.org/web/20110907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOrigin%5D+%5BSpellbomb%5D) 4 [Kuldotha Rebirth](https://web.archive.org/web/20110907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKuldotha%5D+%5BRebirth%5D) 
-
-##### Uncommon (18)
-
-4 [Myrsmith](https://web.archive.org/web/20110907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMyrsmith%5D) 4 [Memnite](https://web.archive.org/web/20110907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMemnite%5D) 4 [Signal Pest](https://web.archive.org/web/20110907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSignal%5D+%5BPest%5D) 4 [Shrine of Loyal Legions](https://web.archive.org/web/20110907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShrine%5D+%5Bof%5D+%5BLoyal%5D+%5BLegions%5D) 2 [Dispatch](https://web.archive.org/web/20110907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDispatch%5D) 
-
-##### Rare (12)
-
-4 [Contested War Zone](https://web.archive.org/web/20110907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BContested%5D+%5BWar%5D+%5BZone%5D) 4 [Clifftop Retreat](https://web.archive.org/web/20110907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BClifftop%5D+%5BRetreat%5D) 4 [Curse of Stalked Prey](https://web.archive.org/web/20110907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCurse%5D+%5Bof%5D+%5BStalked%5D+%5BPrey%5D) 
-
-60 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Contested+War+Zone)
-
-[Deal Another Hand](https://web.archive.org/web/20110907000000/https://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Porcelain+Legionnaire)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Vault+Skirge)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Clifftop+Retreat)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Clifftop+Retreat)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Shrine+of+Loyal+Legions)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Plains)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Plains)
-
-a:15:{i:0;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Contested War Zone";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"6";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Plains";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"6";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Mountain";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Clifftop Retreat";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Myrsmith";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:7:"Memnite";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:21:"Porcelain Legionnaire";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Vault Skirge";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Glint Hawk";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Signal Pest";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:21:"Curse of Stalked Prey";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Origin Spellbomb";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Kuldotha Rebirth";s:22:"field\_card\_image\_front";a:0:{}}}i:13;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:23:"Shrine of Loyal Legions";s:22:"field\_card\_image\_front";a:0:{}}}i:14;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Dispatch";s:22:"field\_card\_image\_front";a:0:{}}}} 
+<section class="archive-deck" data-deck id="curse_of_stalked_prey">
+<h2>Curse of Stalked Prey</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (22)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMyrsmith%5D">Myrsmith</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMemnite%5D">Memnite</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPorcelain%5D+%5BLegionnaire%5D">Porcelain Legionnaire</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVault%5D+%5BSkirge%5D">Vault Skirge</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGlint%5D+%5BHawk%5D">Glint Hawk</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSignal%5D+%5BPest%5D">Signal Pest</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKuldotha%5D+%5BRebirth%5D">Kuldotha Rebirth</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (2)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDispatch%5D">Dispatch</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (8)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOrigin%5D+%5BSpellbomb%5D">Origin Spellbomb</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShrine%5D+%5Bof%5D+%5BLoyal%5D+%5BLegions%5D">Shrine of Loyal Legions</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCurse%5D+%5Bof%5D+%5BStalked%5D+%5BPrey%5D">Curse of Stalked Prey</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (20)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BContested%5D+%5BWar%5D+%5BZone%5D">Contested War Zone</a></li>
+<li data-quantity="6"><span class="archive-deck-quantity">6</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D">Plains</a></li>
+<li data-quantity="6"><span class="archive-deck-quantity">6</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D">Mountain</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BClifftop%5D+%5BRetreat%5D">Clifftop Retreat</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
   
 

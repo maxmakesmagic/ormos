@@ -110,105 +110,55 @@ While [Marchesa's Emissary](https://web.archive.org/web/20140610000000/https://g
 
 I like [Treasonous Ogre](https://web.archive.org/web/20140610000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Treasonous+Ogre) mostly because it has a way to ensure that you are never the player with the most life, so dethrone benefits are always available. In Commander games, spending 3 life to get one red mana can mean some pretty crazy things, considering how much life can be spent. Even in regular, 20 life games, spending 9 life isn't unreasonable, particularly if you are getting the boost to drop [Scourge of the Throne](https://web.archive.org/web/20140610000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scourge+of+the+Throne) onto the battlefield three turns early!
 
-#### Uprising in the Kingdom
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (31)
-
-2 [Dack's Duplicate](https://web.archive.org/web/20140610000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDack%5D+%5BDuplicate%5D) 3 [Draining Whelk](https://web.archive.org/web/20140610000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDraining%5D+%5BWhelk%5D) 4 [Hellhole Flailer](https://web.archive.org/web/20140610000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHellhole%5D+%5BFlailer%5D) 3 [Marchesa, the Black Rose](https://web.archive.org/web/20140610000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMarchesa,%5D+%5Bthe%5D+%5BBlack%5D+%5BRose%5D) 2 [Marchesa's Emissary](https://web.archive.org/web/20140610000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMarchesa%5D+%5BEmissary%5D) 4 [Marchesa's Smuggler](https://web.archive.org/web/20140610000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMarchesa%5D+%5BSmuggler%5D) 3 [Mikaeus, the Unhallowed](https://web.archive.org/web/20140610000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMikaeus,%5D+%5Bthe%5D+%5BUnhallowed%5D) 3 [Scourge of the Throne](https://web.archive.org/web/20140610000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScourge%5D+%5Bof%5D+%5Bthe%5D+%5BThrone%5D) 4 [Thrummingbird](https://web.archive.org/web/20140610000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThrummingbird%5D) 3 [Treasonous Ogre](https://web.archive.org/web/20140610000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTreasonous%5D+%5BOgre%5D) 
-
-##### Sorcery (4)
-
-4 [Damnation](https://web.archive.org/web/20140610000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDamnation%5D) 
-
-##### Instant (4)
-
-4 [Hero's Downfall](https://web.archive.org/web/20140610000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHero%5D+%5BDownfall%5D) 
-
-##### Land (21)
-
-4 [Blood Crypt](https://web.archive.org/web/20140610000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlood%5D+%5BCrypt%5D) 4 [Crumbling Necropolis](https://web.archive.org/web/20140610000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrumbling%5D+%5BNecropolis%5D) 2 [Island](https://web.archive.org/web/20140610000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 2 [Mountain](https://web.archive.org/web/20140610000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 4 [Steam Vents](https://web.archive.org/web/20140610000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSteam%5D+%5BVents%5D) 1 [Swamp](https://web.archive.org/web/20140610000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 4 [Watery Grave](https://web.archive.org/web/20140610000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWatery%5D+%5BGrave%5D) 
-
-60 Cards 
-
-##### Blue (9)
-
-3 [Draining Whelk](https://web.archive.org/web/20140610000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDraining%5D+%5BWhelk%5D) 2 [Marchesa's Emissary](https://web.archive.org/web/20140610000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMarchesa%5D+%5BEmissary%5D) 4 [Thrummingbird](https://web.archive.org/web/20140610000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThrummingbird%5D) 
-
-##### Black (11)
-
-3 [Mikaeus, the Unhallowed](https://web.archive.org/web/20140610000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMikaeus,%5D+%5Bthe%5D+%5BUnhallowed%5D) 4 [Damnation](https://web.archive.org/web/20140610000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDamnation%5D) 4 [Hero's Downfall](https://web.archive.org/web/20140610000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHero%5D+%5BDownfall%5D) 
-
-##### Red (6)
-
-3 [Scourge of the Throne](https://web.archive.org/web/20140610000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScourge%5D+%5Bof%5D+%5Bthe%5D+%5BThrone%5D) 3 [Treasonous Ogre](https://web.archive.org/web/20140610000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTreasonous%5D+%5BOgre%5D) 
-
-##### Multi colored (13)
-
-2 [Dack's Duplicate](https://web.archive.org/web/20140610000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDack%5D+%5BDuplicate%5D) 4 [Hellhole Flailer](https://web.archive.org/web/20140610000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHellhole%5D+%5BFlailer%5D) 3 [Marchesa, the Black Rose](https://web.archive.org/web/20140610000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMarchesa,%5D+%5Bthe%5D+%5BBlack%5D+%5BRose%5D) 4 [Marchesa's Smuggler](https://web.archive.org/web/20140610000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMarchesa%5D+%5BSmuggler%5D) 
-
-##### Colorless (21)
-
-4 [Blood Crypt](https://web.archive.org/web/20140610000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlood%5D+%5BCrypt%5D) 4 [Crumbling Necropolis](https://web.archive.org/web/20140610000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrumbling%5D+%5BNecropolis%5D) 2 [Island](https://web.archive.org/web/20140610000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 2 [Mountain](https://web.archive.org/web/20140610000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 4 [Steam Vents](https://web.archive.org/web/20140610000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSteam%5D+%5BVents%5D) 1 [Swamp](https://web.archive.org/web/20140610000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 4 [Watery Grave](https://web.archive.org/web/20140610000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWatery%5D+%5BGrave%5D) 
-
-60 Cards 
-
-##### 2 (8)
-
-4 [Marchesa's Smuggler](https://web.archive.org/web/20140610000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMarchesa%5D+%5BSmuggler%5D) 4 [Thrummingbird](https://web.archive.org/web/20140610000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThrummingbird%5D) 
-
-##### 3 (8)
-
-4 [Hellhole Flailer](https://web.archive.org/web/20140610000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHellhole%5D+%5BFlailer%5D) 4 [Hero's Downfall](https://web.archive.org/web/20140610000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHero%5D+%5BDownfall%5D) 
-
-##### 4 (14)
-
-2 [Dack's Duplicate](https://web.archive.org/web/20140610000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDack%5D+%5BDuplicate%5D) 3 [Marchesa, the Black Rose](https://web.archive.org/web/20140610000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMarchesa,%5D+%5Bthe%5D+%5BBlack%5D+%5BRose%5D) 2 [Marchesa's Emissary](https://web.archive.org/web/20140610000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMarchesa%5D+%5BEmissary%5D) 3 [Treasonous Ogre](https://web.archive.org/web/20140610000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTreasonous%5D+%5BOgre%5D) 4 [Damnation](https://web.archive.org/web/20140610000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDamnation%5D) 
-
-##### 6 (9)
-
-3 [Draining Whelk](https://web.archive.org/web/20140610000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDraining%5D+%5BWhelk%5D) 3 [Mikaeus, the Unhallowed](https://web.archive.org/web/20140610000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMikaeus,%5D+%5Bthe%5D+%5BUnhallowed%5D) 3 [Scourge of the Throne](https://web.archive.org/web/20140610000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScourge%5D+%5Bof%5D+%5Bthe%5D+%5BThrone%5D) 
-
-39 Cards 
-
-##### Common (7)
-
-2 [Island](https://web.archive.org/web/20140610000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 2 [Mountain](https://web.archive.org/web/20140610000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 1 [Swamp](https://web.archive.org/web/20140610000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 2 [Marchesa's Emissary](https://web.archive.org/web/20140610000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMarchesa%5D+%5BEmissary%5D) 
-
-##### Uncommon (23)
-
-4 [Crumbling Necropolis](https://web.archive.org/web/20140610000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrumbling%5D+%5BNecropolis%5D) 4 [Hellhole Flailer](https://web.archive.org/web/20140610000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHellhole%5D+%5BFlailer%5D) 4 [Marchesa's Smuggler](https://web.archive.org/web/20140610000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMarchesa%5D+%5BSmuggler%5D) 4 [Thrummingbird](https://web.archive.org/web/20140610000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThrummingbird%5D) 3 [Treasonous Ogre](https://web.archive.org/web/20140610000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTreasonous%5D+%5BOgre%5D) 4 [Hero's Downfall](https://web.archive.org/web/20140610000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHero%5D+%5BDownfall%5D) 
-
-##### Rare (17)
-
-4 [Blood Crypt](https://web.archive.org/web/20140610000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlood%5D+%5BCrypt%5D) 4 [Steam Vents](https://web.archive.org/web/20140610000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSteam%5D+%5BVents%5D) 4 [Watery Grave](https://web.archive.org/web/20140610000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWatery%5D+%5BGrave%5D) 2 [Dack's Duplicate](https://web.archive.org/web/20140610000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDack%5D+%5BDuplicate%5D) 3 [Draining Whelk](https://web.archive.org/web/20140610000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDraining%5D+%5BWhelk%5D) 
-
-##### Mythic (13)
-
-3 [Marchesa, the Black Rose](https://web.archive.org/web/20140610000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMarchesa,%5D+%5Bthe%5D+%5BBlack%5D+%5BRose%5D) 3 [Mikaeus, the Unhallowed](https://web.archive.org/web/20140610000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMikaeus,%5D+%5Bthe%5D+%5BUnhallowed%5D) 3 [Scourge of the Throne](https://web.archive.org/web/20140610000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScourge%5D+%5Bof%5D+%5Bthe%5D+%5BThrone%5D) 4 [Damnation](https://web.archive.org/web/20140610000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDamnation%5D) 
-
-60 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Blood+Crypt)
-
-[Deal Another Hand](https://web.archive.org/web/20140610000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Marchesa%2C+the+Black+Rose)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Steam+Vents)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Blood+Crypt)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Marchesa%27s+Emissary)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Watery+Grave)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Thrummingbird)
-
-a:19:{i:0;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Blood Crypt";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";}i:1;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Crumbling Necropolis";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";}i:2;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Island";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"2";}i:3;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Mountain";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"2";}i:4;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Steam Vents";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";}i:5;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:5:"Swamp";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";}i:6;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Watery Grave";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";}i:7;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Dack's Duplicate";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";}i:8;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Draining Whelk";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";}i:9;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Hellhole Flailer";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:10;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:24:"Marchesa, the Black Rose";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";}i:11;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Marchesa's Emissary";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";}i:12;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Marchesa's Smuggler";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:13;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:23:"Mikaeus, the Unhallowed";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";}i:14;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:21:"Scourge of the Throne";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";}i:15;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Thrummingbird";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:16;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Treasonous Ogre";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";}i:17;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Damnation";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";}i:18;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Hero's Downfall";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";}} 
+<section class="archive-deck" data-deck id="uprising_in_the_kingdom">
+<h2>Uprising in the Kingdom</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (31)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDack%5D+%5BDuplicate%5D">Dack's Duplicate</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDraining%5D+%5BWhelk%5D">Draining Whelk</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHellhole%5D+%5BFlailer%5D">Hellhole Flailer</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMarchesa,%5D+%5Bthe%5D+%5BBlack%5D+%5BRose%5D">Marchesa, the Black Rose</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMarchesa%5D+%5BEmissary%5D">Marchesa's Emissary</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMarchesa%5D+%5BSmuggler%5D">Marchesa's Smuggler</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMikaeus,%5D+%5Bthe%5D+%5BUnhallowed%5D">Mikaeus, the Unhallowed</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScourge%5D+%5Bof%5D+%5Bthe%5D+%5BThrone%5D">Scourge of the Throne</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThrummingbird%5D">Thrummingbird</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTreasonous%5D+%5BOgre%5D">Treasonous Ogre</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDamnation%5D">Damnation</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHero%5D+%5BDownfall%5D">Hero's Downfall</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (21)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlood%5D+%5BCrypt%5D">Blood Crypt</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrumbling%5D+%5BNecropolis%5D">Crumbling Necropolis</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D">Island</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D">Mountain</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSteam%5D+%5BVents%5D">Steam Vents</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D">Swamp</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWatery%5D+%5BGrave%5D">Watery Grave</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 The real problem with [Treasonous Ogre](https://web.archive.org/web/20140610000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Treasonous+Ogre)? Without hexproof, shroud, or protection from any color, pretty much everyone you're playing against will be packing some kind of de-ogre-ant.
 

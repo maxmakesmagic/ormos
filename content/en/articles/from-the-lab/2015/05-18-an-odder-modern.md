@@ -105,99 +105,62 @@ I didn't want to rely on the counterspells for everything, so I also included a 
 
 Speaking of which, that's one area where [Enduring Renewal](https://web.archive.org/web/20150518000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Enduring+Renewal) might have an advantage over other combo decks in the format. Removal spells like [Path to Exile](https://web.archive.org/web/20150518000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Path+to+Exile) and [Lightning Bolt](https://web.archive.org/web/20150518000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Bolt) don't do anything against this deck so long as you play your cards right, and most decks just aren't prepared to deal with a four-mana enchantment. Of course, the deck comes with a weakness as well. It requires three cards to combo off, while many similar decks only need two. [Enduring Ideal](https://web.archive.org/web/20150518000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Enduring+Ideal) also costs a fair bit of mana, meaning the deck can only combo off on turn four at the earliest. That means fewer free wins. Fortunately, the counterspells and card draw leave this deck well-prepared to play a longer game if necessary.
 
-#### Renewal Station
-
-##### 
-
-[![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)](https://web.archive.org/web/20150518000000/http://magic.wizards.com/en/decklist/deck-list-6c33beb37a0a353abab8389340ebdc42?n=Renewal%20Station)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (6)
-
-4 [Ornithopter](https://web.archive.org/web/20150518000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ornithopter]) 2 [Memnite](https://web.archive.org/web/20150518000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Memnite]) 
-
-##### Sorcery (4)
-
-4 [Serum Visions](https://web.archive.org/web/20150518000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Serum]+[Visions]) 
-
-##### Instant (16)
-
-4 [Path to Exile](https://web.archive.org/web/20150518000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Path]+[to]+[Exile]) 4 [Remand](https://web.archive.org/web/20150518000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Remand]) 4 [Mana Leak](https://web.archive.org/web/20150518000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mana]+[Leak]) 4 [Thirst for Knowledge](https://web.archive.org/web/20150518000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Thirst]+[for]+[Knowledge]) 
-
-##### Artifact (6)
-
-4 [Blasting Station](https://web.archive.org/web/20150518000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Blasting]+[Station]) 2 [Grinding Station](https://web.archive.org/web/20150518000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Grinding]+[Station]) 
-
-##### Enchantment (4)
-
-4 [Enduring Renewal](https://web.archive.org/web/20150518000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Enduring]+[Renewal]) 
-
-##### Land (24)
-
-4 [Hallowed Fountain](https://web.archive.org/web/20150518000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Hallowed]+[Fountain]) 2 [Mystic Gate](https://web.archive.org/web/20150518000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mystic]+[Gate]) 4 [Flooded Strand](https://web.archive.org/web/20150518000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Flooded]+[Strand]) 4 [Glacial Fortress](https://web.archive.org/web/20150518000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Glacial]+[Fortress]) 4 [Island](https://web.archive.org/web/20150518000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Island]) 6 [Plains](https://web.archive.org/web/20150518000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Plains]) 
-
-60 Cards 
-
-##### White (8)
-
-4 [Enduring Renewal](https://web.archive.org/web/20150518000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Enduring]+[Renewal]) 4 [Path to Exile](https://web.archive.org/web/20150518000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Path]+[to]+[Exile]) 
-
-##### Blue (16)
-
-4 [Remand](https://web.archive.org/web/20150518000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Remand]) 4 [Serum Visions](https://web.archive.org/web/20150518000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Serum]+[Visions]) 4 [Mana Leak](https://web.archive.org/web/20150518000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mana]+[Leak]) 4 [Thirst for Knowledge](https://web.archive.org/web/20150518000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Thirst]+[for]+[Knowledge]) 
-
-##### Colorless (36)
-
-4 [Blasting Station](https://web.archive.org/web/20150518000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Blasting]+[Station]) 4 [Ornithopter](https://web.archive.org/web/20150518000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ornithopter]) 2 [Memnite](https://web.archive.org/web/20150518000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Memnite]) 4 [Hallowed Fountain](https://web.archive.org/web/20150518000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Hallowed]+[Fountain]) 2 [Mystic Gate](https://web.archive.org/web/20150518000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mystic]+[Gate]) 4 [Flooded Strand](https://web.archive.org/web/20150518000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Flooded]+[Strand]) 4 [Glacial Fortress](https://web.archive.org/web/20150518000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Glacial]+[Fortress]) 4 [Island](https://web.archive.org/web/20150518000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Island]) 6 [Plains](https://web.archive.org/web/20150518000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Plains]) 2 [Grinding Station](https://web.archive.org/web/20150518000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Grinding]+[Station]) 
-
-60 Cards 
-
-##### 1 (8)
-
-4 [Path to Exile](https://web.archive.org/web/20150518000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Path]+[to]+[Exile]) 4 [Serum Visions](https://web.archive.org/web/20150518000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Serum]+[Visions]) 
-
-##### 2 (10)
-
-4 [Remand](https://web.archive.org/web/20150518000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Remand]) 4 [Mana Leak](https://web.archive.org/web/20150518000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mana]+[Leak]) 2 [Grinding Station](https://web.archive.org/web/20150518000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Grinding]+[Station]) 
-
-##### 3 (8)
-
-4 [Blasting Station](https://web.archive.org/web/20150518000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Blasting]+[Station]) 4 [Thirst for Knowledge](https://web.archive.org/web/20150518000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Thirst]+[for]+[Knowledge]) 
-
-##### 4 (4)
-
-4 [Enduring Renewal](https://web.archive.org/web/20150518000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Enduring]+[Renewal]) 
-
-30 Cards 
-
-##### Common (26)
-
-4 [Enduring Renewal](https://web.archive.org/web/20150518000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Enduring]+[Renewal]) 4 [Ornithopter](https://web.archive.org/web/20150518000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ornithopter]) 4 [Serum Visions](https://web.archive.org/web/20150518000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Serum]+[Visions]) 4 [Mana Leak](https://web.archive.org/web/20150518000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mana]+[Leak]) 4 [Island](https://web.archive.org/web/20150518000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Island]) 6 [Plains](https://web.archive.org/web/20150518000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Plains]) 
-
-##### Uncommon (20)
-
-4 [Blasting Station](https://web.archive.org/web/20150518000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Blasting]+[Station]) 4 [Path to Exile](https://web.archive.org/web/20150518000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Path]+[to]+[Exile]) 4 [Remand](https://web.archive.org/web/20150518000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Remand]) 4 [Thirst for Knowledge](https://web.archive.org/web/20150518000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Thirst]+[for]+[Knowledge]) 2 [Memnite](https://web.archive.org/web/20150518000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Memnite]) 2 [Grinding Station](https://web.archive.org/web/20150518000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Grinding]+[Station]) 
-
-##### Rare (14)
-
-4 [Hallowed Fountain](https://web.archive.org/web/20150518000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Hallowed]+[Fountain]) 2 [Mystic Gate](https://web.archive.org/web/20150518000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mystic]+[Gate]) 4 [Flooded Strand](https://web.archive.org/web/20150518000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Flooded]+[Strand]) 4 [Glacial Fortress](https://web.archive.org/web/20150518000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Glacial]+[Fortress]) 
-
-60 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Enduring+Renewal) 
-
-[Deal Another Hand](https://web.archive.org/web/20150518000000/http://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Blasting+Station)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Glacial+Fortress)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Thirst+for+Knowledge)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Enduring+Renewal)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Blasting+Station)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Plains)
+<section class="archive-deck" data-deck id="renewal_station">
+<h2>Renewal Station</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (6)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ornithopter]">Ornithopter</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Memnite]">Memnite</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Serum]+[Visions]">Serum Visions</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (16)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Path]+[to]+[Exile]">Path to Exile</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Remand]">Remand</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mana]+[Leak]">Mana Leak</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Thirst]+[for]+[Knowledge]">Thirst for Knowledge</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (6)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Blasting]+[Station]">Blasting Station</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Grinding]+[Station]">Grinding Station</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Enduring]+[Renewal]">Enduring Renewal</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (24)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Hallowed]+[Fountain]">Hallowed Fountain</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mystic]+[Gate]">Mystic Gate</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Flooded]+[Strand]">Flooded Strand</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Glacial]+[Fortress]">Glacial Fortress</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Island]">Island</a></li>
+<li data-quantity="6"><span class="archive-deck-quantity">6</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Plains]">Plains</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 * * *
 
@@ -235,103 +198,51 @@ I also added in two copies of [Zealous Conscripts](https://web.archive.org/web/2
 
 The deck's only missing one last piece, and that's [Path to Exile](https://web.archive.org/web/20150518000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Path+to+Exile). This is the best removal spell in Modern, and you'd be hard-pressed to find a white deck that doesn't play a few copies. It permanently deals with creatures of any shape and size, and all for the low cost of one white mana.
 
-#### Angel Surprise
-
-##### 
-
-[![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)](https://web.archive.org/web/20150518000000/http://magic.wizards.com/en/decklist/deck-list-0dc82e580277447de67de691ef6a795b?n=Angel%20Surprise)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (30)
-
-4 [Akroma, Angel of Fury](https://web.archive.org/web/20150518000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Akroma,]+[Angel]+[of]+[Fury]) 2 [Flickerwisp](https://web.archive.org/web/20150518000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Flickerwisp]) 4 [Restoration Angel](https://web.archive.org/web/20150518000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Restoration]+[Angel]) 2 [Kiki-Jiki, Mirror Breaker](https://web.archive.org/web/20150518000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Kiki-Jiki,]+[Mirror]+[Breaker]) 4 [Blade Splicer](https://web.archive.org/web/20150518000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Blade]+[Splicer]) 4 [Kitchen Finks](https://web.archive.org/web/20150518000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Kitchen]+[Finks]) 2 [Zealous Conscripts](https://web.archive.org/web/20150518000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Zealous]+[Conscripts]) 4 [Birds of Paradise](https://web.archive.org/web/20150518000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Birds]+[of]+[Paradise]) 4 [Noble Hierarch](https://web.archive.org/web/20150518000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Noble]+[Hierarch]) 
-
-##### Instant (7)
-
-4 [Cloudshift](https://web.archive.org/web/20150518000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Cloudshift]) 3 [Path to Exile](https://web.archive.org/web/20150518000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Path]+[to]+[Exile]) 
-
-##### Land (23)
-
-4 [Temple Garden](https://web.archive.org/web/20150518000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Temple]+[Garden]) 3 [Stomping Ground](https://web.archive.org/web/20150518000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Stomping]+[Ground]) 2 [Sacred Foundry](https://web.archive.org/web/20150518000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sacred]+[Foundry]) 4 [Wooded Foothills](https://web.archive.org/web/20150518000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Wooded]+[Foothills]) 4 [Windswept Heath](https://web.archive.org/web/20150518000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Windswept]+[Heath]) 2 [Forest](https://web.archive.org/web/20150518000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Forest]) 1 [Plains](https://web.archive.org/web/20150518000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Plains]) 1 [Mountain](https://web.archive.org/web/20150518000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mountain]) 2 [Arid Mesa](https://web.archive.org/web/20150518000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Arid]+[Mesa]) 
-
-60 Cards 
-
-##### White (17)
-
-4 [Cloudshift](https://web.archive.org/web/20150518000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Cloudshift]) 2 [Flickerwisp](https://web.archive.org/web/20150518000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Flickerwisp]) 4 [Restoration Angel](https://web.archive.org/web/20150518000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Restoration]+[Angel]) 4 [Blade Splicer](https://web.archive.org/web/20150518000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Blade]+[Splicer]) 3 [Path to Exile](https://web.archive.org/web/20150518000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Path]+[to]+[Exile]) 
-
-##### Red (8)
-
-4 [Akroma, Angel of Fury](https://web.archive.org/web/20150518000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Akroma,]+[Angel]+[of]+[Fury]) 2 [Kiki-Jiki, Mirror Breaker](https://web.archive.org/web/20150518000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Kiki-Jiki,]+[Mirror]+[Breaker]) 2 [Zealous Conscripts](https://web.archive.org/web/20150518000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Zealous]+[Conscripts]) 
-
-##### Green (8)
-
-4 [Birds of Paradise](https://web.archive.org/web/20150518000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Birds]+[of]+[Paradise]) 4 [Noble Hierarch](https://web.archive.org/web/20150518000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Noble]+[Hierarch]) 
-
-##### Multi colored (4)
-
-4 [Kitchen Finks](https://web.archive.org/web/20150518000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Kitchen]+[Finks]) 
-
-##### Colorless (23)
-
-4 [Temple Garden](https://web.archive.org/web/20150518000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Temple]+[Garden]) 3 [Stomping Ground](https://web.archive.org/web/20150518000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Stomping]+[Ground]) 2 [Sacred Foundry](https://web.archive.org/web/20150518000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sacred]+[Foundry]) 4 [Wooded Foothills](https://web.archive.org/web/20150518000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Wooded]+[Foothills]) 4 [Windswept Heath](https://web.archive.org/web/20150518000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Windswept]+[Heath]) 2 [Forest](https://web.archive.org/web/20150518000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Forest]) 1 [Plains](https://web.archive.org/web/20150518000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Plains]) 1 [Mountain](https://web.archive.org/web/20150518000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mountain]) 2 [Arid Mesa](https://web.archive.org/web/20150518000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Arid]+[Mesa]) 
-
-60 Cards 
-
-##### 1 (15)
-
-4 [Cloudshift](https://web.archive.org/web/20150518000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Cloudshift]) 3 [Path to Exile](https://web.archive.org/web/20150518000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Path]+[to]+[Exile]) 4 [Birds of Paradise](https://web.archive.org/web/20150518000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Birds]+[of]+[Paradise]) 4 [Noble Hierarch](https://web.archive.org/web/20150518000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Noble]+[Hierarch]) 
-
-##### 3 (10)
-
-2 [Flickerwisp](https://web.archive.org/web/20150518000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Flickerwisp]) 4 [Blade Splicer](https://web.archive.org/web/20150518000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Blade]+[Splicer]) 4 [Kitchen Finks](https://web.archive.org/web/20150518000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Kitchen]+[Finks]) 
-
-##### 4 (4)
-
-4 [Restoration Angel](https://web.archive.org/web/20150518000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Restoration]+[Angel]) 
-
-##### 5 (4)
-
-2 [Kiki-Jiki, Mirror Breaker](https://web.archive.org/web/20150518000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Kiki-Jiki,]+[Mirror]+[Breaker]) 2 [Zealous Conscripts](https://web.archive.org/web/20150518000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Zealous]+[Conscripts]) 
-
-##### 8 (4)
-
-4 [Akroma, Angel of Fury](https://web.archive.org/web/20150518000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Akroma,]+[Angel]+[of]+[Fury]) 
-
-37 Cards 
-
-##### Common (8)
-
-4 [Cloudshift](https://web.archive.org/web/20150518000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Cloudshift]) 2 [Forest](https://web.archive.org/web/20150518000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Forest]) 1 [Plains](https://web.archive.org/web/20150518000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Plains]) 1 [Mountain](https://web.archive.org/web/20150518000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mountain]) 
-
-##### Uncommon (9)
-
-2 [Flickerwisp](https://web.archive.org/web/20150518000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Flickerwisp]) 4 [Kitchen Finks](https://web.archive.org/web/20150518000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Kitchen]+[Finks]) 3 [Path to Exile](https://web.archive.org/web/20150518000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Path]+[to]+[Exile]) 
-
-##### Rare (41)
-
-4 [Akroma, Angel of Fury](https://web.archive.org/web/20150518000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Akroma,]+[Angel]+[of]+[Fury]) 4 [Restoration Angel](https://web.archive.org/web/20150518000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Restoration]+[Angel]) 4 [Blade Splicer](https://web.archive.org/web/20150518000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Blade]+[Splicer]) 2 [Zealous Conscripts](https://web.archive.org/web/20150518000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Zealous]+[Conscripts]) 4 [Birds of Paradise](https://web.archive.org/web/20150518000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Birds]+[of]+[Paradise]) 4 [Noble Hierarch](https://web.archive.org/web/20150518000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Noble]+[Hierarch]) 4 [Temple Garden](https://web.archive.org/web/20150518000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Temple]+[Garden]) 3 [Stomping Ground](https://web.archive.org/web/20150518000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Stomping]+[Ground]) 2 [Sacred Foundry](https://web.archive.org/web/20150518000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sacred]+[Foundry]) 4 [Wooded Foothills](https://web.archive.org/web/20150518000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Wooded]+[Foothills]) 4 [Windswept Heath](https://web.archive.org/web/20150518000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Windswept]+[Heath]) 2 [Arid Mesa](https://web.archive.org/web/20150518000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Arid]+[Mesa]) 
-
-##### Mythic (2)
-
-2 [Kiki-Jiki, Mirror Breaker](https://web.archive.org/web/20150518000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Kiki-Jiki,]+[Mirror]+[Breaker]) 
-
-60 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Cloudshift) 
-
-[Deal Another Hand](https://web.archive.org/web/20150518000000/http://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Cloudshift)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Wooded+Foothills)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Plains)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Stomping+Ground)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Blade+Splicer)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Birds+of+Paradise)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Blade+Splicer)
+<section class="archive-deck" data-deck id="angel_surprise">
+<h2>Angel Surprise</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (30)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Akroma,]+[Angel]+[of]+[Fury]">Akroma, Angel of Fury</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Flickerwisp]">Flickerwisp</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Restoration]+[Angel]">Restoration Angel</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Kiki-Jiki,]+[Mirror]+[Breaker]">Kiki-Jiki, Mirror Breaker</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Blade]+[Splicer]">Blade Splicer</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Kitchen]+[Finks]">Kitchen Finks</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Zealous]+[Conscripts]">Zealous Conscripts</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Birds]+[of]+[Paradise]">Birds of Paradise</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Noble]+[Hierarch]">Noble Hierarch</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (7)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Cloudshift]">Cloudshift</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Path]+[to]+[Exile]">Path to Exile</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (23)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Temple]+[Garden]">Temple Garden</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Stomping]+[Ground]">Stomping Ground</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sacred]+[Foundry]">Sacred Foundry</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Wooded]+[Foothills]">Wooded Foothills</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Windswept]+[Heath]">Windswept Heath</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Forest]">Forest</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Plains]">Plains</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mountain]">Mountain</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Arid]+[Mesa]">Arid Mesa</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 * * *
 

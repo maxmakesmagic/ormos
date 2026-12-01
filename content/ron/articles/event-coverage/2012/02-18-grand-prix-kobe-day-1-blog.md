@@ -233,117 +233,71 @@ After taking a look at his creation, he leveled to share a few tips with me.
 
 Here's what he came up with:
 
-#### Tsuyoshi Fujita
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (14)
-
-1 [Rage Thrower](https://web.archive.org/web/20120218000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRage%5D+%5BThrower%5D) 1 [Ghoultree](https://web.archive.org/web/20120218000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGhoultree%5D) 1 [Manor Gargoyle](https://web.archive.org/web/20120218000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BManor%5D+%5BGargoyle%5D) 1 [Silverclaw Griffin](https://web.archive.org/web/20120218000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSilverclaw%5D+%5BGriffin%5D) 1 [Hollowhenge Spirit](https://web.archive.org/web/20120218000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHollowhenge%5D+%5BSpirit%5D) 1 [Thraben Sentry](https://web.archive.org/web/20120218000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThraben%5D+%5BSentry%5D) 1 [Niblis of the Mist](https://web.archive.org/web/20120218000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNiblis%5D+%5Bof%5D+%5Bthe%5D+%5BMist%5D) 2 [Voiceless Spirit](https://web.archive.org/web/20120218000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVoiceless%5D+%5BSpirit%5D) 1 [Fiend Hunter](https://web.archive.org/web/20120218000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFiend%5D+%5BHunter%5D) 1 [Gatstaf Shepherd](https://web.archive.org/web/20120218000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGatstaf%5D+%5BShepherd%5D) 1 [Somberwald Dryad](https://web.archive.org/web/20120218000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSomberwald%5D+%5BDryad%5D) 1 [Avacynian Priest](https://web.archive.org/web/20120218000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAvacynian%5D+%5BPriest%5D) 1 [Loyal Cathar](https://web.archive.org/web/20120218000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLoyal%5D+%5BCathar%5D) 
-
-##### Sorcery (4)
-
-1 [Increasing Savagery](https://web.archive.org/web/20120218000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIncreasing%5D+%5BSavagery%5D) 1 [Increasing Devotion](https://web.archive.org/web/20120218000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIncreasing%5D+%5BDevotion%5D) 2 [Gather the Townsfolk](https://web.archive.org/web/20120218000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGather%5D+%5Bthe%5D+%5BTownsfolk%5D) 
-
-##### Instant (2)
-
-1 [Smite the Monstrous](https://web.archive.org/web/20120218000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSmite%5D+%5Bthe%5D+%5BMonstrous%5D) 1 [Burning Oil](https://web.archive.org/web/20120218000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBurning%5D+%5BOil%5D) 
-
-##### Artifact (1)
-
-1 [Blazing Torch](https://web.archive.org/web/20120218000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlazing%5D+%5BTorch%5D) 
-
-##### Enchantment (2)
-
-1 [Bonds of Faith](https://web.archive.org/web/20120218000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBonds%5D+%5Bof%5D+%5BFaith%5D) 1 [Burden of Guilt](https://web.archive.org/web/20120218000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBurden%5D+%5Bof%5D+%5BGuilt%5D) 
-
-##### Land (17)
-
-8 [Plains](https://web.archive.org/web/20120218000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 6 [Forest](https://web.archive.org/web/20120218000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 2 [Mountain](https://web.archive.org/web/20120218000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 1 [Shimmering Grotto](https://web.archive.org/web/20120218000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShimmering%5D+%5BGrotto%5D) 
-
-40 Cards 
-
-##### White (15)
-
-1 [Silverclaw Griffin](https://web.archive.org/web/20120218000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSilverclaw%5D+%5BGriffin%5D) 1 [Hollowhenge Spirit](https://web.archive.org/web/20120218000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHollowhenge%5D+%5BSpirit%5D) 1 [Thraben Sentry](https://web.archive.org/web/20120218000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThraben%5D+%5BSentry%5D) 1 [Niblis of the Mist](https://web.archive.org/web/20120218000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNiblis%5D+%5Bof%5D+%5Bthe%5D+%5BMist%5D) 2 [Voiceless Spirit](https://web.archive.org/web/20120218000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVoiceless%5D+%5BSpirit%5D) 1 [Fiend Hunter](https://web.archive.org/web/20120218000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFiend%5D+%5BHunter%5D) 1 [Avacynian Priest](https://web.archive.org/web/20120218000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAvacynian%5D+%5BPriest%5D) 1 [Loyal Cathar](https://web.archive.org/web/20120218000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLoyal%5D+%5BCathar%5D) 1 [Smite the Monstrous](https://web.archive.org/web/20120218000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSmite%5D+%5Bthe%5D+%5BMonstrous%5D) 1 [Bonds of Faith](https://web.archive.org/web/20120218000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBonds%5D+%5Bof%5D+%5BFaith%5D) 1 [Burden of Guilt](https://web.archive.org/web/20120218000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBurden%5D+%5Bof%5D+%5BGuilt%5D) 1 [Increasing Devotion](https://web.archive.org/web/20120218000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIncreasing%5D+%5BDevotion%5D) 2 [Gather the Townsfolk](https://web.archive.org/web/20120218000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGather%5D+%5Bthe%5D+%5BTownsfolk%5D) 
-
-##### Red (2)
-
-1 [Rage Thrower](https://web.archive.org/web/20120218000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRage%5D+%5BThrower%5D) 1 [Burning Oil](https://web.archive.org/web/20120218000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBurning%5D+%5BOil%5D) 
-
-##### Green (4)
-
-1 [Ghoultree](https://web.archive.org/web/20120218000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGhoultree%5D) 1 [Gatstaf Shepherd](https://web.archive.org/web/20120218000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGatstaf%5D+%5BShepherd%5D) 1 [Somberwald Dryad](https://web.archive.org/web/20120218000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSomberwald%5D+%5BDryad%5D) 1 [Increasing Savagery](https://web.archive.org/web/20120218000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIncreasing%5D+%5BSavagery%5D) 
-
-##### Colorless (19)
-
-8 [Plains](https://web.archive.org/web/20120218000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 6 [Forest](https://web.archive.org/web/20120218000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 2 [Mountain](https://web.archive.org/web/20120218000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 1 [Shimmering Grotto](https://web.archive.org/web/20120218000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShimmering%5D+%5BGrotto%5D) 1 [Manor Gargoyle](https://web.archive.org/web/20120218000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BManor%5D+%5BGargoyle%5D) 1 [Blazing Torch](https://web.archive.org/web/20120218000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlazing%5D+%5BTorch%5D) 
-
-40 Cards 
-
-##### 1 (2)
-
-1 [Blazing Torch](https://web.archive.org/web/20120218000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlazing%5D+%5BTorch%5D) 1 [Burden of Guilt](https://web.archive.org/web/20120218000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBurden%5D+%5Bof%5D+%5BGuilt%5D) 
-
-##### 2 (8)
-
-1 [Gatstaf Shepherd](https://web.archive.org/web/20120218000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGatstaf%5D+%5BShepherd%5D) 1 [Somberwald Dryad](https://web.archive.org/web/20120218000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSomberwald%5D+%5BDryad%5D) 1 [Avacynian Priest](https://web.archive.org/web/20120218000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAvacynian%5D+%5BPriest%5D) 1 [Loyal Cathar](https://web.archive.org/web/20120218000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLoyal%5D+%5BCathar%5D) 1 [Burning Oil](https://web.archive.org/web/20120218000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBurning%5D+%5BOil%5D) 1 [Bonds of Faith](https://web.archive.org/web/20120218000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBonds%5D+%5Bof%5D+%5BFaith%5D) 2 [Gather the Townsfolk](https://web.archive.org/web/20120218000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGather%5D+%5Bthe%5D+%5BTownsfolk%5D) 
-
-##### 3 (4)
-
-1 [Niblis of the Mist](https://web.archive.org/web/20120218000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNiblis%5D+%5Bof%5D+%5Bthe%5D+%5BMist%5D) 2 [Voiceless Spirit](https://web.archive.org/web/20120218000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVoiceless%5D+%5BSpirit%5D) 1 [Fiend Hunter](https://web.archive.org/web/20120218000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFiend%5D+%5BHunter%5D) 
-
-##### 4 (4)
-
-1 [Hollowhenge Spirit](https://web.archive.org/web/20120218000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHollowhenge%5D+%5BSpirit%5D) 1 [Thraben Sentry](https://web.archive.org/web/20120218000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThraben%5D+%5BSentry%5D) 1 [Increasing Savagery](https://web.archive.org/web/20120218000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIncreasing%5D+%5BSavagery%5D) 1 [Smite the Monstrous](https://web.archive.org/web/20120218000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSmite%5D+%5Bthe%5D+%5BMonstrous%5D) 
-
-##### 5 (3)
-
-1 [Manor Gargoyle](https://web.archive.org/web/20120218000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BManor%5D+%5BGargoyle%5D) 1 [Silverclaw Griffin](https://web.archive.org/web/20120218000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSilverclaw%5D+%5BGriffin%5D) 1 [Increasing Devotion](https://web.archive.org/web/20120218000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIncreasing%5D+%5BDevotion%5D) 
-
-##### 6 (1)
-
-1 [Rage Thrower](https://web.archive.org/web/20120218000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRage%5D+%5BThrower%5D) 
-
-##### 8 (1)
-
-1 [Ghoultree](https://web.archive.org/web/20120218000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGhoultree%5D) 
-
-23 Cards 
-
-##### Common (31)
-
-8 [Plains](https://web.archive.org/web/20120218000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 6 [Forest](https://web.archive.org/web/20120218000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 2 [Mountain](https://web.archive.org/web/20120218000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 1 [Shimmering Grotto](https://web.archive.org/web/20120218000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShimmering%5D+%5BGrotto%5D) 1 [Silverclaw Griffin](https://web.archive.org/web/20120218000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSilverclaw%5D+%5BGriffin%5D) 1 [Thraben Sentry](https://web.archive.org/web/20120218000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThraben%5D+%5BSentry%5D) 1 [Niblis of the Mist](https://web.archive.org/web/20120218000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNiblis%5D+%5Bof%5D+%5Bthe%5D+%5BMist%5D) 2 [Voiceless Spirit](https://web.archive.org/web/20120218000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVoiceless%5D+%5BSpirit%5D) 1 [Somberwald Dryad](https://web.archive.org/web/20120218000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSomberwald%5D+%5BDryad%5D) 1 [Avacynian Priest](https://web.archive.org/web/20120218000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAvacynian%5D+%5BPriest%5D) 1 [Loyal Cathar](https://web.archive.org/web/20120218000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLoyal%5D+%5BCathar%5D) 1 [Smite the Monstrous](https://web.archive.org/web/20120218000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSmite%5D+%5Bthe%5D+%5BMonstrous%5D) 1 [Bonds of Faith](https://web.archive.org/web/20120218000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBonds%5D+%5Bof%5D+%5BFaith%5D) 1 [Blazing Torch](https://web.archive.org/web/20120218000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlazing%5D+%5BTorch%5D) 1 [Burden of Guilt](https://web.archive.org/web/20120218000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBurden%5D+%5Bof%5D+%5BGuilt%5D) 2 [Gather the Townsfolk](https://web.archive.org/web/20120218000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGather%5D+%5Bthe%5D+%5BTownsfolk%5D) 
-
-##### Uncommon (5)
-
-1 [Rage Thrower](https://web.archive.org/web/20120218000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRage%5D+%5BThrower%5D) 1 [Hollowhenge Spirit](https://web.archive.org/web/20120218000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHollowhenge%5D+%5BSpirit%5D) 1 [Fiend Hunter](https://web.archive.org/web/20120218000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFiend%5D+%5BHunter%5D) 1 [Gatstaf Shepherd](https://web.archive.org/web/20120218000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGatstaf%5D+%5BShepherd%5D) 1 [Burning Oil](https://web.archive.org/web/20120218000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBurning%5D+%5BOil%5D) 
-
-##### Rare (4)
-
-1 [Ghoultree](https://web.archive.org/web/20120218000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGhoultree%5D) 1 [Manor Gargoyle](https://web.archive.org/web/20120218000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BManor%5D+%5BGargoyle%5D) 1 [Increasing Savagery](https://web.archive.org/web/20120218000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIncreasing%5D+%5BSavagery%5D) 1 [Increasing Devotion](https://web.archive.org/web/20120218000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIncreasing%5D+%5BDevotion%5D) 
-
-40 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Plains)
-
-[Deal Another Hand](https://web.archive.org/web/20120218000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Bonds+of+Faith)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Plains)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Voiceless+Spirit)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Rage+Thrower)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Plains)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Shimmering+Grotto)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Increasing+Savagery)
-
-a:25:{i:0;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Plains";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"8";}i:1;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Forest";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"6";}i:2;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Mountain";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"2";}i:3;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Shimmering Grotto";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";}i:4;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Rage Thrower";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:5;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Ghoultree";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:6;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Manor Gargoyle";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:7;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Silverclaw Griffin";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:8;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Hollowhenge Spirit";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:9;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Thraben Sentry";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:10;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Niblis of the Mist";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:11;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Voiceless Spirit";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";}i:12;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Fiend Hunter";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:13;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Gatstaf Shepherd";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:14;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Somberwald Dryad";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:15;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Avacynian Priest";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:16;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Loyal Cathar";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:17;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Increasing Savagery";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";}i:18;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Smite the Monstrous";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";}i:19;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Burning Oil";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";}i:20;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Bonds of Faith";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"1";}i:21;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Blazing Torch";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"1";}i:22;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Burden of Guilt";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"1";}i:23;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Increasing Devotion";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";}i:24;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Gather the Townsfolk";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"2";}} 
+<section class="archive-deck" data-deck id="tsuyoshi_fujita">
+<h2>Tsuyoshi Fujita</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (40)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (14)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRage%5D+%5BThrower%5D">Rage Thrower</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGhoultree%5D">Ghoultree</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BManor%5D+%5BGargoyle%5D">Manor Gargoyle</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSilverclaw%5D+%5BGriffin%5D">Silverclaw Griffin</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHollowhenge%5D+%5BSpirit%5D">Hollowhenge Spirit</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThraben%5D+%5BSentry%5D">Thraben Sentry</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNiblis%5D+%5Bof%5D+%5Bthe%5D+%5BMist%5D">Niblis of the Mist</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVoiceless%5D+%5BSpirit%5D">Voiceless Spirit</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFiend%5D+%5BHunter%5D">Fiend Hunter</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGatstaf%5D+%5BShepherd%5D">Gatstaf Shepherd</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSomberwald%5D+%5BDryad%5D">Somberwald Dryad</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAvacynian%5D+%5BPriest%5D">Avacynian Priest</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLoyal%5D+%5BCathar%5D">Loyal Cathar</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (4)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIncreasing%5D+%5BSavagery%5D">Increasing Savagery</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIncreasing%5D+%5BDevotion%5D">Increasing Devotion</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGather%5D+%5Bthe%5D+%5BTownsfolk%5D">Gather the Townsfolk</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (2)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSmite%5D+%5Bthe%5D+%5BMonstrous%5D">Smite the Monstrous</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBurning%5D+%5BOil%5D">Burning Oil</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (1)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlazing%5D+%5BTorch%5D">Blazing Torch</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (2)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBonds%5D+%5Bof%5D+%5BFaith%5D">Bonds of Faith</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBurden%5D+%5Bof%5D+%5BGuilt%5D">Burden of Guilt</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (17)</h4>
+<ul>
+<li data-quantity="8"><span class="archive-deck-quantity">8</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D">Plains</a></li>
+<li data-quantity="6"><span class="archive-deck-quantity">6</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D">Forest</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D">Mountain</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShimmering%5D+%5BGrotto%5D">Shimmering Grotto</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 We'll continue to spread this deck around and see how many ways we can get this deck built! Keep checking back for updates and posting your own versions in the forums!
 
@@ -435,109 +389,70 @@ Asahara started off with a fairly even split between white, and red – but as h
 
 A few minutes later, and Asahara was done. "It's easy to build," explained Asahara, "white is really strong, red is okay, and the other colors just aren't good"
 
-#### Akira Asahara
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (13)
-
-1 [Manor Gargoyle](https://web.archive.org/web/20120218000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BManor%5D+%5BGargoyle%5D) 1 [Markov Warlord](https://web.archive.org/web/20120218000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMarkov%5D+%5BWarlord%5D) 1 [Rage Thrower](https://web.archive.org/web/20120218000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRage%5D+%5BThrower%5D) 1 [Skirsdag Cultist](https://web.archive.org/web/20120218000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkirsdag%5D+%5BCultist%5D) 1 [Niblis of the Mist](https://web.archive.org/web/20120218000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNiblis%5D+%5Bof%5D+%5Bthe%5D+%5BMist%5D) 2 [Voiceless Spirit](https://web.archive.org/web/20120218000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVoiceless%5D+%5BSpirit%5D) 1 [Fiend Hunter](https://web.archive.org/web/20120218000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFiend%5D+%5BHunter%5D) 1 [Hollowhenge Spirit](https://web.archive.org/web/20120218000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHollowhenge%5D+%5BSpirit%5D) 1 [Silverclaw Griffin](https://web.archive.org/web/20120218000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSilverclaw%5D+%5BGriffin%5D) 1 [Thraben Sentry](https://web.archive.org/web/20120218000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThraben%5D+%5BSentry%5D) 1 [Loyal Cathar](https://web.archive.org/web/20120218000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLoyal%5D+%5BCathar%5D) 1 [Avacynian Priest](https://web.archive.org/web/20120218000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAvacynian%5D+%5BPriest%5D) 
-
-##### Sorcery (4)
-
-1 [Wrack with Madness](https://web.archive.org/web/20120218000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWrack%5D+%5Bwith%5D+%5BMadness%5D) 1 [Increasing Devotion](https://web.archive.org/web/20120218000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIncreasing%5D+%5BDevotion%5D) 2 [Gather the Townsfolk](https://web.archive.org/web/20120218000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGather%5D+%5Bthe%5D+%5BTownsfolk%5D) 
-
-##### Instant (4)
-
-1 [Burning Oil](https://web.archive.org/web/20120218000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBurning%5D+%5BOil%5D) 1 [Smite the Monstrous](https://web.archive.org/web/20120218000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSmite%5D+%5Bthe%5D+%5BMonstrous%5D) 1 [Brimstone Volley](https://web.archive.org/web/20120218000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrimstone%5D+%5BVolley%5D) 1 [Harvest Pyre](https://web.archive.org/web/20120218000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHarvest%5D+%5BPyre%5D) 
-
-##### Artifact (1)
-
-1 [Blazing Torch](https://web.archive.org/web/20120218000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlazing%5D+%5BTorch%5D) 
-
-##### Enchantment (2)
-
-1 [Bonds of Faith](https://web.archive.org/web/20120218000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBonds%5D+%5Bof%5D+%5BFaith%5D) 1 [Intangible Virtue](https://web.archive.org/web/20120218000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIntangible%5D+%5BVirtue%5D) 
-
-##### Land (17)
-
-10 [Plains](https://web.archive.org/web/20120218000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 7 [Mountain](https://web.archive.org/web/20120218000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 
-
-41 Cards 
-
-##### White (15)
-
-1 [Niblis of the Mist](https://web.archive.org/web/20120218000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNiblis%5D+%5Bof%5D+%5Bthe%5D+%5BMist%5D) 2 [Voiceless Spirit](https://web.archive.org/web/20120218000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVoiceless%5D+%5BSpirit%5D) 1 [Fiend Hunter](https://web.archive.org/web/20120218000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFiend%5D+%5BHunter%5D) 1 [Hollowhenge Spirit](https://web.archive.org/web/20120218000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHollowhenge%5D+%5BSpirit%5D) 1 [Silverclaw Griffin](https://web.archive.org/web/20120218000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSilverclaw%5D+%5BGriffin%5D) 1 [Thraben Sentry](https://web.archive.org/web/20120218000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThraben%5D+%5BSentry%5D) 1 [Loyal Cathar](https://web.archive.org/web/20120218000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLoyal%5D+%5BCathar%5D) 1 [Avacynian Priest](https://web.archive.org/web/20120218000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAvacynian%5D+%5BPriest%5D) 1 [Smite the Monstrous](https://web.archive.org/web/20120218000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSmite%5D+%5Bthe%5D+%5BMonstrous%5D) 1 [Bonds of Faith](https://web.archive.org/web/20120218000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBonds%5D+%5Bof%5D+%5BFaith%5D) 1 [Intangible Virtue](https://web.archive.org/web/20120218000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIntangible%5D+%5BVirtue%5D) 1 [Increasing Devotion](https://web.archive.org/web/20120218000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIncreasing%5D+%5BDevotion%5D) 2 [Gather the Townsfolk](https://web.archive.org/web/20120218000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGather%5D+%5Bthe%5D+%5BTownsfolk%5D) 
-
-##### Red (7)
-
-1 [Markov Warlord](https://web.archive.org/web/20120218000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMarkov%5D+%5BWarlord%5D) 1 [Rage Thrower](https://web.archive.org/web/20120218000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRage%5D+%5BThrower%5D) 1 [Skirsdag Cultist](https://web.archive.org/web/20120218000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkirsdag%5D+%5BCultist%5D) 1 [Burning Oil](https://web.archive.org/web/20120218000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBurning%5D+%5BOil%5D) 1 [Brimstone Volley](https://web.archive.org/web/20120218000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrimstone%5D+%5BVolley%5D) 1 [Wrack with Madness](https://web.archive.org/web/20120218000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWrack%5D+%5Bwith%5D+%5BMadness%5D) 1 [Harvest Pyre](https://web.archive.org/web/20120218000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHarvest%5D+%5BPyre%5D) 
-
-##### Colorless (19)
-
-10 [Plains](https://web.archive.org/web/20120218000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 7 [Mountain](https://web.archive.org/web/20120218000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 1 [Manor Gargoyle](https://web.archive.org/web/20120218000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BManor%5D+%5BGargoyle%5D) 1 [Blazing Torch](https://web.archive.org/web/20120218000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlazing%5D+%5BTorch%5D) 
-
-41 Cards 
-
-##### 1 (1)
-
-1 [Blazing Torch](https://web.archive.org/web/20120218000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlazing%5D+%5BTorch%5D) 
-
-##### 2 (8)
-
-1 [Loyal Cathar](https://web.archive.org/web/20120218000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLoyal%5D+%5BCathar%5D) 1 [Avacynian Priest](https://web.archive.org/web/20120218000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAvacynian%5D+%5BPriest%5D) 1 [Burning Oil](https://web.archive.org/web/20120218000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBurning%5D+%5BOil%5D) 1 [Bonds of Faith](https://web.archive.org/web/20120218000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBonds%5D+%5Bof%5D+%5BFaith%5D) 1 [Harvest Pyre](https://web.archive.org/web/20120218000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHarvest%5D+%5BPyre%5D) 1 [Intangible Virtue](https://web.archive.org/web/20120218000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIntangible%5D+%5BVirtue%5D) 2 [Gather the Townsfolk](https://web.archive.org/web/20120218000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGather%5D+%5Bthe%5D+%5BTownsfolk%5D) 
-
-##### 3 (5)
-
-1 [Niblis of the Mist](https://web.archive.org/web/20120218000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNiblis%5D+%5Bof%5D+%5Bthe%5D+%5BMist%5D) 2 [Voiceless Spirit](https://web.archive.org/web/20120218000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVoiceless%5D+%5BSpirit%5D) 1 [Fiend Hunter](https://web.archive.org/web/20120218000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFiend%5D+%5BHunter%5D) 1 [Brimstone Volley](https://web.archive.org/web/20120218000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrimstone%5D+%5BVolley%5D) 
-
-##### 4 (5)
-
-1 [Skirsdag Cultist](https://web.archive.org/web/20120218000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkirsdag%5D+%5BCultist%5D) 1 [Hollowhenge Spirit](https://web.archive.org/web/20120218000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHollowhenge%5D+%5BSpirit%5D) 1 [Thraben Sentry](https://web.archive.org/web/20120218000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThraben%5D+%5BSentry%5D) 1 [Smite the Monstrous](https://web.archive.org/web/20120218000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSmite%5D+%5Bthe%5D+%5BMonstrous%5D) 1 [Wrack with Madness](https://web.archive.org/web/20120218000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWrack%5D+%5Bwith%5D+%5BMadness%5D) 
-
-##### 5 (3)
-
-1 [Manor Gargoyle](https://web.archive.org/web/20120218000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BManor%5D+%5BGargoyle%5D) 1 [Silverclaw Griffin](https://web.archive.org/web/20120218000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSilverclaw%5D+%5BGriffin%5D) 1 [Increasing Devotion](https://web.archive.org/web/20120218000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIncreasing%5D+%5BDevotion%5D) 
-
-##### 6 (2)
-
-1 [Markov Warlord](https://web.archive.org/web/20120218000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMarkov%5D+%5BWarlord%5D) 1 [Rage Thrower](https://web.archive.org/web/20120218000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRage%5D+%5BThrower%5D) 
-
-24 Cards 
-
-##### Common (32)
-
-10 [Plains](https://web.archive.org/web/20120218000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 7 [Mountain](https://web.archive.org/web/20120218000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 1 [Niblis of the Mist](https://web.archive.org/web/20120218000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNiblis%5D+%5Bof%5D+%5Bthe%5D+%5BMist%5D) 2 [Voiceless Spirit](https://web.archive.org/web/20120218000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVoiceless%5D+%5BSpirit%5D) 1 [Silverclaw Griffin](https://web.archive.org/web/20120218000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSilverclaw%5D+%5BGriffin%5D) 1 [Thraben Sentry](https://web.archive.org/web/20120218000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThraben%5D+%5BSentry%5D) 1 [Loyal Cathar](https://web.archive.org/web/20120218000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLoyal%5D+%5BCathar%5D) 1 [Avacynian Priest](https://web.archive.org/web/20120218000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAvacynian%5D+%5BPriest%5D) 1 [Smite the Monstrous](https://web.archive.org/web/20120218000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSmite%5D+%5Bthe%5D+%5BMonstrous%5D) 1 [Bonds of Faith](https://web.archive.org/web/20120218000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBonds%5D+%5Bof%5D+%5BFaith%5D) 1 [Brimstone Volley](https://web.archive.org/web/20120218000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrimstone%5D+%5BVolley%5D) 1 [Wrack with Madness](https://web.archive.org/web/20120218000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWrack%5D+%5Bwith%5D+%5BMadness%5D) 1 [Harvest Pyre](https://web.archive.org/web/20120218000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHarvest%5D+%5BPyre%5D) 1 [Blazing Torch](https://web.archive.org/web/20120218000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlazing%5D+%5BTorch%5D) 2 [Gather the Townsfolk](https://web.archive.org/web/20120218000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGather%5D+%5Bthe%5D+%5BTownsfolk%5D) 
-
-##### Uncommon (7)
-
-1 [Markov Warlord](https://web.archive.org/web/20120218000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMarkov%5D+%5BWarlord%5D) 1 [Rage Thrower](https://web.archive.org/web/20120218000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRage%5D+%5BThrower%5D) 1 [Skirsdag Cultist](https://web.archive.org/web/20120218000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkirsdag%5D+%5BCultist%5D) 1 [Fiend Hunter](https://web.archive.org/web/20120218000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFiend%5D+%5BHunter%5D) 1 [Hollowhenge Spirit](https://web.archive.org/web/20120218000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHollowhenge%5D+%5BSpirit%5D) 1 [Burning Oil](https://web.archive.org/web/20120218000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBurning%5D+%5BOil%5D) 1 [Intangible Virtue](https://web.archive.org/web/20120218000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIntangible%5D+%5BVirtue%5D) 
-
-##### Rare (2)
-
-1 [Manor Gargoyle](https://web.archive.org/web/20120218000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BManor%5D+%5BGargoyle%5D) 1 [Increasing Devotion](https://web.archive.org/web/20120218000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIncreasing%5D+%5BDevotion%5D) 
-
-41 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Plains)
-
-[Deal Another Hand](https://web.archive.org/web/20120218000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Gather+the+Townsfolk)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Loyal+Cathar)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Voiceless+Spirit)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Plains)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Gather+the+Townsfolk)
-
-a:24:{i:0;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Plains";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"10";}i:1;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Mountain";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"7";}i:2;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Manor Gargoyle";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:3;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Markov Warlord";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:4;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Rage Thrower";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:5;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Skirsdag Cultist";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:6;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Niblis of the Mist";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:7;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Voiceless Spirit";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";}i:8;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Fiend Hunter";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:9;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Hollowhenge Spirit";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:10;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Silverclaw Griffin";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:11;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Thraben Sentry";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:12;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Loyal Cathar";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:13;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Avacynian Priest";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:14;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Burning Oil";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";}i:15;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Smite the Monstrous";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";}i:16;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Bonds of Faith";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"1";}i:17;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Brimstone Volley";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";}i:18;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Wrack with Madness";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";}i:19;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Harvest Pyre";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";}i:20;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Intangible Virtue";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"1";}i:21;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Blazing Torch";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"1";}i:22;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Increasing Devotion";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";}i:23;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Gather the Townsfolk";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"2";}} 
+<section class="archive-deck" data-deck id="akira_asahara">
+<h2>Akira Asahara</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (41)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (13)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BManor%5D+%5BGargoyle%5D">Manor Gargoyle</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMarkov%5D+%5BWarlord%5D">Markov Warlord</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRage%5D+%5BThrower%5D">Rage Thrower</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkirsdag%5D+%5BCultist%5D">Skirsdag Cultist</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNiblis%5D+%5Bof%5D+%5Bthe%5D+%5BMist%5D">Niblis of the Mist</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVoiceless%5D+%5BSpirit%5D">Voiceless Spirit</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFiend%5D+%5BHunter%5D">Fiend Hunter</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHollowhenge%5D+%5BSpirit%5D">Hollowhenge Spirit</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSilverclaw%5D+%5BGriffin%5D">Silverclaw Griffin</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThraben%5D+%5BSentry%5D">Thraben Sentry</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLoyal%5D+%5BCathar%5D">Loyal Cathar</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAvacynian%5D+%5BPriest%5D">Avacynian Priest</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (4)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWrack%5D+%5Bwith%5D+%5BMadness%5D">Wrack with Madness</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIncreasing%5D+%5BDevotion%5D">Increasing Devotion</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGather%5D+%5Bthe%5D+%5BTownsfolk%5D">Gather the Townsfolk</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (4)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBurning%5D+%5BOil%5D">Burning Oil</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSmite%5D+%5Bthe%5D+%5BMonstrous%5D">Smite the Monstrous</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrimstone%5D+%5BVolley%5D">Brimstone Volley</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHarvest%5D+%5BPyre%5D">Harvest Pyre</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (1)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlazing%5D+%5BTorch%5D">Blazing Torch</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (2)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBonds%5D+%5Bof%5D+%5BFaith%5D">Bonds of Faith</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIntangible%5D+%5BVirtue%5D">Intangible Virtue</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (17)</h4>
+<ul>
+<li data-quantity="10"><span class="archive-deck-quantity">10</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D">Plains</a></li>
+<li data-quantity="7"><span class="archive-deck-quantity">7</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D">Mountain</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 ### Notable omissions:
 
@@ -725,109 +640,70 @@ Feeling confident with his selections, Yukuhiro made sure to point at a trio of 
 
 Here is what Ken Yukuhiro built with our pool: 
 
-#### Ken Yukuhiro
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (12)
-
-1 [Avacynian Priest](https://web.archive.org/web/20120218000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAvacynian%5D+%5BPriest%5D) 1 [Loyal Cathar](https://web.archive.org/web/20120218000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLoyal%5D+%5BCathar%5D) 1 [Skirsdag Cultist](https://web.archive.org/web/20120218000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkirsdag%5D+%5BCultist%5D) 1 [Niblis of the Mist](https://web.archive.org/web/20120218000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNiblis%5D+%5Bof%5D+%5Bthe%5D+%5BMist%5D) 2 [Voiceless Spirit](https://web.archive.org/web/20120218000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVoiceless%5D+%5BSpirit%5D) 1 [Thraben Sentry](https://web.archive.org/web/20120218000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThraben%5D+%5BSentry%5D) 1 [Manor Gargoyle](https://web.archive.org/web/20120218000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BManor%5D+%5BGargoyle%5D) 1 [Hollowhenge Spirit](https://web.archive.org/web/20120218000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHollowhenge%5D+%5BSpirit%5D) 1 [Fiend Hunter](https://web.archive.org/web/20120218000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFiend%5D+%5BHunter%5D) 1 [Silverclaw Griffin](https://web.archive.org/web/20120218000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSilverclaw%5D+%5BGriffin%5D) 1 [Markov Warlord](https://web.archive.org/web/20120218000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMarkov%5D+%5BWarlord%5D) 
-
-##### Sorcery (4)
-
-1 [Wrack with Madness](https://web.archive.org/web/20120218000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWrack%5D+%5Bwith%5D+%5BMadness%5D) 2 [Gather the Townsfolk](https://web.archive.org/web/20120218000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGather%5D+%5Bthe%5D+%5BTownsfolk%5D) 1 [Increasing Devotion](https://web.archive.org/web/20120218000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIncreasing%5D+%5BDevotion%5D) 
-
-##### Instant (3)
-
-1 [Harvest Pyre](https://web.archive.org/web/20120218000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHarvest%5D+%5BPyre%5D) 1 [Brimstone Volley](https://web.archive.org/web/20120218000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrimstone%5D+%5BVolley%5D) 1 [Burning Oil](https://web.archive.org/web/20120218000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBurning%5D+%5BOil%5D) 
-
-##### Artifact (2)
-
-1 [Blazing Torch](https://web.archive.org/web/20120218000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlazing%5D+%5BTorch%5D) 1 [Avacyn's Collar](https://web.archive.org/web/20120218000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAvacyn%5D+%5BCollar%5D) 
-
-##### Enchantment (2)
-
-1 [Bonds of Faith](https://web.archive.org/web/20120218000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBonds%5D+%5Bof%5D+%5BFaith%5D) 1 [Burden of Guilt](https://web.archive.org/web/20120218000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBurden%5D+%5Bof%5D+%5BGuilt%5D) 
-
-##### Land (17)
-
-8 [Plains](https://web.archive.org/web/20120218000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 8 [Mountain](https://web.archive.org/web/20120218000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 1 [Shimmering Grotto](https://web.archive.org/web/20120218000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShimmering%5D+%5BGrotto%5D) 
-
-40 Cards 
-
-##### White (14)
-
-1 [Avacynian Priest](https://web.archive.org/web/20120218000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAvacynian%5D+%5BPriest%5D) 1 [Loyal Cathar](https://web.archive.org/web/20120218000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLoyal%5D+%5BCathar%5D) 1 [Niblis of the Mist](https://web.archive.org/web/20120218000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNiblis%5D+%5Bof%5D+%5Bthe%5D+%5BMist%5D) 2 [Voiceless Spirit](https://web.archive.org/web/20120218000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVoiceless%5D+%5BSpirit%5D) 1 [Thraben Sentry](https://web.archive.org/web/20120218000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThraben%5D+%5BSentry%5D) 1 [Hollowhenge Spirit](https://web.archive.org/web/20120218000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHollowhenge%5D+%5BSpirit%5D) 1 [Fiend Hunter](https://web.archive.org/web/20120218000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFiend%5D+%5BHunter%5D) 1 [Silverclaw Griffin](https://web.archive.org/web/20120218000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSilverclaw%5D+%5BGriffin%5D) 1 [Bonds of Faith](https://web.archive.org/web/20120218000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBonds%5D+%5Bof%5D+%5BFaith%5D) 1 [Burden of Guilt](https://web.archive.org/web/20120218000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBurden%5D+%5Bof%5D+%5BGuilt%5D) 2 [Gather the Townsfolk](https://web.archive.org/web/20120218000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGather%5D+%5Bthe%5D+%5BTownsfolk%5D) 1 [Increasing Devotion](https://web.archive.org/web/20120218000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIncreasing%5D+%5BDevotion%5D) 
-
-##### Red (6)
-
-1 [Skirsdag Cultist](https://web.archive.org/web/20120218000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkirsdag%5D+%5BCultist%5D) 1 [Markov Warlord](https://web.archive.org/web/20120218000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMarkov%5D+%5BWarlord%5D) 1 [Wrack with Madness](https://web.archive.org/web/20120218000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWrack%5D+%5Bwith%5D+%5BMadness%5D) 1 [Harvest Pyre](https://web.archive.org/web/20120218000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHarvest%5D+%5BPyre%5D) 1 [Brimstone Volley](https://web.archive.org/web/20120218000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrimstone%5D+%5BVolley%5D) 1 [Burning Oil](https://web.archive.org/web/20120218000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBurning%5D+%5BOil%5D) 
-
-##### Colorless (20)
-
-8 [Plains](https://web.archive.org/web/20120218000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 8 [Mountain](https://web.archive.org/web/20120218000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 1 [Shimmering Grotto](https://web.archive.org/web/20120218000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShimmering%5D+%5BGrotto%5D) 1 [Manor Gargoyle](https://web.archive.org/web/20120218000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BManor%5D+%5BGargoyle%5D) 1 [Blazing Torch](https://web.archive.org/web/20120218000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlazing%5D+%5BTorch%5D) 1 [Avacyn's Collar](https://web.archive.org/web/20120218000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAvacyn%5D+%5BCollar%5D) 
-
-40 Cards 
-
-##### 1 (3)
-
-1 [Blazing Torch](https://web.archive.org/web/20120218000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlazing%5D+%5BTorch%5D) 1 [Avacyn's Collar](https://web.archive.org/web/20120218000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAvacyn%5D+%5BCollar%5D) 1 [Burden of Guilt](https://web.archive.org/web/20120218000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBurden%5D+%5Bof%5D+%5BGuilt%5D) 
-
-##### 2 (7)
-
-1 [Avacynian Priest](https://web.archive.org/web/20120218000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAvacynian%5D+%5BPriest%5D) 1 [Loyal Cathar](https://web.archive.org/web/20120218000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLoyal%5D+%5BCathar%5D) 1 [Harvest Pyre](https://web.archive.org/web/20120218000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHarvest%5D+%5BPyre%5D) 1 [Burning Oil](https://web.archive.org/web/20120218000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBurning%5D+%5BOil%5D) 1 [Bonds of Faith](https://web.archive.org/web/20120218000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBonds%5D+%5Bof%5D+%5BFaith%5D) 2 [Gather the Townsfolk](https://web.archive.org/web/20120218000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGather%5D+%5Bthe%5D+%5BTownsfolk%5D) 
-
-##### 3 (5)
-
-1 [Niblis of the Mist](https://web.archive.org/web/20120218000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNiblis%5D+%5Bof%5D+%5Bthe%5D+%5BMist%5D) 2 [Voiceless Spirit](https://web.archive.org/web/20120218000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVoiceless%5D+%5BSpirit%5D) 1 [Fiend Hunter](https://web.archive.org/web/20120218000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFiend%5D+%5BHunter%5D) 1 [Brimstone Volley](https://web.archive.org/web/20120218000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrimstone%5D+%5BVolley%5D) 
-
-##### 4 (4)
-
-1 [Skirsdag Cultist](https://web.archive.org/web/20120218000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkirsdag%5D+%5BCultist%5D) 1 [Thraben Sentry](https://web.archive.org/web/20120218000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThraben%5D+%5BSentry%5D) 1 [Hollowhenge Spirit](https://web.archive.org/web/20120218000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHollowhenge%5D+%5BSpirit%5D) 1 [Wrack with Madness](https://web.archive.org/web/20120218000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWrack%5D+%5Bwith%5D+%5BMadness%5D) 
-
-##### 5 (3)
-
-1 [Manor Gargoyle](https://web.archive.org/web/20120218000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BManor%5D+%5BGargoyle%5D) 1 [Silverclaw Griffin](https://web.archive.org/web/20120218000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSilverclaw%5D+%5BGriffin%5D) 1 [Increasing Devotion](https://web.archive.org/web/20120218000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIncreasing%5D+%5BDevotion%5D) 
-
-##### 6 (1)
-
-1 [Markov Warlord](https://web.archive.org/web/20120218000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMarkov%5D+%5BWarlord%5D) 
-
-23 Cards 
-
-##### Common (32)
-
-8 [Plains](https://web.archive.org/web/20120218000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 8 [Mountain](https://web.archive.org/web/20120218000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 1 [Shimmering Grotto](https://web.archive.org/web/20120218000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShimmering%5D+%5BGrotto%5D) 1 [Avacynian Priest](https://web.archive.org/web/20120218000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAvacynian%5D+%5BPriest%5D) 1 [Loyal Cathar](https://web.archive.org/web/20120218000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLoyal%5D+%5BCathar%5D) 1 [Niblis of the Mist](https://web.archive.org/web/20120218000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNiblis%5D+%5Bof%5D+%5Bthe%5D+%5BMist%5D) 2 [Voiceless Spirit](https://web.archive.org/web/20120218000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVoiceless%5D+%5BSpirit%5D) 1 [Thraben Sentry](https://web.archive.org/web/20120218000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThraben%5D+%5BSentry%5D) 1 [Silverclaw Griffin](https://web.archive.org/web/20120218000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSilverclaw%5D+%5BGriffin%5D) 1 [Wrack with Madness](https://web.archive.org/web/20120218000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWrack%5D+%5Bwith%5D+%5BMadness%5D) 1 [Harvest Pyre](https://web.archive.org/web/20120218000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHarvest%5D+%5BPyre%5D) 1 [Brimstone Volley](https://web.archive.org/web/20120218000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrimstone%5D+%5BVolley%5D) 1 [Blazing Torch](https://web.archive.org/web/20120218000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlazing%5D+%5BTorch%5D) 1 [Bonds of Faith](https://web.archive.org/web/20120218000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBonds%5D+%5Bof%5D+%5BFaith%5D) 1 [Burden of Guilt](https://web.archive.org/web/20120218000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBurden%5D+%5Bof%5D+%5BGuilt%5D) 2 [Gather the Townsfolk](https://web.archive.org/web/20120218000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGather%5D+%5Bthe%5D+%5BTownsfolk%5D) 
-
-##### Uncommon (6)
-
-1 [Skirsdag Cultist](https://web.archive.org/web/20120218000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkirsdag%5D+%5BCultist%5D) 1 [Hollowhenge Spirit](https://web.archive.org/web/20120218000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHollowhenge%5D+%5BSpirit%5D) 1 [Fiend Hunter](https://web.archive.org/web/20120218000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFiend%5D+%5BHunter%5D) 1 [Markov Warlord](https://web.archive.org/web/20120218000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMarkov%5D+%5BWarlord%5D) 1 [Burning Oil](https://web.archive.org/web/20120218000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBurning%5D+%5BOil%5D) 1 [Avacyn's Collar](https://web.archive.org/web/20120218000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAvacyn%5D+%5BCollar%5D) 
-
-##### Rare (2)
-
-1 [Manor Gargoyle](https://web.archive.org/web/20120218000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BManor%5D+%5BGargoyle%5D) 1 [Increasing Devotion](https://web.archive.org/web/20120218000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIncreasing%5D+%5BDevotion%5D) 
-
-40 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Plains)
-
-[Deal Another Hand](https://web.archive.org/web/20120218000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Burning+Oil)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Plains)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Skirsdag+Cultist)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Niblis+of+the+Mist)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Loyal+Cathar)
-
-a:24:{i:0;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Plains";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"8";}i:1;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Mountain";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"8";}i:2;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Shimmering Grotto";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";}i:3;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Avacynian Priest";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:4;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Loyal Cathar";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:5;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Skirsdag Cultist";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:6;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Niblis of the Mist";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:7;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Voiceless Spirit";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";}i:8;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Thraben Sentry";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:9;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Manor Gargoyle";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:10;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Hollowhenge Spirit";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:11;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Fiend Hunter";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:12;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Silverclaw Griffin";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:13;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Markov Warlord";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:14;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Wrack with Madness";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";}i:15;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Harvest Pyre";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";}i:16;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Brimstone Volley";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";}i:17;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Burning Oil";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";}i:18;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Blazing Torch";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"1";}i:19;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Avacyn's Collar";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"1";}i:20;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Bonds of Faith";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"1";}i:21;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Burden of Guilt";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"1";}i:22;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Gather the Townsfolk";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"2";}i:23;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Increasing Devotion";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";}} 
+<section class="archive-deck" data-deck id="ken_yukuhiro">
+<h2>Ken Yukuhiro</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (40)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (12)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAvacynian%5D+%5BPriest%5D">Avacynian Priest</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLoyal%5D+%5BCathar%5D">Loyal Cathar</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkirsdag%5D+%5BCultist%5D">Skirsdag Cultist</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNiblis%5D+%5Bof%5D+%5Bthe%5D+%5BMist%5D">Niblis of the Mist</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVoiceless%5D+%5BSpirit%5D">Voiceless Spirit</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThraben%5D+%5BSentry%5D">Thraben Sentry</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BManor%5D+%5BGargoyle%5D">Manor Gargoyle</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHollowhenge%5D+%5BSpirit%5D">Hollowhenge Spirit</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFiend%5D+%5BHunter%5D">Fiend Hunter</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSilverclaw%5D+%5BGriffin%5D">Silverclaw Griffin</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMarkov%5D+%5BWarlord%5D">Markov Warlord</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (4)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWrack%5D+%5Bwith%5D+%5BMadness%5D">Wrack with Madness</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGather%5D+%5Bthe%5D+%5BTownsfolk%5D">Gather the Townsfolk</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIncreasing%5D+%5BDevotion%5D">Increasing Devotion</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (3)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHarvest%5D+%5BPyre%5D">Harvest Pyre</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrimstone%5D+%5BVolley%5D">Brimstone Volley</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBurning%5D+%5BOil%5D">Burning Oil</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (2)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlazing%5D+%5BTorch%5D">Blazing Torch</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAvacyn%5D+%5BCollar%5D">Avacyn's Collar</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (2)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBonds%5D+%5Bof%5D+%5BFaith%5D">Bonds of Faith</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBurden%5D+%5Bof%5D+%5BGuilt%5D">Burden of Guilt</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (17)</h4>
+<ul>
+<li data-quantity="8"><span class="archive-deck-quantity">8</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D">Plains</a></li>
+<li data-quantity="8"><span class="archive-deck-quantity">8</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D">Mountain</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShimmering%5D+%5BGrotto%5D">Shimmering Grotto</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
   
 

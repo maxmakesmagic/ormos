@@ -122,115 +122,72 @@ On the other hand, multiple Sylvans can mean more and more replacement effects. 
 
 With all of that in mind, here is a fun Casual deck using Sylvan in a whole slew of ways… The deck is a kind of puzzle, and it really involves putting a bunch of pieces together.
 
-#### Puzzle-Sylvan, a Casual deck
-
-##### 
-
- ![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (4)
-
-4 [Eternal Witness](https://web.archive.org/web/20041215000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEternal%5D+%5BWitness%5D) 
-
-##### Sorcery (5)
-
-3 [Gaea's Blessing](https://web.archive.org/web/20041215000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGaea%5D+%5BBlessing%5D) 2 [Wrath of God](https://web.archive.org/web/20041215000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWrath%5D+%5Bof%5D+%5BGod%5D) 
-
-##### Instant (12)
-
-3 [Enlightened Tutor](https://web.archive.org/web/20041215000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEnlightened%5D+%5BTutor%5D) 1 [Mystical Tutor](https://web.archive.org/web/20041215000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMystical%5D+%5BTutor%5D) 3 [Intuition](https://web.archive.org/web/20041215000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIntuition%5D) 4 [Impulse](https://web.archive.org/web/20041215000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BImpulse%5D) 1 [Hail Storm](https://web.archive.org/web/20041215000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHail%5D+%5BStorm%5D) 
-
-##### Artifact (1)
-
-1 [Mox Diamond](https://web.archive.org/web/20041215000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMox%5D+%5BDiamond%5D) 
-
-##### Enchantment (15)
-
-4 [Sylvan Library](https://web.archive.org/web/20041215000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSylvan%5D+%5BLibrary%5D) 2 [Words of Worship](https://web.archive.org/web/20041215000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWords%5D+%5Bof%5D+%5BWorship%5D) 1 [Teferi's Moat](https://web.archive.org/web/20041215000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTeferi%5D+%5BMoat%5D) 1 [Abundance](https://web.archive.org/web/20041215000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAbundance%5D) 1 [Pursuit of Knowledge](https://web.archive.org/web/20041215000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPursuit%5D+%5Bof%5D+%5BKnowledge%5D) 1 [Ghostly Prison](https://web.archive.org/web/20041215000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGhostly%5D+%5BPrison%5D) 1 [Test of Endurance](https://web.archive.org/web/20041215000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTest%5D+%5Bof%5D+%5BEndurance%5D) 1 [Words of Wilding](https://web.archive.org/web/20041215000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWords%5D+%5Bof%5D+%5BWilding%5D) 1 [Honden of Cleansing Fire](https://web.archive.org/web/20041215000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHonden%5D+%5Bof%5D+%5BCleansing%5D+%5BFire%5D) 1 [Honden of Life's Web](https://web.archive.org/web/20041215000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHonden%5D+%5Bof%5D+%5BLife%5D+%5BWeb%5D) 1 [Honden of Seeing Winds](https://web.archive.org/web/20041215000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHonden%5D+%5Bof%5D+%5BSeeing%5D+%5BWinds%5D) 
-
-##### Land (23)
-
-3 [Thawing Glaciers](https://web.archive.org/web/20041215000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThawing%5D+%5BGlaciers%5D) 4 [Windswept Heath](https://web.archive.org/web/20041215000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWindswept%5D+%5BHeath%5D) 4 [Island](https://web.archive.org/web/20041215000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 4 [Forest](https://web.archive.org/web/20041215000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 4 [Plains](https://web.archive.org/web/20041215000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 4 [Brushland](https://web.archive.org/web/20041215000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrushland%5D) 
-
-60 Cards 
-
-##### White (11)
-
-3 [Enlightened Tutor](https://web.archive.org/web/20041215000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEnlightened%5D+%5BTutor%5D) 2 [Wrath of God](https://web.archive.org/web/20041215000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWrath%5D+%5Bof%5D+%5BGod%5D) 2 [Words of Worship](https://web.archive.org/web/20041215000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWords%5D+%5Bof%5D+%5BWorship%5D) 1 [Pursuit of Knowledge](https://web.archive.org/web/20041215000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPursuit%5D+%5Bof%5D+%5BKnowledge%5D) 1 [Ghostly Prison](https://web.archive.org/web/20041215000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGhostly%5D+%5BPrison%5D) 1 [Test of Endurance](https://web.archive.org/web/20041215000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTest%5D+%5Bof%5D+%5BEndurance%5D) 1 [Honden of Cleansing Fire](https://web.archive.org/web/20041215000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHonden%5D+%5Bof%5D+%5BCleansing%5D+%5BFire%5D) 
-
-##### Blue (9)
-
-1 [Mystical Tutor](https://web.archive.org/web/20041215000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMystical%5D+%5BTutor%5D) 3 [Intuition](https://web.archive.org/web/20041215000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIntuition%5D) 4 [Impulse](https://web.archive.org/web/20041215000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BImpulse%5D) 1 [Honden of Seeing Winds](https://web.archive.org/web/20041215000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHonden%5D+%5Bof%5D+%5BSeeing%5D+%5BWinds%5D) 
-
-##### Green (15)
-
-4 [Eternal Witness](https://web.archive.org/web/20041215000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEternal%5D+%5BWitness%5D) 4 [Sylvan Library](https://web.archive.org/web/20041215000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSylvan%5D+%5BLibrary%5D) 3 [Gaea's Blessing](https://web.archive.org/web/20041215000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGaea%5D+%5BBlessing%5D) 1 [Hail Storm](https://web.archive.org/web/20041215000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHail%5D+%5BStorm%5D) 1 [Abundance](https://web.archive.org/web/20041215000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAbundance%5D) 1 [Words of Wilding](https://web.archive.org/web/20041215000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWords%5D+%5Bof%5D+%5BWilding%5D) 1 [Honden of Life's Web](https://web.archive.org/web/20041215000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHonden%5D+%5Bof%5D+%5BLife%5D+%5BWeb%5D) 
-
-##### Multi colored (1)
-
-1 [Teferi's Moat](https://web.archive.org/web/20041215000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTeferi%5D+%5BMoat%5D) 
-
-##### Colorless (24)
-
-3 [Thawing Glaciers](https://web.archive.org/web/20041215000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThawing%5D+%5BGlaciers%5D) 4 [Windswept Heath](https://web.archive.org/web/20041215000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWindswept%5D+%5BHeath%5D) 4 [Island](https://web.archive.org/web/20041215000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 4 [Forest](https://web.archive.org/web/20041215000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 4 [Plains](https://web.archive.org/web/20041215000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 4 [Brushland](https://web.archive.org/web/20041215000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrushland%5D) 1 [Mox Diamond](https://web.archive.org/web/20041215000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMox%5D+%5BDiamond%5D) 
-
-60 Cards 
-
-##### 1 (4)
-
-3 [Enlightened Tutor](https://web.archive.org/web/20041215000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEnlightened%5D+%5BTutor%5D) 1 [Mystical Tutor](https://web.archive.org/web/20041215000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMystical%5D+%5BTutor%5D) 
-
-##### 2 (11)
-
-4 [Sylvan Library](https://web.archive.org/web/20041215000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSylvan%5D+%5BLibrary%5D) 3 [Gaea's Blessing](https://web.archive.org/web/20041215000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGaea%5D+%5BBlessing%5D) 4 [Impulse](https://web.archive.org/web/20041215000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BImpulse%5D) 
-
-##### 3 (12)
-
-4 [Eternal Witness](https://web.archive.org/web/20041215000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEternal%5D+%5BWitness%5D) 3 [Intuition](https://web.archive.org/web/20041215000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIntuition%5D) 1 [Hail Storm](https://web.archive.org/web/20041215000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHail%5D+%5BStorm%5D) 2 [Words of Worship](https://web.archive.org/web/20041215000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWords%5D+%5Bof%5D+%5BWorship%5D) 1 [Ghostly Prison](https://web.archive.org/web/20041215000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGhostly%5D+%5BPrison%5D) 1 [Words of Wilding](https://web.archive.org/web/20041215000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWords%5D+%5Bof%5D+%5BWilding%5D) 
-
-##### 4 (6)
-
-2 [Wrath of God](https://web.archive.org/web/20041215000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWrath%5D+%5Bof%5D+%5BGod%5D) 1 [Abundance](https://web.archive.org/web/20041215000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAbundance%5D) 1 [Pursuit of Knowledge](https://web.archive.org/web/20041215000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPursuit%5D+%5Bof%5D+%5BKnowledge%5D) 1 [Test of Endurance](https://web.archive.org/web/20041215000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTest%5D+%5Bof%5D+%5BEndurance%5D) 1 [Honden of Cleansing Fire](https://web.archive.org/web/20041215000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHonden%5D+%5Bof%5D+%5BCleansing%5D+%5BFire%5D) 
-
-##### 5 (3)
-
-1 [Teferi's Moat](https://web.archive.org/web/20041215000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTeferi%5D+%5BMoat%5D) 1 [Honden of Life's Web](https://web.archive.org/web/20041215000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHonden%5D+%5Bof%5D+%5BLife%5D+%5BWeb%5D) 1 [Honden of Seeing Winds](https://web.archive.org/web/20041215000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHonden%5D+%5Bof%5D+%5BSeeing%5D+%5BWinds%5D) 
-
-36 Cards 
-
-##### Common (17)
-
-4 [Island](https://web.archive.org/web/20041215000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 4 [Forest](https://web.archive.org/web/20041215000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 4 [Plains](https://web.archive.org/web/20041215000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 4 [Impulse](https://web.archive.org/web/20041215000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BImpulse%5D) 1 [Hail Storm](https://web.archive.org/web/20041215000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHail%5D+%5BStorm%5D) 
-
-##### Uncommon (14)
-
-4 [Eternal Witness](https://web.archive.org/web/20041215000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEternal%5D+%5BWitness%5D) 3 [Enlightened Tutor](https://web.archive.org/web/20041215000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEnlightened%5D+%5BTutor%5D) 3 [Gaea's Blessing](https://web.archive.org/web/20041215000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGaea%5D+%5BBlessing%5D) 1 [Ghostly Prison](https://web.archive.org/web/20041215000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGhostly%5D+%5BPrison%5D) 1 [Honden of Cleansing Fire](https://web.archive.org/web/20041215000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHonden%5D+%5Bof%5D+%5BCleansing%5D+%5BFire%5D) 1 [Honden of Life's Web](https://web.archive.org/web/20041215000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHonden%5D+%5Bof%5D+%5BLife%5D+%5BWeb%5D) 1 [Honden of Seeing Winds](https://web.archive.org/web/20041215000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHonden%5D+%5Bof%5D+%5BSeeing%5D+%5BWinds%5D) 
-
-##### Rare (21)
-
-3 [Thawing Glaciers](https://web.archive.org/web/20041215000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThawing%5D+%5BGlaciers%5D) 4 [Brushland](https://web.archive.org/web/20041215000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrushland%5D) 4 [Sylvan Library](https://web.archive.org/web/20041215000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSylvan%5D+%5BLibrary%5D) 3 [Intuition](https://web.archive.org/web/20041215000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIntuition%5D) 2 [Words of Worship](https://web.archive.org/web/20041215000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWords%5D+%5Bof%5D+%5BWorship%5D) 1 [Teferi's Moat](https://web.archive.org/web/20041215000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTeferi%5D+%5BMoat%5D) 1 [Abundance](https://web.archive.org/web/20041215000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAbundance%5D) 1 [Pursuit of Knowledge](https://web.archive.org/web/20041215000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPursuit%5D+%5Bof%5D+%5BKnowledge%5D) 1 [Test of Endurance](https://web.archive.org/web/20041215000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTest%5D+%5Bof%5D+%5BEndurance%5D) 1 [Words of Wilding](https://web.archive.org/web/20041215000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWords%5D+%5Bof%5D+%5BWilding%5D) 
-
-##### Mythic (8)
-
-4 [Windswept Heath](https://web.archive.org/web/20041215000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWindswept%5D+%5BHeath%5D) 1 [Mystical Tutor](https://web.archive.org/web/20041215000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMystical%5D+%5BTutor%5D) 2 [Wrath of God](https://web.archive.org/web/20041215000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWrath%5D+%5Bof%5D+%5BGod%5D) 1 [Mox Diamond](https://web.archive.org/web/20041215000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMox%5D+%5BDiamond%5D) 
-
-60 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Thawing+Glaciers)
-
-[Deal Another Hand](https://web.archive.org/web/20041215000000/http://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Wrath+of+God)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Sylvan+Library)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mystical+Tutor)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Thawing+Glaciers)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Ghostly+Prison)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Honden+of+Life%27s+Web)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Sylvan+Library)
+<section class="archive-deck" data-deck id="puzzle-sylvan_a_casual_deck">
+<h2>Puzzle-Sylvan, a Casual deck</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEternal%5D+%5BWitness%5D">Eternal Witness</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (5)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGaea%5D+%5BBlessing%5D">Gaea's Blessing</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWrath%5D+%5Bof%5D+%5BGod%5D">Wrath of God</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (12)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEnlightened%5D+%5BTutor%5D">Enlightened Tutor</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMystical%5D+%5BTutor%5D">Mystical Tutor</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIntuition%5D">Intuition</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BImpulse%5D">Impulse</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHail%5D+%5BStorm%5D">Hail Storm</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (1)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMox%5D+%5BDiamond%5D">Mox Diamond</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (15)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSylvan%5D+%5BLibrary%5D">Sylvan Library</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWords%5D+%5Bof%5D+%5BWorship%5D">Words of Worship</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTeferi%5D+%5BMoat%5D">Teferi's Moat</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAbundance%5D">Abundance</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPursuit%5D+%5Bof%5D+%5BKnowledge%5D">Pursuit of Knowledge</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGhostly%5D+%5BPrison%5D">Ghostly Prison</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTest%5D+%5Bof%5D+%5BEndurance%5D">Test of Endurance</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWords%5D+%5Bof%5D+%5BWilding%5D">Words of Wilding</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHonden%5D+%5Bof%5D+%5BCleansing%5D+%5BFire%5D">Honden of Cleansing Fire</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHonden%5D+%5Bof%5D+%5BLife%5D+%5BWeb%5D">Honden of Life's Web</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHonden%5D+%5Bof%5D+%5BSeeing%5D+%5BWinds%5D">Honden of Seeing Winds</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (23)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThawing%5D+%5BGlaciers%5D">Thawing Glaciers</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWindswept%5D+%5BHeath%5D">Windswept Heath</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D">Island</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D">Forest</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D">Plains</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrushland%5D">Brushland</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 ![Honden of Cleansing Fire](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Honden+of+Cleansing+Fire)
 

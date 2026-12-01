@@ -87,124 +87,96 @@ Now the only remaining undefeated player, Takimura decided he really liked the l
 
 Look out, King of the Hill: Takimura Kazuyuki's decklist, comin' through! 
 
-#### Kazuyuki Takimura
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (12)
-
-1 [Avacyn, Guardian Angel](https://web.archive.org/web/20140727000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAvacyn,%5D+%5BGuardian%5D+%5BAngel%5D) 1 [Dauntless River Marshal](https://web.archive.org/web/20140727000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDauntless%5D+%5BRiver%5D+%5BMarshal%5D) 1 [Kinsbaile Skirmisher](https://web.archive.org/web/20140727000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKinsbaile%5D+%5BSkirmisher%5D) 2 [Amphin Pathmage](https://web.archive.org/web/20140727000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAmphin%5D+%5BPathmage%5D) 1 [Frost Lynx](https://web.archive.org/web/20140727000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFrost%5D+%5BLynx%5D) 1 [Kapsho Kitefins](https://web.archive.org/web/20140727000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKapsho%5D+%5BKitefins%5D) 1 [Paragon of Gathering Mists](https://web.archive.org/web/20140727000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BParagon%5D+%5Bof%5D+%5BGathering%5D+%5BMists%5D) 1 [Quickling](https://web.archive.org/web/20140727000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BQuickling%5D) 1 [Research Assistant](https://web.archive.org/web/20140727000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BResearch%5D+%5BAssistant%5D) 1 [Ornithopter](https://web.archive.org/web/20140727000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOrnithopter%5D) 1 [Will-Forged Golem](https://web.archive.org/web/20140727000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWill-Forged%5D+%5BGolem%5D) 
-
-##### Sorcery (3)
-
-1 [Solemn Offering](https://web.archive.org/web/20140727000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSolemn%5D+%5BOffering%5D) 1 [Triplicate Spirits](https://web.archive.org/web/20140727000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTriplicate%5D+%5BSpirits%5D) 1 [Into the Void](https://web.archive.org/web/20140727000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInto%5D+%5Bthe%5D+%5BVoid%5D) 
-
-##### Instant (2)
-
-2 [Statute of Denial](https://web.archive.org/web/20140727000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStatute%5D+%5Bof%5D+%5BDenial%5D) 
-
-##### Artifact (2)
-
-2 [Hot Soup](https://web.archive.org/web/20140727000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHot%5D+%5BSoup%5D) 
-
-##### Enchantment (3)
-
-1 [Oppressive Rays](https://web.archive.org/web/20140727000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOppressive%5D+%5BRays%5D) 2 [Ensoul Artifact](https://web.archive.org/web/20140727000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEnsoul%5D+%5BArtifact%5D) 
-
-##### Land (16)
-
-8 [Island](https://web.archive.org/web/20140727000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 7 [Plains](https://web.archive.org/web/20140727000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 1 [Darksteel Citadel](https://web.archive.org/web/20140727000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDarksteel%5D+%5BCitadel%5D) 
-
-##### Other (2)
-
-1 Illusionary Angel 1 Rogue’s Gloves 
-
-40 Cards 
-
-##### Sideboard (17)
-
-1 [Sacred Armory](https://web.archive.org/web/20140727000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSacred%5D+%5BArmory%5D) 1 [Staff of the Wild Magus](https://web.archive.org/web/20140727000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStaff%5D+%5Bof%5D+%5Bthe%5D+%5BWild%5D+%5BMagus%5D) 1 [Meteorite](https://web.archive.org/web/20140727000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMeteorite%5D) 2 [Feast on the Fallen](https://web.archive.org/web/20140727000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFeast%5D+%5Bon%5D+%5Bthe%5D+%5BFallen%5D) 1 [Leeching Sliver](https://web.archive.org/web/20140727000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLeeching%5D+%5BSliver%5D) 1 [Necrobite](https://web.archive.org/web/20140727000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNecrobite%5D) 1 Necromancer’s Stockpile 1 [Stab Wound](https://web.archive.org/web/20140727000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStab%5D+%5BWound%5D) 1 [Waste Not](https://web.archive.org/web/20140727000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWaste%5D+%5BNot%5D) 1 [Hammerhand](https://web.archive.org/web/20140727000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHammerhand%5D) 1 [Grindclock](https://web.archive.org/web/20140727000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrindclock%5D) 1 [Hydrosurge](https://web.archive.org/web/20140727000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHydrosurge%5D) 1 [Divination](https://web.archive.org/web/20140727000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDivination%5D) 1 [Yavimaya Coast](https://web.archive.org/web/20140727000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BYavimaya%5D+%5BCoast%5D) 1 Ajani’s Pridemate 1 [Oreskos Swiftclaw](https://web.archive.org/web/20140727000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOreskos%5D+%5BSwiftclaw%5D) 
-
-##### White (7)
-
-1 [Avacyn, Guardian Angel](https://web.archive.org/web/20140727000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAvacyn,%5D+%5BGuardian%5D+%5BAngel%5D) 1 [Dauntless River Marshal](https://web.archive.org/web/20140727000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDauntless%5D+%5BRiver%5D+%5BMarshal%5D) 1 [Kinsbaile Skirmisher](https://web.archive.org/web/20140727000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKinsbaile%5D+%5BSkirmisher%5D) 1 [Oppressive Rays](https://web.archive.org/web/20140727000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOppressive%5D+%5BRays%5D) 1 [Solemn Offering](https://web.archive.org/web/20140727000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSolemn%5D+%5BOffering%5D) 1 [Triplicate Spirits](https://web.archive.org/web/20140727000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTriplicate%5D+%5BSpirits%5D) 1 [Oreskos Swiftclaw](https://web.archive.org/web/20140727000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOreskos%5D+%5BSwiftclaw%5D) 
-
-##### Blue (14)
-
-2 [Amphin Pathmage](https://web.archive.org/web/20140727000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAmphin%5D+%5BPathmage%5D) 2 [Ensoul Artifact](https://web.archive.org/web/20140727000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEnsoul%5D+%5BArtifact%5D) 1 [Frost Lynx](https://web.archive.org/web/20140727000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFrost%5D+%5BLynx%5D) 1 [Into the Void](https://web.archive.org/web/20140727000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInto%5D+%5Bthe%5D+%5BVoid%5D) 1 [Kapsho Kitefins](https://web.archive.org/web/20140727000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKapsho%5D+%5BKitefins%5D) 1 [Paragon of Gathering Mists](https://web.archive.org/web/20140727000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BParagon%5D+%5Bof%5D+%5BGathering%5D+%5BMists%5D) 1 [Quickling](https://web.archive.org/web/20140727000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BQuickling%5D) 1 [Research Assistant](https://web.archive.org/web/20140727000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BResearch%5D+%5BAssistant%5D) 2 [Statute of Denial](https://web.archive.org/web/20140727000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStatute%5D+%5Bof%5D+%5BDenial%5D) 1 [Hydrosurge](https://web.archive.org/web/20140727000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHydrosurge%5D) 1 [Divination](https://web.archive.org/web/20140727000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDivination%5D) 
-
-##### Black (6)
-
-2 [Feast on the Fallen](https://web.archive.org/web/20140727000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFeast%5D+%5Bon%5D+%5Bthe%5D+%5BFallen%5D) 1 [Leeching Sliver](https://web.archive.org/web/20140727000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLeeching%5D+%5BSliver%5D) 1 [Necrobite](https://web.archive.org/web/20140727000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNecrobite%5D) 1 [Stab Wound](https://web.archive.org/web/20140727000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStab%5D+%5BWound%5D) 1 [Waste Not](https://web.archive.org/web/20140727000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWaste%5D+%5BNot%5D) 
-
-##### Red (1)
-
-1 [Hammerhand](https://web.archive.org/web/20140727000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHammerhand%5D) 
-
-##### Colorless (29)
-
-8 [Island](https://web.archive.org/web/20140727000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 7 [Plains](https://web.archive.org/web/20140727000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 1 [Darksteel Citadel](https://web.archive.org/web/20140727000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDarksteel%5D+%5BCitadel%5D) 1 Illusionary Angel 2 [Hot Soup](https://web.archive.org/web/20140727000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHot%5D+%5BSoup%5D) 1 [Ornithopter](https://web.archive.org/web/20140727000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOrnithopter%5D) 1 Rogue’s Gloves 1 [Will-Forged Golem](https://web.archive.org/web/20140727000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWill-Forged%5D+%5BGolem%5D) 1 [Sacred Armory](https://web.archive.org/web/20140727000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSacred%5D+%5BArmory%5D) 1 [Staff of the Wild Magus](https://web.archive.org/web/20140727000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStaff%5D+%5Bof%5D+%5Bthe%5D+%5BWild%5D+%5BMagus%5D) 1 [Meteorite](https://web.archive.org/web/20140727000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMeteorite%5D) 1 Necromancer’s Stockpile 1 [Grindclock](https://web.archive.org/web/20140727000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrindclock%5D) 1 [Yavimaya Coast](https://web.archive.org/web/20140727000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BYavimaya%5D+%5BCoast%5D) 1 Ajani’s Pridemate 
-
-57 Cards 
-
-##### 1 (5)
-
-1 [Oppressive Rays](https://web.archive.org/web/20140727000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOppressive%5D+%5BRays%5D) 2 [Hot Soup](https://web.archive.org/web/20140727000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHot%5D+%5BSoup%5D) 1 [Hammerhand](https://web.archive.org/web/20140727000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHammerhand%5D) 1 [Hydrosurge](https://web.archive.org/web/20140727000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHydrosurge%5D) 
-
-##### 2 (11)
-
-1 [Dauntless River Marshal](https://web.archive.org/web/20140727000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDauntless%5D+%5BRiver%5D+%5BMarshal%5D) 1 [Kinsbaile Skirmisher](https://web.archive.org/web/20140727000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKinsbaile%5D+%5BSkirmisher%5D) 2 [Ensoul Artifact](https://web.archive.org/web/20140727000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEnsoul%5D+%5BArtifact%5D) 1 [Quickling](https://web.archive.org/web/20140727000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BQuickling%5D) 1 [Research Assistant](https://web.archive.org/web/20140727000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BResearch%5D+%5BAssistant%5D) 1 [Sacred Armory](https://web.archive.org/web/20140727000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSacred%5D+%5BArmory%5D) 1 [Leeching Sliver](https://web.archive.org/web/20140727000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLeeching%5D+%5BSliver%5D) 1 [Waste Not](https://web.archive.org/web/20140727000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWaste%5D+%5BNot%5D) 1 [Grindclock](https://web.archive.org/web/20140727000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrindclock%5D) 1 [Oreskos Swiftclaw](https://web.archive.org/web/20140727000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOreskos%5D+%5BSwiftclaw%5D) 
-
-##### 3 (8)
-
-1 [Solemn Offering](https://web.archive.org/web/20140727000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSolemn%5D+%5BOffering%5D) 1 [Frost Lynx](https://web.archive.org/web/20140727000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFrost%5D+%5BLynx%5D) 1 [Staff of the Wild Magus](https://web.archive.org/web/20140727000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStaff%5D+%5Bof%5D+%5Bthe%5D+%5BWild%5D+%5BMagus%5D) 2 [Feast on the Fallen](https://web.archive.org/web/20140727000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFeast%5D+%5Bon%5D+%5Bthe%5D+%5BFallen%5D) 1 [Necrobite](https://web.archive.org/web/20140727000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNecrobite%5D) 1 [Stab Wound](https://web.archive.org/web/20140727000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStab%5D+%5BWound%5D) 1 [Divination](https://web.archive.org/web/20140727000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDivination%5D) 
-
-##### 4 (6)
-
-2 [Amphin Pathmage](https://web.archive.org/web/20140727000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAmphin%5D+%5BPathmage%5D) 1 [Into the Void](https://web.archive.org/web/20140727000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInto%5D+%5Bthe%5D+%5BVoid%5D) 1 [Paragon of Gathering Mists](https://web.archive.org/web/20140727000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BParagon%5D+%5Bof%5D+%5BGathering%5D+%5BMists%5D) 2 [Statute of Denial](https://web.archive.org/web/20140727000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStatute%5D+%5Bof%5D+%5BDenial%5D) 
-
-##### 5 (2)
-
-1 [Avacyn, Guardian Angel](https://web.archive.org/web/20140727000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAvacyn,%5D+%5BGuardian%5D+%5BAngel%5D) 1 [Meteorite](https://web.archive.org/web/20140727000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMeteorite%5D) 
-
-##### 6 (3)
-
-1 [Triplicate Spirits](https://web.archive.org/web/20140727000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTriplicate%5D+%5BSpirits%5D) 1 [Kapsho Kitefins](https://web.archive.org/web/20140727000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKapsho%5D+%5BKitefins%5D) 1 [Will-Forged Golem](https://web.archive.org/web/20140727000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWill-Forged%5D+%5BGolem%5D) 
-
-35 Cards 
-
-##### Common (34)
-
-8 [Island](https://web.archive.org/web/20140727000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 7 [Plains](https://web.archive.org/web/20140727000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 1 [Kinsbaile Skirmisher](https://web.archive.org/web/20140727000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKinsbaile%5D+%5BSkirmisher%5D) 1 [Oppressive Rays](https://web.archive.org/web/20140727000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOppressive%5D+%5BRays%5D) 1 [Triplicate Spirits](https://web.archive.org/web/20140727000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTriplicate%5D+%5BSpirits%5D) 2 [Amphin Pathmage](https://web.archive.org/web/20140727000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAmphin%5D+%5BPathmage%5D) 1 [Frost Lynx](https://web.archive.org/web/20140727000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFrost%5D+%5BLynx%5D) 1 Illusionary Angel 1 [Research Assistant](https://web.archive.org/web/20140727000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BResearch%5D+%5BAssistant%5D) 2 [Statute of Denial](https://web.archive.org/web/20140727000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStatute%5D+%5Bof%5D+%5BDenial%5D) 1 Rogue’s Gloves 1 [Will-Forged Golem](https://web.archive.org/web/20140727000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWill-Forged%5D+%5BGolem%5D) 1 [Necrobite](https://web.archive.org/web/20140727000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNecrobite%5D) 1 Necromancer’s Stockpile 1 [Hammerhand](https://web.archive.org/web/20140727000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHammerhand%5D) 1 [Hydrosurge](https://web.archive.org/web/20140727000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHydrosurge%5D) 1 [Divination](https://web.archive.org/web/20140727000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDivination%5D) 1 Ajani’s Pridemate 1 [Oreskos Swiftclaw](https://web.archive.org/web/20140727000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOreskos%5D+%5BSwiftclaw%5D) 
-
-##### Uncommon (19)
-
-1 [Darksteel Citadel](https://web.archive.org/web/20140727000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDarksteel%5D+%5BCitadel%5D) 1 [Dauntless River Marshal](https://web.archive.org/web/20140727000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDauntless%5D+%5BRiver%5D+%5BMarshal%5D) 1 [Solemn Offering](https://web.archive.org/web/20140727000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSolemn%5D+%5BOffering%5D) 2 [Ensoul Artifact](https://web.archive.org/web/20140727000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEnsoul%5D+%5BArtifact%5D) 1 [Into the Void](https://web.archive.org/web/20140727000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInto%5D+%5Bthe%5D+%5BVoid%5D) 1 [Kapsho Kitefins](https://web.archive.org/web/20140727000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKapsho%5D+%5BKitefins%5D) 1 [Paragon of Gathering Mists](https://web.archive.org/web/20140727000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BParagon%5D+%5Bof%5D+%5BGathering%5D+%5BMists%5D) 1 [Quickling](https://web.archive.org/web/20140727000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BQuickling%5D) 2 [Hot Soup](https://web.archive.org/web/20140727000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHot%5D+%5BSoup%5D) 1 [Ornithopter](https://web.archive.org/web/20140727000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOrnithopter%5D) 1 [Sacred Armory](https://web.archive.org/web/20140727000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSacred%5D+%5BArmory%5D) 1 [Staff of the Wild Magus](https://web.archive.org/web/20140727000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStaff%5D+%5Bof%5D+%5Bthe%5D+%5BWild%5D+%5BMagus%5D) 1 [Meteorite](https://web.archive.org/web/20140727000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMeteorite%5D) 2 [Feast on the Fallen](https://web.archive.org/web/20140727000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFeast%5D+%5Bon%5D+%5Bthe%5D+%5BFallen%5D) 1 [Leeching Sliver](https://web.archive.org/web/20140727000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLeeching%5D+%5BSliver%5D) 1 [Stab Wound](https://web.archive.org/web/20140727000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStab%5D+%5BWound%5D) 
-
-##### Rare (4)
-
-1 [Avacyn, Guardian Angel](https://web.archive.org/web/20140727000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAvacyn,%5D+%5BGuardian%5D+%5BAngel%5D) 1 [Waste Not](https://web.archive.org/web/20140727000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWaste%5D+%5BNot%5D) 1 [Grindclock](https://web.archive.org/web/20140727000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrindclock%5D) 1 [Yavimaya Coast](https://web.archive.org/web/20140727000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BYavimaya%5D+%5BCoast%5D) 
-
-57 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-
-[Deal Another Hand](https://web.archive.org/web/20140727000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Triplicate+Spirits)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Research+Assistant)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Kinsbaile+Skirmisher)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Paragon+of+Gathering+Mists)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Plains)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Ensoul+Artifact)
-
-a:39:{i:0;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"8";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Island";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"7";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Plains";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Darksteel Citadel";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:22:"Avacyn, Guardian Angel";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:23:"Dauntless River Marshal";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Kinsbaile Skirmisher";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Oppressive Rays";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Solemn Offering";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Triplicate Spirits";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Amphin Pathmage";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Ensoul Artifact";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Frost Lynx";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:5:"Other";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";N;s:22:"field\_card\_image\_front";N;}}i:13;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Into the Void";s:22:"field\_card\_image\_front";a:0:{}}}i:14;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Kapsho Kitefins";s:22:"field\_card\_image\_front";a:0:{}}}i:15;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:26:"Paragon of Gathering Mists";s:22:"field\_card\_image\_front";a:0:{}}}i:16;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Quickling";s:22:"field\_card\_image\_front";a:0:{}}}i:17;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Research Assistant";s:22:"field\_card\_image\_front";a:0:{}}}i:18;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Statute of Denial";s:22:"field\_card\_image\_front";a:0:{}}}i:19;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Hot Soup";s:22:"field\_card\_image\_front";a:0:{}}}i:20;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Ornithopter";s:22:"field\_card\_image\_front";a:0:{}}}i:21;O:8:"stdClass":3:{s:4:"type";s:5:"Other";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";N;s:22:"field\_card\_image\_front";N;}}i:22;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Will-Forged Golem";s:22:"field\_card\_image\_front";a:0:{}}}i:23;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Sacred Armory";s:22:"field\_card\_image\_front";a:0:{}}}i:24;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:23:"Staff of the Wild Magus";s:22:"field\_card\_image\_front";a:0:{}}}i:25;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Meteorite";s:22:"field\_card\_image\_front";a:0:{}}}i:26;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Feast on the Fallen";s:22:"field\_card\_image\_front";a:0:{}}}i:27;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Leeching Sliver";s:22:"field\_card\_image\_front";a:0:{}}}i:28;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Necrobite";s:22:"field\_card\_image\_front";a:0:{}}}i:29;O:8:"stdClass":3:{s:4:"type";s:5:"Other";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";N;s:22:"field\_card\_image\_front";N;}}i:30;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Stab Wound";s:22:"field\_card\_image\_front";a:0:{}}}i:31;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Waste Not";s:22:"field\_card\_image\_front";a:0:{}}}i:32;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Hammerhand";s:22:"field\_card\_image\_front";a:0:{}}}i:33;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Grindclock";s:22:"field\_card\_image\_front";a:0:{}}}i:34;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Hydrosurge";s:22:"field\_card\_image\_front";a:0:{}}}i:35;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Divination";s:22:"field\_card\_image\_front";a:0:{}}}i:36;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Yavimaya Coast";s:22:"field\_card\_image\_front";a:0:{}}}i:37;O:8:"stdClass":3:{s:4:"type";s:5:"Other";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";N;s:22:"field\_card\_image\_front";N;}}i:38;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Oreskos Swiftclaw";s:22:"field\_card\_image\_front";a:0:{}}}} 
+<section class="archive-deck" data-deck id="kazuyuki_takimura">
+<h2>Kazuyuki Takimura</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (40)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (12)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAvacyn,%5D+%5BGuardian%5D+%5BAngel%5D">Avacyn, Guardian Angel</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDauntless%5D+%5BRiver%5D+%5BMarshal%5D">Dauntless River Marshal</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKinsbaile%5D+%5BSkirmisher%5D">Kinsbaile Skirmisher</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAmphin%5D+%5BPathmage%5D">Amphin Pathmage</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFrost%5D+%5BLynx%5D">Frost Lynx</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKapsho%5D+%5BKitefins%5D">Kapsho Kitefins</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BParagon%5D+%5Bof%5D+%5BGathering%5D+%5BMists%5D">Paragon of Gathering Mists</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BQuickling%5D">Quickling</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BResearch%5D+%5BAssistant%5D">Research Assistant</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOrnithopter%5D">Ornithopter</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWill-Forged%5D+%5BGolem%5D">Will-Forged Golem</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (3)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSolemn%5D+%5BOffering%5D">Solemn Offering</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTriplicate%5D+%5BSpirits%5D">Triplicate Spirits</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInto%5D+%5Bthe%5D+%5BVoid%5D">Into the Void</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (2)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStatute%5D+%5Bof%5D+%5BDenial%5D">Statute of Denial</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (2)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHot%5D+%5BSoup%5D">Hot Soup</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (3)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOppressive%5D+%5BRays%5D">Oppressive Rays</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEnsoul%5D+%5BArtifact%5D">Ensoul Artifact</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (16)</h4>
+<ul>
+<li data-quantity="8"><span class="archive-deck-quantity">8</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D">Island</a></li>
+<li data-quantity="7"><span class="archive-deck-quantity">7</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D">Plains</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDarksteel%5D+%5BCitadel%5D">Darksteel Citadel</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Other (2)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Illusionary+Angel">Illusionary Angel</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Rogue%E2%80%99s+Gloves">Rogue’s Gloves</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (17)</h3>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSacred%5D+%5BArmory%5D">Sacred Armory</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStaff%5D+%5Bof%5D+%5Bthe%5D+%5BWild%5D+%5BMagus%5D">Staff of the Wild Magus</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMeteorite%5D">Meteorite</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFeast%5D+%5Bon%5D+%5Bthe%5D+%5BFallen%5D">Feast on the Fallen</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLeeching%5D+%5BSliver%5D">Leeching Sliver</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNecrobite%5D">Necrobite</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Necromancer%E2%80%99s+Stockpile">Necromancer’s Stockpile</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStab%5D+%5BWound%5D">Stab Wound</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWaste%5D+%5BNot%5D">Waste Not</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHammerhand%5D">Hammerhand</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrindclock%5D">Grindclock</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHydrosurge%5D">Hydrosurge</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDivination%5D">Divination</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BYavimaya%5D+%5BCoast%5D">Yavimaya Coast</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Ajani%E2%80%99s+Pridemate">Ajani’s Pridemate</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOreskos%5D+%5BSwiftclaw%5D">Oreskos Swiftclaw</a></li>
+</ul>
+</div>
+</div>
+</div>
+</section>
 
 *   [Complete coverage of Grand Prix Taipei 2014](/en/articles/event-coverage/undated/grand-prix-taipei-2014-coverage-events)

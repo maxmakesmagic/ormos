@@ -124,111 +124,66 @@ Beyond those cards I tend to take [Siege Wurm](https://web.archive.org/web/20051
 
 Here's a recent Selesnya draft-deck that is an easy 3-0. In Selesnya decks I'm going to be listing cards like [Scatter the Seeds](https://web.archive.org/web/20051004000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scatter+the+Seeds) and [Fists of Ironwood](https://web.archive.org/web/20051004000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fists+of+Ironwood) as creatures as that's effectively what they are. This was about as good as most Selesnya decks could hope to get I think:
 
-#### Selesnya Draft Deck
-
-##### 
-
- ![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (13)
-
-1 [Selesnya Evangel](https://web.archive.org/web/20051004000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSelesnya%5D+%5BEvangel%5D) 1 [Selesnya Guildmage](https://web.archive.org/web/20051004000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSelesnya%5D+%5BGuildmage%5D) 1 [Transluminant](https://web.archive.org/web/20051004000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTransluminant%5D) 1 [Twilight Drover](https://web.archive.org/web/20051004000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTwilight%5D+%5BDrover%5D) 1 [Benevolent Ancestor](https://web.archive.org/web/20051004000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBenevolent%5D+%5BAncestor%5D) 1 [Centaur Safeguard](https://web.archive.org/web/20051004000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCentaur%5D+%5BSafeguard%5D) 1 [Civic Wayfinder](https://web.archive.org/web/20051004000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCivic%5D+%5BWayfinder%5D) 1 [Golgari Brownscale](https://web.archive.org/web/20051004000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGolgari%5D+%5BBrownscale%5D) 1 [Nightguard Patrol](https://web.archive.org/web/20051004000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNightguard%5D+%5BPatrol%5D) 1 [Conclave Equenaut](https://web.archive.org/web/20051004000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BConclave%5D+%5BEquenaut%5D) 1 [Tolsimir Wolfblood](https://web.archive.org/web/20051004000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTolsimir%5D+%5BWolfblood%5D) 1 [Siege Wurm](https://web.archive.org/web/20051004000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSiege%5D+%5BWurm%5D) 1 [Guardian of Vitu-Ghazi](https://web.archive.org/web/20051004000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGuardian%5D+%5Bof%5D+%5BVitu-Ghazi%5D) 
-
-##### Instant (6)
-
-3 [Scatter the Seeds](https://web.archive.org/web/20051004000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScatter%5D+%5Bthe%5D+%5BSeeds%5D) 1 [Chord of Calling](https://web.archive.org/web/20051004000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChord%5D+%5Bof%5D+%5BCalling%5D) 1 [Gaze of the Gorgon](https://web.archive.org/web/20051004000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGaze%5D+%5Bof%5D+%5Bthe%5D+%5BGorgon%5D) 1 [Seeds of Strength](https://web.archive.org/web/20051004000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeeds%5D+%5Bof%5D+%5BStrength%5D) 
-
-##### Artifact (1)
-
-1 [Selesnya Signet](https://web.archive.org/web/20051004000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSelesnya%5D+%5BSignet%5D) 
-
-##### Enchantment (4)
-
-1 [Fists of Ironwood](https://web.archive.org/web/20051004000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFists%5D+%5Bof%5D+%5BIronwood%5D) 1 [Moldervine Cloak](https://web.archive.org/web/20051004000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMoldervine%5D+%5BCloak%5D) 2 [Faith's Fetters](https://web.archive.org/web/20051004000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFaith%5D+%5BFetters%5D) 
-
-##### Land (16)
-
-2 [Selesnya Sanctuary](https://web.archive.org/web/20051004000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSelesnya%5D+%5BSanctuary%5D) 1 [Vitu-Ghazi, the City-Tree](https://web.archive.org/web/20051004000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVitu-Ghazi,%5D+%5Bthe%5D+%5BCity-Tree%5D) 7 [Forest](https://web.archive.org/web/20051004000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 6 [Plains](https://web.archive.org/web/20051004000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 
-
-40 Cards 
-
-##### White (6)
-
-1 [Twilight Drover](https://web.archive.org/web/20051004000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTwilight%5D+%5BDrover%5D) 1 [Benevolent Ancestor](https://web.archive.org/web/20051004000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBenevolent%5D+%5BAncestor%5D) 1 [Nightguard Patrol](https://web.archive.org/web/20051004000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNightguard%5D+%5BPatrol%5D) 1 [Conclave Equenaut](https://web.archive.org/web/20051004000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BConclave%5D+%5BEquenaut%5D) 2 [Faith's Fetters](https://web.archive.org/web/20051004000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFaith%5D+%5BFetters%5D) 
-
-##### Green (10)
-
-1 [Transluminant](https://web.archive.org/web/20051004000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTransluminant%5D) 1 [Civic Wayfinder](https://web.archive.org/web/20051004000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCivic%5D+%5BWayfinder%5D) 1 [Golgari Brownscale](https://web.archive.org/web/20051004000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGolgari%5D+%5BBrownscale%5D) 1 [Siege Wurm](https://web.archive.org/web/20051004000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSiege%5D+%5BWurm%5D) 1 [Fists of Ironwood](https://web.archive.org/web/20051004000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFists%5D+%5Bof%5D+%5BIronwood%5D) 3 [Scatter the Seeds](https://web.archive.org/web/20051004000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScatter%5D+%5Bthe%5D+%5BSeeds%5D) 1 [Moldervine Cloak](https://web.archive.org/web/20051004000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMoldervine%5D+%5BCloak%5D) 1 [Chord of Calling](https://web.archive.org/web/20051004000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChord%5D+%5Bof%5D+%5BCalling%5D) 
-
-##### Multi colored (7)
-
-1 [Selesnya Evangel](https://web.archive.org/web/20051004000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSelesnya%5D+%5BEvangel%5D) 1 [Selesnya Guildmage](https://web.archive.org/web/20051004000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSelesnya%5D+%5BGuildmage%5D) 1 [Centaur Safeguard](https://web.archive.org/web/20051004000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCentaur%5D+%5BSafeguard%5D) 1 [Tolsimir Wolfblood](https://web.archive.org/web/20051004000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTolsimir%5D+%5BWolfblood%5D) 1 [Guardian of Vitu-Ghazi](https://web.archive.org/web/20051004000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGuardian%5D+%5Bof%5D+%5BVitu-Ghazi%5D) 1 [Gaze of the Gorgon](https://web.archive.org/web/20051004000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGaze%5D+%5Bof%5D+%5Bthe%5D+%5BGorgon%5D) 1 [Seeds of Strength](https://web.archive.org/web/20051004000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeeds%5D+%5Bof%5D+%5BStrength%5D) 
-
-##### Colorless (17)
-
-2 [Selesnya Sanctuary](https://web.archive.org/web/20051004000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSelesnya%5D+%5BSanctuary%5D) 1 [Vitu-Ghazi, the City-Tree](https://web.archive.org/web/20051004000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVitu-Ghazi,%5D+%5Bthe%5D+%5BCity-Tree%5D) 7 [Forest](https://web.archive.org/web/20051004000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 6 [Plains](https://web.archive.org/web/20051004000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 1 [Selesnya Signet](https://web.archive.org/web/20051004000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSelesnya%5D+%5BSignet%5D) 
-
-40 Cards 
-
-##### 2 (6)
-
-1 [Selesnya Evangel](https://web.archive.org/web/20051004000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSelesnya%5D+%5BEvangel%5D) 1 [Selesnya Guildmage](https://web.archive.org/web/20051004000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSelesnya%5D+%5BGuildmage%5D) 1 [Transluminant](https://web.archive.org/web/20051004000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTransluminant%5D) 1 [Fists of Ironwood](https://web.archive.org/web/20051004000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFists%5D+%5Bof%5D+%5BIronwood%5D) 1 [Seeds of Strength](https://web.archive.org/web/20051004000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeeds%5D+%5Bof%5D+%5BStrength%5D) 1 [Selesnya Signet](https://web.archive.org/web/20051004000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSelesnya%5D+%5BSignet%5D) 
-
-##### 3 (8)
-
-1 [Twilight Drover](https://web.archive.org/web/20051004000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTwilight%5D+%5BDrover%5D) 1 [Benevolent Ancestor](https://web.archive.org/web/20051004000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBenevolent%5D+%5BAncestor%5D) 1 [Centaur Safeguard](https://web.archive.org/web/20051004000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCentaur%5D+%5BSafeguard%5D) 1 [Civic Wayfinder](https://web.archive.org/web/20051004000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCivic%5D+%5BWayfinder%5D) 1 [Golgari Brownscale](https://web.archive.org/web/20051004000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGolgari%5D+%5BBrownscale%5D) 1 [Nightguard Patrol](https://web.archive.org/web/20051004000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNightguard%5D+%5BPatrol%5D) 1 [Moldervine Cloak](https://web.archive.org/web/20051004000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMoldervine%5D+%5BCloak%5D) 1 [Chord of Calling](https://web.archive.org/web/20051004000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChord%5D+%5Bof%5D+%5BCalling%5D) 
-
-##### 4 (3)
-
-2 [Faith's Fetters](https://web.archive.org/web/20051004000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFaith%5D+%5BFetters%5D) 1 [Gaze of the Gorgon](https://web.archive.org/web/20051004000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGaze%5D+%5Bof%5D+%5Bthe%5D+%5BGorgon%5D) 
-
-##### 5 (3)
-
-3 [Scatter the Seeds](https://web.archive.org/web/20051004000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScatter%5D+%5Bthe%5D+%5BSeeds%5D) 
-
-##### 6 (2)
-
-1 [Conclave Equenaut](https://web.archive.org/web/20051004000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BConclave%5D+%5BEquenaut%5D) 1 [Tolsimir Wolfblood](https://web.archive.org/web/20051004000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTolsimir%5D+%5BWolfblood%5D) 
-
-##### 7 (1)
-
-1 [Siege Wurm](https://web.archive.org/web/20051004000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSiege%5D+%5BWurm%5D) 
-
-##### 8 (1)
-
-1 [Guardian of Vitu-Ghazi](https://web.archive.org/web/20051004000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGuardian%5D+%5Bof%5D+%5BVitu-Ghazi%5D) 
-
-24 Cards 
-
-##### Common (33)
-
-7 [Forest](https://web.archive.org/web/20051004000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 6 [Plains](https://web.archive.org/web/20051004000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 1 [Selesnya Evangel](https://web.archive.org/web/20051004000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSelesnya%5D+%5BEvangel%5D) 1 [Transluminant](https://web.archive.org/web/20051004000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTransluminant%5D) 1 [Benevolent Ancestor](https://web.archive.org/web/20051004000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBenevolent%5D+%5BAncestor%5D) 1 [Centaur Safeguard](https://web.archive.org/web/20051004000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCentaur%5D+%5BSafeguard%5D) 1 [Civic Wayfinder](https://web.archive.org/web/20051004000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCivic%5D+%5BWayfinder%5D) 1 [Golgari Brownscale](https://web.archive.org/web/20051004000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGolgari%5D+%5BBrownscale%5D) 1 [Nightguard Patrol](https://web.archive.org/web/20051004000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNightguard%5D+%5BPatrol%5D) 1 [Conclave Equenaut](https://web.archive.org/web/20051004000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BConclave%5D+%5BEquenaut%5D) 1 [Siege Wurm](https://web.archive.org/web/20051004000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSiege%5D+%5BWurm%5D) 1 [Guardian of Vitu-Ghazi](https://web.archive.org/web/20051004000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGuardian%5D+%5Bof%5D+%5BVitu-Ghazi%5D) 1 [Fists of Ironwood](https://web.archive.org/web/20051004000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFists%5D+%5Bof%5D+%5BIronwood%5D) 3 [Scatter the Seeds](https://web.archive.org/web/20051004000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScatter%5D+%5Bthe%5D+%5BSeeds%5D) 1 [Moldervine Cloak](https://web.archive.org/web/20051004000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMoldervine%5D+%5BCloak%5D) 2 [Faith's Fetters](https://web.archive.org/web/20051004000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFaith%5D+%5BFetters%5D) 1 [Gaze of the Gorgon](https://web.archive.org/web/20051004000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGaze%5D+%5Bof%5D+%5Bthe%5D+%5BGorgon%5D) 1 [Seeds of Strength](https://web.archive.org/web/20051004000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeeds%5D+%5Bof%5D+%5BStrength%5D) 1 [Selesnya Signet](https://web.archive.org/web/20051004000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSelesnya%5D+%5BSignet%5D) 
-
-##### Uncommon (4)
-
-2 [Selesnya Sanctuary](https://web.archive.org/web/20051004000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSelesnya%5D+%5BSanctuary%5D) 1 [Vitu-Ghazi, the City-Tree](https://web.archive.org/web/20051004000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVitu-Ghazi,%5D+%5Bthe%5D+%5BCity-Tree%5D) 1 [Selesnya Guildmage](https://web.archive.org/web/20051004000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSelesnya%5D+%5BGuildmage%5D) 
-
-##### Rare (3)
-
-1 [Twilight Drover](https://web.archive.org/web/20051004000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTwilight%5D+%5BDrover%5D) 1 [Tolsimir Wolfblood](https://web.archive.org/web/20051004000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTolsimir%5D+%5BWolfblood%5D) 1 [Chord of Calling](https://web.archive.org/web/20051004000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChord%5D+%5Bof%5D+%5BCalling%5D) 
-
-40 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Selesnya+Sanctuary)
-
-[Deal Another Hand](https://web.archive.org/web/20051004000000/http://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Selesnya+Sanctuary)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Golgari+Brownscale)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Plains)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Tolsimir+Wolfblood)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Seeds+of+Strength)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Twilight+Drover)
+<section class="archive-deck" data-deck id="selesnya_draft_deck">
+<h2>Selesnya Draft Deck</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (40)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (13)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSelesnya%5D+%5BEvangel%5D">Selesnya Evangel</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSelesnya%5D+%5BGuildmage%5D">Selesnya Guildmage</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTransluminant%5D">Transluminant</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTwilight%5D+%5BDrover%5D">Twilight Drover</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBenevolent%5D+%5BAncestor%5D">Benevolent Ancestor</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCentaur%5D+%5BSafeguard%5D">Centaur Safeguard</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCivic%5D+%5BWayfinder%5D">Civic Wayfinder</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGolgari%5D+%5BBrownscale%5D">Golgari Brownscale</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNightguard%5D+%5BPatrol%5D">Nightguard Patrol</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BConclave%5D+%5BEquenaut%5D">Conclave Equenaut</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTolsimir%5D+%5BWolfblood%5D">Tolsimir Wolfblood</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSiege%5D+%5BWurm%5D">Siege Wurm</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGuardian%5D+%5Bof%5D+%5BVitu-Ghazi%5D">Guardian of Vitu-Ghazi</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (6)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScatter%5D+%5Bthe%5D+%5BSeeds%5D">Scatter the Seeds</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChord%5D+%5Bof%5D+%5BCalling%5D">Chord of Calling</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGaze%5D+%5Bof%5D+%5Bthe%5D+%5BGorgon%5D">Gaze of the Gorgon</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeeds%5D+%5Bof%5D+%5BStrength%5D">Seeds of Strength</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (1)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSelesnya%5D+%5BSignet%5D">Selesnya Signet</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (4)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFists%5D+%5Bof%5D+%5BIronwood%5D">Fists of Ironwood</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMoldervine%5D+%5BCloak%5D">Moldervine Cloak</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFaith%5D+%5BFetters%5D">Faith's Fetters</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (16)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSelesnya%5D+%5BSanctuary%5D">Selesnya Sanctuary</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVitu-Ghazi,%5D+%5Bthe%5D+%5BCity-Tree%5D">Vitu-Ghazi, the City-Tree</a></li>
+<li data-quantity="7"><span class="archive-deck-quantity">7</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D">Forest</a></li>
+<li data-quantity="6"><span class="archive-deck-quantity">6</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D">Plains</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 You can see even in this listing above with multiple five and six mana spells the addition of Convoke along with the guild lands and the Signet means you can easily get away with just 16 lands and still have room for a colourless land without really hurting things.
 
@@ -266,95 +221,59 @@ There are plenty of solid commons to round out the deck with too, but I'm sure I
 
 Here's one of the better Boros decks I've drafted recently that was also a solid 3-0 deck:
 
-#### Boros Draft Deck
-
-##### 
-
- ![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (17)
-
-2 [War-Torch Goblin](https://web.archive.org/web/20051004000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWar-Torch%5D+%5BGoblin%5D) 1 [Courier Hawk](https://web.archive.org/web/20051004000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCourier%5D+%5BHawk%5D) 1 [Boros Guildmage](https://web.archive.org/web/20051004000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBoros%5D+%5BGuildmage%5D) 2 [Thundersong Trumpeter](https://web.archive.org/web/20051004000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThundersong%5D+%5BTrumpeter%5D) 1 [Veteran Armorer](https://web.archive.org/web/20051004000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVeteran%5D+%5BArmorer%5D) 1 [Sabertooth Alley Cat](https://web.archive.org/web/20051004000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSabertooth%5D+%5BAlley%5D+%5BCat%5D) 1 [Nightguard Patrol](https://web.archive.org/web/20051004000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNightguard%5D+%5BPatrol%5D) 2 [Skyknight Legionnaire](https://web.archive.org/web/20051004000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkyknight%5D+%5BLegionnaire%5D) 2 [Viashino Fangtail](https://web.archive.org/web/20051004000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BViashino%5D+%5BFangtail%5D) 1 [Flame-Kin Zealot](https://web.archive.org/web/20051004000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlame-Kin%5D+%5BZealot%5D) 1 [Indentured Oaf](https://web.archive.org/web/20051004000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIndentured%5D+%5BOaf%5D) 1 [Screeching Griffin](https://web.archive.org/web/20051004000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScreeching%5D+%5BGriffin%5D) 1 [Conclave Equenaut](https://web.archive.org/web/20051004000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BConclave%5D+%5BEquenaut%5D) 
-
-##### Instant (4)
-
-1 [Wojek Siren](https://web.archive.org/web/20051004000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWojek%5D+%5BSiren%5D) 1 [Fiery Conclusion](https://web.archive.org/web/20051004000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFiery%5D+%5BConclusion%5D) 1 [Rally the Righteous](https://web.archive.org/web/20051004000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRally%5D+%5Bthe%5D+%5BRighteous%5D) 1 [Boros Fury-Shield](https://web.archive.org/web/20051004000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBoros%5D+%5BFury-Shield%5D) 
-
-##### Enchantment (3)
-
-2 [Galvanic Arc](https://web.archive.org/web/20051004000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGalvanic%5D+%5BArc%5D) 1 [Faith's Fetters](https://web.archive.org/web/20051004000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFaith%5D+%5BFetters%5D) 
-
-##### Land (16)
-
-7 [Mountain](https://web.archive.org/web/20051004000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 7 [Plains](https://web.archive.org/web/20051004000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 1 [Sunhome, Fortress of the Legion](https://web.archive.org/web/20051004000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSunhome,%5D+%5BFortress%5D+%5Bof%5D+%5Bthe%5D+%5BLegion%5D) 1 [Boros Garrison](https://web.archive.org/web/20051004000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBoros%5D+%5BGarrison%5D) 
-
-40 Cards 
-
-##### White (8)
-
-1 [Courier Hawk](https://web.archive.org/web/20051004000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCourier%5D+%5BHawk%5D) 1 [Veteran Armorer](https://web.archive.org/web/20051004000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVeteran%5D+%5BArmorer%5D) 1 [Nightguard Patrol](https://web.archive.org/web/20051004000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNightguard%5D+%5BPatrol%5D) 1 [Screeching Griffin](https://web.archive.org/web/20051004000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScreeching%5D+%5BGriffin%5D) 1 [Conclave Equenaut](https://web.archive.org/web/20051004000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BConclave%5D+%5BEquenaut%5D) 1 [Wojek Siren](https://web.archive.org/web/20051004000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWojek%5D+%5BSiren%5D) 1 [Boros Fury-Shield](https://web.archive.org/web/20051004000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBoros%5D+%5BFury-Shield%5D) 1 [Faith's Fetters](https://web.archive.org/web/20051004000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFaith%5D+%5BFetters%5D) 
-
-##### Red (9)
-
-2 [War-Torch Goblin](https://web.archive.org/web/20051004000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWar-Torch%5D+%5BGoblin%5D) 1 [Sabertooth Alley Cat](https://web.archive.org/web/20051004000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSabertooth%5D+%5BAlley%5D+%5BCat%5D) 2 [Viashino Fangtail](https://web.archive.org/web/20051004000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BViashino%5D+%5BFangtail%5D) 1 [Indentured Oaf](https://web.archive.org/web/20051004000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIndentured%5D+%5BOaf%5D) 1 [Fiery Conclusion](https://web.archive.org/web/20051004000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFiery%5D+%5BConclusion%5D) 2 [Galvanic Arc](https://web.archive.org/web/20051004000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGalvanic%5D+%5BArc%5D) 
-
-##### Multi colored (7)
-
-1 [Boros Guildmage](https://web.archive.org/web/20051004000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBoros%5D+%5BGuildmage%5D) 2 [Thundersong Trumpeter](https://web.archive.org/web/20051004000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThundersong%5D+%5BTrumpeter%5D) 2 [Skyknight Legionnaire](https://web.archive.org/web/20051004000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkyknight%5D+%5BLegionnaire%5D) 1 [Flame-Kin Zealot](https://web.archive.org/web/20051004000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlame-Kin%5D+%5BZealot%5D) 1 [Rally the Righteous](https://web.archive.org/web/20051004000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRally%5D+%5Bthe%5D+%5BRighteous%5D) 
-
-##### Colorless (16)
-
-7 [Mountain](https://web.archive.org/web/20051004000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 7 [Plains](https://web.archive.org/web/20051004000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 1 [Sunhome, Fortress of the Legion](https://web.archive.org/web/20051004000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSunhome,%5D+%5BFortress%5D+%5Bof%5D+%5Bthe%5D+%5BLegion%5D) 1 [Boros Garrison](https://web.archive.org/web/20051004000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBoros%5D+%5BGarrison%5D) 
-
-40 Cards 
-
-##### 1 (3)
-
-2 [War-Torch Goblin](https://web.archive.org/web/20051004000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWar-Torch%5D+%5BGoblin%5D) 1 [Wojek Siren](https://web.archive.org/web/20051004000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWojek%5D+%5BSiren%5D) 
-
-##### 2 (6)
-
-1 [Courier Hawk](https://web.archive.org/web/20051004000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCourier%5D+%5BHawk%5D) 1 [Boros Guildmage](https://web.archive.org/web/20051004000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBoros%5D+%5BGuildmage%5D) 2 [Thundersong Trumpeter](https://web.archive.org/web/20051004000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThundersong%5D+%5BTrumpeter%5D) 1 [Veteran Armorer](https://web.archive.org/web/20051004000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVeteran%5D+%5BArmorer%5D) 1 [Fiery Conclusion](https://web.archive.org/web/20051004000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFiery%5D+%5BConclusion%5D) 
-
-##### 3 (8)
-
-1 [Sabertooth Alley Cat](https://web.archive.org/web/20051004000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSabertooth%5D+%5BAlley%5D+%5BCat%5D) 1 [Nightguard Patrol](https://web.archive.org/web/20051004000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNightguard%5D+%5BPatrol%5D) 2 [Skyknight Legionnaire](https://web.archive.org/web/20051004000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkyknight%5D+%5BLegionnaire%5D) 2 [Galvanic Arc](https://web.archive.org/web/20051004000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGalvanic%5D+%5BArc%5D) 1 [Rally the Righteous](https://web.archive.org/web/20051004000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRally%5D+%5Bthe%5D+%5BRighteous%5D) 1 [Boros Fury-Shield](https://web.archive.org/web/20051004000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBoros%5D+%5BFury-Shield%5D) 
-
-##### 4 (6)
-
-2 [Viashino Fangtail](https://web.archive.org/web/20051004000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BViashino%5D+%5BFangtail%5D) 1 [Flame-Kin Zealot](https://web.archive.org/web/20051004000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlame-Kin%5D+%5BZealot%5D) 1 [Indentured Oaf](https://web.archive.org/web/20051004000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIndentured%5D+%5BOaf%5D) 1 [Screeching Griffin](https://web.archive.org/web/20051004000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScreeching%5D+%5BGriffin%5D) 1 [Faith's Fetters](https://web.archive.org/web/20051004000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFaith%5D+%5BFetters%5D) 
-
-##### 6 (1)
-
-1 [Conclave Equenaut](https://web.archive.org/web/20051004000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BConclave%5D+%5BEquenaut%5D) 
-
-24 Cards 
-
-##### Common (35)
-
-7 [Mountain](https://web.archive.org/web/20051004000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 7 [Plains](https://web.archive.org/web/20051004000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 1 [Boros Garrison](https://web.archive.org/web/20051004000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBoros%5D+%5BGarrison%5D) 2 [War-Torch Goblin](https://web.archive.org/web/20051004000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWar-Torch%5D+%5BGoblin%5D) 1 [Courier Hawk](https://web.archive.org/web/20051004000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCourier%5D+%5BHawk%5D) 2 [Thundersong Trumpeter](https://web.archive.org/web/20051004000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThundersong%5D+%5BTrumpeter%5D) 1 [Veteran Armorer](https://web.archive.org/web/20051004000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVeteran%5D+%5BArmorer%5D) 1 [Sabertooth Alley Cat](https://web.archive.org/web/20051004000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSabertooth%5D+%5BAlley%5D+%5BCat%5D) 1 [Nightguard Patrol](https://web.archive.org/web/20051004000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNightguard%5D+%5BPatrol%5D) 2 [Skyknight Legionnaire](https://web.archive.org/web/20051004000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkyknight%5D+%5BLegionnaire%5D) 2 [Viashino Fangtail](https://web.archive.org/web/20051004000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BViashino%5D+%5BFangtail%5D) 1 [Screeching Griffin](https://web.archive.org/web/20051004000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScreeching%5D+%5BGriffin%5D) 1 [Conclave Equenaut](https://web.archive.org/web/20051004000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BConclave%5D+%5BEquenaut%5D) 1 [Wojek Siren](https://web.archive.org/web/20051004000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWojek%5D+%5BSiren%5D) 2 [Galvanic Arc](https://web.archive.org/web/20051004000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGalvanic%5D+%5BArc%5D) 1 [Rally the Righteous](https://web.archive.org/web/20051004000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRally%5D+%5Bthe%5D+%5BRighteous%5D) 1 [Boros Fury-Shield](https://web.archive.org/web/20051004000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBoros%5D+%5BFury-Shield%5D) 1 [Faith's Fetters](https://web.archive.org/web/20051004000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFaith%5D+%5BFetters%5D) 
-
-##### Uncommon (5)
-
-1 [Sunhome, Fortress of the Legion](https://web.archive.org/web/20051004000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSunhome,%5D+%5BFortress%5D+%5Bof%5D+%5Bthe%5D+%5BLegion%5D) 1 [Boros Guildmage](https://web.archive.org/web/20051004000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBoros%5D+%5BGuildmage%5D) 1 [Flame-Kin Zealot](https://web.archive.org/web/20051004000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlame-Kin%5D+%5BZealot%5D) 1 [Indentured Oaf](https://web.archive.org/web/20051004000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIndentured%5D+%5BOaf%5D) 1 [Fiery Conclusion](https://web.archive.org/web/20051004000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFiery%5D+%5BConclusion%5D) 
-
-40 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-
-[Deal Another Hand](https://web.archive.org/web/20051004000000/http://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Plains)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Courier+Hawk)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Boros+Garrison)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Sunhome%2C+Fortress+of+the+Legion)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Indentured+Oaf)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Rally+the+Righteous)
+<section class="archive-deck" data-deck id="boros_draft_deck">
+<h2>Boros Draft Deck</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (40)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (17)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWar-Torch%5D+%5BGoblin%5D">War-Torch Goblin</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCourier%5D+%5BHawk%5D">Courier Hawk</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBoros%5D+%5BGuildmage%5D">Boros Guildmage</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThundersong%5D+%5BTrumpeter%5D">Thundersong Trumpeter</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVeteran%5D+%5BArmorer%5D">Veteran Armorer</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSabertooth%5D+%5BAlley%5D+%5BCat%5D">Sabertooth Alley Cat</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNightguard%5D+%5BPatrol%5D">Nightguard Patrol</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkyknight%5D+%5BLegionnaire%5D">Skyknight Legionnaire</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BViashino%5D+%5BFangtail%5D">Viashino Fangtail</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlame-Kin%5D+%5BZealot%5D">Flame-Kin Zealot</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIndentured%5D+%5BOaf%5D">Indentured Oaf</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScreeching%5D+%5BGriffin%5D">Screeching Griffin</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BConclave%5D+%5BEquenaut%5D">Conclave Equenaut</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (4)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWojek%5D+%5BSiren%5D">Wojek Siren</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFiery%5D+%5BConclusion%5D">Fiery Conclusion</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRally%5D+%5Bthe%5D+%5BRighteous%5D">Rally the Righteous</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBoros%5D+%5BFury-Shield%5D">Boros Fury-Shield</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (3)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGalvanic%5D+%5BArc%5D">Galvanic Arc</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFaith%5D+%5BFetters%5D">Faith's Fetters</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (16)</h4>
+<ul>
+<li data-quantity="7"><span class="archive-deck-quantity">7</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D">Mountain</a></li>
+<li data-quantity="7"><span class="archive-deck-quantity">7</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D">Plains</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSunhome,%5D+%5BFortress%5D+%5Bof%5D+%5Bthe%5D+%5BLegion%5D">Sunhome, Fortress of the Legion</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBoros%5D+%5BGarrison%5D">Boros Garrison</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 This has multiples of the better commons but when there isn't another Boros drafter near you it's not uncommon for [Skyknight Legionnaire](https://web.archive.org/web/20051004000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Skyknight+Legionnaire)s and [Viashino Fangtail](https://web.archive.org/web/20051004000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Viashino+Fangtail)s to come round as fourth and fifth picks. A lot of the cards you want in your deck simply aren't splashable by the other decks, which suits you quite well obviously.
 

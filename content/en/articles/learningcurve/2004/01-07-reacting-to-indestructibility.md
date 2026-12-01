@@ -108,105 +108,54 @@ Twenty turns after you plop this bad boy down you will win the game. Provided, o
 
 I am eager to play with indestructible cards and the uncounterable [Obliterate](https://web.archive.org/web/20040107000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Obliterate). Why if there were only some indestructible mana sources you could probably build a pretty nasty deck around [Obliterate](https://web.archive.org/web/20040107000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Obliterate) with Darksteel Reactor as your win condition. My first pass at a Darksteel Reactor for Standard featured as much creature removal as I could pack into it. I would probably incorporate some indestructible creatures into it and any indestructible mana sources I could get my hands on.
 
-#### Red-White Deck Wins…Eventually
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (4)
-
-4 [Eternal Dragon](https://web.archive.org/web/20040107000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEternal%5D+%5BDragon%5D) 
-
-##### Sorcery (20)
-
-4 [Hammer of Bogardan](https://web.archive.org/web/20040107000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHammer%5D+%5Bof%5D+%5BBogardan%5D) 4 [Volcanic Hammer](https://web.archive.org/web/20040107000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVolcanic%5D+%5BHammer%5D) 2 [Obliterate](https://web.archive.org/web/20040107000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BObliterate%5D) 2 [Slice and Dice](https://web.archive.org/web/20040107000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSlice%5D+%5Band%5D+%5BDice%5D) 4 [Wrath of God](https://web.archive.org/web/20040107000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWrath%5D+%5Bof%5D+%5BGod%5D) 4 [Akroma's Vengeance](https://web.archive.org/web/20040107000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAkroma%5D+%5BVengeance%5D) 
-
-##### Instant (4)
-
-4 [Starstorm](https://web.archive.org/web/20040107000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStarstorm%5D) 
-
-##### Artifact (8)
-
-4 [Darksteel Reactor](https://web.archive.org/web/20040107000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDarksteel%5D+%5BReactor%5D) 4 [Talisman of Indulgence](https://web.archive.org/web/20040107000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTalisman%5D+%5Bof%5D+%5BIndulgence%5D) 
-
-##### Land (24)
-
-4 [Temple of the False God](https://web.archive.org/web/20040107000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTemple%5D+%5Bof%5D+%5Bthe%5D+%5BFalse%5D+%5BGod%5D) 8 [Plains](https://web.archive.org/web/20040107000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 12 [Mountain](https://web.archive.org/web/20040107000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 
-
-60 Cards 
-
-##### White (12)
-
-4 [Eternal Dragon](https://web.archive.org/web/20040107000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEternal%5D+%5BDragon%5D) 4 [Wrath of God](https://web.archive.org/web/20040107000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWrath%5D+%5Bof%5D+%5BGod%5D) 4 [Akroma's Vengeance](https://web.archive.org/web/20040107000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAkroma%5D+%5BVengeance%5D) 
-
-##### Red (16)
-
-4 [Hammer of Bogardan](https://web.archive.org/web/20040107000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHammer%5D+%5Bof%5D+%5BBogardan%5D) 4 [Volcanic Hammer](https://web.archive.org/web/20040107000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVolcanic%5D+%5BHammer%5D) 4 [Starstorm](https://web.archive.org/web/20040107000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStarstorm%5D) 2 [Obliterate](https://web.archive.org/web/20040107000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BObliterate%5D) 2 [Slice and Dice](https://web.archive.org/web/20040107000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSlice%5D+%5Band%5D+%5BDice%5D) 
-
-##### Colorless (32)
-
-4 [Temple of the False God](https://web.archive.org/web/20040107000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTemple%5D+%5Bof%5D+%5Bthe%5D+%5BFalse%5D+%5BGod%5D) 8 [Plains](https://web.archive.org/web/20040107000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 12 [Mountain](https://web.archive.org/web/20040107000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 4 [Darksteel Reactor](https://web.archive.org/web/20040107000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDarksteel%5D+%5BReactor%5D) 4 [Talisman of Indulgence](https://web.archive.org/web/20040107000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTalisman%5D+%5Bof%5D+%5BIndulgence%5D) 
-
-60 Cards 
-
-##### 2 (12)
-
-4 [Volcanic Hammer](https://web.archive.org/web/20040107000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVolcanic%5D+%5BHammer%5D) 4 [Starstorm](https://web.archive.org/web/20040107000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStarstorm%5D) 4 [Talisman of Indulgence](https://web.archive.org/web/20040107000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTalisman%5D+%5Bof%5D+%5BIndulgence%5D) 
-
-##### 3 (4)
-
-4 [Hammer of Bogardan](https://web.archive.org/web/20040107000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHammer%5D+%5Bof%5D+%5BBogardan%5D) 
-
-##### 4 (8)
-
-4 [Darksteel Reactor](https://web.archive.org/web/20040107000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDarksteel%5D+%5BReactor%5D) 4 [Wrath of God](https://web.archive.org/web/20040107000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWrath%5D+%5Bof%5D+%5BGod%5D) 
-
-##### 6 (6)
-
-2 [Slice and Dice](https://web.archive.org/web/20040107000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSlice%5D+%5Band%5D+%5BDice%5D) 4 [Akroma's Vengeance](https://web.archive.org/web/20040107000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAkroma%5D+%5BVengeance%5D) 
-
-##### 7 (4)
-
-4 [Eternal Dragon](https://web.archive.org/web/20040107000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEternal%5D+%5BDragon%5D) 
-
-##### 8 (2)
-
-2 [Obliterate](https://web.archive.org/web/20040107000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BObliterate%5D) 
-
-36 Cards 
-
-##### Common (24)
-
-8 [Plains](https://web.archive.org/web/20040107000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 12 [Mountain](https://web.archive.org/web/20040107000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 4 [Volcanic Hammer](https://web.archive.org/web/20040107000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVolcanic%5D+%5BHammer%5D) 
-
-##### Uncommon (10)
-
-4 [Temple of the False God](https://web.archive.org/web/20040107000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTemple%5D+%5Bof%5D+%5Bthe%5D+%5BFalse%5D+%5BGod%5D) 2 [Slice and Dice](https://web.archive.org/web/20040107000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSlice%5D+%5Band%5D+%5BDice%5D) 4 [Talisman of Indulgence](https://web.archive.org/web/20040107000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTalisman%5D+%5Bof%5D+%5BIndulgence%5D) 
-
-##### Rare (26)
-
-4 [Eternal Dragon](https://web.archive.org/web/20040107000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEternal%5D+%5BDragon%5D) 4 [Darksteel Reactor](https://web.archive.org/web/20040107000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDarksteel%5D+%5BReactor%5D) 4 [Hammer of Bogardan](https://web.archive.org/web/20040107000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHammer%5D+%5Bof%5D+%5BBogardan%5D) 4 [Starstorm](https://web.archive.org/web/20040107000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStarstorm%5D) 2 [Obliterate](https://web.archive.org/web/20040107000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BObliterate%5D) 4 [Wrath of God](https://web.archive.org/web/20040107000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWrath%5D+%5Bof%5D+%5BGod%5D) 4 [Akroma's Vengeance](https://web.archive.org/web/20040107000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAkroma%5D+%5BVengeance%5D) 
-
-60 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Temple+of+the+False+God)
-
-[Deal Another Hand](https://web.archive.org/web/20040107000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Temple+of+the+False+God)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Volcanic+Hammer)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Plains)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Temple+of+the+False+God)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Hammer+of+Bogardan)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Talisman+of+Indulgence)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Plains)
-
-a:13:{i:0;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:23:"Temple of the False God";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";}i:1;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Plains";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"8";}i:2;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Mountain";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"12";}i:3;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Eternal Dragon";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:4;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Darksteel Reactor";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"4";}i:5;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Hammer of Bogardan";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";}i:6;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Volcanic Hammer";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";}i:7;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Starstorm";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";}i:8;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Obliterate";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"2";}i:9;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Slice and Dice";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"2";}i:10;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Wrath of God";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";}i:11;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Akroma's Vengeance";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";}i:12;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:22:"Talisman of Indulgence";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"4";}} 
+<section class="archive-deck" data-deck id="red-white_deck_winseventually">
+<h2>Red-White Deck Wins…Eventually</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEternal%5D+%5BDragon%5D">Eternal Dragon</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (20)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHammer%5D+%5Bof%5D+%5BBogardan%5D">Hammer of Bogardan</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVolcanic%5D+%5BHammer%5D">Volcanic Hammer</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BObliterate%5D">Obliterate</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSlice%5D+%5Band%5D+%5BDice%5D">Slice and Dice</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWrath%5D+%5Bof%5D+%5BGod%5D">Wrath of God</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAkroma%5D+%5BVengeance%5D">Akroma's Vengeance</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStarstorm%5D">Starstorm</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (8)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDarksteel%5D+%5BReactor%5D">Darksteel Reactor</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTalisman%5D+%5Bof%5D+%5BIndulgence%5D">Talisman of Indulgence</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (24)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTemple%5D+%5Bof%5D+%5Bthe%5D+%5BFalse%5D+%5BGod%5D">Temple of the False God</a></li>
+<li data-quantity="8"><span class="archive-deck-quantity">8</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D">Plains</a></li>
+<li data-quantity="12"><span class="archive-deck-quantity">12</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D">Mountain</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 ![Razor Barrier](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Razor+Barrier)
 
@@ -216,97 +165,56 @@ The [Temple of the False God](https://web.archive.org/web/20040107000000/https:/
 
 Of course you could run a more combo based version of the deck with [Power Conduit](https://web.archive.org/web/20040107000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Power+Conduit) and [Quicksilver Fountain](https://web.archive.org/web/20040107000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Quicksilver+Fountain). The idea would be to deny your opponent access to any mana other than blue and keep shunting counters from your lands to your Darksteel Reactor to win more quickly. You could even put out another Reactor alongside a Conduit and double up the counters from one Reactor to the other. [Fabricate](https://web.archive.org/web/20040107000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fabricate) could search out combo pieces and you could slow down the early game with countermagic.
 
-#### Darksteel Reactor Combo Deck
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Sorcery (7)
-
-3 [Fabricate](https://web.archive.org/web/20040107000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFabricate%5D) 4 [Volcanic Hammer](https://web.archive.org/web/20040107000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVolcanic%5D+%5BHammer%5D) 
-
-##### Instant (15)
-
-4 [Thirst for Knowledge](https://web.archive.org/web/20040107000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThirst%5D+%5Bfor%5D+%5BKnowledge%5D) 4 [Starstorm](https://web.archive.org/web/20040107000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStarstorm%5D) 4 [Mana Leak](https://web.archive.org/web/20040107000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMana%5D+%5BLeak%5D) 3 [Complicate](https://web.archive.org/web/20040107000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BComplicate%5D) 
-
-##### Artifact (12)
-
-4 [Darksteel Reactor](https://web.archive.org/web/20040107000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDarksteel%5D+%5BReactor%5D) 4 [Power Conduit](https://web.archive.org/web/20040107000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPower%5D+%5BConduit%5D) 4 [Quicksilver Fountain](https://web.archive.org/web/20040107000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BQuicksilver%5D+%5BFountain%5D) 
-
-##### Enchantment (2)
-
-2 [Decree of Silence](https://web.archive.org/web/20040107000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDecree%5D+%5Bof%5D+%5BSilence%5D) 
-
-##### Land (24)
-
-4 [Great Furnace](https://web.archive.org/web/20040107000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGreat%5D+%5BFurnace%5D) 4 [Seat of the Synod](https://web.archive.org/web/20040107000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeat%5D+%5Bof%5D+%5Bthe%5D+%5BSynod%5D) 4 [Glimmervoid](https://web.archive.org/web/20040107000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGlimmervoid%5D) 7 [Island](https://web.archive.org/web/20040107000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 5 [Mountain](https://web.archive.org/web/20040107000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 
-
-60 Cards 
-
-##### Blue (16)
-
-3 [Fabricate](https://web.archive.org/web/20040107000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFabricate%5D) 4 [Thirst for Knowledge](https://web.archive.org/web/20040107000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThirst%5D+%5Bfor%5D+%5BKnowledge%5D) 4 [Mana Leak](https://web.archive.org/web/20040107000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMana%5D+%5BLeak%5D) 3 [Complicate](https://web.archive.org/web/20040107000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BComplicate%5D) 2 [Decree of Silence](https://web.archive.org/web/20040107000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDecree%5D+%5Bof%5D+%5BSilence%5D) 
-
-##### Red (8)
-
-4 [Starstorm](https://web.archive.org/web/20040107000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStarstorm%5D) 4 [Volcanic Hammer](https://web.archive.org/web/20040107000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVolcanic%5D+%5BHammer%5D) 
-
-##### Colorless (36)
-
-4 [Great Furnace](https://web.archive.org/web/20040107000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGreat%5D+%5BFurnace%5D) 4 [Seat of the Synod](https://web.archive.org/web/20040107000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeat%5D+%5Bof%5D+%5Bthe%5D+%5BSynod%5D) 4 [Glimmervoid](https://web.archive.org/web/20040107000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGlimmervoid%5D) 7 [Island](https://web.archive.org/web/20040107000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 5 [Mountain](https://web.archive.org/web/20040107000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 4 [Darksteel Reactor](https://web.archive.org/web/20040107000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDarksteel%5D+%5BReactor%5D) 4 [Power Conduit](https://web.archive.org/web/20040107000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPower%5D+%5BConduit%5D) 4 [Quicksilver Fountain](https://web.archive.org/web/20040107000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BQuicksilver%5D+%5BFountain%5D) 
-
-60 Cards 
-
-##### 2 (16)
-
-4 [Power Conduit](https://web.archive.org/web/20040107000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPower%5D+%5BConduit%5D) 4 [Starstorm](https://web.archive.org/web/20040107000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStarstorm%5D) 4 [Mana Leak](https://web.archive.org/web/20040107000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMana%5D+%5BLeak%5D) 4 [Volcanic Hammer](https://web.archive.org/web/20040107000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVolcanic%5D+%5BHammer%5D) 
-
-##### 3 (14)
-
-4 [Quicksilver Fountain](https://web.archive.org/web/20040107000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BQuicksilver%5D+%5BFountain%5D) 3 [Fabricate](https://web.archive.org/web/20040107000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFabricate%5D) 4 [Thirst for Knowledge](https://web.archive.org/web/20040107000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThirst%5D+%5Bfor%5D+%5BKnowledge%5D) 3 [Complicate](https://web.archive.org/web/20040107000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BComplicate%5D) 
-
-##### 4 (4)
-
-4 [Darksteel Reactor](https://web.archive.org/web/20040107000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDarksteel%5D+%5BReactor%5D) 
-
-##### 8 (2)
-
-2 [Decree of Silence](https://web.archive.org/web/20040107000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDecree%5D+%5Bof%5D+%5BSilence%5D) 
-
-36 Cards 
-
-##### Common (28)
-
-4 [Great Furnace](https://web.archive.org/web/20040107000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGreat%5D+%5BFurnace%5D) 4 [Seat of the Synod](https://web.archive.org/web/20040107000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeat%5D+%5Bof%5D+%5Bthe%5D+%5BSynod%5D) 7 [Island](https://web.archive.org/web/20040107000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 5 [Mountain](https://web.archive.org/web/20040107000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 4 [Mana Leak](https://web.archive.org/web/20040107000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMana%5D+%5BLeak%5D) 4 [Volcanic Hammer](https://web.archive.org/web/20040107000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVolcanic%5D+%5BHammer%5D) 
-
-##### Uncommon (14)
-
-4 [Power Conduit](https://web.archive.org/web/20040107000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPower%5D+%5BConduit%5D) 3 [Fabricate](https://web.archive.org/web/20040107000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFabricate%5D) 4 [Thirst for Knowledge](https://web.archive.org/web/20040107000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThirst%5D+%5Bfor%5D+%5BKnowledge%5D) 3 [Complicate](https://web.archive.org/web/20040107000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BComplicate%5D) 
-
-##### Rare (18)
-
-4 [Glimmervoid](https://web.archive.org/web/20040107000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGlimmervoid%5D) 4 [Darksteel Reactor](https://web.archive.org/web/20040107000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDarksteel%5D+%5BReactor%5D) 4 [Quicksilver Fountain](https://web.archive.org/web/20040107000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BQuicksilver%5D+%5BFountain%5D) 4 [Starstorm](https://web.archive.org/web/20040107000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStarstorm%5D) 2 [Decree of Silence](https://web.archive.org/web/20040107000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDecree%5D+%5Bof%5D+%5BSilence%5D) 
-
-60 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Great+Furnace)
-
-[Deal Another Hand](https://web.archive.org/web/20040107000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Thirst+for+Knowledge)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Seat+of+the+Synod)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mana+Leak)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mana+Leak)
-
-a:15:{i:0;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Great Furnace";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";}i:1;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Seat of the Synod";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";}i:2;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Glimmervoid";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";}i:3;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Island";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"7";}i:4;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Mountain";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"5";}i:5;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Darksteel Reactor";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"4";}i:6;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Power Conduit";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"4";}i:7;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Quicksilver Fountain";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"4";}i:8;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Fabricate";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"3";}i:9;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Thirst for Knowledge";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";}i:10;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Starstorm";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";}i:11;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Mana Leak";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";}i:12;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Complicate";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"3";}i:13;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Volcanic Hammer";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";}i:14;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Decree of Silence";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"2";}} 
+<section class="archive-deck" data-deck id="darksteel_reactor_combo_deck">
+<h2>Darksteel Reactor Combo Deck</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Sorcery (7)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFabricate%5D">Fabricate</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVolcanic%5D+%5BHammer%5D">Volcanic Hammer</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (15)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThirst%5D+%5Bfor%5D+%5BKnowledge%5D">Thirst for Knowledge</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStarstorm%5D">Starstorm</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMana%5D+%5BLeak%5D">Mana Leak</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BComplicate%5D">Complicate</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (12)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDarksteel%5D+%5BReactor%5D">Darksteel Reactor</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPower%5D+%5BConduit%5D">Power Conduit</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BQuicksilver%5D+%5BFountain%5D">Quicksilver Fountain</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (2)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDecree%5D+%5Bof%5D+%5BSilence%5D">Decree of Silence</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (24)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGreat%5D+%5BFurnace%5D">Great Furnace</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeat%5D+%5Bof%5D+%5Bthe%5D+%5BSynod%5D">Seat of the Synod</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGlimmervoid%5D">Glimmervoid</a></li>
+<li data-quantity="7"><span class="archive-deck-quantity">7</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D">Island</a></li>
+<li data-quantity="5"><span class="archive-deck-quantity">5</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D">Mountain</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 ![](https://i.ormos.uk/a1/c0/a1c06026aadc127e0e7abd7e14dac23ea2822b0959d2052ab40fae4e688ab616.jpg)
 

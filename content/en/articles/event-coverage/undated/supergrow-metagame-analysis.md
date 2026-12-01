@@ -293,7 +293,51 @@ The big difference between Ben and Warren's modifications is that Ben approached
 
 It didn't take many games before I was set on playing Ben's new deck in Grand Prix-Houston. It tore through combo decks with the same ease of the original, and had a tremendous amount more game in Miracle Grow's problem matchups. Swords to Plowshares made nightmares like River Boa and Spectral Lynx into mere annoyances, and Mystic Enforcer flew over those same regenerators as well as Zombie Infestation tokens for the kill - as well as providing a body far, far out of burn range for opposing Sligh decks. The Miracle Grow "mirror" was drastically improved as well, with spot removal and dragons filling spots once held by creature enchantments and 2/2 fliers. Who wouldn't want to play a deck that is just like the best deck in the field, except better?
 
-<table>&#10;<tbody><tr>&#10;<td colspan="3">&#10;<p><b>Brian Kibler</b><br>Grand Prix-Houston</p>&#10;</td>&#10;</tr>&#10;<tr>&#10;<td colspan="2">&#10;<div><b>Main &#10;                Deck</b></div>&#10;</td>&#10;<td>&#10;<div><b>Sideboard</b></div>&#10;</td>&#10;</tr>&#10;<tr>&#10;<td>&#10;<pre>4 Flood Plain&#10;4 Tropical Island&#10;4 Tundra&#10;1 Savannah&#10;1 Island&#10;	&#10;4 Quirion Dryad&#10;4 Werebear&#10;4 Merfolk Looter&#10;3 Mystic Enforcer&#10;	</pre>&#10;</td>&#10;<td>&#10;<pre>4 Force of Will&#10;3 Daze&#10;3 Winter Orb&#10;3 Swords to Plowshares&#10;4 Sleight of Hand&#10;4 Brainstorm&#10;4 Land Grant&#10;2 Foil	&#10;	</pre>&#10;</td>&#10;<td>&#10;<pre>4 Legacy's Allure&#10;3 Submerge&#10;1 Swords to Plowshares&#10;2 Wax/Wane&#10;1 Winter Orb&#10;4 Meddling Mage&#10;	</pre>&#10;</td>&#10;</tr>&#10;</tbody></table>
+<section class="archive-deck" data-deck>
+<h2>Brian Kibler</h2>
+<p class="archive-deck-subtitle">Grand Prix-Houston</p>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (56)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Flood+Plain">Flood Plain</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Tropical+Island">Tropical Island</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Tundra">Tundra</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Savannah">Savannah</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Island">Island</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Quirion+Dryad">Quirion Dryad</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Werebear">Werebear</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Merfolk+Looter">Merfolk Looter</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Mystic+Enforcer">Mystic Enforcer</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Force+of+Will">Force of Will</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Daze">Daze</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Winter+Orb">Winter Orb</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Swords+to+Plowshares">Swords to Plowshares</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Sleight+of+Hand">Sleight of Hand</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Brainstorm">Brainstorm</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Land+Grant">Land Grant</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Foil">Foil</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (15)</h3>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Legacy%27s+Allure">Legacy's Allure</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Submerge">Submerge</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Swords+to+Plowshares">Swords to Plowshares</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Wax%2FWane">Wax/Wane</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Winter+Orb">Winter Orb</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Meddling+Mage">Meddling Mage</a></li>
+</ul>
+</div>
+</div>
+</div>
+</section>
 
 This deck is remarkably powerful. It consists almost entirely of cards that are undercosted for their effects, and has access to the most powerful of these across three colors. Never throughout the entire weekend of Grand Prix-Houston did I sit down across from an opponent playing a deck I felt I could not beat, nor did a situation arise for which the deck could not provide some sort of answer. For instance, in game one of the semifinals against William "Baby Huey" Jensen's Oath deck, Huey resolved an Oath of Druids on turn two. It never left play. I still won.
 

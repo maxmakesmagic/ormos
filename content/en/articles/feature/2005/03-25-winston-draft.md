@@ -146,109 +146,61 @@ The draft progresses, and I eventually take pile one once it hits eight cards ([
 
 Here's my deck:
 
-#### Winston Draft Deck
-
-##### 
-
-![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png)![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (17)
-
-1 [Body of Jukai](https://web.archive.org/web/20050325000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBody%5D+%5Bof%5D+%5BJukai%5D) 1 [Child of Thorns](https://web.archive.org/web/20050325000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChild%5D+%5Bof%5D+%5BThorns%5D) 1 [Earthshaker](https://web.archive.org/web/20050325000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEarthshaker%5D) 1 [Ember-Fist Zubera](https://web.archive.org/web/20050325000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEmber-Fist%5D+%5BZubera%5D) 1 [Feral Deceiver](https://web.archive.org/web/20050325000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFeral%5D+%5BDeceiver%5D) 1 [Frostling](https://web.archive.org/web/20050325000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFrostling%5D) 1 [Hana Kami](https://web.archive.org/web/20050325000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHana%5D+%5BKami%5D) 1 [Hearth Kami](https://web.archive.org/web/20050325000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHearth%5D+%5BKami%5D) 1 [Ink-Eyes, Servant of Oni](https://web.archive.org/web/20050325000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInk-Eyes,%5D+%5BServant%5D+%5Bof%5D+%5BOni%5D) 1 [Matsu-Tribe Sniper](https://web.archive.org/web/20050325000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMatsu-Tribe%5D+%5BSniper%5D) 1 [Nezumi Graverobber](https://web.archive.org/web/20050325000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNezumi%5D+%5BGraverobber%5D) 2 [Okiba-Gang Shinobi](https://web.archive.org/web/20050325000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOkiba-Gang%5D+%5BShinobi%5D) 1 [Ronin Houndmaster](https://web.archive.org/web/20050325000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRonin%5D+%5BHoundmaster%5D) 1 [Sakura-Tribe Elder](https://web.archive.org/web/20050325000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSakura-Tribe%5D+%5BElder%5D) 1 [Scaled Hulk](https://web.archive.org/web/20050325000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScaled%5D+%5BHulk%5D) 1 [Shinka Gatekeeper](https://web.archive.org/web/20050325000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShinka%5D+%5BGatekeeper%5D)
-
-##### Instant (5)
-
-1 [Call for Blood](https://web.archive.org/web/20050325000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCall%5D+%5Bfor%5D+%5BBlood%5D) 1 [Devouring Rage](https://web.archive.org/web/20050325000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDevouring%5D+%5BRage%5D) 1 [First Volley](https://web.archive.org/web/20050325000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFirst%5D+%5BVolley%5D) 1 [Rend Flesh](https://web.archive.org/web/20050325000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRend%5D+%5BFlesh%5D) 1 [Roar of Jukai](https://web.archive.org/web/20050325000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRoar%5D+%5Bof%5D+%5BJukai%5D)
-
-##### Artifact (1)
-
-1 [Journeyer's Kite](https://web.archive.org/web/20050325000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJourneyer%5D+%5BKite%5D)
-
-##### Land (18)
-
-7 [Forest](https://web.archive.org/web/20050325000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 6 [Mountain](https://web.archive.org/web/20050325000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 5 [Swamp](https://web.archive.org/web/20050325000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D)
-
-41 Cards
-
-##### Black (6)
-
-1 [Ink-Eyes, Servant of Oni](https://web.archive.org/web/20050325000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInk-Eyes,%5D+%5BServant%5D+%5Bof%5D+%5BOni%5D) 1 [Nezumi Graverobber](https://web.archive.org/web/20050325000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNezumi%5D+%5BGraverobber%5D) 2 [Okiba-Gang Shinobi](https://web.archive.org/web/20050325000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOkiba-Gang%5D+%5BShinobi%5D) 1 [Call for Blood](https://web.archive.org/web/20050325000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCall%5D+%5Bfor%5D+%5BBlood%5D) 1 [Rend Flesh](https://web.archive.org/web/20050325000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRend%5D+%5BFlesh%5D)
-
-##### Red (8)
-
-1 [Earthshaker](https://web.archive.org/web/20050325000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEarthshaker%5D) 1 [Ember-Fist Zubera](https://web.archive.org/web/20050325000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEmber-Fist%5D+%5BZubera%5D) 1 [Frostling](https://web.archive.org/web/20050325000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFrostling%5D) 1 [Hearth Kami](https://web.archive.org/web/20050325000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHearth%5D+%5BKami%5D) 1 [Ronin Houndmaster](https://web.archive.org/web/20050325000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRonin%5D+%5BHoundmaster%5D) 1 [Shinka Gatekeeper](https://web.archive.org/web/20050325000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShinka%5D+%5BGatekeeper%5D) 1 [Devouring Rage](https://web.archive.org/web/20050325000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDevouring%5D+%5BRage%5D) 1 [First Volley](https://web.archive.org/web/20050325000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFirst%5D+%5BVolley%5D)
-
-##### Green (8)
-
-1 [Body of Jukai](https://web.archive.org/web/20050325000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBody%5D+%5Bof%5D+%5BJukai%5D) 1 [Child of Thorns](https://web.archive.org/web/20050325000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChild%5D+%5Bof%5D+%5BThorns%5D) 1 [Feral Deceiver](https://web.archive.org/web/20050325000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFeral%5D+%5BDeceiver%5D) 1 [Hana Kami](https://web.archive.org/web/20050325000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHana%5D+%5BKami%5D) 1 [Matsu-Tribe Sniper](https://web.archive.org/web/20050325000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMatsu-Tribe%5D+%5BSniper%5D) 1 [Sakura-Tribe Elder](https://web.archive.org/web/20050325000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSakura-Tribe%5D+%5BElder%5D) 1 [Scaled Hulk](https://web.archive.org/web/20050325000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScaled%5D+%5BHulk%5D) 1 [Roar of Jukai](https://web.archive.org/web/20050325000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRoar%5D+%5Bof%5D+%5BJukai%5D)
-
-##### Colorless (19)
-
-7 [Forest](https://web.archive.org/web/20050325000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 6 [Mountain](https://web.archive.org/web/20050325000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 5 [Swamp](https://web.archive.org/web/20050325000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 1 [Journeyer's Kite](https://web.archive.org/web/20050325000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJourneyer%5D+%5BKite%5D)
-
-41 Cards
-
-##### 1 (3)
-
-1 [Child of Thorns](https://web.archive.org/web/20050325000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChild%5D+%5Bof%5D+%5BThorns%5D) 1 [Frostling](https://web.archive.org/web/20050325000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFrostling%5D) 1 [Hana Kami](https://web.archive.org/web/20050325000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHana%5D+%5BKami%5D)
-
-##### 2 (7)
-
-1 [Ember-Fist Zubera](https://web.archive.org/web/20050325000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEmber-Fist%5D+%5BZubera%5D) 1 [Hearth Kami](https://web.archive.org/web/20050325000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHearth%5D+%5BKami%5D) 1 [Matsu-Tribe Sniper](https://web.archive.org/web/20050325000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMatsu-Tribe%5D+%5BSniper%5D) 1 [Nezumi Graverobber](https://web.archive.org/web/20050325000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNezumi%5D+%5BGraverobber%5D) 1 [Sakura-Tribe Elder](https://web.archive.org/web/20050325000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSakura-Tribe%5D+%5BElder%5D) 1 [First Volley](https://web.archive.org/web/20050325000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFirst%5D+%5BVolley%5D) 1 [Journeyer's Kite](https://web.archive.org/web/20050325000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJourneyer%5D+%5BKite%5D)
-
-##### 3 (4)
-
-1 [Ronin Houndmaster](https://web.archive.org/web/20050325000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRonin%5D+%5BHoundmaster%5D) 1 [Shinka Gatekeeper](https://web.archive.org/web/20050325000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShinka%5D+%5BGatekeeper%5D) 1 [Rend Flesh](https://web.archive.org/web/20050325000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRend%5D+%5BFlesh%5D) 1 [Roar of Jukai](https://web.archive.org/web/20050325000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRoar%5D+%5Bof%5D+%5BJukai%5D)
-
-##### 4 (1)
-
-1 [Feral Deceiver](https://web.archive.org/web/20050325000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFeral%5D+%5BDeceiver%5D)
-
-##### 5 (4)
-
-2 [Okiba-Gang Shinobi](https://web.archive.org/web/20050325000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOkiba-Gang%5D+%5BShinobi%5D) 1 [Call for Blood](https://web.archive.org/web/20050325000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCall%5D+%5Bfor%5D+%5BBlood%5D) 1 [Devouring Rage](https://web.archive.org/web/20050325000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDevouring%5D+%5BRage%5D)
-
-##### 6 (3)
-
-1 [Earthshaker](https://web.archive.org/web/20050325000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEarthshaker%5D) 1 [Ink-Eyes, Servant of Oni](https://web.archive.org/web/20050325000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInk-Eyes,%5D+%5BServant%5D+%5Bof%5D+%5BOni%5D) 1 [Scaled Hulk](https://web.archive.org/web/20050325000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScaled%5D+%5BHulk%5D)
-
-##### 9 (1)
-
-1 [Body of Jukai](https://web.archive.org/web/20050325000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBody%5D+%5Bof%5D+%5BJukai%5D)
-
-23 Cards
-
-##### Common (36)
-
-7 [Forest](https://web.archive.org/web/20050325000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 6 [Mountain](https://web.archive.org/web/20050325000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 5 [Swamp](https://web.archive.org/web/20050325000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 1 [Child of Thorns](https://web.archive.org/web/20050325000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChild%5D+%5Bof%5D+%5BThorns%5D) 1 [Ember-Fist Zubera](https://web.archive.org/web/20050325000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEmber-Fist%5D+%5BZubera%5D) 1 [Feral Deceiver](https://web.archive.org/web/20050325000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFeral%5D+%5BDeceiver%5D) 1 [Frostling](https://web.archive.org/web/20050325000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFrostling%5D) 1 [Hana Kami](https://web.archive.org/web/20050325000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHana%5D+%5BKami%5D) 1 [Hearth Kami](https://web.archive.org/web/20050325000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHearth%5D+%5BKami%5D) 1 [Matsu-Tribe Sniper](https://web.archive.org/web/20050325000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMatsu-Tribe%5D+%5BSniper%5D) 2 [Okiba-Gang Shinobi](https://web.archive.org/web/20050325000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOkiba-Gang%5D+%5BShinobi%5D) 1 [Ronin Houndmaster](https://web.archive.org/web/20050325000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRonin%5D+%5BHoundmaster%5D) 1 [Sakura-Tribe Elder](https://web.archive.org/web/20050325000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSakura-Tribe%5D+%5BElder%5D) 1 [Scaled Hulk](https://web.archive.org/web/20050325000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScaled%5D+%5BHulk%5D) 1 [Shinka Gatekeeper](https://web.archive.org/web/20050325000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShinka%5D+%5BGatekeeper%5D) 1 [Call for Blood](https://web.archive.org/web/20050325000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCall%5D+%5Bfor%5D+%5BBlood%5D) 1 [Devouring Rage](https://web.archive.org/web/20050325000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDevouring%5D+%5BRage%5D) 1 [First Volley](https://web.archive.org/web/20050325000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFirst%5D+%5BVolley%5D) 1 [Rend Flesh](https://web.archive.org/web/20050325000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRend%5D+%5BFlesh%5D) 1 [Roar of Jukai](https://web.archive.org/web/20050325000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRoar%5D+%5Bof%5D+%5BJukai%5D)
-
-##### Uncommon (3)
-
-1 [Body of Jukai](https://web.archive.org/web/20050325000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBody%5D+%5Bof%5D+%5BJukai%5D) 1 [Earthshaker](https://web.archive.org/web/20050325000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEarthshaker%5D) 1 [Nezumi Graverobber](https://web.archive.org/web/20050325000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNezumi%5D+%5BGraverobber%5D)
-
-##### Rare (2)
-
-1 [Ink-Eyes, Servant of Oni](https://web.archive.org/web/20050325000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInk-Eyes,%5D+%5BServant%5D+%5Bof%5D+%5BOni%5D) 1 [Journeyer's Kite](https://web.archive.org/web/20050325000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJourneyer%5D+%5BKite%5D)
-
-41 Cards
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-
-[Deal Another Hand](https://web.archive.org/web/20050325000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Sakura-Tribe+Elder)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Ronin+Houndmaster)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=First+Volley)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Nezumi+Graverobber)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Shinka+Gatekeeper)
-
-a:25:{i:0;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Forest";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"7";}i:1;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Mountain";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"6";}i:2;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:5:"Swamp";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"5";}i:3;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Body of Jukai";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:4;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Child of Thorns";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:5;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Earthshaker";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:6;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Ember-Fist Zubera";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:7;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Feral Deceiver";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:8;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Frostling";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:9;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Hana Kami";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:10;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Hearth Kami";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:11;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:24:"Ink-Eyes, Servant of Oni";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:12;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Matsu-Tribe Sniper";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:13;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Nezumi Graverobber";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:14;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Okiba-Gang Shinobi";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";}i:15;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Ronin Houndmaster";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:16;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Sakura-Tribe Elder";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:17;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Scaled Hulk";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:18;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Shinka Gatekeeper";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:19;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Call for Blood";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";}i:20;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Devouring Rage";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";}i:21;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"First Volley";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";}i:22;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Journeyer's Kite";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"1";}i:23;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Rend Flesh";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";}i:24;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Roar of Jukai";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";}}
+<section class="archive-deck" data-deck id="winston_draft_deck">
+<h2>Winston Draft Deck</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (41)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (17)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBody%5D+%5Bof%5D+%5BJukai%5D">Body of Jukai</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChild%5D+%5Bof%5D+%5BThorns%5D">Child of Thorns</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEarthshaker%5D">Earthshaker</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEmber-Fist%5D+%5BZubera%5D">Ember-Fist Zubera</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFeral%5D+%5BDeceiver%5D">Feral Deceiver</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFrostling%5D">Frostling</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHana%5D+%5BKami%5D">Hana Kami</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHearth%5D+%5BKami%5D">Hearth Kami</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInk-Eyes,%5D+%5BServant%5D+%5Bof%5D+%5BOni%5D">Ink-Eyes, Servant of Oni</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMatsu-Tribe%5D+%5BSniper%5D">Matsu-Tribe Sniper</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNezumi%5D+%5BGraverobber%5D">Nezumi Graverobber</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOkiba-Gang%5D+%5BShinobi%5D">Okiba-Gang Shinobi</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRonin%5D+%5BHoundmaster%5D">Ronin Houndmaster</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSakura-Tribe%5D+%5BElder%5D">Sakura-Tribe Elder</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScaled%5D+%5BHulk%5D">Scaled Hulk</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShinka%5D+%5BGatekeeper%5D">Shinka Gatekeeper</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (5)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCall%5D+%5Bfor%5D+%5BBlood%5D">Call for Blood</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDevouring%5D+%5BRage%5D">Devouring Rage</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFirst%5D+%5BVolley%5D">First Volley</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRend%5D+%5BFlesh%5D">Rend Flesh</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRoar%5D+%5Bof%5D+%5BJukai%5D">Roar of Jukai</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (1)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJourneyer%5D+%5BKite%5D">Journeyer's Kite</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (18)</h4>
+<ul>
+<li data-quantity="7"><span class="archive-deck-quantity">7</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D">Forest</a></li>
+<li data-quantity="6"><span class="archive-deck-quantity">6</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D">Mountain</a></li>
+<li data-quantity="5"><span class="archive-deck-quantity">5</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D">Swamp</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 There's not a lot of synergy there with the [Earthshaker](https://web.archive.org/web/20050325000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Earthshaker), and the removal is pretty scant. But that's what I have to work with, and with a shallow card pool I can't really expect more. Now to play…
 

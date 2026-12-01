@@ -218,101 +218,63 @@ Pustilnik 先生曰く、 「デッキは 40 枚なわけですから、必然�
 
 とも。
 
-#### Michael Pustilnik
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (11)
-
-2 [Shivan Zombie](https://web.archive.org/web/20220126001346/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShivan%5D+%5BZombie%5D) 1 [Vicious Kavu](https://web.archive.org/web/20220126001346/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVicious%5D+%5BKavu%5D) 1 [Sky Weaver](https://web.archive.org/web/20220126001346/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSky%5D+%5BWeaver%5D) 1 [Ravenous Rats](https://web.archive.org/web/20220126001346/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRavenous%5D+%5BRats%5D) 1 [Plague Spitter](https://web.archive.org/web/20220126001346/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlague%5D+%5BSpitter%5D) 1 [Lava Zombie](https://web.archive.org/web/20220126001346/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLava%5D+%5BZombie%5D) 1 [Stormscape Battlemage](https://web.archive.org/web/20220126001346/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStormscape%5D+%5BBattlemage%5D) 1 [Hunting Drake](https://web.archive.org/web/20220126001346/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHunting%5D+%5BDrake%5D) 1 [Arctic Merfolk](https://web.archive.org/web/20220126001346/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArctic%5D+%5BMerfolk%5D) 1 [Phyrexian Bloodstock](https://web.archive.org/web/20220126001346/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPhyrexian%5D+%5BBloodstock%5D) 
-
-##### Sorcery (3)
-
-1 [Bog Down](https://web.archive.org/web/20220126001346/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBog%5D+%5BDown%5D) 2 [Soul Burn](https://web.archive.org/web/20220126001346/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoul%5D+%5BBurn%5D) 
-
-##### Instant (7)
-
-3 [Crosis's Charm](https://web.archive.org/web/20220126001346/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrosis%5D+%5BCharm%5D) 2 [Zap](https://web.archive.org/web/20220126001346/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BZap%5D) 1 [Agonizing Demise](https://web.archive.org/web/20220126001346/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAgonizing%5D+%5BDemise%5D) 1 [Sway of Illusion](https://web.archive.org/web/20220126001346/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSway%5D+%5Bof%5D+%5BIllusion%5D) 
-
-##### Land (18)
-
-3 [Island](https://web.archive.org/web/20220126001346/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 7 [Mountain](https://web.archive.org/web/20220126001346/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 5 [Swamp](https://web.archive.org/web/20220126001346/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 2 [Sulfur Vent](https://web.archive.org/web/20220126001346/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSulfur%5D+%5BVent%5D) 1 [Salt Marsh](https://web.archive.org/web/20220126001346/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSalt%5D+%5BMarsh%5D) 
-
-##### Other (1)
-
-1 Backslash 
-
-40 Cards 
-
-##### Blue (5)
-
-1 [Sky Weaver](https://web.archive.org/web/20220126001346/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSky%5D+%5BWeaver%5D) 1 [Stormscape Battlemage](https://web.archive.org/web/20220126001346/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStormscape%5D+%5BBattlemage%5D) 1 [Hunting Drake](https://web.archive.org/web/20220126001346/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHunting%5D+%5BDrake%5D) 1 [Arctic Merfolk](https://web.archive.org/web/20220126001346/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArctic%5D+%5BMerfolk%5D) 1 [Sway of Illusion](https://web.archive.org/web/20220126001346/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSway%5D+%5Bof%5D+%5BIllusion%5D) 
-
-##### Black (7)
-
-1 [Ravenous Rats](https://web.archive.org/web/20220126001346/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRavenous%5D+%5BRats%5D) 1 [Plague Spitter](https://web.archive.org/web/20220126001346/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlague%5D+%5BSpitter%5D) 1 [Phyrexian Bloodstock](https://web.archive.org/web/20220126001346/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPhyrexian%5D+%5BBloodstock%5D) 1 [Bog Down](https://web.archive.org/web/20220126001346/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBog%5D+%5BDown%5D) 2 [Soul Burn](https://web.archive.org/web/20220126001346/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoul%5D+%5BBurn%5D) 1 [Agonizing Demise](https://web.archive.org/web/20220126001346/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAgonizing%5D+%5BDemise%5D) 
-
-##### Red (2)
-
-2 [Zap](https://web.archive.org/web/20220126001346/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BZap%5D) 
-
-##### Multi colored (7)
-
-2 [Shivan Zombie](https://web.archive.org/web/20220126001346/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShivan%5D+%5BZombie%5D) 1 [Vicious Kavu](https://web.archive.org/web/20220126001346/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVicious%5D+%5BKavu%5D) 1 [Lava Zombie](https://web.archive.org/web/20220126001346/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLava%5D+%5BZombie%5D) 3 [Crosis's Charm](https://web.archive.org/web/20220126001346/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrosis%5D+%5BCharm%5D) 
-
-##### Colorless (19)
-
-3 [Island](https://web.archive.org/web/20220126001346/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 7 [Mountain](https://web.archive.org/web/20220126001346/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 5 [Swamp](https://web.archive.org/web/20220126001346/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 2 [Sulfur Vent](https://web.archive.org/web/20220126001346/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSulfur%5D+%5BVent%5D) 1 [Salt Marsh](https://web.archive.org/web/20220126001346/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSalt%5D+%5BMarsh%5D) 1 Backslash 
-
-40 Cards 
-
-##### 2 (6)
-
-2 [Shivan Zombie](https://web.archive.org/web/20220126001346/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShivan%5D+%5BZombie%5D) 1 [Sky Weaver](https://web.archive.org/web/20220126001346/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSky%5D+%5BWeaver%5D) 1 [Ravenous Rats](https://web.archive.org/web/20220126001346/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRavenous%5D+%5BRats%5D) 1 [Arctic Merfolk](https://web.archive.org/web/20220126001346/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArctic%5D+%5BMerfolk%5D) 1 [Sway of Illusion](https://web.archive.org/web/20220126001346/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSway%5D+%5Bof%5D+%5BIllusion%5D) 
-
-##### 3 (12)
-
-1 [Vicious Kavu](https://web.archive.org/web/20220126001346/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVicious%5D+%5BKavu%5D) 1 [Plague Spitter](https://web.archive.org/web/20220126001346/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlague%5D+%5BSpitter%5D) 1 [Lava Zombie](https://web.archive.org/web/20220126001346/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLava%5D+%5BZombie%5D) 1 [Stormscape Battlemage](https://web.archive.org/web/20220126001346/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStormscape%5D+%5BBattlemage%5D) 3 [Crosis's Charm](https://web.archive.org/web/20220126001346/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrosis%5D+%5BCharm%5D) 1 [Bog Down](https://web.archive.org/web/20220126001346/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBog%5D+%5BDown%5D) 2 [Zap](https://web.archive.org/web/20220126001346/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BZap%5D) 2 [Soul Burn](https://web.archive.org/web/20220126001346/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoul%5D+%5BBurn%5D) 
-
-##### 4 (1)
-
-1 [Agonizing Demise](https://web.archive.org/web/20220126001346/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAgonizing%5D+%5BDemise%5D) 
-
-##### 5 (2)
-
-1 [Hunting Drake](https://web.archive.org/web/20220126001346/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHunting%5D+%5BDrake%5D) 1 [Phyrexian Bloodstock](https://web.archive.org/web/20220126001346/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPhyrexian%5D+%5BBloodstock%5D) 
-
-21 Cards 
-
-##### Common (31)
-
-3 [Island](https://web.archive.org/web/20220126001346/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 7 [Mountain](https://web.archive.org/web/20220126001346/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 5 [Swamp](https://web.archive.org/web/20220126001346/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 2 [Sulfur Vent](https://web.archive.org/web/20220126001346/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSulfur%5D+%5BVent%5D) 2 [Shivan Zombie](https://web.archive.org/web/20220126001346/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShivan%5D+%5BZombie%5D) 1 [Ravenous Rats](https://web.archive.org/web/20220126001346/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRavenous%5D+%5BRats%5D) 1 [Lava Zombie](https://web.archive.org/web/20220126001346/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLava%5D+%5BZombie%5D) 1 [Hunting Drake](https://web.archive.org/web/20220126001346/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHunting%5D+%5BDrake%5D) 1 [Arctic Merfolk](https://web.archive.org/web/20220126001346/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArctic%5D+%5BMerfolk%5D) 1 [Phyrexian Bloodstock](https://web.archive.org/web/20220126001346/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPhyrexian%5D+%5BBloodstock%5D) 1 [Bog Down](https://web.archive.org/web/20220126001346/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBog%5D+%5BDown%5D) 2 [Zap](https://web.archive.org/web/20220126001346/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BZap%5D) 2 [Soul Burn](https://web.archive.org/web/20220126001346/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoul%5D+%5BBurn%5D) 1 [Agonizing Demise](https://web.archive.org/web/20220126001346/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAgonizing%5D+%5BDemise%5D) 1 Backslash 
-
-##### Uncommon (9)
-
-1 [Salt Marsh](https://web.archive.org/web/20220126001346/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSalt%5D+%5BMarsh%5D) 1 [Vicious Kavu](https://web.archive.org/web/20220126001346/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVicious%5D+%5BKavu%5D) 1 [Sky Weaver](https://web.archive.org/web/20220126001346/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSky%5D+%5BWeaver%5D) 1 [Plague Spitter](https://web.archive.org/web/20220126001346/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlague%5D+%5BSpitter%5D) 1 [Stormscape Battlemage](https://web.archive.org/web/20220126001346/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStormscape%5D+%5BBattlemage%5D) 3 [Crosis's Charm](https://web.archive.org/web/20220126001346/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrosis%5D+%5BCharm%5D) 1 [Sway of Illusion](https://web.archive.org/web/20220126001346/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSway%5D+%5Bof%5D+%5BIllusion%5D) 
-
-40 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-
-[Deal Another Hand](https://web.archive.org/web/20220126001346/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Crosis%27s+Charm)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Lava+Zombie)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Vicious+Kavu)
-
-a:22:{i:0;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Island";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"7";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Mountain";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"5";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:5:"Swamp";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Sulfur Vent";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Salt Marsh";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Shivan Zombie";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Vicious Kavu";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Sky Weaver";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Ravenous Rats";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Plague Spitter";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Lava Zombie";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:21:"Stormscape Battlemage";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Hunting Drake";s:22:"field\_card\_image\_front";a:0:{}}}i:13;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Arctic Merfolk";s:22:"field\_card\_image\_front";a:0:{}}}i:14;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Phyrexian Bloodstock";s:22:"field\_card\_image\_front";a:0:{}}}i:15;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Crosis's Charm";s:22:"field\_card\_image\_front";a:0:{}}}i:16;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Bog Down";s:22:"field\_card\_image\_front";a:0:{}}}i:17;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:3:"Zap";s:22:"field\_card\_image\_front";a:0:{}}}i:18;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Soul Burn";s:22:"field\_card\_image\_front";a:0:{}}}i:19;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Agonizing Demise";s:22:"field\_card\_image\_front";a:0:{}}}i:20;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Sway of Illusion";s:22:"field\_card\_image\_front";a:0:{}}}i:21;O:8:"stdClass":3:{s:4:"type";s:5:"Other";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";N;s:22:"field\_card\_image\_front";N;}}} 
+<section class="archive-deck" data-deck id="michael_pustilnik">
+<h2>Michael Pustilnik</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (40)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (11)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShivan%5D+%5BZombie%5D">Shivan Zombie</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVicious%5D+%5BKavu%5D">Vicious Kavu</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSky%5D+%5BWeaver%5D">Sky Weaver</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRavenous%5D+%5BRats%5D">Ravenous Rats</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlague%5D+%5BSpitter%5D">Plague Spitter</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLava%5D+%5BZombie%5D">Lava Zombie</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStormscape%5D+%5BBattlemage%5D">Stormscape Battlemage</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHunting%5D+%5BDrake%5D">Hunting Drake</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArctic%5D+%5BMerfolk%5D">Arctic Merfolk</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPhyrexian%5D+%5BBloodstock%5D">Phyrexian Bloodstock</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (3)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBog%5D+%5BDown%5D">Bog Down</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoul%5D+%5BBurn%5D">Soul Burn</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (7)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrosis%5D+%5BCharm%5D">Crosis's Charm</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BZap%5D">Zap</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAgonizing%5D+%5BDemise%5D">Agonizing Demise</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSway%5D+%5Bof%5D+%5BIllusion%5D">Sway of Illusion</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (18)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D">Island</a></li>
+<li data-quantity="7"><span class="archive-deck-quantity">7</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D">Mountain</a></li>
+<li data-quantity="5"><span class="archive-deck-quantity">5</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D">Swamp</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSulfur%5D+%5BVent%5D">Sulfur Vent</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSalt%5D+%5BMarsh%5D">Salt Marsh</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Other (1)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Backslash">Backslash</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 ちなみに、Michael Pustilnik は Alex Shvartsman と Rob Dougherty という超のつく豪華な面々とともに翌週のグランプリ横浜に遠征してくる予定なのだそうだ。
 

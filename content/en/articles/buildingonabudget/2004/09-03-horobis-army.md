@@ -97,93 +97,47 @@ Now get ready for the granddaddy of all skulkers…
 
 Now 4/4 Flying for four mana is nothing to scoff at, but then there is the ability. Ah, the ability. What would Pizza be without the parmesan? This ability is delightfully symmetrical, meaning that both you and your opponent are cursed by it. So in some respects, it is almost like this creature has no drawback, since your opponent gets it too. In other respects, you could say this creature has an advantage, since you get to build your whole deck around it while your opponent gets to…well…skulk.
 
-#### Building on a Budget: Horobi's Army (about 30 tickets once the cards become available)
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (24)
-
-4 [Samite Healer](https://web.archive.org/web/20040903000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSamite%5D+%5BHealer%5D) 4 [Savannah Lions](https://web.archive.org/web/20040903000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSavannah%5D+%5BLions%5D) 4 [Leonin Battlemage](https://web.archive.org/web/20040903000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLeonin%5D+%5BBattlemage%5D) 4 [Auriok Bladewarden](https://web.archive.org/web/20040903000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAuriok%5D+%5BBladewarden%5D) 4 [Horobi, Death's Wail](https://web.archive.org/web/20040903000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHorobi,%5D+%5BDeath%5D+%5BWail%5D) 4 [Master Decoy](https://web.archive.org/web/20040903000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMaster%5D+%5BDecoy%5D) 
-
-##### Sorcery (4)
-
-4 [Night's Whisper](https://web.archive.org/web/20040903000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNight%5D+%5BWhisper%5D) 
-
-##### Instant (8)
-
-4 [Stand Firm](https://web.archive.org/web/20040903000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStand%5D+%5BFirm%5D) 4 [Blinding Beam](https://web.archive.org/web/20040903000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlinding%5D+%5BBeam%5D) 
-
-##### Land (24)
-
-13 [Plains](https://web.archive.org/web/20040903000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 11 [Swamp](https://web.archive.org/web/20040903000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 
-
-60 Cards 
-
-##### White (28)
-
-4 [Samite Healer](https://web.archive.org/web/20040903000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSamite%5D+%5BHealer%5D) 4 [Savannah Lions](https://web.archive.org/web/20040903000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSavannah%5D+%5BLions%5D) 4 [Leonin Battlemage](https://web.archive.org/web/20040903000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLeonin%5D+%5BBattlemage%5D) 4 [Auriok Bladewarden](https://web.archive.org/web/20040903000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAuriok%5D+%5BBladewarden%5D) 4 [Master Decoy](https://web.archive.org/web/20040903000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMaster%5D+%5BDecoy%5D) 4 [Stand Firm](https://web.archive.org/web/20040903000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStand%5D+%5BFirm%5D) 4 [Blinding Beam](https://web.archive.org/web/20040903000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlinding%5D+%5BBeam%5D) 
-
-##### Black (8)
-
-4 [Horobi, Death's Wail](https://web.archive.org/web/20040903000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHorobi,%5D+%5BDeath%5D+%5BWail%5D) 4 [Night's Whisper](https://web.archive.org/web/20040903000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNight%5D+%5BWhisper%5D) 
-
-##### Colorless (24)
-
-13 [Plains](https://web.archive.org/web/20040903000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 11 [Swamp](https://web.archive.org/web/20040903000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 
-
-60 Cards 
-
-##### 1 (8)
-
-4 [Savannah Lions](https://web.archive.org/web/20040903000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSavannah%5D+%5BLions%5D) 4 [Stand Firm](https://web.archive.org/web/20040903000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStand%5D+%5BFirm%5D) 
-
-##### 2 (16)
-
-4 [Samite Healer](https://web.archive.org/web/20040903000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSamite%5D+%5BHealer%5D) 4 [Auriok Bladewarden](https://web.archive.org/web/20040903000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAuriok%5D+%5BBladewarden%5D) 4 [Master Decoy](https://web.archive.org/web/20040903000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMaster%5D+%5BDecoy%5D) 4 [Night's Whisper](https://web.archive.org/web/20040903000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNight%5D+%5BWhisper%5D) 
-
-##### 3 (4)
-
-4 [Blinding Beam](https://web.archive.org/web/20040903000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlinding%5D+%5BBeam%5D) 
-
-##### 4 (8)
-
-4 [Leonin Battlemage](https://web.archive.org/web/20040903000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLeonin%5D+%5BBattlemage%5D) 4 [Horobi, Death's Wail](https://web.archive.org/web/20040903000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHorobi,%5D+%5BDeath%5D+%5BWail%5D) 
-
-36 Cards 
-
-##### Common (48)
-
-13 [Plains](https://web.archive.org/web/20040903000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 11 [Swamp](https://web.archive.org/web/20040903000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 4 [Samite Healer](https://web.archive.org/web/20040903000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSamite%5D+%5BHealer%5D) 4 [Savannah Lions](https://web.archive.org/web/20040903000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSavannah%5D+%5BLions%5D) 4 [Master Decoy](https://web.archive.org/web/20040903000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMaster%5D+%5BDecoy%5D) 4 [Stand Firm](https://web.archive.org/web/20040903000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStand%5D+%5BFirm%5D) 4 [Blinding Beam](https://web.archive.org/web/20040903000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlinding%5D+%5BBeam%5D) 4 [Night's Whisper](https://web.archive.org/web/20040903000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNight%5D+%5BWhisper%5D) 
-
-##### Uncommon (8)
-
-4 [Leonin Battlemage](https://web.archive.org/web/20040903000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLeonin%5D+%5BBattlemage%5D) 4 [Auriok Bladewarden](https://web.archive.org/web/20040903000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAuriok%5D+%5BBladewarden%5D) 
-
-##### Rare (4)
-
-4 [Horobi, Death's Wail](https://web.archive.org/web/20040903000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHorobi,%5D+%5BDeath%5D+%5BWail%5D) 
-
-60 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Plains)
-
-[Deal Another Hand](https://web.archive.org/web/20040903000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Auriok+Bladewarden)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Auriok+Bladewarden)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Plains)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Leonin+Battlemage)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Stand+Firm)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Blinding+Beam)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-
-a:11:{i:0;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Plains";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"13";}i:1;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:5:"Swamp";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"11";}i:2;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Samite Healer";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:3;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Savannah Lions";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:4;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Leonin Battlemage";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:5;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Auriok Bladewarden";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:6;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Horobi, Death's Wail";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:7;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Master Decoy";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:8;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Stand Firm";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";}i:9;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Blinding Beam";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";}i:10;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Night's Whisper";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";}} 
+<section class="archive-deck" data-deck id="building_on_a_budget_horobis_army_about__tickets_once_the_cards_become_available">
+<h2>Building on a Budget: Horobi's Army (about 30 tickets once the cards become available)</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (24)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSamite%5D+%5BHealer%5D">Samite Healer</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSavannah%5D+%5BLions%5D">Savannah Lions</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLeonin%5D+%5BBattlemage%5D">Leonin Battlemage</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAuriok%5D+%5BBladewarden%5D">Auriok Bladewarden</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHorobi,%5D+%5BDeath%5D+%5BWail%5D">Horobi, Death's Wail</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMaster%5D+%5BDecoy%5D">Master Decoy</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNight%5D+%5BWhisper%5D">Night's Whisper</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (8)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStand%5D+%5BFirm%5D">Stand Firm</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlinding%5D+%5BBeam%5D">Blinding Beam</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (24)</h4>
+<ul>
+<li data-quantity="13"><span class="archive-deck-quantity">13</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D">Plains</a></li>
+<li data-quantity="11"><span class="archive-deck-quantity">11</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D">Swamp</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
   
 

@@ -117,113 +117,83 @@ When I see something like Increasing Devotion, several other cards that can prod
 
 To be fair, I excluded blue, black, and red tokens. It's also not an exhaustive or even extensive list, as I stopped far short of the full range of converted mana costs for token making. And in the interest of full disclosure, I actually have two different decks in mind.
 
-#### Increasing Mortality
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (17)
-
-1 [Doomed Traveler](https://web.archive.org/web/20120110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDoomed%5D+%5BTraveler%5D) 1 [Tukatongue Thallid](https://web.archive.org/web/20120110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTukatongue%5D+%5BThallid%5D) 1 [Dripping-Tongue Zubera](https://web.archive.org/web/20120110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDripping-Tongue%5D+%5BZubera%5D) 1 [Myr Sire](https://web.archive.org/web/20120110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMyr%5D+%5BSire%5D) 1 [Blade Splicer](https://web.archive.org/web/20120110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlade%5D+%5BSplicer%5D) 1 [Caller of the Claw](https://web.archive.org/web/20120110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCaller%5D+%5Bof%5D+%5Bthe%5D+%5BClaw%5D) 1 [Broodhatch Nantuko](https://web.archive.org/web/20120110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBroodhatch%5D+%5BNantuko%5D) 1 [Penumbra Bobcat](https://web.archive.org/web/20120110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPenumbra%5D+%5BBobcat%5D) 1 [Roc Egg](https://web.archive.org/web/20120110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRoc%5D+%5BEgg%5D) 1 [Penumbra Spider](https://web.archive.org/web/20120110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPenumbra%5D+%5BSpider%5D) 1 [Mausoleum Guard](https://web.archive.org/web/20120110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMausoleum%5D+%5BGuard%5D) 4 [Mongrel Pack](https://web.archive.org/web/20120110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMongrel%5D+%5BPack%5D) 1 [Symbiotic Elf](https://web.archive.org/web/20120110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSymbiotic%5D+%5BElf%5D) 1 [Belfry Spirit](https://web.archive.org/web/20120110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBelfry%5D+%5BSpirit%5D) 
-
-##### Sorcery (2)
-
-1 [Chatter of the Squirrel](https://web.archive.org/web/20120110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChatter%5D+%5Bof%5D+%5Bthe%5D+%5BSquirrel%5D) 1 [Altar of Bone](https://web.archive.org/web/20120110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAltar%5D+%5Bof%5D+%5BBone%5D) 
-
-##### Instant (1)
-
-1 [Fresh Meat](https://web.archive.org/web/20120110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFresh%5D+%5BMeat%5D) 
-
-##### Artifact (6)
-
-1 [Mortarpod](https://web.archive.org/web/20120110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMortarpod%5D) 1 [Spawning Pit](https://web.archive.org/web/20120110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpawning%5D+%5BPit%5D) 1 [Altar of Dementia](https://web.archive.org/web/20120110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAltar%5D+%5Bof%5D+%5BDementia%5D) 1 [Carnage Altar](https://web.archive.org/web/20120110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCarnage%5D+%5BAltar%5D) 1 [Culling Dais](https://web.archive.org/web/20120110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCulling%5D+%5BDais%5D) 1 [Jinxed Idol](https://web.archive.org/web/20120110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJinxed%5D+%5BIdol%5D) 
-
-##### Enchantment (4)
-
-1 [Promise of Bunrei](https://web.archive.org/web/20120110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPromise%5D+%5Bof%5D+%5BBunrei%5D) 1 [Intangible Virtue](https://web.archive.org/web/20120110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIntangible%5D+%5BVirtue%5D) 1 [Parallel Lives](https://web.archive.org/web/20120110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BParallel%5D+%5BLives%5D) 1 [Doubling Season](https://web.archive.org/web/20120110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDoubling%5D+%5BSeason%5D) 
-
-##### Land (26)
-
-1 [Vitu-Ghazi, the City-Tree](https://web.archive.org/web/20120110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVitu-Ghazi,%5D+%5Bthe%5D+%5BCity-Tree%5D) 1 [Gavony Township](https://web.archive.org/web/20120110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGavony%5D+%5BTownship%5D) 1 [Savannah](https://web.archive.org/web/20120110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSavannah%5D) 1 [Selesnya Sanctuary](https://web.archive.org/web/20120110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSelesnya%5D+%5BSanctuary%5D) 1 [Sungrass Prairie](https://web.archive.org/web/20120110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSungrass%5D+%5BPrairie%5D) 1 [Sunpetal Grove](https://web.archive.org/web/20120110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSunpetal%5D+%5BGrove%5D) 1 [Temple Garden](https://web.archive.org/web/20120110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTemple%5D+%5BGarden%5D) 1 [Windswept Heath](https://web.archive.org/web/20120110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWindswept%5D+%5BHeath%5D) 8 [Plains](https://web.archive.org/web/20120110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 10 [Forest](https://web.archive.org/web/20120110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 
-
-56 Cards 
-
-##### White (7)
-
-1 [Doomed Traveler](https://web.archive.org/web/20120110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDoomed%5D+%5BTraveler%5D) 1 [Blade Splicer](https://web.archive.org/web/20120110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlade%5D+%5BSplicer%5D) 1 [Roc Egg](https://web.archive.org/web/20120110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRoc%5D+%5BEgg%5D) 1 [Mausoleum Guard](https://web.archive.org/web/20120110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMausoleum%5D+%5BGuard%5D) 1 [Belfry Spirit](https://web.archive.org/web/20120110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBelfry%5D+%5BSpirit%5D) 1 [Promise of Bunrei](https://web.archive.org/web/20120110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPromise%5D+%5Bof%5D+%5BBunrei%5D) 1 [Intangible Virtue](https://web.archive.org/web/20120110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIntangible%5D+%5BVirtue%5D) 
-
-##### Green (15)
-
-1 [Tukatongue Thallid](https://web.archive.org/web/20120110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTukatongue%5D+%5BThallid%5D) 1 [Dripping-Tongue Zubera](https://web.archive.org/web/20120110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDripping-Tongue%5D+%5BZubera%5D) 1 [Caller of the Claw](https://web.archive.org/web/20120110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCaller%5D+%5Bof%5D+%5Bthe%5D+%5BClaw%5D) 1 [Broodhatch Nantuko](https://web.archive.org/web/20120110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBroodhatch%5D+%5BNantuko%5D) 1 [Penumbra Bobcat](https://web.archive.org/web/20120110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPenumbra%5D+%5BBobcat%5D) 1 [Penumbra Spider](https://web.archive.org/web/20120110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPenumbra%5D+%5BSpider%5D) 4 [Mongrel Pack](https://web.archive.org/web/20120110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMongrel%5D+%5BPack%5D) 1 [Symbiotic Elf](https://web.archive.org/web/20120110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSymbiotic%5D+%5BElf%5D) 1 [Chatter of the Squirrel](https://web.archive.org/web/20120110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChatter%5D+%5Bof%5D+%5Bthe%5D+%5BSquirrel%5D) 1 [Parallel Lives](https://web.archive.org/web/20120110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BParallel%5D+%5BLives%5D) 1 [Doubling Season](https://web.archive.org/web/20120110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDoubling%5D+%5BSeason%5D) 1 [Fresh Meat](https://web.archive.org/web/20120110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFresh%5D+%5BMeat%5D) 
-
-##### Multi colored (1)
-
-1 [Altar of Bone](https://web.archive.org/web/20120110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAltar%5D+%5Bof%5D+%5BBone%5D) 
-
-##### Colorless (33)
-
-1 [Vitu-Ghazi, the City-Tree](https://web.archive.org/web/20120110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVitu-Ghazi,%5D+%5Bthe%5D+%5BCity-Tree%5D) 1 [Gavony Township](https://web.archive.org/web/20120110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGavony%5D+%5BTownship%5D) 1 [Savannah](https://web.archive.org/web/20120110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSavannah%5D) 1 [Selesnya Sanctuary](https://web.archive.org/web/20120110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSelesnya%5D+%5BSanctuary%5D) 1 [Sungrass Prairie](https://web.archive.org/web/20120110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSungrass%5D+%5BPrairie%5D) 1 [Sunpetal Grove](https://web.archive.org/web/20120110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSunpetal%5D+%5BGrove%5D) 1 [Temple Garden](https://web.archive.org/web/20120110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTemple%5D+%5BGarden%5D) 1 [Windswept Heath](https://web.archive.org/web/20120110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWindswept%5D+%5BHeath%5D) 8 [Plains](https://web.archive.org/web/20120110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 10 [Forest](https://web.archive.org/web/20120110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 1 [Myr Sire](https://web.archive.org/web/20120110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMyr%5D+%5BSire%5D) 1 [Mortarpod](https://web.archive.org/web/20120110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMortarpod%5D) 1 [Spawning Pit](https://web.archive.org/web/20120110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpawning%5D+%5BPit%5D) 1 [Altar of Dementia](https://web.archive.org/web/20120110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAltar%5D+%5Bof%5D+%5BDementia%5D) 1 [Carnage Altar](https://web.archive.org/web/20120110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCarnage%5D+%5BAltar%5D) 1 [Culling Dais](https://web.archive.org/web/20120110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCulling%5D+%5BDais%5D) 1 [Jinxed Idol](https://web.archive.org/web/20120110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJinxed%5D+%5BIdol%5D) 
-
-56 Cards 
-
-##### 1 (3)
-
-1 [Doomed Traveler](https://web.archive.org/web/20120110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDoomed%5D+%5BTraveler%5D) 1 [Tukatongue Thallid](https://web.archive.org/web/20120110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTukatongue%5D+%5BThallid%5D) 1 [Chatter of the Squirrel](https://web.archive.org/web/20120110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChatter%5D+%5Bof%5D+%5Bthe%5D+%5BSquirrel%5D) 
-
-##### 2 (11)
-
-1 [Dripping-Tongue Zubera](https://web.archive.org/web/20120110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDripping-Tongue%5D+%5BZubera%5D) 1 [Myr Sire](https://web.archive.org/web/20120110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMyr%5D+%5BSire%5D) 1 [Broodhatch Nantuko](https://web.archive.org/web/20120110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBroodhatch%5D+%5BNantuko%5D) 1 [Mortarpod](https://web.archive.org/web/20120110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMortarpod%5D) 1 [Intangible Virtue](https://web.archive.org/web/20120110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIntangible%5D+%5BVirtue%5D) 1 [Spawning Pit](https://web.archive.org/web/20120110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpawning%5D+%5BPit%5D) 1 [Altar of Bone](https://web.archive.org/web/20120110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAltar%5D+%5Bof%5D+%5BBone%5D) 1 [Altar of Dementia](https://web.archive.org/web/20120110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAltar%5D+%5Bof%5D+%5BDementia%5D) 1 [Carnage Altar](https://web.archive.org/web/20120110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCarnage%5D+%5BAltar%5D) 1 [Culling Dais](https://web.archive.org/web/20120110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCulling%5D+%5BDais%5D) 1 [Jinxed Idol](https://web.archive.org/web/20120110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJinxed%5D+%5BIdol%5D) 
-
-##### 3 (5)
-
-1 [Blade Splicer](https://web.archive.org/web/20120110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlade%5D+%5BSplicer%5D) 1 [Caller of the Claw](https://web.archive.org/web/20120110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCaller%5D+%5Bof%5D+%5Bthe%5D+%5BClaw%5D) 1 [Penumbra Bobcat](https://web.archive.org/web/20120110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPenumbra%5D+%5BBobcat%5D) 1 [Roc Egg](https://web.archive.org/web/20120110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRoc%5D+%5BEgg%5D) 1 [Promise of Bunrei](https://web.archive.org/web/20120110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPromise%5D+%5Bof%5D+%5BBunrei%5D) 
-
-##### 4 (9)
-
-1 [Penumbra Spider](https://web.archive.org/web/20120110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPenumbra%5D+%5BSpider%5D) 1 [Mausoleum Guard](https://web.archive.org/web/20120110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMausoleum%5D+%5BGuard%5D) 4 [Mongrel Pack](https://web.archive.org/web/20120110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMongrel%5D+%5BPack%5D) 1 [Symbiotic Elf](https://web.archive.org/web/20120110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSymbiotic%5D+%5BElf%5D) 1 [Parallel Lives](https://web.archive.org/web/20120110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BParallel%5D+%5BLives%5D) 1 [Fresh Meat](https://web.archive.org/web/20120110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFresh%5D+%5BMeat%5D) 
-
-##### 5 (2)
-
-1 [Belfry Spirit](https://web.archive.org/web/20120110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBelfry%5D+%5BSpirit%5D) 1 [Doubling Season](https://web.archive.org/web/20120110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDoubling%5D+%5BSeason%5D) 
-
-30 Cards 
-
-##### Common (26)
-
-8 [Plains](https://web.archive.org/web/20120110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 10 [Forest](https://web.archive.org/web/20120110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 1 [Doomed Traveler](https://web.archive.org/web/20120110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDoomed%5D+%5BTraveler%5D) 1 [Tukatongue Thallid](https://web.archive.org/web/20120110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTukatongue%5D+%5BThallid%5D) 1 [Dripping-Tongue Zubera](https://web.archive.org/web/20120110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDripping-Tongue%5D+%5BZubera%5D) 1 [Myr Sire](https://web.archive.org/web/20120110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMyr%5D+%5BSire%5D) 1 [Penumbra Bobcat](https://web.archive.org/web/20120110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPenumbra%5D+%5BBobcat%5D) 1 [Penumbra Spider](https://web.archive.org/web/20120110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPenumbra%5D+%5BSpider%5D) 1 [Symbiotic Elf](https://web.archive.org/web/20120110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSymbiotic%5D+%5BElf%5D) 1 [Chatter of the Squirrel](https://web.archive.org/web/20120110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChatter%5D+%5Bof%5D+%5Bthe%5D+%5BSquirrel%5D) 
-
-##### Uncommon (11)
-
-1 [Vitu-Ghazi, the City-Tree](https://web.archive.org/web/20120110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVitu-Ghazi,%5D+%5Bthe%5D+%5BCity-Tree%5D) 1 [Selesnya Sanctuary](https://web.archive.org/web/20120110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSelesnya%5D+%5BSanctuary%5D) 1 [Broodhatch Nantuko](https://web.archive.org/web/20120110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBroodhatch%5D+%5BNantuko%5D) 1 [Roc Egg](https://web.archive.org/web/20120110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRoc%5D+%5BEgg%5D) 1 [Mausoleum Guard](https://web.archive.org/web/20120110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMausoleum%5D+%5BGuard%5D) 1 [Belfry Spirit](https://web.archive.org/web/20120110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBelfry%5D+%5BSpirit%5D) 1 [Mortarpod](https://web.archive.org/web/20120110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMortarpod%5D) 1 [Intangible Virtue](https://web.archive.org/web/20120110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIntangible%5D+%5BVirtue%5D) 1 [Spawning Pit](https://web.archive.org/web/20120110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpawning%5D+%5BPit%5D) 1 [Carnage Altar](https://web.archive.org/web/20120110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCarnage%5D+%5BAltar%5D) 1 [Culling Dais](https://web.archive.org/web/20120110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCulling%5D+%5BDais%5D) 
-
-##### Rare (17)
-
-1 [Gavony Township](https://web.archive.org/web/20120110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGavony%5D+%5BTownship%5D) 1 [Savannah](https://web.archive.org/web/20120110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSavannah%5D) 1 [Sungrass Prairie](https://web.archive.org/web/20120110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSungrass%5D+%5BPrairie%5D) 1 [Sunpetal Grove](https://web.archive.org/web/20120110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSunpetal%5D+%5BGrove%5D) 1 [Temple Garden](https://web.archive.org/web/20120110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTemple%5D+%5BGarden%5D) 1 [Blade Splicer](https://web.archive.org/web/20120110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlade%5D+%5BSplicer%5D) 1 [Caller of the Claw](https://web.archive.org/web/20120110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCaller%5D+%5Bof%5D+%5Bthe%5D+%5BClaw%5D) 4 [Mongrel Pack](https://web.archive.org/web/20120110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMongrel%5D+%5BPack%5D) 1 [Promise of Bunrei](https://web.archive.org/web/20120110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPromise%5D+%5Bof%5D+%5BBunrei%5D) 1 [Parallel Lives](https://web.archive.org/web/20120110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BParallel%5D+%5BLives%5D) 1 [Fresh Meat](https://web.archive.org/web/20120110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFresh%5D+%5BMeat%5D) 1 [Altar of Bone](https://web.archive.org/web/20120110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAltar%5D+%5Bof%5D+%5BBone%5D) 1 [Altar of Dementia](https://web.archive.org/web/20120110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAltar%5D+%5Bof%5D+%5BDementia%5D) 1 [Jinxed Idol](https://web.archive.org/web/20120110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJinxed%5D+%5BIdol%5D) 
-
-##### Mythic (2)
-
-1 [Windswept Heath](https://web.archive.org/web/20120110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWindswept%5D+%5BHeath%5D) 1 [Doubling Season](https://web.archive.org/web/20120110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDoubling%5D+%5BSeason%5D) 
-
-56 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Vitu-Ghazi%2C+the+City-Tree)
-
-[Deal Another Hand](https://web.archive.org/web/20120110000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Sunpetal+Grove)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Plains)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Doubling+Season)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Spawning+Pit)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Myr+Sire)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Chatter+of+the+Squirrel)
-
-a:37:{i:0;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:25:"Vitu-Ghazi, the City-Tree";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";}i:1;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Gavony Township";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";}i:2;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Savannah";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";}i:3;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Selesnya Sanctuary";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";}i:4;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Sungrass Prairie";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";}i:5;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Sunpetal Grove";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";}i:6;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Temple Garden";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";}i:7;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Windswept Heath";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";}i:8;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Plains";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"8";}i:9;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Forest";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"10";}i:10;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Doomed Traveler";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:11;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Tukatongue Thallid";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:12;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:22:"Dripping-Tongue Zubera";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:13;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Myr Sire";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:14;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Blade Splicer";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:15;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Caller of the Claw";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:16;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Broodhatch Nantuko";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:17;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Penumbra Bobcat";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:18;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:7:"Roc Egg";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:19;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Penumbra Spider";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:20;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Mausoleum Guard";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:21;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Mongrel Pack";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:22;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Symbiotic Elf";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:23;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Belfry Spirit";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:24;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Mortarpod";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"1";}i:25;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:23:"Chatter of the Squirrel";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";}i:26;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Promise of Bunrei";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"1";}i:27;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Intangible Virtue";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"1";}i:28;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Parallel Lives";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"1";}i:29;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Doubling Season";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"1";}i:30;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Fresh Meat";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";}i:31;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Spawning Pit";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"1";}i:32;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Altar of Bone";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";}i:33;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Altar of Dementia";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"1";}i:34;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Carnage Altar";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"1";}i:35;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Culling Dais";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"1";}i:36;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Jinxed Idol";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"1";}} 
+<section class="archive-deck" data-deck id="increasing_mortality">
+<h2>Increasing Mortality</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (56)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (17)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDoomed%5D+%5BTraveler%5D">Doomed Traveler</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTukatongue%5D+%5BThallid%5D">Tukatongue Thallid</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDripping-Tongue%5D+%5BZubera%5D">Dripping-Tongue Zubera</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMyr%5D+%5BSire%5D">Myr Sire</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlade%5D+%5BSplicer%5D">Blade Splicer</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCaller%5D+%5Bof%5D+%5Bthe%5D+%5BClaw%5D">Caller of the Claw</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBroodhatch%5D+%5BNantuko%5D">Broodhatch Nantuko</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPenumbra%5D+%5BBobcat%5D">Penumbra Bobcat</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRoc%5D+%5BEgg%5D">Roc Egg</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPenumbra%5D+%5BSpider%5D">Penumbra Spider</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMausoleum%5D+%5BGuard%5D">Mausoleum Guard</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMongrel%5D+%5BPack%5D">Mongrel Pack</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSymbiotic%5D+%5BElf%5D">Symbiotic Elf</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBelfry%5D+%5BSpirit%5D">Belfry Spirit</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (2)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChatter%5D+%5Bof%5D+%5Bthe%5D+%5BSquirrel%5D">Chatter of the Squirrel</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAltar%5D+%5Bof%5D+%5BBone%5D">Altar of Bone</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (1)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFresh%5D+%5BMeat%5D">Fresh Meat</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (6)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMortarpod%5D">Mortarpod</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpawning%5D+%5BPit%5D">Spawning Pit</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAltar%5D+%5Bof%5D+%5BDementia%5D">Altar of Dementia</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCarnage%5D+%5BAltar%5D">Carnage Altar</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCulling%5D+%5BDais%5D">Culling Dais</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJinxed%5D+%5BIdol%5D">Jinxed Idol</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (4)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPromise%5D+%5Bof%5D+%5BBunrei%5D">Promise of Bunrei</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIntangible%5D+%5BVirtue%5D">Intangible Virtue</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BParallel%5D+%5BLives%5D">Parallel Lives</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDoubling%5D+%5BSeason%5D">Doubling Season</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (26)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVitu-Ghazi,%5D+%5Bthe%5D+%5BCity-Tree%5D">Vitu-Ghazi, the City-Tree</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGavony%5D+%5BTownship%5D">Gavony Township</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSavannah%5D">Savannah</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSelesnya%5D+%5BSanctuary%5D">Selesnya Sanctuary</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSungrass%5D+%5BPrairie%5D">Sungrass Prairie</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSunpetal%5D+%5BGrove%5D">Sunpetal Grove</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTemple%5D+%5BGarden%5D">Temple Garden</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWindswept%5D+%5BHeath%5D">Windswept Heath</a></li>
+<li data-quantity="8"><span class="archive-deck-quantity">8</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D">Plains</a></li>
+<li data-quantity="10"><span class="archive-deck-quantity">10</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D">Forest</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
   
 
@@ -237,121 +207,91 @@ Increasing Devotion, and it's counterpart-in-crime [Mongrel Pack](https://web.ar
 
 But this deck is just the usual fare: Make tokens, gain value, beat down. Pretty simple. Here's something to kick things up a notch.
 
-#### Tricky Tokens
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Planeswalker (1)
-
-1 [Elspeth Tirel](https://web.archive.org/web/20120110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElspeth%5D+%5BTirel%5D) 
-
-##### Creature (4)
-
-1 [Doomed Traveler](https://web.archive.org/web/20120110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDoomed%5D+%5BTraveler%5D) 1 [Icatian Crier](https://web.archive.org/web/20120110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIcatian%5D+%5BCrier%5D) 1 [Bant Sojourners](https://web.archive.org/web/20120110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBant%5D+%5BSojourners%5D) 1 [Geist-Honored Monk](https://web.archive.org/web/20120110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGeist-Honored%5D+%5BMonk%5D) 
-
-##### Sorcery (6)
-
-1 [Idyllic Tutor](https://web.archive.org/web/20120110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIdyllic%5D+%5BTutor%5D) 1 [March of Souls](https://web.archive.org/web/20120110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMarch%5D+%5Bof%5D+%5BSouls%5D) 1 [Beacon of Creation](https://web.archive.org/web/20120110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBeacon%5D+%5Bof%5D+%5BCreation%5D) 1 [Cenn's Enlistment](https://web.archive.org/web/20120110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCenn%5D+%5BEnlistment%5D) 1 [Notorious Throng](https://web.archive.org/web/20120110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNotorious%5D+%5BThrong%5D) 1 [Rite of Replication](https://web.archive.org/web/20120110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRite%5D+%5Bof%5D+%5BReplication%5D) 
-
-##### Instant (8)
-
-1 [Enlightened Tutor](https://web.archive.org/web/20120110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEnlightened%5D+%5BTutor%5D) 1 [Spiritual Visit](https://web.archive.org/web/20120110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpiritual%5D+%5BVisit%5D) 1 [Raise the Alarm](https://web.archive.org/web/20120110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRaise%5D+%5Bthe%5D+%5BAlarm%5D) 1 [Sprout Swarm](https://web.archive.org/web/20120110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSprout%5D+%5BSwarm%5D) 1 [Midnight Haunting](https://web.archive.org/web/20120110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMidnight%5D+%5BHaunting%5D) 1 [Cackling Counterpart](https://web.archive.org/web/20120110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCackling%5D+%5BCounterpart%5D) 1 [Master's Call](https://web.archive.org/web/20120110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMaster%5D+%5BCall%5D) 1 [Congregate](https://web.archive.org/web/20120110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCongregate%5D) 
-
-##### Artifact (3)
-
-1 [Origin Spellbomb](https://web.archive.org/web/20120110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOrigin%5D+%5BSpellbomb%5D) 1 [Flayer Husk](https://web.archive.org/web/20120110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlayer%5D+%5BHusk%5D) 1 [Shrine of Loyal Legions](https://web.archive.org/web/20120110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShrine%5D+%5Bof%5D+%5BLoyal%5D+%5BLegions%5D) 
-
-##### Enchantment (13)
-
-1 [Mobilization](https://web.archive.org/web/20120110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMobilization%5D) 1 [Parallel Lives](https://web.archive.org/web/20120110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BParallel%5D+%5BLives%5D) 1 [Doubling Season](https://web.archive.org/web/20120110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDoubling%5D+%5BSeason%5D) 4 [Overburden](https://web.archive.org/web/20120110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOverburden%5D) 1 [Cornered Market](https://web.archive.org/web/20120110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCornered%5D+%5BMarket%5D) 4 [Teferi's Realm](https://web.archive.org/web/20120110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTeferi%5D+%5BRealm%5D) 1 [Bazaar of Wonders](https://web.archive.org/web/20120110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBazaar%5D+%5Bof%5D+%5BWonders%5D) 
-
-##### Land (24)
-
-1 [Azorius Chancery](https://web.archive.org/web/20120110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAzorius%5D+%5BChancery%5D) 1 [Evolving Wilds](https://web.archive.org/web/20120110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEvolving%5D+%5BWilds%5D) 1 [Glacial Fortress](https://web.archive.org/web/20120110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGlacial%5D+%5BFortress%5D) 1 [Hinterland Harbor](https://web.archive.org/web/20120110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHinterland%5D+%5BHarbor%5D) 1 [Selesnya Sanctuary](https://web.archive.org/web/20120110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSelesnya%5D+%5BSanctuary%5D) 1 [Simic Growth Chamber](https://web.archive.org/web/20120110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSimic%5D+%5BGrowth%5D+%5BChamber%5D) 1 [Sunpetal Grove](https://web.archive.org/web/20120110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSunpetal%5D+%5BGrove%5D) 1 [Terramorphic Expanse](https://web.archive.org/web/20120110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTerramorphic%5D+%5BExpanse%5D) 8 [Plains](https://web.archive.org/web/20120110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 4 [Island](https://web.archive.org/web/20120110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 4 [Forest](https://web.archive.org/web/20120110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 
-
-59 Cards 
-
-##### White (15)
-
-1 [Doomed Traveler](https://web.archive.org/web/20120110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDoomed%5D+%5BTraveler%5D) 1 [Icatian Crier](https://web.archive.org/web/20120110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIcatian%5D+%5BCrier%5D) 1 [Geist-Honored Monk](https://web.archive.org/web/20120110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGeist-Honored%5D+%5BMonk%5D) 1 [Enlightened Tutor](https://web.archive.org/web/20120110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEnlightened%5D+%5BTutor%5D) 1 [Spiritual Visit](https://web.archive.org/web/20120110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpiritual%5D+%5BVisit%5D) 1 [Idyllic Tutor](https://web.archive.org/web/20120110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIdyllic%5D+%5BTutor%5D) 1 [Raise the Alarm](https://web.archive.org/web/20120110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRaise%5D+%5Bthe%5D+%5BAlarm%5D) 1 [Midnight Haunting](https://web.archive.org/web/20120110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMidnight%5D+%5BHaunting%5D) 1 [March of Souls](https://web.archive.org/web/20120110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMarch%5D+%5Bof%5D+%5BSouls%5D) 1 [Mobilization](https://web.archive.org/web/20120110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMobilization%5D) 1 [Master's Call](https://web.archive.org/web/20120110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMaster%5D+%5BCall%5D) 1 [Cenn's Enlistment](https://web.archive.org/web/20120110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCenn%5D+%5BEnlistment%5D) 1 [Congregate](https://web.archive.org/web/20120110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCongregate%5D) 1 [Cornered Market](https://web.archive.org/web/20120110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCornered%5D+%5BMarket%5D) 1 [Elspeth Tirel](https://web.archive.org/web/20120110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElspeth%5D+%5BTirel%5D) 
-
-##### Blue (12)
-
-1 [Cackling Counterpart](https://web.archive.org/web/20120110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCackling%5D+%5BCounterpart%5D) 1 [Notorious Throng](https://web.archive.org/web/20120110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNotorious%5D+%5BThrong%5D) 1 [Rite of Replication](https://web.archive.org/web/20120110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRite%5D+%5Bof%5D+%5BReplication%5D) 4 [Overburden](https://web.archive.org/web/20120110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOverburden%5D) 4 [Teferi's Realm](https://web.archive.org/web/20120110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTeferi%5D+%5BRealm%5D) 1 [Bazaar of Wonders](https://web.archive.org/web/20120110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBazaar%5D+%5Bof%5D+%5BWonders%5D) 
-
-##### Green (4)
-
-1 [Sprout Swarm](https://web.archive.org/web/20120110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSprout%5D+%5BSwarm%5D) 1 [Beacon of Creation](https://web.archive.org/web/20120110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBeacon%5D+%5Bof%5D+%5BCreation%5D) 1 [Parallel Lives](https://web.archive.org/web/20120110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BParallel%5D+%5BLives%5D) 1 [Doubling Season](https://web.archive.org/web/20120110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDoubling%5D+%5BSeason%5D) 
-
-##### Multi colored (1)
-
-1 [Bant Sojourners](https://web.archive.org/web/20120110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBant%5D+%5BSojourners%5D) 
-
-##### Colorless (27)
-
-1 [Azorius Chancery](https://web.archive.org/web/20120110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAzorius%5D+%5BChancery%5D) 1 [Evolving Wilds](https://web.archive.org/web/20120110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEvolving%5D+%5BWilds%5D) 1 [Glacial Fortress](https://web.archive.org/web/20120110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGlacial%5D+%5BFortress%5D) 1 [Hinterland Harbor](https://web.archive.org/web/20120110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHinterland%5D+%5BHarbor%5D) 1 [Selesnya Sanctuary](https://web.archive.org/web/20120110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSelesnya%5D+%5BSanctuary%5D) 1 [Simic Growth Chamber](https://web.archive.org/web/20120110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSimic%5D+%5BGrowth%5D+%5BChamber%5D) 1 [Sunpetal Grove](https://web.archive.org/web/20120110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSunpetal%5D+%5BGrove%5D) 1 [Terramorphic Expanse](https://web.archive.org/web/20120110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTerramorphic%5D+%5BExpanse%5D) 8 [Plains](https://web.archive.org/web/20120110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 4 [Island](https://web.archive.org/web/20120110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 4 [Forest](https://web.archive.org/web/20120110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 1 [Origin Spellbomb](https://web.archive.org/web/20120110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOrigin%5D+%5BSpellbomb%5D) 1 [Flayer Husk](https://web.archive.org/web/20120110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlayer%5D+%5BHusk%5D) 1 [Shrine of Loyal Legions](https://web.archive.org/web/20120110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShrine%5D+%5Bof%5D+%5BLoyal%5D+%5BLegions%5D) 
-
-59 Cards 
-
-##### 1 (5)
-
-1 [Doomed Traveler](https://web.archive.org/web/20120110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDoomed%5D+%5BTraveler%5D) 1 [Enlightened Tutor](https://web.archive.org/web/20120110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEnlightened%5D+%5BTutor%5D) 1 [Origin Spellbomb](https://web.archive.org/web/20120110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOrigin%5D+%5BSpellbomb%5D) 1 [Spiritual Visit](https://web.archive.org/web/20120110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpiritual%5D+%5BVisit%5D) 1 [Flayer Husk](https://web.archive.org/web/20120110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlayer%5D+%5BHusk%5D) 
-
-##### 2 (7)
-
-1 [Raise the Alarm](https://web.archive.org/web/20120110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRaise%5D+%5Bthe%5D+%5BAlarm%5D) 1 [Shrine of Loyal Legions](https://web.archive.org/web/20120110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShrine%5D+%5Bof%5D+%5BLoyal%5D+%5BLegions%5D) 1 [Sprout Swarm](https://web.archive.org/web/20120110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSprout%5D+%5BSwarm%5D) 4 [Overburden](https://web.archive.org/web/20120110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOverburden%5D) 
-
-##### 3 (11)
-
-1 [Icatian Crier](https://web.archive.org/web/20120110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIcatian%5D+%5BCrier%5D) 1 [Idyllic Tutor](https://web.archive.org/web/20120110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIdyllic%5D+%5BTutor%5D) 1 [Midnight Haunting](https://web.archive.org/web/20120110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMidnight%5D+%5BHaunting%5D) 1 [Cackling Counterpart](https://web.archive.org/web/20120110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCackling%5D+%5BCounterpart%5D) 1 [Mobilization](https://web.archive.org/web/20120110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMobilization%5D) 1 [Master's Call](https://web.archive.org/web/20120110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMaster%5D+%5BCall%5D) 1 [Cornered Market](https://web.archive.org/web/20120110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCornered%5D+%5BMarket%5D) 4 [Teferi's Realm](https://web.archive.org/web/20120110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTeferi%5D+%5BRealm%5D) 
-
-##### 4 (7)
-
-1 [Bant Sojourners](https://web.archive.org/web/20120110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBant%5D+%5BSojourners%5D) 1 [Beacon of Creation](https://web.archive.org/web/20120110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBeacon%5D+%5Bof%5D+%5BCreation%5D) 1 [Cenn's Enlistment](https://web.archive.org/web/20120110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCenn%5D+%5BEnlistment%5D) 1 [Congregate](https://web.archive.org/web/20120110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCongregate%5D) 1 [Notorious Throng](https://web.archive.org/web/20120110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNotorious%5D+%5BThrong%5D) 1 [Rite of Replication](https://web.archive.org/web/20120110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRite%5D+%5Bof%5D+%5BReplication%5D) 1 [Parallel Lives](https://web.archive.org/web/20120110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BParallel%5D+%5BLives%5D) 
-
-##### 5 (5)
-
-1 [Geist-Honored Monk](https://web.archive.org/web/20120110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGeist-Honored%5D+%5BMonk%5D) 1 [March of Souls](https://web.archive.org/web/20120110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMarch%5D+%5Bof%5D+%5BSouls%5D) 1 [Doubling Season](https://web.archive.org/web/20120110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDoubling%5D+%5BSeason%5D) 1 [Bazaar of Wonders](https://web.archive.org/web/20120110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBazaar%5D+%5Bof%5D+%5BWonders%5D) 1 [Elspeth Tirel](https://web.archive.org/web/20120110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElspeth%5D+%5BTirel%5D) 
-
-35 Cards 
-
-##### Common (28)
-
-1 [Evolving Wilds](https://web.archive.org/web/20120110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEvolving%5D+%5BWilds%5D) 1 [Terramorphic Expanse](https://web.archive.org/web/20120110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTerramorphic%5D+%5BExpanse%5D) 8 [Plains](https://web.archive.org/web/20120110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 4 [Island](https://web.archive.org/web/20120110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 4 [Forest](https://web.archive.org/web/20120110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 1 [Doomed Traveler](https://web.archive.org/web/20120110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDoomed%5D+%5BTraveler%5D) 1 [Icatian Crier](https://web.archive.org/web/20120110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIcatian%5D+%5BCrier%5D) 1 [Bant Sojourners](https://web.archive.org/web/20120110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBant%5D+%5BSojourners%5D) 1 [Origin Spellbomb](https://web.archive.org/web/20120110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOrigin%5D+%5BSpellbomb%5D) 1 [Spiritual Visit](https://web.archive.org/web/20120110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpiritual%5D+%5BVisit%5D) 1 [Raise the Alarm](https://web.archive.org/web/20120110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRaise%5D+%5Bthe%5D+%5BAlarm%5D) 1 [Flayer Husk](https://web.archive.org/web/20120110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlayer%5D+%5BHusk%5D) 1 [Sprout Swarm](https://web.archive.org/web/20120110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSprout%5D+%5BSwarm%5D) 1 [Master's Call](https://web.archive.org/web/20120110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMaster%5D+%5BCall%5D) 1 [Cenn's Enlistment](https://web.archive.org/web/20120110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCenn%5D+%5BEnlistment%5D) 
-
-##### Uncommon (7)
-
-1 [Azorius Chancery](https://web.archive.org/web/20120110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAzorius%5D+%5BChancery%5D) 1 [Selesnya Sanctuary](https://web.archive.org/web/20120110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSelesnya%5D+%5BSanctuary%5D) 1 [Simic Growth Chamber](https://web.archive.org/web/20120110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSimic%5D+%5BGrowth%5D+%5BChamber%5D) 1 [Enlightened Tutor](https://web.archive.org/web/20120110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEnlightened%5D+%5BTutor%5D) 1 [Shrine of Loyal Legions](https://web.archive.org/web/20120110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShrine%5D+%5Bof%5D+%5BLoyal%5D+%5BLegions%5D) 1 [Midnight Haunting](https://web.archive.org/web/20120110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMidnight%5D+%5BHaunting%5D) 1 [Congregate](https://web.archive.org/web/20120110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCongregate%5D) 
-
-##### Rare (22)
-
-1 [Glacial Fortress](https://web.archive.org/web/20120110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGlacial%5D+%5BFortress%5D) 1 [Hinterland Harbor](https://web.archive.org/web/20120110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHinterland%5D+%5BHarbor%5D) 1 [Sunpetal Grove](https://web.archive.org/web/20120110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSunpetal%5D+%5BGrove%5D) 1 [Geist-Honored Monk](https://web.archive.org/web/20120110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGeist-Honored%5D+%5BMonk%5D) 1 [Idyllic Tutor](https://web.archive.org/web/20120110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIdyllic%5D+%5BTutor%5D) 1 [Cackling Counterpart](https://web.archive.org/web/20120110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCackling%5D+%5BCounterpart%5D) 1 [March of Souls](https://web.archive.org/web/20120110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMarch%5D+%5Bof%5D+%5BSouls%5D) 1 [Mobilization](https://web.archive.org/web/20120110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMobilization%5D) 1 [Beacon of Creation](https://web.archive.org/web/20120110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBeacon%5D+%5Bof%5D+%5BCreation%5D) 1 [Notorious Throng](https://web.archive.org/web/20120110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNotorious%5D+%5BThrong%5D) 1 [Rite of Replication](https://web.archive.org/web/20120110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRite%5D+%5Bof%5D+%5BReplication%5D) 1 [Parallel Lives](https://web.archive.org/web/20120110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BParallel%5D+%5BLives%5D) 4 [Overburden](https://web.archive.org/web/20120110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOverburden%5D) 1 [Cornered Market](https://web.archive.org/web/20120110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCornered%5D+%5BMarket%5D) 4 [Teferi's Realm](https://web.archive.org/web/20120110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTeferi%5D+%5BRealm%5D) 1 [Bazaar of Wonders](https://web.archive.org/web/20120110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBazaar%5D+%5Bof%5D+%5BWonders%5D) 
-
-##### Mythic (2)
-
-1 [Doubling Season](https://web.archive.org/web/20120110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDoubling%5D+%5BSeason%5D) 1 [Elspeth Tirel](https://web.archive.org/web/20120110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElspeth%5D+%5BTirel%5D) 
-
-59 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Azorius+Chancery)
-
-[Deal Another Hand](https://web.archive.org/web/20120110000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Raise+the+Alarm)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Midnight+Haunting)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Selesnya+Sanctuary)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Glacial+Fortress)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Bazaar+of+Wonders)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Azorius+Chancery)
-
-a:40:{i:0;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Azorius Chancery";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";}i:1;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Evolving Wilds";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";}i:2;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Glacial Fortress";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";}i:3;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Hinterland Harbor";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";}i:4;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Selesnya Sanctuary";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";}i:5;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Simic Growth Chamber";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";}i:6;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Sunpetal Grove";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";}i:7;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Terramorphic Expanse";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";}i:8;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Plains";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"8";}i:9;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Island";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";}i:10;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Forest";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";}i:11;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Doomed Traveler";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:12;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Icatian Crier";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:13;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Bant Sojourners";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:14;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Geist-Honored Monk";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:15;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Enlightened Tutor";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";}i:16;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Origin Spellbomb";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"1";}i:17;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Spiritual Visit";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";}i:18;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Idyllic Tutor";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";}i:19;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Raise the Alarm";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";}i:20;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Flayer Husk";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"1";}i:21;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:23:"Shrine of Loyal Legions";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"1";}i:22;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Sprout Swarm";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";}i:23;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Midnight Haunting";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";}i:24;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Cackling Counterpart";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";}i:25;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"March of Souls";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";}i:26;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Mobilization";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"1";}i:27;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Master's Call";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";}i:28;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Beacon of Creation";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";}i:29;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Cenn's Enlistment";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";}i:30;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Congregate";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";}i:31;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Notorious Throng";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";}i:32;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Rite of Replication";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";}i:33;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Parallel Lives";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"1";}i:34;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Doubling Season";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"1";}i:35;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Overburden";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"4";}i:36;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Cornered Market";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"1";}i:37;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Teferi's Realm";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"4";}i:38;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Bazaar of Wonders";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"1";}i:39;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Elspeth Tirel";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:12:"planeswalker";s:10:"deck\_count";s:1:"1";}} 
+<section class="archive-deck" data-deck id="tricky_tokens">
+<h2>Tricky Tokens</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (59)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Planeswalker (1)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElspeth%5D+%5BTirel%5D">Elspeth Tirel</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Creature (4)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDoomed%5D+%5BTraveler%5D">Doomed Traveler</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIcatian%5D+%5BCrier%5D">Icatian Crier</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBant%5D+%5BSojourners%5D">Bant Sojourners</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGeist-Honored%5D+%5BMonk%5D">Geist-Honored Monk</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (6)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIdyllic%5D+%5BTutor%5D">Idyllic Tutor</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMarch%5D+%5Bof%5D+%5BSouls%5D">March of Souls</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBeacon%5D+%5Bof%5D+%5BCreation%5D">Beacon of Creation</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCenn%5D+%5BEnlistment%5D">Cenn's Enlistment</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNotorious%5D+%5BThrong%5D">Notorious Throng</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRite%5D+%5Bof%5D+%5BReplication%5D">Rite of Replication</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (8)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEnlightened%5D+%5BTutor%5D">Enlightened Tutor</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpiritual%5D+%5BVisit%5D">Spiritual Visit</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRaise%5D+%5Bthe%5D+%5BAlarm%5D">Raise the Alarm</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSprout%5D+%5BSwarm%5D">Sprout Swarm</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMidnight%5D+%5BHaunting%5D">Midnight Haunting</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCackling%5D+%5BCounterpart%5D">Cackling Counterpart</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMaster%5D+%5BCall%5D">Master's Call</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCongregate%5D">Congregate</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (3)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOrigin%5D+%5BSpellbomb%5D">Origin Spellbomb</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlayer%5D+%5BHusk%5D">Flayer Husk</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShrine%5D+%5Bof%5D+%5BLoyal%5D+%5BLegions%5D">Shrine of Loyal Legions</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (13)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMobilization%5D">Mobilization</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BParallel%5D+%5BLives%5D">Parallel Lives</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDoubling%5D+%5BSeason%5D">Doubling Season</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOverburden%5D">Overburden</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCornered%5D+%5BMarket%5D">Cornered Market</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTeferi%5D+%5BRealm%5D">Teferi's Realm</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBazaar%5D+%5Bof%5D+%5BWonders%5D">Bazaar of Wonders</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (24)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAzorius%5D+%5BChancery%5D">Azorius Chancery</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEvolving%5D+%5BWilds%5D">Evolving Wilds</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGlacial%5D+%5BFortress%5D">Glacial Fortress</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHinterland%5D+%5BHarbor%5D">Hinterland Harbor</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSelesnya%5D+%5BSanctuary%5D">Selesnya Sanctuary</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSimic%5D+%5BGrowth%5D+%5BChamber%5D">Simic Growth Chamber</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSunpetal%5D+%5BGrove%5D">Sunpetal Grove</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTerramorphic%5D+%5BExpanse%5D">Terramorphic Expanse</a></li>
+<li data-quantity="8"><span class="archive-deck-quantity">8</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D">Plains</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D">Island</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D">Forest</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
   
 
@@ -381,101 +321,52 @@ There's something else that's special about Increasing Devotion. It doesn't make
 
 Everything.
 
-#### Uprising
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (28)
-
-2 [Angelic Overseer](https://web.archive.org/web/20120110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAngelic%5D+%5BOverseer%5D) 2 [Fiend Hunter](https://web.archive.org/web/20120110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFiend%5D+%5BHunter%5D) 4 [Selfless Cathar](https://web.archive.org/web/20120110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSelfless%5D+%5BCathar%5D) 4 [Champion of the Parish](https://web.archive.org/web/20120110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChampion%5D+%5Bof%5D+%5Bthe%5D+%5BParish%5D) 1 [Mikaeus, the Lunarch](https://web.archive.org/web/20120110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMikaeus,%5D+%5Bthe%5D+%5BLunarch%5D) 4 [Hamlet Captain](https://web.archive.org/web/20120110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHamlet%5D+%5BCaptain%5D) 4 [Mayor of Avabruck](https://web.archive.org/web/20120110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMayor%5D+%5Bof%5D+%5BAvabruck%5D) 4 [Mentor of the Meek](https://web.archive.org/web/20120110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMentor%5D+%5Bof%5D+%5Bthe%5D+%5BMeek%5D) 3 [Citanul Hierophants](https://web.archive.org/web/20120110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCitanul%5D+%5BHierophants%5D) 
-
-##### Artifact (2)
-
-2 [Eldrazi Monument](https://web.archive.org/web/20120110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEldrazi%5D+%5BMonument%5D) 
-
-##### Enchantment (3)
-
-3 [Bonds of Faith](https://web.archive.org/web/20120110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBonds%5D+%5Bof%5D+%5BFaith%5D) 
-
-##### Land (24)
-
-3 [Gavony Township](https://web.archive.org/web/20120110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGavony%5D+%5BTownship%5D) 2 [Selesnya Sanctuary](https://web.archive.org/web/20120110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSelesnya%5D+%5BSanctuary%5D) 4 [Sunpetal Grove](https://web.archive.org/web/20120110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSunpetal%5D+%5BGrove%5D) 8 [Plains](https://web.archive.org/web/20120110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 7 [Forest](https://web.archive.org/web/20120110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 
-
-57 Cards 
-
-##### White (20)
-
-2 [Angelic Overseer](https://web.archive.org/web/20120110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAngelic%5D+%5BOverseer%5D) 2 [Fiend Hunter](https://web.archive.org/web/20120110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFiend%5D+%5BHunter%5D) 4 [Selfless Cathar](https://web.archive.org/web/20120110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSelfless%5D+%5BCathar%5D) 4 [Champion of the Parish](https://web.archive.org/web/20120110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChampion%5D+%5Bof%5D+%5Bthe%5D+%5BParish%5D) 1 [Mikaeus, the Lunarch](https://web.archive.org/web/20120110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMikaeus,%5D+%5Bthe%5D+%5BLunarch%5D) 4 [Mentor of the Meek](https://web.archive.org/web/20120110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMentor%5D+%5Bof%5D+%5Bthe%5D+%5BMeek%5D) 3 [Bonds of Faith](https://web.archive.org/web/20120110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBonds%5D+%5Bof%5D+%5BFaith%5D) 
-
-##### Green (11)
-
-4 [Hamlet Captain](https://web.archive.org/web/20120110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHamlet%5D+%5BCaptain%5D) 4 [Mayor of Avabruck](https://web.archive.org/web/20120110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMayor%5D+%5Bof%5D+%5BAvabruck%5D) 3 [Citanul Hierophants](https://web.archive.org/web/20120110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCitanul%5D+%5BHierophants%5D) 
-
-##### Colorless (26)
-
-3 [Gavony Township](https://web.archive.org/web/20120110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGavony%5D+%5BTownship%5D) 2 [Selesnya Sanctuary](https://web.archive.org/web/20120110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSelesnya%5D+%5BSanctuary%5D) 4 [Sunpetal Grove](https://web.archive.org/web/20120110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSunpetal%5D+%5BGrove%5D) 8 [Plains](https://web.archive.org/web/20120110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 7 [Forest](https://web.archive.org/web/20120110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 2 [Eldrazi Monument](https://web.archive.org/web/20120110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEldrazi%5D+%5BMonument%5D) 
-
-57 Cards 
-
-##### 1 (9)
-
-4 [Selfless Cathar](https://web.archive.org/web/20120110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSelfless%5D+%5BCathar%5D) 4 [Champion of the Parish](https://web.archive.org/web/20120110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChampion%5D+%5Bof%5D+%5Bthe%5D+%5BParish%5D) 1 [Mikaeus, the Lunarch](https://web.archive.org/web/20120110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMikaeus,%5D+%5Bthe%5D+%5BLunarch%5D) 
-
-##### 2 (11)
-
-4 [Hamlet Captain](https://web.archive.org/web/20120110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHamlet%5D+%5BCaptain%5D) 4 [Mayor of Avabruck](https://web.archive.org/web/20120110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMayor%5D+%5Bof%5D+%5BAvabruck%5D) 3 [Bonds of Faith](https://web.archive.org/web/20120110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBonds%5D+%5Bof%5D+%5BFaith%5D) 
-
-##### 3 (6)
-
-2 [Fiend Hunter](https://web.archive.org/web/20120110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFiend%5D+%5BHunter%5D) 4 [Mentor of the Meek](https://web.archive.org/web/20120110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMentor%5D+%5Bof%5D+%5Bthe%5D+%5BMeek%5D) 
-
-##### 4 (3)
-
-3 [Citanul Hierophants](https://web.archive.org/web/20120110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCitanul%5D+%5BHierophants%5D) 
-
-##### 5 (4)
-
-2 [Angelic Overseer](https://web.archive.org/web/20120110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAngelic%5D+%5BOverseer%5D) 2 [Eldrazi Monument](https://web.archive.org/web/20120110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEldrazi%5D+%5BMonument%5D) 
-
-33 Cards 
-
-##### Common (22)
-
-8 [Plains](https://web.archive.org/web/20120110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 7 [Forest](https://web.archive.org/web/20120110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 4 [Selfless Cathar](https://web.archive.org/web/20120110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSelfless%5D+%5BCathar%5D) 3 [Bonds of Faith](https://web.archive.org/web/20120110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBonds%5D+%5Bof%5D+%5BFaith%5D) 
-
-##### Uncommon (8)
-
-2 [Selesnya Sanctuary](https://web.archive.org/web/20120110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSelesnya%5D+%5BSanctuary%5D) 2 [Fiend Hunter](https://web.archive.org/web/20120110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFiend%5D+%5BHunter%5D) 4 [Hamlet Captain](https://web.archive.org/web/20120110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHamlet%5D+%5BCaptain%5D) 
-
-##### Rare (22)
-
-3 [Gavony Township](https://web.archive.org/web/20120110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGavony%5D+%5BTownship%5D) 4 [Sunpetal Grove](https://web.archive.org/web/20120110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSunpetal%5D+%5BGrove%5D) 4 [Champion of the Parish](https://web.archive.org/web/20120110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChampion%5D+%5Bof%5D+%5Bthe%5D+%5BParish%5D) 4 [Mayor of Avabruck](https://web.archive.org/web/20120110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMayor%5D+%5Bof%5D+%5BAvabruck%5D) 4 [Mentor of the Meek](https://web.archive.org/web/20120110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMentor%5D+%5Bof%5D+%5Bthe%5D+%5BMeek%5D) 3 [Citanul Hierophants](https://web.archive.org/web/20120110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCitanul%5D+%5BHierophants%5D) 
-
-##### Mythic (5)
-
-2 [Angelic Overseer](https://web.archive.org/web/20120110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAngelic%5D+%5BOverseer%5D) 1 [Mikaeus, the Lunarch](https://web.archive.org/web/20120110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMikaeus,%5D+%5Bthe%5D+%5BLunarch%5D) 2 [Eldrazi Monument](https://web.archive.org/web/20120110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEldrazi%5D+%5BMonument%5D) 
-
-57 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Gavony+Township)
-
-[Deal Another Hand](https://web.archive.org/web/20120110000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Selfless+Cathar)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Selfless+Cathar)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Champion+of+the+Parish)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Selfless+Cathar)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Sunpetal+Grove)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Citanul+Hierophants)
-
-a:16:{i:0;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Gavony Township";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"3";}i:1;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Selesnya Sanctuary";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"2";}i:2;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Sunpetal Grove";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";}i:3;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Plains";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"8";}i:4;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Forest";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"7";}i:5;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Angelic Overseer";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";}i:6;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Fiend Hunter";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";}i:7;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Selfless Cathar";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:8;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:22:"Champion of the Parish";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:9;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Mikaeus, the Lunarch";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:10;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Hamlet Captain";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:11;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Mayor of Avabruck";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:12;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Mentor of the Meek";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:13;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Citanul Hierophants";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";}i:14;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Bonds of Faith";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"3";}i:15;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Eldrazi Monument";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"2";}} 
+<section class="archive-deck" data-deck id="uprising">
+<h2>Uprising</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (57)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (28)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAngelic%5D+%5BOverseer%5D">Angelic Overseer</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFiend%5D+%5BHunter%5D">Fiend Hunter</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSelfless%5D+%5BCathar%5D">Selfless Cathar</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChampion%5D+%5Bof%5D+%5Bthe%5D+%5BParish%5D">Champion of the Parish</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMikaeus,%5D+%5Bthe%5D+%5BLunarch%5D">Mikaeus, the Lunarch</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHamlet%5D+%5BCaptain%5D">Hamlet Captain</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMayor%5D+%5Bof%5D+%5BAvabruck%5D">Mayor of Avabruck</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMentor%5D+%5Bof%5D+%5Bthe%5D+%5BMeek%5D">Mentor of the Meek</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCitanul%5D+%5BHierophants%5D">Citanul Hierophants</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (2)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEldrazi%5D+%5BMonument%5D">Eldrazi Monument</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (3)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBonds%5D+%5Bof%5D+%5BFaith%5D">Bonds of Faith</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (24)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGavony%5D+%5BTownship%5D">Gavony Township</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSelesnya%5D+%5BSanctuary%5D">Selesnya Sanctuary</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSunpetal%5D+%5BGrove%5D">Sunpetal Grove</a></li>
+<li data-quantity="8"><span class="archive-deck-quantity">8</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D">Plains</a></li>
+<li data-quantity="7"><span class="archive-deck-quantity">7</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D">Forest</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
   
 
@@ -483,105 +374,64 @@ This is the humanity of Innistrad in a can. You have your small fries doing big 
 
 But just rallying the masses isn't enough. It's what you do with them that makes the difference.
 
-#### Angry Humans
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (13)
-
-4 [Mogg War Marshal](https://web.archive.org/web/20120110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMogg%5D+%5BWar%5D+%5BMarshal%5D) 4 [Doomed Traveler](https://web.archive.org/web/20120110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDoomed%5D+%5BTraveler%5D) 3 [Academy Rector](https://web.archive.org/web/20120110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAcademy%5D+%5BRector%5D) 2 [Hissing Iguanar](https://web.archive.org/web/20120110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHissing%5D+%5BIguanar%5D) 
-
-##### Sorcery (7)
-
-4 [Dragon Fodder](https://web.archive.org/web/20120110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDragon%5D+%5BFodder%5D) 2 [Spectral Procession](https://web.archive.org/web/20120110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpectral%5D+%5BProcession%5D) 1 [Past in Flames](https://web.archive.org/web/20120110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPast%5D+%5Bin%5D+%5BFlames%5D) 
-
-##### Instant (4)
-
-4 [Raise the Alarm](https://web.archive.org/web/20120110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRaise%5D+%5Bthe%5D+%5BAlarm%5D) 
-
-##### Artifact (5)
-
-2 [Boros Signet](https://web.archive.org/web/20120110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBoros%5D+%5BSignet%5D) 3 [Mind Stone](https://web.archive.org/web/20120110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMind%5D+%5BStone%5D) 
-
-##### Enchantment (5)
-
-4 [Goblin Bombardment](https://web.archive.org/web/20120110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BBombardment%5D) 1 [Pandemonium](https://web.archive.org/web/20120110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPandemonium%5D) 
-
-##### Land (22)
-
-4 [Clifftop Retreat](https://web.archive.org/web/20120110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BClifftop%5D+%5BRetreat%5D) 4 [Sacred Foundry](https://web.archive.org/web/20120110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSacred%5D+%5BFoundry%5D) 4 [Battlefield Forge](https://web.archive.org/web/20120110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBattlefield%5D+%5BForge%5D) 4 [Plains](https://web.archive.org/web/20120110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 4 [Mountain](https://web.archive.org/web/20120110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 2 [Arid Mesa](https://web.archive.org/web/20120110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArid%5D+%5BMesa%5D) 
-
-56 Cards 
-
-##### White (13)
-
-4 [Doomed Traveler](https://web.archive.org/web/20120110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDoomed%5D+%5BTraveler%5D) 3 [Academy Rector](https://web.archive.org/web/20120110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAcademy%5D+%5BRector%5D) 4 [Raise the Alarm](https://web.archive.org/web/20120110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRaise%5D+%5Bthe%5D+%5BAlarm%5D) 2 [Spectral Procession](https://web.archive.org/web/20120110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpectral%5D+%5BProcession%5D) 
-
-##### Red (16)
-
-4 [Mogg War Marshal](https://web.archive.org/web/20120110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMogg%5D+%5BWar%5D+%5BMarshal%5D) 2 [Hissing Iguanar](https://web.archive.org/web/20120110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHissing%5D+%5BIguanar%5D) 4 [Dragon Fodder](https://web.archive.org/web/20120110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDragon%5D+%5BFodder%5D) 1 [Past in Flames](https://web.archive.org/web/20120110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPast%5D+%5Bin%5D+%5BFlames%5D) 4 [Goblin Bombardment](https://web.archive.org/web/20120110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BBombardment%5D) 1 [Pandemonium](https://web.archive.org/web/20120110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPandemonium%5D) 
-
-##### Colorless (27)
-
-4 [Clifftop Retreat](https://web.archive.org/web/20120110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BClifftop%5D+%5BRetreat%5D) 4 [Sacred Foundry](https://web.archive.org/web/20120110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSacred%5D+%5BFoundry%5D) 4 [Battlefield Forge](https://web.archive.org/web/20120110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBattlefield%5D+%5BForge%5D) 4 [Plains](https://web.archive.org/web/20120110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 4 [Mountain](https://web.archive.org/web/20120110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 2 [Arid Mesa](https://web.archive.org/web/20120110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArid%5D+%5BMesa%5D) 2 [Boros Signet](https://web.archive.org/web/20120110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBoros%5D+%5BSignet%5D) 3 [Mind Stone](https://web.archive.org/web/20120110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMind%5D+%5BStone%5D) 
-
-56 Cards 
-
-##### 1 (4)
-
-4 [Doomed Traveler](https://web.archive.org/web/20120110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDoomed%5D+%5BTraveler%5D) 
-
-##### 2 (21)
-
-4 [Mogg War Marshal](https://web.archive.org/web/20120110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMogg%5D+%5BWar%5D+%5BMarshal%5D) 4 [Raise the Alarm](https://web.archive.org/web/20120110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRaise%5D+%5Bthe%5D+%5BAlarm%5D) 4 [Dragon Fodder](https://web.archive.org/web/20120110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDragon%5D+%5BFodder%5D) 2 [Boros Signet](https://web.archive.org/web/20120110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBoros%5D+%5BSignet%5D) 3 [Mind Stone](https://web.archive.org/web/20120110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMind%5D+%5BStone%5D) 4 [Goblin Bombardment](https://web.archive.org/web/20120110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BBombardment%5D) 
-
-##### 3 (2)
-
-2 [Hissing Iguanar](https://web.archive.org/web/20120110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHissing%5D+%5BIguanar%5D) 
-
-##### 4 (5)
-
-3 [Academy Rector](https://web.archive.org/web/20120110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAcademy%5D+%5BRector%5D) 1 [Past in Flames](https://web.archive.org/web/20120110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPast%5D+%5Bin%5D+%5BFlames%5D) 1 [Pandemonium](https://web.archive.org/web/20120110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPandemonium%5D) 
-
-##### 6 (2)
-
-2 [Spectral Procession](https://web.archive.org/web/20120110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpectral%5D+%5BProcession%5D) 
-
-34 Cards 
-
-##### Common (27)
-
-4 [Plains](https://web.archive.org/web/20120110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 4 [Mountain](https://web.archive.org/web/20120110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 4 [Mogg War Marshal](https://web.archive.org/web/20120110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMogg%5D+%5BWar%5D+%5BMarshal%5D) 4 [Doomed Traveler](https://web.archive.org/web/20120110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDoomed%5D+%5BTraveler%5D) 2 [Hissing Iguanar](https://web.archive.org/web/20120110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHissing%5D+%5BIguanar%5D) 4 [Raise the Alarm](https://web.archive.org/web/20120110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRaise%5D+%5Bthe%5D+%5BAlarm%5D) 4 [Dragon Fodder](https://web.archive.org/web/20120110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDragon%5D+%5BFodder%5D) 1 [Past in Flames](https://web.archive.org/web/20120110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPast%5D+%5Bin%5D+%5BFlames%5D) 
-
-##### Uncommon (7)
-
-2 [Spectral Procession](https://web.archive.org/web/20120110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpectral%5D+%5BProcession%5D) 2 [Boros Signet](https://web.archive.org/web/20120110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBoros%5D+%5BSignet%5D) 3 [Mind Stone](https://web.archive.org/web/20120110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMind%5D+%5BStone%5D) 
-
-##### Rare (22)
-
-4 [Clifftop Retreat](https://web.archive.org/web/20120110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BClifftop%5D+%5BRetreat%5D) 4 [Sacred Foundry](https://web.archive.org/web/20120110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSacred%5D+%5BFoundry%5D) 4 [Battlefield Forge](https://web.archive.org/web/20120110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBattlefield%5D+%5BForge%5D) 2 [Arid Mesa](https://web.archive.org/web/20120110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArid%5D+%5BMesa%5D) 3 [Academy Rector](https://web.archive.org/web/20120110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAcademy%5D+%5BRector%5D) 4 [Goblin Bombardment](https://web.archive.org/web/20120110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BBombardment%5D) 1 [Pandemonium](https://web.archive.org/web/20120110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPandemonium%5D) 
-
-56 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Clifftop+Retreat)
-
-[Deal Another Hand](https://web.archive.org/web/20120110000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Spectral+Procession)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Sacred+Foundry)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Dragon+Fodder)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Clifftop+Retreat)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Battlefield+Forge)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Academy+Rector)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Boros+Signet)
-
-a:18:{i:0;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Clifftop Retreat";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";}i:1;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Sacred Foundry";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";}i:2;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Battlefield Forge";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";}i:3;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Plains";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";}i:4;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Mountain";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";}i:5;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Arid Mesa";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"2";}i:6;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Mogg War Marshal";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:7;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Doomed Traveler";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:8;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Academy Rector";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";}i:9;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Hissing Iguanar";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";}i:10;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Raise the Alarm";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";}i:11;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Dragon Fodder";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";}i:12;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Spectral Procession";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"2";}i:13;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Past in Flames";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";}i:14;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Boros Signet";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"2";}i:15;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Mind Stone";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"3";}i:16;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Goblin Bombardment";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"4";}i:17;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Pandemonium";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"1";}} 
+<section class="archive-deck" data-deck id="angry_humans">
+<h2>Angry Humans</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (56)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (13)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMogg%5D+%5BWar%5D+%5BMarshal%5D">Mogg War Marshal</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDoomed%5D+%5BTraveler%5D">Doomed Traveler</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAcademy%5D+%5BRector%5D">Academy Rector</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHissing%5D+%5BIguanar%5D">Hissing Iguanar</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (7)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDragon%5D+%5BFodder%5D">Dragon Fodder</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpectral%5D+%5BProcession%5D">Spectral Procession</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPast%5D+%5Bin%5D+%5BFlames%5D">Past in Flames</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRaise%5D+%5Bthe%5D+%5BAlarm%5D">Raise the Alarm</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (5)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBoros%5D+%5BSignet%5D">Boros Signet</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMind%5D+%5BStone%5D">Mind Stone</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (5)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BBombardment%5D">Goblin Bombardment</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPandemonium%5D">Pandemonium</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (22)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BClifftop%5D+%5BRetreat%5D">Clifftop Retreat</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSacred%5D+%5BFoundry%5D">Sacred Foundry</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBattlefield%5D+%5BForge%5D">Battlefield Forge</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D">Plains</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D">Mountain</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArid%5D+%5BMesa%5D">Arid Mesa</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
   
 

@@ -89,97 +89,54 @@ So what does this card interact with? Color changers (the fear part), creature t
 
 I'm going to start off with a pretty vanilla deck. By the time you can get your claws into some Marrow-Gnawers, you'll have plenty of other *Champions* cards to go along with them and these decks will be obsolete. But this is a deck column, so in the meantime y'all get some decks. Stay with me on this crazy logic train: What if we paired Marrow-Gnawer… with some Rats? Goofy, I know. Specifically, let's have Rats that like to see large numbers of Rats ([Swarm of Rats](https://web.archive.org/web/20040902000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Swarm+of+Rats) and [Pestilence Rats](https://web.archive.org/web/20040902000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pestilence+Rats)). And Rats that like to die ([Disease Carriers](https://web.archive.org/web/20040902000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Disease+Carriers)). And Rats that are good when they come into play but are expendable afterwards ([Ravenous Rats](https://web.archive.org/web/20040902000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ravenous+Rats) and [Chittering Rats](https://web.archive.org/web/20040902000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chittering+Rats)). And cards that make multiple Rats ([Lab Rats](https://web.archive.org/web/20040902000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lab+Rats)). Throw in some support cards, and we've got a deck.
 
-#### New York Basement Apartment
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (23)
-
-4 [Chittering Rats](https://web.archive.org/web/20040902000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChittering%5D+%5BRats%5D) 4 [Disease Carriers](https://web.archive.org/web/20040902000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDisease%5D+%5BCarriers%5D) 3 [Marrow-Gnawer](https://web.archive.org/web/20040902000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMarrow-Gnawer%5D) 4 [Pestilence Rats](https://web.archive.org/web/20040902000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPestilence%5D+%5BRats%5D) 4 [Ravenous Rats](https://web.archive.org/web/20040902000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRavenous%5D+%5BRats%5D) 4 [Swarm of Rats](https://web.archive.org/web/20040902000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwarm%5D+%5Bof%5D+%5BRats%5D) 
-
-##### Sorcery (6)
-
-4 [Consume Spirit](https://web.archive.org/web/20040902000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BConsume%5D+%5BSpirit%5D) 2 [Lab Rats](https://web.archive.org/web/20040902000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLab%5D+%5BRats%5D) 
-
-##### Artifact (4)
-
-2 [Coat of Arms](https://web.archive.org/web/20040902000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCoat%5D+%5Bof%5D+%5BArms%5D) 2 [Jet Medallion](https://web.archive.org/web/20040902000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJet%5D+%5BMedallion%5D) 
-
-##### Enchantment (4)
-
-4 [Phyrexian Arena](https://web.archive.org/web/20040902000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPhyrexian%5D+%5BArena%5D) 
-
-##### Land (23)
-
-19 [Swamp](https://web.archive.org/web/20040902000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 4 [Barren Moor](https://web.archive.org/web/20040902000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBarren%5D+%5BMoor%5D) 
-
-60 Cards 
-
-##### Black (33)
-
-4 [Chittering Rats](https://web.archive.org/web/20040902000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChittering%5D+%5BRats%5D) 4 [Disease Carriers](https://web.archive.org/web/20040902000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDisease%5D+%5BCarriers%5D) 3 [Marrow-Gnawer](https://web.archive.org/web/20040902000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMarrow-Gnawer%5D) 4 [Pestilence Rats](https://web.archive.org/web/20040902000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPestilence%5D+%5BRats%5D) 4 [Ravenous Rats](https://web.archive.org/web/20040902000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRavenous%5D+%5BRats%5D) 4 [Swarm of Rats](https://web.archive.org/web/20040902000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwarm%5D+%5Bof%5D+%5BRats%5D) 4 [Consume Spirit](https://web.archive.org/web/20040902000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BConsume%5D+%5BSpirit%5D) 2 [Lab Rats](https://web.archive.org/web/20040902000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLab%5D+%5BRats%5D) 4 [Phyrexian Arena](https://web.archive.org/web/20040902000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPhyrexian%5D+%5BArena%5D) 
-
-##### Colorless (27)
-
-19 [Swamp](https://web.archive.org/web/20040902000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 4 [Barren Moor](https://web.archive.org/web/20040902000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBarren%5D+%5BMoor%5D) 2 [Coat of Arms](https://web.archive.org/web/20040902000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCoat%5D+%5Bof%5D+%5BArms%5D) 2 [Jet Medallion](https://web.archive.org/web/20040902000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJet%5D+%5BMedallion%5D) 
-
-60 Cards 
-
-##### 1 (2)
-
-2 [Lab Rats](https://web.archive.org/web/20040902000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLab%5D+%5BRats%5D) 
-
-##### 2 (14)
-
-4 [Ravenous Rats](https://web.archive.org/web/20040902000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRavenous%5D+%5BRats%5D) 4 [Swarm of Rats](https://web.archive.org/web/20040902000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwarm%5D+%5Bof%5D+%5BRats%5D) 4 [Consume Spirit](https://web.archive.org/web/20040902000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BConsume%5D+%5BSpirit%5D) 2 [Jet Medallion](https://web.archive.org/web/20040902000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJet%5D+%5BMedallion%5D) 
-
-##### 3 (12)
-
-4 [Chittering Rats](https://web.archive.org/web/20040902000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChittering%5D+%5BRats%5D) 4 [Pestilence Rats](https://web.archive.org/web/20040902000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPestilence%5D+%5BRats%5D) 4 [Phyrexian Arena](https://web.archive.org/web/20040902000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPhyrexian%5D+%5BArena%5D) 
-
-##### 4 (4)
-
-4 [Disease Carriers](https://web.archive.org/web/20040902000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDisease%5D+%5BCarriers%5D) 
-
-##### 5 (5)
-
-3 [Marrow-Gnawer](https://web.archive.org/web/20040902000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMarrow-Gnawer%5D) 2 [Coat of Arms](https://web.archive.org/web/20040902000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCoat%5D+%5Bof%5D+%5BArms%5D) 
-
-37 Cards 
-
-##### Common (37)
-
-19 [Swamp](https://web.archive.org/web/20040902000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 4 [Chittering Rats](https://web.archive.org/web/20040902000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChittering%5D+%5BRats%5D) 4 [Disease Carriers](https://web.archive.org/web/20040902000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDisease%5D+%5BCarriers%5D) 4 [Pestilence Rats](https://web.archive.org/web/20040902000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPestilence%5D+%5BRats%5D) 4 [Ravenous Rats](https://web.archive.org/web/20040902000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRavenous%5D+%5BRats%5D) 2 [Lab Rats](https://web.archive.org/web/20040902000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLab%5D+%5BRats%5D) 
-
-##### Uncommon (12)
-
-4 [Barren Moor](https://web.archive.org/web/20040902000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBarren%5D+%5BMoor%5D) 4 [Swarm of Rats](https://web.archive.org/web/20040902000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwarm%5D+%5Bof%5D+%5BRats%5D) 4 [Consume Spirit](https://web.archive.org/web/20040902000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BConsume%5D+%5BSpirit%5D) 
-
-##### Rare (11)
-
-3 [Marrow-Gnawer](https://web.archive.org/web/20040902000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMarrow-Gnawer%5D) 2 [Coat of Arms](https://web.archive.org/web/20040902000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCoat%5D+%5Bof%5D+%5BArms%5D) 2 [Jet Medallion](https://web.archive.org/web/20040902000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJet%5D+%5BMedallion%5D) 4 [Phyrexian Arena](https://web.archive.org/web/20040902000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPhyrexian%5D+%5BArena%5D) 
-
-60 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-
-[Deal Another Hand](https://web.archive.org/web/20040902000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swarm+of+Rats)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Barren+Moor)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Disease+Carriers)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Ravenous+Rats)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Marrow-Gnawer)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Jet+Medallion)
-
-a:13:{i:0;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"19";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:5:"Swamp";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Barren Moor";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Chittering Rats";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Disease Carriers";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Marrow-Gnawer";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Pestilence Rats";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Ravenous Rats";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Swarm of Rats";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Coat of Arms";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Consume Spirit";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Jet Medallion";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Lab Rats";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Phyrexian Arena";s:22:"field\_card\_image\_front";a:0:{}}}} 
+<section class="archive-deck" data-deck id="new_york_basement_apartment">
+<h2>New York Basement Apartment</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (23)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChittering%5D+%5BRats%5D">Chittering Rats</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDisease%5D+%5BCarriers%5D">Disease Carriers</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMarrow-Gnawer%5D">Marrow-Gnawer</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPestilence%5D+%5BRats%5D">Pestilence Rats</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRavenous%5D+%5BRats%5D">Ravenous Rats</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwarm%5D+%5Bof%5D+%5BRats%5D">Swarm of Rats</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (6)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BConsume%5D+%5BSpirit%5D">Consume Spirit</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLab%5D+%5BRats%5D">Lab Rats</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (4)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCoat%5D+%5Bof%5D+%5BArms%5D">Coat of Arms</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJet%5D+%5BMedallion%5D">Jet Medallion</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPhyrexian%5D+%5BArena%5D">Phyrexian Arena</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (23)</h4>
+<ul>
+<li data-quantity="19"><span class="archive-deck-quantity">19</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D">Swamp</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBarren%5D+%5BMoor%5D">Barren Moor</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
   
 
@@ -197,93 +154,48 @@ Over the past couple of weeks, I've received via electronic Pony Express (or “
 
 Pippo Pappo had the inspired idea of pairing [Relentless Rats](https://web.archive.org/web/20040902000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Relentless+Rats) with [Nantuko Shrine](https://web.archive.org/web/20040902000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nantuko+Shrine). Load up your graveyard with [Relentless Rats](https://web.archive.org/web/20040902000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Relentless+Rats), continue to cast [Relentless Rats](https://web.archive.org/web/20040902000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Relentless+Rats), and you'll quickly amass oodles of Squirrel tokens. You get one Squirrel per Shrine per [Relentless Rats](https://web.archive.org/web/20040902000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Relentless+Rats) in your graveyard, so 3 or 6 or even 12 Squirrels a pop isn't crazy. But just because I can, I'm adding Marrow-Gnawer and [Conspiracy](https://web.archive.org/web/20040902000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Conspiracy) to the mix. Twelve 1/1 tokens at once isn't enough! Turn all your Squirrels into fear-endowed Rats and let Marrow-Gnawer keep sending [Relentless Rats](https://web.archive.org/web/20040902000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Relentless+Rats) to your graveyard. Hey, a rodent is a rodent, right?
 
-#### Rodentology
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (24)
-
-17 [Relentless Rats](https://web.archive.org/web/20040902000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRelentless%5D+%5BRats%5D) 4 [Hermit Druid](https://web.archive.org/web/20040902000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHermit%5D+%5BDruid%5D) 3 [Marrow-Gnawer](https://web.archive.org/web/20040902000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMarrow-Gnawer%5D) 
-
-##### Sorcery (5)
-
-4 [Buried Alive](https://web.archive.org/web/20040902000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBuried%5D+%5BAlive%5D) 1 [Diabolic Tutor](https://web.archive.org/web/20040902000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDiabolic%5D+%5BTutor%5D) 
-
-##### Enchantment (7)
-
-4 [Nantuko Shrine](https://web.archive.org/web/20040902000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNantuko%5D+%5BShrine%5D) 3 [Conspiracy](https://web.archive.org/web/20040902000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BConspiracy%5D) 
-
-##### Land (24)
-
-11 [Swamp](https://web.archive.org/web/20040902000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 3 [Grand Coliseum](https://web.archive.org/web/20040902000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrand%5D+%5BColiseum%5D) 4 [Tainted Wood](https://web.archive.org/web/20040902000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTainted%5D+%5BWood%5D) 2 [Mirrodin's Core](https://web.archive.org/web/20040902000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMirrodin%5D+%5BCore%5D) 4 [Llanowar Wastes](https://web.archive.org/web/20040902000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLlanowar%5D+%5BWastes%5D) 
-
-60 Cards 
-
-##### Black (28)
-
-17 [Relentless Rats](https://web.archive.org/web/20040902000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRelentless%5D+%5BRats%5D) 3 [Marrow-Gnawer](https://web.archive.org/web/20040902000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMarrow-Gnawer%5D) 4 [Buried Alive](https://web.archive.org/web/20040902000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBuried%5D+%5BAlive%5D) 3 [Conspiracy](https://web.archive.org/web/20040902000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BConspiracy%5D) 1 [Diabolic Tutor](https://web.archive.org/web/20040902000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDiabolic%5D+%5BTutor%5D) 
-
-##### Green (8)
-
-4 [Hermit Druid](https://web.archive.org/web/20040902000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHermit%5D+%5BDruid%5D) 4 [Nantuko Shrine](https://web.archive.org/web/20040902000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNantuko%5D+%5BShrine%5D) 
-
-##### Colorless (24)
-
-11 [Swamp](https://web.archive.org/web/20040902000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 3 [Grand Coliseum](https://web.archive.org/web/20040902000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrand%5D+%5BColiseum%5D) 4 [Tainted Wood](https://web.archive.org/web/20040902000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTainted%5D+%5BWood%5D) 2 [Mirrodin's Core](https://web.archive.org/web/20040902000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMirrodin%5D+%5BCore%5D) 4 [Llanowar Wastes](https://web.archive.org/web/20040902000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLlanowar%5D+%5BWastes%5D) 
-
-60 Cards 
-
-##### 2 (4)
-
-4 [Hermit Druid](https://web.archive.org/web/20040902000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHermit%5D+%5BDruid%5D) 
-
-##### 3 (25)
-
-17 [Relentless Rats](https://web.archive.org/web/20040902000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRelentless%5D+%5BRats%5D) 4 [Nantuko Shrine](https://web.archive.org/web/20040902000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNantuko%5D+%5BShrine%5D) 4 [Buried Alive](https://web.archive.org/web/20040902000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBuried%5D+%5BAlive%5D) 
-
-##### 4 (1)
-
-1 [Diabolic Tutor](https://web.archive.org/web/20040902000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDiabolic%5D+%5BTutor%5D) 
-
-##### 5 (6)
-
-3 [Marrow-Gnawer](https://web.archive.org/web/20040902000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMarrow-Gnawer%5D) 3 [Conspiracy](https://web.archive.org/web/20040902000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BConspiracy%5D) 
-
-36 Cards 
-
-##### Common (31)
-
-11 [Swamp](https://web.archive.org/web/20040902000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 17 [Relentless Rats](https://web.archive.org/web/20040902000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRelentless%5D+%5BRats%5D) 3 [Conspiracy](https://web.archive.org/web/20040902000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BConspiracy%5D) 
-
-##### Uncommon (15)
-
-4 [Tainted Wood](https://web.archive.org/web/20040902000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTainted%5D+%5BWood%5D) 2 [Mirrodin's Core](https://web.archive.org/web/20040902000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMirrodin%5D+%5BCore%5D) 4 [Hermit Druid](https://web.archive.org/web/20040902000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHermit%5D+%5BDruid%5D) 4 [Buried Alive](https://web.archive.org/web/20040902000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBuried%5D+%5BAlive%5D) 1 [Diabolic Tutor](https://web.archive.org/web/20040902000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDiabolic%5D+%5BTutor%5D) 
-
-##### Rare (14)
-
-3 [Grand Coliseum](https://web.archive.org/web/20040902000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrand%5D+%5BColiseum%5D) 4 [Llanowar Wastes](https://web.archive.org/web/20040902000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLlanowar%5D+%5BWastes%5D) 3 [Marrow-Gnawer](https://web.archive.org/web/20040902000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMarrow-Gnawer%5D) 4 [Nantuko Shrine](https://web.archive.org/web/20040902000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNantuko%5D+%5BShrine%5D) 
-
-60 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-
-[Deal Another Hand](https://web.archive.org/web/20040902000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Hermit+Druid)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Relentless+Rats)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mirrodin%27s+Core)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Grand+Coliseum)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Marrow-Gnawer)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Relentless+Rats)
-
-a:12:{i:0;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"11";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:5:"Swamp";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Grand Coliseum";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Tainted Wood";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Mirrodin's Core";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Llanowar Wastes";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:2:"17";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Relentless Rats";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Hermit Druid";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Marrow-Gnawer";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Nantuko Shrine";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Buried Alive";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Conspiracy";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Diabolic Tutor";s:22:"field\_card\_image\_front";a:0:{}}}} 
+<section class="archive-deck" data-deck id="rodentology">
+<h2>Rodentology</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (24)</h4>
+<ul>
+<li data-quantity="17"><span class="archive-deck-quantity">17</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRelentless%5D+%5BRats%5D">Relentless Rats</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHermit%5D+%5BDruid%5D">Hermit Druid</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMarrow-Gnawer%5D">Marrow-Gnawer</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (5)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBuried%5D+%5BAlive%5D">Buried Alive</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDiabolic%5D+%5BTutor%5D">Diabolic Tutor</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (7)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNantuko%5D+%5BShrine%5D">Nantuko Shrine</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BConspiracy%5D">Conspiracy</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (24)</h4>
+<ul>
+<li data-quantity="11"><span class="archive-deck-quantity">11</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D">Swamp</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrand%5D+%5BColiseum%5D">Grand Coliseum</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTainted%5D+%5BWood%5D">Tainted Wood</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMirrodin%5D+%5BCore%5D">Mirrodin's Core</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLlanowar%5D+%5BWastes%5D">Llanowar Wastes</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
   
 
@@ -293,101 +205,53 @@ Chris Young's fractured take on [Relentless Rats](https://web.archive.org/web/20
 
 That's a great plan, and Marrow-Gnawer wants to help. Instead of using [Alter Reality](https://web.archive.org/web/20040902000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Alter+Reality), I'm going to use [Shifting Sky](https://web.archive.org/web/20040902000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shifting+Sky) to make all nonland permanents green. The [Verdant Succession](https://web.archive.org/web/20040902000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Verdant+Succession) combo still works, and (as a plan B) Marrow-Gnawer's fear ability is enhanced. Since there are no black creatures anymore, Rats are unblockable except by artifact creatures. And who plays *those*? Marrow-Gnawer + green [Relentless Rats](https://web.archive.org/web/20040902000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Relentless+Rats) + [Verdant Succession](https://web.archive.org/web/20040902000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Verdant+Succession) is good; Marrow-Gnawer + some Rats + [Blasting Station](https://web.archive.org/web/20040902000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blasting+Station) is good. (When X Rat tokens come into play, Blasting Station's untap trigger triggers X times.)
 
-#### Rat of Succession
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (23)
-
-3 [Marrow-Gnawer](https://web.archive.org/web/20040902000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMarrow-Gnawer%5D) 20 [Relentless Rats](https://web.archive.org/web/20040902000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRelentless%5D+%5BRats%5D) 
-
-##### Sorcery (4)
-
-2 [Diabolic Tutor](https://web.archive.org/web/20040902000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDiabolic%5D+%5BTutor%5D) 2 [Patriarch's Bidding](https://web.archive.org/web/20040902000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPatriarch%5D+%5BBidding%5D) 
-
-##### Artifact (3)
-
-3 [Blasting Station](https://web.archive.org/web/20040902000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlasting%5D+%5BStation%5D) 
-
-##### Enchantment (6)
-
-3 [Shifting Sky](https://web.archive.org/web/20040902000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShifting%5D+%5BSky%5D) 3 [Verdant Succession](https://web.archive.org/web/20040902000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVerdant%5D+%5BSuccession%5D) 
-
-##### Land (24)
-
-2 [Mirrodin's Core](https://web.archive.org/web/20040902000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMirrodin%5D+%5BCore%5D) 10 [Swamp](https://web.archive.org/web/20040902000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 4 [Polluted Delta](https://web.archive.org/web/20040902000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPolluted%5D+%5BDelta%5D) 4 [Tainted Wood](https://web.archive.org/web/20040902000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTainted%5D+%5BWood%5D) 4 [Island](https://web.archive.org/web/20040902000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 
-
-60 Cards 
-
-##### Blue (3)
-
-3 [Shifting Sky](https://web.archive.org/web/20040902000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShifting%5D+%5BSky%5D) 
-
-##### Black (27)
-
-3 [Marrow-Gnawer](https://web.archive.org/web/20040902000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMarrow-Gnawer%5D) 20 [Relentless Rats](https://web.archive.org/web/20040902000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRelentless%5D+%5BRats%5D) 2 [Diabolic Tutor](https://web.archive.org/web/20040902000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDiabolic%5D+%5BTutor%5D) 2 [Patriarch's Bidding](https://web.archive.org/web/20040902000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPatriarch%5D+%5BBidding%5D) 
-
-##### Green (3)
-
-3 [Verdant Succession](https://web.archive.org/web/20040902000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVerdant%5D+%5BSuccession%5D) 
-
-##### Colorless (27)
-
-2 [Mirrodin's Core](https://web.archive.org/web/20040902000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMirrodin%5D+%5BCore%5D) 10 [Swamp](https://web.archive.org/web/20040902000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 4 [Polluted Delta](https://web.archive.org/web/20040902000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPolluted%5D+%5BDelta%5D) 4 [Tainted Wood](https://web.archive.org/web/20040902000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTainted%5D+%5BWood%5D) 4 [Island](https://web.archive.org/web/20040902000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 3 [Blasting Station](https://web.archive.org/web/20040902000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlasting%5D+%5BStation%5D) 
-
-60 Cards 
-
-##### 3 (26)
-
-20 [Relentless Rats](https://web.archive.org/web/20040902000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRelentless%5D+%5BRats%5D) 3 [Blasting Station](https://web.archive.org/web/20040902000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlasting%5D+%5BStation%5D) 3 [Shifting Sky](https://web.archive.org/web/20040902000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShifting%5D+%5BSky%5D) 
-
-##### 4 (2)
-
-2 [Diabolic Tutor](https://web.archive.org/web/20040902000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDiabolic%5D+%5BTutor%5D) 
-
-##### 5 (8)
-
-3 [Marrow-Gnawer](https://web.archive.org/web/20040902000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMarrow-Gnawer%5D) 2 [Patriarch's Bidding](https://web.archive.org/web/20040902000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPatriarch%5D+%5BBidding%5D) 3 [Verdant Succession](https://web.archive.org/web/20040902000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVerdant%5D+%5BSuccession%5D) 
-
-36 Cards 
-
-##### Common (34)
-
-10 [Swamp](https://web.archive.org/web/20040902000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 4 [Island](https://web.archive.org/web/20040902000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 20 [Relentless Rats](https://web.archive.org/web/20040902000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRelentless%5D+%5BRats%5D) 
-
-##### Uncommon (11)
-
-2 [Mirrodin's Core](https://web.archive.org/web/20040902000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMirrodin%5D+%5BCore%5D) 4 [Tainted Wood](https://web.archive.org/web/20040902000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTainted%5D+%5BWood%5D) 3 [Blasting Station](https://web.archive.org/web/20040902000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlasting%5D+%5BStation%5D) 2 [Diabolic Tutor](https://web.archive.org/web/20040902000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDiabolic%5D+%5BTutor%5D) 
-
-##### Rare (11)
-
-3 [Marrow-Gnawer](https://web.archive.org/web/20040902000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMarrow-Gnawer%5D) 2 [Patriarch's Bidding](https://web.archive.org/web/20040902000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPatriarch%5D+%5BBidding%5D) 3 [Shifting Sky](https://web.archive.org/web/20040902000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShifting%5D+%5BSky%5D) 3 [Verdant Succession](https://web.archive.org/web/20040902000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVerdant%5D+%5BSuccession%5D) 
-
-##### Mythic (4)
-
-4 [Polluted Delta](https://web.archive.org/web/20040902000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPolluted%5D+%5BDelta%5D) 
-
-60 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mirrodin%27s+Core)
-
-[Deal Another Hand](https://web.archive.org/web/20040902000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Relentless+Rats)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Shifting+Sky)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Relentless+Rats)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Blasting+Station)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-
-a:12:{i:0;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Mirrodin's Core";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"10";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:5:"Swamp";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Polluted Delta";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Tainted Wood";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Island";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Marrow-Gnawer";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:2:"20";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Relentless Rats";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Blasting Station";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Diabolic Tutor";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Patriarch's Bidding";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Shifting Sky";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Verdant Succession";s:22:"field\_card\_image\_front";a:0:{}}}} 
+<section class="archive-deck" data-deck id="rat_of_succession">
+<h2>Rat of Succession</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (23)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMarrow-Gnawer%5D">Marrow-Gnawer</a></li>
+<li data-quantity="20"><span class="archive-deck-quantity">20</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRelentless%5D+%5BRats%5D">Relentless Rats</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (4)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDiabolic%5D+%5BTutor%5D">Diabolic Tutor</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPatriarch%5D+%5BBidding%5D">Patriarch's Bidding</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (3)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlasting%5D+%5BStation%5D">Blasting Station</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (6)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShifting%5D+%5BSky%5D">Shifting Sky</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVerdant%5D+%5BSuccession%5D">Verdant Succession</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (24)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMirrodin%5D+%5BCore%5D">Mirrodin's Core</a></li>
+<li data-quantity="10"><span class="archive-deck-quantity">10</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D">Swamp</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPolluted%5D+%5BDelta%5D">Polluted Delta</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTainted%5D+%5BWood%5D">Tainted Wood</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D">Island</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
   
 

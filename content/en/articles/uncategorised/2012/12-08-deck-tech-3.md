@@ -74,113 +74,72 @@ render_recovery:
 
 　ゲームを終えた佐藤にそのデッキの秘密を聞いてみた。
 
-#### 佐藤 和真
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (23)
-
-4 [流城の貴族](https://web.archive.org/web/20121208000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%E6%B5%81%E5%9F%8E%E3%81%AE%E8%B2%B4%E6%97%8F%5D) 4 [ラクドスの哄笑者](https://web.archive.org/web/20121208000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%E3%83%A9%E3%82%AF%E3%83%89%E3%82%B9%E3%81%AE%E5%93%84%E7%AC%91%E8%80%85%5D) 4 [灰の盲信者](https://web.archive.org/web/20121208000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%E7%81%B0%E3%81%AE%E7%9B%B2%E4%BF%A1%E8%80%85%5D) 4 [悪名の騎士](https://web.archive.org/web/20121208000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%E6%82%AA%E5%90%8D%E3%81%AE%E9%A8%8E%E5%A3%AB%5D) 4 [ファルケンラスの貴種](https://web.archive.org/web/20121208000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%E3%83%95%E3%82%A1%E3%83%AB%E3%82%B1%E3%83%B3%E3%83%A9%E3%82%B9%E3%81%AE%E8%B2%B4%E7%A8%AE%5D) 3 [雷口のヘルカイト](https://web.archive.org/web/20121208000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%E9%9B%B7%E5%8F%A3%E3%81%AE%E3%83%98%E3%83%AB%E3%82%AB%E3%82%A4%E3%83%88%5D) 
-
-##### Sorcery (6)
-
-3 [火柱](https://web.archive.org/web/20121208000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%E7%81%AB%E6%9F%B1%5D) 3 [ミジウムの迫撃砲](https://web.archive.org/web/20121208000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%E3%83%9F%E3%82%B8%E3%82%A6%E3%83%A0%E3%81%AE%E8%BF%AB%E6%92%83%E7%A0%B2%5D) 
-
-##### Instant (5)
-
-4 [灼熱の槍](https://web.archive.org/web/20121208000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%E7%81%BC%E7%86%B1%E3%81%AE%E6%A7%8D%5D) 1 [究極の価格](https://web.archive.org/web/20121208000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%E7%A9%B6%E6%A5%B5%E3%81%AE%E4%BE%A1%E6%A0%BC%5D) 
-
-##### Artifact (3)
-
-3 [ラクドスの魔鍵](https://web.archive.org/web/20121208000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%E3%83%A9%E3%82%AF%E3%83%89%E3%82%B9%E3%81%AE%E9%AD%94%E9%8D%B5%5D) 
-
-##### Land (23)
-
-10 [山](https://web.archive.org/web/20121208000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%E5%B1%B1%5D) 3 [沼](https://web.archive.org/web/20121208000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%E6%B2%BC%5D) 4 [血の墓所](https://web.archive.org/web/20121208000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%E8%A1%80%E3%81%AE%E5%A2%93%E6%89%80%5D) 4 [竜髑髏の山頂](https://web.archive.org/web/20121208000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%E7%AB%9C%E9%AB%91%E9%AB%8F%E3%81%AE%E5%B1%B1%E9%A0%82%5D) 2 [魂の洞窟](https://web.archive.org/web/20121208000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%E9%AD%82%E3%81%AE%E6%B4%9E%E7%AA%9F%5D) 
-
-60 Cards 
-
-##### Sideboard (15)
-
-1 [魂の洞窟](https://web.archive.org/web/20121208000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%E9%AD%82%E3%81%AE%E6%B4%9E%E7%AA%9F%5D) 1 [火柱](https://web.archive.org/web/20121208000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%E7%81%AB%E6%9F%B1%5D) 2 [究極の価格](https://web.archive.org/web/20121208000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%E7%A9%B6%E6%A5%B5%E3%81%AE%E4%BE%A1%E6%A0%BC%5D) 3 [大翼のドラゴン](https://web.archive.org/web/20121208000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%E5%A4%A7%E7%BF%BC%E3%81%AE%E3%83%89%E3%83%A9%E3%82%B4%E3%83%B3%5D) 2 [士気溢れる徴集兵](https://web.archive.org/web/20121208000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%E5%A3%AB%E6%B0%97%E6%BA%A2%E3%82%8C%E3%82%8B%E5%BE%B4%E9%9B%86%E5%85%B5%5D) 1 [トーモッドの墓所](https://web.archive.org/web/20121208000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%E3%83%88%E3%83%BC%E3%83%A2%E3%83%83%E3%83%89%E3%81%AE%E5%A2%93%E6%89%80%5D) 3 [強迫](https://web.archive.org/web/20121208000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%E5%BC%B7%E8%BF%AB%5D) 2 [脳食願望](https://web.archive.org/web/20121208000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%E8%84%B3%E9%A3%9F%E9%A1%98%E6%9C%9B%5D) 
-
-##### Black (12)
-
-4 [悪名の騎士](https://web.archive.org/web/20121208000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%E6%82%AA%E5%90%8D%E3%81%AE%E9%A8%8E%E5%A3%AB%5D) 3 [究極の価格](https://web.archive.org/web/20121208000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%E7%A9%B6%E6%A5%B5%E3%81%AE%E4%BE%A1%E6%A0%BC%5D) 3 [強迫](https://web.archive.org/web/20121208000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%E5%BC%B7%E8%BF%AB%5D) 2 [脳食願望](https://web.archive.org/web/20121208000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%E8%84%B3%E9%A3%9F%E9%A1%98%E6%9C%9B%5D) 
-
-##### Red (27)
-
-4 [流城の貴族](https://web.archive.org/web/20121208000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%E6%B5%81%E5%9F%8E%E3%81%AE%E8%B2%B4%E6%97%8F%5D) 4 [灰の盲信者](https://web.archive.org/web/20121208000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%E7%81%B0%E3%81%AE%E7%9B%B2%E4%BF%A1%E8%80%85%5D) 3 [雷口のヘルカイト](https://web.archive.org/web/20121208000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%E9%9B%B7%E5%8F%A3%E3%81%AE%E3%83%98%E3%83%AB%E3%82%AB%E3%82%A4%E3%83%88%5D) 4 [火柱](https://web.archive.org/web/20121208000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%E7%81%AB%E6%9F%B1%5D) 4 [灼熱の槍](https://web.archive.org/web/20121208000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%E7%81%BC%E7%86%B1%E3%81%AE%E6%A7%8D%5D) 3 [ミジウムの迫撃砲](https://web.archive.org/web/20121208000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%E3%83%9F%E3%82%B8%E3%82%A6%E3%83%A0%E3%81%AE%E8%BF%AB%E6%92%83%E7%A0%B2%5D) 3 [大翼のドラゴン](https://web.archive.org/web/20121208000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%E5%A4%A7%E7%BF%BC%E3%81%AE%E3%83%89%E3%83%A9%E3%82%B4%E3%83%B3%5D) 2 [士気溢れる徴集兵](https://web.archive.org/web/20121208000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%E5%A3%AB%E6%B0%97%E6%BA%A2%E3%82%8C%E3%82%8B%E5%BE%B4%E9%9B%86%E5%85%B5%5D) 
-
-##### Multi colored (8)
-
-4 [ラクドスの哄笑者](https://web.archive.org/web/20121208000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%E3%83%A9%E3%82%AF%E3%83%89%E3%82%B9%E3%81%AE%E5%93%84%E7%AC%91%E8%80%85%5D) 4 [ファルケンラスの貴種](https://web.archive.org/web/20121208000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%E3%83%95%E3%82%A1%E3%83%AB%E3%82%B1%E3%83%B3%E3%83%A9%E3%82%B9%E3%81%AE%E8%B2%B4%E7%A8%AE%5D) 
-
-##### Colorless (28)
-
-10 [山](https://web.archive.org/web/20121208000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%E5%B1%B1%5D) 3 [沼](https://web.archive.org/web/20121208000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%E6%B2%BC%5D) 4 [血の墓所](https://web.archive.org/web/20121208000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%E8%A1%80%E3%81%AE%E5%A2%93%E6%89%80%5D) 4 [竜髑髏の山頂](https://web.archive.org/web/20121208000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%E7%AB%9C%E9%AB%91%E9%AB%8F%E3%81%AE%E5%B1%B1%E9%A0%82%5D) 3 [魂の洞窟](https://web.archive.org/web/20121208000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%E9%AD%82%E3%81%AE%E6%B4%9E%E7%AA%9F%5D) 3 [ラクドスの魔鍵](https://web.archive.org/web/20121208000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%E3%83%A9%E3%82%AF%E3%83%89%E3%82%B9%E3%81%AE%E9%AD%94%E9%8D%B5%5D) 1 [トーモッドの墓所](https://web.archive.org/web/20121208000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%E3%83%88%E3%83%BC%E3%83%A2%E3%83%83%E3%83%89%E3%81%AE%E5%A2%93%E6%89%80%5D) 
-
-75 Cards 
-
-##### 1 (17)
-
-4 [流城の貴族](https://web.archive.org/web/20121208000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%E6%B5%81%E5%9F%8E%E3%81%AE%E8%B2%B4%E6%97%8F%5D) 4 [ラクドスの哄笑者](https://web.archive.org/web/20121208000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%E3%83%A9%E3%82%AF%E3%83%89%E3%82%B9%E3%81%AE%E5%93%84%E7%AC%91%E8%80%85%5D) 4 [火柱](https://web.archive.org/web/20121208000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%E7%81%AB%E6%9F%B1%5D) 3 [強迫](https://web.archive.org/web/20121208000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%E5%BC%B7%E8%BF%AB%5D) 2 [脳食願望](https://web.archive.org/web/20121208000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%E8%84%B3%E9%A3%9F%E9%A1%98%E6%9C%9B%5D) 
-
-##### 2 (18)
-
-4 [灰の盲信者](https://web.archive.org/web/20121208000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%E7%81%B0%E3%81%AE%E7%9B%B2%E4%BF%A1%E8%80%85%5D) 4 [悪名の騎士](https://web.archive.org/web/20121208000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%E6%82%AA%E5%90%8D%E3%81%AE%E9%A8%8E%E5%A3%AB%5D) 4 [灼熱の槍](https://web.archive.org/web/20121208000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%E7%81%BC%E7%86%B1%E3%81%AE%E6%A7%8D%5D) 3 [ミジウムの迫撃砲](https://web.archive.org/web/20121208000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%E3%83%9F%E3%82%B8%E3%82%A6%E3%83%A0%E3%81%AE%E8%BF%AB%E6%92%83%E7%A0%B2%5D) 3 [究極の価格](https://web.archive.org/web/20121208000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%E7%A9%B6%E6%A5%B5%E3%81%AE%E4%BE%A1%E6%A0%BC%5D) 
-
-##### 3 (3)
-
-3 [ラクドスの魔鍵](https://web.archive.org/web/20121208000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%E3%83%A9%E3%82%AF%E3%83%89%E3%82%B9%E3%81%AE%E9%AD%94%E9%8D%B5%5D) 
-
-##### 4 (7)
-
-4 [ファルケンラスの貴種](https://web.archive.org/web/20121208000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%E3%83%95%E3%82%A1%E3%83%AB%E3%82%B1%E3%83%B3%E3%83%A9%E3%82%B9%E3%81%AE%E8%B2%B4%E7%A8%AE%5D) 3 [大翼のドラゴン](https://web.archive.org/web/20121208000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%E5%A4%A7%E7%BF%BC%E3%81%AE%E3%83%89%E3%83%A9%E3%82%B4%E3%83%B3%5D) 
-
-##### 5 (5)
-
-3 [雷口のヘルカイト](https://web.archive.org/web/20121208000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%E9%9B%B7%E5%8F%A3%E3%81%AE%E3%83%98%E3%83%AB%E3%82%AB%E3%82%A4%E3%83%88%5D) 2 [士気溢れる徴集兵](https://web.archive.org/web/20121208000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%E5%A3%AB%E6%B0%97%E6%BA%A2%E3%82%8C%E3%82%8B%E5%BE%B4%E9%9B%86%E5%85%B5%5D) 
-
-50 Cards 
-
-##### Common (24)
-
-10 [山](https://web.archive.org/web/20121208000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%E5%B1%B1%5D) 3 [沼](https://web.archive.org/web/20121208000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%E6%B2%BC%5D) 4 [火柱](https://web.archive.org/web/20121208000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%E7%81%AB%E6%9F%B1%5D) 4 [灼熱の槍](https://web.archive.org/web/20121208000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%E7%81%BC%E7%86%B1%E3%81%AE%E6%A7%8D%5D) 3 [強迫](https://web.archive.org/web/20121208000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%E5%BC%B7%E8%BF%AB%5D) 
-
-##### Uncommon (17)
-
-4 [ラクドスの哄笑者](https://web.archive.org/web/20121208000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%E3%83%A9%E3%82%AF%E3%83%89%E3%82%B9%E3%81%AE%E5%93%84%E7%AC%91%E8%80%85%5D) 4 [悪名の騎士](https://web.archive.org/web/20121208000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%E6%82%AA%E5%90%8D%E3%81%AE%E9%A8%8E%E5%A3%AB%5D) 3 [ラクドスの魔鍵](https://web.archive.org/web/20121208000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%E3%83%A9%E3%82%AF%E3%83%89%E3%82%B9%E3%81%AE%E9%AD%94%E9%8D%B5%5D) 3 [究極の価格](https://web.archive.org/web/20121208000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%E7%A9%B6%E6%A5%B5%E3%81%AE%E4%BE%A1%E6%A0%BC%5D) 1 [トーモッドの墓所](https://web.archive.org/web/20121208000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%E3%83%88%E3%83%BC%E3%83%A2%E3%83%83%E3%83%89%E3%81%AE%E5%A2%93%E6%89%80%5D) 2 [脳食願望](https://web.archive.org/web/20121208000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%E8%84%B3%E9%A3%9F%E9%A1%98%E6%9C%9B%5D) 
-
-##### Rare (27)
-
-4 [血の墓所](https://web.archive.org/web/20121208000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%E8%A1%80%E3%81%AE%E5%A2%93%E6%89%80%5D) 4 [竜髑髏の山頂](https://web.archive.org/web/20121208000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%E7%AB%9C%E9%AB%91%E9%AB%8F%E3%81%AE%E5%B1%B1%E9%A0%82%5D) 3 [魂の洞窟](https://web.archive.org/web/20121208000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%E9%AD%82%E3%81%AE%E6%B4%9E%E7%AA%9F%5D) 4 [流城の貴族](https://web.archive.org/web/20121208000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%E6%B5%81%E5%9F%8E%E3%81%AE%E8%B2%B4%E6%97%8F%5D) 4 [灰の盲信者](https://web.archive.org/web/20121208000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%E7%81%B0%E3%81%AE%E7%9B%B2%E4%BF%A1%E8%80%85%5D) 3 [ミジウムの迫撃砲](https://web.archive.org/web/20121208000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%E3%83%9F%E3%82%B8%E3%82%A6%E3%83%A0%E3%81%AE%E8%BF%AB%E6%92%83%E7%A0%B2%5D) 3 [大翼のドラゴン](https://web.archive.org/web/20121208000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%E5%A4%A7%E7%BF%BC%E3%81%AE%E3%83%89%E3%83%A9%E3%82%B4%E3%83%B3%5D) 2 [士気溢れる徴集兵](https://web.archive.org/web/20121208000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%E5%A3%AB%E6%B0%97%E6%BA%A2%E3%82%8C%E3%82%8B%E5%BE%B4%E9%9B%86%E5%85%B5%5D) 
-
-##### Mythic (7)
-
-4 [ファルケンラスの貴種](https://web.archive.org/web/20121208000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%E3%83%95%E3%82%A1%E3%83%AB%E3%82%B1%E3%83%B3%E3%83%A9%E3%82%B9%E3%81%AE%E8%B2%B4%E7%A8%AE%5D) 3 [雷口のヘルカイト](https://web.archive.org/web/20121208000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%E9%9B%B7%E5%8F%A3%E3%81%AE%E3%83%98%E3%83%AB%E3%82%AB%E3%82%A4%E3%83%88%5D) 
-
-75 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=%E5%B1%B1)
-
-[Deal Another Hand](https://web.archive.org/web/20121208000000/https://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=%E3%83%A9%E3%82%AF%E3%83%89%E3%82%B9%E3%81%AE%E5%93%84%E7%AC%91%E8%80%85)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=%E7%81%B0%E3%81%AE%E7%9B%B2%E4%BF%A1%E8%80%85)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=%E5%B1%B1)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=%E3%83%95%E3%82%A1%E3%83%AB%E3%82%B1%E3%83%B3%E3%83%A9%E3%82%B9%E3%81%AE%E8%B2%B4%E7%A8%AE)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=%E8%A1%80%E3%81%AE%E5%A2%93%E6%89%80)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=%E3%83%A9%E3%82%AF%E3%83%89%E3%82%B9%E3%81%AE%E5%93%84%E7%AC%91%E8%80%85)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=%E7%81%AB%E6%9F%B1)
-
-a:21:{i:0;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"10";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:3:"山";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:3:"沼";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"血の墓所";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"竜髑髏の山頂";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"魂の洞窟";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"流城の貴族";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:24:"ラクドスの哄笑者";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"灰の盲信者";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"悪名の騎士";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:30:"ファルケンラスの貴種";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:24:"雷口のヘルカイト";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:21:"ラクドスの魔鍵";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"火柱";s:22:"field\_card\_image\_front";a:0:{}}}i:13;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"灼熱の槍";s:22:"field\_card\_image\_front";a:0:{}}}i:14;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:24:"ミジウムの迫撃砲";s:22:"field\_card\_image\_front";a:0:{}}}i:15;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"究極の価格";s:22:"field\_card\_image\_front";a:0:{}}}i:16;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:21:"大翼のドラゴン";s:22:"field\_card\_image\_front";a:0:{}}}i:17;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:24:"士気溢れる徴集兵";s:22:"field\_card\_image\_front";a:0:{}}}i:18;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:24:"トーモッドの墓所";s:22:"field\_card\_image\_front";a:0:{}}}i:19;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"強迫";s:22:"field\_card\_image\_front";a:0:{}}}i:20;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"脳食願望";s:22:"field\_card\_image\_front";a:0:{}}}} 
+<section class="archive-deck" data-deck id="_">
+<h2>佐藤 和真</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (23)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%E6%B5%81%E5%9F%8E%E3%81%AE%E8%B2%B4%E6%97%8F%5D">流城の貴族</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%E3%83%A9%E3%82%AF%E3%83%89%E3%82%B9%E3%81%AE%E5%93%84%E7%AC%91%E8%80%85%5D">ラクドスの哄笑者</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%E7%81%B0%E3%81%AE%E7%9B%B2%E4%BF%A1%E8%80%85%5D">灰の盲信者</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%E6%82%AA%E5%90%8D%E3%81%AE%E9%A8%8E%E5%A3%AB%5D">悪名の騎士</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%E3%83%95%E3%82%A1%E3%83%AB%E3%82%B1%E3%83%B3%E3%83%A9%E3%82%B9%E3%81%AE%E8%B2%B4%E7%A8%AE%5D">ファルケンラスの貴種</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%E9%9B%B7%E5%8F%A3%E3%81%AE%E3%83%98%E3%83%AB%E3%82%AB%E3%82%A4%E3%83%88%5D">雷口のヘルカイト</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (6)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%E7%81%AB%E6%9F%B1%5D">火柱</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%E3%83%9F%E3%82%B8%E3%82%A6%E3%83%A0%E3%81%AE%E8%BF%AB%E6%92%83%E7%A0%B2%5D">ミジウムの迫撃砲</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (5)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%E7%81%BC%E7%86%B1%E3%81%AE%E6%A7%8D%5D">灼熱の槍</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%E7%A9%B6%E6%A5%B5%E3%81%AE%E4%BE%A1%E6%A0%BC%5D">究極の価格</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (3)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%E3%83%A9%E3%82%AF%E3%83%89%E3%82%B9%E3%81%AE%E9%AD%94%E9%8D%B5%5D">ラクドスの魔鍵</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (23)</h4>
+<ul>
+<li data-quantity="10"><span class="archive-deck-quantity">10</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%E5%B1%B1%5D">山</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%E6%B2%BC%5D">沼</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%E8%A1%80%E3%81%AE%E5%A2%93%E6%89%80%5D">血の墓所</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%E7%AB%9C%E9%AB%91%E9%AB%8F%E3%81%AE%E5%B1%B1%E9%A0%82%5D">竜髑髏の山頂</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%E9%AD%82%E3%81%AE%E6%B4%9E%E7%AA%9F%5D">魂の洞窟</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (15)</h3>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%E9%AD%82%E3%81%AE%E6%B4%9E%E7%AA%9F%5D">魂の洞窟</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%E7%81%AB%E6%9F%B1%5D">火柱</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%E7%A9%B6%E6%A5%B5%E3%81%AE%E4%BE%A1%E6%A0%BC%5D">究極の価格</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%E5%A4%A7%E7%BF%BC%E3%81%AE%E3%83%89%E3%83%A9%E3%82%B4%E3%83%B3%5D">大翼のドラゴン</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%E5%A3%AB%E6%B0%97%E6%BA%A2%E3%82%8C%E3%82%8B%E5%BE%B4%E9%9B%86%E5%85%B5%5D">士気溢れる徴集兵</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%E3%83%88%E3%83%BC%E3%83%A2%E3%83%83%E3%83%89%E3%81%AE%E5%A2%93%E6%89%80%5D">トーモッドの墓所</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%E5%BC%B7%E8%BF%AB%5D">強迫</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%E8%84%B3%E9%A3%9F%E9%A1%98%E6%9C%9B%5D">脳食願望</a></li>
+</ul>
+</div>
+</div>
+</div>
+</section>
 
  
 

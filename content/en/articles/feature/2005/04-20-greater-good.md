@@ -129,101 +129,58 @@ Finally, some guys work best dead. [False Prophet](https://web.archive.org/web/2
 
 I'm going to leave you with an Extended deck intended for casual play. The deck has a lot of really big guys to mop an opponent off, using [Greater Good](https://web.archive.org/web/20050420000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Greater+Good) to held refill the deck as it goes. Too speed it up, it also includes [Birds of Paradise](https://web.archive.org/web/20050420000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Birds+of+Paradise) and a fun trick with [City of Traitors](https://web.archive.org/web/20050420000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=City+of+Traitors) and one of the Lairs from *Planeshift*.
 
-#### Trigger Happy Black/Green
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (19)
-
-4 [Phyrexian Negator](https://web.archive.org/web/20050420000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPhyrexian%5D+%5BNegator%5D) 4 [Birds of Paradise](https://web.archive.org/web/20050420000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBirds%5D+%5Bof%5D+%5BParadise%5D) 4 [Blastoderm](https://web.archive.org/web/20050420000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlastoderm%5D) 3 [Argothian Wurm](https://web.archive.org/web/20050420000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArgothian%5D+%5BWurm%5D) 4 [Mindslicer](https://web.archive.org/web/20050420000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMindslicer%5D) 
-
-##### Sorcery (8)
-
-4 [Call of the Herd](https://web.archive.org/web/20050420000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCall%5D+%5Bof%5D+%5Bthe%5D+%5BHerd%5D) 4 [Chainer's Edict](https://web.archive.org/web/20050420000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChainer%5D+%5BEdict%5D) 
-
-##### Artifact (10)
-
-4 [Ronin Warclub](https://web.archive.org/web/20050420000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRonin%5D+%5BWarclub%5D) 2 [Mox Diamond](https://web.archive.org/web/20050420000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMox%5D+%5BDiamond%5D) 4 [Chrome Mox](https://web.archive.org/web/20050420000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChrome%5D+%5BMox%5D) 
-
-##### Enchantment (4)
-
-4 [Greater Good](https://web.archive.org/web/20050420000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGreater%5D+%5BGood%5D) 
-
-##### Land (20)
-
-4 [City of Traitors](https://web.archive.org/web/20050420000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCity%5D+%5Bof%5D+%5BTraitors%5D) 3 [Darigaaz's Caldera](https://web.archive.org/web/20050420000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDarigaaz%5D+%5BCaldera%5D) 3 [Tendo Ice Bridge](https://web.archive.org/web/20050420000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTendo%5D+%5BIce%5D+%5BBridge%5D) 2 [Forest](https://web.archive.org/web/20050420000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 4 [Wasteland](https://web.archive.org/web/20050420000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWasteland%5D) 4 [Llanowar Wastes](https://web.archive.org/web/20050420000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLlanowar%5D+%5BWastes%5D) 
-
-61 Cards 
-
-##### Black (12)
-
-4 [Phyrexian Negator](https://web.archive.org/web/20050420000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPhyrexian%5D+%5BNegator%5D) 4 [Mindslicer](https://web.archive.org/web/20050420000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMindslicer%5D) 4 [Chainer's Edict](https://web.archive.org/web/20050420000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChainer%5D+%5BEdict%5D) 
-
-##### Green (19)
-
-4 [Birds of Paradise](https://web.archive.org/web/20050420000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBirds%5D+%5Bof%5D+%5BParadise%5D) 4 [Blastoderm](https://web.archive.org/web/20050420000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlastoderm%5D) 3 [Argothian Wurm](https://web.archive.org/web/20050420000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArgothian%5D+%5BWurm%5D) 4 [Greater Good](https://web.archive.org/web/20050420000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGreater%5D+%5BGood%5D) 4 [Call of the Herd](https://web.archive.org/web/20050420000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCall%5D+%5Bof%5D+%5Bthe%5D+%5BHerd%5D) 
-
-##### Colorless (30)
-
-4 [City of Traitors](https://web.archive.org/web/20050420000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCity%5D+%5Bof%5D+%5BTraitors%5D) 3 [Darigaaz's Caldera](https://web.archive.org/web/20050420000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDarigaaz%5D+%5BCaldera%5D) 3 [Tendo Ice Bridge](https://web.archive.org/web/20050420000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTendo%5D+%5BIce%5D+%5BBridge%5D) 2 [Forest](https://web.archive.org/web/20050420000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 4 [Wasteland](https://web.archive.org/web/20050420000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWasteland%5D) 4 [Llanowar Wastes](https://web.archive.org/web/20050420000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLlanowar%5D+%5BWastes%5D) 4 [Ronin Warclub](https://web.archive.org/web/20050420000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRonin%5D+%5BWarclub%5D) 2 [Mox Diamond](https://web.archive.org/web/20050420000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMox%5D+%5BDiamond%5D) 4 [Chrome Mox](https://web.archive.org/web/20050420000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChrome%5D+%5BMox%5D) 
-
-61 Cards 
-
-##### 1 (4)
-
-4 [Birds of Paradise](https://web.archive.org/web/20050420000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBirds%5D+%5Bof%5D+%5BParadise%5D) 
-
-##### 2 (4)
-
-4 [Chainer's Edict](https://web.archive.org/web/20050420000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChainer%5D+%5BEdict%5D) 
-
-##### 3 (12)
-
-4 [Phyrexian Negator](https://web.archive.org/web/20050420000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPhyrexian%5D+%5BNegator%5D) 4 [Call of the Herd](https://web.archive.org/web/20050420000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCall%5D+%5Bof%5D+%5Bthe%5D+%5BHerd%5D) 4 [Ronin Warclub](https://web.archive.org/web/20050420000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRonin%5D+%5BWarclub%5D) 
-
-##### 4 (15)
-
-4 [Blastoderm](https://web.archive.org/web/20050420000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlastoderm%5D) 3 [Argothian Wurm](https://web.archive.org/web/20050420000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArgothian%5D+%5BWurm%5D) 4 [Mindslicer](https://web.archive.org/web/20050420000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMindslicer%5D) 4 [Greater Good](https://web.archive.org/web/20050420000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGreater%5D+%5BGood%5D) 
-
-35 Cards 
-
-##### Common (6)
-
-2 [Forest](https://web.archive.org/web/20050420000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 4 [Chainer's Edict](https://web.archive.org/web/20050420000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChainer%5D+%5BEdict%5D) 
-
-##### Uncommon (11)
-
-3 [Darigaaz's Caldera](https://web.archive.org/web/20050420000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDarigaaz%5D+%5BCaldera%5D) 4 [Blastoderm](https://web.archive.org/web/20050420000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlastoderm%5D) 4 [Ronin Warclub](https://web.archive.org/web/20050420000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRonin%5D+%5BWarclub%5D) 
-
-##### Rare (34)
-
-4 [City of Traitors](https://web.archive.org/web/20050420000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCity%5D+%5Bof%5D+%5BTraitors%5D) 3 [Tendo Ice Bridge](https://web.archive.org/web/20050420000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTendo%5D+%5BIce%5D+%5BBridge%5D) 4 [Llanowar Wastes](https://web.archive.org/web/20050420000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLlanowar%5D+%5BWastes%5D) 4 [Birds of Paradise](https://web.archive.org/web/20050420000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBirds%5D+%5Bof%5D+%5BParadise%5D) 3 [Argothian Wurm](https://web.archive.org/web/20050420000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArgothian%5D+%5BWurm%5D) 4 [Mindslicer](https://web.archive.org/web/20050420000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMindslicer%5D) 4 [Greater Good](https://web.archive.org/web/20050420000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGreater%5D+%5BGood%5D) 4 [Call of the Herd](https://web.archive.org/web/20050420000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCall%5D+%5Bof%5D+%5Bthe%5D+%5BHerd%5D) 4 [Chrome Mox](https://web.archive.org/web/20050420000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChrome%5D+%5BMox%5D) 
-
-##### Mythic (10)
-
-4 [Wasteland](https://web.archive.org/web/20050420000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWasteland%5D) 4 [Phyrexian Negator](https://web.archive.org/web/20050420000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPhyrexian%5D+%5BNegator%5D) 2 [Mox Diamond](https://web.archive.org/web/20050420000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMox%5D+%5BDiamond%5D) 
-
-61 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=City+of+Traitors)
-
-[Deal Another Hand](https://web.archive.org/web/20050420000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Chainer%27s+Edict)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Greater+Good)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Chrome+Mox)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Phyrexian+Negator)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Phyrexian+Negator)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Greater+Good)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Llanowar+Wastes)
-
-a:17:{i:0;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"City of Traitors";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Darigaaz's Caldera";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Tendo Ice Bridge";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Forest";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Wasteland";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Llanowar Wastes";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Phyrexian Negator";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Birds of Paradise";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Blastoderm";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Argothian Wurm";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Mindslicer";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Greater Good";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Call of the Herd";s:22:"field\_card\_image\_front";a:0:{}}}i:13;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Ronin Warclub";s:22:"field\_card\_image\_front";a:0:{}}}i:14;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Chainer's Edict";s:22:"field\_card\_image\_front";a:0:{}}}i:15;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Mox Diamond";s:22:"field\_card\_image\_front";a:0:{}}}i:16;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Chrome Mox";s:22:"field\_card\_image\_front";a:0:{}}}} 
+<section class="archive-deck" data-deck id="trigger_happy_blackgreen">
+<h2>Trigger Happy Black/Green</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (61)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (19)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPhyrexian%5D+%5BNegator%5D">Phyrexian Negator</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBirds%5D+%5Bof%5D+%5BParadise%5D">Birds of Paradise</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlastoderm%5D">Blastoderm</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArgothian%5D+%5BWurm%5D">Argothian Wurm</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMindslicer%5D">Mindslicer</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (8)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCall%5D+%5Bof%5D+%5Bthe%5D+%5BHerd%5D">Call of the Herd</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChainer%5D+%5BEdict%5D">Chainer's Edict</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (10)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRonin%5D+%5BWarclub%5D">Ronin Warclub</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMox%5D+%5BDiamond%5D">Mox Diamond</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChrome%5D+%5BMox%5D">Chrome Mox</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGreater%5D+%5BGood%5D">Greater Good</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (20)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCity%5D+%5Bof%5D+%5BTraitors%5D">City of Traitors</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDarigaaz%5D+%5BCaldera%5D">Darigaaz's Caldera</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTendo%5D+%5BIce%5D+%5BBridge%5D">Tendo Ice Bridge</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D">Forest</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWasteland%5D">Wasteland</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLlanowar%5D+%5BWastes%5D">Llanowar Wastes</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 I know I should cut a card, but I really like the numbers anyway. The Warclub is really cool in this deck, making even the Birds something worthwhile to lose to [Greater Good](https://web.archive.org/web/20050420000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Greater+Good) and since its triggered ability doesn't target, it manages to even attach to a [Blastoderm](https://web.archive.org/web/20050420000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blastoderm)! The other trigger that is pretty cool is Caldera/[City of Traitors](https://web.archive.org/web/20050420000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=City+of+Traitors). You can stack the two triggered ability to return the [City of Traitors](https://web.archive.org/web/20050420000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=City+of+Traitors) before it would destroy itself. [Mindslicer](https://web.archive.org/web/20050420000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mindslicer) is another nice card, allowing you to clear out your opponent's hand when you sacrifice it to [Greater Good](https://web.archive.org/web/20050420000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Greater+Good), but still allowing you to keep the best however many of the top cards as you see fit. There are a lot of Moxes in the deck, but this deck can really get rolling in cards, so having more ways to create mana is a good thing.
 

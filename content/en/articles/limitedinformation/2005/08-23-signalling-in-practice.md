@@ -418,113 +418,71 @@ The final main-deck therefore looked like this:
 
   
 
-#### Limited Information
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (15)
-
-1 [Matsu-Tribe Sniper](https://web.archive.org/web/20050823000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMatsu-Tribe%5D+%5BSniper%5D) 1 [Shinen of Life's Roar](https://web.archive.org/web/20050823000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShinen%5D+%5Bof%5D+%5BLife%5D+%5BRoar%5D) 1 [Orochi Sustainer](https://web.archive.org/web/20050823000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOrochi%5D+%5BSustainer%5D) 1 [Skullsnatcher](https://web.archive.org/web/20050823000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkullsnatcher%5D) 1 [Elder Pine of Jukai](https://web.archive.org/web/20050823000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElder%5D+%5BPine%5D+%5Bof%5D+%5BJukai%5D) 1 [Takenuma Bleeder](https://web.archive.org/web/20050823000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTakenuma%5D+%5BBleeder%5D) 1 [Gibbering Kami](https://web.archive.org/web/20050823000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGibbering%5D+%5BKami%5D) 1 [Haru-Onna](https://web.archive.org/web/20050823000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHaru-Onna%5D) 1 [Sakura-Tribe Springcaller](https://web.archive.org/web/20050823000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSakura-Tribe%5D+%5BSpringcaller%5D) 1 [Order of the Sacred Bell](https://web.archive.org/web/20050823000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOrder%5D+%5Bof%5D+%5Bthe%5D+%5BSacred%5D+%5BBell%5D) 1 [Okiba-Gang Shinobi](https://web.archive.org/web/20050823000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOkiba-Gang%5D+%5BShinobi%5D) 1 [Venerable Kumo](https://web.archive.org/web/20050823000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVenerable%5D+%5BKumo%5D) 1 [Briarknit Kami](https://web.archive.org/web/20050823000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBriarknit%5D+%5BKami%5D) 1 [Moss Kami](https://web.archive.org/web/20050823000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMoss%5D+%5BKami%5D) 1 [Nightsoil Kami](https://web.archive.org/web/20050823000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNightsoil%5D+%5BKami%5D) 
-
-##### Sorcery (2)
-
-1 [Befoul](https://web.archive.org/web/20050823000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBefoul%5D) 1 [Dance of Shadows](https://web.archive.org/web/20050823000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDance%5D+%5Bof%5D+%5BShadows%5D) 
-
-##### Instant (2)
-
-1 [Horobi's Whisper](https://web.archive.org/web/20050823000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHorobi%5D+%5BWhisper%5D) 1 [Inner Calm, Outer Strength](https://web.archive.org/web/20050823000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInner%5D+%5BCalm,%5D+%5BOuter%5D+%5BStrength%5D) 
-
-##### Artifact (1)
-
-1 [Sensei's Divining Top](https://web.archive.org/web/20050823000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSensei%5D+%5BDivining%5D+%5BTop%5D) 
-
-##### Enchantment (3)
-
-2 [Kagemaro's Clutch](https://web.archive.org/web/20050823000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKagemaro%5D+%5BClutch%5D) 1 [Honden of Night's Reach](https://web.archive.org/web/20050823000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHonden%5D+%5Bof%5D+%5BNight%5D+%5BReach%5D) 
-
-##### Land (17)
-
-8 [Forest](https://web.archive.org/web/20050823000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 8 [Swamp](https://web.archive.org/web/20050823000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 1 [Mikokoro, Center of the Sea](https://web.archive.org/web/20050823000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMikokoro,%5D+%5BCenter%5D+%5Bof%5D+%5Bthe%5D+%5BSea%5D) 
-
-40 Cards 
-
-##### Black (10)
-
-1 [Skullsnatcher](https://web.archive.org/web/20050823000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkullsnatcher%5D) 1 [Takenuma Bleeder](https://web.archive.org/web/20050823000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTakenuma%5D+%5BBleeder%5D) 1 [Gibbering Kami](https://web.archive.org/web/20050823000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGibbering%5D+%5BKami%5D) 1 [Okiba-Gang Shinobi](https://web.archive.org/web/20050823000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOkiba-Gang%5D+%5BShinobi%5D) 1 [Horobi's Whisper](https://web.archive.org/web/20050823000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHorobi%5D+%5BWhisper%5D) 1 [Befoul](https://web.archive.org/web/20050823000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBefoul%5D) 2 [Kagemaro's Clutch](https://web.archive.org/web/20050823000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKagemaro%5D+%5BClutch%5D) 1 [Honden of Night's Reach](https://web.archive.org/web/20050823000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHonden%5D+%5Bof%5D+%5BNight%5D+%5BReach%5D) 1 [Dance of Shadows](https://web.archive.org/web/20050823000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDance%5D+%5Bof%5D+%5BShadows%5D) 
-
-##### Green (12)
-
-1 [Matsu-Tribe Sniper](https://web.archive.org/web/20050823000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMatsu-Tribe%5D+%5BSniper%5D) 1 [Shinen of Life's Roar](https://web.archive.org/web/20050823000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShinen%5D+%5Bof%5D+%5BLife%5D+%5BRoar%5D) 1 [Orochi Sustainer](https://web.archive.org/web/20050823000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOrochi%5D+%5BSustainer%5D) 1 [Elder Pine of Jukai](https://web.archive.org/web/20050823000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElder%5D+%5BPine%5D+%5Bof%5D+%5BJukai%5D) 1 [Haru-Onna](https://web.archive.org/web/20050823000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHaru-Onna%5D) 1 [Sakura-Tribe Springcaller](https://web.archive.org/web/20050823000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSakura-Tribe%5D+%5BSpringcaller%5D) 1 [Order of the Sacred Bell](https://web.archive.org/web/20050823000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOrder%5D+%5Bof%5D+%5Bthe%5D+%5BSacred%5D+%5BBell%5D) 1 [Venerable Kumo](https://web.archive.org/web/20050823000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVenerable%5D+%5BKumo%5D) 1 [Briarknit Kami](https://web.archive.org/web/20050823000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBriarknit%5D+%5BKami%5D) 1 [Moss Kami](https://web.archive.org/web/20050823000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMoss%5D+%5BKami%5D) 1 [Nightsoil Kami](https://web.archive.org/web/20050823000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNightsoil%5D+%5BKami%5D) 1 [Inner Calm, Outer Strength](https://web.archive.org/web/20050823000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInner%5D+%5BCalm,%5D+%5BOuter%5D+%5BStrength%5D) 
-
-##### Colorless (18)
-
-8 [Forest](https://web.archive.org/web/20050823000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 8 [Swamp](https://web.archive.org/web/20050823000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 1 [Mikokoro, Center of the Sea](https://web.archive.org/web/20050823000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMikokoro,%5D+%5BCenter%5D+%5Bof%5D+%5Bthe%5D+%5BSea%5D) 1 [Sensei's Divining Top](https://web.archive.org/web/20050823000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSensei%5D+%5BDivining%5D+%5BTop%5D) 
-
-40 Cards 
-
-##### 1 (1)
-
-1 [Sensei's Divining Top](https://web.archive.org/web/20050823000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSensei%5D+%5BDivining%5D+%5BTop%5D) 
-
-##### 2 (4)
-
-1 [Matsu-Tribe Sniper](https://web.archive.org/web/20050823000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMatsu-Tribe%5D+%5BSniper%5D) 1 [Shinen of Life's Roar](https://web.archive.org/web/20050823000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShinen%5D+%5Bof%5D+%5BLife%5D+%5BRoar%5D) 1 [Orochi Sustainer](https://web.archive.org/web/20050823000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOrochi%5D+%5BSustainer%5D) 1 [Skullsnatcher](https://web.archive.org/web/20050823000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkullsnatcher%5D) 
-
-##### 3 (4)
-
-1 [Elder Pine of Jukai](https://web.archive.org/web/20050823000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElder%5D+%5BPine%5D+%5Bof%5D+%5BJukai%5D) 1 [Takenuma Bleeder](https://web.archive.org/web/20050823000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTakenuma%5D+%5BBleeder%5D) 1 [Horobi's Whisper](https://web.archive.org/web/20050823000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHorobi%5D+%5BWhisper%5D) 1 [Inner Calm, Outer Strength](https://web.archive.org/web/20050823000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInner%5D+%5BCalm,%5D+%5BOuter%5D+%5BStrength%5D) 
-
-##### 4 (8)
-
-1 [Gibbering Kami](https://web.archive.org/web/20050823000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGibbering%5D+%5BKami%5D) 1 [Haru-Onna](https://web.archive.org/web/20050823000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHaru-Onna%5D) 1 [Sakura-Tribe Springcaller](https://web.archive.org/web/20050823000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSakura-Tribe%5D+%5BSpringcaller%5D) 1 [Order of the Sacred Bell](https://web.archive.org/web/20050823000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOrder%5D+%5Bof%5D+%5Bthe%5D+%5BSacred%5D+%5BBell%5D) 1 [Befoul](https://web.archive.org/web/20050823000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBefoul%5D) 2 [Kagemaro's Clutch](https://web.archive.org/web/20050823000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKagemaro%5D+%5BClutch%5D) 1 [Honden of Night's Reach](https://web.archive.org/web/20050823000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHonden%5D+%5Bof%5D+%5BNight%5D+%5BReach%5D) 
-
-##### 5 (4)
-
-1 [Okiba-Gang Shinobi](https://web.archive.org/web/20050823000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOkiba-Gang%5D+%5BShinobi%5D) 1 [Venerable Kumo](https://web.archive.org/web/20050823000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVenerable%5D+%5BKumo%5D) 1 [Briarknit Kami](https://web.archive.org/web/20050823000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBriarknit%5D+%5BKami%5D) 1 [Dance of Shadows](https://web.archive.org/web/20050823000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDance%5D+%5Bof%5D+%5BShadows%5D) 
-
-##### 6 (2)
-
-1 [Moss Kami](https://web.archive.org/web/20050823000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMoss%5D+%5BKami%5D) 1 [Nightsoil Kami](https://web.archive.org/web/20050823000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNightsoil%5D+%5BKami%5D) 
-
-23 Cards 
-
-##### Common (33)
-
-8 [Forest](https://web.archive.org/web/20050823000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 8 [Swamp](https://web.archive.org/web/20050823000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 1 [Matsu-Tribe Sniper](https://web.archive.org/web/20050823000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMatsu-Tribe%5D+%5BSniper%5D) 1 [Shinen of Life's Roar](https://web.archive.org/web/20050823000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShinen%5D+%5Bof%5D+%5BLife%5D+%5BRoar%5D) 1 [Orochi Sustainer](https://web.archive.org/web/20050823000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOrochi%5D+%5BSustainer%5D) 1 [Skullsnatcher](https://web.archive.org/web/20050823000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkullsnatcher%5D) 1 [Elder Pine of Jukai](https://web.archive.org/web/20050823000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElder%5D+%5BPine%5D+%5Bof%5D+%5BJukai%5D) 1 [Takenuma Bleeder](https://web.archive.org/web/20050823000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTakenuma%5D+%5BBleeder%5D) 1 [Gibbering Kami](https://web.archive.org/web/20050823000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGibbering%5D+%5BKami%5D) 1 [Sakura-Tribe Springcaller](https://web.archive.org/web/20050823000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSakura-Tribe%5D+%5BSpringcaller%5D) 1 [Order of the Sacred Bell](https://web.archive.org/web/20050823000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOrder%5D+%5Bof%5D+%5Bthe%5D+%5BSacred%5D+%5BBell%5D) 1 [Okiba-Gang Shinobi](https://web.archive.org/web/20050823000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOkiba-Gang%5D+%5BShinobi%5D) 1 [Venerable Kumo](https://web.archive.org/web/20050823000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVenerable%5D+%5BKumo%5D) 1 [Moss Kami](https://web.archive.org/web/20050823000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMoss%5D+%5BKami%5D) 1 [Nightsoil Kami](https://web.archive.org/web/20050823000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNightsoil%5D+%5BKami%5D) 1 [Inner Calm, Outer Strength](https://web.archive.org/web/20050823000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInner%5D+%5BCalm,%5D+%5BOuter%5D+%5BStrength%5D) 1 [Befoul](https://web.archive.org/web/20050823000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBefoul%5D) 2 [Kagemaro's Clutch](https://web.archive.org/web/20050823000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKagemaro%5D+%5BClutch%5D) 
-
-##### Uncommon (5)
-
-1 [Haru-Onna](https://web.archive.org/web/20050823000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHaru-Onna%5D) 1 [Briarknit Kami](https://web.archive.org/web/20050823000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBriarknit%5D+%5BKami%5D) 1 [Horobi's Whisper](https://web.archive.org/web/20050823000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHorobi%5D+%5BWhisper%5D) 1 [Honden of Night's Reach](https://web.archive.org/web/20050823000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHonden%5D+%5Bof%5D+%5BNight%5D+%5BReach%5D) 1 [Dance of Shadows](https://web.archive.org/web/20050823000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDance%5D+%5Bof%5D+%5BShadows%5D) 
-
-##### Rare (1)
-
-1 [Mikokoro, Center of the Sea](https://web.archive.org/web/20050823000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMikokoro,%5D+%5BCenter%5D+%5Bof%5D+%5Bthe%5D+%5BSea%5D) 
-
-##### Mythic (1)
-
-1 [Sensei's Divining Top](https://web.archive.org/web/20050823000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSensei%5D+%5BDivining%5D+%5BTop%5D) 
-
-40 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-
-[Deal Another Hand](https://web.archive.org/web/20050823000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Sensei%27s+Divining+Top)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mikokoro%2C+Center+of+the+Sea)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Elder+Pine+of+Jukai)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Kagemaro%27s+Clutch)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-
-a:25:{i:0;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"8";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Forest";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"8";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:5:"Swamp";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:27:"Mikokoro, Center of the Sea";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Matsu-Tribe Sniper";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:21:"Shinen of Life's Roar";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Orochi Sustainer";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Skullsnatcher";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Elder Pine of Jukai";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Takenuma Bleeder";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Gibbering Kami";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Haru-Onna";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:25:"Sakura-Tribe Springcaller";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:24:"Order of the Sacred Bell";s:22:"field\_card\_image\_front";a:0:{}}}i:13;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Okiba-Gang Shinobi";s:22:"field\_card\_image\_front";a:0:{}}}i:14;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Venerable Kumo";s:22:"field\_card\_image\_front";a:0:{}}}i:15;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Briarknit Kami";s:22:"field\_card\_image\_front";a:0:{}}}i:16;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Moss Kami";s:22:"field\_card\_image\_front";a:0:{}}}i:17;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Nightsoil Kami";s:22:"field\_card\_image\_front";a:0:{}}}i:18;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:21:"Sensei's Divining Top";s:22:"field\_card\_image\_front";a:0:{}}}i:19;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Horobi's Whisper";s:22:"field\_card\_image\_front";a:0:{}}}i:20;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:26:"Inner Calm, Outer Strength";s:22:"field\_card\_image\_front";a:0:{}}}i:21;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Befoul";s:22:"field\_card\_image\_front";a:0:{}}}i:22;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Kagemaro's Clutch";s:22:"field\_card\_image\_front";a:0:{}}}i:23;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:23:"Honden of Night's Reach";s:22:"field\_card\_image\_front";a:0:{}}}i:24;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Dance of Shadows";s:22:"field\_card\_image\_front";a:0:{}}}} 
+<section class="archive-deck" data-deck id="limited_information">
+<h2>Limited Information</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (40)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (15)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMatsu-Tribe%5D+%5BSniper%5D">Matsu-Tribe Sniper</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShinen%5D+%5Bof%5D+%5BLife%5D+%5BRoar%5D">Shinen of Life's Roar</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOrochi%5D+%5BSustainer%5D">Orochi Sustainer</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkullsnatcher%5D">Skullsnatcher</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElder%5D+%5BPine%5D+%5Bof%5D+%5BJukai%5D">Elder Pine of Jukai</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTakenuma%5D+%5BBleeder%5D">Takenuma Bleeder</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGibbering%5D+%5BKami%5D">Gibbering Kami</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHaru-Onna%5D">Haru-Onna</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSakura-Tribe%5D+%5BSpringcaller%5D">Sakura-Tribe Springcaller</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOrder%5D+%5Bof%5D+%5Bthe%5D+%5BSacred%5D+%5BBell%5D">Order of the Sacred Bell</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOkiba-Gang%5D+%5BShinobi%5D">Okiba-Gang Shinobi</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVenerable%5D+%5BKumo%5D">Venerable Kumo</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBriarknit%5D+%5BKami%5D">Briarknit Kami</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMoss%5D+%5BKami%5D">Moss Kami</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNightsoil%5D+%5BKami%5D">Nightsoil Kami</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (2)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBefoul%5D">Befoul</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDance%5D+%5Bof%5D+%5BShadows%5D">Dance of Shadows</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (2)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHorobi%5D+%5BWhisper%5D">Horobi's Whisper</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInner%5D+%5BCalm,%5D+%5BOuter%5D+%5BStrength%5D">Inner Calm, Outer Strength</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (1)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSensei%5D+%5BDivining%5D+%5BTop%5D">Sensei's Divining Top</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (3)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKagemaro%5D+%5BClutch%5D">Kagemaro's Clutch</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHonden%5D+%5Bof%5D+%5BNight%5D+%5BReach%5D">Honden of Night's Reach</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (17)</h4>
+<ul>
+<li data-quantity="8"><span class="archive-deck-quantity">8</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D">Forest</a></li>
+<li data-quantity="8"><span class="archive-deck-quantity">8</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D">Swamp</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMikokoro,%5D+%5BCenter%5D+%5Bof%5D+%5Bthe%5D+%5BSea%5D">Mikokoro, Center of the Sea</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 This leaves the potential list of sideboard cards containing:
 

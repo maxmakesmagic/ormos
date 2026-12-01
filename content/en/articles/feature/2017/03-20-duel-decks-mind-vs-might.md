@@ -140,226 +140,126 @@ After playing several games on both sides of the table with these decks, I can s
 
 Keep an eye out for *Duel Decks: Mind vs. Might* to hit the shelves at your [local game store](https://web.archive.org/web/20170320000000/http://locator.wizards.com/) on March 31!
 
-#### Mind
-
-##### 
-
-![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png)![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (13)
-
-1 [Jhoira of the Ghitu](https://web.archive.org/web/20170320000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJhoira%5D+%5Bof%5D+%5Bthe%5D+%5BGhitu%5D) 2 [Goblin Electromancer](https://web.archive.org/web/20170320000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BElectromancer%5D) 2 [Young Pyromancer](https://web.archive.org/web/20170320000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BYoung%5D+%5BPyromancer%5D) 1 [Jori En, Ruin Diver](https://web.archive.org/web/20170320000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJori%5D+%5BEn,%5D+%5BRuin%5D+%5BDiver%5D) 1 [Nivix Cyclops](https://web.archive.org/web/20170320000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNivix%5D+%5BCyclops%5D) 1 [Spellheart Chimera](https://web.archive.org/web/20170320000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpellheart%5D+%5BChimera%5D) 1 [Talrand, Sky Summoner](https://web.archive.org/web/20170320000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTalrand,%5D+%5BSky%5D+%5BSummoner%5D) 1 [Sage-Eye Avengers](https://web.archive.org/web/20170320000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSage-Eye%5D+%5BAvengers%5D) 1 [Nucklavee](https://web.archive.org/web/20170320000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNucklavee%5D) 1 [Deep-Sea Kraken](https://web.archive.org/web/20170320000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeep-Sea%5D+%5BKraken%5D) 1 [The Unspeakable](https://web.archive.org/web/20170320000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThe%5D+%5BUnspeakable%5D)
-
-##### Sorcery (11)
-
-1 [Grapeshot](https://web.archive.org/web/20170320000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrapeshot%5D) 3 [Rift Bolt](https://web.archive.org/web/20170320000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRift%5D+%5BBolt%5D) 2 [Empty the Warrens](https://web.archive.org/web/20170320000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEmpty%5D+%5Bthe%5D+%5BWarrens%5D) 1 [Temporal Fissure](https://web.archive.org/web/20170320000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTemporal%5D+%5BFissure%5D) 1 [Shivan Meteor](https://web.archive.org/web/20170320000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShivan%5D+%5BMeteor%5D) 1 [Mind's Desire](https://web.archive.org/web/20170320000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMind%5D+%5BDesire%5D) 1 [Volcanic Vision](https://web.archive.org/web/20170320000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVolcanic%5D+%5BVision%5D) 1 [Beacon of Tomorrows](https://web.archive.org/web/20170320000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBeacon%5D+%5Bof%5D+%5BTomorrows%5D)
-
-##### Instant (12)
-
-1 [Quicken](https://web.archive.org/web/20170320000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BQuicken%5D) 3 [Reach Through Mists](https://web.archive.org/web/20170320000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReach%5D+%5BThrough%5D+%5BMists%5D) 2 [Peer Through Depths](https://web.archive.org/web/20170320000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPeer%5D+%5BThrough%5D+%5BDepths%5D) 2 [Snap](https://web.archive.org/web/20170320000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSnap%5D) 1 [Desperate Ritual](https://web.archive.org/web/20170320000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDesperate%5D+%5BRitual%5D) 2 [Sift Through Sands](https://web.archive.org/web/20170320000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSift%5D+%5BThrough%5D+%5BSands%5D) 1 [Firemind's Foresight](https://web.archive.org/web/20170320000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFiremind%5D+%5BForesight%5D)
-
-##### Land (24)
-
-4 [Swiftwater Cliffs](https://web.archive.org/web/20170320000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwiftwater%5D+%5BCliffs%5D) 10 [Island](https://web.archive.org/web/20170320000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 10 [Mountain](https://web.archive.org/web/20170320000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D)
-
-60 Cards
-
-##### Blue (17)
-
-1 [Talrand, Sky Summoner](https://web.archive.org/web/20170320000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTalrand,%5D+%5BSky%5D+%5BSummoner%5D) 1 [Sage-Eye Avengers](https://web.archive.org/web/20170320000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSage-Eye%5D+%5BAvengers%5D) 1 [Deep-Sea Kraken](https://web.archive.org/web/20170320000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeep-Sea%5D+%5BKraken%5D) 1 [The Unspeakable](https://web.archive.org/web/20170320000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThe%5D+%5BUnspeakable%5D) 1 [Quicken](https://web.archive.org/web/20170320000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BQuicken%5D) 3 [Reach Through Mists](https://web.archive.org/web/20170320000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReach%5D+%5BThrough%5D+%5BMists%5D) 2 [Peer Through Depths](https://web.archive.org/web/20170320000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPeer%5D+%5BThrough%5D+%5BDepths%5D) 2 [Snap](https://web.archive.org/web/20170320000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSnap%5D) 2 [Sift Through Sands](https://web.archive.org/web/20170320000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSift%5D+%5BThrough%5D+%5BSands%5D) 1 [Temporal Fissure](https://web.archive.org/web/20170320000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTemporal%5D+%5BFissure%5D) 1 [Mind's Desire](https://web.archive.org/web/20170320000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMind%5D+%5BDesire%5D) 1 [Beacon of Tomorrows](https://web.archive.org/web/20170320000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBeacon%5D+%5Bof%5D+%5BTomorrows%5D)
-
-##### Red (11)
-
-2 [Young Pyromancer](https://web.archive.org/web/20170320000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BYoung%5D+%5BPyromancer%5D) 1 [Desperate Ritual](https://web.archive.org/web/20170320000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDesperate%5D+%5BRitual%5D) 1 [Grapeshot](https://web.archive.org/web/20170320000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrapeshot%5D) 3 [Rift Bolt](https://web.archive.org/web/20170320000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRift%5D+%5BBolt%5D) 2 [Empty the Warrens](https://web.archive.org/web/20170320000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEmpty%5D+%5Bthe%5D+%5BWarrens%5D) 1 [Shivan Meteor](https://web.archive.org/web/20170320000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShivan%5D+%5BMeteor%5D) 1 [Volcanic Vision](https://web.archive.org/web/20170320000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVolcanic%5D+%5BVision%5D)
-
-##### Multi colored (8)
-
-1 [Jhoira of the Ghitu](https://web.archive.org/web/20170320000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJhoira%5D+%5Bof%5D+%5Bthe%5D+%5BGhitu%5D) 2 [Goblin Electromancer](https://web.archive.org/web/20170320000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BElectromancer%5D) 1 [Jori En, Ruin Diver](https://web.archive.org/web/20170320000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJori%5D+%5BEn,%5D+%5BRuin%5D+%5BDiver%5D) 1 [Nivix Cyclops](https://web.archive.org/web/20170320000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNivix%5D+%5BCyclops%5D) 1 [Spellheart Chimera](https://web.archive.org/web/20170320000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpellheart%5D+%5BChimera%5D) 1 [Nucklavee](https://web.archive.org/web/20170320000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNucklavee%5D) 1 [Firemind's Foresight](https://web.archive.org/web/20170320000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFiremind%5D+%5BForesight%5D)
-
-##### Colorless (24)
-
-4 [Swiftwater Cliffs](https://web.archive.org/web/20170320000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwiftwater%5D+%5BCliffs%5D) 10 [Island](https://web.archive.org/web/20170320000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 10 [Mountain](https://web.archive.org/web/20170320000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D)
-
-60 Cards
-
-##### 1 (4)
-
-1 [Quicken](https://web.archive.org/web/20170320000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BQuicken%5D) 3 [Reach Through Mists](https://web.archive.org/web/20170320000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReach%5D+%5BThrough%5D+%5BMists%5D)
-
-##### 2 (10)
-
-2 [Goblin Electromancer](https://web.archive.org/web/20170320000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BElectromancer%5D) 2 [Young Pyromancer](https://web.archive.org/web/20170320000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BYoung%5D+%5BPyromancer%5D) 2 [Peer Through Depths](https://web.archive.org/web/20170320000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPeer%5D+%5BThrough%5D+%5BDepths%5D) 2 [Snap](https://web.archive.org/web/20170320000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSnap%5D) 1 [Desperate Ritual](https://web.archive.org/web/20170320000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDesperate%5D+%5BRitual%5D) 1 [Grapeshot](https://web.archive.org/web/20170320000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrapeshot%5D)
-
-##### 3 (9)
-
-1 [Jhoira of the Ghitu](https://web.archive.org/web/20170320000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJhoira%5D+%5Bof%5D+%5Bthe%5D+%5BGhitu%5D) 1 [Jori En, Ruin Diver](https://web.archive.org/web/20170320000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJori%5D+%5BEn,%5D+%5BRuin%5D+%5BDiver%5D) 1 [Nivix Cyclops](https://web.archive.org/web/20170320000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNivix%5D+%5BCyclops%5D) 1 [Spellheart Chimera](https://web.archive.org/web/20170320000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpellheart%5D+%5BChimera%5D) 3 [Rift Bolt](https://web.archive.org/web/20170320000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRift%5D+%5BBolt%5D) 2 [Sift Through Sands](https://web.archive.org/web/20170320000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSift%5D+%5BThrough%5D+%5BSands%5D)
-
-##### 4 (3)
-
-1 [Talrand, Sky Summoner](https://web.archive.org/web/20170320000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTalrand,%5D+%5BSky%5D+%5BSummoner%5D) 2 [Empty the Warrens](https://web.archive.org/web/20170320000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEmpty%5D+%5Bthe%5D+%5BWarrens%5D)
-
-##### 5 (2)
-
-1 [Temporal Fissure](https://web.archive.org/web/20170320000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTemporal%5D+%5BFissure%5D) 1 [Shivan Meteor](https://web.archive.org/web/20170320000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShivan%5D+%5BMeteor%5D)
-
-##### 6 (3)
-
-1 [Sage-Eye Avengers](https://web.archive.org/web/20170320000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSage-Eye%5D+%5BAvengers%5D) 1 [Nucklavee](https://web.archive.org/web/20170320000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNucklavee%5D) 1 [Mind's Desire](https://web.archive.org/web/20170320000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMind%5D+%5BDesire%5D)
-
-##### 7 (2)
-
-1 [Volcanic Vision](https://web.archive.org/web/20170320000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVolcanic%5D+%5BVision%5D) 1 [Firemind's Foresight](https://web.archive.org/web/20170320000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFiremind%5D+%5BForesight%5D)
-
-##### 8 (1)
-
-1 [Beacon of Tomorrows](https://web.archive.org/web/20170320000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBeacon%5D+%5Bof%5D+%5BTomorrows%5D)
-
-##### 9 (1)
-
-1 [The Unspeakable](https://web.archive.org/web/20170320000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThe%5D+%5BUnspeakable%5D)
-
-##### 10 (1)
-
-1 [Deep-Sea Kraken](https://web.archive.org/web/20170320000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeep-Sea%5D+%5BKraken%5D)
-
-36 Cards
-
-##### Common (42)
-
-2 [Goblin Electromancer](https://web.archive.org/web/20170320000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BElectromancer%5D) 1 [Nivix Cyclops](https://web.archive.org/web/20170320000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNivix%5D+%5BCyclops%5D) 3 [Reach Through Mists](https://web.archive.org/web/20170320000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReach%5D+%5BThrough%5D+%5BMists%5D) 2 [Peer Through Depths](https://web.archive.org/web/20170320000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPeer%5D+%5BThrough%5D+%5BDepths%5D) 2 [Snap](https://web.archive.org/web/20170320000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSnap%5D) 3 [Rift Bolt](https://web.archive.org/web/20170320000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRift%5D+%5BBolt%5D) 2 [Sift Through Sands](https://web.archive.org/web/20170320000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSift%5D+%5BThrough%5D+%5BSands%5D) 2 [Empty the Warrens](https://web.archive.org/web/20170320000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEmpty%5D+%5Bthe%5D+%5BWarrens%5D) 1 [Temporal Fissure](https://web.archive.org/web/20170320000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTemporal%5D+%5BFissure%5D) 4 [Swiftwater Cliffs](https://web.archive.org/web/20170320000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwiftwater%5D+%5BCliffs%5D) 10 [Island](https://web.archive.org/web/20170320000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 10 [Mountain](https://web.archive.org/web/20170320000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D)
-
-##### Uncommon (6)
-
-2 [Young Pyromancer](https://web.archive.org/web/20170320000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BYoung%5D+%5BPyromancer%5D) 1 [Spellheart Chimera](https://web.archive.org/web/20170320000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpellheart%5D+%5BChimera%5D) 1 [Nucklavee](https://web.archive.org/web/20170320000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNucklavee%5D) 1 [Desperate Ritual](https://web.archive.org/web/20170320000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDesperate%5D+%5BRitual%5D) 1 [Shivan Meteor](https://web.archive.org/web/20170320000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShivan%5D+%5BMeteor%5D)
-
-##### Rare (12)
-
-1 [Jhoira of the Ghitu](https://web.archive.org/web/20170320000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJhoira%5D+%5Bof%5D+%5Bthe%5D+%5BGhitu%5D) 1 [Jori En, Ruin Diver](https://web.archive.org/web/20170320000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJori%5D+%5BEn,%5D+%5BRuin%5D+%5BDiver%5D) 1 [Talrand, Sky Summoner](https://web.archive.org/web/20170320000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTalrand,%5D+%5BSky%5D+%5BSummoner%5D) 1 [Sage-Eye Avengers](https://web.archive.org/web/20170320000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSage-Eye%5D+%5BAvengers%5D) 1 [Deep-Sea Kraken](https://web.archive.org/web/20170320000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeep-Sea%5D+%5BKraken%5D) 1 [The Unspeakable](https://web.archive.org/web/20170320000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThe%5D+%5BUnspeakable%5D) 1 [Quicken](https://web.archive.org/web/20170320000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BQuicken%5D) 1 [Grapeshot](https://web.archive.org/web/20170320000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrapeshot%5D) 1 [Mind's Desire](https://web.archive.org/web/20170320000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMind%5D+%5BDesire%5D) 1 [Volcanic Vision](https://web.archive.org/web/20170320000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVolcanic%5D+%5BVision%5D) 1 [Firemind's Foresight](https://web.archive.org/web/20170320000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFiremind%5D+%5BForesight%5D) 1 [Beacon of Tomorrows](https://web.archive.org/web/20170320000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBeacon%5D+%5Bof%5D+%5BTomorrows%5D)
-
-60 Cards
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Jhoira+of+the+Ghitu)
-
-[Deal Another Hand](https://web.archive.org/web/20170320000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Young+Pyromancer)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swiftwater+Cliffs)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Rift+Bolt)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Desperate+Ritual)
-
-a:29:{i:0;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Jhoira of the Ghitu";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:1;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Goblin Electromancer";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";}i:2;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Young Pyromancer";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";}i:3;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Jori En, Ruin Diver";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:4;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Nivix Cyclops";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:5;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Spellheart Chimera";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:6;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:21:"Talrand, Sky Summoner";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:7;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Sage-Eye Avengers";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:8;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Nucklavee";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:9;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Deep-Sea Kraken";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:10;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"The Unspeakable";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:11;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:7:"Quicken";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";}i:12;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Reach Through Mists";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"3";}i:13;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Peer Through Depths";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"2";}i:14;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:4:"Snap";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"2";}i:15;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Desperate Ritual";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";}i:16;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Grapeshot";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";}i:17;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Rift Bolt";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"3";}i:18;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Sift Through Sands";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"2";}i:19;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Empty the Warrens";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"2";}i:20;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Temporal Fissure";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";}i:21;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Shivan Meteor";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";}i:22;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Mind's Desire";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";}i:23;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Volcanic Vision";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";}i:24;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Firemind's Foresight";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";}i:25;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Beacon of Tomorrows";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";}i:26;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Swiftwater Cliffs";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";}i:27;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Island";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"10";}i:28;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Mountain";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"10";}}
-
-#### Might
-
-##### 
-
-![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png)![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (20)
-
-1 [Lovisa Coldeyes](https://web.archive.org/web/20170320000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLovisa%5D+%5BColdeyes%5D) 2 [Skarrgan Pit-Skulk](https://web.archive.org/web/20170320000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkarrgan%5D+%5BPit-Skulk%5D) 2 [Kruin Striker](https://web.archive.org/web/20170320000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKruin%5D+%5BStriker%5D) 1 [Talara's Battalion](https://web.archive.org/web/20170320000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTalara%5D+%5BBattalion%5D) 1 [Radha, Heir to Keld](https://web.archive.org/web/20170320000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRadha,%5D+%5BHeir%5D+%5Bto%5D+%5BKeld%5D) 2 [Burning-Tree Emissary](https://web.archive.org/web/20170320000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBurning-Tree%5D+%5BEmissary%5D) 1 [Zo-Zu the Punisher](https://web.archive.org/web/20170320000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BZo-Zu%5D+%5Bthe%5D+%5BPunisher%5D) 1 [Relentless Hunter](https://web.archive.org/web/20170320000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRelentless%5D+%5BHunter%5D) 2 [Ambassador Oak](https://web.archive.org/web/20170320000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAmbassador%5D+%5BOak%5D) 2 [Gorehorn Minotaurs](https://web.archive.org/web/20170320000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGorehorn%5D+%5BMinotaurs%5D) 2 [Cloudcrown Oak](https://web.archive.org/web/20170320000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCloudcrown%5D+%5BOak%5D) 1 [Rubblebelt Raiders](https://web.archive.org/web/20170320000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRubblebelt%5D+%5BRaiders%5D) 1 [Kamahl, Pit Fighter](https://web.archive.org/web/20170320000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKamahl,%5D+%5BPit%5D+%5BFighter%5D) 1 [Boldwyr Intimidator](https://web.archive.org/web/20170320000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBoldwyr%5D+%5BIntimidator%5D)
-
-##### Sorcery (9)
-
-2 [Firebolt](https://web.archive.org/web/20170320000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFirebolt%5D) 2 [Rampant Growth](https://web.archive.org/web/20170320000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRampant%5D+%5BGrowth%5D) 2 [Call of the Herd](https://web.archive.org/web/20170320000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCall%5D+%5Bof%5D+%5Bthe%5D+%5BHerd%5D) 1 [Harmonize](https://web.archive.org/web/20170320000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHarmonize%5D) 1 [Increasing Savagery](https://web.archive.org/web/20170320000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIncreasing%5D+%5BSavagery%5D) 1 [Roar of the Wurm](https://web.archive.org/web/20170320000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRoar%5D+%5Bof%5D+%5Bthe%5D+%5BWurm%5D)
-
-##### Instant (5)
-
-1 [Guttural Response](https://web.archive.org/web/20170320000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGuttural%5D+%5BResponse%5D) 2 [Sylvan Might](https://web.archive.org/web/20170320000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSylvan%5D+%5BMight%5D) 1 [Beacon of Destruction](https://web.archive.org/web/20170320000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBeacon%5D+%5Bof%5D+%5BDestruction%5D) 1 [Beast Attack](https://web.archive.org/web/20170320000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBeast%5D+%5BAttack%5D)
-
-##### Artifact (1)
-
-1 [Coat of Arms](https://web.archive.org/web/20170320000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCoat%5D+%5Bof%5D+%5BArms%5D)
-
-##### Land (25)
-
-4 [Rugged Highlands](https://web.archive.org/web/20170320000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRugged%5D+%5BHighlands%5D) 11 [Mountain](https://web.archive.org/web/20170320000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 10 [Forest](https://web.archive.org/web/20170320000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D)
-
-60 Cards
-
-##### Red (11)
-
-1 [Lovisa Coldeyes](https://web.archive.org/web/20170320000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLovisa%5D+%5BColdeyes%5D) 2 [Kruin Striker](https://web.archive.org/web/20170320000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKruin%5D+%5BStriker%5D) 1 [Zo-Zu the Punisher](https://web.archive.org/web/20170320000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BZo-Zu%5D+%5Bthe%5D+%5BPunisher%5D) 2 [Gorehorn Minotaurs](https://web.archive.org/web/20170320000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGorehorn%5D+%5BMinotaurs%5D) 1 [Kamahl, Pit Fighter](https://web.archive.org/web/20170320000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKamahl,%5D+%5BPit%5D+%5BFighter%5D) 1 [Boldwyr Intimidator](https://web.archive.org/web/20170320000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBoldwyr%5D+%5BIntimidator%5D) 2 [Firebolt](https://web.archive.org/web/20170320000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFirebolt%5D) 1 [Beacon of Destruction](https://web.archive.org/web/20170320000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBeacon%5D+%5Bof%5D+%5BDestruction%5D)
-
-##### Green (17)
-
-2 [Skarrgan Pit-Skulk](https://web.archive.org/web/20170320000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkarrgan%5D+%5BPit-Skulk%5D) 1 [Talara's Battalion](https://web.archive.org/web/20170320000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTalara%5D+%5BBattalion%5D) 2 [Ambassador Oak](https://web.archive.org/web/20170320000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAmbassador%5D+%5BOak%5D) 2 [Cloudcrown Oak](https://web.archive.org/web/20170320000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCloudcrown%5D+%5BOak%5D) 2 [Rampant Growth](https://web.archive.org/web/20170320000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRampant%5D+%5BGrowth%5D) 2 [Sylvan Might](https://web.archive.org/web/20170320000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSylvan%5D+%5BMight%5D) 2 [Call of the Herd](https://web.archive.org/web/20170320000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCall%5D+%5Bof%5D+%5Bthe%5D+%5BHerd%5D) 1 [Harmonize](https://web.archive.org/web/20170320000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHarmonize%5D) 1 [Increasing Savagery](https://web.archive.org/web/20170320000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIncreasing%5D+%5BSavagery%5D) 1 [Beast Attack](https://web.archive.org/web/20170320000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBeast%5D+%5BAttack%5D) 1 [Roar of the Wurm](https://web.archive.org/web/20170320000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRoar%5D+%5Bof%5D+%5Bthe%5D+%5BWurm%5D)
-
-##### Multi colored (6)
-
-1 [Radha, Heir to Keld](https://web.archive.org/web/20170320000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRadha,%5D+%5BHeir%5D+%5Bto%5D+%5BKeld%5D) 2 [Burning-Tree Emissary](https://web.archive.org/web/20170320000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBurning-Tree%5D+%5BEmissary%5D) 1 [Relentless Hunter](https://web.archive.org/web/20170320000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRelentless%5D+%5BHunter%5D) 1 [Rubblebelt Raiders](https://web.archive.org/web/20170320000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRubblebelt%5D+%5BRaiders%5D) 1 [Guttural Response](https://web.archive.org/web/20170320000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGuttural%5D+%5BResponse%5D)
-
-##### Colorless (26)
-
-1 [Coat of Arms](https://web.archive.org/web/20170320000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCoat%5D+%5Bof%5D+%5BArms%5D) 4 [Rugged Highlands](https://web.archive.org/web/20170320000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRugged%5D+%5BHighlands%5D) 11 [Mountain](https://web.archive.org/web/20170320000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 10 [Forest](https://web.archive.org/web/20170320000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D)
-
-60 Cards
-
-##### 1 (5)
-
-2 [Skarrgan Pit-Skulk](https://web.archive.org/web/20170320000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkarrgan%5D+%5BPit-Skulk%5D) 2 [Firebolt](https://web.archive.org/web/20170320000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFirebolt%5D) 1 [Guttural Response](https://web.archive.org/web/20170320000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGuttural%5D+%5BResponse%5D)
-
-##### 2 (10)
-
-2 [Kruin Striker](https://web.archive.org/web/20170320000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKruin%5D+%5BStriker%5D) 1 [Talara's Battalion](https://web.archive.org/web/20170320000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTalara%5D+%5BBattalion%5D) 1 [Radha, Heir to Keld](https://web.archive.org/web/20170320000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRadha,%5D+%5BHeir%5D+%5Bto%5D+%5BKeld%5D) 2 [Burning-Tree Emissary](https://web.archive.org/web/20170320000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBurning-Tree%5D+%5BEmissary%5D) 2 [Rampant Growth](https://web.archive.org/web/20170320000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRampant%5D+%5BGrowth%5D) 2 [Sylvan Might](https://web.archive.org/web/20170320000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSylvan%5D+%5BMight%5D)
-
-##### 3 (4)
-
-1 [Zo-Zu the Punisher](https://web.archive.org/web/20170320000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BZo-Zu%5D+%5Bthe%5D+%5BPunisher%5D) 1 [Relentless Hunter](https://web.archive.org/web/20170320000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRelentless%5D+%5BHunter%5D) 2 [Call of the Herd](https://web.archive.org/web/20170320000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCall%5D+%5Bof%5D+%5Bthe%5D+%5BHerd%5D)
-
-##### 4 (9)
-
-2 [Ambassador Oak](https://web.archive.org/web/20170320000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAmbassador%5D+%5BOak%5D) 2 [Gorehorn Minotaurs](https://web.archive.org/web/20170320000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGorehorn%5D+%5BMinotaurs%5D) 2 [Cloudcrown Oak](https://web.archive.org/web/20170320000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCloudcrown%5D+%5BOak%5D) 1 [Rubblebelt Raiders](https://web.archive.org/web/20170320000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRubblebelt%5D+%5BRaiders%5D) 1 [Harmonize](https://web.archive.org/web/20170320000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHarmonize%5D) 1 [Increasing Savagery](https://web.archive.org/web/20170320000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIncreasing%5D+%5BSavagery%5D)
-
-##### 5 (4)
-
-1 [Lovisa Coldeyes](https://web.archive.org/web/20170320000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLovisa%5D+%5BColdeyes%5D) 1 [Coat of Arms](https://web.archive.org/web/20170320000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCoat%5D+%5Bof%5D+%5BArms%5D) 1 [Beacon of Destruction](https://web.archive.org/web/20170320000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBeacon%5D+%5Bof%5D+%5BDestruction%5D) 1 [Beast Attack](https://web.archive.org/web/20170320000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBeast%5D+%5BAttack%5D)
-
-##### 6 (1)
-
-1 [Kamahl, Pit Fighter](https://web.archive.org/web/20170320000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKamahl,%5D+%5BPit%5D+%5BFighter%5D)
-
-##### 7 (2)
-
-1 [Boldwyr Intimidator](https://web.archive.org/web/20170320000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBoldwyr%5D+%5BIntimidator%5D) 1 [Roar of the Wurm](https://web.archive.org/web/20170320000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRoar%5D+%5Bof%5D+%5Bthe%5D+%5BWurm%5D)
-
-35 Cards
-
-##### Common (39)
-
-2 [Skarrgan Pit-Skulk](https://web.archive.org/web/20170320000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkarrgan%5D+%5BPit-Skulk%5D) 2 [Kruin Striker](https://web.archive.org/web/20170320000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKruin%5D+%5BStriker%5D) 2 [Burning-Tree Emissary](https://web.archive.org/web/20170320000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBurning-Tree%5D+%5BEmissary%5D) 2 [Ambassador Oak](https://web.archive.org/web/20170320000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAmbassador%5D+%5BOak%5D) 2 [Gorehorn Minotaurs](https://web.archive.org/web/20170320000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGorehorn%5D+%5BMinotaurs%5D) 2 [Cloudcrown Oak](https://web.archive.org/web/20170320000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCloudcrown%5D+%5BOak%5D) 2 [Rampant Growth](https://web.archive.org/web/20170320000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRampant%5D+%5BGrowth%5D) 4 [Rugged Highlands](https://web.archive.org/web/20170320000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRugged%5D+%5BHighlands%5D) 11 [Mountain](https://web.archive.org/web/20170320000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 10 [Forest](https://web.archive.org/web/20170320000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D)
-
-##### Uncommon (10)
-
-1 [Relentless Hunter](https://web.archive.org/web/20170320000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRelentless%5D+%5BHunter%5D) 1 [Boldwyr Intimidator](https://web.archive.org/web/20170320000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBoldwyr%5D+%5BIntimidator%5D) 2 [Firebolt](https://web.archive.org/web/20170320000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFirebolt%5D) 1 [Guttural Response](https://web.archive.org/web/20170320000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGuttural%5D+%5BResponse%5D) 2 [Sylvan Might](https://web.archive.org/web/20170320000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSylvan%5D+%5BMight%5D) 1 [Harmonize](https://web.archive.org/web/20170320000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHarmonize%5D) 1 [Beast Attack](https://web.archive.org/web/20170320000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBeast%5D+%5BAttack%5D) 1 [Roar of the Wurm](https://web.archive.org/web/20170320000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRoar%5D+%5Bof%5D+%5Bthe%5D+%5BWurm%5D)
-
-##### Rare (11)
-
-1 [Lovisa Coldeyes](https://web.archive.org/web/20170320000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLovisa%5D+%5BColdeyes%5D) 1 [Talara's Battalion](https://web.archive.org/web/20170320000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTalara%5D+%5BBattalion%5D) 1 [Radha, Heir to Keld](https://web.archive.org/web/20170320000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRadha,%5D+%5BHeir%5D+%5Bto%5D+%5BKeld%5D) 1 [Zo-Zu the Punisher](https://web.archive.org/web/20170320000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BZo-Zu%5D+%5Bthe%5D+%5BPunisher%5D) 1 [Rubblebelt Raiders](https://web.archive.org/web/20170320000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRubblebelt%5D+%5BRaiders%5D) 1 [Kamahl, Pit Fighter](https://web.archive.org/web/20170320000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKamahl,%5D+%5BPit%5D+%5BFighter%5D) 2 [Call of the Herd](https://web.archive.org/web/20170320000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCall%5D+%5Bof%5D+%5Bthe%5D+%5BHerd%5D) 1 [Increasing Savagery](https://web.archive.org/web/20170320000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIncreasing%5D+%5BSavagery%5D) 1 [Coat of Arms](https://web.archive.org/web/20170320000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCoat%5D+%5Bof%5D+%5BArms%5D) 1 [Beacon of Destruction](https://web.archive.org/web/20170320000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBeacon%5D+%5Bof%5D+%5BDestruction%5D)
-
-60 Cards
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Lovisa+Coldeyes)
-
-[Deal Another Hand](https://web.archive.org/web/20170320000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Call+of+the+Herd)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Cloudcrown+Oak)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Increasing+Savagery)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Firebolt)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Ambassador+Oak)
-
-a:28:{i:0;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Lovisa Coldeyes";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:1;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Skarrgan Pit-Skulk";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";}i:2;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Kruin Striker";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";}i:3;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Talara's Battalion";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:4;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Radha, Heir to Keld";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:5;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:21:"Burning-Tree Emissary";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";}i:6;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Zo-Zu the Punisher";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:7;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Relentless Hunter";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:8;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Ambassador Oak";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";}i:9;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Gorehorn Minotaurs";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";}i:10;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Cloudcrown Oak";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";}i:11;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Rubblebelt Raiders";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:12;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Kamahl, Pit Fighter";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:13;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Boldwyr Intimidator";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:14;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Firebolt";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"2";}i:15;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Guttural Response";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";}i:16;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Rampant Growth";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"2";}i:17;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Sylvan Might";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"2";}i:18;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Call of the Herd";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"2";}i:19;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Harmonize";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";}i:20;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Increasing Savagery";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";}i:21;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Coat of Arms";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"1";}i:22;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:21:"Beacon of Destruction";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";}i:23;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Beast Attack";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";}i:24;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Roar of the Wurm";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";}i:25;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Rugged Highlands";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";}i:26;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Mountain";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"11";}i:27;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Forest";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"10";}}
+<section class="archive-deck" data-deck id="mind">
+<h2>Mind</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (13)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJhoira%5D+%5Bof%5D+%5Bthe%5D+%5BGhitu%5D">Jhoira of the Ghitu</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BElectromancer%5D">Goblin Electromancer</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BYoung%5D+%5BPyromancer%5D">Young Pyromancer</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJori%5D+%5BEn,%5D+%5BRuin%5D+%5BDiver%5D">Jori En, Ruin Diver</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNivix%5D+%5BCyclops%5D">Nivix Cyclops</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpellheart%5D+%5BChimera%5D">Spellheart Chimera</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTalrand,%5D+%5BSky%5D+%5BSummoner%5D">Talrand, Sky Summoner</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSage-Eye%5D+%5BAvengers%5D">Sage-Eye Avengers</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNucklavee%5D">Nucklavee</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeep-Sea%5D+%5BKraken%5D">Deep-Sea Kraken</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThe%5D+%5BUnspeakable%5D">The Unspeakable</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (11)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrapeshot%5D">Grapeshot</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRift%5D+%5BBolt%5D">Rift Bolt</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEmpty%5D+%5Bthe%5D+%5BWarrens%5D">Empty the Warrens</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTemporal%5D+%5BFissure%5D">Temporal Fissure</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShivan%5D+%5BMeteor%5D">Shivan Meteor</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMind%5D+%5BDesire%5D">Mind's Desire</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVolcanic%5D+%5BVision%5D">Volcanic Vision</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBeacon%5D+%5Bof%5D+%5BTomorrows%5D">Beacon of Tomorrows</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (12)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BQuicken%5D">Quicken</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReach%5D+%5BThrough%5D+%5BMists%5D">Reach Through Mists</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPeer%5D+%5BThrough%5D+%5BDepths%5D">Peer Through Depths</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSnap%5D">Snap</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDesperate%5D+%5BRitual%5D">Desperate Ritual</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSift%5D+%5BThrough%5D+%5BSands%5D">Sift Through Sands</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFiremind%5D+%5BForesight%5D">Firemind's Foresight</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (24)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwiftwater%5D+%5BCliffs%5D">Swiftwater Cliffs</a></li>
+<li data-quantity="10"><span class="archive-deck-quantity">10</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D">Island</a></li>
+<li data-quantity="10"><span class="archive-deck-quantity">10</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D">Mountain</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
+
+<section class="archive-deck" data-deck id="might">
+<h2>Might</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (20)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLovisa%5D+%5BColdeyes%5D">Lovisa Coldeyes</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkarrgan%5D+%5BPit-Skulk%5D">Skarrgan Pit-Skulk</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKruin%5D+%5BStriker%5D">Kruin Striker</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTalara%5D+%5BBattalion%5D">Talara's Battalion</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRadha,%5D+%5BHeir%5D+%5Bto%5D+%5BKeld%5D">Radha, Heir to Keld</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBurning-Tree%5D+%5BEmissary%5D">Burning-Tree Emissary</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BZo-Zu%5D+%5Bthe%5D+%5BPunisher%5D">Zo-Zu the Punisher</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRelentless%5D+%5BHunter%5D">Relentless Hunter</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAmbassador%5D+%5BOak%5D">Ambassador Oak</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGorehorn%5D+%5BMinotaurs%5D">Gorehorn Minotaurs</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCloudcrown%5D+%5BOak%5D">Cloudcrown Oak</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRubblebelt%5D+%5BRaiders%5D">Rubblebelt Raiders</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKamahl,%5D+%5BPit%5D+%5BFighter%5D">Kamahl, Pit Fighter</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBoldwyr%5D+%5BIntimidator%5D">Boldwyr Intimidator</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (9)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFirebolt%5D">Firebolt</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRampant%5D+%5BGrowth%5D">Rampant Growth</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCall%5D+%5Bof%5D+%5Bthe%5D+%5BHerd%5D">Call of the Herd</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHarmonize%5D">Harmonize</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIncreasing%5D+%5BSavagery%5D">Increasing Savagery</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRoar%5D+%5Bof%5D+%5Bthe%5D+%5BWurm%5D">Roar of the Wurm</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (5)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGuttural%5D+%5BResponse%5D">Guttural Response</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSylvan%5D+%5BMight%5D">Sylvan Might</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBeacon%5D+%5Bof%5D+%5BDestruction%5D">Beacon of Destruction</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBeast%5D+%5BAttack%5D">Beast Attack</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (1)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCoat%5D+%5Bof%5D+%5BArms%5D">Coat of Arms</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (25)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRugged%5D+%5BHighlands%5D">Rugged Highlands</a></li>
+<li data-quantity="11"><span class="archive-deck-quantity">11</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D">Mountain</a></li>
+<li data-quantity="10"><span class="archive-deck-quantity">10</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D">Forest</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>

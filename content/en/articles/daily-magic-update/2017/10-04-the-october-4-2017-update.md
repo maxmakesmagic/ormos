@@ -121,106 +121,76 @@ Mine too, except I actually get to go to this one. See you all on [twitch.tv/mag
 
 Hoffer goes into deep detail about all the options for building an aggressive, tempo-oriented Merfolk deck for Standard. Like, real deep. So click on the link above to get his take, as there's pretty much nothing I can add to it. Except that the deck is awesome and he should feel awesome.
 
-#### Blue-Green Aggro Merfolk
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Planeswalker (4)
-
-4 [Jace, Cunning Castaway](https://web.archive.org/web/20171004000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJace,%5D+%5BCunning%5D+%5BCastaway%5D) 
-
-##### Creature (18)
-
-2 [Siren Stormtamer](https://web.archive.org/web/20171004000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSiren%5D+%5BStormtamer%5D) 4 [Kumena's Speaker](https://web.archive.org/web/20171004000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKumena%5D+%5BSpeaker%5D) 3 [Deeproot Champion](https://web.archive.org/web/20171004000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeeproot%5D+%5BChampion%5D) 3 [Merfolk Branchwalker](https://web.archive.org/web/20171004000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMerfolk%5D+%5BBranchwalker%5D) 1 [Kopala, Warden of Waves](https://web.archive.org/web/20171004000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKopala,%5D+%5BWarden%5D+%5Bof%5D+%5BWaves%5D) 3 [Skyship Plunderer](https://web.archive.org/web/20171004000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkyship%5D+%5BPlunderer%5D) 2 [Jade Guardian](https://web.archive.org/web/20171004000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJade%5D+%5BGuardian%5D) 
-
-##### Instant (9)
-
-3 [River Heralds' Boon](https://web.archive.org/web/20171004000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRiver%5D+%5BHeralds%27%5D+%5BBoon%5D) 4 [Blossoming Defense](https://web.archive.org/web/20171004000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlossoming%5D+%5BDefense%5D) 2 [Dive Down](https://web.archive.org/web/20171004000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDive%5D+%5BDown%5D) 
-
-##### Artifact (2)
-
-2 [Heart of Kiran](https://web.archive.org/web/20171004000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHeart%5D+%5Bof%5D+%5BKiran%5D) 
-
-##### Enchantment (5)
-
-3 [One With the Wind](https://web.archive.org/web/20171004000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOne%5D+%5BWith%5D+%5Bthe%5D+%5BWind%5D) 2 [Cartouche of Strength](https://web.archive.org/web/20171004000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCartouche%5D+%5Bof%5D+%5BStrength%5D) 
-
-##### Land (22)
-
-4 [Aether Hub](https://web.archive.org/web/20171004000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAether%5D+%5BHub%5D) 4 [Botanical Sanctum](https://web.archive.org/web/20171004000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBotanical%5D+%5BSanctum%5D) 7 [Island](https://web.archive.org/web/20171004000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 7 [Forest](https://web.archive.org/web/20171004000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 
-
-60 Cards 
-
-##### Sideboard (15)
-
-2 [Jade Guardian](https://web.archive.org/web/20171004000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJade%5D+%5BGuardian%5D) 1 [Dive Down](https://web.archive.org/web/20171004000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDive%5D+%5BDown%5D) 2 [Cartouche of Strength](https://web.archive.org/web/20171004000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCartouche%5D+%5Bof%5D+%5BStrength%5D) 1 [Island](https://web.archive.org/web/20171004000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 1 [Forest](https://web.archive.org/web/20171004000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 3 [Heroic Intervention](https://web.archive.org/web/20171004000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHeroic%5D+%5BIntervention%5D) 4 [Ambuscade](https://web.archive.org/web/20171004000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAmbuscade%5D) 1 [Rhonas the Indomitable](https://web.archive.org/web/20171004000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRhonas%5D+%5Bthe%5D+%5BIndomitable%5D) 
-
-##### Blue (16)
-
-2 [Siren Stormtamer](https://web.archive.org/web/20171004000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSiren%5D+%5BStormtamer%5D) 1 [Kopala, Warden of Waves](https://web.archive.org/web/20171004000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKopala,%5D+%5BWarden%5D+%5Bof%5D+%5BWaves%5D) 3 [Skyship Plunderer](https://web.archive.org/web/20171004000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkyship%5D+%5BPlunderer%5D) 3 [One With the Wind](https://web.archive.org/web/20171004000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOne%5D+%5BWith%5D+%5Bthe%5D+%5BWind%5D) 3 [Dive Down](https://web.archive.org/web/20171004000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDive%5D+%5BDown%5D) 4 [Jace, Cunning Castaway](https://web.archive.org/web/20171004000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJace,%5D+%5BCunning%5D+%5BCastaway%5D) 
-
-##### Green (33)
-
-4 [Kumena's Speaker](https://web.archive.org/web/20171004000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKumena%5D+%5BSpeaker%5D) 3 [Deeproot Champion](https://web.archive.org/web/20171004000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeeproot%5D+%5BChampion%5D) 3 [Merfolk Branchwalker](https://web.archive.org/web/20171004000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMerfolk%5D+%5BBranchwalker%5D) 4 [Jade Guardian](https://web.archive.org/web/20171004000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJade%5D+%5BGuardian%5D) 3 [River Heralds' Boon](https://web.archive.org/web/20171004000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRiver%5D+%5BHeralds%27%5D+%5BBoon%5D) 4 [Blossoming Defense](https://web.archive.org/web/20171004000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlossoming%5D+%5BDefense%5D) 4 [Cartouche of Strength](https://web.archive.org/web/20171004000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCartouche%5D+%5Bof%5D+%5BStrength%5D) 3 [Heroic Intervention](https://web.archive.org/web/20171004000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHeroic%5D+%5BIntervention%5D) 4 [Ambuscade](https://web.archive.org/web/20171004000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAmbuscade%5D) 1 [Rhonas the Indomitable](https://web.archive.org/web/20171004000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRhonas%5D+%5Bthe%5D+%5BIndomitable%5D) 
-
-##### Colorless (26)
-
-2 [Heart of Kiran](https://web.archive.org/web/20171004000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHeart%5D+%5Bof%5D+%5BKiran%5D) 4 [Aether Hub](https://web.archive.org/web/20171004000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAether%5D+%5BHub%5D) 4 [Botanical Sanctum](https://web.archive.org/web/20171004000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBotanical%5D+%5BSanctum%5D) 8 [Island](https://web.archive.org/web/20171004000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 8 [Forest](https://web.archive.org/web/20171004000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 
-
-75 Cards 
-
-##### 1 (13)
-
-2 [Siren Stormtamer](https://web.archive.org/web/20171004000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSiren%5D+%5BStormtamer%5D) 4 [Kumena's Speaker](https://web.archive.org/web/20171004000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKumena%5D+%5BSpeaker%5D) 4 [Blossoming Defense](https://web.archive.org/web/20171004000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlossoming%5D+%5BDefense%5D) 3 [Dive Down](https://web.archive.org/web/20171004000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDive%5D+%5BDown%5D) 
-
-##### 2 (20)
-
-3 [Deeproot Champion](https://web.archive.org/web/20171004000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeeproot%5D+%5BChampion%5D) 3 [Merfolk Branchwalker](https://web.archive.org/web/20171004000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMerfolk%5D+%5BBranchwalker%5D) 3 [Skyship Plunderer](https://web.archive.org/web/20171004000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkyship%5D+%5BPlunderer%5D) 2 [Heart of Kiran](https://web.archive.org/web/20171004000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHeart%5D+%5Bof%5D+%5BKiran%5D) 3 [One With the Wind](https://web.archive.org/web/20171004000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOne%5D+%5BWith%5D+%5Bthe%5D+%5BWind%5D) 3 [River Heralds' Boon](https://web.archive.org/web/20171004000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRiver%5D+%5BHeralds%27%5D+%5BBoon%5D) 3 [Heroic Intervention](https://web.archive.org/web/20171004000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHeroic%5D+%5BIntervention%5D) 
-
-##### 3 (14)
-
-1 [Kopala, Warden of Waves](https://web.archive.org/web/20171004000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKopala,%5D+%5BWarden%5D+%5Bof%5D+%5BWaves%5D) 4 [Cartouche of Strength](https://web.archive.org/web/20171004000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCartouche%5D+%5Bof%5D+%5BStrength%5D) 4 [Jace, Cunning Castaway](https://web.archive.org/web/20171004000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJace,%5D+%5BCunning%5D+%5BCastaway%5D) 4 [Ambuscade](https://web.archive.org/web/20171004000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAmbuscade%5D) 1 [Rhonas the Indomitable](https://web.archive.org/web/20171004000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRhonas%5D+%5Bthe%5D+%5BIndomitable%5D) 
-
-##### 4 (4)
-
-4 [Jade Guardian](https://web.archive.org/web/20171004000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJade%5D+%5BGuardian%5D) 
-
-51 Cards 
-
-##### Common (37)
-
-4 [Jade Guardian](https://web.archive.org/web/20171004000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJade%5D+%5BGuardian%5D) 3 [One With the Wind](https://web.archive.org/web/20171004000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOne%5D+%5BWith%5D+%5Bthe%5D+%5BWind%5D) 3 [River Heralds' Boon](https://web.archive.org/web/20171004000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRiver%5D+%5BHeralds%27%5D+%5BBoon%5D) 3 [Dive Down](https://web.archive.org/web/20171004000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDive%5D+%5BDown%5D) 4 [Cartouche of Strength](https://web.archive.org/web/20171004000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCartouche%5D+%5Bof%5D+%5BStrength%5D) 8 [Island](https://web.archive.org/web/20171004000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 8 [Forest](https://web.archive.org/web/20171004000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 4 [Ambuscade](https://web.archive.org/web/20171004000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAmbuscade%5D) 
-
-##### Uncommon (20)
-
-2 [Siren Stormtamer](https://web.archive.org/web/20171004000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSiren%5D+%5BStormtamer%5D) 4 [Kumena's Speaker](https://web.archive.org/web/20171004000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKumena%5D+%5BSpeaker%5D) 3 [Merfolk Branchwalker](https://web.archive.org/web/20171004000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMerfolk%5D+%5BBranchwalker%5D) 3 [Skyship Plunderer](https://web.archive.org/web/20171004000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkyship%5D+%5BPlunderer%5D) 4 [Blossoming Defense](https://web.archive.org/web/20171004000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlossoming%5D+%5BDefense%5D) 4 [Aether Hub](https://web.archive.org/web/20171004000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAether%5D+%5BHub%5D) 
-
-##### Rare (11)
-
-3 [Deeproot Champion](https://web.archive.org/web/20171004000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeeproot%5D+%5BChampion%5D) 1 [Kopala, Warden of Waves](https://web.archive.org/web/20171004000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKopala,%5D+%5BWarden%5D+%5Bof%5D+%5BWaves%5D) 4 [Botanical Sanctum](https://web.archive.org/web/20171004000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBotanical%5D+%5BSanctum%5D) 3 [Heroic Intervention](https://web.archive.org/web/20171004000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHeroic%5D+%5BIntervention%5D) 
-
-##### Mythic (7)
-
-2 [Heart of Kiran](https://web.archive.org/web/20171004000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHeart%5D+%5Bof%5D+%5BKiran%5D) 4 [Jace, Cunning Castaway](https://web.archive.org/web/20171004000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJace,%5D+%5BCunning%5D+%5BCastaway%5D) 1 [Rhonas the Indomitable](https://web.archive.org/web/20171004000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRhonas%5D+%5Bthe%5D+%5BIndomitable%5D) 
-
-75 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Siren+Stormtamer)
-
-[Deal Another Hand](https://web.archive.org/web/20171004000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Jade+Guardian)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Dive+Down)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Heart+of+Kiran)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Botanical+Sanctum)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Botanical+Sanctum)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Aether+Hub)
-
-a:21:{i:0;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Siren Stormtamer";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";}i:1;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Kumena's Speaker";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:2;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Deeproot Champion";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";}i:3;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Merfolk Branchwalker";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";}i:4;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:23:"Kopala, Warden of Waves";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:5;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Skyship Plunderer";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";}i:6;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Jade Guardian";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";}i:7;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Heart of Kiran";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"2";}i:8;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"One With the Wind";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"3";}i:9;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"River Heralds' Boon";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"3";}i:10;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Blossoming Defense";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";}i:11;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Dive Down";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"2";}i:12;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:21:"Cartouche of Strength";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"2";}i:13;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:22:"Jace, Cunning Castaway";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:12:"planeswalker";s:10:"deck\_count";s:1:"4";}i:14;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Aether Hub";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";}i:15;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Botanical Sanctum";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";}i:16;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Island";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"7";}i:17;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Forest";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"7";}i:18;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Heroic Intervention";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";i:0;}i:19;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Ambuscade";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";i:0;}i:20;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:22:"Rhonas the Indomitable";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";i:0;}}
+<section class="archive-deck" data-deck id="blue-green_aggro_merfolk">
+<h2>Blue-Green Aggro Merfolk</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Planeswalker (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJace,%5D+%5BCunning%5D+%5BCastaway%5D">Jace, Cunning Castaway</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Creature (18)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSiren%5D+%5BStormtamer%5D">Siren Stormtamer</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKumena%5D+%5BSpeaker%5D">Kumena's Speaker</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeeproot%5D+%5BChampion%5D">Deeproot Champion</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMerfolk%5D+%5BBranchwalker%5D">Merfolk Branchwalker</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKopala,%5D+%5BWarden%5D+%5Bof%5D+%5BWaves%5D">Kopala, Warden of Waves</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkyship%5D+%5BPlunderer%5D">Skyship Plunderer</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJade%5D+%5BGuardian%5D">Jade Guardian</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (9)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRiver%5D+%5BHeralds%27%5D+%5BBoon%5D">River Heralds' Boon</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlossoming%5D+%5BDefense%5D">Blossoming Defense</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDive%5D+%5BDown%5D">Dive Down</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (2)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHeart%5D+%5Bof%5D+%5BKiran%5D">Heart of Kiran</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (5)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOne%5D+%5BWith%5D+%5Bthe%5D+%5BWind%5D">One With the Wind</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCartouche%5D+%5Bof%5D+%5BStrength%5D">Cartouche of Strength</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (22)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAether%5D+%5BHub%5D">Aether Hub</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBotanical%5D+%5BSanctum%5D">Botanical Sanctum</a></li>
+<li data-quantity="7"><span class="archive-deck-quantity">7</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D">Island</a></li>
+<li data-quantity="7"><span class="archive-deck-quantity">7</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D">Forest</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (15)</h3>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJade%5D+%5BGuardian%5D">Jade Guardian</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDive%5D+%5BDown%5D">Dive Down</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCartouche%5D+%5Bof%5D+%5BStrength%5D">Cartouche of Strength</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D">Island</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D">Forest</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHeroic%5D+%5BIntervention%5D">Heroic Intervention</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAmbuscade%5D">Ambuscade</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRhonas%5D+%5Bthe%5D+%5BIndomitable%5D">Rhonas the Indomitable</a></li>
+</ul>
+</div>
+</div>
+</div>
+</section>

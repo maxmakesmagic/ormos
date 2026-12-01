@@ -260,101 +260,53 @@ Bonus Exercise
 
 Your are playing in Game 1, Round 1 of an M10 draft with the following deck:
 
-#### M10 Draft Deck
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (17)
-
-1 [Capricious Efreet](https://web.archive.org/web/20090818000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCapricious%5D+%5BEfreet%5D) 1 [Child of Night](https://web.archive.org/web/20090818000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChild%5D+%5Bof%5D+%5BNight%5D) 1 [Goblin Artillery](https://web.archive.org/web/20090818000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BArtillery%5D) 4 [Gravedigger](https://web.archive.org/web/20090818000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGravedigger%5D) 1 [Inferno Elemental](https://web.archive.org/web/20090818000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInferno%5D+%5BElemental%5D) 3 [Sparkmage Apprentice](https://web.archive.org/web/20090818000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSparkmage%5D+%5BApprentice%5D) 1 [Stone Giant](https://web.archive.org/web/20090818000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStone%5D+%5BGiant%5D) 1 [Vampire Aristocrat](https://web.archive.org/web/20090818000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVampire%5D+%5BAristocrat%5D) 1 [Vampire Nocturnus](https://web.archive.org/web/20090818000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVampire%5D+%5BNocturnus%5D) 1 [Warpath Ghoul](https://web.archive.org/web/20090818000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWarpath%5D+%5BGhoul%5D) 2 [Zombie Goliath](https://web.archive.org/web/20090818000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BZombie%5D+%5BGoliath%5D) 
-
-##### Sorcery (3)
-
-1 [Act of Treason](https://web.archive.org/web/20090818000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAct%5D+%5Bof%5D+%5BTreason%5D) 2 [Mind Rot](https://web.archive.org/web/20090818000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMind%5D+%5BRot%5D) 
-
-##### Instant (2)
-
-1 [Seismic Strike](https://web.archive.org/web/20090818000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeismic%5D+%5BStrike%5D) 1 [Tendrils of Corruption](https://web.archive.org/web/20090818000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTendrils%5D+%5Bof%5D+%5BCorruption%5D) 
-
-##### Land (18)
-
-9 [Mountain](https://web.archive.org/web/20090818000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 9 [Swamp](https://web.archive.org/web/20090818000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 
-
-40 Cards 
-
-##### Black (13)
-
-1 [Child of Night](https://web.archive.org/web/20090818000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChild%5D+%5Bof%5D+%5BNight%5D) 4 [Gravedigger](https://web.archive.org/web/20090818000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGravedigger%5D) 1 [Vampire Aristocrat](https://web.archive.org/web/20090818000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVampire%5D+%5BAristocrat%5D) 1 [Vampire Nocturnus](https://web.archive.org/web/20090818000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVampire%5D+%5BNocturnus%5D) 1 [Warpath Ghoul](https://web.archive.org/web/20090818000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWarpath%5D+%5BGhoul%5D) 2 [Zombie Goliath](https://web.archive.org/web/20090818000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BZombie%5D+%5BGoliath%5D) 2 [Mind Rot](https://web.archive.org/web/20090818000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMind%5D+%5BRot%5D) 1 [Tendrils of Corruption](https://web.archive.org/web/20090818000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTendrils%5D+%5Bof%5D+%5BCorruption%5D) 
-
-##### Red (9)
-
-1 [Capricious Efreet](https://web.archive.org/web/20090818000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCapricious%5D+%5BEfreet%5D) 1 [Goblin Artillery](https://web.archive.org/web/20090818000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BArtillery%5D) 1 [Inferno Elemental](https://web.archive.org/web/20090818000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInferno%5D+%5BElemental%5D) 3 [Sparkmage Apprentice](https://web.archive.org/web/20090818000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSparkmage%5D+%5BApprentice%5D) 1 [Stone Giant](https://web.archive.org/web/20090818000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStone%5D+%5BGiant%5D) 1 [Act of Treason](https://web.archive.org/web/20090818000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAct%5D+%5Bof%5D+%5BTreason%5D) 1 [Seismic Strike](https://web.archive.org/web/20090818000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeismic%5D+%5BStrike%5D) 
-
-##### Colorless (18)
-
-9 [Mountain](https://web.archive.org/web/20090818000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 9 [Swamp](https://web.archive.org/web/20090818000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 
-
-40 Cards 
-
-##### 2 (4)
-
-1 [Child of Night](https://web.archive.org/web/20090818000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChild%5D+%5Bof%5D+%5BNight%5D) 3 [Sparkmage Apprentice](https://web.archive.org/web/20090818000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSparkmage%5D+%5BApprentice%5D) 
-
-##### 3 (7)
-
-1 [Goblin Artillery](https://web.archive.org/web/20090818000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BArtillery%5D) 1 [Vampire Aristocrat](https://web.archive.org/web/20090818000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVampire%5D+%5BAristocrat%5D) 1 [Warpath Ghoul](https://web.archive.org/web/20090818000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWarpath%5D+%5BGhoul%5D) 1 [Act of Treason](https://web.archive.org/web/20090818000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAct%5D+%5Bof%5D+%5BTreason%5D) 2 [Mind Rot](https://web.archive.org/web/20090818000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMind%5D+%5BRot%5D) 1 [Seismic Strike](https://web.archive.org/web/20090818000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeismic%5D+%5BStrike%5D) 
-
-##### 4 (7)
-
-4 [Gravedigger](https://web.archive.org/web/20090818000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGravedigger%5D) 1 [Stone Giant](https://web.archive.org/web/20090818000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStone%5D+%5BGiant%5D) 1 [Vampire Nocturnus](https://web.archive.org/web/20090818000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVampire%5D+%5BNocturnus%5D) 1 [Tendrils of Corruption](https://web.archive.org/web/20090818000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTendrils%5D+%5Bof%5D+%5BCorruption%5D) 
-
-##### 5 (2)
-
-2 [Zombie Goliath](https://web.archive.org/web/20090818000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BZombie%5D+%5BGoliath%5D) 
-
-##### 6 (2)
-
-1 [Capricious Efreet](https://web.archive.org/web/20090818000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCapricious%5D+%5BEfreet%5D) 1 [Inferno Elemental](https://web.archive.org/web/20090818000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInferno%5D+%5BElemental%5D) 
-
-22 Cards 
-
-##### Common (31)
-
-9 [Mountain](https://web.archive.org/web/20090818000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 9 [Swamp](https://web.archive.org/web/20090818000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 1 [Child of Night](https://web.archive.org/web/20090818000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChild%5D+%5Bof%5D+%5BNight%5D) 3 [Sparkmage Apprentice](https://web.archive.org/web/20090818000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSparkmage%5D+%5BApprentice%5D) 1 [Vampire Aristocrat](https://web.archive.org/web/20090818000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVampire%5D+%5BAristocrat%5D) 1 [Warpath Ghoul](https://web.archive.org/web/20090818000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWarpath%5D+%5BGhoul%5D) 2 [Zombie Goliath](https://web.archive.org/web/20090818000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BZombie%5D+%5BGoliath%5D) 1 [Act of Treason](https://web.archive.org/web/20090818000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAct%5D+%5Bof%5D+%5BTreason%5D) 2 [Mind Rot](https://web.archive.org/web/20090818000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMind%5D+%5BRot%5D) 1 [Seismic Strike](https://web.archive.org/web/20090818000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeismic%5D+%5BStrike%5D) 1 [Tendrils of Corruption](https://web.archive.org/web/20090818000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTendrils%5D+%5Bof%5D+%5BCorruption%5D) 
-
-##### Uncommon (7)
-
-1 [Goblin Artillery](https://web.archive.org/web/20090818000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BArtillery%5D) 4 [Gravedigger](https://web.archive.org/web/20090818000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGravedigger%5D) 1 [Inferno Elemental](https://web.archive.org/web/20090818000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInferno%5D+%5BElemental%5D) 1 [Stone Giant](https://web.archive.org/web/20090818000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStone%5D+%5BGiant%5D) 
-
-##### Rare (1)
-
-1 [Capricious Efreet](https://web.archive.org/web/20090818000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCapricious%5D+%5BEfreet%5D) 
-
-##### Mythic (1)
-
-1 [Vampire Nocturnus](https://web.archive.org/web/20090818000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVampire%5D+%5BNocturnus%5D) 
-
-40 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-
-[Deal Another Hand](https://web.archive.org/web/20090818000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Zombie+Goliath)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Gravedigger)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Child+of+Night)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Gravedigger)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mind+Rot)
-
-a:17:{i:0;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"9";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Mountain";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"9";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:5:"Swamp";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Capricious Efreet";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Child of Night";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Goblin Artillery";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Gravedigger";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Inferno Elemental";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Sparkmage Apprentice";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Stone Giant";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Vampire Aristocrat";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Vampire Nocturnus";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Warpath Ghoul";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Zombie Goliath";s:22:"field\_card\_image\_front";a:0:{}}}i:13;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Act of Treason";s:22:"field\_card\_image\_front";a:0:{}}}i:14;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Mind Rot";s:22:"field\_card\_image\_front";a:0:{}}}i:15;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Seismic Strike";s:22:"field\_card\_image\_front";a:0:{}}}i:16;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:22:"Tendrils of Corruption";s:22:"field\_card\_image\_front";a:0:{}}}} 
+<section class="archive-deck" data-deck id="m_draft_deck">
+<h2>M10 Draft Deck</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (40)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (17)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCapricious%5D+%5BEfreet%5D">Capricious Efreet</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChild%5D+%5Bof%5D+%5BNight%5D">Child of Night</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BArtillery%5D">Goblin Artillery</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGravedigger%5D">Gravedigger</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInferno%5D+%5BElemental%5D">Inferno Elemental</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSparkmage%5D+%5BApprentice%5D">Sparkmage Apprentice</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStone%5D+%5BGiant%5D">Stone Giant</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVampire%5D+%5BAristocrat%5D">Vampire Aristocrat</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVampire%5D+%5BNocturnus%5D">Vampire Nocturnus</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWarpath%5D+%5BGhoul%5D">Warpath Ghoul</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BZombie%5D+%5BGoliath%5D">Zombie Goliath</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (3)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAct%5D+%5Bof%5D+%5BTreason%5D">Act of Treason</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMind%5D+%5BRot%5D">Mind Rot</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (2)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeismic%5D+%5BStrike%5D">Seismic Strike</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTendrils%5D+%5Bof%5D+%5BCorruption%5D">Tendrils of Corruption</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (18)</h4>
+<ul>
+<li data-quantity="9"><span class="archive-deck-quantity">9</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D">Mountain</a></li>
+<li data-quantity="9"><span class="archive-deck-quantity">9</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D">Swamp</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
   
 

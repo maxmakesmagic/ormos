@@ -2155,14 +2155,81 @@ No more cards for the deck. The only thing of note was snagging the late Sulfur 
 
 Deck building was relatively simple. The two Gaze of Justices didn't warrant inclusion in the deck, nor did the Momentary Blink. This left us with 24 playables, and after much umming and errring the Pendelhaven Elder was cut as he is a little too passive and adds less to the deck than all the other cards. It should be noted that the deck is very good, despite us not getting any good first few picks and disappointing cards in *Planar Chaos*. This is because I was able to follow the signals that were being sent, rather than stick to any predetermined strategy or unwillingness to abandon my first pick.
 
-Draft Deck 
-
-[![View a sample hand of this deck](https://i.ormos.uk/b4/b1/b4b1cd4db83413dd60cb392a5774d1cb699cdbad1c855057956f91e70ab413bc.png)](https://web.archive.org/web/20090603202035/https://www.wizards.com/magic/samplehand.asp?x=mtgcom/daily/qm4&decknum=1) [![Download this deck as a Magic Online .dec file](https://i.ormos.uk/48/df/48df5ca14d9b259d6ddc8ba7a6f0967075fc736bb2ea679ec29e4feebe2309cd.gif)](https://web.archive.org/web/20070403000000/https://www.wizards.com/magic/decks/limitedinformation/qm4_draft.dec) 
-
-  
- 
-
-<table>&#10;          <tbody><tr>&#10;            <td>&#10;              <table>&#10;                <tbody><tr>&#10;                  <td colspan="2">&#10;                    <p>Main Deck</p>&#10;                    <p>40 cards&#10;                    </p>&#10;                  </td>&#10;                </tr>&#10;                <tr>&#10;                  <td>8 &#10;                      <a>Forest</a><br>9 &#10;                      <a>Plains</a><br><hr>17 lands<br><br><br>1 &#10;                      <a>Amrou Scout</a><br>1 &#10;                      <a>Benalish Cavalry</a><br>1 &#10;                      <a>Celestial Crusader</a><br>2 &#10;                      <a>Cloudchaser Kestrel</a><br>1 &#10;                      <a>Errant Doomsayers</a><br>1 &#10;                      <a>Essence Warden</a><br>1 &#10;                      <a>Giant Dustwasp</a><br>1 &#10;                      <a>Havenwood Wurm</a><br>2 &#10;                      <a>Herd Gnarr</a><br>1 &#10;                      <a>Icatian Crier</a><br>1 &#10;                      <a>Jasmine Boreal</a><br>1 &#10;                      <a>Malach of the Dawn</a><br>1 &#10;                      <a>Mire Boa</a><br>1 &#10;                      <a>Primal Forcemage</a><br>1 &#10;                      <a>Saltfield Recluse</a><br>1 &#10;                      <a>Scryb Ranger</a><br>1 &#10;                      <a>Uktabi Drake</a><br><hr>19 creatures</td>&#10;                  <td>1 &#10;                      <a>Gaea's Anthem</a><br>1 &#10;                      <a>Sacred Mesa</a><br>2 &#10;                      <a>Thrill of the Hunt</a><br><hr>4 other spells</td>&#10;                </tr>&#10;              </tbody></table>&#10;            </td>&#10;            <td>&#10;              <table>&#10;                <tbody><tr>&#10;                  <td>&#10;                    <p>Sideboard</p>&#10;                    <p>&#10;                  </p></td>&#10;                </tr>&#10;                <tr>&#10;                  <td>1 &#10;                            <a>Aquamorph Entity</a><br>1 &#10;                            <a>Chameleon Blur</a><br>1 &#10;                            <a>Dismal Failure</a><br>1 &#10;                            <a>Dream Stalker</a><br>1 &#10;                            <a>Erratic Mutation</a><br>1 &#10;                            <a>Eternity Snare</a><br>1 &#10;                            <a>Firefright Mage</a><br>1 &#10;                            <a>Firewake Sliver</a><br>1 &#10;                            <a>Fledgling Mawcor</a><br>1 &#10;                            <a>Fury Charm</a><br>2 &#10;                            <a>Gaze of Justice</a><br>1 &#10;                            <a>Mindlash Sliver</a><br>1 &#10;                            <a>Momentary Blink</a><br>1 &#10;                            <a>Pendelhaven Elder</a><br>1 &#10;                            <a>Psychotic Episode</a><br>1 &#10;                            <a>Reflex Sliver</a><br>1 &#10;                            <a>Skulking Knight</a><br>1 &#10;                            <a>Sulfur Elemental</a><br>1 &#10;                            <a>Synchronous Sliver</a><br>1 &#10;                            <a>Temporal Eddy</a><br>1 &#10;                            <a>Volcanic Awakening</a><br><hr>22 sideboard cards</td>&#10;                </tr>&#10;              </tbody></table>&#10;            </td>&#10;          </tr>&#10;        </tbody></table>
+<section class="archive-deck" data-deck>
+<h2>Draft Deck</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (40)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>17 lands</h4>
+<ul>
+<li data-quantity="8"><span class="archive-deck-quantity">8</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Forest">Forest</a></li>
+<li data-quantity="9"><span class="archive-deck-quantity">9</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Plains">Plains</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>19 creatures</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Amrou+Scout">Amrou Scout</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Benalish+Cavalry">Benalish Cavalry</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Celestial+Crusader">Celestial Crusader</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Cloudchaser+Kestrel">Cloudchaser Kestrel</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Errant+Doomsayers">Errant Doomsayers</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Essence+Warden">Essence Warden</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Giant+Dustwasp">Giant Dustwasp</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Havenwood+Wurm">Havenwood Wurm</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Herd+Gnarr">Herd Gnarr</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Icatian+Crier">Icatian Crier</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Jasmine+Boreal">Jasmine Boreal</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Malach+of+the+Dawn">Malach of the Dawn</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Mire+Boa">Mire Boa</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Primal+Forcemage">Primal Forcemage</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Saltfield+Recluse">Saltfield Recluse</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Scryb+Ranger">Scryb Ranger</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Uktabi+Drake">Uktabi Drake</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>4 other spells</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Gaea%27s+Anthem">Gaea's Anthem</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Sacred+Mesa">Sacred Mesa</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Thrill+of+the+Hunt">Thrill of the Hunt</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (22)</h3>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Aquamorph+Entity">Aquamorph Entity</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Chameleon+Blur">Chameleon Blur</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Dismal+Failure">Dismal Failure</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Dream+Stalker">Dream Stalker</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Erratic+Mutation">Erratic Mutation</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Eternity+Snare">Eternity Snare</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Firefright+Mage">Firefright Mage</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Firewake+Sliver">Firewake Sliver</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Fledgling+Mawcor">Fledgling Mawcor</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Fury+Charm">Fury Charm</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Gaze+of+Justice">Gaze of Justice</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Mindlash+Sliver">Mindlash Sliver</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Momentary+Blink">Momentary Blink</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Pendelhaven+Elder">Pendelhaven Elder</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Psychotic+Episode">Psychotic Episode</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Reflex+Sliver">Reflex Sliver</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Skulking+Knight">Skulking Knight</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Sulfur+Elemental">Sulfur Elemental</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Synchronous+Sliver">Synchronous Sliver</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Temporal+Eddy">Temporal Eddy</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Volcanic+Awakening">Volcanic Awakening</a></li>
+</ul>
+</div>
+</div>
+</div>
+</section>
 
   
  

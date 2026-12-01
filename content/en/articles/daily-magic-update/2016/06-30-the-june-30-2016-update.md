@@ -154,106 +154,67 @@ The deck looks to abuse the very powerful and very underplayed [Crush of Tentacl
 
 There have been a few things written about it lately, but the [videos from Seth Manfield posted today](http://magic.tcgplayer.com/db/article.asp?ID=13362&writer=Seth+Manfield&articledate=6-30-2016) on TCGPlayer are especially worth watching.
 
-#### Blue-Green Tentacles Crush Ramp
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (11)
-
-4 [Den Protector](https://web.archive.org/web/20160630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDen%5D+%5BProtector%5D) 4 [Elvish Visionary](https://web.archive.org/web/20160630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElvish%5D+%5BVisionary%5D) 2 [Nissa, Vastwood Seer](https://web.archive.org/web/20160630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNissa,%5D+%5BVastwood%5D+%5BSeer%5D) 1 [Whirler Rogue](https://web.archive.org/web/20160630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWhirler%5D+%5BRogue%5D) 
-
-##### Sorcery (16)
-
-4 [Crush of Tentacles](https://web.archive.org/web/20160630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrush%5D+%5Bof%5D+%5BTentacles%5D) 3 [Explosive Vegetation](https://web.archive.org/web/20160630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BExplosive%5D+%5BVegetation%5D) 3 [Nissa's Pilgrimage](https://web.archive.org/web/20160630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNissa%5D+%5BPilgrimage%5D) 1 [Nissa's Renewal](https://web.archive.org/web/20160630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNissa%5D+%5BRenewal%5D) 3 [Part the Waterveil](https://web.archive.org/web/20160630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPart%5D+%5Bthe%5D+%5BWaterveil%5D) 2 [Sight Beyond Sight](https://web.archive.org/web/20160630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSight%5D+%5BBeyond%5D+%5BSight%5D) 
-
-##### Instant (8)
-
-4 [Anticipate](https://web.archive.org/web/20160630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAnticipate%5D) 3 [Send to Sleep](https://web.archive.org/web/20160630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSend%5D+%5Bto%5D+%5BSleep%5D) 1 [Void Shatter](https://web.archive.org/web/20160630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVoid%5D+%5BShatter%5D) 
-
-##### Land (25)
-
-1 [Blighted Woodland](https://web.archive.org/web/20160630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlighted%5D+%5BWoodland%5D) 9 [Forest](https://web.archive.org/web/20160630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 8 [Island](https://web.archive.org/web/20160630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 4 [Lumbering Falls](https://web.archive.org/web/20160630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLumbering%5D+%5BFalls%5D) 1 [Rogue's Passage](https://web.archive.org/web/20160630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRogue%5D+%5BPassage%5D) 2 [Skyline Cascade](https://web.archive.org/web/20160630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkyline%5D+%5BCascade%5D) 
-
-60 Cards 
-
-##### Sideboard (15)
-
-1 [Clip Wings](https://web.archive.org/web/20160630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BClip%5D+%5BWings%5D) 3 [Deathmist Raptor](https://web.archive.org/web/20160630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeathmist%5D+%5BRaptor%5D) 1 [Displacement Wave](https://web.archive.org/web/20160630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDisplacement%5D+%5BWave%5D) 2 [Hydrolash](https://web.archive.org/web/20160630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHydrolash%5D) 1 [Invasive Surgery](https://web.archive.org/web/20160630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInvasive%5D+%5BSurgery%5D) 3 [Negate](https://web.archive.org/web/20160630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNegate%5D) 3 [Sylvan Advocate](https://web.archive.org/web/20160630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSylvan%5D+%5BAdvocate%5D) 1 [Ulamog, the Ceaseless Hunger](https://web.archive.org/web/20160630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUlamog,%5D+%5Bthe%5D+%5BCeaseless%5D+%5BHunger%5D) 
-
-##### Blue (24)
-
-1 [Whirler Rogue](https://web.archive.org/web/20160630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWhirler%5D+%5BRogue%5D) 4 [Anticipate](https://web.archive.org/web/20160630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAnticipate%5D) 4 [Crush of Tentacles](https://web.archive.org/web/20160630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrush%5D+%5Bof%5D+%5BTentacles%5D) 3 [Part the Waterveil](https://web.archive.org/web/20160630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPart%5D+%5Bthe%5D+%5BWaterveil%5D) 3 [Send to Sleep](https://web.archive.org/web/20160630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSend%5D+%5Bto%5D+%5BSleep%5D) 2 [Sight Beyond Sight](https://web.archive.org/web/20160630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSight%5D+%5BBeyond%5D+%5BSight%5D) 1 [Displacement Wave](https://web.archive.org/web/20160630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDisplacement%5D+%5BWave%5D) 2 [Hydrolash](https://web.archive.org/web/20160630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHydrolash%5D) 1 [Invasive Surgery](https://web.archive.org/web/20160630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInvasive%5D+%5BSurgery%5D) 3 [Negate](https://web.archive.org/web/20160630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNegate%5D) 
-
-##### Green (24)
-
-4 [Den Protector](https://web.archive.org/web/20160630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDen%5D+%5BProtector%5D) 4 [Elvish Visionary](https://web.archive.org/web/20160630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElvish%5D+%5BVisionary%5D) 2 [Nissa, Vastwood Seer](https://web.archive.org/web/20160630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNissa,%5D+%5BVastwood%5D+%5BSeer%5D) 3 [Explosive Vegetation](https://web.archive.org/web/20160630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BExplosive%5D+%5BVegetation%5D) 3 [Nissa's Pilgrimage](https://web.archive.org/web/20160630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNissa%5D+%5BPilgrimage%5D) 1 [Nissa's Renewal](https://web.archive.org/web/20160630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNissa%5D+%5BRenewal%5D) 1 [Clip Wings](https://web.archive.org/web/20160630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BClip%5D+%5BWings%5D) 3 [Deathmist Raptor](https://web.archive.org/web/20160630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeathmist%5D+%5BRaptor%5D) 3 [Sylvan Advocate](https://web.archive.org/web/20160630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSylvan%5D+%5BAdvocate%5D) 
-
-##### Colorless (27)
-
-1 [Void Shatter](https://web.archive.org/web/20160630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVoid%5D+%5BShatter%5D) 1 [Blighted Woodland](https://web.archive.org/web/20160630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlighted%5D+%5BWoodland%5D) 9 [Forest](https://web.archive.org/web/20160630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 8 [Island](https://web.archive.org/web/20160630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 4 [Lumbering Falls](https://web.archive.org/web/20160630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLumbering%5D+%5BFalls%5D) 1 [Rogue's Passage](https://web.archive.org/web/20160630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRogue%5D+%5BPassage%5D) 2 [Skyline Cascade](https://web.archive.org/web/20160630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkyline%5D+%5BCascade%5D) 1 [Ulamog, the Ceaseless Hunger](https://web.archive.org/web/20160630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUlamog,%5D+%5Bthe%5D+%5BCeaseless%5D+%5BHunger%5D) 
-
-75 Cards 
-
-##### 1 (1)
-
-1 [Invasive Surgery](https://web.archive.org/web/20160630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInvasive%5D+%5BSurgery%5D) 
-
-##### 2 (23)
-
-4 [Den Protector](https://web.archive.org/web/20160630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDen%5D+%5BProtector%5D) 4 [Elvish Visionary](https://web.archive.org/web/20160630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElvish%5D+%5BVisionary%5D) 4 [Anticipate](https://web.archive.org/web/20160630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAnticipate%5D) 3 [Send to Sleep](https://web.archive.org/web/20160630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSend%5D+%5Bto%5D+%5BSleep%5D) 1 [Clip Wings](https://web.archive.org/web/20160630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BClip%5D+%5BWings%5D) 1 [Displacement Wave](https://web.archive.org/web/20160630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDisplacement%5D+%5BWave%5D) 3 [Negate](https://web.archive.org/web/20160630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNegate%5D) 3 [Sylvan Advocate](https://web.archive.org/web/20160630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSylvan%5D+%5BAdvocate%5D) 
-
-##### 3 (11)
-
-2 [Nissa, Vastwood Seer](https://web.archive.org/web/20160630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNissa,%5D+%5BVastwood%5D+%5BSeer%5D) 3 [Nissa's Pilgrimage](https://web.archive.org/web/20160630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNissa%5D+%5BPilgrimage%5D) 1 [Void Shatter](https://web.archive.org/web/20160630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVoid%5D+%5BShatter%5D) 3 [Deathmist Raptor](https://web.archive.org/web/20160630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeathmist%5D+%5BRaptor%5D) 2 [Hydrolash](https://web.archive.org/web/20160630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHydrolash%5D) 
-
-##### 4 (6)
-
-1 [Whirler Rogue](https://web.archive.org/web/20160630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWhirler%5D+%5BRogue%5D) 3 [Explosive Vegetation](https://web.archive.org/web/20160630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BExplosive%5D+%5BVegetation%5D) 2 [Sight Beyond Sight](https://web.archive.org/web/20160630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSight%5D+%5BBeyond%5D+%5BSight%5D) 
-
-##### 6 (8)
-
-4 [Crush of Tentacles](https://web.archive.org/web/20160630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrush%5D+%5Bof%5D+%5BTentacles%5D) 1 [Nissa's Renewal](https://web.archive.org/web/20160630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNissa%5D+%5BRenewal%5D) 3 [Part the Waterveil](https://web.archive.org/web/20160630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPart%5D+%5Bthe%5D+%5BWaterveil%5D) 
-
-##### 10 (1)
-
-1 [Ulamog, the Ceaseless Hunger](https://web.archive.org/web/20160630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUlamog,%5D+%5Bthe%5D+%5BCeaseless%5D+%5BHunger%5D) 
-
-50 Cards 
-
-##### Common (37)
-
-4 [Elvish Visionary](https://web.archive.org/web/20160630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElvish%5D+%5BVisionary%5D) 4 [Anticipate](https://web.archive.org/web/20160630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAnticipate%5D) 3 [Nissa's Pilgrimage](https://web.archive.org/web/20160630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNissa%5D+%5BPilgrimage%5D) 3 [Send to Sleep](https://web.archive.org/web/20160630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSend%5D+%5Bto%5D+%5BSleep%5D) 9 [Forest](https://web.archive.org/web/20160630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 8 [Island](https://web.archive.org/web/20160630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 2 [Skyline Cascade](https://web.archive.org/web/20160630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkyline%5D+%5BCascade%5D) 1 [Clip Wings](https://web.archive.org/web/20160630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BClip%5D+%5BWings%5D) 3 [Negate](https://web.archive.org/web/20160630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNegate%5D) 
-
-##### Uncommon (12)
-
-1 [Whirler Rogue](https://web.archive.org/web/20160630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWhirler%5D+%5BRogue%5D) 3 [Explosive Vegetation](https://web.archive.org/web/20160630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BExplosive%5D+%5BVegetation%5D) 2 [Sight Beyond Sight](https://web.archive.org/web/20160630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSight%5D+%5BBeyond%5D+%5BSight%5D) 1 [Void Shatter](https://web.archive.org/web/20160630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVoid%5D+%5BShatter%5D) 1 [Blighted Woodland](https://web.archive.org/web/20160630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlighted%5D+%5BWoodland%5D) 1 [Rogue's Passage](https://web.archive.org/web/20160630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRogue%5D+%5BPassage%5D) 2 [Hydrolash](https://web.archive.org/web/20160630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHydrolash%5D) 1 [Invasive Surgery](https://web.archive.org/web/20160630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInvasive%5D+%5BSurgery%5D) 
-
-##### Rare (13)
-
-4 [Den Protector](https://web.archive.org/web/20160630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDen%5D+%5BProtector%5D) 1 [Nissa's Renewal](https://web.archive.org/web/20160630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNissa%5D+%5BRenewal%5D) 4 [Lumbering Falls](https://web.archive.org/web/20160630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLumbering%5D+%5BFalls%5D) 1 [Displacement Wave](https://web.archive.org/web/20160630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDisplacement%5D+%5BWave%5D) 3 [Sylvan Advocate](https://web.archive.org/web/20160630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSylvan%5D+%5BAdvocate%5D) 
-
-##### Mythic (13)
-
-2 [Nissa, Vastwood Seer](https://web.archive.org/web/20160630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNissa,%5D+%5BVastwood%5D+%5BSeer%5D) 4 [Crush of Tentacles](https://web.archive.org/web/20160630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrush%5D+%5Bof%5D+%5BTentacles%5D) 3 [Part the Waterveil](https://web.archive.org/web/20160630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPart%5D+%5Bthe%5D+%5BWaterveil%5D) 3 [Deathmist Raptor](https://web.archive.org/web/20160630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeathmist%5D+%5BRaptor%5D) 1 [Ulamog, the Ceaseless Hunger](https://web.archive.org/web/20160630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUlamog,%5D+%5Bthe%5D+%5BCeaseless%5D+%5BHunger%5D) 
-
-75 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Den+Protector)
-
-[Deal Another Hand](https://web.archive.org/web/20160630000000/https://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Crush+of+Tentacles)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Nissa%2C+Vastwood+Seer)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Elvish+Visionary)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Den+Protector)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Part+the+Waterveil)
-
-a:27:{i:0;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Den Protector";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Elvish Visionary";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Nissa, Vastwood Seer";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Whirler Rogue";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Anticipate";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Crush of Tentacles";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Explosive Vegetation";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Nissa's Pilgrimage";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Nissa's Renewal";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Part the Waterveil";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Send to Sleep";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Sight Beyond Sight";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Void Shatter";s:22:"field\_card\_image\_front";a:0:{}}}i:13;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Blighted Woodland";s:22:"field\_card\_image\_front";a:0:{}}}i:14;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"9";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Forest";s:22:"field\_card\_image\_front";a:0:{}}}i:15;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"8";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Island";s:22:"field\_card\_image\_front";a:0:{}}}i:16;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Lumbering Falls";s:22:"field\_card\_image\_front";a:0:{}}}i:17;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Rogue's Passage";s:22:"field\_card\_image\_front";a:0:{}}}i:18;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Skyline Cascade";s:22:"field\_card\_image\_front";a:0:{}}}i:19;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Clip Wings";s:22:"field\_card\_image\_front";a:0:{}}}i:20;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Deathmist Raptor";s:22:"field\_card\_image\_front";a:0:{}}}i:21;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Displacement Wave";s:22:"field\_card\_image\_front";a:0:{}}}i:22;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Hydrolash";s:22:"field\_card\_image\_front";a:0:{}}}i:23;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Invasive Surgery";s:22:"field\_card\_image\_front";a:0:{}}}i:24;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Negate";s:22:"field\_card\_image\_front";a:0:{}}}i:25;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Sylvan Advocate";s:22:"field\_card\_image\_front";a:0:{}}}i:26;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:28:"Ulamog, the Ceaseless Hunger";s:22:"field\_card\_image\_front";a:0:{}}}}
+<section class="archive-deck" data-deck id="blue-green_tentacles_crush_ramp">
+<h2>Blue-Green Tentacles Crush Ramp</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (11)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDen%5D+%5BProtector%5D">Den Protector</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElvish%5D+%5BVisionary%5D">Elvish Visionary</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNissa,%5D+%5BVastwood%5D+%5BSeer%5D">Nissa, Vastwood Seer</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWhirler%5D+%5BRogue%5D">Whirler Rogue</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (16)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrush%5D+%5Bof%5D+%5BTentacles%5D">Crush of Tentacles</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BExplosive%5D+%5BVegetation%5D">Explosive Vegetation</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNissa%5D+%5BPilgrimage%5D">Nissa's Pilgrimage</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNissa%5D+%5BRenewal%5D">Nissa's Renewal</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPart%5D+%5Bthe%5D+%5BWaterveil%5D">Part the Waterveil</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSight%5D+%5BBeyond%5D+%5BSight%5D">Sight Beyond Sight</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (8)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAnticipate%5D">Anticipate</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSend%5D+%5Bto%5D+%5BSleep%5D">Send to Sleep</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVoid%5D+%5BShatter%5D">Void Shatter</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (25)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlighted%5D+%5BWoodland%5D">Blighted Woodland</a></li>
+<li data-quantity="9"><span class="archive-deck-quantity">9</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D">Forest</a></li>
+<li data-quantity="8"><span class="archive-deck-quantity">8</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D">Island</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLumbering%5D+%5BFalls%5D">Lumbering Falls</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRogue%5D+%5BPassage%5D">Rogue's Passage</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkyline%5D+%5BCascade%5D">Skyline Cascade</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (15)</h3>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BClip%5D+%5BWings%5D">Clip Wings</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeathmist%5D+%5BRaptor%5D">Deathmist Raptor</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDisplacement%5D+%5BWave%5D">Displacement Wave</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHydrolash%5D">Hydrolash</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInvasive%5D+%5BSurgery%5D">Invasive Surgery</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNegate%5D">Negate</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSylvan%5D+%5BAdvocate%5D">Sylvan Advocate</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUlamog,%5D+%5Bthe%5D+%5BCeaseless%5D+%5BHunger%5D">Ulamog, the Ceaseless Hunger</a></li>
+</ul>
+</div>
+</div>
+</div>
+</section>

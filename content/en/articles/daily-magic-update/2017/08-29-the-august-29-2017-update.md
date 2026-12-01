@@ -196,102 +196,70 @@ Admittedly, I had to dig deep to find this deck, as Merfolk hasn't been particul
 
 Ostensibly a [Kira, Great Glass-Spinner](https://web.archive.org/web/20170829000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kira%2C+Great+Glass-Spinner) replacement with a more relevant creature type and a slightly less robust protection ability (it does let you target your own Merfolk, should it come to that), it may not be the savior Merfolk needs—but it's certainly one it'll take. As for whether there are more Merfolk coming that might shake things up? Well, you'll have to stay tuned.
 
-#### MagMax's Modern Merfolk
-
-##### 
-
- ![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (27)
-
-4 [Cursecatcher](https://web.archive.org/web/20170829000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCursecatcher%5D) 3 [Harbinger of the Tides](https://web.archive.org/web/20170829000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHarbinger%5D+%5Bof%5D+%5Bthe%5D+%5BTides%5D) 2 [Kira, Great Glass-Spinner](https://web.archive.org/web/20170829000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKira,%5D+%5BGreat%5D+%5BGlass-Spinner%5D) 4 [Lord of Atlantis](https://web.archive.org/web/20170829000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLord%5D+%5Bof%5D+%5BAtlantis%5D) 4 [Master of the Pearl Trident](https://web.archive.org/web/20170829000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMaster%5D+%5Bof%5D+%5Bthe%5D+%5BPearl%5D+%5BTrident%5D) 3 [Master of Waves](https://web.archive.org/web/20170829000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMaster%5D+%5Bof%5D+%5BWaves%5D) 3 [Merrow Reejerey](https://web.archive.org/web/20170829000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMerrow%5D+%5BReejerey%5D) 4 [Silvergill Adept](https://web.archive.org/web/20170829000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSilvergill%5D+%5BAdept%5D) 
-
-##### Instant (3)
-
-3 [Dismember](https://web.archive.org/web/20170829000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDismember%5D) 
-
-##### Artifact (6)
-
-2 [Smuggler's Copter](https://web.archive.org/web/20170829000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSmuggler%5D+%5BCopter%5D) 4 [Æther Vial](https://web.archive.org/web/20170829000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%C3%86ther%5D+%5BVial%5D) 
-
-##### Enchantment (4)
-
-4 [Spreading Seas](https://web.archive.org/web/20170829000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpreading%5D+%5BSeas%5D) 
-
-##### Land (20)
-
-2 [Cavern of Souls](https://web.archive.org/web/20170829000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCavern%5D+%5Bof%5D+%5BSouls%5D) 1 [Gemstone Caverns](https://web.archive.org/web/20170829000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGemstone%5D+%5BCaverns%5D) 11 [Island](https://web.archive.org/web/20170829000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 1 [Minamo, School at Water's Edge](https://web.archive.org/web/20170829000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMinamo,%5D+%5BSchool%5D+%5Bat%5D+%5BWater%5D+%5BEdge%5D) 4 [Mutavault](https://web.archive.org/web/20170829000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMutavault%5D) 1 [Oboro, Palace in the Clouds](https://web.archive.org/web/20170829000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOboro,%5D+%5BPalace%5D+%5Bin%5D+%5Bthe%5D+%5BClouds%5D) 
-
-60 Cards 
-
-##### Sideboard (15)
-
-3 [Ceremonious Rejection](https://web.archive.org/web/20170829000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCeremonious%5D+%5BRejection%5D) 2 [Dispel](https://web.archive.org/web/20170829000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDispel%5D) 2 [Echoing Truth](https://web.archive.org/web/20170829000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEchoing%5D+%5BTruth%5D) 1 [Grafdigger's Cage](https://web.archive.org/web/20170829000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrafdigger%5D+%5BCage%5D) 2 [Negate](https://web.archive.org/web/20170829000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNegate%5D) 3 [Relic of Progenitus](https://web.archive.org/web/20170829000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRelic%5D+%5Bof%5D+%5BProgenitus%5D) 2 [Unified Will](https://web.archive.org/web/20170829000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUnified%5D+%5BWill%5D) 
-
-##### Blue (42)
-
-4 [Cursecatcher](https://web.archive.org/web/20170829000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCursecatcher%5D) 3 [Harbinger of the Tides](https://web.archive.org/web/20170829000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHarbinger%5D+%5Bof%5D+%5Bthe%5D+%5BTides%5D) 2 [Kira, Great Glass-Spinner](https://web.archive.org/web/20170829000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKira,%5D+%5BGreat%5D+%5BGlass-Spinner%5D) 4 [Lord of Atlantis](https://web.archive.org/web/20170829000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLord%5D+%5Bof%5D+%5BAtlantis%5D) 4 [Master of the Pearl Trident](https://web.archive.org/web/20170829000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMaster%5D+%5Bof%5D+%5Bthe%5D+%5BPearl%5D+%5BTrident%5D) 3 [Master of Waves](https://web.archive.org/web/20170829000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMaster%5D+%5Bof%5D+%5BWaves%5D) 3 [Merrow Reejerey](https://web.archive.org/web/20170829000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMerrow%5D+%5BReejerey%5D) 4 [Silvergill Adept](https://web.archive.org/web/20170829000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSilvergill%5D+%5BAdept%5D) 4 [Spreading Seas](https://web.archive.org/web/20170829000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpreading%5D+%5BSeas%5D) 3 [Ceremonious Rejection](https://web.archive.org/web/20170829000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCeremonious%5D+%5BRejection%5D) 2 [Dispel](https://web.archive.org/web/20170829000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDispel%5D) 2 [Echoing Truth](https://web.archive.org/web/20170829000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEchoing%5D+%5BTruth%5D) 2 [Negate](https://web.archive.org/web/20170829000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNegate%5D) 2 [Unified Will](https://web.archive.org/web/20170829000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUnified%5D+%5BWill%5D) 
-
-##### Black (3)
-
-3 [Dismember](https://web.archive.org/web/20170829000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDismember%5D) 
-
-##### Colorless (30)
-
-2 [Smuggler's Copter](https://web.archive.org/web/20170829000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSmuggler%5D+%5BCopter%5D) 2 [Cavern of Souls](https://web.archive.org/web/20170829000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCavern%5D+%5Bof%5D+%5BSouls%5D) 1 [Gemstone Caverns](https://web.archive.org/web/20170829000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGemstone%5D+%5BCaverns%5D) 11 [Island](https://web.archive.org/web/20170829000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 1 [Minamo, School at Water's Edge](https://web.archive.org/web/20170829000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMinamo,%5D+%5BSchool%5D+%5Bat%5D+%5BWater%5D+%5BEdge%5D) 4 [Mutavault](https://web.archive.org/web/20170829000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMutavault%5D) 1 [Oboro, Palace in the Clouds](https://web.archive.org/web/20170829000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOboro,%5D+%5BPalace%5D+%5Bin%5D+%5Bthe%5D+%5BClouds%5D) 4 [Æther Vial](https://web.archive.org/web/20170829000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%C3%86ther%5D+%5BVial%5D) 1 [Grafdigger's Cage](https://web.archive.org/web/20170829000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrafdigger%5D+%5BCage%5D) 3 [Relic of Progenitus](https://web.archive.org/web/20170829000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRelic%5D+%5Bof%5D+%5BProgenitus%5D) 
-
-75 Cards 
-
-##### 1 (17)
-
-4 [Cursecatcher](https://web.archive.org/web/20170829000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCursecatcher%5D) 4 [Æther Vial](https://web.archive.org/web/20170829000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%C3%86ther%5D+%5BVial%5D) 3 [Ceremonious Rejection](https://web.archive.org/web/20170829000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCeremonious%5D+%5BRejection%5D) 2 [Dispel](https://web.archive.org/web/20170829000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDispel%5D) 1 [Grafdigger's Cage](https://web.archive.org/web/20170829000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrafdigger%5D+%5BCage%5D) 3 [Relic of Progenitus](https://web.archive.org/web/20170829000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRelic%5D+%5Bof%5D+%5BProgenitus%5D) 
-
-##### 2 (27)
-
-3 [Harbinger of the Tides](https://web.archive.org/web/20170829000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHarbinger%5D+%5Bof%5D+%5Bthe%5D+%5BTides%5D) 4 [Lord of Atlantis](https://web.archive.org/web/20170829000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLord%5D+%5Bof%5D+%5BAtlantis%5D) 4 [Master of the Pearl Trident](https://web.archive.org/web/20170829000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMaster%5D+%5Bof%5D+%5Bthe%5D+%5BPearl%5D+%5BTrident%5D) 4 [Silvergill Adept](https://web.archive.org/web/20170829000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSilvergill%5D+%5BAdept%5D) 2 [Smuggler's Copter](https://web.archive.org/web/20170829000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSmuggler%5D+%5BCopter%5D) 4 [Spreading Seas](https://web.archive.org/web/20170829000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpreading%5D+%5BSeas%5D) 2 [Echoing Truth](https://web.archive.org/web/20170829000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEchoing%5D+%5BTruth%5D) 2 [Negate](https://web.archive.org/web/20170829000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNegate%5D) 2 [Unified Will](https://web.archive.org/web/20170829000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUnified%5D+%5BWill%5D) 
-
-##### 3 (8)
-
-2 [Kira, Great Glass-Spinner](https://web.archive.org/web/20170829000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKira,%5D+%5BGreat%5D+%5BGlass-Spinner%5D) 3 [Merrow Reejerey](https://web.archive.org/web/20170829000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMerrow%5D+%5BReejerey%5D) 3 [Dismember](https://web.archive.org/web/20170829000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDismember%5D) 
-
-##### 4 (3)
-
-3 [Master of Waves](https://web.archive.org/web/20170829000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMaster%5D+%5Bof%5D+%5BWaves%5D) 
-
-55 Cards 
-
-##### Common (25)
-
-4 [Lord of Atlantis](https://web.archive.org/web/20170829000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLord%5D+%5Bof%5D+%5BAtlantis%5D) 4 [Spreading Seas](https://web.archive.org/web/20170829000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpreading%5D+%5BSeas%5D) 11 [Island](https://web.archive.org/web/20170829000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 2 [Dispel](https://web.archive.org/web/20170829000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDispel%5D) 2 [Echoing Truth](https://web.archive.org/web/20170829000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEchoing%5D+%5BTruth%5D) 2 [Negate](https://web.archive.org/web/20170829000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNegate%5D) 
-
-##### Uncommon (22)
-
-4 [Cursecatcher](https://web.archive.org/web/20170829000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCursecatcher%5D) 3 [Merrow Reejerey](https://web.archive.org/web/20170829000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMerrow%5D+%5BReejerey%5D) 4 [Silvergill Adept](https://web.archive.org/web/20170829000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSilvergill%5D+%5BAdept%5D) 3 [Dismember](https://web.archive.org/web/20170829000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDismember%5D) 3 [Ceremonious Rejection](https://web.archive.org/web/20170829000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCeremonious%5D+%5BRejection%5D) 3 [Relic of Progenitus](https://web.archive.org/web/20170829000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRelic%5D+%5Bof%5D+%5BProgenitus%5D) 2 [Unified Will](https://web.archive.org/web/20170829000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUnified%5D+%5BWill%5D) 
-
-##### Rare (21)
-
-3 [Harbinger of the Tides](https://web.archive.org/web/20170829000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHarbinger%5D+%5Bof%5D+%5Bthe%5D+%5BTides%5D) 2 [Kira, Great Glass-Spinner](https://web.archive.org/web/20170829000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKira,%5D+%5BGreat%5D+%5BGlass-Spinner%5D) 4 [Master of the Pearl Trident](https://web.archive.org/web/20170829000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMaster%5D+%5Bof%5D+%5Bthe%5D+%5BPearl%5D+%5BTrident%5D) 2 [Smuggler's Copter](https://web.archive.org/web/20170829000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSmuggler%5D+%5BCopter%5D) 2 [Cavern of Souls](https://web.archive.org/web/20170829000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCavern%5D+%5Bof%5D+%5BSouls%5D) 1 [Gemstone Caverns](https://web.archive.org/web/20170829000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGemstone%5D+%5BCaverns%5D) 1 [Minamo, School at Water's Edge](https://web.archive.org/web/20170829000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMinamo,%5D+%5BSchool%5D+%5Bat%5D+%5BWater%5D+%5BEdge%5D) 4 [Mutavault](https://web.archive.org/web/20170829000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMutavault%5D) 1 [Oboro, Palace in the Clouds](https://web.archive.org/web/20170829000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOboro,%5D+%5BPalace%5D+%5Bin%5D+%5Bthe%5D+%5BClouds%5D) 1 [Grafdigger's Cage](https://web.archive.org/web/20170829000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrafdigger%5D+%5BCage%5D) 
-
-##### Mythic (7)
-
-3 [Master of Waves](https://web.archive.org/web/20170829000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMaster%5D+%5Bof%5D+%5BWaves%5D) 4 [Æther Vial](https://web.archive.org/web/20170829000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%C3%86ther%5D+%5BVial%5D) 
-
-75 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Cursecatcher)
-
-[Deal Another Hand](https://web.archive.org/web/20170829000000/http://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Cavern+of+Souls)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Silvergill+Adept)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Cursecatcher)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Lord+of+Atlantis)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Master+of+Waves)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=%C3%86ther+Vial)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Lord+of+Atlantis)
-
-a:25:{i:0;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Cursecatcher";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:22:"Harbinger of the Tides";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:25:"Kira, Great Glass-Spinner";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Lord of Atlantis";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:27:"Master of the Pearl Trident";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Master of Waves";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Merrow Reejerey";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Silvergill Adept";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Dismember";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Smuggler's Copter";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Spreading Seas";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Cavern of Souls";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Gemstone Caverns";s:22:"field\_card\_image\_front";a:0:{}}}i:13;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"11";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Island";s:22:"field\_card\_image\_front";a:0:{}}}i:14;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:30:"Minamo, School at Water's Edge";s:22:"field\_card\_image\_front";a:0:{}}}i:15;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Mutavault";s:22:"field\_card\_image\_front";a:0:{}}}i:16;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:27:"Oboro, Palace in the Clouds";s:22:"field\_card\_image\_front";a:0:{}}}i:17;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Æther Vial";s:22:"field\_card\_image\_front";a:0:{}}}i:18;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:21:"Ceremonious Rejection";s:22:"field\_card\_image\_front";a:0:{}}}i:19;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Dispel";s:22:"field\_card\_image\_front";a:0:{}}}i:20;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Echoing Truth";s:22:"field\_card\_image\_front";a:0:{}}}i:21;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Grafdigger's Cage";s:22:"field\_card\_image\_front";a:0:{}}}i:22;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Negate";s:22:"field\_card\_image\_front";a:0:{}}}i:23;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Relic of Progenitus";s:22:"field\_card\_image\_front";a:0:{}}}i:24;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Unified Will";s:22:"field\_card\_image\_front";a:0:{}}}}
+<section class="archive-deck" data-deck id="magmaxs_modern_merfolk">
+<h2>MagMax's Modern Merfolk</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (27)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCursecatcher%5D">Cursecatcher</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHarbinger%5D+%5Bof%5D+%5Bthe%5D+%5BTides%5D">Harbinger of the Tides</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKira,%5D+%5BGreat%5D+%5BGlass-Spinner%5D">Kira, Great Glass-Spinner</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLord%5D+%5Bof%5D+%5BAtlantis%5D">Lord of Atlantis</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMaster%5D+%5Bof%5D+%5Bthe%5D+%5BPearl%5D+%5BTrident%5D">Master of the Pearl Trident</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMaster%5D+%5Bof%5D+%5BWaves%5D">Master of Waves</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMerrow%5D+%5BReejerey%5D">Merrow Reejerey</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSilvergill%5D+%5BAdept%5D">Silvergill Adept</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (3)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDismember%5D">Dismember</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (6)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSmuggler%5D+%5BCopter%5D">Smuggler's Copter</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%C3%86ther%5D+%5BVial%5D">Æther Vial</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpreading%5D+%5BSeas%5D">Spreading Seas</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (20)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCavern%5D+%5Bof%5D+%5BSouls%5D">Cavern of Souls</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGemstone%5D+%5BCaverns%5D">Gemstone Caverns</a></li>
+<li data-quantity="11"><span class="archive-deck-quantity">11</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D">Island</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMinamo,%5D+%5BSchool%5D+%5Bat%5D+%5BWater%5D+%5BEdge%5D">Minamo, School at Water's Edge</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMutavault%5D">Mutavault</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOboro,%5D+%5BPalace%5D+%5Bin%5D+%5Bthe%5D+%5BClouds%5D">Oboro, Palace in the Clouds</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (15)</h3>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCeremonious%5D+%5BRejection%5D">Ceremonious Rejection</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDispel%5D">Dispel</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEchoing%5D+%5BTruth%5D">Echoing Truth</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrafdigger%5D+%5BCage%5D">Grafdigger's Cage</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNegate%5D">Negate</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRelic%5D+%5Bof%5D+%5BProgenitus%5D">Relic of Progenitus</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUnified%5D+%5BWill%5D">Unified Will</a></li>
+</ul>
+</div>
+</div>
+</div>
+</section>

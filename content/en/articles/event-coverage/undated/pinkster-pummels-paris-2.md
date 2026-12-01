@@ -604,831 +604,514 @@ Riccardo Tessitori
 
 Out of 1594 players, 8 managed to survive the nine rounds of the first day with no losses. Some of them might have picked up draws but no one left the table with no points. So here's what it takes to survive the first day of the largest Grand Prix ever with a full - or close to it - score.
 
-#### Sandy Thevenon
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (16)
-
-1 [Meloku the Clouded Mirror](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Meloku]+[the]+[Clouded]+[Mirror]) 1 [Soratami Mirror-Guard](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Soratami]+[Mirror-Guard]) 1 [Cruel Deceiver](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Cruel]+[Deceiver]) 1 [Gibbering Kami](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Gibbering]+[Kami]) 1 [Gutwrencher Oni](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Gutwrencher]+[Oni]) 1 [Nezumi Graverobber](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Nezumi]+[Graverobber]) 1 [Nezumi Ronin](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Nezumi]+[Ronin]) 1 [Scuttling Death](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Scuttling]+[Death]) 1 [Akki Coalflinger](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Akki]+[Coalflinger]) 1 [Brutal Deceiver](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Brutal]+[Deceiver]) 1 [Ember-Fist Zubera](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ember-Fist]+[Zubera]) 1 [Frostwielder](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Frostwielder]) 1 [Pain Kami](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Pain]+[Kami]) 1 [Ronin Houndmaster](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ronin]+[Houndmaster]) 1 [Soul of Magma](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Soul]+[of]+[Magma]) 1 [Kami of the Waning Moon](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Kami]+[of]+[the]+[Waning]+[Moon]) 
-
-##### Sorcery (2)
-
-1 [Devouring Greed](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Devouring]+[Greed]) 1 [Befoul](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Befoul]) 
-
-##### Instant (3)
-
-1 [Glacial Ray](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Glacial]+[Ray]) 1 [Rend Flesh](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Rend]+[Flesh]) 1 [Hideous Laughter](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Hideous]+[Laughter]) 
-
-##### Artifact (1)
-
-1 [Tenza, Godo's Maul](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Tenza,]+[Godo]+[Maul]) 
-
-##### Enchantment (1)
-
-1 [Blood Rites](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Blood]+[Rites]) 
-
-##### Land (17)
-
-2 [Island](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Island]) 6 [Mountain](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mountain]) 6 [Swamp](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Swamp]) 1 [Shinka, the Bloodsoaked Keep](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Shinka,]+[the]+[Bloodsoaked]+[Keep]) 1 [Lantern-Lit Graveyard](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Lantern-Lit]+[Graveyard]) 1 [Waterveil Cavern](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Waterveil]+[Cavern]) 
-
-40 Cards 
-
-##### Blue (2)
-
-1 [Meloku the Clouded Mirror](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Meloku]+[the]+[Clouded]+[Mirror]) 1 [Soratami Mirror-Guard](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Soratami]+[Mirror-Guard]) 
-
-##### Black (11)
-
-1 [Cruel Deceiver](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Cruel]+[Deceiver]) 1 [Gibbering Kami](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Gibbering]+[Kami]) 1 [Gutwrencher Oni](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Gutwrencher]+[Oni]) 1 [Nezumi Graverobber](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Nezumi]+[Graverobber]) 1 [Nezumi Ronin](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Nezumi]+[Ronin]) 1 [Scuttling Death](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Scuttling]+[Death]) 1 [Kami of the Waning Moon](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Kami]+[of]+[the]+[Waning]+[Moon]) 1 [Rend Flesh](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Rend]+[Flesh]) 1 [Hideous Laughter](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Hideous]+[Laughter]) 1 [Devouring Greed](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Devouring]+[Greed]) 1 [Befoul](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Befoul]) 
-
-##### Red (9)
-
-1 [Akki Coalflinger](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Akki]+[Coalflinger]) 1 [Brutal Deceiver](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Brutal]+[Deceiver]) 1 [Ember-Fist Zubera](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ember-Fist]+[Zubera]) 1 [Frostwielder](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Frostwielder]) 1 [Pain Kami](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Pain]+[Kami]) 1 [Ronin Houndmaster](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ronin]+[Houndmaster]) 1 [Soul of Magma](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Soul]+[of]+[Magma]) 1 [Glacial Ray](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Glacial]+[Ray]) 1 [Blood Rites](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Blood]+[Rites]) 
-
-##### Colorless (18)
-
-1 [Tenza, Godo's Maul](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Tenza,]+[Godo]+[Maul]) 2 [Island](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Island]) 6 [Mountain](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mountain]) 6 [Swamp](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Swamp]) 1 [Shinka, the Bloodsoaked Keep](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Shinka,]+[the]+[Bloodsoaked]+[Keep]) 1 [Lantern-Lit Graveyard](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Lantern-Lit]+[Graveyard]) 1 [Waterveil Cavern](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Waterveil]+[Cavern]) 
-
-40 Cards 
-
-##### 2 (4)
-
-1 [Cruel Deceiver](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Cruel]+[Deceiver]) 1 [Nezumi Graverobber](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Nezumi]+[Graverobber]) 1 [Ember-Fist Zubera](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ember-Fist]+[Zubera]) 1 [Glacial Ray](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Glacial]+[Ray]) 
-
-##### 3 (8)
-
-1 [Nezumi Ronin](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Nezumi]+[Ronin]) 1 [Akki Coalflinger](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Akki]+[Coalflinger]) 1 [Brutal Deceiver](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Brutal]+[Deceiver]) 1 [Pain Kami](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Pain]+[Kami]) 1 [Ronin Houndmaster](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ronin]+[Houndmaster]) 1 [Kami of the Waning Moon](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Kami]+[of]+[the]+[Waning]+[Moon]) 1 [Rend Flesh](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Rend]+[Flesh]) 1 [Tenza, Godo's Maul](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Tenza,]+[Godo]+[Maul]) 
-
-##### 4 (6)
-
-1 [Soratami Mirror-Guard](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Soratami]+[Mirror-Guard]) 1 [Gibbering Kami](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Gibbering]+[Kami]) 1 [Frostwielder](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Frostwielder]) 1 [Hideous Laughter](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Hideous]+[Laughter]) 1 [Devouring Greed](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Devouring]+[Greed]) 1 [Befoul](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Befoul]) 
-
-##### 5 (5)
-
-1 [Meloku the Clouded Mirror](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Meloku]+[the]+[Clouded]+[Mirror]) 1 [Gutwrencher Oni](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Gutwrencher]+[Oni]) 1 [Scuttling Death](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Scuttling]+[Death]) 1 [Soul of Magma](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Soul]+[of]+[Magma]) 1 [Blood Rites](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Blood]+[Rites]) 
-
-23 Cards 
-
-##### Common (28)
-
-1 [Soratami Mirror-Guard](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Soratami]+[Mirror-Guard]) 1 [Cruel Deceiver](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Cruel]+[Deceiver]) 1 [Gibbering Kami](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Gibbering]+[Kami]) 1 [Nezumi Ronin](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Nezumi]+[Ronin]) 1 [Scuttling Death](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Scuttling]+[Death]) 1 [Brutal Deceiver](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Brutal]+[Deceiver]) 1 [Ember-Fist Zubera](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ember-Fist]+[Zubera]) 1 [Frostwielder](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Frostwielder]) 1 [Ronin Houndmaster](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ronin]+[Houndmaster]) 1 [Soul of Magma](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Soul]+[of]+[Magma]) 1 [Kami of the Waning Moon](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Kami]+[of]+[the]+[Waning]+[Moon]) 1 [Glacial Ray](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Glacial]+[Ray]) 1 [Rend Flesh](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Rend]+[Flesh]) 1 [Befoul](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Befoul]) 2 [Island](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Island]) 6 [Mountain](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mountain]) 6 [Swamp](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Swamp]) 
-
-##### Uncommon (10)
-
-1 [Gutwrencher Oni](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Gutwrencher]+[Oni]) 1 [Nezumi Graverobber](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Nezumi]+[Graverobber]) 1 [Akki Coalflinger](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Akki]+[Coalflinger]) 1 [Pain Kami](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Pain]+[Kami]) 1 [Blood Rites](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Blood]+[Rites]) 1 [Hideous Laughter](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Hideous]+[Laughter]) 1 [Devouring Greed](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Devouring]+[Greed]) 1 [Tenza, Godo's Maul](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Tenza,]+[Godo]+[Maul]) 1 [Lantern-Lit Graveyard](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Lantern-Lit]+[Graveyard]) 1 [Waterveil Cavern](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Waterveil]+[Cavern]) 
-
-##### Rare (2)
-
-1 [Meloku the Clouded Mirror](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Meloku]+[the]+[Clouded]+[Mirror]) 1 [Shinka, the Bloodsoaked Keep](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Shinka,]+[the]+[Bloodsoaked]+[Keep]) 
-
-40 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Meloku+the+Clouded+Mirror) 
-
-[Deal Another Hand](https://web.archive.org/web/20211218111701/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Tenza%2C+Godo%27s+Maul)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Shinka%2C+the+Bloodsoaked+Keep)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Gutwrencher+Oni)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Nezumi+Graverobber)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Hideous+Laughter)
-
-a:29:{i:0;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:25:"Meloku the Clouded Mirror";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:21:"Soratami Mirror-Guard";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Cruel Deceiver";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Gibbering Kami";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Gutwrencher Oni";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Nezumi Graverobber";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Nezumi Ronin";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Scuttling Death";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Akki Coalflinger";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Brutal Deceiver";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Ember-Fist Zubera";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Frostwielder";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Pain Kami";s:22:"field\_card\_image\_front";a:0:{}}}i:13;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Ronin Houndmaster";s:22:"field\_card\_image\_front";a:0:{}}}i:14;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Soul of Magma";s:22:"field\_card\_image\_front";a:0:{}}}i:15;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:23:"Kami of the Waning Moon";s:22:"field\_card\_image\_front";a:0:{}}}i:16;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Glacial Ray";s:22:"field\_card\_image\_front";a:0:{}}}i:17;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Blood Rites";s:22:"field\_card\_image\_front";a:0:{}}}i:18;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Rend Flesh";s:22:"field\_card\_image\_front";a:0:{}}}i:19;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Hideous Laughter";s:22:"field\_card\_image\_front";a:0:{}}}i:20;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Devouring Greed";s:22:"field\_card\_image\_front";a:0:{}}}i:21;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Befoul";s:22:"field\_card\_image\_front";a:0:{}}}i:22;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Tenza, Godo's Maul";s:22:"field\_card\_image\_front";a:0:{}}}i:23;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Island";s:22:"field\_card\_image\_front";a:0:{}}}i:24;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"6";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Mountain";s:22:"field\_card\_image\_front";a:0:{}}}i:25;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"6";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:5:"Swamp";s:22:"field\_card\_image\_front";a:0:{}}}i:26;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:28:"Shinka, the Bloodsoaked Keep";s:22:"field\_card\_image\_front";a:0:{}}}i:27;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:21:"Lantern-Lit Graveyard";s:22:"field\_card\_image\_front";a:0:{}}}i:28;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Waterveil Cavern";s:22:"field\_card\_image\_front";a:0:{}}}} 
+<section class="archive-deck" data-deck id="sandy_thevenon">
+<h2>Sandy Thevenon</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (40)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (16)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Meloku]+[the]+[Clouded]+[Mirror]">Meloku the Clouded Mirror</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Soratami]+[Mirror-Guard]">Soratami Mirror-Guard</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Cruel]+[Deceiver]">Cruel Deceiver</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Gibbering]+[Kami]">Gibbering Kami</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Gutwrencher]+[Oni]">Gutwrencher Oni</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Nezumi]+[Graverobber]">Nezumi Graverobber</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Nezumi]+[Ronin]">Nezumi Ronin</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Scuttling]+[Death]">Scuttling Death</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Akki]+[Coalflinger]">Akki Coalflinger</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Brutal]+[Deceiver]">Brutal Deceiver</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ember-Fist]+[Zubera]">Ember-Fist Zubera</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Frostwielder]">Frostwielder</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Pain]+[Kami]">Pain Kami</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ronin]+[Houndmaster]">Ronin Houndmaster</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Soul]+[of]+[Magma]">Soul of Magma</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Kami]+[of]+[the]+[Waning]+[Moon]">Kami of the Waning Moon</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (2)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Devouring]+[Greed]">Devouring Greed</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Befoul]">Befoul</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (3)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Glacial]+[Ray]">Glacial Ray</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Rend]+[Flesh]">Rend Flesh</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Hideous]+[Laughter]">Hideous Laughter</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (1)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Tenza,]+[Godo]+[Maul]">Tenza, Godo's Maul</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (1)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Blood]+[Rites]">Blood Rites</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (17)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Island]">Island</a></li>
+<li data-quantity="6"><span class="archive-deck-quantity">6</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mountain]">Mountain</a></li>
+<li data-quantity="6"><span class="archive-deck-quantity">6</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Swamp]">Swamp</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Shinka,]+[the]+[Bloodsoaked]+[Keep]">Shinka, the Bloodsoaked Keep</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Lantern-Lit]+[Graveyard]">Lantern-Lit Graveyard</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Waterveil]+[Cavern]">Waterveil Cavern</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
  
 
-#### Julien Goron
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (14)
-
-1 [Cruel Deceiver](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Cruel]+[Deceiver]) 1 [Gibbering Kami](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Gibbering]+[Kami]) 1 [Scuttling Death](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Scuttling]+[Death]) 2 [Thief of Hope](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Thief]+[of]+[Hope]) 1 [Villainous Ogre](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Villainous]+[Ogre]) 2 [Ember-Fist Zubera](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ember-Fist]+[Zubera]) 1 [Frostwielder](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Frostwielder]) 2 [Hearth Kami](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Hearth]+[Kami]) 1 [Kami of Fire's Roar](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Kami]+[of]+[Fire]+[Roar]) 1 [Pain Kami](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Pain]+[Kami]) 1 [Ryusei, the Falling Star](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ryusei,]+[the]+[Falling]+[Star]) 
-
-##### Sorcery (2)
-
-1 [Devouring Greed](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Devouring]+[Greed]) 1 [Distress](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Distress]) 
-
-##### Instant (7)
-
-1 [Glacial Ray](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Glacial]+[Ray]) 1 [Hanabi Blast](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Hanabi]+[Blast]) 1 [Devouring Rage](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Devouring]+[Rage]) 1 [Soulless Revival](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Soulless]+[Revival]) 1 [Hideous Laughter](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Hideous]+[Laughter]) 1 [Pull Under](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Pull]+[Under]) 1 [Rend Flesh](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Rend]+[Flesh]) 
-
-##### Land (17)
-
-7 [Mountain](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mountain]) 9 [Swamp](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Swamp]) 1 [Shinka, the Bloodsoaked Keep](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Shinka,]+[the]+[Bloodsoaked]+[Keep]) 
-
-40 Cards 
-
-##### Black (12)
-
-1 [Cruel Deceiver](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Cruel]+[Deceiver]) 1 [Gibbering Kami](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Gibbering]+[Kami]) 1 [Scuttling Death](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Scuttling]+[Death]) 2 [Thief of Hope](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Thief]+[of]+[Hope]) 1 [Villainous Ogre](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Villainous]+[Ogre]) 1 [Soulless Revival](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Soulless]+[Revival]) 1 [Hideous Laughter](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Hideous]+[Laughter]) 1 [Pull Under](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Pull]+[Under]) 1 [Rend Flesh](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Rend]+[Flesh]) 1 [Devouring Greed](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Devouring]+[Greed]) 1 [Distress](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Distress]) 
-
-##### Red (11)
-
-2 [Ember-Fist Zubera](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ember-Fist]+[Zubera]) 1 [Frostwielder](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Frostwielder]) 2 [Hearth Kami](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Hearth]+[Kami]) 1 [Kami of Fire's Roar](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Kami]+[of]+[Fire]+[Roar]) 1 [Pain Kami](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Pain]+[Kami]) 1 [Ryusei, the Falling Star](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ryusei,]+[the]+[Falling]+[Star]) 1 [Glacial Ray](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Glacial]+[Ray]) 1 [Hanabi Blast](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Hanabi]+[Blast]) 1 [Devouring Rage](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Devouring]+[Rage]) 
-
-##### Colorless (17)
-
-7 [Mountain](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mountain]) 9 [Swamp](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Swamp]) 1 [Shinka, the Bloodsoaked Keep](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Shinka,]+[the]+[Bloodsoaked]+[Keep]) 
-
-40 Cards 
-
-##### 2 (8)
-
-1 [Cruel Deceiver](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Cruel]+[Deceiver]) 2 [Ember-Fist Zubera](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ember-Fist]+[Zubera]) 2 [Hearth Kami](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Hearth]+[Kami]) 1 [Glacial Ray](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Glacial]+[Ray]) 1 [Soulless Revival](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Soulless]+[Revival]) 1 [Distress](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Distress]) 
-
-##### 3 (6)
-
-2 [Thief of Hope](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Thief]+[of]+[Hope]) 1 [Villainous Ogre](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Villainous]+[Ogre]) 1 [Pain Kami](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Pain]+[Kami]) 1 [Hanabi Blast](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Hanabi]+[Blast]) 1 [Rend Flesh](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Rend]+[Flesh]) 
-
-##### 4 (5)
-
-1 [Gibbering Kami](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Gibbering]+[Kami]) 1 [Frostwielder](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Frostwielder]) 1 [Kami of Fire's Roar](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Kami]+[of]+[Fire]+[Roar]) 1 [Hideous Laughter](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Hideous]+[Laughter]) 1 [Devouring Greed](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Devouring]+[Greed]) 
-
-##### 5 (2)
-
-1 [Scuttling Death](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Scuttling]+[Death]) 1 [Devouring Rage](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Devouring]+[Rage]) 
-
-##### 6 (2)
-
-1 [Ryusei, the Falling Star](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ryusei,]+[the]+[Falling]+[Star]) 1 [Pull Under](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Pull]+[Under]) 
-
-23 Cards 
-
-##### Common (34)
-
-1 [Cruel Deceiver](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Cruel]+[Deceiver]) 1 [Gibbering Kami](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Gibbering]+[Kami]) 1 [Scuttling Death](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Scuttling]+[Death]) 2 [Thief of Hope](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Thief]+[of]+[Hope]) 1 [Villainous Ogre](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Villainous]+[Ogre]) 2 [Ember-Fist Zubera](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ember-Fist]+[Zubera]) 1 [Frostwielder](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Frostwielder]) 2 [Hearth Kami](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Hearth]+[Kami]) 1 [Kami of Fire's Roar](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Kami]+[of]+[Fire]+[Roar]) 1 [Glacial Ray](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Glacial]+[Ray]) 1 [Devouring Rage](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Devouring]+[Rage]) 1 [Soulless Revival](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Soulless]+[Revival]) 1 [Pull Under](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Pull]+[Under]) 1 [Rend Flesh](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Rend]+[Flesh]) 1 [Distress](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Distress]) 7 [Mountain](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mountain]) 9 [Swamp](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Swamp]) 
-
-##### Uncommon (4)
-
-1 [Pain Kami](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Pain]+[Kami]) 1 [Hanabi Blast](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Hanabi]+[Blast]) 1 [Hideous Laughter](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Hideous]+[Laughter]) 1 [Devouring Greed](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Devouring]+[Greed]) 
-
-##### Rare (2)
-
-1 [Ryusei, the Falling Star](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ryusei,]+[the]+[Falling]+[Star]) 1 [Shinka, the Bloodsoaked Keep](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Shinka,]+[the]+[Bloodsoaked]+[Keep]) 
-
-40 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Cruel+Deceiver) 
-
-[Deal Another Hand](https://web.archive.org/web/20211218111701/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Glacial+Ray)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Ryusei%2C+the+Falling+Star)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Hearth+Kami)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Hearth+Kami)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Hanabi+Blast)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-
-a:23:{i:0;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Cruel Deceiver";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Gibbering Kami";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Scuttling Death";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Thief of Hope";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Villainous Ogre";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Ember-Fist Zubera";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Frostwielder";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Hearth Kami";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Kami of Fire's Roar";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Pain Kami";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:24:"Ryusei, the Falling Star";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Glacial Ray";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Hanabi Blast";s:22:"field\_card\_image\_front";a:0:{}}}i:13;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Devouring Rage";s:22:"field\_card\_image\_front";a:0:{}}}i:14;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Soulless Revival";s:22:"field\_card\_image\_front";a:0:{}}}i:15;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Hideous Laughter";s:22:"field\_card\_image\_front";a:0:{}}}i:16;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Pull Under";s:22:"field\_card\_image\_front";a:0:{}}}i:17;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Rend Flesh";s:22:"field\_card\_image\_front";a:0:{}}}i:18;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Devouring Greed";s:22:"field\_card\_image\_front";a:0:{}}}i:19;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Distress";s:22:"field\_card\_image\_front";a:0:{}}}i:20;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"7";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Mountain";s:22:"field\_card\_image\_front";a:0:{}}}i:21;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"9";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:5:"Swamp";s:22:"field\_card\_image\_front";a:0:{}}}i:22;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:28:"Shinka, the Bloodsoaked Keep";s:22:"field\_card\_image\_front";a:0:{}}}} 
+<section class="archive-deck" data-deck id="julien_goron">
+<h2>Julien Goron</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (40)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (14)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Cruel]+[Deceiver]">Cruel Deceiver</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Gibbering]+[Kami]">Gibbering Kami</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Scuttling]+[Death]">Scuttling Death</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Thief]+[of]+[Hope]">Thief of Hope</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Villainous]+[Ogre]">Villainous Ogre</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ember-Fist]+[Zubera]">Ember-Fist Zubera</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Frostwielder]">Frostwielder</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Hearth]+[Kami]">Hearth Kami</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Kami]+[of]+[Fire]+[Roar]">Kami of Fire's Roar</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Pain]+[Kami]">Pain Kami</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ryusei,]+[the]+[Falling]+[Star]">Ryusei, the Falling Star</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (2)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Devouring]+[Greed]">Devouring Greed</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Distress]">Distress</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (7)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Glacial]+[Ray]">Glacial Ray</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Hanabi]+[Blast]">Hanabi Blast</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Devouring]+[Rage]">Devouring Rage</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Soulless]+[Revival]">Soulless Revival</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Hideous]+[Laughter]">Hideous Laughter</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Pull]+[Under]">Pull Under</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Rend]+[Flesh]">Rend Flesh</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (17)</h4>
+<ul>
+<li data-quantity="7"><span class="archive-deck-quantity">7</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mountain]">Mountain</a></li>
+<li data-quantity="9"><span class="archive-deck-quantity">9</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Swamp]">Swamp</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Shinka,]+[the]+[Bloodsoaked]+[Keep]">Shinka, the Bloodsoaked Keep</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
  
 
-#### Davide Fenu
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (16)
-
-1 [Hundred-Talon Kami](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Hundred-Talon]+[Kami]) 1 [Kami of Ancient Law](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Kami]+[of]+[Ancient]+[Law]) 2 [Kitsune Diviner](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Kitsune]+[Diviner]) 1 [Mothrider Samurai](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mothrider]+[Samurai]) 1 [Ashen-Skin Zubera](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ashen-Skin]+[Zubera]) 1 [Gibbering Kami](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Gibbering]+[Kami]) 2 [Nezumi Cutthroat](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Nezumi]+[Cutthroat]) 1 [Gutwrencher Oni](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Gutwrencher]+[Oni]) 1 [Nezumi Graverobber](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Nezumi]+[Graverobber]) 1 [Nezumi Shortfang](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Nezumi]+[Shortfang]) 1 [Painwracker Oni](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Painwracker]+[Oni]) 3 [Villainous Ogre](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Villainous]+[Ogre]) 
-
-##### Sorcery (1)
-
-1 [Devouring Greed](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Devouring]+[Greed]) 
-
-##### Instant (3)
-
-1 [Rend Flesh](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Rend]+[Flesh]) 1 [Rend Spirit](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Rend]+[Spirit]) 1 [Reciprocate](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Reciprocate]) 
-
-##### Enchantment (2)
-
-1 [Midnight Covenant](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Midnight]+[Covenant]) 1 [Cage of Hands](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Cage]+[of]+[Hands]) 
-
-##### Land (17)
-
-7 [Plains](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Plains]) 10 [Swamp](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Swamp]) 
-
-##### Other (1)
-
-1 Kami of Palace Fields 
-
-40 Cards 
-
-##### White (7)
-
-1 [Hundred-Talon Kami](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Hundred-Talon]+[Kami]) 1 [Kami of Ancient Law](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Kami]+[of]+[Ancient]+[Law]) 2 [Kitsune Diviner](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Kitsune]+[Diviner]) 1 [Mothrider Samurai](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mothrider]+[Samurai]) 1 [Reciprocate](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Reciprocate]) 1 [Cage of Hands](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Cage]+[of]+[Hands]) 
-
-##### Black (15)
-
-1 [Ashen-Skin Zubera](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ashen-Skin]+[Zubera]) 1 [Gibbering Kami](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Gibbering]+[Kami]) 2 [Nezumi Cutthroat](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Nezumi]+[Cutthroat]) 1 [Gutwrencher Oni](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Gutwrencher]+[Oni]) 1 [Nezumi Graverobber](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Nezumi]+[Graverobber]) 1 [Nezumi Shortfang](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Nezumi]+[Shortfang]) 1 [Painwracker Oni](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Painwracker]+[Oni]) 3 [Villainous Ogre](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Villainous]+[Ogre]) 1 [Rend Flesh](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Rend]+[Flesh]) 1 [Rend Spirit](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Rend]+[Spirit]) 1 [Midnight Covenant](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Midnight]+[Covenant]) 1 [Devouring Greed](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Devouring]+[Greed]) 
-
-##### Colorless (18)
-
-1 Kami of Palace Fields 7 [Plains](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Plains]) 10 [Swamp](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Swamp]) 
-
-40 Cards 
-
-##### 1 (3)
-
-2 [Kitsune Diviner](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Kitsune]+[Diviner]) 1 [Reciprocate](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Reciprocate]) 
-
-##### 2 (7)
-
-1 [Kami of Ancient Law](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Kami]+[of]+[Ancient]+[Law]) 1 [Ashen-Skin Zubera](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ashen-Skin]+[Zubera]) 2 [Nezumi Cutthroat](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Nezumi]+[Cutthroat]) 1 [Nezumi Graverobber](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Nezumi]+[Graverobber]) 1 [Nezumi Shortfang](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Nezumi]+[Shortfang]) 1 [Midnight Covenant](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Midnight]+[Covenant]) 
-
-##### 3 (6)
-
-3 [Villainous Ogre](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Villainous]+[Ogre]) 1 [Rend Flesh](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Rend]+[Flesh]) 1 [Rend Spirit](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Rend]+[Spirit]) 1 [Cage of Hands](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Cage]+[of]+[Hands]) 
-
-##### 4 (3)
-
-1 [Mothrider Samurai](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mothrider]+[Samurai]) 1 [Gibbering Kami](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Gibbering]+[Kami]) 1 [Devouring Greed](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Devouring]+[Greed]) 
-
-##### 5 (3)
-
-1 [Hundred-Talon Kami](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Hundred-Talon]+[Kami]) 1 [Gutwrencher Oni](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Gutwrencher]+[Oni]) 1 [Painwracker Oni](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Painwracker]+[Oni]) 
-
-22 Cards 
-
-##### Common (34)
-
-1 [Hundred-Talon Kami](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Hundred-Talon]+[Kami]) 1 [Kami of Ancient Law](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Kami]+[of]+[Ancient]+[Law]) 1 Kami of Palace Fields 2 [Kitsune Diviner](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Kitsune]+[Diviner]) 1 [Mothrider Samurai](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mothrider]+[Samurai]) 1 [Ashen-Skin Zubera](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ashen-Skin]+[Zubera]) 1 [Gibbering Kami](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Gibbering]+[Kami]) 2 [Nezumi Cutthroat](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Nezumi]+[Cutthroat]) 3 [Villainous Ogre](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Villainous]+[Ogre]) 1 [Rend Flesh](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Rend]+[Flesh]) 1 [Rend Spirit](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Rend]+[Spirit]) 1 [Midnight Covenant](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Midnight]+[Covenant]) 1 [Cage of Hands](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Cage]+[of]+[Hands]) 7 [Plains](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Plains]) 10 [Swamp](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Swamp]) 
-
-##### Uncommon (5)
-
-1 [Gutwrencher Oni](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Gutwrencher]+[Oni]) 1 [Nezumi Graverobber](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Nezumi]+[Graverobber]) 1 [Painwracker Oni](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Painwracker]+[Oni]) 1 [Devouring Greed](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Devouring]+[Greed]) 1 [Reciprocate](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Reciprocate]) 
-
-##### Rare (1)
-
-1 [Nezumi Shortfang](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Nezumi]+[Shortfang]) 
-
-40 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Hundred-Talon+Kami) 
-
-[Deal Another Hand](https://web.archive.org/web/20211218111701/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Gutwrencher+Oni)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Plains)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Kitsune+Diviner)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Nezumi+Shortfang)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mothrider+Samurai)
-
-a:21:{i:0;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Hundred-Talon Kami";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Kami of Ancient Law";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:5:"Other";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";N;s:22:"field\_card\_image\_front";N;}}i:3;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Kitsune Diviner";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Mothrider Samurai";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Ashen-Skin Zubera";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Gibbering Kami";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Nezumi Cutthroat";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Gutwrencher Oni";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Nezumi Graverobber";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Nezumi Shortfang";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Painwracker Oni";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Villainous Ogre";s:22:"field\_card\_image\_front";a:0:{}}}i:13;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Rend Flesh";s:22:"field\_card\_image\_front";a:0:{}}}i:14;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Rend Spirit";s:22:"field\_card\_image\_front";a:0:{}}}i:15;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Midnight Covenant";s:22:"field\_card\_image\_front";a:0:{}}}i:16;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Devouring Greed";s:22:"field\_card\_image\_front";a:0:{}}}i:17;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Reciprocate";s:22:"field\_card\_image\_front";a:0:{}}}i:18;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Cage of Hands";s:22:"field\_card\_image\_front";a:0:{}}}i:19;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"7";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Plains";s:22:"field\_card\_image\_front";a:0:{}}}i:20;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"10";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:5:"Swamp";s:22:"field\_card\_image\_front";a:0:{}}}} 
+<section class="archive-deck" data-deck id="davide_fenu">
+<h2>Davide Fenu</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (40)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (16)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Hundred-Talon]+[Kami]">Hundred-Talon Kami</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Kami]+[of]+[Ancient]+[Law]">Kami of Ancient Law</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Kitsune]+[Diviner]">Kitsune Diviner</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mothrider]+[Samurai]">Mothrider Samurai</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ashen-Skin]+[Zubera]">Ashen-Skin Zubera</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Gibbering]+[Kami]">Gibbering Kami</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Nezumi]+[Cutthroat]">Nezumi Cutthroat</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Gutwrencher]+[Oni]">Gutwrencher Oni</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Nezumi]+[Graverobber]">Nezumi Graverobber</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Nezumi]+[Shortfang]">Nezumi Shortfang</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Painwracker]+[Oni]">Painwracker Oni</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Villainous]+[Ogre]">Villainous Ogre</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (1)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Devouring]+[Greed]">Devouring Greed</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (3)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Rend]+[Flesh]">Rend Flesh</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Rend]+[Spirit]">Rend Spirit</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Reciprocate]">Reciprocate</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (2)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Midnight]+[Covenant]">Midnight Covenant</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Cage]+[of]+[Hands]">Cage of Hands</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (17)</h4>
+<ul>
+<li data-quantity="7"><span class="archive-deck-quantity">7</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Plains]">Plains</a></li>
+<li data-quantity="10"><span class="archive-deck-quantity">10</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Swamp]">Swamp</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Other (1)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Kami+of+Palace+Fields">Kami of Palace Fields</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
  
 
-#### Tomas Klimes
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (13)
-
-1 [Kabuto Moth](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Kabuto]+[Moth]) 1 [Kami of Ancient Law](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Kami]+[of]+[Ancient]+[Law]) 1 [Kitsune Healer](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Kitsune]+[Healer]) 1 [Mothrider Samurai](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mothrider]+[Samurai]) 1 [Cruel Deceiver](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Cruel]+[Deceiver]) 2 [Scuttling Death](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Scuttling]+[Death]) 1 [Brothers Yamazaki](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Brothers]+[Yamazaki]) 1 [Earthshaker](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Earthshaker]) 1 [Kami of Fire's Roar](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Kami]+[of]+[Fire]+[Roar]) 1 [Kiki-Jiki, Mirror Breaker](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Kiki-Jiki,]+[Mirror]+[Breaker]) 1 [Ronin Houndmaster](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ronin]+[Houndmaster]) 1 [Ryusei, the Falling Star](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ryusei,]+[the]+[Falling]+[Star]) 
-
-##### Instant (6)
-
-1 [Glacial Ray](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Glacial]+[Ray]) 2 [Pull Under](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Pull]+[Under]) 2 [Rend Spirit](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Rend]+[Spirit]) 1 [Otherworldly Journey](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Otherworldly]+[Journey]) 
-
-##### Enchantment (3)
-
-1 [Cage of Hands](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Cage]+[of]+[Hands]) 2 [Indomitable Will](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Indomitable]+[Will]) 
-
-##### Land (17)
-
-7 [Mountain](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mountain]) 5 [Plains](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Plains]) 5 [Swamp](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Swamp]) 
-
-##### Other (1)
-
-1 Kami of Palace Fields 
-
-40 Cards 
-
-##### White (8)
-
-1 [Kabuto Moth](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Kabuto]+[Moth]) 1 [Kami of Ancient Law](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Kami]+[of]+[Ancient]+[Law]) 1 [Kitsune Healer](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Kitsune]+[Healer]) 1 [Mothrider Samurai](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mothrider]+[Samurai]) 1 [Otherworldly Journey](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Otherworldly]+[Journey]) 1 [Cage of Hands](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Cage]+[of]+[Hands]) 2 [Indomitable Will](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Indomitable]+[Will]) 
-
-##### Black (7)
-
-1 [Cruel Deceiver](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Cruel]+[Deceiver]) 2 [Scuttling Death](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Scuttling]+[Death]) 2 [Pull Under](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Pull]+[Under]) 2 [Rend Spirit](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Rend]+[Spirit]) 
-
-##### Red (7)
-
-1 [Brothers Yamazaki](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Brothers]+[Yamazaki]) 1 [Earthshaker](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Earthshaker]) 1 [Kami of Fire's Roar](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Kami]+[of]+[Fire]+[Roar]) 1 [Kiki-Jiki, Mirror Breaker](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Kiki-Jiki,]+[Mirror]+[Breaker]) 1 [Ronin Houndmaster](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ronin]+[Houndmaster]) 1 [Ryusei, the Falling Star](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ryusei,]+[the]+[Falling]+[Star]) 1 [Glacial Ray](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Glacial]+[Ray]) 
-
-##### Colorless (18)
-
-1 Kami of Palace Fields 7 [Mountain](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mountain]) 5 [Plains](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Plains]) 5 [Swamp](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Swamp]) 
-
-40 Cards 
-
-##### 2 (6)
-
-1 [Kami of Ancient Law](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Kami]+[of]+[Ancient]+[Law]) 1 [Cruel Deceiver](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Cruel]+[Deceiver]) 1 [Glacial Ray](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Glacial]+[Ray]) 1 [Otherworldly Journey](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Otherworldly]+[Journey]) 2 [Indomitable Will](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Indomitable]+[Will]) 
-
-##### 3 (6)
-
-1 [Kabuto Moth](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Kabuto]+[Moth]) 1 [Brothers Yamazaki](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Brothers]+[Yamazaki]) 1 [Ronin Houndmaster](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ronin]+[Houndmaster]) 2 [Rend Spirit](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Rend]+[Spirit]) 1 [Cage of Hands](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Cage]+[of]+[Hands]) 
-
-##### 4 (3)
-
-1 [Kitsune Healer](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Kitsune]+[Healer]) 1 [Mothrider Samurai](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mothrider]+[Samurai]) 1 [Kami of Fire's Roar](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Kami]+[of]+[Fire]+[Roar]) 
-
-##### 5 (3)
-
-2 [Scuttling Death](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Scuttling]+[Death]) 1 [Kiki-Jiki, Mirror Breaker](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Kiki-Jiki,]+[Mirror]+[Breaker]) 
-
-##### 6 (4)
-
-1 [Earthshaker](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Earthshaker]) 1 [Ryusei, the Falling Star](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ryusei,]+[the]+[Falling]+[Star]) 2 [Pull Under](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Pull]+[Under]) 
-
-22 Cards 
-
-##### Common (37)
-
-1 [Kabuto Moth](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Kabuto]+[Moth]) 1 [Kami of Ancient Law](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Kami]+[of]+[Ancient]+[Law]) 1 Kami of Palace Fields 1 [Kitsune Healer](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Kitsune]+[Healer]) 1 [Mothrider Samurai](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mothrider]+[Samurai]) 1 [Cruel Deceiver](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Cruel]+[Deceiver]) 2 [Scuttling Death](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Scuttling]+[Death]) 1 [Kami of Fire's Roar](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Kami]+[of]+[Fire]+[Roar]) 1 [Kiki-Jiki, Mirror Breaker](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Kiki-Jiki,]+[Mirror]+[Breaker]) 1 [Ronin Houndmaster](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ronin]+[Houndmaster]) 1 [Glacial Ray](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Glacial]+[Ray]) 2 [Pull Under](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Pull]+[Under]) 2 [Rend Spirit](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Rend]+[Spirit]) 1 [Otherworldly Journey](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Otherworldly]+[Journey]) 1 [Cage of Hands](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Cage]+[of]+[Hands]) 2 [Indomitable Will](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Indomitable]+[Will]) 7 [Mountain](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mountain]) 5 [Plains](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Plains]) 5 [Swamp](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Swamp]) 
-
-##### Uncommon (2)
-
-1 [Brothers Yamazaki](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Brothers]+[Yamazaki]) 1 [Earthshaker](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Earthshaker]) 
-
-##### Rare (1)
-
-1 [Ryusei, the Falling Star](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ryusei,]+[the]+[Falling]+[Star]) 
-
-40 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Kabuto+Moth) 
-
-[Deal Another Hand](https://web.archive.org/web/20211218111701/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Kabuto+Moth)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Kiki-Jiki%2C+Mirror+Breaker)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Rend+Spirit)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Plains)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Plains)
-
-a:22:{i:0;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Kabuto Moth";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Kami of Ancient Law";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:5:"Other";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";N;s:22:"field\_card\_image\_front";N;}}i:3;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Kitsune Healer";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Mothrider Samurai";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Cruel Deceiver";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Scuttling Death";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Brothers Yamazaki";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Earthshaker";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Kami of Fire's Roar";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:25:"Kiki-Jiki, Mirror Breaker";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Ronin Houndmaster";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:24:"Ryusei, the Falling Star";s:22:"field\_card\_image\_front";a:0:{}}}i:13;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Glacial Ray";s:22:"field\_card\_image\_front";a:0:{}}}i:14;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Pull Under";s:22:"field\_card\_image\_front";a:0:{}}}i:15;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Rend Spirit";s:22:"field\_card\_image\_front";a:0:{}}}i:16;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Otherworldly Journey";s:22:"field\_card\_image\_front";a:0:{}}}i:17;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Cage of Hands";s:22:"field\_card\_image\_front";a:0:{}}}i:18;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Indomitable Will";s:22:"field\_card\_image\_front";a:0:{}}}i:19;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"7";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Mountain";s:22:"field\_card\_image\_front";a:0:{}}}i:20;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"5";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Plains";s:22:"field\_card\_image\_front";a:0:{}}}i:21;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"5";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:5:"Swamp";s:22:"field\_card\_image\_front";a:0:{}}}} 
+<section class="archive-deck" data-deck id="tomas_klimes">
+<h2>Tomas Klimes</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (40)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (13)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Kabuto]+[Moth]">Kabuto Moth</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Kami]+[of]+[Ancient]+[Law]">Kami of Ancient Law</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Kitsune]+[Healer]">Kitsune Healer</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mothrider]+[Samurai]">Mothrider Samurai</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Cruel]+[Deceiver]">Cruel Deceiver</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Scuttling]+[Death]">Scuttling Death</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Brothers]+[Yamazaki]">Brothers Yamazaki</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Earthshaker]">Earthshaker</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Kami]+[of]+[Fire]+[Roar]">Kami of Fire's Roar</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Kiki-Jiki,]+[Mirror]+[Breaker]">Kiki-Jiki, Mirror Breaker</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ronin]+[Houndmaster]">Ronin Houndmaster</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ryusei,]+[the]+[Falling]+[Star]">Ryusei, the Falling Star</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (6)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Glacial]+[Ray]">Glacial Ray</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Pull]+[Under]">Pull Under</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Rend]+[Spirit]">Rend Spirit</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Otherworldly]+[Journey]">Otherworldly Journey</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (3)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Cage]+[of]+[Hands]">Cage of Hands</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Indomitable]+[Will]">Indomitable Will</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (17)</h4>
+<ul>
+<li data-quantity="7"><span class="archive-deck-quantity">7</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mountain]">Mountain</a></li>
+<li data-quantity="5"><span class="archive-deck-quantity">5</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Plains]">Plains</a></li>
+<li data-quantity="5"><span class="archive-deck-quantity">5</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Swamp]">Swamp</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Other (1)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Kami+of+Palace+Fields">Kami of Palace Fields</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
  
 
-#### Giusepper Reale
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (11)
-
-1 [Ashen-Skin Zubera](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ashen-Skin]+[Zubera]) 2 [Cursed Ronin](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Cursed]+[Ronin]) 1 [Gibbering Kami](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Gibbering]+[Kami]) 1 [Kami of the Waning Moon](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Kami]+[of]+[the]+[Waning]+[Moon]) 1 [Marrow-Gnawer](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Marrow-Gnawer]) 1 [Nezumi Graverobber](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Nezumi]+[Graverobber]) 1 [Wicked Akuba](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Wicked]+[Akuba]) 1 [Brutal Deceiver](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Brutal]+[Deceiver]) 1 [Earthshaker](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Earthshaker]) 1 [Ronin Houndmaster](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ronin]+[Houndmaster]) 
-
-##### Sorcery (1)
-
-1 [Befoul](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Befoul]) 
-
-##### Instant (6)
-
-1 [Soulblast](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Soulblast]) 1 [Yamabushi's Flame](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Yamabushi]+[Flame]) 1 [Glacial Ray](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Glacial]+[Ray]) 1 [Soulless Revival](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Soulless]+[Revival]) 1 [Rend Spirit](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Rend]+[Spirit]) 1 [Hideous Laughter](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Hideous]+[Laughter]) 
-
-##### Artifact (1)
-
-1 [Tatsumasa, the Dragon's Fang](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Tatsumasa,]+[the]+[Dragon]+[Fang]) 
-
-##### Enchantment (3)
-
-2 [Uncontrollable Anger](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Uncontrollable]+[Anger]) 1 [Honden of Infinite Rage](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Honden]+[of]+[Infinite]+[Rage]) 
-
-##### Land (17)
-
-7 [Mountain](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mountain]) 9 [Swamp](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Swamp]) 1 [Shinka, the Bloodsoaked Keep](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Shinka,]+[the]+[Bloodsoaked]+[Keep]) 
-
-##### Other (1)
-
-1 Scutlling Death 
-
-40 Cards 
-
-##### Black (12)
-
-1 [Ashen-Skin Zubera](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ashen-Skin]+[Zubera]) 2 [Cursed Ronin](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Cursed]+[Ronin]) 1 [Gibbering Kami](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Gibbering]+[Kami]) 1 [Kami of the Waning Moon](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Kami]+[of]+[the]+[Waning]+[Moon]) 1 [Marrow-Gnawer](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Marrow-Gnawer]) 1 [Nezumi Graverobber](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Nezumi]+[Graverobber]) 1 [Wicked Akuba](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Wicked]+[Akuba]) 1 [Soulless Revival](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Soulless]+[Revival]) 1 [Rend Spirit](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Rend]+[Spirit]) 1 [Hideous Laughter](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Hideous]+[Laughter]) 1 [Befoul](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Befoul]) 
-
-##### Red (9)
-
-1 [Brutal Deceiver](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Brutal]+[Deceiver]) 1 [Earthshaker](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Earthshaker]) 1 [Ronin Houndmaster](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ronin]+[Houndmaster]) 1 [Soulblast](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Soulblast]) 2 [Uncontrollable Anger](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Uncontrollable]+[Anger]) 1 [Yamabushi's Flame](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Yamabushi]+[Flame]) 1 [Glacial Ray](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Glacial]+[Ray]) 1 [Honden of Infinite Rage](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Honden]+[of]+[Infinite]+[Rage]) 
-
-##### Colorless (19)
-
-1 Scutlling Death 1 [Tatsumasa, the Dragon's Fang](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Tatsumasa,]+[the]+[Dragon]+[Fang]) 7 [Mountain](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mountain]) 9 [Swamp](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Swamp]) 1 [Shinka, the Bloodsoaked Keep](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Shinka,]+[the]+[Bloodsoaked]+[Keep]) 
-
-40 Cards 
-
-##### 2 (5)
-
-1 [Ashen-Skin Zubera](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ashen-Skin]+[Zubera]) 1 [Nezumi Graverobber](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Nezumi]+[Graverobber]) 1 [Wicked Akuba](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Wicked]+[Akuba]) 1 [Glacial Ray](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Glacial]+[Ray]) 1 [Soulless Revival](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Soulless]+[Revival]) 
-
-##### 3 (6)
-
-1 [Kami of the Waning Moon](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Kami]+[of]+[the]+[Waning]+[Moon]) 1 [Brutal Deceiver](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Brutal]+[Deceiver]) 1 [Ronin Houndmaster](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ronin]+[Houndmaster]) 1 [Yamabushi's Flame](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Yamabushi]+[Flame]) 1 [Honden of Infinite Rage](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Honden]+[of]+[Infinite]+[Rage]) 1 [Rend Spirit](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Rend]+[Spirit]) 
-
-##### 4 (7)
-
-2 [Cursed Ronin](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Cursed]+[Ronin]) 1 [Gibbering Kami](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Gibbering]+[Kami]) 2 [Uncontrollable Anger](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Uncontrollable]+[Anger]) 1 [Hideous Laughter](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Hideous]+[Laughter]) 1 [Befoul](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Befoul]) 
-
-##### 5 (1)
-
-1 [Marrow-Gnawer](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Marrow-Gnawer]) 
-
-##### 6 (3)
-
-1 [Earthshaker](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Earthshaker]) 1 [Soulblast](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Soulblast]) 1 [Tatsumasa, the Dragon's Fang](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Tatsumasa,]+[the]+[Dragon]+[Fang]) 
-
-22 Cards 
-
-##### Common (30)
-
-1 [Ashen-Skin Zubera](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ashen-Skin]+[Zubera]) 2 [Cursed Ronin](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Cursed]+[Ronin]) 1 [Gibbering Kami](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Gibbering]+[Kami]) 1 [Kami of the Waning Moon](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Kami]+[of]+[the]+[Waning]+[Moon]) 1 Scutlling Death 1 [Wicked Akuba](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Wicked]+[Akuba]) 1 [Brutal Deceiver](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Brutal]+[Deceiver]) 1 [Ronin Houndmaster](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ronin]+[Houndmaster]) 1 [Yamabushi's Flame](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Yamabushi]+[Flame]) 1 [Glacial Ray](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Glacial]+[Ray]) 1 [Soulless Revival](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Soulless]+[Revival]) 1 [Rend Spirit](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Rend]+[Spirit]) 1 [Befoul](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Befoul]) 7 [Mountain](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mountain]) 9 [Swamp](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Swamp]) 
-
-##### Uncommon (6)
-
-1 [Nezumi Graverobber](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Nezumi]+[Graverobber]) 1 [Earthshaker](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Earthshaker]) 2 [Uncontrollable Anger](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Uncontrollable]+[Anger]) 1 [Honden of Infinite Rage](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Honden]+[of]+[Infinite]+[Rage]) 1 [Hideous Laughter](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Hideous]+[Laughter]) 
-
-##### Rare (4)
-
-1 [Marrow-Gnawer](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Marrow-Gnawer]) 1 [Soulblast](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Soulblast]) 1 [Tatsumasa, the Dragon's Fang](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Tatsumasa,]+[the]+[Dragon]+[Fang]) 1 [Shinka, the Bloodsoaked Keep](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Shinka,]+[the]+[Bloodsoaked]+[Keep]) 
-
-40 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Ashen-Skin+Zubera) 
-
-[Deal Another Hand](https://web.archive.org/web/20211218111701/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Nezumi+Graverobber)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Shinka%2C+the+Bloodsoaked+Keep)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Uncontrollable+Anger)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Soulless+Revival)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Kami+of+the+Waning+Moon)
-
-a:24:{i:0;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Ashen-Skin Zubera";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Cursed Ronin";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Gibbering Kami";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:23:"Kami of the Waning Moon";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Marrow-Gnawer";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Nezumi Graverobber";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:5:"Other";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";N;s:22:"field\_card\_image\_front";N;}}i:7;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Wicked Akuba";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Brutal Deceiver";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Earthshaker";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Ronin Houndmaster";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Soulblast";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Uncontrollable Anger";s:22:"field\_card\_image\_front";a:0:{}}}i:13;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Yamabushi's Flame";s:22:"field\_card\_image\_front";a:0:{}}}i:14;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Glacial Ray";s:22:"field\_card\_image\_front";a:0:{}}}i:15;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:23:"Honden of Infinite Rage";s:22:"field\_card\_image\_front";a:0:{}}}i:16;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Soulless Revival";s:22:"field\_card\_image\_front";a:0:{}}}i:17;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Rend Spirit";s:22:"field\_card\_image\_front";a:0:{}}}i:18;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Hideous Laughter";s:22:"field\_card\_image\_front";a:0:{}}}i:19;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Befoul";s:22:"field\_card\_image\_front";a:0:{}}}i:20;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:28:"Tatsumasa, the Dragon's Fang";s:22:"field\_card\_image\_front";a:0:{}}}i:21;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"7";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Mountain";s:22:"field\_card\_image\_front";a:0:{}}}i:22;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"9";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:5:"Swamp";s:22:"field\_card\_image\_front";a:0:{}}}i:23;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:28:"Shinka, the Bloodsoaked Keep";s:22:"field\_card\_image\_front";a:0:{}}}} 
+<section class="archive-deck" data-deck id="giusepper_reale">
+<h2>Giusepper Reale</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (40)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (11)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ashen-Skin]+[Zubera]">Ashen-Skin Zubera</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Cursed]+[Ronin]">Cursed Ronin</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Gibbering]+[Kami]">Gibbering Kami</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Kami]+[of]+[the]+[Waning]+[Moon]">Kami of the Waning Moon</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Marrow-Gnawer]">Marrow-Gnawer</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Nezumi]+[Graverobber]">Nezumi Graverobber</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Wicked]+[Akuba]">Wicked Akuba</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Brutal]+[Deceiver]">Brutal Deceiver</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Earthshaker]">Earthshaker</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ronin]+[Houndmaster]">Ronin Houndmaster</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (1)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Befoul]">Befoul</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (6)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Soulblast]">Soulblast</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Yamabushi]+[Flame]">Yamabushi's Flame</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Glacial]+[Ray]">Glacial Ray</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Soulless]+[Revival]">Soulless Revival</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Rend]+[Spirit]">Rend Spirit</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Hideous]+[Laughter]">Hideous Laughter</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (1)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Tatsumasa,]+[the]+[Dragon]+[Fang]">Tatsumasa, the Dragon's Fang</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (3)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Uncontrollable]+[Anger]">Uncontrollable Anger</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Honden]+[of]+[Infinite]+[Rage]">Honden of Infinite Rage</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (17)</h4>
+<ul>
+<li data-quantity="7"><span class="archive-deck-quantity">7</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mountain]">Mountain</a></li>
+<li data-quantity="9"><span class="archive-deck-quantity">9</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Swamp]">Swamp</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Shinka,]+[the]+[Bloodsoaked]+[Keep]">Shinka, the Bloodsoaked Keep</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Other (1)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Scutlling+Death">Scutlling Death</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
  
 
-#### Max Willenberg
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (14)
-
-1 [Bushi Tenderfoot](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Bushi]+[Tenderfoot]) 1 [Harsh Deceiver](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Harsh]+[Deceiver]) 1 [Isamaru, Hound of Konda](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Isamaru,]+[Hound]+[of]+[Konda]) 1 [Kabuto Moth](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Kabuto]+[Moth]) 1 [Kami of Old Stone](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Kami]+[of]+[Old]+[Stone]) 1 [Kitsune Blademaster](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Kitsune]+[Blademaster]) 1 [Kitsune Healer](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Kitsune]+[Healer]) 1 [Lantern Kami](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Lantern]+[Kami]) 1 [Mothrider Samurai](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mothrider]+[Samurai]) 1 [Callous Deceiver](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Callous]+[Deceiver]) 1 [Hisoka's Guard](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Hisoka]+[Guard]) 1 [River Kaijin](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[River]+[Kaijin]) 1 [Sire of the Storm](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sire]+[of]+[the]+[Storm]) 1 [Soratami Cloudskater](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Soratami]+[Cloudskater]) 
-
-##### Instant (3)
-
-1 [Blessed Breath](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Blessed]+[Breath]) 1 [Candles' Glow](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Candles%27]+[Glow]) 1 [Reach Through Mists](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Reach]+[Through]+[Mists]) 
-
-##### Enchantment (3)
-
-1 [Cage of Hands](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Cage]+[of]+[Hands]) 1 [Indomitable Will](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Indomitable]+[Will]) 1 [Honden of Seeing Winds](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Honden]+[of]+[Seeing]+[Winds]) 
-
-##### Land (18)
-
-9 [Island](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Island]) 9 [Plains](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Plains]) 
-
-##### Other (2)
-
-2 Soratami Mirror Guard 
-
-40 Cards 
-
-##### White (13)
-
-1 [Blessed Breath](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Blessed]+[Breath]) 1 [Cage of Hands](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Cage]+[of]+[Hands]) 1 [Candles' Glow](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Candles%27]+[Glow]) 1 [Indomitable Will](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Indomitable]+[Will]) 1 [Bushi Tenderfoot](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Bushi]+[Tenderfoot]) 1 [Harsh Deceiver](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Harsh]+[Deceiver]) 1 [Isamaru, Hound of Konda](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Isamaru,]+[Hound]+[of]+[Konda]) 1 [Kabuto Moth](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Kabuto]+[Moth]) 1 [Kami of Old Stone](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Kami]+[of]+[Old]+[Stone]) 1 [Kitsune Blademaster](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Kitsune]+[Blademaster]) 1 [Kitsune Healer](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Kitsune]+[Healer]) 1 [Lantern Kami](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Lantern]+[Kami]) 1 [Mothrider Samurai](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mothrider]+[Samurai]) 
-
-##### Blue (7)
-
-1 [Honden of Seeing Winds](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Honden]+[of]+[Seeing]+[Winds]) 1 [Reach Through Mists](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Reach]+[Through]+[Mists]) 1 [Callous Deceiver](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Callous]+[Deceiver]) 1 [Hisoka's Guard](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Hisoka]+[Guard]) 1 [River Kaijin](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[River]+[Kaijin]) 1 [Sire of the Storm](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sire]+[of]+[the]+[Storm]) 1 [Soratami Cloudskater](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Soratami]+[Cloudskater]) 
-
-##### Colorless (20)
-
-2 Soratami Mirror Guard 9 [Island](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Island]) 9 [Plains](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Plains]) 
-
-40 Cards 
-
-##### 1 (5)
-
-1 [Blessed Breath](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Blessed]+[Breath]) 1 [Reach Through Mists](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Reach]+[Through]+[Mists]) 1 [Bushi Tenderfoot](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Bushi]+[Tenderfoot]) 1 [Isamaru, Hound of Konda](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Isamaru,]+[Hound]+[of]+[Konda]) 1 [Lantern Kami](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Lantern]+[Kami]) 
-
-##### 2 (4)
-
-1 [Candles' Glow](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Candles%27]+[Glow]) 1 [Indomitable Will](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Indomitable]+[Will]) 1 [Hisoka's Guard](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Hisoka]+[Guard]) 1 [Soratami Cloudskater](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Soratami]+[Cloudskater]) 
-
-##### 3 (5)
-
-1 [Cage of Hands](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Cage]+[of]+[Hands]) 1 [Kabuto Moth](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Kabuto]+[Moth]) 1 [Kitsune Blademaster](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Kitsune]+[Blademaster]) 1 [Callous Deceiver](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Callous]+[Deceiver]) 1 [River Kaijin](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[River]+[Kaijin]) 
-
-##### 4 (4)
-
-1 [Harsh Deceiver](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Harsh]+[Deceiver]) 1 [Kami of Old Stone](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Kami]+[of]+[Old]+[Stone]) 1 [Kitsune Healer](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Kitsune]+[Healer]) 1 [Mothrider Samurai](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mothrider]+[Samurai]) 
-
-##### 5 (1)
-
-1 [Honden of Seeing Winds](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Honden]+[of]+[Seeing]+[Winds]) 
-
-##### 6 (1)
-
-1 [Sire of the Storm](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sire]+[of]+[the]+[Storm]) 
-
-20 Cards 
-
-##### Common (34)
-
-1 [Blessed Breath](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Blessed]+[Breath]) 1 [Cage of Hands](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Cage]+[of]+[Hands]) 1 [Indomitable Will](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Indomitable]+[Will]) 1 [Reach Through Mists](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Reach]+[Through]+[Mists]) 1 [Harsh Deceiver](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Harsh]+[Deceiver]) 1 [Kabuto Moth](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Kabuto]+[Moth]) 1 [Kitsune Blademaster](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Kitsune]+[Blademaster]) 1 [Kitsune Healer](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Kitsune]+[Healer]) 1 [Lantern Kami](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Lantern]+[Kami]) 1 [Mothrider Samurai](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mothrider]+[Samurai]) 1 [Callous Deceiver](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Callous]+[Deceiver]) 1 [Hisoka's Guard](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Hisoka]+[Guard]) 1 [River Kaijin](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[River]+[Kaijin]) 1 [Soratami Cloudskater](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Soratami]+[Cloudskater]) 2 Soratami Mirror Guard 9 [Island](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Island]) 9 [Plains](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Plains]) 
-
-##### Uncommon (5)
-
-1 [Candles' Glow](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Candles%27]+[Glow]) 1 [Honden of Seeing Winds](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Honden]+[of]+[Seeing]+[Winds]) 1 [Bushi Tenderfoot](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Bushi]+[Tenderfoot]) 1 [Kami of Old Stone](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Kami]+[of]+[Old]+[Stone]) 1 [Sire of the Storm](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sire]+[of]+[the]+[Storm]) 
-
-##### Rare (1)
-
-1 [Isamaru, Hound of Konda](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Isamaru,]+[Hound]+[of]+[Konda]) 
-
-40 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Blessed+Breath) 
-
-[Deal Another Hand](https://web.archive.org/web/20211218111701/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=River+Kaijin)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Reach+Through+Mists)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Sire+of+the+Storm)
-
-a:23:{i:0;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Blessed Breath";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Cage of Hands";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Candles' Glow";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Indomitable Will";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:22:"Honden of Seeing Winds";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Reach Through Mists";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Bushi Tenderfoot";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Harsh Deceiver";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:23:"Isamaru, Hound of Konda";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Kabuto Moth";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Kami of Old Stone";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Kitsune Blademaster";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Kitsune Healer";s:22:"field\_card\_image\_front";a:0:{}}}i:13;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Lantern Kami";s:22:"field\_card\_image\_front";a:0:{}}}i:14;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Mothrider Samurai";s:22:"field\_card\_image\_front";a:0:{}}}i:15;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Callous Deceiver";s:22:"field\_card\_image\_front";a:0:{}}}i:16;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Hisoka's Guard";s:22:"field\_card\_image\_front";a:0:{}}}i:17;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"River Kaijin";s:22:"field\_card\_image\_front";a:0:{}}}i:18;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Sire of the Storm";s:22:"field\_card\_image\_front";a:0:{}}}i:19;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Soratami Cloudskater";s:22:"field\_card\_image\_front";a:0:{}}}i:20;O:8:"stdClass":3:{s:4:"type";s:5:"Other";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";N;s:22:"field\_card\_image\_front";N;}}i:21;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"9";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Island";s:22:"field\_card\_image\_front";a:0:{}}}i:22;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"9";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Plains";s:22:"field\_card\_image\_front";a:0:{}}}} 
+<section class="archive-deck" data-deck id="max_willenberg">
+<h2>Max Willenberg</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (40)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (14)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Bushi]+[Tenderfoot]">Bushi Tenderfoot</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Harsh]+[Deceiver]">Harsh Deceiver</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Isamaru,]+[Hound]+[of]+[Konda]">Isamaru, Hound of Konda</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Kabuto]+[Moth]">Kabuto Moth</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Kami]+[of]+[Old]+[Stone]">Kami of Old Stone</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Kitsune]+[Blademaster]">Kitsune Blademaster</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Kitsune]+[Healer]">Kitsune Healer</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Lantern]+[Kami]">Lantern Kami</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mothrider]+[Samurai]">Mothrider Samurai</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Callous]+[Deceiver]">Callous Deceiver</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Hisoka]+[Guard]">Hisoka's Guard</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[River]+[Kaijin]">River Kaijin</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sire]+[of]+[the]+[Storm]">Sire of the Storm</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Soratami]+[Cloudskater]">Soratami Cloudskater</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (3)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Blessed]+[Breath]">Blessed Breath</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Candles%27]+[Glow]">Candles' Glow</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Reach]+[Through]+[Mists]">Reach Through Mists</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (3)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Cage]+[of]+[Hands]">Cage of Hands</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Indomitable]+[Will]">Indomitable Will</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Honden]+[of]+[Seeing]+[Winds]">Honden of Seeing Winds</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (18)</h4>
+<ul>
+<li data-quantity="9"><span class="archive-deck-quantity">9</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Island]">Island</a></li>
+<li data-quantity="9"><span class="archive-deck-quantity">9</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Plains]">Plains</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Other (2)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Soratami+Mirror+Guard">Soratami Mirror Guard</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
  
 
-#### Raphael Levy
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (12)
-
-1 [Harsh Deceiver](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Harsh]+[Deceiver]) 1 [Innocence Kami](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Innocence]+[Kami]) 1 [Kabuto Moth](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Kabuto]+[Moth]) 1 [Kami of Ancient Law](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Kami]+[of]+[Ancient]+[Law]) 1 [Kitsune Riftwalker](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Kitsune]+[Riftwalker]) 1 [Masako the Humorless](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Masako]+[the]+[Humorless]) 1 [Callous Deceiver](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Callous]+[Deceiver]) 1 [River Kaijin](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[River]+[Kaijin]) 3 [Soratami Rainshaper](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Soratami]+[Rainshaper]) 1 [Pain Kami](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Pain]+[Kami]) 
-
-##### Instant (2)
-
-1 [Glacial Ray](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Glacial]+[Ray]) 1 [Yamabushi's Flame](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Yamabushi]+[Flame]) 
-
-##### Artifact (3)
-
-1 [Orochi Hatchery](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Orochi]+[Hatchery]) 1 [Sensei's Divining Top](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sensei]+[Divining]+[Top]) 1 [Tatsumasa, the Dragon's Fang](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Tatsumasa,]+[the]+[Dragon]+[Fang]) 
-
-##### Enchantment (2)
-
-1 [Cage of Hands](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Cage]+[of]+[Hands]) 1 [Honden of Infinite Rage](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Honden]+[of]+[Infinite]+[Rage]) 
-
-##### Land (17)
-
-6 [Island](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Island]) 4 [Mountain](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mountain]) 6 [Swamp](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Swamp]) 1 [Cloudcrest Lake](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Cloudcrest]+[Lake]) 
-
-##### Other (4)
-
-1 Otherwordly Journey 1 Hundred Talon Kami 2 Floating Dream Zubera 
-
-40 Cards 
-
-##### White (7)
-
-1 [Cage of Hands](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Cage]+[of]+[Hands]) 1 [Harsh Deceiver](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Harsh]+[Deceiver]) 1 [Innocence Kami](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Innocence]+[Kami]) 1 [Kabuto Moth](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Kabuto]+[Moth]) 1 [Kami of Ancient Law](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Kami]+[of]+[Ancient]+[Law]) 1 [Kitsune Riftwalker](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Kitsune]+[Riftwalker]) 1 [Masako the Humorless](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Masako]+[the]+[Humorless]) 
-
-##### Blue (5)
-
-1 [Callous Deceiver](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Callous]+[Deceiver]) 1 [River Kaijin](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[River]+[Kaijin]) 3 [Soratami Rainshaper](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Soratami]+[Rainshaper]) 
-
-##### Red (4)
-
-1 [Glacial Ray](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Glacial]+[Ray]) 1 [Honden of Infinite Rage](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Honden]+[of]+[Infinite]+[Rage]) 1 [Yamabushi's Flame](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Yamabushi]+[Flame]) 1 [Pain Kami](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Pain]+[Kami]) 
-
-##### Colorless (24)
-
-1 [Orochi Hatchery](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Orochi]+[Hatchery]) 1 [Sensei's Divining Top](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sensei]+[Divining]+[Top]) 1 [Tatsumasa, the Dragon's Fang](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Tatsumasa,]+[the]+[Dragon]+[Fang]) 1 Otherwordly Journey 1 Hundred Talon Kami 2 Floating Dream Zubera 6 [Island](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Island]) 4 [Mountain](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mountain]) 6 [Swamp](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Swamp]) 1 [Cloudcrest Lake](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Cloudcrest]+[Lake]) 
-
-40 Cards 
-
-##### 1 (1)
-
-1 [Sensei's Divining Top](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sensei]+[Divining]+[Top]) 
-
-##### 2 (2)
-
-1 [Glacial Ray](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Glacial]+[Ray]) 1 [Kami of Ancient Law](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Kami]+[of]+[Ancient]+[Law]) 
-
-##### 3 (12)
-
-1 [Cage of Hands](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Cage]+[of]+[Hands]) 1 [Honden of Infinite Rage](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Honden]+[of]+[Infinite]+[Rage]) 1 [Yamabushi's Flame](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Yamabushi]+[Flame]) 1 [Kabuto Moth](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Kabuto]+[Moth]) 1 [Kitsune Riftwalker](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Kitsune]+[Riftwalker]) 1 [Masako the Humorless](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Masako]+[the]+[Humorless]) 1 [Callous Deceiver](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Callous]+[Deceiver]) 1 [River Kaijin](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[River]+[Kaijin]) 3 [Soratami Rainshaper](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Soratami]+[Rainshaper]) 1 [Pain Kami](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Pain]+[Kami]) 
-
-##### 4 (1)
-
-1 [Harsh Deceiver](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Harsh]+[Deceiver]) 
-
-##### 5 (1)
-
-1 [Innocence Kami](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Innocence]+[Kami]) 
-
-##### 6 (1)
-
-1 [Tatsumasa, the Dragon's Fang](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Tatsumasa,]+[the]+[Dragon]+[Fang]) 
-
-18 Cards 
-
-##### Common (32)
-
-1 [Cage of Hands](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Cage]+[of]+[Hands]) 1 Otherwordly Journey 1 [Glacial Ray](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Glacial]+[Ray]) 1 [Yamabushi's Flame](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Yamabushi]+[Flame]) 1 [Harsh Deceiver](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Harsh]+[Deceiver]) 1 Hundred Talon Kami 1 [Kabuto Moth](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Kabuto]+[Moth]) 1 [Kami of Ancient Law](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Kami]+[of]+[Ancient]+[Law]) 1 [Kitsune Riftwalker](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Kitsune]+[Riftwalker]) 1 [Callous Deceiver](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Callous]+[Deceiver]) 2 Floating Dream Zubera 1 [River Kaijin](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[River]+[Kaijin]) 3 [Soratami Rainshaper](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Soratami]+[Rainshaper]) 6 [Island](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Island]) 4 [Mountain](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mountain]) 6 [Swamp](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Swamp]) 
-
-##### Uncommon (4)
-
-1 [Honden of Infinite Rage](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Honden]+[of]+[Infinite]+[Rage]) 1 [Innocence Kami](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Innocence]+[Kami]) 1 [Pain Kami](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Pain]+[Kami]) 1 [Cloudcrest Lake](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Cloudcrest]+[Lake]) 
-
-##### Rare (3)
-
-1 [Orochi Hatchery](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Orochi]+[Hatchery]) 1 [Tatsumasa, the Dragon's Fang](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Tatsumasa,]+[the]+[Dragon]+[Fang]) 1 [Masako the Humorless](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Masako]+[the]+[Humorless]) 
-
-##### Mythic (1)
-
-1 [Sensei's Divining Top](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sensei]+[Divining]+[Top]) 
-
-40 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Orochi+Hatchery) 
-
-[Deal Another Hand](https://web.archive.org/web/20211218111701/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Soratami+Rainshaper)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Soratami+Rainshaper)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Yamabushi%27s+Flame)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Kabuto+Moth)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-
-a:24:{i:0;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Orochi Hatchery";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:21:"Sensei's Divining Top";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:28:"Tatsumasa, the Dragon's Fang";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Cage of Hands";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:5:"Other";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";N;s:22:"field\_card\_image\_front";N;}}i:5;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Glacial Ray";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:23:"Honden of Infinite Rage";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Yamabushi's Flame";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Harsh Deceiver";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:5:"Other";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";N;s:22:"field\_card\_image\_front";N;}}i:10;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Innocence Kami";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Kabuto Moth";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Kami of Ancient Law";s:22:"field\_card\_image\_front";a:0:{}}}i:13;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Kitsune Riftwalker";s:22:"field\_card\_image\_front";a:0:{}}}i:14;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Masako the Humorless";s:22:"field\_card\_image\_front";a:0:{}}}i:15;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Callous Deceiver";s:22:"field\_card\_image\_front";a:0:{}}}i:16;O:8:"stdClass":3:{s:4:"type";s:5:"Other";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";N;s:22:"field\_card\_image\_front";N;}}i:17;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"River Kaijin";s:22:"field\_card\_image\_front";a:0:{}}}i:18;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Soratami Rainshaper";s:22:"field\_card\_image\_front";a:0:{}}}i:19;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Pain Kami";s:22:"field\_card\_image\_front";a:0:{}}}i:20;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"6";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Island";s:22:"field\_card\_image\_front";a:0:{}}}i:21;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Mountain";s:22:"field\_card\_image\_front";a:0:{}}}i:22;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"6";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:5:"Swamp";s:22:"field\_card\_image\_front";a:0:{}}}i:23;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Cloudcrest Lake";s:22:"field\_card\_image\_front";a:0:{}}}} 
+<section class="archive-deck" data-deck id="raphael_levy">
+<h2>Raphael Levy</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (40)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (12)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Harsh]+[Deceiver]">Harsh Deceiver</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Innocence]+[Kami]">Innocence Kami</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Kabuto]+[Moth]">Kabuto Moth</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Kami]+[of]+[Ancient]+[Law]">Kami of Ancient Law</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Kitsune]+[Riftwalker]">Kitsune Riftwalker</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Masako]+[the]+[Humorless]">Masako the Humorless</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Callous]+[Deceiver]">Callous Deceiver</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[River]+[Kaijin]">River Kaijin</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Soratami]+[Rainshaper]">Soratami Rainshaper</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Pain]+[Kami]">Pain Kami</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (2)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Glacial]+[Ray]">Glacial Ray</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Yamabushi]+[Flame]">Yamabushi's Flame</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (3)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Orochi]+[Hatchery]">Orochi Hatchery</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sensei]+[Divining]+[Top]">Sensei's Divining Top</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Tatsumasa,]+[the]+[Dragon]+[Fang]">Tatsumasa, the Dragon's Fang</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (2)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Cage]+[of]+[Hands]">Cage of Hands</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Honden]+[of]+[Infinite]+[Rage]">Honden of Infinite Rage</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (17)</h4>
+<ul>
+<li data-quantity="6"><span class="archive-deck-quantity">6</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Island]">Island</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mountain]">Mountain</a></li>
+<li data-quantity="6"><span class="archive-deck-quantity">6</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Swamp]">Swamp</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Cloudcrest]+[Lake]">Cloudcrest Lake</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Other (4)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Otherwordly+Journey">Otherwordly Journey</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Hundred+Talon+Kami">Hundred Talon Kami</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Floating+Dream+Zubera">Floating Dream Zubera</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
  
 
-#### Quentin Martin
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (11)
-
-1 [Kokusho, the Evening Star](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Kokusho,]+[the]+[Evening]+[Star]) 1 [Brutal Deceiver](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Brutal]+[Deceiver]) 1 [Hearth Kami](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Hearth]+[Kami]) 1 [Kami of Fire's Roar](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Kami]+[of]+[Fire]+[Roar]) 1 [Kumano, Master Yamabushi](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Kumano,]+[Master]+[Yamabushi]) 1 [Ronin Houndmaster](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ronin]+[Houndmaster]) 1 [Humble Budoka](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Humble]+[Budoka]) 1 [Kodama of the North Tree](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Kodama]+[of]+[the]+[North]+[Tree]) 1 [Orochi Leafcaller](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Orochi]+[Leafcaller]) 1 [Sakura-Tribe Elder](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sakura-Tribe]+[Elder]) 1 [Venerable Kumo](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Venerable]+[Kumo]) 
-
-##### Instant (7)
-
-1 [Rend Spirit](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Rend]+[Spirit]) 1 [Glacial Ray](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Glacial]+[Ray]) 2 [Hanabi Blast](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Hanabi]+[Blast]) 2 [Kodama's Might](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Kodama]+[Might]) 1 [Strength of Cedars](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Strength]+[of]+[Cedars]) 
-
-##### Artifact (1)
-
-1 [Orochi Hatchery](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Orochi]+[Hatchery]) 
-
-##### Land (19)
-
-8 [Forest](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Forest]) 8 [Mountain](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mountain]) 3 [Swamp](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Swamp]) 
-
-##### Other (2)
-
-2 Matsu Tribe Decoy 
-
-40 Cards 
-
-##### Black (2)
-
-1 [Rend Spirit](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Rend]+[Spirit]) 1 [Kokusho, the Evening Star](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Kokusho,]+[the]+[Evening]+[Star]) 
-
-##### Red (8)
-
-1 [Glacial Ray](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Glacial]+[Ray]) 2 [Hanabi Blast](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Hanabi]+[Blast]) 1 [Brutal Deceiver](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Brutal]+[Deceiver]) 1 [Hearth Kami](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Hearth]+[Kami]) 1 [Kami of Fire's Roar](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Kami]+[of]+[Fire]+[Roar]) 1 [Kumano, Master Yamabushi](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Kumano,]+[Master]+[Yamabushi]) 1 [Ronin Houndmaster](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ronin]+[Houndmaster]) 
-
-##### Green (8)
-
-2 [Kodama's Might](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Kodama]+[Might]) 1 [Strength of Cedars](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Strength]+[of]+[Cedars]) 1 [Humble Budoka](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Humble]+[Budoka]) 1 [Kodama of the North Tree](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Kodama]+[of]+[the]+[North]+[Tree]) 1 [Orochi Leafcaller](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Orochi]+[Leafcaller]) 1 [Sakura-Tribe Elder](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sakura-Tribe]+[Elder]) 1 [Venerable Kumo](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Venerable]+[Kumo]) 
-
-##### Colorless (22)
-
-1 [Orochi Hatchery](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Orochi]+[Hatchery]) 2 Matsu Tribe Decoy 8 [Forest](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Forest]) 8 [Mountain](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mountain]) 3 [Swamp](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Swamp]) 
-
-40 Cards 
-
-##### 1 (3)
-
-2 [Kodama's Might](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Kodama]+[Might]) 1 [Orochi Leafcaller](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Orochi]+[Leafcaller]) 
-
-##### 2 (4)
-
-1 [Glacial Ray](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Glacial]+[Ray]) 1 [Hearth Kami](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Hearth]+[Kami]) 1 [Humble Budoka](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Humble]+[Budoka]) 1 [Sakura-Tribe Elder](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sakura-Tribe]+[Elder]) 
-
-##### 3 (5)
-
-1 [Rend Spirit](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Rend]+[Spirit]) 2 [Hanabi Blast](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Hanabi]+[Blast]) 1 [Brutal Deceiver](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Brutal]+[Deceiver]) 1 [Ronin Houndmaster](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ronin]+[Houndmaster]) 
-
-##### 4 (1)
-
-1 [Kami of Fire's Roar](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Kami]+[of]+[Fire]+[Roar]) 
-
-##### 5 (4)
-
-1 [Strength of Cedars](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Strength]+[of]+[Cedars]) 1 [Kumano, Master Yamabushi](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Kumano,]+[Master]+[Yamabushi]) 1 [Kodama of the North Tree](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Kodama]+[of]+[the]+[North]+[Tree]) 1 [Venerable Kumo](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Venerable]+[Kumo]) 
-
-##### 6 (1)
-
-1 [Kokusho, the Evening Star](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Kokusho,]+[the]+[Evening]+[Star]) 
-
-18 Cards 
-
-##### Common (33)
-
-1 [Rend Spirit](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Rend]+[Spirit]) 1 [Glacial Ray](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Glacial]+[Ray]) 2 [Kodama's Might](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Kodama]+[Might]) 1 [Brutal Deceiver](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Brutal]+[Deceiver]) 1 [Hearth Kami](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Hearth]+[Kami]) 1 [Kami of Fire's Roar](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Kami]+[of]+[Fire]+[Roar]) 1 [Ronin Houndmaster](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ronin]+[Houndmaster]) 1 [Humble Budoka](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Humble]+[Budoka]) 2 Matsu Tribe Decoy 1 [Orochi Leafcaller](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Orochi]+[Leafcaller]) 1 [Sakura-Tribe Elder](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sakura-Tribe]+[Elder]) 1 [Venerable Kumo](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Venerable]+[Kumo]) 8 [Forest](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Forest]) 8 [Mountain](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mountain]) 3 [Swamp](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Swamp]) 
-
-##### Uncommon (3)
-
-2 [Hanabi Blast](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Hanabi]+[Blast]) 1 [Strength of Cedars](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Strength]+[of]+[Cedars]) 
-
-##### Rare (4)
-
-1 [Orochi Hatchery](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Orochi]+[Hatchery]) 1 [Kokusho, the Evening Star](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Kokusho,]+[the]+[Evening]+[Star]) 1 [Kumano, Master Yamabushi](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Kumano,]+[Master]+[Yamabushi]) 1 [Kodama of the North Tree](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Kodama]+[of]+[the]+[North]+[Tree]) 
-
-40 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Orochi+Hatchery) 
-
-[Deal Another Hand](https://web.archive.org/web/20211218111701/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Sakura-Tribe+Elder)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Orochi+Leafcaller)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Kodama%27s+Might)
-
-a:21:{i:0;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Orochi Hatchery";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Rend Spirit";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Glacial Ray";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Hanabi Blast";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Kodama's Might";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Strength of Cedars";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:25:"Kokusho, the Evening Star";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Brutal Deceiver";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Hearth Kami";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Kami of Fire's Roar";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:24:"Kumano, Master Yamabushi";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Ronin Houndmaster";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Humble Budoka";s:22:"field\_card\_image\_front";a:0:{}}}i:13;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:24:"Kodama of the North Tree";s:22:"field\_card\_image\_front";a:0:{}}}i:14;O:8:"stdClass":3:{s:4:"type";s:5:"Other";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";N;s:22:"field\_card\_image\_front";N;}}i:15;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Orochi Leafcaller";s:22:"field\_card\_image\_front";a:0:{}}}i:16;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Sakura-Tribe Elder";s:22:"field\_card\_image\_front";a:0:{}}}i:17;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Venerable Kumo";s:22:"field\_card\_image\_front";a:0:{}}}i:18;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"8";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Forest";s:22:"field\_card\_image\_front";a:0:{}}}i:19;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"8";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Mountain";s:22:"field\_card\_image\_front";a:0:{}}}i:20;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:5:"Swamp";s:22:"field\_card\_image\_front";a:0:{}}}} 
+<section class="archive-deck" data-deck id="quentin_martin">
+<h2>Quentin Martin</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (40)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (11)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Kokusho,]+[the]+[Evening]+[Star]">Kokusho, the Evening Star</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Brutal]+[Deceiver]">Brutal Deceiver</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Hearth]+[Kami]">Hearth Kami</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Kami]+[of]+[Fire]+[Roar]">Kami of Fire's Roar</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Kumano,]+[Master]+[Yamabushi]">Kumano, Master Yamabushi</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ronin]+[Houndmaster]">Ronin Houndmaster</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Humble]+[Budoka]">Humble Budoka</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Kodama]+[of]+[the]+[North]+[Tree]">Kodama of the North Tree</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Orochi]+[Leafcaller]">Orochi Leafcaller</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sakura-Tribe]+[Elder]">Sakura-Tribe Elder</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Venerable]+[Kumo]">Venerable Kumo</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (7)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Rend]+[Spirit]">Rend Spirit</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Glacial]+[Ray]">Glacial Ray</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Hanabi]+[Blast]">Hanabi Blast</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Kodama]+[Might]">Kodama's Might</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Strength]+[of]+[Cedars]">Strength of Cedars</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (1)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Orochi]+[Hatchery]">Orochi Hatchery</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (19)</h4>
+<ul>
+<li data-quantity="8"><span class="archive-deck-quantity">8</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Forest]">Forest</a></li>
+<li data-quantity="8"><span class="archive-deck-quantity">8</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mountain]">Mountain</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Swamp]">Swamp</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Other (2)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Matsu+Tribe+Decoy">Matsu Tribe Decoy</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
   
 
@@ -1569,89 +1252,49 @@ The talk of the tournament - at least during this second draft - is Quentin Mart
 
 So while the staff fixes a computer glitch that had people matched up against opponents from another pod we'll take a moment to go through Martin's list.
 
-#### Quentin Martin
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Sorcery (3)
-
-3 [Counsel of the Soratami](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Counsel]+[of]+[the]+[Soratami]) 
-
-##### Instant (18)
-
-1 [Candles' Glow](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Candles%27]+[Glow]) 2 [Ethereal Haze](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ethereal]+[Haze]) 2 [Consuming Vortex](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Consuming]+[Vortex]) 3 [Dampen Thought](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dampen]+[Thought]) 1 [Hisoka's Defiance](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Hisoka]+[Defiance]) 2 [Peer Through Depths](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Peer]+[Through]+[Depths]) 2 [Psychic Puppetry](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Psychic]+[Puppetry]) 4 [Reach Through Mists](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Reach]+[Through]+[Mists]) 1 [Sift Through Sands](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sift]+[Through]+[Sands]) 
-
-##### Artifact (1)
-
-1 [Long-Forgotten Gohei](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Long-Forgotten]+[Gohei]) 
-
-##### Land (18)
-
-13 [Island](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Island]) 5 [Plains](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Plains]) 
-
-40 Cards 
-
-##### White (3)
-
-1 [Candles' Glow](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Candles%27]+[Glow]) 2 [Ethereal Haze](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ethereal]+[Haze]) 
-
-##### Blue (18)
-
-2 [Consuming Vortex](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Consuming]+[Vortex]) 3 [Counsel of the Soratami](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Counsel]+[of]+[the]+[Soratami]) 3 [Dampen Thought](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dampen]+[Thought]) 1 [Hisoka's Defiance](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Hisoka]+[Defiance]) 2 [Peer Through Depths](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Peer]+[Through]+[Depths]) 2 [Psychic Puppetry](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Psychic]+[Puppetry]) 4 [Reach Through Mists](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Reach]+[Through]+[Mists]) 1 [Sift Through Sands](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sift]+[Through]+[Sands]) 
-
-##### Colorless (19)
-
-1 [Long-Forgotten Gohei](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Long-Forgotten]+[Gohei]) 13 [Island](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Island]) 5 [Plains](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Plains]) 
-
-40 Cards 
-
-##### 1 (6)
-
-2 [Ethereal Haze](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ethereal]+[Haze]) 4 [Reach Through Mists](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Reach]+[Through]+[Mists]) 
-
-##### 2 (11)
-
-1 [Candles' Glow](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Candles%27]+[Glow]) 2 [Consuming Vortex](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Consuming]+[Vortex]) 3 [Dampen Thought](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dampen]+[Thought]) 1 [Hisoka's Defiance](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Hisoka]+[Defiance]) 2 [Peer Through Depths](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Peer]+[Through]+[Depths]) 2 [Psychic Puppetry](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Psychic]+[Puppetry]) 
-
-##### 3 (5)
-
-1 [Long-Forgotten Gohei](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Long-Forgotten]+[Gohei]) 3 [Counsel of the Soratami](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Counsel]+[of]+[the]+[Soratami]) 1 [Sift Through Sands](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sift]+[Through]+[Sands]) 
-
-22 Cards 
-
-##### Common (38)
-
-2 [Ethereal Haze](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ethereal]+[Haze]) 2 [Consuming Vortex](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Consuming]+[Vortex]) 3 [Counsel of the Soratami](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Counsel]+[of]+[the]+[Soratami]) 3 [Dampen Thought](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dampen]+[Thought]) 1 [Hisoka's Defiance](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Hisoka]+[Defiance]) 2 [Peer Through Depths](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Peer]+[Through]+[Depths]) 2 [Psychic Puppetry](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Psychic]+[Puppetry]) 4 [Reach Through Mists](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Reach]+[Through]+[Mists]) 1 [Sift Through Sands](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sift]+[Through]+[Sands]) 13 [Island](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Island]) 5 [Plains](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Plains]) 
-
-##### Uncommon (1)
-
-1 [Candles' Glow](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Candles%27]+[Glow]) 
-
-##### Rare (1)
-
-1 [Long-Forgotten Gohei](https://web.archive.org/web/20211218111701/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Long-Forgotten]+[Gohei]) 
-
-40 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Long-Forgotten+Gohei) 
-
-[Deal Another Hand](https://web.archive.org/web/20211218111701/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Plains)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Hisoka%27s+Defiance)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Reach+Through+Mists)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Peer+Through+Depths)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Reach+Through+Mists)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Candles%27+Glow)
-
-a:13:{i:0;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Long-Forgotten Gohei";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Candles' Glow";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Ethereal Haze";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Consuming Vortex";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:23:"Counsel of the Soratami";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Dampen Thought";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Hisoka's Defiance";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Peer Through Depths";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Psychic Puppetry";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Reach Through Mists";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Sift Through Sands";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"13";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Island";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"5";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Plains";s:22:"field\_card\_image\_front";a:0:{}}}} 
+<section class="archive-deck" data-deck id="quentin_martin">
+<h2>Quentin Martin</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (40)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Sorcery (3)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Counsel]+[of]+[the]+[Soratami]">Counsel of the Soratami</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (18)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Candles%27]+[Glow]">Candles' Glow</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ethereal]+[Haze]">Ethereal Haze</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Consuming]+[Vortex]">Consuming Vortex</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dampen]+[Thought]">Dampen Thought</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Hisoka]+[Defiance]">Hisoka's Defiance</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Peer]+[Through]+[Depths]">Peer Through Depths</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Psychic]+[Puppetry]">Psychic Puppetry</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Reach]+[Through]+[Mists]">Reach Through Mists</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sift]+[Through]+[Sands]">Sift Through Sands</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (1)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Long-Forgotten]+[Gohei]">Long-Forgotten Gohei</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (18)</h4>
+<ul>
+<li data-quantity="13"><span class="archive-deck-quantity">13</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Island]">Island</a></li>
+<li data-quantity="5"><span class="archive-deck-quantity">5</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Plains]">Plains</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
  
 

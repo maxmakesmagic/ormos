@@ -53,101 +53,55 @@ render_recovery:
 
 そして、石田は対峙することになった "Baby Huey" のデッキをこそ「この決勝で一番の難関」と考えていたのだった . . .
 
-#### Red Green
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (14)
-
-2 [Ember Beast](https://web.archive.org/web/20220517084128/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEmber%5D+%5BBeast%5D) 1 [Halberdier](https://web.archive.org/web/20220517084128/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHalberdier%5D) 1 [Kamahl, Pit Fighter](https://web.archive.org/web/20220517084128/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKamahl,%5D+%5BPit%5D+%5BFighter%5D) 2 [Pardic Firecat](https://web.archive.org/web/20220517084128/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPardic%5D+%5BFirecat%5D) 1 [Savage Firecat](https://web.archive.org/web/20220517084128/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSavage%5D+%5BFirecat%5D) 1 [Spark Mage](https://web.archive.org/web/20220517084128/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpark%5D+%5BMage%5D) 1 [Cartographer](https://web.archive.org/web/20220517084128/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCartographer%5D) 1 [Druid Lyrist](https://web.archive.org/web/20220517084128/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDruid%5D+%5BLyrist%5D) 1 [Krosan Archer](https://web.archive.org/web/20220517084128/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKrosan%5D+%5BArcher%5D) 1 [Nantuko Elder](https://web.archive.org/web/20220517084128/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNantuko%5D+%5BElder%5D) 1 [Springing Tiger](https://web.archive.org/web/20220517084128/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpringing%5D+%5BTiger%5D) 1 [Wild Mongrel](https://web.archive.org/web/20220517084128/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWild%5D+%5BMongrel%5D) 
-
-##### Sorcery (3)
-
-3 [Firebolt](https://web.archive.org/web/20220517084128/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFirebolt%5D) 
-
-##### Instant (4)
-
-1 [Demoralize](https://web.archive.org/web/20220517084128/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDemoralize%5D) 1 [Flame Burst](https://web.archive.org/web/20220517084128/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlame%5D+%5BBurst%5D) 1 [Rites of Initiation](https://web.archive.org/web/20220517084128/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRites%5D+%5Bof%5D+%5BInitiation%5D) 1 [Muscle Burst](https://web.archive.org/web/20220517084128/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMuscle%5D+%5BBurst%5D) 
-
-##### Other (2)
-
-1 Elephant Unbush 1 Seton\`s Desire 
-
-23 Cards 
-
-##### Red (14)
-
-2 [Ember Beast](https://web.archive.org/web/20220517084128/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEmber%5D+%5BBeast%5D) 1 [Halberdier](https://web.archive.org/web/20220517084128/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHalberdier%5D) 1 [Kamahl, Pit Fighter](https://web.archive.org/web/20220517084128/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKamahl,%5D+%5BPit%5D+%5BFighter%5D) 2 [Pardic Firecat](https://web.archive.org/web/20220517084128/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPardic%5D+%5BFirecat%5D) 1 [Savage Firecat](https://web.archive.org/web/20220517084128/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSavage%5D+%5BFirecat%5D) 1 [Spark Mage](https://web.archive.org/web/20220517084128/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpark%5D+%5BMage%5D) 1 [Demoralize](https://web.archive.org/web/20220517084128/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDemoralize%5D) 3 [Firebolt](https://web.archive.org/web/20220517084128/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFirebolt%5D) 1 [Flame Burst](https://web.archive.org/web/20220517084128/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlame%5D+%5BBurst%5D) 1 [Rites of Initiation](https://web.archive.org/web/20220517084128/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRites%5D+%5Bof%5D+%5BInitiation%5D) 
-
-##### Green (7)
-
-1 [Cartographer](https://web.archive.org/web/20220517084128/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCartographer%5D) 1 [Druid Lyrist](https://web.archive.org/web/20220517084128/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDruid%5D+%5BLyrist%5D) 1 [Krosan Archer](https://web.archive.org/web/20220517084128/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKrosan%5D+%5BArcher%5D) 1 [Nantuko Elder](https://web.archive.org/web/20220517084128/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNantuko%5D+%5BElder%5D) 1 [Springing Tiger](https://web.archive.org/web/20220517084128/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpringing%5D+%5BTiger%5D) 1 [Wild Mongrel](https://web.archive.org/web/20220517084128/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWild%5D+%5BMongrel%5D) 1 [Muscle Burst](https://web.archive.org/web/20220517084128/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMuscle%5D+%5BBurst%5D) 
-
-##### Colorless (2)
-
-1 Elephant Unbush 1 Seton\`s Desire 
-
-23 Cards 
-
-##### 1 (6)
-
-1 [Spark Mage](https://web.archive.org/web/20220517084128/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpark%5D+%5BMage%5D) 1 [Druid Lyrist](https://web.archive.org/web/20220517084128/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDruid%5D+%5BLyrist%5D) 3 [Firebolt](https://web.archive.org/web/20220517084128/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFirebolt%5D) 1 [Rites of Initiation](https://web.archive.org/web/20220517084128/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRites%5D+%5Bof%5D+%5BInitiation%5D) 
-
-##### 2 (3)
-
-1 [Wild Mongrel](https://web.archive.org/web/20220517084128/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWild%5D+%5BMongrel%5D) 1 [Flame Burst](https://web.archive.org/web/20220517084128/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlame%5D+%5BBurst%5D) 1 [Muscle Burst](https://web.archive.org/web/20220517084128/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMuscle%5D+%5BBurst%5D) 
-
-##### 3 (5)
-
-2 [Ember Beast](https://web.archive.org/web/20220517084128/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEmber%5D+%5BBeast%5D) 1 [Cartographer](https://web.archive.org/web/20220517084128/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCartographer%5D) 1 [Nantuko Elder](https://web.archive.org/web/20220517084128/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNantuko%5D+%5BElder%5D) 1 [Demoralize](https://web.archive.org/web/20220517084128/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDemoralize%5D) 
-
-##### 4 (5)
-
-1 [Halberdier](https://web.archive.org/web/20220517084128/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHalberdier%5D) 2 [Pardic Firecat](https://web.archive.org/web/20220517084128/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPardic%5D+%5BFirecat%5D) 1 [Krosan Archer](https://web.archive.org/web/20220517084128/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKrosan%5D+%5BArcher%5D) 1 [Springing Tiger](https://web.archive.org/web/20220517084128/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpringing%5D+%5BTiger%5D) 
-
-##### 5 (1)
-
-1 [Savage Firecat](https://web.archive.org/web/20220517084128/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSavage%5D+%5BFirecat%5D) 
-
-##### 6 (1)
-
-1 [Kamahl, Pit Fighter](https://web.archive.org/web/20220517084128/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKamahl,%5D+%5BPit%5D+%5BFighter%5D) 
-
-21 Cards 
-
-##### Common (15)
-
-2 [Ember Beast](https://web.archive.org/web/20220517084128/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEmber%5D+%5BBeast%5D) 1 [Halberdier](https://web.archive.org/web/20220517084128/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHalberdier%5D) 2 [Pardic Firecat](https://web.archive.org/web/20220517084128/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPardic%5D+%5BFirecat%5D) 1 [Cartographer](https://web.archive.org/web/20220517084128/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCartographer%5D) 1 [Druid Lyrist](https://web.archive.org/web/20220517084128/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDruid%5D+%5BLyrist%5D) 1 [Krosan Archer](https://web.archive.org/web/20220517084128/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKrosan%5D+%5BArcher%5D) 1 [Springing Tiger](https://web.archive.org/web/20220517084128/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpringing%5D+%5BTiger%5D) 1 [Wild Mongrel](https://web.archive.org/web/20220517084128/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWild%5D+%5BMongrel%5D) 1 [Demoralize](https://web.archive.org/web/20220517084128/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDemoralize%5D) 1 [Flame Burst](https://web.archive.org/web/20220517084128/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlame%5D+%5BBurst%5D) 1 Elephant Unbush 1 [Muscle Burst](https://web.archive.org/web/20220517084128/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMuscle%5D+%5BBurst%5D) 1 Seton\`s Desire 
-
-##### Uncommon (6)
-
-1 [Spark Mage](https://web.archive.org/web/20220517084128/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpark%5D+%5BMage%5D) 1 [Nantuko Elder](https://web.archive.org/web/20220517084128/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNantuko%5D+%5BElder%5D) 3 [Firebolt](https://web.archive.org/web/20220517084128/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFirebolt%5D) 1 [Rites of Initiation](https://web.archive.org/web/20220517084128/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRites%5D+%5Bof%5D+%5BInitiation%5D) 
-
-##### Rare (2)
-
-1 [Kamahl, Pit Fighter](https://web.archive.org/web/20220517084128/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKamahl,%5D+%5BPit%5D+%5BFighter%5D) 1 [Savage Firecat](https://web.archive.org/web/20220517084128/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSavage%5D+%5BFirecat%5D) 
-
-23 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Ember+Beast)
-
-[Deal Another Hand](https://web.archive.org/web/20220517084128/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Firebolt)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Demoralize)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Wild+Mongrel)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Springing+Tiger)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Rites+of+Initiation)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Pardic+Firecat)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Pardic+Firecat)
-
-a:19:{i:0;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Ember Beast";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";}i:1;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Halberdier";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:2;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Kamahl, Pit Fighter";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:3;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Pardic Firecat";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";}i:4;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Savage Firecat";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:5;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Spark Mage";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:6;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Cartographer";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:7;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Druid Lyrist";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:8;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Krosan Archer";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:9;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Nantuko Elder";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:10;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Springing Tiger";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:11;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Wild Mongrel";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:12;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Demoralize";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";}i:13;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Firebolt";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"3";}i:14;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Flame Burst";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";}i:15;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Rites of Initiation";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";}i:16;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":0:{}s:4:"type";s:5:"Other";s:10:"deck\_count";s:1:"1";}i:17;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Muscle Burst";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";}i:18;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":0:{}s:4:"type";s:5:"Other";s:10:"deck\_count";s:1:"1";}} 
+<section class="archive-deck" data-deck id="red_green">
+<h2>Red Green</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (23)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (14)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEmber%5D+%5BBeast%5D">Ember Beast</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHalberdier%5D">Halberdier</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKamahl,%5D+%5BPit%5D+%5BFighter%5D">Kamahl, Pit Fighter</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPardic%5D+%5BFirecat%5D">Pardic Firecat</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSavage%5D+%5BFirecat%5D">Savage Firecat</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpark%5D+%5BMage%5D">Spark Mage</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCartographer%5D">Cartographer</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDruid%5D+%5BLyrist%5D">Druid Lyrist</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKrosan%5D+%5BArcher%5D">Krosan Archer</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNantuko%5D+%5BElder%5D">Nantuko Elder</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpringing%5D+%5BTiger%5D">Springing Tiger</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWild%5D+%5BMongrel%5D">Wild Mongrel</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (3)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFirebolt%5D">Firebolt</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (4)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDemoralize%5D">Demoralize</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlame%5D+%5BBurst%5D">Flame Burst</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRites%5D+%5Bof%5D+%5BInitiation%5D">Rites of Initiation</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMuscle%5D+%5BBurst%5D">Muscle Burst</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Other (2)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Elephant+Unbush">Elephant Unbush</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Seton%60s+Desire">Seton`s Desire</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 ### Game 1
 

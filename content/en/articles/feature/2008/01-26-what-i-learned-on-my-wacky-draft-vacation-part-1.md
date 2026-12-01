@@ -112,113 +112,67 @@ In this two-part article, I'll show you four Wacky Drafts I played and what each
 
 Mark Gottlieb is famous for running crowd-pleasing Reject Rare Drafts here at Wizards, and he's [written about it](https://web.archive.org/web/20080126000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/daily/mg72) [several](https://web.archive.org/web/20080126000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/daily/mg115) [times](https://web.archive.org/web/20080126000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/daily/mg167). The gist of it is that every participant donates forty-five "reject rares," self-defined as whatever rares each person decides to give away from his or her personal collection. Then Gottlieb scrambles them all into fifteen-rare packs, and he invites everyone who donated cards to draft them in 8-person pods. This usually means that the drafts are packed with crazy build-around-me Johnny rares that don't do anything by themselves...like [Temporal Distortion](https://web.archive.org/web/20080126000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Temporal+Distortion), [Night Dealings](https://web.archive.org/web/20080126000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Night+Dealings), [Giant Fan](https://web.archive.org/web/20080126000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Giant+Fan), and [Telekinetic Bonds](https://web.archive.org/web/20080126000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Telekinetic+Bonds)...and then you have to draft some insane concoction that makes them work together! The drafts also include terrible rare creatures like the 2GG 1/2 [Thelonite Monk](https://web.archive.org/web/20080126000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thelonite+Monk). And some people put in beefy but expensive guys like [Amugaba](https://web.archive.org/web/20080126000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Amugaba) and [Thriss, Nantuko Primus](https://web.archive.org/web/20080126000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thriss%2C+Nantuko+Primus). There's hardly a [Giant Growth](https://web.archive.org/web/20080126000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Giant+Growth) effect, a [Terror](https://web.archive.org/web/20080126000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Terror) effect, or a [Disenchant](https://web.archive.org/web/20080126000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Disenchant) effect to be found in the entire draft, since we rarely make those at rare. Finding a [Grey Ogre](https://web.archive.org/web/20080126000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grey+Ogre) to just attack with is nearly impossible—the best [Grey Ogre](https://web.archive.org/web/20080126000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grey+Ogre+) substitute you're likely to see is some rare crazy morph like [Dermoplasm](https://web.archive.org/web/20080126000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dermoplasm) or [Primal Whisperer](https://web.archive.org/web/20080126000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Primal+Whisperer), and when you see a creature that attacks and costs less than seven mana, you better snap it up! Suffice it to say all the normal principles of drafting are out the window, and the decks are always terrible...and yet awesomely terrible. It's a total riot. Here's what I drafted this year:
 
-#### Devin Low's Reject Rare Draft
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (15)
-
-1 [Beacon of Destiny](https://web.archive.org/web/20080126000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBeacon%5D+%5Bof%5D+%5BDestiny%5D) 1 [Icatian Skirmishers](https://web.archive.org/web/20080126000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIcatian%5D+%5BSkirmishers%5D) 1 [Ixidron](https://web.archive.org/web/20080126000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIxidron%5D) 1 [Kami of the Crescent Moon](https://web.archive.org/web/20080126000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKami%5D+%5Bof%5D+%5Bthe%5D+%5BCrescent%5D+%5BMoon%5D) 1 [Loxodon Gatekeeper](https://web.archive.org/web/20080126000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLoxodon%5D+%5BGatekeeper%5D) 1 [Nomad Mythmaker](https://web.archive.org/web/20080126000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNomad%5D+%5BMythmaker%5D) 1 [Ovinomancer](https://web.archive.org/web/20080126000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOvinomancer%5D) 1 [Patron of the Moon](https://web.archive.org/web/20080126000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPatron%5D+%5Bof%5D+%5Bthe%5D+%5BMoon%5D) 1 [Quicksilver Elemental](https://web.archive.org/web/20080126000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BQuicksilver%5D+%5BElemental%5D) 2 [Shrouded Serpent](https://web.archive.org/web/20080126000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShrouded%5D+%5BSerpent%5D) 1 [Sindbad](https://web.archive.org/web/20080126000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSindbad%5D) 1 [Sliptide Serpent](https://web.archive.org/web/20080126000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSliptide%5D+%5BSerpent%5D) 1 [Soul Sculptor](https://web.archive.org/web/20080126000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoul%5D+%5BSculptor%5D) 1 [True Believer](https://web.archive.org/web/20080126000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTrue%5D+%5BBeliever%5D) 
-
-##### Sorcery (1)
-
-1 [Blatant Thievery](https://web.archive.org/web/20080126000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlatant%5D+%5BThievery%5D) 
-
-##### Instant (1)
-
-1 [Sivvi's Valor](https://web.archive.org/web/20080126000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSivvi%5D+%5BValor%5D) 
-
-##### Artifact (2)
-
-1 [Emmessi Tome](https://web.archive.org/web/20080126000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEmmessi%5D+%5BTome%5D) 1 [Helm of Possession](https://web.archive.org/web/20080126000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHelm%5D+%5Bof%5D+%5BPossession%5D) 
-
-##### Enchantment (2)
-
-1 [Humility](https://web.archive.org/web/20080126000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHumility%5D) 1 [Rune of Protection: Lands](https://web.archive.org/web/20080126000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRune%5D+%5Bof%5D+%5BProtection:%5D+%5BLands%5D) 
-
-##### Other (19)
-
-19 Assorted Lands 
-
-40 Cards 
-
-##### White (9)
-
-1 [Beacon of Destiny](https://web.archive.org/web/20080126000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBeacon%5D+%5Bof%5D+%5BDestiny%5D) 1 [Icatian Skirmishers](https://web.archive.org/web/20080126000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIcatian%5D+%5BSkirmishers%5D) 1 [Loxodon Gatekeeper](https://web.archive.org/web/20080126000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLoxodon%5D+%5BGatekeeper%5D) 1 [Nomad Mythmaker](https://web.archive.org/web/20080126000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNomad%5D+%5BMythmaker%5D) 1 [Soul Sculptor](https://web.archive.org/web/20080126000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoul%5D+%5BSculptor%5D) 1 [True Believer](https://web.archive.org/web/20080126000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTrue%5D+%5BBeliever%5D) 1 [Humility](https://web.archive.org/web/20080126000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHumility%5D) 1 [Rune of Protection: Lands](https://web.archive.org/web/20080126000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRune%5D+%5Bof%5D+%5BProtection:%5D+%5BLands%5D) 1 [Sivvi's Valor](https://web.archive.org/web/20080126000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSivvi%5D+%5BValor%5D) 
-
-##### Blue (10)
-
-1 [Ixidron](https://web.archive.org/web/20080126000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIxidron%5D) 1 [Kami of the Crescent Moon](https://web.archive.org/web/20080126000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKami%5D+%5Bof%5D+%5Bthe%5D+%5BCrescent%5D+%5BMoon%5D) 1 [Ovinomancer](https://web.archive.org/web/20080126000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOvinomancer%5D) 1 [Patron of the Moon](https://web.archive.org/web/20080126000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPatron%5D+%5Bof%5D+%5Bthe%5D+%5BMoon%5D) 1 [Quicksilver Elemental](https://web.archive.org/web/20080126000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BQuicksilver%5D+%5BElemental%5D) 2 [Shrouded Serpent](https://web.archive.org/web/20080126000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShrouded%5D+%5BSerpent%5D) 1 [Sindbad](https://web.archive.org/web/20080126000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSindbad%5D) 1 [Sliptide Serpent](https://web.archive.org/web/20080126000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSliptide%5D+%5BSerpent%5D) 1 [Blatant Thievery](https://web.archive.org/web/20080126000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlatant%5D+%5BThievery%5D) 
-
-##### Colorless (21)
-
-19 Assorted Lands 1 [Emmessi Tome](https://web.archive.org/web/20080126000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEmmessi%5D+%5BTome%5D) 1 [Helm of Possession](https://web.archive.org/web/20080126000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHelm%5D+%5Bof%5D+%5BPossession%5D) 
-
-40 Cards 
-
-##### 2 (5)
-
-1 [Beacon of Destiny](https://web.archive.org/web/20080126000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBeacon%5D+%5Bof%5D+%5BDestiny%5D) 1 [Kami of the Crescent Moon](https://web.archive.org/web/20080126000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKami%5D+%5Bof%5D+%5Bthe%5D+%5BCrescent%5D+%5BMoon%5D) 1 [Sindbad](https://web.archive.org/web/20080126000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSindbad%5D) 1 [True Believer](https://web.archive.org/web/20080126000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTrue%5D+%5BBeliever%5D) 1 [Rune of Protection: Lands](https://web.archive.org/web/20080126000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRune%5D+%5Bof%5D+%5BProtection:%5D+%5BLands%5D) 
-
-##### 3 (4)
-
-1 [Nomad Mythmaker](https://web.archive.org/web/20080126000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNomad%5D+%5BMythmaker%5D) 1 [Ovinomancer](https://web.archive.org/web/20080126000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOvinomancer%5D) 1 [Soul Sculptor](https://web.archive.org/web/20080126000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoul%5D+%5BSculptor%5D) 1 [Sivvi's Valor](https://web.archive.org/web/20080126000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSivvi%5D+%5BValor%5D) 
-
-##### 4 (5)
-
-1 [Icatian Skirmishers](https://web.archive.org/web/20080126000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIcatian%5D+%5BSkirmishers%5D) 1 [Loxodon Gatekeeper](https://web.archive.org/web/20080126000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLoxodon%5D+%5BGatekeeper%5D) 1 [Emmessi Tome](https://web.archive.org/web/20080126000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEmmessi%5D+%5BTome%5D) 1 [Helm of Possession](https://web.archive.org/web/20080126000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHelm%5D+%5Bof%5D+%5BPossession%5D) 1 [Humility](https://web.archive.org/web/20080126000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHumility%5D) 
-
-##### 5 (2)
-
-1 [Ixidron](https://web.archive.org/web/20080126000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIxidron%5D) 1 [Quicksilver Elemental](https://web.archive.org/web/20080126000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BQuicksilver%5D+%5BElemental%5D) 
-
-##### 6 (1)
-
-1 [Sliptide Serpent](https://web.archive.org/web/20080126000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSliptide%5D+%5BSerpent%5D) 
-
-##### 7 (4)
-
-1 [Patron of the Moon](https://web.archive.org/web/20080126000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPatron%5D+%5Bof%5D+%5Bthe%5D+%5BMoon%5D) 2 [Shrouded Serpent](https://web.archive.org/web/20080126000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShrouded%5D+%5BSerpent%5D) 1 [Blatant Thievery](https://web.archive.org/web/20080126000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlatant%5D+%5BThievery%5D) 
-
-21 Cards 
-
-##### Common (21)
-
-19 Assorted Lands 1 [Ovinomancer](https://web.archive.org/web/20080126000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOvinomancer%5D) 1 [Sindbad](https://web.archive.org/web/20080126000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSindbad%5D) 
-
-##### Uncommon (1)
-
-1 [Emmessi Tome](https://web.archive.org/web/20080126000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEmmessi%5D+%5BTome%5D) 
-
-##### Rare (17)
-
-1 [Beacon of Destiny](https://web.archive.org/web/20080126000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBeacon%5D+%5Bof%5D+%5BDestiny%5D) 1 [Icatian Skirmishers](https://web.archive.org/web/20080126000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIcatian%5D+%5BSkirmishers%5D) 1 [Ixidron](https://web.archive.org/web/20080126000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIxidron%5D) 1 [Kami of the Crescent Moon](https://web.archive.org/web/20080126000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKami%5D+%5Bof%5D+%5Bthe%5D+%5BCrescent%5D+%5BMoon%5D) 1 [Loxodon Gatekeeper](https://web.archive.org/web/20080126000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLoxodon%5D+%5BGatekeeper%5D) 1 [Nomad Mythmaker](https://web.archive.org/web/20080126000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNomad%5D+%5BMythmaker%5D) 1 [Patron of the Moon](https://web.archive.org/web/20080126000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPatron%5D+%5Bof%5D+%5Bthe%5D+%5BMoon%5D) 1 [Quicksilver Elemental](https://web.archive.org/web/20080126000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BQuicksilver%5D+%5BElemental%5D) 2 [Shrouded Serpent](https://web.archive.org/web/20080126000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShrouded%5D+%5BSerpent%5D) 1 [Sliptide Serpent](https://web.archive.org/web/20080126000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSliptide%5D+%5BSerpent%5D) 1 [Soul Sculptor](https://web.archive.org/web/20080126000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoul%5D+%5BSculptor%5D) 1 [True Believer](https://web.archive.org/web/20080126000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTrue%5D+%5BBeliever%5D) 1 [Blatant Thievery](https://web.archive.org/web/20080126000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlatant%5D+%5BThievery%5D) 1 [Helm of Possession](https://web.archive.org/web/20080126000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHelm%5D+%5Bof%5D+%5BPossession%5D) 1 [Rune of Protection: Lands](https://web.archive.org/web/20080126000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRune%5D+%5Bof%5D+%5BProtection:%5D+%5BLands%5D) 1 [Sivvi's Valor](https://web.archive.org/web/20080126000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSivvi%5D+%5BValor%5D) 
-
-##### Mythic (1)
-
-1 [Humility](https://web.archive.org/web/20080126000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHumility%5D) 
-
-40 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Assorted+Lands)
-
-[Deal Another Hand](https://web.archive.org/web/20080126000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Rune+of+Protection%3A+Lands)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Kami+of+the+Crescent+Moon)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Emmessi+Tome)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Beacon+of+Destiny)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Sindbad)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Shrouded+Serpent)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Quicksilver+Elemental)
-
-a:21:{i:0;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":0:{}s:4:"type";s:5:"Other";s:10:"deck\_count";s:2:"19";}i:1;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Beacon of Destiny";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:2;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Icatian Skirmishers";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:3;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:7:"Ixidron";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:4;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:25:"Kami of the Crescent Moon";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:5;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Loxodon Gatekeeper";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:6;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Nomad Mythmaker";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:7;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Ovinomancer";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:8;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Patron of the Moon";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:9;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:21:"Quicksilver Elemental";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:10;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Shrouded Serpent";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";}i:11;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:7:"Sindbad";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:12;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Sliptide Serpent";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:13;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Soul Sculptor";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:14;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"True Believer";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:15;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Blatant Thievery";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";}i:16;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Emmessi Tome";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"1";}i:17;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Helm of Possession";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"1";}i:18;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Humility";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"1";}i:19;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:25:"Rune of Protection: Lands";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"1";}i:20;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Sivvi's Valor";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";}} 
+<section class="archive-deck" data-deck id="devin_lows_reject_rare_draft">
+<h2>Devin Low's Reject Rare Draft</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (40)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (15)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBeacon%5D+%5Bof%5D+%5BDestiny%5D">Beacon of Destiny</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIcatian%5D+%5BSkirmishers%5D">Icatian Skirmishers</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIxidron%5D">Ixidron</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKami%5D+%5Bof%5D+%5Bthe%5D+%5BCrescent%5D+%5BMoon%5D">Kami of the Crescent Moon</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLoxodon%5D+%5BGatekeeper%5D">Loxodon Gatekeeper</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNomad%5D+%5BMythmaker%5D">Nomad Mythmaker</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOvinomancer%5D">Ovinomancer</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPatron%5D+%5Bof%5D+%5Bthe%5D+%5BMoon%5D">Patron of the Moon</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BQuicksilver%5D+%5BElemental%5D">Quicksilver Elemental</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShrouded%5D+%5BSerpent%5D">Shrouded Serpent</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSindbad%5D">Sindbad</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSliptide%5D+%5BSerpent%5D">Sliptide Serpent</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoul%5D+%5BSculptor%5D">Soul Sculptor</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTrue%5D+%5BBeliever%5D">True Believer</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (1)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlatant%5D+%5BThievery%5D">Blatant Thievery</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (1)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSivvi%5D+%5BValor%5D">Sivvi's Valor</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (2)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEmmessi%5D+%5BTome%5D">Emmessi Tome</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHelm%5D+%5Bof%5D+%5BPossession%5D">Helm of Possession</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (2)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHumility%5D">Humility</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRune%5D+%5Bof%5D+%5BProtection:%5D+%5BLands%5D">Rune of Protection: Lands</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Other (19)</h4>
+<ul>
+<li data-quantity="19"><span class="archive-deck-quantity">19</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Assorted+Lands">Assorted Lands</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 And here are some of the cards I *didn't* draft and play:
 

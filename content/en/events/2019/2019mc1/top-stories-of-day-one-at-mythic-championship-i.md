@@ -114,105 +114,63 @@ Let's start with Draft. You can find the full breakdown of 3-0 decks [here](/en/
 > 
 > — Magic Esports (@MagicEsports) [February 22, 2019](https://twitter.com/MagicEsports/status/1099022142899920896?ref_src=twsrc%5Etfw)
 
-#### William Jensen's Azorius
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (6)
-
-1 [Pteramander](https://web.archive.org/web/20190223000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPteramander%5D) 2 [Concordia Pegasus](https://web.archive.org/web/20190223000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BConcordia%5D+%5BPegasus%5D) 2 [Senate Courier](https://web.archive.org/web/20190223000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSenate%5D+%5BCourier%5D) 1 [Wall of Lost Thoughts](https://web.archive.org/web/20190223000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWall%5D+%5Bof%5D+%5BLost%5D+%5BThoughts%5D) 
-
-##### Sorcery (3)
-
-1 [Mass Manipulation](https://web.archive.org/web/20190223000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMass%5D+%5BManipulation%5D) 2 [Clear the Mind](https://web.archive.org/web/20190223000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BClear%5D+%5Bthe%5D+%5BMind%5D) 
-
-##### Instant (8)
-
-1 [Summary Judgment](https://web.archive.org/web/20190223000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSummary%5D+%5BJudgment%5D) 2 [Arrester's Admonition](https://web.archive.org/web/20190223000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArrester%5D+%5BAdmonition%5D) 2 [Thought Collapse](https://web.archive.org/web/20190223000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThought%5D+%5BCollapse%5D) 3 [Sphinx's Insight](https://web.archive.org/web/20190223000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSphinx%5D+%5BInsight%5D) 
-
-##### Artifact (1)
-
-1 [Azorius Locket](https://web.archive.org/web/20190223000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAzorius%5D+%5BLocket%5D) 
-
-##### Enchantment (5)
-
-2 [Sky Tether](https://web.archive.org/web/20190223000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSky%5D+%5BTether%5D) 2 [Slimebind](https://web.archive.org/web/20190223000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSlimebind%5D) 1 [Dovin's Acuity](https://web.archive.org/web/20190223000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDovin%5D+%5BAcuity%5D) 
-
-##### Land (17)
-
-9 [Island](https://web.archive.org/web/20190223000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 7 [Plains](https://web.archive.org/web/20190223000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 1 [Azorius Guildgate](https://web.archive.org/web/20190223000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAzorius%5D+%5BGuildgate%5D) 
-
-40 Cards 
-
-##### White (5)
-
-2 [Concordia Pegasus](https://web.archive.org/web/20190223000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BConcordia%5D+%5BPegasus%5D) 2 [Sky Tether](https://web.archive.org/web/20190223000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSky%5D+%5BTether%5D) 1 [Summary Judgment](https://web.archive.org/web/20190223000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSummary%5D+%5BJudgment%5D) 
-
-##### Blue (13)
-
-1 [Mass Manipulation](https://web.archive.org/web/20190223000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMass%5D+%5BManipulation%5D) 1 [Pteramander](https://web.archive.org/web/20190223000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPteramander%5D) 2 [Arrester's Admonition](https://web.archive.org/web/20190223000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArrester%5D+%5BAdmonition%5D) 2 [Clear the Mind](https://web.archive.org/web/20190223000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BClear%5D+%5Bthe%5D+%5BMind%5D) 2 [Senate Courier](https://web.archive.org/web/20190223000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSenate%5D+%5BCourier%5D) 2 [Slimebind](https://web.archive.org/web/20190223000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSlimebind%5D) 2 [Thought Collapse](https://web.archive.org/web/20190223000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThought%5D+%5BCollapse%5D) 1 [Wall of Lost Thoughts](https://web.archive.org/web/20190223000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWall%5D+%5Bof%5D+%5BLost%5D+%5BThoughts%5D) 
-
-##### Multi colored (4)
-
-1 [Dovin's Acuity](https://web.archive.org/web/20190223000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDovin%5D+%5BAcuity%5D) 3 [Sphinx's Insight](https://web.archive.org/web/20190223000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSphinx%5D+%5BInsight%5D) 
-
-##### Colorless (18)
-
-9 [Island](https://web.archive.org/web/20190223000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 7 [Plains](https://web.archive.org/web/20190223000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 1 [Azorius Guildgate](https://web.archive.org/web/20190223000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAzorius%5D+%5BGuildgate%5D) 1 [Azorius Locket](https://web.archive.org/web/20190223000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAzorius%5D+%5BLocket%5D) 
-
-40 Cards 
-
-##### 1 (3)
-
-1 [Pteramander](https://web.archive.org/web/20190223000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPteramander%5D) 2 [Sky Tether](https://web.archive.org/web/20190223000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSky%5D+%5BTether%5D) 
-
-##### 2 (6)
-
-2 [Concordia Pegasus](https://web.archive.org/web/20190223000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BConcordia%5D+%5BPegasus%5D) 1 [Summary Judgment](https://web.archive.org/web/20190223000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSummary%5D+%5BJudgment%5D) 2 [Slimebind](https://web.archive.org/web/20190223000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSlimebind%5D) 1 [Wall of Lost Thoughts](https://web.archive.org/web/20190223000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWall%5D+%5Bof%5D+%5BLost%5D+%5BThoughts%5D) 
-
-##### 3 (10)
-
-1 [Azorius Locket](https://web.archive.org/web/20190223000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAzorius%5D+%5BLocket%5D) 2 [Arrester's Admonition](https://web.archive.org/web/20190223000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArrester%5D+%5BAdmonition%5D) 2 [Clear the Mind](https://web.archive.org/web/20190223000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BClear%5D+%5Bthe%5D+%5BMind%5D) 2 [Senate Courier](https://web.archive.org/web/20190223000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSenate%5D+%5BCourier%5D) 2 [Thought Collapse](https://web.archive.org/web/20190223000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThought%5D+%5BCollapse%5D) 1 [Dovin's Acuity](https://web.archive.org/web/20190223000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDovin%5D+%5BAcuity%5D) 
-
-##### 4 (4)
-
-1 [Mass Manipulation](https://web.archive.org/web/20190223000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMass%5D+%5BManipulation%5D) 3 [Sphinx's Insight](https://web.archive.org/web/20190223000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSphinx%5D+%5BInsight%5D) 
-
-23 Cards 
-
-##### Common (34)
-
-9 [Island](https://web.archive.org/web/20190223000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 7 [Plains](https://web.archive.org/web/20190223000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 1 [Azorius Guildgate](https://web.archive.org/web/20190223000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAzorius%5D+%5BGuildgate%5D) 1 [Azorius Locket](https://web.archive.org/web/20190223000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAzorius%5D+%5BLocket%5D) 2 [Concordia Pegasus](https://web.archive.org/web/20190223000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BConcordia%5D+%5BPegasus%5D) 1 [Summary Judgment](https://web.archive.org/web/20190223000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSummary%5D+%5BJudgment%5D) 2 [Arrester's Admonition](https://web.archive.org/web/20190223000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArrester%5D+%5BAdmonition%5D) 2 [Clear the Mind](https://web.archive.org/web/20190223000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BClear%5D+%5Bthe%5D+%5BMind%5D) 2 [Senate Courier](https://web.archive.org/web/20190223000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSenate%5D+%5BCourier%5D) 2 [Slimebind](https://web.archive.org/web/20190223000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSlimebind%5D) 2 [Thought Collapse](https://web.archive.org/web/20190223000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThought%5D+%5BCollapse%5D) 3 [Sphinx's Insight](https://web.archive.org/web/20190223000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSphinx%5D+%5BInsight%5D) 
-
-##### Uncommon (5)
-
-1 [Pteramander](https://web.archive.org/web/20190223000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPteramander%5D) 2 [Sky Tether](https://web.archive.org/web/20190223000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSky%5D+%5BTether%5D) 1 [Wall of Lost Thoughts](https://web.archive.org/web/20190223000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWall%5D+%5Bof%5D+%5BLost%5D+%5BThoughts%5D) 1 [Dovin's Acuity](https://web.archive.org/web/20190223000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDovin%5D+%5BAcuity%5D) 
-
-##### Rare (1)
-
-1 [Mass Manipulation](https://web.archive.org/web/20190223000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMass%5D+%5BManipulation%5D) 
-
-40 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mass+Manipulation)
-
-[Deal Another Hand](https://web.archive.org/web/20190223000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Thought+Collapse)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Arrester%27s+Admonition)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Plains)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Senate+Courier)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Wall+of+Lost+Thoughts)
-
-a:17:{i:0;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Mass Manipulation";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Pteramander";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"9";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Island";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"7";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Plains";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Azorius Guildgate";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Azorius Locket";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Concordia Pegasus";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Sky Tether";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Summary Judgment";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:21:"Arrester's Admonition";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Clear the Mind";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Senate Courier";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Slimebind";s:22:"field\_card\_image\_front";a:0:{}}}i:13;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Thought Collapse";s:22:"field\_card\_image\_front";a:0:{}}}i:14;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:21:"Wall of Lost Thoughts";s:22:"field\_card\_image\_front";a:0:{}}}i:15;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Dovin's Acuity";s:22:"field\_card\_image\_front";a:0:{}}}i:16;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Sphinx's Insight";s:22:"field\_card\_image\_front";a:0:{}}}} 
+<section class="archive-deck" data-deck id="william_jensens_azorius">
+<h2>William Jensen's Azorius</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (40)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (6)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPteramander%5D">Pteramander</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BConcordia%5D+%5BPegasus%5D">Concordia Pegasus</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSenate%5D+%5BCourier%5D">Senate Courier</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWall%5D+%5Bof%5D+%5BLost%5D+%5BThoughts%5D">Wall of Lost Thoughts</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (3)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMass%5D+%5BManipulation%5D">Mass Manipulation</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BClear%5D+%5Bthe%5D+%5BMind%5D">Clear the Mind</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (8)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSummary%5D+%5BJudgment%5D">Summary Judgment</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArrester%5D+%5BAdmonition%5D">Arrester's Admonition</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThought%5D+%5BCollapse%5D">Thought Collapse</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSphinx%5D+%5BInsight%5D">Sphinx's Insight</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (1)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAzorius%5D+%5BLocket%5D">Azorius Locket</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (5)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSky%5D+%5BTether%5D">Sky Tether</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSlimebind%5D">Slimebind</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDovin%5D+%5BAcuity%5D">Dovin's Acuity</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (17)</h4>
+<ul>
+<li data-quantity="9"><span class="archive-deck-quantity">9</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D">Island</a></li>
+<li data-quantity="7"><span class="archive-deck-quantity">7</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D">Plains</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAzorius%5D+%5BGuildgate%5D">Azorius Guildgate</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 [Mass Manipulation](https://web.archive.org/web/20190223000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mass+Manipulation) and 1/3s. Name a more iconic duo.
 

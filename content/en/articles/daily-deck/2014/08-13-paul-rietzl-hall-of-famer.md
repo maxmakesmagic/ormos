@@ -66,100 +66,68 @@ His deck of choice was an aggressive white deck built to prey on the rest of the
 
 Now Paul will join his friend Gabriel Nassif in the Pro Tour Hall of Fame.
 
-#### Paul Rietzl's White Aggro
-
-##### 
-
-[![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)](https://web.archive.org/web/20140813000000/http://magic.wizards.com/en/decklist/deck-list-30a86da474029b47af847c5c750e37ca.txt?n=Paul%20Rietzl%27s%20White%20Aggro)
-
-[Decklist](#none)[Stats](#none)[Sample Hand](#none)
-
-Sort by: 
-
-##### Creature (22)
-
-4 [Student of Warfare](https://web.archive.org/web/20140813000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Student%2Bof%2BWarfare)4 [Steppe Lynx](https://web.archive.org/web/20140813000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Steppe%2BLynx)4 [Figure of Destiny](https://web.archive.org/web/20140813000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Figure%2Bof%2BDestiny)4 [Knight of the White Orchid](https://web.archive.org/web/20140813000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Knight%2Bof%2Bthe%2BWhite%2BOrchid)4 [Ethersworn Canonist](https://web.archive.org/web/20140813000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Ethersworn%2BCanonist)2 [Ranger of Eos](https://web.archive.org/web/20140813000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Ranger%2Bof%2BEos)
-
-##### Sorcery (4)
-
-4 [Spectral Procession](https://web.archive.org/web/20140813000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Spectral%2BProcession)
-
-##### Instant (7)
-
-4 [Brave the Elements](https://web.archive.org/web/20140813000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Brave%2Bthe%2BElements)2 [Mana Tithe](https://web.archive.org/web/20140813000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Mana%2BTithe)1 [Path to Exile](https://web.archive.org/web/20140813000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Path%2Bto%2BExile)
-
-##### Enchantment (4)
-
-4 [Honor of the Pure](https://web.archive.org/web/20140813000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Honor%2Bof%2Bthe%2BPure)
-
-##### Land (23)
-
-4 [Marsh Flats](https://web.archive.org/web/20140813000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Marsh%2BFlats)4 [Arid Mesa](https://web.archive.org/web/20140813000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Arid%2BMesa)4 [Flagstones of Trokair](https://web.archive.org/web/20140813000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Flagstones%2Bof%2BTrokair)1 [Horizon Canopy](https://web.archive.org/web/20140813000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Horizon%2BCanopy)10 [Plains](https://web.archive.org/web/20140813000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Plains)
-
-60 Cards
-
-##### Sideboard (15)
-
-3 [Path to Exile](https://web.archive.org/web/20140813000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Path%2Bto%2BExile)4 [Relic of Progenitus](https://web.archive.org/web/20140813000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Relic%2Bof%2BProgenitus)3 [Burrenton Forge-Tender](https://web.archive.org/web/20140813000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Burrenton%2BForge-Tender)2 [Rule of Law](https://web.archive.org/web/20140813000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Rule%2Bof%2BLaw)1 [Celestial Purge](https://web.archive.org/web/20140813000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Celestial%2BPurge)1 [Lapse of Certainty](https://web.archive.org/web/20140813000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Lapse%2Bof%2BCertainty)1 [Angel's Grace](https://web.archive.org/web/20140813000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Angel%2527s%2BGrace)
-
-##### White (44)
-
-4 [Student of Warfare](https://web.archive.org/web/20140813000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Student%2Bof%2BWarfare)4 [Steppe Lynx](https://web.archive.org/web/20140813000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Steppe%2BLynx)4 [Knight of the White Orchid](https://web.archive.org/web/20140813000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Knight%2Bof%2Bthe%2BWhite%2BOrchid)4 [Ethersworn Canonist](https://web.archive.org/web/20140813000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Ethersworn%2BCanonist)2 [Ranger of Eos](https://web.archive.org/web/20140813000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Ranger%2Bof%2BEos)4 [Honor of the Pure](https://web.archive.org/web/20140813000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Honor%2Bof%2Bthe%2BPure)4 [Spectral Procession](https://web.archive.org/web/20140813000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Spectral%2BProcession)4 [Brave the Elements](https://web.archive.org/web/20140813000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Brave%2Bthe%2BElements)2 [Mana Tithe](https://web.archive.org/web/20140813000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Mana%2BTithe)4 [Path to Exile](https://web.archive.org/web/20140813000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Path%2Bto%2BExile)3 [Burrenton Forge-Tender](https://web.archive.org/web/20140813000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Burrenton%2BForge-Tender)2 [Rule of Law](https://web.archive.org/web/20140813000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Rule%2Bof%2BLaw)1 [Celestial Purge](https://web.archive.org/web/20140813000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Celestial%2BPurge)1 [Lapse of Certainty](https://web.archive.org/web/20140813000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Lapse%2Bof%2BCertainty)1 [Angel's Grace](https://web.archive.org/web/20140813000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Angel%2527s%2BGrace)
-
-##### Multi colored (4)
-
-4 [Figure of Destiny](https://web.archive.org/web/20140813000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Figure%2Bof%2BDestiny)
-
-##### Colorless (27)
-
-4 [Marsh Flats](https://web.archive.org/web/20140813000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Marsh%2BFlats)4 [Arid Mesa](https://web.archive.org/web/20140813000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Arid%2BMesa)4 [Flagstones of Trokair](https://web.archive.org/web/20140813000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Flagstones%2Bof%2BTrokair)1 [Horizon Canopy](https://web.archive.org/web/20140813000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Horizon%2BCanopy)10 [Plains](https://web.archive.org/web/20140813000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Plains)4 [Relic of Progenitus](https://web.archive.org/web/20140813000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Relic%2Bof%2BProgenitus)
-
-75 Cards
-
-##### 1 (30)
-
-4 [Student of Warfare](https://web.archive.org/web/20140813000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Student%2Bof%2BWarfare)4 [Steppe Lynx](https://web.archive.org/web/20140813000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Steppe%2BLynx)4 [Figure of Destiny](https://web.archive.org/web/20140813000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Figure%2Bof%2BDestiny)4 [Brave the Elements](https://web.archive.org/web/20140813000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Brave%2Bthe%2BElements)2 [Mana Tithe](https://web.archive.org/web/20140813000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Mana%2BTithe)4 [Path to Exile](https://web.archive.org/web/20140813000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Path%2Bto%2BExile)4 [Relic of Progenitus](https://web.archive.org/web/20140813000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Relic%2Bof%2BProgenitus)3 [Burrenton Forge-Tender](https://web.archive.org/web/20140813000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Burrenton%2BForge-Tender)1 [Angel's Grace](https://web.archive.org/web/20140813000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Angel%2527s%2BGrace)
-
-##### 2 (13)
-
-4 [Knight of the White Orchid](https://web.archive.org/web/20140813000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Knight%2Bof%2Bthe%2BWhite%2BOrchid)4 [Ethersworn Canonist](https://web.archive.org/web/20140813000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Ethersworn%2BCanonist)4 [Honor of the Pure](https://web.archive.org/web/20140813000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Honor%2Bof%2Bthe%2BPure)1 [Celestial Purge](https://web.archive.org/web/20140813000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Celestial%2BPurge)
-
-##### 3 (3)
-
-2 [Rule of Law](https://web.archive.org/web/20140813000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Rule%2Bof%2BLaw)1 [Lapse of Certainty](https://web.archive.org/web/20140813000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Lapse%2Bof%2BCertainty)
-
-##### 4 (2)
-
-2 [Ranger of Eos](https://web.archive.org/web/20140813000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Ranger%2Bof%2BEos)
-
-##### 6 (4)
-
-4 [Spectral Procession](https://web.archive.org/web/20140813000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Spectral%2BProcession)
-
-52 Cards
-
-##### Common (17)
-
-10 [Plains](https://web.archive.org/web/20140813000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Plains)4 [Steppe Lynx](https://web.archive.org/web/20140813000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Steppe%2BLynx)2 [Mana Tithe](https://web.archive.org/web/20140813000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Mana%2BTithe)1 [Lapse of Certainty](https://web.archive.org/web/20140813000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Lapse%2Bof%2BCertainty)
-
-##### Uncommon (22)
-
-4 [Spectral Procession](https://web.archive.org/web/20140813000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Spectral%2BProcession)4 [Brave the Elements](https://web.archive.org/web/20140813000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Brave%2Bthe%2BElements)4 [Path to Exile](https://web.archive.org/web/20140813000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Path%2Bto%2BExile)4 [Relic of Progenitus](https://web.archive.org/web/20140813000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Relic%2Bof%2BProgenitus)3 [Burrenton Forge-Tender](https://web.archive.org/web/20140813000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Burrenton%2BForge-Tender)2 [Rule of Law](https://web.archive.org/web/20140813000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Rule%2Bof%2BLaw)1 [Celestial Purge](https://web.archive.org/web/20140813000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Celestial%2BPurge)
-
-##### Rare (36)
-
-4 [Marsh Flats](https://web.archive.org/web/20140813000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Marsh%2BFlats)4 [Arid Mesa](https://web.archive.org/web/20140813000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Arid%2BMesa)4 [Flagstones of Trokair](https://web.archive.org/web/20140813000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Flagstones%2Bof%2BTrokair)1 [Horizon Canopy](https://web.archive.org/web/20140813000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Horizon%2BCanopy)4 [Student of Warfare](https://web.archive.org/web/20140813000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Student%2Bof%2BWarfare)4 [Figure of Destiny](https://web.archive.org/web/20140813000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Figure%2Bof%2BDestiny)4 [Knight of the White Orchid](https://web.archive.org/web/20140813000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Knight%2Bof%2Bthe%2BWhite%2BOrchid)4 [Ethersworn Canonist](https://web.archive.org/web/20140813000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Ethersworn%2BCanonist)2 [Ranger of Eos](https://web.archive.org/web/20140813000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Ranger%2Bof%2BEos)4 [Honor of the Pure](https://web.archive.org/web/20140813000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Honor%2Bof%2Bthe%2BPure)1 [Angel's Grace](https://web.archive.org/web/20140813000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Angel%2527s%2BGrace)
-
-75 Cards
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Marsh+Flats)
-
-[Deal Another Hand](https://web.archive.org/web/20140813000000/http://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Honor+of+the+Pure)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Steppe+Lynx)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Plains)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Student+of+Warfare)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Student+of+Warfare)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mana+Tithe)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Plains)
+<section class="archive-deck" data-deck id="paul_rietzls_white_aggro">
+<h2>Paul Rietzl's White Aggro</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (22)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Student%2Bof%2BWarfare">Student of Warfare</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Steppe%2BLynx">Steppe Lynx</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Figure%2Bof%2BDestiny">Figure of Destiny</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Knight%2Bof%2Bthe%2BWhite%2BOrchid">Knight of the White Orchid</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Ethersworn%2BCanonist">Ethersworn Canonist</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Ranger%2Bof%2BEos">Ranger of Eos</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Spectral%2BProcession">Spectral Procession</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (7)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Brave%2Bthe%2BElements">Brave the Elements</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Mana%2BTithe">Mana Tithe</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Path%2Bto%2BExile">Path to Exile</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Honor%2Bof%2Bthe%2BPure">Honor of the Pure</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (23)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Marsh%2BFlats">Marsh Flats</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Arid%2BMesa">Arid Mesa</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Flagstones%2Bof%2BTrokair">Flagstones of Trokair</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Horizon%2BCanopy">Horizon Canopy</a></li>
+<li data-quantity="10"><span class="archive-deck-quantity">10</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Plains">Plains</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (15)</h3>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Path%2Bto%2BExile">Path to Exile</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Relic%2Bof%2BProgenitus">Relic of Progenitus</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Burrenton%2BForge-Tender">Burrenton Forge-Tender</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Rule%2Bof%2BLaw">Rule of Law</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Celestial%2BPurge">Celestial Purge</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Lapse%2Bof%2BCertainty">Lapse of Certainty</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Angel%2527s%2BGrace">Angel's Grace</a></li>
+</ul>
+</div>
+</div>
+</div>
+</section>

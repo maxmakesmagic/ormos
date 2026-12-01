@@ -128,118 +128,76 @@ It turns out, the deck doesn't really need red cards to compete, as the recursiv
 
 Instead, the deck is more likely to grind opponents out, with [Key to the City](https://web.archive.org/web/20161117000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Key+to+the+City), [Liliana, the Last Hope](https://web.archive.org/web/20161117000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Liliana%2C+the+Last+Hope), [Cryptbreaker](https://web.archive.org/web/20161117000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cryptbreaker), and more all giving ways to eek out small advantages over your opponent that snowball into something far, far more deadly.
 
-#### Steve Rubin's Black-Blue Zombies
-
-##### 
-
- ![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Planeswalker (2)
-
-2 [Liliana, the Last Hope](https://web.archive.org/web/20161117000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLiliana,%5D+%5Bthe%5D+%5BLast%5D+%5BHope%5D) 
-
-##### Creature (22)
-
-4 [Prized Amalgam](https://web.archive.org/web/20161117000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPrized%5D+%5BAmalgam%5D) 4 [Scrapheap Scrounger](https://web.archive.org/web/20161117000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScrapheap%5D+%5BScrounger%5D) 4 [Voldaren Pariah](https://web.archive.org/web/20161117000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVoldaren%5D+%5BPariah%5D) 4 [Cryptbreaker](https://web.archive.org/web/20161117000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCryptbreaker%5D) 4 [Haunted Dead](https://web.archive.org/web/20161117000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHaunted%5D+%5BDead%5D) 2 [Mindwrack Demon](https://web.archive.org/web/20161117000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMindwrack%5D+%5BDemon%5D) 
-
-##### Instant (4)
-
-4 [Grasp of Darkness](https://web.archive.org/web/20161117000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrasp%5D+%5Bof%5D+%5BDarkness%5D) 
-
-##### Artifact (6)
-
-4 [Smuggler's Copter](https://web.archive.org/web/20161117000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSmuggler%5D+%5BCopter%5D) 2 [Key to the City](https://web.archive.org/web/20161117000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKey%5D+%5Bto%5D+%5Bthe%5D+%5BCity%5D) 
-
-##### Enchantment (2)
-
-2 [Sinister Concoction](https://web.archive.org/web/20161117000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSinister%5D+%5BConcoction%5D) 
-
-##### Land (24)
-
-4 [Choked Estuary](https://web.archive.org/web/20161117000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChoked%5D+%5BEstuary%5D) 4 [Sunken Hollow](https://web.archive.org/web/20161117000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSunken%5D+%5BHollow%5D) 15 [Swamp](https://web.archive.org/web/20161117000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 1 [Island](https://web.archive.org/web/20161117000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 
-
-60 Cards 
-
-##### Sideboard (15)
-
-1 [Lost Legacy](https://web.archive.org/web/20161117000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLost%5D+%5BLegacy%5D) 2 [Skysovereign, Consul Flagship](https://web.archive.org/web/20161117000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkysovereign,%5D+%5BConsul%5D+%5BFlagship%5D) 2 [Distended Mindbender](https://web.archive.org/web/20161117000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDistended%5D+%5BMindbender%5D) 1 [Collective Brutality](https://web.archive.org/web/20161117000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCollective%5D+%5BBrutality%5D) 1 [Pick the Brain](https://web.archive.org/web/20161117000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPick%5D+%5Bthe%5D+%5BBrain%5D) 2 [Kalitas, Traitor of Ghet](https://web.archive.org/web/20161117000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKalitas,%5D+%5BTraitor%5D+%5Bof%5D+%5BGhet%5D) 1 [Ruinous Path](https://web.archive.org/web/20161117000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRuinous%5D+%5BPath%5D) 2 [Spell Shrivel](https://web.archive.org/web/20161117000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpell%5D+%5BShrivel%5D) 1 [Murder](https://web.archive.org/web/20161117000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMurder%5D) 1 [Dead Weight](https://web.archive.org/web/20161117000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDead%5D+%5BWeight%5D) 1 [Negate](https://web.archive.org/web/20161117000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNegate%5D) 
-
-##### Blue (1)
-
-1 [Negate](https://web.archive.org/web/20161117000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNegate%5D) 
-
-##### Black (30)
-
-2 [Liliana, the Last Hope](https://web.archive.org/web/20161117000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLiliana,%5D+%5Bthe%5D+%5BLast%5D+%5BHope%5D) 4 [Voldaren Pariah](https://web.archive.org/web/20161117000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVoldaren%5D+%5BPariah%5D) 4 [Cryptbreaker](https://web.archive.org/web/20161117000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCryptbreaker%5D) 4 [Haunted Dead](https://web.archive.org/web/20161117000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHaunted%5D+%5BDead%5D) 2 [Sinister Concoction](https://web.archive.org/web/20161117000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSinister%5D+%5BConcoction%5D) 2 [Mindwrack Demon](https://web.archive.org/web/20161117000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMindwrack%5D+%5BDemon%5D) 4 [Grasp of Darkness](https://web.archive.org/web/20161117000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrasp%5D+%5Bof%5D+%5BDarkness%5D) 1 [Lost Legacy](https://web.archive.org/web/20161117000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLost%5D+%5BLegacy%5D) 1 [Collective Brutality](https://web.archive.org/web/20161117000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCollective%5D+%5BBrutality%5D) 1 [Pick the Brain](https://web.archive.org/web/20161117000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPick%5D+%5Bthe%5D+%5BBrain%5D) 2 [Kalitas, Traitor of Ghet](https://web.archive.org/web/20161117000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKalitas,%5D+%5BTraitor%5D+%5Bof%5D+%5BGhet%5D) 1 [Ruinous Path](https://web.archive.org/web/20161117000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRuinous%5D+%5BPath%5D) 1 [Murder](https://web.archive.org/web/20161117000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMurder%5D) 1 [Dead Weight](https://web.archive.org/web/20161117000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDead%5D+%5BWeight%5D) 
-
-##### Multi colored (4)
-
-4 [Prized Amalgam](https://web.archive.org/web/20161117000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPrized%5D+%5BAmalgam%5D) 
-
-##### Colorless (40)
-
-4 [Scrapheap Scrounger](https://web.archive.org/web/20161117000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScrapheap%5D+%5BScrounger%5D) 4 [Smuggler's Copter](https://web.archive.org/web/20161117000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSmuggler%5D+%5BCopter%5D) 2 [Key to the City](https://web.archive.org/web/20161117000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKey%5D+%5Bto%5D+%5Bthe%5D+%5BCity%5D) 4 [Choked Estuary](https://web.archive.org/web/20161117000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChoked%5D+%5BEstuary%5D) 4 [Sunken Hollow](https://web.archive.org/web/20161117000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSunken%5D+%5BHollow%5D) 15 [Swamp](https://web.archive.org/web/20161117000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 1 [Island](https://web.archive.org/web/20161117000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 2 [Skysovereign, Consul Flagship](https://web.archive.org/web/20161117000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkysovereign,%5D+%5BConsul%5D+%5BFlagship%5D) 2 [Distended Mindbender](https://web.archive.org/web/20161117000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDistended%5D+%5BMindbender%5D) 2 [Spell Shrivel](https://web.archive.org/web/20161117000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpell%5D+%5BShrivel%5D) 
-
-75 Cards 
-
-##### 1 (7)
-
-4 [Cryptbreaker](https://web.archive.org/web/20161117000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCryptbreaker%5D) 2 [Sinister Concoction](https://web.archive.org/web/20161117000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSinister%5D+%5BConcoction%5D) 1 [Dead Weight](https://web.archive.org/web/20161117000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDead%5D+%5BWeight%5D) 
-
-##### 2 (16)
-
-4 [Scrapheap Scrounger](https://web.archive.org/web/20161117000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScrapheap%5D+%5BScrounger%5D) 4 [Smuggler's Copter](https://web.archive.org/web/20161117000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSmuggler%5D+%5BCopter%5D) 2 [Key to the City](https://web.archive.org/web/20161117000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKey%5D+%5Bto%5D+%5Bthe%5D+%5BCity%5D) 4 [Grasp of Darkness](https://web.archive.org/web/20161117000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrasp%5D+%5Bof%5D+%5BDarkness%5D) 1 [Collective Brutality](https://web.archive.org/web/20161117000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCollective%5D+%5BBrutality%5D) 1 [Negate](https://web.archive.org/web/20161117000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNegate%5D) 
-
-##### 3 (12)
-
-4 [Prized Amalgam](https://web.archive.org/web/20161117000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPrized%5D+%5BAmalgam%5D) 2 [Liliana, the Last Hope](https://web.archive.org/web/20161117000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLiliana,%5D+%5Bthe%5D+%5BLast%5D+%5BHope%5D) 1 [Lost Legacy](https://web.archive.org/web/20161117000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLost%5D+%5BLegacy%5D) 1 [Pick the Brain](https://web.archive.org/web/20161117000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPick%5D+%5Bthe%5D+%5BBrain%5D) 1 [Ruinous Path](https://web.archive.org/web/20161117000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRuinous%5D+%5BPath%5D) 2 [Spell Shrivel](https://web.archive.org/web/20161117000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpell%5D+%5BShrivel%5D) 1 [Murder](https://web.archive.org/web/20161117000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMurder%5D) 
-
-##### 4 (8)
-
-4 [Haunted Dead](https://web.archive.org/web/20161117000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHaunted%5D+%5BDead%5D) 2 [Mindwrack Demon](https://web.archive.org/web/20161117000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMindwrack%5D+%5BDemon%5D) 2 [Kalitas, Traitor of Ghet](https://web.archive.org/web/20161117000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKalitas,%5D+%5BTraitor%5D+%5Bof%5D+%5BGhet%5D) 
-
-##### 5 (6)
-
-4 [Voldaren Pariah](https://web.archive.org/web/20161117000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVoldaren%5D+%5BPariah%5D) 2 [Skysovereign, Consul Flagship](https://web.archive.org/web/20161117000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkysovereign,%5D+%5BConsul%5D+%5BFlagship%5D) 
-
-##### 8 (2)
-
-2 [Distended Mindbender](https://web.archive.org/web/20161117000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDistended%5D+%5BMindbender%5D) 
-
-51 Cards 
-
-##### Common (21)
-
-15 [Swamp](https://web.archive.org/web/20161117000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 1 [Island](https://web.archive.org/web/20161117000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 2 [Spell Shrivel](https://web.archive.org/web/20161117000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpell%5D+%5BShrivel%5D) 1 [Murder](https://web.archive.org/web/20161117000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMurder%5D) 1 [Dead Weight](https://web.archive.org/web/20161117000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDead%5D+%5BWeight%5D) 1 [Negate](https://web.archive.org/web/20161117000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNegate%5D) 
-
-##### Uncommon (11)
-
-4 [Haunted Dead](https://web.archive.org/web/20161117000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHaunted%5D+%5BDead%5D) 2 [Sinister Concoction](https://web.archive.org/web/20161117000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSinister%5D+%5BConcoction%5D) 4 [Grasp of Darkness](https://web.archive.org/web/20161117000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrasp%5D+%5Bof%5D+%5BDarkness%5D) 1 [Pick the Brain](https://web.archive.org/web/20161117000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPick%5D+%5Bthe%5D+%5BBrain%5D) 
-
-##### Rare (31)
-
-4 [Prized Amalgam](https://web.archive.org/web/20161117000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPrized%5D+%5BAmalgam%5D) 4 [Scrapheap Scrounger](https://web.archive.org/web/20161117000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScrapheap%5D+%5BScrounger%5D) 4 [Smuggler's Copter](https://web.archive.org/web/20161117000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSmuggler%5D+%5BCopter%5D) 2 [Key to the City](https://web.archive.org/web/20161117000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKey%5D+%5Bto%5D+%5Bthe%5D+%5BCity%5D) 4 [Voldaren Pariah](https://web.archive.org/web/20161117000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVoldaren%5D+%5BPariah%5D) 4 [Cryptbreaker](https://web.archive.org/web/20161117000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCryptbreaker%5D) 4 [Choked Estuary](https://web.archive.org/web/20161117000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChoked%5D+%5BEstuary%5D) 1 [Lost Legacy](https://web.archive.org/web/20161117000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLost%5D+%5BLegacy%5D) 2 [Distended Mindbender](https://web.archive.org/web/20161117000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDistended%5D+%5BMindbender%5D) 1 [Collective Brutality](https://web.archive.org/web/20161117000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCollective%5D+%5BBrutality%5D) 1 [Ruinous Path](https://web.archive.org/web/20161117000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRuinous%5D+%5BPath%5D) 
-
-##### Mythic (12)
-
-2 [Liliana, the Last Hope](https://web.archive.org/web/20161117000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLiliana,%5D+%5Bthe%5D+%5BLast%5D+%5BHope%5D) 2 [Mindwrack Demon](https://web.archive.org/web/20161117000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMindwrack%5D+%5BDemon%5D) 4 [Sunken Hollow](https://web.archive.org/web/20161117000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSunken%5D+%5BHollow%5D) 2 [Skysovereign, Consul Flagship](https://web.archive.org/web/20161117000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkysovereign,%5D+%5BConsul%5D+%5BFlagship%5D) 2 [Kalitas, Traitor of Ghet](https://web.archive.org/web/20161117000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKalitas,%5D+%5BTraitor%5D+%5Bof%5D+%5BGhet%5D) 
-
-75 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Prized+Amalgam)
-
-[Deal Another Hand](https://web.archive.org/web/20161117000000/http://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Key+to+the+City)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Grasp+of+Darkness)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Sunken+Hollow)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-
-a:26:{i:0;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Prized Amalgam";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Scrapheap Scrounger";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Smuggler's Copter";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Key to the City";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:12:"planeswalker";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:22:"Liliana, the Last Hope";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Voldaren Pariah";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Cryptbreaker";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Haunted Dead";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Sinister Concoction";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Choked Estuary";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Mindwrack Demon";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Sunken Hollow";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Grasp of Darkness";s:22:"field\_card\_image\_front";a:0:{}}}i:13;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"15";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:5:"Swamp";s:22:"field\_card\_image\_front";a:0:{}}}i:14;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Island";s:22:"field\_card\_image\_front";a:0:{}}}i:15;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Lost Legacy";s:22:"field\_card\_image\_front";a:0:{}}}i:16;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:29:"Skysovereign, Consul Flagship";s:22:"field\_card\_image\_front";a:0:{}}}i:17;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Distended Mindbender";s:22:"field\_card\_image\_front";a:0:{}}}i:18;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Collective Brutality";s:22:"field\_card\_image\_front";a:0:{}}}i:19;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Pick the Brain";s:22:"field\_card\_image\_front";a:0:{}}}i:20;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:24:"Kalitas, Traitor of Ghet";s:22:"field\_card\_image\_front";a:0:{}}}i:21;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Ruinous Path";s:22:"field\_card\_image\_front";a:0:{}}}i:22;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Spell Shrivel";s:22:"field\_card\_image\_front";a:0:{}}}i:23;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Murder";s:22:"field\_card\_image\_front";a:0:{}}}i:24;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Dead Weight";s:22:"field\_card\_image\_front";a:0:{}}}i:25;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Negate";s:22:"field\_card\_image\_front";a:0:{}}}}
+<section class="archive-deck" data-deck id="steve_rubins_black-blue_zombies">
+<h2>Steve Rubin's Black-Blue Zombies</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Planeswalker (2)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLiliana,%5D+%5Bthe%5D+%5BLast%5D+%5BHope%5D">Liliana, the Last Hope</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Creature (22)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPrized%5D+%5BAmalgam%5D">Prized Amalgam</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScrapheap%5D+%5BScrounger%5D">Scrapheap Scrounger</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVoldaren%5D+%5BPariah%5D">Voldaren Pariah</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCryptbreaker%5D">Cryptbreaker</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHaunted%5D+%5BDead%5D">Haunted Dead</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMindwrack%5D+%5BDemon%5D">Mindwrack Demon</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrasp%5D+%5Bof%5D+%5BDarkness%5D">Grasp of Darkness</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (6)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSmuggler%5D+%5BCopter%5D">Smuggler's Copter</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKey%5D+%5Bto%5D+%5Bthe%5D+%5BCity%5D">Key to the City</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (2)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSinister%5D+%5BConcoction%5D">Sinister Concoction</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (24)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChoked%5D+%5BEstuary%5D">Choked Estuary</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSunken%5D+%5BHollow%5D">Sunken Hollow</a></li>
+<li data-quantity="15"><span class="archive-deck-quantity">15</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D">Swamp</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D">Island</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (15)</h3>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLost%5D+%5BLegacy%5D">Lost Legacy</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkysovereign,%5D+%5BConsul%5D+%5BFlagship%5D">Skysovereign, Consul Flagship</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDistended%5D+%5BMindbender%5D">Distended Mindbender</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCollective%5D+%5BBrutality%5D">Collective Brutality</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPick%5D+%5Bthe%5D+%5BBrain%5D">Pick the Brain</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKalitas,%5D+%5BTraitor%5D+%5Bof%5D+%5BGhet%5D">Kalitas, Traitor of Ghet</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRuinous%5D+%5BPath%5D">Ruinous Path</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpell%5D+%5BShrivel%5D">Spell Shrivel</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMurder%5D">Murder</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDead%5D+%5BWeight%5D">Dead Weight</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNegate%5D">Negate</a></li>
+</ul>
+</div>
+</div>
+</div>
+</section>

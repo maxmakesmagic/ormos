@@ -150,99 +150,50 @@ The math isn't much nicer in Commander. And this is before you combine [Forced F
 
 That's five very different and potent directions you can go with blue cards. How about a deck with five more cards from the Multiplayer Hall of Fame?
 
-#### Fame Is an Illusion
-
-##### 
-
- ![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (29)
-
-2 [Jace's Phantasm](https://web.archive.org/web/20141014000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJace%5D+%5BPhantasm%5D) 2 [Dream Stalker](https://web.archive.org/web/20141014000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDream%5D+%5BStalker%5D) 4 [Krovikan Mist](https://web.archive.org/web/20141014000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKrovikan%5D+%5BMist%5D) 4 [Lord of the Unreal](https://web.archive.org/web/20141014000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLord%5D+%5Bof%5D+%5Bthe%5D+%5BUnreal%5D) 4 [Hover Barrier](https://web.archive.org/web/20141014000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHover%5D+%5BBarrier%5D) 4 [Íxidron](https://web.archive.org/web/20141014000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%C3%8Dxidron%5D) 4 [Draining Whelk](https://web.archive.org/web/20141014000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDraining%5D+%5BWhelk%5D) 3 [Riptide Mangler](https://web.archive.org/web/20141014000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRiptide%5D+%5BMangler%5D) 2 [Djinn of Infinite Deceits](https://web.archive.org/web/20141014000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDjinn%5D+%5Bof%5D+%5BInfinite%5D+%5BDeceits%5D) 
-
-##### Instant (4)
-
-3 [Illusionist's Gambit](https://web.archive.org/web/20141014000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIllusionist%5D+%5BGambit%5D) 1 [Gather Specimens](https://web.archive.org/web/20141014000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGather%5D+%5BSpecimens%5D) 
-
-##### Enchantment (3)
-
-3 [Dismiss into Dream](https://web.archive.org/web/20141014000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDismiss%5D+%5Binto%5D+%5BDream%5D) 
-
-##### Land (24)
-
-23 [Island](https://web.archive.org/web/20141014000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 1 [Minamo, School at Water's Edge](https://web.archive.org/web/20141014000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMinamo,%5D+%5BSchool%5D+%5Bat%5D+%5BWater%5D+%5BEdge%5D) 
-
-60 Cards 
-
-##### Blue (36)
-
-2 [Jace's Phantasm](https://web.archive.org/web/20141014000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJace%5D+%5BPhantasm%5D) 2 [Dream Stalker](https://web.archive.org/web/20141014000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDream%5D+%5BStalker%5D) 4 [Krovikan Mist](https://web.archive.org/web/20141014000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKrovikan%5D+%5BMist%5D) 4 [Lord of the Unreal](https://web.archive.org/web/20141014000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLord%5D+%5Bof%5D+%5Bthe%5D+%5BUnreal%5D) 4 [Hover Barrier](https://web.archive.org/web/20141014000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHover%5D+%5BBarrier%5D) 4 [Íxidron](https://web.archive.org/web/20141014000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%C3%8Dxidron%5D) 4 [Draining Whelk](https://web.archive.org/web/20141014000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDraining%5D+%5BWhelk%5D) 3 [Riptide Mangler](https://web.archive.org/web/20141014000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRiptide%5D+%5BMangler%5D) 2 [Djinn of Infinite Deceits](https://web.archive.org/web/20141014000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDjinn%5D+%5Bof%5D+%5BInfinite%5D+%5BDeceits%5D) 3 [Dismiss into Dream](https://web.archive.org/web/20141014000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDismiss%5D+%5Binto%5D+%5BDream%5D) 3 [Illusionist's Gambit](https://web.archive.org/web/20141014000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIllusionist%5D+%5BGambit%5D) 1 [Gather Specimens](https://web.archive.org/web/20141014000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGather%5D+%5BSpecimens%5D) 
-
-##### Colorless (24)
-
-23 [Island](https://web.archive.org/web/20141014000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 1 [Minamo, School at Water's Edge](https://web.archive.org/web/20141014000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMinamo,%5D+%5BSchool%5D+%5Bat%5D+%5BWater%5D+%5BEdge%5D) 
-
-60 Cards 
-
-##### 1 (2)
-
-2 [Jace's Phantasm](https://web.archive.org/web/20141014000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJace%5D+%5BPhantasm%5D) 
-
-##### 2 (13)
-
-2 [Dream Stalker](https://web.archive.org/web/20141014000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDream%5D+%5BStalker%5D) 4 [Krovikan Mist](https://web.archive.org/web/20141014000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKrovikan%5D+%5BMist%5D) 4 [Lord of the Unreal](https://web.archive.org/web/20141014000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLord%5D+%5Bof%5D+%5Bthe%5D+%5BUnreal%5D) 3 [Riptide Mangler](https://web.archive.org/web/20141014000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRiptide%5D+%5BMangler%5D) 
-
-##### 3 (4)
-
-4 [Hover Barrier](https://web.archive.org/web/20141014000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHover%5D+%5BBarrier%5D) 
-
-##### 4 (3)
-
-3 [Illusionist's Gambit](https://web.archive.org/web/20141014000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIllusionist%5D+%5BGambit%5D) 
-
-##### 5 (4)
-
-4 [Íxidron](https://web.archive.org/web/20141014000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%C3%8Dxidron%5D) 
-
-##### 6 (7)
-
-4 [Draining Whelk](https://web.archive.org/web/20141014000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDraining%5D+%5BWhelk%5D) 2 [Djinn of Infinite Deceits](https://web.archive.org/web/20141014000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDjinn%5D+%5Bof%5D+%5BInfinite%5D+%5BDeceits%5D) 1 [Gather Specimens](https://web.archive.org/web/20141014000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGather%5D+%5BSpecimens%5D) 
-
-##### 7 (3)
-
-3 [Dismiss into Dream](https://web.archive.org/web/20141014000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDismiss%5D+%5Binto%5D+%5BDream%5D) 
-
-36 Cards 
-
-##### Common (29)
-
-2 [Dream Stalker](https://web.archive.org/web/20141014000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDream%5D+%5BStalker%5D) 4 [Krovikan Mist](https://web.archive.org/web/20141014000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKrovikan%5D+%5BMist%5D) 23 [Island](https://web.archive.org/web/20141014000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 
-
-##### Uncommon (6)
-
-2 [Jace's Phantasm](https://web.archive.org/web/20141014000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJace%5D+%5BPhantasm%5D) 4 [Hover Barrier](https://web.archive.org/web/20141014000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHover%5D+%5BBarrier%5D) 
-
-##### Rare (25)
-
-4 [Lord of the Unreal](https://web.archive.org/web/20141014000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLord%5D+%5Bof%5D+%5Bthe%5D+%5BUnreal%5D) 4 [Íxidron](https://web.archive.org/web/20141014000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%C3%8Dxidron%5D) 4 [Draining Whelk](https://web.archive.org/web/20141014000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDraining%5D+%5BWhelk%5D) 3 [Riptide Mangler](https://web.archive.org/web/20141014000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRiptide%5D+%5BMangler%5D) 2 [Djinn of Infinite Deceits](https://web.archive.org/web/20141014000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDjinn%5D+%5Bof%5D+%5BInfinite%5D+%5BDeceits%5D) 3 [Dismiss into Dream](https://web.archive.org/web/20141014000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDismiss%5D+%5Binto%5D+%5BDream%5D) 3 [Illusionist's Gambit](https://web.archive.org/web/20141014000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIllusionist%5D+%5BGambit%5D) 1 [Gather Specimens](https://web.archive.org/web/20141014000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGather%5D+%5BSpecimens%5D) 1 [Minamo, School at Water's Edge](https://web.archive.org/web/20141014000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMinamo,%5D+%5BSchool%5D+%5Bat%5D+%5BWater%5D+%5BEdge%5D) 
-
-60 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Jace%27s+Phantasm)
-
-[Deal Another Hand](https://web.archive.org/web/20141014000000/http://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Dismiss+into+Dream)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Draining+Whelk)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=%C3%8Dxidron)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Lord+of+the+Unreal)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Krovikan+Mist)
+<section class="archive-deck" data-deck id="fame_is_an_illusion">
+<h2>Fame Is an Illusion</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (29)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJace%5D+%5BPhantasm%5D">Jace's Phantasm</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDream%5D+%5BStalker%5D">Dream Stalker</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKrovikan%5D+%5BMist%5D">Krovikan Mist</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLord%5D+%5Bof%5D+%5Bthe%5D+%5BUnreal%5D">Lord of the Unreal</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHover%5D+%5BBarrier%5D">Hover Barrier</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%C3%8Dxidron%5D">Íxidron</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDraining%5D+%5BWhelk%5D">Draining Whelk</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRiptide%5D+%5BMangler%5D">Riptide Mangler</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDjinn%5D+%5Bof%5D+%5BInfinite%5D+%5BDeceits%5D">Djinn of Infinite Deceits</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (4)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIllusionist%5D+%5BGambit%5D">Illusionist's Gambit</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGather%5D+%5BSpecimens%5D">Gather Specimens</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (3)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDismiss%5D+%5Binto%5D+%5BDream%5D">Dismiss into Dream</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (24)</h4>
+<ul>
+<li data-quantity="23"><span class="archive-deck-quantity">23</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D">Island</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMinamo,%5D+%5BSchool%5D+%5Bat%5D+%5BWater%5D+%5BEdge%5D">Minamo, School at Water's Edge</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 Three of the blue cards in the Hall happen to be three of my favorites—[Ixidron](https://web.archive.org/web/20141014000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ixidron), [Draining Whelk](https://web.archive.org/web/20141014000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Draining+Whelk), and [Dismiss into Dream](https://web.archive.org/web/20141014000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dismiss+into+Dream). And they all involve Illusions, so that's practically begging me to mix them in a tasty blue stew (to go with that blue tea from earlier).
 

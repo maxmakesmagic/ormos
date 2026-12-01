@@ -698,7 +698,49 @@ Grand Arbiter Augustin IV (hereafter known as Arby) is the love-child of Pearl M
 
 You might think that one extra mana is peanuts, but when you combine it with the aforementioned elephantine duo, peanuts will be hard to come by. Arby's taxing and Spelltithe Enforcer's tithe-enforcing will slow your opponent's spell-casting down to a crawl. Throw in some Icy Manipulators and your opponent might not be able to cast spells at all. For the spells that they do cast, you have Mana Leak. Azorius Guildmage, Loxodon Gatekeeper, and Icy Manipulator ensure that creatures on the other side of board will usually be turned sideways and nowhere near the Red Zone. I hate to kick people when they are down (not really), but while your opponent's creatures are tapped, you might as well make sure that they never untap again (with Plumes of Peace) or just steal them outright (with Dream Leash). Exhaustion can buy you the turn you need to find a Plumes of Peace or Dream Leash, and Plumes, Icy Manipulator, and Azorius Guildmage can set up a devastating Exhaustion. Your opponent's stuff will be born tapped, live a tapped life, and die tapped. 
 
-<table class="deck">&#10;<tbody><tr>&#10;<td></td>&#10;<td></td>&#10;<td></td>&#10;</tr>&#10;<tr>&#10;<td></td>&#10;<td>&#10;<table class="deckcontent">&#10;<tbody><tr>&#10;<td>&#10;<div>Loxdown – Standard Legal</div>&#10;<div></div>&#10;</td>&#10;<td><a href="https://web.archive.org/web/20060503000000/http://wizards.com/magic/samplehand.asp?x=mtgcom/daily/cm17&amp;decknum=1"><img alt="View a sample hand of this deck" src="https://i.ormos.uk/89/ee/89eebd5ce5d06d74c9ba059ac0595ba3e248212a27cb4e6d0fedc5dfc936cb40.gif"></a></td>&#10;</tr>&#10;<tr>&#10;<td colspan="2">&#10;<table>&#10;<tbody><tr>&#10;<td colspan="3">&#10;<p>Main Deck</p>&#10;<p>60 cards&#10;                          </p>&#10;</td>&#10;</tr>&#10;<tr>&#10;<td>4 &#10;                            <a>Plains</a><br>4 &#10;                            <a>Island</a><br>4 &#10;                            <a>Adarkar Wastes</a><br>4 &#10;                            <a>Hallowed Fountain</a><br>4 &#10;                            <a>Azorius Chancery</a><br>1 &#10;                            <a>Minamo, School at Water's Edge</a><br>1 &#10;                            <a>Eiganjo Castle</a><br>1 &#10;                            <a>Prahv, Spires of Order</a><br><hr>23 lands</td>&#10;<td>4 &#10;                            <a>Azorius Guildmage</a><br>4 &#10;                            <a>Loxodon Gatekeeper</a><br>4 &#10;                            <a>Grand Arbiter Augustin IV</a><br>3 &#10;                            <a>Spelltithe Enforcer</a><br><hr>15 creatures</td>&#10;<td>4 &#10;                            <a>Mana Leak</a><br>4 &#10;                            <a>Exhaustion</a><br>3 &#10;                            <a>Plumes of Peace</a><br>4 &#10;                            <a>Icy Manipulator</a><br>3 &#10;                            <a>Dream Leash</a><br>4 &#10;                            <a>Azorius Signet</a><br><hr>22 other spells</td>&#10;</tr>&#10;</tbody></table>&#10;</td>&#10;</tr>&#10;</tbody></table>&#10;</td>&#10;<td></td>&#10;</tr>&#10;<tr>&#10;<td></td>&#10;<td></td>&#10;<td></td>&#10;</tr>&#10;</tbody></table>
+<section class="archive-deck" data-deck>
+<h2>Loxdown – Standard Legal</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>23 lands</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Plains">Plains</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Island">Island</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Adarkar+Wastes">Adarkar Wastes</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Hallowed+Fountain">Hallowed Fountain</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Azorius+Chancery">Azorius Chancery</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Minamo%2C+School+at+Water%27s+Edge">Minamo, School at Water's Edge</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Eiganjo+Castle">Eiganjo Castle</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Prahv%2C+Spires+of+Order">Prahv, Spires of Order</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>15 creatures</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Azorius+Guildmage">Azorius Guildmage</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Loxodon+Gatekeeper">Loxodon Gatekeeper</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Grand+Arbiter+Augustin+IV">Grand Arbiter Augustin IV</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Spelltithe+Enforcer">Spelltithe Enforcer</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>22 other spells</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Mana+Leak">Mana Leak</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Exhaustion">Exhaustion</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Plumes+of+Peace">Plumes of Peace</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Icy+Manipulator">Icy Manipulator</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Dream+Leash">Dream Leash</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Azorius+Signet">Azorius Signet</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 There are many other cards that could fit into this deck, but the deck only has so much room. Droning Bureaucrats would be very in-theme and could be very powerful, especially if you face a lot of weenie decks and Selesnya-flavoured token swarms. This might also be my best opportunity to fit in a few copies of the beloved activated-ability thwarter, Suppression Field. What could be more fun than suppressing your opponent with a field? Suppressing him with two fields. In a similar vein, Ghostly Prison's mana-taxing could make your opponent have to decide between attacking and playing spells. You could even take a page out of the tournament player's book and add four copies of Annex and some more Dream Leashes. With so much of their mana on your side of the table, it'd be hard for your opponents to keep up with their Elephant taxes. Sakashima the Impostor might be worth trying, as a way of doubling up on your Arbiters.
 
@@ -714,7 +756,52 @@ While we're playing with these Enchantments and making all kinds of creature tok
 
 One card I've always liked with Standstill is the underrated Hanna, Ship's Navigator. She also works very well with Promise of Bunrei, and can retrieve Sacred Mesas that you haven't been able to pay for. Tragic Poet can also fetch a Promise of Bunrei from your graveyard, but it can also put one there.
 
-<table class="deck">&#10;<tbody><tr>&#10;<td></td>&#10;<td></td>&#10;<td></td>&#10;</tr>&#10;<tr>&#10;<td></td>&#10;<td>&#10;<table class="deckcontent">&#10;<tbody><tr>&#10;<td>&#10;<div>Counter Magic – Legacy Legal</div>&#10;<div></div>&#10;</td>&#10;<td><a href="https://web.archive.org/web/20060503000000/http://wizards.com/magic/samplehand.asp?x=mtgcom/daily/cm17&amp;decknum=2"><img alt="View a sample hand of this deck" src="https://i.ormos.uk/89/ee/89eebd5ce5d06d74c9ba059ac0595ba3e248212a27cb4e6d0fedc5dfc936cb40.gif"></a></td>&#10;</tr>&#10;<tr>&#10;<td colspan="2">&#10;<table>&#10;<tbody><tr>&#10;<td colspan="3">&#10;<p>Main Deck</p>&#10;<p>61 cards&#10;                          </p>&#10;</td>&#10;</tr>&#10;<tr>&#10;<td>4 &#10;                            <a>Plains</a><br>4 &#10;                            <a>Island</a><br>4 &#10;                            <a>Hallowed Fountain</a><br>4 &#10;                            <a>Tundra</a><br>4 &#10;                            <a>Mishra's Factory</a><br>1 &#10;                            <a>Kjeldoran Outpost</a><br>1 &#10;                            <a>Minamo, School at Water's Edge</a><br>1 &#10;                            <a>Prahv, Spires of Order</a><br>1 &#10;                            <a>Miren, the Moaning Well</a><br><hr>24 lands</td>&#10;<td>4 &#10;                            <a>Benevolent Bodyguard</a><br>2 &#10;                            <a>Tragic Poet</a><br>4 &#10;                            <a>Pride of the Clouds</a><br>4 &#10;                            <a>Drift of Phantasms</a><br>4 &#10;                            <a>Celestial Ancient</a><br>2 &#10;                            <a>Sky Hussar</a><br><hr>20 creatures</td>&#10;<td>2 &#10;                            <a>Hanna, Ship's Navigator</a><br>4 &#10;                            <a>Standstill</a><br>2 &#10;                            <a>Mobilization</a><br>4 &#10;                            <a>Promise of Bunrei</a><br>2 &#10;                            <a>Sacred Mesa</a><br>3 &#10;                            <a>Flickering Ward</a><br><hr>17 other spells</td>&#10;</tr>&#10;</tbody></table>&#10;</td>&#10;</tr>&#10;</tbody></table>&#10;</td>&#10;<td></td>&#10;</tr>&#10;<tr>&#10;<td></td>&#10;<td></td>&#10;<td></td>&#10;</tr>&#10;</tbody></table>
+<section class="archive-deck" data-deck>
+<h2>Counter Magic – Legacy Legal</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (61)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>24 lands</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Plains">Plains</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Island">Island</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Hallowed+Fountain">Hallowed Fountain</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Tundra">Tundra</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Mishra%27s+Factory">Mishra's Factory</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Kjeldoran+Outpost">Kjeldoran Outpost</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Minamo%2C+School+at+Water%27s+Edge">Minamo, School at Water's Edge</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Prahv%2C+Spires+of+Order">Prahv, Spires of Order</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Miren%2C+the+Moaning+Well">Miren, the Moaning Well</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>20 creatures</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Benevolent+Bodyguard">Benevolent Bodyguard</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Tragic+Poet">Tragic Poet</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Pride+of+the+Clouds">Pride of the Clouds</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Drift+of+Phantasms">Drift of Phantasms</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Celestial+Ancient">Celestial Ancient</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Sky+Hussar">Sky Hussar</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>17 other spells</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Hanna%2C+Ship%27s+Navigator">Hanna, Ship's Navigator</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Standstill">Standstill</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Mobilization">Mobilization</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Promise+of+Bunrei">Promise of Bunrei</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Sacred+Mesa">Sacred Mesa</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Flickering+Ward">Flickering Ward</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 Due to its Dimir-aligned Transmute ability, the inclusion of Drift of Phantasms feels a bit like cheating (I originally had Soulsworn Jury in that slot), but it just fits so much better. It's a flying creature for Pride of the Clouds, and it Transmutes for many of the key cards, like Hanna and all three token-making Enchantments.
 
@@ -732,7 +819,49 @@ Remand seems very Azorius. Since you want to tap out on your turn so frequently 
 
 On Monday, Mark Rosewater said, “We wanted Azorius to be the essence of White/Blue with many of the tools of White/Blue, but without the mind-numbing boringness (for the opponent) that often ensues.” Uh oh. That means that if I want to be subversive, I have to put the “mind-numbing boringness” back in. To ensure that, I made the deck's win condition Ghosts of the Innocent. If Remand, Faith's Fetters, and Mark of Eviction don't slow the game down enough, the Ghosts sure will. If those don't work, your only alternative is to stall and stall and eventually run your opponent out of cards with Mikokoro and Skyscribing. Psychic Possession's card-draw is a “may” ability, which means you can avoid inadvertently decking yourself. You just have to be careful.
 
-<table class="deck">&#10;<tbody><tr>&#10;<td></td>&#10;<td></td>&#10;<td></td>&#10;</tr>&#10;<tr>&#10;<td></td>&#10;<td>&#10;<table class="deckcontent">&#10;<tbody><tr>&#10;<td>&#10;<div>slOwned – Standard Legal</div>&#10;<div></div>&#10;</td>&#10;<td><a href="https://web.archive.org/web/20070813205911/http://www.wizards.com/magic/samplehand.asp?x=mtgcom/daily/cm17&amp;decknum=3"><img alt="View a sample hand of this deck" src="https://i.ormos.uk/89/ee/89eebd5ce5d06d74c9ba059ac0595ba3e248212a27cb4e6d0fedc5dfc936cb40.gif"></a></td>&#10;</tr>&#10;<tr>&#10;<td colspan="2">&#10;<table>&#10;<tbody><tr>&#10;<td colspan="3">&#10;<p>Main Deck</p>&#10;<p>60 cards&#10;                          </p>&#10;</td>&#10;</tr>&#10;<tr>&#10;<td>6 &#10;                            <a>Island</a><br>6 &#10;                            <a>Plains</a><br>4 &#10;                            <a>Hallowed Fountain</a><br>4 &#10;                            <a>Adarkar Wastes</a><br>2 &#10;                            <a>Mikokoro, Center of the Sea</a><br>1 &#10;                            <a>Prahv, Spires of Order</a><br><hr>23 lands</td>&#10;<td>4 &#10;                            <a>Court Hussar</a><br>2 &#10;                            <a>Ghosts of the Innocent</a><br><hr>6 creatures</td>&#10;<td>4 &#10;                            <a>Remand</a><br>4 &#10;                            <a>Disrupting Shoal</a><br>3 &#10;                            <a>Psychic Possession</a><br>3 &#10;                            <a>Skyscribing</a><br>4 &#10;                            <a>Faith's Fetters</a><br>4 &#10;                            <a>Plumes of Peace</a><br>2 &#10;                            <a>Dream Leash</a><br>1 &#10;                            <a>Ocular Halo</a><br>3 &#10;                            <a>Three Dreams</a><br>3 &#10;                            <a>Mark of Eviction</a><br><hr>31 other spells</td>&#10;</tr>&#10;</tbody></table>&#10;</td>&#10;</tr>&#10;</tbody></table>&#10;</td>&#10;<td></td>&#10;</tr>&#10;<tr>&#10;<td></td>&#10;<td></td>&#10;<td></td>&#10;</tr>&#10;</tbody></table>
+<section class="archive-deck" data-deck>
+<h2>slOwned – Standard Legal</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>23 lands</h4>
+<ul>
+<li data-quantity="6"><span class="archive-deck-quantity">6</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Island">Island</a></li>
+<li data-quantity="6"><span class="archive-deck-quantity">6</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Plains">Plains</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Hallowed+Fountain">Hallowed Fountain</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Adarkar+Wastes">Adarkar Wastes</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Mikokoro%2C+Center+of+the+Sea">Mikokoro, Center of the Sea</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Prahv%2C+Spires+of+Order">Prahv, Spires of Order</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>6 creatures</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Court+Hussar">Court Hussar</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Ghosts+of+the+Innocent">Ghosts of the Innocent</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>31 other spells</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Remand">Remand</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Disrupting+Shoal">Disrupting Shoal</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Psychic+Possession">Psychic Possession</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Skyscribing">Skyscribing</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Faith%27s+Fetters">Faith's Fetters</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Plumes+of+Peace">Plumes of Peace</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Dream+Leash">Dream Leash</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Ocular+Halo">Ocular Halo</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Three+Dreams">Three Dreams</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Mark+of+Eviction">Mark of Eviction</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 There are other cards worth trying out, like Vision Skeins. With Psychic Possession on the table, Vision Skeins will draw you four cards for two mana, which is pretty spectacular. Unfortunately, I just ran out of room. Ghosts of the Innocent used to be Meishin, the Mind Cage, which works very well with what the deck is trying to do: fill up its hand and stall the opponent. In fact, many of the “Wisdom” cards from *Saviors of Kamigawa* would fit here. I'd try Presence of the Wise, Descendant of Kiyomaro, and Ivory Crane Netsuke. What better way to show your approval for the status quo than to reward yourself for having seven cards?
 

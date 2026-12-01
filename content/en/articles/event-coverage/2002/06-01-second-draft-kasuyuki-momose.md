@@ -119,126 +119,83 @@ Altogether, it's hard to fathom what Momose is trying to do. Of couse, two [Fier
 
 Faced with few options, Momose has essentially drafted a monowhite deck. He'll want to aim for threshold as much as he can to fully reallize the potential of his multiple [Vigilant Sentries](https://web.archive.org/web/20020601000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vigilant+Sentries), but without [Lithatog](https://web.archive.org/web/20020601000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lithatog), that's a tall order.
 
-#### Kazuyuki Momose
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (13)
-
-1 [Angelic Wall](https://web.archive.org/web/20020601000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAngelic%5D+%5BWall%5D) 2 [Aven Cloudchaser](https://web.archive.org/web/20020601000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAven%5D+%5BCloudchaser%5D) 1 [Major Teroh](https://web.archive.org/web/20020601000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMajor%5D+%5BTeroh%5D) 2 [Militant Monk](https://web.archive.org/web/20020601000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMilitant%5D+%5BMonk%5D) 1 [Benevolent Bodyguard](https://web.archive.org/web/20020601000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBenevolent%5D+%5BBodyguard%5D) 3 [Phantom Nomad](https://web.archive.org/web/20020601000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPhantom%5D+%5BNomad%5D) 3 [Vigilant Sentry](https://web.archive.org/web/20020601000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVigilant%5D+%5BSentry%5D) 
-
-##### Sorcery (1)
-
-1 [Firebolt](https://web.archive.org/web/20020601000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFirebolt%5D) 
-
-##### Instant (6)
-
-1 [Second Thoughts](https://web.archive.org/web/20020601000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSecond%5D+%5BThoughts%5D) 1 [Shelter](https://web.archive.org/web/20020601000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShelter%5D) 1 [Thermal Blast](https://web.archive.org/web/20020601000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThermal%5D+%5BBlast%5D) 2 [Fiery Temper](https://web.archive.org/web/20020601000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFiery%5D+%5BTemper%5D) 1 [Prismatic Strands](https://web.archive.org/web/20020601000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPrismatic%5D+%5BStrands%5D) 
-
-##### Enchantment (3)
-
-1 [Floating Shield](https://web.archive.org/web/20020601000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFloating%5D+%5BShield%5D) 1 [Crackling Club](https://web.archive.org/web/20020601000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrackling%5D+%5BClub%5D) 1 [Unquestioned Authority](https://web.archive.org/web/20020601000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUnquestioned%5D+%5BAuthority%5D) 
-
-##### Land (17)
-
-10 [Plains](https://web.archive.org/web/20020601000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 6 [Mountain](https://web.archive.org/web/20020601000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 1 [Ravaged Highlands](https://web.archive.org/web/20020601000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRavaged%5D+%5BHighlands%5D) 
-
-40 Cards 
-
-##### Sideboard (21)
-
-1 [Lithatog](https://web.archive.org/web/20020601000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLithatog%5D) 1 [Escape Artist](https://web.archive.org/web/20020601000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEscape%5D+%5BArtist%5D) 1 [Peek](https://web.archive.org/web/20020601000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPeek%5D) 1 [Touch of Invisibility](https://web.archive.org/web/20020601000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTouch%5D+%5Bof%5D+%5BInvisibility%5D) 1 [Zombie Assassin](https://web.archive.org/web/20020601000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BZombie%5D+%5BAssassin%5D) 1 [Dwarven Recruiter](https://web.archive.org/web/20020601000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDwarven%5D+%5BRecruiter%5D) 1 [Tremble](https://web.archive.org/web/20020601000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTremble%5D) 1 [Equal Treatment](https://web.archive.org/web/20020601000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEqual%5D+%5BTreatment%5D) 2 [Pay No Heed](https://web.archive.org/web/20020601000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPay%5D+%5BNo%5D+%5BHeed%5D) 1 [Flash of Defiance](https://web.archive.org/web/20020601000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlash%5D+%5Bof%5D+%5BDefiance%5D) 1 [Longhorn Firebeast](https://web.archive.org/web/20020601000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLonghorn%5D+%5BFirebeast%5D) 1 [Centaur Veteran](https://web.archive.org/web/20020601000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCentaur%5D+%5BVeteran%5D) 1 [Invigorating Falls](https://web.archive.org/web/20020601000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInvigorating%5D+%5BFalls%5D) 1 [Nantuko Cultivator](https://web.archive.org/web/20020601000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNantuko%5D+%5BCultivator%5D) 2 [Ember Shot](https://web.archive.org/web/20020601000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEmber%5D+%5BShot%5D) 1 [Flaring Pain](https://web.archive.org/web/20020601000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlaring%5D+%5BPain%5D) 1 [Liberated Dwarf](https://web.archive.org/web/20020601000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLiberated%5D+%5BDwarf%5D) 1 [Web of Inertia](https://web.archive.org/web/20020601000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWeb%5D+%5Bof%5D+%5BInertia%5D) 1 [Wormfang Newt](https://web.archive.org/web/20020601000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWormfang%5D+%5BNewt%5D) 
-
-##### White (21)
-
-1 [Angelic Wall](https://web.archive.org/web/20020601000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAngelic%5D+%5BWall%5D) 2 [Aven Cloudchaser](https://web.archive.org/web/20020601000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAven%5D+%5BCloudchaser%5D) 1 [Major Teroh](https://web.archive.org/web/20020601000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMajor%5D+%5BTeroh%5D) 2 [Militant Monk](https://web.archive.org/web/20020601000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMilitant%5D+%5BMonk%5D) 1 [Benevolent Bodyguard](https://web.archive.org/web/20020601000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBenevolent%5D+%5BBodyguard%5D) 3 [Phantom Nomad](https://web.archive.org/web/20020601000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPhantom%5D+%5BNomad%5D) 3 [Vigilant Sentry](https://web.archive.org/web/20020601000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVigilant%5D+%5BSentry%5D) 1 [Second Thoughts](https://web.archive.org/web/20020601000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSecond%5D+%5BThoughts%5D) 1 [Shelter](https://web.archive.org/web/20020601000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShelter%5D) 1 [Floating Shield](https://web.archive.org/web/20020601000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFloating%5D+%5BShield%5D) 1 [Prismatic Strands](https://web.archive.org/web/20020601000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPrismatic%5D+%5BStrands%5D) 1 [Unquestioned Authority](https://web.archive.org/web/20020601000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUnquestioned%5D+%5BAuthority%5D) 1 [Equal Treatment](https://web.archive.org/web/20020601000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEqual%5D+%5BTreatment%5D) 2 [Pay No Heed](https://web.archive.org/web/20020601000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPay%5D+%5BNo%5D+%5BHeed%5D) 
-
-##### Blue (5)
-
-1 [Escape Artist](https://web.archive.org/web/20020601000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEscape%5D+%5BArtist%5D) 1 [Peek](https://web.archive.org/web/20020601000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPeek%5D) 1 [Touch of Invisibility](https://web.archive.org/web/20020601000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTouch%5D+%5Bof%5D+%5BInvisibility%5D) 1 [Web of Inertia](https://web.archive.org/web/20020601000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWeb%5D+%5Bof%5D+%5BInertia%5D) 1 [Wormfang Newt](https://web.archive.org/web/20020601000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWormfang%5D+%5BNewt%5D) 
-
-##### Black (1)
-
-1 [Zombie Assassin](https://web.archive.org/web/20020601000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BZombie%5D+%5BAssassin%5D) 
-
-##### Red (13)
-
-1 [Firebolt](https://web.archive.org/web/20020601000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFirebolt%5D) 1 [Thermal Blast](https://web.archive.org/web/20020601000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThermal%5D+%5BBlast%5D) 1 [Crackling Club](https://web.archive.org/web/20020601000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrackling%5D+%5BClub%5D) 2 [Fiery Temper](https://web.archive.org/web/20020601000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFiery%5D+%5BTemper%5D) 1 [Dwarven Recruiter](https://web.archive.org/web/20020601000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDwarven%5D+%5BRecruiter%5D) 1 [Tremble](https://web.archive.org/web/20020601000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTremble%5D) 1 [Flash of Defiance](https://web.archive.org/web/20020601000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlash%5D+%5Bof%5D+%5BDefiance%5D) 1 [Longhorn Firebeast](https://web.archive.org/web/20020601000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLonghorn%5D+%5BFirebeast%5D) 2 [Ember Shot](https://web.archive.org/web/20020601000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEmber%5D+%5BShot%5D) 1 [Flaring Pain](https://web.archive.org/web/20020601000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlaring%5D+%5BPain%5D) 1 [Liberated Dwarf](https://web.archive.org/web/20020601000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLiberated%5D+%5BDwarf%5D) 
-
-##### Green (3)
-
-1 [Centaur Veteran](https://web.archive.org/web/20020601000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCentaur%5D+%5BVeteran%5D) 1 [Invigorating Falls](https://web.archive.org/web/20020601000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInvigorating%5D+%5BFalls%5D) 1 [Nantuko Cultivator](https://web.archive.org/web/20020601000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNantuko%5D+%5BCultivator%5D) 
-
-##### Multi colored (1)
-
-1 [Lithatog](https://web.archive.org/web/20020601000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLithatog%5D) 
-
-##### Colorless (17)
-
-10 [Plains](https://web.archive.org/web/20020601000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 6 [Mountain](https://web.archive.org/web/20020601000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 1 [Ravaged Highlands](https://web.archive.org/web/20020601000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRavaged%5D+%5BHighlands%5D) 
-
-61 Cards 
-
-##### 1 (7)
-
-1 [Benevolent Bodyguard](https://web.archive.org/web/20020601000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBenevolent%5D+%5BBodyguard%5D) 1 [Firebolt](https://web.archive.org/web/20020601000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFirebolt%5D) 1 [Crackling Club](https://web.archive.org/web/20020601000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrackling%5D+%5BClub%5D) 1 [Peek](https://web.archive.org/web/20020601000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPeek%5D) 2 [Pay No Heed](https://web.archive.org/web/20020601000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPay%5D+%5BNo%5D+%5BHeed%5D) 1 [Liberated Dwarf](https://web.archive.org/web/20020601000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLiberated%5D+%5BDwarf%5D) 
-
-##### 2 (11)
-
-1 [Angelic Wall](https://web.archive.org/web/20020601000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAngelic%5D+%5BWall%5D) 3 [Phantom Nomad](https://web.archive.org/web/20020601000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPhantom%5D+%5BNomad%5D) 1 [Shelter](https://web.archive.org/web/20020601000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShelter%5D) 1 [Escape Artist](https://web.archive.org/web/20020601000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEscape%5D+%5BArtist%5D) 1 [Tremble](https://web.archive.org/web/20020601000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTremble%5D) 1 [Equal Treatment](https://web.archive.org/web/20020601000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEqual%5D+%5BTreatment%5D) 1 [Flash of Defiance](https://web.archive.org/web/20020601000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlash%5D+%5Bof%5D+%5BDefiance%5D) 1 [Flaring Pain](https://web.archive.org/web/20020601000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlaring%5D+%5BPain%5D) 1 [Wormfang Newt](https://web.archive.org/web/20020601000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWormfang%5D+%5BNewt%5D) 
-
-##### 3 (14)
-
-2 [Militant Monk](https://web.archive.org/web/20020601000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMilitant%5D+%5BMonk%5D) 3 [Vigilant Sentry](https://web.archive.org/web/20020601000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVigilant%5D+%5BSentry%5D) 1 [Floating Shield](https://web.archive.org/web/20020601000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFloating%5D+%5BShield%5D) 2 [Fiery Temper](https://web.archive.org/web/20020601000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFiery%5D+%5BTemper%5D) 1 [Prismatic Strands](https://web.archive.org/web/20020601000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPrismatic%5D+%5BStrands%5D) 1 [Unquestioned Authority](https://web.archive.org/web/20020601000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUnquestioned%5D+%5BAuthority%5D) 1 [Lithatog](https://web.archive.org/web/20020601000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLithatog%5D) 1 [Dwarven Recruiter](https://web.archive.org/web/20020601000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDwarven%5D+%5BRecruiter%5D) 1 [Longhorn Firebeast](https://web.archive.org/web/20020601000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLonghorn%5D+%5BFirebeast%5D) 1 [Web of Inertia](https://web.archive.org/web/20020601000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWeb%5D+%5Bof%5D+%5BInertia%5D) 
-
-##### 4 (6)
-
-2 [Aven Cloudchaser](https://web.archive.org/web/20020601000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAven%5D+%5BCloudchaser%5D) 1 [Major Teroh](https://web.archive.org/web/20020601000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMajor%5D+%5BTeroh%5D) 1 [Touch of Invisibility](https://web.archive.org/web/20020601000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTouch%5D+%5Bof%5D+%5BInvisibility%5D) 1 [Invigorating Falls](https://web.archive.org/web/20020601000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInvigorating%5D+%5BFalls%5D) 1 [Nantuko Cultivator](https://web.archive.org/web/20020601000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNantuko%5D+%5BCultivator%5D) 
-
-##### 5 (3)
-
-1 [Second Thoughts](https://web.archive.org/web/20020601000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSecond%5D+%5BThoughts%5D) 1 [Thermal Blast](https://web.archive.org/web/20020601000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThermal%5D+%5BBlast%5D) 1 [Zombie Assassin](https://web.archive.org/web/20020601000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BZombie%5D+%5BAssassin%5D) 
-
-##### 6 (1)
-
-1 [Centaur Veteran](https://web.archive.org/web/20020601000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCentaur%5D+%5BVeteran%5D) 
-
-##### 7 (2)
-
-2 [Ember Shot](https://web.archive.org/web/20020601000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEmber%5D+%5BShot%5D) 
-
-44 Cards 
-
-##### Common (53)
-
-10 [Plains](https://web.archive.org/web/20020601000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 6 [Mountain](https://web.archive.org/web/20020601000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 1 [Ravaged Highlands](https://web.archive.org/web/20020601000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRavaged%5D+%5BHighlands%5D) 1 [Angelic Wall](https://web.archive.org/web/20020601000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAngelic%5D+%5BWall%5D) 2 [Aven Cloudchaser](https://web.archive.org/web/20020601000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAven%5D+%5BCloudchaser%5D) 2 [Militant Monk](https://web.archive.org/web/20020601000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMilitant%5D+%5BMonk%5D) 1 [Benevolent Bodyguard](https://web.archive.org/web/20020601000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBenevolent%5D+%5BBodyguard%5D) 3 [Phantom Nomad](https://web.archive.org/web/20020601000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPhantom%5D+%5BNomad%5D) 3 [Vigilant Sentry](https://web.archive.org/web/20020601000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVigilant%5D+%5BSentry%5D) 1 [Second Thoughts](https://web.archive.org/web/20020601000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSecond%5D+%5BThoughts%5D) 1 [Shelter](https://web.archive.org/web/20020601000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShelter%5D) 1 [Thermal Blast](https://web.archive.org/web/20020601000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThermal%5D+%5BBlast%5D) 1 [Floating Shield](https://web.archive.org/web/20020601000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFloating%5D+%5BShield%5D) 1 [Crackling Club](https://web.archive.org/web/20020601000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrackling%5D+%5BClub%5D) 2 [Fiery Temper](https://web.archive.org/web/20020601000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFiery%5D+%5BTemper%5D) 1 [Prismatic Strands](https://web.archive.org/web/20020601000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPrismatic%5D+%5BStrands%5D) 1 [Escape Artist](https://web.archive.org/web/20020601000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEscape%5D+%5BArtist%5D) 1 [Peek](https://web.archive.org/web/20020601000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPeek%5D) 1 [Touch of Invisibility](https://web.archive.org/web/20020601000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTouch%5D+%5Bof%5D+%5BInvisibility%5D) 1 [Zombie Assassin](https://web.archive.org/web/20020601000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BZombie%5D+%5BAssassin%5D) 1 [Tremble](https://web.archive.org/web/20020601000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTremble%5D) 2 [Pay No Heed](https://web.archive.org/web/20020601000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPay%5D+%5BNo%5D+%5BHeed%5D) 1 [Flash of Defiance](https://web.archive.org/web/20020601000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlash%5D+%5Bof%5D+%5BDefiance%5D) 1 [Longhorn Firebeast](https://web.archive.org/web/20020601000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLonghorn%5D+%5BFirebeast%5D) 1 [Centaur Veteran](https://web.archive.org/web/20020601000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCentaur%5D+%5BVeteran%5D) 1 [Invigorating Falls](https://web.archive.org/web/20020601000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInvigorating%5D+%5BFalls%5D) 2 [Ember Shot](https://web.archive.org/web/20020601000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEmber%5D+%5BShot%5D) 1 [Flaring Pain](https://web.archive.org/web/20020601000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlaring%5D+%5BPain%5D) 1 [Liberated Dwarf](https://web.archive.org/web/20020601000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLiberated%5D+%5BDwarf%5D) 1 [Wormfang Newt](https://web.archive.org/web/20020601000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWormfang%5D+%5BNewt%5D) 
-
-##### Uncommon (7)
-
-1 [Firebolt](https://web.archive.org/web/20020601000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFirebolt%5D) 1 [Unquestioned Authority](https://web.archive.org/web/20020601000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUnquestioned%5D+%5BAuthority%5D) 1 [Lithatog](https://web.archive.org/web/20020601000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLithatog%5D) 1 [Dwarven Recruiter](https://web.archive.org/web/20020601000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDwarven%5D+%5BRecruiter%5D) 1 [Equal Treatment](https://web.archive.org/web/20020601000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEqual%5D+%5BTreatment%5D) 1 [Nantuko Cultivator](https://web.archive.org/web/20020601000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNantuko%5D+%5BCultivator%5D) 1 [Web of Inertia](https://web.archive.org/web/20020601000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWeb%5D+%5Bof%5D+%5BInertia%5D) 
-
-##### Rare (1)
-
-1 [Major Teroh](https://web.archive.org/web/20020601000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMajor%5D+%5BTeroh%5D) 
-
-61 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Plains)
-
-[Deal Another Hand](https://web.archive.org/web/20020601000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Plains)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Unquestioned+Authority)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Plains)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Thermal+Blast)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Vigilant+Sentry)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Fiery+Temper)
-
-a:38:{i:0;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"10";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Plains";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"6";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Mountain";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Ravaged Highlands";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Angelic Wall";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Aven Cloudchaser";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Major Teroh";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Militant Monk";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Benevolent Bodyguard";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Phantom Nomad";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Vigilant Sentry";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Second Thoughts";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:7:"Shelter";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Firebolt";s:22:"field\_card\_image\_front";a:0:{}}}i:13;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Thermal Blast";s:22:"field\_card\_image\_front";a:0:{}}}i:14;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Floating Shield";s:22:"field\_card\_image\_front";a:0:{}}}i:15;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Crackling Club";s:22:"field\_card\_image\_front";a:0:{}}}i:16;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Fiery Temper";s:22:"field\_card\_image\_front";a:0:{}}}i:17;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Prismatic Strands";s:22:"field\_card\_image\_front";a:0:{}}}i:18;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:22:"Unquestioned Authority";s:22:"field\_card\_image\_front";a:0:{}}}i:19;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Lithatog";s:22:"field\_card\_image\_front";a:0:{}}}i:20;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Escape Artist";s:22:"field\_card\_image\_front";a:0:{}}}i:21;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:4:"Peek";s:22:"field\_card\_image\_front";a:0:{}}}i:22;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:21:"Touch of Invisibility";s:22:"field\_card\_image\_front";a:0:{}}}i:23;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Zombie Assassin";s:22:"field\_card\_image\_front";a:0:{}}}i:24;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Dwarven Recruiter";s:22:"field\_card\_image\_front";a:0:{}}}i:25;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:7:"Tremble";s:22:"field\_card\_image\_front";a:0:{}}}i:26;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Equal Treatment";s:22:"field\_card\_image\_front";a:0:{}}}i:27;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Pay No Heed";s:22:"field\_card\_image\_front";a:0:{}}}i:28;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Flash of Defiance";s:22:"field\_card\_image\_front";a:0:{}}}i:29;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Longhorn Firebeast";s:22:"field\_card\_image\_front";a:0:{}}}i:30;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Centaur Veteran";s:22:"field\_card\_image\_front";a:0:{}}}i:31;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Invigorating Falls";s:22:"field\_card\_image\_front";a:0:{}}}i:32;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Nantuko Cultivator";s:22:"field\_card\_image\_front";a:0:{}}}i:33;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Ember Shot";s:22:"field\_card\_image\_front";a:0:{}}}i:34;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Flaring Pain";s:22:"field\_card\_image\_front";a:0:{}}}i:35;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Liberated Dwarf";s:22:"field\_card\_image\_front";a:0:{}}}i:36;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Web of Inertia";s:22:"field\_card\_image\_front";a:0:{}}}i:37;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Wormfang Newt";s:22:"field\_card\_image\_front";a:0:{}}}}
+<section class="archive-deck" data-deck id="kazuyuki_momose">
+<h2>Kazuyuki Momose</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (40)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (13)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAngelic%5D+%5BWall%5D">Angelic Wall</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAven%5D+%5BCloudchaser%5D">Aven Cloudchaser</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMajor%5D+%5BTeroh%5D">Major Teroh</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMilitant%5D+%5BMonk%5D">Militant Monk</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBenevolent%5D+%5BBodyguard%5D">Benevolent Bodyguard</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPhantom%5D+%5BNomad%5D">Phantom Nomad</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVigilant%5D+%5BSentry%5D">Vigilant Sentry</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (1)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFirebolt%5D">Firebolt</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (6)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSecond%5D+%5BThoughts%5D">Second Thoughts</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShelter%5D">Shelter</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThermal%5D+%5BBlast%5D">Thermal Blast</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFiery%5D+%5BTemper%5D">Fiery Temper</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPrismatic%5D+%5BStrands%5D">Prismatic Strands</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (3)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFloating%5D+%5BShield%5D">Floating Shield</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrackling%5D+%5BClub%5D">Crackling Club</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUnquestioned%5D+%5BAuthority%5D">Unquestioned Authority</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (17)</h4>
+<ul>
+<li data-quantity="10"><span class="archive-deck-quantity">10</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D">Plains</a></li>
+<li data-quantity="6"><span class="archive-deck-quantity">6</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D">Mountain</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRavaged%5D+%5BHighlands%5D">Ravaged Highlands</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (21)</h3>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLithatog%5D">Lithatog</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEscape%5D+%5BArtist%5D">Escape Artist</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPeek%5D">Peek</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTouch%5D+%5Bof%5D+%5BInvisibility%5D">Touch of Invisibility</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BZombie%5D+%5BAssassin%5D">Zombie Assassin</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDwarven%5D+%5BRecruiter%5D">Dwarven Recruiter</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTremble%5D">Tremble</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEqual%5D+%5BTreatment%5D">Equal Treatment</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPay%5D+%5BNo%5D+%5BHeed%5D">Pay No Heed</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlash%5D+%5Bof%5D+%5BDefiance%5D">Flash of Defiance</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLonghorn%5D+%5BFirebeast%5D">Longhorn Firebeast</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCentaur%5D+%5BVeteran%5D">Centaur Veteran</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInvigorating%5D+%5BFalls%5D">Invigorating Falls</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNantuko%5D+%5BCultivator%5D">Nantuko Cultivator</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEmber%5D+%5BShot%5D">Ember Shot</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlaring%5D+%5BPain%5D">Flaring Pain</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLiberated%5D+%5BDwarf%5D">Liberated Dwarf</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWeb%5D+%5Bof%5D+%5BInertia%5D">Web of Inertia</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWormfang%5D+%5BNewt%5D">Wormfang Newt</a></li>
+</ul>
+</div>
+</div>
+</div>
+</section>

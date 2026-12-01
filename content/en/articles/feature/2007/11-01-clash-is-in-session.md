@@ -82,109 +82,58 @@ As I combed over the *Lorwyn* spoiler, one subset of clash cards stood out immed
 
 As a finisher, I wanted to use another card that reaps the benefits of all the library manipulation: [Intet, the Dreamer](https://web.archive.org/web/20071101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Intet%2C+the+Dreamer). Like all the gold Dragons from *Planar Chaos* (and the *Invasion* Dragons before them), Intet has a nifty ability that triggers when she deals combat damage to an opponent. In Intet's case, you get to pay ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless2.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif) and remove the top card of your library from the game. You can play this card without paying its mana cost as long as Intet is in play. This way, you can get a "free" card whenever you attack. You might say she's a flyer full of discounts. He doesn't work all that well with [Molten Disaster](https://web.archive.org/web/20071101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Molten+Disaster), though (or any X spell, for that matter—X will always be zero for cards removed this way), and she requires a large investment considering you can get a similar deal from, say, [Thieving Magpie](https://web.archive.org/web/20071101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thieving+Magpie). However, the main appeal of Intet—the hook, the dream, if you will—is the potential to get huge savings on some high-powered spell. You know, like [Time Stretch](https://web.archive.org/web/20071101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Time+Stretch). If you can pull this off, you can take your two extra turns with your 6/6 flyer, connecting each time (I presume, if you hit the first time), for a total of 18 damage. All you have to do is figure out some way to do the final 2, with [Lash Out](https://web.archive.org/web/20071101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lash+Out), [Molten Disaster](https://web.archive.org/web/20071101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Molten+Disaster), and [Triskelavus](https://web.archive.org/web/20071101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Triskelavus) being the likeliest (only) candidates for this job.
 
-#### Harmful Intet
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (4)
-
-3 [Intet, the Dreamer](https://web.archive.org/web/20071101000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIntet,%5D+%5Bthe%5D+%5BDreamer%5D) 1 [Triskelavus](https://web.archive.org/web/20071101000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTriskelavus%5D) 
-
-##### Sorcery (14)
-
-4 [Ponder](https://web.archive.org/web/20071101000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPonder%5D) 4 [Foresee](https://web.archive.org/web/20071101000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForesee%5D) 3 [Molten Disaster](https://web.archive.org/web/20071101000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMolten%5D+%5BDisaster%5D) 3 [Time Stretch](https://web.archive.org/web/20071101000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTime%5D+%5BStretch%5D) 
-
-##### Instant (14)
-
-4 [Broken Ambitions](https://web.archive.org/web/20071101000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBroken%5D+%5BAmbitions%5D) 4 [Lash Out](https://web.archive.org/web/20071101000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLash%5D+%5BOut%5D) 3 [Whirlpool Whelm](https://web.archive.org/web/20071101000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWhirlpool%5D+%5BWhelm%5D) 3 [Scattering Stroke](https://web.archive.org/web/20071101000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScattering%5D+%5BStroke%5D) 
-
-##### Artifact (4)
-
-4 [Prismatic Lens](https://web.archive.org/web/20071101000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPrismatic%5D+%5BLens%5D) 
-
-##### Land (24)
-
-7 [Island](https://web.archive.org/web/20071101000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 6 [Mountain](https://web.archive.org/web/20071101000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 4 [Shivan Reef](https://web.archive.org/web/20071101000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShivan%5D+%5BReef%5D) 4 [Vivid Creek](https://web.archive.org/web/20071101000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVivid%5D+%5BCreek%5D) 2 [Tolaria West](https://web.archive.org/web/20071101000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTolaria%5D+%5BWest%5D) 1 [Academy Ruins](https://web.archive.org/web/20071101000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAcademy%5D+%5BRuins%5D) 
-
-60 Cards 
-
-##### Blue (21)
-
-4 [Ponder](https://web.archive.org/web/20071101000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPonder%5D) 4 [Broken Ambitions](https://web.archive.org/web/20071101000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBroken%5D+%5BAmbitions%5D) 3 [Whirlpool Whelm](https://web.archive.org/web/20071101000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWhirlpool%5D+%5BWhelm%5D) 3 [Scattering Stroke](https://web.archive.org/web/20071101000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScattering%5D+%5BStroke%5D) 4 [Foresee](https://web.archive.org/web/20071101000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForesee%5D) 3 [Time Stretch](https://web.archive.org/web/20071101000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTime%5D+%5BStretch%5D) 
-
-##### Red (7)
-
-4 [Lash Out](https://web.archive.org/web/20071101000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLash%5D+%5BOut%5D) 3 [Molten Disaster](https://web.archive.org/web/20071101000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMolten%5D+%5BDisaster%5D) 
-
-##### Multi colored (3)
-
-3 [Intet, the Dreamer](https://web.archive.org/web/20071101000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIntet,%5D+%5Bthe%5D+%5BDreamer%5D) 
-
-##### Colorless (29)
-
-7 [Island](https://web.archive.org/web/20071101000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 6 [Mountain](https://web.archive.org/web/20071101000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 4 [Shivan Reef](https://web.archive.org/web/20071101000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShivan%5D+%5BReef%5D) 4 [Vivid Creek](https://web.archive.org/web/20071101000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVivid%5D+%5BCreek%5D) 2 [Tolaria West](https://web.archive.org/web/20071101000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTolaria%5D+%5BWest%5D) 1 [Academy Ruins](https://web.archive.org/web/20071101000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAcademy%5D+%5BRuins%5D) 1 [Triskelavus](https://web.archive.org/web/20071101000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTriskelavus%5D) 4 [Prismatic Lens](https://web.archive.org/web/20071101000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPrismatic%5D+%5BLens%5D) 
-
-60 Cards 
-
-##### 1 (8)
-
-4 [Ponder](https://web.archive.org/web/20071101000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPonder%5D) 4 [Broken Ambitions](https://web.archive.org/web/20071101000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBroken%5D+%5BAmbitions%5D) 
-
-##### 2 (14)
-
-4 [Lash Out](https://web.archive.org/web/20071101000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLash%5D+%5BOut%5D) 3 [Whirlpool Whelm](https://web.archive.org/web/20071101000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWhirlpool%5D+%5BWhelm%5D) 4 [Prismatic Lens](https://web.archive.org/web/20071101000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPrismatic%5D+%5BLens%5D) 3 [Molten Disaster](https://web.archive.org/web/20071101000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMolten%5D+%5BDisaster%5D) 
-
-##### 4 (7)
-
-3 [Scattering Stroke](https://web.archive.org/web/20071101000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScattering%5D+%5BStroke%5D) 4 [Foresee](https://web.archive.org/web/20071101000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForesee%5D) 
-
-##### 6 (3)
-
-3 [Intet, the Dreamer](https://web.archive.org/web/20071101000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIntet,%5D+%5Bthe%5D+%5BDreamer%5D) 
-
-##### 7 (1)
-
-1 [Triskelavus](https://web.archive.org/web/20071101000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTriskelavus%5D) 
-
-##### 10 (3)
-
-3 [Time Stretch](https://web.archive.org/web/20071101000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTime%5D+%5BStretch%5D) 
-
-36 Cards 
-
-##### Common (36)
-
-7 [Island](https://web.archive.org/web/20071101000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 6 [Mountain](https://web.archive.org/web/20071101000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 4 [Ponder](https://web.archive.org/web/20071101000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPonder%5D) 4 [Broken Ambitions](https://web.archive.org/web/20071101000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBroken%5D+%5BAmbitions%5D) 4 [Lash Out](https://web.archive.org/web/20071101000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLash%5D+%5BOut%5D) 3 [Whirlpool Whelm](https://web.archive.org/web/20071101000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWhirlpool%5D+%5BWhelm%5D) 4 [Prismatic Lens](https://web.archive.org/web/20071101000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPrismatic%5D+%5BLens%5D) 4 [Foresee](https://web.archive.org/web/20071101000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForesee%5D) 
-
-##### Uncommon (7)
-
-4 [Vivid Creek](https://web.archive.org/web/20071101000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVivid%5D+%5BCreek%5D) 3 [Scattering Stroke](https://web.archive.org/web/20071101000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScattering%5D+%5BStroke%5D) 
-
-##### Rare (17)
-
-4 [Shivan Reef](https://web.archive.org/web/20071101000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShivan%5D+%5BReef%5D) 2 [Tolaria West](https://web.archive.org/web/20071101000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTolaria%5D+%5BWest%5D) 1 [Academy Ruins](https://web.archive.org/web/20071101000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAcademy%5D+%5BRuins%5D) 3 [Intet, the Dreamer](https://web.archive.org/web/20071101000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIntet,%5D+%5Bthe%5D+%5BDreamer%5D) 1 [Triskelavus](https://web.archive.org/web/20071101000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTriskelavus%5D) 3 [Molten Disaster](https://web.archive.org/web/20071101000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMolten%5D+%5BDisaster%5D) 3 [Time Stretch](https://web.archive.org/web/20071101000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTime%5D+%5BStretch%5D) 
-
-60 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-
-[Deal Another Hand](https://web.archive.org/web/20071101000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Molten+Disaster)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Broken+Ambitions)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Intet%2C+the+Dreamer)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Shivan+Reef)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Triskelavus)
-
-a:17:{i:0;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"7";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Island";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"6";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Mountain";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Shivan Reef";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Vivid Creek";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Tolaria West";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Academy Ruins";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Intet, the Dreamer";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Triskelavus";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Ponder";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Broken Ambitions";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Lash Out";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Whirlpool Whelm";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Prismatic Lens";s:22:"field\_card\_image\_front";a:0:{}}}i:13;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Scattering Stroke";s:22:"field\_card\_image\_front";a:0:{}}}i:14;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:7:"Foresee";s:22:"field\_card\_image\_front";a:0:{}}}i:15;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Molten Disaster";s:22:"field\_card\_image\_front";a:0:{}}}i:16;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Time Stretch";s:22:"field\_card\_image\_front";a:0:{}}}} 
+<section class="archive-deck" data-deck id="harmful_intet">
+<h2>Harmful Intet</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (4)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIntet,%5D+%5Bthe%5D+%5BDreamer%5D">Intet, the Dreamer</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTriskelavus%5D">Triskelavus</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (14)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPonder%5D">Ponder</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForesee%5D">Foresee</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMolten%5D+%5BDisaster%5D">Molten Disaster</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTime%5D+%5BStretch%5D">Time Stretch</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (14)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBroken%5D+%5BAmbitions%5D">Broken Ambitions</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLash%5D+%5BOut%5D">Lash Out</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWhirlpool%5D+%5BWhelm%5D">Whirlpool Whelm</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScattering%5D+%5BStroke%5D">Scattering Stroke</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPrismatic%5D+%5BLens%5D">Prismatic Lens</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (24)</h4>
+<ul>
+<li data-quantity="7"><span class="archive-deck-quantity">7</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D">Island</a></li>
+<li data-quantity="6"><span class="archive-deck-quantity">6</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D">Mountain</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShivan%5D+%5BReef%5D">Shivan Reef</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVivid%5D+%5BCreek%5D">Vivid Creek</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTolaria%5D+%5BWest%5D">Tolaria West</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAcademy%5D+%5BRuins%5D">Academy Ruins</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 Of course, if you leave Standard, you gain access to all sorts of goodies: [Brainstorm](https://web.archive.org/web/20071101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Brainstorm), [Scroll Rack](https://web.archive.org/web/20071101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scroll+Rack), [Sylvan Library](https://web.archive.org/web/20071101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sylvan+Library), and [Mystical Tutor](https://web.archive.org/web/20071101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mystical+Tutor), to name just a few.
 
@@ -202,105 +151,57 @@ Besides that new twist on an old combo, there are other ways to wreak havoc with
 
 The threat of deathtouch—either from [Gilt-Leaf Ambush](https://web.archive.org/web/20071101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gilt-Leaf+Ambush), [Lace with Moonglove](https://web.archive.org/web/20071101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lace+with+Moonglove), [Thornweald Archer](https://web.archive.org/web/20071101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thornweald+Archer)s, or the pack of [Wren's Run Packmaster](https://web.archive.org/web/20071101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wren%27s+Run+Packmaster)—ought to make attacking an unappealing option for you opponent. This just makes [Nath's Elite](https://web.archive.org/web/20071101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nath%27s+Elite) more effective.
 
-#### Clashical Gas
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (25)
-
-4 [Llanowar Elves](https://web.archive.org/web/20071101000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLlanowar%5D+%5BElves%5D) 3 [Boreal Druid](https://web.archive.org/web/20071101000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBoreal%5D+%5BDruid%5D) 4 [Thornweald Archer](https://web.archive.org/web/20071101000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThornweald%5D+%5BArcher%5D) 3 [Elvish Harbinger](https://web.archive.org/web/20071101000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElvish%5D+%5BHarbinger%5D) 2 [Gilt-Leaf Seer](https://web.archive.org/web/20071101000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGilt-Leaf%5D+%5BSeer%5D) 1 [Imperious Perfect](https://web.archive.org/web/20071101000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BImperious%5D+%5BPerfect%5D) 2 [Immaculate Magistrate](https://web.archive.org/web/20071101000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BImmaculate%5D+%5BMagistrate%5D) 1 [Wren's Run Packmaster](https://web.archive.org/web/20071101000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWren%5D+%5BRun%5D+%5BPackmaster%5D) 4 [Nath's Elite](https://web.archive.org/web/20071101000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNath%5D+%5BElite%5D) 1 [Allosaurus Rider](https://web.archive.org/web/20071101000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAllosaurus%5D+%5BRider%5D) 
-
-##### Instant (7)
-
-4 [Fistful of Force](https://web.archive.org/web/20071101000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFistful%5D+%5Bof%5D+%5BForce%5D) 3 [Lace with Moonglove](https://web.archive.org/web/20071101000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLace%5D+%5Bwith%5D+%5BMoonglove%5D) 
-
-##### Enchantment (1)
-
-1 [Epic Proportions](https://web.archive.org/web/20071101000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEpic%5D+%5BProportions%5D) 
-
-##### Land (23)
-
-22 [Forest](https://web.archive.org/web/20071101000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 1 [Pendelhaven](https://web.archive.org/web/20071101000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPendelhaven%5D) 
-
-##### Tribal instant (4)
-
-4 [Gilt-Leaf Ambush](https://web.archive.org/web/20071101000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGilt-Leaf%5D+%5BAmbush%5D) 
-
-60 Cards 
-
-##### Green (37)
-
-4 [Llanowar Elves](https://web.archive.org/web/20071101000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLlanowar%5D+%5BElves%5D) 3 [Boreal Druid](https://web.archive.org/web/20071101000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBoreal%5D+%5BDruid%5D) 4 [Thornweald Archer](https://web.archive.org/web/20071101000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThornweald%5D+%5BArcher%5D) 3 [Elvish Harbinger](https://web.archive.org/web/20071101000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElvish%5D+%5BHarbinger%5D) 2 [Gilt-Leaf Seer](https://web.archive.org/web/20071101000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGilt-Leaf%5D+%5BSeer%5D) 1 [Imperious Perfect](https://web.archive.org/web/20071101000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BImperious%5D+%5BPerfect%5D) 2 [Immaculate Magistrate](https://web.archive.org/web/20071101000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BImmaculate%5D+%5BMagistrate%5D) 1 [Wren's Run Packmaster](https://web.archive.org/web/20071101000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWren%5D+%5BRun%5D+%5BPackmaster%5D) 4 [Nath's Elite](https://web.archive.org/web/20071101000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNath%5D+%5BElite%5D) 1 [Allosaurus Rider](https://web.archive.org/web/20071101000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAllosaurus%5D+%5BRider%5D) 4 [Fistful of Force](https://web.archive.org/web/20071101000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFistful%5D+%5Bof%5D+%5BForce%5D) 4 [Gilt-Leaf Ambush](https://web.archive.org/web/20071101000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGilt-Leaf%5D+%5BAmbush%5D) 3 [Lace with Moonglove](https://web.archive.org/web/20071101000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLace%5D+%5Bwith%5D+%5BMoonglove%5D) 1 [Epic Proportions](https://web.archive.org/web/20071101000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEpic%5D+%5BProportions%5D) 
-
-##### Colorless (23)
-
-22 [Forest](https://web.archive.org/web/20071101000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 1 [Pendelhaven](https://web.archive.org/web/20071101000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPendelhaven%5D) 
-
-60 Cards 
-
-##### 1 (7)
-
-4 [Llanowar Elves](https://web.archive.org/web/20071101000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLlanowar%5D+%5BElves%5D) 3 [Boreal Druid](https://web.archive.org/web/20071101000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBoreal%5D+%5BDruid%5D) 
-
-##### 2 (8)
-
-4 [Thornweald Archer](https://web.archive.org/web/20071101000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThornweald%5D+%5BArcher%5D) 4 [Fistful of Force](https://web.archive.org/web/20071101000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFistful%5D+%5Bof%5D+%5BForce%5D) 
-
-##### 3 (13)
-
-3 [Elvish Harbinger](https://web.archive.org/web/20071101000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElvish%5D+%5BHarbinger%5D) 2 [Gilt-Leaf Seer](https://web.archive.org/web/20071101000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGilt-Leaf%5D+%5BSeer%5D) 1 [Imperious Perfect](https://web.archive.org/web/20071101000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BImperious%5D+%5BPerfect%5D) 4 [Gilt-Leaf Ambush](https://web.archive.org/web/20071101000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGilt-Leaf%5D+%5BAmbush%5D) 3 [Lace with Moonglove](https://web.archive.org/web/20071101000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLace%5D+%5Bwith%5D+%5BMoonglove%5D) 
-
-##### 4 (3)
-
-2 [Immaculate Magistrate](https://web.archive.org/web/20071101000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BImmaculate%5D+%5BMagistrate%5D) 1 [Wren's Run Packmaster](https://web.archive.org/web/20071101000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWren%5D+%5BRun%5D+%5BPackmaster%5D) 
-
-##### 5 (4)
-
-4 [Nath's Elite](https://web.archive.org/web/20071101000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNath%5D+%5BElite%5D) 
-
-##### 6 (1)
-
-1 [Epic Proportions](https://web.archive.org/web/20071101000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEpic%5D+%5BProportions%5D) 
-
-##### 7 (1)
-
-1 [Allosaurus Rider](https://web.archive.org/web/20071101000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAllosaurus%5D+%5BRider%5D) 
-
-37 Cards 
-
-##### Common (50)
-
-22 [Forest](https://web.archive.org/web/20071101000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 4 [Llanowar Elves](https://web.archive.org/web/20071101000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLlanowar%5D+%5BElves%5D) 3 [Boreal Druid](https://web.archive.org/web/20071101000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBoreal%5D+%5BDruid%5D) 4 [Thornweald Archer](https://web.archive.org/web/20071101000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThornweald%5D+%5BArcher%5D) 2 [Gilt-Leaf Seer](https://web.archive.org/web/20071101000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGilt-Leaf%5D+%5BSeer%5D) 4 [Nath's Elite](https://web.archive.org/web/20071101000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNath%5D+%5BElite%5D) 4 [Fistful of Force](https://web.archive.org/web/20071101000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFistful%5D+%5Bof%5D+%5BForce%5D) 4 [Gilt-Leaf Ambush](https://web.archive.org/web/20071101000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGilt-Leaf%5D+%5BAmbush%5D) 3 [Lace with Moonglove](https://web.archive.org/web/20071101000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLace%5D+%5Bwith%5D+%5BMoonglove%5D) 
-
-##### Uncommon (4)
-
-3 [Elvish Harbinger](https://web.archive.org/web/20071101000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElvish%5D+%5BHarbinger%5D) 1 [Imperious Perfect](https://web.archive.org/web/20071101000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BImperious%5D+%5BPerfect%5D) 
-
-##### Rare (6)
-
-1 [Pendelhaven](https://web.archive.org/web/20071101000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPendelhaven%5D) 2 [Immaculate Magistrate](https://web.archive.org/web/20071101000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BImmaculate%5D+%5BMagistrate%5D) 1 [Wren's Run Packmaster](https://web.archive.org/web/20071101000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWren%5D+%5BRun%5D+%5BPackmaster%5D) 1 [Allosaurus Rider](https://web.archive.org/web/20071101000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAllosaurus%5D+%5BRider%5D) 1 [Epic Proportions](https://web.archive.org/web/20071101000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEpic%5D+%5BProportions%5D) 
-
-60 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-
-[Deal Another Hand](https://web.archive.org/web/20071101000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Wren%27s+Run+Packmaster)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Gilt-Leaf+Seer)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Fistful+of+Force)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Gilt-Leaf+Ambush)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Boreal+Druid)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Nath%27s+Elite)
-
-a:16:{i:0;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"22";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Forest";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Pendelhaven";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Llanowar Elves";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Boreal Druid";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Thornweald Archer";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Elvish Harbinger";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Gilt-Leaf Seer";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Imperious Perfect";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:21:"Immaculate Magistrate";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:21:"Wren's Run Packmaster";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Nath's Elite";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Allosaurus Rider";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Fistful of Force";s:22:"field\_card\_image\_front";a:0:{}}}i:13;O:8:"stdClass":3:{s:4:"type";s:14:"tribal instant";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Gilt-Leaf Ambush";s:22:"field\_card\_image\_front";a:0:{}}}i:14;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Lace with Moonglove";s:22:"field\_card\_image\_front";a:0:{}}}i:15;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Epic Proportions";s:22:"field\_card\_image\_front";a:0:{}}}} 
+<section class="archive-deck" data-deck id="clashical_gas">
+<h2>Clashical Gas</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (25)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLlanowar%5D+%5BElves%5D">Llanowar Elves</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBoreal%5D+%5BDruid%5D">Boreal Druid</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThornweald%5D+%5BArcher%5D">Thornweald Archer</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElvish%5D+%5BHarbinger%5D">Elvish Harbinger</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGilt-Leaf%5D+%5BSeer%5D">Gilt-Leaf Seer</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BImperious%5D+%5BPerfect%5D">Imperious Perfect</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BImmaculate%5D+%5BMagistrate%5D">Immaculate Magistrate</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWren%5D+%5BRun%5D+%5BPackmaster%5D">Wren's Run Packmaster</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNath%5D+%5BElite%5D">Nath's Elite</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAllosaurus%5D+%5BRider%5D">Allosaurus Rider</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (7)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFistful%5D+%5Bof%5D+%5BForce%5D">Fistful of Force</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLace%5D+%5Bwith%5D+%5BMoonglove%5D">Lace with Moonglove</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (1)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEpic%5D+%5BProportions%5D">Epic Proportions</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (23)</h4>
+<ul>
+<li data-quantity="22"><span class="archive-deck-quantity">22</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D">Forest</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPendelhaven%5D">Pendelhaven</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Tribal instant (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGilt-Leaf%5D+%5BAmbush%5D">Gilt-Leaf Ambush</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 ### Rebels Without an Intervening "If" Clause
 
@@ -316,105 +217,59 @@ To increase your chances of clashing successfully, there are a number of tools y
 
 [Lash Out](https://web.archive.org/web/20071101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lash+Out) is basically a no-brainer. [Pollen Lullaby](https://web.archive.org/web/20071101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pollen+Lullaby) is decent as well, a white [Tangle](https://web.archive.org/web/20071101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tangle) if your clash is a success. I want to use [Dolmen Gate](https://web.archive.org/web/20071101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dolmen+Gate) because it allows me to attack with my [Springjack Knight](https://web.archive.org/web/20071101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Springjack+Knight)s and [Nova Chaser](https://web.archive.org/web/20071101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nova+Chaser)s without worrying about losing them in combat. The Gate provides some strong incentives to attack with everybody each turn, and [Pollen Lullaby](https://web.archive.org/web/20071101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pollen+Lullaby) helps to neutralize possible counterattacks.
 
-#### Clash and Burn
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (23)
-
-4 [Flamekin Harbinger](https://web.archive.org/web/20071101000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlamekin%5D+%5BHarbinger%5D) 3 [Adder-Staff Boggart](https://web.archive.org/web/20071101000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAdder-Staff%5D+%5BBoggart%5D) 3 [Orcish Librarian](https://web.archive.org/web/20071101000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOrcish%5D+%5BLibrarian%5D) 1 [Squall Drifter](https://web.archive.org/web/20071101000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSquall%5D+%5BDrifter%5D) 4 [Springjack Knight](https://web.archive.org/web/20071101000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpringjack%5D+%5BKnight%5D) 2 [Nova Chaser](https://web.archive.org/web/20071101000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNova%5D+%5BChaser%5D) 4 [Sentry Oak](https://web.archive.org/web/20071101000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSentry%5D+%5BOak%5D) 1 [Hostility](https://web.archive.org/web/20071101000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHostility%5D) 1 [Purity](https://web.archive.org/web/20071101000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPurity%5D) 
-
-##### Instant (7)
-
-4 [Lash Out](https://web.archive.org/web/20071101000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLash%5D+%5BOut%5D) 3 [Pollen Lullaby](https://web.archive.org/web/20071101000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPollen%5D+%5BLullaby%5D) 
-
-##### Artifact (2)
-
-2 [Dolmen Gate](https://web.archive.org/web/20071101000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDolmen%5D+%5BGate%5D) 
-
-##### Enchantment (5)
-
-2 [Entangling Trap](https://web.archive.org/web/20071101000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEntangling%5D+%5BTrap%5D) 3 [Rebellion of the Flamekin](https://web.archive.org/web/20071101000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRebellion%5D+%5Bof%5D+%5Bthe%5D+%5BFlamekin%5D) 
-
-##### Land (23)
-
-10 [Mountain](https://web.archive.org/web/20071101000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 6 [Plains](https://web.archive.org/web/20071101000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 4 [Battlefield Forge](https://web.archive.org/web/20071101000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBattlefield%5D+%5BForge%5D) 3 [New Benalia](https://web.archive.org/web/20071101000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNew%5D+%5BBenalia%5D) 
-
-60 Cards 
-
-##### White (15)
-
-1 [Squall Drifter](https://web.archive.org/web/20071101000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSquall%5D+%5BDrifter%5D) 4 [Springjack Knight](https://web.archive.org/web/20071101000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpringjack%5D+%5BKnight%5D) 4 [Sentry Oak](https://web.archive.org/web/20071101000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSentry%5D+%5BOak%5D) 1 [Purity](https://web.archive.org/web/20071101000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPurity%5D) 3 [Pollen Lullaby](https://web.archive.org/web/20071101000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPollen%5D+%5BLullaby%5D) 2 [Entangling Trap](https://web.archive.org/web/20071101000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEntangling%5D+%5BTrap%5D) 
-
-##### Red (20)
-
-4 [Flamekin Harbinger](https://web.archive.org/web/20071101000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlamekin%5D+%5BHarbinger%5D) 3 [Adder-Staff Boggart](https://web.archive.org/web/20071101000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAdder-Staff%5D+%5BBoggart%5D) 3 [Orcish Librarian](https://web.archive.org/web/20071101000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOrcish%5D+%5BLibrarian%5D) 2 [Nova Chaser](https://web.archive.org/web/20071101000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNova%5D+%5BChaser%5D) 1 [Hostility](https://web.archive.org/web/20071101000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHostility%5D) 4 [Lash Out](https://web.archive.org/web/20071101000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLash%5D+%5BOut%5D) 3 [Rebellion of the Flamekin](https://web.archive.org/web/20071101000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRebellion%5D+%5Bof%5D+%5Bthe%5D+%5BFlamekin%5D) 
-
-##### Colorless (25)
-
-10 [Mountain](https://web.archive.org/web/20071101000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 6 [Plains](https://web.archive.org/web/20071101000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 4 [Battlefield Forge](https://web.archive.org/web/20071101000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBattlefield%5D+%5BForge%5D) 3 [New Benalia](https://web.archive.org/web/20071101000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNew%5D+%5BBenalia%5D) 2 [Dolmen Gate](https://web.archive.org/web/20071101000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDolmen%5D+%5BGate%5D) 
-
-60 Cards 
-
-##### 1 (4)
-
-4 [Flamekin Harbinger](https://web.archive.org/web/20071101000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlamekin%5D+%5BHarbinger%5D) 
-
-##### 2 (18)
-
-3 [Adder-Staff Boggart](https://web.archive.org/web/20071101000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAdder-Staff%5D+%5BBoggart%5D) 3 [Orcish Librarian](https://web.archive.org/web/20071101000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOrcish%5D+%5BLibrarian%5D) 1 [Squall Drifter](https://web.archive.org/web/20071101000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSquall%5D+%5BDrifter%5D) 4 [Lash Out](https://web.archive.org/web/20071101000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLash%5D+%5BOut%5D) 3 [Pollen Lullaby](https://web.archive.org/web/20071101000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPollen%5D+%5BLullaby%5D) 2 [Entangling Trap](https://web.archive.org/web/20071101000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEntangling%5D+%5BTrap%5D) 2 [Dolmen Gate](https://web.archive.org/web/20071101000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDolmen%5D+%5BGate%5D) 
-
-##### 3 (4)
-
-4 [Springjack Knight](https://web.archive.org/web/20071101000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpringjack%5D+%5BKnight%5D) 
-
-##### 4 (5)
-
-2 [Nova Chaser](https://web.archive.org/web/20071101000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNova%5D+%5BChaser%5D) 3 [Rebellion of the Flamekin](https://web.archive.org/web/20071101000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRebellion%5D+%5Bof%5D+%5Bthe%5D+%5BFlamekin%5D) 
-
-##### 5 (4)
-
-4 [Sentry Oak](https://web.archive.org/web/20071101000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSentry%5D+%5BOak%5D) 
-
-##### 6 (2)
-
-1 [Hostility](https://web.archive.org/web/20071101000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHostility%5D) 1 [Purity](https://web.archive.org/web/20071101000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPurity%5D) 
-
-37 Cards 
-
-##### Common (31)
-
-10 [Mountain](https://web.archive.org/web/20071101000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 6 [Plains](https://web.archive.org/web/20071101000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 3 [Adder-Staff Boggart](https://web.archive.org/web/20071101000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAdder-Staff%5D+%5BBoggart%5D) 3 [Orcish Librarian](https://web.archive.org/web/20071101000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOrcish%5D+%5BLibrarian%5D) 1 [Squall Drifter](https://web.archive.org/web/20071101000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSquall%5D+%5BDrifter%5D) 4 [Springjack Knight](https://web.archive.org/web/20071101000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpringjack%5D+%5BKnight%5D) 4 [Lash Out](https://web.archive.org/web/20071101000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLash%5D+%5BOut%5D) 
-
-##### Uncommon (19)
-
-3 [New Benalia](https://web.archive.org/web/20071101000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNew%5D+%5BBenalia%5D) 4 [Flamekin Harbinger](https://web.archive.org/web/20071101000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlamekin%5D+%5BHarbinger%5D) 4 [Sentry Oak](https://web.archive.org/web/20071101000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSentry%5D+%5BOak%5D) 3 [Pollen Lullaby](https://web.archive.org/web/20071101000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPollen%5D+%5BLullaby%5D) 2 [Entangling Trap](https://web.archive.org/web/20071101000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEntangling%5D+%5BTrap%5D) 3 [Rebellion of the Flamekin](https://web.archive.org/web/20071101000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRebellion%5D+%5Bof%5D+%5Bthe%5D+%5BFlamekin%5D) 
-
-##### Rare (10)
-
-4 [Battlefield Forge](https://web.archive.org/web/20071101000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBattlefield%5D+%5BForge%5D) 2 [Nova Chaser](https://web.archive.org/web/20071101000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNova%5D+%5BChaser%5D) 1 [Hostility](https://web.archive.org/web/20071101000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHostility%5D) 1 [Purity](https://web.archive.org/web/20071101000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPurity%5D) 2 [Dolmen Gate](https://web.archive.org/web/20071101000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDolmen%5D+%5BGate%5D) 
-
-60 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-
-[Deal Another Hand](https://web.archive.org/web/20071101000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Battlefield+Forge)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Pollen+Lullaby)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Flamekin+Harbinger)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Orcish+Librarian)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Plains)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=New+Benalia)
-
-a:18:{i:0;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"10";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Mountain";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"6";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Plains";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Battlefield Forge";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"New Benalia";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Flamekin Harbinger";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Adder-Staff Boggart";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Orcish Librarian";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Squall Drifter";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Springjack Knight";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Nova Chaser";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Sentry Oak";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Hostility";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Purity";s:22:"field\_card\_image\_front";a:0:{}}}i:13;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Lash Out";s:22:"field\_card\_image\_front";a:0:{}}}i:14;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Pollen Lullaby";s:22:"field\_card\_image\_front";a:0:{}}}i:15;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Entangling Trap";s:22:"field\_card\_image\_front";a:0:{}}}i:16;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:25:"Rebellion of the Flamekin";s:22:"field\_card\_image\_front";a:0:{}}}i:17;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Dolmen Gate";s:22:"field\_card\_image\_front";a:0:{}}}} 
+<section class="archive-deck" data-deck id="clash_and_burn">
+<h2>Clash and Burn</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (23)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlamekin%5D+%5BHarbinger%5D">Flamekin Harbinger</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAdder-Staff%5D+%5BBoggart%5D">Adder-Staff Boggart</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOrcish%5D+%5BLibrarian%5D">Orcish Librarian</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSquall%5D+%5BDrifter%5D">Squall Drifter</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpringjack%5D+%5BKnight%5D">Springjack Knight</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNova%5D+%5BChaser%5D">Nova Chaser</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSentry%5D+%5BOak%5D">Sentry Oak</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHostility%5D">Hostility</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPurity%5D">Purity</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (7)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLash%5D+%5BOut%5D">Lash Out</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPollen%5D+%5BLullaby%5D">Pollen Lullaby</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (2)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDolmen%5D+%5BGate%5D">Dolmen Gate</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (5)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEntangling%5D+%5BTrap%5D">Entangling Trap</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRebellion%5D+%5Bof%5D+%5Bthe%5D+%5BFlamekin%5D">Rebellion of the Flamekin</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (23)</h4>
+<ul>
+<li data-quantity="10"><span class="archive-deck-quantity">10</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D">Mountain</a></li>
+<li data-quantity="6"><span class="archive-deck-quantity">6</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D">Plains</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBattlefield%5D+%5BForge%5D">Battlefield Forge</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNew%5D+%5BBenalia%5D">New Benalia</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 There are other ways to clash every turn, but you might have to leave Standard to do so. Putting [Lash Out](https://web.archive.org/web/20071101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lash+Out) or [Pollen Lullaby](https://web.archive.org/web/20071101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pollen+Lullaby) on an [Isochron Scepter](https://web.archive.org/web/20071101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Isochron+Scepter) seems pretty exciting, and if you're going to do that, you might try [Judge Unworthy](https://web.archive.org/web/20071101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Judge+Unworthy) and [Magma Jet](https://web.archive.org/web/20071101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Magma+Jet) as well.
 

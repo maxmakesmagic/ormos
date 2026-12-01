@@ -131,113 +131,56 @@ Only [Gate to the Æther](https://web.archive.org/web/20110823000000/https://gat
 
 If you want to be a little tricky there's a lot to do as well. [Brainstorm](https://web.archive.org/web/20110823000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Brainstorm) is perhaps the most classic example of a way to set the top of your deck (by tucking what you want from your hand), but [Sensei's Divining Top](https://web.archive.org/web/20110823000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sensei%27s+Divining+Top) and [Crystal Ball](https://web.archive.org/web/20110823000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Crystal+Ball) can take care of things too. In fact, any instants with scry on them get a little silly when setting up the top of your deck becomes *playing* your deck, even if opponents can get in the action too.
 
-#### Set Top Box
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (23)
-
-3 [Cryptic Annelid](https://web.archive.org/web/20110823000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCryptic%5D+%5BAnnelid%5D) 4 [Augury Owl](https://web.archive.org/web/20110823000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAugury%5D+%5BOwl%5D) 1 [Phyrexian Metamorph](https://web.archive.org/web/20110823000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPhyrexian%5D+%5BMetamorph%5D) 3 [Primeval Titan](https://web.archive.org/web/20110823000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPrimeval%5D+%5BTitan%5D) 4 [Sylvan Ranger](https://web.archive.org/web/20110823000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSylvan%5D+%5BRanger%5D) 3 [Yavimaya Elder](https://web.archive.org/web/20110823000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BYavimaya%5D+%5BElder%5D) 1 [Simic Sky Swallower](https://web.archive.org/web/20110823000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSimic%5D+%5BSky%5D+%5BSwallower%5D) 1 [Quicksilver Gargantuan](https://web.archive.org/web/20110823000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BQuicksilver%5D+%5BGargantuan%5D) 1 [Vesuvan Shapeshifter](https://web.archive.org/web/20110823000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVesuvan%5D+%5BShapeshifter%5D) 1 [Frost Titan](https://web.archive.org/web/20110823000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFrost%5D+%5BTitan%5D) 1 [Avenger of Zendikar](https://web.archive.org/web/20110823000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAvenger%5D+%5Bof%5D+%5BZendikar%5D) 
-
-##### Instant (5)
-
-4 [Brainstorm](https://web.archive.org/web/20110823000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrainstorm%5D) 1 [Capsize](https://web.archive.org/web/20110823000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCapsize%5D) 
-
-##### Artifact (7)
-
-4 [Gate to the Æther](https://web.archive.org/web/20110823000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGate%5D+%5Bto%5D+%5Bthe%5D+%5B%C3%86ther%5D) 3 [Crystal Ball](https://web.archive.org/web/20110823000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrystal%5D+%5BBall%5D) 
-
-##### Land (25)
-
-1 [Academy Ruins](https://web.archive.org/web/20110823000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAcademy%5D+%5BRuins%5D) 4 [Breeding Pool](https://web.archive.org/web/20110823000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBreeding%5D+%5BPool%5D) 4 [Misty Rainforest](https://web.archive.org/web/20110823000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMisty%5D+%5BRainforest%5D) 8 [Forest](https://web.archive.org/web/20110823000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 8 [Island](https://web.archive.org/web/20110823000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 
-
-60 Cards 
-
-##### Blue (16)
-
-3 [Cryptic Annelid](https://web.archive.org/web/20110823000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCryptic%5D+%5BAnnelid%5D) 4 [Augury Owl](https://web.archive.org/web/20110823000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAugury%5D+%5BOwl%5D) 1 [Phyrexian Metamorph](https://web.archive.org/web/20110823000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPhyrexian%5D+%5BMetamorph%5D) 1 [Quicksilver Gargantuan](https://web.archive.org/web/20110823000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BQuicksilver%5D+%5BGargantuan%5D) 1 [Vesuvan Shapeshifter](https://web.archive.org/web/20110823000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVesuvan%5D+%5BShapeshifter%5D) 1 [Frost Titan](https://web.archive.org/web/20110823000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFrost%5D+%5BTitan%5D) 4 [Brainstorm](https://web.archive.org/web/20110823000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrainstorm%5D) 1 [Capsize](https://web.archive.org/web/20110823000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCapsize%5D) 
-
-##### Green (11)
-
-3 [Primeval Titan](https://web.archive.org/web/20110823000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPrimeval%5D+%5BTitan%5D) 4 [Sylvan Ranger](https://web.archive.org/web/20110823000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSylvan%5D+%5BRanger%5D) 3 [Yavimaya Elder](https://web.archive.org/web/20110823000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BYavimaya%5D+%5BElder%5D) 1 [Avenger of Zendikar](https://web.archive.org/web/20110823000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAvenger%5D+%5Bof%5D+%5BZendikar%5D) 
-
-##### Multi colored (1)
-
-1 [Simic Sky Swallower](https://web.archive.org/web/20110823000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSimic%5D+%5BSky%5D+%5BSwallower%5D) 
-
-##### Colorless (32)
-
-1 [Academy Ruins](https://web.archive.org/web/20110823000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAcademy%5D+%5BRuins%5D) 4 [Breeding Pool](https://web.archive.org/web/20110823000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBreeding%5D+%5BPool%5D) 4 [Misty Rainforest](https://web.archive.org/web/20110823000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMisty%5D+%5BRainforest%5D) 8 [Forest](https://web.archive.org/web/20110823000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 8 [Island](https://web.archive.org/web/20110823000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 4 [Gate to the Æther](https://web.archive.org/web/20110823000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGate%5D+%5Bto%5D+%5Bthe%5D+%5B%C3%86ther%5D) 3 [Crystal Ball](https://web.archive.org/web/20110823000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrystal%5D+%5BBall%5D) 
-
-60 Cards 
-
-##### 1 (4)
-
-4 [Brainstorm](https://web.archive.org/web/20110823000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrainstorm%5D) 
-
-##### 2 (8)
-
-4 [Augury Owl](https://web.archive.org/web/20110823000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAugury%5D+%5BOwl%5D) 4 [Sylvan Ranger](https://web.archive.org/web/20110823000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSylvan%5D+%5BRanger%5D) 
-
-##### 3 (7)
-
-3 [Yavimaya Elder](https://web.archive.org/web/20110823000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BYavimaya%5D+%5BElder%5D) 3 [Crystal Ball](https://web.archive.org/web/20110823000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrystal%5D+%5BBall%5D) 1 [Capsize](https://web.archive.org/web/20110823000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCapsize%5D) 
-
-##### 4 (4)
-
-3 [Cryptic Annelid](https://web.archive.org/web/20110823000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCryptic%5D+%5BAnnelid%5D) 1 [Phyrexian Metamorph](https://web.archive.org/web/20110823000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPhyrexian%5D+%5BMetamorph%5D) 
-
-##### 5 (1)
-
-1 [Vesuvan Shapeshifter](https://web.archive.org/web/20110823000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVesuvan%5D+%5BShapeshifter%5D) 
-
-##### 6 (8)
-
-3 [Primeval Titan](https://web.archive.org/web/20110823000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPrimeval%5D+%5BTitan%5D) 1 [Frost Titan](https://web.archive.org/web/20110823000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFrost%5D+%5BTitan%5D) 4 [Gate to the Æther](https://web.archive.org/web/20110823000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGate%5D+%5Bto%5D+%5Bthe%5D+%5B%C3%86ther%5D) 
-
-##### 7 (3)
-
-1 [Simic Sky Swallower](https://web.archive.org/web/20110823000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSimic%5D+%5BSky%5D+%5BSwallower%5D) 1 [Quicksilver Gargantuan](https://web.archive.org/web/20110823000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BQuicksilver%5D+%5BGargantuan%5D) 1 [Avenger of Zendikar](https://web.archive.org/web/20110823000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAvenger%5D+%5Bof%5D+%5BZendikar%5D) 
-
-35 Cards 
-
-##### Common (35)
-
-8 [Forest](https://web.archive.org/web/20110823000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 8 [Island](https://web.archive.org/web/20110823000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 4 [Augury Owl](https://web.archive.org/web/20110823000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAugury%5D+%5BOwl%5D) 3 [Primeval Titan](https://web.archive.org/web/20110823000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPrimeval%5D+%5BTitan%5D) 4 [Sylvan Ranger](https://web.archive.org/web/20110823000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSylvan%5D+%5BRanger%5D) 3 [Yavimaya Elder](https://web.archive.org/web/20110823000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BYavimaya%5D+%5BElder%5D) 4 [Brainstorm](https://web.archive.org/web/20110823000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrainstorm%5D) 1 [Capsize](https://web.archive.org/web/20110823000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCapsize%5D) 
-
-##### Uncommon (6)
-
-3 [Cryptic Annelid](https://web.archive.org/web/20110823000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCryptic%5D+%5BAnnelid%5D) 3 [Crystal Ball](https://web.archive.org/web/20110823000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrystal%5D+%5BBall%5D) 
-
-##### Rare (16)
-
-1 [Academy Ruins](https://web.archive.org/web/20110823000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAcademy%5D+%5BRuins%5D) 4 [Breeding Pool](https://web.archive.org/web/20110823000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBreeding%5D+%5BPool%5D) 4 [Misty Rainforest](https://web.archive.org/web/20110823000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMisty%5D+%5BRainforest%5D) 1 [Phyrexian Metamorph](https://web.archive.org/web/20110823000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPhyrexian%5D+%5BMetamorph%5D) 1 [Simic Sky Swallower](https://web.archive.org/web/20110823000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSimic%5D+%5BSky%5D+%5BSwallower%5D) 1 [Vesuvan Shapeshifter](https://web.archive.org/web/20110823000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVesuvan%5D+%5BShapeshifter%5D) 4 [Gate to the Æther](https://web.archive.org/web/20110823000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGate%5D+%5Bto%5D+%5Bthe%5D+%5B%C3%86ther%5D) 
-
-##### Mythic (3)
-
-1 [Quicksilver Gargantuan](https://web.archive.org/web/20110823000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BQuicksilver%5D+%5BGargantuan%5D) 1 [Frost Titan](https://web.archive.org/web/20110823000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFrost%5D+%5BTitan%5D) 1 [Avenger of Zendikar](https://web.archive.org/web/20110823000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAvenger%5D+%5Bof%5D+%5BZendikar%5D) 
-
-60 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Academy+Ruins)
-
-[Deal Another Hand](https://web.archive.org/web/20110823000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Sylvan+Ranger)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Sylvan+Ranger)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Primeval+Titan)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Cryptic+Annelid)
-
-a:20:{i:0;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Academy Ruins";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";}i:1;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Breeding Pool";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";}i:2;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Misty Rainforest";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";}i:3;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Forest";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"8";}i:4;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Island";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"8";}i:5;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Cryptic Annelid";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";}i:6;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Augury Owl";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:7;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Phyrexian Metamorph";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:8;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Primeval Titan";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";}i:9;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Sylvan Ranger";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:10;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Yavimaya Elder";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";}i:11;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Simic Sky Swallower";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:12;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:22:"Quicksilver Gargantuan";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:13;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Vesuvan Shapeshifter";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:14;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Frost Titan";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:15;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Avenger of Zendikar";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:16;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Gate to the Æther";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"4";}i:17;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Crystal Ball";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"3";}i:18;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Brainstorm";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";}i:19;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:7:"Capsize";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";}} 
+<section class="archive-deck" data-deck id="set_top_box">
+<h2>Set Top Box</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (23)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCryptic%5D+%5BAnnelid%5D">Cryptic Annelid</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAugury%5D+%5BOwl%5D">Augury Owl</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPhyrexian%5D+%5BMetamorph%5D">Phyrexian Metamorph</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPrimeval%5D+%5BTitan%5D">Primeval Titan</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSylvan%5D+%5BRanger%5D">Sylvan Ranger</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BYavimaya%5D+%5BElder%5D">Yavimaya Elder</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSimic%5D+%5BSky%5D+%5BSwallower%5D">Simic Sky Swallower</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BQuicksilver%5D+%5BGargantuan%5D">Quicksilver Gargantuan</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVesuvan%5D+%5BShapeshifter%5D">Vesuvan Shapeshifter</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFrost%5D+%5BTitan%5D">Frost Titan</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAvenger%5D+%5Bof%5D+%5BZendikar%5D">Avenger of Zendikar</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (5)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrainstorm%5D">Brainstorm</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCapsize%5D">Capsize</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (7)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGate%5D+%5Bto%5D+%5Bthe%5D+%5B%C3%86ther%5D">Gate to the Æther</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrystal%5D+%5BBall%5D">Crystal Ball</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (25)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAcademy%5D+%5BRuins%5D">Academy Ruins</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBreeding%5D+%5BPool%5D">Breeding Pool</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMisty%5D+%5BRainforest%5D">Misty Rainforest</a></li>
+<li data-quantity="8"><span class="archive-deck-quantity">8</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D">Forest</a></li>
+<li data-quantity="8"><span class="archive-deck-quantity">8</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D">Island</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
   
 
@@ -253,105 +196,65 @@ Adding more copy effects, such [Clone](https://web.archive.org/web/2011082300000
 
 While giving out a table full of extra cards just for the sake of it is often enough, you can certainly plan to make use of the extra ones you draw. When I [looked over ***Magic** 2012*](https://web.archive.org/web/20110823000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtg/daily/sf/151), I mentioned that [Zombie Infestation](https://web.archive.org/web/20110823000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Zombie+Infestation) is a pretty fun card now available again. [Howling Mine](https://web.archive.org/web/20110823000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Howling+Mine) is just the type of card for a deck that wants [Zombie Infestation](https://web.archive.org/web/20110823000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Zombie+Infestation).
 
-#### Another One Bites the Dust
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (17)
-
-4 [Grave Scrabbler](https://web.archive.org/web/20110823000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrave%5D+%5BScrabbler%5D) 2 [Gravedigger](https://web.archive.org/web/20110823000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGravedigger%5D) 3 [Brain Gorgers](https://web.archive.org/web/20110823000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrain%5D+%5BGorgers%5D) 2 [Gorgon Recluse](https://web.archive.org/web/20110823000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGorgon%5D+%5BRecluse%5D) 3 [Graveborn Muse](https://web.archive.org/web/20110823000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGraveborn%5D+%5BMuse%5D) 3 [Cemetery Reaper](https://web.archive.org/web/20110823000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCemetery%5D+%5BReaper%5D) 
-
-##### Sorcery (5)
-
-3 [Call to the Netherworld](https://web.archive.org/web/20110823000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCall%5D+%5Bto%5D+%5Bthe%5D+%5BNetherworld%5D) 1 [Demonic Tutor](https://web.archive.org/web/20110823000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDemonic%5D+%5BTutor%5D) 1 [Diabolic Intent](https://web.archive.org/web/20110823000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDiabolic%5D+%5BIntent%5D) 
-
-##### Instant (3)
-
-3 [Tendrils of Corruption](https://web.archive.org/web/20110823000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTendrils%5D+%5Bof%5D+%5BCorruption%5D) 
-
-##### Artifact (5)
-
-3 [Howling Mine](https://web.archive.org/web/20110823000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHowling%5D+%5BMine%5D) 1 [Font of Mythos](https://web.archive.org/web/20110823000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFont%5D+%5Bof%5D+%5BMythos%5D) 1 [Elixir of Immortality](https://web.archive.org/web/20110823000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElixir%5D+%5Bof%5D+%5BImmortality%5D) 
-
-##### Enchantment (6)
-
-1 [Call to the Grave](https://web.archive.org/web/20110823000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCall%5D+%5Bto%5D+%5Bthe%5D+%5BGrave%5D) 1 [Attrition](https://web.archive.org/web/20110823000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAttrition%5D) 4 [Zombie Infestation](https://web.archive.org/web/20110823000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BZombie%5D+%5BInfestation%5D) 
-
-##### Land (24)
-
-3 [Cabal Coffers](https://web.archive.org/web/20110823000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCabal%5D+%5BCoffers%5D) 2 [Volrath's Stronghold](https://web.archive.org/web/20110823000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVolrath%5D+%5BStronghold%5D) 19 [Swamp](https://web.archive.org/web/20110823000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 
-
-60 Cards 
-
-##### Black (31)
-
-4 [Grave Scrabbler](https://web.archive.org/web/20110823000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrave%5D+%5BScrabbler%5D) 2 [Gravedigger](https://web.archive.org/web/20110823000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGravedigger%5D) 3 [Brain Gorgers](https://web.archive.org/web/20110823000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrain%5D+%5BGorgers%5D) 2 [Gorgon Recluse](https://web.archive.org/web/20110823000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGorgon%5D+%5BRecluse%5D) 3 [Graveborn Muse](https://web.archive.org/web/20110823000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGraveborn%5D+%5BMuse%5D) 3 [Cemetery Reaper](https://web.archive.org/web/20110823000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCemetery%5D+%5BReaper%5D) 1 [Call to the Grave](https://web.archive.org/web/20110823000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCall%5D+%5Bto%5D+%5Bthe%5D+%5BGrave%5D) 1 [Attrition](https://web.archive.org/web/20110823000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAttrition%5D) 4 [Zombie Infestation](https://web.archive.org/web/20110823000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BZombie%5D+%5BInfestation%5D) 3 [Call to the Netherworld](https://web.archive.org/web/20110823000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCall%5D+%5Bto%5D+%5Bthe%5D+%5BNetherworld%5D) 1 [Demonic Tutor](https://web.archive.org/web/20110823000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDemonic%5D+%5BTutor%5D) 1 [Diabolic Intent](https://web.archive.org/web/20110823000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDiabolic%5D+%5BIntent%5D) 3 [Tendrils of Corruption](https://web.archive.org/web/20110823000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTendrils%5D+%5Bof%5D+%5BCorruption%5D) 
-
-##### Colorless (29)
-
-3 [Cabal Coffers](https://web.archive.org/web/20110823000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCabal%5D+%5BCoffers%5D) 2 [Volrath's Stronghold](https://web.archive.org/web/20110823000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVolrath%5D+%5BStronghold%5D) 19 [Swamp](https://web.archive.org/web/20110823000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 3 [Howling Mine](https://web.archive.org/web/20110823000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHowling%5D+%5BMine%5D) 1 [Font of Mythos](https://web.archive.org/web/20110823000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFont%5D+%5Bof%5D+%5BMythos%5D) 1 [Elixir of Immortality](https://web.archive.org/web/20110823000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElixir%5D+%5Bof%5D+%5BImmortality%5D) 
-
-60 Cards 
-
-##### 1 (4)
-
-3 [Call to the Netherworld](https://web.archive.org/web/20110823000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCall%5D+%5Bto%5D+%5Bthe%5D+%5BNetherworld%5D) 1 [Elixir of Immortality](https://web.archive.org/web/20110823000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElixir%5D+%5Bof%5D+%5BImmortality%5D) 
-
-##### 2 (9)
-
-3 [Howling Mine](https://web.archive.org/web/20110823000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHowling%5D+%5BMine%5D) 4 [Zombie Infestation](https://web.archive.org/web/20110823000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BZombie%5D+%5BInfestation%5D) 1 [Demonic Tutor](https://web.archive.org/web/20110823000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDemonic%5D+%5BTutor%5D) 1 [Diabolic Intent](https://web.archive.org/web/20110823000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDiabolic%5D+%5BIntent%5D) 
-
-##### 3 (4)
-
-3 [Cemetery Reaper](https://web.archive.org/web/20110823000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCemetery%5D+%5BReaper%5D) 1 [Attrition](https://web.archive.org/web/20110823000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAttrition%5D) 
-
-##### 4 (16)
-
-4 [Grave Scrabbler](https://web.archive.org/web/20110823000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrave%5D+%5BScrabbler%5D) 2 [Gravedigger](https://web.archive.org/web/20110823000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGravedigger%5D) 3 [Brain Gorgers](https://web.archive.org/web/20110823000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrain%5D+%5BGorgers%5D) 3 [Graveborn Muse](https://web.archive.org/web/20110823000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGraveborn%5D+%5BMuse%5D) 1 [Font of Mythos](https://web.archive.org/web/20110823000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFont%5D+%5Bof%5D+%5BMythos%5D) 3 [Tendrils of Corruption](https://web.archive.org/web/20110823000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTendrils%5D+%5Bof%5D+%5BCorruption%5D) 
-
-##### 5 (3)
-
-2 [Gorgon Recluse](https://web.archive.org/web/20110823000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGorgon%5D+%5BRecluse%5D) 1 [Call to the Grave](https://web.archive.org/web/20110823000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCall%5D+%5Bto%5D+%5Bthe%5D+%5BGrave%5D) 
-
-36 Cards 
-
-##### Common (35)
-
-19 [Swamp](https://web.archive.org/web/20110823000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 4 [Grave Scrabbler](https://web.archive.org/web/20110823000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrave%5D+%5BScrabbler%5D) 3 [Brain Gorgers](https://web.archive.org/web/20110823000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrain%5D+%5BGorgers%5D) 2 [Gorgon Recluse](https://web.archive.org/web/20110823000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGorgon%5D+%5BRecluse%5D) 1 [Attrition](https://web.archive.org/web/20110823000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAttrition%5D) 3 [Call to the Netherworld](https://web.archive.org/web/20110823000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCall%5D+%5Bto%5D+%5Bthe%5D+%5BNetherworld%5D) 3 [Tendrils of Corruption](https://web.archive.org/web/20110823000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTendrils%5D+%5Bof%5D+%5BCorruption%5D) 
-
-##### Uncommon (7)
-
-2 [Gravedigger](https://web.archive.org/web/20110823000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGravedigger%5D) 4 [Zombie Infestation](https://web.archive.org/web/20110823000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BZombie%5D+%5BInfestation%5D) 1 [Elixir of Immortality](https://web.archive.org/web/20110823000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElixir%5D+%5Bof%5D+%5BImmortality%5D) 
-
-##### Rare (12)
-
-3 [Graveborn Muse](https://web.archive.org/web/20110823000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGraveborn%5D+%5BMuse%5D) 3 [Cemetery Reaper](https://web.archive.org/web/20110823000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCemetery%5D+%5BReaper%5D) 1 [Call to the Grave](https://web.archive.org/web/20110823000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCall%5D+%5Bto%5D+%5Bthe%5D+%5BGrave%5D) 3 [Howling Mine](https://web.archive.org/web/20110823000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHowling%5D+%5BMine%5D) 1 [Font of Mythos](https://web.archive.org/web/20110823000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFont%5D+%5Bof%5D+%5BMythos%5D) 1 [Diabolic Intent](https://web.archive.org/web/20110823000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDiabolic%5D+%5BIntent%5D) 
-
-##### Mythic (6)
-
-3 [Cabal Coffers](https://web.archive.org/web/20110823000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCabal%5D+%5BCoffers%5D) 2 [Volrath's Stronghold](https://web.archive.org/web/20110823000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVolrath%5D+%5BStronghold%5D) 1 [Demonic Tutor](https://web.archive.org/web/20110823000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDemonic%5D+%5BTutor%5D) 
-
-60 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Cabal+Coffers)
-
-[Deal Another Hand](https://web.archive.org/web/20110823000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Tendrils+of+Corruption)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Call+to+the+Grave)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Cemetery+Reaper)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Cemetery+Reaper)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Brain+Gorgers)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-
-a:19:{i:0;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Cabal Coffers";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"3";}i:1;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Volrath's Stronghold";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"2";}i:2;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:5:"Swamp";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"19";}i:3;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Grave Scrabbler";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:4;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Gravedigger";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";}i:5;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Brain Gorgers";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";}i:6;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Gorgon Recluse";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";}i:7;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Graveborn Muse";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";}i:8;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Cemetery Reaper";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";}i:9;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Call to the Grave";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"1";}i:10;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Attrition";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"1";}i:11;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Howling Mine";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"3";}i:12;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Font of Mythos";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"1";}i:13;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Zombie Infestation";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"4";}i:14;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:23:"Call to the Netherworld";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"3";}i:15;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Demonic Tutor";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";}i:16;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Diabolic Intent";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";}i:17;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:22:"Tendrils of Corruption";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"3";}i:18;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:21:"Elixir of Immortality";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"1";}} 
+<section class="archive-deck" data-deck id="another_one_bites_the_dust">
+<h2>Another One Bites the Dust</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (17)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrave%5D+%5BScrabbler%5D">Grave Scrabbler</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGravedigger%5D">Gravedigger</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrain%5D+%5BGorgers%5D">Brain Gorgers</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGorgon%5D+%5BRecluse%5D">Gorgon Recluse</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGraveborn%5D+%5BMuse%5D">Graveborn Muse</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCemetery%5D+%5BReaper%5D">Cemetery Reaper</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (5)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCall%5D+%5Bto%5D+%5Bthe%5D+%5BNetherworld%5D">Call to the Netherworld</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDemonic%5D+%5BTutor%5D">Demonic Tutor</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDiabolic%5D+%5BIntent%5D">Diabolic Intent</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (3)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTendrils%5D+%5Bof%5D+%5BCorruption%5D">Tendrils of Corruption</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (5)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHowling%5D+%5BMine%5D">Howling Mine</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFont%5D+%5Bof%5D+%5BMythos%5D">Font of Mythos</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElixir%5D+%5Bof%5D+%5BImmortality%5D">Elixir of Immortality</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (6)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCall%5D+%5Bto%5D+%5Bthe%5D+%5BGrave%5D">Call to the Grave</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAttrition%5D">Attrition</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BZombie%5D+%5BInfestation%5D">Zombie Infestation</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (24)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCabal%5D+%5BCoffers%5D">Cabal Coffers</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVolrath%5D+%5BStronghold%5D">Volrath's Stronghold</a></li>
+<li data-quantity="19"><span class="archive-deck-quantity">19</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D">Swamp</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
   
 

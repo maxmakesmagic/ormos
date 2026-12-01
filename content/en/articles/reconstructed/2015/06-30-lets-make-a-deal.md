@@ -108,103 +108,61 @@ So, how about a pretty fast mono-black deck that can follow up any early game di
 
 Check this out:
 
-#### Gavin Verhey's Blood Rite Black
-
-##### 
-
- ![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (25)
-
-2 [Pitiless Horde](https://web.archive.org/web/20150630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPitiless%5D+%5BHorde%5D) 3 [Priest of the Blood Rite](https://web.archive.org/web/20150630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPriest%5D+%5Bof%5D+%5Bthe%5D+%5BBlood%5D+%5BRite%5D) 4 [Bloodsoaked Champion](https://web.archive.org/web/20150630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBloodsoaked%5D+%5BChampion%5D) 4 [Gnarled Scarhide](https://web.archive.org/web/20150630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGnarled%5D+%5BScarhide%5D) 2 [Tormented Hero](https://web.archive.org/web/20150630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTormented%5D+%5BHero%5D) 4 [Mardu Skullhunter](https://web.archive.org/web/20150630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMardu%5D+%5BSkullhunter%5D) 4 [Herald of Torment](https://web.archive.org/web/20150630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHerald%5D+%5Bof%5D+%5BTorment%5D) 2 [Mogis's Marauder](https://web.archive.org/web/20150630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMogis%5D+%5BMarauder%5D) 
-
-##### Sorcery (3)
-
-3 [Thoughtseize](https://web.archive.org/web/20150630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThoughtseize%5D) 
-
-##### Instant (5)
-
-3 [Bile Blight](https://web.archive.org/web/20150630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBile%5D+%5BBlight%5D) 2 [Hero's Downfall](https://web.archive.org/web/20150630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHero%5D+%5BDownfall%5D) 
-
-##### Artifact (2)
-
-2 [Whip of Erebos](https://web.archive.org/web/20150630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWhip%5D+%5Bof%5D+%5BErebos%5D) 
-
-##### Enchantment (1)
-
-1 [Demonic Pact](https://web.archive.org/web/20150630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDemonic%5D+%5BPact%5D) 
-
-##### Land (24)
-
-1 [Nykthos, Shrine to Nyx](https://web.archive.org/web/20150630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNykthos,%5D+%5BShrine%5D+%5Bto%5D+%5BNyx%5D) 23 [Swamp](https://web.archive.org/web/20150630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 
-
-60 Cards 
-
-##### Black (36)
-
-2 [Pitiless Horde](https://web.archive.org/web/20150630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPitiless%5D+%5BHorde%5D) 3 [Priest of the Blood Rite](https://web.archive.org/web/20150630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPriest%5D+%5Bof%5D+%5Bthe%5D+%5BBlood%5D+%5BRite%5D) 4 [Bloodsoaked Champion](https://web.archive.org/web/20150630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBloodsoaked%5D+%5BChampion%5D) 4 [Gnarled Scarhide](https://web.archive.org/web/20150630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGnarled%5D+%5BScarhide%5D) 2 [Tormented Hero](https://web.archive.org/web/20150630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTormented%5D+%5BHero%5D) 4 [Mardu Skullhunter](https://web.archive.org/web/20150630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMardu%5D+%5BSkullhunter%5D) 4 [Herald of Torment](https://web.archive.org/web/20150630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHerald%5D+%5Bof%5D+%5BTorment%5D) 2 [Mogis's Marauder](https://web.archive.org/web/20150630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMogis%5D+%5BMarauder%5D) 2 [Whip of Erebos](https://web.archive.org/web/20150630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWhip%5D+%5Bof%5D+%5BErebos%5D) 3 [Bile Blight](https://web.archive.org/web/20150630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBile%5D+%5BBlight%5D) 2 [Hero's Downfall](https://web.archive.org/web/20150630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHero%5D+%5BDownfall%5D) 3 [Thoughtseize](https://web.archive.org/web/20150630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThoughtseize%5D) 1 [Demonic Pact](https://web.archive.org/web/20150630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDemonic%5D+%5BPact%5D) 
-
-##### Colorless (24)
-
-1 [Nykthos, Shrine to Nyx](https://web.archive.org/web/20150630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNykthos,%5D+%5BShrine%5D+%5Bto%5D+%5BNyx%5D) 23 [Swamp](https://web.archive.org/web/20150630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 
-
-60 Cards 
-
-##### 1 (13)
-
-4 [Bloodsoaked Champion](https://web.archive.org/web/20150630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBloodsoaked%5D+%5BChampion%5D) 4 [Gnarled Scarhide](https://web.archive.org/web/20150630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGnarled%5D+%5BScarhide%5D) 2 [Tormented Hero](https://web.archive.org/web/20150630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTormented%5D+%5BHero%5D) 3 [Thoughtseize](https://web.archive.org/web/20150630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThoughtseize%5D) 
-
-##### 2 (7)
-
-4 [Mardu Skullhunter](https://web.archive.org/web/20150630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMardu%5D+%5BSkullhunter%5D) 3 [Bile Blight](https://web.archive.org/web/20150630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBile%5D+%5BBlight%5D) 
-
-##### 3 (10)
-
-2 [Pitiless Horde](https://web.archive.org/web/20150630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPitiless%5D+%5BHorde%5D) 4 [Herald of Torment](https://web.archive.org/web/20150630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHerald%5D+%5Bof%5D+%5BTorment%5D) 2 [Mogis's Marauder](https://web.archive.org/web/20150630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMogis%5D+%5BMarauder%5D) 2 [Hero's Downfall](https://web.archive.org/web/20150630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHero%5D+%5BDownfall%5D) 
-
-##### 4 (3)
-
-2 [Whip of Erebos](https://web.archive.org/web/20150630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWhip%5D+%5Bof%5D+%5BErebos%5D) 1 [Demonic Pact](https://web.archive.org/web/20150630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDemonic%5D+%5BPact%5D) 
-
-##### 5 (3)
-
-3 [Priest of the Blood Rite](https://web.archive.org/web/20150630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPriest%5D+%5Bof%5D+%5Bthe%5D+%5BBlood%5D+%5BRite%5D) 
-
-36 Cards 
-
-##### Common (27)
-
-23 [Swamp](https://web.archive.org/web/20150630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 4 [Mardu Skullhunter](https://web.archive.org/web/20150630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMardu%5D+%5BSkullhunter%5D) 
-
-##### Uncommon (11)
-
-4 [Gnarled Scarhide](https://web.archive.org/web/20150630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGnarled%5D+%5BScarhide%5D) 2 [Tormented Hero](https://web.archive.org/web/20150630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTormented%5D+%5BHero%5D) 2 [Mogis's Marauder](https://web.archive.org/web/20150630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMogis%5D+%5BMarauder%5D) 3 [Bile Blight](https://web.archive.org/web/20150630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBile%5D+%5BBlight%5D) 
-
-##### Rare (21)
-
-1 [Nykthos, Shrine to Nyx](https://web.archive.org/web/20150630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNykthos,%5D+%5BShrine%5D+%5Bto%5D+%5BNyx%5D) 2 [Pitiless Horde](https://web.archive.org/web/20150630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPitiless%5D+%5BHorde%5D) 3 [Priest of the Blood Rite](https://web.archive.org/web/20150630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPriest%5D+%5Bof%5D+%5Bthe%5D+%5BBlood%5D+%5BRite%5D) 4 [Bloodsoaked Champion](https://web.archive.org/web/20150630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBloodsoaked%5D+%5BChampion%5D) 4 [Herald of Torment](https://web.archive.org/web/20150630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHerald%5D+%5Bof%5D+%5BTorment%5D) 2 [Whip of Erebos](https://web.archive.org/web/20150630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWhip%5D+%5Bof%5D+%5BErebos%5D) 2 [Hero's Downfall](https://web.archive.org/web/20150630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHero%5D+%5BDownfall%5D) 3 [Thoughtseize](https://web.archive.org/web/20150630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThoughtseize%5D) 
-
-##### Mythic (1)
-
-1 [Demonic Pact](https://web.archive.org/web/20150630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDemonic%5D+%5BPact%5D) 
-
-60 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Nykthos%2C+Shrine+to+Nyx)
-
-[Deal Another Hand](https://web.archive.org/web/20150630000000/http://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mardu+Skullhunter)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Herald+of+Torment)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Bile+Blight)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mardu+Skullhunter)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
+<section class="archive-deck" data-deck id="gavin_verheys_blood_rite_black">
+<h2>Gavin Verhey's Blood Rite Black</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (25)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPitiless%5D+%5BHorde%5D">Pitiless Horde</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPriest%5D+%5Bof%5D+%5Bthe%5D+%5BBlood%5D+%5BRite%5D">Priest of the Blood Rite</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBloodsoaked%5D+%5BChampion%5D">Bloodsoaked Champion</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGnarled%5D+%5BScarhide%5D">Gnarled Scarhide</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTormented%5D+%5BHero%5D">Tormented Hero</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMardu%5D+%5BSkullhunter%5D">Mardu Skullhunter</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHerald%5D+%5Bof%5D+%5BTorment%5D">Herald of Torment</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMogis%5D+%5BMarauder%5D">Mogis's Marauder</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (3)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThoughtseize%5D">Thoughtseize</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (5)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBile%5D+%5BBlight%5D">Bile Blight</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHero%5D+%5BDownfall%5D">Hero's Downfall</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (2)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWhip%5D+%5Bof%5D+%5BErebos%5D">Whip of Erebos</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (1)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDemonic%5D+%5BPact%5D">Demonic Pact</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (24)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNykthos,%5D+%5BShrine%5D+%5Bto%5D+%5BNyx%5D">Nykthos, Shrine to Nyx</a></li>
+<li data-quantity="23"><span class="archive-deck-quantity">23</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D">Swamp</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 You're going to deal some damage to yourself with this deck—but remember that the only point of damage that counts is the last one. If your opponent hits 0 while you still clutch onto a single life point, then you've succeeded. And even if your cards beat you up a little, it's nothing compared to how much they're going to beat up your opponent!
 
@@ -224,107 +182,57 @@ One 5/5 flyer is pretty good. Two are even better. But how about four 5/5 flyers
 
 An army of 5/5s (and also a legion of enters-the-battlefield triggers) is exactly what this deck aims to create.
 
-#### Gavin Verhey's Blood Rite Constellation Control
-
-##### 
-
- ![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (17)
-
-4 [Underworld Coinsmith](https://web.archive.org/web/20150630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUnderworld%5D+%5BCoinsmith%5D) 1 [Ashen Rider](https://web.archive.org/web/20150630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAshen%5D+%5BRider%5D) 2 [Doomwake Giant](https://web.archive.org/web/20150630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDoomwake%5D+%5BGiant%5D) 4 [Priest of the Blood Rite](https://web.archive.org/web/20150630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPriest%5D+%5Bof%5D+%5Bthe%5D+%5BBlood%5D+%5BRite%5D) 3 [Jeskai Barricade](https://web.archive.org/web/20150630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJeskai%5D+%5BBarricade%5D) 3 [Athreos, God of Passage](https://web.archive.org/web/20150630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAthreos,%5D+%5BGod%5D+%5Bof%5D+%5BPassage%5D) 
-
-##### Instant (2)
-
-2 [Rescue from the Underworld](https://web.archive.org/web/20150630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRescue%5D+%5Bfrom%5D+%5Bthe%5D+%5BUnderworld%5D) 
-
-##### Artifact (3)
-
-3 [Whip of Erebos](https://web.archive.org/web/20150630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWhip%5D+%5Bof%5D+%5BErebos%5D) 
-
-##### Enchantment (12)
-
-4 [Skybind](https://web.archive.org/web/20150630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkybind%5D) 4 [Banishing Light](https://web.archive.org/web/20150630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBanishing%5D+%5BLight%5D) 2 [Mastery of the Unseen](https://web.archive.org/web/20150630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMastery%5D+%5Bof%5D+%5Bthe%5D+%5BUnseen%5D) 2 [Suspension Field](https://web.archive.org/web/20150630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSuspension%5D+%5BField%5D) 
-
-##### Land (26)
-
-4 [Temple of Silence](https://web.archive.org/web/20150630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTemple%5D+%5Bof%5D+%5BSilence%5D) 4 [Caves of Koilos](https://web.archive.org/web/20150630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCaves%5D+%5Bof%5D+%5BKoilos%5D) 2 [Scoured Barrens](https://web.archive.org/web/20150630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScoured%5D+%5BBarrens%5D) 16 [Plains](https://web.archive.org/web/20150630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 
-
-60 Cards 
-
-##### White (15)
-
-3 [Jeskai Barricade](https://web.archive.org/web/20150630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJeskai%5D+%5BBarricade%5D) 4 [Skybind](https://web.archive.org/web/20150630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkybind%5D) 4 [Banishing Light](https://web.archive.org/web/20150630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBanishing%5D+%5BLight%5D) 2 [Mastery of the Unseen](https://web.archive.org/web/20150630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMastery%5D+%5Bof%5D+%5Bthe%5D+%5BUnseen%5D) 2 [Suspension Field](https://web.archive.org/web/20150630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSuspension%5D+%5BField%5D) 
-
-##### Black (11)
-
-2 [Doomwake Giant](https://web.archive.org/web/20150630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDoomwake%5D+%5BGiant%5D) 4 [Priest of the Blood Rite](https://web.archive.org/web/20150630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPriest%5D+%5Bof%5D+%5Bthe%5D+%5BBlood%5D+%5BRite%5D) 3 [Whip of Erebos](https://web.archive.org/web/20150630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWhip%5D+%5Bof%5D+%5BErebos%5D) 2 [Rescue from the Underworld](https://web.archive.org/web/20150630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRescue%5D+%5Bfrom%5D+%5Bthe%5D+%5BUnderworld%5D) 
-
-##### Multi colored (8)
-
-4 [Underworld Coinsmith](https://web.archive.org/web/20150630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUnderworld%5D+%5BCoinsmith%5D) 1 [Ashen Rider](https://web.archive.org/web/20150630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAshen%5D+%5BRider%5D) 3 [Athreos, God of Passage](https://web.archive.org/web/20150630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAthreos,%5D+%5BGod%5D+%5Bof%5D+%5BPassage%5D) 
-
-##### Colorless (26)
-
-4 [Temple of Silence](https://web.archive.org/web/20150630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTemple%5D+%5Bof%5D+%5BSilence%5D) 4 [Caves of Koilos](https://web.archive.org/web/20150630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCaves%5D+%5Bof%5D+%5BKoilos%5D) 2 [Scoured Barrens](https://web.archive.org/web/20150630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScoured%5D+%5BBarrens%5D) 16 [Plains](https://web.archive.org/web/20150630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 
-
-60 Cards 
-
-##### 2 (11)
-
-4 [Underworld Coinsmith](https://web.archive.org/web/20150630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUnderworld%5D+%5BCoinsmith%5D) 3 [Jeskai Barricade](https://web.archive.org/web/20150630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJeskai%5D+%5BBarricade%5D) 2 [Mastery of the Unseen](https://web.archive.org/web/20150630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMastery%5D+%5Bof%5D+%5Bthe%5D+%5BUnseen%5D) 2 [Suspension Field](https://web.archive.org/web/20150630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSuspension%5D+%5BField%5D) 
-
-##### 3 (7)
-
-3 [Athreos, God of Passage](https://web.archive.org/web/20150630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAthreos,%5D+%5BGod%5D+%5Bof%5D+%5BPassage%5D) 4 [Banishing Light](https://web.archive.org/web/20150630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBanishing%5D+%5BLight%5D) 
-
-##### 4 (3)
-
-3 [Whip of Erebos](https://web.archive.org/web/20150630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWhip%5D+%5Bof%5D+%5BErebos%5D) 
-
-##### 5 (12)
-
-2 [Doomwake Giant](https://web.archive.org/web/20150630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDoomwake%5D+%5BGiant%5D) 4 [Priest of the Blood Rite](https://web.archive.org/web/20150630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPriest%5D+%5Bof%5D+%5Bthe%5D+%5BBlood%5D+%5BRite%5D) 2 [Rescue from the Underworld](https://web.archive.org/web/20150630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRescue%5D+%5Bfrom%5D+%5Bthe%5D+%5BUnderworld%5D) 4 [Skybind](https://web.archive.org/web/20150630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkybind%5D) 
-
-##### 8 (1)
-
-1 [Ashen Rider](https://web.archive.org/web/20150630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAshen%5D+%5BRider%5D) 
-
-34 Cards 
-
-##### Common (18)
-
-2 [Scoured Barrens](https://web.archive.org/web/20150630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScoured%5D+%5BBarrens%5D) 16 [Plains](https://web.archive.org/web/20150630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 
-
-##### Uncommon (15)
-
-4 [Underworld Coinsmith](https://web.archive.org/web/20150630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUnderworld%5D+%5BCoinsmith%5D) 3 [Jeskai Barricade](https://web.archive.org/web/20150630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJeskai%5D+%5BBarricade%5D) 2 [Rescue from the Underworld](https://web.archive.org/web/20150630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRescue%5D+%5Bfrom%5D+%5Bthe%5D+%5BUnderworld%5D) 4 [Banishing Light](https://web.archive.org/web/20150630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBanishing%5D+%5BLight%5D) 2 [Suspension Field](https://web.archive.org/web/20150630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSuspension%5D+%5BField%5D) 
-
-##### Rare (23)
-
-4 [Temple of Silence](https://web.archive.org/web/20150630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTemple%5D+%5Bof%5D+%5BSilence%5D) 4 [Caves of Koilos](https://web.archive.org/web/20150630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCaves%5D+%5Bof%5D+%5BKoilos%5D) 2 [Doomwake Giant](https://web.archive.org/web/20150630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDoomwake%5D+%5BGiant%5D) 4 [Priest of the Blood Rite](https://web.archive.org/web/20150630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPriest%5D+%5Bof%5D+%5Bthe%5D+%5BBlood%5D+%5BRite%5D) 3 [Whip of Erebos](https://web.archive.org/web/20150630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWhip%5D+%5Bof%5D+%5BErebos%5D) 4 [Skybind](https://web.archive.org/web/20150630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkybind%5D) 2 [Mastery of the Unseen](https://web.archive.org/web/20150630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMastery%5D+%5Bof%5D+%5Bthe%5D+%5BUnseen%5D) 
-
-##### Mythic (4)
-
-1 [Ashen Rider](https://web.archive.org/web/20150630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAshen%5D+%5BRider%5D) 3 [Athreos, God of Passage](https://web.archive.org/web/20150630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAthreos,%5D+%5BGod%5D+%5Bof%5D+%5BPassage%5D) 
-
-60 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Temple+of+Silence)
-
-[Deal Another Hand](https://web.archive.org/web/20150630000000/http://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Caves+of+Koilos)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Plains)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Plains)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Scoured+Barrens)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Caves+of+Koilos)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Plains)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Plains)
+<section class="archive-deck" data-deck id="gavin_verheys_blood_rite_constellation_control">
+<h2>Gavin Verhey's Blood Rite Constellation Control</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (17)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUnderworld%5D+%5BCoinsmith%5D">Underworld Coinsmith</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAshen%5D+%5BRider%5D">Ashen Rider</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDoomwake%5D+%5BGiant%5D">Doomwake Giant</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPriest%5D+%5Bof%5D+%5Bthe%5D+%5BBlood%5D+%5BRite%5D">Priest of the Blood Rite</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJeskai%5D+%5BBarricade%5D">Jeskai Barricade</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAthreos,%5D+%5BGod%5D+%5Bof%5D+%5BPassage%5D">Athreos, God of Passage</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (2)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRescue%5D+%5Bfrom%5D+%5Bthe%5D+%5BUnderworld%5D">Rescue from the Underworld</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (3)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWhip%5D+%5Bof%5D+%5BErebos%5D">Whip of Erebos</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (12)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkybind%5D">Skybind</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBanishing%5D+%5BLight%5D">Banishing Light</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMastery%5D+%5Bof%5D+%5Bthe%5D+%5BUnseen%5D">Mastery of the Unseen</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSuspension%5D+%5BField%5D">Suspension Field</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (26)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTemple%5D+%5Bof%5D+%5BSilence%5D">Temple of Silence</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCaves%5D+%5Bof%5D+%5BKoilos%5D">Caves of Koilos</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScoured%5D+%5BBarrens%5D">Scoured Barrens</a></li>
+<li data-quantity="16"><span class="archive-deck-quantity">16</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D">Plains</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 Don't blink, or you'll miss just the kind of flickering this deck can pull off.
 

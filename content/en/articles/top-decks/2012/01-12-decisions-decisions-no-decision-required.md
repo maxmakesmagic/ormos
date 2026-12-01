@@ -158,113 +158,88 @@ Which brings us back to that "basic" two drop ability of first strike.
 
 Despite being built on the same model in terms of cost and size as [Kataki, War's Wage](https://web.archive.org/web/20120112000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kataki%2C+War%27s+Wage), Thalia, Guardian of Thraben has those two additional little words going for it. Believe it or not, there was a time when a 2/1 first strike creature for two mana was not just good enough to play, but good enough to make a Constructed Pro Tour Top 8!
 
-#### Preston Poulter's Green-White
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (10)
-
-2 [Autumn Willow](https://web.archive.org/web/20120112000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAutumn%5D+%5BWillow%5D) 3 [Elvish Archers](https://web.archive.org/web/20120112000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElvish%5D+%5BArchers%5D) 4 [Erhnam Djinn](https://web.archive.org/web/20120112000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BErhnam%5D+%5BDjinn%5D) 1 [Spectral Bears](https://web.archive.org/web/20120112000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpectral%5D+%5BBears%5D) 
-
-##### Sorcery (6)
-
-2 [Armageddon](https://web.archive.org/web/20120112000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArmageddon%5D) 1 [Balance](https://web.archive.org/web/20120112000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBalance%5D) 1 [Wrath of God](https://web.archive.org/web/20120112000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWrath%5D+%5Bof%5D+%5BGod%5D) 2 [Hurricane](https://web.archive.org/web/20120112000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHurricane%5D) 
-
-##### Instant (7)
-
-3 [Disenchant](https://web.archive.org/web/20120112000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDisenchant%5D) 4 [Swords to Plowshares](https://web.archive.org/web/20120112000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwords%5D+%5Bto%5D+%5BPlowshares%5D) 
-
-##### Artifact (8)
-
-2 [Aeolipile](https://web.archive.org/web/20120112000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAeolipile%5D) 2 [Fellwar Stone](https://web.archive.org/web/20120112000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFellwar%5D+%5BStone%5D) 2 [Icy Manipulator](https://web.archive.org/web/20120112000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIcy%5D+%5BManipulator%5D) 1 [Nevinyrral's Disk](https://web.archive.org/web/20120112000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNevinyrral%5D+%5BDisk%5D) 1 [Zuran Orb](https://web.archive.org/web/20120112000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BZuran%5D+%5BOrb%5D) 
-
-##### Enchantment (4)
-
-3 [Land Tax](https://web.archive.org/web/20120112000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLand%5D+%5BTax%5D) 1 [Sylvan Library](https://web.archive.org/web/20120112000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSylvan%5D+%5BLibrary%5D) 
-
-##### Land (25)
-
-4 [Brushland](https://web.archive.org/web/20120112000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrushland%5D) 4 [Forest](https://web.archive.org/web/20120112000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 2 [Havenwood Battleground](https://web.archive.org/web/20120112000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHavenwood%5D+%5BBattleground%5D) 4 [Mishra's Factory](https://web.archive.org/web/20120112000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMishra%5D+%5BFactory%5D) 8 [Plains](https://web.archive.org/web/20120112000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 1 [Ruins of Trokair](https://web.archive.org/web/20120112000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRuins%5D+%5Bof%5D+%5BTrokair%5D) 2 [Strip Mine](https://web.archive.org/web/20120112000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStrip%5D+%5BMine%5D) 
-
-60 Cards 
-
-##### Sideboard (15)
-
-1 [Autumn Willow](https://web.archive.org/web/20120112000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAutumn%5D+%5BWillow%5D) 1 [Fellwar Stone](https://web.archive.org/web/20120112000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFellwar%5D+%5BStone%5D) 1 [Armageddon](https://web.archive.org/web/20120112000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArmageddon%5D) 1 [Disenchant](https://web.archive.org/web/20120112000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDisenchant%5D) 1 [Land Tax](https://web.archive.org/web/20120112000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLand%5D+%5BTax%5D) 1 [Ivory Tower](https://web.archive.org/web/20120112000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIvory%5D+%5BTower%5D) 1 [Serrated Arrows](https://web.archive.org/web/20120112000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSerrated%5D+%5BArrows%5D) 2 [Divine Offering](https://web.archive.org/web/20120112000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDivine%5D+%5BOffering%5D) 2 [Karma](https://web.archive.org/web/20120112000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKarma%5D) 2 [Reverse Damage](https://web.archive.org/web/20120112000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReverse%5D+%5BDamage%5D) 2 [Essence Filter](https://web.archive.org/web/20120112000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEssence%5D+%5BFilter%5D) 
-
-##### White (23)
-
-3 [Armageddon](https://web.archive.org/web/20120112000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArmageddon%5D) 1 [Balance](https://web.archive.org/web/20120112000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBalance%5D) 4 [Disenchant](https://web.archive.org/web/20120112000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDisenchant%5D) 4 [Land Tax](https://web.archive.org/web/20120112000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLand%5D+%5BTax%5D) 4 [Swords to Plowshares](https://web.archive.org/web/20120112000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwords%5D+%5Bto%5D+%5BPlowshares%5D) 1 [Wrath of God](https://web.archive.org/web/20120112000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWrath%5D+%5Bof%5D+%5BGod%5D) 2 [Divine Offering](https://web.archive.org/web/20120112000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDivine%5D+%5BOffering%5D) 2 [Karma](https://web.archive.org/web/20120112000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKarma%5D) 2 [Reverse Damage](https://web.archive.org/web/20120112000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReverse%5D+%5BDamage%5D) 
-
-##### Green (16)
-
-3 [Autumn Willow](https://web.archive.org/web/20120112000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAutumn%5D+%5BWillow%5D) 3 [Elvish Archers](https://web.archive.org/web/20120112000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElvish%5D+%5BArchers%5D) 4 [Erhnam Djinn](https://web.archive.org/web/20120112000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BErhnam%5D+%5BDjinn%5D) 1 [Spectral Bears](https://web.archive.org/web/20120112000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpectral%5D+%5BBears%5D) 2 [Hurricane](https://web.archive.org/web/20120112000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHurricane%5D) 1 [Sylvan Library](https://web.archive.org/web/20120112000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSylvan%5D+%5BLibrary%5D) 2 [Essence Filter](https://web.archive.org/web/20120112000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEssence%5D+%5BFilter%5D) 
-
-##### Colorless (36)
-
-4 [Brushland](https://web.archive.org/web/20120112000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrushland%5D) 4 [Forest](https://web.archive.org/web/20120112000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 2 [Havenwood Battleground](https://web.archive.org/web/20120112000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHavenwood%5D+%5BBattleground%5D) 4 [Mishra's Factory](https://web.archive.org/web/20120112000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMishra%5D+%5BFactory%5D) 8 [Plains](https://web.archive.org/web/20120112000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 1 [Ruins of Trokair](https://web.archive.org/web/20120112000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRuins%5D+%5Bof%5D+%5BTrokair%5D) 2 [Strip Mine](https://web.archive.org/web/20120112000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStrip%5D+%5BMine%5D) 2 [Aeolipile](https://web.archive.org/web/20120112000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAeolipile%5D) 3 [Fellwar Stone](https://web.archive.org/web/20120112000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFellwar%5D+%5BStone%5D) 2 [Icy Manipulator](https://web.archive.org/web/20120112000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIcy%5D+%5BManipulator%5D) 1 [Nevinyrral's Disk](https://web.archive.org/web/20120112000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNevinyrral%5D+%5BDisk%5D) 1 [Zuran Orb](https://web.archive.org/web/20120112000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BZuran%5D+%5BOrb%5D) 1 [Ivory Tower](https://web.archive.org/web/20120112000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIvory%5D+%5BTower%5D) 1 [Serrated Arrows](https://web.archive.org/web/20120112000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSerrated%5D+%5BArrows%5D) 
-
-75 Cards 
-
-##### 1 (11)
-
-4 [Land Tax](https://web.archive.org/web/20120112000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLand%5D+%5BTax%5D) 4 [Swords to Plowshares](https://web.archive.org/web/20120112000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwords%5D+%5Bto%5D+%5BPlowshares%5D) 2 [Hurricane](https://web.archive.org/web/20120112000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHurricane%5D) 1 [Ivory Tower](https://web.archive.org/web/20120112000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIvory%5D+%5BTower%5D) 
-
-##### 2 (17)
-
-3 [Elvish Archers](https://web.archive.org/web/20120112000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElvish%5D+%5BArchers%5D) 1 [Spectral Bears](https://web.archive.org/web/20120112000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpectral%5D+%5BBears%5D) 2 [Aeolipile](https://web.archive.org/web/20120112000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAeolipile%5D) 3 [Fellwar Stone](https://web.archive.org/web/20120112000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFellwar%5D+%5BStone%5D) 1 [Balance](https://web.archive.org/web/20120112000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBalance%5D) 4 [Disenchant](https://web.archive.org/web/20120112000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDisenchant%5D) 1 [Sylvan Library](https://web.archive.org/web/20120112000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSylvan%5D+%5BLibrary%5D) 2 [Divine Offering](https://web.archive.org/web/20120112000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDivine%5D+%5BOffering%5D) 
-
-##### 3 (4)
-
-2 [Reverse Damage](https://web.archive.org/web/20120112000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReverse%5D+%5BDamage%5D) 2 [Essence Filter](https://web.archive.org/web/20120112000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEssence%5D+%5BFilter%5D) 
-
-##### 4 (14)
-
-4 [Erhnam Djinn](https://web.archive.org/web/20120112000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BErhnam%5D+%5BDjinn%5D) 2 [Icy Manipulator](https://web.archive.org/web/20120112000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIcy%5D+%5BManipulator%5D) 1 [Nevinyrral's Disk](https://web.archive.org/web/20120112000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNevinyrral%5D+%5BDisk%5D) 3 [Armageddon](https://web.archive.org/web/20120112000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArmageddon%5D) 1 [Wrath of God](https://web.archive.org/web/20120112000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWrath%5D+%5Bof%5D+%5BGod%5D) 1 [Serrated Arrows](https://web.archive.org/web/20120112000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSerrated%5D+%5BArrows%5D) 2 [Karma](https://web.archive.org/web/20120112000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKarma%5D) 
-
-##### 6 (3)
-
-3 [Autumn Willow](https://web.archive.org/web/20120112000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAutumn%5D+%5BWillow%5D) 
-
-49 Cards 
-
-##### Common (21)
-
-4 [Forest](https://web.archive.org/web/20120112000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 8 [Plains](https://web.archive.org/web/20120112000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 2 [Aeolipile](https://web.archive.org/web/20120112000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAeolipile%5D) 4 [Disenchant](https://web.archive.org/web/20120112000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDisenchant%5D) 1 [Serrated Arrows](https://web.archive.org/web/20120112000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSerrated%5D+%5BArrows%5D) 2 [Divine Offering](https://web.archive.org/web/20120112000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDivine%5D+%5BOffering%5D) 
-
-##### Uncommon (27)
-
-2 [Havenwood Battleground](https://web.archive.org/web/20120112000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHavenwood%5D+%5BBattleground%5D) 4 [Mishra's Factory](https://web.archive.org/web/20120112000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMishra%5D+%5BFactory%5D) 1 [Ruins of Trokair](https://web.archive.org/web/20120112000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRuins%5D+%5Bof%5D+%5BTrokair%5D) 4 [Erhnam Djinn](https://web.archive.org/web/20120112000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BErhnam%5D+%5BDjinn%5D) 1 [Spectral Bears](https://web.archive.org/web/20120112000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpectral%5D+%5BBears%5D) 3 [Fellwar Stone](https://web.archive.org/web/20120112000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFellwar%5D+%5BStone%5D) 2 [Icy Manipulator](https://web.archive.org/web/20120112000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIcy%5D+%5BManipulator%5D) 1 [Zuran Orb](https://web.archive.org/web/20120112000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BZuran%5D+%5BOrb%5D) 4 [Swords to Plowshares](https://web.archive.org/web/20120112000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwords%5D+%5Bto%5D+%5BPlowshares%5D) 1 [Ivory Tower](https://web.archive.org/web/20120112000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIvory%5D+%5BTower%5D) 2 [Karma](https://web.archive.org/web/20120112000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKarma%5D) 2 [Essence Filter](https://web.archive.org/web/20120112000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEssence%5D+%5BFilter%5D) 
-
-##### Rare (17)
-
-4 [Brushland](https://web.archive.org/web/20120112000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrushland%5D) 3 [Autumn Willow](https://web.archive.org/web/20120112000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAutumn%5D+%5BWillow%5D) 3 [Elvish Archers](https://web.archive.org/web/20120112000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElvish%5D+%5BArchers%5D) 1 [Nevinyrral's Disk](https://web.archive.org/web/20120112000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNevinyrral%5D+%5BDisk%5D) 1 [Wrath of God](https://web.archive.org/web/20120112000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWrath%5D+%5Bof%5D+%5BGod%5D) 2 [Hurricane](https://web.archive.org/web/20120112000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHurricane%5D) 1 [Sylvan Library](https://web.archive.org/web/20120112000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSylvan%5D+%5BLibrary%5D) 2 [Reverse Damage](https://web.archive.org/web/20120112000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReverse%5D+%5BDamage%5D) 
-
-##### Mythic (10)
-
-2 [Strip Mine](https://web.archive.org/web/20120112000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStrip%5D+%5BMine%5D) 3 [Armageddon](https://web.archive.org/web/20120112000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArmageddon%5D) 1 [Balance](https://web.archive.org/web/20120112000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBalance%5D) 4 [Land Tax](https://web.archive.org/web/20120112000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLand%5D+%5BTax%5D) 
-
-75 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Brushland)
-
-[Deal Another Hand](https://web.archive.org/web/20120112000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Autumn+Willow)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Havenwood+Battleground)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Wrath+of+God)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Plains)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Disenchant)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Strip+Mine)
-
-a:30:{i:0;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Brushland";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Forest";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:22:"Havenwood Battleground";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Mishra's Factory";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"8";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Plains";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Ruins of Trokair";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Strip Mine";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Autumn Willow";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Elvish Archers";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Erhnam Djinn";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Spectral Bears";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Aeolipile";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Fellwar Stone";s:22:"field\_card\_image\_front";a:0:{}}}i:13;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Icy Manipulator";s:22:"field\_card\_image\_front";a:0:{}}}i:14;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Nevinyrral's Disk";s:22:"field\_card\_image\_front";a:0:{}}}i:15;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Zuran Orb";s:22:"field\_card\_image\_front";a:0:{}}}i:16;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Armageddon";s:22:"field\_card\_image\_front";a:0:{}}}i:17;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:7:"Balance";s:22:"field\_card\_image\_front";a:0:{}}}i:18;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Disenchant";s:22:"field\_card\_image\_front";a:0:{}}}i:19;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Land Tax";s:22:"field\_card\_image\_front";a:0:{}}}i:20;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Swords to Plowshares";s:22:"field\_card\_image\_front";a:0:{}}}i:21;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Wrath of God";s:22:"field\_card\_image\_front";a:0:{}}}i:22;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Hurricane";s:22:"field\_card\_image\_front";a:0:{}}}i:23;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Sylvan Library";s:22:"field\_card\_image\_front";a:0:{}}}i:24;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Ivory Tower";s:22:"field\_card\_image\_front";a:0:{}}}i:25;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Serrated Arrows";s:22:"field\_card\_image\_front";a:0:{}}}i:26;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Divine Offering";s:22:"field\_card\_image\_front";a:0:{}}}i:27;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:5:"Karma";s:22:"field\_card\_image\_front";a:0:{}}}i:28;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Reverse Damage";s:22:"field\_card\_image\_front";a:0:{}}}i:29;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Essence Filter";s:22:"field\_card\_image\_front";a:0:{}}}} 
+<section class="archive-deck" data-deck id="preston_poulters_green-white">
+<h2>Preston Poulter's Green-White</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (10)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAutumn%5D+%5BWillow%5D">Autumn Willow</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElvish%5D+%5BArchers%5D">Elvish Archers</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BErhnam%5D+%5BDjinn%5D">Erhnam Djinn</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpectral%5D+%5BBears%5D">Spectral Bears</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (6)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArmageddon%5D">Armageddon</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBalance%5D">Balance</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWrath%5D+%5Bof%5D+%5BGod%5D">Wrath of God</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHurricane%5D">Hurricane</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (7)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDisenchant%5D">Disenchant</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwords%5D+%5Bto%5D+%5BPlowshares%5D">Swords to Plowshares</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (8)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAeolipile%5D">Aeolipile</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFellwar%5D+%5BStone%5D">Fellwar Stone</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIcy%5D+%5BManipulator%5D">Icy Manipulator</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNevinyrral%5D+%5BDisk%5D">Nevinyrral's Disk</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BZuran%5D+%5BOrb%5D">Zuran Orb</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (4)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLand%5D+%5BTax%5D">Land Tax</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSylvan%5D+%5BLibrary%5D">Sylvan Library</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (25)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrushland%5D">Brushland</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D">Forest</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHavenwood%5D+%5BBattleground%5D">Havenwood Battleground</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMishra%5D+%5BFactory%5D">Mishra's Factory</a></li>
+<li data-quantity="8"><span class="archive-deck-quantity">8</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D">Plains</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRuins%5D+%5Bof%5D+%5BTrokair%5D">Ruins of Trokair</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStrip%5D+%5BMine%5D">Strip Mine</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (15)</h3>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAutumn%5D+%5BWillow%5D">Autumn Willow</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFellwar%5D+%5BStone%5D">Fellwar Stone</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArmageddon%5D">Armageddon</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDisenchant%5D">Disenchant</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLand%5D+%5BTax%5D">Land Tax</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIvory%5D+%5BTower%5D">Ivory Tower</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSerrated%5D+%5BArrows%5D">Serrated Arrows</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDivine%5D+%5BOffering%5D">Divine Offering</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKarma%5D">Karma</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReverse%5D+%5BDamage%5D">Reverse Damage</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEssence%5D+%5BFilter%5D">Essence Filter</a></li>
+</ul>
+</div>
+</div>
+</div>
+</section>
 
   
 

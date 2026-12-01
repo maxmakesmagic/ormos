@@ -126,112 +126,67 @@ This looks pretty different from a typical Legacy Dredge deck, but what really c
 
 Congratulations to *Magic Online* user MTGMulligan for taking this list to a 5-0 finish in a Competitive Modern Constructed League. I'm looking forward to seeing what other sleeper cards from *Shadows over Innistrad* and *Eldritch Moon* will make their way into older formats!
 
-#### MTGMulligan's Dredge
-
-##### 
-
- ![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (28)
-
-4 [Bloodghast](https://web.archive.org/web/20160622000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBloodghast%5D) 4 [Golgari Grave-Troll](https://web.archive.org/web/20160622000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGolgari%5D+%5BGrave-Troll%5D) 4 [Insolent Neonate](https://web.archive.org/web/20160622000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInsolent%5D+%5BNeonate%5D) 4 [Narcomoeba](https://web.archive.org/web/20160622000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNarcomoeba%5D) 4 [Prized Amalgam](https://web.archive.org/web/20160622000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPrized%5D+%5BAmalgam%5D) 4 [Stinkweed Imp](https://web.archive.org/web/20160622000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStinkweed%5D+%5BImp%5D) 3 [Street Wraith](https://web.archive.org/web/20160622000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStreet%5D+%5BWraith%5D) 1 [Vengeful Pharaoh](https://web.archive.org/web/20160622000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVengeful%5D+%5BPharaoh%5D) 
-
-##### Sorcery (12)
-
-3 [Burning Inquiry](https://web.archive.org/web/20160622000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBurning%5D+%5BInquiry%5D) 1 [Conflagrate](https://web.archive.org/web/20160622000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BConflagrate%5D) 4 [Faithless Looting](https://web.archive.org/web/20160622000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFaithless%5D+%5BLooting%5D) 3 [Gitaxian Probe](https://web.archive.org/web/20160622000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGitaxian%5D+%5BProbe%5D) 1 [Life from the Loam](https://web.archive.org/web/20160622000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLife%5D+%5Bfrom%5D+%5Bthe%5D+%5BLoam%5D) 
-
-##### Instant (4)
-
-3 [Darkblast](https://web.archive.org/web/20160622000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDarkblast%5D) 1 [Gnaw to the Bone](https://web.archive.org/web/20160622000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGnaw%5D+%5Bto%5D+%5Bthe%5D+%5BBone%5D) 
-
-##### Land (16)
-
-2 [Blackcleave Cliffs](https://web.archive.org/web/20160622000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlackcleave%5D+%5BCliffs%5D) 4 [City of Brass](https://web.archive.org/web/20160622000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCity%5D+%5Bof%5D+%5BBrass%5D) 3 [Dakmor Salvage](https://web.archive.org/web/20160622000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDakmor%5D+%5BSalvage%5D) 3 [Gemstone Mine](https://web.archive.org/web/20160622000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGemstone%5D+%5BMine%5D) 4 [Mana Confluence](https://web.archive.org/web/20160622000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMana%5D+%5BConfluence%5D) 
-
-60 Cards 
-
-##### Sideboard (15)
-
-1 [Vengeful Pharaoh](https://web.archive.org/web/20160622000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVengeful%5D+%5BPharaoh%5D) 1 [Darkblast](https://web.archive.org/web/20160622000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDarkblast%5D) 2 [Gnaw to the Bone](https://web.archive.org/web/20160622000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGnaw%5D+%5Bto%5D+%5Bthe%5D+%5BBone%5D) 2 [Ancient Grudge](https://web.archive.org/web/20160622000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAncient%5D+%5BGrudge%5D) 2 [Leyline of Vitality](https://web.archive.org/web/20160622000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLeyline%5D+%5Bof%5D+%5BVitality%5D) 4 [Lightning Axe](https://web.archive.org/web/20160622000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLightning%5D+%5BAxe%5D) 3 [Nature's Claim](https://web.archive.org/web/20160622000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNature%5D+%5BClaim%5D) 
-
-##### Blue (7)
-
-4 [Narcomoeba](https://web.archive.org/web/20160622000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNarcomoeba%5D) 3 [Gitaxian Probe](https://web.archive.org/web/20160622000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGitaxian%5D+%5BProbe%5D) 
-
-##### Black (17)
-
-4 [Bloodghast](https://web.archive.org/web/20160622000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBloodghast%5D) 4 [Stinkweed Imp](https://web.archive.org/web/20160622000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStinkweed%5D+%5BImp%5D) 3 [Street Wraith](https://web.archive.org/web/20160622000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStreet%5D+%5BWraith%5D) 2 [Vengeful Pharaoh](https://web.archive.org/web/20160622000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVengeful%5D+%5BPharaoh%5D) 4 [Darkblast](https://web.archive.org/web/20160622000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDarkblast%5D) 
-
-##### Red (18)
-
-4 [Insolent Neonate](https://web.archive.org/web/20160622000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInsolent%5D+%5BNeonate%5D) 3 [Burning Inquiry](https://web.archive.org/web/20160622000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBurning%5D+%5BInquiry%5D) 1 [Conflagrate](https://web.archive.org/web/20160622000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BConflagrate%5D) 4 [Faithless Looting](https://web.archive.org/web/20160622000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFaithless%5D+%5BLooting%5D) 2 [Ancient Grudge](https://web.archive.org/web/20160622000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAncient%5D+%5BGrudge%5D) 4 [Lightning Axe](https://web.archive.org/web/20160622000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLightning%5D+%5BAxe%5D) 
-
-##### Green (13)
-
-4 [Golgari Grave-Troll](https://web.archive.org/web/20160622000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGolgari%5D+%5BGrave-Troll%5D) 1 [Life from the Loam](https://web.archive.org/web/20160622000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLife%5D+%5Bfrom%5D+%5Bthe%5D+%5BLoam%5D) 3 [Gnaw to the Bone](https://web.archive.org/web/20160622000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGnaw%5D+%5Bto%5D+%5Bthe%5D+%5BBone%5D) 2 [Leyline of Vitality](https://web.archive.org/web/20160622000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLeyline%5D+%5Bof%5D+%5BVitality%5D) 3 [Nature's Claim](https://web.archive.org/web/20160622000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNature%5D+%5BClaim%5D) 
-
-##### Multi colored (4)
-
-4 [Prized Amalgam](https://web.archive.org/web/20160622000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPrized%5D+%5BAmalgam%5D) 
-
-##### Colorless (16)
-
-2 [Blackcleave Cliffs](https://web.archive.org/web/20160622000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlackcleave%5D+%5BCliffs%5D) 4 [City of Brass](https://web.archive.org/web/20160622000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCity%5D+%5Bof%5D+%5BBrass%5D) 3 [Dakmor Salvage](https://web.archive.org/web/20160622000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDakmor%5D+%5BSalvage%5D) 3 [Gemstone Mine](https://web.archive.org/web/20160622000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGemstone%5D+%5BMine%5D) 4 [Mana Confluence](https://web.archive.org/web/20160622000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMana%5D+%5BConfluence%5D) 
-
-75 Cards 
-
-##### 1 (26)
-
-4 [Insolent Neonate](https://web.archive.org/web/20160622000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInsolent%5D+%5BNeonate%5D) 3 [Burning Inquiry](https://web.archive.org/web/20160622000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBurning%5D+%5BInquiry%5D) 1 [Conflagrate](https://web.archive.org/web/20160622000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BConflagrate%5D) 4 [Faithless Looting](https://web.archive.org/web/20160622000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFaithless%5D+%5BLooting%5D) 3 [Gitaxian Probe](https://web.archive.org/web/20160622000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGitaxian%5D+%5BProbe%5D) 4 [Darkblast](https://web.archive.org/web/20160622000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDarkblast%5D) 4 [Lightning Axe](https://web.archive.org/web/20160622000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLightning%5D+%5BAxe%5D) 3 [Nature's Claim](https://web.archive.org/web/20160622000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNature%5D+%5BClaim%5D) 
-
-##### 2 (11)
-
-4 [Bloodghast](https://web.archive.org/web/20160622000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBloodghast%5D) 4 [Narcomoeba](https://web.archive.org/web/20160622000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNarcomoeba%5D) 1 [Life from the Loam](https://web.archive.org/web/20160622000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLife%5D+%5Bfrom%5D+%5Bthe%5D+%5BLoam%5D) 2 [Ancient Grudge](https://web.archive.org/web/20160622000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAncient%5D+%5BGrudge%5D) 
-
-##### 3 (11)
-
-4 [Prized Amalgam](https://web.archive.org/web/20160622000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPrized%5D+%5BAmalgam%5D) 4 [Stinkweed Imp](https://web.archive.org/web/20160622000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStinkweed%5D+%5BImp%5D) 3 [Gnaw to the Bone](https://web.archive.org/web/20160622000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGnaw%5D+%5Bto%5D+%5Bthe%5D+%5BBone%5D) 
-
-##### 4 (2)
-
-2 [Leyline of Vitality](https://web.archive.org/web/20160622000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLeyline%5D+%5Bof%5D+%5BVitality%5D) 
-
-##### 5 (9)
-
-4 [Golgari Grave-Troll](https://web.archive.org/web/20160622000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGolgari%5D+%5BGrave-Troll%5D) 3 [Street Wraith](https://web.archive.org/web/20160622000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStreet%5D+%5BWraith%5D) 2 [Vengeful Pharaoh](https://web.archive.org/web/20160622000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVengeful%5D+%5BPharaoh%5D) 
-
-59 Cards 
-
-##### Common (32)
-
-4 [Insolent Neonate](https://web.archive.org/web/20160622000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInsolent%5D+%5BNeonate%5D) 4 [Stinkweed Imp](https://web.archive.org/web/20160622000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStinkweed%5D+%5BImp%5D) 3 [Street Wraith](https://web.archive.org/web/20160622000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStreet%5D+%5BWraith%5D) 3 [Burning Inquiry](https://web.archive.org/web/20160622000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBurning%5D+%5BInquiry%5D) 4 [Faithless Looting](https://web.archive.org/web/20160622000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFaithless%5D+%5BLooting%5D) 3 [Gitaxian Probe](https://web.archive.org/web/20160622000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGitaxian%5D+%5BProbe%5D) 3 [Gnaw to the Bone](https://web.archive.org/web/20160622000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGnaw%5D+%5Bto%5D+%5Bthe%5D+%5BBone%5D) 3 [Gemstone Mine](https://web.archive.org/web/20160622000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGemstone%5D+%5BMine%5D) 2 [Ancient Grudge](https://web.archive.org/web/20160622000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAncient%5D+%5BGrudge%5D) 3 [Nature's Claim](https://web.archive.org/web/20160622000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNature%5D+%5BClaim%5D) 
-
-##### Uncommon (16)
-
-4 [Narcomoeba](https://web.archive.org/web/20160622000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNarcomoeba%5D) 1 [Conflagrate](https://web.archive.org/web/20160622000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BConflagrate%5D) 4 [Darkblast](https://web.archive.org/web/20160622000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDarkblast%5D) 3 [Dakmor Salvage](https://web.archive.org/web/20160622000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDakmor%5D+%5BSalvage%5D) 4 [Lightning Axe](https://web.archive.org/web/20160622000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLightning%5D+%5BAxe%5D) 
-
-##### Rare (23)
-
-4 [Bloodghast](https://web.archive.org/web/20160622000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBloodghast%5D) 4 [Golgari Grave-Troll](https://web.archive.org/web/20160622000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGolgari%5D+%5BGrave-Troll%5D) 4 [Prized Amalgam](https://web.archive.org/web/20160622000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPrized%5D+%5BAmalgam%5D) 2 [Vengeful Pharaoh](https://web.archive.org/web/20160622000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVengeful%5D+%5BPharaoh%5D) 1 [Life from the Loam](https://web.archive.org/web/20160622000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLife%5D+%5Bfrom%5D+%5Bthe%5D+%5BLoam%5D) 2 [Blackcleave Cliffs](https://web.archive.org/web/20160622000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlackcleave%5D+%5BCliffs%5D) 4 [City of Brass](https://web.archive.org/web/20160622000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCity%5D+%5Bof%5D+%5BBrass%5D) 2 [Leyline of Vitality](https://web.archive.org/web/20160622000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLeyline%5D+%5Bof%5D+%5BVitality%5D) 
-
-##### Mythic (4)
-
-4 [Mana Confluence](https://web.archive.org/web/20160622000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMana%5D+%5BConfluence%5D) 
-
-75 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Bloodghast)
-
-[Deal Another Hand](https://web.archive.org/web/20160622000000/http://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Faithless+Looting)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Darkblast)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Bloodghast)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Faithless+Looting)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Stinkweed+Imp)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Insolent+Neonate)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Gemstone+Mine)
+<section class="archive-deck" data-deck id="mtgmulligans_dredge">
+<h2>MTGMulligan's Dredge</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (28)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBloodghast%5D">Bloodghast</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGolgari%5D+%5BGrave-Troll%5D">Golgari Grave-Troll</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInsolent%5D+%5BNeonate%5D">Insolent Neonate</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNarcomoeba%5D">Narcomoeba</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPrized%5D+%5BAmalgam%5D">Prized Amalgam</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStinkweed%5D+%5BImp%5D">Stinkweed Imp</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStreet%5D+%5BWraith%5D">Street Wraith</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVengeful%5D+%5BPharaoh%5D">Vengeful Pharaoh</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (12)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBurning%5D+%5BInquiry%5D">Burning Inquiry</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BConflagrate%5D">Conflagrate</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFaithless%5D+%5BLooting%5D">Faithless Looting</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGitaxian%5D+%5BProbe%5D">Gitaxian Probe</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLife%5D+%5Bfrom%5D+%5Bthe%5D+%5BLoam%5D">Life from the Loam</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (4)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDarkblast%5D">Darkblast</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGnaw%5D+%5Bto%5D+%5Bthe%5D+%5BBone%5D">Gnaw to the Bone</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (16)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlackcleave%5D+%5BCliffs%5D">Blackcleave Cliffs</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCity%5D+%5Bof%5D+%5BBrass%5D">City of Brass</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDakmor%5D+%5BSalvage%5D">Dakmor Salvage</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGemstone%5D+%5BMine%5D">Gemstone Mine</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMana%5D+%5BConfluence%5D">Mana Confluence</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (15)</h3>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVengeful%5D+%5BPharaoh%5D">Vengeful Pharaoh</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDarkblast%5D">Darkblast</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGnaw%5D+%5Bto%5D+%5Bthe%5D+%5BBone%5D">Gnaw to the Bone</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAncient%5D+%5BGrudge%5D">Ancient Grudge</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLeyline%5D+%5Bof%5D+%5BVitality%5D">Leyline of Vitality</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLightning%5D+%5BAxe%5D">Lightning Axe</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNature%5D+%5BClaim%5D">Nature's Claim</a></li>
+</ul>
+</div>
+</div>
+</div>
+</section>

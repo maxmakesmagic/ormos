@@ -131,118 +131,78 @@ The list even has multiple ways to deal with an [Ulamog, the Ceaseless Hunger](h
 
 Plus, [Gideon, Ally of Zendikar](https://web.archive.org/web/20170524000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gideon%2C+Ally+of+Zendikar) and [Archangel Avacyn](https://web.archive.org/web/20170524000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Archangel+Avacyn) are just plain powerful cards. That's not a bad place to be.
 
-#### White-Blue Flash
-
-##### 
-
- ![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Planeswalker (4)
-
-4 [Gideon, Ally of Zendikar](https://web.archive.org/web/20170524000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGideon,%5D+%5BAlly%5D+%5Bof%5D+%5BZendikar%5D) 
-
-##### Creature (23)
-
-4 [Archangel Avacyn](https://web.archive.org/web/20170524000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArchangel%5D+%5BAvacyn%5D) 2 [Eldrazi Skyspawner](https://web.archive.org/web/20170524000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEldrazi%5D+%5BSkyspawner%5D) 2 [Gisela, the Broken Blade](https://web.archive.org/web/20170524000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGisela,%5D+%5Bthe%5D+%5BBroken%5D+%5BBlade%5D) 4 [Glory-Bound Initiate](https://web.archive.org/web/20170524000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGlory-Bound%5D+%5BInitiate%5D) 4 [Spell Queller](https://web.archive.org/web/20170524000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpell%5D+%5BQueller%5D) 4 [Thraben Inspector](https://web.archive.org/web/20170524000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThraben%5D+%5BInspector%5D) 3 [Walking Ballista](https://web.archive.org/web/20170524000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWalking%5D+%5BBallista%5D) 
-
-##### Sorcery (2)
-
-2 [Declaration in Stone](https://web.archive.org/web/20170524000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeclaration%5D+%5Bin%5D+%5BStone%5D) 
-
-##### Instant (3)
-
-2 [Censor](https://web.archive.org/web/20170524000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCensor%5D) 1 [Negate](https://web.archive.org/web/20170524000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNegate%5D) 
-
-##### Enchantment (3)
-
-1 [Always Watching](https://web.archive.org/web/20170524000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAlways%5D+%5BWatching%5D) 2 [Stasis Snare](https://web.archive.org/web/20170524000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStasis%5D+%5BSnare%5D) 
-
-##### Land (25)
-
-4 [Irrigated Farmland](https://web.archive.org/web/20170524000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIrrigated%5D+%5BFarmland%5D) 4 [Island](https://web.archive.org/web/20170524000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 9 [Plains](https://web.archive.org/web/20170524000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 4 [Port Town](https://web.archive.org/web/20170524000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPort%5D+%5BTown%5D) 4 [Prairie Stream](https://web.archive.org/web/20170524000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPrairie%5D+%5BStream%5D) 
-
-60 Cards 
-
-##### Sideboard (15)
-
-1 [Gisela, the Broken Blade](https://web.archive.org/web/20170524000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGisela,%5D+%5Bthe%5D+%5BBroken%5D+%5BBlade%5D) 2 [Declaration in Stone](https://web.archive.org/web/20170524000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeclaration%5D+%5Bin%5D+%5BStone%5D) 3 [Negate](https://web.archive.org/web/20170524000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNegate%5D) 1 [Aethersphere Harvester](https://web.archive.org/web/20170524000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAethersphere%5D+%5BHarvester%5D) 1 [Bruna, the Fading Light](https://web.archive.org/web/20170524000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBruna,%5D+%5Bthe%5D+%5BFading%5D+%5BLight%5D) 2 [Dusk // Dawn](https://web.archive.org/web/20170524000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDusk%5D+%5B&%5D+%5BDawn%5D) 1 [Jace, Unraveler of Secrets](https://web.archive.org/web/20170524000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJace,%5D+%5BUnraveler%5D+%5Bof%5D+%5BSecrets%5D) 2 [Pull from Tomorrow](https://web.archive.org/web/20170524000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPull%5D+%5Bfrom%5D+%5BTomorrow%5D) 1 [Scatter to the Winds](https://web.archive.org/web/20170524000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScatter%5D+%5Bto%5D+%5Bthe%5D+%5BWinds%5D) 1 [Westvale Abbey](https://web.archive.org/web/20170524000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWestvale%5D+%5BAbbey%5D) 
-
-##### White (29)
-
-4 [Gideon, Ally of Zendikar](https://web.archive.org/web/20170524000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGideon,%5D+%5BAlly%5D+%5Bof%5D+%5BZendikar%5D) 4 [Archangel Avacyn](https://web.archive.org/web/20170524000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArchangel%5D+%5BAvacyn%5D) 3 [Gisela, the Broken Blade](https://web.archive.org/web/20170524000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGisela,%5D+%5Bthe%5D+%5BBroken%5D+%5BBlade%5D) 4 [Glory-Bound Initiate](https://web.archive.org/web/20170524000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGlory-Bound%5D+%5BInitiate%5D) 4 [Thraben Inspector](https://web.archive.org/web/20170524000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThraben%5D+%5BInspector%5D) 4 [Declaration in Stone](https://web.archive.org/web/20170524000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeclaration%5D+%5Bin%5D+%5BStone%5D) 1 [Always Watching](https://web.archive.org/web/20170524000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAlways%5D+%5BWatching%5D) 2 [Stasis Snare](https://web.archive.org/web/20170524000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStasis%5D+%5BSnare%5D) 1 [Bruna, the Fading Light](https://web.archive.org/web/20170524000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBruna,%5D+%5Bthe%5D+%5BFading%5D+%5BLight%5D) 2 [Dusk // Dawn](https://web.archive.org/web/20170524000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDusk%5D+%5B&%5D+%5BDawn%5D) 
-
-##### Blue (10)
-
-2 [Censor](https://web.archive.org/web/20170524000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCensor%5D) 4 [Negate](https://web.archive.org/web/20170524000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNegate%5D) 1 [Jace, Unraveler of Secrets](https://web.archive.org/web/20170524000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJace,%5D+%5BUnraveler%5D+%5Bof%5D+%5BSecrets%5D) 2 [Pull from Tomorrow](https://web.archive.org/web/20170524000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPull%5D+%5Bfrom%5D+%5BTomorrow%5D) 1 [Scatter to the Winds](https://web.archive.org/web/20170524000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScatter%5D+%5Bto%5D+%5Bthe%5D+%5BWinds%5D) 
-
-##### Multi colored (4)
-
-4 [Spell Queller](https://web.archive.org/web/20170524000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpell%5D+%5BQueller%5D) 
-
-##### Colorless (32)
-
-2 [Eldrazi Skyspawner](https://web.archive.org/web/20170524000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEldrazi%5D+%5BSkyspawner%5D) 3 [Walking Ballista](https://web.archive.org/web/20170524000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWalking%5D+%5BBallista%5D) 4 [Irrigated Farmland](https://web.archive.org/web/20170524000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIrrigated%5D+%5BFarmland%5D) 4 [Island](https://web.archive.org/web/20170524000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 9 [Plains](https://web.archive.org/web/20170524000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 4 [Port Town](https://web.archive.org/web/20170524000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPort%5D+%5BTown%5D) 4 [Prairie Stream](https://web.archive.org/web/20170524000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPrairie%5D+%5BStream%5D) 1 [Aethersphere Harvester](https://web.archive.org/web/20170524000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAethersphere%5D+%5BHarvester%5D) 1 [Westvale Abbey](https://web.archive.org/web/20170524000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWestvale%5D+%5BAbbey%5D) 
-
-75 Cards 
-
-##### 1 (4)
-
-4 [Thraben Inspector](https://web.archive.org/web/20170524000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThraben%5D+%5BInspector%5D) 
-
-##### 2 (16)
-
-4 [Glory-Bound Initiate](https://web.archive.org/web/20170524000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGlory-Bound%5D+%5BInitiate%5D) 4 [Declaration in Stone](https://web.archive.org/web/20170524000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeclaration%5D+%5Bin%5D+%5BStone%5D) 2 [Censor](https://web.archive.org/web/20170524000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCensor%5D) 4 [Negate](https://web.archive.org/web/20170524000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNegate%5D) 2 [Pull from Tomorrow](https://web.archive.org/web/20170524000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPull%5D+%5Bfrom%5D+%5BTomorrow%5D) 
-
-##### 3 (11)
-
-2 [Eldrazi Skyspawner](https://web.archive.org/web/20170524000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEldrazi%5D+%5BSkyspawner%5D) 4 [Spell Queller](https://web.archive.org/web/20170524000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpell%5D+%5BQueller%5D) 1 [Always Watching](https://web.archive.org/web/20170524000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAlways%5D+%5BWatching%5D) 2 [Stasis Snare](https://web.archive.org/web/20170524000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStasis%5D+%5BSnare%5D) 1 [Aethersphere Harvester](https://web.archive.org/web/20170524000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAethersphere%5D+%5BHarvester%5D) 1 [Scatter to the Winds](https://web.archive.org/web/20170524000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScatter%5D+%5Bto%5D+%5Bthe%5D+%5BWinds%5D) 
-
-##### 4 (9)
-
-4 [Gideon, Ally of Zendikar](https://web.archive.org/web/20170524000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGideon,%5D+%5BAlly%5D+%5Bof%5D+%5BZendikar%5D) 3 [Gisela, the Broken Blade](https://web.archive.org/web/20170524000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGisela,%5D+%5Bthe%5D+%5BBroken%5D+%5BBlade%5D) 2 [Dusk // Dawn](https://web.archive.org/web/20170524000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDusk%5D+%5B&%5D+%5BDawn%5D) 
-
-##### 5 (5)
-
-4 [Archangel Avacyn](https://web.archive.org/web/20170524000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArchangel%5D+%5BAvacyn%5D) 1 [Jace, Unraveler of Secrets](https://web.archive.org/web/20170524000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJace,%5D+%5BUnraveler%5D+%5Bof%5D+%5BSecrets%5D) 
-
-##### 7 (1)
-
-1 [Bruna, the Fading Light](https://web.archive.org/web/20170524000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBruna,%5D+%5Bthe%5D+%5BFading%5D+%5BLight%5D) 
-
-46 Cards 
-
-##### Common (23)
-
-2 [Eldrazi Skyspawner](https://web.archive.org/web/20170524000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEldrazi%5D+%5BSkyspawner%5D) 4 [Thraben Inspector](https://web.archive.org/web/20170524000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThraben%5D+%5BInspector%5D) 4 [Negate](https://web.archive.org/web/20170524000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNegate%5D) 4 [Island](https://web.archive.org/web/20170524000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 9 [Plains](https://web.archive.org/web/20170524000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 
-
-##### Uncommon (4)
-
-2 [Censor](https://web.archive.org/web/20170524000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCensor%5D) 2 [Stasis Snare](https://web.archive.org/web/20170524000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStasis%5D+%5BSnare%5D) 
-
-##### Rare (32)
-
-4 [Glory-Bound Initiate](https://web.archive.org/web/20170524000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGlory-Bound%5D+%5BInitiate%5D) 4 [Spell Queller](https://web.archive.org/web/20170524000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpell%5D+%5BQueller%5D) 3 [Walking Ballista](https://web.archive.org/web/20170524000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWalking%5D+%5BBallista%5D) 4 [Declaration in Stone](https://web.archive.org/web/20170524000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeclaration%5D+%5Bin%5D+%5BStone%5D) 1 [Always Watching](https://web.archive.org/web/20170524000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAlways%5D+%5BWatching%5D) 4 [Irrigated Farmland](https://web.archive.org/web/20170524000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIrrigated%5D+%5BFarmland%5D) 4 [Port Town](https://web.archive.org/web/20170524000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPort%5D+%5BTown%5D) 1 [Aethersphere Harvester](https://web.archive.org/web/20170524000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAethersphere%5D+%5BHarvester%5D) 1 [Bruna, the Fading Light](https://web.archive.org/web/20170524000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBruna,%5D+%5Bthe%5D+%5BFading%5D+%5BLight%5D) 2 [Dusk // Dawn](https://web.archive.org/web/20170524000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDusk%5D+%5B&%5D+%5BDawn%5D) 2 [Pull from Tomorrow](https://web.archive.org/web/20170524000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPull%5D+%5Bfrom%5D+%5BTomorrow%5D) 1 [Scatter to the Winds](https://web.archive.org/web/20170524000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScatter%5D+%5Bto%5D+%5Bthe%5D+%5BWinds%5D) 1 [Westvale Abbey](https://web.archive.org/web/20170524000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWestvale%5D+%5BAbbey%5D) 
-
-##### Mythic (16)
-
-4 [Gideon, Ally of Zendikar](https://web.archive.org/web/20170524000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGideon,%5D+%5BAlly%5D+%5Bof%5D+%5BZendikar%5D) 4 [Archangel Avacyn](https://web.archive.org/web/20170524000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArchangel%5D+%5BAvacyn%5D) 3 [Gisela, the Broken Blade](https://web.archive.org/web/20170524000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGisela,%5D+%5Bthe%5D+%5BBroken%5D+%5BBlade%5D) 4 [Prairie Stream](https://web.archive.org/web/20170524000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPrairie%5D+%5BStream%5D) 1 [Jace, Unraveler of Secrets](https://web.archive.org/web/20170524000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJace,%5D+%5BUnraveler%5D+%5Bof%5D+%5BSecrets%5D) 
-
-75 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Gideon%2C+Ally+of+Zendikar)
-
-[Deal Another Hand](https://web.archive.org/web/20170524000000/http://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Gisela%2C+the+Broken+Blade)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Irrigated+Farmland)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Glory-Bound+Initiate)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Walking+Ballista)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Thraben+Inspector)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Port+Town)
-
-a:25:{i:0;O:8:"stdClass":3:{s:4:"type";s:12:"planeswalker";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:24:"Gideon, Ally of Zendikar";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Archangel Avacyn";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Eldrazi Skyspawner";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:24:"Gisela, the Broken Blade";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Glory-Bound Initiate";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Spell Queller";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Thraben Inspector";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Walking Ballista";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Declaration in Stone";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Censor";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Negate";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Always Watching";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Stasis Snare";s:22:"field\_card\_image\_front";a:0:{}}}i:13;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Irrigated Farmland";s:22:"field\_card\_image\_front";a:0:{}}}i:14;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Island";s:22:"field\_card\_image\_front";a:0:{}}}i:15;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"9";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Plains";s:22:"field\_card\_image\_front";a:0:{}}}i:16;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Port Town";s:22:"field\_card\_image\_front";a:0:{}}}i:17;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Prairie Stream";s:22:"field\_card\_image\_front";a:0:{}}}i:18;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:22:"Aethersphere Harvester";s:22:"field\_card\_image\_front";a:0:{}}}i:19;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:23:"Bruna, the Fading Light";s:22:"field\_card\_image\_front";a:0:{}}}i:20;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Dusk // Dawn";s:22:"field\_card\_image\_front";a:0:{}}}i:21;O:8:"stdClass":3:{s:4:"type";s:12:"planeswalker";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:26:"Jace, Unraveler of Secrets";s:22:"field\_card\_image\_front";a:0:{}}}i:22;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Pull from Tomorrow";s:22:"field\_card\_image\_front";a:0:{}}}i:23;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Scatter to the Winds";s:22:"field\_card\_image\_front";a:0:{}}}i:24;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Westvale Abbey";s:22:"field\_card\_image\_front";a:0:{}}}}
+<section class="archive-deck" data-deck id="white-blue_flash">
+<h2>White-Blue Flash</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Planeswalker (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGideon,%5D+%5BAlly%5D+%5Bof%5D+%5BZendikar%5D">Gideon, Ally of Zendikar</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Creature (23)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArchangel%5D+%5BAvacyn%5D">Archangel Avacyn</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEldrazi%5D+%5BSkyspawner%5D">Eldrazi Skyspawner</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGisela,%5D+%5Bthe%5D+%5BBroken%5D+%5BBlade%5D">Gisela, the Broken Blade</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGlory-Bound%5D+%5BInitiate%5D">Glory-Bound Initiate</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpell%5D+%5BQueller%5D">Spell Queller</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThraben%5D+%5BInspector%5D">Thraben Inspector</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWalking%5D+%5BBallista%5D">Walking Ballista</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (2)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeclaration%5D+%5Bin%5D+%5BStone%5D">Declaration in Stone</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (3)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCensor%5D">Censor</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNegate%5D">Negate</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (3)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAlways%5D+%5BWatching%5D">Always Watching</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStasis%5D+%5BSnare%5D">Stasis Snare</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (25)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIrrigated%5D+%5BFarmland%5D">Irrigated Farmland</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D">Island</a></li>
+<li data-quantity="9"><span class="archive-deck-quantity">9</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D">Plains</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPort%5D+%5BTown%5D">Port Town</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPrairie%5D+%5BStream%5D">Prairie Stream</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (15)</h3>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGisela,%5D+%5Bthe%5D+%5BBroken%5D+%5BBlade%5D">Gisela, the Broken Blade</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeclaration%5D+%5Bin%5D+%5BStone%5D">Declaration in Stone</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNegate%5D">Negate</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAethersphere%5D+%5BHarvester%5D">Aethersphere Harvester</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBruna,%5D+%5Bthe%5D+%5BFading%5D+%5BLight%5D">Bruna, the Fading Light</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDusk%5D+%5B&amp;%5D+%5BDawn%5D">Dusk // Dawn</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJace,%5D+%5BUnraveler%5D+%5Bof%5D+%5BSecrets%5D">Jace, Unraveler of Secrets</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPull%5D+%5Bfrom%5D+%5BTomorrow%5D">Pull from Tomorrow</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScatter%5D+%5Bto%5D+%5Bthe%5D+%5BWinds%5D">Scatter to the Winds</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWestvale%5D+%5BAbbey%5D">Westvale Abbey</a></li>
+</ul>
+</div>
+</div>
+</div>
+</section>

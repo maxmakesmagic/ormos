@@ -153,109 +153,72 @@ Lastly, we are definitely going to go white. Besides the fact that white contain
 
 All of that said, I think this is the build I would choose:
 
-#### Champions of Kamigawa Sealed Deck
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (12)
-
-1 [Harsh Deceiver](https://web.archive.org/web/20041006000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHarsh%5D+%5BDeceiver%5D) 1 [Hundred-Talon Kami](https://web.archive.org/web/20041006000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHundred-Talon%5D+%5BKami%5D) 1 [Kabuto Moth](https://web.archive.org/web/20041006000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKabuto%5D+%5BMoth%5D) 1 [Kami of Ancient Law](https://web.archive.org/web/20041006000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKami%5D+%5Bof%5D+%5BAncient%5D+%5BLaw%5D) 1 [Kitsune Riftwalker](https://web.archive.org/web/20041006000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKitsune%5D+%5BRiftwalker%5D) 1 [Konda, Lord of Eiganjo](https://web.archive.org/web/20041006000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKonda,%5D+%5BLord%5D+%5Bof%5D+%5BEiganjo%5D) 1 [Mothrider Samurai](https://web.archive.org/web/20041006000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMothrider%5D+%5BSamurai%5D) 1 [Callous Deceiver](https://web.archive.org/web/20041006000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCallous%5D+%5BDeceiver%5D) 1 [Soratami Cloudskater](https://web.archive.org/web/20041006000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoratami%5D+%5BCloudskater%5D) 1 [Soratami Mirror-Guard](https://web.archive.org/web/20041006000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoratami%5D+%5BMirror-Guard%5D) 1 [Soratami Rainshaper](https://web.archive.org/web/20041006000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoratami%5D+%5BRainshaper%5D) 1 [Soratami Savant](https://web.archive.org/web/20041006000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoratami%5D+%5BSavant%5D) 
-
-##### Sorcery (2)
-
-1 [Counsel of the Soratami](https://web.archive.org/web/20041006000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCounsel%5D+%5Bof%5D+%5Bthe%5D+%5BSoratami%5D) 1 [Befoul](https://web.archive.org/web/20041006000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBefoul%5D) 
-
-##### Instant (4)
-
-1 [Consuming Vortex](https://web.archive.org/web/20041006000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BConsuming%5D+%5BVortex%5D) 1 [Hisoka's Defiance](https://web.archive.org/web/20041006000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHisoka%5D+%5BDefiance%5D) 1 [Hideous Laughter](https://web.archive.org/web/20041006000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHideous%5D+%5BLaughter%5D) 1 [Rend Spirit](https://web.archive.org/web/20041006000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRend%5D+%5BSpirit%5D) 
-
-##### Artifact (2)
-
-1 [Journeyer's Kite](https://web.archive.org/web/20041006000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJourneyer%5D+%5BKite%5D) 1 [Kusari-Gama](https://web.archive.org/web/20041006000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKusari-Gama%5D) 
-
-##### Enchantment (2)
-
-1 [Cage of Hands](https://web.archive.org/web/20041006000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCage%5D+%5Bof%5D+%5BHands%5D) 1 [Mystic Restraints](https://web.archive.org/web/20041006000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMystic%5D+%5BRestraints%5D) 
-
-##### Land (18)
-
-1 [Cloudcrest Lake](https://web.archive.org/web/20041006000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCloudcrest%5D+%5BLake%5D) 7 [Island](https://web.archive.org/web/20041006000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 7 [Plains](https://web.archive.org/web/20041006000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 3 [Swamp](https://web.archive.org/web/20041006000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 
-
-40 Cards 
-
-##### White (8)
-
-1 [Harsh Deceiver](https://web.archive.org/web/20041006000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHarsh%5D+%5BDeceiver%5D) 1 [Hundred-Talon Kami](https://web.archive.org/web/20041006000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHundred-Talon%5D+%5BKami%5D) 1 [Kabuto Moth](https://web.archive.org/web/20041006000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKabuto%5D+%5BMoth%5D) 1 [Kami of Ancient Law](https://web.archive.org/web/20041006000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKami%5D+%5Bof%5D+%5BAncient%5D+%5BLaw%5D) 1 [Kitsune Riftwalker](https://web.archive.org/web/20041006000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKitsune%5D+%5BRiftwalker%5D) 1 [Konda, Lord of Eiganjo](https://web.archive.org/web/20041006000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKonda,%5D+%5BLord%5D+%5Bof%5D+%5BEiganjo%5D) 1 [Mothrider Samurai](https://web.archive.org/web/20041006000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMothrider%5D+%5BSamurai%5D) 1 [Cage of Hands](https://web.archive.org/web/20041006000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCage%5D+%5Bof%5D+%5BHands%5D) 
-
-##### Blue (9)
-
-1 [Callous Deceiver](https://web.archive.org/web/20041006000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCallous%5D+%5BDeceiver%5D) 1 [Soratami Cloudskater](https://web.archive.org/web/20041006000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoratami%5D+%5BCloudskater%5D) 1 [Soratami Mirror-Guard](https://web.archive.org/web/20041006000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoratami%5D+%5BMirror-Guard%5D) 1 [Soratami Rainshaper](https://web.archive.org/web/20041006000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoratami%5D+%5BRainshaper%5D) 1 [Soratami Savant](https://web.archive.org/web/20041006000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoratami%5D+%5BSavant%5D) 1 [Counsel of the Soratami](https://web.archive.org/web/20041006000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCounsel%5D+%5Bof%5D+%5Bthe%5D+%5BSoratami%5D) 1 [Consuming Vortex](https://web.archive.org/web/20041006000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BConsuming%5D+%5BVortex%5D) 1 [Hisoka's Defiance](https://web.archive.org/web/20041006000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHisoka%5D+%5BDefiance%5D) 1 [Mystic Restraints](https://web.archive.org/web/20041006000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMystic%5D+%5BRestraints%5D) 
-
-##### Black (3)
-
-1 [Befoul](https://web.archive.org/web/20041006000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBefoul%5D) 1 [Hideous Laughter](https://web.archive.org/web/20041006000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHideous%5D+%5BLaughter%5D) 1 [Rend Spirit](https://web.archive.org/web/20041006000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRend%5D+%5BSpirit%5D) 
-
-##### Colorless (20)
-
-1 [Cloudcrest Lake](https://web.archive.org/web/20041006000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCloudcrest%5D+%5BLake%5D) 7 [Island](https://web.archive.org/web/20041006000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 7 [Plains](https://web.archive.org/web/20041006000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 3 [Swamp](https://web.archive.org/web/20041006000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 1 [Journeyer's Kite](https://web.archive.org/web/20041006000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJourneyer%5D+%5BKite%5D) 1 [Kusari-Gama](https://web.archive.org/web/20041006000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKusari-Gama%5D) 
-
-40 Cards 
-
-##### 2 (5)
-
-1 [Kami of Ancient Law](https://web.archive.org/web/20041006000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKami%5D+%5Bof%5D+%5BAncient%5D+%5BLaw%5D) 1 [Soratami Cloudskater](https://web.archive.org/web/20041006000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoratami%5D+%5BCloudskater%5D) 1 [Consuming Vortex](https://web.archive.org/web/20041006000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BConsuming%5D+%5BVortex%5D) 1 [Hisoka's Defiance](https://web.archive.org/web/20041006000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHisoka%5D+%5BDefiance%5D) 1 [Journeyer's Kite](https://web.archive.org/web/20041006000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJourneyer%5D+%5BKite%5D) 
-
-##### 3 (8)
-
-1 [Kabuto Moth](https://web.archive.org/web/20041006000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKabuto%5D+%5BMoth%5D) 1 [Kitsune Riftwalker](https://web.archive.org/web/20041006000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKitsune%5D+%5BRiftwalker%5D) 1 [Callous Deceiver](https://web.archive.org/web/20041006000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCallous%5D+%5BDeceiver%5D) 1 [Soratami Rainshaper](https://web.archive.org/web/20041006000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoratami%5D+%5BRainshaper%5D) 1 [Cage of Hands](https://web.archive.org/web/20041006000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCage%5D+%5Bof%5D+%5BHands%5D) 1 [Counsel of the Soratami](https://web.archive.org/web/20041006000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCounsel%5D+%5Bof%5D+%5Bthe%5D+%5BSoratami%5D) 1 [Rend Spirit](https://web.archive.org/web/20041006000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRend%5D+%5BSpirit%5D) 1 [Kusari-Gama](https://web.archive.org/web/20041006000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKusari-Gama%5D) 
-
-##### 4 (7)
-
-1 [Harsh Deceiver](https://web.archive.org/web/20041006000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHarsh%5D+%5BDeceiver%5D) 1 [Mothrider Samurai](https://web.archive.org/web/20041006000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMothrider%5D+%5BSamurai%5D) 1 [Soratami Mirror-Guard](https://web.archive.org/web/20041006000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoratami%5D+%5BMirror-Guard%5D) 1 [Soratami Savant](https://web.archive.org/web/20041006000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoratami%5D+%5BSavant%5D) 1 [Mystic Restraints](https://web.archive.org/web/20041006000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMystic%5D+%5BRestraints%5D) 1 [Befoul](https://web.archive.org/web/20041006000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBefoul%5D) 1 [Hideous Laughter](https://web.archive.org/web/20041006000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHideous%5D+%5BLaughter%5D) 
-
-##### 5 (1)
-
-1 [Hundred-Talon Kami](https://web.archive.org/web/20041006000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHundred-Talon%5D+%5BKami%5D) 
-
-##### 7 (1)
-
-1 [Konda, Lord of Eiganjo](https://web.archive.org/web/20041006000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKonda,%5D+%5BLord%5D+%5Bof%5D+%5BEiganjo%5D) 
-
-22 Cards 
-
-##### Common (34)
-
-7 [Island](https://web.archive.org/web/20041006000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 7 [Plains](https://web.archive.org/web/20041006000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 3 [Swamp](https://web.archive.org/web/20041006000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 1 [Harsh Deceiver](https://web.archive.org/web/20041006000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHarsh%5D+%5BDeceiver%5D) 1 [Hundred-Talon Kami](https://web.archive.org/web/20041006000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHundred-Talon%5D+%5BKami%5D) 1 [Kabuto Moth](https://web.archive.org/web/20041006000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKabuto%5D+%5BMoth%5D) 1 [Kami of Ancient Law](https://web.archive.org/web/20041006000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKami%5D+%5Bof%5D+%5BAncient%5D+%5BLaw%5D) 1 [Kitsune Riftwalker](https://web.archive.org/web/20041006000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKitsune%5D+%5BRiftwalker%5D) 1 [Mothrider Samurai](https://web.archive.org/web/20041006000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMothrider%5D+%5BSamurai%5D) 1 [Callous Deceiver](https://web.archive.org/web/20041006000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCallous%5D+%5BDeceiver%5D) 1 [Soratami Cloudskater](https://web.archive.org/web/20041006000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoratami%5D+%5BCloudskater%5D) 1 [Soratami Mirror-Guard](https://web.archive.org/web/20041006000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoratami%5D+%5BMirror-Guard%5D) 1 [Soratami Rainshaper](https://web.archive.org/web/20041006000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoratami%5D+%5BRainshaper%5D) 1 [Cage of Hands](https://web.archive.org/web/20041006000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCage%5D+%5Bof%5D+%5BHands%5D) 1 [Counsel of the Soratami](https://web.archive.org/web/20041006000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCounsel%5D+%5Bof%5D+%5Bthe%5D+%5BSoratami%5D) 1 [Consuming Vortex](https://web.archive.org/web/20041006000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BConsuming%5D+%5BVortex%5D) 1 [Hisoka's Defiance](https://web.archive.org/web/20041006000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHisoka%5D+%5BDefiance%5D) 1 [Mystic Restraints](https://web.archive.org/web/20041006000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMystic%5D+%5BRestraints%5D) 1 [Befoul](https://web.archive.org/web/20041006000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBefoul%5D) 1 [Rend Spirit](https://web.archive.org/web/20041006000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRend%5D+%5BSpirit%5D) 
-
-##### Uncommon (3)
-
-1 [Cloudcrest Lake](https://web.archive.org/web/20041006000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCloudcrest%5D+%5BLake%5D) 1 [Soratami Savant](https://web.archive.org/web/20041006000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoratami%5D+%5BSavant%5D) 1 [Hideous Laughter](https://web.archive.org/web/20041006000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHideous%5D+%5BLaughter%5D) 
-
-##### Rare (3)
-
-1 [Konda, Lord of Eiganjo](https://web.archive.org/web/20041006000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKonda,%5D+%5BLord%5D+%5Bof%5D+%5BEiganjo%5D) 1 [Journeyer's Kite](https://web.archive.org/web/20041006000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJourneyer%5D+%5BKite%5D) 1 [Kusari-Gama](https://web.archive.org/web/20041006000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKusari-Gama%5D) 
-
-40 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Cloudcrest+Lake)
-
-[Deal Another Hand](https://web.archive.org/web/20041006000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Konda%2C+Lord+of+Eiganjo)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Kitsune+Riftwalker)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Soratami+Rainshaper)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Plains)
-
-a:26:{i:0;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Cloudcrest Lake";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"7";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Island";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"7";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Plains";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:5:"Swamp";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Harsh Deceiver";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Hundred-Talon Kami";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Kabuto Moth";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Kami of Ancient Law";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Kitsune Riftwalker";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:22:"Konda, Lord of Eiganjo";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Mothrider Samurai";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Callous Deceiver";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Soratami Cloudskater";s:22:"field\_card\_image\_front";a:0:{}}}i:13;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:21:"Soratami Mirror-Guard";s:22:"field\_card\_image\_front";a:0:{}}}i:14;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Soratami Rainshaper";s:22:"field\_card\_image\_front";a:0:{}}}i:15;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Soratami Savant";s:22:"field\_card\_image\_front";a:0:{}}}i:16;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Cage of Hands";s:22:"field\_card\_image\_front";a:0:{}}}i:17;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:23:"Counsel of the Soratami";s:22:"field\_card\_image\_front";a:0:{}}}i:18;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Consuming Vortex";s:22:"field\_card\_image\_front";a:0:{}}}i:19;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Hisoka's Defiance";s:22:"field\_card\_image\_front";a:0:{}}}i:20;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Mystic Restraints";s:22:"field\_card\_image\_front";a:0:{}}}i:21;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Befoul";s:22:"field\_card\_image\_front";a:0:{}}}i:22;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Hideous Laughter";s:22:"field\_card\_image\_front";a:0:{}}}i:23;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Rend Spirit";s:22:"field\_card\_image\_front";a:0:{}}}i:24;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Journeyer's Kite";s:22:"field\_card\_image\_front";a:0:{}}}i:25;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Kusari-Gama";s:22:"field\_card\_image\_front";a:0:{}}}} 
+<section class="archive-deck" data-deck id="champions_of_kamigawa_sealed_deck">
+<h2>Champions of Kamigawa Sealed Deck</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (40)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (12)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHarsh%5D+%5BDeceiver%5D">Harsh Deceiver</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHundred-Talon%5D+%5BKami%5D">Hundred-Talon Kami</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKabuto%5D+%5BMoth%5D">Kabuto Moth</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKami%5D+%5Bof%5D+%5BAncient%5D+%5BLaw%5D">Kami of Ancient Law</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKitsune%5D+%5BRiftwalker%5D">Kitsune Riftwalker</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKonda,%5D+%5BLord%5D+%5Bof%5D+%5BEiganjo%5D">Konda, Lord of Eiganjo</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMothrider%5D+%5BSamurai%5D">Mothrider Samurai</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCallous%5D+%5BDeceiver%5D">Callous Deceiver</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoratami%5D+%5BCloudskater%5D">Soratami Cloudskater</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoratami%5D+%5BMirror-Guard%5D">Soratami Mirror-Guard</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoratami%5D+%5BRainshaper%5D">Soratami Rainshaper</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoratami%5D+%5BSavant%5D">Soratami Savant</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (2)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCounsel%5D+%5Bof%5D+%5Bthe%5D+%5BSoratami%5D">Counsel of the Soratami</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBefoul%5D">Befoul</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (4)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BConsuming%5D+%5BVortex%5D">Consuming Vortex</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHisoka%5D+%5BDefiance%5D">Hisoka's Defiance</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHideous%5D+%5BLaughter%5D">Hideous Laughter</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRend%5D+%5BSpirit%5D">Rend Spirit</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (2)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJourneyer%5D+%5BKite%5D">Journeyer's Kite</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKusari-Gama%5D">Kusari-Gama</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (2)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCage%5D+%5Bof%5D+%5BHands%5D">Cage of Hands</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMystic%5D+%5BRestraints%5D">Mystic Restraints</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (18)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCloudcrest%5D+%5BLake%5D">Cloudcrest Lake</a></li>
+<li data-quantity="7"><span class="archive-deck-quantity">7</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D">Island</a></li>
+<li data-quantity="7"><span class="archive-deck-quantity">7</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D">Plains</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D">Swamp</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 I am not particularly happy with this build. Even with the [Cloudcrest Lake](https://web.archive.org/web/20041006000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cloudcrest+Lake) and [Journeyer's Kite](https://web.archive.org/web/20041006000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Journeyer%27s+Kite), the mana base is dismal and the creature count is a lot lower than I would typically like to play. The white creatures are solid and blue has some flyers, but the populations just aren't there. If we wanted to really beef up our lineup, we would be forced to go green, and even then, we would have only [Order of the Sacred Bell](https://web.archive.org/web/20041006000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Order+of+the+Sacred+Bell) for a really sizable body. [Orochi Eggwatcher](https://web.archive.org/web/20041006000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Orochi+Eggwatcher) actually helps our ability to hold the line, but not enough, I think, to go into the forbidden color combination. I like the fact that the deck has a lot of flyers, and I think it will be able to finish well with all the evasion… as long as it lives long enough to do so.
 

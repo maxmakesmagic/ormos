@@ -76,119 +76,82 @@ Beep - Beep - Beep - Beep
 
 That was the sound of Ben Rubin backing his Dump Truck all over the established metagame. He built a unique blue-white-black control deck with an army of invitational winners. With the help of Jon Finkel and Chris Pikula's cards he was able to get past three separate decks types. He took out Tog in the quarters, Tinker in the semis, and Red Deck Wins in the finals.
 
-#### Ben Rubin
-
-##### 
-
- ![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (11)
-
-4 [Meddling Mage](https://web.archive.org/web/20091218000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMeddling%5D+%5BMage%5D) 4 [Shadowmage Infiltrator](https://web.archive.org/web/20091218000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShadowmage%5D+%5BInfiltrator%5D) 3 [Exalted Angel](https://web.archive.org/web/20091218000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BExalted%5D+%5BAngel%5D) 
-
-##### Sorcery (11)
-
-4 [Duress](https://web.archive.org/web/20091218000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDuress%5D) 3 [Deep Analysis](https://web.archive.org/web/20091218000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeep%5D+%5BAnalysis%5D) 4 [Vindicate](https://web.archive.org/web/20091218000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVindicate%5D) 
-
-##### Instant (11)
-
-4 [Brainstorm](https://web.archive.org/web/20091218000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrainstorm%5D) 1 [Smother](https://web.archive.org/web/20091218000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSmother%5D) 3 [Diabolic Edict](https://web.archive.org/web/20091218000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDiabolic%5D+%5BEdict%5D) 1 [Disenchant](https://web.archive.org/web/20091218000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDisenchant%5D) 2 [Peek](https://web.archive.org/web/20091218000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPeek%5D) 
-
-##### Artifact (1)
-
-1 [Tsabo's Web](https://web.archive.org/web/20091218000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTsabo%5D+%5BWeb%5D) 
-
-##### Enchantment (3)
-
-3 [Seal of Cleansing](https://web.archive.org/web/20091218000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeal%5D+%5Bof%5D+%5BCleansing%5D) 
-
-##### Land (23)
-
-2 [Underground River](https://web.archive.org/web/20091218000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUnderground%5D+%5BRiver%5D) 2 [Skycloud Expanse](https://web.archive.org/web/20091218000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkycloud%5D+%5BExpanse%5D) 4 [Flooded Strand](https://web.archive.org/web/20091218000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlooded%5D+%5BStrand%5D) 4 [Polluted Delta](https://web.archive.org/web/20091218000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPolluted%5D+%5BDelta%5D) 3 [Island](https://web.archive.org/web/20091218000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 2 [Plains](https://web.archive.org/web/20091218000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 2 [Swamp](https://web.archive.org/web/20091218000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 4 [Caves of Koilos](https://web.archive.org/web/20091218000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCaves%5D+%5Bof%5D+%5BKoilos%5D) 
-
-60 Cards 
-
-##### Sideboard (15)
-
-1 [Energy Flux](https://web.archive.org/web/20091218000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEnergy%5D+%5BFlux%5D) 1 [Upheaval](https://web.archive.org/web/20091218000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUpheaval%5D) 1 [Lobotomy](https://web.archive.org/web/20091218000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLobotomy%5D) 1 [Damping Matrix](https://web.archive.org/web/20091218000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDamping%5D+%5BMatrix%5D) 4 [Chill](https://web.archive.org/web/20091218000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChill%5D) 3 [Chrome Mox](https://web.archive.org/web/20091218000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChrome%5D+%5BMox%5D) 3 [Vampiric Tutor](https://web.archive.org/web/20091218000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVampiric%5D+%5BTutor%5D) 1 [Sphere of Resistance](https://web.archive.org/web/20091218000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSphere%5D+%5Bof%5D+%5BResistance%5D) 
-
-##### White (7)
-
-3 [Exalted Angel](https://web.archive.org/web/20091218000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BExalted%5D+%5BAngel%5D) 3 [Seal of Cleansing](https://web.archive.org/web/20091218000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeal%5D+%5Bof%5D+%5BCleansing%5D) 1 [Disenchant](https://web.archive.org/web/20091218000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDisenchant%5D) 
-
-##### Blue (15)
-
-4 [Brainstorm](https://web.archive.org/web/20091218000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrainstorm%5D) 3 [Deep Analysis](https://web.archive.org/web/20091218000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeep%5D+%5BAnalysis%5D) 2 [Peek](https://web.archive.org/web/20091218000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPeek%5D) 1 [Energy Flux](https://web.archive.org/web/20091218000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEnergy%5D+%5BFlux%5D) 1 [Upheaval](https://web.archive.org/web/20091218000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUpheaval%5D) 4 [Chill](https://web.archive.org/web/20091218000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChill%5D) 
-
-##### Black (11)
-
-4 [Duress](https://web.archive.org/web/20091218000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDuress%5D) 1 [Smother](https://web.archive.org/web/20091218000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSmother%5D) 3 [Diabolic Edict](https://web.archive.org/web/20091218000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDiabolic%5D+%5BEdict%5D) 3 [Vampiric Tutor](https://web.archive.org/web/20091218000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVampiric%5D+%5BTutor%5D) 
-
-##### Multi colored (13)
-
-4 [Meddling Mage](https://web.archive.org/web/20091218000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMeddling%5D+%5BMage%5D) 4 [Shadowmage Infiltrator](https://web.archive.org/web/20091218000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShadowmage%5D+%5BInfiltrator%5D) 4 [Vindicate](https://web.archive.org/web/20091218000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVindicate%5D) 1 [Lobotomy](https://web.archive.org/web/20091218000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLobotomy%5D) 
-
-##### Colorless (29)
-
-1 [Tsabo's Web](https://web.archive.org/web/20091218000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTsabo%5D+%5BWeb%5D) 2 [Underground River](https://web.archive.org/web/20091218000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUnderground%5D+%5BRiver%5D) 2 [Skycloud Expanse](https://web.archive.org/web/20091218000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkycloud%5D+%5BExpanse%5D) 4 [Flooded Strand](https://web.archive.org/web/20091218000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlooded%5D+%5BStrand%5D) 4 [Polluted Delta](https://web.archive.org/web/20091218000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPolluted%5D+%5BDelta%5D) 3 [Island](https://web.archive.org/web/20091218000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 2 [Plains](https://web.archive.org/web/20091218000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 2 [Swamp](https://web.archive.org/web/20091218000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 4 [Caves of Koilos](https://web.archive.org/web/20091218000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCaves%5D+%5Bof%5D+%5BKoilos%5D) 1 [Damping Matrix](https://web.archive.org/web/20091218000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDamping%5D+%5BMatrix%5D) 3 [Chrome Mox](https://web.archive.org/web/20091218000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChrome%5D+%5BMox%5D) 1 [Sphere of Resistance](https://web.archive.org/web/20091218000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSphere%5D+%5Bof%5D+%5BResistance%5D) 
-
-75 Cards 
-
-##### 1 (13)
-
-4 [Duress](https://web.archive.org/web/20091218000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDuress%5D) 4 [Brainstorm](https://web.archive.org/web/20091218000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrainstorm%5D) 2 [Peek](https://web.archive.org/web/20091218000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPeek%5D) 3 [Vampiric Tutor](https://web.archive.org/web/20091218000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVampiric%5D+%5BTutor%5D) 
-
-##### 2 (18)
-
-4 [Meddling Mage](https://web.archive.org/web/20091218000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMeddling%5D+%5BMage%5D) 3 [Seal of Cleansing](https://web.archive.org/web/20091218000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeal%5D+%5Bof%5D+%5BCleansing%5D) 1 [Smother](https://web.archive.org/web/20091218000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSmother%5D) 3 [Diabolic Edict](https://web.archive.org/web/20091218000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDiabolic%5D+%5BEdict%5D) 1 [Disenchant](https://web.archive.org/web/20091218000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDisenchant%5D) 1 [Tsabo's Web](https://web.archive.org/web/20091218000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTsabo%5D+%5BWeb%5D) 4 [Chill](https://web.archive.org/web/20091218000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChill%5D) 1 [Sphere of Resistance](https://web.archive.org/web/20091218000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSphere%5D+%5Bof%5D+%5BResistance%5D) 
-
-##### 3 (10)
-
-4 [Shadowmage Infiltrator](https://web.archive.org/web/20091218000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShadowmage%5D+%5BInfiltrator%5D) 4 [Vindicate](https://web.archive.org/web/20091218000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVindicate%5D) 1 [Energy Flux](https://web.archive.org/web/20091218000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEnergy%5D+%5BFlux%5D) 1 [Damping Matrix](https://web.archive.org/web/20091218000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDamping%5D+%5BMatrix%5D) 
-
-##### 4 (4)
-
-3 [Deep Analysis](https://web.archive.org/web/20091218000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeep%5D+%5BAnalysis%5D) 1 [Lobotomy](https://web.archive.org/web/20091218000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLobotomy%5D) 
-
-##### 6 (4)
-
-3 [Exalted Angel](https://web.archive.org/web/20091218000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BExalted%5D+%5BAngel%5D) 1 [Upheaval](https://web.archive.org/web/20091218000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUpheaval%5D) 
-
-49 Cards 
-
-##### Common (27)
-
-4 [Duress](https://web.archive.org/web/20091218000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDuress%5D) 3 [Seal of Cleansing](https://web.archive.org/web/20091218000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeal%5D+%5Bof%5D+%5BCleansing%5D) 4 [Brainstorm](https://web.archive.org/web/20091218000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrainstorm%5D) 3 [Diabolic Edict](https://web.archive.org/web/20091218000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDiabolic%5D+%5BEdict%5D) 1 [Disenchant](https://web.archive.org/web/20091218000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDisenchant%5D) 3 [Deep Analysis](https://web.archive.org/web/20091218000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeep%5D+%5BAnalysis%5D) 2 [Peek](https://web.archive.org/web/20091218000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPeek%5D) 3 [Island](https://web.archive.org/web/20091218000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 2 [Plains](https://web.archive.org/web/20091218000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 2 [Swamp](https://web.archive.org/web/20091218000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 
-
-##### Uncommon (7)
-
-1 [Smother](https://web.archive.org/web/20091218000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSmother%5D) 1 [Energy Flux](https://web.archive.org/web/20091218000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEnergy%5D+%5BFlux%5D) 1 [Lobotomy](https://web.archive.org/web/20091218000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLobotomy%5D) 4 [Chill](https://web.archive.org/web/20091218000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChill%5D) 
-
-##### Rare (32)
-
-4 [Meddling Mage](https://web.archive.org/web/20091218000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMeddling%5D+%5BMage%5D) 4 [Shadowmage Infiltrator](https://web.archive.org/web/20091218000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShadowmage%5D+%5BInfiltrator%5D) 3 [Exalted Angel](https://web.archive.org/web/20091218000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BExalted%5D+%5BAngel%5D) 4 [Vindicate](https://web.archive.org/web/20091218000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVindicate%5D) 1 [Tsabo's Web](https://web.archive.org/web/20091218000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTsabo%5D+%5BWeb%5D) 2 [Underground River](https://web.archive.org/web/20091218000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUnderground%5D+%5BRiver%5D) 2 [Skycloud Expanse](https://web.archive.org/web/20091218000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkycloud%5D+%5BExpanse%5D) 4 [Caves of Koilos](https://web.archive.org/web/20091218000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCaves%5D+%5Bof%5D+%5BKoilos%5D) 1 [Damping Matrix](https://web.archive.org/web/20091218000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDamping%5D+%5BMatrix%5D) 3 [Chrome Mox](https://web.archive.org/web/20091218000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChrome%5D+%5BMox%5D) 3 [Vampiric Tutor](https://web.archive.org/web/20091218000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVampiric%5D+%5BTutor%5D) 1 [Sphere of Resistance](https://web.archive.org/web/20091218000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSphere%5D+%5Bof%5D+%5BResistance%5D) 
-
-##### Mythic (9)
-
-4 [Flooded Strand](https://web.archive.org/web/20091218000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlooded%5D+%5BStrand%5D) 4 [Polluted Delta](https://web.archive.org/web/20091218000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPolluted%5D+%5BDelta%5D) 1 [Upheaval](https://web.archive.org/web/20091218000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUpheaval%5D) 
-
-75 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Meddling+Mage)
-
-[Deal Another Hand](https://web.archive.org/web/20091218000000/http://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Skycloud+Expanse)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Plains)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Peek)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Flooded+Strand)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Deep+Analysis)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Caves+of+Koilos)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Brainstorm)
+<section class="archive-deck" data-deck id="ben_rubin">
+<h2>Ben Rubin</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (11)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMeddling%5D+%5BMage%5D">Meddling Mage</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShadowmage%5D+%5BInfiltrator%5D">Shadowmage Infiltrator</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BExalted%5D+%5BAngel%5D">Exalted Angel</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (11)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDuress%5D">Duress</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeep%5D+%5BAnalysis%5D">Deep Analysis</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVindicate%5D">Vindicate</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (11)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrainstorm%5D">Brainstorm</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSmother%5D">Smother</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDiabolic%5D+%5BEdict%5D">Diabolic Edict</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDisenchant%5D">Disenchant</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPeek%5D">Peek</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (1)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTsabo%5D+%5BWeb%5D">Tsabo's Web</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (3)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeal%5D+%5Bof%5D+%5BCleansing%5D">Seal of Cleansing</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (23)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUnderground%5D+%5BRiver%5D">Underground River</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkycloud%5D+%5BExpanse%5D">Skycloud Expanse</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlooded%5D+%5BStrand%5D">Flooded Strand</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPolluted%5D+%5BDelta%5D">Polluted Delta</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D">Island</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D">Plains</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D">Swamp</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCaves%5D+%5Bof%5D+%5BKoilos%5D">Caves of Koilos</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (15)</h3>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEnergy%5D+%5BFlux%5D">Energy Flux</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUpheaval%5D">Upheaval</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLobotomy%5D">Lobotomy</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDamping%5D+%5BMatrix%5D">Damping Matrix</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChill%5D">Chill</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChrome%5D+%5BMox%5D">Chrome Mox</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVampiric%5D+%5BTutor%5D">Vampiric Tutor</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSphere%5D+%5Bof%5D+%5BResistance%5D">Sphere of Resistance</a></li>
+</ul>
+</div>
+</div>
+</div>
+</section>
 
   
 

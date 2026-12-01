@@ -96,106 +96,65 @@ When Gerard was [Soldier](https://web.archive.org/web/20030628000000/https://gat
 **Sideboard:** Anything else?  
 **Reeves:** Nope. Pretty much can't win.
 
-#### Neil Reeves US Nationals Feature Match
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (17)
-
-1 [Battlefield Medic](https://web.archive.org/web/20030628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBattlefield%5D+%5BMedic%5D) 1 [Daunting Defender](https://web.archive.org/web/20030628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDaunting%5D+%5BDefender%5D) 1 [Dive Bomber](https://web.archive.org/web/20030628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDive%5D+%5BBomber%5D) 1 [Fallen Cleric](https://web.archive.org/web/20030628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFallen%5D+%5BCleric%5D) 1 [Screeching Buzzard](https://web.archive.org/web/20030628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScreeching%5D+%5BBuzzard%5D) 1 [Akroma's Devoted](https://web.archive.org/web/20030628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAkroma%5D+%5BDevoted%5D) 1 [Sunstrike Legionnaire](https://web.archive.org/web/20030628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSunstrike%5D+%5BLegionnaire%5D) 1 [Crypt Sliver](https://web.archive.org/web/20030628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrypt%5D+%5BSliver%5D) 1 [Infernal Caretaker](https://web.archive.org/web/20030628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInfernal%5D+%5BCaretaker%5D) 2 [Skinthinner](https://web.archive.org/web/20030628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkinthinner%5D) 1 [Aven Farseer](https://web.archive.org/web/20030628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAven%5D+%5BFarseer%5D) 1 [Dragonstalker](https://web.archive.org/web/20030628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDragonstalker%5D) 1 [Frontline Strategist](https://web.archive.org/web/20030628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFrontline%5D+%5BStrategist%5D) 2 [Zealous Inquisitor](https://web.archive.org/web/20030628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BZealous%5D+%5BInquisitor%5D) 1 [Twisted Abomination](https://web.archive.org/web/20030628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTwisted%5D+%5BAbomination%5D) 
-
-##### Sorcery (1)
-
-1 [Unburden](https://web.archive.org/web/20030628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUnburden%5D) 
-
-##### Instant (1)
-
-1 [Akroma's Blessing](https://web.archive.org/web/20030628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAkroma%5D+%5BBlessing%5D) 
-
-##### Enchantment (2)
-
-1 [Improvised Armor](https://web.archive.org/web/20030628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BImprovised%5D+%5BArmor%5D) 1 [Crown of Suspicion](https://web.archive.org/web/20030628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrown%5D+%5Bof%5D+%5BSuspicion%5D) 
-
-##### Land (17)
-
-9 [Plains](https://web.archive.org/web/20030628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 8 [Swamp](https://web.archive.org/web/20030628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 
-
-##### Other (1)
-
-1 Aven Reedemer 
-
-39 Cards 
-
-##### White (12)
-
-1 [Battlefield Medic](https://web.archive.org/web/20030628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBattlefield%5D+%5BMedic%5D) 1 [Daunting Defender](https://web.archive.org/web/20030628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDaunting%5D+%5BDefender%5D) 1 [Dive Bomber](https://web.archive.org/web/20030628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDive%5D+%5BBomber%5D) 1 [Akroma's Devoted](https://web.archive.org/web/20030628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAkroma%5D+%5BDevoted%5D) 1 [Sunstrike Legionnaire](https://web.archive.org/web/20030628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSunstrike%5D+%5BLegionnaire%5D) 1 [Aven Farseer](https://web.archive.org/web/20030628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAven%5D+%5BFarseer%5D) 1 [Dragonstalker](https://web.archive.org/web/20030628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDragonstalker%5D) 1 [Frontline Strategist](https://web.archive.org/web/20030628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFrontline%5D+%5BStrategist%5D) 2 [Zealous Inquisitor](https://web.archive.org/web/20030628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BZealous%5D+%5BInquisitor%5D) 1 [Akroma's Blessing](https://web.archive.org/web/20030628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAkroma%5D+%5BBlessing%5D) 1 [Improvised Armor](https://web.archive.org/web/20030628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BImprovised%5D+%5BArmor%5D) 
-
-##### Black (9)
-
-1 [Fallen Cleric](https://web.archive.org/web/20030628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFallen%5D+%5BCleric%5D) 1 [Screeching Buzzard](https://web.archive.org/web/20030628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScreeching%5D+%5BBuzzard%5D) 1 [Crypt Sliver](https://web.archive.org/web/20030628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrypt%5D+%5BSliver%5D) 1 [Infernal Caretaker](https://web.archive.org/web/20030628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInfernal%5D+%5BCaretaker%5D) 2 [Skinthinner](https://web.archive.org/web/20030628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkinthinner%5D) 1 [Twisted Abomination](https://web.archive.org/web/20030628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTwisted%5D+%5BAbomination%5D) 1 [Crown of Suspicion](https://web.archive.org/web/20030628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrown%5D+%5Bof%5D+%5BSuspicion%5D) 1 [Unburden](https://web.archive.org/web/20030628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUnburden%5D) 
-
-##### Colorless (18)
-
-9 [Plains](https://web.archive.org/web/20030628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 8 [Swamp](https://web.archive.org/web/20030628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 1 Aven Reedemer 
-
-39 Cards 
-
-##### 1 (1)
-
-1 [Frontline Strategist](https://web.archive.org/web/20030628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFrontline%5D+%5BStrategist%5D) 
-
-##### 2 (7)
-
-1 [Battlefield Medic](https://web.archive.org/web/20030628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBattlefield%5D+%5BMedic%5D) 1 [Sunstrike Legionnaire](https://web.archive.org/web/20030628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSunstrike%5D+%5BLegionnaire%5D) 1 [Crypt Sliver](https://web.archive.org/web/20030628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrypt%5D+%5BSliver%5D) 2 [Skinthinner](https://web.archive.org/web/20030628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkinthinner%5D) 1 [Aven Farseer](https://web.archive.org/web/20030628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAven%5D+%5BFarseer%5D) 1 [Crown of Suspicion](https://web.archive.org/web/20030628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrown%5D+%5Bof%5D+%5BSuspicion%5D) 
-
-##### 3 (4)
-
-2 [Zealous Inquisitor](https://web.archive.org/web/20030628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BZealous%5D+%5BInquisitor%5D) 1 [Akroma's Blessing](https://web.archive.org/web/20030628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAkroma%5D+%5BBlessing%5D) 1 [Unburden](https://web.archive.org/web/20030628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUnburden%5D) 
-
-##### 4 (5)
-
-1 [Dive Bomber](https://web.archive.org/web/20030628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDive%5D+%5BBomber%5D) 1 [Screeching Buzzard](https://web.archive.org/web/20030628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScreeching%5D+%5BBuzzard%5D) 1 [Akroma's Devoted](https://web.archive.org/web/20030628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAkroma%5D+%5BDevoted%5D) 1 [Infernal Caretaker](https://web.archive.org/web/20030628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInfernal%5D+%5BCaretaker%5D) 1 [Improvised Armor](https://web.archive.org/web/20030628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BImprovised%5D+%5BArmor%5D) 
-
-##### 5 (3)
-
-1 [Daunting Defender](https://web.archive.org/web/20030628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDaunting%5D+%5BDefender%5D) 1 [Fallen Cleric](https://web.archive.org/web/20030628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFallen%5D+%5BCleric%5D) 1 [Dragonstalker](https://web.archive.org/web/20030628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDragonstalker%5D) 
-
-##### 6 (1)
-
-1 [Twisted Abomination](https://web.archive.org/web/20030628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTwisted%5D+%5BAbomination%5D) 
-
-21 Cards 
-
-##### Common (32)
-
-9 [Plains](https://web.archive.org/web/20030628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 8 [Swamp](https://web.archive.org/web/20030628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 1 [Battlefield Medic](https://web.archive.org/web/20030628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBattlefield%5D+%5BMedic%5D) 1 [Daunting Defender](https://web.archive.org/web/20030628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDaunting%5D+%5BDefender%5D) 1 [Dive Bomber](https://web.archive.org/web/20030628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDive%5D+%5BBomber%5D) 1 [Fallen Cleric](https://web.archive.org/web/20030628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFallen%5D+%5BCleric%5D) 1 [Screeching Buzzard](https://web.archive.org/web/20030628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScreeching%5D+%5BBuzzard%5D) 1 Aven Reedemer 1 [Crypt Sliver](https://web.archive.org/web/20030628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrypt%5D+%5BSliver%5D) 1 [Infernal Caretaker](https://web.archive.org/web/20030628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInfernal%5D+%5BCaretaker%5D) 2 [Skinthinner](https://web.archive.org/web/20030628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkinthinner%5D) 1 [Aven Farseer](https://web.archive.org/web/20030628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAven%5D+%5BFarseer%5D) 1 [Frontline Strategist](https://web.archive.org/web/20030628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFrontline%5D+%5BStrategist%5D) 1 [Twisted Abomination](https://web.archive.org/web/20030628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTwisted%5D+%5BAbomination%5D) 1 [Crown of Suspicion](https://web.archive.org/web/20030628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrown%5D+%5Bof%5D+%5BSuspicion%5D) 1 [Unburden](https://web.archive.org/web/20030628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUnburden%5D) 
-
-##### Uncommon (6)
-
-1 [Akroma's Devoted](https://web.archive.org/web/20030628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAkroma%5D+%5BDevoted%5D) 1 [Dragonstalker](https://web.archive.org/web/20030628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDragonstalker%5D) 2 [Zealous Inquisitor](https://web.archive.org/web/20030628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BZealous%5D+%5BInquisitor%5D) 1 [Akroma's Blessing](https://web.archive.org/web/20030628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAkroma%5D+%5BBlessing%5D) 1 [Improvised Armor](https://web.archive.org/web/20030628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BImprovised%5D+%5BArmor%5D) 
-
-##### Rare (1)
-
-1 [Sunstrike Legionnaire](https://web.archive.org/web/20030628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSunstrike%5D+%5BLegionnaire%5D) 
-
-39 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Plains)
-
-[Deal Another Hand](https://web.archive.org/web/20030628000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Plains)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Plains)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Plains)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Crown+of+Suspicion)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Twisted+Abomination)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Screeching+Buzzard)
-
-a:22:{i:0;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"9";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Plains";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"8";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:5:"Swamp";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Battlefield Medic";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Daunting Defender";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Dive Bomber";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Fallen Cleric";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Screeching Buzzard";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Akroma's Devoted";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:5:"Other";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";N;s:22:"field\_card\_image\_front";N;}}i:9;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:21:"Sunstrike Legionnaire";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Crypt Sliver";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Infernal Caretaker";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Skinthinner";s:22:"field\_card\_image\_front";a:0:{}}}i:13;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Aven Farseer";s:22:"field\_card\_image\_front";a:0:{}}}i:14;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Dragonstalker";s:22:"field\_card\_image\_front";a:0:{}}}i:15;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Frontline Strategist";s:22:"field\_card\_image\_front";a:0:{}}}i:16;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Zealous Inquisitor";s:22:"field\_card\_image\_front";a:0:{}}}i:17;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Twisted Abomination";s:22:"field\_card\_image\_front";a:0:{}}}i:18;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Akroma's Blessing";s:22:"field\_card\_image\_front";a:0:{}}}i:19;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Improvised Armor";s:22:"field\_card\_image\_front";a:0:{}}}i:20;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Crown of Suspicion";s:22:"field\_card\_image\_front";a:0:{}}}i:21;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Unburden";s:22:"field\_card\_image\_front";a:0:{}}}}
+<section class="archive-deck" data-deck id="neil_reeves_us_nationals_feature_match">
+<h2>Neil Reeves US Nationals Feature Match</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (39)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (17)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBattlefield%5D+%5BMedic%5D">Battlefield Medic</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDaunting%5D+%5BDefender%5D">Daunting Defender</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDive%5D+%5BBomber%5D">Dive Bomber</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFallen%5D+%5BCleric%5D">Fallen Cleric</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScreeching%5D+%5BBuzzard%5D">Screeching Buzzard</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAkroma%5D+%5BDevoted%5D">Akroma's Devoted</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSunstrike%5D+%5BLegionnaire%5D">Sunstrike Legionnaire</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrypt%5D+%5BSliver%5D">Crypt Sliver</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInfernal%5D+%5BCaretaker%5D">Infernal Caretaker</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkinthinner%5D">Skinthinner</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAven%5D+%5BFarseer%5D">Aven Farseer</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDragonstalker%5D">Dragonstalker</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFrontline%5D+%5BStrategist%5D">Frontline Strategist</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BZealous%5D+%5BInquisitor%5D">Zealous Inquisitor</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTwisted%5D+%5BAbomination%5D">Twisted Abomination</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (1)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUnburden%5D">Unburden</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (1)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAkroma%5D+%5BBlessing%5D">Akroma's Blessing</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (2)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BImprovised%5D+%5BArmor%5D">Improvised Armor</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrown%5D+%5Bof%5D+%5BSuspicion%5D">Crown of Suspicion</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (17)</h4>
+<ul>
+<li data-quantity="9"><span class="archive-deck-quantity">9</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D">Plains</a></li>
+<li data-quantity="8"><span class="archive-deck-quantity">8</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D">Swamp</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Other (1)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Aven+Reedemer">Aven Reedemer</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>

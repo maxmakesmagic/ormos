@@ -120,97 +120,51 @@ Once I put the deck together, it looked like this:
 Budget White Weenie  
  Standard  
 
-#### 
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (24)
-
-4 [Elite Vanguard](https://web.archive.org/web/20091007000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElite%5D+%5BVanguard%5D) 4 [Veteran Swordsmith](https://web.archive.org/web/20091007000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVeteran%5D+%5BSwordsmith%5D) 4 [Veteran Armorsmith](https://web.archive.org/web/20091007000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVeteran%5D+%5BArmorsmith%5D) 4 [Ranger of Eos](https://web.archive.org/web/20091007000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRanger%5D+%5Bof%5D+%5BEos%5D) 4 [Akrasan Squire](https://web.archive.org/web/20091007000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAkrasan%5D+%5BSquire%5D) 4 [Kazandu Blademaster](https://web.archive.org/web/20091007000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKazandu%5D+%5BBlademaster%5D) 
-
-##### Sorcery (4)
-
-4 [Conqueror's Pledge](https://web.archive.org/web/20091007000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BConqueror%5D+%5BPledge%5D) 
-
-##### Instant (4)
-
-4 [Path to Exile](https://web.archive.org/web/20091007000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPath%5D+%5Bto%5D+%5BExile%5D) 
-
-##### Enchantment (4)
-
-4 [Honor of the Pure](https://web.archive.org/web/20091007000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHonor%5D+%5Bof%5D+%5Bthe%5D+%5BPure%5D) 
-
-##### Land (24)
-
-24 [Plains](https://web.archive.org/web/20091007000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 
-
-60 Cards 
-
-##### White (36)
-
-4 [Elite Vanguard](https://web.archive.org/web/20091007000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElite%5D+%5BVanguard%5D) 4 [Veteran Swordsmith](https://web.archive.org/web/20091007000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVeteran%5D+%5BSwordsmith%5D) 4 [Veteran Armorsmith](https://web.archive.org/web/20091007000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVeteran%5D+%5BArmorsmith%5D) 4 [Ranger of Eos](https://web.archive.org/web/20091007000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRanger%5D+%5Bof%5D+%5BEos%5D) 4 [Akrasan Squire](https://web.archive.org/web/20091007000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAkrasan%5D+%5BSquire%5D) 4 [Kazandu Blademaster](https://web.archive.org/web/20091007000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKazandu%5D+%5BBlademaster%5D) 4 [Conqueror's Pledge](https://web.archive.org/web/20091007000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BConqueror%5D+%5BPledge%5D) 4 [Honor of the Pure](https://web.archive.org/web/20091007000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHonor%5D+%5Bof%5D+%5Bthe%5D+%5BPure%5D) 4 [Path to Exile](https://web.archive.org/web/20091007000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPath%5D+%5Bto%5D+%5BExile%5D) 
-
-##### Colorless (24)
-
-24 [Plains](https://web.archive.org/web/20091007000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 
-
-60 Cards 
-
-##### 1 (12)
-
-4 [Elite Vanguard](https://web.archive.org/web/20091007000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElite%5D+%5BVanguard%5D) 4 [Akrasan Squire](https://web.archive.org/web/20091007000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAkrasan%5D+%5BSquire%5D) 4 [Path to Exile](https://web.archive.org/web/20091007000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPath%5D+%5Bto%5D+%5BExile%5D) 
-
-##### 2 (12)
-
-4 [Veteran Armorsmith](https://web.archive.org/web/20091007000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVeteran%5D+%5BArmorsmith%5D) 4 [Kazandu Blademaster](https://web.archive.org/web/20091007000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKazandu%5D+%5BBlademaster%5D) 4 [Honor of the Pure](https://web.archive.org/web/20091007000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHonor%5D+%5Bof%5D+%5Bthe%5D+%5BPure%5D) 
-
-##### 3 (4)
-
-4 [Veteran Swordsmith](https://web.archive.org/web/20091007000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVeteran%5D+%5BSwordsmith%5D) 
-
-##### 4 (4)
-
-4 [Ranger of Eos](https://web.archive.org/web/20091007000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRanger%5D+%5Bof%5D+%5BEos%5D) 
-
-##### 5 (4)
-
-4 [Conqueror's Pledge](https://web.archive.org/web/20091007000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BConqueror%5D+%5BPledge%5D) 
-
-36 Cards 
-
-##### Common (40)
-
-24 [Plains](https://web.archive.org/web/20091007000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 4 [Veteran Swordsmith](https://web.archive.org/web/20091007000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVeteran%5D+%5BSwordsmith%5D) 4 [Veteran Armorsmith](https://web.archive.org/web/20091007000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVeteran%5D+%5BArmorsmith%5D) 4 [Akrasan Squire](https://web.archive.org/web/20091007000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAkrasan%5D+%5BSquire%5D) 4 [Path to Exile](https://web.archive.org/web/20091007000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPath%5D+%5Bto%5D+%5BExile%5D) 
-
-##### Uncommon (8)
-
-4 [Elite Vanguard](https://web.archive.org/web/20091007000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElite%5D+%5BVanguard%5D) 4 [Kazandu Blademaster](https://web.archive.org/web/20091007000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKazandu%5D+%5BBlademaster%5D) 
-
-##### Rare (12)
-
-4 [Ranger of Eos](https://web.archive.org/web/20091007000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRanger%5D+%5Bof%5D+%5BEos%5D) 4 [Conqueror's Pledge](https://web.archive.org/web/20091007000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BConqueror%5D+%5BPledge%5D) 4 [Honor of the Pure](https://web.archive.org/web/20091007000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHonor%5D+%5Bof%5D+%5Bthe%5D+%5BPure%5D) 
-
-60 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Plains)
-
-[Deal Another Hand](https://web.archive.org/web/20091007000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Honor+of+the+Pure)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Kazandu+Blademaster)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Plains)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Plains)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Plains)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Veteran+Armorsmith)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Plains)
-
-a:10:{i:0;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"24";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Plains";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Elite Vanguard";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Veteran Swordsmith";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Veteran Armorsmith";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Ranger of Eos";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Akrasan Squire";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Kazandu Blademaster";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Conqueror's Pledge";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Honor of the Pure";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Path to Exile";s:22:"field\_card\_image\_front";a:0:{}}}} 
+<section class="archive-deck" data-deck>
+<h2>Deck</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (24)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElite%5D+%5BVanguard%5D">Elite Vanguard</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVeteran%5D+%5BSwordsmith%5D">Veteran Swordsmith</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVeteran%5D+%5BArmorsmith%5D">Veteran Armorsmith</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRanger%5D+%5Bof%5D+%5BEos%5D">Ranger of Eos</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAkrasan%5D+%5BSquire%5D">Akrasan Squire</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKazandu%5D+%5BBlademaster%5D">Kazandu Blademaster</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BConqueror%5D+%5BPledge%5D">Conqueror's Pledge</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPath%5D+%5Bto%5D+%5BExile%5D">Path to Exile</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHonor%5D+%5Bof%5D+%5Bthe%5D+%5BPure%5D">Honor of the Pure</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (24)</h4>
+<ul>
+<li data-quantity="24"><span class="archive-deck-quantity">24</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D">Plains</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 It's a pretty straightforward deck list. Nine four-ofs and twenty-four basic lands. I brought the deck to a local shop and played some games against the people there.
 
@@ -271,97 +225,55 @@ I also want to start formulating a sideboard. I feel pretty confident that Casca
 Budget White Weenie, verson 2  
  Standard  
 
-#### 
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (32)
-
-4 [Elite Vanguard](https://web.archive.org/web/20091007000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElite%5D+%5BVanguard%5D) 4 [Veteran Swordsmith](https://web.archive.org/web/20091007000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVeteran%5D+%5BSwordsmith%5D) 4 [Soul Warden](https://web.archive.org/web/20091007000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoul%5D+%5BWarden%5D) 4 [Veteran Armorsmith](https://web.archive.org/web/20091007000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVeteran%5D+%5BArmorsmith%5D) 4 [Ranger of Eos](https://web.archive.org/web/20091007000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRanger%5D+%5Bof%5D+%5BEos%5D) 4 [Kazandu Blademaster](https://web.archive.org/web/20091007000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKazandu%5D+%5BBlademaster%5D) 4 [Ethersworn Canonist](https://web.archive.org/web/20091007000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEthersworn%5D+%5BCanonist%5D) 4 [Devout Lightcaster](https://web.archive.org/web/20091007000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDevout%5D+%5BLightcaster%5D) 
-
-##### Sorcery (11)
-
-4 [Conqueror's Pledge](https://web.archive.org/web/20091007000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BConqueror%5D+%5BPledge%5D) 3 [Martial Coup](https://web.archive.org/web/20091007000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMartial%5D+%5BCoup%5D) 4 [Landbind Ritual](https://web.archive.org/web/20091007000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLandbind%5D+%5BRitual%5D) 
-
-##### Instant (4)
-
-4 [Path to Exile](https://web.archive.org/web/20091007000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPath%5D+%5Bto%5D+%5BExile%5D) 
-
-##### Enchantment (4)
-
-4 [Honor of the Pure](https://web.archive.org/web/20091007000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHonor%5D+%5Bof%5D+%5Bthe%5D+%5BPure%5D) 
-
-##### Land (24)
-
-24 [Plains](https://web.archive.org/web/20091007000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 
-
-75 Cards 
-
-##### White (51)
-
-4 [Elite Vanguard](https://web.archive.org/web/20091007000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElite%5D+%5BVanguard%5D) 4 [Veteran Swordsmith](https://web.archive.org/web/20091007000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVeteran%5D+%5BSwordsmith%5D) 4 [Soul Warden](https://web.archive.org/web/20091007000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoul%5D+%5BWarden%5D) 4 [Veteran Armorsmith](https://web.archive.org/web/20091007000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVeteran%5D+%5BArmorsmith%5D) 4 [Ranger of Eos](https://web.archive.org/web/20091007000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRanger%5D+%5Bof%5D+%5BEos%5D) 4 [Kazandu Blademaster](https://web.archive.org/web/20091007000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKazandu%5D+%5BBlademaster%5D) 4 [Conqueror's Pledge](https://web.archive.org/web/20091007000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BConqueror%5D+%5BPledge%5D) 4 [Honor of the Pure](https://web.archive.org/web/20091007000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHonor%5D+%5Bof%5D+%5Bthe%5D+%5BPure%5D) 4 [Path to Exile](https://web.archive.org/web/20091007000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPath%5D+%5Bto%5D+%5BExile%5D) 4 [Ethersworn Canonist](https://web.archive.org/web/20091007000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEthersworn%5D+%5BCanonist%5D) 3 [Martial Coup](https://web.archive.org/web/20091007000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMartial%5D+%5BCoup%5D) 4 [Landbind Ritual](https://web.archive.org/web/20091007000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLandbind%5D+%5BRitual%5D) 4 [Devout Lightcaster](https://web.archive.org/web/20091007000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDevout%5D+%5BLightcaster%5D) 
-
-##### Colorless (24)
-
-24 [Plains](https://web.archive.org/web/20091007000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 
-
-75 Cards 
-
-##### 1 (12)
-
-4 [Elite Vanguard](https://web.archive.org/web/20091007000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElite%5D+%5BVanguard%5D) 4 [Soul Warden](https://web.archive.org/web/20091007000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoul%5D+%5BWarden%5D) 4 [Path to Exile](https://web.archive.org/web/20091007000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPath%5D+%5Bto%5D+%5BExile%5D) 
-
-##### 2 (19)
-
-4 [Veteran Armorsmith](https://web.archive.org/web/20091007000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVeteran%5D+%5BArmorsmith%5D) 4 [Kazandu Blademaster](https://web.archive.org/web/20091007000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKazandu%5D+%5BBlademaster%5D) 4 [Honor of the Pure](https://web.archive.org/web/20091007000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHonor%5D+%5Bof%5D+%5Bthe%5D+%5BPure%5D) 4 [Ethersworn Canonist](https://web.archive.org/web/20091007000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEthersworn%5D+%5BCanonist%5D) 3 [Martial Coup](https://web.archive.org/web/20091007000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMartial%5D+%5BCoup%5D) 
-
-##### 3 (8)
-
-4 [Veteran Swordsmith](https://web.archive.org/web/20091007000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVeteran%5D+%5BSwordsmith%5D) 4 [Devout Lightcaster](https://web.archive.org/web/20091007000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDevout%5D+%5BLightcaster%5D) 
-
-##### 4 (4)
-
-4 [Ranger of Eos](https://web.archive.org/web/20091007000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRanger%5D+%5Bof%5D+%5BEos%5D) 
-
-##### 5 (8)
-
-4 [Conqueror's Pledge](https://web.archive.org/web/20091007000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BConqueror%5D+%5BPledge%5D) 4 [Landbind Ritual](https://web.archive.org/web/20091007000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLandbind%5D+%5BRitual%5D) 
-
-51 Cards 
-
-##### Common (40)
-
-24 [Plains](https://web.archive.org/web/20091007000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 4 [Veteran Swordsmith](https://web.archive.org/web/20091007000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVeteran%5D+%5BSwordsmith%5D) 4 [Soul Warden](https://web.archive.org/web/20091007000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoul%5D+%5BWarden%5D) 4 [Veteran Armorsmith](https://web.archive.org/web/20091007000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVeteran%5D+%5BArmorsmith%5D) 4 [Path to Exile](https://web.archive.org/web/20091007000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPath%5D+%5Bto%5D+%5BExile%5D) 
-
-##### Uncommon (12)
-
-4 [Elite Vanguard](https://web.archive.org/web/20091007000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElite%5D+%5BVanguard%5D) 4 [Kazandu Blademaster](https://web.archive.org/web/20091007000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKazandu%5D+%5BBlademaster%5D) 4 [Landbind Ritual](https://web.archive.org/web/20091007000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLandbind%5D+%5BRitual%5D) 
-
-##### Rare (23)
-
-4 [Ranger of Eos](https://web.archive.org/web/20091007000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRanger%5D+%5Bof%5D+%5BEos%5D) 4 [Conqueror's Pledge](https://web.archive.org/web/20091007000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BConqueror%5D+%5BPledge%5D) 4 [Honor of the Pure](https://web.archive.org/web/20091007000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHonor%5D+%5Bof%5D+%5Bthe%5D+%5BPure%5D) 4 [Ethersworn Canonist](https://web.archive.org/web/20091007000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEthersworn%5D+%5BCanonist%5D) 3 [Martial Coup](https://web.archive.org/web/20091007000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMartial%5D+%5BCoup%5D) 4 [Devout Lightcaster](https://web.archive.org/web/20091007000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDevout%5D+%5BLightcaster%5D) 
-
-75 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Plains)
-
-[Deal Another Hand](https://web.archive.org/web/20091007000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Soul+Warden)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Landbind+Ritual)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Plains)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Conqueror%27s+Pledge)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Plains)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Elite+Vanguard)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Plains)
-
-a:14:{i:0;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"24";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Plains";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Elite Vanguard";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Veteran Swordsmith";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Soul Warden";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Veteran Armorsmith";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Ranger of Eos";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Kazandu Blademaster";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Conqueror's Pledge";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Honor of the Pure";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Path to Exile";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Ethersworn Canonist";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Martial Coup";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Landbind Ritual";s:22:"field\_card\_image\_front";a:0:{}}}i:13;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Devout Lightcaster";s:22:"field\_card\_image\_front";a:0:{}}}} 
+<section class="archive-deck" data-deck>
+<h2>Deck</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (75)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (32)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElite%5D+%5BVanguard%5D">Elite Vanguard</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVeteran%5D+%5BSwordsmith%5D">Veteran Swordsmith</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoul%5D+%5BWarden%5D">Soul Warden</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVeteran%5D+%5BArmorsmith%5D">Veteran Armorsmith</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRanger%5D+%5Bof%5D+%5BEos%5D">Ranger of Eos</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKazandu%5D+%5BBlademaster%5D">Kazandu Blademaster</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEthersworn%5D+%5BCanonist%5D">Ethersworn Canonist</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDevout%5D+%5BLightcaster%5D">Devout Lightcaster</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (11)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BConqueror%5D+%5BPledge%5D">Conqueror's Pledge</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMartial%5D+%5BCoup%5D">Martial Coup</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLandbind%5D+%5BRitual%5D">Landbind Ritual</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPath%5D+%5Bto%5D+%5BExile%5D">Path to Exile</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHonor%5D+%5Bof%5D+%5Bthe%5D+%5BPure%5D">Honor of the Pure</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (24)</h4>
+<ul>
+<li data-quantity="24"><span class="archive-deck-quantity">24</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D">Plains</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 The list hasn't changed much on paper, but the Soul Wardens make the games last a bit longer. Generally speaking, life gain has never been a strong ability because it simply delays the inevitable. Fortunately, however, the inevitable in this deck is having 12 or 18 points of power from a single card.
 

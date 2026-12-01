@@ -126,44 +126,32 @@ Some cards just aren’t quite good enough but have their hearts in the right pl
 
 I was going to submit a "[Break This Card!](/en/articles/seriousfun/2002/12-10-animal-magnets-aplenty)" entry to Anthony for his [Animal Magnetism](https://web.archive.org/web/20021218000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Animal+Magnetism) column. I didn’t email it in time for consideration, but here it is for your viewing pleasure.
 
-#### Break This Card Contest: Animal Magnetism
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Other (4)
-
-1 Nope. No artifact mana either. No Elves, no Birds, no Dark Ritual. What a crappy deck. 1 I say thee nay! Who needs to win, anyhow? 1 Top half of Animal Magnetism 1 Bottom half of Animal Magnetism 
-
-4 Cards 
-
-##### Sideboard (1)
-
-1 We don’t need no stinking sideboard, Stimpy! 
-
-##### Colorless (5)
-
-1 Nope. No artifact mana either. No Elves, no Birds, no Dark Ritual. What a crappy deck. 1 I say thee nay! Who needs to win, anyhow? 1 Top half of Animal Magnetism 1 Bottom half of Animal Magnetism 1 We don’t need no stinking sideboard, Stimpy! 
-
-5 Cards 
-
-0 Cards 
-
-##### Common (5)
-
-1 Nope. No artifact mana either. No Elves, no Birds, no Dark Ritual. What a crappy deck. 1 I say thee nay! Who needs to win, anyhow? 1 Top half of Animal Magnetism 1 Bottom half of Animal Magnetism 1 We don’t need no stinking sideboard, Stimpy! 
-
-5 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Nope.+No+artifact+mana+either.+No+Elves%2C+no+Birds%2C+no+Dark+Ritual.+What+a+crappy+deck.)
-
-[Deal Another Hand](https://web.archive.org/web/20021218000000/https://magic.wizards.com/en)
-
-a:5:{i:0;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":0:{}s:4:"type";s:5:"Other";s:10:"deck\_count";i:1;}i:1;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":0:{}s:4:"type";s:5:"Other";s:10:"deck\_count";i:1;}i:2;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":0:{}s:4:"type";s:5:"Other";s:10:"deck\_count";s:1:"1";}i:3;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":0:{}s:4:"type";s:5:"Other";s:10:"deck\_count";s:1:"1";}i:4;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":0:{}s:4:"type";s:5:"Other";s:10:"deck\_count";i:0;}} 
+<section class="archive-deck" data-deck id="break_this_card_contest_animal_magnetism">
+<h2>Break This Card Contest: Animal Magnetism</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (4)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Other (4)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Nope.+No+artifact+mana+either.+No+Elves%2C+no+Birds%2C+no+Dark+Ritual.+What+a+crappy+deck.">Nope. No artifact mana either. No Elves, no Birds, no Dark Ritual. What a crappy deck.</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=I+say+thee+nay%21+Who+needs+to+win%2C+anyhow%3F">I say thee nay! Who needs to win, anyhow?</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Top+half+of+Animal+Magnetism">Top half of Animal Magnetism</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Bottom+half+of+Animal+Magnetism">Bottom half of Animal Magnetism</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (1)</h3>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=We+don%E2%80%99t+need+no+stinking+sideboard%2C+Stimpy%21">We don’t need no stinking sideboard, Stimpy!</a></li>
+</ul>
+</div>
+</div>
+</div>
+</section>
 
 *Ben may be reached at bleiweiss1@cox.net.*

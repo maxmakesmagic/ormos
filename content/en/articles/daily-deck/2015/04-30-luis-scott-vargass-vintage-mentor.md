@@ -77,124 +77,101 @@ It makes sense. [Young Pyromancer](https://web.archive.org/web/20150430000000/ht
 
 I also love [Notion Thief](https://web.archive.org/web/20150430000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Notion+Thief) in this deck. Most of the time, games of Vintage come down to whether or not your draw spells resolve, and this creature can totally swing that in your favor. I think it's great that creatures are seeing more and more play in Vintage.
 
-#### Luis Scott-Vargas's Mentor
-
-##### 
-
-[![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)](https://web.archive.org/web/20150430000000/http://magic.wizards.com/en/decklist/deck-list-2268e6a127f5ec0f1eb4c743322460a8?n=Luis%20Scott-Vargas%27s%20Mentor)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Planeswalker (1)
-
-1 [Jace, the Mind Sculptor](https://web.archive.org/web/20150430000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Jace,]+[the]+[Mind]+[Sculptor]) 
-
-##### Creature (5)
-
-3 [Monastery Mentor](https://web.archive.org/web/20150430000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Monastery]+[Mentor]) 2 [Notion Thief](https://web.archive.org/web/20150430000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Notion]+[Thief]) 
-
-##### Sorcery (11)
-
-2 [Gitaxian Probe](https://web.archive.org/web/20150430000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Gitaxian]+[Probe]) 1 [Demonic Tutor](https://web.archive.org/web/20150430000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Demonic]+[Tutor]) 2 [Cabal Therapy](https://web.archive.org/web/20150430000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Cabal]+[Therapy]) 3 [Preordain](https://web.archive.org/web/20150430000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Preordain]) 1 [Ponder](https://web.archive.org/web/20150430000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ponder]) 1 [Time Walk](https://web.archive.org/web/20150430000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Time]+[Walk]) 1 [Treasure Cruise](https://web.archive.org/web/20150430000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Treasure]+[Cruise]) 
-
-##### Instant (16)
-
-2 [Repeal](https://web.archive.org/web/20150430000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Repeal]) 1 [Gush](https://web.archive.org/web/20150430000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Gush]) 4 [Force of Will](https://web.archive.org/web/20150430000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Force]+[of]+[Will]) 3 [Mental Misstep](https://web.archive.org/web/20150430000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mental]+[Misstep]) 1 [Swords to Plowshares](https://web.archive.org/web/20150430000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Swords]+[to]+[Plowshares]) 1 [Ancestral Recall](https://web.archive.org/web/20150430000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ancestral]+[Recall]) 1 [Brainstorm](https://web.archive.org/web/20150430000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Brainstorm]) 3 [Dig Through Time](https://web.archive.org/web/20150430000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dig]+[Through]+[Time]) 
-
-##### Artifact (9)
-
-1 [Sensei's Divining Top](https://web.archive.org/web/20150430000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sensei]+[Divining]+[Top]) 1 [Black Lotus](https://web.archive.org/web/20150430000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Black]+[Lotus]) 1 [Mox Jet](https://web.archive.org/web/20150430000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mox]+[Jet]) 1 [Mox Pearl](https://web.archive.org/web/20150430000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mox]+[Pearl]) 1 [Mox Emerald](https://web.archive.org/web/20150430000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mox]+[Emerald]) 1 [Mox Sapphire](https://web.archive.org/web/20150430000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mox]+[Sapphire]) 1 [Mox Ruby](https://web.archive.org/web/20150430000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mox]+[Ruby]) 1 [Sol Ring](https://web.archive.org/web/20150430000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sol]+[Ring]) 1 [Mana Crypt](https://web.archive.org/web/20150430000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mana]+[Crypt]) 
-
-##### Enchantment (3)
-
-3 [Mystic Remora](https://web.archive.org/web/20150430000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mystic]+[Remora]) 
-
-##### Land (15)
-
-3 [Tundra](https://web.archive.org/web/20150430000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Tundra]) 1 [Island](https://web.archive.org/web/20150430000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Island]) 2 [Underground Sea](https://web.archive.org/web/20150430000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Underground]+[Sea]) 4 [Flooded Strand](https://web.archive.org/web/20150430000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Flooded]+[Strand]) 1 [Strip Mine](https://web.archive.org/web/20150430000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Strip]+[Mine]) 1 [Library of Alexandria](https://web.archive.org/web/20150430000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Library]+[of]+[Alexandria]) 3 [Scalding Tarn](https://web.archive.org/web/20150430000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Scalding]+[Tarn]) 
-
-60 Cards 
-
-##### Sideboard (15)
-
-2 [Swords to Plowshares](https://web.archive.org/web/20150430000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Swords]+[to]+[Plowshares]) 2 [Containment Priest](https://web.archive.org/web/20150430000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Containment]+[Priest]) 2 [Serenity](https://web.archive.org/web/20150430000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Serenity]) 1 [Kataki, War's Wage](https://web.archive.org/web/20150430000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Kataki,]+[War]+[Wage]) 1 [Energy Flux](https://web.archive.org/web/20150430000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Energy]+[Flux]) 1 [Ethersworn Canonist](https://web.archive.org/web/20150430000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ethersworn]+[Canonist]) 1 [Pithing Needle](https://web.archive.org/web/20150430000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Pithing]+[Needle]) 2 [Grafdigger's Cage](https://web.archive.org/web/20150430000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Grafdigger]+[Cage]) 1 [Flusterstorm](https://web.archive.org/web/20150430000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Flusterstorm]) 1 [Rest in Peace](https://web.archive.org/web/20150430000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Rest]+[in]+[Peace]) 1 [Disenchant](https://web.archive.org/web/20150430000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Disenchant]) 
-
-##### White (14)
-
-3 [Monastery Mentor](https://web.archive.org/web/20150430000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Monastery]+[Mentor]) 3 [Swords to Plowshares](https://web.archive.org/web/20150430000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Swords]+[to]+[Plowshares]) 2 [Containment Priest](https://web.archive.org/web/20150430000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Containment]+[Priest]) 2 [Serenity](https://web.archive.org/web/20150430000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Serenity]) 1 [Kataki, War's Wage](https://web.archive.org/web/20150430000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Kataki,]+[War]+[Wage]) 1 [Ethersworn Canonist](https://web.archive.org/web/20150430000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ethersworn]+[Canonist]) 1 [Rest in Peace](https://web.archive.org/web/20150430000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Rest]+[in]+[Peace]) 1 [Disenchant](https://web.archive.org/web/20150430000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Disenchant]) 
-
-##### Blue (29)
-
-3 [Mystic Remora](https://web.archive.org/web/20150430000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mystic]+[Remora]) 2 [Repeal](https://web.archive.org/web/20150430000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Repeal]) 1 [Gush](https://web.archive.org/web/20150430000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Gush]) 4 [Force of Will](https://web.archive.org/web/20150430000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Force]+[of]+[Will]) 3 [Mental Misstep](https://web.archive.org/web/20150430000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mental]+[Misstep]) 2 [Gitaxian Probe](https://web.archive.org/web/20150430000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Gitaxian]+[Probe]) 1 [Jace, the Mind Sculptor](https://web.archive.org/web/20150430000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Jace,]+[the]+[Mind]+[Sculptor]) 3 [Preordain](https://web.archive.org/web/20150430000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Preordain]) 1 [Ponder](https://web.archive.org/web/20150430000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ponder]) 1 [Ancestral Recall](https://web.archive.org/web/20150430000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ancestral]+[Recall]) 1 [Brainstorm](https://web.archive.org/web/20150430000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Brainstorm]) 1 [Time Walk](https://web.archive.org/web/20150430000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Time]+[Walk]) 3 [Dig Through Time](https://web.archive.org/web/20150430000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dig]+[Through]+[Time]) 1 [Treasure Cruise](https://web.archive.org/web/20150430000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Treasure]+[Cruise]) 1 [Energy Flux](https://web.archive.org/web/20150430000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Energy]+[Flux]) 1 [Flusterstorm](https://web.archive.org/web/20150430000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Flusterstorm]) 
-
-##### Black (3)
-
-1 [Demonic Tutor](https://web.archive.org/web/20150430000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Demonic]+[Tutor]) 2 [Cabal Therapy](https://web.archive.org/web/20150430000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Cabal]+[Therapy]) 
-
-##### Multi colored (2)
-
-2 [Notion Thief](https://web.archive.org/web/20150430000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Notion]+[Thief]) 
-
-##### Colorless (27)
-
-1 [Sensei's Divining Top](https://web.archive.org/web/20150430000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sensei]+[Divining]+[Top]) 1 [Black Lotus](https://web.archive.org/web/20150430000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Black]+[Lotus]) 1 [Mox Jet](https://web.archive.org/web/20150430000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mox]+[Jet]) 1 [Mox Pearl](https://web.archive.org/web/20150430000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mox]+[Pearl]) 1 [Mox Emerald](https://web.archive.org/web/20150430000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mox]+[Emerald]) 1 [Mox Sapphire](https://web.archive.org/web/20150430000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mox]+[Sapphire]) 1 [Mox Ruby](https://web.archive.org/web/20150430000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mox]+[Ruby]) 1 [Sol Ring](https://web.archive.org/web/20150430000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sol]+[Ring]) 1 [Mana Crypt](https://web.archive.org/web/20150430000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mana]+[Crypt]) 3 [Tundra](https://web.archive.org/web/20150430000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Tundra]) 1 [Island](https://web.archive.org/web/20150430000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Island]) 2 [Underground Sea](https://web.archive.org/web/20150430000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Underground]+[Sea]) 4 [Flooded Strand](https://web.archive.org/web/20150430000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Flooded]+[Strand]) 1 [Strip Mine](https://web.archive.org/web/20150430000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Strip]+[Mine]) 1 [Library of Alexandria](https://web.archive.org/web/20150430000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Library]+[of]+[Alexandria]) 3 [Scalding Tarn](https://web.archive.org/web/20150430000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Scalding]+[Tarn]) 1 [Pithing Needle](https://web.archive.org/web/20150430000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Pithing]+[Needle]) 2 [Grafdigger's Cage](https://web.archive.org/web/20150430000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Grafdigger]+[Cage]) 
-
-75 Cards 
-
-##### 1 (27)
-
-3 [Mystic Remora](https://web.archive.org/web/20150430000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mystic]+[Remora]) 2 [Repeal](https://web.archive.org/web/20150430000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Repeal]) 3 [Mental Misstep](https://web.archive.org/web/20150430000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mental]+[Misstep]) 2 [Gitaxian Probe](https://web.archive.org/web/20150430000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Gitaxian]+[Probe]) 3 [Swords to Plowshares](https://web.archive.org/web/20150430000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Swords]+[to]+[Plowshares]) 1 [Sensei's Divining Top](https://web.archive.org/web/20150430000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sensei]+[Divining]+[Top]) 2 [Cabal Therapy](https://web.archive.org/web/20150430000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Cabal]+[Therapy]) 3 [Preordain](https://web.archive.org/web/20150430000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Preordain]) 1 [Ponder](https://web.archive.org/web/20150430000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ponder]) 1 [Ancestral Recall](https://web.archive.org/web/20150430000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ancestral]+[Recall]) 1 [Brainstorm](https://web.archive.org/web/20150430000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Brainstorm]) 1 [Sol Ring](https://web.archive.org/web/20150430000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sol]+[Ring]) 1 [Pithing Needle](https://web.archive.org/web/20150430000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Pithing]+[Needle]) 2 [Grafdigger's Cage](https://web.archive.org/web/20150430000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Grafdigger]+[Cage]) 1 [Flusterstorm](https://web.archive.org/web/20150430000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Flusterstorm]) 
-
-##### 2 (10)
-
-1 [Demonic Tutor](https://web.archive.org/web/20150430000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Demonic]+[Tutor]) 1 [Time Walk](https://web.archive.org/web/20150430000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Time]+[Walk]) 2 [Containment Priest](https://web.archive.org/web/20150430000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Containment]+[Priest]) 2 [Serenity](https://web.archive.org/web/20150430000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Serenity]) 1 [Kataki, War's Wage](https://web.archive.org/web/20150430000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Kataki,]+[War]+[Wage]) 1 [Ethersworn Canonist](https://web.archive.org/web/20150430000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ethersworn]+[Canonist]) 1 [Rest in Peace](https://web.archive.org/web/20150430000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Rest]+[in]+[Peace]) 1 [Disenchant](https://web.archive.org/web/20150430000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Disenchant]) 
-
-##### 3 (4)
-
-3 [Monastery Mentor](https://web.archive.org/web/20150430000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Monastery]+[Mentor]) 1 [Energy Flux](https://web.archive.org/web/20150430000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Energy]+[Flux]) 
-
-##### 4 (3)
-
-2 [Notion Thief](https://web.archive.org/web/20150430000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Notion]+[Thief]) 1 [Jace, the Mind Sculptor](https://web.archive.org/web/20150430000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Jace,]+[the]+[Mind]+[Sculptor]) 
-
-##### 5 (5)
-
-1 [Gush](https://web.archive.org/web/20150430000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Gush]) 4 [Force of Will](https://web.archive.org/web/20150430000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Force]+[of]+[Will]) 
-
-##### 8 (4)
-
-3 [Dig Through Time](https://web.archive.org/web/20150430000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dig]+[Through]+[Time]) 1 [Treasure Cruise](https://web.archive.org/web/20150430000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Treasure]+[Cruise]) 
-
-53 Cards 
-
-##### Common (17)
-
-2 [Repeal](https://web.archive.org/web/20150430000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Repeal]) 2 [Gitaxian Probe](https://web.archive.org/web/20150430000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Gitaxian]+[Probe]) 3 [Preordain](https://web.archive.org/web/20150430000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Preordain]) 1 [Ponder](https://web.archive.org/web/20150430000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ponder]) 1 [Ancestral Recall](https://web.archive.org/web/20150430000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ancestral]+[Recall]) 1 [Brainstorm](https://web.archive.org/web/20150430000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Brainstorm]) 1 [Treasure Cruise](https://web.archive.org/web/20150430000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Treasure]+[Cruise]) 1 [Black Lotus](https://web.archive.org/web/20150430000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Black]+[Lotus]) 1 [Mox Jet](https://web.archive.org/web/20150430000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mox]+[Jet]) 1 [Mox Pearl](https://web.archive.org/web/20150430000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mox]+[Pearl]) 1 [Mox Sapphire](https://web.archive.org/web/20150430000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mox]+[Sapphire]) 1 [Island](https://web.archive.org/web/20150430000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Island]) 1 [Disenchant](https://web.archive.org/web/20150430000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Disenchant]) 
-
-##### Uncommon (14)
-
-3 [Mystic Remora](https://web.archive.org/web/20150430000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mystic]+[Remora]) 1 [Gush](https://web.archive.org/web/20150430000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Gush]) 3 [Mental Misstep](https://web.archive.org/web/20150430000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mental]+[Misstep]) 3 [Swords to Plowshares](https://web.archive.org/web/20150430000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Swords]+[to]+[Plowshares]) 2 [Cabal Therapy](https://web.archive.org/web/20150430000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Cabal]+[Therapy]) 1 [Sol Ring](https://web.archive.org/web/20150430000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sol]+[Ring]) 1 [Energy Flux](https://web.archive.org/web/20150430000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Energy]+[Flux]) 
-
-##### Rare (37)
-
-4 [Force of Will](https://web.archive.org/web/20150430000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Force]+[of]+[Will]) 1 [Demonic Tutor](https://web.archive.org/web/20150430000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Demonic]+[Tutor]) 2 [Notion Thief](https://web.archive.org/web/20150430000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Notion]+[Thief]) 1 [Time Walk](https://web.archive.org/web/20150430000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Time]+[Walk]) 3 [Dig Through Time](https://web.archive.org/web/20150430000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dig]+[Through]+[Time]) 1 [Mox Emerald](https://web.archive.org/web/20150430000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mox]+[Emerald]) 1 [Mox Ruby](https://web.archive.org/web/20150430000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mox]+[Ruby]) 3 [Tundra](https://web.archive.org/web/20150430000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Tundra]) 2 [Underground Sea](https://web.archive.org/web/20150430000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Underground]+[Sea]) 4 [Flooded Strand](https://web.archive.org/web/20150430000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Flooded]+[Strand]) 1 [Strip Mine](https://web.archive.org/web/20150430000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Strip]+[Mine]) 3 [Scalding Tarn](https://web.archive.org/web/20150430000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Scalding]+[Tarn]) 2 [Containment Priest](https://web.archive.org/web/20150430000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Containment]+[Priest]) 2 [Serenity](https://web.archive.org/web/20150430000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Serenity]) 1 [Kataki, War's Wage](https://web.archive.org/web/20150430000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Kataki,]+[War]+[Wage]) 1 [Ethersworn Canonist](https://web.archive.org/web/20150430000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ethersworn]+[Canonist]) 1 [Pithing Needle](https://web.archive.org/web/20150430000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Pithing]+[Needle]) 2 [Grafdigger's Cage](https://web.archive.org/web/20150430000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Grafdigger]+[Cage]) 1 [Flusterstorm](https://web.archive.org/web/20150430000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Flusterstorm]) 1 [Rest in Peace](https://web.archive.org/web/20150430000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Rest]+[in]+[Peace]) 
-
-##### Mythic (7)
-
-3 [Monastery Mentor](https://web.archive.org/web/20150430000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Monastery]+[Mentor]) 1 [Sensei's Divining Top](https://web.archive.org/web/20150430000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sensei]+[Divining]+[Top]) 1 [Jace, the Mind Sculptor](https://web.archive.org/web/20150430000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Jace,]+[the]+[Mind]+[Sculptor]) 1 [Mana Crypt](https://web.archive.org/web/20150430000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mana]+[Crypt]) 1 [Library of Alexandria](https://web.archive.org/web/20150430000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Library]+[of]+[Alexandria]) 
-
-75 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Monastery+Mentor) 
-
-[Deal Another Hand](https://web.archive.org/web/20150430000000/http://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mystic+Remora)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Repeal)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Tundra)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Ponder)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Gitaxian+Probe)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Underground+Sea)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mental+Misstep)
+<section class="archive-deck" data-deck id="luis_scott-vargass_mentor">
+<h2>Luis Scott-Vargas's Mentor</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Planeswalker (1)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Jace,]+[the]+[Mind]+[Sculptor]">Jace, the Mind Sculptor</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Creature (5)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Monastery]+[Mentor]">Monastery Mentor</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Notion]+[Thief]">Notion Thief</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (11)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Gitaxian]+[Probe]">Gitaxian Probe</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Demonic]+[Tutor]">Demonic Tutor</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Cabal]+[Therapy]">Cabal Therapy</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Preordain]">Preordain</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ponder]">Ponder</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Time]+[Walk]">Time Walk</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Treasure]+[Cruise]">Treasure Cruise</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (16)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Repeal]">Repeal</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Gush]">Gush</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Force]+[of]+[Will]">Force of Will</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mental]+[Misstep]">Mental Misstep</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Swords]+[to]+[Plowshares]">Swords to Plowshares</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ancestral]+[Recall]">Ancestral Recall</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Brainstorm]">Brainstorm</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dig]+[Through]+[Time]">Dig Through Time</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (9)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sensei]+[Divining]+[Top]">Sensei's Divining Top</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Black]+[Lotus]">Black Lotus</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mox]+[Jet]">Mox Jet</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mox]+[Pearl]">Mox Pearl</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mox]+[Emerald]">Mox Emerald</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mox]+[Sapphire]">Mox Sapphire</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mox]+[Ruby]">Mox Ruby</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sol]+[Ring]">Sol Ring</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mana]+[Crypt]">Mana Crypt</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (3)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mystic]+[Remora]">Mystic Remora</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (15)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Tundra]">Tundra</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Island]">Island</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Underground]+[Sea]">Underground Sea</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Flooded]+[Strand]">Flooded Strand</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Strip]+[Mine]">Strip Mine</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Library]+[of]+[Alexandria]">Library of Alexandria</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Scalding]+[Tarn]">Scalding Tarn</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (15)</h3>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Swords]+[to]+[Plowshares]">Swords to Plowshares</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Containment]+[Priest]">Containment Priest</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Serenity]">Serenity</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Kataki,]+[War]+[Wage]">Kataki, War's Wage</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Energy]+[Flux]">Energy Flux</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ethersworn]+[Canonist]">Ethersworn Canonist</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Pithing]+[Needle]">Pithing Needle</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Grafdigger]+[Cage]">Grafdigger's Cage</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Flusterstorm]">Flusterstorm</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Rest]+[in]+[Peace]">Rest in Peace</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Disenchant]">Disenchant</a></li>
+</ul>
+</div>
+</div>
+</div>
+</section>

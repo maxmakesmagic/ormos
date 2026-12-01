@@ -75,222 +75,127 @@ Want to get a first look at *Rivals of Ixalan*? [Find a Prerelease near you now]
 
 You'll have two choices for battling Planeswalkers this time around—a white-black deck led by Vraska, Scheming Gorgon and a black-red deck led by everyone's favorite angry pirate dad, Angrath, Minotaur Pirate. Check out the lists below and see which one you want to use to battle your friends this weekend.
 
-#### Vraska, Scheming Gorgon
-
-##### 
-
-![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png)![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Planeswalker (1)
-
-1 [Vraska, Scheming Gorgon](https://web.archive.org/web/20180111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVraska,%5D+%5BScheming%5D+%5BGorgon%5D)
-
-##### Creature (27)
-
-1 [Champion of Dusk](https://web.archive.org/web/20180111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChampion%5D+%5Bof%5D+%5BDusk%5D) 1 [Paladin of Atonement](https://web.archive.org/web/20180111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPaladin%5D+%5Bof%5D+%5BAtonement%5D) 1 [Bishop of the Bloodstained](https://web.archive.org/web/20180111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBishop%5D+%5Bof%5D+%5Bthe%5D+%5BBloodstained%5D) 1 [Deathless Ancient](https://web.archive.org/web/20180111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeathless%5D+%5BAncient%5D) 1 [Dusk Legion Zealot](https://web.archive.org/web/20180111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDusk%5D+%5BLegion%5D+%5BZealot%5D) 2 [Queen's Bay Soldier](https://web.archive.org/web/20180111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BQueen%5D+%5BBay%5D+%5BSoldier%5D) 2 [Skymarch Bloodletter](https://web.archive.org/web/20180111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkymarch%5D+%5BBloodletter%5D) 4 [Vampire Champion](https://web.archive.org/web/20180111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVampire%5D+%5BChampion%5D) 1 [Vicious Conquistador](https://web.archive.org/web/20180111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVicious%5D+%5BConquistador%5D) 3 [Vraska's Conquistador](https://web.archive.org/web/20180111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVraska%5D+%5BConquistador%5D) 1 [Exultant Skymarcher](https://web.archive.org/web/20180111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BExultant%5D+%5BSkymarcher%5D) 2 [Famished Paladin](https://web.archive.org/web/20180111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFamished%5D+%5BPaladin%5D) 2 [Inspiring Cleric](https://web.archive.org/web/20180111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInspiring%5D+%5BCleric%5D) 2 [Skyblade of the Legion](https://web.archive.org/web/20180111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkyblade%5D+%5Bof%5D+%5Bthe%5D+%5BLegion%5D) 1 [Legion Lieutenant](https://web.archive.org/web/20180111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLegion%5D+%5BLieutenant%5D) 2 [Gilded Sentinel](https://web.archive.org/web/20180111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGilded%5D+%5BSentinel%5D)
-
-##### Sorcery (3)
-
-2 [Vraska's Scorn](https://web.archive.org/web/20180111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVraska%5D+%5BScorn%5D) 1 [Recover](https://web.archive.org/web/20180111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRecover%5D)
-
-##### Instant (5)
-
-2 [Moment of Craving](https://web.archive.org/web/20180111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMoment%5D+%5Bof%5D+%5BCraving%5D) 1 [Bright Reprisal](https://web.archive.org/web/20180111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBright%5D+%5BReprisal%5D) 2 [Moment of Triumph](https://web.archive.org/web/20180111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMoment%5D+%5Bof%5D+%5BTriumph%5D)
-
-##### Land (24)
-
-4 [Forsaken Sanctuary](https://web.archive.org/web/20180111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForsaken%5D+%5BSanctuary%5D) 11 [Swamp](https://web.archive.org/web/20180111000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=439858) 9 [Plains](https://web.archive.org/web/20180111000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=439856)
-
-60 Cards
-
-##### White (11)
-
-1 [Paladin of Atonement](https://web.archive.org/web/20180111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPaladin%5D+%5Bof%5D+%5BAtonement%5D) 1 [Exultant Skymarcher](https://web.archive.org/web/20180111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BExultant%5D+%5BSkymarcher%5D) 2 [Famished Paladin](https://web.archive.org/web/20180111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFamished%5D+%5BPaladin%5D) 2 [Inspiring Cleric](https://web.archive.org/web/20180111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInspiring%5D+%5BCleric%5D) 2 [Skyblade of the Legion](https://web.archive.org/web/20180111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkyblade%5D+%5Bof%5D+%5Bthe%5D+%5BLegion%5D) 1 [Bright Reprisal](https://web.archive.org/web/20180111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBright%5D+%5BReprisal%5D) 2 [Moment of Triumph](https://web.archive.org/web/20180111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMoment%5D+%5Bof%5D+%5BTriumph%5D)
-
-##### Black (22)
-
-1 [Vraska, Scheming Gorgon](https://web.archive.org/web/20180111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVraska,%5D+%5BScheming%5D+%5BGorgon%5D) 1 [Champion of Dusk](https://web.archive.org/web/20180111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChampion%5D+%5Bof%5D+%5BDusk%5D) 2 [Vraska's Scorn](https://web.archive.org/web/20180111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVraska%5D+%5BScorn%5D) 1 [Bishop of the Bloodstained](https://web.archive.org/web/20180111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBishop%5D+%5Bof%5D+%5Bthe%5D+%5BBloodstained%5D) 1 [Deathless Ancient](https://web.archive.org/web/20180111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeathless%5D+%5BAncient%5D) 1 [Dusk Legion Zealot](https://web.archive.org/web/20180111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDusk%5D+%5BLegion%5D+%5BZealot%5D) 2 [Queen's Bay Soldier](https://web.archive.org/web/20180111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BQueen%5D+%5BBay%5D+%5BSoldier%5D) 2 [Skymarch Bloodletter](https://web.archive.org/web/20180111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkymarch%5D+%5BBloodletter%5D) 4 [Vampire Champion](https://web.archive.org/web/20180111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVampire%5D+%5BChampion%5D) 1 [Vicious Conquistador](https://web.archive.org/web/20180111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVicious%5D+%5BConquistador%5D) 3 [Vraska's Conquistador](https://web.archive.org/web/20180111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVraska%5D+%5BConquistador%5D) 2 [Moment of Craving](https://web.archive.org/web/20180111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMoment%5D+%5Bof%5D+%5BCraving%5D) 1 [Recover](https://web.archive.org/web/20180111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRecover%5D)
-
-##### Multi colored (1)
-
-1 [Legion Lieutenant](https://web.archive.org/web/20180111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLegion%5D+%5BLieutenant%5D)
-
-##### Colorless (26)
-
-2 [Gilded Sentinel](https://web.archive.org/web/20180111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGilded%5D+%5BSentinel%5D) 4 [Forsaken Sanctuary](https://web.archive.org/web/20180111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForsaken%5D+%5BSanctuary%5D) 11 [Swamp](https://web.archive.org/web/20180111000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=439858) 9 [Plains](https://web.archive.org/web/20180111000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=439856)
-
-60 Cards
-
-##### 1 (3)
-
-1 [Vicious Conquistador](https://web.archive.org/web/20180111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVicious%5D+%5BConquistador%5D) 2 [Moment of Triumph](https://web.archive.org/web/20180111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMoment%5D+%5Bof%5D+%5BTriumph%5D)
-
-##### 2 (14)
-
-1 [Paladin of Atonement](https://web.archive.org/web/20180111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPaladin%5D+%5Bof%5D+%5BAtonement%5D) 1 [Dusk Legion Zealot](https://web.archive.org/web/20180111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDusk%5D+%5BLegion%5D+%5BZealot%5D) 2 [Queen's Bay Soldier](https://web.archive.org/web/20180111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BQueen%5D+%5BBay%5D+%5BSoldier%5D) 3 [Vraska's Conquistador](https://web.archive.org/web/20180111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVraska%5D+%5BConquistador%5D) 2 [Famished Paladin](https://web.archive.org/web/20180111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFamished%5D+%5BPaladin%5D) 2 [Skyblade of the Legion](https://web.archive.org/web/20180111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkyblade%5D+%5Bof%5D+%5Bthe%5D+%5BLegion%5D) 1 [Legion Lieutenant](https://web.archive.org/web/20180111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLegion%5D+%5BLieutenant%5D) 2 [Moment of Craving](https://web.archive.org/web/20180111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMoment%5D+%5Bof%5D+%5BCraving%5D)
-
-##### 3 (6)
-
-2 [Skymarch Bloodletter](https://web.archive.org/web/20180111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkymarch%5D+%5BBloodletter%5D) 1 [Exultant Skymarcher](https://web.archive.org/web/20180111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BExultant%5D+%5BSkymarcher%5D) 2 [Inspiring Cleric](https://web.archive.org/web/20180111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInspiring%5D+%5BCleric%5D) 1 [Recover](https://web.archive.org/web/20180111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRecover%5D)
-
-##### 4 (8)
-
-2 [Vraska's Scorn](https://web.archive.org/web/20180111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVraska%5D+%5BScorn%5D) 4 [Vampire Champion](https://web.archive.org/web/20180111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVampire%5D+%5BChampion%5D) 2 [Gilded Sentinel](https://web.archive.org/web/20180111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGilded%5D+%5BSentinel%5D)
-
-##### 5 (3)
-
-1 [Champion of Dusk](https://web.archive.org/web/20180111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChampion%5D+%5Bof%5D+%5BDusk%5D) 1 [Bishop of the Bloodstained](https://web.archive.org/web/20180111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBishop%5D+%5Bof%5D+%5Bthe%5D+%5BBloodstained%5D) 1 [Bright Reprisal](https://web.archive.org/web/20180111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBright%5D+%5BReprisal%5D)
-
-##### 6 (2)
-
-1 [Vraska, Scheming Gorgon](https://web.archive.org/web/20180111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVraska,%5D+%5BScheming%5D+%5BGorgon%5D) 1 [Deathless Ancient](https://web.archive.org/web/20180111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeathless%5D+%5BAncient%5D)
-
-36 Cards
-
-##### Common (39)
-
-1 [Dusk Legion Zealot](https://web.archive.org/web/20180111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDusk%5D+%5BLegion%5D+%5BZealot%5D) 2 [Queen's Bay Soldier](https://web.archive.org/web/20180111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BQueen%5D+%5BBay%5D+%5BSoldier%5D) 2 [Skymarch Bloodletter](https://web.archive.org/web/20180111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkymarch%5D+%5BBloodletter%5D) 4 [Vampire Champion](https://web.archive.org/web/20180111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVampire%5D+%5BChampion%5D) 1 [Exultant Skymarcher](https://web.archive.org/web/20180111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BExultant%5D+%5BSkymarcher%5D) 2 [Skyblade of the Legion](https://web.archive.org/web/20180111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkyblade%5D+%5Bof%5D+%5Bthe%5D+%5BLegion%5D) 2 [Gilded Sentinel](https://web.archive.org/web/20180111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGilded%5D+%5BSentinel%5D) 11 [Swamp](https://web.archive.org/web/20180111000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=439858) 9 [Plains](https://web.archive.org/web/20180111000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=439856) 2 [Moment of Craving](https://web.archive.org/web/20180111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMoment%5D+%5Bof%5D+%5BCraving%5D) 1 [Recover](https://web.archive.org/web/20180111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRecover%5D) 2 [Moment of Triumph](https://web.archive.org/web/20180111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMoment%5D+%5Bof%5D+%5BTriumph%5D)
-
-##### Uncommon (16)
-
-1 [Bishop of the Bloodstained](https://web.archive.org/web/20180111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBishop%5D+%5Bof%5D+%5Bthe%5D+%5BBloodstained%5D) 1 [Deathless Ancient](https://web.archive.org/web/20180111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeathless%5D+%5BAncient%5D) 1 [Vicious Conquistador](https://web.archive.org/web/20180111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVicious%5D+%5BConquistador%5D) 3 [Vraska's Conquistador](https://web.archive.org/web/20180111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVraska%5D+%5BConquistador%5D) 2 [Famished Paladin](https://web.archive.org/web/20180111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFamished%5D+%5BPaladin%5D) 2 [Inspiring Cleric](https://web.archive.org/web/20180111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInspiring%5D+%5BCleric%5D) 1 [Legion Lieutenant](https://web.archive.org/web/20180111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLegion%5D+%5BLieutenant%5D) 4 [Forsaken Sanctuary](https://web.archive.org/web/20180111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForsaken%5D+%5BSanctuary%5D) 1 [Bright Reprisal](https://web.archive.org/web/20180111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBright%5D+%5BReprisal%5D)
-
-##### Rare (4)
-
-1 [Champion of Dusk](https://web.archive.org/web/20180111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChampion%5D+%5Bof%5D+%5BDusk%5D) 2 [Vraska's Scorn](https://web.archive.org/web/20180111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVraska%5D+%5BScorn%5D) 1 [Paladin of Atonement](https://web.archive.org/web/20180111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPaladin%5D+%5Bof%5D+%5BAtonement%5D)
-
-##### Mythic (1)
-
-1 [Vraska, Scheming Gorgon](https://web.archive.org/web/20180111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVraska,%5D+%5BScheming%5D+%5BGorgon%5D)
-
-60 Cards
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Vraska%2C+Scheming+Gorgon)
-
-[Deal Another Hand](https://web.archive.org/web/20180111000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Vraska%27s+Conquistador)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Legion+Lieutenant)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Bishop+of+the+Bloodstained)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Vampire+Champion)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-
-a:25:{i:0;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:23:"Vraska, Scheming Gorgon";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:12:"planeswalker";s:10:"deck\_count";s:1:"1";}i:1;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Champion of Dusk";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:2;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Vraska's Scorn";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"2";}i:3;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Paladin of Atonement";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:4;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:26:"Bishop of the Bloodstained";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:5;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Deathless Ancient";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:6;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Dusk Legion Zealot";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:7;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Queen's Bay Soldier";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";}i:8;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Skymarch Bloodletter";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";}i:9;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Vampire Champion";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:10;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Vicious Conquistador";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:11;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:21:"Vraska's Conquistador";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";}i:12;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Exultant Skymarcher";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:13;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Famished Paladin";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";}i:14;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Inspiring Cleric";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";}i:15;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:22:"Skyblade of the Legion";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";}i:16;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Legion Lieutenant";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:17;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Gilded Sentinel";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";}i:18;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Forsaken Sanctuary";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";}i:19;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:5:"Swamp";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"11";}i:20;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Plains";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"9";}i:21;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Moment of Craving";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"2";}i:22;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:7:"Recover";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";}i:23;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Bright Reprisal";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";}i:24;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Moment of Triumph";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"2";}}
-
-#### Angrath, Minotaur Pirate
-
-##### 
-
-![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png)![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Planeswalker (1)
-
-1 [Angrath, Minotaur Pirate](https://web.archive.org/web/20180111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAngrath,%5D+%5BMinotaur%5D+%5BPirate%5D)
-
-##### Creature (25)
-
-1 [Daring Buccaneer](https://web.archive.org/web/20180111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDaring%5D+%5BBuccaneer%5D) 2 [Goblin Trailblazer](https://web.archive.org/web/20180111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BTrailblazer%5D) 2 [Headstrong Brute](https://web.archive.org/web/20180111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHeadstrong%5D+%5BBrute%5D) 2 [Storm Fleet Pyromancer](https://web.archive.org/web/20180111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStorm%5D+%5BFleet%5D+%5BPyromancer%5D) 4 [Swab Goblin](https://web.archive.org/web/20180111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwab%5D+%5BGoblin%5D) 2 [Swaggering Corsair](https://web.archive.org/web/20180111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwaggering%5D+%5BCorsair%5D) 3 [Angrath's Ambusher](https://web.archive.org/web/20180111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAngrath%5D+%5BAmbusher%5D) 2 [Fathom Fleet Boarder](https://web.archive.org/web/20180111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFathom%5D+%5BFleet%5D+%5BBoarder%5D) 1 [Fathom Fleet Cutthroat](https://web.archive.org/web/20180111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFathom%5D+%5BFleet%5D+%5BCutthroat%5D) 1 [Grasping Scoundrel](https://web.archive.org/web/20180111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrasping%5D+%5BScoundrel%5D) 2 [Dire Fleet Captain](https://web.archive.org/web/20180111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDire%5D+%5BFleet%5D+%5BCaptain%5D) 1 [Dire Fleet Neckbreaker](https://web.archive.org/web/20180111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDire%5D+%5BFleet%5D+%5BNeckbreaker%5D) 2 [Gilded Sentinel](https://web.archive.org/web/20180111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGilded%5D+%5BSentinel%5D)
-
-##### Sorcery (4)
-
-1 [Repeating Barrage](https://web.archive.org/web/20180111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRepeating%5D+%5BBarrage%5D) 2 [Angrath's Fury](https://web.archive.org/web/20180111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAngrath%5D+%5BFury%5D) 1 [Impale](https://web.archive.org/web/20180111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BImpale%5D)
-
-##### Instant (5)
-
-2 [Lightning Strike](https://web.archive.org/web/20180111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLightning%5D+%5BStrike%5D) 3 [Sure Strike](https://web.archive.org/web/20180111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSure%5D+%5BStrike%5D)
-
-##### Artifact (1)
-
-1 [Vanquisher's Banner](https://web.archive.org/web/20180111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVanquisher%5D+%5BBanner%5D)
-
-##### Land (24)
-
-4 [Cinder Barrens](https://web.archive.org/web/20180111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCinder%5D+%5BBarrens%5D) 11 [Mountain](https://web.archive.org/web/20180111000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=439859) 9 [Swamp](https://web.archive.org/web/20180111000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=439858)
-
-60 Cards
-
-##### Black (8)
-
-3 [Angrath's Ambusher](https://web.archive.org/web/20180111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAngrath%5D+%5BAmbusher%5D) 2 [Fathom Fleet Boarder](https://web.archive.org/web/20180111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFathom%5D+%5BFleet%5D+%5BBoarder%5D) 1 [Fathom Fleet Cutthroat](https://web.archive.org/web/20180111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFathom%5D+%5BFleet%5D+%5BCutthroat%5D) 1 [Grasping Scoundrel](https://web.archive.org/web/20180111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrasping%5D+%5BScoundrel%5D) 1 [Impale](https://web.archive.org/web/20180111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BImpale%5D)
-
-##### Red (19)
-
-1 [Repeating Barrage](https://web.archive.org/web/20180111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRepeating%5D+%5BBarrage%5D) 1 [Daring Buccaneer](https://web.archive.org/web/20180111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDaring%5D+%5BBuccaneer%5D) 2 [Goblin Trailblazer](https://web.archive.org/web/20180111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BTrailblazer%5D) 2 [Headstrong Brute](https://web.archive.org/web/20180111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHeadstrong%5D+%5BBrute%5D) 2 [Storm Fleet Pyromancer](https://web.archive.org/web/20180111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStorm%5D+%5BFleet%5D+%5BPyromancer%5D) 4 [Swab Goblin](https://web.archive.org/web/20180111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwab%5D+%5BGoblin%5D) 2 [Swaggering Corsair](https://web.archive.org/web/20180111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwaggering%5D+%5BCorsair%5D) 2 [Lightning Strike](https://web.archive.org/web/20180111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLightning%5D+%5BStrike%5D) 3 [Sure Strike](https://web.archive.org/web/20180111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSure%5D+%5BStrike%5D)
-
-##### Multi colored (6)
-
-1 [Angrath, Minotaur Pirate](https://web.archive.org/web/20180111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAngrath,%5D+%5BMinotaur%5D+%5BPirate%5D) 2 [Angrath's Fury](https://web.archive.org/web/20180111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAngrath%5D+%5BFury%5D) 2 [Dire Fleet Captain](https://web.archive.org/web/20180111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDire%5D+%5BFleet%5D+%5BCaptain%5D) 1 [Dire Fleet Neckbreaker](https://web.archive.org/web/20180111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDire%5D+%5BFleet%5D+%5BNeckbreaker%5D)
-
-##### Colorless (27)
-
-1 [Vanquisher's Banner](https://web.archive.org/web/20180111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVanquisher%5D+%5BBanner%5D) 2 [Gilded Sentinel](https://web.archive.org/web/20180111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGilded%5D+%5BSentinel%5D) 4 [Cinder Barrens](https://web.archive.org/web/20180111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCinder%5D+%5BBarrens%5D) 11 [Mountain](https://web.archive.org/web/20180111000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=439859) 9 [Swamp](https://web.archive.org/web/20180111000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=439858)
-
-60 Cards
-
-##### 1 (2)
-
-1 [Daring Buccaneer](https://web.archive.org/web/20180111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDaring%5D+%5BBuccaneer%5D) 1 [Grasping Scoundrel](https://web.archive.org/web/20180111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrasping%5D+%5BScoundrel%5D)
-
-##### 2 (13)
-
-2 [Goblin Trailblazer](https://web.archive.org/web/20180111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BTrailblazer%5D) 4 [Swab Goblin](https://web.archive.org/web/20180111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwab%5D+%5BGoblin%5D) 2 [Dire Fleet Captain](https://web.archive.org/web/20180111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDire%5D+%5BFleet%5D+%5BCaptain%5D) 2 [Lightning Strike](https://web.archive.org/web/20180111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLightning%5D+%5BStrike%5D) 3 [Sure Strike](https://web.archive.org/web/20180111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSure%5D+%5BStrike%5D)
-
-##### 3 (10)
-
-1 [Repeating Barrage](https://web.archive.org/web/20180111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRepeating%5D+%5BBarrage%5D) 2 [Headstrong Brute](https://web.archive.org/web/20180111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHeadstrong%5D+%5BBrute%5D) 2 [Swaggering Corsair](https://web.archive.org/web/20180111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwaggering%5D+%5BCorsair%5D) 3 [Angrath's Ambusher](https://web.archive.org/web/20180111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAngrath%5D+%5BAmbusher%5D) 2 [Fathom Fleet Boarder](https://web.archive.org/web/20180111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFathom%5D+%5BFleet%5D+%5BBoarder%5D)
-
-##### 4 (5)
-
-1 [Fathom Fleet Cutthroat](https://web.archive.org/web/20180111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFathom%5D+%5BFleet%5D+%5BCutthroat%5D) 1 [Dire Fleet Neckbreaker](https://web.archive.org/web/20180111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDire%5D+%5BFleet%5D+%5BNeckbreaker%5D) 2 [Gilded Sentinel](https://web.archive.org/web/20180111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGilded%5D+%5BSentinel%5D) 1 [Impale](https://web.archive.org/web/20180111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BImpale%5D)
-
-##### 5 (5)
-
-2 [Angrath's Fury](https://web.archive.org/web/20180111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAngrath%5D+%5BFury%5D) 1 [Vanquisher's Banner](https://web.archive.org/web/20180111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVanquisher%5D+%5BBanner%5D) 2 [Storm Fleet Pyromancer](https://web.archive.org/web/20180111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStorm%5D+%5BFleet%5D+%5BPyromancer%5D)
-
-##### 6 (1)
-
-1 [Angrath, Minotaur Pirate](https://web.archive.org/web/20180111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAngrath,%5D+%5BMinotaur%5D+%5BPirate%5D)
-
-36 Cards
-
-##### Common (49)
-
-1 [Vanquisher's Banner](https://web.archive.org/web/20180111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVanquisher%5D+%5BBanner%5D) 2 [Goblin Trailblazer](https://web.archive.org/web/20180111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BTrailblazer%5D) 2 [Headstrong Brute](https://web.archive.org/web/20180111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHeadstrong%5D+%5BBrute%5D) 2 [Storm Fleet Pyromancer](https://web.archive.org/web/20180111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStorm%5D+%5BFleet%5D+%5BPyromancer%5D) 4 [Swab Goblin](https://web.archive.org/web/20180111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwab%5D+%5BGoblin%5D) 2 [Swaggering Corsair](https://web.archive.org/web/20180111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwaggering%5D+%5BCorsair%5D) 2 [Fathom Fleet Boarder](https://web.archive.org/web/20180111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFathom%5D+%5BFleet%5D+%5BBoarder%5D) 1 [Fathom Fleet Cutthroat](https://web.archive.org/web/20180111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFathom%5D+%5BFleet%5D+%5BCutthroat%5D) 1 [Grasping Scoundrel](https://web.archive.org/web/20180111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrasping%5D+%5BScoundrel%5D) 2 [Gilded Sentinel](https://web.archive.org/web/20180111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGilded%5D+%5BSentinel%5D) 4 [Cinder Barrens](https://web.archive.org/web/20180111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCinder%5D+%5BBarrens%5D) 11 [Mountain](https://web.archive.org/web/20180111000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=439859) 9 [Swamp](https://web.archive.org/web/20180111000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=439858) 2 [Lightning Strike](https://web.archive.org/web/20180111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLightning%5D+%5BStrike%5D) 3 [Sure Strike](https://web.archive.org/web/20180111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSure%5D+%5BStrike%5D) 1 [Impale](https://web.archive.org/web/20180111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BImpale%5D)
-
-##### Uncommon (7)
-
-1 [Daring Buccaneer](https://web.archive.org/web/20180111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDaring%5D+%5BBuccaneer%5D) 3 [Angrath's Ambusher](https://web.archive.org/web/20180111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAngrath%5D+%5BAmbusher%5D) 2 [Dire Fleet Captain](https://web.archive.org/web/20180111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDire%5D+%5BFleet%5D+%5BCaptain%5D) 1 [Dire Fleet Neckbreaker](https://web.archive.org/web/20180111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDire%5D+%5BFleet%5D+%5BNeckbreaker%5D)
-
-##### Rare (3)
-
-1 [Repeating Barrage](https://web.archive.org/web/20180111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRepeating%5D+%5BBarrage%5D) 2 [Angrath's Fury](https://web.archive.org/web/20180111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAngrath%5D+%5BFury%5D)
-
-##### Mythic (1)
-
-1 [Angrath, Minotaur Pirate](https://web.archive.org/web/20180111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAngrath,%5D+%5BMinotaur%5D+%5BPirate%5D)
-
-60 Cards
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Angrath%2C+Minotaur+Pirate)
-
-[Deal Another Hand](https://web.archive.org/web/20180111000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Fathom+Fleet+Boarder)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Angrath%27s+Fury)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Lightning+Strike)
-
-a:23:{i:0;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:24:"Angrath, Minotaur Pirate";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:12:"planeswalker";s:10:"deck\_count";s:1:"1";}i:1;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Repeating Barrage";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";}i:2;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Angrath's Fury";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"2";}i:3;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Vanquisher's Banner";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"1";}i:4;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Daring Buccaneer";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:5;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Goblin Trailblazer";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";}i:6;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Headstrong Brute";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";}i:7;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:22:"Storm Fleet Pyromancer";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";}i:8;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Swab Goblin";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:9;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Swaggering Corsair";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";}i:10;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Angrath's Ambusher";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";}i:11;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Fathom Fleet Boarder";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";}i:12;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:22:"Fathom Fleet Cutthroat";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:13;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Grasping Scoundrel";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:14;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Dire Fleet Captain";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";}i:15;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:22:"Dire Fleet Neckbreaker";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:16;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Gilded Sentinel";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";}i:17;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Cinder Barrens";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";}i:18;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Mountain";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"11";}i:19;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:5:"Swamp";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"9";}i:20;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Lightning Strike";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"2";}i:21;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Sure Strike";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"3";}i:22;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Impale";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";}}
+<section class="archive-deck" data-deck id="vraska_scheming_gorgon">
+<h2>Vraska, Scheming Gorgon</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Planeswalker (1)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVraska,%5D+%5BScheming%5D+%5BGorgon%5D">Vraska, Scheming Gorgon</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Creature (27)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChampion%5D+%5Bof%5D+%5BDusk%5D">Champion of Dusk</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPaladin%5D+%5Bof%5D+%5BAtonement%5D">Paladin of Atonement</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBishop%5D+%5Bof%5D+%5Bthe%5D+%5BBloodstained%5D">Bishop of the Bloodstained</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeathless%5D+%5BAncient%5D">Deathless Ancient</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDusk%5D+%5BLegion%5D+%5BZealot%5D">Dusk Legion Zealot</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BQueen%5D+%5BBay%5D+%5BSoldier%5D">Queen's Bay Soldier</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkymarch%5D+%5BBloodletter%5D">Skymarch Bloodletter</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVampire%5D+%5BChampion%5D">Vampire Champion</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVicious%5D+%5BConquistador%5D">Vicious Conquistador</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVraska%5D+%5BConquistador%5D">Vraska's Conquistador</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BExultant%5D+%5BSkymarcher%5D">Exultant Skymarcher</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFamished%5D+%5BPaladin%5D">Famished Paladin</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInspiring%5D+%5BCleric%5D">Inspiring Cleric</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkyblade%5D+%5Bof%5D+%5Bthe%5D+%5BLegion%5D">Skyblade of the Legion</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLegion%5D+%5BLieutenant%5D">Legion Lieutenant</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGilded%5D+%5BSentinel%5D">Gilded Sentinel</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (3)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVraska%5D+%5BScorn%5D">Vraska's Scorn</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRecover%5D">Recover</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (5)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMoment%5D+%5Bof%5D+%5BCraving%5D">Moment of Craving</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBright%5D+%5BReprisal%5D">Bright Reprisal</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMoment%5D+%5Bof%5D+%5BTriumph%5D">Moment of Triumph</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (24)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForsaken%5D+%5BSanctuary%5D">Forsaken Sanctuary</a></li>
+<li data-quantity="11"><span class="archive-deck-quantity">11</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=439858">Swamp</a></li>
+<li data-quantity="9"><span class="archive-deck-quantity">9</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=439856">Plains</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
+
+<section class="archive-deck" data-deck id="angrath_minotaur_pirate">
+<h2>Angrath, Minotaur Pirate</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Planeswalker (1)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAngrath,%5D+%5BMinotaur%5D+%5BPirate%5D">Angrath, Minotaur Pirate</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Creature (25)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDaring%5D+%5BBuccaneer%5D">Daring Buccaneer</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BTrailblazer%5D">Goblin Trailblazer</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHeadstrong%5D+%5BBrute%5D">Headstrong Brute</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStorm%5D+%5BFleet%5D+%5BPyromancer%5D">Storm Fleet Pyromancer</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwab%5D+%5BGoblin%5D">Swab Goblin</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwaggering%5D+%5BCorsair%5D">Swaggering Corsair</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAngrath%5D+%5BAmbusher%5D">Angrath's Ambusher</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFathom%5D+%5BFleet%5D+%5BBoarder%5D">Fathom Fleet Boarder</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFathom%5D+%5BFleet%5D+%5BCutthroat%5D">Fathom Fleet Cutthroat</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrasping%5D+%5BScoundrel%5D">Grasping Scoundrel</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDire%5D+%5BFleet%5D+%5BCaptain%5D">Dire Fleet Captain</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDire%5D+%5BFleet%5D+%5BNeckbreaker%5D">Dire Fleet Neckbreaker</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGilded%5D+%5BSentinel%5D">Gilded Sentinel</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (4)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRepeating%5D+%5BBarrage%5D">Repeating Barrage</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAngrath%5D+%5BFury%5D">Angrath's Fury</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BImpale%5D">Impale</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (5)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLightning%5D+%5BStrike%5D">Lightning Strike</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSure%5D+%5BStrike%5D">Sure Strike</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (1)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVanquisher%5D+%5BBanner%5D">Vanquisher's Banner</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (24)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCinder%5D+%5BBarrens%5D">Cinder Barrens</a></li>
+<li data-quantity="11"><span class="archive-deck-quantity">11</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=439859">Mountain</a></li>
+<li data-quantity="9"><span class="archive-deck-quantity">9</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=439858">Swamp</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>

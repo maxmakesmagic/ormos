@@ -275,133 +275,86 @@ However weak the packs during the second pass of drafting had been, Willy’s fi
 
 After some weak packs Willy seemed to have pulled a passable deck together. When asked his opinion on things he said “I don’t know. I think it’s okay. I wish I had drafted more." Did he have a prediction for his record with the deck? “I think I can 2-1 with it."
 
-#### Willy Edel
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (17)
-
-1 [Carrion Thrash](https://web.archive.org/web/20210925220432/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Carrion]+[Thrash]) 1 [Kresh the Bloodbraided](https://web.archive.org/web/20210925220432/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Kresh]+[the]+[Bloodbraided]) 1 [Blister Beetle](https://web.archive.org/web/20210925220432/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Blister]+[Beetle]) 1 [Dreg Reaver](https://web.archive.org/web/20210925220432/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dreg]+[Reaver]) 1 [Dregscape Zombie](https://web.archive.org/web/20210925220432/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dregscape]+[Zombie]) 3 [Fleshbag Marauder](https://web.archive.org/web/20210925220432/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Fleshbag]+[Marauder]) 2 [Skeletal Kathari](https://web.archive.org/web/20210925220432/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Skeletal]+[Kathari]) 1 [Undead Leotau](https://web.archive.org/web/20210925220432/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Undead]+[Leotau]) 1 [Vein Drinker](https://web.archive.org/web/20210925220432/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Vein]+[Drinker]) 1 [Viscera Dragger](https://web.archive.org/web/20210925220432/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Viscera]+[Dragger]) 2 [Incurable Ogre](https://web.archive.org/web/20210925220432/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Incurable]+[Ogre]) 1 [Scourge Devil](https://web.archive.org/web/20210925220432/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Scourge]+[Devil]) 1 [Elvish Visionary](https://web.archive.org/web/20210925220432/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Elvish]+[Visionary]) 
-
-##### Sorcery (1)
-
-1 [Bone Splinters](https://web.archive.org/web/20210925220432/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Bone]+[Splinters]) 
-
-##### Instant (3)
-
-1 [Branching Bolt](https://web.archive.org/web/20210925220432/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Branching]+[Bolt]) 1 [Jund Charm](https://web.archive.org/web/20210925220432/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Jund]+[Charm]) 1 [Magma Spray](https://web.archive.org/web/20210925220432/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Magma]+[Spray]) 
-
-##### Enchantment (1)
-
-1 [Necrogenesis](https://web.archive.org/web/20210925220432/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Necrogenesis]) 
-
-##### Land (18)
-
-2 [Forest](https://web.archive.org/web/20210925220432/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Forest]) 3 [Mountain](https://web.archive.org/web/20210925220432/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mountain]) 7 [Swamp](https://web.archive.org/web/20210925220432/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Swamp]) 2 [Jund Panorama](https://web.archive.org/web/20210925220432/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Jund]+[Panorama]) 3 [Naya Panorama](https://web.archive.org/web/20210925220432/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Naya]+[Panorama]) 1 [Savage Lands](https://web.archive.org/web/20210925220432/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Savage]+[Lands]) 
-
-40 Cards 
-
-##### Sideboard (14)
-
-1 [Incurable Ogre](https://web.archive.org/web/20210925220432/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Incurable]+[Ogre]) 1 [Ranger of Eos](https://web.archive.org/web/20210925220432/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ranger]+[of]+[Eos]) 1 [Soul's Grace](https://web.archive.org/web/20210925220432/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Soul]+[Grace]) 1 [Coma Veil](https://web.archive.org/web/20210925220432/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Coma]+[Veil]) 1 [Tortoise Formation](https://web.archive.org/web/20210925220432/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Tortoise]+[Formation]) 1 [Banewasp Affliction](https://web.archive.org/web/20210925220432/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Banewasp]+[Affliction]) 1 [Shore Snapper](https://web.archive.org/web/20210925220432/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Shore]+[Snapper]) 1 [Viashino Skeleton](https://web.archive.org/web/20210925220432/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Viashino]+[Skeleton]) 1 [Vicious Shadows](https://web.archive.org/web/20210925220432/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Vicious]+[Shadows]) 1 [Volcanic Submersion](https://web.archive.org/web/20210925220432/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Volcanic]+[Submersion]) 1 [Swerve](https://web.archive.org/web/20210925220432/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Swerve]) 1 [Godtoucher](https://web.archive.org/web/20210925220432/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Godtoucher]) 1 [Jungle Weaver](https://web.archive.org/web/20210925220432/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Jungle]+[Weaver]) 1 [Lush Growth](https://web.archive.org/web/20210925220432/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Lush]+[Growth]) 
-
-##### White (2)
-
-1 [Ranger of Eos](https://web.archive.org/web/20210925220432/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ranger]+[of]+[Eos]) 1 [Soul's Grace](https://web.archive.org/web/20210925220432/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Soul]+[Grace]) 
-
-##### Blue (2)
-
-1 [Coma Veil](https://web.archive.org/web/20210925220432/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Coma]+[Veil]) 1 [Tortoise Formation](https://web.archive.org/web/20210925220432/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Tortoise]+[Formation]) 
-
-##### Black (14)
-
-1 [Blister Beetle](https://web.archive.org/web/20210925220432/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Blister]+[Beetle]) 1 [Dreg Reaver](https://web.archive.org/web/20210925220432/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dreg]+[Reaver]) 1 [Dregscape Zombie](https://web.archive.org/web/20210925220432/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dregscape]+[Zombie]) 3 [Fleshbag Marauder](https://web.archive.org/web/20210925220432/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Fleshbag]+[Marauder]) 2 [Skeletal Kathari](https://web.archive.org/web/20210925220432/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Skeletal]+[Kathari]) 1 [Undead Leotau](https://web.archive.org/web/20210925220432/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Undead]+[Leotau]) 1 [Vein Drinker](https://web.archive.org/web/20210925220432/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Vein]+[Drinker]) 1 [Viscera Dragger](https://web.archive.org/web/20210925220432/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Viscera]+[Dragger]) 1 [Bone Splinters](https://web.archive.org/web/20210925220432/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Bone]+[Splinters]) 1 [Banewasp Affliction](https://web.archive.org/web/20210925220432/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Banewasp]+[Affliction]) 1 [Shore Snapper](https://web.archive.org/web/20210925220432/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Shore]+[Snapper]) 
-
-##### Red (8)
-
-3 [Incurable Ogre](https://web.archive.org/web/20210925220432/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Incurable]+[Ogre]) 1 [Scourge Devil](https://web.archive.org/web/20210925220432/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Scourge]+[Devil]) 1 [Magma Spray](https://web.archive.org/web/20210925220432/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Magma]+[Spray]) 1 [Viashino Skeleton](https://web.archive.org/web/20210925220432/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Viashino]+[Skeleton]) 1 [Vicious Shadows](https://web.archive.org/web/20210925220432/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Vicious]+[Shadows]) 1 [Volcanic Submersion](https://web.archive.org/web/20210925220432/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Volcanic]+[Submersion]) 
-
-##### Green (4)
-
-1 [Elvish Visionary](https://web.archive.org/web/20210925220432/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Elvish]+[Visionary]) 1 [Godtoucher](https://web.archive.org/web/20210925220432/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Godtoucher]) 1 [Jungle Weaver](https://web.archive.org/web/20210925220432/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Jungle]+[Weaver]) 1 [Lush Growth](https://web.archive.org/web/20210925220432/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Lush]+[Growth]) 
-
-##### Multi colored (6)
-
-1 [Carrion Thrash](https://web.archive.org/web/20210925220432/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Carrion]+[Thrash]) 1 [Kresh the Bloodbraided](https://web.archive.org/web/20210925220432/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Kresh]+[the]+[Bloodbraided]) 1 [Branching Bolt](https://web.archive.org/web/20210925220432/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Branching]+[Bolt]) 1 [Jund Charm](https://web.archive.org/web/20210925220432/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Jund]+[Charm]) 1 [Necrogenesis](https://web.archive.org/web/20210925220432/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Necrogenesis]) 1 [Swerve](https://web.archive.org/web/20210925220432/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Swerve]) 
-
-##### Colorless (18)
-
-2 [Forest](https://web.archive.org/web/20210925220432/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Forest]) 3 [Mountain](https://web.archive.org/web/20210925220432/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mountain]) 7 [Swamp](https://web.archive.org/web/20210925220432/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Swamp]) 2 [Jund Panorama](https://web.archive.org/web/20210925220432/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Jund]+[Panorama]) 3 [Naya Panorama](https://web.archive.org/web/20210925220432/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Naya]+[Panorama]) 1 [Savage Lands](https://web.archive.org/web/20210925220432/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Savage]+[Lands]) 
-
-54 Cards 
-
-##### 1 (3)
-
-1 [Bone Splinters](https://web.archive.org/web/20210925220432/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Bone]+[Splinters]) 1 [Magma Spray](https://web.archive.org/web/20210925220432/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Magma]+[Spray]) 1 [Lush Growth](https://web.archive.org/web/20210925220432/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Lush]+[Growth]) 
-
-##### 2 (7)
-
-1 [Blister Beetle](https://web.archive.org/web/20210925220432/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Blister]+[Beetle]) 1 [Dregscape Zombie](https://web.archive.org/web/20210925220432/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dregscape]+[Zombie]) 1 [Elvish Visionary](https://web.archive.org/web/20210925220432/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Elvish]+[Visionary]) 1 [Necrogenesis](https://web.archive.org/web/20210925220432/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Necrogenesis]) 1 [Soul's Grace](https://web.archive.org/web/20210925220432/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Soul]+[Grace]) 1 [Banewasp Affliction](https://web.archive.org/web/20210925220432/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Banewasp]+[Affliction]) 1 [Swerve](https://web.archive.org/web/20210925220432/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Swerve]) 
-
-##### 3 (6)
-
-3 [Fleshbag Marauder](https://web.archive.org/web/20210925220432/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Fleshbag]+[Marauder]) 1 [Branching Bolt](https://web.archive.org/web/20210925220432/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Branching]+[Bolt]) 1 [Jund Charm](https://web.archive.org/web/20210925220432/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Jund]+[Charm]) 1 [Shore Snapper](https://web.archive.org/web/20210925220432/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Shore]+[Snapper]) 
-
-##### 4 (8)
-
-1 [Viscera Dragger](https://web.archive.org/web/20210925220432/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Viscera]+[Dragger]) 3 [Incurable Ogre](https://web.archive.org/web/20210925220432/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Incurable]+[Ogre]) 1 [Ranger of Eos](https://web.archive.org/web/20210925220432/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ranger]+[of]+[Eos]) 1 [Tortoise Formation](https://web.archive.org/web/20210925220432/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Tortoise]+[Formation]) 1 [Viashino Skeleton](https://web.archive.org/web/20210925220432/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Viashino]+[Skeleton]) 1 [Godtoucher](https://web.archive.org/web/20210925220432/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Godtoucher]) 
-
-##### 5 (8)
-
-1 [Carrion Thrash](https://web.archive.org/web/20210925220432/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Carrion]+[Thrash]) 1 [Kresh the Bloodbraided](https://web.archive.org/web/20210925220432/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Kresh]+[the]+[Bloodbraided]) 1 [Dreg Reaver](https://web.archive.org/web/20210925220432/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dreg]+[Reaver]) 2 [Skeletal Kathari](https://web.archive.org/web/20210925220432/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Skeletal]+[Kathari]) 1 [Scourge Devil](https://web.archive.org/web/20210925220432/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Scourge]+[Devil]) 1 [Coma Veil](https://web.archive.org/web/20210925220432/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Coma]+[Veil]) 1 [Volcanic Submersion](https://web.archive.org/web/20210925220432/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Volcanic]+[Submersion]) 
-
-##### 6 (2)
-
-1 [Undead Leotau](https://web.archive.org/web/20210925220432/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Undead]+[Leotau]) 1 [Vein Drinker](https://web.archive.org/web/20210925220432/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Vein]+[Drinker]) 
-
-##### 7 (2)
-
-1 [Vicious Shadows](https://web.archive.org/web/20210925220432/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Vicious]+[Shadows]) 1 [Jungle Weaver](https://web.archive.org/web/20210925220432/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Jungle]+[Weaver]) 
-
-36 Cards 
-
-##### Common (42)
-
-2 [Forest](https://web.archive.org/web/20210925220432/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Forest]) 3 [Mountain](https://web.archive.org/web/20210925220432/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mountain]) 7 [Swamp](https://web.archive.org/web/20210925220432/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Swamp]) 2 [Jund Panorama](https://web.archive.org/web/20210925220432/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Jund]+[Panorama]) 3 [Naya Panorama](https://web.archive.org/web/20210925220432/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Naya]+[Panorama]) 1 [Carrion Thrash](https://web.archive.org/web/20210925220432/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Carrion]+[Thrash]) 1 [Blister Beetle](https://web.archive.org/web/20210925220432/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Blister]+[Beetle]) 1 [Dreg Reaver](https://web.archive.org/web/20210925220432/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dreg]+[Reaver]) 1 [Dregscape Zombie](https://web.archive.org/web/20210925220432/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dregscape]+[Zombie]) 2 [Skeletal Kathari](https://web.archive.org/web/20210925220432/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Skeletal]+[Kathari]) 1 [Undead Leotau](https://web.archive.org/web/20210925220432/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Undead]+[Leotau]) 1 [Viscera Dragger](https://web.archive.org/web/20210925220432/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Viscera]+[Dragger]) 3 [Incurable Ogre](https://web.archive.org/web/20210925220432/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Incurable]+[Ogre]) 1 [Elvish Visionary](https://web.archive.org/web/20210925220432/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Elvish]+[Visionary]) 1 [Branching Bolt](https://web.archive.org/web/20210925220432/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Branching]+[Bolt]) 1 [Bone Splinters](https://web.archive.org/web/20210925220432/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Bone]+[Splinters]) 1 [Magma Spray](https://web.archive.org/web/20210925220432/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Magma]+[Spray]) 1 [Soul's Grace](https://web.archive.org/web/20210925220432/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Soul]+[Grace]) 1 [Coma Veil](https://web.archive.org/web/20210925220432/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Coma]+[Veil]) 1 [Tortoise Formation](https://web.archive.org/web/20210925220432/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Tortoise]+[Formation]) 1 [Banewasp Affliction](https://web.archive.org/web/20210925220432/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Banewasp]+[Affliction]) 1 [Shore Snapper](https://web.archive.org/web/20210925220432/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Shore]+[Snapper]) 1 [Viashino Skeleton](https://web.archive.org/web/20210925220432/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Viashino]+[Skeleton]) 1 [Volcanic Submersion](https://web.archive.org/web/20210925220432/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Volcanic]+[Submersion]) 1 [Godtoucher](https://web.archive.org/web/20210925220432/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Godtoucher]) 1 [Jungle Weaver](https://web.archive.org/web/20210925220432/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Jungle]+[Weaver]) 1 [Lush Growth](https://web.archive.org/web/20210925220432/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Lush]+[Growth]) 
-
-##### Uncommon (8)
-
-1 [Savage Lands](https://web.archive.org/web/20210925220432/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Savage]+[Lands]) 3 [Fleshbag Marauder](https://web.archive.org/web/20210925220432/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Fleshbag]+[Marauder]) 1 [Scourge Devil](https://web.archive.org/web/20210925220432/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Scourge]+[Devil]) 1 [Jund Charm](https://web.archive.org/web/20210925220432/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Jund]+[Charm]) 1 [Necrogenesis](https://web.archive.org/web/20210925220432/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Necrogenesis]) 1 [Swerve](https://web.archive.org/web/20210925220432/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Swerve]) 
-
-##### Rare (3)
-
-1 [Vein Drinker](https://web.archive.org/web/20210925220432/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Vein]+[Drinker]) 1 [Ranger of Eos](https://web.archive.org/web/20210925220432/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ranger]+[of]+[Eos]) 1 [Vicious Shadows](https://web.archive.org/web/20210925220432/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Vicious]+[Shadows]) 
-
-##### Mythic (1)
-
-1 [Kresh the Bloodbraided](https://web.archive.org/web/20210925220432/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Kresh]+[the]+[Bloodbraided]) 
-
-54 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest) 
-
-[Deal Another Hand](https://web.archive.org/web/20210925220432/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Dregscape+Zombie)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Bone+Splinters)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Fleshbag+Marauder)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Naya+Panorama)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-
-a:37:{i:0;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Forest";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Mountain";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"7";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:5:"Swamp";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Jund Panorama";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Naya Panorama";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Savage Lands";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Carrion Thrash";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:22:"Kresh the Bloodbraided";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Blister Beetle";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Dreg Reaver";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Dregscape Zombie";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Fleshbag Marauder";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Skeletal Kathari";s:22:"field\_card\_image\_front";a:0:{}}}i:13;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Undead Leotau";s:22:"field\_card\_image\_front";a:0:{}}}i:14;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Vein Drinker";s:22:"field\_card\_image\_front";a:0:{}}}i:15;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Viscera Dragger";s:22:"field\_card\_image\_front";a:0:{}}}i:16;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Incurable Ogre";s:22:"field\_card\_image\_front";a:0:{}}}i:17;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Scourge Devil";s:22:"field\_card\_image\_front";a:0:{}}}i:18;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Elvish Visionary";s:22:"field\_card\_image\_front";a:0:{}}}i:19;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Branching Bolt";s:22:"field\_card\_image\_front";a:0:{}}}i:20;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Jund Charm";s:22:"field\_card\_image\_front";a:0:{}}}i:21;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Necrogenesis";s:22:"field\_card\_image\_front";a:0:{}}}i:22;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Bone Splinters";s:22:"field\_card\_image\_front";a:0:{}}}i:23;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Magma Spray";s:22:"field\_card\_image\_front";a:0:{}}}i:24;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Ranger of Eos";s:22:"field\_card\_image\_front";a:0:{}}}i:25;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Soul's Grace";s:22:"field\_card\_image\_front";a:0:{}}}i:26;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Coma Veil";s:22:"field\_card\_image\_front";a:0:{}}}i:27;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Tortoise Formation";s:22:"field\_card\_image\_front";a:0:{}}}i:28;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Banewasp Affliction";s:22:"field\_card\_image\_front";a:0:{}}}i:29;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Shore Snapper";s:22:"field\_card\_image\_front";a:0:{}}}i:30;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Viashino Skeleton";s:22:"field\_card\_image\_front";a:0:{}}}i:31;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Vicious Shadows";s:22:"field\_card\_image\_front";a:0:{}}}i:32;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Volcanic Submersion";s:22:"field\_card\_image\_front";a:0:{}}}i:33;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Swerve";s:22:"field\_card\_image\_front";a:0:{}}}i:34;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Godtoucher";s:22:"field\_card\_image\_front";a:0:{}}}i:35;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Jungle Weaver";s:22:"field\_card\_image\_front";a:0:{}}}i:36;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Lush Growth";s:22:"field\_card\_image\_front";a:0:{}}}} 
+<section class="archive-deck" data-deck id="willy_edel">
+<h2>Willy Edel</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (40)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (17)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Carrion]+[Thrash]">Carrion Thrash</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Kresh]+[the]+[Bloodbraided]">Kresh the Bloodbraided</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Blister]+[Beetle]">Blister Beetle</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dreg]+[Reaver]">Dreg Reaver</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dregscape]+[Zombie]">Dregscape Zombie</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Fleshbag]+[Marauder]">Fleshbag Marauder</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Skeletal]+[Kathari]">Skeletal Kathari</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Undead]+[Leotau]">Undead Leotau</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Vein]+[Drinker]">Vein Drinker</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Viscera]+[Dragger]">Viscera Dragger</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Incurable]+[Ogre]">Incurable Ogre</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Scourge]+[Devil]">Scourge Devil</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Elvish]+[Visionary]">Elvish Visionary</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (1)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Bone]+[Splinters]">Bone Splinters</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (3)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Branching]+[Bolt]">Branching Bolt</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Jund]+[Charm]">Jund Charm</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Magma]+[Spray]">Magma Spray</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (1)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Necrogenesis]">Necrogenesis</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (18)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Forest]">Forest</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mountain]">Mountain</a></li>
+<li data-quantity="7"><span class="archive-deck-quantity">7</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Swamp]">Swamp</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Jund]+[Panorama]">Jund Panorama</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Naya]+[Panorama]">Naya Panorama</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Savage]+[Lands]">Savage Lands</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (14)</h3>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Incurable]+[Ogre]">Incurable Ogre</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ranger]+[of]+[Eos]">Ranger of Eos</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Soul]+[Grace]">Soul's Grace</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Coma]+[Veil]">Coma Veil</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Tortoise]+[Formation]">Tortoise Formation</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Banewasp]+[Affliction]">Banewasp Affliction</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Shore]+[Snapper]">Shore Snapper</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Viashino]+[Skeleton]">Viashino Skeleton</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Vicious]+[Shadows]">Vicious Shadows</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Volcanic]+[Submersion]">Volcanic Submersion</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Swerve]">Swerve</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Godtoucher]">Godtoucher</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Jungle]+[Weaver]">Jungle Weaver</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Lush]+[Growth]">Lush Growth</a></li>
+</ul>
+</div>
+</div>
+</div>
+</section>
 
   
 

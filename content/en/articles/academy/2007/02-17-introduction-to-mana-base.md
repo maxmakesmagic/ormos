@@ -117,93 +117,48 @@ So, it is generally better to bias heavily used colors *down* and lightly used c
 
 Example:
 
-#### 
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (27)
-
-4 [Zodiac Monkey](https://web.archive.org/web/20070217000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BZodiac%5D+%5BMonkey%5D) 4 [Grizzly Bears](https://web.archive.org/web/20070217000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrizzly%5D+%5BBears%5D) 4 [Llanowar Elves](https://web.archive.org/web/20070217000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLlanowar%5D+%5BElves%5D) 4 [Rootwalla](https://web.archive.org/web/20070217000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRootwalla%5D) 4 [Elvish Berserker](https://web.archive.org/web/20070217000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElvish%5D+%5BBerserker%5D) 4 [Kird Ape](https://web.archive.org/web/20070217000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKird%5D+%5BApe%5D) 3 [Lightning Elemental](https://web.archive.org/web/20070217000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLightning%5D+%5BElemental%5D) 
-
-##### Sorcery (3)
-
-3 [Volcanic Hammer](https://web.archive.org/web/20070217000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVolcanic%5D+%5BHammer%5D) 
-
-##### Instant (7)
-
-4 [Giant Growth](https://web.archive.org/web/20070217000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGiant%5D+%5BGrowth%5D) 3 [Might of Oaks](https://web.archive.org/web/20070217000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMight%5D+%5Bof%5D+%5BOaks%5D) 
-
-##### Land (23)
-
-10 [Mountain](https://web.archive.org/web/20070217000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 13 [Forest](https://web.archive.org/web/20070217000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 
-
-60 Cards 
-
-##### Red (10)
-
-4 [Kird Ape](https://web.archive.org/web/20070217000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKird%5D+%5BApe%5D) 3 [Lightning Elemental](https://web.archive.org/web/20070217000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLightning%5D+%5BElemental%5D) 3 [Volcanic Hammer](https://web.archive.org/web/20070217000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVolcanic%5D+%5BHammer%5D) 
-
-##### Green (27)
-
-4 [Zodiac Monkey](https://web.archive.org/web/20070217000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BZodiac%5D+%5BMonkey%5D) 4 [Grizzly Bears](https://web.archive.org/web/20070217000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrizzly%5D+%5BBears%5D) 4 [Llanowar Elves](https://web.archive.org/web/20070217000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLlanowar%5D+%5BElves%5D) 4 [Rootwalla](https://web.archive.org/web/20070217000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRootwalla%5D) 4 [Elvish Berserker](https://web.archive.org/web/20070217000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElvish%5D+%5BBerserker%5D) 4 [Giant Growth](https://web.archive.org/web/20070217000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGiant%5D+%5BGrowth%5D) 3 [Might of Oaks](https://web.archive.org/web/20070217000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMight%5D+%5Bof%5D+%5BOaks%5D) 
-
-##### Colorless (23)
-
-10 [Mountain](https://web.archive.org/web/20070217000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 13 [Forest](https://web.archive.org/web/20070217000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 
-
-60 Cards 
-
-##### 1 (16)
-
-4 [Llanowar Elves](https://web.archive.org/web/20070217000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLlanowar%5D+%5BElves%5D) 4 [Elvish Berserker](https://web.archive.org/web/20070217000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElvish%5D+%5BBerserker%5D) 4 [Kird Ape](https://web.archive.org/web/20070217000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKird%5D+%5BApe%5D) 4 [Giant Growth](https://web.archive.org/web/20070217000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGiant%5D+%5BGrowth%5D) 
-
-##### 2 (11)
-
-4 [Zodiac Monkey](https://web.archive.org/web/20070217000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BZodiac%5D+%5BMonkey%5D) 4 [Grizzly Bears](https://web.archive.org/web/20070217000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrizzly%5D+%5BBears%5D) 3 [Volcanic Hammer](https://web.archive.org/web/20070217000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVolcanic%5D+%5BHammer%5D) 
-
-##### 3 (4)
-
-4 [Rootwalla](https://web.archive.org/web/20070217000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRootwalla%5D) 
-
-##### 4 (6)
-
-3 [Lightning Elemental](https://web.archive.org/web/20070217000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLightning%5D+%5BElemental%5D) 3 [Might of Oaks](https://web.archive.org/web/20070217000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMight%5D+%5Bof%5D+%5BOaks%5D) 
-
-37 Cards 
-
-##### Common (53)
-
-10 [Mountain](https://web.archive.org/web/20070217000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 13 [Forest](https://web.archive.org/web/20070217000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 4 [Zodiac Monkey](https://web.archive.org/web/20070217000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BZodiac%5D+%5BMonkey%5D) 4 [Grizzly Bears](https://web.archive.org/web/20070217000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrizzly%5D+%5BBears%5D) 4 [Llanowar Elves](https://web.archive.org/web/20070217000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLlanowar%5D+%5BElves%5D) 4 [Rootwalla](https://web.archive.org/web/20070217000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRootwalla%5D) 4 [Elvish Berserker](https://web.archive.org/web/20070217000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElvish%5D+%5BBerserker%5D) 3 [Lightning Elemental](https://web.archive.org/web/20070217000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLightning%5D+%5BElemental%5D) 4 [Giant Growth](https://web.archive.org/web/20070217000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGiant%5D+%5BGrowth%5D) 3 [Volcanic Hammer](https://web.archive.org/web/20070217000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVolcanic%5D+%5BHammer%5D) 
-
-##### Uncommon (4)
-
-4 [Kird Ape](https://web.archive.org/web/20070217000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKird%5D+%5BApe%5D) 
-
-##### Rare (3)
-
-3 [Might of Oaks](https://web.archive.org/web/20070217000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMight%5D+%5Bof%5D+%5BOaks%5D) 
-
-60 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-
-[Deal Another Hand](https://web.archive.org/web/20070217000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Llanowar+Elves)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Grizzly+Bears)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Rootwalla)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Rootwalla)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Llanowar+Elves)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-
-a:12:{i:0;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Mountain";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"10";}i:1;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Forest";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"13";}i:2;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Zodiac Monkey";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:3;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Grizzly Bears";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:4;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Llanowar Elves";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:5;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Rootwalla";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:6;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Elvish Berserker";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:7;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Kird Ape";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:8;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Lightning Elemental";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";}i:9;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Giant Growth";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";}i:10;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Might of Oaks";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"3";}i:11;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Volcanic Hammer";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"3";}} 
+<section class="archive-deck" data-deck>
+<h2>Deck</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (27)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BZodiac%5D+%5BMonkey%5D">Zodiac Monkey</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrizzly%5D+%5BBears%5D">Grizzly Bears</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLlanowar%5D+%5BElves%5D">Llanowar Elves</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRootwalla%5D">Rootwalla</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElvish%5D+%5BBerserker%5D">Elvish Berserker</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKird%5D+%5BApe%5D">Kird Ape</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLightning%5D+%5BElemental%5D">Lightning Elemental</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (3)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVolcanic%5D+%5BHammer%5D">Volcanic Hammer</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (7)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGiant%5D+%5BGrowth%5D">Giant Growth</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMight%5D+%5Bof%5D+%5BOaks%5D">Might of Oaks</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (23)</h4>
+<ul>
+<li data-quantity="10"><span class="archive-deck-quantity">10</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D">Mountain</a></li>
+<li data-quantity="13"><span class="archive-deck-quantity">13</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D">Forest</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 Even though our Red only represents 10/36 = 28% of the color used in the deck, we've used 10/24 = 42% in the mana base, to raise it to a sufficient level so that we will be able to cast both our green and red spells most of the time.
 
@@ -218,93 +173,48 @@ In general, the fewer colors you play, the less land you'll be able to play, sin
 Heavy color requirements mean that extra copies of land take longer to become redundant. With this in mind, heavy color requirements on cards can fit much more smoothly into colors which are already heavier, since we are already inclined to play more of them, and so there will be more that would naturally become redundant, but are more difficult to support in fringe colors.  
  I may have fewer red cards than green ones, but I need 3 [Mountain](https://web.archive.org/web/20070217000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mountain)s and 2 [Forest](https://web.archive.org/web/20070217000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Forest)s (or [Llanowar Elves](https://web.archive.org/web/20070217000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Llanowar+Elves)) before I'm able to cast all my spells. My mana base now will reflect the tension between this fact, and the fact that I have more green cards than red ones.
 
-#### 
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (26)
-
-4 [Zodiac Monkey](https://web.archive.org/web/20070217000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BZodiac%5D+%5BMonkey%5D) 3 [Elvish Warrior](https://web.archive.org/web/20070217000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElvish%5D+%5BWarrior%5D) 3 [Llanowar Elves](https://web.archive.org/web/20070217000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLlanowar%5D+%5BElves%5D) 4 [Trained Armodon](https://web.archive.org/web/20070217000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTrained%5D+%5BArmodon%5D) 4 [Elvish Berserker](https://web.archive.org/web/20070217000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElvish%5D+%5BBerserker%5D) 4 [Orcish Artillery](https://web.archive.org/web/20070217000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOrcish%5D+%5BArtillery%5D) 4 [Rathi Dragon](https://web.archive.org/web/20070217000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRathi%5D+%5BDragon%5D) 
-
-##### Instant (7)
-
-4 [Giant Growth](https://web.archive.org/web/20070217000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGiant%5D+%5BGrowth%5D) 3 [Might of Oaks](https://web.archive.org/web/20070217000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMight%5D+%5Bof%5D+%5BOaks%5D) 
-
-##### Enchantment (2)
-
-2 [Furnace of Rath](https://web.archive.org/web/20070217000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFurnace%5D+%5Bof%5D+%5BRath%5D) 
-
-##### Land (25)
-
-13 [Mountain](https://web.archive.org/web/20070217000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 12 [Forest](https://web.archive.org/web/20070217000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 
-
-60 Cards 
-
-##### Red (10)
-
-4 [Orcish Artillery](https://web.archive.org/web/20070217000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOrcish%5D+%5BArtillery%5D) 4 [Rathi Dragon](https://web.archive.org/web/20070217000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRathi%5D+%5BDragon%5D) 2 [Furnace of Rath](https://web.archive.org/web/20070217000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFurnace%5D+%5Bof%5D+%5BRath%5D) 
-
-##### Green (25)
-
-4 [Zodiac Monkey](https://web.archive.org/web/20070217000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BZodiac%5D+%5BMonkey%5D) 3 [Elvish Warrior](https://web.archive.org/web/20070217000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElvish%5D+%5BWarrior%5D) 3 [Llanowar Elves](https://web.archive.org/web/20070217000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLlanowar%5D+%5BElves%5D) 4 [Trained Armodon](https://web.archive.org/web/20070217000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTrained%5D+%5BArmodon%5D) 4 [Elvish Berserker](https://web.archive.org/web/20070217000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElvish%5D+%5BBerserker%5D) 4 [Giant Growth](https://web.archive.org/web/20070217000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGiant%5D+%5BGrowth%5D) 3 [Might of Oaks](https://web.archive.org/web/20070217000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMight%5D+%5Bof%5D+%5BOaks%5D) 
-
-##### Colorless (25)
-
-13 [Mountain](https://web.archive.org/web/20070217000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 12 [Forest](https://web.archive.org/web/20070217000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 
-
-60 Cards 
-
-##### 1 (11)
-
-3 [Llanowar Elves](https://web.archive.org/web/20070217000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLlanowar%5D+%5BElves%5D) 4 [Elvish Berserker](https://web.archive.org/web/20070217000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElvish%5D+%5BBerserker%5D) 4 [Giant Growth](https://web.archive.org/web/20070217000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGiant%5D+%5BGrowth%5D) 
-
-##### 2 (7)
-
-4 [Zodiac Monkey](https://web.archive.org/web/20070217000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BZodiac%5D+%5BMonkey%5D) 3 [Elvish Warrior](https://web.archive.org/web/20070217000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElvish%5D+%5BWarrior%5D) 
-
-##### 3 (8)
-
-4 [Trained Armodon](https://web.archive.org/web/20070217000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTrained%5D+%5BArmodon%5D) 4 [Orcish Artillery](https://web.archive.org/web/20070217000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOrcish%5D+%5BArtillery%5D) 
-
-##### 4 (9)
-
-4 [Rathi Dragon](https://web.archive.org/web/20070217000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRathi%5D+%5BDragon%5D) 2 [Furnace of Rath](https://web.archive.org/web/20070217000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFurnace%5D+%5Bof%5D+%5BRath%5D) 3 [Might of Oaks](https://web.archive.org/web/20070217000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMight%5D+%5Bof%5D+%5BOaks%5D) 
-
-35 Cards 
-
-##### Common (47)
-
-13 [Mountain](https://web.archive.org/web/20070217000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 12 [Forest](https://web.archive.org/web/20070217000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 4 [Zodiac Monkey](https://web.archive.org/web/20070217000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BZodiac%5D+%5BMonkey%5D) 3 [Elvish Warrior](https://web.archive.org/web/20070217000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElvish%5D+%5BWarrior%5D) 3 [Llanowar Elves](https://web.archive.org/web/20070217000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLlanowar%5D+%5BElves%5D) 4 [Trained Armodon](https://web.archive.org/web/20070217000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTrained%5D+%5BArmodon%5D) 4 [Elvish Berserker](https://web.archive.org/web/20070217000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElvish%5D+%5BBerserker%5D) 4 [Giant Growth](https://web.archive.org/web/20070217000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGiant%5D+%5BGrowth%5D) 
-
-##### Uncommon (4)
-
-4 [Orcish Artillery](https://web.archive.org/web/20070217000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOrcish%5D+%5BArtillery%5D) 
-
-##### Rare (9)
-
-4 [Rathi Dragon](https://web.archive.org/web/20070217000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRathi%5D+%5BDragon%5D) 2 [Furnace of Rath](https://web.archive.org/web/20070217000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFurnace%5D+%5Bof%5D+%5BRath%5D) 3 [Might of Oaks](https://web.archive.org/web/20070217000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMight%5D+%5Bof%5D+%5BOaks%5D) 
-
-60 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-
-[Deal Another Hand](https://web.archive.org/web/20070217000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Furnace+of+Rath)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Orcish+Artillery)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Elvish+Berserker)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Elvish+Berserker)
-
-a:12:{i:0;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Mountain";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"13";}i:1;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Forest";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"12";}i:2;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Zodiac Monkey";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:3;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Elvish Warrior";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";}i:4;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Llanowar Elves";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";}i:5;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Trained Armodon";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:6;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Elvish Berserker";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:7;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Orcish Artillery";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:8;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Rathi Dragon";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:9;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Furnace of Rath";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"2";}i:10;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Giant Growth";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";}i:11;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Might of Oaks";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"3";}} 
+<section class="archive-deck" data-deck>
+<h2>Deck</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (26)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BZodiac%5D+%5BMonkey%5D">Zodiac Monkey</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElvish%5D+%5BWarrior%5D">Elvish Warrior</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLlanowar%5D+%5BElves%5D">Llanowar Elves</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTrained%5D+%5BArmodon%5D">Trained Armodon</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElvish%5D+%5BBerserker%5D">Elvish Berserker</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOrcish%5D+%5BArtillery%5D">Orcish Artillery</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRathi%5D+%5BDragon%5D">Rathi Dragon</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (7)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGiant%5D+%5BGrowth%5D">Giant Growth</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMight%5D+%5Bof%5D+%5BOaks%5D">Might of Oaks</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (2)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFurnace%5D+%5Bof%5D+%5BRath%5D">Furnace of Rath</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (25)</h4>
+<ul>
+<li data-quantity="13"><span class="archive-deck-quantity">13</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D">Mountain</a></li>
+<li data-quantity="12"><span class="archive-deck-quantity">12</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D">Forest</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 Heavy color requirements on cards can necessitate playing extra lands.
 
@@ -312,93 +222,43 @@ Heavy color requirements on cards can necessitate playing extra lands.
 
 A [Goblin Balloon Brigade](https://web.archive.org/web/20070217000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Balloon+Brigade) and a [Searing Flesh](https://web.archive.org/web/20070217000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Searing+Flesh) both are single cards, and both only require one red mana. However, their mana requirements are vastly different. One is ideally played on the first turn, when only 7-8 cards have been seen by their owner, and the other will generally be played on turn 8+, when 15+ cards have been seen by its owner. In the latter case, less *red* mana is necessary to support the card, but more mana in general. In the former case, less mana in general is required to support the card, but more *red* mana.
 
-#### 
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (28)
-
-4 [Zodiac Monkey](https://web.archive.org/web/20070217000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BZodiac%5D+%5BMonkey%5D) 3 [Elvish Warrior](https://web.archive.org/web/20070217000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElvish%5D+%5BWarrior%5D) 3 [Llanowar Elves](https://web.archive.org/web/20070217000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLlanowar%5D+%5BElves%5D) 4 [Trained Armodon](https://web.archive.org/web/20070217000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTrained%5D+%5BArmodon%5D) 4 [Elvish Berserker](https://web.archive.org/web/20070217000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElvish%5D+%5BBerserker%5D) 4 [Shivan Dragon](https://web.archive.org/web/20070217000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShivan%5D+%5BDragon%5D) 4 [Pardic Dragon](https://web.archive.org/web/20070217000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPardic%5D+%5BDragon%5D) 2 [Thundermare](https://web.archive.org/web/20070217000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThundermare%5D) 
-
-##### Instant (7)
-
-4 [Giant Growth](https://web.archive.org/web/20070217000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGiant%5D+%5BGrowth%5D) 3 [Might of Oaks](https://web.archive.org/web/20070217000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMight%5D+%5Bof%5D+%5BOaks%5D) 
-
-##### Land (25)
-
-12 [Mountain](https://web.archive.org/web/20070217000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 13 [Forest](https://web.archive.org/web/20070217000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 
-
-60 Cards 
-
-##### Red (10)
-
-4 [Shivan Dragon](https://web.archive.org/web/20070217000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShivan%5D+%5BDragon%5D) 4 [Pardic Dragon](https://web.archive.org/web/20070217000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPardic%5D+%5BDragon%5D) 2 [Thundermare](https://web.archive.org/web/20070217000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThundermare%5D) 
-
-##### Green (25)
-
-4 [Zodiac Monkey](https://web.archive.org/web/20070217000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BZodiac%5D+%5BMonkey%5D) 3 [Elvish Warrior](https://web.archive.org/web/20070217000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElvish%5D+%5BWarrior%5D) 3 [Llanowar Elves](https://web.archive.org/web/20070217000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLlanowar%5D+%5BElves%5D) 4 [Trained Armodon](https://web.archive.org/web/20070217000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTrained%5D+%5BArmodon%5D) 4 [Elvish Berserker](https://web.archive.org/web/20070217000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElvish%5D+%5BBerserker%5D) 4 [Giant Growth](https://web.archive.org/web/20070217000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGiant%5D+%5BGrowth%5D) 3 [Might of Oaks](https://web.archive.org/web/20070217000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMight%5D+%5Bof%5D+%5BOaks%5D) 
-
-##### Colorless (25)
-
-12 [Mountain](https://web.archive.org/web/20070217000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 13 [Forest](https://web.archive.org/web/20070217000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 
-
-60 Cards 
-
-##### 1 (11)
-
-3 [Llanowar Elves](https://web.archive.org/web/20070217000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLlanowar%5D+%5BElves%5D) 4 [Elvish Berserker](https://web.archive.org/web/20070217000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElvish%5D+%5BBerserker%5D) 4 [Giant Growth](https://web.archive.org/web/20070217000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGiant%5D+%5BGrowth%5D) 
-
-##### 2 (7)
-
-4 [Zodiac Monkey](https://web.archive.org/web/20070217000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BZodiac%5D+%5BMonkey%5D) 3 [Elvish Warrior](https://web.archive.org/web/20070217000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElvish%5D+%5BWarrior%5D) 
-
-##### 3 (4)
-
-4 [Trained Armodon](https://web.archive.org/web/20070217000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTrained%5D+%5BArmodon%5D) 
-
-##### 4 (3)
-
-3 [Might of Oaks](https://web.archive.org/web/20070217000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMight%5D+%5Bof%5D+%5BOaks%5D) 
-
-##### 6 (10)
-
-4 [Shivan Dragon](https://web.archive.org/web/20070217000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShivan%5D+%5BDragon%5D) 4 [Pardic Dragon](https://web.archive.org/web/20070217000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPardic%5D+%5BDragon%5D) 2 [Thundermare](https://web.archive.org/web/20070217000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThundermare%5D) 
-
-35 Cards 
-
-##### Common (47)
-
-12 [Mountain](https://web.archive.org/web/20070217000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 13 [Forest](https://web.archive.org/web/20070217000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 4 [Zodiac Monkey](https://web.archive.org/web/20070217000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BZodiac%5D+%5BMonkey%5D) 3 [Elvish Warrior](https://web.archive.org/web/20070217000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElvish%5D+%5BWarrior%5D) 3 [Llanowar Elves](https://web.archive.org/web/20070217000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLlanowar%5D+%5BElves%5D) 4 [Trained Armodon](https://web.archive.org/web/20070217000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTrained%5D+%5BArmodon%5D) 4 [Elvish Berserker](https://web.archive.org/web/20070217000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElvish%5D+%5BBerserker%5D) 4 [Giant Growth](https://web.archive.org/web/20070217000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGiant%5D+%5BGrowth%5D) 
-
-##### Uncommon (4)
-
-4 [Pardic Dragon](https://web.archive.org/web/20070217000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPardic%5D+%5BDragon%5D) 
-
-##### Rare (9)
-
-4 [Shivan Dragon](https://web.archive.org/web/20070217000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShivan%5D+%5BDragon%5D) 2 [Thundermare](https://web.archive.org/web/20070217000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThundermare%5D) 3 [Might of Oaks](https://web.archive.org/web/20070217000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMight%5D+%5Bof%5D+%5BOaks%5D) 
-
-60 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-
-[Deal Another Hand](https://web.archive.org/web/20070217000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Trained+Armodon)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Giant+Growth)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Llanowar+Elves)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Elvish+Warrior)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Llanowar+Elves)
-
-a:12:{i:0;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Mountain";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"12";}i:1;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Forest";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"13";}i:2;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Zodiac Monkey";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:3;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Elvish Warrior";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";}i:4;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Llanowar Elves";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";}i:5;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Trained Armodon";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:6;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Elvish Berserker";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:7;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Shivan Dragon";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:8;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Pardic Dragon";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:9;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Thundermare";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";}i:10;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Giant Growth";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";}i:11;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Might of Oaks";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"3";}} 
+<section class="archive-deck" data-deck>
+<h2>Deck</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (28)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BZodiac%5D+%5BMonkey%5D">Zodiac Monkey</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElvish%5D+%5BWarrior%5D">Elvish Warrior</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLlanowar%5D+%5BElves%5D">Llanowar Elves</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTrained%5D+%5BArmodon%5D">Trained Armodon</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElvish%5D+%5BBerserker%5D">Elvish Berserker</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShivan%5D+%5BDragon%5D">Shivan Dragon</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPardic%5D+%5BDragon%5D">Pardic Dragon</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThundermare%5D">Thundermare</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (7)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGiant%5D+%5BGrowth%5D">Giant Growth</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMight%5D+%5Bof%5D+%5BOaks%5D">Might of Oaks</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (25)</h4>
+<ul>
+<li data-quantity="12"><span class="archive-deck-quantity">12</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D">Mountain</a></li>
+<li data-quantity="13"><span class="archive-deck-quantity">13</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D">Forest</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 In general, the more expensive the cards you use, the more land you'll want to play, so you'll be able to cast them reliably. The less expensive the cards you use, the fewer land you'll want to play, as extra lands will be unnecessary.
 

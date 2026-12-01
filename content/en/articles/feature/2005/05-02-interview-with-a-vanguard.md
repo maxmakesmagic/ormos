@@ -116,211 +116,105 @@ I could easily go for pages and pages about possible decks to make for each Avat
 **JHK:** “True. True. Well, thank you for your time my roguish companion. Let us leave on this final question: What strategy would you recommend for your fans?”  
 **RA:** “Well, I do have a little something I’ve been playing around with. I’m not one for explaining things too much, so I’ll make this quick. I figure most will see how it works. To put it simply, last through the early game with your disruption. Then simply blow up the landscape, lock down their mana, and then draw more cards and recover quicker. Hopefully you won’t have to recover if you have the Desolation Angel in play, but I find that most opponents can be crafty. It’s nothing too fancy ya’ know, but it makes me smile. Oh yeah… and enjoy the throwback combo with yours truly in the mix. Here’s the decklist.”
 
-#### ICEASSIN (Royal Assassin Vanguard Extended Deck)
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (18)
-
-2 [Desolation Angel](https://web.archive.org/web/20050502000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDesolation%5D+%5BAngel%5D) 2 [Eternal Dragon](https://web.archive.org/web/20050502000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEternal%5D+%5BDragon%5D) 4 [Exalted Angel](https://web.archive.org/web/20050502000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BExalted%5D+%5BAngel%5D) 4 [Royal Assassin](https://web.archive.org/web/20050502000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRoyal%5D+%5BAssassin%5D) 4 [Spectral Lynx](https://web.archive.org/web/20050502000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpectral%5D+%5BLynx%5D) 2 [Valor](https://web.archive.org/web/20050502000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BValor%5D) 
-
-##### Sorcery (12)
-
-4 [Cabal Therapy](https://web.archive.org/web/20050502000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCabal%5D+%5BTherapy%5D) 4 [Death Grasp](https://web.archive.org/web/20050502000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeath%5D+%5BGrasp%5D) 4 [Vindicate](https://web.archive.org/web/20050502000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVindicate%5D) 
-
-##### Artifact (8)
-
-2 [Charcoal Diamond](https://web.archive.org/web/20050502000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCharcoal%5D+%5BDiamond%5D) 4 [Icy Manipulator](https://web.archive.org/web/20050502000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIcy%5D+%5BManipulator%5D) 2 [Marble Diamond](https://web.archive.org/web/20050502000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMarble%5D+%5BDiamond%5D) 
-
-##### Land (22)
-
-4 [Caves of Koilos](https://web.archive.org/web/20050502000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCaves%5D+%5Bof%5D+%5BKoilos%5D) 9 [Plains](https://web.archive.org/web/20050502000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 9 [Swamp](https://web.archive.org/web/20050502000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 
-
-60 Cards 
-
-##### White (12)
-
-2 [Eternal Dragon](https://web.archive.org/web/20050502000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEternal%5D+%5BDragon%5D) 4 [Exalted Angel](https://web.archive.org/web/20050502000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BExalted%5D+%5BAngel%5D) 4 [Spectral Lynx](https://web.archive.org/web/20050502000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpectral%5D+%5BLynx%5D) 2 [Valor](https://web.archive.org/web/20050502000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BValor%5D) 
-
-##### Black (10)
-
-2 [Desolation Angel](https://web.archive.org/web/20050502000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDesolation%5D+%5BAngel%5D) 4 [Royal Assassin](https://web.archive.org/web/20050502000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRoyal%5D+%5BAssassin%5D) 4 [Cabal Therapy](https://web.archive.org/web/20050502000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCabal%5D+%5BTherapy%5D) 
-
-##### Multi colored (8)
-
-4 [Death Grasp](https://web.archive.org/web/20050502000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeath%5D+%5BGrasp%5D) 4 [Vindicate](https://web.archive.org/web/20050502000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVindicate%5D) 
-
-##### Colorless (30)
-
-4 [Caves of Koilos](https://web.archive.org/web/20050502000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCaves%5D+%5Bof%5D+%5BKoilos%5D) 9 [Plains](https://web.archive.org/web/20050502000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 9 [Swamp](https://web.archive.org/web/20050502000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 2 [Charcoal Diamond](https://web.archive.org/web/20050502000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCharcoal%5D+%5BDiamond%5D) 4 [Icy Manipulator](https://web.archive.org/web/20050502000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIcy%5D+%5BManipulator%5D) 2 [Marble Diamond](https://web.archive.org/web/20050502000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMarble%5D+%5BDiamond%5D) 
-
-60 Cards 
-
-##### 1 (4)
-
-4 [Cabal Therapy](https://web.archive.org/web/20050502000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCabal%5D+%5BTherapy%5D) 
-
-##### 2 (12)
-
-4 [Spectral Lynx](https://web.archive.org/web/20050502000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpectral%5D+%5BLynx%5D) 2 [Charcoal Diamond](https://web.archive.org/web/20050502000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCharcoal%5D+%5BDiamond%5D) 4 [Death Grasp](https://web.archive.org/web/20050502000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeath%5D+%5BGrasp%5D) 2 [Marble Diamond](https://web.archive.org/web/20050502000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMarble%5D+%5BDiamond%5D) 
-
-##### 3 (8)
-
-4 [Royal Assassin](https://web.archive.org/web/20050502000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRoyal%5D+%5BAssassin%5D) 4 [Vindicate](https://web.archive.org/web/20050502000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVindicate%5D) 
-
-##### 4 (6)
-
-4 [Icy Manipulator](https://web.archive.org/web/20050502000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIcy%5D+%5BManipulator%5D) 2 [Valor](https://web.archive.org/web/20050502000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BValor%5D) 
-
-##### 5 (2)
-
-2 [Desolation Angel](https://web.archive.org/web/20050502000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDesolation%5D+%5BAngel%5D) 
-
-##### 6 (4)
-
-4 [Exalted Angel](https://web.archive.org/web/20050502000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BExalted%5D+%5BAngel%5D) 
-
-##### 7 (2)
-
-2 [Eternal Dragon](https://web.archive.org/web/20050502000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEternal%5D+%5BDragon%5D) 
-
-38 Cards 
-
-##### Common (24)
-
-9 [Plains](https://web.archive.org/web/20050502000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 9 [Swamp](https://web.archive.org/web/20050502000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 2 [Desolation Angel](https://web.archive.org/web/20050502000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDesolation%5D+%5BAngel%5D) 2 [Charcoal Diamond](https://web.archive.org/web/20050502000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCharcoal%5D+%5BDiamond%5D) 2 [Marble Diamond](https://web.archive.org/web/20050502000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMarble%5D+%5BDiamond%5D) 
-
-##### Uncommon (10)
-
-4 [Cabal Therapy](https://web.archive.org/web/20050502000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCabal%5D+%5BTherapy%5D) 4 [Icy Manipulator](https://web.archive.org/web/20050502000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIcy%5D+%5BManipulator%5D) 2 [Valor](https://web.archive.org/web/20050502000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BValor%5D) 
-
-##### Rare (26)
-
-4 [Caves of Koilos](https://web.archive.org/web/20050502000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCaves%5D+%5Bof%5D+%5BKoilos%5D) 2 [Eternal Dragon](https://web.archive.org/web/20050502000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEternal%5D+%5BDragon%5D) 4 [Exalted Angel](https://web.archive.org/web/20050502000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BExalted%5D+%5BAngel%5D) 4 [Royal Assassin](https://web.archive.org/web/20050502000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRoyal%5D+%5BAssassin%5D) 4 [Spectral Lynx](https://web.archive.org/web/20050502000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpectral%5D+%5BLynx%5D) 4 [Death Grasp](https://web.archive.org/web/20050502000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeath%5D+%5BGrasp%5D) 4 [Vindicate](https://web.archive.org/web/20050502000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVindicate%5D) 
-
-60 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Caves+of+Koilos)
-
-[Deal Another Hand](https://web.archive.org/web/20050502000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Plains)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Charcoal+Diamond)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Caves+of+Koilos)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Spectral+Lynx)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Death+Grasp)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Vindicate)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Valor)
-
-a:15:{i:0;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Caves of Koilos";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";}i:1;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Plains";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"9";}i:2;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:5:"Swamp";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"9";}i:3;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Desolation Angel";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";}i:4;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Eternal Dragon";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";}i:5;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Exalted Angel";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:6;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Royal Assassin";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:7;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Spectral Lynx";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:8;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Cabal Therapy";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";}i:9;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Charcoal Diamond";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"2";}i:10;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Death Grasp";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";}i:11;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Icy Manipulator";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"4";}i:12;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Marble Diamond";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"2";}i:13;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:5:"Valor";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";}i:14;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Vindicate";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";}} 
+<section class="archive-deck" data-deck id="iceassin_royal_assassin_vanguard_extended_deck">
+<h2>ICEASSIN (Royal Assassin Vanguard Extended Deck)</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (18)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDesolation%5D+%5BAngel%5D">Desolation Angel</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEternal%5D+%5BDragon%5D">Eternal Dragon</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BExalted%5D+%5BAngel%5D">Exalted Angel</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRoyal%5D+%5BAssassin%5D">Royal Assassin</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpectral%5D+%5BLynx%5D">Spectral Lynx</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BValor%5D">Valor</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (12)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCabal%5D+%5BTherapy%5D">Cabal Therapy</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeath%5D+%5BGrasp%5D">Death Grasp</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVindicate%5D">Vindicate</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (8)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCharcoal%5D+%5BDiamond%5D">Charcoal Diamond</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIcy%5D+%5BManipulator%5D">Icy Manipulator</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMarble%5D+%5BDiamond%5D">Marble Diamond</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (22)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCaves%5D+%5Bof%5D+%5BKoilos%5D">Caves of Koilos</a></li>
+<li data-quantity="9"><span class="archive-deck-quantity">9</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D">Plains</a></li>
+<li data-quantity="9"><span class="archive-deck-quantity">9</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D">Swamp</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 **RA:** “Never let it be said I don’t think about my budget playing fans. Here’s a more affordable version of my creation.”
 
-#### ICEASSIN (Royal Assassin Vanguard Extended Deck) LITE Version
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (18)
-
-4 [Angel of Mercy](https://web.archive.org/web/20050502000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAngel%5D+%5Bof%5D+%5BMercy%5D) 2 [Desolation Angel](https://web.archive.org/web/20050502000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDesolation%5D+%5BAngel%5D) 4 [Royal Assassin](https://web.archive.org/web/20050502000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRoyal%5D+%5BAssassin%5D) 2 [Twisted Abomination](https://web.archive.org/web/20050502000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTwisted%5D+%5BAbomination%5D) 4 [Withered Wretch](https://web.archive.org/web/20050502000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWithered%5D+%5BWretch%5D) 2 [Valor](https://web.archive.org/web/20050502000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BValor%5D) 
-
-##### Sorcery (10)
-
-2 [Befoul](https://web.archive.org/web/20050502000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBefoul%5D) 4 [Cabal Therapy](https://web.archive.org/web/20050502000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCabal%5D+%5BTherapy%5D) 4 [Consume Spirit](https://web.archive.org/web/20050502000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BConsume%5D+%5BSpirit%5D) 
-
-##### Instant (2)
-
-2 [Disenchant](https://web.archive.org/web/20050502000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDisenchant%5D) 
-
-##### Artifact (8)
-
-2 [Charcoal Diamond](https://web.archive.org/web/20050502000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCharcoal%5D+%5BDiamond%5D) 4 [Icy Manipulator](https://web.archive.org/web/20050502000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIcy%5D+%5BManipulator%5D) 2 [Marble Diamond](https://web.archive.org/web/20050502000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMarble%5D+%5BDiamond%5D) 
-
-##### Land (22)
-
-4 [Tainted Field](https://web.archive.org/web/20050502000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTainted%5D+%5BField%5D) 8 [Plains](https://web.archive.org/web/20050502000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 10 [Swamp](https://web.archive.org/web/20050502000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 
-
-60 Cards 
-
-##### White (8)
-
-4 [Angel of Mercy](https://web.archive.org/web/20050502000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAngel%5D+%5Bof%5D+%5BMercy%5D) 2 [Disenchant](https://web.archive.org/web/20050502000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDisenchant%5D) 2 [Valor](https://web.archive.org/web/20050502000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BValor%5D) 
-
-##### Black (22)
-
-2 [Desolation Angel](https://web.archive.org/web/20050502000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDesolation%5D+%5BAngel%5D) 4 [Royal Assassin](https://web.archive.org/web/20050502000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRoyal%5D+%5BAssassin%5D) 2 [Twisted Abomination](https://web.archive.org/web/20050502000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTwisted%5D+%5BAbomination%5D) 4 [Withered Wretch](https://web.archive.org/web/20050502000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWithered%5D+%5BWretch%5D) 2 [Befoul](https://web.archive.org/web/20050502000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBefoul%5D) 4 [Cabal Therapy](https://web.archive.org/web/20050502000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCabal%5D+%5BTherapy%5D) 4 [Consume Spirit](https://web.archive.org/web/20050502000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BConsume%5D+%5BSpirit%5D) 
-
-##### Colorless (30)
-
-4 [Tainted Field](https://web.archive.org/web/20050502000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTainted%5D+%5BField%5D) 8 [Plains](https://web.archive.org/web/20050502000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 10 [Swamp](https://web.archive.org/web/20050502000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 2 [Charcoal Diamond](https://web.archive.org/web/20050502000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCharcoal%5D+%5BDiamond%5D) 4 [Icy Manipulator](https://web.archive.org/web/20050502000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIcy%5D+%5BManipulator%5D) 2 [Marble Diamond](https://web.archive.org/web/20050502000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMarble%5D+%5BDiamond%5D) 
-
-60 Cards 
-
-##### 1 (4)
-
-4 [Cabal Therapy](https://web.archive.org/web/20050502000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCabal%5D+%5BTherapy%5D) 
-
-##### 2 (14)
-
-4 [Withered Wretch](https://web.archive.org/web/20050502000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWithered%5D+%5BWretch%5D) 2 [Charcoal Diamond](https://web.archive.org/web/20050502000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCharcoal%5D+%5BDiamond%5D) 4 [Consume Spirit](https://web.archive.org/web/20050502000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BConsume%5D+%5BSpirit%5D) 2 [Disenchant](https://web.archive.org/web/20050502000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDisenchant%5D) 2 [Marble Diamond](https://web.archive.org/web/20050502000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMarble%5D+%5BDiamond%5D) 
-
-##### 3 (4)
-
-4 [Royal Assassin](https://web.archive.org/web/20050502000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRoyal%5D+%5BAssassin%5D) 
-
-##### 4 (8)
-
-2 [Befoul](https://web.archive.org/web/20050502000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBefoul%5D) 4 [Icy Manipulator](https://web.archive.org/web/20050502000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIcy%5D+%5BManipulator%5D) 2 [Valor](https://web.archive.org/web/20050502000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BValor%5D) 
-
-##### 5 (6)
-
-4 [Angel of Mercy](https://web.archive.org/web/20050502000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAngel%5D+%5Bof%5D+%5BMercy%5D) 2 [Desolation Angel](https://web.archive.org/web/20050502000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDesolation%5D+%5BAngel%5D) 
-
-##### 6 (2)
-
-2 [Twisted Abomination](https://web.archive.org/web/20050502000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTwisted%5D+%5BAbomination%5D) 
-
-38 Cards 
-
-##### Common (34)
-
-8 [Plains](https://web.archive.org/web/20050502000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 10 [Swamp](https://web.archive.org/web/20050502000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 4 [Angel of Mercy](https://web.archive.org/web/20050502000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAngel%5D+%5Bof%5D+%5BMercy%5D) 2 [Desolation Angel](https://web.archive.org/web/20050502000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDesolation%5D+%5BAngel%5D) 2 [Twisted Abomination](https://web.archive.org/web/20050502000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTwisted%5D+%5BAbomination%5D) 2 [Befoul](https://web.archive.org/web/20050502000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBefoul%5D) 2 [Charcoal Diamond](https://web.archive.org/web/20050502000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCharcoal%5D+%5BDiamond%5D) 2 [Disenchant](https://web.archive.org/web/20050502000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDisenchant%5D) 2 [Marble Diamond](https://web.archive.org/web/20050502000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMarble%5D+%5BDiamond%5D) 
-
-##### Uncommon (22)
-
-4 [Tainted Field](https://web.archive.org/web/20050502000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTainted%5D+%5BField%5D) 4 [Withered Wretch](https://web.archive.org/web/20050502000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWithered%5D+%5BWretch%5D) 4 [Cabal Therapy](https://web.archive.org/web/20050502000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCabal%5D+%5BTherapy%5D) 4 [Consume Spirit](https://web.archive.org/web/20050502000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BConsume%5D+%5BSpirit%5D) 4 [Icy Manipulator](https://web.archive.org/web/20050502000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIcy%5D+%5BManipulator%5D) 2 [Valor](https://web.archive.org/web/20050502000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BValor%5D) 
-
-##### Rare (4)
-
-4 [Royal Assassin](https://web.archive.org/web/20050502000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRoyal%5D+%5BAssassin%5D) 
-
-60 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Tainted+Field)
-
-[Deal Another Hand](https://web.archive.org/web/20050502000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Royal+Assassin)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Twisted+Abomination)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Plains)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Icy+Manipulator)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Valor)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Icy+Manipulator)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Angel+of+Mercy)
-
-a:16:{i:0;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Tainted Field";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";}i:1;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Plains";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"8";}i:2;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:5:"Swamp";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"10";}i:3;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Angel of Mercy";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:4;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Desolation Angel";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";}i:5;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Royal Assassin";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:6;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Twisted Abomination";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";}i:7;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Withered Wretch";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:8;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Befoul";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"2";}i:9;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Cabal Therapy";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";}i:10;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Charcoal Diamond";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"2";}i:11;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Consume Spirit";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";}i:12;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Disenchant";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"2";}i:13;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Icy Manipulator";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"4";}i:14;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Marble Diamond";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"2";}i:15;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:5:"Valor";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";}} 
+<section class="archive-deck" data-deck id="iceassin_royal_assassin_vanguard_extended_deck_lite_version">
+<h2>ICEASSIN (Royal Assassin Vanguard Extended Deck) LITE Version</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (18)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAngel%5D+%5Bof%5D+%5BMercy%5D">Angel of Mercy</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDesolation%5D+%5BAngel%5D">Desolation Angel</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRoyal%5D+%5BAssassin%5D">Royal Assassin</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTwisted%5D+%5BAbomination%5D">Twisted Abomination</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWithered%5D+%5BWretch%5D">Withered Wretch</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BValor%5D">Valor</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (10)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBefoul%5D">Befoul</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCabal%5D+%5BTherapy%5D">Cabal Therapy</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BConsume%5D+%5BSpirit%5D">Consume Spirit</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (2)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDisenchant%5D">Disenchant</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (8)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCharcoal%5D+%5BDiamond%5D">Charcoal Diamond</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIcy%5D+%5BManipulator%5D">Icy Manipulator</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMarble%5D+%5BDiamond%5D">Marble Diamond</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (22)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTainted%5D+%5BField%5D">Tainted Field</a></li>
+<li data-quantity="8"><span class="archive-deck-quantity">8</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D">Plains</a></li>
+<li data-quantity="10"><span class="archive-deck-quantity">10</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D">Swamp</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 **RA:** “I know… sad, but I am not very expensive online and you need me and the Desolation Angels for the deck (though you could try [Hokori, Dust Drinker](https://web.archive.org/web/20050502000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hokori%2C+Dust+Drinker))."
 

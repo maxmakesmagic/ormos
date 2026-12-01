@@ -68,77 +68,29 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
-#### The Original
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Sorcery (40)
-
-20 [Channel](https://web.archive.org/web/20101117000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChannel%5D) 20 [Fireball](https://web.archive.org/web/20101117000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFireball%5D) 
-
-##### Artifact (20)
-
-20 [Black Lotus](https://web.archive.org/web/20101117000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlack%5D+%5BLotus%5D) 
-
-60 Cards 
-
-##### Red (20)
-
-20 [Fireball](https://web.archive.org/web/20101117000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFireball%5D) 
-
-##### Green (20)
-
-20 [Channel](https://web.archive.org/web/20101117000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChannel%5D) 
-
-##### Colorless (20)
-
-20 [Black Lotus](https://web.archive.org/web/20101117000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlack%5D+%5BLotus%5D) 
-
-60 Cards 
-
-##### 1 (20)
-
-20 [Fireball](https://web.archive.org/web/20101117000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFireball%5D) 
-
-##### 2 (20)
-
-20 [Channel](https://web.archive.org/web/20101117000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChannel%5D) 
-
-40 Cards 
-
-##### Common (20)
-
-20 [Black Lotus](https://web.archive.org/web/20101117000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlack%5D+%5BLotus%5D) 
-
-##### Uncommon (20)
-
-20 [Fireball](https://web.archive.org/web/20101117000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFireball%5D) 
-
-##### Mythic (20)
-
-20 [Channel](https://web.archive.org/web/20101117000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChannel%5D) 
-
-60 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Black+Lotus)
-
-[Deal Another Hand](https://web.archive.org/web/20101117000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Channel)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Channel)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Black+Lotus)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Black+Lotus)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Channel)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Black+Lotus)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Channel)
-
-a:3:{i:0;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:2:"20";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Black Lotus";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:2:"20";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:7:"Channel";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:2:"20";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Fireball";s:22:"field\_card\_image\_front";a:0:{}}}} 
+<section class="archive-deck" data-deck id="the_original">
+<h2>The Original</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Sorcery (40)</h4>
+<ul>
+<li data-quantity="20"><span class="archive-deck-quantity">20</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChannel%5D">Channel</a></li>
+<li data-quantity="20"><span class="archive-deck-quantity">20</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFireball%5D">Fireball</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (20)</h4>
+<ul>
+<li data-quantity="20"><span class="archive-deck-quantity">20</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlack%5D+%5BLotus%5D">Black Lotus</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
   
 

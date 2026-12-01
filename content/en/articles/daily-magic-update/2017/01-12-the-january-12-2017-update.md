@@ -121,106 +121,57 @@ It's not often I'll include my own tweets here, but this request garnered more a
 
 Yesterday, [Todd Stevens wrote about](http://www.starcitygames.com/article/34354_Aether-Revolt-Standard-Decks.html) a deck that [Michael Majors had written about](http://www.starcitygames.com/article/34328_Breaking-It-On-Week-Zero.html) (Major's piece requires a Premium subscription) that has gotten me all excited about a different kind of white-blue deck. It's a heavy artifact deck that aims to search up [Inspiring Statuary](https://web.archive.org/web/20170112000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Inspiring+Statuary) with [Trophy Mage](https://web.archive.org/web/20170112000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Trophy+Mage) to enable some improvised [Ulamog, the Ceaseless Hunger](https://web.archive.org/web/20170112000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ulamog%2C+the+Ceaseless+Hunger)s. The deck is very heavily *Aether Revolt* influenced, featuring 20 copies of seven different *Aether Revolt* cards. Part of me would like to go a little harder on [Inspiring Statuary](https://web.archive.org/web/20170112000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Inspiring+Statuary) with some other Eldrazi or possibly Gearhulk-size threats, but the shell of something really cool is definitely there. I'm inspired, at least.
 
-#### White-Blue Ramp
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (11)
-
-3 [Trophy Mage](https://web.archive.org/web/20170112000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTrophy%5D+%5BMage%5D) 4 [Thraben Inspector](https://web.archive.org/web/20170112000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThraben%5D+%5BInspector%5D) 3 [Ulamog, the Ceaseless Hunger](https://web.archive.org/web/20170112000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUlamog,%5D+%5Bthe%5D+%5BCeaseless%5D+%5BHunger%5D) 1 [Pilgrim's Eye](https://web.archive.org/web/20170112000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPilgrim%5D+%5BEye%5D) 
-
-##### Sorcery (5)
-
-3 [Sram's Expertise](https://web.archive.org/web/20170112000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSram%5D+%5BExpertise%5D) 2 [Declaration in Stone](https://web.archive.org/web/20170112000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeclaration%5D+%5Bin%5D+%5BStone%5D) 
-
-##### Instant (9)
-
-4 [Metallic Rebuke](https://web.archive.org/web/20170112000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMetallic%5D+%5BRebuke%5D) 1 [Confirm Suspicions](https://web.archive.org/web/20170112000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BConfirm%5D+%5BSuspicions%5D) 4 [Anticipate](https://web.archive.org/web/20170112000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAnticipate%5D) 
-
-##### Artifact (10)
-
-2 [Inspiring Statuary](https://web.archive.org/web/20170112000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInspiring%5D+%5BStatuary%5D) 2 [Implement of Improvement](https://web.archive.org/web/20170112000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BImplement%5D+%5Bof%5D+%5BImprovement%5D) 2 [Pacification Array](https://web.archive.org/web/20170112000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPacification%5D+%5BArray%5D) 4 [Prophetic Prism](https://web.archive.org/web/20170112000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BProphetic%5D+%5BPrism%5D) 
-
-##### Land (25)
-
-4 [Spire of Industry](https://web.archive.org/web/20170112000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpire%5D+%5Bof%5D+%5BIndustry%5D) 1 [Inventors' Fair](https://web.archive.org/web/20170112000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInventors%27%5D+%5BFair%5D) 4 [Prairie Stream](https://web.archive.org/web/20170112000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPrairie%5D+%5BStream%5D) 2 [Sanctum of Ugin](https://web.archive.org/web/20170112000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSanctum%5D+%5Bof%5D+%5BUgin%5D) 8 [Plains](https://web.archive.org/web/20170112000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 6 [Island](https://web.archive.org/web/20170112000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 
-
-60 Cards 
-
-##### White (9)
-
-3 [Sram's Expertise](https://web.archive.org/web/20170112000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSram%5D+%5BExpertise%5D) 2 [Declaration in Stone](https://web.archive.org/web/20170112000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeclaration%5D+%5Bin%5D+%5BStone%5D) 4 [Thraben Inspector](https://web.archive.org/web/20170112000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThraben%5D+%5BInspector%5D) 
-
-##### Blue (12)
-
-3 [Trophy Mage](https://web.archive.org/web/20170112000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTrophy%5D+%5BMage%5D) 4 [Metallic Rebuke](https://web.archive.org/web/20170112000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMetallic%5D+%5BRebuke%5D) 1 [Confirm Suspicions](https://web.archive.org/web/20170112000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BConfirm%5D+%5BSuspicions%5D) 4 [Anticipate](https://web.archive.org/web/20170112000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAnticipate%5D) 
-
-##### Colorless (39)
-
-2 [Inspiring Statuary](https://web.archive.org/web/20170112000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInspiring%5D+%5BStatuary%5D) 2 [Implement of Improvement](https://web.archive.org/web/20170112000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BImplement%5D+%5Bof%5D+%5BImprovement%5D) 4 [Spire of Industry](https://web.archive.org/web/20170112000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpire%5D+%5Bof%5D+%5BIndustry%5D) 2 [Pacification Array](https://web.archive.org/web/20170112000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPacification%5D+%5BArray%5D) 1 [Inventors' Fair](https://web.archive.org/web/20170112000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInventors%27%5D+%5BFair%5D) 4 [Prairie Stream](https://web.archive.org/web/20170112000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPrairie%5D+%5BStream%5D) 2 [Sanctum of Ugin](https://web.archive.org/web/20170112000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSanctum%5D+%5Bof%5D+%5BUgin%5D) 3 [Ulamog, the Ceaseless Hunger](https://web.archive.org/web/20170112000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUlamog,%5D+%5Bthe%5D+%5BCeaseless%5D+%5BHunger%5D) 4 [Prophetic Prism](https://web.archive.org/web/20170112000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BProphetic%5D+%5BPrism%5D) 1 [Pilgrim's Eye](https://web.archive.org/web/20170112000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPilgrim%5D+%5BEye%5D) 8 [Plains](https://web.archive.org/web/20170112000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 6 [Island](https://web.archive.org/web/20170112000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 
-
-60 Cards 
-
-##### 1 (8)
-
-2 [Implement of Improvement](https://web.archive.org/web/20170112000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BImplement%5D+%5Bof%5D+%5BImprovement%5D) 2 [Pacification Array](https://web.archive.org/web/20170112000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPacification%5D+%5BArray%5D) 4 [Thraben Inspector](https://web.archive.org/web/20170112000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThraben%5D+%5BInspector%5D) 
-
-##### 2 (10)
-
-2 [Declaration in Stone](https://web.archive.org/web/20170112000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeclaration%5D+%5Bin%5D+%5BStone%5D) 4 [Anticipate](https://web.archive.org/web/20170112000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAnticipate%5D) 4 [Prophetic Prism](https://web.archive.org/web/20170112000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BProphetic%5D+%5BPrism%5D) 
-
-##### 3 (10)
-
-2 [Inspiring Statuary](https://web.archive.org/web/20170112000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInspiring%5D+%5BStatuary%5D) 3 [Trophy Mage](https://web.archive.org/web/20170112000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTrophy%5D+%5BMage%5D) 4 [Metallic Rebuke](https://web.archive.org/web/20170112000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMetallic%5D+%5BRebuke%5D) 1 [Pilgrim's Eye](https://web.archive.org/web/20170112000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPilgrim%5D+%5BEye%5D) 
-
-##### 4 (3)
-
-3 [Sram's Expertise](https://web.archive.org/web/20170112000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSram%5D+%5BExpertise%5D) 
-
-##### 5 (1)
-
-1 [Confirm Suspicions](https://web.archive.org/web/20170112000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BConfirm%5D+%5BSuspicions%5D) 
-
-##### 10 (3)
-
-3 [Ulamog, the Ceaseless Hunger](https://web.archive.org/web/20170112000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUlamog,%5D+%5Bthe%5D+%5BCeaseless%5D+%5BHunger%5D) 
-
-35 Cards 
-
-##### Common (33)
-
-2 [Implement of Improvement](https://web.archive.org/web/20170112000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BImplement%5D+%5Bof%5D+%5BImprovement%5D) 4 [Metallic Rebuke](https://web.archive.org/web/20170112000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMetallic%5D+%5BRebuke%5D) 4 [Thraben Inspector](https://web.archive.org/web/20170112000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThraben%5D+%5BInspector%5D) 4 [Anticipate](https://web.archive.org/web/20170112000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAnticipate%5D) 4 [Prophetic Prism](https://web.archive.org/web/20170112000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BProphetic%5D+%5BPrism%5D) 1 [Pilgrim's Eye](https://web.archive.org/web/20170112000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPilgrim%5D+%5BEye%5D) 8 [Plains](https://web.archive.org/web/20170112000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 6 [Island](https://web.archive.org/web/20170112000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 
-
-##### Uncommon (5)
-
-3 [Trophy Mage](https://web.archive.org/web/20170112000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTrophy%5D+%5BMage%5D) 2 [Pacification Array](https://web.archive.org/web/20170112000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPacification%5D+%5BArray%5D) 
-
-##### Rare (19)
-
-2 [Inspiring Statuary](https://web.archive.org/web/20170112000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInspiring%5D+%5BStatuary%5D) 4 [Spire of Industry](https://web.archive.org/web/20170112000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpire%5D+%5Bof%5D+%5BIndustry%5D) 3 [Sram's Expertise](https://web.archive.org/web/20170112000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSram%5D+%5BExpertise%5D) 1 [Inventors' Fair](https://web.archive.org/web/20170112000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInventors%27%5D+%5BFair%5D) 2 [Declaration in Stone](https://web.archive.org/web/20170112000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeclaration%5D+%5Bin%5D+%5BStone%5D) 1 [Confirm Suspicions](https://web.archive.org/web/20170112000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BConfirm%5D+%5BSuspicions%5D) 4 [Prairie Stream](https://web.archive.org/web/20170112000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPrairie%5D+%5BStream%5D) 2 [Sanctum of Ugin](https://web.archive.org/web/20170112000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSanctum%5D+%5Bof%5D+%5BUgin%5D) 
-
-##### Mythic (3)
-
-3 [Ulamog, the Ceaseless Hunger](https://web.archive.org/web/20170112000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUlamog,%5D+%5Bthe%5D+%5BCeaseless%5D+%5BHunger%5D) 
-
-60 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Inspiring+Statuary)
-
-[Deal Another Hand](https://web.archive.org/web/20170112000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Anticipate)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Spire+of+Industry)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Pacification+Array)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Thraben+Inspector)
-
-a:19:{i:0;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Inspiring Statuary";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"2";}i:1;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:24:"Implement of Improvement";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"2";}i:2;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Spire of Industry";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";}i:3;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Trophy Mage";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";}i:4;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Sram's Expertise";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"3";}i:5;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Metallic Rebuke";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";}i:6;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Pacification Array";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"2";}i:7;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Inventors' Fair";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";}i:8;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Declaration in Stone";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"2";}i:9;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Thraben Inspector";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:10;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Confirm Suspicions";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";}i:11;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Prairie Stream";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";}i:12;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Sanctum of Ugin";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"2";}i:13;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:28:"Ulamog, the Ceaseless Hunger";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";}i:14;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Anticipate";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";}i:15;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Prophetic Prism";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"4";}i:16;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Pilgrim's Eye";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:17;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Plains";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"8";}i:18;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Island";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"6";}}
+<section class="archive-deck" data-deck id="white-blue_ramp">
+<h2>White-Blue Ramp</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (11)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTrophy%5D+%5BMage%5D">Trophy Mage</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThraben%5D+%5BInspector%5D">Thraben Inspector</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUlamog,%5D+%5Bthe%5D+%5BCeaseless%5D+%5BHunger%5D">Ulamog, the Ceaseless Hunger</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPilgrim%5D+%5BEye%5D">Pilgrim's Eye</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (5)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSram%5D+%5BExpertise%5D">Sram's Expertise</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeclaration%5D+%5Bin%5D+%5BStone%5D">Declaration in Stone</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (9)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMetallic%5D+%5BRebuke%5D">Metallic Rebuke</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BConfirm%5D+%5BSuspicions%5D">Confirm Suspicions</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAnticipate%5D">Anticipate</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (10)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInspiring%5D+%5BStatuary%5D">Inspiring Statuary</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BImplement%5D+%5Bof%5D+%5BImprovement%5D">Implement of Improvement</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPacification%5D+%5BArray%5D">Pacification Array</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BProphetic%5D+%5BPrism%5D">Prophetic Prism</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (25)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpire%5D+%5Bof%5D+%5BIndustry%5D">Spire of Industry</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInventors%27%5D+%5BFair%5D">Inventors' Fair</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPrairie%5D+%5BStream%5D">Prairie Stream</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSanctum%5D+%5Bof%5D+%5BUgin%5D">Sanctum of Ugin</a></li>
+<li data-quantity="8"><span class="archive-deck-quantity">8</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D">Plains</a></li>
+<li data-quantity="6"><span class="archive-deck-quantity">6</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D">Island</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>

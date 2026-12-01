@@ -109,204 +109,120 @@ Herzog used two of his creatures and the Longbow to kill the Replica, then playe
 
 **Nicolai Herzog 2 - Eivind Nitter 0**
 
-#### Nicolai Herzog
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (14)
-
-1 [Loxodon Punisher](https://web.archive.org/web/20040116000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLoxodon%5D+%5BPunisher%5D) 1 [Taj-Nar Swordsmith](https://web.archive.org/web/20040116000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTaj-Nar%5D+%5BSwordsmith%5D) 1 [Broodstar](https://web.archive.org/web/20040116000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBroodstar%5D) 2 [Neurok Spy](https://web.archive.org/web/20040116000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNeurok%5D+%5BSpy%5D) 2 [Spikeshot Goblin](https://web.archive.org/web/20040116000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpikeshot%5D+%5BGoblin%5D) 1 [Cobalt Golem](https://web.archive.org/web/20040116000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCobalt%5D+%5BGolem%5D) 1 [Hematite Golem](https://web.archive.org/web/20040116000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHematite%5D+%5BGolem%5D) 1 [Iron Myr](https://web.archive.org/web/20040116000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIron%5D+%5BMyr%5D) 1 [Leaden Myr](https://web.archive.org/web/20040116000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLeaden%5D+%5BMyr%5D) 1 [Silver Myr](https://web.archive.org/web/20040116000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSilver%5D+%5BMyr%5D) 1 [Wizard Replica](https://web.archive.org/web/20040116000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWizard%5D+%5BReplica%5D) 1 [Yotian Soldier](https://web.archive.org/web/20040116000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BYotian%5D+%5BSoldier%5D) 
-
-##### Sorcery (1)
-
-1 [Thoughtcast](https://web.archive.org/web/20040116000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThoughtcast%5D) 
-
-##### Instant (3)
-
-2 [Blinding Beam](https://web.archive.org/web/20040116000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlinding%5D+%5BBeam%5D) 1 [Thirst for Knowledge](https://web.archive.org/web/20040116000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThirst%5D+%5Bfor%5D+%5BKnowledge%5D) 
-
-##### Artifact (7)
-
-1 [Aether Spellbomb](https://web.archive.org/web/20040116000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAether%5D+%5BSpellbomb%5D) 2 [Banshee's Blade](https://web.archive.org/web/20040116000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBanshee%5D+%5BBlade%5D) 1 [Crystal Shard](https://web.archive.org/web/20040116000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrystal%5D+%5BShard%5D) 1 [Pyrite Spellbomb](https://web.archive.org/web/20040116000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPyrite%5D+%5BSpellbomb%5D) 1 [Tooth of Chiss-Goria](https://web.archive.org/web/20040116000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTooth%5D+%5Bof%5D+%5BChiss-Goria%5D) 1 [Viridian Longbow](https://web.archive.org/web/20040116000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BViridian%5D+%5BLongbow%5D) 
-
-##### Land (16)
-
-6 [Island](https://web.archive.org/web/20040116000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 5 [Mountain](https://web.archive.org/web/20040116000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 4 [Plains](https://web.archive.org/web/20040116000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 1 [Ancient Den](https://web.archive.org/web/20040116000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAncient%5D+%5BDen%5D) 
-
-41 Cards 
-
-##### White (4)
-
-1 [Loxodon Punisher](https://web.archive.org/web/20040116000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLoxodon%5D+%5BPunisher%5D) 1 [Taj-Nar Swordsmith](https://web.archive.org/web/20040116000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTaj-Nar%5D+%5BSwordsmith%5D) 2 [Blinding Beam](https://web.archive.org/web/20040116000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlinding%5D+%5BBeam%5D) 
-
-##### Blue (5)
-
-1 [Broodstar](https://web.archive.org/web/20040116000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBroodstar%5D) 2 [Neurok Spy](https://web.archive.org/web/20040116000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNeurok%5D+%5BSpy%5D) 1 [Thirst for Knowledge](https://web.archive.org/web/20040116000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThirst%5D+%5Bfor%5D+%5BKnowledge%5D) 1 [Thoughtcast](https://web.archive.org/web/20040116000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThoughtcast%5D) 
-
-##### Red (2)
-
-2 [Spikeshot Goblin](https://web.archive.org/web/20040116000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpikeshot%5D+%5BGoblin%5D) 
-
-##### Colorless (30)
-
-6 [Island](https://web.archive.org/web/20040116000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 5 [Mountain](https://web.archive.org/web/20040116000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 4 [Plains](https://web.archive.org/web/20040116000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 1 [Ancient Den](https://web.archive.org/web/20040116000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAncient%5D+%5BDen%5D) 1 [Cobalt Golem](https://web.archive.org/web/20040116000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCobalt%5D+%5BGolem%5D) 1 [Hematite Golem](https://web.archive.org/web/20040116000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHematite%5D+%5BGolem%5D) 1 [Iron Myr](https://web.archive.org/web/20040116000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIron%5D+%5BMyr%5D) 1 [Leaden Myr](https://web.archive.org/web/20040116000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLeaden%5D+%5BMyr%5D) 1 [Silver Myr](https://web.archive.org/web/20040116000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSilver%5D+%5BMyr%5D) 1 [Wizard Replica](https://web.archive.org/web/20040116000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWizard%5D+%5BReplica%5D) 1 [Yotian Soldier](https://web.archive.org/web/20040116000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BYotian%5D+%5BSoldier%5D) 1 [Aether Spellbomb](https://web.archive.org/web/20040116000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAether%5D+%5BSpellbomb%5D) 2 [Banshee's Blade](https://web.archive.org/web/20040116000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBanshee%5D+%5BBlade%5D) 1 [Crystal Shard](https://web.archive.org/web/20040116000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrystal%5D+%5BShard%5D) 1 [Pyrite Spellbomb](https://web.archive.org/web/20040116000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPyrite%5D+%5BSpellbomb%5D) 1 [Tooth of Chiss-Goria](https://web.archive.org/web/20040116000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTooth%5D+%5Bof%5D+%5BChiss-Goria%5D) 1 [Viridian Longbow](https://web.archive.org/web/20040116000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BViridian%5D+%5BLongbow%5D) 
-
-41 Cards 
-
-##### 1 (3)
-
-1 [Aether Spellbomb](https://web.archive.org/web/20040116000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAether%5D+%5BSpellbomb%5D) 1 [Pyrite Spellbomb](https://web.archive.org/web/20040116000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPyrite%5D+%5BSpellbomb%5D) 1 [Viridian Longbow](https://web.archive.org/web/20040116000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BViridian%5D+%5BLongbow%5D) 
-
-##### 2 (5)
-
-1 [Iron Myr](https://web.archive.org/web/20040116000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIron%5D+%5BMyr%5D) 1 [Leaden Myr](https://web.archive.org/web/20040116000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLeaden%5D+%5BMyr%5D) 1 [Silver Myr](https://web.archive.org/web/20040116000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSilver%5D+%5BMyr%5D) 2 [Banshee's Blade](https://web.archive.org/web/20040116000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBanshee%5D+%5BBlade%5D) 
-
-##### 3 (11)
-
-2 [Neurok Spy](https://web.archive.org/web/20040116000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNeurok%5D+%5BSpy%5D) 2 [Spikeshot Goblin](https://web.archive.org/web/20040116000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpikeshot%5D+%5BGoblin%5D) 1 [Wizard Replica](https://web.archive.org/web/20040116000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWizard%5D+%5BReplica%5D) 1 [Yotian Soldier](https://web.archive.org/web/20040116000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BYotian%5D+%5BSoldier%5D) 2 [Blinding Beam](https://web.archive.org/web/20040116000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlinding%5D+%5BBeam%5D) 1 [Thirst for Knowledge](https://web.archive.org/web/20040116000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThirst%5D+%5Bfor%5D+%5BKnowledge%5D) 1 [Crystal Shard](https://web.archive.org/web/20040116000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrystal%5D+%5BShard%5D) 1 [Tooth of Chiss-Goria](https://web.archive.org/web/20040116000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTooth%5D+%5Bof%5D+%5BChiss-Goria%5D) 
-
-##### 4 (4)
-
-1 [Loxodon Punisher](https://web.archive.org/web/20040116000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLoxodon%5D+%5BPunisher%5D) 1 [Taj-Nar Swordsmith](https://web.archive.org/web/20040116000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTaj-Nar%5D+%5BSwordsmith%5D) 1 [Cobalt Golem](https://web.archive.org/web/20040116000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCobalt%5D+%5BGolem%5D) 1 [Hematite Golem](https://web.archive.org/web/20040116000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHematite%5D+%5BGolem%5D) 
-
-##### 5 (1)
-
-1 [Thoughtcast](https://web.archive.org/web/20040116000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThoughtcast%5D) 
-
-##### 10 (1)
-
-1 [Broodstar](https://web.archive.org/web/20040116000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBroodstar%5D) 
-
-25 Cards 
-
-##### Common (33)
-
-6 [Island](https://web.archive.org/web/20040116000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 5 [Mountain](https://web.archive.org/web/20040116000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 4 [Plains](https://web.archive.org/web/20040116000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 1 [Ancient Den](https://web.archive.org/web/20040116000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAncient%5D+%5BDen%5D) 2 [Neurok Spy](https://web.archive.org/web/20040116000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNeurok%5D+%5BSpy%5D) 1 [Cobalt Golem](https://web.archive.org/web/20040116000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCobalt%5D+%5BGolem%5D) 1 [Hematite Golem](https://web.archive.org/web/20040116000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHematite%5D+%5BGolem%5D) 1 [Iron Myr](https://web.archive.org/web/20040116000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIron%5D+%5BMyr%5D) 1 [Leaden Myr](https://web.archive.org/web/20040116000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLeaden%5D+%5BMyr%5D) 1 [Silver Myr](https://web.archive.org/web/20040116000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSilver%5D+%5BMyr%5D) 1 [Wizard Replica](https://web.archive.org/web/20040116000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWizard%5D+%5BReplica%5D) 1 [Yotian Soldier](https://web.archive.org/web/20040116000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BYotian%5D+%5BSoldier%5D) 2 [Blinding Beam](https://web.archive.org/web/20040116000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlinding%5D+%5BBeam%5D) 1 [Thoughtcast](https://web.archive.org/web/20040116000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThoughtcast%5D) 1 [Aether Spellbomb](https://web.archive.org/web/20040116000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAether%5D+%5BSpellbomb%5D) 1 [Crystal Shard](https://web.archive.org/web/20040116000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrystal%5D+%5BShard%5D) 1 [Pyrite Spellbomb](https://web.archive.org/web/20040116000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPyrite%5D+%5BSpellbomb%5D) 1 [Tooth of Chiss-Goria](https://web.archive.org/web/20040116000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTooth%5D+%5Bof%5D+%5BChiss-Goria%5D) 1 [Viridian Longbow](https://web.archive.org/web/20040116000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BViridian%5D+%5BLongbow%5D) 
-
-##### Uncommon (6)
-
-1 [Taj-Nar Swordsmith](https://web.archive.org/web/20040116000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTaj-Nar%5D+%5BSwordsmith%5D) 2 [Spikeshot Goblin](https://web.archive.org/web/20040116000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpikeshot%5D+%5BGoblin%5D) 1 [Thirst for Knowledge](https://web.archive.org/web/20040116000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThirst%5D+%5Bfor%5D+%5BKnowledge%5D) 2 [Banshee's Blade](https://web.archive.org/web/20040116000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBanshee%5D+%5BBlade%5D) 
-
-##### Rare (2)
-
-1 [Loxodon Punisher](https://web.archive.org/web/20040116000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLoxodon%5D+%5BPunisher%5D) 1 [Broodstar](https://web.archive.org/web/20040116000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBroodstar%5D) 
-
-41 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-
-[Deal Another Hand](https://web.archive.org/web/20040116000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Silver+Myr)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Neurok+Spy)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Plains)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Blinding+Beam)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Banshee%27s+Blade)
-
-a:25:{i:0;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Island";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"6";}i:1;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Mountain";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"5";}i:2;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Plains";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";}i:3;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Ancient Den";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";}i:4;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Loxodon Punisher";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:5;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Taj-Nar Swordsmith";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:6;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Broodstar";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:7;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Neurok Spy";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";}i:8;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Spikeshot Goblin";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";}i:9;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Cobalt Golem";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:10;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Hematite Golem";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:11;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Iron Myr";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:12;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Leaden Myr";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:13;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Silver Myr";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:14;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Wizard Replica";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:15;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Yotian Soldier";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:16;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Blinding Beam";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"2";}i:17;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Thirst for Knowledge";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";}i:18;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Thoughtcast";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";}i:19;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Aether Spellbomb";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"1";}i:20;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Banshee's Blade";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"2";}i:21;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Crystal Shard";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"1";}i:22;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Pyrite Spellbomb";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"1";}i:23;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Tooth of Chiss-Goria";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"1";}i:24;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Viridian Longbow";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"1";}} 
-
-  
-
-#### Eivind Nitter
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (12)
-
-1 [Disciple of the Vault](https://web.archive.org/web/20040116000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDisciple%5D+%5Bof%5D+%5Bthe%5D+%5BVault%5D) 1 [Nim Lasher](https://web.archive.org/web/20040116000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNim%5D+%5BLasher%5D) 2 [Nim Shrieker](https://web.archive.org/web/20040116000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNim%5D+%5BShrieker%5D) 1 [Vermiculos](https://web.archive.org/web/20040116000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVermiculos%5D) 1 [Goblin Striker](https://web.archive.org/web/20040116000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BStriker%5D) 1 [Copper Myr](https://web.archive.org/web/20040116000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCopper%5D+%5BMyr%5D) 3 [Frogmite](https://web.archive.org/web/20040116000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFrogmite%5D) 1 [Goblin Replica](https://web.archive.org/web/20040116000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BReplica%5D) 1 [Iron Myr](https://web.archive.org/web/20040116000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIron%5D+%5BMyr%5D) 
-
-##### Instant (5)
-
-1 [Betrayal of Flesh](https://web.archive.org/web/20040116000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBetrayal%5D+%5Bof%5D+%5BFlesh%5D) 1 [Irradiate](https://web.archive.org/web/20040116000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIrradiate%5D) 1 [Terror](https://web.archive.org/web/20040116000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTerror%5D) 1 [Electrostatic Bolt](https://web.archive.org/web/20040116000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElectrostatic%5D+%5BBolt%5D) 1 [Shatter](https://web.archive.org/web/20040116000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShatter%5D) 
-
-##### Artifact (7)
-
-2 [Bonesplitter](https://web.archive.org/web/20040116000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBonesplitter%5D) 2 [Leonin Scimitar](https://web.archive.org/web/20040116000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLeonin%5D+%5BScimitar%5D) 1 [Mindstorm Crown](https://web.archive.org/web/20040116000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMindstorm%5D+%5BCrown%5D) 1 [Pyrite Spellbomb](https://web.archive.org/web/20040116000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPyrite%5D+%5BSpellbomb%5D) 1 [Talisman of Unity](https://web.archive.org/web/20040116000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTalisman%5D+%5Bof%5D+%5BUnity%5D) 
-
-##### Land (16)
-
-6 [Mountain](https://web.archive.org/web/20040116000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 7 [Swamp](https://web.archive.org/web/20040116000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 1 [Great Furnace](https://web.archive.org/web/20040116000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGreat%5D+%5BFurnace%5D) 1 [Tree of Tales](https://web.archive.org/web/20040116000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTree%5D+%5Bof%5D+%5BTales%5D) 1 [Vault of Whispers](https://web.archive.org/web/20040116000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVault%5D+%5Bof%5D+%5BWhispers%5D) 
-
-40 Cards 
-
-##### Black (8)
-
-1 [Disciple of the Vault](https://web.archive.org/web/20040116000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDisciple%5D+%5Bof%5D+%5Bthe%5D+%5BVault%5D) 1 [Nim Lasher](https://web.archive.org/web/20040116000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNim%5D+%5BLasher%5D) 2 [Nim Shrieker](https://web.archive.org/web/20040116000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNim%5D+%5BShrieker%5D) 1 [Vermiculos](https://web.archive.org/web/20040116000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVermiculos%5D) 1 [Betrayal of Flesh](https://web.archive.org/web/20040116000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBetrayal%5D+%5Bof%5D+%5BFlesh%5D) 1 [Irradiate](https://web.archive.org/web/20040116000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIrradiate%5D) 1 [Terror](https://web.archive.org/web/20040116000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTerror%5D) 
-
-##### Red (3)
-
-1 [Goblin Striker](https://web.archive.org/web/20040116000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BStriker%5D) 1 [Electrostatic Bolt](https://web.archive.org/web/20040116000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElectrostatic%5D+%5BBolt%5D) 1 [Shatter](https://web.archive.org/web/20040116000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShatter%5D) 
-
-##### Colorless (29)
-
-6 [Mountain](https://web.archive.org/web/20040116000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 7 [Swamp](https://web.archive.org/web/20040116000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 1 [Great Furnace](https://web.archive.org/web/20040116000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGreat%5D+%5BFurnace%5D) 1 [Tree of Tales](https://web.archive.org/web/20040116000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTree%5D+%5Bof%5D+%5BTales%5D) 1 [Vault of Whispers](https://web.archive.org/web/20040116000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVault%5D+%5Bof%5D+%5BWhispers%5D) 1 [Copper Myr](https://web.archive.org/web/20040116000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCopper%5D+%5BMyr%5D) 3 [Frogmite](https://web.archive.org/web/20040116000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFrogmite%5D) 1 [Goblin Replica](https://web.archive.org/web/20040116000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BReplica%5D) 1 [Iron Myr](https://web.archive.org/web/20040116000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIron%5D+%5BMyr%5D) 2 [Bonesplitter](https://web.archive.org/web/20040116000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBonesplitter%5D) 2 [Leonin Scimitar](https://web.archive.org/web/20040116000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLeonin%5D+%5BScimitar%5D) 1 [Mindstorm Crown](https://web.archive.org/web/20040116000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMindstorm%5D+%5BCrown%5D) 1 [Pyrite Spellbomb](https://web.archive.org/web/20040116000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPyrite%5D+%5BSpellbomb%5D) 1 [Talisman of Unity](https://web.archive.org/web/20040116000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTalisman%5D+%5Bof%5D+%5BUnity%5D) 
-
-40 Cards 
-
-##### 1 (7)
-
-1 [Disciple of the Vault](https://web.archive.org/web/20040116000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDisciple%5D+%5Bof%5D+%5Bthe%5D+%5BVault%5D) 1 [Electrostatic Bolt](https://web.archive.org/web/20040116000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElectrostatic%5D+%5BBolt%5D) 2 [Bonesplitter](https://web.archive.org/web/20040116000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBonesplitter%5D) 2 [Leonin Scimitar](https://web.archive.org/web/20040116000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLeonin%5D+%5BScimitar%5D) 1 [Pyrite Spellbomb](https://web.archive.org/web/20040116000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPyrite%5D+%5BSpellbomb%5D) 
-
-##### 2 (6)
-
-1 [Goblin Striker](https://web.archive.org/web/20040116000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BStriker%5D) 1 [Copper Myr](https://web.archive.org/web/20040116000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCopper%5D+%5BMyr%5D) 1 [Iron Myr](https://web.archive.org/web/20040116000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIron%5D+%5BMyr%5D) 1 [Terror](https://web.archive.org/web/20040116000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTerror%5D) 1 [Shatter](https://web.archive.org/web/20040116000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShatter%5D) 1 [Talisman of Unity](https://web.archive.org/web/20040116000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTalisman%5D+%5Bof%5D+%5BUnity%5D) 
-
-##### 3 (3)
-
-1 [Nim Lasher](https://web.archive.org/web/20040116000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNim%5D+%5BLasher%5D) 1 [Goblin Replica](https://web.archive.org/web/20040116000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BReplica%5D) 1 [Mindstorm Crown](https://web.archive.org/web/20040116000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMindstorm%5D+%5BCrown%5D) 
-
-##### 4 (6)
-
-2 [Nim Shrieker](https://web.archive.org/web/20040116000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNim%5D+%5BShrieker%5D) 3 [Frogmite](https://web.archive.org/web/20040116000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFrogmite%5D) 1 [Irradiate](https://web.archive.org/web/20040116000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIrradiate%5D) 
-
-##### 5 (1)
-
-1 [Vermiculos](https://web.archive.org/web/20040116000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVermiculos%5D) 
-
-##### 6 (1)
-
-1 [Betrayal of Flesh](https://web.archive.org/web/20040116000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBetrayal%5D+%5Bof%5D+%5BFlesh%5D) 
-
-24 Cards 
-
-##### Common (34)
-
-6 [Mountain](https://web.archive.org/web/20040116000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 7 [Swamp](https://web.archive.org/web/20040116000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 1 [Great Furnace](https://web.archive.org/web/20040116000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGreat%5D+%5BFurnace%5D) 1 [Tree of Tales](https://web.archive.org/web/20040116000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTree%5D+%5Bof%5D+%5BTales%5D) 1 [Vault of Whispers](https://web.archive.org/web/20040116000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVault%5D+%5Bof%5D+%5BWhispers%5D) 1 [Disciple of the Vault](https://web.archive.org/web/20040116000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDisciple%5D+%5Bof%5D+%5Bthe%5D+%5BVault%5D) 1 [Nim Lasher](https://web.archive.org/web/20040116000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNim%5D+%5BLasher%5D) 2 [Nim Shrieker](https://web.archive.org/web/20040116000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNim%5D+%5BShrieker%5D) 1 [Goblin Striker](https://web.archive.org/web/20040116000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BStriker%5D) 1 [Copper Myr](https://web.archive.org/web/20040116000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCopper%5D+%5BMyr%5D) 3 [Frogmite](https://web.archive.org/web/20040116000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFrogmite%5D) 1 [Goblin Replica](https://web.archive.org/web/20040116000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BReplica%5D) 1 [Iron Myr](https://web.archive.org/web/20040116000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIron%5D+%5BMyr%5D) 1 [Irradiate](https://web.archive.org/web/20040116000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIrradiate%5D) 1 [Terror](https://web.archive.org/web/20040116000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTerror%5D) 1 [Electrostatic Bolt](https://web.archive.org/web/20040116000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElectrostatic%5D+%5BBolt%5D) 1 [Shatter](https://web.archive.org/web/20040116000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShatter%5D) 2 [Bonesplitter](https://web.archive.org/web/20040116000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBonesplitter%5D) 1 [Pyrite Spellbomb](https://web.archive.org/web/20040116000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPyrite%5D+%5BSpellbomb%5D) 
-
-##### Uncommon (5)
-
-1 [Betrayal of Flesh](https://web.archive.org/web/20040116000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBetrayal%5D+%5Bof%5D+%5BFlesh%5D) 2 [Leonin Scimitar](https://web.archive.org/web/20040116000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLeonin%5D+%5BScimitar%5D) 1 [Mindstorm Crown](https://web.archive.org/web/20040116000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMindstorm%5D+%5BCrown%5D) 1 [Talisman of Unity](https://web.archive.org/web/20040116000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTalisman%5D+%5Bof%5D+%5BUnity%5D) 
-
-##### Rare (1)
-
-1 [Vermiculos](https://web.archive.org/web/20040116000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVermiculos%5D) 
-
-40 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-
-[Deal Another Hand](https://web.archive.org/web/20040116000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Goblin+Replica)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Electrostatic+Bolt)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Bonesplitter)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-
-a:24:{i:0;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Mountain";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"6";}i:1;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:5:"Swamp";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"7";}i:2;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Great Furnace";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";}i:3;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Tree of Tales";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";}i:4;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Vault of Whispers";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";}i:5;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:21:"Disciple of the Vault";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:6;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Nim Lasher";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:7;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Nim Shrieker";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";}i:8;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Vermiculos";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:9;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Goblin Striker";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:10;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Copper Myr";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:11;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Frogmite";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";}i:12;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Goblin Replica";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:13;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Iron Myr";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:14;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Betrayal of Flesh";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";}i:15;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Irradiate";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";}i:16;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Terror";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";}i:17;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Electrostatic Bolt";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";}i:18;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:7:"Shatter";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";}i:19;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Bonesplitter";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"2";}i:20;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Leonin Scimitar";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"2";}i:21;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Mindstorm Crown";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"1";}i:22;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Pyrite Spellbomb";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"1";}i:23;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Talisman of Unity";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"1";}}
+<section class="archive-deck" data-deck id="nicolai_herzog">
+<h2>Nicolai Herzog</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (41)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (14)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLoxodon%5D+%5BPunisher%5D">Loxodon Punisher</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTaj-Nar%5D+%5BSwordsmith%5D">Taj-Nar Swordsmith</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBroodstar%5D">Broodstar</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNeurok%5D+%5BSpy%5D">Neurok Spy</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpikeshot%5D+%5BGoblin%5D">Spikeshot Goblin</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCobalt%5D+%5BGolem%5D">Cobalt Golem</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHematite%5D+%5BGolem%5D">Hematite Golem</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIron%5D+%5BMyr%5D">Iron Myr</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLeaden%5D+%5BMyr%5D">Leaden Myr</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSilver%5D+%5BMyr%5D">Silver Myr</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWizard%5D+%5BReplica%5D">Wizard Replica</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BYotian%5D+%5BSoldier%5D">Yotian Soldier</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (1)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThoughtcast%5D">Thoughtcast</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (3)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlinding%5D+%5BBeam%5D">Blinding Beam</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThirst%5D+%5Bfor%5D+%5BKnowledge%5D">Thirst for Knowledge</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (7)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAether%5D+%5BSpellbomb%5D">Aether Spellbomb</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBanshee%5D+%5BBlade%5D">Banshee's Blade</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrystal%5D+%5BShard%5D">Crystal Shard</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPyrite%5D+%5BSpellbomb%5D">Pyrite Spellbomb</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTooth%5D+%5Bof%5D+%5BChiss-Goria%5D">Tooth of Chiss-Goria</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BViridian%5D+%5BLongbow%5D">Viridian Longbow</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (16)</h4>
+<ul>
+<li data-quantity="6"><span class="archive-deck-quantity">6</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D">Island</a></li>
+<li data-quantity="5"><span class="archive-deck-quantity">5</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D">Mountain</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D">Plains</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAncient%5D+%5BDen%5D">Ancient Den</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
+
+
+
+<section class="archive-deck" data-deck id="eivind_nitter">
+<h2>Eivind Nitter</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (40)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (12)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDisciple%5D+%5Bof%5D+%5Bthe%5D+%5BVault%5D">Disciple of the Vault</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNim%5D+%5BLasher%5D">Nim Lasher</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNim%5D+%5BShrieker%5D">Nim Shrieker</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVermiculos%5D">Vermiculos</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BStriker%5D">Goblin Striker</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCopper%5D+%5BMyr%5D">Copper Myr</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFrogmite%5D">Frogmite</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BReplica%5D">Goblin Replica</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIron%5D+%5BMyr%5D">Iron Myr</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (5)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBetrayal%5D+%5Bof%5D+%5BFlesh%5D">Betrayal of Flesh</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIrradiate%5D">Irradiate</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTerror%5D">Terror</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElectrostatic%5D+%5BBolt%5D">Electrostatic Bolt</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShatter%5D">Shatter</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (7)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBonesplitter%5D">Bonesplitter</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLeonin%5D+%5BScimitar%5D">Leonin Scimitar</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMindstorm%5D+%5BCrown%5D">Mindstorm Crown</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPyrite%5D+%5BSpellbomb%5D">Pyrite Spellbomb</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTalisman%5D+%5Bof%5D+%5BUnity%5D">Talisman of Unity</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (16)</h4>
+<ul>
+<li data-quantity="6"><span class="archive-deck-quantity">6</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D">Mountain</a></li>
+<li data-quantity="7"><span class="archive-deck-quantity">7</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D">Swamp</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGreat%5D+%5BFurnace%5D">Great Furnace</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTree%5D+%5Bof%5D+%5BTales%5D">Tree of Tales</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVault%5D+%5Bof%5D+%5BWhispers%5D">Vault of Whispers</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>

@@ -70,120 +70,64 @@ As the pack wound down he collected a number of unexciting green and black creat
 
 The final pack started out strong with [Incremental Growth](https://web.archive.org/web/20150111000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Incremental+Growth), and led right in to [Sultai Scavenger](https://web.archive.org/web/20150111000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sultai+Scavenger) and [Tuskguard Captain](https://web.archive.org/web/20150111000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tuskguard+Captain). Yamamoto passed on a [Smoke Teller](https://web.archive.org/web/20150111000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Smoke+Teller) for [Rakshasa's Secret](https://web.archive.org/web/20150111000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rakshasa%27s+Secret), then snagged an [Abzan Charm](https://web.archive.org/web/20150111000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Abzan+Charm) to go with the [Blossoming Sands](https://web.archive.org/web/20150111000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blossoming+Sands) he'd gotten in pack 2. The strong removal spell was just what his deck was lacking. He also collected a pair of [Bitter Revelation](https://web.archive.org/web/20150111000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bitter+Revelation)s and wound up playing both. I asked him if he was concerned to be playing so many delve spells in his deck. He shook his head. “Sultai Scavengers are fine to cast even at full cost. [Hooting Mandrills](https://web.archive.org/web/20150111000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hooting+Mandrills) too. So it's really just the [Shambling Attendants](https://web.archive.org/web/20150111000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shambling+Attendants) and the [Necropolis Fiend](https://web.archive.org/web/20150111000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Necropolis+Fiend) that will need lots of cards in the graveyard.” Overall he wound up a couple playables short and was forced to maindeck a [Despise](https://web.archive.org/web/20150111000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Despise). This draft was an exercise in making the best of a bad situation. Yamamoto wound up with a functional deck with a solid plan. He was confident he could manage a 2-1 record and stay on-pace for a Top 8 finish.
 
-#### Draft 1 – (20) Kentaro Yamamoto
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (13)
-
-2 [Disowned Ancestor](https://web.archive.org/web/20150111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDisowned%5D+%5BAncestor%5D) 1 [Heir of the Wilds](https://web.archive.org/web/20150111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHeir%5D+%5Bof%5D+%5Bthe%5D+%5BWilds%5D) 1 [Kin-Tree Warden](https://web.archive.org/web/20150111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKin-Tree%5D+%5BWarden%5D) 1 [Alpine Grizzly](https://web.archive.org/web/20150111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAlpine%5D+%5BGrizzly%5D) 1 [Sidisi's Pet](https://web.archive.org/web/20150111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSidisi%5D+%5BPet%5D) 1 [Tuskguard Captain](https://web.archive.org/web/20150111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTuskguard%5D+%5BCaptain%5D) 1 [Woolly Loxodon](https://web.archive.org/web/20150111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWoolly%5D+%5BLoxodon%5D) 1 [Longshot Squad](https://web.archive.org/web/20150111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLongshot%5D+%5BSquad%5D) 2 [Sultai Scavenger](https://web.archive.org/web/20150111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSultai%5D+%5BScavenger%5D) 1 [Necropolis Fiend](https://web.archive.org/web/20150111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNecropolis%5D+%5BFiend%5D) 1 [Shambling Attendants](https://web.archive.org/web/20150111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShambling%5D+%5BAttendants%5D) 
-
-##### Sorcery (6)
-
-1 [Despise](https://web.archive.org/web/20150111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDespise%5D) 1 [Rakshasa's Secret](https://web.archive.org/web/20150111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRakshasa%5D+%5BSecret%5D) 1 [Scout the Borders](https://web.archive.org/web/20150111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScout%5D+%5Bthe%5D+%5BBorders%5D) 2 [Bitter Revelation](https://web.archive.org/web/20150111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBitter%5D+%5BRevelation%5D) 1 [Incremental Growth](https://web.archive.org/web/20150111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIncremental%5D+%5BGrowth%5D) 
-
-##### Instant (1)
-
-1 [Abzan Charm](https://web.archive.org/web/20150111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAbzan%5D+%5BCharm%5D) 
-
-##### Land (18)
-
-1 [Blossoming Sands](https://web.archive.org/web/20150111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlossoming%5D+%5BSands%5D) 2 [Plains](https://web.archive.org/web/20150111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 1 [Jungle Hollow](https://web.archive.org/web/20150111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJungle%5D+%5BHollow%5D) 6 [Forest](https://web.archive.org/web/20150111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 8 [Swamp](https://web.archive.org/web/20150111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 
-
-##### Other (2)
-
-1 Pinewalker 1 Hooting Mandrils 
-
-40 Cards 
-
-##### Black (11)
-
-2 [Disowned Ancestor](https://web.archive.org/web/20150111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDisowned%5D+%5BAncestor%5D) 1 [Sidisi's Pet](https://web.archive.org/web/20150111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSidisi%5D+%5BPet%5D) 2 [Sultai Scavenger](https://web.archive.org/web/20150111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSultai%5D+%5BScavenger%5D) 1 [Necropolis Fiend](https://web.archive.org/web/20150111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNecropolis%5D+%5BFiend%5D) 1 [Shambling Attendants](https://web.archive.org/web/20150111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShambling%5D+%5BAttendants%5D) 1 [Despise](https://web.archive.org/web/20150111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDespise%5D) 1 [Rakshasa's Secret](https://web.archive.org/web/20150111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRakshasa%5D+%5BSecret%5D) 2 [Bitter Revelation](https://web.archive.org/web/20150111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBitter%5D+%5BRevelation%5D) 
-
-##### Green (8)
-
-1 [Heir of the Wilds](https://web.archive.org/web/20150111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHeir%5D+%5Bof%5D+%5Bthe%5D+%5BWilds%5D) 1 [Kin-Tree Warden](https://web.archive.org/web/20150111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKin-Tree%5D+%5BWarden%5D) 1 [Alpine Grizzly](https://web.archive.org/web/20150111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAlpine%5D+%5BGrizzly%5D) 1 [Tuskguard Captain](https://web.archive.org/web/20150111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTuskguard%5D+%5BCaptain%5D) 1 [Woolly Loxodon](https://web.archive.org/web/20150111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWoolly%5D+%5BLoxodon%5D) 1 [Longshot Squad](https://web.archive.org/web/20150111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLongshot%5D+%5BSquad%5D) 1 [Scout the Borders](https://web.archive.org/web/20150111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScout%5D+%5Bthe%5D+%5BBorders%5D) 1 [Incremental Growth](https://web.archive.org/web/20150111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIncremental%5D+%5BGrowth%5D) 
-
-##### Multi colored (1)
-
-1 [Abzan Charm](https://web.archive.org/web/20150111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAbzan%5D+%5BCharm%5D) 
-
-##### Colorless (20)
-
-1 [Blossoming Sands](https://web.archive.org/web/20150111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlossoming%5D+%5BSands%5D) 2 [Plains](https://web.archive.org/web/20150111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 1 [Jungle Hollow](https://web.archive.org/web/20150111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJungle%5D+%5BHollow%5D) 6 [Forest](https://web.archive.org/web/20150111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 8 [Swamp](https://web.archive.org/web/20150111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 1 Pinewalker 1 Hooting Mandrils 
-
-40 Cards 
-
-##### 1 (4)
-
-2 [Disowned Ancestor](https://web.archive.org/web/20150111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDisowned%5D+%5BAncestor%5D) 1 [Kin-Tree Warden](https://web.archive.org/web/20150111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKin-Tree%5D+%5BWarden%5D) 1 [Despise](https://web.archive.org/web/20150111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDespise%5D) 
-
-##### 2 (1)
-
-1 [Heir of the Wilds](https://web.archive.org/web/20150111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHeir%5D+%5Bof%5D+%5Bthe%5D+%5BWilds%5D) 
-
-##### 3 (5)
-
-1 [Alpine Grizzly](https://web.archive.org/web/20150111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAlpine%5D+%5BGrizzly%5D) 1 [Tuskguard Captain](https://web.archive.org/web/20150111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTuskguard%5D+%5BCaptain%5D) 1 [Rakshasa's Secret](https://web.archive.org/web/20150111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRakshasa%5D+%5BSecret%5D) 1 [Abzan Charm](https://web.archive.org/web/20150111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAbzan%5D+%5BCharm%5D) 1 [Scout the Borders](https://web.archive.org/web/20150111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScout%5D+%5Bthe%5D+%5BBorders%5D) 
-
-##### 4 (4)
-
-1 [Sidisi's Pet](https://web.archive.org/web/20150111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSidisi%5D+%5BPet%5D) 1 [Longshot Squad](https://web.archive.org/web/20150111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLongshot%5D+%5BSquad%5D) 2 [Bitter Revelation](https://web.archive.org/web/20150111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBitter%5D+%5BRevelation%5D) 
-
-##### 5 (1)
-
-1 [Incremental Growth](https://web.archive.org/web/20150111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIncremental%5D+%5BGrowth%5D) 
-
-##### 6 (2)
-
-2 [Sultai Scavenger](https://web.archive.org/web/20150111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSultai%5D+%5BScavenger%5D) 
-
-##### 7 (1)
-
-1 [Woolly Loxodon](https://web.archive.org/web/20150111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWoolly%5D+%5BLoxodon%5D) 
-
-##### 8 (1)
-
-1 [Shambling Attendants](https://web.archive.org/web/20150111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShambling%5D+%5BAttendants%5D) 
-
-##### 9 (1)
-
-1 [Necropolis Fiend](https://web.archive.org/web/20150111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNecropolis%5D+%5BFiend%5D) 
-
-20 Cards 
-
-##### Common (34)
-
-1 [Blossoming Sands](https://web.archive.org/web/20150111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlossoming%5D+%5BSands%5D) 2 [Plains](https://web.archive.org/web/20150111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 1 [Jungle Hollow](https://web.archive.org/web/20150111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJungle%5D+%5BHollow%5D) 6 [Forest](https://web.archive.org/web/20150111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 8 [Swamp](https://web.archive.org/web/20150111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 2 [Disowned Ancestor](https://web.archive.org/web/20150111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDisowned%5D+%5BAncestor%5D) 1 [Kin-Tree Warden](https://web.archive.org/web/20150111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKin-Tree%5D+%5BWarden%5D) 1 [Alpine Grizzly](https://web.archive.org/web/20150111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAlpine%5D+%5BGrizzly%5D) 1 Pinewalker 1 [Sidisi's Pet](https://web.archive.org/web/20150111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSidisi%5D+%5BPet%5D) 1 [Woolly Loxodon](https://web.archive.org/web/20150111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWoolly%5D+%5BLoxodon%5D) 1 [Longshot Squad](https://web.archive.org/web/20150111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLongshot%5D+%5BSquad%5D) 2 [Sultai Scavenger](https://web.archive.org/web/20150111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSultai%5D+%5BScavenger%5D) 1 Hooting Mandrils 1 [Shambling Attendants](https://web.archive.org/web/20150111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShambling%5D+%5BAttendants%5D) 1 [Rakshasa's Secret](https://web.archive.org/web/20150111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRakshasa%5D+%5BSecret%5D) 1 [Scout the Borders](https://web.archive.org/web/20150111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScout%5D+%5Bthe%5D+%5BBorders%5D) 2 [Bitter Revelation](https://web.archive.org/web/20150111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBitter%5D+%5BRevelation%5D) 
-
-##### Uncommon (5)
-
-1 [Heir of the Wilds](https://web.archive.org/web/20150111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHeir%5D+%5Bof%5D+%5Bthe%5D+%5BWilds%5D) 1 [Tuskguard Captain](https://web.archive.org/web/20150111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTuskguard%5D+%5BCaptain%5D) 1 [Despise](https://web.archive.org/web/20150111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDespise%5D) 1 [Abzan Charm](https://web.archive.org/web/20150111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAbzan%5D+%5BCharm%5D) 1 [Incremental Growth](https://web.archive.org/web/20150111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIncremental%5D+%5BGrowth%5D) 
-
-##### Rare (1)
-
-1 [Necropolis Fiend](https://web.archive.org/web/20150111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNecropolis%5D+%5BFiend%5D) 
-
-40 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Blossoming+Sands)
-
-[Deal Another Hand](https://web.archive.org/web/20150111000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Sidisi%27s+Pet)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Alpine+Grizzly)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Jungle+Hollow)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-
-a:24:{i:0;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Blossoming Sands";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Plains";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Jungle Hollow";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"6";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Forest";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"8";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:5:"Swamp";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Disowned Ancestor";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Heir of the Wilds";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Kin-Tree Warden";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Alpine Grizzly";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:5:"Other";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";N;s:22:"field\_card\_image\_front";N;}}i:10;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Sidisi's Pet";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Tuskguard Captain";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Woolly Loxodon";s:22:"field\_card\_image\_front";a:0:{}}}i:13;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Longshot Squad";s:22:"field\_card\_image\_front";a:0:{}}}i:14;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Sultai Scavenger";s:22:"field\_card\_image\_front";a:0:{}}}i:15;O:8:"stdClass":3:{s:4:"type";s:5:"Other";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";N;s:22:"field\_card\_image\_front";N;}}i:16;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Necropolis Fiend";s:22:"field\_card\_image\_front";a:0:{}}}i:17;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Shambling Attendants";s:22:"field\_card\_image\_front";a:0:{}}}i:18;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:7:"Despise";s:22:"field\_card\_image\_front";a:0:{}}}i:19;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Rakshasa's Secret";s:22:"field\_card\_image\_front";a:0:{}}}i:20;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Abzan Charm";s:22:"field\_card\_image\_front";a:0:{}}}i:21;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Scout the Borders";s:22:"field\_card\_image\_front";a:0:{}}}i:22;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Bitter Revelation";s:22:"field\_card\_image\_front";a:0:{}}}i:23;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Incremental Growth";s:22:"field\_card\_image\_front";a:0:{}}}} 
+<section class="archive-deck" data-deck id="draft____kentaro_yamamoto">
+<h2>Draft 1 – (20) Kentaro Yamamoto</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (40)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (13)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDisowned%5D+%5BAncestor%5D">Disowned Ancestor</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHeir%5D+%5Bof%5D+%5Bthe%5D+%5BWilds%5D">Heir of the Wilds</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKin-Tree%5D+%5BWarden%5D">Kin-Tree Warden</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAlpine%5D+%5BGrizzly%5D">Alpine Grizzly</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSidisi%5D+%5BPet%5D">Sidisi's Pet</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTuskguard%5D+%5BCaptain%5D">Tuskguard Captain</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWoolly%5D+%5BLoxodon%5D">Woolly Loxodon</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLongshot%5D+%5BSquad%5D">Longshot Squad</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSultai%5D+%5BScavenger%5D">Sultai Scavenger</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNecropolis%5D+%5BFiend%5D">Necropolis Fiend</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShambling%5D+%5BAttendants%5D">Shambling Attendants</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (6)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDespise%5D">Despise</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRakshasa%5D+%5BSecret%5D">Rakshasa's Secret</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScout%5D+%5Bthe%5D+%5BBorders%5D">Scout the Borders</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBitter%5D+%5BRevelation%5D">Bitter Revelation</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIncremental%5D+%5BGrowth%5D">Incremental Growth</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (1)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAbzan%5D+%5BCharm%5D">Abzan Charm</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (18)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlossoming%5D+%5BSands%5D">Blossoming Sands</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D">Plains</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJungle%5D+%5BHollow%5D">Jungle Hollow</a></li>
+<li data-quantity="6"><span class="archive-deck-quantity">6</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D">Forest</a></li>
+<li data-quantity="8"><span class="archive-deck-quantity">8</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D">Swamp</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Other (2)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Pinewalker">Pinewalker</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Hooting+Mandrils">Hooting Mandrils</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 *   [Complete coverage of Grand Prix Shizuoka](https://web.archive.org/web/20150111000000/https://magic.wizards.com/node/326306)

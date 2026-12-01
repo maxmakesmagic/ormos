@@ -115,251 +115,135 @@ One last thing that I certainly don't want to forget is the mating ritual of the
 
 ### And Some Decks
 
-#### What, No Giraffe?
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (17)
-
-1 [Darksteel Colossus](https://web.archive.org/web/20041111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDarksteel%5D+%5BColossus%5D) 1 [Draco](https://web.archive.org/web/20041111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDraco%5D) 2 [Krosan Cloudscraper](https://web.archive.org/web/20041111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKrosan%5D+%5BCloudscraper%5D) 2 [Lithatog](https://web.archive.org/web/20041111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLithatog%5D) 2 [Penumbra Wurm](https://web.archive.org/web/20041111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPenumbra%5D+%5BWurm%5D) 4 [Sakura-Tribe Elder](https://web.archive.org/web/20041111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSakura-Tribe%5D+%5BElder%5D) 1 [Serra Avatar](https://web.archive.org/web/20041111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSerra%5D+%5BAvatar%5D) 4 [Symbiotic Wurm](https://web.archive.org/web/20041111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSymbiotic%5D+%5BWurm%5D) 
-
-##### Sorcery (5)
-
-4 [Erratic Explosion](https://web.archive.org/web/20041111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BErratic%5D+%5BExplosion%5D) 1 [Sylvan Tutor](https://web.archive.org/web/20041111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSylvan%5D+%5BTutor%5D) 
-
-##### Instant (6)
-
-2 [Reclaim](https://web.archive.org/web/20041111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReclaim%5D) 4 [Worldly Tutor](https://web.archive.org/web/20041111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWorldly%5D+%5BTutor%5D) 
-
-##### Artifact (4)
-
-4 [Sensei's Divining Top](https://web.archive.org/web/20041111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSensei%5D+%5BDivining%5D+%5BTop%5D) 
-
-##### Land (24)
-
-5 [Mountain](https://web.archive.org/web/20041111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 6 [Forest](https://web.archive.org/web/20041111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 2 [Archaeological Dig](https://web.archive.org/web/20041111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArchaeological%5D+%5BDig%5D) 2 [Crystal Vein](https://web.archive.org/web/20041111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrystal%5D+%5BVein%5D) 4 [Karplusan Forest](https://web.archive.org/web/20041111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKarplusan%5D+%5BForest%5D) 1 [Undiscovered Paradise](https://web.archive.org/web/20041111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUndiscovered%5D+%5BParadise%5D) 4 [Wooded Foothills](https://web.archive.org/web/20041111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWooded%5D+%5BFoothills%5D) 
-
-##### Other (4)
-
-4 Yet Another Aether Vortex 
-
-60 Cards 
-
-##### White (1)
-
-1 [Serra Avatar](https://web.archive.org/web/20041111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSerra%5D+%5BAvatar%5D) 
-
-##### Red (4)
-
-4 [Erratic Explosion](https://web.archive.org/web/20041111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BErratic%5D+%5BExplosion%5D) 
-
-##### Green (19)
-
-2 [Krosan Cloudscraper](https://web.archive.org/web/20041111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKrosan%5D+%5BCloudscraper%5D) 2 [Penumbra Wurm](https://web.archive.org/web/20041111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPenumbra%5D+%5BWurm%5D) 4 [Sakura-Tribe Elder](https://web.archive.org/web/20041111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSakura-Tribe%5D+%5BElder%5D) 4 [Symbiotic Wurm](https://web.archive.org/web/20041111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSymbiotic%5D+%5BWurm%5D) 2 [Reclaim](https://web.archive.org/web/20041111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReclaim%5D) 1 [Sylvan Tutor](https://web.archive.org/web/20041111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSylvan%5D+%5BTutor%5D) 4 [Worldly Tutor](https://web.archive.org/web/20041111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWorldly%5D+%5BTutor%5D) 
-
-##### Multi colored (2)
-
-2 [Lithatog](https://web.archive.org/web/20041111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLithatog%5D) 
-
-##### Colorless (34)
-
-5 [Mountain](https://web.archive.org/web/20041111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 6 [Forest](https://web.archive.org/web/20041111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 2 [Archaeological Dig](https://web.archive.org/web/20041111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArchaeological%5D+%5BDig%5D) 2 [Crystal Vein](https://web.archive.org/web/20041111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrystal%5D+%5BVein%5D) 4 [Karplusan Forest](https://web.archive.org/web/20041111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKarplusan%5D+%5BForest%5D) 1 [Undiscovered Paradise](https://web.archive.org/web/20041111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUndiscovered%5D+%5BParadise%5D) 4 [Wooded Foothills](https://web.archive.org/web/20041111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWooded%5D+%5BFoothills%5D) 1 [Darksteel Colossus](https://web.archive.org/web/20041111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDarksteel%5D+%5BColossus%5D) 1 [Draco](https://web.archive.org/web/20041111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDraco%5D) 4 [Sensei's Divining Top](https://web.archive.org/web/20041111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSensei%5D+%5BDivining%5D+%5BTop%5D) 4 Yet Another Aether Vortex 
-
-60 Cards 
-
-##### 1 (11)
-
-2 [Reclaim](https://web.archive.org/web/20041111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReclaim%5D) 4 [Sensei's Divining Top](https://web.archive.org/web/20041111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSensei%5D+%5BDivining%5D+%5BTop%5D) 1 [Sylvan Tutor](https://web.archive.org/web/20041111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSylvan%5D+%5BTutor%5D) 4 [Worldly Tutor](https://web.archive.org/web/20041111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWorldly%5D+%5BTutor%5D) 
-
-##### 2 (4)
-
-4 [Sakura-Tribe Elder](https://web.archive.org/web/20041111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSakura-Tribe%5D+%5BElder%5D) 
-
-##### 3 (6)
-
-2 [Lithatog](https://web.archive.org/web/20041111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLithatog%5D) 4 [Erratic Explosion](https://web.archive.org/web/20041111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BErratic%5D+%5BExplosion%5D) 
-
-##### 7 (3)
-
-2 [Penumbra Wurm](https://web.archive.org/web/20041111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPenumbra%5D+%5BWurm%5D) 1 [Serra Avatar](https://web.archive.org/web/20041111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSerra%5D+%5BAvatar%5D) 
-
-##### 8 (4)
-
-4 [Symbiotic Wurm](https://web.archive.org/web/20041111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSymbiotic%5D+%5BWurm%5D) 
-
-##### 10 (2)
-
-2 [Krosan Cloudscraper](https://web.archive.org/web/20041111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKrosan%5D+%5BCloudscraper%5D) 
-
-##### 11 (1)
-
-1 [Darksteel Colossus](https://web.archive.org/web/20041111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDarksteel%5D+%5BColossus%5D) 
-
-##### 16 (1)
-
-1 [Draco](https://web.archive.org/web/20041111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDraco%5D) 
-
-32 Cards 
-
-##### Common (27)
-
-5 [Mountain](https://web.archive.org/web/20041111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 6 [Forest](https://web.archive.org/web/20041111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 2 [Krosan Cloudscraper](https://web.archive.org/web/20041111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKrosan%5D+%5BCloudscraper%5D) 4 [Sakura-Tribe Elder](https://web.archive.org/web/20041111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSakura-Tribe%5D+%5BElder%5D) 4 [Erratic Explosion](https://web.archive.org/web/20041111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BErratic%5D+%5BExplosion%5D) 2 [Reclaim](https://web.archive.org/web/20041111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReclaim%5D) 4 Yet Another Aether Vortex 
-
-##### Uncommon (13)
-
-2 [Archaeological Dig](https://web.archive.org/web/20041111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArchaeological%5D+%5BDig%5D) 2 [Crystal Vein](https://web.archive.org/web/20041111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrystal%5D+%5BVein%5D) 2 [Lithatog](https://web.archive.org/web/20041111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLithatog%5D) 2 [Penumbra Wurm](https://web.archive.org/web/20041111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPenumbra%5D+%5BWurm%5D) 4 [Symbiotic Wurm](https://web.archive.org/web/20041111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSymbiotic%5D+%5BWurm%5D) 1 [Sylvan Tutor](https://web.archive.org/web/20041111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSylvan%5D+%5BTutor%5D) 
-
-##### Rare (14)
-
-4 [Karplusan Forest](https://web.archive.org/web/20041111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKarplusan%5D+%5BForest%5D) 1 [Undiscovered Paradise](https://web.archive.org/web/20041111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUndiscovered%5D+%5BParadise%5D) 1 [Draco](https://web.archive.org/web/20041111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDraco%5D) 4 [Sensei's Divining Top](https://web.archive.org/web/20041111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSensei%5D+%5BDivining%5D+%5BTop%5D) 4 [Worldly Tutor](https://web.archive.org/web/20041111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWorldly%5D+%5BTutor%5D) 
-
-##### Mythic (6)
-
-4 [Wooded Foothills](https://web.archive.org/web/20041111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWooded%5D+%5BFoothills%5D) 1 [Darksteel Colossus](https://web.archive.org/web/20041111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDarksteel%5D+%5BColossus%5D) 1 [Serra Avatar](https://web.archive.org/web/20041111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSerra%5D+%5BAvatar%5D) 
-
-60 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-
-[Deal Another Hand](https://web.archive.org/web/20041111000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Symbiotic+Wurm)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Karplusan+Forest)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Sakura-Tribe+Elder)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Wooded+Foothills)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Erratic+Explosion)
-
-a:21:{i:0;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Mountain";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"5";}i:1;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Forest";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"6";}i:2;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Archaeological Dig";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"2";}i:3;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Crystal Vein";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"2";}i:4;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Karplusan Forest";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";}i:5;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:21:"Undiscovered Paradise";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";}i:6;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Wooded Foothills";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";}i:7;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Darksteel Colossus";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:8;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:5:"Draco";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:9;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Krosan Cloudscraper";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";}i:10;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Lithatog";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";}i:11;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Penumbra Wurm";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";}i:12;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Sakura-Tribe Elder";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:13;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Serra Avatar";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:14;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Symbiotic Wurm";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:15;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Erratic Explosion";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";}i:16;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:7:"Reclaim";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"2";}i:17;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:21:"Sensei's Divining Top";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"4";}i:18;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Sylvan Tutor";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";}i:19;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Worldly Tutor";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";}i:20;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":0:{}s:4:"type";s:5:"Other";s:10:"deck\_count";s:1:"4";}} 
-
-  
-
-#### Yet More Dementia
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (10)
-
-1 [Bloodfire Colossus](https://web.archive.org/web/20041111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBloodfire%5D+%5BColossus%5D) 4 [Ember-Fist Zubera](https://web.archive.org/web/20041111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEmber-Fist%5D+%5BZubera%5D) 2 [Kokusho, the Evening Star](https://web.archive.org/web/20041111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKokusho,%5D+%5Bthe%5D+%5BEvening%5D+%5BStar%5D) 2 [Vengeful Dead](https://web.archive.org/web/20041111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVengeful%5D+%5BDead%5D) 1 [Wormfang Manta](https://web.archive.org/web/20041111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWormfang%5D+%5BManta%5D) 
-
-##### Instant (7)
-
-3 [Insidious Dreams](https://web.archive.org/web/20041111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInsidious%5D+%5BDreams%5D) 4 [Vampiric Tutor](https://web.archive.org/web/20041111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVampiric%5D+%5BTutor%5D) 
-
-##### Artifact (8)
-
-3 [Altar of Dementia](https://web.archive.org/web/20041111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAltar%5D+%5Bof%5D+%5BDementia%5D) 2 [Library of Leng](https://web.archive.org/web/20041111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLibrary%5D+%5Bof%5D+%5BLeng%5D) 3 [Sensei's Divining Top](https://web.archive.org/web/20041111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSensei%5D+%5BDivining%5D+%5BTop%5D) 
-
-##### Enchantment (7)
-
-2 [Compulsion](https://web.archive.org/web/20041111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCompulsion%5D) 3 [Mortuary](https://web.archive.org/web/20041111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMortuary%5D) 2 [Unfulfilled Desires](https://web.archive.org/web/20041111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUnfulfilled%5D+%5BDesires%5D) 
-
-##### Land (24)
-
-2 [Island](https://web.archive.org/web/20041111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 4 [Swamp](https://web.archive.org/web/20041111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 3 [Mountain](https://web.archive.org/web/20041111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 2 [Bloodstained Mire](https://web.archive.org/web/20041111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBloodstained%5D+%5BMire%5D) 1 [Crosis's Catacombs](https://web.archive.org/web/20041111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrosis%5D+%5BCatacombs%5D) 2 [Darkwater Catacombs](https://web.archive.org/web/20041111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDarkwater%5D+%5BCatacombs%5D) 2 [Polluted Delta](https://web.archive.org/web/20041111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPolluted%5D+%5BDelta%5D) 2 [Shadowblood Ridge](https://web.archive.org/web/20041111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShadowblood%5D+%5BRidge%5D) 2 [Shivan Reef](https://web.archive.org/web/20041111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShivan%5D+%5BReef%5D) 2 [Sulfurous Springs](https://web.archive.org/web/20041111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSulfurous%5D+%5BSprings%5D) 2 [Underground River](https://web.archive.org/web/20041111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUnderground%5D+%5BRiver%5D) 
-
-##### Other (4)
-
-4 Yet Another Aether Vortex 
-
-60 Cards 
-
-##### Blue (3)
-
-1 [Wormfang Manta](https://web.archive.org/web/20041111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWormfang%5D+%5BManta%5D) 2 [Compulsion](https://web.archive.org/web/20041111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCompulsion%5D) 
-
-##### Black (14)
-
-2 [Kokusho, the Evening Star](https://web.archive.org/web/20041111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKokusho,%5D+%5Bthe%5D+%5BEvening%5D+%5BStar%5D) 2 [Vengeful Dead](https://web.archive.org/web/20041111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVengeful%5D+%5BDead%5D) 3 [Insidious Dreams](https://web.archive.org/web/20041111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInsidious%5D+%5BDreams%5D) 3 [Mortuary](https://web.archive.org/web/20041111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMortuary%5D) 4 [Vampiric Tutor](https://web.archive.org/web/20041111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVampiric%5D+%5BTutor%5D) 
-
-##### Red (5)
-
-1 [Bloodfire Colossus](https://web.archive.org/web/20041111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBloodfire%5D+%5BColossus%5D) 4 [Ember-Fist Zubera](https://web.archive.org/web/20041111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEmber-Fist%5D+%5BZubera%5D) 
-
-##### Multi colored (2)
-
-2 [Unfulfilled Desires](https://web.archive.org/web/20041111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUnfulfilled%5D+%5BDesires%5D) 
-
-##### Colorless (36)
-
-2 [Island](https://web.archive.org/web/20041111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 4 [Swamp](https://web.archive.org/web/20041111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 3 [Mountain](https://web.archive.org/web/20041111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 2 [Bloodstained Mire](https://web.archive.org/web/20041111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBloodstained%5D+%5BMire%5D) 1 [Crosis's Catacombs](https://web.archive.org/web/20041111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrosis%5D+%5BCatacombs%5D) 2 [Darkwater Catacombs](https://web.archive.org/web/20041111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDarkwater%5D+%5BCatacombs%5D) 2 [Polluted Delta](https://web.archive.org/web/20041111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPolluted%5D+%5BDelta%5D) 2 [Shadowblood Ridge](https://web.archive.org/web/20041111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShadowblood%5D+%5BRidge%5D) 2 [Shivan Reef](https://web.archive.org/web/20041111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShivan%5D+%5BReef%5D) 2 [Sulfurous Springs](https://web.archive.org/web/20041111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSulfurous%5D+%5BSprings%5D) 2 [Underground River](https://web.archive.org/web/20041111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUnderground%5D+%5BRiver%5D) 3 [Altar of Dementia](https://web.archive.org/web/20041111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAltar%5D+%5Bof%5D+%5BDementia%5D) 2 [Library of Leng](https://web.archive.org/web/20041111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLibrary%5D+%5Bof%5D+%5BLeng%5D) 3 [Sensei's Divining Top](https://web.archive.org/web/20041111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSensei%5D+%5BDivining%5D+%5BTop%5D) 4 Yet Another Aether Vortex 
-
-60 Cards 
-
-##### 1 (9)
-
-2 [Library of Leng](https://web.archive.org/web/20041111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLibrary%5D+%5Bof%5D+%5BLeng%5D) 3 [Sensei's Divining Top](https://web.archive.org/web/20041111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSensei%5D+%5BDivining%5D+%5BTop%5D) 4 [Vampiric Tutor](https://web.archive.org/web/20041111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVampiric%5D+%5BTutor%5D) 
-
-##### 2 (9)
-
-4 [Ember-Fist Zubera](https://web.archive.org/web/20041111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEmber-Fist%5D+%5BZubera%5D) 3 [Altar of Dementia](https://web.archive.org/web/20041111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAltar%5D+%5Bof%5D+%5BDementia%5D) 2 [Compulsion](https://web.archive.org/web/20041111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCompulsion%5D) 
-
-##### 3 (2)
-
-2 [Unfulfilled Desires](https://web.archive.org/web/20041111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUnfulfilled%5D+%5BDesires%5D) 
-
-##### 4 (8)
-
-2 [Vengeful Dead](https://web.archive.org/web/20041111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVengeful%5D+%5BDead%5D) 3 [Insidious Dreams](https://web.archive.org/web/20041111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInsidious%5D+%5BDreams%5D) 3 [Mortuary](https://web.archive.org/web/20041111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMortuary%5D) 
-
-##### 6 (2)
-
-2 [Kokusho, the Evening Star](https://web.archive.org/web/20041111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKokusho,%5D+%5Bthe%5D+%5BEvening%5D+%5BStar%5D) 
-
-##### 7 (1)
-
-1 [Wormfang Manta](https://web.archive.org/web/20041111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWormfang%5D+%5BManta%5D) 
-
-##### 8 (1)
-
-1 [Bloodfire Colossus](https://web.archive.org/web/20041111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBloodfire%5D+%5BColossus%5D) 
-
-32 Cards 
-
-##### Common (21)
-
-2 [Island](https://web.archive.org/web/20041111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 4 [Swamp](https://web.archive.org/web/20041111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 3 [Mountain](https://web.archive.org/web/20041111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 4 [Ember-Fist Zubera](https://web.archive.org/web/20041111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEmber-Fist%5D+%5BZubera%5D) 2 [Vengeful Dead](https://web.archive.org/web/20041111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVengeful%5D+%5BDead%5D) 2 [Library of Leng](https://web.archive.org/web/20041111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLibrary%5D+%5Bof%5D+%5BLeng%5D) 4 Yet Another Aether Vortex 
-
-##### Uncommon (3)
-
-1 [Crosis's Catacombs](https://web.archive.org/web/20041111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrosis%5D+%5BCatacombs%5D) 2 [Compulsion](https://web.archive.org/web/20041111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCompulsion%5D) 
-
-##### Rare (28)
-
-2 [Darkwater Catacombs](https://web.archive.org/web/20041111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDarkwater%5D+%5BCatacombs%5D) 2 [Shadowblood Ridge](https://web.archive.org/web/20041111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShadowblood%5D+%5BRidge%5D) 2 [Shivan Reef](https://web.archive.org/web/20041111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShivan%5D+%5BReef%5D) 2 [Sulfurous Springs](https://web.archive.org/web/20041111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSulfurous%5D+%5BSprings%5D) 2 [Underground River](https://web.archive.org/web/20041111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUnderground%5D+%5BRiver%5D) 1 [Bloodfire Colossus](https://web.archive.org/web/20041111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBloodfire%5D+%5BColossus%5D) 2 [Kokusho, the Evening Star](https://web.archive.org/web/20041111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKokusho,%5D+%5Bthe%5D+%5BEvening%5D+%5BStar%5D) 1 [Wormfang Manta](https://web.archive.org/web/20041111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWormfang%5D+%5BManta%5D) 3 [Altar of Dementia](https://web.archive.org/web/20041111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAltar%5D+%5Bof%5D+%5BDementia%5D) 3 [Insidious Dreams](https://web.archive.org/web/20041111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInsidious%5D+%5BDreams%5D) 3 [Mortuary](https://web.archive.org/web/20041111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMortuary%5D) 3 [Sensei's Divining Top](https://web.archive.org/web/20041111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSensei%5D+%5BDivining%5D+%5BTop%5D) 2 [Unfulfilled Desires](https://web.archive.org/web/20041111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUnfulfilled%5D+%5BDesires%5D) 
-
-##### Mythic (8)
-
-2 [Bloodstained Mire](https://web.archive.org/web/20041111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBloodstained%5D+%5BMire%5D) 2 [Polluted Delta](https://web.archive.org/web/20041111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPolluted%5D+%5BDelta%5D) 4 [Vampiric Tutor](https://web.archive.org/web/20041111000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVampiric%5D+%5BTutor%5D) 
-
-60 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-
-[Deal Another Hand](https://web.archive.org/web/20041111000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mortuary)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Wormfang+Manta)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Shivan+Reef)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Compulsion)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Crosis%27s+Catacombs)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Vengeful+Dead)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Polluted+Delta)
-
-a:25:{i:0;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Island";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"2";}i:1;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:5:"Swamp";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";}i:2;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Mountain";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"3";}i:3;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Bloodstained Mire";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"2";}i:4;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Crosis's Catacombs";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";}i:5;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Darkwater Catacombs";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"2";}i:6;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Polluted Delta";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"2";}i:7;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Shadowblood Ridge";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"2";}i:8;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Shivan Reef";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"2";}i:9;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Sulfurous Springs";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"2";}i:10;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Underground River";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"2";}i:11;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Bloodfire Colossus";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:12;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Ember-Fist Zubera";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:13;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:25:"Kokusho, the Evening Star";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";}i:14;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Vengeful Dead";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";}i:15;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Wormfang Manta";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:16;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Altar of Dementia";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"3";}i:17;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Compulsion";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"2";}i:18;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Insidious Dreams";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"3";}i:19;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Library of Leng";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"2";}i:20;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Mortuary";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"3";}i:21;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:21:"Sensei's Divining Top";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"3";}i:22;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Unfulfilled Desires";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"2";}i:23;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Vampiric Tutor";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";}i:24;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":0:{}s:4:"type";s:5:"Other";s:10:"deck\_count";s:1:"4";}} 
+<section class="archive-deck" data-deck id="what_no_giraffe">
+<h2>What, No Giraffe?</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (17)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDarksteel%5D+%5BColossus%5D">Darksteel Colossus</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDraco%5D">Draco</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKrosan%5D+%5BCloudscraper%5D">Krosan Cloudscraper</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLithatog%5D">Lithatog</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPenumbra%5D+%5BWurm%5D">Penumbra Wurm</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSakura-Tribe%5D+%5BElder%5D">Sakura-Tribe Elder</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSerra%5D+%5BAvatar%5D">Serra Avatar</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSymbiotic%5D+%5BWurm%5D">Symbiotic Wurm</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (5)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BErratic%5D+%5BExplosion%5D">Erratic Explosion</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSylvan%5D+%5BTutor%5D">Sylvan Tutor</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (6)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReclaim%5D">Reclaim</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWorldly%5D+%5BTutor%5D">Worldly Tutor</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSensei%5D+%5BDivining%5D+%5BTop%5D">Sensei's Divining Top</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (24)</h4>
+<ul>
+<li data-quantity="5"><span class="archive-deck-quantity">5</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D">Mountain</a></li>
+<li data-quantity="6"><span class="archive-deck-quantity">6</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D">Forest</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArchaeological%5D+%5BDig%5D">Archaeological Dig</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrystal%5D+%5BVein%5D">Crystal Vein</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKarplusan%5D+%5BForest%5D">Karplusan Forest</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUndiscovered%5D+%5BParadise%5D">Undiscovered Paradise</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWooded%5D+%5BFoothills%5D">Wooded Foothills</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Other (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Yet+Another+Aether+Vortex">Yet Another Aether Vortex</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
+
+
+
+<section class="archive-deck" data-deck id="yet_more_dementia">
+<h2>Yet More Dementia</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (10)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBloodfire%5D+%5BColossus%5D">Bloodfire Colossus</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEmber-Fist%5D+%5BZubera%5D">Ember-Fist Zubera</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKokusho,%5D+%5Bthe%5D+%5BEvening%5D+%5BStar%5D">Kokusho, the Evening Star</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVengeful%5D+%5BDead%5D">Vengeful Dead</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWormfang%5D+%5BManta%5D">Wormfang Manta</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (7)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInsidious%5D+%5BDreams%5D">Insidious Dreams</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVampiric%5D+%5BTutor%5D">Vampiric Tutor</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (8)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAltar%5D+%5Bof%5D+%5BDementia%5D">Altar of Dementia</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLibrary%5D+%5Bof%5D+%5BLeng%5D">Library of Leng</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSensei%5D+%5BDivining%5D+%5BTop%5D">Sensei's Divining Top</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (7)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCompulsion%5D">Compulsion</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMortuary%5D">Mortuary</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUnfulfilled%5D+%5BDesires%5D">Unfulfilled Desires</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (24)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D">Island</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D">Swamp</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D">Mountain</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBloodstained%5D+%5BMire%5D">Bloodstained Mire</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrosis%5D+%5BCatacombs%5D">Crosis's Catacombs</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDarkwater%5D+%5BCatacombs%5D">Darkwater Catacombs</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPolluted%5D+%5BDelta%5D">Polluted Delta</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShadowblood%5D+%5BRidge%5D">Shadowblood Ridge</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShivan%5D+%5BReef%5D">Shivan Reef</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSulfurous%5D+%5BSprings%5D">Sulfurous Springs</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUnderground%5D+%5BRiver%5D">Underground River</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Other (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Yet+Another+Aether+Vortex">Yet Another Aether Vortex</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 Until next week, have fun with wombats.  
  Mark

@@ -101,117 +101,68 @@ I can understand the value of giving a creature -2/-0 until my next turn. The cr
 
 The -9 ability turns your cards into milling machines. Counter their spell, make them mill five. Play a creature? Mill five. With a few ways to draw cards, a blue player could realistically play two or more spells per turn, milling ten cards along the way. The difficulty is the -9. Once Jace the Creature flips into Jace the Planeswalker, it will take four turns to reach the ultimate ability. And Jace can't flip until the turn after he gets played, so you are looking at a minimum of five turns, realistically. That just takes so long, I'm not sure how effective it would be. Although, [Lightning Greaves](https://web.archive.org/web/20150721000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Greaves) and [Doubling Season](https://web.archive.org/web/20150721000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Doubling+Season) can make this happen on one turn, assuming you already have four cards in your graveyard.
 
-#### Jace, Milling Prodigy
-
-##### 
-
- ![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (10)
-
-4 [Jace, Vryn's Prodigy](https://web.archive.org/web/20150721000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJace,%5D+%5BVryn%5D+%5BProdigy%5D) 2 [Ludevic's Test Subject](https://web.archive.org/web/20150721000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLudevic%5D+%5BTest%5D+%5BSubject%5D) 1 [Augur of Bolas](https://web.archive.org/web/20150721000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAugur%5D+%5Bof%5D+%5BBolas%5D) 2 [Draining Whelk](https://web.archive.org/web/20150721000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDraining%5D+%5BWhelk%5D) 1 [Diluvian Primordial](https://web.archive.org/web/20150721000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDiluvian%5D+%5BPrimordial%5D) 
-
-##### Sorcery (12)
-
-2 [Increasing Confusion](https://web.archive.org/web/20150721000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIncreasing%5D+%5BConfusion%5D) 2 [Talent of the Telepath](https://web.archive.org/web/20150721000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTalent%5D+%5Bof%5D+%5Bthe%5D+%5BTelepath%5D) 1 [Telemin Performance](https://web.archive.org/web/20150721000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTelemin%5D+%5BPerformance%5D) 3 [Tome Scour](https://web.archive.org/web/20150721000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTome%5D+%5BScour%5D) 2 [Cultivate](https://web.archive.org/web/20150721000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCultivate%5D) 2 [Kodama's Reach](https://web.archive.org/web/20150721000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKodama%5D+%5BReach%5D) 
-
-##### Instant (4)
-
-4 [Vision Charm](https://web.archive.org/web/20150721000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVision%5D+%5BCharm%5D) 
-
-##### Artifact (4)
-
-4 [Lightning Greaves](https://web.archive.org/web/20150721000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLightning%5D+%5BGreaves%5D) 
-
-##### Enchantment (6)
-
-4 [Doubling Season](https://web.archive.org/web/20150721000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDoubling%5D+%5BSeason%5D) 2 [Rites of Flourishing](https://web.archive.org/web/20150721000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRites%5D+%5Bof%5D+%5BFlourishing%5D) 
-
-##### Land (24)
-
-5 [Island](https://web.archive.org/web/20150721000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 5 [Forest](https://web.archive.org/web/20150721000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 1 [Alchemist's Refuge](https://web.archive.org/web/20150721000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAlchemist%5D+%5BRefuge%5D) 1 [Minamo, School at Water's Edge](https://web.archive.org/web/20150721000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMinamo,%5D+%5BSchool%5D+%5Bat%5D+%5BWater%5D+%5BEdge%5D) 4 [Vivid Creek](https://web.archive.org/web/20150721000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVivid%5D+%5BCreek%5D) 4 [Vivid Grove](https://web.archive.org/web/20150721000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVivid%5D+%5BGrove%5D) 4 [Temple of Mystery](https://web.archive.org/web/20150721000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTemple%5D+%5Bof%5D+%5BMystery%5D) 
-
-60 Cards 
-
-##### Blue (22)
-
-4 [Jace, Vryn's Prodigy](https://web.archive.org/web/20150721000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJace,%5D+%5BVryn%5D+%5BProdigy%5D) 2 [Increasing Confusion](https://web.archive.org/web/20150721000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIncreasing%5D+%5BConfusion%5D) 2 [Talent of the Telepath](https://web.archive.org/web/20150721000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTalent%5D+%5Bof%5D+%5Bthe%5D+%5BTelepath%5D) 1 [Telemin Performance](https://web.archive.org/web/20150721000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTelemin%5D+%5BPerformance%5D) 3 [Tome Scour](https://web.archive.org/web/20150721000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTome%5D+%5BScour%5D) 4 [Vision Charm](https://web.archive.org/web/20150721000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVision%5D+%5BCharm%5D) 2 [Ludevic's Test Subject](https://web.archive.org/web/20150721000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLudevic%5D+%5BTest%5D+%5BSubject%5D) 1 [Augur of Bolas](https://web.archive.org/web/20150721000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAugur%5D+%5Bof%5D+%5BBolas%5D) 2 [Draining Whelk](https://web.archive.org/web/20150721000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDraining%5D+%5BWhelk%5D) 1 [Diluvian Primordial](https://web.archive.org/web/20150721000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDiluvian%5D+%5BPrimordial%5D) 
-
-##### Green (10)
-
-4 [Doubling Season](https://web.archive.org/web/20150721000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDoubling%5D+%5BSeason%5D) 2 [Rites of Flourishing](https://web.archive.org/web/20150721000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRites%5D+%5Bof%5D+%5BFlourishing%5D) 2 [Cultivate](https://web.archive.org/web/20150721000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCultivate%5D) 2 [Kodama's Reach](https://web.archive.org/web/20150721000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKodama%5D+%5BReach%5D) 
-
-##### Colorless (28)
-
-4 [Lightning Greaves](https://web.archive.org/web/20150721000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLightning%5D+%5BGreaves%5D) 5 [Island](https://web.archive.org/web/20150721000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 5 [Forest](https://web.archive.org/web/20150721000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 1 [Alchemist's Refuge](https://web.archive.org/web/20150721000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAlchemist%5D+%5BRefuge%5D) 1 [Minamo, School at Water's Edge](https://web.archive.org/web/20150721000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMinamo,%5D+%5BSchool%5D+%5Bat%5D+%5BWater%5D+%5BEdge%5D) 4 [Vivid Creek](https://web.archive.org/web/20150721000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVivid%5D+%5BCreek%5D) 4 [Vivid Grove](https://web.archive.org/web/20150721000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVivid%5D+%5BGrove%5D) 4 [Temple of Mystery](https://web.archive.org/web/20150721000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTemple%5D+%5Bof%5D+%5BMystery%5D) 
-
-60 Cards 
-
-##### 1 (9)
-
-2 [Increasing Confusion](https://web.archive.org/web/20150721000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIncreasing%5D+%5BConfusion%5D) 3 [Tome Scour](https://web.archive.org/web/20150721000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTome%5D+%5BScour%5D) 4 [Vision Charm](https://web.archive.org/web/20150721000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVision%5D+%5BCharm%5D) 
-
-##### 2 (11)
-
-4 [Jace, Vryn's Prodigy](https://web.archive.org/web/20150721000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJace,%5D+%5BVryn%5D+%5BProdigy%5D) 4 [Lightning Greaves](https://web.archive.org/web/20150721000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLightning%5D+%5BGreaves%5D) 2 [Ludevic's Test Subject](https://web.archive.org/web/20150721000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLudevic%5D+%5BTest%5D+%5BSubject%5D) 1 [Augur of Bolas](https://web.archive.org/web/20150721000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAugur%5D+%5Bof%5D+%5BBolas%5D) 
-
-##### 3 (6)
-
-2 [Rites of Flourishing](https://web.archive.org/web/20150721000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRites%5D+%5Bof%5D+%5BFlourishing%5D) 2 [Cultivate](https://web.archive.org/web/20150721000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCultivate%5D) 2 [Kodama's Reach](https://web.archive.org/web/20150721000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKodama%5D+%5BReach%5D) 
-
-##### 4 (2)
-
-2 [Talent of the Telepath](https://web.archive.org/web/20150721000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTalent%5D+%5Bof%5D+%5Bthe%5D+%5BTelepath%5D) 
-
-##### 5 (5)
-
-4 [Doubling Season](https://web.archive.org/web/20150721000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDoubling%5D+%5BSeason%5D) 1 [Telemin Performance](https://web.archive.org/web/20150721000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTelemin%5D+%5BPerformance%5D) 
-
-##### 6 (2)
-
-2 [Draining Whelk](https://web.archive.org/web/20150721000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDraining%5D+%5BWhelk%5D) 
-
-##### 7 (1)
-
-1 [Diluvian Primordial](https://web.archive.org/web/20150721000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDiluvian%5D+%5BPrimordial%5D) 
-
-36 Cards 
-
-##### Common (21)
-
-3 [Tome Scour](https://web.archive.org/web/20150721000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTome%5D+%5BScour%5D) 4 [Vision Charm](https://web.archive.org/web/20150721000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVision%5D+%5BCharm%5D) 2 [Cultivate](https://web.archive.org/web/20150721000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCultivate%5D) 2 [Kodama's Reach](https://web.archive.org/web/20150721000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKodama%5D+%5BReach%5D) 5 [Island](https://web.archive.org/web/20150721000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 5 [Forest](https://web.archive.org/web/20150721000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 
-
-##### Uncommon (13)
-
-4 [Lightning Greaves](https://web.archive.org/web/20150721000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLightning%5D+%5BGreaves%5D) 1 [Augur of Bolas](https://web.archive.org/web/20150721000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAugur%5D+%5Bof%5D+%5BBolas%5D) 4 [Vivid Creek](https://web.archive.org/web/20150721000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVivid%5D+%5BCreek%5D) 4 [Vivid Grove](https://web.archive.org/web/20150721000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVivid%5D+%5BGrove%5D) 
-
-##### Rare (22)
-
-4 [Doubling Season](https://web.archive.org/web/20150721000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDoubling%5D+%5BSeason%5D) 2 [Increasing Confusion](https://web.archive.org/web/20150721000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIncreasing%5D+%5BConfusion%5D) 2 [Talent of the Telepath](https://web.archive.org/web/20150721000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTalent%5D+%5Bof%5D+%5Bthe%5D+%5BTelepath%5D) 1 [Telemin Performance](https://web.archive.org/web/20150721000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTelemin%5D+%5BPerformance%5D) 2 [Rites of Flourishing](https://web.archive.org/web/20150721000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRites%5D+%5Bof%5D+%5BFlourishing%5D) 2 [Ludevic's Test Subject](https://web.archive.org/web/20150721000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLudevic%5D+%5BTest%5D+%5BSubject%5D) 2 [Draining Whelk](https://web.archive.org/web/20150721000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDraining%5D+%5BWhelk%5D) 1 [Diluvian Primordial](https://web.archive.org/web/20150721000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDiluvian%5D+%5BPrimordial%5D) 1 [Alchemist's Refuge](https://web.archive.org/web/20150721000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAlchemist%5D+%5BRefuge%5D) 1 [Minamo, School at Water's Edge](https://web.archive.org/web/20150721000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMinamo,%5D+%5BSchool%5D+%5Bat%5D+%5BWater%5D+%5BEdge%5D) 4 [Temple of Mystery](https://web.archive.org/web/20150721000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTemple%5D+%5Bof%5D+%5BMystery%5D) 
-
-##### Mythic (4)
-
-4 [Jace, Vryn's Prodigy](https://web.archive.org/web/20150721000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJace,%5D+%5BVryn%5D+%5BProdigy%5D) 
-
-60 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Jace%2C+Vryn%27s+Prodigy)
-
-[Deal Another Hand](https://web.archive.org/web/20150721000000/http://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Kodama%27s+Reach)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Temple+of+Mystery)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Vivid+Grove)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Talent+of+the+Telepath)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Draining+Whelk)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Cultivate)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Doubling+Season)
-
-a:22:{i:0;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Jace, Vryn's Prodigy";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Doubling Season";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Increasing Confusion";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:22:"Talent of the Telepath";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Telemin Performance";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Tome Scour";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Vision Charm";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Rites of Flourishing";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Cultivate";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Kodama's Reach";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Lightning Greaves";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:22:"Ludevic's Test Subject";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Augur of Bolas";s:22:"field\_card\_image\_front";a:0:{}}}i:13;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Draining Whelk";s:22:"field\_card\_image\_front";a:0:{}}}i:14;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Diluvian Primordial";s:22:"field\_card\_image\_front";a:0:{}}}i:15;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"5";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Island";s:22:"field\_card\_image\_front";a:0:{}}}i:16;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"5";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Forest";s:22:"field\_card\_image\_front";a:0:{}}}i:17;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Alchemist's Refuge";s:22:"field\_card\_image\_front";a:0:{}}}i:18;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:30:"Minamo, School at Water's Edge";s:22:"field\_card\_image\_front";a:0:{}}}i:19;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Vivid Creek";s:22:"field\_card\_image\_front";a:0:{}}}i:20;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Vivid Grove";s:22:"field\_card\_image\_front";a:0:{}}}i:21;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Temple of Mystery";s:22:"field\_card\_image\_front";a:0:{}}}} 
+<section class="archive-deck" data-deck id="jace_milling_prodigy">
+<h2>Jace, Milling Prodigy</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (10)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJace,%5D+%5BVryn%5D+%5BProdigy%5D">Jace, Vryn's Prodigy</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLudevic%5D+%5BTest%5D+%5BSubject%5D">Ludevic's Test Subject</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAugur%5D+%5Bof%5D+%5BBolas%5D">Augur of Bolas</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDraining%5D+%5BWhelk%5D">Draining Whelk</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDiluvian%5D+%5BPrimordial%5D">Diluvian Primordial</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (12)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIncreasing%5D+%5BConfusion%5D">Increasing Confusion</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTalent%5D+%5Bof%5D+%5Bthe%5D+%5BTelepath%5D">Talent of the Telepath</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTelemin%5D+%5BPerformance%5D">Telemin Performance</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTome%5D+%5BScour%5D">Tome Scour</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCultivate%5D">Cultivate</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKodama%5D+%5BReach%5D">Kodama's Reach</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVision%5D+%5BCharm%5D">Vision Charm</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLightning%5D+%5BGreaves%5D">Lightning Greaves</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (6)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDoubling%5D+%5BSeason%5D">Doubling Season</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRites%5D+%5Bof%5D+%5BFlourishing%5D">Rites of Flourishing</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (24)</h4>
+<ul>
+<li data-quantity="5"><span class="archive-deck-quantity">5</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D">Island</a></li>
+<li data-quantity="5"><span class="archive-deck-quantity">5</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D">Forest</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAlchemist%5D+%5BRefuge%5D">Alchemist's Refuge</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMinamo,%5D+%5BSchool%5D+%5Bat%5D+%5BWater%5D+%5BEdge%5D">Minamo, School at Water's Edge</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVivid%5D+%5BCreek%5D">Vivid Creek</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVivid%5D+%5BGrove%5D">Vivid Grove</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTemple%5D+%5Bof%5D+%5BMystery%5D">Temple of Mystery</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 The deck is loaded with instants and sorceries that find land and mill cards. The deck has a counter theme to take advantage of the [Doubling Season](https://web.archive.org/web/20150721000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Doubling+Season), but that is there to ensure [Jace, Telepath Unbound](https://web.archive.org/web/20150721000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jace%2C+Telepath+Unbound) starts with ten loyalty and can immediately get his emblem. If you are able to keep him alive, you can use his -3 ability to replay all the sorceries and instants in your graveyard, while milling an opponent for five cards at a time. Multiple Jaces could mean multiple emblems, and that will wrap up games very quickly.
 
@@ -221,101 +172,60 @@ While this deck can work, I think [Jace, Memory Adept](https://web.archive.org/w
 
 Considering all this, I see [Jace, Vryn's Prodigy](https://web.archive.org/web/20150721000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jace%2C+Vryn%27s+Prodigy) fitting well into a modified version of the Kytheon deck from last week. Last week's deck gave up some surprise to run Equipment; a choice that would make more sense for multiplayer games, since the Equipment would stick around. With Jace, you get double use of the sorceries and instants. That extra use, along with the increased effectiveness of a surprise spell, lets us revamp last week's deck into something new.
 
-#### Jace and Kytheon, Teen Titans
-
-##### 
-
- ![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (19)
-
-4 [Jace, Vryn's Prodigy](https://web.archive.org/web/20150721000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJace,%5D+%5BVryn%5D+%5BProdigy%5D) 2 [Kytheon, Hero of Akros](https://web.archive.org/web/20150721000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKytheon,%5D+%5BHero%5D+%5Bof%5D+%5BAkros%5D) 2 [Consul's Lieutenant](https://web.archive.org/web/20150721000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BConsul%5D+%5BLieutenant%5D) 2 [Knight of the White Orchid](https://web.archive.org/web/20150721000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKnight%5D+%5Bof%5D+%5Bthe%5D+%5BWhite%5D+%5BOrchid%5D) 3 [Mirran Crusader](https://web.archive.org/web/20150721000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMirran%5D+%5BCrusader%5D) 2 [Transcendent Master](https://web.archive.org/web/20150721000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTranscendent%5D+%5BMaster%5D) 2 [Exalted Angel](https://web.archive.org/web/20150721000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BExalted%5D+%5BAngel%5D) 2 [Archangel of Tithes](https://web.archive.org/web/20150721000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArchangel%5D+%5Bof%5D+%5BTithes%5D) 
-
-##### Sorcery (4)
-
-1 [Martial Coup](https://web.archive.org/web/20150721000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMartial%5D+%5BCoup%5D) 2 [Austere Command](https://web.archive.org/web/20150721000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAustere%5D+%5BCommand%5D) 1 [Phyrexian Rebirth](https://web.archive.org/web/20150721000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPhyrexian%5D+%5BRebirth%5D) 
-
-##### Instant (13)
-
-2 [Hour of Need](https://web.archive.org/web/20150721000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHour%5D+%5Bof%5D+%5BNeed%5D) 2 [Rootborn Defenses](https://web.archive.org/web/20150721000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRootborn%5D+%5BDefenses%5D) 2 [Path to Exile](https://web.archive.org/web/20150721000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPath%5D+%5Bto%5D+%5BExile%5D) 2 [Voyage's End](https://web.archive.org/web/20150721000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVoyage%5D+%5BEnd%5D) 2 [White Sun's Zenith](https://web.archive.org/web/20150721000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWhite%5D+%5BSun%5D+%5BZenith%5D) 3 [Celestial Flare](https://web.archive.org/web/20150721000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCelestial%5D+%5BFlare%5D) 
-
-##### Land (24)
-
-1 [Flagstones of Trokair](https://web.archive.org/web/20150721000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlagstones%5D+%5Bof%5D+%5BTrokair%5D) 4 [Sejiri Steppe](https://web.archive.org/web/20150721000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSejiri%5D+%5BSteppe%5D) 2 [Windbrisk Heights](https://web.archive.org/web/20150721000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWindbrisk%5D+%5BHeights%5D) 4 [Temple of Enlightenment](https://web.archive.org/web/20150721000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTemple%5D+%5Bof%5D+%5BEnlightenment%5D) 4 [Hallowed Fountain](https://web.archive.org/web/20150721000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHallowed%5D+%5BFountain%5D) 7 [Plains](https://web.archive.org/web/20150721000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 2 [Island](https://web.archive.org/web/20150721000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 
-
-60 Cards 
-
-##### White (28)
-
-2 [Rootborn Defenses](https://web.archive.org/web/20150721000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRootborn%5D+%5BDefenses%5D) 2 [Path to Exile](https://web.archive.org/web/20150721000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPath%5D+%5Bto%5D+%5BExile%5D) 2 [Kytheon, Hero of Akros](https://web.archive.org/web/20150721000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKytheon,%5D+%5BHero%5D+%5Bof%5D+%5BAkros%5D) 2 [Consul's Lieutenant](https://web.archive.org/web/20150721000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BConsul%5D+%5BLieutenant%5D) 2 [Knight of the White Orchid](https://web.archive.org/web/20150721000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKnight%5D+%5Bof%5D+%5Bthe%5D+%5BWhite%5D+%5BOrchid%5D) 3 [Mirran Crusader](https://web.archive.org/web/20150721000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMirran%5D+%5BCrusader%5D) 2 [Transcendent Master](https://web.archive.org/web/20150721000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTranscendent%5D+%5BMaster%5D) 2 [Exalted Angel](https://web.archive.org/web/20150721000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BExalted%5D+%5BAngel%5D) 2 [Archangel of Tithes](https://web.archive.org/web/20150721000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArchangel%5D+%5Bof%5D+%5BTithes%5D) 2 [White Sun's Zenith](https://web.archive.org/web/20150721000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWhite%5D+%5BSun%5D+%5BZenith%5D) 3 [Celestial Flare](https://web.archive.org/web/20150721000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCelestial%5D+%5BFlare%5D) 1 [Martial Coup](https://web.archive.org/web/20150721000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMartial%5D+%5BCoup%5D) 2 [Austere Command](https://web.archive.org/web/20150721000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAustere%5D+%5BCommand%5D) 1 [Phyrexian Rebirth](https://web.archive.org/web/20150721000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPhyrexian%5D+%5BRebirth%5D) 
-
-##### Blue (8)
-
-4 [Jace, Vryn's Prodigy](https://web.archive.org/web/20150721000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJace,%5D+%5BVryn%5D+%5BProdigy%5D) 2 [Hour of Need](https://web.archive.org/web/20150721000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHour%5D+%5Bof%5D+%5BNeed%5D) 2 [Voyage's End](https://web.archive.org/web/20150721000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVoyage%5D+%5BEnd%5D) 
-
-##### Colorless (24)
-
-1 [Flagstones of Trokair](https://web.archive.org/web/20150721000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlagstones%5D+%5Bof%5D+%5BTrokair%5D) 4 [Sejiri Steppe](https://web.archive.org/web/20150721000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSejiri%5D+%5BSteppe%5D) 2 [Windbrisk Heights](https://web.archive.org/web/20150721000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWindbrisk%5D+%5BHeights%5D) 4 [Temple of Enlightenment](https://web.archive.org/web/20150721000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTemple%5D+%5Bof%5D+%5BEnlightenment%5D) 4 [Hallowed Fountain](https://web.archive.org/web/20150721000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHallowed%5D+%5BFountain%5D) 7 [Plains](https://web.archive.org/web/20150721000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 2 [Island](https://web.archive.org/web/20150721000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 
-
-60 Cards 
-
-##### 1 (4)
-
-2 [Path to Exile](https://web.archive.org/web/20150721000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPath%5D+%5Bto%5D+%5BExile%5D) 2 [Kytheon, Hero of Akros](https://web.archive.org/web/20150721000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKytheon,%5D+%5BHero%5D+%5Bof%5D+%5BAkros%5D) 
-
-##### 2 (14)
-
-4 [Jace, Vryn's Prodigy](https://web.archive.org/web/20150721000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJace,%5D+%5BVryn%5D+%5BProdigy%5D) 2 [Voyage's End](https://web.archive.org/web/20150721000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVoyage%5D+%5BEnd%5D) 2 [Consul's Lieutenant](https://web.archive.org/web/20150721000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BConsul%5D+%5BLieutenant%5D) 2 [Knight of the White Orchid](https://web.archive.org/web/20150721000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKnight%5D+%5Bof%5D+%5Bthe%5D+%5BWhite%5D+%5BOrchid%5D) 3 [Celestial Flare](https://web.archive.org/web/20150721000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCelestial%5D+%5BFlare%5D) 1 [Martial Coup](https://web.archive.org/web/20150721000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMartial%5D+%5BCoup%5D) 
-
-##### 3 (11)
-
-2 [Hour of Need](https://web.archive.org/web/20150721000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHour%5D+%5Bof%5D+%5BNeed%5D) 2 [Rootborn Defenses](https://web.archive.org/web/20150721000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRootborn%5D+%5BDefenses%5D) 3 [Mirran Crusader](https://web.archive.org/web/20150721000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMirran%5D+%5BCrusader%5D) 2 [Transcendent Master](https://web.archive.org/web/20150721000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTranscendent%5D+%5BMaster%5D) 2 [White Sun's Zenith](https://web.archive.org/web/20150721000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWhite%5D+%5BSun%5D+%5BZenith%5D) 
-
-##### 4 (2)
-
-2 [Archangel of Tithes](https://web.archive.org/web/20150721000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArchangel%5D+%5Bof%5D+%5BTithes%5D) 
-
-##### 6 (5)
-
-2 [Exalted Angel](https://web.archive.org/web/20150721000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BExalted%5D+%5BAngel%5D) 2 [Austere Command](https://web.archive.org/web/20150721000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAustere%5D+%5BCommand%5D) 1 [Phyrexian Rebirth](https://web.archive.org/web/20150721000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPhyrexian%5D+%5BRebirth%5D) 
-
-36 Cards 
-
-##### Common (20)
-
-2 [Rootborn Defenses](https://web.archive.org/web/20150721000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRootborn%5D+%5BDefenses%5D) 2 [Voyage's End](https://web.archive.org/web/20150721000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVoyage%5D+%5BEnd%5D) 3 [Celestial Flare](https://web.archive.org/web/20150721000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCelestial%5D+%5BFlare%5D) 4 [Sejiri Steppe](https://web.archive.org/web/20150721000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSejiri%5D+%5BSteppe%5D) 7 [Plains](https://web.archive.org/web/20150721000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 2 [Island](https://web.archive.org/web/20150721000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 
-
-##### Uncommon (6)
-
-2 [Hour of Need](https://web.archive.org/web/20150721000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHour%5D+%5Bof%5D+%5BNeed%5D) 2 [Path to Exile](https://web.archive.org/web/20150721000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPath%5D+%5Bto%5D+%5BExile%5D) 2 [Consul's Lieutenant](https://web.archive.org/web/20150721000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BConsul%5D+%5BLieutenant%5D) 
-
-##### Rare (19)
-
-2 [Knight of the White Orchid](https://web.archive.org/web/20150721000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKnight%5D+%5Bof%5D+%5Bthe%5D+%5BWhite%5D+%5BOrchid%5D) 3 [Mirran Crusader](https://web.archive.org/web/20150721000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMirran%5D+%5BCrusader%5D) 2 [Exalted Angel](https://web.archive.org/web/20150721000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BExalted%5D+%5BAngel%5D) 2 [White Sun's Zenith](https://web.archive.org/web/20150721000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWhite%5D+%5BSun%5D+%5BZenith%5D) 2 [Austere Command](https://web.archive.org/web/20150721000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAustere%5D+%5BCommand%5D) 1 [Phyrexian Rebirth](https://web.archive.org/web/20150721000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPhyrexian%5D+%5BRebirth%5D) 1 [Flagstones of Trokair](https://web.archive.org/web/20150721000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlagstones%5D+%5Bof%5D+%5BTrokair%5D) 2 [Windbrisk Heights](https://web.archive.org/web/20150721000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWindbrisk%5D+%5BHeights%5D) 4 [Temple of Enlightenment](https://web.archive.org/web/20150721000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTemple%5D+%5Bof%5D+%5BEnlightenment%5D) 
-
-##### Mythic (15)
-
-4 [Jace, Vryn's Prodigy](https://web.archive.org/web/20150721000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJace,%5D+%5BVryn%5D+%5BProdigy%5D) 2 [Kytheon, Hero of Akros](https://web.archive.org/web/20150721000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKytheon,%5D+%5BHero%5D+%5Bof%5D+%5BAkros%5D) 2 [Transcendent Master](https://web.archive.org/web/20150721000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTranscendent%5D+%5BMaster%5D) 2 [Archangel of Tithes](https://web.archive.org/web/20150721000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArchangel%5D+%5Bof%5D+%5BTithes%5D) 1 [Martial Coup](https://web.archive.org/web/20150721000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMartial%5D+%5BCoup%5D) 4 [Hallowed Fountain](https://web.archive.org/web/20150721000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHallowed%5D+%5BFountain%5D) 
-
-60 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Jace%2C+Vryn%27s+Prodigy)
-
-[Deal Another Hand](https://web.archive.org/web/20150721000000/http://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Temple+of+Enlightenment)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Hour+of+Need)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Sejiri+Steppe)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Path+to+Exile)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Windbrisk+Heights)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Celestial+Flare)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Plains)
-
-a:24:{i:0;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Jace, Vryn's Prodigy";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Hour of Need";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Rootborn Defenses";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Path to Exile";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Voyage's End";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:22:"Kytheon, Hero of Akros";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Consul's Lieutenant";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:26:"Knight of the White Orchid";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Mirran Crusader";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Transcendent Master";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Exalted Angel";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Archangel of Tithes";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"White Sun's Zenith";s:22:"field\_card\_image\_front";a:0:{}}}i:13;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Celestial Flare";s:22:"field\_card\_image\_front";a:0:{}}}i:14;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Martial Coup";s:22:"field\_card\_image\_front";a:0:{}}}i:15;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Austere Command";s:22:"field\_card\_image\_front";a:0:{}}}i:16;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Phyrexian Rebirth";s:22:"field\_card\_image\_front";a:0:{}}}i:17;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:21:"Flagstones of Trokair";s:22:"field\_card\_image\_front";a:0:{}}}i:18;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Sejiri Steppe";s:22:"field\_card\_image\_front";a:0:{}}}i:19;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Windbrisk Heights";s:22:"field\_card\_image\_front";a:0:{}}}i:20;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:23:"Temple of Enlightenment";s:22:"field\_card\_image\_front";a:0:{}}}i:21;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Hallowed Fountain";s:22:"field\_card\_image\_front";a:0:{}}}i:22;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"7";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Plains";s:22:"field\_card\_image\_front";a:0:{}}}i:23;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Island";s:22:"field\_card\_image\_front";a:0:{}}}} 
+<section class="archive-deck" data-deck id="jace_and_kytheon_teen_titans">
+<h2>Jace and Kytheon, Teen Titans</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (19)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJace,%5D+%5BVryn%5D+%5BProdigy%5D">Jace, Vryn's Prodigy</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKytheon,%5D+%5BHero%5D+%5Bof%5D+%5BAkros%5D">Kytheon, Hero of Akros</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BConsul%5D+%5BLieutenant%5D">Consul's Lieutenant</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKnight%5D+%5Bof%5D+%5Bthe%5D+%5BWhite%5D+%5BOrchid%5D">Knight of the White Orchid</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMirran%5D+%5BCrusader%5D">Mirran Crusader</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTranscendent%5D+%5BMaster%5D">Transcendent Master</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BExalted%5D+%5BAngel%5D">Exalted Angel</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArchangel%5D+%5Bof%5D+%5BTithes%5D">Archangel of Tithes</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (4)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMartial%5D+%5BCoup%5D">Martial Coup</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAustere%5D+%5BCommand%5D">Austere Command</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPhyrexian%5D+%5BRebirth%5D">Phyrexian Rebirth</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (13)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHour%5D+%5Bof%5D+%5BNeed%5D">Hour of Need</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRootborn%5D+%5BDefenses%5D">Rootborn Defenses</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPath%5D+%5Bto%5D+%5BExile%5D">Path to Exile</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVoyage%5D+%5BEnd%5D">Voyage's End</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWhite%5D+%5BSun%5D+%5BZenith%5D">White Sun's Zenith</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCelestial%5D+%5BFlare%5D">Celestial Flare</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (24)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlagstones%5D+%5Bof%5D+%5BTrokair%5D">Flagstones of Trokair</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSejiri%5D+%5BSteppe%5D">Sejiri Steppe</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWindbrisk%5D+%5BHeights%5D">Windbrisk Heights</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTemple%5D+%5Bof%5D+%5BEnlightenment%5D">Temple of Enlightenment</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHallowed%5D+%5BFountain%5D">Hallowed Fountain</a></li>
+<li data-quantity="7"><span class="archive-deck-quantity">7</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D">Plains</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D">Island</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 This deck offers us a handful of surprises, and lets us sit with a few warning cards in our graveyard. Jace is good to his friends.
 

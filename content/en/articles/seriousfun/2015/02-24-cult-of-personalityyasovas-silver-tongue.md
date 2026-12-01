@@ -148,99 +148,52 @@ I started filling up the remaining slots with creatures that would nicely fill o
 
 Finally, [Savageborn Hydra](https://web.archive.org/web/20150224000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Savageborn+Hydra) is a straight-up beatstick. There are bound to be games where Feldon brings a [Sakura-Tribe Elder](https://web.archive.org/web/20150224000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sakura-Tribe+Elder) token into play again and again. With so many lands on the battlefield, [Savageborn Hydra](https://web.archive.org/web/20150224000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Savageborn+Hydra) should be the biggest double striking creature you've seen in a long time.
 
-#### Yasova's Cult of Personality
-
-##### 
-
- ![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (26)
-
-3 [Yasova Dragonclaw](https://web.archive.org/web/20150224000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BYasova%5D+%5BDragonclaw%5D) 3 [Feldon of the Third Path](https://web.archive.org/web/20150224000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFeldon%5D+%5Bof%5D+%5Bthe%5D+%5BThird%5D+%5BPath%5D) 2 [Sakura-Tribe Elder](https://web.archive.org/web/20150224000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSakura-Tribe%5D+%5BElder%5D) 4 [Reclamation Sage](https://web.archive.org/web/20150224000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReclamation%5D+%5BSage%5D) 2 [Hornet Queen](https://web.archive.org/web/20150224000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHornet%5D+%5BQueen%5D) 4 [Spore Frog](https://web.archive.org/web/20150224000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpore%5D+%5BFrog%5D) 2 [Rattleclaw Mystic](https://web.archive.org/web/20150224000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRattleclaw%5D+%5BMystic%5D) 2 [Wilderness Elemental](https://web.archive.org/web/20150224000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWilderness%5D+%5BElemental%5D) 2 [Huntmaster of the Fells](https://web.archive.org/web/20150224000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHuntmaster%5D+%5Bof%5D+%5Bthe%5D+%5BFells%5D) 2 [Savageborn Hydra](https://web.archive.org/web/20150224000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSavageborn%5D+%5BHydra%5D) 
-
-##### Enchantment (10)
-
-2 [Exoskeletal Armor](https://web.archive.org/web/20150224000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BExoskeletal%5D+%5BArmor%5D) 4 [Boar Umbra](https://web.archive.org/web/20150224000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBoar%5D+%5BUmbra%5D) 4 [Goblin Bombardment](https://web.archive.org/web/20150224000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BBombardment%5D) 
-
-##### Land (24)
-
-4 [Rugged Highlands](https://web.archive.org/web/20150224000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRugged%5D+%5BHighlands%5D) 4 [Kazandu Refuge](https://web.archive.org/web/20150224000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKazandu%5D+%5BRefuge%5D) 4 [Temple of Abandon](https://web.archive.org/web/20150224000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTemple%5D+%5Bof%5D+%5BAbandon%5D) 4 [Raging Ravine](https://web.archive.org/web/20150224000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRaging%5D+%5BRavine%5D) 3 [Kessig Wolf Run](https://web.archive.org/web/20150224000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKessig%5D+%5BWolf%5D+%5BRun%5D) 1 [Treetop Village](https://web.archive.org/web/20150224000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTreetop%5D+%5BVillage%5D) 1 [Mountain](https://web.archive.org/web/20150224000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 3 [Forest](https://web.archive.org/web/20150224000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 
-
-60 Cards 
-
-##### Red (7)
-
-3 [Feldon of the Third Path](https://web.archive.org/web/20150224000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFeldon%5D+%5Bof%5D+%5Bthe%5D+%5BThird%5D+%5BPath%5D) 4 [Goblin Bombardment](https://web.archive.org/web/20150224000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BBombardment%5D) 
-
-##### Green (23)
-
-3 [Yasova Dragonclaw](https://web.archive.org/web/20150224000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BYasova%5D+%5BDragonclaw%5D) 2 [Sakura-Tribe Elder](https://web.archive.org/web/20150224000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSakura-Tribe%5D+%5BElder%5D) 4 [Reclamation Sage](https://web.archive.org/web/20150224000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReclamation%5D+%5BSage%5D) 2 [Hornet Queen](https://web.archive.org/web/20150224000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHornet%5D+%5BQueen%5D) 4 [Spore Frog](https://web.archive.org/web/20150224000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpore%5D+%5BFrog%5D) 2 [Rattleclaw Mystic](https://web.archive.org/web/20150224000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRattleclaw%5D+%5BMystic%5D) 2 [Exoskeletal Armor](https://web.archive.org/web/20150224000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BExoskeletal%5D+%5BArmor%5D) 4 [Boar Umbra](https://web.archive.org/web/20150224000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBoar%5D+%5BUmbra%5D) 
-
-##### Multi colored (6)
-
-2 [Wilderness Elemental](https://web.archive.org/web/20150224000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWilderness%5D+%5BElemental%5D) 2 [Huntmaster of the Fells](https://web.archive.org/web/20150224000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHuntmaster%5D+%5Bof%5D+%5Bthe%5D+%5BFells%5D) 2 [Savageborn Hydra](https://web.archive.org/web/20150224000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSavageborn%5D+%5BHydra%5D) 
-
-##### Colorless (24)
-
-4 [Rugged Highlands](https://web.archive.org/web/20150224000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRugged%5D+%5BHighlands%5D) 4 [Kazandu Refuge](https://web.archive.org/web/20150224000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKazandu%5D+%5BRefuge%5D) 4 [Temple of Abandon](https://web.archive.org/web/20150224000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTemple%5D+%5Bof%5D+%5BAbandon%5D) 4 [Raging Ravine](https://web.archive.org/web/20150224000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRaging%5D+%5BRavine%5D) 3 [Kessig Wolf Run](https://web.archive.org/web/20150224000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKessig%5D+%5BWolf%5D+%5BRun%5D) 1 [Treetop Village](https://web.archive.org/web/20150224000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTreetop%5D+%5BVillage%5D) 1 [Mountain](https://web.archive.org/web/20150224000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 3 [Forest](https://web.archive.org/web/20150224000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 
-
-60 Cards 
-
-##### 1 (4)
-
-4 [Spore Frog](https://web.archive.org/web/20150224000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpore%5D+%5BFrog%5D) 
-
-##### 2 (12)
-
-2 [Sakura-Tribe Elder](https://web.archive.org/web/20150224000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSakura-Tribe%5D+%5BElder%5D) 2 [Rattleclaw Mystic](https://web.archive.org/web/20150224000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRattleclaw%5D+%5BMystic%5D) 2 [Savageborn Hydra](https://web.archive.org/web/20150224000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSavageborn%5D+%5BHydra%5D) 2 [Exoskeletal Armor](https://web.archive.org/web/20150224000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BExoskeletal%5D+%5BArmor%5D) 4 [Goblin Bombardment](https://web.archive.org/web/20150224000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BBombardment%5D) 
-
-##### 3 (16)
-
-3 [Yasova Dragonclaw](https://web.archive.org/web/20150224000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BYasova%5D+%5BDragonclaw%5D) 3 [Feldon of the Third Path](https://web.archive.org/web/20150224000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFeldon%5D+%5Bof%5D+%5Bthe%5D+%5BThird%5D+%5BPath%5D) 4 [Reclamation Sage](https://web.archive.org/web/20150224000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReclamation%5D+%5BSage%5D) 2 [Wilderness Elemental](https://web.archive.org/web/20150224000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWilderness%5D+%5BElemental%5D) 4 [Boar Umbra](https://web.archive.org/web/20150224000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBoar%5D+%5BUmbra%5D) 
-
-##### 4 (2)
-
-2 [Huntmaster of the Fells](https://web.archive.org/web/20150224000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHuntmaster%5D+%5Bof%5D+%5Bthe%5D+%5BFells%5D) 
-
-##### 7 (2)
-
-2 [Hornet Queen](https://web.archive.org/web/20150224000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHornet%5D+%5BQueen%5D) 
-
-36 Cards 
-
-##### Common (14)
-
-2 [Sakura-Tribe Elder](https://web.archive.org/web/20150224000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSakura-Tribe%5D+%5BElder%5D) 4 [Spore Frog](https://web.archive.org/web/20150224000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpore%5D+%5BFrog%5D) 4 [Rugged Highlands](https://web.archive.org/web/20150224000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRugged%5D+%5BHighlands%5D) 1 [Mountain](https://web.archive.org/web/20150224000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 3 [Forest](https://web.archive.org/web/20150224000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 
-
-##### Uncommon (21)
-
-4 [Reclamation Sage](https://web.archive.org/web/20150224000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReclamation%5D+%5BSage%5D) 2 [Wilderness Elemental](https://web.archive.org/web/20150224000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWilderness%5D+%5BElemental%5D) 2 [Exoskeletal Armor](https://web.archive.org/web/20150224000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BExoskeletal%5D+%5BArmor%5D) 4 [Boar Umbra](https://web.archive.org/web/20150224000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBoar%5D+%5BUmbra%5D) 4 [Goblin Bombardment](https://web.archive.org/web/20150224000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BBombardment%5D) 4 [Kazandu Refuge](https://web.archive.org/web/20150224000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKazandu%5D+%5BRefuge%5D) 1 [Treetop Village](https://web.archive.org/web/20150224000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTreetop%5D+%5BVillage%5D) 
-
-##### Rare (18)
-
-3 [Yasova Dragonclaw](https://web.archive.org/web/20150224000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BYasova%5D+%5BDragonclaw%5D) 2 [Hornet Queen](https://web.archive.org/web/20150224000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHornet%5D+%5BQueen%5D) 2 [Rattleclaw Mystic](https://web.archive.org/web/20150224000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRattleclaw%5D+%5BMystic%5D) 4 [Temple of Abandon](https://web.archive.org/web/20150224000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTemple%5D+%5Bof%5D+%5BAbandon%5D) 4 [Raging Ravine](https://web.archive.org/web/20150224000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRaging%5D+%5BRavine%5D) 3 [Kessig Wolf Run](https://web.archive.org/web/20150224000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKessig%5D+%5BWolf%5D+%5BRun%5D) 
-
-##### Mythic (7)
-
-3 [Feldon of the Third Path](https://web.archive.org/web/20150224000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFeldon%5D+%5Bof%5D+%5Bthe%5D+%5BThird%5D+%5BPath%5D) 2 [Huntmaster of the Fells](https://web.archive.org/web/20150224000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHuntmaster%5D+%5Bof%5D+%5Bthe%5D+%5BFells%5D) 2 [Savageborn Hydra](https://web.archive.org/web/20150224000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSavageborn%5D+%5BHydra%5D) 
-
-60 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Yasova+Dragonclaw)
-
-[Deal Another Hand](https://web.archive.org/web/20150224000000/http://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Temple+of+Abandon)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Goblin+Bombardment)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Goblin+Bombardment)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Boar+Umbra)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Treetop+Village)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Temple+of+Abandon)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Rugged+Highlands)
+<section class="archive-deck" data-deck id="yasovas_cult_of_personality">
+<h2>Yasova's Cult of Personality</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (26)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BYasova%5D+%5BDragonclaw%5D">Yasova Dragonclaw</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFeldon%5D+%5Bof%5D+%5Bthe%5D+%5BThird%5D+%5BPath%5D">Feldon of the Third Path</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSakura-Tribe%5D+%5BElder%5D">Sakura-Tribe Elder</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReclamation%5D+%5BSage%5D">Reclamation Sage</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHornet%5D+%5BQueen%5D">Hornet Queen</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpore%5D+%5BFrog%5D">Spore Frog</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRattleclaw%5D+%5BMystic%5D">Rattleclaw Mystic</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWilderness%5D+%5BElemental%5D">Wilderness Elemental</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHuntmaster%5D+%5Bof%5D+%5Bthe%5D+%5BFells%5D">Huntmaster of the Fells</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSavageborn%5D+%5BHydra%5D">Savageborn Hydra</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (10)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BExoskeletal%5D+%5BArmor%5D">Exoskeletal Armor</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBoar%5D+%5BUmbra%5D">Boar Umbra</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BBombardment%5D">Goblin Bombardment</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (24)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRugged%5D+%5BHighlands%5D">Rugged Highlands</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKazandu%5D+%5BRefuge%5D">Kazandu Refuge</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTemple%5D+%5Bof%5D+%5BAbandon%5D">Temple of Abandon</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRaging%5D+%5BRavine%5D">Raging Ravine</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKessig%5D+%5BWolf%5D+%5BRun%5D">Kessig Wolf Run</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTreetop%5D+%5BVillage%5D">Treetop Village</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D">Mountain</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D">Forest</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 For more flavor, adding in Snow-Covered lands and [Shambling Strider](https://web.archive.org/web/20150224000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shambling+Strider) can bring an Arctic feel and give it all a more Temur/Boston style.
 

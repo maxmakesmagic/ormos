@@ -222,291 +222,139 @@ And with all that said, *voilà*! You should have a wonderful, working mana base
 
 Curious to put these mana base–making skills into action? Here are three Standard decklists... that are missing a mana base! Try using the mana base–building techniques you learned here to fill them out yourself. Post your finished versions in the forums, and perhaps we can get some discussion going! If you feel like a deck could use one fewer land than the space allotted, feel free to cut a card as appropriate.
 
-#### Gavin Verhey's Boros Devotion
-
-##### 
-
-[![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)](https://web.archive.org/web/20140303000000/http://magic.wizards.com/en/decklist/deck-list-474fc41af3020ec2d6531ae200662eec?n=Gavin%20Verhey%27s%20Boros%20Devotion)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (27)
-
-4 [Firedrinker Satyr](https://web.archive.org/web/20140303000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Firedrinker]+[Satyr]) 4 [Ash Zealot](https://web.archive.org/web/20140303000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ash]+[Zealot]) 4 [Boros Reckoner](https://web.archive.org/web/20140303000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Boros]+[Reckoner]) 4 [Rakdos Cackler](https://web.archive.org/web/20140303000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Rakdos]+[Cackler]) 4 [Burning-Tree Emissary](https://web.archive.org/web/20140303000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Burning-Tree]+[Emissary]) 3 [Purphoros, God of the Forge](https://web.archive.org/web/20140303000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Purphoros,]+[God]+[of]+[the]+[Forge]) 4 [Fanatic of Mogis](https://web.archive.org/web/20140303000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Fanatic]+[of]+[Mogis]) 
-
-##### Instant (7)
-
-3 [Warleader's Helix](https://web.archive.org/web/20140303000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Warleader]+[Helix]) 4 [Lightning Strike](https://web.archive.org/web/20140303000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Lightning]+[Strike]) 
-
-##### Enchantment (4)
-
-4 [Chained to the Rocks](https://web.archive.org/web/20140303000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Chained]+[to]+[the]+[Rocks]) 
-
-38 Cards 
-
-##### White (4)
-
-4 [Chained to the Rocks](https://web.archive.org/web/20140303000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Chained]+[to]+[the]+[Rocks]) 
-
-##### Red (19)
-
-4 [Firedrinker Satyr](https://web.archive.org/web/20140303000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Firedrinker]+[Satyr]) 4 [Ash Zealot](https://web.archive.org/web/20140303000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ash]+[Zealot]) 3 [Purphoros, God of the Forge](https://web.archive.org/web/20140303000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Purphoros,]+[God]+[of]+[the]+[Forge]) 4 [Fanatic of Mogis](https://web.archive.org/web/20140303000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Fanatic]+[of]+[Mogis]) 4 [Lightning Strike](https://web.archive.org/web/20140303000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Lightning]+[Strike]) 
-
-##### Multi colored (15)
-
-4 [Boros Reckoner](https://web.archive.org/web/20140303000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Boros]+[Reckoner]) 4 [Rakdos Cackler](https://web.archive.org/web/20140303000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Rakdos]+[Cackler]) 4 [Burning-Tree Emissary](https://web.archive.org/web/20140303000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Burning-Tree]+[Emissary]) 3 [Warleader's Helix](https://web.archive.org/web/20140303000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Warleader]+[Helix]) 
-
-38 Cards 
-
-##### 1 (12)
-
-4 [Firedrinker Satyr](https://web.archive.org/web/20140303000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Firedrinker]+[Satyr]) 4 [Rakdos Cackler](https://web.archive.org/web/20140303000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Rakdos]+[Cackler]) 4 [Chained to the Rocks](https://web.archive.org/web/20140303000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Chained]+[to]+[the]+[Rocks]) 
-
-##### 2 (12)
-
-4 [Ash Zealot](https://web.archive.org/web/20140303000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ash]+[Zealot]) 4 [Burning-Tree Emissary](https://web.archive.org/web/20140303000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Burning-Tree]+[Emissary]) 4 [Lightning Strike](https://web.archive.org/web/20140303000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Lightning]+[Strike]) 
-
-##### 3 (4)
-
-4 [Boros Reckoner](https://web.archive.org/web/20140303000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Boros]+[Reckoner]) 
-
-##### 4 (10)
-
-3 [Purphoros, God of the Forge](https://web.archive.org/web/20140303000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Purphoros,]+[God]+[of]+[the]+[Forge]) 4 [Fanatic of Mogis](https://web.archive.org/web/20140303000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Fanatic]+[of]+[Mogis]) 3 [Warleader's Helix](https://web.archive.org/web/20140303000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Warleader]+[Helix]) 
-
-38 Cards 
-
-##### Common (4)
-
-4 [Lightning Strike](https://web.archive.org/web/20140303000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Lightning]+[Strike]) 
-
-##### Uncommon (15)
-
-4 [Rakdos Cackler](https://web.archive.org/web/20140303000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Rakdos]+[Cackler]) 4 [Burning-Tree Emissary](https://web.archive.org/web/20140303000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Burning-Tree]+[Emissary]) 4 [Fanatic of Mogis](https://web.archive.org/web/20140303000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Fanatic]+[of]+[Mogis]) 3 [Warleader's Helix](https://web.archive.org/web/20140303000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Warleader]+[Helix]) 
-
-##### Rare (16)
-
-4 [Firedrinker Satyr](https://web.archive.org/web/20140303000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Firedrinker]+[Satyr]) 4 [Ash Zealot](https://web.archive.org/web/20140303000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ash]+[Zealot]) 4 [Boros Reckoner](https://web.archive.org/web/20140303000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Boros]+[Reckoner]) 4 [Chained to the Rocks](https://web.archive.org/web/20140303000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Chained]+[to]+[the]+[Rocks]) 
-
-##### Mythic (3)
-
-3 [Purphoros, God of the Forge](https://web.archive.org/web/20140303000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Purphoros,]+[God]+[of]+[the]+[Forge]) 
-
-38 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Firedrinker+Satyr) 
-
-[Deal Another Hand](https://web.archive.org/web/20140303000000/http://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Chained+to+the+Rocks)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Rakdos+Cackler)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Rakdos+Cackler)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Firedrinker+Satyr)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Warleader%27s+Helix)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Boros+Reckoner)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Boros+Reckoner)
-
-  
-
-#### Gavin Verhey's TARDIS Blue
-
-##### 
-
-[![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)](https://web.archive.org/web/20140303000000/http://magic.wizards.com/en/decklist/deck-list-d29aa6635c65be30c63925a30138a35f?n=Gavin%20Verhey%27s%20TARDIS%20Blue)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Planeswalker (8)
-
-3 [Elspeth, Sun's Champion](https://web.archive.org/web/20140303000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Elspeth,]+[Sun]+[Champion]) 2 [Ashiok, Nightmare Weaver](https://web.archive.org/web/20140303000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ashiok,]+[Nightmare]+[Weaver]) 3 [Jace, Architect of Thought](https://web.archive.org/web/20140303000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Jace,]+[Architect]+[of]+[Thought]) 
-
-##### Creature (1)
-
-1 [Ætherling](https://web.archive.org/web/20140303000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%C3%86therling]) 
-
-##### Sorcery (7)
-
-3 [Thoughtseize](https://web.archive.org/web/20140303000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Thoughtseize]) 4 [Supreme Verdict](https://web.archive.org/web/20140303000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Supreme]+[Verdict]) 
-
-##### Instant (14)
-
-1 [Syncopate](https://web.archive.org/web/20140303000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Syncopate]) 2 [Dissolve](https://web.archive.org/web/20140303000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dissolve]) 4 [Sphinx's Revelation](https://web.archive.org/web/20140303000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sphinx]+[Revelation]) 3 [Hero's Downfall](https://web.archive.org/web/20140303000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Hero]+[Downfall]) 4 [Azorius Charm](https://web.archive.org/web/20140303000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Azorius]+[Charm]) 
-
-##### Enchantment (4)
-
-4 [Detention Sphere](https://web.archive.org/web/20140303000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Detention]+[Sphere]) 
-
-34 Cards 
-
-##### White (3)
-
-3 [Elspeth, Sun's Champion](https://web.archive.org/web/20140303000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Elspeth,]+[Sun]+[Champion]) 
-
-##### Blue (7)
-
-1 [Ætherling](https://web.archive.org/web/20140303000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%C3%86therling]) 1 [Syncopate](https://web.archive.org/web/20140303000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Syncopate]) 2 [Dissolve](https://web.archive.org/web/20140303000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dissolve]) 3 [Jace, Architect of Thought](https://web.archive.org/web/20140303000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Jace,]+[Architect]+[of]+[Thought]) 
-
-##### Black (6)
-
-3 [Thoughtseize](https://web.archive.org/web/20140303000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Thoughtseize]) 3 [Hero's Downfall](https://web.archive.org/web/20140303000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Hero]+[Downfall]) 
-
-##### Multi colored (18)
-
-4 [Sphinx's Revelation](https://web.archive.org/web/20140303000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sphinx]+[Revelation]) 4 [Detention Sphere](https://web.archive.org/web/20140303000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Detention]+[Sphere]) 4 [Supreme Verdict](https://web.archive.org/web/20140303000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Supreme]+[Verdict]) 4 [Azorius Charm](https://web.archive.org/web/20140303000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Azorius]+[Charm]) 2 [Ashiok, Nightmare Weaver](https://web.archive.org/web/20140303000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ashiok,]+[Nightmare]+[Weaver]) 
-
-34 Cards 
-
-##### 1 (4)
-
-1 [Syncopate](https://web.archive.org/web/20140303000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Syncopate]) 3 [Thoughtseize](https://web.archive.org/web/20140303000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Thoughtseize]) 
-
-##### 2 (4)
-
-4 [Azorius Charm](https://web.archive.org/web/20140303000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Azorius]+[Charm]) 
-
-##### 3 (15)
-
-2 [Dissolve](https://web.archive.org/web/20140303000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dissolve]) 4 [Sphinx's Revelation](https://web.archive.org/web/20140303000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sphinx]+[Revelation]) 4 [Detention Sphere](https://web.archive.org/web/20140303000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Detention]+[Sphere]) 3 [Hero's Downfall](https://web.archive.org/web/20140303000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Hero]+[Downfall]) 2 [Ashiok, Nightmare Weaver](https://web.archive.org/web/20140303000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ashiok,]+[Nightmare]+[Weaver]) 
-
-##### 4 (7)
-
-4 [Supreme Verdict](https://web.archive.org/web/20140303000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Supreme]+[Verdict]) 3 [Jace, Architect of Thought](https://web.archive.org/web/20140303000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Jace,]+[Architect]+[of]+[Thought]) 
-
-##### 6 (4)
-
-1 [Ætherling](https://web.archive.org/web/20140303000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%C3%86therling]) 3 [Elspeth, Sun's Champion](https://web.archive.org/web/20140303000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Elspeth,]+[Sun]+[Champion]) 
-
-34 Cards 
-
-##### Common (1)
-
-1 [Syncopate](https://web.archive.org/web/20140303000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Syncopate]) 
-
-##### Uncommon (6)
-
-2 [Dissolve](https://web.archive.org/web/20140303000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dissolve]) 4 [Azorius Charm](https://web.archive.org/web/20140303000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Azorius]+[Charm]) 
-
-##### Rare (15)
-
-1 [Ætherling](https://web.archive.org/web/20140303000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%C3%86therling]) 3 [Thoughtseize](https://web.archive.org/web/20140303000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Thoughtseize]) 4 [Detention Sphere](https://web.archive.org/web/20140303000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Detention]+[Sphere]) 4 [Supreme Verdict](https://web.archive.org/web/20140303000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Supreme]+[Verdict]) 3 [Hero's Downfall](https://web.archive.org/web/20140303000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Hero]+[Downfall]) 
-
-##### Mythic (12)
-
-4 [Sphinx's Revelation](https://web.archive.org/web/20140303000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sphinx]+[Revelation]) 3 [Elspeth, Sun's Champion](https://web.archive.org/web/20140303000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Elspeth,]+[Sun]+[Champion]) 2 [Ashiok, Nightmare Weaver](https://web.archive.org/web/20140303000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ashiok,]+[Nightmare]+[Weaver]) 3 [Jace, Architect of Thought](https://web.archive.org/web/20140303000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Jace,]+[Architect]+[of]+[Thought]) 
-
-34 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=%C3%86therling) 
-
-[Deal Another Hand](https://web.archive.org/web/20140303000000/http://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Supreme+Verdict)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Jace%2C+Architect+of+Thought)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Azorius+Charm)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Thoughtseize)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Supreme+Verdict)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Detention+Sphere)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Syncopate)
-
-  
-
-#### Gavin Verhey's Colors of the Wind
-
-##### 
-
-[![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)](https://web.archive.org/web/20140303000000/http://magic.wizards.com/en/decklist/deck-list-5f831c499093b248a38d451f554ea8e8?n=Gavin%20Verhey%27s%20Colors%20of%20the%20Wind)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Planeswalker (7)
-
-4 [Jace, Architect of Thought](https://web.archive.org/web/20140303000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Jace,]+[Architect]+[of]+[Thought]) 3 [Xenagos, the Reveler](https://web.archive.org/web/20140303000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Xenagos,]+[the]+[Reveler]) 
-
-##### Creature (16)
-
-4 [Chromanticore](https://web.archive.org/web/20140303000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Chromanticore]) 4 [Sylvan Caryatid](https://web.archive.org/web/20140303000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sylvan]+[Caryatid]) 4 [Voyaging Satyr](https://web.archive.org/web/20140303000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Voyaging]+[Satyr]) 4 [Polukranos, World Eater](https://web.archive.org/web/20140303000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Polukranos,]+[World]+[Eater]) 
-
-##### Sorcery (4)
-
-4 [Mizzium Mortars](https://web.archive.org/web/20140303000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mizzium]+[Mortars]) 
-
-##### Instant (6)
-
-2 [Cyclonic Rift](https://web.archive.org/web/20140303000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Cyclonic]+[Rift]) 4 [Sphinx's Revelation](https://web.archive.org/web/20140303000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sphinx]+[Revelation]) 
-
-##### Enchantment (2)
-
-2 [Verdant Haven](https://web.archive.org/web/20140303000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Verdant]+[Haven]) 
-
-35 Cards 
-
-##### Blue (6)
-
-2 [Cyclonic Rift](https://web.archive.org/web/20140303000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Cyclonic]+[Rift]) 4 [Jace, Architect of Thought](https://web.archive.org/web/20140303000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Jace,]+[Architect]+[of]+[Thought]) 
-
-##### Red (4)
-
-4 [Mizzium Mortars](https://web.archive.org/web/20140303000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mizzium]+[Mortars]) 
-
-##### Green (14)
-
-4 [Sylvan Caryatid](https://web.archive.org/web/20140303000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sylvan]+[Caryatid]) 4 [Voyaging Satyr](https://web.archive.org/web/20140303000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Voyaging]+[Satyr]) 4 [Polukranos, World Eater](https://web.archive.org/web/20140303000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Polukranos,]+[World]+[Eater]) 2 [Verdant Haven](https://web.archive.org/web/20140303000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Verdant]+[Haven]) 
-
-##### Multi colored (11)
-
-4 [Chromanticore](https://web.archive.org/web/20140303000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Chromanticore]) 4 [Sphinx's Revelation](https://web.archive.org/web/20140303000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sphinx]+[Revelation]) 3 [Xenagos, the Reveler](https://web.archive.org/web/20140303000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Xenagos,]+[the]+[Reveler]) 
-
-35 Cards 
-
-##### 2 (14)
-
-4 [Sylvan Caryatid](https://web.archive.org/web/20140303000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sylvan]+[Caryatid]) 4 [Voyaging Satyr](https://web.archive.org/web/20140303000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Voyaging]+[Satyr]) 2 [Cyclonic Rift](https://web.archive.org/web/20140303000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Cyclonic]+[Rift]) 4 [Mizzium Mortars](https://web.archive.org/web/20140303000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mizzium]+[Mortars]) 
-
-##### 3 (6)
-
-4 [Sphinx's Revelation](https://web.archive.org/web/20140303000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sphinx]+[Revelation]) 2 [Verdant Haven](https://web.archive.org/web/20140303000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Verdant]+[Haven]) 
-
-##### 4 (11)
-
-4 [Polukranos, World Eater](https://web.archive.org/web/20140303000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Polukranos,]+[World]+[Eater]) 4 [Jace, Architect of Thought](https://web.archive.org/web/20140303000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Jace,]+[Architect]+[of]+[Thought]) 3 [Xenagos, the Reveler](https://web.archive.org/web/20140303000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Xenagos,]+[the]+[Reveler]) 
-
-##### 5 (4)
-
-4 [Chromanticore](https://web.archive.org/web/20140303000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Chromanticore]) 
-
-35 Cards 
-
-##### Common (6)
-
-4 [Voyaging Satyr](https://web.archive.org/web/20140303000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Voyaging]+[Satyr]) 2 [Verdant Haven](https://web.archive.org/web/20140303000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Verdant]+[Haven]) 
-
-##### Rare (10)
-
-4 [Sylvan Caryatid](https://web.archive.org/web/20140303000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sylvan]+[Caryatid]) 2 [Cyclonic Rift](https://web.archive.org/web/20140303000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Cyclonic]+[Rift]) 4 [Mizzium Mortars](https://web.archive.org/web/20140303000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mizzium]+[Mortars]) 
-
-##### Mythic (19)
-
-4 [Chromanticore](https://web.archive.org/web/20140303000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Chromanticore]) 4 [Polukranos, World Eater](https://web.archive.org/web/20140303000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Polukranos,]+[World]+[Eater]) 4 [Sphinx's Revelation](https://web.archive.org/web/20140303000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sphinx]+[Revelation]) 4 [Jace, Architect of Thought](https://web.archive.org/web/20140303000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Jace,]+[Architect]+[of]+[Thought]) 3 [Xenagos, the Reveler](https://web.archive.org/web/20140303000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Xenagos,]+[the]+[Reveler]) 
-
-35 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Chromanticore) 
-
-[Deal Another Hand](https://web.archive.org/web/20140303000000/http://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mizzium+Mortars)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Verdant+Haven)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Jace%2C+Architect+of+Thought)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Voyaging+Satyr)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Jace%2C+Architect+of+Thought)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mizzium+Mortars)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Chromanticore)
+<section class="archive-deck" data-deck id="gavin_verheys_boros_devotion">
+<h2>Gavin Verhey's Boros Devotion</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (38)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (27)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Firedrinker]+[Satyr]">Firedrinker Satyr</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ash]+[Zealot]">Ash Zealot</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Boros]+[Reckoner]">Boros Reckoner</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Rakdos]+[Cackler]">Rakdos Cackler</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Burning-Tree]+[Emissary]">Burning-Tree Emissary</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Purphoros,]+[God]+[of]+[the]+[Forge]">Purphoros, God of the Forge</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Fanatic]+[of]+[Mogis]">Fanatic of Mogis</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (7)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Warleader]+[Helix]">Warleader's Helix</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Lightning]+[Strike]">Lightning Strike</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Chained]+[to]+[the]+[Rocks]">Chained to the Rocks</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
+
+
+
+<section class="archive-deck" data-deck id="gavin_verheys_tardis_blue">
+<h2>Gavin Verhey's TARDIS Blue</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (34)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Planeswalker (8)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Elspeth,]+[Sun]+[Champion]">Elspeth, Sun's Champion</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ashiok,]+[Nightmare]+[Weaver]">Ashiok, Nightmare Weaver</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Jace,]+[Architect]+[of]+[Thought]">Jace, Architect of Thought</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Creature (1)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%C3%86therling]">Ætherling</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (7)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Thoughtseize]">Thoughtseize</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Supreme]+[Verdict]">Supreme Verdict</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (14)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Syncopate]">Syncopate</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dissolve]">Dissolve</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sphinx]+[Revelation]">Sphinx's Revelation</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Hero]+[Downfall]">Hero's Downfall</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Azorius]+[Charm]">Azorius Charm</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Detention]+[Sphere]">Detention Sphere</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
+
+
+
+<section class="archive-deck" data-deck id="gavin_verheys_colors_of_the_wind">
+<h2>Gavin Verhey's Colors of the Wind</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (35)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Planeswalker (7)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Jace,]+[Architect]+[of]+[Thought]">Jace, Architect of Thought</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Xenagos,]+[the]+[Reveler]">Xenagos, the Reveler</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Creature (16)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Chromanticore]">Chromanticore</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sylvan]+[Caryatid]">Sylvan Caryatid</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Voyaging]+[Satyr]">Voyaging Satyr</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Polukranos,]+[World]+[Eater]">Polukranos, World Eater</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mizzium]+[Mortars]">Mizzium Mortars</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (6)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Cyclonic]+[Rift]">Cyclonic Rift</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sphinx]+[Revelation]">Sphinx's Revelation</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (2)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Verdant]+[Haven]">Verdant Haven</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
   
 

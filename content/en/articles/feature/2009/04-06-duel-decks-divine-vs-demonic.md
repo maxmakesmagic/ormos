@@ -227,230 +227,135 @@ I hope these pieces of art have gotten you as excited about *Divine vs. Demonic*
 
 As always, if you have any questions, concerns, or feedback I'm happy to listen. Just email me using the link below. Thanks for reading!
 
-#### Divine
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (20)
-
-1 [Akroma, Angel of Wrath](https://web.archive.org/web/20090406000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAkroma,%5D+%5BAngel%5D+%5Bof%5D+%5BWrath%5D) 2 [Icatian Priest](https://web.archive.org/web/20090406000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIcatian%5D+%5BPriest%5D) 2 [Angelic Page](https://web.archive.org/web/20090406000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAngelic%5D+%5BPage%5D) 2 [Charging Paladin](https://web.archive.org/web/20090406000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCharging%5D+%5BPaladin%5D) 2 [Venerable Monk](https://web.archive.org/web/20090406000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVenerable%5D+%5BMonk%5D) 1 [Angelic Protector](https://web.archive.org/web/20090406000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAngelic%5D+%5BProtector%5D) 2 [Serra Advocate](https://web.archive.org/web/20090406000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSerra%5D+%5BAdvocate%5D) 2 [Sustainer of the Realm](https://web.archive.org/web/20090406000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSustainer%5D+%5Bof%5D+%5Bthe%5D+%5BRealm%5D) 2 [Angel of Mercy](https://web.archive.org/web/20090406000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAngel%5D+%5Bof%5D+%5BMercy%5D) 1 [Serra Angel](https://web.archive.org/web/20090406000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSerra%5D+%5BAngel%5D) 1 [Twilight Shepherd](https://web.archive.org/web/20090406000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTwilight%5D+%5BShepherd%5D) 1 [Luminous Angel](https://web.archive.org/web/20090406000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLuminous%5D+%5BAngel%5D) 1 [Reya Dawnbringer](https://web.archive.org/web/20090406000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReya%5D+%5BDawnbringer%5D) 
-
-##### Instant (4)
-
-1 [Healing Salve](https://web.archive.org/web/20090406000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHealing%5D+%5BSalve%5D) 1 [Angelsong](https://web.archive.org/web/20090406000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAngelsong%5D) 2 [Otherworldly Journey](https://web.archive.org/web/20090406000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOtherworldly%5D+%5BJourney%5D) 
-
-##### Artifact (3)
-
-1 [Angel's Feather](https://web.archive.org/web/20090406000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAngel%5D+%5BFeather%5D) 2 [Marble Diamond](https://web.archive.org/web/20090406000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMarble%5D+%5BDiamond%5D) 
-
-##### Enchantment (7)
-
-1 [Pacifism](https://web.archive.org/web/20090406000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPacifism%5D) 1 [Serra's Boon](https://web.archive.org/web/20090406000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSerra%5D+%5BBoon%5D) 1 [Angelic Benediction](https://web.archive.org/web/20090406000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAngelic%5D+%5BBenediction%5D) 2 [Faith's Fetters](https://web.archive.org/web/20090406000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFaith%5D+%5BFetters%5D) 1 [Serra's Embrace](https://web.archive.org/web/20090406000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSerra%5D+%5BEmbrace%5D) 1 [Righteous Cause](https://web.archive.org/web/20090406000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRighteous%5D+%5BCause%5D) 
-
-##### Land (26)
-
-2 [Secluded Steppe](https://web.archive.org/web/20090406000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSecluded%5D+%5BSteppe%5D) 24 [Plains](https://web.archive.org/web/20090406000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 
-
-60 Cards 
-
-##### White (31)
-
-1 [Akroma, Angel of Wrath](https://web.archive.org/web/20090406000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAkroma,%5D+%5BAngel%5D+%5Bof%5D+%5BWrath%5D) 2 [Icatian Priest](https://web.archive.org/web/20090406000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIcatian%5D+%5BPriest%5D) 2 [Angelic Page](https://web.archive.org/web/20090406000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAngelic%5D+%5BPage%5D) 2 [Charging Paladin](https://web.archive.org/web/20090406000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCharging%5D+%5BPaladin%5D) 2 [Venerable Monk](https://web.archive.org/web/20090406000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVenerable%5D+%5BMonk%5D) 1 [Angelic Protector](https://web.archive.org/web/20090406000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAngelic%5D+%5BProtector%5D) 2 [Serra Advocate](https://web.archive.org/web/20090406000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSerra%5D+%5BAdvocate%5D) 2 [Sustainer of the Realm](https://web.archive.org/web/20090406000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSustainer%5D+%5Bof%5D+%5Bthe%5D+%5BRealm%5D) 2 [Angel of Mercy](https://web.archive.org/web/20090406000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAngel%5D+%5Bof%5D+%5BMercy%5D) 1 [Serra Angel](https://web.archive.org/web/20090406000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSerra%5D+%5BAngel%5D) 1 [Twilight Shepherd](https://web.archive.org/web/20090406000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTwilight%5D+%5BShepherd%5D) 1 [Luminous Angel](https://web.archive.org/web/20090406000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLuminous%5D+%5BAngel%5D) 1 [Reya Dawnbringer](https://web.archive.org/web/20090406000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReya%5D+%5BDawnbringer%5D) 1 [Healing Salve](https://web.archive.org/web/20090406000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHealing%5D+%5BSalve%5D) 1 [Angelsong](https://web.archive.org/web/20090406000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAngelsong%5D) 2 [Otherworldly Journey](https://web.archive.org/web/20090406000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOtherworldly%5D+%5BJourney%5D) 1 [Pacifism](https://web.archive.org/web/20090406000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPacifism%5D) 1 [Serra's Boon](https://web.archive.org/web/20090406000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSerra%5D+%5BBoon%5D) 1 [Angelic Benediction](https://web.archive.org/web/20090406000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAngelic%5D+%5BBenediction%5D) 2 [Faith's Fetters](https://web.archive.org/web/20090406000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFaith%5D+%5BFetters%5D) 1 [Serra's Embrace](https://web.archive.org/web/20090406000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSerra%5D+%5BEmbrace%5D) 1 [Righteous Cause](https://web.archive.org/web/20090406000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRighteous%5D+%5BCause%5D) 
-
-##### Colorless (29)
-
-2 [Secluded Steppe](https://web.archive.org/web/20090406000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSecluded%5D+%5BSteppe%5D) 24 [Plains](https://web.archive.org/web/20090406000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 1 [Angel's Feather](https://web.archive.org/web/20090406000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAngel%5D+%5BFeather%5D) 2 [Marble Diamond](https://web.archive.org/web/20090406000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMarble%5D+%5BDiamond%5D) 
-
-60 Cards 
-
-##### 1 (3)
-
-2 [Icatian Priest](https://web.archive.org/web/20090406000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIcatian%5D+%5BPriest%5D) 1 [Healing Salve](https://web.archive.org/web/20090406000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHealing%5D+%5BSalve%5D) 
-
-##### 2 (9)
-
-2 [Angelic Page](https://web.archive.org/web/20090406000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAngelic%5D+%5BPage%5D) 1 [Angelsong](https://web.archive.org/web/20090406000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAngelsong%5D) 2 [Otherworldly Journey](https://web.archive.org/web/20090406000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOtherworldly%5D+%5BJourney%5D) 1 [Pacifism](https://web.archive.org/web/20090406000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPacifism%5D) 1 [Angel's Feather](https://web.archive.org/web/20090406000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAngel%5D+%5BFeather%5D) 2 [Marble Diamond](https://web.archive.org/web/20090406000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMarble%5D+%5BDiamond%5D) 
-
-##### 3 (5)
-
-2 [Charging Paladin](https://web.archive.org/web/20090406000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCharging%5D+%5BPaladin%5D) 2 [Venerable Monk](https://web.archive.org/web/20090406000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVenerable%5D+%5BMonk%5D) 1 [Serra's Boon](https://web.archive.org/web/20090406000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSerra%5D+%5BBoon%5D) 
-
-##### 4 (9)
-
-1 [Angelic Protector](https://web.archive.org/web/20090406000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAngelic%5D+%5BProtector%5D) 2 [Serra Advocate](https://web.archive.org/web/20090406000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSerra%5D+%5BAdvocate%5D) 2 [Sustainer of the Realm](https://web.archive.org/web/20090406000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSustainer%5D+%5Bof%5D+%5Bthe%5D+%5BRealm%5D) 1 [Angelic Benediction](https://web.archive.org/web/20090406000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAngelic%5D+%5BBenediction%5D) 2 [Faith's Fetters](https://web.archive.org/web/20090406000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFaith%5D+%5BFetters%5D) 1 [Serra's Embrace](https://web.archive.org/web/20090406000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSerra%5D+%5BEmbrace%5D) 
-
-##### 5 (4)
-
-2 [Angel of Mercy](https://web.archive.org/web/20090406000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAngel%5D+%5Bof%5D+%5BMercy%5D) 1 [Serra Angel](https://web.archive.org/web/20090406000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSerra%5D+%5BAngel%5D) 1 [Righteous Cause](https://web.archive.org/web/20090406000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRighteous%5D+%5BCause%5D) 
-
-##### 6 (1)
-
-1 [Twilight Shepherd](https://web.archive.org/web/20090406000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTwilight%5D+%5BShepherd%5D) 
-
-##### 7 (1)
-
-1 [Luminous Angel](https://web.archive.org/web/20090406000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLuminous%5D+%5BAngel%5D) 
-
-##### 8 (1)
-
-1 [Akroma, Angel of Wrath](https://web.archive.org/web/20090406000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAkroma,%5D+%5BAngel%5D+%5Bof%5D+%5BWrath%5D) 
-
-##### 9 (1)
-
-1 [Reya Dawnbringer](https://web.archive.org/web/20090406000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReya%5D+%5BDawnbringer%5D) 
-
-34 Cards 
-
-##### Common (41)
-
-24 [Plains](https://web.archive.org/web/20090406000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 2 [Angelic Page](https://web.archive.org/web/20090406000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAngelic%5D+%5BPage%5D) 2 [Charging Paladin](https://web.archive.org/web/20090406000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCharging%5D+%5BPaladin%5D) 2 [Venerable Monk](https://web.archive.org/web/20090406000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVenerable%5D+%5BMonk%5D) 2 [Sustainer of the Realm](https://web.archive.org/web/20090406000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSustainer%5D+%5Bof%5D+%5Bthe%5D+%5BRealm%5D) 2 [Angel of Mercy](https://web.archive.org/web/20090406000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAngel%5D+%5Bof%5D+%5BMercy%5D) 1 [Healing Salve](https://web.archive.org/web/20090406000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHealing%5D+%5BSalve%5D) 1 [Angelsong](https://web.archive.org/web/20090406000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAngelsong%5D) 2 [Otherworldly Journey](https://web.archive.org/web/20090406000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOtherworldly%5D+%5BJourney%5D) 1 [Pacifism](https://web.archive.org/web/20090406000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPacifism%5D) 2 [Marble Diamond](https://web.archive.org/web/20090406000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMarble%5D+%5BDiamond%5D) 
-
-##### Uncommon (15)
-
-2 [Secluded Steppe](https://web.archive.org/web/20090406000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSecluded%5D+%5BSteppe%5D) 2 [Icatian Priest](https://web.archive.org/web/20090406000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIcatian%5D+%5BPriest%5D) 1 [Angelic Protector](https://web.archive.org/web/20090406000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAngelic%5D+%5BProtector%5D) 2 [Serra Advocate](https://web.archive.org/web/20090406000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSerra%5D+%5BAdvocate%5D) 1 [Serra Angel](https://web.archive.org/web/20090406000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSerra%5D+%5BAngel%5D) 1 [Serra's Boon](https://web.archive.org/web/20090406000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSerra%5D+%5BBoon%5D) 1 [Angelic Benediction](https://web.archive.org/web/20090406000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAngelic%5D+%5BBenediction%5D) 2 [Faith's Fetters](https://web.archive.org/web/20090406000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFaith%5D+%5BFetters%5D) 1 [Serra's Embrace](https://web.archive.org/web/20090406000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSerra%5D+%5BEmbrace%5D) 1 [Righteous Cause](https://web.archive.org/web/20090406000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRighteous%5D+%5BCause%5D) 1 [Angel's Feather](https://web.archive.org/web/20090406000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAngel%5D+%5BFeather%5D) 
-
-##### Rare (3)
-
-1 [Twilight Shepherd](https://web.archive.org/web/20090406000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTwilight%5D+%5BShepherd%5D) 1 [Luminous Angel](https://web.archive.org/web/20090406000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLuminous%5D+%5BAngel%5D) 1 [Reya Dawnbringer](https://web.archive.org/web/20090406000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReya%5D+%5BDawnbringer%5D) 
-
-##### Mythic (1)
-
-1 [Akroma, Angel of Wrath](https://web.archive.org/web/20090406000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAkroma,%5D+%5BAngel%5D+%5Bof%5D+%5BWrath%5D) 
-
-60 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Secluded+Steppe)
-
-[Deal Another Hand](https://web.archive.org/web/20090406000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Serra%27s+Embrace)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Plains)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Marble+Diamond)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Angel%27s+Feather)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Serra+Advocate)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Luminous+Angel)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Plains)
-
-a:26:{i:0;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Secluded Steppe";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"2";}i:1;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Plains";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"24";}i:2;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:22:"Akroma, Angel of Wrath";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:3;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Icatian Priest";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";}i:4;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Angelic Page";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";}i:5;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Charging Paladin";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";}i:6;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Venerable Monk";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";}i:7;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Angelic Protector";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:8;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Serra Advocate";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";}i:9;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:22:"Sustainer of the Realm";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";}i:10;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Angel of Mercy";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";}i:11;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Serra Angel";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:12;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Twilight Shepherd";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:13;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Luminous Angel";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:14;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Reya Dawnbringer";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:15;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Healing Salve";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";}i:16;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Angelsong";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";}i:17;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Otherworldly Journey";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"2";}i:18;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Pacifism";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"1";}i:19;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Serra's Boon";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"1";}i:20;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Angelic Benediction";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"1";}i:21;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Faith's Fetters";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"2";}i:22;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Serra's Embrace";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"1";}i:23;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Righteous Cause";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"1";}i:24;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Angel's Feather";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"1";}i:25;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Marble Diamond";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"2";}} 
-
-#### Demonic
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (18)
-
-1 [Lord of the Pit](https://web.archive.org/web/20090406000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLord%5D+%5Bof%5D+%5Bthe%5D+%5BPit%5D) 1 [Abyssal Gatekeeper](https://web.archive.org/web/20090406000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAbyssal%5D+%5BGatekeeper%5D) 1 [Foul Imp](https://web.archive.org/web/20090406000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFoul%5D+%5BImp%5D) 1 [Daggerclaw Imp](https://web.archive.org/web/20090406000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDaggerclaw%5D+%5BImp%5D) 2 [Dusk Imp](https://web.archive.org/web/20090406000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDusk%5D+%5BImp%5D) 2 [Overeager Apprentice](https://web.archive.org/web/20090406000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOvereager%5D+%5BApprentice%5D) 1 [Stinkweed Imp](https://web.archive.org/web/20090406000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStinkweed%5D+%5BImp%5D) 1 [Soot Imp](https://web.archive.org/web/20090406000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoot%5D+%5BImp%5D) 2 [Demon's Jester](https://web.archive.org/web/20090406000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDemon%5D+%5BJester%5D) 1 [Souldrinker](https://web.archive.org/web/20090406000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSouldrinker%5D) 1 [Abyssal Specter](https://web.archive.org/web/20090406000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAbyssal%5D+%5BSpecter%5D) 1 [Cackling Imp](https://web.archive.org/web/20090406000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCackling%5D+%5BImp%5D) 1 [Fallen Angel](https://web.archive.org/web/20090406000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFallen%5D+%5BAngel%5D) 1 [Reiver Demon](https://web.archive.org/web/20090406000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReiver%5D+%5BDemon%5D) 1 [Kuro, Pitlord](https://web.archive.org/web/20090406000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKuro,%5D+%5BPitlord%5D) 
-
-##### Sorcery (7)
-
-1 [Duress](https://web.archive.org/web/20090406000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDuress%5D) 1 [Cruel Edict](https://web.archive.org/web/20090406000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCruel%5D+%5BEdict%5D) 1 [Demonic Tutor](https://web.archive.org/web/20090406000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDemonic%5D+%5BTutor%5D) 1 [Barter in Blood](https://web.archive.org/web/20090406000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBarter%5D+%5Bin%5D+%5BBlood%5D) 1 [Promise of Power](https://web.archive.org/web/20090406000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPromise%5D+%5Bof%5D+%5BPower%5D) 1 [Corrupt](https://web.archive.org/web/20090406000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCorrupt%5D) 1 [Consume Spirit](https://web.archive.org/web/20090406000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BConsume%5D+%5BSpirit%5D) 
-
-##### Instant (3)
-
-2 [Dark Ritual](https://web.archive.org/web/20090406000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDark%5D+%5BRitual%5D) 1 [Dark Banishing](https://web.archive.org/web/20090406000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDark%5D+%5BBanishing%5D) 
-
-##### Artifact (1)
-
-1 [Demon's Horn](https://web.archive.org/web/20090406000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDemon%5D+%5BHorn%5D) 
-
-##### Enchantment (5)
-
-2 [Unholy Strength](https://web.archive.org/web/20090406000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUnholy%5D+%5BStrength%5D) 1 [Oni Possession](https://web.archive.org/web/20090406000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOni%5D+%5BPossession%5D) 2 [Breeding Pit](https://web.archive.org/web/20090406000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBreeding%5D+%5BPit%5D) 
-
-##### Land (26)
-
-2 [Barren Moor](https://web.archive.org/web/20090406000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBarren%5D+%5BMoor%5D) 24 [Swamp](https://web.archive.org/web/20090406000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 
-
-60 Cards 
-
-##### Black (33)
-
-1 [Lord of the Pit](https://web.archive.org/web/20090406000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLord%5D+%5Bof%5D+%5Bthe%5D+%5BPit%5D) 1 [Abyssal Gatekeeper](https://web.archive.org/web/20090406000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAbyssal%5D+%5BGatekeeper%5D) 1 [Foul Imp](https://web.archive.org/web/20090406000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFoul%5D+%5BImp%5D) 1 [Daggerclaw Imp](https://web.archive.org/web/20090406000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDaggerclaw%5D+%5BImp%5D) 2 [Dusk Imp](https://web.archive.org/web/20090406000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDusk%5D+%5BImp%5D) 2 [Overeager Apprentice](https://web.archive.org/web/20090406000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOvereager%5D+%5BApprentice%5D) 1 [Stinkweed Imp](https://web.archive.org/web/20090406000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStinkweed%5D+%5BImp%5D) 1 [Soot Imp](https://web.archive.org/web/20090406000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoot%5D+%5BImp%5D) 2 [Demon's Jester](https://web.archive.org/web/20090406000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDemon%5D+%5BJester%5D) 1 [Souldrinker](https://web.archive.org/web/20090406000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSouldrinker%5D) 1 [Abyssal Specter](https://web.archive.org/web/20090406000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAbyssal%5D+%5BSpecter%5D) 1 [Cackling Imp](https://web.archive.org/web/20090406000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCackling%5D+%5BImp%5D) 1 [Fallen Angel](https://web.archive.org/web/20090406000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFallen%5D+%5BAngel%5D) 1 [Reiver Demon](https://web.archive.org/web/20090406000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReiver%5D+%5BDemon%5D) 1 [Kuro, Pitlord](https://web.archive.org/web/20090406000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKuro,%5D+%5BPitlord%5D) 2 [Dark Ritual](https://web.archive.org/web/20090406000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDark%5D+%5BRitual%5D) 1 [Duress](https://web.archive.org/web/20090406000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDuress%5D) 2 [Unholy Strength](https://web.archive.org/web/20090406000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUnholy%5D+%5BStrength%5D) 1 [Cruel Edict](https://web.archive.org/web/20090406000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCruel%5D+%5BEdict%5D) 1 [Demonic Tutor](https://web.archive.org/web/20090406000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDemonic%5D+%5BTutor%5D) 1 [Dark Banishing](https://web.archive.org/web/20090406000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDark%5D+%5BBanishing%5D) 1 [Oni Possession](https://web.archive.org/web/20090406000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOni%5D+%5BPossession%5D) 1 [Barter in Blood](https://web.archive.org/web/20090406000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBarter%5D+%5Bin%5D+%5BBlood%5D) 2 [Breeding Pit](https://web.archive.org/web/20090406000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBreeding%5D+%5BPit%5D) 1 [Promise of Power](https://web.archive.org/web/20090406000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPromise%5D+%5Bof%5D+%5BPower%5D) 1 [Corrupt](https://web.archive.org/web/20090406000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCorrupt%5D) 1 [Consume Spirit](https://web.archive.org/web/20090406000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BConsume%5D+%5BSpirit%5D) 
-
-##### Colorless (27)
-
-2 [Barren Moor](https://web.archive.org/web/20090406000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBarren%5D+%5BMoor%5D) 24 [Swamp](https://web.archive.org/web/20090406000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 1 [Demon's Horn](https://web.archive.org/web/20090406000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDemon%5D+%5BHorn%5D) 
-
-60 Cards 
-
-##### 1 (5)
-
-2 [Dark Ritual](https://web.archive.org/web/20090406000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDark%5D+%5BRitual%5D) 1 [Duress](https://web.archive.org/web/20090406000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDuress%5D) 2 [Unholy Strength](https://web.archive.org/web/20090406000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUnholy%5D+%5BStrength%5D) 
-
-##### 2 (6)
-
-1 [Abyssal Gatekeeper](https://web.archive.org/web/20090406000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAbyssal%5D+%5BGatekeeper%5D) 1 [Foul Imp](https://web.archive.org/web/20090406000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFoul%5D+%5BImp%5D) 1 [Cruel Edict](https://web.archive.org/web/20090406000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCruel%5D+%5BEdict%5D) 1 [Demonic Tutor](https://web.archive.org/web/20090406000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDemonic%5D+%5BTutor%5D) 1 [Consume Spirit](https://web.archive.org/web/20090406000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BConsume%5D+%5BSpirit%5D) 1 [Demon's Horn](https://web.archive.org/web/20090406000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDemon%5D+%5BHorn%5D) 
-
-##### 3 (9)
-
-1 [Daggerclaw Imp](https://web.archive.org/web/20090406000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDaggerclaw%5D+%5BImp%5D) 2 [Dusk Imp](https://web.archive.org/web/20090406000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDusk%5D+%5BImp%5D) 2 [Overeager Apprentice](https://web.archive.org/web/20090406000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOvereager%5D+%5BApprentice%5D) 1 [Stinkweed Imp](https://web.archive.org/web/20090406000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStinkweed%5D+%5BImp%5D) 1 [Soot Imp](https://web.archive.org/web/20090406000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoot%5D+%5BImp%5D) 1 [Dark Banishing](https://web.archive.org/web/20090406000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDark%5D+%5BBanishing%5D) 1 [Oni Possession](https://web.archive.org/web/20090406000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOni%5D+%5BPossession%5D) 
-
-##### 4 (8)
-
-2 [Demon's Jester](https://web.archive.org/web/20090406000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDemon%5D+%5BJester%5D) 1 [Souldrinker](https://web.archive.org/web/20090406000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSouldrinker%5D) 1 [Abyssal Specter](https://web.archive.org/web/20090406000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAbyssal%5D+%5BSpecter%5D) 1 [Cackling Imp](https://web.archive.org/web/20090406000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCackling%5D+%5BImp%5D) 1 [Barter in Blood](https://web.archive.org/web/20090406000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBarter%5D+%5Bin%5D+%5BBlood%5D) 2 [Breeding Pit](https://web.archive.org/web/20090406000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBreeding%5D+%5BPit%5D) 
-
-##### 5 (2)
-
-1 [Fallen Angel](https://web.archive.org/web/20090406000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFallen%5D+%5BAngel%5D) 1 [Promise of Power](https://web.archive.org/web/20090406000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPromise%5D+%5Bof%5D+%5BPower%5D) 
-
-##### 6 (1)
-
-1 [Corrupt](https://web.archive.org/web/20090406000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCorrupt%5D) 
-
-##### 7 (1)
-
-1 [Lord of the Pit](https://web.archive.org/web/20090406000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLord%5D+%5Bof%5D+%5Bthe%5D+%5BPit%5D) 
-
-##### 8 (1)
-
-1 [Reiver Demon](https://web.archive.org/web/20090406000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReiver%5D+%5BDemon%5D) 
-
-##### 9 (1)
-
-1 [Kuro, Pitlord](https://web.archive.org/web/20090406000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKuro,%5D+%5BPitlord%5D) 
-
-34 Cards 
-
-##### Common (38)
-
-24 [Swamp](https://web.archive.org/web/20090406000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 1 [Abyssal Gatekeeper](https://web.archive.org/web/20090406000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAbyssal%5D+%5BGatekeeper%5D) 1 [Foul Imp](https://web.archive.org/web/20090406000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFoul%5D+%5BImp%5D) 2 [Dusk Imp](https://web.archive.org/web/20090406000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDusk%5D+%5BImp%5D) 2 [Overeager Apprentice](https://web.archive.org/web/20090406000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOvereager%5D+%5BApprentice%5D) 1 [Stinkweed Imp](https://web.archive.org/web/20090406000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStinkweed%5D+%5BImp%5D) 2 [Demon's Jester](https://web.archive.org/web/20090406000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDemon%5D+%5BJester%5D) 1 [Cackling Imp](https://web.archive.org/web/20090406000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCackling%5D+%5BImp%5D) 1 [Duress](https://web.archive.org/web/20090406000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDuress%5D) 2 [Unholy Strength](https://web.archive.org/web/20090406000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUnholy%5D+%5BStrength%5D) 1 [Dark Banishing](https://web.archive.org/web/20090406000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDark%5D+%5BBanishing%5D) 
-
-##### Uncommon (15)
-
-2 [Barren Moor](https://web.archive.org/web/20090406000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBarren%5D+%5BMoor%5D) 1 [Daggerclaw Imp](https://web.archive.org/web/20090406000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDaggerclaw%5D+%5BImp%5D) 1 [Soot Imp](https://web.archive.org/web/20090406000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoot%5D+%5BImp%5D) 1 [Souldrinker](https://web.archive.org/web/20090406000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSouldrinker%5D) 1 [Abyssal Specter](https://web.archive.org/web/20090406000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAbyssal%5D+%5BSpecter%5D) 1 [Fallen Angel](https://web.archive.org/web/20090406000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFallen%5D+%5BAngel%5D) 1 [Cruel Edict](https://web.archive.org/web/20090406000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCruel%5D+%5BEdict%5D) 1 [Oni Possession](https://web.archive.org/web/20090406000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOni%5D+%5BPossession%5D) 1 [Barter in Blood](https://web.archive.org/web/20090406000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBarter%5D+%5Bin%5D+%5BBlood%5D) 2 [Breeding Pit](https://web.archive.org/web/20090406000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBreeding%5D+%5BPit%5D) 1 [Corrupt](https://web.archive.org/web/20090406000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCorrupt%5D) 1 [Consume Spirit](https://web.archive.org/web/20090406000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BConsume%5D+%5BSpirit%5D) 1 [Demon's Horn](https://web.archive.org/web/20090406000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDemon%5D+%5BHorn%5D) 
-
-##### Rare (6)
-
-1 [Lord of the Pit](https://web.archive.org/web/20090406000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLord%5D+%5Bof%5D+%5Bthe%5D+%5BPit%5D) 1 [Reiver Demon](https://web.archive.org/web/20090406000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReiver%5D+%5BDemon%5D) 1 [Kuro, Pitlord](https://web.archive.org/web/20090406000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKuro,%5D+%5BPitlord%5D) 2 [Dark Ritual](https://web.archive.org/web/20090406000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDark%5D+%5BRitual%5D) 1 [Promise of Power](https://web.archive.org/web/20090406000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPromise%5D+%5Bof%5D+%5BPower%5D) 
-
-##### Mythic (1)
-
-1 [Demonic Tutor](https://web.archive.org/web/20090406000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDemonic%5D+%5BTutor%5D) 
-
-60 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Barren+Moor)
-
-[Deal Another Hand](https://web.archive.org/web/20090406000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Soot+Imp)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Breeding+Pit)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Dusk+Imp)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Unholy+Strength)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Cruel+Edict)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Dark+Ritual)
-
-a:30:{i:0;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Barren Moor";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"2";}i:1;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:5:"Swamp";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"24";}i:2;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Lord of the Pit";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:3;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Abyssal Gatekeeper";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:4;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Foul Imp";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:5;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Daggerclaw Imp";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:6;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Dusk Imp";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";}i:7;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Overeager Apprentice";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";}i:8;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Stinkweed Imp";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:9;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Soot Imp";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:10;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Demon's Jester";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";}i:11;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Souldrinker";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:12;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Abyssal Specter";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:13;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Cackling Imp";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:14;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Fallen Angel";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:15;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Reiver Demon";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:16;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Kuro, Pitlord";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:17;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Dark Ritual";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"2";}i:18;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Duress";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";}i:19;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Unholy Strength";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"2";}i:20;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Cruel Edict";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";}i:21;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Demonic Tutor";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";}i:22;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Dark Banishing";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";}i:23;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Oni Possession";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"1";}i:24;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Barter in Blood";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";}i:25;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Breeding Pit";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"2";}i:26;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Promise of Power";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";}i:27;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:7:"Corrupt";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";}i:28;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Consume Spirit";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";}i:29;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Demon's Horn";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"1";}}
+<section class="archive-deck" data-deck id="divine">
+<h2>Divine</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (20)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAkroma,%5D+%5BAngel%5D+%5Bof%5D+%5BWrath%5D">Akroma, Angel of Wrath</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIcatian%5D+%5BPriest%5D">Icatian Priest</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAngelic%5D+%5BPage%5D">Angelic Page</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCharging%5D+%5BPaladin%5D">Charging Paladin</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVenerable%5D+%5BMonk%5D">Venerable Monk</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAngelic%5D+%5BProtector%5D">Angelic Protector</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSerra%5D+%5BAdvocate%5D">Serra Advocate</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSustainer%5D+%5Bof%5D+%5Bthe%5D+%5BRealm%5D">Sustainer of the Realm</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAngel%5D+%5Bof%5D+%5BMercy%5D">Angel of Mercy</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSerra%5D+%5BAngel%5D">Serra Angel</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTwilight%5D+%5BShepherd%5D">Twilight Shepherd</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLuminous%5D+%5BAngel%5D">Luminous Angel</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReya%5D+%5BDawnbringer%5D">Reya Dawnbringer</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (4)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHealing%5D+%5BSalve%5D">Healing Salve</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAngelsong%5D">Angelsong</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOtherworldly%5D+%5BJourney%5D">Otherworldly Journey</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (3)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAngel%5D+%5BFeather%5D">Angel's Feather</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMarble%5D+%5BDiamond%5D">Marble Diamond</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (7)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPacifism%5D">Pacifism</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSerra%5D+%5BBoon%5D">Serra's Boon</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAngelic%5D+%5BBenediction%5D">Angelic Benediction</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFaith%5D+%5BFetters%5D">Faith's Fetters</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSerra%5D+%5BEmbrace%5D">Serra's Embrace</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRighteous%5D+%5BCause%5D">Righteous Cause</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (26)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSecluded%5D+%5BSteppe%5D">Secluded Steppe</a></li>
+<li data-quantity="24"><span class="archive-deck-quantity">24</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D">Plains</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
+
+<section class="archive-deck" data-deck id="demonic">
+<h2>Demonic</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (18)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLord%5D+%5Bof%5D+%5Bthe%5D+%5BPit%5D">Lord of the Pit</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAbyssal%5D+%5BGatekeeper%5D">Abyssal Gatekeeper</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFoul%5D+%5BImp%5D">Foul Imp</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDaggerclaw%5D+%5BImp%5D">Daggerclaw Imp</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDusk%5D+%5BImp%5D">Dusk Imp</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOvereager%5D+%5BApprentice%5D">Overeager Apprentice</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStinkweed%5D+%5BImp%5D">Stinkweed Imp</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoot%5D+%5BImp%5D">Soot Imp</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDemon%5D+%5BJester%5D">Demon's Jester</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSouldrinker%5D">Souldrinker</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAbyssal%5D+%5BSpecter%5D">Abyssal Specter</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCackling%5D+%5BImp%5D">Cackling Imp</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFallen%5D+%5BAngel%5D">Fallen Angel</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReiver%5D+%5BDemon%5D">Reiver Demon</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKuro,%5D+%5BPitlord%5D">Kuro, Pitlord</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (7)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDuress%5D">Duress</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCruel%5D+%5BEdict%5D">Cruel Edict</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDemonic%5D+%5BTutor%5D">Demonic Tutor</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBarter%5D+%5Bin%5D+%5BBlood%5D">Barter in Blood</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPromise%5D+%5Bof%5D+%5BPower%5D">Promise of Power</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCorrupt%5D">Corrupt</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BConsume%5D+%5BSpirit%5D">Consume Spirit</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (3)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDark%5D+%5BRitual%5D">Dark Ritual</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDark%5D+%5BBanishing%5D">Dark Banishing</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (1)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDemon%5D+%5BHorn%5D">Demon's Horn</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (5)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUnholy%5D+%5BStrength%5D">Unholy Strength</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOni%5D+%5BPossession%5D">Oni Possession</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBreeding%5D+%5BPit%5D">Breeding Pit</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (26)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBarren%5D+%5BMoor%5D">Barren Moor</a></li>
+<li data-quantity="24"><span class="archive-deck-quantity">24</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D">Swamp</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>

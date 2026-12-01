@@ -77,105 +77,66 @@ From there red dried up immediately however, so Sam settled comfortably into a v
 
 During the build phase Sam tried several builds to see if he could play one or both of the red cards, but in the end the deck looked too good to risk that kind of mana trouble.
 
-#### Sam Gomersall
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (18)
-
-1 [Callous Deceiver](https://web.archive.org/web/20050708000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCallous%5D+%5BDeceiver%5D) 1 [Meloku the Clouded Mirror](https://web.archive.org/web/20050708000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMeloku%5D+%5Bthe%5D+%5BClouded%5D+%5BMirror%5D) 1 [Soratami Rainshaper](https://web.archive.org/web/20050708000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoratami%5D+%5BRainshaper%5D) 1 [Moss Kami](https://web.archive.org/web/20050708000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMoss%5D+%5BKami%5D) 1 [Orochi Sustainer](https://web.archive.org/web/20050708000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOrochi%5D+%5BSustainer%5D) 1 [Mistblade Shinobi](https://web.archive.org/web/20050708000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMistblade%5D+%5BShinobi%5D) 1 [Ninja of the Deep Hours](https://web.archive.org/web/20050708000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNinja%5D+%5Bof%5D+%5Bthe%5D+%5BDeep%5D+%5BHours%5D) 1 [Teardrop Kami](https://web.archive.org/web/20050708000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTeardrop%5D+%5BKami%5D) 1 [Forked-Branch Garami](https://web.archive.org/web/20050708000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForked-Branch%5D+%5BGarami%5D) 1 [Gnarled Mass](https://web.archive.org/web/20050708000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGnarled%5D+%5BMass%5D) 1 [Matsu-Tribe Sniper](https://web.archive.org/web/20050708000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMatsu-Tribe%5D+%5BSniper%5D) 1 [Petalmane Baku](https://web.archive.org/web/20050708000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPetalmane%5D+%5BBaku%5D) 1 [Sakura-Tribe Springcaller](https://web.archive.org/web/20050708000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSakura-Tribe%5D+%5BSpringcaller%5D) 1 [Descendant of Soramaro](https://web.archive.org/web/20050708000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDescendant%5D+%5Bof%5D+%5BSoramaro%5D) 1 [Dreamcatcher](https://web.archive.org/web/20050708000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDreamcatcher%5D) 1 [Kiri-Onna](https://web.archive.org/web/20050708000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKiri-Onna%5D) 1 [Moonbow Illusionist](https://web.archive.org/web/20050708000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMoonbow%5D+%5BIllusionist%5D) 1 [Okina Nightwatch](https://web.archive.org/web/20050708000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOkina%5D+%5BNightwatch%5D) 
-
-##### Sorcery (2)
-
-1 [Kodama's Reach](https://web.archive.org/web/20050708000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKodama%5D+%5BReach%5D) 1 [Time of Need](https://web.archive.org/web/20050708000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTime%5D+%5Bof%5D+%5BNeed%5D) 
-
-##### Instant (1)
-
-1 [Inner Calm, Outer Strength](https://web.archive.org/web/20050708000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInner%5D+%5BCalm,%5D+%5BOuter%5D+%5BStrength%5D) 
-
-##### Enchantment (2)
-
-1 [Serpent Skin](https://web.archive.org/web/20050708000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSerpent%5D+%5BSkin%5D) 1 [Phantom Wings](https://web.archive.org/web/20050708000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPhantom%5D+%5BWings%5D) 
-
-##### Land (17)
-
-9 [Forest](https://web.archive.org/web/20050708000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 8 [Island](https://web.archive.org/web/20050708000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 
-
-40 Cards 
-
-##### Blue (11)
-
-1 [Callous Deceiver](https://web.archive.org/web/20050708000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCallous%5D+%5BDeceiver%5D) 1 [Meloku the Clouded Mirror](https://web.archive.org/web/20050708000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMeloku%5D+%5Bthe%5D+%5BClouded%5D+%5BMirror%5D) 1 [Soratami Rainshaper](https://web.archive.org/web/20050708000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoratami%5D+%5BRainshaper%5D) 1 [Mistblade Shinobi](https://web.archive.org/web/20050708000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMistblade%5D+%5BShinobi%5D) 1 [Ninja of the Deep Hours](https://web.archive.org/web/20050708000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNinja%5D+%5Bof%5D+%5Bthe%5D+%5BDeep%5D+%5BHours%5D) 1 [Teardrop Kami](https://web.archive.org/web/20050708000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTeardrop%5D+%5BKami%5D) 1 [Descendant of Soramaro](https://web.archive.org/web/20050708000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDescendant%5D+%5Bof%5D+%5BSoramaro%5D) 1 [Dreamcatcher](https://web.archive.org/web/20050708000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDreamcatcher%5D) 1 [Kiri-Onna](https://web.archive.org/web/20050708000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKiri-Onna%5D) 1 [Moonbow Illusionist](https://web.archive.org/web/20050708000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMoonbow%5D+%5BIllusionist%5D) 1 [Phantom Wings](https://web.archive.org/web/20050708000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPhantom%5D+%5BWings%5D) 
-
-##### Green (12)
-
-1 [Moss Kami](https://web.archive.org/web/20050708000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMoss%5D+%5BKami%5D) 1 [Orochi Sustainer](https://web.archive.org/web/20050708000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOrochi%5D+%5BSustainer%5D) 1 [Forked-Branch Garami](https://web.archive.org/web/20050708000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForked-Branch%5D+%5BGarami%5D) 1 [Gnarled Mass](https://web.archive.org/web/20050708000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGnarled%5D+%5BMass%5D) 1 [Matsu-Tribe Sniper](https://web.archive.org/web/20050708000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMatsu-Tribe%5D+%5BSniper%5D) 1 [Petalmane Baku](https://web.archive.org/web/20050708000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPetalmane%5D+%5BBaku%5D) 1 [Sakura-Tribe Springcaller](https://web.archive.org/web/20050708000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSakura-Tribe%5D+%5BSpringcaller%5D) 1 [Okina Nightwatch](https://web.archive.org/web/20050708000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOkina%5D+%5BNightwatch%5D) 1 [Kodama's Reach](https://web.archive.org/web/20050708000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKodama%5D+%5BReach%5D) 1 [Serpent Skin](https://web.archive.org/web/20050708000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSerpent%5D+%5BSkin%5D) 1 [Time of Need](https://web.archive.org/web/20050708000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTime%5D+%5Bof%5D+%5BNeed%5D) 1 [Inner Calm, Outer Strength](https://web.archive.org/web/20050708000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInner%5D+%5BCalm,%5D+%5BOuter%5D+%5BStrength%5D) 
-
-##### Colorless (17)
-
-9 [Forest](https://web.archive.org/web/20050708000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 8 [Island](https://web.archive.org/web/20050708000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 
-
-40 Cards 
-
-##### 1 (2)
-
-1 [Teardrop Kami](https://web.archive.org/web/20050708000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTeardrop%5D+%5BKami%5D) 1 [Dreamcatcher](https://web.archive.org/web/20050708000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDreamcatcher%5D) 
-
-##### 2 (5)
-
-1 [Orochi Sustainer](https://web.archive.org/web/20050708000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOrochi%5D+%5BSustainer%5D) 1 [Matsu-Tribe Sniper](https://web.archive.org/web/20050708000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMatsu-Tribe%5D+%5BSniper%5D) 1 [Petalmane Baku](https://web.archive.org/web/20050708000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPetalmane%5D+%5BBaku%5D) 1 [Time of Need](https://web.archive.org/web/20050708000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTime%5D+%5Bof%5D+%5BNeed%5D) 1 [Phantom Wings](https://web.archive.org/web/20050708000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPhantom%5D+%5BWings%5D) 
-
-##### 3 (8)
-
-1 [Callous Deceiver](https://web.archive.org/web/20050708000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCallous%5D+%5BDeceiver%5D) 1 [Soratami Rainshaper](https://web.archive.org/web/20050708000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoratami%5D+%5BRainshaper%5D) 1 [Mistblade Shinobi](https://web.archive.org/web/20050708000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMistblade%5D+%5BShinobi%5D) 1 [Gnarled Mass](https://web.archive.org/web/20050708000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGnarled%5D+%5BMass%5D) 1 [Moonbow Illusionist](https://web.archive.org/web/20050708000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMoonbow%5D+%5BIllusionist%5D) 1 [Kodama's Reach](https://web.archive.org/web/20050708000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKodama%5D+%5BReach%5D) 1 [Serpent Skin](https://web.archive.org/web/20050708000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSerpent%5D+%5BSkin%5D) 1 [Inner Calm, Outer Strength](https://web.archive.org/web/20050708000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInner%5D+%5BCalm,%5D+%5BOuter%5D+%5BStrength%5D) 
-
-##### 4 (3)
-
-1 [Ninja of the Deep Hours](https://web.archive.org/web/20050708000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNinja%5D+%5Bof%5D+%5Bthe%5D+%5BDeep%5D+%5BHours%5D) 1 [Sakura-Tribe Springcaller](https://web.archive.org/web/20050708000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSakura-Tribe%5D+%5BSpringcaller%5D) 1 [Descendant of Soramaro](https://web.archive.org/web/20050708000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDescendant%5D+%5Bof%5D+%5BSoramaro%5D) 
-
-##### 5 (4)
-
-1 [Meloku the Clouded Mirror](https://web.archive.org/web/20050708000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMeloku%5D+%5Bthe%5D+%5BClouded%5D+%5BMirror%5D) 1 [Forked-Branch Garami](https://web.archive.org/web/20050708000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForked-Branch%5D+%5BGarami%5D) 1 [Kiri-Onna](https://web.archive.org/web/20050708000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKiri-Onna%5D) 1 [Okina Nightwatch](https://web.archive.org/web/20050708000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOkina%5D+%5BNightwatch%5D) 
-
-##### 6 (1)
-
-1 [Moss Kami](https://web.archive.org/web/20050708000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMoss%5D+%5BKami%5D) 
-
-23 Cards 
-
-##### Common (37)
-
-9 [Forest](https://web.archive.org/web/20050708000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 8 [Island](https://web.archive.org/web/20050708000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 1 [Callous Deceiver](https://web.archive.org/web/20050708000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCallous%5D+%5BDeceiver%5D) 1 [Soratami Rainshaper](https://web.archive.org/web/20050708000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoratami%5D+%5BRainshaper%5D) 1 [Moss Kami](https://web.archive.org/web/20050708000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMoss%5D+%5BKami%5D) 1 [Orochi Sustainer](https://web.archive.org/web/20050708000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOrochi%5D+%5BSustainer%5D) 1 [Mistblade Shinobi](https://web.archive.org/web/20050708000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMistblade%5D+%5BShinobi%5D) 1 [Ninja of the Deep Hours](https://web.archive.org/web/20050708000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNinja%5D+%5Bof%5D+%5Bthe%5D+%5BDeep%5D+%5BHours%5D) 1 [Teardrop Kami](https://web.archive.org/web/20050708000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTeardrop%5D+%5BKami%5D) 1 [Gnarled Mass](https://web.archive.org/web/20050708000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGnarled%5D+%5BMass%5D) 1 [Matsu-Tribe Sniper](https://web.archive.org/web/20050708000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMatsu-Tribe%5D+%5BSniper%5D) 1 [Petalmane Baku](https://web.archive.org/web/20050708000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPetalmane%5D+%5BBaku%5D) 1 [Sakura-Tribe Springcaller](https://web.archive.org/web/20050708000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSakura-Tribe%5D+%5BSpringcaller%5D) 1 [Descendant of Soramaro](https://web.archive.org/web/20050708000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDescendant%5D+%5Bof%5D+%5BSoramaro%5D) 1 [Dreamcatcher](https://web.archive.org/web/20050708000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDreamcatcher%5D) 1 [Moonbow Illusionist](https://web.archive.org/web/20050708000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMoonbow%5D+%5BIllusionist%5D) 1 [Okina Nightwatch](https://web.archive.org/web/20050708000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOkina%5D+%5BNightwatch%5D) 1 [Kodama's Reach](https://web.archive.org/web/20050708000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKodama%5D+%5BReach%5D) 1 [Serpent Skin](https://web.archive.org/web/20050708000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSerpent%5D+%5BSkin%5D) 1 [Time of Need](https://web.archive.org/web/20050708000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTime%5D+%5Bof%5D+%5BNeed%5D) 1 [Phantom Wings](https://web.archive.org/web/20050708000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPhantom%5D+%5BWings%5D) 1 [Inner Calm, Outer Strength](https://web.archive.org/web/20050708000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInner%5D+%5BCalm,%5D+%5BOuter%5D+%5BStrength%5D) 
-
-##### Uncommon (2)
-
-1 [Forked-Branch Garami](https://web.archive.org/web/20050708000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForked-Branch%5D+%5BGarami%5D) 1 [Kiri-Onna](https://web.archive.org/web/20050708000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKiri-Onna%5D) 
-
-##### Rare (1)
-
-1 [Meloku the Clouded Mirror](https://web.archive.org/web/20050708000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMeloku%5D+%5Bthe%5D+%5BClouded%5D+%5BMirror%5D) 
-
-40 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-
-[Deal Another Hand](https://web.archive.org/web/20050708000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mistblade+Shinobi)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forked-Branch+Garami)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Meloku+the+Clouded+Mirror)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-
-a:25:{i:0;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"9";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Forest";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"8";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Island";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Callous Deceiver";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:25:"Meloku the Clouded Mirror";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Soratami Rainshaper";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Moss Kami";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Orochi Sustainer";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Mistblade Shinobi";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:23:"Ninja of the Deep Hours";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Teardrop Kami";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Forked-Branch Garami";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Gnarled Mass";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Matsu-Tribe Sniper";s:22:"field\_card\_image\_front";a:0:{}}}i:13;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Petalmane Baku";s:22:"field\_card\_image\_front";a:0:{}}}i:14;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:25:"Sakura-Tribe Springcaller";s:22:"field\_card\_image\_front";a:0:{}}}i:15;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:22:"Descendant of Soramaro";s:22:"field\_card\_image\_front";a:0:{}}}i:16;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Dreamcatcher";s:22:"field\_card\_image\_front";a:0:{}}}i:17;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Kiri-Onna";s:22:"field\_card\_image\_front";a:0:{}}}i:18;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Moonbow Illusionist";s:22:"field\_card\_image\_front";a:0:{}}}i:19;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Okina Nightwatch";s:22:"field\_card\_image\_front";a:0:{}}}i:20;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Kodama's Reach";s:22:"field\_card\_image\_front";a:0:{}}}i:21;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Serpent Skin";s:22:"field\_card\_image\_front";a:0:{}}}i:22;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Time of Need";s:22:"field\_card\_image\_front";a:0:{}}}i:23;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Phantom Wings";s:22:"field\_card\_image\_front";a:0:{}}}i:24;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:26:"Inner Calm, Outer Strength";s:22:"field\_card\_image\_front";a:0:{}}}} 
+<section class="archive-deck" data-deck id="sam_gomersall">
+<h2>Sam Gomersall</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (40)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (18)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCallous%5D+%5BDeceiver%5D">Callous Deceiver</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMeloku%5D+%5Bthe%5D+%5BClouded%5D+%5BMirror%5D">Meloku the Clouded Mirror</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoratami%5D+%5BRainshaper%5D">Soratami Rainshaper</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMoss%5D+%5BKami%5D">Moss Kami</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOrochi%5D+%5BSustainer%5D">Orochi Sustainer</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMistblade%5D+%5BShinobi%5D">Mistblade Shinobi</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNinja%5D+%5Bof%5D+%5Bthe%5D+%5BDeep%5D+%5BHours%5D">Ninja of the Deep Hours</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTeardrop%5D+%5BKami%5D">Teardrop Kami</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForked-Branch%5D+%5BGarami%5D">Forked-Branch Garami</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGnarled%5D+%5BMass%5D">Gnarled Mass</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMatsu-Tribe%5D+%5BSniper%5D">Matsu-Tribe Sniper</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPetalmane%5D+%5BBaku%5D">Petalmane Baku</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSakura-Tribe%5D+%5BSpringcaller%5D">Sakura-Tribe Springcaller</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDescendant%5D+%5Bof%5D+%5BSoramaro%5D">Descendant of Soramaro</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDreamcatcher%5D">Dreamcatcher</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKiri-Onna%5D">Kiri-Onna</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMoonbow%5D+%5BIllusionist%5D">Moonbow Illusionist</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOkina%5D+%5BNightwatch%5D">Okina Nightwatch</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (2)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKodama%5D+%5BReach%5D">Kodama's Reach</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTime%5D+%5Bof%5D+%5BNeed%5D">Time of Need</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (1)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInner%5D+%5BCalm,%5D+%5BOuter%5D+%5BStrength%5D">Inner Calm, Outer Strength</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (2)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSerpent%5D+%5BSkin%5D">Serpent Skin</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPhantom%5D+%5BWings%5D">Phantom Wings</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (17)</h4>
+<ul>
+<li data-quantity="9"><span class="archive-deck-quantity">9</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D">Forest</a></li>
+<li data-quantity="8"><span class="archive-deck-quantity">8</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D">Island</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 After he was done building the deck and had turned in his decklist, I grabbed him for a few minutes to pick his brain on the draft and get his opinions on the format itself. For starters, I asked why he was so notorious as a drafter, and he responded that it had to be his love of cards that others just don't see in the same light. In particular he quickly pointed to [Petalmane Baku](https://web.archive.org/web/20050708000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Petalmane+Baku). "I just *love* that card! I *really* love creatures with low casting costs, and I just never seem to get screwed when I have that guy in play. I know other people will play it, but they don't love it the way I do."
 

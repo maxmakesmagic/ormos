@@ -148,117 +148,71 @@ Here in Yokohama, the resolution of the mystery requires even less Columbo'ing. 
 
 Randy Buehler is now demanding complete accountability from the blog writers. The flawless Director of Magic R&D saw me pat myself on the back Wednesday, but he read that I called Kenji's deck uh… awful earlier and ran up to me gleefully after Round 8, exclaiming that Tsumura was now 2-0, so his deck couldn't possibly be very bad. Fine, I said, I'll show the deck to the people and let them decide.
 
-#### Kenji Tsumura
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (12)
-
-1 [Glass Golem](https://web.archive.org/web/20051201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGlass%5D+%5BGolem%5D) 1 [Greater Mossdog](https://web.archive.org/web/20051201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGreater%5D+%5BMossdog%5D) 1 [Dowsing Shaman](https://web.archive.org/web/20051201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDowsing%5D+%5BShaman%5D) 1 [Bramble Elemental](https://web.archive.org/web/20051201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBramble%5D+%5BElemental%5D) 1 [Golgari Brownscale](https://web.archive.org/web/20051201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGolgari%5D+%5BBrownscale%5D) 1 [Golgari Rotwurm](https://web.archive.org/web/20051201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGolgari%5D+%5BRotwurm%5D) 1 [Mortipede](https://web.archive.org/web/20051201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMortipede%5D) 2 [Thoughtpicker Witch](https://web.archive.org/web/20051201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThoughtpicker%5D+%5BWitch%5D) 1 [Sadistic Augermage](https://web.archive.org/web/20051201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSadistic%5D+%5BAugermage%5D) 1 [Lurking Informant](https://web.archive.org/web/20051201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLurking%5D+%5BInformant%5D) 1 [Netherborn Phalanx](https://web.archive.org/web/20051201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNetherborn%5D+%5BPhalanx%5D) 
-
-##### Sorcery (2)
-
-1 [Recollect](https://web.archive.org/web/20051201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRecollect%5D) 1 [Brainspoil](https://web.archive.org/web/20051201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrainspoil%5D) 
-
-##### Instant (2)
-
-1 [Darkblast](https://web.archive.org/web/20051201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDarkblast%5D) 1 [Disembowel](https://web.archive.org/web/20051201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDisembowel%5D) 
-
-##### Artifact (2)
-
-1 [Plague Boiler](https://web.archive.org/web/20051201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlague%5D+%5BBoiler%5D) 1 [Boros Signet](https://web.archive.org/web/20051201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBoros%5D+%5BSignet%5D) 
-
-##### Enchantment (5)
-
-2 [Galvanic Arc](https://web.archive.org/web/20051201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGalvanic%5D+%5BArc%5D) 1 [Privileged Position](https://web.archive.org/web/20051201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPrivileged%5D+%5BPosition%5D) 1 [Moldervine Cloak](https://web.archive.org/web/20051201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMoldervine%5D+%5BCloak%5D) 1 [Fists of Ironwood](https://web.archive.org/web/20051201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFists%5D+%5Bof%5D+%5BIronwood%5D) 
-
-##### Land (17)
-
-2 [Golgari Rot Farm](https://web.archive.org/web/20051201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGolgari%5D+%5BRot%5D+%5BFarm%5D) 7 [Forest](https://web.archive.org/web/20051201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 3 [Mountain](https://web.archive.org/web/20051201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 5 [Swamp](https://web.archive.org/web/20051201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 
-
-40 Cards 
-
-##### Black (8)
-
-1 [Mortipede](https://web.archive.org/web/20051201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMortipede%5D) 2 [Thoughtpicker Witch](https://web.archive.org/web/20051201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThoughtpicker%5D+%5BWitch%5D) 1 [Sadistic Augermage](https://web.archive.org/web/20051201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSadistic%5D+%5BAugermage%5D) 1 [Netherborn Phalanx](https://web.archive.org/web/20051201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNetherborn%5D+%5BPhalanx%5D) 1 [Darkblast](https://web.archive.org/web/20051201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDarkblast%5D) 1 [Disembowel](https://web.archive.org/web/20051201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDisembowel%5D) 1 [Brainspoil](https://web.archive.org/web/20051201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrainspoil%5D) 
-
-##### Red (2)
-
-2 [Galvanic Arc](https://web.archive.org/web/20051201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGalvanic%5D+%5BArc%5D) 
-
-##### Green (7)
-
-1 [Greater Mossdog](https://web.archive.org/web/20051201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGreater%5D+%5BMossdog%5D) 1 [Dowsing Shaman](https://web.archive.org/web/20051201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDowsing%5D+%5BShaman%5D) 1 [Bramble Elemental](https://web.archive.org/web/20051201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBramble%5D+%5BElemental%5D) 1 [Golgari Brownscale](https://web.archive.org/web/20051201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGolgari%5D+%5BBrownscale%5D) 1 [Moldervine Cloak](https://web.archive.org/web/20051201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMoldervine%5D+%5BCloak%5D) 1 [Fists of Ironwood](https://web.archive.org/web/20051201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFists%5D+%5Bof%5D+%5BIronwood%5D) 1 [Recollect](https://web.archive.org/web/20051201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRecollect%5D) 
-
-##### Multi colored (3)
-
-1 [Golgari Rotwurm](https://web.archive.org/web/20051201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGolgari%5D+%5BRotwurm%5D) 1 [Lurking Informant](https://web.archive.org/web/20051201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLurking%5D+%5BInformant%5D) 1 [Privileged Position](https://web.archive.org/web/20051201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPrivileged%5D+%5BPosition%5D) 
-
-##### Colorless (20)
-
-2 [Golgari Rot Farm](https://web.archive.org/web/20051201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGolgari%5D+%5BRot%5D+%5BFarm%5D) 7 [Forest](https://web.archive.org/web/20051201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 3 [Mountain](https://web.archive.org/web/20051201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 5 [Swamp](https://web.archive.org/web/20051201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 1 [Glass Golem](https://web.archive.org/web/20051201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGlass%5D+%5BGolem%5D) 1 [Plague Boiler](https://web.archive.org/web/20051201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlague%5D+%5BBoiler%5D) 1 [Boros Signet](https://web.archive.org/web/20051201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBoros%5D+%5BSignet%5D) 
-
-40 Cards 
-
-##### 1 (4)
-
-2 [Thoughtpicker Witch](https://web.archive.org/web/20051201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThoughtpicker%5D+%5BWitch%5D) 1 [Darkblast](https://web.archive.org/web/20051201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDarkblast%5D) 1 [Disembowel](https://web.archive.org/web/20051201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDisembowel%5D) 
-
-##### 2 (3)
-
-1 [Lurking Informant](https://web.archive.org/web/20051201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLurking%5D+%5BInformant%5D) 1 [Boros Signet](https://web.archive.org/web/20051201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBoros%5D+%5BSignet%5D) 1 [Fists of Ironwood](https://web.archive.org/web/20051201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFists%5D+%5Bof%5D+%5BIronwood%5D) 
-
-##### 3 (7)
-
-1 [Golgari Brownscale](https://web.archive.org/web/20051201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGolgari%5D+%5BBrownscale%5D) 1 [Sadistic Augermage](https://web.archive.org/web/20051201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSadistic%5D+%5BAugermage%5D) 2 [Galvanic Arc](https://web.archive.org/web/20051201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGalvanic%5D+%5BArc%5D) 1 [Plague Boiler](https://web.archive.org/web/20051201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlague%5D+%5BBoiler%5D) 1 [Moldervine Cloak](https://web.archive.org/web/20051201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMoldervine%5D+%5BCloak%5D) 1 [Recollect](https://web.archive.org/web/20051201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRecollect%5D) 
-
-##### 4 (2)
-
-1 [Greater Mossdog](https://web.archive.org/web/20051201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGreater%5D+%5BMossdog%5D) 1 [Mortipede](https://web.archive.org/web/20051201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMortipede%5D) 
-
-##### 5 (6)
-
-1 [Glass Golem](https://web.archive.org/web/20051201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGlass%5D+%5BGolem%5D) 1 [Dowsing Shaman](https://web.archive.org/web/20051201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDowsing%5D+%5BShaman%5D) 1 [Bramble Elemental](https://web.archive.org/web/20051201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBramble%5D+%5BElemental%5D) 1 [Golgari Rotwurm](https://web.archive.org/web/20051201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGolgari%5D+%5BRotwurm%5D) 1 [Privileged Position](https://web.archive.org/web/20051201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPrivileged%5D+%5BPosition%5D) 1 [Brainspoil](https://web.archive.org/web/20051201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrainspoil%5D) 
-
-##### 6 (1)
-
-1 [Netherborn Phalanx](https://web.archive.org/web/20051201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNetherborn%5D+%5BPhalanx%5D) 
-
-23 Cards 
-
-##### Common (30)
-
-7 [Forest](https://web.archive.org/web/20051201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 3 [Mountain](https://web.archive.org/web/20051201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 5 [Swamp](https://web.archive.org/web/20051201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 1 [Greater Mossdog](https://web.archive.org/web/20051201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGreater%5D+%5BMossdog%5D) 1 [Bramble Elemental](https://web.archive.org/web/20051201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBramble%5D+%5BElemental%5D) 1 [Golgari Brownscale](https://web.archive.org/web/20051201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGolgari%5D+%5BBrownscale%5D) 1 [Golgari Rotwurm](https://web.archive.org/web/20051201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGolgari%5D+%5BRotwurm%5D) 1 [Mortipede](https://web.archive.org/web/20051201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMortipede%5D) 2 [Thoughtpicker Witch](https://web.archive.org/web/20051201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThoughtpicker%5D+%5BWitch%5D) 1 [Sadistic Augermage](https://web.archive.org/web/20051201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSadistic%5D+%5BAugermage%5D) 1 [Lurking Informant](https://web.archive.org/web/20051201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLurking%5D+%5BInformant%5D) 2 [Galvanic Arc](https://web.archive.org/web/20051201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGalvanic%5D+%5BArc%5D) 1 [Moldervine Cloak](https://web.archive.org/web/20051201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMoldervine%5D+%5BCloak%5D) 1 [Fists of Ironwood](https://web.archive.org/web/20051201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFists%5D+%5Bof%5D+%5BIronwood%5D) 1 [Disembowel](https://web.archive.org/web/20051201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDisembowel%5D) 1 [Brainspoil](https://web.archive.org/web/20051201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrainspoil%5D) 
-
-##### Uncommon (8)
-
-2 [Golgari Rot Farm](https://web.archive.org/web/20051201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGolgari%5D+%5BRot%5D+%5BFarm%5D) 1 [Glass Golem](https://web.archive.org/web/20051201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGlass%5D+%5BGolem%5D) 1 [Dowsing Shaman](https://web.archive.org/web/20051201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDowsing%5D+%5BShaman%5D) 1 [Netherborn Phalanx](https://web.archive.org/web/20051201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNetherborn%5D+%5BPhalanx%5D) 1 [Boros Signet](https://web.archive.org/web/20051201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBoros%5D+%5BSignet%5D) 1 [Recollect](https://web.archive.org/web/20051201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRecollect%5D) 1 [Darkblast](https://web.archive.org/web/20051201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDarkblast%5D) 
-
-##### Rare (2)
-
-1 [Plague Boiler](https://web.archive.org/web/20051201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlague%5D+%5BBoiler%5D) 1 [Privileged Position](https://web.archive.org/web/20051201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPrivileged%5D+%5BPosition%5D) 
-
-40 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Golgari+Rot+Farm)
-
-[Deal Another Hand](https://web.archive.org/web/20051201000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Netherborn+Phalanx)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Privileged+Position)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-
-a:25:{i:0;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Golgari Rot Farm";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"2";}i:1;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Forest";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"7";}i:2;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Mountain";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"3";}i:3;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:5:"Swamp";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"5";}i:4;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Glass Golem";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:5;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Greater Mossdog";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:6;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Dowsing Shaman";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:7;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Bramble Elemental";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:8;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Golgari Brownscale";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:9;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Golgari Rotwurm";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:10;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Mortipede";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:11;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Thoughtpicker Witch";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";}i:12;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Sadistic Augermage";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:13;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Lurking Informant";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:14;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Netherborn Phalanx";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:15;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Galvanic Arc";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"2";}i:16;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Plague Boiler";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"1";}i:17;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Boros Signet";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"1";}i:18;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Privileged Position";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"1";}i:19;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Moldervine Cloak";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"1";}i:20;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Fists of Ironwood";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"1";}i:21;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Recollect";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";}i:22;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Darkblast";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";}i:23;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Disembowel";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";}i:24;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Brainspoil";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";}} 
+<section class="archive-deck" data-deck id="kenji_tsumura">
+<h2>Kenji Tsumura</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (40)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (12)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGlass%5D+%5BGolem%5D">Glass Golem</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGreater%5D+%5BMossdog%5D">Greater Mossdog</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDowsing%5D+%5BShaman%5D">Dowsing Shaman</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBramble%5D+%5BElemental%5D">Bramble Elemental</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGolgari%5D+%5BBrownscale%5D">Golgari Brownscale</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGolgari%5D+%5BRotwurm%5D">Golgari Rotwurm</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMortipede%5D">Mortipede</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThoughtpicker%5D+%5BWitch%5D">Thoughtpicker Witch</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSadistic%5D+%5BAugermage%5D">Sadistic Augermage</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLurking%5D+%5BInformant%5D">Lurking Informant</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNetherborn%5D+%5BPhalanx%5D">Netherborn Phalanx</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (2)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRecollect%5D">Recollect</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrainspoil%5D">Brainspoil</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (2)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDarkblast%5D">Darkblast</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDisembowel%5D">Disembowel</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (2)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlague%5D+%5BBoiler%5D">Plague Boiler</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBoros%5D+%5BSignet%5D">Boros Signet</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (5)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGalvanic%5D+%5BArc%5D">Galvanic Arc</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPrivileged%5D+%5BPosition%5D">Privileged Position</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMoldervine%5D+%5BCloak%5D">Moldervine Cloak</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFists%5D+%5Bof%5D+%5BIronwood%5D">Fists of Ironwood</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (17)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGolgari%5D+%5BRot%5D+%5BFarm%5D">Golgari Rot Farm</a></li>
+<li data-quantity="7"><span class="archive-deck-quantity">7</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D">Forest</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D">Mountain</a></li>
+<li data-quantity="5"><span class="archive-deck-quantity">5</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D">Swamp</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 After a second look, the deck isn't as bad as I first believed. There's a pretty decent amount of filler in there, but any deck featuring two [Galvanic Arc](https://web.archive.org/web/20051201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Galvanic+Arc)s, [Brainspoil](https://web.archive.org/web/20051201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Brainspoil), [Disembowel](https://web.archive.org/web/20051201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Disembowel), [Moldervine Cloak](https://web.archive.org/web/20051201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Moldervine+Cloak), [Plague Boiler](https://web.archive.org/web/20051201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Plague+Boiler), and [Dowsing Shaman](https://web.archive.org/web/20051201000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dowsing+Shaman) probably has a chance, especially when piloted by someone with Tsumura's level of skill. But the truth is that it was not *I* who called Kenji's deck terrible, it was Kenji himself. Regardless, the diminutive master of Magic still managed to pull off a 2-1 record with the deck and is now 7-2 heading into the last draft of the day.
 

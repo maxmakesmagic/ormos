@@ -66,108 +66,68 @@ The Canadian WMCQ was won by one of the best decks to play in an aggressive form
 
 Congratulations to David Goldfarb, the Canadian World *Magic* Cup Qualifier winner! If you would like to play in a World *Magic* Cup Qualifier, [check out the schedule](https://web.archive.org/web/20140822000000/http://magic.wizards.com/en/wmcq/schedule).
 
-#### David Goldfarb's Green-White Aggro
-
-##### 
-
-[![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)](https://web.archive.org/web/20140822000000/http://magic.wizards.com/en/decklist/deck-list-86fae9249e1e1f9c2fab95dd4a5e7551.txt?n=David%20Goldfarb%27s%20Green-White%20Aggro)
-
-[Decklist](#none)[Stats](#none)[Sample Hand](#none)
-
-Sort by: 
-
-##### Planeswalker (3)
-
-3 [Ajani, Caller of the Pride](https://web.archive.org/web/20140822000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Ajani%252C%2BCaller%2Bof%2Bthe%2BPride)
-
-##### Creature (23)
-
-1 [Boon Satyr](https://web.archive.org/web/20140822000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Boon%2BSatyr)4 [Loxodon Smiter](https://web.archive.org/web/20140822000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Loxodon%2BSmiter)4 [Voice of Resurgence](https://web.archive.org/web/20140822000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Voice%2Bof%2BResurgence)4 [Fleecemane Lion](https://web.archive.org/web/20140822000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Fleecemane%2BLion)2 [Sunblade Elf](https://web.archive.org/web/20140822000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Sunblade%2BElf)4 [Experiment One](https://web.archive.org/web/20140822000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Experiment%2BOne)4 [Soldier of the Pantheon](https://web.archive.org/web/20140822000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Soldier%2Bof%2Bthe%2BPantheon)
-
-##### Instant (7)
-
-4 [Advent of the Wurm](https://web.archive.org/web/20140822000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Advent%2Bof%2Bthe%2BWurm)3 [Selesnya Charm](https://web.archive.org/web/20140822000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Selesnya%2BCharm)
-
-##### Enchantment (3)
-
-3 [Banishing Light](https://web.archive.org/web/20140822000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Banishing%2BLight)
-
-##### Land (24)
-
-4 [Mana Confluence](https://web.archive.org/web/20140822000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Mana%2BConfluence)4 [Temple Garden](https://web.archive.org/web/20140822000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Temple%2BGarden)2 [Temple of Plenty](https://web.archive.org/web/20140822000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Temple%2Bof%2BPlenty)7 [Plains](https://web.archive.org/web/20140822000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Plains)7 [Forest](https://web.archive.org/web/20140822000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Forest)
-
-60 Cards
-
-##### Sideboard (15)
-
-1 [Banishing Light](https://web.archive.org/web/20140822000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Banishing%2BLight)1 [Selesnya Charm](https://web.archive.org/web/20140822000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Selesnya%2BCharm)4 [Unflinching Courage](https://web.archive.org/web/20140822000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Unflinching%2BCourage)2 [Ajani's Presence](https://web.archive.org/web/20140822000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Ajani%2527s%2BPresence)2 Selesnya Tactics2 [Reclamation Sage](https://web.archive.org/web/20140822000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Reclamation%2BSage)3 [Skylasher](https://web.archive.org/web/20140822000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Skylasher)
-
-##### White (13)
-
-4 [Banishing Light](https://web.archive.org/web/20140822000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Banishing%2BLight)4 [Soldier of the Pantheon](https://web.archive.org/web/20140822000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Soldier%2Bof%2Bthe%2BPantheon)3 [Ajani, Caller of the Pride](https://web.archive.org/web/20140822000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Ajani%252C%2BCaller%2Bof%2Bthe%2BPride)2 [Ajani's Presence](https://web.archive.org/web/20140822000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Ajani%2527s%2BPresence)
-
-##### Green (12)
-
-1 [Boon Satyr](https://web.archive.org/web/20140822000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Boon%2BSatyr)2 [Sunblade Elf](https://web.archive.org/web/20140822000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Sunblade%2BElf)4 [Experiment One](https://web.archive.org/web/20140822000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Experiment%2BOne)2 [Reclamation Sage](https://web.archive.org/web/20140822000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Reclamation%2BSage)3 [Skylasher](https://web.archive.org/web/20140822000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Skylasher)
-
-##### Multi colored (24)
-
-4 [Advent of the Wurm](https://web.archive.org/web/20140822000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Advent%2Bof%2Bthe%2BWurm)4 [Loxodon Smiter](https://web.archive.org/web/20140822000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Loxodon%2BSmiter)4 [Selesnya Charm](https://web.archive.org/web/20140822000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Selesnya%2BCharm)4 [Voice of Resurgence](https://web.archive.org/web/20140822000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Voice%2Bof%2BResurgence)4 [Fleecemane Lion](https://web.archive.org/web/20140822000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Fleecemane%2BLion)4 [Unflinching Courage](https://web.archive.org/web/20140822000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Unflinching%2BCourage)
-
-##### Colorless (26)
-
-4 [Mana Confluence](https://web.archive.org/web/20140822000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Mana%2BConfluence)4 [Temple Garden](https://web.archive.org/web/20140822000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Temple%2BGarden)2 [Temple of Plenty](https://web.archive.org/web/20140822000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Temple%2Bof%2BPlenty)7 [Plains](https://web.archive.org/web/20140822000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Plains)7 [Forest](https://web.archive.org/web/20140822000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Forest)2 Selesnya Tactics
-
-75 Cards
-
-##### (2)
-
-2 Selesnya Tactics
-
-##### 1 (12)
-
-2 [Sunblade Elf](https://web.archive.org/web/20140822000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Sunblade%2BElf)4 [Experiment One](https://web.archive.org/web/20140822000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Experiment%2BOne)4 [Soldier of the Pantheon](https://web.archive.org/web/20140822000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Soldier%2Bof%2Bthe%2BPantheon)2 [Ajani's Presence](https://web.archive.org/web/20140822000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Ajani%2527s%2BPresence)
-
-##### 2 (15)
-
-4 [Selesnya Charm](https://web.archive.org/web/20140822000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Selesnya%2BCharm)4 [Voice of Resurgence](https://web.archive.org/web/20140822000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Voice%2Bof%2BResurgence)4 [Fleecemane Lion](https://web.archive.org/web/20140822000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Fleecemane%2BLion)3 [Skylasher](https://web.archive.org/web/20140822000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Skylasher)
-
-##### 3 (18)
-
-1 [Boon Satyr](https://web.archive.org/web/20140822000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Boon%2BSatyr)4 [Banishing Light](https://web.archive.org/web/20140822000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Banishing%2BLight)4 [Loxodon Smiter](https://web.archive.org/web/20140822000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Loxodon%2BSmiter)3 [Ajani, Caller of the Pride](https://web.archive.org/web/20140822000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Ajani%252C%2BCaller%2Bof%2Bthe%2BPride)4 [Unflinching Courage](https://web.archive.org/web/20140822000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Unflinching%2BCourage)2 [Reclamation Sage](https://web.archive.org/web/20140822000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Reclamation%2BSage)
-
-##### 4 (4)
-
-4 [Advent of the Wurm](https://web.archive.org/web/20140822000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Advent%2Bof%2Bthe%2BWurm)
-
-51 Cards
-
-##### Common (18)
-
-7 [Plains](https://web.archive.org/web/20140822000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Plains)7 [Forest](https://web.archive.org/web/20140822000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Forest)2 [Ajani's Presence](https://web.archive.org/web/20140822000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Ajani%2527s%2BPresence)2 Selesnya Tactics
-
-##### Uncommon (20)
-
-4 [Banishing Light](https://web.archive.org/web/20140822000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Banishing%2BLight)4 [Selesnya Charm](https://web.archive.org/web/20140822000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Selesnya%2BCharm)2 [Sunblade Elf](https://web.archive.org/web/20140822000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Sunblade%2BElf)4 [Experiment One](https://web.archive.org/web/20140822000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Experiment%2BOne)4 [Unflinching Courage](https://web.archive.org/web/20140822000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Unflinching%2BCourage)2 [Reclamation Sage](https://web.archive.org/web/20140822000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Reclamation%2BSage)
-
-##### Rare (30)
-
-4 [Advent of the Wurm](https://web.archive.org/web/20140822000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Advent%2Bof%2Bthe%2BWurm)1 [Boon Satyr](https://web.archive.org/web/20140822000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Boon%2BSatyr)4 [Loxodon Smiter](https://web.archive.org/web/20140822000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Loxodon%2BSmiter)4 [Fleecemane Lion](https://web.archive.org/web/20140822000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Fleecemane%2BLion)4 [Soldier of the Pantheon](https://web.archive.org/web/20140822000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Soldier%2Bof%2Bthe%2BPantheon)4 [Mana Confluence](https://web.archive.org/web/20140822000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Mana%2BConfluence)4 [Temple Garden](https://web.archive.org/web/20140822000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Temple%2BGarden)2 [Temple of Plenty](https://web.archive.org/web/20140822000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Temple%2Bof%2BPlenty)3 [Skylasher](https://web.archive.org/web/20140822000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Skylasher)
-
-##### Mythic (7)
-
-4 [Voice of Resurgence](https://web.archive.org/web/20140822000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Voice%2Bof%2BResurgence)3 [Ajani, Caller of the Pride](https://web.archive.org/web/20140822000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Ajani%252C%2BCaller%2Bof%2Bthe%2BPride)
-
-75 Cards
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Advent+of+the+Wurm)
-
-[Deal Another Hand](https://web.archive.org/web/20140822000000/http://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mana+Confluence)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Soldier+of+the+Pantheon)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Sunblade+Elf)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Experiment+One)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Sunblade+Elf)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Banishing+Light)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Plains)
+<section class="archive-deck" data-deck id="david_goldfarbs_green-white_aggro">
+<h2>David Goldfarb's Green-White Aggro</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Planeswalker (3)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Ajani%252C%2BCaller%2Bof%2Bthe%2BPride">Ajani, Caller of the Pride</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Creature (23)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Boon%2BSatyr">Boon Satyr</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Loxodon%2BSmiter">Loxodon Smiter</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Voice%2Bof%2BResurgence">Voice of Resurgence</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Fleecemane%2BLion">Fleecemane Lion</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Sunblade%2BElf">Sunblade Elf</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Experiment%2BOne">Experiment One</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Soldier%2Bof%2Bthe%2BPantheon">Soldier of the Pantheon</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (7)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Advent%2Bof%2Bthe%2BWurm">Advent of the Wurm</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Selesnya%2BCharm">Selesnya Charm</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (3)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Banishing%2BLight">Banishing Light</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (24)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Mana%2BConfluence">Mana Confluence</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Temple%2BGarden">Temple Garden</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Temple%2Bof%2BPlenty">Temple of Plenty</a></li>
+<li data-quantity="7"><span class="archive-deck-quantity">7</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Plains">Plains</a></li>
+<li data-quantity="7"><span class="archive-deck-quantity">7</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Forest">Forest</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (15)</h3>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Banishing%2BLight">Banishing Light</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Selesnya%2BCharm">Selesnya Charm</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Unflinching%2BCourage">Unflinching Courage</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Ajani%2527s%2BPresence">Ajani's Presence</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Selesnya+Tactics">Selesnya Tactics</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Reclamation%2BSage">Reclamation Sage</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Skylasher">Skylasher</a></li>
+</ul>
+</div>
+</div>
+</div>
+</section>

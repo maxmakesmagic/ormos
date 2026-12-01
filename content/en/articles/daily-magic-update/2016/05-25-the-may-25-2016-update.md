@@ -183,100 +183,55 @@ But by the power of The Skull (with some help from [Lightning Bolt](https://web.
 
 Respect The Skull.
 
-#### Randy Buehler's Necropotence—Pro Tour Chicago 1997 Champion
-
-##### 
-
- ![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (9)
-
-4 [Knight of Stromgald](https://web.archive.org/web/20160525000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKnight%5D+%5Bof%5D+%5BStromgald%5D) 4 [Order of the Ebon Hand](https://web.archive.org/web/20160525000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOrder%5D+%5Bof%5D+%5Bthe%5D+%5BEbon%5D+%5BHand%5D) 1 [Ihsan's Shade](https://web.archive.org/web/20160525000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIhsan%5D+%5BShade%5D) 
-
-##### Sorcery (8)
-
-4 [Hymn to Tourach](https://web.archive.org/web/20160525000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHymn%5D+%5Bto%5D+%5BTourach%5D) 4 [Drain Life](https://web.archive.org/web/20160525000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDrain%5D+%5BLife%5D) 
-
-##### Instant (15)
-
-4 [Demonic Consultation](https://web.archive.org/web/20160525000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDemonic%5D+%5BConsultation%5D) 4 [Lightning Bolt](https://web.archive.org/web/20160525000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLightning%5D+%5BBolt%5D) 2 [Incinerate](https://web.archive.org/web/20160525000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIncinerate%5D) 2 [Firestorm](https://web.archive.org/web/20160525000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFirestorm%5D) 3 [Disenchant](https://web.archive.org/web/20160525000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDisenchant%5D) 
-
-##### Enchantment (4)
-
-4 [Necropotence](https://web.archive.org/web/20160525000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNecropotence%5D) 
-
-##### Land (24)
-
-8 [Swamp](https://web.archive.org/web/20160525000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 4 [Scrubland](https://web.archive.org/web/20160525000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScrubland%5D) 4 [Badlands](https://web.archive.org/web/20160525000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBadlands%5D) 3 [Gemstone Mine](https://web.archive.org/web/20160525000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGemstone%5D+%5BMine%5D) 2 [Bad River](https://web.archive.org/web/20160525000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBad%5D+%5BRiver%5D) 3 [Lake of the Dead](https://web.archive.org/web/20160525000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLake%5D+%5Bof%5D+%5Bthe%5D+%5BDead%5D) 
-
-60 Cards 
-
-##### White (3)
-
-3 [Disenchant](https://web.archive.org/web/20160525000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDisenchant%5D) 
-
-##### Black (25)
-
-4 [Necropotence](https://web.archive.org/web/20160525000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNecropotence%5D) 4 [Knight of Stromgald](https://web.archive.org/web/20160525000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKnight%5D+%5Bof%5D+%5BStromgald%5D) 4 [Order of the Ebon Hand](https://web.archive.org/web/20160525000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOrder%5D+%5Bof%5D+%5Bthe%5D+%5BEbon%5D+%5BHand%5D) 1 [Ihsan's Shade](https://web.archive.org/web/20160525000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIhsan%5D+%5BShade%5D) 4 [Demonic Consultation](https://web.archive.org/web/20160525000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDemonic%5D+%5BConsultation%5D) 4 [Hymn to Tourach](https://web.archive.org/web/20160525000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHymn%5D+%5Bto%5D+%5BTourach%5D) 4 [Drain Life](https://web.archive.org/web/20160525000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDrain%5D+%5BLife%5D) 
-
-##### Red (8)
-
-4 [Lightning Bolt](https://web.archive.org/web/20160525000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLightning%5D+%5BBolt%5D) 2 [Incinerate](https://web.archive.org/web/20160525000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIncinerate%5D) 2 [Firestorm](https://web.archive.org/web/20160525000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFirestorm%5D) 
-
-##### Colorless (24)
-
-8 [Swamp](https://web.archive.org/web/20160525000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 4 [Scrubland](https://web.archive.org/web/20160525000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScrubland%5D) 4 [Badlands](https://web.archive.org/web/20160525000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBadlands%5D) 3 [Gemstone Mine](https://web.archive.org/web/20160525000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGemstone%5D+%5BMine%5D) 2 [Bad River](https://web.archive.org/web/20160525000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBad%5D+%5BRiver%5D) 3 [Lake of the Dead](https://web.archive.org/web/20160525000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLake%5D+%5Bof%5D+%5Bthe%5D+%5BDead%5D) 
-
-60 Cards 
-
-##### 1 (10)
-
-4 [Demonic Consultation](https://web.archive.org/web/20160525000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDemonic%5D+%5BConsultation%5D) 4 [Lightning Bolt](https://web.archive.org/web/20160525000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLightning%5D+%5BBolt%5D) 2 [Firestorm](https://web.archive.org/web/20160525000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFirestorm%5D) 
-
-##### 2 (21)
-
-4 [Knight of Stromgald](https://web.archive.org/web/20160525000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKnight%5D+%5Bof%5D+%5BStromgald%5D) 4 [Order of the Ebon Hand](https://web.archive.org/web/20160525000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOrder%5D+%5Bof%5D+%5Bthe%5D+%5BEbon%5D+%5BHand%5D) 4 [Hymn to Tourach](https://web.archive.org/web/20160525000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHymn%5D+%5Bto%5D+%5BTourach%5D) 4 [Drain Life](https://web.archive.org/web/20160525000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDrain%5D+%5BLife%5D) 2 [Incinerate](https://web.archive.org/web/20160525000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIncinerate%5D) 3 [Disenchant](https://web.archive.org/web/20160525000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDisenchant%5D) 
-
-##### 3 (4)
-
-4 [Necropotence](https://web.archive.org/web/20160525000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNecropotence%5D) 
-
-##### 6 (1)
-
-1 [Ihsan's Shade](https://web.archive.org/web/20160525000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIhsan%5D+%5BShade%5D) 
-
-36 Cards 
-
-##### Common (24)
-
-8 [Swamp](https://web.archive.org/web/20160525000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 3 [Gemstone Mine](https://web.archive.org/web/20160525000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGemstone%5D+%5BMine%5D) 4 [Order of the Ebon Hand](https://web.archive.org/web/20160525000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOrder%5D+%5Bof%5D+%5Bthe%5D+%5BEbon%5D+%5BHand%5D) 4 [Drain Life](https://web.archive.org/web/20160525000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDrain%5D+%5BLife%5D) 2 [Incinerate](https://web.archive.org/web/20160525000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIncinerate%5D) 3 [Disenchant](https://web.archive.org/web/20160525000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDisenchant%5D) 
-
-##### Uncommon (18)
-
-2 [Bad River](https://web.archive.org/web/20160525000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBad%5D+%5BRiver%5D) 4 [Knight of Stromgald](https://web.archive.org/web/20160525000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKnight%5D+%5Bof%5D+%5BStromgald%5D) 4 [Demonic Consultation](https://web.archive.org/web/20160525000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDemonic%5D+%5BConsultation%5D) 4 [Hymn to Tourach](https://web.archive.org/web/20160525000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHymn%5D+%5Bto%5D+%5BTourach%5D) 4 [Lightning Bolt](https://web.archive.org/web/20160525000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLightning%5D+%5BBolt%5D) 
-
-##### Rare (14)
-
-4 [Scrubland](https://web.archive.org/web/20160525000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScrubland%5D) 4 [Badlands](https://web.archive.org/web/20160525000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBadlands%5D) 3 [Lake of the Dead](https://web.archive.org/web/20160525000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLake%5D+%5Bof%5D+%5Bthe%5D+%5BDead%5D) 1 [Ihsan's Shade](https://web.archive.org/web/20160525000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIhsan%5D+%5BShade%5D) 2 [Firestorm](https://web.archive.org/web/20160525000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFirestorm%5D) 
-
-##### Mythic (4)
-
-4 [Necropotence](https://web.archive.org/web/20160525000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNecropotence%5D) 
-
-60 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Necropotence)
-
-[Deal Another Hand](https://web.archive.org/web/20160525000000/http://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Demonic+Consultation)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Knight+of+Stromgald)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Gemstone+Mine)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Necropotence)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Order+of+the+Ebon+Hand)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Badlands)
+<section class="archive-deck" data-deck id="randy_buehlers_necropotencepro_tour_chicago__champion">
+<h2>Randy Buehler's Necropotence—Pro Tour Chicago 1997 Champion</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (9)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKnight%5D+%5Bof%5D+%5BStromgald%5D">Knight of Stromgald</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOrder%5D+%5Bof%5D+%5Bthe%5D+%5BEbon%5D+%5BHand%5D">Order of the Ebon Hand</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIhsan%5D+%5BShade%5D">Ihsan's Shade</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (8)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHymn%5D+%5Bto%5D+%5BTourach%5D">Hymn to Tourach</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDrain%5D+%5BLife%5D">Drain Life</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (15)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDemonic%5D+%5BConsultation%5D">Demonic Consultation</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLightning%5D+%5BBolt%5D">Lightning Bolt</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIncinerate%5D">Incinerate</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFirestorm%5D">Firestorm</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDisenchant%5D">Disenchant</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNecropotence%5D">Necropotence</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (24)</h4>
+<ul>
+<li data-quantity="8"><span class="archive-deck-quantity">8</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D">Swamp</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScrubland%5D">Scrubland</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBadlands%5D">Badlands</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGemstone%5D+%5BMine%5D">Gemstone Mine</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBad%5D+%5BRiver%5D">Bad River</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLake%5D+%5Bof%5D+%5Bthe%5D+%5BDead%5D">Lake of the Dead</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>

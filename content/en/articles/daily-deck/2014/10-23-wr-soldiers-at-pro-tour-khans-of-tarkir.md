@@ -75,108 +75,73 @@ The two obviously bear a lot of similarities to one another, but they act in com
 
 If it can get the Obelisk down, even mass removal only slows this deck down. With heroic triggers, [Akroan Crusader](https://web.archive.org/web/20141023000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Akroan+Crusader) and [Vanguard of Brimaz](https://web.archive.org/web/20141023000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vanguard+of+Brimaz) allow you to quickly beef up your forces and continue the fight.
 
-#### Yoshihiko Ikawa's WR Soldiers
-
-##### 
-
-[![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)](https://web.archive.org/web/20141023000000/http://magic.wizards.com/en/decklist/deck-list-de859d76a6ed837832fd2f11f322105e?n=Yoshihiko%20Ikawa%27s%20WR%20Soldiers)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (15)
-
-4 [Akroan Crusader](https://web.archive.org/web/20141023000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Akroan]+[Crusader]) 4 [Favored Hoplite](https://web.archive.org/web/20141023000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Favored]+[Hoplite]) 4 [Vanguard of Brimaz](https://web.archive.org/web/20141023000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Vanguard]+[of]+[Brimaz]) 3 [Phalanx Leader](https://web.archive.org/web/20141023000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Phalanx]+[Leader]) 
-
-##### Sorcery (4)
-
-4 [Launch the Fleet](https://web.archive.org/web/20141023000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Launch]+[the]+[Fleet]) 
-
-##### Instant (12)
-
-4 [Defiant Strike](https://web.archive.org/web/20141023000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Defiant]+[Strike]) 4 [Raise the Alarm](https://web.archive.org/web/20141023000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Raise]+[the]+[Alarm]) 1 [Ajani's Presence](https://web.archive.org/web/20141023000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ajani]+[Presence]) 3 [Gods Willing](https://web.archive.org/web/20141023000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Gods]+[Willing]) 
-
-##### Artifact (4)
-
-4 [Obelisk of Urd](https://web.archive.org/web/20141023000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Obelisk]+[of]+[Urd]) 
-
-##### Enchantment (4)
-
-4 [Dragon Mantle](https://web.archive.org/web/20141023000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dragon]+[Mantle]) 
-
-##### Land (21)
-
-7 [Plains](https://web.archive.org/web/20141023000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Plains]) 2 [Mountain](https://web.archive.org/web/20141023000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mountain]) 4 [Temple of Triumph](https://web.archive.org/web/20141023000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Temple]+[of]+[Triumph]) 4 [Battlefield Forge](https://web.archive.org/web/20141023000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Battlefield]+[Forge]) 4 [Mana Confluence](https://web.archive.org/web/20141023000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mana]+[Confluence]) 
-
-60 Cards 
-
-##### Sideboard (15)
-
-1 [Ajani's Presence](https://web.archive.org/web/20141023000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ajani]+[Presence]) 1 [Glare of Heresy](https://web.archive.org/web/20141023000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Glare]+[of]+[Heresy]) 2 [Suspension Field](https://web.archive.org/web/20141023000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Suspension]+[Field]) 4 [Brimaz, King of Oreskos](https://web.archive.org/web/20141023000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Brimaz,]+[King]+[of]+[Oreskos]) 3 [Devouring Light](https://web.archive.org/web/20141023000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Devouring]+[Light]) 2 [Dawnbringer Charioteers](https://web.archive.org/web/20141023000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dawnbringer]+[Charioteers]) 2 [Purphoros, God of the Forge](https://web.archive.org/web/20141023000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Purphoros,]+[God]+[of]+[the]+[Forge]) 
-
-##### White (40)
-
-4 [Favored Hoplite](https://web.archive.org/web/20141023000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Favored]+[Hoplite]) 4 [Vanguard of Brimaz](https://web.archive.org/web/20141023000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Vanguard]+[of]+[Brimaz]) 3 [Phalanx Leader](https://web.archive.org/web/20141023000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Phalanx]+[Leader]) 4 [Defiant Strike](https://web.archive.org/web/20141023000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Defiant]+[Strike]) 4 [Raise the Alarm](https://web.archive.org/web/20141023000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Raise]+[the]+[Alarm]) 4 [Launch the Fleet](https://web.archive.org/web/20141023000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Launch]+[the]+[Fleet]) 2 [Ajani's Presence](https://web.archive.org/web/20141023000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ajani]+[Presence]) 3 [Gods Willing](https://web.archive.org/web/20141023000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Gods]+[Willing]) 1 [Glare of Heresy](https://web.archive.org/web/20141023000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Glare]+[of]+[Heresy]) 2 [Suspension Field](https://web.archive.org/web/20141023000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Suspension]+[Field]) 4 [Brimaz, King of Oreskos](https://web.archive.org/web/20141023000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Brimaz,]+[King]+[of]+[Oreskos]) 3 [Devouring Light](https://web.archive.org/web/20141023000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Devouring]+[Light]) 2 [Dawnbringer Charioteers](https://web.archive.org/web/20141023000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dawnbringer]+[Charioteers]) 
-
-##### Red (10)
-
-4 [Akroan Crusader](https://web.archive.org/web/20141023000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Akroan]+[Crusader]) 4 [Dragon Mantle](https://web.archive.org/web/20141023000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dragon]+[Mantle]) 2 [Purphoros, God of the Forge](https://web.archive.org/web/20141023000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Purphoros,]+[God]+[of]+[the]+[Forge]) 
-
-##### Colorless (25)
-
-4 [Obelisk of Urd](https://web.archive.org/web/20141023000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Obelisk]+[of]+[Urd]) 7 [Plains](https://web.archive.org/web/20141023000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Plains]) 2 [Mountain](https://web.archive.org/web/20141023000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mountain]) 4 [Temple of Triumph](https://web.archive.org/web/20141023000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Temple]+[of]+[Triumph]) 4 [Battlefield Forge](https://web.archive.org/web/20141023000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Battlefield]+[Forge]) 4 [Mana Confluence](https://web.archive.org/web/20141023000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mana]+[Confluence]) 
-
-75 Cards 
-
-##### 1 (25)
-
-4 [Akroan Crusader](https://web.archive.org/web/20141023000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Akroan]+[Crusader]) 4 [Favored Hoplite](https://web.archive.org/web/20141023000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Favored]+[Hoplite]) 4 [Defiant Strike](https://web.archive.org/web/20141023000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Defiant]+[Strike]) 4 [Dragon Mantle](https://web.archive.org/web/20141023000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dragon]+[Mantle]) 4 [Launch the Fleet](https://web.archive.org/web/20141023000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Launch]+[the]+[Fleet]) 2 [Ajani's Presence](https://web.archive.org/web/20141023000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ajani]+[Presence]) 3 [Gods Willing](https://web.archive.org/web/20141023000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Gods]+[Willing]) 
-
-##### 2 (14)
-
-4 [Vanguard of Brimaz](https://web.archive.org/web/20141023000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Vanguard]+[of]+[Brimaz]) 3 [Phalanx Leader](https://web.archive.org/web/20141023000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Phalanx]+[Leader]) 4 [Raise the Alarm](https://web.archive.org/web/20141023000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Raise]+[the]+[Alarm]) 1 [Glare of Heresy](https://web.archive.org/web/20141023000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Glare]+[of]+[Heresy]) 2 [Suspension Field](https://web.archive.org/web/20141023000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Suspension]+[Field]) 
-
-##### 3 (7)
-
-4 [Brimaz, King of Oreskos](https://web.archive.org/web/20141023000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Brimaz,]+[King]+[of]+[Oreskos]) 3 [Devouring Light](https://web.archive.org/web/20141023000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Devouring]+[Light]) 
-
-##### 4 (4)
-
-2 [Dawnbringer Charioteers](https://web.archive.org/web/20141023000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dawnbringer]+[Charioteers]) 2 [Purphoros, God of the Forge](https://web.archive.org/web/20141023000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Purphoros,]+[God]+[of]+[the]+[Forge]) 
-
-##### 6 (4)
-
-4 [Obelisk of Urd](https://web.archive.org/web/20141023000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Obelisk]+[of]+[Urd]) 
-
-54 Cards 
-
-##### Common (30)
-
-4 [Akroan Crusader](https://web.archive.org/web/20141023000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Akroan]+[Crusader]) 4 [Defiant Strike](https://web.archive.org/web/20141023000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Defiant]+[Strike]) 4 [Dragon Mantle](https://web.archive.org/web/20141023000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dragon]+[Mantle]) 4 [Raise the Alarm](https://web.archive.org/web/20141023000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Raise]+[the]+[Alarm]) 2 [Ajani's Presence](https://web.archive.org/web/20141023000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ajani]+[Presence]) 3 [Gods Willing](https://web.archive.org/web/20141023000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Gods]+[Willing]) 7 [Plains](https://web.archive.org/web/20141023000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Plains]) 2 [Mountain](https://web.archive.org/web/20141023000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mountain]) 
-
-##### Uncommon (17)
-
-4 [Favored Hoplite](https://web.archive.org/web/20141023000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Favored]+[Hoplite]) 4 [Vanguard of Brimaz](https://web.archive.org/web/20141023000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Vanguard]+[of]+[Brimaz]) 3 [Phalanx Leader](https://web.archive.org/web/20141023000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Phalanx]+[Leader]) 1 [Glare of Heresy](https://web.archive.org/web/20141023000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Glare]+[of]+[Heresy]) 2 [Suspension Field](https://web.archive.org/web/20141023000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Suspension]+[Field]) 3 [Devouring Light](https://web.archive.org/web/20141023000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Devouring]+[Light]) 
-
-##### Rare (22)
-
-4 [Launch the Fleet](https://web.archive.org/web/20141023000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Launch]+[the]+[Fleet]) 4 [Obelisk of Urd](https://web.archive.org/web/20141023000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Obelisk]+[of]+[Urd]) 4 [Temple of Triumph](https://web.archive.org/web/20141023000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Temple]+[of]+[Triumph]) 4 [Battlefield Forge](https://web.archive.org/web/20141023000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Battlefield]+[Forge]) 4 [Mana Confluence](https://web.archive.org/web/20141023000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mana]+[Confluence]) 2 [Dawnbringer Charioteers](https://web.archive.org/web/20141023000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dawnbringer]+[Charioteers]) 
-
-##### Mythic (6)
-
-4 [Brimaz, King of Oreskos](https://web.archive.org/web/20141023000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Brimaz,]+[King]+[of]+[Oreskos]) 2 [Purphoros, God of the Forge](https://web.archive.org/web/20141023000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Purphoros,]+[God]+[of]+[the]+[Forge]) 
-
-75 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Akroan+Crusader) 
-
-[Deal Another Hand](https://web.archive.org/web/20141023000000/http://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Akroan+Crusader)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Akroan+Crusader)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Defiant+Strike)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Raise+the+Alarm)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Temple+of+Triumph)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Temple+of+Triumph)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mana+Confluence)
+<section class="archive-deck" data-deck id="yoshihiko_ikawas_wr_soldiers">
+<h2>Yoshihiko Ikawa's WR Soldiers</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (15)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Akroan]+[Crusader]">Akroan Crusader</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Favored]+[Hoplite]">Favored Hoplite</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Vanguard]+[of]+[Brimaz]">Vanguard of Brimaz</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Phalanx]+[Leader]">Phalanx Leader</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Launch]+[the]+[Fleet]">Launch the Fleet</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (12)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Defiant]+[Strike]">Defiant Strike</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Raise]+[the]+[Alarm]">Raise the Alarm</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ajani]+[Presence]">Ajani's Presence</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Gods]+[Willing]">Gods Willing</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Obelisk]+[of]+[Urd]">Obelisk of Urd</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dragon]+[Mantle]">Dragon Mantle</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (21)</h4>
+<ul>
+<li data-quantity="7"><span class="archive-deck-quantity">7</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Plains]">Plains</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mountain]">Mountain</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Temple]+[of]+[Triumph]">Temple of Triumph</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Battlefield]+[Forge]">Battlefield Forge</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mana]+[Confluence]">Mana Confluence</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (15)</h3>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ajani]+[Presence]">Ajani's Presence</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Glare]+[of]+[Heresy]">Glare of Heresy</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Suspension]+[Field]">Suspension Field</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Brimaz,]+[King]+[of]+[Oreskos]">Brimaz, King of Oreskos</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Devouring]+[Light]">Devouring Light</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dawnbringer]+[Charioteers]">Dawnbringer Charioteers</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Purphoros,]+[God]+[of]+[the]+[Forge]">Purphoros, God of the Forge</a></li>
+</ul>
+</div>
+</div>
+</div>
+</section>

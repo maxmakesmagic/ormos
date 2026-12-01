@@ -77,108 +77,66 @@ While it's true that Yisan alone addresses pretty much everything this deck need
 
 What to do about this critical problem? The outside-the-box solution: activate the ability more than once per turn. [Kiora's Follower](https://web.archive.org/web/20141225000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kiora%27s+Follower) is good for this, but of course you get more mileage out of [Prophet of Kruphix](https://web.archive.org/web/20141225000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Prophet+of+Kruphix), which untaps your lands as well.
 
-#### Stephen Mann’s Green-Blue Devotion
-
-##### 
-
- ![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (35)
-
-2 [Arbor Colossus](https://web.archive.org/web/20141225000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArbor%5D+%5BColossus%5D) 4 [Elvish Mystic](https://web.archive.org/web/20141225000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElvish%5D+%5BMystic%5D) 4 [Kiora's Follower](https://web.archive.org/web/20141225000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKiora%5D+%5BFollower%5D) 1 [Nylea's Disciple](https://web.archive.org/web/20141225000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNylea%5D+%5BDisciple%5D) 4 [Prophet of Kruphix](https://web.archive.org/web/20141225000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BProphet%5D+%5Bof%5D+%5BKruphix%5D) 1 [Reclamation Sage](https://web.archive.org/web/20141225000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReclamation%5D+%5BSage%5D) 1 [Sylvan Caryatid](https://web.archive.org/web/20141225000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSylvan%5D+%5BCaryatid%5D) 4 [Courser of Kruphix](https://web.archive.org/web/20141225000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCourser%5D+%5Bof%5D+%5BKruphix%5D) 4 [Polukranos, World Eater](https://web.archive.org/web/20141225000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPolukranos,%5D+%5BWorld%5D+%5BEater%5D) 4 [Yisan, the Wanderer Bard](https://web.archive.org/web/20141225000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BYisan,%5D+%5Bthe%5D+%5BWanderer%5D+%5BBard%5D) 1 [Nylea, God of the Hunt](https://web.archive.org/web/20141225000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNylea,%5D+%5BGod%5D+%5Bof%5D+%5Bthe%5D+%5BHunt%5D) 1 [Genesis Hydra](https://web.archive.org/web/20141225000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGenesis%5D+%5BHydra%5D) 1 [Hornet Queen](https://web.archive.org/web/20141225000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHornet%5D+%5BQueen%5D) 1 [Hydra Broodmaster](https://web.archive.org/web/20141225000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHydra%5D+%5BBroodmaster%5D) 1 [Sagu Mauler](https://web.archive.org/web/20141225000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSagu%5D+%5BMauler%5D) 1 [Clever Impersonator](https://web.archive.org/web/20141225000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BClever%5D+%5BImpersonator%5D) 
-
-##### Instant (1)
-
-1 [Chord of Calling](https://web.archive.org/web/20141225000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChord%5D+%5Bof%5D+%5BCalling%5D) 
-
-##### Land (24)
-
-4 [Temple of Mystery](https://web.archive.org/web/20141225000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTemple%5D+%5Bof%5D+%5BMystery%5D) 3 [Nykthos, Shrine to Nyx](https://web.archive.org/web/20141225000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNykthos,%5D+%5BShrine%5D+%5Bto%5D+%5BNyx%5D) 6 [Forest](https://web.archive.org/web/20141225000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 3 [Island](https://web.archive.org/web/20141225000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 4 [Yavimaya Coast](https://web.archive.org/web/20141225000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BYavimaya%5D+%5BCoast%5D) 4 [Thornwood Falls](https://web.archive.org/web/20141225000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThornwood%5D+%5BFalls%5D) 
-
-60 Cards 
-
-##### Sideboard (15)
-
-3 [Nylea's Disciple](https://web.archive.org/web/20141225000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNylea%5D+%5BDisciple%5D) 1 [Clever Impersonator](https://web.archive.org/web/20141225000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BClever%5D+%5BImpersonator%5D) 2 [Setessan Tactics](https://web.archive.org/web/20141225000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSetessan%5D+%5BTactics%5D) 3 [Hornet Nest](https://web.archive.org/web/20141225000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHornet%5D+%5BNest%5D) 1 [Bow of Nylea](https://web.archive.org/web/20141225000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBow%5D+%5Bof%5D+%5BNylea%5D) 3 [Hunt the Hunter](https://web.archive.org/web/20141225000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHunt%5D+%5Bthe%5D+%5BHunter%5D) 1 [Nissa, Worldwaker](https://web.archive.org/web/20141225000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNissa,%5D+%5BWorldwaker%5D) 1 [Stubborn Denial](https://web.archive.org/web/20141225000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStubborn%5D+%5BDenial%5D) 
-
-##### Blue (3)
-
-2 [Clever Impersonator](https://web.archive.org/web/20141225000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BClever%5D+%5BImpersonator%5D) 1 [Stubborn Denial](https://web.archive.org/web/20141225000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStubborn%5D+%5BDenial%5D) 
-
-##### Green (39)
-
-2 [Arbor Colossus](https://web.archive.org/web/20141225000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArbor%5D+%5BColossus%5D) 4 [Elvish Mystic](https://web.archive.org/web/20141225000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElvish%5D+%5BMystic%5D) 4 [Nylea's Disciple](https://web.archive.org/web/20141225000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNylea%5D+%5BDisciple%5D) 1 [Reclamation Sage](https://web.archive.org/web/20141225000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReclamation%5D+%5BSage%5D) 1 [Sylvan Caryatid](https://web.archive.org/web/20141225000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSylvan%5D+%5BCaryatid%5D) 4 [Courser of Kruphix](https://web.archive.org/web/20141225000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCourser%5D+%5Bof%5D+%5BKruphix%5D) 4 [Polukranos, World Eater](https://web.archive.org/web/20141225000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPolukranos,%5D+%5BWorld%5D+%5BEater%5D) 4 [Yisan, the Wanderer Bard](https://web.archive.org/web/20141225000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BYisan,%5D+%5Bthe%5D+%5BWanderer%5D+%5BBard%5D) 1 [Nylea, God of the Hunt](https://web.archive.org/web/20141225000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNylea,%5D+%5BGod%5D+%5Bof%5D+%5Bthe%5D+%5BHunt%5D) 1 [Genesis Hydra](https://web.archive.org/web/20141225000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGenesis%5D+%5BHydra%5D) 1 [Hornet Queen](https://web.archive.org/web/20141225000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHornet%5D+%5BQueen%5D) 1 [Hydra Broodmaster](https://web.archive.org/web/20141225000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHydra%5D+%5BBroodmaster%5D) 1 [Chord of Calling](https://web.archive.org/web/20141225000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChord%5D+%5Bof%5D+%5BCalling%5D) 2 [Setessan Tactics](https://web.archive.org/web/20141225000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSetessan%5D+%5BTactics%5D) 3 [Hornet Nest](https://web.archive.org/web/20141225000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHornet%5D+%5BNest%5D) 1 [Bow of Nylea](https://web.archive.org/web/20141225000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBow%5D+%5Bof%5D+%5BNylea%5D) 3 [Hunt the Hunter](https://web.archive.org/web/20141225000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHunt%5D+%5Bthe%5D+%5BHunter%5D) 1 [Nissa, Worldwaker](https://web.archive.org/web/20141225000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNissa,%5D+%5BWorldwaker%5D) 
-
-##### Multi colored (9)
-
-4 [Kiora's Follower](https://web.archive.org/web/20141225000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKiora%5D+%5BFollower%5D) 4 [Prophet of Kruphix](https://web.archive.org/web/20141225000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BProphet%5D+%5Bof%5D+%5BKruphix%5D) 1 [Sagu Mauler](https://web.archive.org/web/20141225000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSagu%5D+%5BMauler%5D) 
-
-##### Colorless (24)
-
-4 [Temple of Mystery](https://web.archive.org/web/20141225000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTemple%5D+%5Bof%5D+%5BMystery%5D) 3 [Nykthos, Shrine to Nyx](https://web.archive.org/web/20141225000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNykthos,%5D+%5BShrine%5D+%5Bto%5D+%5BNyx%5D) 6 [Forest](https://web.archive.org/web/20141225000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 3 [Island](https://web.archive.org/web/20141225000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 4 [Yavimaya Coast](https://web.archive.org/web/20141225000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BYavimaya%5D+%5BCoast%5D) 4 [Thornwood Falls](https://web.archive.org/web/20141225000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThornwood%5D+%5BFalls%5D) 
-
-75 Cards 
-
-##### 1 (8)
-
-4 [Elvish Mystic](https://web.archive.org/web/20141225000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElvish%5D+%5BMystic%5D) 3 [Hunt the Hunter](https://web.archive.org/web/20141225000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHunt%5D+%5Bthe%5D+%5BHunter%5D) 1 [Stubborn Denial](https://web.archive.org/web/20141225000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStubborn%5D+%5BDenial%5D) 
-
-##### 2 (8)
-
-4 [Kiora's Follower](https://web.archive.org/web/20141225000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKiora%5D+%5BFollower%5D) 1 [Sylvan Caryatid](https://web.archive.org/web/20141225000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSylvan%5D+%5BCaryatid%5D) 1 [Genesis Hydra](https://web.archive.org/web/20141225000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGenesis%5D+%5BHydra%5D) 2 [Setessan Tactics](https://web.archive.org/web/20141225000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSetessan%5D+%5BTactics%5D) 
-
-##### 3 (14)
-
-1 [Reclamation Sage](https://web.archive.org/web/20141225000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReclamation%5D+%5BSage%5D) 4 [Courser of Kruphix](https://web.archive.org/web/20141225000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCourser%5D+%5Bof%5D+%5BKruphix%5D) 4 [Yisan, the Wanderer Bard](https://web.archive.org/web/20141225000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BYisan,%5D+%5Bthe%5D+%5BWanderer%5D+%5BBard%5D) 1 [Chord of Calling](https://web.archive.org/web/20141225000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChord%5D+%5Bof%5D+%5BCalling%5D) 3 [Hornet Nest](https://web.archive.org/web/20141225000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHornet%5D+%5BNest%5D) 1 [Bow of Nylea](https://web.archive.org/web/20141225000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBow%5D+%5Bof%5D+%5BNylea%5D) 
-
-##### 4 (11)
-
-4 [Nylea's Disciple](https://web.archive.org/web/20141225000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNylea%5D+%5BDisciple%5D) 4 [Polukranos, World Eater](https://web.archive.org/web/20141225000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPolukranos,%5D+%5BWorld%5D+%5BEater%5D) 1 [Nylea, God of the Hunt](https://web.archive.org/web/20141225000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNylea,%5D+%5BGod%5D+%5Bof%5D+%5Bthe%5D+%5BHunt%5D) 2 [Clever Impersonator](https://web.archive.org/web/20141225000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BClever%5D+%5BImpersonator%5D) 
-
-##### 5 (7)
-
-2 [Arbor Colossus](https://web.archive.org/web/20141225000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArbor%5D+%5BColossus%5D) 4 [Prophet of Kruphix](https://web.archive.org/web/20141225000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BProphet%5D+%5Bof%5D+%5BKruphix%5D) 1 [Nissa, Worldwaker](https://web.archive.org/web/20141225000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNissa,%5D+%5BWorldwaker%5D) 
-
-##### 6 (2)
-
-1 [Hydra Broodmaster](https://web.archive.org/web/20141225000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHydra%5D+%5BBroodmaster%5D) 1 [Sagu Mauler](https://web.archive.org/web/20141225000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSagu%5D+%5BMauler%5D) 
-
-##### 7 (1)
-
-1 [Hornet Queen](https://web.archive.org/web/20141225000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHornet%5D+%5BQueen%5D) 
-
-51 Cards 
-
-##### Common (21)
-
-6 [Forest](https://web.archive.org/web/20141225000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 3 [Island](https://web.archive.org/web/20141225000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 4 [Thornwood Falls](https://web.archive.org/web/20141225000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThornwood%5D+%5BFalls%5D) 4 [Elvish Mystic](https://web.archive.org/web/20141225000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElvish%5D+%5BMystic%5D) 4 [Nylea's Disciple](https://web.archive.org/web/20141225000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNylea%5D+%5BDisciple%5D) 
-
-##### Uncommon (9)
-
-4 [Kiora's Follower](https://web.archive.org/web/20141225000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKiora%5D+%5BFollower%5D) 1 [Reclamation Sage](https://web.archive.org/web/20141225000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReclamation%5D+%5BSage%5D) 3 [Hunt the Hunter](https://web.archive.org/web/20141225000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHunt%5D+%5Bthe%5D+%5BHunter%5D) 1 [Stubborn Denial](https://web.archive.org/web/20141225000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStubborn%5D+%5BDenial%5D) 
-
-##### Rare (37)
-
-4 [Temple of Mystery](https://web.archive.org/web/20141225000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTemple%5D+%5Bof%5D+%5BMystery%5D) 3 [Nykthos, Shrine to Nyx](https://web.archive.org/web/20141225000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNykthos,%5D+%5BShrine%5D+%5Bto%5D+%5BNyx%5D) 4 [Yavimaya Coast](https://web.archive.org/web/20141225000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BYavimaya%5D+%5BCoast%5D) 2 [Arbor Colossus](https://web.archive.org/web/20141225000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArbor%5D+%5BColossus%5D) 4 [Prophet of Kruphix](https://web.archive.org/web/20141225000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BProphet%5D+%5Bof%5D+%5BKruphix%5D) 1 [Sylvan Caryatid](https://web.archive.org/web/20141225000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSylvan%5D+%5BCaryatid%5D) 4 [Courser of Kruphix](https://web.archive.org/web/20141225000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCourser%5D+%5Bof%5D+%5BKruphix%5D) 4 [Yisan, the Wanderer Bard](https://web.archive.org/web/20141225000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BYisan,%5D+%5Bthe%5D+%5BWanderer%5D+%5BBard%5D) 1 [Genesis Hydra](https://web.archive.org/web/20141225000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGenesis%5D+%5BHydra%5D) 1 [Hornet Queen](https://web.archive.org/web/20141225000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHornet%5D+%5BQueen%5D) 1 [Hydra Broodmaster](https://web.archive.org/web/20141225000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHydra%5D+%5BBroodmaster%5D) 1 [Sagu Mauler](https://web.archive.org/web/20141225000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSagu%5D+%5BMauler%5D) 1 [Chord of Calling](https://web.archive.org/web/20141225000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChord%5D+%5Bof%5D+%5BCalling%5D) 2 [Setessan Tactics](https://web.archive.org/web/20141225000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSetessan%5D+%5BTactics%5D) 3 [Hornet Nest](https://web.archive.org/web/20141225000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHornet%5D+%5BNest%5D) 1 [Bow of Nylea](https://web.archive.org/web/20141225000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBow%5D+%5Bof%5D+%5BNylea%5D) 
-
-##### Mythic (8)
-
-4 [Polukranos, World Eater](https://web.archive.org/web/20141225000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPolukranos,%5D+%5BWorld%5D+%5BEater%5D) 1 [Nylea, God of the Hunt](https://web.archive.org/web/20141225000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNylea,%5D+%5BGod%5D+%5Bof%5D+%5Bthe%5D+%5BHunt%5D) 2 [Clever Impersonator](https://web.archive.org/web/20141225000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BClever%5D+%5BImpersonator%5D) 1 [Nissa, Worldwaker](https://web.archive.org/web/20141225000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNissa,%5D+%5BWorldwaker%5D) 
-
-75 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Temple+of+Mystery)
-
-[Deal Another Hand](https://web.archive.org/web/20141225000000/http://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Yavimaya+Coast)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Sagu+Mauler)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Yisan%2C+the+Wanderer+Bard)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Kiora%27s+Follower)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Nykthos%2C+Shrine+to+Nyx)
+<section class="archive-deck" data-deck id="stephen_manns_green-blue_devotion">
+<h2>Stephen Mann’s Green-Blue Devotion</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (35)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArbor%5D+%5BColossus%5D">Arbor Colossus</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElvish%5D+%5BMystic%5D">Elvish Mystic</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKiora%5D+%5BFollower%5D">Kiora's Follower</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNylea%5D+%5BDisciple%5D">Nylea's Disciple</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BProphet%5D+%5Bof%5D+%5BKruphix%5D">Prophet of Kruphix</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReclamation%5D+%5BSage%5D">Reclamation Sage</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSylvan%5D+%5BCaryatid%5D">Sylvan Caryatid</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCourser%5D+%5Bof%5D+%5BKruphix%5D">Courser of Kruphix</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPolukranos,%5D+%5BWorld%5D+%5BEater%5D">Polukranos, World Eater</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BYisan,%5D+%5Bthe%5D+%5BWanderer%5D+%5BBard%5D">Yisan, the Wanderer Bard</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNylea,%5D+%5BGod%5D+%5Bof%5D+%5Bthe%5D+%5BHunt%5D">Nylea, God of the Hunt</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGenesis%5D+%5BHydra%5D">Genesis Hydra</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHornet%5D+%5BQueen%5D">Hornet Queen</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHydra%5D+%5BBroodmaster%5D">Hydra Broodmaster</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSagu%5D+%5BMauler%5D">Sagu Mauler</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BClever%5D+%5BImpersonator%5D">Clever Impersonator</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (1)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChord%5D+%5Bof%5D+%5BCalling%5D">Chord of Calling</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (24)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTemple%5D+%5Bof%5D+%5BMystery%5D">Temple of Mystery</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNykthos,%5D+%5BShrine%5D+%5Bto%5D+%5BNyx%5D">Nykthos, Shrine to Nyx</a></li>
+<li data-quantity="6"><span class="archive-deck-quantity">6</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D">Forest</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D">Island</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BYavimaya%5D+%5BCoast%5D">Yavimaya Coast</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThornwood%5D+%5BFalls%5D">Thornwood Falls</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (15)</h3>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNylea%5D+%5BDisciple%5D">Nylea's Disciple</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BClever%5D+%5BImpersonator%5D">Clever Impersonator</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSetessan%5D+%5BTactics%5D">Setessan Tactics</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHornet%5D+%5BNest%5D">Hornet Nest</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBow%5D+%5Bof%5D+%5BNylea%5D">Bow of Nylea</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHunt%5D+%5Bthe%5D+%5BHunter%5D">Hunt the Hunter</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNissa,%5D+%5BWorldwaker%5D">Nissa, Worldwaker</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStubborn%5D+%5BDenial%5D">Stubborn Denial</a></li>
+</ul>
+</div>
+</div>
+</div>
+</section>

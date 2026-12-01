@@ -126,97 +126,58 @@ Speaking of [Bonehoard](https://web.archive.org/web/20110310000000/https://gathe
 
 <table><tbody><tr><td><div><div><a href="https://web.archive.org/web/20110310000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bonehoard"><img alt="" src="https://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Bonehoard"></a></div></div></td><td><div><div><a href="https://web.archive.org/web/20110310000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mortarpod"><img alt="" src="https://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Mortarpod"></a></div></div></td></tr></tbody></table>
 
-#### Kortal Kombat
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (22)
-
-4 [Kor Outfitter](https://web.archive.org/web/20110310000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKor%5D+%5BOutfitter%5D) 4 [Kor Skyfisher](https://web.archive.org/web/20110310000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKor%5D+%5BSkyfisher%5D) 3 [Kor Hookmaster](https://web.archive.org/web/20110310000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKor%5D+%5BHookmaster%5D) 3 [Stoneforge Mystic](https://web.archive.org/web/20110310000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStoneforge%5D+%5BMystic%5D) 4 [Veteran Armorer](https://web.archive.org/web/20110310000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVeteran%5D+%5BArmorer%5D) 2 [Brass Squire](https://web.archive.org/web/20110310000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrass%5D+%5BSquire%5D) 2 [Armament Master](https://web.archive.org/web/20110310000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArmament%5D+%5BMaster%5D) 
-
-##### Sorcery (2)
-
-1 [Nomads' Assembly](https://web.archive.org/web/20110310000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNomads%27%5D+%5BAssembly%5D) 1 [Conqueror's Pledge](https://web.archive.org/web/20110310000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BConqueror%5D+%5BPledge%5D) 
-
-##### Artifact (10)
-
-4 [Mortarpod](https://web.archive.org/web/20110310000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMortarpod%5D) 3 [Skinwing](https://web.archive.org/web/20110310000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkinwing%5D) 2 [Bonehoard](https://web.archive.org/web/20110310000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBonehoard%5D) 1 [Strandwalker](https://web.archive.org/web/20110310000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStrandwalker%5D) 
-
-##### Enchantment (4)
-
-4 [Glorious Anthem](https://web.archive.org/web/20110310000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGlorious%5D+%5BAnthem%5D) 
-
-##### Land (22)
-
-18 [Plains](https://web.archive.org/web/20110310000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 3 [New Benalia](https://web.archive.org/web/20110310000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNew%5D+%5BBenalia%5D) 1 [Emeria, the Sky Ruin](https://web.archive.org/web/20110310000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEmeria,%5D+%5Bthe%5D+%5BSky%5D+%5BRuin%5D) 
-
-60 Cards 
-
-##### White (26)
-
-4 [Kor Outfitter](https://web.archive.org/web/20110310000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKor%5D+%5BOutfitter%5D) 4 [Kor Skyfisher](https://web.archive.org/web/20110310000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKor%5D+%5BSkyfisher%5D) 3 [Kor Hookmaster](https://web.archive.org/web/20110310000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKor%5D+%5BHookmaster%5D) 3 [Stoneforge Mystic](https://web.archive.org/web/20110310000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStoneforge%5D+%5BMystic%5D) 4 [Veteran Armorer](https://web.archive.org/web/20110310000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVeteran%5D+%5BArmorer%5D) 2 [Armament Master](https://web.archive.org/web/20110310000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArmament%5D+%5BMaster%5D) 1 [Nomads' Assembly](https://web.archive.org/web/20110310000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNomads%27%5D+%5BAssembly%5D) 4 [Glorious Anthem](https://web.archive.org/web/20110310000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGlorious%5D+%5BAnthem%5D) 1 [Conqueror's Pledge](https://web.archive.org/web/20110310000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BConqueror%5D+%5BPledge%5D) 
-
-##### Colorless (34)
-
-18 [Plains](https://web.archive.org/web/20110310000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 3 [New Benalia](https://web.archive.org/web/20110310000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNew%5D+%5BBenalia%5D) 1 [Emeria, the Sky Ruin](https://web.archive.org/web/20110310000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEmeria,%5D+%5Bthe%5D+%5BSky%5D+%5BRuin%5D) 2 [Brass Squire](https://web.archive.org/web/20110310000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrass%5D+%5BSquire%5D) 4 [Mortarpod](https://web.archive.org/web/20110310000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMortarpod%5D) 3 [Skinwing](https://web.archive.org/web/20110310000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkinwing%5D) 2 [Bonehoard](https://web.archive.org/web/20110310000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBonehoard%5D) 1 [Strandwalker](https://web.archive.org/web/20110310000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStrandwalker%5D) 
-
-60 Cards 
-
-##### 2 (21)
-
-4 [Kor Outfitter](https://web.archive.org/web/20110310000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKor%5D+%5BOutfitter%5D) 4 [Kor Skyfisher](https://web.archive.org/web/20110310000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKor%5D+%5BSkyfisher%5D) 3 [Stoneforge Mystic](https://web.archive.org/web/20110310000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStoneforge%5D+%5BMystic%5D) 4 [Veteran Armorer](https://web.archive.org/web/20110310000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVeteran%5D+%5BArmorer%5D) 2 [Armament Master](https://web.archive.org/web/20110310000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArmament%5D+%5BMaster%5D) 4 [Mortarpod](https://web.archive.org/web/20110310000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMortarpod%5D) 
-
-##### 3 (9)
-
-3 [Kor Hookmaster](https://web.archive.org/web/20110310000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKor%5D+%5BHookmaster%5D) 2 [Brass Squire](https://web.archive.org/web/20110310000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrass%5D+%5BSquire%5D) 4 [Glorious Anthem](https://web.archive.org/web/20110310000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGlorious%5D+%5BAnthem%5D) 
-
-##### 4 (5)
-
-3 [Skinwing](https://web.archive.org/web/20110310000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkinwing%5D) 2 [Bonehoard](https://web.archive.org/web/20110310000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBonehoard%5D) 
-
-##### 5 (2)
-
-1 [Strandwalker](https://web.archive.org/web/20110310000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStrandwalker%5D) 1 [Conqueror's Pledge](https://web.archive.org/web/20110310000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BConqueror%5D+%5BPledge%5D) 
-
-##### 6 (1)
-
-1 [Nomads' Assembly](https://web.archive.org/web/20110310000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNomads%27%5D+%5BAssembly%5D) 
-
-38 Cards 
-
-##### Common (33)
-
-18 [Plains](https://web.archive.org/web/20110310000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 4 [Kor Outfitter](https://web.archive.org/web/20110310000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKor%5D+%5BOutfitter%5D) 4 [Kor Skyfisher](https://web.archive.org/web/20110310000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKor%5D+%5BSkyfisher%5D) 3 [Kor Hookmaster](https://web.archive.org/web/20110310000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKor%5D+%5BHookmaster%5D) 4 [Veteran Armorer](https://web.archive.org/web/20110310000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVeteran%5D+%5BArmorer%5D) 
-
-##### Uncommon (13)
-
-3 [New Benalia](https://web.archive.org/web/20110310000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNew%5D+%5BBenalia%5D) 2 [Brass Squire](https://web.archive.org/web/20110310000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrass%5D+%5BSquire%5D) 4 [Mortarpod](https://web.archive.org/web/20110310000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMortarpod%5D) 3 [Skinwing](https://web.archive.org/web/20110310000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkinwing%5D) 1 [Strandwalker](https://web.archive.org/web/20110310000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStrandwalker%5D) 
-
-##### Rare (14)
-
-1 [Emeria, the Sky Ruin](https://web.archive.org/web/20110310000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEmeria,%5D+%5Bthe%5D+%5BSky%5D+%5BRuin%5D) 3 [Stoneforge Mystic](https://web.archive.org/web/20110310000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStoneforge%5D+%5BMystic%5D) 2 [Armament Master](https://web.archive.org/web/20110310000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArmament%5D+%5BMaster%5D) 1 [Nomads' Assembly](https://web.archive.org/web/20110310000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNomads%27%5D+%5BAssembly%5D) 4 [Glorious Anthem](https://web.archive.org/web/20110310000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGlorious%5D+%5BAnthem%5D) 2 [Bonehoard](https://web.archive.org/web/20110310000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBonehoard%5D) 1 [Conqueror's Pledge](https://web.archive.org/web/20110310000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BConqueror%5D+%5BPledge%5D) 
-
-60 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Plains)
-
-[Deal Another Hand](https://web.archive.org/web/20110310000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Conqueror%27s+Pledge)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Plains)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mortarpod)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Armament+Master)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Glorious+Anthem)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=New+Benalia)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Plains)
-
-a:17:{i:0;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"18";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Plains";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"New Benalia";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Emeria, the Sky Ruin";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Kor Outfitter";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Kor Skyfisher";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Kor Hookmaster";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Stoneforge Mystic";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Veteran Armorer";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Brass Squire";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Armament Master";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Nomads' Assembly";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Glorious Anthem";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Mortarpod";s:22:"field\_card\_image\_front";a:0:{}}}i:13;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Skinwing";s:22:"field\_card\_image\_front";a:0:{}}}i:14;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Bonehoard";s:22:"field\_card\_image\_front";a:0:{}}}i:15;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Strandwalker";s:22:"field\_card\_image\_front";a:0:{}}}i:16;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Conqueror's Pledge";s:22:"field\_card\_image\_front";a:0:{}}}} 
+<section class="archive-deck" data-deck id="kortal_kombat">
+<h2>Kortal Kombat</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (22)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKor%5D+%5BOutfitter%5D">Kor Outfitter</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKor%5D+%5BSkyfisher%5D">Kor Skyfisher</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKor%5D+%5BHookmaster%5D">Kor Hookmaster</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStoneforge%5D+%5BMystic%5D">Stoneforge Mystic</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVeteran%5D+%5BArmorer%5D">Veteran Armorer</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrass%5D+%5BSquire%5D">Brass Squire</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArmament%5D+%5BMaster%5D">Armament Master</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (2)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNomads%27%5D+%5BAssembly%5D">Nomads' Assembly</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BConqueror%5D+%5BPledge%5D">Conqueror's Pledge</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (10)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMortarpod%5D">Mortarpod</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkinwing%5D">Skinwing</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBonehoard%5D">Bonehoard</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStrandwalker%5D">Strandwalker</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGlorious%5D+%5BAnthem%5D">Glorious Anthem</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (22)</h4>
+<ul>
+<li data-quantity="18"><span class="archive-deck-quantity">18</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D">Plains</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNew%5D+%5BBenalia%5D">New Benalia</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEmeria,%5D+%5Bthe%5D+%5BSky%5D+%5BRuin%5D">Emeria, the Sky Ruin</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
   
 
@@ -236,109 +197,58 @@ I knew I was going to need more ways to buff my tokens, so I turned to a card th
 
 The deck filled itself out from there. One fun add was [Martyred Rusalka](https://web.archive.org/web/20110310000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Martyred+Rusalka) as a forgotten way to keep creatures off your back, especially with lots of token fodder to choose from.
 
-#### Flu Season
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (15)
-
-3 [Sylvan Ranger](https://web.archive.org/web/20110310000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSylvan%5D+%5BRanger%5D) 4 [Creakwood Liege](https://web.archive.org/web/20110310000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCreakwood%5D+%5BLiege%5D) 2 [Rhys the Redeemed](https://web.archive.org/web/20110310000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRhys%5D+%5Bthe%5D+%5BRedeemed%5D) 4 [Veteran Armorer](https://web.archive.org/web/20110310000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVeteran%5D+%5BArmorer%5D) 2 [Martyred Rusalka](https://web.archive.org/web/20110310000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMartyred%5D+%5BRusalka%5D) 
-
-##### Sorcery (7)
-
-3 [Growth Spasm](https://web.archive.org/web/20110310000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrowth%5D+%5BSpasm%5D) 4 [Hunting Triad](https://web.archive.org/web/20110310000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHunting%5D+%5BTriad%5D) 
-
-##### Artifact (11)
-
-4 [Flayer Husk](https://web.archive.org/web/20110310000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlayer%5D+%5BHusk%5D) 4 [Mortarpod](https://web.archive.org/web/20110310000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMortarpod%5D) 2 [Skinwing](https://web.archive.org/web/20110310000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkinwing%5D) 1 [Strandwalker](https://web.archive.org/web/20110310000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStrandwalker%5D) 
-
-##### Enchantment (5)
-
-4 [Doubling Season](https://web.archive.org/web/20110310000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDoubling%5D+%5BSeason%5D) 1 [Leyline of Vitality](https://web.archive.org/web/20110310000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLeyline%5D+%5Bof%5D+%5BVitality%5D) 
-
-##### Land (22)
-
-11 [Forest](https://web.archive.org/web/20110310000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 3 [Plains](https://web.archive.org/web/20110310000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 4 [Khalni Garden](https://web.archive.org/web/20110310000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKhalni%5D+%5BGarden%5D) 4 [Stirring Wildwood](https://web.archive.org/web/20110310000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStirring%5D+%5BWildwood%5D) 
-
-60 Cards 
-
-##### White (6)
-
-4 [Veteran Armorer](https://web.archive.org/web/20110310000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVeteran%5D+%5BArmorer%5D) 2 [Martyred Rusalka](https://web.archive.org/web/20110310000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMartyred%5D+%5BRusalka%5D) 
-
-##### Green (15)
-
-3 [Sylvan Ranger](https://web.archive.org/web/20110310000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSylvan%5D+%5BRanger%5D) 3 [Growth Spasm](https://web.archive.org/web/20110310000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrowth%5D+%5BSpasm%5D) 4 [Doubling Season](https://web.archive.org/web/20110310000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDoubling%5D+%5BSeason%5D) 4 [Hunting Triad](https://web.archive.org/web/20110310000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHunting%5D+%5BTriad%5D) 1 [Leyline of Vitality](https://web.archive.org/web/20110310000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLeyline%5D+%5Bof%5D+%5BVitality%5D) 
-
-##### Multi colored (6)
-
-4 [Creakwood Liege](https://web.archive.org/web/20110310000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCreakwood%5D+%5BLiege%5D) 2 [Rhys the Redeemed](https://web.archive.org/web/20110310000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRhys%5D+%5Bthe%5D+%5BRedeemed%5D) 
-
-##### Colorless (33)
-
-11 [Forest](https://web.archive.org/web/20110310000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 3 [Plains](https://web.archive.org/web/20110310000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 4 [Khalni Garden](https://web.archive.org/web/20110310000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKhalni%5D+%5BGarden%5D) 4 [Stirring Wildwood](https://web.archive.org/web/20110310000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStirring%5D+%5BWildwood%5D) 4 [Flayer Husk](https://web.archive.org/web/20110310000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlayer%5D+%5BHusk%5D) 4 [Mortarpod](https://web.archive.org/web/20110310000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMortarpod%5D) 2 [Skinwing](https://web.archive.org/web/20110310000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkinwing%5D) 1 [Strandwalker](https://web.archive.org/web/20110310000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStrandwalker%5D) 
-
-60 Cards 
-
-##### 1 (8)
-
-2 [Rhys the Redeemed](https://web.archive.org/web/20110310000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRhys%5D+%5Bthe%5D+%5BRedeemed%5D) 2 [Martyred Rusalka](https://web.archive.org/web/20110310000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMartyred%5D+%5BRusalka%5D) 4 [Flayer Husk](https://web.archive.org/web/20110310000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlayer%5D+%5BHusk%5D) 
-
-##### 2 (11)
-
-3 [Sylvan Ranger](https://web.archive.org/web/20110310000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSylvan%5D+%5BRanger%5D) 4 [Veteran Armorer](https://web.archive.org/web/20110310000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVeteran%5D+%5BArmorer%5D) 4 [Mortarpod](https://web.archive.org/web/20110310000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMortarpod%5D) 
-
-##### 3 (3)
-
-3 [Growth Spasm](https://web.archive.org/web/20110310000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrowth%5D+%5BSpasm%5D) 
-
-##### 4 (11)
-
-4 [Creakwood Liege](https://web.archive.org/web/20110310000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCreakwood%5D+%5BLiege%5D) 2 [Skinwing](https://web.archive.org/web/20110310000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkinwing%5D) 4 [Hunting Triad](https://web.archive.org/web/20110310000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHunting%5D+%5BTriad%5D) 1 [Leyline of Vitality](https://web.archive.org/web/20110310000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLeyline%5D+%5Bof%5D+%5BVitality%5D) 
-
-##### 5 (5)
-
-1 [Strandwalker](https://web.archive.org/web/20110310000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStrandwalker%5D) 4 [Doubling Season](https://web.archive.org/web/20110310000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDoubling%5D+%5BSeason%5D) 
-
-38 Cards 
-
-##### Common (32)
-
-11 [Forest](https://web.archive.org/web/20110310000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 3 [Plains](https://web.archive.org/web/20110310000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 4 [Khalni Garden](https://web.archive.org/web/20110310000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKhalni%5D+%5BGarden%5D) 3 [Sylvan Ranger](https://web.archive.org/web/20110310000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSylvan%5D+%5BRanger%5D) 4 [Veteran Armorer](https://web.archive.org/web/20110310000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVeteran%5D+%5BArmorer%5D) 4 [Flayer Husk](https://web.archive.org/web/20110310000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlayer%5D+%5BHusk%5D) 3 [Growth Spasm](https://web.archive.org/web/20110310000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrowth%5D+%5BSpasm%5D) 
-
-##### Uncommon (13)
-
-2 [Martyred Rusalka](https://web.archive.org/web/20110310000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMartyred%5D+%5BRusalka%5D) 4 [Mortarpod](https://web.archive.org/web/20110310000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMortarpod%5D) 2 [Skinwing](https://web.archive.org/web/20110310000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkinwing%5D) 1 [Strandwalker](https://web.archive.org/web/20110310000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStrandwalker%5D) 4 [Hunting Triad](https://web.archive.org/web/20110310000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHunting%5D+%5BTriad%5D) 
-
-##### Rare (11)
-
-4 [Stirring Wildwood](https://web.archive.org/web/20110310000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStirring%5D+%5BWildwood%5D) 4 [Creakwood Liege](https://web.archive.org/web/20110310000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCreakwood%5D+%5BLiege%5D) 2 [Rhys the Redeemed](https://web.archive.org/web/20110310000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRhys%5D+%5Bthe%5D+%5BRedeemed%5D) 1 [Leyline of Vitality](https://web.archive.org/web/20110310000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLeyline%5D+%5Bof%5D+%5BVitality%5D) 
-
-##### Mythic (4)
-
-4 [Doubling Season](https://web.archive.org/web/20110310000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDoubling%5D+%5BSeason%5D) 
-
-60 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-
-[Deal Another Hand](https://web.archive.org/web/20110310000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Martyred+Rusalka)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Creakwood+Liege)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Skinwing)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Flayer+Husk)
-
-a:17:{i:0;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"11";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Forest";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Plains";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Khalni Garden";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Stirring Wildwood";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Sylvan Ranger";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Creakwood Liege";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Rhys the Redeemed";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Veteran Armorer";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Martyred Rusalka";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Flayer Husk";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Mortarpod";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Skinwing";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Strandwalker";s:22:"field\_card\_image\_front";a:0:{}}}i:13;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Growth Spasm";s:22:"field\_card\_image\_front";a:0:{}}}i:14;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Doubling Season";s:22:"field\_card\_image\_front";a:0:{}}}i:15;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Hunting Triad";s:22:"field\_card\_image\_front";a:0:{}}}i:16;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Leyline of Vitality";s:22:"field\_card\_image\_front";a:0:{}}}} 
+<section class="archive-deck" data-deck id="flu_season">
+<h2>Flu Season</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (15)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSylvan%5D+%5BRanger%5D">Sylvan Ranger</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCreakwood%5D+%5BLiege%5D">Creakwood Liege</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRhys%5D+%5Bthe%5D+%5BRedeemed%5D">Rhys the Redeemed</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVeteran%5D+%5BArmorer%5D">Veteran Armorer</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMartyred%5D+%5BRusalka%5D">Martyred Rusalka</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (7)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrowth%5D+%5BSpasm%5D">Growth Spasm</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHunting%5D+%5BTriad%5D">Hunting Triad</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (11)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlayer%5D+%5BHusk%5D">Flayer Husk</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMortarpod%5D">Mortarpod</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkinwing%5D">Skinwing</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStrandwalker%5D">Strandwalker</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (5)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDoubling%5D+%5BSeason%5D">Doubling Season</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLeyline%5D+%5Bof%5D+%5BVitality%5D">Leyline of Vitality</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (22)</h4>
+<ul>
+<li data-quantity="11"><span class="archive-deck-quantity">11</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D">Forest</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D">Plains</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKhalni%5D+%5BGarden%5D">Khalni Garden</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStirring%5D+%5BWildwood%5D">Stirring Wildwood</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
   
 
@@ -354,89 +264,50 @@ Fans of this mysterious Avatar know exactly where I'm going with this. In the th
 
 Of course, I'll be building around this interaction. Pass over [Helm of Kaldra](https://web.archive.org/web/20110310000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Helm+of+Kaldra) again, as that's the key piece. Ignoring the dominance of the token, this is an ability that lets you pay one colorless mana for a creature token. Repeatedly. Yes, it's legendary, so you can't build up a bunch of Kaldras (quiet, [Mirror Gallery](https://web.archive.org/web/20110310000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mirror+Gallery), or I swear I'll break you). You can, however, sacrifice a Kaldra token to [Ashnod's Altar](https://web.archive.org/web/20110310000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ashnod%27s+Altar) for two colorless mana and go infinite. Just so I can tie the themes of infinite mana and Equipment together, let's make the linking card the interesting [Kusari-Gama](https://web.archive.org/web/20110310000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kusari-Gama). Sink the mana into the pseudo-[Firebreathing](https://web.archive.org/web/20110310000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Firebreathing) ability infinite times. Other infinite mana sinks include [Dawnglare Invoker](https://web.archive.org/web/20110310000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dawnglare+Invoker) (endless stalling sounds nice) and [Staff of Domination](https://web.archive.org/web/20110310000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Staff+of+Domination). Another fun trick is [Blade of the Bloodchief](https://web.archive.org/web/20110310000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blade+of+the+Bloodchief). Pay ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless2.gif) for two Kaldras which kill each other, giving a Bladed creature two +1/+1 counters. And yes, people. Tokens go to the graveyard. [Mirror Entity](https://web.archive.org/web/20110310000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mirror+Entity) is yet another infinite mana sink and is a Vampire for the Blade!
 
-#### Kaldration
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (16)
-
-4 [Stoneforge Mystic](https://web.archive.org/web/20110310000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStoneforge%5D+%5BMystic%5D) 4 [Kor Outfitter](https://web.archive.org/web/20110310000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKor%5D+%5BOutfitter%5D) 4 [Dawnglare Invoker](https://web.archive.org/web/20110310000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDawnglare%5D+%5BInvoker%5D) 4 [Mirror Entity](https://web.archive.org/web/20110310000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMirror%5D+%5BEntity%5D) 
-
-##### Sorcery (3)
-
-3 [Steelshaper's Gift](https://web.archive.org/web/20110310000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSteelshaper%5D+%5BGift%5D) 
-
-##### Artifact (17)
-
-3 [Sword of Kaldra](https://web.archive.org/web/20110310000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSword%5D+%5Bof%5D+%5BKaldra%5D) 3 [Shield of Kaldra](https://web.archive.org/web/20110310000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShield%5D+%5Bof%5D+%5BKaldra%5D) 3 [Helm of Kaldra](https://web.archive.org/web/20110310000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHelm%5D+%5Bof%5D+%5BKaldra%5D) 3 [Ashnod's Altar](https://web.archive.org/web/20110310000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAshnod%5D+%5BAltar%5D) 3 [Staff of Domination](https://web.archive.org/web/20110310000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStaff%5D+%5Bof%5D+%5BDomination%5D) 1 [Kusari-Gama](https://web.archive.org/web/20110310000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKusari-Gama%5D) 1 [Blade of the Bloodchief](https://web.archive.org/web/20110310000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlade%5D+%5Bof%5D+%5Bthe%5D+%5BBloodchief%5D) 
-
-##### Land (24)
-
-20 [Plains](https://web.archive.org/web/20110310000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 4 [Calciform Pools](https://web.archive.org/web/20110310000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCalciform%5D+%5BPools%5D) 
-
-60 Cards 
-
-##### White (19)
-
-4 [Stoneforge Mystic](https://web.archive.org/web/20110310000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStoneforge%5D+%5BMystic%5D) 4 [Kor Outfitter](https://web.archive.org/web/20110310000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKor%5D+%5BOutfitter%5D) 4 [Dawnglare Invoker](https://web.archive.org/web/20110310000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDawnglare%5D+%5BInvoker%5D) 4 [Mirror Entity](https://web.archive.org/web/20110310000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMirror%5D+%5BEntity%5D) 3 [Steelshaper's Gift](https://web.archive.org/web/20110310000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSteelshaper%5D+%5BGift%5D) 
-
-##### Colorless (41)
-
-20 [Plains](https://web.archive.org/web/20110310000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 4 [Calciform Pools](https://web.archive.org/web/20110310000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCalciform%5D+%5BPools%5D) 3 [Sword of Kaldra](https://web.archive.org/web/20110310000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSword%5D+%5Bof%5D+%5BKaldra%5D) 3 [Shield of Kaldra](https://web.archive.org/web/20110310000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShield%5D+%5Bof%5D+%5BKaldra%5D) 3 [Helm of Kaldra](https://web.archive.org/web/20110310000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHelm%5D+%5Bof%5D+%5BKaldra%5D) 3 [Ashnod's Altar](https://web.archive.org/web/20110310000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAshnod%5D+%5BAltar%5D) 3 [Staff of Domination](https://web.archive.org/web/20110310000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStaff%5D+%5Bof%5D+%5BDomination%5D) 1 [Kusari-Gama](https://web.archive.org/web/20110310000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKusari-Gama%5D) 1 [Blade of the Bloodchief](https://web.archive.org/web/20110310000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlade%5D+%5Bof%5D+%5Bthe%5D+%5BBloodchief%5D) 
-
-60 Cards 
-
-##### 1 (4)
-
-3 [Steelshaper's Gift](https://web.archive.org/web/20110310000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSteelshaper%5D+%5BGift%5D) 1 [Blade of the Bloodchief](https://web.archive.org/web/20110310000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlade%5D+%5Bof%5D+%5Bthe%5D+%5BBloodchief%5D) 
-
-##### 2 (8)
-
-4 [Stoneforge Mystic](https://web.archive.org/web/20110310000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStoneforge%5D+%5BMystic%5D) 4 [Kor Outfitter](https://web.archive.org/web/20110310000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKor%5D+%5BOutfitter%5D) 
-
-##### 3 (18)
-
-4 [Dawnglare Invoker](https://web.archive.org/web/20110310000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDawnglare%5D+%5BInvoker%5D) 4 [Mirror Entity](https://web.archive.org/web/20110310000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMirror%5D+%5BEntity%5D) 3 [Helm of Kaldra](https://web.archive.org/web/20110310000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHelm%5D+%5Bof%5D+%5BKaldra%5D) 3 [Ashnod's Altar](https://web.archive.org/web/20110310000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAshnod%5D+%5BAltar%5D) 3 [Staff of Domination](https://web.archive.org/web/20110310000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStaff%5D+%5Bof%5D+%5BDomination%5D) 1 [Kusari-Gama](https://web.archive.org/web/20110310000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKusari-Gama%5D) 
-
-##### 4 (6)
-
-3 [Sword of Kaldra](https://web.archive.org/web/20110310000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSword%5D+%5Bof%5D+%5BKaldra%5D) 3 [Shield of Kaldra](https://web.archive.org/web/20110310000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShield%5D+%5Bof%5D+%5BKaldra%5D) 
-
-36 Cards 
-
-##### Common (35)
-
-20 [Plains](https://web.archive.org/web/20110310000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 4 [Kor Outfitter](https://web.archive.org/web/20110310000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKor%5D+%5BOutfitter%5D) 4 [Dawnglare Invoker](https://web.archive.org/web/20110310000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDawnglare%5D+%5BInvoker%5D) 4 [Mirror Entity](https://web.archive.org/web/20110310000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMirror%5D+%5BEntity%5D) 3 [Shield of Kaldra](https://web.archive.org/web/20110310000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShield%5D+%5Bof%5D+%5BKaldra%5D) 
-
-##### Uncommon (7)
-
-4 [Calciform Pools](https://web.archive.org/web/20110310000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCalciform%5D+%5BPools%5D) 3 [Steelshaper's Gift](https://web.archive.org/web/20110310000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSteelshaper%5D+%5BGift%5D) 
-
-##### Rare (18)
-
-4 [Stoneforge Mystic](https://web.archive.org/web/20110310000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStoneforge%5D+%5BMystic%5D) 3 [Sword of Kaldra](https://web.archive.org/web/20110310000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSword%5D+%5Bof%5D+%5BKaldra%5D) 3 [Helm of Kaldra](https://web.archive.org/web/20110310000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHelm%5D+%5Bof%5D+%5BKaldra%5D) 3 [Ashnod's Altar](https://web.archive.org/web/20110310000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAshnod%5D+%5BAltar%5D) 3 [Staff of Domination](https://web.archive.org/web/20110310000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStaff%5D+%5Bof%5D+%5BDomination%5D) 1 [Kusari-Gama](https://web.archive.org/web/20110310000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKusari-Gama%5D) 1 [Blade of the Bloodchief](https://web.archive.org/web/20110310000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlade%5D+%5Bof%5D+%5Bthe%5D+%5BBloodchief%5D) 
-
-60 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Plains)
-
-[Deal Another Hand](https://web.archive.org/web/20110310000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Plains)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Plains)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Plains)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Plains)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Calciform+Pools)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Plains)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Staff+of+Domination)
-
-a:14:{i:0;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"20";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Plains";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Calciform Pools";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Stoneforge Mystic";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Kor Outfitter";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Dawnglare Invoker";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Mirror Entity";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Steelshaper's Gift";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Sword of Kaldra";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Shield of Kaldra";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Helm of Kaldra";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Ashnod's Altar";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Staff of Domination";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Kusari-Gama";s:22:"field\_card\_image\_front";a:0:{}}}i:13;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:23:"Blade of the Bloodchief";s:22:"field\_card\_image\_front";a:0:{}}}} 
+<section class="archive-deck" data-deck id="kaldration">
+<h2>Kaldration</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (16)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStoneforge%5D+%5BMystic%5D">Stoneforge Mystic</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKor%5D+%5BOutfitter%5D">Kor Outfitter</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDawnglare%5D+%5BInvoker%5D">Dawnglare Invoker</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMirror%5D+%5BEntity%5D">Mirror Entity</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (3)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSteelshaper%5D+%5BGift%5D">Steelshaper's Gift</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (17)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSword%5D+%5Bof%5D+%5BKaldra%5D">Sword of Kaldra</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShield%5D+%5Bof%5D+%5BKaldra%5D">Shield of Kaldra</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHelm%5D+%5Bof%5D+%5BKaldra%5D">Helm of Kaldra</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAshnod%5D+%5BAltar%5D">Ashnod's Altar</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStaff%5D+%5Bof%5D+%5BDomination%5D">Staff of Domination</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKusari-Gama%5D">Kusari-Gama</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlade%5D+%5Bof%5D+%5Bthe%5D+%5BBloodchief%5D">Blade of the Bloodchief</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (24)</h4>
+<ul>
+<li data-quantity="20"><span class="archive-deck-quantity">20</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D">Plains</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCalciform%5D+%5BPools%5D">Calciform Pools</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
   
 

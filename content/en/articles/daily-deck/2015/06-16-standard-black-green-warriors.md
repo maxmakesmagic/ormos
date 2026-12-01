@@ -81,100 +81,74 @@ One really cool interaction in this deck is between [Den Protector](https://web.
 
 [Palace Siege](https://web.archive.org/web/20150616000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Palace+Siege) plays an interesting role in this deck. Your primary win condition is with [Den Protector](https://web.archive.org/web/20150616000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Den+Protector) and [Nighthowler](https://web.archive.org/web/20150616000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nighthowler); with [Palace Siege](https://web.archive.org/web/20150616000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Palace+Siege) naming Khans, you can get back pieces that have been milled or were destroyed by your opponent’s removal. Naming Dragons doesn’t offer you card advantage the way Khans does, but it does provide you with a quick clock that will surely finish your opponent off if the game goes long.
 
-#### Dozoria's Black-Green Warriors
-
-##### 
-
- ![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (27)
-
-4 [Blood-Chin Fanatic](https://web.archive.org/web/20150616000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlood-Chin%5D+%5BFanatic%5D) 4 [Bloodsoaked Champion](https://web.archive.org/web/20150616000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBloodsoaked%5D+%5BChampion%5D) 4 [Den Protector](https://web.archive.org/web/20150616000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDen%5D+%5BProtector%5D) 4 [Heir of the Wilds](https://web.archive.org/web/20150616000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHeir%5D+%5Bof%5D+%5Bthe%5D+%5BWilds%5D) 1 [Merciless Executioner](https://web.archive.org/web/20150616000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMerciless%5D+%5BExecutioner%5D) 2 [Nighthowler](https://web.archive.org/web/20150616000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNighthowler%5D) 4 [Satyr Wayfinder](https://web.archive.org/web/20150616000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSatyr%5D+%5BWayfinder%5D) 2 [Sidisi, Undead Vizier](https://web.archive.org/web/20150616000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSidisi,%5D+%5BUndead%5D+%5BVizier%5D) 2 [Tasigur, the Golden Fang](https://web.archive.org/web/20150616000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTasigur,%5D+%5Bthe%5D+%5BGolden%5D+%5BFang%5D) 
-
-##### Sorcery (4)
-
-1 [Commune with the Gods](https://web.archive.org/web/20150616000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCommune%5D+%5Bwith%5D+%5Bthe%5D+%5BGods%5D) 3 [Thoughtseize](https://web.archive.org/web/20150616000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThoughtseize%5D) 
-
-##### Instant (4)
-
-3 [Hero's Downfall](https://web.archive.org/web/20150616000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHero%5D+%5BDownfall%5D) 1 [Murderous Cut](https://web.archive.org/web/20150616000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMurderous%5D+%5BCut%5D) 
-
-##### Enchantment (1)
-
-1 [Palace Siege](https://web.archive.org/web/20150616000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPalace%5D+%5BSiege%5D) 
-
-##### Land (24)
-
-3 [Forest](https://web.archive.org/web/20150616000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 3 [Jungle Hollow](https://web.archive.org/web/20150616000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJungle%5D+%5BHollow%5D) 4 [Llanowar Wastes](https://web.archive.org/web/20150616000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLlanowar%5D+%5BWastes%5D) 2 [Mana Confluence](https://web.archive.org/web/20150616000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMana%5D+%5BConfluence%5D) 7 [Swamp](https://web.archive.org/web/20150616000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 4 [Temple of Malady](https://web.archive.org/web/20150616000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTemple%5D+%5Bof%5D+%5BMalady%5D) 1 [Urborg, Tomb of Yawgmoth](https://web.archive.org/web/20150616000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUrborg,%5D+%5BTomb%5D+%5Bof%5D+%5BYawgmoth%5D) 
-
-60 Cards 
-
-##### Sideboard (15)
-
-1 [Palace Siege](https://web.archive.org/web/20150616000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPalace%5D+%5BSiege%5D) 2 [Bile Blight](https://web.archive.org/web/20150616000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBile%5D+%5BBlight%5D) 1 [Dictate of Erebos](https://web.archive.org/web/20150616000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDictate%5D+%5Bof%5D+%5BErebos%5D) 2 [Duress](https://web.archive.org/web/20150616000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDuress%5D) 2 [Hornet Nest](https://web.archive.org/web/20150616000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHornet%5D+%5BNest%5D) 3 [Minister of Pain](https://web.archive.org/web/20150616000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMinister%5D+%5Bof%5D+%5BPain%5D) 1 [Reclamation Sage](https://web.archive.org/web/20150616000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReclamation%5D+%5BSage%5D) 3 [Self-Inflicted Wound](https://web.archive.org/web/20150616000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSelf-Inflicted%5D+%5BWound%5D) 
-
-##### Black (35)
-
-4 [Blood-Chin Fanatic](https://web.archive.org/web/20150616000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlood-Chin%5D+%5BFanatic%5D) 4 [Bloodsoaked Champion](https://web.archive.org/web/20150616000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBloodsoaked%5D+%5BChampion%5D) 1 [Merciless Executioner](https://web.archive.org/web/20150616000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMerciless%5D+%5BExecutioner%5D) 2 [Nighthowler](https://web.archive.org/web/20150616000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNighthowler%5D) 2 [Sidisi, Undead Vizier](https://web.archive.org/web/20150616000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSidisi,%5D+%5BUndead%5D+%5BVizier%5D) 2 [Tasigur, the Golden Fang](https://web.archive.org/web/20150616000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTasigur,%5D+%5Bthe%5D+%5BGolden%5D+%5BFang%5D) 3 [Thoughtseize](https://web.archive.org/web/20150616000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThoughtseize%5D) 3 [Hero's Downfall](https://web.archive.org/web/20150616000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHero%5D+%5BDownfall%5D) 1 [Murderous Cut](https://web.archive.org/web/20150616000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMurderous%5D+%5BCut%5D) 2 [Palace Siege](https://web.archive.org/web/20150616000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPalace%5D+%5BSiege%5D) 2 [Bile Blight](https://web.archive.org/web/20150616000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBile%5D+%5BBlight%5D) 1 [Dictate of Erebos](https://web.archive.org/web/20150616000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDictate%5D+%5Bof%5D+%5BErebos%5D) 2 [Duress](https://web.archive.org/web/20150616000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDuress%5D) 3 [Minister of Pain](https://web.archive.org/web/20150616000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMinister%5D+%5Bof%5D+%5BPain%5D) 3 [Self-Inflicted Wound](https://web.archive.org/web/20150616000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSelf-Inflicted%5D+%5BWound%5D) 
-
-##### Green (16)
-
-4 [Den Protector](https://web.archive.org/web/20150616000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDen%5D+%5BProtector%5D) 4 [Heir of the Wilds](https://web.archive.org/web/20150616000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHeir%5D+%5Bof%5D+%5Bthe%5D+%5BWilds%5D) 4 [Satyr Wayfinder](https://web.archive.org/web/20150616000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSatyr%5D+%5BWayfinder%5D) 1 [Commune with the Gods](https://web.archive.org/web/20150616000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCommune%5D+%5Bwith%5D+%5Bthe%5D+%5BGods%5D) 2 [Hornet Nest](https://web.archive.org/web/20150616000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHornet%5D+%5BNest%5D) 1 [Reclamation Sage](https://web.archive.org/web/20150616000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReclamation%5D+%5BSage%5D) 
-
-##### Colorless (24)
-
-3 [Forest](https://web.archive.org/web/20150616000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 3 [Jungle Hollow](https://web.archive.org/web/20150616000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJungle%5D+%5BHollow%5D) 4 [Llanowar Wastes](https://web.archive.org/web/20150616000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLlanowar%5D+%5BWastes%5D) 2 [Mana Confluence](https://web.archive.org/web/20150616000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMana%5D+%5BConfluence%5D) 7 [Swamp](https://web.archive.org/web/20150616000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 4 [Temple of Malady](https://web.archive.org/web/20150616000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTemple%5D+%5Bof%5D+%5BMalady%5D) 1 [Urborg, Tomb of Yawgmoth](https://web.archive.org/web/20150616000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUrborg,%5D+%5BTomb%5D+%5Bof%5D+%5BYawgmoth%5D) 
-
-75 Cards 
-
-##### 1 (9)
-
-4 [Bloodsoaked Champion](https://web.archive.org/web/20150616000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBloodsoaked%5D+%5BChampion%5D) 3 [Thoughtseize](https://web.archive.org/web/20150616000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThoughtseize%5D) 2 [Duress](https://web.archive.org/web/20150616000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDuress%5D) 
-
-##### 2 (18)
-
-4 [Den Protector](https://web.archive.org/web/20150616000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDen%5D+%5BProtector%5D) 4 [Heir of the Wilds](https://web.archive.org/web/20150616000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHeir%5D+%5Bof%5D+%5Bthe%5D+%5BWilds%5D) 4 [Satyr Wayfinder](https://web.archive.org/web/20150616000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSatyr%5D+%5BWayfinder%5D) 1 [Commune with the Gods](https://web.archive.org/web/20150616000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCommune%5D+%5Bwith%5D+%5Bthe%5D+%5BGods%5D) 2 [Bile Blight](https://web.archive.org/web/20150616000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBile%5D+%5BBlight%5D) 3 [Self-Inflicted Wound](https://web.archive.org/web/20150616000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSelf-Inflicted%5D+%5BWound%5D) 
-
-##### 3 (16)
-
-4 [Blood-Chin Fanatic](https://web.archive.org/web/20150616000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlood-Chin%5D+%5BFanatic%5D) 1 [Merciless Executioner](https://web.archive.org/web/20150616000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMerciless%5D+%5BExecutioner%5D) 2 [Nighthowler](https://web.archive.org/web/20150616000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNighthowler%5D) 3 [Hero's Downfall](https://web.archive.org/web/20150616000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHero%5D+%5BDownfall%5D) 2 [Hornet Nest](https://web.archive.org/web/20150616000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHornet%5D+%5BNest%5D) 3 [Minister of Pain](https://web.archive.org/web/20150616000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMinister%5D+%5Bof%5D+%5BPain%5D) 1 [Reclamation Sage](https://web.archive.org/web/20150616000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReclamation%5D+%5BSage%5D) 
-
-##### 5 (6)
-
-2 [Sidisi, Undead Vizier](https://web.archive.org/web/20150616000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSidisi,%5D+%5BUndead%5D+%5BVizier%5D) 1 [Murderous Cut](https://web.archive.org/web/20150616000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMurderous%5D+%5BCut%5D) 2 [Palace Siege](https://web.archive.org/web/20150616000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPalace%5D+%5BSiege%5D) 1 [Dictate of Erebos](https://web.archive.org/web/20150616000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDictate%5D+%5Bof%5D+%5BErebos%5D) 
-
-##### 6 (2)
-
-2 [Tasigur, the Golden Fang](https://web.archive.org/web/20150616000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTasigur,%5D+%5Bthe%5D+%5BGolden%5D+%5BFang%5D) 
-
-51 Cards 
-
-##### Common (20)
-
-4 [Satyr Wayfinder](https://web.archive.org/web/20150616000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSatyr%5D+%5BWayfinder%5D) 1 [Commune with the Gods](https://web.archive.org/web/20150616000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCommune%5D+%5Bwith%5D+%5Bthe%5D+%5BGods%5D) 3 [Forest](https://web.archive.org/web/20150616000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 3 [Jungle Hollow](https://web.archive.org/web/20150616000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJungle%5D+%5BHollow%5D) 7 [Swamp](https://web.archive.org/web/20150616000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 2 [Duress](https://web.archive.org/web/20150616000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDuress%5D) 
-
-##### Uncommon (15)
-
-4 [Heir of the Wilds](https://web.archive.org/web/20150616000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHeir%5D+%5Bof%5D+%5Bthe%5D+%5BWilds%5D) 1 [Merciless Executioner](https://web.archive.org/web/20150616000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMerciless%5D+%5BExecutioner%5D) 1 [Murderous Cut](https://web.archive.org/web/20150616000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMurderous%5D+%5BCut%5D) 2 [Bile Blight](https://web.archive.org/web/20150616000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBile%5D+%5BBlight%5D) 3 [Minister of Pain](https://web.archive.org/web/20150616000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMinister%5D+%5Bof%5D+%5BPain%5D) 1 [Reclamation Sage](https://web.archive.org/web/20150616000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReclamation%5D+%5BSage%5D) 3 [Self-Inflicted Wound](https://web.archive.org/web/20150616000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSelf-Inflicted%5D+%5BWound%5D) 
-
-##### Rare (40)
-
-4 [Blood-Chin Fanatic](https://web.archive.org/web/20150616000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlood-Chin%5D+%5BFanatic%5D) 4 [Bloodsoaked Champion](https://web.archive.org/web/20150616000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBloodsoaked%5D+%5BChampion%5D) 4 [Den Protector](https://web.archive.org/web/20150616000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDen%5D+%5BProtector%5D) 2 [Nighthowler](https://web.archive.org/web/20150616000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNighthowler%5D) 2 [Sidisi, Undead Vizier](https://web.archive.org/web/20150616000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSidisi,%5D+%5BUndead%5D+%5BVizier%5D) 2 [Tasigur, the Golden Fang](https://web.archive.org/web/20150616000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTasigur,%5D+%5Bthe%5D+%5BGolden%5D+%5BFang%5D) 3 [Thoughtseize](https://web.archive.org/web/20150616000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThoughtseize%5D) 3 [Hero's Downfall](https://web.archive.org/web/20150616000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHero%5D+%5BDownfall%5D) 2 [Palace Siege](https://web.archive.org/web/20150616000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPalace%5D+%5BSiege%5D) 4 [Llanowar Wastes](https://web.archive.org/web/20150616000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLlanowar%5D+%5BWastes%5D) 2 [Mana Confluence](https://web.archive.org/web/20150616000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMana%5D+%5BConfluence%5D) 4 [Temple of Malady](https://web.archive.org/web/20150616000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTemple%5D+%5Bof%5D+%5BMalady%5D) 1 [Urborg, Tomb of Yawgmoth](https://web.archive.org/web/20150616000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUrborg,%5D+%5BTomb%5D+%5Bof%5D+%5BYawgmoth%5D) 1 [Dictate of Erebos](https://web.archive.org/web/20150616000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDictate%5D+%5Bof%5D+%5BErebos%5D) 2 [Hornet Nest](https://web.archive.org/web/20150616000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHornet%5D+%5BNest%5D) 
-
-75 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Blood-Chin+Fanatic)
-
-[Deal Another Hand](https://web.archive.org/web/20150616000000/http://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Merciless+Executioner)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Jungle+Hollow)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Sidisi%2C+Undead+Vizier)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Tasigur%2C+the+Golden+Fang)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Jungle+Hollow)
+<section class="archive-deck" data-deck id="dozorias_black-green_warriors">
+<h2>Dozoria's Black-Green Warriors</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (27)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlood-Chin%5D+%5BFanatic%5D">Blood-Chin Fanatic</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBloodsoaked%5D+%5BChampion%5D">Bloodsoaked Champion</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDen%5D+%5BProtector%5D">Den Protector</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHeir%5D+%5Bof%5D+%5Bthe%5D+%5BWilds%5D">Heir of the Wilds</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMerciless%5D+%5BExecutioner%5D">Merciless Executioner</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNighthowler%5D">Nighthowler</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSatyr%5D+%5BWayfinder%5D">Satyr Wayfinder</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSidisi,%5D+%5BUndead%5D+%5BVizier%5D">Sidisi, Undead Vizier</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTasigur,%5D+%5Bthe%5D+%5BGolden%5D+%5BFang%5D">Tasigur, the Golden Fang</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (4)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCommune%5D+%5Bwith%5D+%5Bthe%5D+%5BGods%5D">Commune with the Gods</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThoughtseize%5D">Thoughtseize</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (4)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHero%5D+%5BDownfall%5D">Hero's Downfall</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMurderous%5D+%5BCut%5D">Murderous Cut</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (1)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPalace%5D+%5BSiege%5D">Palace Siege</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (24)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D">Forest</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJungle%5D+%5BHollow%5D">Jungle Hollow</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLlanowar%5D+%5BWastes%5D">Llanowar Wastes</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMana%5D+%5BConfluence%5D">Mana Confluence</a></li>
+<li data-quantity="7"><span class="archive-deck-quantity">7</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D">Swamp</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTemple%5D+%5Bof%5D+%5BMalady%5D">Temple of Malady</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUrborg,%5D+%5BTomb%5D+%5Bof%5D+%5BYawgmoth%5D">Urborg, Tomb of Yawgmoth</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (15)</h3>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPalace%5D+%5BSiege%5D">Palace Siege</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBile%5D+%5BBlight%5D">Bile Blight</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDictate%5D+%5Bof%5D+%5BErebos%5D">Dictate of Erebos</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDuress%5D">Duress</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHornet%5D+%5BNest%5D">Hornet Nest</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMinister%5D+%5Bof%5D+%5BPain%5D">Minister of Pain</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReclamation%5D+%5BSage%5D">Reclamation Sage</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSelf-Inflicted%5D+%5BWound%5D">Self-Inflicted Wound</a></li>
+</ul>
+</div>
+</div>
+</div>
+</section>

@@ -120,102 +120,60 @@ Could this finally be Chris's moment?! Check out [the Reddit thread](https://www
 
 While predominantly green, Carlos Romão's deck was the only three-color deck to break the Top 8 at GP Atlanta, and it was powerful enough to carry him to the title of Champion. Using a tremendous amount of energy to fuel big creatures like [Bristling Hydra](https://web.archive.org/web/20161010000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bristling+Hydra) along with the versatile board controller [Deadlock Trap](https://web.archive.org/web/20161010000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Deadlock+Trap), Romão overpowered the competition.
 
-#### Abzan Energy
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (15)
-
-1 [Bristling Hydra](https://web.archive.org/web/20161010000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBristling%5D+%5BHydra%5D) 1 [Aetherborn Marauder](https://web.archive.org/web/20161010000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAetherborn%5D+%5BMarauder%5D) 1 [Arborback Stomper](https://web.archive.org/web/20161010000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArborback%5D+%5BStomper%5D) 1 [Ghirapur Guide](https://web.archive.org/web/20161010000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGhirapur%5D+%5BGuide%5D) 1 [Highspire Artisan](https://web.archive.org/web/20161010000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHighspire%5D+%5BArtisan%5D) 2 [Kujar Seedsculptor](https://web.archive.org/web/20161010000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKujar%5D+%5BSeedsculptor%5D) 1 [Longtusk Cub](https://web.archive.org/web/20161010000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLongtusk%5D+%5BCub%5D) 1 [Peema Outrider](https://web.archive.org/web/20161010000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPeema%5D+%5BOutrider%5D) 3 [Riparian Tiger](https://web.archive.org/web/20161010000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRiparian%5D+%5BTiger%5D) 1 [Sage of Shaila's Claim](https://web.archive.org/web/20161010000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSage%5D+%5Bof%5D+%5BShaila%5D+%5BClaim%5D) 1 [Servant of the Conduit](https://web.archive.org/web/20161010000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BServant%5D+%5Bof%5D+%5Bthe%5D+%5BConduit%5D) 1 [Thriving Rhino](https://web.archive.org/web/20161010000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThriving%5D+%5BRhino%5D) 
-
-##### Sorcery (1)
-
-1 [Hunt the Weak](https://web.archive.org/web/20161010000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHunt%5D+%5Bthe%5D+%5BWeak%5D) 
-
-##### Instant (4)
-
-1 [Skywhaler's Shot](https://web.archive.org/web/20161010000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkywhaler%5D+%5BShot%5D) 1 [Appetite for the Unnatural](https://web.archive.org/web/20161010000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAppetite%5D+%5Bfor%5D+%5Bthe%5D+%5BUnnatural%5D) 1 [Blossoming Defense](https://web.archive.org/web/20161010000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlossoming%5D+%5BDefense%5D) 1 [Ornamental Courage](https://web.archive.org/web/20161010000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOrnamental%5D+%5BCourage%5D) 
-
-##### Artifact (3)
-
-1 [Deadlock Trap](https://web.archive.org/web/20161010000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeadlock%5D+%5BTrap%5D) 2 [Renegade Freighter](https://web.archive.org/web/20161010000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRenegade%5D+%5BFreighter%5D) 
-
-##### Land (17)
-
-11 [Forest](https://web.archive.org/web/20161010000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 3 [Swamp](https://web.archive.org/web/20161010000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 3 [Plains](https://web.archive.org/web/20161010000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 
-
-40 Cards 
-
-##### White (1)
-
-1 [Skywhaler's Shot](https://web.archive.org/web/20161010000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkywhaler%5D+%5BShot%5D) 
-
-##### Black (1)
-
-1 [Aetherborn Marauder](https://web.archive.org/web/20161010000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAetherborn%5D+%5BMarauder%5D) 
-
-##### Green (18)
-
-1 [Bristling Hydra](https://web.archive.org/web/20161010000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBristling%5D+%5BHydra%5D) 1 [Arborback Stomper](https://web.archive.org/web/20161010000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArborback%5D+%5BStomper%5D) 1 [Ghirapur Guide](https://web.archive.org/web/20161010000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGhirapur%5D+%5BGuide%5D) 1 [Highspire Artisan](https://web.archive.org/web/20161010000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHighspire%5D+%5BArtisan%5D) 2 [Kujar Seedsculptor](https://web.archive.org/web/20161010000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKujar%5D+%5BSeedsculptor%5D) 1 [Longtusk Cub](https://web.archive.org/web/20161010000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLongtusk%5D+%5BCub%5D) 1 [Peema Outrider](https://web.archive.org/web/20161010000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPeema%5D+%5BOutrider%5D) 3 [Riparian Tiger](https://web.archive.org/web/20161010000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRiparian%5D+%5BTiger%5D) 1 [Sage of Shaila's Claim](https://web.archive.org/web/20161010000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSage%5D+%5Bof%5D+%5BShaila%5D+%5BClaim%5D) 1 [Servant of the Conduit](https://web.archive.org/web/20161010000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BServant%5D+%5Bof%5D+%5Bthe%5D+%5BConduit%5D) 1 [Thriving Rhino](https://web.archive.org/web/20161010000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThriving%5D+%5BRhino%5D) 1 [Hunt the Weak](https://web.archive.org/web/20161010000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHunt%5D+%5Bthe%5D+%5BWeak%5D) 1 [Appetite for the Unnatural](https://web.archive.org/web/20161010000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAppetite%5D+%5Bfor%5D+%5Bthe%5D+%5BUnnatural%5D) 1 [Blossoming Defense](https://web.archive.org/web/20161010000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlossoming%5D+%5BDefense%5D) 1 [Ornamental Courage](https://web.archive.org/web/20161010000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOrnamental%5D+%5BCourage%5D) 
-
-##### Colorless (20)
-
-1 [Deadlock Trap](https://web.archive.org/web/20161010000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeadlock%5D+%5BTrap%5D) 2 [Renegade Freighter](https://web.archive.org/web/20161010000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRenegade%5D+%5BFreighter%5D) 11 [Forest](https://web.archive.org/web/20161010000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 3 [Swamp](https://web.archive.org/web/20161010000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 3 [Plains](https://web.archive.org/web/20161010000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 
-
-40 Cards 
-
-##### 1 (2)
-
-1 [Blossoming Defense](https://web.archive.org/web/20161010000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlossoming%5D+%5BDefense%5D) 1 [Ornamental Courage](https://web.archive.org/web/20161010000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOrnamental%5D+%5BCourage%5D) 
-
-##### 2 (5)
-
-2 [Kujar Seedsculptor](https://web.archive.org/web/20161010000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKujar%5D+%5BSeedsculptor%5D) 1 [Longtusk Cub](https://web.archive.org/web/20161010000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLongtusk%5D+%5BCub%5D) 1 [Sage of Shaila's Claim](https://web.archive.org/web/20161010000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSage%5D+%5Bof%5D+%5BShaila%5D+%5BClaim%5D) 1 [Servant of the Conduit](https://web.archive.org/web/20161010000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BServant%5D+%5Bof%5D+%5Bthe%5D+%5BConduit%5D) 
-
-##### 3 (8)
-
-1 [Ghirapur Guide](https://web.archive.org/web/20161010000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGhirapur%5D+%5BGuide%5D) 1 [Highspire Artisan](https://web.archive.org/web/20161010000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHighspire%5D+%5BArtisan%5D) 1 [Thriving Rhino](https://web.archive.org/web/20161010000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThriving%5D+%5BRhino%5D) 1 [Skywhaler's Shot](https://web.archive.org/web/20161010000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkywhaler%5D+%5BShot%5D) 1 [Appetite for the Unnatural](https://web.archive.org/web/20161010000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAppetite%5D+%5Bfor%5D+%5Bthe%5D+%5BUnnatural%5D) 1 [Deadlock Trap](https://web.archive.org/web/20161010000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeadlock%5D+%5BTrap%5D) 2 [Renegade Freighter](https://web.archive.org/web/20161010000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRenegade%5D+%5BFreighter%5D) 
-
-##### 4 (4)
-
-1 [Bristling Hydra](https://web.archive.org/web/20161010000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBristling%5D+%5BHydra%5D) 1 [Aetherborn Marauder](https://web.archive.org/web/20161010000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAetherborn%5D+%5BMarauder%5D) 1 [Peema Outrider](https://web.archive.org/web/20161010000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPeema%5D+%5BOutrider%5D) 1 [Hunt the Weak](https://web.archive.org/web/20161010000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHunt%5D+%5Bthe%5D+%5BWeak%5D) 
-
-##### 5 (4)
-
-1 [Arborback Stomper](https://web.archive.org/web/20161010000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArborback%5D+%5BStomper%5D) 3 [Riparian Tiger](https://web.archive.org/web/20161010000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRiparian%5D+%5BTiger%5D) 
-
-23 Cards 
-
-##### Common (31)
-
-1 [Highspire Artisan](https://web.archive.org/web/20161010000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHighspire%5D+%5BArtisan%5D) 2 [Kujar Seedsculptor](https://web.archive.org/web/20161010000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKujar%5D+%5BSeedsculptor%5D) 1 [Peema Outrider](https://web.archive.org/web/20161010000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPeema%5D+%5BOutrider%5D) 3 [Riparian Tiger](https://web.archive.org/web/20161010000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRiparian%5D+%5BTiger%5D) 1 [Sage of Shaila's Claim](https://web.archive.org/web/20161010000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSage%5D+%5Bof%5D+%5BShaila%5D+%5BClaim%5D) 1 [Thriving Rhino](https://web.archive.org/web/20161010000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThriving%5D+%5BRhino%5D) 1 [Hunt the Weak](https://web.archive.org/web/20161010000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHunt%5D+%5Bthe%5D+%5BWeak%5D) 1 [Appetite for the Unnatural](https://web.archive.org/web/20161010000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAppetite%5D+%5Bfor%5D+%5Bthe%5D+%5BUnnatural%5D) 1 [Ornamental Courage](https://web.archive.org/web/20161010000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOrnamental%5D+%5BCourage%5D) 2 [Renegade Freighter](https://web.archive.org/web/20161010000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRenegade%5D+%5BFreighter%5D) 11 [Forest](https://web.archive.org/web/20161010000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 3 [Swamp](https://web.archive.org/web/20161010000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 3 [Plains](https://web.archive.org/web/20161010000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 
-
-##### Uncommon (7)
-
-1 [Aetherborn Marauder](https://web.archive.org/web/20161010000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAetherborn%5D+%5BMarauder%5D) 1 [Arborback Stomper](https://web.archive.org/web/20161010000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArborback%5D+%5BStomper%5D) 1 [Ghirapur Guide](https://web.archive.org/web/20161010000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGhirapur%5D+%5BGuide%5D) 1 [Longtusk Cub](https://web.archive.org/web/20161010000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLongtusk%5D+%5BCub%5D) 1 [Servant of the Conduit](https://web.archive.org/web/20161010000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BServant%5D+%5Bof%5D+%5Bthe%5D+%5BConduit%5D) 1 [Skywhaler's Shot](https://web.archive.org/web/20161010000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkywhaler%5D+%5BShot%5D) 1 [Blossoming Defense](https://web.archive.org/web/20161010000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlossoming%5D+%5BDefense%5D) 
-
-##### Rare (2)
-
-1 [Bristling Hydra](https://web.archive.org/web/20161010000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBristling%5D+%5BHydra%5D) 1 [Deadlock Trap](https://web.archive.org/web/20161010000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeadlock%5D+%5BTrap%5D) 
-
-40 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Bristling+Hydra)
-
-[Deal Another Hand](https://web.archive.org/web/20161010000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Renegade+Freighter)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Aetherborn+Marauder)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Bristling+Hydra)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Sage+of+Shaila%27s+Claim)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Skywhaler%27s+Shot)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Hunt+the+Weak)
-
-a:22:{i:0;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Bristling Hydra";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Aetherborn Marauder";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Arborback Stomper";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Ghirapur Guide";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Highspire Artisan";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Kujar Seedsculptor";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Longtusk Cub";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Peema Outrider";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Riparian Tiger";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:22:"Sage of Shaila's Claim";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:22:"Servant of the Conduit";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Thriving Rhino";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Hunt the Weak";s:22:"field\_card\_image\_front";a:0:{}}}i:13;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Skywhaler's Shot";s:22:"field\_card\_image\_front";a:0:{}}}i:14;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:26:"Appetite for the Unnatural";s:22:"field\_card\_image\_front";a:0:{}}}i:15;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Blossoming Defense";s:22:"field\_card\_image\_front";a:0:{}}}i:16;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Ornamental Courage";s:22:"field\_card\_image\_front";a:0:{}}}i:17;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Deadlock Trap";s:22:"field\_card\_image\_front";a:0:{}}}i:18;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Renegade Freighter";s:22:"field\_card\_image\_front";a:0:{}}}i:19;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"11";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Forest";s:22:"field\_card\_image\_front";a:0:{}}}i:20;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:5:"Swamp";s:22:"field\_card\_image\_front";a:0:{}}}i:21;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Plains";s:22:"field\_card\_image\_front";a:0:{}}}}
+<section class="archive-deck" data-deck id="abzan_energy">
+<h2>Abzan Energy</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (40)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (15)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBristling%5D+%5BHydra%5D">Bristling Hydra</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAetherborn%5D+%5BMarauder%5D">Aetherborn Marauder</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArborback%5D+%5BStomper%5D">Arborback Stomper</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGhirapur%5D+%5BGuide%5D">Ghirapur Guide</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHighspire%5D+%5BArtisan%5D">Highspire Artisan</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKujar%5D+%5BSeedsculptor%5D">Kujar Seedsculptor</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLongtusk%5D+%5BCub%5D">Longtusk Cub</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPeema%5D+%5BOutrider%5D">Peema Outrider</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRiparian%5D+%5BTiger%5D">Riparian Tiger</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSage%5D+%5Bof%5D+%5BShaila%5D+%5BClaim%5D">Sage of Shaila's Claim</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BServant%5D+%5Bof%5D+%5Bthe%5D+%5BConduit%5D">Servant of the Conduit</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThriving%5D+%5BRhino%5D">Thriving Rhino</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (1)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHunt%5D+%5Bthe%5D+%5BWeak%5D">Hunt the Weak</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (4)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkywhaler%5D+%5BShot%5D">Skywhaler's Shot</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAppetite%5D+%5Bfor%5D+%5Bthe%5D+%5BUnnatural%5D">Appetite for the Unnatural</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlossoming%5D+%5BDefense%5D">Blossoming Defense</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOrnamental%5D+%5BCourage%5D">Ornamental Courage</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (3)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeadlock%5D+%5BTrap%5D">Deadlock Trap</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRenegade%5D+%5BFreighter%5D">Renegade Freighter</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (17)</h4>
+<ul>
+<li data-quantity="11"><span class="archive-deck-quantity">11</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D">Forest</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D">Swamp</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D">Plains</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>

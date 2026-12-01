@@ -87,112 +87,62 @@ One of the distinguishing features of the deck we're looking at today—Yūki Ic
 
 Why [Mountain](https://web.archive.org/web/20140930000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mountain)? The answer is in how many things you want to target with [Chained to the Rocks](https://web.archive.org/web/20140930000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chained+to+the+Rocks). With regards to this deck type, even though it might contain [Wooded Foothills](https://web.archive.org/web/20140930000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wooded+Foothills), it's essentially a two-color deck, with white and red cards. With [Sacred Foundry](https://web.archive.org/web/20140930000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sacred+Foundry) exiting, I wouldn't be surprised to see "8 [Mountain](https://web.archive.org/web/20140930000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mountain)" on a lot of decklists.
 
-#### Yuuki Ichikawa's RG Elspeth
-
-##### 
-
-[![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)](https://web.archive.org/web/20140930000000/http://magic.wizards.com/en/decklist/deck-list-81b67a740cbba60ed77898bed69ef8b2.txt?n=Yuuki%20Ichikawa%27s%20RG%20Elspeth)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Planeswalker (7)
-
-2 [Ajani, Mentor of Heroes](https://web.archive.org/web/20140930000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ajani,]+[Mentor]+[of]+[Heroes]) 4 [Elspeth, Sun's Champion](https://web.archive.org/web/20140930000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Elspeth,]+[Sun]+[Champion]) 1 [Xenagos, the Reveler](https://web.archive.org/web/20140930000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Xenagos,]+[the]+[Reveler]) 
-
-##### Creature (21)
-
-4 [Courser of Kruphix](https://web.archive.org/web/20140930000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Courser]+[of]+[Kruphix]) 4 [Polis Crusher](https://web.archive.org/web/20140930000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Polis]+[Crusher]) 1 [Polukranos, World Eater](https://web.archive.org/web/20140930000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Polukranos,]+[World]+[Eater]) 4 [Stormbreath Dragon](https://web.archive.org/web/20140930000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Stormbreath]+[Dragon]) 4 [Sylvan Caryatid](https://web.archive.org/web/20140930000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sylvan]+[Caryatid]) 4 [Voyaging Satyr](https://web.archive.org/web/20140930000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Voyaging]+[Satyr]) 
-
-##### Enchantment (8)
-
-4 [Banishing Light](https://web.archive.org/web/20140930000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Banishing]+[Light]) 4 [Chained to the Rocks](https://web.archive.org/web/20140930000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Chained]+[to]+[the]+[Rocks]) 
-
-##### Land (24)
-
-4 [Forest](https://web.archive.org/web/20140930000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Forest]) 3 [Mana Confluence](https://web.archive.org/web/20140930000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mana]+[Confluence]) 8 [Mountain](https://web.archive.org/web/20140930000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mountain]) 1 [Plains](https://web.archive.org/web/20140930000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Plains]) 4 [Temple of Abandon](https://web.archive.org/web/20140930000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Temple]+[of]+[Abandon]) 4 [Temple of Plenty](https://web.archive.org/web/20140930000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Temple]+[of]+[Plenty]) 
-
-60 Cards 
-
-##### Sideboard (15)
-
-3 [Xenagos, the Reveler](https://web.archive.org/web/20140930000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Xenagos,]+[the]+[Reveler]) 2 [Hammer of Purphoros](https://web.archive.org/web/20140930000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Hammer]+[of]+[Purphoros]) 4 [Hunt the Hunter](https://web.archive.org/web/20140930000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Hunt]+[the]+[Hunter]) 4 [Magma Spray](https://web.archive.org/web/20140930000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Magma]+[Spray]) 2 [Purphoros, God of the Forge](https://web.archive.org/web/20140930000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Purphoros,]+[God]+[of]+[the]+[Forge]) 
-
-##### White (12)
-
-4 [Banishing Light](https://web.archive.org/web/20140930000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Banishing]+[Light]) 4 [Chained to the Rocks](https://web.archive.org/web/20140930000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Chained]+[to]+[the]+[Rocks]) 4 [Elspeth, Sun's Champion](https://web.archive.org/web/20140930000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Elspeth,]+[Sun]+[Champion]) 
-
-##### Red (12)
-
-4 [Stormbreath Dragon](https://web.archive.org/web/20140930000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Stormbreath]+[Dragon]) 2 [Hammer of Purphoros](https://web.archive.org/web/20140930000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Hammer]+[of]+[Purphoros]) 4 [Magma Spray](https://web.archive.org/web/20140930000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Magma]+[Spray]) 2 [Purphoros, God of the Forge](https://web.archive.org/web/20140930000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Purphoros,]+[God]+[of]+[the]+[Forge]) 
-
-##### Green (17)
-
-4 [Courser of Kruphix](https://web.archive.org/web/20140930000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Courser]+[of]+[Kruphix]) 1 [Polukranos, World Eater](https://web.archive.org/web/20140930000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Polukranos,]+[World]+[Eater]) 4 [Sylvan Caryatid](https://web.archive.org/web/20140930000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sylvan]+[Caryatid]) 4 [Voyaging Satyr](https://web.archive.org/web/20140930000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Voyaging]+[Satyr]) 4 [Hunt the Hunter](https://web.archive.org/web/20140930000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Hunt]+[the]+[Hunter]) 
-
-##### Multi colored (10)
-
-4 [Polis Crusher](https://web.archive.org/web/20140930000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Polis]+[Crusher]) 2 [Ajani, Mentor of Heroes](https://web.archive.org/web/20140930000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ajani,]+[Mentor]+[of]+[Heroes]) 4 [Xenagos, the Reveler](https://web.archive.org/web/20140930000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Xenagos,]+[the]+[Reveler]) 
-
-##### Colorless (24)
-
-4 [Forest](https://web.archive.org/web/20140930000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Forest]) 3 [Mana Confluence](https://web.archive.org/web/20140930000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mana]+[Confluence]) 8 [Mountain](https://web.archive.org/web/20140930000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mountain]) 1 [Plains](https://web.archive.org/web/20140930000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Plains]) 4 [Temple of Abandon](https://web.archive.org/web/20140930000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Temple]+[of]+[Abandon]) 4 [Temple of Plenty](https://web.archive.org/web/20140930000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Temple]+[of]+[Plenty]) 
-
-75 Cards 
-
-##### 1 (12)
-
-4 [Chained to the Rocks](https://web.archive.org/web/20140930000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Chained]+[to]+[the]+[Rocks]) 4 [Hunt the Hunter](https://web.archive.org/web/20140930000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Hunt]+[the]+[Hunter]) 4 [Magma Spray](https://web.archive.org/web/20140930000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Magma]+[Spray]) 
-
-##### 2 (8)
-
-4 [Sylvan Caryatid](https://web.archive.org/web/20140930000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sylvan]+[Caryatid]) 4 [Voyaging Satyr](https://web.archive.org/web/20140930000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Voyaging]+[Satyr]) 
-
-##### 3 (10)
-
-4 [Courser of Kruphix](https://web.archive.org/web/20140930000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Courser]+[of]+[Kruphix]) 4 [Banishing Light](https://web.archive.org/web/20140930000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Banishing]+[Light]) 2 [Hammer of Purphoros](https://web.archive.org/web/20140930000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Hammer]+[of]+[Purphoros]) 
-
-##### 4 (11)
-
-4 [Polis Crusher](https://web.archive.org/web/20140930000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Polis]+[Crusher]) 1 [Polukranos, World Eater](https://web.archive.org/web/20140930000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Polukranos,]+[World]+[Eater]) 4 [Xenagos, the Reveler](https://web.archive.org/web/20140930000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Xenagos,]+[the]+[Reveler]) 2 [Purphoros, God of the Forge](https://web.archive.org/web/20140930000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Purphoros,]+[God]+[of]+[the]+[Forge]) 
-
-##### 5 (6)
-
-4 [Stormbreath Dragon](https://web.archive.org/web/20140930000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Stormbreath]+[Dragon]) 2 [Ajani, Mentor of Heroes](https://web.archive.org/web/20140930000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ajani,]+[Mentor]+[of]+[Heroes]) 
-
-##### 6 (4)
-
-4 [Elspeth, Sun's Champion](https://web.archive.org/web/20140930000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Elspeth,]+[Sun]+[Champion]) 
-
-51 Cards 
-
-##### Common (21)
-
-4 [Forest](https://web.archive.org/web/20140930000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Forest]) 8 [Mountain](https://web.archive.org/web/20140930000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mountain]) 1 [Plains](https://web.archive.org/web/20140930000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Plains]) 4 [Voyaging Satyr](https://web.archive.org/web/20140930000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Voyaging]+[Satyr]) 4 [Magma Spray](https://web.archive.org/web/20140930000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Magma]+[Spray]) 
-
-##### Uncommon (8)
-
-4 [Banishing Light](https://web.archive.org/web/20140930000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Banishing]+[Light]) 4 [Hunt the Hunter](https://web.archive.org/web/20140930000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Hunt]+[the]+[Hunter]) 
-
-##### Rare (29)
-
-3 [Mana Confluence](https://web.archive.org/web/20140930000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mana]+[Confluence]) 4 [Temple of Abandon](https://web.archive.org/web/20140930000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Temple]+[of]+[Abandon]) 4 [Temple of Plenty](https://web.archive.org/web/20140930000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Temple]+[of]+[Plenty]) 4 [Courser of Kruphix](https://web.archive.org/web/20140930000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Courser]+[of]+[Kruphix]) 4 [Polis Crusher](https://web.archive.org/web/20140930000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Polis]+[Crusher]) 4 [Sylvan Caryatid](https://web.archive.org/web/20140930000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sylvan]+[Caryatid]) 4 [Chained to the Rocks](https://web.archive.org/web/20140930000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Chained]+[to]+[the]+[Rocks]) 2 [Hammer of Purphoros](https://web.archive.org/web/20140930000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Hammer]+[of]+[Purphoros]) 
-
-##### Mythic (17)
-
-1 [Polukranos, World Eater](https://web.archive.org/web/20140930000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Polukranos,]+[World]+[Eater]) 4 [Stormbreath Dragon](https://web.archive.org/web/20140930000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Stormbreath]+[Dragon]) 2 [Ajani, Mentor of Heroes](https://web.archive.org/web/20140930000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ajani,]+[Mentor]+[of]+[Heroes]) 4 [Elspeth, Sun's Champion](https://web.archive.org/web/20140930000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Elspeth,]+[Sun]+[Champion]) 4 [Xenagos, the Reveler](https://web.archive.org/web/20140930000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Xenagos,]+[the]+[Reveler]) 2 [Purphoros, God of the Forge](https://web.archive.org/web/20140930000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Purphoros,]+[God]+[of]+[the]+[Forge]) 
-
-75 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest) 
-
-[Deal Another Hand](https://web.archive.org/web/20140930000000/http://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Sylvan+Caryatid)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Chained+to+the+Rocks)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Xenagos%2C+the+Reveler)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mana+Confluence)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Banishing+Light)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Courser+of+Kruphix)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mana+Confluence)
+<section class="archive-deck" data-deck id="yuuki_ichikawas_rg_elspeth">
+<h2>Yuuki Ichikawa's RG Elspeth</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Planeswalker (7)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ajani,]+[Mentor]+[of]+[Heroes]">Ajani, Mentor of Heroes</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Elspeth,]+[Sun]+[Champion]">Elspeth, Sun's Champion</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Xenagos,]+[the]+[Reveler]">Xenagos, the Reveler</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Creature (21)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Courser]+[of]+[Kruphix]">Courser of Kruphix</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Polis]+[Crusher]">Polis Crusher</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Polukranos,]+[World]+[Eater]">Polukranos, World Eater</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Stormbreath]+[Dragon]">Stormbreath Dragon</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sylvan]+[Caryatid]">Sylvan Caryatid</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Voyaging]+[Satyr]">Voyaging Satyr</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (8)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Banishing]+[Light]">Banishing Light</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Chained]+[to]+[the]+[Rocks]">Chained to the Rocks</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (24)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Forest]">Forest</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mana]+[Confluence]">Mana Confluence</a></li>
+<li data-quantity="8"><span class="archive-deck-quantity">8</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mountain]">Mountain</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Plains]">Plains</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Temple]+[of]+[Abandon]">Temple of Abandon</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Temple]+[of]+[Plenty]">Temple of Plenty</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (15)</h3>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Xenagos,]+[the]+[Reveler]">Xenagos, the Reveler</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Hammer]+[of]+[Purphoros]">Hammer of Purphoros</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Hunt]+[the]+[Hunter]">Hunt the Hunter</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Magma]+[Spray]">Magma Spray</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Purphoros,]+[God]+[of]+[the]+[Forge]">Purphoros, God of the Forge</a></li>
+</ul>
+</div>
+</div>
+</div>
+</section>

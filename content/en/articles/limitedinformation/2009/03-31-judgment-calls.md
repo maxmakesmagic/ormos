@@ -457,105 +457,59 @@ Wow, do I wish I had gone Esper!
 
 **[Island](https://web.archive.org/web/20090331000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Island)**
 
-#### Final Decklist
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (16)
-
-1 [Beacon Behemoth](https://web.archive.org/web/20090331000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBeacon%5D+%5BBehemoth%5D) 1 [Knight of the Skyward Eye](https://web.archive.org/web/20090331000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKnight%5D+%5Bof%5D+%5Bthe%5D+%5BSkyward%5D+%5BEye%5D) 1 [Steward of Valeron](https://web.archive.org/web/20090331000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSteward%5D+%5Bof%5D+%5BValeron%5D) 1 [Mosstodon](https://web.archive.org/web/20090331000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMosstodon%5D) 1 [Vithian Stinger](https://web.archive.org/web/20090331000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVithian%5D+%5BStinger%5D) 1 [Drumhunter](https://web.archive.org/web/20090331000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDrumhunter%5D) 1 [Rakeclaw Gargantuan](https://web.archive.org/web/20090331000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRakeclaw%5D+%5BGargantuan%5D) 2 [Jungle Weaver](https://web.archive.org/web/20090331000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJungle%5D+%5BWeaver%5D) 1 [Aven Squire](https://web.archive.org/web/20090331000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAven%5D+%5BSquire%5D) 1 [Nacatl Hunt-Pride](https://web.archive.org/web/20090331000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNacatl%5D+%5BHunt-Pride%5D) 2 [Aven Trailblazer](https://web.archive.org/web/20090331000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAven%5D+%5BTrailblazer%5D) 1 [Vagrant Plowbeasts](https://web.archive.org/web/20090331000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVagrant%5D+%5BPlowbeasts%5D) 1 [Canyon Minotaur](https://web.archive.org/web/20090331000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCanyon%5D+%5BMinotaur%5D) 1 [Rhox Bodyguard](https://web.archive.org/web/20090331000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRhox%5D+%5BBodyguard%5D) 
-
-##### Sorcery (1)
-
-1 [Excommunicate](https://web.archive.org/web/20090331000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BExcommunicate%5D) 
-
-##### Instant (5)
-
-1 [Resounding Thunder](https://web.archive.org/web/20090331000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BResounding%5D+%5BThunder%5D) 1 [Branching Bolt](https://web.archive.org/web/20090331000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBranching%5D+%5BBolt%5D) 2 [Soul's Fire](https://web.archive.org/web/20090331000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoul%5D+%5BFire%5D) 1 [Gleam of Resistance](https://web.archive.org/web/20090331000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGleam%5D+%5Bof%5D+%5BResistance%5D) 
-
-##### Land (18)
-
-1 [Jund Panorama](https://web.archive.org/web/20090331000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJund%5D+%5BPanorama%5D) 7 [Plains](https://web.archive.org/web/20090331000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 5 [Forest](https://web.archive.org/web/20090331000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 5 [Mountain](https://web.archive.org/web/20090331000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 
-
-40 Cards 
-
-##### White (7)
-
-1 [Knight of the Skyward Eye](https://web.archive.org/web/20090331000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKnight%5D+%5Bof%5D+%5Bthe%5D+%5BSkyward%5D+%5BEye%5D) 1 [Aven Squire](https://web.archive.org/web/20090331000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAven%5D+%5BSquire%5D) 1 [Nacatl Hunt-Pride](https://web.archive.org/web/20090331000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNacatl%5D+%5BHunt-Pride%5D) 2 [Aven Trailblazer](https://web.archive.org/web/20090331000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAven%5D+%5BTrailblazer%5D) 1 [Excommunicate](https://web.archive.org/web/20090331000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BExcommunicate%5D) 1 [Gleam of Resistance](https://web.archive.org/web/20090331000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGleam%5D+%5Bof%5D+%5BResistance%5D) 
-
-##### Red (5)
-
-1 [Vithian Stinger](https://web.archive.org/web/20090331000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVithian%5D+%5BStinger%5D) 1 [Canyon Minotaur](https://web.archive.org/web/20090331000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCanyon%5D+%5BMinotaur%5D) 1 [Resounding Thunder](https://web.archive.org/web/20090331000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BResounding%5D+%5BThunder%5D) 2 [Soul's Fire](https://web.archive.org/web/20090331000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoul%5D+%5BFire%5D) 
-
-##### Green (5)
-
-1 [Beacon Behemoth](https://web.archive.org/web/20090331000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBeacon%5D+%5BBehemoth%5D) 1 [Mosstodon](https://web.archive.org/web/20090331000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMosstodon%5D) 1 [Drumhunter](https://web.archive.org/web/20090331000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDrumhunter%5D) 2 [Jungle Weaver](https://web.archive.org/web/20090331000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJungle%5D+%5BWeaver%5D) 
-
-##### Multi colored (5)
-
-1 [Steward of Valeron](https://web.archive.org/web/20090331000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSteward%5D+%5Bof%5D+%5BValeron%5D) 1 [Rakeclaw Gargantuan](https://web.archive.org/web/20090331000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRakeclaw%5D+%5BGargantuan%5D) 1 [Vagrant Plowbeasts](https://web.archive.org/web/20090331000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVagrant%5D+%5BPlowbeasts%5D) 1 [Rhox Bodyguard](https://web.archive.org/web/20090331000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRhox%5D+%5BBodyguard%5D) 1 [Branching Bolt](https://web.archive.org/web/20090331000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBranching%5D+%5BBolt%5D) 
-
-##### Colorless (18)
-
-1 [Jund Panorama](https://web.archive.org/web/20090331000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJund%5D+%5BPanorama%5D) 7 [Plains](https://web.archive.org/web/20090331000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 5 [Forest](https://web.archive.org/web/20090331000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 5 [Mountain](https://web.archive.org/web/20090331000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 
-
-40 Cards 
-
-##### 2 (3)
-
-1 [Knight of the Skyward Eye](https://web.archive.org/web/20090331000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKnight%5D+%5Bof%5D+%5Bthe%5D+%5BSkyward%5D+%5BEye%5D) 1 [Steward of Valeron](https://web.archive.org/web/20090331000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSteward%5D+%5Bof%5D+%5BValeron%5D) 1 [Aven Squire](https://web.archive.org/web/20090331000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAven%5D+%5BSquire%5D) 
-
-##### 3 (8)
-
-1 [Vithian Stinger](https://web.archive.org/web/20090331000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVithian%5D+%5BStinger%5D) 2 [Aven Trailblazer](https://web.archive.org/web/20090331000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAven%5D+%5BTrailblazer%5D) 1 [Resounding Thunder](https://web.archive.org/web/20090331000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BResounding%5D+%5BThunder%5D) 1 [Excommunicate](https://web.archive.org/web/20090331000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BExcommunicate%5D) 1 [Branching Bolt](https://web.archive.org/web/20090331000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBranching%5D+%5BBolt%5D) 2 [Soul's Fire](https://web.archive.org/web/20090331000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoul%5D+%5BFire%5D) 
-
-##### 4 (2)
-
-1 [Drumhunter](https://web.archive.org/web/20090331000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDrumhunter%5D) 1 [Canyon Minotaur](https://web.archive.org/web/20090331000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCanyon%5D+%5BMinotaur%5D) 
-
-##### 5 (5)
-
-1 [Beacon Behemoth](https://web.archive.org/web/20090331000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBeacon%5D+%5BBehemoth%5D) 1 [Mosstodon](https://web.archive.org/web/20090331000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMosstodon%5D) 1 [Rakeclaw Gargantuan](https://web.archive.org/web/20090331000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRakeclaw%5D+%5BGargantuan%5D) 1 [Rhox Bodyguard](https://web.archive.org/web/20090331000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRhox%5D+%5BBodyguard%5D) 1 [Gleam of Resistance](https://web.archive.org/web/20090331000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGleam%5D+%5Bof%5D+%5BResistance%5D) 
-
-##### 6 (1)
-
-1 [Nacatl Hunt-Pride](https://web.archive.org/web/20090331000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNacatl%5D+%5BHunt-Pride%5D) 
-
-##### 7 (3)
-
-2 [Jungle Weaver](https://web.archive.org/web/20090331000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJungle%5D+%5BWeaver%5D) 1 [Vagrant Plowbeasts](https://web.archive.org/web/20090331000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVagrant%5D+%5BPlowbeasts%5D) 
-
-22 Cards 
-
-##### Common (37)
-
-1 [Jund Panorama](https://web.archive.org/web/20090331000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJund%5D+%5BPanorama%5D) 7 [Plains](https://web.archive.org/web/20090331000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 5 [Forest](https://web.archive.org/web/20090331000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 5 [Mountain](https://web.archive.org/web/20090331000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 1 [Beacon Behemoth](https://web.archive.org/web/20090331000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBeacon%5D+%5BBehemoth%5D) 1 [Knight of the Skyward Eye](https://web.archive.org/web/20090331000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKnight%5D+%5Bof%5D+%5Bthe%5D+%5BSkyward%5D+%5BEye%5D) 1 [Steward of Valeron](https://web.archive.org/web/20090331000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSteward%5D+%5Bof%5D+%5BValeron%5D) 1 [Mosstodon](https://web.archive.org/web/20090331000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMosstodon%5D) 1 [Vithian Stinger](https://web.archive.org/web/20090331000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVithian%5D+%5BStinger%5D) 1 [Rakeclaw Gargantuan](https://web.archive.org/web/20090331000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRakeclaw%5D+%5BGargantuan%5D) 2 [Jungle Weaver](https://web.archive.org/web/20090331000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJungle%5D+%5BWeaver%5D) 1 [Aven Squire](https://web.archive.org/web/20090331000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAven%5D+%5BSquire%5D) 2 [Aven Trailblazer](https://web.archive.org/web/20090331000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAven%5D+%5BTrailblazer%5D) 1 [Canyon Minotaur](https://web.archive.org/web/20090331000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCanyon%5D+%5BMinotaur%5D) 1 [Rhox Bodyguard](https://web.archive.org/web/20090331000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRhox%5D+%5BBodyguard%5D) 1 [Resounding Thunder](https://web.archive.org/web/20090331000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BResounding%5D+%5BThunder%5D) 1 [Excommunicate](https://web.archive.org/web/20090331000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BExcommunicate%5D) 1 [Branching Bolt](https://web.archive.org/web/20090331000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBranching%5D+%5BBolt%5D) 2 [Soul's Fire](https://web.archive.org/web/20090331000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoul%5D+%5BFire%5D) 1 [Gleam of Resistance](https://web.archive.org/web/20090331000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGleam%5D+%5Bof%5D+%5BResistance%5D) 
-
-##### Uncommon (3)
-
-1 [Drumhunter](https://web.archive.org/web/20090331000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDrumhunter%5D) 1 [Nacatl Hunt-Pride](https://web.archive.org/web/20090331000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNacatl%5D+%5BHunt-Pride%5D) 1 [Vagrant Plowbeasts](https://web.archive.org/web/20090331000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVagrant%5D+%5BPlowbeasts%5D) 
-
-40 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Jund+Panorama)
-
-[Deal Another Hand](https://web.archive.org/web/20090331000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Rakeclaw+Gargantuan)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Plains)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Vagrant+Plowbeasts)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Soul%27s+Fire)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-
-a:23:{i:0;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Jund Panorama";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";}i:1;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Plains";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"7";}i:2;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Forest";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"5";}i:3;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Mountain";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"5";}i:4;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Beacon Behemoth";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:5;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:25:"Knight of the Skyward Eye";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:6;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Steward of Valeron";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:7;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Mosstodon";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:8;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Vithian Stinger";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:9;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Drumhunter";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:10;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Rakeclaw Gargantuan";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:11;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Jungle Weaver";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";}i:12;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Aven Squire";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:13;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Nacatl Hunt-Pride";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:14;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Aven Trailblazer";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";}i:15;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Vagrant Plowbeasts";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:16;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Canyon Minotaur";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:17;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Rhox Bodyguard";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:18;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Resounding Thunder";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";}i:19;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Excommunicate";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";}i:20;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Branching Bolt";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";}i:21;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Soul's Fire";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"2";}i:22;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Gleam of Resistance";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";}} 
+<section class="archive-deck" data-deck id="final_decklist">
+<h2>Final Decklist</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (40)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (16)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBeacon%5D+%5BBehemoth%5D">Beacon Behemoth</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKnight%5D+%5Bof%5D+%5Bthe%5D+%5BSkyward%5D+%5BEye%5D">Knight of the Skyward Eye</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSteward%5D+%5Bof%5D+%5BValeron%5D">Steward of Valeron</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMosstodon%5D">Mosstodon</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVithian%5D+%5BStinger%5D">Vithian Stinger</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDrumhunter%5D">Drumhunter</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRakeclaw%5D+%5BGargantuan%5D">Rakeclaw Gargantuan</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJungle%5D+%5BWeaver%5D">Jungle Weaver</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAven%5D+%5BSquire%5D">Aven Squire</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNacatl%5D+%5BHunt-Pride%5D">Nacatl Hunt-Pride</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAven%5D+%5BTrailblazer%5D">Aven Trailblazer</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVagrant%5D+%5BPlowbeasts%5D">Vagrant Plowbeasts</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCanyon%5D+%5BMinotaur%5D">Canyon Minotaur</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRhox%5D+%5BBodyguard%5D">Rhox Bodyguard</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (1)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BExcommunicate%5D">Excommunicate</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (5)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BResounding%5D+%5BThunder%5D">Resounding Thunder</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBranching%5D+%5BBolt%5D">Branching Bolt</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoul%5D+%5BFire%5D">Soul's Fire</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGleam%5D+%5Bof%5D+%5BResistance%5D">Gleam of Resistance</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (18)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJund%5D+%5BPanorama%5D">Jund Panorama</a></li>
+<li data-quantity="7"><span class="archive-deck-quantity">7</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D">Plains</a></li>
+<li data-quantity="5"><span class="archive-deck-quantity">5</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D">Forest</a></li>
+<li data-quantity="5"><span class="archive-deck-quantity">5</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D">Mountain</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
   
 

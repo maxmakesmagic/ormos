@@ -87,105 +87,64 @@ That combo's not foolproof, of course. At some point, if your opponent ever want
 
 As long as we're recurring enchantments, [Planar Chaos](https://web.archive.org/web/20030710000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Planar+Chaos) and [Uncontrolled Infestation](https://web.archive.org/web/20030710000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Uncontrolled+Infestation) seem like fine goofy additions to the deck. All this malarkey pretty much adds up to an oddball way to replace [Ensnaring Bridge](https://web.archive.org/web/20030710000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ensnaring+Bridge) in a [Hammer of Bogardan](https://web.archive.org/web/20030710000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hammer+of+Bogardan) deck - which is really strange, because [Ensnaring Bridge](https://web.archive.org/web/20030710000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ensnaring+Bridge) reappears in *Eighth Edition*. Hey, if my top priority was to make sense, would I be making *Skull of Orm* decks?
 
-#### Orm Harm
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (4)
-
-4 [Twisted Abomination](https://web.archive.org/web/20030710000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTwisted%5D+%5BAbomination%5D) 
-
-##### Sorcery (4)
-
-4 [Hammer of Bogardan](https://web.archive.org/web/20030710000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHammer%5D+%5Bof%5D+%5BBogardan%5D) 
-
-##### Artifact (4)
-
-4 [Skull of Orm](https://web.archive.org/web/20030710000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkull%5D+%5Bof%5D+%5BOrm%5D) 
-
-##### Enchantment (24)
-
-2 [Clutch of Undeath](https://web.archive.org/web/20030710000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BClutch%5D+%5Bof%5D+%5BUndeath%5D) 2 [Crown of Suspicion](https://web.archive.org/web/20030710000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrown%5D+%5Bof%5D+%5BSuspicion%5D) 2 [Infectious Rage](https://web.archive.org/web/20030710000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInfectious%5D+%5BRage%5D) 4 [Lethal Vapors](https://web.archive.org/web/20030710000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLethal%5D+%5BVapors%5D) 4 [Lingering Death](https://web.archive.org/web/20030710000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLingering%5D+%5BDeath%5D) 4 [Patriarch's Desire](https://web.archive.org/web/20030710000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPatriarch%5D+%5BDesire%5D) 1 [Planar Chaos](https://web.archive.org/web/20030710000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlanar%5D+%5BChaos%5D) 1 [Sulfuric Vortex](https://web.archive.org/web/20030710000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSulfuric%5D+%5BVortex%5D) 1 [Traveling Plague](https://web.archive.org/web/20030710000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTraveling%5D+%5BPlague%5D) 3 [Uncontrolled Infestation](https://web.archive.org/web/20030710000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUncontrolled%5D+%5BInfestation%5D) 
-
-##### Land (20)
-
-13 [Swamp](https://web.archive.org/web/20030710000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 2 [Mountain](https://web.archive.org/web/20030710000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 1 [Temple of the False God](https://web.archive.org/web/20030710000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTemple%5D+%5Bof%5D+%5Bthe%5D+%5BFalse%5D+%5BGod%5D) 4 [Urborg Volcano](https://web.archive.org/web/20030710000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUrborg%5D+%5BVolcano%5D) 
-
-##### Other (4)
-
-4 Tainted Mountain 
-
-60 Cards 
-
-##### Black (21)
-
-4 [Twisted Abomination](https://web.archive.org/web/20030710000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTwisted%5D+%5BAbomination%5D) 2 [Clutch of Undeath](https://web.archive.org/web/20030710000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BClutch%5D+%5Bof%5D+%5BUndeath%5D) 2 [Crown of Suspicion](https://web.archive.org/web/20030710000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrown%5D+%5Bof%5D+%5BSuspicion%5D) 4 [Lethal Vapors](https://web.archive.org/web/20030710000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLethal%5D+%5BVapors%5D) 4 [Lingering Death](https://web.archive.org/web/20030710000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLingering%5D+%5BDeath%5D) 4 [Patriarch's Desire](https://web.archive.org/web/20030710000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPatriarch%5D+%5BDesire%5D) 1 [Traveling Plague](https://web.archive.org/web/20030710000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTraveling%5D+%5BPlague%5D) 
-
-##### Red (11)
-
-4 [Hammer of Bogardan](https://web.archive.org/web/20030710000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHammer%5D+%5Bof%5D+%5BBogardan%5D) 2 [Infectious Rage](https://web.archive.org/web/20030710000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInfectious%5D+%5BRage%5D) 1 [Planar Chaos](https://web.archive.org/web/20030710000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlanar%5D+%5BChaos%5D) 1 [Sulfuric Vortex](https://web.archive.org/web/20030710000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSulfuric%5D+%5BVortex%5D) 3 [Uncontrolled Infestation](https://web.archive.org/web/20030710000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUncontrolled%5D+%5BInfestation%5D) 
-
-##### Colorless (28)
-
-13 [Swamp](https://web.archive.org/web/20030710000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 2 [Mountain](https://web.archive.org/web/20030710000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 4 Tainted Mountain 1 [Temple of the False God](https://web.archive.org/web/20030710000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTemple%5D+%5Bof%5D+%5Bthe%5D+%5BFalse%5D+%5BGod%5D) 4 [Urborg Volcano](https://web.archive.org/web/20030710000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUrborg%5D+%5BVolcano%5D) 4 [Skull of Orm](https://web.archive.org/web/20030710000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkull%5D+%5Bof%5D+%5BOrm%5D) 
-
-60 Cards 
-
-##### 2 (11)
-
-2 [Crown of Suspicion](https://web.archive.org/web/20030710000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrown%5D+%5Bof%5D+%5BSuspicion%5D) 2 [Infectious Rage](https://web.archive.org/web/20030710000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInfectious%5D+%5BRage%5D) 4 [Lingering Death](https://web.archive.org/web/20030710000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLingering%5D+%5BDeath%5D) 3 [Uncontrolled Infestation](https://web.archive.org/web/20030710000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUncontrolled%5D+%5BInfestation%5D) 
-
-##### 3 (10)
-
-4 [Hammer of Bogardan](https://web.archive.org/web/20030710000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHammer%5D+%5Bof%5D+%5BBogardan%5D) 1 [Planar Chaos](https://web.archive.org/web/20030710000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlanar%5D+%5BChaos%5D) 4 [Skull of Orm](https://web.archive.org/web/20030710000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkull%5D+%5Bof%5D+%5BOrm%5D) 1 [Sulfuric Vortex](https://web.archive.org/web/20030710000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSulfuric%5D+%5BVortex%5D) 
-
-##### 4 (8)
-
-4 [Lethal Vapors](https://web.archive.org/web/20030710000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLethal%5D+%5BVapors%5D) 4 [Patriarch's Desire](https://web.archive.org/web/20030710000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPatriarch%5D+%5BDesire%5D) 
-
-##### 5 (3)
-
-2 [Clutch of Undeath](https://web.archive.org/web/20030710000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BClutch%5D+%5Bof%5D+%5BUndeath%5D) 1 [Traveling Plague](https://web.archive.org/web/20030710000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTraveling%5D+%5BPlague%5D) 
-
-##### 6 (4)
-
-4 [Twisted Abomination](https://web.archive.org/web/20030710000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTwisted%5D+%5BAbomination%5D) 
-
-36 Cards 
-
-##### Common (38)
-
-13 [Swamp](https://web.archive.org/web/20030710000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 2 [Mountain](https://web.archive.org/web/20030710000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 4 Tainted Mountain 4 [Twisted Abomination](https://web.archive.org/web/20030710000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTwisted%5D+%5BAbomination%5D) 2 [Clutch of Undeath](https://web.archive.org/web/20030710000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BClutch%5D+%5Bof%5D+%5BUndeath%5D) 2 [Crown of Suspicion](https://web.archive.org/web/20030710000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrown%5D+%5Bof%5D+%5BSuspicion%5D) 4 [Lingering Death](https://web.archive.org/web/20030710000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLingering%5D+%5BDeath%5D) 4 [Patriarch's Desire](https://web.archive.org/web/20030710000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPatriarch%5D+%5BDesire%5D) 3 [Uncontrolled Infestation](https://web.archive.org/web/20030710000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUncontrolled%5D+%5BInfestation%5D) 
-
-##### Uncommon (8)
-
-1 [Temple of the False God](https://web.archive.org/web/20030710000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTemple%5D+%5Bof%5D+%5Bthe%5D+%5BFalse%5D+%5BGod%5D) 4 [Urborg Volcano](https://web.archive.org/web/20030710000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUrborg%5D+%5BVolcano%5D) 2 [Infectious Rage](https://web.archive.org/web/20030710000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInfectious%5D+%5BRage%5D) 1 [Planar Chaos](https://web.archive.org/web/20030710000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlanar%5D+%5BChaos%5D) 
-
-##### Rare (14)
-
-4 [Hammer of Bogardan](https://web.archive.org/web/20030710000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHammer%5D+%5Bof%5D+%5BBogardan%5D) 4 [Lethal Vapors](https://web.archive.org/web/20030710000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLethal%5D+%5BVapors%5D) 4 [Skull of Orm](https://web.archive.org/web/20030710000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkull%5D+%5Bof%5D+%5BOrm%5D) 1 [Sulfuric Vortex](https://web.archive.org/web/20030710000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSulfuric%5D+%5BVortex%5D) 1 [Traveling Plague](https://web.archive.org/web/20030710000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTraveling%5D+%5BPlague%5D) 
-
-60 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-
-[Deal Another Hand](https://web.archive.org/web/20030710000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Planar+Chaos)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Crown+of+Suspicion)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Patriarch%27s+Desire)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Lethal+Vapors)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Lingering+Death)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Twisted+Abomination)
-
-a:18:{i:0;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"13";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:5:"Swamp";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Mountain";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:5:"Other";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";N;s:22:"field\_card\_image\_front";N;}}i:3;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:23:"Temple of the False God";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Urborg Volcano";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Twisted Abomination";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Clutch of Undeath";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Crown of Suspicion";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Hammer of Bogardan";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Infectious Rage";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Lethal Vapors";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Lingering Death";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Patriarch's Desire";s:22:"field\_card\_image\_front";a:0:{}}}i:13;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Planar Chaos";s:22:"field\_card\_image\_front";a:0:{}}}i:14;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Skull of Orm";s:22:"field\_card\_image\_front";a:0:{}}}i:15;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Sulfuric Vortex";s:22:"field\_card\_image\_front";a:0:{}}}i:16;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Traveling Plague";s:22:"field\_card\_image\_front";a:0:{}}}i:17;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:24:"Uncontrolled Infestation";s:22:"field\_card\_image\_front";a:0:{}}}} 
+<section class="archive-deck" data-deck id="orm_harm">
+<h2>Orm Harm</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTwisted%5D+%5BAbomination%5D">Twisted Abomination</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHammer%5D+%5Bof%5D+%5BBogardan%5D">Hammer of Bogardan</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkull%5D+%5Bof%5D+%5BOrm%5D">Skull of Orm</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (24)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BClutch%5D+%5Bof%5D+%5BUndeath%5D">Clutch of Undeath</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrown%5D+%5Bof%5D+%5BSuspicion%5D">Crown of Suspicion</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInfectious%5D+%5BRage%5D">Infectious Rage</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLethal%5D+%5BVapors%5D">Lethal Vapors</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLingering%5D+%5BDeath%5D">Lingering Death</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPatriarch%5D+%5BDesire%5D">Patriarch's Desire</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlanar%5D+%5BChaos%5D">Planar Chaos</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSulfuric%5D+%5BVortex%5D">Sulfuric Vortex</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTraveling%5D+%5BPlague%5D">Traveling Plague</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUncontrolled%5D+%5BInfestation%5D">Uncontrolled Infestation</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (20)</h4>
+<ul>
+<li data-quantity="13"><span class="archive-deck-quantity">13</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D">Swamp</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D">Mountain</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTemple%5D+%5Bof%5D+%5Bthe%5D+%5BFalse%5D+%5BGod%5D">Temple of the False God</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUrborg%5D+%5BVolcano%5D">Urborg Volcano</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Other (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Tainted+Mountain">Tainted Mountain</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 ### Head Games
 
@@ -195,105 +154,60 @@ Green and white both like playing around with enchantments. Green has Enchantres
 
 The optimal strategy you want to use when playing this next deck (or whatever better version you come up with) is to have fun. It's built around a slow, expensive, slo-o-ow card, so it's not intended to be a world-beater. In fact, the scattershot card quantities are intentional because I'm laz-er, because it seems to fit the deck better. The more randomness built into the deck, the more each game will have a unique feel to it because you'll be drawing different cards. It's a terrible design strategy if you want to win, but it's a good way to build a deck if all you want to do is goof around with your freaky Skull.
 
-#### Ormistice
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (12)
-
-1 [Cantivore](https://web.archive.org/web/20030710000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCantivore%5D) 4 [Elvish Aberration](https://web.archive.org/web/20030710000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElvish%5D+%5BAberration%5D) 2 [Serpentine Basilisk](https://web.archive.org/web/20030710000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSerpentine%5D+%5BBasilisk%5D) 1 [Stone-Tongue Basilisk](https://web.archive.org/web/20030710000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStone-Tongue%5D+%5BBasilisk%5D) 2 [Thaumatog](https://web.archive.org/web/20030710000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThaumatog%5D) 1 [Verduran Enchantress](https://web.archive.org/web/20030710000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVerduran%5D+%5BEnchantress%5D) 1 [Yavimaya Enchantress](https://web.archive.org/web/20030710000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BYavimaya%5D+%5BEnchantress%5D) 
-
-##### Artifact (4)
-
-4 [Skull of Orm](https://web.archive.org/web/20030710000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkull%5D+%5Bof%5D+%5BOrm%5D) 
-
-##### Enchantment (21)
-
-1 [Elephant Guide](https://web.archive.org/web/20030710000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElephant%5D+%5BGuide%5D) 4 [Enchantress's Presence](https://web.archive.org/web/20030710000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEnchantress%5D+%5BPresence%5D) 4 [Fertile Ground](https://web.archive.org/web/20030710000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFertile%5D+%5BGround%5D) 1 [Floating Shield](https://web.archive.org/web/20030710000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFloating%5D+%5BShield%5D) 2 [Force Bubble](https://web.archive.org/web/20030710000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForce%5D+%5BBubble%5D) 2 [Guilty Conscience](https://web.archive.org/web/20030710000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGuilty%5D+%5BConscience%5D) 2 [Lure](https://web.archive.org/web/20030710000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLure%5D) 1 [Solitary Confinement](https://web.archive.org/web/20030710000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSolitary%5D+%5BConfinement%5D) 1 [Spirit Link](https://web.archive.org/web/20030710000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpirit%5D+%5BLink%5D) 2 [Still Life](https://web.archive.org/web/20030710000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStill%5D+%5BLife%5D) 1 [Testament of Faith](https://web.archive.org/web/20030710000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTestament%5D+%5Bof%5D+%5BFaith%5D) 
-
-##### Land (24)
-
-7 [Plains](https://web.archive.org/web/20030710000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 8 [Forest](https://web.archive.org/web/20030710000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 4 [Elfhame Palace](https://web.archive.org/web/20030710000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElfhame%5D+%5BPalace%5D) 4 [Krosan Verge](https://web.archive.org/web/20030710000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKrosan%5D+%5BVerge%5D) 1 [Temple of the False God](https://web.archive.org/web/20030710000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTemple%5D+%5Bof%5D+%5Bthe%5D+%5BFalse%5D+%5BGod%5D) 
-
-61 Cards 
-
-##### White (9)
-
-1 [Cantivore](https://web.archive.org/web/20030710000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCantivore%5D) 1 [Floating Shield](https://web.archive.org/web/20030710000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFloating%5D+%5BShield%5D) 2 [Force Bubble](https://web.archive.org/web/20030710000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForce%5D+%5BBubble%5D) 2 [Guilty Conscience](https://web.archive.org/web/20030710000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGuilty%5D+%5BConscience%5D) 1 [Solitary Confinement](https://web.archive.org/web/20030710000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSolitary%5D+%5BConfinement%5D) 1 [Spirit Link](https://web.archive.org/web/20030710000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpirit%5D+%5BLink%5D) 1 [Testament of Faith](https://web.archive.org/web/20030710000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTestament%5D+%5Bof%5D+%5BFaith%5D) 
-
-##### Green (22)
-
-4 [Elvish Aberration](https://web.archive.org/web/20030710000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElvish%5D+%5BAberration%5D) 2 [Serpentine Basilisk](https://web.archive.org/web/20030710000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSerpentine%5D+%5BBasilisk%5D) 1 [Stone-Tongue Basilisk](https://web.archive.org/web/20030710000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStone-Tongue%5D+%5BBasilisk%5D) 1 [Verduran Enchantress](https://web.archive.org/web/20030710000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVerduran%5D+%5BEnchantress%5D) 1 [Yavimaya Enchantress](https://web.archive.org/web/20030710000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BYavimaya%5D+%5BEnchantress%5D) 1 [Elephant Guide](https://web.archive.org/web/20030710000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElephant%5D+%5BGuide%5D) 4 [Enchantress's Presence](https://web.archive.org/web/20030710000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEnchantress%5D+%5BPresence%5D) 4 [Fertile Ground](https://web.archive.org/web/20030710000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFertile%5D+%5BGround%5D) 2 [Lure](https://web.archive.org/web/20030710000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLure%5D) 2 [Still Life](https://web.archive.org/web/20030710000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStill%5D+%5BLife%5D) 
-
-##### Multi colored (2)
-
-2 [Thaumatog](https://web.archive.org/web/20030710000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThaumatog%5D) 
-
-##### Colorless (28)
-
-7 [Plains](https://web.archive.org/web/20030710000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 8 [Forest](https://web.archive.org/web/20030710000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 4 [Elfhame Palace](https://web.archive.org/web/20030710000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElfhame%5D+%5BPalace%5D) 4 [Krosan Verge](https://web.archive.org/web/20030710000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKrosan%5D+%5BVerge%5D) 1 [Temple of the False God](https://web.archive.org/web/20030710000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTemple%5D+%5Bof%5D+%5Bthe%5D+%5BFalse%5D+%5BGod%5D) 4 [Skull of Orm](https://web.archive.org/web/20030710000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkull%5D+%5Bof%5D+%5BOrm%5D) 
-
-61 Cards 
-
-##### 1 (4)
-
-2 [Guilty Conscience](https://web.archive.org/web/20030710000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGuilty%5D+%5BConscience%5D) 1 [Spirit Link](https://web.archive.org/web/20030710000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpirit%5D+%5BLink%5D) 1 [Testament of Faith](https://web.archive.org/web/20030710000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTestament%5D+%5Bof%5D+%5BFaith%5D) 
-
-##### 2 (4)
-
-4 [Fertile Ground](https://web.archive.org/web/20030710000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFertile%5D+%5BGround%5D) 
-
-##### 3 (20)
-
-1 [Cantivore](https://web.archive.org/web/20030710000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCantivore%5D) 2 [Thaumatog](https://web.archive.org/web/20030710000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThaumatog%5D) 1 [Verduran Enchantress](https://web.archive.org/web/20030710000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVerduran%5D+%5BEnchantress%5D) 1 [Yavimaya Enchantress](https://web.archive.org/web/20030710000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BYavimaya%5D+%5BEnchantress%5D) 1 [Elephant Guide](https://web.archive.org/web/20030710000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElephant%5D+%5BGuide%5D) 4 [Enchantress's Presence](https://web.archive.org/web/20030710000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEnchantress%5D+%5BPresence%5D) 1 [Floating Shield](https://web.archive.org/web/20030710000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFloating%5D+%5BShield%5D) 2 [Lure](https://web.archive.org/web/20030710000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLure%5D) 4 [Skull of Orm](https://web.archive.org/web/20030710000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkull%5D+%5Bof%5D+%5BOrm%5D) 1 [Solitary Confinement](https://web.archive.org/web/20030710000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSolitary%5D+%5BConfinement%5D) 2 [Still Life](https://web.archive.org/web/20030710000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStill%5D+%5BLife%5D) 
-
-##### 4 (4)
-
-2 [Serpentine Basilisk](https://web.archive.org/web/20030710000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSerpentine%5D+%5BBasilisk%5D) 2 [Force Bubble](https://web.archive.org/web/20030710000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForce%5D+%5BBubble%5D) 
-
-##### 6 (4)
-
-4 [Elvish Aberration](https://web.archive.org/web/20030710000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElvish%5D+%5BAberration%5D) 
-
-##### 7 (1)
-
-1 [Stone-Tongue Basilisk](https://web.archive.org/web/20030710000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStone-Tongue%5D+%5BBasilisk%5D) 
-
-37 Cards 
-
-##### Common (28)
-
-7 [Plains](https://web.archive.org/web/20030710000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 8 [Forest](https://web.archive.org/web/20030710000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 4 [Elvish Aberration](https://web.archive.org/web/20030710000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElvish%5D+%5BAberration%5D) 1 [Yavimaya Enchantress](https://web.archive.org/web/20030710000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BYavimaya%5D+%5BEnchantress%5D) 1 [Elephant Guide](https://web.archive.org/web/20030710000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElephant%5D+%5BGuide%5D) 4 [Fertile Ground](https://web.archive.org/web/20030710000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFertile%5D+%5BGround%5D) 1 [Floating Shield](https://web.archive.org/web/20030710000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFloating%5D+%5BShield%5D) 2 [Guilty Conscience](https://web.archive.org/web/20030710000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGuilty%5D+%5BConscience%5D) 
-
-##### Uncommon (19)
-
-4 [Elfhame Palace](https://web.archive.org/web/20030710000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElfhame%5D+%5BPalace%5D) 4 [Krosan Verge](https://web.archive.org/web/20030710000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKrosan%5D+%5BVerge%5D) 1 [Temple of the False God](https://web.archive.org/web/20030710000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTemple%5D+%5Bof%5D+%5Bthe%5D+%5BFalse%5D+%5BGod%5D) 2 [Serpentine Basilisk](https://web.archive.org/web/20030710000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSerpentine%5D+%5BBasilisk%5D) 2 [Thaumatog](https://web.archive.org/web/20030710000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThaumatog%5D) 2 [Lure](https://web.archive.org/web/20030710000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLure%5D) 1 [Spirit Link](https://web.archive.org/web/20030710000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpirit%5D+%5BLink%5D) 2 [Still Life](https://web.archive.org/web/20030710000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStill%5D+%5BLife%5D) 1 [Testament of Faith](https://web.archive.org/web/20030710000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTestament%5D+%5Bof%5D+%5BFaith%5D) 
-
-##### Rare (14)
-
-1 [Cantivore](https://web.archive.org/web/20030710000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCantivore%5D) 1 [Stone-Tongue Basilisk](https://web.archive.org/web/20030710000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStone-Tongue%5D+%5BBasilisk%5D) 1 [Verduran Enchantress](https://web.archive.org/web/20030710000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVerduran%5D+%5BEnchantress%5D) 4 [Enchantress's Presence](https://web.archive.org/web/20030710000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEnchantress%5D+%5BPresence%5D) 2 [Force Bubble](https://web.archive.org/web/20030710000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForce%5D+%5BBubble%5D) 4 [Skull of Orm](https://web.archive.org/web/20030710000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkull%5D+%5Bof%5D+%5BOrm%5D) 1 [Solitary Confinement](https://web.archive.org/web/20030710000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSolitary%5D+%5BConfinement%5D) 
-
-61 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Plains)
-
-[Deal Another Hand](https://web.archive.org/web/20030710000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Solitary+Confinement)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Enchantress%27s+Presence)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Lure)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Verduran+Enchantress)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Skull+of+Orm)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Cantivore)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Elfhame+Palace)
-
-a:24:{i:0;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"7";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Plains";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"8";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Forest";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Elfhame Palace";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Krosan Verge";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:23:"Temple of the False God";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Cantivore";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Elvish Aberration";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Serpentine Basilisk";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:21:"Stone-Tongue Basilisk";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Thaumatog";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Verduran Enchantress";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Yavimaya Enchantress";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Elephant Guide";s:22:"field\_card\_image\_front";a:0:{}}}i:13;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:22:"Enchantress's Presence";s:22:"field\_card\_image\_front";a:0:{}}}i:14;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Fertile Ground";s:22:"field\_card\_image\_front";a:0:{}}}i:15;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Floating Shield";s:22:"field\_card\_image\_front";a:0:{}}}i:16;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Force Bubble";s:22:"field\_card\_image\_front";a:0:{}}}i:17;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Guilty Conscience";s:22:"field\_card\_image\_front";a:0:{}}}i:18;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:4:"Lure";s:22:"field\_card\_image\_front";a:0:{}}}i:19;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Skull of Orm";s:22:"field\_card\_image\_front";a:0:{}}}i:20;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Solitary Confinement";s:22:"field\_card\_image\_front";a:0:{}}}i:21;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Spirit Link";s:22:"field\_card\_image\_front";a:0:{}}}i:22;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Still Life";s:22:"field\_card\_image\_front";a:0:{}}}i:23;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Testament of Faith";s:22:"field\_card\_image\_front";a:0:{}}}} 
+<section class="archive-deck" data-deck id="ormistice">
+<h2>Ormistice</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (61)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (12)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCantivore%5D">Cantivore</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElvish%5D+%5BAberration%5D">Elvish Aberration</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSerpentine%5D+%5BBasilisk%5D">Serpentine Basilisk</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStone-Tongue%5D+%5BBasilisk%5D">Stone-Tongue Basilisk</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThaumatog%5D">Thaumatog</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVerduran%5D+%5BEnchantress%5D">Verduran Enchantress</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BYavimaya%5D+%5BEnchantress%5D">Yavimaya Enchantress</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkull%5D+%5Bof%5D+%5BOrm%5D">Skull of Orm</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (21)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElephant%5D+%5BGuide%5D">Elephant Guide</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEnchantress%5D+%5BPresence%5D">Enchantress's Presence</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFertile%5D+%5BGround%5D">Fertile Ground</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFloating%5D+%5BShield%5D">Floating Shield</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForce%5D+%5BBubble%5D">Force Bubble</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGuilty%5D+%5BConscience%5D">Guilty Conscience</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLure%5D">Lure</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSolitary%5D+%5BConfinement%5D">Solitary Confinement</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpirit%5D+%5BLink%5D">Spirit Link</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStill%5D+%5BLife%5D">Still Life</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTestament%5D+%5Bof%5D+%5BFaith%5D">Testament of Faith</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (24)</h4>
+<ul>
+<li data-quantity="7"><span class="archive-deck-quantity">7</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D">Plains</a></li>
+<li data-quantity="8"><span class="archive-deck-quantity">8</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D">Forest</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElfhame%5D+%5BPalace%5D">Elfhame Palace</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKrosan%5D+%5BVerge%5D">Krosan Verge</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTemple%5D+%5Bof%5D+%5Bthe%5D+%5BFalse%5D+%5BGod%5D">Temple of the False God</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 ### Permanent Permission
 

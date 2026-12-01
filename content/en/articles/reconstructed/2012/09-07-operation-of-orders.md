@@ -89,107 +89,54 @@ Well, searching up Jarad, Golgari Lich Lord and putting him right into your grav
 
 But I'm getting ahead of myself. Let's look at the deck we're tweaking today. We're going to be working with Luke Paulsen's Golgari deck!
 
-#### Luke Paulsen's Plants and Zombies
-
-##### 
-
-[![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)](https://web.archive.org/web/20120907000000/http://magic.wizards.com/en/decklist/deck-list-bfcc1710d6f3f41ac923479424218372.txt?n=Luke%20Paulsen%27s%20Plants%20and%20Zombies)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Planeswalker (3)
-
-3 [Liliana of the Veil](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Liliana]+[of]+[the]+[Veil]) 
-
-##### Creature (21)
-
-3 [Boneyard Wurm](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Boneyard]+[Wurm]) 3 [Ghoultree](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ghoultree]) 4 [Gravecrawler](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Gravecrawler]) 4 [Splinterfright](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Splinterfright]) 4 [Dreg Mangler](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dreg]+[Mangler]) 3 [Jarad, Golgari Lich Lord](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Jarad,]+[Golgari]+[Lich]+[Lord]) 
-
-##### Sorcery (4)
-
-4 [Mulch](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mulch]) 
-
-##### Enchantment (2)
-
-2 [Rancor](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Rancor]) 
-
-##### Land (23)
-
-8 [Forest](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Forest]) 4 [Overgrown Tomb](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Overgrown]+[Tomb]) 7 [Swamp](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Swamp]) 4 [Woodland Cemetery](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Woodland]+[Cemetery]) 
-
-53 Cards 
-
-##### Black (7)
-
-4 [Gravecrawler](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Gravecrawler]) 3 [Liliana of the Veil](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Liliana]+[of]+[the]+[Veil]) 
-
-##### Green (16)
-
-3 [Boneyard Wurm](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Boneyard]+[Wurm]) 3 [Ghoultree](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ghoultree]) 4 [Splinterfright](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Splinterfright]) 4 [Mulch](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mulch]) 2 [Rancor](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Rancor]) 
-
-##### Multi colored (7)
-
-4 [Dreg Mangler](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dreg]+[Mangler]) 3 [Jarad, Golgari Lich Lord](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Jarad,]+[Golgari]+[Lich]+[Lord]) 
-
-##### Colorless (23)
-
-8 [Forest](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Forest]) 4 [Overgrown Tomb](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Overgrown]+[Tomb]) 7 [Swamp](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Swamp]) 4 [Woodland Cemetery](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Woodland]+[Cemetery]) 
-
-53 Cards 
-
-##### 1 (6)
-
-4 [Gravecrawler](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Gravecrawler]) 2 [Rancor](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Rancor]) 
-
-##### 2 (7)
-
-3 [Boneyard Wurm](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Boneyard]+[Wurm]) 4 [Mulch](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mulch]) 
-
-##### 3 (11)
-
-4 [Splinterfright](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Splinterfright]) 4 [Dreg Mangler](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dreg]+[Mangler]) 3 [Liliana of the Veil](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Liliana]+[of]+[the]+[Veil]) 
-
-##### 4 (3)
-
-3 [Jarad, Golgari Lich Lord](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Jarad,]+[Golgari]+[Lich]+[Lord]) 
-
-##### 8 (3)
-
-3 [Ghoultree](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ghoultree]) 
-
-30 Cards 
-
-##### Common (21)
-
-8 [Forest](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Forest]) 7 [Swamp](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Swamp]) 4 [Mulch](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mulch]) 2 [Rancor](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Rancor]) 
-
-##### Uncommon (7)
-
-3 [Boneyard Wurm](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Boneyard]+[Wurm]) 4 [Dreg Mangler](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dreg]+[Mangler]) 
-
-##### Rare (19)
-
-4 [Overgrown Tomb](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Overgrown]+[Tomb]) 4 [Woodland Cemetery](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Woodland]+[Cemetery]) 3 [Ghoultree](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ghoultree]) 4 [Gravecrawler](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Gravecrawler]) 4 [Splinterfright](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Splinterfright]) 
-
-##### Mythic (6)
-
-3 [Jarad, Golgari Lich Lord](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Jarad,]+[Golgari]+[Lich]+[Lord]) 3 [Liliana of the Veil](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Liliana]+[of]+[the]+[Veil]) 
-
-53 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest) 
-
-[Deal Another Hand](https://web.archive.org/web/20120907000000/http://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mulch)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Jarad%2C+Golgari+Lich+Lord)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Boneyard+Wurm)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Splinterfright)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Overgrown+Tomb)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Gravecrawler)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Gravecrawler)
+<section class="archive-deck" data-deck id="luke_paulsens_plants_and_zombies">
+<h2>Luke Paulsen's Plants and Zombies</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (53)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Planeswalker (3)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Liliana]+[of]+[the]+[Veil]">Liliana of the Veil</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Creature (21)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Boneyard]+[Wurm]">Boneyard Wurm</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ghoultree]">Ghoultree</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Gravecrawler]">Gravecrawler</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Splinterfright]">Splinterfright</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dreg]+[Mangler]">Dreg Mangler</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Jarad,]+[Golgari]+[Lich]+[Lord]">Jarad, Golgari Lich Lord</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mulch]">Mulch</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (2)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Rancor]">Rancor</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (23)</h4>
+<ul>
+<li data-quantity="8"><span class="archive-deck-quantity">8</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Forest]">Forest</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Overgrown]+[Tomb]">Overgrown Tomb</a></li>
+<li data-quantity="7"><span class="archive-deck-quantity">7</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Swamp]">Swamp</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Woodland]+[Cemetery]">Woodland Cemetery</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
   
 
@@ -287,103 +234,48 @@ This card is fairly slow, generally, but it's definitely worth having one to sea
 
 That brings the decklist I would recommend to:
 
-#### Gavin Verhey's Milling Orders
-
-##### 
-
-[![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)](https://web.archive.org/web/20120907000000/http://magic.wizards.com/en/decklist/deck-list-26c2f46b04ec51219df02562bd67a977.txt?n=Gavin%20Verhey%27s%20Milling%20Orders)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (27)
-
-4 [Arbor Elf](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Arbor]+[Elf]) 4 [Dreg Mangler](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dreg]+[Mangler]) 2 [Jarad, Golgari Lich Lord](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Jarad,]+[Golgari]+[Lich]+[Lord]) 2 [Korozda Guildmage](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Korozda]+[Guildmage]) 4 [Boneyard Wurm](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Boneyard]+[Wurm]) 2 [Ghoultree](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ghoultree]) 2 [Gravecrawler](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Gravecrawler]) 4 [Splinterfright](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Splinterfright]) 1 [Disciple of Bolas](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Disciple]+[of]+[Bolas]) 1 [Kessig Cagebreakers](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Kessig]+[Cagebreakers]) 1 [Tree of Redemption](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Tree]+[of]+[Redemption]) 
-
-##### Sorcery (4)
-
-4 [Mulch](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mulch]) 
-
-##### Land (22)
-
-9 [Forest](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Forest]) 4 [Overgrown Tomb](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Overgrown]+[Tomb]) 4 [Swamp](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Swamp]) 4 [Woodland Cemetery](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Woodland]+[Cemetery]) 1 [Grim Backwoods](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Grim]+[Backwoods]) 
-
-53 Cards 
-
-##### Black (3)
-
-2 [Gravecrawler](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Gravecrawler]) 1 [Disciple of Bolas](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Disciple]+[of]+[Bolas]) 
-
-##### Green (20)
-
-4 [Arbor Elf](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Arbor]+[Elf]) 4 [Boneyard Wurm](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Boneyard]+[Wurm]) 2 [Ghoultree](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ghoultree]) 4 [Splinterfright](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Splinterfright]) 1 [Kessig Cagebreakers](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Kessig]+[Cagebreakers]) 1 [Tree of Redemption](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Tree]+[of]+[Redemption]) 4 [Mulch](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mulch]) 
-
-##### Multi colored (8)
-
-4 [Dreg Mangler](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dreg]+[Mangler]) 2 [Jarad, Golgari Lich Lord](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Jarad,]+[Golgari]+[Lich]+[Lord]) 2 [Korozda Guildmage](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Korozda]+[Guildmage]) 
-
-##### Colorless (22)
-
-9 [Forest](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Forest]) 4 [Overgrown Tomb](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Overgrown]+[Tomb]) 4 [Swamp](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Swamp]) 4 [Woodland Cemetery](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Woodland]+[Cemetery]) 1 [Grim Backwoods](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Grim]+[Backwoods]) 
-
-53 Cards 
-
-##### 1 (6)
-
-4 [Arbor Elf](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Arbor]+[Elf]) 2 [Gravecrawler](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Gravecrawler]) 
-
-##### 2 (10)
-
-2 [Korozda Guildmage](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Korozda]+[Guildmage]) 4 [Boneyard Wurm](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Boneyard]+[Wurm]) 4 [Mulch](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mulch]) 
-
-##### 3 (8)
-
-4 [Dreg Mangler](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dreg]+[Mangler]) 4 [Splinterfright](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Splinterfright]) 
-
-##### 4 (4)
-
-2 [Jarad, Golgari Lich Lord](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Jarad,]+[Golgari]+[Lich]+[Lord]) 1 [Disciple of Bolas](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Disciple]+[of]+[Bolas]) 1 [Tree of Redemption](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Tree]+[of]+[Redemption]) 
-
-##### 5 (1)
-
-1 [Kessig Cagebreakers](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Kessig]+[Cagebreakers]) 
-
-##### 8 (2)
-
-2 [Ghoultree](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ghoultree]) 
-
-31 Cards 
-
-##### Common (21)
-
-9 [Forest](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Forest]) 4 [Swamp](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Swamp]) 4 [Arbor Elf](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Arbor]+[Elf]) 4 [Mulch](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mulch]) 
-
-##### Uncommon (10)
-
-4 [Dreg Mangler](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dreg]+[Mangler]) 2 [Korozda Guildmage](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Korozda]+[Guildmage]) 4 [Boneyard Wurm](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Boneyard]+[Wurm]) 
-
-##### Rare (19)
-
-4 [Overgrown Tomb](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Overgrown]+[Tomb]) 4 [Woodland Cemetery](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Woodland]+[Cemetery]) 1 [Grim Backwoods](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Grim]+[Backwoods]) 2 [Ghoultree](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ghoultree]) 2 [Gravecrawler](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Gravecrawler]) 4 [Splinterfright](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Splinterfright]) 1 [Disciple of Bolas](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Disciple]+[of]+[Bolas]) 1 [Kessig Cagebreakers](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Kessig]+[Cagebreakers]) 
-
-##### Mythic (3)
-
-2 [Jarad, Golgari Lich Lord](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Jarad,]+[Golgari]+[Lich]+[Lord]) 1 [Tree of Redemption](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Tree]+[of]+[Redemption]) 
-
-53 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest) 
-
-[Deal Another Hand](https://web.archive.org/web/20120907000000/http://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Woodland+Cemetery)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Disciple+of+Bolas)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Dreg+Mangler)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Splinterfright)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Boneyard+Wurm)
+<section class="archive-deck" data-deck id="gavin_verheys_milling_orders">
+<h2>Gavin Verhey's Milling Orders</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (53)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (27)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Arbor]+[Elf]">Arbor Elf</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dreg]+[Mangler]">Dreg Mangler</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Jarad,]+[Golgari]+[Lich]+[Lord]">Jarad, Golgari Lich Lord</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Korozda]+[Guildmage]">Korozda Guildmage</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Boneyard]+[Wurm]">Boneyard Wurm</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ghoultree]">Ghoultree</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Gravecrawler]">Gravecrawler</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Splinterfright]">Splinterfright</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Disciple]+[of]+[Bolas]">Disciple of Bolas</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Kessig]+[Cagebreakers]">Kessig Cagebreakers</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Tree]+[of]+[Redemption]">Tree of Redemption</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mulch]">Mulch</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (22)</h4>
+<ul>
+<li data-quantity="9"><span class="archive-deck-quantity">9</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Forest]">Forest</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Overgrown]+[Tomb]">Overgrown Tomb</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Swamp]">Swamp</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Woodland]+[Cemetery]">Woodland Cemetery</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Grim]+[Backwoods]">Grim Backwoods</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
   
 
@@ -401,639 +293,347 @@ Honorable Mentions
 
 There were plenty of decks that didn't fit with Jarad's Orders or barely missed the cut otherwise. Take a look at them for some inspiration going into new Standard!
 
-#### Jeremy Bordt's Jund Run
-
-##### 
-
-[![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)](https://web.archive.org/web/20120907000000/http://magic.wizards.com/en/decklist/deck-list-d89800e01b56c0038bd12ca2aa4bf682.txt?n=Jeremy%20Bordt%27s%20Jund%20Run)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (18)
-
-4 [Dreg Mangler](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dreg]+[Mangler]) 2 [Jarad, Golgari Lich Lord](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Jarad,]+[Golgari]+[Lich]+[Lord]) 4 [Strangleroot Geist](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Strangleroot]+[Geist]) 3 [Predator Ooze](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Predator]+[Ooze]) 3 [Falkenrath Aristocrat](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Falkenrath]+[Aristocrat]) 2 [Thundermaw Hellkite](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Thundermaw]+[Hellkite]) 
-
-##### Sorcery (2)
-
-2 [Bonfire of the Damned](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Bonfire]+[of]+[the]+[Damned]) 
-
-##### Instant (2)
-
-2 [Brimstone Volley](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Brimstone]+[Volley]) 
-
-##### Enchantment (8)
-
-4 [Rancor](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Rancor]) 4 [Abundant Growth](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Abundant]+[Growth]) 
-
-##### Land (24)
-
-4 [Overgrown Tomb](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Overgrown]+[Tomb]) 4 [Woodland Cemetery](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Woodland]+[Cemetery]) 4 [Rootbound Crag](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Rootbound]+[Crag]) 4 [Blood Crypt](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Blood]+[Crypt]) 2 [Dragonskull Summit](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dragonskull]+[Summit]) 2 [Kessig Wolf Run](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Kessig]+[Wolf]+[Run]) 2 [Forest](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Forest]) 1 [Mountain](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mountain]) 1 [Swamp](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Swamp]) 
-
-54 Cards 
-
-##### Sideboard (13)
-
-2 [Curse of Death's Hold](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Curse]+[of]+[Death]+[Hold]) 2 [Sever the Bloodline](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sever]+[the]+[Bloodline]) 2 [Tormod's Crypt](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Tormod]+[Crypt]) 2 [Tribute to Hunger](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Tribute]+[to]+[Hunger]) 2 [Crushing Vines](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Crushing]+[Vines]) 2 [Knight of Infamy](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Knight]+[of]+[Infamy]) 1 [Cower in Fear](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Cower]+[in]+[Fear]) 
-
-##### Black (9)
-
-2 [Curse of Death's Hold](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Curse]+[of]+[Death]+[Hold]) 2 [Sever the Bloodline](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sever]+[the]+[Bloodline]) 2 [Tribute to Hunger](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Tribute]+[to]+[Hunger]) 2 [Knight of Infamy](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Knight]+[of]+[Infamy]) 1 [Cower in Fear](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Cower]+[in]+[Fear]) 
-
-##### Red (6)
-
-2 [Thundermaw Hellkite](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Thundermaw]+[Hellkite]) 2 [Bonfire of the Damned](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Bonfire]+[of]+[the]+[Damned]) 2 [Brimstone Volley](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Brimstone]+[Volley]) 
-
-##### Green (17)
-
-4 [Strangleroot Geist](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Strangleroot]+[Geist]) 3 [Predator Ooze](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Predator]+[Ooze]) 4 [Rancor](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Rancor]) 4 [Abundant Growth](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Abundant]+[Growth]) 2 [Crushing Vines](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Crushing]+[Vines]) 
-
-##### Multi colored (9)
-
-4 [Dreg Mangler](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dreg]+[Mangler]) 2 [Jarad, Golgari Lich Lord](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Jarad,]+[Golgari]+[Lich]+[Lord]) 3 [Falkenrath Aristocrat](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Falkenrath]+[Aristocrat]) 
-
-##### Colorless (26)
-
-4 [Overgrown Tomb](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Overgrown]+[Tomb]) 4 [Woodland Cemetery](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Woodland]+[Cemetery]) 4 [Rootbound Crag](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Rootbound]+[Crag]) 4 [Blood Crypt](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Blood]+[Crypt]) 2 [Dragonskull Summit](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dragonskull]+[Summit]) 2 [Kessig Wolf Run](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Kessig]+[Wolf]+[Run]) 2 [Forest](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Forest]) 1 [Mountain](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mountain]) 1 [Swamp](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Swamp]) 2 [Tormod's Crypt](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Tormod]+[Crypt]) 
-
-67 Cards 
-
-##### 1 (10)
-
-4 [Rancor](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Rancor]) 4 [Abundant Growth](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Abundant]+[Growth]) 2 [Bonfire of the Damned](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Bonfire]+[of]+[the]+[Damned]) 
-
-##### 2 (6)
-
-4 [Strangleroot Geist](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Strangleroot]+[Geist]) 2 [Knight of Infamy](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Knight]+[of]+[Infamy]) 
-
-##### 3 (14)
-
-4 [Dreg Mangler](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dreg]+[Mangler]) 3 [Predator Ooze](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Predator]+[Ooze]) 2 [Brimstone Volley](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Brimstone]+[Volley]) 2 [Tribute to Hunger](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Tribute]+[to]+[Hunger]) 2 [Crushing Vines](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Crushing]+[Vines]) 1 [Cower in Fear](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Cower]+[in]+[Fear]) 
-
-##### 4 (7)
-
-2 [Jarad, Golgari Lich Lord](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Jarad,]+[Golgari]+[Lich]+[Lord]) 3 [Falkenrath Aristocrat](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Falkenrath]+[Aristocrat]) 2 [Sever the Bloodline](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sever]+[the]+[Bloodline]) 
-
-##### 5 (4)
-
-2 [Thundermaw Hellkite](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Thundermaw]+[Hellkite]) 2 [Curse of Death's Hold](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Curse]+[of]+[Death]+[Hold]) 
-
-41 Cards 
-
-##### Common (16)
-
-2 [Forest](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Forest]) 1 [Mountain](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mountain]) 1 [Swamp](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Swamp]) 4 [Rancor](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Rancor]) 4 [Abundant Growth](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Abundant]+[Growth]) 2 [Brimstone Volley](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Brimstone]+[Volley]) 2 [Crushing Vines](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Crushing]+[Vines]) 
-
-##### Uncommon (15)
-
-4 [Dreg Mangler](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dreg]+[Mangler]) 4 [Strangleroot Geist](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Strangleroot]+[Geist]) 2 [Tormod's Crypt](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Tormod]+[Crypt]) 2 [Tribute to Hunger](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Tribute]+[to]+[Hunger]) 2 [Knight of Infamy](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Knight]+[of]+[Infamy]) 1 [Cower in Fear](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Cower]+[in]+[Fear]) 
-
-##### Rare (27)
-
-4 [Overgrown Tomb](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Overgrown]+[Tomb]) 4 [Woodland Cemetery](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Woodland]+[Cemetery]) 4 [Rootbound Crag](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Rootbound]+[Crag]) 4 [Blood Crypt](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Blood]+[Crypt]) 2 [Dragonskull Summit](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dragonskull]+[Summit]) 2 [Kessig Wolf Run](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Kessig]+[Wolf]+[Run]) 3 [Predator Ooze](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Predator]+[Ooze]) 2 [Curse of Death's Hold](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Curse]+[of]+[Death]+[Hold]) 2 [Sever the Bloodline](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sever]+[the]+[Bloodline]) 
-
-##### Mythic (9)
-
-2 [Jarad, Golgari Lich Lord](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Jarad,]+[Golgari]+[Lich]+[Lord]) 3 [Falkenrath Aristocrat](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Falkenrath]+[Aristocrat]) 2 [Thundermaw Hellkite](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Thundermaw]+[Hellkite]) 2 [Bonfire of the Damned](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Bonfire]+[of]+[the]+[Damned]) 
-
-67 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Overgrown+Tomb) 
-
-[Deal Another Hand](https://web.archive.org/web/20120907000000/http://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Overgrown+Tomb)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Falkenrath+Aristocrat)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Overgrown+Tomb)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Dreg+Mangler)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Dreg+Mangler)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Thundermaw+Hellkite)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Blood+Crypt)
-
-  
-
-#### Patrick Downey's Golgari Zombies
-
-##### 
-
-[![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)](https://web.archive.org/web/20120907000000/http://magic.wizards.com/en/decklist/deck-list-19c0a3efe2404efdb070e4817a651737.txt?n=Patrick%20Downey%27s%20Golgari%20Zombies)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (24)
-
-4 [Blood Artist](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Blood]+[Artist]) 4 [Diregraf Ghoul](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Diregraf]+[Ghoul]) 4 [Geralf's Messenger](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Geralf]+[Messenger]) 4 [Gravecrawler](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Gravecrawler]) 4 [Dreg Mangler](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dreg]+[Mangler]) 2 [Jarad, Golgari Lich Lord](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Jarad,]+[Golgari]+[Lich]+[Lord]) 2 [Korozda Guildmage](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Korozda]+[Guildmage]) 
-
-##### Sorcery (2)
-
-2 [Killing Wave](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Killing]+[Wave]) 
-
-##### Instant (8)
-
-3 [Altar's Reap](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Altar]+[Reap]) 3 [Tragic Slip](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Tragic]+[Slip]) 2 [Victim of Night](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Victim]+[of]+[Night]) 
-
-##### Enchantment (4)
-
-4 [Rancor](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Rancor]) 
-
-##### Land (22)
-
-14 [Swamp](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Swamp]) 5 [Forest](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Forest]) 3 [Woodland Cemetery](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Woodland]+[Cemetery]) 
-
-60 Cards 
-
-##### Black (26)
-
-4 [Blood Artist](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Blood]+[Artist]) 4 [Diregraf Ghoul](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Diregraf]+[Ghoul]) 4 [Geralf's Messenger](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Geralf]+[Messenger]) 4 [Gravecrawler](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Gravecrawler]) 3 [Altar's Reap](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Altar]+[Reap]) 3 [Tragic Slip](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Tragic]+[Slip]) 2 [Victim of Night](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Victim]+[of]+[Night]) 2 [Killing Wave](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Killing]+[Wave]) 
-
-##### Green (4)
-
-4 [Rancor](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Rancor]) 
-
-##### Multi colored (8)
-
-4 [Dreg Mangler](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dreg]+[Mangler]) 2 [Jarad, Golgari Lich Lord](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Jarad,]+[Golgari]+[Lich]+[Lord]) 2 [Korozda Guildmage](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Korozda]+[Guildmage]) 
-
-##### Colorless (22)
-
-14 [Swamp](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Swamp]) 5 [Forest](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Forest]) 3 [Woodland Cemetery](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Woodland]+[Cemetery]) 
-
-60 Cards 
-
-##### 1 (17)
-
-4 [Diregraf Ghoul](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Diregraf]+[Ghoul]) 4 [Gravecrawler](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Gravecrawler]) 3 [Tragic Slip](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Tragic]+[Slip]) 2 [Killing Wave](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Killing]+[Wave]) 4 [Rancor](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Rancor]) 
-
-##### 2 (11)
-
-4 [Blood Artist](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Blood]+[Artist]) 2 [Korozda Guildmage](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Korozda]+[Guildmage]) 3 [Altar's Reap](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Altar]+[Reap]) 2 [Victim of Night](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Victim]+[of]+[Night]) 
-
-##### 3 (8)
-
-4 [Geralf's Messenger](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Geralf]+[Messenger]) 4 [Dreg Mangler](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dreg]+[Mangler]) 
-
-##### 4 (2)
-
-2 [Jarad, Golgari Lich Lord](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Jarad,]+[Golgari]+[Lich]+[Lord]) 
-
-38 Cards 
-
-##### Common (31)
-
-14 [Swamp](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Swamp]) 5 [Forest](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Forest]) 3 [Altar's Reap](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Altar]+[Reap]) 3 [Tragic Slip](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Tragic]+[Slip]) 2 [Victim of Night](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Victim]+[of]+[Night]) 4 [Rancor](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Rancor]) 
-
-##### Uncommon (14)
-
-4 [Blood Artist](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Blood]+[Artist]) 4 [Diregraf Ghoul](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Diregraf]+[Ghoul]) 4 [Dreg Mangler](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dreg]+[Mangler]) 2 [Korozda Guildmage](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Korozda]+[Guildmage]) 
-
-##### Rare (13)
-
-3 [Woodland Cemetery](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Woodland]+[Cemetery]) 4 [Geralf's Messenger](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Geralf]+[Messenger]) 4 [Gravecrawler](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Gravecrawler]) 2 [Killing Wave](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Killing]+[Wave]) 
-
-##### Mythic (2)
-
-2 [Jarad, Golgari Lich Lord](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Jarad,]+[Golgari]+[Lich]+[Lord]) 
-
-60 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp) 
-
-[Deal Another Hand](https://web.archive.org/web/20120907000000/http://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Jarad%2C+Golgari+Lich+Lord)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Rancor)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Gravecrawler)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Diregraf+Ghoul)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Woodland+Cemetery)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-
-  
-
-#### Alan's Jarad Reanimator
-
-##### 
-
-[![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)](https://web.archive.org/web/20120907000000/http://magic.wizards.com/en/decklist/deck-list-55e8a4da30222b62a9ca34b9d8439b73.txt?n=Alan%27s%20Jarad%20Reanimator)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (30)
-
-2 [Jarad, Golgari Lich Lord](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Jarad,]+[Golgari]+[Lich]+[Lord]) 2 [Korozda Guildmage](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Korozda]+[Guildmage]) 3 [Dreg Mangler](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dreg]+[Mangler]) 4 [Avacyn's Pilgrim](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Avacyn]+[Pilgrim]) 3 [Ulvenwald Tracker](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ulvenwald]+[Tracker]) 1 [Yeva, Nature's Herald](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Yeva,]+[Nature]+[Herald]) 2 [Wolfir Silverheart](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Wolfir]+[Silverheart]) 4 [Ghoultree](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ghoultree]) 4 [Splinterfright](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Splinterfright]) 4 [Armored Skaab](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Armored]+[Skaab]) 1 [Kessig Cagebreakers](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Kessig]+[Cagebreakers]) 
-
-##### Sorcery (9)
-
-2 [Tracker's Instincts](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Tracker]+[Instincts]) 3 [Mulch](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mulch]) 3 [Unburial Rites](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Unburial]+[Rites]) 1 [Artful Dodge](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Artful]+[Dodge]) 
-
-##### Instant (1)
-
-1 [Gnaw to the Bone](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Gnaw]+[to]+[the]+[Bone]) 
-
-##### Land (20)
-
-4 [Hinterland Harbor](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Hinterland]+[Harbor]) 4 [Woodland Cemetery](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Woodland]+[Cemetery]) 4 [Shimmering Grotto](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Shimmering]+[Grotto]) 8 [Forest](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Forest]) 
-
-60 Cards 
-
-##### Blue (5)
-
-4 [Armored Skaab](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Armored]+[Skaab]) 1 [Artful Dodge](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Artful]+[Dodge]) 
-
-##### Black (3)
-
-3 [Unburial Rites](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Unburial]+[Rites]) 
-
-##### Green (25)
-
-4 [Avacyn's Pilgrim](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Avacyn]+[Pilgrim]) 3 [Ulvenwald Tracker](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ulvenwald]+[Tracker]) 1 [Yeva, Nature's Herald](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Yeva,]+[Nature]+[Herald]) 2 [Wolfir Silverheart](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Wolfir]+[Silverheart]) 4 [Ghoultree](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ghoultree]) 4 [Splinterfright](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Splinterfright]) 1 [Kessig Cagebreakers](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Kessig]+[Cagebreakers]) 2 [Tracker's Instincts](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Tracker]+[Instincts]) 3 [Mulch](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mulch]) 1 [Gnaw to the Bone](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Gnaw]+[to]+[the]+[Bone]) 
-
-##### Multi colored (7)
-
-2 [Jarad, Golgari Lich Lord](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Jarad,]+[Golgari]+[Lich]+[Lord]) 2 [Korozda Guildmage](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Korozda]+[Guildmage]) 3 [Dreg Mangler](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dreg]+[Mangler]) 
-
-##### Colorless (20)
-
-4 [Hinterland Harbor](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Hinterland]+[Harbor]) 4 [Woodland Cemetery](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Woodland]+[Cemetery]) 4 [Shimmering Grotto](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Shimmering]+[Grotto]) 8 [Forest](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Forest]) 
-
-60 Cards 
-
-##### 1 (8)
-
-4 [Avacyn's Pilgrim](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Avacyn]+[Pilgrim]) 3 [Ulvenwald Tracker](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ulvenwald]+[Tracker]) 1 [Artful Dodge](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Artful]+[Dodge]) 
-
-##### 2 (7)
-
-2 [Korozda Guildmage](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Korozda]+[Guildmage]) 2 [Tracker's Instincts](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Tracker]+[Instincts]) 3 [Mulch](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mulch]) 
-
-##### 3 (12)
-
-3 [Dreg Mangler](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dreg]+[Mangler]) 4 [Splinterfright](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Splinterfright]) 4 [Armored Skaab](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Armored]+[Skaab]) 1 [Gnaw to the Bone](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Gnaw]+[to]+[the]+[Bone]) 
-
-##### 4 (3)
-
-2 [Jarad, Golgari Lich Lord](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Jarad,]+[Golgari]+[Lich]+[Lord]) 1 [Yeva, Nature's Herald](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Yeva,]+[Nature]+[Herald]) 
-
-##### 5 (6)
-
-2 [Wolfir Silverheart](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Wolfir]+[Silverheart]) 1 [Kessig Cagebreakers](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Kessig]+[Cagebreakers]) 3 [Unburial Rites](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Unburial]+[Rites]) 
-
-##### 8 (4)
-
-4 [Ghoultree](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ghoultree]) 
-
-40 Cards 
-
-##### Common (25)
-
-4 [Shimmering Grotto](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Shimmering]+[Grotto]) 8 [Forest](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Forest]) 4 [Avacyn's Pilgrim](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Avacyn]+[Pilgrim]) 4 [Armored Skaab](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Armored]+[Skaab]) 3 [Mulch](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mulch]) 1 [Artful Dodge](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Artful]+[Dodge]) 1 [Gnaw to the Bone](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Gnaw]+[to]+[the]+[Bone]) 
-
-##### Uncommon (10)
-
-2 [Korozda Guildmage](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Korozda]+[Guildmage]) 3 [Dreg Mangler](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dreg]+[Mangler]) 2 [Tracker's Instincts](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Tracker]+[Instincts]) 3 [Unburial Rites](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Unburial]+[Rites]) 
-
-##### Rare (23)
-
-4 [Hinterland Harbor](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Hinterland]+[Harbor]) 4 [Woodland Cemetery](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Woodland]+[Cemetery]) 3 [Ulvenwald Tracker](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ulvenwald]+[Tracker]) 1 [Yeva, Nature's Herald](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Yeva,]+[Nature]+[Herald]) 2 [Wolfir Silverheart](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Wolfir]+[Silverheart]) 4 [Ghoultree](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ghoultree]) 4 [Splinterfright](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Splinterfright]) 1 [Kessig Cagebreakers](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Kessig]+[Cagebreakers]) 
-
-##### Mythic (2)
-
-2 [Jarad, Golgari Lich Lord](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Jarad,]+[Golgari]+[Lich]+[Lord]) 
-
-60 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Hinterland+Harbor) 
-
-[Deal Another Hand](https://web.archive.org/web/20120907000000/http://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Shimmering+Grotto)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Dreg+Mangler)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Yeva%2C+Nature%27s+Herald)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Armored+Skaab)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Unburial+Rites)
-
-  
-
-#### Diego Echalar's Growing Golgari
-
-##### 
-
-[![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)](https://web.archive.org/web/20120907000000/http://magic.wizards.com/en/decklist/deck-list-03c2036e34a7906adaa03926c5f27e2b.txt?n=Diego%20Echalar%27s%20Growing%20Golgari)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (22)
-
-1 [Korozda Guildmage](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Korozda]+[Guildmage]) 4 [Dreg Mangler](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dreg]+[Mangler]) 2 [Jarad, Golgari Lich Lord](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Jarad,]+[Golgari]+[Lich]+[Lord]) 4 [Arbor Elf](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Arbor]+[Elf]) 2 [Borderland Ranger](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Borderland]+[Ranger]) 1 [Champion of Lambholt](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Champion]+[of]+[Lambholt]) 3 [Predator Ooze](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Predator]+[Ooze]) 2 [Lumberknot](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Lumberknot]) 3 [Primordial Hydra](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Primordial]+[Hydra]) 
-
-##### Instant (4)
-
-4 [Tragic Slip](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Tragic]+[Slip]) 
-
-##### Enchantment (8)
-
-4 [Abundant Growth](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Abundant]+[Growth]) 4 [Rancor](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Rancor]) 
-
-##### Land (23)
-
-4 [Overgrown Tomb](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Overgrown]+[Tomb]) 4 [Woodland Cemetery](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Woodland]+[Cemetery]) 10 [Forest](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Forest]) 5 [Swamp](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Swamp]) 
-
-57 Cards 
-
-##### Black (4)
-
-4 [Tragic Slip](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Tragic]+[Slip]) 
-
-##### Green (23)
-
-4 [Arbor Elf](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Arbor]+[Elf]) 2 [Borderland Ranger](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Borderland]+[Ranger]) 1 [Champion of Lambholt](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Champion]+[of]+[Lambholt]) 3 [Predator Ooze](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Predator]+[Ooze]) 2 [Lumberknot](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Lumberknot]) 3 [Primordial Hydra](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Primordial]+[Hydra]) 4 [Abundant Growth](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Abundant]+[Growth]) 4 [Rancor](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Rancor]) 
-
-##### Multi colored (7)
-
-1 [Korozda Guildmage](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Korozda]+[Guildmage]) 4 [Dreg Mangler](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dreg]+[Mangler]) 2 [Jarad, Golgari Lich Lord](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Jarad,]+[Golgari]+[Lich]+[Lord]) 
-
-##### Colorless (23)
-
-4 [Overgrown Tomb](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Overgrown]+[Tomb]) 4 [Woodland Cemetery](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Woodland]+[Cemetery]) 10 [Forest](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Forest]) 5 [Swamp](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Swamp]) 
-
-57 Cards 
-
-##### 1 (16)
-
-4 [Arbor Elf](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Arbor]+[Elf]) 4 [Abundant Growth](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Abundant]+[Growth]) 4 [Rancor](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Rancor]) 4 [Tragic Slip](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Tragic]+[Slip]) 
-
-##### 2 (4)
-
-1 [Korozda Guildmage](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Korozda]+[Guildmage]) 3 [Primordial Hydra](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Primordial]+[Hydra]) 
-
-##### 3 (10)
-
-4 [Dreg Mangler](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dreg]+[Mangler]) 2 [Borderland Ranger](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Borderland]+[Ranger]) 1 [Champion of Lambholt](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Champion]+[of]+[Lambholt]) 3 [Predator Ooze](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Predator]+[Ooze]) 
-
-##### 4 (4)
-
-2 [Jarad, Golgari Lich Lord](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Jarad,]+[Golgari]+[Lich]+[Lord]) 2 [Lumberknot](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Lumberknot]) 
-
-34 Cards 
-
-##### Common (33)
-
-10 [Forest](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Forest]) 5 [Swamp](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Swamp]) 4 [Arbor Elf](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Arbor]+[Elf]) 2 [Borderland Ranger](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Borderland]+[Ranger]) 4 [Abundant Growth](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Abundant]+[Growth]) 4 [Rancor](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Rancor]) 4 [Tragic Slip](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Tragic]+[Slip]) 
-
-##### Uncommon (7)
-
-1 [Korozda Guildmage](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Korozda]+[Guildmage]) 4 [Dreg Mangler](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dreg]+[Mangler]) 2 [Lumberknot](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Lumberknot]) 
-
-##### Rare (12)
-
-4 [Overgrown Tomb](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Overgrown]+[Tomb]) 4 [Woodland Cemetery](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Woodland]+[Cemetery]) 1 [Champion of Lambholt](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Champion]+[of]+[Lambholt]) 3 [Predator Ooze](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Predator]+[Ooze]) 
-
-##### Mythic (5)
-
-2 [Jarad, Golgari Lich Lord](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Jarad,]+[Golgari]+[Lich]+[Lord]) 3 [Primordial Hydra](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Primordial]+[Hydra]) 
-
-57 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Overgrown+Tomb) 
-
-[Deal Another Hand](https://web.archive.org/web/20120907000000/http://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Abundant+Growth)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Arbor+Elf)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Predator+Ooze)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Abundant+Growth)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Abundant+Growth)
-
-  
-
-#### Mice's Corpsejack Golgari
-
-##### 
-
-[![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)](https://web.archive.org/web/20120907000000/http://magic.wizards.com/en/decklist/deck-list-2bb1f39510e19c7c9d8a12e39b5419f5.txt?n=Mice%27s%20Corpsejack%20Golgari)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (19)
-
-4 [Arbor Elf](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Arbor]+[Elf]) 4 [Predator Ooze](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Predator]+[Ooze]) 4 [Jarad, Golgari Lich Lord](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Jarad,]+[Golgari]+[Lich]+[Lord]) 2 [Primordial Hydra](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Primordial]+[Hydra]) 2 [Dreg Mangler](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dreg]+[Mangler]) 3 [Strangleroot Geist](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Strangleroot]+[Geist]) 
-
-##### Sorcery (9)
-
-1 [Revenge of the Hunted](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Revenge]+[of]+[the]+[Hunted]) 2 [Blessings of Nature](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Blessings]+[of]+[Nature]) 2 [Increasing Savagery](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Increasing]+[Savagery]) 4 [Prey Upon](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Prey]+[Upon]) 
-
-##### Artifact (2)
-
-2 [Ring of Kalonia](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ring]+[of]+[Kalonia]) 
-
-##### Enchantment (4)
-
-4 [Rancor](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Rancor]) 
-
-##### Land (24)
-
-9 [Forest](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Forest]) 4 [Overgrown Tomb](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Overgrown]+[Tomb]) 7 [Swamp](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Swamp]) 4 [Woodland Cemetery](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Woodland]+[Cemetery]) 
-
-58 Cards 
-
-##### Sideboard (13)
-
-2 [Ring of Kalonia](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ring]+[of]+[Kalonia]) 4 [Murder](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Murder]) 2 [Tragic Slip](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Tragic]+[Slip]) 3 [Plummet](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Plummet]) 2 [Sheltering Word](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sheltering]+[Word]) 
-
-##### Black (6)
-
-4 [Murder](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Murder]) 2 [Tragic Slip](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Tragic]+[Slip]) 
-
-##### Green (31)
-
-4 [Arbor Elf](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Arbor]+[Elf]) 4 [Predator Ooze](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Predator]+[Ooze]) 2 [Primordial Hydra](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Primordial]+[Hydra]) 3 [Strangleroot Geist](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Strangleroot]+[Geist]) 1 [Revenge of the Hunted](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Revenge]+[of]+[the]+[Hunted]) 2 [Blessings of Nature](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Blessings]+[of]+[Nature]) 2 [Increasing Savagery](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Increasing]+[Savagery]) 4 [Prey Upon](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Prey]+[Upon]) 4 [Rancor](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Rancor]) 3 [Plummet](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Plummet]) 2 [Sheltering Word](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sheltering]+[Word]) 
-
-##### Multi colored (6)
-
-4 [Jarad, Golgari Lich Lord](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Jarad,]+[Golgari]+[Lich]+[Lord]) 2 [Dreg Mangler](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dreg]+[Mangler]) 
-
-##### Colorless (28)
-
-9 [Forest](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Forest]) 4 [Overgrown Tomb](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Overgrown]+[Tomb]) 7 [Swamp](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Swamp]) 4 [Woodland Cemetery](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Woodland]+[Cemetery]) 4 [Ring of Kalonia](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ring]+[of]+[Kalonia]) 
-
-71 Cards 
-
-##### 1 (14)
-
-4 [Arbor Elf](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Arbor]+[Elf]) 4 [Prey Upon](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Prey]+[Upon]) 4 [Rancor](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Rancor]) 2 [Tragic Slip](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Tragic]+[Slip]) 
-
-##### 2 (14)
-
-2 [Primordial Hydra](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Primordial]+[Hydra]) 3 [Strangleroot Geist](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Strangleroot]+[Geist]) 4 [Ring of Kalonia](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ring]+[of]+[Kalonia]) 3 [Plummet](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Plummet]) 2 [Sheltering Word](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sheltering]+[Word]) 
-
-##### 3 (10)
-
-4 [Predator Ooze](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Predator]+[Ooze]) 2 [Dreg Mangler](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dreg]+[Mangler]) 4 [Murder](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Murder]) 
-
-##### 4 (6)
-
-4 [Jarad, Golgari Lich Lord](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Jarad,]+[Golgari]+[Lich]+[Lord]) 2 [Increasing Savagery](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Increasing]+[Savagery]) 
-
-##### 5 (2)
-
-2 [Blessings of Nature](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Blessings]+[of]+[Nature]) 
-
-##### 6 (1)
-
-1 [Revenge of the Hunted](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Revenge]+[of]+[the]+[Hunted]) 
-
-47 Cards 
-
-##### Common (39)
-
-9 [Forest](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Forest]) 7 [Swamp](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Swamp]) 4 [Arbor Elf](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Arbor]+[Elf]) 4 [Prey Upon](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Prey]+[Upon]) 4 [Rancor](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Rancor]) 4 [Murder](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Murder]) 2 [Tragic Slip](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Tragic]+[Slip]) 3 [Plummet](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Plummet]) 2 [Sheltering Word](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sheltering]+[Word]) 
-
-##### Uncommon (11)
-
-2 [Dreg Mangler](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dreg]+[Mangler]) 3 [Strangleroot Geist](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Strangleroot]+[Geist]) 2 [Blessings of Nature](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Blessings]+[of]+[Nature]) 4 [Ring of Kalonia](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ring]+[of]+[Kalonia]) 
-
-##### Rare (15)
-
-4 [Overgrown Tomb](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Overgrown]+[Tomb]) 4 [Woodland Cemetery](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Woodland]+[Cemetery]) 4 [Predator Ooze](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Predator]+[Ooze]) 1 [Revenge of the Hunted](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Revenge]+[of]+[the]+[Hunted]) 2 [Increasing Savagery](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Increasing]+[Savagery]) 
-
-##### Mythic (6)
-
-4 [Jarad, Golgari Lich Lord](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Jarad,]+[Golgari]+[Lich]+[Lord]) 2 [Primordial Hydra](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Primordial]+[Hydra]) 
-
-71 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest) 
-
-[Deal Another Hand](https://web.archive.org/web/20120907000000/http://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Woodland+Cemetery)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Blessings+of+Nature)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Strangleroot+Geist)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Predator+Ooze)
-
-  
-
-#### Anonymous's Redemption Artist
-
-##### 
-
-[![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)](https://web.archive.org/web/20120907000000/http://magic.wizards.com/en/decklist/deck-list-264fdfd53044b3f06a25f7eb248a3ff5.txt?n=Anonymous%27s%20Redemption%20Artist)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Planeswalker (2)
-
-2 [Liliana of the Veil](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Liliana]+[of]+[the]+[Veil]) 
-
-##### Creature (15)
-
-2 [Blood Artist](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Blood]+[Artist]) 1 [Ghoultree](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ghoultree]) 4 [Strangleroot Geist](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Strangleroot]+[Geist]) 4 [Tree of Redemption](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Tree]+[of]+[Redemption]) 2 [Jarad, Golgari Lich Lord](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Jarad,]+[Golgari]+[Lich]+[Lord]) 2 [Korozda Guildmage](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Korozda]+[Guildmage]) 
-
-##### Sorcery (7)
-
-3 [Diabolic Revelation](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Diabolic]+[Revelation]) 4 [Mutilate](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mutilate]) 
-
-##### Enchantment (2)
-
-2 [Rancor](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Rancor]) 
-
-##### Land (24)
-
-4 [Overgrown Tomb](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Overgrown]+[Tomb]) 9 [Forest](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Forest]) 7 [Swamp](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Swamp]) 4 [Woodland Cemetery](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Woodland]+[Cemetery]) 
-
-50 Cards 
-
-##### Black (11)
-
-2 [Blood Artist](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Blood]+[Artist]) 3 [Diabolic Revelation](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Diabolic]+[Revelation]) 4 [Mutilate](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mutilate]) 2 [Liliana of the Veil](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Liliana]+[of]+[the]+[Veil]) 
-
-##### Green (11)
-
-1 [Ghoultree](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ghoultree]) 4 [Strangleroot Geist](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Strangleroot]+[Geist]) 4 [Tree of Redemption](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Tree]+[of]+[Redemption]) 2 [Rancor](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Rancor]) 
-
-##### Multi colored (4)
-
-2 [Jarad, Golgari Lich Lord](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Jarad,]+[Golgari]+[Lich]+[Lord]) 2 [Korozda Guildmage](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Korozda]+[Guildmage]) 
-
-##### Colorless (24)
-
-4 [Overgrown Tomb](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Overgrown]+[Tomb]) 9 [Forest](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Forest]) 7 [Swamp](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Swamp]) 4 [Woodland Cemetery](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Woodland]+[Cemetery]) 
-
-50 Cards 
-
-##### 1 (2)
-
-2 [Rancor](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Rancor]) 
-
-##### 2 (8)
-
-2 [Blood Artist](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Blood]+[Artist]) 4 [Strangleroot Geist](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Strangleroot]+[Geist]) 2 [Korozda Guildmage](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Korozda]+[Guildmage]) 
-
-##### 3 (2)
-
-2 [Liliana of the Veil](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Liliana]+[of]+[the]+[Veil]) 
-
-##### 4 (10)
-
-4 [Tree of Redemption](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Tree]+[of]+[Redemption]) 2 [Jarad, Golgari Lich Lord](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Jarad,]+[Golgari]+[Lich]+[Lord]) 4 [Mutilate](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mutilate]) 
-
-##### 5 (3)
-
-3 [Diabolic Revelation](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Diabolic]+[Revelation]) 
-
-##### 8 (1)
-
-1 [Ghoultree](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ghoultree]) 
-
-26 Cards 
-
-##### Common (18)
-
-9 [Forest](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Forest]) 7 [Swamp](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Swamp]) 2 [Rancor](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Rancor]) 
-
-##### Uncommon (8)
-
-2 [Blood Artist](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Blood]+[Artist]) 4 [Strangleroot Geist](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Strangleroot]+[Geist]) 2 [Korozda Guildmage](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Korozda]+[Guildmage]) 
-
-##### Rare (16)
-
-4 [Overgrown Tomb](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Overgrown]+[Tomb]) 4 [Woodland Cemetery](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Woodland]+[Cemetery]) 1 [Ghoultree](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ghoultree]) 3 [Diabolic Revelation](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Diabolic]+[Revelation]) 4 [Mutilate](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mutilate]) 
-
-##### Mythic (8)
-
-4 [Tree of Redemption](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Tree]+[of]+[Redemption]) 2 [Jarad, Golgari Lich Lord](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Jarad,]+[Golgari]+[Lich]+[Lord]) 2 [Liliana of the Veil](https://web.archive.org/web/20120907000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Liliana]+[of]+[the]+[Veil]) 
-
-50 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Overgrown+Tomb) 
-
-[Deal Another Hand](https://web.archive.org/web/20120907000000/http://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Tree+of+Redemption)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Diabolic+Revelation)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Jarad%2C+Golgari+Lich+Lord)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mutilate)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Woodland+Cemetery)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Overgrown+Tomb)
+<section class="archive-deck" data-deck id="jeremy_bordts_jund_run">
+<h2>Jeremy Bordt's Jund Run</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (54)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (18)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dreg]+[Mangler]">Dreg Mangler</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Jarad,]+[Golgari]+[Lich]+[Lord]">Jarad, Golgari Lich Lord</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Strangleroot]+[Geist]">Strangleroot Geist</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Predator]+[Ooze]">Predator Ooze</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Falkenrath]+[Aristocrat]">Falkenrath Aristocrat</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Thundermaw]+[Hellkite]">Thundermaw Hellkite</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (2)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Bonfire]+[of]+[the]+[Damned]">Bonfire of the Damned</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (2)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Brimstone]+[Volley]">Brimstone Volley</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (8)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Rancor]">Rancor</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Abundant]+[Growth]">Abundant Growth</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (24)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Overgrown]+[Tomb]">Overgrown Tomb</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Woodland]+[Cemetery]">Woodland Cemetery</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Rootbound]+[Crag]">Rootbound Crag</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Blood]+[Crypt]">Blood Crypt</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dragonskull]+[Summit]">Dragonskull Summit</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Kessig]+[Wolf]+[Run]">Kessig Wolf Run</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Forest]">Forest</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mountain]">Mountain</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Swamp]">Swamp</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (13)</h3>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Curse]+[of]+[Death]+[Hold]">Curse of Death's Hold</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sever]+[the]+[Bloodline]">Sever the Bloodline</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Tormod]+[Crypt]">Tormod's Crypt</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Tribute]+[to]+[Hunger]">Tribute to Hunger</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Crushing]+[Vines]">Crushing Vines</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Knight]+[of]+[Infamy]">Knight of Infamy</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Cower]+[in]+[Fear]">Cower in Fear</a></li>
+</ul>
+</div>
+</div>
+</div>
+</section>
+
+
+
+<section class="archive-deck" data-deck id="patrick_downeys_golgari_zombies">
+<h2>Patrick Downey's Golgari Zombies</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (24)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Blood]+[Artist]">Blood Artist</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Diregraf]+[Ghoul]">Diregraf Ghoul</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Geralf]+[Messenger]">Geralf's Messenger</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Gravecrawler]">Gravecrawler</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dreg]+[Mangler]">Dreg Mangler</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Jarad,]+[Golgari]+[Lich]+[Lord]">Jarad, Golgari Lich Lord</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Korozda]+[Guildmage]">Korozda Guildmage</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (2)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Killing]+[Wave]">Killing Wave</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (8)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Altar]+[Reap]">Altar's Reap</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Tragic]+[Slip]">Tragic Slip</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Victim]+[of]+[Night]">Victim of Night</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Rancor]">Rancor</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (22)</h4>
+<ul>
+<li data-quantity="14"><span class="archive-deck-quantity">14</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Swamp]">Swamp</a></li>
+<li data-quantity="5"><span class="archive-deck-quantity">5</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Forest]">Forest</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Woodland]+[Cemetery]">Woodland Cemetery</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
+
+
+
+<section class="archive-deck" data-deck id="alans_jarad_reanimator">
+<h2>Alan's Jarad Reanimator</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (30)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Jarad,]+[Golgari]+[Lich]+[Lord]">Jarad, Golgari Lich Lord</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Korozda]+[Guildmage]">Korozda Guildmage</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dreg]+[Mangler]">Dreg Mangler</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Avacyn]+[Pilgrim]">Avacyn's Pilgrim</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ulvenwald]+[Tracker]">Ulvenwald Tracker</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Yeva,]+[Nature]+[Herald]">Yeva, Nature's Herald</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Wolfir]+[Silverheart]">Wolfir Silverheart</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ghoultree]">Ghoultree</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Splinterfright]">Splinterfright</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Armored]+[Skaab]">Armored Skaab</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Kessig]+[Cagebreakers]">Kessig Cagebreakers</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (9)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Tracker]+[Instincts]">Tracker's Instincts</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mulch]">Mulch</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Unburial]+[Rites]">Unburial Rites</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Artful]+[Dodge]">Artful Dodge</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (1)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Gnaw]+[to]+[the]+[Bone]">Gnaw to the Bone</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (20)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Hinterland]+[Harbor]">Hinterland Harbor</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Woodland]+[Cemetery]">Woodland Cemetery</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Shimmering]+[Grotto]">Shimmering Grotto</a></li>
+<li data-quantity="8"><span class="archive-deck-quantity">8</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Forest]">Forest</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
+
+
+
+<section class="archive-deck" data-deck id="diego_echalars_growing_golgari">
+<h2>Diego Echalar's Growing Golgari</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (57)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (22)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Korozda]+[Guildmage]">Korozda Guildmage</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dreg]+[Mangler]">Dreg Mangler</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Jarad,]+[Golgari]+[Lich]+[Lord]">Jarad, Golgari Lich Lord</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Arbor]+[Elf]">Arbor Elf</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Borderland]+[Ranger]">Borderland Ranger</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Champion]+[of]+[Lambholt]">Champion of Lambholt</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Predator]+[Ooze]">Predator Ooze</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Lumberknot]">Lumberknot</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Primordial]+[Hydra]">Primordial Hydra</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Tragic]+[Slip]">Tragic Slip</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (8)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Abundant]+[Growth]">Abundant Growth</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Rancor]">Rancor</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (23)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Overgrown]+[Tomb]">Overgrown Tomb</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Woodland]+[Cemetery]">Woodland Cemetery</a></li>
+<li data-quantity="10"><span class="archive-deck-quantity">10</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Forest]">Forest</a></li>
+<li data-quantity="5"><span class="archive-deck-quantity">5</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Swamp]">Swamp</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
+
+
+
+<section class="archive-deck" data-deck id="mices_corpsejack_golgari">
+<h2>Mice's Corpsejack Golgari</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (58)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (19)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Arbor]+[Elf]">Arbor Elf</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Predator]+[Ooze]">Predator Ooze</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Jarad,]+[Golgari]+[Lich]+[Lord]">Jarad, Golgari Lich Lord</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Primordial]+[Hydra]">Primordial Hydra</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dreg]+[Mangler]">Dreg Mangler</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Strangleroot]+[Geist]">Strangleroot Geist</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (9)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Revenge]+[of]+[the]+[Hunted]">Revenge of the Hunted</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Blessings]+[of]+[Nature]">Blessings of Nature</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Increasing]+[Savagery]">Increasing Savagery</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Prey]+[Upon]">Prey Upon</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (2)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ring]+[of]+[Kalonia]">Ring of Kalonia</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Rancor]">Rancor</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (24)</h4>
+<ul>
+<li data-quantity="9"><span class="archive-deck-quantity">9</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Forest]">Forest</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Overgrown]+[Tomb]">Overgrown Tomb</a></li>
+<li data-quantity="7"><span class="archive-deck-quantity">7</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Swamp]">Swamp</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Woodland]+[Cemetery]">Woodland Cemetery</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (13)</h3>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ring]+[of]+[Kalonia]">Ring of Kalonia</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Murder]">Murder</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Tragic]+[Slip]">Tragic Slip</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Plummet]">Plummet</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sheltering]+[Word]">Sheltering Word</a></li>
+</ul>
+</div>
+</div>
+</div>
+</section>
+
+
+
+<section class="archive-deck" data-deck id="anonymouss_redemption_artist">
+<h2>Anonymous's Redemption Artist</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (50)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Planeswalker (2)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Liliana]+[of]+[the]+[Veil]">Liliana of the Veil</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Creature (15)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Blood]+[Artist]">Blood Artist</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ghoultree]">Ghoultree</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Strangleroot]+[Geist]">Strangleroot Geist</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Tree]+[of]+[Redemption]">Tree of Redemption</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Jarad,]+[Golgari]+[Lich]+[Lord]">Jarad, Golgari Lich Lord</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Korozda]+[Guildmage]">Korozda Guildmage</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (7)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Diabolic]+[Revelation]">Diabolic Revelation</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mutilate]">Mutilate</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (2)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Rancor]">Rancor</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (24)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Overgrown]+[Tomb]">Overgrown Tomb</a></li>
+<li data-quantity="9"><span class="archive-deck-quantity">9</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Forest]">Forest</a></li>
+<li data-quantity="7"><span class="archive-deck-quantity">7</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Swamp]">Swamp</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Woodland]+[Cemetery]">Woodland Cemetery</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
   
 

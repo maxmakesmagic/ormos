@@ -269,7 +269,43 @@ The most questionable include is Battle-Mad Ronin. Sure, he isn't the best man e
 
 The burn is where red really wins. Lava Spike is the most efficient burn spell printed since Lightning Bolt. Sure, it only hits the face, but you know what? The face is where you want it to go with this deck. The real kicker is the arcane status of the spell, allowing for Glacial Ray shenanigans. Hanabi Blast and Yamabushi's Flame provide a nice support role to those two main burn spells. If you can deal 8-10 damage with your creatures, the burn should take it home.
 
-<table class="deck">&#10;<tbody><tr>&#10;<td></td>&#10;<td></td>&#10;<td></td>&#10;</tr>&#10;<tr>&#10;<td></td>&#10;<td>&#10;<table class="deckcontent">&#10;<tbody><tr>&#10;<td>&#10;<div>Building on a Budget: Red in the East (less than 30 tickets)</div>&#10;<div></div>&#10;</td>&#10;<td><a href="https://web.archive.org/web/20090604155622/https://www.wizards.com/magic/samplehand.asp?x=mtgcom/daily/nh55&amp;decknum=1"><img alt="View a sample hand of this deck" src="https://i.ormos.uk/89/ee/89eebd5ce5d06d74c9ba059ac0595ba3e248212a27cb4e6d0fedc5dfc936cb40.gif"></a><a href="https://web.archive.org/web/20050225000000/http://www.wizards.com/magic/decks/BoaB_022505_eastred.dec"><img alt="Download this deck as a Magic Online .dec file" src="https://i.ormos.uk/48/df/48df5ca14d9b259d6ddc8ba7a6f0967075fc736bb2ea679ec29e4feebe2309cd.gif"></a></td>&#10;</tr>&#10;<tr>&#10;<td colspan="2">&#10;<table>&#10;<tbody><tr>&#10;<td colspan="3">&#10;<p>Main Deck</p>&#10;<p>60 cards&#10;                          </p>&#10;</td>&#10;</tr>&#10;<tr>&#10;<td>20 &#10;                            <a>Mountain</a><br><hr>20 lands</td>&#10;<td>4 &#10;                            <a>Akki Avalanchers</a><br>4 &#10;                            <a>Akki Coalflinger</a><br>4 &#10;                            <a>Battle-Mad Ronin</a><br>3 &#10;                            <a>Ember-Fist Zubera</a><br>4 &#10;                            <a>Hearth Kami</a><br>4 &#10;                            <a>Ronin Houndmaster</a><br>3 &#10;                            <a>Zo-Zu the Punisher</a><br><hr>26 creatures</td>&#10;<td>4 &#10;                            <a>Glacial Ray</a><br>2 &#10;                            <a>Hanabi Blast</a><br>4 &#10;                            <a>Lava Spike</a><br>4 &#10;                            <a>Yamabushi's Flame</a><br><hr>14 other spells</td>&#10;</tr>&#10;</tbody></table>&#10;</td>&#10;</tr>&#10;</tbody></table>&#10;</td>&#10;<td></td>&#10;</tr>&#10;<tr>&#10;<td></td>&#10;<td></td>&#10;<td></td>&#10;</tr>&#10;</tbody></table>
+<section class="archive-deck" data-deck>
+<h2>Building on a Budget: Red in the East (less than 30 tickets)</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>20 lands</h4>
+<ul>
+<li data-quantity="20"><span class="archive-deck-quantity">20</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Mountain">Mountain</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>26 creatures</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Akki+Avalanchers">Akki Avalanchers</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Akki+Coalflinger">Akki Coalflinger</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Battle-Mad+Ronin">Battle-Mad Ronin</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Ember-Fist+Zubera">Ember-Fist Zubera</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Hearth+Kami">Hearth Kami</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Ronin+Houndmaster">Ronin Houndmaster</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Zo-Zu+the+Punisher">Zo-Zu the Punisher</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>14 other spells</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Glacial+Ray">Glacial Ray</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Hanabi+Blast">Hanabi Blast</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Lava+Spike">Lava Spike</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Yamabushi%27s+Flame">Yamabushi's Flame</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 This deck plays out by casting some early critters and swinging in for a few points of damage. Hopefully by the time your opponent sets up their defenses you will have dealt them a reasonable amount of damage (8-10 or so). From that point, you can make one last suicide attack to force another point or two through while starting to unload the burn in your hand on them. It is really critical to utilize all the burn in such a way as to maximize the damage. Sometimes it will make more sense to burn their guy so your little men can swing through for more damage, and sometimes it will make more sense to send it straight to the dome. Your weakest creature is probably Ember-Fist Zubera. Its main function is blocking a big guy and still dealing a point of damage in burn. Try to lead with Akki Avalanchers and Battle-Mad Ronin or Hearth Kami. 
 

@@ -99,214 +99,131 @@ Kibler 2, Huber 0
 
 For his first Pro Tour in 4 years, Brian Kibler is certainly not showing any serious signs of rust, starting off undefeated after six rounds.
 
-#### Brian Kibler
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (19)
-
-1 [Akrasan Squire](https://web.archive.org/web/20090605000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAkrasan%5D+%5BSquire%5D) 1 [Metallurgeon](https://web.archive.org/web/20090605000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMetallurgeon%5D) 1 [Sigiled Paladin](https://web.archive.org/web/20090605000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSigiled%5D+%5BPaladin%5D) 1 [Esper Battlemage](https://web.archive.org/web/20090605000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEsper%5D+%5BBattlemage%5D) 1 [Tidehollow Strix](https://web.archive.org/web/20090605000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTidehollow%5D+%5BStrix%5D) 1 [Tower Gargoyle](https://web.archive.org/web/20090605000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTower%5D+%5BGargoyle%5D) 1 [Frontline Sage](https://web.archive.org/web/20090605000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFrontline%5D+%5BSage%5D) 2 [Parasitic Strix](https://web.archive.org/web/20090605000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BParasitic%5D+%5BStrix%5D) 2 [Sedraxis Alchemist](https://web.archive.org/web/20090605000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSedraxis%5D+%5BAlchemist%5D) 1 [Esper Cormorants](https://web.archive.org/web/20090605000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEsper%5D+%5BCormorants%5D) 1 [Ethercaste Knight](https://web.archive.org/web/20090605000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEthercaste%5D+%5BKnight%5D) 2 [Glassdust Hulk](https://web.archive.org/web/20090605000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGlassdust%5D+%5BHulk%5D) 1 [Arsenal Thresher](https://web.archive.org/web/20090605000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArsenal%5D+%5BThresher%5D) 2 [Esper Stormblade](https://web.archive.org/web/20090605000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEsper%5D+%5BStormblade%5D) 1 [Esper Sojourners](https://web.archive.org/web/20090605000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEsper%5D+%5BSojourners%5D) 
-
-##### Sorcery (2)
-
-2 [Excommunicate](https://web.archive.org/web/20090605000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BExcommunicate%5D) 
-
-##### Instant (1)
-
-1 [Traumatic Visions](https://web.archive.org/web/20090605000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTraumatic%5D+%5BVisions%5D) 
-
-##### Artifact (3)
-
-2 [Fieldmist Borderpost](https://web.archive.org/web/20090605000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFieldmist%5D+%5BBorderpost%5D) 1 [Mistvein Borderpost](https://web.archive.org/web/20090605000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMistvein%5D+%5BBorderpost%5D) 
-
-##### Enchantment (1)
-
-1 [Angelic Benediction](https://web.archive.org/web/20090605000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAngelic%5D+%5BBenediction%5D) 
-
-##### Land (14)
-
-5 [Island](https://web.archive.org/web/20090605000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 6 [Plains](https://web.archive.org/web/20090605000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 3 [Swamp](https://web.archive.org/web/20090605000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 
-
-40 Cards 
-
-##### White (6)
-
-1 [Akrasan Squire](https://web.archive.org/web/20090605000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAkrasan%5D+%5BSquire%5D) 1 [Metallurgeon](https://web.archive.org/web/20090605000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMetallurgeon%5D) 1 [Sigiled Paladin](https://web.archive.org/web/20090605000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSigiled%5D+%5BPaladin%5D) 1 [Angelic Benediction](https://web.archive.org/web/20090605000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAngelic%5D+%5BBenediction%5D) 2 [Excommunicate](https://web.archive.org/web/20090605000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BExcommunicate%5D) 
-
-##### Blue (5)
-
-1 [Esper Battlemage](https://web.archive.org/web/20090605000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEsper%5D+%5BBattlemage%5D) 1 [Frontline Sage](https://web.archive.org/web/20090605000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFrontline%5D+%5BSage%5D) 2 [Parasitic Strix](https://web.archive.org/web/20090605000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BParasitic%5D+%5BStrix%5D) 1 [Traumatic Visions](https://web.archive.org/web/20090605000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTraumatic%5D+%5BVisions%5D) 
-
-##### Black (2)
-
-2 [Sedraxis Alchemist](https://web.archive.org/web/20090605000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSedraxis%5D+%5BAlchemist%5D) 
-
-##### Multi colored (13)
-
-1 [Tidehollow Strix](https://web.archive.org/web/20090605000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTidehollow%5D+%5BStrix%5D) 1 [Tower Gargoyle](https://web.archive.org/web/20090605000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTower%5D+%5BGargoyle%5D) 1 [Esper Cormorants](https://web.archive.org/web/20090605000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEsper%5D+%5BCormorants%5D) 1 [Ethercaste Knight](https://web.archive.org/web/20090605000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEthercaste%5D+%5BKnight%5D) 2 [Glassdust Hulk](https://web.archive.org/web/20090605000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGlassdust%5D+%5BHulk%5D) 1 [Arsenal Thresher](https://web.archive.org/web/20090605000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArsenal%5D+%5BThresher%5D) 2 [Esper Stormblade](https://web.archive.org/web/20090605000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEsper%5D+%5BStormblade%5D) 1 [Esper Sojourners](https://web.archive.org/web/20090605000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEsper%5D+%5BSojourners%5D) 2 [Fieldmist Borderpost](https://web.archive.org/web/20090605000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFieldmist%5D+%5BBorderpost%5D) 1 [Mistvein Borderpost](https://web.archive.org/web/20090605000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMistvein%5D+%5BBorderpost%5D) 
-
-##### Colorless (14)
-
-5 [Island](https://web.archive.org/web/20090605000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 6 [Plains](https://web.archive.org/web/20090605000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 3 [Swamp](https://web.archive.org/web/20090605000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 
-
-40 Cards 
-
-##### 1 (1)
-
-1 [Akrasan Squire](https://web.archive.org/web/20090605000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAkrasan%5D+%5BSquire%5D) 
-
-##### 2 (6)
-
-1 [Metallurgeon](https://web.archive.org/web/20090605000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMetallurgeon%5D) 1 [Sigiled Paladin](https://web.archive.org/web/20090605000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSigiled%5D+%5BPaladin%5D) 1 [Tidehollow Strix](https://web.archive.org/web/20090605000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTidehollow%5D+%5BStrix%5D) 1 [Ethercaste Knight](https://web.archive.org/web/20090605000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEthercaste%5D+%5BKnight%5D) 2 [Esper Stormblade](https://web.archive.org/web/20090605000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEsper%5D+%5BStormblade%5D) 
-
-##### 3 (12)
-
-1 [Esper Battlemage](https://web.archive.org/web/20090605000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEsper%5D+%5BBattlemage%5D) 1 [Frontline Sage](https://web.archive.org/web/20090605000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFrontline%5D+%5BSage%5D) 2 [Parasitic Strix](https://web.archive.org/web/20090605000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BParasitic%5D+%5BStrix%5D) 2 [Sedraxis Alchemist](https://web.archive.org/web/20090605000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSedraxis%5D+%5BAlchemist%5D) 1 [Esper Sojourners](https://web.archive.org/web/20090605000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEsper%5D+%5BSojourners%5D) 2 [Excommunicate](https://web.archive.org/web/20090605000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BExcommunicate%5D) 2 [Fieldmist Borderpost](https://web.archive.org/web/20090605000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFieldmist%5D+%5BBorderpost%5D) 1 [Mistvein Borderpost](https://web.archive.org/web/20090605000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMistvein%5D+%5BBorderpost%5D) 
-
-##### 4 (4)
-
-1 [Tower Gargoyle](https://web.archive.org/web/20090605000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTower%5D+%5BGargoyle%5D) 1 [Esper Cormorants](https://web.archive.org/web/20090605000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEsper%5D+%5BCormorants%5D) 1 [Arsenal Thresher](https://web.archive.org/web/20090605000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArsenal%5D+%5BThresher%5D) 1 [Angelic Benediction](https://web.archive.org/web/20090605000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAngelic%5D+%5BBenediction%5D) 
-
-##### 5 (3)
-
-2 [Glassdust Hulk](https://web.archive.org/web/20090605000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGlassdust%5D+%5BHulk%5D) 1 [Traumatic Visions](https://web.archive.org/web/20090605000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTraumatic%5D+%5BVisions%5D) 
-
-26 Cards 
-
-##### Common (32)
-
-5 [Island](https://web.archive.org/web/20090605000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 6 [Plains](https://web.archive.org/web/20090605000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 3 [Swamp](https://web.archive.org/web/20090605000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 1 [Akrasan Squire](https://web.archive.org/web/20090605000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAkrasan%5D+%5BSquire%5D) 1 [Tidehollow Strix](https://web.archive.org/web/20090605000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTidehollow%5D+%5BStrix%5D) 1 [Frontline Sage](https://web.archive.org/web/20090605000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFrontline%5D+%5BSage%5D) 2 [Parasitic Strix](https://web.archive.org/web/20090605000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BParasitic%5D+%5BStrix%5D) 2 [Sedraxis Alchemist](https://web.archive.org/web/20090605000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSedraxis%5D+%5BAlchemist%5D) 1 [Esper Cormorants](https://web.archive.org/web/20090605000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEsper%5D+%5BCormorants%5D) 1 [Arsenal Thresher](https://web.archive.org/web/20090605000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArsenal%5D+%5BThresher%5D) 2 [Esper Stormblade](https://web.archive.org/web/20090605000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEsper%5D+%5BStormblade%5D) 1 [Esper Sojourners](https://web.archive.org/web/20090605000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEsper%5D+%5BSojourners%5D) 2 [Excommunicate](https://web.archive.org/web/20090605000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BExcommunicate%5D) 1 [Traumatic Visions](https://web.archive.org/web/20090605000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTraumatic%5D+%5BVisions%5D) 2 [Fieldmist Borderpost](https://web.archive.org/web/20090605000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFieldmist%5D+%5BBorderpost%5D) 1 [Mistvein Borderpost](https://web.archive.org/web/20090605000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMistvein%5D+%5BBorderpost%5D) 
-
-##### Uncommon (8)
-
-1 [Metallurgeon](https://web.archive.org/web/20090605000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMetallurgeon%5D) 1 [Sigiled Paladin](https://web.archive.org/web/20090605000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSigiled%5D+%5BPaladin%5D) 1 [Esper Battlemage](https://web.archive.org/web/20090605000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEsper%5D+%5BBattlemage%5D) 1 [Tower Gargoyle](https://web.archive.org/web/20090605000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTower%5D+%5BGargoyle%5D) 1 [Ethercaste Knight](https://web.archive.org/web/20090605000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEthercaste%5D+%5BKnight%5D) 2 [Glassdust Hulk](https://web.archive.org/web/20090605000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGlassdust%5D+%5BHulk%5D) 1 [Angelic Benediction](https://web.archive.org/web/20090605000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAngelic%5D+%5BBenediction%5D) 
-
-40 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-
-[Deal Another Hand](https://web.archive.org/web/20090605000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Tower+Gargoyle)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Frontline+Sage)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Plains)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Esper+Cormorants)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Esper+Stormblade)
-
-a:23:{i:0;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"5";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Island";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"6";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Plains";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:5:"Swamp";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Akrasan Squire";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Metallurgeon";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Sigiled Paladin";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Esper Battlemage";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Tidehollow Strix";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Tower Gargoyle";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Frontline Sage";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Parasitic Strix";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Sedraxis Alchemist";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Esper Cormorants";s:22:"field\_card\_image\_front";a:0:{}}}i:13;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Ethercaste Knight";s:22:"field\_card\_image\_front";a:0:{}}}i:14;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Glassdust Hulk";s:22:"field\_card\_image\_front";a:0:{}}}i:15;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Arsenal Thresher";s:22:"field\_card\_image\_front";a:0:{}}}i:16;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Esper Stormblade";s:22:"field\_card\_image\_front";a:0:{}}}i:17;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Esper Sojourners";s:22:"field\_card\_image\_front";a:0:{}}}i:18;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Angelic Benediction";s:22:"field\_card\_image\_front";a:0:{}}}i:19;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Excommunicate";s:22:"field\_card\_image\_front";a:0:{}}}i:20;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Traumatic Visions";s:22:"field\_card\_image\_front";a:0:{}}}i:21;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Fieldmist Borderpost";s:22:"field\_card\_image\_front";a:0:{}}}i:22;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Mistvein Borderpost";s:22:"field\_card\_image\_front";a:0:{}}}} 
-
-#### Christophe Huber
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (13)
-
-1 [Bloodpyre Elemental](https://web.archive.org/web/20090605000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBloodpyre%5D+%5BElemental%5D) 1 [Algae Gharial](https://web.archive.org/web/20090605000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAlgae%5D+%5BGharial%5D) 1 [Jungle Weaver](https://web.archive.org/web/20090605000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJungle%5D+%5BWeaver%5D) 2 [Rip-Clan Crasher](https://web.archive.org/web/20090605000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRip-Clan%5D+%5BCrasher%5D) 1 [Dragonsoul Knight](https://web.archive.org/web/20090605000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDragonsoul%5D+%5BKnight%5D) 1 [Toxic Iguanar](https://web.archive.org/web/20090605000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BToxic%5D+%5BIguanar%5D) 1 [Gluttonous Slime](https://web.archive.org/web/20090605000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGluttonous%5D+%5BSlime%5D) 1 [Hellkite Hatchling](https://web.archive.org/web/20090605000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHellkite%5D+%5BHatchling%5D) 1 [Nacatl Outlander](https://web.archive.org/web/20090605000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNacatl%5D+%5BOutlander%5D) 2 [Rhox Brute](https://web.archive.org/web/20090605000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRhox%5D+%5BBrute%5D) 1 [Marisi's Twinclaws](https://web.archive.org/web/20090605000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMarisi%5D+%5BTwinclaws%5D) 
-
-##### Sorcery (1)
-
-1 [Quenchable Fire](https://web.archive.org/web/20090605000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BQuenchable%5D+%5BFire%5D) 
-
-##### Instant (6)
-
-1 [Soul's Fire](https://web.archive.org/web/20090605000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoul%5D+%5BFire%5D) 1 [Resounding Roar](https://web.archive.org/web/20090605000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BResounding%5D+%5BRoar%5D) 1 [Branching Bolt](https://web.archive.org/web/20090605000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBranching%5D+%5BBolt%5D) 1 [Dark Temper](https://web.archive.org/web/20090605000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDark%5D+%5BTemper%5D) 1 [Might of Alara](https://web.archive.org/web/20090605000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMight%5D+%5Bof%5D+%5BAlara%5D) 1 [Colossal Might](https://web.archive.org/web/20090605000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BColossal%5D+%5BMight%5D) 
-
-##### Artifact (3)
-
-1 [Minion Reflector](https://web.archive.org/web/20090605000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMinion%5D+%5BReflector%5D) 1 [Mage Slayer](https://web.archive.org/web/20090605000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMage%5D+%5BSlayer%5D) 1 [Wildfield Borderpost](https://web.archive.org/web/20090605000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWildfield%5D+%5BBorderpost%5D) 
-
-##### Enchantment (1)
-
-1 [Maniacal Rage](https://web.archive.org/web/20090605000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BManiacal%5D+%5BRage%5D) 
-
-##### Land (16)
-
-9 [Mountain](https://web.archive.org/web/20090605000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 7 [Forest](https://web.archive.org/web/20090605000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 
-
-40 Cards 
-
-##### Red (7)
-
-1 [Bloodpyre Elemental](https://web.archive.org/web/20090605000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBloodpyre%5D+%5BElemental%5D) 1 [Dragonsoul Knight](https://web.archive.org/web/20090605000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDragonsoul%5D+%5BKnight%5D) 1 [Toxic Iguanar](https://web.archive.org/web/20090605000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BToxic%5D+%5BIguanar%5D) 1 [Soul's Fire](https://web.archive.org/web/20090605000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoul%5D+%5BFire%5D) 1 [Dark Temper](https://web.archive.org/web/20090605000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDark%5D+%5BTemper%5D) 1 [Maniacal Rage](https://web.archive.org/web/20090605000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BManiacal%5D+%5BRage%5D) 1 [Quenchable Fire](https://web.archive.org/web/20090605000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BQuenchable%5D+%5BFire%5D) 
-
-##### Green (5)
-
-1 [Algae Gharial](https://web.archive.org/web/20090605000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAlgae%5D+%5BGharial%5D) 1 [Jungle Weaver](https://web.archive.org/web/20090605000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJungle%5D+%5BWeaver%5D) 1 [Gluttonous Slime](https://web.archive.org/web/20090605000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGluttonous%5D+%5BSlime%5D) 1 [Resounding Roar](https://web.archive.org/web/20090605000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BResounding%5D+%5BRoar%5D) 1 [Might of Alara](https://web.archive.org/web/20090605000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMight%5D+%5Bof%5D+%5BAlara%5D) 
-
-##### Multi colored (11)
-
-2 [Rip-Clan Crasher](https://web.archive.org/web/20090605000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRip-Clan%5D+%5BCrasher%5D) 1 [Hellkite Hatchling](https://web.archive.org/web/20090605000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHellkite%5D+%5BHatchling%5D) 1 [Nacatl Outlander](https://web.archive.org/web/20090605000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNacatl%5D+%5BOutlander%5D) 2 [Rhox Brute](https://web.archive.org/web/20090605000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRhox%5D+%5BBrute%5D) 1 [Marisi's Twinclaws](https://web.archive.org/web/20090605000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMarisi%5D+%5BTwinclaws%5D) 1 [Branching Bolt](https://web.archive.org/web/20090605000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBranching%5D+%5BBolt%5D) 1 [Colossal Might](https://web.archive.org/web/20090605000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BColossal%5D+%5BMight%5D) 1 [Mage Slayer](https://web.archive.org/web/20090605000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMage%5D+%5BSlayer%5D) 1 [Wildfield Borderpost](https://web.archive.org/web/20090605000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWildfield%5D+%5BBorderpost%5D) 
-
-##### Colorless (17)
-
-9 [Mountain](https://web.archive.org/web/20090605000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 7 [Forest](https://web.archive.org/web/20090605000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 1 [Minion Reflector](https://web.archive.org/web/20090605000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMinion%5D+%5BReflector%5D) 
-
-40 Cards 
-
-##### 1 (2)
-
-1 [Toxic Iguanar](https://web.archive.org/web/20090605000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BToxic%5D+%5BIguanar%5D) 1 [Might of Alara](https://web.archive.org/web/20090605000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMight%5D+%5Bof%5D+%5BAlara%5D) 
-
-##### 2 (6)
-
-2 [Rip-Clan Crasher](https://web.archive.org/web/20090605000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRip-Clan%5D+%5BCrasher%5D) 1 [Nacatl Outlander](https://web.archive.org/web/20090605000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNacatl%5D+%5BOutlander%5D) 1 [Resounding Roar](https://web.archive.org/web/20090605000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BResounding%5D+%5BRoar%5D) 1 [Maniacal Rage](https://web.archive.org/web/20090605000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BManiacal%5D+%5BRage%5D) 1 [Colossal Might](https://web.archive.org/web/20090605000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BColossal%5D+%5BMight%5D) 
-
-##### 3 (7)
-
-1 [Dragonsoul Knight](https://web.archive.org/web/20090605000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDragonsoul%5D+%5BKnight%5D) 1 [Gluttonous Slime](https://web.archive.org/web/20090605000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGluttonous%5D+%5BSlime%5D) 1 [Soul's Fire](https://web.archive.org/web/20090605000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoul%5D+%5BFire%5D) 1 [Branching Bolt](https://web.archive.org/web/20090605000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBranching%5D+%5BBolt%5D) 1 [Dark Temper](https://web.archive.org/web/20090605000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDark%5D+%5BTemper%5D) 1 [Mage Slayer](https://web.archive.org/web/20090605000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMage%5D+%5BSlayer%5D) 1 [Wildfield Borderpost](https://web.archive.org/web/20090605000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWildfield%5D+%5BBorderpost%5D) 
-
-##### 4 (6)
-
-1 [Algae Gharial](https://web.archive.org/web/20090605000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAlgae%5D+%5BGharial%5D) 1 [Hellkite Hatchling](https://web.archive.org/web/20090605000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHellkite%5D+%5BHatchling%5D) 2 [Rhox Brute](https://web.archive.org/web/20090605000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRhox%5D+%5BBrute%5D) 1 [Marisi's Twinclaws](https://web.archive.org/web/20090605000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMarisi%5D+%5BTwinclaws%5D) 1 [Quenchable Fire](https://web.archive.org/web/20090605000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BQuenchable%5D+%5BFire%5D) 
-
-##### 5 (2)
-
-1 [Bloodpyre Elemental](https://web.archive.org/web/20090605000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBloodpyre%5D+%5BElemental%5D) 1 [Minion Reflector](https://web.archive.org/web/20090605000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMinion%5D+%5BReflector%5D) 
-
-##### 7 (1)
-
-1 [Jungle Weaver](https://web.archive.org/web/20090605000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJungle%5D+%5BWeaver%5D) 
-
-24 Cards 
-
-##### Common (34)
-
-9 [Mountain](https://web.archive.org/web/20090605000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 7 [Forest](https://web.archive.org/web/20090605000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 1 [Bloodpyre Elemental](https://web.archive.org/web/20090605000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBloodpyre%5D+%5BElemental%5D) 1 [Jungle Weaver](https://web.archive.org/web/20090605000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJungle%5D+%5BWeaver%5D) 2 [Rip-Clan Crasher](https://web.archive.org/web/20090605000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRip-Clan%5D+%5BCrasher%5D) 1 [Dragonsoul Knight](https://web.archive.org/web/20090605000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDragonsoul%5D+%5BKnight%5D) 1 [Toxic Iguanar](https://web.archive.org/web/20090605000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BToxic%5D+%5BIguanar%5D) 1 [Nacatl Outlander](https://web.archive.org/web/20090605000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNacatl%5D+%5BOutlander%5D) 2 [Rhox Brute](https://web.archive.org/web/20090605000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRhox%5D+%5BBrute%5D) 1 [Soul's Fire](https://web.archive.org/web/20090605000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoul%5D+%5BFire%5D) 1 [Resounding Roar](https://web.archive.org/web/20090605000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BResounding%5D+%5BRoar%5D) 1 [Branching Bolt](https://web.archive.org/web/20090605000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBranching%5D+%5BBolt%5D) 1 [Dark Temper](https://web.archive.org/web/20090605000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDark%5D+%5BTemper%5D) 1 [Maniacal Rage](https://web.archive.org/web/20090605000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BManiacal%5D+%5BRage%5D) 1 [Quenchable Fire](https://web.archive.org/web/20090605000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BQuenchable%5D+%5BFire%5D) 1 [Might of Alara](https://web.archive.org/web/20090605000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMight%5D+%5Bof%5D+%5BAlara%5D) 1 [Colossal Might](https://web.archive.org/web/20090605000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BColossal%5D+%5BMight%5D) 1 [Wildfield Borderpost](https://web.archive.org/web/20090605000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWildfield%5D+%5BBorderpost%5D) 
-
-##### Uncommon (5)
-
-1 [Algae Gharial](https://web.archive.org/web/20090605000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAlgae%5D+%5BGharial%5D) 1 [Gluttonous Slime](https://web.archive.org/web/20090605000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGluttonous%5D+%5BSlime%5D) 1 [Hellkite Hatchling](https://web.archive.org/web/20090605000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHellkite%5D+%5BHatchling%5D) 1 [Marisi's Twinclaws](https://web.archive.org/web/20090605000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMarisi%5D+%5BTwinclaws%5D) 1 [Mage Slayer](https://web.archive.org/web/20090605000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMage%5D+%5BSlayer%5D) 
-
-##### Rare (1)
-
-1 [Minion Reflector](https://web.archive.org/web/20090605000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMinion%5D+%5BReflector%5D) 
-
-40 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-
-[Deal Another Hand](https://web.archive.org/web/20090605000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Soul%27s+Fire)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mage+Slayer)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Algae+Gharial)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-
-a:24:{i:0;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"9";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Mountain";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"7";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Forest";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Bloodpyre Elemental";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Algae Gharial";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Jungle Weaver";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Rip-Clan Crasher";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Dragonsoul Knight";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Toxic Iguanar";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Gluttonous Slime";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Hellkite Hatchling";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Nacatl Outlander";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Rhox Brute";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Marisi's Twinclaws";s:22:"field\_card\_image\_front";a:0:{}}}i:13;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Soul's Fire";s:22:"field\_card\_image\_front";a:0:{}}}i:14;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Resounding Roar";s:22:"field\_card\_image\_front";a:0:{}}}i:15;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Branching Bolt";s:22:"field\_card\_image\_front";a:0:{}}}i:16;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Minion Reflector";s:22:"field\_card\_image\_front";a:0:{}}}i:17;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Dark Temper";s:22:"field\_card\_image\_front";a:0:{}}}i:18;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Maniacal Rage";s:22:"field\_card\_image\_front";a:0:{}}}i:19;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Quenchable Fire";s:22:"field\_card\_image\_front";a:0:{}}}i:20;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Might of Alara";s:22:"field\_card\_image\_front";a:0:{}}}i:21;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Colossal Might";s:22:"field\_card\_image\_front";a:0:{}}}i:22;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Mage Slayer";s:22:"field\_card\_image\_front";a:0:{}}}i:23;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Wildfield Borderpost";s:22:"field\_card\_image\_front";a:0:{}}}}
+<section class="archive-deck" data-deck id="brian_kibler">
+<h2>Brian Kibler</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (40)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (19)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAkrasan%5D+%5BSquire%5D">Akrasan Squire</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMetallurgeon%5D">Metallurgeon</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSigiled%5D+%5BPaladin%5D">Sigiled Paladin</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEsper%5D+%5BBattlemage%5D">Esper Battlemage</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTidehollow%5D+%5BStrix%5D">Tidehollow Strix</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTower%5D+%5BGargoyle%5D">Tower Gargoyle</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFrontline%5D+%5BSage%5D">Frontline Sage</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BParasitic%5D+%5BStrix%5D">Parasitic Strix</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSedraxis%5D+%5BAlchemist%5D">Sedraxis Alchemist</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEsper%5D+%5BCormorants%5D">Esper Cormorants</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEthercaste%5D+%5BKnight%5D">Ethercaste Knight</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGlassdust%5D+%5BHulk%5D">Glassdust Hulk</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArsenal%5D+%5BThresher%5D">Arsenal Thresher</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEsper%5D+%5BStormblade%5D">Esper Stormblade</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEsper%5D+%5BSojourners%5D">Esper Sojourners</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (2)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BExcommunicate%5D">Excommunicate</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (1)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTraumatic%5D+%5BVisions%5D">Traumatic Visions</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (3)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFieldmist%5D+%5BBorderpost%5D">Fieldmist Borderpost</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMistvein%5D+%5BBorderpost%5D">Mistvein Borderpost</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (1)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAngelic%5D+%5BBenediction%5D">Angelic Benediction</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (14)</h4>
+<ul>
+<li data-quantity="5"><span class="archive-deck-quantity">5</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D">Island</a></li>
+<li data-quantity="6"><span class="archive-deck-quantity">6</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D">Plains</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D">Swamp</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
+
+<section class="archive-deck" data-deck id="christophe_huber">
+<h2>Christophe Huber</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (40)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (13)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBloodpyre%5D+%5BElemental%5D">Bloodpyre Elemental</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAlgae%5D+%5BGharial%5D">Algae Gharial</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJungle%5D+%5BWeaver%5D">Jungle Weaver</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRip-Clan%5D+%5BCrasher%5D">Rip-Clan Crasher</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDragonsoul%5D+%5BKnight%5D">Dragonsoul Knight</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BToxic%5D+%5BIguanar%5D">Toxic Iguanar</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGluttonous%5D+%5BSlime%5D">Gluttonous Slime</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHellkite%5D+%5BHatchling%5D">Hellkite Hatchling</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNacatl%5D+%5BOutlander%5D">Nacatl Outlander</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRhox%5D+%5BBrute%5D">Rhox Brute</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMarisi%5D+%5BTwinclaws%5D">Marisi's Twinclaws</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (1)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BQuenchable%5D+%5BFire%5D">Quenchable Fire</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (6)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoul%5D+%5BFire%5D">Soul's Fire</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BResounding%5D+%5BRoar%5D">Resounding Roar</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBranching%5D+%5BBolt%5D">Branching Bolt</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDark%5D+%5BTemper%5D">Dark Temper</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMight%5D+%5Bof%5D+%5BAlara%5D">Might of Alara</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BColossal%5D+%5BMight%5D">Colossal Might</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (3)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMinion%5D+%5BReflector%5D">Minion Reflector</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMage%5D+%5BSlayer%5D">Mage Slayer</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWildfield%5D+%5BBorderpost%5D">Wildfield Borderpost</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (1)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BManiacal%5D+%5BRage%5D">Maniacal Rage</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (16)</h4>
+<ul>
+<li data-quantity="9"><span class="archive-deck-quantity">9</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D">Mountain</a></li>
+<li data-quantity="7"><span class="archive-deck-quantity">7</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D">Forest</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>

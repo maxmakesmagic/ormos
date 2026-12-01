@@ -108,105 +108,70 @@ Ah, Zombies. For years they were an also-ran race. The Merfolk and the Goblins g
 
 *Legions* may have given Zombie decks their most abusive card to date: [Gempalm Polluter](https://web.archive.org/web/20030307000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gempalm+Polluter). When I was building decks for last weekend’s Wizards Invitational, [Gempalm Polluter](https://web.archive.org/web/20030307000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gempalm+Polluter) decks were among my top choices for both constructed formats. In honor of Zombie Week, I think it will be interesting to look at the two Zombie decks that I almost played.
 
-#### Death by Pollution
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (26)
-
-4 [Putrid Imp](https://web.archive.org/web/20030307000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPutrid%5D+%5BImp%5D) 4 [Festering Goblin](https://web.archive.org/web/20030307000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFestering%5D+%5BGoblin%5D) 4 [Shepherd of Rot](https://web.archive.org/web/20030307000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShepherd%5D+%5Bof%5D+%5BRot%5D) 2 [Skinthinner](https://web.archive.org/web/20030307000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkinthinner%5D) 2 [Nantuko Husk](https://web.archive.org/web/20030307000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNantuko%5D+%5BHusk%5D) 4 [Rotlung Reanimator](https://web.archive.org/web/20030307000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRotlung%5D+%5BReanimator%5D) 1 [Graveborn Muse](https://web.archive.org/web/20030307000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGraveborn%5D+%5BMuse%5D) 1 [Noxious Ghoul](https://web.archive.org/web/20030307000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNoxious%5D+%5BGhoul%5D) 4 [Gempalm Polluter](https://web.archive.org/web/20030307000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGempalm%5D+%5BPolluter%5D) 
-
-##### Instant (4)
-
-4 [Smother](https://web.archive.org/web/20030307000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSmother%5D) 
-
-##### Enchantment (3)
-
-2 [Oversold Cemetery](https://web.archive.org/web/20030307000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOversold%5D+%5BCemetery%5D) 1 [Zombie Infestation](https://web.archive.org/web/20030307000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BZombie%5D+%5BInfestation%5D) 
-
-##### Land (23)
-
-4 [Unholy Grotto](https://web.archive.org/web/20030307000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUnholy%5D+%5BGrotto%5D) 19 [Swamp](https://web.archive.org/web/20030307000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 
-
-##### Other (4)
-
-4 Withering Wretch 
-
-60 Cards 
-
-##### Sideboard (15)
-
-2 [Graveborn Muse](https://web.archive.org/web/20030307000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGraveborn%5D+%5BMuse%5D) 1 [Noxious Ghoul](https://web.archive.org/web/20030307000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNoxious%5D+%5BGhoul%5D) 2 [Oversold Cemetery](https://web.archive.org/web/20030307000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOversold%5D+%5BCemetery%5D) 2 [Bane of the Living](https://web.archive.org/web/20030307000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBane%5D+%5Bof%5D+%5Bthe%5D+%5BLiving%5D) 2 [Dirge of Dread](https://web.archive.org/web/20030307000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDirge%5D+%5Bof%5D+%5BDread%5D) 2 [Ghastly Remains](https://web.archive.org/web/20030307000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGhastly%5D+%5BRemains%5D) 4 [Hollow Specter](https://web.archive.org/web/20030307000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHollow%5D+%5BSpecter%5D) 
-
-##### Black (48)
-
-4 [Putrid Imp](https://web.archive.org/web/20030307000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPutrid%5D+%5BImp%5D) 4 [Festering Goblin](https://web.archive.org/web/20030307000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFestering%5D+%5BGoblin%5D) 4 [Shepherd of Rot](https://web.archive.org/web/20030307000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShepherd%5D+%5Bof%5D+%5BRot%5D) 2 [Skinthinner](https://web.archive.org/web/20030307000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkinthinner%5D) 2 [Nantuko Husk](https://web.archive.org/web/20030307000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNantuko%5D+%5BHusk%5D) 4 [Rotlung Reanimator](https://web.archive.org/web/20030307000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRotlung%5D+%5BReanimator%5D) 3 [Graveborn Muse](https://web.archive.org/web/20030307000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGraveborn%5D+%5BMuse%5D) 2 [Noxious Ghoul](https://web.archive.org/web/20030307000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNoxious%5D+%5BGhoul%5D) 4 [Gempalm Polluter](https://web.archive.org/web/20030307000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGempalm%5D+%5BPolluter%5D) 4 [Smother](https://web.archive.org/web/20030307000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSmother%5D) 4 [Oversold Cemetery](https://web.archive.org/web/20030307000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOversold%5D+%5BCemetery%5D) 1 [Zombie Infestation](https://web.archive.org/web/20030307000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BZombie%5D+%5BInfestation%5D) 2 [Bane of the Living](https://web.archive.org/web/20030307000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBane%5D+%5Bof%5D+%5Bthe%5D+%5BLiving%5D) 2 [Dirge of Dread](https://web.archive.org/web/20030307000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDirge%5D+%5Bof%5D+%5BDread%5D) 2 [Ghastly Remains](https://web.archive.org/web/20030307000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGhastly%5D+%5BRemains%5D) 4 [Hollow Specter](https://web.archive.org/web/20030307000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHollow%5D+%5BSpecter%5D) 
-
-##### Colorless (27)
-
-4 [Unholy Grotto](https://web.archive.org/web/20030307000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUnholy%5D+%5BGrotto%5D) 19 [Swamp](https://web.archive.org/web/20030307000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 4 Withering Wretch 
-
-75 Cards 
-
-##### 1 (8)
-
-4 [Putrid Imp](https://web.archive.org/web/20030307000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPutrid%5D+%5BImp%5D) 4 [Festering Goblin](https://web.archive.org/web/20030307000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFestering%5D+%5BGoblin%5D) 
-
-##### 2 (15)
-
-4 [Shepherd of Rot](https://web.archive.org/web/20030307000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShepherd%5D+%5Bof%5D+%5BRot%5D) 2 [Skinthinner](https://web.archive.org/web/20030307000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkinthinner%5D) 4 [Smother](https://web.archive.org/web/20030307000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSmother%5D) 4 [Oversold Cemetery](https://web.archive.org/web/20030307000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOversold%5D+%5BCemetery%5D) 1 [Zombie Infestation](https://web.archive.org/web/20030307000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BZombie%5D+%5BInfestation%5D) 
-
-##### 3 (14)
-
-2 [Nantuko Husk](https://web.archive.org/web/20030307000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNantuko%5D+%5BHusk%5D) 4 [Rotlung Reanimator](https://web.archive.org/web/20030307000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRotlung%5D+%5BReanimator%5D) 2 [Dirge of Dread](https://web.archive.org/web/20030307000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDirge%5D+%5Bof%5D+%5BDread%5D) 2 [Ghastly Remains](https://web.archive.org/web/20030307000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGhastly%5D+%5BRemains%5D) 4 [Hollow Specter](https://web.archive.org/web/20030307000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHollow%5D+%5BSpecter%5D) 
-
-##### 4 (5)
-
-3 [Graveborn Muse](https://web.archive.org/web/20030307000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGraveborn%5D+%5BMuse%5D) 2 [Bane of the Living](https://web.archive.org/web/20030307000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBane%5D+%5Bof%5D+%5Bthe%5D+%5BLiving%5D) 
-
-##### 5 (2)
-
-2 [Noxious Ghoul](https://web.archive.org/web/20030307000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNoxious%5D+%5BGhoul%5D) 
-
-##### 6 (4)
-
-4 [Gempalm Polluter](https://web.archive.org/web/20030307000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGempalm%5D+%5BPolluter%5D) 
-
-48 Cards 
-
-##### Common (45)
-
-19 [Swamp](https://web.archive.org/web/20030307000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 4 [Putrid Imp](https://web.archive.org/web/20030307000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPutrid%5D+%5BImp%5D) 4 [Festering Goblin](https://web.archive.org/web/20030307000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFestering%5D+%5BGoblin%5D) 4 [Shepherd of Rot](https://web.archive.org/web/20030307000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShepherd%5D+%5Bof%5D+%5BRot%5D) 4 Withering Wretch 2 [Skinthinner](https://web.archive.org/web/20030307000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkinthinner%5D) 2 [Nantuko Husk](https://web.archive.org/web/20030307000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNantuko%5D+%5BHusk%5D) 4 [Gempalm Polluter](https://web.archive.org/web/20030307000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGempalm%5D+%5BPolluter%5D) 2 [Dirge of Dread](https://web.archive.org/web/20030307000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDirge%5D+%5Bof%5D+%5BDread%5D) 
-
-##### Uncommon (7)
-
-2 [Noxious Ghoul](https://web.archive.org/web/20030307000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNoxious%5D+%5BGhoul%5D) 4 [Smother](https://web.archive.org/web/20030307000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSmother%5D) 1 [Zombie Infestation](https://web.archive.org/web/20030307000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BZombie%5D+%5BInfestation%5D) 
-
-##### Rare (23)
-
-4 [Unholy Grotto](https://web.archive.org/web/20030307000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUnholy%5D+%5BGrotto%5D) 4 [Rotlung Reanimator](https://web.archive.org/web/20030307000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRotlung%5D+%5BReanimator%5D) 3 [Graveborn Muse](https://web.archive.org/web/20030307000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGraveborn%5D+%5BMuse%5D) 4 [Oversold Cemetery](https://web.archive.org/web/20030307000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOversold%5D+%5BCemetery%5D) 2 [Bane of the Living](https://web.archive.org/web/20030307000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBane%5D+%5Bof%5D+%5Bthe%5D+%5BLiving%5D) 2 [Ghastly Remains](https://web.archive.org/web/20030307000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGhastly%5D+%5BRemains%5D) 4 [Hollow Specter](https://web.archive.org/web/20030307000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHollow%5D+%5BSpecter%5D) 
-
-75 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Unholy+Grotto)
-
-[Deal Another Hand](https://web.archive.org/web/20030307000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Smother)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Rotlung+Reanimator)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Unholy+Grotto)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Putrid+Imp)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Unholy+Grotto)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Festering+Goblin)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-
-a:19:{i:0;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Unholy Grotto";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"19";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:5:"Swamp";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Putrid Imp";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Festering Goblin";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Shepherd of Rot";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:5:"Other";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";N;s:22:"field\_card\_image\_front";N;}}i:6;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Skinthinner";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Nantuko Husk";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Rotlung Reanimator";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Graveborn Muse";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Noxious Ghoul";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Gempalm Polluter";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:7:"Smother";s:22:"field\_card\_image\_front";a:0:{}}}i:13;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Oversold Cemetery";s:22:"field\_card\_image\_front";a:0:{}}}i:14;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Zombie Infestation";s:22:"field\_card\_image\_front";a:0:{}}}i:15;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Bane of the Living";s:22:"field\_card\_image\_front";a:0:{}}}i:16;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Dirge of Dread";s:22:"field\_card\_image\_front";a:0:{}}}i:17;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Ghastly Remains";s:22:"field\_card\_image\_front";a:0:{}}}i:18;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Hollow Specter";s:22:"field\_card\_image\_front";a:0:{}}}} 
+<section class="archive-deck" data-deck id="death_by_pollution">
+<h2>Death by Pollution</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (26)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPutrid%5D+%5BImp%5D">Putrid Imp</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFestering%5D+%5BGoblin%5D">Festering Goblin</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShepherd%5D+%5Bof%5D+%5BRot%5D">Shepherd of Rot</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkinthinner%5D">Skinthinner</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNantuko%5D+%5BHusk%5D">Nantuko Husk</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRotlung%5D+%5BReanimator%5D">Rotlung Reanimator</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGraveborn%5D+%5BMuse%5D">Graveborn Muse</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNoxious%5D+%5BGhoul%5D">Noxious Ghoul</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGempalm%5D+%5BPolluter%5D">Gempalm Polluter</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSmother%5D">Smother</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (3)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOversold%5D+%5BCemetery%5D">Oversold Cemetery</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BZombie%5D+%5BInfestation%5D">Zombie Infestation</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (23)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUnholy%5D+%5BGrotto%5D">Unholy Grotto</a></li>
+<li data-quantity="19"><span class="archive-deck-quantity">19</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D">Swamp</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Other (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Withering+Wretch">Withering Wretch</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (15)</h3>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGraveborn%5D+%5BMuse%5D">Graveborn Muse</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNoxious%5D+%5BGhoul%5D">Noxious Ghoul</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOversold%5D+%5BCemetery%5D">Oversold Cemetery</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBane%5D+%5Bof%5D+%5Bthe%5D+%5BLiving%5D">Bane of the Living</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDirge%5D+%5Bof%5D+%5BDread%5D">Dirge of Dread</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGhastly%5D+%5BRemains%5D">Ghastly Remains</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHollow%5D+%5BSpecter%5D">Hollow Specter</a></li>
+</ul>
+</div>
+</div>
+</div>
+</section>
 
 This Zombie deck will sometimes come out of the gates like a reasonable beatdown deck, but these weenies just aren’t as good as what you can get in the real beatdown colors and they can’t usually deal 20. That’s when the real strength of the deck kicks in: [Shepherd of Rot](https://web.archive.org/web/20030307000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shepherd+of+Rot) and [Gempalm Polluter](https://web.archive.org/web/20030307000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gempalm+Polluter). This deck causes opponents to lose a remarkable amount of life and the Polluter is not just a cantrip, not just uncounterable, but it’s also really easy to get it back by using [Unholy Grotto](https://web.archive.org/web/20030307000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Unholy+Grotto).
 
@@ -218,93 +183,45 @@ The other reason I chose not to run Zombies is that I couldn’t bring myself to
 
 The other zombie deck I built for the Invitational was for Tribal Wars.
 
-#### 36 Zombies
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (36)
-
-4 [Maggot Carrier](https://web.archive.org/web/20030307000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMaggot%5D+%5BCarrier%5D) 4 [Festering Goblin](https://web.archive.org/web/20030307000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFestering%5D+%5BGoblin%5D) 4 [Shepherd of Rot](https://web.archive.org/web/20030307000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShepherd%5D+%5Bof%5D+%5BRot%5D) 3 [Skinthinner](https://web.archive.org/web/20030307000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkinthinner%5D) 4 [Withered Wretch](https://web.archive.org/web/20030307000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWithered%5D+%5BWretch%5D) 4 [Lord of the Undead](https://web.archive.org/web/20030307000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLord%5D+%5Bof%5D+%5Bthe%5D+%5BUndead%5D) 4 [Rotlung Reanimator](https://web.archive.org/web/20030307000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRotlung%5D+%5BReanimator%5D) 2 [Ghastly Remains](https://web.archive.org/web/20030307000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGhastly%5D+%5BRemains%5D) 1 [Gravedigger](https://web.archive.org/web/20030307000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGravedigger%5D) 2 [Noxious Ghoul](https://web.archive.org/web/20030307000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNoxious%5D+%5BGhoul%5D) 4 [Gempalm Polluter](https://web.archive.org/web/20030307000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGempalm%5D+%5BPolluter%5D) 
-
-##### Sorcery (1)
-
-1 [Dirge of Dread](https://web.archive.org/web/20030307000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDirge%5D+%5Bof%5D+%5BDread%5D) 
-
-##### Land (23)
-
-19 [Swamp](https://web.archive.org/web/20030307000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 4 [Unholy Grotto](https://web.archive.org/web/20030307000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUnholy%5D+%5BGrotto%5D) 
-
-60 Cards 
-
-##### Black (37)
-
-4 [Maggot Carrier](https://web.archive.org/web/20030307000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMaggot%5D+%5BCarrier%5D) 4 [Festering Goblin](https://web.archive.org/web/20030307000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFestering%5D+%5BGoblin%5D) 4 [Shepherd of Rot](https://web.archive.org/web/20030307000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShepherd%5D+%5Bof%5D+%5BRot%5D) 3 [Skinthinner](https://web.archive.org/web/20030307000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkinthinner%5D) 4 [Withered Wretch](https://web.archive.org/web/20030307000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWithered%5D+%5BWretch%5D) 4 [Lord of the Undead](https://web.archive.org/web/20030307000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLord%5D+%5Bof%5D+%5Bthe%5D+%5BUndead%5D) 4 [Rotlung Reanimator](https://web.archive.org/web/20030307000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRotlung%5D+%5BReanimator%5D) 2 [Ghastly Remains](https://web.archive.org/web/20030307000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGhastly%5D+%5BRemains%5D) 1 [Gravedigger](https://web.archive.org/web/20030307000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGravedigger%5D) 2 [Noxious Ghoul](https://web.archive.org/web/20030307000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNoxious%5D+%5BGhoul%5D) 4 [Gempalm Polluter](https://web.archive.org/web/20030307000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGempalm%5D+%5BPolluter%5D) 1 [Dirge of Dread](https://web.archive.org/web/20030307000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDirge%5D+%5Bof%5D+%5BDread%5D) 
-
-##### Colorless (23)
-
-19 [Swamp](https://web.archive.org/web/20030307000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 4 [Unholy Grotto](https://web.archive.org/web/20030307000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUnholy%5D+%5BGrotto%5D) 
-
-60 Cards 
-
-##### 1 (8)
-
-4 [Maggot Carrier](https://web.archive.org/web/20030307000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMaggot%5D+%5BCarrier%5D) 4 [Festering Goblin](https://web.archive.org/web/20030307000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFestering%5D+%5BGoblin%5D) 
-
-##### 2 (11)
-
-4 [Shepherd of Rot](https://web.archive.org/web/20030307000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShepherd%5D+%5Bof%5D+%5BRot%5D) 3 [Skinthinner](https://web.archive.org/web/20030307000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkinthinner%5D) 4 [Withered Wretch](https://web.archive.org/web/20030307000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWithered%5D+%5BWretch%5D) 
-
-##### 3 (11)
-
-4 [Lord of the Undead](https://web.archive.org/web/20030307000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLord%5D+%5Bof%5D+%5Bthe%5D+%5BUndead%5D) 4 [Rotlung Reanimator](https://web.archive.org/web/20030307000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRotlung%5D+%5BReanimator%5D) 2 [Ghastly Remains](https://web.archive.org/web/20030307000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGhastly%5D+%5BRemains%5D) 1 [Dirge of Dread](https://web.archive.org/web/20030307000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDirge%5D+%5Bof%5D+%5BDread%5D) 
-
-##### 4 (1)
-
-1 [Gravedigger](https://web.archive.org/web/20030307000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGravedigger%5D) 
-
-##### 5 (2)
-
-2 [Noxious Ghoul](https://web.archive.org/web/20030307000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNoxious%5D+%5BGhoul%5D) 
-
-##### 6 (4)
-
-4 [Gempalm Polluter](https://web.archive.org/web/20030307000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGempalm%5D+%5BPolluter%5D) 
-
-37 Cards 
-
-##### Common (39)
-
-19 [Swamp](https://web.archive.org/web/20030307000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 4 [Maggot Carrier](https://web.archive.org/web/20030307000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMaggot%5D+%5BCarrier%5D) 4 [Festering Goblin](https://web.archive.org/web/20030307000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFestering%5D+%5BGoblin%5D) 4 [Shepherd of Rot](https://web.archive.org/web/20030307000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShepherd%5D+%5Bof%5D+%5BRot%5D) 3 [Skinthinner](https://web.archive.org/web/20030307000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkinthinner%5D) 4 [Gempalm Polluter](https://web.archive.org/web/20030307000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGempalm%5D+%5BPolluter%5D) 1 [Dirge of Dread](https://web.archive.org/web/20030307000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDirge%5D+%5Bof%5D+%5BDread%5D) 
-
-##### Uncommon (7)
-
-4 [Withered Wretch](https://web.archive.org/web/20030307000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWithered%5D+%5BWretch%5D) 1 [Gravedigger](https://web.archive.org/web/20030307000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGravedigger%5D) 2 [Noxious Ghoul](https://web.archive.org/web/20030307000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNoxious%5D+%5BGhoul%5D) 
-
-##### Rare (14)
-
-4 [Unholy Grotto](https://web.archive.org/web/20030307000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUnholy%5D+%5BGrotto%5D) 4 [Lord of the Undead](https://web.archive.org/web/20030307000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLord%5D+%5Bof%5D+%5Bthe%5D+%5BUndead%5D) 4 [Rotlung Reanimator](https://web.archive.org/web/20030307000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRotlung%5D+%5BReanimator%5D) 2 [Ghastly Remains](https://web.archive.org/web/20030307000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGhastly%5D+%5BRemains%5D) 
-
-60 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-
-[Deal Another Hand](https://web.archive.org/web/20030307000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Rotlung+Reanimator)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Shepherd+of+Rot)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Shepherd+of+Rot)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Lord+of+the+Undead)
-
-a:14:{i:0;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"19";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:5:"Swamp";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Unholy Grotto";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Maggot Carrier";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Festering Goblin";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Shepherd of Rot";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Skinthinner";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Withered Wretch";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Lord of the Undead";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Rotlung Reanimator";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Ghastly Remains";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Gravedigger";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Noxious Ghoul";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Gempalm Polluter";s:22:"field\_card\_image\_front";a:0:{}}}i:13;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Dirge of Dread";s:22:"field\_card\_image\_front";a:0:{}}}} 
+<section class="archive-deck" data-deck id="_zombies">
+<h2>36 Zombies</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (36)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMaggot%5D+%5BCarrier%5D">Maggot Carrier</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFestering%5D+%5BGoblin%5D">Festering Goblin</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShepherd%5D+%5Bof%5D+%5BRot%5D">Shepherd of Rot</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkinthinner%5D">Skinthinner</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWithered%5D+%5BWretch%5D">Withered Wretch</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLord%5D+%5Bof%5D+%5Bthe%5D+%5BUndead%5D">Lord of the Undead</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRotlung%5D+%5BReanimator%5D">Rotlung Reanimator</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGhastly%5D+%5BRemains%5D">Ghastly Remains</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGravedigger%5D">Gravedigger</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNoxious%5D+%5BGhoul%5D">Noxious Ghoul</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGempalm%5D+%5BPolluter%5D">Gempalm Polluter</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (1)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDirge%5D+%5Bof%5D+%5BDread%5D">Dirge of Dread</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (23)</h4>
+<ul>
+<li data-quantity="19"><span class="archive-deck-quantity">19</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D">Swamp</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUnholy%5D+%5BGrotto%5D">Unholy Grotto</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 The *Invasion* block is legal in Tribal Wars so I was able to upgrade my 1-drop to [Maggot Carrier](https://web.archive.org/web/20030307000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Maggot+Carrier), which is much better than [Putrid Imp](https://web.archive.org/web/20030307000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Putrid+Imp). That one point of loss of life adds up, especially in a deck with [Shepherd of Rot](https://web.archive.org/web/20030307000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shepherd+of+Rot). Using [Unholy Grotto](https://web.archive.org/web/20030307000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Unholy+Grotto) to recurse [Maggot Carrier](https://web.archive.org/web/20030307000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Maggot+Carrier)s won me more games than I expected during playtesting. I still wish there was something better and hey, who knows, maybe a future set will give Zombie decks an even better 1-drop.
 

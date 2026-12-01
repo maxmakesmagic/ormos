@@ -81,97 +81,62 @@ First up is Teferi. What do I consider fair game for a Teferi deck? Clearly, any
 
 The total card pool I could pull together included 33 monuments to the life of this fire-prone, island-ruining, time-experimenting ex-mischievous student. A Teferi deck could skew heavily toward phasing effects (did I mention island-ruining and time-experimenting?), but I chose a more controllish path. 
 
-#### Teferi Ride
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (11)
-
-4 [Disruptive Student](https://web.archive.org/web/20040715000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDisruptive%5D+%5BStudent%5D) 4 [Rainbow Efreet](https://web.archive.org/web/20040715000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRainbow%5D+%5BEfreet%5D) 2 [Teferi's Drake](https://web.archive.org/web/20040715000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTeferi%5D+%5BDrake%5D) 1 [Teferi's Imp](https://web.archive.org/web/20040715000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTeferi%5D+%5BImp%5D) 
-
-##### Sorcery (3)
-
-3 [Wash Out](https://web.archive.org/web/20040715000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWash%5D+%5BOut%5D) 
-
-##### Instant (8)
-
-4 [Exclude](https://web.archive.org/web/20040715000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BExclude%5D) 4 [Impulse](https://web.archive.org/web/20040715000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BImpulse%5D) 
-
-##### Enchantment (8)
-
-1 [Excavation](https://web.archive.org/web/20040715000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BExcavation%5D) 2 [Hermetic Study](https://web.archive.org/web/20040715000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHermetic%5D+%5BStudy%5D) 2 [Teferi's Curse](https://web.archive.org/web/20040715000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTeferi%5D+%5BCurse%5D) 3 [Vanishing](https://web.archive.org/web/20040715000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVanishing%5D) 
-
-##### Land (24)
-
-23 [Island](https://web.archive.org/web/20040715000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 1 [Teferi's Isle](https://web.archive.org/web/20040715000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTeferi%5D+%5BIsle%5D) 
-
-##### Other (7)
-
-2 Confiscate (Urza's Saga) 3 Disrupt (Invasion) 2 Spite/Malice 
-
-61 Cards 
-
-##### Blue (30)
-
-4 [Disruptive Student](https://web.archive.org/web/20040715000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDisruptive%5D+%5BStudent%5D) 4 [Rainbow Efreet](https://web.archive.org/web/20040715000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRainbow%5D+%5BEfreet%5D) 2 [Teferi's Drake](https://web.archive.org/web/20040715000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTeferi%5D+%5BDrake%5D) 1 [Teferi's Imp](https://web.archive.org/web/20040715000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTeferi%5D+%5BImp%5D) 1 [Excavation](https://web.archive.org/web/20040715000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BExcavation%5D) 4 [Exclude](https://web.archive.org/web/20040715000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BExclude%5D) 2 [Hermetic Study](https://web.archive.org/web/20040715000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHermetic%5D+%5BStudy%5D) 4 [Impulse](https://web.archive.org/web/20040715000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BImpulse%5D) 2 [Teferi's Curse](https://web.archive.org/web/20040715000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTeferi%5D+%5BCurse%5D) 3 [Vanishing](https://web.archive.org/web/20040715000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVanishing%5D) 3 [Wash Out](https://web.archive.org/web/20040715000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWash%5D+%5BOut%5D) 
-
-##### Colorless (31)
-
-23 [Island](https://web.archive.org/web/20040715000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 1 [Teferi's Isle](https://web.archive.org/web/20040715000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTeferi%5D+%5BIsle%5D) 2 Confiscate (Urza's Saga) 3 Disrupt (Invasion) 2 Spite/Malice 
-
-61 Cards 
-
-##### 1 (3)
-
-3 [Vanishing](https://web.archive.org/web/20040715000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVanishing%5D) 
-
-##### 2 (9)
-
-1 [Excavation](https://web.archive.org/web/20040715000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BExcavation%5D) 2 [Hermetic Study](https://web.archive.org/web/20040715000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHermetic%5D+%5BStudy%5D) 4 [Impulse](https://web.archive.org/web/20040715000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BImpulse%5D) 2 [Teferi's Curse](https://web.archive.org/web/20040715000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTeferi%5D+%5BCurse%5D) 
-
-##### 3 (11)
-
-4 [Disruptive Student](https://web.archive.org/web/20040715000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDisruptive%5D+%5BStudent%5D) 2 [Teferi's Drake](https://web.archive.org/web/20040715000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTeferi%5D+%5BDrake%5D) 1 [Teferi's Imp](https://web.archive.org/web/20040715000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTeferi%5D+%5BImp%5D) 4 [Exclude](https://web.archive.org/web/20040715000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BExclude%5D) 
-
-##### 4 (7)
-
-4 [Rainbow Efreet](https://web.archive.org/web/20040715000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRainbow%5D+%5BEfreet%5D) 3 [Wash Out](https://web.archive.org/web/20040715000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWash%5D+%5BOut%5D) 
-
-30 Cards 
-
-##### Common (47)
-
-23 [Island](https://web.archive.org/web/20040715000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 4 [Disruptive Student](https://web.archive.org/web/20040715000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDisruptive%5D+%5BStudent%5D) 2 [Teferi's Drake](https://web.archive.org/web/20040715000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTeferi%5D+%5BDrake%5D) 2 Confiscate (Urza's Saga) 3 Disrupt (Invasion) 2 [Hermetic Study](https://web.archive.org/web/20040715000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHermetic%5D+%5BStudy%5D) 4 [Impulse](https://web.archive.org/web/20040715000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BImpulse%5D) 2 Spite/Malice 2 [Teferi's Curse](https://web.archive.org/web/20040715000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTeferi%5D+%5BCurse%5D) 3 [Vanishing](https://web.archive.org/web/20040715000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVanishing%5D) 
-
-##### Uncommon (8)
-
-1 [Excavation](https://web.archive.org/web/20040715000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BExcavation%5D) 4 [Exclude](https://web.archive.org/web/20040715000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BExclude%5D) 3 [Wash Out](https://web.archive.org/web/20040715000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWash%5D+%5BOut%5D) 
-
-##### Rare (6)
-
-1 [Teferi's Isle](https://web.archive.org/web/20040715000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTeferi%5D+%5BIsle%5D) 4 [Rainbow Efreet](https://web.archive.org/web/20040715000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRainbow%5D+%5BEfreet%5D) 1 [Teferi's Imp](https://web.archive.org/web/20040715000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTeferi%5D+%5BImp%5D) 
-
-61 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-
-[Deal Another Hand](https://web.archive.org/web/20040715000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Impulse)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Exclude)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Teferi%27s+Drake)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Rainbow+Efreet)
-
-a:16:{i:0;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"23";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Island";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Teferi's Isle";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Disruptive Student";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Rainbow Efreet";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Teferi's Drake";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Teferi's Imp";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:5:"Other";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";N;s:22:"field\_card\_image\_front";N;}}i:7;O:8:"stdClass":3:{s:4:"type";s:5:"Other";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";N;s:22:"field\_card\_image\_front";N;}}i:8;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Excavation";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:7:"Exclude";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Hermetic Study";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:7:"Impulse";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:5:"Other";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";N;s:22:"field\_card\_image\_front";N;}}i:13;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Teferi's Curse";s:22:"field\_card\_image\_front";a:0:{}}}i:14;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Vanishing";s:22:"field\_card\_image\_front";a:0:{}}}i:15;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Wash Out";s:22:"field\_card\_image\_front";a:0:{}}}} 
+<section class="archive-deck" data-deck id="teferi_ride">
+<h2>Teferi Ride</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (61)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (11)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDisruptive%5D+%5BStudent%5D">Disruptive Student</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRainbow%5D+%5BEfreet%5D">Rainbow Efreet</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTeferi%5D+%5BDrake%5D">Teferi's Drake</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTeferi%5D+%5BImp%5D">Teferi's Imp</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (3)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWash%5D+%5BOut%5D">Wash Out</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (8)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BExclude%5D">Exclude</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BImpulse%5D">Impulse</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (8)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BExcavation%5D">Excavation</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHermetic%5D+%5BStudy%5D">Hermetic Study</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTeferi%5D+%5BCurse%5D">Teferi's Curse</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVanishing%5D">Vanishing</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (24)</h4>
+<ul>
+<li data-quantity="23"><span class="archive-deck-quantity">23</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D">Island</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTeferi%5D+%5BIsle%5D">Teferi's Isle</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Other (7)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Confiscate+%28Urza%27s+Saga%29">Confiscate (Urza's Saga)</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Disrupt+%28Invasion%29">Disrupt (Invasion)</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Spite%2FMalice">Spite/Malice</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 Some countermagic. Some creature control in the form of bounce, phasing, and even theft. Some very annoying creatures. And even a little bit of card filtration and direct damage.
 
@@ -187,105 +152,63 @@ I went a different direction, and chose an entity that is more of a god than a c
 
 As a god, Gaea never appears in card art, so for this deck I had to stick to cards that contain references in either the name or flavor text. Luckily, there are plenty, and even more luckily, they're synergistic. Sort of. One group of Gaea cards ([Gaea's Might](https://web.archive.org/web/20040715000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gaea%27s+Might), [Gaea's Balance](https://web.archive.org/web/20040715000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gaea%27s+Balance), and [Pulse of Llanowar](https://web.archive.org/web/20040715000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pulse+of+Llanowar)) encourages 5-color decks. Another group ([Gaea's Liege](https://web.archive.org/web/20040715000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gaea%27s+Liege), [Gaea's Bounty](https://web.archive.org/web/20040715000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gaea%27s+Bounty), [Gaea's Touch](https://web.archive.org/web/20040715000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gaea%27s+Touch), the *Seventh Edition* [blanchwood armor](https://web.archive.org/web/20040715000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=blanchwood%2Barmor), and even [Child of Gaea](https://web.archive.org/web/20040715000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Child+of+Gaea)) strongly encourages monogreen play. I went with the latter plan. [Gaea's Liege](https://web.archive.org/web/20040715000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gaea%27s+Liege) was one of my favorite creatures ten years ago, so I had to go the mega-Forest route. Either the mana acceleration or the [Elvish Piper](https://web.archive.org/web/20040715000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Elvish+Piper)s should let me get out my giant creatures relatively quickly—and even the small creatures, when suited up with the Armor or [Gaea's Embrace](https://web.archive.org/web/20040715000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gaea%27s+Embrace), become giants in their own right.
 
-#### We'll Have a Gaea Old Time
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (16)
-
-4 [Child of Gaea](https://web.archive.org/web/20040715000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChild%5D+%5Bof%5D+%5BGaea%5D) 2 [Elvish Piper](https://web.archive.org/web/20040715000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElvish%5D+%5BPiper%5D) 1 [Gaea's Avenger](https://web.archive.org/web/20040715000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGaea%5D+%5BAvenger%5D) 4 [Gaea's Herald](https://web.archive.org/web/20040715000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGaea%5D+%5BHerald%5D) 3 [Gaea's Liege](https://web.archive.org/web/20040715000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGaea%5D+%5BLiege%5D) 2 [Kavu Chameleon](https://web.archive.org/web/20040715000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKavu%5D+%5BChameleon%5D) 
-
-##### Sorcery (8)
-
-1 [Gaea's Blessing](https://web.archive.org/web/20040715000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGaea%5D+%5BBlessing%5D) 4 [Gaea's Bounty](https://web.archive.org/web/20040715000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGaea%5D+%5BBounty%5D) 1 [Rofellos's Gift](https://web.archive.org/web/20040715000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRofellos%5D+%5BGift%5D) 2 [Whirlwind](https://web.archive.org/web/20040715000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWhirlwind%5D) 
-
-##### Instant (2)
-
-2 [Tangle](https://web.archive.org/web/20040715000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTangle%5D) 
-
-##### Enchantment (4)
-
-2 [Gaea's Embrace](https://web.archive.org/web/20040715000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGaea%5D+%5BEmbrace%5D) 2 [Gaea's Touch](https://web.archive.org/web/20040715000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGaea%5D+%5BTouch%5D) 
-
-##### Land (24)
-
-23 [Forest](https://web.archive.org/web/20040715000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 1 [Gaea's Cradle](https://web.archive.org/web/20040715000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGaea%5D+%5BCradle%5D) 
-
-##### Other (6)
-
-2 Gang of Elk (Urza's Legacy) 4 Blanchwood Armor (Seventh Edition) 
-
-60 Cards 
-
-##### Green (30)
-
-4 [Child of Gaea](https://web.archive.org/web/20040715000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChild%5D+%5Bof%5D+%5BGaea%5D) 2 [Elvish Piper](https://web.archive.org/web/20040715000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElvish%5D+%5BPiper%5D) 1 [Gaea's Avenger](https://web.archive.org/web/20040715000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGaea%5D+%5BAvenger%5D) 4 [Gaea's Herald](https://web.archive.org/web/20040715000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGaea%5D+%5BHerald%5D) 3 [Gaea's Liege](https://web.archive.org/web/20040715000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGaea%5D+%5BLiege%5D) 2 [Kavu Chameleon](https://web.archive.org/web/20040715000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKavu%5D+%5BChameleon%5D) 1 [Gaea's Blessing](https://web.archive.org/web/20040715000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGaea%5D+%5BBlessing%5D) 4 [Gaea's Bounty](https://web.archive.org/web/20040715000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGaea%5D+%5BBounty%5D) 2 [Gaea's Embrace](https://web.archive.org/web/20040715000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGaea%5D+%5BEmbrace%5D) 2 [Gaea's Touch](https://web.archive.org/web/20040715000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGaea%5D+%5BTouch%5D) 1 [Rofellos's Gift](https://web.archive.org/web/20040715000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRofellos%5D+%5BGift%5D) 2 [Tangle](https://web.archive.org/web/20040715000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTangle%5D) 2 [Whirlwind](https://web.archive.org/web/20040715000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWhirlwind%5D) 
-
-##### Colorless (30)
-
-23 [Forest](https://web.archive.org/web/20040715000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 1 [Gaea's Cradle](https://web.archive.org/web/20040715000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGaea%5D+%5BCradle%5D) 2 Gang of Elk (Urza's Legacy) 4 Blanchwood Armor (Seventh Edition) 
-
-60 Cards 
-
-##### 1 (1)
-
-1 [Rofellos's Gift](https://web.archive.org/web/20040715000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRofellos%5D+%5BGift%5D) 
-
-##### 2 (9)
-
-4 [Gaea's Herald](https://web.archive.org/web/20040715000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGaea%5D+%5BHerald%5D) 1 [Gaea's Blessing](https://web.archive.org/web/20040715000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGaea%5D+%5BBlessing%5D) 2 [Gaea's Touch](https://web.archive.org/web/20040715000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGaea%5D+%5BTouch%5D) 2 [Tangle](https://web.archive.org/web/20040715000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTangle%5D) 
-
-##### 3 (5)
-
-1 [Gaea's Avenger](https://web.archive.org/web/20040715000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGaea%5D+%5BAvenger%5D) 4 [Gaea's Bounty](https://web.archive.org/web/20040715000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGaea%5D+%5BBounty%5D) 
-
-##### 4 (6)
-
-2 [Elvish Piper](https://web.archive.org/web/20040715000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElvish%5D+%5BPiper%5D) 2 [Gaea's Embrace](https://web.archive.org/web/20040715000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGaea%5D+%5BEmbrace%5D) 2 [Whirlwind](https://web.archive.org/web/20040715000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWhirlwind%5D) 
-
-##### 5 (2)
-
-2 [Kavu Chameleon](https://web.archive.org/web/20040715000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKavu%5D+%5BChameleon%5D) 
-
-##### 6 (7)
-
-4 [Child of Gaea](https://web.archive.org/web/20040715000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChild%5D+%5Bof%5D+%5BGaea%5D) 3 [Gaea's Liege](https://web.archive.org/web/20040715000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGaea%5D+%5BLiege%5D) 
-
-30 Cards 
-
-##### Common (39)
-
-23 [Forest](https://web.archive.org/web/20040715000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 3 [Gaea's Liege](https://web.archive.org/web/20040715000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGaea%5D+%5BLiege%5D) 2 Gang of Elk (Urza's Legacy) 4 Blanchwood Armor (Seventh Edition) 4 [Gaea's Bounty](https://web.archive.org/web/20040715000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGaea%5D+%5BBounty%5D) 1 [Rofellos's Gift](https://web.archive.org/web/20040715000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRofellos%5D+%5BGift%5D) 2 [Tangle](https://web.archive.org/web/20040715000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTangle%5D) 
-
-##### Uncommon (8)
-
-1 [Gaea's Avenger](https://web.archive.org/web/20040715000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGaea%5D+%5BAvenger%5D) 2 [Kavu Chameleon](https://web.archive.org/web/20040715000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKavu%5D+%5BChameleon%5D) 1 [Gaea's Blessing](https://web.archive.org/web/20040715000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGaea%5D+%5BBlessing%5D) 2 [Gaea's Embrace](https://web.archive.org/web/20040715000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGaea%5D+%5BEmbrace%5D) 2 [Gaea's Touch](https://web.archive.org/web/20040715000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGaea%5D+%5BTouch%5D) 
-
-##### Rare (13)
-
-1 [Gaea's Cradle](https://web.archive.org/web/20040715000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGaea%5D+%5BCradle%5D) 4 [Child of Gaea](https://web.archive.org/web/20040715000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChild%5D+%5Bof%5D+%5BGaea%5D) 2 [Elvish Piper](https://web.archive.org/web/20040715000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElvish%5D+%5BPiper%5D) 4 [Gaea's Herald](https://web.archive.org/web/20040715000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGaea%5D+%5BHerald%5D) 2 [Whirlwind](https://web.archive.org/web/20040715000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWhirlwind%5D) 
-
-60 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-
-[Deal Another Hand](https://web.archive.org/web/20040715000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Gaea%27s+Bounty)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Tangle)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Gaea%27s+Bounty)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Tangle)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Elvish+Piper)
-
-a:17:{i:0;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"23";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Forest";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Gaea's Cradle";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Child of Gaea";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Elvish Piper";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Gaea's Avenger";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Gaea's Herald";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Gaea's Liege";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:5:"Other";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";N;s:22:"field\_card\_image\_front";N;}}i:8;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Kavu Chameleon";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:5:"Other";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";N;s:22:"field\_card\_image\_front";N;}}i:10;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Gaea's Blessing";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Gaea's Bounty";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Gaea's Embrace";s:22:"field\_card\_image\_front";a:0:{}}}i:13;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Gaea's Touch";s:22:"field\_card\_image\_front";a:0:{}}}i:14;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Rofellos's Gift";s:22:"field\_card\_image\_front";a:0:{}}}i:15;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Tangle";s:22:"field\_card\_image\_front";a:0:{}}}i:16;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Whirlwind";s:22:"field\_card\_image\_front";a:0:{}}}} 
+<section class="archive-deck" data-deck id="well_have_a_gaea_old_time">
+<h2>We'll Have a Gaea Old Time</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (16)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChild%5D+%5Bof%5D+%5BGaea%5D">Child of Gaea</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElvish%5D+%5BPiper%5D">Elvish Piper</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGaea%5D+%5BAvenger%5D">Gaea's Avenger</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGaea%5D+%5BHerald%5D">Gaea's Herald</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGaea%5D+%5BLiege%5D">Gaea's Liege</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKavu%5D+%5BChameleon%5D">Kavu Chameleon</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (8)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGaea%5D+%5BBlessing%5D">Gaea's Blessing</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGaea%5D+%5BBounty%5D">Gaea's Bounty</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRofellos%5D+%5BGift%5D">Rofellos's Gift</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWhirlwind%5D">Whirlwind</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (2)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTangle%5D">Tangle</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (4)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGaea%5D+%5BEmbrace%5D">Gaea's Embrace</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGaea%5D+%5BTouch%5D">Gaea's Touch</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (24)</h4>
+<ul>
+<li data-quantity="23"><span class="archive-deck-quantity">23</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D">Forest</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGaea%5D+%5BCradle%5D">Gaea's Cradle</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Other (6)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Gang+of+Elk+%28Urza%27s+Legacy%29">Gang of Elk (Urza's Legacy)</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Blanchwood+Armor+%28Seventh+Edition%29">Blanchwood Armor (Seventh Edition)</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 ### A Man. A Plan. A Science Fair Project.
 
@@ -293,121 +216,72 @@ And then there's the king: Urza. I considered making that Volrath deck or that Y
 
 With 122 Urzaic cards to choose from, there are a few different directions I could take. Of course, the natural first choice is to focus on what Urza does best: Land manipulation. Wait, land manipulation? Yes, both [Rivalry](https://web.archive.org/web/20040715000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rivalry) and [Acidic Soil](https://web.archive.org/web/20040715000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Acidic+Soil) appear on my list, and each of them punishes my opponent for having more lands than I do. How to take advantage of that? Assembling the Urzatron means I don't need that many lands to produce all the mana I need. Strip Mining one of my own lands means I decrease my land count by two. [Trench Wurm](https://web.archive.org/web/20040715000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Trench+Wurm) can eat Urzatron pieces, and [Rain of Filth](https://web.archive.org/web/20040715000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rain+of+Filth) can wash away any of my lands that I want. Meanwhile, I can play defense with my red and black cards. Wait, defense with red and black cards? Yes, both [Mourning](https://web.archive.org/web/20040715000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mourning) and [Despondency](https://web.archive.org/web/20040715000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Despondency) act as neutralizers, while [Shower of Sparks](https://web.archive.org/web/20040715000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shower+of+Sparks), [Urza's Rage](https://web.archive.org/web/20040715000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Urza%27s+Rage), and [Void](https://web.archive.org/web/20040715000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Void) remove threats. Defensive artifact creatures like [Wall of Junk](https://web.archive.org/web/20040715000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wall+of+Junk), the original [yotian soldier](https://web.archive.org/web/20040715000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=yotian%2Bsoldier), and [Clay Statue](https://web.archive.org/web/20040715000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Clay+Statue) keep me safe while [Rivalry](https://web.archive.org/web/20040715000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rivalry) eats away at my opponent's life total.
 
-#### Urza's Erosion
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (12)
-
-3 [Clay Statue](https://web.archive.org/web/20040715000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BClay%5D+%5BStatue%5D) 1 [Mantis Engine](https://web.archive.org/web/20040715000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMantis%5D+%5BEngine%5D) 3 [Trench Wurm](https://web.archive.org/web/20040715000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTrench%5D+%5BWurm%5D) 1 [Urza's Avenger](https://web.archive.org/web/20040715000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUrza%5D+%5BAvenger%5D) 4 [Wall of Junk](https://web.archive.org/web/20040715000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWall%5D+%5Bof%5D+%5BJunk%5D) 
-
-##### Sorcery (6)
-
-4 [Acidic Soil](https://web.archive.org/web/20040715000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAcidic%5D+%5BSoil%5D) 2 [Void](https://web.archive.org/web/20040715000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVoid%5D) 
-
-##### Instant (8)
-
-2 [Rain of Filth](https://web.archive.org/web/20040715000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRain%5D+%5Bof%5D+%5BFilth%5D) 2 [Shower of Sparks](https://web.archive.org/web/20040715000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShower%5D+%5Bof%5D+%5BSparks%5D) 4 [Urza's Rage](https://web.archive.org/web/20040715000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUrza%5D+%5BRage%5D) 
-
-##### Artifact (2)
-
-2 [Thran Dynamo](https://web.archive.org/web/20040715000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThran%5D+%5BDynamo%5D) 
-
-##### Enchantment (6)
-
-1 [Despondency](https://web.archive.org/web/20040715000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDespondency%5D) 1 [Mourning](https://web.archive.org/web/20040715000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMourning%5D) 4 [Rivalry](https://web.archive.org/web/20040715000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRivalry%5D) 
-
-##### Land (24)
-
-6 [Swamp](https://web.archive.org/web/20040715000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 8 [Mountain](https://web.archive.org/web/20040715000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 1 [Strip Mine](https://web.archive.org/web/20040715000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStrip%5D+%5BMine%5D) 3 [Urza's Mine](https://web.archive.org/web/20040715000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUrza%5D+%5BMine%5D) 3 [Urza's Power Plant](https://web.archive.org/web/20040715000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUrza%5D+%5BPower%5D+%5BPlant%5D) 3 [Urza's Tower](https://web.archive.org/web/20040715000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUrza%5D+%5BTower%5D) 
-
-##### Other (2)
-
-2 Yotian Soldier (Antiquities) 
-
-60 Cards 
-
-##### Black (7)
-
-3 [Trench Wurm](https://web.archive.org/web/20040715000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTrench%5D+%5BWurm%5D) 1 [Despondency](https://web.archive.org/web/20040715000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDespondency%5D) 1 [Mourning](https://web.archive.org/web/20040715000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMourning%5D) 2 [Rain of Filth](https://web.archive.org/web/20040715000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRain%5D+%5Bof%5D+%5BFilth%5D) 
-
-##### Red (14)
-
-4 [Acidic Soil](https://web.archive.org/web/20040715000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAcidic%5D+%5BSoil%5D) 4 [Rivalry](https://web.archive.org/web/20040715000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRivalry%5D) 2 [Shower of Sparks](https://web.archive.org/web/20040715000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShower%5D+%5Bof%5D+%5BSparks%5D) 4 [Urza's Rage](https://web.archive.org/web/20040715000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUrza%5D+%5BRage%5D) 
-
-##### Multi colored (2)
-
-2 [Void](https://web.archive.org/web/20040715000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVoid%5D) 
-
-##### Colorless (37)
-
-6 [Swamp](https://web.archive.org/web/20040715000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 8 [Mountain](https://web.archive.org/web/20040715000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 1 [Strip Mine](https://web.archive.org/web/20040715000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStrip%5D+%5BMine%5D) 3 [Clay Statue](https://web.archive.org/web/20040715000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BClay%5D+%5BStatue%5D) 1 [Mantis Engine](https://web.archive.org/web/20040715000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMantis%5D+%5BEngine%5D) 1 [Urza's Avenger](https://web.archive.org/web/20040715000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUrza%5D+%5BAvenger%5D) 4 [Wall of Junk](https://web.archive.org/web/20040715000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWall%5D+%5Bof%5D+%5BJunk%5D) 2 Yotian Soldier (Antiquities) 3 [Urza's Mine](https://web.archive.org/web/20040715000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUrza%5D+%5BMine%5D) 3 [Urza's Power Plant](https://web.archive.org/web/20040715000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUrza%5D+%5BPower%5D+%5BPlant%5D) 3 [Urza's Tower](https://web.archive.org/web/20040715000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUrza%5D+%5BTower%5D) 2 [Thran Dynamo](https://web.archive.org/web/20040715000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThran%5D+%5BDynamo%5D) 
-
-60 Cards 
-
-##### 1 (4)
-
-2 [Rain of Filth](https://web.archive.org/web/20040715000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRain%5D+%5Bof%5D+%5BFilth%5D) 2 [Shower of Sparks](https://web.archive.org/web/20040715000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShower%5D+%5Bof%5D+%5BSparks%5D) 
-
-##### 2 (6)
-
-4 [Wall of Junk](https://web.archive.org/web/20040715000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWall%5D+%5Bof%5D+%5BJunk%5D) 1 [Despondency](https://web.archive.org/web/20040715000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDespondency%5D) 1 [Mourning](https://web.archive.org/web/20040715000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMourning%5D) 
-
-##### 3 (12)
-
-4 [Acidic Soil](https://web.archive.org/web/20040715000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAcidic%5D+%5BSoil%5D) 4 [Rivalry](https://web.archive.org/web/20040715000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRivalry%5D) 4 [Urza's Rage](https://web.archive.org/web/20040715000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUrza%5D+%5BRage%5D) 
-
-##### 4 (8)
-
-3 [Clay Statue](https://web.archive.org/web/20040715000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BClay%5D+%5BStatue%5D) 3 [Trench Wurm](https://web.archive.org/web/20040715000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTrench%5D+%5BWurm%5D) 2 [Thran Dynamo](https://web.archive.org/web/20040715000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThran%5D+%5BDynamo%5D) 
-
-##### 5 (3)
-
-1 [Mantis Engine](https://web.archive.org/web/20040715000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMantis%5D+%5BEngine%5D) 2 [Void](https://web.archive.org/web/20040715000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVoid%5D) 
-
-##### 6 (1)
-
-1 [Urza's Avenger](https://web.archive.org/web/20040715000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUrza%5D+%5BAvenger%5D) 
-
-34 Cards 
-
-##### Common (31)
-
-6 [Swamp](https://web.archive.org/web/20040715000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 8 [Mountain](https://web.archive.org/web/20040715000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 2 Yotian Soldier (Antiquities) 3 [Urza's Mine](https://web.archive.org/web/20040715000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUrza%5D+%5BMine%5D) 3 [Urza's Power Plant](https://web.archive.org/web/20040715000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUrza%5D+%5BPower%5D+%5BPlant%5D) 3 [Urza's Tower](https://web.archive.org/web/20040715000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUrza%5D+%5BTower%5D) 1 [Despondency](https://web.archive.org/web/20040715000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDespondency%5D) 1 [Mourning](https://web.archive.org/web/20040715000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMourning%5D) 2 [Shower of Sparks](https://web.archive.org/web/20040715000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShower%5D+%5Bof%5D+%5BSparks%5D) 2 [Void](https://web.archive.org/web/20040715000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVoid%5D) 
-
-##### Uncommon (19)
-
-3 [Clay Statue](https://web.archive.org/web/20040715000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BClay%5D+%5BStatue%5D) 1 [Mantis Engine](https://web.archive.org/web/20040715000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMantis%5D+%5BEngine%5D) 3 [Trench Wurm](https://web.archive.org/web/20040715000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTrench%5D+%5BWurm%5D) 4 [Wall of Junk](https://web.archive.org/web/20040715000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWall%5D+%5Bof%5D+%5BJunk%5D) 4 [Acidic Soil](https://web.archive.org/web/20040715000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAcidic%5D+%5BSoil%5D) 2 [Rain of Filth](https://web.archive.org/web/20040715000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRain%5D+%5Bof%5D+%5BFilth%5D) 2 [Thran Dynamo](https://web.archive.org/web/20040715000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThran%5D+%5BDynamo%5D) 
-
-##### Rare (9)
-
-1 [Urza's Avenger](https://web.archive.org/web/20040715000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUrza%5D+%5BAvenger%5D) 4 [Rivalry](https://web.archive.org/web/20040715000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRivalry%5D) 4 [Urza's Rage](https://web.archive.org/web/20040715000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUrza%5D+%5BRage%5D) 
-
-##### Mythic (1)
-
-1 [Strip Mine](https://web.archive.org/web/20040715000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStrip%5D+%5BMine%5D) 
-
-60 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-
-[Deal Another Hand](https://web.archive.org/web/20040715000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Rain+of+Filth)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Urza%27s+Avenger)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Acidic+Soil)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mantis+Engine)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Acidic+Soil)
-
-a:21:{i:0;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"6";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:5:"Swamp";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"8";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Mountain";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Strip Mine";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Clay Statue";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Mantis Engine";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Trench Wurm";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Urza's Avenger";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Wall of Junk";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:5:"Other";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";N;s:22:"field\_card\_image\_front";N;}}i:9;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Urza's Mine";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Urza's Power Plant";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Urza's Tower";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Acidic Soil";s:22:"field\_card\_image\_front";a:0:{}}}i:13;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Despondency";s:22:"field\_card\_image\_front";a:0:{}}}i:14;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Mourning";s:22:"field\_card\_image\_front";a:0:{}}}i:15;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Rain of Filth";s:22:"field\_card\_image\_front";a:0:{}}}i:16;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:7:"Rivalry";s:22:"field\_card\_image\_front";a:0:{}}}i:17;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Shower of Sparks";s:22:"field\_card\_image\_front";a:0:{}}}i:18;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Thran Dynamo";s:22:"field\_card\_image\_front";a:0:{}}}i:19;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Urza's Rage";s:22:"field\_card\_image\_front";a:0:{}}}i:20;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:4:"Void";s:22:"field\_card\_image\_front";a:0:{}}}} 
+<section class="archive-deck" data-deck id="urzas_erosion">
+<h2>Urza's Erosion</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (12)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BClay%5D+%5BStatue%5D">Clay Statue</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMantis%5D+%5BEngine%5D">Mantis Engine</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTrench%5D+%5BWurm%5D">Trench Wurm</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUrza%5D+%5BAvenger%5D">Urza's Avenger</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWall%5D+%5Bof%5D+%5BJunk%5D">Wall of Junk</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (6)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAcidic%5D+%5BSoil%5D">Acidic Soil</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVoid%5D">Void</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (8)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRain%5D+%5Bof%5D+%5BFilth%5D">Rain of Filth</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShower%5D+%5Bof%5D+%5BSparks%5D">Shower of Sparks</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUrza%5D+%5BRage%5D">Urza's Rage</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (2)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThran%5D+%5BDynamo%5D">Thran Dynamo</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (6)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDespondency%5D">Despondency</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMourning%5D">Mourning</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRivalry%5D">Rivalry</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (24)</h4>
+<ul>
+<li data-quantity="6"><span class="archive-deck-quantity">6</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D">Swamp</a></li>
+<li data-quantity="8"><span class="archive-deck-quantity">8</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D">Mountain</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStrip%5D+%5BMine%5D">Strip Mine</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUrza%5D+%5BMine%5D">Urza's Mine</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUrza%5D+%5BPower%5D+%5BPlant%5D">Urza's Power Plant</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUrza%5D+%5BTower%5D">Urza's Tower</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Other (2)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Yotian+Soldier+%28Antiquities%29">Yotian Soldier (Antiquities)</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
   
 
@@ -417,133 +291,78 @@ Urza is a conflicted individual. The old, *Antiquities*-era Urza was all about a
 
 There are also some ways to pop some giant creatures into play for free buried within this card pool. [Attunement](https://web.archive.org/web/20040715000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Attunement) and/or [Jalum Tome](https://web.archive.org/web/20040715000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jalum+Tome) can stock your graveyard with fatties so a [Death or Glory](https://web.archive.org/web/20040715000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Death+or+Glory) can pull them out. If you'd rather fetch the creatures right from your library, [Defense of the Heart](https://web.archive.org/web/20040715000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Defense+of+the+Heart) can pull that off. The largest creatures to fetch include [Multani, Maro-Sorcerer](https://web.archive.org/web/20040715000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Multani%2C+Maro-Sorcerer); [Callous Giant](https://web.archive.org/web/20040715000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Callous+Giant); [Kavu Chameleon](https://web.archive.org/web/20040715000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kavu+Chameleon); [Urza's Avenger](https://web.archive.org/web/20040715000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Urza%27s+Avenger); and [Blizzard Elemental](https://web.archive.org/web/20040715000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blizzard+Elemental). Multani is especially good when backed up by card-drawing like [Thieving Magpie](https://web.archive.org/web/20040715000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thieving+Magpie), [Opportunity](https://web.archive.org/web/20040715000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Opportunity), [Stroke of Genius](https://web.archive.org/web/20040715000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stroke+of+Genius), [Urza's Blueprints](https://web.archive.org/web/20040715000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Urza%27s+Blueprints), and (in a roundabout way) [Temporal Aperture](https://web.archive.org/web/20040715000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Temporal+Aperture). Any of these strategies can fuel an entire deck, but I'm going to unwisely smash them all together just to show them off.
 
-#### Urza's Mixer
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (11)
-
-4 [Blind Seer](https://web.archive.org/web/20040715000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlind%5D+%5BSeer%5D) 1 [Blizzard Elemental](https://web.archive.org/web/20040715000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlizzard%5D+%5BElemental%5D) 1 [Callous Giant](https://web.archive.org/web/20040715000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCallous%5D+%5BGiant%5D) 2 [Kavu Chameleon](https://web.archive.org/web/20040715000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKavu%5D+%5BChameleon%5D) 2 [Multani, Maro-Sorcerer](https://web.archive.org/web/20040715000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMultani,%5D+%5BMaro-Sorcerer%5D) 1 [Trench Wurm](https://web.archive.org/web/20040715000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTrench%5D+%5BWurm%5D) 
-
-##### Sorcery (5)
-
-2 [Coalition Victory](https://web.archive.org/web/20040715000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCoalition%5D+%5BVictory%5D) 1 [Death Grasp](https://web.archive.org/web/20040715000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeath%5D+%5BGrasp%5D) 1 [Death or Glory](https://web.archive.org/web/20040715000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeath%5D+%5Bor%5D+%5BGlory%5D) 1 [Void](https://web.archive.org/web/20040715000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVoid%5D) 
-
-##### Instant (1)
-
-1 [Stroke of Genius](https://web.archive.org/web/20040715000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStroke%5D+%5Bof%5D+%5BGenius%5D) 
-
-##### Artifact (4)
-
-3 [Temporal Aperture](https://web.archive.org/web/20040715000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTemporal%5D+%5BAperture%5D) 1 [Urza's Blueprints](https://web.archive.org/web/20040715000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUrza%5D+%5BBlueprints%5D) 
-
-##### Enchantment (7)
-
-1 [Absolute Grace](https://web.archive.org/web/20040715000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAbsolute%5D+%5BGrace%5D) 1 [Attunement](https://web.archive.org/web/20040715000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAttunement%5D) 2 [Defense of the Heart](https://web.archive.org/web/20040715000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDefense%5D+%5Bof%5D+%5Bthe%5D+%5BHeart%5D) 1 [Pledge of Loyalty](https://web.archive.org/web/20040715000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPledge%5D+%5Bof%5D+%5BLoyalty%5D) 1 [Spirit of Resistance](https://web.archive.org/web/20040715000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpirit%5D+%5Bof%5D+%5BResistance%5D) 1 [Teferi's Moat](https://web.archive.org/web/20040715000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTeferi%5D+%5BMoat%5D) 
-
-##### Land (24)
-
-4 [Plains](https://web.archive.org/web/20040715000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 9 [Island](https://web.archive.org/web/20040715000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 3 [Swamp](https://web.archive.org/web/20040715000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 3 [Mountain](https://web.archive.org/web/20040715000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 5 [Forest](https://web.archive.org/web/20040715000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 
-
-##### Other (8)
-
-1 Sustainer of the Realm (Urza's Legacy) 4 Thieving Magpie (Urza's Destiny) 3 Jalum Tome (Sixth Edition) 
-
-60 Cards 
-
-##### White (4)
-
-1 [Absolute Grace](https://web.archive.org/web/20040715000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAbsolute%5D+%5BGrace%5D) 1 [Death or Glory](https://web.archive.org/web/20040715000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeath%5D+%5Bor%5D+%5BGlory%5D) 1 [Pledge of Loyalty](https://web.archive.org/web/20040715000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPledge%5D+%5Bof%5D+%5BLoyalty%5D) 1 [Spirit of Resistance](https://web.archive.org/web/20040715000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpirit%5D+%5Bof%5D+%5BResistance%5D) 
-
-##### Blue (7)
-
-4 [Blind Seer](https://web.archive.org/web/20040715000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlind%5D+%5BSeer%5D) 1 [Blizzard Elemental](https://web.archive.org/web/20040715000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlizzard%5D+%5BElemental%5D) 1 [Attunement](https://web.archive.org/web/20040715000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAttunement%5D) 1 [Stroke of Genius](https://web.archive.org/web/20040715000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStroke%5D+%5Bof%5D+%5BGenius%5D) 
-
-##### Black (1)
-
-1 [Trench Wurm](https://web.archive.org/web/20040715000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTrench%5D+%5BWurm%5D) 
-
-##### Red (1)
-
-1 [Callous Giant](https://web.archive.org/web/20040715000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCallous%5D+%5BGiant%5D) 
-
-##### Green (6)
-
-2 [Kavu Chameleon](https://web.archive.org/web/20040715000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKavu%5D+%5BChameleon%5D) 2 [Multani, Maro-Sorcerer](https://web.archive.org/web/20040715000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMultani,%5D+%5BMaro-Sorcerer%5D) 2 [Defense of the Heart](https://web.archive.org/web/20040715000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDefense%5D+%5Bof%5D+%5Bthe%5D+%5BHeart%5D) 
-
-##### Multi colored (5)
-
-2 [Coalition Victory](https://web.archive.org/web/20040715000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCoalition%5D+%5BVictory%5D) 1 [Death Grasp](https://web.archive.org/web/20040715000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeath%5D+%5BGrasp%5D) 1 [Teferi's Moat](https://web.archive.org/web/20040715000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTeferi%5D+%5BMoat%5D) 1 [Void](https://web.archive.org/web/20040715000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVoid%5D) 
-
-##### Colorless (36)
-
-4 [Plains](https://web.archive.org/web/20040715000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 9 [Island](https://web.archive.org/web/20040715000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 3 [Swamp](https://web.archive.org/web/20040715000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 3 [Mountain](https://web.archive.org/web/20040715000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 5 [Forest](https://web.archive.org/web/20040715000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 1 Sustainer of the Realm (Urza's Legacy) 4 Thieving Magpie (Urza's Destiny) 3 Jalum Tome (Sixth Edition) 3 [Temporal Aperture](https://web.archive.org/web/20040715000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTemporal%5D+%5BAperture%5D) 1 [Urza's Blueprints](https://web.archive.org/web/20040715000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUrza%5D+%5BBlueprints%5D) 
-
-60 Cards 
-
-##### 2 (6)
-
-1 [Absolute Grace](https://web.archive.org/web/20040715000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAbsolute%5D+%5BGrace%5D) 1 [Death Grasp](https://web.archive.org/web/20040715000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeath%5D+%5BGrasp%5D) 1 [Pledge of Loyalty](https://web.archive.org/web/20040715000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPledge%5D+%5Bof%5D+%5BLoyalty%5D) 3 [Temporal Aperture](https://web.archive.org/web/20040715000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTemporal%5D+%5BAperture%5D) 
-
-##### 3 (3)
-
-1 [Attunement](https://web.archive.org/web/20040715000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAttunement%5D) 1 [Spirit of Resistance](https://web.archive.org/web/20040715000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpirit%5D+%5Bof%5D+%5BResistance%5D) 1 [Stroke of Genius](https://web.archive.org/web/20040715000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStroke%5D+%5Bof%5D+%5BGenius%5D) 
-
-##### 4 (7)
-
-4 [Blind Seer](https://web.archive.org/web/20040715000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlind%5D+%5BSeer%5D) 1 [Trench Wurm](https://web.archive.org/web/20040715000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTrench%5D+%5BWurm%5D) 2 [Defense of the Heart](https://web.archive.org/web/20040715000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDefense%5D+%5Bof%5D+%5Bthe%5D+%5BHeart%5D) 
-
-##### 5 (5)
-
-2 [Kavu Chameleon](https://web.archive.org/web/20040715000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKavu%5D+%5BChameleon%5D) 1 [Death or Glory](https://web.archive.org/web/20040715000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeath%5D+%5Bor%5D+%5BGlory%5D) 1 [Teferi's Moat](https://web.archive.org/web/20040715000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTeferi%5D+%5BMoat%5D) 1 [Void](https://web.archive.org/web/20040715000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVoid%5D) 
-
-##### 6 (4)
-
-1 [Callous Giant](https://web.archive.org/web/20040715000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCallous%5D+%5BGiant%5D) 2 [Multani, Maro-Sorcerer](https://web.archive.org/web/20040715000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMultani,%5D+%5BMaro-Sorcerer%5D) 1 [Urza's Blueprints](https://web.archive.org/web/20040715000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUrza%5D+%5BBlueprints%5D) 
-
-##### 7 (1)
-
-1 [Blizzard Elemental](https://web.archive.org/web/20040715000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlizzard%5D+%5BElemental%5D) 
-
-##### 8 (2)
-
-2 [Coalition Victory](https://web.archive.org/web/20040715000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCoalition%5D+%5BVictory%5D) 
-
-28 Cards 
-
-##### Common (36)
-
-4 [Plains](https://web.archive.org/web/20040715000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 9 [Island](https://web.archive.org/web/20040715000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 3 [Swamp](https://web.archive.org/web/20040715000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 3 [Mountain](https://web.archive.org/web/20040715000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 5 [Forest](https://web.archive.org/web/20040715000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 1 Sustainer of the Realm (Urza's Legacy) 4 Thieving Magpie (Urza's Destiny) 2 [Coalition Victory](https://web.archive.org/web/20040715000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCoalition%5D+%5BVictory%5D) 3 Jalum Tome (Sixth Edition) 1 [Teferi's Moat](https://web.archive.org/web/20040715000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTeferi%5D+%5BMoat%5D) 1 [Void](https://web.archive.org/web/20040715000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVoid%5D) 
-
-##### Uncommon (5)
-
-2 [Kavu Chameleon](https://web.archive.org/web/20040715000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKavu%5D+%5BChameleon%5D) 1 [Trench Wurm](https://web.archive.org/web/20040715000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTrench%5D+%5BWurm%5D) 1 [Absolute Grace](https://web.archive.org/web/20040715000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAbsolute%5D+%5BGrace%5D) 1 [Pledge of Loyalty](https://web.archive.org/web/20040715000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPledge%5D+%5Bof%5D+%5BLoyalty%5D) 
-
-##### Rare (19)
-
-4 [Blind Seer](https://web.archive.org/web/20040715000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlind%5D+%5BSeer%5D) 1 [Blizzard Elemental](https://web.archive.org/web/20040715000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlizzard%5D+%5BElemental%5D) 1 [Callous Giant](https://web.archive.org/web/20040715000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCallous%5D+%5BGiant%5D) 2 [Multani, Maro-Sorcerer](https://web.archive.org/web/20040715000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMultani,%5D+%5BMaro-Sorcerer%5D) 1 [Attunement](https://web.archive.org/web/20040715000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAttunement%5D) 1 [Death Grasp](https://web.archive.org/web/20040715000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeath%5D+%5BGrasp%5D) 1 [Death or Glory](https://web.archive.org/web/20040715000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeath%5D+%5Bor%5D+%5BGlory%5D) 2 [Defense of the Heart](https://web.archive.org/web/20040715000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDefense%5D+%5Bof%5D+%5Bthe%5D+%5BHeart%5D) 1 [Spirit of Resistance](https://web.archive.org/web/20040715000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpirit%5D+%5Bof%5D+%5BResistance%5D) 1 [Stroke of Genius](https://web.archive.org/web/20040715000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStroke%5D+%5Bof%5D+%5BGenius%5D) 3 [Temporal Aperture](https://web.archive.org/web/20040715000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTemporal%5D+%5BAperture%5D) 1 [Urza's Blueprints](https://web.archive.org/web/20040715000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUrza%5D+%5BBlueprints%5D) 
-
-60 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Plains)
-
-[Deal Another Hand](https://web.archive.org/web/20040715000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Plains)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Spirit+of+Resistance)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Plains)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Multani%2C+Maro-Sorcerer)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Kavu+Chameleon)
-
-a:27:{i:0;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Plains";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"9";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Island";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:5:"Swamp";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Mountain";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"5";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Forest";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Blind Seer";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Blizzard Elemental";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Callous Giant";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Kavu Chameleon";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:22:"Multani, Maro-Sorcerer";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:5:"Other";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";N;s:22:"field\_card\_image\_front";N;}}i:11;O:8:"stdClass":3:{s:4:"type";s:5:"Other";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";N;s:22:"field\_card\_image\_front";N;}}i:12;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Trench Wurm";s:22:"field\_card\_image\_front";a:0:{}}}i:13;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Absolute Grace";s:22:"field\_card\_image\_front";a:0:{}}}i:14;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Attunement";s:22:"field\_card\_image\_front";a:0:{}}}i:15;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Coalition Victory";s:22:"field\_card\_image\_front";a:0:{}}}i:16;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Death Grasp";s:22:"field\_card\_image\_front";a:0:{}}}i:17;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Death or Glory";s:22:"field\_card\_image\_front";a:0:{}}}i:18;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Defense of the Heart";s:22:"field\_card\_image\_front";a:0:{}}}i:19;O:8:"stdClass":3:{s:4:"type";s:5:"Other";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";N;s:22:"field\_card\_image\_front";N;}}i:20;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Pledge of Loyalty";s:22:"field\_card\_image\_front";a:0:{}}}i:21;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Spirit of Resistance";s:22:"field\_card\_image\_front";a:0:{}}}i:22;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Stroke of Genius";s:22:"field\_card\_image\_front";a:0:{}}}i:23;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Teferi's Moat";s:22:"field\_card\_image\_front";a:0:{}}}i:24;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Temporal Aperture";s:22:"field\_card\_image\_front";a:0:{}}}i:25;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Urza's Blueprints";s:22:"field\_card\_image\_front";a:0:{}}}i:26;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:4:"Void";s:22:"field\_card\_image\_front";a:0:{}}}} 
+<section class="archive-deck" data-deck id="urzas_mixer">
+<h2>Urza's Mixer</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (11)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlind%5D+%5BSeer%5D">Blind Seer</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlizzard%5D+%5BElemental%5D">Blizzard Elemental</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCallous%5D+%5BGiant%5D">Callous Giant</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKavu%5D+%5BChameleon%5D">Kavu Chameleon</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMultani,%5D+%5BMaro-Sorcerer%5D">Multani, Maro-Sorcerer</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTrench%5D+%5BWurm%5D">Trench Wurm</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (5)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCoalition%5D+%5BVictory%5D">Coalition Victory</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeath%5D+%5BGrasp%5D">Death Grasp</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeath%5D+%5Bor%5D+%5BGlory%5D">Death or Glory</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVoid%5D">Void</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (1)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStroke%5D+%5Bof%5D+%5BGenius%5D">Stroke of Genius</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (4)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTemporal%5D+%5BAperture%5D">Temporal Aperture</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUrza%5D+%5BBlueprints%5D">Urza's Blueprints</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (7)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAbsolute%5D+%5BGrace%5D">Absolute Grace</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAttunement%5D">Attunement</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDefense%5D+%5Bof%5D+%5Bthe%5D+%5BHeart%5D">Defense of the Heart</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPledge%5D+%5Bof%5D+%5BLoyalty%5D">Pledge of Loyalty</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpirit%5D+%5Bof%5D+%5BResistance%5D">Spirit of Resistance</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTeferi%5D+%5BMoat%5D">Teferi's Moat</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (24)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D">Plains</a></li>
+<li data-quantity="9"><span class="archive-deck-quantity">9</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D">Island</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D">Swamp</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D">Mountain</a></li>
+<li data-quantity="5"><span class="archive-deck-quantity">5</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D">Forest</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Other (8)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Sustainer+of+the+Realm+%28Urza%27s+Legacy%29">Sustainer of the Realm (Urza's Legacy)</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Thieving+Magpie+%28Urza%27s+Destiny%29">Thieving Magpie (Urza's Destiny)</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Jalum+Tome+%28Sixth+Edition%29">Jalum Tome (Sixth Edition)</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
   
 

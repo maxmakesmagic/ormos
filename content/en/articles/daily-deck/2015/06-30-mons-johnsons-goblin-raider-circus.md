@@ -83,100 +83,70 @@ Mons took his Goblin deck to local PTQs and made a few Top 8s with it. With the 
 
 Not only did Mons win a PTQ with his favorite deck, but he also had his best sideboarding moment with it. White players often played [Absolute Law](https://web.archive.org/web/20150630000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Absolute+Law) to combat mono-red strategies, but Mons one-upped those players by using [Dralnu's Crusade](https://web.archive.org/web/20150630000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dralnu%27s+Crusade). With all of his Goblins turning into black Zombies, [Absolute Law](https://web.archive.org/web/20150630000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Absolute+Law) was totally useless.
 
-#### Mons Johnson's Goblin Raider Circus
-
-##### 
-
-[![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)](https://web.archive.org/web/20150630000000/http://magic.wizards.com/en/decklist/deck-list-f506e23aa531fd2668ee56d0c55bd67b?n=Mons%20Johnson%27s%20Goblin%20Raider%20Circus)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (26)
-
-4 [Goblin Lackey](https://web.archive.org/web/20150630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Goblin]+[Lackey]) 4 [Mogg Fanatic](https://web.archive.org/web/20150630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mogg]+[Fanatic]) 2 [Grim Lavamancer](https://web.archive.org/web/20150630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Grim]+[Lavamancer]) 1 [Mogg Raider](https://web.archive.org/web/20150630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mogg]+[Raider]) 4 [Goblin Piledriver](https://web.archive.org/web/20150630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Goblin]+[Piledriver]) 2 [Mogg Flunkies](https://web.archive.org/web/20150630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mogg]+[Flunkies]) 4 [Goblin Recruiter](https://web.archive.org/web/20150630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Goblin]+[Recruiter]) 1 [Sparksmith](https://web.archive.org/web/20150630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sparksmith]) 1 [Goblin Sharpshooter](https://web.archive.org/web/20150630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Goblin]+[Sharpshooter]) 3 [Goblin Ringleader](https://web.archive.org/web/20150630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Goblin]+[Ringleader]) 
-
-##### Instant (4)
-
-4 [Terminate](https://web.archive.org/web/20150630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Terminate]) 
-
-##### Enchantment (6)
-
-4 [Seal of Fire](https://web.archive.org/web/20150630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Seal]+[of]+[Fire]) 2 [Goblin Bombardment](https://web.archive.org/web/20150630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Goblin]+[Bombardment]) 
-
-##### Land (24)
-
-6 [Mountain](https://web.archive.org/web/20150630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mountain]) 2 [Swamp](https://web.archive.org/web/20150630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Swamp]) 4 [Sulfurous Springs](https://web.archive.org/web/20150630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sulfurous]+[Springs]) 4 [Bloodstained Mire](https://web.archive.org/web/20150630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Bloodstained]+[Mire]) 1 [Shadowblood Ridge](https://web.archive.org/web/20150630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Shadowblood]+[Ridge]) 4 [Wasteland](https://web.archive.org/web/20150630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Wasteland]) 3 [Rishadan Port](https://web.archive.org/web/20150630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Rishadan]+[Port]) 
-
-60 Cards 
-
-##### Sideboard (15)
-
-1 [Goblin Sharpshooter](https://web.archive.org/web/20150630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Goblin]+[Sharpshooter]) 1 [Goblin Matron](https://web.archive.org/web/20150630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Goblin]+[Matron]) 2 [Lava Dart](https://web.archive.org/web/20150630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Lava]+[Dart]) 2 [Duress](https://web.archive.org/web/20150630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Duress]) 2 [Cabal Therapy](https://web.archive.org/web/20150630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Cabal]+[Therapy]) 1 [Planar Void](https://web.archive.org/web/20150630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Planar]+[Void]) 1 [Coffin Purge](https://web.archive.org/web/20150630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Coffin]+[Purge]) 2 [Perish](https://web.archive.org/web/20150630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Perish]) 1 [Spellshock](https://web.archive.org/web/20150630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Spellshock]) 2 [Dralnu's Crusade](https://web.archive.org/web/20150630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dralnu]+[Crusade]) 
-
-##### Black (8)
-
-2 [Duress](https://web.archive.org/web/20150630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Duress]) 2 [Cabal Therapy](https://web.archive.org/web/20150630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Cabal]+[Therapy]) 1 [Planar Void](https://web.archive.org/web/20150630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Planar]+[Void]) 1 [Coffin Purge](https://web.archive.org/web/20150630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Coffin]+[Purge]) 2 [Perish](https://web.archive.org/web/20150630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Perish]) 
-
-##### Red (37)
-
-4 [Goblin Lackey](https://web.archive.org/web/20150630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Goblin]+[Lackey]) 4 [Mogg Fanatic](https://web.archive.org/web/20150630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mogg]+[Fanatic]) 2 [Grim Lavamancer](https://web.archive.org/web/20150630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Grim]+[Lavamancer]) 1 [Mogg Raider](https://web.archive.org/web/20150630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mogg]+[Raider]) 4 [Goblin Piledriver](https://web.archive.org/web/20150630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Goblin]+[Piledriver]) 2 [Mogg Flunkies](https://web.archive.org/web/20150630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mogg]+[Flunkies]) 4 [Goblin Recruiter](https://web.archive.org/web/20150630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Goblin]+[Recruiter]) 1 [Sparksmith](https://web.archive.org/web/20150630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sparksmith]) 2 [Goblin Sharpshooter](https://web.archive.org/web/20150630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Goblin]+[Sharpshooter]) 3 [Goblin Ringleader](https://web.archive.org/web/20150630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Goblin]+[Ringleader]) 4 [Seal of Fire](https://web.archive.org/web/20150630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Seal]+[of]+[Fire]) 2 [Goblin Bombardment](https://web.archive.org/web/20150630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Goblin]+[Bombardment]) 1 [Goblin Matron](https://web.archive.org/web/20150630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Goblin]+[Matron]) 2 [Lava Dart](https://web.archive.org/web/20150630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Lava]+[Dart]) 1 [Spellshock](https://web.archive.org/web/20150630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Spellshock]) 
-
-##### Multi colored (6)
-
-4 [Terminate](https://web.archive.org/web/20150630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Terminate]) 2 [Dralnu's Crusade](https://web.archive.org/web/20150630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dralnu]+[Crusade]) 
-
-##### Colorless (24)
-
-6 [Mountain](https://web.archive.org/web/20150630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mountain]) 2 [Swamp](https://web.archive.org/web/20150630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Swamp]) 4 [Sulfurous Springs](https://web.archive.org/web/20150630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sulfurous]+[Springs]) 4 [Bloodstained Mire](https://web.archive.org/web/20150630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Bloodstained]+[Mire]) 1 [Shadowblood Ridge](https://web.archive.org/web/20150630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Shadowblood]+[Ridge]) 4 [Wasteland](https://web.archive.org/web/20150630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Wasteland]) 3 [Rishadan Port](https://web.archive.org/web/20150630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Rishadan]+[Port]) 
-
-75 Cards 
-
-##### 1 (23)
-
-4 [Goblin Lackey](https://web.archive.org/web/20150630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Goblin]+[Lackey]) 4 [Mogg Fanatic](https://web.archive.org/web/20150630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mogg]+[Fanatic]) 2 [Grim Lavamancer](https://web.archive.org/web/20150630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Grim]+[Lavamancer]) 1 [Mogg Raider](https://web.archive.org/web/20150630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mogg]+[Raider]) 4 [Seal of Fire](https://web.archive.org/web/20150630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Seal]+[of]+[Fire]) 2 [Lava Dart](https://web.archive.org/web/20150630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Lava]+[Dart]) 2 [Duress](https://web.archive.org/web/20150630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Duress]) 2 [Cabal Therapy](https://web.archive.org/web/20150630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Cabal]+[Therapy]) 1 [Planar Void](https://web.archive.org/web/20150630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Planar]+[Void]) 1 [Coffin Purge](https://web.archive.org/web/20150630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Coffin]+[Purge]) 
-
-##### 2 (17)
-
-4 [Goblin Piledriver](https://web.archive.org/web/20150630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Goblin]+[Piledriver]) 2 [Mogg Flunkies](https://web.archive.org/web/20150630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mogg]+[Flunkies]) 4 [Goblin Recruiter](https://web.archive.org/web/20150630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Goblin]+[Recruiter]) 1 [Sparksmith](https://web.archive.org/web/20150630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sparksmith]) 2 [Goblin Bombardment](https://web.archive.org/web/20150630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Goblin]+[Bombardment]) 4 [Terminate](https://web.archive.org/web/20150630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Terminate]) 
-
-##### 3 (8)
-
-2 [Goblin Sharpshooter](https://web.archive.org/web/20150630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Goblin]+[Sharpshooter]) 1 [Goblin Matron](https://web.archive.org/web/20150630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Goblin]+[Matron]) 2 [Perish](https://web.archive.org/web/20150630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Perish]) 1 [Spellshock](https://web.archive.org/web/20150630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Spellshock]) 2 [Dralnu's Crusade](https://web.archive.org/web/20150630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dralnu]+[Crusade]) 
-
-##### 4 (3)
-
-3 [Goblin Ringleader](https://web.archive.org/web/20150630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Goblin]+[Ringleader]) 
-
-51 Cards 
-
-##### Common (29)
-
-4 [Mogg Fanatic](https://web.archive.org/web/20150630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mogg]+[Fanatic]) 1 [Mogg Raider](https://web.archive.org/web/20150630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mogg]+[Raider]) 2 [Mogg Flunkies](https://web.archive.org/web/20150630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mogg]+[Flunkies]) 1 [Sparksmith](https://web.archive.org/web/20150630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sparksmith]) 4 [Seal of Fire](https://web.archive.org/web/20150630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Seal]+[of]+[Fire]) 4 [Terminate](https://web.archive.org/web/20150630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Terminate]) 6 [Mountain](https://web.archive.org/web/20150630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mountain]) 2 [Swamp](https://web.archive.org/web/20150630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Swamp]) 2 [Lava Dart](https://web.archive.org/web/20150630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Lava]+[Dart]) 2 [Duress](https://web.archive.org/web/20150630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Duress]) 1 [Coffin Purge](https://web.archive.org/web/20150630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Coffin]+[Purge]) 
-
-##### Uncommon (16)
-
-4 [Goblin Recruiter](https://web.archive.org/web/20150630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Goblin]+[Recruiter]) 3 [Goblin Ringleader](https://web.archive.org/web/20150630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Goblin]+[Ringleader]) 2 [Goblin Bombardment](https://web.archive.org/web/20150630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Goblin]+[Bombardment]) 1 [Goblin Matron](https://web.archive.org/web/20150630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Goblin]+[Matron]) 2 [Cabal Therapy](https://web.archive.org/web/20150630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Cabal]+[Therapy]) 1 [Planar Void](https://web.archive.org/web/20150630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Planar]+[Void]) 2 [Perish](https://web.archive.org/web/20150630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Perish]) 1 [Spellshock](https://web.archive.org/web/20150630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Spellshock]) 
-
-##### Rare (26)
-
-2 [Grim Lavamancer](https://web.archive.org/web/20150630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Grim]+[Lavamancer]) 4 [Goblin Piledriver](https://web.archive.org/web/20150630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Goblin]+[Piledriver]) 2 [Goblin Sharpshooter](https://web.archive.org/web/20150630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Goblin]+[Sharpshooter]) 4 [Sulfurous Springs](https://web.archive.org/web/20150630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sulfurous]+[Springs]) 4 [Bloodstained Mire](https://web.archive.org/web/20150630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Bloodstained]+[Mire]) 1 [Shadowblood Ridge](https://web.archive.org/web/20150630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Shadowblood]+[Ridge]) 4 [Wasteland](https://web.archive.org/web/20150630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Wasteland]) 3 [Rishadan Port](https://web.archive.org/web/20150630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Rishadan]+[Port]) 2 [Dralnu's Crusade](https://web.archive.org/web/20150630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dralnu]+[Crusade]) 
-
-##### Mythic (4)
-
-4 [Goblin Lackey](https://web.archive.org/web/20150630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Goblin]+[Lackey]) 
-
-75 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Goblin+Lackey) 
-
-[Deal Another Hand](https://web.archive.org/web/20150630000000/http://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Wasteland)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mogg+Flunkies)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mogg+Raider)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Goblin+Lackey)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Sulfurous+Springs)
+<section class="archive-deck" data-deck id="mons_johnsons_goblin_raider_circus">
+<h2>Mons Johnson's Goblin Raider Circus</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (26)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Goblin]+[Lackey]">Goblin Lackey</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mogg]+[Fanatic]">Mogg Fanatic</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Grim]+[Lavamancer]">Grim Lavamancer</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mogg]+[Raider]">Mogg Raider</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Goblin]+[Piledriver]">Goblin Piledriver</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mogg]+[Flunkies]">Mogg Flunkies</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Goblin]+[Recruiter]">Goblin Recruiter</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sparksmith]">Sparksmith</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Goblin]+[Sharpshooter]">Goblin Sharpshooter</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Goblin]+[Ringleader]">Goblin Ringleader</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Terminate]">Terminate</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (6)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Seal]+[of]+[Fire]">Seal of Fire</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Goblin]+[Bombardment]">Goblin Bombardment</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (24)</h4>
+<ul>
+<li data-quantity="6"><span class="archive-deck-quantity">6</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mountain]">Mountain</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Swamp]">Swamp</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sulfurous]+[Springs]">Sulfurous Springs</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Bloodstained]+[Mire]">Bloodstained Mire</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Shadowblood]+[Ridge]">Shadowblood Ridge</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Wasteland]">Wasteland</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Rishadan]+[Port]">Rishadan Port</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (15)</h3>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Goblin]+[Sharpshooter]">Goblin Sharpshooter</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Goblin]+[Matron]">Goblin Matron</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Lava]+[Dart]">Lava Dart</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Duress]">Duress</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Cabal]+[Therapy]">Cabal Therapy</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Planar]+[Void]">Planar Void</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Coffin]+[Purge]">Coffin Purge</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Perish]">Perish</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Spellshock]">Spellshock</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dralnu]+[Crusade]">Dralnu's Crusade</a></li>
+</ul>
+</div>
+</div>
+</div>
+</section>

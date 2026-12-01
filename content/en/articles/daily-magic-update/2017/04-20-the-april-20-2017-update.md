@@ -145,118 +145,67 @@ The deck is a bit of a glass cannon, but man is it fun.
 
 Below you'll find Frank Karsten's decklist from [his article on ChannelFireball yesterday](https://www.channelfireball.com/articles/3-combo-brews-with-amonkhet/), but I would also check out [the list on Reddit by Tyler Hill](https://www.reddit.com/r/spikes/comments/66b62k/standard_how_to_lose_friends_and_irritate_people/).
 
-#### New Perspectives Combo
-
-##### 
-
- ![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (8)
-
-4 [Vizier of Tumbling Sands](https://web.archive.org/web/20170420000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVizier%5D+%5Bof%5D+%5BTumbling%5D+%5BSands%5D) 4 [Shefet Monitor](https://web.archive.org/web/20170420000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShefet%5D+%5BMonitor%5D) 
-
-##### Sorcery (1)
-
-1 [Approach of the Second Sun](https://web.archive.org/web/20170420000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BApproach%5D+%5Bof%5D+%5Bthe%5D+%5BSecond%5D+%5BSun%5D) 
-
-##### Instant (13)
-
-2 [Dissenter's Deliverance](https://web.archive.org/web/20170420000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDissenter%5D+%5BDeliverance%5D) 2 [Renewed Faith](https://web.archive.org/web/20170420000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRenewed%5D+%5BFaith%5D) 2 [Haze of Pollen](https://web.archive.org/web/20170420000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHaze%5D+%5Bof%5D+%5BPollen%5D) 3 [Shadow of the Grave](https://web.archive.org/web/20170420000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShadow%5D+%5Bof%5D+%5Bthe%5D+%5BGrave%5D) 4 [Censor](https://web.archive.org/web/20170420000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCensor%5D) 
-
-##### Artifact (1)
-
-1 [Pyramid of the Pantheon](https://web.archive.org/web/20170420000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPyramid%5D+%5Bof%5D+%5Bthe%5D+%5BPantheon%5D) 
-
-##### Enchantment (10)
-
-4 [Cast Out](https://web.archive.org/web/20170420000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCast%5D+%5BOut%5D) 4 [New Perspectives](https://web.archive.org/web/20170420000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNew%5D+%5BPerspectives%5D) 2 [Weirding Wood](https://web.archive.org/web/20170420000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWeirding%5D+%5BWood%5D) 
-
-##### Land (27)
-
-4 [Scattered Groves](https://web.archive.org/web/20170420000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScattered%5D+%5BGroves%5D) 4 [Irrigated Farmland](https://web.archive.org/web/20170420000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIrrigated%5D+%5BFarmland%5D) 4 [Fetid Pools](https://web.archive.org/web/20170420000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFetid%5D+%5BPools%5D) 4 [Sheltered Thicket](https://web.archive.org/web/20170420000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSheltered%5D+%5BThicket%5D) 1 [Canyon Slough](https://web.archive.org/web/20170420000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCanyon%5D+%5BSlough%5D) 1 [Sunscorched Desert](https://web.archive.org/web/20170420000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSunscorched%5D+%5BDesert%5D) 1 [Prairie Stream](https://web.archive.org/web/20170420000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPrairie%5D+%5BStream%5D) 1 [Botanical Sanctum](https://web.archive.org/web/20170420000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBotanical%5D+%5BSanctum%5D) 1 [Swamp](https://web.archive.org/web/20170420000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 2 [Plains](https://web.archive.org/web/20170420000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 2 [Forest](https://web.archive.org/web/20170420000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 2 [Island](https://web.archive.org/web/20170420000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 
-
-60 Cards 
-
-##### White (7)
-
-4 [Cast Out](https://web.archive.org/web/20170420000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCast%5D+%5BOut%5D) 2 [Renewed Faith](https://web.archive.org/web/20170420000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRenewed%5D+%5BFaith%5D) 1 [Approach of the Second Sun](https://web.archive.org/web/20170420000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BApproach%5D+%5Bof%5D+%5Bthe%5D+%5BSecond%5D+%5BSun%5D) 
-
-##### Blue (12)
-
-4 [Vizier of Tumbling Sands](https://web.archive.org/web/20170420000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVizier%5D+%5Bof%5D+%5BTumbling%5D+%5BSands%5D) 4 [New Perspectives](https://web.archive.org/web/20170420000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNew%5D+%5BPerspectives%5D) 4 [Censor](https://web.archive.org/web/20170420000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCensor%5D) 
-
-##### Black (3)
-
-3 [Shadow of the Grave](https://web.archive.org/web/20170420000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShadow%5D+%5Bof%5D+%5Bthe%5D+%5BGrave%5D) 
-
-##### Green (10)
-
-4 [Shefet Monitor](https://web.archive.org/web/20170420000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShefet%5D+%5BMonitor%5D) 2 [Dissenter's Deliverance](https://web.archive.org/web/20170420000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDissenter%5D+%5BDeliverance%5D) 2 [Haze of Pollen](https://web.archive.org/web/20170420000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHaze%5D+%5Bof%5D+%5BPollen%5D) 2 [Weirding Wood](https://web.archive.org/web/20170420000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWeirding%5D+%5BWood%5D) 
-
-##### Colorless (28)
-
-4 [Scattered Groves](https://web.archive.org/web/20170420000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScattered%5D+%5BGroves%5D) 4 [Irrigated Farmland](https://web.archive.org/web/20170420000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIrrigated%5D+%5BFarmland%5D) 4 [Fetid Pools](https://web.archive.org/web/20170420000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFetid%5D+%5BPools%5D) 4 [Sheltered Thicket](https://web.archive.org/web/20170420000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSheltered%5D+%5BThicket%5D) 1 [Canyon Slough](https://web.archive.org/web/20170420000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCanyon%5D+%5BSlough%5D) 1 [Sunscorched Desert](https://web.archive.org/web/20170420000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSunscorched%5D+%5BDesert%5D) 1 [Prairie Stream](https://web.archive.org/web/20170420000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPrairie%5D+%5BStream%5D) 1 [Botanical Sanctum](https://web.archive.org/web/20170420000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBotanical%5D+%5BSanctum%5D) 1 [Swamp](https://web.archive.org/web/20170420000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 2 [Plains](https://web.archive.org/web/20170420000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 2 [Forest](https://web.archive.org/web/20170420000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 2 [Island](https://web.archive.org/web/20170420000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 1 [Pyramid of the Pantheon](https://web.archive.org/web/20170420000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPyramid%5D+%5Bof%5D+%5Bthe%5D+%5BPantheon%5D) 
-
-60 Cards 
-
-##### 1 (1)
-
-1 [Pyramid of the Pantheon](https://web.archive.org/web/20170420000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPyramid%5D+%5Bof%5D+%5Bthe%5D+%5BPantheon%5D) 
-
-##### 2 (11)
-
-2 [Dissenter's Deliverance](https://web.archive.org/web/20170420000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDissenter%5D+%5BDeliverance%5D) 2 [Haze of Pollen](https://web.archive.org/web/20170420000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHaze%5D+%5Bof%5D+%5BPollen%5D) 3 [Shadow of the Grave](https://web.archive.org/web/20170420000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShadow%5D+%5Bof%5D+%5Bthe%5D+%5BGrave%5D) 4 [Censor](https://web.archive.org/web/20170420000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCensor%5D) 
-
-##### 3 (8)
-
-4 [Vizier of Tumbling Sands](https://web.archive.org/web/20170420000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVizier%5D+%5Bof%5D+%5BTumbling%5D+%5BSands%5D) 2 [Renewed Faith](https://web.archive.org/web/20170420000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRenewed%5D+%5BFaith%5D) 2 [Weirding Wood](https://web.archive.org/web/20170420000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWeirding%5D+%5BWood%5D) 
-
-##### 4 (4)
-
-4 [Cast Out](https://web.archive.org/web/20170420000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCast%5D+%5BOut%5D) 
-
-##### 6 (8)
-
-4 [Shefet Monitor](https://web.archive.org/web/20170420000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShefet%5D+%5BMonitor%5D) 4 [New Perspectives](https://web.archive.org/web/20170420000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNew%5D+%5BPerspectives%5D) 
-
-##### 7 (1)
-
-1 [Approach of the Second Sun](https://web.archive.org/web/20170420000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BApproach%5D+%5Bof%5D+%5Bthe%5D+%5BSecond%5D+%5BSun%5D) 
-
-33 Cards 
-
-##### Common (14)
-
-1 [Sunscorched Desert](https://web.archive.org/web/20170420000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSunscorched%5D+%5BDesert%5D) 1 [Swamp](https://web.archive.org/web/20170420000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 2 [Plains](https://web.archive.org/web/20170420000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 2 [Forest](https://web.archive.org/web/20170420000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 2 [Island](https://web.archive.org/web/20170420000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 2 [Dissenter's Deliverance](https://web.archive.org/web/20170420000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDissenter%5D+%5BDeliverance%5D) 2 [Renewed Faith](https://web.archive.org/web/20170420000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRenewed%5D+%5BFaith%5D) 2 [Haze of Pollen](https://web.archive.org/web/20170420000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHaze%5D+%5Bof%5D+%5BPollen%5D) 
-
-##### Uncommon (18)
-
-4 [Vizier of Tumbling Sands](https://web.archive.org/web/20170420000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVizier%5D+%5Bof%5D+%5BTumbling%5D+%5BSands%5D) 4 [Shefet Monitor](https://web.archive.org/web/20170420000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShefet%5D+%5BMonitor%5D) 4 [Cast Out](https://web.archive.org/web/20170420000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCast%5D+%5BOut%5D) 4 [Censor](https://web.archive.org/web/20170420000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCensor%5D) 2 [Weirding Wood](https://web.archive.org/web/20170420000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWeirding%5D+%5BWood%5D) 
-
-##### Rare (27)
-
-4 [Scattered Groves](https://web.archive.org/web/20170420000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScattered%5D+%5BGroves%5D) 4 [Irrigated Farmland](https://web.archive.org/web/20170420000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIrrigated%5D+%5BFarmland%5D) 4 [Fetid Pools](https://web.archive.org/web/20170420000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFetid%5D+%5BPools%5D) 4 [Sheltered Thicket](https://web.archive.org/web/20170420000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSheltered%5D+%5BThicket%5D) 1 [Canyon Slough](https://web.archive.org/web/20170420000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCanyon%5D+%5BSlough%5D) 1 [Botanical Sanctum](https://web.archive.org/web/20170420000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBotanical%5D+%5BSanctum%5D) 4 [New Perspectives](https://web.archive.org/web/20170420000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNew%5D+%5BPerspectives%5D) 3 [Shadow of the Grave](https://web.archive.org/web/20170420000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShadow%5D+%5Bof%5D+%5Bthe%5D+%5BGrave%5D) 1 [Approach of the Second Sun](https://web.archive.org/web/20170420000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BApproach%5D+%5Bof%5D+%5Bthe%5D+%5BSecond%5D+%5BSun%5D) 1 [Pyramid of the Pantheon](https://web.archive.org/web/20170420000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPyramid%5D+%5Bof%5D+%5Bthe%5D+%5BPantheon%5D) 
-
-##### Mythic (1)
-
-1 [Prairie Stream](https://web.archive.org/web/20170420000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPrairie%5D+%5BStream%5D) 
-
-60 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Scattered+Groves)
-
-[Deal Another Hand](https://web.archive.org/web/20170420000000/http://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Cast+Out)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=New+Perspectives)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Shadow+of+the+Grave)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Cast+Out)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=New+Perspectives)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Irrigated+Farmland)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Plains)
-
-a:24:{i:0;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Scattered Groves";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Irrigated Farmland";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Fetid Pools";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Sheltered Thicket";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Canyon Slough";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Sunscorched Desert";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Prairie Stream";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Botanical Sanctum";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:5:"Swamp";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Plains";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Forest";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Island";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:24:"Vizier of Tumbling Sands";s:22:"field\_card\_image\_front";a:0:{}}}i:13;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Shefet Monitor";s:22:"field\_card\_image\_front";a:0:{}}}i:14;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Cast Out";s:22:"field\_card\_image\_front";a:0:{}}}i:15;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"New Perspectives";s:22:"field\_card\_image\_front";a:0:{}}}i:16;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:23:"Dissenter's Deliverance";s:22:"field\_card\_image\_front";a:0:{}}}i:17;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Renewed Faith";s:22:"field\_card\_image\_front";a:0:{}}}i:18;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Haze of Pollen";s:22:"field\_card\_image\_front";a:0:{}}}i:19;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Shadow of the Grave";s:22:"field\_card\_image\_front";a:0:{}}}i:20;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:26:"Approach of the Second Sun";s:22:"field\_card\_image\_front";a:0:{}}}i:21;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Censor";s:22:"field\_card\_image\_front";a:0:{}}}i:22;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Weirding Wood";s:22:"field\_card\_image\_front";a:0:{}}}i:23;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:23:"Pyramid of the Pantheon";s:22:"field\_card\_image\_front";a:0:{}}}}
+<section class="archive-deck" data-deck id="new_perspectives_combo">
+<h2>New Perspectives Combo</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (8)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVizier%5D+%5Bof%5D+%5BTumbling%5D+%5BSands%5D">Vizier of Tumbling Sands</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShefet%5D+%5BMonitor%5D">Shefet Monitor</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (1)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BApproach%5D+%5Bof%5D+%5Bthe%5D+%5BSecond%5D+%5BSun%5D">Approach of the Second Sun</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (13)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDissenter%5D+%5BDeliverance%5D">Dissenter's Deliverance</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRenewed%5D+%5BFaith%5D">Renewed Faith</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHaze%5D+%5Bof%5D+%5BPollen%5D">Haze of Pollen</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShadow%5D+%5Bof%5D+%5Bthe%5D+%5BGrave%5D">Shadow of the Grave</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCensor%5D">Censor</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (1)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPyramid%5D+%5Bof%5D+%5Bthe%5D+%5BPantheon%5D">Pyramid of the Pantheon</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (10)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCast%5D+%5BOut%5D">Cast Out</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNew%5D+%5BPerspectives%5D">New Perspectives</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWeirding%5D+%5BWood%5D">Weirding Wood</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (27)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScattered%5D+%5BGroves%5D">Scattered Groves</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIrrigated%5D+%5BFarmland%5D">Irrigated Farmland</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFetid%5D+%5BPools%5D">Fetid Pools</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSheltered%5D+%5BThicket%5D">Sheltered Thicket</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCanyon%5D+%5BSlough%5D">Canyon Slough</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSunscorched%5D+%5BDesert%5D">Sunscorched Desert</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPrairie%5D+%5BStream%5D">Prairie Stream</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBotanical%5D+%5BSanctum%5D">Botanical Sanctum</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D">Swamp</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D">Plains</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D">Forest</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D">Island</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>

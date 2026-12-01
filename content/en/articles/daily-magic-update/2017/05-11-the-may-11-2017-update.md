@@ -145,106 +145,67 @@ I also like the use of [Declaration in Stone](https://web.archive.org/web/201705
 
 Someone, somewhere will bring a deck similar to this to the Pro Tour tomorrow. Will [Bloodlust Inciter](https://web.archive.org/web/20170511000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bloodlust+Inciter) be the key? I hope so, if only to listen to the commenters blow a gasket.
 
-#### White-Red Humans
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (31)
-
-2 [Bloodlust Inciter](https://web.archive.org/web/20170511000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBloodlust%5D+%5BInciter%5D) 1 [Devoted Crop-Mate](https://web.archive.org/web/20170511000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDevoted%5D+%5BCrop-Mate%5D) 4 [Glory-Bound Initiate](https://web.archive.org/web/20170511000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGlory-Bound%5D+%5BInitiate%5D) 4 [Hanweir Garrison](https://web.archive.org/web/20170511000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHanweir%5D+%5BGarrison%5D) 2 [Hazoret the Fervent](https://web.archive.org/web/20170511000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHazoret%5D+%5Bthe%5D+%5BFervent%5D) 4 [Honored Crop-Captain](https://web.archive.org/web/20170511000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHonored%5D+%5BCrop-Captain%5D) 2 [Thalia, Heretic Cathar](https://web.archive.org/web/20170511000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThalia,%5D+%5BHeretic%5D+%5BCathar%5D) 4 [Thalia's Lieutenant](https://web.archive.org/web/20170511000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThalia%5D+%5BLieutenant%5D) 4 [Thraben Inspector](https://web.archive.org/web/20170511000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThraben%5D+%5BInspector%5D) 4 [Town Gossipmonger](https://web.archive.org/web/20170511000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTown%5D+%5BGossipmonger%5D) 
-
-##### Sorcery (2)
-
-2 [Declaration in Stone](https://web.archive.org/web/20170511000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeclaration%5D+%5Bin%5D+%5BStone%5D) 
-
-##### Enchantment (4)
-
-4 [Always Watching](https://web.archive.org/web/20170511000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAlways%5D+%5BWatching%5D) 
-
-##### Land (23)
-
-2 [Hanweir Battlements](https://web.archive.org/web/20170511000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHanweir%5D+%5BBattlements%5D) 4 [Inspiring Vantage](https://web.archive.org/web/20170511000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInspiring%5D+%5BVantage%5D) 5 [Mountain](https://web.archive.org/web/20170511000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 3 [Needle Spires](https://web.archive.org/web/20170511000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNeedle%5D+%5BSpires%5D) 9 [Plains](https://web.archive.org/web/20170511000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 
-
-60 Cards 
-
-##### Sideboard (15)
-
-1 [Devoted Crop-Mate](https://web.archive.org/web/20170511000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDevoted%5D+%5BCrop-Mate%5D) 1 [Needle Spires](https://web.archive.org/web/20170511000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNeedle%5D+%5BSpires%5D) 2 [Archangel Avacyn](https://web.archive.org/web/20170511000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArchangel%5D+%5BAvacyn%5D) 2 [Cast Out](https://web.archive.org/web/20170511000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCast%5D+%5BOut%5D) 1 [Chandra, Torch of Defiance](https://web.archive.org/web/20170511000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChandra,%5D+%5BTorch%5D+%5Bof%5D+%5BDefiance%5D) 2 [Gideon, Ally of Zendikar](https://web.archive.org/web/20170511000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGideon,%5D+%5BAlly%5D+%5Bof%5D+%5BZendikar%5D) 2 [Glorybringer](https://web.archive.org/web/20170511000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGlorybringer%5D) 1 [Magma Spray](https://web.archive.org/web/20170511000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMagma%5D+%5BSpray%5D) 1 [Release the Gremlins](https://web.archive.org/web/20170511000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRelease%5D+%5Bthe%5D+%5BGremlins%5D) 2 [Selfless Spirit](https://web.archive.org/web/20170511000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSelfless%5D+%5BSpirit%5D) 
-
-##### White (34)
-
-2 [Devoted Crop-Mate](https://web.archive.org/web/20170511000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDevoted%5D+%5BCrop-Mate%5D) 4 [Glory-Bound Initiate](https://web.archive.org/web/20170511000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGlory-Bound%5D+%5BInitiate%5D) 2 [Thalia, Heretic Cathar](https://web.archive.org/web/20170511000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThalia,%5D+%5BHeretic%5D+%5BCathar%5D) 4 [Thalia's Lieutenant](https://web.archive.org/web/20170511000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThalia%5D+%5BLieutenant%5D) 4 [Thraben Inspector](https://web.archive.org/web/20170511000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThraben%5D+%5BInspector%5D) 4 [Town Gossipmonger](https://web.archive.org/web/20170511000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTown%5D+%5BGossipmonger%5D) 2 [Declaration in Stone](https://web.archive.org/web/20170511000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeclaration%5D+%5Bin%5D+%5BStone%5D) 4 [Always Watching](https://web.archive.org/web/20170511000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAlways%5D+%5BWatching%5D) 2 [Archangel Avacyn](https://web.archive.org/web/20170511000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArchangel%5D+%5BAvacyn%5D) 2 [Cast Out](https://web.archive.org/web/20170511000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCast%5D+%5BOut%5D) 2 [Gideon, Ally of Zendikar](https://web.archive.org/web/20170511000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGideon,%5D+%5BAlly%5D+%5Bof%5D+%5BZendikar%5D) 2 [Selfless Spirit](https://web.archive.org/web/20170511000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSelfless%5D+%5BSpirit%5D) 
-
-##### Red (13)
-
-2 [Bloodlust Inciter](https://web.archive.org/web/20170511000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBloodlust%5D+%5BInciter%5D) 4 [Hanweir Garrison](https://web.archive.org/web/20170511000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHanweir%5D+%5BGarrison%5D) 2 [Hazoret the Fervent](https://web.archive.org/web/20170511000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHazoret%5D+%5Bthe%5D+%5BFervent%5D) 1 [Chandra, Torch of Defiance](https://web.archive.org/web/20170511000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChandra,%5D+%5BTorch%5D+%5Bof%5D+%5BDefiance%5D) 2 [Glorybringer](https://web.archive.org/web/20170511000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGlorybringer%5D) 1 [Magma Spray](https://web.archive.org/web/20170511000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMagma%5D+%5BSpray%5D) 1 [Release the Gremlins](https://web.archive.org/web/20170511000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRelease%5D+%5Bthe%5D+%5BGremlins%5D) 
-
-##### Multi colored (4)
-
-4 [Honored Crop-Captain](https://web.archive.org/web/20170511000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHonored%5D+%5BCrop-Captain%5D) 
-
-##### Colorless (24)
-
-2 [Hanweir Battlements](https://web.archive.org/web/20170511000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHanweir%5D+%5BBattlements%5D) 4 [Inspiring Vantage](https://web.archive.org/web/20170511000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInspiring%5D+%5BVantage%5D) 5 [Mountain](https://web.archive.org/web/20170511000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 4 [Needle Spires](https://web.archive.org/web/20170511000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNeedle%5D+%5BSpires%5D) 9 [Plains](https://web.archive.org/web/20170511000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 
-
-75 Cards 
-
-##### 1 (12)
-
-2 [Bloodlust Inciter](https://web.archive.org/web/20170511000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBloodlust%5D+%5BInciter%5D) 4 [Thraben Inspector](https://web.archive.org/web/20170511000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThraben%5D+%5BInspector%5D) 4 [Town Gossipmonger](https://web.archive.org/web/20170511000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTown%5D+%5BGossipmonger%5D) 1 [Magma Spray](https://web.archive.org/web/20170511000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMagma%5D+%5BSpray%5D) 1 [Release the Gremlins](https://web.archive.org/web/20170511000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRelease%5D+%5Bthe%5D+%5BGremlins%5D) 
-
-##### 2 (16)
-
-4 [Glory-Bound Initiate](https://web.archive.org/web/20170511000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGlory-Bound%5D+%5BInitiate%5D) 4 [Honored Crop-Captain](https://web.archive.org/web/20170511000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHonored%5D+%5BCrop-Captain%5D) 4 [Thalia's Lieutenant](https://web.archive.org/web/20170511000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThalia%5D+%5BLieutenant%5D) 2 [Declaration in Stone](https://web.archive.org/web/20170511000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeclaration%5D+%5Bin%5D+%5BStone%5D) 2 [Selfless Spirit](https://web.archive.org/web/20170511000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSelfless%5D+%5BSpirit%5D) 
-
-##### 3 (12)
-
-2 [Devoted Crop-Mate](https://web.archive.org/web/20170511000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDevoted%5D+%5BCrop-Mate%5D) 4 [Hanweir Garrison](https://web.archive.org/web/20170511000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHanweir%5D+%5BGarrison%5D) 2 [Thalia, Heretic Cathar](https://web.archive.org/web/20170511000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThalia,%5D+%5BHeretic%5D+%5BCathar%5D) 4 [Always Watching](https://web.archive.org/web/20170511000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAlways%5D+%5BWatching%5D) 
-
-##### 4 (7)
-
-2 [Hazoret the Fervent](https://web.archive.org/web/20170511000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHazoret%5D+%5Bthe%5D+%5BFervent%5D) 2 [Cast Out](https://web.archive.org/web/20170511000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCast%5D+%5BOut%5D) 1 [Chandra, Torch of Defiance](https://web.archive.org/web/20170511000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChandra,%5D+%5BTorch%5D+%5Bof%5D+%5BDefiance%5D) 2 [Gideon, Ally of Zendikar](https://web.archive.org/web/20170511000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGideon,%5D+%5BAlly%5D+%5Bof%5D+%5BZendikar%5D) 
-
-##### 5 (4)
-
-2 [Archangel Avacyn](https://web.archive.org/web/20170511000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArchangel%5D+%5BAvacyn%5D) 2 [Glorybringer](https://web.archive.org/web/20170511000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGlorybringer%5D) 
-
-51 Cards 
-
-##### Common (21)
-
-2 [Bloodlust Inciter](https://web.archive.org/web/20170511000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBloodlust%5D+%5BInciter%5D) 4 [Thraben Inspector](https://web.archive.org/web/20170511000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThraben%5D+%5BInspector%5D) 5 [Mountain](https://web.archive.org/web/20170511000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 9 [Plains](https://web.archive.org/web/20170511000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 1 [Magma Spray](https://web.archive.org/web/20170511000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMagma%5D+%5BSpray%5D) 
-
-##### Uncommon (12)
-
-2 [Devoted Crop-Mate](https://web.archive.org/web/20170511000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDevoted%5D+%5BCrop-Mate%5D) 4 [Honored Crop-Captain](https://web.archive.org/web/20170511000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHonored%5D+%5BCrop-Captain%5D) 4 [Town Gossipmonger](https://web.archive.org/web/20170511000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTown%5D+%5BGossipmonger%5D) 2 [Cast Out](https://web.archive.org/web/20170511000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCast%5D+%5BOut%5D) 
-
-##### Rare (35)
-
-4 [Glory-Bound Initiate](https://web.archive.org/web/20170511000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGlory-Bound%5D+%5BInitiate%5D) 4 [Hanweir Garrison](https://web.archive.org/web/20170511000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHanweir%5D+%5BGarrison%5D) 2 [Thalia, Heretic Cathar](https://web.archive.org/web/20170511000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThalia,%5D+%5BHeretic%5D+%5BCathar%5D) 4 [Thalia's Lieutenant](https://web.archive.org/web/20170511000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThalia%5D+%5BLieutenant%5D) 2 [Declaration in Stone](https://web.archive.org/web/20170511000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeclaration%5D+%5Bin%5D+%5BStone%5D) 4 [Always Watching](https://web.archive.org/web/20170511000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAlways%5D+%5BWatching%5D) 2 [Hanweir Battlements](https://web.archive.org/web/20170511000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHanweir%5D+%5BBattlements%5D) 4 [Inspiring Vantage](https://web.archive.org/web/20170511000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInspiring%5D+%5BVantage%5D) 4 [Needle Spires](https://web.archive.org/web/20170511000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNeedle%5D+%5BSpires%5D) 2 [Glorybringer](https://web.archive.org/web/20170511000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGlorybringer%5D) 1 [Release the Gremlins](https://web.archive.org/web/20170511000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRelease%5D+%5Bthe%5D+%5BGremlins%5D) 2 [Selfless Spirit](https://web.archive.org/web/20170511000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSelfless%5D+%5BSpirit%5D) 
-
-##### Mythic (7)
-
-2 [Hazoret the Fervent](https://web.archive.org/web/20170511000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHazoret%5D+%5Bthe%5D+%5BFervent%5D) 2 [Archangel Avacyn](https://web.archive.org/web/20170511000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArchangel%5D+%5BAvacyn%5D) 1 [Chandra, Torch of Defiance](https://web.archive.org/web/20170511000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChandra,%5D+%5BTorch%5D+%5Bof%5D+%5BDefiance%5D) 2 [Gideon, Ally of Zendikar](https://web.archive.org/web/20170511000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGideon,%5D+%5BAlly%5D+%5Bof%5D+%5BZendikar%5D) 
-
-75 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Bloodlust+Inciter)
-
-[Deal Another Hand](https://web.archive.org/web/20170511000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Honored+Crop-Captain)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Honored+Crop-Captain)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Glory-Bound+Initiate)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Declaration+in+Stone)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Thraben+Inspector)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Hanweir+Garrison)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Thalia%2C+Heretic+Cathar)
-
-a:25:{i:0;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Bloodlust Inciter";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Devoted Crop-Mate";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Glory-Bound Initiate";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Hanweir Garrison";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Hazoret the Fervent";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Honored Crop-Captain";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:22:"Thalia, Heretic Cathar";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Thalia's Lieutenant";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Thraben Inspector";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Town Gossipmonger";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Declaration in Stone";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Always Watching";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Hanweir Battlements";s:22:"field\_card\_image\_front";a:0:{}}}i:13;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Inspiring Vantage";s:22:"field\_card\_image\_front";a:0:{}}}i:14;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"5";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Mountain";s:22:"field\_card\_image\_front";a:0:{}}}i:15;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Needle Spires";s:22:"field\_card\_image\_front";a:0:{}}}i:16;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"9";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Plains";s:22:"field\_card\_image\_front";a:0:{}}}i:17;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Archangel Avacyn";s:22:"field\_card\_image\_front";a:0:{}}}i:18;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Cast Out";s:22:"field\_card\_image\_front";a:0:{}}}i:19;O:8:"stdClass":3:{s:4:"type";s:12:"planeswalker";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:26:"Chandra, Torch of Defiance";s:22:"field\_card\_image\_front";a:0:{}}}i:20;O:8:"stdClass":3:{s:4:"type";s:12:"planeswalker";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:24:"Gideon, Ally of Zendikar";s:22:"field\_card\_image\_front";a:0:{}}}i:21;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Glorybringer";s:22:"field\_card\_image\_front";a:0:{}}}i:22;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Magma Spray";s:22:"field\_card\_image\_front";a:0:{}}}i:23;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Release the Gremlins";s:22:"field\_card\_image\_front";a:0:{}}}i:24;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Selfless Spirit";s:22:"field\_card\_image\_front";a:0:{}}}}
+<section class="archive-deck" data-deck id="white-red_humans">
+<h2>White-Red Humans</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (31)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBloodlust%5D+%5BInciter%5D">Bloodlust Inciter</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDevoted%5D+%5BCrop-Mate%5D">Devoted Crop-Mate</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGlory-Bound%5D+%5BInitiate%5D">Glory-Bound Initiate</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHanweir%5D+%5BGarrison%5D">Hanweir Garrison</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHazoret%5D+%5Bthe%5D+%5BFervent%5D">Hazoret the Fervent</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHonored%5D+%5BCrop-Captain%5D">Honored Crop-Captain</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThalia,%5D+%5BHeretic%5D+%5BCathar%5D">Thalia, Heretic Cathar</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThalia%5D+%5BLieutenant%5D">Thalia's Lieutenant</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThraben%5D+%5BInspector%5D">Thraben Inspector</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTown%5D+%5BGossipmonger%5D">Town Gossipmonger</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (2)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeclaration%5D+%5Bin%5D+%5BStone%5D">Declaration in Stone</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAlways%5D+%5BWatching%5D">Always Watching</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (23)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHanweir%5D+%5BBattlements%5D">Hanweir Battlements</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInspiring%5D+%5BVantage%5D">Inspiring Vantage</a></li>
+<li data-quantity="5"><span class="archive-deck-quantity">5</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D">Mountain</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNeedle%5D+%5BSpires%5D">Needle Spires</a></li>
+<li data-quantity="9"><span class="archive-deck-quantity">9</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D">Plains</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (15)</h3>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDevoted%5D+%5BCrop-Mate%5D">Devoted Crop-Mate</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNeedle%5D+%5BSpires%5D">Needle Spires</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArchangel%5D+%5BAvacyn%5D">Archangel Avacyn</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCast%5D+%5BOut%5D">Cast Out</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChandra,%5D+%5BTorch%5D+%5Bof%5D+%5BDefiance%5D">Chandra, Torch of Defiance</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGideon,%5D+%5BAlly%5D+%5Bof%5D+%5BZendikar%5D">Gideon, Ally of Zendikar</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGlorybringer%5D">Glorybringer</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMagma%5D+%5BSpray%5D">Magma Spray</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRelease%5D+%5Bthe%5D+%5BGremlins%5D">Release the Gremlins</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSelfless%5D+%5BSpirit%5D">Selfless Spirit</a></li>
+</ul>
+</div>
+</div>
+</div>
+</section>

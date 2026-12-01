@@ -116,105 +116,65 @@ Remember, too, that the point of these deckbuilding series is to enjoy the journ
 
 Here is what you get if you buy the Dark Devotion preconstructed deck. As always, I've done some sorting of the cards, separating land from creatures from non-land/non-creatures and sorting roughly on number of copies and cost. To me, this is the easiest way to eyeball the deck and see what's going on.
 
-#### Dark Devotion v.1.0
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (25)
-
-3 [Hearth Kami](https://web.archive.org/web/20050418000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHearth%5D+%5BKami%5D) 3 [Takenuma Bleeder](https://web.archive.org/web/20050418000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTakenuma%5D+%5BBleeder%5D) 3 [Villainous Ogre](https://web.archive.org/web/20050418000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVillainous%5D+%5BOgre%5D) 2 [Bile Urchin](https://web.archive.org/web/20050418000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBile%5D+%5BUrchin%5D) 2 [Scourge of Numai](https://web.archive.org/web/20050418000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScourge%5D+%5Bof%5D+%5BNumai%5D) 2 [Painwracker Oni](https://web.archive.org/web/20050418000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPainwracker%5D+%5BOni%5D) 2 [Frost Ogre](https://web.archive.org/web/20050418000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFrost%5D+%5BOgre%5D) 1 [Shinka Gatekeeper](https://web.archive.org/web/20050418000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShinka%5D+%5BGatekeeper%5D) 1 [Bloodthirsty Ogre](https://web.archive.org/web/20050418000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBloodthirsty%5D+%5BOgre%5D) 1 [Blood Speaker](https://web.archive.org/web/20050418000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlood%5D+%5BSpeaker%5D) 1 [Initiate of Blood](https://web.archive.org/web/20050418000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInitiate%5D+%5Bof%5D+%5BBlood%5D) 1 [Yukora, the Prisoner](https://web.archive.org/web/20050418000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BYukora,%5D+%5Bthe%5D+%5BPrisoner%5D) 1 [Heartless Hidetsugu](https://web.archive.org/web/20050418000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHeartless%5D+%5BHidetsugu%5D) 1 [Sokenzan Bruiser](https://web.archive.org/web/20050418000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSokenzan%5D+%5BBruiser%5D) 1 [Deathcurse Ogre](https://web.archive.org/web/20050418000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeathcurse%5D+%5BOgre%5D) 
-
-##### Sorcery (2)
-
-2 [Swallowing Plague](https://web.archive.org/web/20050418000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwallowing%5D+%5BPlague%5D) 
-
-##### Instant (5)
-
-2 [Call for Blood](https://web.archive.org/web/20050418000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCall%5D+%5Bfor%5D+%5BBlood%5D) 2 [Torrent of Stone](https://web.archive.org/web/20050418000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTorrent%5D+%5Bof%5D+%5BStone%5D) 1 [Overblaze](https://web.archive.org/web/20050418000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOverblaze%5D) 
-
-##### Enchantment (4)
-
-2 [Oni Possession](https://web.archive.org/web/20050418000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOni%5D+%5BPossession%5D) 1 [Kumano's Blessing](https://web.archive.org/web/20050418000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKumano%5D+%5BBlessing%5D) 1 [Mark of the Oni](https://web.archive.org/web/20050418000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMark%5D+%5Bof%5D+%5Bthe%5D+%5BOni%5D) 
-
-##### Land (24)
-
-14 [Swamp](https://web.archive.org/web/20050418000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 10 [Mountain](https://web.archive.org/web/20050418000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 
-
-60 Cards 
-
-##### Black (23)
-
-3 [Takenuma Bleeder](https://web.archive.org/web/20050418000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTakenuma%5D+%5BBleeder%5D) 3 [Villainous Ogre](https://web.archive.org/web/20050418000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVillainous%5D+%5BOgre%5D) 2 [Bile Urchin](https://web.archive.org/web/20050418000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBile%5D+%5BUrchin%5D) 2 [Scourge of Numai](https://web.archive.org/web/20050418000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScourge%5D+%5Bof%5D+%5BNumai%5D) 2 [Painwracker Oni](https://web.archive.org/web/20050418000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPainwracker%5D+%5BOni%5D) 1 [Bloodthirsty Ogre](https://web.archive.org/web/20050418000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBloodthirsty%5D+%5BOgre%5D) 1 [Blood Speaker](https://web.archive.org/web/20050418000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlood%5D+%5BSpeaker%5D) 1 [Yukora, the Prisoner](https://web.archive.org/web/20050418000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BYukora,%5D+%5Bthe%5D+%5BPrisoner%5D) 1 [Deathcurse Ogre](https://web.archive.org/web/20050418000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeathcurse%5D+%5BOgre%5D) 2 [Swallowing Plague](https://web.archive.org/web/20050418000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwallowing%5D+%5BPlague%5D) 2 [Oni Possession](https://web.archive.org/web/20050418000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOni%5D+%5BPossession%5D) 2 [Call for Blood](https://web.archive.org/web/20050418000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCall%5D+%5Bfor%5D+%5BBlood%5D) 1 [Mark of the Oni](https://web.archive.org/web/20050418000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMark%5D+%5Bof%5D+%5Bthe%5D+%5BOni%5D) 
-
-##### Red (13)
-
-3 [Hearth Kami](https://web.archive.org/web/20050418000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHearth%5D+%5BKami%5D) 2 [Frost Ogre](https://web.archive.org/web/20050418000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFrost%5D+%5BOgre%5D) 1 [Shinka Gatekeeper](https://web.archive.org/web/20050418000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShinka%5D+%5BGatekeeper%5D) 1 [Initiate of Blood](https://web.archive.org/web/20050418000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInitiate%5D+%5Bof%5D+%5BBlood%5D) 1 [Heartless Hidetsugu](https://web.archive.org/web/20050418000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHeartless%5D+%5BHidetsugu%5D) 1 [Sokenzan Bruiser](https://web.archive.org/web/20050418000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSokenzan%5D+%5BBruiser%5D) 2 [Torrent of Stone](https://web.archive.org/web/20050418000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTorrent%5D+%5Bof%5D+%5BStone%5D) 1 [Kumano's Blessing](https://web.archive.org/web/20050418000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKumano%5D+%5BBlessing%5D) 1 [Overblaze](https://web.archive.org/web/20050418000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOverblaze%5D) 
-
-##### Colorless (24)
-
-14 [Swamp](https://web.archive.org/web/20050418000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 10 [Mountain](https://web.archive.org/web/20050418000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 
-
-60 Cards 
-
-##### 1 (2)
-
-2 [Bile Urchin](https://web.archive.org/web/20050418000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBile%5D+%5BUrchin%5D) 
-
-##### 2 (5)
-
-3 [Hearth Kami](https://web.archive.org/web/20050418000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHearth%5D+%5BKami%5D) 2 [Swallowing Plague](https://web.archive.org/web/20050418000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwallowing%5D+%5BPlague%5D) 
-
-##### 3 (12)
-
-3 [Takenuma Bleeder](https://web.archive.org/web/20050418000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTakenuma%5D+%5BBleeder%5D) 3 [Villainous Ogre](https://web.archive.org/web/20050418000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVillainous%5D+%5BOgre%5D) 1 [Shinka Gatekeeper](https://web.archive.org/web/20050418000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShinka%5D+%5BGatekeeper%5D) 1 [Bloodthirsty Ogre](https://web.archive.org/web/20050418000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBloodthirsty%5D+%5BOgre%5D) 2 [Oni Possession](https://web.archive.org/web/20050418000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOni%5D+%5BPossession%5D) 1 [Kumano's Blessing](https://web.archive.org/web/20050418000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKumano%5D+%5BBlessing%5D) 1 [Mark of the Oni](https://web.archive.org/web/20050418000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMark%5D+%5Bof%5D+%5Bthe%5D+%5BOni%5D) 
-
-##### 4 (8)
-
-2 [Scourge of Numai](https://web.archive.org/web/20050418000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScourge%5D+%5Bof%5D+%5BNumai%5D) 1 [Blood Speaker](https://web.archive.org/web/20050418000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlood%5D+%5BSpeaker%5D) 1 [Initiate of Blood](https://web.archive.org/web/20050418000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInitiate%5D+%5Bof%5D+%5BBlood%5D) 1 [Yukora, the Prisoner](https://web.archive.org/web/20050418000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BYukora,%5D+%5Bthe%5D+%5BPrisoner%5D) 2 [Torrent of Stone](https://web.archive.org/web/20050418000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTorrent%5D+%5Bof%5D+%5BStone%5D) 1 [Overblaze](https://web.archive.org/web/20050418000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOverblaze%5D) 
-
-##### 5 (8)
-
-2 [Painwracker Oni](https://web.archive.org/web/20050418000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPainwracker%5D+%5BOni%5D) 2 [Frost Ogre](https://web.archive.org/web/20050418000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFrost%5D+%5BOgre%5D) 1 [Heartless Hidetsugu](https://web.archive.org/web/20050418000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHeartless%5D+%5BHidetsugu%5D) 1 [Sokenzan Bruiser](https://web.archive.org/web/20050418000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSokenzan%5D+%5BBruiser%5D) 2 [Call for Blood](https://web.archive.org/web/20050418000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCall%5D+%5Bfor%5D+%5BBlood%5D) 
-
-##### 6 (1)
-
-1 [Deathcurse Ogre](https://web.archive.org/web/20050418000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeathcurse%5D+%5BOgre%5D) 
-
-36 Cards 
-
-##### Common (45)
-
-14 [Swamp](https://web.archive.org/web/20050418000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 10 [Mountain](https://web.archive.org/web/20050418000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 3 [Hearth Kami](https://web.archive.org/web/20050418000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHearth%5D+%5BKami%5D) 3 [Takenuma Bleeder](https://web.archive.org/web/20050418000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTakenuma%5D+%5BBleeder%5D) 3 [Villainous Ogre](https://web.archive.org/web/20050418000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVillainous%5D+%5BOgre%5D) 2 [Bile Urchin](https://web.archive.org/web/20050418000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBile%5D+%5BUrchin%5D) 2 [Frost Ogre](https://web.archive.org/web/20050418000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFrost%5D+%5BOgre%5D) 1 [Shinka Gatekeeper](https://web.archive.org/web/20050418000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShinka%5D+%5BGatekeeper%5D) 1 [Sokenzan Bruiser](https://web.archive.org/web/20050418000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSokenzan%5D+%5BBruiser%5D) 1 [Deathcurse Ogre](https://web.archive.org/web/20050418000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeathcurse%5D+%5BOgre%5D) 2 [Call for Blood](https://web.archive.org/web/20050418000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCall%5D+%5Bfor%5D+%5BBlood%5D) 2 [Torrent of Stone](https://web.archive.org/web/20050418000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTorrent%5D+%5Bof%5D+%5BStone%5D) 1 [Kumano's Blessing](https://web.archive.org/web/20050418000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKumano%5D+%5BBlessing%5D) 
-
-##### Uncommon (13)
-
-2 [Scourge of Numai](https://web.archive.org/web/20050418000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScourge%5D+%5Bof%5D+%5BNumai%5D) 2 [Painwracker Oni](https://web.archive.org/web/20050418000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPainwracker%5D+%5BOni%5D) 1 [Bloodthirsty Ogre](https://web.archive.org/web/20050418000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBloodthirsty%5D+%5BOgre%5D) 1 [Blood Speaker](https://web.archive.org/web/20050418000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlood%5D+%5BSpeaker%5D) 1 [Initiate of Blood](https://web.archive.org/web/20050418000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInitiate%5D+%5Bof%5D+%5BBlood%5D) 2 [Swallowing Plague](https://web.archive.org/web/20050418000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwallowing%5D+%5BPlague%5D) 2 [Oni Possession](https://web.archive.org/web/20050418000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOni%5D+%5BPossession%5D) 1 [Mark of the Oni](https://web.archive.org/web/20050418000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMark%5D+%5Bof%5D+%5Bthe%5D+%5BOni%5D) 1 [Overblaze](https://web.archive.org/web/20050418000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOverblaze%5D) 
-
-##### Rare (2)
-
-1 [Yukora, the Prisoner](https://web.archive.org/web/20050418000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BYukora,%5D+%5Bthe%5D+%5BPrisoner%5D) 1 [Heartless Hidetsugu](https://web.archive.org/web/20050418000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHeartless%5D+%5BHidetsugu%5D) 
-
-60 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-
-[Deal Another Hand](https://web.archive.org/web/20050418000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Blood+Speaker)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Takenuma+Bleeder)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Deathcurse+Ogre)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Overblaze)
-
-a:24:{i:0;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"14";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:5:"Swamp";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"10";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Mountain";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Hearth Kami";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Takenuma Bleeder";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Villainous Ogre";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Bile Urchin";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Scourge of Numai";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Painwracker Oni";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Frost Ogre";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Shinka Gatekeeper";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Bloodthirsty Ogre";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Blood Speaker";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Initiate of Blood";s:22:"field\_card\_image\_front";a:0:{}}}i:13;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Yukora, the Prisoner";s:22:"field\_card\_image\_front";a:0:{}}}i:14;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Heartless Hidetsugu";s:22:"field\_card\_image\_front";a:0:{}}}i:15;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Sokenzan Bruiser";s:22:"field\_card\_image\_front";a:0:{}}}i:16;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Deathcurse Ogre";s:22:"field\_card\_image\_front";a:0:{}}}i:17;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Swallowing Plague";s:22:"field\_card\_image\_front";a:0:{}}}i:18;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Oni Possession";s:22:"field\_card\_image\_front";a:0:{}}}i:19;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Call for Blood";s:22:"field\_card\_image\_front";a:0:{}}}i:20;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Torrent of Stone";s:22:"field\_card\_image\_front";a:0:{}}}i:21;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Kumano's Blessing";s:22:"field\_card\_image\_front";a:0:{}}}i:22;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Mark of the Oni";s:22:"field\_card\_image\_front";a:0:{}}}i:23;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Overblaze";s:22:"field\_card\_image\_front";a:0:{}}}} 
+<section class="archive-deck" data-deck id="dark_devotion_v">
+<h2>Dark Devotion v.1.0</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (25)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHearth%5D+%5BKami%5D">Hearth Kami</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTakenuma%5D+%5BBleeder%5D">Takenuma Bleeder</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVillainous%5D+%5BOgre%5D">Villainous Ogre</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBile%5D+%5BUrchin%5D">Bile Urchin</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScourge%5D+%5Bof%5D+%5BNumai%5D">Scourge of Numai</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPainwracker%5D+%5BOni%5D">Painwracker Oni</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFrost%5D+%5BOgre%5D">Frost Ogre</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShinka%5D+%5BGatekeeper%5D">Shinka Gatekeeper</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBloodthirsty%5D+%5BOgre%5D">Bloodthirsty Ogre</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlood%5D+%5BSpeaker%5D">Blood Speaker</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInitiate%5D+%5Bof%5D+%5BBlood%5D">Initiate of Blood</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BYukora,%5D+%5Bthe%5D+%5BPrisoner%5D">Yukora, the Prisoner</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHeartless%5D+%5BHidetsugu%5D">Heartless Hidetsugu</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSokenzan%5D+%5BBruiser%5D">Sokenzan Bruiser</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeathcurse%5D+%5BOgre%5D">Deathcurse Ogre</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (2)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwallowing%5D+%5BPlague%5D">Swallowing Plague</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (5)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCall%5D+%5Bfor%5D+%5BBlood%5D">Call for Blood</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTorrent%5D+%5Bof%5D+%5BStone%5D">Torrent of Stone</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOverblaze%5D">Overblaze</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (4)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOni%5D+%5BPossession%5D">Oni Possession</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKumano%5D+%5BBlessing%5D">Kumano's Blessing</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMark%5D+%5Bof%5D+%5Bthe%5D+%5BOni%5D">Mark of the Oni</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (24)</h4>
+<ul>
+<li data-quantity="14"><span class="archive-deck-quantity">14</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D">Swamp</a></li>
+<li data-quantity="10"><span class="archive-deck-quantity">10</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D">Mountain</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 Before I play any games, it's worth reflecting on my first-impressions of the deck and its cards. Like all preconstructed decks, you can expect me to be a little critical of what I see. This isn't an indictment of the deck or its potential, but it helps illustrate why precons generally struggle against more polished constructed decks. It also helps me organize my thoughts about where to look for initial changes to the deck.
 
@@ -322,105 +282,67 @@ Not being able to use the Talisman right away makes Iron and [Leaden Myr](https:
 
 [Wayfarer's Bauble](https://web.archive.org/web/20050418000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wayfarer%27s+Bauble) is difficult to compare to the Myr because it's neither a creature nor a mana-producer on its own. On the other hand, it thins land from your library and can search for black or red mana as needed. If you know anything about my deckbuilding proclivities, you know that I love land-thinning. Since the deck is doing very little else in the early turns, I would rather have land taken from my library than balance my hopes on a fragile 1/1 artifact creature. Thus I think the Bauble is more reliable mana acceleration and sets up your deck better in the late-game. We'll see, I suppose.
 
-#### Dark Devotion v.1.1
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (22)
-
-4 [Takenuma Bleeder](https://web.archive.org/web/20050418000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTakenuma%5D+%5BBleeder%5D) 3 [Hearth Kami](https://web.archive.org/web/20050418000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHearth%5D+%5BKami%5D) 3 [Villainous Ogre](https://web.archive.org/web/20050418000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVillainous%5D+%5BOgre%5D) 2 [Scourge of Numai](https://web.archive.org/web/20050418000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScourge%5D+%5Bof%5D+%5BNumai%5D) 2 [Painwracker Oni](https://web.archive.org/web/20050418000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPainwracker%5D+%5BOni%5D) 2 [Frost Ogre](https://web.archive.org/web/20050418000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFrost%5D+%5BOgre%5D) 1 [Shinka Gatekeeper](https://web.archive.org/web/20050418000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShinka%5D+%5BGatekeeper%5D) 1 [Bloodthirsty Ogre](https://web.archive.org/web/20050418000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBloodthirsty%5D+%5BOgre%5D) 1 [Blood Speaker](https://web.archive.org/web/20050418000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlood%5D+%5BSpeaker%5D) 1 [Initiate of Blood](https://web.archive.org/web/20050418000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInitiate%5D+%5Bof%5D+%5BBlood%5D) 1 [Yukora, the Prisoner](https://web.archive.org/web/20050418000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BYukora,%5D+%5Bthe%5D+%5BPrisoner%5D) 1 [Heartless Hidetsugu](https://web.archive.org/web/20050418000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHeartless%5D+%5BHidetsugu%5D) 
-
-##### Sorcery (2)
-
-2 [Swallowing Plague](https://web.archive.org/web/20050418000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwallowing%5D+%5BPlague%5D) 
-
-##### Instant (5)
-
-2 [Call for Blood](https://web.archive.org/web/20050418000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCall%5D+%5Bfor%5D+%5BBlood%5D) 2 [Torrent of Stone](https://web.archive.org/web/20050418000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTorrent%5D+%5Bof%5D+%5BStone%5D) 1 [Overblaze](https://web.archive.org/web/20050418000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOverblaze%5D) 
-
-##### Artifact (4)
-
-4 [Wayfarer's Bauble](https://web.archive.org/web/20050418000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWayfarer%5D+%5BBauble%5D) 
-
-##### Enchantment (3)
-
-2 [Oni Possession](https://web.archive.org/web/20050418000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOni%5D+%5BPossession%5D) 1 [Mark of the Oni](https://web.archive.org/web/20050418000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMark%5D+%5Bof%5D+%5Bthe%5D+%5BOni%5D) 
-
-##### Land (24)
-
-14 [Swamp](https://web.archive.org/web/20050418000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 10 [Mountain](https://web.archive.org/web/20050418000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 
-
-60 Cards 
-
-##### Black (21)
-
-4 [Takenuma Bleeder](https://web.archive.org/web/20050418000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTakenuma%5D+%5BBleeder%5D) 3 [Villainous Ogre](https://web.archive.org/web/20050418000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVillainous%5D+%5BOgre%5D) 2 [Scourge of Numai](https://web.archive.org/web/20050418000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScourge%5D+%5Bof%5D+%5BNumai%5D) 2 [Painwracker Oni](https://web.archive.org/web/20050418000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPainwracker%5D+%5BOni%5D) 1 [Bloodthirsty Ogre](https://web.archive.org/web/20050418000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBloodthirsty%5D+%5BOgre%5D) 1 [Blood Speaker](https://web.archive.org/web/20050418000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlood%5D+%5BSpeaker%5D) 1 [Yukora, the Prisoner](https://web.archive.org/web/20050418000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BYukora,%5D+%5Bthe%5D+%5BPrisoner%5D) 2 [Swallowing Plague](https://web.archive.org/web/20050418000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwallowing%5D+%5BPlague%5D) 2 [Oni Possession](https://web.archive.org/web/20050418000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOni%5D+%5BPossession%5D) 2 [Call for Blood](https://web.archive.org/web/20050418000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCall%5D+%5Bfor%5D+%5BBlood%5D) 1 [Mark of the Oni](https://web.archive.org/web/20050418000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMark%5D+%5Bof%5D+%5Bthe%5D+%5BOni%5D) 
-
-##### Red (11)
-
-3 [Hearth Kami](https://web.archive.org/web/20050418000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHearth%5D+%5BKami%5D) 2 [Frost Ogre](https://web.archive.org/web/20050418000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFrost%5D+%5BOgre%5D) 1 [Shinka Gatekeeper](https://web.archive.org/web/20050418000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShinka%5D+%5BGatekeeper%5D) 1 [Initiate of Blood](https://web.archive.org/web/20050418000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInitiate%5D+%5Bof%5D+%5BBlood%5D) 1 [Heartless Hidetsugu](https://web.archive.org/web/20050418000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHeartless%5D+%5BHidetsugu%5D) 2 [Torrent of Stone](https://web.archive.org/web/20050418000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTorrent%5D+%5Bof%5D+%5BStone%5D) 1 [Overblaze](https://web.archive.org/web/20050418000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOverblaze%5D) 
-
-##### Colorless (28)
-
-14 [Swamp](https://web.archive.org/web/20050418000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 10 [Mountain](https://web.archive.org/web/20050418000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 4 [Wayfarer's Bauble](https://web.archive.org/web/20050418000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWayfarer%5D+%5BBauble%5D) 
-
-60 Cards 
-
-##### 1 (4)
-
-4 [Wayfarer's Bauble](https://web.archive.org/web/20050418000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWayfarer%5D+%5BBauble%5D) 
-
-##### 2 (5)
-
-3 [Hearth Kami](https://web.archive.org/web/20050418000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHearth%5D+%5BKami%5D) 2 [Swallowing Plague](https://web.archive.org/web/20050418000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwallowing%5D+%5BPlague%5D) 
-
-##### 3 (12)
-
-4 [Takenuma Bleeder](https://web.archive.org/web/20050418000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTakenuma%5D+%5BBleeder%5D) 3 [Villainous Ogre](https://web.archive.org/web/20050418000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVillainous%5D+%5BOgre%5D) 1 [Shinka Gatekeeper](https://web.archive.org/web/20050418000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShinka%5D+%5BGatekeeper%5D) 1 [Bloodthirsty Ogre](https://web.archive.org/web/20050418000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBloodthirsty%5D+%5BOgre%5D) 2 [Oni Possession](https://web.archive.org/web/20050418000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOni%5D+%5BPossession%5D) 1 [Mark of the Oni](https://web.archive.org/web/20050418000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMark%5D+%5Bof%5D+%5Bthe%5D+%5BOni%5D) 
-
-##### 4 (8)
-
-2 [Scourge of Numai](https://web.archive.org/web/20050418000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScourge%5D+%5Bof%5D+%5BNumai%5D) 1 [Blood Speaker](https://web.archive.org/web/20050418000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlood%5D+%5BSpeaker%5D) 1 [Initiate of Blood](https://web.archive.org/web/20050418000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInitiate%5D+%5Bof%5D+%5BBlood%5D) 1 [Yukora, the Prisoner](https://web.archive.org/web/20050418000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BYukora,%5D+%5Bthe%5D+%5BPrisoner%5D) 2 [Torrent of Stone](https://web.archive.org/web/20050418000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTorrent%5D+%5Bof%5D+%5BStone%5D) 1 [Overblaze](https://web.archive.org/web/20050418000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOverblaze%5D) 
-
-##### 5 (7)
-
-2 [Painwracker Oni](https://web.archive.org/web/20050418000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPainwracker%5D+%5BOni%5D) 2 [Frost Ogre](https://web.archive.org/web/20050418000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFrost%5D+%5BOgre%5D) 1 [Heartless Hidetsugu](https://web.archive.org/web/20050418000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHeartless%5D+%5BHidetsugu%5D) 2 [Call for Blood](https://web.archive.org/web/20050418000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCall%5D+%5Bfor%5D+%5BBlood%5D) 
-
-36 Cards 
-
-##### Common (45)
-
-14 [Swamp](https://web.archive.org/web/20050418000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 10 [Mountain](https://web.archive.org/web/20050418000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 4 [Takenuma Bleeder](https://web.archive.org/web/20050418000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTakenuma%5D+%5BBleeder%5D) 3 [Hearth Kami](https://web.archive.org/web/20050418000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHearth%5D+%5BKami%5D) 3 [Villainous Ogre](https://web.archive.org/web/20050418000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVillainous%5D+%5BOgre%5D) 2 [Frost Ogre](https://web.archive.org/web/20050418000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFrost%5D+%5BOgre%5D) 1 [Shinka Gatekeeper](https://web.archive.org/web/20050418000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShinka%5D+%5BGatekeeper%5D) 4 [Wayfarer's Bauble](https://web.archive.org/web/20050418000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWayfarer%5D+%5BBauble%5D) 2 [Call for Blood](https://web.archive.org/web/20050418000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCall%5D+%5Bfor%5D+%5BBlood%5D) 2 [Torrent of Stone](https://web.archive.org/web/20050418000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTorrent%5D+%5Bof%5D+%5BStone%5D) 
-
-##### Uncommon (13)
-
-2 [Scourge of Numai](https://web.archive.org/web/20050418000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScourge%5D+%5Bof%5D+%5BNumai%5D) 2 [Painwracker Oni](https://web.archive.org/web/20050418000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPainwracker%5D+%5BOni%5D) 1 [Bloodthirsty Ogre](https://web.archive.org/web/20050418000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBloodthirsty%5D+%5BOgre%5D) 1 [Blood Speaker](https://web.archive.org/web/20050418000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlood%5D+%5BSpeaker%5D) 1 [Initiate of Blood](https://web.archive.org/web/20050418000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInitiate%5D+%5Bof%5D+%5BBlood%5D) 2 [Swallowing Plague](https://web.archive.org/web/20050418000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwallowing%5D+%5BPlague%5D) 2 [Oni Possession](https://web.archive.org/web/20050418000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOni%5D+%5BPossession%5D) 1 [Mark of the Oni](https://web.archive.org/web/20050418000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMark%5D+%5Bof%5D+%5Bthe%5D+%5BOni%5D) 1 [Overblaze](https://web.archive.org/web/20050418000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOverblaze%5D) 
-
-##### Rare (2)
-
-1 [Yukora, the Prisoner](https://web.archive.org/web/20050418000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BYukora,%5D+%5Bthe%5D+%5BPrisoner%5D) 1 [Heartless Hidetsugu](https://web.archive.org/web/20050418000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHeartless%5D+%5BHidetsugu%5D) 
-
-60 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-
-[Deal Another Hand](https://web.archive.org/web/20050418000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Torrent+of+Stone)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Villainous+Ogre)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Wayfarer%27s+Bauble)
-
-a:21:{i:0;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"14";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:5:"Swamp";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"10";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Mountain";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Takenuma Bleeder";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Hearth Kami";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Villainous Ogre";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Scourge of Numai";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Painwracker Oni";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Frost Ogre";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Shinka Gatekeeper";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Bloodthirsty Ogre";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Blood Speaker";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Initiate of Blood";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Yukora, the Prisoner";s:22:"field\_card\_image\_front";a:0:{}}}i:13;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Heartless Hidetsugu";s:22:"field\_card\_image\_front";a:0:{}}}i:14;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Wayfarer's Bauble";s:22:"field\_card\_image\_front";a:0:{}}}i:15;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Swallowing Plague";s:22:"field\_card\_image\_front";a:0:{}}}i:16;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Oni Possession";s:22:"field\_card\_image\_front";a:0:{}}}i:17;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Call for Blood";s:22:"field\_card\_image\_front";a:0:{}}}i:18;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Torrent of Stone";s:22:"field\_card\_image\_front";a:0:{}}}i:19;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Mark of the Oni";s:22:"field\_card\_image\_front";a:0:{}}}i:20;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Overblaze";s:22:"field\_card\_image\_front";a:0:{}}}} 
+<section class="archive-deck" data-deck id="dark_devotion_v">
+<h2>Dark Devotion v.1.1</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (22)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTakenuma%5D+%5BBleeder%5D">Takenuma Bleeder</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHearth%5D+%5BKami%5D">Hearth Kami</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVillainous%5D+%5BOgre%5D">Villainous Ogre</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScourge%5D+%5Bof%5D+%5BNumai%5D">Scourge of Numai</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPainwracker%5D+%5BOni%5D">Painwracker Oni</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFrost%5D+%5BOgre%5D">Frost Ogre</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShinka%5D+%5BGatekeeper%5D">Shinka Gatekeeper</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBloodthirsty%5D+%5BOgre%5D">Bloodthirsty Ogre</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlood%5D+%5BSpeaker%5D">Blood Speaker</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInitiate%5D+%5Bof%5D+%5BBlood%5D">Initiate of Blood</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BYukora,%5D+%5Bthe%5D+%5BPrisoner%5D">Yukora, the Prisoner</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHeartless%5D+%5BHidetsugu%5D">Heartless Hidetsugu</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (2)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwallowing%5D+%5BPlague%5D">Swallowing Plague</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (5)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCall%5D+%5Bfor%5D+%5BBlood%5D">Call for Blood</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTorrent%5D+%5Bof%5D+%5BStone%5D">Torrent of Stone</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOverblaze%5D">Overblaze</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWayfarer%5D+%5BBauble%5D">Wayfarer's Bauble</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (3)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOni%5D+%5BPossession%5D">Oni Possession</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMark%5D+%5Bof%5D+%5Bthe%5D+%5BOni%5D">Mark of the Oni</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (24)</h4>
+<ul>
+<li data-quantity="14"><span class="archive-deck-quantity">14</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D">Swamp</a></li>
+<li data-quantity="10"><span class="archive-deck-quantity">10</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D">Mountain</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 So how go the changes? Did I speed up my deck at all? Let's see...
 
@@ -480,105 +402,65 @@ I'm intrigued by [Bloodthirsty Ogre](https://web.archive.org/web/20050418000000/
 
 Which leaves me here for today:
 
-#### Dark Devotion v.1.2
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (24)
-
-4 [Bloodthirsty Ogre](https://web.archive.org/web/20050418000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBloodthirsty%5D+%5BOgre%5D) 4 [Takenuma Bleeder](https://web.archive.org/web/20050418000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTakenuma%5D+%5BBleeder%5D) 4 [Scourge of Numai](https://web.archive.org/web/20050418000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScourge%5D+%5Bof%5D+%5BNumai%5D) 3 [Hearth Kami](https://web.archive.org/web/20050418000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHearth%5D+%5BKami%5D) 2 [Painwracker Oni](https://web.archive.org/web/20050418000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPainwracker%5D+%5BOni%5D) 2 [Frost Ogre](https://web.archive.org/web/20050418000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFrost%5D+%5BOgre%5D) 1 [Shinka Gatekeeper](https://web.archive.org/web/20050418000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShinka%5D+%5BGatekeeper%5D) 1 [Blood Speaker](https://web.archive.org/web/20050418000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlood%5D+%5BSpeaker%5D) 1 [Initiate of Blood](https://web.archive.org/web/20050418000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInitiate%5D+%5Bof%5D+%5BBlood%5D) 1 [Yukora, the Prisoner](https://web.archive.org/web/20050418000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BYukora,%5D+%5Bthe%5D+%5BPrisoner%5D) 1 [Heartless Hidetsugu](https://web.archive.org/web/20050418000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHeartless%5D+%5BHidetsugu%5D) 
-
-##### Sorcery (2)
-
-2 [Swallowing Plague](https://web.archive.org/web/20050418000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwallowing%5D+%5BPlague%5D) 
-
-##### Instant (5)
-
-2 [Call for Blood](https://web.archive.org/web/20050418000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCall%5D+%5Bfor%5D+%5BBlood%5D) 2 [Torrent of Stone](https://web.archive.org/web/20050418000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTorrent%5D+%5Bof%5D+%5BStone%5D) 1 [Overblaze](https://web.archive.org/web/20050418000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOverblaze%5D) 
-
-##### Artifact (4)
-
-4 [Wayfarer's Bauble](https://web.archive.org/web/20050418000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWayfarer%5D+%5BBauble%5D) 
-
-##### Enchantment (1)
-
-1 [Mark of the Oni](https://web.archive.org/web/20050418000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMark%5D+%5Bof%5D+%5Bthe%5D+%5BOni%5D) 
-
-##### Land (24)
-
-14 [Swamp](https://web.archive.org/web/20050418000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 10 [Mountain](https://web.archive.org/web/20050418000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 
-
-60 Cards 
-
-##### Black (21)
-
-4 [Bloodthirsty Ogre](https://web.archive.org/web/20050418000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBloodthirsty%5D+%5BOgre%5D) 4 [Takenuma Bleeder](https://web.archive.org/web/20050418000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTakenuma%5D+%5BBleeder%5D) 4 [Scourge of Numai](https://web.archive.org/web/20050418000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScourge%5D+%5Bof%5D+%5BNumai%5D) 2 [Painwracker Oni](https://web.archive.org/web/20050418000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPainwracker%5D+%5BOni%5D) 1 [Blood Speaker](https://web.archive.org/web/20050418000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlood%5D+%5BSpeaker%5D) 1 [Yukora, the Prisoner](https://web.archive.org/web/20050418000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BYukora,%5D+%5Bthe%5D+%5BPrisoner%5D) 2 [Swallowing Plague](https://web.archive.org/web/20050418000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwallowing%5D+%5BPlague%5D) 2 [Call for Blood](https://web.archive.org/web/20050418000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCall%5D+%5Bfor%5D+%5BBlood%5D) 1 [Mark of the Oni](https://web.archive.org/web/20050418000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMark%5D+%5Bof%5D+%5Bthe%5D+%5BOni%5D) 
-
-##### Red (11)
-
-3 [Hearth Kami](https://web.archive.org/web/20050418000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHearth%5D+%5BKami%5D) 2 [Frost Ogre](https://web.archive.org/web/20050418000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFrost%5D+%5BOgre%5D) 1 [Shinka Gatekeeper](https://web.archive.org/web/20050418000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShinka%5D+%5BGatekeeper%5D) 1 [Initiate of Blood](https://web.archive.org/web/20050418000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInitiate%5D+%5Bof%5D+%5BBlood%5D) 1 [Heartless Hidetsugu](https://web.archive.org/web/20050418000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHeartless%5D+%5BHidetsugu%5D) 2 [Torrent of Stone](https://web.archive.org/web/20050418000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTorrent%5D+%5Bof%5D+%5BStone%5D) 1 [Overblaze](https://web.archive.org/web/20050418000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOverblaze%5D) 
-
-##### Colorless (28)
-
-14 [Swamp](https://web.archive.org/web/20050418000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 10 [Mountain](https://web.archive.org/web/20050418000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 4 [Wayfarer's Bauble](https://web.archive.org/web/20050418000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWayfarer%5D+%5BBauble%5D) 
-
-60 Cards 
-
-##### 1 (4)
-
-4 [Wayfarer's Bauble](https://web.archive.org/web/20050418000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWayfarer%5D+%5BBauble%5D) 
-
-##### 2 (5)
-
-3 [Hearth Kami](https://web.archive.org/web/20050418000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHearth%5D+%5BKami%5D) 2 [Swallowing Plague](https://web.archive.org/web/20050418000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwallowing%5D+%5BPlague%5D) 
-
-##### 3 (10)
-
-4 [Bloodthirsty Ogre](https://web.archive.org/web/20050418000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBloodthirsty%5D+%5BOgre%5D) 4 [Takenuma Bleeder](https://web.archive.org/web/20050418000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTakenuma%5D+%5BBleeder%5D) 1 [Shinka Gatekeeper](https://web.archive.org/web/20050418000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShinka%5D+%5BGatekeeper%5D) 1 [Mark of the Oni](https://web.archive.org/web/20050418000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMark%5D+%5Bof%5D+%5Bthe%5D+%5BOni%5D) 
-
-##### 4 (10)
-
-4 [Scourge of Numai](https://web.archive.org/web/20050418000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScourge%5D+%5Bof%5D+%5BNumai%5D) 1 [Blood Speaker](https://web.archive.org/web/20050418000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlood%5D+%5BSpeaker%5D) 1 [Initiate of Blood](https://web.archive.org/web/20050418000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInitiate%5D+%5Bof%5D+%5BBlood%5D) 1 [Yukora, the Prisoner](https://web.archive.org/web/20050418000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BYukora,%5D+%5Bthe%5D+%5BPrisoner%5D) 2 [Torrent of Stone](https://web.archive.org/web/20050418000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTorrent%5D+%5Bof%5D+%5BStone%5D) 1 [Overblaze](https://web.archive.org/web/20050418000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOverblaze%5D) 
-
-##### 5 (7)
-
-2 [Painwracker Oni](https://web.archive.org/web/20050418000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPainwracker%5D+%5BOni%5D) 2 [Frost Ogre](https://web.archive.org/web/20050418000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFrost%5D+%5BOgre%5D) 1 [Heartless Hidetsugu](https://web.archive.org/web/20050418000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHeartless%5D+%5BHidetsugu%5D) 2 [Call for Blood](https://web.archive.org/web/20050418000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCall%5D+%5Bfor%5D+%5BBlood%5D) 
-
-36 Cards 
-
-##### Common (42)
-
-14 [Swamp](https://web.archive.org/web/20050418000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 10 [Mountain](https://web.archive.org/web/20050418000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 4 [Takenuma Bleeder](https://web.archive.org/web/20050418000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTakenuma%5D+%5BBleeder%5D) 3 [Hearth Kami](https://web.archive.org/web/20050418000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHearth%5D+%5BKami%5D) 2 [Frost Ogre](https://web.archive.org/web/20050418000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFrost%5D+%5BOgre%5D) 1 [Shinka Gatekeeper](https://web.archive.org/web/20050418000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShinka%5D+%5BGatekeeper%5D) 4 [Wayfarer's Bauble](https://web.archive.org/web/20050418000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWayfarer%5D+%5BBauble%5D) 2 [Call for Blood](https://web.archive.org/web/20050418000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCall%5D+%5Bfor%5D+%5BBlood%5D) 2 [Torrent of Stone](https://web.archive.org/web/20050418000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTorrent%5D+%5Bof%5D+%5BStone%5D) 
-
-##### Uncommon (16)
-
-4 [Bloodthirsty Ogre](https://web.archive.org/web/20050418000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBloodthirsty%5D+%5BOgre%5D) 4 [Scourge of Numai](https://web.archive.org/web/20050418000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScourge%5D+%5Bof%5D+%5BNumai%5D) 2 [Painwracker Oni](https://web.archive.org/web/20050418000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPainwracker%5D+%5BOni%5D) 1 [Blood Speaker](https://web.archive.org/web/20050418000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlood%5D+%5BSpeaker%5D) 1 [Initiate of Blood](https://web.archive.org/web/20050418000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInitiate%5D+%5Bof%5D+%5BBlood%5D) 2 [Swallowing Plague](https://web.archive.org/web/20050418000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwallowing%5D+%5BPlague%5D) 1 [Mark of the Oni](https://web.archive.org/web/20050418000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMark%5D+%5Bof%5D+%5Bthe%5D+%5BOni%5D) 1 [Overblaze](https://web.archive.org/web/20050418000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOverblaze%5D) 
-
-##### Rare (2)
-
-1 [Yukora, the Prisoner](https://web.archive.org/web/20050418000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BYukora,%5D+%5Bthe%5D+%5BPrisoner%5D) 1 [Heartless Hidetsugu](https://web.archive.org/web/20050418000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHeartless%5D+%5BHidetsugu%5D) 
-
-60 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-
-[Deal Another Hand](https://web.archive.org/web/20050418000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Heartless+Hidetsugu)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Hearth+Kami)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Wayfarer%27s+Bauble)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Wayfarer%27s+Bauble)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Call+for+Blood)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-
-a:19:{i:0;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"14";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:5:"Swamp";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"10";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Mountain";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Bloodthirsty Ogre";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Takenuma Bleeder";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Scourge of Numai";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Hearth Kami";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Painwracker Oni";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Frost Ogre";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Shinka Gatekeeper";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Blood Speaker";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Initiate of Blood";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Yukora, the Prisoner";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Heartless Hidetsugu";s:22:"field\_card\_image\_front";a:0:{}}}i:13;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Wayfarer's Bauble";s:22:"field\_card\_image\_front";a:0:{}}}i:14;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Swallowing Plague";s:22:"field\_card\_image\_front";a:0:{}}}i:15;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Call for Blood";s:22:"field\_card\_image\_front";a:0:{}}}i:16;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Torrent of Stone";s:22:"field\_card\_image\_front";a:0:{}}}i:17;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Mark of the Oni";s:22:"field\_card\_image\_front";a:0:{}}}i:18;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Overblaze";s:22:"field\_card\_image\_front";a:0:{}}}} 
+<section class="archive-deck" data-deck id="dark_devotion_v">
+<h2>Dark Devotion v.1.2</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (24)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBloodthirsty%5D+%5BOgre%5D">Bloodthirsty Ogre</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTakenuma%5D+%5BBleeder%5D">Takenuma Bleeder</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScourge%5D+%5Bof%5D+%5BNumai%5D">Scourge of Numai</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHearth%5D+%5BKami%5D">Hearth Kami</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPainwracker%5D+%5BOni%5D">Painwracker Oni</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFrost%5D+%5BOgre%5D">Frost Ogre</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShinka%5D+%5BGatekeeper%5D">Shinka Gatekeeper</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlood%5D+%5BSpeaker%5D">Blood Speaker</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInitiate%5D+%5Bof%5D+%5BBlood%5D">Initiate of Blood</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BYukora,%5D+%5Bthe%5D+%5BPrisoner%5D">Yukora, the Prisoner</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHeartless%5D+%5BHidetsugu%5D">Heartless Hidetsugu</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (2)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwallowing%5D+%5BPlague%5D">Swallowing Plague</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (5)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCall%5D+%5Bfor%5D+%5BBlood%5D">Call for Blood</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTorrent%5D+%5Bof%5D+%5BStone%5D">Torrent of Stone</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOverblaze%5D">Overblaze</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWayfarer%5D+%5BBauble%5D">Wayfarer's Bauble</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (1)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMark%5D+%5Bof%5D+%5Bthe%5D+%5BOni%5D">Mark of the Oni</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (24)</h4>
+<ul>
+<li data-quantity="14"><span class="archive-deck-quantity">14</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D">Swamp</a></li>
+<li data-quantity="10"><span class="archive-deck-quantity">10</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D">Mountain</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 I still think there is a lot to do with this deck, and unlike Ninjutsu I think I may eventually undo some of the changes I've already made. Still, we're on our way.
 

@@ -166,129 +166,88 @@ But it does aver a question: If you have *four* Approach the Second Sun, does th
 
 ![](http://media.wizards.com/2017/events/gplv17/m_Lalague-card.jpg)
 
-#### Marc Lalague's Five Dawns – GP Vegas
-
-##### 
-
- ![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (9)
-
-2 [Weaver of Currents](https://web.archive.org/web/20170617000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWeaver%5D+%5Bof%5D+%5BCurrents%5D) 1 [Angler Drake](https://web.archive.org/web/20170617000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAngler%5D+%5BDrake%5D) 2 [Naga Oracle](https://web.archive.org/web/20170617000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNaga%5D+%5BOracle%5D) 2 [Seeker of Insight](https://web.archive.org/web/20170617000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeeker%5D+%5Bof%5D+%5BInsight%5D) 1 [Tah-Crop Skirmisher](https://web.archive.org/web/20170617000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTah-Crop%5D+%5BSkirmisher%5D) 1 [Vizier of Many Faces](https://web.archive.org/web/20170617000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVizier%5D+%5Bof%5D+%5BMany%5D+%5BFaces%5D) 
-
-##### Sorcery (6)
-
-4 [Approach of the Second Sun](https://web.archive.org/web/20170617000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BApproach%5D+%5Bof%5D+%5Bthe%5D+%5BSecond%5D+%5BSun%5D) 1 [Compelling Argument](https://web.archive.org/web/20170617000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCompelling%5D+%5BArgument%5D) 1 [Floodwaters](https://web.archive.org/web/20170617000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFloodwaters%5D) 
-
-##### Instant (4)
-
-1 [Commit // Memory](https://web.archive.org/web/20170617000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCommit%5D+%5B&%5D+%5BMemory%5D) 1 [Censor](https://web.archive.org/web/20170617000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCensor%5D) 1 [Essence Scatter](https://web.archive.org/web/20170617000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEssence%5D+%5BScatter%5D) 1 [Hieroglyphic Illumination](https://web.archive.org/web/20170617000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHieroglyphic%5D+%5BIllumination%5D) 
-
-##### Artifact (1)
-
-1 [Pyramid of the Pantheon](https://web.archive.org/web/20170617000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPyramid%5D+%5Bof%5D+%5Bthe%5D+%5BPantheon%5D) 
-
-##### Enchantment (3)
-
-1 [Cast Out](https://web.archive.org/web/20170617000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCast%5D+%5BOut%5D) 2 [Gift of Paradise](https://web.archive.org/web/20170617000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGift%5D+%5Bof%5D+%5BParadise%5D) 
-
-##### Land (17)
-
-6 [Forest](https://web.archive.org/web/20170617000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 8 [Island](https://web.archive.org/web/20170617000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 1 [Plains](https://web.archive.org/web/20170617000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 2 [Painted Bluffs](https://web.archive.org/web/20170617000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPainted%5D+%5BBluffs%5D) 
-
-40 Cards 
-
-##### Sideboard (17)
-
-1 [Naga Oracle](https://web.archive.org/web/20170617000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNaga%5D+%5BOracle%5D) 1 [Cradle of the Accursed](https://web.archive.org/web/20170617000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCradle%5D+%5Bof%5D+%5Bthe%5D+%5BAccursed%5D) 1 [Aven Wind Guide](https://web.archive.org/web/20170617000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAven%5D+%5BWind%5D+%5BGuide%5D) 1 [Anointer Priest](https://web.archive.org/web/20170617000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAnointer%5D+%5BPriest%5D) 1 [Djeru's Resolve](https://web.archive.org/web/20170617000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDjeru%5D+%5BResolve%5D) 2 [Supply Caravan](https://web.archive.org/web/20170617000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSupply%5D+%5BCaravan%5D) 1 [Winged Shepherd](https://web.archive.org/web/20170617000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWinged%5D+%5BShepherd%5D) 1 [Cancel](https://web.archive.org/web/20170617000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCancel%5D) 1 [Drake Haven](https://web.archive.org/web/20170617000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDrake%5D+%5BHaven%5D) 1 [Kefnet the Mindful](https://web.archive.org/web/20170617000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKefnet%5D+%5Bthe%5D+%5BMindful%5D) 1 [Slither Blade](https://web.archive.org/web/20170617000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSlither%5D+%5BBlade%5D) 1 Great sandworm 1 [Stinging Shot](https://web.archive.org/web/20170617000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStinging%5D+%5BShot%5D) 2 [Luxa River Shrine](https://web.archive.org/web/20170617000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLuxa%5D+%5BRiver%5D+%5BShrine%5D) 1 [Start // Finish](https://web.archive.org/web/20170617000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStart%5D+%5B&%5D+%5BFinish%5D) 
-
-##### White (10)
-
-4 [Approach of the Second Sun](https://web.archive.org/web/20170617000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BApproach%5D+%5Bof%5D+%5Bthe%5D+%5BSecond%5D+%5BSun%5D) 1 [Cast Out](https://web.archive.org/web/20170617000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCast%5D+%5BOut%5D) 1 [Anointer Priest](https://web.archive.org/web/20170617000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAnointer%5D+%5BPriest%5D) 1 [Djeru's Resolve](https://web.archive.org/web/20170617000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDjeru%5D+%5BResolve%5D) 2 [Supply Caravan](https://web.archive.org/web/20170617000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSupply%5D+%5BCaravan%5D) 1 [Winged Shepherd](https://web.archive.org/web/20170617000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWinged%5D+%5BShepherd%5D) 
-
-##### Blue (18)
-
-1 [Commit // Memory](https://web.archive.org/web/20170617000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCommit%5D+%5B&%5D+%5BMemory%5D) 1 [Angler Drake](https://web.archive.org/web/20170617000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAngler%5D+%5BDrake%5D) 1 [Censor](https://web.archive.org/web/20170617000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCensor%5D) 1 [Compelling Argument](https://web.archive.org/web/20170617000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCompelling%5D+%5BArgument%5D) 1 [Essence Scatter](https://web.archive.org/web/20170617000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEssence%5D+%5BScatter%5D) 1 [Floodwaters](https://web.archive.org/web/20170617000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFloodwaters%5D) 1 [Hieroglyphic Illumination](https://web.archive.org/web/20170617000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHieroglyphic%5D+%5BIllumination%5D) 3 [Naga Oracle](https://web.archive.org/web/20170617000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNaga%5D+%5BOracle%5D) 2 [Seeker of Insight](https://web.archive.org/web/20170617000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeeker%5D+%5Bof%5D+%5BInsight%5D) 1 [Tah-Crop Skirmisher](https://web.archive.org/web/20170617000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTah-Crop%5D+%5BSkirmisher%5D) 1 [Vizier of Many Faces](https://web.archive.org/web/20170617000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVizier%5D+%5Bof%5D+%5BMany%5D+%5BFaces%5D) 1 [Cancel](https://web.archive.org/web/20170617000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCancel%5D) 1 [Drake Haven](https://web.archive.org/web/20170617000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDrake%5D+%5BHaven%5D) 1 [Kefnet the Mindful](https://web.archive.org/web/20170617000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKefnet%5D+%5Bthe%5D+%5BMindful%5D) 1 [Slither Blade](https://web.archive.org/web/20170617000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSlither%5D+%5BBlade%5D) 
-
-##### Black (1)
-
-1 [Start // Finish](https://web.archive.org/web/20170617000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStart%5D+%5B&%5D+%5BFinish%5D) 
-
-##### Green (3)
-
-2 [Gift of Paradise](https://web.archive.org/web/20170617000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGift%5D+%5Bof%5D+%5BParadise%5D) 1 [Stinging Shot](https://web.archive.org/web/20170617000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStinging%5D+%5BShot%5D) 
-
-##### Multi colored (3)
-
-2 [Weaver of Currents](https://web.archive.org/web/20170617000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWeaver%5D+%5Bof%5D+%5BCurrents%5D) 1 [Aven Wind Guide](https://web.archive.org/web/20170617000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAven%5D+%5BWind%5D+%5BGuide%5D) 
-
-##### Colorless (22)
-
-6 [Forest](https://web.archive.org/web/20170617000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 8 [Island](https://web.archive.org/web/20170617000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 1 [Plains](https://web.archive.org/web/20170617000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 2 [Painted Bluffs](https://web.archive.org/web/20170617000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPainted%5D+%5BBluffs%5D) 1 [Pyramid of the Pantheon](https://web.archive.org/web/20170617000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPyramid%5D+%5Bof%5D+%5Bthe%5D+%5BPantheon%5D) 1 [Cradle of the Accursed](https://web.archive.org/web/20170617000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCradle%5D+%5Bof%5D+%5Bthe%5D+%5BAccursed%5D) 1 Great sandworm 2 [Luxa River Shrine](https://web.archive.org/web/20170617000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLuxa%5D+%5BRiver%5D+%5BShrine%5D) 
-
-57 Cards 
-
-##### 1 (4)
-
-1 [Pyramid of the Pantheon](https://web.archive.org/web/20170617000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPyramid%5D+%5Bof%5D+%5Bthe%5D+%5BPantheon%5D) 1 [Djeru's Resolve](https://web.archive.org/web/20170617000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDjeru%5D+%5BResolve%5D) 1 [Slither Blade](https://web.archive.org/web/20170617000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSlither%5D+%5BBlade%5D) 1 [Stinging Shot](https://web.archive.org/web/20170617000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStinging%5D+%5BShot%5D) 
-
-##### 2 (7)
-
-1 [Censor](https://web.archive.org/web/20170617000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCensor%5D) 1 [Compelling Argument](https://web.archive.org/web/20170617000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCompelling%5D+%5BArgument%5D) 1 [Essence Scatter](https://web.archive.org/web/20170617000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEssence%5D+%5BScatter%5D) 2 [Seeker of Insight](https://web.archive.org/web/20170617000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeeker%5D+%5Bof%5D+%5BInsight%5D) 1 [Tah-Crop Skirmisher](https://web.archive.org/web/20170617000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTah-Crop%5D+%5BSkirmisher%5D) 1 [Anointer Priest](https://web.archive.org/web/20170617000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAnointer%5D+%5BPriest%5D) 
-
-##### 3 (10)
-
-2 [Weaver of Currents](https://web.archive.org/web/20170617000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWeaver%5D+%5Bof%5D+%5BCurrents%5D) 2 [Gift of Paradise](https://web.archive.org/web/20170617000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGift%5D+%5Bof%5D+%5BParadise%5D) 1 [Cancel](https://web.archive.org/web/20170617000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCancel%5D) 1 [Drake Haven](https://web.archive.org/web/20170617000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDrake%5D+%5BHaven%5D) 1 [Kefnet the Mindful](https://web.archive.org/web/20170617000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKefnet%5D+%5Bthe%5D+%5BMindful%5D) 2 [Luxa River Shrine](https://web.archive.org/web/20170617000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLuxa%5D+%5BRiver%5D+%5BShrine%5D) 1 [Start // Finish](https://web.archive.org/web/20170617000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStart%5D+%5B&%5D+%5BFinish%5D) 
-
-##### 4 (8)
-
-1 [Cast Out](https://web.archive.org/web/20170617000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCast%5D+%5BOut%5D) 1 [Commit // Memory](https://web.archive.org/web/20170617000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCommit%5D+%5B&%5D+%5BMemory%5D) 1 [Hieroglyphic Illumination](https://web.archive.org/web/20170617000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHieroglyphic%5D+%5BIllumination%5D) 3 [Naga Oracle](https://web.archive.org/web/20170617000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNaga%5D+%5BOracle%5D) 1 [Vizier of Many Faces](https://web.archive.org/web/20170617000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVizier%5D+%5Bof%5D+%5BMany%5D+%5BFaces%5D) 1 [Aven Wind Guide](https://web.archive.org/web/20170617000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAven%5D+%5BWind%5D+%5BGuide%5D) 
-
-##### 5 (2)
-
-2 [Supply Caravan](https://web.archive.org/web/20170617000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSupply%5D+%5BCaravan%5D) 
-
-##### 6 (3)
-
-1 [Angler Drake](https://web.archive.org/web/20170617000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAngler%5D+%5BDrake%5D) 1 [Floodwaters](https://web.archive.org/web/20170617000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFloodwaters%5D) 1 [Winged Shepherd](https://web.archive.org/web/20170617000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWinged%5D+%5BShepherd%5D) 
-
-##### 7 (4)
-
-4 [Approach of the Second Sun](https://web.archive.org/web/20170617000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BApproach%5D+%5Bof%5D+%5Bthe%5D+%5BSecond%5D+%5BSun%5D) 
-
-38 Cards 
-
-##### Common (42)
-
-6 [Forest](https://web.archive.org/web/20170617000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 8 [Island](https://web.archive.org/web/20170617000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 1 [Plains](https://web.archive.org/web/20170617000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 2 [Painted Bluffs](https://web.archive.org/web/20170617000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPainted%5D+%5BBluffs%5D) 1 [Compelling Argument](https://web.archive.org/web/20170617000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCompelling%5D+%5BArgument%5D) 1 [Essence Scatter](https://web.archive.org/web/20170617000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEssence%5D+%5BScatter%5D) 1 [Floodwaters](https://web.archive.org/web/20170617000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFloodwaters%5D) 1 [Hieroglyphic Illumination](https://web.archive.org/web/20170617000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHieroglyphic%5D+%5BIllumination%5D) 3 [Naga Oracle](https://web.archive.org/web/20170617000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNaga%5D+%5BOracle%5D) 2 [Seeker of Insight](https://web.archive.org/web/20170617000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeeker%5D+%5Bof%5D+%5BInsight%5D) 1 [Tah-Crop Skirmisher](https://web.archive.org/web/20170617000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTah-Crop%5D+%5BSkirmisher%5D) 2 [Gift of Paradise](https://web.archive.org/web/20170617000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGift%5D+%5Bof%5D+%5BParadise%5D) 1 [Cradle of the Accursed](https://web.archive.org/web/20170617000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCradle%5D+%5Bof%5D+%5Bthe%5D+%5BAccursed%5D) 1 [Anointer Priest](https://web.archive.org/web/20170617000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAnointer%5D+%5BPriest%5D) 1 [Djeru's Resolve](https://web.archive.org/web/20170617000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDjeru%5D+%5BResolve%5D) 2 [Supply Caravan](https://web.archive.org/web/20170617000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSupply%5D+%5BCaravan%5D) 1 [Winged Shepherd](https://web.archive.org/web/20170617000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWinged%5D+%5BShepherd%5D) 1 [Cancel](https://web.archive.org/web/20170617000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCancel%5D) 1 [Kefnet the Mindful](https://web.archive.org/web/20170617000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKefnet%5D+%5Bthe%5D+%5BMindful%5D) 1 [Slither Blade](https://web.archive.org/web/20170617000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSlither%5D+%5BBlade%5D) 1 Great sandworm 1 [Stinging Shot](https://web.archive.org/web/20170617000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStinging%5D+%5BShot%5D) 2 [Luxa River Shrine](https://web.archive.org/web/20170617000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLuxa%5D+%5BRiver%5D+%5BShrine%5D) 
-
-##### Uncommon (7)
-
-2 [Weaver of Currents](https://web.archive.org/web/20170617000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWeaver%5D+%5Bof%5D+%5BCurrents%5D) 1 [Cast Out](https://web.archive.org/web/20170617000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCast%5D+%5BOut%5D) 1 [Angler Drake](https://web.archive.org/web/20170617000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAngler%5D+%5BDrake%5D) 1 [Censor](https://web.archive.org/web/20170617000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCensor%5D) 1 [Aven Wind Guide](https://web.archive.org/web/20170617000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAven%5D+%5BWind%5D+%5BGuide%5D) 1 [Start // Finish](https://web.archive.org/web/20170617000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStart%5D+%5B&%5D+%5BFinish%5D) 
-
-##### Rare (8)
-
-4 [Approach of the Second Sun](https://web.archive.org/web/20170617000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BApproach%5D+%5Bof%5D+%5Bthe%5D+%5BSecond%5D+%5BSun%5D) 1 [Commit // Memory](https://web.archive.org/web/20170617000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCommit%5D+%5B&%5D+%5BMemory%5D) 1 [Vizier of Many Faces](https://web.archive.org/web/20170617000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVizier%5D+%5Bof%5D+%5BMany%5D+%5BFaces%5D) 1 [Pyramid of the Pantheon](https://web.archive.org/web/20170617000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPyramid%5D+%5Bof%5D+%5Bthe%5D+%5BPantheon%5D) 1 [Drake Haven](https://web.archive.org/web/20170617000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDrake%5D+%5BHaven%5D) 
-
-57 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-
-[Deal Another Hand](https://web.archive.org/web/20170617000000/http://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Cast+Out)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Approach+of+the+Second+Sun)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Floodwaters)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Gift+of+Paradise)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Compelling+Argument)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-
-a:34:{i:0;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"6";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Forest";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"8";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Island";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Plains";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Painted Bluffs";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Weaver of Currents";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:26:"Approach of the Second Sun";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Cast Out";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Commit // Memory";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Angler Drake";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Censor";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Compelling Argument";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Essence Scatter";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Floodwaters";s:22:"field\_card\_image\_front";a:0:{}}}i:13;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:25:"Hieroglyphic Illumination";s:22:"field\_card\_image\_front";a:0:{}}}i:14;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Naga Oracle";s:22:"field\_card\_image\_front";a:0:{}}}i:15;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Seeker of Insight";s:22:"field\_card\_image\_front";a:0:{}}}i:16;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Tah-Crop Skirmisher";s:22:"field\_card\_image\_front";a:0:{}}}i:17;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Vizier of Many Faces";s:22:"field\_card\_image\_front";a:0:{}}}i:18;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Gift of Paradise";s:22:"field\_card\_image\_front";a:0:{}}}i:19;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:23:"Pyramid of the Pantheon";s:22:"field\_card\_image\_front";a:0:{}}}i:20;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:22:"Cradle of the Accursed";s:22:"field\_card\_image\_front";a:0:{}}}i:21;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Aven Wind Guide";s:22:"field\_card\_image\_front";a:0:{}}}i:22;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Anointer Priest";s:22:"field\_card\_image\_front";a:0:{}}}i:23;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Djeru's Resolve";s:22:"field\_card\_image\_front";a:0:{}}}i:24;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Supply Caravan";s:22:"field\_card\_image\_front";a:0:{}}}i:25;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Winged Shepherd";s:22:"field\_card\_image\_front";a:0:{}}}i:26;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Cancel";s:22:"field\_card\_image\_front";a:0:{}}}i:27;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Drake Haven";s:22:"field\_card\_image\_front";a:0:{}}}i:28;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Kefnet the Mindful";s:22:"field\_card\_image\_front";a:0:{}}}i:29;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Slither Blade";s:22:"field\_card\_image\_front";a:0:{}}}i:30;O:8:"stdClass":3:{s:4:"type";s:5:"Other";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";N;s:22:"field\_card\_image\_front";N;}}i:31;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Stinging Shot";s:22:"field\_card\_image\_front";a:0:{}}}i:32;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Luxa River Shrine";s:22:"field\_card\_image\_front";a:0:{}}}i:33;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Start // Finish";s:22:"field\_card\_image\_front";a:0:{}}}} 
+<section class="archive-deck" data-deck id="marc_lalagues_five_dawns__gp_vegas">
+<h2>Marc Lalague's Five Dawns – GP Vegas</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (40)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (9)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWeaver%5D+%5Bof%5D+%5BCurrents%5D">Weaver of Currents</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAngler%5D+%5BDrake%5D">Angler Drake</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNaga%5D+%5BOracle%5D">Naga Oracle</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeeker%5D+%5Bof%5D+%5BInsight%5D">Seeker of Insight</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTah-Crop%5D+%5BSkirmisher%5D">Tah-Crop Skirmisher</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVizier%5D+%5Bof%5D+%5BMany%5D+%5BFaces%5D">Vizier of Many Faces</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (6)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BApproach%5D+%5Bof%5D+%5Bthe%5D+%5BSecond%5D+%5BSun%5D">Approach of the Second Sun</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCompelling%5D+%5BArgument%5D">Compelling Argument</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFloodwaters%5D">Floodwaters</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (4)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCommit%5D+%5B&amp;%5D+%5BMemory%5D">Commit // Memory</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCensor%5D">Censor</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEssence%5D+%5BScatter%5D">Essence Scatter</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHieroglyphic%5D+%5BIllumination%5D">Hieroglyphic Illumination</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (1)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPyramid%5D+%5Bof%5D+%5Bthe%5D+%5BPantheon%5D">Pyramid of the Pantheon</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (3)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCast%5D+%5BOut%5D">Cast Out</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGift%5D+%5Bof%5D+%5BParadise%5D">Gift of Paradise</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (17)</h4>
+<ul>
+<li data-quantity="6"><span class="archive-deck-quantity">6</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D">Forest</a></li>
+<li data-quantity="8"><span class="archive-deck-quantity">8</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D">Island</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D">Plains</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPainted%5D+%5BBluffs%5D">Painted Bluffs</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (17)</h3>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNaga%5D+%5BOracle%5D">Naga Oracle</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCradle%5D+%5Bof%5D+%5Bthe%5D+%5BAccursed%5D">Cradle of the Accursed</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAven%5D+%5BWind%5D+%5BGuide%5D">Aven Wind Guide</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAnointer%5D+%5BPriest%5D">Anointer Priest</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDjeru%5D+%5BResolve%5D">Djeru's Resolve</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSupply%5D+%5BCaravan%5D">Supply Caravan</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWinged%5D+%5BShepherd%5D">Winged Shepherd</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCancel%5D">Cancel</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDrake%5D+%5BHaven%5D">Drake Haven</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKefnet%5D+%5Bthe%5D+%5BMindful%5D">Kefnet the Mindful</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSlither%5D+%5BBlade%5D">Slither Blade</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Great+sandworm">Great sandworm</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStinging%5D+%5BShot%5D">Stinging Shot</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLuxa%5D+%5BRiver%5D+%5BShrine%5D">Luxa River Shrine</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStart%5D+%5B&amp;%5D+%5BFinish%5D">Start // Finish</a></li>
+</ul>
+</div>
+</div>
+</div>
+</section>
 
 Lalague sadly finished the Pod 2-1, losing a tough one to a Red-White aggro deck, and finished just outside the Top 8. But he was very happy with the finish, and happy with such a masterpiece of a deck.
 

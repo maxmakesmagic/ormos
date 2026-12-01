@@ -137,119 +137,85 @@ I honestly don't know. It's best to let the flavor text on [Hedron Archive](http
 
 What I do know is how to build a deck designed to defend Zendikar against the Eldrazi menace. If you're looking to retake Sea Gate, you'll want to rock something like this:
 
-#### For Zendikar!
-
-##### 
-
- ![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Planeswalker (2)
-
-1 [Gideon, Ally of Zendikar](https://web.archive.org/web/20151013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGideon,%5D+%5BAlly%5D+%5Bof%5D+%5BZendikar%5D) 1 [Kiora, Master of the Depths](https://web.archive.org/web/20151013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKiora,%5D+%5BMaster%5D+%5Bof%5D+%5Bthe%5D+%5BDepths%5D) 
-
-##### Creature (14)
-
-1 [Woodland Wanderer](https://web.archive.org/web/20151013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWoodland%5D+%5BWanderer%5D) 1 [Beastcaller Savant](https://web.archive.org/web/20151013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBeastcaller%5D+%5BSavant%5D) 1 [Lantern Scout](https://web.archive.org/web/20151013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLantern%5D+%5BScout%5D) 1 [Hero of Goma Fada](https://web.archive.org/web/20151013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHero%5D+%5Bof%5D+%5BGoma%5D+%5BFada%5D) 1 [Makindi Patrol](https://web.archive.org/web/20151013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMakindi%5D+%5BPatrol%5D) 1 [Veteran Warleader](https://web.archive.org/web/20151013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVeteran%5D+%5BWarleader%5D) 2 [Kor Bladewhirl](https://web.archive.org/web/20151013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKor%5D+%5BBladewhirl%5D) 2 [Kor Castigator](https://web.archive.org/web/20151013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKor%5D+%5BCastigator%5D) 2 [Expedition Envoy](https://web.archive.org/web/20151013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BExpedition%5D+%5BEnvoy%5D) 2 [Kor Entanglers](https://web.archive.org/web/20151013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKor%5D+%5BEntanglers%5D) 
-
-##### Sorcery (7)
-
-1 [Planar Outburst](https://web.archive.org/web/20151013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlanar%5D+%5BOutburst%5D) 1 [Exert Influence](https://web.archive.org/web/20151013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BExert%5D+%5BInfluence%5D) 2 [Clutch of Currents](https://web.archive.org/web/20151013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BClutch%5D+%5Bof%5D+%5BCurrents%5D) 3 [Unified Front](https://web.archive.org/web/20151013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUnified%5D+%5BFront%5D) 
-
-##### Instant (4)
-
-1 [Encircling Fissure](https://web.archive.org/web/20151013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEncircling%5D+%5BFissure%5D) 1 [Roil's Retribution](https://web.archive.org/web/20151013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRoil%5D+%5BRetribution%5D) 1 [Inspired Charge](https://web.archive.org/web/20151013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInspired%5D+%5BCharge%5D) 1 [Smite the Monstrous](https://web.archive.org/web/20151013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSmite%5D+%5Bthe%5D+%5BMonstrous%5D) 
-
-##### Artifact (4)
-
-1 [Hedron Archive](https://web.archive.org/web/20151013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHedron%5D+%5BArchive%5D) 1 [Aligned Hedron Network](https://web.archive.org/web/20151013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAligned%5D+%5BHedron%5D+%5BNetwork%5D) 1 [Pathway Arrows](https://web.archive.org/web/20151013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPathway%5D+%5BArrows%5D) 1 [Hedron Blade](https://web.archive.org/web/20151013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHedron%5D+%5BBlade%5D) 
-
-##### Enchantment (7)
-
-1 [Quarantine Field](https://web.archive.org/web/20151013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BQuarantine%5D+%5BField%5D) 1 [Prism Array](https://web.archive.org/web/20151013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPrism%5D+%5BArray%5D) 2 [Tightening Coils](https://web.archive.org/web/20151013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTightening%5D+%5BCoils%5D) 3 [Stasis Snare](https://web.archive.org/web/20151013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStasis%5D+%5BSnare%5D) 
-
-##### Land (22)
-
-2 [Lumbering Falls](https://web.archive.org/web/20151013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLumbering%5D+%5BFalls%5D) 2 [Prairie Stream](https://web.archive.org/web/20151013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPrairie%5D+%5BStream%5D) 2 [Canopy Vista](https://web.archive.org/web/20151013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCanopy%5D+%5BVista%5D) 8 [Plains](https://web.archive.org/web/20151013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 4 [Island](https://web.archive.org/web/20151013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 4 [Forest](https://web.archive.org/web/20151013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 
-
-60 Cards 
-
-##### White (24)
-
-1 [Gideon, Ally of Zendikar](https://web.archive.org/web/20151013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGideon,%5D+%5BAlly%5D+%5Bof%5D+%5BZendikar%5D) 1 [Quarantine Field](https://web.archive.org/web/20151013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BQuarantine%5D+%5BField%5D) 1 [Planar Outburst](https://web.archive.org/web/20151013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlanar%5D+%5BOutburst%5D) 1 [Lantern Scout](https://web.archive.org/web/20151013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLantern%5D+%5BScout%5D) 1 [Hero of Goma Fada](https://web.archive.org/web/20151013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHero%5D+%5Bof%5D+%5BGoma%5D+%5BFada%5D) 1 [Encircling Fissure](https://web.archive.org/web/20151013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEncircling%5D+%5BFissure%5D) 1 [Roil's Retribution](https://web.archive.org/web/20151013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRoil%5D+%5BRetribution%5D) 1 [Inspired Charge](https://web.archive.org/web/20151013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInspired%5D+%5BCharge%5D) 1 [Makindi Patrol](https://web.archive.org/web/20151013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMakindi%5D+%5BPatrol%5D) 1 [Smite the Monstrous](https://web.archive.org/web/20151013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSmite%5D+%5Bthe%5D+%5BMonstrous%5D) 2 [Kor Bladewhirl](https://web.archive.org/web/20151013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKor%5D+%5BBladewhirl%5D) 2 [Kor Castigator](https://web.archive.org/web/20151013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKor%5D+%5BCastigator%5D) 2 [Expedition Envoy](https://web.archive.org/web/20151013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BExpedition%5D+%5BEnvoy%5D) 2 [Kor Entanglers](https://web.archive.org/web/20151013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKor%5D+%5BEntanglers%5D) 3 [Unified Front](https://web.archive.org/web/20151013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUnified%5D+%5BFront%5D) 3 [Stasis Snare](https://web.archive.org/web/20151013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStasis%5D+%5BSnare%5D) 
-
-##### Blue (6)
-
-1 [Prism Array](https://web.archive.org/web/20151013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPrism%5D+%5BArray%5D) 1 [Exert Influence](https://web.archive.org/web/20151013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BExert%5D+%5BInfluence%5D) 2 [Tightening Coils](https://web.archive.org/web/20151013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTightening%5D+%5BCoils%5D) 2 [Clutch of Currents](https://web.archive.org/web/20151013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BClutch%5D+%5Bof%5D+%5BCurrents%5D) 
-
-##### Green (2)
-
-1 [Woodland Wanderer](https://web.archive.org/web/20151013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWoodland%5D+%5BWanderer%5D) 1 [Beastcaller Savant](https://web.archive.org/web/20151013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBeastcaller%5D+%5BSavant%5D) 
-
-##### Multi colored (2)
-
-1 [Kiora, Master of the Depths](https://web.archive.org/web/20151013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKiora,%5D+%5BMaster%5D+%5Bof%5D+%5Bthe%5D+%5BDepths%5D) 1 [Veteran Warleader](https://web.archive.org/web/20151013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVeteran%5D+%5BWarleader%5D) 
-
-##### Colorless (26)
-
-1 [Hedron Archive](https://web.archive.org/web/20151013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHedron%5D+%5BArchive%5D) 1 [Aligned Hedron Network](https://web.archive.org/web/20151013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAligned%5D+%5BHedron%5D+%5BNetwork%5D) 1 [Pathway Arrows](https://web.archive.org/web/20151013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPathway%5D+%5BArrows%5D) 1 [Hedron Blade](https://web.archive.org/web/20151013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHedron%5D+%5BBlade%5D) 2 [Lumbering Falls](https://web.archive.org/web/20151013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLumbering%5D+%5BFalls%5D) 2 [Prairie Stream](https://web.archive.org/web/20151013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPrairie%5D+%5BStream%5D) 2 [Canopy Vista](https://web.archive.org/web/20151013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCanopy%5D+%5BVista%5D) 8 [Plains](https://web.archive.org/web/20151013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 4 [Island](https://web.archive.org/web/20151013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 4 [Forest](https://web.archive.org/web/20151013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 
-
-60 Cards 
-
-##### 1 (6)
-
-1 [Pathway Arrows](https://web.archive.org/web/20151013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPathway%5D+%5BArrows%5D) 1 [Hedron Blade](https://web.archive.org/web/20151013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHedron%5D+%5BBlade%5D) 2 [Clutch of Currents](https://web.archive.org/web/20151013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BClutch%5D+%5Bof%5D+%5BCurrents%5D) 2 [Expedition Envoy](https://web.archive.org/web/20151013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BExpedition%5D+%5BEnvoy%5D) 
-
-##### 2 (8)
-
-1 [Quarantine Field](https://web.archive.org/web/20151013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BQuarantine%5D+%5BField%5D) 1 [Beastcaller Savant](https://web.archive.org/web/20151013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBeastcaller%5D+%5BSavant%5D) 2 [Tightening Coils](https://web.archive.org/web/20151013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTightening%5D+%5BCoils%5D) 2 [Kor Bladewhirl](https://web.archive.org/web/20151013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKor%5D+%5BBladewhirl%5D) 2 [Kor Castigator](https://web.archive.org/web/20151013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKor%5D+%5BCastigator%5D) 
-
-##### 3 (7)
-
-1 [Lantern Scout](https://web.archive.org/web/20151013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLantern%5D+%5BScout%5D) 1 [Encircling Fissure](https://web.archive.org/web/20151013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEncircling%5D+%5BFissure%5D) 1 [Makindi Patrol](https://web.archive.org/web/20151013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMakindi%5D+%5BPatrol%5D) 1 [Veteran Warleader](https://web.archive.org/web/20151013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVeteran%5D+%5BWarleader%5D) 3 [Stasis Snare](https://web.archive.org/web/20151013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStasis%5D+%5BSnare%5D) 
-
-##### 4 (10)
-
-1 [Gideon, Ally of Zendikar](https://web.archive.org/web/20151013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGideon,%5D+%5BAlly%5D+%5Bof%5D+%5BZendikar%5D) 1 [Kiora, Master of the Depths](https://web.archive.org/web/20151013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKiora,%5D+%5BMaster%5D+%5Bof%5D+%5Bthe%5D+%5BDepths%5D) 1 [Woodland Wanderer](https://web.archive.org/web/20151013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWoodland%5D+%5BWanderer%5D) 1 [Inspired Charge](https://web.archive.org/web/20151013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInspired%5D+%5BCharge%5D) 1 [Smite the Monstrous](https://web.archive.org/web/20151013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSmite%5D+%5Bthe%5D+%5BMonstrous%5D) 1 [Hedron Archive](https://web.archive.org/web/20151013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHedron%5D+%5BArchive%5D) 1 [Aligned Hedron Network](https://web.archive.org/web/20151013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAligned%5D+%5BHedron%5D+%5BNetwork%5D) 3 [Unified Front](https://web.archive.org/web/20151013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUnified%5D+%5BFront%5D) 
-
-##### 5 (7)
-
-1 [Prism Array](https://web.archive.org/web/20151013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPrism%5D+%5BArray%5D) 1 [Planar Outburst](https://web.archive.org/web/20151013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlanar%5D+%5BOutburst%5D) 1 [Exert Influence](https://web.archive.org/web/20151013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BExert%5D+%5BInfluence%5D) 1 [Hero of Goma Fada](https://web.archive.org/web/20151013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHero%5D+%5Bof%5D+%5BGoma%5D+%5BFada%5D) 1 [Roil's Retribution](https://web.archive.org/web/20151013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRoil%5D+%5BRetribution%5D) 2 [Kor Entanglers](https://web.archive.org/web/20151013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKor%5D+%5BEntanglers%5D) 
-
-38 Cards 
-
-##### Common (26)
-
-1 [Inspired Charge](https://web.archive.org/web/20151013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInspired%5D+%5BCharge%5D) 1 [Makindi Patrol](https://web.archive.org/web/20151013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMakindi%5D+%5BPatrol%5D) 1 [Smite the Monstrous](https://web.archive.org/web/20151013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSmite%5D+%5Bthe%5D+%5BMonstrous%5D) 1 [Hedron Blade](https://web.archive.org/web/20151013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHedron%5D+%5BBlade%5D) 2 [Tightening Coils](https://web.archive.org/web/20151013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTightening%5D+%5BCoils%5D) 2 [Clutch of Currents](https://web.archive.org/web/20151013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BClutch%5D+%5Bof%5D+%5BCurrents%5D) 2 [Kor Castigator](https://web.archive.org/web/20151013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKor%5D+%5BCastigator%5D) 8 [Plains](https://web.archive.org/web/20151013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 4 [Island](https://web.archive.org/web/20151013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 4 [Forest](https://web.archive.org/web/20151013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 
-
-##### Uncommon (16)
-
-1 [Encircling Fissure](https://web.archive.org/web/20151013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEncircling%5D+%5BFissure%5D) 1 [Roil's Retribution](https://web.archive.org/web/20151013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRoil%5D+%5BRetribution%5D) 1 [Hedron Archive](https://web.archive.org/web/20151013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHedron%5D+%5BArchive%5D) 1 [Pathway Arrows](https://web.archive.org/web/20151013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPathway%5D+%5BArrows%5D) 2 [Kor Bladewhirl](https://web.archive.org/web/20151013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKor%5D+%5BBladewhirl%5D) 2 [Expedition Envoy](https://web.archive.org/web/20151013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BExpedition%5D+%5BEnvoy%5D) 2 [Kor Entanglers](https://web.archive.org/web/20151013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKor%5D+%5BEntanglers%5D) 3 [Unified Front](https://web.archive.org/web/20151013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUnified%5D+%5BFront%5D) 3 [Stasis Snare](https://web.archive.org/web/20151013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStasis%5D+%5BSnare%5D) 
-
-##### Rare (15)
-
-1 [Woodland Wanderer](https://web.archive.org/web/20151013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWoodland%5D+%5BWanderer%5D) 1 [Prism Array](https://web.archive.org/web/20151013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPrism%5D+%5BArray%5D) 1 [Planar Outburst](https://web.archive.org/web/20151013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlanar%5D+%5BOutburst%5D) 1 [Beastcaller Savant](https://web.archive.org/web/20151013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBeastcaller%5D+%5BSavant%5D) 1 [Lantern Scout](https://web.archive.org/web/20151013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLantern%5D+%5BScout%5D) 1 [Exert Influence](https://web.archive.org/web/20151013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BExert%5D+%5BInfluence%5D) 1 [Hero of Goma Fada](https://web.archive.org/web/20151013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHero%5D+%5Bof%5D+%5BGoma%5D+%5BFada%5D) 1 [Aligned Hedron Network](https://web.archive.org/web/20151013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAligned%5D+%5BHedron%5D+%5BNetwork%5D) 1 [Veteran Warleader](https://web.archive.org/web/20151013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVeteran%5D+%5BWarleader%5D) 2 [Lumbering Falls](https://web.archive.org/web/20151013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLumbering%5D+%5BFalls%5D) 2 [Prairie Stream](https://web.archive.org/web/20151013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPrairie%5D+%5BStream%5D) 2 [Canopy Vista](https://web.archive.org/web/20151013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCanopy%5D+%5BVista%5D) 
-
-##### Mythic (3)
-
-1 [Gideon, Ally of Zendikar](https://web.archive.org/web/20151013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGideon,%5D+%5BAlly%5D+%5Bof%5D+%5BZendikar%5D) 1 [Kiora, Master of the Depths](https://web.archive.org/web/20151013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKiora,%5D+%5BMaster%5D+%5Bof%5D+%5Bthe%5D+%5BDepths%5D) 1 [Quarantine Field](https://web.archive.org/web/20151013000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BQuarantine%5D+%5BField%5D) 
-
-60 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Gideon%2C+Ally+of+Zendikar)
-
-[Deal Another Hand](https://web.archive.org/web/20151013000000/http://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Smite+the+Monstrous)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Prism+Array)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Veteran+Warleader)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Expedition+Envoy)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Plains)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Prairie+Stream)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Clutch+of+Currents)
+<section class="archive-deck" data-deck id="for_zendikar">
+<h2>For Zendikar!</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Planeswalker (2)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGideon,%5D+%5BAlly%5D+%5Bof%5D+%5BZendikar%5D">Gideon, Ally of Zendikar</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKiora,%5D+%5BMaster%5D+%5Bof%5D+%5Bthe%5D+%5BDepths%5D">Kiora, Master of the Depths</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Creature (14)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWoodland%5D+%5BWanderer%5D">Woodland Wanderer</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBeastcaller%5D+%5BSavant%5D">Beastcaller Savant</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLantern%5D+%5BScout%5D">Lantern Scout</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHero%5D+%5Bof%5D+%5BGoma%5D+%5BFada%5D">Hero of Goma Fada</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMakindi%5D+%5BPatrol%5D">Makindi Patrol</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVeteran%5D+%5BWarleader%5D">Veteran Warleader</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKor%5D+%5BBladewhirl%5D">Kor Bladewhirl</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKor%5D+%5BCastigator%5D">Kor Castigator</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BExpedition%5D+%5BEnvoy%5D">Expedition Envoy</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKor%5D+%5BEntanglers%5D">Kor Entanglers</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (7)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlanar%5D+%5BOutburst%5D">Planar Outburst</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BExert%5D+%5BInfluence%5D">Exert Influence</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BClutch%5D+%5Bof%5D+%5BCurrents%5D">Clutch of Currents</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUnified%5D+%5BFront%5D">Unified Front</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (4)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEncircling%5D+%5BFissure%5D">Encircling Fissure</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRoil%5D+%5BRetribution%5D">Roil's Retribution</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInspired%5D+%5BCharge%5D">Inspired Charge</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSmite%5D+%5Bthe%5D+%5BMonstrous%5D">Smite the Monstrous</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (4)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHedron%5D+%5BArchive%5D">Hedron Archive</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAligned%5D+%5BHedron%5D+%5BNetwork%5D">Aligned Hedron Network</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPathway%5D+%5BArrows%5D">Pathway Arrows</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHedron%5D+%5BBlade%5D">Hedron Blade</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (7)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BQuarantine%5D+%5BField%5D">Quarantine Field</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPrism%5D+%5BArray%5D">Prism Array</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTightening%5D+%5BCoils%5D">Tightening Coils</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStasis%5D+%5BSnare%5D">Stasis Snare</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (22)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLumbering%5D+%5BFalls%5D">Lumbering Falls</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPrairie%5D+%5BStream%5D">Prairie Stream</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCanopy%5D+%5BVista%5D">Canopy Vista</a></li>
+<li data-quantity="8"><span class="archive-deck-quantity">8</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D">Plains</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D">Island</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D">Forest</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 There are quite a few ways to build an effective Zendikari deck. I decided to stick with just three colors so I could at least hope to cast all my spells. But if you're lucky enough to open a bunch of the new lands, you might want to consider running four or even all five colors. It was really hard to leave [Munda, Ambush Leader](https://web.archive.org/web/20151013000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Munda%2C+Ambush+Leader) out of this deck, and I'm dying to build an awaken deck around [Noyan Dar, Roil Shaper](https://web.archive.org/web/20151013000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Noyan+Dar%2C+Roil+Shaper) at some point. [March from the Tomb](https://web.archive.org/web/20151013000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=March+from+the+Tomb) is another great card that should give you plenty of reinforcements on your journey back to Sea Gate, and it seems wrong to leave out [Drana](https://web.archive.org/web/20151013000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Drana%2C+Liberator+of+Malakir) and her Vampires entirely. You could even consider running [Ugin, the Spirit Dragon](https://web.archive.org/web/20151013000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ugin%2C+the+Spirit+Dragon) if you really want to stick it to the Eldrazi.
 

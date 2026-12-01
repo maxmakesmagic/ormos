@@ -83,98 +83,58 @@ Jensen's choice to draft a deck that fit his style served him well, as it earned
 
 You can check out what Jensen's final deck looked like below.
 
-#### William Jensen
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (14)
-
-1 [Coastline Chimera](https://web.archive.org/web/20131201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCoastline%5D+%5BChimera%5D) 1 [Disciple of Phenax](https://web.archive.org/web/20131201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDisciple%5D+%5Bof%5D+%5BPhenax%5D) 1 [Felhide Minotaur](https://web.archive.org/web/20131201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFelhide%5D+%5BMinotaur%5D) 1 [Fleshmad Steed](https://web.archive.org/web/20131201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFleshmad%5D+%5BSteed%5D) 2 [Gray Merchant of Asphodel](https://web.archive.org/web/20131201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGray%5D+%5BMerchant%5D+%5Bof%5D+%5BAsphodel%5D) 1 [Guardians of Meletis](https://web.archive.org/web/20131201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGuardians%5D+%5Bof%5D+%5BMeletis%5D) 1 [Keepsake Gorgon](https://web.archive.org/web/20131201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKeepsake%5D+%5BGorgon%5D) 1 [Meletis Charlatan](https://web.archive.org/web/20131201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMeletis%5D+%5BCharlatan%5D) 2 [Mnemonic Wall](https://web.archive.org/web/20131201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMnemonic%5D+%5BWall%5D) 1 [Returned Centaur](https://web.archive.org/web/20131201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReturned%5D+%5BCentaur%5D) 1 [Returned Phalanx](https://web.archive.org/web/20131201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReturned%5D+%5BPhalanx%5D) 1 [Thassa's Emissary](https://web.archive.org/web/20131201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThassa%5D+%5BEmissary%5D) 
-
-##### Sorcery (2)
-
-1 [Read the Bones](https://web.archive.org/web/20131201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRead%5D+%5Bthe%5D+%5BBones%5D) 1 [Sip of Hemlock](https://web.archive.org/web/20131201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSip%5D+%5Bof%5D+%5BHemlock%5D) 
-
-##### Instant (5)
-
-2 [Griptide](https://web.archive.org/web/20131201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGriptide%5D) 1 [Rescue from the Underworld](https://web.archive.org/web/20131201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRescue%5D+%5Bfrom%5D+%5Bthe%5D+%5BUnderworld%5D) 2 [Voyage's End](https://web.archive.org/web/20131201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVoyage%5D+%5BEnd%5D) 
-
-##### Enchantment (1)
-
-1 [Scourgemark](https://web.archive.org/web/20131201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScourgemark%5D) 
-
-##### Land (18)
-
-9 [Island](https://web.archive.org/web/20131201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 9 [Swamp](https://web.archive.org/web/20131201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 
-
-40 Cards 
-
-##### Blue (9)
-
-1 [Coastline Chimera](https://web.archive.org/web/20131201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCoastline%5D+%5BChimera%5D) 1 [Meletis Charlatan](https://web.archive.org/web/20131201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMeletis%5D+%5BCharlatan%5D) 2 [Mnemonic Wall](https://web.archive.org/web/20131201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMnemonic%5D+%5BWall%5D) 1 [Thassa's Emissary](https://web.archive.org/web/20131201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThassa%5D+%5BEmissary%5D) 2 [Griptide](https://web.archive.org/web/20131201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGriptide%5D) 2 [Voyage's End](https://web.archive.org/web/20131201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVoyage%5D+%5BEnd%5D) 
-
-##### Black (12)
-
-1 [Disciple of Phenax](https://web.archive.org/web/20131201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDisciple%5D+%5Bof%5D+%5BPhenax%5D) 1 [Felhide Minotaur](https://web.archive.org/web/20131201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFelhide%5D+%5BMinotaur%5D) 1 [Fleshmad Steed](https://web.archive.org/web/20131201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFleshmad%5D+%5BSteed%5D) 2 [Gray Merchant of Asphodel](https://web.archive.org/web/20131201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGray%5D+%5BMerchant%5D+%5Bof%5D+%5BAsphodel%5D) 1 [Keepsake Gorgon](https://web.archive.org/web/20131201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKeepsake%5D+%5BGorgon%5D) 1 [Returned Centaur](https://web.archive.org/web/20131201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReturned%5D+%5BCentaur%5D) 1 [Returned Phalanx](https://web.archive.org/web/20131201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReturned%5D+%5BPhalanx%5D) 1 [Read the Bones](https://web.archive.org/web/20131201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRead%5D+%5Bthe%5D+%5BBones%5D) 1 [Rescue from the Underworld](https://web.archive.org/web/20131201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRescue%5D+%5Bfrom%5D+%5Bthe%5D+%5BUnderworld%5D) 1 [Scourgemark](https://web.archive.org/web/20131201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScourgemark%5D) 1 [Sip of Hemlock](https://web.archive.org/web/20131201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSip%5D+%5Bof%5D+%5BHemlock%5D) 
-
-##### Colorless (19)
-
-9 [Island](https://web.archive.org/web/20131201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 9 [Swamp](https://web.archive.org/web/20131201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 1 [Guardians of Meletis](https://web.archive.org/web/20131201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGuardians%5D+%5Bof%5D+%5BMeletis%5D) 
-
-40 Cards 
-
-##### 2 (5)
-
-1 [Fleshmad Steed](https://web.archive.org/web/20131201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFleshmad%5D+%5BSteed%5D) 1 [Returned Phalanx](https://web.archive.org/web/20131201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReturned%5D+%5BPhalanx%5D) 1 [Scourgemark](https://web.archive.org/web/20131201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScourgemark%5D) 2 [Voyage's End](https://web.archive.org/web/20131201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVoyage%5D+%5BEnd%5D) 
-
-##### 3 (4)
-
-1 [Felhide Minotaur](https://web.archive.org/web/20131201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFelhide%5D+%5BMinotaur%5D) 1 [Guardians of Meletis](https://web.archive.org/web/20131201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGuardians%5D+%5Bof%5D+%5BMeletis%5D) 1 [Meletis Charlatan](https://web.archive.org/web/20131201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMeletis%5D+%5BCharlatan%5D) 1 [Read the Bones](https://web.archive.org/web/20131201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRead%5D+%5Bthe%5D+%5BBones%5D) 
-
-##### 4 (6)
-
-1 [Coastline Chimera](https://web.archive.org/web/20131201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCoastline%5D+%5BChimera%5D) 1 [Disciple of Phenax](https://web.archive.org/web/20131201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDisciple%5D+%5Bof%5D+%5BPhenax%5D) 1 [Returned Centaur](https://web.archive.org/web/20131201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReturned%5D+%5BCentaur%5D) 1 [Thassa's Emissary](https://web.archive.org/web/20131201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThassa%5D+%5BEmissary%5D) 2 [Griptide](https://web.archive.org/web/20131201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGriptide%5D) 
-
-##### 5 (6)
-
-2 [Gray Merchant of Asphodel](https://web.archive.org/web/20131201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGray%5D+%5BMerchant%5D+%5Bof%5D+%5BAsphodel%5D) 1 [Keepsake Gorgon](https://web.archive.org/web/20131201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKeepsake%5D+%5BGorgon%5D) 2 [Mnemonic Wall](https://web.archive.org/web/20131201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMnemonic%5D+%5BWall%5D) 1 [Rescue from the Underworld](https://web.archive.org/web/20131201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRescue%5D+%5Bfrom%5D+%5Bthe%5D+%5BUnderworld%5D) 
-
-##### 6 (1)
-
-1 [Sip of Hemlock](https://web.archive.org/web/20131201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSip%5D+%5Bof%5D+%5BHemlock%5D) 
-
-22 Cards 
-
-##### Common (36)
-
-9 [Island](https://web.archive.org/web/20131201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 9 [Swamp](https://web.archive.org/web/20131201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 1 [Coastline Chimera](https://web.archive.org/web/20131201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCoastline%5D+%5BChimera%5D) 1 [Disciple of Phenax](https://web.archive.org/web/20131201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDisciple%5D+%5Bof%5D+%5BPhenax%5D) 1 [Felhide Minotaur](https://web.archive.org/web/20131201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFelhide%5D+%5BMinotaur%5D) 1 [Fleshmad Steed](https://web.archive.org/web/20131201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFleshmad%5D+%5BSteed%5D) 2 [Gray Merchant of Asphodel](https://web.archive.org/web/20131201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGray%5D+%5BMerchant%5D+%5Bof%5D+%5BAsphodel%5D) 1 [Guardians of Meletis](https://web.archive.org/web/20131201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGuardians%5D+%5Bof%5D+%5BMeletis%5D) 2 [Mnemonic Wall](https://web.archive.org/web/20131201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMnemonic%5D+%5BWall%5D) 1 [Returned Centaur](https://web.archive.org/web/20131201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReturned%5D+%5BCentaur%5D) 1 [Returned Phalanx](https://web.archive.org/web/20131201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReturned%5D+%5BPhalanx%5D) 2 [Griptide](https://web.archive.org/web/20131201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGriptide%5D) 1 [Read the Bones](https://web.archive.org/web/20131201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRead%5D+%5Bthe%5D+%5BBones%5D) 1 [Scourgemark](https://web.archive.org/web/20131201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScourgemark%5D) 1 [Sip of Hemlock](https://web.archive.org/web/20131201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSip%5D+%5Bof%5D+%5BHemlock%5D) 2 [Voyage's End](https://web.archive.org/web/20131201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVoyage%5D+%5BEnd%5D) 
-
-##### Uncommon (3)
-
-1 [Keepsake Gorgon](https://web.archive.org/web/20131201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKeepsake%5D+%5BGorgon%5D) 1 [Thassa's Emissary](https://web.archive.org/web/20131201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThassa%5D+%5BEmissary%5D) 1 [Rescue from the Underworld](https://web.archive.org/web/20131201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRescue%5D+%5Bfrom%5D+%5Bthe%5D+%5BUnderworld%5D) 
-
-##### Rare (1)
-
-1 [Meletis Charlatan](https://web.archive.org/web/20131201000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMeletis%5D+%5BCharlatan%5D) 
-
-40 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-
-[Deal Another Hand](https://web.archive.org/web/20131201000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Meletis+Charlatan)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Fleshmad+Steed)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Returned+Centaur)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mnemonic+Wall)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Griptide)
-
-a:20:{i:0;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Island";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"9";}i:1;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:5:"Swamp";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"9";}i:2;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Coastline Chimera";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:3;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Disciple of Phenax";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:4;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Felhide Minotaur";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:5;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Fleshmad Steed";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:6;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:25:"Gray Merchant of Asphodel";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";}i:7;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Guardians of Meletis";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:8;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Keepsake Gorgon";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:9;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Meletis Charlatan";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:10;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Mnemonic Wall";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";}i:11;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Returned Centaur";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:12;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Returned Phalanx";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:13;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Thassa's Emissary";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:14;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Griptide";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"2";}i:15;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Read the Bones";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";}i:16;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:26:"Rescue from the Underworld";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";}i:17;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Scourgemark";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"1";}i:18;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Sip of Hemlock";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";}i:19;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Voyage's End";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"2";}}
+<section class="archive-deck" data-deck id="william_jensen">
+<h2>William Jensen</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (40)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (14)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCoastline%5D+%5BChimera%5D">Coastline Chimera</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDisciple%5D+%5Bof%5D+%5BPhenax%5D">Disciple of Phenax</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFelhide%5D+%5BMinotaur%5D">Felhide Minotaur</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFleshmad%5D+%5BSteed%5D">Fleshmad Steed</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGray%5D+%5BMerchant%5D+%5Bof%5D+%5BAsphodel%5D">Gray Merchant of Asphodel</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGuardians%5D+%5Bof%5D+%5BMeletis%5D">Guardians of Meletis</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKeepsake%5D+%5BGorgon%5D">Keepsake Gorgon</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMeletis%5D+%5BCharlatan%5D">Meletis Charlatan</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMnemonic%5D+%5BWall%5D">Mnemonic Wall</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReturned%5D+%5BCentaur%5D">Returned Centaur</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReturned%5D+%5BPhalanx%5D">Returned Phalanx</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThassa%5D+%5BEmissary%5D">Thassa's Emissary</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (2)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRead%5D+%5Bthe%5D+%5BBones%5D">Read the Bones</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSip%5D+%5Bof%5D+%5BHemlock%5D">Sip of Hemlock</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (5)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGriptide%5D">Griptide</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRescue%5D+%5Bfrom%5D+%5Bthe%5D+%5BUnderworld%5D">Rescue from the Underworld</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVoyage%5D+%5BEnd%5D">Voyage's End</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (1)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScourgemark%5D">Scourgemark</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (18)</h4>
+<ul>
+<li data-quantity="9"><span class="archive-deck-quantity">9</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D">Island</a></li>
+<li data-quantity="9"><span class="archive-deck-quantity">9</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D">Swamp</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>

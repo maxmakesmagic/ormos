@@ -142,96 +142,50 @@ In [today's article on TCGPlayer by Seth](http://magic.tcgplayer.com/db/article.
 
 This is Spirits pushed as far as it will go, Manfield points out, without cards like [Reflector Mage](https://web.archive.org/web/20160715000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Reflector+Mage) and the like. Expect to see something like this at FNM and on the Pro Tour in the coming weeks.
 
-#### Seth Manfield's White-Blue Spirits
-
-##### 
-
- ![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (26)
-
-4 [Bygone Bishop](https://web.archive.org/web/20160715000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBygone%5D+%5BBishop%5D) 4 [Mausoleum Wanderer](https://web.archive.org/web/20160715000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMausoleum%5D+%5BWanderer%5D) 4 [Nebelgast Herald](https://web.archive.org/web/20160715000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNebelgast%5D+%5BHerald%5D) 2 [Niblis of Frost](https://web.archive.org/web/20160715000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNiblis%5D+%5Bof%5D+%5BFrost%5D) 4 [Rattlechains](https://web.archive.org/web/20160715000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRattlechains%5D) 4 [Selfless Spirit](https://web.archive.org/web/20160715000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSelfless%5D+%5BSpirit%5D) 4 [Spell Queller](https://web.archive.org/web/20160715000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpell%5D+%5BQueller%5D) 
-
-##### Instant (8)
-
-2 [Clash of Wills](https://web.archive.org/web/20160715000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BClash%5D+%5Bof%5D+%5BWills%5D) 3 [Essence Flux](https://web.archive.org/web/20160715000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEssence%5D+%5BFlux%5D) 1 [Ojutai's Command](https://web.archive.org/web/20160715000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOjutai%5D+%5BCommand%5D) 2 [Unsubstantiate](https://web.archive.org/web/20160715000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUnsubstantiate%5D) 
-
-##### Enchantment (2)
-
-2 [Stasis Snare](https://web.archive.org/web/20160715000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStasis%5D+%5BSnare%5D) 
-
-##### Land (24)
-
-7 [Island](https://web.archive.org/web/20160715000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 2 [Meandering River](https://web.archive.org/web/20160715000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMeandering%5D+%5BRiver%5D) 7 [Plains](https://web.archive.org/web/20160715000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 4 [Port Town](https://web.archive.org/web/20160715000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPort%5D+%5BTown%5D) 4 [Prairie Stream](https://web.archive.org/web/20160715000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPrairie%5D+%5BStream%5D) 
-
-60 Cards 
-
-##### White (10)
-
-4 [Bygone Bishop](https://web.archive.org/web/20160715000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBygone%5D+%5BBishop%5D) 4 [Selfless Spirit](https://web.archive.org/web/20160715000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSelfless%5D+%5BSpirit%5D) 2 [Stasis Snare](https://web.archive.org/web/20160715000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStasis%5D+%5BSnare%5D) 
-
-##### Blue (21)
-
-4 [Mausoleum Wanderer](https://web.archive.org/web/20160715000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMausoleum%5D+%5BWanderer%5D) 4 [Nebelgast Herald](https://web.archive.org/web/20160715000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNebelgast%5D+%5BHerald%5D) 2 [Niblis of Frost](https://web.archive.org/web/20160715000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNiblis%5D+%5Bof%5D+%5BFrost%5D) 4 [Rattlechains](https://web.archive.org/web/20160715000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRattlechains%5D) 2 [Clash of Wills](https://web.archive.org/web/20160715000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BClash%5D+%5Bof%5D+%5BWills%5D) 3 [Essence Flux](https://web.archive.org/web/20160715000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEssence%5D+%5BFlux%5D) 2 [Unsubstantiate](https://web.archive.org/web/20160715000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUnsubstantiate%5D) 
-
-##### Multi colored (5)
-
-4 [Spell Queller](https://web.archive.org/web/20160715000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpell%5D+%5BQueller%5D) 1 [Ojutai's Command](https://web.archive.org/web/20160715000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOjutai%5D+%5BCommand%5D) 
-
-##### Colorless (24)
-
-7 [Island](https://web.archive.org/web/20160715000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 2 [Meandering River](https://web.archive.org/web/20160715000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMeandering%5D+%5BRiver%5D) 7 [Plains](https://web.archive.org/web/20160715000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 4 [Port Town](https://web.archive.org/web/20160715000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPort%5D+%5BTown%5D) 4 [Prairie Stream](https://web.archive.org/web/20160715000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPrairie%5D+%5BStream%5D) 
-
-60 Cards 
-
-##### 1 (9)
-
-4 [Mausoleum Wanderer](https://web.archive.org/web/20160715000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMausoleum%5D+%5BWanderer%5D) 2 [Clash of Wills](https://web.archive.org/web/20160715000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BClash%5D+%5Bof%5D+%5BWills%5D) 3 [Essence Flux](https://web.archive.org/web/20160715000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEssence%5D+%5BFlux%5D) 
-
-##### 2 (10)
-
-4 [Rattlechains](https://web.archive.org/web/20160715000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRattlechains%5D) 4 [Selfless Spirit](https://web.archive.org/web/20160715000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSelfless%5D+%5BSpirit%5D) 2 [Unsubstantiate](https://web.archive.org/web/20160715000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUnsubstantiate%5D) 
-
-##### 3 (14)
-
-4 [Bygone Bishop](https://web.archive.org/web/20160715000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBygone%5D+%5BBishop%5D) 4 [Nebelgast Herald](https://web.archive.org/web/20160715000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNebelgast%5D+%5BHerald%5D) 4 [Spell Queller](https://web.archive.org/web/20160715000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpell%5D+%5BQueller%5D) 2 [Stasis Snare](https://web.archive.org/web/20160715000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStasis%5D+%5BSnare%5D) 
-
-##### 4 (3)
-
-2 [Niblis of Frost](https://web.archive.org/web/20160715000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNiblis%5D+%5Bof%5D+%5BFrost%5D) 1 [Ojutai's Command](https://web.archive.org/web/20160715000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOjutai%5D+%5BCommand%5D) 
-
-36 Cards 
-
-##### Common (14)
-
-7 [Island](https://web.archive.org/web/20160715000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 7 [Plains](https://web.archive.org/web/20160715000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 
-
-##### Uncommon (15)
-
-4 [Nebelgast Herald](https://web.archive.org/web/20160715000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNebelgast%5D+%5BHerald%5D) 2 [Clash of Wills](https://web.archive.org/web/20160715000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BClash%5D+%5Bof%5D+%5BWills%5D) 3 [Essence Flux](https://web.archive.org/web/20160715000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEssence%5D+%5BFlux%5D) 2 [Stasis Snare](https://web.archive.org/web/20160715000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStasis%5D+%5BSnare%5D) 2 [Unsubstantiate](https://web.archive.org/web/20160715000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUnsubstantiate%5D) 2 [Meandering River](https://web.archive.org/web/20160715000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMeandering%5D+%5BRiver%5D) 
-
-##### Rare (27)
-
-4 [Bygone Bishop](https://web.archive.org/web/20160715000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBygone%5D+%5BBishop%5D) 4 [Mausoleum Wanderer](https://web.archive.org/web/20160715000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMausoleum%5D+%5BWanderer%5D) 2 [Niblis of Frost](https://web.archive.org/web/20160715000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNiblis%5D+%5Bof%5D+%5BFrost%5D) 4 [Rattlechains](https://web.archive.org/web/20160715000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRattlechains%5D) 4 [Selfless Spirit](https://web.archive.org/web/20160715000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSelfless%5D+%5BSpirit%5D) 4 [Spell Queller](https://web.archive.org/web/20160715000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpell%5D+%5BQueller%5D) 1 [Ojutai's Command](https://web.archive.org/web/20160715000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOjutai%5D+%5BCommand%5D) 4 [Port Town](https://web.archive.org/web/20160715000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPort%5D+%5BTown%5D) 
-
-##### Mythic (4)
-
-4 [Prairie Stream](https://web.archive.org/web/20160715000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPrairie%5D+%5BStream%5D) 
-
-60 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Bygone+Bishop)
-
-[Deal Another Hand](https://web.archive.org/web/20160715000000/http://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Niblis+of+Frost)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Meandering+River)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mausoleum+Wanderer)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Nebelgast+Herald)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Bygone+Bishop)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Bygone+Bishop)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Rattlechains)
+<section class="archive-deck" data-deck id="seth_manfields_white-blue_spirits">
+<h2>Seth Manfield's White-Blue Spirits</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (26)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBygone%5D+%5BBishop%5D">Bygone Bishop</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMausoleum%5D+%5BWanderer%5D">Mausoleum Wanderer</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNebelgast%5D+%5BHerald%5D">Nebelgast Herald</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNiblis%5D+%5Bof%5D+%5BFrost%5D">Niblis of Frost</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRattlechains%5D">Rattlechains</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSelfless%5D+%5BSpirit%5D">Selfless Spirit</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpell%5D+%5BQueller%5D">Spell Queller</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (8)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BClash%5D+%5Bof%5D+%5BWills%5D">Clash of Wills</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEssence%5D+%5BFlux%5D">Essence Flux</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOjutai%5D+%5BCommand%5D">Ojutai's Command</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUnsubstantiate%5D">Unsubstantiate</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (2)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStasis%5D+%5BSnare%5D">Stasis Snare</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (24)</h4>
+<ul>
+<li data-quantity="7"><span class="archive-deck-quantity">7</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D">Island</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMeandering%5D+%5BRiver%5D">Meandering River</a></li>
+<li data-quantity="7"><span class="archive-deck-quantity">7</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D">Plains</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPort%5D+%5BTown%5D">Port Town</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPrairie%5D+%5BStream%5D">Prairie Stream</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>

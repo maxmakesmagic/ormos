@@ -68,101 +68,68 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
-#### Yliajo's Bloxathid
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (23)
-
-4 [Goblin Outlander](https://web.archive.org/web/20090506000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BOutlander%5D) 4 [Hell's Thunder](https://web.archive.org/web/20090506000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHell%5D+%5BThunder%5D) 3 [Hellspark Elemental](https://web.archive.org/web/20090506000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHellspark%5D+%5BElemental%5D) 4 [Nyxathid](https://web.archive.org/web/20090506000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNyxathid%5D) 4 [Rotting Rats](https://web.archive.org/web/20090506000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRotting%5D+%5BRats%5D) 4 [Shambling Remains](https://web.archive.org/web/20090506000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShambling%5D+%5BRemains%5D) 
-
-##### Sorcery (10)
-
-2 [Banefire](https://web.archive.org/web/20090506000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBanefire%5D) 4 [Blightning](https://web.archive.org/web/20090506000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlightning%5D) 4 [Bone Splinters](https://web.archive.org/web/20090506000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBone%5D+%5BSplinters%5D) 
-
-##### Instant (1)
-
-1 [Ignite Disorder](https://web.archive.org/web/20090506000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIgnite%5D+%5BDisorder%5D) 
-
-##### Artifact (3)
-
-3 [Executioner's Capsule](https://web.archive.org/web/20090506000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BExecutioner%5D+%5BCapsule%5D) 
-
-##### Land (23)
-
-1 [Crumbling Necropolis](https://web.archive.org/web/20090506000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrumbling%5D+%5BNecropolis%5D) 9 [Mountain](https://web.archive.org/web/20090506000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 4 [Savage Lands](https://web.archive.org/web/20090506000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSavage%5D+%5BLands%5D) 9 [Swamp](https://web.archive.org/web/20090506000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 
-
-60 Cards 
-
-##### Sideboard (15)
-
-1 [Executioner's Capsule](https://web.archive.org/web/20090506000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BExecutioner%5D+%5BCapsule%5D) 3 [Ignite Disorder](https://web.archive.org/web/20090506000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIgnite%5D+%5BDisorder%5D) 4 [Goblin Assault](https://web.archive.org/web/20090506000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BAssault%5D) 4 [Infest](https://web.archive.org/web/20090506000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInfest%5D) 3 [Resounding Thunder](https://web.archive.org/web/20090506000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BResounding%5D+%5BThunder%5D) 
-
-##### Black (20)
-
-4 [Nyxathid](https://web.archive.org/web/20090506000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNyxathid%5D) 4 [Rotting Rats](https://web.archive.org/web/20090506000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRotting%5D+%5BRats%5D) 4 [Bone Splinters](https://web.archive.org/web/20090506000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBone%5D+%5BSplinters%5D) 4 [Executioner's Capsule](https://web.archive.org/web/20090506000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BExecutioner%5D+%5BCapsule%5D) 4 [Infest](https://web.archive.org/web/20090506000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInfest%5D) 
-
-##### Red (20)
-
-4 [Hell's Thunder](https://web.archive.org/web/20090506000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHell%5D+%5BThunder%5D) 3 [Hellspark Elemental](https://web.archive.org/web/20090506000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHellspark%5D+%5BElemental%5D) 2 [Banefire](https://web.archive.org/web/20090506000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBanefire%5D) 4 [Ignite Disorder](https://web.archive.org/web/20090506000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIgnite%5D+%5BDisorder%5D) 4 [Goblin Assault](https://web.archive.org/web/20090506000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BAssault%5D) 3 [Resounding Thunder](https://web.archive.org/web/20090506000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BResounding%5D+%5BThunder%5D) 
-
-##### Multi colored (12)
-
-4 [Goblin Outlander](https://web.archive.org/web/20090506000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BOutlander%5D) 4 [Shambling Remains](https://web.archive.org/web/20090506000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShambling%5D+%5BRemains%5D) 4 [Blightning](https://web.archive.org/web/20090506000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlightning%5D) 
-
-##### Colorless (23)
-
-1 [Crumbling Necropolis](https://web.archive.org/web/20090506000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrumbling%5D+%5BNecropolis%5D) 9 [Mountain](https://web.archive.org/web/20090506000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 4 [Savage Lands](https://web.archive.org/web/20090506000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSavage%5D+%5BLands%5D) 9 [Swamp](https://web.archive.org/web/20090506000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 
-
-75 Cards 
-
-##### 1 (10)
-
-2 [Banefire](https://web.archive.org/web/20090506000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBanefire%5D) 4 [Bone Splinters](https://web.archive.org/web/20090506000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBone%5D+%5BSplinters%5D) 4 [Executioner's Capsule](https://web.archive.org/web/20090506000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BExecutioner%5D+%5BCapsule%5D) 
-
-##### 2 (15)
-
-4 [Goblin Outlander](https://web.archive.org/web/20090506000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BOutlander%5D) 3 [Hellspark Elemental](https://web.archive.org/web/20090506000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHellspark%5D+%5BElemental%5D) 4 [Rotting Rats](https://web.archive.org/web/20090506000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRotting%5D+%5BRats%5D) 4 [Ignite Disorder](https://web.archive.org/web/20090506000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIgnite%5D+%5BDisorder%5D) 
-
-##### 3 (27)
-
-4 [Hell's Thunder](https://web.archive.org/web/20090506000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHell%5D+%5BThunder%5D) 4 [Nyxathid](https://web.archive.org/web/20090506000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNyxathid%5D) 4 [Shambling Remains](https://web.archive.org/web/20090506000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShambling%5D+%5BRemains%5D) 4 [Blightning](https://web.archive.org/web/20090506000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlightning%5D) 4 [Goblin Assault](https://web.archive.org/web/20090506000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BAssault%5D) 4 [Infest](https://web.archive.org/web/20090506000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInfest%5D) 3 [Resounding Thunder](https://web.archive.org/web/20090506000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BResounding%5D+%5BThunder%5D) 
-
-52 Cards 
-
-##### Common (37)
-
-9 [Mountain](https://web.archive.org/web/20090506000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 9 [Swamp](https://web.archive.org/web/20090506000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 4 [Goblin Outlander](https://web.archive.org/web/20090506000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BOutlander%5D) 4 [Rotting Rats](https://web.archive.org/web/20090506000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRotting%5D+%5BRats%5D) 4 [Bone Splinters](https://web.archive.org/web/20090506000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBone%5D+%5BSplinters%5D) 4 [Executioner's Capsule](https://web.archive.org/web/20090506000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BExecutioner%5D+%5BCapsule%5D) 3 [Resounding Thunder](https://web.archive.org/web/20090506000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BResounding%5D+%5BThunder%5D) 
-
-##### Uncommon (24)
-
-1 [Crumbling Necropolis](https://web.archive.org/web/20090506000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrumbling%5D+%5BNecropolis%5D) 4 [Savage Lands](https://web.archive.org/web/20090506000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSavage%5D+%5BLands%5D) 3 [Hellspark Elemental](https://web.archive.org/web/20090506000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHellspark%5D+%5BElemental%5D) 4 [Shambling Remains](https://web.archive.org/web/20090506000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShambling%5D+%5BRemains%5D) 4 [Blightning](https://web.archive.org/web/20090506000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlightning%5D) 4 [Ignite Disorder](https://web.archive.org/web/20090506000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIgnite%5D+%5BDisorder%5D) 4 [Infest](https://web.archive.org/web/20090506000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInfest%5D) 
-
-##### Rare (14)
-
-4 [Hell's Thunder](https://web.archive.org/web/20090506000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHell%5D+%5BThunder%5D) 4 [Nyxathid](https://web.archive.org/web/20090506000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNyxathid%5D) 2 [Banefire](https://web.archive.org/web/20090506000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBanefire%5D) 4 [Goblin Assault](https://web.archive.org/web/20090506000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BAssault%5D) 
-
-75 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Crumbling+Necropolis)
-
-[Deal Another Hand](https://web.archive.org/web/20090506000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Rotting+Rats)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Hell%27s+Thunder)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Rotting+Rats)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Bone+Splinters)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-
-a:18:{i:0;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Crumbling Necropolis";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";}i:1;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Mountain";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"9";}i:2;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Savage Lands";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";}i:3;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:5:"Swamp";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"9";}i:4;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Goblin Outlander";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:5;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Hell's Thunder";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:6;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Hellspark Elemental";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";}i:7;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Nyxathid";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:8;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Rotting Rats";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:9;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Shambling Remains";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:10;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Banefire";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"2";}i:11;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Blightning";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";}i:12;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Bone Splinters";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";}i:13;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:21:"Executioner's Capsule";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"3";}i:14;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Ignite Disorder";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";}i:15;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Goblin Assault";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:11:"enchantment";s:10:"deck\_count";i:0;}i:16;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Infest";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";i:0;}i:17;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Resounding Thunder";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";i:0;}} 
+<section class="archive-deck" data-deck id="yliajos_bloxathid">
+<h2>Yliajo's Bloxathid</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (23)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BOutlander%5D">Goblin Outlander</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHell%5D+%5BThunder%5D">Hell's Thunder</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHellspark%5D+%5BElemental%5D">Hellspark Elemental</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNyxathid%5D">Nyxathid</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRotting%5D+%5BRats%5D">Rotting Rats</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShambling%5D+%5BRemains%5D">Shambling Remains</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (10)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBanefire%5D">Banefire</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlightning%5D">Blightning</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBone%5D+%5BSplinters%5D">Bone Splinters</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (1)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIgnite%5D+%5BDisorder%5D">Ignite Disorder</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (3)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BExecutioner%5D+%5BCapsule%5D">Executioner's Capsule</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (23)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrumbling%5D+%5BNecropolis%5D">Crumbling Necropolis</a></li>
+<li data-quantity="9"><span class="archive-deck-quantity">9</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D">Mountain</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSavage%5D+%5BLands%5D">Savage Lands</a></li>
+<li data-quantity="9"><span class="archive-deck-quantity">9</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D">Swamp</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (15)</h3>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BExecutioner%5D+%5BCapsule%5D">Executioner's Capsule</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIgnite%5D+%5BDisorder%5D">Ignite Disorder</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BAssault%5D">Goblin Assault</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInfest%5D">Infest</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BResounding%5D+%5BThunder%5D">Resounding Thunder</a></li>
+</ul>
+</div>
+</div>
+</div>
+</section>
 
   
 

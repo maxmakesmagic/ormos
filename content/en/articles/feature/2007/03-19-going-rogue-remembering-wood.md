@@ -90,109 +90,69 @@ See, I knew that Going Rogue 2 would be the same chronicle with a new deck. The 
 > 
 > *One of my favourite decks (maybe even the deck that got me excited about Green in the first place) was a deck you built for a tournament: Fattie Wood. Ever since then I've had a bit of a soft spot for mono-Green control decks, and I would be really, really happy if Skyshroud Claim were reprinted. I don't know if you have plans for Going Rogue 2 (you know there's going to be one :)), but I vote for MGC. :) I was planning to attend Ontario Champs, but unfortunately I couldn't. If I could have, though, I would've played something along these lines, an homage to Secret Force, with [Mwonvuli Acid-Moss](https://web.archive.org/web/20070319000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mwonvuli+Acid-Moss) doing its best Skyshroud Claim impression:*
 
-#### Modern Mono-Green Control - Standard
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (26)
-
-4 [Llanowar Elves](https://web.archive.org/web/20070319000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLlanowar%5D+%5BElves%5D) 4 [Boreal Druid](https://web.archive.org/web/20070319000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBoreal%5D+%5BDruid%5D) 4 [Wall of Roots](https://web.archive.org/web/20070319000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWall%5D+%5Bof%5D+%5BRoots%5D) 4 [Ohran Viper](https://web.archive.org/web/20070319000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOhran%5D+%5BViper%5D) 4 [Spike Feeder](https://web.archive.org/web/20070319000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpike%5D+%5BFeeder%5D) 4 [Spectral Force](https://web.archive.org/web/20070319000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpectral%5D+%5BForce%5D) 2 [Gleancrawler](https://web.archive.org/web/20070319000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGleancrawler%5D) 
-
-##### Sorcery (8)
-
-4 [Creeping Mold](https://web.archive.org/web/20070319000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCreeping%5D+%5BMold%5D) 4 [Mwonvuli Acid-Moss](https://web.archive.org/web/20070319000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMwonvuli%5D+%5BAcid-Moss%5D) 
-
-##### Instant (1)
-
-1 [Squall Line](https://web.archive.org/web/20070319000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSquall%5D+%5BLine%5D) 
-
-##### Enchantment (3)
-
-3 [Moldervine Cloak](https://web.archive.org/web/20070319000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMoldervine%5D+%5BCloak%5D) 
-
-##### Land (23)
-
-18 [Forest](https://web.archive.org/web/20070319000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 1 [Swarmyard](https://web.archive.org/web/20070319000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwarmyard%5D) 3 [Ghost Quarter](https://web.archive.org/web/20070319000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGhost%5D+%5BQuarter%5D) 1 [Pendelhaven](https://web.archive.org/web/20070319000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPendelhaven%5D) 
-
-61 Cards 
-
-##### Sideboard (15)
-
-1 [Ghost Quarter](https://web.archive.org/web/20070319000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGhost%5D+%5BQuarter%5D) 1 [Squall Line](https://web.archive.org/web/20070319000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSquall%5D+%5BLine%5D) 4 [Penumbra Spider](https://web.archive.org/web/20070319000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPenumbra%5D+%5BSpider%5D) 4 [Serrated Arrows](https://web.archive.org/web/20070319000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSerrated%5D+%5BArrows%5D) 3 [Loaming Shaman](https://web.archive.org/web/20070319000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLoaming%5D+%5BShaman%5D) 2 [Loxodon Warhammer](https://web.archive.org/web/20070319000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLoxodon%5D+%5BWarhammer%5D) 
-
-##### Green (44)
-
-4 [Llanowar Elves](https://web.archive.org/web/20070319000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLlanowar%5D+%5BElves%5D) 4 [Boreal Druid](https://web.archive.org/web/20070319000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBoreal%5D+%5BDruid%5D) 4 [Wall of Roots](https://web.archive.org/web/20070319000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWall%5D+%5Bof%5D+%5BRoots%5D) 4 [Ohran Viper](https://web.archive.org/web/20070319000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOhran%5D+%5BViper%5D) 4 [Spike Feeder](https://web.archive.org/web/20070319000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpike%5D+%5BFeeder%5D) 4 [Spectral Force](https://web.archive.org/web/20070319000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpectral%5D+%5BForce%5D) 4 [Creeping Mold](https://web.archive.org/web/20070319000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCreeping%5D+%5BMold%5D) 4 [Mwonvuli Acid-Moss](https://web.archive.org/web/20070319000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMwonvuli%5D+%5BAcid-Moss%5D) 3 [Moldervine Cloak](https://web.archive.org/web/20070319000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMoldervine%5D+%5BCloak%5D) 2 [Squall Line](https://web.archive.org/web/20070319000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSquall%5D+%5BLine%5D) 4 [Penumbra Spider](https://web.archive.org/web/20070319000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPenumbra%5D+%5BSpider%5D) 3 [Loaming Shaman](https://web.archive.org/web/20070319000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLoaming%5D+%5BShaman%5D) 
-
-##### Multi colored (2)
-
-2 [Gleancrawler](https://web.archive.org/web/20070319000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGleancrawler%5D) 
-
-##### Colorless (30)
-
-18 [Forest](https://web.archive.org/web/20070319000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 1 [Swarmyard](https://web.archive.org/web/20070319000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwarmyard%5D) 4 [Ghost Quarter](https://web.archive.org/web/20070319000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGhost%5D+%5BQuarter%5D) 1 [Pendelhaven](https://web.archive.org/web/20070319000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPendelhaven%5D) 4 [Serrated Arrows](https://web.archive.org/web/20070319000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSerrated%5D+%5BArrows%5D) 2 [Loxodon Warhammer](https://web.archive.org/web/20070319000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLoxodon%5D+%5BWarhammer%5D) 
-
-76 Cards 
-
-##### 1 (8)
-
-4 [Llanowar Elves](https://web.archive.org/web/20070319000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLlanowar%5D+%5BElves%5D) 4 [Boreal Druid](https://web.archive.org/web/20070319000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBoreal%5D+%5BDruid%5D) 
-
-##### 2 (6)
-
-4 [Wall of Roots](https://web.archive.org/web/20070319000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWall%5D+%5Bof%5D+%5BRoots%5D) 2 [Squall Line](https://web.archive.org/web/20070319000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSquall%5D+%5BLine%5D) 
-
-##### 3 (16)
-
-4 [Ohran Viper](https://web.archive.org/web/20070319000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOhran%5D+%5BViper%5D) 4 [Spike Feeder](https://web.archive.org/web/20070319000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpike%5D+%5BFeeder%5D) 3 [Moldervine Cloak](https://web.archive.org/web/20070319000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMoldervine%5D+%5BCloak%5D) 3 [Loaming Shaman](https://web.archive.org/web/20070319000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLoaming%5D+%5BShaman%5D) 2 [Loxodon Warhammer](https://web.archive.org/web/20070319000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLoxodon%5D+%5BWarhammer%5D) 
-
-##### 4 (16)
-
-4 [Creeping Mold](https://web.archive.org/web/20070319000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCreeping%5D+%5BMold%5D) 4 [Mwonvuli Acid-Moss](https://web.archive.org/web/20070319000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMwonvuli%5D+%5BAcid-Moss%5D) 4 [Penumbra Spider](https://web.archive.org/web/20070319000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPenumbra%5D+%5BSpider%5D) 4 [Serrated Arrows](https://web.archive.org/web/20070319000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSerrated%5D+%5BArrows%5D) 
-
-##### 5 (4)
-
-4 [Spectral Force](https://web.archive.org/web/20070319000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpectral%5D+%5BForce%5D) 
-
-##### 6 (2)
-
-2 [Gleancrawler](https://web.archive.org/web/20070319000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGleancrawler%5D) 
-
-52 Cards 
-
-##### Common (45)
-
-18 [Forest](https://web.archive.org/web/20070319000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 4 [Llanowar Elves](https://web.archive.org/web/20070319000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLlanowar%5D+%5BElves%5D) 4 [Boreal Druid](https://web.archive.org/web/20070319000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBoreal%5D+%5BDruid%5D) 4 [Wall of Roots](https://web.archive.org/web/20070319000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWall%5D+%5Bof%5D+%5BRoots%5D) 4 [Mwonvuli Acid-Moss](https://web.archive.org/web/20070319000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMwonvuli%5D+%5BAcid-Moss%5D) 3 [Moldervine Cloak](https://web.archive.org/web/20070319000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMoldervine%5D+%5BCloak%5D) 4 [Penumbra Spider](https://web.archive.org/web/20070319000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPenumbra%5D+%5BSpider%5D) 4 [Serrated Arrows](https://web.archive.org/web/20070319000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSerrated%5D+%5BArrows%5D) 
-
-##### Uncommon (15)
-
-4 [Ghost Quarter](https://web.archive.org/web/20070319000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGhost%5D+%5BQuarter%5D) 4 [Spike Feeder](https://web.archive.org/web/20070319000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpike%5D+%5BFeeder%5D) 4 [Creeping Mold](https://web.archive.org/web/20070319000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCreeping%5D+%5BMold%5D) 3 [Loaming Shaman](https://web.archive.org/web/20070319000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLoaming%5D+%5BShaman%5D) 
-
-##### Rare (16)
-
-1 [Swarmyard](https://web.archive.org/web/20070319000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwarmyard%5D) 1 [Pendelhaven](https://web.archive.org/web/20070319000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPendelhaven%5D) 4 [Ohran Viper](https://web.archive.org/web/20070319000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOhran%5D+%5BViper%5D) 4 [Spectral Force](https://web.archive.org/web/20070319000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpectral%5D+%5BForce%5D) 2 [Gleancrawler](https://web.archive.org/web/20070319000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGleancrawler%5D) 2 [Squall Line](https://web.archive.org/web/20070319000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSquall%5D+%5BLine%5D) 2 [Loxodon Warhammer](https://web.archive.org/web/20070319000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLoxodon%5D+%5BWarhammer%5D) 
-
-76 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-
-[Deal Another Hand](https://web.archive.org/web/20070319000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Creeping+Mold)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Boreal+Druid)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Wall+of+Roots)
-
-a:19:{i:0;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"18";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Forest";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Swarmyard";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Ghost Quarter";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Pendelhaven";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Llanowar Elves";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Boreal Druid";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Wall of Roots";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Ohran Viper";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Spike Feeder";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Spectral Force";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Gleancrawler";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Creeping Mold";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Mwonvuli Acid-Moss";s:22:"field\_card\_image\_front";a:0:{}}}i:13;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Moldervine Cloak";s:22:"field\_card\_image\_front";a:0:{}}}i:14;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Squall Line";s:22:"field\_card\_image\_front";a:0:{}}}i:15;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Penumbra Spider";s:22:"field\_card\_image\_front";a:0:{}}}i:16;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Serrated Arrows";s:22:"field\_card\_image\_front";a:0:{}}}i:17;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Loaming Shaman";s:22:"field\_card\_image\_front";a:0:{}}}i:18;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Loxodon Warhammer";s:22:"field\_card\_image\_front";a:0:{}}}} 
+<section class="archive-deck" data-deck id="modern_mono-green_control_-_standard">
+<h2>Modern Mono-Green Control - Standard</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (61)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (26)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLlanowar%5D+%5BElves%5D">Llanowar Elves</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBoreal%5D+%5BDruid%5D">Boreal Druid</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWall%5D+%5Bof%5D+%5BRoots%5D">Wall of Roots</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOhran%5D+%5BViper%5D">Ohran Viper</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpike%5D+%5BFeeder%5D">Spike Feeder</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpectral%5D+%5BForce%5D">Spectral Force</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGleancrawler%5D">Gleancrawler</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (8)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCreeping%5D+%5BMold%5D">Creeping Mold</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMwonvuli%5D+%5BAcid-Moss%5D">Mwonvuli Acid-Moss</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (1)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSquall%5D+%5BLine%5D">Squall Line</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (3)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMoldervine%5D+%5BCloak%5D">Moldervine Cloak</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (23)</h4>
+<ul>
+<li data-quantity="18"><span class="archive-deck-quantity">18</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D">Forest</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwarmyard%5D">Swarmyard</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGhost%5D+%5BQuarter%5D">Ghost Quarter</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPendelhaven%5D">Pendelhaven</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (15)</h3>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGhost%5D+%5BQuarter%5D">Ghost Quarter</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSquall%5D+%5BLine%5D">Squall Line</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPenumbra%5D+%5BSpider%5D">Penumbra Spider</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSerrated%5D+%5BArrows%5D">Serrated Arrows</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLoaming%5D+%5BShaman%5D">Loaming Shaman</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLoxodon%5D+%5BWarhammer%5D">Loxodon Warhammer</a></li>
+</ul>
+</div>
+</div>
+</div>
+</section>
 
 > \[snip\] 
 > 
@@ -268,97 +228,52 @@ After looking at my list, I dropped [Wall of Roots](https://web.archive.org/web/
 
 Here, then, is where I'm beginning. As you should know from last time, it's a safe bet it's not where I'll be ending: 
 
-#### Wood 2007 v.1.0
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (23)
-
-4 [Boreal Druid](https://web.archive.org/web/20070319000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBoreal%5D+%5BDruid%5D) 4 [Llanowar Elves](https://web.archive.org/web/20070319000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLlanowar%5D+%5BElves%5D) 4 [Ohran Viper](https://web.archive.org/web/20070319000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOhran%5D+%5BViper%5D) 4 [Yavimaya Dryad](https://web.archive.org/web/20070319000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BYavimaya%5D+%5BDryad%5D) 3 [Unyaro Bees](https://web.archive.org/web/20070319000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUnyaro%5D+%5BBees%5D) 3 [Indrik Stomphowler](https://web.archive.org/web/20070319000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIndrik%5D+%5BStomphowler%5D) 1 [Jedit Ojanen of Efrava](https://web.archive.org/web/20070319000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJedit%5D+%5BOjanen%5D+%5Bof%5D+%5BEfrava%5D) 
-
-##### Sorcery (12)
-
-4 [Harmonize](https://web.archive.org/web/20070319000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHarmonize%5D) 4 [Hunting Wilds](https://web.archive.org/web/20070319000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHunting%5D+%5BWilds%5D) 4 [Mwonvuli Acid-Moss](https://web.archive.org/web/20070319000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMwonvuli%5D+%5BAcid-Moss%5D) 
-
-##### Instant (5)
-
-3 [Evolution Charm](https://web.archive.org/web/20070319000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEvolution%5D+%5BCharm%5D) 2 [Squall Line](https://web.archive.org/web/20070319000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSquall%5D+%5BLine%5D) 
-
-##### Land (20)
-
-11 [Forest](https://web.archive.org/web/20070319000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 4 [Desert](https://web.archive.org/web/20070319000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDesert%5D) 4 [Terramorphic Expanse](https://web.archive.org/web/20070319000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTerramorphic%5D+%5BExpanse%5D) 1 [Pendelhaven](https://web.archive.org/web/20070319000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPendelhaven%5D) 
-
-60 Cards 
-
-##### Green (40)
-
-4 [Boreal Druid](https://web.archive.org/web/20070319000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBoreal%5D+%5BDruid%5D) 4 [Llanowar Elves](https://web.archive.org/web/20070319000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLlanowar%5D+%5BElves%5D) 4 [Ohran Viper](https://web.archive.org/web/20070319000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOhran%5D+%5BViper%5D) 4 [Yavimaya Dryad](https://web.archive.org/web/20070319000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BYavimaya%5D+%5BDryad%5D) 3 [Unyaro Bees](https://web.archive.org/web/20070319000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUnyaro%5D+%5BBees%5D) 3 [Indrik Stomphowler](https://web.archive.org/web/20070319000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIndrik%5D+%5BStomphowler%5D) 1 [Jedit Ojanen of Efrava](https://web.archive.org/web/20070319000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJedit%5D+%5BOjanen%5D+%5Bof%5D+%5BEfrava%5D) 4 [Harmonize](https://web.archive.org/web/20070319000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHarmonize%5D) 4 [Hunting Wilds](https://web.archive.org/web/20070319000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHunting%5D+%5BWilds%5D) 4 [Mwonvuli Acid-Moss](https://web.archive.org/web/20070319000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMwonvuli%5D+%5BAcid-Moss%5D) 3 [Evolution Charm](https://web.archive.org/web/20070319000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEvolution%5D+%5BCharm%5D) 2 [Squall Line](https://web.archive.org/web/20070319000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSquall%5D+%5BLine%5D) 
-
-##### Colorless (20)
-
-11 [Forest](https://web.archive.org/web/20070319000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 4 [Desert](https://web.archive.org/web/20070319000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDesert%5D) 4 [Terramorphic Expanse](https://web.archive.org/web/20070319000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTerramorphic%5D+%5BExpanse%5D) 1 [Pendelhaven](https://web.archive.org/web/20070319000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPendelhaven%5D) 
-
-60 Cards 
-
-##### 1 (8)
-
-4 [Boreal Druid](https://web.archive.org/web/20070319000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBoreal%5D+%5BDruid%5D) 4 [Llanowar Elves](https://web.archive.org/web/20070319000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLlanowar%5D+%5BElves%5D) 
-
-##### 2 (5)
-
-3 [Evolution Charm](https://web.archive.org/web/20070319000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEvolution%5D+%5BCharm%5D) 2 [Squall Line](https://web.archive.org/web/20070319000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSquall%5D+%5BLine%5D) 
-
-##### 3 (11)
-
-4 [Ohran Viper](https://web.archive.org/web/20070319000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOhran%5D+%5BViper%5D) 4 [Yavimaya Dryad](https://web.archive.org/web/20070319000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BYavimaya%5D+%5BDryad%5D) 3 [Unyaro Bees](https://web.archive.org/web/20070319000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUnyaro%5D+%5BBees%5D) 
-
-##### 4 (12)
-
-4 [Harmonize](https://web.archive.org/web/20070319000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHarmonize%5D) 4 [Hunting Wilds](https://web.archive.org/web/20070319000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHunting%5D+%5BWilds%5D) 4 [Mwonvuli Acid-Moss](https://web.archive.org/web/20070319000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMwonvuli%5D+%5BAcid-Moss%5D) 
-
-##### 5 (3)
-
-3 [Indrik Stomphowler](https://web.archive.org/web/20070319000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIndrik%5D+%5BStomphowler%5D) 
-
-##### 6 (1)
-
-1 [Jedit Ojanen of Efrava](https://web.archive.org/web/20070319000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJedit%5D+%5BOjanen%5D+%5Bof%5D+%5BEfrava%5D) 
-
-40 Cards 
-
-##### Common (30)
-
-11 [Forest](https://web.archive.org/web/20070319000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 4 [Terramorphic Expanse](https://web.archive.org/web/20070319000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTerramorphic%5D+%5BExpanse%5D) 4 [Boreal Druid](https://web.archive.org/web/20070319000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBoreal%5D+%5BDruid%5D) 4 [Llanowar Elves](https://web.archive.org/web/20070319000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLlanowar%5D+%5BElves%5D) 4 [Mwonvuli Acid-Moss](https://web.archive.org/web/20070319000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMwonvuli%5D+%5BAcid-Moss%5D) 3 [Evolution Charm](https://web.archive.org/web/20070319000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEvolution%5D+%5BCharm%5D) 
-
-##### Uncommon (15)
-
-4 [Desert](https://web.archive.org/web/20070319000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDesert%5D) 4 [Yavimaya Dryad](https://web.archive.org/web/20070319000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BYavimaya%5D+%5BDryad%5D) 3 [Indrik Stomphowler](https://web.archive.org/web/20070319000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIndrik%5D+%5BStomphowler%5D) 4 [Hunting Wilds](https://web.archive.org/web/20070319000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHunting%5D+%5BWilds%5D) 
-
-##### Rare (15)
-
-1 [Pendelhaven](https://web.archive.org/web/20070319000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPendelhaven%5D) 4 [Ohran Viper](https://web.archive.org/web/20070319000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOhran%5D+%5BViper%5D) 3 [Unyaro Bees](https://web.archive.org/web/20070319000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUnyaro%5D+%5BBees%5D) 1 [Jedit Ojanen of Efrava](https://web.archive.org/web/20070319000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJedit%5D+%5BOjanen%5D+%5Bof%5D+%5BEfrava%5D) 4 [Harmonize](https://web.archive.org/web/20070319000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHarmonize%5D) 2 [Squall Line](https://web.archive.org/web/20070319000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSquall%5D+%5BLine%5D) 
-
-60 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-
-[Deal Another Hand](https://web.archive.org/web/20070319000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Ohran+Viper)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Hunting+Wilds)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Hunting+Wilds)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Desert)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Llanowar+Elves)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Llanowar+Elves)
-
-a:16:{i:0;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"11";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Forest";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Desert";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Terramorphic Expanse";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Pendelhaven";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Boreal Druid";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Llanowar Elves";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Ohran Viper";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Yavimaya Dryad";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Unyaro Bees";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Indrik Stomphowler";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:22:"Jedit Ojanen of Efrava";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Harmonize";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Hunting Wilds";s:22:"field\_card\_image\_front";a:0:{}}}i:13;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Mwonvuli Acid-Moss";s:22:"field\_card\_image\_front";a:0:{}}}i:14;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Evolution Charm";s:22:"field\_card\_image\_front";a:0:{}}}i:15;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Squall Line";s:22:"field\_card\_image\_front";a:0:{}}}} 
+<section class="archive-deck" data-deck id="wood__v">
+<h2>Wood 2007 v.1.0</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (23)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBoreal%5D+%5BDruid%5D">Boreal Druid</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLlanowar%5D+%5BElves%5D">Llanowar Elves</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOhran%5D+%5BViper%5D">Ohran Viper</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BYavimaya%5D+%5BDryad%5D">Yavimaya Dryad</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUnyaro%5D+%5BBees%5D">Unyaro Bees</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIndrik%5D+%5BStomphowler%5D">Indrik Stomphowler</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJedit%5D+%5BOjanen%5D+%5Bof%5D+%5BEfrava%5D">Jedit Ojanen of Efrava</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (12)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHarmonize%5D">Harmonize</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHunting%5D+%5BWilds%5D">Hunting Wilds</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMwonvuli%5D+%5BAcid-Moss%5D">Mwonvuli Acid-Moss</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (5)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEvolution%5D+%5BCharm%5D">Evolution Charm</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSquall%5D+%5BLine%5D">Squall Line</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (20)</h4>
+<ul>
+<li data-quantity="11"><span class="archive-deck-quantity">11</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D">Forest</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDesert%5D">Desert</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTerramorphic%5D+%5BExpanse%5D">Terramorphic Expanse</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPendelhaven%5D">Pendelhaven</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 What I usually do after throwing a deck like this together is to try it out in the Casual Decks room of **Magic** *Online*. This isn't because I want to beat up on the poor casual saps, but rather because I want to work out any obvious kinks before I find myself in a best 2-of-3 match. It's also a way for me to actively think about a sideboard as I see how the deck plays.
 
@@ -386,109 +301,69 @@ I also now feel like I have enough information to cobble together a sideboard. H
 
 Here is, then, what I'll be trying tomorrow in the Tournament Practice room:
 
-#### Wood 2007 v.1.1
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (21)
-
-4 [Boreal Druid](https://web.archive.org/web/20070319000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBoreal%5D+%5BDruid%5D) 4 [Llanowar Elves](https://web.archive.org/web/20070319000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLlanowar%5D+%5BElves%5D) 4 [Ohran Viper](https://web.archive.org/web/20070319000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOhran%5D+%5BViper%5D) 4 [Yavimaya Dryad](https://web.archive.org/web/20070319000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BYavimaya%5D+%5BDryad%5D) 4 [Indrik Stomphowler](https://web.archive.org/web/20070319000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIndrik%5D+%5BStomphowler%5D) 1 [Jedit Ojanen of Efrava](https://web.archive.org/web/20070319000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJedit%5D+%5BOjanen%5D+%5Bof%5D+%5BEfrava%5D) 
-
-##### Sorcery (13)
-
-4 [Harmonize](https://web.archive.org/web/20070319000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHarmonize%5D) 4 [Hunting Wilds](https://web.archive.org/web/20070319000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHunting%5D+%5BWilds%5D) 4 [Mwonvuli Acid-Moss](https://web.archive.org/web/20070319000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMwonvuli%5D+%5BAcid-Moss%5D) 1 [Biorhythm](https://web.archive.org/web/20070319000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBiorhythm%5D) 
-
-##### Instant (5)
-
-3 [Evolution Charm](https://web.archive.org/web/20070319000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEvolution%5D+%5BCharm%5D) 2 [Squall Line](https://web.archive.org/web/20070319000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSquall%5D+%5BLine%5D) 
-
-##### Artifact (1)
-
-1 [Aladdin's Ring](https://web.archive.org/web/20070319000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAladdin%5D+%5BRing%5D) 
-
-##### Land (20)
-
-15 [Forest](https://web.archive.org/web/20070319000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 4 [Desert](https://web.archive.org/web/20070319000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDesert%5D) 1 [Pendelhaven](https://web.archive.org/web/20070319000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPendelhaven%5D) 
-
-60 Cards 
-
-##### Sideboard (15)
-
-1 [Biorhythm](https://web.archive.org/web/20070319000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBiorhythm%5D) 4 [Carven Caryatid](https://web.archive.org/web/20070319000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCarven%5D+%5BCaryatid%5D) 4 [Scragnoth](https://web.archive.org/web/20070319000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScragnoth%5D) 3 [Serrated Arrows](https://web.archive.org/web/20070319000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSerrated%5D+%5BArrows%5D) 3 [Spectral Force](https://web.archive.org/web/20070319000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpectral%5D+%5BForce%5D) 
-
-##### Green (51)
-
-4 [Boreal Druid](https://web.archive.org/web/20070319000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBoreal%5D+%5BDruid%5D) 4 [Llanowar Elves](https://web.archive.org/web/20070319000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLlanowar%5D+%5BElves%5D) 4 [Ohran Viper](https://web.archive.org/web/20070319000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOhran%5D+%5BViper%5D) 4 [Yavimaya Dryad](https://web.archive.org/web/20070319000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BYavimaya%5D+%5BDryad%5D) 4 [Indrik Stomphowler](https://web.archive.org/web/20070319000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIndrik%5D+%5BStomphowler%5D) 1 [Jedit Ojanen of Efrava](https://web.archive.org/web/20070319000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJedit%5D+%5BOjanen%5D+%5Bof%5D+%5BEfrava%5D) 4 [Harmonize](https://web.archive.org/web/20070319000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHarmonize%5D) 4 [Hunting Wilds](https://web.archive.org/web/20070319000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHunting%5D+%5BWilds%5D) 4 [Mwonvuli Acid-Moss](https://web.archive.org/web/20070319000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMwonvuli%5D+%5BAcid-Moss%5D) 3 [Evolution Charm](https://web.archive.org/web/20070319000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEvolution%5D+%5BCharm%5D) 2 [Squall Line](https://web.archive.org/web/20070319000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSquall%5D+%5BLine%5D) 2 [Biorhythm](https://web.archive.org/web/20070319000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBiorhythm%5D) 4 [Carven Caryatid](https://web.archive.org/web/20070319000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCarven%5D+%5BCaryatid%5D) 4 [Scragnoth](https://web.archive.org/web/20070319000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScragnoth%5D) 3 [Spectral Force](https://web.archive.org/web/20070319000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpectral%5D+%5BForce%5D) 
-
-##### Colorless (24)
-
-15 [Forest](https://web.archive.org/web/20070319000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 4 [Desert](https://web.archive.org/web/20070319000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDesert%5D) 1 [Pendelhaven](https://web.archive.org/web/20070319000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPendelhaven%5D) 1 [Aladdin's Ring](https://web.archive.org/web/20070319000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAladdin%5D+%5BRing%5D) 3 [Serrated Arrows](https://web.archive.org/web/20070319000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSerrated%5D+%5BArrows%5D) 
-
-75 Cards 
-
-##### 1 (8)
-
-4 [Boreal Druid](https://web.archive.org/web/20070319000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBoreal%5D+%5BDruid%5D) 4 [Llanowar Elves](https://web.archive.org/web/20070319000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLlanowar%5D+%5BElves%5D) 
-
-##### 2 (5)
-
-3 [Evolution Charm](https://web.archive.org/web/20070319000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEvolution%5D+%5BCharm%5D) 2 [Squall Line](https://web.archive.org/web/20070319000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSquall%5D+%5BLine%5D) 
-
-##### 3 (12)
-
-4 [Ohran Viper](https://web.archive.org/web/20070319000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOhran%5D+%5BViper%5D) 4 [Yavimaya Dryad](https://web.archive.org/web/20070319000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BYavimaya%5D+%5BDryad%5D) 4 [Carven Caryatid](https://web.archive.org/web/20070319000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCarven%5D+%5BCaryatid%5D) 
-
-##### 4 (15)
-
-4 [Harmonize](https://web.archive.org/web/20070319000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHarmonize%5D) 4 [Hunting Wilds](https://web.archive.org/web/20070319000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHunting%5D+%5BWilds%5D) 4 [Mwonvuli Acid-Moss](https://web.archive.org/web/20070319000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMwonvuli%5D+%5BAcid-Moss%5D) 3 [Serrated Arrows](https://web.archive.org/web/20070319000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSerrated%5D+%5BArrows%5D) 
-
-##### 5 (11)
-
-4 [Indrik Stomphowler](https://web.archive.org/web/20070319000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIndrik%5D+%5BStomphowler%5D) 4 [Scragnoth](https://web.archive.org/web/20070319000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScragnoth%5D) 3 [Spectral Force](https://web.archive.org/web/20070319000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpectral%5D+%5BForce%5D) 
-
-##### 6 (1)
-
-1 [Jedit Ojanen of Efrava](https://web.archive.org/web/20070319000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJedit%5D+%5BOjanen%5D+%5Bof%5D+%5BEfrava%5D) 
-
-##### 8 (3)
-
-2 [Biorhythm](https://web.archive.org/web/20070319000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBiorhythm%5D) 1 [Aladdin's Ring](https://web.archive.org/web/20070319000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAladdin%5D+%5BRing%5D) 
-
-55 Cards 
-
-##### Common (37)
-
-15 [Forest](https://web.archive.org/web/20070319000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 4 [Boreal Druid](https://web.archive.org/web/20070319000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBoreal%5D+%5BDruid%5D) 4 [Llanowar Elves](https://web.archive.org/web/20070319000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLlanowar%5D+%5BElves%5D) 4 [Mwonvuli Acid-Moss](https://web.archive.org/web/20070319000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMwonvuli%5D+%5BAcid-Moss%5D) 3 [Evolution Charm](https://web.archive.org/web/20070319000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEvolution%5D+%5BCharm%5D) 4 [Scragnoth](https://web.archive.org/web/20070319000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScragnoth%5D) 3 [Serrated Arrows](https://web.archive.org/web/20070319000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSerrated%5D+%5BArrows%5D) 
-
-##### Uncommon (20)
-
-4 [Desert](https://web.archive.org/web/20070319000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDesert%5D) 4 [Yavimaya Dryad](https://web.archive.org/web/20070319000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BYavimaya%5D+%5BDryad%5D) 4 [Indrik Stomphowler](https://web.archive.org/web/20070319000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIndrik%5D+%5BStomphowler%5D) 4 [Hunting Wilds](https://web.archive.org/web/20070319000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHunting%5D+%5BWilds%5D) 4 [Carven Caryatid](https://web.archive.org/web/20070319000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCarven%5D+%5BCaryatid%5D) 
-
-##### Rare (18)
-
-1 [Pendelhaven](https://web.archive.org/web/20070319000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPendelhaven%5D) 4 [Ohran Viper](https://web.archive.org/web/20070319000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOhran%5D+%5BViper%5D) 1 [Jedit Ojanen of Efrava](https://web.archive.org/web/20070319000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJedit%5D+%5BOjanen%5D+%5Bof%5D+%5BEfrava%5D) 4 [Harmonize](https://web.archive.org/web/20070319000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHarmonize%5D) 2 [Squall Line](https://web.archive.org/web/20070319000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSquall%5D+%5BLine%5D) 2 [Biorhythm](https://web.archive.org/web/20070319000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBiorhythm%5D) 1 [Aladdin's Ring](https://web.archive.org/web/20070319000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAladdin%5D+%5BRing%5D) 3 [Spectral Force](https://web.archive.org/web/20070319000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpectral%5D+%5BForce%5D) 
-
-75 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-
-[Deal Another Hand](https://web.archive.org/web/20070319000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Yavimaya+Dryad)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Desert)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Desert)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Boreal+Druid)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Hunting+Wilds)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Ohran+Viper)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-
-a:20:{i:0;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"15";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Forest";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Desert";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Pendelhaven";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Boreal Druid";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Llanowar Elves";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Ohran Viper";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Yavimaya Dryad";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Indrik Stomphowler";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:22:"Jedit Ojanen of Efrava";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Harmonize";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Hunting Wilds";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Mwonvuli Acid-Moss";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Evolution Charm";s:22:"field\_card\_image\_front";a:0:{}}}i:13;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Squall Line";s:22:"field\_card\_image\_front";a:0:{}}}i:14;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Biorhythm";s:22:"field\_card\_image\_front";a:0:{}}}i:15;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Aladdin's Ring";s:22:"field\_card\_image\_front";a:0:{}}}i:16;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Carven Caryatid";s:22:"field\_card\_image\_front";a:0:{}}}i:17;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Scragnoth";s:22:"field\_card\_image\_front";a:0:{}}}i:18;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Serrated Arrows";s:22:"field\_card\_image\_front";a:0:{}}}i:19;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Spectral Force";s:22:"field\_card\_image\_front";a:0:{}}}} 
+<section class="archive-deck" data-deck id="wood__v">
+<h2>Wood 2007 v.1.1</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (21)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBoreal%5D+%5BDruid%5D">Boreal Druid</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLlanowar%5D+%5BElves%5D">Llanowar Elves</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOhran%5D+%5BViper%5D">Ohran Viper</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BYavimaya%5D+%5BDryad%5D">Yavimaya Dryad</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIndrik%5D+%5BStomphowler%5D">Indrik Stomphowler</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJedit%5D+%5BOjanen%5D+%5Bof%5D+%5BEfrava%5D">Jedit Ojanen of Efrava</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (13)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHarmonize%5D">Harmonize</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHunting%5D+%5BWilds%5D">Hunting Wilds</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMwonvuli%5D+%5BAcid-Moss%5D">Mwonvuli Acid-Moss</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBiorhythm%5D">Biorhythm</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (5)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEvolution%5D+%5BCharm%5D">Evolution Charm</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSquall%5D+%5BLine%5D">Squall Line</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (1)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAladdin%5D+%5BRing%5D">Aladdin's Ring</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (20)</h4>
+<ul>
+<li data-quantity="15"><span class="archive-deck-quantity">15</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D">Forest</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDesert%5D">Desert</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPendelhaven%5D">Pendelhaven</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (15)</h3>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBiorhythm%5D">Biorhythm</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCarven%5D+%5BCaryatid%5D">Carven Caryatid</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScragnoth%5D">Scragnoth</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSerrated%5D+%5BArrows%5D">Serrated Arrows</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpectral%5D+%5BForce%5D">Spectral Force</a></li>
+</ul>
+</div>
+</div>
+</div>
+</section>
 
   
 
@@ -549,105 +424,64 @@ As for the sideboard, Caryatid has been unimpressive, Arrows is a four-of must, 
  +1 [Squall Line](https://web.archive.org/web/20070319000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Squall+Line) (sideboard)  
  +1 [Serrated Arrows](https://web.archive.org/web/20070319000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Serrated+Arrows) (sideboard)
 
-#### Wood 2007 v.1.2
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (21)
-
-4 [Boreal Druid](https://web.archive.org/web/20070319000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBoreal%5D+%5BDruid%5D) 4 [Llanowar Elves](https://web.archive.org/web/20070319000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLlanowar%5D+%5BElves%5D) 4 [Vinelasher Kudzu](https://web.archive.org/web/20070319000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVinelasher%5D+%5BKudzu%5D) 4 [Indrik Stomphowler](https://web.archive.org/web/20070319000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIndrik%5D+%5BStomphowler%5D) 4 [Cockatrice](https://web.archive.org/web/20070319000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCockatrice%5D) 1 [Jedit Ojanen of Efrava](https://web.archive.org/web/20070319000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJedit%5D+%5BOjanen%5D+%5Bof%5D+%5BEfrava%5D) 
-
-##### Sorcery (17)
-
-4 [Search for Tomorrow](https://web.archive.org/web/20070319000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSearch%5D+%5Bfor%5D+%5BTomorrow%5D) 4 [Harmonize](https://web.archive.org/web/20070319000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHarmonize%5D) 4 [Hunting Wilds](https://web.archive.org/web/20070319000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHunting%5D+%5BWilds%5D) 4 [Mwonvuli Acid-Moss](https://web.archive.org/web/20070319000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMwonvuli%5D+%5BAcid-Moss%5D) 1 [Biorhythm](https://web.archive.org/web/20070319000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBiorhythm%5D) 
-
-##### Instant (2)
-
-2 [Squall Line](https://web.archive.org/web/20070319000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSquall%5D+%5BLine%5D) 
-
-##### Land (20)
-
-15 [Forest](https://web.archive.org/web/20070319000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 4 [Desert](https://web.archive.org/web/20070319000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDesert%5D) 1 [Pendelhaven](https://web.archive.org/web/20070319000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPendelhaven%5D) 
-
-60 Cards 
-
-##### Sideboard (15)
-
-1 [Squall Line](https://web.archive.org/web/20070319000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSquall%5D+%5BLine%5D) 1 [Biorhythm](https://web.archive.org/web/20070319000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBiorhythm%5D) 4 [Serrated Arrows](https://web.archive.org/web/20070319000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSerrated%5D+%5BArrows%5D) 4 [Scragnoth](https://web.archive.org/web/20070319000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScragnoth%5D) 3 [Gaea's Blessing](https://web.archive.org/web/20070319000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGaea%5D+%5BBlessing%5D) 2 [Molder](https://web.archive.org/web/20070319000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMolder%5D) 
-
-##### Green (51)
-
-4 [Boreal Druid](https://web.archive.org/web/20070319000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBoreal%5D+%5BDruid%5D) 4 [Llanowar Elves](https://web.archive.org/web/20070319000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLlanowar%5D+%5BElves%5D) 4 [Vinelasher Kudzu](https://web.archive.org/web/20070319000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVinelasher%5D+%5BKudzu%5D) 4 [Indrik Stomphowler](https://web.archive.org/web/20070319000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIndrik%5D+%5BStomphowler%5D) 4 [Cockatrice](https://web.archive.org/web/20070319000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCockatrice%5D) 1 [Jedit Ojanen of Efrava](https://web.archive.org/web/20070319000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJedit%5D+%5BOjanen%5D+%5Bof%5D+%5BEfrava%5D) 4 [Search for Tomorrow](https://web.archive.org/web/20070319000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSearch%5D+%5Bfor%5D+%5BTomorrow%5D) 4 [Harmonize](https://web.archive.org/web/20070319000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHarmonize%5D) 4 [Hunting Wilds](https://web.archive.org/web/20070319000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHunting%5D+%5BWilds%5D) 4 [Mwonvuli Acid-Moss](https://web.archive.org/web/20070319000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMwonvuli%5D+%5BAcid-Moss%5D) 3 [Squall Line](https://web.archive.org/web/20070319000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSquall%5D+%5BLine%5D) 2 [Biorhythm](https://web.archive.org/web/20070319000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBiorhythm%5D) 4 [Scragnoth](https://web.archive.org/web/20070319000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScragnoth%5D) 3 [Gaea's Blessing](https://web.archive.org/web/20070319000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGaea%5D+%5BBlessing%5D) 2 [Molder](https://web.archive.org/web/20070319000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMolder%5D) 
-
-##### Colorless (24)
-
-15 [Forest](https://web.archive.org/web/20070319000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 4 [Desert](https://web.archive.org/web/20070319000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDesert%5D) 1 [Pendelhaven](https://web.archive.org/web/20070319000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPendelhaven%5D) 4 [Serrated Arrows](https://web.archive.org/web/20070319000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSerrated%5D+%5BArrows%5D) 
-
-75 Cards 
-
-##### 1 (10)
-
-4 [Boreal Druid](https://web.archive.org/web/20070319000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBoreal%5D+%5BDruid%5D) 4 [Llanowar Elves](https://web.archive.org/web/20070319000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLlanowar%5D+%5BElves%5D) 2 [Molder](https://web.archive.org/web/20070319000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMolder%5D) 
-
-##### 2 (10)
-
-4 [Vinelasher Kudzu](https://web.archive.org/web/20070319000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVinelasher%5D+%5BKudzu%5D) 3 [Squall Line](https://web.archive.org/web/20070319000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSquall%5D+%5BLine%5D) 3 [Gaea's Blessing](https://web.archive.org/web/20070319000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGaea%5D+%5BBlessing%5D) 
-
-##### 3 (4)
-
-4 [Search for Tomorrow](https://web.archive.org/web/20070319000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSearch%5D+%5Bfor%5D+%5BTomorrow%5D) 
-
-##### 4 (16)
-
-4 [Harmonize](https://web.archive.org/web/20070319000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHarmonize%5D) 4 [Hunting Wilds](https://web.archive.org/web/20070319000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHunting%5D+%5BWilds%5D) 4 [Mwonvuli Acid-Moss](https://web.archive.org/web/20070319000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMwonvuli%5D+%5BAcid-Moss%5D) 4 [Serrated Arrows](https://web.archive.org/web/20070319000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSerrated%5D+%5BArrows%5D) 
-
-##### 5 (12)
-
-4 [Indrik Stomphowler](https://web.archive.org/web/20070319000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIndrik%5D+%5BStomphowler%5D) 4 [Cockatrice](https://web.archive.org/web/20070319000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCockatrice%5D) 4 [Scragnoth](https://web.archive.org/web/20070319000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScragnoth%5D) 
-
-##### 6 (1)
-
-1 [Jedit Ojanen of Efrava](https://web.archive.org/web/20070319000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJedit%5D+%5BOjanen%5D+%5Bof%5D+%5BEfrava%5D) 
-
-##### 8 (2)
-
-2 [Biorhythm](https://web.archive.org/web/20070319000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBiorhythm%5D) 
-
-55 Cards 
-
-##### Common (45)
-
-15 [Forest](https://web.archive.org/web/20070319000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 4 [Boreal Druid](https://web.archive.org/web/20070319000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBoreal%5D+%5BDruid%5D) 4 [Llanowar Elves](https://web.archive.org/web/20070319000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLlanowar%5D+%5BElves%5D) 4 [Cockatrice](https://web.archive.org/web/20070319000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCockatrice%5D) 4 [Search for Tomorrow](https://web.archive.org/web/20070319000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSearch%5D+%5Bfor%5D+%5BTomorrow%5D) 4 [Mwonvuli Acid-Moss](https://web.archive.org/web/20070319000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMwonvuli%5D+%5BAcid-Moss%5D) 4 [Serrated Arrows](https://web.archive.org/web/20070319000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSerrated%5D+%5BArrows%5D) 4 [Scragnoth](https://web.archive.org/web/20070319000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScragnoth%5D) 2 [Molder](https://web.archive.org/web/20070319000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMolder%5D) 
-
-##### Uncommon (15)
-
-4 [Desert](https://web.archive.org/web/20070319000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDesert%5D) 4 [Indrik Stomphowler](https://web.archive.org/web/20070319000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIndrik%5D+%5BStomphowler%5D) 4 [Hunting Wilds](https://web.archive.org/web/20070319000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHunting%5D+%5BWilds%5D) 3 [Gaea's Blessing](https://web.archive.org/web/20070319000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGaea%5D+%5BBlessing%5D) 
-
-##### Rare (15)
-
-1 [Pendelhaven](https://web.archive.org/web/20070319000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPendelhaven%5D) 4 [Vinelasher Kudzu](https://web.archive.org/web/20070319000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVinelasher%5D+%5BKudzu%5D) 1 [Jedit Ojanen of Efrava](https://web.archive.org/web/20070319000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJedit%5D+%5BOjanen%5D+%5Bof%5D+%5BEfrava%5D) 4 [Harmonize](https://web.archive.org/web/20070319000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHarmonize%5D) 3 [Squall Line](https://web.archive.org/web/20070319000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSquall%5D+%5BLine%5D) 2 [Biorhythm](https://web.archive.org/web/20070319000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBiorhythm%5D) 
-
-75 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-
-[Deal Another Hand](https://web.archive.org/web/20070319000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Hunting+Wilds)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Llanowar+Elves)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Indrik+Stomphowler)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Vinelasher+Kudzu)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Search+for+Tomorrow)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-
-a:19:{i:0;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"15";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Forest";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Desert";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Pendelhaven";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Boreal Druid";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Llanowar Elves";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Vinelasher Kudzu";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Indrik Stomphowler";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Cockatrice";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:22:"Jedit Ojanen of Efrava";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Search for Tomorrow";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Harmonize";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Hunting Wilds";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Mwonvuli Acid-Moss";s:22:"field\_card\_image\_front";a:0:{}}}i:13;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Squall Line";s:22:"field\_card\_image\_front";a:0:{}}}i:14;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Biorhythm";s:22:"field\_card\_image\_front";a:0:{}}}i:15;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Serrated Arrows";s:22:"field\_card\_image\_front";a:0:{}}}i:16;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Scragnoth";s:22:"field\_card\_image\_front";a:0:{}}}i:17;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Gaea's Blessing";s:22:"field\_card\_image\_front";a:0:{}}}i:18;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Molder";s:22:"field\_card\_image\_front";a:0:{}}}} 
+<section class="archive-deck" data-deck id="wood__v">
+<h2>Wood 2007 v.1.2</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (21)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBoreal%5D+%5BDruid%5D">Boreal Druid</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLlanowar%5D+%5BElves%5D">Llanowar Elves</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVinelasher%5D+%5BKudzu%5D">Vinelasher Kudzu</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIndrik%5D+%5BStomphowler%5D">Indrik Stomphowler</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCockatrice%5D">Cockatrice</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJedit%5D+%5BOjanen%5D+%5Bof%5D+%5BEfrava%5D">Jedit Ojanen of Efrava</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (17)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSearch%5D+%5Bfor%5D+%5BTomorrow%5D">Search for Tomorrow</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHarmonize%5D">Harmonize</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHunting%5D+%5BWilds%5D">Hunting Wilds</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMwonvuli%5D+%5BAcid-Moss%5D">Mwonvuli Acid-Moss</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBiorhythm%5D">Biorhythm</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (2)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSquall%5D+%5BLine%5D">Squall Line</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (20)</h4>
+<ul>
+<li data-quantity="15"><span class="archive-deck-quantity">15</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D">Forest</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDesert%5D">Desert</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPendelhaven%5D">Pendelhaven</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (15)</h3>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSquall%5D+%5BLine%5D">Squall Line</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBiorhythm%5D">Biorhythm</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSerrated%5D+%5BArrows%5D">Serrated Arrows</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScragnoth%5D">Scragnoth</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGaea%5D+%5BBlessing%5D">Gaea's Blessing</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMolder%5D">Molder</a></li>
+</ul>
+</div>
+</div>
+</div>
+</section>
 
   
 
@@ -741,105 +575,63 @@ Let's review...
 
 Which means that here is my current decklist:
 
-#### Wood 2007 v.1.4
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (19)
-
-4 [Boreal Druid](https://web.archive.org/web/20070319000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBoreal%5D+%5BDruid%5D) 4 [Llanowar Elves](https://web.archive.org/web/20070319000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLlanowar%5D+%5BElves%5D) 4 [Vinelasher Kudzu](https://web.archive.org/web/20070319000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVinelasher%5D+%5BKudzu%5D) 4 [Indrik Stomphowler](https://web.archive.org/web/20070319000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIndrik%5D+%5BStomphowler%5D) 3 [Cockatrice](https://web.archive.org/web/20070319000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCockatrice%5D) 
-
-##### Sorcery (19)
-
-4 [Call of the Herd](https://web.archive.org/web/20070319000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCall%5D+%5Bof%5D+%5Bthe%5D+%5BHerd%5D) 4 [Harmonize](https://web.archive.org/web/20070319000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHarmonize%5D) 4 [Hunting Wilds](https://web.archive.org/web/20070319000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHunting%5D+%5BWilds%5D) 4 [Mwonvuli Acid-Moss](https://web.archive.org/web/20070319000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMwonvuli%5D+%5BAcid-Moss%5D) 3 [Search for Tomorrow](https://web.archive.org/web/20070319000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSearch%5D+%5Bfor%5D+%5BTomorrow%5D) 
-
-##### Instant (2)
-
-2 [Squall Line](https://web.archive.org/web/20070319000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSquall%5D+%5BLine%5D) 
-
-##### Land (20)
-
-15 [Forest](https://web.archive.org/web/20070319000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 4 [Desert](https://web.archive.org/web/20070319000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDesert%5D) 1 [Pendelhaven](https://web.archive.org/web/20070319000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPendelhaven%5D) 
-
-60 Cards 
-
-##### Sideboard (15)
-
-1 [Cockatrice](https://web.archive.org/web/20070319000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCockatrice%5D) 4 [Jester's Cap](https://web.archive.org/web/20070319000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJester%5D+%5BCap%5D) 4 [Serrated Arrows](https://web.archive.org/web/20070319000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSerrated%5D+%5BArrows%5D) 2 [Tormod's Crypt](https://web.archive.org/web/20070319000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTormod%5D+%5BCrypt%5D) 2 [Hail Storm](https://web.archive.org/web/20070319000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHail%5D+%5BStorm%5D) 2 [Biorhythm](https://web.archive.org/web/20070319000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBiorhythm%5D) 
-
-##### Green (45)
-
-4 [Boreal Druid](https://web.archive.org/web/20070319000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBoreal%5D+%5BDruid%5D) 4 [Llanowar Elves](https://web.archive.org/web/20070319000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLlanowar%5D+%5BElves%5D) 4 [Vinelasher Kudzu](https://web.archive.org/web/20070319000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVinelasher%5D+%5BKudzu%5D) 4 [Indrik Stomphowler](https://web.archive.org/web/20070319000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIndrik%5D+%5BStomphowler%5D) 4 [Cockatrice](https://web.archive.org/web/20070319000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCockatrice%5D) 4 [Call of the Herd](https://web.archive.org/web/20070319000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCall%5D+%5Bof%5D+%5Bthe%5D+%5BHerd%5D) 4 [Harmonize](https://web.archive.org/web/20070319000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHarmonize%5D) 4 [Hunting Wilds](https://web.archive.org/web/20070319000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHunting%5D+%5BWilds%5D) 4 [Mwonvuli Acid-Moss](https://web.archive.org/web/20070319000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMwonvuli%5D+%5BAcid-Moss%5D) 3 [Search for Tomorrow](https://web.archive.org/web/20070319000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSearch%5D+%5Bfor%5D+%5BTomorrow%5D) 2 [Squall Line](https://web.archive.org/web/20070319000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSquall%5D+%5BLine%5D) 2 [Hail Storm](https://web.archive.org/web/20070319000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHail%5D+%5BStorm%5D) 2 [Biorhythm](https://web.archive.org/web/20070319000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBiorhythm%5D) 
-
-##### Colorless (30)
-
-15 [Forest](https://web.archive.org/web/20070319000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 4 [Desert](https://web.archive.org/web/20070319000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDesert%5D) 1 [Pendelhaven](https://web.archive.org/web/20070319000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPendelhaven%5D) 4 [Jester's Cap](https://web.archive.org/web/20070319000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJester%5D+%5BCap%5D) 4 [Serrated Arrows](https://web.archive.org/web/20070319000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSerrated%5D+%5BArrows%5D) 2 [Tormod's Crypt](https://web.archive.org/web/20070319000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTormod%5D+%5BCrypt%5D) 
-
-75 Cards 
-
-##### 1 (8)
-
-4 [Boreal Druid](https://web.archive.org/web/20070319000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBoreal%5D+%5BDruid%5D) 4 [Llanowar Elves](https://web.archive.org/web/20070319000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLlanowar%5D+%5BElves%5D) 
-
-##### 2 (6)
-
-4 [Vinelasher Kudzu](https://web.archive.org/web/20070319000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVinelasher%5D+%5BKudzu%5D) 2 [Squall Line](https://web.archive.org/web/20070319000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSquall%5D+%5BLine%5D) 
-
-##### 3 (9)
-
-4 [Call of the Herd](https://web.archive.org/web/20070319000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCall%5D+%5Bof%5D+%5Bthe%5D+%5BHerd%5D) 3 [Search for Tomorrow](https://web.archive.org/web/20070319000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSearch%5D+%5Bfor%5D+%5BTomorrow%5D) 2 [Hail Storm](https://web.archive.org/web/20070319000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHail%5D+%5BStorm%5D) 
-
-##### 4 (20)
-
-4 [Harmonize](https://web.archive.org/web/20070319000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHarmonize%5D) 4 [Hunting Wilds](https://web.archive.org/web/20070319000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHunting%5D+%5BWilds%5D) 4 [Mwonvuli Acid-Moss](https://web.archive.org/web/20070319000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMwonvuli%5D+%5BAcid-Moss%5D) 4 [Jester's Cap](https://web.archive.org/web/20070319000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJester%5D+%5BCap%5D) 4 [Serrated Arrows](https://web.archive.org/web/20070319000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSerrated%5D+%5BArrows%5D) 
-
-##### 5 (8)
-
-4 [Indrik Stomphowler](https://web.archive.org/web/20070319000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIndrik%5D+%5BStomphowler%5D) 4 [Cockatrice](https://web.archive.org/web/20070319000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCockatrice%5D) 
-
-##### 8 (2)
-
-2 [Biorhythm](https://web.archive.org/web/20070319000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBiorhythm%5D) 
-
-53 Cards 
-
-##### Common (40)
-
-15 [Forest](https://web.archive.org/web/20070319000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 4 [Boreal Druid](https://web.archive.org/web/20070319000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBoreal%5D+%5BDruid%5D) 4 [Llanowar Elves](https://web.archive.org/web/20070319000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLlanowar%5D+%5BElves%5D) 4 [Cockatrice](https://web.archive.org/web/20070319000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCockatrice%5D) 4 [Mwonvuli Acid-Moss](https://web.archive.org/web/20070319000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMwonvuli%5D+%5BAcid-Moss%5D) 3 [Search for Tomorrow](https://web.archive.org/web/20070319000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSearch%5D+%5Bfor%5D+%5BTomorrow%5D) 4 [Serrated Arrows](https://web.archive.org/web/20070319000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSerrated%5D+%5BArrows%5D) 2 [Hail Storm](https://web.archive.org/web/20070319000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHail%5D+%5BStorm%5D) 
-
-##### Uncommon (14)
-
-4 [Desert](https://web.archive.org/web/20070319000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDesert%5D) 4 [Indrik Stomphowler](https://web.archive.org/web/20070319000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIndrik%5D+%5BStomphowler%5D) 4 [Hunting Wilds](https://web.archive.org/web/20070319000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHunting%5D+%5BWilds%5D) 2 [Tormod's Crypt](https://web.archive.org/web/20070319000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTormod%5D+%5BCrypt%5D) 
-
-##### Rare (17)
-
-1 [Pendelhaven](https://web.archive.org/web/20070319000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPendelhaven%5D) 4 [Vinelasher Kudzu](https://web.archive.org/web/20070319000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVinelasher%5D+%5BKudzu%5D) 4 [Call of the Herd](https://web.archive.org/web/20070319000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCall%5D+%5Bof%5D+%5Bthe%5D+%5BHerd%5D) 4 [Harmonize](https://web.archive.org/web/20070319000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHarmonize%5D) 2 [Squall Line](https://web.archive.org/web/20070319000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSquall%5D+%5BLine%5D) 2 [Biorhythm](https://web.archive.org/web/20070319000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBiorhythm%5D) 
-
-##### Mythic (4)
-
-4 [Jester's Cap](https://web.archive.org/web/20070319000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJester%5D+%5BCap%5D) 
-
-75 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-
-[Deal Another Hand](https://web.archive.org/web/20070319000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Vinelasher+Kudzu)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Indrik+Stomphowler)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Boreal+Druid)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Call+of+the+Herd)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Search+for+Tomorrow)
-
-a:19:{i:0;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"15";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Forest";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Desert";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Pendelhaven";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Boreal Druid";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Llanowar Elves";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Vinelasher Kudzu";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Indrik Stomphowler";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Cockatrice";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Call of the Herd";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Harmonize";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Hunting Wilds";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Mwonvuli Acid-Moss";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Search for Tomorrow";s:22:"field\_card\_image\_front";a:0:{}}}i:13;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Squall Line";s:22:"field\_card\_image\_front";a:0:{}}}i:14;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Jester's Cap";s:22:"field\_card\_image\_front";a:0:{}}}i:15;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Serrated Arrows";s:22:"field\_card\_image\_front";a:0:{}}}i:16;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Tormod's Crypt";s:22:"field\_card\_image\_front";a:0:{}}}i:17;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Hail Storm";s:22:"field\_card\_image\_front";a:0:{}}}i:18;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Biorhythm";s:22:"field\_card\_image\_front";a:0:{}}}} 
+<section class="archive-deck" data-deck id="wood__v">
+<h2>Wood 2007 v.1.4</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (19)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBoreal%5D+%5BDruid%5D">Boreal Druid</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLlanowar%5D+%5BElves%5D">Llanowar Elves</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVinelasher%5D+%5BKudzu%5D">Vinelasher Kudzu</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIndrik%5D+%5BStomphowler%5D">Indrik Stomphowler</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCockatrice%5D">Cockatrice</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (19)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCall%5D+%5Bof%5D+%5Bthe%5D+%5BHerd%5D">Call of the Herd</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHarmonize%5D">Harmonize</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHunting%5D+%5BWilds%5D">Hunting Wilds</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMwonvuli%5D+%5BAcid-Moss%5D">Mwonvuli Acid-Moss</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSearch%5D+%5Bfor%5D+%5BTomorrow%5D">Search for Tomorrow</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (2)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSquall%5D+%5BLine%5D">Squall Line</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (20)</h4>
+<ul>
+<li data-quantity="15"><span class="archive-deck-quantity">15</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D">Forest</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDesert%5D">Desert</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPendelhaven%5D">Pendelhaven</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (15)</h3>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCockatrice%5D">Cockatrice</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJester%5D+%5BCap%5D">Jester's Cap</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSerrated%5D+%5BArrows%5D">Serrated Arrows</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTormod%5D+%5BCrypt%5D">Tormod's Crypt</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHail%5D+%5BStorm%5D">Hail Storm</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBiorhythm%5D">Biorhythm</a></li>
+</ul>
+</div>
+</div>
+</div>
+</section>
 
 Back to the Tourney Room I went, and I'll give you the very abbreviated results. I beat a green-blue aggro deck 2-1, beat a black-green dredge deck 2-0, beat a red-green-white Zoo deck 2-1, lost to a Dralnu deck 0-2, lost to a [Dragonstorm](https://web.archive.org/web/20070319000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dragonstorm) deck 1-2, lost to a green-red aggro deck 1-2, beat a black-blue aggro-control deck 2-0, beat a mono-green aggro deck 2-0, beat a mono-red aggro deck 2-0, lost to a white-red-blue [Lightning Angel](https://web.archive.org/web/20070319000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Angel) deck 1-2, beat the same white-red-blue deck 2-1, beat a green-red aggro deck 2-0, beat a black-white control deck 2-0, beat a Dralnu deck 2-1, lost to a white-black-green control deck 0-2, beat a mono-black Rack deck 2-1, and finally beat a blue-red "instants" deck 2-0. 
 
@@ -863,105 +655,63 @@ One other minor tweak is to replace a [Boreal Druid](https://web.archive.org/web
 
 So, for those keeping score at home, here is my significantly-polished Monogreen Control deck:
 
-#### Wood 2007 v.1.5
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (18)
-
-4 [Llanowar Elves](https://web.archive.org/web/20070319000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLlanowar%5D+%5BElves%5D) 4 [Vinelasher Kudzu](https://web.archive.org/web/20070319000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVinelasher%5D+%5BKudzu%5D) 4 [Indrik Stomphowler](https://web.archive.org/web/20070319000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIndrik%5D+%5BStomphowler%5D) 3 [Boreal Druid](https://web.archive.org/web/20070319000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBoreal%5D+%5BDruid%5D) 3 [Cockatrice](https://web.archive.org/web/20070319000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCockatrice%5D) 
-
-##### Sorcery (20)
-
-4 [Call of the Herd](https://web.archive.org/web/20070319000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCall%5D+%5Bof%5D+%5Bthe%5D+%5BHerd%5D) 4 [Search for Tomorrow](https://web.archive.org/web/20070319000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSearch%5D+%5Bfor%5D+%5BTomorrow%5D) 4 [Harmonize](https://web.archive.org/web/20070319000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHarmonize%5D) 4 [Hunting Wilds](https://web.archive.org/web/20070319000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHunting%5D+%5BWilds%5D) 4 [Mwonvuli Acid-Moss](https://web.archive.org/web/20070319000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMwonvuli%5D+%5BAcid-Moss%5D) 
-
-##### Instant (2)
-
-2 [Squall Line](https://web.archive.org/web/20070319000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSquall%5D+%5BLine%5D) 
-
-##### Land (20)
-
-15 [Forest](https://web.archive.org/web/20070319000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 4 [Desert](https://web.archive.org/web/20070319000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDesert%5D) 1 [Pendelhaven](https://web.archive.org/web/20070319000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPendelhaven%5D) 
-
-60 Cards 
-
-##### Sideboard (15)
-
-1 [Cockatrice](https://web.archive.org/web/20070319000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCockatrice%5D) 4 [Jester's Cap](https://web.archive.org/web/20070319000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJester%5D+%5BCap%5D) 4 [Serrated Arrows](https://web.archive.org/web/20070319000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSerrated%5D+%5BArrows%5D) 2 [Tormod's Crypt](https://web.archive.org/web/20070319000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTormod%5D+%5BCrypt%5D) 2 [Loxodon Warhammer](https://web.archive.org/web/20070319000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLoxodon%5D+%5BWarhammer%5D) 2 [Biorhythm](https://web.archive.org/web/20070319000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBiorhythm%5D) 
-
-##### Green (43)
-
-4 [Llanowar Elves](https://web.archive.org/web/20070319000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLlanowar%5D+%5BElves%5D) 4 [Vinelasher Kudzu](https://web.archive.org/web/20070319000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVinelasher%5D+%5BKudzu%5D) 4 [Indrik Stomphowler](https://web.archive.org/web/20070319000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIndrik%5D+%5BStomphowler%5D) 3 [Boreal Druid](https://web.archive.org/web/20070319000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBoreal%5D+%5BDruid%5D) 4 [Cockatrice](https://web.archive.org/web/20070319000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCockatrice%5D) 4 [Call of the Herd](https://web.archive.org/web/20070319000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCall%5D+%5Bof%5D+%5Bthe%5D+%5BHerd%5D) 4 [Search for Tomorrow](https://web.archive.org/web/20070319000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSearch%5D+%5Bfor%5D+%5BTomorrow%5D) 4 [Harmonize](https://web.archive.org/web/20070319000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHarmonize%5D) 4 [Hunting Wilds](https://web.archive.org/web/20070319000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHunting%5D+%5BWilds%5D) 4 [Mwonvuli Acid-Moss](https://web.archive.org/web/20070319000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMwonvuli%5D+%5BAcid-Moss%5D) 2 [Squall Line](https://web.archive.org/web/20070319000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSquall%5D+%5BLine%5D) 2 [Biorhythm](https://web.archive.org/web/20070319000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBiorhythm%5D) 
-
-##### Colorless (32)
-
-15 [Forest](https://web.archive.org/web/20070319000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 4 [Desert](https://web.archive.org/web/20070319000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDesert%5D) 1 [Pendelhaven](https://web.archive.org/web/20070319000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPendelhaven%5D) 4 [Jester's Cap](https://web.archive.org/web/20070319000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJester%5D+%5BCap%5D) 4 [Serrated Arrows](https://web.archive.org/web/20070319000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSerrated%5D+%5BArrows%5D) 2 [Tormod's Crypt](https://web.archive.org/web/20070319000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTormod%5D+%5BCrypt%5D) 2 [Loxodon Warhammer](https://web.archive.org/web/20070319000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLoxodon%5D+%5BWarhammer%5D) 
-
-75 Cards 
-
-##### 1 (7)
-
-4 [Llanowar Elves](https://web.archive.org/web/20070319000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLlanowar%5D+%5BElves%5D) 3 [Boreal Druid](https://web.archive.org/web/20070319000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBoreal%5D+%5BDruid%5D) 
-
-##### 2 (6)
-
-4 [Vinelasher Kudzu](https://web.archive.org/web/20070319000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVinelasher%5D+%5BKudzu%5D) 2 [Squall Line](https://web.archive.org/web/20070319000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSquall%5D+%5BLine%5D) 
-
-##### 3 (10)
-
-4 [Call of the Herd](https://web.archive.org/web/20070319000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCall%5D+%5Bof%5D+%5Bthe%5D+%5BHerd%5D) 4 [Search for Tomorrow](https://web.archive.org/web/20070319000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSearch%5D+%5Bfor%5D+%5BTomorrow%5D) 2 [Loxodon Warhammer](https://web.archive.org/web/20070319000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLoxodon%5D+%5BWarhammer%5D) 
-
-##### 4 (20)
-
-4 [Harmonize](https://web.archive.org/web/20070319000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHarmonize%5D) 4 [Hunting Wilds](https://web.archive.org/web/20070319000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHunting%5D+%5BWilds%5D) 4 [Mwonvuli Acid-Moss](https://web.archive.org/web/20070319000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMwonvuli%5D+%5BAcid-Moss%5D) 4 [Jester's Cap](https://web.archive.org/web/20070319000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJester%5D+%5BCap%5D) 4 [Serrated Arrows](https://web.archive.org/web/20070319000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSerrated%5D+%5BArrows%5D) 
-
-##### 5 (8)
-
-4 [Indrik Stomphowler](https://web.archive.org/web/20070319000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIndrik%5D+%5BStomphowler%5D) 4 [Cockatrice](https://web.archive.org/web/20070319000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCockatrice%5D) 
-
-##### 8 (2)
-
-2 [Biorhythm](https://web.archive.org/web/20070319000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBiorhythm%5D) 
-
-53 Cards 
-
-##### Common (38)
-
-15 [Forest](https://web.archive.org/web/20070319000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 4 [Llanowar Elves](https://web.archive.org/web/20070319000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLlanowar%5D+%5BElves%5D) 3 [Boreal Druid](https://web.archive.org/web/20070319000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBoreal%5D+%5BDruid%5D) 4 [Cockatrice](https://web.archive.org/web/20070319000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCockatrice%5D) 4 [Search for Tomorrow](https://web.archive.org/web/20070319000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSearch%5D+%5Bfor%5D+%5BTomorrow%5D) 4 [Mwonvuli Acid-Moss](https://web.archive.org/web/20070319000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMwonvuli%5D+%5BAcid-Moss%5D) 4 [Serrated Arrows](https://web.archive.org/web/20070319000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSerrated%5D+%5BArrows%5D) 
-
-##### Uncommon (14)
-
-4 [Desert](https://web.archive.org/web/20070319000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDesert%5D) 4 [Indrik Stomphowler](https://web.archive.org/web/20070319000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIndrik%5D+%5BStomphowler%5D) 4 [Hunting Wilds](https://web.archive.org/web/20070319000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHunting%5D+%5BWilds%5D) 2 [Tormod's Crypt](https://web.archive.org/web/20070319000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTormod%5D+%5BCrypt%5D) 
-
-##### Rare (19)
-
-1 [Pendelhaven](https://web.archive.org/web/20070319000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPendelhaven%5D) 4 [Vinelasher Kudzu](https://web.archive.org/web/20070319000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVinelasher%5D+%5BKudzu%5D) 4 [Call of the Herd](https://web.archive.org/web/20070319000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCall%5D+%5Bof%5D+%5Bthe%5D+%5BHerd%5D) 4 [Harmonize](https://web.archive.org/web/20070319000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHarmonize%5D) 2 [Squall Line](https://web.archive.org/web/20070319000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSquall%5D+%5BLine%5D) 2 [Loxodon Warhammer](https://web.archive.org/web/20070319000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLoxodon%5D+%5BWarhammer%5D) 2 [Biorhythm](https://web.archive.org/web/20070319000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBiorhythm%5D) 
-
-##### Mythic (4)
-
-4 [Jester's Cap](https://web.archive.org/web/20070319000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJester%5D+%5BCap%5D) 
-
-75 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-
-[Deal Another Hand](https://web.archive.org/web/20070319000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Search+for+Tomorrow)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Pendelhaven)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Desert)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Call+of+the+Herd)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Cockatrice)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Llanowar+Elves)
-
-a:19:{i:0;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"15";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Forest";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Desert";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Pendelhaven";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Llanowar Elves";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Vinelasher Kudzu";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Indrik Stomphowler";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Boreal Druid";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Cockatrice";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Call of the Herd";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Search for Tomorrow";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Harmonize";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Hunting Wilds";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Mwonvuli Acid-Moss";s:22:"field\_card\_image\_front";a:0:{}}}i:13;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Squall Line";s:22:"field\_card\_image\_front";a:0:{}}}i:14;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Jester's Cap";s:22:"field\_card\_image\_front";a:0:{}}}i:15;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Serrated Arrows";s:22:"field\_card\_image\_front";a:0:{}}}i:16;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Tormod's Crypt";s:22:"field\_card\_image\_front";a:0:{}}}i:17;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Loxodon Warhammer";s:22:"field\_card\_image\_front";a:0:{}}}i:18;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Biorhythm";s:22:"field\_card\_image\_front";a:0:{}}}} 
+<section class="archive-deck" data-deck id="wood__v">
+<h2>Wood 2007 v.1.5</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (18)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLlanowar%5D+%5BElves%5D">Llanowar Elves</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVinelasher%5D+%5BKudzu%5D">Vinelasher Kudzu</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIndrik%5D+%5BStomphowler%5D">Indrik Stomphowler</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBoreal%5D+%5BDruid%5D">Boreal Druid</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCockatrice%5D">Cockatrice</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (20)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCall%5D+%5Bof%5D+%5Bthe%5D+%5BHerd%5D">Call of the Herd</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSearch%5D+%5Bfor%5D+%5BTomorrow%5D">Search for Tomorrow</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHarmonize%5D">Harmonize</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHunting%5D+%5BWilds%5D">Hunting Wilds</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMwonvuli%5D+%5BAcid-Moss%5D">Mwonvuli Acid-Moss</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (2)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSquall%5D+%5BLine%5D">Squall Line</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (20)</h4>
+<ul>
+<li data-quantity="15"><span class="archive-deck-quantity">15</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D">Forest</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDesert%5D">Desert</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPendelhaven%5D">Pendelhaven</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (15)</h3>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCockatrice%5D">Cockatrice</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJester%5D+%5BCap%5D">Jester's Cap</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSerrated%5D+%5BArrows%5D">Serrated Arrows</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTormod%5D+%5BCrypt%5D">Tormod's Crypt</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLoxodon%5D+%5BWarhammer%5D">Loxodon Warhammer</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBiorhythm%5D">Biorhythm</a></li>
+</ul>
+</div>
+</div>
+</div>
+</section>
 
 You know, as I look at the deck, I bet I would have landed on almost the exact same place if I had started with Chris' decklist. Freaky.
 

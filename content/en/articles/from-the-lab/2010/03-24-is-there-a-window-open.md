@@ -143,111 +143,64 @@ I thought it was also interesting that there were two different instances of pro
 
 [Deft Duelist](https://web.archive.org/web/20100324000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Deft+Duelist) is an on-color beater that is multicolored (for [Esper Stormblade](https://web.archive.org/web/20100324000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Esper+Stormblade)) and has vigilance to add to the Effort (although sadly, the *Ravnica*-era card won't spread the shroud around). Add some white and blue tribal spells and easy to drain planeswalkers, and we have ourselves a deck.
 
-#### Draft Concentration
-
-##### 
-
-[![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)](https://web.archive.org/web/20100324000000/http://magic.wizards.com/en/decklist/deck-list-f47d83c487fcad762156bf0bf49d6013.txt?n=Draft%20Concentration)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Planeswalker (2)
-
-2 [Jace Beleren](https://web.archive.org/web/20100324000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJace%5D+%5BBeleren%5D) 
-
-##### Creature (28)
-
-3 [Devoted Retainer](https://web.archive.org/web/20100324000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDevoted%5D+%5BRetainer%5D) 3 [Esper Stormblade](https://web.archive.org/web/20100324000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEsper%5D+%5BStormblade%5D) 4 [Azorius First-Wing](https://web.archive.org/web/20100324000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAzorius%5D+%5BFirst-Wing%5D) 4 [Angelic Curator](https://web.archive.org/web/20100324000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAngelic%5D+%5BCurator%5D) 4 [Beloved Chaplain](https://web.archive.org/web/20100324000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBeloved%5D+%5BChaplain%5D) 3 [Deft Duelist](https://web.archive.org/web/20100324000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeft%5D+%5BDuelist%5D) 3 [Horizon Drake](https://web.archive.org/web/20100324000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHorizon%5D+%5BDrake%5D) 2 [Commander Eesha](https://web.archive.org/web/20100324000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCommander%5D+%5BEesha%5D) 2 [Mirror Golem](https://web.archive.org/web/20100324000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMirror%5D+%5BGolem%5D) 
-
-##### Artifact (4)
-
-4 [Fieldmist Borderpost](https://web.archive.org/web/20100324000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFieldmist%5D+%5BBorderpost%5D) 
-
-##### Enchantment (4)
-
-4 [Concerted Effort](https://web.archive.org/web/20100324000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BConcerted%5D+%5BEffort%5D) 
-
-##### Land (24)
-
-1 [Celestial Colonnade](https://web.archive.org/web/20100324000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCelestial%5D+%5BColonnade%5D) 1 [Prahv, Spires of Order](https://web.archive.org/web/20100324000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPrahv,%5D+%5BSpires%5D+%5Bof%5D+%5BOrder%5D) 4 [Flooded Strand](https://web.archive.org/web/20100324000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlooded%5D+%5BStrand%5D) 11 [Plains](https://web.archive.org/web/20100324000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 7 [Island](https://web.archive.org/web/20100324000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 
-
-##### Tribal instant (2)
-
-2 [Crib Swap](https://web.archive.org/web/20100324000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrib%5D+%5BSwap%5D) 
-
-64 Cards 
-
-##### White (19)
-
-3 [Devoted Retainer](https://web.archive.org/web/20100324000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDevoted%5D+%5BRetainer%5D) 4 [Angelic Curator](https://web.archive.org/web/20100324000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAngelic%5D+%5BCurator%5D) 4 [Beloved Chaplain](https://web.archive.org/web/20100324000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBeloved%5D+%5BChaplain%5D) 2 [Commander Eesha](https://web.archive.org/web/20100324000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCommander%5D+%5BEesha%5D) 4 [Concerted Effort](https://web.archive.org/web/20100324000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BConcerted%5D+%5BEffort%5D) 2 [Crib Swap](https://web.archive.org/web/20100324000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrib%5D+%5BSwap%5D) 
-
-##### Blue (5)
-
-3 [Horizon Drake](https://web.archive.org/web/20100324000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHorizon%5D+%5BDrake%5D) 2 [Jace Beleren](https://web.archive.org/web/20100324000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJace%5D+%5BBeleren%5D) 
-
-##### Multi colored (14)
-
-3 [Esper Stormblade](https://web.archive.org/web/20100324000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEsper%5D+%5BStormblade%5D) 4 [Azorius First-Wing](https://web.archive.org/web/20100324000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAzorius%5D+%5BFirst-Wing%5D) 3 [Deft Duelist](https://web.archive.org/web/20100324000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeft%5D+%5BDuelist%5D) 4 [Fieldmist Borderpost](https://web.archive.org/web/20100324000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFieldmist%5D+%5BBorderpost%5D) 
-
-##### Colorless (26)
-
-1 [Celestial Colonnade](https://web.archive.org/web/20100324000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCelestial%5D+%5BColonnade%5D) 1 [Prahv, Spires of Order](https://web.archive.org/web/20100324000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPrahv,%5D+%5BSpires%5D+%5Bof%5D+%5BOrder%5D) 4 [Flooded Strand](https://web.archive.org/web/20100324000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlooded%5D+%5BStrand%5D) 11 [Plains](https://web.archive.org/web/20100324000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 7 [Island](https://web.archive.org/web/20100324000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 2 [Mirror Golem](https://web.archive.org/web/20100324000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMirror%5D+%5BGolem%5D) 
-
-64 Cards 
-
-##### 1 (3)
-
-3 [Devoted Retainer](https://web.archive.org/web/20100324000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDevoted%5D+%5BRetainer%5D) 
-
-##### 2 (18)
-
-3 [Esper Stormblade](https://web.archive.org/web/20100324000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEsper%5D+%5BStormblade%5D) 4 [Azorius First-Wing](https://web.archive.org/web/20100324000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAzorius%5D+%5BFirst-Wing%5D) 4 [Angelic Curator](https://web.archive.org/web/20100324000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAngelic%5D+%5BCurator%5D) 4 [Beloved Chaplain](https://web.archive.org/web/20100324000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBeloved%5D+%5BChaplain%5D) 3 [Deft Duelist](https://web.archive.org/web/20100324000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeft%5D+%5BDuelist%5D) 
-
-##### 3 (11)
-
-3 [Horizon Drake](https://web.archive.org/web/20100324000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHorizon%5D+%5BDrake%5D) 2 [Jace Beleren](https://web.archive.org/web/20100324000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJace%5D+%5BBeleren%5D) 4 [Fieldmist Borderpost](https://web.archive.org/web/20100324000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFieldmist%5D+%5BBorderpost%5D) 2 [Crib Swap](https://web.archive.org/web/20100324000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrib%5D+%5BSwap%5D) 
-
-##### 4 (6)
-
-2 [Commander Eesha](https://web.archive.org/web/20100324000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCommander%5D+%5BEesha%5D) 4 [Concerted Effort](https://web.archive.org/web/20100324000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BConcerted%5D+%5BEffort%5D) 
-
-##### 6 (2)
-
-2 [Mirror Golem](https://web.archive.org/web/20100324000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMirror%5D+%5BGolem%5D) 
-
-40 Cards 
-
-##### Common (39)
-
-11 [Plains](https://web.archive.org/web/20100324000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 7 [Island](https://web.archive.org/web/20100324000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 3 [Devoted Retainer](https://web.archive.org/web/20100324000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDevoted%5D+%5BRetainer%5D) 3 [Esper Stormblade](https://web.archive.org/web/20100324000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEsper%5D+%5BStormblade%5D) 4 [Azorius First-Wing](https://web.archive.org/web/20100324000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAzorius%5D+%5BFirst-Wing%5D) 4 [Angelic Curator](https://web.archive.org/web/20100324000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAngelic%5D+%5BCurator%5D) 3 [Deft Duelist](https://web.archive.org/web/20100324000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeft%5D+%5BDuelist%5D) 4 [Fieldmist Borderpost](https://web.archive.org/web/20100324000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFieldmist%5D+%5BBorderpost%5D) 
-
-##### Uncommon (12)
-
-1 [Prahv, Spires of Order](https://web.archive.org/web/20100324000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPrahv,%5D+%5BSpires%5D+%5Bof%5D+%5BOrder%5D) 4 [Beloved Chaplain](https://web.archive.org/web/20100324000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBeloved%5D+%5BChaplain%5D) 3 [Horizon Drake](https://web.archive.org/web/20100324000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHorizon%5D+%5BDrake%5D) 2 [Mirror Golem](https://web.archive.org/web/20100324000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMirror%5D+%5BGolem%5D) 2 [Crib Swap](https://web.archive.org/web/20100324000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrib%5D+%5BSwap%5D) 
-
-##### Rare (11)
-
-1 [Celestial Colonnade](https://web.archive.org/web/20100324000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCelestial%5D+%5BColonnade%5D) 4 [Flooded Strand](https://web.archive.org/web/20100324000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlooded%5D+%5BStrand%5D) 2 [Commander Eesha](https://web.archive.org/web/20100324000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCommander%5D+%5BEesha%5D) 4 [Concerted Effort](https://web.archive.org/web/20100324000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BConcerted%5D+%5BEffort%5D) 
-
-##### Mythic (2)
-
-2 [Jace Beleren](https://web.archive.org/web/20100324000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJace%5D+%5BBeleren%5D) 
-
-64 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Celestial+Colonnade)
-
-[Deal Another Hand](https://web.archive.org/web/20100324000000/http://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Concerted+Effort)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Beloved+Chaplain)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Devoted+Retainer)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Fieldmist+Borderpost)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
+<section class="archive-deck" data-deck id="draft_concentration">
+<h2>Draft Concentration</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (64)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Planeswalker (2)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJace%5D+%5BBeleren%5D">Jace Beleren</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Creature (28)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDevoted%5D+%5BRetainer%5D">Devoted Retainer</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEsper%5D+%5BStormblade%5D">Esper Stormblade</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAzorius%5D+%5BFirst-Wing%5D">Azorius First-Wing</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAngelic%5D+%5BCurator%5D">Angelic Curator</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBeloved%5D+%5BChaplain%5D">Beloved Chaplain</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeft%5D+%5BDuelist%5D">Deft Duelist</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHorizon%5D+%5BDrake%5D">Horizon Drake</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCommander%5D+%5BEesha%5D">Commander Eesha</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMirror%5D+%5BGolem%5D">Mirror Golem</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFieldmist%5D+%5BBorderpost%5D">Fieldmist Borderpost</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BConcerted%5D+%5BEffort%5D">Concerted Effort</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (24)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCelestial%5D+%5BColonnade%5D">Celestial Colonnade</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPrahv,%5D+%5BSpires%5D+%5Bof%5D+%5BOrder%5D">Prahv, Spires of Order</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlooded%5D+%5BStrand%5D">Flooded Strand</a></li>
+<li data-quantity="11"><span class="archive-deck-quantity">11</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D">Plains</a></li>
+<li data-quantity="7"><span class="archive-deck-quantity">7</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D">Island</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Tribal instant (2)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrib%5D+%5BSwap%5D">Crib Swap</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
   
 

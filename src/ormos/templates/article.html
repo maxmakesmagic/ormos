@@ -3,6 +3,8 @@
 
 {% block metadata -%}
 {% if card_script %}<script type="module" src="{{ card_script | escape_html }}"></script>{% endif %}
+{% if sample_hand_script %}<script defer src="{{ sample_hand_script | escape_html }}"></script>
+{% endif -%}
 <meta property="og:title" content="{{ title | escape_html }}">
 <meta property="og:type" content="article">
 <meta property="og:url" content="{{ (config.site.archive_origin ~ path) | escape_html }}">

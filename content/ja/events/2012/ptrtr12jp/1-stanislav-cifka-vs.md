@@ -339,37 +339,130 @@ render_recovery:
 
 (Tr. Tetsuya Yabuki)
 
-Stanislav Cifka 
+<section class="archive-deck" data-deck>
+<h2>Stanislav Cifka</h2>
+<p class="archive-deck-subtitle">プロツアー「ラヴニカへの回帰」 優勝 / モダン</p>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>17 lands</h4>
+<ul>
+<li data-quantity="7"><span class="archive-deck-quantity">7</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=%E5%B3%B6">島</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=%E5%B9%B3%E5%9C%B0">平地</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=%E5%B9%BD%E9%9C%8A%E8%A1%97">幽霊街</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=%E6%B2%B8%E9%A8%B0%E3%81%99%E3%82%8B%E5%B0%8F%E6%B9%96">沸騰する小湖</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=%E7%A5%9E%E8%81%96%E3%81%AA%E3%82%8B%E6%B3%89">神聖なる泉</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=%E9%9C%A7%E6%B7%B1%E3%81%84%E9%9B%A8%E6%9E%97">霧深い雨林</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>43 other spells</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=%E7%9D%A1%E8%93%AE%E3%81%AE%E8%8A%B1">睡蓮の花</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=%E5%BD%A9%E8%89%B2%E3%81%AE%E5%AE%9D%E7%90%83">彩色の宝球</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=%E5%A6%96%E8%A1%93%E5%B8%AB%E3%81%AE%E3%82%AC%E3%83%A9%E3%82%AF%E3%82%BF">妖術師のガラクタ</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=%E9%BB%84%E9%89%84%E3%81%AE%E5%91%AA%E6%96%87%E7%88%86%E5%BC%BE">黄鉄の呪文爆弾</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=%E8%A1%80%E6%B8%85%E3%81%AE%E5%B9%BB%E8%A6%96">血清の幻視</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=%E6%89%8B%E7%B7%B4">手練</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=%E4%BD%9C%E3%82%8A%E7%9B%B4%E3%81%97">作り直し</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=%E7%AC%AC%E4%BA%8C%E3%81%AE%E6%97%A5%E3%81%AE%E5%87%BA">第二の日の出</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=%E3%82%AE%E3%82%BF%E3%82%AF%E3%82%B7%E3%82%A2%E6%B4%BE%E3%81%AE%E8%AA%BF%E6%9F%BB">ギタクシア派の調査</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=%E4%BB%96%E6%89%80%E3%81%AE%E3%83%95%E3%83%A9%E3%82%B9%E3%82%B3">他所のフラスコ</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=%E4%BF%A1%E4%BB%B0%E3%81%AE%E8%A6%8B%E8%BF%94%E3%82%8A">信仰の見返り</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=%E5%BD%A9%E8%89%B2%E3%81%AE%E6%98%9F">彩色の星</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=%E6%B2%88%E9%BB%99">沈黙</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (15)</h3>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=%E6%AE%8B%E9%9F%BF%E3%81%99%E3%82%8B%E7%9C%9F%E5%AE%9F">残響する真実</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=%E3%81%B6%E3%81%A9%E3%81%86%E5%BC%BE">ぶどう弾</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=%E5%A2%93%E6%8E%98%E3%82%8A%E3%81%AE%E6%AA%BB">墓掘りの檻</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=%E6%B2%88%E9%BB%99">沈黙</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=%E7%9C%9F%E9%AB%84%E3%81%AE%E9%87%9D">真髄の針</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=%E7%A5%9E%E8%81%96%E3%81%AE%E5%8A%9B%E7%B7%9A">神聖の力線</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=%E8%99%9A%E7%84%A1%E3%81%AE%E5%91%AA%E6%96%87%E7%88%86%E5%BC%BE">虚無の呪文爆弾</a></li>
+</ul>
+</div>
+</div>
+</div>
+<p><a href="http://www.wizards.com/magic/mtgdailyeventcoverageptrtr12jpfinalx1.dek?x=mtg/daily/eventcoverage/ptrtr12jp/final&amp;decknum=1">Download Magic Online deck</a></p>
+</section>
 
-プロツアー「ラヴニカへの回帰」 優勝 / モダン
 
-[![View a sample hand of this deck](https://i.ormos.uk/b4/b1/b4b1cd4db83413dd60cb392a5774d1cb699cdbad1c855057956f91e70ab413bc.png)](https://web.archive.org/web/20121021000000/http://www.wizards.com/magic/samplehand.asp?x=mtg/daily/eventcoverage/ptrtr12jp/final&decknum=1) 
 
-[![Download a .dek file for use in Magic Online](https://i.ormos.uk/7d/67/7d67a37edff07800cb466fa53a1880fe4f5a9f5af21d4a85210e22956ee20ec0.png)](https://web.archive.org/web/20121021000000/http://www.wizards.com/magic/mtgdailyeventcoverageptrtr12jpfinalx1.dek?x=mtg/daily/eventcoverage/ptrtr12jp/final&decknum=1) 
-
-  
- 
-
-<table>&#10;          <tbody><tr>&#10;            <td colspan="2">&#10;              <p>Main Deck</p>&#10;              <p>60 cards&#10;									</p>&#10;            </td>&#10;            <td>&#10;          </td></tr>&#10;          <tr>&#10;            <td>7 &#10;&#10;		<a>島</a><br>1 &#10;&#10;		<a>平地</a><br>4 &#10;&#10;		<a>幽霊街</a><br>2 &#10;&#10;		<a>沸騰する小湖</a><br>1 &#10;&#10;		<a>神聖なる泉</a><br>2 &#10;&#10;		<a>霧深い雨林</a><br><hr>17 lands<br><br><hr>0 creatures<br><br></td>&#10;            <td>4 &#10;&#10;		<a>睡蓮の花</a><br>4 &#10;&#10;		<a>彩色の宝球</a><br>4 &#10;&#10;		<a>妖術師のガラクタ</a><br>1 &#10;&#10;		<a>黄鉄の呪文爆弾</a><br>4 &#10;&#10;		<a>血清の幻視</a><br>3 &#10;&#10;		<a>手練</a><br>4 &#10;&#10;		<a>作り直し</a><br>4 &#10;&#10;		<a>第二の日の出</a><br>1 &#10;&#10;		<a>ギタクシア派の調査</a><br>4 &#10;&#10;		<a>他所のフラスコ</a><br>4 &#10;&#10;		<a>信仰の見返り</a><br>4 &#10;&#10;		<a>彩色の星</a><br>2 &#10;&#10;		<a>沈黙</a><br><hr>43 other spells<br><br></td>&#10;            <td>&#10;              <div>&#10;                &#10;              </div>&#10;              <div>&#10;                <div>&#10;                  <b>&#10;                    <i>Sideboard</i>&#10;                  </b>&#10;                </div>4 &#10;&#10;		<a>残響する真実</a><br>1 &#10;&#10;		<a>ぶどう弾</a><br>1 &#10;&#10;		<a>墓掘りの檻</a><br>2 &#10;&#10;		<a>沈黙</a><br>2 &#10;&#10;		<a>真髄の針</a><br>4 &#10;&#10;		<a>神聖の力線</a><br>1 &#10;&#10;		<a>虚無の呪文爆弾</a><br><hr>15 sideboard cards<br><br></div>&#10;            </td>&#10;          </tr>&#10;        </tbody></table>
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&multiverseid=10100000&type=card) 
-
-  
- 
-
-  
-
-渡辺 雄也 
-
-プロツアー「ラヴニカへの回帰」 準優勝 / モダン
-
-[![View a sample hand of this deck](https://i.ormos.uk/b4/b1/b4b1cd4db83413dd60cb392a5774d1cb699cdbad1c855057956f91e70ab413bc.png)](https://web.archive.org/web/20121021000000/http://www.wizards.com/magic/samplehand.asp?x=mtg/daily/eventcoverage/ptrtr12jp/final&decknum=2) 
-
-[![Download a .dek file for use in Magic Online](https://i.ormos.uk/7d/67/7d67a37edff07800cb466fa53a1880fe4f5a9f5af21d4a85210e22956ee20ec0.png)](https://web.archive.org/web/20121021000000/http://www.wizards.com/magic/mtgdailyeventcoverageptrtr12jpfinalx2.dek?x=mtg/daily/eventcoverage/ptrtr12jp/final&decknum=2) 
-
-  
- 
-
-<table>&#10;          <tbody><tr>&#10;            <td colspan="2">&#10;              <p>Main Deck</p>&#10;              <p>60 cards&#10;									</p>&#10;            </td>&#10;            <td>&#10;          </td></tr>&#10;          <tr>&#10;            <td>1 &#10;&#10;		<a>踏み鳴らされる地</a><br>4 &#10;&#10;		<a>樹上の村</a><br>4 &#10;&#10;		<a>新緑の地下墓地</a><br>1 &#10;&#10;		<a>森</a><br>2 &#10;&#10;		<a>沼</a><br>2 &#10;&#10;		<a>湿地の干潟</a><br>1 &#10;&#10;		<a>草むした墓</a><br>1 &#10;&#10;		<a>血の墓所</a><br>2 &#10;&#10;		<a>霧深い雨林</a><br>2 &#10;&#10;		<a>黄昏のぬかるみ</a><br>4 &#10;&#10;		<a>黒割れの崖</a><br><hr>24 lands<br><br>4 &#10;&#10;		<a>闇の腹心</a><br>4 &#10;&#10;		<a>タルモゴイフ</a><br>3 &#10;&#10;		<a>台所の嫌がらせ屋</a><br>4 &#10;&#10;		<a>死儀礼のシャーマン</a><br>4 &#10;&#10;		<a>血編み髪のエルフ</a><br><hr>19 creatures<br><br></td>&#10;            <td>3 &#10;&#10;		<a>コジレックの審問</a><br>2 &#10;&#10;		<a>夜の犠牲</a><br>3 &#10;&#10;		<a>思考囲い</a><br>4 &#10;&#10;		<a>稲妻</a><br>1 &#10;&#10;		<a>突然の衰微</a><br><hr>13 other spells<br><br>4 &#10;&#10;		<a>ヴェールのリリアナ</a><br><hr>4 planeswalkers<br><br><div><b><i>Sideboard</i></b></div>2 &#10;&#10;		<a>オリヴィア・ヴォルダーレン</a><br>1 &#10;&#10;		<a>ジャンドの魔除け</a><br>2 &#10;&#10;		<a>古えの遺恨</a><br>2 &#10;&#10;		<a>墓掘りの檻</a><br>2 &#10;&#10;		<a>殴打頭蓋</a><br>3 &#10;&#10;		<a>殺戮遊戯</a><br>1 &#10;&#10;		<a>突然の衰微</a><br>2 &#10;&#10;		<a>紅蓮地獄</a><br><hr>15 sideboard cards<br><br></td>&#10;            <td>&#10;              <div>&#10;                &#10;              </div>&#10;            </td>&#10;          </tr>&#10;        </tbody></table>
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&multiverseid=10100000&type=card)
+<section class="archive-deck" data-deck>
+<h2>渡辺 雄也</h2>
+<p class="archive-deck-subtitle">プロツアー「ラヴニカへの回帰」 準優勝 / モダン</p>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>24 lands</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=%E8%B8%8F%E3%81%BF%E9%B3%B4%E3%82%89%E3%81%95%E3%82%8C%E3%82%8B%E5%9C%B0">踏み鳴らされる地</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=%E6%A8%B9%E4%B8%8A%E3%81%AE%E6%9D%91">樹上の村</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=%E6%96%B0%E7%B7%91%E3%81%AE%E5%9C%B0%E4%B8%8B%E5%A2%93%E5%9C%B0">新緑の地下墓地</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=%E6%A3%AE">森</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=%E6%B2%BC">沼</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=%E6%B9%BF%E5%9C%B0%E3%81%AE%E5%B9%B2%E6%BD%9F">湿地の干潟</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=%E8%8D%89%E3%82%80%E3%81%97%E3%81%9F%E5%A2%93">草むした墓</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=%E8%A1%80%E3%81%AE%E5%A2%93%E6%89%80">血の墓所</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=%E9%9C%A7%E6%B7%B1%E3%81%84%E9%9B%A8%E6%9E%97">霧深い雨林</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=%E9%BB%84%E6%98%8F%E3%81%AE%E3%81%AC%E3%81%8B%E3%82%8B%E3%81%BF">黄昏のぬかるみ</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=%E9%BB%92%E5%89%B2%E3%82%8C%E3%81%AE%E5%B4%96">黒割れの崖</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>19 creatures</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=%E9%97%87%E3%81%AE%E8%85%B9%E5%BF%83">闇の腹心</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=%E3%82%BF%E3%83%AB%E3%83%A2%E3%82%B4%E3%82%A4%E3%83%95">タルモゴイフ</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=%E5%8F%B0%E6%89%80%E3%81%AE%E5%AB%8C%E3%81%8C%E3%82%89%E3%81%9B%E5%B1%8B">台所の嫌がらせ屋</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=%E6%AD%BB%E5%84%80%E7%A4%BC%E3%81%AE%E3%82%B7%E3%83%A3%E3%83%BC%E3%83%9E%E3%83%B3">死儀礼のシャーマン</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=%E8%A1%80%E7%B7%A8%E3%81%BF%E9%AB%AA%E3%81%AE%E3%82%A8%E3%83%AB%E3%83%95">血編み髪のエルフ</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>13 other spells</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=%E3%82%B3%E3%82%B8%E3%83%AC%E3%83%83%E3%82%AF%E3%81%AE%E5%AF%A9%E5%95%8F">コジレックの審問</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=%E5%A4%9C%E3%81%AE%E7%8A%A0%E7%89%B2">夜の犠牲</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=%E6%80%9D%E8%80%83%E5%9B%B2%E3%81%84">思考囲い</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=%E7%A8%B2%E5%A6%BB">稲妻</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=%E7%AA%81%E7%84%B6%E3%81%AE%E8%A1%B0%E5%BE%AE">突然の衰微</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>4 planeswalkers</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=%E3%83%B4%E3%82%A7%E3%83%BC%E3%83%AB%E3%81%AE%E3%83%AA%E3%83%AA%E3%82%A2%E3%83%8A">ヴェールのリリアナ</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (15)</h3>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=%E3%82%AA%E3%83%AA%E3%83%B4%E3%82%A3%E3%82%A2%E3%83%BB%E3%83%B4%E3%82%A9%E3%83%AB%E3%83%80%E3%83%BC%E3%83%AC%E3%83%B3">オリヴィア・ヴォルダーレン</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=%E3%82%B8%E3%83%A3%E3%83%B3%E3%83%89%E3%81%AE%E9%AD%94%E9%99%A4%E3%81%91">ジャンドの魔除け</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=%E5%8F%A4%E3%81%88%E3%81%AE%E9%81%BA%E6%81%A8">古えの遺恨</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=%E5%A2%93%E6%8E%98%E3%82%8A%E3%81%AE%E6%AA%BB">墓掘りの檻</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=%E6%AE%B4%E6%89%93%E9%A0%AD%E8%93%8B">殴打頭蓋</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=%E6%AE%BA%E6%88%AE%E9%81%8A%E6%88%AF">殺戮遊戯</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=%E7%AA%81%E7%84%B6%E3%81%AE%E8%A1%B0%E5%BE%AE">突然の衰微</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=%E7%B4%85%E8%93%AE%E5%9C%B0%E7%8D%84">紅蓮地獄</a></li>
+</ul>
+</div>
+</div>
+</div>
+<p><a href="http://www.wizards.com/magic/mtgdailyeventcoverageptrtr12jpfinalx2.dek?x=mtg/daily/eventcoverage/ptrtr12jp/final&amp;decknum=2">Download Magic Online deck</a></p>
+</section>

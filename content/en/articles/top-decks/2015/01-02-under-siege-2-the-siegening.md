@@ -83,115 +83,66 @@ Signing up for a removal spell every turn is a very safe way to go, but there is
 
 The four-drop slot has a lot of competition in Standard right now, with [Siege Rhino](https://web.archive.org/web/20150102000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Siege+Rhino)s, Sidisis, [Whip of Erebos](https://web.archive.org/web/20150102000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Whip+of+Erebos)es, and [Butcher of the Horde](https://web.archive.org/web/20150102000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Butcher+of+the+Horde)s all running (or flying) around, but Citadel Siege dodges almost every removal spell and can trade for whatever your opponent's best creature is. It has an aggressive element to it as well, which makes me want to add it to a deck that plays both offense and defense—a deck like Mardu Midrange:
 
-#### Mardu Midrange
-
-##### 
-
-[![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)](https://web.archive.org/web/20150102000000/http://magic.wizards.com/en/decklist/deck-list-a072fb9bd6f06278c543aa7b2d293edc?n=Mardu%20Midrange)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Planeswalker (4)
-
-2 [Sarkhan, the Dragonspeaker](https://web.archive.org/web/20150102000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sarkhan,]+[the]+[Dragonspeaker]) 2 [Sorin, Solemn Visitor](https://web.archive.org/web/20150102000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sorin,]+[Solemn]+[Visitor]) 
-
-##### Creature (13)
-
-4 [Goblin Rabblemaster](https://web.archive.org/web/20150102000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Goblin]+[Rabblemaster]) 4 [Seeker of the Way](https://web.archive.org/web/20150102000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Seeker]+[of]+[the]+[Way]) 4 [Butcher of the Horde](https://web.archive.org/web/20150102000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Butcher]+[of]+[the]+[Horde]) 1 [Wingmate Roc](https://web.archive.org/web/20150102000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Wingmate]+[Roc]) 
-
-##### Sorcery (4)
-
-4 [Hordeling Outburst](https://web.archive.org/web/20150102000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Hordeling]+[Outburst]) 
-
-##### Instant (9)
-
-3 [Lightning Strike](https://web.archive.org/web/20150102000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Lightning]+[Strike]) 4 [Crackling Doom](https://web.archive.org/web/20150102000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Crackling]+[Doom]) 2 [Murderous Cut](https://web.archive.org/web/20150102000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Murderous]+[Cut]) 
-
-##### Enchantment (5)
-
-2 [Citadel Siege](https://web.archive.org/web/20150102000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Citadel]+[Siege]) 3 [Chained to the Rocks](https://web.archive.org/web/20150102000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Chained]+[to]+[the]+[Rocks]) 
-
-##### Land (25)
-
-3 [Battlefield Forge](https://web.archive.org/web/20150102000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Battlefield]+[Forge]) 4 [Temple of Triumph](https://web.archive.org/web/20150102000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Temple]+[of]+[Triumph]) 4 [Nomad Outpost](https://web.archive.org/web/20150102000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Nomad]+[Outpost]) 4 [Bloodstained Mire](https://web.archive.org/web/20150102000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Bloodstained]+[Mire]) 1 [Temple of Silence](https://web.archive.org/web/20150102000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Temple]+[of]+[Silence]) 2 [Caves of Koilos](https://web.archive.org/web/20150102000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Caves]+[of]+[Koilos]) 1 [Swamp](https://web.archive.org/web/20150102000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Swamp]) 6 [Mountain](https://web.archive.org/web/20150102000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mountain]) 
-
-60 Cards 
-
-##### White (10)
-
-4 [Seeker of the Way](https://web.archive.org/web/20150102000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Seeker]+[of]+[the]+[Way]) 1 [Wingmate Roc](https://web.archive.org/web/20150102000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Wingmate]+[Roc]) 2 [Citadel Siege](https://web.archive.org/web/20150102000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Citadel]+[Siege]) 3 [Chained to the Rocks](https://web.archive.org/web/20150102000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Chained]+[to]+[the]+[Rocks]) 
-
-##### Black (2)
-
-2 [Murderous Cut](https://web.archive.org/web/20150102000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Murderous]+[Cut]) 
-
-##### Red (13)
-
-4 [Goblin Rabblemaster](https://web.archive.org/web/20150102000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Goblin]+[Rabblemaster]) 4 [Hordeling Outburst](https://web.archive.org/web/20150102000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Hordeling]+[Outburst]) 2 [Sarkhan, the Dragonspeaker](https://web.archive.org/web/20150102000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sarkhan,]+[the]+[Dragonspeaker]) 3 [Lightning Strike](https://web.archive.org/web/20150102000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Lightning]+[Strike]) 
-
-##### Multi colored (10)
-
-4 [Butcher of the Horde](https://web.archive.org/web/20150102000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Butcher]+[of]+[the]+[Horde]) 2 [Sorin, Solemn Visitor](https://web.archive.org/web/20150102000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sorin,]+[Solemn]+[Visitor]) 4 [Crackling Doom](https://web.archive.org/web/20150102000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Crackling]+[Doom]) 
-
-##### Colorless (25)
-
-3 [Battlefield Forge](https://web.archive.org/web/20150102000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Battlefield]+[Forge]) 4 [Temple of Triumph](https://web.archive.org/web/20150102000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Temple]+[of]+[Triumph]) 4 [Nomad Outpost](https://web.archive.org/web/20150102000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Nomad]+[Outpost]) 4 [Bloodstained Mire](https://web.archive.org/web/20150102000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Bloodstained]+[Mire]) 1 [Temple of Silence](https://web.archive.org/web/20150102000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Temple]+[of]+[Silence]) 2 [Caves of Koilos](https://web.archive.org/web/20150102000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Caves]+[of]+[Koilos]) 1 [Swamp](https://web.archive.org/web/20150102000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Swamp]) 6 [Mountain](https://web.archive.org/web/20150102000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mountain]) 
-
-60 Cards 
-
-##### 1 (3)
-
-3 [Chained to the Rocks](https://web.archive.org/web/20150102000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Chained]+[to]+[the]+[Rocks]) 
-
-##### 2 (7)
-
-4 [Seeker of the Way](https://web.archive.org/web/20150102000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Seeker]+[of]+[the]+[Way]) 3 [Lightning Strike](https://web.archive.org/web/20150102000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Lightning]+[Strike]) 
-
-##### 3 (12)
-
-4 [Goblin Rabblemaster](https://web.archive.org/web/20150102000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Goblin]+[Rabblemaster]) 4 [Hordeling Outburst](https://web.archive.org/web/20150102000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Hordeling]+[Outburst]) 4 [Crackling Doom](https://web.archive.org/web/20150102000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Crackling]+[Doom]) 
-
-##### 4 (8)
-
-4 [Butcher of the Horde](https://web.archive.org/web/20150102000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Butcher]+[of]+[the]+[Horde]) 2 [Sorin, Solemn Visitor](https://web.archive.org/web/20150102000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sorin,]+[Solemn]+[Visitor]) 2 [Citadel Siege](https://web.archive.org/web/20150102000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Citadel]+[Siege]) 
-
-##### 5 (5)
-
-1 [Wingmate Roc](https://web.archive.org/web/20150102000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Wingmate]+[Roc]) 2 [Sarkhan, the Dragonspeaker](https://web.archive.org/web/20150102000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sarkhan,]+[the]+[Dragonspeaker]) 2 [Murderous Cut](https://web.archive.org/web/20150102000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Murderous]+[Cut]) 
-
-35 Cards 
-
-##### Common (10)
-
-3 [Lightning Strike](https://web.archive.org/web/20150102000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Lightning]+[Strike]) 1 [Swamp](https://web.archive.org/web/20150102000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Swamp]) 6 [Mountain](https://web.archive.org/web/20150102000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mountain]) 
-
-##### Uncommon (14)
-
-4 [Hordeling Outburst](https://web.archive.org/web/20150102000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Hordeling]+[Outburst]) 4 [Seeker of the Way](https://web.archive.org/web/20150102000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Seeker]+[of]+[the]+[Way]) 2 [Murderous Cut](https://web.archive.org/web/20150102000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Murderous]+[Cut]) 4 [Nomad Outpost](https://web.archive.org/web/20150102000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Nomad]+[Outpost]) 
-
-##### Rare (31)
-
-4 [Goblin Rabblemaster](https://web.archive.org/web/20150102000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Goblin]+[Rabblemaster]) 4 [Butcher of the Horde](https://web.archive.org/web/20150102000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Butcher]+[of]+[the]+[Horde]) 4 [Crackling Doom](https://web.archive.org/web/20150102000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Crackling]+[Doom]) 2 [Citadel Siege](https://web.archive.org/web/20150102000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Citadel]+[Siege]) 3 [Chained to the Rocks](https://web.archive.org/web/20150102000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Chained]+[to]+[the]+[Rocks]) 3 [Battlefield Forge](https://web.archive.org/web/20150102000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Battlefield]+[Forge]) 4 [Temple of Triumph](https://web.archive.org/web/20150102000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Temple]+[of]+[Triumph]) 4 [Bloodstained Mire](https://web.archive.org/web/20150102000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Bloodstained]+[Mire]) 1 [Temple of Silence](https://web.archive.org/web/20150102000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Temple]+[of]+[Silence]) 2 [Caves of Koilos](https://web.archive.org/web/20150102000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Caves]+[of]+[Koilos]) 
-
-##### Mythic (5)
-
-1 [Wingmate Roc](https://web.archive.org/web/20150102000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Wingmate]+[Roc]) 2 [Sarkhan, the Dragonspeaker](https://web.archive.org/web/20150102000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sarkhan,]+[the]+[Dragonspeaker]) 2 [Sorin, Solemn Visitor](https://web.archive.org/web/20150102000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sorin,]+[Solemn]+[Visitor]) 
-
-60 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Goblin+Rabblemaster) 
-
-[Deal Another Hand](https://web.archive.org/web/20150102000000/http://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Temple+of+Triumph)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Sorin%2C+Solemn+Visitor)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Hordeling+Outburst)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Goblin+Rabblemaster)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Butcher+of+the+Horde)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Caves+of+Koilos)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Temple+of+Triumph)
+<section class="archive-deck" data-deck id="mardu_midrange">
+<h2>Mardu Midrange</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Planeswalker (4)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sarkhan,]+[the]+[Dragonspeaker]">Sarkhan, the Dragonspeaker</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sorin,]+[Solemn]+[Visitor]">Sorin, Solemn Visitor</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Creature (13)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Goblin]+[Rabblemaster]">Goblin Rabblemaster</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Seeker]+[of]+[the]+[Way]">Seeker of the Way</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Butcher]+[of]+[the]+[Horde]">Butcher of the Horde</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Wingmate]+[Roc]">Wingmate Roc</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Hordeling]+[Outburst]">Hordeling Outburst</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (9)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Lightning]+[Strike]">Lightning Strike</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Crackling]+[Doom]">Crackling Doom</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Murderous]+[Cut]">Murderous Cut</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (5)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Citadel]+[Siege]">Citadel Siege</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Chained]+[to]+[the]+[Rocks]">Chained to the Rocks</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (25)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Battlefield]+[Forge]">Battlefield Forge</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Temple]+[of]+[Triumph]">Temple of Triumph</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Nomad]+[Outpost]">Nomad Outpost</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Bloodstained]+[Mire]">Bloodstained Mire</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Temple]+[of]+[Silence]">Temple of Silence</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Caves]+[of]+[Koilos]">Caves of Koilos</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Swamp]">Swamp</a></li>
+<li data-quantity="6"><span class="archive-deck-quantity">6</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mountain]">Mountain</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 Imagine playing a turn-three [Goblin Rabblemaster](https://web.archive.org/web/20150102000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Rabblemaster), after which your Abzan opponent plays a turn-three [Siege Rhino](https://web.archive.org/web/20150102000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Siege+Rhino). You then play Citadel Siege, choose Khans, make your Rabblemaster a 4/4, and attack with a now-6/4 Rabblemaster and two 1/1 Goblin tokens. Your opponent either has to trade Rhino for Rabblemaster or take a ton of damage and have to deal with a giant Rabblemaster the turn after. If he or she does trade, you then threaten to grow your tokens each turn, and if you have a [Chained to the Rocks](https://web.archive.org/web/20150102000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chained+to+the+Rocks) or [Murderous Cut](https://web.archive.org/web/20150102000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Murderous+Cut) for the follow-up Rhino (because there always is a follow-up Rhino), you will be in great shape. Playing Siege with a [Seeker of the Way](https://web.archive.org/web/20150102000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Seeker+of+the+Way) out also sounds great just by itself, and the card can do much more than that.
 

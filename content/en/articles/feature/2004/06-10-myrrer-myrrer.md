@@ -83,91 +83,56 @@ There are some Myr so new I haven't been able to get my grubby mitts on them yet
 
 There's a whole other Quadropodic direction to travel. Many months ago, when the Cleric deck powered by the [Daru Spiritualist](https://web.archive.org/web/20040610000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Daru+Spiritualist)-[Lightning Greaves](https://web.archive.org/web/20040610000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Greaves) interaction was first making its way around the Internet, Olle Nyrén wrote in with a nifty variation. Instead of using that combo to gain a billion life, then using that life to wait out your opponent or pump up one of your creatures via [Unspeakable Symbol](https://web.archive.org/web/20040610000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Unspeakable+Symbol), why not just go right for the jugular? Use the combo to create a 1,000,000,000/1 creature and attack! His suggestion at the time was to use an [Imagecrafter](https://web.archive.org/web/20040610000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Imagecrafter) or a [Trickery Charm](https://web.archive.org/web/20040610000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Trickery+Charm) to turn [Aquamoeba](https://web.archive.org/web/20040610000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aquamoeba) into a Cleric, then go to town with the Spiritualist and Greaves. When the 'Moeba is tough enough, give it evasion with [Crafty Pathmage](https://web.archive.org/web/20040610000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Crafty+Pathmage) or (again) [Trickery Charm](https://web.archive.org/web/20040610000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Trickery+Charm), attack, and pull the ol' [Aquamoeba](https://web.archive.org/web/20040610000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aquamoeba) switcheroo. I liked Olle's deck enough to make my own version and play with it, but then the Cleric combo deck started appearing everywhere—even our website. Olle's bizarre variation was interesting, but I never posted the deck because it felt repetitive to do so at the time. Now, however, is a different story, especially when I can combine both crazy 4+-card combos into the same deck. 
 
-#### Across the Quad
-
-##### 
-
- ![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (12)
-
-4 [Crafty Pathmage](https://web.archive.org/web/20040610000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrafty%5D+%5BPathmage%5D) 4 [Daru Spiritualist](https://web.archive.org/web/20040610000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDaru%5D+%5BSpiritualist%5D) 4 [Myr Quadropod](https://web.archive.org/web/20040610000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMyr%5D+%5BQuadropod%5D) 
-
-##### Sorcery (6)
-
-2 [Fabricate](https://web.archive.org/web/20040610000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFabricate%5D) 4 [Steelshaper's Gift](https://web.archive.org/web/20040610000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSteelshaper%5D+%5BGift%5D) 
-
-##### Instant (7)
-
-3 [Mage's Guile](https://web.archive.org/web/20040610000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMage%5D+%5BGuile%5D) 4 [Trickery Charm](https://web.archive.org/web/20040610000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTrickery%5D+%5BCharm%5D) 
-
-##### Artifact (11)
-
-2 [Fireshrieker](https://web.archive.org/web/20040610000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFireshrieker%5D) 3 [Lightning Greaves](https://web.archive.org/web/20040610000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLightning%5D+%5BGreaves%5D) 3 [Slagwurm Armor](https://web.archive.org/web/20040610000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSlagwurm%5D+%5BArmor%5D) 3 [Talisman of Progress](https://web.archive.org/web/20040610000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTalisman%5D+%5Bof%5D+%5BProgress%5D) 
-
-##### Land (24)
-
-9 [Plains](https://web.archive.org/web/20040610000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 9 [Island](https://web.archive.org/web/20040610000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 4 [Coastal Tower](https://web.archive.org/web/20040610000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCoastal%5D+%5BTower%5D) 2 [Starlit Sanctum](https://web.archive.org/web/20040610000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStarlit%5D+%5BSanctum%5D) 
-
-60 Cards 
-
-##### White (8)
-
-4 [Daru Spiritualist](https://web.archive.org/web/20040610000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDaru%5D+%5BSpiritualist%5D) 4 [Steelshaper's Gift](https://web.archive.org/web/20040610000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSteelshaper%5D+%5BGift%5D) 
-
-##### Blue (13)
-
-4 [Crafty Pathmage](https://web.archive.org/web/20040610000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrafty%5D+%5BPathmage%5D) 2 [Fabricate](https://web.archive.org/web/20040610000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFabricate%5D) 3 [Mage's Guile](https://web.archive.org/web/20040610000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMage%5D+%5BGuile%5D) 4 [Trickery Charm](https://web.archive.org/web/20040610000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTrickery%5D+%5BCharm%5D) 
-
-##### Colorless (39)
-
-9 [Plains](https://web.archive.org/web/20040610000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 9 [Island](https://web.archive.org/web/20040610000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 4 [Coastal Tower](https://web.archive.org/web/20040610000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCoastal%5D+%5BTower%5D) 2 [Starlit Sanctum](https://web.archive.org/web/20040610000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStarlit%5D+%5BSanctum%5D) 4 [Myr Quadropod](https://web.archive.org/web/20040610000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMyr%5D+%5BQuadropod%5D) 2 [Fireshrieker](https://web.archive.org/web/20040610000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFireshrieker%5D) 3 [Lightning Greaves](https://web.archive.org/web/20040610000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLightning%5D+%5BGreaves%5D) 3 [Slagwurm Armor](https://web.archive.org/web/20040610000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSlagwurm%5D+%5BArmor%5D) 3 [Talisman of Progress](https://web.archive.org/web/20040610000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTalisman%5D+%5Bof%5D+%5BProgress%5D) 
-
-60 Cards 
-
-##### 1 (11)
-
-3 [Slagwurm Armor](https://web.archive.org/web/20040610000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSlagwurm%5D+%5BArmor%5D) 4 [Steelshaper's Gift](https://web.archive.org/web/20040610000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSteelshaper%5D+%5BGift%5D) 4 [Trickery Charm](https://web.archive.org/web/20040610000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTrickery%5D+%5BCharm%5D) 
-
-##### 2 (13)
-
-4 [Daru Spiritualist](https://web.archive.org/web/20040610000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDaru%5D+%5BSpiritualist%5D) 3 [Lightning Greaves](https://web.archive.org/web/20040610000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLightning%5D+%5BGreaves%5D) 3 [Mage's Guile](https://web.archive.org/web/20040610000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMage%5D+%5BGuile%5D) 3 [Talisman of Progress](https://web.archive.org/web/20040610000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTalisman%5D+%5Bof%5D+%5BProgress%5D) 
-
-##### 3 (8)
-
-4 [Crafty Pathmage](https://web.archive.org/web/20040610000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrafty%5D+%5BPathmage%5D) 2 [Fabricate](https://web.archive.org/web/20040610000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFabricate%5D) 2 [Fireshrieker](https://web.archive.org/web/20040610000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFireshrieker%5D) 
-
-##### 4 (4)
-
-4 [Myr Quadropod](https://web.archive.org/web/20040610000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMyr%5D+%5BQuadropod%5D) 
-
-36 Cards 
-
-##### Common (40)
-
-9 [Plains](https://web.archive.org/web/20040610000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 9 [Island](https://web.archive.org/web/20040610000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 4 [Crafty Pathmage](https://web.archive.org/web/20040610000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrafty%5D+%5BPathmage%5D) 4 [Daru Spiritualist](https://web.archive.org/web/20040610000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDaru%5D+%5BSpiritualist%5D) 4 [Myr Quadropod](https://web.archive.org/web/20040610000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMyr%5D+%5BQuadropod%5D) 3 [Mage's Guile](https://web.archive.org/web/20040610000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMage%5D+%5BGuile%5D) 3 [Slagwurm Armor](https://web.archive.org/web/20040610000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSlagwurm%5D+%5BArmor%5D) 4 [Trickery Charm](https://web.archive.org/web/20040610000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTrickery%5D+%5BCharm%5D) 
-
-##### Uncommon (20)
-
-4 [Coastal Tower](https://web.archive.org/web/20040610000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCoastal%5D+%5BTower%5D) 2 [Starlit Sanctum](https://web.archive.org/web/20040610000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStarlit%5D+%5BSanctum%5D) 2 [Fabricate](https://web.archive.org/web/20040610000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFabricate%5D) 2 [Fireshrieker](https://web.archive.org/web/20040610000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFireshrieker%5D) 3 [Lightning Greaves](https://web.archive.org/web/20040610000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLightning%5D+%5BGreaves%5D) 4 [Steelshaper's Gift](https://web.archive.org/web/20040610000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSteelshaper%5D+%5BGift%5D) 3 [Talisman of Progress](https://web.archive.org/web/20040610000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTalisman%5D+%5Bof%5D+%5BProgress%5D) 
-
-60 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Plains)
-
-[Deal Another Hand](https://web.archive.org/web/20040610000000/http://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Coastal+Tower)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Myr+Quadropod)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Coastal+Tower)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Slagwurm+Armor)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Slagwurm+Armor)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Fireshrieker)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Myr+Quadropod)
+<section class="archive-deck" data-deck id="across_the_quad">
+<h2>Across the Quad</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (12)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrafty%5D+%5BPathmage%5D">Crafty Pathmage</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDaru%5D+%5BSpiritualist%5D">Daru Spiritualist</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMyr%5D+%5BQuadropod%5D">Myr Quadropod</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (6)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFabricate%5D">Fabricate</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSteelshaper%5D+%5BGift%5D">Steelshaper's Gift</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (7)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMage%5D+%5BGuile%5D">Mage's Guile</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTrickery%5D+%5BCharm%5D">Trickery Charm</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (11)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFireshrieker%5D">Fireshrieker</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLightning%5D+%5BGreaves%5D">Lightning Greaves</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSlagwurm%5D+%5BArmor%5D">Slagwurm Armor</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTalisman%5D+%5Bof%5D+%5BProgress%5D">Talisman of Progress</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (24)</h4>
+<ul>
+<li data-quantity="9"><span class="archive-deck-quantity">9</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D">Plains</a></li>
+<li data-quantity="9"><span class="archive-deck-quantity">9</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D">Island</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCoastal%5D+%5BTower%5D">Coastal Tower</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStarlit%5D+%5BSanctum%5D">Starlit Sanctum</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
   
 
@@ -195,99 +160,55 @@ This is one of the more unusual combo engines to ever see print. And, like a lot
 
 This gets downright obscene if you start out with all *four* Servitors in play or you have a [Genesis Chamber](https://web.archive.org/web/20040610000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Genesis+Chamber) standing by. Or both. In fact, anything that triggers on artifacts or creatures coming into play or leaving play will go gaga for these tenacious Myr.
 
-#### You Got Servitored!
-
-##### 
-
- ![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (24)
-
-3 [Atog](https://web.archive.org/web/20040610000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAtog%5D) 3 [Carrion Feeder](https://web.archive.org/web/20040610000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCarrion%5D+%5BFeeder%5D) 4 [Disciple of the Vault](https://web.archive.org/web/20040610000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDisciple%5D+%5Bof%5D+%5Bthe%5D+%5BVault%5D) 3 [Goblin Sharpshooter](https://web.archive.org/web/20040610000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BSharpshooter%5D) 3 [Leonin Squire](https://web.archive.org/web/20040610000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLeonin%5D+%5BSquire%5D) 4 [Myr Servitor](https://web.archive.org/web/20040610000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMyr%5D+%5BServitor%5D) 4 [Trinket Mage](https://web.archive.org/web/20040610000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTrinket%5D+%5BMage%5D) 
-
-##### Artifact (22)
-
-2 [Ancient Den](https://web.archive.org/web/20040610000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAncient%5D+%5BDen%5D) 3 [Great Furnace](https://web.archive.org/web/20040610000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGreat%5D+%5BFurnace%5D) 4 [Seat of the Synod](https://web.archive.org/web/20040610000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeat%5D+%5Bof%5D+%5Bthe%5D+%5BSynod%5D) 2 [Tree of Tales](https://web.archive.org/web/20040610000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTree%5D+%5Bof%5D+%5BTales%5D) 3 [Vault of Whispers](https://web.archive.org/web/20040610000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVault%5D+%5Bof%5D+%5BWhispers%5D) 1 [Engineered Explosives](https://web.archive.org/web/20040610000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEngineered%5D+%5BExplosives%5D) 4 [Genesis Chamber](https://web.archive.org/web/20040610000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGenesis%5D+%5BChamber%5D) 3 [Spawning Pit](https://web.archive.org/web/20040610000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpawning%5D+%5BPit%5D) 
-
-##### Enchantment (6)
-
-3 [Artificer's Intuition](https://web.archive.org/web/20040610000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArtificer%5D+%5BIntuition%5D) 3 [Fecundity](https://web.archive.org/web/20040610000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFecundity%5D) 
-
-##### Land (8)
-
-5 [Island](https://web.archive.org/web/20040610000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 3 [Glimmervoid](https://web.archive.org/web/20040610000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGlimmervoid%5D) 
-
-60 Cards 
-
-##### White (3)
-
-3 [Leonin Squire](https://web.archive.org/web/20040610000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLeonin%5D+%5BSquire%5D) 
-
-##### Blue (7)
-
-4 [Trinket Mage](https://web.archive.org/web/20040610000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTrinket%5D+%5BMage%5D) 3 [Artificer's Intuition](https://web.archive.org/web/20040610000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArtificer%5D+%5BIntuition%5D) 
-
-##### Black (7)
-
-3 [Carrion Feeder](https://web.archive.org/web/20040610000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCarrion%5D+%5BFeeder%5D) 4 [Disciple of the Vault](https://web.archive.org/web/20040610000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDisciple%5D+%5Bof%5D+%5Bthe%5D+%5BVault%5D) 
-
-##### Red (6)
-
-3 [Atog](https://web.archive.org/web/20040610000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAtog%5D) 3 [Goblin Sharpshooter](https://web.archive.org/web/20040610000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BSharpshooter%5D) 
-
-##### Green (3)
-
-3 [Fecundity](https://web.archive.org/web/20040610000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFecundity%5D) 
-
-##### Colorless (34)
-
-5 [Island](https://web.archive.org/web/20040610000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 2 [Ancient Den](https://web.archive.org/web/20040610000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAncient%5D+%5BDen%5D) 3 [Glimmervoid](https://web.archive.org/web/20040610000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGlimmervoid%5D) 3 [Great Furnace](https://web.archive.org/web/20040610000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGreat%5D+%5BFurnace%5D) 4 [Seat of the Synod](https://web.archive.org/web/20040610000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeat%5D+%5Bof%5D+%5Bthe%5D+%5BSynod%5D) 2 [Tree of Tales](https://web.archive.org/web/20040610000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTree%5D+%5Bof%5D+%5BTales%5D) 3 [Vault of Whispers](https://web.archive.org/web/20040610000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVault%5D+%5Bof%5D+%5BWhispers%5D) 4 [Myr Servitor](https://web.archive.org/web/20040610000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMyr%5D+%5BServitor%5D) 1 [Engineered Explosives](https://web.archive.org/web/20040610000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEngineered%5D+%5BExplosives%5D) 4 [Genesis Chamber](https://web.archive.org/web/20040610000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGenesis%5D+%5BChamber%5D) 3 [Spawning Pit](https://web.archive.org/web/20040610000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpawning%5D+%5BPit%5D) 
-
-60 Cards 
-
-##### 1 (11)
-
-3 [Carrion Feeder](https://web.archive.org/web/20040610000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCarrion%5D+%5BFeeder%5D) 4 [Disciple of the Vault](https://web.archive.org/web/20040610000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDisciple%5D+%5Bof%5D+%5Bthe%5D+%5BVault%5D) 4 [Myr Servitor](https://web.archive.org/web/20040610000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMyr%5D+%5BServitor%5D) 
-
-##### 2 (16)
-
-3 [Atog](https://web.archive.org/web/20040610000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAtog%5D) 3 [Leonin Squire](https://web.archive.org/web/20040610000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLeonin%5D+%5BSquire%5D) 3 [Artificer's Intuition](https://web.archive.org/web/20040610000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArtificer%5D+%5BIntuition%5D) 4 [Genesis Chamber](https://web.archive.org/web/20040610000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGenesis%5D+%5BChamber%5D) 3 [Spawning Pit](https://web.archive.org/web/20040610000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpawning%5D+%5BPit%5D) 
-
-##### 3 (10)
-
-3 [Goblin Sharpshooter](https://web.archive.org/web/20040610000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BSharpshooter%5D) 4 [Trinket Mage](https://web.archive.org/web/20040610000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTrinket%5D+%5BMage%5D) 3 [Fecundity](https://web.archive.org/web/20040610000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFecundity%5D) 
-
-37 Cards 
-
-##### Common (33)
-
-5 [Island](https://web.archive.org/web/20040610000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 2 [Ancient Den](https://web.archive.org/web/20040610000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAncient%5D+%5BDen%5D) 3 [Great Furnace](https://web.archive.org/web/20040610000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGreat%5D+%5BFurnace%5D) 4 [Seat of the Synod](https://web.archive.org/web/20040610000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeat%5D+%5Bof%5D+%5Bthe%5D+%5BSynod%5D) 2 [Tree of Tales](https://web.archive.org/web/20040610000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTree%5D+%5Bof%5D+%5BTales%5D) 3 [Vault of Whispers](https://web.archive.org/web/20040610000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVault%5D+%5Bof%5D+%5BWhispers%5D) 3 [Carrion Feeder](https://web.archive.org/web/20040610000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCarrion%5D+%5BFeeder%5D) 4 [Disciple of the Vault](https://web.archive.org/web/20040610000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDisciple%5D+%5Bof%5D+%5Bthe%5D+%5BVault%5D) 3 [Leonin Squire](https://web.archive.org/web/20040610000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLeonin%5D+%5BSquire%5D) 4 [Myr Servitor](https://web.archive.org/web/20040610000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMyr%5D+%5BServitor%5D) 
-
-##### Uncommon (17)
-
-3 [Atog](https://web.archive.org/web/20040610000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAtog%5D) 4 [Trinket Mage](https://web.archive.org/web/20040610000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTrinket%5D+%5BMage%5D) 3 [Fecundity](https://web.archive.org/web/20040610000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFecundity%5D) 4 [Genesis Chamber](https://web.archive.org/web/20040610000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGenesis%5D+%5BChamber%5D) 3 [Spawning Pit](https://web.archive.org/web/20040610000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpawning%5D+%5BPit%5D) 
-
-##### Rare (10)
-
-3 [Glimmervoid](https://web.archive.org/web/20040610000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGlimmervoid%5D) 3 [Goblin Sharpshooter](https://web.archive.org/web/20040610000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BSharpshooter%5D) 3 [Artificer's Intuition](https://web.archive.org/web/20040610000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArtificer%5D+%5BIntuition%5D) 1 [Engineered Explosives](https://web.archive.org/web/20040610000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEngineered%5D+%5BExplosives%5D) 
-
-60 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-
-[Deal Another Hand](https://web.archive.org/web/20040610000000/http://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Vault+of+Whispers)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Atog)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Glimmervoid)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Trinket+Mage)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Spawning+Pit)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Goblin+Sharpshooter)
+<section class="archive-deck" data-deck id="you_got_servitored">
+<h2>You Got Servitored!</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (24)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAtog%5D">Atog</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCarrion%5D+%5BFeeder%5D">Carrion Feeder</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDisciple%5D+%5Bof%5D+%5Bthe%5D+%5BVault%5D">Disciple of the Vault</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BSharpshooter%5D">Goblin Sharpshooter</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLeonin%5D+%5BSquire%5D">Leonin Squire</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMyr%5D+%5BServitor%5D">Myr Servitor</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTrinket%5D+%5BMage%5D">Trinket Mage</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (22)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAncient%5D+%5BDen%5D">Ancient Den</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGreat%5D+%5BFurnace%5D">Great Furnace</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeat%5D+%5Bof%5D+%5Bthe%5D+%5BSynod%5D">Seat of the Synod</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTree%5D+%5Bof%5D+%5BTales%5D">Tree of Tales</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVault%5D+%5Bof%5D+%5BWhispers%5D">Vault of Whispers</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEngineered%5D+%5BExplosives%5D">Engineered Explosives</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGenesis%5D+%5BChamber%5D">Genesis Chamber</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpawning%5D+%5BPit%5D">Spawning Pit</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (6)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArtificer%5D+%5BIntuition%5D">Artificer's Intuition</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFecundity%5D">Fecundity</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (8)</h4>
+<ul>
+<li data-quantity="5"><span class="archive-deck-quantity">5</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D">Island</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGlimmervoid%5D">Glimmervoid</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 A couple of interesting things about this deck. Nothing costs more than 3 mana (unless you want to Engineer some big Explosives). For a deck packing [Trinket Mage](https://web.archive.org/web/20040610000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Trinket+Mage), [Leonin Squire](https://web.archive.org/web/20040610000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Leonin+Squire), and [Artificer's Intuition](https://web.archive.org/web/20040610000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Artificer%27s+Intuition), it would seem to be light on cogs—just 4 Servitors and the lone [Engineered Explosives](https://web.archive.org/web/20040610000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Engineered+Explosives)—until you consider that more than half of the lands are cogs too. The cog-finders are your color-fixers as well as your Servitor-diggers. The deck clearly has a lot of leeway in it; this is just an example to show off some ideas and uses for the Servitors. You can personalize it by heading in a number of different directions.
 
@@ -301,103 +222,62 @@ I want to keep the mana costs of my spells low so I can play my entire deck (or 
 
 To keep everything spinning out of control, I could go with something like [Early Harvest](https://web.archive.org/web/20040610000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Early+Harvest) or [Rude Awakening](https://web.archive.org/web/20040610000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rude+Awakening) to untap my lands for more mana. But that doesn't help out my Mindservants or Sages, does it? Instead, I've opted for [Intruder Alarm](https://web.archive.org/web/20040610000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Intruder+Alarm) and plenty of mana-producing critters… like [Silver Myr](https://web.archive.org/web/20040610000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Silver+Myr) and [Copper Myr](https://web.archive.org/web/20040610000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Copper+Myr)! Ah, thematic bliss! Since the deck will keep putting creatures into play, [Genesis Chamber](https://web.archive.org/web/20040610000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Genesis+Chamber) has a home here as well, and all those Myr running around means a [Coat of Arms](https://web.archive.org/web/20040610000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Coat+of+Arms) fits right in. If you can't pull off a giant [Brain Freeze](https://web.archive.org/web/20040610000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Brain+Freeze), beating down with giant Myr is the backup plan. All the shuffling should (hopefully) let you find the [Brain Freeze](https://web.archive.org/web/20040610000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Brain+Freeze)s and [Coat of Arms](https://web.archive.org/web/20040610000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Coat+of+Arms) when you need them.
 
-#### Turbo-Shuffle
-
-##### 
-
- ![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (17)
-
-4 [Birds of Paradise](https://web.archive.org/web/20040610000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBirds%5D+%5Bof%5D+%5BParadise%5D) 3 [Copper Myr](https://web.archive.org/web/20040610000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCopper%5D+%5BMyr%5D) 4 [Myr Mindservant](https://web.archive.org/web/20040610000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMyr%5D+%5BMindservant%5D) 2 [Sage of Lat-Nam](https://web.archive.org/web/20040610000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSage%5D+%5Bof%5D+%5BLat-Nam%5D) 4 [Silver Myr](https://web.archive.org/web/20040610000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSilver%5D+%5BMyr%5D) 
-
-##### Sorcery (4)
-
-4 [Serum Visions](https://web.archive.org/web/20040610000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSerum%5D+%5BVisions%5D) 
-
-##### Instant (2)
-
-2 [Brain Freeze](https://web.archive.org/web/20040610000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrain%5D+%5BFreeze%5D) 
-
-##### Artifact (8)
-
-1 [Coat of Arms](https://web.archive.org/web/20040610000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCoat%5D+%5Bof%5D+%5BArms%5D) 3 [Genesis Chamber](https://web.archive.org/web/20040610000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGenesis%5D+%5BChamber%5D) 4 [Lantern of Insight](https://web.archive.org/web/20040610000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLantern%5D+%5Bof%5D+%5BInsight%5D) 
-
-##### Enchantment (7)
-
-4 [Future Sight](https://web.archive.org/web/20040610000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFuture%5D+%5BSight%5D) 3 [Intruder Alarm](https://web.archive.org/web/20040610000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIntruder%5D+%5BAlarm%5D) 
-
-##### Land (22)
-
-12 [Island](https://web.archive.org/web/20040610000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 4 [City of Brass](https://web.archive.org/web/20040610000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCity%5D+%5Bof%5D+%5BBrass%5D) 3 [Flooded Strand](https://web.archive.org/web/20040610000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlooded%5D+%5BStrand%5D) 3 [Polluted Delta](https://web.archive.org/web/20040610000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPolluted%5D+%5BDelta%5D) 
-
-60 Cards 
-
-##### Blue (15)
-
-2 [Sage of Lat-Nam](https://web.archive.org/web/20040610000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSage%5D+%5Bof%5D+%5BLat-Nam%5D) 2 [Brain Freeze](https://web.archive.org/web/20040610000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrain%5D+%5BFreeze%5D) 4 [Future Sight](https://web.archive.org/web/20040610000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFuture%5D+%5BSight%5D) 3 [Intruder Alarm](https://web.archive.org/web/20040610000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIntruder%5D+%5BAlarm%5D) 4 [Serum Visions](https://web.archive.org/web/20040610000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSerum%5D+%5BVisions%5D) 
-
-##### Green (4)
-
-4 [Birds of Paradise](https://web.archive.org/web/20040610000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBirds%5D+%5Bof%5D+%5BParadise%5D) 
-
-##### Colorless (41)
-
-12 [Island](https://web.archive.org/web/20040610000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 4 [City of Brass](https://web.archive.org/web/20040610000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCity%5D+%5Bof%5D+%5BBrass%5D) 3 [Flooded Strand](https://web.archive.org/web/20040610000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlooded%5D+%5BStrand%5D) 3 [Polluted Delta](https://web.archive.org/web/20040610000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPolluted%5D+%5BDelta%5D) 3 [Copper Myr](https://web.archive.org/web/20040610000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCopper%5D+%5BMyr%5D) 4 [Myr Mindservant](https://web.archive.org/web/20040610000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMyr%5D+%5BMindservant%5D) 4 [Silver Myr](https://web.archive.org/web/20040610000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSilver%5D+%5BMyr%5D) 1 [Coat of Arms](https://web.archive.org/web/20040610000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCoat%5D+%5Bof%5D+%5BArms%5D) 3 [Genesis Chamber](https://web.archive.org/web/20040610000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGenesis%5D+%5BChamber%5D) 4 [Lantern of Insight](https://web.archive.org/web/20040610000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLantern%5D+%5Bof%5D+%5BInsight%5D) 
-
-60 Cards 
-
-##### 1 (16)
-
-4 [Birds of Paradise](https://web.archive.org/web/20040610000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBirds%5D+%5Bof%5D+%5BParadise%5D) 4 [Myr Mindservant](https://web.archive.org/web/20040610000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMyr%5D+%5BMindservant%5D) 4 [Lantern of Insight](https://web.archive.org/web/20040610000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLantern%5D+%5Bof%5D+%5BInsight%5D) 4 [Serum Visions](https://web.archive.org/web/20040610000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSerum%5D+%5BVisions%5D) 
-
-##### 2 (14)
-
-3 [Copper Myr](https://web.archive.org/web/20040610000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCopper%5D+%5BMyr%5D) 2 [Sage of Lat-Nam](https://web.archive.org/web/20040610000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSage%5D+%5Bof%5D+%5BLat-Nam%5D) 4 [Silver Myr](https://web.archive.org/web/20040610000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSilver%5D+%5BMyr%5D) 2 [Brain Freeze](https://web.archive.org/web/20040610000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrain%5D+%5BFreeze%5D) 3 [Genesis Chamber](https://web.archive.org/web/20040610000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGenesis%5D+%5BChamber%5D) 
-
-##### 3 (3)
-
-3 [Intruder Alarm](https://web.archive.org/web/20040610000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIntruder%5D+%5BAlarm%5D) 
-
-##### 5 (5)
-
-1 [Coat of Arms](https://web.archive.org/web/20040610000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCoat%5D+%5Bof%5D+%5BArms%5D) 4 [Future Sight](https://web.archive.org/web/20040610000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFuture%5D+%5BSight%5D) 
-
-38 Cards 
-
-##### Common (25)
-
-12 [Island](https://web.archive.org/web/20040610000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 3 [Copper Myr](https://web.archive.org/web/20040610000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCopper%5D+%5BMyr%5D) 2 [Sage of Lat-Nam](https://web.archive.org/web/20040610000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSage%5D+%5Bof%5D+%5BLat-Nam%5D) 4 [Silver Myr](https://web.archive.org/web/20040610000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSilver%5D+%5BMyr%5D) 4 [Serum Visions](https://web.archive.org/web/20040610000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSerum%5D+%5BVisions%5D) 
-
-##### Uncommon (13)
-
-4 [Myr Mindservant](https://web.archive.org/web/20040610000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMyr%5D+%5BMindservant%5D) 2 [Brain Freeze](https://web.archive.org/web/20040610000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrain%5D+%5BFreeze%5D) 3 [Genesis Chamber](https://web.archive.org/web/20040610000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGenesis%5D+%5BChamber%5D) 4 [Lantern of Insight](https://web.archive.org/web/20040610000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLantern%5D+%5Bof%5D+%5BInsight%5D) 
-
-##### Rare (16)
-
-4 [City of Brass](https://web.archive.org/web/20040610000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCity%5D+%5Bof%5D+%5BBrass%5D) 4 [Birds of Paradise](https://web.archive.org/web/20040610000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBirds%5D+%5Bof%5D+%5BParadise%5D) 1 [Coat of Arms](https://web.archive.org/web/20040610000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCoat%5D+%5Bof%5D+%5BArms%5D) 4 [Future Sight](https://web.archive.org/web/20040610000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFuture%5D+%5BSight%5D) 3 [Intruder Alarm](https://web.archive.org/web/20040610000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIntruder%5D+%5BAlarm%5D) 
-
-##### Mythic (6)
-
-3 [Flooded Strand](https://web.archive.org/web/20040610000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlooded%5D+%5BStrand%5D) 3 [Polluted Delta](https://web.archive.org/web/20040610000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPolluted%5D+%5BDelta%5D) 
-
-60 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-
-[Deal Another Hand](https://web.archive.org/web/20040610000000/http://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Flooded+Strand)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Silver+Myr)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Brain+Freeze)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Future+Sight)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Lantern+of+Insight)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
+<section class="archive-deck" data-deck id="turbo-shuffle">
+<h2>Turbo-Shuffle</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (17)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBirds%5D+%5Bof%5D+%5BParadise%5D">Birds of Paradise</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCopper%5D+%5BMyr%5D">Copper Myr</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMyr%5D+%5BMindservant%5D">Myr Mindservant</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSage%5D+%5Bof%5D+%5BLat-Nam%5D">Sage of Lat-Nam</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSilver%5D+%5BMyr%5D">Silver Myr</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSerum%5D+%5BVisions%5D">Serum Visions</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (2)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrain%5D+%5BFreeze%5D">Brain Freeze</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (8)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCoat%5D+%5Bof%5D+%5BArms%5D">Coat of Arms</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGenesis%5D+%5BChamber%5D">Genesis Chamber</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLantern%5D+%5Bof%5D+%5BInsight%5D">Lantern of Insight</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (7)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFuture%5D+%5BSight%5D">Future Sight</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIntruder%5D+%5BAlarm%5D">Intruder Alarm</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (22)</h4>
+<ul>
+<li data-quantity="12"><span class="archive-deck-quantity">12</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D">Island</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCity%5D+%5Bof%5D+%5BBrass%5D">City of Brass</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlooded%5D+%5BStrand%5D">Flooded Strand</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPolluted%5D+%5BDelta%5D">Polluted Delta</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 Some of you may feel the urge to point out that this is an inferior version of the tournament-caliber deck Tight Sight. Yup. I know. The point of this deck is not to win tournaments. The point of this deck is to do something fun with [Myr Mindservant](https://web.archive.org/web/20040610000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Myr+Mindservant). Hmm… [Myr Mindservant](https://web.archive.org/web/20040610000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Myr+Mindservant)… Myr Minderv*ANT*!!!
 

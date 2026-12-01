@@ -108,97 +108,53 @@ In this deck, however, its ability to tap creatures doesn't really matter. Neith
 
 [Swords to Plowshares](https://web.archive.org/web/20140716000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Swords+to+Plowshares) is a more traditional removal spell that often has no drawback for this deck due to its propensity for going infinite. I've also included [Silence](https://web.archive.org/web/20140716000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Silence) and [Rebuff the Wicked](https://web.archive.org/web/20140716000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rebuff+the+Wicked) to stop your opponent from killing your creature with removal when you try to enchant it.
 
-#### Midnight Mastery
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (14)
-
-4 [Midnight Guard](https://web.archive.org/web/20140716000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMidnight%5D+%5BGuard%5D) 4 [Sunstrike Legionnaire](https://web.archive.org/web/20140716000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSunstrike%5D+%5BLegionnaire%5D) 2 [Torchling](https://web.archive.org/web/20140716000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTorchling%5D) 4 [Heliod's Pilgrim](https://web.archive.org/web/20140716000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHeliod%5D+%5BPilgrim%5D) 
-
-##### Instant (12)
-
-4 [Rebuff the Wicked](https://web.archive.org/web/20140716000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRebuff%5D+%5Bthe%5D+%5BWicked%5D) 4 [Swords to Plowshares](https://web.archive.org/web/20140716000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwords%5D+%5Bto%5D+%5BPlowshares%5D) 4 [Silence](https://web.archive.org/web/20140716000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSilence%5D) 
-
-##### Enchantment (10)
-
-4 [Elemental Mastery](https://web.archive.org/web/20140716000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElemental%5D+%5BMastery%5D) 4 [Splinter Twin](https://web.archive.org/web/20140716000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSplinter%5D+%5BTwin%5D) 1 [Faith's Fetters](https://web.archive.org/web/20140716000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFaith%5D+%5BFetters%5D) 1 [Chained to the Rocks](https://web.archive.org/web/20140716000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChained%5D+%5Bto%5D+%5Bthe%5D+%5BRocks%5D) 
-
-##### Land (24)
-
-4 [Battlefield Forge](https://web.archive.org/web/20140716000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBattlefield%5D+%5BForge%5D) 4 [Sacred Foundry](https://web.archive.org/web/20140716000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSacred%5D+%5BFoundry%5D) 4 [Arid Mesa](https://web.archive.org/web/20140716000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArid%5D+%5BMesa%5D) 5 [Mountain](https://web.archive.org/web/20140716000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 3 [Plains](https://web.archive.org/web/20140716000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 4 [Rugged Prairie](https://web.archive.org/web/20140716000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRugged%5D+%5BPrairie%5D) 
-
-60 Cards 
-
-##### White (26)
-
-4 [Midnight Guard](https://web.archive.org/web/20140716000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMidnight%5D+%5BGuard%5D) 4 [Sunstrike Legionnaire](https://web.archive.org/web/20140716000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSunstrike%5D+%5BLegionnaire%5D) 4 [Heliod's Pilgrim](https://web.archive.org/web/20140716000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHeliod%5D+%5BPilgrim%5D) 1 [Faith's Fetters](https://web.archive.org/web/20140716000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFaith%5D+%5BFetters%5D) 1 [Chained to the Rocks](https://web.archive.org/web/20140716000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChained%5D+%5Bto%5D+%5Bthe%5D+%5BRocks%5D) 4 [Rebuff the Wicked](https://web.archive.org/web/20140716000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRebuff%5D+%5Bthe%5D+%5BWicked%5D) 4 [Swords to Plowshares](https://web.archive.org/web/20140716000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwords%5D+%5Bto%5D+%5BPlowshares%5D) 4 [Silence](https://web.archive.org/web/20140716000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSilence%5D) 
-
-##### Red (10)
-
-2 [Torchling](https://web.archive.org/web/20140716000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTorchling%5D) 4 [Elemental Mastery](https://web.archive.org/web/20140716000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElemental%5D+%5BMastery%5D) 4 [Splinter Twin](https://web.archive.org/web/20140716000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSplinter%5D+%5BTwin%5D) 
-
-##### Colorless (24)
-
-4 [Battlefield Forge](https://web.archive.org/web/20140716000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBattlefield%5D+%5BForge%5D) 4 [Sacred Foundry](https://web.archive.org/web/20140716000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSacred%5D+%5BFoundry%5D) 4 [Arid Mesa](https://web.archive.org/web/20140716000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArid%5D+%5BMesa%5D) 5 [Mountain](https://web.archive.org/web/20140716000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 3 [Plains](https://web.archive.org/web/20140716000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 4 [Rugged Prairie](https://web.archive.org/web/20140716000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRugged%5D+%5BPrairie%5D) 
-
-60 Cards 
-
-##### 1 (13)
-
-1 [Chained to the Rocks](https://web.archive.org/web/20140716000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChained%5D+%5Bto%5D+%5Bthe%5D+%5BRocks%5D) 4 [Rebuff the Wicked](https://web.archive.org/web/20140716000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRebuff%5D+%5Bthe%5D+%5BWicked%5D) 4 [Swords to Plowshares](https://web.archive.org/web/20140716000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwords%5D+%5Bto%5D+%5BPlowshares%5D) 4 [Silence](https://web.archive.org/web/20140716000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSilence%5D) 
-
-##### 2 (4)
-
-4 [Sunstrike Legionnaire](https://web.archive.org/web/20140716000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSunstrike%5D+%5BLegionnaire%5D) 
-
-##### 3 (8)
-
-4 [Midnight Guard](https://web.archive.org/web/20140716000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMidnight%5D+%5BGuard%5D) 4 [Heliod's Pilgrim](https://web.archive.org/web/20140716000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHeliod%5D+%5BPilgrim%5D) 
-
-##### 4 (9)
-
-4 [Elemental Mastery](https://web.archive.org/web/20140716000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElemental%5D+%5BMastery%5D) 4 [Splinter Twin](https://web.archive.org/web/20140716000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSplinter%5D+%5BTwin%5D) 1 [Faith's Fetters](https://web.archive.org/web/20140716000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFaith%5D+%5BFetters%5D) 
-
-##### 5 (2)
-
-2 [Torchling](https://web.archive.org/web/20140716000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTorchling%5D) 
-
-36 Cards 
-
-##### Common (20)
-
-5 [Mountain](https://web.archive.org/web/20140716000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 3 [Plains](https://web.archive.org/web/20140716000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 4 [Midnight Guard](https://web.archive.org/web/20140716000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMidnight%5D+%5BGuard%5D) 4 [Heliod's Pilgrim](https://web.archive.org/web/20140716000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHeliod%5D+%5BPilgrim%5D) 4 [Silence](https://web.archive.org/web/20140716000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSilence%5D) 
-
-##### Uncommon (9)
-
-1 [Faith's Fetters](https://web.archive.org/web/20140716000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFaith%5D+%5BFetters%5D) 4 [Rebuff the Wicked](https://web.archive.org/web/20140716000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRebuff%5D+%5Bthe%5D+%5BWicked%5D) 4 [Swords to Plowshares](https://web.archive.org/web/20140716000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwords%5D+%5Bto%5D+%5BPlowshares%5D) 
-
-##### Rare (31)
-
-4 [Battlefield Forge](https://web.archive.org/web/20140716000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBattlefield%5D+%5BForge%5D) 4 [Sacred Foundry](https://web.archive.org/web/20140716000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSacred%5D+%5BFoundry%5D) 4 [Arid Mesa](https://web.archive.org/web/20140716000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArid%5D+%5BMesa%5D) 4 [Rugged Prairie](https://web.archive.org/web/20140716000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRugged%5D+%5BPrairie%5D) 4 [Sunstrike Legionnaire](https://web.archive.org/web/20140716000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSunstrike%5D+%5BLegionnaire%5D) 2 [Torchling](https://web.archive.org/web/20140716000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTorchling%5D) 4 [Elemental Mastery](https://web.archive.org/web/20140716000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElemental%5D+%5BMastery%5D) 4 [Splinter Twin](https://web.archive.org/web/20140716000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSplinter%5D+%5BTwin%5D) 1 [Chained to the Rocks](https://web.archive.org/web/20140716000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChained%5D+%5Bto%5D+%5Bthe%5D+%5BRocks%5D) 
-
-60 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Battlefield+Forge)
-
-[Deal Another Hand](https://web.archive.org/web/20140716000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Rebuff+the+Wicked)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Midnight+Guard)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Elemental+Mastery)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Silence)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Splinter+Twin)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Rugged+Prairie)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Midnight+Guard)
-
-a:17:{i:0;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Battlefield Forge";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Sacred Foundry";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Arid Mesa";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"5";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Mountain";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Plains";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Rugged Prairie";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Midnight Guard";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:21:"Sunstrike Legionnaire";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Torchling";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Heliod's Pilgrim";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Elemental Mastery";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Splinter Twin";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Faith's Fetters";s:22:"field\_card\_image\_front";a:0:{}}}i:13;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Chained to the Rocks";s:22:"field\_card\_image\_front";a:0:{}}}i:14;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Rebuff the Wicked";s:22:"field\_card\_image\_front";a:0:{}}}i:15;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Swords to Plowshares";s:22:"field\_card\_image\_front";a:0:{}}}i:16;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:7:"Silence";s:22:"field\_card\_image\_front";a:0:{}}}} 
+<section class="archive-deck" data-deck id="midnight_mastery">
+<h2>Midnight Mastery</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (14)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMidnight%5D+%5BGuard%5D">Midnight Guard</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSunstrike%5D+%5BLegionnaire%5D">Sunstrike Legionnaire</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTorchling%5D">Torchling</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHeliod%5D+%5BPilgrim%5D">Heliod's Pilgrim</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (12)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRebuff%5D+%5Bthe%5D+%5BWicked%5D">Rebuff the Wicked</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwords%5D+%5Bto%5D+%5BPlowshares%5D">Swords to Plowshares</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSilence%5D">Silence</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (10)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElemental%5D+%5BMastery%5D">Elemental Mastery</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSplinter%5D+%5BTwin%5D">Splinter Twin</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFaith%5D+%5BFetters%5D">Faith's Fetters</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChained%5D+%5Bto%5D+%5Bthe%5D+%5BRocks%5D">Chained to the Rocks</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (24)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBattlefield%5D+%5BForge%5D">Battlefield Forge</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSacred%5D+%5BFoundry%5D">Sacred Foundry</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArid%5D+%5BMesa%5D">Arid Mesa</a></li>
+<li data-quantity="5"><span class="archive-deck-quantity">5</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D">Mountain</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D">Plains</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRugged%5D+%5BPrairie%5D">Rugged Prairie</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 Haunted Altar
 
@@ -222,101 +178,63 @@ Since this combo requires four pieces to work, I'll include a number of ways to 
 
 [Hero's Downfall](https://web.archive.org/web/20140716000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hero%27s+Downfall) and [Ulcerate](https://web.archive.org/web/20140716000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ulcerate) give the deck some removal to stay alive until the pieces can be put together, killing off most creatures for very little mana.
 
-#### Nether Bonds
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (9)
-
-4 [Nether Traitor](https://web.archive.org/web/20140716000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNether%5D+%5BTraitor%5D) 4 [Blood Artist](https://web.archive.org/web/20140716000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlood%5D+%5BArtist%5D) 1 [Falkenrath Noble](https://web.archive.org/web/20140716000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFalkenrath%5D+%5BNoble%5D) 
-
-##### Sorcery (6)
-
-2 [Rhystic Tutor](https://web.archive.org/web/20140716000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRhystic%5D+%5BTutor%5D) 4 [Diabolic Tutor](https://web.archive.org/web/20140716000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDiabolic%5D+%5BTutor%5D) 
-
-##### Instant (9)
-
-4 [Enlightened Tutor](https://web.archive.org/web/20140716000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEnlightened%5D+%5BTutor%5D) 2 [Hero's Downfall](https://web.archive.org/web/20140716000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHero%5D+%5BDownfall%5D) 3 [Ulcerate](https://web.archive.org/web/20140716000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUlcerate%5D) 
-
-##### Artifact (8)
-
-4 [Genesis Chamber](https://web.archive.org/web/20140716000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGenesis%5D+%5BChamber%5D) 4 [Phyrexian Altar](https://web.archive.org/web/20140716000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPhyrexian%5D+%5BAltar%5D) 
-
-##### Enchantment (4)
-
-4 [Spirit Bonds](https://web.archive.org/web/20140716000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpirit%5D+%5BBonds%5D) 
-
-##### Land (24)
-
-4 [Caves of Koilos](https://web.archive.org/web/20140716000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCaves%5D+%5Bof%5D+%5BKoilos%5D) 4 [Godless Shrine](https://web.archive.org/web/20140716000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGodless%5D+%5BShrine%5D) 4 [Temple of Silence](https://web.archive.org/web/20140716000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTemple%5D+%5Bof%5D+%5BSilence%5D) 6 [Swamp](https://web.archive.org/web/20140716000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 4 [Plains](https://web.archive.org/web/20140716000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 2 [Fetid Heath](https://web.archive.org/web/20140716000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFetid%5D+%5BHeath%5D) 
-
-60 Cards 
-
-##### White (8)
-
-4 [Spirit Bonds](https://web.archive.org/web/20140716000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpirit%5D+%5BBonds%5D) 4 [Enlightened Tutor](https://web.archive.org/web/20140716000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEnlightened%5D+%5BTutor%5D) 
-
-##### Black (20)
-
-4 [Nether Traitor](https://web.archive.org/web/20140716000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNether%5D+%5BTraitor%5D) 4 [Blood Artist](https://web.archive.org/web/20140716000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlood%5D+%5BArtist%5D) 1 [Falkenrath Noble](https://web.archive.org/web/20140716000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFalkenrath%5D+%5BNoble%5D) 2 [Rhystic Tutor](https://web.archive.org/web/20140716000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRhystic%5D+%5BTutor%5D) 4 [Diabolic Tutor](https://web.archive.org/web/20140716000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDiabolic%5D+%5BTutor%5D) 2 [Hero's Downfall](https://web.archive.org/web/20140716000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHero%5D+%5BDownfall%5D) 3 [Ulcerate](https://web.archive.org/web/20140716000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUlcerate%5D) 
-
-##### Colorless (32)
-
-4 [Caves of Koilos](https://web.archive.org/web/20140716000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCaves%5D+%5Bof%5D+%5BKoilos%5D) 4 [Godless Shrine](https://web.archive.org/web/20140716000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGodless%5D+%5BShrine%5D) 4 [Temple of Silence](https://web.archive.org/web/20140716000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTemple%5D+%5Bof%5D+%5BSilence%5D) 6 [Swamp](https://web.archive.org/web/20140716000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 4 [Plains](https://web.archive.org/web/20140716000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 2 [Fetid Heath](https://web.archive.org/web/20140716000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFetid%5D+%5BHeath%5D) 4 [Genesis Chamber](https://web.archive.org/web/20140716000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGenesis%5D+%5BChamber%5D) 4 [Phyrexian Altar](https://web.archive.org/web/20140716000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPhyrexian%5D+%5BAltar%5D) 
-
-60 Cards 
-
-##### 1 (7)
-
-4 [Enlightened Tutor](https://web.archive.org/web/20140716000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEnlightened%5D+%5BTutor%5D) 3 [Ulcerate](https://web.archive.org/web/20140716000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUlcerate%5D) 
-
-##### 2 (16)
-
-4 [Nether Traitor](https://web.archive.org/web/20140716000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNether%5D+%5BTraitor%5D) 4 [Blood Artist](https://web.archive.org/web/20140716000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlood%5D+%5BArtist%5D) 4 [Spirit Bonds](https://web.archive.org/web/20140716000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpirit%5D+%5BBonds%5D) 4 [Genesis Chamber](https://web.archive.org/web/20140716000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGenesis%5D+%5BChamber%5D) 
-
-##### 3 (8)
-
-4 [Phyrexian Altar](https://web.archive.org/web/20140716000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPhyrexian%5D+%5BAltar%5D) 2 [Rhystic Tutor](https://web.archive.org/web/20140716000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRhystic%5D+%5BTutor%5D) 2 [Hero's Downfall](https://web.archive.org/web/20140716000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHero%5D+%5BDownfall%5D) 
-
-##### 4 (5)
-
-1 [Falkenrath Noble](https://web.archive.org/web/20140716000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFalkenrath%5D+%5BNoble%5D) 4 [Diabolic Tutor](https://web.archive.org/web/20140716000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDiabolic%5D+%5BTutor%5D) 
-
-36 Cards 
-
-##### Common (10)
-
-6 [Swamp](https://web.archive.org/web/20140716000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 4 [Plains](https://web.archive.org/web/20140716000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 
-
-##### Uncommon (22)
-
-4 [Blood Artist](https://web.archive.org/web/20140716000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlood%5D+%5BArtist%5D) 1 [Falkenrath Noble](https://web.archive.org/web/20140716000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFalkenrath%5D+%5BNoble%5D) 4 [Genesis Chamber](https://web.archive.org/web/20140716000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGenesis%5D+%5BChamber%5D) 4 [Enlightened Tutor](https://web.archive.org/web/20140716000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEnlightened%5D+%5BTutor%5D) 4 [Diabolic Tutor](https://web.archive.org/web/20140716000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDiabolic%5D+%5BTutor%5D) 2 [Hero's Downfall](https://web.archive.org/web/20140716000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHero%5D+%5BDownfall%5D) 3 [Ulcerate](https://web.archive.org/web/20140716000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUlcerate%5D) 
-
-##### Rare (28)
-
-4 [Caves of Koilos](https://web.archive.org/web/20140716000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCaves%5D+%5Bof%5D+%5BKoilos%5D) 4 [Godless Shrine](https://web.archive.org/web/20140716000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGodless%5D+%5BShrine%5D) 4 [Temple of Silence](https://web.archive.org/web/20140716000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTemple%5D+%5Bof%5D+%5BSilence%5D) 2 [Fetid Heath](https://web.archive.org/web/20140716000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFetid%5D+%5BHeath%5D) 4 [Nether Traitor](https://web.archive.org/web/20140716000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNether%5D+%5BTraitor%5D) 4 [Spirit Bonds](https://web.archive.org/web/20140716000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpirit%5D+%5BBonds%5D) 4 [Phyrexian Altar](https://web.archive.org/web/20140716000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPhyrexian%5D+%5BAltar%5D) 2 [Rhystic Tutor](https://web.archive.org/web/20140716000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRhystic%5D+%5BTutor%5D) 
-
-60 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Caves+of+Koilos)
-
-[Deal Another Hand](https://web.archive.org/web/20140716000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Diabolic+Tutor)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Blood+Artist)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Godless+Shrine)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Enlightened+Tutor)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Blood+Artist)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Caves+of+Koilos)
-
-a:17:{i:0;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Caves of Koilos";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Godless Shrine";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Temple of Silence";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"6";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:5:"Swamp";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Plains";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Fetid Heath";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Nether Traitor";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Blood Artist";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Falkenrath Noble";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Spirit Bonds";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Genesis Chamber";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Phyrexian Altar";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Enlightened Tutor";s:22:"field\_card\_image\_front";a:0:{}}}i:13;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Rhystic Tutor";s:22:"field\_card\_image\_front";a:0:{}}}i:14;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Diabolic Tutor";s:22:"field\_card\_image\_front";a:0:{}}}i:15;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Hero's Downfall";s:22:"field\_card\_image\_front";a:0:{}}}i:16;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Ulcerate";s:22:"field\_card\_image\_front";a:0:{}}}} 
+<section class="archive-deck" data-deck id="nether_bonds">
+<h2>Nether Bonds</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (9)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNether%5D+%5BTraitor%5D">Nether Traitor</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlood%5D+%5BArtist%5D">Blood Artist</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFalkenrath%5D+%5BNoble%5D">Falkenrath Noble</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (6)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRhystic%5D+%5BTutor%5D">Rhystic Tutor</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDiabolic%5D+%5BTutor%5D">Diabolic Tutor</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (9)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEnlightened%5D+%5BTutor%5D">Enlightened Tutor</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHero%5D+%5BDownfall%5D">Hero's Downfall</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUlcerate%5D">Ulcerate</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (8)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGenesis%5D+%5BChamber%5D">Genesis Chamber</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPhyrexian%5D+%5BAltar%5D">Phyrexian Altar</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpirit%5D+%5BBonds%5D">Spirit Bonds</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (24)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCaves%5D+%5Bof%5D+%5BKoilos%5D">Caves of Koilos</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGodless%5D+%5BShrine%5D">Godless Shrine</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTemple%5D+%5Bof%5D+%5BSilence%5D">Temple of Silence</a></li>
+<li data-quantity="6"><span class="archive-deck-quantity">6</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D">Swamp</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D">Plains</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFetid%5D+%5BHeath%5D">Fetid Heath</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 Gotta Love the Hate
 
@@ -338,89 +256,52 @@ Now comes the choice of what creatures to abuse, now that their detrimental ente
 
 [Dust Elemental](https://web.archive.org/web/20140716000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dust+Elemental) isn't as big, but flash can help you play around counterspells and catch your opponent off guard. Finally, [Demonlord of Ashmouth](https://web.archive.org/web/20140716000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Demonlord+of+Ashmouth) is the weakest of the bunch as far as power for cost goes, but it does have undying to allow it to dodge removal spells. Unlike most of the other creatures, it can also be cast normally in a pinch if you don't have a way to get rid of its drawback. I've also added [Path to Exile](https://web.archive.org/web/20140716000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Path+to+Exile) to defend you from any particularly problematic creatures.
 
-#### Hushwing Grift
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (25)
-
-4 [Hushwing Gryff](https://web.archive.org/web/20140716000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHushwing%5D+%5BGryff%5D) 4 [Phyrexian Dreadnought](https://web.archive.org/web/20140716000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPhyrexian%5D+%5BDreadnought%5D) 4 [Eater of Days](https://web.archive.org/web/20140716000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEater%5D+%5Bof%5D+%5BDays%5D) 4 [Hunted Horror](https://web.archive.org/web/20140716000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHunted%5D+%5BHorror%5D) 3 [Demonlord of Ashmouth](https://web.archive.org/web/20140716000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDemonlord%5D+%5Bof%5D+%5BAshmouth%5D) 2 [Treacherous Pit-Dweller](https://web.archive.org/web/20140716000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTreacherous%5D+%5BPit-Dweller%5D) 4 [Dust Elemental](https://web.archive.org/web/20140716000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDust%5D+%5BElemental%5D) 
-
-##### Instant (3)
-
-3 [Path to Exile](https://web.archive.org/web/20140716000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPath%5D+%5Bto%5D+%5BExile%5D) 
-
-##### Artifact (8)
-
-4 [Torpor Orb](https://web.archive.org/web/20140716000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTorpor%5D+%5BOrb%5D) 4 [Sundial of the Infinite](https://web.archive.org/web/20140716000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSundial%5D+%5Bof%5D+%5Bthe%5D+%5BInfinite%5D) 
-
-##### Land (24)
-
-4 [Godless Shrine](https://web.archive.org/web/20140716000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGodless%5D+%5BShrine%5D) 4 [Fetid Heath](https://web.archive.org/web/20140716000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFetid%5D+%5BHeath%5D) 4 [Marsh Flats](https://web.archive.org/web/20140716000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMarsh%5D+%5BFlats%5D) 2 [Isolated Chapel](https://web.archive.org/web/20140716000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsolated%5D+%5BChapel%5D) 3 [Plains](https://web.archive.org/web/20140716000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 7 [Swamp](https://web.archive.org/web/20140716000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 
-
-60 Cards 
-
-##### White (11)
-
-4 [Hushwing Gryff](https://web.archive.org/web/20140716000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHushwing%5D+%5BGryff%5D) 4 [Dust Elemental](https://web.archive.org/web/20140716000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDust%5D+%5BElemental%5D) 3 [Path to Exile](https://web.archive.org/web/20140716000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPath%5D+%5Bto%5D+%5BExile%5D) 
-
-##### Black (9)
-
-4 [Hunted Horror](https://web.archive.org/web/20140716000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHunted%5D+%5BHorror%5D) 3 [Demonlord of Ashmouth](https://web.archive.org/web/20140716000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDemonlord%5D+%5Bof%5D+%5BAshmouth%5D) 2 [Treacherous Pit-Dweller](https://web.archive.org/web/20140716000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTreacherous%5D+%5BPit-Dweller%5D) 
-
-##### Colorless (40)
-
-4 [Godless Shrine](https://web.archive.org/web/20140716000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGodless%5D+%5BShrine%5D) 4 [Fetid Heath](https://web.archive.org/web/20140716000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFetid%5D+%5BHeath%5D) 4 [Marsh Flats](https://web.archive.org/web/20140716000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMarsh%5D+%5BFlats%5D) 2 [Isolated Chapel](https://web.archive.org/web/20140716000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsolated%5D+%5BChapel%5D) 3 [Plains](https://web.archive.org/web/20140716000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 7 [Swamp](https://web.archive.org/web/20140716000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 4 [Phyrexian Dreadnought](https://web.archive.org/web/20140716000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPhyrexian%5D+%5BDreadnought%5D) 4 [Eater of Days](https://web.archive.org/web/20140716000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEater%5D+%5Bof%5D+%5BDays%5D) 4 [Torpor Orb](https://web.archive.org/web/20140716000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTorpor%5D+%5BOrb%5D) 4 [Sundial of the Infinite](https://web.archive.org/web/20140716000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSundial%5D+%5Bof%5D+%5Bthe%5D+%5BInfinite%5D) 
-
-60 Cards 
-
-##### 1 (7)
-
-4 [Phyrexian Dreadnought](https://web.archive.org/web/20140716000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPhyrexian%5D+%5BDreadnought%5D) 3 [Path to Exile](https://web.archive.org/web/20140716000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPath%5D+%5Bto%5D+%5BExile%5D) 
-
-##### 2 (14)
-
-4 [Hunted Horror](https://web.archive.org/web/20140716000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHunted%5D+%5BHorror%5D) 2 [Treacherous Pit-Dweller](https://web.archive.org/web/20140716000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTreacherous%5D+%5BPit-Dweller%5D) 4 [Torpor Orb](https://web.archive.org/web/20140716000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTorpor%5D+%5BOrb%5D) 4 [Sundial of the Infinite](https://web.archive.org/web/20140716000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSundial%5D+%5Bof%5D+%5Bthe%5D+%5BInfinite%5D) 
-
-##### 3 (4)
-
-4 [Hushwing Gryff](https://web.archive.org/web/20140716000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHushwing%5D+%5BGryff%5D) 
-
-##### 4 (11)
-
-4 [Eater of Days](https://web.archive.org/web/20140716000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEater%5D+%5Bof%5D+%5BDays%5D) 3 [Demonlord of Ashmouth](https://web.archive.org/web/20140716000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDemonlord%5D+%5Bof%5D+%5BAshmouth%5D) 4 [Dust Elemental](https://web.archive.org/web/20140716000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDust%5D+%5BElemental%5D) 
-
-36 Cards 
-
-##### Common (13)
-
-3 [Plains](https://web.archive.org/web/20140716000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 7 [Swamp](https://web.archive.org/web/20140716000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 3 [Path to Exile](https://web.archive.org/web/20140716000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPath%5D+%5Bto%5D+%5BExile%5D) 
-
-##### Rare (47)
-
-4 [Godless Shrine](https://web.archive.org/web/20140716000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGodless%5D+%5BShrine%5D) 4 [Fetid Heath](https://web.archive.org/web/20140716000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFetid%5D+%5BHeath%5D) 4 [Marsh Flats](https://web.archive.org/web/20140716000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMarsh%5D+%5BFlats%5D) 2 [Isolated Chapel](https://web.archive.org/web/20140716000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsolated%5D+%5BChapel%5D) 4 [Hushwing Gryff](https://web.archive.org/web/20140716000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHushwing%5D+%5BGryff%5D) 4 [Phyrexian Dreadnought](https://web.archive.org/web/20140716000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPhyrexian%5D+%5BDreadnought%5D) 4 [Eater of Days](https://web.archive.org/web/20140716000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEater%5D+%5Bof%5D+%5BDays%5D) 4 [Hunted Horror](https://web.archive.org/web/20140716000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHunted%5D+%5BHorror%5D) 3 [Demonlord of Ashmouth](https://web.archive.org/web/20140716000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDemonlord%5D+%5Bof%5D+%5BAshmouth%5D) 2 [Treacherous Pit-Dweller](https://web.archive.org/web/20140716000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTreacherous%5D+%5BPit-Dweller%5D) 4 [Dust Elemental](https://web.archive.org/web/20140716000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDust%5D+%5BElemental%5D) 4 [Torpor Orb](https://web.archive.org/web/20140716000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTorpor%5D+%5BOrb%5D) 4 [Sundial of the Infinite](https://web.archive.org/web/20140716000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSundial%5D+%5Bof%5D+%5Bthe%5D+%5BInfinite%5D) 
-
-60 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Godless+Shrine)
-
-[Deal Another Hand](https://web.archive.org/web/20140716000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Fetid+Heath)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Torpor+Orb)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Sundial+of+the+Infinite)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Godless+Shrine)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Plains)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Demonlord+of+Ashmouth)
-
-a:16:{i:0;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Godless Shrine";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Fetid Heath";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Marsh Flats";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Isolated Chapel";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Plains";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"7";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:5:"Swamp";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Hushwing Gryff";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:21:"Phyrexian Dreadnought";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Eater of Days";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Hunted Horror";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:21:"Demonlord of Ashmouth";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:23:"Treacherous Pit-Dweller";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Dust Elemental";s:22:"field\_card\_image\_front";a:0:{}}}i:13;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Torpor Orb";s:22:"field\_card\_image\_front";a:0:{}}}i:14;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:23:"Sundial of the Infinite";s:22:"field\_card\_image\_front";a:0:{}}}i:15;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Path to Exile";s:22:"field\_card\_image\_front";a:0:{}}}} 
+<section class="archive-deck" data-deck id="hushwing_grift">
+<h2>Hushwing Grift</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (25)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHushwing%5D+%5BGryff%5D">Hushwing Gryff</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPhyrexian%5D+%5BDreadnought%5D">Phyrexian Dreadnought</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEater%5D+%5Bof%5D+%5BDays%5D">Eater of Days</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHunted%5D+%5BHorror%5D">Hunted Horror</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDemonlord%5D+%5Bof%5D+%5BAshmouth%5D">Demonlord of Ashmouth</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTreacherous%5D+%5BPit-Dweller%5D">Treacherous Pit-Dweller</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDust%5D+%5BElemental%5D">Dust Elemental</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (3)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPath%5D+%5Bto%5D+%5BExile%5D">Path to Exile</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (8)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTorpor%5D+%5BOrb%5D">Torpor Orb</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSundial%5D+%5Bof%5D+%5Bthe%5D+%5BInfinite%5D">Sundial of the Infinite</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (24)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGodless%5D+%5BShrine%5D">Godless Shrine</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFetid%5D+%5BHeath%5D">Fetid Heath</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMarsh%5D+%5BFlats%5D">Marsh Flats</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsolated%5D+%5BChapel%5D">Isolated Chapel</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D">Plains</a></li>
+<li data-quantity="7"><span class="archive-deck-quantity">7</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D">Swamp</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 Cutting Costs
 

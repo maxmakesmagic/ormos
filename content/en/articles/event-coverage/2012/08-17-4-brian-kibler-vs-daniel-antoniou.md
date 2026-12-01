@@ -119,240 +119,158 @@ render_recovery:
 
 (Tr. Yusuke Yoshikawa)
 
-#### Brian Kibler - ナヤ・出産の殻
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (30)
-
-4 [アヴァシンの巡礼者](https://web.archive.org/web/20120817000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%E3%82%A2%E3%83%B4%E3%82%A1%E3%82%B7%E3%83%B3%E3%81%AE%E5%B7%A1%E7%A4%BC%E8%80%85%5D) 4 [極楽鳥](https://web.archive.org/web/20120817000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%E6%A5%B5%E6%A5%BD%E9%B3%A5%5D) 2 [エルフの幻想家](https://web.archive.org/web/20120817000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%E3%82%A8%E3%83%AB%E3%83%95%E3%81%AE%E5%B9%BB%E6%83%B3%E5%AE%B6%5D) 1 [月皇ミケウス](https://web.archive.org/web/20120817000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%E6%9C%88%E7%9A%87%E3%83%9F%E3%82%B1%E3%82%A6%E3%82%B9%5D) 2 [スレイベンの守護者、サリア](https://web.archive.org/web/20120817000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%E3%82%B9%E3%83%AC%E3%82%A4%E3%83%99%E3%83%B3%E3%81%AE%E5%AE%88%E8%AD%B7%E8%80%85%E3%80%81%E3%82%B5%E3%83%AA%E3%82%A2%5D) 4 [刃の接合者](https://web.archive.org/web/20120817000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%E5%88%83%E3%81%AE%E6%8E%A5%E5%90%88%E8%80%85%5D) 3 [国境地帯のレインジャー](https://web.archive.org/web/20120817000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%E5%9B%BD%E5%A2%83%E5%9C%B0%E5%B8%AF%E3%81%AE%E3%83%AC%E3%82%A4%E3%83%B3%E3%82%B8%E3%83%A3%E3%83%BC%5D) 2 [高原の狩りの達人](https://web.archive.org/web/20120817000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%E9%AB%98%E5%8E%9F%E3%81%AE%E7%8B%A9%E3%82%8A%E3%81%AE%E9%81%94%E4%BA%BA%5D) 4 [修復の天使](https://web.archive.org/web/20120817000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%E4%BF%AE%E5%BE%A9%E3%81%AE%E5%A4%A9%E4%BD%BF%5D) 1 [荘厳な大天使](https://web.archive.org/web/20120817000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%E8%8D%98%E5%8E%B3%E3%81%AA%E5%A4%A7%E5%A4%A9%E4%BD%BF%5D) 1 [霊誉の僧兵](https://web.archive.org/web/20120817000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%E9%9C%8A%E8%AA%89%E3%81%AE%E5%83%A7%E5%85%B5%5D) 1 [スラーグ牙](https://web.archive.org/web/20120817000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%E3%82%B9%E3%83%A9%E3%83%BC%E3%82%B0%E7%89%99%5D) 1 [士気溢れる徴集兵](https://web.archive.org/web/20120817000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%E5%A3%AB%E6%B0%97%E6%BA%A2%E3%82%8C%E3%82%8B%E5%BE%B4%E9%9B%86%E5%85%B5%5D) 
-
-##### Sorcery (2)
-
-2 [忌むべき者のかがり火](https://web.archive.org/web/20120817000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%E5%BF%8C%E3%82%80%E3%81%B9%E3%81%8D%E8%80%85%E3%81%AE%E3%81%8B%E3%81%8C%E3%82%8A%E7%81%AB%5D) 
-
-##### Instant (2)
-
-2 [四肢切断](https://web.archive.org/web/20120817000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%E5%9B%9B%E8%82%A2%E5%88%87%E6%96%AD%5D) 
-
-##### Artifact (2)
-
-2 [出産の殻](https://web.archive.org/web/20120817000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%E5%87%BA%E7%94%A3%E3%81%AE%E6%AE%BB%5D) 
-
-##### Land (24)
-
-6 [森](https://web.archive.org/web/20120817000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%E6%A3%AE%5D) 1 [山](https://web.archive.org/web/20120817000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%E5%B1%B1%5D) 1 [平地](https://web.archive.org/web/20120817000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%E5%B9%B3%E5%9C%B0%5D) 4 [魂の洞窟](https://web.archive.org/web/20120817000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%E9%AD%82%E3%81%AE%E6%B4%9E%E7%AA%9F%5D) 4 [銅線の地溝](https://web.archive.org/web/20120817000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%E9%8A%85%E7%B7%9A%E3%81%AE%E5%9C%B0%E6%BA%9D%5D) 4 [ガヴォニーの居住区](https://web.archive.org/web/20120817000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%E3%82%AC%E3%83%B4%E3%82%A9%E3%83%8B%E3%83%BC%E3%81%AE%E5%B1%85%E4%BD%8F%E5%8C%BA%5D) 4 [剃刀境の茂み](https://web.archive.org/web/20120817000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%E5%89%83%E5%88%80%E5%A2%83%E3%81%AE%E8%8C%82%E3%81%BF%5D) 
-
-60 Cards 
-
-##### Sideboard (15)
-
-1 [スレイベンの守護者、サリア](https://web.archive.org/web/20120817000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%E3%82%B9%E3%83%AC%E3%82%A4%E3%83%99%E3%83%B3%E3%81%AE%E5%AE%88%E8%AD%B7%E8%80%85%E3%80%81%E3%82%B5%E3%83%AA%E3%82%A2%5D) 1 [荘厳な大天使](https://web.archive.org/web/20120817000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%E8%8D%98%E5%8E%B3%E3%81%AA%E5%A4%A7%E5%A4%A9%E4%BD%BF%5D) 1 [スラーグ牙](https://web.archive.org/web/20120817000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%E3%82%B9%E3%83%A9%E3%83%BC%E3%82%B0%E7%89%99%5D) 1 [士気溢れる徴集兵](https://web.archive.org/web/20120817000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%E5%A3%AB%E6%B0%97%E6%BA%A2%E3%82%8C%E3%82%8B%E5%BE%B4%E9%9B%86%E5%85%B5%5D) 1 [ウルフィーの銀心](https://web.archive.org/web/20120817000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%E3%82%A6%E3%83%AB%E3%83%95%E3%82%A3%E3%83%BC%E3%81%AE%E9%8A%80%E5%BF%83%5D) 1 [古えの遺恨](https://web.archive.org/web/20120817000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%E5%8F%A4%E3%81%88%E3%81%AE%E9%81%BA%E6%81%A8%5D) 2 [電弧の痕跡](https://web.archive.org/web/20120817000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%E9%9B%BB%E5%BC%A7%E3%81%AE%E7%97%95%E8%B7%A1%5D) 2 [天界の粛清](https://web.archive.org/web/20120817000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%E5%A4%A9%E7%95%8C%E3%81%AE%E7%B2%9B%E6%B8%85%5D) 1 [焼却](https://web.archive.org/web/20120817000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%E7%84%BC%E5%8D%B4%5D) 1 [押し潰す蔦](https://web.archive.org/web/20120817000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%E6%8A%BC%E3%81%97%E6%BD%B0%E3%81%99%E8%94%A6%5D) 1 [戦争と平和の剣](https://web.archive.org/web/20120817000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%E6%88%A6%E4%BA%89%E3%81%A8%E5%B9%B3%E5%92%8C%E3%81%AE%E5%89%A3%5D) 2 [情け知らずのガラク](https://web.archive.org/web/20120817000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%E6%83%85%E3%81%91%E7%9F%A5%E3%82%89%E3%81%9A%E3%81%AE%E3%82%AC%E3%83%A9%E3%82%AF%5D) 
-
-##### White (17)
-
-1 [月皇ミケウス](https://web.archive.org/web/20120817000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%E6%9C%88%E7%9A%87%E3%83%9F%E3%82%B1%E3%82%A6%E3%82%B9%5D) 3 [スレイベンの守護者、サリア](https://web.archive.org/web/20120817000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%E3%82%B9%E3%83%AC%E3%82%A4%E3%83%99%E3%83%B3%E3%81%AE%E5%AE%88%E8%AD%B7%E8%80%85%E3%80%81%E3%82%B5%E3%83%AA%E3%82%A2%5D) 4 [刃の接合者](https://web.archive.org/web/20120817000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%E5%88%83%E3%81%AE%E6%8E%A5%E5%90%88%E8%80%85%5D) 4 [修復の天使](https://web.archive.org/web/20120817000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%E4%BF%AE%E5%BE%A9%E3%81%AE%E5%A4%A9%E4%BD%BF%5D) 2 [荘厳な大天使](https://web.archive.org/web/20120817000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%E8%8D%98%E5%8E%B3%E3%81%AA%E5%A4%A7%E5%A4%A9%E4%BD%BF%5D) 1 [霊誉の僧兵](https://web.archive.org/web/20120817000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%E9%9C%8A%E8%AA%89%E3%81%AE%E5%83%A7%E5%85%B5%5D) 2 [天界の粛清](https://web.archive.org/web/20120817000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%E5%A4%A9%E7%95%8C%E3%81%AE%E7%B2%9B%E6%B8%85%5D) 
-
-##### Black (2)
-
-2 [四肢切断](https://web.archive.org/web/20120817000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%E5%9B%9B%E8%82%A2%E5%88%87%E6%96%AD%5D) 
-
-##### Red (8)
-
-2 [士気溢れる徴集兵](https://web.archive.org/web/20120817000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%E5%A3%AB%E6%B0%97%E6%BA%A2%E3%82%8C%E3%82%8B%E5%BE%B4%E9%9B%86%E5%85%B5%5D) 2 [忌むべき者のかがり火](https://web.archive.org/web/20120817000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%E5%BF%8C%E3%82%80%E3%81%B9%E3%81%8D%E8%80%85%E3%81%AE%E3%81%8B%E3%81%8C%E3%82%8A%E7%81%AB%5D) 1 [古えの遺恨](https://web.archive.org/web/20120817000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%E5%8F%A4%E3%81%88%E3%81%AE%E9%81%BA%E6%81%A8%5D) 2 [電弧の痕跡](https://web.archive.org/web/20120817000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%E9%9B%BB%E5%BC%A7%E3%81%AE%E7%97%95%E8%B7%A1%5D) 1 [焼却](https://web.archive.org/web/20120817000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%E7%84%BC%E5%8D%B4%5D) 
-
-##### Green (21)
-
-4 [アヴァシンの巡礼者](https://web.archive.org/web/20120817000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%E3%82%A2%E3%83%B4%E3%82%A1%E3%82%B7%E3%83%B3%E3%81%AE%E5%B7%A1%E7%A4%BC%E8%80%85%5D) 4 [極楽鳥](https://web.archive.org/web/20120817000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%E6%A5%B5%E6%A5%BD%E9%B3%A5%5D) 2 [エルフの幻想家](https://web.archive.org/web/20120817000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%E3%82%A8%E3%83%AB%E3%83%95%E3%81%AE%E5%B9%BB%E6%83%B3%E5%AE%B6%5D) 3 [国境地帯のレインジャー](https://web.archive.org/web/20120817000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%E5%9B%BD%E5%A2%83%E5%9C%B0%E5%B8%AF%E3%81%AE%E3%83%AC%E3%82%A4%E3%83%B3%E3%82%B8%E3%83%A3%E3%83%BC%5D) 2 [スラーグ牙](https://web.archive.org/web/20120817000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%E3%82%B9%E3%83%A9%E3%83%BC%E3%82%B0%E7%89%99%5D) 2 [出産の殻](https://web.archive.org/web/20120817000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%E5%87%BA%E7%94%A3%E3%81%AE%E6%AE%BB%5D) 1 [ウルフィーの銀心](https://web.archive.org/web/20120817000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%E3%82%A6%E3%83%AB%E3%83%95%E3%82%A3%E3%83%BC%E3%81%AE%E9%8A%80%E5%BF%83%5D) 1 [押し潰す蔦](https://web.archive.org/web/20120817000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%E6%8A%BC%E3%81%97%E6%BD%B0%E3%81%99%E8%94%A6%5D) 2 [情け知らずのガラク](https://web.archive.org/web/20120817000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%E6%83%85%E3%81%91%E7%9F%A5%E3%82%89%E3%81%9A%E3%81%AE%E3%82%AC%E3%83%A9%E3%82%AF%5D) 
-
-##### Multi colored (2)
-
-2 [高原の狩りの達人](https://web.archive.org/web/20120817000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%E9%AB%98%E5%8E%9F%E3%81%AE%E7%8B%A9%E3%82%8A%E3%81%AE%E9%81%94%E4%BA%BA%5D) 
-
-##### Colorless (25)
-
-6 [森](https://web.archive.org/web/20120817000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%E6%A3%AE%5D) 1 [山](https://web.archive.org/web/20120817000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%E5%B1%B1%5D) 1 [平地](https://web.archive.org/web/20120817000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%E5%B9%B3%E5%9C%B0%5D) 4 [魂の洞窟](https://web.archive.org/web/20120817000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%E9%AD%82%E3%81%AE%E6%B4%9E%E7%AA%9F%5D) 4 [銅線の地溝](https://web.archive.org/web/20120817000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%E9%8A%85%E7%B7%9A%E3%81%AE%E5%9C%B0%E6%BA%9D%5D) 4 [ガヴォニーの居住区](https://web.archive.org/web/20120817000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%E3%82%AC%E3%83%B4%E3%82%A9%E3%83%8B%E3%83%BC%E3%81%AE%E5%B1%85%E4%BD%8F%E5%8C%BA%5D) 4 [剃刀境の茂み](https://web.archive.org/web/20120817000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%E5%89%83%E5%88%80%E5%A2%83%E3%81%AE%E8%8C%82%E3%81%BF%5D) 1 [戦争と平和の剣](https://web.archive.org/web/20120817000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%E6%88%A6%E4%BA%89%E3%81%A8%E5%B9%B3%E5%92%8C%E3%81%AE%E5%89%A3%5D) 
-
-75 Cards 
-
-##### 1 (11)
-
-4 [アヴァシンの巡礼者](https://web.archive.org/web/20120817000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%E3%82%A2%E3%83%B4%E3%82%A1%E3%82%B7%E3%83%B3%E3%81%AE%E5%B7%A1%E7%A4%BC%E8%80%85%5D) 4 [極楽鳥](https://web.archive.org/web/20120817000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%E6%A5%B5%E6%A5%BD%E9%B3%A5%5D) 1 [月皇ミケウス](https://web.archive.org/web/20120817000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%E6%9C%88%E7%9A%87%E3%83%9F%E3%82%B1%E3%82%A6%E3%82%B9%5D) 2 [忌むべき者のかがり火](https://web.archive.org/web/20120817000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%E5%BF%8C%E3%82%80%E3%81%B9%E3%81%8D%E8%80%85%E3%81%AE%E3%81%8B%E3%81%8C%E3%82%8A%E7%81%AB%5D) 
-
-##### 2 (11)
-
-2 [エルフの幻想家](https://web.archive.org/web/20120817000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%E3%82%A8%E3%83%AB%E3%83%95%E3%81%AE%E5%B9%BB%E6%83%B3%E5%AE%B6%5D) 3 [スレイベンの守護者、サリア](https://web.archive.org/web/20120817000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%E3%82%B9%E3%83%AC%E3%82%A4%E3%83%99%E3%83%B3%E3%81%AE%E5%AE%88%E8%AD%B7%E8%80%85%E3%80%81%E3%82%B5%E3%83%AA%E3%82%A2%5D) 1 [古えの遺恨](https://web.archive.org/web/20120817000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%E5%8F%A4%E3%81%88%E3%81%AE%E9%81%BA%E6%81%A8%5D) 2 [電弧の痕跡](https://web.archive.org/web/20120817000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%E9%9B%BB%E5%BC%A7%E3%81%AE%E7%97%95%E8%B7%A1%5D) 2 [天界の粛清](https://web.archive.org/web/20120817000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%E5%A4%A9%E7%95%8C%E3%81%AE%E7%B2%9B%E6%B8%85%5D) 1 [焼却](https://web.archive.org/web/20120817000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%E7%84%BC%E5%8D%B4%5D) 
-
-##### 3 (11)
-
-4 [刃の接合者](https://web.archive.org/web/20120817000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%E5%88%83%E3%81%AE%E6%8E%A5%E5%90%88%E8%80%85%5D) 3 [国境地帯のレインジャー](https://web.archive.org/web/20120817000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%E5%9B%BD%E5%A2%83%E5%9C%B0%E5%B8%AF%E3%81%AE%E3%83%AC%E3%82%A4%E3%83%B3%E3%82%B8%E3%83%A3%E3%83%BC%5D) 2 [四肢切断](https://web.archive.org/web/20120817000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%E5%9B%9B%E8%82%A2%E5%88%87%E6%96%AD%5D) 1 [押し潰す蔦](https://web.archive.org/web/20120817000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%E6%8A%BC%E3%81%97%E6%BD%B0%E3%81%99%E8%94%A6%5D) 1 [戦争と平和の剣](https://web.archive.org/web/20120817000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%E6%88%A6%E4%BA%89%E3%81%A8%E5%B9%B3%E5%92%8C%E3%81%AE%E5%89%A3%5D) 
-
-##### 4 (12)
-
-2 [高原の狩りの達人](https://web.archive.org/web/20120817000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%E9%AB%98%E5%8E%9F%E3%81%AE%E7%8B%A9%E3%82%8A%E3%81%AE%E9%81%94%E4%BA%BA%5D) 4 [修復の天使](https://web.archive.org/web/20120817000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%E4%BF%AE%E5%BE%A9%E3%81%AE%E5%A4%A9%E4%BD%BF%5D) 2 [荘厳な大天使](https://web.archive.org/web/20120817000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%E8%8D%98%E5%8E%B3%E3%81%AA%E5%A4%A7%E5%A4%A9%E4%BD%BF%5D) 2 [出産の殻](https://web.archive.org/web/20120817000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%E5%87%BA%E7%94%A3%E3%81%AE%E6%AE%BB%5D) 2 [情け知らずのガラク](https://web.archive.org/web/20120817000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%E6%83%85%E3%81%91%E7%9F%A5%E3%82%89%E3%81%9A%E3%81%AE%E3%82%AC%E3%83%A9%E3%82%AF%5D) 
-
-##### 5 (6)
-
-1 [霊誉の僧兵](https://web.archive.org/web/20120817000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%E9%9C%8A%E8%AA%89%E3%81%AE%E5%83%A7%E5%85%B5%5D) 2 [スラーグ牙](https://web.archive.org/web/20120817000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%E3%82%B9%E3%83%A9%E3%83%BC%E3%82%B0%E7%89%99%5D) 2 [士気溢れる徴集兵](https://web.archive.org/web/20120817000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%E5%A3%AB%E6%B0%97%E6%BA%A2%E3%82%8C%E3%82%8B%E5%BE%B4%E9%9B%86%E5%85%B5%5D) 1 [ウルフィーの銀心](https://web.archive.org/web/20120817000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%E3%82%A6%E3%83%AB%E3%83%95%E3%82%A3%E3%83%BC%E3%81%AE%E9%8A%80%E5%BF%83%5D) 
-
-51 Cards 
-
-##### Common (19)
-
-6 [森](https://web.archive.org/web/20120817000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%E6%A3%AE%5D) 1 [山](https://web.archive.org/web/20120817000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%E5%B1%B1%5D) 1 [平地](https://web.archive.org/web/20120817000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%E5%B9%B3%E5%9C%B0%5D) 4 [アヴァシンの巡礼者](https://web.archive.org/web/20120817000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%E3%82%A2%E3%83%B4%E3%82%A1%E3%82%B7%E3%83%B3%E3%81%AE%E5%B7%A1%E7%A4%BC%E8%80%85%5D) 2 [エルフの幻想家](https://web.archive.org/web/20120817000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%E3%82%A8%E3%83%AB%E3%83%95%E3%81%AE%E5%B9%BB%E6%83%B3%E5%AE%B6%5D) 3 [国境地帯のレインジャー](https://web.archive.org/web/20120817000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%E5%9B%BD%E5%A2%83%E5%9C%B0%E5%B8%AF%E3%81%AE%E3%83%AC%E3%82%A4%E3%83%B3%E3%82%B8%E3%83%A3%E3%83%BC%5D) 1 [古えの遺恨](https://web.archive.org/web/20120817000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%E5%8F%A4%E3%81%88%E3%81%AE%E9%81%BA%E6%81%A8%5D) 1 [押し潰す蔦](https://web.archive.org/web/20120817000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%E6%8A%BC%E3%81%97%E6%BD%B0%E3%81%99%E8%94%A6%5D) 
-
-##### Uncommon (7)
-
-2 [四肢切断](https://web.archive.org/web/20120817000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%E5%9B%9B%E8%82%A2%E5%88%87%E6%96%AD%5D) 2 [電弧の痕跡](https://web.archive.org/web/20120817000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%E9%9B%BB%E5%BC%A7%E3%81%AE%E7%97%95%E8%B7%A1%5D) 2 [天界の粛清](https://web.archive.org/web/20120817000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%E5%A4%A9%E7%95%8C%E3%81%AE%E7%B2%9B%E6%B8%85%5D) 1 [焼却](https://web.archive.org/web/20120817000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%E7%84%BC%E5%8D%B4%5D) 
-
-##### Rare (39)
-
-4 [魂の洞窟](https://web.archive.org/web/20120817000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%E9%AD%82%E3%81%AE%E6%B4%9E%E7%AA%9F%5D) 4 [銅線の地溝](https://web.archive.org/web/20120817000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%E9%8A%85%E7%B7%9A%E3%81%AE%E5%9C%B0%E6%BA%9D%5D) 4 [ガヴォニーの居住区](https://web.archive.org/web/20120817000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%E3%82%AC%E3%83%B4%E3%82%A9%E3%83%8B%E3%83%BC%E3%81%AE%E5%B1%85%E4%BD%8F%E5%8C%BA%5D) 4 [剃刀境の茂み](https://web.archive.org/web/20120817000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%E5%89%83%E5%88%80%E5%A2%83%E3%81%AE%E8%8C%82%E3%81%BF%5D) 4 [極楽鳥](https://web.archive.org/web/20120817000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%E6%A5%B5%E6%A5%BD%E9%B3%A5%5D) 3 [スレイベンの守護者、サリア](https://web.archive.org/web/20120817000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%E3%82%B9%E3%83%AC%E3%82%A4%E3%83%99%E3%83%B3%E3%81%AE%E5%AE%88%E8%AD%B7%E8%80%85%E3%80%81%E3%82%B5%E3%83%AA%E3%82%A2%5D) 4 [刃の接合者](https://web.archive.org/web/20120817000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%E5%88%83%E3%81%AE%E6%8E%A5%E5%90%88%E8%80%85%5D) 4 [修復の天使](https://web.archive.org/web/20120817000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%E4%BF%AE%E5%BE%A9%E3%81%AE%E5%A4%A9%E4%BD%BF%5D) 1 [霊誉の僧兵](https://web.archive.org/web/20120817000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%E9%9C%8A%E8%AA%89%E3%81%AE%E5%83%A7%E5%85%B5%5D) 2 [スラーグ牙](https://web.archive.org/web/20120817000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%E3%82%B9%E3%83%A9%E3%83%BC%E3%82%B0%E7%89%99%5D) 2 [士気溢れる徴集兵](https://web.archive.org/web/20120817000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%E5%A3%AB%E6%B0%97%E6%BA%A2%E3%82%8C%E3%82%8B%E5%BE%B4%E9%9B%86%E5%85%B5%5D) 2 [出産の殻](https://web.archive.org/web/20120817000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%E5%87%BA%E7%94%A3%E3%81%AE%E6%AE%BB%5D) 1 [ウルフィーの銀心](https://web.archive.org/web/20120817000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%E3%82%A6%E3%83%AB%E3%83%95%E3%82%A3%E3%83%BC%E3%81%AE%E9%8A%80%E5%BF%83%5D) 
-
-##### Mythic (10)
-
-1 [月皇ミケウス](https://web.archive.org/web/20120817000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%E6%9C%88%E7%9A%87%E3%83%9F%E3%82%B1%E3%82%A6%E3%82%B9%5D) 2 [高原の狩りの達人](https://web.archive.org/web/20120817000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%E9%AB%98%E5%8E%9F%E3%81%AE%E7%8B%A9%E3%82%8A%E3%81%AE%E9%81%94%E4%BA%BA%5D) 2 [荘厳な大天使](https://web.archive.org/web/20120817000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%E8%8D%98%E5%8E%B3%E3%81%AA%E5%A4%A7%E5%A4%A9%E4%BD%BF%5D) 2 [忌むべき者のかがり火](https://web.archive.org/web/20120817000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%E5%BF%8C%E3%82%80%E3%81%B9%E3%81%8D%E8%80%85%E3%81%AE%E3%81%8B%E3%81%8C%E3%82%8A%E7%81%AB%5D) 1 [戦争と平和の剣](https://web.archive.org/web/20120817000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%E6%88%A6%E4%BA%89%E3%81%A8%E5%B9%B3%E5%92%8C%E3%81%AE%E5%89%A3%5D) 2 [情け知らずのガラク](https://web.archive.org/web/20120817000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%E6%83%85%E3%81%91%E7%9F%A5%E3%82%89%E3%81%9A%E3%81%AE%E3%82%AC%E3%83%A9%E3%82%AF%5D) 
-
-75 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=%E6%A3%AE)
-
-[Deal Another Hand](https://web.archive.org/web/20120817000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=%E5%89%83%E5%88%80%E5%A2%83%E3%81%AE%E8%8C%82%E3%81%BF)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=%E3%82%A8%E3%83%AB%E3%83%95%E3%81%AE%E5%B9%BB%E6%83%B3%E5%AE%B6)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=%E9%AB%98%E5%8E%9F%E3%81%AE%E7%8B%A9%E3%82%8A%E3%81%AE%E9%81%94%E4%BA%BA)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=%E6%A3%AE)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=%E3%82%AC%E3%83%B4%E3%82%A9%E3%83%8B%E3%83%BC%E3%81%AE%E5%B1%85%E4%BD%8F%E5%8C%BA)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=%E6%A3%AE)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=%E5%87%BA%E7%94%A3%E3%81%AE%E6%AE%BB)
-
-a:31:{i:0;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:3:"森";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"6";}i:1;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:3:"山";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";}i:2;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"平地";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";}i:3;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"魂の洞窟";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";}i:4;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"銅線の地溝";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";}i:5;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:27:"ガヴォニーの居住区";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";}i:6;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"剃刀境の茂み";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";}i:7;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:27:"アヴァシンの巡礼者";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:8;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"極楽鳥";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:9;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:21:"エルフの幻想家";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";}i:10;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"月皇ミケウス";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:11;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:39:"スレイベンの守護者、サリア";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";}i:12;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"刃の接合者";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:13;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:33:"国境地帯のレインジャー";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";}i:14;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:24:"高原の狩りの達人";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";}i:15;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"修復の天使";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:16;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"荘厳な大天使";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:17;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"霊誉の僧兵";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:18;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"スラーグ牙";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:19;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:24:"士気溢れる徴集兵";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:20;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:30:"忌むべき者のかがり火";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"2";}i:21;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"四肢切断";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"2";}i:22;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"出産の殻";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"2";}i:23;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:24:"ウルフィーの銀心";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";i:0;}i:24;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"古えの遺恨";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";i:0;}i:25;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"電弧の痕跡";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";i:0;}i:26;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"天界の粛清";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";i:0;}i:27;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"焼却";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";i:0;}i:28;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"押し潰す蔦";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";i:0;}i:29;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:21:"戦争と平和の剣";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"artifact";s:10:"deck\_count";i:0;}i:30;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:27:"情け知らずのガラク";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:12:"planeswalker";s:10:"deck\_count";i:0;}} 
-
-  
-
-#### Daniel Antoniou - チームアメリカ(赤白青コントロール)
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Planeswalker (3)
-
-2 [ギデオン・ジュラ](https://web.archive.org/web/20120817000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%E3%82%AE%E3%83%87%E3%82%AA%E3%83%B3%E3%83%BB%E3%82%B8%E3%83%A5%E3%83%A9%5D) 1 [月の賢者タミヨウ](https://web.archive.org/web/20120817000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%E6%9C%88%E3%81%AE%E8%B3%A2%E8%80%85%E3%82%BF%E3%83%9F%E3%83%A8%E3%82%A6%5D) 
-
-##### Creature (17)
-
-4 [幻影の像](https://web.archive.org/web/20120817000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%E5%B9%BB%E5%BD%B1%E3%81%AE%E5%83%8F%5D) 2 [瞬唱の魔道士](https://web.archive.org/web/20120817000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%E7%9E%AC%E5%94%B1%E3%81%AE%E9%AD%94%E9%81%93%E5%A3%AB%5D) 4 [刃の接合者](https://web.archive.org/web/20120817000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%E5%88%83%E3%81%AE%E6%8E%A5%E5%90%88%E8%80%85%5D) 4 [修復の天使](https://web.archive.org/web/20120817000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%E4%BF%AE%E5%BE%A9%E3%81%AE%E5%A4%A9%E4%BD%BF%5D) 2 [雷口のヘルカイト](https://web.archive.org/web/20120817000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%E9%9B%B7%E5%8F%A3%E3%81%AE%E3%83%98%E3%83%AB%E3%82%AB%E3%82%A4%E3%83%88%5D) 1 [太陽のタイタン](https://web.archive.org/web/20120817000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%E5%A4%AA%E9%99%BD%E3%81%AE%E3%82%BF%E3%82%A4%E3%82%BF%E3%83%B3%5D) 
-
-##### Sorcery (10)
-
-3 [火柱](https://web.archive.org/web/20120817000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%E7%81%AB%E6%9F%B1%5D) 4 [思案](https://web.archive.org/web/20120817000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%E6%80%9D%E6%A1%88%5D) 3 [忌むべき者のかがり火](https://web.archive.org/web/20120817000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%E5%BF%8C%E3%82%80%E3%81%B9%E3%81%8D%E8%80%85%E3%81%AE%E3%81%8B%E3%81%8C%E3%82%8A%E7%81%AB%5D) 
-
-##### Instant (2)
-
-2 [轟く怒り](https://web.archive.org/web/20120817000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%E8%BD%9F%E3%81%8F%E6%80%92%E3%82%8A%5D) 
-
-##### Enchantment (3)
-
-3 [忘却の輪](https://web.archive.org/web/20120817000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%E5%BF%98%E5%8D%B4%E3%81%AE%E8%BC%AA%5D) 
-
-##### Land (25)
-
-3 [島](https://web.archive.org/web/20120817000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%E5%B3%B6%5D) 4 [山](https://web.archive.org/web/20120817000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%E5%B1%B1%5D) 1 [平地](https://web.archive.org/web/20120817000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%E5%B9%B3%E5%9C%B0%5D) 3 [魂の洞窟](https://web.archive.org/web/20120817000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%E9%AD%82%E3%81%AE%E6%B4%9E%E7%AA%9F%5D) 4 [断崖の避難所](https://web.archive.org/web/20120817000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%E6%96%AD%E5%B4%96%E3%81%AE%E9%81%BF%E9%9B%A3%E6%89%80%5D) 4 [金属海の沿岸](https://web.archive.org/web/20120817000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%E9%87%91%E5%B1%9E%E6%B5%B7%E3%81%AE%E6%B2%BF%E5%B2%B8%5D) 4 [硫黄の滝](https://web.archive.org/web/20120817000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%E7%A1%AB%E9%BB%84%E3%81%AE%E6%BB%9D%5D) 2 [進化する未開地](https://web.archive.org/web/20120817000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%E9%80%B2%E5%8C%96%E3%81%99%E3%82%8B%E6%9C%AA%E9%96%8B%E5%9C%B0%5D) 
-
-60 Cards 
-
-##### Sideboard (15)
-
-1 [雷口のヘルカイト](https://web.archive.org/web/20120817000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%E9%9B%B7%E5%8F%A3%E3%81%AE%E3%83%98%E3%83%AB%E3%82%AB%E3%82%A4%E3%83%88%5D) 1 [火柱](https://web.archive.org/web/20120817000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%E7%81%AB%E6%9F%B1%5D) 4 [天界の粛清](https://web.archive.org/web/20120817000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%E5%A4%A9%E7%95%8C%E3%81%AE%E7%B2%9B%E6%B8%85%5D) 3 [焼却](https://web.archive.org/web/20120817000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%E7%84%BC%E5%8D%B4%5D) 2 [神への捧げ物](https://web.archive.org/web/20120817000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%E7%A5%9E%E3%81%B8%E3%81%AE%E6%8D%A7%E3%81%92%E7%89%A9%5D) 2 [四肢切断](https://web.archive.org/web/20120817000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%E5%9B%9B%E8%82%A2%E5%88%87%E6%96%AD%5D) 2 [機を見た援軍](https://web.archive.org/web/20120817000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%E6%A9%9F%E3%82%92%E8%A6%8B%E3%81%9F%E6%8F%B4%E8%BB%8D%5D) 
-
-##### White (22)
-
-4 [刃の接合者](https://web.archive.org/web/20120817000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%E5%88%83%E3%81%AE%E6%8E%A5%E5%90%88%E8%80%85%5D) 4 [修復の天使](https://web.archive.org/web/20120817000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%E4%BF%AE%E5%BE%A9%E3%81%AE%E5%A4%A9%E4%BD%BF%5D) 1 [太陽のタイタン](https://web.archive.org/web/20120817000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%E5%A4%AA%E9%99%BD%E3%81%AE%E3%82%BF%E3%82%A4%E3%82%BF%E3%83%B3%5D) 3 [忘却の輪](https://web.archive.org/web/20120817000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%E5%BF%98%E5%8D%B4%E3%81%AE%E8%BC%AA%5D) 2 [ギデオン・ジュラ](https://web.archive.org/web/20120817000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%E3%82%AE%E3%83%87%E3%82%AA%E3%83%B3%E3%83%BB%E3%82%B8%E3%83%A5%E3%83%A9%5D) 4 [天界の粛清](https://web.archive.org/web/20120817000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%E5%A4%A9%E7%95%8C%E3%81%AE%E7%B2%9B%E6%B8%85%5D) 2 [神への捧げ物](https://web.archive.org/web/20120817000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%E7%A5%9E%E3%81%B8%E3%81%AE%E6%8D%A7%E3%81%92%E7%89%A9%5D) 2 [機を見た援軍](https://web.archive.org/web/20120817000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%E6%A9%9F%E3%82%92%E8%A6%8B%E3%81%9F%E6%8F%B4%E8%BB%8D%5D) 
-
-##### Blue (11)
-
-4 [幻影の像](https://web.archive.org/web/20120817000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%E5%B9%BB%E5%BD%B1%E3%81%AE%E5%83%8F%5D) 2 [瞬唱の魔道士](https://web.archive.org/web/20120817000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%E7%9E%AC%E5%94%B1%E3%81%AE%E9%AD%94%E9%81%93%E5%A3%AB%5D) 4 [思案](https://web.archive.org/web/20120817000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%E6%80%9D%E6%A1%88%5D) 1 [月の賢者タミヨウ](https://web.archive.org/web/20120817000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%E6%9C%88%E3%81%AE%E8%B3%A2%E8%80%85%E3%82%BF%E3%83%9F%E3%83%A8%E3%82%A6%5D) 
-
-##### Black (2)
-
-2 [四肢切断](https://web.archive.org/web/20120817000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%E5%9B%9B%E8%82%A2%E5%88%87%E6%96%AD%5D) 
-
-##### Red (15)
-
-3 [雷口のヘルカイト](https://web.archive.org/web/20120817000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%E9%9B%B7%E5%8F%A3%E3%81%AE%E3%83%98%E3%83%AB%E3%82%AB%E3%82%A4%E3%83%88%5D) 4 [火柱](https://web.archive.org/web/20120817000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%E7%81%AB%E6%9F%B1%5D) 3 [忌むべき者のかがり火](https://web.archive.org/web/20120817000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%E5%BF%8C%E3%82%80%E3%81%B9%E3%81%8D%E8%80%85%E3%81%AE%E3%81%8B%E3%81%8C%E3%82%8A%E7%81%AB%5D) 2 [轟く怒り](https://web.archive.org/web/20120817000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%E8%BD%9F%E3%81%8F%E6%80%92%E3%82%8A%5D) 3 [焼却](https://web.archive.org/web/20120817000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%E7%84%BC%E5%8D%B4%5D) 
-
-##### Colorless (25)
-
-3 [島](https://web.archive.org/web/20120817000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%E5%B3%B6%5D) 4 [山](https://web.archive.org/web/20120817000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%E5%B1%B1%5D) 1 [平地](https://web.archive.org/web/20120817000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%E5%B9%B3%E5%9C%B0%5D) 3 [魂の洞窟](https://web.archive.org/web/20120817000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%E9%AD%82%E3%81%AE%E6%B4%9E%E7%AA%9F%5D) 4 [断崖の避難所](https://web.archive.org/web/20120817000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%E6%96%AD%E5%B4%96%E3%81%AE%E9%81%BF%E9%9B%A3%E6%89%80%5D) 4 [金属海の沿岸](https://web.archive.org/web/20120817000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%E9%87%91%E5%B1%9E%E6%B5%B7%E3%81%AE%E6%B2%BF%E5%B2%B8%5D) 4 [硫黄の滝](https://web.archive.org/web/20120817000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%E7%A1%AB%E9%BB%84%E3%81%AE%E6%BB%9D%5D) 2 [進化する未開地](https://web.archive.org/web/20120817000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%E9%80%B2%E5%8C%96%E3%81%99%E3%82%8B%E6%9C%AA%E9%96%8B%E5%9C%B0%5D) 
-
-75 Cards 
-
-##### 1 (11)
-
-4 [火柱](https://web.archive.org/web/20120817000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%E7%81%AB%E6%9F%B1%5D) 4 [思案](https://web.archive.org/web/20120817000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%E6%80%9D%E6%A1%88%5D) 3 [忌むべき者のかがり火](https://web.archive.org/web/20120817000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%E5%BF%8C%E3%82%80%E3%81%B9%E3%81%8D%E8%80%85%E3%81%AE%E3%81%8B%E3%81%8C%E3%82%8A%E7%81%AB%5D) 
-
-##### 2 (15)
-
-4 [幻影の像](https://web.archive.org/web/20120817000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%E5%B9%BB%E5%BD%B1%E3%81%AE%E5%83%8F%5D) 2 [瞬唱の魔道士](https://web.archive.org/web/20120817000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%E7%9E%AC%E5%94%B1%E3%81%AE%E9%AD%94%E9%81%93%E5%A3%AB%5D) 4 [天界の粛清](https://web.archive.org/web/20120817000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%E5%A4%A9%E7%95%8C%E3%81%AE%E7%B2%9B%E6%B8%85%5D) 3 [焼却](https://web.archive.org/web/20120817000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%E7%84%BC%E5%8D%B4%5D) 2 [神への捧げ物](https://web.archive.org/web/20120817000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%E7%A5%9E%E3%81%B8%E3%81%AE%E6%8D%A7%E3%81%92%E7%89%A9%5D) 
-
-##### 3 (11)
-
-4 [刃の接合者](https://web.archive.org/web/20120817000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%E5%88%83%E3%81%AE%E6%8E%A5%E5%90%88%E8%80%85%5D) 3 [忘却の輪](https://web.archive.org/web/20120817000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%E5%BF%98%E5%8D%B4%E3%81%AE%E8%BC%AA%5D) 2 [四肢切断](https://web.archive.org/web/20120817000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%E5%9B%9B%E8%82%A2%E5%88%87%E6%96%AD%5D) 2 [機を見た援軍](https://web.archive.org/web/20120817000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%E6%A9%9F%E3%82%92%E8%A6%8B%E3%81%9F%E6%8F%B4%E8%BB%8D%5D) 
-
-##### 4 (4)
-
-4 [修復の天使](https://web.archive.org/web/20120817000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%E4%BF%AE%E5%BE%A9%E3%81%AE%E5%A4%A9%E4%BD%BF%5D) 
-
-##### 5 (6)
-
-3 [雷口のヘルカイト](https://web.archive.org/web/20120817000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%E9%9B%B7%E5%8F%A3%E3%81%AE%E3%83%98%E3%83%AB%E3%82%AB%E3%82%A4%E3%83%88%5D) 2 [ギデオン・ジュラ](https://web.archive.org/web/20120817000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%E3%82%AE%E3%83%87%E3%82%AA%E3%83%B3%E3%83%BB%E3%82%B8%E3%83%A5%E3%83%A9%5D) 1 [月の賢者タミヨウ](https://web.archive.org/web/20120817000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%E6%9C%88%E3%81%AE%E8%B3%A2%E8%80%85%E3%82%BF%E3%83%9F%E3%83%A8%E3%82%A6%5D) 
-
-##### 6 (3)
-
-1 [太陽のタイタン](https://web.archive.org/web/20120817000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%E5%A4%AA%E9%99%BD%E3%81%AE%E3%82%BF%E3%82%A4%E3%82%BF%E3%83%B3%5D) 2 [轟く怒り](https://web.archive.org/web/20120817000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%E8%BD%9F%E3%81%8F%E6%80%92%E3%82%8A%5D) 
-
-50 Cards 
-
-##### Common (20)
-
-3 [島](https://web.archive.org/web/20120817000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%E5%B3%B6%5D) 4 [山](https://web.archive.org/web/20120817000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%E5%B1%B1%5D) 1 [平地](https://web.archive.org/web/20120817000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%E5%B9%B3%E5%9C%B0%5D) 2 [進化する未開地](https://web.archive.org/web/20120817000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%E9%80%B2%E5%8C%96%E3%81%99%E3%82%8B%E6%9C%AA%E9%96%8B%E5%9C%B0%5D) 4 [火柱](https://web.archive.org/web/20120817000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%E7%81%AB%E6%9F%B1%5D) 4 [思案](https://web.archive.org/web/20120817000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%E6%80%9D%E6%A1%88%5D) 2 [神への捧げ物](https://web.archive.org/web/20120817000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%E7%A5%9E%E3%81%B8%E3%81%AE%E6%8D%A7%E3%81%92%E7%89%A9%5D) 
-
-##### Uncommon (16)
-
-3 [忘却の輪](https://web.archive.org/web/20120817000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%E5%BF%98%E5%8D%B4%E3%81%AE%E8%BC%AA%5D) 2 [轟く怒り](https://web.archive.org/web/20120817000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%E8%BD%9F%E3%81%8F%E6%80%92%E3%82%8A%5D) 4 [天界の粛清](https://web.archive.org/web/20120817000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%E5%A4%A9%E7%95%8C%E3%81%AE%E7%B2%9B%E6%B8%85%5D) 3 [焼却](https://web.archive.org/web/20120817000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%E7%84%BC%E5%8D%B4%5D) 2 [四肢切断](https://web.archive.org/web/20120817000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%E5%9B%9B%E8%82%A2%E5%88%87%E6%96%AD%5D) 2 [機を見た援軍](https://web.archive.org/web/20120817000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%E6%A9%9F%E3%82%92%E8%A6%8B%E3%81%9F%E6%8F%B4%E8%BB%8D%5D) 
-
-##### Rare (29)
-
-3 [魂の洞窟](https://web.archive.org/web/20120817000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%E9%AD%82%E3%81%AE%E6%B4%9E%E7%AA%9F%5D) 4 [断崖の避難所](https://web.archive.org/web/20120817000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%E6%96%AD%E5%B4%96%E3%81%AE%E9%81%BF%E9%9B%A3%E6%89%80%5D) 4 [金属海の沿岸](https://web.archive.org/web/20120817000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%E9%87%91%E5%B1%9E%E6%B5%B7%E3%81%AE%E6%B2%BF%E5%B2%B8%5D) 4 [硫黄の滝](https://web.archive.org/web/20120817000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%E7%A1%AB%E9%BB%84%E3%81%AE%E6%BB%9D%5D) 4 [幻影の像](https://web.archive.org/web/20120817000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%E5%B9%BB%E5%BD%B1%E3%81%AE%E5%83%8F%5D) 2 [瞬唱の魔道士](https://web.archive.org/web/20120817000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%E7%9E%AC%E5%94%B1%E3%81%AE%E9%AD%94%E9%81%93%E5%A3%AB%5D) 4 [刃の接合者](https://web.archive.org/web/20120817000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%E5%88%83%E3%81%AE%E6%8E%A5%E5%90%88%E8%80%85%5D) 4 [修復の天使](https://web.archive.org/web/20120817000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%E4%BF%AE%E5%BE%A9%E3%81%AE%E5%A4%A9%E4%BD%BF%5D) 
-
-##### Mythic (10)
-
-3 [雷口のヘルカイト](https://web.archive.org/web/20120817000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%E9%9B%B7%E5%8F%A3%E3%81%AE%E3%83%98%E3%83%AB%E3%82%AB%E3%82%A4%E3%83%88%5D) 1 [太陽のタイタン](https://web.archive.org/web/20120817000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%E5%A4%AA%E9%99%BD%E3%81%AE%E3%82%BF%E3%82%A4%E3%82%BF%E3%83%B3%5D) 3 [忌むべき者のかがり火](https://web.archive.org/web/20120817000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%E5%BF%8C%E3%82%80%E3%81%B9%E3%81%8D%E8%80%85%E3%81%AE%E3%81%8B%E3%81%8C%E3%82%8A%E7%81%AB%5D) 2 [ギデオン・ジュラ](https://web.archive.org/web/20120817000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%E3%82%AE%E3%83%87%E3%82%AA%E3%83%B3%E3%83%BB%E3%82%B8%E3%83%A5%E3%83%A9%5D) 1 [月の賢者タミヨウ](https://web.archive.org/web/20120817000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%E6%9C%88%E3%81%AE%E8%B3%A2%E8%80%85%E3%82%BF%E3%83%9F%E3%83%A8%E3%82%A6%5D) 
-
-75 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=%E5%B3%B6)
-
-[Deal Another Hand](https://web.archive.org/web/20120817000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=%E6%80%9D%E6%A1%88)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=%E5%B3%B6)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=%E4%BF%AE%E5%BE%A9%E3%81%AE%E5%A4%A9%E4%BD%BF)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=%E8%BD%9F%E3%81%8F%E6%80%92%E3%82%8A)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=%E7%81%AB%E6%9F%B1)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=%E5%BF%8C%E3%82%80%E3%81%B9%E3%81%8D%E8%80%85%E3%81%AE%E3%81%8B%E3%81%8C%E3%82%8A%E7%81%AB)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=%E4%BF%AE%E5%BE%A9%E3%81%AE%E5%A4%A9%E4%BD%BF)
-
-a:26:{i:0;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:3:"島";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"3";}i:1;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:3:"山";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";}i:2;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"平地";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";}i:3;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"魂の洞窟";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"3";}i:4;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"断崖の避難所";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";}i:5;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"金属海の沿岸";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";}i:6;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"硫黄の滝";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";}i:7;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:21:"進化する未開地";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"2";}i:8;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"幻影の像";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:9;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"瞬唱の魔道士";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";}i:10;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"刃の接合者";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:11;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"修復の天使";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:12;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:24:"雷口のヘルカイト";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";}i:13;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:21:"太陽のタイタン";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:14;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"火柱";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"3";}i:15;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"思案";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";}i:16;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:30:"忌むべき者のかがり火";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"3";}i:17;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"忘却の輪";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"3";}i:18;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"轟く怒り";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"2";}i:19;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:24:"ギデオン・ジュラ";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:12:"planeswalker";s:10:"deck\_count";s:1:"2";}i:20;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:24:"月の賢者タミヨウ";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:12:"planeswalker";s:10:"deck\_count";s:1:"1";}i:21;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"天界の粛清";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";i:0;}i:22;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"焼却";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";i:0;}i:23;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"神への捧げ物";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";i:0;}i:24;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"四肢切断";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";i:0;}i:25;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"機を見た援軍";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";i:0;}}
+<section class="archive-deck" data-deck id="brian_kibler_-_">
+<h2>Brian Kibler - ナヤ・出産の殻</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (30)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%E3%82%A2%E3%83%B4%E3%82%A1%E3%82%B7%E3%83%B3%E3%81%AE%E5%B7%A1%E7%A4%BC%E8%80%85%5D">アヴァシンの巡礼者</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%E6%A5%B5%E6%A5%BD%E9%B3%A5%5D">極楽鳥</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%E3%82%A8%E3%83%AB%E3%83%95%E3%81%AE%E5%B9%BB%E6%83%B3%E5%AE%B6%5D">エルフの幻想家</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%E6%9C%88%E7%9A%87%E3%83%9F%E3%82%B1%E3%82%A6%E3%82%B9%5D">月皇ミケウス</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%E3%82%B9%E3%83%AC%E3%82%A4%E3%83%99%E3%83%B3%E3%81%AE%E5%AE%88%E8%AD%B7%E8%80%85%E3%80%81%E3%82%B5%E3%83%AA%E3%82%A2%5D">スレイベンの守護者、サリア</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%E5%88%83%E3%81%AE%E6%8E%A5%E5%90%88%E8%80%85%5D">刃の接合者</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%E5%9B%BD%E5%A2%83%E5%9C%B0%E5%B8%AF%E3%81%AE%E3%83%AC%E3%82%A4%E3%83%B3%E3%82%B8%E3%83%A3%E3%83%BC%5D">国境地帯のレインジャー</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%E9%AB%98%E5%8E%9F%E3%81%AE%E7%8B%A9%E3%82%8A%E3%81%AE%E9%81%94%E4%BA%BA%5D">高原の狩りの達人</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%E4%BF%AE%E5%BE%A9%E3%81%AE%E5%A4%A9%E4%BD%BF%5D">修復の天使</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%E8%8D%98%E5%8E%B3%E3%81%AA%E5%A4%A7%E5%A4%A9%E4%BD%BF%5D">荘厳な大天使</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%E9%9C%8A%E8%AA%89%E3%81%AE%E5%83%A7%E5%85%B5%5D">霊誉の僧兵</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%E3%82%B9%E3%83%A9%E3%83%BC%E3%82%B0%E7%89%99%5D">スラーグ牙</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%E5%A3%AB%E6%B0%97%E6%BA%A2%E3%82%8C%E3%82%8B%E5%BE%B4%E9%9B%86%E5%85%B5%5D">士気溢れる徴集兵</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (2)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%E5%BF%8C%E3%82%80%E3%81%B9%E3%81%8D%E8%80%85%E3%81%AE%E3%81%8B%E3%81%8C%E3%82%8A%E7%81%AB%5D">忌むべき者のかがり火</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (2)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%E5%9B%9B%E8%82%A2%E5%88%87%E6%96%AD%5D">四肢切断</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (2)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%E5%87%BA%E7%94%A3%E3%81%AE%E6%AE%BB%5D">出産の殻</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (24)</h4>
+<ul>
+<li data-quantity="6"><span class="archive-deck-quantity">6</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%E6%A3%AE%5D">森</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%E5%B1%B1%5D">山</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%E5%B9%B3%E5%9C%B0%5D">平地</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%E9%AD%82%E3%81%AE%E6%B4%9E%E7%AA%9F%5D">魂の洞窟</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%E9%8A%85%E7%B7%9A%E3%81%AE%E5%9C%B0%E6%BA%9D%5D">銅線の地溝</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%E3%82%AC%E3%83%B4%E3%82%A9%E3%83%8B%E3%83%BC%E3%81%AE%E5%B1%85%E4%BD%8F%E5%8C%BA%5D">ガヴォニーの居住区</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%E5%89%83%E5%88%80%E5%A2%83%E3%81%AE%E8%8C%82%E3%81%BF%5D">剃刀境の茂み</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (15)</h3>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%E3%82%B9%E3%83%AC%E3%82%A4%E3%83%99%E3%83%B3%E3%81%AE%E5%AE%88%E8%AD%B7%E8%80%85%E3%80%81%E3%82%B5%E3%83%AA%E3%82%A2%5D">スレイベンの守護者、サリア</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%E8%8D%98%E5%8E%B3%E3%81%AA%E5%A4%A7%E5%A4%A9%E4%BD%BF%5D">荘厳な大天使</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%E3%82%B9%E3%83%A9%E3%83%BC%E3%82%B0%E7%89%99%5D">スラーグ牙</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%E5%A3%AB%E6%B0%97%E6%BA%A2%E3%82%8C%E3%82%8B%E5%BE%B4%E9%9B%86%E5%85%B5%5D">士気溢れる徴集兵</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%E3%82%A6%E3%83%AB%E3%83%95%E3%82%A3%E3%83%BC%E3%81%AE%E9%8A%80%E5%BF%83%5D">ウルフィーの銀心</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%E5%8F%A4%E3%81%88%E3%81%AE%E9%81%BA%E6%81%A8%5D">古えの遺恨</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%E9%9B%BB%E5%BC%A7%E3%81%AE%E7%97%95%E8%B7%A1%5D">電弧の痕跡</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%E5%A4%A9%E7%95%8C%E3%81%AE%E7%B2%9B%E6%B8%85%5D">天界の粛清</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%E7%84%BC%E5%8D%B4%5D">焼却</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%E6%8A%BC%E3%81%97%E6%BD%B0%E3%81%99%E8%94%A6%5D">押し潰す蔦</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%E6%88%A6%E4%BA%89%E3%81%A8%E5%B9%B3%E5%92%8C%E3%81%AE%E5%89%A3%5D">戦争と平和の剣</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%E6%83%85%E3%81%91%E7%9F%A5%E3%82%89%E3%81%9A%E3%81%AE%E3%82%AC%E3%83%A9%E3%82%AF%5D">情け知らずのガラク</a></li>
+</ul>
+</div>
+</div>
+</div>
+</section>
+
+
+
+<section class="archive-deck" data-deck id="daniel_antoniou_-_">
+<h2>Daniel Antoniou - チームアメリカ(赤白青コントロール)</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Planeswalker (3)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%E3%82%AE%E3%83%87%E3%82%AA%E3%83%B3%E3%83%BB%E3%82%B8%E3%83%A5%E3%83%A9%5D">ギデオン・ジュラ</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%E6%9C%88%E3%81%AE%E8%B3%A2%E8%80%85%E3%82%BF%E3%83%9F%E3%83%A8%E3%82%A6%5D">月の賢者タミヨウ</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Creature (17)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%E5%B9%BB%E5%BD%B1%E3%81%AE%E5%83%8F%5D">幻影の像</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%E7%9E%AC%E5%94%B1%E3%81%AE%E9%AD%94%E9%81%93%E5%A3%AB%5D">瞬唱の魔道士</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%E5%88%83%E3%81%AE%E6%8E%A5%E5%90%88%E8%80%85%5D">刃の接合者</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%E4%BF%AE%E5%BE%A9%E3%81%AE%E5%A4%A9%E4%BD%BF%5D">修復の天使</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%E9%9B%B7%E5%8F%A3%E3%81%AE%E3%83%98%E3%83%AB%E3%82%AB%E3%82%A4%E3%83%88%5D">雷口のヘルカイト</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%E5%A4%AA%E9%99%BD%E3%81%AE%E3%82%BF%E3%82%A4%E3%82%BF%E3%83%B3%5D">太陽のタイタン</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (10)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%E7%81%AB%E6%9F%B1%5D">火柱</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%E6%80%9D%E6%A1%88%5D">思案</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%E5%BF%8C%E3%82%80%E3%81%B9%E3%81%8D%E8%80%85%E3%81%AE%E3%81%8B%E3%81%8C%E3%82%8A%E7%81%AB%5D">忌むべき者のかがり火</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (2)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%E8%BD%9F%E3%81%8F%E6%80%92%E3%82%8A%5D">轟く怒り</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (3)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%E5%BF%98%E5%8D%B4%E3%81%AE%E8%BC%AA%5D">忘却の輪</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (25)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%E5%B3%B6%5D">島</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%E5%B1%B1%5D">山</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%E5%B9%B3%E5%9C%B0%5D">平地</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%E9%AD%82%E3%81%AE%E6%B4%9E%E7%AA%9F%5D">魂の洞窟</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%E6%96%AD%E5%B4%96%E3%81%AE%E9%81%BF%E9%9B%A3%E6%89%80%5D">断崖の避難所</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%E9%87%91%E5%B1%9E%E6%B5%B7%E3%81%AE%E6%B2%BF%E5%B2%B8%5D">金属海の沿岸</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%E7%A1%AB%E9%BB%84%E3%81%AE%E6%BB%9D%5D">硫黄の滝</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%E9%80%B2%E5%8C%96%E3%81%99%E3%82%8B%E6%9C%AA%E9%96%8B%E5%9C%B0%5D">進化する未開地</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (15)</h3>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%E9%9B%B7%E5%8F%A3%E3%81%AE%E3%83%98%E3%83%AB%E3%82%AB%E3%82%A4%E3%83%88%5D">雷口のヘルカイト</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%E7%81%AB%E6%9F%B1%5D">火柱</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%E5%A4%A9%E7%95%8C%E3%81%AE%E7%B2%9B%E6%B8%85%5D">天界の粛清</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%E7%84%BC%E5%8D%B4%5D">焼却</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%E7%A5%9E%E3%81%B8%E3%81%AE%E6%8D%A7%E3%81%92%E7%89%A9%5D">神への捧げ物</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%E5%9B%9B%E8%82%A2%E5%88%87%E6%96%AD%5D">四肢切断</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%E6%A9%9F%E3%82%92%E8%A6%8B%E3%81%9F%E6%8F%B4%E8%BB%8D%5D">機を見た援軍</a></li>
+</ul>
+</div>
+</div>
+</div>
+</section>

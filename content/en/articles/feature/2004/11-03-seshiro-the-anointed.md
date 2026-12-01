@@ -182,101 +182,59 @@ Running simple creature kill spells can be another way to get Snakes through. As
 
 So, with all that we've learned, I have made a little Seshiro deck that isn't entirely dependent on only Snakes, and yet can do a lot when you do get your snakes going. This deck is legal for Standard, and I hope you like it.
 
-#### Seshiro for Standard
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (28)
-
-3 [Sachi, Daughter of Seshiro](https://web.archive.org/web/20041103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSachi,%5D+%5BDaughter%5D+%5Bof%5D+%5BSeshiro%5D) 2 [Seshiro the Anointed](https://web.archive.org/web/20041103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeshiro%5D+%5Bthe%5D+%5BAnointed%5D) 1 [Kiki-Jiki, Mirror Breaker](https://web.archive.org/web/20041103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKiki-Jiki,%5D+%5BMirror%5D+%5BBreaker%5D) 1 [Kumano, Master Yamabushi](https://web.archive.org/web/20041103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKumano,%5D+%5BMaster%5D+%5BYamabushi%5D) 1 [Sosuke, Son of Seshiro](https://web.archive.org/web/20041103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSosuke,%5D+%5BSon%5D+%5Bof%5D+%5BSeshiro%5D) 4 [Orochi Ranger](https://web.archive.org/web/20041103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOrochi%5D+%5BRanger%5D) 4 [Sakura-Tribe Elder](https://web.archive.org/web/20041103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSakura-Tribe%5D+%5BElder%5D) 4 [Vulshok Sorcerer](https://web.archive.org/web/20041103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVulshok%5D+%5BSorcerer%5D) 4 [Viridian Shaman](https://web.archive.org/web/20041103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BViridian%5D+%5BShaman%5D) 4 [Eternal Witness](https://web.archive.org/web/20041103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEternal%5D+%5BWitness%5D) 
-
-##### Sorcery (4)
-
-4 [Time of Need](https://web.archive.org/web/20041103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTime%5D+%5Bof%5D+%5BNeed%5D) 
-
-##### Instant (4)
-
-4 [Magma Jet](https://web.archive.org/web/20041103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMagma%5D+%5BJet%5D) 
-
-##### Artifact (2)
-
-2 [Orochi Hatchery](https://web.archive.org/web/20041103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOrochi%5D+%5BHatchery%5D) 
-
-##### Land (22)
-
-1 [Okina, Temple to the Grandfathers](https://web.archive.org/web/20041103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOkina,%5D+%5BTemple%5D+%5Bto%5D+%5Bthe%5D+%5BGrandfathers%5D) 1 [Shinka, the Bloodsoaked Keep](https://web.archive.org/web/20041103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShinka,%5D+%5Bthe%5D+%5BBloodsoaked%5D+%5BKeep%5D) 5 [Mountain](https://web.archive.org/web/20041103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 13 [Forest](https://web.archive.org/web/20041103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 2 [Pinecrest Ridge](https://web.archive.org/web/20041103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPinecrest%5D+%5BRidge%5D) 
-
-60 Cards 
-
-##### Red (10)
-
-1 [Kiki-Jiki, Mirror Breaker](https://web.archive.org/web/20041103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKiki-Jiki,%5D+%5BMirror%5D+%5BBreaker%5D) 1 [Kumano, Master Yamabushi](https://web.archive.org/web/20041103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKumano,%5D+%5BMaster%5D+%5BYamabushi%5D) 4 [Vulshok Sorcerer](https://web.archive.org/web/20041103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVulshok%5D+%5BSorcerer%5D) 4 [Magma Jet](https://web.archive.org/web/20041103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMagma%5D+%5BJet%5D) 
-
-##### Green (26)
-
-3 [Sachi, Daughter of Seshiro](https://web.archive.org/web/20041103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSachi,%5D+%5BDaughter%5D+%5Bof%5D+%5BSeshiro%5D) 2 [Seshiro the Anointed](https://web.archive.org/web/20041103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeshiro%5D+%5Bthe%5D+%5BAnointed%5D) 1 [Sosuke, Son of Seshiro](https://web.archive.org/web/20041103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSosuke,%5D+%5BSon%5D+%5Bof%5D+%5BSeshiro%5D) 4 [Orochi Ranger](https://web.archive.org/web/20041103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOrochi%5D+%5BRanger%5D) 4 [Sakura-Tribe Elder](https://web.archive.org/web/20041103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSakura-Tribe%5D+%5BElder%5D) 4 [Viridian Shaman](https://web.archive.org/web/20041103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BViridian%5D+%5BShaman%5D) 4 [Eternal Witness](https://web.archive.org/web/20041103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEternal%5D+%5BWitness%5D) 4 [Time of Need](https://web.archive.org/web/20041103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTime%5D+%5Bof%5D+%5BNeed%5D) 
-
-##### Colorless (24)
-
-1 [Okina, Temple to the Grandfathers](https://web.archive.org/web/20041103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOkina,%5D+%5BTemple%5D+%5Bto%5D+%5Bthe%5D+%5BGrandfathers%5D) 1 [Shinka, the Bloodsoaked Keep](https://web.archive.org/web/20041103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShinka,%5D+%5Bthe%5D+%5BBloodsoaked%5D+%5BKeep%5D) 5 [Mountain](https://web.archive.org/web/20041103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 13 [Forest](https://web.archive.org/web/20041103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 2 [Pinecrest Ridge](https://web.archive.org/web/20041103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPinecrest%5D+%5BRidge%5D) 2 [Orochi Hatchery](https://web.archive.org/web/20041103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOrochi%5D+%5BHatchery%5D) 
-
-60 Cards 
-
-##### 2 (16)
-
-4 [Orochi Ranger](https://web.archive.org/web/20041103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOrochi%5D+%5BRanger%5D) 4 [Sakura-Tribe Elder](https://web.archive.org/web/20041103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSakura-Tribe%5D+%5BElder%5D) 4 [Time of Need](https://web.archive.org/web/20041103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTime%5D+%5Bof%5D+%5BNeed%5D) 4 [Magma Jet](https://web.archive.org/web/20041103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMagma%5D+%5BJet%5D) 
-
-##### 3 (12)
-
-4 [Vulshok Sorcerer](https://web.archive.org/web/20041103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVulshok%5D+%5BSorcerer%5D) 4 [Viridian Shaman](https://web.archive.org/web/20041103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BViridian%5D+%5BShaman%5D) 4 [Eternal Witness](https://web.archive.org/web/20041103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEternal%5D+%5BWitness%5D) 
-
-##### 4 (4)
-
-3 [Sachi, Daughter of Seshiro](https://web.archive.org/web/20041103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSachi,%5D+%5BDaughter%5D+%5Bof%5D+%5BSeshiro%5D) 1 [Sosuke, Son of Seshiro](https://web.archive.org/web/20041103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSosuke,%5D+%5BSon%5D+%5Bof%5D+%5BSeshiro%5D) 
-
-##### 5 (2)
-
-1 [Kiki-Jiki, Mirror Breaker](https://web.archive.org/web/20041103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKiki-Jiki,%5D+%5BMirror%5D+%5BBreaker%5D) 1 [Kumano, Master Yamabushi](https://web.archive.org/web/20041103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKumano,%5D+%5BMaster%5D+%5BYamabushi%5D) 
-
-##### 6 (2)
-
-2 [Seshiro the Anointed](https://web.archive.org/web/20041103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeshiro%5D+%5Bthe%5D+%5BAnointed%5D) 
-
-36 Cards 
-
-##### Common (35)
-
-5 [Mountain](https://web.archive.org/web/20041103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 13 [Forest](https://web.archive.org/web/20041103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 1 [Kiki-Jiki, Mirror Breaker](https://web.archive.org/web/20041103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKiki-Jiki,%5D+%5BMirror%5D+%5BBreaker%5D) 4 [Orochi Ranger](https://web.archive.org/web/20041103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOrochi%5D+%5BRanger%5D) 4 [Sakura-Tribe Elder](https://web.archive.org/web/20041103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSakura-Tribe%5D+%5BElder%5D) 4 [Vulshok Sorcerer](https://web.archive.org/web/20041103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVulshok%5D+%5BSorcerer%5D) 4 [Time of Need](https://web.archive.org/web/20041103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTime%5D+%5Bof%5D+%5BNeed%5D) 
-
-##### Uncommon (18)
-
-2 [Pinecrest Ridge](https://web.archive.org/web/20041103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPinecrest%5D+%5BRidge%5D) 3 [Sachi, Daughter of Seshiro](https://web.archive.org/web/20041103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSachi,%5D+%5BDaughter%5D+%5Bof%5D+%5BSeshiro%5D) 1 [Sosuke, Son of Seshiro](https://web.archive.org/web/20041103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSosuke,%5D+%5BSon%5D+%5Bof%5D+%5BSeshiro%5D) 4 [Viridian Shaman](https://web.archive.org/web/20041103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BViridian%5D+%5BShaman%5D) 4 [Eternal Witness](https://web.archive.org/web/20041103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEternal%5D+%5BWitness%5D) 4 [Magma Jet](https://web.archive.org/web/20041103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMagma%5D+%5BJet%5D) 
-
-##### Rare (7)
-
-1 [Okina, Temple to the Grandfathers](https://web.archive.org/web/20041103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOkina,%5D+%5BTemple%5D+%5Bto%5D+%5Bthe%5D+%5BGrandfathers%5D) 1 [Shinka, the Bloodsoaked Keep](https://web.archive.org/web/20041103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShinka,%5D+%5Bthe%5D+%5BBloodsoaked%5D+%5BKeep%5D) 2 [Seshiro the Anointed](https://web.archive.org/web/20041103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeshiro%5D+%5Bthe%5D+%5BAnointed%5D) 1 [Kumano, Master Yamabushi](https://web.archive.org/web/20041103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKumano,%5D+%5BMaster%5D+%5BYamabushi%5D) 2 [Orochi Hatchery](https://web.archive.org/web/20041103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOrochi%5D+%5BHatchery%5D) 
-
-60 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Okina%2C+Temple+to+the+Grandfathers)
-
-[Deal Another Hand](https://web.archive.org/web/20041103000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Orochi+Hatchery)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Eternal+Witness)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Pinecrest+Ridge)
-
-a:18:{i:0;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:33:"Okina, Temple to the Grandfathers";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";}i:1;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:28:"Shinka, the Bloodsoaked Keep";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";}i:2;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Mountain";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"5";}i:3;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Forest";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"13";}i:4;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Pinecrest Ridge";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"2";}i:5;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:26:"Sachi, Daughter of Seshiro";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";}i:6;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Seshiro the Anointed";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";}i:7;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:25:"Kiki-Jiki, Mirror Breaker";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:8;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:24:"Kumano, Master Yamabushi";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:9;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:22:"Sosuke, Son of Seshiro";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:10;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Orochi Ranger";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:11;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Sakura-Tribe Elder";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:12;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Vulshok Sorcerer";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:13;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Viridian Shaman";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:14;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Eternal Witness";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:15;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Time of Need";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";}i:16;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Magma Jet";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";}i:17;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Orochi Hatchery";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"2";}} 
+<section class="archive-deck" data-deck id="seshiro_for_standard">
+<h2>Seshiro for Standard</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (28)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSachi,%5D+%5BDaughter%5D+%5Bof%5D+%5BSeshiro%5D">Sachi, Daughter of Seshiro</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeshiro%5D+%5Bthe%5D+%5BAnointed%5D">Seshiro the Anointed</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKiki-Jiki,%5D+%5BMirror%5D+%5BBreaker%5D">Kiki-Jiki, Mirror Breaker</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKumano,%5D+%5BMaster%5D+%5BYamabushi%5D">Kumano, Master Yamabushi</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSosuke,%5D+%5BSon%5D+%5Bof%5D+%5BSeshiro%5D">Sosuke, Son of Seshiro</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOrochi%5D+%5BRanger%5D">Orochi Ranger</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSakura-Tribe%5D+%5BElder%5D">Sakura-Tribe Elder</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVulshok%5D+%5BSorcerer%5D">Vulshok Sorcerer</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BViridian%5D+%5BShaman%5D">Viridian Shaman</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEternal%5D+%5BWitness%5D">Eternal Witness</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTime%5D+%5Bof%5D+%5BNeed%5D">Time of Need</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMagma%5D+%5BJet%5D">Magma Jet</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (2)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOrochi%5D+%5BHatchery%5D">Orochi Hatchery</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (22)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOkina,%5D+%5BTemple%5D+%5Bto%5D+%5Bthe%5D+%5BGrandfathers%5D">Okina, Temple to the Grandfathers</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShinka,%5D+%5Bthe%5D+%5BBloodsoaked%5D+%5BKeep%5D">Shinka, the Bloodsoaked Keep</a></li>
+<li data-quantity="5"><span class="archive-deck-quantity">5</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D">Mountain</a></li>
+<li data-quantity="13"><span class="archive-deck-quantity">13</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D">Forest</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPinecrest%5D+%5BRidge%5D">Pinecrest Ridge</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 ![Time of Need](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Time+of+Need)
 

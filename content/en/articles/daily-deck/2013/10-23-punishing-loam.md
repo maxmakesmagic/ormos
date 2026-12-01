@@ -81,119 +81,94 @@ The rest of the deck is an eclectic mix of powerful and disruptive cards. [Burni
 
 It does look odd to me that the deck only plays one [Green Sun's Zenith](https://web.archive.org/web/20131023000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Green+Sun%27s+Zenith), so I'd definitely try and fit more. Having a [Tarmogoyf](https://web.archive.org/web/20131023000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tarmogoyf), a [Gaddock Teeg](https://web.archive.org/web/20131023000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gaddock+Teeg), and a [Dryad Arbor](https://web.archive.org/web/20131023000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dryad+Arbor) seems a little odd when you only have one way to find them, so playing two or three Zeniths seems good. I also like more [Dark Confidant](https://web.archive.org/web/20131023000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dark+Confidant)s, if only because Bob is just that good.
 
-#### DixonCox's Punishing Loam
-
-##### 
-
-[![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)](https://web.archive.org/web/20131023000000/http://magic.wizards.com/en/decklist/deck-list-b0d38f6d5fa6cc3eb92c1d05f79782e6?n=DixonCox%27s%20Punishing%20Loam)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (9)
-
-1 [Dryad Arbor](https://web.archive.org/web/20131023000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dryad]+[Arbor]) 2 [Dark Confidant](https://web.archive.org/web/20131023000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dark]+[Confidant]) 1 [Gaddock Teeg](https://web.archive.org/web/20131023000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Gaddock]+[Teeg]) 4 [Knight of the Reliquary](https://web.archive.org/web/20131023000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Knight]+[of]+[the]+[Reliquary]) 1 [Tarmogoyf](https://web.archive.org/web/20131023000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Tarmogoyf]) 
-
-##### Sorcery (10)
-
-4 [Burning Wish](https://web.archive.org/web/20131023000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Burning]+[Wish]) 2 [Devastating Dreams](https://web.archive.org/web/20131023000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Devastating]+[Dreams]) 1 [Green Sun's Zenith](https://web.archive.org/web/20131023000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Green]+[Sun]+[Zenith]) 3 [Life from the Loam](https://web.archive.org/web/20131023000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Life]+[from]+[the]+[Loam]) 
-
-##### Instant (6)
-
-3 [Abrupt Decay](https://web.archive.org/web/20131023000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Abrupt]+[Decay]) 3 [Punishing Fire](https://web.archive.org/web/20131023000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Punishing]+[Fire]) 
-
-##### Artifact (8)
-
-4 [Chalice of the Void](https://web.archive.org/web/20131023000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Chalice]+[of]+[the]+[Void]) 4 [Mox Diamond](https://web.archive.org/web/20131023000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mox]+[Diamond]) 
-
-##### Enchantment (2)
-
-2 [Sylvan Library](https://web.archive.org/web/20131023000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sylvan]+[Library]) 
-
-##### Land (25)
-
-1 [Badlands](https://web.archive.org/web/20131023000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Badlands]) 1 [Bayou](https://web.archive.org/web/20131023000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Bayou]) 1 [Bojuka Bog](https://web.archive.org/web/20131023000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Bojuka]+[Bog]) 1 [Forest](https://web.archive.org/web/20131023000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Forest]) 2 [Forgotten Cave](https://web.archive.org/web/20131023000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Forgotten]+[Cave]) 2 [Grove of the Burnwillows](https://web.archive.org/web/20131023000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Grove]+[of]+[the]+[Burnwillows]) 1 [Karakas](https://web.archive.org/web/20131023000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Karakas]) 1 [Maze of Ith](https://web.archive.org/web/20131023000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Maze]+[of]+[Ith]) 1 [Nantuko Monastery](https://web.archive.org/web/20131023000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Nantuko]+[Monastery]) 1 [Plateau](https://web.archive.org/web/20131023000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Plateau]) 1 [Savannah](https://web.archive.org/web/20131023000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Savannah]) 2 [Taiga](https://web.archive.org/web/20131023000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Taiga]) 2 [Tranquil Thicket](https://web.archive.org/web/20131023000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Tranquil]+[Thicket]) 4 [Wasteland](https://web.archive.org/web/20131023000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Wasteland]) 4 [Wooded Foothills](https://web.archive.org/web/20131023000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Wooded]+[Foothills]) 
-
-60 Cards 
-
-##### Sideboard (15)
-
-1 [Devastating Dreams](https://web.archive.org/web/20131023000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Devastating]+[Dreams]) 1 [Life from the Loam](https://web.archive.org/web/20131023000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Life]+[from]+[the]+[Loam]) 1 [Dreadbore](https://web.archive.org/web/20131023000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dreadbore]) 2 [Ethersworn Canonist](https://web.archive.org/web/20131023000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ethersworn]+[Canonist]) 1 [Maelstrom Pulse](https://web.archive.org/web/20131023000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Maelstrom]+[Pulse]) 1 [Massacre](https://web.archive.org/web/20131023000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Massacre]) 1 [Perish](https://web.archive.org/web/20131023000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Perish]) 1 [Reverent Silence](https://web.archive.org/web/20131023000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Reverent]+[Silence]) 1 [Shattering Spree](https://web.archive.org/web/20131023000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Shattering]+[Spree]) 1 [Slaughter Games](https://web.archive.org/web/20131023000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Slaughter]+[Games]) 3 [Thalia, Guardian of Thraben](https://web.archive.org/web/20131023000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Thalia,]+[Guardian]+[of]+[Thraben]) 1 [Thoughtseize](https://web.archive.org/web/20131023000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Thoughtseize]) 
-
-##### White (5)
-
-2 [Ethersworn Canonist](https://web.archive.org/web/20131023000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ethersworn]+[Canonist]) 3 [Thalia, Guardian of Thraben](https://web.archive.org/web/20131023000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Thalia,]+[Guardian]+[of]+[Thraben]) 
-
-##### Black (5)
-
-2 [Dark Confidant](https://web.archive.org/web/20131023000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dark]+[Confidant]) 1 [Massacre](https://web.archive.org/web/20131023000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Massacre]) 1 [Perish](https://web.archive.org/web/20131023000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Perish]) 1 [Thoughtseize](https://web.archive.org/web/20131023000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Thoughtseize]) 
-
-##### Red (11)
-
-4 [Burning Wish](https://web.archive.org/web/20131023000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Burning]+[Wish]) 3 [Devastating Dreams](https://web.archive.org/web/20131023000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Devastating]+[Dreams]) 3 [Punishing Fire](https://web.archive.org/web/20131023000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Punishing]+[Fire]) 1 [Shattering Spree](https://web.archive.org/web/20131023000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Shattering]+[Spree]) 
-
-##### Green (9)
-
-1 [Tarmogoyf](https://web.archive.org/web/20131023000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Tarmogoyf]) 1 [Green Sun's Zenith](https://web.archive.org/web/20131023000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Green]+[Sun]+[Zenith]) 4 [Life from the Loam](https://web.archive.org/web/20131023000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Life]+[from]+[the]+[Loam]) 2 [Sylvan Library](https://web.archive.org/web/20131023000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sylvan]+[Library]) 1 [Reverent Silence](https://web.archive.org/web/20131023000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Reverent]+[Silence]) 
-
-##### Multi colored (11)
-
-1 [Gaddock Teeg](https://web.archive.org/web/20131023000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Gaddock]+[Teeg]) 4 [Knight of the Reliquary](https://web.archive.org/web/20131023000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Knight]+[of]+[the]+[Reliquary]) 3 [Abrupt Decay](https://web.archive.org/web/20131023000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Abrupt]+[Decay]) 1 [Dreadbore](https://web.archive.org/web/20131023000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dreadbore]) 1 [Maelstrom Pulse](https://web.archive.org/web/20131023000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Maelstrom]+[Pulse]) 1 [Slaughter Games](https://web.archive.org/web/20131023000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Slaughter]+[Games]) 
-
-##### Colorless (34)
-
-1 [Badlands](https://web.archive.org/web/20131023000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Badlands]) 1 [Bayou](https://web.archive.org/web/20131023000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Bayou]) 1 [Bojuka Bog](https://web.archive.org/web/20131023000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Bojuka]+[Bog]) 1 [Dryad Arbor](https://web.archive.org/web/20131023000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dryad]+[Arbor]) 1 [Forest](https://web.archive.org/web/20131023000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Forest]) 2 [Forgotten Cave](https://web.archive.org/web/20131023000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Forgotten]+[Cave]) 2 [Grove of the Burnwillows](https://web.archive.org/web/20131023000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Grove]+[of]+[the]+[Burnwillows]) 1 [Karakas](https://web.archive.org/web/20131023000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Karakas]) 1 [Maze of Ith](https://web.archive.org/web/20131023000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Maze]+[of]+[Ith]) 1 [Nantuko Monastery](https://web.archive.org/web/20131023000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Nantuko]+[Monastery]) 1 [Plateau](https://web.archive.org/web/20131023000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Plateau]) 1 [Savannah](https://web.archive.org/web/20131023000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Savannah]) 2 [Taiga](https://web.archive.org/web/20131023000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Taiga]) 2 [Tranquil Thicket](https://web.archive.org/web/20131023000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Tranquil]+[Thicket]) 4 [Wasteland](https://web.archive.org/web/20131023000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Wasteland]) 4 [Wooded Foothills](https://web.archive.org/web/20131023000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Wooded]+[Foothills]) 4 [Chalice of the Void](https://web.archive.org/web/20131023000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Chalice]+[of]+[the]+[Void]) 4 [Mox Diamond](https://web.archive.org/web/20131023000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mox]+[Diamond]) 
-
-75 Cards 
-
-##### 1 (3)
-
-1 [Green Sun's Zenith](https://web.archive.org/web/20131023000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Green]+[Sun]+[Zenith]) 1 [Shattering Spree](https://web.archive.org/web/20131023000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Shattering]+[Spree]) 1 [Thoughtseize](https://web.archive.org/web/20131023000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Thoughtseize]) 
-
-##### 2 (29)
-
-2 [Dark Confidant](https://web.archive.org/web/20131023000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dark]+[Confidant]) 1 [Gaddock Teeg](https://web.archive.org/web/20131023000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Gaddock]+[Teeg]) 1 [Tarmogoyf](https://web.archive.org/web/20131023000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Tarmogoyf]) 3 [Abrupt Decay](https://web.archive.org/web/20131023000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Abrupt]+[Decay]) 4 [Burning Wish](https://web.archive.org/web/20131023000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Burning]+[Wish]) 3 [Devastating Dreams](https://web.archive.org/web/20131023000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Devastating]+[Dreams]) 4 [Life from the Loam](https://web.archive.org/web/20131023000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Life]+[from]+[the]+[Loam]) 3 [Punishing Fire](https://web.archive.org/web/20131023000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Punishing]+[Fire]) 2 [Sylvan Library](https://web.archive.org/web/20131023000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sylvan]+[Library]) 1 [Dreadbore](https://web.archive.org/web/20131023000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dreadbore]) 2 [Ethersworn Canonist](https://web.archive.org/web/20131023000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ethersworn]+[Canonist]) 3 [Thalia, Guardian of Thraben](https://web.archive.org/web/20131023000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Thalia,]+[Guardian]+[of]+[Thraben]) 
-
-##### 3 (6)
-
-4 [Knight of the Reliquary](https://web.archive.org/web/20131023000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Knight]+[of]+[the]+[Reliquary]) 1 [Maelstrom Pulse](https://web.archive.org/web/20131023000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Maelstrom]+[Pulse]) 1 [Perish](https://web.archive.org/web/20131023000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Perish]) 
-
-##### 4 (3)
-
-1 [Massacre](https://web.archive.org/web/20131023000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Massacre]) 1 [Reverent Silence](https://web.archive.org/web/20131023000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Reverent]+[Silence]) 1 [Slaughter Games](https://web.archive.org/web/20131023000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Slaughter]+[Games]) 
-
-41 Cards 
-
-##### Common (7)
-
-1 [Bojuka Bog](https://web.archive.org/web/20131023000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Bojuka]+[Bog]) 1 [Forest](https://web.archive.org/web/20131023000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Forest]) 2 [Forgotten Cave](https://web.archive.org/web/20131023000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Forgotten]+[Cave]) 2 [Tranquil Thicket](https://web.archive.org/web/20131023000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Tranquil]+[Thicket]) 1 [Reverent Silence](https://web.archive.org/web/20131023000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Reverent]+[Silence]) 
-
-##### Uncommon (7)
-
-1 [Nantuko Monastery](https://web.archive.org/web/20131023000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Nantuko]+[Monastery]) 3 [Punishing Fire](https://web.archive.org/web/20131023000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Punishing]+[Fire]) 1 [Massacre](https://web.archive.org/web/20131023000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Massacre]) 1 [Perish](https://web.archive.org/web/20131023000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Perish]) 1 [Shattering Spree](https://web.archive.org/web/20131023000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Shattering]+[Spree]) 
-
-##### Rare (50)
-
-1 [Badlands](https://web.archive.org/web/20131023000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Badlands]) 1 [Bayou](https://web.archive.org/web/20131023000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Bayou]) 1 [Karakas](https://web.archive.org/web/20131023000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Karakas]) 1 [Maze of Ith](https://web.archive.org/web/20131023000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Maze]+[of]+[Ith]) 1 [Plateau](https://web.archive.org/web/20131023000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Plateau]) 1 [Savannah](https://web.archive.org/web/20131023000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Savannah]) 2 [Taiga](https://web.archive.org/web/20131023000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Taiga]) 4 [Wasteland](https://web.archive.org/web/20131023000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Wasteland]) 4 [Wooded Foothills](https://web.archive.org/web/20131023000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Wooded]+[Foothills]) 1 [Gaddock Teeg](https://web.archive.org/web/20131023000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Gaddock]+[Teeg]) 4 [Knight of the Reliquary](https://web.archive.org/web/20131023000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Knight]+[of]+[the]+[Reliquary]) 3 [Abrupt Decay](https://web.archive.org/web/20131023000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Abrupt]+[Decay]) 4 [Burning Wish](https://web.archive.org/web/20131023000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Burning]+[Wish]) 4 [Chalice of the Void](https://web.archive.org/web/20131023000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Chalice]+[of]+[the]+[Void]) 3 [Devastating Dreams](https://web.archive.org/web/20131023000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Devastating]+[Dreams]) 4 [Life from the Loam](https://web.archive.org/web/20131023000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Life]+[from]+[the]+[Loam]) 2 [Sylvan Library](https://web.archive.org/web/20131023000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sylvan]+[Library]) 1 [Dreadbore](https://web.archive.org/web/20131023000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dreadbore]) 2 [Ethersworn Canonist](https://web.archive.org/web/20131023000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ethersworn]+[Canonist]) 1 [Maelstrom Pulse](https://web.archive.org/web/20131023000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Maelstrom]+[Pulse]) 1 [Slaughter Games](https://web.archive.org/web/20131023000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Slaughter]+[Games]) 3 [Thalia, Guardian of Thraben](https://web.archive.org/web/20131023000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Thalia,]+[Guardian]+[of]+[Thraben]) 1 [Thoughtseize](https://web.archive.org/web/20131023000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Thoughtseize]) 
-
-##### Mythic (11)
-
-1 [Dryad Arbor](https://web.archive.org/web/20131023000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dryad]+[Arbor]) 2 [Grove of the Burnwillows](https://web.archive.org/web/20131023000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Grove]+[of]+[the]+[Burnwillows]) 2 [Dark Confidant](https://web.archive.org/web/20131023000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dark]+[Confidant]) 1 [Tarmogoyf](https://web.archive.org/web/20131023000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Tarmogoyf]) 1 [Green Sun's Zenith](https://web.archive.org/web/20131023000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Green]+[Sun]+[Zenith]) 4 [Mox Diamond](https://web.archive.org/web/20131023000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mox]+[Diamond]) 
-
-75 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Badlands) 
-
-[Deal Another Hand](https://web.archive.org/web/20131023000000/http://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Wasteland)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Knight+of+the+Reliquary)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Grove+of+the+Burnwillows)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mox+Diamond)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Life+from+the+Loam)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Punishing+Fire)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Wooded+Foothills)
+<section class="archive-deck" data-deck id="dixoncoxs_punishing_loam">
+<h2>DixonCox's Punishing Loam</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (9)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dryad]+[Arbor]">Dryad Arbor</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dark]+[Confidant]">Dark Confidant</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Gaddock]+[Teeg]">Gaddock Teeg</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Knight]+[of]+[the]+[Reliquary]">Knight of the Reliquary</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Tarmogoyf]">Tarmogoyf</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (10)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Burning]+[Wish]">Burning Wish</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Devastating]+[Dreams]">Devastating Dreams</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Green]+[Sun]+[Zenith]">Green Sun's Zenith</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Life]+[from]+[the]+[Loam]">Life from the Loam</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (6)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Abrupt]+[Decay]">Abrupt Decay</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Punishing]+[Fire]">Punishing Fire</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (8)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Chalice]+[of]+[the]+[Void]">Chalice of the Void</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mox]+[Diamond]">Mox Diamond</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (2)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sylvan]+[Library]">Sylvan Library</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (25)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Badlands]">Badlands</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Bayou]">Bayou</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Bojuka]+[Bog]">Bojuka Bog</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Forest]">Forest</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Forgotten]+[Cave]">Forgotten Cave</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Grove]+[of]+[the]+[Burnwillows]">Grove of the Burnwillows</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Karakas]">Karakas</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Maze]+[of]+[Ith]">Maze of Ith</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Nantuko]+[Monastery]">Nantuko Monastery</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Plateau]">Plateau</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Savannah]">Savannah</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Taiga]">Taiga</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Tranquil]+[Thicket]">Tranquil Thicket</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Wasteland]">Wasteland</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Wooded]+[Foothills]">Wooded Foothills</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (15)</h3>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Devastating]+[Dreams]">Devastating Dreams</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Life]+[from]+[the]+[Loam]">Life from the Loam</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dreadbore]">Dreadbore</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ethersworn]+[Canonist]">Ethersworn Canonist</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Maelstrom]+[Pulse]">Maelstrom Pulse</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Massacre]">Massacre</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Perish]">Perish</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Reverent]+[Silence]">Reverent Silence</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Shattering]+[Spree]">Shattering Spree</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Slaughter]+[Games]">Slaughter Games</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Thalia,]+[Guardian]+[of]+[Thraben]">Thalia, Guardian of Thraben</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Thoughtseize]">Thoughtseize</a></li>
+</ul>
+</div>
+</div>
+</div>
+</section>
 
   
   

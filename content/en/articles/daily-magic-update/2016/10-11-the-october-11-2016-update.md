@@ -118,110 +118,61 @@ That's right: *Magic* is invading all your favorite adult-ish cartoons. It only 
 
 Cash was just barely edged out this weekend at [Grand Prix Atlanta](/en/articles/event-coverage/undated/grand-prix-atlanta-2016) by Carlos Romão. With only two nonland cards in his deck that *weren't* one-ofs, Cash created a fabricate-heavy deck seeking to outcurve his opponents and drain them into oblivion with the help of [Kambal, Consul of Allocation](https://web.archive.org/web/20161011000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kambal%2C+Consul+of+Allocation).
 
-#### Cash Turner's White-Black Kaladesh Draft
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (15)
-
-1 [Kambal, Consul of Allocation](https://web.archive.org/web/20161011000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKambal,%5D+%5BConsul%5D+%5Bof%5D+%5BAllocation%5D) 1 [Aviary Mechanic](https://web.archive.org/web/20161011000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAviary%5D+%5BMechanic%5D) 1 [Gearshift Ace](https://web.archive.org/web/20161011000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGearshift%5D+%5BAce%5D) 1 [Glint-Sleeve Artisan](https://web.archive.org/web/20161011000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGlint-Sleeve%5D+%5BArtisan%5D) 1 [Herald of the Fair](https://web.archive.org/web/20161011000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHerald%5D+%5Bof%5D+%5Bthe%5D+%5BFair%5D) 1 [Propeller Pioneer](https://web.archive.org/web/20161011000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPropeller%5D+%5BPioneer%5D) 1 [Skyswirl Harrier](https://web.archive.org/web/20161011000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkyswirl%5D+%5BHarrier%5D) 1 [Visionary Augmenter](https://web.archive.org/web/20161011000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVisionary%5D+%5BAugmenter%5D) 1 [Ambitious Aetherborn](https://web.archive.org/web/20161011000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAmbitious%5D+%5BAetherborn%5D) 1 [Dukhara Scavenger](https://web.archive.org/web/20161011000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDukhara%5D+%5BScavenger%5D) 1 [Foundry Screecher](https://web.archive.org/web/20161011000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFoundry%5D+%5BScreecher%5D) 1 [Accomplished Automaton](https://web.archive.org/web/20161011000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAccomplished%5D+%5BAutomaton%5D) 1 [Filigree Familiar](https://web.archive.org/web/20161011000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFiligree%5D+%5BFamiliar%5D) 1 [Iron League Steed](https://web.archive.org/web/20161011000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIron%5D+%5BLeague%5D+%5BSteed%5D) 1 [Snare Thopter](https://web.archive.org/web/20161011000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSnare%5D+%5BThopter%5D) 
-
-##### Sorcery (2)
-
-2 [Die Young](https://web.archive.org/web/20161011000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDie%5D+%5BYoung%5D) 
-
-##### Instant (3)
-
-1 [Built to Last](https://web.archive.org/web/20161011000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBuilt%5D+%5Bto%5D+%5BLast%5D) 1 [Impeccable Timing](https://web.archive.org/web/20161011000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BImpeccable%5D+%5BTiming%5D) 1 [Rush of Vitality](https://web.archive.org/web/20161011000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRush%5D+%5Bof%5D+%5BVitality%5D) 
-
-##### Artifact (3)
-
-2 [Inventor's Goggles](https://web.archive.org/web/20161011000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInventor%5D+%5BGoggles%5D) 1 [Key to the City](https://web.archive.org/web/20161011000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKey%5D+%5Bto%5D+%5Bthe%5D+%5BCity%5D) 
-
-##### Land (17)
-
-10 [Plains](https://web.archive.org/web/20161011000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 7 [Swamp](https://web.archive.org/web/20161011000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 
-
-40 Cards 
-
-##### White (9)
-
-1 [Aviary Mechanic](https://web.archive.org/web/20161011000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAviary%5D+%5BMechanic%5D) 1 [Gearshift Ace](https://web.archive.org/web/20161011000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGearshift%5D+%5BAce%5D) 1 [Glint-Sleeve Artisan](https://web.archive.org/web/20161011000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGlint-Sleeve%5D+%5BArtisan%5D) 1 [Herald of the Fair](https://web.archive.org/web/20161011000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHerald%5D+%5Bof%5D+%5Bthe%5D+%5BFair%5D) 1 [Propeller Pioneer](https://web.archive.org/web/20161011000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPropeller%5D+%5BPioneer%5D) 1 [Skyswirl Harrier](https://web.archive.org/web/20161011000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkyswirl%5D+%5BHarrier%5D) 1 [Visionary Augmenter](https://web.archive.org/web/20161011000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVisionary%5D+%5BAugmenter%5D) 1 [Built to Last](https://web.archive.org/web/20161011000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBuilt%5D+%5Bto%5D+%5BLast%5D) 1 [Impeccable Timing](https://web.archive.org/web/20161011000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BImpeccable%5D+%5BTiming%5D) 
-
-##### Black (6)
-
-1 [Ambitious Aetherborn](https://web.archive.org/web/20161011000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAmbitious%5D+%5BAetherborn%5D) 1 [Dukhara Scavenger](https://web.archive.org/web/20161011000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDukhara%5D+%5BScavenger%5D) 1 [Foundry Screecher](https://web.archive.org/web/20161011000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFoundry%5D+%5BScreecher%5D) 2 [Die Young](https://web.archive.org/web/20161011000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDie%5D+%5BYoung%5D) 1 [Rush of Vitality](https://web.archive.org/web/20161011000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRush%5D+%5Bof%5D+%5BVitality%5D) 
-
-##### Multi colored (1)
-
-1 [Kambal, Consul of Allocation](https://web.archive.org/web/20161011000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKambal,%5D+%5BConsul%5D+%5Bof%5D+%5BAllocation%5D) 
-
-##### Colorless (24)
-
-1 [Accomplished Automaton](https://web.archive.org/web/20161011000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAccomplished%5D+%5BAutomaton%5D) 1 [Filigree Familiar](https://web.archive.org/web/20161011000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFiligree%5D+%5BFamiliar%5D) 1 [Iron League Steed](https://web.archive.org/web/20161011000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIron%5D+%5BLeague%5D+%5BSteed%5D) 1 [Snare Thopter](https://web.archive.org/web/20161011000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSnare%5D+%5BThopter%5D) 2 [Inventor's Goggles](https://web.archive.org/web/20161011000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInventor%5D+%5BGoggles%5D) 1 [Key to the City](https://web.archive.org/web/20161011000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKey%5D+%5Bto%5D+%5Bthe%5D+%5BCity%5D) 10 [Plains](https://web.archive.org/web/20161011000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 7 [Swamp](https://web.archive.org/web/20161011000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 
-
-40 Cards 
-
-##### 1 (3)
-
-1 [Built to Last](https://web.archive.org/web/20161011000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBuilt%5D+%5Bto%5D+%5BLast%5D) 2 [Inventor's Goggles](https://web.archive.org/web/20161011000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInventor%5D+%5BGoggles%5D) 
-
-##### 2 (7)
-
-1 [Aviary Mechanic](https://web.archive.org/web/20161011000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAviary%5D+%5BMechanic%5D) 1 [Gearshift Ace](https://web.archive.org/web/20161011000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGearshift%5D+%5BAce%5D) 2 [Die Young](https://web.archive.org/web/20161011000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDie%5D+%5BYoung%5D) 1 [Impeccable Timing](https://web.archive.org/web/20161011000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BImpeccable%5D+%5BTiming%5D) 1 [Rush of Vitality](https://web.archive.org/web/20161011000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRush%5D+%5Bof%5D+%5BVitality%5D) 1 [Key to the City](https://web.archive.org/web/20161011000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKey%5D+%5Bto%5D+%5Bthe%5D+%5BCity%5D) 
-
-##### 3 (5)
-
-1 [Kambal, Consul of Allocation](https://web.archive.org/web/20161011000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKambal,%5D+%5BConsul%5D+%5Bof%5D+%5BAllocation%5D) 1 [Glint-Sleeve Artisan](https://web.archive.org/web/20161011000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGlint-Sleeve%5D+%5BArtisan%5D) 1 [Herald of the Fair](https://web.archive.org/web/20161011000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHerald%5D+%5Bof%5D+%5Bthe%5D+%5BFair%5D) 1 [Foundry Screecher](https://web.archive.org/web/20161011000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFoundry%5D+%5BScreecher%5D) 1 [Filigree Familiar](https://web.archive.org/web/20161011000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFiligree%5D+%5BFamiliar%5D) 
-
-##### 4 (4)
-
-1 [Propeller Pioneer](https://web.archive.org/web/20161011000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPropeller%5D+%5BPioneer%5D) 1 [Visionary Augmenter](https://web.archive.org/web/20161011000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVisionary%5D+%5BAugmenter%5D) 1 [Iron League Steed](https://web.archive.org/web/20161011000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIron%5D+%5BLeague%5D+%5BSteed%5D) 1 [Snare Thopter](https://web.archive.org/web/20161011000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSnare%5D+%5BThopter%5D) 
-
-##### 5 (2)
-
-1 [Skyswirl Harrier](https://web.archive.org/web/20161011000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkyswirl%5D+%5BHarrier%5D) 1 [Ambitious Aetherborn](https://web.archive.org/web/20161011000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAmbitious%5D+%5BAetherborn%5D) 
-
-##### 6 (1)
-
-1 [Dukhara Scavenger](https://web.archive.org/web/20161011000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDukhara%5D+%5BScavenger%5D) 
-
-##### 7 (1)
-
-1 [Accomplished Automaton](https://web.archive.org/web/20161011000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAccomplished%5D+%5BAutomaton%5D) 
-
-23 Cards 
-
-##### Common (33)
-
-1 [Aviary Mechanic](https://web.archive.org/web/20161011000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAviary%5D+%5BMechanic%5D) 1 [Glint-Sleeve Artisan](https://web.archive.org/web/20161011000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGlint-Sleeve%5D+%5BArtisan%5D) 1 [Herald of the Fair](https://web.archive.org/web/20161011000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHerald%5D+%5Bof%5D+%5Bthe%5D+%5BFair%5D) 1 [Propeller Pioneer](https://web.archive.org/web/20161011000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPropeller%5D+%5BPioneer%5D) 1 [Skyswirl Harrier](https://web.archive.org/web/20161011000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkyswirl%5D+%5BHarrier%5D) 1 [Ambitious Aetherborn](https://web.archive.org/web/20161011000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAmbitious%5D+%5BAetherborn%5D) 1 [Dukhara Scavenger](https://web.archive.org/web/20161011000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDukhara%5D+%5BScavenger%5D) 1 [Foundry Screecher](https://web.archive.org/web/20161011000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFoundry%5D+%5BScreecher%5D) 1 [Accomplished Automaton](https://web.archive.org/web/20161011000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAccomplished%5D+%5BAutomaton%5D) 2 [Die Young](https://web.archive.org/web/20161011000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDie%5D+%5BYoung%5D) 1 [Built to Last](https://web.archive.org/web/20161011000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBuilt%5D+%5Bto%5D+%5BLast%5D) 1 [Impeccable Timing](https://web.archive.org/web/20161011000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BImpeccable%5D+%5BTiming%5D) 1 [Rush of Vitality](https://web.archive.org/web/20161011000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRush%5D+%5Bof%5D+%5BVitality%5D) 2 [Inventor's Goggles](https://web.archive.org/web/20161011000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInventor%5D+%5BGoggles%5D) 10 [Plains](https://web.archive.org/web/20161011000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 7 [Swamp](https://web.archive.org/web/20161011000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 
-
-##### Uncommon (5)
-
-1 [Gearshift Ace](https://web.archive.org/web/20161011000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGearshift%5D+%5BAce%5D) 1 [Visionary Augmenter](https://web.archive.org/web/20161011000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVisionary%5D+%5BAugmenter%5D) 1 [Filigree Familiar](https://web.archive.org/web/20161011000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFiligree%5D+%5BFamiliar%5D) 1 [Iron League Steed](https://web.archive.org/web/20161011000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIron%5D+%5BLeague%5D+%5BSteed%5D) 1 [Snare Thopter](https://web.archive.org/web/20161011000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSnare%5D+%5BThopter%5D) 
-
-##### Rare (2)
-
-1 [Kambal, Consul of Allocation](https://web.archive.org/web/20161011000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKambal,%5D+%5BConsul%5D+%5Bof%5D+%5BAllocation%5D) 1 [Key to the City](https://web.archive.org/web/20161011000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKey%5D+%5Bto%5D+%5Bthe%5D+%5BCity%5D) 
-
-40 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Kambal%2C+Consul+of+Allocation)
-
-[Deal Another Hand](https://web.archive.org/web/20161011000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Filigree+Familiar)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Plains)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Herald+of+the+Fair)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Skyswirl+Harrier)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Snare+Thopter)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Iron+League+Steed)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Plains)
-
-a:23:{i:0;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:28:"Kambal, Consul of Allocation";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Aviary Mechanic";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Gearshift Ace";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Glint-Sleeve Artisan";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Herald of the Fair";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Propeller Pioneer";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Skyswirl Harrier";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Visionary Augmenter";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Ambitious Aetherborn";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Dukhara Scavenger";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Foundry Screecher";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:22:"Accomplished Automaton";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Filigree Familiar";s:22:"field\_card\_image\_front";a:0:{}}}i:13;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Iron League Steed";s:22:"field\_card\_image\_front";a:0:{}}}i:14;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Snare Thopter";s:22:"field\_card\_image\_front";a:0:{}}}i:15;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Die Young";s:22:"field\_card\_image\_front";a:0:{}}}i:16;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Built to Last";s:22:"field\_card\_image\_front";a:0:{}}}i:17;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Impeccable Timing";s:22:"field\_card\_image\_front";a:0:{}}}i:18;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Rush of Vitality";s:22:"field\_card\_image\_front";a:0:{}}}i:19;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Inventor's Goggles";s:22:"field\_card\_image\_front";a:0:{}}}i:20;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Key to the City";s:22:"field\_card\_image\_front";a:0:{}}}i:21;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"10";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Plains";s:22:"field\_card\_image\_front";a:0:{}}}i:22;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"7";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:5:"Swamp";s:22:"field\_card\_image\_front";a:0:{}}}}
+<section class="archive-deck" data-deck id="cash_turners_white-black_kaladesh_draft">
+<h2>Cash Turner's White-Black Kaladesh Draft</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (40)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (15)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKambal,%5D+%5BConsul%5D+%5Bof%5D+%5BAllocation%5D">Kambal, Consul of Allocation</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAviary%5D+%5BMechanic%5D">Aviary Mechanic</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGearshift%5D+%5BAce%5D">Gearshift Ace</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGlint-Sleeve%5D+%5BArtisan%5D">Glint-Sleeve Artisan</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHerald%5D+%5Bof%5D+%5Bthe%5D+%5BFair%5D">Herald of the Fair</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPropeller%5D+%5BPioneer%5D">Propeller Pioneer</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkyswirl%5D+%5BHarrier%5D">Skyswirl Harrier</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVisionary%5D+%5BAugmenter%5D">Visionary Augmenter</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAmbitious%5D+%5BAetherborn%5D">Ambitious Aetherborn</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDukhara%5D+%5BScavenger%5D">Dukhara Scavenger</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFoundry%5D+%5BScreecher%5D">Foundry Screecher</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAccomplished%5D+%5BAutomaton%5D">Accomplished Automaton</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFiligree%5D+%5BFamiliar%5D">Filigree Familiar</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIron%5D+%5BLeague%5D+%5BSteed%5D">Iron League Steed</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSnare%5D+%5BThopter%5D">Snare Thopter</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (2)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDie%5D+%5BYoung%5D">Die Young</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (3)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBuilt%5D+%5Bto%5D+%5BLast%5D">Built to Last</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BImpeccable%5D+%5BTiming%5D">Impeccable Timing</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRush%5D+%5Bof%5D+%5BVitality%5D">Rush of Vitality</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (3)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInventor%5D+%5BGoggles%5D">Inventor's Goggles</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKey%5D+%5Bto%5D+%5Bthe%5D+%5BCity%5D">Key to the City</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (17)</h4>
+<ul>
+<li data-quantity="10"><span class="archive-deck-quantity">10</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D">Plains</a></li>
+<li data-quantity="7"><span class="archive-deck-quantity">7</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D">Swamp</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>

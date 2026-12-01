@@ -80,137 +80,86 @@ A few weeks ago, I received an email about an exciting and incredibly ambitious 
 
 That's certainly one of the most creative concepts I've heard in a while, and I was interested to see the execution. The deck turned out to be even more awesome than I had imagined. Here's the current list.
 
-#### Untitled DDrew Bobulsky's Endless Possibilities: Show Yourself Outeck
-
-##### 
-
-![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png)![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (13)
-
-4 [Arbor Elf](https://web.archive.org/web/20131104000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArbor%5D+%5BElf%5D) 1 [Elf Replica](https://web.archive.org/web/20131104000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElf%5D+%5BReplica%5D) 4 [Metalworker](https://web.archive.org/web/20131104000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMetalworker%5D) 2 [Priest of Titania](https://web.archive.org/web/20131104000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPriest%5D+%5Bof%5D+%5BTitania%5D) 2 [Voltaic Construct](https://web.archive.org/web/20131104000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVoltaic%5D+%5BConstruct%5D)
-
-##### Sorcery (8)
-
-4 [Channel](https://web.archive.org/web/20131104000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChannel%5D) 4 [Genesis Wave](https://web.archive.org/web/20131104000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGenesis%5D+%5BWave%5D)
-
-##### Instant (1)
-
-1 [Research // Development](https://web.archive.org/web/20131104000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BResearch%5D+%5B&%5D+%5BDevelopment%5D)
-
-##### Artifact (23)
-
-4 [Chromatic Sphere](https://web.archive.org/web/20131104000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChromatic%5D+%5BSphere%5D) 4 [Chromatic Star](https://web.archive.org/web/20131104000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChromatic%5D+%5BStar%5D) 4 [Elixir of Immortality](https://web.archive.org/web/20131104000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElixir%5D+%5Bof%5D+%5BImmortality%5D) 1 [Mycosynth Lattice](https://web.archive.org/web/20131104000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMycosynth%5D+%5BLattice%5D) 4 [Sol Ring](https://web.archive.org/web/20131104000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSol%5D+%5BRing%5D) 4 [Staff of Domination](https://web.archive.org/web/20131104000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStaff%5D+%5Bof%5D+%5BDomination%5D) 2 [Voltaic Key](https://web.archive.org/web/20131104000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVoltaic%5D+%5BKey%5D)
-
-##### Enchantment (4)
-
-4 [Wild Growth](https://web.archive.org/web/20131104000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWild%5D+%5BGrowth%5D)
-
-##### Land (11)
-
-9 [Forest](https://web.archive.org/web/20131104000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 1 [Gaea's Cradle](https://web.archive.org/web/20131104000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGaea%5D+%5BCradle%5D) 1 [Tolarian Academy](https://web.archive.org/web/20131104000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTolarian%5D+%5BAcademy%5D)
-
-60 Cards
-
-##### Sideboard (15)
-
-1 [Cast Through Time](https://web.archive.org/web/20131104000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCast%5D+%5BThrough%5D+%5BTime%5D) 1 [Channel the Suns](https://web.archive.org/web/20131104000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChannel%5D+%5Bthe%5D+%5BSuns%5D) 1 [Decree of Annihilation](https://web.archive.org/web/20131104000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDecree%5D+%5Bof%5D+%5BAnnihilation%5D) 1 [Donate](https://web.archive.org/web/20131104000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDonate%5D) 1 [Door to Nothingness](https://web.archive.org/web/20131104000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDoor%5D+%5Bto%5D+%5BNothingness%5D) 1 [Hive Mind](https://web.archive.org/web/20131104000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHive%5D+%5BMind%5D) 1 [Lich's Mirror](https://web.archive.org/web/20131104000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLich%5D+%5BMirror%5D) 1 [Mirror of Fate](https://web.archive.org/web/20131104000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMirror%5D+%5Bof%5D+%5BFate%5D) 2 [Oblivion Ring](https://web.archive.org/web/20131104000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOblivion%5D+%5BRing%5D) 1 [Omen Machine](https://web.archive.org/web/20131104000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOmen%5D+%5BMachine%5D) 1 [Paradigm Shift](https://web.archive.org/web/20131104000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BParadigm%5D+%5BShift%5D) 1 [Twiddle](https://web.archive.org/web/20131104000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTwiddle%5D) 1 [Upwelling](https://web.archive.org/web/20131104000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUpwelling%5D) 1 [Vedalken Orrery](https://web.archive.org/web/20131104000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVedalken%5D+%5BOrrery%5D)
-
-##### White (2)
-
-2 [Oblivion Ring](https://web.archive.org/web/20131104000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOblivion%5D+%5BRing%5D)
-
-##### Blue (5)
-
-1 [Cast Through Time](https://web.archive.org/web/20131104000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCast%5D+%5BThrough%5D+%5BTime%5D) 1 [Donate](https://web.archive.org/web/20131104000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDonate%5D) 1 [Hive Mind](https://web.archive.org/web/20131104000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHive%5D+%5BMind%5D) 1 [Paradigm Shift](https://web.archive.org/web/20131104000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BParadigm%5D+%5BShift%5D) 1 [Twiddle](https://web.archive.org/web/20131104000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTwiddle%5D)
-
-##### Red (1)
-
-1 [Decree of Annihilation](https://web.archive.org/web/20131104000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDecree%5D+%5Bof%5D+%5BAnnihilation%5D)
-
-##### Green (20)
-
-4 [Arbor Elf](https://web.archive.org/web/20131104000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArbor%5D+%5BElf%5D) 2 [Priest of Titania](https://web.archive.org/web/20131104000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPriest%5D+%5Bof%5D+%5BTitania%5D) 4 [Channel](https://web.archive.org/web/20131104000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChannel%5D) 4 [Genesis Wave](https://web.archive.org/web/20131104000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGenesis%5D+%5BWave%5D) 4 [Wild Growth](https://web.archive.org/web/20131104000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWild%5D+%5BGrowth%5D) 1 [Channel the Suns](https://web.archive.org/web/20131104000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChannel%5D+%5Bthe%5D+%5BSuns%5D) 1 [Upwelling](https://web.archive.org/web/20131104000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUpwelling%5D)
-
-##### Multi colored (1)
-
-1 [Research // Development](https://web.archive.org/web/20131104000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BResearch%5D+%5B&%5D+%5BDevelopment%5D)
-
-##### Colorless (46)
-
-9 [Forest](https://web.archive.org/web/20131104000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 1 [Gaea's Cradle](https://web.archive.org/web/20131104000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGaea%5D+%5BCradle%5D) 1 [Tolarian Academy](https://web.archive.org/web/20131104000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTolarian%5D+%5BAcademy%5D) 1 [Elf Replica](https://web.archive.org/web/20131104000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElf%5D+%5BReplica%5D) 4 [Metalworker](https://web.archive.org/web/20131104000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMetalworker%5D) 2 [Voltaic Construct](https://web.archive.org/web/20131104000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVoltaic%5D+%5BConstruct%5D) 4 [Chromatic Sphere](https://web.archive.org/web/20131104000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChromatic%5D+%5BSphere%5D) 4 [Chromatic Star](https://web.archive.org/web/20131104000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChromatic%5D+%5BStar%5D) 4 [Elixir of Immortality](https://web.archive.org/web/20131104000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElixir%5D+%5Bof%5D+%5BImmortality%5D) 1 [Mycosynth Lattice](https://web.archive.org/web/20131104000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMycosynth%5D+%5BLattice%5D) 4 [Sol Ring](https://web.archive.org/web/20131104000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSol%5D+%5BRing%5D) 4 [Staff of Domination](https://web.archive.org/web/20131104000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStaff%5D+%5Bof%5D+%5BDomination%5D) 2 [Voltaic Key](https://web.archive.org/web/20131104000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVoltaic%5D+%5BKey%5D) 1 [Door to Nothingness](https://web.archive.org/web/20131104000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDoor%5D+%5Bto%5D+%5BNothingness%5D) 1 [Lich's Mirror](https://web.archive.org/web/20131104000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLich%5D+%5BMirror%5D) 1 [Mirror of Fate](https://web.archive.org/web/20131104000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMirror%5D+%5Bof%5D+%5BFate%5D) 1 [Omen Machine](https://web.archive.org/web/20131104000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOmen%5D+%5BMachine%5D) 1 [Vedalken Orrery](https://web.archive.org/web/20131104000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVedalken%5D+%5BOrrery%5D)
-
-75 Cards
-
-##### 1 (27)
-
-4 [Arbor Elf](https://web.archive.org/web/20131104000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArbor%5D+%5BElf%5D) 4 [Chromatic Sphere](https://web.archive.org/web/20131104000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChromatic%5D+%5BSphere%5D) 4 [Chromatic Star](https://web.archive.org/web/20131104000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChromatic%5D+%5BStar%5D) 4 [Elixir of Immortality](https://web.archive.org/web/20131104000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElixir%5D+%5Bof%5D+%5BImmortality%5D) 4 [Sol Ring](https://web.archive.org/web/20131104000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSol%5D+%5BRing%5D) 2 [Voltaic Key](https://web.archive.org/web/20131104000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVoltaic%5D+%5BKey%5D) 4 [Wild Growth](https://web.archive.org/web/20131104000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWild%5D+%5BGrowth%5D) 1 [Twiddle](https://web.archive.org/web/20131104000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTwiddle%5D)
-
-##### 2 (8)
-
-2 [Priest of Titania](https://web.archive.org/web/20131104000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPriest%5D+%5Bof%5D+%5BTitania%5D) 4 [Channel](https://web.archive.org/web/20131104000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChannel%5D) 1 [Research // Development](https://web.archive.org/web/20131104000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BResearch%5D+%5B&%5D+%5BDevelopment%5D) 1 [Paradigm Shift](https://web.archive.org/web/20131104000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BParadigm%5D+%5BShift%5D)
-
-##### 3 (16)
-
-1 [Elf Replica](https://web.archive.org/web/20131104000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElf%5D+%5BReplica%5D) 4 [Metalworker](https://web.archive.org/web/20131104000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMetalworker%5D) 4 [Staff of Domination](https://web.archive.org/web/20131104000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStaff%5D+%5Bof%5D+%5BDomination%5D) 4 [Genesis Wave](https://web.archive.org/web/20131104000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGenesis%5D+%5BWave%5D) 1 [Donate](https://web.archive.org/web/20131104000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDonate%5D) 2 [Oblivion Ring](https://web.archive.org/web/20131104000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOblivion%5D+%5BRing%5D)
-
-##### 4 (5)
-
-2 [Voltaic Construct](https://web.archive.org/web/20131104000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVoltaic%5D+%5BConstruct%5D) 1 [Channel the Suns](https://web.archive.org/web/20131104000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChannel%5D+%5Bthe%5D+%5BSuns%5D) 1 [Upwelling](https://web.archive.org/web/20131104000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUpwelling%5D) 1 [Vedalken Orrery](https://web.archive.org/web/20131104000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVedalken%5D+%5BOrrery%5D)
-
-##### 5 (3)
-
-1 [Door to Nothingness](https://web.archive.org/web/20131104000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDoor%5D+%5Bto%5D+%5BNothingness%5D) 1 [Lich's Mirror](https://web.archive.org/web/20131104000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLich%5D+%5BMirror%5D) 1 [Mirror of Fate](https://web.archive.org/web/20131104000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMirror%5D+%5Bof%5D+%5BFate%5D)
-
-##### 6 (3)
-
-1 [Mycosynth Lattice](https://web.archive.org/web/20131104000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMycosynth%5D+%5BLattice%5D) 1 [Hive Mind](https://web.archive.org/web/20131104000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHive%5D+%5BMind%5D) 1 [Omen Machine](https://web.archive.org/web/20131104000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOmen%5D+%5BMachine%5D)
-
-##### 7 (1)
-
-1 [Cast Through Time](https://web.archive.org/web/20131104000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCast%5D+%5BThrough%5D+%5BTime%5D)
-
-##### 10 (1)
-
-1 [Decree of Annihilation](https://web.archive.org/web/20131104000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDecree%5D+%5Bof%5D+%5BAnnihilation%5D)
-
-64 Cards
-
-##### Common (29)
-
-9 [Forest](https://web.archive.org/web/20131104000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 4 [Arbor Elf](https://web.archive.org/web/20131104000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArbor%5D+%5BElf%5D) 1 [Elf Replica](https://web.archive.org/web/20131104000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElf%5D+%5BReplica%5D) 2 [Priest of Titania](https://web.archive.org/web/20131104000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPriest%5D+%5Bof%5D+%5BTitania%5D) 4 [Chromatic Sphere](https://web.archive.org/web/20131104000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChromatic%5D+%5BSphere%5D) 4 [Chromatic Star](https://web.archive.org/web/20131104000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChromatic%5D+%5BStar%5D) 4 [Wild Growth](https://web.archive.org/web/20131104000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWild%5D+%5BGrowth%5D) 1 [Twiddle](https://web.archive.org/web/20131104000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTwiddle%5D)
-
-##### Uncommon (15)
-
-2 [Voltaic Construct](https://web.archive.org/web/20131104000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVoltaic%5D+%5BConstruct%5D) 4 [Elixir of Immortality](https://web.archive.org/web/20131104000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElixir%5D+%5Bof%5D+%5BImmortality%5D) 4 [Sol Ring](https://web.archive.org/web/20131104000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSol%5D+%5BRing%5D) 2 [Voltaic Key](https://web.archive.org/web/20131104000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVoltaic%5D+%5BKey%5D) 1 [Channel the Suns](https://web.archive.org/web/20131104000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChannel%5D+%5Bthe%5D+%5BSuns%5D) 2 [Oblivion Ring](https://web.archive.org/web/20131104000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOblivion%5D+%5BRing%5D)
-
-##### Rare (22)
-
-1 [Gaea's Cradle](https://web.archive.org/web/20131104000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGaea%5D+%5BCradle%5D) 4 [Metalworker](https://web.archive.org/web/20131104000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMetalworker%5D) 4 [Staff of Domination](https://web.archive.org/web/20131104000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStaff%5D+%5Bof%5D+%5BDomination%5D) 4 [Genesis Wave](https://web.archive.org/web/20131104000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGenesis%5D+%5BWave%5D) 1 [Research // Development](https://web.archive.org/web/20131104000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BResearch%5D+%5B&%5D+%5BDevelopment%5D) 1 [Donate](https://web.archive.org/web/20131104000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDonate%5D) 1 [Door to Nothingness](https://web.archive.org/web/20131104000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDoor%5D+%5Bto%5D+%5BNothingness%5D) 1 [Hive Mind](https://web.archive.org/web/20131104000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHive%5D+%5BMind%5D) 1 [Mirror of Fate](https://web.archive.org/web/20131104000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMirror%5D+%5Bof%5D+%5BFate%5D) 1 [Omen Machine](https://web.archive.org/web/20131104000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOmen%5D+%5BMachine%5D) 1 [Paradigm Shift](https://web.archive.org/web/20131104000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BParadigm%5D+%5BShift%5D) 1 [Upwelling](https://web.archive.org/web/20131104000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUpwelling%5D) 1 [Vedalken Orrery](https://web.archive.org/web/20131104000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVedalken%5D+%5BOrrery%5D)
-
-##### Mythic (9)
-
-1 [Tolarian Academy](https://web.archive.org/web/20131104000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTolarian%5D+%5BAcademy%5D) 1 [Mycosynth Lattice](https://web.archive.org/web/20131104000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMycosynth%5D+%5BLattice%5D) 4 [Channel](https://web.archive.org/web/20131104000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChannel%5D) 1 [Cast Through Time](https://web.archive.org/web/20131104000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCast%5D+%5BThrough%5D+%5BTime%5D) 1 [Decree of Annihilation](https://web.archive.org/web/20131104000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDecree%5D+%5Bof%5D+%5BAnnihilation%5D) 1 [Lich's Mirror](https://web.archive.org/web/20131104000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLich%5D+%5BMirror%5D)
-
-75 Cards
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-
-[Deal Another Hand](https://web.archive.org/web/20131104000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Channel)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Wild+Growth)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Voltaic+Construct)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Voltaic+Construct)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Sol+Ring)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Sol+Ring)
-
-a:33:{i:0;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Forest";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"9";}i:1;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Gaea's Cradle";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";}i:2;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Tolarian Academy";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";}i:3;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Arbor Elf";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:4;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Elf Replica";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:5;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Metalworker";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:6;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Priest of Titania";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";}i:7;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Voltaic Construct";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";}i:8;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Chromatic Sphere";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"4";}i:9;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Chromatic Star";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"4";}i:10;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:21:"Elixir of Immortality";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"4";}i:11;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Mycosynth Lattice";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"1";}i:12;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Sol Ring";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"4";}i:13;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Staff of Domination";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"4";}i:14;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Voltaic Key";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"2";}i:15;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:7:"Channel";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";}i:16;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Genesis Wave";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";}i:17;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:23:"Research // Development";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";}i:18;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Wild Growth";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"4";}i:19;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Cast Through Time";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:11:"enchantment";s:10:"deck\_count";i:0;}i:20;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Channel the Suns";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";i:0;}i:21;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:22:"Decree of Annihilation";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";i:0;}i:22;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Donate";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";i:0;}i:23;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Door to Nothingness";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"artifact";s:10:"deck\_count";i:0;}i:24;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Hive Mind";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:11:"enchantment";s:10:"deck\_count";i:0;}i:25;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Lich's Mirror";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"artifact";s:10:"deck\_count";i:0;}i:26;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Mirror of Fate";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"artifact";s:10:"deck\_count";i:0;}i:27;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Oblivion Ring";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:11:"enchantment";s:10:"deck\_count";i:0;}i:28;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Omen Machine";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"artifact";s:10:"deck\_count";i:0;}i:29;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Paradigm Shift";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";i:0;}i:30;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:7:"Twiddle";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";i:0;}i:31;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Upwelling";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:11:"enchantment";s:10:"deck\_count";i:0;}i:32;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Vedalken Orrery";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"artifact";s:10:"deck\_count";i:0;}}
+<section class="archive-deck" data-deck id="untitled_ddrew_bobulskys_endless_possibilities_show_yourself_outeck">
+<h2>Untitled DDrew Bobulsky's Endless Possibilities: Show Yourself Outeck</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (13)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArbor%5D+%5BElf%5D">Arbor Elf</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElf%5D+%5BReplica%5D">Elf Replica</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMetalworker%5D">Metalworker</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPriest%5D+%5Bof%5D+%5BTitania%5D">Priest of Titania</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVoltaic%5D+%5BConstruct%5D">Voltaic Construct</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (8)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChannel%5D">Channel</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGenesis%5D+%5BWave%5D">Genesis Wave</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (1)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BResearch%5D+%5B&amp;%5D+%5BDevelopment%5D">Research // Development</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (23)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChromatic%5D+%5BSphere%5D">Chromatic Sphere</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChromatic%5D+%5BStar%5D">Chromatic Star</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElixir%5D+%5Bof%5D+%5BImmortality%5D">Elixir of Immortality</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMycosynth%5D+%5BLattice%5D">Mycosynth Lattice</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSol%5D+%5BRing%5D">Sol Ring</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStaff%5D+%5Bof%5D+%5BDomination%5D">Staff of Domination</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVoltaic%5D+%5BKey%5D">Voltaic Key</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWild%5D+%5BGrowth%5D">Wild Growth</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (11)</h4>
+<ul>
+<li data-quantity="9"><span class="archive-deck-quantity">9</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D">Forest</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGaea%5D+%5BCradle%5D">Gaea's Cradle</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTolarian%5D+%5BAcademy%5D">Tolarian Academy</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (15)</h3>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCast%5D+%5BThrough%5D+%5BTime%5D">Cast Through Time</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChannel%5D+%5Bthe%5D+%5BSuns%5D">Channel the Suns</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDecree%5D+%5Bof%5D+%5BAnnihilation%5D">Decree of Annihilation</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDonate%5D">Donate</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDoor%5D+%5Bto%5D+%5BNothingness%5D">Door to Nothingness</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHive%5D+%5BMind%5D">Hive Mind</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLich%5D+%5BMirror%5D">Lich's Mirror</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMirror%5D+%5Bof%5D+%5BFate%5D">Mirror of Fate</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOblivion%5D+%5BRing%5D">Oblivion Ring</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOmen%5D+%5BMachine%5D">Omen Machine</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BParadigm%5D+%5BShift%5D">Paradigm Shift</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTwiddle%5D">Twiddle</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUpwelling%5D">Upwelling</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVedalken%5D+%5BOrrery%5D">Vedalken Orrery</a></li>
+</ul>
+</div>
+</div>
+</div>
+</section>
 
   
  

@@ -109,7 +109,33 @@ Below, you'll find the latest packets and cards that have been added. Each packe
 
 *Note: Card images displayed in the packet lists below may be of versions not present in this product. These packet lists are not card-for-card product displays but rather are representive of the cards you can find in each packet.*
 
-1 Crawling Chorus 1 Incisor Glider 1 Jawbone Duelist 1 Annex Sentry 1 Flensing Raptor 1 Porcelain Zealot 1 Indoctrination Attendant 1 Basilica Shepherd 1 Norn's Wellspring 1 Ossification 1 Compleat Devotion 1 Gate to the Citadel
+<section class="archive-deck" data-deck>
+<h2>Compleat</h2>
+<p class="archive-deck-subtitle">Jump In</p>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (12)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Crawling+Chorus">Crawling Chorus</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Incisor+Glider">Incisor Glider</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Jawbone+Duelist">Jawbone Duelist</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Annex+Sentry">Annex Sentry</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Flensing+Raptor">Flensing Raptor</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Porcelain+Zealot">Porcelain Zealot</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Indoctrination+Attendant">Indoctrination Attendant</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Basilica+Shepherd">Basilica Shepherd</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Norn%27s+Wellspring">Norn's Wellspring</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Ossification">Ossification</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Compleat+Devotion">Compleat Devotion</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Gate+to+the+Citadel">Gate to the Citadel</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 | Card | Appears | Card | Appears | Card | Appears |
 | --- | --- | --- | --- | --- | --- |
@@ -118,7 +144,33 @@ Below, you'll find the latest packets and cards that have been added. Each packe
 | Norn's Wellspring | 80% | Elesh Norn, Mother of Machines | 20% | - | - |
 | Compleat Devotion | 50% | Charge of the Mites | 50% | - | - |
 
-1 Escaped Experiment 1 Malcator's Watcher 1 Unctus, Grand Metatect 1 Unctus's Retrofitter 1 Chrome Prowler 1 Transplant Theorist 1 Quicksilver Fisher 1 Font of Progress 1 Surgical Skullbomb 1 Mesmerizing Dose 1 Tamiyo's Logbook 1 Gate to Seatower
+<section class="archive-deck" data-deck>
+<h2>Science</h2>
+<p class="archive-deck-subtitle">Jump In</p>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (12)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Escaped+Experiment">Escaped Experiment</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Malcator%27s+Watcher">Malcator's Watcher</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Unctus%2C+Grand+Metatect">Unctus, Grand Metatect</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Unctus%27s+Retrofitter">Unctus's Retrofitter</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Chrome+Prowler">Chrome Prowler</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Transplant+Theorist">Transplant Theorist</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Quicksilver+Fisher">Quicksilver Fisher</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Font+of+Progress">Font of Progress</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Surgical+Skullbomb">Surgical Skullbomb</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Mesmerizing+Dose">Mesmerizing Dose</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Tamiyo%27s+Logbook">Tamiyo's Logbook</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Gate+to+Seatower">Gate to Seatower</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 | Card | Appears | Card | Appears | Card | Appears |
 | --- | --- | --- | --- | --- | --- |
@@ -127,7 +179,33 @@ Below, you'll find the latest packets and cards that have been added. Each packe
 | Surgical Skullbomb | 50% | Prophetic Prism | 50% | - | - |
 | Tamiyo's Logbook | 50% | Mysterious Tome | 50% | - | - |
 
-1 Dross Skullbomb 1 Blightbelly Rat 1 Vraan, Executioner Thane 1 Cutthroat Centurion 1 Stinging Hivemaster 1 Testament Bearer 1 Necrosquito 1 Nimraiser Paladin 1 Vat of Rebirth 1 Annihilating Glare 1 Drown in Ichor 1 Gate of the Black Dragon
+<section class="archive-deck" data-deck>
+<h2>Cutthroat</h2>
+<p class="archive-deck-subtitle">Jump In</p>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (12)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Dross+Skullbomb">Dross Skullbomb</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Blightbelly+Rat">Blightbelly Rat</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Vraan%2C+Executioner+Thane">Vraan, Executioner Thane</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Cutthroat+Centurion">Cutthroat Centurion</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Stinging+Hivemaster">Stinging Hivemaster</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Testament+Bearer">Testament Bearer</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Necrosquito">Necrosquito</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Nimraiser+Paladin">Nimraiser Paladin</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Vat+of+Rebirth">Vat of Rebirth</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Annihilating+Glare">Annihilating Glare</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Drown+in+Ichor">Drown in Ichor</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Gate+of+the+Black+Dragon">Gate of the Black Dragon</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 | Card | Appears | Card | Appears | Card | Appears |
 | --- | --- | --- | --- | --- | --- |
@@ -136,7 +214,33 @@ Below, you'll find the latest packets and cards that have been added. Each packe
 | Vraan, Executioner Thane | 80% | Drivnod, Carnage Dominus | 20% | - | - |
 | Nimraiser Paladin | 50% | Vat Emergence | 50% | - | - |
 
-1 Exuberant Fuseling 1 Axiom Engraver 1 Shrapnel Slinger 1 Kuldotha Cackler 1 Magmatic Sprinter 1 Urabrask's Anointer 1 Furnace Strider 1 Churning Reservoir 1 Free from Flesh 1 Volt Charge 1 Urabrask's Forge 1 Gate to Tumbledown
+<section class="archive-deck" data-deck>
+<h2>Oily</h2>
+<p class="archive-deck-subtitle">Jump In</p>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (12)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Exuberant+Fuseling">Exuberant Fuseling</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Axiom+Engraver">Axiom Engraver</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Shrapnel+Slinger">Shrapnel Slinger</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Kuldotha+Cackler">Kuldotha Cackler</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Magmatic+Sprinter">Magmatic Sprinter</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Urabrask%27s+Anointer">Urabrask's Anointer</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Furnace+Strider">Furnace Strider</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Churning+Reservoir">Churning Reservoir</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Free+from+Flesh">Free from Flesh</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Volt+Charge">Volt Charge</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Urabrask%27s+Forge">Urabrask's Forge</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Gate+to+Tumbledown">Gate to Tumbledown</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 | Card | Appears | Card | Appears | Card | Appears |
 | --- | --- | --- | --- | --- | --- |
@@ -145,7 +249,33 @@ Below, you'll find the latest packets and cards that have been added. Each packe
 | Free from Flesh | 50% | Blazing Crescendo | 50% | - | - |
 | Urabrask's Forge | 80% | All Will Be One | 20% | - | - |
 
-1 Rustvine Cultivator 1 Branchblight Stalker 1 Copper Longlegs 1 Viral Spawning 1 Bloated Contaminator 1 Venomous Brutalizer 1 Tyrranax Atrocity 1 Paladin of Predation 1 Thirsting Roots 1 Infectious Bite 1 Maze's Mantle 1 Gate to Manorborn
+<section class="archive-deck" data-deck>
+<h2>Venom</h2>
+<p class="archive-deck-subtitle">Jump In</p>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (12)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Rustvine+Cultivator">Rustvine Cultivator</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Branchblight+Stalker">Branchblight Stalker</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Copper+Longlegs">Copper Longlegs</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Viral+Spawning">Viral Spawning</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Bloated+Contaminator">Bloated Contaminator</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Venomous+Brutalizer">Venomous Brutalizer</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Tyrranax+Atrocity">Tyrranax Atrocity</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Paladin+of+Predation">Paladin of Predation</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Thirsting+Roots">Thirsting Roots</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Infectious+Bite">Infectious Bite</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Maze%27s+Mantle">Maze's Mantle</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Gate+to+Manorborn">Gate to Manorborn</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 | Card | Appears | Card | Appears | Card | Appears |
 | --- | --- | --- | --- | --- | --- |
@@ -154,7 +284,33 @@ Below, you'll find the latest packets and cards that have been added. Each packe
 | Thirsting Roots | 50% | Carnivorous Canopy | 50% | - | - |
 | Maze's Mantle | 50% | Gaea's Gift | 50% | - | - |
 
-1 Crawling Chorus 1 Skrelv's Hive 1 Fleshless Gladiator 1 Duelist of Deep Faith 1 Flensing Raptor 1 Chittering Skitterling 1 Ravenous Necrotitan 1 Vivisection Evangelist 1 Zealot's Conviction 1 Anoint with Affliction 1 Vanish into Eternity 1 Gate to the Citadel
+<section class="archive-deck" data-deck>
+<h2>Corrupted</h2>
+<p class="archive-deck-subtitle">Jump In</p>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (12)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Crawling+Chorus">Crawling Chorus</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Skrelv%27s+Hive">Skrelv's Hive</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Fleshless+Gladiator">Fleshless Gladiator</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Duelist+of+Deep+Faith">Duelist of Deep Faith</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Flensing+Raptor">Flensing Raptor</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Chittering+Skitterling">Chittering Skitterling</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Ravenous+Necrotitan">Ravenous Necrotitan</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Vivisection+Evangelist">Vivisection Evangelist</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Zealot%27s+Conviction">Zealot's Conviction</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Anoint+with+Affliction">Anoint with Affliction</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Vanish+into+Eternity">Vanish into Eternity</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Gate+to+the+Citadel">Gate to the Citadel</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 | Card | Appears | Card | Appears | Card | Appears |
 | --- | --- | --- | --- | --- | --- |
@@ -164,7 +320,33 @@ Below, you'll find the latest packets and cards that have been added. Each packe
 | Zealot's Conviction | 50% | Compleat Devotion | 50% | - | - |
 | Gate to the Citadel | 50% | Gate of the Black Dragon | 50% | - | - |
 
-1 Sawblade Scamp 1 Mercurial Spelldancer 1 Ichor Synthesizer 1 Kuldotha Cackler 1 Trawler Drake 1 Serum-Core Chimera 1 Free from Flesh 1 Serum Snare 1 Volt Charge 1 Tamiyo's Immobilizer 1 Vivisurgeon's Insight 1 Gate to Seatower
+<section class="archive-deck" data-deck>
+<h2>Synthesized</h2>
+<p class="archive-deck-subtitle">Jump In</p>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (12)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Sawblade+Scamp">Sawblade Scamp</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Mercurial+Spelldancer">Mercurial Spelldancer</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Ichor+Synthesizer">Ichor Synthesizer</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Kuldotha+Cackler">Kuldotha Cackler</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Trawler+Drake">Trawler Drake</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Serum-Core+Chimera">Serum-Core Chimera</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Free+from+Flesh">Free from Flesh</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Serum+Snare">Serum Snare</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Volt+Charge">Volt Charge</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Tamiyo%27s+Immobilizer">Tamiyo's Immobilizer</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Vivisurgeon%27s+Insight">Vivisurgeon's Insight</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Gate+to+Seatower">Gate to Seatower</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 | Card | Appears | Card | Appears | Card | Appears |
 | --- | --- | --- | --- | --- | --- |
@@ -174,7 +356,33 @@ Below, you'll find the latest packets and cards that have been added. Each packe
 | Serum Snare | 50% | Reject Imperfection | 50% | - | - |
 | Gate to Seatower | 50% | Gate to Tumbledown | 50% | - | - |
 
-1 Bilious Skulldweller 1 Venerated Rotpriest 1 Branchblight Stalker 1 Pestilent Syphoner 1 Stinging Hivemaster 1 Plague Nurse 1 Necrogen Rotpriest 1 Nimraiser Paladin 1 Whisper of the Dross 1 Necrogen Communion 1 Vraska's Fall 1 Gate of the Black Dragon
+<section class="archive-deck" data-deck>
+<h2>Virulent</h2>
+<p class="archive-deck-subtitle">Jump In</p>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (12)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Bilious+Skulldweller">Bilious Skulldweller</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Venerated+Rotpriest">Venerated Rotpriest</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Branchblight+Stalker">Branchblight Stalker</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Pestilent+Syphoner">Pestilent Syphoner</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Stinging+Hivemaster">Stinging Hivemaster</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Plague+Nurse">Plague Nurse</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Necrogen+Rotpriest">Necrogen Rotpriest</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Nimraiser+Paladin">Nimraiser Paladin</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Whisper+of+the+Dross">Whisper of the Dross</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Necrogen+Communion">Necrogen Communion</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Vraska%27s+Fall">Vraska's Fall</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Gate+of+the+Black+Dragon">Gate of the Black Dragon</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 | Card | Appears | Card | Appears | Card | Appears |
 | --- | --- | --- | --- | --- | --- |
@@ -184,7 +392,33 @@ Below, you'll find the latest packets and cards that have been added. Each packe
 | Necrogen Communion | 50% | Infectious Bite | 50% | - | - |
 | Gate of the Black Dragon | 50% | Gate to Manorborn | 50% | - | - |
 
-1 Jor Kadeen, First Goldwarden 1 Barbed Batterfist 1 Leonin Lightbringer 1 Bladehold War-Whip 1 Bladegraft Aspirant 1 Hexgold Hoverwings 1 Mirran Bardiche 1 Resistance Skywarden 1 Hexgold Slash 1 Resistance Reunited 1 Rebel Salvo 1 Gate to Tumbledown
+<section class="archive-deck" data-deck>
+<h2>Hexgold</h2>
+<p class="archive-deck-subtitle">Jump In</p>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (12)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Jor+Kadeen%2C+First+Goldwarden">Jor Kadeen, First Goldwarden</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Barbed+Batterfist">Barbed Batterfist</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Leonin+Lightbringer">Leonin Lightbringer</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Bladehold+War-Whip">Bladehold War-Whip</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Bladegraft+Aspirant">Bladegraft Aspirant</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Hexgold+Hoverwings">Hexgold Hoverwings</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Mirran+Bardiche">Mirran Bardiche</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Resistance+Skywarden">Resistance Skywarden</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Hexgold+Slash">Hexgold Slash</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Resistance+Reunited">Resistance Reunited</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Rebel+Salvo">Rebel Salvo</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Gate+to+Tumbledown">Gate to Tumbledown</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 | Card | Appears | Card | Appears | Card | Appears |
 | --- | --- | --- | --- | --- | --- |
@@ -194,7 +428,33 @@ Below, you'll find the latest packets and cards that have been added. Each packe
 | Resistance Reunited | 50% | Against All Odds | 50% | - | - |
 | Gate to Tumbledown | 50% | Gate to the Citadel | 50% | - | - |
 
-1 Rustvine Cultivator 1 Thrummingbird 1 Predation Steward 1 Tainted Observer 1 Contagious Vorrac 1 Evolved Spinoderm 1 Watchful Blisterzoa 1 Aspirant's Ascent 1 Incubation Sac 1 Ruthless Predation 1 Mesmerizing Dose 1 Gate to Seatower
+<section class="archive-deck" data-deck>
+<h2>Contagion</h2>
+<p class="archive-deck-subtitle">Jump In</p>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (12)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Rustvine+Cultivator">Rustvine Cultivator</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Thrummingbird">Thrummingbird</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Predation+Steward">Predation Steward</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Tainted+Observer">Tainted Observer</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Contagious+Vorrac">Contagious Vorrac</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Evolved+Spinoderm">Evolved Spinoderm</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Watchful+Blisterzoa">Watchful Blisterzoa</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Aspirant%27s+Ascent">Aspirant's Ascent</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Incubation+Sac">Incubation Sac</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Ruthless+Predation">Ruthless Predation</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Mesmerizing+Dose">Mesmerizing Dose</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Gate+to+Seatower">Gate to Seatower</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 | Card | Appears | Card | Appears | Card | Appears |
 | --- | --- | --- | --- | --- | --- |

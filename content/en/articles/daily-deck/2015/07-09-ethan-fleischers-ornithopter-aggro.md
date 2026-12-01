@@ -81,60 +81,31 @@ This deck's plan is to cast one or more [Ornithopter](https://web.archive.org/we
 
 The deck is aggressive and simple, but unfortunately Ethan never won a single game with it. It did, however, give him the foundation he needed to become a great deck builder and *Magic* designer. He went on to win The Great Designer Search 2 back in 2010. Ethan has been a designer at Wizards for about five years now, has been a lead designer on plenty of sets, and has certainly come a long way since his [Ornithopter](https://web.archive.org/web/20150709000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ornithopter) days.
 
-#### Ethan Fleischer’s Ornithopter Aggro
-
-##### 
-
- ![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (13)
-
-13 [Ornithopter](https://web.archive.org/web/20150709000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOrnithopter%5D) 
-
-##### Enchantment (14)
-
-14 [Unstable Mutation](https://web.archive.org/web/20150709000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUnstable%5D+%5BMutation%5D) 
-
-##### Land (13)
-
-13 [Island](https://web.archive.org/web/20150709000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 
-
-40 Cards 
-
-##### Blue (14)
-
-14 [Unstable Mutation](https://web.archive.org/web/20150709000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUnstable%5D+%5BMutation%5D) 
-
-##### Colorless (26)
-
-13 [Ornithopter](https://web.archive.org/web/20150709000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOrnithopter%5D) 13 [Island](https://web.archive.org/web/20150709000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 
-
-40 Cards 
-
-##### 1 (14)
-
-14 [Unstable Mutation](https://web.archive.org/web/20150709000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUnstable%5D+%5BMutation%5D) 
-
-14 Cards 
-
-##### Common (40)
-
-13 [Ornithopter](https://web.archive.org/web/20150709000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOrnithopter%5D) 14 [Unstable Mutation](https://web.archive.org/web/20150709000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUnstable%5D+%5BMutation%5D) 13 [Island](https://web.archive.org/web/20150709000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 
-
-40 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Ornithopter)
-
-[Deal Another Hand](https://web.archive.org/web/20150709000000/http://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Ornithopter)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Ornithopter)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Ornithopter)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Ornithopter)
+<section class="archive-deck" data-deck id="ethan_fleischers_ornithopter_aggro">
+<h2>Ethan Fleischer’s Ornithopter Aggro</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (40)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (13)</h4>
+<ul>
+<li data-quantity="13"><span class="archive-deck-quantity">13</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOrnithopter%5D">Ornithopter</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (14)</h4>
+<ul>
+<li data-quantity="14"><span class="archive-deck-quantity">14</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUnstable%5D+%5BMutation%5D">Unstable Mutation</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (13)</h4>
+<ul>
+<li data-quantity="13"><span class="archive-deck-quantity">13</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D">Island</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>

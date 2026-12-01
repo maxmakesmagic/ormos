@@ -75,128 +75,88 @@ At this past weekend's [Community Cup](https://web.archive.org/web/2015012707065
 
 Ryan got the whole ensemble together. When the [(Glaring) Spotlight](https://web.archive.org/web/20140917000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=366334) was on, the orchestra was ready. The violins were playing front and center with their [Bow (of Nylea)](https://web.archive.org/web/20140917000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=373603), but the rest of the string instruments were hidden. The [(Springleaf) Drum](https://web.archive.org/web/20140917000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=378534) was providing the percussion, while the [(Shipwreck) Singer](https://web.archive.org/web/20140917000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=373702) provided the melody. Of course, the [Chorus (of the Tides)](https://web.archive.org/web/20140917000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=378405) was providing ample backup. It was apparent that their performance had won the [Crowd's Favor](https://web.archive.org/web/20140917000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Crowd%27s+Favor). They loved the [Soul (of Innistrad)](https://web.archive.org/web/20140917000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=383387) music and asked for an encore, but there would be none. They had sung their hearts out, and were out of [(Last) breath](https://web.archive.org/web/20140917000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=373680).
 
-#### Ryan Spain's Yisan Ironroot Chef
-
-##### 
-
-[![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)](https://web.archive.org/web/20140917000000/http://magic.wizards.com/en/decklist/deck-list-55c710306525fe69261e0870f46bec26.txt?n=Ryan%20Spain%27s%20Yisan%20Ironroot%20Chef)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (25)
-
-1 [Seller of Songbirds](https://web.archive.org/web/20140917000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Seller]+[of]+[Songbirds]) 2 [Pack Rat](https://web.archive.org/web/20140917000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Pack]+[Rat]) 1 [Progenitor Mimic](https://web.archive.org/web/20140917000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Progenitor]+[Mimic]) 2 [Shipwreck Singer](https://web.archive.org/web/20140917000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Shipwreck]+[Singer]) 2 [Chorus of the Tides](https://web.archive.org/web/20140917000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Chorus]+[of]+[the]+[Tides]) 2 [Siren of the Fanged Coast](https://web.archive.org/web/20140917000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Siren]+[of]+[the]+[Fanged]+[Coast]) 2 [Siren of the Silent Song](https://web.archive.org/web/20140917000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Siren]+[of]+[the]+[Silent]+[Song]) 2 [War-Wing Siren](https://web.archive.org/web/20140917000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[War-Wing]+[Siren]) 2 [Cloaked Siren](https://web.archive.org/web/20140917000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Cloaked]+[Siren]) 2 [Hypnotic Siren](https://web.archive.org/web/20140917000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Hypnotic]+[Siren]) 4 [Yisan, the Wanderer Bard](https://web.archive.org/web/20140917000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Yisan,]+[the]+[Wanderer]+[Bard]) 1 [Soul of Ravnica](https://web.archive.org/web/20140917000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Soul]+[of]+[Ravnica]) 1 [Soul of Zendikar](https://web.archive.org/web/20140917000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Soul]+[of]+[Zendikar]) 1 [Soul of Innistrad](https://web.archive.org/web/20140917000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Soul]+[of]+[Innistrad]) 
-
-##### Sorcery (1)
-
-1 [Hidden Strings](https://web.archive.org/web/20140917000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Hidden]+[Strings]) 
-
-##### Instant (2)
-
-2 [Simic Charm](https://web.archive.org/web/20140917000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Simic]+[Charm]) 
-
-##### Artifact (6)
-
-1 [Bow of Nylea](https://web.archive.org/web/20140917000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Bow]+[of]+[Nylea]) 1 [Glaring Spotlight](https://web.archive.org/web/20140917000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Glaring]+[Spotlight]) 1 [Siren Song Lyre](https://web.archive.org/web/20140917000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Siren]+[Song]+[Lyre]) 1 [Springleaf Drum](https://web.archive.org/web/20140917000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Springleaf]+[Drum]) 2 [Traveler's Amulet](https://web.archive.org/web/20140917000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Traveler]+[Amulet]) 
-
-##### Enchantment (1)
-
-1 [Feral Invocation](https://web.archive.org/web/20140917000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Feral]+[Invocation]) 
-
-##### Land (25)
-
-2 [Swamp](https://web.archive.org/web/20140917000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Swamp]) 1 [Plains](https://web.archive.org/web/20140917000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Plains]) 2 [Forest](https://web.archive.org/web/20140917000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Forest]) 2 [Island](https://web.archive.org/web/20140917000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Island]) 2 [Yavimaya Coast](https://web.archive.org/web/20140917000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Yavimaya]+[Coast]) 2 [Watery Grave](https://web.archive.org/web/20140917000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Watery]+[Grave]) 2 [Overgrown Tomb](https://web.archive.org/web/20140917000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Overgrown]+[Tomb]) 4 [Breeding Pool](https://web.archive.org/web/20140917000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Breeding]+[Pool]) 2 [Temple of Deceit](https://web.archive.org/web/20140917000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Temple]+[of]+[Deceit]) 2 [Temple of Mystery](https://web.archive.org/web/20140917000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Temple]+[of]+[Mystery]) 2 [Temple of Malady](https://web.archive.org/web/20140917000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Temple]+[of]+[Malady]) 2 [Mana Confluence](https://web.archive.org/web/20140917000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mana]+[Confluence]) 
-
-60 Cards 
-
-##### Sideboard (13)
-
-1 [Hidden Strings](https://web.archive.org/web/20140917000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Hidden]+[Strings]) 4 [Crowd's Favor](https://web.archive.org/web/20140917000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Crowd]+[Favor]) 4 [Last Breath](https://web.archive.org/web/20140917000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Last]+[Breath]) 4 [Swan Song](https://web.archive.org/web/20140917000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Swan]+[Song]) 
-
-##### White (5)
-
-1 [Seller of Songbirds](https://web.archive.org/web/20140917000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Seller]+[of]+[Songbirds]) 4 [Last Breath](https://web.archive.org/web/20140917000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Last]+[Breath]) 
-
-##### Blue (17)
-
-2 [Chorus of the Tides](https://web.archive.org/web/20140917000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Chorus]+[of]+[the]+[Tides]) 2 [Siren of the Fanged Coast](https://web.archive.org/web/20140917000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Siren]+[of]+[the]+[Fanged]+[Coast]) 2 [War-Wing Siren](https://web.archive.org/web/20140917000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[War-Wing]+[Siren]) 2 [Cloaked Siren](https://web.archive.org/web/20140917000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Cloaked]+[Siren]) 2 [Hypnotic Siren](https://web.archive.org/web/20140917000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Hypnotic]+[Siren]) 1 [Soul of Ravnica](https://web.archive.org/web/20140917000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Soul]+[of]+[Ravnica]) 2 [Hidden Strings](https://web.archive.org/web/20140917000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Hidden]+[Strings]) 4 [Swan Song](https://web.archive.org/web/20140917000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Swan]+[Song]) 
-
-##### Black (3)
-
-2 [Pack Rat](https://web.archive.org/web/20140917000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Pack]+[Rat]) 1 [Soul of Innistrad](https://web.archive.org/web/20140917000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Soul]+[of]+[Innistrad]) 
-
-##### Red (4)
-
-4 [Crowd's Favor](https://web.archive.org/web/20140917000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Crowd]+[Favor]) 
-
-##### Green (7)
-
-4 [Yisan, the Wanderer Bard](https://web.archive.org/web/20140917000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Yisan,]+[the]+[Wanderer]+[Bard]) 1 [Soul of Zendikar](https://web.archive.org/web/20140917000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Soul]+[of]+[Zendikar]) 1 [Bow of Nylea](https://web.archive.org/web/20140917000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Bow]+[of]+[Nylea]) 1 [Feral Invocation](https://web.archive.org/web/20140917000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Feral]+[Invocation]) 
-
-##### Multi colored (7)
-
-1 [Progenitor Mimic](https://web.archive.org/web/20140917000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Progenitor]+[Mimic]) 2 [Shipwreck Singer](https://web.archive.org/web/20140917000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Shipwreck]+[Singer]) 2 [Siren of the Silent Song](https://web.archive.org/web/20140917000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Siren]+[of]+[the]+[Silent]+[Song]) 2 [Simic Charm](https://web.archive.org/web/20140917000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Simic]+[Charm]) 
-
-##### Colorless (30)
-
-2 [Swamp](https://web.archive.org/web/20140917000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Swamp]) 1 [Plains](https://web.archive.org/web/20140917000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Plains]) 2 [Forest](https://web.archive.org/web/20140917000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Forest]) 2 [Island](https://web.archive.org/web/20140917000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Island]) 2 [Yavimaya Coast](https://web.archive.org/web/20140917000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Yavimaya]+[Coast]) 2 [Watery Grave](https://web.archive.org/web/20140917000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Watery]+[Grave]) 2 [Overgrown Tomb](https://web.archive.org/web/20140917000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Overgrown]+[Tomb]) 4 [Breeding Pool](https://web.archive.org/web/20140917000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Breeding]+[Pool]) 2 [Temple of Deceit](https://web.archive.org/web/20140917000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Temple]+[of]+[Deceit]) 2 [Temple of Mystery](https://web.archive.org/web/20140917000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Temple]+[of]+[Mystery]) 2 [Temple of Malady](https://web.archive.org/web/20140917000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Temple]+[of]+[Malady]) 2 [Mana Confluence](https://web.archive.org/web/20140917000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mana]+[Confluence]) 1 [Glaring Spotlight](https://web.archive.org/web/20140917000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Glaring]+[Spotlight]) 1 [Siren Song Lyre](https://web.archive.org/web/20140917000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Siren]+[Song]+[Lyre]) 1 [Springleaf Drum](https://web.archive.org/web/20140917000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Springleaf]+[Drum]) 2 [Traveler's Amulet](https://web.archive.org/web/20140917000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Traveler]+[Amulet]) 
-
-73 Cards 
-
-##### 1 (14)
-
-2 [Hypnotic Siren](https://web.archive.org/web/20140917000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Hypnotic]+[Siren]) 1 [Glaring Spotlight](https://web.archive.org/web/20140917000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Glaring]+[Spotlight]) 1 [Springleaf Drum](https://web.archive.org/web/20140917000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Springleaf]+[Drum]) 2 [Traveler's Amulet](https://web.archive.org/web/20140917000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Traveler]+[Amulet]) 4 [Crowd's Favor](https://web.archive.org/web/20140917000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Crowd]+[Favor]) 4 [Swan Song](https://web.archive.org/web/20140917000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Swan]+[Song]) 
-
-##### 2 (13)
-
-2 [Pack Rat](https://web.archive.org/web/20140917000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Pack]+[Rat]) 2 [Shipwreck Singer](https://web.archive.org/web/20140917000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Shipwreck]+[Singer]) 2 [Hidden Strings](https://web.archive.org/web/20140917000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Hidden]+[Strings]) 2 [Simic Charm](https://web.archive.org/web/20140917000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Simic]+[Charm]) 1 [Siren Song Lyre](https://web.archive.org/web/20140917000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Siren]+[Song]+[Lyre]) 4 [Last Breath](https://web.archive.org/web/20140917000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Last]+[Breath]) 
-
-##### 3 (11)
-
-1 [Seller of Songbirds](https://web.archive.org/web/20140917000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Seller]+[of]+[Songbirds]) 2 [Siren of the Silent Song](https://web.archive.org/web/20140917000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Siren]+[of]+[the]+[Silent]+[Song]) 2 [War-Wing Siren](https://web.archive.org/web/20140917000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[War-Wing]+[Siren]) 4 [Yisan, the Wanderer Bard](https://web.archive.org/web/20140917000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Yisan,]+[the]+[Wanderer]+[Bard]) 1 [Bow of Nylea](https://web.archive.org/web/20140917000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Bow]+[of]+[Nylea]) 1 [Feral Invocation](https://web.archive.org/web/20140917000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Feral]+[Invocation]) 
-
-##### 4 (4)
-
-2 [Chorus of the Tides](https://web.archive.org/web/20140917000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Chorus]+[of]+[the]+[Tides]) 2 [Cloaked Siren](https://web.archive.org/web/20140917000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Cloaked]+[Siren]) 
-
-##### 5 (2)
-
-2 [Siren of the Fanged Coast](https://web.archive.org/web/20140917000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Siren]+[of]+[the]+[Fanged]+[Coast]) 
-
-##### 6 (4)
-
-1 [Progenitor Mimic](https://web.archive.org/web/20140917000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Progenitor]+[Mimic]) 1 [Soul of Ravnica](https://web.archive.org/web/20140917000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Soul]+[of]+[Ravnica]) 1 [Soul of Zendikar](https://web.archive.org/web/20140917000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Soul]+[of]+[Zendikar]) 1 [Soul of Innistrad](https://web.archive.org/web/20140917000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Soul]+[of]+[Innistrad]) 
-
-48 Cards 
-
-##### Common (27)
-
-2 [Swamp](https://web.archive.org/web/20140917000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Swamp]) 1 [Plains](https://web.archive.org/web/20140917000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Plains]) 2 [Forest](https://web.archive.org/web/20140917000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Forest]) 2 [Island](https://web.archive.org/web/20140917000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Island]) 1 [Seller of Songbirds](https://web.archive.org/web/20140917000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Seller]+[of]+[Songbirds]) 2 [Chorus of the Tides](https://web.archive.org/web/20140917000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Chorus]+[of]+[the]+[Tides]) 2 [War-Wing Siren](https://web.archive.org/web/20140917000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[War-Wing]+[Siren]) 2 [Cloaked Siren](https://web.archive.org/web/20140917000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Cloaked]+[Siren]) 1 [Feral Invocation](https://web.archive.org/web/20140917000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Feral]+[Invocation]) 2 [Hidden Strings](https://web.archive.org/web/20140917000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Hidden]+[Strings]) 2 [Traveler's Amulet](https://web.archive.org/web/20140917000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Traveler]+[Amulet]) 4 [Crowd's Favor](https://web.archive.org/web/20140917000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Crowd]+[Favor]) 4 [Last Breath](https://web.archive.org/web/20140917000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Last]+[Breath]) 
-
-##### Uncommon (10)
-
-2 [Shipwreck Singer](https://web.archive.org/web/20140917000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Shipwreck]+[Singer]) 2 [Siren of the Fanged Coast](https://web.archive.org/web/20140917000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Siren]+[of]+[the]+[Fanged]+[Coast]) 2 [Siren of the Silent Song](https://web.archive.org/web/20140917000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Siren]+[of]+[the]+[Silent]+[Song]) 2 [Simic Charm](https://web.archive.org/web/20140917000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Simic]+[Charm]) 1 [Siren Song Lyre](https://web.archive.org/web/20140917000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Siren]+[Song]+[Lyre]) 1 [Springleaf Drum](https://web.archive.org/web/20140917000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Springleaf]+[Drum]) 
-
-##### Rare (32)
-
-2 [Yavimaya Coast](https://web.archive.org/web/20140917000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Yavimaya]+[Coast]) 2 [Watery Grave](https://web.archive.org/web/20140917000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Watery]+[Grave]) 2 [Overgrown Tomb](https://web.archive.org/web/20140917000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Overgrown]+[Tomb]) 4 [Breeding Pool](https://web.archive.org/web/20140917000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Breeding]+[Pool]) 2 [Temple of Deceit](https://web.archive.org/web/20140917000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Temple]+[of]+[Deceit]) 2 [Temple of Mystery](https://web.archive.org/web/20140917000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Temple]+[of]+[Mystery]) 2 [Temple of Malady](https://web.archive.org/web/20140917000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Temple]+[of]+[Malady]) 2 [Mana Confluence](https://web.archive.org/web/20140917000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mana]+[Confluence]) 2 [Pack Rat](https://web.archive.org/web/20140917000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Pack]+[Rat]) 2 [Hypnotic Siren](https://web.archive.org/web/20140917000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Hypnotic]+[Siren]) 4 [Yisan, the Wanderer Bard](https://web.archive.org/web/20140917000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Yisan,]+[the]+[Wanderer]+[Bard]) 1 [Bow of Nylea](https://web.archive.org/web/20140917000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Bow]+[of]+[Nylea]) 1 [Glaring Spotlight](https://web.archive.org/web/20140917000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Glaring]+[Spotlight]) 4 [Swan Song](https://web.archive.org/web/20140917000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Swan]+[Song]) 
-
-##### Mythic (4)
-
-1 [Progenitor Mimic](https://web.archive.org/web/20140917000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Progenitor]+[Mimic]) 1 [Soul of Ravnica](https://web.archive.org/web/20140917000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Soul]+[of]+[Ravnica]) 1 [Soul of Zendikar](https://web.archive.org/web/20140917000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Soul]+[of]+[Zendikar]) 1 [Soul of Innistrad](https://web.archive.org/web/20140917000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Soul]+[of]+[Innistrad]) 
-
-73 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp) 
-
-[Deal Another Hand](https://web.archive.org/web/20140917000000/http://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Chorus+of+the+Tides)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Siren+Song+Lyre)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Soul+of+Zendikar)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Overgrown+Tomb)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Breeding+Pool)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Simic+Charm)
+<section class="archive-deck" data-deck id="ryan_spains_yisan_ironroot_chef">
+<h2>Ryan Spain's Yisan Ironroot Chef</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (25)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Seller]+[of]+[Songbirds]">Seller of Songbirds</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Pack]+[Rat]">Pack Rat</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Progenitor]+[Mimic]">Progenitor Mimic</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Shipwreck]+[Singer]">Shipwreck Singer</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Chorus]+[of]+[the]+[Tides]">Chorus of the Tides</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Siren]+[of]+[the]+[Fanged]+[Coast]">Siren of the Fanged Coast</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Siren]+[of]+[the]+[Silent]+[Song]">Siren of the Silent Song</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[War-Wing]+[Siren]">War-Wing Siren</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Cloaked]+[Siren]">Cloaked Siren</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Hypnotic]+[Siren]">Hypnotic Siren</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Yisan,]+[the]+[Wanderer]+[Bard]">Yisan, the Wanderer Bard</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Soul]+[of]+[Ravnica]">Soul of Ravnica</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Soul]+[of]+[Zendikar]">Soul of Zendikar</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Soul]+[of]+[Innistrad]">Soul of Innistrad</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (1)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Hidden]+[Strings]">Hidden Strings</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (2)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Simic]+[Charm]">Simic Charm</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (6)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Bow]+[of]+[Nylea]">Bow of Nylea</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Glaring]+[Spotlight]">Glaring Spotlight</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Siren]+[Song]+[Lyre]">Siren Song Lyre</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Springleaf]+[Drum]">Springleaf Drum</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Traveler]+[Amulet]">Traveler's Amulet</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (1)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Feral]+[Invocation]">Feral Invocation</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (25)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Swamp]">Swamp</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Plains]">Plains</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Forest]">Forest</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Island]">Island</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Yavimaya]+[Coast]">Yavimaya Coast</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Watery]+[Grave]">Watery Grave</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Overgrown]+[Tomb]">Overgrown Tomb</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Breeding]+[Pool]">Breeding Pool</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Temple]+[of]+[Deceit]">Temple of Deceit</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Temple]+[of]+[Mystery]">Temple of Mystery</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Temple]+[of]+[Malady]">Temple of Malady</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mana]+[Confluence]">Mana Confluence</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (13)</h3>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Hidden]+[Strings]">Hidden Strings</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Crowd]+[Favor]">Crowd's Favor</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Last]+[Breath]">Last Breath</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Swan]+[Song]">Swan Song</a></li>
+</ul>
+</div>
+</div>
+</div>
+</section>

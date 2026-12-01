@@ -114,105 +114,56 @@ Two interesting Warriors that I wanted to point out as good complements to Ooze 
 
 The Treefolk duo of [Canker Abomination](https://web.archive.org/web/20081105000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Canker+Abomination) and [Dauntless Dourbark](https://web.archive.org/web/20081105000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dauntless+Dourbark) are both cheap for 5-power oaks. When played the turn after a [Mighty Emergence](https://web.archive.org/web/20081105000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mighty+Emergence), a Canker won't be so sore from -1/-1 counters. [Hunting Triad](https://web.archive.org/web/20081105000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hunting+Triad) proved to be the glue that held the deck together, both by making lots of juicy Elf Warrior tokens, and by boosting a creature to Mighty levels. I also wanted to add [Drumhunter](https://web.archive.org/web/20081105000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Drumhunter) in the spirit of Naya week for some good old card drawing based on creature power.
 
-#### Ooze the beatdown?
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (20)
-
-2 [Wren's Run Packmaster](https://web.archive.org/web/20081105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWren%5D+%5BRun%5D+%5BPackmaster%5D) 2 [Dauntless Dourbark](https://web.archive.org/web/20081105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDauntless%5D+%5BDourbark%5D) 3 [Scuzzback Marauders](https://web.archive.org/web/20081105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScuzzback%5D+%5BMarauders%5D) 4 [Bramblewood Paragon](https://web.archive.org/web/20081105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBramblewood%5D+%5BParagon%5D) 2 [Rhys the Redeemed](https://web.archive.org/web/20081105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRhys%5D+%5Bthe%5D+%5BRedeemed%5D) 3 [Drumhunter](https://web.archive.org/web/20081105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDrumhunter%5D) 3 [Canker Abomination](https://web.archive.org/web/20081105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCanker%5D+%5BAbomination%5D) 1 [Deity of Scars](https://web.archive.org/web/20081105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeity%5D+%5Bof%5D+%5BScars%5D) 
-
-##### Sorcery (4)
-
-4 [Hunting Triad](https://web.archive.org/web/20081105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHunting%5D+%5BTriad%5D) 
-
-##### Enchantment (7)
-
-3 [Mighty Emergence](https://web.archive.org/web/20081105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMighty%5D+%5BEmergence%5D) 4 [Ooze Garden](https://web.archive.org/web/20081105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOoze%5D+%5BGarden%5D) 
-
-##### Land (25)
-
-17 [Forest](https://web.archive.org/web/20081105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 4 [Swamp](https://web.archive.org/web/20081105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 4 [Terramorphic Expanse](https://web.archive.org/web/20081105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTerramorphic%5D+%5BExpanse%5D) 
-
-##### Tribal instant (4)
-
-4 [Nameless Inversion](https://web.archive.org/web/20081105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNameless%5D+%5BInversion%5D) 
-
-60 Cards 
-
-##### Black (4)
-
-4 [Nameless Inversion](https://web.archive.org/web/20081105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNameless%5D+%5BInversion%5D) 
-
-##### Green (22)
-
-2 [Wren's Run Packmaster](https://web.archive.org/web/20081105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWren%5D+%5BRun%5D+%5BPackmaster%5D) 2 [Dauntless Dourbark](https://web.archive.org/web/20081105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDauntless%5D+%5BDourbark%5D) 4 [Bramblewood Paragon](https://web.archive.org/web/20081105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBramblewood%5D+%5BParagon%5D) 3 [Drumhunter](https://web.archive.org/web/20081105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDrumhunter%5D) 3 [Mighty Emergence](https://web.archive.org/web/20081105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMighty%5D+%5BEmergence%5D) 4 [Ooze Garden](https://web.archive.org/web/20081105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOoze%5D+%5BGarden%5D) 4 [Hunting Triad](https://web.archive.org/web/20081105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHunting%5D+%5BTriad%5D) 
-
-##### Multi colored (9)
-
-3 [Scuzzback Marauders](https://web.archive.org/web/20081105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScuzzback%5D+%5BMarauders%5D) 2 [Rhys the Redeemed](https://web.archive.org/web/20081105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRhys%5D+%5Bthe%5D+%5BRedeemed%5D) 3 [Canker Abomination](https://web.archive.org/web/20081105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCanker%5D+%5BAbomination%5D) 1 [Deity of Scars](https://web.archive.org/web/20081105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeity%5D+%5Bof%5D+%5BScars%5D) 
-
-##### Colorless (25)
-
-17 [Forest](https://web.archive.org/web/20081105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 4 [Swamp](https://web.archive.org/web/20081105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 4 [Terramorphic Expanse](https://web.archive.org/web/20081105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTerramorphic%5D+%5BExpanse%5D) 
-
-60 Cards 
-
-##### 1 (2)
-
-2 [Rhys the Redeemed](https://web.archive.org/web/20081105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRhys%5D+%5Bthe%5D+%5BRedeemed%5D) 
-
-##### 2 (12)
-
-4 [Bramblewood Paragon](https://web.archive.org/web/20081105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBramblewood%5D+%5BParagon%5D) 4 [Ooze Garden](https://web.archive.org/web/20081105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOoze%5D+%5BGarden%5D) 4 [Nameless Inversion](https://web.archive.org/web/20081105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNameless%5D+%5BInversion%5D) 
-
-##### 3 (3)
-
-3 [Mighty Emergence](https://web.archive.org/web/20081105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMighty%5D+%5BEmergence%5D) 
-
-##### 4 (14)
-
-2 [Wren's Run Packmaster](https://web.archive.org/web/20081105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWren%5D+%5BRun%5D+%5BPackmaster%5D) 2 [Dauntless Dourbark](https://web.archive.org/web/20081105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDauntless%5D+%5BDourbark%5D) 3 [Drumhunter](https://web.archive.org/web/20081105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDrumhunter%5D) 3 [Canker Abomination](https://web.archive.org/web/20081105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCanker%5D+%5BAbomination%5D) 4 [Hunting Triad](https://web.archive.org/web/20081105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHunting%5D+%5BTriad%5D) 
-
-##### 5 (4)
-
-3 [Scuzzback Marauders](https://web.archive.org/web/20081105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScuzzback%5D+%5BMarauders%5D) 1 [Deity of Scars](https://web.archive.org/web/20081105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeity%5D+%5Bof%5D+%5BScars%5D) 
-
-35 Cards 
-
-##### Common (32)
-
-17 [Forest](https://web.archive.org/web/20081105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 4 [Swamp](https://web.archive.org/web/20081105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 4 [Terramorphic Expanse](https://web.archive.org/web/20081105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTerramorphic%5D+%5BExpanse%5D) 3 [Scuzzback Marauders](https://web.archive.org/web/20081105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScuzzback%5D+%5BMarauders%5D) 4 [Nameless Inversion](https://web.archive.org/web/20081105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNameless%5D+%5BInversion%5D) 
-
-##### Uncommon (17)
-
-4 [Bramblewood Paragon](https://web.archive.org/web/20081105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBramblewood%5D+%5BParagon%5D) 3 [Drumhunter](https://web.archive.org/web/20081105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDrumhunter%5D) 3 [Canker Abomination](https://web.archive.org/web/20081105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCanker%5D+%5BAbomination%5D) 3 [Mighty Emergence](https://web.archive.org/web/20081105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMighty%5D+%5BEmergence%5D) 4 [Hunting Triad](https://web.archive.org/web/20081105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHunting%5D+%5BTriad%5D) 
-
-##### Rare (11)
-
-2 [Wren's Run Packmaster](https://web.archive.org/web/20081105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWren%5D+%5BRun%5D+%5BPackmaster%5D) 2 [Dauntless Dourbark](https://web.archive.org/web/20081105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDauntless%5D+%5BDourbark%5D) 2 [Rhys the Redeemed](https://web.archive.org/web/20081105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRhys%5D+%5Bthe%5D+%5BRedeemed%5D) 1 [Deity of Scars](https://web.archive.org/web/20081105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeity%5D+%5Bof%5D+%5BScars%5D) 4 [Ooze Garden](https://web.archive.org/web/20081105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOoze%5D+%5BGarden%5D) 
-
-60 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-
-[Deal Another Hand](https://web.archive.org/web/20081105000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Drumhunter)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Scuzzback+Marauders)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Drumhunter)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Ooze+Garden)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-
-a:15:{i:0;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"17";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Forest";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:5:"Swamp";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Terramorphic Expanse";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:21:"Wren's Run Packmaster";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Dauntless Dourbark";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Scuzzback Marauders";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Bramblewood Paragon";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Rhys the Redeemed";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Drumhunter";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Canker Abomination";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Deity of Scars";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Mighty Emergence";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Ooze Garden";s:22:"field\_card\_image\_front";a:0:{}}}i:13;O:8:"stdClass":3:{s:4:"type";s:14:"tribal instant";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Nameless Inversion";s:22:"field\_card\_image\_front";a:0:{}}}i:14;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Hunting Triad";s:22:"field\_card\_image\_front";a:0:{}}}} 
+<section class="archive-deck" data-deck id="ooze_the_beatdown">
+<h2>Ooze the beatdown?</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (20)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWren%5D+%5BRun%5D+%5BPackmaster%5D">Wren's Run Packmaster</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDauntless%5D+%5BDourbark%5D">Dauntless Dourbark</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScuzzback%5D+%5BMarauders%5D">Scuzzback Marauders</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBramblewood%5D+%5BParagon%5D">Bramblewood Paragon</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRhys%5D+%5Bthe%5D+%5BRedeemed%5D">Rhys the Redeemed</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDrumhunter%5D">Drumhunter</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCanker%5D+%5BAbomination%5D">Canker Abomination</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeity%5D+%5Bof%5D+%5BScars%5D">Deity of Scars</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHunting%5D+%5BTriad%5D">Hunting Triad</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (7)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMighty%5D+%5BEmergence%5D">Mighty Emergence</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOoze%5D+%5BGarden%5D">Ooze Garden</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (25)</h4>
+<ul>
+<li data-quantity="17"><span class="archive-deck-quantity">17</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D">Forest</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D">Swamp</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTerramorphic%5D+%5BExpanse%5D">Terramorphic Expanse</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Tribal instant (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNameless%5D+%5BInversion%5D">Nameless Inversion</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 What about Bob?
 
@@ -250,113 +201,61 @@ Inspired by Doug Beyer's [recent behind-the-scenes look](https://web.archive.org
 
 Finally, as an appropriate removal-esque card, [Recumbent Bliss](https://web.archive.org/web/20081105000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Recumbent+Bliss) can lock down a problem creature while also slowly pumping up your team. [Soul's Grace](https://web.archive.org/web/20081105000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Soul%27s+Grace) seemed too perfect, and [Boon Reflection](https://web.archive.org/web/20081105000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Boon+Reflection) does what all boon reflectors do best. I'm not sure what that is on the whole, but here? Tons of life and counters.
 
-#### Vita-Cradle
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Planeswalker (4)
-
-2 [Ajani Goldmane](https://web.archive.org/web/20081105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAjani%5D+%5BGoldmane%5D) 2 [Ajani Vengeant](https://web.archive.org/web/20081105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAjani%5D+%5BVengeant%5D) 
-
-##### Creature (18)
-
-4 [Goldenglow Moth](https://web.archive.org/web/20081105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoldenglow%5D+%5BMoth%5D) 4 [Knight of Meadowgrain](https://web.archive.org/web/20081105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKnight%5D+%5Bof%5D+%5BMeadowgrain%5D) 4 [Kitchen Finks](https://web.archive.org/web/20081105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKitchen%5D+%5BFinks%5D) 4 [Sunseed Nurturer](https://web.archive.org/web/20081105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSunseed%5D+%5BNurturer%5D) 2 [Purity](https://web.archive.org/web/20081105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPurity%5D) 
-
-##### Instant (2)
-
-2 [Soul's Grace](https://web.archive.org/web/20081105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoul%5D+%5BGrace%5D) 
-
-##### Artifact (4)
-
-4 [Wanderer's Twig](https://web.archive.org/web/20081105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWanderer%5D+%5BTwig%5D) 
-
-##### Enchantment (10)
-
-4 [Cradle of Vitality](https://web.archive.org/web/20081105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCradle%5D+%5Bof%5D+%5BVitality%5D) 4 [Recumbent Bliss](https://web.archive.org/web/20081105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRecumbent%5D+%5BBliss%5D) 2 [Boon Reflection](https://web.archive.org/web/20081105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBoon%5D+%5BReflection%5D) 
-
-##### Land (22)
-
-16 [Plains](https://web.archive.org/web/20081105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 2 [Mountain](https://web.archive.org/web/20081105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 4 [Vivid Meadow](https://web.archive.org/web/20081105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVivid%5D+%5BMeadow%5D) 
-
-60 Cards 
-
-##### White (28)
-
-4 [Goldenglow Moth](https://web.archive.org/web/20081105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoldenglow%5D+%5BMoth%5D) 4 [Knight of Meadowgrain](https://web.archive.org/web/20081105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKnight%5D+%5Bof%5D+%5BMeadowgrain%5D) 4 [Sunseed Nurturer](https://web.archive.org/web/20081105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSunseed%5D+%5BNurturer%5D) 2 [Purity](https://web.archive.org/web/20081105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPurity%5D) 2 [Soul's Grace](https://web.archive.org/web/20081105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoul%5D+%5BGrace%5D) 4 [Cradle of Vitality](https://web.archive.org/web/20081105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCradle%5D+%5Bof%5D+%5BVitality%5D) 2 [Ajani Goldmane](https://web.archive.org/web/20081105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAjani%5D+%5BGoldmane%5D) 4 [Recumbent Bliss](https://web.archive.org/web/20081105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRecumbent%5D+%5BBliss%5D) 2 [Boon Reflection](https://web.archive.org/web/20081105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBoon%5D+%5BReflection%5D) 
-
-##### Multi colored (6)
-
-4 [Kitchen Finks](https://web.archive.org/web/20081105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKitchen%5D+%5BFinks%5D) 2 [Ajani Vengeant](https://web.archive.org/web/20081105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAjani%5D+%5BVengeant%5D) 
-
-##### Colorless (26)
-
-16 [Plains](https://web.archive.org/web/20081105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 2 [Mountain](https://web.archive.org/web/20081105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 4 [Vivid Meadow](https://web.archive.org/web/20081105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVivid%5D+%5BMeadow%5D) 4 [Wanderer's Twig](https://web.archive.org/web/20081105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWanderer%5D+%5BTwig%5D) 
-
-60 Cards 
-
-##### 1 (8)
-
-4 [Goldenglow Moth](https://web.archive.org/web/20081105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoldenglow%5D+%5BMoth%5D) 4 [Wanderer's Twig](https://web.archive.org/web/20081105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWanderer%5D+%5BTwig%5D) 
-
-##### 2 (6)
-
-4 [Knight of Meadowgrain](https://web.archive.org/web/20081105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKnight%5D+%5Bof%5D+%5BMeadowgrain%5D) 2 [Soul's Grace](https://web.archive.org/web/20081105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoul%5D+%5BGrace%5D) 
-
-##### 3 (12)
-
-4 [Kitchen Finks](https://web.archive.org/web/20081105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKitchen%5D+%5BFinks%5D) 4 [Sunseed Nurturer](https://web.archive.org/web/20081105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSunseed%5D+%5BNurturer%5D) 4 [Recumbent Bliss](https://web.archive.org/web/20081105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRecumbent%5D+%5BBliss%5D) 
-
-##### 4 (8)
-
-4 [Cradle of Vitality](https://web.archive.org/web/20081105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCradle%5D+%5Bof%5D+%5BVitality%5D) 2 [Ajani Goldmane](https://web.archive.org/web/20081105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAjani%5D+%5BGoldmane%5D) 2 [Ajani Vengeant](https://web.archive.org/web/20081105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAjani%5D+%5BVengeant%5D) 
-
-##### 5 (2)
-
-2 [Boon Reflection](https://web.archive.org/web/20081105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBoon%5D+%5BReflection%5D) 
-
-##### 6 (2)
-
-2 [Purity](https://web.archive.org/web/20081105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPurity%5D) 
-
-38 Cards 
-
-##### Common (32)
-
-16 [Plains](https://web.archive.org/web/20081105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 2 [Mountain](https://web.archive.org/web/20081105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 4 [Goldenglow Moth](https://web.archive.org/web/20081105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoldenglow%5D+%5BMoth%5D) 4 [Wanderer's Twig](https://web.archive.org/web/20081105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWanderer%5D+%5BTwig%5D) 2 [Soul's Grace](https://web.archive.org/web/20081105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoul%5D+%5BGrace%5D) 4 [Recumbent Bliss](https://web.archive.org/web/20081105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRecumbent%5D+%5BBliss%5D) 
-
-##### Uncommon (16)
-
-4 [Vivid Meadow](https://web.archive.org/web/20081105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVivid%5D+%5BMeadow%5D) 4 [Knight of Meadowgrain](https://web.archive.org/web/20081105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKnight%5D+%5Bof%5D+%5BMeadowgrain%5D) 4 [Kitchen Finks](https://web.archive.org/web/20081105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKitchen%5D+%5BFinks%5D) 4 [Sunseed Nurturer](https://web.archive.org/web/20081105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSunseed%5D+%5BNurturer%5D) 
-
-##### Rare (8)
-
-2 [Purity](https://web.archive.org/web/20081105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPurity%5D) 4 [Cradle of Vitality](https://web.archive.org/web/20081105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCradle%5D+%5Bof%5D+%5BVitality%5D) 2 [Boon Reflection](https://web.archive.org/web/20081105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBoon%5D+%5BReflection%5D) 
-
-##### Mythic (4)
-
-2 [Ajani Goldmane](https://web.archive.org/web/20081105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAjani%5D+%5BGoldmane%5D) 2 [Ajani Vengeant](https://web.archive.org/web/20081105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAjani%5D+%5BVengeant%5D) 
-
-60 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Plains)
-
-[Deal Another Hand](https://web.archive.org/web/20081105000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Plains)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Knight+of+Meadowgrain)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Kitchen+Finks)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Plains)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Ajani+Vengeant)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Plains)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Soul%27s+Grace)
-
-a:15:{i:0;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"16";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Plains";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Mountain";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Vivid Meadow";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Goldenglow Moth";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:21:"Knight of Meadowgrain";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Kitchen Finks";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Sunseed Nurturer";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Purity";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Wanderer's Twig";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Soul's Grace";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Cradle of Vitality";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:12:"planeswalker";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Ajani Goldmane";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:12:"planeswalker";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Ajani Vengeant";s:22:"field\_card\_image\_front";a:0:{}}}i:13;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Recumbent Bliss";s:22:"field\_card\_image\_front";a:0:{}}}i:14;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Boon Reflection";s:22:"field\_card\_image\_front";a:0:{}}}} 
+<section class="archive-deck" data-deck id="vita-cradle">
+<h2>Vita-Cradle</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Planeswalker (4)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAjani%5D+%5BGoldmane%5D">Ajani Goldmane</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAjani%5D+%5BVengeant%5D">Ajani Vengeant</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Creature (18)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoldenglow%5D+%5BMoth%5D">Goldenglow Moth</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKnight%5D+%5Bof%5D+%5BMeadowgrain%5D">Knight of Meadowgrain</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKitchen%5D+%5BFinks%5D">Kitchen Finks</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSunseed%5D+%5BNurturer%5D">Sunseed Nurturer</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPurity%5D">Purity</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (2)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoul%5D+%5BGrace%5D">Soul's Grace</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWanderer%5D+%5BTwig%5D">Wanderer's Twig</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (10)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCradle%5D+%5Bof%5D+%5BVitality%5D">Cradle of Vitality</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRecumbent%5D+%5BBliss%5D">Recumbent Bliss</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBoon%5D+%5BReflection%5D">Boon Reflection</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (22)</h4>
+<ul>
+<li data-quantity="16"><span class="archive-deck-quantity">16</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D">Plains</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D">Mountain</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVivid%5D+%5BMeadow%5D">Vivid Meadow</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 Bob's Saga Continues
 
@@ -378,125 +277,93 @@ To cap off this Standard focused look at Naya, here's a rousing nigh-Highlander 
 
 [Exuberant Firestoker](https://web.archive.org/web/20081105000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Exuberant+Firestoker) joins the rest of its cycle here, being easy on the mana to find with the Flute. Another mini-cycle that made the deck was the big-creature cyclers, like [Jungle Weaver](https://web.archive.org/web/20081105000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jungle+Weaver). Go ahead and cycle them early; there's an abundance of fatties to pop into play with [Mayael](https://web.archive.org/web/20081105000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mayael). Remember, where this deck lacks stone-set combos, it contains fun in spades.
 
-#### Animaniacs
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (26)
-
-4 [Mayael the Anima](https://web.archive.org/web/20081105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMayael%5D+%5Bthe%5D+%5BAnima%5D) 1 [Exuberant Firestoker](https://web.archive.org/web/20081105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BExuberant%5D+%5BFirestoker%5D) 1 [Sunseed Nurturer](https://web.archive.org/web/20081105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSunseed%5D+%5BNurturer%5D) 1 [Drumhunter](https://web.archive.org/web/20081105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDrumhunter%5D) 1 [Jungle Weaver](https://web.archive.org/web/20081105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJungle%5D+%5BWeaver%5D) 1 [Yoked Plowbeast](https://web.archive.org/web/20081105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BYoked%5D+%5BPlowbeast%5D) 1 [Ridge Rannet](https://web.archive.org/web/20081105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRidge%5D+%5BRannet%5D) 1 [Twilight Shepherd](https://web.archive.org/web/20081105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTwilight%5D+%5BShepherd%5D) 1 [Windbrisk Raptor](https://web.archive.org/web/20081105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWindbrisk%5D+%5BRaptor%5D) 1 [Hateflayer](https://web.archive.org/web/20081105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHateflayer%5D) 1 [Flameblast Dragon](https://web.archive.org/web/20081105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlameblast%5D+%5BDragon%5D) 1 [Spearbreaker Behemoth](https://web.archive.org/web/20081105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpearbreaker%5D+%5BBehemoth%5D) 1 [Verdant Force](https://web.archive.org/web/20081105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVerdant%5D+%5BForce%5D) 1 [Valleymaker](https://web.archive.org/web/20081105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BValleymaker%5D) 1 [Bull Cerodon](https://web.archive.org/web/20081105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBull%5D+%5BCerodon%5D) 1 [Godsire](https://web.archive.org/web/20081105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGodsire%5D) 1 [Druid of the Anima](https://web.archive.org/web/20081105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDruid%5D+%5Bof%5D+%5Bthe%5D+%5BAnima%5D) 1 [Woolly Thoctar](https://web.archive.org/web/20081105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWoolly%5D+%5BThoctar%5D) 1 [Naya Battlemage](https://web.archive.org/web/20081105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNaya%5D+%5BBattlemage%5D) 1 [Elvish Visionary](https://web.archive.org/web/20081105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElvish%5D+%5BVisionary%5D) 1 [Keeper of Progenitus](https://web.archive.org/web/20081105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKeeper%5D+%5Bof%5D+%5BProgenitus%5D) 1 [Murderous Redcap](https://web.archive.org/web/20081105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMurderous%5D+%5BRedcap%5D) 1 [Spitebellows](https://web.archive.org/web/20081105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpitebellows%5D) 
-
-##### Sorcery (4)
-
-1 [Rampant Growth](https://web.archive.org/web/20081105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRampant%5D+%5BGrowth%5D) 1 [Titanic Ultimatum](https://web.archive.org/web/20081105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTitanic%5D+%5BUltimatum%5D) 1 [Gift of the Gargantuan](https://web.archive.org/web/20081105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGift%5D+%5Bof%5D+%5Bthe%5D+%5BGargantuan%5D) 1 [Wrath of God](https://web.archive.org/web/20081105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWrath%5D+%5Bof%5D+%5BGod%5D) 
-
-##### Instant (1)
-
-1 [Naya Charm](https://web.archive.org/web/20081105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNaya%5D+%5BCharm%5D) 
-
-##### Artifact (3)
-
-1 [Citanul Flute](https://web.archive.org/web/20081105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCitanul%5D+%5BFlute%5D) 1 [Mind Stone](https://web.archive.org/web/20081105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMind%5D+%5BStone%5D) 1 [Obelisk of Naya](https://web.archive.org/web/20081105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BObelisk%5D+%5Bof%5D+%5BNaya%5D) 
-
-##### Enchantment (2)
-
-1 [Oblivion Ring](https://web.archive.org/web/20081105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOblivion%5D+%5BRing%5D) 1 [Favor of the Mighty](https://web.archive.org/web/20081105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFavor%5D+%5Bof%5D+%5Bthe%5D+%5BMighty%5D) 
-
-##### Land (24)
-
-5 [Forest](https://web.archive.org/web/20081105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 4 [Mountain](https://web.archive.org/web/20081105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 4 [Plains](https://web.archive.org/web/20081105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 1 [Jungle Shrine](https://web.archive.org/web/20081105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJungle%5D+%5BShrine%5D) 1 [Naya Panorama](https://web.archive.org/web/20081105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNaya%5D+%5BPanorama%5D) 1 [Wooded Bastion](https://web.archive.org/web/20081105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWooded%5D+%5BBastion%5D) 1 [Fire-Lit Thicket](https://web.archive.org/web/20081105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFire-Lit%5D+%5BThicket%5D) 1 [Rugged Prairie](https://web.archive.org/web/20081105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRugged%5D+%5BPrairie%5D) 1 [Vivid Crag](https://web.archive.org/web/20081105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVivid%5D+%5BCrag%5D) 1 [Vivid Meadow](https://web.archive.org/web/20081105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVivid%5D+%5BMeadow%5D) 1 [Vivid Grove](https://web.archive.org/web/20081105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVivid%5D+%5BGrove%5D) 1 [Brushland](https://web.archive.org/web/20081105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrushland%5D) 1 [Battlefield Forge](https://web.archive.org/web/20081105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBattlefield%5D+%5BForge%5D) 1 [Karplusan Forest](https://web.archive.org/web/20081105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKarplusan%5D+%5BForest%5D) 
-
-60 Cards 
-
-##### White (7)
-
-1 [Sunseed Nurturer](https://web.archive.org/web/20081105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSunseed%5D+%5BNurturer%5D) 1 [Yoked Plowbeast](https://web.archive.org/web/20081105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BYoked%5D+%5BPlowbeast%5D) 1 [Twilight Shepherd](https://web.archive.org/web/20081105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTwilight%5D+%5BShepherd%5D) 1 [Windbrisk Raptor](https://web.archive.org/web/20081105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWindbrisk%5D+%5BRaptor%5D) 1 [Oblivion Ring](https://web.archive.org/web/20081105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOblivion%5D+%5BRing%5D) 1 [Wrath of God](https://web.archive.org/web/20081105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWrath%5D+%5Bof%5D+%5BGod%5D) 1 [Favor of the Mighty](https://web.archive.org/web/20081105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFavor%5D+%5Bof%5D+%5Bthe%5D+%5BMighty%5D) 
-
-##### Red (5)
-
-1 [Exuberant Firestoker](https://web.archive.org/web/20081105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BExuberant%5D+%5BFirestoker%5D) 1 [Ridge Rannet](https://web.archive.org/web/20081105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRidge%5D+%5BRannet%5D) 1 [Hateflayer](https://web.archive.org/web/20081105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHateflayer%5D) 1 [Flameblast Dragon](https://web.archive.org/web/20081105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlameblast%5D+%5BDragon%5D) 1 [Spitebellows](https://web.archive.org/web/20081105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpitebellows%5D) 
-
-##### Green (10)
-
-1 [Drumhunter](https://web.archive.org/web/20081105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDrumhunter%5D) 1 [Jungle Weaver](https://web.archive.org/web/20081105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJungle%5D+%5BWeaver%5D) 1 [Spearbreaker Behemoth](https://web.archive.org/web/20081105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpearbreaker%5D+%5BBehemoth%5D) 1 [Verdant Force](https://web.archive.org/web/20081105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVerdant%5D+%5BForce%5D) 1 [Druid of the Anima](https://web.archive.org/web/20081105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDruid%5D+%5Bof%5D+%5Bthe%5D+%5BAnima%5D) 1 [Naya Battlemage](https://web.archive.org/web/20081105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNaya%5D+%5BBattlemage%5D) 1 [Elvish Visionary](https://web.archive.org/web/20081105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElvish%5D+%5BVisionary%5D) 1 [Keeper of Progenitus](https://web.archive.org/web/20081105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKeeper%5D+%5Bof%5D+%5BProgenitus%5D) 1 [Rampant Growth](https://web.archive.org/web/20081105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRampant%5D+%5BGrowth%5D) 1 [Gift of the Gargantuan](https://web.archive.org/web/20081105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGift%5D+%5Bof%5D+%5Bthe%5D+%5BGargantuan%5D) 
-
-##### Multi colored (11)
-
-4 [Mayael the Anima](https://web.archive.org/web/20081105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMayael%5D+%5Bthe%5D+%5BAnima%5D) 1 [Valleymaker](https://web.archive.org/web/20081105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BValleymaker%5D) 1 [Bull Cerodon](https://web.archive.org/web/20081105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBull%5D+%5BCerodon%5D) 1 [Godsire](https://web.archive.org/web/20081105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGodsire%5D) 1 [Woolly Thoctar](https://web.archive.org/web/20081105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWoolly%5D+%5BThoctar%5D) 1 [Murderous Redcap](https://web.archive.org/web/20081105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMurderous%5D+%5BRedcap%5D) 1 [Titanic Ultimatum](https://web.archive.org/web/20081105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTitanic%5D+%5BUltimatum%5D) 1 [Naya Charm](https://web.archive.org/web/20081105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNaya%5D+%5BCharm%5D) 
-
-##### Colorless (27)
-
-5 [Forest](https://web.archive.org/web/20081105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 4 [Mountain](https://web.archive.org/web/20081105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 4 [Plains](https://web.archive.org/web/20081105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 1 [Jungle Shrine](https://web.archive.org/web/20081105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJungle%5D+%5BShrine%5D) 1 [Naya Panorama](https://web.archive.org/web/20081105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNaya%5D+%5BPanorama%5D) 1 [Wooded Bastion](https://web.archive.org/web/20081105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWooded%5D+%5BBastion%5D) 1 [Fire-Lit Thicket](https://web.archive.org/web/20081105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFire-Lit%5D+%5BThicket%5D) 1 [Rugged Prairie](https://web.archive.org/web/20081105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRugged%5D+%5BPrairie%5D) 1 [Vivid Crag](https://web.archive.org/web/20081105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVivid%5D+%5BCrag%5D) 1 [Vivid Meadow](https://web.archive.org/web/20081105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVivid%5D+%5BMeadow%5D) 1 [Vivid Grove](https://web.archive.org/web/20081105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVivid%5D+%5BGrove%5D) 1 [Brushland](https://web.archive.org/web/20081105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrushland%5D) 1 [Battlefield Forge](https://web.archive.org/web/20081105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBattlefield%5D+%5BForge%5D) 1 [Karplusan Forest](https://web.archive.org/web/20081105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKarplusan%5D+%5BForest%5D) 1 [Citanul Flute](https://web.archive.org/web/20081105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCitanul%5D+%5BFlute%5D) 1 [Mind Stone](https://web.archive.org/web/20081105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMind%5D+%5BStone%5D) 1 [Obelisk of Naya](https://web.archive.org/web/20081105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BObelisk%5D+%5Bof%5D+%5BNaya%5D) 
-
-60 Cards 
-
-##### 2 (5)
-
-1 [Druid of the Anima](https://web.archive.org/web/20081105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDruid%5D+%5Bof%5D+%5Bthe%5D+%5BAnima%5D) 1 [Elvish Visionary](https://web.archive.org/web/20081105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElvish%5D+%5BVisionary%5D) 1 [Mind Stone](https://web.archive.org/web/20081105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMind%5D+%5BStone%5D) 1 [Rampant Growth](https://web.archive.org/web/20081105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRampant%5D+%5BGrowth%5D) 1 [Favor of the Mighty](https://web.archive.org/web/20081105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFavor%5D+%5Bof%5D+%5Bthe%5D+%5BMighty%5D) 
-
-##### 3 (12)
-
-4 [Mayael the Anima](https://web.archive.org/web/20081105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMayael%5D+%5Bthe%5D+%5BAnima%5D) 1 [Exuberant Firestoker](https://web.archive.org/web/20081105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BExuberant%5D+%5BFirestoker%5D) 1 [Sunseed Nurturer](https://web.archive.org/web/20081105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSunseed%5D+%5BNurturer%5D) 1 [Woolly Thoctar](https://web.archive.org/web/20081105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWoolly%5D+%5BThoctar%5D) 1 [Naya Battlemage](https://web.archive.org/web/20081105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNaya%5D+%5BBattlemage%5D) 1 [Obelisk of Naya](https://web.archive.org/web/20081105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BObelisk%5D+%5Bof%5D+%5BNaya%5D) 1 [Naya Charm](https://web.archive.org/web/20081105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNaya%5D+%5BCharm%5D) 1 [Gift of the Gargantuan](https://web.archive.org/web/20081105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGift%5D+%5Bof%5D+%5Bthe%5D+%5BGargantuan%5D) 1 [Oblivion Ring](https://web.archive.org/web/20081105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOblivion%5D+%5BRing%5D) 
-
-##### 4 (4)
-
-1 [Drumhunter](https://web.archive.org/web/20081105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDrumhunter%5D) 1 [Keeper of Progenitus](https://web.archive.org/web/20081105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKeeper%5D+%5Bof%5D+%5BProgenitus%5D) 1 [Murderous Redcap](https://web.archive.org/web/20081105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMurderous%5D+%5BRedcap%5D) 1 [Wrath of God](https://web.archive.org/web/20081105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWrath%5D+%5Bof%5D+%5BGod%5D) 
-
-##### 5 (1)
-
-1 [Citanul Flute](https://web.archive.org/web/20081105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCitanul%5D+%5BFlute%5D) 
-
-##### 6 (5)
-
-1 [Twilight Shepherd](https://web.archive.org/web/20081105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTwilight%5D+%5BShepherd%5D) 1 [Flameblast Dragon](https://web.archive.org/web/20081105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlameblast%5D+%5BDragon%5D) 1 [Valleymaker](https://web.archive.org/web/20081105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BValleymaker%5D) 1 [Bull Cerodon](https://web.archive.org/web/20081105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBull%5D+%5BCerodon%5D) 1 [Spitebellows](https://web.archive.org/web/20081105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpitebellows%5D) 
-
-##### 7 (7)
-
-1 [Jungle Weaver](https://web.archive.org/web/20081105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJungle%5D+%5BWeaver%5D) 1 [Yoked Plowbeast](https://web.archive.org/web/20081105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BYoked%5D+%5BPlowbeast%5D) 1 [Ridge Rannet](https://web.archive.org/web/20081105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRidge%5D+%5BRannet%5D) 1 [Windbrisk Raptor](https://web.archive.org/web/20081105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWindbrisk%5D+%5BRaptor%5D) 1 [Hateflayer](https://web.archive.org/web/20081105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHateflayer%5D) 1 [Spearbreaker Behemoth](https://web.archive.org/web/20081105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpearbreaker%5D+%5BBehemoth%5D) 1 [Titanic Ultimatum](https://web.archive.org/web/20081105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTitanic%5D+%5BUltimatum%5D) 
-
-##### 8 (2)
-
-1 [Verdant Force](https://web.archive.org/web/20081105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVerdant%5D+%5BForce%5D) 1 [Godsire](https://web.archive.org/web/20081105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGodsire%5D) 
-
-36 Cards 
-
-##### Common (23)
-
-5 [Forest](https://web.archive.org/web/20081105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 4 [Mountain](https://web.archive.org/web/20081105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 4 [Plains](https://web.archive.org/web/20081105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 1 [Naya Panorama](https://web.archive.org/web/20081105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNaya%5D+%5BPanorama%5D) 1 [Jungle Weaver](https://web.archive.org/web/20081105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJungle%5D+%5BWeaver%5D) 1 [Yoked Plowbeast](https://web.archive.org/web/20081105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BYoked%5D+%5BPlowbeast%5D) 1 [Ridge Rannet](https://web.archive.org/web/20081105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRidge%5D+%5BRannet%5D) 1 [Druid of the Anima](https://web.archive.org/web/20081105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDruid%5D+%5Bof%5D+%5Bthe%5D+%5BAnima%5D) 1 [Elvish Visionary](https://web.archive.org/web/20081105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElvish%5D+%5BVisionary%5D) 1 [Mind Stone](https://web.archive.org/web/20081105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMind%5D+%5BStone%5D) 1 [Rampant Growth](https://web.archive.org/web/20081105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRampant%5D+%5BGrowth%5D) 1 [Obelisk of Naya](https://web.archive.org/web/20081105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BObelisk%5D+%5Bof%5D+%5BNaya%5D) 1 [Gift of the Gargantuan](https://web.archive.org/web/20081105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGift%5D+%5Bof%5D+%5Bthe%5D+%5BGargantuan%5D) 
-
-##### Uncommon (14)
-
-1 [Jungle Shrine](https://web.archive.org/web/20081105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJungle%5D+%5BShrine%5D) 1 [Vivid Crag](https://web.archive.org/web/20081105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVivid%5D+%5BCrag%5D) 1 [Vivid Meadow](https://web.archive.org/web/20081105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVivid%5D+%5BMeadow%5D) 1 [Vivid Grove](https://web.archive.org/web/20081105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVivid%5D+%5BGrove%5D) 1 [Exuberant Firestoker](https://web.archive.org/web/20081105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BExuberant%5D+%5BFirestoker%5D) 1 [Sunseed Nurturer](https://web.archive.org/web/20081105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSunseed%5D+%5BNurturer%5D) 1 [Drumhunter](https://web.archive.org/web/20081105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDrumhunter%5D) 1 [Bull Cerodon](https://web.archive.org/web/20081105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBull%5D+%5BCerodon%5D) 1 [Woolly Thoctar](https://web.archive.org/web/20081105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWoolly%5D+%5BThoctar%5D) 1 [Naya Battlemage](https://web.archive.org/web/20081105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNaya%5D+%5BBattlemage%5D) 1 [Murderous Redcap](https://web.archive.org/web/20081105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMurderous%5D+%5BRedcap%5D) 1 [Spitebellows](https://web.archive.org/web/20081105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpitebellows%5D) 1 [Naya Charm](https://web.archive.org/web/20081105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNaya%5D+%5BCharm%5D) 1 [Oblivion Ring](https://web.archive.org/web/20081105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOblivion%5D+%5BRing%5D) 
-
-##### Rare (16)
-
-1 [Rugged Prairie](https://web.archive.org/web/20081105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRugged%5D+%5BPrairie%5D) 1 [Brushland](https://web.archive.org/web/20081105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrushland%5D) 1 [Battlefield Forge](https://web.archive.org/web/20081105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBattlefield%5D+%5BForge%5D) 1 [Karplusan Forest](https://web.archive.org/web/20081105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKarplusan%5D+%5BForest%5D) 1 [Twilight Shepherd](https://web.archive.org/web/20081105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTwilight%5D+%5BShepherd%5D) 1 [Windbrisk Raptor](https://web.archive.org/web/20081105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWindbrisk%5D+%5BRaptor%5D) 1 [Hateflayer](https://web.archive.org/web/20081105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHateflayer%5D) 1 [Flameblast Dragon](https://web.archive.org/web/20081105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlameblast%5D+%5BDragon%5D) 1 [Spearbreaker Behemoth](https://web.archive.org/web/20081105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpearbreaker%5D+%5BBehemoth%5D) 1 [Verdant Force](https://web.archive.org/web/20081105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVerdant%5D+%5BForce%5D) 1 [Valleymaker](https://web.archive.org/web/20081105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BValleymaker%5D) 1 [Keeper of Progenitus](https://web.archive.org/web/20081105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKeeper%5D+%5Bof%5D+%5BProgenitus%5D) 1 [Citanul Flute](https://web.archive.org/web/20081105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCitanul%5D+%5BFlute%5D) 1 [Titanic Ultimatum](https://web.archive.org/web/20081105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTitanic%5D+%5BUltimatum%5D) 1 [Wrath of God](https://web.archive.org/web/20081105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWrath%5D+%5Bof%5D+%5BGod%5D) 1 [Favor of the Mighty](https://web.archive.org/web/20081105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFavor%5D+%5Bof%5D+%5Bthe%5D+%5BMighty%5D) 
-
-##### Mythic (7)
-
-1 [Wooded Bastion](https://web.archive.org/web/20081105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWooded%5D+%5BBastion%5D) 1 [Fire-Lit Thicket](https://web.archive.org/web/20081105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFire-Lit%5D+%5BThicket%5D) 4 [Mayael the Anima](https://web.archive.org/web/20081105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMayael%5D+%5Bthe%5D+%5BAnima%5D) 1 [Godsire](https://web.archive.org/web/20081105000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGodsire%5D) 
-
-60 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-
-[Deal Another Hand](https://web.archive.org/web/20081105000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Twilight+Shepherd)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Jungle+Weaver)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Verdant+Force)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Hateflayer)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Rugged+Prairie)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Favor+of+the+Mighty)
-
-a:47:{i:0;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"5";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Forest";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Mountain";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Plains";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Jungle Shrine";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Naya Panorama";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Wooded Bastion";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Fire-Lit Thicket";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Rugged Prairie";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Vivid Crag";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Vivid Meadow";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Vivid Grove";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Brushland";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Battlefield Forge";s:22:"field\_card\_image\_front";a:0:{}}}i:13;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Karplusan Forest";s:22:"field\_card\_image\_front";a:0:{}}}i:14;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Mayael the Anima";s:22:"field\_card\_image\_front";a:0:{}}}i:15;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Exuberant Firestoker";s:22:"field\_card\_image\_front";a:0:{}}}i:16;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Sunseed Nurturer";s:22:"field\_card\_image\_front";a:0:{}}}i:17;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Drumhunter";s:22:"field\_card\_image\_front";a:0:{}}}i:18;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Jungle Weaver";s:22:"field\_card\_image\_front";a:0:{}}}i:19;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Yoked Plowbeast";s:22:"field\_card\_image\_front";a:0:{}}}i:20;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Ridge Rannet";s:22:"field\_card\_image\_front";a:0:{}}}i:21;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Twilight Shepherd";s:22:"field\_card\_image\_front";a:0:{}}}i:22;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Windbrisk Raptor";s:22:"field\_card\_image\_front";a:0:{}}}i:23;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Hateflayer";s:22:"field\_card\_image\_front";a:0:{}}}i:24;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Flameblast Dragon";s:22:"field\_card\_image\_front";a:0:{}}}i:25;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:21:"Spearbreaker Behemoth";s:22:"field\_card\_image\_front";a:0:{}}}i:26;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Verdant Force";s:22:"field\_card\_image\_front";a:0:{}}}i:27;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Valleymaker";s:22:"field\_card\_image\_front";a:0:{}}}i:28;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Bull Cerodon";s:22:"field\_card\_image\_front";a:0:{}}}i:29;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:7:"Godsire";s:22:"field\_card\_image\_front";a:0:{}}}i:30;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Druid of the Anima";s:22:"field\_card\_image\_front";a:0:{}}}i:31;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Woolly Thoctar";s:22:"field\_card\_image\_front";a:0:{}}}i:32;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Naya Battlemage";s:22:"field\_card\_image\_front";a:0:{}}}i:33;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Elvish Visionary";s:22:"field\_card\_image\_front";a:0:{}}}i:34;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Keeper of Progenitus";s:22:"field\_card\_image\_front";a:0:{}}}i:35;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Murderous Redcap";s:22:"field\_card\_image\_front";a:0:{}}}i:36;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Spitebellows";s:22:"field\_card\_image\_front";a:0:{}}}i:37;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Citanul Flute";s:22:"field\_card\_image\_front";a:0:{}}}i:38;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Mind Stone";s:22:"field\_card\_image\_front";a:0:{}}}i:39;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Rampant Growth";s:22:"field\_card\_image\_front";a:0:{}}}i:40;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Titanic Ultimatum";s:22:"field\_card\_image\_front";a:0:{}}}i:41;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Obelisk of Naya";s:22:"field\_card\_image\_front";a:0:{}}}i:42;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Naya Charm";s:22:"field\_card\_image\_front";a:0:{}}}i:43;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:22:"Gift of the Gargantuan";s:22:"field\_card\_image\_front";a:0:{}}}i:44;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Oblivion Ring";s:22:"field\_card\_image\_front";a:0:{}}}i:45;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Wrath of God";s:22:"field\_card\_image\_front";a:0:{}}}i:46;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Favor of the Mighty";s:22:"field\_card\_image\_front";a:0:{}}}} 
+<section class="archive-deck" data-deck id="animaniacs">
+<h2>Animaniacs</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (26)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMayael%5D+%5Bthe%5D+%5BAnima%5D">Mayael the Anima</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BExuberant%5D+%5BFirestoker%5D">Exuberant Firestoker</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSunseed%5D+%5BNurturer%5D">Sunseed Nurturer</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDrumhunter%5D">Drumhunter</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJungle%5D+%5BWeaver%5D">Jungle Weaver</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BYoked%5D+%5BPlowbeast%5D">Yoked Plowbeast</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRidge%5D+%5BRannet%5D">Ridge Rannet</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTwilight%5D+%5BShepherd%5D">Twilight Shepherd</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWindbrisk%5D+%5BRaptor%5D">Windbrisk Raptor</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHateflayer%5D">Hateflayer</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlameblast%5D+%5BDragon%5D">Flameblast Dragon</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpearbreaker%5D+%5BBehemoth%5D">Spearbreaker Behemoth</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVerdant%5D+%5BForce%5D">Verdant Force</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BValleymaker%5D">Valleymaker</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBull%5D+%5BCerodon%5D">Bull Cerodon</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGodsire%5D">Godsire</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDruid%5D+%5Bof%5D+%5Bthe%5D+%5BAnima%5D">Druid of the Anima</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWoolly%5D+%5BThoctar%5D">Woolly Thoctar</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNaya%5D+%5BBattlemage%5D">Naya Battlemage</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElvish%5D+%5BVisionary%5D">Elvish Visionary</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKeeper%5D+%5Bof%5D+%5BProgenitus%5D">Keeper of Progenitus</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMurderous%5D+%5BRedcap%5D">Murderous Redcap</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpitebellows%5D">Spitebellows</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (4)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRampant%5D+%5BGrowth%5D">Rampant Growth</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTitanic%5D+%5BUltimatum%5D">Titanic Ultimatum</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGift%5D+%5Bof%5D+%5Bthe%5D+%5BGargantuan%5D">Gift of the Gargantuan</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWrath%5D+%5Bof%5D+%5BGod%5D">Wrath of God</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (1)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNaya%5D+%5BCharm%5D">Naya Charm</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (3)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCitanul%5D+%5BFlute%5D">Citanul Flute</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMind%5D+%5BStone%5D">Mind Stone</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BObelisk%5D+%5Bof%5D+%5BNaya%5D">Obelisk of Naya</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (2)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOblivion%5D+%5BRing%5D">Oblivion Ring</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFavor%5D+%5Bof%5D+%5Bthe%5D+%5BMighty%5D">Favor of the Mighty</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (24)</h4>
+<ul>
+<li data-quantity="5"><span class="archive-deck-quantity">5</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D">Forest</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D">Mountain</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D">Plains</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJungle%5D+%5BShrine%5D">Jungle Shrine</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNaya%5D+%5BPanorama%5D">Naya Panorama</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWooded%5D+%5BBastion%5D">Wooded Bastion</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFire-Lit%5D+%5BThicket%5D">Fire-Lit Thicket</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRugged%5D+%5BPrairie%5D">Rugged Prairie</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVivid%5D+%5BCrag%5D">Vivid Crag</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVivid%5D+%5BMeadow%5D">Vivid Meadow</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVivid%5D+%5BGrove%5D">Vivid Grove</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrushland%5D">Brushland</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBattlefield%5D+%5BForge%5D">Battlefield Forge</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKarplusan%5D+%5BForest%5D">Karplusan Forest</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 "You must face your innermost demons before I send you back, Bob. That last skeleton in your closet."
 

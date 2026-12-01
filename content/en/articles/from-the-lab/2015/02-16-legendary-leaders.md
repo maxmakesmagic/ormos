@@ -112,115 +112,63 @@ The last thing you'll need is a way to get all the good creatures in your gravey
 
 Stealing another trick from the [Goryo's Vengeance](https://web.archive.org/web/20150216000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goryo%27s+Vengeance) deck, I also included [Thoughtseize](https://web.archive.org/web/20150216000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thoughtseize). Normally, you'd use this to get rid of your opponent's most important card, and it can certainly still do that here. However, it can also allow you to discard an important creature into your graveyard in order to return it with Alesha. Finally, I also added in [Buried Alive](https://web.archive.org/web/20150216000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Buried+Alive). Although it doesn't curve out with Alesha quite as nicely, it does allow you to get three creatures at once later in the game, ensuring you won't run out of targets for Alesha's ability.
 
-#### Death's a Sucker for a Pretty Smile
-
-##### 
-
-[![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)](https://web.archive.org/web/20150216000000/http://magic.wizards.com/en/decklist/deck-list-d440e8d243f6a1af2d2fef06769010da?n=Death%27s%20a%20Sucker%20for%20a%20Pretty%20Smile)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (18)
-
-4 [Alesha, Who Smiles at Death](https://web.archive.org/web/20150216000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Alesha,]+[Who]+[Smiles]+[at]+[Death]) 4 [Gigantomancer](https://web.archive.org/web/20150216000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Gigantomancer]) 2 [Duplicant](https://web.archive.org/web/20150216000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Duplicant]) 1 [Sekki, Seasons' Guide](https://web.archive.org/web/20150216000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sekki,]+[Seasons%27]+[Guide]) 1 [Arcbound Overseer](https://web.archive.org/web/20150216000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Arcbound]+[Overseer]) 1 [Trostani's Summoner](https://web.archive.org/web/20150216000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Trostani]+[Summoner]) 1 [Prime Speaker Zegana](https://web.archive.org/web/20150216000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Prime]+[Speaker]+[Zegana]) 1 [Progenitor Mimic](https://web.archive.org/web/20150216000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Progenitor]+[Mimic]) 1 [Hornet Queen](https://web.archive.org/web/20150216000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Hornet]+[Queen]) 1 [Raving Dead](https://web.archive.org/web/20150216000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Raving]+[Dead]) 1 [Carrion Feeder](https://web.archive.org/web/20150216000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Carrion]+[Feeder]) 
-
-##### Sorcery (12)
-
-4 [Time of Need](https://web.archive.org/web/20150216000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Time]+[of]+[Need]) 4 [Buried Alive](https://web.archive.org/web/20150216000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Buried]+[Alive]) 4 [Thoughtseize](https://web.archive.org/web/20150216000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Thoughtseize]) 
-
-##### Instant (6)
-
-4 [Entomb](https://web.archive.org/web/20150216000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Entomb]) 2 [Darkblast](https://web.archive.org/web/20150216000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Darkblast]) 
-
-##### Land (24)
-
-3 [Savage Lands](https://web.archive.org/web/20150216000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Savage]+[Lands]) 4 [Bloodstained Mire](https://web.archive.org/web/20150216000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Bloodstained]+[Mire]) 4 [Verdant Catacombs](https://web.archive.org/web/20150216000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Verdant]+[Catacombs]) 1 [Stomping Ground](https://web.archive.org/web/20150216000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Stomping]+[Ground]) 3 [Blood Crypt](https://web.archive.org/web/20150216000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Blood]+[Crypt]) 2 [Overgrown Tomb](https://web.archive.org/web/20150216000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Overgrown]+[Tomb]) 2 [Swamp](https://web.archive.org/web/20150216000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Swamp]) 1 [Mountain](https://web.archive.org/web/20150216000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mountain]) 1 [Forest](https://web.archive.org/web/20150216000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Forest]) 1 [Godless Shrine](https://web.archive.org/web/20150216000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Godless]+[Shrine]) 2 [Watery Grave](https://web.archive.org/web/20150216000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Watery]+[Grave]) 
-
-60 Cards 
-
-##### Black (16)
-
-4 [Buried Alive](https://web.archive.org/web/20150216000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Buried]+[Alive]) 4 [Entomb](https://web.archive.org/web/20150216000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Entomb]) 2 [Darkblast](https://web.archive.org/web/20150216000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Darkblast]) 4 [Thoughtseize](https://web.archive.org/web/20150216000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Thoughtseize]) 1 [Raving Dead](https://web.archive.org/web/20150216000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Raving]+[Dead]) 1 [Carrion Feeder](https://web.archive.org/web/20150216000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Carrion]+[Feeder]) 
-
-##### Red (4)
-
-4 [Alesha, Who Smiles at Death](https://web.archive.org/web/20150216000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Alesha,]+[Who]+[Smiles]+[at]+[Death]) 
-
-##### Green (10)
-
-4 [Gigantomancer](https://web.archive.org/web/20150216000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Gigantomancer]) 1 [Sekki, Seasons' Guide](https://web.archive.org/web/20150216000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sekki,]+[Seasons%27]+[Guide]) 4 [Time of Need](https://web.archive.org/web/20150216000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Time]+[of]+[Need]) 1 [Hornet Queen](https://web.archive.org/web/20150216000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Hornet]+[Queen]) 
-
-##### Multi colored (3)
-
-1 [Trostani's Summoner](https://web.archive.org/web/20150216000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Trostani]+[Summoner]) 1 [Prime Speaker Zegana](https://web.archive.org/web/20150216000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Prime]+[Speaker]+[Zegana]) 1 [Progenitor Mimic](https://web.archive.org/web/20150216000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Progenitor]+[Mimic]) 
-
-##### Colorless (27)
-
-2 [Duplicant](https://web.archive.org/web/20150216000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Duplicant]) 1 [Arcbound Overseer](https://web.archive.org/web/20150216000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Arcbound]+[Overseer]) 3 [Savage Lands](https://web.archive.org/web/20150216000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Savage]+[Lands]) 4 [Bloodstained Mire](https://web.archive.org/web/20150216000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Bloodstained]+[Mire]) 4 [Verdant Catacombs](https://web.archive.org/web/20150216000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Verdant]+[Catacombs]) 1 [Stomping Ground](https://web.archive.org/web/20150216000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Stomping]+[Ground]) 3 [Blood Crypt](https://web.archive.org/web/20150216000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Blood]+[Crypt]) 2 [Overgrown Tomb](https://web.archive.org/web/20150216000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Overgrown]+[Tomb]) 2 [Swamp](https://web.archive.org/web/20150216000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Swamp]) 1 [Mountain](https://web.archive.org/web/20150216000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mountain]) 1 [Forest](https://web.archive.org/web/20150216000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Forest]) 1 [Godless Shrine](https://web.archive.org/web/20150216000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Godless]+[Shrine]) 2 [Watery Grave](https://web.archive.org/web/20150216000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Watery]+[Grave]) 
-
-60 Cards 
-
-##### 1 (11)
-
-4 [Entomb](https://web.archive.org/web/20150216000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Entomb]) 2 [Darkblast](https://web.archive.org/web/20150216000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Darkblast]) 4 [Thoughtseize](https://web.archive.org/web/20150216000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Thoughtseize]) 1 [Carrion Feeder](https://web.archive.org/web/20150216000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Carrion]+[Feeder]) 
-
-##### 2 (4)
-
-4 [Time of Need](https://web.archive.org/web/20150216000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Time]+[of]+[Need]) 
-
-##### 3 (8)
-
-4 [Alesha, Who Smiles at Death](https://web.archive.org/web/20150216000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Alesha,]+[Who]+[Smiles]+[at]+[Death]) 4 [Buried Alive](https://web.archive.org/web/20150216000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Buried]+[Alive]) 
-
-##### 5 (1)
-
-1 [Raving Dead](https://web.archive.org/web/20150216000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Raving]+[Dead]) 
-
-##### 6 (4)
-
-2 [Duplicant](https://web.archive.org/web/20150216000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Duplicant]) 1 [Prime Speaker Zegana](https://web.archive.org/web/20150216000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Prime]+[Speaker]+[Zegana]) 1 [Progenitor Mimic](https://web.archive.org/web/20150216000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Progenitor]+[Mimic]) 
-
-##### 7 (2)
-
-1 [Trostani's Summoner](https://web.archive.org/web/20150216000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Trostani]+[Summoner]) 1 [Hornet Queen](https://web.archive.org/web/20150216000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Hornet]+[Queen]) 
-
-##### 8 (6)
-
-4 [Gigantomancer](https://web.archive.org/web/20150216000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Gigantomancer]) 1 [Sekki, Seasons' Guide](https://web.archive.org/web/20150216000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sekki,]+[Seasons%27]+[Guide]) 1 [Arcbound Overseer](https://web.archive.org/web/20150216000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Arcbound]+[Overseer]) 
-
-36 Cards 
-
-##### Common (5)
-
-2 [Swamp](https://web.archive.org/web/20150216000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Swamp]) 1 [Mountain](https://web.archive.org/web/20150216000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mountain]) 1 [Forest](https://web.archive.org/web/20150216000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Forest]) 1 [Carrion Feeder](https://web.archive.org/web/20150216000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Carrion]+[Feeder]) 
-
-##### Uncommon (14)
-
-4 [Time of Need](https://web.archive.org/web/20150216000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Time]+[of]+[Need]) 4 [Buried Alive](https://web.archive.org/web/20150216000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Buried]+[Alive]) 1 [Trostani's Summoner](https://web.archive.org/web/20150216000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Trostani]+[Summoner]) 2 [Darkblast](https://web.archive.org/web/20150216000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Darkblast]) 3 [Savage Lands](https://web.archive.org/web/20150216000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Savage]+[Lands]) 
-
-##### Rare (39)
-
-4 [Alesha, Who Smiles at Death](https://web.archive.org/web/20150216000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Alesha,]+[Who]+[Smiles]+[at]+[Death]) 4 [Gigantomancer](https://web.archive.org/web/20150216000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Gigantomancer]) 2 [Duplicant](https://web.archive.org/web/20150216000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Duplicant]) 1 [Sekki, Seasons' Guide](https://web.archive.org/web/20150216000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sekki,]+[Seasons%27]+[Guide]) 1 [Arcbound Overseer](https://web.archive.org/web/20150216000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Arcbound]+[Overseer]) 4 [Entomb](https://web.archive.org/web/20150216000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Entomb]) 1 [Hornet Queen](https://web.archive.org/web/20150216000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Hornet]+[Queen]) 4 [Thoughtseize](https://web.archive.org/web/20150216000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Thoughtseize]) 1 [Raving Dead](https://web.archive.org/web/20150216000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Raving]+[Dead]) 4 [Bloodstained Mire](https://web.archive.org/web/20150216000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Bloodstained]+[Mire]) 4 [Verdant Catacombs](https://web.archive.org/web/20150216000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Verdant]+[Catacombs]) 1 [Stomping Ground](https://web.archive.org/web/20150216000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Stomping]+[Ground]) 3 [Blood Crypt](https://web.archive.org/web/20150216000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Blood]+[Crypt]) 2 [Overgrown Tomb](https://web.archive.org/web/20150216000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Overgrown]+[Tomb]) 1 [Godless Shrine](https://web.archive.org/web/20150216000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Godless]+[Shrine]) 2 [Watery Grave](https://web.archive.org/web/20150216000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Watery]+[Grave]) 
-
-##### Mythic (2)
-
-1 [Prime Speaker Zegana](https://web.archive.org/web/20150216000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Prime]+[Speaker]+[Zegana]) 1 [Progenitor Mimic](https://web.archive.org/web/20150216000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Progenitor]+[Mimic]) 
-
-60 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Alesha%2C+Who+Smiles+at+Death) 
-
-[Deal Another Hand](https://web.archive.org/web/20150216000000/http://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Darkblast)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Savage+Lands)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Gigantomancer)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Alesha%2C+Who+Smiles+at+Death)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Progenitor+Mimic)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Overgrown+Tomb)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Trostani%27s+Summoner)
+<section class="archive-deck" data-deck id="deaths_a_sucker_for_a_pretty_smile">
+<h2>Death's a Sucker for a Pretty Smile</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (18)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Alesha,]+[Who]+[Smiles]+[at]+[Death]">Alesha, Who Smiles at Death</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Gigantomancer]">Gigantomancer</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Duplicant]">Duplicant</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sekki,]+[Seasons%27]+[Guide]">Sekki, Seasons' Guide</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Arcbound]+[Overseer]">Arcbound Overseer</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Trostani]+[Summoner]">Trostani's Summoner</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Prime]+[Speaker]+[Zegana]">Prime Speaker Zegana</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Progenitor]+[Mimic]">Progenitor Mimic</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Hornet]+[Queen]">Hornet Queen</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Raving]+[Dead]">Raving Dead</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Carrion]+[Feeder]">Carrion Feeder</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (12)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Time]+[of]+[Need]">Time of Need</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Buried]+[Alive]">Buried Alive</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Thoughtseize]">Thoughtseize</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (6)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Entomb]">Entomb</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Darkblast]">Darkblast</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (24)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Savage]+[Lands]">Savage Lands</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Bloodstained]+[Mire]">Bloodstained Mire</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Verdant]+[Catacombs]">Verdant Catacombs</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Stomping]+[Ground]">Stomping Ground</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Blood]+[Crypt]">Blood Crypt</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Overgrown]+[Tomb]">Overgrown Tomb</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Swamp]">Swamp</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mountain]">Mountain</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Forest]">Forest</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Godless]+[Shrine]">Godless Shrine</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Watery]+[Grave]">Watery Grave</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 # The King's Army
 
@@ -248,103 +196,46 @@ Now, [Tinker](https://web.archive.org/web/20150216000000/http://gatherer.wizards
 
 Of course, I couldn't make a [Reaper King](https://web.archive.org/web/20150216000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Reaper+King) deck without the most famous way to abuse the card. [Rite of Replication](https://web.archive.org/web/20150216000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rite+of+Replication) allows you to make five copies of a creature when kicked. At first glance, it may seem that this gives you five [Reaper King](https://web.archive.org/web/20150216000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Reaper+King) triggers along with five copies of one of your Scarecrows. It can certainly do that, but it can also do something much better. If you instead copy [Reaper King](https://web.archive.org/web/20150216000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Reaper+King) itself, each King will trigger for each other. Of course, the legendary rule will eliminate all but one, but immediately afterward, 25 copies of [Reaper King](https://web.archive.org/web/20150216000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Reaper+King)'s ability will be put onto the stack. That should be more than enough to wipe out every permanent your opponent has on the battlefield.
 
-#### Fear the Reaper
-
-##### 
-
-[![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)](https://web.archive.org/web/20150216000000/http://magic.wizards.com/en/decklist/deck-list-66ae2a5aba39683295d502f0bd716847?n=Fear%20the%20Reaper)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (24)
-
-4 [Reaper King](https://web.archive.org/web/20150216000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Reaper]+[King]) 4 [Painter's Servant](https://web.archive.org/web/20150216000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Painter]+[Servant]) 4 [Progenitor Mimic](https://web.archive.org/web/20150216000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Progenitor]+[Mimic]) 4 [Scarecrone](https://web.archive.org/web/20150216000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Scarecrone]) 4 [Scuttlemutt](https://web.archive.org/web/20150216000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Scuttlemutt]) 4 [Joraga Treespeaker](https://web.archive.org/web/20150216000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Joraga]+[Treespeaker]) 
-
-##### Sorcery (12)
-
-4 [Natural Order](https://web.archive.org/web/20150216000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Natural]+[Order]) 4 [Tinker](https://web.archive.org/web/20150216000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Tinker]) 4 [Rite of Replication](https://web.archive.org/web/20150216000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Rite]+[of]+[Replication]) 
-
-##### Land (24)
-
-4 [Breeding Pool](https://web.archive.org/web/20150216000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Breeding]+[Pool]) 4 [Temple of Mystery](https://web.archive.org/web/20150216000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Temple]+[of]+[Mystery]) 3 [Flooded Grove](https://web.archive.org/web/20150216000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Flooded]+[Grove]) 2 [Hinterland Harbor](https://web.archive.org/web/20150216000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Hinterland]+[Harbor]) 7 [Forest](https://web.archive.org/web/20150216000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Forest]) 4 [Island](https://web.archive.org/web/20150216000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Island]) 
-
-60 Cards 
-
-##### Blue (8)
-
-4 [Tinker](https://web.archive.org/web/20150216000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Tinker]) 4 [Rite of Replication](https://web.archive.org/web/20150216000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Rite]+[of]+[Replication]) 
-
-##### Green (8)
-
-4 [Natural Order](https://web.archive.org/web/20150216000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Natural]+[Order]) 4 [Joraga Treespeaker](https://web.archive.org/web/20150216000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Joraga]+[Treespeaker]) 
-
-##### Multi colored (8)
-
-4 [Reaper King](https://web.archive.org/web/20150216000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Reaper]+[King]) 4 [Progenitor Mimic](https://web.archive.org/web/20150216000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Progenitor]+[Mimic]) 
-
-##### Colorless (36)
-
-4 [Painter's Servant](https://web.archive.org/web/20150216000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Painter]+[Servant]) 4 [Scarecrone](https://web.archive.org/web/20150216000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Scarecrone]) 4 [Scuttlemutt](https://web.archive.org/web/20150216000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Scuttlemutt]) 4 [Breeding Pool](https://web.archive.org/web/20150216000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Breeding]+[Pool]) 4 [Temple of Mystery](https://web.archive.org/web/20150216000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Temple]+[of]+[Mystery]) 3 [Flooded Grove](https://web.archive.org/web/20150216000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Flooded]+[Grove]) 2 [Hinterland Harbor](https://web.archive.org/web/20150216000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Hinterland]+[Harbor]) 7 [Forest](https://web.archive.org/web/20150216000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Forest]) 4 [Island](https://web.archive.org/web/20150216000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Island]) 
-
-60 Cards 
-
-##### 1 (4)
-
-4 [Joraga Treespeaker](https://web.archive.org/web/20150216000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Joraga]+[Treespeaker]) 
-
-##### 2 (4)
-
-4 [Painter's Servant](https://web.archive.org/web/20150216000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Painter]+[Servant]) 
-
-##### 3 (12)
-
-4 [Tinker](https://web.archive.org/web/20150216000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Tinker]) 4 [Scarecrone](https://web.archive.org/web/20150216000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Scarecrone]) 4 [Scuttlemutt](https://web.archive.org/web/20150216000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Scuttlemutt]) 
-
-##### 4 (8)
-
-4 [Natural Order](https://web.archive.org/web/20150216000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Natural]+[Order]) 4 [Rite of Replication](https://web.archive.org/web/20150216000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Rite]+[of]+[Replication]) 
-
-##### 6 (4)
-
-4 [Progenitor Mimic](https://web.archive.org/web/20150216000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Progenitor]+[Mimic]) 
-
-##### 10 (4)
-
-4 [Reaper King](https://web.archive.org/web/20150216000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Reaper]+[King]) 
-
-36 Cards 
-
-##### Common (15)
-
-4 [Scuttlemutt](https://web.archive.org/web/20150216000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Scuttlemutt]) 7 [Forest](https://web.archive.org/web/20150216000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Forest]) 4 [Island](https://web.archive.org/web/20150216000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Island]) 
-
-##### Uncommon (4)
-
-4 [Joraga Treespeaker](https://web.archive.org/web/20150216000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Joraga]+[Treespeaker]) 
-
-##### Rare (33)
-
-4 [Reaper King](https://web.archive.org/web/20150216000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Reaper]+[King]) 4 [Natural Order](https://web.archive.org/web/20150216000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Natural]+[Order]) 4 [Painter's Servant](https://web.archive.org/web/20150216000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Painter]+[Servant]) 4 [Rite of Replication](https://web.archive.org/web/20150216000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Rite]+[of]+[Replication]) 4 [Scarecrone](https://web.archive.org/web/20150216000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Scarecrone]) 4 [Breeding Pool](https://web.archive.org/web/20150216000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Breeding]+[Pool]) 4 [Temple of Mystery](https://web.archive.org/web/20150216000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Temple]+[of]+[Mystery]) 3 [Flooded Grove](https://web.archive.org/web/20150216000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Flooded]+[Grove]) 2 [Hinterland Harbor](https://web.archive.org/web/20150216000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Hinterland]+[Harbor]) 
-
-##### Mythic (8)
-
-4 [Tinker](https://web.archive.org/web/20150216000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Tinker]) 4 [Progenitor Mimic](https://web.archive.org/web/20150216000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Progenitor]+[Mimic]) 
-
-60 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Reaper+King) 
-
-[Deal Another Hand](https://web.archive.org/web/20150216000000/http://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Painter%27s+Servant)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Tinker)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Temple+of+Mystery)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Progenitor+Mimic)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Scarecrone)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Temple+of+Mystery)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Scuttlemutt)
+<section class="archive-deck" data-deck id="fear_the_reaper">
+<h2>Fear the Reaper</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (24)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Reaper]+[King]">Reaper King</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Painter]+[Servant]">Painter's Servant</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Progenitor]+[Mimic]">Progenitor Mimic</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Scarecrone]">Scarecrone</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Scuttlemutt]">Scuttlemutt</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Joraga]+[Treespeaker]">Joraga Treespeaker</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (12)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Natural]+[Order]">Natural Order</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Tinker]">Tinker</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Rite]+[of]+[Replication]">Rite of Replication</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (24)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Breeding]+[Pool]">Breeding Pool</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Temple]+[of]+[Mystery]">Temple of Mystery</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Flooded]+[Grove]">Flooded Grove</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Hinterland]+[Harbor]">Hinterland Harbor</a></li>
+<li data-quantity="7"><span class="archive-deck-quantity">7</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Forest]">Forest</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Island]">Island</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 * * *
 

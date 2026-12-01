@@ -81,109 +81,59 @@ That was then. *Rivals of Ixalan* is now, and everything has changed for Merfolk
 
 Let's start with the former. For reference, here is the list I started with in *Ixalan*.
 
-#### Corbin's XLN Merfolk
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Planeswalker (2)
-
-2 [Nissa, Steward of Elements](https://web.archive.org/web/20180123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNissa,%5D+%5BSteward%5D+%5Bof%5D+%5BElements%5D) 
-
-##### Creature (29)
-
-4 [Kumena's Speaker](https://web.archive.org/web/20180123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKumena%5D+%5BSpeaker%5D) 4 [Metallic Mimic](https://web.archive.org/web/20180123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMetallic%5D+%5BMimic%5D) 4 [Merfolk Branchwalker](https://web.archive.org/web/20180123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMerfolk%5D+%5BBranchwalker%5D) 2 [River Sneak](https://web.archive.org/web/20180123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRiver%5D+%5BSneak%5D) 2 [Kopala, Warden of Waves](https://web.archive.org/web/20180123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKopala,%5D+%5BWarden%5D+%5Bof%5D+%5BWaves%5D) 4 [Vineshaper Mystic](https://web.archive.org/web/20180123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVineshaper%5D+%5BMystic%5D) 4 [Herald of Secret Streams](https://web.archive.org/web/20180123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHerald%5D+%5Bof%5D+%5BSecret%5D+%5BStreams%5D) 1 [Verdurous Gearhulk](https://web.archive.org/web/20180123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVerdurous%5D+%5BGearhulk%5D) 3 [Rishkar, Peema Renegade](https://web.archive.org/web/20180123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRishkar,%5D+%5BPeema%5D+%5BRenegade%5D) 1 [Tempest Caller](https://web.archive.org/web/20180123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTempest%5D+%5BCaller%5D) 
-
-##### Instant (4)
-
-2 [Spell Pierce](https://web.archive.org/web/20180123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpell%5D+%5BPierce%5D) 2 [Blossoming Defense](https://web.archive.org/web/20180123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlossoming%5D+%5BDefense%5D) 
-
-##### Enchantment (2)
-
-2 [Shapers' Sanctuary](https://web.archive.org/web/20180123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShapers%27%5D+%5BSanctuary%5D) 
-
-##### Land (23)
-
-4 [Botanical Sanctum](https://web.archive.org/web/20180123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBotanical%5D+%5BSanctum%5D) 4 [Unclaimed Territory](https://web.archive.org/web/20180123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUnclaimed%5D+%5BTerritory%5D) 8 [Forest](https://web.archive.org/web/20180123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 7 [Island](https://web.archive.org/web/20180123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 
-
-60 Cards 
-
-##### Blue (11)
-
-2 [River Sneak](https://web.archive.org/web/20180123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRiver%5D+%5BSneak%5D) 2 [Kopala, Warden of Waves](https://web.archive.org/web/20180123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKopala,%5D+%5BWarden%5D+%5Bof%5D+%5BWaves%5D) 4 [Herald of Secret Streams](https://web.archive.org/web/20180123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHerald%5D+%5Bof%5D+%5BSecret%5D+%5BStreams%5D) 1 [Tempest Caller](https://web.archive.org/web/20180123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTempest%5D+%5BCaller%5D) 2 [Spell Pierce](https://web.archive.org/web/20180123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpell%5D+%5BPierce%5D) 
-
-##### Green (20)
-
-4 [Kumena's Speaker](https://web.archive.org/web/20180123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKumena%5D+%5BSpeaker%5D) 4 [Merfolk Branchwalker](https://web.archive.org/web/20180123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMerfolk%5D+%5BBranchwalker%5D) 4 [Vineshaper Mystic](https://web.archive.org/web/20180123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVineshaper%5D+%5BMystic%5D) 1 [Verdurous Gearhulk](https://web.archive.org/web/20180123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVerdurous%5D+%5BGearhulk%5D) 3 [Rishkar, Peema Renegade](https://web.archive.org/web/20180123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRishkar,%5D+%5BPeema%5D+%5BRenegade%5D) 2 [Blossoming Defense](https://web.archive.org/web/20180123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlossoming%5D+%5BDefense%5D) 2 [Shapers' Sanctuary](https://web.archive.org/web/20180123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShapers%27%5D+%5BSanctuary%5D) 
-
-##### Multi colored (2)
-
-2 [Nissa, Steward of Elements](https://web.archive.org/web/20180123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNissa,%5D+%5BSteward%5D+%5Bof%5D+%5BElements%5D) 
-
-##### Colorless (27)
-
-4 [Metallic Mimic](https://web.archive.org/web/20180123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMetallic%5D+%5BMimic%5D) 4 [Botanical Sanctum](https://web.archive.org/web/20180123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBotanical%5D+%5BSanctum%5D) 4 [Unclaimed Territory](https://web.archive.org/web/20180123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUnclaimed%5D+%5BTerritory%5D) 8 [Forest](https://web.archive.org/web/20180123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 7 [Island](https://web.archive.org/web/20180123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 
-
-60 Cards 
-
-##### 1 (10)
-
-4 [Kumena's Speaker](https://web.archive.org/web/20180123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKumena%5D+%5BSpeaker%5D) 2 [Spell Pierce](https://web.archive.org/web/20180123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpell%5D+%5BPierce%5D) 2 [Blossoming Defense](https://web.archive.org/web/20180123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlossoming%5D+%5BDefense%5D) 2 [Shapers' Sanctuary](https://web.archive.org/web/20180123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShapers%27%5D+%5BSanctuary%5D) 
-
-##### 2 (12)
-
-2 [Nissa, Steward of Elements](https://web.archive.org/web/20180123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNissa,%5D+%5BSteward%5D+%5Bof%5D+%5BElements%5D) 4 [Metallic Mimic](https://web.archive.org/web/20180123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMetallic%5D+%5BMimic%5D) 4 [Merfolk Branchwalker](https://web.archive.org/web/20180123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMerfolk%5D+%5BBranchwalker%5D) 2 [River Sneak](https://web.archive.org/web/20180123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRiver%5D+%5BSneak%5D) 
-
-##### 3 (9)
-
-2 [Kopala, Warden of Waves](https://web.archive.org/web/20180123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKopala,%5D+%5BWarden%5D+%5Bof%5D+%5BWaves%5D) 4 [Vineshaper Mystic](https://web.archive.org/web/20180123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVineshaper%5D+%5BMystic%5D) 3 [Rishkar, Peema Renegade](https://web.archive.org/web/20180123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRishkar,%5D+%5BPeema%5D+%5BRenegade%5D) 
-
-##### 4 (5)
-
-4 [Herald of Secret Streams](https://web.archive.org/web/20180123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHerald%5D+%5Bof%5D+%5BSecret%5D+%5BStreams%5D) 1 [Tempest Caller](https://web.archive.org/web/20180123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTempest%5D+%5BCaller%5D) 
-
-##### 5 (1)
-
-1 [Verdurous Gearhulk](https://web.archive.org/web/20180123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVerdurous%5D+%5BGearhulk%5D) 
-
-37 Cards 
-
-##### Common (15)
-
-8 [Forest](https://web.archive.org/web/20180123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 7 [Island](https://web.archive.org/web/20180123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 
-
-##### Uncommon (21)
-
-4 [Kumena's Speaker](https://web.archive.org/web/20180123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKumena%5D+%5BSpeaker%5D) 4 [Merfolk Branchwalker](https://web.archive.org/web/20180123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMerfolk%5D+%5BBranchwalker%5D) 2 [River Sneak](https://web.archive.org/web/20180123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRiver%5D+%5BSneak%5D) 4 [Vineshaper Mystic](https://web.archive.org/web/20180123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVineshaper%5D+%5BMystic%5D) 1 [Tempest Caller](https://web.archive.org/web/20180123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTempest%5D+%5BCaller%5D) 2 [Blossoming Defense](https://web.archive.org/web/20180123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlossoming%5D+%5BDefense%5D) 4 [Unclaimed Territory](https://web.archive.org/web/20180123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUnclaimed%5D+%5BTerritory%5D) 
-
-##### Rare (21)
-
-4 [Metallic Mimic](https://web.archive.org/web/20180123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMetallic%5D+%5BMimic%5D) 2 [Kopala, Warden of Waves](https://web.archive.org/web/20180123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKopala,%5D+%5BWarden%5D+%5Bof%5D+%5BWaves%5D) 4 [Herald of Secret Streams](https://web.archive.org/web/20180123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHerald%5D+%5Bof%5D+%5BSecret%5D+%5BStreams%5D) 3 [Rishkar, Peema Renegade](https://web.archive.org/web/20180123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRishkar,%5D+%5BPeema%5D+%5BRenegade%5D) 2 [Spell Pierce](https://web.archive.org/web/20180123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpell%5D+%5BPierce%5D) 2 [Shapers' Sanctuary](https://web.archive.org/web/20180123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShapers%27%5D+%5BSanctuary%5D) 4 [Botanical Sanctum](https://web.archive.org/web/20180123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBotanical%5D+%5BSanctum%5D) 
-
-##### Mythic (3)
-
-2 [Nissa, Steward of Elements](https://web.archive.org/web/20180123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNissa,%5D+%5BSteward%5D+%5Bof%5D+%5BElements%5D) 1 [Verdurous Gearhulk](https://web.archive.org/web/20180123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVerdurous%5D+%5BGearhulk%5D) 
-
-60 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Kumena%27s+Speaker)
-
-[Deal Another Hand](https://web.archive.org/web/20180123000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Kumena%27s+Speaker)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Herald+of+Secret+Streams)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Vineshaper+Mystic)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Merfolk+Branchwalker)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Rishkar%2C+Peema+Renegade)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-
-a:18:{i:0;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Kumena's Speaker";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:12:"planeswalker";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:26:"Nissa, Steward of Elements";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Metallic Mimic";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Merfolk Branchwalker";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"River Sneak";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:23:"Kopala, Warden of Waves";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Vineshaper Mystic";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:24:"Herald of Secret Streams";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Verdurous Gearhulk";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:23:"Rishkar, Peema Renegade";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Tempest Caller";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Spell Pierce";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Blossoming Defense";s:22:"field\_card\_image\_front";a:0:{}}}i:13;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Shapers' Sanctuary";s:22:"field\_card\_image\_front";a:0:{}}}i:14;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Botanical Sanctum";s:22:"field\_card\_image\_front";a:0:{}}}i:15;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Unclaimed Territory";s:22:"field\_card\_image\_front";a:0:{}}}i:16;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"8";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Forest";s:22:"field\_card\_image\_front";a:0:{}}}i:17;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"7";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Island";s:22:"field\_card\_image\_front";a:0:{}}}} 
+<section class="archive-deck" data-deck id="corbins_xln_merfolk">
+<h2>Corbin's XLN Merfolk</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Planeswalker (2)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNissa,%5D+%5BSteward%5D+%5Bof%5D+%5BElements%5D">Nissa, Steward of Elements</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Creature (29)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKumena%5D+%5BSpeaker%5D">Kumena's Speaker</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMetallic%5D+%5BMimic%5D">Metallic Mimic</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMerfolk%5D+%5BBranchwalker%5D">Merfolk Branchwalker</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRiver%5D+%5BSneak%5D">River Sneak</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKopala,%5D+%5BWarden%5D+%5Bof%5D+%5BWaves%5D">Kopala, Warden of Waves</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVineshaper%5D+%5BMystic%5D">Vineshaper Mystic</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHerald%5D+%5Bof%5D+%5BSecret%5D+%5BStreams%5D">Herald of Secret Streams</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVerdurous%5D+%5BGearhulk%5D">Verdurous Gearhulk</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRishkar,%5D+%5BPeema%5D+%5BRenegade%5D">Rishkar, Peema Renegade</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTempest%5D+%5BCaller%5D">Tempest Caller</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (4)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpell%5D+%5BPierce%5D">Spell Pierce</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlossoming%5D+%5BDefense%5D">Blossoming Defense</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (2)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShapers%27%5D+%5BSanctuary%5D">Shapers' Sanctuary</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (23)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBotanical%5D+%5BSanctum%5D">Botanical Sanctum</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUnclaimed%5D+%5BTerritory%5D">Unclaimed Territory</a></li>
+<li data-quantity="8"><span class="archive-deck-quantity">8</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D">Forest</a></li>
+<li data-quantity="7"><span class="archive-deck-quantity">7</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D">Island</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 I built this deck by looking at the historical success Merfolk found in Standard—most famously in the hands of Jan Ruess, who took the deck all the way to the finals of [Pro Tour Hollywood in 2008](/en/articles/event-coverage/undated/gindy-puts-name-in-lights-2). That deck had it all—early interaction in [Cursecatcher](https://web.archive.org/web/20180123000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cursecatcher) and [Sage's Dousing](https://web.archive.org/web/20180123000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sage%27s+Dousing), card advantage in [Silvergill Adept](https://web.archive.org/web/20180123000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Silvergill+Adept) and [Ancestral Vision](https://web.archive.org/web/20180123000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ancestral+Vision), [lord](/en/articles/makingmagic/2017/08-07-cats#lord) effects with [Merrow Reejerey](https://web.archive.org/web/20180123000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Merrow+Reejerey) and [Lord of Atlantis](https://web.archive.org/web/20180123000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lord+of+Atlantis), and ways to break board stalls with [Cryptic Command](https://web.archive.org/web/20180123000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cryptic+Command) and [Sygg, River Guide](https://web.archive.org/web/20180123000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sygg%2C+River+Guide).
 
@@ -201,113 +151,70 @@ With *Rivals*, we're able to more clearly tailor our deck toward where we want t
 
 I've spent the last week playing a *lot* of Standard Merfolk, and I'm convinced the deck has the chops to rise to the upper echelon of our yet-to-be-explored Standard format. It turns out Merfolk are pretty good at exploring—and taking over a bogged-down board. Here's the current list I've been happy to play with. It's very similar to a build that put up a 5-0 finish in a *Magic Online* League right after the set's release, and it has a lot of hidden strengths that aren't apparent at first glance.
 
-#### Corbin's RIX Merfolk
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (31)
-
-4 [Deeproot Elite](https://web.archive.org/web/20180123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeeproot%5D+%5BElite%5D) 3 [Jade Bearer](https://web.archive.org/web/20180123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJade%5D+%5BBearer%5D) 1 [Jadelight Ranger](https://web.archive.org/web/20180123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJadelight%5D+%5BRanger%5D) 2 [Jungleborn Pioneer](https://web.archive.org/web/20180123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJungleborn%5D+%5BPioneer%5D) 1 [Kopala, Warden of Waves](https://web.archive.org/web/20180123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKopala,%5D+%5BWarden%5D+%5Bof%5D+%5BWaves%5D) 3 [Kumena, Tyrant of Orazca](https://web.archive.org/web/20180123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKumena,%5D+%5BTyrant%5D+%5Bof%5D+%5BOrazca%5D) 4 [Kumena's Speaker](https://web.archive.org/web/20180123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKumena%5D+%5BSpeaker%5D) 4 [Merfolk Branchwalker](https://web.archive.org/web/20180123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMerfolk%5D+%5BBranchwalker%5D) 4 [Merfolk Mistbinder](https://web.archive.org/web/20180123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMerfolk%5D+%5BMistbinder%5D) 4 [Silvergill Adept](https://web.archive.org/web/20180123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSilvergill%5D+%5BAdept%5D) 1 [Tempest Caller](https://web.archive.org/web/20180123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTempest%5D+%5BCaller%5D) 
-
-##### Sorcery (2)
-
-2 [Crashing Tide](https://web.archive.org/web/20180123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrashing%5D+%5BTide%5D) 
-
-##### Instant (5)
-
-2 [Spell Pierce](https://web.archive.org/web/20180123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpell%5D+%5BPierce%5D) 3 [Unsummon](https://web.archive.org/web/20180123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUnsummon%5D) 
-
-##### Land (22)
-
-4 [Botanical Sanctum](https://web.archive.org/web/20180123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBotanical%5D+%5BSanctum%5D) 5 [Forest](https://web.archive.org/web/20180123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 4 [Hashep Oasis](https://web.archive.org/web/20180123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHashep%5D+%5BOasis%5D) 5 [Island](https://web.archive.org/web/20180123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 4 [Unclaimed Territory](https://web.archive.org/web/20180123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUnclaimed%5D+%5BTerritory%5D) 
-
-60 Cards 
-
-##### Sideboard (15)
-
-2 [Spell Pierce](https://web.archive.org/web/20180123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpell%5D+%5BPierce%5D) 2 [Baral's Expertise](https://web.archive.org/web/20180123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBaral%5D+%5BExpertise%5D) 2 [Blossoming Defense](https://web.archive.org/web/20180123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlossoming%5D+%5BDefense%5D) 2 [Entrancing Melody](https://web.archive.org/web/20180123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEntrancing%5D+%5BMelody%5D) 2 [Naturalize](https://web.archive.org/web/20180123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNaturalize%5D) 1 [Negate](https://web.archive.org/web/20180123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNegate%5D) 2 [Nissa, Steward of Elements](https://web.archive.org/web/20180123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNissa,%5D+%5BSteward%5D+%5Bof%5D+%5BElements%5D) 2 [River's Rebuke](https://web.archive.org/web/20180123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRiver%5D+%5BRebuke%5D) 
-
-##### Blue (22)
-
-1 [Kopala, Warden of Waves](https://web.archive.org/web/20180123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKopala,%5D+%5BWarden%5D+%5Bof%5D+%5BWaves%5D) 4 [Silvergill Adept](https://web.archive.org/web/20180123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSilvergill%5D+%5BAdept%5D) 1 [Tempest Caller](https://web.archive.org/web/20180123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTempest%5D+%5BCaller%5D) 2 [Crashing Tide](https://web.archive.org/web/20180123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrashing%5D+%5BTide%5D) 4 [Spell Pierce](https://web.archive.org/web/20180123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpell%5D+%5BPierce%5D) 3 [Unsummon](https://web.archive.org/web/20180123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUnsummon%5D) 2 [Baral's Expertise](https://web.archive.org/web/20180123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBaral%5D+%5BExpertise%5D) 2 [Entrancing Melody](https://web.archive.org/web/20180123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEntrancing%5D+%5BMelody%5D) 1 [Negate](https://web.archive.org/web/20180123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNegate%5D) 2 [River's Rebuke](https://web.archive.org/web/20180123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRiver%5D+%5BRebuke%5D) 
-
-##### Green (22)
-
-4 [Deeproot Elite](https://web.archive.org/web/20180123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeeproot%5D+%5BElite%5D) 3 [Jade Bearer](https://web.archive.org/web/20180123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJade%5D+%5BBearer%5D) 1 [Jadelight Ranger](https://web.archive.org/web/20180123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJadelight%5D+%5BRanger%5D) 2 [Jungleborn Pioneer](https://web.archive.org/web/20180123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJungleborn%5D+%5BPioneer%5D) 4 [Kumena's Speaker](https://web.archive.org/web/20180123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKumena%5D+%5BSpeaker%5D) 4 [Merfolk Branchwalker](https://web.archive.org/web/20180123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMerfolk%5D+%5BBranchwalker%5D) 2 [Blossoming Defense](https://web.archive.org/web/20180123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlossoming%5D+%5BDefense%5D) 2 [Naturalize](https://web.archive.org/web/20180123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNaturalize%5D) 
-
-##### Multi colored (9)
-
-3 [Kumena, Tyrant of Orazca](https://web.archive.org/web/20180123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKumena,%5D+%5BTyrant%5D+%5Bof%5D+%5BOrazca%5D) 4 [Merfolk Mistbinder](https://web.archive.org/web/20180123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMerfolk%5D+%5BMistbinder%5D) 2 [Nissa, Steward of Elements](https://web.archive.org/web/20180123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNissa,%5D+%5BSteward%5D+%5Bof%5D+%5BElements%5D) 
-
-##### Colorless (22)
-
-4 [Botanical Sanctum](https://web.archive.org/web/20180123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBotanical%5D+%5BSanctum%5D) 5 [Forest](https://web.archive.org/web/20180123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 4 [Hashep Oasis](https://web.archive.org/web/20180123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHashep%5D+%5BOasis%5D) 5 [Island](https://web.archive.org/web/20180123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 4 [Unclaimed Territory](https://web.archive.org/web/20180123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUnclaimed%5D+%5BTerritory%5D) 
-
-75 Cards 
-
-##### 1 (16)
-
-3 [Jade Bearer](https://web.archive.org/web/20180123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJade%5D+%5BBearer%5D) 4 [Kumena's Speaker](https://web.archive.org/web/20180123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKumena%5D+%5BSpeaker%5D) 4 [Spell Pierce](https://web.archive.org/web/20180123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpell%5D+%5BPierce%5D) 3 [Unsummon](https://web.archive.org/web/20180123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUnsummon%5D) 2 [Blossoming Defense](https://web.archive.org/web/20180123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlossoming%5D+%5BDefense%5D) 
-
-##### 2 (23)
-
-4 [Deeproot Elite](https://web.archive.org/web/20180123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeeproot%5D+%5BElite%5D) 4 [Merfolk Branchwalker](https://web.archive.org/web/20180123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMerfolk%5D+%5BBranchwalker%5D) 4 [Merfolk Mistbinder](https://web.archive.org/web/20180123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMerfolk%5D+%5BMistbinder%5D) 4 [Silvergill Adept](https://web.archive.org/web/20180123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSilvergill%5D+%5BAdept%5D) 2 [Entrancing Melody](https://web.archive.org/web/20180123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEntrancing%5D+%5BMelody%5D) 2 [Naturalize](https://web.archive.org/web/20180123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNaturalize%5D) 1 [Negate](https://web.archive.org/web/20180123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNegate%5D) 2 [Nissa, Steward of Elements](https://web.archive.org/web/20180123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNissa,%5D+%5BSteward%5D+%5Bof%5D+%5BElements%5D) 
-
-##### 3 (9)
-
-1 [Jadelight Ranger](https://web.archive.org/web/20180123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJadelight%5D+%5BRanger%5D) 2 [Jungleborn Pioneer](https://web.archive.org/web/20180123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJungleborn%5D+%5BPioneer%5D) 1 [Kopala, Warden of Waves](https://web.archive.org/web/20180123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKopala,%5D+%5BWarden%5D+%5Bof%5D+%5BWaves%5D) 3 [Kumena, Tyrant of Orazca](https://web.archive.org/web/20180123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKumena,%5D+%5BTyrant%5D+%5Bof%5D+%5BOrazca%5D) 2 [Crashing Tide](https://web.archive.org/web/20180123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrashing%5D+%5BTide%5D) 
-
-##### 4 (1)
-
-1 [Tempest Caller](https://web.archive.org/web/20180123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTempest%5D+%5BCaller%5D) 
-
-##### 5 (2)
-
-2 [Baral's Expertise](https://web.archive.org/web/20180123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBaral%5D+%5BExpertise%5D) 
-
-##### 6 (2)
-
-2 [River's Rebuke](https://web.archive.org/web/20180123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRiver%5D+%5BRebuke%5D) 
-
-53 Cards 
-
-##### Common (22)
-
-3 [Jade Bearer](https://web.archive.org/web/20180123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJade%5D+%5BBearer%5D) 2 [Jungleborn Pioneer](https://web.archive.org/web/20180123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJungleborn%5D+%5BPioneer%5D) 2 [Crashing Tide](https://web.archive.org/web/20180123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrashing%5D+%5BTide%5D) 3 [Unsummon](https://web.archive.org/web/20180123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUnsummon%5D) 5 [Forest](https://web.archive.org/web/20180123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 5 [Island](https://web.archive.org/web/20180123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 2 [Naturalize](https://web.archive.org/web/20180123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNaturalize%5D) 
-
-##### Uncommon (28)
-
-4 [Kumena's Speaker](https://web.archive.org/web/20180123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKumena%5D+%5BSpeaker%5D) 4 [Merfolk Branchwalker](https://web.archive.org/web/20180123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMerfolk%5D+%5BBranchwalker%5D) 4 [Merfolk Mistbinder](https://web.archive.org/web/20180123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMerfolk%5D+%5BMistbinder%5D) 4 [Silvergill Adept](https://web.archive.org/web/20180123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSilvergill%5D+%5BAdept%5D) 1 [Tempest Caller](https://web.archive.org/web/20180123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTempest%5D+%5BCaller%5D) 4 [Hashep Oasis](https://web.archive.org/web/20180123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHashep%5D+%5BOasis%5D) 4 [Unclaimed Territory](https://web.archive.org/web/20180123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUnclaimed%5D+%5BTerritory%5D) 2 [Blossoming Defense](https://web.archive.org/web/20180123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlossoming%5D+%5BDefense%5D) 1 [Negate](https://web.archive.org/web/20180123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNegate%5D) 
-
-##### Rare (20)
-
-4 [Deeproot Elite](https://web.archive.org/web/20180123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeeproot%5D+%5BElite%5D) 1 [Jadelight Ranger](https://web.archive.org/web/20180123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJadelight%5D+%5BRanger%5D) 1 [Kopala, Warden of Waves](https://web.archive.org/web/20180123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKopala,%5D+%5BWarden%5D+%5Bof%5D+%5BWaves%5D) 4 [Spell Pierce](https://web.archive.org/web/20180123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpell%5D+%5BPierce%5D) 4 [Botanical Sanctum](https://web.archive.org/web/20180123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBotanical%5D+%5BSanctum%5D) 2 [Baral's Expertise](https://web.archive.org/web/20180123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBaral%5D+%5BExpertise%5D) 2 [Entrancing Melody](https://web.archive.org/web/20180123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEntrancing%5D+%5BMelody%5D) 2 [River's Rebuke](https://web.archive.org/web/20180123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRiver%5D+%5BRebuke%5D) 
-
-##### Mythic (5)
-
-3 [Kumena, Tyrant of Orazca](https://web.archive.org/web/20180123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKumena,%5D+%5BTyrant%5D+%5Bof%5D+%5BOrazca%5D) 2 [Nissa, Steward of Elements](https://web.archive.org/web/20180123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNissa,%5D+%5BSteward%5D+%5Bof%5D+%5BElements%5D) 
-
-75 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Deeproot+Elite)
-
-[Deal Another Hand](https://web.archive.org/web/20180123000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Merfolk+Mistbinder)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Unsummon)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Unsummon)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Kumena%27s+Speaker)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Kumena%27s+Speaker)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Unclaimed+Territory)
-
-a:26:{i:0;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Deeproot Elite";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Jade Bearer";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Jadelight Ranger";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Jungleborn Pioneer";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:23:"Kopala, Warden of Waves";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:24:"Kumena, Tyrant of Orazca";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Kumena's Speaker";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Merfolk Branchwalker";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Merfolk Mistbinder";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Silvergill Adept";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Tempest Caller";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Crashing Tide";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Spell Pierce";s:22:"field\_card\_image\_front";a:0:{}}}i:13;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Unsummon";s:22:"field\_card\_image\_front";a:0:{}}}i:14;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Botanical Sanctum";s:22:"field\_card\_image\_front";a:0:{}}}i:15;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"5";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Forest";s:22:"field\_card\_image\_front";a:0:{}}}i:16;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Hashep Oasis";s:22:"field\_card\_image\_front";a:0:{}}}i:17;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"5";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Island";s:22:"field\_card\_image\_front";a:0:{}}}i:18;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Unclaimed Territory";s:22:"field\_card\_image\_front";a:0:{}}}i:19;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Baral's Expertise";s:22:"field\_card\_image\_front";a:0:{}}}i:20;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Blossoming Defense";s:22:"field\_card\_image\_front";a:0:{}}}i:21;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Entrancing Melody";s:22:"field\_card\_image\_front";a:0:{}}}i:22;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Naturalize";s:22:"field\_card\_image\_front";a:0:{}}}i:23;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Negate";s:22:"field\_card\_image\_front";a:0:{}}}i:24;O:8:"stdClass":3:{s:4:"type";s:12:"planeswalker";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:26:"Nissa, Steward of Elements";s:22:"field\_card\_image\_front";a:0:{}}}i:25;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"River's Rebuke";s:22:"field\_card\_image\_front";a:0:{}}}} 
+<section class="archive-deck" data-deck id="corbins_rix_merfolk">
+<h2>Corbin's RIX Merfolk</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (31)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeeproot%5D+%5BElite%5D">Deeproot Elite</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJade%5D+%5BBearer%5D">Jade Bearer</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJadelight%5D+%5BRanger%5D">Jadelight Ranger</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJungleborn%5D+%5BPioneer%5D">Jungleborn Pioneer</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKopala,%5D+%5BWarden%5D+%5Bof%5D+%5BWaves%5D">Kopala, Warden of Waves</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKumena,%5D+%5BTyrant%5D+%5Bof%5D+%5BOrazca%5D">Kumena, Tyrant of Orazca</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKumena%5D+%5BSpeaker%5D">Kumena's Speaker</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMerfolk%5D+%5BBranchwalker%5D">Merfolk Branchwalker</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMerfolk%5D+%5BMistbinder%5D">Merfolk Mistbinder</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSilvergill%5D+%5BAdept%5D">Silvergill Adept</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTempest%5D+%5BCaller%5D">Tempest Caller</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (2)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrashing%5D+%5BTide%5D">Crashing Tide</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (5)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpell%5D+%5BPierce%5D">Spell Pierce</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUnsummon%5D">Unsummon</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (22)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBotanical%5D+%5BSanctum%5D">Botanical Sanctum</a></li>
+<li data-quantity="5"><span class="archive-deck-quantity">5</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D">Forest</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHashep%5D+%5BOasis%5D">Hashep Oasis</a></li>
+<li data-quantity="5"><span class="archive-deck-quantity">5</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D">Island</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUnclaimed%5D+%5BTerritory%5D">Unclaimed Territory</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (15)</h3>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpell%5D+%5BPierce%5D">Spell Pierce</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBaral%5D+%5BExpertise%5D">Baral's Expertise</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlossoming%5D+%5BDefense%5D">Blossoming Defense</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEntrancing%5D+%5BMelody%5D">Entrancing Melody</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNaturalize%5D">Naturalize</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNegate%5D">Negate</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNissa,%5D+%5BSteward%5D+%5Bof%5D+%5BElements%5D">Nissa, Steward of Elements</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRiver%5D+%5BRebuke%5D">River's Rebuke</a></li>
+</ul>
+</div>
+</div>
+</div>
+</section>
 
 Let's break down exactly what makes this deck so powerful, with an eye to the historical parallels.
 

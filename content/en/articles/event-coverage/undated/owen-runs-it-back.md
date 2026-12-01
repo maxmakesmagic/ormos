@@ -227,921 +227,569 @@ Standings
 
  
 
-#### Sam Black
-
-#####  
-
-[![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)](https://web.archive.org/web/20221004163605/https://magic.wizards.com/en/decklist/deck-list-e8d4990c1e2c17f03cc55a388336f2fc.txt?n=Sam%20Black)
-
- 
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Planeswalker (2)
-
-2 [Jace, Architect of Thought](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Jace,]+[Architect]+[of]+[Thought]) 
-
-##### Creature (28)
-
-4 [Judge's Familiar](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Judge]+[Familiar]) 4 [Tidebinder Mage](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Tidebinder]+[Mage]) 4 [Thassa, God of the Sea](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Thassa,]+[God]+[of]+[the]+[Sea]) 4 [Nightveil Specter](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Nightveil]+[Specter]) 4 [Cloudfin Raptor](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Cloudfin]+[Raptor]) 4 [Master of Waves](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Master]+[of]+[Waves]) 4 [Frostburn Weird](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Frostburn]+[Weird]) 
-
-##### Instant (3)
-
-1 [Rapid Hybridization](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Rapid]+[Hybridization]) 2 [Cyclonic Rift](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Cyclonic]+[Rift]) 
-
-##### Artifact (2)
-
-2 [Bident of Thassa](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Bident]+[of]+[Thassa]) 
-
-##### Land (25)
-
-4 [Mutavault](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mutavault]) 1 [Nykthos, Shrine to Nyx](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Nykthos,]+[Shrine]+[to]+[Nyx]) 20 [Island](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Island]) 
-
-60 Cards
-
-##### Sideboard (15)
-
-1 [Bident of Thassa](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Bident]+[of]+[Thassa]) 2 [Rapid Hybridization](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Rapid]+[Hybridization]) 1 [Cyclonic Rift](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Cyclonic]+[Rift]) 2 [Jace, Architect of Thought](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Jace,]+[Architect]+[of]+[Thought]) 4 [Gainsay](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Gainsay]) 1 [Negate](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Negate]) 1 [Dissolve](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dissolve]) 1 [Dispel](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dispel]) 2 [Jace, Memory Adept](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Jace,]+[Memory]+[Adept]) 
-
-##### Blue (38)
-
-4 [Tidebinder Mage](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Tidebinder]+[Mage]) 4 [Thassa, God of the Sea](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Thassa,]+[God]+[of]+[the]+[Sea]) 4 [Cloudfin Raptor](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Cloudfin]+[Raptor]) 4 [Master of Waves](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Master]+[of]+[Waves]) 3 [Bident of Thassa](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Bident]+[of]+[Thassa]) 3 [Rapid Hybridization](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Rapid]+[Hybridization]) 3 [Cyclonic Rift](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Cyclonic]+[Rift]) 4 [Jace, Architect of Thought](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Jace,]+[Architect]+[of]+[Thought]) 4 [Gainsay](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Gainsay]) 1 [Negate](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Negate]) 1 [Dissolve](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dissolve]) 1 [Dispel](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dispel]) 2 [Jace, Memory Adept](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Jace,]+[Memory]+[Adept]) 
-
-##### Multi colored (12)
-
-4 [Judge's Familiar](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Judge]+[Familiar]) 4 [Nightveil Specter](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Nightveil]+[Specter]) 4 [Frostburn Weird](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Frostburn]+[Weird]) 
-
-##### Colorless (25)
-
-4 [Mutavault](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mutavault]) 1 [Nykthos, Shrine to Nyx](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Nykthos,]+[Shrine]+[to]+[Nyx]) 20 [Island](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Island]) 
-
-75 Cards
-
-##### 1 (12)
-
-4 [Judge's Familiar](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Judge]+[Familiar]) 4 [Cloudfin Raptor](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Cloudfin]+[Raptor]) 3 [Rapid Hybridization](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Rapid]+[Hybridization]) 1 [Dispel](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dispel]) 
-
-##### 2 (16)
-
-4 [Tidebinder Mage](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Tidebinder]+[Mage]) 4 [Frostburn Weird](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Frostburn]+[Weird]) 3 [Cyclonic Rift](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Cyclonic]+[Rift]) 4 [Gainsay](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Gainsay]) 1 [Negate](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Negate]) 
-
-##### 3 (9)
-
-4 [Thassa, God of the Sea](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Thassa,]+[God]+[of]+[the]+[Sea]) 4 [Nightveil Specter](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Nightveil]+[Specter]) 1 [Dissolve](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dissolve]) 
-
-##### 4 (11)
-
-4 [Master of Waves](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Master]+[of]+[Waves]) 3 [Bident of Thassa](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Bident]+[of]+[Thassa]) 4 [Jace, Architect of Thought](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Jace,]+[Architect]+[of]+[Thought]) 
-
-##### 5 (2)
-
-2 [Jace, Memory Adept](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Jace,]+[Memory]+[Adept]) 
-
-50 Cards
-
-##### Common (30)
-
-20 [Island](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Island]) 4 [Cloudfin Raptor](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Cloudfin]+[Raptor]) 4 [Frostburn Weird](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Frostburn]+[Weird]) 1 [Negate](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Negate]) 1 [Dispel](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dispel]) 
-
-##### Uncommon (12)
-
-4 [Judge's Familiar](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Judge]+[Familiar]) 3 [Rapid Hybridization](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Rapid]+[Hybridization]) 4 [Gainsay](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Gainsay]) 1 [Dissolve](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dissolve]) 
-
-##### Rare (19)
-
-4 [Mutavault](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mutavault]) 1 [Nykthos, Shrine to Nyx](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Nykthos,]+[Shrine]+[to]+[Nyx]) 4 [Tidebinder Mage](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Tidebinder]+[Mage]) 4 [Nightveil Specter](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Nightveil]+[Specter]) 3 [Bident of Thassa](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Bident]+[of]+[Thassa]) 3 [Cyclonic Rift](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Cyclonic]+[Rift]) 
-
-##### Mythic (14)
-
-4 [Thassa, God of the Sea](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Thassa,]+[God]+[of]+[the]+[Sea]) 4 [Master of Waves](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Master]+[of]+[Waves]) 4 [Jace, Architect of Thought](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Jace,]+[Architect]+[of]+[Thought]) 2 [Jace, Memory Adept](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Jace,]+[Memory]+[Adept]) 
-
-75 Cards
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mutavault)
+<section class="archive-deck" data-deck id="sam_black">
+<h2>Deck</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Planeswalker (2)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Jace,]+[Architect]+[of]+[Thought]">Jace, Architect of Thought</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Creature (28)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Judge]+[Familiar]">Judge's Familiar</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Tidebinder]+[Mage]">Tidebinder Mage</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Thassa,]+[God]+[of]+[the]+[Sea]">Thassa, God of the Sea</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Nightveil]+[Specter]">Nightveil Specter</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Cloudfin]+[Raptor]">Cloudfin Raptor</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Master]+[of]+[Waves]">Master of Waves</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Frostburn]+[Weird]">Frostburn Weird</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (3)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Rapid]+[Hybridization]">Rapid Hybridization</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Cyclonic]+[Rift]">Cyclonic Rift</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (2)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Bident]+[of]+[Thassa]">Bident of Thassa</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (25)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mutavault]">Mutavault</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Nykthos,]+[Shrine]+[to]+[Nyx]">Nykthos, Shrine to Nyx</a></li>
+<li data-quantity="20"><span class="archive-deck-quantity">20</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Island]">Island</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (15)</h3>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Bident]+[of]+[Thassa]">Bident of Thassa</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Rapid]+[Hybridization]">Rapid Hybridization</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Cyclonic]+[Rift]">Cyclonic Rift</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Jace,]+[Architect]+[of]+[Thought]">Jace, Architect of Thought</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Gainsay]">Gainsay</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Negate]">Negate</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dissolve]">Dissolve</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dispel]">Dispel</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Jace,]+[Memory]+[Adept]">Jace, Memory Adept</a></li>
+</ul>
+</div>
+</div>
+</div>
+</section>
 
  
 
- 
+<section class="archive-deck" data-deck id="sam_pardee">
+<h2>Deck</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Planeswalker (1)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Jace,]+[Architect]+[of]+[Thought]">Jace, Architect of Thought</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Creature (28)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Cloudfin]+[Raptor]">Cloudfin Raptor</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Judge]+[Familiar]">Judge's Familiar</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Tidebinder]+[Mage]">Tidebinder Mage</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Frostburn]+[Weird]">Frostburn Weird</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Nightveil]+[Specter]">Nightveil Specter</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Thassa,]+[God]+[of]+[the]+[Sea]">Thassa, God of the Sea</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Master]+[of]+[Waves]">Master of Waves</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (3)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Cyclonic]+[Rift]">Cyclonic Rift</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Rapid]+[Hybridization]">Rapid Hybridization</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (2)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Bident]+[of]+[Thassa]">Bident of Thassa</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (1)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Domestication]">Domestication</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (25)</h4>
+<ul>
+<li data-quantity="20"><span class="archive-deck-quantity">20</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Island]">Island</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Nykthos,]+[Shrine]+[to]+[Nyx]">Nykthos, Shrine to Nyx</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mutavault]">Mutavault</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (15)</h3>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Bident]+[of]+[Thassa]">Bident of Thassa</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Domestication]">Domestication</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Cyclonic]+[Rift]">Cyclonic Rift</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Rapid]+[Hybridization]">Rapid Hybridization</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Jace,]+[Architect]+[of]+[Thought]">Jace, Architect of Thought</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Gainsay]">Gainsay</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Jace,]+[Memory]+[Adept]">Jace, Memory Adept</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Negate]">Negate</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dissolve]">Dissolve</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Curse]+[of]+[the]+[Swine]">Curse of the Swine</a></li>
+</ul>
+</div>
+</div>
+</div>
+</section>
 
  
 
-[Deal Another Hand](https://web.archive.org/web/20221004163605/https://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mutavault)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Nightveil+Specter)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Nightveil+Specter)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Cyclonic+Rift)
-
- 
-
-#### Sam Pardee
-
-#####  
-
-[![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)](https://web.archive.org/web/20221004163605/https://magic.wizards.com/en/decklist/deck-list-b90f487ab97994b1066f9e197c0bfddb.txt?n=Sam%20Pardee)
-
- 
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Planeswalker (1)
-
-1 [Jace, Architect of Thought](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Jace,]+[Architect]+[of]+[Thought]) 
-
-##### Creature (28)
-
-4 [Cloudfin Raptor](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Cloudfin]+[Raptor]) 4 [Judge's Familiar](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Judge]+[Familiar]) 4 [Tidebinder Mage](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Tidebinder]+[Mage]) 4 [Frostburn Weird](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Frostburn]+[Weird]) 4 [Nightveil Specter](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Nightveil]+[Specter]) 4 [Thassa, God of the Sea](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Thassa,]+[God]+[of]+[the]+[Sea]) 4 [Master of Waves](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Master]+[of]+[Waves]) 
-
-##### Instant (3)
-
-1 [Cyclonic Rift](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Cyclonic]+[Rift]) 2 [Rapid Hybridization](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Rapid]+[Hybridization]) 
-
-##### Artifact (2)
-
-2 [Bident of Thassa](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Bident]+[of]+[Thassa]) 
-
-##### Enchantment (1)
-
-1 [Domestication](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Domestication]) 
-
-##### Land (25)
-
-20 [Island](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Island]) 1 [Nykthos, Shrine to Nyx](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Nykthos,]+[Shrine]+[to]+[Nyx]) 4 [Mutavault](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mutavault]) 
-
-60 Cards
-
-##### Sideboard (15)
-
-1 [Bident of Thassa](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Bident]+[of]+[Thassa]) 1 [Domestication](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Domestication]) 2 [Cyclonic Rift](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Cyclonic]+[Rift]) 1 [Rapid Hybridization](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Rapid]+[Hybridization]) 1 [Jace, Architect of Thought](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Jace,]+[Architect]+[of]+[Thought]) 4 [Gainsay](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Gainsay]) 2 [Jace, Memory Adept](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Jace,]+[Memory]+[Adept]) 1 [Negate](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Negate]) 1 [Dissolve](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dissolve]) 1 [Curse of the Swine](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Curse]+[of]+[the]+[Swine]) 
-
-##### Blue (38)
-
-4 [Cloudfin Raptor](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Cloudfin]+[Raptor]) 4 [Tidebinder Mage](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Tidebinder]+[Mage]) 4 [Thassa, God of the Sea](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Thassa,]+[God]+[of]+[the]+[Sea]) 4 [Master of Waves](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Master]+[of]+[Waves]) 3 [Bident of Thassa](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Bident]+[of]+[Thassa]) 2 [Domestication](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Domestication]) 3 [Cyclonic Rift](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Cyclonic]+[Rift]) 3 [Rapid Hybridization](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Rapid]+[Hybridization]) 2 [Jace, Architect of Thought](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Jace,]+[Architect]+[of]+[Thought]) 4 [Gainsay](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Gainsay]) 2 [Jace, Memory Adept](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Jace,]+[Memory]+[Adept]) 1 [Negate](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Negate]) 1 [Dissolve](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dissolve]) 1 [Curse of the Swine](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Curse]+[of]+[the]+[Swine]) 
-
-##### Multi colored (12)
-
-4 [Judge's Familiar](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Judge]+[Familiar]) 4 [Frostburn Weird](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Frostburn]+[Weird]) 4 [Nightveil Specter](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Nightveil]+[Specter]) 
-
-##### Colorless (25)
-
-20 [Island](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Island]) 1 [Nykthos, Shrine to Nyx](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Nykthos,]+[Shrine]+[to]+[Nyx]) 4 [Mutavault](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mutavault]) 
-
-75 Cards
-
-##### 1 (11)
-
-4 [Cloudfin Raptor](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Cloudfin]+[Raptor]) 4 [Judge's Familiar](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Judge]+[Familiar]) 3 [Rapid Hybridization](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Rapid]+[Hybridization]) 
-
-##### 2 (17)
-
-4 [Tidebinder Mage](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Tidebinder]+[Mage]) 4 [Frostburn Weird](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Frostburn]+[Weird]) 3 [Cyclonic Rift](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Cyclonic]+[Rift]) 4 [Gainsay](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Gainsay]) 1 [Negate](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Negate]) 1 [Curse of the Swine](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Curse]+[of]+[the]+[Swine]) 
-
-##### 3 (9)
-
-4 [Nightveil Specter](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Nightveil]+[Specter]) 4 [Thassa, God of the Sea](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Thassa,]+[God]+[of]+[the]+[Sea]) 1 [Dissolve](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dissolve]) 
-
-##### 4 (11)
-
-4 [Master of Waves](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Master]+[of]+[Waves]) 3 [Bident of Thassa](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Bident]+[of]+[Thassa]) 2 [Domestication](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Domestication]) 2 [Jace, Architect of Thought](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Jace,]+[Architect]+[of]+[Thought]) 
-
-##### 5 (2)
-
-2 [Jace, Memory Adept](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Jace,]+[Memory]+[Adept]) 
-
-50 Cards
-
-##### Common (29)
-
-20 [Island](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Island]) 4 [Cloudfin Raptor](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Cloudfin]+[Raptor]) 4 [Frostburn Weird](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Frostburn]+[Weird]) 1 [Negate](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Negate]) 
-
-##### Uncommon (12)
-
-4 [Judge's Familiar](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Judge]+[Familiar]) 3 [Rapid Hybridization](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Rapid]+[Hybridization]) 4 [Gainsay](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Gainsay]) 1 [Dissolve](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dissolve]) 
-
-##### Rare (22)
-
-1 [Nykthos, Shrine to Nyx](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Nykthos,]+[Shrine]+[to]+[Nyx]) 4 [Mutavault](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mutavault]) 4 [Tidebinder Mage](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Tidebinder]+[Mage]) 4 [Nightveil Specter](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Nightveil]+[Specter]) 3 [Bident of Thassa](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Bident]+[of]+[Thassa]) 2 [Domestication](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Domestication]) 3 [Cyclonic Rift](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Cyclonic]+[Rift]) 1 [Curse of the Swine](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Curse]+[of]+[the]+[Swine]) 
-
-##### Mythic (12)
-
-4 [Thassa, God of the Sea](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Thassa,]+[God]+[of]+[the]+[Sea]) 4 [Master of Waves](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Master]+[of]+[Waves]) 2 [Jace, Architect of Thought](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Jace,]+[Architect]+[of]+[Thought]) 2 [Jace, Memory Adept](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Jace,]+[Memory]+[Adept]) 
-
-75 Cards
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
+<section class="archive-deck" data-deck id="joseph_nix">
+<h2>Deck</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (16)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Pack]+[Rat]">Pack Rat</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Nightveil]+[Specter]">Nightveil Specter</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Desecration]+[Demon]">Desecration Demon</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Erebos,]+[God]+[of]+[the]+[Dead]">Erebos, God of the Dead</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Gray]+[Merchant]+[of]+[Asphodel]">Gray Merchant of Asphodel</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Thoughtseize]">Thoughtseize</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (10)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Devour]+[Flesh]">Devour Flesh</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Hero]+[Downfall]">Hero's Downfall</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ultimate]+[Price]">Ultimate Price</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (1)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Whip]+[of]+[Erebos]">Whip of Erebos</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Underworld]+[Connections]">Underworld Connections</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (25)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mutavault]">Mutavault</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Temple]+[of]+[Deceit]">Temple of Deceit</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Temple]+[of]+[Silence]">Temple of Silence</a></li>
+<li data-quantity="17"><span class="archive-deck-quantity">17</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Swamp]">Swamp</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (15)</h3>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Pack]+[Rat]">Pack Rat</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Erebos,]+[God]+[of]+[the]+[Dead]">Erebos, God of the Dead</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ultimate]+[Price]">Ultimate Price</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Whip]+[of]+[Erebos]">Whip of Erebos</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Pharika]+[Cure]">Pharika's Cure</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Duress]">Duress</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Doom]+[Blade]">Doom Blade</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Pithing]+[Needle]">Pithing Needle</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Lifebane]+[Zombie]">Lifebane Zombie</a></li>
+</ul>
+</div>
+</div>
+</div>
+</section>
 
  
 
- 
+<section class="archive-deck" data-deck id="andrew_hanson">
+<h2>Deck</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Planeswalker (3)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Chandra,]+[Pyromaster]">Chandra, Pyromaster</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Creature (17)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Boros]+[Reckoner]">Boros Reckoner</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Boon]+[Satyr]">Boon Satyr</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Fleecemane]+[Lion]">Fleecemane Lion</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Voice]+[of]+[Resurgence]">Voice of Resurgence</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Scavenging]+[Ooze]">Scavenging Ooze</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Soldier]+[of]+[the]+[Pantheon]">Soldier of the Pantheon</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (2)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mizzium]+[Mortars]">Mizzium Mortars</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (12)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Lightning]+[Strike]">Lightning Strike</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Selesnya]+[Charm]">Selesnya Charm</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Advent]+[of]+[the]+[Wurm]">Advent of the Wurm</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (2)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Chained]+[to]+[the]+[Rocks]">Chained to the Rocks</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (24)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sacred]+[Foundry]">Sacred Foundry</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Stomping]+[Ground]">Stomping Ground</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Forest]">Forest</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mountain]">Mountain</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Temple]+[Garden]">Temple Garden</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Temple]+[of]+[Abandon]">Temple of Abandon</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Temple]+[of]+[Triumph]">Temple of Triumph</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (15)</h3>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Boon]+[Satyr]">Boon Satyr</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Scavenging]+[Ooze]">Scavenging Ooze</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Chained]+[to]+[the]+[Rocks]">Chained to the Rocks</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mizzium]+[Mortars]">Mizzium Mortars</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Destructive]+[Revelry]">Destructive Revelry</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Last]+[Breath]">Last Breath</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Boros]+[Charm]">Boros Charm</a></li>
+</ul>
+</div>
+</div>
+</div>
+</section>
 
  
 
-[Deal Another Hand](https://web.archive.org/web/20221004163605/https://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Master+of+Waves)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Rapid+Hybridization)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Cyclonic+Rift)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Rapid+Hybridization)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mutavault)
-
- 
-
-#### Joseph Nix
-
-#####  
-
-[![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)](https://web.archive.org/web/20221004163605/https://magic.wizards.com/en/decklist/deck-list-fca8eeae78807c69722947c038256ecf.txt?n=Joseph%20Nix)
-
- 
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (16)
-
-3 [Pack Rat](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Pack]+[Rat]) 4 [Nightveil Specter](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Nightveil]+[Specter]) 4 [Desecration Demon](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Desecration]+[Demon]) 1 [Erebos, God of the Dead](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Erebos,]+[God]+[of]+[the]+[Dead]) 4 [Gray Merchant of Asphodel](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Gray]+[Merchant]+[of]+[Asphodel]) 
-
-##### Sorcery (4)
-
-4 [Thoughtseize](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Thoughtseize]) 
-
-##### Instant (10)
-
-4 [Devour Flesh](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Devour]+[Flesh]) 4 [Hero's Downfall](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Hero]+[Downfall]) 2 [Ultimate Price](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ultimate]+[Price]) 
-
-##### Artifact (1)
-
-1 [Whip of Erebos](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Whip]+[of]+[Erebos]) 
-
-##### Enchantment (4)
-
-4 [Underworld Connections](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Underworld]+[Connections]) 
-
-##### Land (25)
-
-4 [Mutavault](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mutavault]) 2 [Temple of Deceit](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Temple]+[of]+[Deceit]) 2 [Temple of Silence](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Temple]+[of]+[Silence]) 17 [Swamp](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Swamp]) 
-
-60 Cards
-
-##### Sideboard (15)
-
-1 [Pack Rat](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Pack]+[Rat]) 1 [Erebos, God of the Dead](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Erebos,]+[God]+[of]+[the]+[Dead]) 1 [Ultimate Price](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ultimate]+[Price]) 1 [Whip of Erebos](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Whip]+[of]+[Erebos]) 2 [Pharika's Cure](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Pharika]+[Cure]) 2 [Duress](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Duress]) 2 [Doom Blade](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Doom]+[Blade]) 2 [Pithing Needle](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Pithing]+[Needle]) 3 [Lifebane Zombie](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Lifebane]+[Zombie]) 
-
-##### Black (44)
-
-4 [Pack Rat](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Pack]+[Rat]) 4 [Desecration Demon](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Desecration]+[Demon]) 2 [Erebos, God of the Dead](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Erebos,]+[God]+[of]+[the]+[Dead]) 4 [Gray Merchant of Asphodel](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Gray]+[Merchant]+[of]+[Asphodel]) 4 [Thoughtseize](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Thoughtseize]) 4 [Devour Flesh](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Devour]+[Flesh]) 4 [Hero's Downfall](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Hero]+[Downfall]) 3 [Ultimate Price](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ultimate]+[Price]) 4 [Underworld Connections](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Underworld]+[Connections]) 2 [Whip of Erebos](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Whip]+[of]+[Erebos]) 2 [Pharika's Cure](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Pharika]+[Cure]) 2 [Duress](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Duress]) 2 [Doom Blade](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Doom]+[Blade]) 3 [Lifebane Zombie](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Lifebane]+[Zombie]) 
-
-##### Multi colored (4)
-
-4 [Nightveil Specter](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Nightveil]+[Specter]) 
-
-##### Colorless (27)
-
-4 [Mutavault](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mutavault]) 2 [Temple of Deceit](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Temple]+[of]+[Deceit]) 2 [Temple of Silence](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Temple]+[of]+[Silence]) 17 [Swamp](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Swamp]) 2 [Pithing Needle](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Pithing]+[Needle]) 
-
-75 Cards
-
-##### 1 (8)
-
-4 [Thoughtseize](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Thoughtseize]) 2 [Duress](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Duress]) 2 [Pithing Needle](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Pithing]+[Needle]) 
-
-##### 2 (15)
-
-4 [Pack Rat](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Pack]+[Rat]) 4 [Devour Flesh](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Devour]+[Flesh]) 3 [Ultimate Price](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ultimate]+[Price]) 2 [Pharika's Cure](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Pharika]+[Cure]) 2 [Doom Blade](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Doom]+[Blade]) 
-
-##### 3 (15)
-
-4 [Nightveil Specter](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Nightveil]+[Specter]) 4 [Hero's Downfall](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Hero]+[Downfall]) 4 [Underworld Connections](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Underworld]+[Connections]) 3 [Lifebane Zombie](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Lifebane]+[Zombie]) 
-
-##### 4 (8)
-
-4 [Desecration Demon](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Desecration]+[Demon]) 2 [Erebos, God of the Dead](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Erebos,]+[God]+[of]+[the]+[Dead]) 2 [Whip of Erebos](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Whip]+[of]+[Erebos]) 
-
-##### 5 (4)
-
-4 [Gray Merchant of Asphodel](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Gray]+[Merchant]+[of]+[Asphodel]) 
-
-50 Cards
-
-##### Common (31)
-
-17 [Swamp](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Swamp]) 4 [Gray Merchant of Asphodel](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Gray]+[Merchant]+[of]+[Asphodel]) 4 [Devour Flesh](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Devour]+[Flesh]) 2 [Pharika's Cure](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Pharika]+[Cure]) 2 [Duress](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Duress]) 2 [Doom Blade](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Doom]+[Blade]) 
-
-##### Uncommon (3)
-
-3 [Ultimate Price](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ultimate]+[Price]) 
-
-##### Rare (39)
-
-4 [Mutavault](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mutavault]) 2 [Temple of Deceit](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Temple]+[of]+[Deceit]) 2 [Temple of Silence](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Temple]+[of]+[Silence]) 4 [Pack Rat](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Pack]+[Rat]) 4 [Nightveil Specter](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Nightveil]+[Specter]) 4 [Desecration Demon](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Desecration]+[Demon]) 4 [Thoughtseize](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Thoughtseize]) 4 [Hero's Downfall](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Hero]+[Downfall]) 4 [Underworld Connections](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Underworld]+[Connections]) 2 [Whip of Erebos](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Whip]+[of]+[Erebos]) 2 [Pithing Needle](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Pithing]+[Needle]) 3 [Lifebane Zombie](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Lifebane]+[Zombie]) 
-
-##### Mythic (2)
-
-2 [Erebos, God of the Dead](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Erebos,]+[God]+[of]+[the]+[Dead]) 
-
-75 Cards
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mutavault)
+<section class="archive-deck" data-deck id="todd_anderson">
+<h2>Deck</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (15)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Pack]+[Rat]">Pack Rat</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Nightveil]+[Specter]">Nightveil Specter</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Desecration]+[Demon]">Desecration Demon</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Erebos,]+[God]+[of]+[the]+[Dead]">Erebos, God of the Dead</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Gray]+[Merchant]+[of]+[Asphodel]">Gray Merchant of Asphodel</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Thoughtseize]">Thoughtseize</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (10)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Hero]+[Downfall]">Hero's Downfall</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ultimate]+[Price]">Ultimate Price</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Devour]+[Flesh]">Devour Flesh</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Doom]+[Blade]">Doom Blade</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (1)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Whip]+[of]+[Erebos]">Whip of Erebos</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Underworld]+[Connections]">Underworld Connections</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (26)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Nykthos,]+[Shrine]+[to]+[Nyx]">Nykthos, Shrine to Nyx</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Temple]+[of]+[Deceit]">Temple of Deceit</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mutavault]">Mutavault</a></li>
+<li data-quantity="19"><span class="archive-deck-quantity">19</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Swamp]">Swamp</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (12)</h3>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Pack]+[Rat]">Pack Rat</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Erebos,]+[God]+[of]+[the]+[Dead]">Erebos, God of the Dead</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Devour]+[Flesh]">Devour Flesh</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Pithing]+[Needle]">Pithing Needle</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dark]+[Betrayal]">Dark Betrayal</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Duress]">Duress</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Lifebane]+[Zombie]">Lifebane Zombie</a></li>
+</ul>
+</div>
+</div>
+</div>
+</section>
 
  
 
- 
+<section class="archive-deck" data-deck id="owen_turtenwald">
+<h2>Deck</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (17)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Pack]+[Rat]">Pack Rat</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Nightveil]+[Specter]">Nightveil Specter</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Erebos,]+[God]+[of]+[the]+[Dead]">Erebos, God of the Dead</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Desecration]+[Demon]">Desecration Demon</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Gray]+[Merchant]+[of]+[Asphodel]">Gray Merchant of Asphodel</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Thoughtseize]">Thoughtseize</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (9)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Hero]+[Downfall]">Hero's Downfall</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Devour]+[Flesh]">Devour Flesh</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ultimate]+[Price]">Ultimate Price</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Doom]+[Blade]">Doom Blade</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Underworld]+[Connections]">Underworld Connections</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (26)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mutavault]">Mutavault</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Temple]+[of]+[Deceit]">Temple of Deceit</a></li>
+<li data-quantity="19"><span class="archive-deck-quantity">19</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Swamp]">Swamp</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (15)</h3>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Erebos,]+[God]+[of]+[the]+[Dead]">Erebos, God of the Dead</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Doom]+[Blade]">Doom Blade</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Pharika]+[Cure]">Pharika's Cure</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Lifebane]+[Zombie]">Lifebane Zombie</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dark]+[Betrayal]">Dark Betrayal</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Duress]">Duress</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Shrivel]">Shrivel</a></li>
+</ul>
+</div>
+</div>
+</div>
+</section>
 
  
 
-[Deal Another Hand](https://web.archive.org/web/20221004163605/https://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Gray+Merchant+of+Asphodel)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Gray+Merchant+of+Asphodel)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Gray+Merchant+of+Asphodel)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Devour+Flesh)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Thoughtseize)
-
- 
-
-#### Andrew Hanson
-
-#####  
-
-[![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)](https://web.archive.org/web/20221004163605/https://magic.wizards.com/en/decklist/deck-list-787c61992b60434ff193fc9e003ddf16.txt?n=Andrew%20Hanson)
-
- 
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Planeswalker (3)
-
-3 [Chandra, Pyromaster](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Chandra,]+[Pyromaster]) 
-
-##### Creature (17)
-
-4 [Boros Reckoner](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Boros]+[Reckoner]) 2 [Boon Satyr](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Boon]+[Satyr]) 2 [Fleecemane Lion](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Fleecemane]+[Lion]) 4 [Voice of Resurgence](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Voice]+[of]+[Resurgence]) 1 [Scavenging Ooze](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Scavenging]+[Ooze]) 4 [Soldier of the Pantheon](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Soldier]+[of]+[the]+[Pantheon]) 
-
-##### Sorcery (2)
-
-2 [Mizzium Mortars](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mizzium]+[Mortars]) 
-
-##### Instant (12)
-
-4 [Lightning Strike](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Lightning]+[Strike]) 4 [Selesnya Charm](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Selesnya]+[Charm]) 4 [Advent of the Wurm](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Advent]+[of]+[the]+[Wurm]) 
-
-##### Enchantment (2)
-
-2 [Chained to the Rocks](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Chained]+[to]+[the]+[Rocks]) 
-
-##### Land (24)
-
-4 [Sacred Foundry](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sacred]+[Foundry]) 4 [Stomping Ground](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Stomping]+[Ground]) 2 [Forest](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Forest]) 2 [Mountain](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mountain]) 4 [Temple Garden](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Temple]+[Garden]) 4 [Temple of Abandon](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Temple]+[of]+[Abandon]) 4 [Temple of Triumph](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Temple]+[of]+[Triumph]) 
-
-60 Cards
-
-##### Sideboard (15)
-
-2 [Boon Satyr](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Boon]+[Satyr]) 1 [Scavenging Ooze](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Scavenging]+[Ooze]) 2 [Chained to the Rocks](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Chained]+[to]+[the]+[Rocks]) 2 [Mizzium Mortars](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mizzium]+[Mortars]) 2 [Destructive Revelry](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Destructive]+[Revelry]) 3 [Last Breath](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Last]+[Breath]) 3 [Boros Charm](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Boros]+[Charm]) 
-
-##### White (11)
-
-4 [Soldier of the Pantheon](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Soldier]+[of]+[the]+[Pantheon]) 4 [Chained to the Rocks](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Chained]+[to]+[the]+[Rocks]) 3 [Last Breath](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Last]+[Breath]) 
-
-##### Red (11)
-
-4 [Mizzium Mortars](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mizzium]+[Mortars]) 4 [Lightning Strike](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Lightning]+[Strike]) 3 [Chandra, Pyromaster](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Chandra,]+[Pyromaster]) 
-
-##### Green (6)
-
-4 [Boon Satyr](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Boon]+[Satyr]) 2 [Scavenging Ooze](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Scavenging]+[Ooze]) 
-
-##### Multi colored (23)
-
-4 [Boros Reckoner](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Boros]+[Reckoner]) 2 [Fleecemane Lion](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Fleecemane]+[Lion]) 4 [Voice of Resurgence](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Voice]+[of]+[Resurgence]) 4 [Selesnya Charm](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Selesnya]+[Charm]) 4 [Advent of the Wurm](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Advent]+[of]+[the]+[Wurm]) 2 [Destructive Revelry](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Destructive]+[Revelry]) 3 [Boros Charm](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Boros]+[Charm]) 
-
-##### Colorless (24)
-
-4 [Sacred Foundry](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sacred]+[Foundry]) 4 [Stomping Ground](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Stomping]+[Ground]) 2 [Forest](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Forest]) 2 [Mountain](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mountain]) 4 [Temple Garden](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Temple]+[Garden]) 4 [Temple of Abandon](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Temple]+[of]+[Abandon]) 4 [Temple of Triumph](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Temple]+[of]+[Triumph]) 
-
-75 Cards
-
-##### 1 (8)
-
-4 [Soldier of the Pantheon](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Soldier]+[of]+[the]+[Pantheon]) 4 [Chained to the Rocks](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Chained]+[to]+[the]+[Rocks]) 
-
-##### 2 (28)
-
-2 [Fleecemane Lion](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Fleecemane]+[Lion]) 4 [Voice of Resurgence](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Voice]+[of]+[Resurgence]) 2 [Scavenging Ooze](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Scavenging]+[Ooze]) 4 [Mizzium Mortars](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mizzium]+[Mortars]) 4 [Lightning Strike](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Lightning]+[Strike]) 4 [Selesnya Charm](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Selesnya]+[Charm]) 2 [Destructive Revelry](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Destructive]+[Revelry]) 3 [Last Breath](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Last]+[Breath]) 3 [Boros Charm](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Boros]+[Charm]) 
-
-##### 3 (8)
-
-4 [Boros Reckoner](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Boros]+[Reckoner]) 4 [Boon Satyr](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Boon]+[Satyr]) 
-
-##### 4 (7)
-
-4 [Advent of the Wurm](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Advent]+[of]+[the]+[Wurm]) 3 [Chandra, Pyromaster](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Chandra,]+[Pyromaster]) 
-
-51 Cards
-
-##### Common (11)
-
-2 [Forest](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Forest]) 2 [Mountain](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mountain]) 4 [Lightning Strike](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Lightning]+[Strike]) 3 [Last Breath](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Last]+[Breath]) 
-
-##### Uncommon (9)
-
-4 [Selesnya Charm](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Selesnya]+[Charm]) 2 [Destructive Revelry](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Destructive]+[Revelry]) 3 [Boros Charm](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Boros]+[Charm]) 
-
-##### Rare (48)
-
-4 [Sacred Foundry](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sacred]+[Foundry]) 4 [Stomping Ground](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Stomping]+[Ground]) 4 [Temple Garden](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Temple]+[Garden]) 4 [Temple of Abandon](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Temple]+[of]+[Abandon]) 4 [Temple of Triumph](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Temple]+[of]+[Triumph]) 4 [Boros Reckoner](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Boros]+[Reckoner]) 4 [Boon Satyr](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Boon]+[Satyr]) 2 [Fleecemane Lion](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Fleecemane]+[Lion]) 2 [Scavenging Ooze](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Scavenging]+[Ooze]) 4 [Soldier of the Pantheon](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Soldier]+[of]+[the]+[Pantheon]) 4 [Chained to the Rocks](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Chained]+[to]+[the]+[Rocks]) 4 [Mizzium Mortars](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mizzium]+[Mortars]) 4 [Advent of the Wurm](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Advent]+[of]+[the]+[Wurm]) 
-
-##### Mythic (7)
-
-4 [Voice of Resurgence](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Voice]+[of]+[Resurgence]) 3 [Chandra, Pyromaster](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Chandra,]+[Pyromaster]) 
-
-75 Cards
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Sacred+Foundry)
-
- 
-
- 
-
- 
-
-[Deal Another Hand](https://web.archive.org/web/20221004163605/https://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mizzium+Mortars)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Temple+of+Triumph)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Temple+Garden)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Chained+to+the+Rocks)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Lightning+Strike)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Voice+of+Resurgence)
-
- 
-
-#### Todd Anderson
-
-#####  
-
-[![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)](https://web.archive.org/web/20221004163605/https://magic.wizards.com/en/decklist/deck-list-408bc0996525b67f6c28cfefab1a531c.txt?n=Todd%20Anderson)
-
- 
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (15)
-
-2 [Pack Rat](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Pack]+[Rat]) 4 [Nightveil Specter](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Nightveil]+[Specter]) 4 [Desecration Demon](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Desecration]+[Demon]) 1 [Erebos, God of the Dead](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Erebos,]+[God]+[of]+[the]+[Dead]) 4 [Gray Merchant of Asphodel](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Gray]+[Merchant]+[of]+[Asphodel]) 
-
-##### Sorcery (4)
-
-4 [Thoughtseize](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Thoughtseize]) 
-
-##### Instant (10)
-
-4 [Hero's Downfall](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Hero]+[Downfall]) 1 [Ultimate Price](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ultimate]+[Price]) 2 [Devour Flesh](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Devour]+[Flesh]) 3 [Doom Blade](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Doom]+[Blade]) 
-
-##### Artifact (1)
-
-1 [Whip of Erebos](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Whip]+[of]+[Erebos]) 
-
-##### Enchantment (4)
-
-4 [Underworld Connections](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Underworld]+[Connections]) 
-
-##### Land (26)
-
-1 [Nykthos, Shrine to Nyx](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Nykthos,]+[Shrine]+[to]+[Nyx]) 2 [Temple of Deceit](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Temple]+[of]+[Deceit]) 4 [Mutavault](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mutavault]) 19 [Swamp](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Swamp]) 
-
-60 Cards
-
-##### Sideboard (12)
-
-2 [Pack Rat](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Pack]+[Rat]) 1 [Erebos, God of the Dead](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Erebos,]+[God]+[of]+[the]+[Dead]) 1 [Devour Flesh](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Devour]+[Flesh]) 1 [Pithing Needle](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Pithing]+[Needle]) 1 [Dark Betrayal](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dark]+[Betrayal]) 3 [Duress](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Duress]) 3 [Lifebane Zombie](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Lifebane]+[Zombie]) 
-
-##### Black (41)
-
-4 [Pack Rat](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Pack]+[Rat]) 4 [Desecration Demon](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Desecration]+[Demon]) 2 [Erebos, God of the Dead](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Erebos,]+[God]+[of]+[the]+[Dead]) 4 [Gray Merchant of Asphodel](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Gray]+[Merchant]+[of]+[Asphodel]) 4 [Hero's Downfall](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Hero]+[Downfall]) 4 [Thoughtseize](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Thoughtseize]) 1 [Ultimate Price](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ultimate]+[Price]) 3 [Devour Flesh](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Devour]+[Flesh]) 3 [Doom Blade](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Doom]+[Blade]) 4 [Underworld Connections](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Underworld]+[Connections]) 1 [Whip of Erebos](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Whip]+[of]+[Erebos]) 1 [Dark Betrayal](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dark]+[Betrayal]) 3 [Duress](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Duress]) 3 [Lifebane Zombie](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Lifebane]+[Zombie]) 
-
-##### Multi colored (4)
-
-4 [Nightveil Specter](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Nightveil]+[Specter]) 
-
-##### Colorless (27)
-
-1 [Nykthos, Shrine to Nyx](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Nykthos,]+[Shrine]+[to]+[Nyx]) 2 [Temple of Deceit](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Temple]+[of]+[Deceit]) 4 [Mutavault](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mutavault]) 19 [Swamp](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Swamp]) 1 [Pithing Needle](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Pithing]+[Needle]) 
-
-72 Cards
-
-##### 1 (9)
-
-4 [Thoughtseize](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Thoughtseize]) 1 [Pithing Needle](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Pithing]+[Needle]) 1 [Dark Betrayal](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dark]+[Betrayal]) 3 [Duress](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Duress]) 
-
-##### 2 (11)
-
-4 [Pack Rat](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Pack]+[Rat]) 1 [Ultimate Price](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ultimate]+[Price]) 3 [Devour Flesh](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Devour]+[Flesh]) 3 [Doom Blade](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Doom]+[Blade]) 
-
-##### 3 (15)
-
-4 [Nightveil Specter](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Nightveil]+[Specter]) 4 [Hero's Downfall](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Hero]+[Downfall]) 4 [Underworld Connections](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Underworld]+[Connections]) 3 [Lifebane Zombie](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Lifebane]+[Zombie]) 
-
-##### 4 (7)
-
-4 [Desecration Demon](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Desecration]+[Demon]) 2 [Erebos, God of the Dead](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Erebos,]+[God]+[of]+[the]+[Dead]) 1 [Whip of Erebos](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Whip]+[of]+[Erebos]) 
-
-##### 5 (4)
-
-4 [Gray Merchant of Asphodel](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Gray]+[Merchant]+[of]+[Asphodel]) 
-
-46 Cards
-
-##### Common (32)
-
-19 [Swamp](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Swamp]) 4 [Gray Merchant of Asphodel](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Gray]+[Merchant]+[of]+[Asphodel]) 3 [Devour Flesh](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Devour]+[Flesh]) 3 [Doom Blade](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Doom]+[Blade]) 3 [Duress](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Duress]) 
-
-##### Uncommon (2)
-
-1 [Ultimate Price](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ultimate]+[Price]) 1 [Dark Betrayal](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dark]+[Betrayal]) 
-
-##### Rare (36)
-
-1 [Nykthos, Shrine to Nyx](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Nykthos,]+[Shrine]+[to]+[Nyx]) 2 [Temple of Deceit](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Temple]+[of]+[Deceit]) 4 [Mutavault](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mutavault]) 4 [Pack Rat](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Pack]+[Rat]) 4 [Nightveil Specter](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Nightveil]+[Specter]) 4 [Desecration Demon](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Desecration]+[Demon]) 4 [Hero's Downfall](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Hero]+[Downfall]) 4 [Thoughtseize](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Thoughtseize]) 4 [Underworld Connections](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Underworld]+[Connections]) 1 [Whip of Erebos](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Whip]+[of]+[Erebos]) 1 [Pithing Needle](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Pithing]+[Needle]) 3 [Lifebane Zombie](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Lifebane]+[Zombie]) 
-
-##### Mythic (2)
-
-2 [Erebos, God of the Dead](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Erebos,]+[God]+[of]+[the]+[Dead]) 
-
-72 Cards
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Nykthos%2C+Shrine+to+Nyx)
-
- 
-
- 
-
- 
-
-[Deal Another Hand](https://web.archive.org/web/20221004163605/https://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Underworld+Connections)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Desecration+Demon)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Desecration+Demon)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Devour+Flesh)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Underworld+Connections)
-
- 
-
-#### Owen Turtenwald
-
-#####  
-
-[![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)](https://web.archive.org/web/20221004163605/https://magic.wizards.com/en/decklist/deck-list-5069f76e25cd63e6615e70c742bb1a51.txt?n=Owen%20Turtenwald)
-
- 
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (17)
-
-4 [Pack Rat](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Pack]+[Rat]) 4 [Nightveil Specter](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Nightveil]+[Specter]) 1 [Erebos, God of the Dead](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Erebos,]+[God]+[of]+[the]+[Dead]) 4 [Desecration Demon](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Desecration]+[Demon]) 4 [Gray Merchant of Asphodel](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Gray]+[Merchant]+[of]+[Asphodel]) 
-
-##### Sorcery (4)
-
-4 [Thoughtseize](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Thoughtseize]) 
-
-##### Instant (9)
-
-4 [Hero's Downfall](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Hero]+[Downfall]) 2 [Devour Flesh](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Devour]+[Flesh]) 2 [Ultimate Price](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ultimate]+[Price]) 1 [Doom Blade](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Doom]+[Blade]) 
-
-##### Enchantment (4)
-
-4 [Underworld Connections](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Underworld]+[Connections]) 
-
-##### Land (26)
-
-4 [Mutavault](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mutavault]) 3 [Temple of Deceit](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Temple]+[of]+[Deceit]) 19 [Swamp](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Swamp]) 
-
-60 Cards
-
-##### Sideboard (15)
-
-1 [Erebos, God of the Dead](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Erebos,]+[God]+[of]+[the]+[Dead]) 1 [Doom Blade](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Doom]+[Blade]) 3 [Pharika's Cure](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Pharika]+[Cure]) 3 [Lifebane Zombie](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Lifebane]+[Zombie]) 3 [Dark Betrayal](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dark]+[Betrayal]) 3 [Duress](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Duress]) 1 [Shrivel](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Shrivel]) 
-
-##### Black (45)
-
-4 [Pack Rat](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Pack]+[Rat]) 2 [Erebos, God of the Dead](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Erebos,]+[God]+[of]+[the]+[Dead]) 4 [Desecration Demon](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Desecration]+[Demon]) 4 [Gray Merchant of Asphodel](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Gray]+[Merchant]+[of]+[Asphodel]) 4 [Hero's Downfall](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Hero]+[Downfall]) 4 [Thoughtseize](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Thoughtseize]) 2 [Devour Flesh](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Devour]+[Flesh]) 2 [Ultimate Price](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ultimate]+[Price]) 2 [Doom Blade](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Doom]+[Blade]) 4 [Underworld Connections](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Underworld]+[Connections]) 3 [Pharika's Cure](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Pharika]+[Cure]) 3 [Lifebane Zombie](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Lifebane]+[Zombie]) 3 [Dark Betrayal](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dark]+[Betrayal]) 3 [Duress](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Duress]) 1 [Shrivel](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Shrivel]) 
-
-##### Multi colored (4)
-
-4 [Nightveil Specter](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Nightveil]+[Specter]) 
-
-##### Colorless (26)
-
-4 [Mutavault](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mutavault]) 3 [Temple of Deceit](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Temple]+[of]+[Deceit]) 19 [Swamp](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Swamp]) 
-
-75 Cards
-
-##### 1 (10)
-
-4 [Thoughtseize](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Thoughtseize]) 3 [Dark Betrayal](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dark]+[Betrayal]) 3 [Duress](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Duress]) 
-
-##### 2 (14)
-
-4 [Pack Rat](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Pack]+[Rat]) 2 [Devour Flesh](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Devour]+[Flesh]) 2 [Ultimate Price](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ultimate]+[Price]) 2 [Doom Blade](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Doom]+[Blade]) 3 [Pharika's Cure](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Pharika]+[Cure]) 1 [Shrivel](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Shrivel]) 
-
-##### 3 (15)
-
-4 [Nightveil Specter](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Nightveil]+[Specter]) 4 [Hero's Downfall](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Hero]+[Downfall]) 4 [Underworld Connections](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Underworld]+[Connections]) 3 [Lifebane Zombie](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Lifebane]+[Zombie]) 
-
-##### 4 (6)
-
-2 [Erebos, God of the Dead](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Erebos,]+[God]+[of]+[the]+[Dead]) 4 [Desecration Demon](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Desecration]+[Demon]) 
-
-##### 5 (4)
-
-4 [Gray Merchant of Asphodel](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Gray]+[Merchant]+[of]+[Asphodel]) 
-
-49 Cards
-
-##### Common (34)
-
-19 [Swamp](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Swamp]) 4 [Gray Merchant of Asphodel](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Gray]+[Merchant]+[of]+[Asphodel]) 2 [Devour Flesh](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Devour]+[Flesh]) 2 [Doom Blade](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Doom]+[Blade]) 3 [Pharika's Cure](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Pharika]+[Cure]) 3 [Duress](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Duress]) 1 [Shrivel](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Shrivel]) 
-
-##### Uncommon (5)
-
-2 [Ultimate Price](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ultimate]+[Price]) 3 [Dark Betrayal](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dark]+[Betrayal]) 
-
-##### Rare (34)
-
-4 [Mutavault](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mutavault]) 3 [Temple of Deceit](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Temple]+[of]+[Deceit]) 4 [Pack Rat](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Pack]+[Rat]) 4 [Nightveil Specter](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Nightveil]+[Specter]) 4 [Desecration Demon](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Desecration]+[Demon]) 4 [Hero's Downfall](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Hero]+[Downfall]) 4 [Thoughtseize](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Thoughtseize]) 4 [Underworld Connections](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Underworld]+[Connections]) 3 [Lifebane Zombie](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Lifebane]+[Zombie]) 
-
-##### Mythic (2)
-
-2 [Erebos, God of the Dead](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Erebos,]+[God]+[of]+[the]+[Dead]) 
-
-75 Cards
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mutavault)
-
- 
-
- 
-
- 
-
-[Deal Another Hand](https://web.archive.org/web/20221004163605/https://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Underworld+Connections)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mutavault)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-
- 
-
-#### Valentin Mackl
-
-#####  
-
-[![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)](https://web.archive.org/web/20221004163605/https://magic.wizards.com/en/decklist/deck-list-8824bfd13fc10f4a79d6f00ca7c32ea1.txt?n=Valentin%20Mackl)
-
- 
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Planeswalker (2)
-
-2 [Jace, Architect of Thought](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Jace,]+[Architect]+[of]+[Thought]) 
-
-##### Creature (28)
-
-4 [Cloudfin Raptor](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Cloudfin]+[Raptor]) 4 [Judge's Familiar](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Judge]+[Familiar]) 4 [Tidebinder Mage](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Tidebinder]+[Mage]) 4 [Frostburn Weird](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Frostburn]+[Weird]) 4 [Nightveil Specter](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Nightveil]+[Specter]) 4 [Thassa, God of the Sea](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Thassa,]+[God]+[of]+[the]+[Sea]) 4 [Master of Waves](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Master]+[of]+[Waves]) 
-
-##### Instant (4)
-
-2 [Cyclonic Rift](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Cyclonic]+[Rift]) 2 [Dissolve](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dissolve]) 
-
-##### Artifact (2)
-
-2 [Bident of Thassa](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Bident]+[of]+[Thassa]) 
-
-##### Land (24)
-
-4 [Mutavault](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mutavault]) 20 [Island](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Island]) 
-
-60 Cards
-
-##### Sideboard (15)
-
-2 [Jace, Architect of Thought](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Jace,]+[Architect]+[of]+[Thought]) 2 [Ætherling](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%C3%86therling]) 3 [Gainsay](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Gainsay]) 1 [Negate](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Negate]) 3 [Domestication](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Domestication]) 3 [Rapid Hybridization](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Rapid]+[Hybridization]) 1 [Nykthos, Shrine to Nyx](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Nykthos,]+[Shrine]+[to]+[Nyx]) 
-
-##### Blue (38)
-
-4 [Cloudfin Raptor](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Cloudfin]+[Raptor]) 4 [Tidebinder Mage](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Tidebinder]+[Mage]) 4 [Thassa, God of the Sea](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Thassa,]+[God]+[of]+[the]+[Sea]) 4 [Master of Waves](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Master]+[of]+[Waves]) 2 [Bident of Thassa](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Bident]+[of]+[Thassa]) 2 [Cyclonic Rift](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Cyclonic]+[Rift]) 2 [Dissolve](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dissolve]) 4 [Jace, Architect of Thought](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Jace,]+[Architect]+[of]+[Thought]) 2 [Ætherling](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%C3%86therling]) 3 [Gainsay](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Gainsay]) 1 [Negate](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Negate]) 3 [Domestication](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Domestication]) 3 [Rapid Hybridization](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Rapid]+[Hybridization]) 
-
-##### Multi colored (12)
-
-4 [Judge's Familiar](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Judge]+[Familiar]) 4 [Frostburn Weird](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Frostburn]+[Weird]) 4 [Nightveil Specter](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Nightveil]+[Specter]) 
-
-##### Colorless (25)
-
-4 [Mutavault](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mutavault]) 20 [Island](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Island]) 1 [Nykthos, Shrine to Nyx](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Nykthos,]+[Shrine]+[to]+[Nyx]) 
-
-75 Cards
-
-##### 1 (11)
-
-4 [Cloudfin Raptor](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Cloudfin]+[Raptor]) 4 [Judge's Familiar](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Judge]+[Familiar]) 3 [Rapid Hybridization](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Rapid]+[Hybridization]) 
-
-##### 2 (14)
-
-4 [Tidebinder Mage](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Tidebinder]+[Mage]) 4 [Frostburn Weird](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Frostburn]+[Weird]) 2 [Cyclonic Rift](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Cyclonic]+[Rift]) 3 [Gainsay](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Gainsay]) 1 [Negate](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Negate]) 
-
-##### 3 (10)
-
-4 [Nightveil Specter](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Nightveil]+[Specter]) 4 [Thassa, God of the Sea](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Thassa,]+[God]+[of]+[the]+[Sea]) 2 [Dissolve](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dissolve]) 
-
-##### 4 (13)
-
-4 [Master of Waves](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Master]+[of]+[Waves]) 2 [Bident of Thassa](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Bident]+[of]+[Thassa]) 4 [Jace, Architect of Thought](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Jace,]+[Architect]+[of]+[Thought]) 3 [Domestication](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Domestication]) 
-
-##### 6 (2)
-
-2 [Ætherling](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%C3%86therling]) 
-
-50 Cards
-
-##### Common (29)
-
-20 [Island](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Island]) 4 [Cloudfin Raptor](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Cloudfin]+[Raptor]) 4 [Frostburn Weird](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Frostburn]+[Weird]) 1 [Negate](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Negate]) 
-
-##### Uncommon (12)
-
-4 [Judge's Familiar](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Judge]+[Familiar]) 2 [Dissolve](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dissolve]) 3 [Gainsay](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Gainsay]) 3 [Rapid Hybridization](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Rapid]+[Hybridization]) 
-
-##### Rare (22)
-
-4 [Mutavault](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mutavault]) 4 [Tidebinder Mage](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Tidebinder]+[Mage]) 4 [Nightveil Specter](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Nightveil]+[Specter]) 2 [Bident of Thassa](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Bident]+[of]+[Thassa]) 2 [Cyclonic Rift](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Cyclonic]+[Rift]) 2 [Ætherling](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%C3%86therling]) 3 [Domestication](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Domestication]) 1 [Nykthos, Shrine to Nyx](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Nykthos,]+[Shrine]+[to]+[Nyx]) 
-
-##### Mythic (12)
-
-4 [Thassa, God of the Sea](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Thassa,]+[God]+[of]+[the]+[Sea]) 4 [Master of Waves](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Master]+[of]+[Waves]) 4 [Jace, Architect of Thought](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Jace,]+[Architect]+[of]+[Thought]) 
-
-75 Cards
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mutavault)
-
- 
-
- 
-
- 
-
-[Deal Another Hand](https://web.archive.org/web/20221004163605/https://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Tidebinder+Mage)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Bident+of+Thassa)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Cyclonic+Rift)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Frostburn+Weird)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Master+of+Waves)
-
-#### Paul Rietzl
-
-#####  
-
-[![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)](https://web.archive.org/web/20221004163605/https://magic.wizards.com/en/decklist/deck-list-91b0d60c9540990eb14f4fd01d640909.txt?n=Paul%20Rietzl)
-
- 
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (17)
-
-4 [Pack Rat](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Pack]+[Rat]) 4 [Desecration Demon](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Desecration]+[Demon]) 4 [Nightveil Specter](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Nightveil]+[Specter]) 4 [Gray Merchant of Asphodel](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Gray]+[Merchant]+[of]+[Asphodel]) 1 [Erebos, God of the Dead](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Erebos,]+[God]+[of]+[the]+[Dead]) 
-
-##### Sorcery (4)
-
-4 [Thoughtseize](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Thoughtseize]) 
-
-##### Instant (8)
-
-4 [Hero's Downfall](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Hero]+[Downfall]) 2 [Devour Flesh](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Devour]+[Flesh]) 2 [Ultimate Price](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ultimate]+[Price]) 
-
-##### Artifact (1)
-
-1 [Whip of Erebos](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Whip]+[of]+[Erebos]) 
-
-##### Enchantment (4)
-
-4 [Underworld Connections](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Underworld]+[Connections]) 
-
-##### Land (26)
-
-1 [Nykthos, Shrine to Nyx](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Nykthos,]+[Shrine]+[to]+[Nyx]) 3 [Temple of Deceit](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Temple]+[of]+[Deceit]) 4 [Mutavault](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mutavault]) 18 [Swamp](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Swamp]) 
-
-60 Cards
-
-##### Sideboard (15)
-
-1 [Erebos, God of the Dead](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Erebos,]+[God]+[of]+[the]+[Dead]) 3 [Duress](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Duress]) 3 [Lifebane Zombie](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Lifebane]+[Zombie]) 3 [Pharika's Cure](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Pharika]+[Cure]) 3 [Dark Betrayal](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dark]+[Betrayal]) 2 [Doom Blade](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Doom]+[Blade]) 
-
-##### Black (45)
-
-4 [Pack Rat](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Pack]+[Rat]) 4 [Desecration Demon](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Desecration]+[Demon]) 4 [Gray Merchant of Asphodel](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Gray]+[Merchant]+[of]+[Asphodel]) 2 [Erebos, God of the Dead](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Erebos,]+[God]+[of]+[the]+[Dead]) 4 [Thoughtseize](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Thoughtseize]) 4 [Hero's Downfall](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Hero]+[Downfall]) 4 [Underworld Connections](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Underworld]+[Connections]) 2 [Devour Flesh](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Devour]+[Flesh]) 2 [Ultimate Price](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ultimate]+[Price]) 1 [Whip of Erebos](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Whip]+[of]+[Erebos]) 3 [Duress](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Duress]) 3 [Lifebane Zombie](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Lifebane]+[Zombie]) 3 [Pharika's Cure](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Pharika]+[Cure]) 3 [Dark Betrayal](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dark]+[Betrayal]) 2 [Doom Blade](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Doom]+[Blade]) 
-
-##### Multi colored (4)
-
-4 [Nightveil Specter](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Nightveil]+[Specter]) 
-
-##### Colorless (26)
-
-1 [Nykthos, Shrine to Nyx](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Nykthos,]+[Shrine]+[to]+[Nyx]) 3 [Temple of Deceit](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Temple]+[of]+[Deceit]) 4 [Mutavault](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mutavault]) 18 [Swamp](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Swamp]) 
-
-75 Cards
-
-##### 1 (10)
-
-4 [Thoughtseize](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Thoughtseize]) 3 [Duress](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Duress]) 3 [Dark Betrayal](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dark]+[Betrayal]) 
-
-##### 2 (13)
-
-4 [Pack Rat](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Pack]+[Rat]) 2 [Devour Flesh](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Devour]+[Flesh]) 2 [Ultimate Price](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ultimate]+[Price]) 3 [Pharika's Cure](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Pharika]+[Cure]) 2 [Doom Blade](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Doom]+[Blade]) 
-
-##### 3 (15)
-
-4 [Nightveil Specter](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Nightveil]+[Specter]) 4 [Hero's Downfall](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Hero]+[Downfall]) 4 [Underworld Connections](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Underworld]+[Connections]) 3 [Lifebane Zombie](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Lifebane]+[Zombie]) 
-
-##### 4 (7)
-
-4 [Desecration Demon](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Desecration]+[Demon]) 2 [Erebos, God of the Dead](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Erebos,]+[God]+[of]+[the]+[Dead]) 1 [Whip of Erebos](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Whip]+[of]+[Erebos]) 
-
-##### 5 (4)
-
-4 [Gray Merchant of Asphodel](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Gray]+[Merchant]+[of]+[Asphodel]) 
-
-49 Cards
-
-##### Common (32)
-
-18 [Swamp](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Swamp]) 4 [Gray Merchant of Asphodel](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Gray]+[Merchant]+[of]+[Asphodel]) 2 [Devour Flesh](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Devour]+[Flesh]) 3 [Duress](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Duress]) 3 [Pharika's Cure](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Pharika]+[Cure]) 2 [Doom Blade](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Doom]+[Blade]) 
-
-##### Uncommon (5)
-
-2 [Ultimate Price](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ultimate]+[Price]) 3 [Dark Betrayal](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dark]+[Betrayal]) 
-
-##### Rare (36)
-
-1 [Nykthos, Shrine to Nyx](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Nykthos,]+[Shrine]+[to]+[Nyx]) 3 [Temple of Deceit](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Temple]+[of]+[Deceit]) 4 [Mutavault](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mutavault]) 4 [Pack Rat](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Pack]+[Rat]) 4 [Desecration Demon](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Desecration]+[Demon]) 4 [Nightveil Specter](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Nightveil]+[Specter]) 4 [Thoughtseize](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Thoughtseize]) 4 [Hero's Downfall](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Hero]+[Downfall]) 4 [Underworld Connections](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Underworld]+[Connections]) 1 [Whip of Erebos](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Whip]+[of]+[Erebos]) 3 [Lifebane Zombie](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Lifebane]+[Zombie]) 
-
-##### Mythic (2)
-
-2 [Erebos, God of the Dead](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Erebos,]+[God]+[of]+[the]+[Dead]) 
-
-75 Cards
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Nykthos%2C+Shrine+to+Nyx)
-
- 
-
- 
-
- 
-
-[Deal Another Hand](https://web.archive.org/web/20221004163605/https://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Erebos%2C+God+of+the+Dead)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Pack+Rat)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Hero%27s+Downfall)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
+<section class="archive-deck" data-deck id="valentin_mackl">
+<h2>Deck</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Planeswalker (2)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Jace,]+[Architect]+[of]+[Thought]">Jace, Architect of Thought</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Creature (28)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Cloudfin]+[Raptor]">Cloudfin Raptor</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Judge]+[Familiar]">Judge's Familiar</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Tidebinder]+[Mage]">Tidebinder Mage</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Frostburn]+[Weird]">Frostburn Weird</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Nightveil]+[Specter]">Nightveil Specter</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Thassa,]+[God]+[of]+[the]+[Sea]">Thassa, God of the Sea</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Master]+[of]+[Waves]">Master of Waves</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (4)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Cyclonic]+[Rift]">Cyclonic Rift</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dissolve]">Dissolve</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (2)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Bident]+[of]+[Thassa]">Bident of Thassa</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (24)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mutavault]">Mutavault</a></li>
+<li data-quantity="20"><span class="archive-deck-quantity">20</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Island]">Island</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (15)</h3>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Jace,]+[Architect]+[of]+[Thought]">Jace, Architect of Thought</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%C3%86therling]">Ætherling</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Gainsay]">Gainsay</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Negate]">Negate</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Domestication]">Domestication</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Rapid]+[Hybridization]">Rapid Hybridization</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Nykthos,]+[Shrine]+[to]+[Nyx]">Nykthos, Shrine to Nyx</a></li>
+</ul>
+</div>
+</div>
+</div>
+</section>
+
+<section class="archive-deck" data-deck id="paul_rietzl">
+<h2>Deck</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (17)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Pack]+[Rat]">Pack Rat</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Desecration]+[Demon]">Desecration Demon</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Nightveil]+[Specter]">Nightveil Specter</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Gray]+[Merchant]+[of]+[Asphodel]">Gray Merchant of Asphodel</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Erebos,]+[God]+[of]+[the]+[Dead]">Erebos, God of the Dead</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Thoughtseize]">Thoughtseize</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (8)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Hero]+[Downfall]">Hero's Downfall</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Devour]+[Flesh]">Devour Flesh</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ultimate]+[Price]">Ultimate Price</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (1)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Whip]+[of]+[Erebos]">Whip of Erebos</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Underworld]+[Connections]">Underworld Connections</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (26)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Nykthos,]+[Shrine]+[to]+[Nyx]">Nykthos, Shrine to Nyx</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Temple]+[of]+[Deceit]">Temple of Deceit</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mutavault]">Mutavault</a></li>
+<li data-quantity="18"><span class="archive-deck-quantity">18</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Swamp]">Swamp</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (15)</h3>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Erebos,]+[God]+[of]+[the]+[Dead]">Erebos, God of the Dead</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Duress]">Duress</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Lifebane]+[Zombie]">Lifebane Zombie</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Pharika]+[Cure]">Pharika's Cure</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dark]+[Betrayal]">Dark Betrayal</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Doom]+[Blade]">Doom Blade</a></li>
+</ul>
+</div>
+</div>
+</div>
+</section>
 
 * * *
 
@@ -1151,915 +799,550 @@ Sort by:
 
  
 
-#### Matt Sperling
-
-#####  
-
-[![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)](https://web.archive.org/web/20221004163605/https://magic.wizards.com/en/decklist/deck-list-91b0d60c9540990eb14f4fd01d640909.txt?n=Matt%20Sperling)
-
- 
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (17)
-
-4 [Pack Rat](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Pack]+[Rat]) 4 [Desecration Demon](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Desecration]+[Demon]) 4 [Nightveil Specter](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Nightveil]+[Specter]) 4 [Gray Merchant of Asphodel](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Gray]+[Merchant]+[of]+[Asphodel]) 1 [Erebos, God of the Dead](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Erebos,]+[God]+[of]+[the]+[Dead]) 
-
-##### Sorcery (4)
-
-4 [Thoughtseize](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Thoughtseize]) 
-
-##### Instant (8)
-
-4 [Hero's Downfall](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Hero]+[Downfall]) 2 [Devour Flesh](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Devour]+[Flesh]) 2 [Ultimate Price](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ultimate]+[Price]) 
-
-##### Artifact (1)
-
-1 [Whip of Erebos](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Whip]+[of]+[Erebos]) 
-
-##### Enchantment (4)
-
-4 [Underworld Connections](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Underworld]+[Connections]) 
-
-##### Land (26)
-
-1 [Nykthos, Shrine to Nyx](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Nykthos,]+[Shrine]+[to]+[Nyx]) 3 [Temple of Deceit](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Temple]+[of]+[Deceit]) 4 [Mutavault](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mutavault]) 18 [Swamp](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Swamp]) 
-
-60 Cards
-
-##### Sideboard (15)
-
-1 [Erebos, God of the Dead](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Erebos,]+[God]+[of]+[the]+[Dead]) 3 [Duress](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Duress]) 3 [Lifebane Zombie](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Lifebane]+[Zombie]) 3 [Pharika's Cure](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Pharika]+[Cure]) 3 [Dark Betrayal](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dark]+[Betrayal]) 2 [Doom Blade](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Doom]+[Blade]) 
-
-##### Black (45)
-
-4 [Pack Rat](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Pack]+[Rat]) 4 [Desecration Demon](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Desecration]+[Demon]) 4 [Gray Merchant of Asphodel](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Gray]+[Merchant]+[of]+[Asphodel]) 2 [Erebos, God of the Dead](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Erebos,]+[God]+[of]+[the]+[Dead]) 4 [Thoughtseize](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Thoughtseize]) 4 [Hero's Downfall](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Hero]+[Downfall]) 4 [Underworld Connections](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Underworld]+[Connections]) 2 [Devour Flesh](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Devour]+[Flesh]) 2 [Ultimate Price](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ultimate]+[Price]) 1 [Whip of Erebos](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Whip]+[of]+[Erebos]) 3 [Duress](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Duress]) 3 [Lifebane Zombie](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Lifebane]+[Zombie]) 3 [Pharika's Cure](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Pharika]+[Cure]) 3 [Dark Betrayal](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dark]+[Betrayal]) 2 [Doom Blade](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Doom]+[Blade]) 
-
-##### Multi colored (4)
-
-4 [Nightveil Specter](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Nightveil]+[Specter]) 
-
-##### Colorless (26)
-
-1 [Nykthos, Shrine to Nyx](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Nykthos,]+[Shrine]+[to]+[Nyx]) 3 [Temple of Deceit](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Temple]+[of]+[Deceit]) 4 [Mutavault](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mutavault]) 18 [Swamp](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Swamp]) 
-
-75 Cards
-
-##### 1 (10)
-
-4 [Thoughtseize](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Thoughtseize]) 3 [Duress](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Duress]) 3 [Dark Betrayal](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dark]+[Betrayal]) 
-
-##### 2 (13)
-
-4 [Pack Rat](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Pack]+[Rat]) 2 [Devour Flesh](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Devour]+[Flesh]) 2 [Ultimate Price](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ultimate]+[Price]) 3 [Pharika's Cure](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Pharika]+[Cure]) 2 [Doom Blade](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Doom]+[Blade]) 
-
-##### 3 (15)
-
-4 [Nightveil Specter](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Nightveil]+[Specter]) 4 [Hero's Downfall](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Hero]+[Downfall]) 4 [Underworld Connections](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Underworld]+[Connections]) 3 [Lifebane Zombie](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Lifebane]+[Zombie]) 
-
-##### 4 (7)
-
-4 [Desecration Demon](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Desecration]+[Demon]) 2 [Erebos, God of the Dead](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Erebos,]+[God]+[of]+[the]+[Dead]) 1 [Whip of Erebos](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Whip]+[of]+[Erebos]) 
-
-##### 5 (4)
-
-4 [Gray Merchant of Asphodel](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Gray]+[Merchant]+[of]+[Asphodel]) 
-
-49 Cards
-
-##### Common (32)
-
-18 [Swamp](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Swamp]) 4 [Gray Merchant of Asphodel](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Gray]+[Merchant]+[of]+[Asphodel]) 2 [Devour Flesh](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Devour]+[Flesh]) 3 [Duress](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Duress]) 3 [Pharika's Cure](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Pharika]+[Cure]) 2 [Doom Blade](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Doom]+[Blade]) 
-
-##### Uncommon (5)
-
-2 [Ultimate Price](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ultimate]+[Price]) 3 [Dark Betrayal](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dark]+[Betrayal]) 
-
-##### Rare (36)
-
-1 [Nykthos, Shrine to Nyx](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Nykthos,]+[Shrine]+[to]+[Nyx]) 3 [Temple of Deceit](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Temple]+[of]+[Deceit]) 4 [Mutavault](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mutavault]) 4 [Pack Rat](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Pack]+[Rat]) 4 [Desecration Demon](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Desecration]+[Demon]) 4 [Nightveil Specter](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Nightveil]+[Specter]) 4 [Thoughtseize](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Thoughtseize]) 4 [Hero's Downfall](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Hero]+[Downfall]) 4 [Underworld Connections](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Underworld]+[Connections]) 1 [Whip of Erebos](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Whip]+[of]+[Erebos]) 3 [Lifebane Zombie](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Lifebane]+[Zombie]) 
-
-##### Mythic (2)
-
-2 [Erebos, God of the Dead](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Erebos,]+[God]+[of]+[the]+[Dead]) 
-
-75 Cards
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Nykthos%2C+Shrine+to+Nyx)
+<section class="archive-deck" data-deck id="matt_sperling">
+<h2>Deck</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (17)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Pack]+[Rat]">Pack Rat</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Desecration]+[Demon]">Desecration Demon</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Nightveil]+[Specter]">Nightveil Specter</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Gray]+[Merchant]+[of]+[Asphodel]">Gray Merchant of Asphodel</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Erebos,]+[God]+[of]+[the]+[Dead]">Erebos, God of the Dead</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Thoughtseize]">Thoughtseize</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (8)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Hero]+[Downfall]">Hero's Downfall</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Devour]+[Flesh]">Devour Flesh</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ultimate]+[Price]">Ultimate Price</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (1)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Whip]+[of]+[Erebos]">Whip of Erebos</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Underworld]+[Connections]">Underworld Connections</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (26)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Nykthos,]+[Shrine]+[to]+[Nyx]">Nykthos, Shrine to Nyx</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Temple]+[of]+[Deceit]">Temple of Deceit</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mutavault]">Mutavault</a></li>
+<li data-quantity="18"><span class="archive-deck-quantity">18</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Swamp]">Swamp</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (15)</h3>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Erebos,]+[God]+[of]+[the]+[Dead]">Erebos, God of the Dead</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Duress]">Duress</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Lifebane]+[Zombie]">Lifebane Zombie</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Pharika]+[Cure]">Pharika's Cure</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dark]+[Betrayal]">Dark Betrayal</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Doom]+[Blade]">Doom Blade</a></li>
+</ul>
+</div>
+</div>
+</div>
+</section>
 
  
 
- 
+<section class="archive-deck" data-deck id="pat_cox">
+<h2>Deck</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Planeswalker (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ajani,]+[Caller]+[of]+[the]+[Pride]">Ajani, Caller of the Pride</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Creature (27)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Soldier]+[of]+[the]+[Pantheon]">Soldier of the Pantheon</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dryad]+[Militant]">Dryad Militant</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Boros]+[Elite]">Boros Elite</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Daring]+[Skyjek]">Daring Skyjek</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Precinct]+[Captain]">Precinct Captain</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Azorius]+[Arrester]">Azorius Arrester</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Imposing]+[Sovereign]">Imposing Sovereign</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Banisher]+[Priest]">Banisher Priest</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (6)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Brave]+[the]+[Elements]">Brave the Elements</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Boros]+[Charm]">Boros Charm</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (1)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Spear]+[of]+[Heliod]">Spear of Heliod</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (22)</h4>
+<ul>
+<li data-quantity="10"><span class="archive-deck-quantity">10</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Plains]">Plains</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sacred]+[Foundry]">Sacred Foundry</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Temple]+[of]+[Triumph]">Temple of Triumph</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mutavault]">Mutavault</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (15)</h3>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Boros]+[Charm]">Boros Charm</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Spear]+[of]+[Heliod]">Spear of Heliod</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mizzium]+[Mortars]">Mizzium Mortars</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Fiendslayer]+[Paladin]">Fiendslayer Paladin</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Glare]+[of]+[Heresy]">Glare of Heresy</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Gideon,]+[Champion]+[of]+[Justice]">Gideon, Champion of Justice</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Burning]+[Earth]">Burning Earth</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Electrickery]">Electrickery</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Pacifism]">Pacifism</a></li>
+</ul>
+</div>
+</div>
+</div>
+</section>
 
  
 
-[Deal Another Hand](https://web.archive.org/web/20221004163605/https://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Pack+Rat)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mutavault)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Desecration+Demon)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Ultimate+Price)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Gray+Merchant+of+Asphodel)
-
- 
-
-#### Pat Cox
-
-#####  
-
-[![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)](https://web.archive.org/web/20221004163605/https://magic.wizards.com/en/decklist/deck-list-cf8fe8da3ba59593e76910fb1b1e81a5.txt?n=Pat%20Cox)
-
- 
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Planeswalker (4)
-
-4 [Ajani, Caller of the Pride](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ajani,]+[Caller]+[of]+[the]+[Pride]) 
-
-##### Creature (27)
-
-4 [Soldier of the Pantheon](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Soldier]+[of]+[the]+[Pantheon]) 4 [Dryad Militant](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dryad]+[Militant]) 4 [Boros Elite](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Boros]+[Elite]) 4 [Daring Skyjek](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Daring]+[Skyjek]) 4 [Precinct Captain](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Precinct]+[Captain]) 1 [Azorius Arrester](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Azorius]+[Arrester]) 2 [Imposing Sovereign](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Imposing]+[Sovereign]) 4 [Banisher Priest](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Banisher]+[Priest]) 
-
-##### Instant (6)
-
-4 [Brave the Elements](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Brave]+[the]+[Elements]) 2 [Boros Charm](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Boros]+[Charm]) 
-
-##### Artifact (1)
-
-1 [Spear of Heliod](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Spear]+[of]+[Heliod]) 
-
-##### Land (22)
-
-10 [Plains](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Plains]) 4 [Sacred Foundry](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sacred]+[Foundry]) 4 [Temple of Triumph](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Temple]+[of]+[Triumph]) 4 [Mutavault](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mutavault]) 
-
-60 Cards
-
-##### Sideboard (15)
-
-2 [Boros Charm](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Boros]+[Charm]) 1 [Spear of Heliod](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Spear]+[of]+[Heliod]) 2 [Mizzium Mortars](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mizzium]+[Mortars]) 3 [Fiendslayer Paladin](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Fiendslayer]+[Paladin]) 1 [Glare of Heresy](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Glare]+[of]+[Heresy]) 1 [Gideon, Champion of Justice](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Gideon,]+[Champion]+[of]+[Justice]) 1 [Burning Earth](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Burning]+[Earth]) 2 [Electrickery](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Electrickery]) 2 [Pacifism](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Pacifism]) 
-
-##### White (40)
-
-4 [Soldier of the Pantheon](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Soldier]+[of]+[the]+[Pantheon]) 4 [Boros Elite](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Boros]+[Elite]) 4 [Daring Skyjek](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Daring]+[Skyjek]) 4 [Precinct Captain](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Precinct]+[Captain]) 1 [Azorius Arrester](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Azorius]+[Arrester]) 2 [Imposing Sovereign](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Imposing]+[Sovereign]) 4 [Banisher Priest](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Banisher]+[Priest]) 4 [Brave the Elements](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Brave]+[the]+[Elements]) 2 [Spear of Heliod](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Spear]+[of]+[Heliod]) 4 [Ajani, Caller of the Pride](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ajani,]+[Caller]+[of]+[the]+[Pride]) 3 [Fiendslayer Paladin](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Fiendslayer]+[Paladin]) 1 [Glare of Heresy](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Glare]+[of]+[Heresy]) 1 [Gideon, Champion of Justice](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Gideon,]+[Champion]+[of]+[Justice]) 2 [Pacifism](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Pacifism]) 
-
-##### Red (5)
-
-2 [Mizzium Mortars](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mizzium]+[Mortars]) 1 [Burning Earth](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Burning]+[Earth]) 2 [Electrickery](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Electrickery]) 
-
-##### Multi colored (8)
-
-4 [Dryad Militant](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dryad]+[Militant]) 4 [Boros Charm](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Boros]+[Charm]) 
-
-##### Colorless (22)
-
-10 [Plains](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Plains]) 4 [Sacred Foundry](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sacred]+[Foundry]) 4 [Temple of Triumph](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Temple]+[of]+[Triumph]) 4 [Mutavault](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mutavault]) 
-
-75 Cards
-
-##### 1 (18)
-
-4 [Soldier of the Pantheon](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Soldier]+[of]+[the]+[Pantheon]) 4 [Dryad Militant](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dryad]+[Militant]) 4 [Boros Elite](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Boros]+[Elite]) 4 [Brave the Elements](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Brave]+[the]+[Elements]) 2 [Electrickery](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Electrickery]) 
-
-##### 2 (20)
-
-4 [Daring Skyjek](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Daring]+[Skyjek]) 4 [Precinct Captain](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Precinct]+[Captain]) 1 [Azorius Arrester](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Azorius]+[Arrester]) 2 [Imposing Sovereign](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Imposing]+[Sovereign]) 4 [Boros Charm](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Boros]+[Charm]) 2 [Mizzium Mortars](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mizzium]+[Mortars]) 1 [Glare of Heresy](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Glare]+[of]+[Heresy]) 2 [Pacifism](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Pacifism]) 
-
-##### 3 (13)
-
-4 [Banisher Priest](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Banisher]+[Priest]) 2 [Spear of Heliod](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Spear]+[of]+[Heliod]) 4 [Ajani, Caller of the Pride](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ajani,]+[Caller]+[of]+[the]+[Pride]) 3 [Fiendslayer Paladin](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Fiendslayer]+[Paladin]) 
-
-##### 4 (2)
-
-1 [Gideon, Champion of Justice](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Gideon,]+[Champion]+[of]+[Justice]) 1 [Burning Earth](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Burning]+[Earth]) 
-
-53 Cards
-
-##### Common (17)
-
-10 [Plains](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Plains]) 4 [Daring Skyjek](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Daring]+[Skyjek]) 1 [Azorius Arrester](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Azorius]+[Arrester]) 2 [Electrickery](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Electrickery]) 
-
-##### Uncommon (23)
-
-4 [Dryad Militant](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dryad]+[Militant]) 4 [Boros Elite](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Boros]+[Elite]) 4 [Banisher Priest](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Banisher]+[Priest]) 4 [Brave the Elements](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Brave]+[the]+[Elements]) 4 [Boros Charm](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Boros]+[Charm]) 1 [Glare of Heresy](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Glare]+[of]+[Heresy]) 2 [Pacifism](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Pacifism]) 
-
-##### Rare (30)
-
-4 [Sacred Foundry](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sacred]+[Foundry]) 4 [Temple of Triumph](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Temple]+[of]+[Triumph]) 4 [Mutavault](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mutavault]) 4 [Soldier of the Pantheon](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Soldier]+[of]+[the]+[Pantheon]) 4 [Precinct Captain](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Precinct]+[Captain]) 2 [Imposing Sovereign](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Imposing]+[Sovereign]) 2 [Spear of Heliod](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Spear]+[of]+[Heliod]) 2 [Mizzium Mortars](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mizzium]+[Mortars]) 3 [Fiendslayer Paladin](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Fiendslayer]+[Paladin]) 1 [Burning Earth](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Burning]+[Earth]) 
-
-##### Mythic (5)
-
-4 [Ajani, Caller of the Pride](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ajani,]+[Caller]+[of]+[the]+[Pride]) 1 [Gideon, Champion of Justice](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Gideon,]+[Champion]+[of]+[Justice]) 
-
-75 Cards
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Plains)
+<section class="archive-deck" data-deck id="joe_demestrio">
+<h2>Deck</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (61)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Planeswalker (2)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Chandra,]+[Pyromaster]">Chandra, Pyromaster</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Creature (7)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Chandra]+[Phoenix]">Chandra's Phoenix</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Stormbreath]+[Dragon]">Stormbreath Dragon</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (6)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Anger]+[of]+[the]+[Gods]">Anger of the Gods</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mizzium]+[Mortars]">Mizzium Mortars</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (19)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Shock]">Shock</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Lightning]+[Strike]">Lightning Strike</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Magma]+[Jet]">Magma Jet</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Boros]+[Charm]">Boros Charm</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Warleader]+[Helix]">Warleader's Helix</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Chained]+[to]+[the]+[Rocks]">Chained to the Rocks</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (23)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Temple]+[of]+[Silence]">Temple of Silence</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Temple]+[of]+[Triumph]">Temple of Triumph</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Temple]+[of]+[Abandon]">Temple of Abandon</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sacred]+[Foundry]">Sacred Foundry</a></li>
+<li data-quantity="10"><span class="archive-deck-quantity">10</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mountain]">Mountain</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (15)</h3>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mizzium]+[Mortars]">Mizzium Mortars</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Skullcrack]">Skullcrack</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Boros]+[Reckoner]">Boros Reckoner</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Toil]+[&amp;]+[Trouble]">Toil // Trouble</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Assemble]+[the]+[Legion]">Assemble the Legion</a></li>
+</ul>
+</div>
+</div>
+</div>
+</section>
 
  
 
- 
+<section class="archive-deck" data-deck id="ben_johnston">
+<h2>Deck</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Planeswalker (10)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Domri]+[Rade]">Domri Rade</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Xenagos,]+[the]+[Reveler]">Xenagos, the Reveler</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Garruk,]+[Caller]+[of]+[Beasts]">Garruk, Caller of Beasts</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Creature (27)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Polukranos,]+[World]+[Eater]">Polukranos, World Eater</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Elvish]+[Mystic]">Elvish Mystic</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sylvan]+[Caryatid]">Sylvan Caryatid</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Voyaging]+[Satyr]">Voyaging Satyr</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Burning-Tree]+[Emissary]">Burning-Tree Emissary</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Arbor]+[Colossus]">Arbor Colossus</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Nylea,]+[God]+[of]+[the]+[Hunt]">Nylea, God of the Hunt</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ruric]+[Thar,]+[the]+[Unbowed]">Ruric Thar, the Unbowed</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Scavenging]+[Ooze]">Scavenging Ooze</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (23)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Stomping]+[Ground]">Stomping Ground</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Temple]+[of]+[Abandon]">Temple of Abandon</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Nykthos,]+[Shrine]+[to]+[Nyx]">Nykthos, Shrine to Nyx</a></li>
+<li data-quantity="9"><span class="archive-deck-quantity">9</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Forest]">Forest</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mountain]">Mountain</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (15)</h3>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ruric]+[Thar,]+[the]+[Unbowed]">Ruric Thar, the Unbowed</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mistcutter]+[Hydra]">Mistcutter Hydra</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Nylea]+[Disciple]">Nylea's Disciple</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Wasteland]+[Viper]">Wasteland Viper</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Destructive]+[Revelry]">Destructive Revelry</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Time]+[to]+[Feed]">Time to Feed</a></li>
+</ul>
+</div>
+</div>
+</div>
+</section>
 
  
 
-[Deal Another Hand](https://web.archive.org/web/20221004163605/https://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Banisher+Priest)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Soldier+of+the+Pantheon)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Temple+of+Triumph)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Boros+Elite)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Boros+Elite)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Brave+the+Elements)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Imposing+Sovereign)
-
- 
-
-#### Joe Demestrio
-
-#####  
-
-[![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)](https://web.archive.org/web/20221004163605/https://magic.wizards.com/en/decklist/deck-list-89a503dd9d28308aad3cb86e5366cd8b.txt?n=Joe%20Demestrio)
-
- 
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Planeswalker (2)
-
-2 [Chandra, Pyromaster](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Chandra,]+[Pyromaster]) 
-
-##### Creature (7)
-
-4 [Chandra's Phoenix](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Chandra]+[Phoenix]) 3 [Stormbreath Dragon](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Stormbreath]+[Dragon]) 
-
-##### Sorcery (6)
-
-4 [Anger of the Gods](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Anger]+[of]+[the]+[Gods]) 2 [Mizzium Mortars](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mizzium]+[Mortars]) 
-
-##### Instant (19)
-
-4 [Shock](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Shock]) 4 [Lightning Strike](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Lightning]+[Strike]) 4 [Magma Jet](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Magma]+[Jet]) 4 [Boros Charm](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Boros]+[Charm]) 3 [Warleader's Helix](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Warleader]+[Helix]) 
-
-##### Enchantment (4)
-
-4 [Chained to the Rocks](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Chained]+[to]+[the]+[Rocks]) 
-
-##### Land (23)
-
-4 [Temple of Silence](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Temple]+[of]+[Silence]) 4 [Temple of Triumph](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Temple]+[of]+[Triumph]) 1 [Temple of Abandon](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Temple]+[of]+[Abandon]) 4 [Sacred Foundry](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sacred]+[Foundry]) 10 [Mountain](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mountain]) 
-
-61 Cards
-
-##### Sideboard (15)
-
-1 [Mizzium Mortars](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mizzium]+[Mortars]) 4 [Skullcrack](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Skullcrack]) 4 [Boros Reckoner](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Boros]+[Reckoner]) 4 [Toil // Trouble](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Toil]+[&]+[Trouble]) 2 [Assemble the Legion](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Assemble]+[the]+[Legion]) 
-
-##### White (4)
-
-4 [Chained to the Rocks](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Chained]+[to]+[the]+[Rocks]) 
-
-##### Red (36)
-
-4 [Chandra's Phoenix](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Chandra]+[Phoenix]) 3 [Stormbreath Dragon](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Stormbreath]+[Dragon]) 4 [Shock](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Shock]) 4 [Lightning Strike](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Lightning]+[Strike]) 4 [Magma Jet](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Magma]+[Jet]) 4 [Anger of the Gods](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Anger]+[of]+[the]+[Gods]) 3 [Mizzium Mortars](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mizzium]+[Mortars]) 2 [Chandra, Pyromaster](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Chandra,]+[Pyromaster]) 4 [Skullcrack](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Skullcrack]) 4 [Toil // Trouble](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Toil]+[&]+[Trouble]) 
-
-##### Multi colored (13)
-
-4 [Boros Charm](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Boros]+[Charm]) 3 [Warleader's Helix](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Warleader]+[Helix]) 4 [Boros Reckoner](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Boros]+[Reckoner]) 2 [Assemble the Legion](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Assemble]+[the]+[Legion]) 
-
-##### Colorless (23)
-
-4 [Temple of Silence](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Temple]+[of]+[Silence]) 4 [Temple of Triumph](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Temple]+[of]+[Triumph]) 1 [Temple of Abandon](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Temple]+[of]+[Abandon]) 4 [Sacred Foundry](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sacred]+[Foundry]) 10 [Mountain](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mountain]) 
-
-76 Cards
-
-##### 1 (8)
-
-4 [Shock](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Shock]) 4 [Chained to the Rocks](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Chained]+[to]+[the]+[Rocks]) 
-
-##### 2 (19)
-
-4 [Lightning Strike](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Lightning]+[Strike]) 4 [Magma Jet](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Magma]+[Jet]) 4 [Boros Charm](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Boros]+[Charm]) 3 [Mizzium Mortars](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mizzium]+[Mortars]) 4 [Skullcrack](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Skullcrack]) 
-
-##### 3 (16)
-
-4 [Chandra's Phoenix](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Chandra]+[Phoenix]) 4 [Anger of the Gods](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Anger]+[of]+[the]+[Gods]) 4 [Boros Reckoner](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Boros]+[Reckoner]) 4 [Toil // Trouble](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Toil]+[&]+[Trouble]) 
-
-##### 4 (5)
-
-3 [Warleader's Helix](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Warleader]+[Helix]) 2 [Chandra, Pyromaster](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Chandra,]+[Pyromaster]) 
-
-##### 5 (5)
-
-3 [Stormbreath Dragon](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Stormbreath]+[Dragon]) 2 [Assemble the Legion](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Assemble]+[the]+[Legion]) 
-
-53 Cards
-
-##### Common (18)
-
-10 [Mountain](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mountain]) 4 [Shock](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Shock]) 4 [Lightning Strike](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Lightning]+[Strike]) 
-
-##### Uncommon (19)
-
-4 [Magma Jet](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Magma]+[Jet]) 4 [Boros Charm](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Boros]+[Charm]) 3 [Warleader's Helix](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Warleader]+[Helix]) 4 [Skullcrack](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Skullcrack]) 4 [Toil // Trouble](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Toil]+[&]+[Trouble]) 
-
-##### Rare (34)
-
-4 [Temple of Silence](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Temple]+[of]+[Silence]) 4 [Temple of Triumph](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Temple]+[of]+[Triumph]) 1 [Temple of Abandon](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Temple]+[of]+[Abandon]) 4 [Sacred Foundry](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sacred]+[Foundry]) 4 [Chandra's Phoenix](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Chandra]+[Phoenix]) 4 [Chained to the Rocks](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Chained]+[to]+[the]+[Rocks]) 4 [Anger of the Gods](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Anger]+[of]+[the]+[Gods]) 3 [Mizzium Mortars](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mizzium]+[Mortars]) 4 [Boros Reckoner](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Boros]+[Reckoner]) 2 [Assemble the Legion](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Assemble]+[the]+[Legion]) 
-
-##### Mythic (5)
-
-3 [Stormbreath Dragon](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Stormbreath]+[Dragon]) 2 [Chandra, Pyromaster](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Chandra,]+[Pyromaster]) 
-
-76 Cards
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Temple+of+Silence)
+<section class="archive-deck" data-deck id="dustin_ochoa">
+<h2>Deck</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Planeswalker (5)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Jace,]+[Architect]+[of]+[Thought]">Jace, Architect of Thought</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Elspeth,]+[Sun]+[Champion]">Elspeth, Sun's Champion</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Creature (3)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Blood]+[Baron]+[of]+[Vizkopa]">Blood Baron of Vizkopa</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%C3%86therling]">Ætherling</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (6)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Supreme]+[Verdict]">Supreme Verdict</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Thoughtseize]">Thoughtseize</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (16)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sphinx]+[Revelation]">Sphinx's Revelation</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Azorius]+[Charm]">Azorius Charm</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Doom]+[Blade]">Doom Blade</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Hero]+[Downfall]">Hero's Downfall</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Devour]+[Flesh]">Devour Flesh</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dissolve]">Dissolve</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (3)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Detention]+[Sphere]">Detention Sphere</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (27)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Watery]+[Grave]">Watery Grave</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Hallowed]+[Fountain]">Hallowed Fountain</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Godless]+[Shrine]">Godless Shrine</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Temple]+[of]+[Deceit]">Temple of Deceit</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Temple]+[of]+[Silence]">Temple of Silence</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Azorius]+[Guildgate]">Azorius Guildgate</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Island]">Island</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Plains]">Plains</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (15)</h3>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Blood]+[Baron]+[of]+[Vizkopa]">Blood Baron of Vizkopa</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%C3%86therling]">Ætherling</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Thoughtseize]">Thoughtseize</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Pithing]+[Needle]">Pithing Needle</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Negate]">Negate</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Gainsay]">Gainsay</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sin]+[Collector]">Sin Collector</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Soldier]+[of]+[the]+[Pantheon]">Soldier of the Pantheon</a></li>
+</ul>
+</div>
+</div>
+</div>
+</section>
 
  
 
- 
+<section class="archive-deck" data-deck id="tom_martell">
+<h2>Deck</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (17)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Pack]+[Rat]">Pack Rat</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Nightveil]+[Specter]">Nightveil Specter</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Desecration]+[Demon]">Desecration Demon</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Erebos,]+[God]+[of]+[the]+[Dead]">Erebos, God of the Dead</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Gray]+[Merchant]+[of]+[Asphodel]">Gray Merchant of Asphodel</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Thoughtseize]">Thoughtseize</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (8)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ultimate]+[Price]">Ultimate Price</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Devour]+[Flesh]">Devour Flesh</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Hero]+[Downfall]">Hero's Downfall</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (1)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Whip]+[of]+[Erebos]">Whip of Erebos</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Underworld]+[Connections]">Underworld Connections</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (26)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Temple]+[of]+[Deceit]">Temple of Deceit</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mutavault]">Mutavault</a></li>
+<li data-quantity="18"><span class="archive-deck-quantity">18</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Swamp]">Swamp</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Nykthos,]+[Shrine]+[to]+[Nyx]">Nykthos, Shrine to Nyx</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (15)</h3>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Erebos,]+[God]+[of]+[the]+[Dead]">Erebos, God of the Dead</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Pharika]+[Cure]">Pharika's Cure</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Doom]+[Blade]">Doom Blade</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Duress]">Duress</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Lifebane]+[Zombie]">Lifebane Zombie</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dark]+[Betrayal]">Dark Betrayal</a></li>
+</ul>
+</div>
+</div>
+</div>
+</section>
 
  
 
-[Deal Another Hand](https://web.archive.org/web/20221004163605/https://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Sacred+Foundry)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Sacred+Foundry)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Magma+Jet)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Chained+to+the+Rocks)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Magma+Jet)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Anger+of+the+Gods)
-
- 
-
-#### Ben Johnston
-
-#####  
-
-[![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)](https://web.archive.org/web/20221004163605/https://magic.wizards.com/en/decklist/deck-list-11e6ae6c14354313480a02ef618e9eb9.txt?n=Ben%20Johnston)
-
- 
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Planeswalker (10)
-
-4 [Domri Rade](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Domri]+[Rade]) 2 [Xenagos, the Reveler](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Xenagos,]+[the]+[Reveler]) 4 [Garruk, Caller of Beasts](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Garruk,]+[Caller]+[of]+[Beasts]) 
-
-##### Creature (27)
-
-4 [Polukranos, World Eater](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Polukranos,]+[World]+[Eater]) 4 [Elvish Mystic](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Elvish]+[Mystic]) 4 [Sylvan Caryatid](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sylvan]+[Caryatid]) 4 [Voyaging Satyr](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Voyaging]+[Satyr]) 4 [Burning-Tree Emissary](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Burning-Tree]+[Emissary]) 3 [Arbor Colossus](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Arbor]+[Colossus]) 1 [Nylea, God of the Hunt](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Nylea,]+[God]+[of]+[the]+[Hunt]) 1 [Ruric Thar, the Unbowed](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ruric]+[Thar,]+[the]+[Unbowed]) 2 [Scavenging Ooze](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Scavenging]+[Ooze]) 
-
-##### Land (23)
-
-4 [Stomping Ground](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Stomping]+[Ground]) 4 [Temple of Abandon](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Temple]+[of]+[Abandon]) 4 [Nykthos, Shrine to Nyx](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Nykthos,]+[Shrine]+[to]+[Nyx]) 9 [Forest](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Forest]) 2 [Mountain](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mountain]) 
-
-60 Cards
-
-##### Sideboard (15)
-
-1 [Ruric Thar, the Unbowed](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ruric]+[Thar,]+[the]+[Unbowed]) 4 [Mistcutter Hydra](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mistcutter]+[Hydra]) 3 [Nylea's Disciple](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Nylea]+[Disciple]) 3 [Wasteland Viper](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Wasteland]+[Viper]) 2 [Destructive Revelry](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Destructive]+[Revelry]) 2 [Time to Feed](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Time]+[to]+[Feed]) 
-
-##### Green (38)
-
-4 [Polukranos, World Eater](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Polukranos,]+[World]+[Eater]) 4 [Elvish Mystic](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Elvish]+[Mystic]) 4 [Sylvan Caryatid](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sylvan]+[Caryatid]) 4 [Voyaging Satyr](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Voyaging]+[Satyr]) 3 [Arbor Colossus](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Arbor]+[Colossus]) 1 [Nylea, God of the Hunt](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Nylea,]+[God]+[of]+[the]+[Hunt]) 2 [Scavenging Ooze](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Scavenging]+[Ooze]) 4 [Garruk, Caller of Beasts](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Garruk,]+[Caller]+[of]+[Beasts]) 4 [Mistcutter Hydra](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mistcutter]+[Hydra]) 3 [Nylea's Disciple](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Nylea]+[Disciple]) 3 [Wasteland Viper](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Wasteland]+[Viper]) 2 [Time to Feed](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Time]+[to]+[Feed]) 
-
-##### Multi colored (14)
-
-4 [Burning-Tree Emissary](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Burning-Tree]+[Emissary]) 2 [Ruric Thar, the Unbowed](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ruric]+[Thar,]+[the]+[Unbowed]) 4 [Domri Rade](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Domri]+[Rade]) 2 [Xenagos, the Reveler](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Xenagos,]+[the]+[Reveler]) 2 [Destructive Revelry](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Destructive]+[Revelry]) 
-
-##### Colorless (23)
-
-4 [Stomping Ground](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Stomping]+[Ground]) 4 [Temple of Abandon](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Temple]+[of]+[Abandon]) 4 [Nykthos, Shrine to Nyx](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Nykthos,]+[Shrine]+[to]+[Nyx]) 9 [Forest](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Forest]) 2 [Mountain](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mountain]) 
-
-75 Cards
-
-##### 1 (11)
-
-4 [Elvish Mystic](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Elvish]+[Mystic]) 4 [Mistcutter Hydra](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mistcutter]+[Hydra]) 3 [Wasteland Viper](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Wasteland]+[Viper]) 
-
-##### 2 (16)
-
-4 [Sylvan Caryatid](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sylvan]+[Caryatid]) 4 [Voyaging Satyr](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Voyaging]+[Satyr]) 4 [Burning-Tree Emissary](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Burning-Tree]+[Emissary]) 2 [Scavenging Ooze](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Scavenging]+[Ooze]) 2 [Destructive Revelry](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Destructive]+[Revelry]) 
-
-##### 3 (6)
-
-4 [Domri Rade](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Domri]+[Rade]) 2 [Time to Feed](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Time]+[to]+[Feed]) 
-
-##### 4 (10)
-
-4 [Polukranos, World Eater](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Polukranos,]+[World]+[Eater]) 1 [Nylea, God of the Hunt](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Nylea,]+[God]+[of]+[the]+[Hunt]) 2 [Xenagos, the Reveler](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Xenagos,]+[the]+[Reveler]) 3 [Nylea's Disciple](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Nylea]+[Disciple]) 
-
-##### 5 (3)
-
-3 [Arbor Colossus](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Arbor]+[Colossus]) 
-
-##### 6 (6)
-
-2 [Ruric Thar, the Unbowed](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ruric]+[Thar,]+[the]+[Unbowed]) 4 [Garruk, Caller of Beasts](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Garruk,]+[Caller]+[of]+[Beasts]) 
-
-52 Cards
-
-##### Common (24)
-
-9 [Forest](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Forest]) 2 [Mountain](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mountain]) 4 [Elvish Mystic](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Elvish]+[Mystic]) 4 [Voyaging Satyr](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Voyaging]+[Satyr]) 3 [Nylea's Disciple](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Nylea]+[Disciple]) 2 [Time to Feed](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Time]+[to]+[Feed]) 
-
-##### Uncommon (9)
-
-4 [Burning-Tree Emissary](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Burning-Tree]+[Emissary]) 3 [Wasteland Viper](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Wasteland]+[Viper]) 2 [Destructive Revelry](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Destructive]+[Revelry]) 
-
-##### Rare (27)
-
-4 [Stomping Ground](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Stomping]+[Ground]) 4 [Temple of Abandon](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Temple]+[of]+[Abandon]) 4 [Nykthos, Shrine to Nyx](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Nykthos,]+[Shrine]+[to]+[Nyx]) 4 [Sylvan Caryatid](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sylvan]+[Caryatid]) 3 [Arbor Colossus](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Arbor]+[Colossus]) 2 [Ruric Thar, the Unbowed](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ruric]+[Thar,]+[the]+[Unbowed]) 2 [Scavenging Ooze](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Scavenging]+[Ooze]) 4 [Mistcutter Hydra](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mistcutter]+[Hydra]) 
-
-##### Mythic (15)
-
-4 [Polukranos, World Eater](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Polukranos,]+[World]+[Eater]) 1 [Nylea, God of the Hunt](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Nylea,]+[God]+[of]+[the]+[Hunt]) 4 [Domri Rade](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Domri]+[Rade]) 2 [Xenagos, the Reveler](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Xenagos,]+[the]+[Reveler]) 4 [Garruk, Caller of Beasts](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Garruk,]+[Caller]+[of]+[Beasts]) 
-
-75 Cards
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Stomping+Ground)
+<section class="archive-deck" data-deck id="josh_mcclain">
+<h2>Deck</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Planeswalker (2)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Jace,]+[Architect]+[of]+[Thought]">Jace, Architect of Thought</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Creature (28)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Judge]+[Familiar]">Judge's Familiar</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Cloudfin]+[Raptor]">Cloudfin Raptor</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Frostburn]+[Weird]">Frostburn Weird</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Tidebinder]+[Mage]">Tidebinder Mage</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Nightveil]+[Specter]">Nightveil Specter</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Thassa,]+[God]+[of]+[the]+[Sea]">Thassa, God of the Sea</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Master]+[of]+[Waves]">Master of Waves</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (3)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Rapid]+[Hybridization]">Rapid Hybridization</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Cyclonic]+[Rift]">Cyclonic Rift</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (2)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Bident]+[of]+[Thassa]">Bident of Thassa</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (25)</h4>
+<ul>
+<li data-quantity="20"><span class="archive-deck-quantity">20</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Island]">Island</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mutavault]">Mutavault</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Nykthos,]+[Shrine]+[to]+[Nyx]">Nykthos, Shrine to Nyx</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (14)</h3>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Bident]+[of]+[Thassa]">Bident of Thassa</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Rapid]+[Hybridization]">Rapid Hybridization</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Cyclonic]+[Rift]">Cyclonic Rift</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Jace,]+[Architect]+[of]+[Thought]">Jace, Architect of Thought</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Curse]+[of]+[the]+[Swine]">Curse of the Swine</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Gainsay]">Gainsay</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Domestication]">Domestication</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%C3%86therling]">Ætherling</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dissolve]">Dissolve</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Negate]">Negate</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Runner]+[Bane]">Runner's Bane</a></li>
+</ul>
+</div>
+</div>
+</div>
+</section>
 
  
 
- 
-
- 
-
-[Deal Another Hand](https://web.archive.org/web/20221004163605/https://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Elvish+Mystic)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Scavenging+Ooze)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Sylvan+Caryatid)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Voyaging+Satyr)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Polukranos%2C+World+Eater)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-
- 
-
-#### Dustin Ochoa
-
-#####  
-
-[![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)](https://web.archive.org/web/20221004163605/https://magic.wizards.com/en/decklist/deck-list-1356f3d013b77ddf5a38c4ebea489924.txt?n=Dustin%20Ochoa)
-
- 
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Planeswalker (5)
-
-4 [Jace, Architect of Thought](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Jace,]+[Architect]+[of]+[Thought]) 1 [Elspeth, Sun's Champion](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Elspeth,]+[Sun]+[Champion]) 
-
-##### Creature (3)
-
-2 [Blood Baron of Vizkopa](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Blood]+[Baron]+[of]+[Vizkopa]) 1 [Ætherling](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%C3%86therling]) 
-
-##### Sorcery (6)
-
-4 [Supreme Verdict](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Supreme]+[Verdict]) 2 [Thoughtseize](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Thoughtseize]) 
-
-##### Instant (16)
-
-4 [Sphinx's Revelation](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sphinx]+[Revelation]) 3 [Azorius Charm](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Azorius]+[Charm]) 2 [Doom Blade](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Doom]+[Blade]) 2 [Hero's Downfall](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Hero]+[Downfall]) 2 [Devour Flesh](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Devour]+[Flesh]) 3 [Dissolve](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dissolve]) 
-
-##### Enchantment (3)
-
-3 [Detention Sphere](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Detention]+[Sphere]) 
-
-##### Land (27)
-
-4 [Watery Grave](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Watery]+[Grave]) 4 [Hallowed Fountain](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Hallowed]+[Fountain]) 4 [Godless Shrine](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Godless]+[Shrine]) 4 [Temple of Deceit](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Temple]+[of]+[Deceit]) 4 [Temple of Silence](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Temple]+[of]+[Silence]) 1 [Azorius Guildgate](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Azorius]+[Guildgate]) 3 [Island](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Island]) 3 [Plains](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Plains]) 
-
-60 Cards
-
-##### Sideboard (15)
-
-1 [Blood Baron of Vizkopa](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Blood]+[Baron]+[of]+[Vizkopa]) 1 [Ætherling](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%C3%86therling]) 2 [Thoughtseize](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Thoughtseize]) 1 [Pithing Needle](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Pithing]+[Needle]) 1 [Negate](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Negate]) 3 [Gainsay](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Gainsay]) 3 [Sin Collector](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sin]+[Collector]) 3 [Soldier of the Pantheon](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Soldier]+[of]+[the]+[Pantheon]) 
-
-##### White (4)
-
-1 [Elspeth, Sun's Champion](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Elspeth,]+[Sun]+[Champion]) 3 [Soldier of the Pantheon](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Soldier]+[of]+[the]+[Pantheon]) 
-
-##### Blue (13)
-
-2 [Ætherling](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%C3%86therling]) 3 [Dissolve](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dissolve]) 4 [Jace, Architect of Thought](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Jace,]+[Architect]+[of]+[Thought]) 1 [Negate](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Negate]) 3 [Gainsay](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Gainsay]) 
-
-##### Black (10)
-
-2 [Doom Blade](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Doom]+[Blade]) 2 [Hero's Downfall](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Hero]+[Downfall]) 2 [Devour Flesh](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Devour]+[Flesh]) 4 [Thoughtseize](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Thoughtseize]) 
-
-##### Multi colored (20)
-
-3 [Blood Baron of Vizkopa](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Blood]+[Baron]+[of]+[Vizkopa]) 4 [Supreme Verdict](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Supreme]+[Verdict]) 4 [Sphinx's Revelation](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sphinx]+[Revelation]) 3 [Detention Sphere](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Detention]+[Sphere]) 3 [Azorius Charm](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Azorius]+[Charm]) 3 [Sin Collector](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sin]+[Collector]) 
-
-##### Colorless (28)
-
-4 [Watery Grave](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Watery]+[Grave]) 4 [Hallowed Fountain](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Hallowed]+[Fountain]) 4 [Godless Shrine](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Godless]+[Shrine]) 4 [Temple of Deceit](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Temple]+[of]+[Deceit]) 4 [Temple of Silence](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Temple]+[of]+[Silence]) 1 [Azorius Guildgate](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Azorius]+[Guildgate]) 3 [Island](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Island]) 3 [Plains](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Plains]) 1 [Pithing Needle](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Pithing]+[Needle]) 
-
-75 Cards
-
-##### 1 (8)
-
-4 [Thoughtseize](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Thoughtseize]) 1 [Pithing Needle](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Pithing]+[Needle]) 3 [Soldier of the Pantheon](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Soldier]+[of]+[the]+[Pantheon]) 
-
-##### 2 (11)
-
-3 [Azorius Charm](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Azorius]+[Charm]) 2 [Doom Blade](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Doom]+[Blade]) 2 [Devour Flesh](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Devour]+[Flesh]) 1 [Negate](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Negate]) 3 [Gainsay](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Gainsay]) 
-
-##### 3 (15)
-
-4 [Sphinx's Revelation](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sphinx]+[Revelation]) 3 [Detention Sphere](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Detention]+[Sphere]) 2 [Hero's Downfall](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Hero]+[Downfall]) 3 [Dissolve](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dissolve]) 3 [Sin Collector](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sin]+[Collector]) 
-
-##### 4 (8)
-
-4 [Supreme Verdict](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Supreme]+[Verdict]) 4 [Jace, Architect of Thought](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Jace,]+[Architect]+[of]+[Thought]) 
-
-##### 5 (3)
-
-3 [Blood Baron of Vizkopa](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Blood]+[Baron]+[of]+[Vizkopa]) 
-
-##### 6 (3)
-
-2 [Ætherling](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%C3%86therling]) 1 [Elspeth, Sun's Champion](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Elspeth,]+[Sun]+[Champion]) 
-
-48 Cards
-
-##### Common (12)
-
-1 [Azorius Guildgate](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Azorius]+[Guildgate]) 3 [Island](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Island]) 3 [Plains](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Plains]) 2 [Doom Blade](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Doom]+[Blade]) 2 [Devour Flesh](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Devour]+[Flesh]) 1 [Negate](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Negate]) 
-
-##### Uncommon (12)
-
-3 [Azorius Charm](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Azorius]+[Charm]) 3 [Dissolve](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dissolve]) 3 [Gainsay](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Gainsay]) 3 [Sin Collector](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sin]+[Collector]) 
-
-##### Rare (39)
-
-4 [Watery Grave](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Watery]+[Grave]) 4 [Hallowed Fountain](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Hallowed]+[Fountain]) 4 [Godless Shrine](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Godless]+[Shrine]) 4 [Temple of Deceit](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Temple]+[of]+[Deceit]) 4 [Temple of Silence](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Temple]+[of]+[Silence]) 2 [Ætherling](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%C3%86therling]) 4 [Supreme Verdict](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Supreme]+[Verdict]) 3 [Detention Sphere](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Detention]+[Sphere]) 2 [Hero's Downfall](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Hero]+[Downfall]) 4 [Thoughtseize](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Thoughtseize]) 1 [Pithing Needle](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Pithing]+[Needle]) 3 [Soldier of the Pantheon](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Soldier]+[of]+[the]+[Pantheon]) 
-
-##### Mythic (12)
-
-3 [Blood Baron of Vizkopa](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Blood]+[Baron]+[of]+[Vizkopa]) 4 [Sphinx's Revelation](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sphinx]+[Revelation]) 4 [Jace, Architect of Thought](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Jace,]+[Architect]+[of]+[Thought]) 1 [Elspeth, Sun's Champion](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Elspeth,]+[Sun]+[Champion]) 
-
-75 Cards
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Watery+Grave)
-
- 
-
- 
-
- 
-
-[Deal Another Hand](https://web.archive.org/web/20221004163605/https://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Hallowed+Fountain)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Detention+Sphere)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Temple+of+Silence)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Dissolve)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Plains)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Jace%2C+Architect+of+Thought)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Supreme+Verdict)
-
- 
-
-#### Tom Martell
-
-#####  
-
-[![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)](https://web.archive.org/web/20221004163605/https://magic.wizards.com/en/decklist/deck-list-7dd64736fe5b4a22b4d3c3281448a266.txt?n=Tom%20Martell)
-
- 
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (17)
-
-4 [Pack Rat](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Pack]+[Rat]) 4 [Nightveil Specter](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Nightveil]+[Specter]) 4 [Desecration Demon](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Desecration]+[Demon]) 1 [Erebos, God of the Dead](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Erebos,]+[God]+[of]+[the]+[Dead]) 4 [Gray Merchant of Asphodel](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Gray]+[Merchant]+[of]+[Asphodel]) 
-
-##### Sorcery (4)
-
-4 [Thoughtseize](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Thoughtseize]) 
-
-##### Instant (8)
-
-2 [Ultimate Price](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ultimate]+[Price]) 2 [Devour Flesh](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Devour]+[Flesh]) 4 [Hero's Downfall](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Hero]+[Downfall]) 
-
-##### Artifact (1)
-
-1 [Whip of Erebos](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Whip]+[of]+[Erebos]) 
-
-##### Enchantment (4)
-
-4 [Underworld Connections](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Underworld]+[Connections]) 
-
-##### Land (26)
-
-3 [Temple of Deceit](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Temple]+[of]+[Deceit]) 4 [Mutavault](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mutavault]) 18 [Swamp](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Swamp]) 1 [Nykthos, Shrine to Nyx](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Nykthos,]+[Shrine]+[to]+[Nyx]) 
-
-60 Cards
-
-##### Sideboard (15)
-
-1 [Erebos, God of the Dead](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Erebos,]+[God]+[of]+[the]+[Dead]) 3 [Pharika's Cure](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Pharika]+[Cure]) 2 [Doom Blade](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Doom]+[Blade]) 3 [Duress](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Duress]) 3 [Lifebane Zombie](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Lifebane]+[Zombie]) 3 [Dark Betrayal](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dark]+[Betrayal]) 
-
-##### Black (45)
-
-4 [Pack Rat](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Pack]+[Rat]) 4 [Desecration Demon](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Desecration]+[Demon]) 2 [Erebos, God of the Dead](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Erebos,]+[God]+[of]+[the]+[Dead]) 4 [Gray Merchant of Asphodel](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Gray]+[Merchant]+[of]+[Asphodel]) 4 [Thoughtseize](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Thoughtseize]) 1 [Whip of Erebos](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Whip]+[of]+[Erebos]) 2 [Ultimate Price](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ultimate]+[Price]) 2 [Devour Flesh](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Devour]+[Flesh]) 4 [Underworld Connections](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Underworld]+[Connections]) 4 [Hero's Downfall](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Hero]+[Downfall]) 3 [Pharika's Cure](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Pharika]+[Cure]) 2 [Doom Blade](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Doom]+[Blade]) 3 [Duress](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Duress]) 3 [Lifebane Zombie](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Lifebane]+[Zombie]) 3 [Dark Betrayal](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dark]+[Betrayal]) 
-
-##### Multi colored (4)
-
-4 [Nightveil Specter](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Nightveil]+[Specter]) 
-
-##### Colorless (26)
-
-3 [Temple of Deceit](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Temple]+[of]+[Deceit]) 4 [Mutavault](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mutavault]) 18 [Swamp](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Swamp]) 1 [Nykthos, Shrine to Nyx](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Nykthos,]+[Shrine]+[to]+[Nyx]) 
-
-75 Cards
-
-##### 1 (10)
-
-4 [Thoughtseize](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Thoughtseize]) 3 [Duress](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Duress]) 3 [Dark Betrayal](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dark]+[Betrayal]) 
-
-##### 2 (13)
-
-4 [Pack Rat](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Pack]+[Rat]) 2 [Ultimate Price](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ultimate]+[Price]) 2 [Devour Flesh](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Devour]+[Flesh]) 3 [Pharika's Cure](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Pharika]+[Cure]) 2 [Doom Blade](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Doom]+[Blade]) 
-
-##### 3 (15)
-
-4 [Nightveil Specter](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Nightveil]+[Specter]) 4 [Underworld Connections](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Underworld]+[Connections]) 4 [Hero's Downfall](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Hero]+[Downfall]) 3 [Lifebane Zombie](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Lifebane]+[Zombie]) 
-
-##### 4 (7)
-
-4 [Desecration Demon](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Desecration]+[Demon]) 2 [Erebos, God of the Dead](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Erebos,]+[God]+[of]+[the]+[Dead]) 1 [Whip of Erebos](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Whip]+[of]+[Erebos]) 
-
-##### 5 (4)
-
-4 [Gray Merchant of Asphodel](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Gray]+[Merchant]+[of]+[Asphodel]) 
-
-49 Cards
-
-##### Common (32)
-
-18 [Swamp](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Swamp]) 4 [Gray Merchant of Asphodel](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Gray]+[Merchant]+[of]+[Asphodel]) 2 [Devour Flesh](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Devour]+[Flesh]) 3 [Pharika's Cure](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Pharika]+[Cure]) 2 [Doom Blade](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Doom]+[Blade]) 3 [Duress](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Duress]) 
-
-##### Uncommon (5)
-
-2 [Ultimate Price](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ultimate]+[Price]) 3 [Dark Betrayal](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dark]+[Betrayal]) 
-
-##### Rare (36)
-
-3 [Temple of Deceit](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Temple]+[of]+[Deceit]) 4 [Mutavault](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mutavault]) 1 [Nykthos, Shrine to Nyx](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Nykthos,]+[Shrine]+[to]+[Nyx]) 4 [Pack Rat](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Pack]+[Rat]) 4 [Nightveil Specter](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Nightveil]+[Specter]) 4 [Desecration Demon](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Desecration]+[Demon]) 4 [Thoughtseize](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Thoughtseize]) 1 [Whip of Erebos](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Whip]+[of]+[Erebos]) 4 [Underworld Connections](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Underworld]+[Connections]) 4 [Hero's Downfall](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Hero]+[Downfall]) 3 [Lifebane Zombie](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Lifebane]+[Zombie]) 
-
-##### Mythic (2)
-
-2 [Erebos, God of the Dead](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Erebos,]+[God]+[of]+[the]+[Dead]) 
-
-75 Cards
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Temple+of+Deceit)
-
- 
-
- 
-
- 
-
-[Deal Another Hand](https://web.archive.org/web/20221004163605/https://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Thoughtseize)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Temple+of+Deceit)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Hero%27s+Downfall)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Erebos%2C+God+of+the+Dead)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Underworld+Connections)
-
- 
-
-#### Josh McClain
-
-#####  
-
-[![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)](https://web.archive.org/web/20221004163605/https://magic.wizards.com/en/decklist/deck-list-9bf16dcb12b03cd8e92b0e17fa643db1.txt?n=Josh%20McClain)
-
- 
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Planeswalker (2)
-
-2 [Jace, Architect of Thought](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Jace,]+[Architect]+[of]+[Thought]) 
-
-##### Creature (28)
-
-4 [Judge's Familiar](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Judge]+[Familiar]) 4 [Cloudfin Raptor](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Cloudfin]+[Raptor]) 4 [Frostburn Weird](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Frostburn]+[Weird]) 4 [Tidebinder Mage](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Tidebinder]+[Mage]) 4 [Nightveil Specter](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Nightveil]+[Specter]) 4 [Thassa, God of the Sea](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Thassa,]+[God]+[of]+[the]+[Sea]) 4 [Master of Waves](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Master]+[of]+[Waves]) 
-
-##### Instant (3)
-
-2 [Rapid Hybridization](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Rapid]+[Hybridization]) 1 [Cyclonic Rift](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Cyclonic]+[Rift]) 
-
-##### Artifact (2)
-
-2 [Bident of Thassa](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Bident]+[of]+[Thassa]) 
-
-##### Land (25)
-
-20 [Island](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Island]) 4 [Mutavault](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mutavault]) 1 [Nykthos, Shrine to Nyx](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Nykthos,]+[Shrine]+[to]+[Nyx]) 
-
-60 Cards
-
-##### Sideboard (14)
-
-1 [Bident of Thassa](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Bident]+[of]+[Thassa]) 1 [Rapid Hybridization](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Rapid]+[Hybridization]) 2 [Cyclonic Rift](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Cyclonic]+[Rift]) 1 [Jace, Architect of Thought](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Jace,]+[Architect]+[of]+[Thought]) 1 [Curse of the Swine](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Curse]+[of]+[the]+[Swine]) 2 [Gainsay](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Gainsay]) 2 [Domestication](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Domestication]) 1 [Ætherling](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%C3%86therling]) 1 [Dissolve](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dissolve]) 1 [Negate](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Negate]) 1 [Runner's Bane](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Runner]+[Bane]) 
-
-##### Blue (37)
-
-4 [Cloudfin Raptor](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Cloudfin]+[Raptor]) 4 [Tidebinder Mage](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Tidebinder]+[Mage]) 4 [Thassa, God of the Sea](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Thassa,]+[God]+[of]+[the]+[Sea]) 4 [Master of Waves](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Master]+[of]+[Waves]) 3 [Bident of Thassa](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Bident]+[of]+[Thassa]) 3 [Rapid Hybridization](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Rapid]+[Hybridization]) 3 [Cyclonic Rift](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Cyclonic]+[Rift]) 3 [Jace, Architect of Thought](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Jace,]+[Architect]+[of]+[Thought]) 1 [Curse of the Swine](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Curse]+[of]+[the]+[Swine]) 2 [Gainsay](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Gainsay]) 2 [Domestication](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Domestication]) 1 [Ætherling](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%C3%86therling]) 1 [Dissolve](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dissolve]) 1 [Negate](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Negate]) 1 [Runner's Bane](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Runner]+[Bane]) 
-
-##### Multi colored (12)
-
-4 [Judge's Familiar](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Judge]+[Familiar]) 4 [Frostburn Weird](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Frostburn]+[Weird]) 4 [Nightveil Specter](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Nightveil]+[Specter]) 
-
-##### Colorless (25)
-
-20 [Island](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Island]) 4 [Mutavault](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mutavault]) 1 [Nykthos, Shrine to Nyx](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Nykthos,]+[Shrine]+[to]+[Nyx]) 
-
-74 Cards
-
-##### 1 (11)
-
-4 [Judge's Familiar](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Judge]+[Familiar]) 4 [Cloudfin Raptor](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Cloudfin]+[Raptor]) 3 [Rapid Hybridization](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Rapid]+[Hybridization]) 
-
-##### 2 (16)
-
-4 [Frostburn Weird](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Frostburn]+[Weird]) 4 [Tidebinder Mage](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Tidebinder]+[Mage]) 3 [Cyclonic Rift](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Cyclonic]+[Rift]) 1 [Curse of the Swine](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Curse]+[of]+[the]+[Swine]) 2 [Gainsay](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Gainsay]) 1 [Negate](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Negate]) 1 [Runner's Bane](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Runner]+[Bane]) 
-
-##### 3 (9)
-
-4 [Nightveil Specter](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Nightveil]+[Specter]) 4 [Thassa, God of the Sea](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Thassa,]+[God]+[of]+[the]+[Sea]) 1 [Dissolve](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dissolve]) 
-
-##### 4 (12)
-
-4 [Master of Waves](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Master]+[of]+[Waves]) 3 [Bident of Thassa](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Bident]+[of]+[Thassa]) 3 [Jace, Architect of Thought](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Jace,]+[Architect]+[of]+[Thought]) 2 [Domestication](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Domestication]) 
-
-##### 6 (1)
-
-1 [Ætherling](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%C3%86therling]) 
-
-49 Cards
-
-##### Common (30)
-
-20 [Island](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Island]) 4 [Cloudfin Raptor](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Cloudfin]+[Raptor]) 4 [Frostburn Weird](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Frostburn]+[Weird]) 1 [Negate](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Negate]) 1 [Runner's Bane](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Runner]+[Bane]) 
-
-##### Uncommon (10)
-
-4 [Judge's Familiar](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Judge]+[Familiar]) 3 [Rapid Hybridization](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Rapid]+[Hybridization]) 2 [Gainsay](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Gainsay]) 1 [Dissolve](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dissolve]) 
-
-##### Rare (23)
-
-4 [Mutavault](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mutavault]) 1 [Nykthos, Shrine to Nyx](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Nykthos,]+[Shrine]+[to]+[Nyx]) 4 [Tidebinder Mage](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Tidebinder]+[Mage]) 4 [Nightveil Specter](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Nightveil]+[Specter]) 3 [Bident of Thassa](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Bident]+[of]+[Thassa]) 3 [Cyclonic Rift](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Cyclonic]+[Rift]) 1 [Curse of the Swine](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Curse]+[of]+[the]+[Swine]) 2 [Domestication](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Domestication]) 1 [Ætherling](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[%C3%86therling]) 
-
-##### Mythic (11)
-
-4 [Thassa, God of the Sea](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Thassa,]+[God]+[of]+[the]+[Sea]) 4 [Master of Waves](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Master]+[of]+[Waves]) 3 [Jace, Architect of Thought](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Jace,]+[Architect]+[of]+[Thought]) 
-
-74 Cards
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-
- 
-
- 
-
- 
-
-[Deal Another Hand](https://web.archive.org/web/20221004163605/https://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Master+of+Waves)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Frostburn+Weird)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Master+of+Waves)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Rapid+Hybridization)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Nightveil+Specter)
-
- 
-
-#### Marcel Strautz
-
-#####  
-
-[![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)](https://web.archive.org/web/20221004163605/https://magic.wizards.com/en/decklist/deck-list-c766d099036b35bb516935062f852f7b.txt?n=Marcel%20Strautz)
-
- 
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (32)
-
-4 [Legion Loyalist](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Legion]+[Loyalist]) 3 [Fanatic of Mogis](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Fanatic]+[of]+[Mogis]) 3 [Rubblebelt Maaka](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Rubblebelt]+[Maaka]) 4 [Chandra's Phoenix](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Chandra]+[Phoenix]) 3 [Boros Reckoner](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Boros]+[Reckoner]) 3 [Ash Zealot](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ash]+[Zealot]) 4 [Burning-Tree Emissary](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Burning-Tree]+[Emissary]) 4 [Firefist Striker](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Firefist]+[Striker]) 4 [Rakdos Cackler](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Rakdos]+[Cackler]) 
-
-##### Instant (8)
-
-4 [Lightning Strike](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Lightning]+[Strike]) 4 [Magma Jet](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Magma]+[Jet]) 
-
-##### Land (20)
-
-4 [Sacred Foundry](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sacred]+[Foundry]) 2 [Temple of Triumph](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Temple]+[of]+[Triumph]) 2 [Mutavault](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mutavault]) 12 [Mountain](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mountain]) 
-
-60 Cards
-
-##### Sideboard (15)
-
-2 [Toil // Trouble](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Toil]+[&]+[Trouble]) 2 [Wear // Tear](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Wear]+[&]+[Tear]) 3 [Chained to the Rocks](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Chained]+[to]+[the]+[Rocks]) 2 [Skullcrack](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Skullcrack]) 2 [Glare of Heresy](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Glare]+[of]+[Heresy]) 2 [Flames of the Firebrand](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Flames]+[of]+[the]+[Firebrand]) 2 [Boros Charm](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Boros]+[Charm]) 
-
-##### White (5)
-
-3 [Chained to the Rocks](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Chained]+[to]+[the]+[Rocks]) 2 [Glare of Heresy](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Glare]+[of]+[Heresy]) 
-
-##### Red (37)
-
-4 [Legion Loyalist](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Legion]+[Loyalist]) 3 [Fanatic of Mogis](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Fanatic]+[of]+[Mogis]) 3 [Rubblebelt Maaka](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Rubblebelt]+[Maaka]) 4 [Chandra's Phoenix](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Chandra]+[Phoenix]) 3 [Ash Zealot](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ash]+[Zealot]) 4 [Firefist Striker](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Firefist]+[Striker]) 4 [Lightning Strike](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Lightning]+[Strike]) 4 [Magma Jet](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Magma]+[Jet]) 2 [Toil // Trouble](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Toil]+[&]+[Trouble]) 2 [Wear // Tear](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Wear]+[&]+[Tear]) 2 [Skullcrack](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Skullcrack]) 2 [Flames of the Firebrand](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Flames]+[of]+[the]+[Firebrand]) 
-
-##### Multi colored (13)
-
-3 [Boros Reckoner](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Boros]+[Reckoner]) 4 [Burning-Tree Emissary](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Burning-Tree]+[Emissary]) 4 [Rakdos Cackler](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Rakdos]+[Cackler]) 2 [Boros Charm](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Boros]+[Charm]) 
-
-##### Colorless (20)
-
-4 [Sacred Foundry](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sacred]+[Foundry]) 2 [Temple of Triumph](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Temple]+[of]+[Triumph]) 2 [Mutavault](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mutavault]) 12 [Mountain](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mountain]) 
-
-75 Cards
-
-##### 1 (11)
-
-4 [Legion Loyalist](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Legion]+[Loyalist]) 4 [Rakdos Cackler](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Rakdos]+[Cackler]) 3 [Chained to the Rocks](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Chained]+[to]+[the]+[Rocks]) 
-
-##### 2 (27)
-
-3 [Ash Zealot](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ash]+[Zealot]) 4 [Burning-Tree Emissary](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Burning-Tree]+[Emissary]) 4 [Firefist Striker](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Firefist]+[Striker]) 4 [Lightning Strike](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Lightning]+[Strike]) 4 [Magma Jet](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Magma]+[Jet]) 2 [Wear // Tear](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Wear]+[&]+[Tear]) 2 [Skullcrack](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Skullcrack]) 2 [Glare of Heresy](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Glare]+[of]+[Heresy]) 2 [Boros Charm](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Boros]+[Charm]) 
-
-##### 3 (11)
-
-4 [Chandra's Phoenix](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Chandra]+[Phoenix]) 3 [Boros Reckoner](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Boros]+[Reckoner]) 2 [Toil // Trouble](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Toil]+[&]+[Trouble]) 2 [Flames of the Firebrand](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Flames]+[of]+[the]+[Firebrand]) 
-
-##### 4 (6)
-
-3 [Fanatic of Mogis](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Fanatic]+[of]+[Mogis]) 3 [Rubblebelt Maaka](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Rubblebelt]+[Maaka]) 
-
-55 Cards
-
-##### Common (19)
-
-12 [Mountain](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mountain]) 3 [Rubblebelt Maaka](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Rubblebelt]+[Maaka]) 4 [Lightning Strike](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Lightning]+[Strike]) 
-
-##### Uncommon (31)
-
-3 [Fanatic of Mogis](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Fanatic]+[of]+[Mogis]) 4 [Burning-Tree Emissary](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Burning-Tree]+[Emissary]) 4 [Firefist Striker](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Firefist]+[Striker]) 4 [Rakdos Cackler](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Rakdos]+[Cackler]) 4 [Magma Jet](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Magma]+[Jet]) 2 [Toil // Trouble](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Toil]+[&]+[Trouble]) 2 [Wear // Tear](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Wear]+[&]+[Tear]) 2 [Skullcrack](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Skullcrack]) 2 [Glare of Heresy](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Glare]+[of]+[Heresy]) 2 [Flames of the Firebrand](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Flames]+[of]+[the]+[Firebrand]) 2 [Boros Charm](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Boros]+[Charm]) 
-
-##### Rare (25)
-
-4 [Sacred Foundry](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sacred]+[Foundry]) 2 [Temple of Triumph](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Temple]+[of]+[Triumph]) 2 [Mutavault](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mutavault]) 4 [Legion Loyalist](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Legion]+[Loyalist]) 4 [Chandra's Phoenix](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Chandra]+[Phoenix]) 3 [Boros Reckoner](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Boros]+[Reckoner]) 3 [Ash Zealot](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ash]+[Zealot]) 3 [Chained to the Rocks](https://web.archive.org/web/20221004163605/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Chained]+[to]+[the]+[Rocks]) 
-
-75 Cards
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Sacred+Foundry)
-
- 
-
- 
-
- 
-
-[Deal Another Hand](https://web.archive.org/web/20221004163605/https://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Burning-Tree+Emissary)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Ash+Zealot)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Chandra%27s+Phoenix)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Firefist+Striker)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mutavault)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mutavault)
+<section class="archive-deck" data-deck id="marcel_strautz">
+<h2>Deck</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (32)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Legion]+[Loyalist]">Legion Loyalist</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Fanatic]+[of]+[Mogis]">Fanatic of Mogis</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Rubblebelt]+[Maaka]">Rubblebelt Maaka</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Chandra]+[Phoenix]">Chandra's Phoenix</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Boros]+[Reckoner]">Boros Reckoner</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ash]+[Zealot]">Ash Zealot</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Burning-Tree]+[Emissary]">Burning-Tree Emissary</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Firefist]+[Striker]">Firefist Striker</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Rakdos]+[Cackler]">Rakdos Cackler</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (8)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Lightning]+[Strike]">Lightning Strike</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Magma]+[Jet]">Magma Jet</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (20)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sacred]+[Foundry]">Sacred Foundry</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Temple]+[of]+[Triumph]">Temple of Triumph</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mutavault]">Mutavault</a></li>
+<li data-quantity="12"><span class="archive-deck-quantity">12</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mountain]">Mountain</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (15)</h3>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Toil]+[&amp;]+[Trouble]">Toil // Trouble</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Wear]+[&amp;]+[Tear]">Wear // Tear</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Chained]+[to]+[the]+[Rocks]">Chained to the Rocks</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Skullcrack]">Skullcrack</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Glare]+[of]+[Heresy]">Glare of Heresy</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Flames]+[of]+[the]+[Firebrand]">Flames of the Firebrand</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Boros]+[Charm]">Boros Charm</a></li>
+</ul>
+</div>
+</div>
+</div>
+</section>
 
 * * *
 

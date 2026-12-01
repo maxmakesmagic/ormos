@@ -74,116 +74,70 @@ I guess this is what Esper looks like in the new Standard world: removal, draw s
 
 One thing to note is Yamakawa's fresh perspective in including [Singing Bell Strike](https://web.archive.org/web/20141007000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Singing+Bell+Strike) as removal. Oh, and [Empty the Pits](https://web.archive.org/web/20141007000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Empty+the+Pits). Combined with all the draw spells in the deck, it can lead to an explosive end step.
 
-#### Hiroaki Yamakawa's Esper Control
-
-##### 
-
-[![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)](https://web.archive.org/web/20141007000000/http://magic.wizards.com/en/decklist/deck-list-2bd523c3e7138a8b27c646c05c05bb9f.txt?n=Hiroaki%20Yamakawa%27s%20Esper%20Control)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Planeswalker (3)
-
-3 [Elspeth, Sun's Champion](https://web.archive.org/web/20141007000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Elspeth%252C%2BSun%2527s%2BChampion) 
-
-##### Sorcery (10)
-
-2 [Despise](https://web.archive.org/web/20141007000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Despise) 4 [Divination](https://web.archive.org/web/20141007000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Divination) 4 [End Hostilities](https://web.archive.org/web/20141007000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=End%2BHostilities) 
-
-##### Instant (12)
-
-2 [Last Breath](https://web.archive.org/web/20141007000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Last%2BBreath) 2 [Disdainful Stroke](https://web.archive.org/web/20141007000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Disdainful%2BStroke) 3 [Dissolve](https://web.archive.org/web/20141007000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Dissolve) 4 [Jace's Ingenuity](https://web.archive.org/web/20141007000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Jace%2527s%2BIngenuity) 1 [Empty the Pits](https://web.archive.org/web/20141007000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Empty%2Bthe%2BPits) 
-
-##### Enchantment (8)
-
-4 [Singing Bell Strike](https://web.archive.org/web/20141007000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Singing%2BBell%2BStrike) 4 [Banishing Light](https://web.archive.org/web/20141007000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Banishing%2BLight) 
-
-##### Land (27)
-
-4 [Flooded Strand](https://web.archive.org/web/20141007000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Flooded%2BStrand) 2 [Urborg, Tomb of Yawgmoth](https://web.archive.org/web/20141007000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Urborg%252C%2BTomb%2Bof%2BYawgmoth) 3 [Temple of Enlightenment](https://web.archive.org/web/20141007000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Temple%2Bof%2BEnlightenment) 4 [Temple of Silence](https://web.archive.org/web/20141007000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Temple%2Bof%2BSilence) 4 [Temple of Deceit](https://web.archive.org/web/20141007000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Temple%2Bof%2BDeceit) 5 [Plains](https://web.archive.org/web/20141007000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Plains) 5 [Island](https://web.archive.org/web/20141007000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Island) 
-
-60 Cards 
-
-##### Sideboard (15)
-
-2 [Last Breath](https://web.archive.org/web/20141007000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Last%2BBreath) 2 [Disdainful Stroke](https://web.archive.org/web/20141007000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Disdainful%2BStroke) 1 [Empty the Pits](https://web.archive.org/web/20141007000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Empty%2Bthe%2BPits) 2 [Utter End](https://web.archive.org/web/20141007000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Utter%2BEnd) 2 [Thoughtseize](https://web.archive.org/web/20141007000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Thoughtseize) 3 [Omenspeaker](https://web.archive.org/web/20141007000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Omenspeaker) 3 [Brimaz, King of Oreskos](https://web.archive.org/web/20141007000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Brimaz%252C%2BKing%2Bof%2BOreskos) 
-
-##### White (18)
-
-4 [Last Breath](https://web.archive.org/web/20141007000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Last%2BBreath) 4 [Banishing Light](https://web.archive.org/web/20141007000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Banishing%2BLight) 4 [End Hostilities](https://web.archive.org/web/20141007000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=End%2BHostilities) 3 [Elspeth, Sun's Champion](https://web.archive.org/web/20141007000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Elspeth%252C%2BSun%2527s%2BChampion) 3 [Brimaz, King of Oreskos](https://web.archive.org/web/20141007000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Brimaz%252C%2BKing%2Bof%2BOreskos) 
-
-##### Blue (22)
-
-4 [Singing Bell Strike](https://web.archive.org/web/20141007000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Singing%2BBell%2BStrike) 4 [Disdainful Stroke](https://web.archive.org/web/20141007000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Disdainful%2BStroke) 3 [Dissolve](https://web.archive.org/web/20141007000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Dissolve) 4 [Divination](https://web.archive.org/web/20141007000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Divination) 4 [Jace's Ingenuity](https://web.archive.org/web/20141007000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Jace%2527s%2BIngenuity) 3 [Omenspeaker](https://web.archive.org/web/20141007000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Omenspeaker) 
-
-##### Black (6)
-
-2 [Despise](https://web.archive.org/web/20141007000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Despise) 2 [Empty the Pits](https://web.archive.org/web/20141007000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Empty%2Bthe%2BPits) 2 [Thoughtseize](https://web.archive.org/web/20141007000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Thoughtseize) 
-
-##### Multi colored (2)
-
-2 [Utter End](https://web.archive.org/web/20141007000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Utter%2BEnd) 
-
-##### Colorless (27)
-
-4 [Flooded Strand](https://web.archive.org/web/20141007000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Flooded%2BStrand) 2 [Urborg, Tomb of Yawgmoth](https://web.archive.org/web/20141007000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Urborg%252C%2BTomb%2Bof%2BYawgmoth) 3 [Temple of Enlightenment](https://web.archive.org/web/20141007000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Temple%2Bof%2BEnlightenment) 4 [Temple of Silence](https://web.archive.org/web/20141007000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Temple%2Bof%2BSilence) 4 [Temple of Deceit](https://web.archive.org/web/20141007000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Temple%2Bof%2BDeceit) 5 [Plains](https://web.archive.org/web/20141007000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Plains) 5 [Island](https://web.archive.org/web/20141007000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Island) 
-
-75 Cards 
-
-##### 1 (4)
-
-2 [Despise](https://web.archive.org/web/20141007000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Despise) 2 [Thoughtseize](https://web.archive.org/web/20141007000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Thoughtseize) 
-
-##### 2 (15)
-
-4 [Singing Bell Strike](https://web.archive.org/web/20141007000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Singing%2BBell%2BStrike) 4 [Last Breath](https://web.archive.org/web/20141007000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Last%2BBreath) 4 [Disdainful Stroke](https://web.archive.org/web/20141007000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Disdainful%2BStroke) 3 [Omenspeaker](https://web.archive.org/web/20141007000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Omenspeaker) 
-
-##### 3 (14)
-
-4 [Banishing Light](https://web.archive.org/web/20141007000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Banishing%2BLight) 3 [Dissolve](https://web.archive.org/web/20141007000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Dissolve) 4 [Divination](https://web.archive.org/web/20141007000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Divination) 3 [Brimaz, King of Oreskos](https://web.archive.org/web/20141007000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Brimaz%252C%2BKing%2Bof%2BOreskos) 
-
-##### 4 (4)
-
-2 [Empty the Pits](https://web.archive.org/web/20141007000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Empty%2Bthe%2BPits) 2 [Utter End](https://web.archive.org/web/20141007000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Utter%2BEnd) 
-
-##### 5 (8)
-
-4 [End Hostilities](https://web.archive.org/web/20141007000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=End%2BHostilities) 4 [Jace's Ingenuity](https://web.archive.org/web/20141007000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Jace%2527s%2BIngenuity) 
-
-##### 6 (3)
-
-3 [Elspeth, Sun's Champion](https://web.archive.org/web/20141007000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Elspeth%252C%2BSun%2527s%2BChampion) 
-
-48 Cards 
-
-##### Common (29)
-
-4 [Singing Bell Strike](https://web.archive.org/web/20141007000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Singing%2BBell%2BStrike) 4 [Last Breath](https://web.archive.org/web/20141007000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Last%2BBreath) 4 [Disdainful Stroke](https://web.archive.org/web/20141007000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Disdainful%2BStroke) 4 [Divination](https://web.archive.org/web/20141007000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Divination) 5 [Plains](https://web.archive.org/web/20141007000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Plains) 5 [Island](https://web.archive.org/web/20141007000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Island) 3 [Omenspeaker](https://web.archive.org/web/20141007000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Omenspeaker) 
-
-##### Uncommon (13)
-
-2 [Despise](https://web.archive.org/web/20141007000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Despise) 4 [Banishing Light](https://web.archive.org/web/20141007000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Banishing%2BLight) 3 [Dissolve](https://web.archive.org/web/20141007000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Dissolve) 4 [Jace's Ingenuity](https://web.archive.org/web/20141007000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Jace%2527s%2BIngenuity) 
-
-##### Rare (25)
-
-4 [End Hostilities](https://web.archive.org/web/20141007000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=End%2BHostilities) 4 [Flooded Strand](https://web.archive.org/web/20141007000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Flooded%2BStrand) 2 [Urborg, Tomb of Yawgmoth](https://web.archive.org/web/20141007000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Urborg%252C%2BTomb%2Bof%2BYawgmoth) 3 [Temple of Enlightenment](https://web.archive.org/web/20141007000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Temple%2Bof%2BEnlightenment) 4 [Temple of Silence](https://web.archive.org/web/20141007000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Temple%2Bof%2BSilence) 4 [Temple of Deceit](https://web.archive.org/web/20141007000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Temple%2Bof%2BDeceit) 2 [Utter End](https://web.archive.org/web/20141007000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Utter%2BEnd) 2 [Thoughtseize](https://web.archive.org/web/20141007000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Thoughtseize) 
-
-##### Mythic (8)
-
-3 [Elspeth, Sun's Champion](https://web.archive.org/web/20141007000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Elspeth%252C%2BSun%2527s%2BChampion) 2 [Empty the Pits](https://web.archive.org/web/20141007000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Empty%2Bthe%2BPits) 3 [Brimaz, King of Oreskos](https://web.archive.org/web/20141007000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Brimaz%252C%2BKing%2Bof%2BOreskos) 
-
-75 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Despise) 
-
-[Deal Another Hand](https://web.archive.org/web/20141007000000/http://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Plains)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Despise)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Banishing+Light)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Disdainful+Stroke)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Temple+of+Enlightenment)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Singing+Bell+Strike)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
+<section class="archive-deck" data-deck id="hiroaki_yamakawas_esper_control">
+<h2>Hiroaki Yamakawa's Esper Control</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Planeswalker (3)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Elspeth%252C%2BSun%2527s%2BChampion">Elspeth, Sun's Champion</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (10)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Despise">Despise</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Divination">Divination</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=End%2BHostilities">End Hostilities</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (12)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Last%2BBreath">Last Breath</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Disdainful%2BStroke">Disdainful Stroke</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Dissolve">Dissolve</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Jace%2527s%2BIngenuity">Jace's Ingenuity</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Empty%2Bthe%2BPits">Empty the Pits</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (8)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Singing%2BBell%2BStrike">Singing Bell Strike</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Banishing%2BLight">Banishing Light</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (27)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Flooded%2BStrand">Flooded Strand</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Urborg%252C%2BTomb%2Bof%2BYawgmoth">Urborg, Tomb of Yawgmoth</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Temple%2Bof%2BEnlightenment">Temple of Enlightenment</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Temple%2Bof%2BSilence">Temple of Silence</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Temple%2Bof%2BDeceit">Temple of Deceit</a></li>
+<li data-quantity="5"><span class="archive-deck-quantity">5</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Plains">Plains</a></li>
+<li data-quantity="5"><span class="archive-deck-quantity">5</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Island">Island</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (15)</h3>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Last%2BBreath">Last Breath</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Disdainful%2BStroke">Disdainful Stroke</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Empty%2Bthe%2BPits">Empty the Pits</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Utter%2BEnd">Utter End</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Thoughtseize">Thoughtseize</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Omenspeaker">Omenspeaker</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Brimaz%252C%2BKing%2Bof%2BOreskos">Brimaz, King of Oreskos</a></li>
+</ul>
+</div>
+</div>
+</div>
+</section>

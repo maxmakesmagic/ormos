@@ -91,101 +91,52 @@ I want to take a moment to thank all of my fans and loyal readers. You guys have
 
 I will not be hanging up my pen (keyboard?) permanently, however. Every so often I plan to write a feature for magicthegathering.com, or you might perhaps find me doing some coverage. You just don't write about **Magic** for over half a decade and then go out cold turkey! 
 
-#### Building on a Budget: Ninja Attack! (About 30 Tickets)
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (28)
-
-2 [Higure, the Still Wind](https://web.archive.org/web/20050318000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHigure,%5D+%5Bthe%5D+%5BStill%5D+%5BWind%5D) 2 [Minamo Sightbender](https://web.archive.org/web/20050318000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMinamo%5D+%5BSightbender%5D) 3 [Trinket Mage](https://web.archive.org/web/20050318000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTrinket%5D+%5BMage%5D) 4 [Ravenous Rats](https://web.archive.org/web/20050318000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRavenous%5D+%5BRats%5D) 2 [Nekrataal](https://web.archive.org/web/20050318000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNekrataal%5D) 2 [Ink-Eyes, Servant of Oni](https://web.archive.org/web/20050318000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInk-Eyes,%5D+%5BServant%5D+%5Bof%5D+%5BOni%5D) 4 [Ninja of the Deep Hours](https://web.archive.org/web/20050318000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNinja%5D+%5Bof%5D+%5Bthe%5D+%5BDeep%5D+%5BHours%5D) 3 [Okiba-Gang Shinobi](https://web.archive.org/web/20050318000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOkiba-Gang%5D+%5BShinobi%5D) 4 [Throat Slitter](https://web.archive.org/web/20050318000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThroat%5D+%5BSlitter%5D) 2 [Walker of Secret Ways](https://web.archive.org/web/20050318000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWalker%5D+%5Bof%5D+%5BSecret%5D+%5BWays%5D) 
-
-##### Artifact (5)
-
-1 [Blinding Powder](https://web.archive.org/web/20050318000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlinding%5D+%5BPowder%5D) 1 [Aether Spellbomb](https://web.archive.org/web/20050318000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAether%5D+%5BSpellbomb%5D) 3 [Shuriken](https://web.archive.org/web/20050318000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShuriken%5D) 
-
-##### Enchantment (3)
-
-3 [Phantom Wings](https://web.archive.org/web/20050318000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPhantom%5D+%5BWings%5D) 
-
-##### Land (24)
-
-14 [Island](https://web.archive.org/web/20050318000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 10 [Swamp](https://web.archive.org/web/20050318000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 
-
-60 Cards 
-
-##### Blue (16)
-
-2 [Higure, the Still Wind](https://web.archive.org/web/20050318000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHigure,%5D+%5Bthe%5D+%5BStill%5D+%5BWind%5D) 2 [Minamo Sightbender](https://web.archive.org/web/20050318000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMinamo%5D+%5BSightbender%5D) 3 [Trinket Mage](https://web.archive.org/web/20050318000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTrinket%5D+%5BMage%5D) 4 [Ninja of the Deep Hours](https://web.archive.org/web/20050318000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNinja%5D+%5Bof%5D+%5Bthe%5D+%5BDeep%5D+%5BHours%5D) 2 [Walker of Secret Ways](https://web.archive.org/web/20050318000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWalker%5D+%5Bof%5D+%5BSecret%5D+%5BWays%5D) 3 [Phantom Wings](https://web.archive.org/web/20050318000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPhantom%5D+%5BWings%5D) 
-
-##### Black (15)
-
-4 [Ravenous Rats](https://web.archive.org/web/20050318000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRavenous%5D+%5BRats%5D) 2 [Nekrataal](https://web.archive.org/web/20050318000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNekrataal%5D) 2 [Ink-Eyes, Servant of Oni](https://web.archive.org/web/20050318000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInk-Eyes,%5D+%5BServant%5D+%5Bof%5D+%5BOni%5D) 3 [Okiba-Gang Shinobi](https://web.archive.org/web/20050318000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOkiba-Gang%5D+%5BShinobi%5D) 4 [Throat Slitter](https://web.archive.org/web/20050318000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThroat%5D+%5BSlitter%5D) 
-
-##### Colorless (29)
-
-14 [Island](https://web.archive.org/web/20050318000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 10 [Swamp](https://web.archive.org/web/20050318000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 1 [Blinding Powder](https://web.archive.org/web/20050318000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlinding%5D+%5BPowder%5D) 1 [Aether Spellbomb](https://web.archive.org/web/20050318000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAether%5D+%5BSpellbomb%5D) 3 [Shuriken](https://web.archive.org/web/20050318000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShuriken%5D) 
-
-60 Cards 
-
-##### 1 (5)
-
-1 [Blinding Powder](https://web.archive.org/web/20050318000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlinding%5D+%5BPowder%5D) 1 [Aether Spellbomb](https://web.archive.org/web/20050318000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAether%5D+%5BSpellbomb%5D) 3 [Shuriken](https://web.archive.org/web/20050318000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShuriken%5D) 
-
-##### 2 (9)
-
-2 [Minamo Sightbender](https://web.archive.org/web/20050318000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMinamo%5D+%5BSightbender%5D) 4 [Ravenous Rats](https://web.archive.org/web/20050318000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRavenous%5D+%5BRats%5D) 3 [Phantom Wings](https://web.archive.org/web/20050318000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPhantom%5D+%5BWings%5D) 
-
-##### 3 (5)
-
-3 [Trinket Mage](https://web.archive.org/web/20050318000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTrinket%5D+%5BMage%5D) 2 [Walker of Secret Ways](https://web.archive.org/web/20050318000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWalker%5D+%5Bof%5D+%5BSecret%5D+%5BWays%5D) 
-
-##### 4 (6)
-
-2 [Nekrataal](https://web.archive.org/web/20050318000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNekrataal%5D) 4 [Ninja of the Deep Hours](https://web.archive.org/web/20050318000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNinja%5D+%5Bof%5D+%5Bthe%5D+%5BDeep%5D+%5BHours%5D) 
-
-##### 5 (9)
-
-2 [Higure, the Still Wind](https://web.archive.org/web/20050318000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHigure,%5D+%5Bthe%5D+%5BStill%5D+%5BWind%5D) 3 [Okiba-Gang Shinobi](https://web.archive.org/web/20050318000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOkiba-Gang%5D+%5BShinobi%5D) 4 [Throat Slitter](https://web.archive.org/web/20050318000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThroat%5D+%5BSlitter%5D) 
-
-##### 6 (2)
-
-2 [Ink-Eyes, Servant of Oni](https://web.archive.org/web/20050318000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInk-Eyes,%5D+%5BServant%5D+%5Bof%5D+%5BOni%5D) 
-
-36 Cards 
-
-##### Common (42)
-
-14 [Island](https://web.archive.org/web/20050318000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 10 [Swamp](https://web.archive.org/web/20050318000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 3 [Trinket Mage](https://web.archive.org/web/20050318000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTrinket%5D+%5BMage%5D) 4 [Ravenous Rats](https://web.archive.org/web/20050318000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRavenous%5D+%5BRats%5D) 4 [Ninja of the Deep Hours](https://web.archive.org/web/20050318000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNinja%5D+%5Bof%5D+%5Bthe%5D+%5BDeep%5D+%5BHours%5D) 3 [Okiba-Gang Shinobi](https://web.archive.org/web/20050318000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOkiba-Gang%5D+%5BShinobi%5D) 3 [Phantom Wings](https://web.archive.org/web/20050318000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPhantom%5D+%5BWings%5D) 1 [Aether Spellbomb](https://web.archive.org/web/20050318000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAether%5D+%5BSpellbomb%5D) 
-
-##### Uncommon (14)
-
-2 [Minamo Sightbender](https://web.archive.org/web/20050318000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMinamo%5D+%5BSightbender%5D) 2 [Nekrataal](https://web.archive.org/web/20050318000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNekrataal%5D) 4 [Throat Slitter](https://web.archive.org/web/20050318000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThroat%5D+%5BSlitter%5D) 2 [Walker of Secret Ways](https://web.archive.org/web/20050318000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWalker%5D+%5Bof%5D+%5BSecret%5D+%5BWays%5D) 1 [Blinding Powder](https://web.archive.org/web/20050318000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlinding%5D+%5BPowder%5D) 3 [Shuriken](https://web.archive.org/web/20050318000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShuriken%5D) 
-
-##### Rare (4)
-
-2 [Higure, the Still Wind](https://web.archive.org/web/20050318000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHigure,%5D+%5Bthe%5D+%5BStill%5D+%5BWind%5D) 2 [Ink-Eyes, Servant of Oni](https://web.archive.org/web/20050318000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInk-Eyes,%5D+%5BServant%5D+%5Bof%5D+%5BOni%5D) 
-
-60 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-
-[Deal Another Hand](https://web.archive.org/web/20050318000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Ravenous+Rats)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Nekrataal)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Ninja+of+the+Deep+Hours)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Okiba-Gang+Shinobi)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-
-a:16:{i:0;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"14";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Island";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"10";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:5:"Swamp";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:22:"Higure, the Still Wind";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Minamo Sightbender";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Trinket Mage";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Ravenous Rats";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Nekrataal";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:24:"Ink-Eyes, Servant of Oni";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:23:"Ninja of the Deep Hours";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Okiba-Gang Shinobi";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Throat Slitter";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:21:"Walker of Secret Ways";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Phantom Wings";s:22:"field\_card\_image\_front";a:0:{}}}i:13;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Blinding Powder";s:22:"field\_card\_image\_front";a:0:{}}}i:14;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Aether Spellbomb";s:22:"field\_card\_image\_front";a:0:{}}}i:15;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Shuriken";s:22:"field\_card\_image\_front";a:0:{}}}} 
+<section class="archive-deck" data-deck id="building_on_a_budget_ninja_attack_about__tickets">
+<h2>Building on a Budget: Ninja Attack! (About 30 Tickets)</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (28)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHigure,%5D+%5Bthe%5D+%5BStill%5D+%5BWind%5D">Higure, the Still Wind</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMinamo%5D+%5BSightbender%5D">Minamo Sightbender</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTrinket%5D+%5BMage%5D">Trinket Mage</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRavenous%5D+%5BRats%5D">Ravenous Rats</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNekrataal%5D">Nekrataal</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInk-Eyes,%5D+%5BServant%5D+%5Bof%5D+%5BOni%5D">Ink-Eyes, Servant of Oni</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNinja%5D+%5Bof%5D+%5Bthe%5D+%5BDeep%5D+%5BHours%5D">Ninja of the Deep Hours</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOkiba-Gang%5D+%5BShinobi%5D">Okiba-Gang Shinobi</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThroat%5D+%5BSlitter%5D">Throat Slitter</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWalker%5D+%5Bof%5D+%5BSecret%5D+%5BWays%5D">Walker of Secret Ways</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (5)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlinding%5D+%5BPowder%5D">Blinding Powder</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAether%5D+%5BSpellbomb%5D">Aether Spellbomb</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShuriken%5D">Shuriken</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (3)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPhantom%5D+%5BWings%5D">Phantom Wings</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (24)</h4>
+<ul>
+<li data-quantity="14"><span class="archive-deck-quantity">14</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D">Island</a></li>
+<li data-quantity="10"><span class="archive-deck-quantity">10</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D">Swamp</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 It has been a lot of fun writing these, and I know that you will enjoy…
 

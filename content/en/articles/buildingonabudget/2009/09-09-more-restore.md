@@ -81,97 +81,58 @@ A few weeks ago I worked on a deck that used the cheaper cascade spells in conju
 
 ![](https://i.ormos.uk/b0/0f/b00fce308e6cab56586d8d4138a207b5a91544148c0c186d7f321b926dba3678.jpg)  
 
-#### Balancing Tings (version 3)
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Sorcery (8)
-
-4 [Restore Balance](https://web.archive.org/web/20090909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRestore%5D+%5BBalance%5D) 4 [Demonic Dread](https://web.archive.org/web/20090909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDemonic%5D+%5BDread%5D) 
-
-##### Instant (4)
-
-4 [Violent Outburst](https://web.archive.org/web/20090909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BViolent%5D+%5BOutburst%5D) 
-
-##### Artifact (28)
-
-4 [Darksteel Ingot](https://web.archive.org/web/20090909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDarksteel%5D+%5BIngot%5D) 4 [Veinfire Borderpost](https://web.archive.org/web/20090909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVeinfire%5D+%5BBorderpost%5D) 4 [Wildfield Borderpost](https://web.archive.org/web/20090909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWildfield%5D+%5BBorderpost%5D) 4 [Firewild Borderpost](https://web.archive.org/web/20090909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFirewild%5D+%5BBorderpost%5D) 4 [Mistvein Borderpost](https://web.archive.org/web/20090909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMistvein%5D+%5BBorderpost%5D) 4 [Fieldmist Borderpost](https://web.archive.org/web/20090909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFieldmist%5D+%5BBorderpost%5D) 4 [Phyrexian Totem](https://web.archive.org/web/20090909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPhyrexian%5D+%5BTotem%5D) 
-
-##### Enchantment (8)
-
-4 [Ardent Plea](https://web.archive.org/web/20090909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArdent%5D+%5BPlea%5D) 4 [March of the Machines](https://web.archive.org/web/20090909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMarch%5D+%5Bof%5D+%5Bthe%5D+%5BMachines%5D) 
-
-##### Land (12)
-
-3 [Swamp](https://web.archive.org/web/20090909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 3 [Mountain](https://web.archive.org/web/20090909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 2 [Plains](https://web.archive.org/web/20090909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 2 [Forest](https://web.archive.org/web/20090909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 2 [Island](https://web.archive.org/web/20090909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 
-
-60 Cards 
-
-##### White (4)
-
-4 [Restore Balance](https://web.archive.org/web/20090909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRestore%5D+%5BBalance%5D) 
-
-##### Blue (4)
-
-4 [March of the Machines](https://web.archive.org/web/20090909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMarch%5D+%5Bof%5D+%5Bthe%5D+%5BMachines%5D) 
-
-##### Multi colored (32)
-
-4 [Ardent Plea](https://web.archive.org/web/20090909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArdent%5D+%5BPlea%5D) 4 [Violent Outburst](https://web.archive.org/web/20090909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BViolent%5D+%5BOutburst%5D) 4 [Veinfire Borderpost](https://web.archive.org/web/20090909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVeinfire%5D+%5BBorderpost%5D) 4 [Wildfield Borderpost](https://web.archive.org/web/20090909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWildfield%5D+%5BBorderpost%5D) 4 [Firewild Borderpost](https://web.archive.org/web/20090909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFirewild%5D+%5BBorderpost%5D) 4 [Mistvein Borderpost](https://web.archive.org/web/20090909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMistvein%5D+%5BBorderpost%5D) 4 [Fieldmist Borderpost](https://web.archive.org/web/20090909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFieldmist%5D+%5BBorderpost%5D) 4 [Demonic Dread](https://web.archive.org/web/20090909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDemonic%5D+%5BDread%5D) 
-
-##### Colorless (20)
-
-3 [Swamp](https://web.archive.org/web/20090909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 3 [Mountain](https://web.archive.org/web/20090909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 2 [Plains](https://web.archive.org/web/20090909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 2 [Forest](https://web.archive.org/web/20090909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 2 [Island](https://web.archive.org/web/20090909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 4 [Darksteel Ingot](https://web.archive.org/web/20090909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDarksteel%5D+%5BIngot%5D) 4 [Phyrexian Totem](https://web.archive.org/web/20090909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPhyrexian%5D+%5BTotem%5D) 
-
-60 Cards 
-
-##### 3 (40)
-
-4 [Ardent Plea](https://web.archive.org/web/20090909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArdent%5D+%5BPlea%5D) 4 [Violent Outburst](https://web.archive.org/web/20090909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BViolent%5D+%5BOutburst%5D) 4 [Darksteel Ingot](https://web.archive.org/web/20090909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDarksteel%5D+%5BIngot%5D) 4 [Veinfire Borderpost](https://web.archive.org/web/20090909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVeinfire%5D+%5BBorderpost%5D) 4 [Wildfield Borderpost](https://web.archive.org/web/20090909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWildfield%5D+%5BBorderpost%5D) 4 [Firewild Borderpost](https://web.archive.org/web/20090909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFirewild%5D+%5BBorderpost%5D) 4 [Mistvein Borderpost](https://web.archive.org/web/20090909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMistvein%5D+%5BBorderpost%5D) 4 [Fieldmist Borderpost](https://web.archive.org/web/20090909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFieldmist%5D+%5BBorderpost%5D) 4 [Phyrexian Totem](https://web.archive.org/web/20090909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPhyrexian%5D+%5BTotem%5D) 4 [Demonic Dread](https://web.archive.org/web/20090909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDemonic%5D+%5BDread%5D) 
-
-##### 4 (4)
-
-4 [March of the Machines](https://web.archive.org/web/20090909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMarch%5D+%5Bof%5D+%5Bthe%5D+%5BMachines%5D) 
-
-44 Cards 
-
-##### Common (40)
-
-3 [Swamp](https://web.archive.org/web/20090909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 3 [Mountain](https://web.archive.org/web/20090909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 2 [Plains](https://web.archive.org/web/20090909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 2 [Forest](https://web.archive.org/web/20090909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 2 [Island](https://web.archive.org/web/20090909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 4 [Violent Outburst](https://web.archive.org/web/20090909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BViolent%5D+%5BOutburst%5D) 4 [Veinfire Borderpost](https://web.archive.org/web/20090909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVeinfire%5D+%5BBorderpost%5D) 4 [Wildfield Borderpost](https://web.archive.org/web/20090909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWildfield%5D+%5BBorderpost%5D) 4 [Firewild Borderpost](https://web.archive.org/web/20090909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFirewild%5D+%5BBorderpost%5D) 4 [Mistvein Borderpost](https://web.archive.org/web/20090909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMistvein%5D+%5BBorderpost%5D) 4 [Fieldmist Borderpost](https://web.archive.org/web/20090909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFieldmist%5D+%5BBorderpost%5D) 4 [Demonic Dread](https://web.archive.org/web/20090909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDemonic%5D+%5BDread%5D) 
-
-##### Uncommon (12)
-
-4 [Ardent Plea](https://web.archive.org/web/20090909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArdent%5D+%5BPlea%5D) 4 [Darksteel Ingot](https://web.archive.org/web/20090909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDarksteel%5D+%5BIngot%5D) 4 [Phyrexian Totem](https://web.archive.org/web/20090909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPhyrexian%5D+%5BTotem%5D) 
-
-##### Rare (4)
-
-4 [March of the Machines](https://web.archive.org/web/20090909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMarch%5D+%5Bof%5D+%5Bthe%5D+%5BMachines%5D) 
-
-##### Mythic (4)
-
-4 [Restore Balance](https://web.archive.org/web/20090909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRestore%5D+%5BBalance%5D) 
-
-60 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-
-[Deal Another Hand](https://web.archive.org/web/20090909000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Phyrexian+Totem)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mistvein+Borderpost)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Wildfield+Borderpost)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Wildfield+Borderpost)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mistvein+Borderpost)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Firewild+Borderpost)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Fieldmist+Borderpost)
-
-a:17:{i:0;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:5:"Swamp";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"3";}i:1;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Mountain";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"3";}i:2;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Plains";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"2";}i:3;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Forest";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"2";}i:4;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Island";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"2";}i:5;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Restore Balance";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";}i:6;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Ardent Plea";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"4";}i:7;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Violent Outburst";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";}i:8;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Darksteel Ingot";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"4";}i:9;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Veinfire Borderpost";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"4";}i:10;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Wildfield Borderpost";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"4";}i:11;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Firewild Borderpost";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"4";}i:12;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Mistvein Borderpost";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"4";}i:13;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Fieldmist Borderpost";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"4";}i:14;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Phyrexian Totem";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"4";}i:15;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:21:"March of the Machines";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"4";}i:16;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Demonic Dread";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";}} 
+<section class="archive-deck" data-deck id="balancing_tings_version_">
+<h2>Balancing Tings (version 3)</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Sorcery (8)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRestore%5D+%5BBalance%5D">Restore Balance</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDemonic%5D+%5BDread%5D">Demonic Dread</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BViolent%5D+%5BOutburst%5D">Violent Outburst</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (28)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDarksteel%5D+%5BIngot%5D">Darksteel Ingot</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVeinfire%5D+%5BBorderpost%5D">Veinfire Borderpost</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWildfield%5D+%5BBorderpost%5D">Wildfield Borderpost</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFirewild%5D+%5BBorderpost%5D">Firewild Borderpost</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMistvein%5D+%5BBorderpost%5D">Mistvein Borderpost</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFieldmist%5D+%5BBorderpost%5D">Fieldmist Borderpost</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPhyrexian%5D+%5BTotem%5D">Phyrexian Totem</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (8)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArdent%5D+%5BPlea%5D">Ardent Plea</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMarch%5D+%5Bof%5D+%5Bthe%5D+%5BMachines%5D">March of the Machines</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (12)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D">Swamp</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D">Mountain</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D">Plains</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D">Forest</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D">Island</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
   
 
@@ -185,101 +146,59 @@ My first inclination was that [Rift Bolt](https://web.archive.org/web/2009090900
 
 I was not sure what to cut, so I decided to try shaving off the [Phyrexian Totem](https://web.archive.org/web/20090909000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Phyrexian+Totem)s. Unfortunately, the deck was a bit too light on win conditions when I cut all four Totems so I had to get creative with the new list. I played a bunch of games and after a bit of fiddling I ended up playing this list:
 
-#### Balancing Tings (version 4)
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Sorcery (12)
-
-4 [Demonic Dread](https://web.archive.org/web/20090909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDemonic%5D+%5BDread%5D) 4 [Rift Bolt](https://web.archive.org/web/20090909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRift%5D+%5BBolt%5D) 4 [Restore Balance](https://web.archive.org/web/20090909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRestore%5D+%5BBalance%5D) 
-
-##### Instant (4)
-
-4 [Violent Outburst](https://web.archive.org/web/20090909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BViolent%5D+%5BOutburst%5D) 
-
-##### Artifact (24)
-
-4 [Darksteel Ingot](https://web.archive.org/web/20090909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDarksteel%5D+%5BIngot%5D) 2 [Fieldmist Borderpost](https://web.archive.org/web/20090909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFieldmist%5D+%5BBorderpost%5D) 4 [Firewild Borderpost](https://web.archive.org/web/20090909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFirewild%5D+%5BBorderpost%5D) 4 [Mistvein Borderpost](https://web.archive.org/web/20090909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMistvein%5D+%5BBorderpost%5D) 2 [Phyrexian Totem](https://web.archive.org/web/20090909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPhyrexian%5D+%5BTotem%5D) 4 [Veinfire Borderpost](https://web.archive.org/web/20090909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVeinfire%5D+%5BBorderpost%5D) 4 [Wildfield Borderpost](https://web.archive.org/web/20090909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWildfield%5D+%5BBorderpost%5D) 
-
-##### Enchantment (8)
-
-4 [Ardent Plea](https://web.archive.org/web/20090909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArdent%5D+%5BPlea%5D) 4 [March of the Machines](https://web.archive.org/web/20090909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMarch%5D+%5Bof%5D+%5Bthe%5D+%5BMachines%5D) 
-
-##### Land (12)
-
-2 [Forest](https://web.archive.org/web/20090909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 2 [Island](https://web.archive.org/web/20090909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 3 [Mountain](https://web.archive.org/web/20090909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 2 [Plains](https://web.archive.org/web/20090909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 3 [Swamp](https://web.archive.org/web/20090909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 
-
-60 Cards 
-
-##### White (4)
-
-4 [Restore Balance](https://web.archive.org/web/20090909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRestore%5D+%5BBalance%5D) 
-
-##### Blue (4)
-
-4 [March of the Machines](https://web.archive.org/web/20090909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMarch%5D+%5Bof%5D+%5Bthe%5D+%5BMachines%5D) 
-
-##### Red (4)
-
-4 [Rift Bolt](https://web.archive.org/web/20090909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRift%5D+%5BBolt%5D) 
-
-##### Multi colored (30)
-
-4 [Ardent Plea](https://web.archive.org/web/20090909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArdent%5D+%5BPlea%5D) 4 [Demonic Dread](https://web.archive.org/web/20090909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDemonic%5D+%5BDread%5D) 2 [Fieldmist Borderpost](https://web.archive.org/web/20090909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFieldmist%5D+%5BBorderpost%5D) 4 [Firewild Borderpost](https://web.archive.org/web/20090909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFirewild%5D+%5BBorderpost%5D) 4 [Mistvein Borderpost](https://web.archive.org/web/20090909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMistvein%5D+%5BBorderpost%5D) 4 [Veinfire Borderpost](https://web.archive.org/web/20090909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVeinfire%5D+%5BBorderpost%5D) 4 [Violent Outburst](https://web.archive.org/web/20090909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BViolent%5D+%5BOutburst%5D) 4 [Wildfield Borderpost](https://web.archive.org/web/20090909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWildfield%5D+%5BBorderpost%5D) 
-
-##### Colorless (18)
-
-2 [Forest](https://web.archive.org/web/20090909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 2 [Island](https://web.archive.org/web/20090909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 3 [Mountain](https://web.archive.org/web/20090909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 2 [Plains](https://web.archive.org/web/20090909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 3 [Swamp](https://web.archive.org/web/20090909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 4 [Darksteel Ingot](https://web.archive.org/web/20090909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDarksteel%5D+%5BIngot%5D) 2 [Phyrexian Totem](https://web.archive.org/web/20090909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPhyrexian%5D+%5BTotem%5D) 
-
-60 Cards 
-
-##### 3 (40)
-
-4 [Ardent Plea](https://web.archive.org/web/20090909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArdent%5D+%5BPlea%5D) 4 [Darksteel Ingot](https://web.archive.org/web/20090909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDarksteel%5D+%5BIngot%5D) 4 [Demonic Dread](https://web.archive.org/web/20090909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDemonic%5D+%5BDread%5D) 2 [Fieldmist Borderpost](https://web.archive.org/web/20090909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFieldmist%5D+%5BBorderpost%5D) 4 [Firewild Borderpost](https://web.archive.org/web/20090909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFirewild%5D+%5BBorderpost%5D) 4 [Mistvein Borderpost](https://web.archive.org/web/20090909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMistvein%5D+%5BBorderpost%5D) 2 [Phyrexian Totem](https://web.archive.org/web/20090909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPhyrexian%5D+%5BTotem%5D) 4 [Rift Bolt](https://web.archive.org/web/20090909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRift%5D+%5BBolt%5D) 4 [Veinfire Borderpost](https://web.archive.org/web/20090909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVeinfire%5D+%5BBorderpost%5D) 4 [Violent Outburst](https://web.archive.org/web/20090909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BViolent%5D+%5BOutburst%5D) 4 [Wildfield Borderpost](https://web.archive.org/web/20090909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWildfield%5D+%5BBorderpost%5D) 
-
-##### 4 (4)
-
-4 [March of the Machines](https://web.archive.org/web/20090909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMarch%5D+%5Bof%5D+%5Bthe%5D+%5BMachines%5D) 
-
-44 Cards 
-
-##### Common (42)
-
-2 [Forest](https://web.archive.org/web/20090909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 2 [Island](https://web.archive.org/web/20090909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 3 [Mountain](https://web.archive.org/web/20090909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 2 [Plains](https://web.archive.org/web/20090909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 3 [Swamp](https://web.archive.org/web/20090909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 4 [Demonic Dread](https://web.archive.org/web/20090909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDemonic%5D+%5BDread%5D) 2 [Fieldmist Borderpost](https://web.archive.org/web/20090909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFieldmist%5D+%5BBorderpost%5D) 4 [Firewild Borderpost](https://web.archive.org/web/20090909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFirewild%5D+%5BBorderpost%5D) 4 [Mistvein Borderpost](https://web.archive.org/web/20090909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMistvein%5D+%5BBorderpost%5D) 4 [Rift Bolt](https://web.archive.org/web/20090909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRift%5D+%5BBolt%5D) 4 [Veinfire Borderpost](https://web.archive.org/web/20090909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVeinfire%5D+%5BBorderpost%5D) 4 [Violent Outburst](https://web.archive.org/web/20090909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BViolent%5D+%5BOutburst%5D) 4 [Wildfield Borderpost](https://web.archive.org/web/20090909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWildfield%5D+%5BBorderpost%5D) 
-
-##### Uncommon (10)
-
-4 [Ardent Plea](https://web.archive.org/web/20090909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArdent%5D+%5BPlea%5D) 4 [Darksteel Ingot](https://web.archive.org/web/20090909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDarksteel%5D+%5BIngot%5D) 2 [Phyrexian Totem](https://web.archive.org/web/20090909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPhyrexian%5D+%5BTotem%5D) 
-
-##### Rare (4)
-
-4 [March of the Machines](https://web.archive.org/web/20090909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMarch%5D+%5Bof%5D+%5Bthe%5D+%5BMachines%5D) 
-
-##### Mythic (4)
-
-4 [Restore Balance](https://web.archive.org/web/20090909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRestore%5D+%5BBalance%5D) 
-
-60 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-
-[Deal Another Hand](https://web.archive.org/web/20090909000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Fieldmist+Borderpost)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Demonic+Dread)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mistvein+Borderpost)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Darksteel+Ingot)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Fieldmist+Borderpost)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Rift+Bolt)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-
-a:18:{i:0;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Forest";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"2";}i:1;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Island";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"2";}i:2;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Mountain";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"3";}i:3;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Plains";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"2";}i:4;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:5:"Swamp";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"3";}i:5;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Ardent Plea";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"4";}i:6;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Darksteel Ingot";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"4";}i:7;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Demonic Dread";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";}i:8;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Fieldmist Borderpost";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"2";}i:9;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Firewild Borderpost";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"4";}i:10;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:21:"March of the Machines";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"4";}i:11;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Mistvein Borderpost";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"4";}i:12;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Phyrexian Totem";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"2";}i:13;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Rift Bolt";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";}i:14;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Restore Balance";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";}i:15;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Veinfire Borderpost";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"4";}i:16;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Violent Outburst";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";}i:17;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Wildfield Borderpost";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"4";}} 
+<section class="archive-deck" data-deck id="balancing_tings_version_">
+<h2>Balancing Tings (version 4)</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Sorcery (12)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDemonic%5D+%5BDread%5D">Demonic Dread</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRift%5D+%5BBolt%5D">Rift Bolt</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRestore%5D+%5BBalance%5D">Restore Balance</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BViolent%5D+%5BOutburst%5D">Violent Outburst</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (24)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDarksteel%5D+%5BIngot%5D">Darksteel Ingot</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFieldmist%5D+%5BBorderpost%5D">Fieldmist Borderpost</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFirewild%5D+%5BBorderpost%5D">Firewild Borderpost</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMistvein%5D+%5BBorderpost%5D">Mistvein Borderpost</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPhyrexian%5D+%5BTotem%5D">Phyrexian Totem</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVeinfire%5D+%5BBorderpost%5D">Veinfire Borderpost</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWildfield%5D+%5BBorderpost%5D">Wildfield Borderpost</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (8)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArdent%5D+%5BPlea%5D">Ardent Plea</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMarch%5D+%5Bof%5D+%5Bthe%5D+%5BMachines%5D">March of the Machines</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (12)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D">Forest</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D">Island</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D">Mountain</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D">Plains</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D">Swamp</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
   
 
@@ -301,97 +220,58 @@ The most exciting card I've came across recently is [Ensnaring Bridge](https://w
 
 Here's the list once we include [Ensnaring Bridge](https://web.archive.org/web/20090909000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ensnaring+Bridge):
 
-#### Balancing Tings (version 5)
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Sorcery (8)
-
-4 [Demonic Dread](https://web.archive.org/web/20090909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDemonic%5D+%5BDread%5D) 4 [Restore Balance](https://web.archive.org/web/20090909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRestore%5D+%5BBalance%5D) 
-
-##### Instant (4)
-
-4 [Violent Outburst](https://web.archive.org/web/20090909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BViolent%5D+%5BOutburst%5D) 
-
-##### Artifact (28)
-
-4 [Darksteel Ingot](https://web.archive.org/web/20090909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDarksteel%5D+%5BIngot%5D) 4 [Fieldmist Borderpost](https://web.archive.org/web/20090909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFieldmist%5D+%5BBorderpost%5D) 4 [Firewild Borderpost](https://web.archive.org/web/20090909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFirewild%5D+%5BBorderpost%5D) 4 [Mistvein Borderpost](https://web.archive.org/web/20090909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMistvein%5D+%5BBorderpost%5D) 4 [Ensnaring Bridge](https://web.archive.org/web/20090909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEnsnaring%5D+%5BBridge%5D) 4 [Veinfire Borderpost](https://web.archive.org/web/20090909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVeinfire%5D+%5BBorderpost%5D) 4 [Wildfield Borderpost](https://web.archive.org/web/20090909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWildfield%5D+%5BBorderpost%5D) 
-
-##### Enchantment (8)
-
-4 [Ardent Plea](https://web.archive.org/web/20090909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArdent%5D+%5BPlea%5D) 4 [March of the Machines](https://web.archive.org/web/20090909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMarch%5D+%5Bof%5D+%5Bthe%5D+%5BMachines%5D) 
-
-##### Land (12)
-
-2 [Forest](https://web.archive.org/web/20090909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 2 [Island](https://web.archive.org/web/20090909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 3 [Mountain](https://web.archive.org/web/20090909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 2 [Plains](https://web.archive.org/web/20090909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 3 [Swamp](https://web.archive.org/web/20090909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 
-
-60 Cards 
-
-##### White (4)
-
-4 [Restore Balance](https://web.archive.org/web/20090909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRestore%5D+%5BBalance%5D) 
-
-##### Blue (4)
-
-4 [March of the Machines](https://web.archive.org/web/20090909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMarch%5D+%5Bof%5D+%5Bthe%5D+%5BMachines%5D) 
-
-##### Multi colored (32)
-
-4 [Ardent Plea](https://web.archive.org/web/20090909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArdent%5D+%5BPlea%5D) 4 [Demonic Dread](https://web.archive.org/web/20090909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDemonic%5D+%5BDread%5D) 4 [Fieldmist Borderpost](https://web.archive.org/web/20090909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFieldmist%5D+%5BBorderpost%5D) 4 [Firewild Borderpost](https://web.archive.org/web/20090909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFirewild%5D+%5BBorderpost%5D) 4 [Mistvein Borderpost](https://web.archive.org/web/20090909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMistvein%5D+%5BBorderpost%5D) 4 [Veinfire Borderpost](https://web.archive.org/web/20090909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVeinfire%5D+%5BBorderpost%5D) 4 [Violent Outburst](https://web.archive.org/web/20090909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BViolent%5D+%5BOutburst%5D) 4 [Wildfield Borderpost](https://web.archive.org/web/20090909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWildfield%5D+%5BBorderpost%5D) 
-
-##### Colorless (20)
-
-2 [Forest](https://web.archive.org/web/20090909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 2 [Island](https://web.archive.org/web/20090909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 3 [Mountain](https://web.archive.org/web/20090909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 2 [Plains](https://web.archive.org/web/20090909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 3 [Swamp](https://web.archive.org/web/20090909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 4 [Darksteel Ingot](https://web.archive.org/web/20090909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDarksteel%5D+%5BIngot%5D) 4 [Ensnaring Bridge](https://web.archive.org/web/20090909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEnsnaring%5D+%5BBridge%5D) 
-
-60 Cards 
-
-##### 3 (40)
-
-4 [Ardent Plea](https://web.archive.org/web/20090909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArdent%5D+%5BPlea%5D) 4 [Darksteel Ingot](https://web.archive.org/web/20090909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDarksteel%5D+%5BIngot%5D) 4 [Demonic Dread](https://web.archive.org/web/20090909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDemonic%5D+%5BDread%5D) 4 [Fieldmist Borderpost](https://web.archive.org/web/20090909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFieldmist%5D+%5BBorderpost%5D) 4 [Firewild Borderpost](https://web.archive.org/web/20090909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFirewild%5D+%5BBorderpost%5D) 4 [Mistvein Borderpost](https://web.archive.org/web/20090909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMistvein%5D+%5BBorderpost%5D) 4 [Ensnaring Bridge](https://web.archive.org/web/20090909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEnsnaring%5D+%5BBridge%5D) 4 [Veinfire Borderpost](https://web.archive.org/web/20090909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVeinfire%5D+%5BBorderpost%5D) 4 [Violent Outburst](https://web.archive.org/web/20090909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BViolent%5D+%5BOutburst%5D) 4 [Wildfield Borderpost](https://web.archive.org/web/20090909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWildfield%5D+%5BBorderpost%5D) 
-
-##### 4 (4)
-
-4 [March of the Machines](https://web.archive.org/web/20090909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMarch%5D+%5Bof%5D+%5Bthe%5D+%5BMachines%5D) 
-
-44 Cards 
-
-##### Common (40)
-
-2 [Forest](https://web.archive.org/web/20090909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 2 [Island](https://web.archive.org/web/20090909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 3 [Mountain](https://web.archive.org/web/20090909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 2 [Plains](https://web.archive.org/web/20090909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 3 [Swamp](https://web.archive.org/web/20090909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 4 [Demonic Dread](https://web.archive.org/web/20090909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDemonic%5D+%5BDread%5D) 4 [Fieldmist Borderpost](https://web.archive.org/web/20090909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFieldmist%5D+%5BBorderpost%5D) 4 [Firewild Borderpost](https://web.archive.org/web/20090909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFirewild%5D+%5BBorderpost%5D) 4 [Mistvein Borderpost](https://web.archive.org/web/20090909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMistvein%5D+%5BBorderpost%5D) 4 [Veinfire Borderpost](https://web.archive.org/web/20090909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVeinfire%5D+%5BBorderpost%5D) 4 [Violent Outburst](https://web.archive.org/web/20090909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BViolent%5D+%5BOutburst%5D) 4 [Wildfield Borderpost](https://web.archive.org/web/20090909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWildfield%5D+%5BBorderpost%5D) 
-
-##### Uncommon (8)
-
-4 [Ardent Plea](https://web.archive.org/web/20090909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArdent%5D+%5BPlea%5D) 4 [Darksteel Ingot](https://web.archive.org/web/20090909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDarksteel%5D+%5BIngot%5D) 
-
-##### Rare (4)
-
-4 [March of the Machines](https://web.archive.org/web/20090909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMarch%5D+%5Bof%5D+%5Bthe%5D+%5BMachines%5D) 
-
-##### Mythic (8)
-
-4 [Ensnaring Bridge](https://web.archive.org/web/20090909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEnsnaring%5D+%5BBridge%5D) 4 [Restore Balance](https://web.archive.org/web/20090909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRestore%5D+%5BBalance%5D) 
-
-60 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-
-[Deal Another Hand](https://web.archive.org/web/20090909000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Ardent+Plea)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Ardent+Plea)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Ardent+Plea)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Ardent+Plea)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Ensnaring+Bridge)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Ensnaring+Bridge)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Firewild+Borderpost)
-
-a:17:{i:0;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Forest";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"2";}i:1;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Island";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"2";}i:2;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Mountain";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"3";}i:3;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Plains";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"2";}i:4;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:5:"Swamp";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"3";}i:5;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Ardent Plea";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"4";}i:6;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Darksteel Ingot";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"4";}i:7;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Demonic Dread";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";}i:8;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Fieldmist Borderpost";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"4";}i:9;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Firewild Borderpost";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"4";}i:10;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:21:"March of the Machines";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"4";}i:11;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Mistvein Borderpost";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"4";}i:12;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Ensnaring Bridge";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"4";}i:13;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Restore Balance";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";}i:14;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Veinfire Borderpost";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"4";}i:15;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Violent Outburst";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";}i:16;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Wildfield Borderpost";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"4";}} 
+<section class="archive-deck" data-deck id="balancing_tings_version_">
+<h2>Balancing Tings (version 5)</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Sorcery (8)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDemonic%5D+%5BDread%5D">Demonic Dread</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRestore%5D+%5BBalance%5D">Restore Balance</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BViolent%5D+%5BOutburst%5D">Violent Outburst</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (28)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDarksteel%5D+%5BIngot%5D">Darksteel Ingot</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFieldmist%5D+%5BBorderpost%5D">Fieldmist Borderpost</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFirewild%5D+%5BBorderpost%5D">Firewild Borderpost</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMistvein%5D+%5BBorderpost%5D">Mistvein Borderpost</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEnsnaring%5D+%5BBridge%5D">Ensnaring Bridge</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVeinfire%5D+%5BBorderpost%5D">Veinfire Borderpost</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWildfield%5D+%5BBorderpost%5D">Wildfield Borderpost</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (8)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArdent%5D+%5BPlea%5D">Ardent Plea</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMarch%5D+%5Bof%5D+%5Bthe%5D+%5BMachines%5D">March of the Machines</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (12)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D">Forest</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D">Island</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D">Mountain</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D">Plains</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D">Swamp</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
   
 
@@ -449,109 +329,69 @@ I keep [Veinfire Borderpost](https://web.archive.org/web/20090909000000/https://
 
 The record may not be as good as it was the first time I tried the deck out, but that's **Magic**. I really like the [Ensnaring Bridge](https://web.archive.org/web/20090909000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ensnaring+Bridge) in the main; I feel it gives the deck a reasonable long-term plan when things aren't working out. I want to try [Simian Spirit Guide](https://web.archive.org/web/20090909000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Simian+Spirit+Guide) in the sideboard to combat the mana-inhibiting artifact destruction that will likely be played against us. If I were to play the deck tomorrow, I would play the following list: 
 
-#### Balancing Tings (version 6)
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Sorcery (8)
-
-4 [Demonic Dread](https://web.archive.org/web/20090909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDemonic%5D+%5BDread%5D) 4 [Restore Balance](https://web.archive.org/web/20090909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRestore%5D+%5BBalance%5D) 
-
-##### Instant (4)
-
-4 [Violent Outburst](https://web.archive.org/web/20090909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BViolent%5D+%5BOutburst%5D) 
-
-##### Artifact (28)
-
-4 [Darksteel Ingot](https://web.archive.org/web/20090909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDarksteel%5D+%5BIngot%5D) 4 [Fieldmist Borderpost](https://web.archive.org/web/20090909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFieldmist%5D+%5BBorderpost%5D) 4 [Firewild Borderpost](https://web.archive.org/web/20090909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFirewild%5D+%5BBorderpost%5D) 4 [Mistvein Borderpost](https://web.archive.org/web/20090909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMistvein%5D+%5BBorderpost%5D) 4 [Ensnaring Bridge](https://web.archive.org/web/20090909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEnsnaring%5D+%5BBridge%5D) 4 [Veinfire Borderpost](https://web.archive.org/web/20090909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVeinfire%5D+%5BBorderpost%5D) 4 [Wildfield Borderpost](https://web.archive.org/web/20090909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWildfield%5D+%5BBorderpost%5D) 
-
-##### Enchantment (8)
-
-4 [Ardent Plea](https://web.archive.org/web/20090909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArdent%5D+%5BPlea%5D) 4 [March of the Machines](https://web.archive.org/web/20090909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMarch%5D+%5Bof%5D+%5Bthe%5D+%5BMachines%5D) 
-
-##### Land (12)
-
-2 [Forest](https://web.archive.org/web/20090909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 2 [Island](https://web.archive.org/web/20090909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 3 [Mountain](https://web.archive.org/web/20090909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 2 [Plains](https://web.archive.org/web/20090909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 3 [Swamp](https://web.archive.org/web/20090909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 
-
-60 Cards 
-
-##### Sideboard (15)
-
-4 [Rift Bolt](https://web.archive.org/web/20090909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRift%5D+%5BBolt%5D) 3 [Trespasser il-Vec](https://web.archive.org/web/20090909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTrespasser%5D+%5Bil-Vec%5D) 4 [Thirst for Knowledge](https://web.archive.org/web/20090909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThirst%5D+%5Bfor%5D+%5BKnowledge%5D) 4 [Simian Spirit Guide](https://web.archive.org/web/20090909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSimian%5D+%5BSpirit%5D+%5BGuide%5D) 
-
-##### White (4)
-
-4 [Restore Balance](https://web.archive.org/web/20090909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRestore%5D+%5BBalance%5D) 
-
-##### Blue (8)
-
-4 [March of the Machines](https://web.archive.org/web/20090909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMarch%5D+%5Bof%5D+%5Bthe%5D+%5BMachines%5D) 4 [Thirst for Knowledge](https://web.archive.org/web/20090909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThirst%5D+%5Bfor%5D+%5BKnowledge%5D) 
-
-##### Black (3)
-
-3 [Trespasser il-Vec](https://web.archive.org/web/20090909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTrespasser%5D+%5Bil-Vec%5D) 
-
-##### Red (8)
-
-4 [Rift Bolt](https://web.archive.org/web/20090909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRift%5D+%5BBolt%5D) 4 [Simian Spirit Guide](https://web.archive.org/web/20090909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSimian%5D+%5BSpirit%5D+%5BGuide%5D) 
-
-##### Multi colored (32)
-
-4 [Ardent Plea](https://web.archive.org/web/20090909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArdent%5D+%5BPlea%5D) 4 [Demonic Dread](https://web.archive.org/web/20090909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDemonic%5D+%5BDread%5D) 4 [Fieldmist Borderpost](https://web.archive.org/web/20090909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFieldmist%5D+%5BBorderpost%5D) 4 [Firewild Borderpost](https://web.archive.org/web/20090909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFirewild%5D+%5BBorderpost%5D) 4 [Mistvein Borderpost](https://web.archive.org/web/20090909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMistvein%5D+%5BBorderpost%5D) 4 [Veinfire Borderpost](https://web.archive.org/web/20090909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVeinfire%5D+%5BBorderpost%5D) 4 [Violent Outburst](https://web.archive.org/web/20090909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BViolent%5D+%5BOutburst%5D) 4 [Wildfield Borderpost](https://web.archive.org/web/20090909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWildfield%5D+%5BBorderpost%5D) 
-
-##### Colorless (20)
-
-2 [Forest](https://web.archive.org/web/20090909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 2 [Island](https://web.archive.org/web/20090909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 3 [Mountain](https://web.archive.org/web/20090909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 2 [Plains](https://web.archive.org/web/20090909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 3 [Swamp](https://web.archive.org/web/20090909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 4 [Darksteel Ingot](https://web.archive.org/web/20090909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDarksteel%5D+%5BIngot%5D) 4 [Ensnaring Bridge](https://web.archive.org/web/20090909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEnsnaring%5D+%5BBridge%5D) 
-
-75 Cards 
-
-##### 3 (55)
-
-4 [Ardent Plea](https://web.archive.org/web/20090909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArdent%5D+%5BPlea%5D) 4 [Darksteel Ingot](https://web.archive.org/web/20090909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDarksteel%5D+%5BIngot%5D) 4 [Demonic Dread](https://web.archive.org/web/20090909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDemonic%5D+%5BDread%5D) 4 [Fieldmist Borderpost](https://web.archive.org/web/20090909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFieldmist%5D+%5BBorderpost%5D) 4 [Firewild Borderpost](https://web.archive.org/web/20090909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFirewild%5D+%5BBorderpost%5D) 4 [Mistvein Borderpost](https://web.archive.org/web/20090909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMistvein%5D+%5BBorderpost%5D) 4 [Ensnaring Bridge](https://web.archive.org/web/20090909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEnsnaring%5D+%5BBridge%5D) 4 [Veinfire Borderpost](https://web.archive.org/web/20090909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVeinfire%5D+%5BBorderpost%5D) 4 [Violent Outburst](https://web.archive.org/web/20090909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BViolent%5D+%5BOutburst%5D) 4 [Wildfield Borderpost](https://web.archive.org/web/20090909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWildfield%5D+%5BBorderpost%5D) 4 [Rift Bolt](https://web.archive.org/web/20090909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRift%5D+%5BBolt%5D) 3 [Trespasser il-Vec](https://web.archive.org/web/20090909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTrespasser%5D+%5Bil-Vec%5D) 4 [Thirst for Knowledge](https://web.archive.org/web/20090909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThirst%5D+%5Bfor%5D+%5BKnowledge%5D) 4 [Simian Spirit Guide](https://web.archive.org/web/20090909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSimian%5D+%5BSpirit%5D+%5BGuide%5D) 
-
-##### 4 (4)
-
-4 [March of the Machines](https://web.archive.org/web/20090909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMarch%5D+%5Bof%5D+%5Bthe%5D+%5BMachines%5D) 
-
-59 Cards 
-
-##### Common (51)
-
-2 [Forest](https://web.archive.org/web/20090909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 2 [Island](https://web.archive.org/web/20090909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 3 [Mountain](https://web.archive.org/web/20090909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 2 [Plains](https://web.archive.org/web/20090909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 3 [Swamp](https://web.archive.org/web/20090909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 4 [Demonic Dread](https://web.archive.org/web/20090909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDemonic%5D+%5BDread%5D) 4 [Fieldmist Borderpost](https://web.archive.org/web/20090909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFieldmist%5D+%5BBorderpost%5D) 4 [Firewild Borderpost](https://web.archive.org/web/20090909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFirewild%5D+%5BBorderpost%5D) 4 [Mistvein Borderpost](https://web.archive.org/web/20090909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMistvein%5D+%5BBorderpost%5D) 4 [Veinfire Borderpost](https://web.archive.org/web/20090909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVeinfire%5D+%5BBorderpost%5D) 4 [Violent Outburst](https://web.archive.org/web/20090909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BViolent%5D+%5BOutburst%5D) 4 [Wildfield Borderpost](https://web.archive.org/web/20090909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWildfield%5D+%5BBorderpost%5D) 4 [Rift Bolt](https://web.archive.org/web/20090909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRift%5D+%5BBolt%5D) 3 [Trespasser il-Vec](https://web.archive.org/web/20090909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTrespasser%5D+%5Bil-Vec%5D) 4 [Simian Spirit Guide](https://web.archive.org/web/20090909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSimian%5D+%5BSpirit%5D+%5BGuide%5D) 
-
-##### Uncommon (12)
-
-4 [Ardent Plea](https://web.archive.org/web/20090909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArdent%5D+%5BPlea%5D) 4 [Darksteel Ingot](https://web.archive.org/web/20090909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDarksteel%5D+%5BIngot%5D) 4 [Thirst for Knowledge](https://web.archive.org/web/20090909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThirst%5D+%5Bfor%5D+%5BKnowledge%5D) 
-
-##### Rare (4)
-
-4 [March of the Machines](https://web.archive.org/web/20090909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMarch%5D+%5Bof%5D+%5Bthe%5D+%5BMachines%5D) 
-
-##### Mythic (8)
-
-4 [Ensnaring Bridge](https://web.archive.org/web/20090909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEnsnaring%5D+%5BBridge%5D) 4 [Restore Balance](https://web.archive.org/web/20090909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRestore%5D+%5BBalance%5D) 
-
-75 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-
-[Deal Another Hand](https://web.archive.org/web/20090909000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Wildfield+Borderpost)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Veinfire+Borderpost)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Wildfield+Borderpost)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mistvein+Borderpost)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Violent+Outburst)
-
-a:21:{i:0;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Forest";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"2";}i:1;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Island";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"2";}i:2;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Mountain";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"3";}i:3;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Plains";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"2";}i:4;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:5:"Swamp";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"3";}i:5;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Ardent Plea";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"4";}i:6;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Darksteel Ingot";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"4";}i:7;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Demonic Dread";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";}i:8;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Fieldmist Borderpost";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"4";}i:9;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Firewild Borderpost";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"4";}i:10;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:21:"March of the Machines";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"4";}i:11;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Mistvein Borderpost";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"4";}i:12;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Ensnaring Bridge";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"4";}i:13;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Restore Balance";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";}i:14;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Veinfire Borderpost";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"4";}i:15;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Violent Outburst";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";}i:16;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Wildfield Borderpost";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"4";}i:17;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Rift Bolt";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";i:0;}i:18;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Trespasser il-Vec";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";i:0;}i:19;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Thirst for Knowledge";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";i:0;}i:20;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Simian Spirit Guide";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";i:0;}} 
+<section class="archive-deck" data-deck id="balancing_tings_version_">
+<h2>Balancing Tings (version 6)</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Sorcery (8)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDemonic%5D+%5BDread%5D">Demonic Dread</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRestore%5D+%5BBalance%5D">Restore Balance</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BViolent%5D+%5BOutburst%5D">Violent Outburst</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (28)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDarksteel%5D+%5BIngot%5D">Darksteel Ingot</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFieldmist%5D+%5BBorderpost%5D">Fieldmist Borderpost</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFirewild%5D+%5BBorderpost%5D">Firewild Borderpost</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMistvein%5D+%5BBorderpost%5D">Mistvein Borderpost</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEnsnaring%5D+%5BBridge%5D">Ensnaring Bridge</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVeinfire%5D+%5BBorderpost%5D">Veinfire Borderpost</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWildfield%5D+%5BBorderpost%5D">Wildfield Borderpost</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (8)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArdent%5D+%5BPlea%5D">Ardent Plea</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMarch%5D+%5Bof%5D+%5Bthe%5D+%5BMachines%5D">March of the Machines</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (12)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D">Forest</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D">Island</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D">Mountain</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D">Plains</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D">Swamp</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (15)</h3>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRift%5D+%5BBolt%5D">Rift Bolt</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTrespasser%5D+%5Bil-Vec%5D">Trespasser il-Vec</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThirst%5D+%5Bfor%5D+%5BKnowledge%5D">Thirst for Knowledge</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSimian%5D+%5BSpirit%5D+%5BGuide%5D">Simian Spirit Guide</a></li>
+</ul>
+</div>
+</div>
+</div>
+</section>
 
   
 

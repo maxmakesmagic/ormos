@@ -79,112 +79,67 @@ In addition to the one-of restricted cards like [Sol Ring](https://web.archive.o
 
 Ken still owns his first deck and actually brought in into work to show me, *Revised* basic lands and all! The deck looks super fun to play. I'm not too sure how he did with it against other decks that were popular back then, like [Necropotence](https://web.archive.org/web/20150707000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Necropotence), but any deck built around this cute little [Norritt](https://web.archive.org/web/20150707000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Norritt) is okay by me.
 
-#### Ken Nagle's Norritt
-
-##### 
-
- ![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (19)
-
-4 [Zuran Spellcaster](https://web.archive.org/web/20150707000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BZuran%5D+%5BSpellcaster%5D) 4 [Norritt](https://web.archive.org/web/20150707000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNorritt%5D) 4 [Sengir Vampire](https://web.archive.org/web/20150707000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSengir%5D+%5BVampire%5D) 2 [Skeleton Ship](https://web.archive.org/web/20150707000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkeleton%5D+%5BShip%5D) 1 [Time Elemental](https://web.archive.org/web/20150707000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTime%5D+%5BElemental%5D) 1 [Reveka, Wizard Savant](https://web.archive.org/web/20150707000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReveka,%5D+%5BWizard%5D+%5BSavant%5D) 1 [Nebuchadnezzar](https://web.archive.org/web/20150707000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNebuchadnezzar%5D) 1 [Vesuvan Doppelganger](https://web.archive.org/web/20150707000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVesuvan%5D+%5BDoppelganger%5D) 1 [Mahamoti Djinn](https://web.archive.org/web/20150707000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMahamoti%5D+%5BDjinn%5D) 
-
-##### Sorcery (5)
-
-4 [Diabolic Vision](https://web.archive.org/web/20150707000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDiabolic%5D+%5BVision%5D) 1 [Demonic Tutor](https://web.archive.org/web/20150707000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDemonic%5D+%5BTutor%5D) 
-
-##### Instant (4)
-
-4 [Dark Ritual](https://web.archive.org/web/20150707000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDark%5D+%5BRitual%5D) 
-
-##### Artifact (6)
-
-2 [Icy Manipulator](https://web.archive.org/web/20150707000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIcy%5D+%5BManipulator%5D) 1 [Jester's Cap](https://web.archive.org/web/20150707000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJester%5D+%5BCap%5D) 1 [Jayemdae Tome](https://web.archive.org/web/20150707000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJayemdae%5D+%5BTome%5D) 1 [Zuran Orb](https://web.archive.org/web/20150707000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BZuran%5D+%5BOrb%5D) 1 [Sol Ring](https://web.archive.org/web/20150707000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSol%5D+%5BRing%5D) 
-
-##### Enchantment (2)
-
-1 [Steal Artifact](https://web.archive.org/web/20150707000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSteal%5D+%5BArtifact%5D) 1 [Control Magic](https://web.archive.org/web/20150707000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BControl%5D+%5BMagic%5D) 
-
-##### Land (24)
-
-4 [Salt Marsh](https://web.archive.org/web/20150707000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSalt%5D+%5BMarsh%5D) 4 [Bad River](https://web.archive.org/web/20150707000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBad%5D+%5BRiver%5D) 2 [Rootwater Depths](https://web.archive.org/web/20150707000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRootwater%5D+%5BDepths%5D) 7 [Island](https://web.archive.org/web/20150707000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 7 [Swamp](https://web.archive.org/web/20150707000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 
-
-60 Cards 
-
-##### Blue (10)
-
-4 [Zuran Spellcaster](https://web.archive.org/web/20150707000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BZuran%5D+%5BSpellcaster%5D) 1 [Time Elemental](https://web.archive.org/web/20150707000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTime%5D+%5BElemental%5D) 1 [Reveka, Wizard Savant](https://web.archive.org/web/20150707000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReveka,%5D+%5BWizard%5D+%5BSavant%5D) 1 [Vesuvan Doppelganger](https://web.archive.org/web/20150707000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVesuvan%5D+%5BDoppelganger%5D) 1 [Mahamoti Djinn](https://web.archive.org/web/20150707000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMahamoti%5D+%5BDjinn%5D) 1 [Steal Artifact](https://web.archive.org/web/20150707000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSteal%5D+%5BArtifact%5D) 1 [Control Magic](https://web.archive.org/web/20150707000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BControl%5D+%5BMagic%5D) 
-
-##### Black (13)
-
-4 [Norritt](https://web.archive.org/web/20150707000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNorritt%5D) 4 [Sengir Vampire](https://web.archive.org/web/20150707000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSengir%5D+%5BVampire%5D) 4 [Dark Ritual](https://web.archive.org/web/20150707000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDark%5D+%5BRitual%5D) 1 [Demonic Tutor](https://web.archive.org/web/20150707000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDemonic%5D+%5BTutor%5D) 
-
-##### Multi colored (7)
-
-2 [Skeleton Ship](https://web.archive.org/web/20150707000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkeleton%5D+%5BShip%5D) 1 [Nebuchadnezzar](https://web.archive.org/web/20150707000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNebuchadnezzar%5D) 4 [Diabolic Vision](https://web.archive.org/web/20150707000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDiabolic%5D+%5BVision%5D) 
-
-##### Colorless (30)
-
-2 [Icy Manipulator](https://web.archive.org/web/20150707000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIcy%5D+%5BManipulator%5D) 1 [Jester's Cap](https://web.archive.org/web/20150707000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJester%5D+%5BCap%5D) 1 [Jayemdae Tome](https://web.archive.org/web/20150707000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJayemdae%5D+%5BTome%5D) 1 [Zuran Orb](https://web.archive.org/web/20150707000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BZuran%5D+%5BOrb%5D) 1 [Sol Ring](https://web.archive.org/web/20150707000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSol%5D+%5BRing%5D) 4 [Salt Marsh](https://web.archive.org/web/20150707000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSalt%5D+%5BMarsh%5D) 4 [Bad River](https://web.archive.org/web/20150707000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBad%5D+%5BRiver%5D) 2 [Rootwater Depths](https://web.archive.org/web/20150707000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRootwater%5D+%5BDepths%5D) 7 [Island](https://web.archive.org/web/20150707000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 7 [Swamp](https://web.archive.org/web/20150707000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 
-
-60 Cards 
-
-##### 1 (5)
-
-4 [Dark Ritual](https://web.archive.org/web/20150707000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDark%5D+%5BRitual%5D) 1 [Sol Ring](https://web.archive.org/web/20150707000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSol%5D+%5BRing%5D) 
-
-##### 2 (5)
-
-4 [Diabolic Vision](https://web.archive.org/web/20150707000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDiabolic%5D+%5BVision%5D) 1 [Demonic Tutor](https://web.archive.org/web/20150707000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDemonic%5D+%5BTutor%5D) 
-
-##### 3 (5)
-
-4 [Zuran Spellcaster](https://web.archive.org/web/20150707000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BZuran%5D+%5BSpellcaster%5D) 1 [Time Elemental](https://web.archive.org/web/20150707000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTime%5D+%5BElemental%5D) 
-
-##### 4 (11)
-
-4 [Norritt](https://web.archive.org/web/20150707000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNorritt%5D) 1 [Reveka, Wizard Savant](https://web.archive.org/web/20150707000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReveka,%5D+%5BWizard%5D+%5BSavant%5D) 2 [Icy Manipulator](https://web.archive.org/web/20150707000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIcy%5D+%5BManipulator%5D) 1 [Steal Artifact](https://web.archive.org/web/20150707000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSteal%5D+%5BArtifact%5D) 1 [Control Magic](https://web.archive.org/web/20150707000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BControl%5D+%5BMagic%5D) 1 [Jester's Cap](https://web.archive.org/web/20150707000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJester%5D+%5BCap%5D) 1 [Jayemdae Tome](https://web.archive.org/web/20150707000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJayemdae%5D+%5BTome%5D) 
-
-##### 5 (8)
-
-4 [Sengir Vampire](https://web.archive.org/web/20150707000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSengir%5D+%5BVampire%5D) 2 [Skeleton Ship](https://web.archive.org/web/20150707000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkeleton%5D+%5BShip%5D) 1 [Nebuchadnezzar](https://web.archive.org/web/20150707000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNebuchadnezzar%5D) 1 [Vesuvan Doppelganger](https://web.archive.org/web/20150707000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVesuvan%5D+%5BDoppelganger%5D) 
-
-##### 6 (1)
-
-1 [Mahamoti Djinn](https://web.archive.org/web/20150707000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMahamoti%5D+%5BDjinn%5D) 
-
-35 Cards 
-
-##### Common (26)
-
-4 [Zuran Spellcaster](https://web.archive.org/web/20150707000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BZuran%5D+%5BSpellcaster%5D) 4 [Norritt](https://web.archive.org/web/20150707000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNorritt%5D) 4 [Dark Ritual](https://web.archive.org/web/20150707000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDark%5D+%5BRitual%5D) 7 [Island](https://web.archive.org/web/20150707000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 7 [Swamp](https://web.archive.org/web/20150707000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 
-
-##### Uncommon (26)
-
-4 [Sengir Vampire](https://web.archive.org/web/20150707000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSengir%5D+%5BVampire%5D) 1 [Reveka, Wizard Savant](https://web.archive.org/web/20150707000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReveka,%5D+%5BWizard%5D+%5BSavant%5D) 1 [Nebuchadnezzar](https://web.archive.org/web/20150707000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNebuchadnezzar%5D) 4 [Diabolic Vision](https://web.archive.org/web/20150707000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDiabolic%5D+%5BVision%5D) 2 [Icy Manipulator](https://web.archive.org/web/20150707000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIcy%5D+%5BManipulator%5D) 1 [Steal Artifact](https://web.archive.org/web/20150707000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSteal%5D+%5BArtifact%5D) 1 [Jayemdae Tome](https://web.archive.org/web/20150707000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJayemdae%5D+%5BTome%5D) 1 [Zuran Orb](https://web.archive.org/web/20150707000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BZuran%5D+%5BOrb%5D) 1 [Sol Ring](https://web.archive.org/web/20150707000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSol%5D+%5BRing%5D) 4 [Salt Marsh](https://web.archive.org/web/20150707000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSalt%5D+%5BMarsh%5D) 4 [Bad River](https://web.archive.org/web/20150707000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBad%5D+%5BRiver%5D) 2 [Rootwater Depths](https://web.archive.org/web/20150707000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRootwater%5D+%5BDepths%5D) 
-
-##### Rare (7)
-
-2 [Skeleton Ship](https://web.archive.org/web/20150707000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkeleton%5D+%5BShip%5D) 1 [Time Elemental](https://web.archive.org/web/20150707000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTime%5D+%5BElemental%5D) 1 [Vesuvan Doppelganger](https://web.archive.org/web/20150707000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVesuvan%5D+%5BDoppelganger%5D) 1 [Mahamoti Djinn](https://web.archive.org/web/20150707000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMahamoti%5D+%5BDjinn%5D) 1 [Control Magic](https://web.archive.org/web/20150707000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BControl%5D+%5BMagic%5D) 1 [Demonic Tutor](https://web.archive.org/web/20150707000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDemonic%5D+%5BTutor%5D) 
-
-##### Mythic (1)
-
-1 [Jester's Cap](https://web.archive.org/web/20150707000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJester%5D+%5BCap%5D) 
-
-60 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Zuran+Spellcaster)
-
-[Deal Another Hand](https://web.archive.org/web/20150707000000/http://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mahamoti+Djinn)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Jester%27s+Cap)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Icy+Manipulator)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Rootwater+Depths)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Salt+Marsh)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Zuran+Spellcaster)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Skeleton+Ship)
+<section class="archive-deck" data-deck id="ken_nagles_norritt">
+<h2>Ken Nagle's Norritt</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (19)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BZuran%5D+%5BSpellcaster%5D">Zuran Spellcaster</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNorritt%5D">Norritt</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSengir%5D+%5BVampire%5D">Sengir Vampire</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkeleton%5D+%5BShip%5D">Skeleton Ship</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTime%5D+%5BElemental%5D">Time Elemental</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReveka,%5D+%5BWizard%5D+%5BSavant%5D">Reveka, Wizard Savant</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNebuchadnezzar%5D">Nebuchadnezzar</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVesuvan%5D+%5BDoppelganger%5D">Vesuvan Doppelganger</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMahamoti%5D+%5BDjinn%5D">Mahamoti Djinn</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (5)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDiabolic%5D+%5BVision%5D">Diabolic Vision</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDemonic%5D+%5BTutor%5D">Demonic Tutor</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDark%5D+%5BRitual%5D">Dark Ritual</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (6)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIcy%5D+%5BManipulator%5D">Icy Manipulator</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJester%5D+%5BCap%5D">Jester's Cap</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJayemdae%5D+%5BTome%5D">Jayemdae Tome</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BZuran%5D+%5BOrb%5D">Zuran Orb</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSol%5D+%5BRing%5D">Sol Ring</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (2)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSteal%5D+%5BArtifact%5D">Steal Artifact</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BControl%5D+%5BMagic%5D">Control Magic</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (24)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSalt%5D+%5BMarsh%5D">Salt Marsh</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBad%5D+%5BRiver%5D">Bad River</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRootwater%5D+%5BDepths%5D">Rootwater Depths</a></li>
+<li data-quantity="7"><span class="archive-deck-quantity">7</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D">Island</a></li>
+<li data-quantity="7"><span class="archive-deck-quantity">7</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D">Swamp</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>

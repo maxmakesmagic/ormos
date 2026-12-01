@@ -77,116 +77,80 @@ The most interesting Dragon in the list is [Icefall Regent](https://web.archive.
 
 The other thing I like about this deck is that it plays 4 copies of [Silumgar's Scorn](https://web.archive.org/web/20150421000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Silumgar%27s+Scorn). When I started working Wizards of the Coast and read the *Dragons of Tarkir* file, this was the card I was most excited to build a deck with. With eight Dragons in Andrew's build, there's a really good chance that this spell is a hard counter. Back when [Counterspell](https://web.archive.org/web/20150421000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Counterspell) was in Standard, players always feared two untapped Islands on the other side of the table. [Counterspell](https://web.archive.org/web/20150421000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Counterspell) hasn't been legal in years and newer players have never experienced this fear. It's pretty cool that we can put our opponents through that anxiety again.
 
-#### Andrew Ohlschwager’s Dragon Control
-
-##### 
-
-[![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)](https://web.archive.org/web/20150421000000/http://magic.wizards.com/en/decklist/deck-list-4b55d81b0907614b4d27e281aeba722e?n=Andrew%20Ohlschwager%E2%80%99s%20Dragon%20Control)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Planeswalker (1)
-
-1 [Ugin, the Spirit Dragon](https://web.archive.org/web/20150421000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ugin,]+[the]+[Spirit]+[Dragon]) 
-
-##### Creature (8)
-
-2 [Icefall Regent](https://web.archive.org/web/20150421000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Icefall]+[Regent]) 2 [Silumgar, the Drifting Death](https://web.archive.org/web/20150421000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Silumgar,]+[the]+[Drifting]+[Death]) 2 [Dragonlord Ojutai](https://web.archive.org/web/20150421000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dragonlord]+[Ojutai]) 2 [Dragonlord Silumgar](https://web.archive.org/web/20150421000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dragonlord]+[Silumgar]) 
-
-##### Sorcery (6)
-
-3 [Thoughtseize](https://web.archive.org/web/20150421000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Thoughtseize]) 1 [Sign in Blood](https://web.archive.org/web/20150421000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sign]+[in]+[Blood]) 2 [Crux of Fate](https://web.archive.org/web/20150421000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Crux]+[of]+[Fate]) 
-
-##### Instant (19)
-
-1 [Dragonlord's Prerogative](https://web.archive.org/web/20150421000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dragonlord]+[Prerogative]) 4 [Anticipate](https://web.archive.org/web/20150421000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Anticipate]) 3 [Hero's Downfall](https://web.archive.org/web/20150421000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Hero]+[Downfall]) 3 [Foul-Tongue Invocation](https://web.archive.org/web/20150421000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Foul-Tongue]+[Invocation]) 2 [Ultimate Price](https://web.archive.org/web/20150421000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ultimate]+[Price]) 4 [Silumgar's Scorn](https://web.archive.org/web/20150421000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Silumgar]+[Scorn]) 2 [Dig Through Time](https://web.archive.org/web/20150421000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dig]+[Through]+[Time]) 
-
-##### Land (26)
-
-3 [Temple of Enlightenment](https://web.archive.org/web/20150421000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Temple]+[of]+[Enlightenment]) 4 [Polluted Delta](https://web.archive.org/web/20150421000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Polluted]+[Delta]) 4 [Temple of Deceit](https://web.archive.org/web/20150421000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Temple]+[of]+[Deceit]) 2 [Temple of Silence](https://web.archive.org/web/20150421000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Temple]+[of]+[Silence]) 4 [Dismal Backwater](https://web.archive.org/web/20150421000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dismal]+[Backwater]) 2 [Haven of the Spirit Dragon](https://web.archive.org/web/20150421000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Haven]+[of]+[the]+[Spirit]+[Dragon]) 1 [Urborg, Tomb of Yawgmoth](https://web.archive.org/web/20150421000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Urborg,]+[Tomb]+[of]+[Yawgmoth]) 3 [Swamp](https://web.archive.org/web/20150421000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Swamp]) 3 [Island](https://web.archive.org/web/20150421000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Island]) 
-
-60 Cards 
-
-##### Sideboard (15)
-
-1 [Thoughtseize](https://web.archive.org/web/20150421000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Thoughtseize]) 1 [Hero's Downfall](https://web.archive.org/web/20150421000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Hero]+[Downfall]) 1 [Foul-Tongue Invocation](https://web.archive.org/web/20150421000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Foul-Tongue]+[Invocation]) 1 [Perilous Vault](https://web.archive.org/web/20150421000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Perilous]+[Vault]) 1 [Ashiok, Nightmare Weaver](https://web.archive.org/web/20150421000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ashiok,]+[Nightmare]+[Weaver]) 1 [Virulent Plague](https://web.archive.org/web/20150421000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Virulent]+[Plague]) 1 [Bile Blight](https://web.archive.org/web/20150421000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Bile]+[Blight]) 2 [Negate](https://web.archive.org/web/20150421000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Negate]) 3 [Drown in Sorrow](https://web.archive.org/web/20150421000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Drown]+[in]+[Sorrow]) 1 [Stratus Dancer](https://web.archive.org/web/20150421000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Stratus]+[Dancer]) 2 [Jorubai Murk Lurker](https://web.archive.org/web/20150421000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Jorubai]+[Murk]+[Lurker]) 
-
-##### Blue (18)
-
-2 [Icefall Regent](https://web.archive.org/web/20150421000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Icefall]+[Regent]) 1 [Dragonlord's Prerogative](https://web.archive.org/web/20150421000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dragonlord]+[Prerogative]) 4 [Anticipate](https://web.archive.org/web/20150421000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Anticipate]) 4 [Silumgar's Scorn](https://web.archive.org/web/20150421000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Silumgar]+[Scorn]) 2 [Dig Through Time](https://web.archive.org/web/20150421000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dig]+[Through]+[Time]) 2 [Negate](https://web.archive.org/web/20150421000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Negate]) 1 [Stratus Dancer](https://web.archive.org/web/20150421000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Stratus]+[Dancer]) 2 [Jorubai Murk Lurker](https://web.archive.org/web/20150421000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Jorubai]+[Murk]+[Lurker]) 
-
-##### Black (22)
-
-4 [Thoughtseize](https://web.archive.org/web/20150421000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Thoughtseize]) 1 [Sign in Blood](https://web.archive.org/web/20150421000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sign]+[in]+[Blood]) 2 [Crux of Fate](https://web.archive.org/web/20150421000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Crux]+[of]+[Fate]) 4 [Hero's Downfall](https://web.archive.org/web/20150421000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Hero]+[Downfall]) 4 [Foul-Tongue Invocation](https://web.archive.org/web/20150421000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Foul-Tongue]+[Invocation]) 2 [Ultimate Price](https://web.archive.org/web/20150421000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ultimate]+[Price]) 1 [Virulent Plague](https://web.archive.org/web/20150421000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Virulent]+[Plague]) 1 [Bile Blight](https://web.archive.org/web/20150421000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Bile]+[Blight]) 3 [Drown in Sorrow](https://web.archive.org/web/20150421000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Drown]+[in]+[Sorrow]) 
-
-##### Multi colored (7)
-
-2 [Silumgar, the Drifting Death](https://web.archive.org/web/20150421000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Silumgar,]+[the]+[Drifting]+[Death]) 2 [Dragonlord Ojutai](https://web.archive.org/web/20150421000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dragonlord]+[Ojutai]) 2 [Dragonlord Silumgar](https://web.archive.org/web/20150421000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dragonlord]+[Silumgar]) 1 [Ashiok, Nightmare Weaver](https://web.archive.org/web/20150421000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ashiok,]+[Nightmare]+[Weaver]) 
-
-##### Colorless (28)
-
-1 [Ugin, the Spirit Dragon](https://web.archive.org/web/20150421000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ugin,]+[the]+[Spirit]+[Dragon]) 3 [Temple of Enlightenment](https://web.archive.org/web/20150421000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Temple]+[of]+[Enlightenment]) 4 [Polluted Delta](https://web.archive.org/web/20150421000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Polluted]+[Delta]) 4 [Temple of Deceit](https://web.archive.org/web/20150421000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Temple]+[of]+[Deceit]) 2 [Temple of Silence](https://web.archive.org/web/20150421000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Temple]+[of]+[Silence]) 4 [Dismal Backwater](https://web.archive.org/web/20150421000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dismal]+[Backwater]) 2 [Haven of the Spirit Dragon](https://web.archive.org/web/20150421000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Haven]+[of]+[the]+[Spirit]+[Dragon]) 1 [Urborg, Tomb of Yawgmoth](https://web.archive.org/web/20150421000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Urborg,]+[Tomb]+[of]+[Yawgmoth]) 3 [Swamp](https://web.archive.org/web/20150421000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Swamp]) 3 [Island](https://web.archive.org/web/20150421000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Island]) 1 [Perilous Vault](https://web.archive.org/web/20150421000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Perilous]+[Vault]) 
-
-75 Cards 
-
-##### 1 (4)
-
-4 [Thoughtseize](https://web.archive.org/web/20150421000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Thoughtseize]) 
-
-##### 2 (15)
-
-1 [Sign in Blood](https://web.archive.org/web/20150421000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sign]+[in]+[Blood]) 4 [Anticipate](https://web.archive.org/web/20150421000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Anticipate]) 2 [Ultimate Price](https://web.archive.org/web/20150421000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ultimate]+[Price]) 4 [Silumgar's Scorn](https://web.archive.org/web/20150421000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Silumgar]+[Scorn]) 1 [Bile Blight](https://web.archive.org/web/20150421000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Bile]+[Blight]) 2 [Negate](https://web.archive.org/web/20150421000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Negate]) 1 [Stratus Dancer](https://web.archive.org/web/20150421000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Stratus]+[Dancer]) 
-
-##### 3 (15)
-
-4 [Hero's Downfall](https://web.archive.org/web/20150421000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Hero]+[Downfall]) 4 [Foul-Tongue Invocation](https://web.archive.org/web/20150421000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Foul-Tongue]+[Invocation]) 1 [Ashiok, Nightmare Weaver](https://web.archive.org/web/20150421000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ashiok,]+[Nightmare]+[Weaver]) 1 [Virulent Plague](https://web.archive.org/web/20150421000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Virulent]+[Plague]) 3 [Drown in Sorrow](https://web.archive.org/web/20150421000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Drown]+[in]+[Sorrow]) 2 [Jorubai Murk Lurker](https://web.archive.org/web/20150421000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Jorubai]+[Murk]+[Lurker]) 
-
-##### 4 (1)
-
-1 [Perilous Vault](https://web.archive.org/web/20150421000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Perilous]+[Vault]) 
-
-##### 5 (6)
-
-2 [Icefall Regent](https://web.archive.org/web/20150421000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Icefall]+[Regent]) 2 [Dragonlord Ojutai](https://web.archive.org/web/20150421000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dragonlord]+[Ojutai]) 2 [Crux of Fate](https://web.archive.org/web/20150421000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Crux]+[of]+[Fate]) 
-
-##### 6 (5)
-
-2 [Silumgar, the Drifting Death](https://web.archive.org/web/20150421000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Silumgar,]+[the]+[Drifting]+[Death]) 2 [Dragonlord Silumgar](https://web.archive.org/web/20150421000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dragonlord]+[Silumgar]) 1 [Dragonlord's Prerogative](https://web.archive.org/web/20150421000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dragonlord]+[Prerogative]) 
-
-##### 8 (3)
-
-1 [Ugin, the Spirit Dragon](https://web.archive.org/web/20150421000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ugin,]+[the]+[Spirit]+[Dragon]) 2 [Dig Through Time](https://web.archive.org/web/20150421000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dig]+[Through]+[Time]) 
-
-49 Cards 
-
-##### Common (17)
-
-1 [Sign in Blood](https://web.archive.org/web/20150421000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sign]+[in]+[Blood]) 4 [Anticipate](https://web.archive.org/web/20150421000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Anticipate]) 4 [Dismal Backwater](https://web.archive.org/web/20150421000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dismal]+[Backwater]) 3 [Swamp](https://web.archive.org/web/20150421000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Swamp]) 3 [Island](https://web.archive.org/web/20150421000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Island]) 2 [Negate](https://web.archive.org/web/20150421000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Negate]) 
-
-##### Uncommon (17)
-
-4 [Foul-Tongue Invocation](https://web.archive.org/web/20150421000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Foul-Tongue]+[Invocation]) 2 [Ultimate Price](https://web.archive.org/web/20150421000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ultimate]+[Price]) 4 [Silumgar's Scorn](https://web.archive.org/web/20150421000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Silumgar]+[Scorn]) 1 [Virulent Plague](https://web.archive.org/web/20150421000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Virulent]+[Plague]) 1 [Bile Blight](https://web.archive.org/web/20150421000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Bile]+[Blight]) 3 [Drown in Sorrow](https://web.archive.org/web/20150421000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Drown]+[in]+[Sorrow]) 2 [Jorubai Murk Lurker](https://web.archive.org/web/20150421000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Jorubai]+[Murk]+[Lurker]) 
-
-##### Rare (34)
-
-2 [Icefall Regent](https://web.archive.org/web/20150421000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Icefall]+[Regent]) 2 [Silumgar, the Drifting Death](https://web.archive.org/web/20150421000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Silumgar,]+[the]+[Drifting]+[Death]) 4 [Thoughtseize](https://web.archive.org/web/20150421000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Thoughtseize]) 2 [Crux of Fate](https://web.archive.org/web/20150421000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Crux]+[of]+[Fate]) 1 [Dragonlord's Prerogative](https://web.archive.org/web/20150421000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dragonlord]+[Prerogative]) 4 [Hero's Downfall](https://web.archive.org/web/20150421000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Hero]+[Downfall]) 2 [Dig Through Time](https://web.archive.org/web/20150421000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dig]+[Through]+[Time]) 3 [Temple of Enlightenment](https://web.archive.org/web/20150421000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Temple]+[of]+[Enlightenment]) 4 [Polluted Delta](https://web.archive.org/web/20150421000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Polluted]+[Delta]) 4 [Temple of Deceit](https://web.archive.org/web/20150421000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Temple]+[of]+[Deceit]) 2 [Temple of Silence](https://web.archive.org/web/20150421000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Temple]+[of]+[Silence]) 2 [Haven of the Spirit Dragon](https://web.archive.org/web/20150421000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Haven]+[of]+[the]+[Spirit]+[Dragon]) 1 [Urborg, Tomb of Yawgmoth](https://web.archive.org/web/20150421000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Urborg,]+[Tomb]+[of]+[Yawgmoth]) 1 [Stratus Dancer](https://web.archive.org/web/20150421000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Stratus]+[Dancer]) 
-
-##### Mythic (7)
-
-1 [Ugin, the Spirit Dragon](https://web.archive.org/web/20150421000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ugin,]+[the]+[Spirit]+[Dragon]) 2 [Dragonlord Ojutai](https://web.archive.org/web/20150421000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dragonlord]+[Ojutai]) 2 [Dragonlord Silumgar](https://web.archive.org/web/20150421000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dragonlord]+[Silumgar]) 1 [Perilous Vault](https://web.archive.org/web/20150421000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Perilous]+[Vault]) 1 [Ashiok, Nightmare Weaver](https://web.archive.org/web/20150421000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ashiok,]+[Nightmare]+[Weaver]) 
-
-75 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Ugin%2C+the+Spirit+Dragon) 
-
-[Deal Another Hand](https://web.archive.org/web/20150421000000/http://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Anticipate)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Anticipate)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Foul-Tongue+Invocation)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Hero%27s+Downfall)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Temple+of+Enlightenment)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Dismal+Backwater)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
+<section class="archive-deck" data-deck id="andrew_ohlschwagers_dragon_control">
+<h2>Andrew Ohlschwager’s Dragon Control</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Planeswalker (1)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ugin,]+[the]+[Spirit]+[Dragon]">Ugin, the Spirit Dragon</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Creature (8)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Icefall]+[Regent]">Icefall Regent</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Silumgar,]+[the]+[Drifting]+[Death]">Silumgar, the Drifting Death</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dragonlord]+[Ojutai]">Dragonlord Ojutai</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dragonlord]+[Silumgar]">Dragonlord Silumgar</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (6)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Thoughtseize]">Thoughtseize</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sign]+[in]+[Blood]">Sign in Blood</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Crux]+[of]+[Fate]">Crux of Fate</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (19)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dragonlord]+[Prerogative]">Dragonlord's Prerogative</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Anticipate]">Anticipate</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Hero]+[Downfall]">Hero's Downfall</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Foul-Tongue]+[Invocation]">Foul-Tongue Invocation</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ultimate]+[Price]">Ultimate Price</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Silumgar]+[Scorn]">Silumgar's Scorn</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dig]+[Through]+[Time]">Dig Through Time</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (26)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Temple]+[of]+[Enlightenment]">Temple of Enlightenment</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Polluted]+[Delta]">Polluted Delta</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Temple]+[of]+[Deceit]">Temple of Deceit</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Temple]+[of]+[Silence]">Temple of Silence</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dismal]+[Backwater]">Dismal Backwater</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Haven]+[of]+[the]+[Spirit]+[Dragon]">Haven of the Spirit Dragon</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Urborg,]+[Tomb]+[of]+[Yawgmoth]">Urborg, Tomb of Yawgmoth</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Swamp]">Swamp</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Island]">Island</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (15)</h3>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Thoughtseize]">Thoughtseize</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Hero]+[Downfall]">Hero's Downfall</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Foul-Tongue]+[Invocation]">Foul-Tongue Invocation</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Perilous]+[Vault]">Perilous Vault</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ashiok,]+[Nightmare]+[Weaver]">Ashiok, Nightmare Weaver</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Virulent]+[Plague]">Virulent Plague</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Bile]+[Blight]">Bile Blight</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Negate]">Negate</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Drown]+[in]+[Sorrow]">Drown in Sorrow</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Stratus]+[Dancer]">Stratus Dancer</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Jorubai]+[Murk]+[Lurker]">Jorubai Murk Lurker</a></li>
+</ul>
+</div>
+</div>
+</div>
+</section>

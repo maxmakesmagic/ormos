@@ -701,7 +701,52 @@ While infinite life and unlimited card-drawing are fine and dandy, having an inf
 
 Sygg, River Guide can both protect your pricier Merfolk and allow your Veteran of the Depths to make it through combat unscathed by giving it protection from the relevant colour or colours. Silvergill Adept is just plain good in a Merfolk deck. You will see a lot of him or her this week. Riptide Laboratory is pretty good with either Silvergill Adept, Trinket Mage, and, if we were using it, Merrow Harbinger. Last of all, I added a handful of convoke cards, since the Selesnya keyword plays nicely with the Judge of Currents et al., as well as the token-making power of Summon the School.
 
-<table class="deck">&#10;<tbody><tr>&#10;<td></td>&#10;<td></td>&#10;<td></td>&#10;</tr>&#10;<tr>&#10;<td></td>&#10;<td>&#10;<table class="deckcontent">&#10;<tbody><tr>&#10;<td>&#10;<div>Sygg'd</div>&#10;<div>Extended Legal (with Lorwyn)</div>&#10;</td>&#10;<td><a href="https://web.archive.org/web/20071020093319/http://wizards.com/magic/samplehand.asp?x=mtgcom/daily/cm93&amp;decknum=1"><img alt="View a sample hand of this deck" src="https://i.ormos.uk/89/ee/89eebd5ce5d06d74c9ba059ac0595ba3e248212a27cb4e6d0fedc5dfc936cb40.gif"></a></td>&#10;</tr>&#10;<tr>&#10;<td colspan="2">&#10;<table>&#10;<tbody><tr>&#10;<td colspan="3">&#10;<p>Main Deck</p>&#10;<p>60 cards&#10;                          </p>&#10;</td>&#10;</tr>&#10;<tr>&#10;<td>9 &#10;                            <a>Island</a><br>8 &#10;                            <a>Plains</a><br>4 &#10;                            <a>Wanderwine Hub</a><br>1 &#10;                            <a>Ancient Den</a><br>1 &#10;                            <a>Seat of the Synod</a><br>1 &#10;                            <a>Riptide Laboratory</a><br><hr>24 lands</td>&#10;<td>4 &#10;                            <a>Silvergill Adept</a><br>4 &#10;                            <a>Judge of Currents</a><br>3 &#10;                            <a>Sygg, River Guide</a><br>2 &#10;                            <a>Trinket Mage</a><br>3 &#10;                            <a>Fallowsage</a><br>4 &#10;                            <a>Veteran of the Depths</a><br>2 &#10;                            <a>Conclave Phalanx</a><br>1 &#10;                            <a>Surgespanner</a><br>1 &#10;                            <a>Angel of Salvation</a><br><hr>24 creatures</td>&#10;<td>4 &#10;                            <a>Paradise Mantle</a><br>1 &#10;                            <a>Viridian Longbow</a><br>1 &#10;                            <a>Leonin Bola</a><br>4 &#10;                            <a>Freed from the Real</a><br>2 &#10;                            <a>Summon the School</a><br><hr>12 other spells</td>&#10;</tr>&#10;</tbody></table>&#10;</td>&#10;</tr>&#10;</tbody></table>&#10;</td>&#10;<td></td>&#10;</tr>&#10;<tr>&#10;<td></td>&#10;<td></td>&#10;<td></td>&#10;</tr>&#10;</tbody></table>
+<section class="archive-deck" data-deck>
+<h2>Sygg'd</h2>
+<p class="archive-deck-subtitle">Extended Legal (with Lorwyn)</p>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>24 lands</h4>
+<ul>
+<li data-quantity="9"><span class="archive-deck-quantity">9</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Island">Island</a></li>
+<li data-quantity="8"><span class="archive-deck-quantity">8</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Plains">Plains</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Wanderwine+Hub">Wanderwine Hub</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Ancient+Den">Ancient Den</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Seat+of+the+Synod">Seat of the Synod</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Riptide+Laboratory">Riptide Laboratory</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>24 creatures</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Silvergill+Adept">Silvergill Adept</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Judge+of+Currents">Judge of Currents</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Sygg%2C+River+Guide">Sygg, River Guide</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Trinket+Mage">Trinket Mage</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Fallowsage">Fallowsage</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Veteran+of+the+Depths">Veteran of the Depths</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Conclave+Phalanx">Conclave Phalanx</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Surgespanner">Surgespanner</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Angel+of+Salvation">Angel of Salvation</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>12 other spells</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Paradise+Mantle">Paradise Mantle</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Viridian+Longbow">Viridian Longbow</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Leonin+Bola">Leonin Bola</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Freed+from+the+Real">Freed from the Real</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Summon+the+School">Summon the School</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 Ancient magicians are no doubt screaming out for *Fallen Empires*'s Vodalian War Machine, which was recently made available online through *Masters Edition*. It's like a circus that can attack and pump itself with the help of Merfolk. You don't need to explain to me why Vodalia is a fallen empire.
 
@@ -717,7 +762,50 @@ There are many ways to use these token Merfolk Wizards. After his Prerelease exp
 
 The cool thing is that there are some older Wizard "lords" that allow you to tap your Fallowsages and Judges of Current for some benefit. These "lords" also love to have a ton of other Wizards around. I'm talking about Patron Wizard, Azami, Lady of Scrolls, and Supreme Inquisitor. With token producers (or even without them), Patron Wizard can lock your opponent out of playing spells, especially alongside Voidmage Prodigy (who can counter the ones that would otherwise get through). Azami + Fallowsage is, shall we say, an "inspired" combo. Best of all, Supreme Inquisitor complements the Drowner of Secrets, Summon the School, and Merrow Commerce synergy.
 
-<table class="deck">&#10;<tbody><tr>&#10;<td></td>&#10;<td></td>&#10;<td></td>&#10;</tr>&#10;<tr>&#10;<td></td>&#10;<td>&#10;<table class="deckcontent">&#10;<tbody><tr>&#10;<td>&#10;<div>Edward R. Merrow</div>&#10;<div>Extended Legal (with Lorwyn)</div>&#10;</td>&#10;<td><a href="https://web.archive.org/web/20071020093324/http://wizards.com/magic/samplehand.asp?x=mtgcom/daily/cm93&amp;decknum=2"><img alt="View a sample hand of this deck" src="https://i.ormos.uk/89/ee/89eebd5ce5d06d74c9ba059ac0595ba3e248212a27cb4e6d0fedc5dfc936cb40.gif"></a></td>&#10;</tr>&#10;<tr>&#10;<td colspan="2">&#10;<table>&#10;<tbody><tr>&#10;<td colspan="3">&#10;<p>Main Deck</p>&#10;<p>60 cards&#10;                          </p>&#10;</td>&#10;</tr>&#10;<tr>&#10;<td>8 &#10;                            <a>Island</a><br>5 &#10;                            <a>Plains</a><br>4 &#10;                            <a>Hallowed Fountain</a><br>4 &#10;                            <a>Wanderwine Hub</a><br>2 &#10;                            <a>Shelldock Isle</a><br><hr>23 lands</td>&#10;<td>4 &#10;                            <a>Judge of Currents</a><br>4 &#10;                            <a>Silvergill Adept</a><br>3 &#10;                            <a>Voidmage Prodigy</a><br>4 &#10;                            <a>Patron Wizard</a><br>3 &#10;                            <a>Drowner of Secrets</a><br>3 &#10;                            <a>Merrow Harbinger</a><br>1 &#10;                            <a>Fallowsage</a><br>1 &#10;                            <a>Surgespanner</a><br>3 &#10;                            <a>Azami, Lady of Scrolls</a><br>2 &#10;                            <a>Supreme Inquisitor</a><br><hr>28 creatures</td>&#10;<td>4 &#10;                            <a>Merrow Commerce</a><br>4 &#10;                            <a>Summon the School</a><br>1 &#10;                            <a>Hair-Strung Koto</a><br><hr>9 other spells</td>&#10;</tr>&#10;</tbody></table>&#10;</td>&#10;</tr>&#10;</tbody></table>&#10;</td>&#10;<td></td>&#10;</tr>&#10;<tr>&#10;<td></td>&#10;<td></td>&#10;<td></td>&#10;</tr>&#10;</tbody></table>
+<section class="archive-deck" data-deck>
+<h2>Edward R. Merrow</h2>
+<p class="archive-deck-subtitle">Extended Legal (with Lorwyn)</p>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>23 lands</h4>
+<ul>
+<li data-quantity="8"><span class="archive-deck-quantity">8</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Island">Island</a></li>
+<li data-quantity="5"><span class="archive-deck-quantity">5</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Plains">Plains</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Hallowed+Fountain">Hallowed Fountain</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Wanderwine+Hub">Wanderwine Hub</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Shelldock+Isle">Shelldock Isle</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>28 creatures</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Judge+of+Currents">Judge of Currents</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Silvergill+Adept">Silvergill Adept</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Voidmage+Prodigy">Voidmage Prodigy</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Patron+Wizard">Patron Wizard</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Drowner+of+Secrets">Drowner of Secrets</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Merrow+Harbinger">Merrow Harbinger</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Fallowsage">Fallowsage</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Surgespanner">Surgespanner</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Azami%2C+Lady+of+Scrolls">Azami, Lady of Scrolls</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Supreme+Inquisitor">Supreme Inquisitor</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>9 other spells</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Merrow+Commerce">Merrow Commerce</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Summon+the+School">Summon the School</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Hair-Strung+Koto">Hair-Strung Koto</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 I would've included Opposition as well, but I already felt mean enough using Patron Wizard. Perhaps milling isn't your preferred path to victory. Perhaps you're more interested in setting things on fire. I'm not here to judge. What I will say is that if this is your M.O., Razorfin Hunter and Kyren Negotiations are fine choices.
 
@@ -731,7 +819,46 @@ And that's if you have a single Reejerey! If you have two of them in play, you c
 
 With one Reejerey, you can play every single one-mana Merfolk in your hand and end up with all of you lands untapped. With two Reejereys, or some way to get more than one mana out of a single permanent (like a Gilded Lotus, Gauntlet of Power, or one of the *Ravnica* bouncelands), you can also play all of your two-mana Merfolk as well. For the next deck, I'm going to try Cloud Key, which can make most of your non–Lord of Atlantis Merfolk cost a single mana. Besides being able to plunk down a ton of Merfolk in a very short time, how else can we take advantage of all the blue spells we'll be playing? What about Quirion Dryad? There's some history between the deep-sea tribe and the *Planeshift* rare. Some good blood, as it were. What I ended up with is a pretty straightforward Merfolk beatdown deck with some added explosiveness. 
 
-<table class="deck">&#10;<tbody><tr>&#10;<td></td>&#10;<td></td>&#10;<td></td>&#10;</tr>&#10;<tr>&#10;<td></td>&#10;<td>&#10;<table class="deckcontent">&#10;<tbody><tr>&#10;<td>&#10;<div>Cod's Wallop</div>&#10;<div>Standard Legal (with Lorwyn)</div>&#10;</td>&#10;<td><a href="https://web.archive.org/web/20071020093329/http://wizards.com/magic/samplehand.asp?x=mtgcom/daily/cm93&amp;decknum=3"><img alt="View a sample hand of this deck" src="https://i.ormos.uk/89/ee/89eebd5ce5d06d74c9ba059ac0595ba3e248212a27cb4e6d0fedc5dfc936cb40.gif"></a></td>&#10;</tr>&#10;<tr>&#10;<td colspan="2">&#10;<table>&#10;<tbody><tr>&#10;<td colspan="3">&#10;<p>Main Deck</p>&#10;<p>60 cards&#10;                          </p>&#10;</td>&#10;</tr>&#10;<tr>&#10;<td>13 &#10;                            <a>Island</a><br>4 &#10;                            <a>Yavimaya Coast</a><br>4 &#10;                            <a>Terramorphic Expanse</a><br>2 &#10;                            <a>Forest</a><br><hr>23 lands</td>&#10;<td>4 &#10;                            <a>Tideshaper Mystic</a><br>4 &#10;                            <a>Silvergill Adept</a><br>4 &#10;                            <a>Merfolk Looter</a><br>4 &#10;                            <a>Lord of Atlantis</a><br>4 &#10;                            <a>Quirion Dryad</a><br>4 &#10;                            <a>Merrow Reejerey</a><br>2 &#10;                            <a>Merrow Harbinger</a><br>3 &#10;                            <a>Venser, Shaper Savant</a><br><hr>29 creatures</td>&#10;<td>4 &#10;                            <a>Aquitect's Will</a><br>4 &#10;                            <a>Cloud Key</a><br><hr>8 other spells</td>&#10;</tr>&#10;</tbody></table>&#10;</td>&#10;</tr>&#10;</tbody></table>&#10;</td>&#10;<td></td>&#10;</tr>&#10;<tr>&#10;<td></td>&#10;<td></td>&#10;<td></td>&#10;</tr>&#10;</tbody></table>
+<section class="archive-deck" data-deck>
+<h2>Cod's Wallop</h2>
+<p class="archive-deck-subtitle">Standard Legal (with Lorwyn)</p>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>23 lands</h4>
+<ul>
+<li data-quantity="13"><span class="archive-deck-quantity">13</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Island">Island</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Yavimaya+Coast">Yavimaya Coast</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Terramorphic+Expanse">Terramorphic Expanse</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Forest">Forest</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>29 creatures</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Tideshaper+Mystic">Tideshaper Mystic</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Silvergill+Adept">Silvergill Adept</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Merfolk+Looter">Merfolk Looter</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Lord+of+Atlantis">Lord of Atlantis</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Quirion+Dryad">Quirion Dryad</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Merrow+Reejerey">Merrow Reejerey</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Merrow+Harbinger">Merrow Harbinger</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Venser%2C+Shaper+Savant">Venser, Shaper Savant</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>8 other spells</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Aquitect%27s+Will">Aquitect's Will</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Cloud+Key">Cloud Key</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 There are so many more options. Imagine using the Haakon, Stromgald Scourge + Nameless Inversion combo with Merrow Reejerey and, say, Dimir Aqueduct. Nameless Inversion, which my friends and I have been calling "Innocent Virgin" because we talk funny in Canada, is a Merfolk. You can play it with mana from Dimir Aqueduct and untap the bounceland with Reejerey to get a full mana refund. Maybe that's gilding the lily a little bit, since the combo is already simple and powerful.
 

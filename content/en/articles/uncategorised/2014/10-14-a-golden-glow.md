@@ -178,107 +178,59 @@ I like this card, but I didn't think it would make the hall. A 4/4 Dragon that m
 
 Perhaps you'd like to see this deck?
 
-#### Sarkhan's Dream
-
-##### 
-
-[![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)](https://web.archive.org/web/20141014000000/http://magic.wizards.com/en/decklist/deck-list-d2efbb00b6da09df2e0b0c7be0315fa4?n=Sarkhan%27s%20Dream)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (26)
-
-3 [Dragon Broodmother](https://web.archive.org/web/20141014000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDragon%5D+%5BBroodmother%5D) 3 [Zhur-Taa Ancient](https://web.archive.org/web/20141014000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BZhur-Taa%5D+%5BAncient%5D) 3 [Dragonlair Spider](https://web.archive.org/web/20141014000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDragonlair%5D+%5BSpider%5D) 3 [Scourge of Valkas](https://web.archive.org/web/20141014000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScourge%5D+%5Bof%5D+%5BValkas%5D) 4 [Zhur-Taa Druid](https://web.archive.org/web/20141014000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BZhur-Taa%5D+%5BDruid%5D) 4 [Skyshroud Elf](https://web.archive.org/web/20141014000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkyshroud%5D+%5BElf%5D) 4 [Acidic Slime](https://web.archive.org/web/20141014000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAcidic%5D+%5BSlime%5D) 2 [Rith, the Awakener](https://web.archive.org/web/20141014000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRith,%5D+%5Bthe%5D+%5BAwakener%5D) 
-
-##### Sorcery (4)
-
-4 [Kodama's Reach](https://web.archive.org/web/20141014000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKodama%5D+%5BReach%5D) 
-
-##### Instant (2)
-
-2 [Artifact Mutation](https://web.archive.org/web/20141014000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArtifact%5D+%5BMutation%5D) 
-
-##### Enchantment (4)
-
-4 [Eladamri's Vineyard](https://web.archive.org/web/20141014000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEladamri%5D+%5BVineyard%5D) 
-
-##### Land (24)
-
-4 [Khalni Garden](https://web.archive.org/web/20141014000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKhalni%5D+%5BGarden%5D) 2 [Plains](https://web.archive.org/web/20141014000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 2 [Kessig Wolf Run](https://web.archive.org/web/20141014000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKessig%5D+%5BWolf%5D+%5BRun%5D) 4 [Mountain](https://web.archive.org/web/20141014000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 4 [Forest](https://web.archive.org/web/20141014000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 4 [Jungle Shrine](https://web.archive.org/web/20141014000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJungle%5D+%5BShrine%5D) 4 [Stomping Ground](https://web.archive.org/web/20141014000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStomping%5D+%5BGround%5D) 
-
-60 Cards 
-
-##### Red (3)
-
-3 [Scourge of Valkas](https://web.archive.org/web/20141014000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScourge%5D+%5Bof%5D+%5BValkas%5D) 
-
-##### Green (16)
-
-4 [Skyshroud Elf](https://web.archive.org/web/20141014000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkyshroud%5D+%5BElf%5D) 4 [Kodama's Reach](https://web.archive.org/web/20141014000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKodama%5D+%5BReach%5D) 4 [Acidic Slime](https://web.archive.org/web/20141014000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAcidic%5D+%5BSlime%5D) 4 [Eladamri's Vineyard](https://web.archive.org/web/20141014000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEladamri%5D+%5BVineyard%5D) 
-
-##### Multi colored (17)
-
-3 [Dragon Broodmother](https://web.archive.org/web/20141014000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDragon%5D+%5BBroodmother%5D) 3 [Zhur-Taa Ancient](https://web.archive.org/web/20141014000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BZhur-Taa%5D+%5BAncient%5D) 3 [Dragonlair Spider](https://web.archive.org/web/20141014000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDragonlair%5D+%5BSpider%5D) 4 [Zhur-Taa Druid](https://web.archive.org/web/20141014000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BZhur-Taa%5D+%5BDruid%5D) 2 [Rith, the Awakener](https://web.archive.org/web/20141014000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRith,%5D+%5Bthe%5D+%5BAwakener%5D) 2 [Artifact Mutation](https://web.archive.org/web/20141014000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArtifact%5D+%5BMutation%5D) 
-
-##### Colorless (24)
-
-4 [Khalni Garden](https://web.archive.org/web/20141014000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKhalni%5D+%5BGarden%5D) 2 [Plains](https://web.archive.org/web/20141014000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 2 [Kessig Wolf Run](https://web.archive.org/web/20141014000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKessig%5D+%5BWolf%5D+%5BRun%5D) 4 [Mountain](https://web.archive.org/web/20141014000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 4 [Forest](https://web.archive.org/web/20141014000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 4 [Jungle Shrine](https://web.archive.org/web/20141014000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJungle%5D+%5BShrine%5D) 4 [Stomping Ground](https://web.archive.org/web/20141014000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStomping%5D+%5BGround%5D) 
-
-60 Cards 
-
-##### 1 (4)
-
-4 [Eladamri's Vineyard](https://web.archive.org/web/20141014000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEladamri%5D+%5BVineyard%5D) 
-
-##### 2 (10)
-
-4 [Zhur-Taa Druid](https://web.archive.org/web/20141014000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BZhur-Taa%5D+%5BDruid%5D) 4 [Skyshroud Elf](https://web.archive.org/web/20141014000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkyshroud%5D+%5BElf%5D) 2 [Artifact Mutation](https://web.archive.org/web/20141014000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArtifact%5D+%5BMutation%5D) 
-
-##### 3 (4)
-
-4 [Kodama's Reach](https://web.archive.org/web/20141014000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKodama%5D+%5BReach%5D) 
-
-##### 5 (10)
-
-3 [Zhur-Taa Ancient](https://web.archive.org/web/20141014000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BZhur-Taa%5D+%5BAncient%5D) 3 [Scourge of Valkas](https://web.archive.org/web/20141014000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScourge%5D+%5Bof%5D+%5BValkas%5D) 4 [Acidic Slime](https://web.archive.org/web/20141014000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAcidic%5D+%5BSlime%5D) 
-
-##### 6 (8)
-
-3 [Dragon Broodmother](https://web.archive.org/web/20141014000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDragon%5D+%5BBroodmother%5D) 3 [Dragonlair Spider](https://web.archive.org/web/20141014000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDragonlair%5D+%5BSpider%5D) 2 [Rith, the Awakener](https://web.archive.org/web/20141014000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRith,%5D+%5Bthe%5D+%5BAwakener%5D) 
-
-36 Cards 
-
-##### Common (26)
-
-4 [Zhur-Taa Druid](https://web.archive.org/web/20141014000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BZhur-Taa%5D+%5BDruid%5D) 4 [Skyshroud Elf](https://web.archive.org/web/20141014000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkyshroud%5D+%5BElf%5D) 4 [Kodama's Reach](https://web.archive.org/web/20141014000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKodama%5D+%5BReach%5D) 4 [Khalni Garden](https://web.archive.org/web/20141014000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKhalni%5D+%5BGarden%5D) 2 [Plains](https://web.archive.org/web/20141014000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 4 [Mountain](https://web.archive.org/web/20141014000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 4 [Forest](https://web.archive.org/web/20141014000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 
-
-##### Uncommon (8)
-
-4 [Acidic Slime](https://web.archive.org/web/20141014000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAcidic%5D+%5BSlime%5D) 4 [Jungle Shrine](https://web.archive.org/web/20141014000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJungle%5D+%5BShrine%5D) 
-
-##### Rare (20)
-
-3 [Zhur-Taa Ancient](https://web.archive.org/web/20141014000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BZhur-Taa%5D+%5BAncient%5D) 3 [Dragonlair Spider](https://web.archive.org/web/20141014000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDragonlair%5D+%5BSpider%5D) 4 [Eladamri's Vineyard](https://web.archive.org/web/20141014000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEladamri%5D+%5BVineyard%5D) 2 [Rith, the Awakener](https://web.archive.org/web/20141014000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRith,%5D+%5Bthe%5D+%5BAwakener%5D) 2 [Artifact Mutation](https://web.archive.org/web/20141014000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArtifact%5D+%5BMutation%5D) 2 [Kessig Wolf Run](https://web.archive.org/web/20141014000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKessig%5D+%5BWolf%5D+%5BRun%5D) 4 [Stomping Ground](https://web.archive.org/web/20141014000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStomping%5D+%5BGround%5D) 
-
-##### Mythic (6)
-
-3 [Dragon Broodmother](https://web.archive.org/web/20141014000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDragon%5D+%5BBroodmother%5D) 3 [Scourge of Valkas](https://web.archive.org/web/20141014000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScourge%5D+%5Bof%5D+%5BValkas%5D) 
-
-60 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Dragon+Broodmother)
-
-[Deal Another Hand](https://web.archive.org/web/20141014000000/http://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Skyshroud+Elf)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Jungle+Shrine)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Rith%2C+the+Awakener)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Stomping+Ground)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Skyshroud+Elf)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Zhur-Taa+Ancient)
+<section class="archive-deck" data-deck id="sarkhans_dream">
+<h2>Sarkhan's Dream</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (26)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDragon%5D+%5BBroodmother%5D">Dragon Broodmother</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BZhur-Taa%5D+%5BAncient%5D">Zhur-Taa Ancient</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDragonlair%5D+%5BSpider%5D">Dragonlair Spider</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScourge%5D+%5Bof%5D+%5BValkas%5D">Scourge of Valkas</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BZhur-Taa%5D+%5BDruid%5D">Zhur-Taa Druid</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkyshroud%5D+%5BElf%5D">Skyshroud Elf</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAcidic%5D+%5BSlime%5D">Acidic Slime</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRith,%5D+%5Bthe%5D+%5BAwakener%5D">Rith, the Awakener</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKodama%5D+%5BReach%5D">Kodama's Reach</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (2)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArtifact%5D+%5BMutation%5D">Artifact Mutation</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEladamri%5D+%5BVineyard%5D">Eladamri's Vineyard</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (24)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKhalni%5D+%5BGarden%5D">Khalni Garden</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D">Plains</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKessig%5D+%5BWolf%5D+%5BRun%5D">Kessig Wolf Run</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D">Mountain</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D">Forest</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJungle%5D+%5BShrine%5D">Jungle Shrine</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStomping%5D+%5BGround%5D">Stomping Ground</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 The deck runs several other golden Hall of Fame cards:
 

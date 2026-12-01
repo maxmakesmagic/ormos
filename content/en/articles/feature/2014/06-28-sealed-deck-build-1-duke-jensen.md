@@ -96,106 +96,58 @@ While the Unicorn and the Emissary left the deck in favor of a [Nyx-Fleece Ram](
 
 Here's the final build Duke and Jensen decided on.
 
-#### Duke/Jensen Sealed Deck Exercise
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (16)
-
-1 [Karametra, God of Harvests](https://web.archive.org/web/20140628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKarametra,%5D+%5BGod%5D+%5Bof%5D+%5BHarvests%5D) 1 [Polukranos, World Eater](https://web.archive.org/web/20140628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPolukranos,%5D+%5BWorld%5D+%5BEater%5D) 1 [Hydra Broodmaster](https://web.archive.org/web/20140628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHydra%5D+%5BBroodmaster%5D) 1 [Nyxborn Wolf](https://web.archive.org/web/20140628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNyxborn%5D+%5BWolf%5D) 1 [Oakheart Dryads](https://web.archive.org/web/20140628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOakheart%5D+%5BDryads%5D) 1 [Pheres-Band Tromper](https://web.archive.org/web/20140628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPheres-Band%5D+%5BTromper%5D) 1 [Staunch-Hearted Warrior](https://web.archive.org/web/20140628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStaunch-Hearted%5D+%5BWarrior%5D) 1 [Pheres-Band Thunderhoof](https://web.archive.org/web/20140628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPheres-Band%5D+%5BThunderhoof%5D) 1 [Humbler of Mortals](https://web.archive.org/web/20140628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHumbler%5D+%5Bof%5D+%5BMortals%5D) 1 [Voyaging Satyr](https://web.archive.org/web/20140628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVoyaging%5D+%5BSatyr%5D) 1 [Dawnbringer Charioteers](https://web.archive.org/web/20140628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDawnbringer%5D+%5BCharioteers%5D) 1 [Supply-Line Cranes](https://web.archive.org/web/20140628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSupply-Line%5D+%5BCranes%5D) 2 [Sightless Brawler](https://web.archive.org/web/20140628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSightless%5D+%5BBrawler%5D) 1 [Akroan Skyguard](https://web.archive.org/web/20140628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAkroan%5D+%5BSkyguard%5D) 1 [Nyx-Fleece Ram](https://web.archive.org/web/20140628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNyx-Fleece%5D+%5BRam%5D) 
-
-##### Sorcery (1)
-
-1 [Hunter's Prowess](https://web.archive.org/web/20140628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHunter%5D+%5BProwess%5D) 
-
-##### Instant (5)
-
-1 [Unravel the Æther](https://web.archive.org/web/20140628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUnravel%5D+%5Bthe%5D+%5B%C3%86ther%5D) 1 [Aspect of Hydra](https://web.archive.org/web/20140628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAspect%5D+%5Bof%5D+%5BHydra%5D) 1 [Gods Willing](https://web.archive.org/web/20140628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGods%5D+%5BWilling%5D) 1 [Battlewise Valor](https://web.archive.org/web/20140628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBattlewise%5D+%5BValor%5D) 1 [Ray of Dissolution](https://web.archive.org/web/20140628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRay%5D+%5Bof%5D+%5BDissolution%5D) 
-
-##### Land (18)
-
-1 [Temple of Abandon](https://web.archive.org/web/20140628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTemple%5D+%5Bof%5D+%5BAbandon%5D) 1 [Temple of Malady](https://web.archive.org/web/20140628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTemple%5D+%5Bof%5D+%5BMalady%5D) 9 [Forest](https://web.archive.org/web/20140628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 7 [Plains](https://web.archive.org/web/20140628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 
-
-40 Cards 
-
-##### White (9)
-
-1 [Dawnbringer Charioteers](https://web.archive.org/web/20140628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDawnbringer%5D+%5BCharioteers%5D) 1 [Supply-Line Cranes](https://web.archive.org/web/20140628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSupply-Line%5D+%5BCranes%5D) 1 [Gods Willing](https://web.archive.org/web/20140628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGods%5D+%5BWilling%5D) 1 [Battlewise Valor](https://web.archive.org/web/20140628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBattlewise%5D+%5BValor%5D) 2 [Sightless Brawler](https://web.archive.org/web/20140628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSightless%5D+%5BBrawler%5D) 1 [Ray of Dissolution](https://web.archive.org/web/20140628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRay%5D+%5Bof%5D+%5BDissolution%5D) 1 [Akroan Skyguard](https://web.archive.org/web/20140628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAkroan%5D+%5BSkyguard%5D) 1 [Nyx-Fleece Ram](https://web.archive.org/web/20140628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNyx-Fleece%5D+%5BRam%5D) 
-
-##### Green (12)
-
-1 [Polukranos, World Eater](https://web.archive.org/web/20140628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPolukranos,%5D+%5BWorld%5D+%5BEater%5D) 1 [Hydra Broodmaster](https://web.archive.org/web/20140628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHydra%5D+%5BBroodmaster%5D) 1 [Hunter's Prowess](https://web.archive.org/web/20140628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHunter%5D+%5BProwess%5D) 1 [Nyxborn Wolf](https://web.archive.org/web/20140628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNyxborn%5D+%5BWolf%5D) 1 [Oakheart Dryads](https://web.archive.org/web/20140628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOakheart%5D+%5BDryads%5D) 1 [Pheres-Band Tromper](https://web.archive.org/web/20140628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPheres-Band%5D+%5BTromper%5D) 1 [Staunch-Hearted Warrior](https://web.archive.org/web/20140628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStaunch-Hearted%5D+%5BWarrior%5D) 1 [Pheres-Band Thunderhoof](https://web.archive.org/web/20140628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPheres-Band%5D+%5BThunderhoof%5D) 1 [Unravel the Æther](https://web.archive.org/web/20140628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUnravel%5D+%5Bthe%5D+%5B%C3%86ther%5D) 1 [Aspect of Hydra](https://web.archive.org/web/20140628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAspect%5D+%5Bof%5D+%5BHydra%5D) 1 [Humbler of Mortals](https://web.archive.org/web/20140628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHumbler%5D+%5Bof%5D+%5BMortals%5D) 1 [Voyaging Satyr](https://web.archive.org/web/20140628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVoyaging%5D+%5BSatyr%5D) 
-
-##### Multi colored (1)
-
-1 [Karametra, God of Harvests](https://web.archive.org/web/20140628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKarametra,%5D+%5BGod%5D+%5Bof%5D+%5BHarvests%5D) 
-
-##### Colorless (18)
-
-1 [Temple of Abandon](https://web.archive.org/web/20140628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTemple%5D+%5Bof%5D+%5BAbandon%5D) 1 [Temple of Malady](https://web.archive.org/web/20140628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTemple%5D+%5Bof%5D+%5BMalady%5D) 9 [Forest](https://web.archive.org/web/20140628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 7 [Plains](https://web.archive.org/web/20140628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 
-
-40 Cards 
-
-##### 1 (2)
-
-1 [Aspect of Hydra](https://web.archive.org/web/20140628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAspect%5D+%5Bof%5D+%5BHydra%5D) 1 [Gods Willing](https://web.archive.org/web/20140628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGods%5D+%5BWilling%5D) 
-
-##### 2 (7)
-
-1 [Unravel the Æther](https://web.archive.org/web/20140628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUnravel%5D+%5Bthe%5D+%5B%C3%86ther%5D) 1 [Voyaging Satyr](https://web.archive.org/web/20140628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVoyaging%5D+%5BSatyr%5D) 1 [Battlewise Valor](https://web.archive.org/web/20140628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBattlewise%5D+%5BValor%5D) 2 [Sightless Brawler](https://web.archive.org/web/20140628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSightless%5D+%5BBrawler%5D) 1 [Akroan Skyguard](https://web.archive.org/web/20140628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAkroan%5D+%5BSkyguard%5D) 1 [Nyx-Fleece Ram](https://web.archive.org/web/20140628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNyx-Fleece%5D+%5BRam%5D) 
-
-##### 3 (3)
-
-1 [Nyxborn Wolf](https://web.archive.org/web/20140628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNyxborn%5D+%5BWolf%5D) 1 [Oakheart Dryads](https://web.archive.org/web/20140628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOakheart%5D+%5BDryads%5D) 1 [Ray of Dissolution](https://web.archive.org/web/20140628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRay%5D+%5Bof%5D+%5BDissolution%5D) 
-
-##### 4 (4)
-
-1 [Polukranos, World Eater](https://web.archive.org/web/20140628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPolukranos,%5D+%5BWorld%5D+%5BEater%5D) 1 [Pheres-Band Tromper](https://web.archive.org/web/20140628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPheres-Band%5D+%5BTromper%5D) 1 [Staunch-Hearted Warrior](https://web.archive.org/web/20140628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStaunch-Hearted%5D+%5BWarrior%5D) 1 [Dawnbringer Charioteers](https://web.archive.org/web/20140628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDawnbringer%5D+%5BCharioteers%5D) 
-
-##### 5 (4)
-
-1 [Karametra, God of Harvests](https://web.archive.org/web/20140628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKarametra,%5D+%5BGod%5D+%5Bof%5D+%5BHarvests%5D) 1 [Hunter's Prowess](https://web.archive.org/web/20140628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHunter%5D+%5BProwess%5D) 1 [Pheres-Band Thunderhoof](https://web.archive.org/web/20140628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPheres-Band%5D+%5BThunderhoof%5D) 1 [Supply-Line Cranes](https://web.archive.org/web/20140628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSupply-Line%5D+%5BCranes%5D) 
-
-##### 6 (2)
-
-1 [Hydra Broodmaster](https://web.archive.org/web/20140628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHydra%5D+%5BBroodmaster%5D) 1 [Humbler of Mortals](https://web.archive.org/web/20140628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHumbler%5D+%5Bof%5D+%5BMortals%5D) 
-
-22 Cards 
-
-##### Common (28)
-
-1 [Nyxborn Wolf](https://web.archive.org/web/20140628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNyxborn%5D+%5BWolf%5D) 1 [Oakheart Dryads](https://web.archive.org/web/20140628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOakheart%5D+%5BDryads%5D) 1 [Pheres-Band Tromper](https://web.archive.org/web/20140628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPheres-Band%5D+%5BTromper%5D) 1 [Staunch-Hearted Warrior](https://web.archive.org/web/20140628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStaunch-Hearted%5D+%5BWarrior%5D) 1 [Pheres-Band Thunderhoof](https://web.archive.org/web/20140628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPheres-Band%5D+%5BThunderhoof%5D) 1 [Aspect of Hydra](https://web.archive.org/web/20140628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAspect%5D+%5Bof%5D+%5BHydra%5D) 1 [Humbler of Mortals](https://web.archive.org/web/20140628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHumbler%5D+%5Bof%5D+%5BMortals%5D) 1 [Voyaging Satyr](https://web.archive.org/web/20140628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVoyaging%5D+%5BSatyr%5D) 1 [Supply-Line Cranes](https://web.archive.org/web/20140628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSupply-Line%5D+%5BCranes%5D) 1 [Battlewise Valor](https://web.archive.org/web/20140628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBattlewise%5D+%5BValor%5D) 1 [Ray of Dissolution](https://web.archive.org/web/20140628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRay%5D+%5Bof%5D+%5BDissolution%5D) 1 [Akroan Skyguard](https://web.archive.org/web/20140628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAkroan%5D+%5BSkyguard%5D) 9 [Forest](https://web.archive.org/web/20140628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 7 [Plains](https://web.archive.org/web/20140628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 
-
-##### Uncommon (4)
-
-1 [Unravel the Æther](https://web.archive.org/web/20140628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUnravel%5D+%5Bthe%5D+%5B%C3%86ther%5D) 2 [Sightless Brawler](https://web.archive.org/web/20140628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSightless%5D+%5BBrawler%5D) 1 [Nyx-Fleece Ram](https://web.archive.org/web/20140628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNyx-Fleece%5D+%5BRam%5D) 
-
-##### Rare (6)
-
-1 [Hydra Broodmaster](https://web.archive.org/web/20140628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHydra%5D+%5BBroodmaster%5D) 1 [Hunter's Prowess](https://web.archive.org/web/20140628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHunter%5D+%5BProwess%5D) 1 [Dawnbringer Charioteers](https://web.archive.org/web/20140628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDawnbringer%5D+%5BCharioteers%5D) 1 [Gods Willing](https://web.archive.org/web/20140628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGods%5D+%5BWilling%5D) 1 [Temple of Abandon](https://web.archive.org/web/20140628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTemple%5D+%5Bof%5D+%5BAbandon%5D) 1 [Temple of Malady](https://web.archive.org/web/20140628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTemple%5D+%5Bof%5D+%5BMalady%5D) 
-
-##### Mythic (2)
-
-1 [Karametra, God of Harvests](https://web.archive.org/web/20140628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKarametra,%5D+%5BGod%5D+%5Bof%5D+%5BHarvests%5D) 1 [Polukranos, World Eater](https://web.archive.org/web/20140628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPolukranos,%5D+%5BWorld%5D+%5BEater%5D) 
-
-40 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Karametra%2C+God+of+Harvests)
-
-[Deal Another Hand](https://web.archive.org/web/20140628000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Aspect+of+Hydra)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Sightless+Brawler)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Voyaging+Satyr)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Plains)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Hydra+Broodmaster)
-
-a:25:{i:0;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:26:"Karametra, God of Harvests";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:23:"Polukranos, World Eater";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Hydra Broodmaster";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Hunter's Prowess";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Nyxborn Wolf";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Oakheart Dryads";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Pheres-Band Tromper";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:23:"Staunch-Hearted Warrior";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:23:"Pheres-Band Thunderhoof";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Unravel the Æther";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Aspect of Hydra";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Humbler of Mortals";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Voyaging Satyr";s:22:"field\_card\_image\_front";a:0:{}}}i:13;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:23:"Dawnbringer Charioteers";s:22:"field\_card\_image\_front";a:0:{}}}i:14;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Supply-Line Cranes";s:22:"field\_card\_image\_front";a:0:{}}}i:15;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Gods Willing";s:22:"field\_card\_image\_front";a:0:{}}}i:16;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Battlewise Valor";s:22:"field\_card\_image\_front";a:0:{}}}i:17;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Sightless Brawler";s:22:"field\_card\_image\_front";a:0:{}}}i:18;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Ray of Dissolution";s:22:"field\_card\_image\_front";a:0:{}}}i:19;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Akroan Skyguard";s:22:"field\_card\_image\_front";a:0:{}}}i:20;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Nyx-Fleece Ram";s:22:"field\_card\_image\_front";a:0:{}}}i:21;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Temple of Abandon";s:22:"field\_card\_image\_front";a:0:{}}}i:22;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Temple of Malady";s:22:"field\_card\_image\_front";a:0:{}}}i:23;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"9";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Forest";s:22:"field\_card\_image\_front";a:0:{}}}i:24;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"7";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Plains";s:22:"field\_card\_image\_front";a:0:{}}}}
+<section class="archive-deck" data-deck id="dukejensen_sealed_deck_exercise">
+<h2>Duke/Jensen Sealed Deck Exercise</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (40)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (16)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKarametra,%5D+%5BGod%5D+%5Bof%5D+%5BHarvests%5D">Karametra, God of Harvests</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPolukranos,%5D+%5BWorld%5D+%5BEater%5D">Polukranos, World Eater</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHydra%5D+%5BBroodmaster%5D">Hydra Broodmaster</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNyxborn%5D+%5BWolf%5D">Nyxborn Wolf</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOakheart%5D+%5BDryads%5D">Oakheart Dryads</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPheres-Band%5D+%5BTromper%5D">Pheres-Band Tromper</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStaunch-Hearted%5D+%5BWarrior%5D">Staunch-Hearted Warrior</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPheres-Band%5D+%5BThunderhoof%5D">Pheres-Band Thunderhoof</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHumbler%5D+%5Bof%5D+%5BMortals%5D">Humbler of Mortals</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVoyaging%5D+%5BSatyr%5D">Voyaging Satyr</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDawnbringer%5D+%5BCharioteers%5D">Dawnbringer Charioteers</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSupply-Line%5D+%5BCranes%5D">Supply-Line Cranes</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSightless%5D+%5BBrawler%5D">Sightless Brawler</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAkroan%5D+%5BSkyguard%5D">Akroan Skyguard</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNyx-Fleece%5D+%5BRam%5D">Nyx-Fleece Ram</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (1)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHunter%5D+%5BProwess%5D">Hunter's Prowess</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (5)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUnravel%5D+%5Bthe%5D+%5B%C3%86ther%5D">Unravel the Æther</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAspect%5D+%5Bof%5D+%5BHydra%5D">Aspect of Hydra</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGods%5D+%5BWilling%5D">Gods Willing</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBattlewise%5D+%5BValor%5D">Battlewise Valor</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRay%5D+%5Bof%5D+%5BDissolution%5D">Ray of Dissolution</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (18)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTemple%5D+%5Bof%5D+%5BAbandon%5D">Temple of Abandon</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTemple%5D+%5Bof%5D+%5BMalady%5D">Temple of Malady</a></li>
+<li data-quantity="9"><span class="archive-deck-quantity">9</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D">Forest</a></li>
+<li data-quantity="7"><span class="archive-deck-quantity">7</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D">Plains</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>

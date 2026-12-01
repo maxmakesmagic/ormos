@@ -116,97 +116,57 @@ With his ability to bring out creatures, two-by-two, Mishra is like a modern day
 
 Mishra, Artificer Prodigy seems like a boon to any artifact-based Tribal Wars deck. Chimeras would have to turn to the Asterisk Heard Round the World, [Mistform Ultimus](https://web.archive.org/web/20060906000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mistform+Ultimus), in order to be legal in Classic Tribal Wars. Other artifact-heavy Tribes, like Golems and Myr, would not only double the number of creatures in play thanks to Mishra, but their “Lords” ([Myr Matrix](https://web.archive.org/web/20060906000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Myr+Matrix) and [Brass Herald](https://web.archive.org/web/20060906000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Brass+Herald)) are also artifacts and certainly get better in multiples. Of course, there's always [Coat of Arms](https://web.archive.org/web/20060906000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Coat+of+Arms) as well. Here's a Myr tribal deck I cooked up. [Genesis Chamber](https://web.archive.org/web/20060906000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Genesis+Chamber) and [Myr Matrix](https://web.archive.org/web/20060906000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Myr+Matrix) can produce a formidable army with formidable quickness. You ought to be able to break the symmetry of [Genesis Chamber](https://web.archive.org/web/20060906000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Genesis+Chamber) with Mishra, since you'd be getting two creatures every time you played one. [Lodestone Myr](https://web.archive.org/web/20060906000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lodestone+Myr) and [Arcbound Crusher](https://web.archive.org/web/20060906000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Arcbound+Crusher) (who isn't a Myr, but works well in the deck) will allow you to trample over opposing Myr tokens if that becomes a problem.
 
-#### Myr-shra's Factory – Future Classic Tribal Wars
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (28)
-
-4 [Myr Servitor](https://web.archive.org/web/20060906000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMyr%5D+%5BServitor%5D) 2 [Myr Retriever](https://web.archive.org/web/20060906000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMyr%5D+%5BRetriever%5D) 2 [Silver Myr](https://web.archive.org/web/20060906000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSilver%5D+%5BMyr%5D) 2 [Iron Myr](https://web.archive.org/web/20060906000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIron%5D+%5BMyr%5D) 2 [Leaden Myr](https://web.archive.org/web/20060906000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLeaden%5D+%5BMyr%5D) 4 [Myr Enforcer](https://web.archive.org/web/20060906000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMyr%5D+%5BEnforcer%5D) 4 [Arcbound Crusher](https://web.archive.org/web/20060906000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArcbound%5D+%5BCrusher%5D) 4 [Lodestone Myr](https://web.archive.org/web/20060906000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLodestone%5D+%5BMyr%5D) 4 [Mishra, Artificer Prodigy](https://web.archive.org/web/20060906000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMishra,%5D+%5BArtificer%5D+%5BProdigy%5D) 
-
-##### Instant (2)
-
-2 [Clutch of the Undercity](https://web.archive.org/web/20060906000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BClutch%5D+%5Bof%5D+%5Bthe%5D+%5BUndercity%5D) 
-
-##### Artifact (7)
-
-4 [Genesis Chamber](https://web.archive.org/web/20060906000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGenesis%5D+%5BChamber%5D) 3 [Myr Matrix](https://web.archive.org/web/20060906000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMyr%5D+%5BMatrix%5D) 
-
-##### Land (23)
-
-4 [Polluted Delta](https://web.archive.org/web/20060906000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPolluted%5D+%5BDelta%5D) 1 [Watery Grave](https://web.archive.org/web/20060906000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWatery%5D+%5BGrave%5D) 1 [Blood Crypt](https://web.archive.org/web/20060906000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlood%5D+%5BCrypt%5D) 1 [Steam Vents](https://web.archive.org/web/20060906000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSteam%5D+%5BVents%5D) 1 [Island](https://web.archive.org/web/20060906000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 4 [Seat of the Synod](https://web.archive.org/web/20060906000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeat%5D+%5Bof%5D+%5Bthe%5D+%5BSynod%5D) 4 [Great Furnace](https://web.archive.org/web/20060906000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGreat%5D+%5BFurnace%5D) 4 [Vault of Whispers](https://web.archive.org/web/20060906000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVault%5D+%5Bof%5D+%5BWhispers%5D) 3 [Darksteel Citadel](https://web.archive.org/web/20060906000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDarksteel%5D+%5BCitadel%5D) 
-
-60 Cards 
-
-##### Multi colored (6)
-
-4 [Mishra, Artificer Prodigy](https://web.archive.org/web/20060906000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMishra,%5D+%5BArtificer%5D+%5BProdigy%5D) 2 [Clutch of the Undercity](https://web.archive.org/web/20060906000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BClutch%5D+%5Bof%5D+%5Bthe%5D+%5BUndercity%5D) 
-
-##### Colorless (54)
-
-4 [Polluted Delta](https://web.archive.org/web/20060906000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPolluted%5D+%5BDelta%5D) 1 [Watery Grave](https://web.archive.org/web/20060906000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWatery%5D+%5BGrave%5D) 1 [Blood Crypt](https://web.archive.org/web/20060906000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlood%5D+%5BCrypt%5D) 1 [Steam Vents](https://web.archive.org/web/20060906000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSteam%5D+%5BVents%5D) 1 [Island](https://web.archive.org/web/20060906000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 4 [Seat of the Synod](https://web.archive.org/web/20060906000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeat%5D+%5Bof%5D+%5Bthe%5D+%5BSynod%5D) 4 [Great Furnace](https://web.archive.org/web/20060906000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGreat%5D+%5BFurnace%5D) 4 [Vault of Whispers](https://web.archive.org/web/20060906000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVault%5D+%5Bof%5D+%5BWhispers%5D) 3 [Darksteel Citadel](https://web.archive.org/web/20060906000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDarksteel%5D+%5BCitadel%5D) 4 [Myr Servitor](https://web.archive.org/web/20060906000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMyr%5D+%5BServitor%5D) 2 [Myr Retriever](https://web.archive.org/web/20060906000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMyr%5D+%5BRetriever%5D) 2 [Silver Myr](https://web.archive.org/web/20060906000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSilver%5D+%5BMyr%5D) 2 [Iron Myr](https://web.archive.org/web/20060906000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIron%5D+%5BMyr%5D) 2 [Leaden Myr](https://web.archive.org/web/20060906000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLeaden%5D+%5BMyr%5D) 4 [Myr Enforcer](https://web.archive.org/web/20060906000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMyr%5D+%5BEnforcer%5D) 4 [Arcbound Crusher](https://web.archive.org/web/20060906000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArcbound%5D+%5BCrusher%5D) 4 [Lodestone Myr](https://web.archive.org/web/20060906000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLodestone%5D+%5BMyr%5D) 4 [Genesis Chamber](https://web.archive.org/web/20060906000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGenesis%5D+%5BChamber%5D) 3 [Myr Matrix](https://web.archive.org/web/20060906000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMyr%5D+%5BMatrix%5D) 
-
-60 Cards 
-
-##### 1 (4)
-
-4 [Myr Servitor](https://web.archive.org/web/20060906000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMyr%5D+%5BServitor%5D) 
-
-##### 2 (12)
-
-2 [Myr Retriever](https://web.archive.org/web/20060906000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMyr%5D+%5BRetriever%5D) 2 [Silver Myr](https://web.archive.org/web/20060906000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSilver%5D+%5BMyr%5D) 2 [Iron Myr](https://web.archive.org/web/20060906000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIron%5D+%5BMyr%5D) 2 [Leaden Myr](https://web.archive.org/web/20060906000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLeaden%5D+%5BMyr%5D) 4 [Genesis Chamber](https://web.archive.org/web/20060906000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGenesis%5D+%5BChamber%5D) 
-
-##### 4 (14)
-
-4 [Arcbound Crusher](https://web.archive.org/web/20060906000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArcbound%5D+%5BCrusher%5D) 4 [Lodestone Myr](https://web.archive.org/web/20060906000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLodestone%5D+%5BMyr%5D) 4 [Mishra, Artificer Prodigy](https://web.archive.org/web/20060906000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMishra,%5D+%5BArtificer%5D+%5BProdigy%5D) 2 [Clutch of the Undercity](https://web.archive.org/web/20060906000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BClutch%5D+%5Bof%5D+%5Bthe%5D+%5BUndercity%5D) 
-
-##### 5 (3)
-
-3 [Myr Matrix](https://web.archive.org/web/20060906000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMyr%5D+%5BMatrix%5D) 
-
-##### 7 (4)
-
-4 [Myr Enforcer](https://web.archive.org/web/20060906000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMyr%5D+%5BEnforcer%5D) 
-
-37 Cards 
-
-##### Common (27)
-
-1 [Island](https://web.archive.org/web/20060906000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 4 [Seat of the Synod](https://web.archive.org/web/20060906000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeat%5D+%5Bof%5D+%5Bthe%5D+%5BSynod%5D) 4 [Great Furnace](https://web.archive.org/web/20060906000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGreat%5D+%5BFurnace%5D) 4 [Vault of Whispers](https://web.archive.org/web/20060906000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVault%5D+%5Bof%5D+%5BWhispers%5D) 4 [Myr Servitor](https://web.archive.org/web/20060906000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMyr%5D+%5BServitor%5D) 2 [Silver Myr](https://web.archive.org/web/20060906000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSilver%5D+%5BMyr%5D) 2 [Iron Myr](https://web.archive.org/web/20060906000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIron%5D+%5BMyr%5D) 2 [Leaden Myr](https://web.archive.org/web/20060906000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLeaden%5D+%5BMyr%5D) 4 [Myr Enforcer](https://web.archive.org/web/20060906000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMyr%5D+%5BEnforcer%5D) 
-
-##### Uncommon (15)
-
-3 [Darksteel Citadel](https://web.archive.org/web/20060906000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDarksteel%5D+%5BCitadel%5D) 2 [Myr Retriever](https://web.archive.org/web/20060906000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMyr%5D+%5BRetriever%5D) 4 [Arcbound Crusher](https://web.archive.org/web/20060906000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArcbound%5D+%5BCrusher%5D) 4 [Genesis Chamber](https://web.archive.org/web/20060906000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGenesis%5D+%5BChamber%5D) 2 [Clutch of the Undercity](https://web.archive.org/web/20060906000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BClutch%5D+%5Bof%5D+%5Bthe%5D+%5BUndercity%5D) 
-
-##### Rare (14)
-
-1 [Watery Grave](https://web.archive.org/web/20060906000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWatery%5D+%5BGrave%5D) 1 [Blood Crypt](https://web.archive.org/web/20060906000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlood%5D+%5BCrypt%5D) 1 [Steam Vents](https://web.archive.org/web/20060906000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSteam%5D+%5BVents%5D) 4 [Lodestone Myr](https://web.archive.org/web/20060906000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLodestone%5D+%5BMyr%5D) 4 [Mishra, Artificer Prodigy](https://web.archive.org/web/20060906000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMishra,%5D+%5BArtificer%5D+%5BProdigy%5D) 3 [Myr Matrix](https://web.archive.org/web/20060906000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMyr%5D+%5BMatrix%5D) 
-
-##### Mythic (4)
-
-4 [Polluted Delta](https://web.archive.org/web/20060906000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPolluted%5D+%5BDelta%5D) 
-
-60 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Polluted+Delta)
-
-[Deal Another Hand](https://web.archive.org/web/20060906000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Seat+of+the+Synod)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mishra%2C+Artificer+Prodigy)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Arcbound+Crusher)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Iron+Myr)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Arcbound+Crusher)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Myr+Matrix)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mishra%2C+Artificer+Prodigy)
-
-a:21:{i:0;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Polluted Delta";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";}i:1;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Watery Grave";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";}i:2;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Blood Crypt";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";}i:3;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Steam Vents";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";}i:4;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Island";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";}i:5;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Seat of the Synod";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";}i:6;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Great Furnace";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";}i:7;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Vault of Whispers";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";}i:8;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Darksteel Citadel";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"3";}i:9;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Myr Servitor";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:10;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Myr Retriever";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";}i:11;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Silver Myr";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";}i:12;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Iron Myr";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";}i:13;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Leaden Myr";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";}i:14;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Myr Enforcer";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:15;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Arcbound Crusher";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:16;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Lodestone Myr";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:17;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:25:"Mishra, Artificer Prodigy";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:18;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Genesis Chamber";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"4";}i:19;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Myr Matrix";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"3";}i:20;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:23:"Clutch of the Undercity";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"2";}} 
+<section class="archive-deck" data-deck id="myr-shras_factory__future_classic_tribal_wars">
+<h2>Myr-shra's Factory – Future Classic Tribal Wars</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (28)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMyr%5D+%5BServitor%5D">Myr Servitor</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMyr%5D+%5BRetriever%5D">Myr Retriever</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSilver%5D+%5BMyr%5D">Silver Myr</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIron%5D+%5BMyr%5D">Iron Myr</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLeaden%5D+%5BMyr%5D">Leaden Myr</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMyr%5D+%5BEnforcer%5D">Myr Enforcer</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArcbound%5D+%5BCrusher%5D">Arcbound Crusher</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLodestone%5D+%5BMyr%5D">Lodestone Myr</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMishra,%5D+%5BArtificer%5D+%5BProdigy%5D">Mishra, Artificer Prodigy</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (2)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BClutch%5D+%5Bof%5D+%5Bthe%5D+%5BUndercity%5D">Clutch of the Undercity</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (7)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGenesis%5D+%5BChamber%5D">Genesis Chamber</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMyr%5D+%5BMatrix%5D">Myr Matrix</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (23)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPolluted%5D+%5BDelta%5D">Polluted Delta</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWatery%5D+%5BGrave%5D">Watery Grave</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlood%5D+%5BCrypt%5D">Blood Crypt</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSteam%5D+%5BVents%5D">Steam Vents</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D">Island</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeat%5D+%5Bof%5D+%5Bthe%5D+%5BSynod%5D">Seat of the Synod</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGreat%5D+%5BFurnace%5D">Great Furnace</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVault%5D+%5Bof%5D+%5BWhispers%5D">Vault of Whispers</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDarksteel%5D+%5BCitadel%5D">Darksteel Citadel</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 ### Artifact, Artifiction
 
@@ -216,201 +176,108 @@ One of the more recent cards that won't mind too much if it's played and replaye
 
 To further the decking theme, I turned to [Mesmeric Orb](https://web.archive.org/web/20060906000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mesmeric+Orb). [Millstone](https://web.archive.org/web/20060906000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Millstone) might also be a good choice. The Orb is much faster and doesn't require any further mana, but it's possible that it will backfire on you. You aren't relying on it to do all the decking, though, so this is much less likely. You should be winning the library battle thanks to [Jester's Scepter](https://web.archive.org/web/20060906000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jester%27s+Scepter) anyway. To give the deck some measure of control, I added some [Duplicant](https://web.archive.org/web/20060906000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Duplicant)s (which are excellent with both Mishra and [Blood Clock](https://web.archive.org/web/20060906000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blood+Clock)) and [Icy Manipulator](https://web.archive.org/web/20060906000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Icy+Manipulator)s. One Icy is good, but three or four can be downright brutal, either blunting the opponent's offense or denying them mana. 
 
-#### Mishra's Mill – Future Extended
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (7)
-
-3 [Duplicant](https://web.archive.org/web/20060906000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDuplicant%5D) 4 [Mishra, Artificer Prodigy](https://web.archive.org/web/20060906000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMishra,%5D+%5BArtificer%5D+%5BProdigy%5D) 
-
-##### Instant (3)
-
-3 [Clutch of the Undercity](https://web.archive.org/web/20060906000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BClutch%5D+%5Bof%5D+%5Bthe%5D+%5BUndercity%5D) 
-
-##### Artifact (26)
-
-4 [Mesmeric Orb](https://web.archive.org/web/20060906000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMesmeric%5D+%5BOrb%5D) 3 [Talisman of Dominance](https://web.archive.org/web/20060906000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTalisman%5D+%5Bof%5D+%5BDominance%5D) 3 [Talisman of Indulgence](https://web.archive.org/web/20060906000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTalisman%5D+%5Bof%5D+%5BIndulgence%5D) 4 [Icy Manipulator](https://web.archive.org/web/20060906000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIcy%5D+%5BManipulator%5D) 4 [Jester's Scepter](https://web.archive.org/web/20060906000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJester%5D+%5BScepter%5D) 4 [Sculpting Steel](https://web.archive.org/web/20060906000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSculpting%5D+%5BSteel%5D) 4 [Blood Clock](https://web.archive.org/web/20060906000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlood%5D+%5BClock%5D) 
-
-##### Land (24)
-
-7 [Island](https://web.archive.org/web/20060906000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 6 [Swamp](https://web.archive.org/web/20060906000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 4 [Mountain](https://web.archive.org/web/20060906000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 3 [Dimir Aqueduct](https://web.archive.org/web/20060906000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDimir%5D+%5BAqueduct%5D) 3 [Rakdos Carnarium](https://web.archive.org/web/20060906000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRakdos%5D+%5BCarnarium%5D) 1 [Duskmantle, House of Shadow](https://web.archive.org/web/20060906000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDuskmantle,%5D+%5BHouse%5D+%5Bof%5D+%5BShadow%5D) 
-
-60 Cards 
-
-##### Multi colored (7)
-
-4 [Mishra, Artificer Prodigy](https://web.archive.org/web/20060906000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMishra,%5D+%5BArtificer%5D+%5BProdigy%5D) 3 [Clutch of the Undercity](https://web.archive.org/web/20060906000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BClutch%5D+%5Bof%5D+%5Bthe%5D+%5BUndercity%5D) 
-
-##### Colorless (53)
-
-7 [Island](https://web.archive.org/web/20060906000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 6 [Swamp](https://web.archive.org/web/20060906000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 4 [Mountain](https://web.archive.org/web/20060906000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 3 [Dimir Aqueduct](https://web.archive.org/web/20060906000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDimir%5D+%5BAqueduct%5D) 3 [Rakdos Carnarium](https://web.archive.org/web/20060906000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRakdos%5D+%5BCarnarium%5D) 1 [Duskmantle, House of Shadow](https://web.archive.org/web/20060906000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDuskmantle,%5D+%5BHouse%5D+%5Bof%5D+%5BShadow%5D) 3 [Duplicant](https://web.archive.org/web/20060906000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDuplicant%5D) 4 [Mesmeric Orb](https://web.archive.org/web/20060906000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMesmeric%5D+%5BOrb%5D) 3 [Talisman of Dominance](https://web.archive.org/web/20060906000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTalisman%5D+%5Bof%5D+%5BDominance%5D) 3 [Talisman of Indulgence](https://web.archive.org/web/20060906000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTalisman%5D+%5Bof%5D+%5BIndulgence%5D) 4 [Icy Manipulator](https://web.archive.org/web/20060906000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIcy%5D+%5BManipulator%5D) 4 [Jester's Scepter](https://web.archive.org/web/20060906000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJester%5D+%5BScepter%5D) 4 [Sculpting Steel](https://web.archive.org/web/20060906000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSculpting%5D+%5BSteel%5D) 4 [Blood Clock](https://web.archive.org/web/20060906000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlood%5D+%5BClock%5D) 
-
-60 Cards 
-
-##### 2 (10)
-
-4 [Mesmeric Orb](https://web.archive.org/web/20060906000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMesmeric%5D+%5BOrb%5D) 3 [Talisman of Dominance](https://web.archive.org/web/20060906000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTalisman%5D+%5Bof%5D+%5BDominance%5D) 3 [Talisman of Indulgence](https://web.archive.org/web/20060906000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTalisman%5D+%5Bof%5D+%5BIndulgence%5D) 
-
-##### 3 (8)
-
-4 [Jester's Scepter](https://web.archive.org/web/20060906000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJester%5D+%5BScepter%5D) 4 [Sculpting Steel](https://web.archive.org/web/20060906000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSculpting%5D+%5BSteel%5D) 
-
-##### 4 (15)
-
-4 [Mishra, Artificer Prodigy](https://web.archive.org/web/20060906000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMishra,%5D+%5BArtificer%5D+%5BProdigy%5D) 4 [Icy Manipulator](https://web.archive.org/web/20060906000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIcy%5D+%5BManipulator%5D) 4 [Blood Clock](https://web.archive.org/web/20060906000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlood%5D+%5BClock%5D) 3 [Clutch of the Undercity](https://web.archive.org/web/20060906000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BClutch%5D+%5Bof%5D+%5Bthe%5D+%5BUndercity%5D) 
-
-##### 6 (3)
-
-3 [Duplicant](https://web.archive.org/web/20060906000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDuplicant%5D) 
-
-36 Cards 
-
-##### Common (20)
-
-7 [Island](https://web.archive.org/web/20060906000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 6 [Swamp](https://web.archive.org/web/20060906000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 4 [Mountain](https://web.archive.org/web/20060906000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 3 [Rakdos Carnarium](https://web.archive.org/web/20060906000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRakdos%5D+%5BCarnarium%5D) 
-
-##### Uncommon (17)
-
-3 [Dimir Aqueduct](https://web.archive.org/web/20060906000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDimir%5D+%5BAqueduct%5D) 1 [Duskmantle, House of Shadow](https://web.archive.org/web/20060906000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDuskmantle,%5D+%5BHouse%5D+%5Bof%5D+%5BShadow%5D) 3 [Talisman of Dominance](https://web.archive.org/web/20060906000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTalisman%5D+%5Bof%5D+%5BDominance%5D) 3 [Talisman of Indulgence](https://web.archive.org/web/20060906000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTalisman%5D+%5Bof%5D+%5BIndulgence%5D) 4 [Icy Manipulator](https://web.archive.org/web/20060906000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIcy%5D+%5BManipulator%5D) 3 [Clutch of the Undercity](https://web.archive.org/web/20060906000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BClutch%5D+%5Bof%5D+%5Bthe%5D+%5BUndercity%5D) 
-
-##### Rare (19)
-
-3 [Duplicant](https://web.archive.org/web/20060906000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDuplicant%5D) 4 [Mishra, Artificer Prodigy](https://web.archive.org/web/20060906000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMishra,%5D+%5BArtificer%5D+%5BProdigy%5D) 4 [Mesmeric Orb](https://web.archive.org/web/20060906000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMesmeric%5D+%5BOrb%5D) 4 [Jester's Scepter](https://web.archive.org/web/20060906000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJester%5D+%5BScepter%5D) 4 [Blood Clock](https://web.archive.org/web/20060906000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlood%5D+%5BClock%5D) 
-
-##### Mythic (4)
-
-4 [Sculpting Steel](https://web.archive.org/web/20060906000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSculpting%5D+%5BSteel%5D) 
-
-60 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-
-[Deal Another Hand](https://web.archive.org/web/20060906000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Talisman+of+Dominance)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Duplicant)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Jester%27s+Scepter)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Blood+Clock)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Clutch+of+the+Undercity)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Blood+Clock)
-
-a:16:{i:0;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Island";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"7";}i:1;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:5:"Swamp";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"6";}i:2;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Mountain";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";}i:3;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Dimir Aqueduct";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"3";}i:4;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Rakdos Carnarium";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"3";}i:5;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:27:"Duskmantle, House of Shadow";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";}i:6;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Duplicant";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";}i:7;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:25:"Mishra, Artificer Prodigy";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:8;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Mesmeric Orb";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"4";}i:9;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:21:"Talisman of Dominance";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"3";}i:10;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:22:"Talisman of Indulgence";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"3";}i:11;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Icy Manipulator";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"4";}i:12;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Jester's Scepter";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"4";}i:13;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Sculpting Steel";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"4";}i:14;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Blood Clock";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"4";}i:15;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:23:"Clutch of the Undercity";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"3";}} 
+<section class="archive-deck" data-deck id="mishras_mill__future_extended">
+<h2>Mishra's Mill – Future Extended</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (7)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDuplicant%5D">Duplicant</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMishra,%5D+%5BArtificer%5D+%5BProdigy%5D">Mishra, Artificer Prodigy</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (3)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BClutch%5D+%5Bof%5D+%5Bthe%5D+%5BUndercity%5D">Clutch of the Undercity</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (26)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMesmeric%5D+%5BOrb%5D">Mesmeric Orb</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTalisman%5D+%5Bof%5D+%5BDominance%5D">Talisman of Dominance</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTalisman%5D+%5Bof%5D+%5BIndulgence%5D">Talisman of Indulgence</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIcy%5D+%5BManipulator%5D">Icy Manipulator</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJester%5D+%5BScepter%5D">Jester's Scepter</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSculpting%5D+%5BSteel%5D">Sculpting Steel</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlood%5D+%5BClock%5D">Blood Clock</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (24)</h4>
+<ul>
+<li data-quantity="7"><span class="archive-deck-quantity">7</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D">Island</a></li>
+<li data-quantity="6"><span class="archive-deck-quantity">6</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D">Swamp</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D">Mountain</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDimir%5D+%5BAqueduct%5D">Dimir Aqueduct</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRakdos%5D+%5BCarnarium%5D">Rakdos Carnarium</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDuskmantle,%5D+%5BHouse%5D+%5Bof%5D+%5BShadow%5D">Duskmantle, House of Shadow</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 ### We are the Champions, for a little while longer
 
 With *Time Spiral* set to replace *Champions of Kamigawa* block in Standard very shortly, I thought I'd take a look at what Mishra, Artificer Prodigy offers the Spirit world. As I mention above, one of the great creature-enhancers and cost-reducers is [Long-Forgotten Gohei](https://web.archive.org/web/20060906000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Long-Forgotten+Gohei). [Dancing Scimitar](https://web.archive.org/web/20060906000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dancing+Scimitar) is an artifact *and* a Spirit, so it's definitely in. [Baku Altar](https://web.archive.org/web/20060906000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Baku+Altar) and [Jade Idol](https://web.archive.org/web/20060906000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jade+Idol), meanwhile, have Spiritcraft abilities that allow you to make Spirits. The Altar makes 1/1 tokens while the Idol transforms into a 4/4 artifact creature. [Long-Forgotten Gohei](https://web.archive.org/web/20060906000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Long-Forgotten+Gohei) enhances them both, while reducing the cost of the spells that keep them going. For the Spirit and Arcane spells, I decided to use ones that can be played repeatedly, like [Kiri-Onna](https://web.archive.org/web/20060906000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kiri-Onna) and [Death of a Thousand Stings](https://web.archive.org/web/20060906000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Death+of+a+Thousand+Stings). [Kiri-Onna](https://web.archive.org/web/20060906000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kiri-Onna) can be used to return itself, if need be, while [Death of a Thousand Stings](https://web.archive.org/web/20060906000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Death+of+a+Thousand+Stings) provides a nice Splice outlet for [Glacial Ray](https://web.archive.org/web/20060906000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Glacial+Ray) and an alternate win condition. Both work much better when they're cost is reduced to around one mana.
 
-#### Arcane Mishra – Future Extended
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (12)
-
-4 [Dancing Scimitar](https://web.archive.org/web/20060906000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDancing%5D+%5BScimitar%5D) 4 [Kiri-Onna](https://web.archive.org/web/20060906000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKiri-Onna%5D) 4 [Mishra, Artificer Prodigy](https://web.archive.org/web/20060906000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMishra,%5D+%5BArtificer%5D+%5BProdigy%5D) 
-
-##### Sorcery (2)
-
-2 [Eerie Procession](https://web.archive.org/web/20060906000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEerie%5D+%5BProcession%5D) 
-
-##### Instant (8)
-
-4 [Death of a Thousand Stings](https://web.archive.org/web/20060906000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeath%5D+%5Bof%5D+%5Ba%5D+%5BThousand%5D+%5BStings%5D) 4 [Glacial Ray](https://web.archive.org/web/20060906000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGlacial%5D+%5BRay%5D) 
-
-##### Artifact (16)
-
-4 [Coldsteel Heart](https://web.archive.org/web/20060906000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BColdsteel%5D+%5BHeart%5D) 4 [Baku Altar](https://web.archive.org/web/20060906000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBaku%5D+%5BAltar%5D) 4 [Long-Forgotten Gohei](https://web.archive.org/web/20060906000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLong-Forgotten%5D+%5BGohei%5D) 4 [Jade Idol](https://web.archive.org/web/20060906000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJade%5D+%5BIdol%5D) 
-
-##### Land (22)
-
-4 [Polluted Delta](https://web.archive.org/web/20060906000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPolluted%5D+%5BDelta%5D) 4 [Watery Grave](https://web.archive.org/web/20060906000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWatery%5D+%5BGrave%5D) 4 [Blood Crypt](https://web.archive.org/web/20060906000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlood%5D+%5BCrypt%5D) 4 [Steam Vents](https://web.archive.org/web/20060906000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSteam%5D+%5BVents%5D) 4 [Dimir Aqueduct](https://web.archive.org/web/20060906000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDimir%5D+%5BAqueduct%5D) 2 [Rakdos Carnarium](https://web.archive.org/web/20060906000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRakdos%5D+%5BCarnarium%5D) 
-
-60 Cards 
-
-##### Blue (6)
-
-4 [Kiri-Onna](https://web.archive.org/web/20060906000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKiri-Onna%5D) 2 [Eerie Procession](https://web.archive.org/web/20060906000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEerie%5D+%5BProcession%5D) 
-
-##### Black (4)
-
-4 [Death of a Thousand Stings](https://web.archive.org/web/20060906000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeath%5D+%5Bof%5D+%5Ba%5D+%5BThousand%5D+%5BStings%5D) 
-
-##### Red (4)
-
-4 [Glacial Ray](https://web.archive.org/web/20060906000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGlacial%5D+%5BRay%5D) 
-
-##### Multi colored (4)
-
-4 [Mishra, Artificer Prodigy](https://web.archive.org/web/20060906000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMishra,%5D+%5BArtificer%5D+%5BProdigy%5D) 
-
-##### Colorless (42)
-
-4 [Polluted Delta](https://web.archive.org/web/20060906000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPolluted%5D+%5BDelta%5D) 4 [Watery Grave](https://web.archive.org/web/20060906000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWatery%5D+%5BGrave%5D) 4 [Blood Crypt](https://web.archive.org/web/20060906000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlood%5D+%5BCrypt%5D) 4 [Steam Vents](https://web.archive.org/web/20060906000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSteam%5D+%5BVents%5D) 4 [Dimir Aqueduct](https://web.archive.org/web/20060906000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDimir%5D+%5BAqueduct%5D) 2 [Rakdos Carnarium](https://web.archive.org/web/20060906000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRakdos%5D+%5BCarnarium%5D) 4 [Dancing Scimitar](https://web.archive.org/web/20060906000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDancing%5D+%5BScimitar%5D) 4 [Coldsteel Heart](https://web.archive.org/web/20060906000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BColdsteel%5D+%5BHeart%5D) 4 [Baku Altar](https://web.archive.org/web/20060906000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBaku%5D+%5BAltar%5D) 4 [Long-Forgotten Gohei](https://web.archive.org/web/20060906000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLong-Forgotten%5D+%5BGohei%5D) 4 [Jade Idol](https://web.archive.org/web/20060906000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJade%5D+%5BIdol%5D) 
-
-60 Cards 
-
-##### 2 (12)
-
-4 [Coldsteel Heart](https://web.archive.org/web/20060906000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BColdsteel%5D+%5BHeart%5D) 4 [Baku Altar](https://web.archive.org/web/20060906000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBaku%5D+%5BAltar%5D) 4 [Glacial Ray](https://web.archive.org/web/20060906000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGlacial%5D+%5BRay%5D) 
-
-##### 3 (6)
-
-4 [Long-Forgotten Gohei](https://web.archive.org/web/20060906000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLong-Forgotten%5D+%5BGohei%5D) 2 [Eerie Procession](https://web.archive.org/web/20060906000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEerie%5D+%5BProcession%5D) 
-
-##### 4 (12)
-
-4 [Dancing Scimitar](https://web.archive.org/web/20060906000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDancing%5D+%5BScimitar%5D) 4 [Mishra, Artificer Prodigy](https://web.archive.org/web/20060906000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMishra,%5D+%5BArtificer%5D+%5BProdigy%5D) 4 [Jade Idol](https://web.archive.org/web/20060906000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJade%5D+%5BIdol%5D) 
-
-##### 5 (8)
-
-4 [Kiri-Onna](https://web.archive.org/web/20060906000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKiri-Onna%5D) 4 [Death of a Thousand Stings](https://web.archive.org/web/20060906000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeath%5D+%5Bof%5D+%5Ba%5D+%5BThousand%5D+%5BStings%5D) 
-
-38 Cards 
-
-##### Common (10)
-
-2 [Rakdos Carnarium](https://web.archive.org/web/20060906000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRakdos%5D+%5BCarnarium%5D) 4 [Death of a Thousand Stings](https://web.archive.org/web/20060906000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeath%5D+%5Bof%5D+%5Ba%5D+%5BThousand%5D+%5BStings%5D) 4 [Glacial Ray](https://web.archive.org/web/20060906000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGlacial%5D+%5BRay%5D) 
-
-##### Uncommon (22)
-
-4 [Dimir Aqueduct](https://web.archive.org/web/20060906000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDimir%5D+%5BAqueduct%5D) 4 [Dancing Scimitar](https://web.archive.org/web/20060906000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDancing%5D+%5BScimitar%5D) 4 [Kiri-Onna](https://web.archive.org/web/20060906000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKiri-Onna%5D) 4 [Coldsteel Heart](https://web.archive.org/web/20060906000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BColdsteel%5D+%5BHeart%5D) 4 [Jade Idol](https://web.archive.org/web/20060906000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJade%5D+%5BIdol%5D) 2 [Eerie Procession](https://web.archive.org/web/20060906000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEerie%5D+%5BProcession%5D) 
-
-##### Rare (24)
-
-4 [Watery Grave](https://web.archive.org/web/20060906000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWatery%5D+%5BGrave%5D) 4 [Blood Crypt](https://web.archive.org/web/20060906000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlood%5D+%5BCrypt%5D) 4 [Steam Vents](https://web.archive.org/web/20060906000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSteam%5D+%5BVents%5D) 4 [Mishra, Artificer Prodigy](https://web.archive.org/web/20060906000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMishra,%5D+%5BArtificer%5D+%5BProdigy%5D) 4 [Baku Altar](https://web.archive.org/web/20060906000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBaku%5D+%5BAltar%5D) 4 [Long-Forgotten Gohei](https://web.archive.org/web/20060906000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLong-Forgotten%5D+%5BGohei%5D) 
-
-##### Mythic (4)
-
-4 [Polluted Delta](https://web.archive.org/web/20060906000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPolluted%5D+%5BDelta%5D) 
-
-60 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Polluted+Delta)
-
-[Deal Another Hand](https://web.archive.org/web/20060906000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Jade+Idol)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mishra%2C+Artificer+Prodigy)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mishra%2C+Artificer+Prodigy)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Watery+Grave)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Jade+Idol)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Polluted+Delta)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Death+of+a+Thousand+Stings)
-
-a:16:{i:0;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Polluted Delta";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";}i:1;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Watery Grave";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";}i:2;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Blood Crypt";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";}i:3;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Steam Vents";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";}i:4;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Dimir Aqueduct";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";}i:5;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Rakdos Carnarium";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"2";}i:6;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Dancing Scimitar";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:7;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Kiri-Onna";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:8;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:25:"Mishra, Artificer Prodigy";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:9;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Coldsteel Heart";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"4";}i:10;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Baku Altar";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"4";}i:11;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Long-Forgotten Gohei";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"4";}i:12;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Jade Idol";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"4";}i:13;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:26:"Death of a Thousand Stings";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";}i:14;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Glacial Ray";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";}i:15;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Eerie Procession";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"2";}} 
+<section class="archive-deck" data-deck id="arcane_mishra__future_extended">
+<h2>Arcane Mishra – Future Extended</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (12)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDancing%5D+%5BScimitar%5D">Dancing Scimitar</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKiri-Onna%5D">Kiri-Onna</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMishra,%5D+%5BArtificer%5D+%5BProdigy%5D">Mishra, Artificer Prodigy</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (2)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEerie%5D+%5BProcession%5D">Eerie Procession</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (8)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeath%5D+%5Bof%5D+%5Ba%5D+%5BThousand%5D+%5BStings%5D">Death of a Thousand Stings</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGlacial%5D+%5BRay%5D">Glacial Ray</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (16)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BColdsteel%5D+%5BHeart%5D">Coldsteel Heart</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBaku%5D+%5BAltar%5D">Baku Altar</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLong-Forgotten%5D+%5BGohei%5D">Long-Forgotten Gohei</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJade%5D+%5BIdol%5D">Jade Idol</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (22)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPolluted%5D+%5BDelta%5D">Polluted Delta</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWatery%5D+%5BGrave%5D">Watery Grave</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlood%5D+%5BCrypt%5D">Blood Crypt</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSteam%5D+%5BVents%5D">Steam Vents</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDimir%5D+%5BAqueduct%5D">Dimir Aqueduct</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRakdos%5D+%5BCarnarium%5D">Rakdos Carnarium</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 That's it for this week. I've barely just scratched the surface, and I can't wait until *Time Spiral* hits ***Magic** Online* so I can start putting Mishra into decks. I'm not 100% certain, but I have a feeling that he can do ridiculous things with [Sensei's Divining Top](https://web.archive.org/web/20060906000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sensei%27s+Divining+Top). All that shuffling!
 

@@ -63,120 +63,78 @@ The basic idea is to cast a [Show and Tell](https://web.archive.org/web/20140626
 
 One of biggest strengths of this deck involves the sixteen blue cantrips for a single mana. [Brainstorm](https://web.archive.org/web/20140626000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Brainstorm), [Gitaxian Probe](https://web.archive.org/web/20140626000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gitaxian+Probe), [Ponder](https://web.archive.org/web/20140626000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ponder), and [Preordain](https://web.archive.org/web/20140626000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Preordain) are all excellent cards that help piece together combos very quickly. These cards give this deck the speed and consistency needed to succeed in Legacy.
 
-#### Logan Mize's Omniscience
-
-##### 
-
-[![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)](https://web.archive.org/web/20140626000000/http://magic.wizards.com/en/decklist/deck-list-69d9032771fd24e313edc4bde6afdc40.txt?n=Logan%20Mize%27s%20Omniscience)
-
-[Decklist](#none)[Stats](#none)[Sample Hand](#none)
-
-Sort by: 
-
-##### Creature (4)
-
-4 [Emrakul, the Aeons Torn](https://web.archive.org/web/20140626000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Emrakul%252C%2Bthe%2BAeons%2BTorn)
-
-##### Sorcery (16)
-
-4 [Gitaxian Probe](https://web.archive.org/web/20140626000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Gitaxian%2BProbe)4 [Preordain](https://web.archive.org/web/20140626000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Preordain)4 [Ponder](https://web.archive.org/web/20140626000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Ponder)4 [Show and Tell](https://web.archive.org/web/20140626000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Show%2Band%2BTell)
-
-##### Instant (14)
-
-3 [Cunning Wish](https://web.archive.org/web/20140626000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Cunning%2BWish)4 [Brainstorm](https://web.archive.org/web/20140626000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Brainstorm)3 [Intuition](https://web.archive.org/web/20140626000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Intuition)4 [Force of Will](https://web.archive.org/web/20140626000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Force%2Bof%2BWill)
-
-##### Artifact (4)
-
-4 [Lotus Petal](https://web.archive.org/web/20140626000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Lotus%2BPetal)
-
-##### Enchantment (4)
-
-4 [Omniscience](https://web.archive.org/web/20140626000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Omniscience)
-
-##### Land (18)
-
-2 [Scalding Tarn](https://web.archive.org/web/20140626000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Scalding%2BTarn)1 [Polluted Delta](https://web.archive.org/web/20140626000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Polluted%2BDelta)4 [Flooded Strand](https://web.archive.org/web/20140626000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Flooded%2BStrand)5 [Island](https://web.archive.org/web/20140626000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Island)3 [City of Traitors](https://web.archive.org/web/20140626000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=City%2Bof%2BTraitors)3 [Ancient Tomb](https://web.archive.org/web/20140626000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Ancient%2BTomb)
-
-60 Cards
-
-##### Sideboard (15)
-
-1 [Intuition](https://web.archive.org/web/20140626000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Intuition)1 [Surgical Extraction](https://web.archive.org/web/20140626000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Surgical%2BExtraction)4 [Leyline of Sanctity](https://web.archive.org/web/20140626000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Leyline%2Bof%2BSanctity)1 [Ravenous Trap](https://web.archive.org/web/20140626000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Ravenous%2BTrap)1 [Mindbreak Trap](https://web.archive.org/web/20140626000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Mindbreak%2BTrap)1 [Spell Pierce](https://web.archive.org/web/20140626000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Spell%2BPierce)1 [Trickbind](https://web.archive.org/web/20140626000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Trickbind)1 [Echoing Truth](https://web.archive.org/web/20140626000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Echoing%2BTruth)1 [Misdirection](https://web.archive.org/web/20140626000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Misdirection)2 [Defense Grid](https://web.archive.org/web/20140626000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Defense%2BGrid)1 [Snap](https://web.archive.org/web/20140626000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Snap)
-
-##### White (4)
-
-4 [Leyline of Sanctity](https://web.archive.org/web/20140626000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Leyline%2Bof%2BSanctity)
-
-##### Blue (41)
-
-4 [Omniscience](https://web.archive.org/web/20140626000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Omniscience)4 [Gitaxian Probe](https://web.archive.org/web/20140626000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Gitaxian%2BProbe)4 [Preordain](https://web.archive.org/web/20140626000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Preordain)4 [Ponder](https://web.archive.org/web/20140626000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Ponder)3 [Cunning Wish](https://web.archive.org/web/20140626000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Cunning%2BWish)4 [Brainstorm](https://web.archive.org/web/20140626000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Brainstorm)4 [Show and Tell](https://web.archive.org/web/20140626000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Show%2Band%2BTell)4 [Intuition](https://web.archive.org/web/20140626000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Intuition)4 [Force of Will](https://web.archive.org/web/20140626000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Force%2Bof%2BWill)1 [Mindbreak Trap](https://web.archive.org/web/20140626000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Mindbreak%2BTrap)1 [Spell Pierce](https://web.archive.org/web/20140626000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Spell%2BPierce)1 [Trickbind](https://web.archive.org/web/20140626000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Trickbind)1 [Echoing Truth](https://web.archive.org/web/20140626000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Echoing%2BTruth)1 [Misdirection](https://web.archive.org/web/20140626000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Misdirection)1 [Snap](https://web.archive.org/web/20140626000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Snap)
-
-##### Black (2)
-
-1 [Surgical Extraction](https://web.archive.org/web/20140626000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Surgical%2BExtraction)1 [Ravenous Trap](https://web.archive.org/web/20140626000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Ravenous%2BTrap)
-
-##### Colorless (28)
-
-4 [Emrakul, the Aeons Torn](https://web.archive.org/web/20140626000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Emrakul%252C%2Bthe%2BAeons%2BTorn)2 [Scalding Tarn](https://web.archive.org/web/20140626000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Scalding%2BTarn)1 [Polluted Delta](https://web.archive.org/web/20140626000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Polluted%2BDelta)4 [Flooded Strand](https://web.archive.org/web/20140626000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Flooded%2BStrand)5 [Island](https://web.archive.org/web/20140626000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Island)3 [City of Traitors](https://web.archive.org/web/20140626000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=City%2Bof%2BTraitors)4 [Lotus Petal](https://web.archive.org/web/20140626000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Lotus%2BPetal)3 [Ancient Tomb](https://web.archive.org/web/20140626000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Ancient%2BTomb)2 [Defense Grid](https://web.archive.org/web/20140626000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Defense%2BGrid)
-
-75 Cards
-
-##### 1 (18)
-
-4 [Gitaxian Probe](https://web.archive.org/web/20140626000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Gitaxian%2BProbe)4 [Preordain](https://web.archive.org/web/20140626000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Preordain)4 [Ponder](https://web.archive.org/web/20140626000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Ponder)4 [Brainstorm](https://web.archive.org/web/20140626000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Brainstorm)1 [Surgical Extraction](https://web.archive.org/web/20140626000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Surgical%2BExtraction)1 [Spell Pierce](https://web.archive.org/web/20140626000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Spell%2BPierce)
-
-##### 2 (5)
-
-1 [Trickbind](https://web.archive.org/web/20140626000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Trickbind)1 [Echoing Truth](https://web.archive.org/web/20140626000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Echoing%2BTruth)2 [Defense Grid](https://web.archive.org/web/20140626000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Defense%2BGrid)1 [Snap](https://web.archive.org/web/20140626000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Snap)
-
-##### 3 (11)
-
-3 [Cunning Wish](https://web.archive.org/web/20140626000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Cunning%2BWish)4 [Show and Tell](https://web.archive.org/web/20140626000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Show%2Band%2BTell)4 [Intuition](https://web.archive.org/web/20140626000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Intuition)
-
-##### 4 (6)
-
-4 [Leyline of Sanctity](https://web.archive.org/web/20140626000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Leyline%2Bof%2BSanctity)1 [Ravenous Trap](https://web.archive.org/web/20140626000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Ravenous%2BTrap)1 [Mindbreak Trap](https://web.archive.org/web/20140626000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Mindbreak%2BTrap)
-
-##### 5 (5)
-
-4 [Force of Will](https://web.archive.org/web/20140626000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Force%2Bof%2BWill)1 [Misdirection](https://web.archive.org/web/20140626000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Misdirection)
-
-##### 10 (4)
-
-4 [Omniscience](https://web.archive.org/web/20140626000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Omniscience)
-
-##### 15 (4)
-
-4 [Emrakul, the Aeons Torn](https://web.archive.org/web/20140626000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Emrakul%252C%2Bthe%2BAeons%2BTorn)
-
-53 Cards
-
-##### Common (24)
-
-4 [Gitaxian Probe](https://web.archive.org/web/20140626000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Gitaxian%2BProbe)4 [Preordain](https://web.archive.org/web/20140626000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Preordain)4 [Ponder](https://web.archive.org/web/20140626000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Ponder)5 [Island](https://web.archive.org/web/20140626000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Island)4 [Brainstorm](https://web.archive.org/web/20140626000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Brainstorm)1 [Spell Pierce](https://web.archive.org/web/20140626000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Spell%2BPierce)1 [Echoing Truth](https://web.archive.org/web/20140626000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Echoing%2BTruth)1 [Snap](https://web.archive.org/web/20140626000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Snap)
-
-##### Uncommon (1)
-
-1 [Ravenous Trap](https://web.archive.org/web/20140626000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Ravenous%2BTrap)
-
-##### Rare (37)
-
-2 [Scalding Tarn](https://web.archive.org/web/20140626000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Scalding%2BTarn)1 [Polluted Delta](https://web.archive.org/web/20140626000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Polluted%2BDelta)4 [Flooded Strand](https://web.archive.org/web/20140626000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Flooded%2BStrand)3 [Cunning Wish](https://web.archive.org/web/20140626000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Cunning%2BWish)4 [Show and Tell](https://web.archive.org/web/20140626000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Show%2Band%2BTell)3 [City of Traitors](https://web.archive.org/web/20140626000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=City%2Bof%2BTraitors)4 [Intuition](https://web.archive.org/web/20140626000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Intuition)3 [Ancient Tomb](https://web.archive.org/web/20140626000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Ancient%2BTomb)4 [Force of Will](https://web.archive.org/web/20140626000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Force%2Bof%2BWill)1 [Surgical Extraction](https://web.archive.org/web/20140626000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Surgical%2BExtraction)4 [Leyline of Sanctity](https://web.archive.org/web/20140626000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Leyline%2Bof%2BSanctity)1 [Trickbind](https://web.archive.org/web/20140626000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Trickbind)1 [Misdirection](https://web.archive.org/web/20140626000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Misdirection)2 [Defense Grid](https://web.archive.org/web/20140626000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Defense%2BGrid)
-
-##### Mythic (13)
-
-4 [Omniscience](https://web.archive.org/web/20140626000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Omniscience)4 [Emrakul, the Aeons Torn](https://web.archive.org/web/20140626000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Emrakul%252C%2Bthe%2BAeons%2BTorn)4 [Lotus Petal](https://web.archive.org/web/20140626000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Lotus%2BPetal)1 [Mindbreak Trap](https://web.archive.org/web/20140626000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Mindbreak%2BTrap)
-
-75 Cards
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Omniscience)
-
-[Deal Another Hand](https://web.archive.org/web/20140626000000/http://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=City+of+Traitors)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Emrakul%2C+the+Aeons+Torn)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Emrakul%2C+the+Aeons+Torn)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Scalding+Tarn)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Lotus+Petal)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Preordain)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Force+of+Will)
+<section class="archive-deck" data-deck id="logan_mizes_omniscience">
+<h2>Logan Mize's Omniscience</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Emrakul%252C%2Bthe%2BAeons%2BTorn">Emrakul, the Aeons Torn</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (16)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Gitaxian%2BProbe">Gitaxian Probe</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Preordain">Preordain</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Ponder">Ponder</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Show%2Band%2BTell">Show and Tell</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (14)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Cunning%2BWish">Cunning Wish</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Brainstorm">Brainstorm</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Intuition">Intuition</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Force%2Bof%2BWill">Force of Will</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Lotus%2BPetal">Lotus Petal</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Omniscience">Omniscience</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (18)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Scalding%2BTarn">Scalding Tarn</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Polluted%2BDelta">Polluted Delta</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Flooded%2BStrand">Flooded Strand</a></li>
+<li data-quantity="5"><span class="archive-deck-quantity">5</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Island">Island</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=City%2Bof%2BTraitors">City of Traitors</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Ancient%2BTomb">Ancient Tomb</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (15)</h3>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Intuition">Intuition</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Surgical%2BExtraction">Surgical Extraction</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Leyline%2Bof%2BSanctity">Leyline of Sanctity</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Ravenous%2BTrap">Ravenous Trap</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Mindbreak%2BTrap">Mindbreak Trap</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Spell%2BPierce">Spell Pierce</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Trickbind">Trickbind</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Echoing%2BTruth">Echoing Truth</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Misdirection">Misdirection</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Defense%2BGrid">Defense Grid</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Snap">Snap</a></li>
+</ul>
+</div>
+</div>
+</div>
+</section>

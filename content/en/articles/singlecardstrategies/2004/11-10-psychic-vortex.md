@@ -189,105 +189,55 @@ With a [Teferi's Realm](https://web.archive.org/web/20041110000000/https://gathe
 
 In honor of that combo and my old deck, I am going to present to you the deck that was doing so well for me way back in the day. I've since given the deck to people to play in various different [“Block Party” Constructed Tournaments](https://web.archive.org/web/20041110000000/http://archive.wizards.com/sideboard/article.asp?x=INVITATIONAL9900/blockpreview), and it has seen a goodly amount of success there.
 
-#### Kobayashi Maru Red/Blue
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (12)
-
-4 [Frenetic Efreet](https://web.archive.org/web/20041110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFrenetic%5D+%5BEfreet%5D) 4 [Suq'Ata Lancer](https://web.archive.org/web/20041110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSuq%27Ata%5D+%5BLancer%5D) 4 [Man-o'-War](https://web.archive.org/web/20041110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMan-o%27-War%5D) 
-
-##### Instant (13)
-
-4 [Incinerate](https://web.archive.org/web/20041110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIncinerate%5D) 3 [Fireblast](https://web.archive.org/web/20041110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFireblast%5D) 3 [Firestorm](https://web.archive.org/web/20041110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFirestorm%5D) 3 [Boomerang](https://web.archive.org/web/20041110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBoomerang%5D) 
-
-##### Artifact (4)
-
-4 [Mind Stone](https://web.archive.org/web/20041110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMind%5D+%5BStone%5D) 
-
-##### Enchantment (7)
-
-4 [Psychic Vortex](https://web.archive.org/web/20041110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPsychic%5D+%5BVortex%5D) 3 [Teferi's Realm](https://web.archive.org/web/20041110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTeferi%5D+%5BRealm%5D) 
-
-##### Land (24)
-
-3 [Quicksand](https://web.archive.org/web/20041110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BQuicksand%5D) 2 [Gemstone Mine](https://web.archive.org/web/20041110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGemstone%5D+%5BMine%5D) 10 [Mountain](https://web.archive.org/web/20041110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 9 [Island](https://web.archive.org/web/20041110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 
-
-60 Cards 
-
-##### Blue (14)
-
-4 [Man-o'-War](https://web.archive.org/web/20041110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMan-o%27-War%5D) 4 [Psychic Vortex](https://web.archive.org/web/20041110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPsychic%5D+%5BVortex%5D) 3 [Teferi's Realm](https://web.archive.org/web/20041110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTeferi%5D+%5BRealm%5D) 3 [Boomerang](https://web.archive.org/web/20041110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBoomerang%5D) 
-
-##### Red (14)
-
-4 [Suq'Ata Lancer](https://web.archive.org/web/20041110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSuq%27Ata%5D+%5BLancer%5D) 4 [Incinerate](https://web.archive.org/web/20041110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIncinerate%5D) 3 [Fireblast](https://web.archive.org/web/20041110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFireblast%5D) 3 [Firestorm](https://web.archive.org/web/20041110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFirestorm%5D) 
-
-##### Multi colored (4)
-
-4 [Frenetic Efreet](https://web.archive.org/web/20041110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFrenetic%5D+%5BEfreet%5D) 
-
-##### Colorless (28)
-
-3 [Quicksand](https://web.archive.org/web/20041110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BQuicksand%5D) 2 [Gemstone Mine](https://web.archive.org/web/20041110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGemstone%5D+%5BMine%5D) 10 [Mountain](https://web.archive.org/web/20041110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 9 [Island](https://web.archive.org/web/20041110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 4 [Mind Stone](https://web.archive.org/web/20041110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMind%5D+%5BStone%5D) 
-
-60 Cards 
-
-##### 1 (3)
-
-3 [Firestorm](https://web.archive.org/web/20041110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFirestorm%5D) 
-
-##### 2 (11)
-
-4 [Incinerate](https://web.archive.org/web/20041110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIncinerate%5D) 3 [Boomerang](https://web.archive.org/web/20041110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBoomerang%5D) 4 [Mind Stone](https://web.archive.org/web/20041110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMind%5D+%5BStone%5D) 
-
-##### 3 (15)
-
-4 [Frenetic Efreet](https://web.archive.org/web/20041110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFrenetic%5D+%5BEfreet%5D) 4 [Suq'Ata Lancer](https://web.archive.org/web/20041110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSuq%27Ata%5D+%5BLancer%5D) 4 [Man-o'-War](https://web.archive.org/web/20041110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMan-o%27-War%5D) 3 [Teferi's Realm](https://web.archive.org/web/20041110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTeferi%5D+%5BRealm%5D) 
-
-##### 4 (4)
-
-4 [Psychic Vortex](https://web.archive.org/web/20041110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPsychic%5D+%5BVortex%5D) 
-
-##### 6 (3)
-
-3 [Fireblast](https://web.archive.org/web/20041110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFireblast%5D) 
-
-36 Cards 
-
-##### Common (36)
-
-2 [Gemstone Mine](https://web.archive.org/web/20041110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGemstone%5D+%5BMine%5D) 10 [Mountain](https://web.archive.org/web/20041110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 9 [Island](https://web.archive.org/web/20041110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 4 [Suq'Ata Lancer](https://web.archive.org/web/20041110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSuq%27Ata%5D+%5BLancer%5D) 4 [Man-o'-War](https://web.archive.org/web/20041110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMan-o%27-War%5D) 4 [Incinerate](https://web.archive.org/web/20041110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIncinerate%5D) 3 [Boomerang](https://web.archive.org/web/20041110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBoomerang%5D) 
-
-##### Uncommon (10)
-
-3 [Quicksand](https://web.archive.org/web/20041110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BQuicksand%5D) 3 [Fireblast](https://web.archive.org/web/20041110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFireblast%5D) 4 [Mind Stone](https://web.archive.org/web/20041110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMind%5D+%5BStone%5D) 
-
-##### Rare (14)
-
-4 [Frenetic Efreet](https://web.archive.org/web/20041110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFrenetic%5D+%5BEfreet%5D) 4 [Psychic Vortex](https://web.archive.org/web/20041110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPsychic%5D+%5BVortex%5D) 3 [Teferi's Realm](https://web.archive.org/web/20041110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTeferi%5D+%5BRealm%5D) 3 [Firestorm](https://web.archive.org/web/20041110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFirestorm%5D) 
-
-60 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Quicksand)
-
-[Deal Another Hand](https://web.archive.org/web/20041110000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mind+Stone)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Firestorm)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Incinerate)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Psychic+Vortex)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-
-a:14:{i:0;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Quicksand";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"3";}i:1;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Gemstone Mine";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"2";}i:2;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Mountain";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"10";}i:3;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Island";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"9";}i:4;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Frenetic Efreet";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:5;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Suq'Ata Lancer";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:6;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Man-o'-War";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:7;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Psychic Vortex";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"4";}i:8;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Teferi's Realm";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"3";}i:9;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Incinerate";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";}i:10;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Fireblast";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"3";}i:11;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Firestorm";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"3";}i:12;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Boomerang";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"3";}i:13;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Mind Stone";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"4";}} 
+<section class="archive-deck" data-deck id="kobayashi_maru_redblue">
+<h2>Kobayashi Maru Red/Blue</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (12)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFrenetic%5D+%5BEfreet%5D">Frenetic Efreet</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSuq%27Ata%5D+%5BLancer%5D">Suq'Ata Lancer</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMan-o%27-War%5D">Man-o'-War</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (13)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIncinerate%5D">Incinerate</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFireblast%5D">Fireblast</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFirestorm%5D">Firestorm</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBoomerang%5D">Boomerang</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMind%5D+%5BStone%5D">Mind Stone</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (7)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPsychic%5D+%5BVortex%5D">Psychic Vortex</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTeferi%5D+%5BRealm%5D">Teferi's Realm</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (24)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BQuicksand%5D">Quicksand</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGemstone%5D+%5BMine%5D">Gemstone Mine</a></li>
+<li data-quantity="10"><span class="archive-deck-quantity">10</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D">Mountain</a></li>
+<li data-quantity="9"><span class="archive-deck-quantity">9</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D">Island</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 In some versions of this deck, I used to run [Fog Elemental](https://web.archive.org/web/20041110000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fog+Elemental) (“Fly Blast” was the nickname we had for it), and there is a lot that is going on in this deck that I've already talked about. It can speed up the mana with [Mind Stone](https://web.archive.org/web/20041110000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mind+Stone) (or turn that mana into a card later on). It can dish out “Suicide” burn in [Firestorm](https://web.archive.org/web/20041110000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Firestorm) and [Incinerate](https://web.archive.org/web/20041110000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Incinerate) (and Fly Blast, if you choose to include him), but it also has reasonable aggressive creatures. [Boomerang](https://web.archive.org/web/20041110000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Boomerang) can be used offensively to clear something off of the table, or it can be used to keep a good hand going. The [Teferi's Realm](https://web.archive.org/web/20041110000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Teferi%27s+Realm)/[Psychic Vortex](https://web.archive.org/web/20041110000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Psychic+Vortex) combo is incredibly unfair, and while other sets could make that combo more unfair, for its time, this deck was mean (at least, that is, if the deck worked way back then).
 

@@ -97,49 +97,30 @@ I was even able to get in a couple games of *Magic*! GatheringMagic.com writer [
 
 My personal favorite deck of the weekend? That would be James's [Ashling the Pilgrim](https://web.archive.org/web/20151117000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ashling+the+Pilgrim) deck.
 
-#### Illuxcon Ashling
-
-##### 
-
- ![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-COMMANDER: Ashling the Pilgrim 
-
-##### Land (99)
-
-99 [Mountain](https://web.archive.org/web/20151117000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 
-
-99 Cards 
-
-##### Colorless (99)
-
-99 [Mountain](https://web.archive.org/web/20151117000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 
-
-99 Cards 
-
-0 Cards 
-
-##### Common (99)
-
-99 [Mountain](https://web.archive.org/web/20151117000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 
-
-99 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Ashling+the+Pilgrim)
-
-[Deal Another Hand](https://web.archive.org/web/20151117000000/http://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
+<section class="archive-deck" data-deck id="illuxcon_ashling">
+<h2>Illuxcon Ashling</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (99)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Land (99)</h4>
+<ul>
+<li data-quantity="99"><span class="archive-deck-quantity">99</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D">Mountain</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Commander</h3>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Ashling+the+Pilgrim">Ashling the Pilgrim</a></li>
+</ul>
+</div>
+</div>
+</div>
+</section>
 
 While the deck isn't particularly good, it was very appropriate for Illuxcon. Every Mountain in the deck had different art on it! Featuring so many artists seemed very appropriate for the convention.
 

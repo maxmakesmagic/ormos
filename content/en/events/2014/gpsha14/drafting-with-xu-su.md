@@ -99,115 +99,68 @@ A weak booster prompted Xu to select [Ride Down](https://web.archive.org/web/201
 
 <table><tbody><tr><td>&#10;        <p></p>&#10;      </td>&#10;      <td>&#10;        <p>&#10;          <strong>Xu's pick</strong>&#10;        </p>&#10;      </td>&#10;      <td>&#10;        <p>&#10;          <strong>Other possible picks</strong>&#10;        </p>&#10;      </td>&#10;    </tr><tr><td>&#10;        <p>1</p>&#10;      </td>&#10;      <td>&#10;        <p>&#10;          <a href="https://web.archive.org/web/20141005000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bellowing+Saddlebrute">Bellowing Saddlebrute</a>&#10;        </p>&#10;      </td>&#10;      <td>&#10;        <p>&#10;          <a href="https://web.archive.org/web/20141005000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sultai+Scavenger">Sultai Scavenger</a>&#10;        </p>&#10;      </td>&#10;    </tr><tr><td>&#10;        <p>2</p>&#10;      </td>&#10;      <td>&#10;        <p>&#10;          <a href="https://web.archive.org/web/20141005000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Retribution+of+the+Ancients">Retribution of the Ancients</a>&#10;        </p>&#10;      </td>&#10;      <td>&#10;        <p>&#10;          <a href="https://web.archive.org/web/20141005000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shambling+Attendants">Shambling Attendants</a>&#10;        </p>&#10;      </td>&#10;    </tr><tr><td>&#10;        <p>3</p>&#10;      </td>&#10;      <td>&#10;        <p>&#10;          <a href="https://web.archive.org/web/20141005000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mardu+Charm">Mardu Charm</a>&#10;        </p>&#10;      </td>&#10;      <td>&#10;        <p>&#10;          <a href="https://web.archive.org/web/20141005000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mardu+Warshrieker">Mardu Warshrieker</a>, <a href="https://web.archive.org/web/20141005000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Disowned+Ancestor">Disowned Ancestor</a>&#10;        </p>&#10;      </td>&#10;    </tr><tr><td>&#10;        <p>4</p>&#10;      </td>&#10;      <td>&#10;        <p>&#10;          <a href="https://web.archive.org/web/20141005000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dazzling+Ramparts">Dazzling Ramparts</a>&#10;        </p>&#10;      </td>&#10;      <td>&#10;        <p>&#10;          <a href="https://web.archive.org/web/20141005000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gurmag+Swiftwing">Gurmag Swiftwing</a>&#10;        </p>&#10;      </td>&#10;    </tr><tr><td>&#10;        <p>5</p>&#10;      </td>&#10;      <td>&#10;        <p>&#10;          <a href="https://web.archive.org/web/20141005000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Disowned+Ancestor">Disowned Ancestor</a>&#10;        </p>&#10;      </td>&#10;      <td>&#10;        <p>&#10;          <a href="https://web.archive.org/web/20141005000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Salt+Road+Patrol">Salt Road Patrol</a>&#10;        </p>&#10;      </td>&#10;    </tr><tr><td>&#10;        <p>6</p>&#10;      </td>&#10;      <td>&#10;        <p>&#10;          <a href="https://web.archive.org/web/20141005000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sage-Eye+Harrier">Sage-Eye Harrier</a>&#10;        </p>&#10;      </td>&#10;      <td>&#10;        <p>&#10;          <a href="https://web.archive.org/web/20141005000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shambling+Attendants">Shambling Attendants</a>, <a href="https://web.archive.org/web/20141005000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Swift+Kick">Swift Kick</a>&#10;        </p>&#10;      </td>&#10;    </tr><tr><td>&#10;        <p>7</p>&#10;      </td>&#10;      <td>&#10;        <p>&#10;          <a href="https://web.archive.org/web/20141005000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wind-Scarred+Crag">Wind-Scarred Crag</a>&#10;        </p>&#10;      </td>&#10;      <td>&#10;        <p></p>&#10;      </td>&#10;    </tr><tr><td>&#10;        <p>8</p>&#10;      </td>&#10;      <td>&#10;        <p>&#10;          <a href="https://web.archive.org/web/20141005000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rush+of+Battle">Rush of Battle</a>&#10;        </p>&#10;      </td>&#10;      <td>&#10;        <p>&#10;          <a href="https://web.archive.org/web/20141005000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Krumar+Bond-Kin">Krumar Bond-Kin</a>&#10;        </p>&#10;      </td>&#10;    </tr><tr><td>&#10;        <p>9</p>&#10;      </td>&#10;      <td>&#10;        <p>&#10;          <a href="https://web.archive.org/web/20141005000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sage-Eye+Harrier">Sage-Eye Harrier</a>&#10;        </p>&#10;      </td>&#10;      <td>&#10;        <p></p>&#10;      </td>&#10;    </tr><tr><td>&#10;        <p>10</p>&#10;      </td>&#10;      <td>&#10;        <p>&#10;          <a href="https://web.archive.org/web/20141005000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Seek+the+Horizon">Seek the Horizon</a>&#10;        </p>&#10;      </td>&#10;      <td>&#10;        <p></p>&#10;      </td>&#10;    </tr><tr><td>&#10;        <p>11</p>&#10;      </td>&#10;      <td>&#10;        <p>&#10;          <a href="https://web.archive.org/web/20141005000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Despise">Despise</a>&#10;        </p>&#10;      </td>&#10;      <td>&#10;        <p></p>&#10;      </td>&#10;    </tr><tr><td>&#10;        <p>12</p>&#10;      </td>&#10;      <td>&#10;        <p>&#10;          <a href="https://web.archive.org/web/20141005000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bloodfire+Mentor">Bloodfire Mentor</a>&#10;        </p>&#10;      </td>&#10;      <td>&#10;        <p>&#10;          <a href="https://web.archive.org/web/20141005000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Siegecraft">Siegecraft</a>&#10;        </p>&#10;      </td>&#10;    </tr><tr><td>&#10;        <p>13</p>&#10;      </td>&#10;      <td>&#10;        <p>&#10;          <a href="https://web.archive.org/web/20141005000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Canyon+Lurkers">Canyon Lurkers</a>&#10;        </p>&#10;      </td>&#10;      <td>&#10;        <p></p>&#10;      </td>&#10;    </tr><tr><td>&#10;        <p>14</p>&#10;      </td>&#10;      <td>&#10;        <p></p>&#10;      </td>&#10;      <td>&#10;        <p></p>&#10;      </td>&#10;    </tr></tbody></table>
 
-#### Xu Su-Grand Prix Shanghai 2014 – Booster Draft 2
-
-##### 
-
- ![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (16)
-
-1 [Dazzling Ramparts](https://web.archive.org/web/20141005000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDazzling%5D+%5BRamparts%5D) 1 [Mardu Hateblade](https://web.archive.org/web/20141005000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMardu%5D+%5BHateblade%5D) 1 [Salt Road Patrol](https://web.archive.org/web/20141005000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSalt%5D+%5BRoad%5D+%5BPatrol%5D) 1 [Bellowing Saddlebrute](https://web.archive.org/web/20141005000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBellowing%5D+%5BSaddlebrute%5D) 5 [Disowned Ancestor](https://web.archive.org/web/20141005000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDisowned%5D+%5BAncestor%5D) 1 [Krumar Bond-Kin](https://web.archive.org/web/20141005000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKrumar%5D+%5BBond-Kin%5D) 2 [Canyon Lurkers](https://web.archive.org/web/20141005000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCanyon%5D+%5BLurkers%5D) 1 [Mardu Warshrieker](https://web.archive.org/web/20141005000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMardu%5D+%5BWarshrieker%5D) 1 [Monastery Swiftspear](https://web.archive.org/web/20141005000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMonastery%5D+%5BSwiftspear%5D) 1 [Mardu Roughrider](https://web.archive.org/web/20141005000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMardu%5D+%5BRoughrider%5D) 1 [Ponyback Brigade](https://web.archive.org/web/20141005000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPonyback%5D+%5BBrigade%5D) 
-
-##### Sorcery (3)
-
-2 [Rush of Battle](https://web.archive.org/web/20141005000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRush%5D+%5Bof%5D+%5BBattle%5D) 1 [Despise](https://web.archive.org/web/20141005000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDespise%5D) 
-
-##### Instant (2)
-
-1 [Mardu Charm](https://web.archive.org/web/20141005000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMardu%5D+%5BCharm%5D) 1 [Ride Down](https://web.archive.org/web/20141005000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRide%5D+%5BDown%5D) 
-
-##### Artifact (1)
-
-1 [Briber's Purse](https://web.archive.org/web/20141005000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBriber%5D+%5BPurse%5D) 
-
-##### Enchantment (1)
-
-1 [Retribution of the Ancients](https://web.archive.org/web/20141005000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRetribution%5D+%5Bof%5D+%5Bthe%5D+%5BAncients%5D) 
-
-##### Land (16)
-
-4 [Mountain](https://web.archive.org/web/20141005000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 4 [Plains](https://web.archive.org/web/20141005000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 6 [Swamp](https://web.archive.org/web/20141005000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 1 [Nomad Outpost](https://web.archive.org/web/20141005000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNomad%5D+%5BOutpost%5D) 1 [Wind-Scarred Crag](https://web.archive.org/web/20141005000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWind-Scarred%5D+%5BCrag%5D) 
-
-39 Cards 
-
-##### White (5)
-
-1 [Dazzling Ramparts](https://web.archive.org/web/20141005000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDazzling%5D+%5BRamparts%5D) 1 [Mardu Hateblade](https://web.archive.org/web/20141005000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMardu%5D+%5BHateblade%5D) 2 [Rush of Battle](https://web.archive.org/web/20141005000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRush%5D+%5Bof%5D+%5BBattle%5D) 1 [Salt Road Patrol](https://web.archive.org/web/20141005000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSalt%5D+%5BRoad%5D+%5BPatrol%5D) 
-
-##### Black (9)
-
-1 [Bellowing Saddlebrute](https://web.archive.org/web/20141005000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBellowing%5D+%5BSaddlebrute%5D) 1 [Despise](https://web.archive.org/web/20141005000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDespise%5D) 5 [Disowned Ancestor](https://web.archive.org/web/20141005000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDisowned%5D+%5BAncestor%5D) 1 [Krumar Bond-Kin](https://web.archive.org/web/20141005000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKrumar%5D+%5BBond-Kin%5D) 1 [Retribution of the Ancients](https://web.archive.org/web/20141005000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRetribution%5D+%5Bof%5D+%5Bthe%5D+%5BAncients%5D) 
-
-##### Red (4)
-
-2 [Canyon Lurkers](https://web.archive.org/web/20141005000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCanyon%5D+%5BLurkers%5D) 1 [Mardu Warshrieker](https://web.archive.org/web/20141005000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMardu%5D+%5BWarshrieker%5D) 1 [Monastery Swiftspear](https://web.archive.org/web/20141005000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMonastery%5D+%5BSwiftspear%5D) 
-
-##### Multi colored (4)
-
-1 [Mardu Charm](https://web.archive.org/web/20141005000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMardu%5D+%5BCharm%5D) 1 [Mardu Roughrider](https://web.archive.org/web/20141005000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMardu%5D+%5BRoughrider%5D) 1 [Ponyback Brigade](https://web.archive.org/web/20141005000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPonyback%5D+%5BBrigade%5D) 1 [Ride Down](https://web.archive.org/web/20141005000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRide%5D+%5BDown%5D) 
-
-##### Colorless (17)
-
-4 [Mountain](https://web.archive.org/web/20141005000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 4 [Plains](https://web.archive.org/web/20141005000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 6 [Swamp](https://web.archive.org/web/20141005000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 1 [Nomad Outpost](https://web.archive.org/web/20141005000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNomad%5D+%5BOutpost%5D) 1 [Wind-Scarred Crag](https://web.archive.org/web/20141005000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWind-Scarred%5D+%5BCrag%5D) 1 [Briber's Purse](https://web.archive.org/web/20141005000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBriber%5D+%5BPurse%5D) 
-
-39 Cards 
-
-##### 1 (9)
-
-1 [Mardu Hateblade](https://web.archive.org/web/20141005000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMardu%5D+%5BHateblade%5D) 1 [Despise](https://web.archive.org/web/20141005000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDespise%5D) 5 [Disowned Ancestor](https://web.archive.org/web/20141005000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDisowned%5D+%5BAncestor%5D) 1 [Retribution of the Ancients](https://web.archive.org/web/20141005000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRetribution%5D+%5Bof%5D+%5Bthe%5D+%5BAncients%5D) 1 [Monastery Swiftspear](https://web.archive.org/web/20141005000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMonastery%5D+%5BSwiftspear%5D) 
-
-##### 2 (1)
-
-1 [Ride Down](https://web.archive.org/web/20141005000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRide%5D+%5BDown%5D) 
-
-##### 3 (1)
-
-1 [Mardu Charm](https://web.archive.org/web/20141005000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMardu%5D+%5BCharm%5D) 
-
-##### 4 (5)
-
-2 [Rush of Battle](https://web.archive.org/web/20141005000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRush%5D+%5Bof%5D+%5BBattle%5D) 1 [Salt Road Patrol](https://web.archive.org/web/20141005000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSalt%5D+%5BRoad%5D+%5BPatrol%5D) 1 [Bellowing Saddlebrute](https://web.archive.org/web/20141005000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBellowing%5D+%5BSaddlebrute%5D) 1 [Mardu Warshrieker](https://web.archive.org/web/20141005000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMardu%5D+%5BWarshrieker%5D) 
-
-##### 5 (5)
-
-1 [Dazzling Ramparts](https://web.archive.org/web/20141005000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDazzling%5D+%5BRamparts%5D) 1 [Krumar Bond-Kin](https://web.archive.org/web/20141005000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKrumar%5D+%5BBond-Kin%5D) 2 [Canyon Lurkers](https://web.archive.org/web/20141005000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCanyon%5D+%5BLurkers%5D) 1 [Mardu Roughrider](https://web.archive.org/web/20141005000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMardu%5D+%5BRoughrider%5D) 
-
-##### 6 (1)
-
-1 [Ponyback Brigade](https://web.archive.org/web/20141005000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPonyback%5D+%5BBrigade%5D) 
-
-22 Cards 
-
-##### Common (29)
-
-4 [Mountain](https://web.archive.org/web/20141005000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 4 [Plains](https://web.archive.org/web/20141005000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 6 [Swamp](https://web.archive.org/web/20141005000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 1 [Wind-Scarred Crag](https://web.archive.org/web/20141005000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWind-Scarred%5D+%5BCrag%5D) 1 [Mardu Hateblade](https://web.archive.org/web/20141005000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMardu%5D+%5BHateblade%5D) 2 [Rush of Battle](https://web.archive.org/web/20141005000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRush%5D+%5Bof%5D+%5BBattle%5D) 1 [Salt Road Patrol](https://web.archive.org/web/20141005000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSalt%5D+%5BRoad%5D+%5BPatrol%5D) 5 [Disowned Ancestor](https://web.archive.org/web/20141005000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDisowned%5D+%5BAncestor%5D) 1 [Krumar Bond-Kin](https://web.archive.org/web/20141005000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKrumar%5D+%5BBond-Kin%5D) 2 [Canyon Lurkers](https://web.archive.org/web/20141005000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCanyon%5D+%5BLurkers%5D) 1 [Mardu Warshrieker](https://web.archive.org/web/20141005000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMardu%5D+%5BWarshrieker%5D) 1 [Ponyback Brigade](https://web.archive.org/web/20141005000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPonyback%5D+%5BBrigade%5D) 
-
-##### Uncommon (9)
-
-1 [Nomad Outpost](https://web.archive.org/web/20141005000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNomad%5D+%5BOutpost%5D) 1 [Briber's Purse](https://web.archive.org/web/20141005000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBriber%5D+%5BPurse%5D) 1 [Dazzling Ramparts](https://web.archive.org/web/20141005000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDazzling%5D+%5BRamparts%5D) 1 [Bellowing Saddlebrute](https://web.archive.org/web/20141005000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBellowing%5D+%5BSaddlebrute%5D) 1 [Despise](https://web.archive.org/web/20141005000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDespise%5D) 1 [Monastery Swiftspear](https://web.archive.org/web/20141005000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMonastery%5D+%5BSwiftspear%5D) 1 [Mardu Charm](https://web.archive.org/web/20141005000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMardu%5D+%5BCharm%5D) 1 [Mardu Roughrider](https://web.archive.org/web/20141005000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMardu%5D+%5BRoughrider%5D) 1 [Ride Down](https://web.archive.org/web/20141005000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRide%5D+%5BDown%5D) 
-
-##### Rare (1)
-
-1 [Retribution of the Ancients](https://web.archive.org/web/20141005000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRetribution%5D+%5Bof%5D+%5Bthe%5D+%5BAncients%5D) 
-
-39 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-
-[Deal Another Hand](https://web.archive.org/web/20141005000000/http://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mardu+Warshrieker)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Plains)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Krumar+Bond-Kin)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Wind-Scarred+Crag)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Disowned+Ancestor)
+<section class="archive-deck" data-deck id="xu_su-grand_prix_shanghai___booster_draft_">
+<h2>Xu Su-Grand Prix Shanghai 2014 – Booster Draft 2</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (39)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (16)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDazzling%5D+%5BRamparts%5D">Dazzling Ramparts</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMardu%5D+%5BHateblade%5D">Mardu Hateblade</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSalt%5D+%5BRoad%5D+%5BPatrol%5D">Salt Road Patrol</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBellowing%5D+%5BSaddlebrute%5D">Bellowing Saddlebrute</a></li>
+<li data-quantity="5"><span class="archive-deck-quantity">5</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDisowned%5D+%5BAncestor%5D">Disowned Ancestor</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKrumar%5D+%5BBond-Kin%5D">Krumar Bond-Kin</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCanyon%5D+%5BLurkers%5D">Canyon Lurkers</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMardu%5D+%5BWarshrieker%5D">Mardu Warshrieker</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMonastery%5D+%5BSwiftspear%5D">Monastery Swiftspear</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMardu%5D+%5BRoughrider%5D">Mardu Roughrider</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPonyback%5D+%5BBrigade%5D">Ponyback Brigade</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (3)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRush%5D+%5Bof%5D+%5BBattle%5D">Rush of Battle</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDespise%5D">Despise</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (2)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMardu%5D+%5BCharm%5D">Mardu Charm</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRide%5D+%5BDown%5D">Ride Down</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (1)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBriber%5D+%5BPurse%5D">Briber's Purse</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (1)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRetribution%5D+%5Bof%5D+%5Bthe%5D+%5BAncients%5D">Retribution of the Ancients</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (16)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D">Mountain</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D">Plains</a></li>
+<li data-quantity="6"><span class="archive-deck-quantity">6</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D">Swamp</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNomad%5D+%5BOutpost%5D">Nomad Outpost</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWind-Scarred%5D+%5BCrag%5D">Wind-Scarred Crag</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 Despite Xu's concerns about his mana base and lack of bombs and removal, his fears were unfounded. Swiftly winning his first match and taking a draw in the next round, he is first of eight players to lock up a spot in the Top 8 Draft.
 

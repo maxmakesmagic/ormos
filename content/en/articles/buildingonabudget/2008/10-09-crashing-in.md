@@ -160,105 +160,58 @@ Interesting sidenote: I thought about shaving two or three non-land cards from t
 
 Our final deck list looks like this.
 
-#### Party Crashers
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (20)
-
-4 [Shorecrasher Mimic](https://web.archive.org/web/20081009000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShorecrasher%5D+%5BMimic%5D) 4 [Jhessian Infiltrator](https://web.archive.org/web/20081009000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJhessian%5D+%5BInfiltrator%5D) 2 [Steward of Valeron](https://web.archive.org/web/20081009000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSteward%5D+%5Bof%5D+%5BValeron%5D) 4 [Kitchen Finks](https://web.archive.org/web/20081009000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKitchen%5D+%5BFinks%5D) 4 [Rhox War Monk](https://web.archive.org/web/20081009000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRhox%5D+%5BWar%5D+%5BMonk%5D) 2 [Rafiq of the Many](https://web.archive.org/web/20081009000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRafiq%5D+%5Bof%5D+%5Bthe%5D+%5BMany%5D) 
-
-##### Instant (13)
-
-4 [Bant Charm](https://web.archive.org/web/20081009000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBant%5D+%5BCharm%5D) 4 [Snakeform](https://web.archive.org/web/20081009000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSnakeform%5D) 3 [Cancel](https://web.archive.org/web/20081009000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCancel%5D) 2 [Broken Ambitions](https://web.archive.org/web/20081009000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBroken%5D+%5BAmbitions%5D) 
-
-##### Artifact (2)
-
-2 [Sigil of Distinction](https://web.archive.org/web/20081009000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSigil%5D+%5Bof%5D+%5BDistinction%5D) 
-
-##### Enchantment (2)
-
-2 [Oblivion Ring](https://web.archive.org/web/20081009000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOblivion%5D+%5BRing%5D) 
-
-##### Land (24)
-
-4 [Seaside Citadel](https://web.archive.org/web/20081009000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeaside%5D+%5BCitadel%5D) 4 [Vivid Creek](https://web.archive.org/web/20081009000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVivid%5D+%5BCreek%5D) 5 [Plains](https://web.archive.org/web/20081009000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 6 [Forest](https://web.archive.org/web/20081009000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 5 [Island](https://web.archive.org/web/20081009000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 
-
-61 Cards 
-
-##### White (2)
-
-2 [Oblivion Ring](https://web.archive.org/web/20081009000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOblivion%5D+%5BRing%5D) 
-
-##### Blue (5)
-
-3 [Cancel](https://web.archive.org/web/20081009000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCancel%5D) 2 [Broken Ambitions](https://web.archive.org/web/20081009000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBroken%5D+%5BAmbitions%5D) 
-
-##### Multi colored (28)
-
-4 [Shorecrasher Mimic](https://web.archive.org/web/20081009000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShorecrasher%5D+%5BMimic%5D) 4 [Jhessian Infiltrator](https://web.archive.org/web/20081009000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJhessian%5D+%5BInfiltrator%5D) 2 [Steward of Valeron](https://web.archive.org/web/20081009000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSteward%5D+%5Bof%5D+%5BValeron%5D) 4 [Kitchen Finks](https://web.archive.org/web/20081009000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKitchen%5D+%5BFinks%5D) 4 [Rhox War Monk](https://web.archive.org/web/20081009000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRhox%5D+%5BWar%5D+%5BMonk%5D) 2 [Rafiq of the Many](https://web.archive.org/web/20081009000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRafiq%5D+%5Bof%5D+%5Bthe%5D+%5BMany%5D) 4 [Bant Charm](https://web.archive.org/web/20081009000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBant%5D+%5BCharm%5D) 4 [Snakeform](https://web.archive.org/web/20081009000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSnakeform%5D) 
-
-##### Colorless (26)
-
-4 [Seaside Citadel](https://web.archive.org/web/20081009000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeaside%5D+%5BCitadel%5D) 4 [Vivid Creek](https://web.archive.org/web/20081009000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVivid%5D+%5BCreek%5D) 5 [Plains](https://web.archive.org/web/20081009000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 6 [Forest](https://web.archive.org/web/20081009000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 5 [Island](https://web.archive.org/web/20081009000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 2 [Sigil of Distinction](https://web.archive.org/web/20081009000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSigil%5D+%5Bof%5D+%5BDistinction%5D) 
-
-61 Cards 
-
-##### 1 (2)
-
-2 [Broken Ambitions](https://web.archive.org/web/20081009000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBroken%5D+%5BAmbitions%5D) 
-
-##### 2 (10)
-
-4 [Shorecrasher Mimic](https://web.archive.org/web/20081009000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShorecrasher%5D+%5BMimic%5D) 4 [Jhessian Infiltrator](https://web.archive.org/web/20081009000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJhessian%5D+%5BInfiltrator%5D) 2 [Steward of Valeron](https://web.archive.org/web/20081009000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSteward%5D+%5Bof%5D+%5BValeron%5D) 
-
-##### 3 (21)
-
-4 [Kitchen Finks](https://web.archive.org/web/20081009000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKitchen%5D+%5BFinks%5D) 4 [Rhox War Monk](https://web.archive.org/web/20081009000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRhox%5D+%5BWar%5D+%5BMonk%5D) 4 [Bant Charm](https://web.archive.org/web/20081009000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBant%5D+%5BCharm%5D) 4 [Snakeform](https://web.archive.org/web/20081009000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSnakeform%5D) 2 [Oblivion Ring](https://web.archive.org/web/20081009000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOblivion%5D+%5BRing%5D) 3 [Cancel](https://web.archive.org/web/20081009000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCancel%5D) 
-
-##### 4 (2)
-
-2 [Rafiq of the Many](https://web.archive.org/web/20081009000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRafiq%5D+%5Bof%5D+%5Bthe%5D+%5BMany%5D) 
-
-35 Cards 
-
-##### Common (31)
-
-5 [Plains](https://web.archive.org/web/20081009000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 6 [Forest](https://web.archive.org/web/20081009000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 5 [Island](https://web.archive.org/web/20081009000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 4 [Shorecrasher Mimic](https://web.archive.org/web/20081009000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShorecrasher%5D+%5BMimic%5D) 2 [Steward of Valeron](https://web.archive.org/web/20081009000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSteward%5D+%5Bof%5D+%5BValeron%5D) 4 [Snakeform](https://web.archive.org/web/20081009000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSnakeform%5D) 3 [Cancel](https://web.archive.org/web/20081009000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCancel%5D) 2 [Broken Ambitions](https://web.archive.org/web/20081009000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBroken%5D+%5BAmbitions%5D) 
-
-##### Uncommon (26)
-
-4 [Seaside Citadel](https://web.archive.org/web/20081009000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeaside%5D+%5BCitadel%5D) 4 [Vivid Creek](https://web.archive.org/web/20081009000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVivid%5D+%5BCreek%5D) 4 [Jhessian Infiltrator](https://web.archive.org/web/20081009000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJhessian%5D+%5BInfiltrator%5D) 4 [Kitchen Finks](https://web.archive.org/web/20081009000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKitchen%5D+%5BFinks%5D) 4 [Rhox War Monk](https://web.archive.org/web/20081009000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRhox%5D+%5BWar%5D+%5BMonk%5D) 4 [Bant Charm](https://web.archive.org/web/20081009000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBant%5D+%5BCharm%5D) 2 [Oblivion Ring](https://web.archive.org/web/20081009000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOblivion%5D+%5BRing%5D) 
-
-##### Rare (2)
-
-2 [Sigil of Distinction](https://web.archive.org/web/20081009000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSigil%5D+%5Bof%5D+%5BDistinction%5D) 
-
-##### Mythic (2)
-
-2 [Rafiq of the Many](https://web.archive.org/web/20081009000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRafiq%5D+%5Bof%5D+%5Bthe%5D+%5BMany%5D) 
-
-61 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Seaside+Citadel)
-
-[Deal Another Hand](https://web.archive.org/web/20081009000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Plains)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Snakeform)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Sigil+of+Distinction)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Vivid+Creek)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Snakeform)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Snakeform)
-
-a:17:{i:0;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Seaside Citadel";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Vivid Creek";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"5";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Plains";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"6";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Forest";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"5";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Island";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Shorecrasher Mimic";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Jhessian Infiltrator";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Steward of Valeron";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Kitchen Finks";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Rhox War Monk";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Rafiq of the Many";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Bant Charm";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Snakeform";s:22:"field\_card\_image\_front";a:0:{}}}i:13;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Sigil of Distinction";s:22:"field\_card\_image\_front";a:0:{}}}i:14;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Oblivion Ring";s:22:"field\_card\_image\_front";a:0:{}}}i:15;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Cancel";s:22:"field\_card\_image\_front";a:0:{}}}i:16;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Broken Ambitions";s:22:"field\_card\_image\_front";a:0:{}}}} 
+<section class="archive-deck" data-deck id="party_crashers">
+<h2>Party Crashers</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (61)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (20)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShorecrasher%5D+%5BMimic%5D">Shorecrasher Mimic</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJhessian%5D+%5BInfiltrator%5D">Jhessian Infiltrator</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSteward%5D+%5Bof%5D+%5BValeron%5D">Steward of Valeron</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKitchen%5D+%5BFinks%5D">Kitchen Finks</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRhox%5D+%5BWar%5D+%5BMonk%5D">Rhox War Monk</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRafiq%5D+%5Bof%5D+%5Bthe%5D+%5BMany%5D">Rafiq of the Many</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (13)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBant%5D+%5BCharm%5D">Bant Charm</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSnakeform%5D">Snakeform</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCancel%5D">Cancel</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBroken%5D+%5BAmbitions%5D">Broken Ambitions</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (2)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSigil%5D+%5Bof%5D+%5BDistinction%5D">Sigil of Distinction</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (2)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOblivion%5D+%5BRing%5D">Oblivion Ring</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (24)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeaside%5D+%5BCitadel%5D">Seaside Citadel</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVivid%5D+%5BCreek%5D">Vivid Creek</a></li>
+<li data-quantity="5"><span class="archive-deck-quantity">5</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D">Plains</a></li>
+<li data-quantity="6"><span class="archive-deck-quantity">6</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D">Forest</a></li>
+<li data-quantity="5"><span class="archive-deck-quantity">5</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D">Island</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
   
 

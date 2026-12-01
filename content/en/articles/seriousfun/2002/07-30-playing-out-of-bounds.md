@@ -133,113 +133,72 @@ I do not play the set very much, because I only like so much randomness in my li
 
 Since the good people at Wizards denied me my chance at glory at last year's **Magic** Invitational, I will now force them to reprint my deck submission for the Deck of the People feature that year, which featured my favorite *Unglued* card, [Giant Fan](https://web.archive.org/web/20020730000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Giant+Fan):
 
-#### Spike Lee(ches) Fans.deq
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (20)
-
-4 [Land Leeches](https://web.archive.org/web/20020730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLand%5D+%5BLeeches%5D) 3 [Andradite Leech](https://web.archive.org/web/20020730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAndradite%5D+%5BLeech%5D) 1 [Spike Colony](https://web.archive.org/web/20020730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpike%5D+%5BColony%5D) 4 [Jade Leech](https://web.archive.org/web/20020730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJade%5D+%5BLeech%5D) 4 [Spike Feeder](https://web.archive.org/web/20020730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpike%5D+%5BFeeder%5D) 4 [Spike Weaver](https://web.archive.org/web/20020730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpike%5D+%5BWeaver%5D) 
-
-##### Artifact (10)
-
-4 [Giant Fan](https://web.archive.org/web/20020730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGiant%5D+%5BFan%5D) 2 [Powder Keg](https://web.archive.org/web/20020730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPowder%5D+%5BKeg%5D) 1 [Serrated Arrows](https://web.archive.org/web/20020730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSerrated%5D+%5BArrows%5D) 1 [Tangle Wire](https://web.archive.org/web/20020730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTangle%5D+%5BWire%5D) 2 [Magma Mine](https://web.archive.org/web/20020730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMagma%5D+%5BMine%5D) 
-
-##### Enchantment (4)
-
-1 [Living Artifact](https://web.archive.org/web/20020730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLiving%5D+%5BArtifact%5D) 1 [Ley Line](https://web.archive.org/web/20020730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLey%5D+%5BLine%5D) 1 [Torture](https://web.archive.org/web/20020730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTorture%5D) 1 [Goblin Bomb](https://web.archive.org/web/20020730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BBomb%5D) 
-
-##### Land (26)
-
-2 [Rushwood Grove](https://web.archive.org/web/20020730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRushwood%5D+%5BGrove%5D) 2 [Subterranean Hangar](https://web.archive.org/web/20020730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSubterranean%5D+%5BHangar%5D) 4 [Gemstone Mine](https://web.archive.org/web/20020730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGemstone%5D+%5BMine%5D) 3 [Hickory Woodlot](https://web.archive.org/web/20020730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHickory%5D+%5BWoodlot%5D) 2 [Peat Bog](https://web.archive.org/web/20020730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPeat%5D+%5BBog%5D) 1 [City of Shadows](https://web.archive.org/web/20020730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCity%5D+%5Bof%5D+%5BShadows%5D) 7 [Forest](https://web.archive.org/web/20020730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 5 [Swamp](https://web.archive.org/web/20020730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 
-
-60 Cards 
-
-##### Sideboard (15)
-
-2 [Powder Keg](https://web.archive.org/web/20020730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPowder%5D+%5BKeg%5D) 3 [Living Artifact](https://web.archive.org/web/20020730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLiving%5D+%5BArtifact%5D) 2 [Pernicious Deed](https://web.archive.org/web/20020730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPernicious%5D+%5BDeed%5D) 4 [Thoughtleech](https://web.archive.org/web/20020730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThoughtleech%5D) 2 [Mana Leech](https://web.archive.org/web/20020730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMana%5D+%5BLeech%5D) 2 [Hurricane](https://web.archive.org/web/20020730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHurricane%5D) 
-
-##### Black (6)
-
-3 [Andradite Leech](https://web.archive.org/web/20020730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAndradite%5D+%5BLeech%5D) 1 [Torture](https://web.archive.org/web/20020730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTorture%5D) 2 [Mana Leech](https://web.archive.org/web/20020730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMana%5D+%5BLeech%5D) 
-
-##### Red (1)
-
-1 [Goblin Bomb](https://web.archive.org/web/20020730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BBomb%5D) 
-
-##### Green (28)
-
-4 [Land Leeches](https://web.archive.org/web/20020730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLand%5D+%5BLeeches%5D) 1 [Spike Colony](https://web.archive.org/web/20020730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpike%5D+%5BColony%5D) 4 [Jade Leech](https://web.archive.org/web/20020730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJade%5D+%5BLeech%5D) 4 [Spike Feeder](https://web.archive.org/web/20020730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpike%5D+%5BFeeder%5D) 4 [Spike Weaver](https://web.archive.org/web/20020730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpike%5D+%5BWeaver%5D) 4 [Living Artifact](https://web.archive.org/web/20020730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLiving%5D+%5BArtifact%5D) 1 [Ley Line](https://web.archive.org/web/20020730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLey%5D+%5BLine%5D) 4 [Thoughtleech](https://web.archive.org/web/20020730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThoughtleech%5D) 2 [Hurricane](https://web.archive.org/web/20020730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHurricane%5D) 
-
-##### Multi colored (2)
-
-2 [Pernicious Deed](https://web.archive.org/web/20020730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPernicious%5D+%5BDeed%5D) 
-
-##### Colorless (38)
-
-2 [Rushwood Grove](https://web.archive.org/web/20020730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRushwood%5D+%5BGrove%5D) 2 [Subterranean Hangar](https://web.archive.org/web/20020730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSubterranean%5D+%5BHangar%5D) 4 [Gemstone Mine](https://web.archive.org/web/20020730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGemstone%5D+%5BMine%5D) 3 [Hickory Woodlot](https://web.archive.org/web/20020730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHickory%5D+%5BWoodlot%5D) 2 [Peat Bog](https://web.archive.org/web/20020730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPeat%5D+%5BBog%5D) 1 [City of Shadows](https://web.archive.org/web/20020730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCity%5D+%5Bof%5D+%5BShadows%5D) 7 [Forest](https://web.archive.org/web/20020730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 5 [Swamp](https://web.archive.org/web/20020730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 4 [Giant Fan](https://web.archive.org/web/20020730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGiant%5D+%5BFan%5D) 4 [Powder Keg](https://web.archive.org/web/20020730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPowder%5D+%5BKeg%5D) 1 [Serrated Arrows](https://web.archive.org/web/20020730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSerrated%5D+%5BArrows%5D) 1 [Tangle Wire](https://web.archive.org/web/20020730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTangle%5D+%5BWire%5D) 2 [Magma Mine](https://web.archive.org/web/20020730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMagma%5D+%5BMine%5D) 
-
-75 Cards 
-
-##### 1 (9)
-
-4 [Living Artifact](https://web.archive.org/web/20020730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLiving%5D+%5BArtifact%5D) 1 [Torture](https://web.archive.org/web/20020730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTorture%5D) 2 [Magma Mine](https://web.archive.org/web/20020730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMagma%5D+%5BMine%5D) 2 [Hurricane](https://web.archive.org/web/20020730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHurricane%5D) 
-
-##### 2 (9)
-
-4 [Powder Keg](https://web.archive.org/web/20020730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPowder%5D+%5BKeg%5D) 1 [Goblin Bomb](https://web.archive.org/web/20020730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BBomb%5D) 4 [Thoughtleech](https://web.archive.org/web/20020730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThoughtleech%5D) 
-
-##### 3 (16)
-
-4 [Land Leeches](https://web.archive.org/web/20020730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLand%5D+%5BLeeches%5D) 3 [Andradite Leech](https://web.archive.org/web/20020730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAndradite%5D+%5BLeech%5D) 4 [Spike Feeder](https://web.archive.org/web/20020730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpike%5D+%5BFeeder%5D) 1 [Tangle Wire](https://web.archive.org/web/20020730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTangle%5D+%5BWire%5D) 2 [Pernicious Deed](https://web.archive.org/web/20020730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPernicious%5D+%5BDeed%5D) 2 [Mana Leech](https://web.archive.org/web/20020730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMana%5D+%5BLeech%5D) 
-
-##### 4 (14)
-
-4 [Jade Leech](https://web.archive.org/web/20020730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJade%5D+%5BLeech%5D) 4 [Spike Weaver](https://web.archive.org/web/20020730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpike%5D+%5BWeaver%5D) 4 [Giant Fan](https://web.archive.org/web/20020730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGiant%5D+%5BFan%5D) 1 [Serrated Arrows](https://web.archive.org/web/20020730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSerrated%5D+%5BArrows%5D) 1 [Ley Line](https://web.archive.org/web/20020730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLey%5D+%5BLine%5D) 
-
-##### 5 (1)
-
-1 [Spike Colony](https://web.archive.org/web/20020730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpike%5D+%5BColony%5D) 
-
-49 Cards 
-
-##### Common (28)
-
-4 [Gemstone Mine](https://web.archive.org/web/20020730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGemstone%5D+%5BMine%5D) 3 [Hickory Woodlot](https://web.archive.org/web/20020730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHickory%5D+%5BWoodlot%5D) 2 [Peat Bog](https://web.archive.org/web/20020730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPeat%5D+%5BBog%5D) 7 [Forest](https://web.archive.org/web/20020730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 5 [Swamp](https://web.archive.org/web/20020730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 4 [Land Leeches](https://web.archive.org/web/20020730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLand%5D+%5BLeeches%5D) 1 [Spike Colony](https://web.archive.org/web/20020730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpike%5D+%5BColony%5D) 1 [Serrated Arrows](https://web.archive.org/web/20020730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSerrated%5D+%5BArrows%5D) 1 [Torture](https://web.archive.org/web/20020730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTorture%5D) 
-
-##### Uncommon (17)
-
-2 [Rushwood Grove](https://web.archive.org/web/20020730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRushwood%5D+%5BGrove%5D) 2 [Subterranean Hangar](https://web.archive.org/web/20020730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSubterranean%5D+%5BHangar%5D) 4 [Spike Feeder](https://web.archive.org/web/20020730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpike%5D+%5BFeeder%5D) 1 [Ley Line](https://web.archive.org/web/20020730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLey%5D+%5BLine%5D) 2 [Magma Mine](https://web.archive.org/web/20020730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMagma%5D+%5BMine%5D) 4 [Thoughtleech](https://web.archive.org/web/20020730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThoughtleech%5D) 2 [Mana Leech](https://web.archive.org/web/20020730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMana%5D+%5BLeech%5D) 
-
-##### Rare (29)
-
-1 [City of Shadows](https://web.archive.org/web/20020730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCity%5D+%5Bof%5D+%5BShadows%5D) 3 [Andradite Leech](https://web.archive.org/web/20020730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAndradite%5D+%5BLeech%5D) 4 [Jade Leech](https://web.archive.org/web/20020730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJade%5D+%5BLeech%5D) 4 [Spike Weaver](https://web.archive.org/web/20020730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpike%5D+%5BWeaver%5D) 4 [Giant Fan](https://web.archive.org/web/20020730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGiant%5D+%5BFan%5D) 4 [Powder Keg](https://web.archive.org/web/20020730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPowder%5D+%5BKeg%5D) 4 [Living Artifact](https://web.archive.org/web/20020730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLiving%5D+%5BArtifact%5D) 1 [Goblin Bomb](https://web.archive.org/web/20020730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BBomb%5D) 2 [Pernicious Deed](https://web.archive.org/web/20020730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPernicious%5D+%5BDeed%5D) 2 [Hurricane](https://web.archive.org/web/20020730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHurricane%5D) 
-
-##### Mythic (1)
-
-1 [Tangle Wire](https://web.archive.org/web/20020730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTangle%5D+%5BWire%5D) 
-
-75 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Rushwood+Grove)
-
-[Deal Another Hand](https://web.archive.org/web/20020730000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Hickory+Woodlot)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Powder+Keg)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Andradite+Leech)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Gemstone+Mine)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Andradite+Leech)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Land+Leeches)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Spike+Weaver)
-
-a:27:{i:0;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Rushwood Grove";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Subterranean Hangar";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Gemstone Mine";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Hickory Woodlot";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Peat Bog";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"City of Shadows";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"7";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Forest";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"5";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:5:"Swamp";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Land Leeches";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Andradite Leech";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Spike Colony";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Jade Leech";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Spike Feeder";s:22:"field\_card\_image\_front";a:0:{}}}i:13;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Spike Weaver";s:22:"field\_card\_image\_front";a:0:{}}}i:14;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Giant Fan";s:22:"field\_card\_image\_front";a:0:{}}}i:15;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Powder Keg";s:22:"field\_card\_image\_front";a:0:{}}}i:16;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Living Artifact";s:22:"field\_card\_image\_front";a:0:{}}}i:17;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Serrated Arrows";s:22:"field\_card\_image\_front";a:0:{}}}i:18;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Tangle Wire";s:22:"field\_card\_image\_front";a:0:{}}}i:19;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Ley Line";s:22:"field\_card\_image\_front";a:0:{}}}i:20;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:7:"Torture";s:22:"field\_card\_image\_front";a:0:{}}}i:21;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Goblin Bomb";s:22:"field\_card\_image\_front";a:0:{}}}i:22;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Magma Mine";s:22:"field\_card\_image\_front";a:0:{}}}i:23;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Pernicious Deed";s:22:"field\_card\_image\_front";a:0:{}}}i:24;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Thoughtleech";s:22:"field\_card\_image\_front";a:0:{}}}i:25;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Mana Leech";s:22:"field\_card\_image\_front";a:0:{}}}i:26;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Hurricane";s:22:"field\_card\_image\_front";a:0:{}}}} 
+<section class="archive-deck" data-deck id="spike_leeches_fansdeq">
+<h2>Spike Lee(ches) Fans.deq</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (20)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLand%5D+%5BLeeches%5D">Land Leeches</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAndradite%5D+%5BLeech%5D">Andradite Leech</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpike%5D+%5BColony%5D">Spike Colony</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJade%5D+%5BLeech%5D">Jade Leech</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpike%5D+%5BFeeder%5D">Spike Feeder</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpike%5D+%5BWeaver%5D">Spike Weaver</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (10)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGiant%5D+%5BFan%5D">Giant Fan</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPowder%5D+%5BKeg%5D">Powder Keg</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSerrated%5D+%5BArrows%5D">Serrated Arrows</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTangle%5D+%5BWire%5D">Tangle Wire</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMagma%5D+%5BMine%5D">Magma Mine</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (4)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLiving%5D+%5BArtifact%5D">Living Artifact</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLey%5D+%5BLine%5D">Ley Line</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTorture%5D">Torture</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BBomb%5D">Goblin Bomb</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (26)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRushwood%5D+%5BGrove%5D">Rushwood Grove</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSubterranean%5D+%5BHangar%5D">Subterranean Hangar</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGemstone%5D+%5BMine%5D">Gemstone Mine</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHickory%5D+%5BWoodlot%5D">Hickory Woodlot</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPeat%5D+%5BBog%5D">Peat Bog</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCity%5D+%5Bof%5D+%5BShadows%5D">City of Shadows</a></li>
+<li data-quantity="7"><span class="archive-deck-quantity">7</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D">Forest</a></li>
+<li data-quantity="5"><span class="archive-deck-quantity">5</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D">Swamp</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (15)</h3>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPowder%5D+%5BKeg%5D">Powder Keg</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLiving%5D+%5BArtifact%5D">Living Artifact</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPernicious%5D+%5BDeed%5D">Pernicious Deed</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThoughtleech%5D">Thoughtleech</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMana%5D+%5BLeech%5D">Mana Leech</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHurricane%5D">Hurricane</a></li>
+</ul>
+</div>
+</div>
+</div>
+</section>
 
 **Bottom Line:** Where *Unglued* succeeded was in showing us that the folks in Wizards can laugh at themselves and the wider **Magic** community ([Look at Me, I'm the DCI](https://web.archive.org/web/20020730000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Look+at+Me%2C+I%27m+the+DCI); [Timmy, Power Gamer](https://web.archive.org/web/20020730000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Timmy%2C+Power+Gamer); and [Sex Appeal](https://web.archive.org/web/20020730000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sex+Appeal)). *Unglued* is the sort of expansion your group should occasionally allow, in a structured way: "*Unglued* Night," or that sort of thing. Otherwise, many players may find the effects too random to enjoy night after night. The card backs are "normal," so sleeves are not necessary (but use them anyway on the token and land cards, whenever you play them!).
 

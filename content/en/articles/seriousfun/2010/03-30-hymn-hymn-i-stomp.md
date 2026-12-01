@@ -153,109 +153,53 @@ Khalni Hydra isn't just a warm hug and protective beatstick; it's a lean, mean, 
 
 Having a few green creatures out there is easier than ever these days, and being rewarded for something I was planning to be doing anyway seems like a fine idea!
 
-#### The Proposition
-
-##### 
-
- ![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Planeswalker (3)
-
-3 [Garruk Wildspeaker](https://web.archive.org/web/20100330000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGarruk%5D+%5BWildspeaker%5D) 
-
-##### Creature (16)
-
-4 [Llanowar Elves](https://web.archive.org/web/20100330000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLlanowar%5D+%5BElves%5D) 4 [Greenweaver Druid](https://web.archive.org/web/20100330000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGreenweaver%5D+%5BDruid%5D) 4 [Wolfbriar Elemental](https://web.archive.org/web/20100330000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWolfbriar%5D+%5BElemental%5D) 4 [Khalni Hydra](https://web.archive.org/web/20100330000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKhalni%5D+%5BHydra%5D) 
-
-##### Sorcery (11)
-
-4 [Bestial Menace](https://web.archive.org/web/20100330000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBestial%5D+%5BMenace%5D) 4 [Rampant Growth](https://web.archive.org/web/20100330000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRampant%5D+%5BGrowth%5D) 3 [Overrun](https://web.archive.org/web/20100330000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOverrun%5D) 
-
-##### Instant (6)
-
-3 [Harrow](https://web.archive.org/web/20100330000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHarrow%5D) 3 [Cobra Trap](https://web.archive.org/web/20100330000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCobra%5D+%5BTrap%5D) 
-
-##### Land (24)
-
-4 [Khalni Garden](https://web.archive.org/web/20100330000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKhalni%5D+%5BGarden%5D) 20 [Forest](https://web.archive.org/web/20100330000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 
-
-60 Cards 
-
-##### Green (36)
-
-4 [Llanowar Elves](https://web.archive.org/web/20100330000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLlanowar%5D+%5BElves%5D) 4 [Greenweaver Druid](https://web.archive.org/web/20100330000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGreenweaver%5D+%5BDruid%5D) 4 [Wolfbriar Elemental](https://web.archive.org/web/20100330000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWolfbriar%5D+%5BElemental%5D) 4 [Khalni Hydra](https://web.archive.org/web/20100330000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKhalni%5D+%5BHydra%5D) 4 [Bestial Menace](https://web.archive.org/web/20100330000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBestial%5D+%5BMenace%5D) 4 [Rampant Growth](https://web.archive.org/web/20100330000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRampant%5D+%5BGrowth%5D) 3 [Harrow](https://web.archive.org/web/20100330000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHarrow%5D) 3 [Overrun](https://web.archive.org/web/20100330000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOverrun%5D) 3 [Garruk Wildspeaker](https://web.archive.org/web/20100330000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGarruk%5D+%5BWildspeaker%5D) 3 [Cobra Trap](https://web.archive.org/web/20100330000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCobra%5D+%5BTrap%5D) 
-
-##### Colorless (24)
-
-4 [Khalni Garden](https://web.archive.org/web/20100330000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKhalni%5D+%5BGarden%5D) 20 [Forest](https://web.archive.org/web/20100330000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 
-
-60 Cards 
-
-##### 1 (4)
-
-4 [Llanowar Elves](https://web.archive.org/web/20100330000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLlanowar%5D+%5BElves%5D) 
-
-##### 2 (4)
-
-4 [Rampant Growth](https://web.archive.org/web/20100330000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRampant%5D+%5BGrowth%5D) 
-
-##### 3 (7)
-
-4 [Greenweaver Druid](https://web.archive.org/web/20100330000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGreenweaver%5D+%5BDruid%5D) 3 [Harrow](https://web.archive.org/web/20100330000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHarrow%5D) 
-
-##### 4 (7)
-
-4 [Wolfbriar Elemental](https://web.archive.org/web/20100330000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWolfbriar%5D+%5BElemental%5D) 3 [Garruk Wildspeaker](https://web.archive.org/web/20100330000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGarruk%5D+%5BWildspeaker%5D) 
-
-##### 5 (7)
-
-4 [Bestial Menace](https://web.archive.org/web/20100330000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBestial%5D+%5BMenace%5D) 3 [Overrun](https://web.archive.org/web/20100330000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOverrun%5D) 
-
-##### 6 (3)
-
-3 [Cobra Trap](https://web.archive.org/web/20100330000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCobra%5D+%5BTrap%5D) 
-
-##### 8 (4)
-
-4 [Khalni Hydra](https://web.archive.org/web/20100330000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKhalni%5D+%5BHydra%5D) 
-
-36 Cards 
-
-##### Common (35)
-
-4 [Khalni Garden](https://web.archive.org/web/20100330000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKhalni%5D+%5BGarden%5D) 20 [Forest](https://web.archive.org/web/20100330000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 4 [Llanowar Elves](https://web.archive.org/web/20100330000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLlanowar%5D+%5BElves%5D) 4 [Rampant Growth](https://web.archive.org/web/20100330000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRampant%5D+%5BGrowth%5D) 3 [Harrow](https://web.archive.org/web/20100330000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHarrow%5D) 
-
-##### Uncommon (14)
-
-4 [Greenweaver Druid](https://web.archive.org/web/20100330000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGreenweaver%5D+%5BDruid%5D) 4 [Bestial Menace](https://web.archive.org/web/20100330000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBestial%5D+%5BMenace%5D) 3 [Overrun](https://web.archive.org/web/20100330000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOverrun%5D) 3 [Cobra Trap](https://web.archive.org/web/20100330000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCobra%5D+%5BTrap%5D) 
-
-##### Rare (4)
-
-4 [Wolfbriar Elemental](https://web.archive.org/web/20100330000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWolfbriar%5D+%5BElemental%5D) 
-
-##### Mythic (7)
-
-4 [Khalni Hydra](https://web.archive.org/web/20100330000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKhalni%5D+%5BHydra%5D) 3 [Garruk Wildspeaker](https://web.archive.org/web/20100330000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGarruk%5D+%5BWildspeaker%5D) 
-
-60 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Khalni+Garden)
-
-[Deal Another Hand](https://web.archive.org/web/20100330000000/http://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Cobra+Trap)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Rampant+Growth)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Overrun)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Rampant+Growth)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Harrow)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Llanowar+Elves)
-
-a:12:{i:0;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Khalni Garden";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"20";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Forest";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Llanowar Elves";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Greenweaver Druid";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Wolfbriar Elemental";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Khalni Hydra";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Bestial Menace";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Rampant Growth";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Harrow";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:7:"Overrun";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:12:"planeswalker";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Garruk Wildspeaker";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Cobra Trap";s:22:"field\_card\_image\_front";a:0:{}}}} 
+<section class="archive-deck" data-deck id="the_proposition">
+<h2>The Proposition</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Planeswalker (3)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGarruk%5D+%5BWildspeaker%5D">Garruk Wildspeaker</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Creature (16)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLlanowar%5D+%5BElves%5D">Llanowar Elves</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGreenweaver%5D+%5BDruid%5D">Greenweaver Druid</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWolfbriar%5D+%5BElemental%5D">Wolfbriar Elemental</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKhalni%5D+%5BHydra%5D">Khalni Hydra</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (11)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBestial%5D+%5BMenace%5D">Bestial Menace</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRampant%5D+%5BGrowth%5D">Rampant Growth</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOverrun%5D">Overrun</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (6)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHarrow%5D">Harrow</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCobra%5D+%5BTrap%5D">Cobra Trap</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (24)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKhalni%5D+%5BGarden%5D">Khalni Garden</a></li>
+<li data-quantity="20"><span class="archive-deck-quantity">20</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D">Forest</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
   
 
@@ -283,109 +227,56 @@ Let's see: a five-mana enchantment that can make seven Saprolings the moment it 
 
 For those of you at home counting that's 17 offensive damage as early as turn five. Seems okay I guess.
 
-#### Mean Green Offensive Machine
-
-##### 
-
- ![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Planeswalker (3)
-
-3 [Garruk Wildspeaker](https://web.archive.org/web/20100330000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGarruk%5D+%5BWildspeaker%5D) 
-
-##### Creature (16)
-
-4 [Elvish Warrior](https://web.archive.org/web/20100330000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElvish%5D+%5BWarrior%5D) 4 [Nissa's Chosen](https://web.archive.org/web/20100330000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNissa%5D+%5BChosen%5D) 4 [Leatherback Baloth](https://web.archive.org/web/20100330000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLeatherback%5D+%5BBaloth%5D) 4 [Khalni Hydra](https://web.archive.org/web/20100330000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKhalni%5D+%5BHydra%5D) 
-
-##### Instant (3)
-
-3 [Crop Rotation](https://web.archive.org/web/20100330000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrop%5D+%5BRotation%5D) 
-
-##### Enchantment (8)
-
-4 [Saproling Burst](https://web.archive.org/web/20100330000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSaproling%5D+%5BBurst%5D) 4 [Fires of Yavimaya](https://web.archive.org/web/20100330000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFires%5D+%5Bof%5D+%5BYavimaya%5D) 
-
-##### Land (26)
-
-2 [Winding Canyons](https://web.archive.org/web/20100330000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWinding%5D+%5BCanyons%5D) 4 [Oran-Rief, the Vastwood](https://web.archive.org/web/20100330000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOran-Rief,%5D+%5Bthe%5D+%5BVastwood%5D) 4 [Khalni Garden](https://web.archive.org/web/20100330000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKhalni%5D+%5BGarden%5D) 4 [Taiga](https://web.archive.org/web/20100330000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTaiga%5D) 4 [Stomping Ground](https://web.archive.org/web/20100330000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStomping%5D+%5BGround%5D) 4 [Fire-Lit Thicket](https://web.archive.org/web/20100330000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFire-Lit%5D+%5BThicket%5D) 4 [Forest](https://web.archive.org/web/20100330000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 
-
-56 Cards 
-
-##### Green (26)
-
-4 [Elvish Warrior](https://web.archive.org/web/20100330000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElvish%5D+%5BWarrior%5D) 4 [Nissa's Chosen](https://web.archive.org/web/20100330000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNissa%5D+%5BChosen%5D) 4 [Leatherback Baloth](https://web.archive.org/web/20100330000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLeatherback%5D+%5BBaloth%5D) 4 [Khalni Hydra](https://web.archive.org/web/20100330000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKhalni%5D+%5BHydra%5D) 4 [Saproling Burst](https://web.archive.org/web/20100330000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSaproling%5D+%5BBurst%5D) 3 [Crop Rotation](https://web.archive.org/web/20100330000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrop%5D+%5BRotation%5D) 3 [Garruk Wildspeaker](https://web.archive.org/web/20100330000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGarruk%5D+%5BWildspeaker%5D) 
-
-##### Multi colored (4)
-
-4 [Fires of Yavimaya](https://web.archive.org/web/20100330000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFires%5D+%5Bof%5D+%5BYavimaya%5D) 
-
-##### Colorless (26)
-
-2 [Winding Canyons](https://web.archive.org/web/20100330000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWinding%5D+%5BCanyons%5D) 4 [Oran-Rief, the Vastwood](https://web.archive.org/web/20100330000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOran-Rief,%5D+%5Bthe%5D+%5BVastwood%5D) 4 [Khalni Garden](https://web.archive.org/web/20100330000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKhalni%5D+%5BGarden%5D) 4 [Taiga](https://web.archive.org/web/20100330000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTaiga%5D) 4 [Stomping Ground](https://web.archive.org/web/20100330000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStomping%5D+%5BGround%5D) 4 [Fire-Lit Thicket](https://web.archive.org/web/20100330000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFire-Lit%5D+%5BThicket%5D) 4 [Forest](https://web.archive.org/web/20100330000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 
-
-56 Cards 
-
-##### 1 (3)
-
-3 [Crop Rotation](https://web.archive.org/web/20100330000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrop%5D+%5BRotation%5D) 
-
-##### 2 (8)
-
-4 [Elvish Warrior](https://web.archive.org/web/20100330000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElvish%5D+%5BWarrior%5D) 4 [Nissa's Chosen](https://web.archive.org/web/20100330000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNissa%5D+%5BChosen%5D) 
-
-##### 3 (8)
-
-4 [Leatherback Baloth](https://web.archive.org/web/20100330000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLeatherback%5D+%5BBaloth%5D) 4 [Fires of Yavimaya](https://web.archive.org/web/20100330000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFires%5D+%5Bof%5D+%5BYavimaya%5D) 
-
-##### 4 (3)
-
-3 [Garruk Wildspeaker](https://web.archive.org/web/20100330000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGarruk%5D+%5BWildspeaker%5D) 
-
-##### 5 (4)
-
-4 [Saproling Burst](https://web.archive.org/web/20100330000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSaproling%5D+%5BBurst%5D) 
-
-##### 8 (4)
-
-4 [Khalni Hydra](https://web.archive.org/web/20100330000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKhalni%5D+%5BHydra%5D) 
-
-30 Cards 
-
-##### Common (19)
-
-4 [Khalni Garden](https://web.archive.org/web/20100330000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKhalni%5D+%5BGarden%5D) 4 [Forest](https://web.archive.org/web/20100330000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 4 [Elvish Warrior](https://web.archive.org/web/20100330000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElvish%5D+%5BWarrior%5D) 4 [Nissa's Chosen](https://web.archive.org/web/20100330000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNissa%5D+%5BChosen%5D) 3 [Crop Rotation](https://web.archive.org/web/20100330000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrop%5D+%5BRotation%5D) 
-
-##### Uncommon (8)
-
-4 [Leatherback Baloth](https://web.archive.org/web/20100330000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLeatherback%5D+%5BBaloth%5D) 4 [Fires of Yavimaya](https://web.archive.org/web/20100330000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFires%5D+%5Bof%5D+%5BYavimaya%5D) 
-
-##### Rare (14)
-
-2 [Winding Canyons](https://web.archive.org/web/20100330000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWinding%5D+%5BCanyons%5D) 4 [Oran-Rief, the Vastwood](https://web.archive.org/web/20100330000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOran-Rief,%5D+%5Bthe%5D+%5BVastwood%5D) 4 [Taiga](https://web.archive.org/web/20100330000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTaiga%5D) 4 [Saproling Burst](https://web.archive.org/web/20100330000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSaproling%5D+%5BBurst%5D) 
-
-##### Mythic (15)
-
-4 [Stomping Ground](https://web.archive.org/web/20100330000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStomping%5D+%5BGround%5D) 4 [Fire-Lit Thicket](https://web.archive.org/web/20100330000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFire-Lit%5D+%5BThicket%5D) 4 [Khalni Hydra](https://web.archive.org/web/20100330000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKhalni%5D+%5BHydra%5D) 3 [Garruk Wildspeaker](https://web.archive.org/web/20100330000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGarruk%5D+%5BWildspeaker%5D) 
-
-56 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Winding+Canyons)
-
-[Deal Another Hand](https://web.archive.org/web/20100330000000/http://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Fire-Lit+Thicket)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Oran-Rief%2C+the+Vastwood)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Elvish+Warrior)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Oran-Rief%2C+the+Vastwood)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Saproling+Burst)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Taiga)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Khalni+Hydra)
-
-a:15:{i:0;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Winding Canyons";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:23:"Oran-Rief, the Vastwood";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Khalni Garden";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:5:"Taiga";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Stomping Ground";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Fire-Lit Thicket";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Forest";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Elvish Warrior";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Nissa's Chosen";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Leatherback Baloth";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Khalni Hydra";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Saproling Burst";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Fires of Yavimaya";s:22:"field\_card\_image\_front";a:0:{}}}i:13;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Crop Rotation";s:22:"field\_card\_image\_front";a:0:{}}}i:14;O:8:"stdClass":3:{s:4:"type";s:12:"planeswalker";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Garruk Wildspeaker";s:22:"field\_card\_image\_front";a:0:{}}}} 
+<section class="archive-deck" data-deck id="mean_green_offensive_machine">
+<h2>Mean Green Offensive Machine</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (56)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Planeswalker (3)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGarruk%5D+%5BWildspeaker%5D">Garruk Wildspeaker</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Creature (16)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElvish%5D+%5BWarrior%5D">Elvish Warrior</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNissa%5D+%5BChosen%5D">Nissa's Chosen</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLeatherback%5D+%5BBaloth%5D">Leatherback Baloth</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKhalni%5D+%5BHydra%5D">Khalni Hydra</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (3)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrop%5D+%5BRotation%5D">Crop Rotation</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (8)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSaproling%5D+%5BBurst%5D">Saproling Burst</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFires%5D+%5Bof%5D+%5BYavimaya%5D">Fires of Yavimaya</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (26)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWinding%5D+%5BCanyons%5D">Winding Canyons</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOran-Rief,%5D+%5Bthe%5D+%5BVastwood%5D">Oran-Rief, the Vastwood</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKhalni%5D+%5BGarden%5D">Khalni Garden</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTaiga%5D">Taiga</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStomping%5D+%5BGround%5D">Stomping Ground</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFire-Lit%5D+%5BThicket%5D">Fire-Lit Thicket</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D">Forest</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
   
 

@@ -75,201 +75,116 @@ We've kept the lists secret while we went through previews, but now that the ent
 
 ![](http://media.wizards.com/images/magic/daily/arcana/arc20140707_cp.jpg)
 
-#### Fate
-
-##### 
-
- ![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (22)
-
-1 [Hypnotic Siren](https://web.archive.org/web/20140707000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHypnotic%5D+%5BSiren%5D) 2 [Leafcrown Dryad](https://web.archive.org/web/20140707000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLeafcrown%5D+%5BDryad%5D) 2 [Omenspeaker](https://web.archive.org/web/20140707000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOmenspeaker%5D) 3 [Vaporkin](https://web.archive.org/web/20140707000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVaporkin%5D) 3 [Kiora's Follower](https://web.archive.org/web/20140707000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKiora%5D+%5BFollower%5D) 2 [Frost Lynx](https://web.archive.org/web/20140707000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFrost%5D+%5BLynx%5D) 2 [Nimbus Naiad](https://web.archive.org/web/20140707000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNimbus%5D+%5BNaiad%5D) 2 [Thassa's Emissary](https://web.archive.org/web/20140707000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThassa%5D+%5BEmissary%5D) 3 [Horizon Chimera](https://web.archive.org/web/20140707000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHorizon%5D+%5BChimera%5D) 1 [Prognostic Sphinx](https://web.archive.org/web/20140707000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPrognostic%5D+%5BSphinx%5D) 1 [Prophet of Kruphix](https://web.archive.org/web/20140707000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BProphet%5D+%5Bof%5D+%5BKruphix%5D) 
-
-##### Sorcery (3)
-
-2 [Divination](https://web.archive.org/web/20140707000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDivination%5D) 1 [Curse of the Swine](https://web.archive.org/web/20140707000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCurse%5D+%5Bof%5D+%5Bthe%5D+%5BSwine%5D) 
-
-##### Instant (8)
-
-2 [Negate](https://web.archive.org/web/20140707000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNegate%5D) 1 [Voyage's End](https://web.archive.org/web/20140707000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVoyage%5D+%5BEnd%5D) 2 [Griptide](https://web.archive.org/web/20140707000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGriptide%5D) 1 [Ætherspouts](https://web.archive.org/web/20140707000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%C3%86therspouts%5D) 2 [Jace's Ingenuity](https://web.archive.org/web/20140707000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJace%5D+%5BIngenuity%5D) 
-
-##### Enchantment (2)
-
-2 [Pin to the Earth](https://web.archive.org/web/20140707000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPin%5D+%5Bto%5D+%5Bthe%5D+%5BEarth%5D) 
-
-##### Land (25)
-
-7 [Forest](https://web.archive.org/web/20140707000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 17 [Island](https://web.archive.org/web/20140707000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 1 [Temple of Mystery](https://web.archive.org/web/20140707000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTemple%5D+%5Bof%5D+%5BMystery%5D) 
-
-60 Cards 
-
-##### Blue (26)
-
-1 [Hypnotic Siren](https://web.archive.org/web/20140707000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHypnotic%5D+%5BSiren%5D) 2 [Omenspeaker](https://web.archive.org/web/20140707000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOmenspeaker%5D) 3 [Vaporkin](https://web.archive.org/web/20140707000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVaporkin%5D) 2 [Frost Lynx](https://web.archive.org/web/20140707000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFrost%5D+%5BLynx%5D) 2 [Nimbus Naiad](https://web.archive.org/web/20140707000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNimbus%5D+%5BNaiad%5D) 2 [Thassa's Emissary](https://web.archive.org/web/20140707000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThassa%5D+%5BEmissary%5D) 2 [Negate](https://web.archive.org/web/20140707000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNegate%5D) 2 [Pin to the Earth](https://web.archive.org/web/20140707000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPin%5D+%5Bto%5D+%5Bthe%5D+%5BEarth%5D) 1 [Voyage's End](https://web.archive.org/web/20140707000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVoyage%5D+%5BEnd%5D) 2 [Divination](https://web.archive.org/web/20140707000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDivination%5D) 2 [Griptide](https://web.archive.org/web/20140707000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGriptide%5D) 1 [Ætherspouts](https://web.archive.org/web/20140707000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%C3%86therspouts%5D) 2 [Jace's Ingenuity](https://web.archive.org/web/20140707000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJace%5D+%5BIngenuity%5D) 1 [Curse of the Swine](https://web.archive.org/web/20140707000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCurse%5D+%5Bof%5D+%5Bthe%5D+%5BSwine%5D) 1 [Prognostic Sphinx](https://web.archive.org/web/20140707000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPrognostic%5D+%5BSphinx%5D) 
-
-##### Green (2)
-
-2 [Leafcrown Dryad](https://web.archive.org/web/20140707000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLeafcrown%5D+%5BDryad%5D) 
-
-##### Multi colored (7)
-
-3 [Kiora's Follower](https://web.archive.org/web/20140707000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKiora%5D+%5BFollower%5D) 3 [Horizon Chimera](https://web.archive.org/web/20140707000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHorizon%5D+%5BChimera%5D) 1 [Prophet of Kruphix](https://web.archive.org/web/20140707000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BProphet%5D+%5Bof%5D+%5BKruphix%5D) 
-
-##### Colorless (25)
-
-7 [Forest](https://web.archive.org/web/20140707000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 17 [Island](https://web.archive.org/web/20140707000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 1 [Temple of Mystery](https://web.archive.org/web/20140707000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTemple%5D+%5Bof%5D+%5BMystery%5D) 
-
-60 Cards 
-
-##### 1 (1)
-
-1 [Hypnotic Siren](https://web.archive.org/web/20140707000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHypnotic%5D+%5BSiren%5D) 
-
-##### 2 (16)
-
-2 [Leafcrown Dryad](https://web.archive.org/web/20140707000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLeafcrown%5D+%5BDryad%5D) 2 [Omenspeaker](https://web.archive.org/web/20140707000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOmenspeaker%5D) 3 [Vaporkin](https://web.archive.org/web/20140707000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVaporkin%5D) 3 [Kiora's Follower](https://web.archive.org/web/20140707000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKiora%5D+%5BFollower%5D) 2 [Negate](https://web.archive.org/web/20140707000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNegate%5D) 2 [Pin to the Earth](https://web.archive.org/web/20140707000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPin%5D+%5Bto%5D+%5Bthe%5D+%5BEarth%5D) 1 [Voyage's End](https://web.archive.org/web/20140707000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVoyage%5D+%5BEnd%5D) 1 [Curse of the Swine](https://web.archive.org/web/20140707000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCurse%5D+%5Bof%5D+%5Bthe%5D+%5BSwine%5D) 
-
-##### 3 (6)
-
-2 [Frost Lynx](https://web.archive.org/web/20140707000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFrost%5D+%5BLynx%5D) 2 [Nimbus Naiad](https://web.archive.org/web/20140707000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNimbus%5D+%5BNaiad%5D) 2 [Divination](https://web.archive.org/web/20140707000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDivination%5D) 
-
-##### 4 (7)
-
-2 [Thassa's Emissary](https://web.archive.org/web/20140707000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThassa%5D+%5BEmissary%5D) 3 [Horizon Chimera](https://web.archive.org/web/20140707000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHorizon%5D+%5BChimera%5D) 2 [Griptide](https://web.archive.org/web/20140707000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGriptide%5D) 
-
-##### 5 (5)
-
-1 [Ætherspouts](https://web.archive.org/web/20140707000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%C3%86therspouts%5D) 2 [Jace's Ingenuity](https://web.archive.org/web/20140707000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJace%5D+%5BIngenuity%5D) 1 [Prognostic Sphinx](https://web.archive.org/web/20140707000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPrognostic%5D+%5BSphinx%5D) 1 [Prophet of Kruphix](https://web.archive.org/web/20140707000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BProphet%5D+%5Bof%5D+%5BKruphix%5D) 
-
-35 Cards 
-
-##### Common (44)
-
-2 [Leafcrown Dryad](https://web.archive.org/web/20140707000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLeafcrown%5D+%5BDryad%5D) 2 [Omenspeaker](https://web.archive.org/web/20140707000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOmenspeaker%5D) 3 [Vaporkin](https://web.archive.org/web/20140707000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVaporkin%5D) 2 [Frost Lynx](https://web.archive.org/web/20140707000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFrost%5D+%5BLynx%5D) 2 [Nimbus Naiad](https://web.archive.org/web/20140707000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNimbus%5D+%5BNaiad%5D) 7 [Forest](https://web.archive.org/web/20140707000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 17 [Island](https://web.archive.org/web/20140707000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 2 [Negate](https://web.archive.org/web/20140707000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNegate%5D) 2 [Pin to the Earth](https://web.archive.org/web/20140707000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPin%5D+%5Bto%5D+%5Bthe%5D+%5BEarth%5D) 1 [Voyage's End](https://web.archive.org/web/20140707000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVoyage%5D+%5BEnd%5D) 2 [Divination](https://web.archive.org/web/20140707000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDivination%5D) 2 [Griptide](https://web.archive.org/web/20140707000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGriptide%5D) 
-
-##### Uncommon (10)
-
-3 [Kiora's Follower](https://web.archive.org/web/20140707000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKiora%5D+%5BFollower%5D) 2 [Thassa's Emissary](https://web.archive.org/web/20140707000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThassa%5D+%5BEmissary%5D) 3 [Horizon Chimera](https://web.archive.org/web/20140707000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHorizon%5D+%5BChimera%5D) 2 [Jace's Ingenuity](https://web.archive.org/web/20140707000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJace%5D+%5BIngenuity%5D) 
-
-##### Rare (6)
-
-1 [Hypnotic Siren](https://web.archive.org/web/20140707000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHypnotic%5D+%5BSiren%5D) 1 [Ætherspouts](https://web.archive.org/web/20140707000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%C3%86therspouts%5D) 1 [Curse of the Swine](https://web.archive.org/web/20140707000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCurse%5D+%5Bof%5D+%5Bthe%5D+%5BSwine%5D) 1 [Temple of Mystery](https://web.archive.org/web/20140707000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTemple%5D+%5Bof%5D+%5BMystery%5D) 1 [Prognostic Sphinx](https://web.archive.org/web/20140707000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPrognostic%5D+%5BSphinx%5D) 1 [Prophet of Kruphix](https://web.archive.org/web/20140707000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BProphet%5D+%5Bof%5D+%5BKruphix%5D) 
-
-60 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Hypnotic+Siren)
-
-[Deal Another Hand](https://web.archive.org/web/20140707000000/http://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Horizon+Chimera)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Thassa%27s+Emissary)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Thassa%27s+Emissary)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Prognostic+Sphinx)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Divination)
-
-#### Fury
-
-##### 
-
- ![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (28)
-
-4 [Elvish Mystic](https://web.archive.org/web/20140707000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElvish%5D+%5BMystic%5D) 2 [Generator Servant](https://web.archive.org/web/20140707000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGenerator%5D+%5BServant%5D) 2 [Voyaging Satyr](https://web.archive.org/web/20140707000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVoyaging%5D+%5BSatyr%5D) 1 [Nessian Courser](https://web.archive.org/web/20140707000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNessian%5D+%5BCourser%5D) 2 [Reclamation Sage](https://web.archive.org/web/20140707000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReclamation%5D+%5BSage%5D) 1 [Courser of Kruphix](https://web.archive.org/web/20140707000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCourser%5D+%5Bof%5D+%5BKruphix%5D) 2 [Ill-Tempered Cyclops](https://web.archive.org/web/20140707000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIll-Tempered%5D+%5BCyclops%5D) 3 [Karametra's Acolyte](https://web.archive.org/web/20140707000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKarametra%5D+%5BAcolyte%5D) 3 [Nylea's Disciple](https://web.archive.org/web/20140707000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNylea%5D+%5BDisciple%5D) 3 [Nessian Game Warden](https://web.archive.org/web/20140707000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNessian%5D+%5BGame%5D+%5BWarden%5D) 1 [Arbor Colossus](https://web.archive.org/web/20140707000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArbor%5D+%5BColossus%5D) 2 [Nemesis of Mortals](https://web.archive.org/web/20140707000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNemesis%5D+%5Bof%5D+%5BMortals%5D) 1 [Genesis Hydra](https://web.archive.org/web/20140707000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGenesis%5D+%5BHydra%5D) 1 [Hydra Broodmaster](https://web.archive.org/web/20140707000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHydra%5D+%5BBroodmaster%5D) 
-
-##### Instant (6)
-
-2 [Lightning Strike](https://web.archive.org/web/20140707000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLightning%5D+%5BStrike%5D) 2 [Plummet](https://web.archive.org/web/20140707000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlummet%5D) 1 [Boulderfall](https://web.archive.org/web/20140707000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBoulderfall%5D) 1 [Fated Intervention](https://web.archive.org/web/20140707000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFated%5D+%5BIntervention%5D) 
-
-##### Enchantment (1)
-
-1 [Font of Fertility](https://web.archive.org/web/20140707000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFont%5D+%5Bof%5D+%5BFertility%5D) 
-
-##### Land (25)
-
-8 [Mountain](https://web.archive.org/web/20140707000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 16 [Forest](https://web.archive.org/web/20140707000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 1 [Nykthos, Shrine to Nyx](https://web.archive.org/web/20140707000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNykthos,%5D+%5BShrine%5D+%5Bto%5D+%5BNyx%5D) 
-
-60 Cards 
-
-##### Red (7)
-
-2 [Generator Servant](https://web.archive.org/web/20140707000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGenerator%5D+%5BServant%5D) 2 [Ill-Tempered Cyclops](https://web.archive.org/web/20140707000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIll-Tempered%5D+%5BCyclops%5D) 2 [Lightning Strike](https://web.archive.org/web/20140707000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLightning%5D+%5BStrike%5D) 1 [Boulderfall](https://web.archive.org/web/20140707000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBoulderfall%5D) 
-
-##### Green (28)
-
-4 [Elvish Mystic](https://web.archive.org/web/20140707000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElvish%5D+%5BMystic%5D) 2 [Voyaging Satyr](https://web.archive.org/web/20140707000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVoyaging%5D+%5BSatyr%5D) 1 [Nessian Courser](https://web.archive.org/web/20140707000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNessian%5D+%5BCourser%5D) 2 [Reclamation Sage](https://web.archive.org/web/20140707000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReclamation%5D+%5BSage%5D) 1 [Courser of Kruphix](https://web.archive.org/web/20140707000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCourser%5D+%5Bof%5D+%5BKruphix%5D) 3 [Karametra's Acolyte](https://web.archive.org/web/20140707000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKarametra%5D+%5BAcolyte%5D) 3 [Nylea's Disciple](https://web.archive.org/web/20140707000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNylea%5D+%5BDisciple%5D) 3 [Nessian Game Warden](https://web.archive.org/web/20140707000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNessian%5D+%5BGame%5D+%5BWarden%5D) 1 [Arbor Colossus](https://web.archive.org/web/20140707000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArbor%5D+%5BColossus%5D) 2 [Nemesis of Mortals](https://web.archive.org/web/20140707000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNemesis%5D+%5Bof%5D+%5BMortals%5D) 1 [Genesis Hydra](https://web.archive.org/web/20140707000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGenesis%5D+%5BHydra%5D) 2 [Plummet](https://web.archive.org/web/20140707000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlummet%5D) 1 [Font of Fertility](https://web.archive.org/web/20140707000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFont%5D+%5Bof%5D+%5BFertility%5D) 1 [Fated Intervention](https://web.archive.org/web/20140707000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFated%5D+%5BIntervention%5D) 1 [Hydra Broodmaster](https://web.archive.org/web/20140707000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHydra%5D+%5BBroodmaster%5D) 
-
-##### Colorless (25)
-
-8 [Mountain](https://web.archive.org/web/20140707000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 16 [Forest](https://web.archive.org/web/20140707000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 1 [Nykthos, Shrine to Nyx](https://web.archive.org/web/20140707000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNykthos,%5D+%5BShrine%5D+%5Bto%5D+%5BNyx%5D) 
-
-60 Cards 
-
-##### 1 (5)
-
-4 [Elvish Mystic](https://web.archive.org/web/20140707000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElvish%5D+%5BMystic%5D) 1 [Font of Fertility](https://web.archive.org/web/20140707000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFont%5D+%5Bof%5D+%5BFertility%5D) 
-
-##### 2 (9)
-
-2 [Generator Servant](https://web.archive.org/web/20140707000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGenerator%5D+%5BServant%5D) 2 [Voyaging Satyr](https://web.archive.org/web/20140707000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVoyaging%5D+%5BSatyr%5D) 1 [Genesis Hydra](https://web.archive.org/web/20140707000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGenesis%5D+%5BHydra%5D) 2 [Lightning Strike](https://web.archive.org/web/20140707000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLightning%5D+%5BStrike%5D) 2 [Plummet](https://web.archive.org/web/20140707000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlummet%5D) 
-
-##### 3 (4)
-
-1 [Nessian Courser](https://web.archive.org/web/20140707000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNessian%5D+%5BCourser%5D) 2 [Reclamation Sage](https://web.archive.org/web/20140707000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReclamation%5D+%5BSage%5D) 1 [Courser of Kruphix](https://web.archive.org/web/20140707000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCourser%5D+%5Bof%5D+%5BKruphix%5D) 
-
-##### 4 (8)
-
-2 [Ill-Tempered Cyclops](https://web.archive.org/web/20140707000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIll-Tempered%5D+%5BCyclops%5D) 3 [Karametra's Acolyte](https://web.archive.org/web/20140707000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKarametra%5D+%5BAcolyte%5D) 3 [Nylea's Disciple](https://web.archive.org/web/20140707000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNylea%5D+%5BDisciple%5D) 
-
-##### 5 (5)
-
-3 [Nessian Game Warden](https://web.archive.org/web/20140707000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNessian%5D+%5BGame%5D+%5BWarden%5D) 1 [Arbor Colossus](https://web.archive.org/web/20140707000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArbor%5D+%5BColossus%5D) 1 [Fated Intervention](https://web.archive.org/web/20140707000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFated%5D+%5BIntervention%5D) 
-
-##### 6 (3)
-
-2 [Nemesis of Mortals](https://web.archive.org/web/20140707000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNemesis%5D+%5Bof%5D+%5BMortals%5D) 1 [Hydra Broodmaster](https://web.archive.org/web/20140707000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHydra%5D+%5BBroodmaster%5D) 
-
-##### 8 (1)
-
-1 [Boulderfall](https://web.archive.org/web/20140707000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBoulderfall%5D) 
-
-35 Cards 
-
-##### Common (44)
-
-4 [Elvish Mystic](https://web.archive.org/web/20140707000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElvish%5D+%5BMystic%5D) 2 [Generator Servant](https://web.archive.org/web/20140707000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGenerator%5D+%5BServant%5D) 2 [Voyaging Satyr](https://web.archive.org/web/20140707000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVoyaging%5D+%5BSatyr%5D) 1 [Nessian Courser](https://web.archive.org/web/20140707000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNessian%5D+%5BCourser%5D) 2 [Ill-Tempered Cyclops](https://web.archive.org/web/20140707000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIll-Tempered%5D+%5BCyclops%5D) 3 [Nylea's Disciple](https://web.archive.org/web/20140707000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNylea%5D+%5BDisciple%5D) 8 [Mountain](https://web.archive.org/web/20140707000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 16 [Forest](https://web.archive.org/web/20140707000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 2 [Lightning Strike](https://web.archive.org/web/20140707000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLightning%5D+%5BStrike%5D) 2 [Plummet](https://web.archive.org/web/20140707000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlummet%5D) 1 [Boulderfall](https://web.archive.org/web/20140707000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBoulderfall%5D) 1 [Font of Fertility](https://web.archive.org/web/20140707000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFont%5D+%5Bof%5D+%5BFertility%5D) 
-
-##### Uncommon (10)
-
-2 [Reclamation Sage](https://web.archive.org/web/20140707000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReclamation%5D+%5BSage%5D) 3 [Karametra's Acolyte](https://web.archive.org/web/20140707000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKarametra%5D+%5BAcolyte%5D) 3 [Nessian Game Warden](https://web.archive.org/web/20140707000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNessian%5D+%5BGame%5D+%5BWarden%5D) 2 [Nemesis of Mortals](https://web.archive.org/web/20140707000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNemesis%5D+%5Bof%5D+%5BMortals%5D) 
-
-##### Rare (6)
-
-1 [Courser of Kruphix](https://web.archive.org/web/20140707000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCourser%5D+%5Bof%5D+%5BKruphix%5D) 1 [Arbor Colossus](https://web.archive.org/web/20140707000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArbor%5D+%5BColossus%5D) 1 [Genesis Hydra](https://web.archive.org/web/20140707000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGenesis%5D+%5BHydra%5D) 1 [Nykthos, Shrine to Nyx](https://web.archive.org/web/20140707000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNykthos,%5D+%5BShrine%5D+%5Bto%5D+%5BNyx%5D) 1 [Fated Intervention](https://web.archive.org/web/20140707000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFated%5D+%5BIntervention%5D) 1 [Hydra Broodmaster](https://web.archive.org/web/20140707000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHydra%5D+%5BBroodmaster%5D) 
-
-60 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Elvish+Mystic)
-
-[Deal Another Hand](https://web.archive.org/web/20140707000000/http://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Elvish+Mystic)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Karametra%27s+Acolyte)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Hydra+Broodmaster)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Voyaging+Satyr)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Elvish+Mystic)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Nemesis+of+Mortals)
+<section class="archive-deck" data-deck id="fate">
+<h2>Fate</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (22)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHypnotic%5D+%5BSiren%5D">Hypnotic Siren</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLeafcrown%5D+%5BDryad%5D">Leafcrown Dryad</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOmenspeaker%5D">Omenspeaker</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVaporkin%5D">Vaporkin</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKiora%5D+%5BFollower%5D">Kiora's Follower</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFrost%5D+%5BLynx%5D">Frost Lynx</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNimbus%5D+%5BNaiad%5D">Nimbus Naiad</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThassa%5D+%5BEmissary%5D">Thassa's Emissary</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHorizon%5D+%5BChimera%5D">Horizon Chimera</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPrognostic%5D+%5BSphinx%5D">Prognostic Sphinx</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BProphet%5D+%5Bof%5D+%5BKruphix%5D">Prophet of Kruphix</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (3)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDivination%5D">Divination</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCurse%5D+%5Bof%5D+%5Bthe%5D+%5BSwine%5D">Curse of the Swine</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (8)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNegate%5D">Negate</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVoyage%5D+%5BEnd%5D">Voyage's End</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGriptide%5D">Griptide</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%C3%86therspouts%5D">Ætherspouts</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJace%5D+%5BIngenuity%5D">Jace's Ingenuity</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (2)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPin%5D+%5Bto%5D+%5Bthe%5D+%5BEarth%5D">Pin to the Earth</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (25)</h4>
+<ul>
+<li data-quantity="7"><span class="archive-deck-quantity">7</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D">Forest</a></li>
+<li data-quantity="17"><span class="archive-deck-quantity">17</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D">Island</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTemple%5D+%5Bof%5D+%5BMystery%5D">Temple of Mystery</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
+
+<section class="archive-deck" data-deck id="fury">
+<h2>Fury</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (28)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElvish%5D+%5BMystic%5D">Elvish Mystic</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGenerator%5D+%5BServant%5D">Generator Servant</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVoyaging%5D+%5BSatyr%5D">Voyaging Satyr</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNessian%5D+%5BCourser%5D">Nessian Courser</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReclamation%5D+%5BSage%5D">Reclamation Sage</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCourser%5D+%5Bof%5D+%5BKruphix%5D">Courser of Kruphix</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIll-Tempered%5D+%5BCyclops%5D">Ill-Tempered Cyclops</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKarametra%5D+%5BAcolyte%5D">Karametra's Acolyte</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNylea%5D+%5BDisciple%5D">Nylea's Disciple</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNessian%5D+%5BGame%5D+%5BWarden%5D">Nessian Game Warden</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArbor%5D+%5BColossus%5D">Arbor Colossus</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNemesis%5D+%5Bof%5D+%5BMortals%5D">Nemesis of Mortals</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGenesis%5D+%5BHydra%5D">Genesis Hydra</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHydra%5D+%5BBroodmaster%5D">Hydra Broodmaster</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (6)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLightning%5D+%5BStrike%5D">Lightning Strike</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlummet%5D">Plummet</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBoulderfall%5D">Boulderfall</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFated%5D+%5BIntervention%5D">Fated Intervention</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (1)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFont%5D+%5Bof%5D+%5BFertility%5D">Font of Fertility</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (25)</h4>
+<ul>
+<li data-quantity="8"><span class="archive-deck-quantity">8</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D">Mountain</a></li>
+<li data-quantity="16"><span class="archive-deck-quantity">16</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D">Forest</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNykthos,%5D+%5BShrine%5D+%5Bto%5D+%5BNyx%5D">Nykthos, Shrine to Nyx</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 And those six premium cards with new art we mentioned? Let's just say there are a lot of Commander decks and Cubes that are going to want some updating.
 

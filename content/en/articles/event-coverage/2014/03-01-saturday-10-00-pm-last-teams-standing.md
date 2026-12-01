@@ -57,603 +57,344 @@ Owen Turtenwald, William Jensen, and Reid Duke will have to overcome Manuel and 
 
 While all six of these players are extremely skilled, we figured it would still make plenty of sense to break down the contents of their respective Sealed Pools. These are the decks they registered at the start of the day:
 
-#### Owen Turtenwald
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (16)
-
-1 [Akroan Skyguard](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAkroan%5D+%5BSkyguard%5D) 1 [Battlewise Hoplite](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBattlewise%5D+%5BHoplite%5D) 1 [Celestial Archon](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCelestial%5D+%5BArchon%5D) 2 [Eidolon of Countless Battles](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEidolon%5D+%5Bof%5D+%5BCountless%5D+%5BBattles%5D) 2 [Elite Skirmisher](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElite%5D+%5BSkirmisher%5D) 1 [Evangel of Heliod](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEvangel%5D+%5Bof%5D+%5BHeliod%5D) 1 [Heliod's Emissary](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHeliod%5D+%5BEmissary%5D) 1 [Leonin Snarecaster](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLeonin%5D+%5BSnarecaster%5D) 1 [Nyxborn Shieldmate](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNyxborn%5D+%5BShieldmate%5D) 1 [Observant Alseid](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BObservant%5D+%5BAlseid%5D) 1 [Traveling Philosopher](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTraveling%5D+%5BPhilosopher%5D) 1 [Vanguard of Brimaz](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVanguard%5D+%5Bof%5D+%5BBrimaz%5D) 1 [Wavecrash Triton](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWavecrash%5D+%5BTriton%5D) 1 [Wingsteed Rider](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWingsteed%5D+%5BRider%5D) 
-
-##### Instant (5)
-
-1 [Dauntless Onslaught](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDauntless%5D+%5BOnslaught%5D) 2 [Retraction Helix](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRetraction%5D+%5BHelix%5D) 1 [Sudden Storm](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSudden%5D+%5BStorm%5D) 1 [Triton Tactics](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTriton%5D+%5BTactics%5D) 
-
-##### Enchantment (2)
-
-1 [Ephara's Enlightenment](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEphara%5D+%5BEnlightenment%5D) 1 [Ordeal of Heliod](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOrdeal%5D+%5Bof%5D+%5BHeliod%5D) 
-
-##### Land (17)
-
-6 [Island](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 11 [Plains](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 
-
-40 Cards 
-
-##### White (16)
-
-1 [Akroan Skyguard](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAkroan%5D+%5BSkyguard%5D) 1 [Celestial Archon](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCelestial%5D+%5BArchon%5D) 2 [Eidolon of Countless Battles](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEidolon%5D+%5Bof%5D+%5BCountless%5D+%5BBattles%5D) 2 [Elite Skirmisher](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElite%5D+%5BSkirmisher%5D) 1 [Evangel of Heliod](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEvangel%5D+%5Bof%5D+%5BHeliod%5D) 1 [Heliod's Emissary](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHeliod%5D+%5BEmissary%5D) 1 [Leonin Snarecaster](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLeonin%5D+%5BSnarecaster%5D) 1 [Nyxborn Shieldmate](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNyxborn%5D+%5BShieldmate%5D) 1 [Observant Alseid](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BObservant%5D+%5BAlseid%5D) 1 [Traveling Philosopher](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTraveling%5D+%5BPhilosopher%5D) 1 [Vanguard of Brimaz](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVanguard%5D+%5Bof%5D+%5BBrimaz%5D) 1 [Wingsteed Rider](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWingsteed%5D+%5BRider%5D) 1 [Dauntless Onslaught](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDauntless%5D+%5BOnslaught%5D) 1 [Ordeal of Heliod](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOrdeal%5D+%5Bof%5D+%5BHeliod%5D) 
-
-##### Blue (5)
-
-1 [Wavecrash Triton](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWavecrash%5D+%5BTriton%5D) 2 [Retraction Helix](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRetraction%5D+%5BHelix%5D) 1 [Sudden Storm](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSudden%5D+%5BStorm%5D) 1 [Triton Tactics](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTriton%5D+%5BTactics%5D) 
-
-##### Multi colored (2)
-
-1 [Battlewise Hoplite](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBattlewise%5D+%5BHoplite%5D) 1 [Ephara's Enlightenment](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEphara%5D+%5BEnlightenment%5D) 
-
-##### Colorless (17)
-
-6 [Island](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 11 [Plains](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 
-
-40 Cards 
-
-##### 1 (4)
-
-1 [Nyxborn Shieldmate](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNyxborn%5D+%5BShieldmate%5D) 2 [Retraction Helix](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRetraction%5D+%5BHelix%5D) 1 [Triton Tactics](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTriton%5D+%5BTactics%5D) 
-
-##### 2 (6)
-
-1 [Akroan Skyguard](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAkroan%5D+%5BSkyguard%5D) 1 [Battlewise Hoplite](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBattlewise%5D+%5BHoplite%5D) 1 [Leonin Snarecaster](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLeonin%5D+%5BSnarecaster%5D) 1 [Traveling Philosopher](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTraveling%5D+%5BPhilosopher%5D) 1 [Vanguard of Brimaz](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVanguard%5D+%5Bof%5D+%5BBrimaz%5D) 1 [Ordeal of Heliod](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOrdeal%5D+%5Bof%5D+%5BHeliod%5D) 
-
-##### 3 (9)
-
-2 [Eidolon of Countless Battles](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEidolon%5D+%5Bof%5D+%5BCountless%5D+%5BBattles%5D) 2 [Elite Skirmisher](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElite%5D+%5BSkirmisher%5D) 1 [Observant Alseid](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BObservant%5D+%5BAlseid%5D) 1 [Wavecrash Triton](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWavecrash%5D+%5BTriton%5D) 1 [Wingsteed Rider](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWingsteed%5D+%5BRider%5D) 1 [Dauntless Onslaught](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDauntless%5D+%5BOnslaught%5D) 1 [Ephara's Enlightenment](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEphara%5D+%5BEnlightenment%5D) 
-
-##### 4 (2)
-
-1 [Heliod's Emissary](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHeliod%5D+%5BEmissary%5D) 1 [Sudden Storm](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSudden%5D+%5BStorm%5D) 
-
-##### 5 (1)
-
-1 [Celestial Archon](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCelestial%5D+%5BArchon%5D) 
-
-##### 6 (1)
-
-1 [Evangel of Heliod](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEvangel%5D+%5Bof%5D+%5BHeliod%5D) 
-
-23 Cards 
-
-##### Common (29)
-
-6 [Island](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 11 [Plains](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 1 [Akroan Skyguard](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAkroan%5D+%5BSkyguard%5D) 2 [Elite Skirmisher](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElite%5D+%5BSkirmisher%5D) 1 [Leonin Snarecaster](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLeonin%5D+%5BSnarecaster%5D) 1 [Nyxborn Shieldmate](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNyxborn%5D+%5BShieldmate%5D) 1 [Observant Alseid](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BObservant%5D+%5BAlseid%5D) 1 [Traveling Philosopher](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTraveling%5D+%5BPhilosopher%5D) 1 [Wavecrash Triton](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWavecrash%5D+%5BTriton%5D) 1 [Wingsteed Rider](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWingsteed%5D+%5BRider%5D) 2 [Retraction Helix](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRetraction%5D+%5BHelix%5D) 1 [Sudden Storm](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSudden%5D+%5BStorm%5D) 
-
-##### Uncommon (8)
-
-1 [Battlewise Hoplite](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBattlewise%5D+%5BHoplite%5D) 1 [Evangel of Heliod](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEvangel%5D+%5Bof%5D+%5BHeliod%5D) 1 [Heliod's Emissary](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHeliod%5D+%5BEmissary%5D) 1 [Vanguard of Brimaz](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVanguard%5D+%5Bof%5D+%5BBrimaz%5D) 1 [Dauntless Onslaught](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDauntless%5D+%5BOnslaught%5D) 1 [Ephara's Enlightenment](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEphara%5D+%5BEnlightenment%5D) 1 [Ordeal of Heliod](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOrdeal%5D+%5Bof%5D+%5BHeliod%5D) 1 [Triton Tactics](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTriton%5D+%5BTactics%5D) 
-
-##### Rare (3)
-
-1 [Celestial Archon](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCelestial%5D+%5BArchon%5D) 2 [Eidolon of Countless Battles](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEidolon%5D+%5Bof%5D+%5BCountless%5D+%5BBattles%5D) 
-
-40 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-
-[Deal Another Hand](https://web.archive.org/web/20140301000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Plains)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Plains)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Heliod%27s+Emissary)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Retraction+Helix)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Battlewise+Hoplite)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Ordeal+of+Heliod)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Plains)
-
-a:22:{i:0;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Island";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"6";}i:1;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Plains";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"11";}i:2;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Akroan Skyguard";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:3;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Battlewise Hoplite";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:4;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Celestial Archon";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:5;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:28:"Eidolon of Countless Battles";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";}i:6;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Elite Skirmisher";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";}i:7;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Evangel of Heliod";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:8;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Heliod's Emissary";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:9;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Leonin Snarecaster";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:10;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Nyxborn Shieldmate";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:11;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Observant Alseid";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:12;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:21:"Traveling Philosopher";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:13;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Vanguard of Brimaz";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:14;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Wavecrash Triton";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:15;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Wingsteed Rider";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:16;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Dauntless Onslaught";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";}i:17;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:22:"Ephara's Enlightenment";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"1";}i:18;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Ordeal of Heliod";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"1";}i:19;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Retraction Helix";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"2";}i:20;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Sudden Storm";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";}i:21;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Triton Tactics";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";}} 
-
-#### William Jensen
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (17)
-
-2 [Chorus of the Tides](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChorus%5D+%5Bof%5D+%5Bthe%5D+%5BTides%5D) 1 [Kiora's Follower](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKiora%5D+%5BFollower%5D) 1 [Leafcrown Dryad](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLeafcrown%5D+%5BDryad%5D) 1 [Mistcutter Hydra](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMistcutter%5D+%5BHydra%5D) 1 [Nessian Courser](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNessian%5D+%5BCourser%5D) 1 [Nimbus Naiad](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNimbus%5D+%5BNaiad%5D) 1 [Noble Quarry](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNoble%5D+%5BQuarry%5D) 1 [Nylea's Disciple](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNylea%5D+%5BDisciple%5D) 1 [Nyxborn Triton](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNyxborn%5D+%5BTriton%5D) 1 [Nyxborn Wolf](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNyxborn%5D+%5BWolf%5D) 2 [Setessan Oathsworn](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSetessan%5D+%5BOathsworn%5D) 1 [Swordwise Centaur](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwordwise%5D+%5BCentaur%5D) 2 [Thassa's Emissary](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThassa%5D+%5BEmissary%5D) 1 [Voyaging Satyr](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVoyaging%5D+%5BSatyr%5D) 
-
-##### Sorcery (2)
-
-2 [Sea God's Revenge](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSea%5D+%5BGod%5D+%5BRevenge%5D) 
-
-##### Instant (3)
-
-1 [Griptide](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGriptide%5D) 1 [Mortal's Resolve](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMortal%5D+%5BResolve%5D) 1 [Sudden Storm](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSudden%5D+%5BStorm%5D) 
-
-##### Enchantment (1)
-
-1 [Ordeal of Nylea](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOrdeal%5D+%5Bof%5D+%5BNylea%5D) 
-
-##### Land (17)
-
-9 [Forest](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 8 [Island](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 
-
-40 Cards 
-
-##### Blue (10)
-
-2 [Chorus of the Tides](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChorus%5D+%5Bof%5D+%5Bthe%5D+%5BTides%5D) 1 [Nimbus Naiad](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNimbus%5D+%5BNaiad%5D) 1 [Nyxborn Triton](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNyxborn%5D+%5BTriton%5D) 2 [Thassa's Emissary](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThassa%5D+%5BEmissary%5D) 1 [Griptide](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGriptide%5D) 2 [Sea God's Revenge](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSea%5D+%5BGod%5D+%5BRevenge%5D) 1 [Sudden Storm](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSudden%5D+%5BStorm%5D) 
-
-##### Green (12)
-
-1 [Leafcrown Dryad](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLeafcrown%5D+%5BDryad%5D) 1 [Mistcutter Hydra](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMistcutter%5D+%5BHydra%5D) 1 [Nessian Courser](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNessian%5D+%5BCourser%5D) 1 [Noble Quarry](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNoble%5D+%5BQuarry%5D) 1 [Nylea's Disciple](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNylea%5D+%5BDisciple%5D) 1 [Nyxborn Wolf](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNyxborn%5D+%5BWolf%5D) 2 [Setessan Oathsworn](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSetessan%5D+%5BOathsworn%5D) 1 [Swordwise Centaur](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwordwise%5D+%5BCentaur%5D) 1 [Voyaging Satyr](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVoyaging%5D+%5BSatyr%5D) 1 [Mortal's Resolve](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMortal%5D+%5BResolve%5D) 1 [Ordeal of Nylea](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOrdeal%5D+%5Bof%5D+%5BNylea%5D) 
-
-##### Multi colored (1)
-
-1 [Kiora's Follower](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKiora%5D+%5BFollower%5D) 
-
-##### Colorless (17)
-
-9 [Forest](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 8 [Island](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 
-
-40 Cards 
-
-##### 1 (1)
-
-1 [Mistcutter Hydra](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMistcutter%5D+%5BHydra%5D) 
-
-##### 2 (6)
-
-1 [Kiora's Follower](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKiora%5D+%5BFollower%5D) 1 [Leafcrown Dryad](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLeafcrown%5D+%5BDryad%5D) 1 [Swordwise Centaur](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwordwise%5D+%5BCentaur%5D) 1 [Voyaging Satyr](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVoyaging%5D+%5BSatyr%5D) 1 [Mortal's Resolve](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMortal%5D+%5BResolve%5D) 1 [Ordeal of Nylea](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOrdeal%5D+%5Bof%5D+%5BNylea%5D) 
-
-##### 3 (7)
-
-1 [Nessian Courser](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNessian%5D+%5BCourser%5D) 1 [Nimbus Naiad](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNimbus%5D+%5BNaiad%5D) 1 [Noble Quarry](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNoble%5D+%5BQuarry%5D) 1 [Nyxborn Triton](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNyxborn%5D+%5BTriton%5D) 1 [Nyxborn Wolf](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNyxborn%5D+%5BWolf%5D) 2 [Setessan Oathsworn](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSetessan%5D+%5BOathsworn%5D) 
-
-##### 4 (7)
-
-2 [Chorus of the Tides](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChorus%5D+%5Bof%5D+%5Bthe%5D+%5BTides%5D) 1 [Nylea's Disciple](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNylea%5D+%5BDisciple%5D) 2 [Thassa's Emissary](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThassa%5D+%5BEmissary%5D) 1 [Griptide](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGriptide%5D) 1 [Sudden Storm](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSudden%5D+%5BStorm%5D) 
-
-##### 6 (2)
-
-2 [Sea God's Revenge](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSea%5D+%5BGod%5D+%5BRevenge%5D) 
-
-23 Cards 
-
-##### Common (32)
-
-9 [Forest](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 8 [Island](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 2 [Chorus of the Tides](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChorus%5D+%5Bof%5D+%5Bthe%5D+%5BTides%5D) 1 [Leafcrown Dryad](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLeafcrown%5D+%5BDryad%5D) 1 [Nessian Courser](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNessian%5D+%5BCourser%5D) 1 [Nimbus Naiad](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNimbus%5D+%5BNaiad%5D) 1 [Nylea's Disciple](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNylea%5D+%5BDisciple%5D) 1 [Nyxborn Triton](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNyxborn%5D+%5BTriton%5D) 1 [Nyxborn Wolf](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNyxborn%5D+%5BWolf%5D) 2 [Setessan Oathsworn](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSetessan%5D+%5BOathsworn%5D) 1 [Swordwise Centaur](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwordwise%5D+%5BCentaur%5D) 1 [Voyaging Satyr](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVoyaging%5D+%5BSatyr%5D) 1 [Griptide](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGriptide%5D) 1 [Mortal's Resolve](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMortal%5D+%5BResolve%5D) 1 [Sudden Storm](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSudden%5D+%5BStorm%5D) 
-
-##### Uncommon (7)
-
-1 [Kiora's Follower](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKiora%5D+%5BFollower%5D) 1 [Noble Quarry](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNoble%5D+%5BQuarry%5D) 2 [Thassa's Emissary](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThassa%5D+%5BEmissary%5D) 1 [Ordeal of Nylea](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOrdeal%5D+%5Bof%5D+%5BNylea%5D) 2 [Sea God's Revenge](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSea%5D+%5BGod%5D+%5BRevenge%5D) 
-
-##### Rare (1)
-
-1 [Mistcutter Hydra](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMistcutter%5D+%5BHydra%5D) 
-
-40 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-
-[Deal Another Hand](https://web.archive.org/web/20140301000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Nylea%27s+Disciple)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swordwise+Centaur)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Chorus+of+the+Tides)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-
-a:21:{i:0;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Forest";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"9";}i:1;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Island";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"8";}i:2;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Chorus of the Tides";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";}i:3;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Kiora's Follower";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:4;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Leafcrown Dryad";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:5;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Mistcutter Hydra";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:6;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Nessian Courser";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:7;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Nimbus Naiad";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:8;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Noble Quarry";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:9;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Nylea's Disciple";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:10;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Nyxborn Triton";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:11;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Nyxborn Wolf";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:12;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Setessan Oathsworn";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";}i:13;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Swordwise Centaur";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:14;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Thassa's Emissary";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";}i:15;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Voyaging Satyr";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:16;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Griptide";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";}i:17;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Mortal's Resolve";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";}i:18;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Ordeal of Nylea";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"1";}i:19;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Sea God's Revenge";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"2";}i:20;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Sudden Storm";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";}} 
-
-#### Reid Duke
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (18)
-
-1 [Abhorrent Overlord](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAbhorrent%5D+%5BOverlord%5D) 1 [Baleful Eidolon](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBaleful%5D+%5BEidolon%5D) 1 [Blood-Toll Harpy](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlood-Toll%5D+%5BHarpy%5D) 1 [Disciple of Phenax](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDisciple%5D+%5Bof%5D+%5BPhenax%5D) 1 [Erebos's Emissary](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BErebos%5D+%5BEmissary%5D) 1 [Felhide Minotaur](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFelhide%5D+%5BMinotaur%5D) 1 [Gray Merchant of Asphodel](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGray%5D+%5BMerchant%5D+%5Bof%5D+%5BAsphodel%5D) 1 [Herald of Torment](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHerald%5D+%5Bof%5D+%5BTorment%5D) 1 [Insatiable Harpy](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInsatiable%5D+%5BHarpy%5D) 3 [Marshmist Titan](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMarshmist%5D+%5BTitan%5D) 1 [Nighthowler](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNighthowler%5D) 1 [Nyxborn Eidolon](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNyxborn%5D+%5BEidolon%5D) 1 [Odunos River Trawler](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOdunos%5D+%5BRiver%5D+%5BTrawler%5D) 1 [Pain Seer](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPain%5D+%5BSeer%5D) 1 [Pharika's Mender](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPharika%5D+%5BMender%5D) 1 [Spiteful Returned](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpiteful%5D+%5BReturned%5D) 
-
-##### Sorcery (3)
-
-1 [Asphyxiate](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAsphyxiate%5D) 1 [Drown in Sorrow](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDrown%5D+%5Bin%5D+%5BSorrow%5D) 1 [Sip of Hemlock](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSip%5D+%5Bof%5D+%5BHemlock%5D) 
-
-##### Instant (2)
-
-1 [Lash of the Whip](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLash%5D+%5Bof%5D+%5Bthe%5D+%5BWhip%5D) 1 [Pharika's Cure](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPharika%5D+%5BCure%5D) 
-
-##### Land (17)
-
-4 [Forest](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 13 [Swamp](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 
-
-40 Cards 
-
-##### Black (22)
-
-1 [Abhorrent Overlord](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAbhorrent%5D+%5BOverlord%5D) 1 [Baleful Eidolon](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBaleful%5D+%5BEidolon%5D) 1 [Blood-Toll Harpy](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlood-Toll%5D+%5BHarpy%5D) 1 [Disciple of Phenax](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDisciple%5D+%5Bof%5D+%5BPhenax%5D) 1 [Erebos's Emissary](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BErebos%5D+%5BEmissary%5D) 1 [Felhide Minotaur](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFelhide%5D+%5BMinotaur%5D) 1 [Gray Merchant of Asphodel](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGray%5D+%5BMerchant%5D+%5Bof%5D+%5BAsphodel%5D) 1 [Herald of Torment](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHerald%5D+%5Bof%5D+%5BTorment%5D) 1 [Insatiable Harpy](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInsatiable%5D+%5BHarpy%5D) 3 [Marshmist Titan](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMarshmist%5D+%5BTitan%5D) 1 [Nighthowler](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNighthowler%5D) 1 [Nyxborn Eidolon](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNyxborn%5D+%5BEidolon%5D) 1 [Odunos River Trawler](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOdunos%5D+%5BRiver%5D+%5BTrawler%5D) 1 [Pain Seer](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPain%5D+%5BSeer%5D) 1 [Spiteful Returned](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpiteful%5D+%5BReturned%5D) 1 [Asphyxiate](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAsphyxiate%5D) 1 [Drown in Sorrow](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDrown%5D+%5Bin%5D+%5BSorrow%5D) 1 [Lash of the Whip](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLash%5D+%5Bof%5D+%5Bthe%5D+%5BWhip%5D) 1 [Pharika's Cure](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPharika%5D+%5BCure%5D) 1 [Sip of Hemlock](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSip%5D+%5Bof%5D+%5BHemlock%5D) 
-
-##### Multi colored (1)
-
-1 [Pharika's Mender](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPharika%5D+%5BMender%5D) 
-
-##### Colorless (17)
-
-4 [Forest](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 13 [Swamp](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 
-
-40 Cards 
-
-##### 2 (5)
-
-1 [Baleful Eidolon](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBaleful%5D+%5BEidolon%5D) 1 [Nyxborn Eidolon](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNyxborn%5D+%5BEidolon%5D) 1 [Pain Seer](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPain%5D+%5BSeer%5D) 1 [Spiteful Returned](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpiteful%5D+%5BReturned%5D) 1 [Pharika's Cure](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPharika%5D+%5BCure%5D) 
-
-##### 3 (7)
-
-1 [Blood-Toll Harpy](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlood-Toll%5D+%5BHarpy%5D) 1 [Felhide Minotaur](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFelhide%5D+%5BMinotaur%5D) 1 [Herald of Torment](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHerald%5D+%5Bof%5D+%5BTorment%5D) 1 [Nighthowler](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNighthowler%5D) 1 [Odunos River Trawler](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOdunos%5D+%5BRiver%5D+%5BTrawler%5D) 1 [Asphyxiate](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAsphyxiate%5D) 1 [Drown in Sorrow](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDrown%5D+%5Bin%5D+%5BSorrow%5D) 
-
-##### 4 (3)
-
-1 [Disciple of Phenax](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDisciple%5D+%5Bof%5D+%5BPhenax%5D) 1 [Erebos's Emissary](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BErebos%5D+%5BEmissary%5D) 1 [Insatiable Harpy](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInsatiable%5D+%5BHarpy%5D) 
-
-##### 5 (3)
-
-1 [Gray Merchant of Asphodel](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGray%5D+%5BMerchant%5D+%5Bof%5D+%5BAsphodel%5D) 1 [Pharika's Mender](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPharika%5D+%5BMender%5D) 1 [Lash of the Whip](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLash%5D+%5Bof%5D+%5Bthe%5D+%5BWhip%5D) 
-
-##### 6 (1)
-
-1 [Sip of Hemlock](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSip%5D+%5Bof%5D+%5BHemlock%5D) 
-
-##### 7 (4)
-
-1 [Abhorrent Overlord](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAbhorrent%5D+%5BOverlord%5D) 3 [Marshmist Titan](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMarshmist%5D+%5BTitan%5D) 
-
-23 Cards 
-
-##### Common (30)
-
-4 [Forest](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 13 [Swamp](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 1 [Baleful Eidolon](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBaleful%5D+%5BEidolon%5D) 1 [Blood-Toll Harpy](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlood-Toll%5D+%5BHarpy%5D) 1 [Disciple of Phenax](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDisciple%5D+%5Bof%5D+%5BPhenax%5D) 1 [Felhide Minotaur](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFelhide%5D+%5BMinotaur%5D) 1 [Gray Merchant of Asphodel](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGray%5D+%5BMerchant%5D+%5Bof%5D+%5BAsphodel%5D) 3 [Marshmist Titan](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMarshmist%5D+%5BTitan%5D) 1 [Nyxborn Eidolon](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNyxborn%5D+%5BEidolon%5D) 1 [Asphyxiate](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAsphyxiate%5D) 1 [Lash of the Whip](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLash%5D+%5Bof%5D+%5Bthe%5D+%5BWhip%5D) 1 [Pharika's Cure](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPharika%5D+%5BCure%5D) 1 [Sip of Hemlock](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSip%5D+%5Bof%5D+%5BHemlock%5D) 
-
-##### Uncommon (6)
-
-1 [Erebos's Emissary](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BErebos%5D+%5BEmissary%5D) 1 [Insatiable Harpy](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInsatiable%5D+%5BHarpy%5D) 1 [Odunos River Trawler](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOdunos%5D+%5BRiver%5D+%5BTrawler%5D) 1 [Pharika's Mender](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPharika%5D+%5BMender%5D) 1 [Spiteful Returned](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpiteful%5D+%5BReturned%5D) 1 [Drown in Sorrow](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDrown%5D+%5Bin%5D+%5BSorrow%5D) 
-
-##### Rare (4)
-
-1 [Abhorrent Overlord](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAbhorrent%5D+%5BOverlord%5D) 1 [Herald of Torment](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHerald%5D+%5Bof%5D+%5BTorment%5D) 1 [Nighthowler](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNighthowler%5D) 1 [Pain Seer](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPain%5D+%5BSeer%5D) 
-
-40 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-
-[Deal Another Hand](https://web.archive.org/web/20140301000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Drown+in+Sorrow)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Blood-Toll+Harpy)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Marshmist+Titan)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Lash+of+the+Whip)
-
-a:23:{i:0;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Forest";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";}i:1;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:5:"Swamp";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"13";}i:2;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Abhorrent Overlord";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:3;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Baleful Eidolon";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:4;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Blood-Toll Harpy";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:5;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Disciple of Phenax";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:6;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Erebos's Emissary";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:7;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Felhide Minotaur";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:8;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:25:"Gray Merchant of Asphodel";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:9;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Herald of Torment";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:10;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Insatiable Harpy";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:11;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Marshmist Titan";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";}i:12;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Nighthowler";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:13;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Nyxborn Eidolon";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:14;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Odunos River Trawler";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:15;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Pain Seer";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:16;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Pharika's Mender";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:17;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Spiteful Returned";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:18;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Asphyxiate";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";}i:19;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Drown in Sorrow";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";}i:20;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Lash of the Whip";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";}i:21;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Pharika's Cure";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";}i:22;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Sip of Hemlock";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";}} 
+<section class="archive-deck" data-deck id="owen_turtenwald">
+<h2>Owen Turtenwald</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (40)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (16)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAkroan%5D+%5BSkyguard%5D">Akroan Skyguard</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBattlewise%5D+%5BHoplite%5D">Battlewise Hoplite</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCelestial%5D+%5BArchon%5D">Celestial Archon</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEidolon%5D+%5Bof%5D+%5BCountless%5D+%5BBattles%5D">Eidolon of Countless Battles</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElite%5D+%5BSkirmisher%5D">Elite Skirmisher</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEvangel%5D+%5Bof%5D+%5BHeliod%5D">Evangel of Heliod</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHeliod%5D+%5BEmissary%5D">Heliod's Emissary</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLeonin%5D+%5BSnarecaster%5D">Leonin Snarecaster</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNyxborn%5D+%5BShieldmate%5D">Nyxborn Shieldmate</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BObservant%5D+%5BAlseid%5D">Observant Alseid</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTraveling%5D+%5BPhilosopher%5D">Traveling Philosopher</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVanguard%5D+%5Bof%5D+%5BBrimaz%5D">Vanguard of Brimaz</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWavecrash%5D+%5BTriton%5D">Wavecrash Triton</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWingsteed%5D+%5BRider%5D">Wingsteed Rider</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (5)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDauntless%5D+%5BOnslaught%5D">Dauntless Onslaught</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRetraction%5D+%5BHelix%5D">Retraction Helix</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSudden%5D+%5BStorm%5D">Sudden Storm</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTriton%5D+%5BTactics%5D">Triton Tactics</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (2)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEphara%5D+%5BEnlightenment%5D">Ephara's Enlightenment</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOrdeal%5D+%5Bof%5D+%5BHeliod%5D">Ordeal of Heliod</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (17)</h4>
+<ul>
+<li data-quantity="6"><span class="archive-deck-quantity">6</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D">Island</a></li>
+<li data-quantity="11"><span class="archive-deck-quantity">11</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D">Plains</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
+
+<section class="archive-deck" data-deck id="william_jensen">
+<h2>William Jensen</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (40)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (17)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChorus%5D+%5Bof%5D+%5Bthe%5D+%5BTides%5D">Chorus of the Tides</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKiora%5D+%5BFollower%5D">Kiora's Follower</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLeafcrown%5D+%5BDryad%5D">Leafcrown Dryad</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMistcutter%5D+%5BHydra%5D">Mistcutter Hydra</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNessian%5D+%5BCourser%5D">Nessian Courser</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNimbus%5D+%5BNaiad%5D">Nimbus Naiad</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNoble%5D+%5BQuarry%5D">Noble Quarry</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNylea%5D+%5BDisciple%5D">Nylea's Disciple</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNyxborn%5D+%5BTriton%5D">Nyxborn Triton</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNyxborn%5D+%5BWolf%5D">Nyxborn Wolf</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSetessan%5D+%5BOathsworn%5D">Setessan Oathsworn</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwordwise%5D+%5BCentaur%5D">Swordwise Centaur</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThassa%5D+%5BEmissary%5D">Thassa's Emissary</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVoyaging%5D+%5BSatyr%5D">Voyaging Satyr</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (2)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSea%5D+%5BGod%5D+%5BRevenge%5D">Sea God's Revenge</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (3)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGriptide%5D">Griptide</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMortal%5D+%5BResolve%5D">Mortal's Resolve</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSudden%5D+%5BStorm%5D">Sudden Storm</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (1)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOrdeal%5D+%5Bof%5D+%5BNylea%5D">Ordeal of Nylea</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (17)</h4>
+<ul>
+<li data-quantity="9"><span class="archive-deck-quantity">9</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D">Forest</a></li>
+<li data-quantity="8"><span class="archive-deck-quantity">8</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D">Island</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
+
+<section class="archive-deck" data-deck id="reid_duke">
+<h2>Reid Duke</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (40)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (18)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAbhorrent%5D+%5BOverlord%5D">Abhorrent Overlord</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBaleful%5D+%5BEidolon%5D">Baleful Eidolon</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlood-Toll%5D+%5BHarpy%5D">Blood-Toll Harpy</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDisciple%5D+%5Bof%5D+%5BPhenax%5D">Disciple of Phenax</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BErebos%5D+%5BEmissary%5D">Erebos's Emissary</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFelhide%5D+%5BMinotaur%5D">Felhide Minotaur</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGray%5D+%5BMerchant%5D+%5Bof%5D+%5BAsphodel%5D">Gray Merchant of Asphodel</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHerald%5D+%5Bof%5D+%5BTorment%5D">Herald of Torment</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInsatiable%5D+%5BHarpy%5D">Insatiable Harpy</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMarshmist%5D+%5BTitan%5D">Marshmist Titan</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNighthowler%5D">Nighthowler</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNyxborn%5D+%5BEidolon%5D">Nyxborn Eidolon</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOdunos%5D+%5BRiver%5D+%5BTrawler%5D">Odunos River Trawler</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPain%5D+%5BSeer%5D">Pain Seer</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPharika%5D+%5BMender%5D">Pharika's Mender</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpiteful%5D+%5BReturned%5D">Spiteful Returned</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (3)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAsphyxiate%5D">Asphyxiate</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDrown%5D+%5Bin%5D+%5BSorrow%5D">Drown in Sorrow</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSip%5D+%5Bof%5D+%5BHemlock%5D">Sip of Hemlock</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (2)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLash%5D+%5Bof%5D+%5Bthe%5D+%5BWhip%5D">Lash of the Whip</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPharika%5D+%5BCure%5D">Pharika's Cure</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (17)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D">Forest</a></li>
+<li data-quantity="13"><span class="archive-deck-quantity">13</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D">Swamp</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 So much for the pool of the American team. Here are the cards that the German team used to tear through the field:
 
-#### Manuel Hauck
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (14)
-
-1 [Courser of Kruphix](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCourser%5D+%5Bof%5D+%5BKruphix%5D) 1 [Cyclops of One-Eyed Pass](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCyclops%5D+%5Bof%5D+%5BOne-Eyed%5D+%5BPass%5D) 1 [Fanatic of Xenagos](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFanatic%5D+%5Bof%5D+%5BXenagos%5D) 1 [Leafcrown Dryad](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLeafcrown%5D+%5BDryad%5D) 1 [Nessian Asp](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNessian%5D+%5BAsp%5D) 1 [Nessian Courser](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNessian%5D+%5BCourser%5D) 1 [Nyxborn Wolf](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNyxborn%5D+%5BWolf%5D) 1 [Pheres-Band Tromper](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPheres-Band%5D+%5BTromper%5D) 2 [Satyr Rambler](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSatyr%5D+%5BRambler%5D) 1 [Setessan Oathsworn](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSetessan%5D+%5BOathsworn%5D) 1 [Swordwise Centaur](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwordwise%5D+%5BCentaur%5D) 1 [Voyaging Satyr](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVoyaging%5D+%5BSatyr%5D) 1 [Vulpine Goliath](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVulpine%5D+%5BGoliath%5D) 
-
-##### Sorcery (1)
-
-1 [Anger of the Gods](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAnger%5D+%5Bof%5D+%5Bthe%5D+%5BGods%5D) 
-
-##### Instant (5)
-
-1 [Destructive Revelry](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDestructive%5D+%5BRevelry%5D) 2 [Fall of the Hammer](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFall%5D+%5Bof%5D+%5Bthe%5D+%5BHammer%5D) 1 [Fated Intervention](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFated%5D+%5BIntervention%5D) 1 [Mortal's Resolve](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMortal%5D+%5BResolve%5D) 
-
-##### Enchantment (3)
-
-1 [Fearsome Temper](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFearsome%5D+%5BTemper%5D) 2 [Feral Invocation](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFeral%5D+%5BInvocation%5D) 
-
-##### Land (17)
-
-9 [Forest](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 7 [Mountain](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 1 [Temple of Plenty](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTemple%5D+%5Bof%5D+%5BPlenty%5D) 
-
-40 Cards 
-
-##### Red (7)
-
-1 [Cyclops of One-Eyed Pass](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCyclops%5D+%5Bof%5D+%5BOne-Eyed%5D+%5BPass%5D) 2 [Satyr Rambler](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSatyr%5D+%5BRambler%5D) 1 [Anger of the Gods](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAnger%5D+%5Bof%5D+%5Bthe%5D+%5BGods%5D) 2 [Fall of the Hammer](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFall%5D+%5Bof%5D+%5Bthe%5D+%5BHammer%5D) 1 [Fearsome Temper](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFearsome%5D+%5BTemper%5D) 
-
-##### Green (14)
-
-1 [Courser of Kruphix](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCourser%5D+%5Bof%5D+%5BKruphix%5D) 1 [Leafcrown Dryad](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLeafcrown%5D+%5BDryad%5D) 1 [Nessian Asp](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNessian%5D+%5BAsp%5D) 1 [Nessian Courser](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNessian%5D+%5BCourser%5D) 1 [Nyxborn Wolf](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNyxborn%5D+%5BWolf%5D) 1 [Pheres-Band Tromper](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPheres-Band%5D+%5BTromper%5D) 1 [Setessan Oathsworn](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSetessan%5D+%5BOathsworn%5D) 1 [Swordwise Centaur](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwordwise%5D+%5BCentaur%5D) 1 [Voyaging Satyr](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVoyaging%5D+%5BSatyr%5D) 1 [Vulpine Goliath](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVulpine%5D+%5BGoliath%5D) 1 [Fated Intervention](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFated%5D+%5BIntervention%5D) 2 [Feral Invocation](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFeral%5D+%5BInvocation%5D) 1 [Mortal's Resolve](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMortal%5D+%5BResolve%5D) 
-
-##### Multi colored (2)
-
-1 [Fanatic of Xenagos](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFanatic%5D+%5Bof%5D+%5BXenagos%5D) 1 [Destructive Revelry](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDestructive%5D+%5BRevelry%5D) 
-
-##### Colorless (17)
-
-9 [Forest](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 7 [Mountain](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 1 [Temple of Plenty](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTemple%5D+%5Bof%5D+%5BPlenty%5D) 
-
-40 Cards 
-
-##### 2 (9)
-
-1 [Leafcrown Dryad](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLeafcrown%5D+%5BDryad%5D) 2 [Satyr Rambler](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSatyr%5D+%5BRambler%5D) 1 [Swordwise Centaur](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwordwise%5D+%5BCentaur%5D) 1 [Voyaging Satyr](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVoyaging%5D+%5BSatyr%5D) 1 [Destructive Revelry](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDestructive%5D+%5BRevelry%5D) 2 [Fall of the Hammer](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFall%5D+%5Bof%5D+%5Bthe%5D+%5BHammer%5D) 1 [Mortal's Resolve](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMortal%5D+%5BResolve%5D) 
-
-##### 3 (9)
-
-1 [Courser of Kruphix](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCourser%5D+%5Bof%5D+%5BKruphix%5D) 1 [Fanatic of Xenagos](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFanatic%5D+%5Bof%5D+%5BXenagos%5D) 1 [Nessian Courser](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNessian%5D+%5BCourser%5D) 1 [Nyxborn Wolf](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNyxborn%5D+%5BWolf%5D) 1 [Setessan Oathsworn](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSetessan%5D+%5BOathsworn%5D) 1 [Anger of the Gods](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAnger%5D+%5Bof%5D+%5Bthe%5D+%5BGods%5D) 1 [Fearsome Temper](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFearsome%5D+%5BTemper%5D) 2 [Feral Invocation](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFeral%5D+%5BInvocation%5D) 
-
-##### 4 (2)
-
-1 [Cyclops of One-Eyed Pass](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCyclops%5D+%5Bof%5D+%5BOne-Eyed%5D+%5BPass%5D) 1 [Pheres-Band Tromper](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPheres-Band%5D+%5BTromper%5D) 
-
-##### 5 (2)
-
-1 [Nessian Asp](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNessian%5D+%5BAsp%5D) 1 [Fated Intervention](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFated%5D+%5BIntervention%5D) 
-
-##### 6 (1)
-
-1 [Vulpine Goliath](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVulpine%5D+%5BGoliath%5D) 
-
-23 Cards 
-
-##### Common (34)
-
-9 [Forest](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 7 [Mountain](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 1 [Courser of Kruphix](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCourser%5D+%5Bof%5D+%5BKruphix%5D) 1 [Cyclops of One-Eyed Pass](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCyclops%5D+%5Bof%5D+%5BOne-Eyed%5D+%5BPass%5D) 1 [Leafcrown Dryad](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLeafcrown%5D+%5BDryad%5D) 1 [Nessian Courser](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNessian%5D+%5BCourser%5D) 1 [Nyxborn Wolf](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNyxborn%5D+%5BWolf%5D) 1 [Pheres-Band Tromper](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPheres-Band%5D+%5BTromper%5D) 2 [Satyr Rambler](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSatyr%5D+%5BRambler%5D) 1 [Setessan Oathsworn](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSetessan%5D+%5BOathsworn%5D) 1 [Swordwise Centaur](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwordwise%5D+%5BCentaur%5D) 1 [Voyaging Satyr](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVoyaging%5D+%5BSatyr%5D) 1 [Vulpine Goliath](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVulpine%5D+%5BGoliath%5D) 2 [Fall of the Hammer](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFall%5D+%5Bof%5D+%5Bthe%5D+%5BHammer%5D) 1 [Fearsome Temper](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFearsome%5D+%5BTemper%5D) 2 [Feral Invocation](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFeral%5D+%5BInvocation%5D) 1 [Mortal's Resolve](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMortal%5D+%5BResolve%5D) 
-
-##### Uncommon (3)
-
-1 [Fanatic of Xenagos](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFanatic%5D+%5Bof%5D+%5BXenagos%5D) 1 [Nessian Asp](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNessian%5D+%5BAsp%5D) 1 [Destructive Revelry](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDestructive%5D+%5BRevelry%5D) 
-
-##### Rare (3)
-
-1 [Temple of Plenty](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTemple%5D+%5Bof%5D+%5BPlenty%5D) 1 [Anger of the Gods](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAnger%5D+%5Bof%5D+%5Bthe%5D+%5BGods%5D) 1 [Fated Intervention](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFated%5D+%5BIntervention%5D) 
-
-40 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-
-[Deal Another Hand](https://web.archive.org/web/20140301000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Feral+Invocation)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Nessian+Asp)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Feral+Invocation)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Pheres-Band+Tromper)
-
-a:23:{i:0;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Forest";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"9";}i:1;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Mountain";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"7";}i:2;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Temple of Plenty";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";}i:3;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Courser of Kruphix";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:4;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:24:"Cyclops of One-Eyed Pass";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:5;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Fanatic of Xenagos";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:6;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Leafcrown Dryad";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:7;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Nessian Asp";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:8;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Nessian Courser";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:9;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Nyxborn Wolf";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:10;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Pheres-Band Tromper";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:11;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Satyr Rambler";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";}i:12;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Setessan Oathsworn";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:13;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Swordwise Centaur";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:14;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Voyaging Satyr";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:15;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Vulpine Goliath";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:16;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Anger of the Gods";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";}i:17;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Destructive Revelry";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";}i:18;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Fall of the Hammer";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"2";}i:19;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Fated Intervention";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";}i:20;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Fearsome Temper";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"1";}i:21;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Feral Invocation";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"2";}i:22;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Mortal's Resolve";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";}} 
-
-#### Stephan Schwarz
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (15)
-
-1 [Akroan Phalanx](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAkroan%5D+%5BPhalanx%5D) 1 [Anax and Cymede](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAnax%5D+%5Band%5D+%5BCymede%5D) 1 [Archetype of Aggression](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArchetype%5D+%5Bof%5D+%5BAggression%5D) 1 [Arena Athlete](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArena%5D+%5BAthlete%5D) 1 [Ghostblade Eidolon](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGhostblade%5D+%5BEidolon%5D) 1 [Heliod's Emissary](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHeliod%5D+%5BEmissary%5D) 1 [Nyxborn Rollicker](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNyxborn%5D+%5BRollicker%5D) 1 [Nyxborn Shieldmate](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNyxborn%5D+%5BShieldmate%5D) 2 [Oreskos Sun Guide](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOreskos%5D+%5BSun%5D+%5BGuide%5D) 1 [Ornitharch](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOrnitharch%5D) 1 [Phalanx Leader](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPhalanx%5D+%5BLeader%5D) 1 [Satyr Nyx-Smith](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSatyr%5D+%5BNyx-Smith%5D) 1 [Traveling Philosopher](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTraveling%5D+%5BPhilosopher%5D) 1 [Two-Headed Cerberus](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTwo-Headed%5D+%5BCerberus%5D) 
-
-##### Sorcery (1)
-
-1 [Bolt of Keranos](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBolt%5D+%5Bof%5D+%5BKeranos%5D) 
-
-##### Instant (7)
-
-1 [Battlewise Valor](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBattlewise%5D+%5BValor%5D) 1 [Fated Conflagration](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFated%5D+%5BConflagration%5D) 1 [Glimpse the Sun God](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGlimpse%5D+%5Bthe%5D+%5BSun%5D+%5BGod%5D) 1 [Gods Willing](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGods%5D+%5BWilling%5D) 1 [Magma Jet](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMagma%5D+%5BJet%5D) 1 [Searing Blood](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSearing%5D+%5BBlood%5D) 1 [Titan's Strength](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTitan%5D+%5BStrength%5D) 
-
-##### Artifact (1)
-
-1 [Hammer of Purphoros](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHammer%5D+%5Bof%5D+%5BPurphoros%5D) 
-
-##### Land (16)
-
-8 [Mountain](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 8 [Plains](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 
-
-40 Cards 
-
-##### White (12)
-
-1 [Akroan Phalanx](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAkroan%5D+%5BPhalanx%5D) 1 [Ghostblade Eidolon](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGhostblade%5D+%5BEidolon%5D) 1 [Heliod's Emissary](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHeliod%5D+%5BEmissary%5D) 1 [Nyxborn Shieldmate](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNyxborn%5D+%5BShieldmate%5D) 2 [Oreskos Sun Guide](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOreskos%5D+%5BSun%5D+%5BGuide%5D) 1 [Ornitharch](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOrnitharch%5D) 1 [Phalanx Leader](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPhalanx%5D+%5BLeader%5D) 1 [Traveling Philosopher](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTraveling%5D+%5BPhilosopher%5D) 1 [Battlewise Valor](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBattlewise%5D+%5BValor%5D) 1 [Glimpse the Sun God](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGlimpse%5D+%5Bthe%5D+%5BSun%5D+%5BGod%5D) 1 [Gods Willing](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGods%5D+%5BWilling%5D) 
-
-##### Red (11)
-
-1 [Archetype of Aggression](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArchetype%5D+%5Bof%5D+%5BAggression%5D) 1 [Arena Athlete](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArena%5D+%5BAthlete%5D) 1 [Nyxborn Rollicker](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNyxborn%5D+%5BRollicker%5D) 1 [Satyr Nyx-Smith](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSatyr%5D+%5BNyx-Smith%5D) 1 [Two-Headed Cerberus](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTwo-Headed%5D+%5BCerberus%5D) 1 [Bolt of Keranos](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBolt%5D+%5Bof%5D+%5BKeranos%5D) 1 [Fated Conflagration](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFated%5D+%5BConflagration%5D) 1 [Hammer of Purphoros](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHammer%5D+%5Bof%5D+%5BPurphoros%5D) 1 [Magma Jet](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMagma%5D+%5BJet%5D) 1 [Searing Blood](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSearing%5D+%5BBlood%5D) 1 [Titan's Strength](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTitan%5D+%5BStrength%5D) 
-
-##### Multi colored (1)
-
-1 [Anax and Cymede](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAnax%5D+%5Band%5D+%5BCymede%5D) 
-
-##### Colorless (16)
-
-8 [Mountain](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 8 [Plains](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 
-
-40 Cards 
-
-##### 1 (5)
-
-1 [Nyxborn Rollicker](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNyxborn%5D+%5BRollicker%5D) 1 [Nyxborn Shieldmate](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNyxborn%5D+%5BShieldmate%5D) 1 [Glimpse the Sun God](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGlimpse%5D+%5Bthe%5D+%5BSun%5D+%5BGod%5D) 1 [Gods Willing](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGods%5D+%5BWilling%5D) 1 [Titan's Strength](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTitan%5D+%5BStrength%5D) 
-
-##### 2 (8)
-
-1 [Arena Athlete](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArena%5D+%5BAthlete%5D) 2 [Oreskos Sun Guide](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOreskos%5D+%5BSun%5D+%5BGuide%5D) 1 [Phalanx Leader](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPhalanx%5D+%5BLeader%5D) 1 [Traveling Philosopher](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTraveling%5D+%5BPhilosopher%5D) 1 [Battlewise Valor](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBattlewise%5D+%5BValor%5D) 1 [Magma Jet](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMagma%5D+%5BJet%5D) 1 [Searing Blood](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSearing%5D+%5BBlood%5D) 
-
-##### 3 (7)
-
-1 [Anax and Cymede](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAnax%5D+%5Band%5D+%5BCymede%5D) 1 [Archetype of Aggression](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArchetype%5D+%5Bof%5D+%5BAggression%5D) 1 [Ghostblade Eidolon](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGhostblade%5D+%5BEidolon%5D) 1 [Satyr Nyx-Smith](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSatyr%5D+%5BNyx-Smith%5D) 1 [Two-Headed Cerberus](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTwo-Headed%5D+%5BCerberus%5D) 1 [Bolt of Keranos](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBolt%5D+%5Bof%5D+%5BKeranos%5D) 1 [Hammer of Purphoros](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHammer%5D+%5Bof%5D+%5BPurphoros%5D) 
-
-##### 4 (3)
-
-1 [Akroan Phalanx](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAkroan%5D+%5BPhalanx%5D) 1 [Heliod's Emissary](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHeliod%5D+%5BEmissary%5D) 1 [Fated Conflagration](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFated%5D+%5BConflagration%5D) 
-
-##### 5 (1)
-
-1 [Ornitharch](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOrnitharch%5D) 
-
-24 Cards 
-
-##### Common (25)
-
-8 [Mountain](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 8 [Plains](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 1 [Nyxborn Rollicker](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNyxborn%5D+%5BRollicker%5D) 1 [Nyxborn Shieldmate](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNyxborn%5D+%5BShieldmate%5D) 2 [Oreskos Sun Guide](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOreskos%5D+%5BSun%5D+%5BGuide%5D) 1 [Traveling Philosopher](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTraveling%5D+%5BPhilosopher%5D) 1 [Two-Headed Cerberus](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTwo-Headed%5D+%5BCerberus%5D) 1 [Battlewise Valor](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBattlewise%5D+%5BValor%5D) 1 [Bolt of Keranos](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBolt%5D+%5Bof%5D+%5BKeranos%5D) 1 [Titan's Strength](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTitan%5D+%5BStrength%5D) 
-
-##### Uncommon (11)
-
-1 [Akroan Phalanx](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAkroan%5D+%5BPhalanx%5D) 1 [Archetype of Aggression](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArchetype%5D+%5Bof%5D+%5BAggression%5D) 1 [Arena Athlete](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArena%5D+%5BAthlete%5D) 1 [Ghostblade Eidolon](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGhostblade%5D+%5BEidolon%5D) 1 [Heliod's Emissary](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHeliod%5D+%5BEmissary%5D) 1 [Ornitharch](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOrnitharch%5D) 1 [Phalanx Leader](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPhalanx%5D+%5BLeader%5D) 1 [Satyr Nyx-Smith](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSatyr%5D+%5BNyx-Smith%5D) 1 [Glimpse the Sun God](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGlimpse%5D+%5Bthe%5D+%5BSun%5D+%5BGod%5D) 1 [Magma Jet](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMagma%5D+%5BJet%5D) 1 [Searing Blood](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSearing%5D+%5BBlood%5D) 
-
-##### Rare (4)
-
-1 [Anax and Cymede](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAnax%5D+%5Band%5D+%5BCymede%5D) 1 [Fated Conflagration](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFated%5D+%5BConflagration%5D) 1 [Gods Willing](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGods%5D+%5BWilling%5D) 1 [Hammer of Purphoros](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHammer%5D+%5Bof%5D+%5BPurphoros%5D) 
-
-40 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-
-[Deal Another Hand](https://web.archive.org/web/20140301000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Plains)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Heliod%27s+Emissary)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Oreskos+Sun+Guide)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Glimpse+the+Sun+God)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Battlewise+Valor)
-
-a:25:{i:0;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Mountain";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"8";}i:1;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Plains";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"8";}i:2;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Akroan Phalanx";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:3;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Anax and Cymede";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:4;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:23:"Archetype of Aggression";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:5;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Arena Athlete";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:6;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Ghostblade Eidolon";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:7;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Heliod's Emissary";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:8;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Nyxborn Rollicker";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:9;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Nyxborn Shieldmate";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:10;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Oreskos Sun Guide";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";}i:11;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Ornitharch";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:12;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Phalanx Leader";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:13;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Satyr Nyx-Smith";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:14;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:21:"Traveling Philosopher";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:15;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Two-Headed Cerberus";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:16;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Battlewise Valor";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";}i:17;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Bolt of Keranos";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";}i:18;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Fated Conflagration";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";}i:19;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Glimpse the Sun God";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";}i:20;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Gods Willing";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";}i:21;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Hammer of Purphoros";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"1";}i:22;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Magma Jet";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";}i:23;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Searing Blood";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";}i:24;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Titan's Strength";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";}} 
-
-#### Christian Hauck
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (15)
-
-1 [Archetype of Imagination](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArchetype%5D+%5Bof%5D+%5BImagination%5D) 1 [Battlewise Hoplite](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBattlewise%5D+%5BHoplite%5D) 2 [Chorus of the Tides](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChorus%5D+%5Bof%5D+%5Bthe%5D+%5BTides%5D) 1 [Deepwater Hypnotist](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeepwater%5D+%5BHypnotist%5D) 1 [Hopeful Eidolon](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHopeful%5D+%5BEidolon%5D) 1 [Master of Waves](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMaster%5D+%5Bof%5D+%5BWaves%5D) 1 [Nimbus Naiad](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNimbus%5D+%5BNaiad%5D) 2 [Nyxborn Triton](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNyxborn%5D+%5BTriton%5D) 1 [Sealock Monster](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSealock%5D+%5BMonster%5D) 2 [Triton Fortune Hunter](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTriton%5D+%5BFortune%5D+%5BHunter%5D) 1 [Vaporkin](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVaporkin%5D) 1 [Wavecrash Triton](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWavecrash%5D+%5BTriton%5D) 
-
-##### Instant (4)
-
-1 [Divine Verdict](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDivine%5D+%5BVerdict%5D) 1 [Griptide](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGriptide%5D) 1 [Nullify](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNullify%5D) 1 [Retraction Helix](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRetraction%5D+%5BHelix%5D) 
-
-##### Enchantment (4)
-
-1 [Aqueous Form](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAqueous%5D+%5BForm%5D) 1 [Chosen by Heliod](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChosen%5D+%5Bby%5D+%5BHeliod%5D) 1 [Ephara's Enlightenment](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEphara%5D+%5BEnlightenment%5D) 1 [Stratus Walk](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStratus%5D+%5BWalk%5D) 
-
-##### Land (17)
-
-10 [Island](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 7 [Plains](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 
-
-40 Cards 
-
-##### White (3)
-
-1 [Hopeful Eidolon](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHopeful%5D+%5BEidolon%5D) 1 [Chosen by Heliod](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChosen%5D+%5Bby%5D+%5BHeliod%5D) 1 [Divine Verdict](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDivine%5D+%5BVerdict%5D) 
-
-##### Blue (18)
-
-1 [Archetype of Imagination](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArchetype%5D+%5Bof%5D+%5BImagination%5D) 2 [Chorus of the Tides](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChorus%5D+%5Bof%5D+%5Bthe%5D+%5BTides%5D) 1 [Deepwater Hypnotist](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeepwater%5D+%5BHypnotist%5D) 1 [Master of Waves](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMaster%5D+%5Bof%5D+%5BWaves%5D) 1 [Nimbus Naiad](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNimbus%5D+%5BNaiad%5D) 2 [Nyxborn Triton](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNyxborn%5D+%5BTriton%5D) 1 [Sealock Monster](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSealock%5D+%5BMonster%5D) 2 [Triton Fortune Hunter](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTriton%5D+%5BFortune%5D+%5BHunter%5D) 1 [Vaporkin](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVaporkin%5D) 1 [Wavecrash Triton](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWavecrash%5D+%5BTriton%5D) 1 [Aqueous Form](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAqueous%5D+%5BForm%5D) 1 [Griptide](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGriptide%5D) 1 [Nullify](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNullify%5D) 1 [Retraction Helix](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRetraction%5D+%5BHelix%5D) 1 [Stratus Walk](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStratus%5D+%5BWalk%5D) 
-
-##### Multi colored (2)
-
-1 [Battlewise Hoplite](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBattlewise%5D+%5BHoplite%5D) 1 [Ephara's Enlightenment](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEphara%5D+%5BEnlightenment%5D) 
-
-##### Colorless (17)
-
-10 [Island](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 7 [Plains](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 
-
-40 Cards 
-
-##### 1 (3)
-
-1 [Hopeful Eidolon](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHopeful%5D+%5BEidolon%5D) 1 [Aqueous Form](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAqueous%5D+%5BForm%5D) 1 [Retraction Helix](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRetraction%5D+%5BHelix%5D) 
-
-##### 2 (6)
-
-1 [Battlewise Hoplite](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBattlewise%5D+%5BHoplite%5D) 1 [Deepwater Hypnotist](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeepwater%5D+%5BHypnotist%5D) 1 [Vaporkin](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVaporkin%5D) 1 [Chosen by Heliod](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChosen%5D+%5Bby%5D+%5BHeliod%5D) 1 [Nullify](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNullify%5D) 1 [Stratus Walk](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStratus%5D+%5BWalk%5D) 
-
-##### 3 (7)
-
-1 [Nimbus Naiad](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNimbus%5D+%5BNaiad%5D) 2 [Nyxborn Triton](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNyxborn%5D+%5BTriton%5D) 2 [Triton Fortune Hunter](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTriton%5D+%5BFortune%5D+%5BHunter%5D) 1 [Wavecrash Triton](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWavecrash%5D+%5BTriton%5D) 1 [Ephara's Enlightenment](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEphara%5D+%5BEnlightenment%5D) 
-
-##### 4 (5)
-
-2 [Chorus of the Tides](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChorus%5D+%5Bof%5D+%5Bthe%5D+%5BTides%5D) 1 [Master of Waves](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMaster%5D+%5Bof%5D+%5BWaves%5D) 1 [Divine Verdict](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDivine%5D+%5BVerdict%5D) 1 [Griptide](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGriptide%5D) 
-
-##### 5 (1)
-
-1 [Sealock Monster](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSealock%5D+%5BMonster%5D) 
-
-##### 6 (1)
-
-1 [Archetype of Imagination](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArchetype%5D+%5Bof%5D+%5BImagination%5D) 
-
-23 Cards 
-
-##### Common (33)
-
-10 [Island](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 7 [Plains](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 2 [Chorus of the Tides](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChorus%5D+%5Bof%5D+%5Bthe%5D+%5BTides%5D) 1 [Deepwater Hypnotist](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeepwater%5D+%5BHypnotist%5D) 1 [Hopeful Eidolon](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHopeful%5D+%5BEidolon%5D) 1 [Nimbus Naiad](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNimbus%5D+%5BNaiad%5D) 2 [Nyxborn Triton](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNyxborn%5D+%5BTriton%5D) 1 [Vaporkin](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVaporkin%5D) 1 [Wavecrash Triton](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWavecrash%5D+%5BTriton%5D) 1 [Aqueous Form](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAqueous%5D+%5BForm%5D) 1 [Chosen by Heliod](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChosen%5D+%5Bby%5D+%5BHeliod%5D) 1 [Divine Verdict](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDivine%5D+%5BVerdict%5D) 1 [Griptide](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGriptide%5D) 1 [Nullify](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNullify%5D) 1 [Retraction Helix](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRetraction%5D+%5BHelix%5D) 1 [Stratus Walk](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStratus%5D+%5BWalk%5D) 
-
-##### Uncommon (6)
-
-1 [Archetype of Imagination](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArchetype%5D+%5Bof%5D+%5BImagination%5D) 1 [Battlewise Hoplite](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBattlewise%5D+%5BHoplite%5D) 1 [Sealock Monster](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSealock%5D+%5BMonster%5D) 2 [Triton Fortune Hunter](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTriton%5D+%5BFortune%5D+%5BHunter%5D) 1 [Ephara's Enlightenment](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEphara%5D+%5BEnlightenment%5D) 
-
-##### Mythic (1)
-
-1 [Master of Waves](https://web.archive.org/web/20140301000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMaster%5D+%5Bof%5D+%5BWaves%5D) 
-
-40 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-
-[Deal Another Hand](https://web.archive.org/web/20140301000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Griptide)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Chorus+of+the+Tides)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Plains)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Chosen+by+Heliod)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Plains)
-
-a:22:{i:0;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Island";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"10";}i:1;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Plains";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"7";}i:2;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:24:"Archetype of Imagination";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:3;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Battlewise Hoplite";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:4;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Chorus of the Tides";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";}i:5;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Deepwater Hypnotist";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:6;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Hopeful Eidolon";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:7;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Master of Waves";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:8;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Nimbus Naiad";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:9;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Nyxborn Triton";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";}i:10;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Sealock Monster";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:11;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:21:"Triton Fortune Hunter";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";}i:12;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Vaporkin";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:13;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Wavecrash Triton";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:14;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Aqueous Form";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"1";}i:15;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Chosen by Heliod";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"1";}i:16;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Divine Verdict";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";}i:17;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:22:"Ephara's Enlightenment";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"1";}i:18;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Griptide";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";}i:19;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:7:"Nullify";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";}i:20;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Retraction Helix";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";}i:21;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Stratus Walk";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"1";}} 
+<section class="archive-deck" data-deck id="manuel_hauck">
+<h2>Manuel Hauck</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (40)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (14)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCourser%5D+%5Bof%5D+%5BKruphix%5D">Courser of Kruphix</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCyclops%5D+%5Bof%5D+%5BOne-Eyed%5D+%5BPass%5D">Cyclops of One-Eyed Pass</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFanatic%5D+%5Bof%5D+%5BXenagos%5D">Fanatic of Xenagos</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLeafcrown%5D+%5BDryad%5D">Leafcrown Dryad</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNessian%5D+%5BAsp%5D">Nessian Asp</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNessian%5D+%5BCourser%5D">Nessian Courser</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNyxborn%5D+%5BWolf%5D">Nyxborn Wolf</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPheres-Band%5D+%5BTromper%5D">Pheres-Band Tromper</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSatyr%5D+%5BRambler%5D">Satyr Rambler</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSetessan%5D+%5BOathsworn%5D">Setessan Oathsworn</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwordwise%5D+%5BCentaur%5D">Swordwise Centaur</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVoyaging%5D+%5BSatyr%5D">Voyaging Satyr</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVulpine%5D+%5BGoliath%5D">Vulpine Goliath</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (1)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAnger%5D+%5Bof%5D+%5Bthe%5D+%5BGods%5D">Anger of the Gods</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (5)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDestructive%5D+%5BRevelry%5D">Destructive Revelry</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFall%5D+%5Bof%5D+%5Bthe%5D+%5BHammer%5D">Fall of the Hammer</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFated%5D+%5BIntervention%5D">Fated Intervention</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMortal%5D+%5BResolve%5D">Mortal's Resolve</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (3)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFearsome%5D+%5BTemper%5D">Fearsome Temper</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFeral%5D+%5BInvocation%5D">Feral Invocation</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (17)</h4>
+<ul>
+<li data-quantity="9"><span class="archive-deck-quantity">9</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D">Forest</a></li>
+<li data-quantity="7"><span class="archive-deck-quantity">7</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D">Mountain</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTemple%5D+%5Bof%5D+%5BPlenty%5D">Temple of Plenty</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
+
+<section class="archive-deck" data-deck id="stephan_schwarz">
+<h2>Stephan Schwarz</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (40)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (15)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAkroan%5D+%5BPhalanx%5D">Akroan Phalanx</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAnax%5D+%5Band%5D+%5BCymede%5D">Anax and Cymede</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArchetype%5D+%5Bof%5D+%5BAggression%5D">Archetype of Aggression</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArena%5D+%5BAthlete%5D">Arena Athlete</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGhostblade%5D+%5BEidolon%5D">Ghostblade Eidolon</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHeliod%5D+%5BEmissary%5D">Heliod's Emissary</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNyxborn%5D+%5BRollicker%5D">Nyxborn Rollicker</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNyxborn%5D+%5BShieldmate%5D">Nyxborn Shieldmate</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOreskos%5D+%5BSun%5D+%5BGuide%5D">Oreskos Sun Guide</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOrnitharch%5D">Ornitharch</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPhalanx%5D+%5BLeader%5D">Phalanx Leader</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSatyr%5D+%5BNyx-Smith%5D">Satyr Nyx-Smith</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTraveling%5D+%5BPhilosopher%5D">Traveling Philosopher</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTwo-Headed%5D+%5BCerberus%5D">Two-Headed Cerberus</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (1)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBolt%5D+%5Bof%5D+%5BKeranos%5D">Bolt of Keranos</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (7)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBattlewise%5D+%5BValor%5D">Battlewise Valor</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFated%5D+%5BConflagration%5D">Fated Conflagration</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGlimpse%5D+%5Bthe%5D+%5BSun%5D+%5BGod%5D">Glimpse the Sun God</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGods%5D+%5BWilling%5D">Gods Willing</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMagma%5D+%5BJet%5D">Magma Jet</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSearing%5D+%5BBlood%5D">Searing Blood</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTitan%5D+%5BStrength%5D">Titan's Strength</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (1)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHammer%5D+%5Bof%5D+%5BPurphoros%5D">Hammer of Purphoros</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (16)</h4>
+<ul>
+<li data-quantity="8"><span class="archive-deck-quantity">8</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D">Mountain</a></li>
+<li data-quantity="8"><span class="archive-deck-quantity">8</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D">Plains</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
+
+<section class="archive-deck" data-deck id="christian_hauck">
+<h2>Christian Hauck</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (40)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (15)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArchetype%5D+%5Bof%5D+%5BImagination%5D">Archetype of Imagination</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBattlewise%5D+%5BHoplite%5D">Battlewise Hoplite</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChorus%5D+%5Bof%5D+%5Bthe%5D+%5BTides%5D">Chorus of the Tides</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeepwater%5D+%5BHypnotist%5D">Deepwater Hypnotist</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHopeful%5D+%5BEidolon%5D">Hopeful Eidolon</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMaster%5D+%5Bof%5D+%5BWaves%5D">Master of Waves</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNimbus%5D+%5BNaiad%5D">Nimbus Naiad</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNyxborn%5D+%5BTriton%5D">Nyxborn Triton</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSealock%5D+%5BMonster%5D">Sealock Monster</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTriton%5D+%5BFortune%5D+%5BHunter%5D">Triton Fortune Hunter</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVaporkin%5D">Vaporkin</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWavecrash%5D+%5BTriton%5D">Wavecrash Triton</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (4)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDivine%5D+%5BVerdict%5D">Divine Verdict</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGriptide%5D">Griptide</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNullify%5D">Nullify</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRetraction%5D+%5BHelix%5D">Retraction Helix</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (4)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAqueous%5D+%5BForm%5D">Aqueous Form</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChosen%5D+%5Bby%5D+%5BHeliod%5D">Chosen by Heliod</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEphara%5D+%5BEnlightenment%5D">Ephara's Enlightenment</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStratus%5D+%5BWalk%5D">Stratus Walk</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (17)</h4>
+<ul>
+<li data-quantity="10"><span class="archive-deck-quantity">10</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D">Island</a></li>
+<li data-quantity="7"><span class="archive-deck-quantity">7</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D">Plains</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 The matches between these two teams were very intense, with all three games being tied at one point. It was Stephan Schwarz who claimed the lead for the German team then, overcoming Reid Duke to make it 2 - 1.
 

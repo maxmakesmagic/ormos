@@ -68,97 +68,55 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
-#### Zvi Mowshowitz's The Solution
-
-##### 
-
- ![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (20)
-
-4 [Crimson Acolyte](https://web.archive.org/web/20080905000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrimson%5D+%5BAcolyte%5D) 4 [Galina's Knight](https://web.archive.org/web/20080905000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGalina%5D+%5BKnight%5D) 4 [Meddling Mage](https://web.archive.org/web/20080905000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMeddling%5D+%5BMage%5D) 4 [Stormscape Apprentice](https://web.archive.org/web/20080905000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStormscape%5D+%5BApprentice%5D) 4 [Voice of All](https://web.archive.org/web/20080905000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVoice%5D+%5Bof%5D+%5BAll%5D) 
-
-##### Instant (16)
-
-4 [Absorb](https://web.archive.org/web/20080905000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAbsorb%5D) 4 [Exclude](https://web.archive.org/web/20080905000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BExclude%5D) 4 [Fact or Fiction](https://web.archive.org/web/20080905000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFact%5D+%5Bor%5D+%5BFiction%5D) 4 [Repulse](https://web.archive.org/web/20080905000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRepulse%5D) 
-
-##### Land (24)
-
-4 [Coastal Tower](https://web.archive.org/web/20080905000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCoastal%5D+%5BTower%5D) 10 [Island](https://web.archive.org/web/20080905000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 10 [Plains](https://web.archive.org/web/20080905000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 
-
-60 Cards 
-
-##### Sideboard (15)
-
-2 [Aura Blast](https://web.archive.org/web/20080905000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAura%5D+%5BBlast%5D) 3 [Crusading Knight](https://web.archive.org/web/20080905000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrusading%5D+%5BKnight%5D) 4 [Disrupt](https://web.archive.org/web/20080905000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDisrupt%5D) 3 [Gainsay](https://web.archive.org/web/20080905000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGainsay%5D) 3 [Pure Reflection](https://web.archive.org/web/20080905000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPure%5D+%5BReflection%5D) 
-
-##### White (16)
-
-4 [Crimson Acolyte](https://web.archive.org/web/20080905000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrimson%5D+%5BAcolyte%5D) 4 [Voice of All](https://web.archive.org/web/20080905000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVoice%5D+%5Bof%5D+%5BAll%5D) 2 [Aura Blast](https://web.archive.org/web/20080905000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAura%5D+%5BBlast%5D) 3 [Crusading Knight](https://web.archive.org/web/20080905000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrusading%5D+%5BKnight%5D) 3 [Pure Reflection](https://web.archive.org/web/20080905000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPure%5D+%5BReflection%5D) 
-
-##### Blue (23)
-
-4 [Stormscape Apprentice](https://web.archive.org/web/20080905000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStormscape%5D+%5BApprentice%5D) 4 [Exclude](https://web.archive.org/web/20080905000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BExclude%5D) 4 [Fact or Fiction](https://web.archive.org/web/20080905000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFact%5D+%5Bor%5D+%5BFiction%5D) 4 [Repulse](https://web.archive.org/web/20080905000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRepulse%5D) 4 [Disrupt](https://web.archive.org/web/20080905000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDisrupt%5D) 3 [Gainsay](https://web.archive.org/web/20080905000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGainsay%5D) 
-
-##### Multi colored (12)
-
-4 [Galina's Knight](https://web.archive.org/web/20080905000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGalina%5D+%5BKnight%5D) 4 [Meddling Mage](https://web.archive.org/web/20080905000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMeddling%5D+%5BMage%5D) 4 [Absorb](https://web.archive.org/web/20080905000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAbsorb%5D) 
-
-##### Colorless (24)
-
-4 [Coastal Tower](https://web.archive.org/web/20080905000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCoastal%5D+%5BTower%5D) 10 [Island](https://web.archive.org/web/20080905000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 10 [Plains](https://web.archive.org/web/20080905000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 
-
-75 Cards 
-
-##### 1 (8)
-
-4 [Stormscape Apprentice](https://web.archive.org/web/20080905000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStormscape%5D+%5BApprentice%5D) 4 [Disrupt](https://web.archive.org/web/20080905000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDisrupt%5D) 
-
-##### 2 (17)
-
-4 [Crimson Acolyte](https://web.archive.org/web/20080905000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrimson%5D+%5BAcolyte%5D) 4 [Galina's Knight](https://web.archive.org/web/20080905000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGalina%5D+%5BKnight%5D) 4 [Meddling Mage](https://web.archive.org/web/20080905000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMeddling%5D+%5BMage%5D) 2 [Aura Blast](https://web.archive.org/web/20080905000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAura%5D+%5BBlast%5D) 3 [Gainsay](https://web.archive.org/web/20080905000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGainsay%5D) 
-
-##### 3 (15)
-
-4 [Absorb](https://web.archive.org/web/20080905000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAbsorb%5D) 4 [Exclude](https://web.archive.org/web/20080905000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BExclude%5D) 4 [Repulse](https://web.archive.org/web/20080905000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRepulse%5D) 3 [Pure Reflection](https://web.archive.org/web/20080905000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPure%5D+%5BReflection%5D) 
-
-##### 4 (11)
-
-4 [Voice of All](https://web.archive.org/web/20080905000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVoice%5D+%5Bof%5D+%5BAll%5D) 4 [Fact or Fiction](https://web.archive.org/web/20080905000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFact%5D+%5Bor%5D+%5BFiction%5D) 3 [Crusading Knight](https://web.archive.org/web/20080905000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrusading%5D+%5BKnight%5D) 
-
-51 Cards 
-
-##### Common (42)
-
-10 [Island](https://web.archive.org/web/20080905000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 10 [Plains](https://web.archive.org/web/20080905000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 4 [Crimson Acolyte](https://web.archive.org/web/20080905000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrimson%5D+%5BAcolyte%5D) 4 [Galina's Knight](https://web.archive.org/web/20080905000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGalina%5D+%5BKnight%5D) 4 [Stormscape Apprentice](https://web.archive.org/web/20080905000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStormscape%5D+%5BApprentice%5D) 4 [Exclude](https://web.archive.org/web/20080905000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BExclude%5D) 4 [Repulse](https://web.archive.org/web/20080905000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRepulse%5D) 2 [Aura Blast](https://web.archive.org/web/20080905000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAura%5D+%5BBlast%5D) 
-
-##### Uncommon (15)
-
-4 [Coastal Tower](https://web.archive.org/web/20080905000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCoastal%5D+%5BTower%5D) 4 [Fact or Fiction](https://web.archive.org/web/20080905000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFact%5D+%5Bor%5D+%5BFiction%5D) 4 [Disrupt](https://web.archive.org/web/20080905000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDisrupt%5D) 3 [Gainsay](https://web.archive.org/web/20080905000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGainsay%5D) 
-
-##### Rare (18)
-
-4 [Meddling Mage](https://web.archive.org/web/20080905000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMeddling%5D+%5BMage%5D) 4 [Voice of All](https://web.archive.org/web/20080905000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVoice%5D+%5Bof%5D+%5BAll%5D) 4 [Absorb](https://web.archive.org/web/20080905000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAbsorb%5D) 3 [Crusading Knight](https://web.archive.org/web/20080905000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrusading%5D+%5BKnight%5D) 3 [Pure Reflection](https://web.archive.org/web/20080905000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPure%5D+%5BReflection%5D) 
-
-75 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Coastal+Tower)
-
-[Deal Another Hand](https://web.archive.org/web/20080905000000/http://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Exclude)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Coastal+Tower)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Absorb)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Repulse)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Crimson+Acolyte)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Voice+of+All)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Plains)
-
-a:17:{i:0;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Coastal Tower";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"10";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Island";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"10";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Plains";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Crimson Acolyte";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Galina's Knight";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Meddling Mage";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:21:"Stormscape Apprentice";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Voice of All";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Absorb";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:7:"Exclude";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Fact or Fiction";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:7:"Repulse";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Aura Blast";s:22:"field\_card\_image\_front";a:0:{}}}i:13;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Crusading Knight";s:22:"field\_card\_image\_front";a:0:{}}}i:14;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:7:"Disrupt";s:22:"field\_card\_image\_front";a:0:{}}}i:15;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:7:"Gainsay";s:22:"field\_card\_image\_front";a:0:{}}}i:16;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Pure Reflection";s:22:"field\_card\_image\_front";a:0:{}}}} 
+<section class="archive-deck" data-deck id="zvi_mowshowitzs_the_solution">
+<h2>Zvi Mowshowitz's The Solution</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (20)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrimson%5D+%5BAcolyte%5D">Crimson Acolyte</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGalina%5D+%5BKnight%5D">Galina's Knight</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMeddling%5D+%5BMage%5D">Meddling Mage</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStormscape%5D+%5BApprentice%5D">Stormscape Apprentice</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVoice%5D+%5Bof%5D+%5BAll%5D">Voice of All</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (16)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAbsorb%5D">Absorb</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BExclude%5D">Exclude</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFact%5D+%5Bor%5D+%5BFiction%5D">Fact or Fiction</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRepulse%5D">Repulse</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (24)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCoastal%5D+%5BTower%5D">Coastal Tower</a></li>
+<li data-quantity="10"><span class="archive-deck-quantity">10</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D">Island</a></li>
+<li data-quantity="10"><span class="archive-deck-quantity">10</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D">Plains</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (15)</h3>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAura%5D+%5BBlast%5D">Aura Blast</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrusading%5D+%5BKnight%5D">Crusading Knight</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDisrupt%5D">Disrupt</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGainsay%5D">Gainsay</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPure%5D+%5BReflection%5D">Pure Reflection</a></li>
+</ul>
+</div>
+</div>
+</div>
+</section>
 
 In honor of the Hall of Fame ballots being tabulated this week, Daily Decks is examining current Hall of Famer’s most famous creations. While Zvi Mowshowitz is a veteran deck builder, the creation that earned him his first Pro Tour title was a blue-white concoction simply dubbed "The Solution." Expecting a horde of red-green decks at [Pro Tour–Tokyo](https://web.archive.org/web/20080905000000/http://www.wizards.com/sideboard/event.asp?event=PTTOK01) Zvi came prepared with protection from red creatures like [Crimson Acolyte](https://web.archive.org/web/20080905000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Crimson+Acolyte) and [Galina's Knight](https://web.archive.org/web/20080905000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Galina%27s+Knight) ready to rip [Skizzik](https://web.archive.org/web/20080905000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Skizzik)s to shreds. When asked for a comment on the deck now, Zvi said:
 

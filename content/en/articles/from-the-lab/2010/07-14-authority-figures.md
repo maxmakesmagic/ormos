@@ -82,111 +82,58 @@ The first creatures that I looked for were mildly expensive (say, a converted ma
 
 What's my win condition? Other than beating down and drawing cards (which is extremely fun), I went with [Gilt-Leaf Archdruid](https://web.archive.org/web/20100714000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gilt-Leaf+Archdruid). Whoa! Now there are three possible card-drawers in the deck, and getting them all out results in craziness. Gaining control of all your opponents land seems like a pretty good way to ensure a victory as well.
 
-#### Garruk's Druidfest
-
-##### 
-
-[![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)](https://web.archive.org/web/20100714000000/http://magic.wizards.com/en/decklist/deck-list-19b488f9a1f3b42a3c2cbdf5e7da0111.txt?n=Garruk%27s%20Druidfest)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Planeswalker (1)
-
-1 [Garruk Wildspeaker](https://web.archive.org/web/20100714000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Garruk%2BWildspeaker) 
-
-##### Creature (31)
-
-1 [Centaur Omenreader](https://web.archive.org/web/20100714000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Centaur%2BOmenreader) 4 [Garruk's Companion](https://web.archive.org/web/20100714000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Garruk%2527s%2BCompanion) 4 [Garruk's Packleader](https://web.archive.org/web/20100714000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Garruk%2527s%2BPackleader) 4 [Llanowar Elves](https://web.archive.org/web/20100714000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Llanowar%2BElves) 4 [Joraga Treespeaker](https://web.archive.org/web/20100714000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Joraga%2BTreespeaker) 4 [Arbor Elf](https://web.archive.org/web/20100714000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Arbor%2BElf) 2 [Boartusk Liege](https://web.archive.org/web/20100714000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Boartusk%2BLiege) 2 [Wilt-Leaf Liege](https://web.archive.org/web/20100714000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Wilt-Leaf%2BLiege) 2 [Joraga Warcaller](https://web.archive.org/web/20100714000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Joraga%2BWarcaller) 1 [Tolsimir Wolfblood](https://web.archive.org/web/20100714000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Tolsimir%2BWolfblood) 2 [Gilt-Leaf Archdruid](https://web.archive.org/web/20100714000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Gilt-Leaf%2BArchdruid) 1 [Khalni Hydra](https://web.archive.org/web/20100714000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Khalni%2BHydra) 
-
-##### Sorcery (3)
-
-3 [Overwhelming Stampede](https://web.archive.org/web/20100714000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Overwhelming%2BStampede) 
-
-##### Enchantment (3)
-
-3 [Kavu Lair](https://web.archive.org/web/20100714000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Kavu%2BLair) 
-
-##### Land (22)
-
-18 [Forest](https://web.archive.org/web/20100714000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Forest) 4 [Temple Garden](https://web.archive.org/web/20100714000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Temple%2BGarden) 
-
-60 Cards 
-
-##### Green (33)
-
-1 [Centaur Omenreader](https://web.archive.org/web/20100714000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Centaur%2BOmenreader) 4 [Garruk's Companion](https://web.archive.org/web/20100714000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Garruk%2527s%2BCompanion) 4 [Garruk's Packleader](https://web.archive.org/web/20100714000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Garruk%2527s%2BPackleader) 4 [Llanowar Elves](https://web.archive.org/web/20100714000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Llanowar%2BElves) 4 [Joraga Treespeaker](https://web.archive.org/web/20100714000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Joraga%2BTreespeaker) 4 [Arbor Elf](https://web.archive.org/web/20100714000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Arbor%2BElf) 2 [Joraga Warcaller](https://web.archive.org/web/20100714000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Joraga%2BWarcaller) 2 [Gilt-Leaf Archdruid](https://web.archive.org/web/20100714000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Gilt-Leaf%2BArchdruid) 1 [Khalni Hydra](https://web.archive.org/web/20100714000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Khalni%2BHydra) 3 [Overwhelming Stampede](https://web.archive.org/web/20100714000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Overwhelming%2BStampede) 3 [Kavu Lair](https://web.archive.org/web/20100714000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Kavu%2BLair) 1 [Garruk Wildspeaker](https://web.archive.org/web/20100714000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Garruk%2BWildspeaker) 
-
-##### Multi colored (5)
-
-2 [Boartusk Liege](https://web.archive.org/web/20100714000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Boartusk%2BLiege) 2 [Wilt-Leaf Liege](https://web.archive.org/web/20100714000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Wilt-Leaf%2BLiege) 1 [Tolsimir Wolfblood](https://web.archive.org/web/20100714000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Tolsimir%2BWolfblood) 
-
-##### Colorless (22)
-
-18 [Forest](https://web.archive.org/web/20100714000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Forest) 4 [Temple Garden](https://web.archive.org/web/20100714000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Temple%2BGarden) 
-
-60 Cards 
-
-##### 1 (14)
-
-4 [Llanowar Elves](https://web.archive.org/web/20100714000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Llanowar%2BElves) 4 [Joraga Treespeaker](https://web.archive.org/web/20100714000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Joraga%2BTreespeaker) 4 [Arbor Elf](https://web.archive.org/web/20100714000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Arbor%2BElf) 2 [Joraga Warcaller](https://web.archive.org/web/20100714000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Joraga%2BWarcaller) 
-
-##### 2 (4)
-
-4 [Garruk's Companion](https://web.archive.org/web/20100714000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Garruk%2527s%2BCompanion) 
-
-##### 3 (3)
-
-3 [Kavu Lair](https://web.archive.org/web/20100714000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Kavu%2BLair) 
-
-##### 4 (6)
-
-1 [Centaur Omenreader](https://web.archive.org/web/20100714000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Centaur%2BOmenreader) 2 [Boartusk Liege](https://web.archive.org/web/20100714000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Boartusk%2BLiege) 2 [Wilt-Leaf Liege](https://web.archive.org/web/20100714000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Wilt-Leaf%2BLiege) 1 [Garruk Wildspeaker](https://web.archive.org/web/20100714000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Garruk%2BWildspeaker) 
-
-##### 5 (9)
-
-4 [Garruk's Packleader](https://web.archive.org/web/20100714000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Garruk%2527s%2BPackleader) 2 [Gilt-Leaf Archdruid](https://web.archive.org/web/20100714000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Gilt-Leaf%2BArchdruid) 3 [Overwhelming Stampede](https://web.archive.org/web/20100714000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Overwhelming%2BStampede) 
-
-##### 6 (1)
-
-1 [Tolsimir Wolfblood](https://web.archive.org/web/20100714000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Tolsimir%2BWolfblood) 
-
-##### 8 (1)
-
-1 [Khalni Hydra](https://web.archive.org/web/20100714000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Khalni%2BHydra) 
-
-38 Cards 
-
-##### Common (30)
-
-18 [Forest](https://web.archive.org/web/20100714000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Forest) 4 [Garruk's Companion](https://web.archive.org/web/20100714000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Garruk%2527s%2BCompanion) 4 [Llanowar Elves](https://web.archive.org/web/20100714000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Llanowar%2BElves) 4 [Arbor Elf](https://web.archive.org/web/20100714000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Arbor%2BElf) 
-
-##### Uncommon (9)
-
-1 [Centaur Omenreader](https://web.archive.org/web/20100714000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Centaur%2BOmenreader) 4 [Garruk's Packleader](https://web.archive.org/web/20100714000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Garruk%2527s%2BPackleader) 4 [Joraga Treespeaker](https://web.archive.org/web/20100714000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Joraga%2BTreespeaker) 
-
-##### Rare (19)
-
-4 [Temple Garden](https://web.archive.org/web/20100714000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Temple%2BGarden) 2 [Boartusk Liege](https://web.archive.org/web/20100714000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Boartusk%2BLiege) 2 [Wilt-Leaf Liege](https://web.archive.org/web/20100714000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Wilt-Leaf%2BLiege) 2 [Joraga Warcaller](https://web.archive.org/web/20100714000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Joraga%2BWarcaller) 1 [Tolsimir Wolfblood](https://web.archive.org/web/20100714000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Tolsimir%2BWolfblood) 2 [Gilt-Leaf Archdruid](https://web.archive.org/web/20100714000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Gilt-Leaf%2BArchdruid) 3 [Overwhelming Stampede](https://web.archive.org/web/20100714000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Overwhelming%2BStampede) 3 [Kavu Lair](https://web.archive.org/web/20100714000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Kavu%2BLair) 
-
-##### Mythic (2)
-
-1 [Khalni Hydra](https://web.archive.org/web/20100714000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Khalni%2BHydra) 1 [Garruk Wildspeaker](https://web.archive.org/web/20100714000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Garruk%2BWildspeaker) 
-
-60 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest) 
-
-[Deal Another Hand](https://web.archive.org/web/20100714000000/http://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Garruk%27s+Packleader)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Joraga+Warcaller)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Llanowar+Elves)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
+<section class="archive-deck" data-deck id="garruks_druidfest">
+<h2>Garruk's Druidfest</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Planeswalker (1)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Garruk%2BWildspeaker">Garruk Wildspeaker</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Creature (31)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Centaur%2BOmenreader">Centaur Omenreader</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Garruk%2527s%2BCompanion">Garruk's Companion</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Garruk%2527s%2BPackleader">Garruk's Packleader</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Llanowar%2BElves">Llanowar Elves</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Joraga%2BTreespeaker">Joraga Treespeaker</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Arbor%2BElf">Arbor Elf</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Boartusk%2BLiege">Boartusk Liege</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Wilt-Leaf%2BLiege">Wilt-Leaf Liege</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Joraga%2BWarcaller">Joraga Warcaller</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Tolsimir%2BWolfblood">Tolsimir Wolfblood</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Gilt-Leaf%2BArchdruid">Gilt-Leaf Archdruid</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Khalni%2BHydra">Khalni Hydra</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (3)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Overwhelming%2BStampede">Overwhelming Stampede</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (3)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Kavu%2BLair">Kavu Lair</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (22)</h4>
+<ul>
+<li data-quantity="18"><span class="archive-deck-quantity">18</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Forest">Forest</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Temple%2BGarden">Temple Garden</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
   
 
@@ -216,99 +163,58 @@ I was looking for some fun permanents to return with [Sun Titan](https://web.arc
 
 Overall, this is a fun Giant/Elemental deck that focuses on [Sun Titan](https://web.archive.org/web/20100714000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sun+Titan). [Inferno Titan](https://web.archive.org/web/20100714000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Inferno+Titan) doesn't need too much help to be broken, but a single [World at War](https://web.archive.org/web/20100714000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=World+at+War) could be the nail in the coffin. And since Infernos and Suns are both objects of high temperature, I dub the deck ...
 
-#### Hot Giants
-
-##### 
-
-[![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)](https://web.archive.org/web/20100714000000/http://magic.wizards.com/en/decklist/deck-list-6114fe32c06415c3bec23509862f88ec.txt?n=Hot%20Giants)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (28)
-
-4 [Sun Titan](https://web.archive.org/web/20100714000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Sun%2BTitan) 2 [Inferno Titan](https://web.archive.org/web/20100714000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Inferno%2BTitan) 2 [Giant Harbinger](https://web.archive.org/web/20100714000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Giant%2BHarbinger) 4 [Stinkdrinker Daredevil](https://web.archive.org/web/20100714000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Stinkdrinker%2BDaredevil) 2 [Hearthcage Giant](https://web.archive.org/web/20100714000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Hearthcage%2BGiant) 4 [Seething Pathblazer](https://web.archive.org/web/20100714000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Seething%2BPathblazer) 2 [Longhorn Firebeast](https://web.archive.org/web/20100714000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Longhorn%2BFirebeast) 4 [Inner-Flame Acolyte](https://web.archive.org/web/20100714000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Inner-Flame%2BAcolyte) 4 [Bottle Gnomes](https://web.archive.org/web/20100714000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Bottle%2BGnomes) 
-
-##### Sorcery (1)
-
-1 [World at War](https://web.archive.org/web/20100714000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=World%2Bat%2BWar) 
-
-##### Artifact (4)
-
-4 [Moonglove Extract](https://web.archive.org/web/20100714000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Moonglove%2BExtract) 
-
-##### Enchantment (3)
-
-1 [Solitary Confinement](https://web.archive.org/web/20100714000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Solitary%2BConfinement) 2 [Promise of Bunrei](https://web.archive.org/web/20100714000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Promise%2Bof%2BBunrei) 
-
-##### Land (24)
-
-4 [Ancient Amphitheater](https://web.archive.org/web/20100714000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Ancient%2BAmphitheater) 4 [Rugged Prairie](https://web.archive.org/web/20100714000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Rugged%2BPrairie) 13 [Mountain](https://web.archive.org/web/20100714000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Mountain) 3 [Plains](https://web.archive.org/web/20100714000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Plains) 
-
-60 Cards 
-
-##### White (7)
-
-4 [Sun Titan](https://web.archive.org/web/20100714000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Sun%2BTitan) 1 [Solitary Confinement](https://web.archive.org/web/20100714000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Solitary%2BConfinement) 2 [Promise of Bunrei](https://web.archive.org/web/20100714000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Promise%2Bof%2BBunrei) 
-
-##### Red (21)
-
-2 [Inferno Titan](https://web.archive.org/web/20100714000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Inferno%2BTitan) 2 [Giant Harbinger](https://web.archive.org/web/20100714000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Giant%2BHarbinger) 4 [Stinkdrinker Daredevil](https://web.archive.org/web/20100714000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Stinkdrinker%2BDaredevil) 2 [Hearthcage Giant](https://web.archive.org/web/20100714000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Hearthcage%2BGiant) 4 [Seething Pathblazer](https://web.archive.org/web/20100714000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Seething%2BPathblazer) 2 [Longhorn Firebeast](https://web.archive.org/web/20100714000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Longhorn%2BFirebeast) 4 [Inner-Flame Acolyte](https://web.archive.org/web/20100714000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Inner-Flame%2BAcolyte) 1 [World at War](https://web.archive.org/web/20100714000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=World%2Bat%2BWar) 
-
-##### Colorless (32)
-
-4 [Ancient Amphitheater](https://web.archive.org/web/20100714000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Ancient%2BAmphitheater) 4 [Rugged Prairie](https://web.archive.org/web/20100714000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Rugged%2BPrairie) 13 [Mountain](https://web.archive.org/web/20100714000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Mountain) 3 [Plains](https://web.archive.org/web/20100714000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Plains) 4 [Bottle Gnomes](https://web.archive.org/web/20100714000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Bottle%2BGnomes) 4 [Moonglove Extract](https://web.archive.org/web/20100714000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Moonglove%2BExtract) 
-
-60 Cards 
-
-##### 3 (25)
-
-4 [Stinkdrinker Daredevil](https://web.archive.org/web/20100714000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Stinkdrinker%2BDaredevil) 4 [Seething Pathblazer](https://web.archive.org/web/20100714000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Seething%2BPathblazer) 2 [Longhorn Firebeast](https://web.archive.org/web/20100714000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Longhorn%2BFirebeast) 4 [Inner-Flame Acolyte](https://web.archive.org/web/20100714000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Inner-Flame%2BAcolyte) 4 [Bottle Gnomes](https://web.archive.org/web/20100714000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Bottle%2BGnomes) 4 [Moonglove Extract](https://web.archive.org/web/20100714000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Moonglove%2BExtract) 1 [Solitary Confinement](https://web.archive.org/web/20100714000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Solitary%2BConfinement) 2 [Promise of Bunrei](https://web.archive.org/web/20100714000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Promise%2Bof%2BBunrei) 
-
-##### 5 (3)
-
-2 [Giant Harbinger](https://web.archive.org/web/20100714000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Giant%2BHarbinger) 1 [World at War](https://web.archive.org/web/20100714000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=World%2Bat%2BWar) 
-
-##### 6 (6)
-
-4 [Sun Titan](https://web.archive.org/web/20100714000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Sun%2BTitan) 2 [Inferno Titan](https://web.archive.org/web/20100714000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Inferno%2BTitan) 
-
-##### 8 (2)
-
-2 [Hearthcage Giant](https://web.archive.org/web/20100714000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Hearthcage%2BGiant) 
-
-36 Cards 
-
-##### Common (34)
-
-13 [Mountain](https://web.archive.org/web/20100714000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Mountain) 3 [Plains](https://web.archive.org/web/20100714000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Plains) 4 [Stinkdrinker Daredevil](https://web.archive.org/web/20100714000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Stinkdrinker%2BDaredevil) 4 [Seething Pathblazer](https://web.archive.org/web/20100714000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Seething%2BPathblazer) 2 [Longhorn Firebeast](https://web.archive.org/web/20100714000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Longhorn%2BFirebeast) 4 [Inner-Flame Acolyte](https://web.archive.org/web/20100714000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Inner-Flame%2BAcolyte) 4 [Moonglove Extract](https://web.archive.org/web/20100714000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Moonglove%2BExtract) 
-
-##### Uncommon (8)
-
-2 [Giant Harbinger](https://web.archive.org/web/20100714000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Giant%2BHarbinger) 2 [Hearthcage Giant](https://web.archive.org/web/20100714000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Hearthcage%2BGiant) 4 [Bottle Gnomes](https://web.archive.org/web/20100714000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Bottle%2BGnomes) 
-
-##### Rare (12)
-
-4 [Ancient Amphitheater](https://web.archive.org/web/20100714000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Ancient%2BAmphitheater) 4 [Rugged Prairie](https://web.archive.org/web/20100714000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Rugged%2BPrairie) 1 [World at War](https://web.archive.org/web/20100714000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=World%2Bat%2BWar) 1 [Solitary Confinement](https://web.archive.org/web/20100714000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Solitary%2BConfinement) 2 [Promise of Bunrei](https://web.archive.org/web/20100714000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Promise%2Bof%2BBunrei) 
-
-##### Mythic (6)
-
-4 [Sun Titan](https://web.archive.org/web/20100714000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Sun%2BTitan) 2 [Inferno Titan](https://web.archive.org/web/20100714000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Inferno%2BTitan) 
-
-60 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Ancient+Amphitheater) 
-
-[Deal Another Hand](https://web.archive.org/web/20100714000000/http://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Stinkdrinker+Daredevil)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Rugged+Prairie)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Hearthcage+Giant)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Bottle+Gnomes)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Bottle+Gnomes)
+<section class="archive-deck" data-deck id="hot_giants">
+<h2>Hot Giants</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (28)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Sun%2BTitan">Sun Titan</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Inferno%2BTitan">Inferno Titan</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Giant%2BHarbinger">Giant Harbinger</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Stinkdrinker%2BDaredevil">Stinkdrinker Daredevil</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Hearthcage%2BGiant">Hearthcage Giant</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Seething%2BPathblazer">Seething Pathblazer</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Longhorn%2BFirebeast">Longhorn Firebeast</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Inner-Flame%2BAcolyte">Inner-Flame Acolyte</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Bottle%2BGnomes">Bottle Gnomes</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (1)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=World%2Bat%2BWar">World at War</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Moonglove%2BExtract">Moonglove Extract</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (3)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Solitary%2BConfinement">Solitary Confinement</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Promise%2Bof%2BBunrei">Promise of Bunrei</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (24)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Ancient%2BAmphitheater">Ancient Amphitheater</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Rugged%2BPrairie">Rugged Prairie</a></li>
+<li data-quantity="13"><span class="archive-deck-quantity">13</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Mountain">Mountain</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Plains">Plains</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
   
 

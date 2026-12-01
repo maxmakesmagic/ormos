@@ -77,112 +77,72 @@ Basically, the deck wins by searching for its win condition, [Tendrils of Agony]
 
 The deck also has strength in how much hand disruption it plays. The combo part of the deck does not take up much space, and don't forget the storm count of those discard spells.
 
-#### Yuta Takahashi's Storm
-
-##### 
-
-[![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)](https://web.archive.org/web/20150302000000/http://magic.wizards.com/en/decklist/deck-list-ce9a847d5e65c349a7a6b1eac9a38c93?n=Yuta%20Takahashi%27s%20Storm)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Sorcery (24)
-
-4 [Ponder](https://web.archive.org/web/20150302000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ponder]) 4 [Gitaxian Probe](https://web.archive.org/web/20150302000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Gitaxian]+[Probe]) 4 [Infernal Tutor](https://web.archive.org/web/20150302000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Infernal]+[Tutor]) 4 [Duress](https://web.archive.org/web/20150302000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Duress]) 3 [Cabal Therapy](https://web.archive.org/web/20150302000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Cabal]+[Therapy]) 2 [Preordain](https://web.archive.org/web/20150302000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Preordain]) 1 [Tendrils of Agony](https://web.archive.org/web/20150302000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Tendrils]+[of]+[Agony]) 1 [Past in Flames](https://web.archive.org/web/20150302000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Past]+[in]+[Flames]) 1 [Grim Tutor](https://web.archive.org/web/20150302000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Grim]+[Tutor]) 
-
-##### Instant (13)
-
-4 [Brainstorm](https://web.archive.org/web/20150302000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Brainstorm]) 4 [Dark Ritual](https://web.archive.org/web/20150302000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dark]+[Ritual]) 4 [Cabal Ritual](https://web.archive.org/web/20150302000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Cabal]+[Ritual]) 1 [Ad nauseam](https://web.archive.org/web/20150302000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ad]+[nauseam]) 
-
-##### Artifact (8)
-
-4 [Lotus Petal](https://web.archive.org/web/20150302000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Lotus]+[Petal]) 4 [Lion's Eye Diamond](https://web.archive.org/web/20150302000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Lion]+[Eye]+[Diamond]) 
-
-##### Land (15)
-
-3 [Flooded Strand](https://web.archive.org/web/20150302000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Flooded]+[Strand]) 3 [Misty Rainforest](https://web.archive.org/web/20150302000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Misty]+[Rainforest]) 3 [Scalding Tarn](https://web.archive.org/web/20150302000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Scalding]+[Tarn]) 3 [Underground Sea](https://web.archive.org/web/20150302000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Underground]+[Sea]) 1 [Volcanic Island](https://web.archive.org/web/20150302000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Volcanic]+[Island]) 1 [Tropical Island](https://web.archive.org/web/20150302000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Tropical]+[Island]) 1 [Island](https://web.archive.org/web/20150302000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Island]) 
-
-60 Cards 
-
-##### Sideboard (15)
-
-2 [Hurkyl's Recall](https://web.archive.org/web/20150302000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Hurkyl]+[Recall]) 2 [Disfigure](https://web.archive.org/web/20150302000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Disfigure]) 2 [Empty the Warrens](https://web.archive.org/web/20150302000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Empty]+[the]+[Warrens]) 2 [Pyroclasm](https://web.archive.org/web/20150302000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Pyroclasm]) 2 [Abrupt Decay](https://web.archive.org/web/20150302000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Abrupt]+[Decay]) 1 [Massacre](https://web.archive.org/web/20150302000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Massacre]) 1 [Surgical Extraction](https://web.archive.org/web/20150302000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Surgical]+[Extraction]) 1 [Ancient Grudge](https://web.archive.org/web/20150302000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ancient]+[Grudge]) 1 [Reverent Silence](https://web.archive.org/web/20150302000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Reverent]+[Silence]) 1 [Defense Grid](https://web.archive.org/web/20150302000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Defense]+[Grid]) 
-
-##### Blue (16)
-
-4 [Brainstorm](https://web.archive.org/web/20150302000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Brainstorm]) 4 [Ponder](https://web.archive.org/web/20150302000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ponder]) 4 [Gitaxian Probe](https://web.archive.org/web/20150302000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Gitaxian]+[Probe]) 2 [Preordain](https://web.archive.org/web/20150302000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Preordain]) 2 [Hurkyl's Recall](https://web.archive.org/web/20150302000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Hurkyl]+[Recall]) 
-
-##### Black (26)
-
-4 [Dark Ritual](https://web.archive.org/web/20150302000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dark]+[Ritual]) 4 [Cabal Ritual](https://web.archive.org/web/20150302000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Cabal]+[Ritual]) 4 [Infernal Tutor](https://web.archive.org/web/20150302000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Infernal]+[Tutor]) 4 [Duress](https://web.archive.org/web/20150302000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Duress]) 3 [Cabal Therapy](https://web.archive.org/web/20150302000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Cabal]+[Therapy]) 1 [Ad nauseam](https://web.archive.org/web/20150302000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ad]+[nauseam]) 1 [Tendrils of Agony](https://web.archive.org/web/20150302000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Tendrils]+[of]+[Agony]) 1 [Grim Tutor](https://web.archive.org/web/20150302000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Grim]+[Tutor]) 2 [Disfigure](https://web.archive.org/web/20150302000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Disfigure]) 1 [Massacre](https://web.archive.org/web/20150302000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Massacre]) 1 [Surgical Extraction](https://web.archive.org/web/20150302000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Surgical]+[Extraction]) 
-
-##### Red (6)
-
-1 [Past in Flames](https://web.archive.org/web/20150302000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Past]+[in]+[Flames]) 2 [Empty the Warrens](https://web.archive.org/web/20150302000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Empty]+[the]+[Warrens]) 2 [Pyroclasm](https://web.archive.org/web/20150302000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Pyroclasm]) 1 [Ancient Grudge](https://web.archive.org/web/20150302000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ancient]+[Grudge]) 
-
-##### Green (1)
-
-1 [Reverent Silence](https://web.archive.org/web/20150302000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Reverent]+[Silence]) 
-
-##### Multi colored (2)
-
-2 [Abrupt Decay](https://web.archive.org/web/20150302000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Abrupt]+[Decay]) 
-
-##### Colorless (24)
-
-3 [Flooded Strand](https://web.archive.org/web/20150302000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Flooded]+[Strand]) 3 [Misty Rainforest](https://web.archive.org/web/20150302000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Misty]+[Rainforest]) 3 [Scalding Tarn](https://web.archive.org/web/20150302000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Scalding]+[Tarn]) 3 [Underground Sea](https://web.archive.org/web/20150302000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Underground]+[Sea]) 1 [Volcanic Island](https://web.archive.org/web/20150302000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Volcanic]+[Island]) 1 [Tropical Island](https://web.archive.org/web/20150302000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Tropical]+[Island]) 1 [Island](https://web.archive.org/web/20150302000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Island]) 4 [Lotus Petal](https://web.archive.org/web/20150302000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Lotus]+[Petal]) 4 [Lion's Eye Diamond](https://web.archive.org/web/20150302000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Lion]+[Eye]+[Diamond]) 1 [Defense Grid](https://web.archive.org/web/20150302000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Defense]+[Grid]) 
-
-75 Cards 
-
-##### 1 (28)
-
-4 [Brainstorm](https://web.archive.org/web/20150302000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Brainstorm]) 4 [Ponder](https://web.archive.org/web/20150302000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ponder]) 4 [Gitaxian Probe](https://web.archive.org/web/20150302000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Gitaxian]+[Probe]) 4 [Dark Ritual](https://web.archive.org/web/20150302000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dark]+[Ritual]) 4 [Duress](https://web.archive.org/web/20150302000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Duress]) 3 [Cabal Therapy](https://web.archive.org/web/20150302000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Cabal]+[Therapy]) 2 [Preordain](https://web.archive.org/web/20150302000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Preordain]) 2 [Disfigure](https://web.archive.org/web/20150302000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Disfigure]) 1 [Surgical Extraction](https://web.archive.org/web/20150302000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Surgical]+[Extraction]) 
-
-##### 2 (16)
-
-4 [Cabal Ritual](https://web.archive.org/web/20150302000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Cabal]+[Ritual]) 4 [Infernal Tutor](https://web.archive.org/web/20150302000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Infernal]+[Tutor]) 2 [Hurkyl's Recall](https://web.archive.org/web/20150302000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Hurkyl]+[Recall]) 2 [Pyroclasm](https://web.archive.org/web/20150302000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Pyroclasm]) 2 [Abrupt Decay](https://web.archive.org/web/20150302000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Abrupt]+[Decay]) 1 [Ancient Grudge](https://web.archive.org/web/20150302000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ancient]+[Grudge]) 1 [Defense Grid](https://web.archive.org/web/20150302000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Defense]+[Grid]) 
-
-##### 3 (1)
-
-1 [Grim Tutor](https://web.archive.org/web/20150302000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Grim]+[Tutor]) 
-
-##### 4 (6)
-
-1 [Tendrils of Agony](https://web.archive.org/web/20150302000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Tendrils]+[of]+[Agony]) 1 [Past in Flames](https://web.archive.org/web/20150302000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Past]+[in]+[Flames]) 2 [Empty the Warrens](https://web.archive.org/web/20150302000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Empty]+[the]+[Warrens]) 1 [Massacre](https://web.archive.org/web/20150302000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Massacre]) 1 [Reverent Silence](https://web.archive.org/web/20150302000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Reverent]+[Silence]) 
-
-##### 5 (1)
-
-1 [Ad nauseam](https://web.archive.org/web/20150302000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ad]+[nauseam]) 
-
-52 Cards 
-
-##### Common (33)
-
-1 [Island](https://web.archive.org/web/20150302000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Island]) 4 [Brainstorm](https://web.archive.org/web/20150302000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Brainstorm]) 4 [Ponder](https://web.archive.org/web/20150302000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ponder]) 4 [Gitaxian Probe](https://web.archive.org/web/20150302000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Gitaxian]+[Probe]) 4 [Dark Ritual](https://web.archive.org/web/20150302000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dark]+[Ritual]) 4 [Cabal Ritual](https://web.archive.org/web/20150302000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Cabal]+[Ritual]) 4 [Duress](https://web.archive.org/web/20150302000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Duress]) 2 [Preordain](https://web.archive.org/web/20150302000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Preordain]) 2 [Disfigure](https://web.archive.org/web/20150302000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Disfigure]) 2 [Empty the Warrens](https://web.archive.org/web/20150302000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Empty]+[the]+[Warrens]) 1 [Ancient Grudge](https://web.archive.org/web/20150302000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ancient]+[Grudge]) 1 [Reverent Silence](https://web.archive.org/web/20150302000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Reverent]+[Silence]) 
-
-##### Uncommon (11)
-
-4 [Lotus Petal](https://web.archive.org/web/20150302000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Lotus]+[Petal]) 3 [Cabal Therapy](https://web.archive.org/web/20150302000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Cabal]+[Therapy]) 1 [Tendrils of Agony](https://web.archive.org/web/20150302000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Tendrils]+[of]+[Agony]) 2 [Pyroclasm](https://web.archive.org/web/20150302000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Pyroclasm]) 1 [Massacre](https://web.archive.org/web/20150302000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Massacre]) 
-
-##### Rare (26)
-
-3 [Flooded Strand](https://web.archive.org/web/20150302000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Flooded]+[Strand]) 3 [Misty Rainforest](https://web.archive.org/web/20150302000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Misty]+[Rainforest]) 3 [Scalding Tarn](https://web.archive.org/web/20150302000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Scalding]+[Tarn]) 3 [Underground Sea](https://web.archive.org/web/20150302000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Underground]+[Sea]) 1 [Volcanic Island](https://web.archive.org/web/20150302000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Volcanic]+[Island]) 1 [Tropical Island](https://web.archive.org/web/20150302000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Tropical]+[Island]) 4 [Infernal Tutor](https://web.archive.org/web/20150302000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Infernal]+[Tutor]) 1 [Ad nauseam](https://web.archive.org/web/20150302000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ad]+[nauseam]) 1 [Grim Tutor](https://web.archive.org/web/20150302000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Grim]+[Tutor]) 2 [Hurkyl's Recall](https://web.archive.org/web/20150302000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Hurkyl]+[Recall]) 2 [Abrupt Decay](https://web.archive.org/web/20150302000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Abrupt]+[Decay]) 1 [Surgical Extraction](https://web.archive.org/web/20150302000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Surgical]+[Extraction]) 1 [Defense Grid](https://web.archive.org/web/20150302000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Defense]+[Grid]) 
-
-##### Mythic (5)
-
-4 [Lion's Eye Diamond](https://web.archive.org/web/20150302000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Lion]+[Eye]+[Diamond]) 1 [Past in Flames](https://web.archive.org/web/20150302000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Past]+[in]+[Flames]) 
-
-75 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Flooded+Strand) 
-
-[Deal Another Hand](https://web.archive.org/web/20150302000000/http://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Tropical+Island)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Misty+Rainforest)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Flooded+Strand)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Scalding+Tarn)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Dark+Ritual)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Cabal+Ritual)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Grim+Tutor)
+<section class="archive-deck" data-deck id="yuta_takahashis_storm">
+<h2>Yuta Takahashi's Storm</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Sorcery (24)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ponder]">Ponder</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Gitaxian]+[Probe]">Gitaxian Probe</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Infernal]+[Tutor]">Infernal Tutor</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Duress]">Duress</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Cabal]+[Therapy]">Cabal Therapy</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Preordain]">Preordain</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Tendrils]+[of]+[Agony]">Tendrils of Agony</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Past]+[in]+[Flames]">Past in Flames</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Grim]+[Tutor]">Grim Tutor</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (13)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Brainstorm]">Brainstorm</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dark]+[Ritual]">Dark Ritual</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Cabal]+[Ritual]">Cabal Ritual</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ad]+[nauseam]">Ad nauseam</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (8)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Lotus]+[Petal]">Lotus Petal</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Lion]+[Eye]+[Diamond]">Lion's Eye Diamond</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (15)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Flooded]+[Strand]">Flooded Strand</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Misty]+[Rainforest]">Misty Rainforest</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Scalding]+[Tarn]">Scalding Tarn</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Underground]+[Sea]">Underground Sea</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Volcanic]+[Island]">Volcanic Island</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Tropical]+[Island]">Tropical Island</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Island]">Island</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (15)</h3>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Hurkyl]+[Recall]">Hurkyl's Recall</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Disfigure]">Disfigure</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Empty]+[the]+[Warrens]">Empty the Warrens</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Pyroclasm]">Pyroclasm</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Abrupt]+[Decay]">Abrupt Decay</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Massacre]">Massacre</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Surgical]+[Extraction]">Surgical Extraction</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ancient]+[Grudge]">Ancient Grudge</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Reverent]+[Silence]">Reverent Silence</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Defense]+[Grid]">Defense Grid</a></li>
+</ul>
+</div>
+</div>
+</div>
+</section>

@@ -76,108 +76,78 @@ An aggro deck on the same level of [Tempered Steel](https://web.archive.org/web/
 
 Dean Homan thinks now might be that time for [Tempered Steel](https://web.archive.org/web/20120821000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tempered+Steel), as he was able to clinch a Top 8 finish with the list at a recent TCGPlayer Qualifier. While the basic concept—play a bunch of cheap artifact creatures and follow them up with [Tempered Steel](https://web.archive.org/web/20120821000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tempered+Steel)—has not changed, Dean decided to spice up some of the specific card choices. [Chronomaton](https://web.archive.org/web/20120821000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chronomaton) is an odd one, able to grow big when that is the best play, but I wonder how often it taking a turn off from attacking is actually a mistake. [Bonfire of the Damned](https://web.archive.org/web/20120821000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bonfire+of+the+Damned) and [Rally the Peasants](https://web.archive.org/web/20120821000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rally+the+Peasants) are two other new ones, but those don't seem nearly as crucial to the deck. So who knows, maybe the old crew in gray is once again viable? I think I still might have mine sleeved up somewhere...
 
-#### Dean Homan's Tempered Steel
-
-##### 
-
- ![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (19)
-
-2 [Chronomaton](https://web.archive.org/web/20120821000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChronomaton%5D) 3 [Etched Champion](https://web.archive.org/web/20120821000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEtched%5D+%5BChampion%5D) 4 [Memnite](https://web.archive.org/web/20120821000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMemnite%5D) 2 [Porcelain Legionnaire](https://web.archive.org/web/20120821000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPorcelain%5D+%5BLegionnaire%5D) 4 [Signal Pest](https://web.archive.org/web/20120821000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSignal%5D+%5BPest%5D) 4 [Vault Skirge](https://web.archive.org/web/20120821000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVault%5D+%5BSkirge%5D) 
-
-##### Sorcery (1)
-
-1 [Bonfire of the Damned](https://web.archive.org/web/20120821000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBonfire%5D+%5Bof%5D+%5Bthe%5D+%5BDamned%5D) 
-
-##### Instant (7)
-
-4 [Dispatch](https://web.archive.org/web/20120821000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDispatch%5D) 2 [Galvanic Blast](https://web.archive.org/web/20120821000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGalvanic%5D+%5BBlast%5D) 1 [Rally the Peasants](https://web.archive.org/web/20120821000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRally%5D+%5Bthe%5D+%5BPeasants%5D) 
-
-##### Artifact (11)
-
-4 [Glint Hawk Idol](https://web.archive.org/web/20120821000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGlint%5D+%5BHawk%5D+%5BIdol%5D) 3 [Mox Opal](https://web.archive.org/web/20120821000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMox%5D+%5BOpal%5D) 4 [Origin Spellbomb](https://web.archive.org/web/20120821000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOrigin%5D+%5BSpellbomb%5D) 
-
-##### Enchantment (4)
-
-4 [Tempered Steel](https://web.archive.org/web/20120821000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTempered%5D+%5BSteel%5D) 
-
-##### Land (18)
-
-4 [Clifftop Retreat](https://web.archive.org/web/20120821000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BClifftop%5D+%5BRetreat%5D) 4 [Inkmoth Nexus](https://web.archive.org/web/20120821000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInkmoth%5D+%5BNexus%5D) 8 [Plains](https://web.archive.org/web/20120821000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 2 [Slayers' Stronghold](https://web.archive.org/web/20120821000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSlayers%27%5D+%5BStronghold%5D) 
-
-60 Cards 
-
-##### Sideboard (15)
-
-2 [Celestial Purge](https://web.archive.org/web/20120821000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCelestial%5D+%5BPurge%5D) 1 [Dismember](https://web.archive.org/web/20120821000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDismember%5D) 1 [Divine Offering](https://web.archive.org/web/20120821000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDivine%5D+%5BOffering%5D) 1 [Faith's Shield](https://web.archive.org/web/20120821000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFaith%5D+%5BShield%5D) 2 [Hero of Bladehold](https://web.archive.org/web/20120821000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHero%5D+%5Bof%5D+%5BBladehold%5D) 1 [Nevermore](https://web.archive.org/web/20120821000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNevermore%5D) 1 [Nihil Spellbomb](https://web.archive.org/web/20120821000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNihil%5D+%5BSpellbomb%5D) 1 [Ray of Revelation](https://web.archive.org/web/20120821000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRay%5D+%5Bof%5D+%5BRevelation%5D) 2 [Spellskite](https://web.archive.org/web/20120821000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpellskite%5D) 3 [Whipflare](https://web.archive.org/web/20120821000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWhipflare%5D) 
-
-##### White (19)
-
-2 [Porcelain Legionnaire](https://web.archive.org/web/20120821000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPorcelain%5D+%5BLegionnaire%5D) 4 [Dispatch](https://web.archive.org/web/20120821000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDispatch%5D) 1 [Rally the Peasants](https://web.archive.org/web/20120821000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRally%5D+%5Bthe%5D+%5BPeasants%5D) 4 [Tempered Steel](https://web.archive.org/web/20120821000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTempered%5D+%5BSteel%5D) 2 [Celestial Purge](https://web.archive.org/web/20120821000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCelestial%5D+%5BPurge%5D) 1 [Divine Offering](https://web.archive.org/web/20120821000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDivine%5D+%5BOffering%5D) 1 [Faith's Shield](https://web.archive.org/web/20120821000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFaith%5D+%5BShield%5D) 2 [Hero of Bladehold](https://web.archive.org/web/20120821000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHero%5D+%5Bof%5D+%5BBladehold%5D) 1 [Nevermore](https://web.archive.org/web/20120821000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNevermore%5D) 1 [Ray of Revelation](https://web.archive.org/web/20120821000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRay%5D+%5Bof%5D+%5BRevelation%5D) 
-
-##### Black (5)
-
-4 [Vault Skirge](https://web.archive.org/web/20120821000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVault%5D+%5BSkirge%5D) 1 [Dismember](https://web.archive.org/web/20120821000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDismember%5D) 
-
-##### Red (6)
-
-1 [Bonfire of the Damned](https://web.archive.org/web/20120821000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBonfire%5D+%5Bof%5D+%5Bthe%5D+%5BDamned%5D) 2 [Galvanic Blast](https://web.archive.org/web/20120821000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGalvanic%5D+%5BBlast%5D) 3 [Whipflare](https://web.archive.org/web/20120821000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWhipflare%5D) 
-
-##### Colorless (45)
-
-4 [Clifftop Retreat](https://web.archive.org/web/20120821000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BClifftop%5D+%5BRetreat%5D) 4 [Inkmoth Nexus](https://web.archive.org/web/20120821000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInkmoth%5D+%5BNexus%5D) 8 [Plains](https://web.archive.org/web/20120821000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 2 [Slayers' Stronghold](https://web.archive.org/web/20120821000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSlayers%27%5D+%5BStronghold%5D) 2 [Chronomaton](https://web.archive.org/web/20120821000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChronomaton%5D) 3 [Etched Champion](https://web.archive.org/web/20120821000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEtched%5D+%5BChampion%5D) 4 [Memnite](https://web.archive.org/web/20120821000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMemnite%5D) 4 [Signal Pest](https://web.archive.org/web/20120821000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSignal%5D+%5BPest%5D) 4 [Glint Hawk Idol](https://web.archive.org/web/20120821000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGlint%5D+%5BHawk%5D+%5BIdol%5D) 3 [Mox Opal](https://web.archive.org/web/20120821000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMox%5D+%5BOpal%5D) 4 [Origin Spellbomb](https://web.archive.org/web/20120821000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOrigin%5D+%5BSpellbomb%5D) 1 [Nihil Spellbomb](https://web.archive.org/web/20120821000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNihil%5D+%5BSpellbomb%5D) 2 [Spellskite](https://web.archive.org/web/20120821000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpellskite%5D) 
-
-75 Cards 
-
-##### 1 (19)
-
-2 [Chronomaton](https://web.archive.org/web/20120821000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChronomaton%5D) 4 [Signal Pest](https://web.archive.org/web/20120821000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSignal%5D+%5BPest%5D) 1 [Bonfire of the Damned](https://web.archive.org/web/20120821000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBonfire%5D+%5Bof%5D+%5Bthe%5D+%5BDamned%5D) 4 [Dispatch](https://web.archive.org/web/20120821000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDispatch%5D) 2 [Galvanic Blast](https://web.archive.org/web/20120821000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGalvanic%5D+%5BBlast%5D) 4 [Origin Spellbomb](https://web.archive.org/web/20120821000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOrigin%5D+%5BSpellbomb%5D) 1 [Faith's Shield](https://web.archive.org/web/20120821000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFaith%5D+%5BShield%5D) 1 [Nihil Spellbomb](https://web.archive.org/web/20120821000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNihil%5D+%5BSpellbomb%5D) 
-
-##### 2 (17)
-
-4 [Vault Skirge](https://web.archive.org/web/20120821000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVault%5D+%5BSkirge%5D) 4 [Glint Hawk Idol](https://web.archive.org/web/20120821000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGlint%5D+%5BHawk%5D+%5BIdol%5D) 2 [Celestial Purge](https://web.archive.org/web/20120821000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCelestial%5D+%5BPurge%5D) 1 [Divine Offering](https://web.archive.org/web/20120821000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDivine%5D+%5BOffering%5D) 1 [Ray of Revelation](https://web.archive.org/web/20120821000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRay%5D+%5Bof%5D+%5BRevelation%5D) 2 [Spellskite](https://web.archive.org/web/20120821000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpellskite%5D) 3 [Whipflare](https://web.archive.org/web/20120821000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWhipflare%5D) 
-
-##### 3 (12)
-
-3 [Etched Champion](https://web.archive.org/web/20120821000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEtched%5D+%5BChampion%5D) 2 [Porcelain Legionnaire](https://web.archive.org/web/20120821000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPorcelain%5D+%5BLegionnaire%5D) 1 [Rally the Peasants](https://web.archive.org/web/20120821000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRally%5D+%5Bthe%5D+%5BPeasants%5D) 4 [Tempered Steel](https://web.archive.org/web/20120821000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTempered%5D+%5BSteel%5D) 1 [Dismember](https://web.archive.org/web/20120821000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDismember%5D) 1 [Nevermore](https://web.archive.org/web/20120821000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNevermore%5D) 
-
-##### 4 (2)
-
-2 [Hero of Bladehold](https://web.archive.org/web/20120821000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHero%5D+%5Bof%5D+%5BBladehold%5D) 
-
-50 Cards 
-
-##### Common (27)
-
-8 [Plains](https://web.archive.org/web/20120821000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 2 [Porcelain Legionnaire](https://web.archive.org/web/20120821000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPorcelain%5D+%5BLegionnaire%5D) 4 [Vault Skirge](https://web.archive.org/web/20120821000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVault%5D+%5BSkirge%5D) 2 [Galvanic Blast](https://web.archive.org/web/20120821000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGalvanic%5D+%5BBlast%5D) 4 [Glint Hawk Idol](https://web.archive.org/web/20120821000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGlint%5D+%5BHawk%5D+%5BIdol%5D) 4 [Origin Spellbomb](https://web.archive.org/web/20120821000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOrigin%5D+%5BSpellbomb%5D) 1 [Divine Offering](https://web.archive.org/web/20120821000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDivine%5D+%5BOffering%5D) 1 [Nihil Spellbomb](https://web.archive.org/web/20120821000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNihil%5D+%5BSpellbomb%5D) 1 [Ray of Revelation](https://web.archive.org/web/20120821000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRay%5D+%5Bof%5D+%5BRevelation%5D) 
-
-##### Uncommon (22)
-
-2 [Chronomaton](https://web.archive.org/web/20120821000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChronomaton%5D) 4 [Memnite](https://web.archive.org/web/20120821000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMemnite%5D) 4 [Signal Pest](https://web.archive.org/web/20120821000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSignal%5D+%5BPest%5D) 4 [Dispatch](https://web.archive.org/web/20120821000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDispatch%5D) 1 [Rally the Peasants](https://web.archive.org/web/20120821000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRally%5D+%5Bthe%5D+%5BPeasants%5D) 2 [Celestial Purge](https://web.archive.org/web/20120821000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCelestial%5D+%5BPurge%5D) 1 [Dismember](https://web.archive.org/web/20120821000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDismember%5D) 1 [Faith's Shield](https://web.archive.org/web/20120821000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFaith%5D+%5BShield%5D) 3 [Whipflare](https://web.archive.org/web/20120821000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWhipflare%5D) 
-
-##### Rare (20)
-
-4 [Clifftop Retreat](https://web.archive.org/web/20120821000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BClifftop%5D+%5BRetreat%5D) 4 [Inkmoth Nexus](https://web.archive.org/web/20120821000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInkmoth%5D+%5BNexus%5D) 2 [Slayers' Stronghold](https://web.archive.org/web/20120821000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSlayers%27%5D+%5BStronghold%5D) 3 [Etched Champion](https://web.archive.org/web/20120821000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEtched%5D+%5BChampion%5D) 4 [Tempered Steel](https://web.archive.org/web/20120821000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTempered%5D+%5BSteel%5D) 1 [Nevermore](https://web.archive.org/web/20120821000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNevermore%5D) 2 [Spellskite](https://web.archive.org/web/20120821000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpellskite%5D) 
-
-##### Mythic (6)
-
-1 [Bonfire of the Damned](https://web.archive.org/web/20120821000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBonfire%5D+%5Bof%5D+%5Bthe%5D+%5BDamned%5D) 3 [Mox Opal](https://web.archive.org/web/20120821000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMox%5D+%5BOpal%5D) 2 [Hero of Bladehold](https://web.archive.org/web/20120821000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHero%5D+%5Bof%5D+%5BBladehold%5D) 
-
-75 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Clifftop+Retreat)
-
-[Deal Another Hand](https://web.archive.org/web/20120821000000/http://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Etched+Champion)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Vault+Skirge)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Galvanic+Blast)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Dispatch)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Clifftop+Retreat)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Plains)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Galvanic+Blast)
+<section class="archive-deck" data-deck id="dean_homans_tempered_steel">
+<h2>Dean Homan's Tempered Steel</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (19)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChronomaton%5D">Chronomaton</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEtched%5D+%5BChampion%5D">Etched Champion</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMemnite%5D">Memnite</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPorcelain%5D+%5BLegionnaire%5D">Porcelain Legionnaire</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSignal%5D+%5BPest%5D">Signal Pest</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVault%5D+%5BSkirge%5D">Vault Skirge</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (1)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBonfire%5D+%5Bof%5D+%5Bthe%5D+%5BDamned%5D">Bonfire of the Damned</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (7)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDispatch%5D">Dispatch</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGalvanic%5D+%5BBlast%5D">Galvanic Blast</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRally%5D+%5Bthe%5D+%5BPeasants%5D">Rally the Peasants</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (11)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGlint%5D+%5BHawk%5D+%5BIdol%5D">Glint Hawk Idol</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMox%5D+%5BOpal%5D">Mox Opal</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOrigin%5D+%5BSpellbomb%5D">Origin Spellbomb</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTempered%5D+%5BSteel%5D">Tempered Steel</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (18)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BClifftop%5D+%5BRetreat%5D">Clifftop Retreat</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInkmoth%5D+%5BNexus%5D">Inkmoth Nexus</a></li>
+<li data-quantity="8"><span class="archive-deck-quantity">8</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D">Plains</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSlayers%27%5D+%5BStronghold%5D">Slayers' Stronghold</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (15)</h3>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCelestial%5D+%5BPurge%5D">Celestial Purge</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDismember%5D">Dismember</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDivine%5D+%5BOffering%5D">Divine Offering</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFaith%5D+%5BShield%5D">Faith's Shield</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHero%5D+%5Bof%5D+%5BBladehold%5D">Hero of Bladehold</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNevermore%5D">Nevermore</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNihil%5D+%5BSpellbomb%5D">Nihil Spellbomb</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRay%5D+%5Bof%5D+%5BRevelation%5D">Ray of Revelation</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpellskite%5D">Spellskite</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWhipflare%5D">Whipflare</a></li>
+</ul>
+</div>
+</div>
+</div>
+</section>

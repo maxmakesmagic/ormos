@@ -120,99 +120,58 @@ Of course, all of this is no good without some creatures to enchant with Mirror 
 
 This deck can be pretty aggressive, and any good aggressive deck needs a way to clear the battlefield of particularly troublesome permanents. Planeswalkers are often a big culprit here, so I added in [Banishing Light](https://web.archive.org/web/20150309000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Banishing+Light) to deal with them. [Banishing Light](https://web.archive.org/web/20150309000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Banishing+Light) does have a couple glaring weaknesses, however. For one thing it can be destroyed, returning the exiled creature to your opponent. For another, it can only be cast on your turn. In order to fill in these weak spots, I added in [Reality Shift](https://web.archive.org/web/20150309000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Reality+Shift), which can permanently exile a creature at instant speed. It comes with its own downside of course, but a 2/2 shouldn't be a problem. [Hada Freeblade](https://web.archive.org/web/20150309000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hada+Freeblade) is the only creature that could die to it in combat, and only if you haven't cast a single other Ally.
 
-#### Temporary Allies
-
-##### 
-
-[![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)](https://web.archive.org/web/20150309000000/http://magic.wizards.com/en/decklist/deck-list-2c90639df0d804fb7576116c2250444d?n=Temporary%20Allies)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (23)
-
-4 [Hada Freeblade](https://web.archive.org/web/20150309000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Hada]+[Freeblade]) 2 [Kabira Evangel](https://web.archive.org/web/20150309000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Kabira]+[Evangel]) 4 [Kazandu Blademaster](https://web.archive.org/web/20150309000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Kazandu]+[Blademaster]) 4 [Talus Paladin](https://web.archive.org/web/20150309000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Talus]+[Paladin]) 4 [Jwari Shapeshifter](https://web.archive.org/web/20150309000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Jwari]+[Shapeshifter]) 1 [Sea Gate Loremaster](https://web.archive.org/web/20150309000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sea]+[Gate]+[Loremaster]) 4 [Umara Raptor](https://web.archive.org/web/20150309000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Umara]+[Raptor]) 
-
-##### Instant (2)
-
-2 [Reality Shift](https://web.archive.org/web/20150309000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Reality]+[Shift]) 
-
-##### Artifact (4)
-
-4 [Sundial of the Infinite](https://web.archive.org/web/20150309000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sundial]+[of]+[the]+[Infinite]) 
-
-##### Enchantment (7)
-
-4 [Mirror Mockery](https://web.archive.org/web/20150309000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mirror]+[Mockery]) 3 [Banishing Light](https://web.archive.org/web/20150309000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Banishing]+[Light]) 
-
-##### Land (24)
-
-4 [Hallowed Fountain](https://web.archive.org/web/20150309000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Hallowed]+[Fountain]) 4 [Flooded Strand](https://web.archive.org/web/20150309000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Flooded]+[Strand]) 4 [Glacial Fortress](https://web.archive.org/web/20150309000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Glacial]+[Fortress]) 2 [Island](https://web.archive.org/web/20150309000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Island]) 8 [Plains](https://web.archive.org/web/20150309000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Plains]) 2 [Mystic Gate](https://web.archive.org/web/20150309000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mystic]+[Gate]) 
-
-60 Cards 
-
-##### White (17)
-
-4 [Hada Freeblade](https://web.archive.org/web/20150309000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Hada]+[Freeblade]) 2 [Kabira Evangel](https://web.archive.org/web/20150309000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Kabira]+[Evangel]) 4 [Kazandu Blademaster](https://web.archive.org/web/20150309000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Kazandu]+[Blademaster]) 4 [Talus Paladin](https://web.archive.org/web/20150309000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Talus]+[Paladin]) 3 [Banishing Light](https://web.archive.org/web/20150309000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Banishing]+[Light]) 
-
-##### Blue (15)
-
-4 [Mirror Mockery](https://web.archive.org/web/20150309000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mirror]+[Mockery]) 4 [Jwari Shapeshifter](https://web.archive.org/web/20150309000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Jwari]+[Shapeshifter]) 1 [Sea Gate Loremaster](https://web.archive.org/web/20150309000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sea]+[Gate]+[Loremaster]) 4 [Umara Raptor](https://web.archive.org/web/20150309000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Umara]+[Raptor]) 2 [Reality Shift](https://web.archive.org/web/20150309000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Reality]+[Shift]) 
-
-##### Colorless (28)
-
-4 [Sundial of the Infinite](https://web.archive.org/web/20150309000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sundial]+[of]+[the]+[Infinite]) 4 [Hallowed Fountain](https://web.archive.org/web/20150309000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Hallowed]+[Fountain]) 4 [Flooded Strand](https://web.archive.org/web/20150309000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Flooded]+[Strand]) 4 [Glacial Fortress](https://web.archive.org/web/20150309000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Glacial]+[Fortress]) 2 [Island](https://web.archive.org/web/20150309000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Island]) 8 [Plains](https://web.archive.org/web/20150309000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Plains]) 2 [Mystic Gate](https://web.archive.org/web/20150309000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mystic]+[Gate]) 
-
-60 Cards 
-
-##### 1 (4)
-
-4 [Hada Freeblade](https://web.archive.org/web/20150309000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Hada]+[Freeblade]) 
-
-##### 2 (18)
-
-4 [Mirror Mockery](https://web.archive.org/web/20150309000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mirror]+[Mockery]) 4 [Sundial of the Infinite](https://web.archive.org/web/20150309000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sundial]+[of]+[the]+[Infinite]) 4 [Kazandu Blademaster](https://web.archive.org/web/20150309000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Kazandu]+[Blademaster]) 4 [Jwari Shapeshifter](https://web.archive.org/web/20150309000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Jwari]+[Shapeshifter]) 2 [Reality Shift](https://web.archive.org/web/20150309000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Reality]+[Shift]) 
-
-##### 3 (9)
-
-2 [Kabira Evangel](https://web.archive.org/web/20150309000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Kabira]+[Evangel]) 4 [Umara Raptor](https://web.archive.org/web/20150309000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Umara]+[Raptor]) 3 [Banishing Light](https://web.archive.org/web/20150309000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Banishing]+[Light]) 
-
-##### 4 (4)
-
-4 [Talus Paladin](https://web.archive.org/web/20150309000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Talus]+[Paladin]) 
-
-##### 5 (1)
-
-1 [Sea Gate Loremaster](https://web.archive.org/web/20150309000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sea]+[Gate]+[Loremaster]) 
-
-36 Cards 
-
-##### Common (14)
-
-4 [Umara Raptor](https://web.archive.org/web/20150309000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Umara]+[Raptor]) 2 [Island](https://web.archive.org/web/20150309000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Island]) 8 [Plains](https://web.archive.org/web/20150309000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Plains]) 
-
-##### Uncommon (13)
-
-4 [Hada Freeblade](https://web.archive.org/web/20150309000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Hada]+[Freeblade]) 4 [Kazandu Blademaster](https://web.archive.org/web/20150309000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Kazandu]+[Blademaster]) 3 [Banishing Light](https://web.archive.org/web/20150309000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Banishing]+[Light]) 2 [Reality Shift](https://web.archive.org/web/20150309000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Reality]+[Shift]) 
-
-##### Rare (33)
-
-4 [Mirror Mockery](https://web.archive.org/web/20150309000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mirror]+[Mockery]) 4 [Sundial of the Infinite](https://web.archive.org/web/20150309000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sundial]+[of]+[the]+[Infinite]) 2 [Kabira Evangel](https://web.archive.org/web/20150309000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Kabira]+[Evangel]) 4 [Talus Paladin](https://web.archive.org/web/20150309000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Talus]+[Paladin]) 4 [Jwari Shapeshifter](https://web.archive.org/web/20150309000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Jwari]+[Shapeshifter]) 1 [Sea Gate Loremaster](https://web.archive.org/web/20150309000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sea]+[Gate]+[Loremaster]) 4 [Hallowed Fountain](https://web.archive.org/web/20150309000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Hallowed]+[Fountain]) 4 [Flooded Strand](https://web.archive.org/web/20150309000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Flooded]+[Strand]) 4 [Glacial Fortress](https://web.archive.org/web/20150309000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Glacial]+[Fortress]) 2 [Mystic Gate](https://web.archive.org/web/20150309000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mystic]+[Gate]) 
-
-60 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Hada+Freeblade) 
-
-[Deal Another Hand](https://web.archive.org/web/20150309000000/http://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Hallowed+Fountain)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Kazandu+Blademaster)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Sundial+of+the+Infinite)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Glacial+Fortress)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Jwari+Shapeshifter)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Umara+Raptor)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mystic+Gate)
+<section class="archive-deck" data-deck id="temporary_allies">
+<h2>Temporary Allies</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (23)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Hada]+[Freeblade]">Hada Freeblade</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Kabira]+[Evangel]">Kabira Evangel</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Kazandu]+[Blademaster]">Kazandu Blademaster</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Talus]+[Paladin]">Talus Paladin</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Jwari]+[Shapeshifter]">Jwari Shapeshifter</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sea]+[Gate]+[Loremaster]">Sea Gate Loremaster</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Umara]+[Raptor]">Umara Raptor</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (2)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Reality]+[Shift]">Reality Shift</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sundial]+[of]+[the]+[Infinite]">Sundial of the Infinite</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (7)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mirror]+[Mockery]">Mirror Mockery</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Banishing]+[Light]">Banishing Light</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (24)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Hallowed]+[Fountain]">Hallowed Fountain</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Flooded]+[Strand]">Flooded Strand</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Glacial]+[Fortress]">Glacial Fortress</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Island]">Island</a></li>
+<li data-quantity="8"><span class="archive-deck-quantity">8</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Plains]">Plains</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mystic]+[Gate]">Mystic Gate</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 * * *
 
@@ -240,111 +199,59 @@ These creatures work pretty well with normal clone effects too, so I decided to 
 
 To get the mana you need faster, I added in a few special tools. [Rampant Growth](https://web.archive.org/web/20150309000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rampant+Growth) and [Farseek](https://web.archive.org/web/20150309000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Farseek) can be cast early, getting you a quick jump in mana production to start things off. After that, [Skyshroud Claim](https://web.archive.org/web/20150309000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Skyshroud+Claim) can come in to clean up, taking you from four mana to six all by itself. With one copy of each, you could cast [Avenger of Zendikar](https://web.archive.org/web/20150309000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Avenger+of+Zendikar) on turn four and play a land to pump up the Plants right away. As a final addition to the deck, I threw in one copy of [Eternal Witness](https://web.archive.org/web/20150309000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Eternal+Witness). It can be used to get back a [Misty Rainforest](https://web.archive.org/web/20150309000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Misty+Rainforest) or [Rampant Growth](https://web.archive.org/web/20150309000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rampant+Growth) for another go, or return a more powerful card late in the game. You can even use the various copy effects to return more cards if need be.
 
-#### I Want More
-
-##### 
-
-[![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)](https://web.archive.org/web/20150309000000/http://magic.wizards.com/en/decklist/deck-list-42a7e1f9ad54b69fec7a3a2b2f201f53?n=I%20Want%20More)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (15)
-
-4 [Avenger of Zendikar](https://web.archive.org/web/20150309000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Avenger]+[of]+[Zendikar]) 1 [Eternal Witness](https://web.archive.org/web/20150309000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Eternal]+[Witness]) 4 [Progenitor Mimic](https://web.archive.org/web/20150309000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Progenitor]+[Mimic]) 2 [Phyrexian Ingester](https://web.archive.org/web/20150309000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Phyrexian]+[Ingester]) 2 [Hornet Queen](https://web.archive.org/web/20150309000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Hornet]+[Queen]) 2 [Reaper King](https://web.archive.org/web/20150309000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Reaper]+[King]) 
-
-##### Sorcery (14)
-
-2 [Rite of Replication](https://web.archive.org/web/20150309000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Rite]+[of]+[Replication]) 4 [Farseek](https://web.archive.org/web/20150309000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Farseek]) 4 [Rampant Growth](https://web.archive.org/web/20150309000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Rampant]+[Growth]) 4 [Skyshroud Claim](https://web.archive.org/web/20150309000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Skyshroud]+[Claim]) 
-
-##### Artifact (3)
-
-3 [Strionic Resonator](https://web.archive.org/web/20150309000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Strionic]+[Resonator]) 
-
-##### Enchantment (4)
-
-4 [Mirror Mockery](https://web.archive.org/web/20150309000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mirror]+[Mockery]) 
-
-##### Land (24)
-
-4 [Misty Rainforest](https://web.archive.org/web/20150309000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Misty]+[Rainforest]) 4 [Breeding Pool](https://web.archive.org/web/20150309000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Breeding]+[Pool]) 3 [Flooded Grove](https://web.archive.org/web/20150309000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Flooded]+[Grove]) 2 [Island](https://web.archive.org/web/20150309000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Island]) 8 [Forest](https://web.archive.org/web/20150309000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Forest]) 3 [Windswept Heath](https://web.archive.org/web/20150309000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Windswept]+[Heath]) 
-
-60 Cards 
-
-##### Blue (8)
-
-4 [Mirror Mockery](https://web.archive.org/web/20150309000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mirror]+[Mockery]) 2 [Rite of Replication](https://web.archive.org/web/20150309000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Rite]+[of]+[Replication]) 2 [Phyrexian Ingester](https://web.archive.org/web/20150309000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Phyrexian]+[Ingester]) 
-
-##### Green (19)
-
-4 [Avenger of Zendikar](https://web.archive.org/web/20150309000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Avenger]+[of]+[Zendikar]) 1 [Eternal Witness](https://web.archive.org/web/20150309000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Eternal]+[Witness]) 2 [Hornet Queen](https://web.archive.org/web/20150309000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Hornet]+[Queen]) 4 [Farseek](https://web.archive.org/web/20150309000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Farseek]) 4 [Rampant Growth](https://web.archive.org/web/20150309000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Rampant]+[Growth]) 4 [Skyshroud Claim](https://web.archive.org/web/20150309000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Skyshroud]+[Claim]) 
-
-##### Multi colored (6)
-
-4 [Progenitor Mimic](https://web.archive.org/web/20150309000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Progenitor]+[Mimic]) 2 [Reaper King](https://web.archive.org/web/20150309000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Reaper]+[King]) 
-
-##### Colorless (27)
-
-3 [Strionic Resonator](https://web.archive.org/web/20150309000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Strionic]+[Resonator]) 4 [Misty Rainforest](https://web.archive.org/web/20150309000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Misty]+[Rainforest]) 4 [Breeding Pool](https://web.archive.org/web/20150309000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Breeding]+[Pool]) 3 [Flooded Grove](https://web.archive.org/web/20150309000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Flooded]+[Grove]) 2 [Island](https://web.archive.org/web/20150309000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Island]) 8 [Forest](https://web.archive.org/web/20150309000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Forest]) 3 [Windswept Heath](https://web.archive.org/web/20150309000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Windswept]+[Heath]) 
-
-60 Cards 
-
-##### 2 (15)
-
-4 [Mirror Mockery](https://web.archive.org/web/20150309000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mirror]+[Mockery]) 3 [Strionic Resonator](https://web.archive.org/web/20150309000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Strionic]+[Resonator]) 4 [Farseek](https://web.archive.org/web/20150309000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Farseek]) 4 [Rampant Growth](https://web.archive.org/web/20150309000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Rampant]+[Growth]) 
-
-##### 3 (1)
-
-1 [Eternal Witness](https://web.archive.org/web/20150309000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Eternal]+[Witness]) 
-
-##### 4 (6)
-
-2 [Rite of Replication](https://web.archive.org/web/20150309000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Rite]+[of]+[Replication]) 4 [Skyshroud Claim](https://web.archive.org/web/20150309000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Skyshroud]+[Claim]) 
-
-##### 6 (4)
-
-4 [Progenitor Mimic](https://web.archive.org/web/20150309000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Progenitor]+[Mimic]) 
-
-##### 7 (8)
-
-4 [Avenger of Zendikar](https://web.archive.org/web/20150309000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Avenger]+[of]+[Zendikar]) 2 [Phyrexian Ingester](https://web.archive.org/web/20150309000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Phyrexian]+[Ingester]) 2 [Hornet Queen](https://web.archive.org/web/20150309000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Hornet]+[Queen]) 
-
-##### 10 (2)
-
-2 [Reaper King](https://web.archive.org/web/20150309000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Reaper]+[King]) 
-
-36 Cards 
-
-##### Common (22)
-
-4 [Farseek](https://web.archive.org/web/20150309000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Farseek]) 2 [Island](https://web.archive.org/web/20150309000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Island]) 8 [Forest](https://web.archive.org/web/20150309000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Forest]) 4 [Rampant Growth](https://web.archive.org/web/20150309000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Rampant]+[Growth]) 4 [Skyshroud Claim](https://web.archive.org/web/20150309000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Skyshroud]+[Claim]) 
-
-##### Uncommon (1)
-
-1 [Eternal Witness](https://web.archive.org/web/20150309000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Eternal]+[Witness]) 
-
-##### Rare (29)
-
-4 [Mirror Mockery](https://web.archive.org/web/20150309000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mirror]+[Mockery]) 2 [Rite of Replication](https://web.archive.org/web/20150309000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Rite]+[of]+[Replication]) 2 [Phyrexian Ingester](https://web.archive.org/web/20150309000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Phyrexian]+[Ingester]) 2 [Hornet Queen](https://web.archive.org/web/20150309000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Hornet]+[Queen]) 3 [Strionic Resonator](https://web.archive.org/web/20150309000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Strionic]+[Resonator]) 2 [Reaper King](https://web.archive.org/web/20150309000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Reaper]+[King]) 4 [Misty Rainforest](https://web.archive.org/web/20150309000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Misty]+[Rainforest]) 4 [Breeding Pool](https://web.archive.org/web/20150309000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Breeding]+[Pool]) 3 [Flooded Grove](https://web.archive.org/web/20150309000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Flooded]+[Grove]) 3 [Windswept Heath](https://web.archive.org/web/20150309000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Windswept]+[Heath]) 
-
-##### Mythic (8)
-
-4 [Avenger of Zendikar](https://web.archive.org/web/20150309000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Avenger]+[of]+[Zendikar]) 4 [Progenitor Mimic](https://web.archive.org/web/20150309000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Progenitor]+[Mimic]) 
-
-60 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Avenger+of+Zendikar) 
-
-[Deal Another Hand](https://web.archive.org/web/20150309000000/http://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mirror+Mockery)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Reaper+King)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Farseek)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Rampant+Growth)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Flooded+Grove)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Rampant+Growth)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Phyrexian+Ingester)
+<section class="archive-deck" data-deck id="i_want_more">
+<h2>I Want More</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (15)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Avenger]+[of]+[Zendikar]">Avenger of Zendikar</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Eternal]+[Witness]">Eternal Witness</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Progenitor]+[Mimic]">Progenitor Mimic</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Phyrexian]+[Ingester]">Phyrexian Ingester</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Hornet]+[Queen]">Hornet Queen</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Reaper]+[King]">Reaper King</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (14)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Rite]+[of]+[Replication]">Rite of Replication</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Farseek]">Farseek</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Rampant]+[Growth]">Rampant Growth</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Skyshroud]+[Claim]">Skyshroud Claim</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (3)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Strionic]+[Resonator]">Strionic Resonator</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mirror]+[Mockery]">Mirror Mockery</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (24)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Misty]+[Rainforest]">Misty Rainforest</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Breeding]+[Pool]">Breeding Pool</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Flooded]+[Grove]">Flooded Grove</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Island]">Island</a></li>
+<li data-quantity="8"><span class="archive-deck-quantity">8</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Forest]">Forest</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Windswept]+[Heath]">Windswept Heath</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 * * *
 

@@ -81,117 +81,65 @@ His next choice pitted [Seeds of Strength](https://web.archive.org/web/200511300
 
 For the third set of packs, only the first four picks offered much choice at all. His first pack in this set put [Galvanic Arc](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Galvanic+Arc) against Mossdog and the [Last Gasp](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Last+Gasp) that he ended up taking. Next came Evangel No. 2 over [Watchwolf](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Watchwolf). Then came a questionable pick of [Centaur Safeguard](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Centaur+Safeguard) over [Golgari Signet](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Golgari+Signet), followed by a questionable pick of [Courier Hawk](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Courier+Hawk) over another [Golgari Signet](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Golgari+Signet). After that things were straightforward, with [Elves of Deep Shadow](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Elves+of+Deep+Shadow), [Carven Caryatid](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Carven+Caryatid) (over the amazing but very expensive [Blazing Archon](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blazing+Archon)), [Screeching Griffin](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Screeching+Griffin), [Bathe in Light](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bathe+in+Light), [Votary of the Conclave](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Votary+of+the+Conclave), and then a [Chorus of the Conclave](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chorus+of+the+Conclave). In the end, his deck came together like this.
 
-#### Nicolai Herzog
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (16)
-
-1 [Courier Hawk](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCourier%5D+%5BHawk%5D) 1 [Divebomber Griffin](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDivebomber%5D+%5BGriffin%5D) 1 [Screeching Griffin](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScreeching%5D+%5BGriffin%5D) 1 [Veteran Armorer](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVeteran%5D+%5BArmorer%5D) 1 [Votary of the Conclave](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVotary%5D+%5Bof%5D+%5Bthe%5D+%5BConclave%5D) 1 [Chorus of the Conclave](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChorus%5D+%5Bof%5D+%5Bthe%5D+%5BConclave%5D) 1 [Guardian of Vitu-Ghazi](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGuardian%5D+%5Bof%5D+%5BVitu-Ghazi%5D) 2 [Selesnya Evangel](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSelesnya%5D+%5BEvangel%5D) 1 [Bramble Elemental](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBramble%5D+%5BElemental%5D) 1 [Carven Caryatid](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCarven%5D+%5BCaryatid%5D) 2 [Elves of Deep Shadow](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElves%5D+%5Bof%5D+%5BDeep%5D+%5BShadow%5D) 1 [Root-Kin Ally](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRoot-Kin%5D+%5BAlly%5D) 1 [Transluminant](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTransluminant%5D) 1 [Centaur Safeguard](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCentaur%5D+%5BSafeguard%5D) 
-
-##### Sorcery (1)
-
-1 [Farseek](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFarseek%5D) 
-
-##### Instant (5)
-
-1 [Bathe in Light](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBathe%5D+%5Bin%5D+%5BLight%5D) 1 [Congregation at Dawn](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCongregation%5D+%5Bat%5D+%5BDawn%5D) 2 [Last Gasp](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLast%5D+%5BGasp%5D) 1 [Seeds of Strength](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeeds%5D+%5Bof%5D+%5BStrength%5D) 
-
-##### Artifact (2)
-
-1 [Selesnya Signet](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSelesnya%5D+%5BSignet%5D) 1 [Crown of Convergence](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrown%5D+%5Bof%5D+%5BConvergence%5D) 
-
-##### Land (16)
-
-8 [Forest](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 7 [Plains](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 1 [Swamp](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 
-
-40 Cards 
-
-##### White (6)
-
-1 [Courier Hawk](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCourier%5D+%5BHawk%5D) 1 [Divebomber Griffin](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDivebomber%5D+%5BGriffin%5D) 1 [Screeching Griffin](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScreeching%5D+%5BGriffin%5D) 1 [Veteran Armorer](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVeteran%5D+%5BArmorer%5D) 1 [Votary of the Conclave](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVotary%5D+%5Bof%5D+%5Bthe%5D+%5BConclave%5D) 1 [Bathe in Light](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBathe%5D+%5Bin%5D+%5BLight%5D) 
-
-##### Black (2)
-
-2 [Last Gasp](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLast%5D+%5BGasp%5D) 
-
-##### Green (7)
-
-1 [Bramble Elemental](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBramble%5D+%5BElemental%5D) 1 [Carven Caryatid](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCarven%5D+%5BCaryatid%5D) 2 [Elves of Deep Shadow](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElves%5D+%5Bof%5D+%5BDeep%5D+%5BShadow%5D) 1 [Root-Kin Ally](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRoot-Kin%5D+%5BAlly%5D) 1 [Transluminant](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTransluminant%5D) 1 [Farseek](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFarseek%5D) 
-
-##### Multi colored (7)
-
-1 [Chorus of the Conclave](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChorus%5D+%5Bof%5D+%5Bthe%5D+%5BConclave%5D) 1 [Guardian of Vitu-Ghazi](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGuardian%5D+%5Bof%5D+%5BVitu-Ghazi%5D) 2 [Selesnya Evangel](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSelesnya%5D+%5BEvangel%5D) 1 [Centaur Safeguard](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCentaur%5D+%5BSafeguard%5D) 1 [Congregation at Dawn](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCongregation%5D+%5Bat%5D+%5BDawn%5D) 1 [Seeds of Strength](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeeds%5D+%5Bof%5D+%5BStrength%5D) 
-
-##### Colorless (18)
-
-8 [Forest](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 7 [Plains](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 1 [Swamp](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 1 [Selesnya Signet](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSelesnya%5D+%5BSignet%5D) 1 [Crown of Convergence](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrown%5D+%5Bof%5D+%5BConvergence%5D) 
-
-40 Cards 
-
-##### 1 (3)
-
-1 [Votary of the Conclave](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVotary%5D+%5Bof%5D+%5Bthe%5D+%5BConclave%5D) 2 [Elves of Deep Shadow](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElves%5D+%5Bof%5D+%5BDeep%5D+%5BShadow%5D) 
-
-##### 2 (12)
-
-1 [Courier Hawk](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCourier%5D+%5BHawk%5D) 1 [Veteran Armorer](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVeteran%5D+%5BArmorer%5D) 2 [Selesnya Evangel](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSelesnya%5D+%5BEvangel%5D) 1 [Transluminant](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTransluminant%5D) 1 [Bathe in Light](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBathe%5D+%5Bin%5D+%5BLight%5D) 2 [Last Gasp](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLast%5D+%5BGasp%5D) 1 [Seeds of Strength](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeeds%5D+%5Bof%5D+%5BStrength%5D) 1 [Farseek](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFarseek%5D) 1 [Selesnya Signet](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSelesnya%5D+%5BSignet%5D) 1 [Crown of Convergence](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrown%5D+%5Bof%5D+%5BConvergence%5D) 
-
-##### 3 (3)
-
-1 [Carven Caryatid](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCarven%5D+%5BCaryatid%5D) 1 [Centaur Safeguard](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCentaur%5D+%5BSafeguard%5D) 1 [Congregation at Dawn](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCongregation%5D+%5Bat%5D+%5BDawn%5D) 
-
-##### 4 (1)
-
-1 [Screeching Griffin](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScreeching%5D+%5BGriffin%5D) 
-
-##### 5 (2)
-
-1 [Divebomber Griffin](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDivebomber%5D+%5BGriffin%5D) 1 [Bramble Elemental](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBramble%5D+%5BElemental%5D) 
-
-##### 6 (1)
-
-1 [Root-Kin Ally](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRoot-Kin%5D+%5BAlly%5D) 
-
-##### 8 (2)
-
-1 [Chorus of the Conclave](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChorus%5D+%5Bof%5D+%5Bthe%5D+%5BConclave%5D) 1 [Guardian of Vitu-Ghazi](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGuardian%5D+%5Bof%5D+%5BVitu-Ghazi%5D) 
-
-24 Cards 
-
-##### Common (33)
-
-8 [Forest](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 7 [Plains](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 1 [Swamp](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 1 [Courier Hawk](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCourier%5D+%5BHawk%5D) 1 [Screeching Griffin](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScreeching%5D+%5BGriffin%5D) 1 [Veteran Armorer](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVeteran%5D+%5BArmorer%5D) 1 [Votary of the Conclave](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVotary%5D+%5Bof%5D+%5Bthe%5D+%5BConclave%5D) 1 [Guardian of Vitu-Ghazi](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGuardian%5D+%5Bof%5D+%5BVitu-Ghazi%5D) 2 [Selesnya Evangel](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSelesnya%5D+%5BEvangel%5D) 1 [Bramble Elemental](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBramble%5D+%5BElemental%5D) 2 [Elves of Deep Shadow](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElves%5D+%5Bof%5D+%5BDeep%5D+%5BShadow%5D) 1 [Transluminant](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTransluminant%5D) 1 [Centaur Safeguard](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCentaur%5D+%5BSafeguard%5D) 2 [Last Gasp](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLast%5D+%5BGasp%5D) 1 [Seeds of Strength](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeeds%5D+%5Bof%5D+%5BStrength%5D) 1 [Farseek](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFarseek%5D) 1 [Selesnya Signet](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSelesnya%5D+%5BSignet%5D) 
-
-##### Uncommon (5)
-
-1 [Divebomber Griffin](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDivebomber%5D+%5BGriffin%5D) 1 [Carven Caryatid](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCarven%5D+%5BCaryatid%5D) 1 [Root-Kin Ally](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRoot-Kin%5D+%5BAlly%5D) 1 [Bathe in Light](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBathe%5D+%5Bin%5D+%5BLight%5D) 1 [Congregation at Dawn](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCongregation%5D+%5Bat%5D+%5BDawn%5D) 
-
-##### Rare (2)
-
-1 [Chorus of the Conclave](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChorus%5D+%5Bof%5D+%5Bthe%5D+%5BConclave%5D) 1 [Crown of Convergence](https://web.archive.org/web/20051130000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrown%5D+%5Bof%5D+%5BConvergence%5D) 
-
-40 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-
-[Deal Another Hand](https://web.archive.org/web/20051130000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Bramble+Elemental)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Elves+of+Deep+Shadow)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Plains)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Bathe+in+Light)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Divebomber+Griffin)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Farseek)
-
-a:24:{i:0;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"8";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Forest";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"7";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Plains";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:5:"Swamp";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Courier Hawk";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Divebomber Griffin";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Screeching Griffin";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Veteran Armorer";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:22:"Votary of the Conclave";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:22:"Chorus of the Conclave";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:22:"Guardian of Vitu-Ghazi";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Selesnya Evangel";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Bramble Elemental";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Carven Caryatid";s:22:"field\_card\_image\_front";a:0:{}}}i:13;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Elves of Deep Shadow";s:22:"field\_card\_image\_front";a:0:{}}}i:14;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Root-Kin Ally";s:22:"field\_card\_image\_front";a:0:{}}}i:15;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Transluminant";s:22:"field\_card\_image\_front";a:0:{}}}i:16;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Centaur Safeguard";s:22:"field\_card\_image\_front";a:0:{}}}i:17;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Bathe in Light";s:22:"field\_card\_image\_front";a:0:{}}}i:18;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Congregation at Dawn";s:22:"field\_card\_image\_front";a:0:{}}}i:19;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Last Gasp";s:22:"field\_card\_image\_front";a:0:{}}}i:20;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Seeds of Strength";s:22:"field\_card\_image\_front";a:0:{}}}i:21;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:7:"Farseek";s:22:"field\_card\_image\_front";a:0:{}}}i:22;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Selesnya Signet";s:22:"field\_card\_image\_front";a:0:{}}}i:23;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Crown of Convergence";s:22:"field\_card\_image\_front";a:0:{}}}} 
+<section class="archive-deck" data-deck id="nicolai_herzog">
+<h2>Nicolai Herzog</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (40)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (16)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCourier%5D+%5BHawk%5D">Courier Hawk</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDivebomber%5D+%5BGriffin%5D">Divebomber Griffin</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScreeching%5D+%5BGriffin%5D">Screeching Griffin</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVeteran%5D+%5BArmorer%5D">Veteran Armorer</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVotary%5D+%5Bof%5D+%5Bthe%5D+%5BConclave%5D">Votary of the Conclave</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChorus%5D+%5Bof%5D+%5Bthe%5D+%5BConclave%5D">Chorus of the Conclave</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGuardian%5D+%5Bof%5D+%5BVitu-Ghazi%5D">Guardian of Vitu-Ghazi</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSelesnya%5D+%5BEvangel%5D">Selesnya Evangel</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBramble%5D+%5BElemental%5D">Bramble Elemental</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCarven%5D+%5BCaryatid%5D">Carven Caryatid</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElves%5D+%5Bof%5D+%5BDeep%5D+%5BShadow%5D">Elves of Deep Shadow</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRoot-Kin%5D+%5BAlly%5D">Root-Kin Ally</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTransluminant%5D">Transluminant</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCentaur%5D+%5BSafeguard%5D">Centaur Safeguard</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (1)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFarseek%5D">Farseek</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (5)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBathe%5D+%5Bin%5D+%5BLight%5D">Bathe in Light</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCongregation%5D+%5Bat%5D+%5BDawn%5D">Congregation at Dawn</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLast%5D+%5BGasp%5D">Last Gasp</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeeds%5D+%5Bof%5D+%5BStrength%5D">Seeds of Strength</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (2)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSelesnya%5D+%5BSignet%5D">Selesnya Signet</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrown%5D+%5Bof%5D+%5BConvergence%5D">Crown of Convergence</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (16)</h4>
+<ul>
+<li data-quantity="8"><span class="archive-deck-quantity">8</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D">Forest</a></li>
+<li data-quantity="7"><span class="archive-deck-quantity">7</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D">Plains</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D">Swamp</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 When I spoke with him after the draft he was clearly disappointed that the packs hadn't been more impressive.
 

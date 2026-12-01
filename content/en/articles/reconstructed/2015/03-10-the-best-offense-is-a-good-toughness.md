@@ -116,95 +116,55 @@ You have to play green for the enchantment, so that's a given. Once you've commi
 
 Here's an example of something you could try:
 
-#### Gavin Verhey's Toughness Zoo
-
-##### 
-
-[![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)](https://web.archive.org/web/20150310000000/http://magic.wizards.com/en/decklist/deck-list-7d6ed2fb202af565db99f6308b6befdb?n=Gavin%20Verhey%27s%20Toughness%20Zoo)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (22)
-
-4 [Dragon's Eye Savants](https://web.archive.org/web/20150310000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDragon%5D+%5BEye%5D+%5BSavants%5D) 4 [Nyx-Fleece Ram](https://web.archive.org/web/20150310000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNyx-Fleece%5D+%5BRam%5D) 4 [Yoked Ox](https://web.archive.org/web/20150310000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BYoked%5D+%5BOx%5D) 4 [Lagonna-Band Trailblazer](https://web.archive.org/web/20150310000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLagonna-Band%5D+%5BTrailblazer%5D) 4 [Archers' Parapet](https://web.archive.org/web/20150310000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArchers%27%5D+%5BParapet%5D) 2 [Wall of Frost](https://web.archive.org/web/20150310000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWall%5D+%5Bof%5D+%5BFrost%5D) 
-
-##### Instant (10)
-
-4 [Anticipate](https://web.archive.org/web/20150310000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAnticipate%5D) 3 [Dig Through Time](https://web.archive.org/web/20150310000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDig%5D+%5BThrough%5D+%5BTime%5D) 3 [Triton Tactics](https://web.archive.org/web/20150310000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTriton%5D+%5BTactics%5D) 
-
-##### Enchantment (4)
-
-4 [Assault Formation](https://web.archive.org/web/20150310000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAssault%5D+%5BFormation%5D) 
-
-##### Land (24)
-
-4 [Flooded Strand](https://web.archive.org/web/20150310000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlooded%5D+%5BStrand%5D) 4 [Windswept Heath](https://web.archive.org/web/20150310000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWindswept%5D+%5BHeath%5D) 1 [Polluted Delta](https://web.archive.org/web/20150310000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPolluted%5D+%5BDelta%5D) 1 [Wooded Foothills](https://web.archive.org/web/20150310000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWooded%5D+%5BFoothills%5D) 4 [Plains](https://web.archive.org/web/20150310000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 2 [Island](https://web.archive.org/web/20150310000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 2 [Forest](https://web.archive.org/web/20150310000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 4 [Temple of Mystery](https://web.archive.org/web/20150310000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTemple%5D+%5Bof%5D+%5BMystery%5D) 2 [Mana Confluence](https://web.archive.org/web/20150310000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMana%5D+%5BConfluence%5D) 
-
-60 Cards 
-
-##### White (12)
-
-4 [Nyx-Fleece Ram](https://web.archive.org/web/20150310000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNyx-Fleece%5D+%5BRam%5D) 4 [Yoked Ox](https://web.archive.org/web/20150310000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BYoked%5D+%5BOx%5D) 4 [Lagonna-Band Trailblazer](https://web.archive.org/web/20150310000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLagonna-Band%5D+%5BTrailblazer%5D) 
-
-##### Blue (16)
-
-4 [Dragon's Eye Savants](https://web.archive.org/web/20150310000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDragon%5D+%5BEye%5D+%5BSavants%5D) 2 [Wall of Frost](https://web.archive.org/web/20150310000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWall%5D+%5Bof%5D+%5BFrost%5D) 4 [Anticipate](https://web.archive.org/web/20150310000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAnticipate%5D) 3 [Dig Through Time](https://web.archive.org/web/20150310000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDig%5D+%5BThrough%5D+%5BTime%5D) 3 [Triton Tactics](https://web.archive.org/web/20150310000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTriton%5D+%5BTactics%5D) 
-
-##### Green (8)
-
-4 [Archers' Parapet](https://web.archive.org/web/20150310000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArchers%27%5D+%5BParapet%5D) 4 [Assault Formation](https://web.archive.org/web/20150310000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAssault%5D+%5BFormation%5D) 
-
-##### Colorless (24)
-
-4 [Flooded Strand](https://web.archive.org/web/20150310000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlooded%5D+%5BStrand%5D) 4 [Windswept Heath](https://web.archive.org/web/20150310000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWindswept%5D+%5BHeath%5D) 1 [Polluted Delta](https://web.archive.org/web/20150310000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPolluted%5D+%5BDelta%5D) 1 [Wooded Foothills](https://web.archive.org/web/20150310000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWooded%5D+%5BFoothills%5D) 4 [Plains](https://web.archive.org/web/20150310000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 2 [Island](https://web.archive.org/web/20150310000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 2 [Forest](https://web.archive.org/web/20150310000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 4 [Temple of Mystery](https://web.archive.org/web/20150310000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTemple%5D+%5Bof%5D+%5BMystery%5D) 2 [Mana Confluence](https://web.archive.org/web/20150310000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMana%5D+%5BConfluence%5D) 
-
-60 Cards 
-
-##### 1 (11)
-
-4 [Yoked Ox](https://web.archive.org/web/20150310000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BYoked%5D+%5BOx%5D) 4 [Lagonna-Band Trailblazer](https://web.archive.org/web/20150310000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLagonna-Band%5D+%5BTrailblazer%5D) 3 [Triton Tactics](https://web.archive.org/web/20150310000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTriton%5D+%5BTactics%5D) 
-
-##### 2 (20)
-
-4 [Dragon's Eye Savants](https://web.archive.org/web/20150310000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDragon%5D+%5BEye%5D+%5BSavants%5D) 4 [Nyx-Fleece Ram](https://web.archive.org/web/20150310000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNyx-Fleece%5D+%5BRam%5D) 4 [Archers' Parapet](https://web.archive.org/web/20150310000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArchers%27%5D+%5BParapet%5D) 4 [Anticipate](https://web.archive.org/web/20150310000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAnticipate%5D) 4 [Assault Formation](https://web.archive.org/web/20150310000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAssault%5D+%5BFormation%5D) 
-
-##### 3 (2)
-
-2 [Wall of Frost](https://web.archive.org/web/20150310000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWall%5D+%5Bof%5D+%5BFrost%5D) 
-
-##### 8 (3)
-
-3 [Dig Through Time](https://web.archive.org/web/20150310000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDig%5D+%5BThrough%5D+%5BTime%5D) 
-
-36 Cards 
-
-##### Common (24)
-
-4 [Plains](https://web.archive.org/web/20150310000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 2 [Island](https://web.archive.org/web/20150310000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 2 [Forest](https://web.archive.org/web/20150310000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 4 [Yoked Ox](https://web.archive.org/web/20150310000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BYoked%5D+%5BOx%5D) 4 [Lagonna-Band Trailblazer](https://web.archive.org/web/20150310000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLagonna-Band%5D+%5BTrailblazer%5D) 4 [Archers' Parapet](https://web.archive.org/web/20150310000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArchers%27%5D+%5BParapet%5D) 4 [Anticipate](https://web.archive.org/web/20150310000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAnticipate%5D) 
-
-##### Uncommon (13)
-
-4 [Dragon's Eye Savants](https://web.archive.org/web/20150310000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDragon%5D+%5BEye%5D+%5BSavants%5D) 4 [Nyx-Fleece Ram](https://web.archive.org/web/20150310000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNyx-Fleece%5D+%5BRam%5D) 2 [Wall of Frost](https://web.archive.org/web/20150310000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWall%5D+%5Bof%5D+%5BFrost%5D) 3 [Triton Tactics](https://web.archive.org/web/20150310000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTriton%5D+%5BTactics%5D) 
-
-##### Rare (23)
-
-4 [Flooded Strand](https://web.archive.org/web/20150310000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlooded%5D+%5BStrand%5D) 4 [Windswept Heath](https://web.archive.org/web/20150310000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWindswept%5D+%5BHeath%5D) 1 [Polluted Delta](https://web.archive.org/web/20150310000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPolluted%5D+%5BDelta%5D) 1 [Wooded Foothills](https://web.archive.org/web/20150310000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWooded%5D+%5BFoothills%5D) 4 [Temple of Mystery](https://web.archive.org/web/20150310000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTemple%5D+%5Bof%5D+%5BMystery%5D) 2 [Mana Confluence](https://web.archive.org/web/20150310000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMana%5D+%5BConfluence%5D) 3 [Dig Through Time](https://web.archive.org/web/20150310000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDig%5D+%5BThrough%5D+%5BTime%5D) 4 [Assault Formation](https://web.archive.org/web/20150310000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAssault%5D+%5BFormation%5D) 
-
-60 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Flooded+Strand)
-
-[Deal Another Hand](https://web.archive.org/web/20150310000000/http://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Triton+Tactics)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Nyx-Fleece+Ram)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Plains)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Yoked+Ox)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Dig+Through+Time)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Lagonna-Band+Trailblazer)
+<section class="archive-deck" data-deck id="gavin_verheys_toughness_zoo">
+<h2>Gavin Verhey's Toughness Zoo</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (22)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDragon%5D+%5BEye%5D+%5BSavants%5D">Dragon's Eye Savants</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNyx-Fleece%5D+%5BRam%5D">Nyx-Fleece Ram</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BYoked%5D+%5BOx%5D">Yoked Ox</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLagonna-Band%5D+%5BTrailblazer%5D">Lagonna-Band Trailblazer</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArchers%27%5D+%5BParapet%5D">Archers' Parapet</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWall%5D+%5Bof%5D+%5BFrost%5D">Wall of Frost</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (10)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAnticipate%5D">Anticipate</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDig%5D+%5BThrough%5D+%5BTime%5D">Dig Through Time</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTriton%5D+%5BTactics%5D">Triton Tactics</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAssault%5D+%5BFormation%5D">Assault Formation</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (24)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlooded%5D+%5BStrand%5D">Flooded Strand</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWindswept%5D+%5BHeath%5D">Windswept Heath</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPolluted%5D+%5BDelta%5D">Polluted Delta</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWooded%5D+%5BFoothills%5D">Wooded Foothills</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D">Plains</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D">Island</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D">Forest</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTemple%5D+%5Bof%5D+%5BMystery%5D">Temple of Mystery</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMana%5D+%5BConfluence%5D">Mana Confluence</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 > **Turn 1:** Play a 0/4.
 > 
@@ -240,103 +200,66 @@ Abzan is a powerful place to start, which makes Doran already attractive. Once y
 
 Thanks to Assault Formation, you can do the same thing but just a turn slower by casting some other creatures instead of Doran. A place you could start would look something like this:
 
-#### Gavin Verhey's Abzan Assault
-
-##### 
-
-[![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)](https://web.archive.org/web/20150310000000/http://magic.wizards.com/en/decklist/deck-list-b72dcff66f0e0865e9c55024328ac949?n=Gavin%20Verhey%27s%20Abzan%20Assault)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (25)
-
-1 [Dryad Arbor](https://web.archive.org/web/20150310000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDryad%5D+%5BArbor%5D) 4 [Siege Rhino](https://web.archive.org/web/20150310000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSiege%5D+%5BRhino%5D) 4 [Noble Hierarch](https://web.archive.org/web/20150310000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNoble%5D+%5BHierarch%5D) 4 [Birds of Paradise](https://web.archive.org/web/20150310000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBirds%5D+%5Bof%5D+%5BParadise%5D) 4 [Doran, the Siege Tower](https://web.archive.org/web/20150310000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDoran,%5D+%5Bthe%5D+%5BSiege%5D+%5BTower%5D) 4 [Treefolk Harbinger](https://web.archive.org/web/20150310000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTreefolk%5D+%5BHarbinger%5D) 4 [Tarmogoyf](https://web.archive.org/web/20150310000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTarmogoyf%5D) 
-
-##### Sorcery (5)
-
-3 [Thoughtseize](https://web.archive.org/web/20150310000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThoughtseize%5D) 2 [Inquisition of Kozilek](https://web.archive.org/web/20150310000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInquisition%5D+%5Bof%5D+%5BKozilek%5D) 
-
-##### Instant (1)
-
-1 [Tower Defense](https://web.archive.org/web/20150310000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTower%5D+%5BDefense%5D) 
-
-##### Enchantment (7)
-
-3 [Assault Formation](https://web.archive.org/web/20150310000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAssault%5D+%5BFormation%5D) 4 [Mardu Ascendancy](https://web.archive.org/web/20150310000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMardu%5D+%5BAscendancy%5D) 
-
-##### Land (22)
-
-1 [Murmuring Bosk](https://web.archive.org/web/20150310000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMurmuring%5D+%5BBosk%5D) 4 [Verdant Catacombs](https://web.archive.org/web/20150310000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVerdant%5D+%5BCatacombs%5D) 4 [Windswept Heath](https://web.archive.org/web/20150310000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWindswept%5D+%5BHeath%5D) 1 [Wooded Foothills](https://web.archive.org/web/20150310000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWooded%5D+%5BFoothills%5D) 1 [Marsh Flats](https://web.archive.org/web/20150310000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMarsh%5D+%5BFlats%5D) 3 [Forest](https://web.archive.org/web/20150310000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 2 [Swamp](https://web.archive.org/web/20150310000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 1 [Plains](https://web.archive.org/web/20150310000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 1 [Overgrown Tomb](https://web.archive.org/web/20150310000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOvergrown%5D+%5BTomb%5D) 1 [Godless Shrine](https://web.archive.org/web/20150310000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGodless%5D+%5BShrine%5D) 1 [Temple Garden](https://web.archive.org/web/20150310000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTemple%5D+%5BGarden%5D) 1 [Blood Crypt](https://web.archive.org/web/20150310000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlood%5D+%5BCrypt%5D) 1 [Stomping Ground](https://web.archive.org/web/20150310000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStomping%5D+%5BGround%5D) 
-
-60 Cards 
-
-##### Black (5)
-
-3 [Thoughtseize](https://web.archive.org/web/20150310000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThoughtseize%5D) 2 [Inquisition of Kozilek](https://web.archive.org/web/20150310000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInquisition%5D+%5Bof%5D+%5BKozilek%5D) 
-
-##### Green (20)
-
-4 [Noble Hierarch](https://web.archive.org/web/20150310000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNoble%5D+%5BHierarch%5D) 4 [Birds of Paradise](https://web.archive.org/web/20150310000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBirds%5D+%5Bof%5D+%5BParadise%5D) 4 [Treefolk Harbinger](https://web.archive.org/web/20150310000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTreefolk%5D+%5BHarbinger%5D) 3 [Assault Formation](https://web.archive.org/web/20150310000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAssault%5D+%5BFormation%5D) 1 [Tower Defense](https://web.archive.org/web/20150310000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTower%5D+%5BDefense%5D) 4 [Tarmogoyf](https://web.archive.org/web/20150310000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTarmogoyf%5D) 
-
-##### Multi colored (12)
-
-4 [Siege Rhino](https://web.archive.org/web/20150310000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSiege%5D+%5BRhino%5D) 4 [Doran, the Siege Tower](https://web.archive.org/web/20150310000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDoran,%5D+%5Bthe%5D+%5BSiege%5D+%5BTower%5D) 4 [Mardu Ascendancy](https://web.archive.org/web/20150310000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMardu%5D+%5BAscendancy%5D) 
-
-##### Colorless (23)
-
-1 [Murmuring Bosk](https://web.archive.org/web/20150310000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMurmuring%5D+%5BBosk%5D) 4 [Verdant Catacombs](https://web.archive.org/web/20150310000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVerdant%5D+%5BCatacombs%5D) 4 [Windswept Heath](https://web.archive.org/web/20150310000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWindswept%5D+%5BHeath%5D) 1 [Wooded Foothills](https://web.archive.org/web/20150310000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWooded%5D+%5BFoothills%5D) 1 [Marsh Flats](https://web.archive.org/web/20150310000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMarsh%5D+%5BFlats%5D) 1 [Dryad Arbor](https://web.archive.org/web/20150310000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDryad%5D+%5BArbor%5D) 3 [Forest](https://web.archive.org/web/20150310000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 2 [Swamp](https://web.archive.org/web/20150310000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 1 [Plains](https://web.archive.org/web/20150310000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 1 [Overgrown Tomb](https://web.archive.org/web/20150310000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOvergrown%5D+%5BTomb%5D) 1 [Godless Shrine](https://web.archive.org/web/20150310000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGodless%5D+%5BShrine%5D) 1 [Temple Garden](https://web.archive.org/web/20150310000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTemple%5D+%5BGarden%5D) 1 [Blood Crypt](https://web.archive.org/web/20150310000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlood%5D+%5BCrypt%5D) 1 [Stomping Ground](https://web.archive.org/web/20150310000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStomping%5D+%5BGround%5D) 
-
-60 Cards 
-
-##### 1 (17)
-
-4 [Noble Hierarch](https://web.archive.org/web/20150310000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNoble%5D+%5BHierarch%5D) 4 [Birds of Paradise](https://web.archive.org/web/20150310000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBirds%5D+%5Bof%5D+%5BParadise%5D) 4 [Treefolk Harbinger](https://web.archive.org/web/20150310000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTreefolk%5D+%5BHarbinger%5D) 3 [Thoughtseize](https://web.archive.org/web/20150310000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThoughtseize%5D) 2 [Inquisition of Kozilek](https://web.archive.org/web/20150310000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInquisition%5D+%5Bof%5D+%5BKozilek%5D) 
-
-##### 2 (8)
-
-3 [Assault Formation](https://web.archive.org/web/20150310000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAssault%5D+%5BFormation%5D) 1 [Tower Defense](https://web.archive.org/web/20150310000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTower%5D+%5BDefense%5D) 4 [Tarmogoyf](https://web.archive.org/web/20150310000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTarmogoyf%5D) 
-
-##### 3 (8)
-
-4 [Doran, the Siege Tower](https://web.archive.org/web/20150310000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDoran,%5D+%5Bthe%5D+%5BSiege%5D+%5BTower%5D) 4 [Mardu Ascendancy](https://web.archive.org/web/20150310000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMardu%5D+%5BAscendancy%5D) 
-
-##### 4 (4)
-
-4 [Siege Rhino](https://web.archive.org/web/20150310000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSiege%5D+%5BRhino%5D) 
-
-37 Cards 
-
-##### Common (6)
-
-3 [Forest](https://web.archive.org/web/20150310000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 2 [Swamp](https://web.archive.org/web/20150310000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 1 [Plains](https://web.archive.org/web/20150310000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 
-
-##### Uncommon (7)
-
-4 [Treefolk Harbinger](https://web.archive.org/web/20150310000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTreefolk%5D+%5BHarbinger%5D) 1 [Tower Defense](https://web.archive.org/web/20150310000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTower%5D+%5BDefense%5D) 2 [Inquisition of Kozilek](https://web.archive.org/web/20150310000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInquisition%5D+%5Bof%5D+%5BKozilek%5D) 
-
-##### Rare (37)
-
-4 [Verdant Catacombs](https://web.archive.org/web/20150310000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVerdant%5D+%5BCatacombs%5D) 4 [Windswept Heath](https://web.archive.org/web/20150310000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWindswept%5D+%5BHeath%5D) 1 [Wooded Foothills](https://web.archive.org/web/20150310000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWooded%5D+%5BFoothills%5D) 1 [Marsh Flats](https://web.archive.org/web/20150310000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMarsh%5D+%5BFlats%5D) 1 [Overgrown Tomb](https://web.archive.org/web/20150310000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOvergrown%5D+%5BTomb%5D) 1 [Godless Shrine](https://web.archive.org/web/20150310000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGodless%5D+%5BShrine%5D) 1 [Temple Garden](https://web.archive.org/web/20150310000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTemple%5D+%5BGarden%5D) 1 [Blood Crypt](https://web.archive.org/web/20150310000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlood%5D+%5BCrypt%5D) 1 [Stomping Ground](https://web.archive.org/web/20150310000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStomping%5D+%5BGround%5D) 4 [Siege Rhino](https://web.archive.org/web/20150310000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSiege%5D+%5BRhino%5D) 4 [Noble Hierarch](https://web.archive.org/web/20150310000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNoble%5D+%5BHierarch%5D) 4 [Birds of Paradise](https://web.archive.org/web/20150310000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBirds%5D+%5Bof%5D+%5BParadise%5D) 3 [Assault Formation](https://web.archive.org/web/20150310000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAssault%5D+%5BFormation%5D) 4 [Mardu Ascendancy](https://web.archive.org/web/20150310000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMardu%5D+%5BAscendancy%5D) 3 [Thoughtseize](https://web.archive.org/web/20150310000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThoughtseize%5D) 
-
-##### Mythic (10)
-
-1 [Murmuring Bosk](https://web.archive.org/web/20150310000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMurmuring%5D+%5BBosk%5D) 1 [Dryad Arbor](https://web.archive.org/web/20150310000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDryad%5D+%5BArbor%5D) 4 [Doran, the Siege Tower](https://web.archive.org/web/20150310000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDoran,%5D+%5Bthe%5D+%5BSiege%5D+%5BTower%5D) 4 [Tarmogoyf](https://web.archive.org/web/20150310000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTarmogoyf%5D) 
-
-60 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Murmuring+Bosk)
-
-[Deal Another Hand](https://web.archive.org/web/20150310000000/http://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Doran%2C+the+Siege+Tower)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Noble+Hierarch)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Tower+Defense)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Assault+Formation)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Doran%2C+the+Siege+Tower)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Marsh+Flats)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Blood+Crypt)
+<section class="archive-deck" data-deck id="gavin_verheys_abzan_assault">
+<h2>Gavin Verhey's Abzan Assault</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (25)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDryad%5D+%5BArbor%5D">Dryad Arbor</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSiege%5D+%5BRhino%5D">Siege Rhino</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNoble%5D+%5BHierarch%5D">Noble Hierarch</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBirds%5D+%5Bof%5D+%5BParadise%5D">Birds of Paradise</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDoran,%5D+%5Bthe%5D+%5BSiege%5D+%5BTower%5D">Doran, the Siege Tower</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTreefolk%5D+%5BHarbinger%5D">Treefolk Harbinger</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTarmogoyf%5D">Tarmogoyf</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (5)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThoughtseize%5D">Thoughtseize</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInquisition%5D+%5Bof%5D+%5BKozilek%5D">Inquisition of Kozilek</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (1)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTower%5D+%5BDefense%5D">Tower Defense</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (7)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAssault%5D+%5BFormation%5D">Assault Formation</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMardu%5D+%5BAscendancy%5D">Mardu Ascendancy</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (22)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMurmuring%5D+%5BBosk%5D">Murmuring Bosk</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVerdant%5D+%5BCatacombs%5D">Verdant Catacombs</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWindswept%5D+%5BHeath%5D">Windswept Heath</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWooded%5D+%5BFoothills%5D">Wooded Foothills</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMarsh%5D+%5BFlats%5D">Marsh Flats</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D">Forest</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D">Swamp</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D">Plains</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOvergrown%5D+%5BTomb%5D">Overgrown Tomb</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGodless%5D+%5BShrine%5D">Godless Shrine</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTemple%5D+%5BGarden%5D">Temple Garden</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlood%5D+%5BCrypt%5D">Blood Crypt</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStomping%5D+%5BGround%5D">Stomping Ground</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 On the outside, it looks a bit like recent Abzan: [Siege Rhino](https://web.archive.org/web/20150310000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Siege+Rhino), [Tarmogoyf](https://web.archive.org/web/20150310000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tarmogoyf), and discard abound. But after that, the deck has its own personality. This version even has [Treefolk Harbinger](https://web.archive.org/web/20150310000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Treefolk+Harbinger) to search up Doran if it needs to. And, for a bit of extra spice, one [Tower Defense](https://web.archive.org/web/20150310000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tower+Defense) to kill your opponent out of nowhere with a Doran orFormation on the battlefield.
 

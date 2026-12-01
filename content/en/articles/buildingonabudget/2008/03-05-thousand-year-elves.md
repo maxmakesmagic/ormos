@@ -95,97 +95,54 @@ I took around the internets to see if I could see any mention of this Japanese d
 
 Here's where I started:
 
-#### Overrun Elf 2.0
-
-##### 
-
- ![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (25)
-
-4 [Boreal Druid](https://web.archive.org/web/20080305000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBoreal%5D+%5BDruid%5D) 4 [Imperious Perfect](https://web.archive.org/web/20080305000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BImperious%5D+%5BPerfect%5D) 4 [Llanowar Elves](https://web.archive.org/web/20080305000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLlanowar%5D+%5BElves%5D) 3 [Lys Alana Huntmaster](https://web.archive.org/web/20080305000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLys%5D+%5BAlana%5D+%5BHuntmaster%5D) 3 [Scryb Ranger](https://web.archive.org/web/20080305000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScryb%5D+%5BRanger%5D) 4 [Thelonite Hermit](https://web.archive.org/web/20080305000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThelonite%5D+%5BHermit%5D) 3 [Yavimaya Dryad](https://web.archive.org/web/20080305000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BYavimaya%5D+%5BDryad%5D) 
-
-##### Sorcery (8)
-
-4 [Harmonize](https://web.archive.org/web/20080305000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHarmonize%5D) 4 [Overrun](https://web.archive.org/web/20080305000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOverrun%5D) 
-
-##### Artifact (4)
-
-4 [Moonglove Extract](https://web.archive.org/web/20080305000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMoonglove%5D+%5BExtract%5D) 
-
-##### Land (21)
-
-18 [Forest](https://web.archive.org/web/20080305000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 3 [Pendelhaven](https://web.archive.org/web/20080305000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPendelhaven%5D) 
-
-##### Tribal instant (2)
-
-2 [Gilt-Leaf Ambush](https://web.archive.org/web/20080305000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGilt-Leaf%5D+%5BAmbush%5D) 
-
-60 Cards 
-
-##### Green (35)
-
-4 [Boreal Druid](https://web.archive.org/web/20080305000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBoreal%5D+%5BDruid%5D) 4 [Imperious Perfect](https://web.archive.org/web/20080305000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BImperious%5D+%5BPerfect%5D) 4 [Llanowar Elves](https://web.archive.org/web/20080305000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLlanowar%5D+%5BElves%5D) 3 [Lys Alana Huntmaster](https://web.archive.org/web/20080305000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLys%5D+%5BAlana%5D+%5BHuntmaster%5D) 3 [Scryb Ranger](https://web.archive.org/web/20080305000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScryb%5D+%5BRanger%5D) 4 [Thelonite Hermit](https://web.archive.org/web/20080305000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThelonite%5D+%5BHermit%5D) 3 [Yavimaya Dryad](https://web.archive.org/web/20080305000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BYavimaya%5D+%5BDryad%5D) 2 [Gilt-Leaf Ambush](https://web.archive.org/web/20080305000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGilt-Leaf%5D+%5BAmbush%5D) 4 [Harmonize](https://web.archive.org/web/20080305000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHarmonize%5D) 4 [Overrun](https://web.archive.org/web/20080305000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOverrun%5D) 
-
-##### Colorless (25)
-
-18 [Forest](https://web.archive.org/web/20080305000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 3 [Pendelhaven](https://web.archive.org/web/20080305000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPendelhaven%5D) 4 [Moonglove Extract](https://web.archive.org/web/20080305000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMoonglove%5D+%5BExtract%5D) 
-
-60 Cards 
-
-##### 1 (8)
-
-4 [Boreal Druid](https://web.archive.org/web/20080305000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBoreal%5D+%5BDruid%5D) 4 [Llanowar Elves](https://web.archive.org/web/20080305000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLlanowar%5D+%5BElves%5D) 
-
-##### 2 (3)
-
-3 [Scryb Ranger](https://web.archive.org/web/20080305000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScryb%5D+%5BRanger%5D) 
-
-##### 3 (13)
-
-4 [Imperious Perfect](https://web.archive.org/web/20080305000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BImperious%5D+%5BPerfect%5D) 3 [Yavimaya Dryad](https://web.archive.org/web/20080305000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BYavimaya%5D+%5BDryad%5D) 2 [Gilt-Leaf Ambush](https://web.archive.org/web/20080305000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGilt-Leaf%5D+%5BAmbush%5D) 4 [Moonglove Extract](https://web.archive.org/web/20080305000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMoonglove%5D+%5BExtract%5D) 
-
-##### 4 (11)
-
-3 [Lys Alana Huntmaster](https://web.archive.org/web/20080305000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLys%5D+%5BAlana%5D+%5BHuntmaster%5D) 4 [Thelonite Hermit](https://web.archive.org/web/20080305000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThelonite%5D+%5BHermit%5D) 4 [Harmonize](https://web.archive.org/web/20080305000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHarmonize%5D) 
-
-##### 5 (4)
-
-4 [Overrun](https://web.archive.org/web/20080305000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOverrun%5D) 
-
-39 Cards 
-
-##### Common (35)
-
-18 [Forest](https://web.archive.org/web/20080305000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 4 [Boreal Druid](https://web.archive.org/web/20080305000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBoreal%5D+%5BDruid%5D) 4 [Llanowar Elves](https://web.archive.org/web/20080305000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLlanowar%5D+%5BElves%5D) 3 [Lys Alana Huntmaster](https://web.archive.org/web/20080305000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLys%5D+%5BAlana%5D+%5BHuntmaster%5D) 2 [Gilt-Leaf Ambush](https://web.archive.org/web/20080305000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGilt-Leaf%5D+%5BAmbush%5D) 4 [Moonglove Extract](https://web.archive.org/web/20080305000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMoonglove%5D+%5BExtract%5D) 
-
-##### Uncommon (21)
-
-3 [Pendelhaven](https://web.archive.org/web/20080305000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPendelhaven%5D) 4 [Imperious Perfect](https://web.archive.org/web/20080305000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BImperious%5D+%5BPerfect%5D) 3 [Scryb Ranger](https://web.archive.org/web/20080305000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScryb%5D+%5BRanger%5D) 3 [Yavimaya Dryad](https://web.archive.org/web/20080305000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BYavimaya%5D+%5BDryad%5D) 4 [Harmonize](https://web.archive.org/web/20080305000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHarmonize%5D) 4 [Overrun](https://web.archive.org/web/20080305000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOverrun%5D) 
-
-##### Rare (4)
-
-4 [Thelonite Hermit](https://web.archive.org/web/20080305000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThelonite%5D+%5BHermit%5D) 
-
-60 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-
-[Deal Another Hand](https://web.archive.org/web/20080305000000/http://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Boreal+Druid)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Yavimaya+Dryad)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Thelonite+Hermit)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Thelonite+Hermit)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Lys+Alana+Huntmaster)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-
-a:13:{i:0;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"18";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Forest";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Pendelhaven";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Boreal Druid";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Imperious Perfect";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Llanowar Elves";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Lys Alana Huntmaster";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Scryb Ranger";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Thelonite Hermit";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Yavimaya Dryad";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:14:"tribal instant";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Gilt-Leaf Ambush";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Harmonize";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Moonglove Extract";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:7:"Overrun";s:22:"field\_card\_image\_front";a:0:{}}}} 
+<section class="archive-deck" data-deck id="overrun_elf_">
+<h2>Overrun Elf 2.0</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (25)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBoreal%5D+%5BDruid%5D">Boreal Druid</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BImperious%5D+%5BPerfect%5D">Imperious Perfect</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLlanowar%5D+%5BElves%5D">Llanowar Elves</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLys%5D+%5BAlana%5D+%5BHuntmaster%5D">Lys Alana Huntmaster</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScryb%5D+%5BRanger%5D">Scryb Ranger</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThelonite%5D+%5BHermit%5D">Thelonite Hermit</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BYavimaya%5D+%5BDryad%5D">Yavimaya Dryad</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (8)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHarmonize%5D">Harmonize</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOverrun%5D">Overrun</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMoonglove%5D+%5BExtract%5D">Moonglove Extract</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (21)</h4>
+<ul>
+<li data-quantity="18"><span class="archive-deck-quantity">18</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D">Forest</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPendelhaven%5D">Pendelhaven</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Tribal instant (2)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGilt-Leaf%5D+%5BAmbush%5D">Gilt-Leaf Ambush</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 The first thing I wanted to do was to add [Thousand-Year Elixir](https://web.archive.org/web/20080305000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thousand-Year+Elixir) and [Immaculate Magistrate](https://web.archive.org/web/20080305000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Immaculate+Magistrate) to the deck. I wouldn't need [Overrun](https://web.archive.org/web/20080305000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Overrun) anymore for the deck, so swapping those straight out for the Magistrates was an easy choice—they both serve the same purpose (pumping up my Elves for a lethal attack), but [Overrun](https://web.archive.org/web/20080305000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Overrun) wants a sheer number of creatures in play, gives a bonus for only one turn and distributes the +3/+3 and trample evenly, whereas [Immaculate Magistrate](https://web.archive.org/web/20080305000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Immaculate+Magistrate) wants Elves and only Elves, gives a permanent bonus, and can pump the same creature multiple times, if need be. 
 
@@ -221,89 +178,49 @@ Out: 3 [Yavimaya Dryad](https://web.archive.org/web/20080305000000/http://gather
 
 In: 1 [Scryb Ranger](https://web.archive.org/web/20080305000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scryb+Ranger), 3 [Magus of the Library](https://web.archive.org/web/20080305000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Magus+of+the+Library), 1 [Gilt-Leaf Ambush](https://web.archive.org/web/20080305000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gilt-Leaf+Ambush), 1 [Forest](https://web.archive.org/web/20080305000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Forest), 1 [Fa'adiyah Seer](https://web.archive.org/web/20080305000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fa%27adiyah+Seer)
 
-#### Thousand-Year Elves 1.0
-
-##### 
-
- ![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (27)
-
-4 [Llanowar Elves](https://web.archive.org/web/20080305000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLlanowar%5D+%5BElves%5D) 4 [Boreal Druid](https://web.archive.org/web/20080305000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBoreal%5D+%5BDruid%5D) 1 [Fa'adiyah Seer](https://web.archive.org/web/20080305000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFa%27adiyah%5D+%5BSeer%5D) 4 [Immaculate Magistrate](https://web.archive.org/web/20080305000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BImmaculate%5D+%5BMagistrate%5D) 4 [Imperious Perfect](https://web.archive.org/web/20080305000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BImperious%5D+%5BPerfect%5D) 3 [Lys Alana Huntmaster](https://web.archive.org/web/20080305000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLys%5D+%5BAlana%5D+%5BHuntmaster%5D) 3 [Magus of the Library](https://web.archive.org/web/20080305000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMagus%5D+%5Bof%5D+%5Bthe%5D+%5BLibrary%5D) 4 [Scryb Ranger](https://web.archive.org/web/20080305000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScryb%5D+%5BRanger%5D) 
-
-##### Artifact (8)
-
-4 [Moonglove Extract](https://web.archive.org/web/20080305000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMoonglove%5D+%5BExtract%5D) 4 [Thousand-Year Elixir](https://web.archive.org/web/20080305000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThousand-Year%5D+%5BElixir%5D) 
-
-##### Land (22)
-
-19 [Forest](https://web.archive.org/web/20080305000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 3 [Pendelhaven](https://web.archive.org/web/20080305000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPendelhaven%5D) 
-
-##### Tribal instant (3)
-
-3 [Gilt-Leaf Ambush](https://web.archive.org/web/20080305000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGilt-Leaf%5D+%5BAmbush%5D) 
-
-60 Cards 
-
-##### Green (30)
-
-4 [Llanowar Elves](https://web.archive.org/web/20080305000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLlanowar%5D+%5BElves%5D) 4 [Boreal Druid](https://web.archive.org/web/20080305000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBoreal%5D+%5BDruid%5D) 1 [Fa'adiyah Seer](https://web.archive.org/web/20080305000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFa%27adiyah%5D+%5BSeer%5D) 4 [Immaculate Magistrate](https://web.archive.org/web/20080305000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BImmaculate%5D+%5BMagistrate%5D) 4 [Imperious Perfect](https://web.archive.org/web/20080305000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BImperious%5D+%5BPerfect%5D) 3 [Lys Alana Huntmaster](https://web.archive.org/web/20080305000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLys%5D+%5BAlana%5D+%5BHuntmaster%5D) 3 [Magus of the Library](https://web.archive.org/web/20080305000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMagus%5D+%5Bof%5D+%5Bthe%5D+%5BLibrary%5D) 4 [Scryb Ranger](https://web.archive.org/web/20080305000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScryb%5D+%5BRanger%5D) 3 [Gilt-Leaf Ambush](https://web.archive.org/web/20080305000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGilt-Leaf%5D+%5BAmbush%5D) 
-
-##### Colorless (30)
-
-19 [Forest](https://web.archive.org/web/20080305000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 3 [Pendelhaven](https://web.archive.org/web/20080305000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPendelhaven%5D) 4 [Moonglove Extract](https://web.archive.org/web/20080305000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMoonglove%5D+%5BExtract%5D) 4 [Thousand-Year Elixir](https://web.archive.org/web/20080305000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThousand-Year%5D+%5BElixir%5D) 
-
-60 Cards 
-
-##### 1 (8)
-
-4 [Llanowar Elves](https://web.archive.org/web/20080305000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLlanowar%5D+%5BElves%5D) 4 [Boreal Druid](https://web.archive.org/web/20080305000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBoreal%5D+%5BDruid%5D) 
-
-##### 2 (8)
-
-1 [Fa'adiyah Seer](https://web.archive.org/web/20080305000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFa%27adiyah%5D+%5BSeer%5D) 3 [Magus of the Library](https://web.archive.org/web/20080305000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMagus%5D+%5Bof%5D+%5Bthe%5D+%5BLibrary%5D) 4 [Scryb Ranger](https://web.archive.org/web/20080305000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScryb%5D+%5BRanger%5D) 
-
-##### 3 (15)
-
-4 [Imperious Perfect](https://web.archive.org/web/20080305000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BImperious%5D+%5BPerfect%5D) 3 [Gilt-Leaf Ambush](https://web.archive.org/web/20080305000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGilt-Leaf%5D+%5BAmbush%5D) 4 [Moonglove Extract](https://web.archive.org/web/20080305000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMoonglove%5D+%5BExtract%5D) 4 [Thousand-Year Elixir](https://web.archive.org/web/20080305000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThousand-Year%5D+%5BElixir%5D) 
-
-##### 4 (7)
-
-4 [Immaculate Magistrate](https://web.archive.org/web/20080305000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BImmaculate%5D+%5BMagistrate%5D) 3 [Lys Alana Huntmaster](https://web.archive.org/web/20080305000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLys%5D+%5BAlana%5D+%5BHuntmaster%5D) 
-
-38 Cards 
-
-##### Common (38)
-
-19 [Forest](https://web.archive.org/web/20080305000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 4 [Llanowar Elves](https://web.archive.org/web/20080305000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLlanowar%5D+%5BElves%5D) 4 [Boreal Druid](https://web.archive.org/web/20080305000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBoreal%5D+%5BDruid%5D) 1 [Fa'adiyah Seer](https://web.archive.org/web/20080305000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFa%27adiyah%5D+%5BSeer%5D) 3 [Lys Alana Huntmaster](https://web.archive.org/web/20080305000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLys%5D+%5BAlana%5D+%5BHuntmaster%5D) 3 [Gilt-Leaf Ambush](https://web.archive.org/web/20080305000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGilt-Leaf%5D+%5BAmbush%5D) 4 [Moonglove Extract](https://web.archive.org/web/20080305000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMoonglove%5D+%5BExtract%5D) 
-
-##### Uncommon (11)
-
-3 [Pendelhaven](https://web.archive.org/web/20080305000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPendelhaven%5D) 4 [Imperious Perfect](https://web.archive.org/web/20080305000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BImperious%5D+%5BPerfect%5D) 4 [Scryb Ranger](https://web.archive.org/web/20080305000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScryb%5D+%5BRanger%5D) 
-
-##### Rare (11)
-
-4 [Immaculate Magistrate](https://web.archive.org/web/20080305000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BImmaculate%5D+%5BMagistrate%5D) 3 [Magus of the Library](https://web.archive.org/web/20080305000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMagus%5D+%5Bof%5D+%5Bthe%5D+%5BLibrary%5D) 4 [Thousand-Year Elixir](https://web.archive.org/web/20080305000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThousand-Year%5D+%5BElixir%5D) 
-
-60 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-
-[Deal Another Hand](https://web.archive.org/web/20080305000000/http://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Llanowar+Elves)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Pendelhaven)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Pendelhaven)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-
-a:13:{i:0;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"19";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Forest";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Pendelhaven";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Llanowar Elves";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Boreal Druid";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Fa'adiyah Seer";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:21:"Immaculate Magistrate";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Imperious Perfect";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Lys Alana Huntmaster";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Magus of the Library";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Scryb Ranger";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:14:"tribal instant";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Gilt-Leaf Ambush";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Moonglove Extract";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Thousand-Year Elixir";s:22:"field\_card\_image\_front";a:0:{}}}} 
+<section class="archive-deck" data-deck id="thousand-year_elves_">
+<h2>Thousand-Year Elves 1.0</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (27)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLlanowar%5D+%5BElves%5D">Llanowar Elves</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBoreal%5D+%5BDruid%5D">Boreal Druid</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFa%27adiyah%5D+%5BSeer%5D">Fa'adiyah Seer</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BImmaculate%5D+%5BMagistrate%5D">Immaculate Magistrate</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BImperious%5D+%5BPerfect%5D">Imperious Perfect</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLys%5D+%5BAlana%5D+%5BHuntmaster%5D">Lys Alana Huntmaster</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMagus%5D+%5Bof%5D+%5Bthe%5D+%5BLibrary%5D">Magus of the Library</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScryb%5D+%5BRanger%5D">Scryb Ranger</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (8)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMoonglove%5D+%5BExtract%5D">Moonglove Extract</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThousand-Year%5D+%5BElixir%5D">Thousand-Year Elixir</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (22)</h4>
+<ul>
+<li data-quantity="19"><span class="archive-deck-quantity">19</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D">Forest</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPendelhaven%5D">Pendelhaven</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Tribal instant (3)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGilt-Leaf%5D+%5BAmbush%5D">Gilt-Leaf Ambush</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 Total Cost: Approximately 12 tickets 
 
@@ -333,89 +250,48 @@ In order to make room for four [Llanowar Mentor](https://web.archive.org/web/200
 Out: 1 [Fa'adiya Seer](https://web.archive.org/web/20080305000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fa%27adiya+Seer), 3 [Lys Alana Huntmaster](https://web.archive.org/web/20080305000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lys+Alana+Huntmaster)  
  In: 4 [Llanowar Mentor](https://web.archive.org/web/20080305000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Llanowar+Mentor)
 
-#### Thousand-Year Elves 2.0
-
-##### 
-
- ![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (27)
-
-4 [Llanowar Elves](https://web.archive.org/web/20080305000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLlanowar%5D+%5BElves%5D) 4 [Boreal Druid](https://web.archive.org/web/20080305000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBoreal%5D+%5BDruid%5D) 4 [Immaculate Magistrate](https://web.archive.org/web/20080305000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BImmaculate%5D+%5BMagistrate%5D) 4 [Imperious Perfect](https://web.archive.org/web/20080305000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BImperious%5D+%5BPerfect%5D) 4 [Llanowar Mentor](https://web.archive.org/web/20080305000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLlanowar%5D+%5BMentor%5D) 3 [Magus of the Library](https://web.archive.org/web/20080305000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMagus%5D+%5Bof%5D+%5Bthe%5D+%5BLibrary%5D) 4 [Scryb Ranger](https://web.archive.org/web/20080305000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScryb%5D+%5BRanger%5D) 
-
-##### Artifact (8)
-
-4 [Moonglove Extract](https://web.archive.org/web/20080305000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMoonglove%5D+%5BExtract%5D) 4 [Thousand-Year Elixir](https://web.archive.org/web/20080305000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThousand-Year%5D+%5BElixir%5D) 
-
-##### Land (22)
-
-19 [Forest](https://web.archive.org/web/20080305000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 3 [Pendelhaven](https://web.archive.org/web/20080305000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPendelhaven%5D) 
-
-##### Tribal instant (3)
-
-3 [Gilt-Leaf Ambush](https://web.archive.org/web/20080305000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGilt-Leaf%5D+%5BAmbush%5D) 
-
-60 Cards 
-
-##### Green (30)
-
-4 [Llanowar Elves](https://web.archive.org/web/20080305000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLlanowar%5D+%5BElves%5D) 4 [Boreal Druid](https://web.archive.org/web/20080305000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBoreal%5D+%5BDruid%5D) 4 [Immaculate Magistrate](https://web.archive.org/web/20080305000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BImmaculate%5D+%5BMagistrate%5D) 4 [Imperious Perfect](https://web.archive.org/web/20080305000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BImperious%5D+%5BPerfect%5D) 4 [Llanowar Mentor](https://web.archive.org/web/20080305000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLlanowar%5D+%5BMentor%5D) 3 [Magus of the Library](https://web.archive.org/web/20080305000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMagus%5D+%5Bof%5D+%5Bthe%5D+%5BLibrary%5D) 4 [Scryb Ranger](https://web.archive.org/web/20080305000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScryb%5D+%5BRanger%5D) 3 [Gilt-Leaf Ambush](https://web.archive.org/web/20080305000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGilt-Leaf%5D+%5BAmbush%5D) 
-
-##### Colorless (30)
-
-19 [Forest](https://web.archive.org/web/20080305000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 3 [Pendelhaven](https://web.archive.org/web/20080305000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPendelhaven%5D) 4 [Moonglove Extract](https://web.archive.org/web/20080305000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMoonglove%5D+%5BExtract%5D) 4 [Thousand-Year Elixir](https://web.archive.org/web/20080305000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThousand-Year%5D+%5BElixir%5D) 
-
-60 Cards 
-
-##### 1 (12)
-
-4 [Llanowar Elves](https://web.archive.org/web/20080305000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLlanowar%5D+%5BElves%5D) 4 [Boreal Druid](https://web.archive.org/web/20080305000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBoreal%5D+%5BDruid%5D) 4 [Llanowar Mentor](https://web.archive.org/web/20080305000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLlanowar%5D+%5BMentor%5D) 
-
-##### 2 (7)
-
-3 [Magus of the Library](https://web.archive.org/web/20080305000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMagus%5D+%5Bof%5D+%5Bthe%5D+%5BLibrary%5D) 4 [Scryb Ranger](https://web.archive.org/web/20080305000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScryb%5D+%5BRanger%5D) 
-
-##### 3 (15)
-
-4 [Imperious Perfect](https://web.archive.org/web/20080305000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BImperious%5D+%5BPerfect%5D) 3 [Gilt-Leaf Ambush](https://web.archive.org/web/20080305000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGilt-Leaf%5D+%5BAmbush%5D) 4 [Moonglove Extract](https://web.archive.org/web/20080305000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMoonglove%5D+%5BExtract%5D) 4 [Thousand-Year Elixir](https://web.archive.org/web/20080305000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThousand-Year%5D+%5BElixir%5D) 
-
-##### 4 (4)
-
-4 [Immaculate Magistrate](https://web.archive.org/web/20080305000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BImmaculate%5D+%5BMagistrate%5D) 
-
-38 Cards 
-
-##### Common (34)
-
-19 [Forest](https://web.archive.org/web/20080305000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 4 [Llanowar Elves](https://web.archive.org/web/20080305000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLlanowar%5D+%5BElves%5D) 4 [Boreal Druid](https://web.archive.org/web/20080305000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBoreal%5D+%5BDruid%5D) 3 [Gilt-Leaf Ambush](https://web.archive.org/web/20080305000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGilt-Leaf%5D+%5BAmbush%5D) 4 [Moonglove Extract](https://web.archive.org/web/20080305000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMoonglove%5D+%5BExtract%5D) 
-
-##### Uncommon (15)
-
-3 [Pendelhaven](https://web.archive.org/web/20080305000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPendelhaven%5D) 4 [Imperious Perfect](https://web.archive.org/web/20080305000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BImperious%5D+%5BPerfect%5D) 4 [Llanowar Mentor](https://web.archive.org/web/20080305000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLlanowar%5D+%5BMentor%5D) 4 [Scryb Ranger](https://web.archive.org/web/20080305000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScryb%5D+%5BRanger%5D) 
-
-##### Rare (11)
-
-4 [Immaculate Magistrate](https://web.archive.org/web/20080305000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BImmaculate%5D+%5BMagistrate%5D) 3 [Magus of the Library](https://web.archive.org/web/20080305000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMagus%5D+%5Bof%5D+%5Bthe%5D+%5BLibrary%5D) 4 [Thousand-Year Elixir](https://web.archive.org/web/20080305000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThousand-Year%5D+%5BElixir%5D) 
-
-60 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-
-[Deal Another Hand](https://web.archive.org/web/20080305000000/http://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Scryb+Ranger)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Boreal+Druid)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Moonglove+Extract)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Llanowar+Mentor)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Pendelhaven)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-
-a:12:{i:0;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"19";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Forest";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Pendelhaven";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Llanowar Elves";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Boreal Druid";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:21:"Immaculate Magistrate";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Imperious Perfect";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Llanowar Mentor";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Magus of the Library";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Scryb Ranger";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:14:"tribal instant";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Gilt-Leaf Ambush";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Moonglove Extract";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Thousand-Year Elixir";s:22:"field\_card\_image\_front";a:0:{}}}} 
+<section class="archive-deck" data-deck id="thousand-year_elves_">
+<h2>Thousand-Year Elves 2.0</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (27)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLlanowar%5D+%5BElves%5D">Llanowar Elves</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBoreal%5D+%5BDruid%5D">Boreal Druid</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BImmaculate%5D+%5BMagistrate%5D">Immaculate Magistrate</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BImperious%5D+%5BPerfect%5D">Imperious Perfect</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLlanowar%5D+%5BMentor%5D">Llanowar Mentor</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMagus%5D+%5Bof%5D+%5Bthe%5D+%5BLibrary%5D">Magus of the Library</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScryb%5D+%5BRanger%5D">Scryb Ranger</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (8)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMoonglove%5D+%5BExtract%5D">Moonglove Extract</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThousand-Year%5D+%5BElixir%5D">Thousand-Year Elixir</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (22)</h4>
+<ul>
+<li data-quantity="19"><span class="archive-deck-quantity">19</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D">Forest</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPendelhaven%5D">Pendelhaven</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Tribal instant (3)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGilt-Leaf%5D+%5BAmbush%5D">Gilt-Leaf Ambush</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 Game 4: Sunflair (Mono-Blue Control)  
  I get a first-turn [Boreal Druid](https://web.archive.org/web/20080305000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Boreal+Druid) into a second turn [Thousand-Year Elixir](https://web.archive.org/web/20080305000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thousand-Year+Elixir) and third-turn double [Boreal Druid](https://web.archive.org/web/20080305000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Boreal+Druid) / [Gilt-Leaf Ambush](https://web.archive.org/web/20080305000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gilt-Leaf+Ambush). He gets down [Faerie Conclave](https://web.archive.org/web/20080305000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Faerie+Conclave) and then plays [Cancel](https://web.archive.org/web/20080305000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cancel) when I try to drop [Imperious Perfect](https://web.archive.org/web/20080305000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Imperious+Perfect). This lets me slip in [Scryb Ranger](https://web.archive.org/web/20080305000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scryb+Ranger), and a [Pendelhaven](https://web.archive.org/web/20080305000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pendelhaven) that follows the next turn lets me beat him down despite a late-coming [Spiketail Hatchling](https://web.archive.org/web/20080305000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spiketail+Hatchling). Even when he gets [Sower of Temptation](https://web.archive.org/web/20080305000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sower+of+Temptation), I have too many creatures on the board and he is too low in life to stop me! 
@@ -486,85 +362,44 @@ In:
  3 [Timberwatch Elf](https://web.archive.org/web/20080305000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Timberwatch+Elf)  
  3 [Sylvan Messenger](https://web.archive.org/web/20080305000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sylvan+Messenger)
 
-#### Extended Thousand-Year Elves 1.0
-
-##### 
-
- ![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (31)
-
-4 [Bloodline Shaman](https://web.archive.org/web/20080305000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBloodline%5D+%5BShaman%5D) 4 [Llanowar Elves](https://web.archive.org/web/20080305000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLlanowar%5D+%5BElves%5D) 2 [Seeker of Skybreak](https://web.archive.org/web/20080305000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeeker%5D+%5Bof%5D+%5BSkybreak%5D) 3 [Sylvan Messenger](https://web.archive.org/web/20080305000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSylvan%5D+%5BMessenger%5D) 3 [Timberwatch Elf](https://web.archive.org/web/20080305000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTimberwatch%5D+%5BElf%5D) 4 [Boreal Druid](https://web.archive.org/web/20080305000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBoreal%5D+%5BDruid%5D) 4 [Immaculate Magistrate](https://web.archive.org/web/20080305000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BImmaculate%5D+%5BMagistrate%5D) 4 [Imperious Perfect](https://web.archive.org/web/20080305000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BImperious%5D+%5BPerfect%5D) 3 [Scryb Ranger](https://web.archive.org/web/20080305000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScryb%5D+%5BRanger%5D) 
-
-##### Artifact (7)
-
-3 [Moonglove Extract](https://web.archive.org/web/20080305000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMoonglove%5D+%5BExtract%5D) 4 [Thousand-Year Elixir](https://web.archive.org/web/20080305000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThousand-Year%5D+%5BElixir%5D) 
-
-##### Land (22)
-
-19 [Forest](https://web.archive.org/web/20080305000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 3 [Pendelhaven](https://web.archive.org/web/20080305000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPendelhaven%5D) 
-
-60 Cards 
-
-##### Green (31)
-
-4 [Bloodline Shaman](https://web.archive.org/web/20080305000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBloodline%5D+%5BShaman%5D) 4 [Llanowar Elves](https://web.archive.org/web/20080305000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLlanowar%5D+%5BElves%5D) 2 [Seeker of Skybreak](https://web.archive.org/web/20080305000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeeker%5D+%5Bof%5D+%5BSkybreak%5D) 3 [Sylvan Messenger](https://web.archive.org/web/20080305000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSylvan%5D+%5BMessenger%5D) 3 [Timberwatch Elf](https://web.archive.org/web/20080305000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTimberwatch%5D+%5BElf%5D) 4 [Boreal Druid](https://web.archive.org/web/20080305000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBoreal%5D+%5BDruid%5D) 4 [Immaculate Magistrate](https://web.archive.org/web/20080305000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BImmaculate%5D+%5BMagistrate%5D) 4 [Imperious Perfect](https://web.archive.org/web/20080305000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BImperious%5D+%5BPerfect%5D) 3 [Scryb Ranger](https://web.archive.org/web/20080305000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScryb%5D+%5BRanger%5D) 
-
-##### Colorless (29)
-
-19 [Forest](https://web.archive.org/web/20080305000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 3 [Pendelhaven](https://web.archive.org/web/20080305000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPendelhaven%5D) 3 [Moonglove Extract](https://web.archive.org/web/20080305000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMoonglove%5D+%5BExtract%5D) 4 [Thousand-Year Elixir](https://web.archive.org/web/20080305000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThousand-Year%5D+%5BElixir%5D) 
-
-60 Cards 
-
-##### 1 (8)
-
-4 [Llanowar Elves](https://web.archive.org/web/20080305000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLlanowar%5D+%5BElves%5D) 4 [Boreal Druid](https://web.archive.org/web/20080305000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBoreal%5D+%5BDruid%5D) 
-
-##### 2 (9)
-
-4 [Bloodline Shaman](https://web.archive.org/web/20080305000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBloodline%5D+%5BShaman%5D) 2 [Seeker of Skybreak](https://web.archive.org/web/20080305000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeeker%5D+%5Bof%5D+%5BSkybreak%5D) 3 [Scryb Ranger](https://web.archive.org/web/20080305000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScryb%5D+%5BRanger%5D) 
-
-##### 3 (14)
-
-3 [Timberwatch Elf](https://web.archive.org/web/20080305000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTimberwatch%5D+%5BElf%5D) 4 [Imperious Perfect](https://web.archive.org/web/20080305000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BImperious%5D+%5BPerfect%5D) 3 [Moonglove Extract](https://web.archive.org/web/20080305000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMoonglove%5D+%5BExtract%5D) 4 [Thousand-Year Elixir](https://web.archive.org/web/20080305000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThousand-Year%5D+%5BElixir%5D) 
-
-##### 4 (7)
-
-3 [Sylvan Messenger](https://web.archive.org/web/20080305000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSylvan%5D+%5BMessenger%5D) 4 [Immaculate Magistrate](https://web.archive.org/web/20080305000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BImmaculate%5D+%5BMagistrate%5D) 
-
-38 Cards 
-
-##### Common (35)
-
-19 [Forest](https://web.archive.org/web/20080305000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 4 [Llanowar Elves](https://web.archive.org/web/20080305000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLlanowar%5D+%5BElves%5D) 2 [Seeker of Skybreak](https://web.archive.org/web/20080305000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeeker%5D+%5Bof%5D+%5BSkybreak%5D) 3 [Timberwatch Elf](https://web.archive.org/web/20080305000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTimberwatch%5D+%5BElf%5D) 4 [Boreal Druid](https://web.archive.org/web/20080305000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBoreal%5D+%5BDruid%5D) 3 [Moonglove Extract](https://web.archive.org/web/20080305000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMoonglove%5D+%5BExtract%5D) 
-
-##### Uncommon (17)
-
-3 [Pendelhaven](https://web.archive.org/web/20080305000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPendelhaven%5D) 4 [Bloodline Shaman](https://web.archive.org/web/20080305000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBloodline%5D+%5BShaman%5D) 3 [Sylvan Messenger](https://web.archive.org/web/20080305000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSylvan%5D+%5BMessenger%5D) 4 [Imperious Perfect](https://web.archive.org/web/20080305000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BImperious%5D+%5BPerfect%5D) 3 [Scryb Ranger](https://web.archive.org/web/20080305000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScryb%5D+%5BRanger%5D) 
-
-##### Rare (8)
-
-4 [Immaculate Magistrate](https://web.archive.org/web/20080305000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BImmaculate%5D+%5BMagistrate%5D) 4 [Thousand-Year Elixir](https://web.archive.org/web/20080305000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThousand-Year%5D+%5BElixir%5D) 
-
-60 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-
-[Deal Another Hand](https://web.archive.org/web/20080305000000/http://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Bloodline+Shaman)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Immaculate+Magistrate)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Scryb+Ranger)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Moonglove+Extract)
-
-a:13:{i:0;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"19";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Forest";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Pendelhaven";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Bloodline Shaman";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Llanowar Elves";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Seeker of Skybreak";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Sylvan Messenger";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Timberwatch Elf";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Boreal Druid";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:21:"Immaculate Magistrate";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Imperious Perfect";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Scryb Ranger";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Moonglove Extract";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Thousand-Year Elixir";s:22:"field\_card\_image\_front";a:0:{}}}} 
+<section class="archive-deck" data-deck id="extended_thousand-year_elves_">
+<h2>Extended Thousand-Year Elves 1.0</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (31)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBloodline%5D+%5BShaman%5D">Bloodline Shaman</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLlanowar%5D+%5BElves%5D">Llanowar Elves</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeeker%5D+%5Bof%5D+%5BSkybreak%5D">Seeker of Skybreak</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSylvan%5D+%5BMessenger%5D">Sylvan Messenger</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTimberwatch%5D+%5BElf%5D">Timberwatch Elf</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBoreal%5D+%5BDruid%5D">Boreal Druid</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BImmaculate%5D+%5BMagistrate%5D">Immaculate Magistrate</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BImperious%5D+%5BPerfect%5D">Imperious Perfect</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScryb%5D+%5BRanger%5D">Scryb Ranger</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (7)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMoonglove%5D+%5BExtract%5D">Moonglove Extract</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThousand-Year%5D+%5BElixir%5D">Thousand-Year Elixir</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (22)</h4>
+<ul>
+<li data-quantity="19"><span class="archive-deck-quantity">19</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D">Forest</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPendelhaven%5D">Pendelhaven</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 Game 1: Laststand76 (Merfolk)  
  He gets a first-turn [Tideshaper Mystic](https://web.archive.org/web/20080305000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tideshaper+Mystic), and then gets [Lord of Atlantis](https://web.archive.org/web/20080305000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lord+of+Atlantis) on turns two, three and four. I get [Scryb Ranger](https://web.archive.org/web/20080305000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scryb+Ranger) on turn two. I then drop [Thousand-Year Elixir](https://web.archive.org/web/20080305000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thousand-Year+Elixir) on turn three and drop [Llanowar Elves](https://web.archive.org/web/20080305000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Llanowar+Elves) and [Immaculate Magistrate](https://web.archive.org/web/20080305000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Immaculate+Magistrate) on turn four. I tap Magistrate to make Ranger a 3/3, untap Magistrate, and make [Scryb Ranger](https://web.archive.org/web/20080305000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scryb+Ranger) a 5/5. He attacks, and I untap [Scryb Ranger](https://web.archive.org/web/20080305000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scryb+Ranger) to kill one of his [Lord of Atlantis](https://web.archive.org/web/20080305000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lord+of+Atlantis). On my fifth turn, I drop [Seeker of Skybreak](https://web.archive.org/web/20080305000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Seeker+of+Skybreak), tap Magistrate to make my flyer 8/8, untap Magistrate with my Elixir, make my Ranger 11/11, untap it again with [Seeker of Skybreak](https://web.archive.org/web/20080305000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Seeker+of+Skybreak), tap to make it 14/14, untap it with [Scryb Ranger](https://web.archive.org/web/20080305000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scryb+Ranger), and tap it again to swing in for a lethal 17 points of damage. 
@@ -598,85 +433,44 @@ Record: 3-2
 Out: 3 [Moonglove Extract](https://web.archive.org/web/20080305000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Moonglove+Extract)  
  In: 3 [Wellwisher](https://web.archive.org/web/20080305000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wellwisher)
 
-#### Extended Thousand-Year Elves 2.0
-
-##### 
-
- ![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (34)
-
-4 [Bloodline Shaman](https://web.archive.org/web/20080305000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBloodline%5D+%5BShaman%5D) 4 [Llanowar Elves](https://web.archive.org/web/20080305000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLlanowar%5D+%5BElves%5D) 2 [Seeker of Skybreak](https://web.archive.org/web/20080305000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeeker%5D+%5Bof%5D+%5BSkybreak%5D) 3 [Sylvan Messenger](https://web.archive.org/web/20080305000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSylvan%5D+%5BMessenger%5D) 3 [Timberwatch Elf](https://web.archive.org/web/20080305000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTimberwatch%5D+%5BElf%5D) 3 [Wellwisher](https://web.archive.org/web/20080305000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWellwisher%5D) 4 [Boreal Druid](https://web.archive.org/web/20080305000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBoreal%5D+%5BDruid%5D) 4 [Immaculate Magistrate](https://web.archive.org/web/20080305000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BImmaculate%5D+%5BMagistrate%5D) 4 [Imperious Perfect](https://web.archive.org/web/20080305000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BImperious%5D+%5BPerfect%5D) 3 [Scryb Ranger](https://web.archive.org/web/20080305000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScryb%5D+%5BRanger%5D) 
-
-##### Artifact (4)
-
-4 [Thousand-Year Elixir](https://web.archive.org/web/20080305000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThousand-Year%5D+%5BElixir%5D) 
-
-##### Land (22)
-
-19 [Forest](https://web.archive.org/web/20080305000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 3 [Pendelhaven](https://web.archive.org/web/20080305000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPendelhaven%5D) 
-
-60 Cards 
-
-##### Green (34)
-
-4 [Bloodline Shaman](https://web.archive.org/web/20080305000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBloodline%5D+%5BShaman%5D) 4 [Llanowar Elves](https://web.archive.org/web/20080305000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLlanowar%5D+%5BElves%5D) 2 [Seeker of Skybreak](https://web.archive.org/web/20080305000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeeker%5D+%5Bof%5D+%5BSkybreak%5D) 3 [Sylvan Messenger](https://web.archive.org/web/20080305000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSylvan%5D+%5BMessenger%5D) 3 [Timberwatch Elf](https://web.archive.org/web/20080305000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTimberwatch%5D+%5BElf%5D) 3 [Wellwisher](https://web.archive.org/web/20080305000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWellwisher%5D) 4 [Boreal Druid](https://web.archive.org/web/20080305000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBoreal%5D+%5BDruid%5D) 4 [Immaculate Magistrate](https://web.archive.org/web/20080305000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BImmaculate%5D+%5BMagistrate%5D) 4 [Imperious Perfect](https://web.archive.org/web/20080305000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BImperious%5D+%5BPerfect%5D) 3 [Scryb Ranger](https://web.archive.org/web/20080305000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScryb%5D+%5BRanger%5D) 
-
-##### Colorless (26)
-
-19 [Forest](https://web.archive.org/web/20080305000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 3 [Pendelhaven](https://web.archive.org/web/20080305000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPendelhaven%5D) 4 [Thousand-Year Elixir](https://web.archive.org/web/20080305000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThousand-Year%5D+%5BElixir%5D) 
-
-60 Cards 
-
-##### 1 (8)
-
-4 [Llanowar Elves](https://web.archive.org/web/20080305000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLlanowar%5D+%5BElves%5D) 4 [Boreal Druid](https://web.archive.org/web/20080305000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBoreal%5D+%5BDruid%5D) 
-
-##### 2 (12)
-
-4 [Bloodline Shaman](https://web.archive.org/web/20080305000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBloodline%5D+%5BShaman%5D) 2 [Seeker of Skybreak](https://web.archive.org/web/20080305000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeeker%5D+%5Bof%5D+%5BSkybreak%5D) 3 [Wellwisher](https://web.archive.org/web/20080305000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWellwisher%5D) 3 [Scryb Ranger](https://web.archive.org/web/20080305000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScryb%5D+%5BRanger%5D) 
-
-##### 3 (11)
-
-3 [Timberwatch Elf](https://web.archive.org/web/20080305000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTimberwatch%5D+%5BElf%5D) 4 [Imperious Perfect](https://web.archive.org/web/20080305000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BImperious%5D+%5BPerfect%5D) 4 [Thousand-Year Elixir](https://web.archive.org/web/20080305000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThousand-Year%5D+%5BElixir%5D) 
-
-##### 4 (7)
-
-3 [Sylvan Messenger](https://web.archive.org/web/20080305000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSylvan%5D+%5BMessenger%5D) 4 [Immaculate Magistrate](https://web.archive.org/web/20080305000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BImmaculate%5D+%5BMagistrate%5D) 
-
-38 Cards 
-
-##### Common (35)
-
-19 [Forest](https://web.archive.org/web/20080305000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 4 [Llanowar Elves](https://web.archive.org/web/20080305000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLlanowar%5D+%5BElves%5D) 2 [Seeker of Skybreak](https://web.archive.org/web/20080305000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeeker%5D+%5Bof%5D+%5BSkybreak%5D) 3 [Timberwatch Elf](https://web.archive.org/web/20080305000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTimberwatch%5D+%5BElf%5D) 3 [Wellwisher](https://web.archive.org/web/20080305000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWellwisher%5D) 4 [Boreal Druid](https://web.archive.org/web/20080305000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBoreal%5D+%5BDruid%5D) 
-
-##### Uncommon (17)
-
-3 [Pendelhaven](https://web.archive.org/web/20080305000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPendelhaven%5D) 4 [Bloodline Shaman](https://web.archive.org/web/20080305000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBloodline%5D+%5BShaman%5D) 3 [Sylvan Messenger](https://web.archive.org/web/20080305000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSylvan%5D+%5BMessenger%5D) 4 [Imperious Perfect](https://web.archive.org/web/20080305000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BImperious%5D+%5BPerfect%5D) 3 [Scryb Ranger](https://web.archive.org/web/20080305000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScryb%5D+%5BRanger%5D) 
-
-##### Rare (8)
-
-4 [Immaculate Magistrate](https://web.archive.org/web/20080305000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BImmaculate%5D+%5BMagistrate%5D) 4 [Thousand-Year Elixir](https://web.archive.org/web/20080305000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThousand-Year%5D+%5BElixir%5D) 
-
-60 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-
-[Deal Another Hand](https://web.archive.org/web/20080305000000/http://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Pendelhaven)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Bloodline+Shaman)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Imperious+Perfect)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Llanowar+Elves)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-
-a:13:{i:0;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"19";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Forest";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Pendelhaven";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Bloodline Shaman";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Llanowar Elves";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Seeker of Skybreak";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Sylvan Messenger";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Timberwatch Elf";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Wellwisher";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Boreal Druid";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:21:"Immaculate Magistrate";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Imperious Perfect";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Scryb Ranger";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Thousand-Year Elixir";s:22:"field\_card\_image\_front";a:0:{}}}} 
+<section class="archive-deck" data-deck id="extended_thousand-year_elves_">
+<h2>Extended Thousand-Year Elves 2.0</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (34)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBloodline%5D+%5BShaman%5D">Bloodline Shaman</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLlanowar%5D+%5BElves%5D">Llanowar Elves</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeeker%5D+%5Bof%5D+%5BSkybreak%5D">Seeker of Skybreak</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSylvan%5D+%5BMessenger%5D">Sylvan Messenger</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTimberwatch%5D+%5BElf%5D">Timberwatch Elf</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWellwisher%5D">Wellwisher</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBoreal%5D+%5BDruid%5D">Boreal Druid</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BImmaculate%5D+%5BMagistrate%5D">Immaculate Magistrate</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BImperious%5D+%5BPerfect%5D">Imperious Perfect</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScryb%5D+%5BRanger%5D">Scryb Ranger</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThousand-Year%5D+%5BElixir%5D">Thousand-Year Elixir</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (22)</h4>
+<ul>
+<li data-quantity="19"><span class="archive-deck-quantity">19</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D">Forest</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPendelhaven%5D">Pendelhaven</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 Game 6: 3rdEye (Black-Green Control)  
  I get destroyed by a deck with 4x [Promise of Power](https://web.archive.org/web/20080305000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Promise+of+Power), 4x [Demon's Horn](https://web.archive.org/web/20080305000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Demon%27s+Horn), 4x [Eternal Witness](https://web.archive.org/web/20080305000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Eternal+Witness), 4x [Barter in Blood](https://web.archive.org/web/20080305000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Barter+in+Blood), and 4x [Hideous Laughter](https://web.archive.org/web/20080305000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hideous+Laughter). 
@@ -693,85 +487,44 @@ Well, it isn't large creatures that killed me this time, as much as a lot of mas
 Out: 3 [Wellwisher](https://web.archive.org/web/20080305000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wellwisher), 1 [Bloodline Shaman](https://web.archive.org/web/20080305000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bloodline+Shaman)  
  In: 4 [Caller of the Claw](https://web.archive.org/web/20080305000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Caller+of+the+Claw)
 
-#### Extended Thousand-Year Elves 3.0
-
-##### 
-
- ![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (34)
-
-3 [Bloodline Shaman](https://web.archive.org/web/20080305000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBloodline%5D+%5BShaman%5D) 4 [Caller of the Claw](https://web.archive.org/web/20080305000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCaller%5D+%5Bof%5D+%5Bthe%5D+%5BClaw%5D) 4 [Llanowar Elves](https://web.archive.org/web/20080305000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLlanowar%5D+%5BElves%5D) 2 [Seeker of Skybreak](https://web.archive.org/web/20080305000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeeker%5D+%5Bof%5D+%5BSkybreak%5D) 3 [Sylvan Messenger](https://web.archive.org/web/20080305000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSylvan%5D+%5BMessenger%5D) 3 [Timberwatch Elf](https://web.archive.org/web/20080305000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTimberwatch%5D+%5BElf%5D) 4 [Boreal Druid](https://web.archive.org/web/20080305000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBoreal%5D+%5BDruid%5D) 4 [Immaculate Magistrate](https://web.archive.org/web/20080305000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BImmaculate%5D+%5BMagistrate%5D) 4 [Imperious Perfect](https://web.archive.org/web/20080305000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BImperious%5D+%5BPerfect%5D) 3 [Scryb Ranger](https://web.archive.org/web/20080305000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScryb%5D+%5BRanger%5D) 
-
-##### Artifact (4)
-
-4 [Thousand-Year Elixir](https://web.archive.org/web/20080305000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThousand-Year%5D+%5BElixir%5D) 
-
-##### Land (22)
-
-19 [Forest](https://web.archive.org/web/20080305000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 3 [Pendelhaven](https://web.archive.org/web/20080305000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPendelhaven%5D) 
-
-60 Cards 
-
-##### Green (34)
-
-3 [Bloodline Shaman](https://web.archive.org/web/20080305000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBloodline%5D+%5BShaman%5D) 4 [Caller of the Claw](https://web.archive.org/web/20080305000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCaller%5D+%5Bof%5D+%5Bthe%5D+%5BClaw%5D) 4 [Llanowar Elves](https://web.archive.org/web/20080305000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLlanowar%5D+%5BElves%5D) 2 [Seeker of Skybreak](https://web.archive.org/web/20080305000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeeker%5D+%5Bof%5D+%5BSkybreak%5D) 3 [Sylvan Messenger](https://web.archive.org/web/20080305000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSylvan%5D+%5BMessenger%5D) 3 [Timberwatch Elf](https://web.archive.org/web/20080305000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTimberwatch%5D+%5BElf%5D) 4 [Boreal Druid](https://web.archive.org/web/20080305000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBoreal%5D+%5BDruid%5D) 4 [Immaculate Magistrate](https://web.archive.org/web/20080305000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BImmaculate%5D+%5BMagistrate%5D) 4 [Imperious Perfect](https://web.archive.org/web/20080305000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BImperious%5D+%5BPerfect%5D) 3 [Scryb Ranger](https://web.archive.org/web/20080305000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScryb%5D+%5BRanger%5D) 
-
-##### Colorless (26)
-
-19 [Forest](https://web.archive.org/web/20080305000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 3 [Pendelhaven](https://web.archive.org/web/20080305000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPendelhaven%5D) 4 [Thousand-Year Elixir](https://web.archive.org/web/20080305000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThousand-Year%5D+%5BElixir%5D) 
-
-60 Cards 
-
-##### 1 (8)
-
-4 [Llanowar Elves](https://web.archive.org/web/20080305000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLlanowar%5D+%5BElves%5D) 4 [Boreal Druid](https://web.archive.org/web/20080305000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBoreal%5D+%5BDruid%5D) 
-
-##### 2 (8)
-
-3 [Bloodline Shaman](https://web.archive.org/web/20080305000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBloodline%5D+%5BShaman%5D) 2 [Seeker of Skybreak](https://web.archive.org/web/20080305000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeeker%5D+%5Bof%5D+%5BSkybreak%5D) 3 [Scryb Ranger](https://web.archive.org/web/20080305000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScryb%5D+%5BRanger%5D) 
-
-##### 3 (15)
-
-4 [Caller of the Claw](https://web.archive.org/web/20080305000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCaller%5D+%5Bof%5D+%5Bthe%5D+%5BClaw%5D) 3 [Timberwatch Elf](https://web.archive.org/web/20080305000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTimberwatch%5D+%5BElf%5D) 4 [Imperious Perfect](https://web.archive.org/web/20080305000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BImperious%5D+%5BPerfect%5D) 4 [Thousand-Year Elixir](https://web.archive.org/web/20080305000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThousand-Year%5D+%5BElixir%5D) 
-
-##### 4 (7)
-
-3 [Sylvan Messenger](https://web.archive.org/web/20080305000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSylvan%5D+%5BMessenger%5D) 4 [Immaculate Magistrate](https://web.archive.org/web/20080305000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BImmaculate%5D+%5BMagistrate%5D) 
-
-38 Cards 
-
-##### Common (32)
-
-19 [Forest](https://web.archive.org/web/20080305000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 4 [Llanowar Elves](https://web.archive.org/web/20080305000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLlanowar%5D+%5BElves%5D) 2 [Seeker of Skybreak](https://web.archive.org/web/20080305000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeeker%5D+%5Bof%5D+%5BSkybreak%5D) 3 [Timberwatch Elf](https://web.archive.org/web/20080305000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTimberwatch%5D+%5BElf%5D) 4 [Boreal Druid](https://web.archive.org/web/20080305000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBoreal%5D+%5BDruid%5D) 
-
-##### Uncommon (16)
-
-3 [Pendelhaven](https://web.archive.org/web/20080305000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPendelhaven%5D) 3 [Bloodline Shaman](https://web.archive.org/web/20080305000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBloodline%5D+%5BShaman%5D) 3 [Sylvan Messenger](https://web.archive.org/web/20080305000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSylvan%5D+%5BMessenger%5D) 4 [Imperious Perfect](https://web.archive.org/web/20080305000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BImperious%5D+%5BPerfect%5D) 3 [Scryb Ranger](https://web.archive.org/web/20080305000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScryb%5D+%5BRanger%5D) 
-
-##### Rare (12)
-
-4 [Caller of the Claw](https://web.archive.org/web/20080305000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCaller%5D+%5Bof%5D+%5Bthe%5D+%5BClaw%5D) 4 [Immaculate Magistrate](https://web.archive.org/web/20080305000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BImmaculate%5D+%5BMagistrate%5D) 4 [Thousand-Year Elixir](https://web.archive.org/web/20080305000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThousand-Year%5D+%5BElixir%5D) 
-
-60 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-
-[Deal Another Hand](https://web.archive.org/web/20080305000000/http://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Boreal+Druid)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Pendelhaven)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Caller+of+the+Claw)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-
-a:13:{i:0;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"19";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Forest";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Pendelhaven";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Bloodline Shaman";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Caller of the Claw";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Llanowar Elves";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Seeker of Skybreak";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Sylvan Messenger";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Timberwatch Elf";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Boreal Druid";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:21:"Immaculate Magistrate";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Imperious Perfect";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Scryb Ranger";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Thousand-Year Elixir";s:22:"field\_card\_image\_front";a:0:{}}}} 
+<section class="archive-deck" data-deck id="extended_thousand-year_elves_">
+<h2>Extended Thousand-Year Elves 3.0</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (34)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBloodline%5D+%5BShaman%5D">Bloodline Shaman</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCaller%5D+%5Bof%5D+%5Bthe%5D+%5BClaw%5D">Caller of the Claw</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLlanowar%5D+%5BElves%5D">Llanowar Elves</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeeker%5D+%5Bof%5D+%5BSkybreak%5D">Seeker of Skybreak</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSylvan%5D+%5BMessenger%5D">Sylvan Messenger</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTimberwatch%5D+%5BElf%5D">Timberwatch Elf</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBoreal%5D+%5BDruid%5D">Boreal Druid</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BImmaculate%5D+%5BMagistrate%5D">Immaculate Magistrate</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BImperious%5D+%5BPerfect%5D">Imperious Perfect</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScryb%5D+%5BRanger%5D">Scryb Ranger</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThousand-Year%5D+%5BElixir%5D">Thousand-Year Elixir</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (22)</h4>
+<ul>
+<li data-quantity="19"><span class="archive-deck-quantity">19</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D">Forest</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPendelhaven%5D">Pendelhaven</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 Game 8: silverspear (White-Blue Control)  
  I get stuck on one land, but with [Scryb Ranger](https://web.archive.org/web/20080305000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scryb+Ranger), [Llanowar Elves](https://web.archive.org/web/20080305000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Llanowar+Elves), and [Thousand-Year Elixir](https://web.archive.org/web/20080305000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thousand-Year+Elixir), I am able to power out six Elves by turn four, and follow them with a Magistrate that I can power three times a turn. 

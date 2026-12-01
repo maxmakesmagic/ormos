@@ -110,191 +110,124 @@ The next part is just boring rules text. If you want to advance directly to the 
 
 You see [Waylay](https://web.archive.org/web/20060831000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Waylay), which contained the *at* end of turn language, featured a triggered effect *that went on the stack at the beginning of the end of turn step began*. Because of this, a rules lawyer bent on perverting the intention of a card and the game itself in favor of the clearly insufficient letter of the law so as to gain an advantage could play [Waylay](https://web.archive.org/web/20060831000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Waylay) at end of turn, after all “at end of turn” abilities had already gone on the stack. His Knight tokens would *not* leave play as if they were subject to *until* end of turn triggers. Therefore the Knights would start play on his side for this next turn, and because of that, be ready to attack. The tokens would disappear at the end of the *next* turn, sure, but by then they would have already served as an essentially six-power, nigh-hasty White analogue to [Ball Lightning](https://web.archive.org/web/20060831000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ball+Lightning) for the bargain price of ![](http://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless2.gif)![](http://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/white.gif), and [Waylay](https://web.archive.org/web/20060831000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Waylay) would become the core of the short-lived White Lightning archetype.
 
-#### White Lightning; Kyle Rose
-
-##### 
-
- ![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (26)
-
-4 [Longbow Archer](https://web.archive.org/web/20060831000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLongbow%5D+%5BArcher%5D) 2 [Masticore](https://web.archive.org/web/20060831000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMasticore%5D) 4 [Mother of Runes](https://web.archive.org/web/20060831000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMother%5D+%5Bof%5D+%5BRunes%5D) 4 [Soltari Foot Soldier](https://web.archive.org/web/20060831000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoltari%5D+%5BFoot%5D+%5BSoldier%5D) 4 [Soul Warden](https://web.archive.org/web/20060831000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoul%5D+%5BWarden%5D) 4 [Soltari Priest](https://web.archive.org/web/20060831000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoltari%5D+%5BPriest%5D) 4 [Warrior en-Kor](https://web.archive.org/web/20060831000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWarrior%5D+%5Ben-Kor%5D) 
-
-##### Instant (8)
-
-4 [Disenchant](https://web.archive.org/web/20060831000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDisenchant%5D) 4 [Waylay](https://web.archive.org/web/20060831000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWaylay%5D) 
-
-##### Enchantment (6)
-
-4 [Crusade](https://web.archive.org/web/20060831000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrusade%5D) 2 [Glorious Anthem](https://web.archive.org/web/20060831000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGlorious%5D+%5BAnthem%5D) 
-
-##### Land (20)
-
-20 [Plains](https://web.archive.org/web/20060831000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 
-
-60 Cards 
-
-##### Sideboard (15)
-
-1 [Plains](https://web.archive.org/web/20060831000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 3 [Humility](https://web.archive.org/web/20060831000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHumility%5D) 1 [Armageddon](https://web.archive.org/web/20060831000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArmageddon%5D) 2 [Worship](https://web.archive.org/web/20060831000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWorship%5D) 2 [Allay](https://web.archive.org/web/20060831000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAllay%5D) 2 [Wrath of God](https://web.archive.org/web/20060831000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWrath%5D+%5Bof%5D+%5BGod%5D) 3 [Field Surgeon](https://web.archive.org/web/20060831000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BField%5D+%5BSurgeon%5D) 1 [Erase](https://web.archive.org/web/20060831000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BErase%5D) 
-
-##### White (52)
-
-4 [Longbow Archer](https://web.archive.org/web/20060831000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLongbow%5D+%5BArcher%5D) 4 [Mother of Runes](https://web.archive.org/web/20060831000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMother%5D+%5Bof%5D+%5BRunes%5D) 4 [Soltari Foot Soldier](https://web.archive.org/web/20060831000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoltari%5D+%5BFoot%5D+%5BSoldier%5D) 4 [Soul Warden](https://web.archive.org/web/20060831000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoul%5D+%5BWarden%5D) 4 [Soltari Priest](https://web.archive.org/web/20060831000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoltari%5D+%5BPriest%5D) 4 [Warrior en-Kor](https://web.archive.org/web/20060831000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWarrior%5D+%5Ben-Kor%5D) 4 [Crusade](https://web.archive.org/web/20060831000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrusade%5D) 2 [Glorious Anthem](https://web.archive.org/web/20060831000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGlorious%5D+%5BAnthem%5D) 4 [Disenchant](https://web.archive.org/web/20060831000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDisenchant%5D) 4 [Waylay](https://web.archive.org/web/20060831000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWaylay%5D) 3 [Humility](https://web.archive.org/web/20060831000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHumility%5D) 1 [Armageddon](https://web.archive.org/web/20060831000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArmageddon%5D) 2 [Worship](https://web.archive.org/web/20060831000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWorship%5D) 2 [Allay](https://web.archive.org/web/20060831000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAllay%5D) 2 [Wrath of God](https://web.archive.org/web/20060831000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWrath%5D+%5Bof%5D+%5BGod%5D) 3 [Field Surgeon](https://web.archive.org/web/20060831000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BField%5D+%5BSurgeon%5D) 1 [Erase](https://web.archive.org/web/20060831000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BErase%5D) 
-
-##### Colorless (23)
-
-21 [Plains](https://web.archive.org/web/20060831000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 2 [Masticore](https://web.archive.org/web/20060831000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMasticore%5D) 
-
-75 Cards 
-
-##### 1 (13)
-
-4 [Mother of Runes](https://web.archive.org/web/20060831000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMother%5D+%5Bof%5D+%5BRunes%5D) 4 [Soltari Foot Soldier](https://web.archive.org/web/20060831000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoltari%5D+%5BFoot%5D+%5BSoldier%5D) 4 [Soul Warden](https://web.archive.org/web/20060831000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoul%5D+%5BWarden%5D) 1 [Erase](https://web.archive.org/web/20060831000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BErase%5D) 
-
-##### 2 (25)
-
-4 [Longbow Archer](https://web.archive.org/web/20060831000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLongbow%5D+%5BArcher%5D) 4 [Soltari Priest](https://web.archive.org/web/20060831000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoltari%5D+%5BPriest%5D) 4 [Warrior en-Kor](https://web.archive.org/web/20060831000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWarrior%5D+%5Ben-Kor%5D) 4 [Crusade](https://web.archive.org/web/20060831000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrusade%5D) 4 [Disenchant](https://web.archive.org/web/20060831000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDisenchant%5D) 2 [Allay](https://web.archive.org/web/20060831000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAllay%5D) 3 [Field Surgeon](https://web.archive.org/web/20060831000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BField%5D+%5BSurgeon%5D) 
-
-##### 3 (6)
-
-2 [Glorious Anthem](https://web.archive.org/web/20060831000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGlorious%5D+%5BAnthem%5D) 4 [Waylay](https://web.archive.org/web/20060831000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWaylay%5D) 
-
-##### 4 (10)
-
-2 [Masticore](https://web.archive.org/web/20060831000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMasticore%5D) 3 [Humility](https://web.archive.org/web/20060831000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHumility%5D) 1 [Armageddon](https://web.archive.org/web/20060831000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArmageddon%5D) 2 [Worship](https://web.archive.org/web/20060831000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWorship%5D) 2 [Wrath of God](https://web.archive.org/web/20060831000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWrath%5D+%5Bof%5D+%5BGod%5D) 
-
-54 Cards 
-
-##### Common (39)
-
-21 [Plains](https://web.archive.org/web/20060831000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 4 [Soltari Foot Soldier](https://web.archive.org/web/20060831000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoltari%5D+%5BFoot%5D+%5BSoldier%5D) 4 [Soul Warden](https://web.archive.org/web/20060831000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoul%5D+%5BWarden%5D) 4 [Disenchant](https://web.archive.org/web/20060831000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDisenchant%5D) 2 [Allay](https://web.archive.org/web/20060831000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAllay%5D) 3 [Field Surgeon](https://web.archive.org/web/20060831000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BField%5D+%5BSurgeon%5D) 1 [Erase](https://web.archive.org/web/20060831000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BErase%5D) 
-
-##### Uncommon (20)
-
-4 [Longbow Archer](https://web.archive.org/web/20060831000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLongbow%5D+%5BArcher%5D) 4 [Mother of Runes](https://web.archive.org/web/20060831000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMother%5D+%5Bof%5D+%5BRunes%5D) 4 [Soltari Priest](https://web.archive.org/web/20060831000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoltari%5D+%5BPriest%5D) 4 [Warrior en-Kor](https://web.archive.org/web/20060831000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWarrior%5D+%5Ben-Kor%5D) 4 [Waylay](https://web.archive.org/web/20060831000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWaylay%5D) 
-
-##### Rare (10)
-
-2 [Masticore](https://web.archive.org/web/20060831000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMasticore%5D) 4 [Crusade](https://web.archive.org/web/20060831000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrusade%5D) 2 [Glorious Anthem](https://web.archive.org/web/20060831000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGlorious%5D+%5BAnthem%5D) 2 [Worship](https://web.archive.org/web/20060831000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWorship%5D) 
-
-##### Mythic (6)
-
-3 [Humility](https://web.archive.org/web/20060831000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHumility%5D) 1 [Armageddon](https://web.archive.org/web/20060831000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArmageddon%5D) 2 [Wrath of God](https://web.archive.org/web/20060831000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWrath%5D+%5Bof%5D+%5BGod%5D) 
-
-75 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Plains)
-
-[Deal Another Hand](https://web.archive.org/web/20060831000000/http://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Soltari+Priest)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Plains)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Plains)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Soul+Warden)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Plains)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Crusade)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mother+of+Runes)
-
-  
-
-#### White Lightning; Stephen McArthur
-
-##### 
-
- ![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (24)
-
-4 [Resistance Fighter](https://web.archive.org/web/20060831000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BResistance%5D+%5BFighter%5D) 4 [Mother of Runes](https://web.archive.org/web/20060831000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMother%5D+%5Bof%5D+%5BRunes%5D) 4 [Soul Warden](https://web.archive.org/web/20060831000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoul%5D+%5BWarden%5D) 4 [Soltari Priest](https://web.archive.org/web/20060831000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoltari%5D+%5BPriest%5D) 4 [Soltari Monk](https://web.archive.org/web/20060831000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoltari%5D+%5BMonk%5D) 4 [Longbow Archer](https://web.archive.org/web/20060831000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLongbow%5D+%5BArcher%5D) 
-
-##### Instant (8)
-
-4 [Disenchant](https://web.archive.org/web/20060831000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDisenchant%5D) 4 [Waylay](https://web.archive.org/web/20060831000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWaylay%5D) 
-
-##### Artifact (4)
-
-4 [Cursed Scroll](https://web.archive.org/web/20060831000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCursed%5D+%5BScroll%5D) 
-
-##### Enchantment (4)
-
-4 [Glorious Anthem](https://web.archive.org/web/20060831000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGlorious%5D+%5BAnthem%5D) 
-
-##### Land (20)
-
-20 [Plains](https://web.archive.org/web/20060831000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 
-
-60 Cards 
-
-##### Sideboard (15)
-
-4 [Humility](https://web.archive.org/web/20060831000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHumility%5D) 2 [Armageddon](https://web.archive.org/web/20060831000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArmageddon%5D) 3 [Erase](https://web.archive.org/web/20060831000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BErase%5D) 2 [Wrath of God](https://web.archive.org/web/20060831000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWrath%5D+%5Bof%5D+%5BGod%5D) 4 [Pariah](https://web.archive.org/web/20060831000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPariah%5D) 
-
-##### White (51)
-
-4 [Resistance Fighter](https://web.archive.org/web/20060831000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BResistance%5D+%5BFighter%5D) 4 [Mother of Runes](https://web.archive.org/web/20060831000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMother%5D+%5Bof%5D+%5BRunes%5D) 4 [Soul Warden](https://web.archive.org/web/20060831000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoul%5D+%5BWarden%5D) 4 [Soltari Priest](https://web.archive.org/web/20060831000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoltari%5D+%5BPriest%5D) 4 [Soltari Monk](https://web.archive.org/web/20060831000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoltari%5D+%5BMonk%5D) 4 [Longbow Archer](https://web.archive.org/web/20060831000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLongbow%5D+%5BArcher%5D) 4 [Glorious Anthem](https://web.archive.org/web/20060831000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGlorious%5D+%5BAnthem%5D) 4 [Disenchant](https://web.archive.org/web/20060831000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDisenchant%5D) 4 [Waylay](https://web.archive.org/web/20060831000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWaylay%5D) 4 [Humility](https://web.archive.org/web/20060831000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHumility%5D) 2 [Armageddon](https://web.archive.org/web/20060831000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArmageddon%5D) 3 [Erase](https://web.archive.org/web/20060831000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BErase%5D) 2 [Wrath of God](https://web.archive.org/web/20060831000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWrath%5D+%5Bof%5D+%5BGod%5D) 4 [Pariah](https://web.archive.org/web/20060831000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPariah%5D) 
-
-##### Colorless (24)
-
-20 [Plains](https://web.archive.org/web/20060831000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 4 [Cursed Scroll](https://web.archive.org/web/20060831000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCursed%5D+%5BScroll%5D) 
-
-75 Cards 
-
-##### 1 (19)
-
-4 [Resistance Fighter](https://web.archive.org/web/20060831000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BResistance%5D+%5BFighter%5D) 4 [Mother of Runes](https://web.archive.org/web/20060831000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMother%5D+%5Bof%5D+%5BRunes%5D) 4 [Soul Warden](https://web.archive.org/web/20060831000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoul%5D+%5BWarden%5D) 4 [Cursed Scroll](https://web.archive.org/web/20060831000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCursed%5D+%5BScroll%5D) 3 [Erase](https://web.archive.org/web/20060831000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BErase%5D) 
-
-##### 2 (16)
-
-4 [Soltari Priest](https://web.archive.org/web/20060831000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoltari%5D+%5BPriest%5D) 4 [Soltari Monk](https://web.archive.org/web/20060831000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoltari%5D+%5BMonk%5D) 4 [Longbow Archer](https://web.archive.org/web/20060831000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLongbow%5D+%5BArcher%5D) 4 [Disenchant](https://web.archive.org/web/20060831000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDisenchant%5D) 
-
-##### 3 (12)
-
-4 [Glorious Anthem](https://web.archive.org/web/20060831000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGlorious%5D+%5BAnthem%5D) 4 [Waylay](https://web.archive.org/web/20060831000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWaylay%5D) 4 [Pariah](https://web.archive.org/web/20060831000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPariah%5D) 
-
-##### 4 (8)
-
-4 [Humility](https://web.archive.org/web/20060831000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHumility%5D) 2 [Armageddon](https://web.archive.org/web/20060831000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArmageddon%5D) 2 [Wrath of God](https://web.archive.org/web/20060831000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWrath%5D+%5Bof%5D+%5BGod%5D) 
-
-55 Cards 
-
-##### Common (35)
-
-20 [Plains](https://web.archive.org/web/20060831000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 4 [Resistance Fighter](https://web.archive.org/web/20060831000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BResistance%5D+%5BFighter%5D) 4 [Soul Warden](https://web.archive.org/web/20060831000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoul%5D+%5BWarden%5D) 4 [Disenchant](https://web.archive.org/web/20060831000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDisenchant%5D) 3 [Erase](https://web.archive.org/web/20060831000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BErase%5D) 
-
-##### Uncommon (20)
-
-4 [Mother of Runes](https://web.archive.org/web/20060831000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMother%5D+%5Bof%5D+%5BRunes%5D) 4 [Soltari Priest](https://web.archive.org/web/20060831000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoltari%5D+%5BPriest%5D) 4 [Soltari Monk](https://web.archive.org/web/20060831000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoltari%5D+%5BMonk%5D) 4 [Longbow Archer](https://web.archive.org/web/20060831000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLongbow%5D+%5BArcher%5D) 4 [Waylay](https://web.archive.org/web/20060831000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWaylay%5D) 
-
-##### Rare (8)
-
-4 [Glorious Anthem](https://web.archive.org/web/20060831000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGlorious%5D+%5BAnthem%5D) 4 [Pariah](https://web.archive.org/web/20060831000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPariah%5D) 
-
-##### Mythic (12)
-
-4 [Cursed Scroll](https://web.archive.org/web/20060831000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCursed%5D+%5BScroll%5D) 4 [Humility](https://web.archive.org/web/20060831000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHumility%5D) 2 [Armageddon](https://web.archive.org/web/20060831000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArmageddon%5D) 2 [Wrath of God](https://web.archive.org/web/20060831000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWrath%5D+%5Bof%5D+%5BGod%5D) 
-
-75 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Plains)
-
-[Deal Another Hand](https://web.archive.org/web/20060831000000/http://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Longbow+Archer)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Resistance+Fighter)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Plains)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Soul+Warden)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Soltari+Priest)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Plains)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Soltari+Monk)
+<section class="archive-deck" data-deck id="white_lightning_kyle_rose">
+<h2>White Lightning; Kyle Rose</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (26)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLongbow%5D+%5BArcher%5D">Longbow Archer</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMasticore%5D">Masticore</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMother%5D+%5Bof%5D+%5BRunes%5D">Mother of Runes</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoltari%5D+%5BFoot%5D+%5BSoldier%5D">Soltari Foot Soldier</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoul%5D+%5BWarden%5D">Soul Warden</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoltari%5D+%5BPriest%5D">Soltari Priest</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWarrior%5D+%5Ben-Kor%5D">Warrior en-Kor</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (8)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDisenchant%5D">Disenchant</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWaylay%5D">Waylay</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (6)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrusade%5D">Crusade</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGlorious%5D+%5BAnthem%5D">Glorious Anthem</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (20)</h4>
+<ul>
+<li data-quantity="20"><span class="archive-deck-quantity">20</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D">Plains</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (15)</h3>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D">Plains</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHumility%5D">Humility</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArmageddon%5D">Armageddon</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWorship%5D">Worship</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAllay%5D">Allay</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWrath%5D+%5Bof%5D+%5BGod%5D">Wrath of God</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BField%5D+%5BSurgeon%5D">Field Surgeon</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BErase%5D">Erase</a></li>
+</ul>
+</div>
+</div>
+</div>
+</section>
+
+
+
+<section class="archive-deck" data-deck id="white_lightning_stephen_mcarthur">
+<h2>White Lightning; Stephen McArthur</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (24)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BResistance%5D+%5BFighter%5D">Resistance Fighter</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMother%5D+%5Bof%5D+%5BRunes%5D">Mother of Runes</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoul%5D+%5BWarden%5D">Soul Warden</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoltari%5D+%5BPriest%5D">Soltari Priest</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoltari%5D+%5BMonk%5D">Soltari Monk</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLongbow%5D+%5BArcher%5D">Longbow Archer</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (8)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDisenchant%5D">Disenchant</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWaylay%5D">Waylay</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCursed%5D+%5BScroll%5D">Cursed Scroll</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGlorious%5D+%5BAnthem%5D">Glorious Anthem</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (20)</h4>
+<ul>
+<li data-quantity="20"><span class="archive-deck-quantity">20</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D">Plains</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (15)</h3>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHumility%5D">Humility</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArmageddon%5D">Armageddon</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BErase%5D">Erase</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWrath%5D+%5Bof%5D+%5BGod%5D">Wrath of God</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPariah%5D">Pariah</a></li>
+</ul>
+</div>
+</div>
+</div>
+</section>
 
 Despite the presence of [Yawgmoth's Will](https://web.archive.org/web/20060831000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Yawgmoth%27s+Will) in the format, three different [Yawgmoth's Bargain](https://web.archive.org/web/20060831000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Yawgmoth%27s+Bargain) and / or [Replenish](https://web.archive.org/web/20060831000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Replenish) decks in the Top 8, Jon Hunka's Enchantress combination, and the indomitable [Survival of the Fittest](https://web.archive.org/web/20060831000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Survival+of+the+Fittest), White Lightning – that simple White Weenie deck that just happened to play [Waylay](https://web.archive.org/web/20060831000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Waylay) – put two players into the Top 8, with Kyle Rose eventually winning it all.
 
@@ -310,203 +243,151 @@ You know from the opening salvo of this \[End of Turn\] \[W\]eek's article what 
 
 At the crowning event of the **Magic** year, former World Champion Jakub Slemr ran the perfect Day One (tied with Randy Buehler) with another deck built to abuse the end step via vintage syntax. Three days later, Slemr would be joined by Gary Wise (12 points on Day One), playing a similar deck.
 
-#### Jakub Slemr (Czech Republic)
-
-##### 
-
- ![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (10)
-
-1 [Bottle Gnomes](https://web.archive.org/web/20060831000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBottle%5D+%5BGnomes%5D) 1 [Phyrexian Negator](https://web.archive.org/web/20060831000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPhyrexian%5D+%5BNegator%5D) 3 [Phyrexian Plaguelord](https://web.archive.org/web/20060831000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPhyrexian%5D+%5BPlaguelord%5D) 3 [Ravenous Rats](https://web.archive.org/web/20060831000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRavenous%5D+%5BRats%5D) 2 [Ticking Gnomes](https://web.archive.org/web/20060831000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTicking%5D+%5BGnomes%5D) 
-
-##### Sorcery (9)
-
-4 [Duress](https://web.archive.org/web/20060831000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDuress%5D) 2 [Stupor](https://web.archive.org/web/20060831000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStupor%5D) 3 [Yawgmoth's Will](https://web.archive.org/web/20060831000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BYawgmoth%5D+%5BWill%5D) 
-
-##### Instant (12)
-
-2 [Corpse Dance](https://web.archive.org/web/20060831000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCorpse%5D+%5BDance%5D) 4 [Dark Ritual](https://web.archive.org/web/20060831000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDark%5D+%5BRitual%5D) 4 [Diabolic Edict](https://web.archive.org/web/20060831000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDiabolic%5D+%5BEdict%5D) 1 [Rapid Decay](https://web.archive.org/web/20060831000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRapid%5D+%5BDecay%5D) 1 [Vampiric Tutor](https://web.archive.org/web/20060831000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVampiric%5D+%5BTutor%5D) 
-
-##### Artifact (7)
-
-3 [Cursed Scroll](https://web.archive.org/web/20060831000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCursed%5D+%5BScroll%5D) 4 [Powder Keg](https://web.archive.org/web/20060831000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPowder%5D+%5BKeg%5D) 
-
-##### Land (22)
-
-2 [Spawning Pool](https://web.archive.org/web/20060831000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpawning%5D+%5BPool%5D) 15 [Swamp](https://web.archive.org/web/20060831000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 1 [Volrath's Stronghold](https://web.archive.org/web/20060831000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVolrath%5D+%5BStronghold%5D) 4 [Wasteland](https://web.archive.org/web/20060831000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWasteland%5D) 
-
-60 Cards 
-
-##### Sideboard (15)
-
-1 [Bottle Gnomes](https://web.archive.org/web/20060831000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBottle%5D+%5BGnomes%5D) 2 [Phyrexian Negator](https://web.archive.org/web/20060831000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPhyrexian%5D+%5BNegator%5D) 3 [Rapid Decay](https://web.archive.org/web/20060831000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRapid%5D+%5BDecay%5D) 2 [Carrion Beetles](https://web.archive.org/web/20060831000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCarrion%5D+%5BBeetles%5D) 1 [Evincar's Justice](https://web.archive.org/web/20060831000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEvincar%5D+%5BJustice%5D) 1 [Hatred](https://web.archive.org/web/20060831000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHatred%5D) 2 [Perish](https://web.archive.org/web/20060831000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPerish%5D) 1 [Persecute](https://web.archive.org/web/20060831000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPersecute%5D) 1 [Sphere of Resistance](https://web.archive.org/web/20060831000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSphere%5D+%5Bof%5D+%5BResistance%5D) 1 [Stromgald Cabal](https://web.archive.org/web/20060831000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStromgald%5D+%5BCabal%5D) 
-
-##### Black (41)
-
-3 [Phyrexian Negator](https://web.archive.org/web/20060831000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPhyrexian%5D+%5BNegator%5D) 3 [Phyrexian Plaguelord](https://web.archive.org/web/20060831000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPhyrexian%5D+%5BPlaguelord%5D) 3 [Ravenous Rats](https://web.archive.org/web/20060831000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRavenous%5D+%5BRats%5D) 2 [Corpse Dance](https://web.archive.org/web/20060831000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCorpse%5D+%5BDance%5D) 4 [Dark Ritual](https://web.archive.org/web/20060831000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDark%5D+%5BRitual%5D) 4 [Diabolic Edict](https://web.archive.org/web/20060831000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDiabolic%5D+%5BEdict%5D) 4 [Duress](https://web.archive.org/web/20060831000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDuress%5D) 4 [Rapid Decay](https://web.archive.org/web/20060831000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRapid%5D+%5BDecay%5D) 2 [Stupor](https://web.archive.org/web/20060831000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStupor%5D) 1 [Vampiric Tutor](https://web.archive.org/web/20060831000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVampiric%5D+%5BTutor%5D) 3 [Yawgmoth's Will](https://web.archive.org/web/20060831000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BYawgmoth%5D+%5BWill%5D) 2 [Carrion Beetles](https://web.archive.org/web/20060831000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCarrion%5D+%5BBeetles%5D) 1 [Evincar's Justice](https://web.archive.org/web/20060831000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEvincar%5D+%5BJustice%5D) 1 [Hatred](https://web.archive.org/web/20060831000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHatred%5D) 2 [Perish](https://web.archive.org/web/20060831000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPerish%5D) 1 [Persecute](https://web.archive.org/web/20060831000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPersecute%5D) 1 [Stromgald Cabal](https://web.archive.org/web/20060831000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStromgald%5D+%5BCabal%5D) 
-
-##### Colorless (34)
-
-2 [Spawning Pool](https://web.archive.org/web/20060831000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpawning%5D+%5BPool%5D) 15 [Swamp](https://web.archive.org/web/20060831000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 1 [Volrath's Stronghold](https://web.archive.org/web/20060831000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVolrath%5D+%5BStronghold%5D) 4 [Wasteland](https://web.archive.org/web/20060831000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWasteland%5D) 2 [Bottle Gnomes](https://web.archive.org/web/20060831000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBottle%5D+%5BGnomes%5D) 2 [Ticking Gnomes](https://web.archive.org/web/20060831000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTicking%5D+%5BGnomes%5D) 3 [Cursed Scroll](https://web.archive.org/web/20060831000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCursed%5D+%5BScroll%5D) 4 [Powder Keg](https://web.archive.org/web/20060831000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPowder%5D+%5BKeg%5D) 1 [Sphere of Resistance](https://web.archive.org/web/20060831000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSphere%5D+%5Bof%5D+%5BResistance%5D) 
-
-75 Cards 
-
-##### 1 (14)
-
-3 [Cursed Scroll](https://web.archive.org/web/20060831000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCursed%5D+%5BScroll%5D) 4 [Dark Ritual](https://web.archive.org/web/20060831000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDark%5D+%5BRitual%5D) 4 [Duress](https://web.archive.org/web/20060831000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDuress%5D) 1 [Vampiric Tutor](https://web.archive.org/web/20060831000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVampiric%5D+%5BTutor%5D) 2 [Carrion Beetles](https://web.archive.org/web/20060831000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCarrion%5D+%5BBeetles%5D) 
-
-##### 2 (16)
-
-3 [Ravenous Rats](https://web.archive.org/web/20060831000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRavenous%5D+%5BRats%5D) 4 [Diabolic Edict](https://web.archive.org/web/20060831000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDiabolic%5D+%5BEdict%5D) 4 [Powder Keg](https://web.archive.org/web/20060831000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPowder%5D+%5BKeg%5D) 4 [Rapid Decay](https://web.archive.org/web/20060831000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRapid%5D+%5BDecay%5D) 1 [Sphere of Resistance](https://web.archive.org/web/20060831000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSphere%5D+%5Bof%5D+%5BResistance%5D) 
-
-##### 3 (17)
-
-2 [Bottle Gnomes](https://web.archive.org/web/20060831000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBottle%5D+%5BGnomes%5D) 3 [Phyrexian Negator](https://web.archive.org/web/20060831000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPhyrexian%5D+%5BNegator%5D) 2 [Ticking Gnomes](https://web.archive.org/web/20060831000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTicking%5D+%5BGnomes%5D) 2 [Corpse Dance](https://web.archive.org/web/20060831000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCorpse%5D+%5BDance%5D) 2 [Stupor](https://web.archive.org/web/20060831000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStupor%5D) 3 [Yawgmoth's Will](https://web.archive.org/web/20060831000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BYawgmoth%5D+%5BWill%5D) 2 [Perish](https://web.archive.org/web/20060831000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPerish%5D) 1 [Stromgald Cabal](https://web.archive.org/web/20060831000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStromgald%5D+%5BCabal%5D) 
-
-##### 4 (2)
-
-1 [Evincar's Justice](https://web.archive.org/web/20060831000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEvincar%5D+%5BJustice%5D) 1 [Persecute](https://web.archive.org/web/20060831000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPersecute%5D) 
-
-##### 5 (4)
-
-3 [Phyrexian Plaguelord](https://web.archive.org/web/20060831000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPhyrexian%5D+%5BPlaguelord%5D) 1 [Hatred](https://web.archive.org/web/20060831000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHatred%5D) 
-
-53 Cards 
-
-##### Common (34)
-
-15 [Swamp](https://web.archive.org/web/20060831000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 2 [Bottle Gnomes](https://web.archive.org/web/20060831000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBottle%5D+%5BGnomes%5D) 3 [Ravenous Rats](https://web.archive.org/web/20060831000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRavenous%5D+%5BRats%5D) 4 [Dark Ritual](https://web.archive.org/web/20060831000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDark%5D+%5BRitual%5D) 4 [Diabolic Edict](https://web.archive.org/web/20060831000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDiabolic%5D+%5BEdict%5D) 4 [Duress](https://web.archive.org/web/20060831000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDuress%5D) 2 [Carrion Beetles](https://web.archive.org/web/20060831000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCarrion%5D+%5BBeetles%5D) 
-
-##### Uncommon (9)
-
-2 [Spawning Pool](https://web.archive.org/web/20060831000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpawning%5D+%5BPool%5D) 2 [Ticking Gnomes](https://web.archive.org/web/20060831000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTicking%5D+%5BGnomes%5D) 2 [Stupor](https://web.archive.org/web/20060831000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStupor%5D) 1 [Evincar's Justice](https://web.archive.org/web/20060831000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEvincar%5D+%5BJustice%5D) 2 [Perish](https://web.archive.org/web/20060831000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPerish%5D) 
-
-##### Rare (18)
-
-3 [Phyrexian Plaguelord](https://web.archive.org/web/20060831000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPhyrexian%5D+%5BPlaguelord%5D) 2 [Corpse Dance](https://web.archive.org/web/20060831000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCorpse%5D+%5BDance%5D) 4 [Powder Keg](https://web.archive.org/web/20060831000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPowder%5D+%5BKeg%5D) 4 [Rapid Decay](https://web.archive.org/web/20060831000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRapid%5D+%5BDecay%5D) 1 [Vampiric Tutor](https://web.archive.org/web/20060831000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVampiric%5D+%5BTutor%5D) 1 [Hatred](https://web.archive.org/web/20060831000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHatred%5D) 1 [Persecute](https://web.archive.org/web/20060831000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPersecute%5D) 1 [Sphere of Resistance](https://web.archive.org/web/20060831000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSphere%5D+%5Bof%5D+%5BResistance%5D) 1 [Stromgald Cabal](https://web.archive.org/web/20060831000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStromgald%5D+%5BCabal%5D) 
-
-##### Mythic (14)
-
-1 [Volrath's Stronghold](https://web.archive.org/web/20060831000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVolrath%5D+%5BStronghold%5D) 4 [Wasteland](https://web.archive.org/web/20060831000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWasteland%5D) 3 [Phyrexian Negator](https://web.archive.org/web/20060831000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPhyrexian%5D+%5BNegator%5D) 3 [Cursed Scroll](https://web.archive.org/web/20060831000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCursed%5D+%5BScroll%5D) 3 [Yawgmoth's Will](https://web.archive.org/web/20060831000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BYawgmoth%5D+%5BWill%5D) 
-
-75 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Spawning+Pool)
-
-[Deal Another Hand](https://web.archive.org/web/20060831000000/http://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Wasteland)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Phyrexian+Plaguelord)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Wasteland)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Bottle+Gnomes)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Spawning+Pool)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Ravenous+Rats)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Stupor)
-
-  
-
-#### Gary Wise (Canada)
-
-##### 
-
- ![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (10)
-
-1 [Bottle Gnomes](https://web.archive.org/web/20060831000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBottle%5D+%5BGnomes%5D) 1 [Phyrexian Negator](https://web.archive.org/web/20060831000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPhyrexian%5D+%5BNegator%5D) 3 [Phyrexian Plaguelord](https://web.archive.org/web/20060831000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPhyrexian%5D+%5BPlaguelord%5D) 3 [Ravenous Rats](https://web.archive.org/web/20060831000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRavenous%5D+%5BRats%5D) 2 [Ticking Gnomes](https://web.archive.org/web/20060831000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTicking%5D+%5BGnomes%5D) 
-
-##### Sorcery (9)
-
-4 [Duress](https://web.archive.org/web/20060831000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDuress%5D) 2 [Stupor](https://web.archive.org/web/20060831000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStupor%5D) 3 [Yawgmoth's Will](https://web.archive.org/web/20060831000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BYawgmoth%5D+%5BWill%5D) 
-
-##### Instant (12)
-
-2 [Corpse Dance](https://web.archive.org/web/20060831000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCorpse%5D+%5BDance%5D) 4 [Dark Ritual](https://web.archive.org/web/20060831000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDark%5D+%5BRitual%5D) 4 [Diabolic Edict](https://web.archive.org/web/20060831000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDiabolic%5D+%5BEdict%5D) 1 [Rapid Decay](https://web.archive.org/web/20060831000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRapid%5D+%5BDecay%5D) 1 [Vampiric Tutor](https://web.archive.org/web/20060831000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVampiric%5D+%5BTutor%5D) 
-
-##### Artifact (9)
-
-3 [Cursed Scroll](https://web.archive.org/web/20060831000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCursed%5D+%5BScroll%5D) 4 [Powder Keg](https://web.archive.org/web/20060831000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPowder%5D+%5BKeg%5D) 2 [Spawning Pit](https://web.archive.org/web/20060831000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpawning%5D+%5BPit%5D) 
-
-##### Land (20)
-
-1 [Phyrexian Tower](https://web.archive.org/web/20060831000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPhyrexian%5D+%5BTower%5D) 13 [Swamp](https://web.archive.org/web/20060831000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 2 [Volrath's Stronghold](https://web.archive.org/web/20060831000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVolrath%5D+%5BStronghold%5D) 4 [Wasteland](https://web.archive.org/web/20060831000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWasteland%5D) 
-
-60 Cards 
-
-##### Sideboard (15)
-
-2 [Phyrexian Negator](https://web.archive.org/web/20060831000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPhyrexian%5D+%5BNegator%5D) 1 [Cursed Scroll](https://web.archive.org/web/20060831000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCursed%5D+%5BScroll%5D) 2 [Rapid Decay](https://web.archive.org/web/20060831000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRapid%5D+%5BDecay%5D) 1 [Vampiric Tutor](https://web.archive.org/web/20060831000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVampiric%5D+%5BTutor%5D) 3 [Perish](https://web.archive.org/web/20060831000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPerish%5D) 3 [Planar Void](https://web.archive.org/web/20060831000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlanar%5D+%5BVoid%5D) 1 [Sphere of Resistance](https://web.archive.org/web/20060831000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSphere%5D+%5Bof%5D+%5BResistance%5D) 1 [Stromgald Cabal](https://web.archive.org/web/20060831000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStromgald%5D+%5BCabal%5D) 1 [Yawgmoth's Bargain](https://web.archive.org/web/20060831000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BYawgmoth%5D+%5BBargain%5D) 
-
-##### Black (41)
-
-3 [Phyrexian Negator](https://web.archive.org/web/20060831000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPhyrexian%5D+%5BNegator%5D) 3 [Phyrexian Plaguelord](https://web.archive.org/web/20060831000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPhyrexian%5D+%5BPlaguelord%5D) 3 [Ravenous Rats](https://web.archive.org/web/20060831000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRavenous%5D+%5BRats%5D) 2 [Corpse Dance](https://web.archive.org/web/20060831000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCorpse%5D+%5BDance%5D) 4 [Dark Ritual](https://web.archive.org/web/20060831000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDark%5D+%5BRitual%5D) 4 [Duress](https://web.archive.org/web/20060831000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDuress%5D) 4 [Diabolic Edict](https://web.archive.org/web/20060831000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDiabolic%5D+%5BEdict%5D) 3 [Rapid Decay](https://web.archive.org/web/20060831000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRapid%5D+%5BDecay%5D) 2 [Stupor](https://web.archive.org/web/20060831000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStupor%5D) 2 [Vampiric Tutor](https://web.archive.org/web/20060831000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVampiric%5D+%5BTutor%5D) 3 [Yawgmoth's Will](https://web.archive.org/web/20060831000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BYawgmoth%5D+%5BWill%5D) 3 [Perish](https://web.archive.org/web/20060831000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPerish%5D) 3 [Planar Void](https://web.archive.org/web/20060831000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlanar%5D+%5BVoid%5D) 1 [Stromgald Cabal](https://web.archive.org/web/20060831000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStromgald%5D+%5BCabal%5D) 1 [Yawgmoth's Bargain](https://web.archive.org/web/20060831000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BYawgmoth%5D+%5BBargain%5D) 
-
-##### Colorless (34)
-
-1 [Phyrexian Tower](https://web.archive.org/web/20060831000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPhyrexian%5D+%5BTower%5D) 13 [Swamp](https://web.archive.org/web/20060831000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 2 [Volrath's Stronghold](https://web.archive.org/web/20060831000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVolrath%5D+%5BStronghold%5D) 4 [Wasteland](https://web.archive.org/web/20060831000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWasteland%5D) 1 [Bottle Gnomes](https://web.archive.org/web/20060831000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBottle%5D+%5BGnomes%5D) 2 [Ticking Gnomes](https://web.archive.org/web/20060831000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTicking%5D+%5BGnomes%5D) 4 [Cursed Scroll](https://web.archive.org/web/20060831000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCursed%5D+%5BScroll%5D) 4 [Powder Keg](https://web.archive.org/web/20060831000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPowder%5D+%5BKeg%5D) 2 [Spawning Pit](https://web.archive.org/web/20060831000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpawning%5D+%5BPit%5D) 1 [Sphere of Resistance](https://web.archive.org/web/20060831000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSphere%5D+%5Bof%5D+%5BResistance%5D) 
-
-75 Cards 
-
-##### 1 (17)
-
-4 [Cursed Scroll](https://web.archive.org/web/20060831000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCursed%5D+%5BScroll%5D) 4 [Dark Ritual](https://web.archive.org/web/20060831000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDark%5D+%5BRitual%5D) 4 [Duress](https://web.archive.org/web/20060831000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDuress%5D) 2 [Vampiric Tutor](https://web.archive.org/web/20060831000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVampiric%5D+%5BTutor%5D) 3 [Planar Void](https://web.archive.org/web/20060831000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlanar%5D+%5BVoid%5D) 
-
-##### 2 (17)
-
-3 [Ravenous Rats](https://web.archive.org/web/20060831000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRavenous%5D+%5BRats%5D) 4 [Diabolic Edict](https://web.archive.org/web/20060831000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDiabolic%5D+%5BEdict%5D) 4 [Powder Keg](https://web.archive.org/web/20060831000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPowder%5D+%5BKeg%5D) 3 [Rapid Decay](https://web.archive.org/web/20060831000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRapid%5D+%5BDecay%5D) 2 [Spawning Pit](https://web.archive.org/web/20060831000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpawning%5D+%5BPit%5D) 1 [Sphere of Resistance](https://web.archive.org/web/20060831000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSphere%5D+%5Bof%5D+%5BResistance%5D) 
-
-##### 3 (17)
-
-1 [Bottle Gnomes](https://web.archive.org/web/20060831000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBottle%5D+%5BGnomes%5D) 3 [Phyrexian Negator](https://web.archive.org/web/20060831000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPhyrexian%5D+%5BNegator%5D) 2 [Ticking Gnomes](https://web.archive.org/web/20060831000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTicking%5D+%5BGnomes%5D) 2 [Corpse Dance](https://web.archive.org/web/20060831000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCorpse%5D+%5BDance%5D) 2 [Stupor](https://web.archive.org/web/20060831000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStupor%5D) 3 [Yawgmoth's Will](https://web.archive.org/web/20060831000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BYawgmoth%5D+%5BWill%5D) 3 [Perish](https://web.archive.org/web/20060831000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPerish%5D) 1 [Stromgald Cabal](https://web.archive.org/web/20060831000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStromgald%5D+%5BCabal%5D) 
-
-##### 5 (3)
-
-3 [Phyrexian Plaguelord](https://web.archive.org/web/20060831000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPhyrexian%5D+%5BPlaguelord%5D) 
-
-##### 6 (1)
-
-1 [Yawgmoth's Bargain](https://web.archive.org/web/20060831000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BYawgmoth%5D+%5BBargain%5D) 
-
-55 Cards 
-
-##### Common (29)
-
-13 [Swamp](https://web.archive.org/web/20060831000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 1 [Bottle Gnomes](https://web.archive.org/web/20060831000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBottle%5D+%5BGnomes%5D) 3 [Ravenous Rats](https://web.archive.org/web/20060831000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRavenous%5D+%5BRats%5D) 4 [Dark Ritual](https://web.archive.org/web/20060831000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDark%5D+%5BRitual%5D) 4 [Duress](https://web.archive.org/web/20060831000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDuress%5D) 4 [Diabolic Edict](https://web.archive.org/web/20060831000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDiabolic%5D+%5BEdict%5D) 
-
-##### Uncommon (12)
-
-2 [Ticking Gnomes](https://web.archive.org/web/20060831000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTicking%5D+%5BGnomes%5D) 2 [Stupor](https://web.archive.org/web/20060831000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStupor%5D) 2 [Spawning Pit](https://web.archive.org/web/20060831000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpawning%5D+%5BPit%5D) 3 [Perish](https://web.archive.org/web/20060831000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPerish%5D) 3 [Planar Void](https://web.archive.org/web/20060831000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlanar%5D+%5BVoid%5D) 
-
-##### Rare (17)
-
-1 [Phyrexian Tower](https://web.archive.org/web/20060831000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPhyrexian%5D+%5BTower%5D) 3 [Phyrexian Plaguelord](https://web.archive.org/web/20060831000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPhyrexian%5D+%5BPlaguelord%5D) 2 [Corpse Dance](https://web.archive.org/web/20060831000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCorpse%5D+%5BDance%5D) 4 [Powder Keg](https://web.archive.org/web/20060831000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPowder%5D+%5BKeg%5D) 3 [Rapid Decay](https://web.archive.org/web/20060831000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRapid%5D+%5BDecay%5D) 2 [Vampiric Tutor](https://web.archive.org/web/20060831000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVampiric%5D+%5BTutor%5D) 1 [Sphere of Resistance](https://web.archive.org/web/20060831000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSphere%5D+%5Bof%5D+%5BResistance%5D) 1 [Stromgald Cabal](https://web.archive.org/web/20060831000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStromgald%5D+%5BCabal%5D) 
-
-##### Mythic (17)
-
-2 [Volrath's Stronghold](https://web.archive.org/web/20060831000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVolrath%5D+%5BStronghold%5D) 4 [Wasteland](https://web.archive.org/web/20060831000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWasteland%5D) 3 [Phyrexian Negator](https://web.archive.org/web/20060831000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPhyrexian%5D+%5BNegator%5D) 4 [Cursed Scroll](https://web.archive.org/web/20060831000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCursed%5D+%5BScroll%5D) 3 [Yawgmoth's Will](https://web.archive.org/web/20060831000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BYawgmoth%5D+%5BWill%5D) 1 [Yawgmoth's Bargain](https://web.archive.org/web/20060831000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BYawgmoth%5D+%5BBargain%5D) 
-
-75 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Phyrexian+Tower)
-
-[Deal Another Hand](https://web.archive.org/web/20060831000000/http://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Wasteland)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Cursed+Scroll)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Spawning+Pit)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Cursed+Scroll)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Corpse+Dance)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Powder+Keg)
+<section class="archive-deck" data-deck id="jakub_slemr_czech_republic">
+<h2>Jakub Slemr (Czech Republic)</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (10)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBottle%5D+%5BGnomes%5D">Bottle Gnomes</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPhyrexian%5D+%5BNegator%5D">Phyrexian Negator</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPhyrexian%5D+%5BPlaguelord%5D">Phyrexian Plaguelord</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRavenous%5D+%5BRats%5D">Ravenous Rats</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTicking%5D+%5BGnomes%5D">Ticking Gnomes</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (9)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDuress%5D">Duress</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStupor%5D">Stupor</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BYawgmoth%5D+%5BWill%5D">Yawgmoth's Will</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (12)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCorpse%5D+%5BDance%5D">Corpse Dance</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDark%5D+%5BRitual%5D">Dark Ritual</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDiabolic%5D+%5BEdict%5D">Diabolic Edict</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRapid%5D+%5BDecay%5D">Rapid Decay</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVampiric%5D+%5BTutor%5D">Vampiric Tutor</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (7)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCursed%5D+%5BScroll%5D">Cursed Scroll</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPowder%5D+%5BKeg%5D">Powder Keg</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (22)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpawning%5D+%5BPool%5D">Spawning Pool</a></li>
+<li data-quantity="15"><span class="archive-deck-quantity">15</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D">Swamp</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVolrath%5D+%5BStronghold%5D">Volrath's Stronghold</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWasteland%5D">Wasteland</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (15)</h3>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBottle%5D+%5BGnomes%5D">Bottle Gnomes</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPhyrexian%5D+%5BNegator%5D">Phyrexian Negator</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRapid%5D+%5BDecay%5D">Rapid Decay</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCarrion%5D+%5BBeetles%5D">Carrion Beetles</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEvincar%5D+%5BJustice%5D">Evincar's Justice</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHatred%5D">Hatred</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPerish%5D">Perish</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPersecute%5D">Persecute</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSphere%5D+%5Bof%5D+%5BResistance%5D">Sphere of Resistance</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStromgald%5D+%5BCabal%5D">Stromgald Cabal</a></li>
+</ul>
+</div>
+</div>
+</div>
+</section>
+
+
+
+<section class="archive-deck" data-deck id="gary_wise_canada">
+<h2>Gary Wise (Canada)</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (10)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBottle%5D+%5BGnomes%5D">Bottle Gnomes</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPhyrexian%5D+%5BNegator%5D">Phyrexian Negator</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPhyrexian%5D+%5BPlaguelord%5D">Phyrexian Plaguelord</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRavenous%5D+%5BRats%5D">Ravenous Rats</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTicking%5D+%5BGnomes%5D">Ticking Gnomes</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (9)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDuress%5D">Duress</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStupor%5D">Stupor</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BYawgmoth%5D+%5BWill%5D">Yawgmoth's Will</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (12)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCorpse%5D+%5BDance%5D">Corpse Dance</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDark%5D+%5BRitual%5D">Dark Ritual</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDiabolic%5D+%5BEdict%5D">Diabolic Edict</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRapid%5D+%5BDecay%5D">Rapid Decay</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVampiric%5D+%5BTutor%5D">Vampiric Tutor</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (9)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCursed%5D+%5BScroll%5D">Cursed Scroll</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPowder%5D+%5BKeg%5D">Powder Keg</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpawning%5D+%5BPit%5D">Spawning Pit</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (20)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPhyrexian%5D+%5BTower%5D">Phyrexian Tower</a></li>
+<li data-quantity="13"><span class="archive-deck-quantity">13</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D">Swamp</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVolrath%5D+%5BStronghold%5D">Volrath's Stronghold</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWasteland%5D">Wasteland</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (15)</h3>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPhyrexian%5D+%5BNegator%5D">Phyrexian Negator</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCursed%5D+%5BScroll%5D">Cursed Scroll</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRapid%5D+%5BDecay%5D">Rapid Decay</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVampiric%5D+%5BTutor%5D">Vampiric Tutor</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPerish%5D">Perish</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlanar%5D+%5BVoid%5D">Planar Void</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSphere%5D+%5Bof%5D+%5BResistance%5D">Sphere of Resistance</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStromgald%5D+%5BCabal%5D">Stromgald Cabal</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BYawgmoth%5D+%5BBargain%5D">Yawgmoth's Bargain</a></li>
+</ul>
+</div>
+</div>
+</div>
+</section>
 
 The Corrupter Black deck played forerunner to other [Yawgmoth's Will](https://web.archive.org/web/20060831000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Yawgmoth%27s+Will) decks such as Napster, but Will and selection were not the focus (notice only three [Yawgmoth's Will](https://web.archive.org/web/20060831000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Yawgmoth%27s+Will)s; the lone [Vampiric Tutor](https://web.archive.org/web/20060831000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vampiric+Tutor) was a last-minute addition by the Mogg Squad). Instead, the deck was a straightforward Black \[board\] control deck with light disruptive elements. Its unique wrinkle and claim to fame (beyond the undeniable vigor of [Yawgmoth's Will](https://web.archive.org/web/20060831000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Yawgmoth%27s+Will), of course), was in its creature selection. Nearly every creature played in Corrupter Black was capable of sacrificing itself for zero mana, and the balance could disappear at a moment's notice with the help of [Phyrexian Plaguelord](https://web.archive.org/web/20060831000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Phyrexian+Plaguelord).
 

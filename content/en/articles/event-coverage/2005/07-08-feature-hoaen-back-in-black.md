@@ -83,90 +83,58 @@ Building was pretty straightforward for Hoaen with his mono-colour monstrosity. 
 
 All in all, Richard Hoaen isn't a man to grumble, and certainly not about the way his draft went. Interestingly, considering the talk of signalling, it was not lost on me that the player to his direct right, Tsuyoshi Fujita, was in blue-white, while Eugene Harvey appeared to be red-green. With good signalling and each player politely allowing space for the other, it seems very likely that these three pros are each strong contenders to sweep the table.
 
-#### Richard Hoaen
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (16)
-
-1 [Okiba-Gang Shinobi](https://web.archive.org/web/20050708000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOkiba-Gang%5D+%5BShinobi%5D) 1 [Cruel Deceiver](https://web.archive.org/web/20050708000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCruel%5D+%5BDeceiver%5D) 2 [Kami of the Waning Moon](https://web.archive.org/web/20050708000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKami%5D+%5Bof%5D+%5Bthe%5D+%5BWaning%5D+%5BMoon%5D) 1 [Hired Muscle](https://web.archive.org/web/20050708000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHired%5D+%5BMuscle%5D) 1 [Skullsnatcher](https://web.archive.org/web/20050708000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkullsnatcher%5D) 1 [Takenuma Bleeder](https://web.archive.org/web/20050708000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTakenuma%5D+%5BBleeder%5D) 1 [Raving Oni-Slave](https://web.archive.org/web/20050708000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRaving%5D+%5BOni-Slave%5D) 1 [Skull Collector](https://web.archive.org/web/20050708000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkull%5D+%5BCollector%5D) 2 [Kuro's Taken](https://web.archive.org/web/20050708000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKuro%5D+%5BTaken%5D) 1 [Ogre Marauder](https://web.archive.org/web/20050708000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOgre%5D+%5BMarauder%5D) 2 [Kagemaro, First to Suffer](https://web.archive.org/web/20050708000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKagemaro,%5D+%5BFirst%5D+%5Bto%5D+%5BSuffer%5D) 1 [Akuta, Born of Ash](https://web.archive.org/web/20050708000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAkuta,%5D+%5BBorn%5D+%5Bof%5D+%5BAsh%5D) 1 [Skullmane Baku](https://web.archive.org/web/20050708000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkullmane%5D+%5BBaku%5D) 
-
-##### Sorcery (3)
-
-1 [Swallowing Plague](https://web.archive.org/web/20050708000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwallowing%5D+%5BPlague%5D) 1 [Exile into Darkness](https://web.archive.org/web/20050708000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BExile%5D+%5Binto%5D+%5BDarkness%5D) 1 [Befoul](https://web.archive.org/web/20050708000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBefoul%5D) 
-
-##### Instant (2)
-
-1 [Rend Flesh](https://web.archive.org/web/20050708000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRend%5D+%5BFlesh%5D) 1 [Horobi's Whisper](https://web.archive.org/web/20050708000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHorobi%5D+%5BWhisper%5D) 
-
-##### Enchantment (2)
-
-2 [Midnight Covenant](https://web.archive.org/web/20050708000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMidnight%5D+%5BCovenant%5D) 
-
-##### Land (17)
-
-17 [Swamp](https://web.archive.org/web/20050708000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 
-
-40 Cards 
-
-##### Black (23)
-
-1 [Okiba-Gang Shinobi](https://web.archive.org/web/20050708000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOkiba-Gang%5D+%5BShinobi%5D) 1 [Cruel Deceiver](https://web.archive.org/web/20050708000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCruel%5D+%5BDeceiver%5D) 2 [Kami of the Waning Moon](https://web.archive.org/web/20050708000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKami%5D+%5Bof%5D+%5Bthe%5D+%5BWaning%5D+%5BMoon%5D) 1 [Hired Muscle](https://web.archive.org/web/20050708000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHired%5D+%5BMuscle%5D) 1 [Skullsnatcher](https://web.archive.org/web/20050708000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkullsnatcher%5D) 1 [Takenuma Bleeder](https://web.archive.org/web/20050708000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTakenuma%5D+%5BBleeder%5D) 1 [Raving Oni-Slave](https://web.archive.org/web/20050708000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRaving%5D+%5BOni-Slave%5D) 1 [Skull Collector](https://web.archive.org/web/20050708000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkull%5D+%5BCollector%5D) 2 [Kuro's Taken](https://web.archive.org/web/20050708000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKuro%5D+%5BTaken%5D) 1 [Ogre Marauder](https://web.archive.org/web/20050708000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOgre%5D+%5BMarauder%5D) 2 [Kagemaro, First to Suffer](https://web.archive.org/web/20050708000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKagemaro,%5D+%5BFirst%5D+%5Bto%5D+%5BSuffer%5D) 1 [Akuta, Born of Ash](https://web.archive.org/web/20050708000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAkuta,%5D+%5BBorn%5D+%5Bof%5D+%5BAsh%5D) 1 [Skullmane Baku](https://web.archive.org/web/20050708000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkullmane%5D+%5BBaku%5D) 1 [Rend Flesh](https://web.archive.org/web/20050708000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRend%5D+%5BFlesh%5D) 1 [Swallowing Plague](https://web.archive.org/web/20050708000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwallowing%5D+%5BPlague%5D) 1 [Exile into Darkness](https://web.archive.org/web/20050708000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BExile%5D+%5Binto%5D+%5BDarkness%5D) 1 [Horobi's Whisper](https://web.archive.org/web/20050708000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHorobi%5D+%5BWhisper%5D) 1 [Befoul](https://web.archive.org/web/20050708000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBefoul%5D) 2 [Midnight Covenant](https://web.archive.org/web/20050708000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMidnight%5D+%5BCovenant%5D) 
-
-##### Colorless (17)
-
-17 [Swamp](https://web.archive.org/web/20050708000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 
-
-40 Cards 
-
-##### 2 (8)
-
-1 [Cruel Deceiver](https://web.archive.org/web/20050708000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCruel%5D+%5BDeceiver%5D) 1 [Skullsnatcher](https://web.archive.org/web/20050708000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkullsnatcher%5D) 1 [Raving Oni-Slave](https://web.archive.org/web/20050708000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRaving%5D+%5BOni-Slave%5D) 2 [Kuro's Taken](https://web.archive.org/web/20050708000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKuro%5D+%5BTaken%5D) 1 [Swallowing Plague](https://web.archive.org/web/20050708000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwallowing%5D+%5BPlague%5D) 2 [Midnight Covenant](https://web.archive.org/web/20050708000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMidnight%5D+%5BCovenant%5D) 
-
-##### 3 (8)
-
-2 [Kami of the Waning Moon](https://web.archive.org/web/20050708000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKami%5D+%5Bof%5D+%5Bthe%5D+%5BWaning%5D+%5BMoon%5D) 1 [Hired Muscle](https://web.archive.org/web/20050708000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHired%5D+%5BMuscle%5D) 1 [Takenuma Bleeder](https://web.archive.org/web/20050708000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTakenuma%5D+%5BBleeder%5D) 1 [Skull Collector](https://web.archive.org/web/20050708000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkull%5D+%5BCollector%5D) 1 [Ogre Marauder](https://web.archive.org/web/20050708000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOgre%5D+%5BMarauder%5D) 1 [Rend Flesh](https://web.archive.org/web/20050708000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRend%5D+%5BFlesh%5D) 1 [Horobi's Whisper](https://web.archive.org/web/20050708000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHorobi%5D+%5BWhisper%5D) 
-
-##### 4 (2)
-
-1 [Akuta, Born of Ash](https://web.archive.org/web/20050708000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAkuta,%5D+%5BBorn%5D+%5Bof%5D+%5BAsh%5D) 1 [Befoul](https://web.archive.org/web/20050708000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBefoul%5D) 
-
-##### 5 (5)
-
-1 [Okiba-Gang Shinobi](https://web.archive.org/web/20050708000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOkiba-Gang%5D+%5BShinobi%5D) 2 [Kagemaro, First to Suffer](https://web.archive.org/web/20050708000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKagemaro,%5D+%5BFirst%5D+%5Bto%5D+%5BSuffer%5D) 1 [Skullmane Baku](https://web.archive.org/web/20050708000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkullmane%5D+%5BBaku%5D) 1 [Exile into Darkness](https://web.archive.org/web/20050708000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BExile%5D+%5Binto%5D+%5BDarkness%5D) 
-
-23 Cards 
-
-##### Common (31)
-
-17 [Swamp](https://web.archive.org/web/20050708000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 1 [Okiba-Gang Shinobi](https://web.archive.org/web/20050708000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOkiba-Gang%5D+%5BShinobi%5D) 1 [Cruel Deceiver](https://web.archive.org/web/20050708000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCruel%5D+%5BDeceiver%5D) 2 [Kami of the Waning Moon](https://web.archive.org/web/20050708000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKami%5D+%5Bof%5D+%5Bthe%5D+%5BWaning%5D+%5BMoon%5D) 1 [Skullsnatcher](https://web.archive.org/web/20050708000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkullsnatcher%5D) 1 [Takenuma Bleeder](https://web.archive.org/web/20050708000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTakenuma%5D+%5BBleeder%5D) 1 [Raving Oni-Slave](https://web.archive.org/web/20050708000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRaving%5D+%5BOni-Slave%5D) 2 [Kuro's Taken](https://web.archive.org/web/20050708000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKuro%5D+%5BTaken%5D) 1 [Skullmane Baku](https://web.archive.org/web/20050708000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkullmane%5D+%5BBaku%5D) 1 [Rend Flesh](https://web.archive.org/web/20050708000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRend%5D+%5BFlesh%5D) 1 [Befoul](https://web.archive.org/web/20050708000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBefoul%5D) 2 [Midnight Covenant](https://web.archive.org/web/20050708000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMidnight%5D+%5BCovenant%5D) 
-
-##### Uncommon (6)
-
-1 [Hired Muscle](https://web.archive.org/web/20050708000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHired%5D+%5BMuscle%5D) 1 [Skull Collector](https://web.archive.org/web/20050708000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkull%5D+%5BCollector%5D) 1 [Ogre Marauder](https://web.archive.org/web/20050708000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOgre%5D+%5BMarauder%5D) 1 [Swallowing Plague](https://web.archive.org/web/20050708000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwallowing%5D+%5BPlague%5D) 1 [Exile into Darkness](https://web.archive.org/web/20050708000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BExile%5D+%5Binto%5D+%5BDarkness%5D) 1 [Horobi's Whisper](https://web.archive.org/web/20050708000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHorobi%5D+%5BWhisper%5D) 
-
-##### Rare (3)
-
-2 [Kagemaro, First to Suffer](https://web.archive.org/web/20050708000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKagemaro,%5D+%5BFirst%5D+%5Bto%5D+%5BSuffer%5D) 1 [Akuta, Born of Ash](https://web.archive.org/web/20050708000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAkuta,%5D+%5BBorn%5D+%5Bof%5D+%5BAsh%5D) 
-
-40 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-
-[Deal Another Hand](https://web.archive.org/web/20050708000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Cruel+Deceiver)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Kami+of+the+Waning+Moon)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Akuta%2C+Born+of+Ash)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Kagemaro%2C+First+to+Suffer)
-
-a:20:{i:0;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"17";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:5:"Swamp";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Okiba-Gang Shinobi";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Cruel Deceiver";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:23:"Kami of the Waning Moon";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Hired Muscle";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Skullsnatcher";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Takenuma Bleeder";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Raving Oni-Slave";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Skull Collector";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Kuro's Taken";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Ogre Marauder";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:25:"Kagemaro, First to Suffer";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Akuta, Born of Ash";s:22:"field\_card\_image\_front";a:0:{}}}i:13;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Skullmane Baku";s:22:"field\_card\_image\_front";a:0:{}}}i:14;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Rend Flesh";s:22:"field\_card\_image\_front";a:0:{}}}i:15;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Swallowing Plague";s:22:"field\_card\_image\_front";a:0:{}}}i:16;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Exile into Darkness";s:22:"field\_card\_image\_front";a:0:{}}}i:17;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Horobi's Whisper";s:22:"field\_card\_image\_front";a:0:{}}}i:18;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Befoul";s:22:"field\_card\_image\_front";a:0:{}}}i:19;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Midnight Covenant";s:22:"field\_card\_image\_front";a:0:{}}}}
+<section class="archive-deck" data-deck id="richard_hoaen">
+<h2>Richard Hoaen</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (40)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (16)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOkiba-Gang%5D+%5BShinobi%5D">Okiba-Gang Shinobi</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCruel%5D+%5BDeceiver%5D">Cruel Deceiver</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKami%5D+%5Bof%5D+%5Bthe%5D+%5BWaning%5D+%5BMoon%5D">Kami of the Waning Moon</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHired%5D+%5BMuscle%5D">Hired Muscle</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkullsnatcher%5D">Skullsnatcher</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTakenuma%5D+%5BBleeder%5D">Takenuma Bleeder</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRaving%5D+%5BOni-Slave%5D">Raving Oni-Slave</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkull%5D+%5BCollector%5D">Skull Collector</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKuro%5D+%5BTaken%5D">Kuro's Taken</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOgre%5D+%5BMarauder%5D">Ogre Marauder</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKagemaro,%5D+%5BFirst%5D+%5Bto%5D+%5BSuffer%5D">Kagemaro, First to Suffer</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAkuta,%5D+%5BBorn%5D+%5Bof%5D+%5BAsh%5D">Akuta, Born of Ash</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkullmane%5D+%5BBaku%5D">Skullmane Baku</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (3)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwallowing%5D+%5BPlague%5D">Swallowing Plague</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BExile%5D+%5Binto%5D+%5BDarkness%5D">Exile into Darkness</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBefoul%5D">Befoul</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (2)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRend%5D+%5BFlesh%5D">Rend Flesh</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHorobi%5D+%5BWhisper%5D">Horobi's Whisper</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (2)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMidnight%5D+%5BCovenant%5D">Midnight Covenant</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (17)</h4>
+<ul>
+<li data-quantity="17"><span class="archive-deck-quantity">17</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D">Swamp</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>

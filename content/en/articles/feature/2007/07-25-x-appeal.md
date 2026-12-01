@@ -84,93 +84,51 @@ Since we're using Cho-Manno, [Voice of All](https://web.archive.org/web/20070725
 
 The last [Loyal Sentry](https://web.archive.org/web/20070725000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Loyal+Sentry)-helper I want to use, and in fact my main inspiration for this deck, is [Scout's Warning](https://web.archive.org/web/20070725000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scout%27s+Warning). The problem with creatures with purely defensive abilities like those of [Loyal Sentry](https://web.archive.org/web/20070725000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Loyal+Sentry) and [Defiant Vanguard](https://web.archive.org/web/20070725000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Defiant+Vanguard), is that your opponent can see them sitting there across the table and act accordingly. They can either attack when it's convenient for them, wait for a removal spell, or just wait until they can swarm you. Basically, your opponent is in control. Everything changes when you can flash out one of your super-blockers in the middle of combat. This is especially true if you have one or more [High Ground](https://web.archive.org/web/20070725000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=High+Ground)s in play. That's not all [Scout's Warning](https://web.archive.org/web/20070725000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scout%27s+Warning) can do, however. Another cute trick you can pull is to flash out a [True Believer](https://web.archive.org/web/20070725000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=True+Believer) in response to a direct-damage spell aimed at your noggin. "Sorry, fella. Me have shroud," you might say.
 
-#### 20th Sentry BloX
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (20)
-
-4 [Loyal Sentry](https://web.archive.org/web/20070725000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLoyal%5D+%5BSentry%5D) 4 [True Believer](https://web.archive.org/web/20070725000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTrue%5D+%5BBeliever%5D) 3 [Yavimaya Enchantress](https://web.archive.org/web/20070725000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BYavimaya%5D+%5BEnchantress%5D) 2 [Defiant Vanguard](https://web.archive.org/web/20070725000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDefiant%5D+%5BVanguard%5D) 3 [Cho-Manno, Revolutionary](https://web.archive.org/web/20070725000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCho-Manno,%5D+%5BRevolutionary%5D) 4 [Voice of All](https://web.archive.org/web/20070725000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVoice%5D+%5Bof%5D+%5BAll%5D) 
-
-##### Instant (4)
-
-4 [Scout's Warning](https://web.archive.org/web/20070725000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScout%5D+%5BWarning%5D) 
-
-##### Enchantment (13)
-
-4 [High Ground](https://web.archive.org/web/20070725000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHigh%5D+%5BGround%5D) 2 [Regeneration](https://web.archive.org/web/20070725000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRegeneration%5D) 4 [Pariah](https://web.archive.org/web/20070725000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPariah%5D) 3 [Serra's Embrace](https://web.archive.org/web/20070725000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSerra%5D+%5BEmbrace%5D) 
-
-##### Land (23)
-
-12 [Plains](https://web.archive.org/web/20070725000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 4 [Terramorphic Expanse](https://web.archive.org/web/20070725000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTerramorphic%5D+%5BExpanse%5D) 4 [Brushland](https://web.archive.org/web/20070725000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrushland%5D) 3 [Forest](https://web.archive.org/web/20070725000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 
-
-60 Cards 
-
-##### White (32)
-
-4 [Loyal Sentry](https://web.archive.org/web/20070725000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLoyal%5D+%5BSentry%5D) 4 [True Believer](https://web.archive.org/web/20070725000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTrue%5D+%5BBeliever%5D) 2 [Defiant Vanguard](https://web.archive.org/web/20070725000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDefiant%5D+%5BVanguard%5D) 3 [Cho-Manno, Revolutionary](https://web.archive.org/web/20070725000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCho-Manno,%5D+%5BRevolutionary%5D) 4 [Voice of All](https://web.archive.org/web/20070725000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVoice%5D+%5Bof%5D+%5BAll%5D) 4 [Scout's Warning](https://web.archive.org/web/20070725000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScout%5D+%5BWarning%5D) 4 [High Ground](https://web.archive.org/web/20070725000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHigh%5D+%5BGround%5D) 4 [Pariah](https://web.archive.org/web/20070725000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPariah%5D) 3 [Serra's Embrace](https://web.archive.org/web/20070725000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSerra%5D+%5BEmbrace%5D) 
-
-##### Green (5)
-
-3 [Yavimaya Enchantress](https://web.archive.org/web/20070725000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BYavimaya%5D+%5BEnchantress%5D) 2 [Regeneration](https://web.archive.org/web/20070725000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRegeneration%5D) 
-
-##### Colorless (23)
-
-12 [Plains](https://web.archive.org/web/20070725000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 4 [Terramorphic Expanse](https://web.archive.org/web/20070725000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTerramorphic%5D+%5BExpanse%5D) 4 [Brushland](https://web.archive.org/web/20070725000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrushland%5D) 3 [Forest](https://web.archive.org/web/20070725000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 
-
-60 Cards 
-
-##### 1 (12)
-
-4 [Loyal Sentry](https://web.archive.org/web/20070725000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLoyal%5D+%5BSentry%5D) 4 [Scout's Warning](https://web.archive.org/web/20070725000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScout%5D+%5BWarning%5D) 4 [High Ground](https://web.archive.org/web/20070725000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHigh%5D+%5BGround%5D) 
-
-##### 2 (6)
-
-4 [True Believer](https://web.archive.org/web/20070725000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTrue%5D+%5BBeliever%5D) 2 [Regeneration](https://web.archive.org/web/20070725000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRegeneration%5D) 
-
-##### 3 (9)
-
-3 [Yavimaya Enchantress](https://web.archive.org/web/20070725000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BYavimaya%5D+%5BEnchantress%5D) 2 [Defiant Vanguard](https://web.archive.org/web/20070725000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDefiant%5D+%5BVanguard%5D) 4 [Pariah](https://web.archive.org/web/20070725000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPariah%5D) 
-
-##### 4 (10)
-
-3 [Cho-Manno, Revolutionary](https://web.archive.org/web/20070725000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCho-Manno,%5D+%5BRevolutionary%5D) 4 [Voice of All](https://web.archive.org/web/20070725000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVoice%5D+%5Bof%5D+%5BAll%5D) 3 [Serra's Embrace](https://web.archive.org/web/20070725000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSerra%5D+%5BEmbrace%5D) 
-
-37 Cards 
-
-##### Common (28)
-
-12 [Plains](https://web.archive.org/web/20070725000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 4 [Terramorphic Expanse](https://web.archive.org/web/20070725000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTerramorphic%5D+%5BExpanse%5D) 3 [Forest](https://web.archive.org/web/20070725000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 4 [Loyal Sentry](https://web.archive.org/web/20070725000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLoyal%5D+%5BSentry%5D) 3 [Yavimaya Enchantress](https://web.archive.org/web/20070725000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BYavimaya%5D+%5BEnchantress%5D) 2 [Defiant Vanguard](https://web.archive.org/web/20070725000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDefiant%5D+%5BVanguard%5D) 
-
-##### Uncommon (9)
-
-4 [High Ground](https://web.archive.org/web/20070725000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHigh%5D+%5BGround%5D) 2 [Regeneration](https://web.archive.org/web/20070725000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRegeneration%5D) 3 [Serra's Embrace](https://web.archive.org/web/20070725000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSerra%5D+%5BEmbrace%5D) 
-
-##### Rare (23)
-
-4 [Brushland](https://web.archive.org/web/20070725000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrushland%5D) 4 [True Believer](https://web.archive.org/web/20070725000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTrue%5D+%5BBeliever%5D) 3 [Cho-Manno, Revolutionary](https://web.archive.org/web/20070725000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCho-Manno,%5D+%5BRevolutionary%5D) 4 [Voice of All](https://web.archive.org/web/20070725000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVoice%5D+%5Bof%5D+%5BAll%5D) 4 [Scout's Warning](https://web.archive.org/web/20070725000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScout%5D+%5BWarning%5D) 4 [Pariah](https://web.archive.org/web/20070725000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPariah%5D) 
-
-60 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Plains)
-
-[Deal Another Hand](https://web.archive.org/web/20070725000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Plains)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Plains)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Terramorphic+Expanse)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Serra%27s+Embrace)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Loyal+Sentry)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Scout%27s+Warning)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Plains)
-
-a:15:{i:0;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"12";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Plains";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Terramorphic Expanse";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Brushland";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Forest";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Loyal Sentry";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"True Believer";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Yavimaya Enchantress";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Defiant Vanguard";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:24:"Cho-Manno, Revolutionary";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Voice of All";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Scout's Warning";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"High Ground";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Regeneration";s:22:"field\_card\_image\_front";a:0:{}}}i:13;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Pariah";s:22:"field\_card\_image\_front";a:0:{}}}i:14;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Serra's Embrace";s:22:"field\_card\_image\_front";a:0:{}}}} 
+<section class="archive-deck" data-deck id="th_sentry_blox">
+<h2>20th Sentry BloX</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (20)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLoyal%5D+%5BSentry%5D">Loyal Sentry</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTrue%5D+%5BBeliever%5D">True Believer</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BYavimaya%5D+%5BEnchantress%5D">Yavimaya Enchantress</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDefiant%5D+%5BVanguard%5D">Defiant Vanguard</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCho-Manno,%5D+%5BRevolutionary%5D">Cho-Manno, Revolutionary</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVoice%5D+%5Bof%5D+%5BAll%5D">Voice of All</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScout%5D+%5BWarning%5D">Scout's Warning</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (13)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHigh%5D+%5BGround%5D">High Ground</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRegeneration%5D">Regeneration</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPariah%5D">Pariah</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSerra%5D+%5BEmbrace%5D">Serra's Embrace</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (23)</h4>
+<ul>
+<li data-quantity="12"><span class="archive-deck-quantity">12</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D">Plains</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTerramorphic%5D+%5BExpanse%5D">Terramorphic Expanse</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrushland%5D">Brushland</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D">Forest</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 ### Might May be Right, but Power is, uh, Dour
 
@@ -184,97 +142,52 @@ If you're going to use the G.O.P., you might as well make the most of it. Luckil
 
 The best white creature to pump up has got to be [Skyhunter Skirmisher](https://web.archive.org/web/20070725000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Skyhunter+Skirmisher), the first ever creature with double strike to appear in a Core Set. It makes [Icatian Priest](https://web.archive.org/web/20070725000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Icatian+Priest)'s pricey pump doubly effective and is absolutely nutty with the Warhammer. [Serra Angel](https://web.archive.org/web/20070725000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Serra+Angel) makes another pump target. Add it all up, and you've got a pretty straightforward white control deck with an excruciating pun for a name.
 
-#### Waiting to X-Hail
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (15)
-
-4 [Icatian Priest](https://web.archive.org/web/20070725000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIcatian%5D+%5BPriest%5D) 4 [Starlight Invoker](https://web.archive.org/web/20070725000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStarlight%5D+%5BInvoker%5D) 4 [Skyhunter Skirmisher](https://web.archive.org/web/20070725000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkyhunter%5D+%5BSkirmisher%5D) 3 [Serra Angel](https://web.archive.org/web/20070725000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSerra%5D+%5BAngel%5D) 
-
-##### Instant (4)
-
-4 [Hail of Arrows](https://web.archive.org/web/20070725000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHail%5D+%5Bof%5D+%5BArrows%5D) 
-
-##### Artifact (10)
-
-4 [Mind Stone](https://web.archive.org/web/20070725000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMind%5D+%5BStone%5D) 4 [Gauntlet of Power](https://web.archive.org/web/20070725000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGauntlet%5D+%5Bof%5D+%5BPower%5D) 2 [Loxodon Warhammer](https://web.archive.org/web/20070725000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLoxodon%5D+%5BWarhammer%5D) 
-
-##### Enchantment (7)
-
-4 [Pacifism](https://web.archive.org/web/20070725000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPacifism%5D) 3 [Mobilization](https://web.archive.org/web/20070725000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMobilization%5D) 
-
-##### Land (24)
-
-24 [Plains](https://web.archive.org/web/20070725000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 
-
-60 Cards 
-
-##### White (26)
-
-4 [Icatian Priest](https://web.archive.org/web/20070725000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIcatian%5D+%5BPriest%5D) 4 [Starlight Invoker](https://web.archive.org/web/20070725000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStarlight%5D+%5BInvoker%5D) 4 [Skyhunter Skirmisher](https://web.archive.org/web/20070725000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkyhunter%5D+%5BSkirmisher%5D) 3 [Serra Angel](https://web.archive.org/web/20070725000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSerra%5D+%5BAngel%5D) 4 [Hail of Arrows](https://web.archive.org/web/20070725000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHail%5D+%5Bof%5D+%5BArrows%5D) 4 [Pacifism](https://web.archive.org/web/20070725000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPacifism%5D) 3 [Mobilization](https://web.archive.org/web/20070725000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMobilization%5D) 
-
-##### Colorless (34)
-
-24 [Plains](https://web.archive.org/web/20070725000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 4 [Mind Stone](https://web.archive.org/web/20070725000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMind%5D+%5BStone%5D) 4 [Gauntlet of Power](https://web.archive.org/web/20070725000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGauntlet%5D+%5Bof%5D+%5BPower%5D) 2 [Loxodon Warhammer](https://web.archive.org/web/20070725000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLoxodon%5D+%5BWarhammer%5D) 
-
-60 Cards 
-
-##### 1 (8)
-
-4 [Icatian Priest](https://web.archive.org/web/20070725000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIcatian%5D+%5BPriest%5D) 4 [Hail of Arrows](https://web.archive.org/web/20070725000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHail%5D+%5Bof%5D+%5BArrows%5D) 
-
-##### 2 (12)
-
-4 [Starlight Invoker](https://web.archive.org/web/20070725000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStarlight%5D+%5BInvoker%5D) 4 [Mind Stone](https://web.archive.org/web/20070725000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMind%5D+%5BStone%5D) 4 [Pacifism](https://web.archive.org/web/20070725000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPacifism%5D) 
-
-##### 3 (9)
-
-4 [Skyhunter Skirmisher](https://web.archive.org/web/20070725000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkyhunter%5D+%5BSkirmisher%5D) 3 [Mobilization](https://web.archive.org/web/20070725000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMobilization%5D) 2 [Loxodon Warhammer](https://web.archive.org/web/20070725000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLoxodon%5D+%5BWarhammer%5D) 
-
-##### 5 (7)
-
-3 [Serra Angel](https://web.archive.org/web/20070725000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSerra%5D+%5BAngel%5D) 4 [Gauntlet of Power](https://web.archive.org/web/20070725000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGauntlet%5D+%5Bof%5D+%5BPower%5D) 
-
-36 Cards 
-
-##### Common (36)
-
-24 [Plains](https://web.archive.org/web/20070725000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 4 [Skyhunter Skirmisher](https://web.archive.org/web/20070725000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkyhunter%5D+%5BSkirmisher%5D) 4 [Mind Stone](https://web.archive.org/web/20070725000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMind%5D+%5BStone%5D) 4 [Pacifism](https://web.archive.org/web/20070725000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPacifism%5D) 
-
-##### Uncommon (15)
-
-4 [Icatian Priest](https://web.archive.org/web/20070725000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIcatian%5D+%5BPriest%5D) 4 [Starlight Invoker](https://web.archive.org/web/20070725000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStarlight%5D+%5BInvoker%5D) 3 [Serra Angel](https://web.archive.org/web/20070725000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSerra%5D+%5BAngel%5D) 4 [Hail of Arrows](https://web.archive.org/web/20070725000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHail%5D+%5Bof%5D+%5BArrows%5D) 
-
-##### Rare (5)
-
-3 [Mobilization](https://web.archive.org/web/20070725000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMobilization%5D) 2 [Loxodon Warhammer](https://web.archive.org/web/20070725000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLoxodon%5D+%5BWarhammer%5D) 
-
-##### Mythic (4)
-
-4 [Gauntlet of Power](https://web.archive.org/web/20070725000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGauntlet%5D+%5Bof%5D+%5BPower%5D) 
-
-60 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Plains)
-
-[Deal Another Hand](https://web.archive.org/web/20070725000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Pacifism)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Hail+of+Arrows)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mind+Stone)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Skyhunter+Skirmisher)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Gauntlet+of+Power)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Serra+Angel)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Starlight+Invoker)
-
-a:11:{i:0;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"24";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Plains";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Icatian Priest";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Starlight Invoker";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Skyhunter Skirmisher";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Serra Angel";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Hail of Arrows";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Mind Stone";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Pacifism";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Mobilization";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Gauntlet of Power";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Loxodon Warhammer";s:22:"field\_card\_image\_front";a:0:{}}}} 
+<section class="archive-deck" data-deck id="waiting_to_x-hail">
+<h2>Waiting to X-Hail</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (15)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIcatian%5D+%5BPriest%5D">Icatian Priest</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStarlight%5D+%5BInvoker%5D">Starlight Invoker</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkyhunter%5D+%5BSkirmisher%5D">Skyhunter Skirmisher</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSerra%5D+%5BAngel%5D">Serra Angel</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHail%5D+%5Bof%5D+%5BArrows%5D">Hail of Arrows</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (10)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMind%5D+%5BStone%5D">Mind Stone</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGauntlet%5D+%5Bof%5D+%5BPower%5D">Gauntlet of Power</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLoxodon%5D+%5BWarhammer%5D">Loxodon Warhammer</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (7)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPacifism%5D">Pacifism</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMobilization%5D">Mobilization</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (24)</h4>
+<ul>
+<li data-quantity="24"><span class="archive-deck-quantity">24</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D">Plains</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 ### Get the Wicked Some Energy Drinks, Stat!
 
@@ -288,101 +201,51 @@ One way to take advantage of [No Rest for the Wicked](https://web.archive.org/we
 
 I added a few one-ofs, because I like doing that for some reason. [Beacon of Unrest](https://web.archive.org/web/20070725000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Beacon+of+Unrest) is extra reanimation, [Shivan Hellkite](https://web.archive.org/web/20070725000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shivan+Hellkite) is an extra reanimation target, and [Thrull Surgeon](https://web.archive.org/web/20070725000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thrull+Surgeon) is, well, a [Thrull Surgeon](https://web.archive.org/web/20070725000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thrull+Surgeon). I don't even want to know what kind of diplomas are on the walls in his office. Here's the final list:
 
-#### X-hausted Evil
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (29)
-
-4 [Mogg Fanatic](https://web.archive.org/web/20070725000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMogg%5D+%5BFanatic%5D) 4 [Festering Goblin](https://web.archive.org/web/20070725000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFestering%5D+%5BGoblin%5D) 4 [Rage Weaver](https://web.archive.org/web/20070725000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRage%5D+%5BWeaver%5D) 1 [Thrull Surgeon](https://web.archive.org/web/20070725000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThrull%5D+%5BSurgeon%5D) 4 [Nantuko Husk](https://web.archive.org/web/20070725000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNantuko%5D+%5BHusk%5D) 4 [Doomed Necromancer](https://web.archive.org/web/20070725000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDoomed%5D+%5BNecromancer%5D) 4 [Siege-Gang Commander](https://web.archive.org/web/20070725000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSiege-Gang%5D+%5BCommander%5D) 3 [Lord of the Pit](https://web.archive.org/web/20070725000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLord%5D+%5Bof%5D+%5Bthe%5D+%5BPit%5D) 1 [Shivan Hellkite](https://web.archive.org/web/20070725000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShivan%5D+%5BHellkite%5D) 
-
-##### Sorcery (1)
-
-1 [Beacon of Unrest](https://web.archive.org/web/20070725000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBeacon%5D+%5Bof%5D+%5BUnrest%5D) 
-
-##### Enchantment (7)
-
-4 [No Rest for the Wicked](https://web.archive.org/web/20070725000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNo%5D+%5BRest%5D+%5Bfor%5D+%5Bthe%5D+%5BWicked%5D) 3 [Grave Pact](https://web.archive.org/web/20070725000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrave%5D+%5BPact%5D) 
-
-##### Land (23)
-
-10 [Swamp](https://web.archive.org/web/20070725000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 9 [Mountain](https://web.archive.org/web/20070725000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 4 [Sulfurous Springs](https://web.archive.org/web/20070725000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSulfurous%5D+%5BSprings%5D) 
-
-60 Cards 
-
-##### Black (24)
-
-4 [Festering Goblin](https://web.archive.org/web/20070725000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFestering%5D+%5BGoblin%5D) 1 [Thrull Surgeon](https://web.archive.org/web/20070725000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThrull%5D+%5BSurgeon%5D) 4 [Nantuko Husk](https://web.archive.org/web/20070725000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNantuko%5D+%5BHusk%5D) 4 [Doomed Necromancer](https://web.archive.org/web/20070725000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDoomed%5D+%5BNecromancer%5D) 3 [Lord of the Pit](https://web.archive.org/web/20070725000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLord%5D+%5Bof%5D+%5Bthe%5D+%5BPit%5D) 4 [No Rest for the Wicked](https://web.archive.org/web/20070725000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNo%5D+%5BRest%5D+%5Bfor%5D+%5Bthe%5D+%5BWicked%5D) 3 [Grave Pact](https://web.archive.org/web/20070725000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrave%5D+%5BPact%5D) 1 [Beacon of Unrest](https://web.archive.org/web/20070725000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBeacon%5D+%5Bof%5D+%5BUnrest%5D) 
-
-##### Red (13)
-
-4 [Mogg Fanatic](https://web.archive.org/web/20070725000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMogg%5D+%5BFanatic%5D) 4 [Rage Weaver](https://web.archive.org/web/20070725000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRage%5D+%5BWeaver%5D) 4 [Siege-Gang Commander](https://web.archive.org/web/20070725000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSiege-Gang%5D+%5BCommander%5D) 1 [Shivan Hellkite](https://web.archive.org/web/20070725000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShivan%5D+%5BHellkite%5D) 
-
-##### Colorless (23)
-
-10 [Swamp](https://web.archive.org/web/20070725000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 9 [Mountain](https://web.archive.org/web/20070725000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 4 [Sulfurous Springs](https://web.archive.org/web/20070725000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSulfurous%5D+%5BSprings%5D) 
-
-60 Cards 
-
-##### 1 (8)
-
-4 [Mogg Fanatic](https://web.archive.org/web/20070725000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMogg%5D+%5BFanatic%5D) 4 [Festering Goblin](https://web.archive.org/web/20070725000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFestering%5D+%5BGoblin%5D) 
-
-##### 2 (9)
-
-4 [Rage Weaver](https://web.archive.org/web/20070725000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRage%5D+%5BWeaver%5D) 1 [Thrull Surgeon](https://web.archive.org/web/20070725000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThrull%5D+%5BSurgeon%5D) 4 [No Rest for the Wicked](https://web.archive.org/web/20070725000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNo%5D+%5BRest%5D+%5Bfor%5D+%5Bthe%5D+%5BWicked%5D) 
-
-##### 3 (8)
-
-4 [Nantuko Husk](https://web.archive.org/web/20070725000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNantuko%5D+%5BHusk%5D) 4 [Doomed Necromancer](https://web.archive.org/web/20070725000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDoomed%5D+%5BNecromancer%5D) 
-
-##### 4 (3)
-
-3 [Grave Pact](https://web.archive.org/web/20070725000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrave%5D+%5BPact%5D) 
-
-##### 5 (5)
-
-4 [Siege-Gang Commander](https://web.archive.org/web/20070725000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSiege-Gang%5D+%5BCommander%5D) 1 [Beacon of Unrest](https://web.archive.org/web/20070725000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBeacon%5D+%5Bof%5D+%5BUnrest%5D) 
-
-##### 7 (4)
-
-3 [Lord of the Pit](https://web.archive.org/web/20070725000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLord%5D+%5Bof%5D+%5Bthe%5D+%5BPit%5D) 1 [Shivan Hellkite](https://web.archive.org/web/20070725000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShivan%5D+%5BHellkite%5D) 
-
-37 Cards 
-
-##### Common (32)
-
-10 [Swamp](https://web.archive.org/web/20070725000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 9 [Mountain](https://web.archive.org/web/20070725000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 4 [Mogg Fanatic](https://web.archive.org/web/20070725000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMogg%5D+%5BFanatic%5D) 4 [Festering Goblin](https://web.archive.org/web/20070725000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFestering%5D+%5BGoblin%5D) 1 [Thrull Surgeon](https://web.archive.org/web/20070725000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThrull%5D+%5BSurgeon%5D) 4 [Nantuko Husk](https://web.archive.org/web/20070725000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNantuko%5D+%5BHusk%5D) 
-
-##### Uncommon (8)
-
-4 [Rage Weaver](https://web.archive.org/web/20070725000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRage%5D+%5BWeaver%5D) 4 [No Rest for the Wicked](https://web.archive.org/web/20070725000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNo%5D+%5BRest%5D+%5Bfor%5D+%5Bthe%5D+%5BWicked%5D) 
-
-##### Rare (20)
-
-4 [Sulfurous Springs](https://web.archive.org/web/20070725000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSulfurous%5D+%5BSprings%5D) 4 [Doomed Necromancer](https://web.archive.org/web/20070725000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDoomed%5D+%5BNecromancer%5D) 4 [Siege-Gang Commander](https://web.archive.org/web/20070725000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSiege-Gang%5D+%5BCommander%5D) 3 [Lord of the Pit](https://web.archive.org/web/20070725000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLord%5D+%5Bof%5D+%5Bthe%5D+%5BPit%5D) 1 [Shivan Hellkite](https://web.archive.org/web/20070725000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShivan%5D+%5BHellkite%5D) 3 [Grave Pact](https://web.archive.org/web/20070725000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrave%5D+%5BPact%5D) 1 [Beacon of Unrest](https://web.archive.org/web/20070725000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBeacon%5D+%5Bof%5D+%5BUnrest%5D) 
-
-60 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-
-[Deal Another Hand](https://web.archive.org/web/20070725000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=No+Rest+for+the+Wicked)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Rage+Weaver)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Doomed+Necromancer)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Nantuko+Husk)
-
-a:15:{i:0;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"10";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:5:"Swamp";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"9";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Mountain";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Sulfurous Springs";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Mogg Fanatic";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Festering Goblin";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Rage Weaver";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Thrull Surgeon";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Nantuko Husk";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Doomed Necromancer";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Siege-Gang Commander";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Lord of the Pit";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Shivan Hellkite";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:22:"No Rest for the Wicked";s:22:"field\_card\_image\_front";a:0:{}}}i:13;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Grave Pact";s:22:"field\_card\_image\_front";a:0:{}}}i:14;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Beacon of Unrest";s:22:"field\_card\_image\_front";a:0:{}}}} 
+<section class="archive-deck" data-deck id="x-hausted_evil">
+<h2>X-hausted Evil</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (29)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMogg%5D+%5BFanatic%5D">Mogg Fanatic</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFestering%5D+%5BGoblin%5D">Festering Goblin</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRage%5D+%5BWeaver%5D">Rage Weaver</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThrull%5D+%5BSurgeon%5D">Thrull Surgeon</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNantuko%5D+%5BHusk%5D">Nantuko Husk</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDoomed%5D+%5BNecromancer%5D">Doomed Necromancer</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSiege-Gang%5D+%5BCommander%5D">Siege-Gang Commander</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLord%5D+%5Bof%5D+%5Bthe%5D+%5BPit%5D">Lord of the Pit</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShivan%5D+%5BHellkite%5D">Shivan Hellkite</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (1)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBeacon%5D+%5Bof%5D+%5BUnrest%5D">Beacon of Unrest</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (7)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNo%5D+%5BRest%5D+%5Bfor%5D+%5Bthe%5D+%5BWicked%5D">No Rest for the Wicked</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrave%5D+%5BPact%5D">Grave Pact</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (23)</h4>
+<ul>
+<li data-quantity="10"><span class="archive-deck-quantity">10</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D">Swamp</a></li>
+<li data-quantity="9"><span class="archive-deck-quantity">9</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D">Mountain</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSulfurous%5D+%5BSprings%5D">Sulfurous Springs</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 ### X is for Xiahou Dun, the One-Eyed
 

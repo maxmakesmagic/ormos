@@ -81,120 +81,76 @@ Caleb's Four-Color list is an innovative take on Abzan Control. While this deck 
 
 While I'm a huge fan of this deck, one thing that I think is a little awkward about it is the mana base. You have to play a lot more tri-lands and fewer scry lands when you're playing a deck with four colors. Losing out on scry lands is huge in control decks because you're usually looking for specific answers to your opponent's threats.
 
-#### Caleb Durward’s Four-Color Midrange
-
-##### 
-
-[![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)](https://web.archive.org/web/20150522000000/http://magic.wizards.com/en/decklist/deck-list-526b97cbe8b76435da224782636eaece?n=Caleb%20Durward%E2%80%99s%20Four-Color%20Midrange)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Planeswalker (2)
-
-2 [Elspeth, Sun's Champion](https://web.archive.org/web/20150522000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Elspeth,]+[Sun]+[Champion]) 
-
-##### Creature (16)
-
-4 [Courser of Kruphix](https://web.archive.org/web/20150522000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Courser]+[of]+[Kruphix]) 3 [Den Protector](https://web.archive.org/web/20150522000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Den]+[Protector]) 3 [Dragonlord Ojutai](https://web.archive.org/web/20150522000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dragonlord]+[Ojutai]) 2 [Fleecemane Lion](https://web.archive.org/web/20150522000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Fleecemane]+[Lion]) 4 [Siege Rhino](https://web.archive.org/web/20150522000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Siege]+[Rhino]) 
-
-##### Sorcery (5)
-
-1 [Crux of Fate](https://web.archive.org/web/20150522000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Crux]+[of]+[Fate]) 4 [Thoughtseize](https://web.archive.org/web/20150522000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Thoughtseize]) 
-
-##### Instant (11)
-
-3 [Abzan Charm](https://web.archive.org/web/20150522000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Abzan]+[Charm]) 3 [Bile Blight](https://web.archive.org/web/20150522000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Bile]+[Blight]) 3 [Hero's Downfall](https://web.archive.org/web/20150522000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Hero]+[Downfall]) 1 [Sultai Charm](https://web.archive.org/web/20150522000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sultai]+[Charm]) 1 [Ultimate Price](https://web.archive.org/web/20150522000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ultimate]+[Price]) 
-
-##### Land (26)
-
-2 [Forest](https://web.archive.org/web/20150522000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Forest]) 1 [Llanowar Wastes](https://web.archive.org/web/20150522000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Llanowar]+[Wastes]) 2 [Mana Confluence](https://web.archive.org/web/20150522000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mana]+[Confluence]) 4 [Opulent Palace](https://web.archive.org/web/20150522000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Opulent]+[Palace]) 2 [Plains](https://web.archive.org/web/20150522000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Plains]) 4 [Sandsteppe Citadel](https://web.archive.org/web/20150522000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sandsteppe]+[Citadel]) 1 [Temple of Deceit](https://web.archive.org/web/20150522000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Temple]+[of]+[Deceit]) 4 [Temple of Silence](https://web.archive.org/web/20150522000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Temple]+[of]+[Silence]) 1 [Urborg, Tomb of Yawgmoth](https://web.archive.org/web/20150522000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Urborg,]+[Tomb]+[of]+[Yawgmoth]) 3 [Windswept Heath](https://web.archive.org/web/20150522000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Windswept]+[Heath]) 2 [Yavimaya Coast](https://web.archive.org/web/20150522000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Yavimaya]+[Coast]) 
-
-60 Cards 
-
-##### Sideboard (15)
-
-3 [Arashin Cleric](https://web.archive.org/web/20150522000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Arashin]+[Cleric]) 3 [Disdainful Stroke](https://web.archive.org/web/20150522000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Disdainful]+[Stroke]) 1 [Dragonlord Dromoka](https://web.archive.org/web/20150522000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dragonlord]+[Dromoka]) 3 [Drown in Sorrow](https://web.archive.org/web/20150522000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Drown]+[in]+[Sorrow]) 1 [Duress](https://web.archive.org/web/20150522000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Duress]) 1 [Negate](https://web.archive.org/web/20150522000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Negate]) 3 [Self-Inflicted Wound](https://web.archive.org/web/20150522000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Self-Inflicted]+[Wound]) 
-
-##### White (5)
-
-2 [Elspeth, Sun's Champion](https://web.archive.org/web/20150522000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Elspeth,]+[Sun]+[Champion]) 3 [Arashin Cleric](https://web.archive.org/web/20150522000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Arashin]+[Cleric]) 
-
-##### Blue (4)
-
-3 [Disdainful Stroke](https://web.archive.org/web/20150522000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Disdainful]+[Stroke]) 1 [Negate](https://web.archive.org/web/20150522000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Negate]) 
-
-##### Black (19)
-
-3 [Bile Blight](https://web.archive.org/web/20150522000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Bile]+[Blight]) 1 [Crux of Fate](https://web.archive.org/web/20150522000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Crux]+[of]+[Fate]) 3 [Hero's Downfall](https://web.archive.org/web/20150522000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Hero]+[Downfall]) 4 [Thoughtseize](https://web.archive.org/web/20150522000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Thoughtseize]) 1 [Ultimate Price](https://web.archive.org/web/20150522000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ultimate]+[Price]) 3 [Drown in Sorrow](https://web.archive.org/web/20150522000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Drown]+[in]+[Sorrow]) 1 [Duress](https://web.archive.org/web/20150522000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Duress]) 3 [Self-Inflicted Wound](https://web.archive.org/web/20150522000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Self-Inflicted]+[Wound]) 
-
-##### Green (7)
-
-4 [Courser of Kruphix](https://web.archive.org/web/20150522000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Courser]+[of]+[Kruphix]) 3 [Den Protector](https://web.archive.org/web/20150522000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Den]+[Protector]) 
-
-##### Multi colored (14)
-
-3 [Abzan Charm](https://web.archive.org/web/20150522000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Abzan]+[Charm]) 3 [Dragonlord Ojutai](https://web.archive.org/web/20150522000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dragonlord]+[Ojutai]) 2 [Fleecemane Lion](https://web.archive.org/web/20150522000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Fleecemane]+[Lion]) 4 [Siege Rhino](https://web.archive.org/web/20150522000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Siege]+[Rhino]) 1 [Sultai Charm](https://web.archive.org/web/20150522000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sultai]+[Charm]) 1 [Dragonlord Dromoka](https://web.archive.org/web/20150522000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dragonlord]+[Dromoka]) 
-
-##### Colorless (26)
-
-2 [Forest](https://web.archive.org/web/20150522000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Forest]) 1 [Llanowar Wastes](https://web.archive.org/web/20150522000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Llanowar]+[Wastes]) 2 [Mana Confluence](https://web.archive.org/web/20150522000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mana]+[Confluence]) 4 [Opulent Palace](https://web.archive.org/web/20150522000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Opulent]+[Palace]) 2 [Plains](https://web.archive.org/web/20150522000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Plains]) 4 [Sandsteppe Citadel](https://web.archive.org/web/20150522000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sandsteppe]+[Citadel]) 1 [Temple of Deceit](https://web.archive.org/web/20150522000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Temple]+[of]+[Deceit]) 4 [Temple of Silence](https://web.archive.org/web/20150522000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Temple]+[of]+[Silence]) 1 [Urborg, Tomb of Yawgmoth](https://web.archive.org/web/20150522000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Urborg,]+[Tomb]+[of]+[Yawgmoth]) 3 [Windswept Heath](https://web.archive.org/web/20150522000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Windswept]+[Heath]) 2 [Yavimaya Coast](https://web.archive.org/web/20150522000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Yavimaya]+[Coast]) 
-
-75 Cards 
-
-##### 1 (5)
-
-4 [Thoughtseize](https://web.archive.org/web/20150522000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Thoughtseize]) 1 [Duress](https://web.archive.org/web/20150522000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Duress]) 
-
-##### 2 (19)
-
-3 [Bile Blight](https://web.archive.org/web/20150522000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Bile]+[Blight]) 3 [Den Protector](https://web.archive.org/web/20150522000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Den]+[Protector]) 2 [Fleecemane Lion](https://web.archive.org/web/20150522000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Fleecemane]+[Lion]) 1 [Ultimate Price](https://web.archive.org/web/20150522000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ultimate]+[Price]) 3 [Arashin Cleric](https://web.archive.org/web/20150522000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Arashin]+[Cleric]) 3 [Disdainful Stroke](https://web.archive.org/web/20150522000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Disdainful]+[Stroke]) 1 [Negate](https://web.archive.org/web/20150522000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Negate]) 3 [Self-Inflicted Wound](https://web.archive.org/web/20150522000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Self-Inflicted]+[Wound]) 
-
-##### 3 (14)
-
-3 [Abzan Charm](https://web.archive.org/web/20150522000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Abzan]+[Charm]) 4 [Courser of Kruphix](https://web.archive.org/web/20150522000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Courser]+[of]+[Kruphix]) 3 [Hero's Downfall](https://web.archive.org/web/20150522000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Hero]+[Downfall]) 1 [Sultai Charm](https://web.archive.org/web/20150522000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sultai]+[Charm]) 3 [Drown in Sorrow](https://web.archive.org/web/20150522000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Drown]+[in]+[Sorrow]) 
-
-##### 4 (4)
-
-4 [Siege Rhino](https://web.archive.org/web/20150522000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Siege]+[Rhino]) 
-
-##### 5 (4)
-
-1 [Crux of Fate](https://web.archive.org/web/20150522000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Crux]+[of]+[Fate]) 3 [Dragonlord Ojutai](https://web.archive.org/web/20150522000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dragonlord]+[Ojutai]) 
-
-##### 6 (3)
-
-2 [Elspeth, Sun's Champion](https://web.archive.org/web/20150522000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Elspeth,]+[Sun]+[Champion]) 1 [Dragonlord Dromoka](https://web.archive.org/web/20150522000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dragonlord]+[Dromoka]) 
-
-49 Cards 
-
-##### Common (12)
-
-2 [Forest](https://web.archive.org/web/20150522000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Forest]) 2 [Plains](https://web.archive.org/web/20150522000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Plains]) 3 [Arashin Cleric](https://web.archive.org/web/20150522000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Arashin]+[Cleric]) 3 [Disdainful Stroke](https://web.archive.org/web/20150522000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Disdainful]+[Stroke]) 1 [Duress](https://web.archive.org/web/20150522000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Duress]) 1 [Negate](https://web.archive.org/web/20150522000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Negate]) 
-
-##### Uncommon (22)
-
-3 [Abzan Charm](https://web.archive.org/web/20150522000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Abzan]+[Charm]) 3 [Bile Blight](https://web.archive.org/web/20150522000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Bile]+[Blight]) 4 [Opulent Palace](https://web.archive.org/web/20150522000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Opulent]+[Palace]) 4 [Sandsteppe Citadel](https://web.archive.org/web/20150522000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sandsteppe]+[Citadel]) 1 [Sultai Charm](https://web.archive.org/web/20150522000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sultai]+[Charm]) 1 [Ultimate Price](https://web.archive.org/web/20150522000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ultimate]+[Price]) 3 [Drown in Sorrow](https://web.archive.org/web/20150522000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Drown]+[in]+[Sorrow]) 3 [Self-Inflicted Wound](https://web.archive.org/web/20150522000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Self-Inflicted]+[Wound]) 
-
-##### Rare (35)
-
-4 [Courser of Kruphix](https://web.archive.org/web/20150522000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Courser]+[of]+[Kruphix]) 1 [Crux of Fate](https://web.archive.org/web/20150522000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Crux]+[of]+[Fate]) 3 [Den Protector](https://web.archive.org/web/20150522000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Den]+[Protector]) 2 [Fleecemane Lion](https://web.archive.org/web/20150522000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Fleecemane]+[Lion]) 3 [Hero's Downfall](https://web.archive.org/web/20150522000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Hero]+[Downfall]) 1 [Llanowar Wastes](https://web.archive.org/web/20150522000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Llanowar]+[Wastes]) 2 [Mana Confluence](https://web.archive.org/web/20150522000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mana]+[Confluence]) 4 [Siege Rhino](https://web.archive.org/web/20150522000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Siege]+[Rhino]) 1 [Temple of Deceit](https://web.archive.org/web/20150522000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Temple]+[of]+[Deceit]) 4 [Temple of Silence](https://web.archive.org/web/20150522000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Temple]+[of]+[Silence]) 4 [Thoughtseize](https://web.archive.org/web/20150522000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Thoughtseize]) 1 [Urborg, Tomb of Yawgmoth](https://web.archive.org/web/20150522000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Urborg,]+[Tomb]+[of]+[Yawgmoth]) 3 [Windswept Heath](https://web.archive.org/web/20150522000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Windswept]+[Heath]) 2 [Yavimaya Coast](https://web.archive.org/web/20150522000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Yavimaya]+[Coast]) 
-
-##### Mythic (6)
-
-3 [Dragonlord Ojutai](https://web.archive.org/web/20150522000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dragonlord]+[Ojutai]) 2 [Elspeth, Sun's Champion](https://web.archive.org/web/20150522000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Elspeth,]+[Sun]+[Champion]) 1 [Dragonlord Dromoka](https://web.archive.org/web/20150522000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dragonlord]+[Dromoka]) 
-
-75 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Abzan+Charm) 
-
-[Deal Another Hand](https://web.archive.org/web/20150522000000/http://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Opulent+Palace)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Crux+of+Fate)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Fleecemane+Lion)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Opulent+Palace)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Bile+Blight)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Courser+of+Kruphix)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Temple+of+Silence)
+<section class="archive-deck" data-deck id="caleb_durwards_four-color_midrange">
+<h2>Caleb Durward’s Four-Color Midrange</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Planeswalker (2)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Elspeth,]+[Sun]+[Champion]">Elspeth, Sun's Champion</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Creature (16)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Courser]+[of]+[Kruphix]">Courser of Kruphix</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Den]+[Protector]">Den Protector</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dragonlord]+[Ojutai]">Dragonlord Ojutai</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Fleecemane]+[Lion]">Fleecemane Lion</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Siege]+[Rhino]">Siege Rhino</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (5)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Crux]+[of]+[Fate]">Crux of Fate</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Thoughtseize]">Thoughtseize</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (11)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Abzan]+[Charm]">Abzan Charm</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Bile]+[Blight]">Bile Blight</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Hero]+[Downfall]">Hero's Downfall</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sultai]+[Charm]">Sultai Charm</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ultimate]+[Price]">Ultimate Price</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (26)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Forest]">Forest</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Llanowar]+[Wastes]">Llanowar Wastes</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mana]+[Confluence]">Mana Confluence</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Opulent]+[Palace]">Opulent Palace</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Plains]">Plains</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sandsteppe]+[Citadel]">Sandsteppe Citadel</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Temple]+[of]+[Deceit]">Temple of Deceit</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Temple]+[of]+[Silence]">Temple of Silence</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Urborg,]+[Tomb]+[of]+[Yawgmoth]">Urborg, Tomb of Yawgmoth</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Windswept]+[Heath]">Windswept Heath</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Yavimaya]+[Coast]">Yavimaya Coast</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (15)</h3>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Arashin]+[Cleric]">Arashin Cleric</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Disdainful]+[Stroke]">Disdainful Stroke</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dragonlord]+[Dromoka]">Dragonlord Dromoka</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Drown]+[in]+[Sorrow]">Drown in Sorrow</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Duress]">Duress</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Negate]">Negate</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Self-Inflicted]+[Wound]">Self-Inflicted Wound</a></li>
+</ul>
+</div>
+</div>
+</div>
+</section>

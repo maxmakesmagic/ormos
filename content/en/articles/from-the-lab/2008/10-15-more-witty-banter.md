@@ -132,109 +132,62 @@ One of my pet cards, [Wheel of Sun and Moon](https://web.archive.org/web/2008101
 
 I knew the deck would be pretty darn slow, so I added numerous [Wrath of God](https://web.archive.org/web/20081015000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wrath+of+God) effects and [Holy Day](https://web.archive.org/web/20081015000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Holy+Day) effects. The latter can be imprinted on a Scepter to create a soft combat lock for extra annoyance or if you don't have Research on a stick going yet. While getting your deck to over 100 cards is a daunting task, usually 70-80 cards is enough. Since a played Hymn will get shuffled back into your library thanks to the Wheel, you should be able to pad your life enough to draw it again. Since you're ideally Researching every turn, the second and third Hymns should take the game.
 
-#### Look at Me, I'm Abusing R&D!
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (4)
-
-4 [Sakura-Tribe Elder](https://web.archive.org/web/20081015000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSakura-Tribe%5D+%5BElder%5D) 
-
-##### Sorcery (10)
-
-4 [Wrath of God](https://web.archive.org/web/20081015000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWrath%5D+%5Bof%5D+%5BGod%5D) 3 [Invincible Hymn](https://web.archive.org/web/20081015000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInvincible%5D+%5BHymn%5D) 3 [Primal Command](https://web.archive.org/web/20081015000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPrimal%5D+%5BCommand%5D) 
-
-##### Instant (11)
-
-4 [Research // Development](https://web.archive.org/web/20081015000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BResearch%5D+%5B&%5D+%5BDevelopment%5D) 4 [Angelsong](https://web.archive.org/web/20081015000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAngelsong%5D) 3 [Dawn Charm](https://web.archive.org/web/20081015000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDawn%5D+%5BCharm%5D) 
-
-##### Artifact (8)
-
-4 [Isochron Scepter](https://web.archive.org/web/20081015000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsochron%5D+%5BScepter%5D) 4 [Prismatic Lens](https://web.archive.org/web/20081015000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPrismatic%5D+%5BLens%5D) 
-
-##### Enchantment (4)
-
-4 [Wheel of Sun and Moon](https://web.archive.org/web/20081015000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWheel%5D+%5Bof%5D+%5BSun%5D+%5Band%5D+%5BMoon%5D) 
-
-##### Land (24)
-
-4 [Urza's Mine](https://web.archive.org/web/20081015000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUrza%5D+%5BMine%5D) 4 [Urza's Power Plant](https://web.archive.org/web/20081015000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUrza%5D+%5BPower%5D+%5BPlant%5D) 4 [Urza's Tower](https://web.archive.org/web/20081015000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUrza%5D+%5BTower%5D) 5 [Forest](https://web.archive.org/web/20081015000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 5 [Plains](https://web.archive.org/web/20081015000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 2 [Island](https://web.archive.org/web/20081015000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 
-
-61 Cards 
-
-##### White (14)
-
-4 [Wrath of God](https://web.archive.org/web/20081015000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWrath%5D+%5Bof%5D+%5BGod%5D) 4 [Angelsong](https://web.archive.org/web/20081015000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAngelsong%5D) 3 [Invincible Hymn](https://web.archive.org/web/20081015000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInvincible%5D+%5BHymn%5D) 3 [Dawn Charm](https://web.archive.org/web/20081015000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDawn%5D+%5BCharm%5D) 
-
-##### Green (7)
-
-4 [Sakura-Tribe Elder](https://web.archive.org/web/20081015000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSakura-Tribe%5D+%5BElder%5D) 3 [Primal Command](https://web.archive.org/web/20081015000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPrimal%5D+%5BCommand%5D) 
-
-##### Multi colored (8)
-
-4 [Research // Development](https://web.archive.org/web/20081015000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BResearch%5D+%5B&%5D+%5BDevelopment%5D) 4 [Wheel of Sun and Moon](https://web.archive.org/web/20081015000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWheel%5D+%5Bof%5D+%5BSun%5D+%5Band%5D+%5BMoon%5D) 
-
-##### Colorless (32)
-
-4 [Urza's Mine](https://web.archive.org/web/20081015000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUrza%5D+%5BMine%5D) 4 [Urza's Power Plant](https://web.archive.org/web/20081015000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUrza%5D+%5BPower%5D+%5BPlant%5D) 4 [Urza's Tower](https://web.archive.org/web/20081015000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUrza%5D+%5BTower%5D) 5 [Forest](https://web.archive.org/web/20081015000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 5 [Plains](https://web.archive.org/web/20081015000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 2 [Island](https://web.archive.org/web/20081015000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 4 [Isochron Scepter](https://web.archive.org/web/20081015000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsochron%5D+%5BScepter%5D) 4 [Prismatic Lens](https://web.archive.org/web/20081015000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPrismatic%5D+%5BLens%5D) 
-
-61 Cards 
-
-##### 2 (27)
-
-4 [Sakura-Tribe Elder](https://web.archive.org/web/20081015000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSakura-Tribe%5D+%5BElder%5D) 4 [Isochron Scepter](https://web.archive.org/web/20081015000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsochron%5D+%5BScepter%5D) 4 [Research // Development](https://web.archive.org/web/20081015000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BResearch%5D+%5B&%5D+%5BDevelopment%5D) 4 [Angelsong](https://web.archive.org/web/20081015000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAngelsong%5D) 4 [Prismatic Lens](https://web.archive.org/web/20081015000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPrismatic%5D+%5BLens%5D) 4 [Wheel of Sun and Moon](https://web.archive.org/web/20081015000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWheel%5D+%5Bof%5D+%5BSun%5D+%5Band%5D+%5BMoon%5D) 3 [Dawn Charm](https://web.archive.org/web/20081015000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDawn%5D+%5BCharm%5D) 
-
-##### 4 (4)
-
-4 [Wrath of God](https://web.archive.org/web/20081015000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWrath%5D+%5Bof%5D+%5BGod%5D) 
-
-##### 5 (3)
-
-3 [Primal Command](https://web.archive.org/web/20081015000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPrimal%5D+%5BCommand%5D) 
-
-##### 8 (3)
-
-3 [Invincible Hymn](https://web.archive.org/web/20081015000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInvincible%5D+%5BHymn%5D) 
-
-37 Cards 
-
-##### Common (36)
-
-4 [Urza's Mine](https://web.archive.org/web/20081015000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUrza%5D+%5BMine%5D) 4 [Urza's Power Plant](https://web.archive.org/web/20081015000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUrza%5D+%5BPower%5D+%5BPlant%5D) 4 [Urza's Tower](https://web.archive.org/web/20081015000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUrza%5D+%5BTower%5D) 5 [Forest](https://web.archive.org/web/20081015000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 5 [Plains](https://web.archive.org/web/20081015000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 2 [Island](https://web.archive.org/web/20081015000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 4 [Sakura-Tribe Elder](https://web.archive.org/web/20081015000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSakura-Tribe%5D+%5BElder%5D) 4 [Angelsong](https://web.archive.org/web/20081015000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAngelsong%5D) 4 [Prismatic Lens](https://web.archive.org/web/20081015000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPrismatic%5D+%5BLens%5D) 
-
-##### Uncommon (7)
-
-4 [Isochron Scepter](https://web.archive.org/web/20081015000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsochron%5D+%5BScepter%5D) 3 [Dawn Charm](https://web.archive.org/web/20081015000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDawn%5D+%5BCharm%5D) 
-
-##### Rare (15)
-
-4 [Research // Development](https://web.archive.org/web/20081015000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BResearch%5D+%5B&%5D+%5BDevelopment%5D) 4 [Wrath of God](https://web.archive.org/web/20081015000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWrath%5D+%5Bof%5D+%5BGod%5D) 4 [Wheel of Sun and Moon](https://web.archive.org/web/20081015000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWheel%5D+%5Bof%5D+%5BSun%5D+%5Band%5D+%5BMoon%5D) 3 [Invincible Hymn](https://web.archive.org/web/20081015000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInvincible%5D+%5BHymn%5D) 
-
-##### Mythic (3)
-
-3 [Primal Command](https://web.archive.org/web/20081015000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPrimal%5D+%5BCommand%5D) 
-
-61 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Urza%27s+Mine)
-
-[Deal Another Hand](https://web.archive.org/web/20081015000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Research+%2F%2F+Development)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Wheel+of+Sun+and+Moon)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Invincible+Hymn)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Invincible+Hymn)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Urza%27s+Power+Plant)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Urza%27s+Power+Plant)
-
-a:16:{i:0;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Urza's Mine";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Urza's Power Plant";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Urza's Tower";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"5";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Forest";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"5";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Plains";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Island";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Sakura-Tribe Elder";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Isochron Scepter";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:23:"Research // Development";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Wrath of God";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Angelsong";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Prismatic Lens";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:21:"Wheel of Sun and Moon";s:22:"field\_card\_image\_front";a:0:{}}}i:13;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Invincible Hymn";s:22:"field\_card\_image\_front";a:0:{}}}i:14;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Dawn Charm";s:22:"field\_card\_image\_front";a:0:{}}}i:15;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Primal Command";s:22:"field\_card\_image\_front";a:0:{}}}} 
+<section class="archive-deck" data-deck id="look_at_me_im_abusing_rampd">
+<h2>Look at Me, I'm Abusing R&amp;D!</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (61)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSakura-Tribe%5D+%5BElder%5D">Sakura-Tribe Elder</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (10)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWrath%5D+%5Bof%5D+%5BGod%5D">Wrath of God</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInvincible%5D+%5BHymn%5D">Invincible Hymn</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPrimal%5D+%5BCommand%5D">Primal Command</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (11)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BResearch%5D+%5B&amp;%5D+%5BDevelopment%5D">Research // Development</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAngelsong%5D">Angelsong</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDawn%5D+%5BCharm%5D">Dawn Charm</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (8)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsochron%5D+%5BScepter%5D">Isochron Scepter</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPrismatic%5D+%5BLens%5D">Prismatic Lens</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWheel%5D+%5Bof%5D+%5BSun%5D+%5Band%5D+%5BMoon%5D">Wheel of Sun and Moon</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (24)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUrza%5D+%5BMine%5D">Urza's Mine</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUrza%5D+%5BPower%5D+%5BPlant%5D">Urza's Power Plant</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUrza%5D+%5BTower%5D">Urza's Tower</a></li>
+<li data-quantity="5"><span class="archive-deck-quantity">5</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D">Forest</a></li>
+<li data-quantity="5"><span class="archive-deck-quantity">5</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D">Plains</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D">Island</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
   
 
@@ -256,105 +209,59 @@ The next component for the deck came from a brief but entertaining email entitle
 
 Since I want to be tapping down nearly everything, I turned to [Deluge](https://web.archive.org/web/20081015000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Deluge) and [Murkfiend Liege](https://web.archive.org/web/20081015000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Murkfiend+Liege). [Deluge](https://web.archive.org/web/20081015000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Deluge) can lock down the board with a [Stoic Angel](https://web.archive.org/web/20081015000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stoic+Angel) in play, while the Liege pumps all your guys while making things very unfair for your opponent. Another unused but wacky creature from *Eventide* that I want to use here is [Crackleburr](https://web.archive.org/web/20081015000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Crackleburr). With it, untap two of your blue creatures to bounce the only untapped creature your opponent has.
 
-#### Stoicus Quietus
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (30)
-
-4 [Stoic Angel](https://web.archive.org/web/20081015000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStoic%5D+%5BAngel%5D) 4 [Silkbind Faerie](https://web.archive.org/web/20081015000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSilkbind%5D+%5BFaerie%5D) 4 [Dawnray Archer](https://web.archive.org/web/20081015000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDawnray%5D+%5BArcher%5D) 4 [Outrider of Jhess](https://web.archive.org/web/20081015000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOutrider%5D+%5Bof%5D+%5BJhess%5D) 4 [Jhessian Infiltrator](https://web.archive.org/web/20081015000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJhessian%5D+%5BInfiltrator%5D) 3 [Selkie Hedge-Mage](https://web.archive.org/web/20081015000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSelkie%5D+%5BHedge-Mage%5D) 2 [Murkfiend Liege](https://web.archive.org/web/20081015000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMurkfiend%5D+%5BLiege%5D) 2 [Crackleburr](https://web.archive.org/web/20081015000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrackleburr%5D) 2 [Topan Ascetic](https://web.archive.org/web/20081015000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTopan%5D+%5BAscetic%5D) 1 [Rafiq of the Many](https://web.archive.org/web/20081015000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRafiq%5D+%5Bof%5D+%5Bthe%5D+%5BMany%5D) 
-
-##### Sorcery (1)
-
-1 [Soul's Might](https://web.archive.org/web/20081015000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoul%5D+%5BMight%5D) 
-
-##### Instant (4)
-
-4 [Deluge](https://web.archive.org/web/20081015000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeluge%5D) 
-
-##### Artifact (1)
-
-1 [Quietus Spike](https://web.archive.org/web/20081015000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BQuietus%5D+%5BSpike%5D) 
-
-##### Land (24)
-
-8 [Island](https://web.archive.org/web/20081015000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 6 [Forest](https://web.archive.org/web/20081015000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 4 [Bant Panorama](https://web.archive.org/web/20081015000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBant%5D+%5BPanorama%5D) 4 [Seaside Citadel](https://web.archive.org/web/20081015000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeaside%5D+%5BCitadel%5D) 2 [Plains](https://web.archive.org/web/20081015000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 
-
-60 Cards 
-
-##### Blue (12)
-
-4 [Dawnray Archer](https://web.archive.org/web/20081015000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDawnray%5D+%5BArcher%5D) 4 [Outrider of Jhess](https://web.archive.org/web/20081015000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOutrider%5D+%5Bof%5D+%5BJhess%5D) 4 [Deluge](https://web.archive.org/web/20081015000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeluge%5D) 
-
-##### Green (3)
-
-2 [Topan Ascetic](https://web.archive.org/web/20081015000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTopan%5D+%5BAscetic%5D) 1 [Soul's Might](https://web.archive.org/web/20081015000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoul%5D+%5BMight%5D) 
-
-##### Multi colored (20)
-
-4 [Stoic Angel](https://web.archive.org/web/20081015000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStoic%5D+%5BAngel%5D) 4 [Silkbind Faerie](https://web.archive.org/web/20081015000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSilkbind%5D+%5BFaerie%5D) 4 [Jhessian Infiltrator](https://web.archive.org/web/20081015000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJhessian%5D+%5BInfiltrator%5D) 3 [Selkie Hedge-Mage](https://web.archive.org/web/20081015000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSelkie%5D+%5BHedge-Mage%5D) 2 [Murkfiend Liege](https://web.archive.org/web/20081015000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMurkfiend%5D+%5BLiege%5D) 2 [Crackleburr](https://web.archive.org/web/20081015000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrackleburr%5D) 1 [Rafiq of the Many](https://web.archive.org/web/20081015000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRafiq%5D+%5Bof%5D+%5Bthe%5D+%5BMany%5D) 
-
-##### Colorless (25)
-
-8 [Island](https://web.archive.org/web/20081015000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 6 [Forest](https://web.archive.org/web/20081015000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 4 [Bant Panorama](https://web.archive.org/web/20081015000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBant%5D+%5BPanorama%5D) 4 [Seaside Citadel](https://web.archive.org/web/20081015000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeaside%5D+%5BCitadel%5D) 2 [Plains](https://web.archive.org/web/20081015000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 1 [Quietus Spike](https://web.archive.org/web/20081015000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BQuietus%5D+%5BSpike%5D) 
-
-60 Cards 
-
-##### 2 (4)
-
-4 [Jhessian Infiltrator](https://web.archive.org/web/20081015000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJhessian%5D+%5BInfiltrator%5D) 
-
-##### 3 (20)
-
-4 [Silkbind Faerie](https://web.archive.org/web/20081015000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSilkbind%5D+%5BFaerie%5D) 4 [Dawnray Archer](https://web.archive.org/web/20081015000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDawnray%5D+%5BArcher%5D) 3 [Selkie Hedge-Mage](https://web.archive.org/web/20081015000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSelkie%5D+%5BHedge-Mage%5D) 2 [Crackleburr](https://web.archive.org/web/20081015000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrackleburr%5D) 2 [Topan Ascetic](https://web.archive.org/web/20081015000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTopan%5D+%5BAscetic%5D) 4 [Deluge](https://web.archive.org/web/20081015000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeluge%5D) 1 [Quietus Spike](https://web.archive.org/web/20081015000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BQuietus%5D+%5BSpike%5D) 
-
-##### 4 (9)
-
-4 [Stoic Angel](https://web.archive.org/web/20081015000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStoic%5D+%5BAngel%5D) 4 [Outrider of Jhess](https://web.archive.org/web/20081015000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOutrider%5D+%5Bof%5D+%5BJhess%5D) 1 [Rafiq of the Many](https://web.archive.org/web/20081015000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRafiq%5D+%5Bof%5D+%5Bthe%5D+%5BMany%5D) 
-
-##### 5 (3)
-
-2 [Murkfiend Liege](https://web.archive.org/web/20081015000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMurkfiend%5D+%5BLiege%5D) 1 [Soul's Might](https://web.archive.org/web/20081015000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoul%5D+%5BMight%5D) 
-
-36 Cards 
-
-##### Common (29)
-
-8 [Island](https://web.archive.org/web/20081015000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 6 [Forest](https://web.archive.org/web/20081015000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 4 [Bant Panorama](https://web.archive.org/web/20081015000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBant%5D+%5BPanorama%5D) 2 [Plains](https://web.archive.org/web/20081015000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 4 [Silkbind Faerie](https://web.archive.org/web/20081015000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSilkbind%5D+%5BFaerie%5D) 4 [Outrider of Jhess](https://web.archive.org/web/20081015000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOutrider%5D+%5Bof%5D+%5BJhess%5D) 1 [Soul's Might](https://web.archive.org/web/20081015000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoul%5D+%5BMight%5D) 
-
-##### Uncommon (21)
-
-4 [Seaside Citadel](https://web.archive.org/web/20081015000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeaside%5D+%5BCitadel%5D) 4 [Dawnray Archer](https://web.archive.org/web/20081015000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDawnray%5D+%5BArcher%5D) 4 [Jhessian Infiltrator](https://web.archive.org/web/20081015000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJhessian%5D+%5BInfiltrator%5D) 3 [Selkie Hedge-Mage](https://web.archive.org/web/20081015000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSelkie%5D+%5BHedge-Mage%5D) 2 [Topan Ascetic](https://web.archive.org/web/20081015000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTopan%5D+%5BAscetic%5D) 4 [Deluge](https://web.archive.org/web/20081015000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeluge%5D) 
-
-##### Rare (9)
-
-4 [Stoic Angel](https://web.archive.org/web/20081015000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStoic%5D+%5BAngel%5D) 2 [Murkfiend Liege](https://web.archive.org/web/20081015000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMurkfiend%5D+%5BLiege%5D) 2 [Crackleburr](https://web.archive.org/web/20081015000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrackleburr%5D) 1 [Quietus Spike](https://web.archive.org/web/20081015000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BQuietus%5D+%5BSpike%5D) 
-
-##### Mythic (1)
-
-1 [Rafiq of the Many](https://web.archive.org/web/20081015000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRafiq%5D+%5Bof%5D+%5Bthe%5D+%5BMany%5D) 
-
-60 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-
-[Deal Another Hand](https://web.archive.org/web/20081015000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Selkie+Hedge-Mage)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Selkie+Hedge-Mage)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Murkfiend+Liege)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Stoic+Angel)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Plains)
-
-a:18:{i:0;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"8";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Island";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"6";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Forest";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Bant Panorama";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Seaside Citadel";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Plains";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Stoic Angel";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Silkbind Faerie";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Dawnray Archer";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Outrider of Jhess";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Jhessian Infiltrator";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Selkie Hedge-Mage";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Murkfiend Liege";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Crackleburr";s:22:"field\_card\_image\_front";a:0:{}}}i:13;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Topan Ascetic";s:22:"field\_card\_image\_front";a:0:{}}}i:14;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Rafiq of the Many";s:22:"field\_card\_image\_front";a:0:{}}}i:15;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Deluge";s:22:"field\_card\_image\_front";a:0:{}}}i:16;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Soul's Might";s:22:"field\_card\_image\_front";a:0:{}}}i:17;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Quietus Spike";s:22:"field\_card\_image\_front";a:0:{}}}} 
+<section class="archive-deck" data-deck id="stoicus_quietus">
+<h2>Stoicus Quietus</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (30)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStoic%5D+%5BAngel%5D">Stoic Angel</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSilkbind%5D+%5BFaerie%5D">Silkbind Faerie</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDawnray%5D+%5BArcher%5D">Dawnray Archer</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOutrider%5D+%5Bof%5D+%5BJhess%5D">Outrider of Jhess</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJhessian%5D+%5BInfiltrator%5D">Jhessian Infiltrator</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSelkie%5D+%5BHedge-Mage%5D">Selkie Hedge-Mage</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMurkfiend%5D+%5BLiege%5D">Murkfiend Liege</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrackleburr%5D">Crackleburr</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTopan%5D+%5BAscetic%5D">Topan Ascetic</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRafiq%5D+%5Bof%5D+%5Bthe%5D+%5BMany%5D">Rafiq of the Many</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (1)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoul%5D+%5BMight%5D">Soul's Might</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeluge%5D">Deluge</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (1)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BQuietus%5D+%5BSpike%5D">Quietus Spike</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (24)</h4>
+<ul>
+<li data-quantity="8"><span class="archive-deck-quantity">8</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D">Island</a></li>
+<li data-quantity="6"><span class="archive-deck-quantity">6</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D">Forest</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBant%5D+%5BPanorama%5D">Bant Panorama</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeaside%5D+%5BCitadel%5D">Seaside Citadel</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D">Plains</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
   
 
@@ -376,109 +283,61 @@ At the time, *Shards of Alara* had not been completely spoiled, so Nate didn't h
 
 I decided to add some copies of [Pull from Eternity](https://web.archive.org/web/20081015000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pull+from+Eternity). With it, you can bring back [Seize the Day](https://web.archive.org/web/20081015000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Seize+the+Day) and other flashback spells, as well as have some straight-up removal with the aforementioned [Galepowder Mage](https://web.archive.org/web/20081015000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Galepowder+Mage).
 
-#### Eternal Exaltation
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (18)
-
-4 [Akrasan Squire](https://web.archive.org/web/20081015000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAkrasan%5D+%5BSquire%5D) 4 [Sigiled Paladin](https://web.archive.org/web/20081015000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSigiled%5D+%5BPaladin%5D) 3 [Hearthfire Hobgoblin](https://web.archive.org/web/20081015000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHearthfire%5D+%5BHobgoblin%5D) 4 [Battlegrace Angel](https://web.archive.org/web/20081015000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBattlegrace%5D+%5BAngel%5D) 3 [Galepowder Mage](https://web.archive.org/web/20081015000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGalepowder%5D+%5BMage%5D) 
-
-##### Sorcery (7)
-
-4 [Seize the Day](https://web.archive.org/web/20081015000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeize%5D+%5Bthe%5D+%5BDay%5D) 3 [Reckless Charge](https://web.archive.org/web/20081015000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReckless%5D+%5BCharge%5D) 
-
-##### Instant (6)
-
-4 [Lightning Helix](https://web.archive.org/web/20081015000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLightning%5D+%5BHelix%5D) 2 [Pull from Eternity](https://web.archive.org/web/20081015000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPull%5D+%5Bfrom%5D+%5BEternity%5D) 
-
-##### Artifact (4)
-
-4 [Wayfarer's Bauble](https://web.archive.org/web/20081015000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWayfarer%5D+%5BBauble%5D) 
-
-##### Enchantment (2)
-
-2 [Angelic Benediction](https://web.archive.org/web/20081015000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAngelic%5D+%5BBenediction%5D) 
-
-##### Land (23)
-
-11 [Plains](https://web.archive.org/web/20081015000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 6 [Mountain](https://web.archive.org/web/20081015000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 4 [Rugged Prairie](https://web.archive.org/web/20081015000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRugged%5D+%5BPrairie%5D) 2 [Sunhome, Fortress of the Legion](https://web.archive.org/web/20081015000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSunhome,%5D+%5BFortress%5D+%5Bof%5D+%5Bthe%5D+%5BLegion%5D) 
-
-60 Cards 
-
-##### White (19)
-
-4 [Akrasan Squire](https://web.archive.org/web/20081015000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAkrasan%5D+%5BSquire%5D) 4 [Sigiled Paladin](https://web.archive.org/web/20081015000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSigiled%5D+%5BPaladin%5D) 4 [Battlegrace Angel](https://web.archive.org/web/20081015000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBattlegrace%5D+%5BAngel%5D) 3 [Galepowder Mage](https://web.archive.org/web/20081015000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGalepowder%5D+%5BMage%5D) 2 [Pull from Eternity](https://web.archive.org/web/20081015000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPull%5D+%5Bfrom%5D+%5BEternity%5D) 2 [Angelic Benediction](https://web.archive.org/web/20081015000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAngelic%5D+%5BBenediction%5D) 
-
-##### Red (7)
-
-4 [Seize the Day](https://web.archive.org/web/20081015000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeize%5D+%5Bthe%5D+%5BDay%5D) 3 [Reckless Charge](https://web.archive.org/web/20081015000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReckless%5D+%5BCharge%5D) 
-
-##### Multi colored (7)
-
-3 [Hearthfire Hobgoblin](https://web.archive.org/web/20081015000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHearthfire%5D+%5BHobgoblin%5D) 4 [Lightning Helix](https://web.archive.org/web/20081015000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLightning%5D+%5BHelix%5D) 
-
-##### Colorless (27)
-
-11 [Plains](https://web.archive.org/web/20081015000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 6 [Mountain](https://web.archive.org/web/20081015000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 4 [Rugged Prairie](https://web.archive.org/web/20081015000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRugged%5D+%5BPrairie%5D) 2 [Sunhome, Fortress of the Legion](https://web.archive.org/web/20081015000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSunhome,%5D+%5BFortress%5D+%5Bof%5D+%5Bthe%5D+%5BLegion%5D) 4 [Wayfarer's Bauble](https://web.archive.org/web/20081015000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWayfarer%5D+%5BBauble%5D) 
-
-60 Cards 
-
-##### 1 (13)
-
-4 [Akrasan Squire](https://web.archive.org/web/20081015000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAkrasan%5D+%5BSquire%5D) 3 [Reckless Charge](https://web.archive.org/web/20081015000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReckless%5D+%5BCharge%5D) 4 [Wayfarer's Bauble](https://web.archive.org/web/20081015000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWayfarer%5D+%5BBauble%5D) 2 [Pull from Eternity](https://web.archive.org/web/20081015000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPull%5D+%5Bfrom%5D+%5BEternity%5D) 
-
-##### 2 (8)
-
-4 [Sigiled Paladin](https://web.archive.org/web/20081015000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSigiled%5D+%5BPaladin%5D) 4 [Lightning Helix](https://web.archive.org/web/20081015000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLightning%5D+%5BHelix%5D) 
-
-##### 3 (3)
-
-3 [Hearthfire Hobgoblin](https://web.archive.org/web/20081015000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHearthfire%5D+%5BHobgoblin%5D) 
-
-##### 4 (9)
-
-3 [Galepowder Mage](https://web.archive.org/web/20081015000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGalepowder%5D+%5BMage%5D) 4 [Seize the Day](https://web.archive.org/web/20081015000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeize%5D+%5Bthe%5D+%5BDay%5D) 2 [Angelic Benediction](https://web.archive.org/web/20081015000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAngelic%5D+%5BBenediction%5D) 
-
-##### 5 (4)
-
-4 [Battlegrace Angel](https://web.archive.org/web/20081015000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBattlegrace%5D+%5BAngel%5D) 
-
-37 Cards 
-
-##### Common (28)
-
-11 [Plains](https://web.archive.org/web/20081015000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 6 [Mountain](https://web.archive.org/web/20081015000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 4 [Akrasan Squire](https://web.archive.org/web/20081015000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAkrasan%5D+%5BSquire%5D) 3 [Reckless Charge](https://web.archive.org/web/20081015000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReckless%5D+%5BCharge%5D) 4 [Wayfarer's Bauble](https://web.archive.org/web/20081015000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWayfarer%5D+%5BBauble%5D) 
-
-##### Uncommon (13)
-
-2 [Sunhome, Fortress of the Legion](https://web.archive.org/web/20081015000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSunhome,%5D+%5BFortress%5D+%5Bof%5D+%5Bthe%5D+%5BLegion%5D) 4 [Sigiled Paladin](https://web.archive.org/web/20081015000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSigiled%5D+%5BPaladin%5D) 3 [Hearthfire Hobgoblin](https://web.archive.org/web/20081015000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHearthfire%5D+%5BHobgoblin%5D) 2 [Pull from Eternity](https://web.archive.org/web/20081015000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPull%5D+%5Bfrom%5D+%5BEternity%5D) 2 [Angelic Benediction](https://web.archive.org/web/20081015000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAngelic%5D+%5BBenediction%5D) 
-
-##### Rare (19)
-
-4 [Rugged Prairie](https://web.archive.org/web/20081015000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRugged%5D+%5BPrairie%5D) 4 [Battlegrace Angel](https://web.archive.org/web/20081015000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBattlegrace%5D+%5BAngel%5D) 3 [Galepowder Mage](https://web.archive.org/web/20081015000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGalepowder%5D+%5BMage%5D) 4 [Seize the Day](https://web.archive.org/web/20081015000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeize%5D+%5Bthe%5D+%5BDay%5D) 4 [Lightning Helix](https://web.archive.org/web/20081015000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLightning%5D+%5BHelix%5D) 
-
-60 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Plains)
-
-[Deal Another Hand](https://web.archive.org/web/20081015000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Plains)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Angelic+Benediction)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Wayfarer%27s+Bauble)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Pull+from+Eternity)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Seize+the+Day)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Plains)
-
-a:15:{i:0;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"11";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Plains";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"6";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Mountain";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Rugged Prairie";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:31:"Sunhome, Fortress of the Legion";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Akrasan Squire";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Sigiled Paladin";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Hearthfire Hobgoblin";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Battlegrace Angel";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Galepowder Mage";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Seize the Day";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Reckless Charge";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Lightning Helix";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Wayfarer's Bauble";s:22:"field\_card\_image\_front";a:0:{}}}i:13;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Pull from Eternity";s:22:"field\_card\_image\_front";a:0:{}}}i:14;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Angelic Benediction";s:22:"field\_card\_image\_front";a:0:{}}}} 
+<section class="archive-deck" data-deck id="eternal_exaltation">
+<h2>Eternal Exaltation</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (18)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAkrasan%5D+%5BSquire%5D">Akrasan Squire</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSigiled%5D+%5BPaladin%5D">Sigiled Paladin</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHearthfire%5D+%5BHobgoblin%5D">Hearthfire Hobgoblin</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBattlegrace%5D+%5BAngel%5D">Battlegrace Angel</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGalepowder%5D+%5BMage%5D">Galepowder Mage</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (7)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeize%5D+%5Bthe%5D+%5BDay%5D">Seize the Day</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReckless%5D+%5BCharge%5D">Reckless Charge</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (6)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLightning%5D+%5BHelix%5D">Lightning Helix</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPull%5D+%5Bfrom%5D+%5BEternity%5D">Pull from Eternity</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWayfarer%5D+%5BBauble%5D">Wayfarer's Bauble</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (2)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAngelic%5D+%5BBenediction%5D">Angelic Benediction</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (23)</h4>
+<ul>
+<li data-quantity="11"><span class="archive-deck-quantity">11</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D">Plains</a></li>
+<li data-quantity="6"><span class="archive-deck-quantity">6</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D">Mountain</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRugged%5D+%5BPrairie%5D">Rugged Prairie</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSunhome,%5D+%5BFortress%5D+%5Bof%5D+%5Bthe%5D+%5BLegion%5D">Sunhome, Fortress of the Legion</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
   
 

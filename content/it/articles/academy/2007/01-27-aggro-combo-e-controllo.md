@@ -685,7 +685,49 @@ Diamo un’occhiata ad alcuni esempi pratici dei tipi di mazzo.
 
 Questo è il mazzo aggro che ha giocato Paulo Vitor Damo da Rosa nei Top8 dei Campionati Mondiali di quest’anno.
 
-<table class="deck">&#10;<tbody><tr>&#10;<td></td>&#10;<td></td>&#10;<td></td>&#10;</tr>&#10;<tr>&#10;<td></td>&#10;<td>&#10;<table class="deckcontent">&#10;<tbody><tr>&#10;<td>&#10;<div>Boros Aggro - Paulo Vitor Damo da Rosa</div>&#10;<div>2006 World Championships Top 8 - Standard</div>&#10;</td>&#10;<td><a href="https://web.archive.org/web/20070127000000/http://www.wizards.com/magic/samplehand.asp?x=mtgcom/academy/22,0&amp;decknum=4"><img alt="View a sample hand of this deck" src="https://i.ormos.uk/89/ee/89eebd5ce5d06d74c9ba059ac0595ba3e248212a27cb4e6d0fedc5dfc936cb40.gif"></a></td>&#10;</tr>&#10;<tr>&#10;<td colspan="2">&#10;<table>&#10;<tbody><tr>&#10;<td colspan="3">&#10;<p>Main Deck</p>&#10;<p>60 cards&#10;                          </p>&#10;</td>&#10;</tr>&#10;<tr>&#10;<td>4 &#10;                            <a>Fonderia Sacra</a><br>4 &#10;                            <a>Forgia da Campo</a><br>3 &#10;                            <a>Lastricato di Trokair</a><br>2 &#10;                            <a>Miniera di Diamanti</a><br>2 &#10;                            <a>Montagne</a><br>3 &#10;                            <a>Pianure</a><br>3 &#10;                            <a>Presidio Boros</a><br><hr>21 lands</td>&#10;<td>4 &#10;                            <a>Cavaliere della Sacra Aureola</a><br>4 &#10;                            <a>Giavellottieri di Icatia</a><br>4 &#10;                            <a>Leoni della Savana</a><br>3 &#10;                            <a>Rusalka Ustionata</a><br>4 &#10;                            <a>Sacerdote Soltari</a><br>4 &#10;                            <a>Solifugo Gigante</a><br><hr>23 creatures</td>&#10;<td>4 &#10;                            <a>Ardere</a><br>4 &#10;                            <a>Martello Vulcanico</a><br>4 &#10;                            <a>Saetta Squarciante</a><br>4 &#10;                            <a>Spirale Fulminante</a><br><hr>16 other spells</td>&#10;</tr>&#10;</tbody></table>&#10;</td>&#10;</tr>&#10;</tbody></table>&#10;</td>&#10;<td></td>&#10;</tr>&#10;<tr>&#10;<td></td>&#10;<td></td>&#10;<td></td>&#10;</tr>&#10;</tbody></table>
+<section class="archive-deck" data-deck>
+<h2>Boros Aggro - Paulo Vitor Damo da Rosa</h2>
+<p class="archive-deck-subtitle">2006 World Championships Top 8 - Standard</p>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>21 lands</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Fonderia+Sacra">Fonderia Sacra</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Forgia+da+Campo">Forgia da Campo</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Lastricato+di+Trokair">Lastricato di Trokair</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Miniera+di+Diamanti">Miniera di Diamanti</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Montagne">Montagne</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Pianure">Pianure</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Presidio+Boros">Presidio Boros</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>23 creatures</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Cavaliere+della+Sacra+Aureola">Cavaliere della Sacra Aureola</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Giavellottieri+di+Icatia">Giavellottieri di Icatia</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Leoni+della+Savana">Leoni della Savana</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Rusalka+Ustionata">Rusalka Ustionata</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Sacerdote+Soltari">Sacerdote Soltari</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Solifugo+Gigante">Solifugo Gigante</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>16 other spells</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Ardere">Ardere</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Martello+Vulcanico">Martello Vulcanico</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Saetta+Squarciante">Saetta Squarciante</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Spirale+Fulminante">Spirale Fulminante</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
   
 
@@ -711,7 +753,54 @@ Quali sono alcuni aspetti che possiamo facilmente vedere da questo esempio di ma
 
 Questo è il mazzo aggro che ha giocato Tiago Chan nei Top8 dei Campionati Mondiali di quest’anno:
 
-<table class="deck">&#10;<tbody><tr>&#10;<td></td>&#10;<td></td>&#10;<td></td>&#10;</tr>&#10;<tr>&#10;<td></td>&#10;<td>&#10;<table class="deckcontent">&#10;<tbody><tr>&#10;<td>&#10;<div>Blue-White-Red Control - Tiago Chan</div>&#10;<div>2006 World Championships Top 8 - Standard</div>&#10;</td>&#10;<td><a href="https://web.archive.org/web/20070127000000/http://www.wizards.com/magic/samplehand.asp?x=mtgcom/academy/22,0&amp;decknum=5"><img alt="View a sample hand of this deck" src="https://i.ormos.uk/89/ee/89eebd5ce5d06d74c9ba059ac0595ba3e248212a27cb4e6d0fedc5dfc936cb40.gif"></a></td>&#10;</tr>&#10;<tr>&#10;<td colspan="2">&#10;<table>&#10;<tbody><tr>&#10;<td colspan="3">&#10;<p>Main Deck</p>&#10;<p>60 cards&#10;                          </p>&#10;</td>&#10;</tr>&#10;<tr>&#10;<td>2 &#10;                            <a>Barriera di Shiv</a><br>2 &#10;                            <a>Distese dell'Adarkar</a><br>2 &#10;                            <a>Ebollitori Izzet</a><br>1 &#10;                            <a>Fabbrica di Urza</a><br>3 &#10;                            <a>Fonderia Sacra</a><br>3 &#10;                            <a>Fontana Santificata</a><br>2 &#10;                            <a>Fumarie di Vapore</a><br>3 &#10;                            <a>Isole</a><br>2 &#10;                            <a>Lastricato di Trokair</a><br>1 &#10;                            <a>Pianure</a><br>2 &#10;                            <a>Presidio Boros</a><br><hr>23 lands</td>&#10;<td>4 &#10;                            <a>Angelo dei Fulmini</a><br>2 &#10;                            <a>Nibbio Infernale di Bogardan</a><br>4 &#10;                            <a>Ussaro di Corte</a><br><hr>10 creatures</td>&#10;<td>4 &#10;                            <a>Fuoco Demoniaco</a><br>4 &#10;                            <a>Ira di Dio</a><br>1 &#10;                            <a>Mesa Inviolabile</a><br>4 &#10;                            <a>Ricerca Compulsiva</a><br>4 &#10;                            <a>Rimandare</a><br>3 &#10;                            <a>Sigillo Azorius</a><br>3 &#10;                            <a>Sigillo Boros</a><br>4 &#10;                            <a>Spirale Fulminante</a><br><hr>27 other spells</td>&#10;</tr>&#10;</tbody></table>&#10;</td>&#10;</tr>&#10;</tbody></table>&#10;</td>&#10;<td></td>&#10;</tr>&#10;<tr>&#10;<td></td>&#10;<td></td>&#10;<td></td>&#10;</tr>&#10;</tbody></table>
+<section class="archive-deck" data-deck>
+<h2>Blue-White-Red Control - Tiago Chan</h2>
+<p class="archive-deck-subtitle">2006 World Championships Top 8 - Standard</p>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>23 lands</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Barriera+di+Shiv">Barriera di Shiv</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Distese+dell%27Adarkar">Distese dell'Adarkar</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Ebollitori+Izzet">Ebollitori Izzet</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Fabbrica+di+Urza">Fabbrica di Urza</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Fonderia+Sacra">Fonderia Sacra</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Fontana+Santificata">Fontana Santificata</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Fumarie+di+Vapore">Fumarie di Vapore</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Isole">Isole</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Lastricato+di+Trokair">Lastricato di Trokair</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Pianure">Pianure</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Presidio+Boros">Presidio Boros</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>10 creatures</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Angelo+dei+Fulmini">Angelo dei Fulmini</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Nibbio+Infernale+di+Bogardan">Nibbio Infernale di Bogardan</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Ussaro+di+Corte">Ussaro di Corte</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>27 other spells</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Fuoco+Demoniaco">Fuoco Demoniaco</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Ira+di+Dio">Ira di Dio</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Mesa+Inviolabile">Mesa Inviolabile</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Ricerca+Compulsiva">Ricerca Compulsiva</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Rimandare">Rimandare</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Sigillo+Azorius">Sigillo Azorius</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Sigillo+Boros">Sigillo Boros</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Spirale+Fulminante">Spirale Fulminante</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
   
 
@@ -737,7 +826,48 @@ Mentre il mazzo di Damo da Rosa gioca solo 21 terre, quello di Chan gioca 23 ter
 
 Questo è il mazzo combo con cui Makahito Mihara ha vinto i Campionati Mondiali di quest’anno.
 
-<table class="deck">&#10;<tbody><tr>&#10;<td></td>&#10;<td></td>&#10;<td></td>&#10;</tr>&#10;<tr>&#10;<td></td>&#10;<td>&#10;<table class="deckcontent">&#10;<tbody><tr>&#10;<td>&#10;<div>Dragonstorm Combo - Makahito Mihara</div>&#10;<div>2006 World Championships, 1st place - Standard</div>&#10;</td>&#10;<td><a href="https://web.archive.org/web/20070127000000/http://www.wizards.com/magic/samplehand.asp?x=mtgcom/academy/22,0&amp;decknum=6"><img alt="View a sample hand of this deck" src="https://i.ormos.uk/89/ee/89eebd5ce5d06d74c9ba059ac0595ba3e248212a27cb4e6d0fedc5dfc936cb40.gif"></a></td>&#10;</tr>&#10;<tr>&#10;<td colspan="2">&#10;<table>&#10;<tbody><tr>&#10;<td colspan="3">&#10;<p>Main Deck</p>&#10;<p>60 cards&#10;                          </p>&#10;</td>&#10;</tr>&#10;<tr>&#10;<td>4 &#10;                            <a>Barriera di Shiv</a><br>1 &#10;                            <a>Barriera Terrore delle Navi</a><br>4 &#10;                            <a>Fumarie di Vapore</a><br>8 &#10;                            <a>Isole</a><br>4 &#10;                            <a>Montagne</a><br>1 &#10;                            <a>Pozze Calciformi</a><br><hr>22 lands</td>&#10;<td>2 &#10;                            <a>Drago Braccato</a><br>4 &#10;                            <a>Nibbio Infernale di Bogardan</a><br><hr>6 creatures</td>&#10;<td>4 &#10;                            <a>Canzone Ribollente</a><br>4 &#10;                            <a>Dracotempesta</a><br>4 &#10;                            <a>Fiore di Loto</a><br>4 &#10;                            <a>Gigasonno</a><br>4 &#10;                            <a>Gioco di Prestigio</a><br>4 &#10;                            <a>Predire il Tempo</a><br>4 &#10;                            <a>Rimandare</a><br>4 &#10;                            <a>Rito della Fiamma</a><br><hr>32 other spells</td>&#10;</tr>&#10;</tbody></table>&#10;</td>&#10;</tr>&#10;</tbody></table>&#10;</td>&#10;<td></td>&#10;</tr>&#10;<tr>&#10;<td></td>&#10;<td></td>&#10;<td></td>&#10;</tr>&#10;</tbody></table>
+<section class="archive-deck" data-deck>
+<h2>Dragonstorm Combo - Makahito Mihara</h2>
+<p class="archive-deck-subtitle">2006 World Championships, 1st place - Standard</p>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>22 lands</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Barriera+di+Shiv">Barriera di Shiv</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Barriera+Terrore+delle+Navi">Barriera Terrore delle Navi</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Fumarie+di+Vapore">Fumarie di Vapore</a></li>
+<li data-quantity="8"><span class="archive-deck-quantity">8</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Isole">Isole</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Montagne">Montagne</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Pozze+Calciformi">Pozze Calciformi</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>6 creatures</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Drago+Braccato">Drago Braccato</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Nibbio+Infernale+di+Bogardan">Nibbio Infernale di Bogardan</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>32 other spells</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Canzone+Ribollente">Canzone Ribollente</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Dracotempesta">Dracotempesta</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Fiore+di+Loto">Fiore di Loto</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Gigasonno">Gigasonno</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Gioco+di+Prestigio">Gioco di Prestigio</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Predire+il+Tempo">Predire il Tempo</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Rimandare">Rimandare</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Rito+della+Fiamma">Rito della Fiamma</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
   
 

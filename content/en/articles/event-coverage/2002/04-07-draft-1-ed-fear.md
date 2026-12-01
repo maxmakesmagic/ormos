@@ -81,122 +81,85 @@ There were a lot of good cards and a lot of ways to build this deck. Personally,
 
 My prediction is that Fear will finish this draft pod with a 2-1 record. His deck is not perfect, but it is very solid and is capable of 3-0, but more likely to drop a match, winning the other two.
 
-#### Ed Fear
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (14)
-
-1 [Aquamoeba](https://web.archive.org/web/20020407000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAquamoeba%5D) 1 [Aven Windreader](https://web.archive.org/web/20020407000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAven%5D+%5BWindreader%5D) 1 [Cephalid Looter](https://web.archive.org/web/20020407000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCephalid%5D+%5BLooter%5D) 1 [Cephalid Sage](https://web.archive.org/web/20020407000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCephalid%5D+%5BSage%5D) 1 [Graceful Antelope](https://web.archive.org/web/20020407000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGraceful%5D+%5BAntelope%5D) 1 [Hallowed Healer](https://web.archive.org/web/20020407000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHallowed%5D+%5BHealer%5D) 1 [Militant Monk](https://web.archive.org/web/20020407000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMilitant%5D+%5BMonk%5D) 1 [Mystic Zealot](https://web.archive.org/web/20020407000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMystic%5D+%5BZealot%5D) 1 [Patrol Hound](https://web.archive.org/web/20020407000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPatrol%5D+%5BHound%5D) 1 [Phantatog](https://web.archive.org/web/20020407000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPhantatog%5D) 2 [Resilient Wanderer](https://web.archive.org/web/20020407000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BResilient%5D+%5BWanderer%5D) 1 [Skywing Aven](https://web.archive.org/web/20020407000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkywing%5D+%5BAven%5D) 1 [Pilgrim of Virtue](https://web.archive.org/web/20020407000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPilgrim%5D+%5Bof%5D+%5BVirtue%5D) 
-
-##### Instant (6)
-
-2 [Embolden](https://web.archive.org/web/20020407000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEmbolden%5D) 1 [Gallantry](https://web.archive.org/web/20020407000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGallantry%5D) 1 [Obsessive Search](https://web.archive.org/web/20020407000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BObsessive%5D+%5BSearch%5D) 2 [Shelter](https://web.archive.org/web/20020407000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShelter%5D) 
-
-##### Enchantment (2)
-
-1 [Compulsion](https://web.archive.org/web/20020407000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCompulsion%5D) 1 [Psionic Gift](https://web.archive.org/web/20020407000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPsionic%5D+%5BGift%5D) 
-
-##### Land (17)
-
-7 [Island](https://web.archive.org/web/20020407000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 10 [Plains](https://web.archive.org/web/20020407000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 
-
-##### Other (1)
-
-1 Kirtar’s Desire 
-
-40 Cards 
-
-##### Sideboard (21)
-
-1 [Abandoned Outpost](https://web.archive.org/web/20020407000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAbandoned%5D+%5BOutpost%5D) 2 [Balshan Collaborator](https://web.archive.org/web/20020407000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBalshan%5D+%5BCollaborator%5D) 1 [Carrion Rats](https://web.archive.org/web/20020407000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCarrion%5D+%5BRats%5D) 1 [Coffin Purge](https://web.archive.org/web/20020407000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCoffin%5D+%5BPurge%5D) 1 [Deluge](https://web.archive.org/web/20020407000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeluge%5D) 1 [Enslaved Dwarf](https://web.archive.org/web/20020407000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEnslaved%5D+%5BDwarf%5D) 1 [Filthy Cur](https://web.archive.org/web/20020407000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFilthy%5D+%5BCur%5D) 1 [Frantic Purification](https://web.archive.org/web/20020407000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFrantic%5D+%5BPurification%5D) 1 Immobilizing Link 1 Kamahl’s Desire 1 [Morbid Hunger](https://web.archive.org/web/20020407000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMorbid%5D+%5BHunger%5D) 2 [Pay No Heed](https://web.archive.org/web/20020407000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPay%5D+%5BNo%5D+%5BHeed%5D) 2 [Psychotic Haze](https://web.archive.org/web/20020407000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPsychotic%5D+%5BHaze%5D) 1 [Rites of Refusal](https://web.archive.org/web/20020407000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRites%5D+%5Bof%5D+%5BRefusal%5D) 1 [Painbringer](https://web.archive.org/web/20020407000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPainbringer%5D) 1 [Simplify](https://web.archive.org/web/20020407000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSimplify%5D) 1 [Tireless Tribe](https://web.archive.org/web/20020407000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTireless%5D+%5BTribe%5D) 1 [Tremble](https://web.archive.org/web/20020407000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTremble%5D) 
-
-##### White (17)
-
-1 [Graceful Antelope](https://web.archive.org/web/20020407000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGraceful%5D+%5BAntelope%5D) 1 [Hallowed Healer](https://web.archive.org/web/20020407000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHallowed%5D+%5BHealer%5D) 1 [Militant Monk](https://web.archive.org/web/20020407000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMilitant%5D+%5BMonk%5D) 1 [Mystic Zealot](https://web.archive.org/web/20020407000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMystic%5D+%5BZealot%5D) 1 [Patrol Hound](https://web.archive.org/web/20020407000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPatrol%5D+%5BHound%5D) 2 [Resilient Wanderer](https://web.archive.org/web/20020407000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BResilient%5D+%5BWanderer%5D) 2 [Embolden](https://web.archive.org/web/20020407000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEmbolden%5D) 1 [Gallantry](https://web.archive.org/web/20020407000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGallantry%5D) 1 [Pilgrim of Virtue](https://web.archive.org/web/20020407000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPilgrim%5D+%5Bof%5D+%5BVirtue%5D) 2 [Shelter](https://web.archive.org/web/20020407000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShelter%5D) 1 [Frantic Purification](https://web.archive.org/web/20020407000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFrantic%5D+%5BPurification%5D) 2 [Pay No Heed](https://web.archive.org/web/20020407000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPay%5D+%5BNo%5D+%5BHeed%5D) 1 [Tireless Tribe](https://web.archive.org/web/20020407000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTireless%5D+%5BTribe%5D) 
-
-##### Blue (12)
-
-1 [Aquamoeba](https://web.archive.org/web/20020407000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAquamoeba%5D) 1 [Aven Windreader](https://web.archive.org/web/20020407000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAven%5D+%5BWindreader%5D) 1 [Cephalid Looter](https://web.archive.org/web/20020407000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCephalid%5D+%5BLooter%5D) 1 [Cephalid Sage](https://web.archive.org/web/20020407000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCephalid%5D+%5BSage%5D) 1 [Skywing Aven](https://web.archive.org/web/20020407000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkywing%5D+%5BAven%5D) 1 [Compulsion](https://web.archive.org/web/20020407000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCompulsion%5D) 1 [Obsessive Search](https://web.archive.org/web/20020407000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BObsessive%5D+%5BSearch%5D) 1 [Psionic Gift](https://web.archive.org/web/20020407000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPsionic%5D+%5BGift%5D) 2 [Balshan Collaborator](https://web.archive.org/web/20020407000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBalshan%5D+%5BCollaborator%5D) 1 [Deluge](https://web.archive.org/web/20020407000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeluge%5D) 1 [Rites of Refusal](https://web.archive.org/web/20020407000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRites%5D+%5Bof%5D+%5BRefusal%5D) 
-
-##### Black (7)
-
-1 [Carrion Rats](https://web.archive.org/web/20020407000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCarrion%5D+%5BRats%5D) 1 [Coffin Purge](https://web.archive.org/web/20020407000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCoffin%5D+%5BPurge%5D) 1 [Filthy Cur](https://web.archive.org/web/20020407000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFilthy%5D+%5BCur%5D) 1 [Morbid Hunger](https://web.archive.org/web/20020407000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMorbid%5D+%5BHunger%5D) 2 [Psychotic Haze](https://web.archive.org/web/20020407000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPsychotic%5D+%5BHaze%5D) 1 [Painbringer](https://web.archive.org/web/20020407000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPainbringer%5D) 
-
-##### Red (2)
-
-1 [Enslaved Dwarf](https://web.archive.org/web/20020407000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEnslaved%5D+%5BDwarf%5D) 1 [Tremble](https://web.archive.org/web/20020407000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTremble%5D) 
-
-##### Green (1)
-
-1 [Simplify](https://web.archive.org/web/20020407000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSimplify%5D) 
-
-##### Multi colored (1)
-
-1 [Phantatog](https://web.archive.org/web/20020407000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPhantatog%5D) 
-
-##### Colorless (21)
-
-1 Kirtar’s Desire 7 [Island](https://web.archive.org/web/20020407000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 10 [Plains](https://web.archive.org/web/20020407000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 1 [Abandoned Outpost](https://web.archive.org/web/20020407000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAbandoned%5D+%5BOutpost%5D) 1 Immobilizing Link 1 Kamahl’s Desire 
-
-61 Cards 
-
-##### 1 (8)
-
-1 [Obsessive Search](https://web.archive.org/web/20020407000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BObsessive%5D+%5BSearch%5D) 1 [Carrion Rats](https://web.archive.org/web/20020407000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCarrion%5D+%5BRats%5D) 1 [Coffin Purge](https://web.archive.org/web/20020407000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCoffin%5D+%5BPurge%5D) 1 [Enslaved Dwarf](https://web.archive.org/web/20020407000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEnslaved%5D+%5BDwarf%5D) 2 [Pay No Heed](https://web.archive.org/web/20020407000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPay%5D+%5BNo%5D+%5BHeed%5D) 1 [Simplify](https://web.archive.org/web/20020407000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSimplify%5D) 1 [Tireless Tribe](https://web.archive.org/web/20020407000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTireless%5D+%5BTribe%5D) 
-
-##### 2 (10)
-
-1 [Aquamoeba](https://web.archive.org/web/20020407000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAquamoeba%5D) 1 [Patrol Hound](https://web.archive.org/web/20020407000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPatrol%5D+%5BHound%5D) 1 [Compulsion](https://web.archive.org/web/20020407000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCompulsion%5D) 1 [Gallantry](https://web.archive.org/web/20020407000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGallantry%5D) 1 [Psionic Gift](https://web.archive.org/web/20020407000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPsionic%5D+%5BGift%5D) 2 [Shelter](https://web.archive.org/web/20020407000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShelter%5D) 1 [Filthy Cur](https://web.archive.org/web/20020407000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFilthy%5D+%5BCur%5D) 1 [Rites of Refusal](https://web.archive.org/web/20020407000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRites%5D+%5Bof%5D+%5BRefusal%5D) 1 [Tremble](https://web.archive.org/web/20020407000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTremble%5D) 
-
-##### 3 (10)
-
-1 [Cephalid Looter](https://web.archive.org/web/20020407000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCephalid%5D+%5BLooter%5D) 1 [Hallowed Healer](https://web.archive.org/web/20020407000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHallowed%5D+%5BHealer%5D) 1 [Militant Monk](https://web.archive.org/web/20020407000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMilitant%5D+%5BMonk%5D) 1 [Phantatog](https://web.archive.org/web/20020407000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPhantatog%5D) 1 [Skywing Aven](https://web.archive.org/web/20020407000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkywing%5D+%5BAven%5D) 2 [Embolden](https://web.archive.org/web/20020407000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEmbolden%5D) 1 [Pilgrim of Virtue](https://web.archive.org/web/20020407000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPilgrim%5D+%5Bof%5D+%5BVirtue%5D) 1 [Deluge](https://web.archive.org/web/20020407000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeluge%5D) 1 [Frantic Purification](https://web.archive.org/web/20020407000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFrantic%5D+%5BPurification%5D) 
-
-##### 4 (10)
-
-1 [Cephalid Sage](https://web.archive.org/web/20020407000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCephalid%5D+%5BSage%5D) 1 [Graceful Antelope](https://web.archive.org/web/20020407000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGraceful%5D+%5BAntelope%5D) 1 [Mystic Zealot](https://web.archive.org/web/20020407000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMystic%5D+%5BZealot%5D) 2 [Resilient Wanderer](https://web.archive.org/web/20020407000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BResilient%5D+%5BWanderer%5D) 2 [Balshan Collaborator](https://web.archive.org/web/20020407000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBalshan%5D+%5BCollaborator%5D) 2 [Psychotic Haze](https://web.archive.org/web/20020407000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPsychotic%5D+%5BHaze%5D) 1 [Painbringer](https://web.archive.org/web/20020407000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPainbringer%5D) 
-
-##### 5 (1)
-
-1 [Aven Windreader](https://web.archive.org/web/20020407000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAven%5D+%5BWindreader%5D) 
-
-##### 6 (1)
-
-1 [Morbid Hunger](https://web.archive.org/web/20020407000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMorbid%5D+%5BHunger%5D) 
-
-40 Cards 
-
-##### Common (49)
-
-1 [Aquamoeba](https://web.archive.org/web/20020407000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAquamoeba%5D) 1 [Aven Windreader](https://web.archive.org/web/20020407000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAven%5D+%5BWindreader%5D) 1 [Cephalid Looter](https://web.archive.org/web/20020407000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCephalid%5D+%5BLooter%5D) 1 [Hallowed Healer](https://web.archive.org/web/20020407000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHallowed%5D+%5BHealer%5D) 1 [Militant Monk](https://web.archive.org/web/20020407000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMilitant%5D+%5BMonk%5D) 1 [Patrol Hound](https://web.archive.org/web/20020407000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPatrol%5D+%5BHound%5D) 1 [Skywing Aven](https://web.archive.org/web/20020407000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkywing%5D+%5BAven%5D) 2 [Embolden](https://web.archive.org/web/20020407000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEmbolden%5D) 1 Kirtar’s Desire 1 [Obsessive Search](https://web.archive.org/web/20020407000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BObsessive%5D+%5BSearch%5D) 1 [Pilgrim of Virtue](https://web.archive.org/web/20020407000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPilgrim%5D+%5Bof%5D+%5BVirtue%5D) 1 [Psionic Gift](https://web.archive.org/web/20020407000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPsionic%5D+%5BGift%5D) 2 [Shelter](https://web.archive.org/web/20020407000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShelter%5D) 7 [Island](https://web.archive.org/web/20020407000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 10 [Plains](https://web.archive.org/web/20020407000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 1 [Abandoned Outpost](https://web.archive.org/web/20020407000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAbandoned%5D+%5BOutpost%5D) 1 [Carrion Rats](https://web.archive.org/web/20020407000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCarrion%5D+%5BRats%5D) 1 [Coffin Purge](https://web.archive.org/web/20020407000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCoffin%5D+%5BPurge%5D) 1 [Enslaved Dwarf](https://web.archive.org/web/20020407000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEnslaved%5D+%5BDwarf%5D) 1 [Filthy Cur](https://web.archive.org/web/20020407000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFilthy%5D+%5BCur%5D) 1 [Frantic Purification](https://web.archive.org/web/20020407000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFrantic%5D+%5BPurification%5D) 1 Immobilizing Link 1 Kamahl’s Desire 1 [Morbid Hunger](https://web.archive.org/web/20020407000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMorbid%5D+%5BHunger%5D) 2 [Pay No Heed](https://web.archive.org/web/20020407000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPay%5D+%5BNo%5D+%5BHeed%5D) 2 [Psychotic Haze](https://web.archive.org/web/20020407000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPsychotic%5D+%5BHaze%5D) 1 [Rites of Refusal](https://web.archive.org/web/20020407000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRites%5D+%5Bof%5D+%5BRefusal%5D) 1 [Simplify](https://web.archive.org/web/20020407000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSimplify%5D) 1 [Tireless Tribe](https://web.archive.org/web/20020407000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTireless%5D+%5BTribe%5D) 1 [Tremble](https://web.archive.org/web/20020407000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTremble%5D) 
-
-##### Uncommon (11)
-
-1 [Cephalid Sage](https://web.archive.org/web/20020407000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCephalid%5D+%5BSage%5D) 1 [Mystic Zealot](https://web.archive.org/web/20020407000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMystic%5D+%5BZealot%5D) 1 [Phantatog](https://web.archive.org/web/20020407000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPhantatog%5D) 2 [Resilient Wanderer](https://web.archive.org/web/20020407000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BResilient%5D+%5BWanderer%5D) 1 [Compulsion](https://web.archive.org/web/20020407000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCompulsion%5D) 1 [Gallantry](https://web.archive.org/web/20020407000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGallantry%5D) 2 [Balshan Collaborator](https://web.archive.org/web/20020407000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBalshan%5D+%5BCollaborator%5D) 1 [Deluge](https://web.archive.org/web/20020407000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeluge%5D) 1 [Painbringer](https://web.archive.org/web/20020407000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPainbringer%5D) 
-
-##### Rare (1)
-
-1 [Graceful Antelope](https://web.archive.org/web/20020407000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGraceful%5D+%5BAntelope%5D) 
-
-61 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Aquamoeba)
-
-[Deal Another Hand](https://web.archive.org/web/20020407000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Plains)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Embolden)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Hallowed+Healer)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Graceful+Antelope)
-
-a:40:{i:0;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Aquamoeba";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:1;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Aven Windreader";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:2;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Cephalid Looter";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:3;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Cephalid Sage";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:4;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Graceful Antelope";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:5;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Hallowed Healer";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:6;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Militant Monk";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:7;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Mystic Zealot";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:8;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Patrol Hound";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:9;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Phantatog";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:10;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Resilient Wanderer";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";}i:11;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Skywing Aven";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:12;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Compulsion";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"1";}i:13;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Embolden";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"2";}i:14;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Gallantry";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";}i:15;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":0:{}s:4:"type";s:5:"Other";s:10:"deck\_count";s:1:"1";}i:16;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Obsessive Search";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";}i:17;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Pilgrim of Virtue";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:18;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Psionic Gift";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"1";}i:19;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:7:"Shelter";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"2";}i:20;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Island";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"7";}i:21;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Plains";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"10";}i:22;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Abandoned Outpost";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";i:0;}i:23;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Balshan Collaborator";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";i:0;}i:24;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Carrion Rats";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";i:0;}i:25;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Coffin Purge";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";i:0;}i:26;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Deluge";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";i:0;}i:27;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Enslaved Dwarf";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";i:0;}i:28;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Filthy Cur";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";i:0;}i:29;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Frantic Purification";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";i:0;}i:30;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":0:{}s:4:"type";s:5:"Other";s:10:"deck\_count";i:0;}i:31;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":0:{}s:4:"type";s:5:"Other";s:10:"deck\_count";i:0;}i:32;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Morbid Hunger";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";i:0;}i:33;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Pay No Heed";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";i:0;}i:34;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Psychotic Haze";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";i:0;}i:35;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Rites of Refusal";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";i:0;}i:36;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Painbringer";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";i:0;}i:37;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Simplify";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";i:0;}i:38;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Tireless Tribe";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";i:0;}i:39;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:7:"Tremble";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";i:0;}}
+<section class="archive-deck" data-deck id="ed_fear">
+<h2>Ed Fear</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (40)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (14)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAquamoeba%5D">Aquamoeba</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAven%5D+%5BWindreader%5D">Aven Windreader</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCephalid%5D+%5BLooter%5D">Cephalid Looter</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCephalid%5D+%5BSage%5D">Cephalid Sage</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGraceful%5D+%5BAntelope%5D">Graceful Antelope</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHallowed%5D+%5BHealer%5D">Hallowed Healer</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMilitant%5D+%5BMonk%5D">Militant Monk</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMystic%5D+%5BZealot%5D">Mystic Zealot</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPatrol%5D+%5BHound%5D">Patrol Hound</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPhantatog%5D">Phantatog</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BResilient%5D+%5BWanderer%5D">Resilient Wanderer</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkywing%5D+%5BAven%5D">Skywing Aven</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPilgrim%5D+%5Bof%5D+%5BVirtue%5D">Pilgrim of Virtue</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (6)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEmbolden%5D">Embolden</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGallantry%5D">Gallantry</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BObsessive%5D+%5BSearch%5D">Obsessive Search</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShelter%5D">Shelter</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (2)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCompulsion%5D">Compulsion</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPsionic%5D+%5BGift%5D">Psionic Gift</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (17)</h4>
+<ul>
+<li data-quantity="7"><span class="archive-deck-quantity">7</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D">Island</a></li>
+<li data-quantity="10"><span class="archive-deck-quantity">10</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D">Plains</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Other (1)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Kirtar%E2%80%99s+Desire">Kirtar’s Desire</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (21)</h3>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAbandoned%5D+%5BOutpost%5D">Abandoned Outpost</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBalshan%5D+%5BCollaborator%5D">Balshan Collaborator</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCarrion%5D+%5BRats%5D">Carrion Rats</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCoffin%5D+%5BPurge%5D">Coffin Purge</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeluge%5D">Deluge</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEnslaved%5D+%5BDwarf%5D">Enslaved Dwarf</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFilthy%5D+%5BCur%5D">Filthy Cur</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFrantic%5D+%5BPurification%5D">Frantic Purification</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Immobilizing+Link">Immobilizing Link</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Kamahl%E2%80%99s+Desire">Kamahl’s Desire</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMorbid%5D+%5BHunger%5D">Morbid Hunger</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPay%5D+%5BNo%5D+%5BHeed%5D">Pay No Heed</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPsychotic%5D+%5BHaze%5D">Psychotic Haze</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRites%5D+%5Bof%5D+%5BRefusal%5D">Rites of Refusal</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPainbringer%5D">Painbringer</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSimplify%5D">Simplify</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTireless%5D+%5BTribe%5D">Tireless Tribe</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTremble%5D">Tremble</a></li>
+</ul>
+</div>
+</div>
+</div>
+</section>

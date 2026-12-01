@@ -124,301 +124,156 @@ Now that I've talked to you about what Flamewake Phoenix can do in theory, it's 
 
 The first one is the baseline mono-red aggressive deck that we had, fitting the Phoenixes in to see how they would play in that strategy.
 
-#### Mono-Red Beatdown by Tim Aten
-
-##### 
-
- ![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Planeswalker (2)
-
-2 [Sarkhan, the Dragonspeaker](https://web.archive.org/web/20150102000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSarkhan,%5D+%5Bthe%5D+%5BDragonspeaker%5D) 
-
-##### Creature (25)
-
-4 [Firedrinker Satyr](https://web.archive.org/web/20150102000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFiredrinker%5D+%5BSatyr%5D) 4 [Frenzied Goblin](https://web.archive.org/web/20150102000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFrenzied%5D+%5BGoblin%5D) 4 [War-Name Aspirant](https://web.archive.org/web/20150102000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWar-Name%5D+%5BAspirant%5D) 4 [Borderland Marauder](https://web.archive.org/web/20150102000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBorderland%5D+%5BMarauder%5D) 4 [Flamewake Phoenix](https://web.archive.org/web/20150102000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlamewake%5D+%5BPhoenix%5D) 2 [Vaultbreaker](https://web.archive.org/web/20150102000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVaultbreaker%5D) 3 [Ashcloud Phoenix](https://web.archive.org/web/20150102000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAshcloud%5D+%5BPhoenix%5D) 
-
-##### Instant (10)
-
-4 [Lightning Strike](https://web.archive.org/web/20150102000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLightning%5D+%5BStrike%5D) 3 [Searing Blood](https://web.archive.org/web/20150102000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSearing%5D+%5BBlood%5D) 3 [Stoke the Flames](https://web.archive.org/web/20150102000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStoke%5D+%5Bthe%5D+%5BFlames%5D) 
-
-##### Land (23)
-
-23 [Mountain](https://web.archive.org/web/20150102000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 
-
-60 Cards 
-
-##### Red (37)
-
-4 [Firedrinker Satyr](https://web.archive.org/web/20150102000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFiredrinker%5D+%5BSatyr%5D) 4 [Frenzied Goblin](https://web.archive.org/web/20150102000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFrenzied%5D+%5BGoblin%5D) 4 [War-Name Aspirant](https://web.archive.org/web/20150102000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWar-Name%5D+%5BAspirant%5D) 4 [Borderland Marauder](https://web.archive.org/web/20150102000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBorderland%5D+%5BMarauder%5D) 4 [Flamewake Phoenix](https://web.archive.org/web/20150102000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlamewake%5D+%5BPhoenix%5D) 2 [Vaultbreaker](https://web.archive.org/web/20150102000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVaultbreaker%5D) 3 [Ashcloud Phoenix](https://web.archive.org/web/20150102000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAshcloud%5D+%5BPhoenix%5D) 4 [Lightning Strike](https://web.archive.org/web/20150102000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLightning%5D+%5BStrike%5D) 3 [Searing Blood](https://web.archive.org/web/20150102000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSearing%5D+%5BBlood%5D) 3 [Stoke the Flames](https://web.archive.org/web/20150102000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStoke%5D+%5Bthe%5D+%5BFlames%5D) 2 [Sarkhan, the Dragonspeaker](https://web.archive.org/web/20150102000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSarkhan,%5D+%5Bthe%5D+%5BDragonspeaker%5D) 
-
-##### Colorless (23)
-
-23 [Mountain](https://web.archive.org/web/20150102000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 
-
-60 Cards 
-
-##### 1 (8)
-
-4 [Firedrinker Satyr](https://web.archive.org/web/20150102000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFiredrinker%5D+%5BSatyr%5D) 4 [Frenzied Goblin](https://web.archive.org/web/20150102000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFrenzied%5D+%5BGoblin%5D) 
-
-##### 2 (15)
-
-4 [War-Name Aspirant](https://web.archive.org/web/20150102000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWar-Name%5D+%5BAspirant%5D) 4 [Borderland Marauder](https://web.archive.org/web/20150102000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBorderland%5D+%5BMarauder%5D) 4 [Lightning Strike](https://web.archive.org/web/20150102000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLightning%5D+%5BStrike%5D) 3 [Searing Blood](https://web.archive.org/web/20150102000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSearing%5D+%5BBlood%5D) 
-
-##### 3 (4)
-
-4 [Flamewake Phoenix](https://web.archive.org/web/20150102000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlamewake%5D+%5BPhoenix%5D) 
-
-##### 4 (8)
-
-2 [Vaultbreaker](https://web.archive.org/web/20150102000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVaultbreaker%5D) 3 [Ashcloud Phoenix](https://web.archive.org/web/20150102000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAshcloud%5D+%5BPhoenix%5D) 3 [Stoke the Flames](https://web.archive.org/web/20150102000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStoke%5D+%5Bthe%5D+%5BFlames%5D) 
-
-##### 5 (2)
-
-2 [Sarkhan, the Dragonspeaker](https://web.archive.org/web/20150102000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSarkhan,%5D+%5Bthe%5D+%5BDragonspeaker%5D) 
-
-37 Cards 
-
-##### Common (31)
-
-4 [Borderland Marauder](https://web.archive.org/web/20150102000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBorderland%5D+%5BMarauder%5D) 4 [Lightning Strike](https://web.archive.org/web/20150102000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLightning%5D+%5BStrike%5D) 23 [Mountain](https://web.archive.org/web/20150102000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 
-
-##### Uncommon (16)
-
-4 [Frenzied Goblin](https://web.archive.org/web/20150102000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFrenzied%5D+%5BGoblin%5D) 4 [War-Name Aspirant](https://web.archive.org/web/20150102000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWar-Name%5D+%5BAspirant%5D) 2 [Vaultbreaker](https://web.archive.org/web/20150102000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVaultbreaker%5D) 3 [Searing Blood](https://web.archive.org/web/20150102000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSearing%5D+%5BBlood%5D) 3 [Stoke the Flames](https://web.archive.org/web/20150102000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStoke%5D+%5Bthe%5D+%5BFlames%5D) 
-
-##### Rare (8)
-
-4 [Firedrinker Satyr](https://web.archive.org/web/20150102000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFiredrinker%5D+%5BSatyr%5D) 4 [Flamewake Phoenix](https://web.archive.org/web/20150102000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlamewake%5D+%5BPhoenix%5D) 
-
-##### Mythic (5)
-
-3 [Ashcloud Phoenix](https://web.archive.org/web/20150102000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAshcloud%5D+%5BPhoenix%5D) 2 [Sarkhan, the Dragonspeaker](https://web.archive.org/web/20150102000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSarkhan,%5D+%5Bthe%5D+%5BDragonspeaker%5D) 
-
-60 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Firedrinker+Satyr)
-
-[Deal Another Hand](https://web.archive.org/web/20150102000000/http://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Flamewake+Phoenix)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Vaultbreaker)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=War-Name+Aspirant)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Lightning+Strike)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Frenzied+Goblin)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
+<section class="archive-deck" data-deck id="mono-red_beatdown_by_tim_aten">
+<h2>Mono-Red Beatdown by Tim Aten</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Planeswalker (2)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSarkhan,%5D+%5Bthe%5D+%5BDragonspeaker%5D">Sarkhan, the Dragonspeaker</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Creature (25)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFiredrinker%5D+%5BSatyr%5D">Firedrinker Satyr</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFrenzied%5D+%5BGoblin%5D">Frenzied Goblin</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWar-Name%5D+%5BAspirant%5D">War-Name Aspirant</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBorderland%5D+%5BMarauder%5D">Borderland Marauder</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlamewake%5D+%5BPhoenix%5D">Flamewake Phoenix</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVaultbreaker%5D">Vaultbreaker</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAshcloud%5D+%5BPhoenix%5D">Ashcloud Phoenix</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (10)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLightning%5D+%5BStrike%5D">Lightning Strike</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSearing%5D+%5BBlood%5D">Searing Blood</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStoke%5D+%5Bthe%5D+%5BFlames%5D">Stoke the Flames</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (23)</h4>
+<ul>
+<li data-quantity="23"><span class="archive-deck-quantity">23</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D">Mountain</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 But we don't try and make our cards fit only to an existing mold. We also want to try them out in decks that may not be working out very well in the real world and see how they would play there. One deck we've been trying to get to work for a while is Big Red—basically, a mono-red control deck that hasn't been a major tournament player in some years. The continued increase in red's midrange strategies and card drawing will hopefully get it to the point where it is viable, without the need for cards like [Wildfire](https://web.archive.org/web/20150102000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wildfire) or [Ensnaring Bridge](https://web.archive.org/web/20150102000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ensnaring+Bridge).
 
-#### Big Red by Ian Duke
-
-##### 
-
- ![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Planeswalker (5)
-
-2 [Chandra, Pyromaster](https://web.archive.org/web/20150102000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChandra,%5D+%5BPyromaster%5D) 3 [Sarkhan, the Dragonspeaker](https://web.archive.org/web/20150102000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSarkhan,%5D+%5Bthe%5D+%5BDragonspeaker%5D) 
-
-##### Creature (14)
-
-4 [Eidolon of the Great Revel](https://web.archive.org/web/20150102000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEidolon%5D+%5Bof%5D+%5Bthe%5D+%5BGreat%5D+%5BRevel%5D) 4 [Flamewake Phoenix](https://web.archive.org/web/20150102000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlamewake%5D+%5BPhoenix%5D) 2 [Ashcloud Phoenix](https://web.archive.org/web/20150102000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAshcloud%5D+%5BPhoenix%5D) 2 [Stormbreath Dragon](https://web.archive.org/web/20150102000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStormbreath%5D+%5BDragon%5D) 2 [Soul of Shandalar](https://web.archive.org/web/20150102000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoul%5D+%5Bof%5D+%5BShandalar%5D) 
-
-##### Sorcery (6)
-
-2 [Tormenting Voice](https://web.archive.org/web/20150102000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTormenting%5D+%5BVoice%5D) 4 [Crater's Claws](https://web.archive.org/web/20150102000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrater%5D+%5BClaws%5D) 
-
-##### Instant (7)
-
-2 [Searing Blood](https://web.archive.org/web/20150102000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSearing%5D+%5BBlood%5D) 4 [Lightning Strike](https://web.archive.org/web/20150102000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLightning%5D+%5BStrike%5D) 1 [Fated Conflagration](https://web.archive.org/web/20150102000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFated%5D+%5BConflagration%5D) 
-
-##### Enchantment (3)
-
-3 [Outpost Siege](https://web.archive.org/web/20150102000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOutpost%5D+%5BSiege%5D) 
-
-##### Land (25)
-
-25 [Mountain](https://web.archive.org/web/20150102000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 
-
-60 Cards 
-
-##### Red (35)
-
-2 [Searing Blood](https://web.archive.org/web/20150102000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSearing%5D+%5BBlood%5D) 2 [Tormenting Voice](https://web.archive.org/web/20150102000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTormenting%5D+%5BVoice%5D) 4 [Lightning Strike](https://web.archive.org/web/20150102000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLightning%5D+%5BStrike%5D) 4 [Eidolon of the Great Revel](https://web.archive.org/web/20150102000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEidolon%5D+%5Bof%5D+%5Bthe%5D+%5BGreat%5D+%5BRevel%5D) 4 [Flamewake Phoenix](https://web.archive.org/web/20150102000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlamewake%5D+%5BPhoenix%5D) 2 [Chandra, Pyromaster](https://web.archive.org/web/20150102000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChandra,%5D+%5BPyromaster%5D) 3 [Outpost Siege](https://web.archive.org/web/20150102000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOutpost%5D+%5BSiege%5D) 1 [Fated Conflagration](https://web.archive.org/web/20150102000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFated%5D+%5BConflagration%5D) 4 [Crater's Claws](https://web.archive.org/web/20150102000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrater%5D+%5BClaws%5D) 2 [Ashcloud Phoenix](https://web.archive.org/web/20150102000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAshcloud%5D+%5BPhoenix%5D) 2 [Stormbreath Dragon](https://web.archive.org/web/20150102000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStormbreath%5D+%5BDragon%5D) 3 [Sarkhan, the Dragonspeaker](https://web.archive.org/web/20150102000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSarkhan,%5D+%5Bthe%5D+%5BDragonspeaker%5D) 2 [Soul of Shandalar](https://web.archive.org/web/20150102000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoul%5D+%5Bof%5D+%5BShandalar%5D) 
-
-##### Colorless (25)
-
-25 [Mountain](https://web.archive.org/web/20150102000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 
-
-60 Cards 
-
-##### 1 (4)
-
-4 [Crater's Claws](https://web.archive.org/web/20150102000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrater%5D+%5BClaws%5D) 
-
-##### 2 (12)
-
-2 [Searing Blood](https://web.archive.org/web/20150102000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSearing%5D+%5BBlood%5D) 2 [Tormenting Voice](https://web.archive.org/web/20150102000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTormenting%5D+%5BVoice%5D) 4 [Lightning Strike](https://web.archive.org/web/20150102000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLightning%5D+%5BStrike%5D) 4 [Eidolon of the Great Revel](https://web.archive.org/web/20150102000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEidolon%5D+%5Bof%5D+%5Bthe%5D+%5BGreat%5D+%5BRevel%5D) 
-
-##### 3 (4)
-
-4 [Flamewake Phoenix](https://web.archive.org/web/20150102000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlamewake%5D+%5BPhoenix%5D) 
-
-##### 4 (8)
-
-2 [Chandra, Pyromaster](https://web.archive.org/web/20150102000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChandra,%5D+%5BPyromaster%5D) 3 [Outpost Siege](https://web.archive.org/web/20150102000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOutpost%5D+%5BSiege%5D) 1 [Fated Conflagration](https://web.archive.org/web/20150102000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFated%5D+%5BConflagration%5D) 2 [Ashcloud Phoenix](https://web.archive.org/web/20150102000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAshcloud%5D+%5BPhoenix%5D) 
-
-##### 5 (5)
-
-2 [Stormbreath Dragon](https://web.archive.org/web/20150102000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStormbreath%5D+%5BDragon%5D) 3 [Sarkhan, the Dragonspeaker](https://web.archive.org/web/20150102000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSarkhan,%5D+%5Bthe%5D+%5BDragonspeaker%5D) 
-
-##### 6 (2)
-
-2 [Soul of Shandalar](https://web.archive.org/web/20150102000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoul%5D+%5Bof%5D+%5BShandalar%5D) 
-
-35 Cards 
-
-##### Common (31)
-
-2 [Tormenting Voice](https://web.archive.org/web/20150102000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTormenting%5D+%5BVoice%5D) 4 [Lightning Strike](https://web.archive.org/web/20150102000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLightning%5D+%5BStrike%5D) 25 [Mountain](https://web.archive.org/web/20150102000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 
-
-##### Uncommon (2)
-
-2 [Searing Blood](https://web.archive.org/web/20150102000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSearing%5D+%5BBlood%5D) 
-
-##### Rare (16)
-
-4 [Eidolon of the Great Revel](https://web.archive.org/web/20150102000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEidolon%5D+%5Bof%5D+%5Bthe%5D+%5BGreat%5D+%5BRevel%5D) 4 [Flamewake Phoenix](https://web.archive.org/web/20150102000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlamewake%5D+%5BPhoenix%5D) 3 [Outpost Siege](https://web.archive.org/web/20150102000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOutpost%5D+%5BSiege%5D) 1 [Fated Conflagration](https://web.archive.org/web/20150102000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFated%5D+%5BConflagration%5D) 4 [Crater's Claws](https://web.archive.org/web/20150102000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrater%5D+%5BClaws%5D) 
-
-##### Mythic (11)
-
-2 [Chandra, Pyromaster](https://web.archive.org/web/20150102000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChandra,%5D+%5BPyromaster%5D) 2 [Ashcloud Phoenix](https://web.archive.org/web/20150102000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAshcloud%5D+%5BPhoenix%5D) 2 [Stormbreath Dragon](https://web.archive.org/web/20150102000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStormbreath%5D+%5BDragon%5D) 3 [Sarkhan, the Dragonspeaker](https://web.archive.org/web/20150102000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSarkhan,%5D+%5Bthe%5D+%5BDragonspeaker%5D) 2 [Soul of Shandalar](https://web.archive.org/web/20150102000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoul%5D+%5Bof%5D+%5BShandalar%5D) 
-
-60 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Searing+Blood)
-
-[Deal Another Hand](https://web.archive.org/web/20150102000000/http://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Lightning+Strike)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Tormenting+Voice)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Flamewake+Phoenix)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Eidolon+of+the+Great+Revel)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
+<section class="archive-deck" data-deck id="big_red_by_ian_duke">
+<h2>Big Red by Ian Duke</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Planeswalker (5)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChandra,%5D+%5BPyromaster%5D">Chandra, Pyromaster</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSarkhan,%5D+%5Bthe%5D+%5BDragonspeaker%5D">Sarkhan, the Dragonspeaker</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Creature (14)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEidolon%5D+%5Bof%5D+%5Bthe%5D+%5BGreat%5D+%5BRevel%5D">Eidolon of the Great Revel</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlamewake%5D+%5BPhoenix%5D">Flamewake Phoenix</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAshcloud%5D+%5BPhoenix%5D">Ashcloud Phoenix</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStormbreath%5D+%5BDragon%5D">Stormbreath Dragon</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoul%5D+%5Bof%5D+%5BShandalar%5D">Soul of Shandalar</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (6)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTormenting%5D+%5BVoice%5D">Tormenting Voice</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrater%5D+%5BClaws%5D">Crater's Claws</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (7)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSearing%5D+%5BBlood%5D">Searing Blood</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLightning%5D+%5BStrike%5D">Lightning Strike</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFated%5D+%5BConflagration%5D">Fated Conflagration</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (3)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOutpost%5D+%5BSiege%5D">Outpost Siege</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (25)</h4>
+<ul>
+<li data-quantity="25"><span class="archive-deck-quantity">25</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D">Mountain</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 This deck was trying out Phoenix in a deck that had ways to race an opponent, but wasn't just about getting in a few early creatures and finish them off with burn.
 
 Another interesting take made by Ian Duke was intended to take even more advantage of the Phoenix's ability to return from the graveyard.
 
-#### Blue-Red Spellheart Combo by Ian Duke
-
-##### 
-
- ![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (8)
-
-4 [Spellheart Chimera](https://web.archive.org/web/20150102000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpellheart%5D+%5BChimera%5D) 4 [Flamewake Phoenix](https://web.archive.org/web/20150102000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlamewake%5D+%5BPhoenix%5D) 
-
-##### Sorcery (16)
-
-4 [Taigam's Scheming](https://web.archive.org/web/20150102000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTaigam%5D+%5BScheming%5D) 4 [Tormenting Voice](https://web.archive.org/web/20150102000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTormenting%5D+%5BVoice%5D) 3 [Spite of Mogis](https://web.archive.org/web/20150102000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpite%5D+%5Bof%5D+%5BMogis%5D) 3 [Anger of the Gods](https://web.archive.org/web/20150102000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAnger%5D+%5Bof%5D+%5Bthe%5D+%5BGods%5D) 2 [Temporal Trespass](https://web.archive.org/web/20150102000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTemporal%5D+%5BTrespass%5D) 
-
-##### Instant (11)
-
-3 [Stubborn Denial](https://web.archive.org/web/20150102000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStubborn%5D+%5BDenial%5D) 3 [Steam Augury](https://web.archive.org/web/20150102000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSteam%5D+%5BAugury%5D) 4 [Lightning Strike](https://web.archive.org/web/20150102000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLightning%5D+%5BStrike%5D) 1 [Magma Jet](https://web.archive.org/web/20150102000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMagma%5D+%5BJet%5D) 
-
-##### Land (25)
-
-4 [Shivan Reef](https://web.archive.org/web/20150102000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShivan%5D+%5BReef%5D) 4 [Swiftwater Cliffs](https://web.archive.org/web/20150102000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwiftwater%5D+%5BCliffs%5D) 3 [Temple of Epiphany](https://web.archive.org/web/20150102000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTemple%5D+%5Bof%5D+%5BEpiphany%5D) 8 [Mountain](https://web.archive.org/web/20150102000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 6 [Island](https://web.archive.org/web/20150102000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 
-
-60 Cards 
-
-##### Blue (9)
-
-3 [Stubborn Denial](https://web.archive.org/web/20150102000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStubborn%5D+%5BDenial%5D) 4 [Taigam's Scheming](https://web.archive.org/web/20150102000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTaigam%5D+%5BScheming%5D) 2 [Temporal Trespass](https://web.archive.org/web/20150102000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTemporal%5D+%5BTrespass%5D) 
-
-##### Red (19)
-
-4 [Flamewake Phoenix](https://web.archive.org/web/20150102000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlamewake%5D+%5BPhoenix%5D) 4 [Lightning Strike](https://web.archive.org/web/20150102000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLightning%5D+%5BStrike%5D) 1 [Magma Jet](https://web.archive.org/web/20150102000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMagma%5D+%5BJet%5D) 4 [Tormenting Voice](https://web.archive.org/web/20150102000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTormenting%5D+%5BVoice%5D) 3 [Spite of Mogis](https://web.archive.org/web/20150102000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpite%5D+%5Bof%5D+%5BMogis%5D) 3 [Anger of the Gods](https://web.archive.org/web/20150102000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAnger%5D+%5Bof%5D+%5Bthe%5D+%5BGods%5D) 
-
-##### Multi colored (7)
-
-4 [Spellheart Chimera](https://web.archive.org/web/20150102000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpellheart%5D+%5BChimera%5D) 3 [Steam Augury](https://web.archive.org/web/20150102000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSteam%5D+%5BAugury%5D) 
-
-##### Colorless (25)
-
-4 [Shivan Reef](https://web.archive.org/web/20150102000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShivan%5D+%5BReef%5D) 4 [Swiftwater Cliffs](https://web.archive.org/web/20150102000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwiftwater%5D+%5BCliffs%5D) 3 [Temple of Epiphany](https://web.archive.org/web/20150102000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTemple%5D+%5Bof%5D+%5BEpiphany%5D) 8 [Mountain](https://web.archive.org/web/20150102000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 6 [Island](https://web.archive.org/web/20150102000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 
-
-60 Cards 
-
-##### 1 (6)
-
-3 [Stubborn Denial](https://web.archive.org/web/20150102000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStubborn%5D+%5BDenial%5D) 3 [Spite of Mogis](https://web.archive.org/web/20150102000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpite%5D+%5Bof%5D+%5BMogis%5D) 
-
-##### 2 (13)
-
-4 [Taigam's Scheming](https://web.archive.org/web/20150102000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTaigam%5D+%5BScheming%5D) 4 [Lightning Strike](https://web.archive.org/web/20150102000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLightning%5D+%5BStrike%5D) 1 [Magma Jet](https://web.archive.org/web/20150102000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMagma%5D+%5BJet%5D) 4 [Tormenting Voice](https://web.archive.org/web/20150102000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTormenting%5D+%5BVoice%5D) 
-
-##### 3 (11)
-
-4 [Spellheart Chimera](https://web.archive.org/web/20150102000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpellheart%5D+%5BChimera%5D) 4 [Flamewake Phoenix](https://web.archive.org/web/20150102000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlamewake%5D+%5BPhoenix%5D) 3 [Anger of the Gods](https://web.archive.org/web/20150102000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAnger%5D+%5Bof%5D+%5Bthe%5D+%5BGods%5D) 
-
-##### 4 (3)
-
-3 [Steam Augury](https://web.archive.org/web/20150102000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSteam%5D+%5BAugury%5D) 
-
-##### 11 (2)
-
-2 [Temporal Trespass](https://web.archive.org/web/20150102000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTemporal%5D+%5BTrespass%5D) 
-
-35 Cards 
-
-##### Common (30)
-
-4 [Taigam's Scheming](https://web.archive.org/web/20150102000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTaigam%5D+%5BScheming%5D) 4 [Lightning Strike](https://web.archive.org/web/20150102000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLightning%5D+%5BStrike%5D) 4 [Tormenting Voice](https://web.archive.org/web/20150102000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTormenting%5D+%5BVoice%5D) 4 [Swiftwater Cliffs](https://web.archive.org/web/20150102000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwiftwater%5D+%5BCliffs%5D) 8 [Mountain](https://web.archive.org/web/20150102000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 6 [Island](https://web.archive.org/web/20150102000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 
-
-##### Uncommon (11)
-
-4 [Spellheart Chimera](https://web.archive.org/web/20150102000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpellheart%5D+%5BChimera%5D) 3 [Stubborn Denial](https://web.archive.org/web/20150102000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStubborn%5D+%5BDenial%5D) 1 [Magma Jet](https://web.archive.org/web/20150102000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMagma%5D+%5BJet%5D) 3 [Spite of Mogis](https://web.archive.org/web/20150102000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpite%5D+%5Bof%5D+%5BMogis%5D) 
-
-##### Rare (17)
-
-4 [Flamewake Phoenix](https://web.archive.org/web/20150102000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlamewake%5D+%5BPhoenix%5D) 3 [Steam Augury](https://web.archive.org/web/20150102000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSteam%5D+%5BAugury%5D) 3 [Anger of the Gods](https://web.archive.org/web/20150102000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAnger%5D+%5Bof%5D+%5Bthe%5D+%5BGods%5D) 4 [Shivan Reef](https://web.archive.org/web/20150102000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShivan%5D+%5BReef%5D) 3 [Temple of Epiphany](https://web.archive.org/web/20150102000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTemple%5D+%5Bof%5D+%5BEpiphany%5D) 
-
-##### Mythic (2)
-
-2 [Temporal Trespass](https://web.archive.org/web/20150102000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTemporal%5D+%5BTrespass%5D) 
-
-60 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Spellheart+Chimera)
-
-[Deal Another Hand](https://web.archive.org/web/20150102000000/http://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Spellheart+Chimera)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Stubborn+Denial)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Taigam%27s+Scheming)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Spite+of+Mogis)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Temporal+Trespass)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
+<section class="archive-deck" data-deck id="blue-red_spellheart_combo_by_ian_duke">
+<h2>Blue-Red Spellheart Combo by Ian Duke</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (8)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpellheart%5D+%5BChimera%5D">Spellheart Chimera</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlamewake%5D+%5BPhoenix%5D">Flamewake Phoenix</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (16)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTaigam%5D+%5BScheming%5D">Taigam's Scheming</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTormenting%5D+%5BVoice%5D">Tormenting Voice</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpite%5D+%5Bof%5D+%5BMogis%5D">Spite of Mogis</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAnger%5D+%5Bof%5D+%5Bthe%5D+%5BGods%5D">Anger of the Gods</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTemporal%5D+%5BTrespass%5D">Temporal Trespass</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (11)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStubborn%5D+%5BDenial%5D">Stubborn Denial</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSteam%5D+%5BAugury%5D">Steam Augury</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLightning%5D+%5BStrike%5D">Lightning Strike</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMagma%5D+%5BJet%5D">Magma Jet</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (25)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShivan%5D+%5BReef%5D">Shivan Reef</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwiftwater%5D+%5BCliffs%5D">Swiftwater Cliffs</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTemple%5D+%5Bof%5D+%5BEpiphany%5D">Temple of Epiphany</a></li>
+<li data-quantity="8"><span class="archive-deck-quantity">8</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D">Mountain</a></li>
+<li data-quantity="6"><span class="archive-deck-quantity">6</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D">Island</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 The point of this deck was to use cards like [Steam Augury](https://web.archive.org/web/20150102000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Steam+Augury), [Tormenting Voice](https://web.archive.org/web/20150102000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tormenting+Voice), and [Taigam's Scheming](https://web.archive.org/web/20150102000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Taigam%27s+Scheming) to get a few Phoenixes into the graveyard, then cast a [Spellheart Chimera](https://web.archive.org/web/20150102000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spellheart+Chimera) to get them out of the yard and start hitting your opponent.
 

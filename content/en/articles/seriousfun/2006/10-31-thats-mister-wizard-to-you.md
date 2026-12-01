@@ -133,105 +133,69 @@ He just can't free himself of his addiction to Big Mana. It's a shame, really. Y
 
 This deck, strangely enough, does *not* feature the Urzatron. That's because it needs islands. Lots of them.
 
-#### Silly Wizards
-
-##### 
-
- ![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (25)
-
-2 [Daring Apprentice](https://web.archive.org/web/20061031000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDaring%5D+%5BApprentice%5D) 2 [Puppeteer](https://web.archive.org/web/20061031000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPuppeteer%5D) 3 [Azami, Lady of Scrolls](https://web.archive.org/web/20061031000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAzami,%5D+%5BLady%5D+%5Bof%5D+%5BScrolls%5D) 1 [Voidmage Prodigy](https://web.archive.org/web/20061031000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVoidmage%5D+%5BProdigy%5D) 2 [Nameless One](https://web.archive.org/web/20061031000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNameless%5D+%5BOne%5D) 3 [Jushi Apprentice](https://web.archive.org/web/20061031000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJushi%5D+%5BApprentice%5D) 2 [Kaho, Minamo Historian](https://web.archive.org/web/20061031000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKaho,%5D+%5BMinamo%5D+%5BHistorian%5D) 1 [Keeper of the Mind](https://web.archive.org/web/20061031000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKeeper%5D+%5Bof%5D+%5Bthe%5D+%5BMind%5D) 1 [Temporal Adept](https://web.archive.org/web/20061031000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTemporal%5D+%5BAdept%5D) 1 [Memnarch](https://web.archive.org/web/20061031000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMemnarch%5D) 2 [Uyo, Silent Prophet](https://web.archive.org/web/20061031000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUyo,%5D+%5BSilent%5D+%5BProphet%5D) 2 [Dimir Guildmage](https://web.archive.org/web/20061031000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDimir%5D+%5BGuildmage%5D) 1 [Vedalken Plotter](https://web.archive.org/web/20061031000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVedalken%5D+%5BPlotter%5D) 1 [Covert Operative](https://web.archive.org/web/20061031000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCovert%5D+%5BOperative%5D) 1 [Apprentice Wizard](https://web.archive.org/web/20061031000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BApprentice%5D+%5BWizard%5D) 
-
-##### Sorcery (3)
-
-2 [Ideas Unbound](https://web.archive.org/web/20061031000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIdeas%5D+%5BUnbound%5D) 1 [Volcanic Eruption](https://web.archive.org/web/20061031000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVolcanic%5D+%5BEruption%5D) 
-
-##### Instant (5)
-
-1 [Psychic Trance](https://web.archive.org/web/20061031000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPsychic%5D+%5BTrance%5D) 1 [Twincast](https://web.archive.org/web/20061031000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTwincast%5D) 1 [Spelljack](https://web.archive.org/web/20061031000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpelljack%5D) 1 [Hinder](https://web.archive.org/web/20061031000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHinder%5D) 1 [Stroke of Genius](https://web.archive.org/web/20061031000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStroke%5D+%5Bof%5D+%5BGenius%5D) 
-
-##### Artifact (3)
-
-2 [Konda's Banner](https://web.archive.org/web/20061031000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKonda%5D+%5BBanner%5D) 1 [Grinning Totem](https://web.archive.org/web/20061031000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrinning%5D+%5BTotem%5D) 
-
-##### Land (24)
-
-4 [Lonely Sandbar](https://web.archive.org/web/20061031000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLonely%5D+%5BSandbar%5D) 1 [Remote Isle](https://web.archive.org/web/20061031000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRemote%5D+%5BIsle%5D) 18 [Island](https://web.archive.org/web/20061031000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 1 [Minamo, School at Water's Edge](https://web.archive.org/web/20061031000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMinamo,%5D+%5BSchool%5D+%5Bat%5D+%5BWater%5D+%5BEdge%5D) 
-
-60 Cards 
-
-##### Blue (30)
-
-2 [Daring Apprentice](https://web.archive.org/web/20061031000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDaring%5D+%5BApprentice%5D) 2 [Puppeteer](https://web.archive.org/web/20061031000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPuppeteer%5D) 3 [Azami, Lady of Scrolls](https://web.archive.org/web/20061031000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAzami,%5D+%5BLady%5D+%5Bof%5D+%5BScrolls%5D) 1 [Voidmage Prodigy](https://web.archive.org/web/20061031000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVoidmage%5D+%5BProdigy%5D) 2 [Nameless One](https://web.archive.org/web/20061031000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNameless%5D+%5BOne%5D) 3 [Jushi Apprentice](https://web.archive.org/web/20061031000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJushi%5D+%5BApprentice%5D) 2 [Kaho, Minamo Historian](https://web.archive.org/web/20061031000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKaho,%5D+%5BMinamo%5D+%5BHistorian%5D) 1 [Keeper of the Mind](https://web.archive.org/web/20061031000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKeeper%5D+%5Bof%5D+%5Bthe%5D+%5BMind%5D) 1 [Temporal Adept](https://web.archive.org/web/20061031000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTemporal%5D+%5BAdept%5D) 2 [Uyo, Silent Prophet](https://web.archive.org/web/20061031000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUyo,%5D+%5BSilent%5D+%5BProphet%5D) 1 [Vedalken Plotter](https://web.archive.org/web/20061031000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVedalken%5D+%5BPlotter%5D) 1 [Covert Operative](https://web.archive.org/web/20061031000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCovert%5D+%5BOperative%5D) 1 [Apprentice Wizard](https://web.archive.org/web/20061031000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BApprentice%5D+%5BWizard%5D) 1 [Psychic Trance](https://web.archive.org/web/20061031000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPsychic%5D+%5BTrance%5D) 2 [Ideas Unbound](https://web.archive.org/web/20061031000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIdeas%5D+%5BUnbound%5D) 1 [Twincast](https://web.archive.org/web/20061031000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTwincast%5D) 1 [Volcanic Eruption](https://web.archive.org/web/20061031000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVolcanic%5D+%5BEruption%5D) 1 [Spelljack](https://web.archive.org/web/20061031000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpelljack%5D) 1 [Hinder](https://web.archive.org/web/20061031000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHinder%5D) 1 [Stroke of Genius](https://web.archive.org/web/20061031000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStroke%5D+%5Bof%5D+%5BGenius%5D) 
-
-##### Multi colored (2)
-
-2 [Dimir Guildmage](https://web.archive.org/web/20061031000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDimir%5D+%5BGuildmage%5D) 
-
-##### Colorless (28)
-
-4 [Lonely Sandbar](https://web.archive.org/web/20061031000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLonely%5D+%5BSandbar%5D) 1 [Remote Isle](https://web.archive.org/web/20061031000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRemote%5D+%5BIsle%5D) 18 [Island](https://web.archive.org/web/20061031000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 1 [Minamo, School at Water's Edge](https://web.archive.org/web/20061031000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMinamo,%5D+%5BSchool%5D+%5Bat%5D+%5BWater%5D+%5BEdge%5D) 1 [Memnarch](https://web.archive.org/web/20061031000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMemnarch%5D) 2 [Konda's Banner](https://web.archive.org/web/20061031000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKonda%5D+%5BBanner%5D) 1 [Grinning Totem](https://web.archive.org/web/20061031000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrinning%5D+%5BTotem%5D) 
-
-60 Cards 
-
-##### 2 (12)
-
-1 [Voidmage Prodigy](https://web.archive.org/web/20061031000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVoidmage%5D+%5BProdigy%5D) 3 [Jushi Apprentice](https://web.archive.org/web/20061031000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJushi%5D+%5BApprentice%5D) 1 [Keeper of the Mind](https://web.archive.org/web/20061031000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKeeper%5D+%5Bof%5D+%5Bthe%5D+%5BMind%5D) 2 [Dimir Guildmage](https://web.archive.org/web/20061031000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDimir%5D+%5BGuildmage%5D) 2 [Ideas Unbound](https://web.archive.org/web/20061031000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIdeas%5D+%5BUnbound%5D) 1 [Twincast](https://web.archive.org/web/20061031000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTwincast%5D) 2 [Konda's Banner](https://web.archive.org/web/20061031000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKonda%5D+%5BBanner%5D) 
-
-##### 3 (10)
-
-2 [Daring Apprentice](https://web.archive.org/web/20061031000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDaring%5D+%5BApprentice%5D) 2 [Puppeteer](https://web.archive.org/web/20061031000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPuppeteer%5D) 1 [Temporal Adept](https://web.archive.org/web/20061031000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTemporal%5D+%5BAdept%5D) 1 [Vedalken Plotter](https://web.archive.org/web/20061031000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVedalken%5D+%5BPlotter%5D) 1 [Apprentice Wizard](https://web.archive.org/web/20061031000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BApprentice%5D+%5BWizard%5D) 1 [Volcanic Eruption](https://web.archive.org/web/20061031000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVolcanic%5D+%5BEruption%5D) 1 [Hinder](https://web.archive.org/web/20061031000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHinder%5D) 1 [Stroke of Genius](https://web.archive.org/web/20061031000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStroke%5D+%5Bof%5D+%5BGenius%5D) 
-
-##### 4 (6)
-
-2 [Nameless One](https://web.archive.org/web/20061031000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNameless%5D+%5BOne%5D) 2 [Kaho, Minamo Historian](https://web.archive.org/web/20061031000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKaho,%5D+%5BMinamo%5D+%5BHistorian%5D) 1 [Psychic Trance](https://web.archive.org/web/20061031000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPsychic%5D+%5BTrance%5D) 1 [Grinning Totem](https://web.archive.org/web/20061031000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrinning%5D+%5BTotem%5D) 
-
-##### 5 (4)
-
-3 [Azami, Lady of Scrolls](https://web.archive.org/web/20061031000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAzami,%5D+%5BLady%5D+%5Bof%5D+%5BScrolls%5D) 1 [Covert Operative](https://web.archive.org/web/20061031000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCovert%5D+%5BOperative%5D) 
-
-##### 6 (3)
-
-2 [Uyo, Silent Prophet](https://web.archive.org/web/20061031000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUyo,%5D+%5BSilent%5D+%5BProphet%5D) 1 [Spelljack](https://web.archive.org/web/20061031000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpelljack%5D) 
-
-##### 7 (1)
-
-1 [Memnarch](https://web.archive.org/web/20061031000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMemnarch%5D) 
-
-36 Cards 
-
-##### Common (28)
-
-4 [Lonely Sandbar](https://web.archive.org/web/20061031000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLonely%5D+%5BSandbar%5D) 1 [Remote Isle](https://web.archive.org/web/20061031000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRemote%5D+%5BIsle%5D) 18 [Island](https://web.archive.org/web/20061031000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 1 [Voidmage Prodigy](https://web.archive.org/web/20061031000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVoidmage%5D+%5BProdigy%5D) 1 [Covert Operative](https://web.archive.org/web/20061031000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCovert%5D+%5BOperative%5D) 1 [Apprentice Wizard](https://web.archive.org/web/20061031000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BApprentice%5D+%5BWizard%5D) 2 [Ideas Unbound](https://web.archive.org/web/20061031000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIdeas%5D+%5BUnbound%5D) 
-
-##### Uncommon (9)
-
-2 [Puppeteer](https://web.archive.org/web/20061031000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPuppeteer%5D) 2 [Nameless One](https://web.archive.org/web/20061031000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNameless%5D+%5BOne%5D) 1 [Keeper of the Mind](https://web.archive.org/web/20061031000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKeeper%5D+%5Bof%5D+%5Bthe%5D+%5BMind%5D) 2 [Dimir Guildmage](https://web.archive.org/web/20061031000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDimir%5D+%5BGuildmage%5D) 1 [Vedalken Plotter](https://web.archive.org/web/20061031000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVedalken%5D+%5BPlotter%5D) 1 [Hinder](https://web.archive.org/web/20061031000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHinder%5D) 
-
-##### Rare (23)
-
-1 [Minamo, School at Water's Edge](https://web.archive.org/web/20061031000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMinamo,%5D+%5BSchool%5D+%5Bat%5D+%5BWater%5D+%5BEdge%5D) 2 [Daring Apprentice](https://web.archive.org/web/20061031000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDaring%5D+%5BApprentice%5D) 3 [Azami, Lady of Scrolls](https://web.archive.org/web/20061031000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAzami,%5D+%5BLady%5D+%5Bof%5D+%5BScrolls%5D) 3 [Jushi Apprentice](https://web.archive.org/web/20061031000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJushi%5D+%5BApprentice%5D) 2 [Kaho, Minamo Historian](https://web.archive.org/web/20061031000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKaho,%5D+%5BMinamo%5D+%5BHistorian%5D) 1 [Temporal Adept](https://web.archive.org/web/20061031000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTemporal%5D+%5BAdept%5D) 1 [Memnarch](https://web.archive.org/web/20061031000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMemnarch%5D) 2 [Uyo, Silent Prophet](https://web.archive.org/web/20061031000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUyo,%5D+%5BSilent%5D+%5BProphet%5D) 1 [Psychic Trance](https://web.archive.org/web/20061031000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPsychic%5D+%5BTrance%5D) 1 [Twincast](https://web.archive.org/web/20061031000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTwincast%5D) 2 [Konda's Banner](https://web.archive.org/web/20061031000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKonda%5D+%5BBanner%5D) 1 [Volcanic Eruption](https://web.archive.org/web/20061031000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVolcanic%5D+%5BEruption%5D) 1 [Spelljack](https://web.archive.org/web/20061031000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpelljack%5D) 1 [Grinning Totem](https://web.archive.org/web/20061031000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrinning%5D+%5BTotem%5D) 1 [Stroke of Genius](https://web.archive.org/web/20061031000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStroke%5D+%5Bof%5D+%5BGenius%5D) 
-
-60 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Lonely+Sandbar)
-
-[Deal Another Hand](https://web.archive.org/web/20061031000000/http://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Uyo%2C+Silent+Prophet)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Kaho%2C+Minamo+Historian)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Remote+Isle)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Vedalken+Plotter)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Azami%2C+Lady+of+Scrolls)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Grinning+Totem)
-
-a:28:{i:0;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Lonely Sandbar";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Remote Isle";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"18";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Island";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:30:"Minamo, School at Water's Edge";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Daring Apprentice";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Puppeteer";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:22:"Azami, Lady of Scrolls";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Voidmage Prodigy";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Nameless One";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Jushi Apprentice";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:22:"Kaho, Minamo Historian";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Keeper of the Mind";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Temporal Adept";s:22:"field\_card\_image\_front";a:0:{}}}i:13;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Memnarch";s:22:"field\_card\_image\_front";a:0:{}}}i:14;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Uyo, Silent Prophet";s:22:"field\_card\_image\_front";a:0:{}}}i:15;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Dimir Guildmage";s:22:"field\_card\_image\_front";a:0:{}}}i:16;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Vedalken Plotter";s:22:"field\_card\_image\_front";a:0:{}}}i:17;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Covert Operative";s:22:"field\_card\_image\_front";a:0:{}}}i:18;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Apprentice Wizard";s:22:"field\_card\_image\_front";a:0:{}}}i:19;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Psychic Trance";s:22:"field\_card\_image\_front";a:0:{}}}i:20;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Ideas Unbound";s:22:"field\_card\_image\_front";a:0:{}}}i:21;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Twincast";s:22:"field\_card\_image\_front";a:0:{}}}i:22;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Konda's Banner";s:22:"field\_card\_image\_front";a:0:{}}}i:23;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Volcanic Eruption";s:22:"field\_card\_image\_front";a:0:{}}}i:24;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Spelljack";s:22:"field\_card\_image\_front";a:0:{}}}i:25;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Grinning Totem";s:22:"field\_card\_image\_front";a:0:{}}}i:26;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Hinder";s:22:"field\_card\_image\_front";a:0:{}}}i:27;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Stroke of Genius";s:22:"field\_card\_image\_front";a:0:{}}}} 
+<section class="archive-deck" data-deck id="silly_wizards">
+<h2>Silly Wizards</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (25)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDaring%5D+%5BApprentice%5D">Daring Apprentice</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPuppeteer%5D">Puppeteer</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAzami,%5D+%5BLady%5D+%5Bof%5D+%5BScrolls%5D">Azami, Lady of Scrolls</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVoidmage%5D+%5BProdigy%5D">Voidmage Prodigy</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNameless%5D+%5BOne%5D">Nameless One</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJushi%5D+%5BApprentice%5D">Jushi Apprentice</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKaho,%5D+%5BMinamo%5D+%5BHistorian%5D">Kaho, Minamo Historian</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKeeper%5D+%5Bof%5D+%5Bthe%5D+%5BMind%5D">Keeper of the Mind</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTemporal%5D+%5BAdept%5D">Temporal Adept</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMemnarch%5D">Memnarch</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUyo,%5D+%5BSilent%5D+%5BProphet%5D">Uyo, Silent Prophet</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDimir%5D+%5BGuildmage%5D">Dimir Guildmage</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVedalken%5D+%5BPlotter%5D">Vedalken Plotter</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCovert%5D+%5BOperative%5D">Covert Operative</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BApprentice%5D+%5BWizard%5D">Apprentice Wizard</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (3)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIdeas%5D+%5BUnbound%5D">Ideas Unbound</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVolcanic%5D+%5BEruption%5D">Volcanic Eruption</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (5)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPsychic%5D+%5BTrance%5D">Psychic Trance</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTwincast%5D">Twincast</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpelljack%5D">Spelljack</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHinder%5D">Hinder</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStroke%5D+%5Bof%5D+%5BGenius%5D">Stroke of Genius</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (3)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKonda%5D+%5BBanner%5D">Konda's Banner</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrinning%5D+%5BTotem%5D">Grinning Totem</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (24)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLonely%5D+%5BSandbar%5D">Lonely Sandbar</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRemote%5D+%5BIsle%5D">Remote Isle</a></li>
+<li data-quantity="18"><span class="archive-deck-quantity">18</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D">Island</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMinamo,%5D+%5BSchool%5D+%5Bat%5D+%5BWater%5D+%5BEdge%5D">Minamo, School at Water's Edge</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 This deck, full of crazy one-ofs and two-ofs, is what Ian uses to relax after whipping out his *much* more serious [Tooth and Nail](https://web.archive.org/web/20061031000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tooth+and+Nail)\- and Affinity/Modular-based decks. It's not the strongest multiplayer deck, but it does win occasionally because it's just so silly.
 
@@ -257,93 +221,54 @@ No, I kid, I kid. (Though I've seen [Ovinomancer](https://web.archive.org/web/20
 
 There's probably a way to tighten this deck up to focus more on the Wizards theme (and to give you guys a use for all of those now-not-Standard-legal cards from Kamigawa block you have floating around). Try this:
 
-#### We're Off To Copy With Wizards, A Wonderful Wizards Are Us
-
-##### 
-
- ![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (26)
-
-3 [Azami, Lady of Scrolls](https://web.archive.org/web/20061031000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAzami,%5D+%5BLady%5D+%5Bof%5D+%5BScrolls%5D) 3 [Teferi, Mage of Zhalfir](https://web.archive.org/web/20061031000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTeferi,%5D+%5BMage%5D+%5Bof%5D+%5BZhalfir%5D) 3 [Uyo, Silent Prophet](https://web.archive.org/web/20061031000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUyo,%5D+%5BSilent%5D+%5BProphet%5D) 1 [Memnarch](https://web.archive.org/web/20061031000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMemnarch%5D) 2 [Daring Apprentice](https://web.archive.org/web/20061031000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDaring%5D+%5BApprentice%5D) 2 [Puppeteer](https://web.archive.org/web/20061031000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPuppeteer%5D) 4 [Jushi Apprentice](https://web.archive.org/web/20061031000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJushi%5D+%5BApprentice%5D) 4 [Patron Wizard](https://web.archive.org/web/20061031000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPatron%5D+%5BWizard%5D) 4 [Apprentice Wizard](https://web.archive.org/web/20061031000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BApprentice%5D+%5BWizard%5D) 
-
-##### Instant (10)
-
-4 [Counterspell](https://web.archive.org/web/20061031000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCounterspell%5D) 3 [Hinder](https://web.archive.org/web/20061031000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHinder%5D) 2 [Twincast](https://web.archive.org/web/20061031000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTwincast%5D) 1 [Spelljack](https://web.archive.org/web/20061031000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpelljack%5D) 
-
-##### Artifact (2)
-
-2 [Konda's Banner](https://web.archive.org/web/20061031000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKonda%5D+%5BBanner%5D) 
-
-##### Land (24)
-
-4 [Lonely Sandbar](https://web.archive.org/web/20061031000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLonely%5D+%5BSandbar%5D) 4 [Remote Isle](https://web.archive.org/web/20061031000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRemote%5D+%5BIsle%5D) 15 [Island](https://web.archive.org/web/20061031000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 1 [Minamo, School at Water's Edge](https://web.archive.org/web/20061031000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMinamo,%5D+%5BSchool%5D+%5Bat%5D+%5BWater%5D+%5BEdge%5D) 
-
-62 Cards 
-
-##### Blue (35)
-
-3 [Azami, Lady of Scrolls](https://web.archive.org/web/20061031000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAzami,%5D+%5BLady%5D+%5Bof%5D+%5BScrolls%5D) 3 [Teferi, Mage of Zhalfir](https://web.archive.org/web/20061031000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTeferi,%5D+%5BMage%5D+%5Bof%5D+%5BZhalfir%5D) 3 [Uyo, Silent Prophet](https://web.archive.org/web/20061031000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUyo,%5D+%5BSilent%5D+%5BProphet%5D) 2 [Daring Apprentice](https://web.archive.org/web/20061031000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDaring%5D+%5BApprentice%5D) 2 [Puppeteer](https://web.archive.org/web/20061031000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPuppeteer%5D) 4 [Jushi Apprentice](https://web.archive.org/web/20061031000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJushi%5D+%5BApprentice%5D) 4 [Patron Wizard](https://web.archive.org/web/20061031000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPatron%5D+%5BWizard%5D) 4 [Apprentice Wizard](https://web.archive.org/web/20061031000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BApprentice%5D+%5BWizard%5D) 4 [Counterspell](https://web.archive.org/web/20061031000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCounterspell%5D) 3 [Hinder](https://web.archive.org/web/20061031000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHinder%5D) 2 [Twincast](https://web.archive.org/web/20061031000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTwincast%5D) 1 [Spelljack](https://web.archive.org/web/20061031000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpelljack%5D) 
-
-##### Colorless (27)
-
-4 [Lonely Sandbar](https://web.archive.org/web/20061031000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLonely%5D+%5BSandbar%5D) 4 [Remote Isle](https://web.archive.org/web/20061031000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRemote%5D+%5BIsle%5D) 15 [Island](https://web.archive.org/web/20061031000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 1 [Minamo, School at Water's Edge](https://web.archive.org/web/20061031000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMinamo,%5D+%5BSchool%5D+%5Bat%5D+%5BWater%5D+%5BEdge%5D) 1 [Memnarch](https://web.archive.org/web/20061031000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMemnarch%5D) 2 [Konda's Banner](https://web.archive.org/web/20061031000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKonda%5D+%5BBanner%5D) 
-
-62 Cards 
-
-##### 2 (12)
-
-4 [Jushi Apprentice](https://web.archive.org/web/20061031000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJushi%5D+%5BApprentice%5D) 4 [Counterspell](https://web.archive.org/web/20061031000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCounterspell%5D) 2 [Twincast](https://web.archive.org/web/20061031000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTwincast%5D) 2 [Konda's Banner](https://web.archive.org/web/20061031000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKonda%5D+%5BBanner%5D) 
-
-##### 3 (15)
-
-2 [Daring Apprentice](https://web.archive.org/web/20061031000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDaring%5D+%5BApprentice%5D) 2 [Puppeteer](https://web.archive.org/web/20061031000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPuppeteer%5D) 4 [Patron Wizard](https://web.archive.org/web/20061031000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPatron%5D+%5BWizard%5D) 4 [Apprentice Wizard](https://web.archive.org/web/20061031000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BApprentice%5D+%5BWizard%5D) 3 [Hinder](https://web.archive.org/web/20061031000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHinder%5D) 
-
-##### 5 (6)
-
-3 [Azami, Lady of Scrolls](https://web.archive.org/web/20061031000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAzami,%5D+%5BLady%5D+%5Bof%5D+%5BScrolls%5D) 3 [Teferi, Mage of Zhalfir](https://web.archive.org/web/20061031000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTeferi,%5D+%5BMage%5D+%5Bof%5D+%5BZhalfir%5D) 
-
-##### 6 (4)
-
-3 [Uyo, Silent Prophet](https://web.archive.org/web/20061031000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUyo,%5D+%5BSilent%5D+%5BProphet%5D) 1 [Spelljack](https://web.archive.org/web/20061031000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpelljack%5D) 
-
-##### 7 (1)
-
-1 [Memnarch](https://web.archive.org/web/20061031000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMemnarch%5D) 
-
-38 Cards 
-
-##### Common (27)
-
-4 [Lonely Sandbar](https://web.archive.org/web/20061031000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLonely%5D+%5BSandbar%5D) 4 [Remote Isle](https://web.archive.org/web/20061031000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRemote%5D+%5BIsle%5D) 15 [Island](https://web.archive.org/web/20061031000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 4 [Apprentice Wizard](https://web.archive.org/web/20061031000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BApprentice%5D+%5BWizard%5D) 
-
-##### Uncommon (9)
-
-2 [Puppeteer](https://web.archive.org/web/20061031000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPuppeteer%5D) 4 [Counterspell](https://web.archive.org/web/20061031000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCounterspell%5D) 3 [Hinder](https://web.archive.org/web/20061031000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHinder%5D) 
-
-##### Rare (26)
-
-1 [Minamo, School at Water's Edge](https://web.archive.org/web/20061031000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMinamo,%5D+%5BSchool%5D+%5Bat%5D+%5BWater%5D+%5BEdge%5D) 3 [Azami, Lady of Scrolls](https://web.archive.org/web/20061031000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAzami,%5D+%5BLady%5D+%5Bof%5D+%5BScrolls%5D) 3 [Teferi, Mage of Zhalfir](https://web.archive.org/web/20061031000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTeferi,%5D+%5BMage%5D+%5Bof%5D+%5BZhalfir%5D) 3 [Uyo, Silent Prophet](https://web.archive.org/web/20061031000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUyo,%5D+%5BSilent%5D+%5BProphet%5D) 1 [Memnarch](https://web.archive.org/web/20061031000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMemnarch%5D) 2 [Daring Apprentice](https://web.archive.org/web/20061031000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDaring%5D+%5BApprentice%5D) 4 [Jushi Apprentice](https://web.archive.org/web/20061031000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJushi%5D+%5BApprentice%5D) 4 [Patron Wizard](https://web.archive.org/web/20061031000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPatron%5D+%5BWizard%5D) 2 [Twincast](https://web.archive.org/web/20061031000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTwincast%5D) 1 [Spelljack](https://web.archive.org/web/20061031000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpelljack%5D) 2 [Konda's Banner](https://web.archive.org/web/20061031000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKonda%5D+%5BBanner%5D) 
-
-62 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Lonely+Sandbar)
-
-[Deal Another Hand](https://web.archive.org/web/20061031000000/http://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Jushi+Apprentice)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Uyo%2C+Silent+Prophet)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Patron+Wizard)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Uyo%2C+Silent+Prophet)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Lonely+Sandbar)
-
-a:18:{i:0;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Lonely Sandbar";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Remote Isle";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"15";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Island";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:30:"Minamo, School at Water's Edge";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:22:"Azami, Lady of Scrolls";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:23:"Teferi, Mage of Zhalfir";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Uyo, Silent Prophet";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Memnarch";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Daring Apprentice";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Puppeteer";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Jushi Apprentice";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Patron Wizard";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Apprentice Wizard";s:22:"field\_card\_image\_front";a:0:{}}}i:13;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Counterspell";s:22:"field\_card\_image\_front";a:0:{}}}i:14;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Hinder";s:22:"field\_card\_image\_front";a:0:{}}}i:15;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Twincast";s:22:"field\_card\_image\_front";a:0:{}}}i:16;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Spelljack";s:22:"field\_card\_image\_front";a:0:{}}}i:17;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Konda's Banner";s:22:"field\_card\_image\_front";a:0:{}}}} 
+<section class="archive-deck" data-deck id="were_off_to_copy_with_wizards_a_wonderful_wizards_are_us">
+<h2>We're Off To Copy With Wizards, A Wonderful Wizards Are Us</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (62)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (26)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAzami,%5D+%5BLady%5D+%5Bof%5D+%5BScrolls%5D">Azami, Lady of Scrolls</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTeferi,%5D+%5BMage%5D+%5Bof%5D+%5BZhalfir%5D">Teferi, Mage of Zhalfir</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUyo,%5D+%5BSilent%5D+%5BProphet%5D">Uyo, Silent Prophet</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMemnarch%5D">Memnarch</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDaring%5D+%5BApprentice%5D">Daring Apprentice</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPuppeteer%5D">Puppeteer</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJushi%5D+%5BApprentice%5D">Jushi Apprentice</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPatron%5D+%5BWizard%5D">Patron Wizard</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BApprentice%5D+%5BWizard%5D">Apprentice Wizard</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (10)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCounterspell%5D">Counterspell</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHinder%5D">Hinder</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTwincast%5D">Twincast</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpelljack%5D">Spelljack</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (2)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKonda%5D+%5BBanner%5D">Konda's Banner</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (24)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLonely%5D+%5BSandbar%5D">Lonely Sandbar</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRemote%5D+%5BIsle%5D">Remote Isle</a></li>
+<li data-quantity="15"><span class="archive-deck-quantity">15</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D">Island</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMinamo,%5D+%5BSchool%5D+%5Bat%5D+%5BWater%5D+%5BEdge%5D">Minamo, School at Water's Edge</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 This deck's a little more consistent – heavier on the Counterspell capacity, with more consistent mana acceleration thanks to the [Apprentice Wizard](https://web.archive.org/web/20061031000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Apprentice+Wizard), and still just as vulnerable to a [Pyroclasm](https://web.archive.org/web/20061031000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pyroclasm). But you know, what fun is that? I'd rather have a deck that never plays the same twice.
 
@@ -359,97 +284,61 @@ If Ian's addicted to the UrzaTron, Vrax is addicted to blue. He loves to play wi
 
 In any case, Vrax has a little combo deck that's blue. And it looks something like this:
 
-#### Wizards Curiosity Combo
-
-##### 
-
- ![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (17)
-
-2 [Prodigal Sorcerer](https://web.archive.org/web/20061031000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BProdigal%5D+%5BSorcerer%5D) 4 [Suq'Ata Firewalker](https://web.archive.org/web/20061031000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSuq%27Ata%5D+%5BFirewalker%5D) 4 [Zuran Spellcaster](https://web.archive.org/web/20061031000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BZuran%5D+%5BSpellcaster%5D) 4 [Thalakos Dreamsower](https://web.archive.org/web/20061031000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThalakos%5D+%5BDreamsower%5D) 3 [Trinket Mage](https://web.archive.org/web/20061031000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTrinket%5D+%5BMage%5D) 
-
-##### Sorcery (4)
-
-4 [Serum Visions](https://web.archive.org/web/20061031000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSerum%5D+%5BVisions%5D) 
-
-##### Instant (5)
-
-4 [Counterspell](https://web.archive.org/web/20061031000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCounterspell%5D) 1 [Frantic Search](https://web.archive.org/web/20061031000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFrantic%5D+%5BSearch%5D) 
-
-##### Artifact (5)
-
-3 [Meekstone](https://web.archive.org/web/20061031000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMeekstone%5D) 1 [Feldon's Cane](https://web.archive.org/web/20061031000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFeldon%5D+%5BCane%5D) 1 [Skullclamp](https://web.archive.org/web/20061031000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkullclamp%5D) 
-
-##### Enchantment (5)
-
-2 [Mind Over Matter](https://web.archive.org/web/20061031000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMind%5D+%5BOver%5D+%5BMatter%5D) 3 [Curiosity](https://web.archive.org/web/20061031000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCuriosity%5D) 
-
-##### Land (24)
-
-20 [Island](https://web.archive.org/web/20061031000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 4 [Lonely Sandbar](https://web.archive.org/web/20061031000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLonely%5D+%5BSandbar%5D) 
-
-60 Cards 
-
-##### Blue (31)
-
-2 [Prodigal Sorcerer](https://web.archive.org/web/20061031000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BProdigal%5D+%5BSorcerer%5D) 4 [Suq'Ata Firewalker](https://web.archive.org/web/20061031000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSuq%27Ata%5D+%5BFirewalker%5D) 4 [Zuran Spellcaster](https://web.archive.org/web/20061031000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BZuran%5D+%5BSpellcaster%5D) 4 [Thalakos Dreamsower](https://web.archive.org/web/20061031000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThalakos%5D+%5BDreamsower%5D) 3 [Trinket Mage](https://web.archive.org/web/20061031000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTrinket%5D+%5BMage%5D) 4 [Counterspell](https://web.archive.org/web/20061031000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCounterspell%5D) 1 [Frantic Search](https://web.archive.org/web/20061031000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFrantic%5D+%5BSearch%5D) 4 [Serum Visions](https://web.archive.org/web/20061031000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSerum%5D+%5BVisions%5D) 2 [Mind Over Matter](https://web.archive.org/web/20061031000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMind%5D+%5BOver%5D+%5BMatter%5D) 3 [Curiosity](https://web.archive.org/web/20061031000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCuriosity%5D) 
-
-##### Colorless (29)
-
-20 [Island](https://web.archive.org/web/20061031000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 4 [Lonely Sandbar](https://web.archive.org/web/20061031000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLonely%5D+%5BSandbar%5D) 3 [Meekstone](https://web.archive.org/web/20061031000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMeekstone%5D) 1 [Feldon's Cane](https://web.archive.org/web/20061031000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFeldon%5D+%5BCane%5D) 1 [Skullclamp](https://web.archive.org/web/20061031000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkullclamp%5D) 
-
-60 Cards 
-
-##### 1 (12)
-
-4 [Serum Visions](https://web.archive.org/web/20061031000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSerum%5D+%5BVisions%5D) 3 [Meekstone](https://web.archive.org/web/20061031000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMeekstone%5D) 1 [Feldon's Cane](https://web.archive.org/web/20061031000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFeldon%5D+%5BCane%5D) 1 [Skullclamp](https://web.archive.org/web/20061031000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkullclamp%5D) 3 [Curiosity](https://web.archive.org/web/20061031000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCuriosity%5D) 
-
-##### 2 (4)
-
-4 [Counterspell](https://web.archive.org/web/20061031000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCounterspell%5D) 
-
-##### 3 (18)
-
-2 [Prodigal Sorcerer](https://web.archive.org/web/20061031000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BProdigal%5D+%5BSorcerer%5D) 4 [Suq'Ata Firewalker](https://web.archive.org/web/20061031000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSuq%27Ata%5D+%5BFirewalker%5D) 4 [Zuran Spellcaster](https://web.archive.org/web/20061031000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BZuran%5D+%5BSpellcaster%5D) 4 [Thalakos Dreamsower](https://web.archive.org/web/20061031000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThalakos%5D+%5BDreamsower%5D) 3 [Trinket Mage](https://web.archive.org/web/20061031000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTrinket%5D+%5BMage%5D) 1 [Frantic Search](https://web.archive.org/web/20061031000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFrantic%5D+%5BSearch%5D) 
-
-##### 6 (2)
-
-2 [Mind Over Matter](https://web.archive.org/web/20061031000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMind%5D+%5BOver%5D+%5BMatter%5D) 
-
-36 Cards 
-
-##### Common (33)
-
-20 [Island](https://web.archive.org/web/20061031000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 4 [Lonely Sandbar](https://web.archive.org/web/20061031000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLonely%5D+%5BSandbar%5D) 4 [Zuran Spellcaster](https://web.archive.org/web/20061031000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BZuran%5D+%5BSpellcaster%5D) 3 [Trinket Mage](https://web.archive.org/web/20061031000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTrinket%5D+%5BMage%5D) 1 [Frantic Search](https://web.archive.org/web/20061031000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFrantic%5D+%5BSearch%5D) 1 [Feldon's Cane](https://web.archive.org/web/20061031000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFeldon%5D+%5BCane%5D) 
-
-##### Uncommon (22)
-
-2 [Prodigal Sorcerer](https://web.archive.org/web/20061031000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BProdigal%5D+%5BSorcerer%5D) 4 [Suq'Ata Firewalker](https://web.archive.org/web/20061031000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSuq%27Ata%5D+%5BFirewalker%5D) 4 [Thalakos Dreamsower](https://web.archive.org/web/20061031000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThalakos%5D+%5BDreamsower%5D) 4 [Counterspell](https://web.archive.org/web/20061031000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCounterspell%5D) 4 [Serum Visions](https://web.archive.org/web/20061031000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSerum%5D+%5BVisions%5D) 1 [Skullclamp](https://web.archive.org/web/20061031000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkullclamp%5D) 3 [Curiosity](https://web.archive.org/web/20061031000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCuriosity%5D) 
-
-##### Rare (5)
-
-3 [Meekstone](https://web.archive.org/web/20061031000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMeekstone%5D) 2 [Mind Over Matter](https://web.archive.org/web/20061031000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMind%5D+%5BOver%5D+%5BMatter%5D) 
-
-60 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-
-[Deal Another Hand](https://web.archive.org/web/20061031000000/http://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Suq%27Ata+Firewalker)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Trinket+Mage)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Meekstone)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Lonely+Sandbar)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Thalakos+Dreamsower)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-
-a:15:{i:0;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"20";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Island";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Lonely Sandbar";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Prodigal Sorcerer";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Suq'Ata Firewalker";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Zuran Spellcaster";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Thalakos Dreamsower";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Trinket Mage";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Counterspell";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Frantic Search";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Serum Visions";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Meekstone";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Feldon's Cane";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Skullclamp";s:22:"field\_card\_image\_front";a:0:{}}}i:13;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Mind Over Matter";s:22:"field\_card\_image\_front";a:0:{}}}i:14;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Curiosity";s:22:"field\_card\_image\_front";a:0:{}}}} 
+<section class="archive-deck" data-deck id="wizards_curiosity_combo">
+<h2>Wizards Curiosity Combo</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (17)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BProdigal%5D+%5BSorcerer%5D">Prodigal Sorcerer</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSuq%27Ata%5D+%5BFirewalker%5D">Suq'Ata Firewalker</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BZuran%5D+%5BSpellcaster%5D">Zuran Spellcaster</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThalakos%5D+%5BDreamsower%5D">Thalakos Dreamsower</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTrinket%5D+%5BMage%5D">Trinket Mage</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSerum%5D+%5BVisions%5D">Serum Visions</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (5)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCounterspell%5D">Counterspell</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFrantic%5D+%5BSearch%5D">Frantic Search</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (5)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMeekstone%5D">Meekstone</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFeldon%5D+%5BCane%5D">Feldon's Cane</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkullclamp%5D">Skullclamp</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (5)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMind%5D+%5BOver%5D+%5BMatter%5D">Mind Over Matter</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCuriosity%5D">Curiosity</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (24)</h4>
+<ul>
+<li data-quantity="20"><span class="archive-deck-quantity">20</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D">Island</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLonely%5D+%5BSandbar%5D">Lonely Sandbar</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 The whole idea behind this deck is to keep some sort of [Prodigal Sorcerer](https://web.archive.org/web/20061031000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Prodigal+Sorcerer) pinger on the table, enchant it with [Curiosity](https://web.archive.org/web/20061031000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Curiosity), and then cast [Mind over Matter](https://web.archive.org/web/20061031000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mind+over+Matter). [Mind over Matter](https://web.archive.org/web/20061031000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mind+over+Matter) was a *very* nasty card back in the day, because it combined with another broken card called [Tolarian Academy](https://web.archive.org/web/20061031000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tolarian+Academy) to generate near-infinite mana. In Vrax's case, all he wants to do is ping you for one, draw a card, discard a card to untap the pinger, ping you again… Lather, rinse, repeat.
 
@@ -457,117 +346,61 @@ The whole idea behind this deck is to keep some sort of [Prodigal Sorcerer](http
 
 Now, [Mind over Matter](https://web.archive.org/web/20061031000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mind+over+Matter) is an old card, but fortunately we have a new and even more powerful Wizard in town to do the job. He's a bit more expensive, but he's got a two-card combo for the kill. You ready for this deck? It's even Standard-legal.
 
-#### Blink And You'll Mizzet
-
-##### 
-
- ![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (16)
-
-4 [Niv-Mizzet, the Firemind](https://web.archive.org/web/20061031000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNiv-Mizzet,%5D+%5Bthe%5D+%5BFiremind%5D) 4 [Looter il-Kor](https://web.archive.org/web/20061031000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLooter%5D+%5Bil-Kor%5D) 4 [Ogre Savant](https://web.archive.org/web/20061031000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOgre%5D+%5BSavant%5D) 4 [Magus of the Scroll](https://web.archive.org/web/20061031000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMagus%5D+%5Bof%5D+%5Bthe%5D+%5BScroll%5D) 
-
-##### Sorcery (6)
-
-4 [Compulsive Research](https://web.archive.org/web/20061031000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCompulsive%5D+%5BResearch%5D) 2 [Biomantic Mastery](https://web.archive.org/web/20061031000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBiomantic%5D+%5BMastery%5D) 
-
-##### Instant (4)
-
-4 [Remand](https://web.archive.org/web/20061031000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRemand%5D) 
-
-##### Artifact (2)
-
-2 [Feldon's Cane](https://web.archive.org/web/20061031000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFeldon%5D+%5BCane%5D) 
-
-##### Enchantment (8)
-
-4 [Ophidian Eye](https://web.archive.org/web/20061031000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOphidian%5D+%5BEye%5D) 4 [Seal of Fire](https://web.archive.org/web/20061031000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeal%5D+%5Bof%5D+%5BFire%5D) 
-
-##### Land (24)
-
-4 [Izzet Boilerworks](https://web.archive.org/web/20061031000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIzzet%5D+%5BBoilerworks%5D) 4 [Shivan Reef](https://web.archive.org/web/20061031000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShivan%5D+%5BReef%5D) 4 [Steam Vents](https://web.archive.org/web/20061031000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSteam%5D+%5BVents%5D) 7 [Island](https://web.archive.org/web/20061031000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 5 [Mountain](https://web.archive.org/web/20061031000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 
-
-60 Cards 
-
-##### Blue (16)
-
-4 [Looter il-Kor](https://web.archive.org/web/20061031000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLooter%5D+%5Bil-Kor%5D) 4 [Ophidian Eye](https://web.archive.org/web/20061031000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOphidian%5D+%5BEye%5D) 4 [Compulsive Research](https://web.archive.org/web/20061031000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCompulsive%5D+%5BResearch%5D) 4 [Remand](https://web.archive.org/web/20061031000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRemand%5D) 
-
-##### Red (12)
-
-4 [Ogre Savant](https://web.archive.org/web/20061031000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOgre%5D+%5BSavant%5D) 4 [Magus of the Scroll](https://web.archive.org/web/20061031000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMagus%5D+%5Bof%5D+%5Bthe%5D+%5BScroll%5D) 4 [Seal of Fire](https://web.archive.org/web/20061031000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeal%5D+%5Bof%5D+%5BFire%5D) 
-
-##### Multi colored (6)
-
-4 [Niv-Mizzet, the Firemind](https://web.archive.org/web/20061031000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNiv-Mizzet,%5D+%5Bthe%5D+%5BFiremind%5D) 2 [Biomantic Mastery](https://web.archive.org/web/20061031000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBiomantic%5D+%5BMastery%5D) 
-
-##### Colorless (26)
-
-4 [Izzet Boilerworks](https://web.archive.org/web/20061031000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIzzet%5D+%5BBoilerworks%5D) 4 [Shivan Reef](https://web.archive.org/web/20061031000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShivan%5D+%5BReef%5D) 4 [Steam Vents](https://web.archive.org/web/20061031000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSteam%5D+%5BVents%5D) 7 [Island](https://web.archive.org/web/20061031000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 5 [Mountain](https://web.archive.org/web/20061031000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 2 [Feldon's Cane](https://web.archive.org/web/20061031000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFeldon%5D+%5BCane%5D) 
-
-60 Cards 
-
-##### 1 (10)
-
-4 [Magus of the Scroll](https://web.archive.org/web/20061031000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMagus%5D+%5Bof%5D+%5Bthe%5D+%5BScroll%5D) 4 [Seal of Fire](https://web.archive.org/web/20061031000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeal%5D+%5Bof%5D+%5BFire%5D) 2 [Feldon's Cane](https://web.archive.org/web/20061031000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFeldon%5D+%5BCane%5D) 
-
-##### 2 (8)
-
-4 [Looter il-Kor](https://web.archive.org/web/20061031000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLooter%5D+%5Bil-Kor%5D) 4 [Remand](https://web.archive.org/web/20061031000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRemand%5D) 
-
-##### 3 (8)
-
-4 [Ophidian Eye](https://web.archive.org/web/20061031000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOphidian%5D+%5BEye%5D) 4 [Compulsive Research](https://web.archive.org/web/20061031000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCompulsive%5D+%5BResearch%5D) 
-
-##### 5 (4)
-
-4 [Ogre Savant](https://web.archive.org/web/20061031000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOgre%5D+%5BSavant%5D) 
-
-##### 6 (4)
-
-4 [Niv-Mizzet, the Firemind](https://web.archive.org/web/20061031000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNiv-Mizzet,%5D+%5Bthe%5D+%5BFiremind%5D) 
-
-##### 7 (2)
-
-2 [Biomantic Mastery](https://web.archive.org/web/20061031000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBiomantic%5D+%5BMastery%5D) 
-
-36 Cards 
-
-##### Common (34)
-
-7 [Island](https://web.archive.org/web/20061031000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 5 [Mountain](https://web.archive.org/web/20061031000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 4 [Looter il-Kor](https://web.archive.org/web/20061031000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLooter%5D+%5Bil-Kor%5D) 4 [Ogre Savant](https://web.archive.org/web/20061031000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOgre%5D+%5BSavant%5D) 4 [Ophidian Eye](https://web.archive.org/web/20061031000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOphidian%5D+%5BEye%5D) 4 [Seal of Fire](https://web.archive.org/web/20061031000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeal%5D+%5Bof%5D+%5BFire%5D) 4 [Compulsive Research](https://web.archive.org/web/20061031000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCompulsive%5D+%5BResearch%5D) 2 [Feldon's Cane](https://web.archive.org/web/20061031000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFeldon%5D+%5BCane%5D) 
-
-##### Uncommon (8)
-
-4 [Izzet Boilerworks](https://web.archive.org/web/20061031000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIzzet%5D+%5BBoilerworks%5D) 4 [Remand](https://web.archive.org/web/20061031000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRemand%5D) 
-
-##### Rare (14)
-
-4 [Shivan Reef](https://web.archive.org/web/20061031000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShivan%5D+%5BReef%5D) 4 [Niv-Mizzet, the Firemind](https://web.archive.org/web/20061031000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNiv-Mizzet,%5D+%5Bthe%5D+%5BFiremind%5D) 4 [Magus of the Scroll](https://web.archive.org/web/20061031000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMagus%5D+%5Bof%5D+%5Bthe%5D+%5BScroll%5D) 2 [Biomantic Mastery](https://web.archive.org/web/20061031000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBiomantic%5D+%5BMastery%5D) 
-
-##### Mythic (4)
-
-4 [Steam Vents](https://web.archive.org/web/20061031000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSteam%5D+%5BVents%5D) 
-
-60 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Izzet+Boilerworks)
-
-[Deal Another Hand](https://web.archive.org/web/20061031000000/http://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Magus+of+the+Scroll)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Shivan+Reef)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Feldon%27s+Cane)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Ophidian+Eye)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Looter+il-Kor)
-
-a:15:{i:0;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Izzet Boilerworks";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Shivan Reef";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Steam Vents";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"7";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Island";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"5";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Mountain";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:24:"Niv-Mizzet, the Firemind";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Looter il-Kor";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Ogre Savant";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Magus of the Scroll";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Ophidian Eye";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Seal of Fire";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Compulsive Research";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Remand";s:22:"field\_card\_image\_front";a:0:{}}}i:13;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Biomantic Mastery";s:22:"field\_card\_image\_front";a:0:{}}}i:14;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Feldon's Cane";s:22:"field\_card\_image\_front";a:0:{}}}} 
+<section class="archive-deck" data-deck id="blink_and_youll_mizzet">
+<h2>Blink And You'll Mizzet</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (16)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNiv-Mizzet,%5D+%5Bthe%5D+%5BFiremind%5D">Niv-Mizzet, the Firemind</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLooter%5D+%5Bil-Kor%5D">Looter il-Kor</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOgre%5D+%5BSavant%5D">Ogre Savant</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMagus%5D+%5Bof%5D+%5Bthe%5D+%5BScroll%5D">Magus of the Scroll</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (6)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCompulsive%5D+%5BResearch%5D">Compulsive Research</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBiomantic%5D+%5BMastery%5D">Biomantic Mastery</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRemand%5D">Remand</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (2)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFeldon%5D+%5BCane%5D">Feldon's Cane</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (8)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOphidian%5D+%5BEye%5D">Ophidian Eye</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeal%5D+%5Bof%5D+%5BFire%5D">Seal of Fire</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (24)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIzzet%5D+%5BBoilerworks%5D">Izzet Boilerworks</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShivan%5D+%5BReef%5D">Shivan Reef</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSteam%5D+%5BVents%5D">Steam Vents</a></li>
+<li data-quantity="7"><span class="archive-deck-quantity">7</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D">Island</a></li>
+<li data-quantity="5"><span class="archive-deck-quantity">5</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D">Mountain</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 The whole idea behind this little Wizardly deck is to abuse the biggest, baddest Wizard of them all – Niv-Mizzet, the giant Dragon. The early game is spent getting down some tiny guys and attacking with them to gain card advantage – the [Looter il-Kor](https://web.archive.org/web/20061031000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Looter+il-Kor) will almost always have *some* target, and who wants to waste a removal spell on a little plinky dude in multiplayer?
 

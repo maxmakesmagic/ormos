@@ -77,108 +77,80 @@ However, we can see a slight shift toward hand destruction in this version. Thes
 
 And here again we see [Goblin Rabblemaster](https://web.archive.org/web/20141113000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Rabblemaster). Not content with simply having a huge impact on Standard, it's now starting to crop up in Legacy as well.
 
-#### Hiroyuki Kageyama's Jund—6th Place, Eternal Festival
-
-##### 
-
-[![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)](https://web.archive.org/web/20141113000000/http://magic.wizards.com/en/decklist/deck-list-22f45daa795a6fc509ba789bf5cb71db.txt?n=Hiroyuki%20Kageyama%27s%20Jund%E2%80%946th%20Place%2C%20Eternal%20Festival)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Planeswalker (4)
-
-4 [Liliana of the Veil](https://web.archive.org/web/20141113000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Liliana]+[of]+[the]+[Veil]) 
-
-##### Creature (15)
-
-4 [Deathrite Shaman](https://web.archive.org/web/20141113000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Deathrite]+[Shaman]) 4 [Dark Confidant](https://web.archive.org/web/20141113000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dark]+[Confidant]) 4 [Tarmogoyf](https://web.archive.org/web/20141113000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Tarmogoyf]) 3 [Goblin Rabblemaster](https://web.archive.org/web/20141113000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Goblin]+[Rabblemaster]) 
-
-##### Sorcery (7)
-
-4 [Thoughtseize](https://web.archive.org/web/20141113000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Thoughtseize]) 3 [Hymn to Tourach](https://web.archive.org/web/20141113000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Hymn]+[to]+[Tourach]) 
-
-##### Instant (10)
-
-4 [Abrupt Decay](https://web.archive.org/web/20141113000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Abrupt]+[Decay]) 3 [Lightning Bolt](https://web.archive.org/web/20141113000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Lightning]+[Bolt]) 3 [Punishing Fire](https://web.archive.org/web/20141113000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Punishing]+[Fire]) 
-
-##### Enchantment (1)
-
-1 [Sylvan Library](https://web.archive.org/web/20141113000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sylvan]+[Library]) 
-
-##### Land (23)
-
-1 [Swamp](https://web.archive.org/web/20141113000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Swamp]) 1 [Forest](https://web.archive.org/web/20141113000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Forest]) 3 [Badlands](https://web.archive.org/web/20141113000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Badlands]) 3 [Bayou](https://web.archive.org/web/20141113000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Bayou]) 4 [Grove of the Burnwillows](https://web.archive.org/web/20141113000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Grove]+[of]+[the]+[Burnwillows]) 3 [Wasteland](https://web.archive.org/web/20141113000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Wasteland]) 3 [Polluted Delta](https://web.archive.org/web/20141113000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Polluted]+[Delta]) 4 [Verdant Catacombs](https://web.archive.org/web/20141113000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Verdant]+[Catacombs]) 1 [Wooded Foothills](https://web.archive.org/web/20141113000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Wooded]+[Foothills]) 
-
-60 Cards 
-
-##### Sideboard (15)
-
-2 [Golgari Charm](https://web.archive.org/web/20141113000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Golgari]+[Charm]) 2 [Surgical Extraction](https://web.archive.org/web/20141113000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Surgical]+[Extraction]) 2 [Duress](https://web.archive.org/web/20141113000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Duress]) 2 [Engineered Plague](https://web.archive.org/web/20141113000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Engineered]+[Plague]) 2 [Red Elemental Blast](https://web.archive.org/web/20141113000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Red]+[Elemental]+[Blast]) 1 [Krosan Grip](https://web.archive.org/web/20141113000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Krosan]+[Grip]) 1 [Ancient Grudge](https://web.archive.org/web/20141113000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ancient]+[Grudge]) 1 [Life from the Loam](https://web.archive.org/web/20141113000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Life]+[from]+[the]+[Loam]) 1 [Engineered Explosives](https://web.archive.org/web/20141113000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Engineered]+[Explosives]) 1 [Pithing Needle](https://web.archive.org/web/20141113000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Pithing]+[Needle]) 
-
-##### Black (21)
-
-4 [Dark Confidant](https://web.archive.org/web/20141113000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dark]+[Confidant]) 4 [Thoughtseize](https://web.archive.org/web/20141113000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Thoughtseize]) 3 [Hymn to Tourach](https://web.archive.org/web/20141113000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Hymn]+[to]+[Tourach]) 4 [Liliana of the Veil](https://web.archive.org/web/20141113000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Liliana]+[of]+[the]+[Veil]) 2 [Surgical Extraction](https://web.archive.org/web/20141113000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Surgical]+[Extraction]) 2 [Duress](https://web.archive.org/web/20141113000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Duress]) 2 [Engineered Plague](https://web.archive.org/web/20141113000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Engineered]+[Plague]) 
-
-##### Red (12)
-
-3 [Goblin Rabblemaster](https://web.archive.org/web/20141113000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Goblin]+[Rabblemaster]) 3 [Lightning Bolt](https://web.archive.org/web/20141113000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Lightning]+[Bolt]) 3 [Punishing Fire](https://web.archive.org/web/20141113000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Punishing]+[Fire]) 2 [Red Elemental Blast](https://web.archive.org/web/20141113000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Red]+[Elemental]+[Blast]) 1 [Ancient Grudge](https://web.archive.org/web/20141113000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ancient]+[Grudge]) 
-
-##### Green (7)
-
-4 [Tarmogoyf](https://web.archive.org/web/20141113000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Tarmogoyf]) 1 [Sylvan Library](https://web.archive.org/web/20141113000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sylvan]+[Library]) 1 [Krosan Grip](https://web.archive.org/web/20141113000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Krosan]+[Grip]) 1 [Life from the Loam](https://web.archive.org/web/20141113000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Life]+[from]+[the]+[Loam]) 
-
-##### Multi colored (10)
-
-4 [Deathrite Shaman](https://web.archive.org/web/20141113000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Deathrite]+[Shaman]) 4 [Abrupt Decay](https://web.archive.org/web/20141113000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Abrupt]+[Decay]) 2 [Golgari Charm](https://web.archive.org/web/20141113000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Golgari]+[Charm]) 
-
-##### Colorless (25)
-
-1 [Swamp](https://web.archive.org/web/20141113000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Swamp]) 1 [Forest](https://web.archive.org/web/20141113000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Forest]) 3 [Badlands](https://web.archive.org/web/20141113000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Badlands]) 3 [Bayou](https://web.archive.org/web/20141113000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Bayou]) 4 [Grove of the Burnwillows](https://web.archive.org/web/20141113000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Grove]+[of]+[the]+[Burnwillows]) 3 [Wasteland](https://web.archive.org/web/20141113000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Wasteland]) 3 [Polluted Delta](https://web.archive.org/web/20141113000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Polluted]+[Delta]) 4 [Verdant Catacombs](https://web.archive.org/web/20141113000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Verdant]+[Catacombs]) 1 [Wooded Foothills](https://web.archive.org/web/20141113000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Wooded]+[Foothills]) 1 [Engineered Explosives](https://web.archive.org/web/20141113000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Engineered]+[Explosives]) 1 [Pithing Needle](https://web.archive.org/web/20141113000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Pithing]+[Needle]) 
-
-75 Cards 
-
-##### 1 (18)
-
-4 [Deathrite Shaman](https://web.archive.org/web/20141113000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Deathrite]+[Shaman]) 4 [Thoughtseize](https://web.archive.org/web/20141113000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Thoughtseize]) 3 [Lightning Bolt](https://web.archive.org/web/20141113000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Lightning]+[Bolt]) 2 [Surgical Extraction](https://web.archive.org/web/20141113000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Surgical]+[Extraction]) 2 [Duress](https://web.archive.org/web/20141113000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Duress]) 2 [Red Elemental Blast](https://web.archive.org/web/20141113000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Red]+[Elemental]+[Blast]) 1 [Pithing Needle](https://web.archive.org/web/20141113000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Pithing]+[Needle]) 
-
-##### 2 (23)
-
-4 [Dark Confidant](https://web.archive.org/web/20141113000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dark]+[Confidant]) 4 [Tarmogoyf](https://web.archive.org/web/20141113000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Tarmogoyf]) 3 [Hymn to Tourach](https://web.archive.org/web/20141113000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Hymn]+[to]+[Tourach]) 4 [Abrupt Decay](https://web.archive.org/web/20141113000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Abrupt]+[Decay]) 3 [Punishing Fire](https://web.archive.org/web/20141113000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Punishing]+[Fire]) 1 [Sylvan Library](https://web.archive.org/web/20141113000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sylvan]+[Library]) 2 [Golgari Charm](https://web.archive.org/web/20141113000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Golgari]+[Charm]) 1 [Ancient Grudge](https://web.archive.org/web/20141113000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ancient]+[Grudge]) 1 [Life from the Loam](https://web.archive.org/web/20141113000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Life]+[from]+[the]+[Loam]) 
-
-##### 3 (10)
-
-3 [Goblin Rabblemaster](https://web.archive.org/web/20141113000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Goblin]+[Rabblemaster]) 4 [Liliana of the Veil](https://web.archive.org/web/20141113000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Liliana]+[of]+[the]+[Veil]) 2 [Engineered Plague](https://web.archive.org/web/20141113000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Engineered]+[Plague]) 1 [Krosan Grip](https://web.archive.org/web/20141113000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Krosan]+[Grip]) 
-
-51 Cards 
-
-##### Common (8)
-
-3 [Lightning Bolt](https://web.archive.org/web/20141113000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Lightning]+[Bolt]) 1 [Swamp](https://web.archive.org/web/20141113000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Swamp]) 1 [Forest](https://web.archive.org/web/20141113000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Forest]) 2 [Duress](https://web.archive.org/web/20141113000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Duress]) 1 [Ancient Grudge](https://web.archive.org/web/20141113000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ancient]+[Grudge]) 
-
-##### Uncommon (16)
-
-3 [Hymn to Tourach](https://web.archive.org/web/20141113000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Hymn]+[to]+[Tourach]) 3 [Punishing Fire](https://web.archive.org/web/20141113000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Punishing]+[Fire]) 3 [Wasteland](https://web.archive.org/web/20141113000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Wasteland]) 2 [Golgari Charm](https://web.archive.org/web/20141113000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Golgari]+[Charm]) 2 [Engineered Plague](https://web.archive.org/web/20141113000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Engineered]+[Plague]) 2 [Red Elemental Blast](https://web.archive.org/web/20141113000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Red]+[Elemental]+[Blast]) 1 [Krosan Grip](https://web.archive.org/web/20141113000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Krosan]+[Grip]) 
-
-##### Rare (35)
-
-4 [Deathrite Shaman](https://web.archive.org/web/20141113000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Deathrite]+[Shaman]) 3 [Goblin Rabblemaster](https://web.archive.org/web/20141113000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Goblin]+[Rabblemaster]) 4 [Thoughtseize](https://web.archive.org/web/20141113000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Thoughtseize]) 4 [Abrupt Decay](https://web.archive.org/web/20141113000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Abrupt]+[Decay]) 1 [Sylvan Library](https://web.archive.org/web/20141113000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sylvan]+[Library]) 3 [Badlands](https://web.archive.org/web/20141113000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Badlands]) 3 [Bayou](https://web.archive.org/web/20141113000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Bayou]) 3 [Polluted Delta](https://web.archive.org/web/20141113000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Polluted]+[Delta]) 4 [Verdant Catacombs](https://web.archive.org/web/20141113000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Verdant]+[Catacombs]) 1 [Wooded Foothills](https://web.archive.org/web/20141113000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Wooded]+[Foothills]) 2 [Surgical Extraction](https://web.archive.org/web/20141113000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Surgical]+[Extraction]) 1 [Life from the Loam](https://web.archive.org/web/20141113000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Life]+[from]+[the]+[Loam]) 1 [Engineered Explosives](https://web.archive.org/web/20141113000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Engineered]+[Explosives]) 1 [Pithing Needle](https://web.archive.org/web/20141113000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Pithing]+[Needle]) 
-
-##### Mythic (16)
-
-4 [Dark Confidant](https://web.archive.org/web/20141113000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dark]+[Confidant]) 4 [Tarmogoyf](https://web.archive.org/web/20141113000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Tarmogoyf]) 4 [Liliana of the Veil](https://web.archive.org/web/20141113000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Liliana]+[of]+[the]+[Veil]) 4 [Grove of the Burnwillows](https://web.archive.org/web/20141113000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Grove]+[of]+[the]+[Burnwillows]) 
-
-75 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Deathrite+Shaman) 
-
-[Deal Another Hand](https://web.archive.org/web/20141113000000/http://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Dark+Confidant)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Thoughtseize)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Liliana+of+the+Veil)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Tarmogoyf)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Lightning+Bolt)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Deathrite+Shaman)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Polluted+Delta)
+<section class="archive-deck" data-deck id="hiroyuki_kageyamas_jundth_place_eternal_festival">
+<h2>Hiroyuki Kageyama's Jund—6th Place, Eternal Festival</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Planeswalker (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Liliana]+[of]+[the]+[Veil]">Liliana of the Veil</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Creature (15)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Deathrite]+[Shaman]">Deathrite Shaman</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dark]+[Confidant]">Dark Confidant</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Tarmogoyf]">Tarmogoyf</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Goblin]+[Rabblemaster]">Goblin Rabblemaster</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (7)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Thoughtseize]">Thoughtseize</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Hymn]+[to]+[Tourach]">Hymn to Tourach</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (10)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Abrupt]+[Decay]">Abrupt Decay</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Lightning]+[Bolt]">Lightning Bolt</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Punishing]+[Fire]">Punishing Fire</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (1)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sylvan]+[Library]">Sylvan Library</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (23)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Swamp]">Swamp</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Forest]">Forest</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Badlands]">Badlands</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Bayou]">Bayou</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Grove]+[of]+[the]+[Burnwillows]">Grove of the Burnwillows</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Wasteland]">Wasteland</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Polluted]+[Delta]">Polluted Delta</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Verdant]+[Catacombs]">Verdant Catacombs</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Wooded]+[Foothills]">Wooded Foothills</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (15)</h3>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Golgari]+[Charm]">Golgari Charm</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Surgical]+[Extraction]">Surgical Extraction</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Duress]">Duress</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Engineered]+[Plague]">Engineered Plague</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Red]+[Elemental]+[Blast]">Red Elemental Blast</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Krosan]+[Grip]">Krosan Grip</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ancient]+[Grudge]">Ancient Grudge</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Life]+[from]+[the]+[Loam]">Life from the Loam</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Engineered]+[Explosives]">Engineered Explosives</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Pithing]+[Needle]">Pithing Needle</a></li>
+</ul>
+</div>
+</div>
+</div>
+</section>

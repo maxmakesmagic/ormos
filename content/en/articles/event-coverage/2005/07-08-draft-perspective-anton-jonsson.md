@@ -76,105 +76,63 @@ His next pack seemed to mock him a bit, now offering a [Torrent of Stone](https:
 
 Cut off from black in both directions but with even less red on the way, for the rest of the draft Anton struggled to find quality cards, able to flesh out his deck with filler but not finding many of the powerful options often available to this archetype. The resulting deck had several powerful cards and some potentially strong tricks if they came up in the right order, but it was hurting for quality removal and contained a potentially awkward mix of cards that could be quite poor if they came in the wrong order, even more so than for typical draft decks.
 
-#### Anton Jonsson
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (17)
-
-2 [Callous Deceiver](https://web.archive.org/web/20050708000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCallous%5D+%5BDeceiver%5D) 1 [Soratami Cloudskater](https://web.archive.org/web/20050708000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoratami%5D+%5BCloudskater%5D) 1 [Teller of Tales](https://web.archive.org/web/20050708000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTeller%5D+%5Bof%5D+%5BTales%5D) 1 [Cruel Deceiver](https://web.archive.org/web/20050708000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCruel%5D+%5BDeceiver%5D) 1 [Thief of Hope](https://web.archive.org/web/20050708000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThief%5D+%5Bof%5D+%5BHope%5D) 1 [Mistblade Shinobi](https://web.archive.org/web/20050708000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMistblade%5D+%5BShinobi%5D) 1 [Ninja of the Deep Hours](https://web.archive.org/web/20050708000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNinja%5D+%5Bof%5D+%5Bthe%5D+%5BDeep%5D+%5BHours%5D) 1 [Teardrop Kami](https://web.archive.org/web/20050708000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTeardrop%5D+%5BKami%5D) 1 [Hired Muscle](https://web.archive.org/web/20050708000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHired%5D+%5BMuscle%5D) 1 [Patron of the Nezumi](https://web.archive.org/web/20050708000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPatron%5D+%5Bof%5D+%5Bthe%5D+%5BNezumi%5D) 1 [Moonbow Illusionist](https://web.archive.org/web/20050708000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMoonbow%5D+%5BIllusionist%5D) 1 [Ghost-Lit Warder](https://web.archive.org/web/20050708000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGhost-Lit%5D+%5BWarder%5D) 1 [Dreamcatcher](https://web.archive.org/web/20050708000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDreamcatcher%5D) 1 [Oboro Envoy](https://web.archive.org/web/20050708000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOboro%5D+%5BEnvoy%5D) 1 [Secretkeeper](https://web.archive.org/web/20050708000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSecretkeeper%5D) 1 [Deathmask Nezumi](https://web.archive.org/web/20050708000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeathmask%5D+%5BNezumi%5D) 
-
-##### Sorcery (1)
-
-1 [Kiku's Shadow](https://web.archive.org/web/20050708000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKiku%5D+%5BShadow%5D) 
-
-##### Instant (1)
-
-1 [Hisoka's Defiance](https://web.archive.org/web/20050708000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHisoka%5D+%5BDefiance%5D) 
-
-##### Enchantment (3)
-
-1 [Mystic Restraints](https://web.archive.org/web/20050708000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMystic%5D+%5BRestraints%5D) 2 [Phantom Wings](https://web.archive.org/web/20050708000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPhantom%5D+%5BWings%5D) 
-
-##### Land (18)
-
-10 [Island](https://web.archive.org/web/20050708000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 8 [Swamp](https://web.archive.org/web/20050708000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 
-
-40 Cards 
-
-##### Blue (16)
-
-2 [Callous Deceiver](https://web.archive.org/web/20050708000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCallous%5D+%5BDeceiver%5D) 1 [Soratami Cloudskater](https://web.archive.org/web/20050708000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoratami%5D+%5BCloudskater%5D) 1 [Teller of Tales](https://web.archive.org/web/20050708000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTeller%5D+%5Bof%5D+%5BTales%5D) 1 [Mistblade Shinobi](https://web.archive.org/web/20050708000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMistblade%5D+%5BShinobi%5D) 1 [Ninja of the Deep Hours](https://web.archive.org/web/20050708000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNinja%5D+%5Bof%5D+%5Bthe%5D+%5BDeep%5D+%5BHours%5D) 1 [Teardrop Kami](https://web.archive.org/web/20050708000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTeardrop%5D+%5BKami%5D) 1 [Moonbow Illusionist](https://web.archive.org/web/20050708000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMoonbow%5D+%5BIllusionist%5D) 1 [Ghost-Lit Warder](https://web.archive.org/web/20050708000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGhost-Lit%5D+%5BWarder%5D) 1 [Dreamcatcher](https://web.archive.org/web/20050708000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDreamcatcher%5D) 1 [Oboro Envoy](https://web.archive.org/web/20050708000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOboro%5D+%5BEnvoy%5D) 1 [Secretkeeper](https://web.archive.org/web/20050708000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSecretkeeper%5D) 1 [Hisoka's Defiance](https://web.archive.org/web/20050708000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHisoka%5D+%5BDefiance%5D) 1 [Mystic Restraints](https://web.archive.org/web/20050708000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMystic%5D+%5BRestraints%5D) 2 [Phantom Wings](https://web.archive.org/web/20050708000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPhantom%5D+%5BWings%5D) 
-
-##### Black (6)
-
-1 [Cruel Deceiver](https://web.archive.org/web/20050708000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCruel%5D+%5BDeceiver%5D) 1 [Thief of Hope](https://web.archive.org/web/20050708000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThief%5D+%5Bof%5D+%5BHope%5D) 1 [Hired Muscle](https://web.archive.org/web/20050708000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHired%5D+%5BMuscle%5D) 1 [Patron of the Nezumi](https://web.archive.org/web/20050708000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPatron%5D+%5Bof%5D+%5Bthe%5D+%5BNezumi%5D) 1 [Deathmask Nezumi](https://web.archive.org/web/20050708000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeathmask%5D+%5BNezumi%5D) 1 [Kiku's Shadow](https://web.archive.org/web/20050708000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKiku%5D+%5BShadow%5D) 
-
-##### Colorless (18)
-
-10 [Island](https://web.archive.org/web/20050708000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 8 [Swamp](https://web.archive.org/web/20050708000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 
-
-40 Cards 
-
-##### 1 (2)
-
-1 [Teardrop Kami](https://web.archive.org/web/20050708000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTeardrop%5D+%5BKami%5D) 1 [Dreamcatcher](https://web.archive.org/web/20050708000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDreamcatcher%5D) 
-
-##### 2 (7)
-
-1 [Soratami Cloudskater](https://web.archive.org/web/20050708000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoratami%5D+%5BCloudskater%5D) 1 [Cruel Deceiver](https://web.archive.org/web/20050708000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCruel%5D+%5BDeceiver%5D) 1 [Ghost-Lit Warder](https://web.archive.org/web/20050708000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGhost-Lit%5D+%5BWarder%5D) 1 [Hisoka's Defiance](https://web.archive.org/web/20050708000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHisoka%5D+%5BDefiance%5D) 2 [Phantom Wings](https://web.archive.org/web/20050708000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPhantom%5D+%5BWings%5D) 1 [Kiku's Shadow](https://web.archive.org/web/20050708000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKiku%5D+%5BShadow%5D) 
-
-##### 3 (7)
-
-2 [Callous Deceiver](https://web.archive.org/web/20050708000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCallous%5D+%5BDeceiver%5D) 1 [Thief of Hope](https://web.archive.org/web/20050708000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThief%5D+%5Bof%5D+%5BHope%5D) 1 [Mistblade Shinobi](https://web.archive.org/web/20050708000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMistblade%5D+%5BShinobi%5D) 1 [Hired Muscle](https://web.archive.org/web/20050708000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHired%5D+%5BMuscle%5D) 1 [Moonbow Illusionist](https://web.archive.org/web/20050708000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMoonbow%5D+%5BIllusionist%5D) 1 [Deathmask Nezumi](https://web.archive.org/web/20050708000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeathmask%5D+%5BNezumi%5D) 
-
-##### 4 (4)
-
-1 [Ninja of the Deep Hours](https://web.archive.org/web/20050708000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNinja%5D+%5Bof%5D+%5Bthe%5D+%5BDeep%5D+%5BHours%5D) 1 [Oboro Envoy](https://web.archive.org/web/20050708000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOboro%5D+%5BEnvoy%5D) 1 [Secretkeeper](https://web.archive.org/web/20050708000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSecretkeeper%5D) 1 [Mystic Restraints](https://web.archive.org/web/20050708000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMystic%5D+%5BRestraints%5D) 
-
-##### 5 (1)
-
-1 [Teller of Tales](https://web.archive.org/web/20050708000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTeller%5D+%5Bof%5D+%5BTales%5D) 
-
-##### 7 (1)
-
-1 [Patron of the Nezumi](https://web.archive.org/web/20050708000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPatron%5D+%5Bof%5D+%5Bthe%5D+%5BNezumi%5D) 
-
-22 Cards 
-
-##### Common (34)
-
-10 [Island](https://web.archive.org/web/20050708000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 8 [Swamp](https://web.archive.org/web/20050708000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 2 [Callous Deceiver](https://web.archive.org/web/20050708000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCallous%5D+%5BDeceiver%5D) 1 [Soratami Cloudskater](https://web.archive.org/web/20050708000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoratami%5D+%5BCloudskater%5D) 1 [Teller of Tales](https://web.archive.org/web/20050708000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTeller%5D+%5Bof%5D+%5BTales%5D) 1 [Cruel Deceiver](https://web.archive.org/web/20050708000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCruel%5D+%5BDeceiver%5D) 1 [Thief of Hope](https://web.archive.org/web/20050708000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThief%5D+%5Bof%5D+%5BHope%5D) 1 [Mistblade Shinobi](https://web.archive.org/web/20050708000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMistblade%5D+%5BShinobi%5D) 1 [Ninja of the Deep Hours](https://web.archive.org/web/20050708000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNinja%5D+%5Bof%5D+%5Bthe%5D+%5BDeep%5D+%5BHours%5D) 1 [Teardrop Kami](https://web.archive.org/web/20050708000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTeardrop%5D+%5BKami%5D) 1 [Moonbow Illusionist](https://web.archive.org/web/20050708000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMoonbow%5D+%5BIllusionist%5D) 1 [Dreamcatcher](https://web.archive.org/web/20050708000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDreamcatcher%5D) 1 [Deathmask Nezumi](https://web.archive.org/web/20050708000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeathmask%5D+%5BNezumi%5D) 1 [Hisoka's Defiance](https://web.archive.org/web/20050708000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHisoka%5D+%5BDefiance%5D) 1 [Mystic Restraints](https://web.archive.org/web/20050708000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMystic%5D+%5BRestraints%5D) 2 [Phantom Wings](https://web.archive.org/web/20050708000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPhantom%5D+%5BWings%5D) 
-
-##### Uncommon (5)
-
-1 [Hired Muscle](https://web.archive.org/web/20050708000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHired%5D+%5BMuscle%5D) 1 [Ghost-Lit Warder](https://web.archive.org/web/20050708000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGhost-Lit%5D+%5BWarder%5D) 1 [Oboro Envoy](https://web.archive.org/web/20050708000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOboro%5D+%5BEnvoy%5D) 1 [Secretkeeper](https://web.archive.org/web/20050708000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSecretkeeper%5D) 1 [Kiku's Shadow](https://web.archive.org/web/20050708000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKiku%5D+%5BShadow%5D) 
-
-##### Rare (1)
-
-1 [Patron of the Nezumi](https://web.archive.org/web/20050708000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPatron%5D+%5Bof%5D+%5Bthe%5D+%5BNezumi%5D) 
-
-40 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-
-[Deal Another Hand](https://web.archive.org/web/20050708000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mistblade+Shinobi)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Moonbow+Illusionist)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Thief+of+Hope)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-
-a:22:{i:0;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"10";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Island";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"8";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:5:"Swamp";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Callous Deceiver";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Soratami Cloudskater";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Teller of Tales";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Cruel Deceiver";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Thief of Hope";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Mistblade Shinobi";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:23:"Ninja of the Deep Hours";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Teardrop Kami";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Hired Muscle";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Patron of the Nezumi";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Moonbow Illusionist";s:22:"field\_card\_image\_front";a:0:{}}}i:13;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Ghost-Lit Warder";s:22:"field\_card\_image\_front";a:0:{}}}i:14;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Dreamcatcher";s:22:"field\_card\_image\_front";a:0:{}}}i:15;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Oboro Envoy";s:22:"field\_card\_image\_front";a:0:{}}}i:16;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Secretkeeper";s:22:"field\_card\_image\_front";a:0:{}}}i:17;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Deathmask Nezumi";s:22:"field\_card\_image\_front";a:0:{}}}i:18;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Hisoka's Defiance";s:22:"field\_card\_image\_front";a:0:{}}}i:19;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Mystic Restraints";s:22:"field\_card\_image\_front";a:0:{}}}i:20;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Phantom Wings";s:22:"field\_card\_image\_front";a:0:{}}}i:21;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Kiku's Shadow";s:22:"field\_card\_image\_front";a:0:{}}}} 
+<section class="archive-deck" data-deck id="anton_jonsson">
+<h2>Anton Jonsson</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (40)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (17)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCallous%5D+%5BDeceiver%5D">Callous Deceiver</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoratami%5D+%5BCloudskater%5D">Soratami Cloudskater</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTeller%5D+%5Bof%5D+%5BTales%5D">Teller of Tales</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCruel%5D+%5BDeceiver%5D">Cruel Deceiver</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThief%5D+%5Bof%5D+%5BHope%5D">Thief of Hope</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMistblade%5D+%5BShinobi%5D">Mistblade Shinobi</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNinja%5D+%5Bof%5D+%5Bthe%5D+%5BDeep%5D+%5BHours%5D">Ninja of the Deep Hours</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTeardrop%5D+%5BKami%5D">Teardrop Kami</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHired%5D+%5BMuscle%5D">Hired Muscle</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPatron%5D+%5Bof%5D+%5Bthe%5D+%5BNezumi%5D">Patron of the Nezumi</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMoonbow%5D+%5BIllusionist%5D">Moonbow Illusionist</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGhost-Lit%5D+%5BWarder%5D">Ghost-Lit Warder</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDreamcatcher%5D">Dreamcatcher</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOboro%5D+%5BEnvoy%5D">Oboro Envoy</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSecretkeeper%5D">Secretkeeper</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeathmask%5D+%5BNezumi%5D">Deathmask Nezumi</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (1)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKiku%5D+%5BShadow%5D">Kiku's Shadow</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (1)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHisoka%5D+%5BDefiance%5D">Hisoka's Defiance</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (3)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMystic%5D+%5BRestraints%5D">Mystic Restraints</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPhantom%5D+%5BWings%5D">Phantom Wings</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (18)</h4>
+<ul>
+<li data-quantity="10"><span class="archive-deck-quantity">10</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D">Island</a></li>
+<li data-quantity="8"><span class="archive-deck-quantity">8</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D">Swamp</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 After the draft I sat down with Anton to get his thoughts on the draft and the format. When asked how he thought the draft had gone, he replied, "The deck's not very good. I was obviously heavily cut off in black, but I'm not sure what I could have done to switch." When I asked which choices were difficult, he immediately jumped to the first *Betrayers* pack.
 

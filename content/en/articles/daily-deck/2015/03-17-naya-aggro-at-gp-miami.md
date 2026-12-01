@@ -77,116 +77,70 @@ Another surprise is the lands themselves.
 
 Unlike Abzan aggro, the white splash isn't so demanding, with only spells having a single colored symbol. However, [Chained to the Rocks](https://web.archive.org/web/20150317000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chained+to+the+Rocks) requires a certain number of Mountains. There aren't any shock lands like in Modern and the deck refuses to use [Evolving Wilds](https://web.archive.org/web/20150317000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Evolving+Wilds) due to its enters-tapped effect. I made a quick count, and the result: 15 red sources, 16 green sources, and 10 white sources. Of course, this includes the full eight fetch lands and, you guessed it, four [Mana Confluence](https://web.archive.org/web/20150317000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mana+Confluence)s. I'd say the mana base is a work of art.
 
-#### Zan Syed's Naya Aggro—Top 8, GP Miami
-
-##### 
-
-[![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)](https://web.archive.org/web/20150317000000/http://magic.wizards.com/en/decklist/deck-list-ea38800b2d1a792e6d6c2413e7f7f5f5?n=Zan%20Syed%27s%20Naya%20Aggro%E2%80%94Top%208%2C%20GP%20Miami)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Planeswalker (1)
-
-1 [Chandra, Pyromaster](https://web.archive.org/web/20150317000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Chandra,]+[Pyromaster]) 
-
-##### Creature (24)
-
-4 [Shaman of the Great Hunt](https://web.archive.org/web/20150317000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Shaman]+[of]+[the]+[Great]+[Hunt]) 4 [Fanatic of Xenagos](https://web.archive.org/web/20150317000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Fanatic]+[of]+[Xenagos]) 4 [Goblin Rabblemaster](https://web.archive.org/web/20150317000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Goblin]+[Rabblemaster]) 4 [Stormbreath Dragon](https://web.archive.org/web/20150317000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Stormbreath]+[Dragon]) 4 [Heir of the Wilds](https://web.archive.org/web/20150317000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Heir]+[of]+[the]+[Wilds]) 4 [Elvish Mystic](https://web.archive.org/web/20150317000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Elvish]+[Mystic]) 
-
-##### Instant (5)
-
-2 [Valorous Stance](https://web.archive.org/web/20150317000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Valorous]+[Stance]) 3 [Lightning Strike](https://web.archive.org/web/20150317000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Lightning]+[Strike]) 
-
-##### Enchantment (6)
-
-4 [Chained to the Rocks](https://web.archive.org/web/20150317000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Chained]+[to]+[the]+[Rocks]) 2 [Outpost Siege](https://web.archive.org/web/20150317000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Outpost]+[Siege]) 
-
-##### Land (24)
-
-1 [Plains](https://web.archive.org/web/20150317000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Plains]) 6 [Mountain](https://web.archive.org/web/20150317000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mountain]) 4 [Forest](https://web.archive.org/web/20150317000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Forest]) 4 [Mana Confluence](https://web.archive.org/web/20150317000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mana]+[Confluence]) 1 [Battlefield Forge](https://web.archive.org/web/20150317000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Battlefield]+[Forge]) 4 [Windswept Heath](https://web.archive.org/web/20150317000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Windswept]+[Heath]) 4 [Wooded Foothills](https://web.archive.org/web/20150317000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Wooded]+[Foothills]) 
-
-60 Cards 
-
-##### Sideboard (15)
-
-2 [Hornet Nest](https://web.archive.org/web/20150317000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Hornet]+[Nest]) 2 [Ashcloud Phoenix](https://web.archive.org/web/20150317000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ashcloud]+[Phoenix]) 3 [Arc Lightning](https://web.archive.org/web/20150317000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Arc]+[Lightning]) 1 [Xenagos, the Reveler](https://web.archive.org/web/20150317000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Xenagos,]+[the]+[Reveler]) 2 [Mob Rule](https://web.archive.org/web/20150317000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mob]+[Rule]) 2 [Destructive Revelry](https://web.archive.org/web/20150317000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Destructive]+[Revelry]) 3 [Wild Slash](https://web.archive.org/web/20150317000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Wild]+[Slash]) 
-
-##### White (6)
-
-4 [Chained to the Rocks](https://web.archive.org/web/20150317000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Chained]+[to]+[the]+[Rocks]) 2 [Valorous Stance](https://web.archive.org/web/20150317000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Valorous]+[Stance]) 
-
-##### Red (28)
-
-4 [Shaman of the Great Hunt](https://web.archive.org/web/20150317000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Shaman]+[of]+[the]+[Great]+[Hunt]) 4 [Goblin Rabblemaster](https://web.archive.org/web/20150317000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Goblin]+[Rabblemaster]) 4 [Stormbreath Dragon](https://web.archive.org/web/20150317000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Stormbreath]+[Dragon]) 3 [Lightning Strike](https://web.archive.org/web/20150317000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Lightning]+[Strike]) 1 [Chandra, Pyromaster](https://web.archive.org/web/20150317000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Chandra,]+[Pyromaster]) 2 [Outpost Siege](https://web.archive.org/web/20150317000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Outpost]+[Siege]) 2 [Ashcloud Phoenix](https://web.archive.org/web/20150317000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ashcloud]+[Phoenix]) 3 [Arc Lightning](https://web.archive.org/web/20150317000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Arc]+[Lightning]) 2 [Mob Rule](https://web.archive.org/web/20150317000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mob]+[Rule]) 3 [Wild Slash](https://web.archive.org/web/20150317000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Wild]+[Slash]) 
-
-##### Green (10)
-
-4 [Heir of the Wilds](https://web.archive.org/web/20150317000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Heir]+[of]+[the]+[Wilds]) 4 [Elvish Mystic](https://web.archive.org/web/20150317000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Elvish]+[Mystic]) 2 [Hornet Nest](https://web.archive.org/web/20150317000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Hornet]+[Nest]) 
-
-##### Multi colored (7)
-
-4 [Fanatic of Xenagos](https://web.archive.org/web/20150317000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Fanatic]+[of]+[Xenagos]) 1 [Xenagos, the Reveler](https://web.archive.org/web/20150317000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Xenagos,]+[the]+[Reveler]) 2 [Destructive Revelry](https://web.archive.org/web/20150317000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Destructive]+[Revelry]) 
-
-##### Colorless (24)
-
-1 [Plains](https://web.archive.org/web/20150317000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Plains]) 6 [Mountain](https://web.archive.org/web/20150317000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mountain]) 4 [Forest](https://web.archive.org/web/20150317000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Forest]) 4 [Mana Confluence](https://web.archive.org/web/20150317000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mana]+[Confluence]) 1 [Battlefield Forge](https://web.archive.org/web/20150317000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Battlefield]+[Forge]) 4 [Windswept Heath](https://web.archive.org/web/20150317000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Windswept]+[Heath]) 4 [Wooded Foothills](https://web.archive.org/web/20150317000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Wooded]+[Foothills]) 
-
-75 Cards 
-
-##### 1 (11)
-
-4 [Elvish Mystic](https://web.archive.org/web/20150317000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Elvish]+[Mystic]) 4 [Chained to the Rocks](https://web.archive.org/web/20150317000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Chained]+[to]+[the]+[Rocks]) 3 [Wild Slash](https://web.archive.org/web/20150317000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Wild]+[Slash]) 
-
-##### 2 (11)
-
-4 [Heir of the Wilds](https://web.archive.org/web/20150317000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Heir]+[of]+[the]+[Wilds]) 2 [Valorous Stance](https://web.archive.org/web/20150317000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Valorous]+[Stance]) 3 [Lightning Strike](https://web.archive.org/web/20150317000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Lightning]+[Strike]) 2 [Destructive Revelry](https://web.archive.org/web/20150317000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Destructive]+[Revelry]) 
-
-##### 3 (13)
-
-4 [Fanatic of Xenagos](https://web.archive.org/web/20150317000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Fanatic]+[of]+[Xenagos]) 4 [Goblin Rabblemaster](https://web.archive.org/web/20150317000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Goblin]+[Rabblemaster]) 2 [Hornet Nest](https://web.archive.org/web/20150317000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Hornet]+[Nest]) 3 [Arc Lightning](https://web.archive.org/web/20150317000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Arc]+[Lightning]) 
-
-##### 4 (10)
-
-4 [Shaman of the Great Hunt](https://web.archive.org/web/20150317000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Shaman]+[of]+[the]+[Great]+[Hunt]) 1 [Chandra, Pyromaster](https://web.archive.org/web/20150317000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Chandra,]+[Pyromaster]) 2 [Outpost Siege](https://web.archive.org/web/20150317000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Outpost]+[Siege]) 2 [Ashcloud Phoenix](https://web.archive.org/web/20150317000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ashcloud]+[Phoenix]) 1 [Xenagos, the Reveler](https://web.archive.org/web/20150317000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Xenagos,]+[the]+[Reveler]) 
-
-##### 5 (4)
-
-4 [Stormbreath Dragon](https://web.archive.org/web/20150317000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Stormbreath]+[Dragon]) 
-
-##### 6 (2)
-
-2 [Mob Rule](https://web.archive.org/web/20150317000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mob]+[Rule]) 
-
-51 Cards 
-
-##### Common (18)
-
-4 [Elvish Mystic](https://web.archive.org/web/20150317000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Elvish]+[Mystic]) 3 [Lightning Strike](https://web.archive.org/web/20150317000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Lightning]+[Strike]) 1 [Plains](https://web.archive.org/web/20150317000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Plains]) 6 [Mountain](https://web.archive.org/web/20150317000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mountain]) 4 [Forest](https://web.archive.org/web/20150317000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Forest]) 
-
-##### Uncommon (18)
-
-4 [Fanatic of Xenagos](https://web.archive.org/web/20150317000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Fanatic]+[of]+[Xenagos]) 4 [Heir of the Wilds](https://web.archive.org/web/20150317000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Heir]+[of]+[the]+[Wilds]) 2 [Valorous Stance](https://web.archive.org/web/20150317000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Valorous]+[Stance]) 3 [Arc Lightning](https://web.archive.org/web/20150317000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Arc]+[Lightning]) 2 [Destructive Revelry](https://web.archive.org/web/20150317000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Destructive]+[Revelry]) 3 [Wild Slash](https://web.archive.org/web/20150317000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Wild]+[Slash]) 
-
-##### Rare (27)
-
-4 [Goblin Rabblemaster](https://web.archive.org/web/20150317000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Goblin]+[Rabblemaster]) 4 [Chained to the Rocks](https://web.archive.org/web/20150317000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Chained]+[to]+[the]+[Rocks]) 2 [Outpost Siege](https://web.archive.org/web/20150317000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Outpost]+[Siege]) 4 [Mana Confluence](https://web.archive.org/web/20150317000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mana]+[Confluence]) 1 [Battlefield Forge](https://web.archive.org/web/20150317000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Battlefield]+[Forge]) 4 [Windswept Heath](https://web.archive.org/web/20150317000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Windswept]+[Heath]) 4 [Wooded Foothills](https://web.archive.org/web/20150317000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Wooded]+[Foothills]) 2 [Hornet Nest](https://web.archive.org/web/20150317000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Hornet]+[Nest]) 2 [Mob Rule](https://web.archive.org/web/20150317000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mob]+[Rule]) 
-
-##### Mythic (12)
-
-4 [Shaman of the Great Hunt](https://web.archive.org/web/20150317000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Shaman]+[of]+[the]+[Great]+[Hunt]) 4 [Stormbreath Dragon](https://web.archive.org/web/20150317000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Stormbreath]+[Dragon]) 1 [Chandra, Pyromaster](https://web.archive.org/web/20150317000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Chandra,]+[Pyromaster]) 2 [Ashcloud Phoenix](https://web.archive.org/web/20150317000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ashcloud]+[Phoenix]) 1 [Xenagos, the Reveler](https://web.archive.org/web/20150317000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Xenagos,]+[the]+[Reveler]) 
-
-75 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Shaman+of+the+Great+Hunt) 
-
-[Deal Another Hand](https://web.archive.org/web/20150317000000/http://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Lightning+Strike)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mana+Confluence)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Plains)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mana+Confluence)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Wooded+Foothills)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Stormbreath+Dragon)
+<section class="archive-deck" data-deck id="zan_syeds_naya_aggrotop__gp_miami">
+<h2>Zan Syed's Naya Aggro—Top 8, GP Miami</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Planeswalker (1)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Chandra,]+[Pyromaster]">Chandra, Pyromaster</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Creature (24)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Shaman]+[of]+[the]+[Great]+[Hunt]">Shaman of the Great Hunt</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Fanatic]+[of]+[Xenagos]">Fanatic of Xenagos</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Goblin]+[Rabblemaster]">Goblin Rabblemaster</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Stormbreath]+[Dragon]">Stormbreath Dragon</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Heir]+[of]+[the]+[Wilds]">Heir of the Wilds</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Elvish]+[Mystic]">Elvish Mystic</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (5)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Valorous]+[Stance]">Valorous Stance</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Lightning]+[Strike]">Lightning Strike</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (6)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Chained]+[to]+[the]+[Rocks]">Chained to the Rocks</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Outpost]+[Siege]">Outpost Siege</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (24)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Plains]">Plains</a></li>
+<li data-quantity="6"><span class="archive-deck-quantity">6</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mountain]">Mountain</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Forest]">Forest</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mana]+[Confluence]">Mana Confluence</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Battlefield]+[Forge]">Battlefield Forge</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Windswept]+[Heath]">Windswept Heath</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Wooded]+[Foothills]">Wooded Foothills</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (15)</h3>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Hornet]+[Nest]">Hornet Nest</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ashcloud]+[Phoenix]">Ashcloud Phoenix</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Arc]+[Lightning]">Arc Lightning</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Xenagos,]+[the]+[Reveler]">Xenagos, the Reveler</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mob]+[Rule]">Mob Rule</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Destructive]+[Revelry]">Destructive Revelry</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Wild]+[Slash]">Wild Slash</a></li>
+</ul>
+</div>
+</div>
+</div>
+</section>

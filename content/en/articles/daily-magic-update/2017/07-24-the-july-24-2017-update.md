@@ -138,110 +138,55 @@ The *Magic* Bracket, for those of you who aren't familiar, is a single-eliminati
 
 And this is the list with which William Jensen took down a second Grand Prix in a row, a cycling and -1/-1 counters deck that could positively go off with [Archfiend of Ifnir](https://web.archive.org/web/20170724000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Archfiend+of+Ifnir). Black-green was a bit under-appreciated in *Amonkhet* Draft, because it wasn't the fastest of the color combinations—but with *Hour of Devastation* in the mix, it became quite powerful in its own right, and helped Jensen secure yet another trophy on his massive mantle.
 
-#### William Jensen's Grand Prix Kyoto–Winning Draft Deck
-
-##### 
-
- ![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (16)
-
-2 [Oasis Ritualist](https://web.archive.org/web/20170724000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOasis%5D+%5BRitualist%5D) 2 [Rampaging Hippo](https://web.archive.org/web/20170724000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRampaging%5D+%5BHippo%5D) 1 [Archfiend of Ifnir](https://web.archive.org/web/20170724000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArchfiend%5D+%5Bof%5D+%5BIfnir%5D) 1 [Bone Picker](https://web.archive.org/web/20170724000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBone%5D+%5BPicker%5D) 1 [Quarry Hauler](https://web.archive.org/web/20170724000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BQuarry%5D+%5BHauler%5D) 1 [Grisly Survivor](https://web.archive.org/web/20170724000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrisly%5D+%5BSurvivor%5D) 1 [Khenra Eternal](https://web.archive.org/web/20170724000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKhenra%5D+%5BEternal%5D) 1 [Lurching Rotbeast](https://web.archive.org/web/20170724000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLurching%5D+%5BRotbeast%5D) 1 [Ruin Rat](https://web.archive.org/web/20170724000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRuin%5D+%5BRat%5D) 1 [Wretched Camel](https://web.archive.org/web/20170724000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWretched%5D+%5BCamel%5D) 1 [Granitic Titan](https://web.archive.org/web/20170724000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGranitic%5D+%5BTitan%5D) 1 [Resilient Khenra](https://web.archive.org/web/20170724000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BResilient%5D+%5BKhenra%5D) 1 [Sifter Wurm](https://web.archive.org/web/20170724000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSifter%5D+%5BWurm%5D) 1 [Obelisk Spider](https://web.archive.org/web/20170724000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BObelisk%5D+%5BSpider%5D) 
-
-##### Sorcery (1)
-
-1 [Destined // Lead](https://web.archive.org/web/20170724000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDestined%5D+%5B&%5D+%5BLead%5D) 
-
-##### Instant (6)
-
-2 [Scarab Feast](https://web.archive.org/web/20170724000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScarab%5D+%5BFeast%5D) 2 [Torment of Venom](https://web.archive.org/web/20170724000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTorment%5D+%5Bof%5D+%5BVenom%5D) 1 [Splendid Agony](https://web.archive.org/web/20170724000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSplendid%5D+%5BAgony%5D) 1 [Supernatural Stamina](https://web.archive.org/web/20170724000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSupernatural%5D+%5BStamina%5D) 
-
-##### Land (17)
-
-8 [Swamp](https://web.archive.org/web/20170724000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 8 [Forest](https://web.archive.org/web/20170724000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 1 [Desert of the Indomitable](https://web.archive.org/web/20170724000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDesert%5D+%5Bof%5D+%5Bthe%5D+%5BIndomitable%5D) 
-
-40 Cards 
-
-##### Black (13)
-
-1 [Archfiend of Ifnir](https://web.archive.org/web/20170724000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArchfiend%5D+%5Bof%5D+%5BIfnir%5D) 1 [Bone Picker](https://web.archive.org/web/20170724000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBone%5D+%5BPicker%5D) 1 [Grisly Survivor](https://web.archive.org/web/20170724000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrisly%5D+%5BSurvivor%5D) 1 [Khenra Eternal](https://web.archive.org/web/20170724000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKhenra%5D+%5BEternal%5D) 1 [Lurching Rotbeast](https://web.archive.org/web/20170724000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLurching%5D+%5BRotbeast%5D) 1 [Ruin Rat](https://web.archive.org/web/20170724000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRuin%5D+%5BRat%5D) 1 [Wretched Camel](https://web.archive.org/web/20170724000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWretched%5D+%5BCamel%5D) 2 [Scarab Feast](https://web.archive.org/web/20170724000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScarab%5D+%5BFeast%5D) 2 [Torment of Venom](https://web.archive.org/web/20170724000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTorment%5D+%5Bof%5D+%5BVenom%5D) 1 [Splendid Agony](https://web.archive.org/web/20170724000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSplendid%5D+%5BAgony%5D) 1 [Supernatural Stamina](https://web.archive.org/web/20170724000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSupernatural%5D+%5BStamina%5D) 
-
-##### Red (1)
-
-1 [Granitic Titan](https://web.archive.org/web/20170724000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGranitic%5D+%5BTitan%5D) 
-
-##### Green (8)
-
-2 [Oasis Ritualist](https://web.archive.org/web/20170724000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOasis%5D+%5BRitualist%5D) 2 [Rampaging Hippo](https://web.archive.org/web/20170724000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRampaging%5D+%5BHippo%5D) 1 [Quarry Hauler](https://web.archive.org/web/20170724000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BQuarry%5D+%5BHauler%5D) 1 [Resilient Khenra](https://web.archive.org/web/20170724000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BResilient%5D+%5BKhenra%5D) 1 [Sifter Wurm](https://web.archive.org/web/20170724000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSifter%5D+%5BWurm%5D) 1 [Destined // Lead](https://web.archive.org/web/20170724000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDestined%5D+%5B&%5D+%5BLead%5D) 
-
-##### Multi colored (1)
-
-1 [Obelisk Spider](https://web.archive.org/web/20170724000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BObelisk%5D+%5BSpider%5D) 
-
-##### Colorless (17)
-
-8 [Swamp](https://web.archive.org/web/20170724000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 8 [Forest](https://web.archive.org/web/20170724000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 1 [Desert of the Indomitable](https://web.archive.org/web/20170724000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDesert%5D+%5Bof%5D+%5Bthe%5D+%5BIndomitable%5D) 
-
-40 Cards 
-
-##### 1 (3)
-
-2 [Scarab Feast](https://web.archive.org/web/20170724000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScarab%5D+%5BFeast%5D) 1 [Supernatural Stamina](https://web.archive.org/web/20170724000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSupernatural%5D+%5BStamina%5D) 
-
-##### 2 (4)
-
-1 [Khenra Eternal](https://web.archive.org/web/20170724000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKhenra%5D+%5BEternal%5D) 1 [Ruin Rat](https://web.archive.org/web/20170724000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRuin%5D+%5BRat%5D) 1 [Wretched Camel](https://web.archive.org/web/20170724000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWretched%5D+%5BCamel%5D) 1 [Resilient Khenra](https://web.archive.org/web/20170724000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BResilient%5D+%5BKhenra%5D) 
-
-##### 3 (3)
-
-1 [Grisly Survivor](https://web.archive.org/web/20170724000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrisly%5D+%5BSurvivor%5D) 1 [Obelisk Spider](https://web.archive.org/web/20170724000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BObelisk%5D+%5BSpider%5D) 1 [Splendid Agony](https://web.archive.org/web/20170724000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSplendid%5D+%5BAgony%5D) 
-
-##### 4 (8)
-
-2 [Oasis Ritualist](https://web.archive.org/web/20170724000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOasis%5D+%5BRitualist%5D) 1 [Bone Picker](https://web.archive.org/web/20170724000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBone%5D+%5BPicker%5D) 1 [Quarry Hauler](https://web.archive.org/web/20170724000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BQuarry%5D+%5BHauler%5D) 1 [Lurching Rotbeast](https://web.archive.org/web/20170724000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLurching%5D+%5BRotbeast%5D) 1 [Destined // Lead](https://web.archive.org/web/20170724000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDestined%5D+%5B&%5D+%5BLead%5D) 2 [Torment of Venom](https://web.archive.org/web/20170724000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTorment%5D+%5Bof%5D+%5BVenom%5D) 
-
-##### 5 (1)
-
-1 [Archfiend of Ifnir](https://web.archive.org/web/20170724000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArchfiend%5D+%5Bof%5D+%5BIfnir%5D) 
-
-##### 6 (3)
-
-2 [Rampaging Hippo](https://web.archive.org/web/20170724000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRampaging%5D+%5BHippo%5D) 1 [Granitic Titan](https://web.archive.org/web/20170724000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGranitic%5D+%5BTitan%5D) 
-
-##### 7 (1)
-
-1 [Sifter Wurm](https://web.archive.org/web/20170724000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSifter%5D+%5BWurm%5D) 
-
-23 Cards 
-
-##### Common (34)
-
-2 [Oasis Ritualist](https://web.archive.org/web/20170724000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOasis%5D+%5BRitualist%5D) 2 [Rampaging Hippo](https://web.archive.org/web/20170724000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRampaging%5D+%5BHippo%5D) 1 [Quarry Hauler](https://web.archive.org/web/20170724000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BQuarry%5D+%5BHauler%5D) 1 [Grisly Survivor](https://web.archive.org/web/20170724000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrisly%5D+%5BSurvivor%5D) 1 [Khenra Eternal](https://web.archive.org/web/20170724000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKhenra%5D+%5BEternal%5D) 1 [Lurching Rotbeast](https://web.archive.org/web/20170724000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLurching%5D+%5BRotbeast%5D) 1 [Ruin Rat](https://web.archive.org/web/20170724000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRuin%5D+%5BRat%5D) 1 [Wretched Camel](https://web.archive.org/web/20170724000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWretched%5D+%5BCamel%5D) 1 [Granitic Titan](https://web.archive.org/web/20170724000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGranitic%5D+%5BTitan%5D) 2 [Scarab Feast](https://web.archive.org/web/20170724000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScarab%5D+%5BFeast%5D) 2 [Torment of Venom](https://web.archive.org/web/20170724000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTorment%5D+%5Bof%5D+%5BVenom%5D) 1 [Splendid Agony](https://web.archive.org/web/20170724000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSplendid%5D+%5BAgony%5D) 1 [Supernatural Stamina](https://web.archive.org/web/20170724000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSupernatural%5D+%5BStamina%5D) 8 [Swamp](https://web.archive.org/web/20170724000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 8 [Forest](https://web.archive.org/web/20170724000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 1 [Desert of the Indomitable](https://web.archive.org/web/20170724000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDesert%5D+%5Bof%5D+%5Bthe%5D+%5BIndomitable%5D) 
-
-##### Uncommon (4)
-
-1 [Bone Picker](https://web.archive.org/web/20170724000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBone%5D+%5BPicker%5D) 1 [Sifter Wurm](https://web.archive.org/web/20170724000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSifter%5D+%5BWurm%5D) 1 [Obelisk Spider](https://web.archive.org/web/20170724000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BObelisk%5D+%5BSpider%5D) 1 [Destined // Lead](https://web.archive.org/web/20170724000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDestined%5D+%5B&%5D+%5BLead%5D) 
-
-##### Rare (2)
-
-1 [Archfiend of Ifnir](https://web.archive.org/web/20170724000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArchfiend%5D+%5Bof%5D+%5BIfnir%5D) 1 [Resilient Khenra](https://web.archive.org/web/20170724000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BResilient%5D+%5BKhenra%5D) 
-
-40 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Oasis+Ritualist)
-
-[Deal Another Hand](https://web.archive.org/web/20170724000000/http://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Granitic+Titan)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Scarab+Feast)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Torment+of+Venom)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-
-a:22:{i:0;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Oasis Ritualist";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Rampaging Hippo";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Archfiend of Ifnir";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Bone Picker";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Quarry Hauler";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Grisly Survivor";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Khenra Eternal";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Lurching Rotbeast";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Ruin Rat";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Wretched Camel";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Granitic Titan";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Resilient Khenra";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Sifter Wurm";s:22:"field\_card\_image\_front";a:0:{}}}i:13;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Obelisk Spider";s:22:"field\_card\_image\_front";a:0:{}}}i:14;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Destined // Lead";s:22:"field\_card\_image\_front";a:0:{}}}i:15;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Scarab Feast";s:22:"field\_card\_image\_front";a:0:{}}}i:16;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Torment of Venom";s:22:"field\_card\_image\_front";a:0:{}}}i:17;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Splendid Agony";s:22:"field\_card\_image\_front";a:0:{}}}i:18;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Supernatural Stamina";s:22:"field\_card\_image\_front";a:0:{}}}i:19;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"8";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:5:"Swamp";s:22:"field\_card\_image\_front";a:0:{}}}i:20;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"8";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Forest";s:22:"field\_card\_image\_front";a:0:{}}}i:21;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:25:"Desert of the Indomitable";s:22:"field\_card\_image\_front";a:0:{}}}}
+<section class="archive-deck" data-deck id="william_jensens_grand_prix_kyotowinning_draft_deck">
+<h2>William Jensen's Grand Prix Kyoto–Winning Draft Deck</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (40)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (16)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOasis%5D+%5BRitualist%5D">Oasis Ritualist</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRampaging%5D+%5BHippo%5D">Rampaging Hippo</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArchfiend%5D+%5Bof%5D+%5BIfnir%5D">Archfiend of Ifnir</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBone%5D+%5BPicker%5D">Bone Picker</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BQuarry%5D+%5BHauler%5D">Quarry Hauler</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrisly%5D+%5BSurvivor%5D">Grisly Survivor</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKhenra%5D+%5BEternal%5D">Khenra Eternal</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLurching%5D+%5BRotbeast%5D">Lurching Rotbeast</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRuin%5D+%5BRat%5D">Ruin Rat</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWretched%5D+%5BCamel%5D">Wretched Camel</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGranitic%5D+%5BTitan%5D">Granitic Titan</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BResilient%5D+%5BKhenra%5D">Resilient Khenra</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSifter%5D+%5BWurm%5D">Sifter Wurm</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BObelisk%5D+%5BSpider%5D">Obelisk Spider</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (1)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDestined%5D+%5B&amp;%5D+%5BLead%5D">Destined // Lead</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (6)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScarab%5D+%5BFeast%5D">Scarab Feast</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTorment%5D+%5Bof%5D+%5BVenom%5D">Torment of Venom</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSplendid%5D+%5BAgony%5D">Splendid Agony</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSupernatural%5D+%5BStamina%5D">Supernatural Stamina</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (17)</h4>
+<ul>
+<li data-quantity="8"><span class="archive-deck-quantity">8</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D">Swamp</a></li>
+<li data-quantity="8"><span class="archive-deck-quantity">8</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D">Forest</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDesert%5D+%5Bof%5D+%5Bthe%5D+%5BIndomitable%5D">Desert of the Indomitable</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>

@@ -220,109 +220,70 @@ Serpentine Kavu との 2 択でかなり悩んでいたようだったが、Elf 
 
 **15th**: Maggot Carrier
 
-#### Benedikt Klauser
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (14)
-
-1 [Charging Troll](https://web.archive.org/web/20220123033630/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCharging%5D+%5BTroll%5D) 1 [Horned Kavu](https://web.archive.org/web/20220123033630/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHorned%5D+%5BKavu%5D) 2 [Kavu Climber](https://web.archive.org/web/20220123033630/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKavu%5D+%5BClimber%5D) 1 [Nomadic Elf](https://web.archive.org/web/20220123033630/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNomadic%5D+%5BElf%5D) 1 [Quirion Explorer](https://web.archive.org/web/20220123033630/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BQuirion%5D+%5BExplorer%5D) 1 [Quirion Sentinel](https://web.archive.org/web/20220123033630/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BQuirion%5D+%5BSentinel%5D) 1 [Rooting Kavu](https://web.archive.org/web/20220123033630/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRooting%5D+%5BKavu%5D) 1 [Serpentine Kavu](https://web.archive.org/web/20220123033630/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSerpentine%5D+%5BKavu%5D) 1 [Stone Kavu](https://web.archive.org/web/20220123033630/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStone%5D+%5BKavu%5D) 1 [Thornscape Familiar](https://web.archive.org/web/20220123033630/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThornscape%5D+%5BFamiliar%5D) 1 [Voracious Cobra](https://web.archive.org/web/20220123033630/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVoracious%5D+%5BCobra%5D) 2 [Yavimaya Barbarian](https://web.archive.org/web/20220123033630/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BYavimaya%5D+%5BBarbarian%5D) 
-
-##### Sorcery (2)
-
-1 [Obliterate](https://web.archive.org/web/20220123033630/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BObliterate%5D) 1 [Restock](https://web.archive.org/web/20220123033630/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRestock%5D) 
-
-##### Instant (2)
-
-1 [Aggressive Urge](https://web.archive.org/web/20220123033630/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAggressive%5D+%5BUrge%5D) 1 [Zap](https://web.archive.org/web/20220123033630/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BZap%5D) 
-
-##### Enchantment (4)
-
-2 [Armadillo Cloak](https://web.archive.org/web/20220123033630/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArmadillo%5D+%5BCloak%5D) 1 [Fertile Ground](https://web.archive.org/web/20220123033630/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFertile%5D+%5BGround%5D) 1 [Fires of Yavimaya](https://web.archive.org/web/20220123033630/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFires%5D+%5Bof%5D+%5BYavimaya%5D) 
-
-##### Land (17)
-
-8 [Forest](https://web.archive.org/web/20220123033630/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 5 [Mountain](https://web.archive.org/web/20220123033630/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 3 [Plains](https://web.archive.org/web/20220123033630/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 1 [Tinder Farm](https://web.archive.org/web/20220123033630/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTinder%5D+%5BFarm%5D) 
-
-##### Other (1)
-
-1 Fleefoot Panther 
-
-40 Cards 
-
-##### Red (2)
-
-1 [Obliterate](https://web.archive.org/web/20220123033630/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BObliterate%5D) 1 [Zap](https://web.archive.org/web/20220123033630/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BZap%5D) 
-
-##### Green (12)
-
-1 [Aggressive Urge](https://web.archive.org/web/20220123033630/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAggressive%5D+%5BUrge%5D) 1 [Fertile Ground](https://web.archive.org/web/20220123033630/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFertile%5D+%5BGround%5D) 1 [Restock](https://web.archive.org/web/20220123033630/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRestock%5D) 2 [Kavu Climber](https://web.archive.org/web/20220123033630/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKavu%5D+%5BClimber%5D) 1 [Nomadic Elf](https://web.archive.org/web/20220123033630/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNomadic%5D+%5BElf%5D) 1 [Quirion Explorer](https://web.archive.org/web/20220123033630/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BQuirion%5D+%5BExplorer%5D) 1 [Quirion Sentinel](https://web.archive.org/web/20220123033630/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BQuirion%5D+%5BSentinel%5D) 1 [Rooting Kavu](https://web.archive.org/web/20220123033630/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRooting%5D+%5BKavu%5D) 1 [Serpentine Kavu](https://web.archive.org/web/20220123033630/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSerpentine%5D+%5BKavu%5D) 1 [Stone Kavu](https://web.archive.org/web/20220123033630/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStone%5D+%5BKavu%5D) 1 [Thornscape Familiar](https://web.archive.org/web/20220123033630/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThornscape%5D+%5BFamiliar%5D) 
-
-##### Multi colored (8)
-
-2 [Armadillo Cloak](https://web.archive.org/web/20220123033630/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArmadillo%5D+%5BCloak%5D) 1 [Fires of Yavimaya](https://web.archive.org/web/20220123033630/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFires%5D+%5Bof%5D+%5BYavimaya%5D) 1 [Charging Troll](https://web.archive.org/web/20220123033630/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCharging%5D+%5BTroll%5D) 1 [Horned Kavu](https://web.archive.org/web/20220123033630/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHorned%5D+%5BKavu%5D) 1 [Voracious Cobra](https://web.archive.org/web/20220123033630/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVoracious%5D+%5BCobra%5D) 2 [Yavimaya Barbarian](https://web.archive.org/web/20220123033630/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BYavimaya%5D+%5BBarbarian%5D) 
-
-##### Colorless (18)
-
-8 [Forest](https://web.archive.org/web/20220123033630/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 5 [Mountain](https://web.archive.org/web/20220123033630/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 3 [Plains](https://web.archive.org/web/20220123033630/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 1 [Tinder Farm](https://web.archive.org/web/20220123033630/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTinder%5D+%5BFarm%5D) 1 Fleefoot Panther 
-
-40 Cards 
-
-##### 2 (9)
-
-1 [Aggressive Urge](https://web.archive.org/web/20220123033630/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAggressive%5D+%5BUrge%5D) 1 [Fertile Ground](https://web.archive.org/web/20220123033630/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFertile%5D+%5BGround%5D) 1 [Horned Kavu](https://web.archive.org/web/20220123033630/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHorned%5D+%5BKavu%5D) 1 [Nomadic Elf](https://web.archive.org/web/20220123033630/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNomadic%5D+%5BElf%5D) 1 [Quirion Explorer](https://web.archive.org/web/20220123033630/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BQuirion%5D+%5BExplorer%5D) 1 [Quirion Sentinel](https://web.archive.org/web/20220123033630/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BQuirion%5D+%5BSentinel%5D) 1 [Thornscape Familiar](https://web.archive.org/web/20220123033630/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThornscape%5D+%5BFamiliar%5D) 2 [Yavimaya Barbarian](https://web.archive.org/web/20220123033630/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BYavimaya%5D+%5BBarbarian%5D) 
-
-##### 3 (4)
-
-2 [Armadillo Cloak](https://web.archive.org/web/20220123033630/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArmadillo%5D+%5BCloak%5D) 1 [Fires of Yavimaya](https://web.archive.org/web/20220123033630/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFires%5D+%5Bof%5D+%5BYavimaya%5D) 1 [Zap](https://web.archive.org/web/20220123033630/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BZap%5D) 
-
-##### 4 (3)
-
-1 [Charging Troll](https://web.archive.org/web/20220123033630/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCharging%5D+%5BTroll%5D) 1 [Rooting Kavu](https://web.archive.org/web/20220123033630/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRooting%5D+%5BKavu%5D) 1 [Voracious Cobra](https://web.archive.org/web/20220123033630/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVoracious%5D+%5BCobra%5D) 
-
-##### 5 (5)
-
-1 [Restock](https://web.archive.org/web/20220123033630/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRestock%5D) 2 [Kavu Climber](https://web.archive.org/web/20220123033630/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKavu%5D+%5BClimber%5D) 1 [Serpentine Kavu](https://web.archive.org/web/20220123033630/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSerpentine%5D+%5BKavu%5D) 1 [Stone Kavu](https://web.archive.org/web/20220123033630/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStone%5D+%5BKavu%5D) 
-
-##### 8 (1)
-
-1 [Obliterate](https://web.archive.org/web/20220123033630/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BObliterate%5D) 
-
-22 Cards 
-
-##### Common (32)
-
-8 [Forest](https://web.archive.org/web/20220123033630/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 5 [Mountain](https://web.archive.org/web/20220123033630/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 3 [Plains](https://web.archive.org/web/20220123033630/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 1 [Tinder Farm](https://web.archive.org/web/20220123033630/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTinder%5D+%5BFarm%5D) 1 [Aggressive Urge](https://web.archive.org/web/20220123033630/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAggressive%5D+%5BUrge%5D) 1 [Fertile Ground](https://web.archive.org/web/20220123033630/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFertile%5D+%5BGround%5D) 1 [Zap](https://web.archive.org/web/20220123033630/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BZap%5D) 1 Fleefoot Panther 1 [Horned Kavu](https://web.archive.org/web/20220123033630/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHorned%5D+%5BKavu%5D) 2 [Kavu Climber](https://web.archive.org/web/20220123033630/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKavu%5D+%5BClimber%5D) 1 [Nomadic Elf](https://web.archive.org/web/20220123033630/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNomadic%5D+%5BElf%5D) 1 [Quirion Explorer](https://web.archive.org/web/20220123033630/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BQuirion%5D+%5BExplorer%5D) 1 [Quirion Sentinel](https://web.archive.org/web/20220123033630/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BQuirion%5D+%5BSentinel%5D) 1 [Serpentine Kavu](https://web.archive.org/web/20220123033630/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSerpentine%5D+%5BKavu%5D) 1 [Stone Kavu](https://web.archive.org/web/20220123033630/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStone%5D+%5BKavu%5D) 1 [Thornscape Familiar](https://web.archive.org/web/20220123033630/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThornscape%5D+%5BFamiliar%5D) 2 [Yavimaya Barbarian](https://web.archive.org/web/20220123033630/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BYavimaya%5D+%5BBarbarian%5D) 
-
-##### Uncommon (7)
-
-2 [Armadillo Cloak](https://web.archive.org/web/20220123033630/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArmadillo%5D+%5BCloak%5D) 1 [Fires of Yavimaya](https://web.archive.org/web/20220123033630/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFires%5D+%5Bof%5D+%5BYavimaya%5D) 1 [Restock](https://web.archive.org/web/20220123033630/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRestock%5D) 1 [Charging Troll](https://web.archive.org/web/20220123033630/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCharging%5D+%5BTroll%5D) 1 [Rooting Kavu](https://web.archive.org/web/20220123033630/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRooting%5D+%5BKavu%5D) 1 [Voracious Cobra](https://web.archive.org/web/20220123033630/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVoracious%5D+%5BCobra%5D) 
-
-##### Rare (1)
-
-1 [Obliterate](https://web.archive.org/web/20220123033630/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BObliterate%5D) 
-
-40 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-
-[Deal Another Hand](https://web.archive.org/web/20220123033630/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Serpentine+Kavu)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Rooting+Kavu)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Restock)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Obliterate)
-
-a:24:{i:0;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"8";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Forest";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"5";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Mountain";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Plains";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Tinder Farm";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Aggressive Urge";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Armadillo Cloak";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Fertile Ground";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Fires of Yavimaya";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Obliterate";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:7:"Restock";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:3:"Zap";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Charging Troll";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:5:"Other";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";N;s:22:"field\_card\_image\_front";N;}}i:13;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Horned Kavu";s:22:"field\_card\_image\_front";a:0:{}}}i:14;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Kavu Climber";s:22:"field\_card\_image\_front";a:0:{}}}i:15;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Nomadic Elf";s:22:"field\_card\_image\_front";a:0:{}}}i:16;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Quirion Explorer";s:22:"field\_card\_image\_front";a:0:{}}}i:17;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Quirion Sentinel";s:22:"field\_card\_image\_front";a:0:{}}}i:18;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Rooting Kavu";s:22:"field\_card\_image\_front";a:0:{}}}i:19;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Serpentine Kavu";s:22:"field\_card\_image\_front";a:0:{}}}i:20;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Stone Kavu";s:22:"field\_card\_image\_front";a:0:{}}}i:21;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Thornscape Familiar";s:22:"field\_card\_image\_front";a:0:{}}}i:22;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Voracious Cobra";s:22:"field\_card\_image\_front";a:0:{}}}i:23;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Yavimaya Barbarian";s:22:"field\_card\_image\_front";a:0:{}}}} 
+<section class="archive-deck" data-deck id="benedikt_klauser">
+<h2>Benedikt Klauser</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (40)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (14)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCharging%5D+%5BTroll%5D">Charging Troll</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHorned%5D+%5BKavu%5D">Horned Kavu</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKavu%5D+%5BClimber%5D">Kavu Climber</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNomadic%5D+%5BElf%5D">Nomadic Elf</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BQuirion%5D+%5BExplorer%5D">Quirion Explorer</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BQuirion%5D+%5BSentinel%5D">Quirion Sentinel</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRooting%5D+%5BKavu%5D">Rooting Kavu</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSerpentine%5D+%5BKavu%5D">Serpentine Kavu</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStone%5D+%5BKavu%5D">Stone Kavu</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThornscape%5D+%5BFamiliar%5D">Thornscape Familiar</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVoracious%5D+%5BCobra%5D">Voracious Cobra</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BYavimaya%5D+%5BBarbarian%5D">Yavimaya Barbarian</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (2)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BObliterate%5D">Obliterate</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRestock%5D">Restock</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (2)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAggressive%5D+%5BUrge%5D">Aggressive Urge</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BZap%5D">Zap</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (4)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArmadillo%5D+%5BCloak%5D">Armadillo Cloak</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFertile%5D+%5BGround%5D">Fertile Ground</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFires%5D+%5Bof%5D+%5BYavimaya%5D">Fires of Yavimaya</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (17)</h4>
+<ul>
+<li data-quantity="8"><span class="archive-deck-quantity">8</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D">Forest</a></li>
+<li data-quantity="5"><span class="archive-deck-quantity">5</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D">Mountain</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D">Plains</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTinder%5D+%5BFarm%5D">Tinder Farm</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Other (1)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Fleefoot+Panther">Fleefoot Panther</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 Klauser はこのデッキで危なげなく第 8 回戦にも勝利をおさめた。  
  「正直、このデッキは除去に不安が残る。でも、卓内で出回ったカードの弱さを考えれば、3-1 くらいなら十分に狙えるだろうし、それによってトップ 8 も見えてくるんじゃないかな」

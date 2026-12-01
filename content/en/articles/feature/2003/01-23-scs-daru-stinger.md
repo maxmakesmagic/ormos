@@ -84,93 +84,52 @@ Ultimately, [Daru Stinger](https://web.archive.org/web/20030123000000/https://ga
 
 I have to admit to being a tiny bit disappointed when the *Onslaught* set came out. I had hoped that we'd be seeing a return of 1/1 Insect tokens, and that, along with the Insects from the *Odyssey* set, gave me hope that one of my all-time favorite cards would be reprinted. Yep, that's right—[Saber Ants](https://web.archive.org/web/20030123000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Saber+Ants)! Don't you think it would be perfect in this block? Especially with pingers like [Daru Stinger](https://web.archive.org/web/20030123000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Daru+Stinger)? You could create an army of 1/1 Insects out of nowhere! I'm feeling the need to create a deck featuring [Daru Stinger](https://web.archive.org/web/20030123000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Daru+Stinger), but guest-starring my beloved Ants.
 
-#### The Sting and the Saber
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (32)
-
-4 [Catapult Squad](https://web.archive.org/web/20030123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCatapult%5D+%5BSquad%5D) 2 [D'Avenant Archer](https://web.archive.org/web/20030123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BD%27Avenant%5D+%5BArcher%5D) 4 [Daru Stinger](https://web.archive.org/web/20030123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDaru%5D+%5BStinger%5D) 4 [Deftblade Elite](https://web.archive.org/web/20030123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeftblade%5D+%5BElite%5D) 2 [Forcemage Advocate](https://web.archive.org/web/20030123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForcemage%5D+%5BAdvocate%5D) 4 [Gempalm Avenger](https://web.archive.org/web/20030123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGempalm%5D+%5BAvenger%5D) 4 [Longbow Archer](https://web.archive.org/web/20030123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLongbow%5D+%5BArcher%5D) 4 [Pearlspear Courier](https://web.archive.org/web/20030123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPearlspear%5D+%5BCourier%5D) 2 [Saber Ants](https://web.archive.org/web/20030123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSaber%5D+%5BAnts%5D) 2 [Whipcorder](https://web.archive.org/web/20030123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWhipcorder%5D) 
-
-##### Artifact (2)
-
-2 [Dragon Blood](https://web.archive.org/web/20030123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDragon%5D+%5BBlood%5D) 
-
-##### Enchantment (2)
-
-2 [Ferocity](https://web.archive.org/web/20030123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFerocity%5D) 
-
-##### Land (24)
-
-4 [Daru Encampment](https://web.archive.org/web/20030123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDaru%5D+%5BEncampment%5D) 4 [Elfhame Palace](https://web.archive.org/web/20030123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElfhame%5D+%5BPalace%5D) 5 [Forest](https://web.archive.org/web/20030123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 11 [Plains](https://web.archive.org/web/20030123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 
-
-60 Cards 
-
-##### White (28)
-
-4 [Catapult Squad](https://web.archive.org/web/20030123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCatapult%5D+%5BSquad%5D) 2 [D'Avenant Archer](https://web.archive.org/web/20030123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BD%27Avenant%5D+%5BArcher%5D) 4 [Daru Stinger](https://web.archive.org/web/20030123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDaru%5D+%5BStinger%5D) 4 [Deftblade Elite](https://web.archive.org/web/20030123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeftblade%5D+%5BElite%5D) 4 [Gempalm Avenger](https://web.archive.org/web/20030123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGempalm%5D+%5BAvenger%5D) 4 [Longbow Archer](https://web.archive.org/web/20030123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLongbow%5D+%5BArcher%5D) 4 [Pearlspear Courier](https://web.archive.org/web/20030123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPearlspear%5D+%5BCourier%5D) 2 [Whipcorder](https://web.archive.org/web/20030123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWhipcorder%5D) 
-
-##### Green (6)
-
-2 [Forcemage Advocate](https://web.archive.org/web/20030123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForcemage%5D+%5BAdvocate%5D) 2 [Saber Ants](https://web.archive.org/web/20030123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSaber%5D+%5BAnts%5D) 2 [Ferocity](https://web.archive.org/web/20030123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFerocity%5D) 
-
-##### Colorless (26)
-
-4 [Daru Encampment](https://web.archive.org/web/20030123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDaru%5D+%5BEncampment%5D) 4 [Elfhame Palace](https://web.archive.org/web/20030123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElfhame%5D+%5BPalace%5D) 5 [Forest](https://web.archive.org/web/20030123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 11 [Plains](https://web.archive.org/web/20030123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 2 [Dragon Blood](https://web.archive.org/web/20030123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDragon%5D+%5BBlood%5D) 
-
-60 Cards 
-
-##### 1 (4)
-
-4 [Deftblade Elite](https://web.archive.org/web/20030123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeftblade%5D+%5BElite%5D) 
-
-##### 2 (14)
-
-4 [Catapult Squad](https://web.archive.org/web/20030123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCatapult%5D+%5BSquad%5D) 2 [Forcemage Advocate](https://web.archive.org/web/20030123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForcemage%5D+%5BAdvocate%5D) 4 [Longbow Archer](https://web.archive.org/web/20030123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLongbow%5D+%5BArcher%5D) 2 [Whipcorder](https://web.archive.org/web/20030123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWhipcorder%5D) 2 [Ferocity](https://web.archive.org/web/20030123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFerocity%5D) 
-
-##### 3 (8)
-
-2 [D'Avenant Archer](https://web.archive.org/web/20030123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BD%27Avenant%5D+%5BArcher%5D) 4 [Pearlspear Courier](https://web.archive.org/web/20030123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPearlspear%5D+%5BCourier%5D) 2 [Dragon Blood](https://web.archive.org/web/20030123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDragon%5D+%5BBlood%5D) 
-
-##### 4 (6)
-
-4 [Daru Stinger](https://web.archive.org/web/20030123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDaru%5D+%5BStinger%5D) 2 [Saber Ants](https://web.archive.org/web/20030123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSaber%5D+%5BAnts%5D) 
-
-##### 6 (4)
-
-4 [Gempalm Avenger](https://web.archive.org/web/20030123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGempalm%5D+%5BAvenger%5D) 
-
-36 Cards 
-
-##### Common (32)
-
-5 [Forest](https://web.archive.org/web/20030123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 11 [Plains](https://web.archive.org/web/20030123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 2 [D'Avenant Archer](https://web.archive.org/web/20030123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BD%27Avenant%5D+%5BArcher%5D) 4 [Daru Stinger](https://web.archive.org/web/20030123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDaru%5D+%5BStinger%5D) 4 [Deftblade Elite](https://web.archive.org/web/20030123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeftblade%5D+%5BElite%5D) 4 [Gempalm Avenger](https://web.archive.org/web/20030123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGempalm%5D+%5BAvenger%5D) 2 [Ferocity](https://web.archive.org/web/20030123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFerocity%5D) 
-
-##### Uncommon (28)
-
-4 [Daru Encampment](https://web.archive.org/web/20030123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDaru%5D+%5BEncampment%5D) 4 [Elfhame Palace](https://web.archive.org/web/20030123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElfhame%5D+%5BPalace%5D) 4 [Catapult Squad](https://web.archive.org/web/20030123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCatapult%5D+%5BSquad%5D) 2 [Forcemage Advocate](https://web.archive.org/web/20030123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForcemage%5D+%5BAdvocate%5D) 4 [Longbow Archer](https://web.archive.org/web/20030123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLongbow%5D+%5BArcher%5D) 4 [Pearlspear Courier](https://web.archive.org/web/20030123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPearlspear%5D+%5BCourier%5D) 2 [Saber Ants](https://web.archive.org/web/20030123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSaber%5D+%5BAnts%5D) 2 [Whipcorder](https://web.archive.org/web/20030123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWhipcorder%5D) 2 [Dragon Blood](https://web.archive.org/web/20030123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDragon%5D+%5BBlood%5D) 
-
-60 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Daru+Encampment)
-
-[Deal Another Hand](https://web.archive.org/web/20030123000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Daru+Encampment)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Longbow+Archer)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Plains)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Gempalm+Avenger)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Daru+Stinger)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Daru+Stinger)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-
-a:16:{i:0;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Daru Encampment";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Elfhame Palace";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"5";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Forest";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"11";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Plains";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Catapult Squad";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"D'Avenant Archer";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Daru Stinger";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Deftblade Elite";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Forcemage Advocate";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Gempalm Avenger";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Longbow Archer";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Pearlspear Courier";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Saber Ants";s:22:"field\_card\_image\_front";a:0:{}}}i:13;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Whipcorder";s:22:"field\_card\_image\_front";a:0:{}}}i:14;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Dragon Blood";s:22:"field\_card\_image\_front";a:0:{}}}i:15;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Ferocity";s:22:"field\_card\_image\_front";a:0:{}}}} 
+<section class="archive-deck" data-deck id="the_sting_and_the_saber">
+<h2>The Sting and the Saber</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (32)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCatapult%5D+%5BSquad%5D">Catapult Squad</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BD%27Avenant%5D+%5BArcher%5D">D'Avenant Archer</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDaru%5D+%5BStinger%5D">Daru Stinger</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeftblade%5D+%5BElite%5D">Deftblade Elite</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForcemage%5D+%5BAdvocate%5D">Forcemage Advocate</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGempalm%5D+%5BAvenger%5D">Gempalm Avenger</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLongbow%5D+%5BArcher%5D">Longbow Archer</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPearlspear%5D+%5BCourier%5D">Pearlspear Courier</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSaber%5D+%5BAnts%5D">Saber Ants</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWhipcorder%5D">Whipcorder</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (2)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDragon%5D+%5BBlood%5D">Dragon Blood</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (2)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFerocity%5D">Ferocity</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (24)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDaru%5D+%5BEncampment%5D">Daru Encampment</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElfhame%5D+%5BPalace%5D">Elfhame Palace</a></li>
+<li data-quantity="5"><span class="archive-deck-quantity">5</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D">Forest</a></li>
+<li data-quantity="11"><span class="archive-deck-quantity">11</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D">Plains</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 With twenty-eight Soldiers, your Stinger should always hit with a couple of extra counters on it. I particularly like the [Deftblade Elite](https://web.archive.org/web/20030123000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Deftblade+Elite) in this deck; with a big enough Stinger to back it up, the Elite's provoke ability can "call out" any creature to get stung and killed before it's able to deal damage. [Ferocity](https://web.archive.org/web/20030123000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ferocity) turns your Stinger into an amazing blocker and eventually into a lethal attacker.
 

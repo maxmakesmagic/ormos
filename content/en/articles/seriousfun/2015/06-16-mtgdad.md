@@ -123,107 +123,67 @@ The two of us ran the prereleases for a couple of years. Not only did I have som
 
 Spencer’s interest in *Magic* right now is at a lull. His new friends prefer video games to *Magic* cards, so his collection waits under the couch until Spencer is ready to come back and start playing again. We still talk about the new sets and the new cards. He recently pulled out his cards and built a deck to show some more friends how to play *Magic*. We’ll see how the knight deck works out.
 
-#### Spencer’s Knights
-
-##### 
-
-[![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)](https://web.archive.org/web/20150616000000/http://magic.wizards.com/en/decklist/deck-list-6af6010ccfb2a6a3625d81d5926b3278?n=Spencer%E2%80%99s%20Knights)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (29)
-
-4 [Kinsbaile Cavalier](https://web.archive.org/web/20150616000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Kinsbaile]+[Cavalier]) 4 [Knight Exemplar](https://web.archive.org/web/20150616000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Knight]+[Exemplar]) 3 [Knight of the Reliquary](https://web.archive.org/web/20150616000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Knight]+[of]+[the]+[Reliquary]) 3 [Knight of the White Orchid](https://web.archive.org/web/20150616000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Knight]+[of]+[the]+[White]+[Orchid]) 2 [Student of Warfare](https://web.archive.org/web/20150616000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Student]+[of]+[Warfare]) 3 [Leonin Skyhunter](https://web.archive.org/web/20150616000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Leonin]+[Skyhunter]) 1 [Wilt-Leaf Cavaliers](https://web.archive.org/web/20150616000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Wilt-Leaf]+[Cavaliers]) 1 [Knotvine Paladin](https://web.archive.org/web/20150616000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Knotvine]+[Paladin]) 1 [Juniper Order Ranger](https://web.archive.org/web/20150616000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Juniper]+[Order]+[Ranger]) 1 [Knight of Meadowgrain](https://web.archive.org/web/20150616000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Knight]+[of]+[Meadowgrain]) 1 [Wilt-Leaf Liege](https://web.archive.org/web/20150616000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Wilt-Leaf]+[Liege]) 1 [Steward of Valeron](https://web.archive.org/web/20150616000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Steward]+[of]+[Valeron]) 1 [Silver Knight](https://web.archive.org/web/20150616000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Silver]+[Knight]) 1 [Spectral Rider](https://web.archive.org/web/20150616000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Spectral]+[Rider]) 1 [White Knight](https://web.archive.org/web/20150616000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[White]+[Knight]) 1 [Knight of Glory](https://web.archive.org/web/20150616000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Knight]+[of]+[Glory]) 
-
-##### Sorcery (5)
-
-2 [Day of Judgment](https://web.archive.org/web/20150616000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Day]+[of]+[Judgment]) 2 [Riding the Dilu Horse](https://web.archive.org/web/20150616000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Riding]+[the]+[Dilu]+[Horse]) 1 [Austere Command](https://web.archive.org/web/20150616000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Austere]+[Command]) 
-
-##### Instant (1)
-
-1 [Sigil Blessing](https://web.archive.org/web/20150616000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sigil]+[Blessing]) 
-
-##### Enchantment (3)
-
-3 [Honor of the Pure](https://web.archive.org/web/20150616000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Honor]+[of]+[the]+[Pure]) 
-
-##### Land (22)
-
-1 [Maze of Ith](https://web.archive.org/web/20150616000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Maze]+[of]+[Ith]) 2 [Gavony Township](https://web.archive.org/web/20150616000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Gavony]+[Township]) 4 [Temple Garden](https://web.archive.org/web/20150616000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Temple]+[Garden]) 11 [Plains](https://web.archive.org/web/20150616000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Plains]) 4 [Forest](https://web.archive.org/web/20150616000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Forest]) 
-
-60 Cards 
-
-##### White (27)
-
-4 [Kinsbaile Cavalier](https://web.archive.org/web/20150616000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Kinsbaile]+[Cavalier]) 4 [Knight Exemplar](https://web.archive.org/web/20150616000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Knight]+[Exemplar]) 3 [Knight of the White Orchid](https://web.archive.org/web/20150616000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Knight]+[of]+[the]+[White]+[Orchid]) 3 [Honor of the Pure](https://web.archive.org/web/20150616000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Honor]+[of]+[the]+[Pure]) 2 [Student of Warfare](https://web.archive.org/web/20150616000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Student]+[of]+[Warfare]) 2 [Day of Judgment](https://web.archive.org/web/20150616000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Day]+[of]+[Judgment]) 3 [Leonin Skyhunter](https://web.archive.org/web/20150616000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Leonin]+[Skyhunter]) 1 [Austere Command](https://web.archive.org/web/20150616000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Austere]+[Command]) 1 [Knight of Meadowgrain](https://web.archive.org/web/20150616000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Knight]+[of]+[Meadowgrain]) 1 [Silver Knight](https://web.archive.org/web/20150616000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Silver]+[Knight]) 1 [Spectral Rider](https://web.archive.org/web/20150616000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Spectral]+[Rider]) 1 [White Knight](https://web.archive.org/web/20150616000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[White]+[Knight]) 1 [Knight of Glory](https://web.archive.org/web/20150616000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Knight]+[of]+[Glory]) 
-
-##### Green (2)
-
-2 [Riding the Dilu Horse](https://web.archive.org/web/20150616000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Riding]+[the]+[Dilu]+[Horse]) 
-
-##### Multi colored (9)
-
-3 [Knight of the Reliquary](https://web.archive.org/web/20150616000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Knight]+[of]+[the]+[Reliquary]) 1 [Wilt-Leaf Cavaliers](https://web.archive.org/web/20150616000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Wilt-Leaf]+[Cavaliers]) 1 [Sigil Blessing](https://web.archive.org/web/20150616000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sigil]+[Blessing]) 1 [Knotvine Paladin](https://web.archive.org/web/20150616000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Knotvine]+[Paladin]) 1 [Juniper Order Ranger](https://web.archive.org/web/20150616000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Juniper]+[Order]+[Ranger]) 1 [Wilt-Leaf Liege](https://web.archive.org/web/20150616000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Wilt-Leaf]+[Liege]) 1 [Steward of Valeron](https://web.archive.org/web/20150616000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Steward]+[of]+[Valeron]) 
-
-##### Colorless (22)
-
-1 [Maze of Ith](https://web.archive.org/web/20150616000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Maze]+[of]+[Ith]) 2 [Gavony Township](https://web.archive.org/web/20150616000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Gavony]+[Township]) 4 [Temple Garden](https://web.archive.org/web/20150616000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Temple]+[Garden]) 11 [Plains](https://web.archive.org/web/20150616000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Plains]) 4 [Forest](https://web.archive.org/web/20150616000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Forest]) 
-
-60 Cards 
-
-##### 1 (2)
-
-2 [Student of Warfare](https://web.archive.org/web/20150616000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Student]+[of]+[Warfare]) 
-
-##### 2 (17)
-
-3 [Knight of the White Orchid](https://web.archive.org/web/20150616000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Knight]+[of]+[the]+[White]+[Orchid]) 3 [Honor of the Pure](https://web.archive.org/web/20150616000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Honor]+[of]+[the]+[Pure]) 3 [Leonin Skyhunter](https://web.archive.org/web/20150616000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Leonin]+[Skyhunter]) 1 [Sigil Blessing](https://web.archive.org/web/20150616000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sigil]+[Blessing]) 1 [Knotvine Paladin](https://web.archive.org/web/20150616000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Knotvine]+[Paladin]) 1 [Knight of Meadowgrain](https://web.archive.org/web/20150616000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Knight]+[of]+[Meadowgrain]) 1 [Steward of Valeron](https://web.archive.org/web/20150616000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Steward]+[of]+[Valeron]) 1 [Silver Knight](https://web.archive.org/web/20150616000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Silver]+[Knight]) 1 [Spectral Rider](https://web.archive.org/web/20150616000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Spectral]+[Rider]) 1 [White Knight](https://web.archive.org/web/20150616000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[White]+[Knight]) 1 [Knight of Glory](https://web.archive.org/web/20150616000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Knight]+[of]+[Glory]) 
-
-##### 3 (10)
-
-4 [Knight Exemplar](https://web.archive.org/web/20150616000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Knight]+[Exemplar]) 3 [Knight of the Reliquary](https://web.archive.org/web/20150616000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Knight]+[of]+[the]+[Reliquary]) 2 [Riding the Dilu Horse](https://web.archive.org/web/20150616000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Riding]+[the]+[Dilu]+[Horse]) 1 [Wilt-Leaf Cavaliers](https://web.archive.org/web/20150616000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Wilt-Leaf]+[Cavaliers]) 
-
-##### 4 (7)
-
-4 [Kinsbaile Cavalier](https://web.archive.org/web/20150616000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Kinsbaile]+[Cavalier]) 2 [Day of Judgment](https://web.archive.org/web/20150616000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Day]+[of]+[Judgment]) 1 [Wilt-Leaf Liege](https://web.archive.org/web/20150616000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Wilt-Leaf]+[Liege]) 
-
-##### 5 (1)
-
-1 [Juniper Order Ranger](https://web.archive.org/web/20150616000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Juniper]+[Order]+[Ranger]) 
-
-##### 6 (1)
-
-1 [Austere Command](https://web.archive.org/web/20150616000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Austere]+[Command]) 
-
-38 Cards 
-
-##### Common (16)
-
-1 [Steward of Valeron](https://web.archive.org/web/20150616000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Steward]+[of]+[Valeron]) 11 [Plains](https://web.archive.org/web/20150616000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Plains]) 4 [Forest](https://web.archive.org/web/20150616000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Forest]) 
-
-##### Uncommon (13)
-
-2 [Riding the Dilu Horse](https://web.archive.org/web/20150616000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Riding]+[the]+[Dilu]+[Horse]) 3 [Leonin Skyhunter](https://web.archive.org/web/20150616000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Leonin]+[Skyhunter]) 1 [Wilt-Leaf Cavaliers](https://web.archive.org/web/20150616000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Wilt-Leaf]+[Cavaliers]) 1 [Sigil Blessing](https://web.archive.org/web/20150616000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sigil]+[Blessing]) 1 [Juniper Order Ranger](https://web.archive.org/web/20150616000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Juniper]+[Order]+[Ranger]) 1 [Knight of Meadowgrain](https://web.archive.org/web/20150616000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Knight]+[of]+[Meadowgrain]) 1 [Silver Knight](https://web.archive.org/web/20150616000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Silver]+[Knight]) 1 [Spectral Rider](https://web.archive.org/web/20150616000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Spectral]+[Rider]) 1 [White Knight](https://web.archive.org/web/20150616000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[White]+[Knight]) 1 [Knight of Glory](https://web.archive.org/web/20150616000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Knight]+[of]+[Glory]) 
-
-##### Rare (31)
-
-4 [Kinsbaile Cavalier](https://web.archive.org/web/20150616000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Kinsbaile]+[Cavalier]) 4 [Knight Exemplar](https://web.archive.org/web/20150616000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Knight]+[Exemplar]) 3 [Knight of the Reliquary](https://web.archive.org/web/20150616000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Knight]+[of]+[the]+[Reliquary]) 3 [Knight of the White Orchid](https://web.archive.org/web/20150616000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Knight]+[of]+[the]+[White]+[Orchid]) 3 [Honor of the Pure](https://web.archive.org/web/20150616000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Honor]+[of]+[the]+[Pure]) 2 [Student of Warfare](https://web.archive.org/web/20150616000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Student]+[of]+[Warfare]) 2 [Day of Judgment](https://web.archive.org/web/20150616000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Day]+[of]+[Judgment]) 1 [Knotvine Paladin](https://web.archive.org/web/20150616000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Knotvine]+[Paladin]) 1 [Austere Command](https://web.archive.org/web/20150616000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Austere]+[Command]) 1 [Wilt-Leaf Liege](https://web.archive.org/web/20150616000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Wilt-Leaf]+[Liege]) 1 [Maze of Ith](https://web.archive.org/web/20150616000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Maze]+[of]+[Ith]) 2 [Gavony Township](https://web.archive.org/web/20150616000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Gavony]+[Township]) 4 [Temple Garden](https://web.archive.org/web/20150616000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Temple]+[Garden]) 
-
-60 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Kinsbaile+Cavalier) 
-
-[Deal Another Hand](https://web.archive.org/web/20150616000000/http://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Steward+of+Valeron)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Leonin+Skyhunter)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Kinsbaile+Cavalier)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Plains)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Knight+of+the+White+Orchid)
+<section class="archive-deck" data-deck id="spencers_knights">
+<h2>Spencer’s Knights</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (29)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Kinsbaile]+[Cavalier]">Kinsbaile Cavalier</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Knight]+[Exemplar]">Knight Exemplar</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Knight]+[of]+[the]+[Reliquary]">Knight of the Reliquary</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Knight]+[of]+[the]+[White]+[Orchid]">Knight of the White Orchid</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Student]+[of]+[Warfare]">Student of Warfare</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Leonin]+[Skyhunter]">Leonin Skyhunter</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Wilt-Leaf]+[Cavaliers]">Wilt-Leaf Cavaliers</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Knotvine]+[Paladin]">Knotvine Paladin</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Juniper]+[Order]+[Ranger]">Juniper Order Ranger</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Knight]+[of]+[Meadowgrain]">Knight of Meadowgrain</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Wilt-Leaf]+[Liege]">Wilt-Leaf Liege</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Steward]+[of]+[Valeron]">Steward of Valeron</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Silver]+[Knight]">Silver Knight</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Spectral]+[Rider]">Spectral Rider</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[White]+[Knight]">White Knight</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Knight]+[of]+[Glory]">Knight of Glory</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (5)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Day]+[of]+[Judgment]">Day of Judgment</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Riding]+[the]+[Dilu]+[Horse]">Riding the Dilu Horse</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Austere]+[Command]">Austere Command</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (1)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sigil]+[Blessing]">Sigil Blessing</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (3)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Honor]+[of]+[the]+[Pure]">Honor of the Pure</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (22)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Maze]+[of]+[Ith]">Maze of Ith</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Gavony]+[Township]">Gavony Township</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Temple]+[Garden]">Temple Garden</a></li>
+<li data-quantity="11"><span class="archive-deck-quantity">11</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Plains]">Plains</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Forest]">Forest</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 Maybe this will spark a new interest in *Magic*. Whether he plays or not, Spencer and I share a bond through *Magic*. The game has given us ten years of special moments that might not have happened otherwise.
 

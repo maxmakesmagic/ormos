@@ -114,103 +114,61 @@ Put those two facts together and something begins to crystalize: it's time to tr
 
 I would start with something like this:
 
-#### Gavin Verhey's Infiltration Process
-
-##### 
-
- ![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (26)
-
-4 [Dimensional Infiltrator](https://web.archive.org/web/20160226000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDimensional%5D+%5BInfiltrator%5D) 4 [Fathom Feeder](https://web.archive.org/web/20160226000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFathom%5D+%5BFeeder%5D) 4 [Mist Intruder](https://web.archive.org/web/20160226000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMist%5D+%5BIntruder%5D) 4 [Wasteland Strangler](https://web.archive.org/web/20160226000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWasteland%5D+%5BStrangler%5D) 4 [Ulamog's Nullifier](https://web.archive.org/web/20160226000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUlamog%5D+%5BNullifier%5D) 3 [Thought-Knot Seer](https://web.archive.org/web/20160226000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThought-Knot%5D+%5BSeer%5D) 3 [Bearer of Silence](https://web.archive.org/web/20160226000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBearer%5D+%5Bof%5D+%5BSilence%5D) 
-
-##### Sorcery (1)
-
-1 [Ruinous Path](https://web.archive.org/web/20160226000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRuinous%5D+%5BPath%5D) 
-
-##### Instant (4)
-
-2 [Murderous Cut](https://web.archive.org/web/20160226000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMurderous%5D+%5BCut%5D) 2 [Clash of Wills](https://web.archive.org/web/20160226000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BClash%5D+%5Bof%5D+%5BWills%5D) 
-
-##### Artifact (4)
-
-4 [Ghostfire Blade](https://web.archive.org/web/20160226000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGhostfire%5D+%5BBlade%5D) 
-
-##### Land (25)
-
-2 [Ruins of Oran-Rief](https://web.archive.org/web/20160226000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRuins%5D+%5Bof%5D+%5BOran-Rief%5D) 4 [Polluted Delta](https://web.archive.org/web/20160226000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=386627) 4 [Corrupted Crossroads](https://web.archive.org/web/20160226000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCorrupted%5D+%5BCrossroads%5D) 1 [Blighted Fen](https://web.archive.org/web/20160226000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlighted%5D+%5BFen%5D) 2 [Sunken Hollow](https://web.archive.org/web/20160226000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=402051) 3 [Tomb of the Spirit Dragon](https://web.archive.org/web/20160226000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTomb%5D+%5Bof%5D+%5Bthe%5D+%5BSpirit%5D+%5BDragon%5D) 3 [Island](https://web.archive.org/web/20160226000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 4 [Swamp](https://web.archive.org/web/20160226000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 2 [Shivan Reef](https://web.archive.org/web/20160226000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShivan%5D+%5BReef%5D) 
-
-60 Cards 
-
-##### Blue (2)
-
-2 [Clash of Wills](https://web.archive.org/web/20160226000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BClash%5D+%5Bof%5D+%5BWills%5D) 
-
-##### Black (3)
-
-2 [Murderous Cut](https://web.archive.org/web/20160226000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMurderous%5D+%5BCut%5D) 1 [Ruinous Path](https://web.archive.org/web/20160226000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRuinous%5D+%5BPath%5D) 
-
-##### Colorless (55)
-
-4 [Dimensional Infiltrator](https://web.archive.org/web/20160226000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDimensional%5D+%5BInfiltrator%5D) 2 [Ruins of Oran-Rief](https://web.archive.org/web/20160226000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRuins%5D+%5Bof%5D+%5BOran-Rief%5D) 4 [Polluted Delta](https://web.archive.org/web/20160226000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=386627) 4 [Corrupted Crossroads](https://web.archive.org/web/20160226000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCorrupted%5D+%5BCrossroads%5D) 1 [Blighted Fen](https://web.archive.org/web/20160226000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlighted%5D+%5BFen%5D) 2 [Sunken Hollow](https://web.archive.org/web/20160226000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=402051) 3 [Tomb of the Spirit Dragon](https://web.archive.org/web/20160226000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTomb%5D+%5Bof%5D+%5Bthe%5D+%5BSpirit%5D+%5BDragon%5D) 3 [Island](https://web.archive.org/web/20160226000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 4 [Swamp](https://web.archive.org/web/20160226000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 2 [Shivan Reef](https://web.archive.org/web/20160226000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShivan%5D+%5BReef%5D) 4 [Fathom Feeder](https://web.archive.org/web/20160226000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFathom%5D+%5BFeeder%5D) 4 [Mist Intruder](https://web.archive.org/web/20160226000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMist%5D+%5BIntruder%5D) 4 [Wasteland Strangler](https://web.archive.org/web/20160226000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWasteland%5D+%5BStrangler%5D) 4 [Ulamog's Nullifier](https://web.archive.org/web/20160226000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUlamog%5D+%5BNullifier%5D) 3 [Thought-Knot Seer](https://web.archive.org/web/20160226000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThought-Knot%5D+%5BSeer%5D) 3 [Bearer of Silence](https://web.archive.org/web/20160226000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBearer%5D+%5Bof%5D+%5BSilence%5D) 4 [Ghostfire Blade](https://web.archive.org/web/20160226000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGhostfire%5D+%5BBlade%5D) 
-
-60 Cards 
-
-##### 1 (6)
-
-2 [Clash of Wills](https://web.archive.org/web/20160226000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BClash%5D+%5Bof%5D+%5BWills%5D) 4 [Ghostfire Blade](https://web.archive.org/web/20160226000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGhostfire%5D+%5BBlade%5D) 
-
-##### 2 (15)
-
-4 [Dimensional Infiltrator](https://web.archive.org/web/20160226000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDimensional%5D+%5BInfiltrator%5D) 4 [Fathom Feeder](https://web.archive.org/web/20160226000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFathom%5D+%5BFeeder%5D) 4 [Mist Intruder](https://web.archive.org/web/20160226000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMist%5D+%5BIntruder%5D) 3 [Bearer of Silence](https://web.archive.org/web/20160226000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBearer%5D+%5Bof%5D+%5BSilence%5D) 
-
-##### 3 (5)
-
-4 [Wasteland Strangler](https://web.archive.org/web/20160226000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWasteland%5D+%5BStrangler%5D) 1 [Ruinous Path](https://web.archive.org/web/20160226000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRuinous%5D+%5BPath%5D) 
-
-##### 4 (7)
-
-4 [Ulamog's Nullifier](https://web.archive.org/web/20160226000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUlamog%5D+%5BNullifier%5D) 3 [Thought-Knot Seer](https://web.archive.org/web/20160226000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThought-Knot%5D+%5BSeer%5D) 
-
-##### 5 (2)
-
-2 [Murderous Cut](https://web.archive.org/web/20160226000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMurderous%5D+%5BCut%5D) 
-
-35 Cards 
-
-##### Common (11)
-
-3 [Island](https://web.archive.org/web/20160226000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 4 [Swamp](https://web.archive.org/web/20160226000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 4 [Mist Intruder](https://web.archive.org/web/20160226000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMist%5D+%5BIntruder%5D) 
-
-##### Uncommon (12)
-
-1 [Blighted Fen](https://web.archive.org/web/20160226000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlighted%5D+%5BFen%5D) 3 [Tomb of the Spirit Dragon](https://web.archive.org/web/20160226000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTomb%5D+%5Bof%5D+%5Bthe%5D+%5BSpirit%5D+%5BDragon%5D) 4 [Ulamog's Nullifier](https://web.archive.org/web/20160226000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUlamog%5D+%5BNullifier%5D) 2 [Murderous Cut](https://web.archive.org/web/20160226000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMurderous%5D+%5BCut%5D) 2 [Clash of Wills](https://web.archive.org/web/20160226000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BClash%5D+%5Bof%5D+%5BWills%5D) 
-
-##### Rare (31)
-
-4 [Dimensional Infiltrator](https://web.archive.org/web/20160226000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDimensional%5D+%5BInfiltrator%5D) 2 [Ruins of Oran-Rief](https://web.archive.org/web/20160226000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRuins%5D+%5Bof%5D+%5BOran-Rief%5D) 4 [Corrupted Crossroads](https://web.archive.org/web/20160226000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCorrupted%5D+%5BCrossroads%5D) 2 [Shivan Reef](https://web.archive.org/web/20160226000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShivan%5D+%5BReef%5D) 4 [Fathom Feeder](https://web.archive.org/web/20160226000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFathom%5D+%5BFeeder%5D) 4 [Wasteland Strangler](https://web.archive.org/web/20160226000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWasteland%5D+%5BStrangler%5D) 3 [Thought-Knot Seer](https://web.archive.org/web/20160226000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThought-Knot%5D+%5BSeer%5D) 3 [Bearer of Silence](https://web.archive.org/web/20160226000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBearer%5D+%5Bof%5D+%5BSilence%5D) 1 [Ruinous Path](https://web.archive.org/web/20160226000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRuinous%5D+%5BPath%5D) 4 [Ghostfire Blade](https://web.archive.org/web/20160226000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGhostfire%5D+%5BBlade%5D) 
-
-##### Mythic (6)
-
-4 [Polluted Delta](https://web.archive.org/web/20160226000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=386627) 2 [Sunken Hollow](https://web.archive.org/web/20160226000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=402051) 
-
-60 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Dimensional+Infiltrator)
-
-[Deal Another Hand](https://web.archive.org/web/20160226000000/http://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Wasteland+Strangler)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Thought-Knot+Seer)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Ulamog%27s+Nullifier)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Polluted+Delta)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Thought-Knot+Seer)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mist+Intruder)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
+<section class="archive-deck" data-deck id="gavin_verheys_infiltration_process">
+<h2>Gavin Verhey's Infiltration Process</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (26)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDimensional%5D+%5BInfiltrator%5D">Dimensional Infiltrator</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFathom%5D+%5BFeeder%5D">Fathom Feeder</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMist%5D+%5BIntruder%5D">Mist Intruder</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWasteland%5D+%5BStrangler%5D">Wasteland Strangler</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUlamog%5D+%5BNullifier%5D">Ulamog's Nullifier</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThought-Knot%5D+%5BSeer%5D">Thought-Knot Seer</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBearer%5D+%5Bof%5D+%5BSilence%5D">Bearer of Silence</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (1)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRuinous%5D+%5BPath%5D">Ruinous Path</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (4)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMurderous%5D+%5BCut%5D">Murderous Cut</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BClash%5D+%5Bof%5D+%5BWills%5D">Clash of Wills</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGhostfire%5D+%5BBlade%5D">Ghostfire Blade</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (25)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRuins%5D+%5Bof%5D+%5BOran-Rief%5D">Ruins of Oran-Rief</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=386627">Polluted Delta</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCorrupted%5D+%5BCrossroads%5D">Corrupted Crossroads</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlighted%5D+%5BFen%5D">Blighted Fen</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=402051">Sunken Hollow</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTomb%5D+%5Bof%5D+%5Bthe%5D+%5BSpirit%5D+%5BDragon%5D">Tomb of the Spirit Dragon</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D">Island</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D">Swamp</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShivan%5D+%5BReef%5D">Shivan Reef</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 This deck definitely comes out of nowhere to win its games. It looks like a group of relatively small Eldrazi—and yet, assuming they're harmless might be your opponent's first mistake.
 
@@ -254,99 +212,46 @@ The deck in question? Elves!
 
 Check out this decklist:
 
-#### Gavin Verhey's Flesh and Stoneforge
-
-##### 
-
- ![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (34)
-
-4 [Gnarlroot Trapper](https://web.archive.org/web/20160226000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGnarlroot%5D+%5BTrapper%5D) 4 [Beastcaller Savant](https://web.archive.org/web/20160226000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBeastcaller%5D+%5BSavant%5D) 4 [Sylvan Advocate](https://web.archive.org/web/20160226000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSylvan%5D+%5BAdvocate%5D) 4 [Dwynen's Elite](https://web.archive.org/web/20160226000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDwynen%5D+%5BElite%5D) 3 [Elvish Visionary](https://web.archive.org/web/20160226000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElvish%5D+%5BVisionary%5D) 4 [Shaman of the Pack](https://web.archive.org/web/20160226000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShaman%5D+%5Bof%5D+%5Bthe%5D+%5BPack%5D) 3 [Nissa, Vastwood Seer](https://web.archive.org/web/20160226000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNissa,%5D+%5BVastwood%5D+%5BSeer%5D) 3 [Sylvan Messenger](https://web.archive.org/web/20160226000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSylvan%5D+%5BMessenger%5D) 2 [Dwynen, Gilt-Leaf Daen](https://web.archive.org/web/20160226000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDwynen,%5D+%5BGilt-Leaf%5D+%5BDaen%5D) 3 [Tajuru Warcaller](https://web.archive.org/web/20160226000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTajuru%5D+%5BWarcaller%5D) 
-
-##### Artifact (3)
-
-3 [Stoneforge Masterwork](https://web.archive.org/web/20160226000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStoneforge%5D+%5BMasterwork%5D) 
-
-##### Land (23)
-
-4 [Llanowar Wastes](https://web.archive.org/web/20160226000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLlanowar%5D+%5BWastes%5D) 4 [Hissing Quagmire](https://web.archive.org/web/20160226000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHissing%5D+%5BQuagmire%5D) 8 [Swamp](https://web.archive.org/web/20160226000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 7 [Forest](https://web.archive.org/web/20160226000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 
-
-60 Cards 
-
-##### Black (4)
-
-4 [Gnarlroot Trapper](https://web.archive.org/web/20160226000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGnarlroot%5D+%5BTrapper%5D) 
-
-##### Green (26)
-
-4 [Beastcaller Savant](https://web.archive.org/web/20160226000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBeastcaller%5D+%5BSavant%5D) 4 [Sylvan Advocate](https://web.archive.org/web/20160226000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSylvan%5D+%5BAdvocate%5D) 4 [Dwynen's Elite](https://web.archive.org/web/20160226000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDwynen%5D+%5BElite%5D) 3 [Elvish Visionary](https://web.archive.org/web/20160226000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElvish%5D+%5BVisionary%5D) 3 [Nissa, Vastwood Seer](https://web.archive.org/web/20160226000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNissa,%5D+%5BVastwood%5D+%5BSeer%5D) 3 [Sylvan Messenger](https://web.archive.org/web/20160226000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSylvan%5D+%5BMessenger%5D) 2 [Dwynen, Gilt-Leaf Daen](https://web.archive.org/web/20160226000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDwynen,%5D+%5BGilt-Leaf%5D+%5BDaen%5D) 3 [Tajuru Warcaller](https://web.archive.org/web/20160226000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTajuru%5D+%5BWarcaller%5D) 
-
-##### Multi colored (4)
-
-4 [Shaman of the Pack](https://web.archive.org/web/20160226000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShaman%5D+%5Bof%5D+%5Bthe%5D+%5BPack%5D) 
-
-##### Colorless (26)
-
-3 [Stoneforge Masterwork](https://web.archive.org/web/20160226000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStoneforge%5D+%5BMasterwork%5D) 4 [Llanowar Wastes](https://web.archive.org/web/20160226000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLlanowar%5D+%5BWastes%5D) 4 [Hissing Quagmire](https://web.archive.org/web/20160226000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHissing%5D+%5BQuagmire%5D) 8 [Swamp](https://web.archive.org/web/20160226000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 7 [Forest](https://web.archive.org/web/20160226000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 
-
-60 Cards 
-
-##### 1 (7)
-
-3 [Stoneforge Masterwork](https://web.archive.org/web/20160226000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStoneforge%5D+%5BMasterwork%5D) 4 [Gnarlroot Trapper](https://web.archive.org/web/20160226000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGnarlroot%5D+%5BTrapper%5D) 
-
-##### 2 (15)
-
-4 [Beastcaller Savant](https://web.archive.org/web/20160226000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBeastcaller%5D+%5BSavant%5D) 4 [Sylvan Advocate](https://web.archive.org/web/20160226000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSylvan%5D+%5BAdvocate%5D) 4 [Dwynen's Elite](https://web.archive.org/web/20160226000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDwynen%5D+%5BElite%5D) 3 [Elvish Visionary](https://web.archive.org/web/20160226000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElvish%5D+%5BVisionary%5D) 
-
-##### 3 (7)
-
-4 [Shaman of the Pack](https://web.archive.org/web/20160226000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShaman%5D+%5Bof%5D+%5Bthe%5D+%5BPack%5D) 3 [Nissa, Vastwood Seer](https://web.archive.org/web/20160226000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNissa,%5D+%5BVastwood%5D+%5BSeer%5D) 
-
-##### 4 (5)
-
-3 [Sylvan Messenger](https://web.archive.org/web/20160226000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSylvan%5D+%5BMessenger%5D) 2 [Dwynen, Gilt-Leaf Daen](https://web.archive.org/web/20160226000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDwynen,%5D+%5BGilt-Leaf%5D+%5BDaen%5D) 
-
-##### 5 (3)
-
-3 [Tajuru Warcaller](https://web.archive.org/web/20160226000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTajuru%5D+%5BWarcaller%5D) 
-
-37 Cards 
-
-##### Common (18)
-
-8 [Swamp](https://web.archive.org/web/20160226000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 7 [Forest](https://web.archive.org/web/20160226000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 3 [Elvish Visionary](https://web.archive.org/web/20160226000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElvish%5D+%5BVisionary%5D) 
-
-##### Uncommon (18)
-
-4 [Gnarlroot Trapper](https://web.archive.org/web/20160226000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGnarlroot%5D+%5BTrapper%5D) 4 [Dwynen's Elite](https://web.archive.org/web/20160226000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDwynen%5D+%5BElite%5D) 4 [Shaman of the Pack](https://web.archive.org/web/20160226000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShaman%5D+%5Bof%5D+%5Bthe%5D+%5BPack%5D) 3 [Sylvan Messenger](https://web.archive.org/web/20160226000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSylvan%5D+%5BMessenger%5D) 3 [Tajuru Warcaller](https://web.archive.org/web/20160226000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTajuru%5D+%5BWarcaller%5D) 
-
-##### Rare (21)
-
-3 [Stoneforge Masterwork](https://web.archive.org/web/20160226000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStoneforge%5D+%5BMasterwork%5D) 4 [Llanowar Wastes](https://web.archive.org/web/20160226000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLlanowar%5D+%5BWastes%5D) 4 [Hissing Quagmire](https://web.archive.org/web/20160226000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHissing%5D+%5BQuagmire%5D) 4 [Beastcaller Savant](https://web.archive.org/web/20160226000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBeastcaller%5D+%5BSavant%5D) 4 [Sylvan Advocate](https://web.archive.org/web/20160226000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSylvan%5D+%5BAdvocate%5D) 2 [Dwynen, Gilt-Leaf Daen](https://web.archive.org/web/20160226000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDwynen,%5D+%5BGilt-Leaf%5D+%5BDaen%5D) 
-
-##### Mythic (3)
-
-3 [Nissa, Vastwood Seer](https://web.archive.org/web/20160226000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNissa,%5D+%5BVastwood%5D+%5BSeer%5D) 
-
-60 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Stoneforge+Masterwork)
-
-[Deal Another Hand](https://web.archive.org/web/20160226000000/http://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Beastcaller+Savant)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Sylvan+Messenger)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Hissing+Quagmire)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Gnarlroot+Trapper)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Nissa%2C+Vastwood+Seer)
+<section class="archive-deck" data-deck id="gavin_verheys_flesh_and_stoneforge">
+<h2>Gavin Verhey's Flesh and Stoneforge</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (34)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGnarlroot%5D+%5BTrapper%5D">Gnarlroot Trapper</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBeastcaller%5D+%5BSavant%5D">Beastcaller Savant</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSylvan%5D+%5BAdvocate%5D">Sylvan Advocate</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDwynen%5D+%5BElite%5D">Dwynen's Elite</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElvish%5D+%5BVisionary%5D">Elvish Visionary</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShaman%5D+%5Bof%5D+%5Bthe%5D+%5BPack%5D">Shaman of the Pack</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNissa,%5D+%5BVastwood%5D+%5BSeer%5D">Nissa, Vastwood Seer</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSylvan%5D+%5BMessenger%5D">Sylvan Messenger</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDwynen,%5D+%5BGilt-Leaf%5D+%5BDaen%5D">Dwynen, Gilt-Leaf Daen</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTajuru%5D+%5BWarcaller%5D">Tajuru Warcaller</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (3)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStoneforge%5D+%5BMasterwork%5D">Stoneforge Masterwork</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (23)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLlanowar%5D+%5BWastes%5D">Llanowar Wastes</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHissing%5D+%5BQuagmire%5D">Hissing Quagmire</a></li>
+<li data-quantity="8"><span class="archive-deck-quantity">8</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D">Swamp</a></li>
+<li data-quantity="7"><span class="archive-deck-quantity">7</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D">Forest</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 Lands, Elves, and a tribal Equipment. Now we're talking!
 

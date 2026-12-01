@@ -157,109 +157,56 @@ The basic Ninja needs are all covered here:
 
 Silent-Blade Oni isn't on the normal chart of cheap-to-ninjutsu Ninjas, but it *is* powerful. Getting to steal a spell will likely be gravy over dealing 6 damage to an opponent already in pain. I'd imagine a deck like this would be interesting:
 
-#### Ninja Renaissance
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (24)
-
-4 [Wingcrafter](https://web.archive.org/web/20120522000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWingcrafter%5D) 4 [Typhoid Rats](https://web.archive.org/web/20120522000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTyphoid%5D+%5BRats%5D) 2 [Tormented Soul](https://web.archive.org/web/20120522000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTormented%5D+%5BSoul%5D) 4 [Ninja of the Deep Hours](https://web.archive.org/web/20120522000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNinja%5D+%5Bof%5D+%5Bthe%5D+%5BDeep%5D+%5BHours%5D) 3 [Mistblade Shinobi](https://web.archive.org/web/20120522000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMistblade%5D+%5BShinobi%5D) 1 [Tandem Lookout](https://web.archive.org/web/20120522000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTandem%5D+%5BLookout%5D) 4 [Throat Slitter](https://web.archive.org/web/20120522000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThroat%5D+%5BSlitter%5D) 2 [Silent-Blade Oni](https://web.archive.org/web/20120522000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSilent-Blade%5D+%5BOni%5D) 
-
-##### Sorcery (8)
-
-4 [Artful Dodge](https://web.archive.org/web/20120522000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArtful%5D+%5BDodge%5D) 1 [Ghostform](https://web.archive.org/web/20120522000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGhostform%5D) 3 [Rise // Fall](https://web.archive.org/web/20120522000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRise%5D+%5B&%5D+%5BFall%5D) 
-
-##### Instant (3)
-
-1 [Æther Tradewinds](https://web.archive.org/web/20120522000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%C3%86ther%5D+%5BTradewinds%5D) 2 [Peel from Reality](https://web.archive.org/web/20120522000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPeel%5D+%5Bfrom%5D+%5BReality%5D) 
-
-##### Land (25)
-
-3 [Drowned Catacomb](https://web.archive.org/web/20120522000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDrowned%5D+%5BCatacomb%5D) 4 [Watery Grave](https://web.archive.org/web/20120522000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWatery%5D+%5BGrave%5D) 3 [Sunken Ruins](https://web.archive.org/web/20120522000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSunken%5D+%5BRuins%5D) 4 [Underground River](https://web.archive.org/web/20120522000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUnderground%5D+%5BRiver%5D) 2 [Polluted Delta](https://web.archive.org/web/20120522000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPolluted%5D+%5BDelta%5D) 4 [Swamp](https://web.archive.org/web/20120522000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 5 [Island](https://web.archive.org/web/20120522000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 
-
-60 Cards 
-
-##### Blue (20)
-
-4 [Wingcrafter](https://web.archive.org/web/20120522000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWingcrafter%5D) 4 [Ninja of the Deep Hours](https://web.archive.org/web/20120522000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNinja%5D+%5Bof%5D+%5Bthe%5D+%5BDeep%5D+%5BHours%5D) 3 [Mistblade Shinobi](https://web.archive.org/web/20120522000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMistblade%5D+%5BShinobi%5D) 1 [Tandem Lookout](https://web.archive.org/web/20120522000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTandem%5D+%5BLookout%5D) 1 [Æther Tradewinds](https://web.archive.org/web/20120522000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%C3%86ther%5D+%5BTradewinds%5D) 4 [Artful Dodge](https://web.archive.org/web/20120522000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArtful%5D+%5BDodge%5D) 2 [Peel from Reality](https://web.archive.org/web/20120522000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPeel%5D+%5Bfrom%5D+%5BReality%5D) 1 [Ghostform](https://web.archive.org/web/20120522000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGhostform%5D) 
-
-##### Black (10)
-
-4 [Typhoid Rats](https://web.archive.org/web/20120522000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTyphoid%5D+%5BRats%5D) 2 [Tormented Soul](https://web.archive.org/web/20120522000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTormented%5D+%5BSoul%5D) 4 [Throat Slitter](https://web.archive.org/web/20120522000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThroat%5D+%5BSlitter%5D) 
-
-##### Multi colored (5)
-
-2 [Silent-Blade Oni](https://web.archive.org/web/20120522000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSilent-Blade%5D+%5BOni%5D) 3 [Rise // Fall](https://web.archive.org/web/20120522000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRise%5D+%5B&%5D+%5BFall%5D) 
-
-##### Colorless (25)
-
-3 [Drowned Catacomb](https://web.archive.org/web/20120522000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDrowned%5D+%5BCatacomb%5D) 4 [Watery Grave](https://web.archive.org/web/20120522000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWatery%5D+%5BGrave%5D) 3 [Sunken Ruins](https://web.archive.org/web/20120522000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSunken%5D+%5BRuins%5D) 4 [Underground River](https://web.archive.org/web/20120522000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUnderground%5D+%5BRiver%5D) 2 [Polluted Delta](https://web.archive.org/web/20120522000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPolluted%5D+%5BDelta%5D) 4 [Swamp](https://web.archive.org/web/20120522000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 5 [Island](https://web.archive.org/web/20120522000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 
-
-60 Cards 
-
-##### 1 (14)
-
-4 [Wingcrafter](https://web.archive.org/web/20120522000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWingcrafter%5D) 4 [Typhoid Rats](https://web.archive.org/web/20120522000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTyphoid%5D+%5BRats%5D) 2 [Tormented Soul](https://web.archive.org/web/20120522000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTormented%5D+%5BSoul%5D) 4 [Artful Dodge](https://web.archive.org/web/20120522000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArtful%5D+%5BDodge%5D) 
-
-##### 2 (6)
-
-2 [Peel from Reality](https://web.archive.org/web/20120522000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPeel%5D+%5Bfrom%5D+%5BReality%5D) 1 [Ghostform](https://web.archive.org/web/20120522000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGhostform%5D) 3 [Rise // Fall](https://web.archive.org/web/20120522000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRise%5D+%5B&%5D+%5BFall%5D) 
-
-##### 3 (5)
-
-3 [Mistblade Shinobi](https://web.archive.org/web/20120522000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMistblade%5D+%5BShinobi%5D) 1 [Tandem Lookout](https://web.archive.org/web/20120522000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTandem%5D+%5BLookout%5D) 1 [Æther Tradewinds](https://web.archive.org/web/20120522000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%C3%86ther%5D+%5BTradewinds%5D) 
-
-##### 4 (4)
-
-4 [Ninja of the Deep Hours](https://web.archive.org/web/20120522000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNinja%5D+%5Bof%5D+%5Bthe%5D+%5BDeep%5D+%5BHours%5D) 
-
-##### 5 (4)
-
-4 [Throat Slitter](https://web.archive.org/web/20120522000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThroat%5D+%5BSlitter%5D) 
-
-##### 7 (2)
-
-2 [Silent-Blade Oni](https://web.archive.org/web/20120522000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSilent-Blade%5D+%5BOni%5D) 
-
-35 Cards 
-
-##### Common (34)
-
-4 [Swamp](https://web.archive.org/web/20120522000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 5 [Island](https://web.archive.org/web/20120522000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 4 [Wingcrafter](https://web.archive.org/web/20120522000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWingcrafter%5D) 4 [Typhoid Rats](https://web.archive.org/web/20120522000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTyphoid%5D+%5BRats%5D) 2 [Tormented Soul](https://web.archive.org/web/20120522000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTormented%5D+%5BSoul%5D) 4 [Ninja of the Deep Hours](https://web.archive.org/web/20120522000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNinja%5D+%5Bof%5D+%5Bthe%5D+%5BDeep%5D+%5BHours%5D) 3 [Mistblade Shinobi](https://web.archive.org/web/20120522000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMistblade%5D+%5BShinobi%5D) 1 [Æther Tradewinds](https://web.archive.org/web/20120522000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%C3%86ther%5D+%5BTradewinds%5D) 4 [Artful Dodge](https://web.archive.org/web/20120522000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArtful%5D+%5BDodge%5D) 2 [Peel from Reality](https://web.archive.org/web/20120522000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPeel%5D+%5Bfrom%5D+%5BReality%5D) 1 [Ghostform](https://web.archive.org/web/20120522000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGhostform%5D) 
-
-##### Uncommon (8)
-
-1 [Tandem Lookout](https://web.archive.org/web/20120522000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTandem%5D+%5BLookout%5D) 4 [Throat Slitter](https://web.archive.org/web/20120522000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThroat%5D+%5BSlitter%5D) 3 [Rise // Fall](https://web.archive.org/web/20120522000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRise%5D+%5B&%5D+%5BFall%5D) 
-
-##### Rare (13)
-
-3 [Drowned Catacomb](https://web.archive.org/web/20120522000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDrowned%5D+%5BCatacomb%5D) 4 [Watery Grave](https://web.archive.org/web/20120522000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWatery%5D+%5BGrave%5D) 4 [Underground River](https://web.archive.org/web/20120522000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUnderground%5D+%5BRiver%5D) 2 [Silent-Blade Oni](https://web.archive.org/web/20120522000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSilent-Blade%5D+%5BOni%5D) 
-
-##### Mythic (5)
-
-3 [Sunken Ruins](https://web.archive.org/web/20120522000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSunken%5D+%5BRuins%5D) 2 [Polluted Delta](https://web.archive.org/web/20120522000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPolluted%5D+%5BDelta%5D) 
-
-60 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Drowned+Catacomb)
-
-[Deal Another Hand](https://web.archive.org/web/20120522000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Peel+from+Reality)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mistblade+Shinobi)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mistblade+Shinobi)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Watery+Grave)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Sunken+Ruins)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Rise+%2F%2F+Fall)
-
-a:20:{i:0;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Drowned Catacomb";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"3";}i:1;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Watery Grave";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";}i:2;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Sunken Ruins";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"3";}i:3;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Underground River";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";}i:4;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Polluted Delta";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"2";}i:5;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:5:"Swamp";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";}i:6;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Island";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"5";}i:7;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Wingcrafter";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:8;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Typhoid Rats";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:9;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Tormented Soul";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";}i:10;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:23:"Ninja of the Deep Hours";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:11;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Mistblade Shinobi";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";}i:12;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Tandem Lookout";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:13;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Throat Slitter";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:14;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Silent-Blade Oni";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";}i:15;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Æther Tradewinds";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";}i:16;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Artful Dodge";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";}i:17;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Peel from Reality";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"2";}i:18;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Ghostform";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";}i:19;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Rise // Fall";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"3";}} 
+<section class="archive-deck" data-deck id="ninja_renaissance">
+<h2>Ninja Renaissance</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (24)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWingcrafter%5D">Wingcrafter</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTyphoid%5D+%5BRats%5D">Typhoid Rats</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTormented%5D+%5BSoul%5D">Tormented Soul</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNinja%5D+%5Bof%5D+%5Bthe%5D+%5BDeep%5D+%5BHours%5D">Ninja of the Deep Hours</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMistblade%5D+%5BShinobi%5D">Mistblade Shinobi</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTandem%5D+%5BLookout%5D">Tandem Lookout</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThroat%5D+%5BSlitter%5D">Throat Slitter</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSilent-Blade%5D+%5BOni%5D">Silent-Blade Oni</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (8)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArtful%5D+%5BDodge%5D">Artful Dodge</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGhostform%5D">Ghostform</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRise%5D+%5B&amp;%5D+%5BFall%5D">Rise // Fall</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (3)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%C3%86ther%5D+%5BTradewinds%5D">Æther Tradewinds</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPeel%5D+%5Bfrom%5D+%5BReality%5D">Peel from Reality</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (25)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDrowned%5D+%5BCatacomb%5D">Drowned Catacomb</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWatery%5D+%5BGrave%5D">Watery Grave</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSunken%5D+%5BRuins%5D">Sunken Ruins</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUnderground%5D+%5BRiver%5D">Underground River</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPolluted%5D+%5BDelta%5D">Polluted Delta</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D">Swamp</a></li>
+<li data-quantity="5"><span class="archive-deck-quantity">5</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D">Island</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
  
 

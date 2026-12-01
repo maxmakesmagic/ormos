@@ -104,105 +104,50 @@ Like any fledgling mobster, [Bushi Tenderfoot](https://web.archive.org/web/20040
 
 All three of these flippers can happily coexist in one deck, but the Mystic's buddy is still missing. [Nomad Mythmaker](https://web.archive.org/web/20040923000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nomad+Mythmaker) is a no-brainer for a creature-enchantment based deck. [Thought Courier](https://web.archive.org/web/20040923000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thought+Courier) and [Hapless Researcher](https://web.archive.org/web/20040923000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hapless+Researcher) serve a dual purpose here: They're cheap critters ready to be enchantmentally enhanced, and they filter through your deck tossing out excess flippers (because you don't want them) and mondo creature enchantments (because the Mythmaker can fish them out of your graveyard). Don't hesitate to use the Mythmaker to put [Persuasion](https://web.archive.org/web/20040923000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Persuasion) on one of your own creatures; Autumn-Tail can move it to one of your opponent's creatures from there.
 
-#### Shopping for Pants
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (19)
-
-4 [Kitsune Mystic](https://web.archive.org/web/20040923000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKitsune%5D+%5BMystic%5D) 2 [Student of Elements](https://web.archive.org/web/20040923000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStudent%5D+%5Bof%5D+%5BElements%5D) 2 [Bushi Tenderfoot](https://web.archive.org/web/20040923000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBushi%5D+%5BTenderfoot%5D) 3 [Hapless Researcher](https://web.archive.org/web/20040923000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHapless%5D+%5BResearcher%5D) 4 [Nomad Mythmaker](https://web.archive.org/web/20040923000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNomad%5D+%5BMythmaker%5D) 4 [Thought Courier](https://web.archive.org/web/20040923000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThought%5D+%5BCourier%5D) 
-
-##### Enchantment (18)
-
-2 [Aboshan's Desire](https://web.archive.org/web/20040923000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAboshan%5D+%5BDesire%5D) 3 [Frozen Solid](https://web.archive.org/web/20040923000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFrozen%5D+%5BSolid%5D) 1 [Mythic Proportions](https://web.archive.org/web/20040923000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMythic%5D+%5BProportions%5D) 2 [Pemmin's Aura](https://web.archive.org/web/20040923000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPemmin%5D+%5BAura%5D) 2 [Persuasion](https://web.archive.org/web/20040923000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPersuasion%5D) 4 [Psionic Gift](https://web.archive.org/web/20040923000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPsionic%5D+%5BGift%5D) 2 [Serra's Embrace](https://web.archive.org/web/20040923000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSerra%5D+%5BEmbrace%5D) 2 [Unquestioned Authority](https://web.archive.org/web/20040923000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUnquestioned%5D+%5BAuthority%5D) 
-
-##### Land (23)
-
-6 [Plains](https://web.archive.org/web/20040923000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 9 [Island](https://web.archive.org/web/20040923000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 2 [Adarkar Wastes](https://web.archive.org/web/20040923000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAdarkar%5D+%5BWastes%5D) 2 [Coastal Tower](https://web.archive.org/web/20040923000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCoastal%5D+%5BTower%5D) 4 [Flooded Strand](https://web.archive.org/web/20040923000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlooded%5D+%5BStrand%5D) 
-
-60 Cards 
-
-##### White (14)
-
-4 [Kitsune Mystic](https://web.archive.org/web/20040923000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKitsune%5D+%5BMystic%5D) 2 [Bushi Tenderfoot](https://web.archive.org/web/20040923000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBushi%5D+%5BTenderfoot%5D) 4 [Nomad Mythmaker](https://web.archive.org/web/20040923000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNomad%5D+%5BMythmaker%5D) 2 [Serra's Embrace](https://web.archive.org/web/20040923000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSerra%5D+%5BEmbrace%5D) 2 [Unquestioned Authority](https://web.archive.org/web/20040923000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUnquestioned%5D+%5BAuthority%5D) 
-
-##### Blue (22)
-
-2 [Student of Elements](https://web.archive.org/web/20040923000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStudent%5D+%5Bof%5D+%5BElements%5D) 3 [Hapless Researcher](https://web.archive.org/web/20040923000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHapless%5D+%5BResearcher%5D) 4 [Thought Courier](https://web.archive.org/web/20040923000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThought%5D+%5BCourier%5D) 2 [Aboshan's Desire](https://web.archive.org/web/20040923000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAboshan%5D+%5BDesire%5D) 3 [Frozen Solid](https://web.archive.org/web/20040923000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFrozen%5D+%5BSolid%5D) 2 [Pemmin's Aura](https://web.archive.org/web/20040923000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPemmin%5D+%5BAura%5D) 2 [Persuasion](https://web.archive.org/web/20040923000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPersuasion%5D) 4 [Psionic Gift](https://web.archive.org/web/20040923000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPsionic%5D+%5BGift%5D) 
-
-##### Green (1)
-
-1 [Mythic Proportions](https://web.archive.org/web/20040923000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMythic%5D+%5BProportions%5D) 
-
-##### Colorless (23)
-
-6 [Plains](https://web.archive.org/web/20040923000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 9 [Island](https://web.archive.org/web/20040923000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 2 [Adarkar Wastes](https://web.archive.org/web/20040923000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAdarkar%5D+%5BWastes%5D) 2 [Coastal Tower](https://web.archive.org/web/20040923000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCoastal%5D+%5BTower%5D) 4 [Flooded Strand](https://web.archive.org/web/20040923000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlooded%5D+%5BStrand%5D) 
-
-60 Cards 
-
-##### 1 (7)
-
-2 [Bushi Tenderfoot](https://web.archive.org/web/20040923000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBushi%5D+%5BTenderfoot%5D) 3 [Hapless Researcher](https://web.archive.org/web/20040923000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHapless%5D+%5BResearcher%5D) 2 [Aboshan's Desire](https://web.archive.org/web/20040923000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAboshan%5D+%5BDesire%5D) 
-
-##### 2 (10)
-
-2 [Student of Elements](https://web.archive.org/web/20040923000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStudent%5D+%5Bof%5D+%5BElements%5D) 4 [Thought Courier](https://web.archive.org/web/20040923000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThought%5D+%5BCourier%5D) 4 [Psionic Gift](https://web.archive.org/web/20040923000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPsionic%5D+%5BGift%5D) 
-
-##### 3 (11)
-
-4 [Nomad Mythmaker](https://web.archive.org/web/20040923000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNomad%5D+%5BMythmaker%5D) 3 [Frozen Solid](https://web.archive.org/web/20040923000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFrozen%5D+%5BSolid%5D) 2 [Pemmin's Aura](https://web.archive.org/web/20040923000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPemmin%5D+%5BAura%5D) 2 [Unquestioned Authority](https://web.archive.org/web/20040923000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUnquestioned%5D+%5BAuthority%5D) 
-
-##### 4 (6)
-
-4 [Kitsune Mystic](https://web.archive.org/web/20040923000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKitsune%5D+%5BMystic%5D) 2 [Serra's Embrace](https://web.archive.org/web/20040923000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSerra%5D+%5BEmbrace%5D) 
-
-##### 5 (2)
-
-2 [Persuasion](https://web.archive.org/web/20040923000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPersuasion%5D) 
-
-##### 7 (1)
-
-1 [Mythic Proportions](https://web.archive.org/web/20040923000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMythic%5D+%5BProportions%5D) 
-
-37 Cards 
-
-##### Common (27)
-
-6 [Plains](https://web.archive.org/web/20040923000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 9 [Island](https://web.archive.org/web/20040923000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 3 [Hapless Researcher](https://web.archive.org/web/20040923000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHapless%5D+%5BResearcher%5D) 2 [Aboshan's Desire](https://web.archive.org/web/20040923000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAboshan%5D+%5BDesire%5D) 3 [Frozen Solid](https://web.archive.org/web/20040923000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFrozen%5D+%5BSolid%5D) 4 [Psionic Gift](https://web.archive.org/web/20040923000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPsionic%5D+%5BGift%5D) 
-
-##### Uncommon (18)
-
-2 [Coastal Tower](https://web.archive.org/web/20040923000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCoastal%5D+%5BTower%5D) 2 [Student of Elements](https://web.archive.org/web/20040923000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStudent%5D+%5Bof%5D+%5BElements%5D) 2 [Bushi Tenderfoot](https://web.archive.org/web/20040923000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBushi%5D+%5BTenderfoot%5D) 4 [Thought Courier](https://web.archive.org/web/20040923000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThought%5D+%5BCourier%5D) 2 [Pemmin's Aura](https://web.archive.org/web/20040923000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPemmin%5D+%5BAura%5D) 2 [Persuasion](https://web.archive.org/web/20040923000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPersuasion%5D) 2 [Serra's Embrace](https://web.archive.org/web/20040923000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSerra%5D+%5BEmbrace%5D) 2 [Unquestioned Authority](https://web.archive.org/web/20040923000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUnquestioned%5D+%5BAuthority%5D) 
-
-##### Rare (11)
-
-2 [Adarkar Wastes](https://web.archive.org/web/20040923000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAdarkar%5D+%5BWastes%5D) 4 [Kitsune Mystic](https://web.archive.org/web/20040923000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKitsune%5D+%5BMystic%5D) 4 [Nomad Mythmaker](https://web.archive.org/web/20040923000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNomad%5D+%5BMythmaker%5D) 1 [Mythic Proportions](https://web.archive.org/web/20040923000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMythic%5D+%5BProportions%5D) 
-
-##### Mythic (4)
-
-4 [Flooded Strand](https://web.archive.org/web/20040923000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlooded%5D+%5BStrand%5D) 
-
-60 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Plains)
-
-[Deal Another Hand](https://web.archive.org/web/20040923000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Coastal+Tower)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Kitsune+Mystic)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Flooded+Strand)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Nomad+Mythmaker)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Plains)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Nomad+Mythmaker)
-
-a:19:{i:0;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Plains";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"6";}i:1;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Island";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"9";}i:2;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Adarkar Wastes";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"2";}i:3;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Coastal Tower";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"2";}i:4;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Flooded Strand";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";}i:5;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Kitsune Mystic";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:6;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Student of Elements";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";}i:7;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Bushi Tenderfoot";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";}i:8;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Hapless Researcher";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";}i:9;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Nomad Mythmaker";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:10;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Thought Courier";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:11;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Aboshan's Desire";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"2";}i:12;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Frozen Solid";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"3";}i:13;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Mythic Proportions";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"1";}i:14;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Pemmin's Aura";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"2";}i:15;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Persuasion";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"2";}i:16;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Psionic Gift";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"4";}i:17;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Serra's Embrace";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"2";}i:18;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:22:"Unquestioned Authority";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"2";}} 
+<section class="archive-deck" data-deck id="shopping_for_pants">
+<h2>Shopping for Pants</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (19)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKitsune%5D+%5BMystic%5D">Kitsune Mystic</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStudent%5D+%5Bof%5D+%5BElements%5D">Student of Elements</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBushi%5D+%5BTenderfoot%5D">Bushi Tenderfoot</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHapless%5D+%5BResearcher%5D">Hapless Researcher</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNomad%5D+%5BMythmaker%5D">Nomad Mythmaker</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThought%5D+%5BCourier%5D">Thought Courier</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (18)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAboshan%5D+%5BDesire%5D">Aboshan's Desire</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFrozen%5D+%5BSolid%5D">Frozen Solid</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMythic%5D+%5BProportions%5D">Mythic Proportions</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPemmin%5D+%5BAura%5D">Pemmin's Aura</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPersuasion%5D">Persuasion</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPsionic%5D+%5BGift%5D">Psionic Gift</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSerra%5D+%5BEmbrace%5D">Serra's Embrace</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUnquestioned%5D+%5BAuthority%5D">Unquestioned Authority</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (23)</h4>
+<ul>
+<li data-quantity="6"><span class="archive-deck-quantity">6</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D">Plains</a></li>
+<li data-quantity="9"><span class="archive-deck-quantity">9</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D">Island</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAdarkar%5D+%5BWastes%5D">Adarkar Wastes</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCoastal%5D+%5BTower%5D">Coastal Tower</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlooded%5D+%5BStrand%5D">Flooded Strand</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 ### Flip-Flop
 
@@ -214,105 +159,59 @@ Building a Budoka Gardener deck isn't enough for me. I want a Budoka Gardener-Or
 
 Once you have a billion lands and a million token creatures, [Dokai, Weaver of Life](https://web.archive.org/web/20040923000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dokai%2C+Weaver+of+Life) will bring forth the fatties and [Shidako, Broodmistress](https://web.archive.org/web/20040923000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shidako%2C+Broodmistress) will turn your 1/1 weenies into delicious, delicious food. If you haven't already won. You do have a million token creatures, after all.
 
-#### Reforestation
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (15)
-
-1 [Azusa, Lost but Seeking](https://web.archive.org/web/20040923000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAzusa,%5D+%5BLost%5D+%5Bbut%5D+%5BSeeking%5D) 4 [Budoka Gardener](https://web.archive.org/web/20040923000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBudoka%5D+%5BGardener%5D) 2 [Meloku the Clouded Mirror](https://web.archive.org/web/20040923000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMeloku%5D+%5Bthe%5D+%5BClouded%5D+%5BMirror%5D) 3 [Orochi Eggwatcher](https://web.archive.org/web/20040923000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOrochi%5D+%5BEggwatcher%5D) 1 [Pentavus](https://web.archive.org/web/20040923000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPentavus%5D) 4 [Sakura-Tribe Elder](https://web.archive.org/web/20040923000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSakura-Tribe%5D+%5BElder%5D) 
-
-##### Sorcery (10)
-
-1 [Beacon of Creation](https://web.archive.org/web/20040923000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBeacon%5D+%5Bof%5D+%5BCreation%5D) 4 [Journey of Discovery](https://web.archive.org/web/20040923000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJourney%5D+%5Bof%5D+%5BDiscovery%5D) 4 [Kodama's Reach](https://web.archive.org/web/20040923000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKodama%5D+%5BReach%5D) 1 [Rude Awakening](https://web.archive.org/web/20040923000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRude%5D+%5BAwakening%5D) 
-
-##### Instant (2)
-
-2 [Strength of Cedars](https://web.archive.org/web/20040923000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStrength%5D+%5Bof%5D+%5BCedars%5D) 
-
-##### Artifact (9)
-
-1 [Orochi Hatchery](https://web.archive.org/web/20040923000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOrochi%5D+%5BHatchery%5D) 4 [Sensei's Divining Top](https://web.archive.org/web/20040923000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSensei%5D+%5BDivining%5D+%5BTop%5D) 4 [Wayfarer's Bauble](https://web.archive.org/web/20040923000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWayfarer%5D+%5BBauble%5D) 
-
-##### Land (24)
-
-2 [Island](https://web.archive.org/web/20040923000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 20 [Forest](https://web.archive.org/web/20040923000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 1 [Minamo, School at Water's Edge](https://web.archive.org/web/20040923000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMinamo,%5D+%5BSchool%5D+%5Bat%5D+%5BWater%5D+%5BEdge%5D) 1 [Okina, Temple to the Grandfathers](https://web.archive.org/web/20040923000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOkina,%5D+%5BTemple%5D+%5Bto%5D+%5Bthe%5D+%5BGrandfathers%5D) 
-
-60 Cards 
-
-##### Blue (2)
-
-2 [Meloku the Clouded Mirror](https://web.archive.org/web/20040923000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMeloku%5D+%5Bthe%5D+%5BClouded%5D+%5BMirror%5D) 
-
-##### Green (24)
-
-1 [Azusa, Lost but Seeking](https://web.archive.org/web/20040923000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAzusa,%5D+%5BLost%5D+%5Bbut%5D+%5BSeeking%5D) 4 [Budoka Gardener](https://web.archive.org/web/20040923000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBudoka%5D+%5BGardener%5D) 3 [Orochi Eggwatcher](https://web.archive.org/web/20040923000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOrochi%5D+%5BEggwatcher%5D) 4 [Sakura-Tribe Elder](https://web.archive.org/web/20040923000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSakura-Tribe%5D+%5BElder%5D) 1 [Beacon of Creation](https://web.archive.org/web/20040923000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBeacon%5D+%5Bof%5D+%5BCreation%5D) 4 [Journey of Discovery](https://web.archive.org/web/20040923000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJourney%5D+%5Bof%5D+%5BDiscovery%5D) 4 [Kodama's Reach](https://web.archive.org/web/20040923000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKodama%5D+%5BReach%5D) 1 [Rude Awakening](https://web.archive.org/web/20040923000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRude%5D+%5BAwakening%5D) 2 [Strength of Cedars](https://web.archive.org/web/20040923000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStrength%5D+%5Bof%5D+%5BCedars%5D) 
-
-##### Colorless (34)
-
-2 [Island](https://web.archive.org/web/20040923000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 20 [Forest](https://web.archive.org/web/20040923000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 1 [Minamo, School at Water's Edge](https://web.archive.org/web/20040923000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMinamo,%5D+%5BSchool%5D+%5Bat%5D+%5BWater%5D+%5BEdge%5D) 1 [Okina, Temple to the Grandfathers](https://web.archive.org/web/20040923000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOkina,%5D+%5BTemple%5D+%5Bto%5D+%5Bthe%5D+%5BGrandfathers%5D) 1 [Pentavus](https://web.archive.org/web/20040923000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPentavus%5D) 1 [Orochi Hatchery](https://web.archive.org/web/20040923000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOrochi%5D+%5BHatchery%5D) 4 [Sensei's Divining Top](https://web.archive.org/web/20040923000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSensei%5D+%5BDivining%5D+%5BTop%5D) 4 [Wayfarer's Bauble](https://web.archive.org/web/20040923000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWayfarer%5D+%5BBauble%5D) 
-
-60 Cards 
-
-##### 1 (8)
-
-4 [Sensei's Divining Top](https://web.archive.org/web/20040923000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSensei%5D+%5BDivining%5D+%5BTop%5D) 4 [Wayfarer's Bauble](https://web.archive.org/web/20040923000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWayfarer%5D+%5BBauble%5D) 
-
-##### 2 (8)
-
-4 [Budoka Gardener](https://web.archive.org/web/20040923000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBudoka%5D+%5BGardener%5D) 4 [Sakura-Tribe Elder](https://web.archive.org/web/20040923000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSakura-Tribe%5D+%5BElder%5D) 
-
-##### 3 (12)
-
-1 [Azusa, Lost but Seeking](https://web.archive.org/web/20040923000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAzusa,%5D+%5BLost%5D+%5Bbut%5D+%5BSeeking%5D) 3 [Orochi Eggwatcher](https://web.archive.org/web/20040923000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOrochi%5D+%5BEggwatcher%5D) 4 [Journey of Discovery](https://web.archive.org/web/20040923000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJourney%5D+%5Bof%5D+%5BDiscovery%5D) 4 [Kodama's Reach](https://web.archive.org/web/20040923000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKodama%5D+%5BReach%5D) 
-
-##### 4 (1)
-
-1 [Beacon of Creation](https://web.archive.org/web/20040923000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBeacon%5D+%5Bof%5D+%5BCreation%5D) 
-
-##### 5 (5)
-
-2 [Meloku the Clouded Mirror](https://web.archive.org/web/20040923000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMeloku%5D+%5Bthe%5D+%5BClouded%5D+%5BMirror%5D) 1 [Rude Awakening](https://web.archive.org/web/20040923000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRude%5D+%5BAwakening%5D) 2 [Strength of Cedars](https://web.archive.org/web/20040923000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStrength%5D+%5Bof%5D+%5BCedars%5D) 
-
-##### 7 (1)
-
-1 [Pentavus](https://web.archive.org/web/20040923000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPentavus%5D) 
-
-35 Cards 
-
-##### Common (38)
-
-2 [Island](https://web.archive.org/web/20040923000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 20 [Forest](https://web.archive.org/web/20040923000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 4 [Sakura-Tribe Elder](https://web.archive.org/web/20040923000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSakura-Tribe%5D+%5BElder%5D) 4 [Journey of Discovery](https://web.archive.org/web/20040923000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJourney%5D+%5Bof%5D+%5BDiscovery%5D) 4 [Kodama's Reach](https://web.archive.org/web/20040923000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKodama%5D+%5BReach%5D) 4 [Wayfarer's Bauble](https://web.archive.org/web/20040923000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWayfarer%5D+%5BBauble%5D) 
-
-##### Uncommon (5)
-
-3 [Orochi Eggwatcher](https://web.archive.org/web/20040923000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOrochi%5D+%5BEggwatcher%5D) 2 [Strength of Cedars](https://web.archive.org/web/20040923000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStrength%5D+%5Bof%5D+%5BCedars%5D) 
-
-##### Rare (17)
-
-1 [Minamo, School at Water's Edge](https://web.archive.org/web/20040923000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMinamo,%5D+%5BSchool%5D+%5Bat%5D+%5BWater%5D+%5BEdge%5D) 1 [Okina, Temple to the Grandfathers](https://web.archive.org/web/20040923000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOkina,%5D+%5BTemple%5D+%5Bto%5D+%5Bthe%5D+%5BGrandfathers%5D) 1 [Azusa, Lost but Seeking](https://web.archive.org/web/20040923000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAzusa,%5D+%5BLost%5D+%5Bbut%5D+%5BSeeking%5D) 4 [Budoka Gardener](https://web.archive.org/web/20040923000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBudoka%5D+%5BGardener%5D) 2 [Meloku the Clouded Mirror](https://web.archive.org/web/20040923000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMeloku%5D+%5Bthe%5D+%5BClouded%5D+%5BMirror%5D) 1 [Pentavus](https://web.archive.org/web/20040923000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPentavus%5D) 1 [Beacon of Creation](https://web.archive.org/web/20040923000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBeacon%5D+%5Bof%5D+%5BCreation%5D) 1 [Orochi Hatchery](https://web.archive.org/web/20040923000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOrochi%5D+%5BHatchery%5D) 1 [Rude Awakening](https://web.archive.org/web/20040923000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRude%5D+%5BAwakening%5D) 4 [Sensei's Divining Top](https://web.archive.org/web/20040923000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSensei%5D+%5BDivining%5D+%5BTop%5D) 
-
-60 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-
-[Deal Another Hand](https://web.archive.org/web/20040923000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Journey+of+Discovery)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Meloku+the+Clouded+Mirror)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Kodama%27s+Reach)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Budoka+Gardener)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Sensei%27s+Divining+Top)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Kodama%27s+Reach)
-
-a:18:{i:0;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Island";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"2";}i:1;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Forest";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"20";}i:2;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:30:"Minamo, School at Water's Edge";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";}i:3;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:33:"Okina, Temple to the Grandfathers";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";}i:4;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:23:"Azusa, Lost but Seeking";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:5;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Budoka Gardener";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:6;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:25:"Meloku the Clouded Mirror";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";}i:7;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Orochi Eggwatcher";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";}i:8;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Pentavus";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:9;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Sakura-Tribe Elder";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:10;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Beacon of Creation";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";}i:11;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Journey of Discovery";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";}i:12;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Kodama's Reach";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";}i:13;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Orochi Hatchery";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"1";}i:14;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Rude Awakening";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";}i:15;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:21:"Sensei's Divining Top";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"4";}i:16;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Strength of Cedars";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"2";}i:17;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Wayfarer's Bauble";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"4";}} 
+<section class="archive-deck" data-deck id="reforestation">
+<h2>Reforestation</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (15)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAzusa,%5D+%5BLost%5D+%5Bbut%5D+%5BSeeking%5D">Azusa, Lost but Seeking</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBudoka%5D+%5BGardener%5D">Budoka Gardener</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMeloku%5D+%5Bthe%5D+%5BClouded%5D+%5BMirror%5D">Meloku the Clouded Mirror</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOrochi%5D+%5BEggwatcher%5D">Orochi Eggwatcher</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPentavus%5D">Pentavus</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSakura-Tribe%5D+%5BElder%5D">Sakura-Tribe Elder</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (10)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBeacon%5D+%5Bof%5D+%5BCreation%5D">Beacon of Creation</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJourney%5D+%5Bof%5D+%5BDiscovery%5D">Journey of Discovery</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKodama%5D+%5BReach%5D">Kodama's Reach</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRude%5D+%5BAwakening%5D">Rude Awakening</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (2)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStrength%5D+%5Bof%5D+%5BCedars%5D">Strength of Cedars</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (9)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOrochi%5D+%5BHatchery%5D">Orochi Hatchery</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSensei%5D+%5BDivining%5D+%5BTop%5D">Sensei's Divining Top</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWayfarer%5D+%5BBauble%5D">Wayfarer's Bauble</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (24)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D">Island</a></li>
+<li data-quantity="20"><span class="archive-deck-quantity">20</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D">Forest</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMinamo,%5D+%5BSchool%5D+%5Bat%5D+%5BWater%5D+%5BEdge%5D">Minamo, School at Water's Edge</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOkina,%5D+%5BTemple%5D+%5Bto%5D+%5Bthe%5D+%5BGrandfathers%5D">Okina, Temple to the Grandfathers</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 As you filter the lands out of your deck, you should get better quality draws. But just to make sure, the deck includes [Sensei's Divining Top](https://web.archive.org/web/20040923000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sensei%27s+Divining+Top). You can repeatedly use it to rearrange the top three cards of your library, and if you don't like anything you see, you can use one of the deck's *seventeen* methods of shuffling your library to see three entirely different cards. 
 
@@ -330,105 +229,64 @@ Similar to [Akki Lavarunner](https://web.archive.org/web/20040923000000/https://
 
 Because it likes all the same things as the red flippers, [Bushi Tenderfoot](https://web.archive.org/web/20040923000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bushi+Tenderfoot) squeaks into this deck too. Note that each of these three flippers survives [Flamebreak](https://web.archive.org/web/20040923000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Flamebreak) when in its legendary form, so in [Flamebreak](https://web.archive.org/web/20040923000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Flamebreak) goes. The Walls are early defense and late double-pinging action if Tok-Tok has anything to say about it. Kumano makes it in there because it helps or is helped by all of the flippers. And because it's [Masticore](https://web.archive.org/web/20040923000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Masticore). Let's not forget that.
 
-#### Tender Feet Running on Lava
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (16)
-
-3 [Akki Lavarunner](https://web.archive.org/web/20040923000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAkki%5D+%5BLavarunner%5D) 3 [Bushi Tenderfoot](https://web.archive.org/web/20040923000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBushi%5D+%5BTenderfoot%5D) 3 [Initiate of Blood](https://web.archive.org/web/20040923000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInitiate%5D+%5Bof%5D+%5BBlood%5D) 2 [Kumano, Master Yamabushi](https://web.archive.org/web/20040923000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKumano,%5D+%5BMaster%5D+%5BYamabushi%5D) 1 [Spikeshot Goblin](https://web.archive.org/web/20040923000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpikeshot%5D+%5BGoblin%5D) 4 [Wall of Stone](https://web.archive.org/web/20040923000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWall%5D+%5Bof%5D+%5BStone%5D) 
-
-##### Sorcery (7)
-
-3 [Flamebreak](https://web.archive.org/web/20040923000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlamebreak%5D) 4 [Lava Spike](https://web.archive.org/web/20040923000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLava%5D+%5BSpike%5D) 
-
-##### Instant (4)
-
-4 [Glacial Ray](https://web.archive.org/web/20040923000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGlacial%5D+%5BRay%5D) 
-
-##### Artifact (4)
-
-1 [Scythe of the Wretched](https://web.archive.org/web/20040923000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScythe%5D+%5Bof%5D+%5Bthe%5D+%5BWretched%5D) 3 [Viridian Longbow](https://web.archive.org/web/20040923000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BViridian%5D+%5BLongbow%5D) 
-
-##### Enchantment (5)
-
-4 [Arcane Teachings](https://web.archive.org/web/20040923000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArcane%5D+%5BTeachings%5D) 1 [Honden of Infinite Rage](https://web.archive.org/web/20040923000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHonden%5D+%5Bof%5D+%5BInfinite%5D+%5BRage%5D) 
-
-##### Land (24)
-
-15 [Mountain](https://web.archive.org/web/20040923000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 4 [Battlefield Forge](https://web.archive.org/web/20040923000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBattlefield%5D+%5BForge%5D) 1 [Eiganjo Castle](https://web.archive.org/web/20040923000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEiganjo%5D+%5BCastle%5D) 3 [Mirrodin's Core](https://web.archive.org/web/20040923000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMirrodin%5D+%5BCore%5D) 1 [Shinka, the Bloodsoaked Keep](https://web.archive.org/web/20040923000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShinka,%5D+%5Bthe%5D+%5BBloodsoaked%5D+%5BKeep%5D) 
-
-60 Cards 
-
-##### White (3)
-
-3 [Bushi Tenderfoot](https://web.archive.org/web/20040923000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBushi%5D+%5BTenderfoot%5D) 
-
-##### Red (29)
-
-3 [Akki Lavarunner](https://web.archive.org/web/20040923000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAkki%5D+%5BLavarunner%5D) 3 [Initiate of Blood](https://web.archive.org/web/20040923000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInitiate%5D+%5Bof%5D+%5BBlood%5D) 2 [Kumano, Master Yamabushi](https://web.archive.org/web/20040923000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKumano,%5D+%5BMaster%5D+%5BYamabushi%5D) 1 [Spikeshot Goblin](https://web.archive.org/web/20040923000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpikeshot%5D+%5BGoblin%5D) 4 [Wall of Stone](https://web.archive.org/web/20040923000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWall%5D+%5Bof%5D+%5BStone%5D) 4 [Arcane Teachings](https://web.archive.org/web/20040923000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArcane%5D+%5BTeachings%5D) 3 [Flamebreak](https://web.archive.org/web/20040923000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlamebreak%5D) 4 [Glacial Ray](https://web.archive.org/web/20040923000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGlacial%5D+%5BRay%5D) 1 [Honden of Infinite Rage](https://web.archive.org/web/20040923000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHonden%5D+%5Bof%5D+%5BInfinite%5D+%5BRage%5D) 4 [Lava Spike](https://web.archive.org/web/20040923000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLava%5D+%5BSpike%5D) 
-
-##### Colorless (28)
-
-15 [Mountain](https://web.archive.org/web/20040923000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 4 [Battlefield Forge](https://web.archive.org/web/20040923000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBattlefield%5D+%5BForge%5D) 1 [Eiganjo Castle](https://web.archive.org/web/20040923000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEiganjo%5D+%5BCastle%5D) 3 [Mirrodin's Core](https://web.archive.org/web/20040923000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMirrodin%5D+%5BCore%5D) 1 [Shinka, the Bloodsoaked Keep](https://web.archive.org/web/20040923000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShinka,%5D+%5Bthe%5D+%5BBloodsoaked%5D+%5BKeep%5D) 1 [Scythe of the Wretched](https://web.archive.org/web/20040923000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScythe%5D+%5Bof%5D+%5Bthe%5D+%5BWretched%5D) 3 [Viridian Longbow](https://web.archive.org/web/20040923000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BViridian%5D+%5BLongbow%5D) 
-
-60 Cards 
-
-##### 1 (10)
-
-3 [Bushi Tenderfoot](https://web.archive.org/web/20040923000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBushi%5D+%5BTenderfoot%5D) 4 [Lava Spike](https://web.archive.org/web/20040923000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLava%5D+%5BSpike%5D) 3 [Viridian Longbow](https://web.archive.org/web/20040923000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BViridian%5D+%5BLongbow%5D) 
-
-##### 2 (5)
-
-4 [Glacial Ray](https://web.archive.org/web/20040923000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGlacial%5D+%5BRay%5D) 1 [Scythe of the Wretched](https://web.archive.org/web/20040923000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScythe%5D+%5Bof%5D+%5Bthe%5D+%5BWretched%5D) 
-
-##### 3 (13)
-
-1 [Spikeshot Goblin](https://web.archive.org/web/20040923000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpikeshot%5D+%5BGoblin%5D) 4 [Wall of Stone](https://web.archive.org/web/20040923000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWall%5D+%5Bof%5D+%5BStone%5D) 4 [Arcane Teachings](https://web.archive.org/web/20040923000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArcane%5D+%5BTeachings%5D) 3 [Flamebreak](https://web.archive.org/web/20040923000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlamebreak%5D) 1 [Honden of Infinite Rage](https://web.archive.org/web/20040923000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHonden%5D+%5Bof%5D+%5BInfinite%5D+%5BRage%5D) 
-
-##### 4 (6)
-
-3 [Akki Lavarunner](https://web.archive.org/web/20040923000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAkki%5D+%5BLavarunner%5D) 3 [Initiate of Blood](https://web.archive.org/web/20040923000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInitiate%5D+%5Bof%5D+%5BBlood%5D) 
-
-##### 5 (2)
-
-2 [Kumano, Master Yamabushi](https://web.archive.org/web/20040923000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKumano,%5D+%5BMaster%5D+%5BYamabushi%5D) 
-
-36 Cards 
-
-##### Common (26)
-
-15 [Mountain](https://web.archive.org/web/20040923000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 4 [Glacial Ray](https://web.archive.org/web/20040923000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGlacial%5D+%5BRay%5D) 4 [Lava Spike](https://web.archive.org/web/20040923000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLava%5D+%5BSpike%5D) 3 [Viridian Longbow](https://web.archive.org/web/20040923000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BViridian%5D+%5BLongbow%5D) 
-
-##### Uncommon (19)
-
-3 [Mirrodin's Core](https://web.archive.org/web/20040923000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMirrodin%5D+%5BCore%5D) 3 [Bushi Tenderfoot](https://web.archive.org/web/20040923000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBushi%5D+%5BTenderfoot%5D) 3 [Initiate of Blood](https://web.archive.org/web/20040923000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInitiate%5D+%5Bof%5D+%5BBlood%5D) 1 [Spikeshot Goblin](https://web.archive.org/web/20040923000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpikeshot%5D+%5BGoblin%5D) 4 [Wall of Stone](https://web.archive.org/web/20040923000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWall%5D+%5Bof%5D+%5BStone%5D) 4 [Arcane Teachings](https://web.archive.org/web/20040923000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArcane%5D+%5BTeachings%5D) 1 [Honden of Infinite Rage](https://web.archive.org/web/20040923000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHonden%5D+%5Bof%5D+%5BInfinite%5D+%5BRage%5D) 
-
-##### Rare (15)
-
-4 [Battlefield Forge](https://web.archive.org/web/20040923000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBattlefield%5D+%5BForge%5D) 1 [Eiganjo Castle](https://web.archive.org/web/20040923000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEiganjo%5D+%5BCastle%5D) 1 [Shinka, the Bloodsoaked Keep](https://web.archive.org/web/20040923000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShinka,%5D+%5Bthe%5D+%5BBloodsoaked%5D+%5BKeep%5D) 3 [Akki Lavarunner](https://web.archive.org/web/20040923000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAkki%5D+%5BLavarunner%5D) 2 [Kumano, Master Yamabushi](https://web.archive.org/web/20040923000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKumano,%5D+%5BMaster%5D+%5BYamabushi%5D) 3 [Flamebreak](https://web.archive.org/web/20040923000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlamebreak%5D) 1 [Scythe of the Wretched](https://web.archive.org/web/20040923000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScythe%5D+%5Bof%5D+%5Bthe%5D+%5BWretched%5D) 
-
-60 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-
-[Deal Another Hand](https://web.archive.org/web/20040923000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Initiate+of+Blood)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Viridian+Longbow)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Wall+of+Stone)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Lava+Spike)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Akki+Lavarunner)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Kumano%2C+Master+Yamabushi)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Honden+of+Infinite+Rage)
-
-a:18:{i:0;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Mountain";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"15";}i:1;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Battlefield Forge";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";}i:2;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Eiganjo Castle";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";}i:3;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Mirrodin's Core";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"3";}i:4;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:28:"Shinka, the Bloodsoaked Keep";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";}i:5;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Akki Lavarunner";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";}i:6;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Bushi Tenderfoot";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";}i:7;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Initiate of Blood";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";}i:8;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:24:"Kumano, Master Yamabushi";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";}i:9;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Spikeshot Goblin";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:10;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Wall of Stone";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:11;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Arcane Teachings";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"4";}i:12;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Flamebreak";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"3";}i:13;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Glacial Ray";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";}i:14;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:23:"Honden of Infinite Rage";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"1";}i:15;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Lava Spike";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";}i:16;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:22:"Scythe of the Wretched";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"1";}i:17;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Viridian Longbow";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"3";}} 
+<section class="archive-deck" data-deck id="tender_feet_running_on_lava">
+<h2>Tender Feet Running on Lava</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (16)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAkki%5D+%5BLavarunner%5D">Akki Lavarunner</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBushi%5D+%5BTenderfoot%5D">Bushi Tenderfoot</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInitiate%5D+%5Bof%5D+%5BBlood%5D">Initiate of Blood</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKumano,%5D+%5BMaster%5D+%5BYamabushi%5D">Kumano, Master Yamabushi</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpikeshot%5D+%5BGoblin%5D">Spikeshot Goblin</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWall%5D+%5Bof%5D+%5BStone%5D">Wall of Stone</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (7)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlamebreak%5D">Flamebreak</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLava%5D+%5BSpike%5D">Lava Spike</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGlacial%5D+%5BRay%5D">Glacial Ray</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (4)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScythe%5D+%5Bof%5D+%5Bthe%5D+%5BWretched%5D">Scythe of the Wretched</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BViridian%5D+%5BLongbow%5D">Viridian Longbow</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (5)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArcane%5D+%5BTeachings%5D">Arcane Teachings</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHonden%5D+%5Bof%5D+%5BInfinite%5D+%5BRage%5D">Honden of Infinite Rage</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (24)</h4>
+<ul>
+<li data-quantity="15"><span class="archive-deck-quantity">15</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D">Mountain</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBattlefield%5D+%5BForge%5D">Battlefield Forge</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEiganjo%5D+%5BCastle%5D">Eiganjo Castle</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMirrodin%5D+%5BCore%5D">Mirrodin's Core</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShinka,%5D+%5Bthe%5D+%5BBloodsoaked%5D+%5BKeep%5D">Shinka, the Bloodsoaked Keep</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 That deck used to have more white cards than that. I don't know where they all went. The Gardener deck used to have more blue creatures in it, too. That's so strange. It's almost like someone's sabotaging my column. But who would do something like that? Who would—ROSEWATER!!!!!!!
 

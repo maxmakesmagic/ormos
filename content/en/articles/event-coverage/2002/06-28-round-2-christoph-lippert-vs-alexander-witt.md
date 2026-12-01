@@ -101,202 +101,113 @@ The Dutch played a Standstill to seal the deal and on the next turn, after stari
 
 **Final Result:** Alexander 2-0 Christoph
 
-#### Christoph Lippert, Germany
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (16)
-
-2 [Aquamoeba](https://web.archive.org/web/20020628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAquamoeba%5D) 1 [Auramancer](https://web.archive.org/web/20020628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAuramancer%5D) 1 [Aven Windreader](https://web.archive.org/web/20020628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAven%5D+%5BWindreader%5D) 2 [Border Patrol](https://web.archive.org/web/20020628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBorder%5D+%5BPatrol%5D) 1 [Cephalid Looter](https://web.archive.org/web/20020628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCephalid%5D+%5BLooter%5D) 1 [Chainflinger](https://web.archive.org/web/20020628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChainflinger%5D) 1 [Major Teroh](https://web.archive.org/web/20020628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMajor%5D+%5BTeroh%5D) 1 [Mirror Wall](https://web.archive.org/web/20020628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMirror%5D+%5BWall%5D) 1 [Patrol Hound](https://web.archive.org/web/20020628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPatrol%5D+%5BHound%5D) 1 [Shieldmage Advocate](https://web.archive.org/web/20020628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShieldmage%5D+%5BAdvocate%5D) 1 [Skywing Aven](https://web.archive.org/web/20020628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkywing%5D+%5BAven%5D) 2 [Wormfang Crab](https://web.archive.org/web/20020628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWormfang%5D+%5BCrab%5D) 1 [Wormfang Drake](https://web.archive.org/web/20020628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWormfang%5D+%5BDrake%5D) 
-
-##### Instant (3)
-
-1 [Fiery Temper](https://web.archive.org/web/20020628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFiery%5D+%5BTemper%5D) 1 [Obsessive Search](https://web.archive.org/web/20020628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BObsessive%5D+%5BSearch%5D) 1 [Second Thoughts](https://web.archive.org/web/20020628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSecond%5D+%5BThoughts%5D) 
-
-##### Enchantment (3)
-
-1 [Arcane Teachings](https://web.archive.org/web/20020628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArcane%5D+%5BTeachings%5D) 2 [Strength of Isolation](https://web.archive.org/web/20020628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStrength%5D+%5Bof%5D+%5BIsolation%5D) 
-
-##### Land (18)
-
-1 [Abandoned Outpost](https://web.archive.org/web/20020628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAbandoned%5D+%5BOutpost%5D) 8 [Island](https://web.archive.org/web/20020628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 3 [Mountain](https://web.archive.org/web/20020628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 6 [Plains](https://web.archive.org/web/20020628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 
-
-40 Cards 
-
-##### White (9)
-
-1 [Auramancer](https://web.archive.org/web/20020628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAuramancer%5D) 2 [Border Patrol](https://web.archive.org/web/20020628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBorder%5D+%5BPatrol%5D) 1 [Major Teroh](https://web.archive.org/web/20020628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMajor%5D+%5BTeroh%5D) 1 [Patrol Hound](https://web.archive.org/web/20020628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPatrol%5D+%5BHound%5D) 1 [Shieldmage Advocate](https://web.archive.org/web/20020628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShieldmage%5D+%5BAdvocate%5D) 1 [Second Thoughts](https://web.archive.org/web/20020628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSecond%5D+%5BThoughts%5D) 2 [Strength of Isolation](https://web.archive.org/web/20020628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStrength%5D+%5Bof%5D+%5BIsolation%5D) 
-
-##### Blue (10)
-
-2 [Aquamoeba](https://web.archive.org/web/20020628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAquamoeba%5D) 1 [Aven Windreader](https://web.archive.org/web/20020628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAven%5D+%5BWindreader%5D) 1 [Cephalid Looter](https://web.archive.org/web/20020628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCephalid%5D+%5BLooter%5D) 1 [Mirror Wall](https://web.archive.org/web/20020628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMirror%5D+%5BWall%5D) 1 [Skywing Aven](https://web.archive.org/web/20020628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkywing%5D+%5BAven%5D) 2 [Wormfang Crab](https://web.archive.org/web/20020628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWormfang%5D+%5BCrab%5D) 1 [Wormfang Drake](https://web.archive.org/web/20020628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWormfang%5D+%5BDrake%5D) 1 [Obsessive Search](https://web.archive.org/web/20020628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BObsessive%5D+%5BSearch%5D) 
-
-##### Red (3)
-
-1 [Chainflinger](https://web.archive.org/web/20020628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChainflinger%5D) 1 [Arcane Teachings](https://web.archive.org/web/20020628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArcane%5D+%5BTeachings%5D) 1 [Fiery Temper](https://web.archive.org/web/20020628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFiery%5D+%5BTemper%5D) 
-
-##### Colorless (18)
-
-1 [Abandoned Outpost](https://web.archive.org/web/20020628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAbandoned%5D+%5BOutpost%5D) 8 [Island](https://web.archive.org/web/20020628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 3 [Mountain](https://web.archive.org/web/20020628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 6 [Plains](https://web.archive.org/web/20020628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 
-
-40 Cards 
-
-##### 1 (1)
-
-1 [Obsessive Search](https://web.archive.org/web/20020628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BObsessive%5D+%5BSearch%5D) 
-
-##### 2 (5)
-
-2 [Aquamoeba](https://web.archive.org/web/20020628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAquamoeba%5D) 1 [Patrol Hound](https://web.archive.org/web/20020628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPatrol%5D+%5BHound%5D) 2 [Strength of Isolation](https://web.archive.org/web/20020628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStrength%5D+%5Bof%5D+%5BIsolation%5D) 
-
-##### 3 (7)
-
-1 [Auramancer](https://web.archive.org/web/20020628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAuramancer%5D) 1 [Cephalid Looter](https://web.archive.org/web/20020628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCephalid%5D+%5BLooter%5D) 1 [Shieldmage Advocate](https://web.archive.org/web/20020628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShieldmage%5D+%5BAdvocate%5D) 1 [Skywing Aven](https://web.archive.org/web/20020628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkywing%5D+%5BAven%5D) 1 [Wormfang Drake](https://web.archive.org/web/20020628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWormfang%5D+%5BDrake%5D) 1 [Arcane Teachings](https://web.archive.org/web/20020628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArcane%5D+%5BTeachings%5D) 1 [Fiery Temper](https://web.archive.org/web/20020628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFiery%5D+%5BTemper%5D) 
-
-##### 4 (5)
-
-1 [Chainflinger](https://web.archive.org/web/20020628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChainflinger%5D) 1 [Major Teroh](https://web.archive.org/web/20020628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMajor%5D+%5BTeroh%5D) 1 [Mirror Wall](https://web.archive.org/web/20020628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMirror%5D+%5BWall%5D) 2 [Wormfang Crab](https://web.archive.org/web/20020628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWormfang%5D+%5BCrab%5D) 
-
-##### 5 (4)
-
-1 [Aven Windreader](https://web.archive.org/web/20020628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAven%5D+%5BWindreader%5D) 2 [Border Patrol](https://web.archive.org/web/20020628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBorder%5D+%5BPatrol%5D) 1 [Second Thoughts](https://web.archive.org/web/20020628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSecond%5D+%5BThoughts%5D) 
-
-22 Cards 
-
-##### Common (34)
-
-2 [Aquamoeba](https://web.archive.org/web/20020628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAquamoeba%5D) 1 [Auramancer](https://web.archive.org/web/20020628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAuramancer%5D) 1 [Aven Windreader](https://web.archive.org/web/20020628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAven%5D+%5BWindreader%5D) 2 [Border Patrol](https://web.archive.org/web/20020628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBorder%5D+%5BPatrol%5D) 1 [Cephalid Looter](https://web.archive.org/web/20020628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCephalid%5D+%5BLooter%5D) 1 [Chainflinger](https://web.archive.org/web/20020628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChainflinger%5D) 1 [Mirror Wall](https://web.archive.org/web/20020628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMirror%5D+%5BWall%5D) 1 [Patrol Hound](https://web.archive.org/web/20020628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPatrol%5D+%5BHound%5D) 1 [Shieldmage Advocate](https://web.archive.org/web/20020628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShieldmage%5D+%5BAdvocate%5D) 1 [Skywing Aven](https://web.archive.org/web/20020628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkywing%5D+%5BAven%5D) 1 [Wormfang Drake](https://web.archive.org/web/20020628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWormfang%5D+%5BDrake%5D) 1 [Fiery Temper](https://web.archive.org/web/20020628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFiery%5D+%5BTemper%5D) 1 [Obsessive Search](https://web.archive.org/web/20020628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BObsessive%5D+%5BSearch%5D) 1 [Second Thoughts](https://web.archive.org/web/20020628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSecond%5D+%5BThoughts%5D) 1 [Abandoned Outpost](https://web.archive.org/web/20020628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAbandoned%5D+%5BOutpost%5D) 8 [Island](https://web.archive.org/web/20020628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 3 [Mountain](https://web.archive.org/web/20020628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 6 [Plains](https://web.archive.org/web/20020628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 
-
-##### Uncommon (5)
-
-2 [Wormfang Crab](https://web.archive.org/web/20020628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWormfang%5D+%5BCrab%5D) 1 [Arcane Teachings](https://web.archive.org/web/20020628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArcane%5D+%5BTeachings%5D) 2 [Strength of Isolation](https://web.archive.org/web/20020628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStrength%5D+%5Bof%5D+%5BIsolation%5D) 
-
-##### Rare (1)
-
-1 [Major Teroh](https://web.archive.org/web/20020628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMajor%5D+%5BTeroh%5D) 
-
-40 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Aquamoeba)
-
-[Deal Another Hand](https://web.archive.org/web/20020628000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Plains)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Strength+of+Isolation)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Patrol+Hound)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Plains)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Wormfang+Crab)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Second+Thoughts)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Border+Patrol)
-
-a:22:{i:0;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Aquamoeba";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";}i:1;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Auramancer";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:2;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Aven Windreader";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:3;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Border Patrol";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";}i:4;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Cephalid Looter";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:5;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Chainflinger";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:6;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Major Teroh";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:7;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Mirror Wall";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:8;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Patrol Hound";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:9;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Shieldmage Advocate";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:10;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Skywing Aven";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:11;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Wormfang Crab";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";}i:12;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Wormfang Drake";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:13;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Arcane Teachings";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"1";}i:14;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Fiery Temper";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";}i:15;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Obsessive Search";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";}i:16;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Second Thoughts";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";}i:17;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:21:"Strength of Isolation";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"2";}i:18;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Abandoned Outpost";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";}i:19;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Island";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"8";}i:20;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Mountain";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"3";}i:21;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Plains";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"6";}} 
-
-#### Alexander Witt, the Netherlands
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (12)
-
-1 [Battlefield Scrounger](https://web.archive.org/web/20020628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBattlefield%5D+%5BScrounger%5D) 1 [Cephalid Scout](https://web.archive.org/web/20020628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCephalid%5D+%5BScout%5D) 2 [Giant Warthog](https://web.archive.org/web/20020628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGiant%5D+%5BWarthog%5D) 1 [Hydromorph Guardian](https://web.archive.org/web/20020628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHydromorph%5D+%5BGuardian%5D) 1 [Krosan Constrictor](https://web.archive.org/web/20020628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKrosan%5D+%5BConstrictor%5D) 1 [Krosan Restorer](https://web.archive.org/web/20020628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKrosan%5D+%5BRestorer%5D) 1 [Nantuko Calmer](https://web.archive.org/web/20020628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNantuko%5D+%5BCalmer%5D) 1 [Nantuko Cultivator](https://web.archive.org/web/20020628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNantuko%5D+%5BCultivator%5D) 1 [Phantom Tiger](https://web.archive.org/web/20020628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPhantom%5D+%5BTiger%5D) 1 [Brawn](https://web.archive.org/web/20020628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrawn%5D) 1 [Pulsating Illusion](https://web.archive.org/web/20020628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPulsating%5D+%5BIllusion%5D) 
-
-##### Sorcery (1)
-
-1 [Crush of Wurms](https://web.archive.org/web/20020628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrush%5D+%5Bof%5D+%5BWurms%5D) 
-
-##### Instant (3)
-
-1 [Æther Burst](https://web.archive.org/web/20020628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%C3%86ther%5D+%5BBurst%5D) 1 [Defy Gravity](https://web.archive.org/web/20020628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDefy%5D+%5BGravity%5D) 1 [Elephant Ambush](https://web.archive.org/web/20020628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElephant%5D+%5BAmbush%5D) 
-
-##### Enchantment (6)
-
-1 [Exoskeletal Armor](https://web.archive.org/web/20020628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BExoskeletal%5D+%5BArmor%5D) 1 [Narcissism](https://web.archive.org/web/20020628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNarcissism%5D) 2 [Seton's Desire](https://web.archive.org/web/20020628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeton%5D+%5BDesire%5D) 1 [Standstill](https://web.archive.org/web/20020628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStandstill%5D) 1 [Stupefying Touch](https://web.archive.org/web/20020628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStupefying%5D+%5BTouch%5D) 
-
-##### Land (18)
-
-10 [Forest](https://web.archive.org/web/20020628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 8 [Island](https://web.archive.org/web/20020628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 
-
-40 Cards 
-
-##### Blue (7)
-
-1 [Cephalid Scout](https://web.archive.org/web/20020628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCephalid%5D+%5BScout%5D) 1 [Hydromorph Guardian](https://web.archive.org/web/20020628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHydromorph%5D+%5BGuardian%5D) 1 [Æther Burst](https://web.archive.org/web/20020628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%C3%86ther%5D+%5BBurst%5D) 1 [Defy Gravity](https://web.archive.org/web/20020628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDefy%5D+%5BGravity%5D) 1 [Pulsating Illusion](https://web.archive.org/web/20020628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPulsating%5D+%5BIllusion%5D) 1 [Standstill](https://web.archive.org/web/20020628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStandstill%5D) 1 [Stupefying Touch](https://web.archive.org/web/20020628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStupefying%5D+%5BTouch%5D) 
-
-##### Green (15)
-
-1 [Battlefield Scrounger](https://web.archive.org/web/20020628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBattlefield%5D+%5BScrounger%5D) 1 [Crush of Wurms](https://web.archive.org/web/20020628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrush%5D+%5Bof%5D+%5BWurms%5D) 2 [Giant Warthog](https://web.archive.org/web/20020628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGiant%5D+%5BWarthog%5D) 1 [Krosan Constrictor](https://web.archive.org/web/20020628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKrosan%5D+%5BConstrictor%5D) 1 [Krosan Restorer](https://web.archive.org/web/20020628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKrosan%5D+%5BRestorer%5D) 1 [Nantuko Calmer](https://web.archive.org/web/20020628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNantuko%5D+%5BCalmer%5D) 1 [Nantuko Cultivator](https://web.archive.org/web/20020628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNantuko%5D+%5BCultivator%5D) 1 [Phantom Tiger](https://web.archive.org/web/20020628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPhantom%5D+%5BTiger%5D) 1 [Brawn](https://web.archive.org/web/20020628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrawn%5D) 1 [Elephant Ambush](https://web.archive.org/web/20020628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElephant%5D+%5BAmbush%5D) 1 [Exoskeletal Armor](https://web.archive.org/web/20020628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BExoskeletal%5D+%5BArmor%5D) 1 [Narcissism](https://web.archive.org/web/20020628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNarcissism%5D) 2 [Seton's Desire](https://web.archive.org/web/20020628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeton%5D+%5BDesire%5D) 
-
-##### Colorless (18)
-
-10 [Forest](https://web.archive.org/web/20020628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 8 [Island](https://web.archive.org/web/20020628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 
-
-40 Cards 
-
-##### 1 (1)
-
-1 [Defy Gravity](https://web.archive.org/web/20020628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDefy%5D+%5BGravity%5D) 
-
-##### 2 (5)
-
-1 [Cephalid Scout](https://web.archive.org/web/20020628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCephalid%5D+%5BScout%5D) 1 [Æther Burst](https://web.archive.org/web/20020628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%C3%86ther%5D+%5BBurst%5D) 1 [Exoskeletal Armor](https://web.archive.org/web/20020628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BExoskeletal%5D+%5BArmor%5D) 1 [Standstill](https://web.archive.org/web/20020628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStandstill%5D) 1 [Stupefying Touch](https://web.archive.org/web/20020628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStupefying%5D+%5BTouch%5D) 
-
-##### 3 (6)
-
-1 [Hydromorph Guardian](https://web.archive.org/web/20020628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHydromorph%5D+%5BGuardian%5D) 1 [Krosan Restorer](https://web.archive.org/web/20020628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKrosan%5D+%5BRestorer%5D) 1 [Phantom Tiger](https://web.archive.org/web/20020628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPhantom%5D+%5BTiger%5D) 1 [Narcissism](https://web.archive.org/web/20020628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNarcissism%5D) 2 [Seton's Desire](https://web.archive.org/web/20020628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeton%5D+%5BDesire%5D) 
-
-##### 4 (5)
-
-1 [Krosan Constrictor](https://web.archive.org/web/20020628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKrosan%5D+%5BConstrictor%5D) 1 [Nantuko Calmer](https://web.archive.org/web/20020628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNantuko%5D+%5BCalmer%5D) 1 [Nantuko Cultivator](https://web.archive.org/web/20020628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNantuko%5D+%5BCultivator%5D) 1 [Brawn](https://web.archive.org/web/20020628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrawn%5D) 1 [Elephant Ambush](https://web.archive.org/web/20020628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElephant%5D+%5BAmbush%5D) 
-
-##### 5 (2)
-
-1 [Battlefield Scrounger](https://web.archive.org/web/20020628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBattlefield%5D+%5BScrounger%5D) 1 [Pulsating Illusion](https://web.archive.org/web/20020628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPulsating%5D+%5BIllusion%5D) 
-
-##### 6 (2)
-
-2 [Giant Warthog](https://web.archive.org/web/20020628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGiant%5D+%5BWarthog%5D) 
-
-##### 9 (1)
-
-1 [Crush of Wurms](https://web.archive.org/web/20020628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrush%5D+%5Bof%5D+%5BWurms%5D) 
-
-22 Cards 
-
-##### Common (32)
-
-1 [Battlefield Scrounger](https://web.archive.org/web/20020628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBattlefield%5D+%5BScrounger%5D) 1 [Cephalid Scout](https://web.archive.org/web/20020628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCephalid%5D+%5BScout%5D) 2 [Giant Warthog](https://web.archive.org/web/20020628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGiant%5D+%5BWarthog%5D) 1 [Hydromorph Guardian](https://web.archive.org/web/20020628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHydromorph%5D+%5BGuardian%5D) 1 [Krosan Constrictor](https://web.archive.org/web/20020628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKrosan%5D+%5BConstrictor%5D) 1 [Krosan Restorer](https://web.archive.org/web/20020628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKrosan%5D+%5BRestorer%5D) 1 [Nantuko Calmer](https://web.archive.org/web/20020628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNantuko%5D+%5BCalmer%5D) 1 [Phantom Tiger](https://web.archive.org/web/20020628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPhantom%5D+%5BTiger%5D) 1 [Æther Burst](https://web.archive.org/web/20020628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%C3%86ther%5D+%5BBurst%5D) 1 [Defy Gravity](https://web.archive.org/web/20020628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDefy%5D+%5BGravity%5D) 1 [Elephant Ambush](https://web.archive.org/web/20020628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElephant%5D+%5BAmbush%5D) 2 [Seton's Desire](https://web.archive.org/web/20020628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeton%5D+%5BDesire%5D) 10 [Forest](https://web.archive.org/web/20020628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 8 [Island](https://web.archive.org/web/20020628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 
-
-##### Uncommon (7)
-
-1 [Nantuko Cultivator](https://web.archive.org/web/20020628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNantuko%5D+%5BCultivator%5D) 1 [Brawn](https://web.archive.org/web/20020628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrawn%5D) 1 [Exoskeletal Armor](https://web.archive.org/web/20020628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BExoskeletal%5D+%5BArmor%5D) 1 [Pulsating Illusion](https://web.archive.org/web/20020628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPulsating%5D+%5BIllusion%5D) 1 [Narcissism](https://web.archive.org/web/20020628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNarcissism%5D) 1 [Standstill](https://web.archive.org/web/20020628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStandstill%5D) 1 [Stupefying Touch](https://web.archive.org/web/20020628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStupefying%5D+%5BTouch%5D) 
-
-##### Rare (1)
-
-1 [Crush of Wurms](https://web.archive.org/web/20020628000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrush%5D+%5Bof%5D+%5BWurms%5D) 
-
-40 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Battlefield+Scrounger)
-
-[Deal Another Hand](https://web.archive.org/web/20020628000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Hydromorph+Guardian)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Krosan+Restorer)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Nantuko+Cultivator)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Phantom+Tiger)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Elephant+Ambush)
-
-a:22:{i:0;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:21:"Battlefield Scrounger";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:1;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Cephalid Scout";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:2;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Crush of Wurms";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";}i:3;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Giant Warthog";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";}i:4;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Hydromorph Guardian";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:5;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Krosan Constrictor";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:6;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Krosan Restorer";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:7;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Nantuko Calmer";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:8;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Nantuko Cultivator";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:9;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Phantom Tiger";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:10;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Æther Burst";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";}i:11;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:5:"Brawn";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:12;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Defy Gravity";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";}i:13;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Elephant Ambush";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";}i:14;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Exoskeletal Armor";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"1";}i:15;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Pulsating Illusion";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:16;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Narcissism";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"1";}i:17;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Seton's Desire";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"2";}i:18;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Standstill";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"1";}i:19;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Stupefying Touch";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"1";}i:20;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Forest";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"10";}i:21;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Island";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"8";}}
+<section class="archive-deck" data-deck id="christoph_lippert_germany">
+<h2>Christoph Lippert, Germany</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (40)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (16)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAquamoeba%5D">Aquamoeba</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAuramancer%5D">Auramancer</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAven%5D+%5BWindreader%5D">Aven Windreader</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBorder%5D+%5BPatrol%5D">Border Patrol</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCephalid%5D+%5BLooter%5D">Cephalid Looter</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChainflinger%5D">Chainflinger</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMajor%5D+%5BTeroh%5D">Major Teroh</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMirror%5D+%5BWall%5D">Mirror Wall</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPatrol%5D+%5BHound%5D">Patrol Hound</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShieldmage%5D+%5BAdvocate%5D">Shieldmage Advocate</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkywing%5D+%5BAven%5D">Skywing Aven</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWormfang%5D+%5BCrab%5D">Wormfang Crab</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWormfang%5D+%5BDrake%5D">Wormfang Drake</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (3)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFiery%5D+%5BTemper%5D">Fiery Temper</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BObsessive%5D+%5BSearch%5D">Obsessive Search</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSecond%5D+%5BThoughts%5D">Second Thoughts</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (3)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArcane%5D+%5BTeachings%5D">Arcane Teachings</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStrength%5D+%5Bof%5D+%5BIsolation%5D">Strength of Isolation</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (18)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAbandoned%5D+%5BOutpost%5D">Abandoned Outpost</a></li>
+<li data-quantity="8"><span class="archive-deck-quantity">8</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D">Island</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D">Mountain</a></li>
+<li data-quantity="6"><span class="archive-deck-quantity">6</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D">Plains</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
+
+<section class="archive-deck" data-deck id="alexander_witt_the_netherlands">
+<h2>Alexander Witt, the Netherlands</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (40)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (12)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBattlefield%5D+%5BScrounger%5D">Battlefield Scrounger</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCephalid%5D+%5BScout%5D">Cephalid Scout</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGiant%5D+%5BWarthog%5D">Giant Warthog</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHydromorph%5D+%5BGuardian%5D">Hydromorph Guardian</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKrosan%5D+%5BConstrictor%5D">Krosan Constrictor</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKrosan%5D+%5BRestorer%5D">Krosan Restorer</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNantuko%5D+%5BCalmer%5D">Nantuko Calmer</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNantuko%5D+%5BCultivator%5D">Nantuko Cultivator</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPhantom%5D+%5BTiger%5D">Phantom Tiger</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrawn%5D">Brawn</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPulsating%5D+%5BIllusion%5D">Pulsating Illusion</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (1)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrush%5D+%5Bof%5D+%5BWurms%5D">Crush of Wurms</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (3)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%C3%86ther%5D+%5BBurst%5D">Æther Burst</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDefy%5D+%5BGravity%5D">Defy Gravity</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElephant%5D+%5BAmbush%5D">Elephant Ambush</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (6)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BExoskeletal%5D+%5BArmor%5D">Exoskeletal Armor</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNarcissism%5D">Narcissism</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeton%5D+%5BDesire%5D">Seton's Desire</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStandstill%5D">Standstill</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStupefying%5D+%5BTouch%5D">Stupefying Touch</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (18)</h4>
+<ul>
+<li data-quantity="10"><span class="archive-deck-quantity">10</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D">Forest</a></li>
+<li data-quantity="8"><span class="archive-deck-quantity">8</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D">Island</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>

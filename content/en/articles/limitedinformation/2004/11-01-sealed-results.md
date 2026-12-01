@@ -110,101 +110,60 @@ The pool of cards I had to work with was this:
 
 The deck I managed to come up with was:
 
-#### Sealed Deck - First pass
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (16)
-
-2 [Gibbering Kami](https://web.archive.org/web/20041101000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGibbering%5D+%5BKami%5D) 1 [Kitsune Diviner](https://web.archive.org/web/20041101000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKitsune%5D+%5BDiviner%5D) 1 [Kami of Ancient Law](https://web.archive.org/web/20041101000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKami%5D+%5Bof%5D+%5BAncient%5D+%5BLaw%5D) 1 [Sensei Golden-Tail](https://web.archive.org/web/20041101000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSensei%5D+%5BGolden-Tail%5D) 1 [Bloodthirsty Ogre](https://web.archive.org/web/20041101000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBloodthirsty%5D+%5BOgre%5D) 1 [Kabuto Moth](https://web.archive.org/web/20041101000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKabuto%5D+%5BMoth%5D) 1 [Pain Kami](https://web.archive.org/web/20041101000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPain%5D+%5BKami%5D) 1 [Kitsune Riftwalker](https://web.archive.org/web/20041101000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKitsune%5D+%5BRiftwalker%5D) 1 [Harsh Deceiver](https://web.archive.org/web/20041101000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHarsh%5D+%5BDeceiver%5D) 1 [Cursed Ronin](https://web.archive.org/web/20041101000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCursed%5D+%5BRonin%5D) 1 [Mothrider Samurai](https://web.archive.org/web/20041101000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMothrider%5D+%5BSamurai%5D) 1 [Kami of the Painted Road](https://web.archive.org/web/20041101000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKami%5D+%5Bof%5D+%5Bthe%5D+%5BPainted%5D+%5BRoad%5D) 1 [Painwracker Oni](https://web.archive.org/web/20041101000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPainwracker%5D+%5BOni%5D) 1 [Gutwrencher Oni](https://web.archive.org/web/20041101000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGutwrencher%5D+%5BOni%5D) 1 [Innocence Kami](https://web.archive.org/web/20041101000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInnocence%5D+%5BKami%5D) 
-
-##### Sorcery (1)
-
-1 [Distress](https://web.archive.org/web/20041101000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDistress%5D) 
-
-##### Instant (5)
-
-1 [Candles' Glow](https://web.archive.org/web/20041101000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCandles%27%5D+%5BGlow%5D) 1 [Soulless Revival](https://web.archive.org/web/20041101000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoulless%5D+%5BRevival%5D) 1 [Glacial Ray](https://web.archive.org/web/20041101000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGlacial%5D+%5BRay%5D) 1 [Rend Flesh](https://web.archive.org/web/20041101000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRend%5D+%5BFlesh%5D) 1 [Blind with Anger](https://web.archive.org/web/20041101000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlind%5D+%5Bwith%5D+%5BAnger%5D) 
-
-##### Land (18)
-
-4 [Mountain](https://web.archive.org/web/20041101000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 7 [Plains](https://web.archive.org/web/20041101000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 7 [Swamp](https://web.archive.org/web/20041101000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 
-
-40 Cards 
-
-##### White (10)
-
-1 [Kitsune Diviner](https://web.archive.org/web/20041101000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKitsune%5D+%5BDiviner%5D) 1 [Kami of Ancient Law](https://web.archive.org/web/20041101000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKami%5D+%5Bof%5D+%5BAncient%5D+%5BLaw%5D) 1 [Sensei Golden-Tail](https://web.archive.org/web/20041101000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSensei%5D+%5BGolden-Tail%5D) 1 [Kabuto Moth](https://web.archive.org/web/20041101000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKabuto%5D+%5BMoth%5D) 1 [Kitsune Riftwalker](https://web.archive.org/web/20041101000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKitsune%5D+%5BRiftwalker%5D) 1 [Harsh Deceiver](https://web.archive.org/web/20041101000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHarsh%5D+%5BDeceiver%5D) 1 [Mothrider Samurai](https://web.archive.org/web/20041101000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMothrider%5D+%5BSamurai%5D) 1 [Kami of the Painted Road](https://web.archive.org/web/20041101000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKami%5D+%5Bof%5D+%5Bthe%5D+%5BPainted%5D+%5BRoad%5D) 1 [Innocence Kami](https://web.archive.org/web/20041101000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInnocence%5D+%5BKami%5D) 1 [Candles' Glow](https://web.archive.org/web/20041101000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCandles%27%5D+%5BGlow%5D) 
-
-##### Black (9)
-
-2 [Gibbering Kami](https://web.archive.org/web/20041101000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGibbering%5D+%5BKami%5D) 1 [Bloodthirsty Ogre](https://web.archive.org/web/20041101000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBloodthirsty%5D+%5BOgre%5D) 1 [Cursed Ronin](https://web.archive.org/web/20041101000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCursed%5D+%5BRonin%5D) 1 [Painwracker Oni](https://web.archive.org/web/20041101000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPainwracker%5D+%5BOni%5D) 1 [Gutwrencher Oni](https://web.archive.org/web/20041101000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGutwrencher%5D+%5BOni%5D) 1 [Soulless Revival](https://web.archive.org/web/20041101000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoulless%5D+%5BRevival%5D) 1 [Rend Flesh](https://web.archive.org/web/20041101000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRend%5D+%5BFlesh%5D) 1 [Distress](https://web.archive.org/web/20041101000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDistress%5D) 
-
-##### Red (3)
-
-1 [Pain Kami](https://web.archive.org/web/20041101000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPain%5D+%5BKami%5D) 1 [Glacial Ray](https://web.archive.org/web/20041101000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGlacial%5D+%5BRay%5D) 1 [Blind with Anger](https://web.archive.org/web/20041101000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlind%5D+%5Bwith%5D+%5BAnger%5D) 
-
-##### Colorless (18)
-
-4 [Mountain](https://web.archive.org/web/20041101000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 7 [Plains](https://web.archive.org/web/20041101000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 7 [Swamp](https://web.archive.org/web/20041101000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 
-
-40 Cards 
-
-##### 1 (1)
-
-1 [Kitsune Diviner](https://web.archive.org/web/20041101000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKitsune%5D+%5BDiviner%5D) 
-
-##### 2 (6)
-
-1 [Kami of Ancient Law](https://web.archive.org/web/20041101000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKami%5D+%5Bof%5D+%5BAncient%5D+%5BLaw%5D) 1 [Sensei Golden-Tail](https://web.archive.org/web/20041101000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSensei%5D+%5BGolden-Tail%5D) 1 [Candles' Glow](https://web.archive.org/web/20041101000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCandles%27%5D+%5BGlow%5D) 1 [Soulless Revival](https://web.archive.org/web/20041101000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoulless%5D+%5BRevival%5D) 1 [Glacial Ray](https://web.archive.org/web/20041101000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGlacial%5D+%5BRay%5D) 1 [Distress](https://web.archive.org/web/20041101000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDistress%5D) 
-
-##### 3 (5)
-
-1 [Bloodthirsty Ogre](https://web.archive.org/web/20041101000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBloodthirsty%5D+%5BOgre%5D) 1 [Kabuto Moth](https://web.archive.org/web/20041101000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKabuto%5D+%5BMoth%5D) 1 [Pain Kami](https://web.archive.org/web/20041101000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPain%5D+%5BKami%5D) 1 [Kitsune Riftwalker](https://web.archive.org/web/20041101000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKitsune%5D+%5BRiftwalker%5D) 1 [Rend Flesh](https://web.archive.org/web/20041101000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRend%5D+%5BFlesh%5D) 
-
-##### 4 (6)
-
-2 [Gibbering Kami](https://web.archive.org/web/20041101000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGibbering%5D+%5BKami%5D) 1 [Harsh Deceiver](https://web.archive.org/web/20041101000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHarsh%5D+%5BDeceiver%5D) 1 [Cursed Ronin](https://web.archive.org/web/20041101000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCursed%5D+%5BRonin%5D) 1 [Mothrider Samurai](https://web.archive.org/web/20041101000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMothrider%5D+%5BSamurai%5D) 1 [Blind with Anger](https://web.archive.org/web/20041101000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlind%5D+%5Bwith%5D+%5BAnger%5D) 
-
-##### 5 (4)
-
-1 [Kami of the Painted Road](https://web.archive.org/web/20041101000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKami%5D+%5Bof%5D+%5Bthe%5D+%5BPainted%5D+%5BRoad%5D) 1 [Painwracker Oni](https://web.archive.org/web/20041101000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPainwracker%5D+%5BOni%5D) 1 [Gutwrencher Oni](https://web.archive.org/web/20041101000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGutwrencher%5D+%5BOni%5D) 1 [Innocence Kami](https://web.archive.org/web/20041101000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInnocence%5D+%5BKami%5D) 
-
-22 Cards 
-
-##### Common (32)
-
-4 [Mountain](https://web.archive.org/web/20041101000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 7 [Plains](https://web.archive.org/web/20041101000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 7 [Swamp](https://web.archive.org/web/20041101000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 2 [Gibbering Kami](https://web.archive.org/web/20041101000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGibbering%5D+%5BKami%5D) 1 [Kitsune Diviner](https://web.archive.org/web/20041101000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKitsune%5D+%5BDiviner%5D) 1 [Kami of Ancient Law](https://web.archive.org/web/20041101000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKami%5D+%5Bof%5D+%5BAncient%5D+%5BLaw%5D) 1 [Kabuto Moth](https://web.archive.org/web/20041101000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKabuto%5D+%5BMoth%5D) 1 [Kitsune Riftwalker](https://web.archive.org/web/20041101000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKitsune%5D+%5BRiftwalker%5D) 1 [Harsh Deceiver](https://web.archive.org/web/20041101000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHarsh%5D+%5BDeceiver%5D) 1 [Cursed Ronin](https://web.archive.org/web/20041101000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCursed%5D+%5BRonin%5D) 1 [Mothrider Samurai](https://web.archive.org/web/20041101000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMothrider%5D+%5BSamurai%5D) 1 [Kami of the Painted Road](https://web.archive.org/web/20041101000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKami%5D+%5Bof%5D+%5Bthe%5D+%5BPainted%5D+%5BRoad%5D) 1 [Soulless Revival](https://web.archive.org/web/20041101000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoulless%5D+%5BRevival%5D) 1 [Glacial Ray](https://web.archive.org/web/20041101000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGlacial%5D+%5BRay%5D) 1 [Rend Flesh](https://web.archive.org/web/20041101000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRend%5D+%5BFlesh%5D) 1 [Distress](https://web.archive.org/web/20041101000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDistress%5D) 
-
-##### Uncommon (7)
-
-1 [Bloodthirsty Ogre](https://web.archive.org/web/20041101000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBloodthirsty%5D+%5BOgre%5D) 1 [Pain Kami](https://web.archive.org/web/20041101000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPain%5D+%5BKami%5D) 1 [Painwracker Oni](https://web.archive.org/web/20041101000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPainwracker%5D+%5BOni%5D) 1 [Gutwrencher Oni](https://web.archive.org/web/20041101000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGutwrencher%5D+%5BOni%5D) 1 [Innocence Kami](https://web.archive.org/web/20041101000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInnocence%5D+%5BKami%5D) 1 [Candles' Glow](https://web.archive.org/web/20041101000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCandles%27%5D+%5BGlow%5D) 1 [Blind with Anger](https://web.archive.org/web/20041101000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlind%5D+%5Bwith%5D+%5BAnger%5D) 
-
-##### Rare (1)
-
-1 [Sensei Golden-Tail](https://web.archive.org/web/20041101000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSensei%5D+%5BGolden-Tail%5D) 
-
-40 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-
-[Deal Another Hand](https://web.archive.org/web/20041101000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Kami+of+the+Painted+Road)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Gibbering+Kami)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Bloodthirsty+Ogre)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mothrider+Samurai)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Kabuto+Moth)
-
-a:24:{i:0;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Mountain";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"7";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Plains";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"7";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:5:"Swamp";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Gibbering Kami";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Kitsune Diviner";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Kami of Ancient Law";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Sensei Golden-Tail";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Bloodthirsty Ogre";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Kabuto Moth";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Pain Kami";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Kitsune Riftwalker";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Harsh Deceiver";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Cursed Ronin";s:22:"field\_card\_image\_front";a:0:{}}}i:13;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Mothrider Samurai";s:22:"field\_card\_image\_front";a:0:{}}}i:14;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:24:"Kami of the Painted Road";s:22:"field\_card\_image\_front";a:0:{}}}i:15;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Painwracker Oni";s:22:"field\_card\_image\_front";a:0:{}}}i:16;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Gutwrencher Oni";s:22:"field\_card\_image\_front";a:0:{}}}i:17;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Innocence Kami";s:22:"field\_card\_image\_front";a:0:{}}}i:18;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Candles' Glow";s:22:"field\_card\_image\_front";a:0:{}}}i:19;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Soulless Revival";s:22:"field\_card\_image\_front";a:0:{}}}i:20;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Glacial Ray";s:22:"field\_card\_image\_front";a:0:{}}}i:21;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Rend Flesh";s:22:"field\_card\_image\_front";a:0:{}}}i:22;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Distress";s:22:"field\_card\_image\_front";a:0:{}}}i:23;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Blind with Anger";s:22:"field\_card\_image\_front";a:0:{}}}} 
+<section class="archive-deck" data-deck id="sealed_deck_-_first_pass">
+<h2>Sealed Deck - First pass</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (40)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (16)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGibbering%5D+%5BKami%5D">Gibbering Kami</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKitsune%5D+%5BDiviner%5D">Kitsune Diviner</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKami%5D+%5Bof%5D+%5BAncient%5D+%5BLaw%5D">Kami of Ancient Law</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSensei%5D+%5BGolden-Tail%5D">Sensei Golden-Tail</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBloodthirsty%5D+%5BOgre%5D">Bloodthirsty Ogre</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKabuto%5D+%5BMoth%5D">Kabuto Moth</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPain%5D+%5BKami%5D">Pain Kami</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKitsune%5D+%5BRiftwalker%5D">Kitsune Riftwalker</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHarsh%5D+%5BDeceiver%5D">Harsh Deceiver</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCursed%5D+%5BRonin%5D">Cursed Ronin</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMothrider%5D+%5BSamurai%5D">Mothrider Samurai</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKami%5D+%5Bof%5D+%5Bthe%5D+%5BPainted%5D+%5BRoad%5D">Kami of the Painted Road</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPainwracker%5D+%5BOni%5D">Painwracker Oni</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGutwrencher%5D+%5BOni%5D">Gutwrencher Oni</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInnocence%5D+%5BKami%5D">Innocence Kami</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (1)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDistress%5D">Distress</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (5)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCandles%27%5D+%5BGlow%5D">Candles' Glow</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoulless%5D+%5BRevival%5D">Soulless Revival</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGlacial%5D+%5BRay%5D">Glacial Ray</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRend%5D+%5BFlesh%5D">Rend Flesh</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlind%5D+%5Bwith%5D+%5BAnger%5D">Blind with Anger</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (18)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D">Mountain</a></li>
+<li data-quantity="7"><span class="archive-deck-quantity">7</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D">Plains</a></li>
+<li data-quantity="7"><span class="archive-deck-quantity">7</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D">Swamp</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 This looked like a decent way to go at the time. There's a fair amount of evasion in there, you've got a few Soulshift guys too. The removal isn't great but it's ok and there are a lot of Splice onto Arcane effects too which is very nice when five out of the six spells are Arcane.
 
@@ -310,105 +269,65 @@ The [Yamabushi's Storm](https://web.archive.org/web/20041101000000/https://gathe
 
 Overall, I think the following is deck that I should have built from this pool:
 
-#### Sealed Deck - Second pass
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (15)
-
-1 [Devoted Retainer](https://web.archive.org/web/20041101000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDevoted%5D+%5BRetainer%5D) 1 [Kitsune Diviner](https://web.archive.org/web/20041101000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKitsune%5D+%5BDiviner%5D) 1 [Sensei Golden-Tail](https://web.archive.org/web/20041101000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSensei%5D+%5BGolden-Tail%5D) 1 [Kami of Ancient Law](https://web.archive.org/web/20041101000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKami%5D+%5Bof%5D+%5BAncient%5D+%5BLaw%5D) 1 [Brutal Deceiver](https://web.archive.org/web/20041101000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrutal%5D+%5BDeceiver%5D) 1 [Pain Kami](https://web.archive.org/web/20041101000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPain%5D+%5BKami%5D) 1 [Kabuto Moth](https://web.archive.org/web/20041101000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKabuto%5D+%5BMoth%5D) 1 [Kitsune Riftwalker](https://web.archive.org/web/20041101000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKitsune%5D+%5BRiftwalker%5D) 2 [Frostwielder](https://web.archive.org/web/20041101000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFrostwielder%5D) 1 [Harsh Deceiver](https://web.archive.org/web/20041101000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHarsh%5D+%5BDeceiver%5D) 1 [Mothrider Samurai](https://web.archive.org/web/20041101000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMothrider%5D+%5BSamurai%5D) 1 [Innocence Kami](https://web.archive.org/web/20041101000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInnocence%5D+%5BKami%5D) 1 [Kami of the Painted Road](https://web.archive.org/web/20041101000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKami%5D+%5Bof%5D+%5Bthe%5D+%5BPainted%5D+%5BRoad%5D) 1 [Sokenzan Bruiser](https://web.archive.org/web/20041101000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSokenzan%5D+%5BBruiser%5D) 
-
-##### Sorcery (2)
-
-2 [Yamabushi's Storm](https://web.archive.org/web/20041101000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BYamabushi%5D+%5BStorm%5D) 
-
-##### Instant (5)
-
-1 [Soulless Revival](https://web.archive.org/web/20041101000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoulless%5D+%5BRevival%5D) 1 [Candles' Glow](https://web.archive.org/web/20041101000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCandles%27%5D+%5BGlow%5D) 1 [Glacial Ray](https://web.archive.org/web/20041101000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGlacial%5D+%5BRay%5D) 1 [Rend Flesh](https://web.archive.org/web/20041101000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRend%5D+%5BFlesh%5D) 1 [Blind with Anger](https://web.archive.org/web/20041101000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlind%5D+%5Bwith%5D+%5BAnger%5D) 
-
-##### Artifact (1)
-
-1 [Nine-Ringed Bo](https://web.archive.org/web/20041101000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNine-Ringed%5D+%5BBo%5D) 
-
-##### Land (17)
-
-7 [Plains](https://web.archive.org/web/20041101000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 7 [Mountain](https://web.archive.org/web/20041101000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 3 [Swamp](https://web.archive.org/web/20041101000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 
-
-40 Cards 
-
-##### White (11)
-
-1 [Devoted Retainer](https://web.archive.org/web/20041101000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDevoted%5D+%5BRetainer%5D) 1 [Kitsune Diviner](https://web.archive.org/web/20041101000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKitsune%5D+%5BDiviner%5D) 1 [Sensei Golden-Tail](https://web.archive.org/web/20041101000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSensei%5D+%5BGolden-Tail%5D) 1 [Kami of Ancient Law](https://web.archive.org/web/20041101000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKami%5D+%5Bof%5D+%5BAncient%5D+%5BLaw%5D) 1 [Kabuto Moth](https://web.archive.org/web/20041101000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKabuto%5D+%5BMoth%5D) 1 [Kitsune Riftwalker](https://web.archive.org/web/20041101000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKitsune%5D+%5BRiftwalker%5D) 1 [Harsh Deceiver](https://web.archive.org/web/20041101000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHarsh%5D+%5BDeceiver%5D) 1 [Mothrider Samurai](https://web.archive.org/web/20041101000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMothrider%5D+%5BSamurai%5D) 1 [Innocence Kami](https://web.archive.org/web/20041101000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInnocence%5D+%5BKami%5D) 1 [Kami of the Painted Road](https://web.archive.org/web/20041101000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKami%5D+%5Bof%5D+%5Bthe%5D+%5BPainted%5D+%5BRoad%5D) 1 [Candles' Glow](https://web.archive.org/web/20041101000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCandles%27%5D+%5BGlow%5D) 
-
-##### Black (2)
-
-1 [Soulless Revival](https://web.archive.org/web/20041101000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoulless%5D+%5BRevival%5D) 1 [Rend Flesh](https://web.archive.org/web/20041101000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRend%5D+%5BFlesh%5D) 
-
-##### Red (9)
-
-1 [Brutal Deceiver](https://web.archive.org/web/20041101000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrutal%5D+%5BDeceiver%5D) 1 [Pain Kami](https://web.archive.org/web/20041101000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPain%5D+%5BKami%5D) 2 [Frostwielder](https://web.archive.org/web/20041101000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFrostwielder%5D) 1 [Sokenzan Bruiser](https://web.archive.org/web/20041101000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSokenzan%5D+%5BBruiser%5D) 1 [Glacial Ray](https://web.archive.org/web/20041101000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGlacial%5D+%5BRay%5D) 2 [Yamabushi's Storm](https://web.archive.org/web/20041101000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BYamabushi%5D+%5BStorm%5D) 1 [Blind with Anger](https://web.archive.org/web/20041101000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlind%5D+%5Bwith%5D+%5BAnger%5D) 
-
-##### Colorless (18)
-
-7 [Plains](https://web.archive.org/web/20041101000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 7 [Mountain](https://web.archive.org/web/20041101000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 3 [Swamp](https://web.archive.org/web/20041101000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 1 [Nine-Ringed Bo](https://web.archive.org/web/20041101000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNine-Ringed%5D+%5BBo%5D) 
-
-40 Cards 
-
-##### 1 (2)
-
-1 [Devoted Retainer](https://web.archive.org/web/20041101000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDevoted%5D+%5BRetainer%5D) 1 [Kitsune Diviner](https://web.archive.org/web/20041101000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKitsune%5D+%5BDiviner%5D) 
-
-##### 2 (7)
-
-1 [Sensei Golden-Tail](https://web.archive.org/web/20041101000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSensei%5D+%5BGolden-Tail%5D) 1 [Kami of Ancient Law](https://web.archive.org/web/20041101000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKami%5D+%5Bof%5D+%5BAncient%5D+%5BLaw%5D) 1 [Soulless Revival](https://web.archive.org/web/20041101000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoulless%5D+%5BRevival%5D) 1 [Candles' Glow](https://web.archive.org/web/20041101000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCandles%27%5D+%5BGlow%5D) 1 [Glacial Ray](https://web.archive.org/web/20041101000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGlacial%5D+%5BRay%5D) 2 [Yamabushi's Storm](https://web.archive.org/web/20041101000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BYamabushi%5D+%5BStorm%5D) 
-
-##### 3 (6)
-
-1 [Brutal Deceiver](https://web.archive.org/web/20041101000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrutal%5D+%5BDeceiver%5D) 1 [Pain Kami](https://web.archive.org/web/20041101000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPain%5D+%5BKami%5D) 1 [Kabuto Moth](https://web.archive.org/web/20041101000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKabuto%5D+%5BMoth%5D) 1 [Kitsune Riftwalker](https://web.archive.org/web/20041101000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKitsune%5D+%5BRiftwalker%5D) 1 [Rend Flesh](https://web.archive.org/web/20041101000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRend%5D+%5BFlesh%5D) 1 [Nine-Ringed Bo](https://web.archive.org/web/20041101000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNine-Ringed%5D+%5BBo%5D) 
-
-##### 4 (5)
-
-2 [Frostwielder](https://web.archive.org/web/20041101000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFrostwielder%5D) 1 [Harsh Deceiver](https://web.archive.org/web/20041101000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHarsh%5D+%5BDeceiver%5D) 1 [Mothrider Samurai](https://web.archive.org/web/20041101000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMothrider%5D+%5BSamurai%5D) 1 [Blind with Anger](https://web.archive.org/web/20041101000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlind%5D+%5Bwith%5D+%5BAnger%5D) 
-
-##### 5 (3)
-
-1 [Innocence Kami](https://web.archive.org/web/20041101000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInnocence%5D+%5BKami%5D) 1 [Kami of the Painted Road](https://web.archive.org/web/20041101000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKami%5D+%5Bof%5D+%5Bthe%5D+%5BPainted%5D+%5BRoad%5D) 1 [Sokenzan Bruiser](https://web.archive.org/web/20041101000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSokenzan%5D+%5BBruiser%5D) 
-
-23 Cards 
-
-##### Common (34)
-
-7 [Plains](https://web.archive.org/web/20041101000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 7 [Mountain](https://web.archive.org/web/20041101000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 3 [Swamp](https://web.archive.org/web/20041101000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 1 [Devoted Retainer](https://web.archive.org/web/20041101000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDevoted%5D+%5BRetainer%5D) 1 [Kitsune Diviner](https://web.archive.org/web/20041101000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKitsune%5D+%5BDiviner%5D) 1 [Kami of Ancient Law](https://web.archive.org/web/20041101000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKami%5D+%5Bof%5D+%5BAncient%5D+%5BLaw%5D) 1 [Brutal Deceiver](https://web.archive.org/web/20041101000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrutal%5D+%5BDeceiver%5D) 1 [Kabuto Moth](https://web.archive.org/web/20041101000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKabuto%5D+%5BMoth%5D) 1 [Kitsune Riftwalker](https://web.archive.org/web/20041101000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKitsune%5D+%5BRiftwalker%5D) 2 [Frostwielder](https://web.archive.org/web/20041101000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFrostwielder%5D) 1 [Harsh Deceiver](https://web.archive.org/web/20041101000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHarsh%5D+%5BDeceiver%5D) 1 [Mothrider Samurai](https://web.archive.org/web/20041101000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMothrider%5D+%5BSamurai%5D) 1 [Kami of the Painted Road](https://web.archive.org/web/20041101000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKami%5D+%5Bof%5D+%5Bthe%5D+%5BPainted%5D+%5BRoad%5D) 1 [Sokenzan Bruiser](https://web.archive.org/web/20041101000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSokenzan%5D+%5BBruiser%5D) 1 [Soulless Revival](https://web.archive.org/web/20041101000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoulless%5D+%5BRevival%5D) 1 [Glacial Ray](https://web.archive.org/web/20041101000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGlacial%5D+%5BRay%5D) 2 [Yamabushi's Storm](https://web.archive.org/web/20041101000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BYamabushi%5D+%5BStorm%5D) 1 [Rend Flesh](https://web.archive.org/web/20041101000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRend%5D+%5BFlesh%5D) 
-
-##### Uncommon (5)
-
-1 [Pain Kami](https://web.archive.org/web/20041101000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPain%5D+%5BKami%5D) 1 [Innocence Kami](https://web.archive.org/web/20041101000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInnocence%5D+%5BKami%5D) 1 [Candles' Glow](https://web.archive.org/web/20041101000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCandles%27%5D+%5BGlow%5D) 1 [Nine-Ringed Bo](https://web.archive.org/web/20041101000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNine-Ringed%5D+%5BBo%5D) 1 [Blind with Anger](https://web.archive.org/web/20041101000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlind%5D+%5Bwith%5D+%5BAnger%5D) 
-
-##### Rare (1)
-
-1 [Sensei Golden-Tail](https://web.archive.org/web/20041101000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSensei%5D+%5BGolden-Tail%5D) 
-
-40 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Plains)
-
-[Deal Another Hand](https://web.archive.org/web/20041101000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Plains)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Yamabushi%27s+Storm)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Kitsune+Diviner)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Pain+Kami)
-
-a:24:{i:0;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"7";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Plains";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"7";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Mountain";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:5:"Swamp";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Devoted Retainer";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Kitsune Diviner";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Sensei Golden-Tail";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Kami of Ancient Law";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Brutal Deceiver";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Pain Kami";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Kabuto Moth";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Kitsune Riftwalker";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Frostwielder";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Harsh Deceiver";s:22:"field\_card\_image\_front";a:0:{}}}i:13;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Mothrider Samurai";s:22:"field\_card\_image\_front";a:0:{}}}i:14;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Innocence Kami";s:22:"field\_card\_image\_front";a:0:{}}}i:15;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:24:"Kami of the Painted Road";s:22:"field\_card\_image\_front";a:0:{}}}i:16;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Sokenzan Bruiser";s:22:"field\_card\_image\_front";a:0:{}}}i:17;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Soulless Revival";s:22:"field\_card\_image\_front";a:0:{}}}i:18;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Candles' Glow";s:22:"field\_card\_image\_front";a:0:{}}}i:19;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Glacial Ray";s:22:"field\_card\_image\_front";a:0:{}}}i:20;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Yamabushi's Storm";s:22:"field\_card\_image\_front";a:0:{}}}i:21;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Rend Flesh";s:22:"field\_card\_image\_front";a:0:{}}}i:22;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Nine-Ringed Bo";s:22:"field\_card\_image\_front";a:0:{}}}i:23;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Blind with Anger";s:22:"field\_card\_image\_front";a:0:{}}}} 
+<section class="archive-deck" data-deck id="sealed_deck_-_second_pass">
+<h2>Sealed Deck - Second pass</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (40)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (15)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDevoted%5D+%5BRetainer%5D">Devoted Retainer</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKitsune%5D+%5BDiviner%5D">Kitsune Diviner</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSensei%5D+%5BGolden-Tail%5D">Sensei Golden-Tail</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKami%5D+%5Bof%5D+%5BAncient%5D+%5BLaw%5D">Kami of Ancient Law</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrutal%5D+%5BDeceiver%5D">Brutal Deceiver</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPain%5D+%5BKami%5D">Pain Kami</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKabuto%5D+%5BMoth%5D">Kabuto Moth</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKitsune%5D+%5BRiftwalker%5D">Kitsune Riftwalker</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFrostwielder%5D">Frostwielder</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHarsh%5D+%5BDeceiver%5D">Harsh Deceiver</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMothrider%5D+%5BSamurai%5D">Mothrider Samurai</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInnocence%5D+%5BKami%5D">Innocence Kami</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKami%5D+%5Bof%5D+%5Bthe%5D+%5BPainted%5D+%5BRoad%5D">Kami of the Painted Road</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSokenzan%5D+%5BBruiser%5D">Sokenzan Bruiser</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (2)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BYamabushi%5D+%5BStorm%5D">Yamabushi's Storm</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (5)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoulless%5D+%5BRevival%5D">Soulless Revival</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCandles%27%5D+%5BGlow%5D">Candles' Glow</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGlacial%5D+%5BRay%5D">Glacial Ray</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRend%5D+%5BFlesh%5D">Rend Flesh</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlind%5D+%5Bwith%5D+%5BAnger%5D">Blind with Anger</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (1)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNine-Ringed%5D+%5BBo%5D">Nine-Ringed Bo</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (17)</h4>
+<ul>
+<li data-quantity="7"><span class="archive-deck-quantity">7</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D">Plains</a></li>
+<li data-quantity="7"><span class="archive-deck-quantity">7</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D">Mountain</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D">Swamp</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 All of the last four slots I discussed are fairly interchangeable and I would certainly imagine sideboarding into the [Gibbering Kami](https://web.archive.org/web/20041101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gibbering+Kami) build if I were facing a removal heavy deck where the Soulshift effect might come into play, or if I needed something to block opposing flyers. The [Quiet Purity](https://web.archive.org/web/20041101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Quiet+Purity) and [Sideswipe](https://web.archive.org/web/20041101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sideswipe) are good cards to have in the sideboard. One of the nicest things to do in this format is to [Sideswipe](https://web.archive.org/web/20041101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sideswipe) an opponent's [Waking Nightmare](https://web.archive.org/web/20041101000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Waking+Nightmare) and there are plenty of other targets for it too.
 

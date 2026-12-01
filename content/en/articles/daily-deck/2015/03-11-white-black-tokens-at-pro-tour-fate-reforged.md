@@ -75,108 +75,73 @@ White-Black Token's strongpoint is against beatdown. The tokens start out as a b
 
 I love seeing games with a 5/6 [Tarmogoyf](https://web.archive.org/web/20150311000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tarmogoyf) helplessly facing down four 3/3 flying Sprit tokens with vigilance. The return of [Bitterblossom](https://web.archive.org/web/20150311000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bitterblossom) is a boost to the deck. Also, having hand disruption gives it a chance against combo decks, so there aren't really any bad matchups.
 
-#### Stanislav Cifka's WB Tokens
-
-##### 
-
-[![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)](https://web.archive.org/web/20150311000000/http://magic.wizards.com/en/decklist/deck-list-f6effdbc505e830396e45ec6dec3742b?n=Stanislav%20Cifka%27s%20WB%20Tokens)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Planeswalker (3)
-
-3 [Sorin, Solemn Visitor](https://web.archive.org/web/20150311000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sorin,]+[Solemn]+[Visitor]) 
-
-##### Sorcery (17)
-
-4 [Inquisition of Kozilek](https://web.archive.org/web/20150311000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Inquisition]+[of]+[Kozilek]) 3 [Thoughtseize](https://web.archive.org/web/20150311000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Thoughtseize]) 4 [Spectral Procession](https://web.archive.org/web/20150311000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Spectral]+[Procession]) 4 [Lingering Souls](https://web.archive.org/web/20150311000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Lingering]+[Souls]) 2 [Timely Reinforcements](https://web.archive.org/web/20150311000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Timely]+[Reinforcements]) 
-
-##### Instant (7)
-
-1 [Zealous Persecution](https://web.archive.org/web/20150311000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Zealous]+[Persecution]) 4 [Path to Exile](https://web.archive.org/web/20150311000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Path]+[to]+[Exile]) 2 [Dismember](https://web.archive.org/web/20150311000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dismember]) 
-
-##### Enchantment (8)
-
-4 [Bitterblossom](https://web.archive.org/web/20150311000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Bitterblossom]) 4 [Intangible Virtue](https://web.archive.org/web/20150311000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Intangible]+[Virtue]) 
-
-##### Land (25)
-
-4 [Godless Shrine](https://web.archive.org/web/20150311000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Godless]+[Shrine]) 4 [Marsh Flats](https://web.archive.org/web/20150311000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Marsh]+[Flats]) 4 [Windswept Heath](https://web.archive.org/web/20150311000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Windswept]+[Heath]) 4 [Windbrisk Heights](https://web.archive.org/web/20150311000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Windbrisk]+[Heights]) 2 [Fetid Heath](https://web.archive.org/web/20150311000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Fetid]+[Heath]) 1 [Isolated Chapel](https://web.archive.org/web/20150311000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Isolated]+[Chapel]) 2 [Vault of the Archangel](https://web.archive.org/web/20150311000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Vault]+[of]+[the]+[Archangel]) 3 [Plains](https://web.archive.org/web/20150311000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Plains]) 1 [Swamp](https://web.archive.org/web/20150311000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Swamp]) 
-
-60 Cards 
-
-##### Sideboard (15)
-
-2 [Timely Reinforcements](https://web.archive.org/web/20150311000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Timely]+[Reinforcements]) 1 [Zealous Persecution](https://web.archive.org/web/20150311000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Zealous]+[Persecution]) 1 [Dismember](https://web.archive.org/web/20150311000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dismember]) 3 [Duress](https://web.archive.org/web/20150311000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Duress]) 3 [Stony Silence](https://web.archive.org/web/20150311000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Stony]+[Silence]) 2 [Rest in Peace](https://web.archive.org/web/20150311000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Rest]+[in]+[Peace]) 1 [Relic of Progenitus](https://web.archive.org/web/20150311000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Relic]+[of]+[Progenitus]) 2 [Hero of Bladehold](https://web.archive.org/web/20150311000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Hero]+[of]+[Bladehold]) 
-
-##### White (27)
-
-4 [Intangible Virtue](https://web.archive.org/web/20150311000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Intangible]+[Virtue]) 4 [Spectral Procession](https://web.archive.org/web/20150311000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Spectral]+[Procession]) 4 [Lingering Souls](https://web.archive.org/web/20150311000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Lingering]+[Souls]) 4 [Timely Reinforcements](https://web.archive.org/web/20150311000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Timely]+[Reinforcements]) 4 [Path to Exile](https://web.archive.org/web/20150311000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Path]+[to]+[Exile]) 3 [Stony Silence](https://web.archive.org/web/20150311000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Stony]+[Silence]) 2 [Rest in Peace](https://web.archive.org/web/20150311000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Rest]+[in]+[Peace]) 2 [Hero of Bladehold](https://web.archive.org/web/20150311000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Hero]+[of]+[Bladehold]) 
-
-##### Black (17)
-
-4 [Inquisition of Kozilek](https://web.archive.org/web/20150311000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Inquisition]+[of]+[Kozilek]) 3 [Thoughtseize](https://web.archive.org/web/20150311000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Thoughtseize]) 4 [Bitterblossom](https://web.archive.org/web/20150311000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Bitterblossom]) 3 [Dismember](https://web.archive.org/web/20150311000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dismember]) 3 [Duress](https://web.archive.org/web/20150311000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Duress]) 
-
-##### Multi colored (5)
-
-2 [Zealous Persecution](https://web.archive.org/web/20150311000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Zealous]+[Persecution]) 3 [Sorin, Solemn Visitor](https://web.archive.org/web/20150311000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sorin,]+[Solemn]+[Visitor]) 
-
-##### Colorless (26)
-
-4 [Godless Shrine](https://web.archive.org/web/20150311000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Godless]+[Shrine]) 4 [Marsh Flats](https://web.archive.org/web/20150311000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Marsh]+[Flats]) 4 [Windswept Heath](https://web.archive.org/web/20150311000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Windswept]+[Heath]) 4 [Windbrisk Heights](https://web.archive.org/web/20150311000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Windbrisk]+[Heights]) 2 [Fetid Heath](https://web.archive.org/web/20150311000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Fetid]+[Heath]) 1 [Isolated Chapel](https://web.archive.org/web/20150311000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Isolated]+[Chapel]) 2 [Vault of the Archangel](https://web.archive.org/web/20150311000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Vault]+[of]+[the]+[Archangel]) 3 [Plains](https://web.archive.org/web/20150311000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Plains]) 1 [Swamp](https://web.archive.org/web/20150311000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Swamp]) 1 [Relic of Progenitus](https://web.archive.org/web/20150311000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Relic]+[of]+[Progenitus]) 
-
-75 Cards 
-
-##### 1 (15)
-
-4 [Inquisition of Kozilek](https://web.archive.org/web/20150311000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Inquisition]+[of]+[Kozilek]) 3 [Thoughtseize](https://web.archive.org/web/20150311000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Thoughtseize]) 4 [Path to Exile](https://web.archive.org/web/20150311000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Path]+[to]+[Exile]) 3 [Duress](https://web.archive.org/web/20150311000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Duress]) 1 [Relic of Progenitus](https://web.archive.org/web/20150311000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Relic]+[of]+[Progenitus]) 
-
-##### 2 (15)
-
-4 [Bitterblossom](https://web.archive.org/web/20150311000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Bitterblossom]) 4 [Intangible Virtue](https://web.archive.org/web/20150311000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Intangible]+[Virtue]) 2 [Zealous Persecution](https://web.archive.org/web/20150311000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Zealous]+[Persecution]) 3 [Stony Silence](https://web.archive.org/web/20150311000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Stony]+[Silence]) 2 [Rest in Peace](https://web.archive.org/web/20150311000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Rest]+[in]+[Peace]) 
-
-##### 3 (11)
-
-4 [Lingering Souls](https://web.archive.org/web/20150311000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Lingering]+[Souls]) 4 [Timely Reinforcements](https://web.archive.org/web/20150311000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Timely]+[Reinforcements]) 3 [Dismember](https://web.archive.org/web/20150311000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dismember]) 
-
-##### 4 (5)
-
-3 [Sorin, Solemn Visitor](https://web.archive.org/web/20150311000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sorin,]+[Solemn]+[Visitor]) 2 [Hero of Bladehold](https://web.archive.org/web/20150311000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Hero]+[of]+[Bladehold]) 
-
-##### 6 (4)
-
-4 [Spectral Procession](https://web.archive.org/web/20150311000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Spectral]+[Procession]) 
-
-50 Cards 
-
-##### Common (7)
-
-3 [Plains](https://web.archive.org/web/20150311000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Plains]) 1 [Swamp](https://web.archive.org/web/20150311000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Swamp]) 3 [Duress](https://web.archive.org/web/20150311000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Duress]) 
-
-##### Uncommon (30)
-
-4 [Inquisition of Kozilek](https://web.archive.org/web/20150311000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Inquisition]+[of]+[Kozilek]) 4 [Intangible Virtue](https://web.archive.org/web/20150311000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Intangible]+[Virtue]) 4 [Spectral Procession](https://web.archive.org/web/20150311000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Spectral]+[Procession]) 4 [Lingering Souls](https://web.archive.org/web/20150311000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Lingering]+[Souls]) 4 [Timely Reinforcements](https://web.archive.org/web/20150311000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Timely]+[Reinforcements]) 2 [Zealous Persecution](https://web.archive.org/web/20150311000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Zealous]+[Persecution]) 4 [Path to Exile](https://web.archive.org/web/20150311000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Path]+[to]+[Exile]) 3 [Dismember](https://web.archive.org/web/20150311000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dismember]) 1 [Relic of Progenitus](https://web.archive.org/web/20150311000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Relic]+[of]+[Progenitus]) 
-
-##### Rare (25)
-
-4 [Godless Shrine](https://web.archive.org/web/20150311000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Godless]+[Shrine]) 4 [Marsh Flats](https://web.archive.org/web/20150311000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Marsh]+[Flats]) 4 [Windswept Heath](https://web.archive.org/web/20150311000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Windswept]+[Heath]) 2 [Fetid Heath](https://web.archive.org/web/20150311000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Fetid]+[Heath]) 1 [Isolated Chapel](https://web.archive.org/web/20150311000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Isolated]+[Chapel]) 2 [Vault of the Archangel](https://web.archive.org/web/20150311000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Vault]+[of]+[the]+[Archangel]) 3 [Thoughtseize](https://web.archive.org/web/20150311000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Thoughtseize]) 3 [Stony Silence](https://web.archive.org/web/20150311000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Stony]+[Silence]) 2 [Rest in Peace](https://web.archive.org/web/20150311000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Rest]+[in]+[Peace]) 
-
-##### Mythic (13)
-
-4 [Windbrisk Heights](https://web.archive.org/web/20150311000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Windbrisk]+[Heights]) 4 [Bitterblossom](https://web.archive.org/web/20150311000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Bitterblossom]) 3 [Sorin, Solemn Visitor](https://web.archive.org/web/20150311000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sorin,]+[Solemn]+[Visitor]) 2 [Hero of Bladehold](https://web.archive.org/web/20150311000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Hero]+[of]+[Bladehold]) 
-
-75 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Godless+Shrine) 
-
-[Deal Another Hand](https://web.archive.org/web/20150311000000/http://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Sorin%2C+Solemn+Visitor)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Bitterblossom)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Windswept+Heath)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Inquisition+of+Kozilek)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Lingering+Souls)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Windbrisk+Heights)
+<section class="archive-deck" data-deck id="stanislav_cifkas_wb_tokens">
+<h2>Stanislav Cifka's WB Tokens</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Planeswalker (3)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sorin,]+[Solemn]+[Visitor]">Sorin, Solemn Visitor</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (17)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Inquisition]+[of]+[Kozilek]">Inquisition of Kozilek</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Thoughtseize]">Thoughtseize</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Spectral]+[Procession]">Spectral Procession</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Lingering]+[Souls]">Lingering Souls</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Timely]+[Reinforcements]">Timely Reinforcements</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (7)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Zealous]+[Persecution]">Zealous Persecution</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Path]+[to]+[Exile]">Path to Exile</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dismember]">Dismember</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (8)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Bitterblossom]">Bitterblossom</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Intangible]+[Virtue]">Intangible Virtue</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (25)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Godless]+[Shrine]">Godless Shrine</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Marsh]+[Flats]">Marsh Flats</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Windswept]+[Heath]">Windswept Heath</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Windbrisk]+[Heights]">Windbrisk Heights</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Fetid]+[Heath]">Fetid Heath</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Isolated]+[Chapel]">Isolated Chapel</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Vault]+[of]+[the]+[Archangel]">Vault of the Archangel</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Plains]">Plains</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Swamp]">Swamp</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (15)</h3>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Timely]+[Reinforcements]">Timely Reinforcements</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Zealous]+[Persecution]">Zealous Persecution</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dismember]">Dismember</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Duress]">Duress</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Stony]+[Silence]">Stony Silence</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Rest]+[in]+[Peace]">Rest in Peace</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Relic]+[of]+[Progenitus]">Relic of Progenitus</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Hero]+[of]+[Bladehold]">Hero of Bladehold</a></li>
+</ul>
+</div>
+</div>
+</div>
+</section>

@@ -133,109 +133,60 @@ The Flask is obviously a very high pick/must play card if you have [Jaws of Ston
 
 While many of my drafts have been lost to the churn of making new packs from existing cards, I did manage to salvage one list that features a few of the cards I think will have some significant impact this weekend at the local and premier-event levels. 
 
-#### Brian David-Marshall
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (14)
-
-1 [Cinderhaze Wretch](https://web.archive.org/web/20080502000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCinderhaze%5D+%5BWretch%5D) 1 [Glen Elendra Liege](https://web.archive.org/web/20080502000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGlen%5D+%5BElendra%5D+%5BLiege%5D) 2 [Gravelgill Duo](https://web.archive.org/web/20080502000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGravelgill%5D+%5BDuo%5D) 1 [Loch Korrigan](https://web.archive.org/web/20080502000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLoch%5D+%5BKorrigan%5D) 1 [Briarberry Cohort](https://web.archive.org/web/20080502000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBriarberry%5D+%5BCohort%5D) 2 [Oona's Gatewarden](https://web.archive.org/web/20080502000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOona%5D+%5BGatewarden%5D) 1 [Scuttlemutt](https://web.archive.org/web/20080502000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScuttlemutt%5D) 1 [Faerie Macabre](https://web.archive.org/web/20080502000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFaerie%5D+%5BMacabre%5D) 1 [Merrow Grimeblotter](https://web.archive.org/web/20080502000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMerrow%5D+%5BGrimeblotter%5D) 1 [Crowd of Cinders](https://web.archive.org/web/20080502000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrowd%5D+%5Bof%5D+%5BCinders%5D) 1 [Grief Tyrant](https://web.archive.org/web/20080502000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrief%5D+%5BTyrant%5D) 1 [Cultbrand Cinder](https://web.archive.org/web/20080502000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCultbrand%5D+%5BCinder%5D) 
-
-##### Sorcery (5)
-
-1 [Scarscale Ritual](https://web.archive.org/web/20080502000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScarscale%5D+%5BRitual%5D) 1 [Rite of Consumption](https://web.archive.org/web/20080502000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRite%5D+%5Bof%5D+%5BConsumption%5D) 1 [Ghastly Discovery](https://web.archive.org/web/20080502000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGhastly%5D+%5BDiscovery%5D) 1 [Splitting Headache](https://web.archive.org/web/20080502000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSplitting%5D+%5BHeadache%5D) 1 [Gloomlance](https://web.archive.org/web/20080502000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGloomlance%5D) 
-
-##### Enchantment (4)
-
-1 [Torpor Dust](https://web.archive.org/web/20080502000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTorpor%5D+%5BDust%5D) 1 [Power of Fire](https://web.archive.org/web/20080502000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPower%5D+%5Bof%5D+%5BFire%5D) 1 [Blowfly Infestation](https://web.archive.org/web/20080502000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlowfly%5D+%5BInfestation%5D) 1 [Helm of the Ghastlord](https://web.archive.org/web/20080502000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHelm%5D+%5Bof%5D+%5Bthe%5D+%5BGhastlord%5D) 
-
-##### Land (17)
-
-1 [Graven Cairns](https://web.archive.org/web/20080502000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGraven%5D+%5BCairns%5D) 9 [Swamp](https://web.archive.org/web/20080502000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 7 [Island](https://web.archive.org/web/20080502000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 
-
-40 Cards 
-
-##### Blue (2)
-
-1 [Briarberry Cohort](https://web.archive.org/web/20080502000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBriarberry%5D+%5BCohort%5D) 1 [Ghastly Discovery](https://web.archive.org/web/20080502000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGhastly%5D+%5BDiscovery%5D) 
-
-##### Black (8)
-
-1 [Cinderhaze Wretch](https://web.archive.org/web/20080502000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCinderhaze%5D+%5BWretch%5D) 1 [Loch Korrigan](https://web.archive.org/web/20080502000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLoch%5D+%5BKorrigan%5D) 1 [Faerie Macabre](https://web.archive.org/web/20080502000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFaerie%5D+%5BMacabre%5D) 1 [Crowd of Cinders](https://web.archive.org/web/20080502000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrowd%5D+%5Bof%5D+%5BCinders%5D) 1 [Rite of Consumption](https://web.archive.org/web/20080502000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRite%5D+%5Bof%5D+%5BConsumption%5D) 1 [Splitting Headache](https://web.archive.org/web/20080502000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSplitting%5D+%5BHeadache%5D) 1 [Blowfly Infestation](https://web.archive.org/web/20080502000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlowfly%5D+%5BInfestation%5D) 1 [Gloomlance](https://web.archive.org/web/20080502000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGloomlance%5D) 
-
-##### Red (1)
-
-1 [Power of Fire](https://web.archive.org/web/20080502000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPower%5D+%5Bof%5D+%5BFire%5D) 
-
-##### Multi colored (11)
-
-1 [Glen Elendra Liege](https://web.archive.org/web/20080502000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGlen%5D+%5BElendra%5D+%5BLiege%5D) 2 [Gravelgill Duo](https://web.archive.org/web/20080502000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGravelgill%5D+%5BDuo%5D) 2 [Oona's Gatewarden](https://web.archive.org/web/20080502000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOona%5D+%5BGatewarden%5D) 1 [Merrow Grimeblotter](https://web.archive.org/web/20080502000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMerrow%5D+%5BGrimeblotter%5D) 1 [Grief Tyrant](https://web.archive.org/web/20080502000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrief%5D+%5BTyrant%5D) 1 [Cultbrand Cinder](https://web.archive.org/web/20080502000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCultbrand%5D+%5BCinder%5D) 1 [Scarscale Ritual](https://web.archive.org/web/20080502000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScarscale%5D+%5BRitual%5D) 1 [Torpor Dust](https://web.archive.org/web/20080502000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTorpor%5D+%5BDust%5D) 1 [Helm of the Ghastlord](https://web.archive.org/web/20080502000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHelm%5D+%5Bof%5D+%5Bthe%5D+%5BGhastlord%5D) 
-
-##### Colorless (18)
-
-1 [Graven Cairns](https://web.archive.org/web/20080502000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGraven%5D+%5BCairns%5D) 9 [Swamp](https://web.archive.org/web/20080502000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 7 [Island](https://web.archive.org/web/20080502000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 1 [Scuttlemutt](https://web.archive.org/web/20080502000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScuttlemutt%5D) 
-
-40 Cards 
-
-##### 1 (2)
-
-2 [Oona's Gatewarden](https://web.archive.org/web/20080502000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOona%5D+%5BGatewarden%5D) 
-
-##### 2 (4)
-
-1 [Briarberry Cohort](https://web.archive.org/web/20080502000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBriarberry%5D+%5BCohort%5D) 1 [Scarscale Ritual](https://web.archive.org/web/20080502000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScarscale%5D+%5BRitual%5D) 1 [Rite of Consumption](https://web.archive.org/web/20080502000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRite%5D+%5Bof%5D+%5BConsumption%5D) 1 [Power of Fire](https://web.archive.org/web/20080502000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPower%5D+%5Bof%5D+%5BFire%5D) 
-
-##### 3 (7)
-
-2 [Gravelgill Duo](https://web.archive.org/web/20080502000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGravelgill%5D+%5BDuo%5D) 1 [Scuttlemutt](https://web.archive.org/web/20080502000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScuttlemutt%5D) 1 [Faerie Macabre](https://web.archive.org/web/20080502000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFaerie%5D+%5BMacabre%5D) 1 [Torpor Dust](https://web.archive.org/web/20080502000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTorpor%5D+%5BDust%5D) 1 [Ghastly Discovery](https://web.archive.org/web/20080502000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGhastly%5D+%5BDiscovery%5D) 1 [Blowfly Infestation](https://web.archive.org/web/20080502000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlowfly%5D+%5BInfestation%5D) 
-
-##### 4 (6)
-
-1 [Glen Elendra Liege](https://web.archive.org/web/20080502000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGlen%5D+%5BElendra%5D+%5BLiege%5D) 1 [Loch Korrigan](https://web.archive.org/web/20080502000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLoch%5D+%5BKorrigan%5D) 1 [Merrow Grimeblotter](https://web.archive.org/web/20080502000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMerrow%5D+%5BGrimeblotter%5D) 1 [Crowd of Cinders](https://web.archive.org/web/20080502000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrowd%5D+%5Bof%5D+%5BCinders%5D) 1 [Splitting Headache](https://web.archive.org/web/20080502000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSplitting%5D+%5BHeadache%5D) 1 [Helm of the Ghastlord](https://web.archive.org/web/20080502000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHelm%5D+%5Bof%5D+%5Bthe%5D+%5BGhastlord%5D) 
-
-##### 5 (3)
-
-1 [Cinderhaze Wretch](https://web.archive.org/web/20080502000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCinderhaze%5D+%5BWretch%5D) 1 [Cultbrand Cinder](https://web.archive.org/web/20080502000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCultbrand%5D+%5BCinder%5D) 1 [Gloomlance](https://web.archive.org/web/20080502000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGloomlance%5D) 
-
-##### 6 (1)
-
-1 [Grief Tyrant](https://web.archive.org/web/20080502000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrief%5D+%5BTyrant%5D) 
-
-23 Cards 
-
-##### Common (33)
-
-9 [Swamp](https://web.archive.org/web/20080502000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 7 [Island](https://web.archive.org/web/20080502000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 1 [Cinderhaze Wretch](https://web.archive.org/web/20080502000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCinderhaze%5D+%5BWretch%5D) 2 [Gravelgill Duo](https://web.archive.org/web/20080502000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGravelgill%5D+%5BDuo%5D) 1 [Loch Korrigan](https://web.archive.org/web/20080502000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLoch%5D+%5BKorrigan%5D) 1 [Briarberry Cohort](https://web.archive.org/web/20080502000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBriarberry%5D+%5BCohort%5D) 2 [Oona's Gatewarden](https://web.archive.org/web/20080502000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOona%5D+%5BGatewarden%5D) 1 [Faerie Macabre](https://web.archive.org/web/20080502000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFaerie%5D+%5BMacabre%5D) 1 [Cultbrand Cinder](https://web.archive.org/web/20080502000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCultbrand%5D+%5BCinder%5D) 1 [Scarscale Ritual](https://web.archive.org/web/20080502000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScarscale%5D+%5BRitual%5D) 1 [Torpor Dust](https://web.archive.org/web/20080502000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTorpor%5D+%5BDust%5D) 1 [Rite of Consumption](https://web.archive.org/web/20080502000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRite%5D+%5Bof%5D+%5BConsumption%5D) 1 [Ghastly Discovery](https://web.archive.org/web/20080502000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGhastly%5D+%5BDiscovery%5D) 1 [Power of Fire](https://web.archive.org/web/20080502000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPower%5D+%5Bof%5D+%5BFire%5D) 1 [Splitting Headache](https://web.archive.org/web/20080502000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSplitting%5D+%5BHeadache%5D) 1 [Gloomlance](https://web.archive.org/web/20080502000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGloomlance%5D) 1 [Helm of the Ghastlord](https://web.archive.org/web/20080502000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHelm%5D+%5Bof%5D+%5Bthe%5D+%5BGhastlord%5D) 
-
-##### Uncommon (5)
-
-1 [Scuttlemutt](https://web.archive.org/web/20080502000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScuttlemutt%5D) 1 [Merrow Grimeblotter](https://web.archive.org/web/20080502000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMerrow%5D+%5BGrimeblotter%5D) 1 [Crowd of Cinders](https://web.archive.org/web/20080502000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrowd%5D+%5Bof%5D+%5BCinders%5D) 1 [Grief Tyrant](https://web.archive.org/web/20080502000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrief%5D+%5BTyrant%5D) 1 [Blowfly Infestation](https://web.archive.org/web/20080502000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlowfly%5D+%5BInfestation%5D) 
-
-##### Rare (2)
-
-1 [Graven Cairns](https://web.archive.org/web/20080502000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGraven%5D+%5BCairns%5D) 1 [Glen Elendra Liege](https://web.archive.org/web/20080502000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGlen%5D+%5BElendra%5D+%5BLiege%5D) 
-
-40 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Graven+Cairns)
-
-[Deal Another Hand](https://web.archive.org/web/20080502000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Gravelgill+Duo)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Helm+of+the+Ghastlord)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Rite+of+Consumption)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Cultbrand+Cinder)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Grief+Tyrant)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Graven+Cairns)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Glen+Elendra+Liege)
-
-a:24:{i:0;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Graven Cairns";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"9";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:5:"Swamp";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"7";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Island";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Cinderhaze Wretch";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Glen Elendra Liege";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Gravelgill Duo";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Loch Korrigan";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Briarberry Cohort";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Oona's Gatewarden";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Scuttlemutt";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Faerie Macabre";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Merrow Grimeblotter";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Crowd of Cinders";s:22:"field\_card\_image\_front";a:0:{}}}i:13;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Grief Tyrant";s:22:"field\_card\_image\_front";a:0:{}}}i:14;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Cultbrand Cinder";s:22:"field\_card\_image\_front";a:0:{}}}i:15;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Scarscale Ritual";s:22:"field\_card\_image\_front";a:0:{}}}i:16;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Torpor Dust";s:22:"field\_card\_image\_front";a:0:{}}}i:17;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Rite of Consumption";s:22:"field\_card\_image\_front";a:0:{}}}i:18;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Ghastly Discovery";s:22:"field\_card\_image\_front";a:0:{}}}i:19;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Power of Fire";s:22:"field\_card\_image\_front";a:0:{}}}i:20;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Splitting Headache";s:22:"field\_card\_image\_front";a:0:{}}}i:21;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Blowfly Infestation";s:22:"field\_card\_image\_front";a:0:{}}}i:22;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Gloomlance";s:22:"field\_card\_image\_front";a:0:{}}}i:23;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:21:"Helm of the Ghastlord";s:22:"field\_card\_image\_front";a:0:{}}}} 
+<section class="archive-deck" data-deck id="brian_david-marshall">
+<h2>Brian David-Marshall</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (40)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (14)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCinderhaze%5D+%5BWretch%5D">Cinderhaze Wretch</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGlen%5D+%5BElendra%5D+%5BLiege%5D">Glen Elendra Liege</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGravelgill%5D+%5BDuo%5D">Gravelgill Duo</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLoch%5D+%5BKorrigan%5D">Loch Korrigan</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBriarberry%5D+%5BCohort%5D">Briarberry Cohort</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOona%5D+%5BGatewarden%5D">Oona's Gatewarden</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScuttlemutt%5D">Scuttlemutt</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFaerie%5D+%5BMacabre%5D">Faerie Macabre</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMerrow%5D+%5BGrimeblotter%5D">Merrow Grimeblotter</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrowd%5D+%5Bof%5D+%5BCinders%5D">Crowd of Cinders</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrief%5D+%5BTyrant%5D">Grief Tyrant</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCultbrand%5D+%5BCinder%5D">Cultbrand Cinder</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (5)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScarscale%5D+%5BRitual%5D">Scarscale Ritual</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRite%5D+%5Bof%5D+%5BConsumption%5D">Rite of Consumption</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGhastly%5D+%5BDiscovery%5D">Ghastly Discovery</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSplitting%5D+%5BHeadache%5D">Splitting Headache</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGloomlance%5D">Gloomlance</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (4)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTorpor%5D+%5BDust%5D">Torpor Dust</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPower%5D+%5Bof%5D+%5BFire%5D">Power of Fire</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlowfly%5D+%5BInfestation%5D">Blowfly Infestation</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHelm%5D+%5Bof%5D+%5Bthe%5D+%5BGhastlord%5D">Helm of the Ghastlord</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (17)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGraven%5D+%5BCairns%5D">Graven Cairns</a></li>
+<li data-quantity="9"><span class="archive-deck-quantity">9</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D">Swamp</a></li>
+<li data-quantity="7"><span class="archive-deck-quantity">7</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D">Island</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 ![Blowfly Infestation](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Blowfly+Infestation)
 

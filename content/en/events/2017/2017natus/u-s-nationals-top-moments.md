@@ -105,125 +105,79 @@ With the Pro Tour in a few short weeks, players around the world who are headed 
 
 That's the most important thing to let players know about Adam Bialkowski's Red-White Approach deck featuring four copies of [Sunbird's Invocation](https://web.archive.org/web/20171015000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sunbird%27s+Invocation). Yes, if you cast an [Approach of the Second Sun](https://web.archive.org/web/20171015000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Approach+of+the+Second+Sun) with a [Sunbird's Invocation](https://web.archive.org/web/20171015000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sunbird%27s+Invocation) in play and reveal a second copy, you do win the game.
 
-#### Adam Bialkowski's Approach - US Nationals, 10th
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Planeswalker (7)
-
-3 [Gideon of the Trials](https://web.archive.org/web/20171015000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGideon%5D+%5Bof%5D+%5Bthe%5D+%5BTrials%5D) 3 [Chandra, Torch of Defiance](https://web.archive.org/web/20171015000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChandra,%5D+%5BTorch%5D+%5Bof%5D+%5BDefiance%5D) 1 [Huatli, Warrior Poet](https://web.archive.org/web/20171015000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHuatli,%5D+%5BWarrior%5D+%5BPoet%5D) 
-
-##### Creature (2)
-
-1 [Oketra the True](https://web.archive.org/web/20171015000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOketra%5D+%5Bthe%5D+%5BTrue%5D) 1 [Angel of Sanctions](https://web.archive.org/web/20171015000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAngel%5D+%5Bof%5D+%5BSanctions%5D) 
-
-##### Sorcery (6)
-
-3 [Approach of the Second Sun](https://web.archive.org/web/20171015000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BApproach%5D+%5Bof%5D+%5Bthe%5D+%5BSecond%5D+%5BSun%5D) 3 [Fumigate](https://web.archive.org/web/20171015000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFumigate%5D) 
-
-##### Instant (8)
-
-3 [Abrade](https://web.archive.org/web/20171015000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAbrade%5D) 3 [Settle the Wreckage](https://web.archive.org/web/20171015000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSettle%5D+%5Bthe%5D+%5BWreckage%5D) 1 [Magma Spray](https://web.archive.org/web/20171015000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMagma%5D+%5BSpray%5D) 1 [Lightning Strike](https://web.archive.org/web/20171015000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLightning%5D+%5BStrike%5D) 
-
-##### Enchantment (12)
-
-4 [Sunbird's Invocation](https://web.archive.org/web/20171015000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSunbird%5D+%5BInvocation%5D) 2 [Vance's Blasting Cannons](https://web.archive.org/web/20171015000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVance%5D+%5BBlasting%5D+%5BCannons%5D) 4 [Cast Out](https://web.archive.org/web/20171015000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCast%5D+%5BOut%5D) 2 [Ixalan's Binding](https://web.archive.org/web/20171015000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIxalan%5D+%5BBinding%5D) 
-
-##### Land (25)
-
-4 [Stone Quarry](https://web.archive.org/web/20171015000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStone%5D+%5BQuarry%5D) 4 [Inspiring Vantage](https://web.archive.org/web/20171015000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInspiring%5D+%5BVantage%5D) 8 [Plains](https://web.archive.org/web/20171015000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 9 [Mountain](https://web.archive.org/web/20171015000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 
-
-60 Cards 
-
-##### Sideboard (15)
-
-4 [Glory-Bound Initiate](https://web.archive.org/web/20171015000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGlory-Bound%5D+%5BInitiate%5D) 3 [Regal Caracal](https://web.archive.org/web/20171015000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRegal%5D+%5BCaracal%5D) 3 [Heart of Kiran](https://web.archive.org/web/20171015000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHeart%5D+%5Bof%5D+%5BKiran%5D) 1 [Chandra's Defeat](https://web.archive.org/web/20171015000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChandra%5D+%5BDefeat%5D) 1 [Captain Lannery Storm](https://web.archive.org/web/20171015000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCaptain%5D+%5BLannery%5D+%5BStorm%5D) 1 [Solemnity](https://web.archive.org/web/20171015000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSolemnity%5D) 2 [Combustible Gearhulk](https://web.archive.org/web/20171015000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCombustible%5D+%5BGearhulk%5D) 
-
-##### White (28)
-
-1 [Oketra the True](https://web.archive.org/web/20171015000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOketra%5D+%5Bthe%5D+%5BTrue%5D) 3 [Approach of the Second Sun](https://web.archive.org/web/20171015000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BApproach%5D+%5Bof%5D+%5Bthe%5D+%5BSecond%5D+%5BSun%5D) 3 [Fumigate](https://web.archive.org/web/20171015000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFumigate%5D) 4 [Cast Out](https://web.archive.org/web/20171015000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCast%5D+%5BOut%5D) 3 [Gideon of the Trials](https://web.archive.org/web/20171015000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGideon%5D+%5Bof%5D+%5Bthe%5D+%5BTrials%5D) 3 [Settle the Wreckage](https://web.archive.org/web/20171015000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSettle%5D+%5Bthe%5D+%5BWreckage%5D) 2 [Ixalan's Binding](https://web.archive.org/web/20171015000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIxalan%5D+%5BBinding%5D) 1 [Angel of Sanctions](https://web.archive.org/web/20171015000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAngel%5D+%5Bof%5D+%5BSanctions%5D) 4 [Glory-Bound Initiate](https://web.archive.org/web/20171015000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGlory-Bound%5D+%5BInitiate%5D) 3 [Regal Caracal](https://web.archive.org/web/20171015000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRegal%5D+%5BCaracal%5D) 1 [Solemnity](https://web.archive.org/web/20171015000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSolemnity%5D) 
-
-##### Red (18)
-
-3 [Abrade](https://web.archive.org/web/20171015000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAbrade%5D) 4 [Sunbird's Invocation](https://web.archive.org/web/20171015000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSunbird%5D+%5BInvocation%5D) 2 [Vance's Blasting Cannons](https://web.archive.org/web/20171015000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVance%5D+%5BBlasting%5D+%5BCannons%5D) 3 [Chandra, Torch of Defiance](https://web.archive.org/web/20171015000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChandra,%5D+%5BTorch%5D+%5Bof%5D+%5BDefiance%5D) 1 [Magma Spray](https://web.archive.org/web/20171015000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMagma%5D+%5BSpray%5D) 1 [Lightning Strike](https://web.archive.org/web/20171015000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLightning%5D+%5BStrike%5D) 1 [Chandra's Defeat](https://web.archive.org/web/20171015000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChandra%5D+%5BDefeat%5D) 1 [Captain Lannery Storm](https://web.archive.org/web/20171015000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCaptain%5D+%5BLannery%5D+%5BStorm%5D) 2 [Combustible Gearhulk](https://web.archive.org/web/20171015000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCombustible%5D+%5BGearhulk%5D) 
-
-##### Multi colored (1)
-
-1 [Huatli, Warrior Poet](https://web.archive.org/web/20171015000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHuatli,%5D+%5BWarrior%5D+%5BPoet%5D) 
-
-##### Colorless (28)
-
-4 [Stone Quarry](https://web.archive.org/web/20171015000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStone%5D+%5BQuarry%5D) 4 [Inspiring Vantage](https://web.archive.org/web/20171015000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInspiring%5D+%5BVantage%5D) 8 [Plains](https://web.archive.org/web/20171015000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 9 [Mountain](https://web.archive.org/web/20171015000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 3 [Heart of Kiran](https://web.archive.org/web/20171015000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHeart%5D+%5Bof%5D+%5BKiran%5D) 
-
-75 Cards 
-
-##### 1 (2)
-
-1 [Magma Spray](https://web.archive.org/web/20171015000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMagma%5D+%5BSpray%5D) 1 [Chandra's Defeat](https://web.archive.org/web/20171015000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChandra%5D+%5BDefeat%5D) 
-
-##### 2 (11)
-
-3 [Abrade](https://web.archive.org/web/20171015000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAbrade%5D) 1 [Lightning Strike](https://web.archive.org/web/20171015000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLightning%5D+%5BStrike%5D) 4 [Glory-Bound Initiate](https://web.archive.org/web/20171015000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGlory-Bound%5D+%5BInitiate%5D) 3 [Heart of Kiran](https://web.archive.org/web/20171015000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHeart%5D+%5Bof%5D+%5BKiran%5D) 
-
-##### 3 (5)
-
-3 [Gideon of the Trials](https://web.archive.org/web/20171015000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGideon%5D+%5Bof%5D+%5Bthe%5D+%5BTrials%5D) 1 [Captain Lannery Storm](https://web.archive.org/web/20171015000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCaptain%5D+%5BLannery%5D+%5BStorm%5D) 1 [Solemnity](https://web.archive.org/web/20171015000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSolemnity%5D) 
-
-##### 4 (15)
-
-1 [Oketra the True](https://web.archive.org/web/20171015000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOketra%5D+%5Bthe%5D+%5BTrue%5D) 2 [Vance's Blasting Cannons](https://web.archive.org/web/20171015000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVance%5D+%5BBlasting%5D+%5BCannons%5D) 4 [Cast Out](https://web.archive.org/web/20171015000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCast%5D+%5BOut%5D) 3 [Settle the Wreckage](https://web.archive.org/web/20171015000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSettle%5D+%5Bthe%5D+%5BWreckage%5D) 2 [Ixalan's Binding](https://web.archive.org/web/20171015000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIxalan%5D+%5BBinding%5D) 3 [Chandra, Torch of Defiance](https://web.archive.org/web/20171015000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChandra,%5D+%5BTorch%5D+%5Bof%5D+%5BDefiance%5D) 
-
-##### 5 (8)
-
-3 [Fumigate](https://web.archive.org/web/20171015000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFumigate%5D) 1 [Huatli, Warrior Poet](https://web.archive.org/web/20171015000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHuatli,%5D+%5BWarrior%5D+%5BPoet%5D) 1 [Angel of Sanctions](https://web.archive.org/web/20171015000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAngel%5D+%5Bof%5D+%5BSanctions%5D) 3 [Regal Caracal](https://web.archive.org/web/20171015000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRegal%5D+%5BCaracal%5D) 
-
-##### 6 (6)
-
-4 [Sunbird's Invocation](https://web.archive.org/web/20171015000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSunbird%5D+%5BInvocation%5D) 2 [Combustible Gearhulk](https://web.archive.org/web/20171015000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCombustible%5D+%5BGearhulk%5D) 
-
-##### 7 (3)
-
-3 [Approach of the Second Sun](https://web.archive.org/web/20171015000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BApproach%5D+%5Bof%5D+%5Bthe%5D+%5BSecond%5D+%5BSun%5D) 
-
-50 Cards 
-
-##### Common (19)
-
-1 [Magma Spray](https://web.archive.org/web/20171015000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMagma%5D+%5BSpray%5D) 1 [Lightning Strike](https://web.archive.org/web/20171015000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLightning%5D+%5BStrike%5D) 8 [Plains](https://web.archive.org/web/20171015000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 9 [Mountain](https://web.archive.org/web/20171015000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 
-
-##### Uncommon (14)
-
-3 [Abrade](https://web.archive.org/web/20171015000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAbrade%5D) 4 [Cast Out](https://web.archive.org/web/20171015000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCast%5D+%5BOut%5D) 2 [Ixalan's Binding](https://web.archive.org/web/20171015000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIxalan%5D+%5BBinding%5D) 4 [Stone Quarry](https://web.archive.org/web/20171015000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStone%5D+%5BQuarry%5D) 1 [Chandra's Defeat](https://web.archive.org/web/20171015000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChandra%5D+%5BDefeat%5D) 
-
-##### Rare (28)
-
-4 [Sunbird's Invocation](https://web.archive.org/web/20171015000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSunbird%5D+%5BInvocation%5D) 3 [Approach of the Second Sun](https://web.archive.org/web/20171015000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BApproach%5D+%5Bof%5D+%5Bthe%5D+%5BSecond%5D+%5BSun%5D) 2 [Vance's Blasting Cannons](https://web.archive.org/web/20171015000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVance%5D+%5BBlasting%5D+%5BCannons%5D) 3 [Fumigate](https://web.archive.org/web/20171015000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFumigate%5D) 3 [Settle the Wreckage](https://web.archive.org/web/20171015000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSettle%5D+%5Bthe%5D+%5BWreckage%5D) 4 [Inspiring Vantage](https://web.archive.org/web/20171015000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInspiring%5D+%5BVantage%5D) 4 [Glory-Bound Initiate](https://web.archive.org/web/20171015000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGlory-Bound%5D+%5BInitiate%5D) 3 [Regal Caracal](https://web.archive.org/web/20171015000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRegal%5D+%5BCaracal%5D) 1 [Captain Lannery Storm](https://web.archive.org/web/20171015000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCaptain%5D+%5BLannery%5D+%5BStorm%5D) 1 [Solemnity](https://web.archive.org/web/20171015000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSolemnity%5D) 
-
-##### Mythic (14)
-
-1 [Oketra the True](https://web.archive.org/web/20171015000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOketra%5D+%5Bthe%5D+%5BTrue%5D) 3 [Gideon of the Trials](https://web.archive.org/web/20171015000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGideon%5D+%5Bof%5D+%5Bthe%5D+%5BTrials%5D) 3 [Chandra, Torch of Defiance](https://web.archive.org/web/20171015000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChandra,%5D+%5BTorch%5D+%5Bof%5D+%5BDefiance%5D) 1 [Huatli, Warrior Poet](https://web.archive.org/web/20171015000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHuatli,%5D+%5BWarrior%5D+%5BPoet%5D) 1 [Angel of Sanctions](https://web.archive.org/web/20171015000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAngel%5D+%5Bof%5D+%5BSanctions%5D) 3 [Heart of Kiran](https://web.archive.org/web/20171015000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHeart%5D+%5Bof%5D+%5BKiran%5D) 2 [Combustible Gearhulk](https://web.archive.org/web/20171015000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCombustible%5D+%5BGearhulk%5D) 
-
-75 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Oketra+the+True)
-
-[Deal Another Hand](https://web.archive.org/web/20171015000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Cast+Out)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Inspiring+Vantage)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Plains)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Lightning+Strike)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Inspiring+Vantage)
-
-a:26:{i:0;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Oketra the True";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:1;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Abrade";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"3";}i:2;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Sunbird's Invocation";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"4";}i:3;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:26:"Approach of the Second Sun";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"3";}i:4;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:24:"Vance's Blasting Cannons";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"2";}i:5;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Fumigate";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"3";}i:6;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Cast Out";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"4";}i:7;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Gideon of the Trials";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:12:"planeswalker";s:10:"deck\_count";s:1:"3";}i:8;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Settle the Wreckage";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"3";}i:9;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Ixalan's Binding";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"2";}i:10;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:26:"Chandra, Torch of Defiance";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:12:"planeswalker";s:10:"deck\_count";s:1:"3";}i:11;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Magma Spray";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";}i:12;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Huatli, Warrior Poet";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:12:"planeswalker";s:10:"deck\_count";s:1:"1";}i:13;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Lightning Strike";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";}i:14;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Angel of Sanctions";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:15;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Stone Quarry";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";}i:16;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Inspiring Vantage";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";}i:17;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Plains";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"8";}i:18;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Mountain";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"9";}i:19;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Glory-Bound Initiate";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";i:0;}i:20;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Regal Caracal";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";i:0;}i:21;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Heart of Kiran";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"artifact";s:10:"deck\_count";i:0;}i:22;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Chandra's Defeat";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";i:0;}i:23;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:21:"Captain Lannery Storm";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";i:0;}i:24;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Solemnity";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:11:"enchantment";s:10:"deck\_count";i:0;}i:25;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Combustible Gearhulk";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";i:0;}} 
+<section class="archive-deck" data-deck id="adam_bialkowskis_approach_-_us_nationals_th">
+<h2>Adam Bialkowski's Approach - US Nationals, 10th</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Planeswalker (7)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGideon%5D+%5Bof%5D+%5Bthe%5D+%5BTrials%5D">Gideon of the Trials</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChandra,%5D+%5BTorch%5D+%5Bof%5D+%5BDefiance%5D">Chandra, Torch of Defiance</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHuatli,%5D+%5BWarrior%5D+%5BPoet%5D">Huatli, Warrior Poet</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Creature (2)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOketra%5D+%5Bthe%5D+%5BTrue%5D">Oketra the True</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAngel%5D+%5Bof%5D+%5BSanctions%5D">Angel of Sanctions</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (6)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BApproach%5D+%5Bof%5D+%5Bthe%5D+%5BSecond%5D+%5BSun%5D">Approach of the Second Sun</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFumigate%5D">Fumigate</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (8)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAbrade%5D">Abrade</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSettle%5D+%5Bthe%5D+%5BWreckage%5D">Settle the Wreckage</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMagma%5D+%5BSpray%5D">Magma Spray</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLightning%5D+%5BStrike%5D">Lightning Strike</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (12)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSunbird%5D+%5BInvocation%5D">Sunbird's Invocation</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVance%5D+%5BBlasting%5D+%5BCannons%5D">Vance's Blasting Cannons</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCast%5D+%5BOut%5D">Cast Out</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIxalan%5D+%5BBinding%5D">Ixalan's Binding</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (25)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStone%5D+%5BQuarry%5D">Stone Quarry</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInspiring%5D+%5BVantage%5D">Inspiring Vantage</a></li>
+<li data-quantity="8"><span class="archive-deck-quantity">8</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D">Plains</a></li>
+<li data-quantity="9"><span class="archive-deck-quantity">9</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D">Mountain</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (15)</h3>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGlory-Bound%5D+%5BInitiate%5D">Glory-Bound Initiate</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRegal%5D+%5BCaracal%5D">Regal Caracal</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHeart%5D+%5Bof%5D+%5BKiran%5D">Heart of Kiran</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChandra%5D+%5BDefeat%5D">Chandra's Defeat</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCaptain%5D+%5BLannery%5D+%5BStorm%5D">Captain Lannery Storm</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSolemnity%5D">Solemnity</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCombustible%5D+%5BGearhulk%5D">Combustible Gearhulk</a></li>
+</ul>
+</div>
+</div>
+</div>
+</section>
 
 Bialkowski's unique Approach to Standard led him to a tenth-place finish overall.
 

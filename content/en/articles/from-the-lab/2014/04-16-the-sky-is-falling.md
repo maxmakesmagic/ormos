@@ -101,101 +101,52 @@ Note that with any of these options, Bearer of the Heavens will die after the be
 
 Finally, [Hero's Downfall](https://web.archive.org/web/20140416000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hero%27s+Downfall) lets you buy time against opposing creatures or Planeswalkers, making it easier to stay alive until you get the combo set up. In fact, it's often better to wait, even if you can make the combo happen right away. By holding off until your opponent misses a land drop, you can be fairly certain he or she won't be able to rebuild quickly after you destroy all permanents.
 
-#### Butterfingers
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (18)
-
-4 [Apprentice Necromancer](https://web.archive.org/web/20140416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BApprentice%5D+%5BNecromancer%5D) 4 [Butcher Ghoul](https://web.archive.org/web/20140416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BButcher%5D+%5BGhoul%5D) 4 [Bearer of the Heavens](https://web.archive.org/web/20140416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBearer%5D+%5Bof%5D+%5Bthe%5D+%5BHeavens%5D) 4 [Geralf's Messenger](https://web.archive.org/web/20140416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGeralf%5D+%5BMessenger%5D) 2 [Sightless Ghoul](https://web.archive.org/web/20140416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSightless%5D+%5BGhoul%5D) 
-
-##### Sorcery (8)
-
-4 [Footsteps of the Goryo](https://web.archive.org/web/20140416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFootsteps%5D+%5Bof%5D+%5Bthe%5D+%5BGoryo%5D) 4 [Buried Alive](https://web.archive.org/web/20140416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBuried%5D+%5BAlive%5D) 
-
-##### Instant (8)
-
-4 [Entomb](https://web.archive.org/web/20140416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEntomb%5D) 4 [Hero's Downfall](https://web.archive.org/web/20140416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHero%5D+%5BDownfall%5D) 
-
-##### Enchantment (2)
-
-2 [Necromancy](https://web.archive.org/web/20140416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNecromancy%5D) 
-
-##### Land (24)
-
-24 [Swamp](https://web.archive.org/web/20140416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 
-
-60 Cards 
-
-##### Black (32)
-
-4 [Apprentice Necromancer](https://web.archive.org/web/20140416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BApprentice%5D+%5BNecromancer%5D) 4 [Butcher Ghoul](https://web.archive.org/web/20140416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BButcher%5D+%5BGhoul%5D) 4 [Geralf's Messenger](https://web.archive.org/web/20140416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGeralf%5D+%5BMessenger%5D) 2 [Sightless Ghoul](https://web.archive.org/web/20140416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSightless%5D+%5BGhoul%5D) 4 [Footsteps of the Goryo](https://web.archive.org/web/20140416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFootsteps%5D+%5Bof%5D+%5Bthe%5D+%5BGoryo%5D) 4 [Entomb](https://web.archive.org/web/20140416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEntomb%5D) 4 [Buried Alive](https://web.archive.org/web/20140416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBuried%5D+%5BAlive%5D) 4 [Hero's Downfall](https://web.archive.org/web/20140416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHero%5D+%5BDownfall%5D) 2 [Necromancy](https://web.archive.org/web/20140416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNecromancy%5D) 
-
-##### Red (4)
-
-4 [Bearer of the Heavens](https://web.archive.org/web/20140416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBearer%5D+%5Bof%5D+%5Bthe%5D+%5BHeavens%5D) 
-
-##### Colorless (24)
-
-24 [Swamp](https://web.archive.org/web/20140416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 
-
-60 Cards 
-
-##### 1 (4)
-
-4 [Entomb](https://web.archive.org/web/20140416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEntomb%5D) 
-
-##### 2 (8)
-
-4 [Apprentice Necromancer](https://web.archive.org/web/20140416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BApprentice%5D+%5BNecromancer%5D) 4 [Butcher Ghoul](https://web.archive.org/web/20140416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BButcher%5D+%5BGhoul%5D) 
-
-##### 3 (18)
-
-4 [Geralf's Messenger](https://web.archive.org/web/20140416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGeralf%5D+%5BMessenger%5D) 4 [Footsteps of the Goryo](https://web.archive.org/web/20140416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFootsteps%5D+%5Bof%5D+%5Bthe%5D+%5BGoryo%5D) 4 [Buried Alive](https://web.archive.org/web/20140416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBuried%5D+%5BAlive%5D) 4 [Hero's Downfall](https://web.archive.org/web/20140416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHero%5D+%5BDownfall%5D) 2 [Necromancy](https://web.archive.org/web/20140416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNecromancy%5D) 
-
-##### 4 (2)
-
-2 [Sightless Ghoul](https://web.archive.org/web/20140416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSightless%5D+%5BGhoul%5D) 
-
-##### 8 (4)
-
-4 [Bearer of the Heavens](https://web.archive.org/web/20140416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBearer%5D+%5Bof%5D+%5Bthe%5D+%5BHeavens%5D) 
-
-36 Cards 
-
-##### Common (34)
-
-24 [Swamp](https://web.archive.org/web/20140416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 4 [Butcher Ghoul](https://web.archive.org/web/20140416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BButcher%5D+%5BGhoul%5D) 2 [Sightless Ghoul](https://web.archive.org/web/20140416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSightless%5D+%5BGhoul%5D) 4 [Entomb](https://web.archive.org/web/20140416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEntomb%5D) 
-
-##### Uncommon (14)
-
-4 [Footsteps of the Goryo](https://web.archive.org/web/20140416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFootsteps%5D+%5Bof%5D+%5Bthe%5D+%5BGoryo%5D) 4 [Buried Alive](https://web.archive.org/web/20140416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBuried%5D+%5BAlive%5D) 4 [Hero's Downfall](https://web.archive.org/web/20140416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHero%5D+%5BDownfall%5D) 2 [Necromancy](https://web.archive.org/web/20140416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNecromancy%5D) 
-
-##### Rare (12)
-
-4 [Apprentice Necromancer](https://web.archive.org/web/20140416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BApprentice%5D+%5BNecromancer%5D) 4 [Bearer of the Heavens](https://web.archive.org/web/20140416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBearer%5D+%5Bof%5D+%5Bthe%5D+%5BHeavens%5D) 4 [Geralf's Messenger](https://web.archive.org/web/20140416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGeralf%5D+%5BMessenger%5D) 
-
-60 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-
-[Deal Another Hand](https://web.archive.org/web/20140416000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Apprentice+Necromancer)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Apprentice+Necromancer)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Footsteps+of+the+Goryo)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Bearer+of+the+Heavens)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Geralf%27s+Messenger)
-
-a:11:{i:0;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:5:"Swamp";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"24";}i:1;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:22:"Apprentice Necromancer";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:2;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Butcher Ghoul";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:3;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:21:"Bearer of the Heavens";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:4;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Geralf's Messenger";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:5;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Sightless Ghoul";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";}i:6;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:22:"Footsteps of the Goryo";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";}i:7;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Entomb";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";}i:8;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Buried Alive";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";}i:9;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Hero's Downfall";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";}i:10;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Necromancy";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"2";}} 
+<section class="archive-deck" data-deck id="butterfingers">
+<h2>Butterfingers</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (18)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BApprentice%5D+%5BNecromancer%5D">Apprentice Necromancer</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BButcher%5D+%5BGhoul%5D">Butcher Ghoul</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBearer%5D+%5Bof%5D+%5Bthe%5D+%5BHeavens%5D">Bearer of the Heavens</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGeralf%5D+%5BMessenger%5D">Geralf's Messenger</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSightless%5D+%5BGhoul%5D">Sightless Ghoul</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (8)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFootsteps%5D+%5Bof%5D+%5Bthe%5D+%5BGoryo%5D">Footsteps of the Goryo</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBuried%5D+%5BAlive%5D">Buried Alive</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (8)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEntomb%5D">Entomb</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHero%5D+%5BDownfall%5D">Hero's Downfall</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (2)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNecromancy%5D">Necromancy</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (24)</h4>
+<ul>
+<li data-quantity="24"><span class="archive-deck-quantity">24</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D">Swamp</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 ### Gods and Demigods
 
@@ -217,101 +168,53 @@ Initially, I had Iroas instead of Erebos. By using [Demigod of Revenge](https://
 
 With so many creatures giving you five devotion, I couldn't resist adding in a couple copies of [Gray Merchant of Asphodel](https://web.archive.org/web/20140416000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gray+Merchant+of+Asphodel). The amount of life you can drain in this deck is absurd, with every Spirit Avatar you cast giving you five devotion to black. I also included [Thoughtseize](https://web.archive.org/web/20140416000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thoughtseize) to give you something to cast before turn three and to protect you from cards that might kill you before you get your Gods online.
 
-#### Deification
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (27)
-
-4 [Demigod of Revenge](https://web.archive.org/web/20140416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDemigod%5D+%5Bof%5D+%5BRevenge%5D) 4 [Divinity of Pride](https://web.archive.org/web/20140416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDivinity%5D+%5Bof%5D+%5BPride%5D) 4 [Pharika, God of Affliction](https://web.archive.org/web/20140416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPharika,%5D+%5BGod%5D+%5Bof%5D+%5BAffliction%5D) 4 [Athreos, God of Passage](https://web.archive.org/web/20140416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAthreos,%5D+%5BGod%5D+%5Bof%5D+%5BPassage%5D) 2 [Gray Merchant of Asphodel](https://web.archive.org/web/20140416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGray%5D+%5BMerchant%5D+%5Bof%5D+%5BAsphodel%5D) 3 [Ghastlord of Fugue](https://web.archive.org/web/20140416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGhastlord%5D+%5Bof%5D+%5BFugue%5D) 4 [Mogis, God of Slaughter](https://web.archive.org/web/20140416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMogis,%5D+%5BGod%5D+%5Bof%5D+%5BSlaughter%5D) 2 [Erebos, God of the Dead](https://web.archive.org/web/20140416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BErebos,%5D+%5BGod%5D+%5Bof%5D+%5Bthe%5D+%5BDead%5D) 
-
-##### Sorcery (4)
-
-4 [Thoughtseize](https://web.archive.org/web/20140416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThoughtseize%5D) 
-
-##### Instant (4)
-
-4 [Terminate](https://web.archive.org/web/20140416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTerminate%5D) 
-
-##### Land (26)
-
-4 [Blood Crypt](https://web.archive.org/web/20140416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlood%5D+%5BCrypt%5D) 4 [Overgrown Tomb](https://web.archive.org/web/20140416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOvergrown%5D+%5BTomb%5D) 4 [Verdant Catacombs](https://web.archive.org/web/20140416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVerdant%5D+%5BCatacombs%5D) 2 [Swamp](https://web.archive.org/web/20140416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 4 [Marsh Flats](https://web.archive.org/web/20140416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMarsh%5D+%5BFlats%5D) 4 [Godless Shrine](https://web.archive.org/web/20140416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGodless%5D+%5BShrine%5D) 4 [Mana Confluence](https://web.archive.org/web/20140416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMana%5D+%5BConfluence%5D) 
-
-61 Cards 
-
-##### Black (8)
-
-2 [Gray Merchant of Asphodel](https://web.archive.org/web/20140416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGray%5D+%5BMerchant%5D+%5Bof%5D+%5BAsphodel%5D) 2 [Erebos, God of the Dead](https://web.archive.org/web/20140416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BErebos,%5D+%5BGod%5D+%5Bof%5D+%5Bthe%5D+%5BDead%5D) 4 [Thoughtseize](https://web.archive.org/web/20140416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThoughtseize%5D) 
-
-##### Multi colored (27)
-
-4 [Demigod of Revenge](https://web.archive.org/web/20140416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDemigod%5D+%5Bof%5D+%5BRevenge%5D) 4 [Divinity of Pride](https://web.archive.org/web/20140416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDivinity%5D+%5Bof%5D+%5BPride%5D) 4 [Pharika, God of Affliction](https://web.archive.org/web/20140416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPharika,%5D+%5BGod%5D+%5Bof%5D+%5BAffliction%5D) 4 [Athreos, God of Passage](https://web.archive.org/web/20140416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAthreos,%5D+%5BGod%5D+%5Bof%5D+%5BPassage%5D) 3 [Ghastlord of Fugue](https://web.archive.org/web/20140416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGhastlord%5D+%5Bof%5D+%5BFugue%5D) 4 [Mogis, God of Slaughter](https://web.archive.org/web/20140416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMogis,%5D+%5BGod%5D+%5Bof%5D+%5BSlaughter%5D) 4 [Terminate](https://web.archive.org/web/20140416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTerminate%5D) 
-
-##### Colorless (26)
-
-4 [Blood Crypt](https://web.archive.org/web/20140416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlood%5D+%5BCrypt%5D) 4 [Overgrown Tomb](https://web.archive.org/web/20140416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOvergrown%5D+%5BTomb%5D) 4 [Verdant Catacombs](https://web.archive.org/web/20140416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVerdant%5D+%5BCatacombs%5D) 2 [Swamp](https://web.archive.org/web/20140416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 4 [Marsh Flats](https://web.archive.org/web/20140416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMarsh%5D+%5BFlats%5D) 4 [Godless Shrine](https://web.archive.org/web/20140416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGodless%5D+%5BShrine%5D) 4 [Mana Confluence](https://web.archive.org/web/20140416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMana%5D+%5BConfluence%5D) 
-
-61 Cards 
-
-##### 1 (4)
-
-4 [Thoughtseize](https://web.archive.org/web/20140416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThoughtseize%5D) 
-
-##### 2 (4)
-
-4 [Terminate](https://web.archive.org/web/20140416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTerminate%5D) 
-
-##### 3 (8)
-
-4 [Pharika, God of Affliction](https://web.archive.org/web/20140416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPharika,%5D+%5BGod%5D+%5Bof%5D+%5BAffliction%5D) 4 [Athreos, God of Passage](https://web.archive.org/web/20140416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAthreos,%5D+%5BGod%5D+%5Bof%5D+%5BPassage%5D) 
-
-##### 4 (6)
-
-4 [Mogis, God of Slaughter](https://web.archive.org/web/20140416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMogis,%5D+%5BGod%5D+%5Bof%5D+%5BSlaughter%5D) 2 [Erebos, God of the Dead](https://web.archive.org/web/20140416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BErebos,%5D+%5BGod%5D+%5Bof%5D+%5Bthe%5D+%5BDead%5D) 
-
-##### 5 (13)
-
-4 [Demigod of Revenge](https://web.archive.org/web/20140416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDemigod%5D+%5Bof%5D+%5BRevenge%5D) 4 [Divinity of Pride](https://web.archive.org/web/20140416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDivinity%5D+%5Bof%5D+%5BPride%5D) 2 [Gray Merchant of Asphodel](https://web.archive.org/web/20140416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGray%5D+%5BMerchant%5D+%5Bof%5D+%5BAsphodel%5D) 3 [Ghastlord of Fugue](https://web.archive.org/web/20140416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGhastlord%5D+%5Bof%5D+%5BFugue%5D) 
-
-35 Cards 
-
-##### Common (4)
-
-2 [Swamp](https://web.archive.org/web/20140416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 2 [Gray Merchant of Asphodel](https://web.archive.org/web/20140416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGray%5D+%5BMerchant%5D+%5Bof%5D+%5BAsphodel%5D) 
-
-##### Uncommon (4)
-
-4 [Terminate](https://web.archive.org/web/20140416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTerminate%5D) 
-
-##### Rare (35)
-
-4 [Blood Crypt](https://web.archive.org/web/20140416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlood%5D+%5BCrypt%5D) 4 [Overgrown Tomb](https://web.archive.org/web/20140416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOvergrown%5D+%5BTomb%5D) 4 [Verdant Catacombs](https://web.archive.org/web/20140416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVerdant%5D+%5BCatacombs%5D) 4 [Marsh Flats](https://web.archive.org/web/20140416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMarsh%5D+%5BFlats%5D) 4 [Godless Shrine](https://web.archive.org/web/20140416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGodless%5D+%5BShrine%5D) 4 [Demigod of Revenge](https://web.archive.org/web/20140416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDemigod%5D+%5Bof%5D+%5BRevenge%5D) 4 [Divinity of Pride](https://web.archive.org/web/20140416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDivinity%5D+%5Bof%5D+%5BPride%5D) 3 [Ghastlord of Fugue](https://web.archive.org/web/20140416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGhastlord%5D+%5Bof%5D+%5BFugue%5D) 4 [Thoughtseize](https://web.archive.org/web/20140416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThoughtseize%5D) 
-
-##### Mythic (18)
-
-4 [Pharika, God of Affliction](https://web.archive.org/web/20140416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPharika,%5D+%5BGod%5D+%5Bof%5D+%5BAffliction%5D) 4 [Athreos, God of Passage](https://web.archive.org/web/20140416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAthreos,%5D+%5BGod%5D+%5Bof%5D+%5BPassage%5D) 4 [Mana Confluence](https://web.archive.org/web/20140416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMana%5D+%5BConfluence%5D) 4 [Mogis, God of Slaughter](https://web.archive.org/web/20140416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMogis,%5D+%5BGod%5D+%5Bof%5D+%5BSlaughter%5D) 2 [Erebos, God of the Dead](https://web.archive.org/web/20140416000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BErebos,%5D+%5BGod%5D+%5Bof%5D+%5Bthe%5D+%5BDead%5D) 
-
-61 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Blood+Crypt)
-
-[Deal Another Hand](https://web.archive.org/web/20140416000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Verdant+Catacombs)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mogis%2C+God+of+Slaughter)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Athreos%2C+God+of+Passage)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Gray+Merchant+of+Asphodel)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Godless+Shrine)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mogis%2C+God+of+Slaughter)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Erebos%2C+God+of+the+Dead)
-
-a:17:{i:0;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Blood Crypt";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";}i:1;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Overgrown Tomb";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";}i:2;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Verdant Catacombs";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";}i:3;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:5:"Swamp";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"2";}i:4;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Marsh Flats";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";}i:5;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Godless Shrine";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";}i:6;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Demigod of Revenge";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:7;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Divinity of Pride";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:8;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:26:"Pharika, God of Affliction";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:9;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:23:"Athreos, God of Passage";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:10;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Mana Confluence";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";}i:11;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:25:"Gray Merchant of Asphodel";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";}i:12;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Ghastlord of Fugue";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";}i:13;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:23:"Mogis, God of Slaughter";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:14;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:23:"Erebos, God of the Dead";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";}i:15;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Thoughtseize";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";}i:16;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Terminate";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";}} 
+<section class="archive-deck" data-deck id="deification">
+<h2>Deification</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (61)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (27)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDemigod%5D+%5Bof%5D+%5BRevenge%5D">Demigod of Revenge</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDivinity%5D+%5Bof%5D+%5BPride%5D">Divinity of Pride</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPharika,%5D+%5BGod%5D+%5Bof%5D+%5BAffliction%5D">Pharika, God of Affliction</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAthreos,%5D+%5BGod%5D+%5Bof%5D+%5BPassage%5D">Athreos, God of Passage</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGray%5D+%5BMerchant%5D+%5Bof%5D+%5BAsphodel%5D">Gray Merchant of Asphodel</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGhastlord%5D+%5Bof%5D+%5BFugue%5D">Ghastlord of Fugue</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMogis,%5D+%5BGod%5D+%5Bof%5D+%5BSlaughter%5D">Mogis, God of Slaughter</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BErebos,%5D+%5BGod%5D+%5Bof%5D+%5Bthe%5D+%5BDead%5D">Erebos, God of the Dead</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThoughtseize%5D">Thoughtseize</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTerminate%5D">Terminate</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (26)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlood%5D+%5BCrypt%5D">Blood Crypt</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOvergrown%5D+%5BTomb%5D">Overgrown Tomb</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVerdant%5D+%5BCatacombs%5D">Verdant Catacombs</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D">Swamp</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMarsh%5D+%5BFlats%5D">Marsh Flats</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGodless%5D+%5BShrine%5D">Godless Shrine</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMana%5D+%5BConfluence%5D">Mana Confluence</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
  
 

@@ -94,99 +94,58 @@ After some maneuvering, he decided to register these as his final 40:
 
 ![](http://media.wizards.com/2015/events/gphk15/gpHK_D1_Deckbuilding_Deck.jpg)
 
-#### Huang Hao Shan’s Sealed Deck (Blue-Red)
-
-##### 
-
-[![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)](https://web.archive.org/web/20150808000000/http://magic.wizards.com/en/decklist/deck-list-37b1d3a46e20c0e2cf9e09996338ebb7?n=Huang%20Hao%20Shan%E2%80%99s%20Sealed%20Deck%20%28Blue-Red%29)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (19)
-
-2 [Subterranean Scout](https://web.archive.org/web/20150808000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Subterranean]+[Scout]) 1 [Screeching Skaab](https://web.archive.org/web/20150808000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Screeching]+[Skaab]) 1 [Sigiled Starfish](https://web.archive.org/web/20150808000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sigiled]+[Starfish]) 1 [Ghirapur Gearcrafter](https://web.archive.org/web/20150808000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ghirapur]+[Gearcrafter]) 1 [Thopter Engineer](https://web.archive.org/web/20150808000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Thopter]+[Engineer]) 1 [Scab-Clan Berserker](https://web.archive.org/web/20150808000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Scab-Clan]+[Berserker]) 1 [Boggart Brute](https://web.archive.org/web/20150808000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Boggart]+[Brute]) 1 [Scrapskin Drake](https://web.archive.org/web/20150808000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Scrapskin]+[Drake]) 1 [Tower Geist](https://web.archive.org/web/20150808000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Tower]+[Geist]) 1 [Reclusive Artificer](https://web.archive.org/web/20150808000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Reclusive]+[Artificer]) 2 [Aspiring Aeronaut](https://web.archive.org/web/20150808000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Aspiring]+[Aeronaut]) 1 [Separatist Voidmage](https://web.archive.org/web/20150808000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Separatist]+[Voidmage]) 2 [Prickleboar](https://web.archive.org/web/20150808000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Prickleboar]) 1 [Embermaw Hellion](https://web.archive.org/web/20150808000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Embermaw]+[Hellion]) 1 [Ringwarden Owl](https://web.archive.org/web/20150808000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ringwarden]+[Owl]) 1 [Skaab goliath](https://web.archive.org/web/20150808000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Skaab]+[goliath]) 
-
-##### Instant (1)
-
-1 [Turn to Frog](https://web.archive.org/web/20150808000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Turn]+[to]+[Frog]) 
-
-##### Artifact (3)
-
-1 [Throwing Knife](https://web.archive.org/web/20150808000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Throwing]+[Knife]) 1 [Sigil of Valor](https://web.archive.org/web/20150808000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sigil]+[of]+[Valor]) 1 [Sword of the Animist](https://web.archive.org/web/20150808000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sword]+[of]+[the]+[Animist]) 
-
-##### Land (17)
-
-9 [Mountain](https://web.archive.org/web/20150808000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mountain]) 8 [Island](https://web.archive.org/web/20150808000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Island]) 
-
-40 Cards 
-
-##### Blue (10)
-
-1 [Screeching Skaab](https://web.archive.org/web/20150808000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Screeching]+[Skaab]) 1 [Sigiled Starfish](https://web.archive.org/web/20150808000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sigiled]+[Starfish]) 1 [Scrapskin Drake](https://web.archive.org/web/20150808000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Scrapskin]+[Drake]) 1 [Tower Geist](https://web.archive.org/web/20150808000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Tower]+[Geist]) 2 [Aspiring Aeronaut](https://web.archive.org/web/20150808000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Aspiring]+[Aeronaut]) 1 [Separatist Voidmage](https://web.archive.org/web/20150808000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Separatist]+[Voidmage]) 1 [Ringwarden Owl](https://web.archive.org/web/20150808000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ringwarden]+[Owl]) 1 [Skaab goliath](https://web.archive.org/web/20150808000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Skaab]+[goliath]) 1 [Turn to Frog](https://web.archive.org/web/20150808000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Turn]+[to]+[Frog]) 
-
-##### Red (9)
-
-2 [Subterranean Scout](https://web.archive.org/web/20150808000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Subterranean]+[Scout]) 1 [Ghirapur Gearcrafter](https://web.archive.org/web/20150808000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ghirapur]+[Gearcrafter]) 1 [Thopter Engineer](https://web.archive.org/web/20150808000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Thopter]+[Engineer]) 1 [Scab-Clan Berserker](https://web.archive.org/web/20150808000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Scab-Clan]+[Berserker]) 1 [Boggart Brute](https://web.archive.org/web/20150808000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Boggart]+[Brute]) 2 [Prickleboar](https://web.archive.org/web/20150808000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Prickleboar]) 1 [Embermaw Hellion](https://web.archive.org/web/20150808000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Embermaw]+[Hellion]) 
-
-##### Multi colored (1)
-
-1 [Reclusive Artificer](https://web.archive.org/web/20150808000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Reclusive]+[Artificer]) 
-
-##### Colorless (20)
-
-1 [Throwing Knife](https://web.archive.org/web/20150808000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Throwing]+[Knife]) 1 [Sigil of Valor](https://web.archive.org/web/20150808000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sigil]+[of]+[Valor]) 1 [Sword of the Animist](https://web.archive.org/web/20150808000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sword]+[of]+[the]+[Animist]) 9 [Mountain](https://web.archive.org/web/20150808000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mountain]) 8 [Island](https://web.archive.org/web/20150808000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Island]) 
-
-40 Cards 
-
-##### 2 (8)
-
-2 [Subterranean Scout](https://web.archive.org/web/20150808000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Subterranean]+[Scout]) 1 [Screeching Skaab](https://web.archive.org/web/20150808000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Screeching]+[Skaab]) 1 [Sigiled Starfish](https://web.archive.org/web/20150808000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sigiled]+[Starfish]) 1 [Turn to Frog](https://web.archive.org/web/20150808000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Turn]+[to]+[Frog]) 1 [Throwing Knife](https://web.archive.org/web/20150808000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Throwing]+[Knife]) 1 [Sigil of Valor](https://web.archive.org/web/20150808000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sigil]+[of]+[Valor]) 1 [Sword of the Animist](https://web.archive.org/web/20150808000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sword]+[of]+[the]+[Animist]) 
-
-##### 3 (5)
-
-1 [Ghirapur Gearcrafter](https://web.archive.org/web/20150808000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ghirapur]+[Gearcrafter]) 1 [Thopter Engineer](https://web.archive.org/web/20150808000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Thopter]+[Engineer]) 1 [Scab-Clan Berserker](https://web.archive.org/web/20150808000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Scab-Clan]+[Berserker]) 1 [Boggart Brute](https://web.archive.org/web/20150808000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Boggart]+[Brute]) 1 [Scrapskin Drake](https://web.archive.org/web/20150808000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Scrapskin]+[Drake]) 
-
-##### 4 (5)
-
-1 [Tower Geist](https://web.archive.org/web/20150808000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Tower]+[Geist]) 1 [Reclusive Artificer](https://web.archive.org/web/20150808000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Reclusive]+[Artificer]) 2 [Aspiring Aeronaut](https://web.archive.org/web/20150808000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Aspiring]+[Aeronaut]) 1 [Separatist Voidmage](https://web.archive.org/web/20150808000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Separatist]+[Voidmage]) 
-
-##### 5 (4)
-
-2 [Prickleboar](https://web.archive.org/web/20150808000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Prickleboar]) 1 [Embermaw Hellion](https://web.archive.org/web/20150808000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Embermaw]+[Hellion]) 1 [Ringwarden Owl](https://web.archive.org/web/20150808000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ringwarden]+[Owl]) 
-
-##### 6 (1)
-
-1 [Skaab goliath](https://web.archive.org/web/20150808000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Skaab]+[goliath]) 
-
-23 Cards 
-
-##### Common (29)
-
-2 [Subterranean Scout](https://web.archive.org/web/20150808000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Subterranean]+[Scout]) 1 [Screeching Skaab](https://web.archive.org/web/20150808000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Screeching]+[Skaab]) 1 [Ghirapur Gearcrafter](https://web.archive.org/web/20150808000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ghirapur]+[Gearcrafter]) 1 [Boggart Brute](https://web.archive.org/web/20150808000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Boggart]+[Brute]) 1 [Scrapskin Drake](https://web.archive.org/web/20150808000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Scrapskin]+[Drake]) 2 [Aspiring Aeronaut](https://web.archive.org/web/20150808000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Aspiring]+[Aeronaut]) 1 [Separatist Voidmage](https://web.archive.org/web/20150808000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Separatist]+[Voidmage]) 2 [Prickleboar](https://web.archive.org/web/20150808000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Prickleboar]) 1 [Ringwarden Owl](https://web.archive.org/web/20150808000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ringwarden]+[Owl]) 9 [Mountain](https://web.archive.org/web/20150808000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mountain]) 8 [Island](https://web.archive.org/web/20150808000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Island]) 
-
-##### Uncommon (8)
-
-1 [Sigiled Starfish](https://web.archive.org/web/20150808000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sigiled]+[Starfish]) 1 [Thopter Engineer](https://web.archive.org/web/20150808000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Thopter]+[Engineer]) 1 [Tower Geist](https://web.archive.org/web/20150808000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Tower]+[Geist]) 1 [Reclusive Artificer](https://web.archive.org/web/20150808000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Reclusive]+[Artificer]) 1 [Skaab goliath](https://web.archive.org/web/20150808000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Skaab]+[goliath]) 1 [Turn to Frog](https://web.archive.org/web/20150808000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Turn]+[to]+[Frog]) 1 [Throwing Knife](https://web.archive.org/web/20150808000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Throwing]+[Knife]) 1 [Sigil of Valor](https://web.archive.org/web/20150808000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sigil]+[of]+[Valor]) 
-
-##### Rare (3)
-
-1 [Scab-Clan Berserker](https://web.archive.org/web/20150808000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Scab-Clan]+[Berserker]) 1 [Embermaw Hellion](https://web.archive.org/web/20150808000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Embermaw]+[Hellion]) 1 [Sword of the Animist](https://web.archive.org/web/20150808000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sword]+[of]+[the]+[Animist]) 
-
-40 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Subterranean+Scout) 
-
-[Deal Another Hand](https://web.archive.org/web/20150808000000/http://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Reclusive+Artificer)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Turn+to+Frog)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Tower+Geist)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Skaab+goliath)
+<section class="archive-deck" data-deck id="huang_hao_shans_sealed_deck_blue-red">
+<h2>Huang Hao Shan’s Sealed Deck (Blue-Red)</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (40)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (19)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Subterranean]+[Scout]">Subterranean Scout</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Screeching]+[Skaab]">Screeching Skaab</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sigiled]+[Starfish]">Sigiled Starfish</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ghirapur]+[Gearcrafter]">Ghirapur Gearcrafter</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Thopter]+[Engineer]">Thopter Engineer</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Scab-Clan]+[Berserker]">Scab-Clan Berserker</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Boggart]+[Brute]">Boggart Brute</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Scrapskin]+[Drake]">Scrapskin Drake</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Tower]+[Geist]">Tower Geist</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Reclusive]+[Artificer]">Reclusive Artificer</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Aspiring]+[Aeronaut]">Aspiring Aeronaut</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Separatist]+[Voidmage]">Separatist Voidmage</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Prickleboar]">Prickleboar</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Embermaw]+[Hellion]">Embermaw Hellion</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ringwarden]+[Owl]">Ringwarden Owl</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Skaab]+[goliath]">Skaab goliath</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (1)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Turn]+[to]+[Frog]">Turn to Frog</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (3)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Throwing]+[Knife]">Throwing Knife</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sigil]+[of]+[Valor]">Sigil of Valor</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sword]+[of]+[the]+[Animist]">Sword of the Animist</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (17)</h4>
+<ul>
+<li data-quantity="9"><span class="archive-deck-quantity">9</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mountain]">Mountain</a></li>
+<li data-quantity="8"><span class="archive-deck-quantity">8</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Island]">Island</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 Huang's Blue Red deck looks pretty sweet actually, with a lot of good fliers and a very nice curve. However, it was sorely lacking spells and Huang admitted that he should have played [Chandra's Fury](https://web.archive.org/web/20150808000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chandra%27s+Fury) and perhaps even [Negate](https://web.archive.org/web/20150808000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Negate) in the maindeck to support his removal-light deck. 
 

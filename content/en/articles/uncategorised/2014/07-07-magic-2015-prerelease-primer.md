@@ -111,79 +111,32 @@ When you picked your box you chose a specific color, and that color matches up w
 
 Let's say you take that color, knowing it's a good choice, and you lay the creatures out in mana cost order. You can see an example (from **Magic* 2014*) in the decklist below by clicking the Stats tab:
 
-#### Creature Mana Curve
-
-##### 
-
- ![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (11)
-
-1 [Soulmender](https://web.archive.org/web/20140707000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoulmender%5D) 1 [Angelic Wall](https://web.archive.org/web/20140707000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAngelic%5D+%5BWall%5D) 1 [Capashen Knight](https://web.archive.org/web/20140707000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCapashen%5D+%5BKnight%5D) 1 [Imposing Sovereign](https://web.archive.org/web/20140707000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BImposing%5D+%5BSovereign%5D) 1 [Sentinel Sliver](https://web.archive.org/web/20140707000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSentinel%5D+%5BSliver%5D) 1 [Banisher Priest](https://web.archive.org/web/20140707000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBanisher%5D+%5BPriest%5D) 1 [Ajani's Chosen](https://web.archive.org/web/20140707000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAjani%5D+%5BChosen%5D) 1 [Charging Griffin](https://web.archive.org/web/20140707000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCharging%5D+%5BGriffin%5D) 1 [Pillarfield Ox](https://web.archive.org/web/20140707000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPillarfield%5D+%5BOx%5D) 1 [Dawnstrike Paladin](https://web.archive.org/web/20140707000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDawnstrike%5D+%5BPaladin%5D) 1 [Stonehorn Chanter](https://web.archive.org/web/20140707000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStonehorn%5D+%5BChanter%5D) 
-
-11 Cards 
-
-##### White (11)
-
-1 [Soulmender](https://web.archive.org/web/20140707000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoulmender%5D) 1 [Angelic Wall](https://web.archive.org/web/20140707000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAngelic%5D+%5BWall%5D) 1 [Capashen Knight](https://web.archive.org/web/20140707000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCapashen%5D+%5BKnight%5D) 1 [Imposing Sovereign](https://web.archive.org/web/20140707000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BImposing%5D+%5BSovereign%5D) 1 [Sentinel Sliver](https://web.archive.org/web/20140707000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSentinel%5D+%5BSliver%5D) 1 [Banisher Priest](https://web.archive.org/web/20140707000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBanisher%5D+%5BPriest%5D) 1 [Ajani's Chosen](https://web.archive.org/web/20140707000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAjani%5D+%5BChosen%5D) 1 [Charging Griffin](https://web.archive.org/web/20140707000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCharging%5D+%5BGriffin%5D) 1 [Pillarfield Ox](https://web.archive.org/web/20140707000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPillarfield%5D+%5BOx%5D) 1 [Dawnstrike Paladin](https://web.archive.org/web/20140707000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDawnstrike%5D+%5BPaladin%5D) 1 [Stonehorn Chanter](https://web.archive.org/web/20140707000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStonehorn%5D+%5BChanter%5D) 
-
-11 Cards 
-
-##### 1 (1)
-
-1 [Soulmender](https://web.archive.org/web/20140707000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoulmender%5D) 
-
-##### 2 (4)
-
-1 [Angelic Wall](https://web.archive.org/web/20140707000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAngelic%5D+%5BWall%5D) 1 [Capashen Knight](https://web.archive.org/web/20140707000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCapashen%5D+%5BKnight%5D) 1 [Imposing Sovereign](https://web.archive.org/web/20140707000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BImposing%5D+%5BSovereign%5D) 1 [Sentinel Sliver](https://web.archive.org/web/20140707000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSentinel%5D+%5BSliver%5D) 
-
-##### 3 (1)
-
-1 [Banisher Priest](https://web.archive.org/web/20140707000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBanisher%5D+%5BPriest%5D) 
-
-##### 4 (3)
-
-1 [Ajani's Chosen](https://web.archive.org/web/20140707000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAjani%5D+%5BChosen%5D) 1 [Charging Griffin](https://web.archive.org/web/20140707000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCharging%5D+%5BGriffin%5D) 1 [Pillarfield Ox](https://web.archive.org/web/20140707000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPillarfield%5D+%5BOx%5D) 
-
-##### 5 (1)
-
-1 [Dawnstrike Paladin](https://web.archive.org/web/20140707000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDawnstrike%5D+%5BPaladin%5D) 
-
-##### 6 (1)
-
-1 [Stonehorn Chanter](https://web.archive.org/web/20140707000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStonehorn%5D+%5BChanter%5D) 
-
-11 Cards 
-
-##### Common (7)
-
-1 [Soulmender](https://web.archive.org/web/20140707000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoulmender%5D) 1 [Angelic Wall](https://web.archive.org/web/20140707000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAngelic%5D+%5BWall%5D) 1 [Capashen Knight](https://web.archive.org/web/20140707000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCapashen%5D+%5BKnight%5D) 1 [Sentinel Sliver](https://web.archive.org/web/20140707000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSentinel%5D+%5BSliver%5D) 1 [Charging Griffin](https://web.archive.org/web/20140707000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCharging%5D+%5BGriffin%5D) 1 [Pillarfield Ox](https://web.archive.org/web/20140707000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPillarfield%5D+%5BOx%5D) 1 [Dawnstrike Paladin](https://web.archive.org/web/20140707000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDawnstrike%5D+%5BPaladin%5D) 
-
-##### Uncommon (2)
-
-1 [Banisher Priest](https://web.archive.org/web/20140707000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBanisher%5D+%5BPriest%5D) 1 [Stonehorn Chanter](https://web.archive.org/web/20140707000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStonehorn%5D+%5BChanter%5D) 
-
-##### Rare (2)
-
-1 [Imposing Sovereign](https://web.archive.org/web/20140707000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BImposing%5D+%5BSovereign%5D) 1 [Ajani's Chosen](https://web.archive.org/web/20140707000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAjani%5D+%5BChosen%5D) 
-
-11 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Soulmender)
-
-[Deal Another Hand](https://web.archive.org/web/20140707000000/http://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Pillarfield+Ox)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Stonehorn+Chanter)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Banisher+Priest)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Capashen+Knight)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Charging+Griffin)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Dawnstrike+Paladin)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Imposing+Sovereign)
+<section class="archive-deck" data-deck id="creature_mana_curve">
+<h2>Creature Mana Curve</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (11)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (11)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoulmender%5D">Soulmender</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAngelic%5D+%5BWall%5D">Angelic Wall</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCapashen%5D+%5BKnight%5D">Capashen Knight</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BImposing%5D+%5BSovereign%5D">Imposing Sovereign</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSentinel%5D+%5BSliver%5D">Sentinel Sliver</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBanisher%5D+%5BPriest%5D">Banisher Priest</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAjani%5D+%5BChosen%5D">Ajani's Chosen</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCharging%5D+%5BGriffin%5D">Charging Griffin</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPillarfield%5D+%5BOx%5D">Pillarfield Ox</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDawnstrike%5D+%5BPaladin%5D">Dawnstrike Paladin</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStonehorn%5D+%5BChanter%5D">Stonehorn Chanter</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 The next thing you want to do it look for what *complements this color well*. What holes might there be on the "mana curve" of this deck?
 
@@ -191,91 +144,47 @@ Well, if you look at the decklist above, you'll notice that there are pretty big
 
 Another place for cards that complement what you're doing is to look for any spells (as indicated in the Type image under the Stats tab, above) that might help out what you're doing.
 
-#### Mana Curve with Spells
-
-##### 
-
- ![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (13)
-
-1 [Soulmender](https://web.archive.org/web/20140707000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoulmender%5D) 1 [Angelic Wall](https://web.archive.org/web/20140707000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAngelic%5D+%5BWall%5D) 1 [Capashen Knight](https://web.archive.org/web/20140707000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCapashen%5D+%5BKnight%5D) 1 [Imposing Sovereign](https://web.archive.org/web/20140707000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BImposing%5D+%5BSovereign%5D) 1 [Sentinel Sliver](https://web.archive.org/web/20140707000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSentinel%5D+%5BSliver%5D) 1 [Banisher Priest](https://web.archive.org/web/20140707000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBanisher%5D+%5BPriest%5D) 1 [Ajani's Chosen](https://web.archive.org/web/20140707000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAjani%5D+%5BChosen%5D) 1 [Charging Griffin](https://web.archive.org/web/20140707000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCharging%5D+%5BGriffin%5D) 1 [Pillarfield Ox](https://web.archive.org/web/20140707000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPillarfield%5D+%5BOx%5D) 1 [Dawnstrike Paladin](https://web.archive.org/web/20140707000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDawnstrike%5D+%5BPaladin%5D) 1 [Stonehorn Chanter](https://web.archive.org/web/20140707000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStonehorn%5D+%5BChanter%5D) 1 [Scroll Thief](https://web.archive.org/web/20140707000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScroll%5D+%5BThief%5D) 1 [Air Servant](https://web.archive.org/web/20140707000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAir%5D+%5BServant%5D) 
-
-##### Sorcery (2)
-
-1 [Divination](https://web.archive.org/web/20140707000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDivination%5D) 1 [Traumatize](https://web.archive.org/web/20140707000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTraumatize%5D) 
-
-##### Instant (1)
-
-1 [Cancel](https://web.archive.org/web/20140707000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCancel%5D) 
-
-16 Cards 
-
-##### White (11)
-
-1 [Soulmender](https://web.archive.org/web/20140707000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoulmender%5D) 1 [Angelic Wall](https://web.archive.org/web/20140707000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAngelic%5D+%5BWall%5D) 1 [Capashen Knight](https://web.archive.org/web/20140707000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCapashen%5D+%5BKnight%5D) 1 [Imposing Sovereign](https://web.archive.org/web/20140707000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BImposing%5D+%5BSovereign%5D) 1 [Sentinel Sliver](https://web.archive.org/web/20140707000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSentinel%5D+%5BSliver%5D) 1 [Banisher Priest](https://web.archive.org/web/20140707000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBanisher%5D+%5BPriest%5D) 1 [Ajani's Chosen](https://web.archive.org/web/20140707000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAjani%5D+%5BChosen%5D) 1 [Charging Griffin](https://web.archive.org/web/20140707000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCharging%5D+%5BGriffin%5D) 1 [Pillarfield Ox](https://web.archive.org/web/20140707000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPillarfield%5D+%5BOx%5D) 1 [Dawnstrike Paladin](https://web.archive.org/web/20140707000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDawnstrike%5D+%5BPaladin%5D) 1 [Stonehorn Chanter](https://web.archive.org/web/20140707000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStonehorn%5D+%5BChanter%5D) 
-
-##### Blue (5)
-
-1 [Scroll Thief](https://web.archive.org/web/20140707000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScroll%5D+%5BThief%5D) 1 [Air Servant](https://web.archive.org/web/20140707000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAir%5D+%5BServant%5D) 1 [Cancel](https://web.archive.org/web/20140707000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCancel%5D) 1 [Divination](https://web.archive.org/web/20140707000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDivination%5D) 1 [Traumatize](https://web.archive.org/web/20140707000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTraumatize%5D) 
-
-16 Cards 
-
-##### 1 (1)
-
-1 [Soulmender](https://web.archive.org/web/20140707000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoulmender%5D) 
-
-##### 2 (4)
-
-1 [Angelic Wall](https://web.archive.org/web/20140707000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAngelic%5D+%5BWall%5D) 1 [Capashen Knight](https://web.archive.org/web/20140707000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCapashen%5D+%5BKnight%5D) 1 [Imposing Sovereign](https://web.archive.org/web/20140707000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BImposing%5D+%5BSovereign%5D) 1 [Sentinel Sliver](https://web.archive.org/web/20140707000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSentinel%5D+%5BSliver%5D) 
-
-##### 3 (4)
-
-1 [Banisher Priest](https://web.archive.org/web/20140707000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBanisher%5D+%5BPriest%5D) 1 [Scroll Thief](https://web.archive.org/web/20140707000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScroll%5D+%5BThief%5D) 1 [Cancel](https://web.archive.org/web/20140707000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCancel%5D) 1 [Divination](https://web.archive.org/web/20140707000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDivination%5D) 
-
-##### 4 (3)
-
-1 [Ajani's Chosen](https://web.archive.org/web/20140707000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAjani%5D+%5BChosen%5D) 1 [Charging Griffin](https://web.archive.org/web/20140707000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCharging%5D+%5BGriffin%5D) 1 [Pillarfield Ox](https://web.archive.org/web/20140707000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPillarfield%5D+%5BOx%5D) 
-
-##### 5 (3)
-
-1 [Dawnstrike Paladin](https://web.archive.org/web/20140707000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDawnstrike%5D+%5BPaladin%5D) 1 [Air Servant](https://web.archive.org/web/20140707000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAir%5D+%5BServant%5D) 1 [Traumatize](https://web.archive.org/web/20140707000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTraumatize%5D) 
-
-##### 6 (1)
-
-1 [Stonehorn Chanter](https://web.archive.org/web/20140707000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStonehorn%5D+%5BChanter%5D) 
-
-16 Cards 
-
-##### Common (10)
-
-1 [Soulmender](https://web.archive.org/web/20140707000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoulmender%5D) 1 [Angelic Wall](https://web.archive.org/web/20140707000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAngelic%5D+%5BWall%5D) 1 [Capashen Knight](https://web.archive.org/web/20140707000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCapashen%5D+%5BKnight%5D) 1 [Sentinel Sliver](https://web.archive.org/web/20140707000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSentinel%5D+%5BSliver%5D) 1 [Charging Griffin](https://web.archive.org/web/20140707000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCharging%5D+%5BGriffin%5D) 1 [Pillarfield Ox](https://web.archive.org/web/20140707000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPillarfield%5D+%5BOx%5D) 1 [Dawnstrike Paladin](https://web.archive.org/web/20140707000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDawnstrike%5D+%5BPaladin%5D) 1 [Scroll Thief](https://web.archive.org/web/20140707000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScroll%5D+%5BThief%5D) 1 [Cancel](https://web.archive.org/web/20140707000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCancel%5D) 1 [Divination](https://web.archive.org/web/20140707000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDivination%5D) 
-
-##### Uncommon (3)
-
-1 [Banisher Priest](https://web.archive.org/web/20140707000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBanisher%5D+%5BPriest%5D) 1 [Stonehorn Chanter](https://web.archive.org/web/20140707000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStonehorn%5D+%5BChanter%5D) 1 [Air Servant](https://web.archive.org/web/20140707000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAir%5D+%5BServant%5D) 
-
-##### Rare (3)
-
-1 [Imposing Sovereign](https://web.archive.org/web/20140707000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BImposing%5D+%5BSovereign%5D) 1 [Ajani's Chosen](https://web.archive.org/web/20140707000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAjani%5D+%5BChosen%5D) 1 [Traumatize](https://web.archive.org/web/20140707000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTraumatize%5D) 
-
-16 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Soulmender)
-
-[Deal Another Hand](https://web.archive.org/web/20140707000000/http://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Pillarfield+Ox)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Divination)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Sentinel+Sliver)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Charging+Griffin)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Imposing+Sovereign)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Cancel)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Air+Servant)
+<section class="archive-deck" data-deck id="mana_curve_with_spells">
+<h2>Mana Curve with Spells</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (16)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (13)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoulmender%5D">Soulmender</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAngelic%5D+%5BWall%5D">Angelic Wall</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCapashen%5D+%5BKnight%5D">Capashen Knight</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BImposing%5D+%5BSovereign%5D">Imposing Sovereign</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSentinel%5D+%5BSliver%5D">Sentinel Sliver</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBanisher%5D+%5BPriest%5D">Banisher Priest</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAjani%5D+%5BChosen%5D">Ajani's Chosen</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCharging%5D+%5BGriffin%5D">Charging Griffin</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPillarfield%5D+%5BOx%5D">Pillarfield Ox</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDawnstrike%5D+%5BPaladin%5D">Dawnstrike Paladin</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStonehorn%5D+%5BChanter%5D">Stonehorn Chanter</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScroll%5D+%5BThief%5D">Scroll Thief</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAir%5D+%5BServant%5D">Air Servant</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (2)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDivination%5D">Divination</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTraumatize%5D">Traumatize</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (1)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCancel%5D">Cancel</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 For example, destroying your opponent's creatures is a really important thing to do in Sealed Deck. Red typically gets "burn" spells that deal damage and black gets straight-up removal spells, so that might help you fill in gaps in your white, blue, or green deck.
 

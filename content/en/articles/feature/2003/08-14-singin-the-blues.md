@@ -85,97 +85,56 @@ This deck is centered around one of the most interesting blue creatures to come 
 
 [Standstill](https://web.archive.org/web/20030814000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Standstill) has an odd effect on people. They're terrified of it. Not everyone is, of course. Some will do the correct thing and immediately cast a spell to break it. But others will wait. For a long, long time. I can't imagine why. Any deck that plops down a [Standstill](https://web.archive.org/web/20030814000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Standstill) without having anything on the table except Islands clearly isn't eager to break the [Standstill](https://web.archive.org/web/20030814000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Standstill) itself. So that player isn't going to give away any cards. Meanwhile, the blue deck's pilot is holding a full grip of seven cards, so giving that player three more isn't going to have a game-breaking impact. But handing your opponent three cards just feels like the wrong play, so both people settle down. There are two actions that don't affect [Standstill](https://web.archive.org/web/20030814000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Standstill), and those are the only two actions the Cognivorian wants to do: play lands, and cycle instants. By the time you have enough lands to drop the [Cognivore](https://web.archive.org/web/20030814000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cognivore), the monster will have a power and toughness well into the teens. You don't care whether you break [Standstill](https://web.archive.org/web/20030814000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Standstill) at that point because you're going to deal lethal damage in just two—and perhaps only one—attack. After one nerve-wracking turn praying your opponent has no answer to Very Large [Cognivore](https://web.archive.org/web/20030814000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cognivore) #1, you dump as many more instants as you can into your graveyard ([Mental Note](https://web.archive.org/web/20030814000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mental+Note) can be crazy at this point) and go for the throat.
 
-#### Instant Nothing
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (4)
-
-4 [Cognivore](https://web.archive.org/web/20030814000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCognivore%5D) 
-
-##### Instant (24)
-
-4 [Backslide](https://web.archive.org/web/20030814000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBackslide%5D) 2 [Boomerang](https://web.archive.org/web/20030814000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBoomerang%5D) 2 [Circular Logic](https://web.archive.org/web/20030814000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCircular%5D+%5BLogic%5D) 4 [Complicate](https://web.archive.org/web/20030814000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BComplicate%5D) 4 [Mage's Guile](https://web.archive.org/web/20030814000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMage%5D+%5BGuile%5D) 4 [Mana Leak](https://web.archive.org/web/20030814000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMana%5D+%5BLeak%5D) 4 [Mental Note](https://web.archive.org/web/20030814000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMental%5D+%5BNote%5D) 
-
-##### Enchantment (4)
-
-4 [Standstill](https://web.archive.org/web/20030814000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStandstill%5D) 
-
-##### Land (24)
-
-13 [Island](https://web.archive.org/web/20030814000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 3 [Cephalid Coliseum](https://web.archive.org/web/20030814000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCephalid%5D+%5BColiseum%5D) 3 [Flooded Strand](https://web.archive.org/web/20030814000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlooded%5D+%5BStrand%5D) 4 [Lonely Sandbar](https://web.archive.org/web/20030814000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLonely%5D+%5BSandbar%5D) 1 [Temple of the False God](https://web.archive.org/web/20030814000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTemple%5D+%5Bof%5D+%5Bthe%5D+%5BFalse%5D+%5BGod%5D) 
-
-##### Other (4)
-
-4 Aether Burst 
-
-60 Cards 
-
-##### Blue (32)
-
-4 [Cognivore](https://web.archive.org/web/20030814000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCognivore%5D) 4 [Backslide](https://web.archive.org/web/20030814000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBackslide%5D) 2 [Boomerang](https://web.archive.org/web/20030814000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBoomerang%5D) 2 [Circular Logic](https://web.archive.org/web/20030814000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCircular%5D+%5BLogic%5D) 4 [Complicate](https://web.archive.org/web/20030814000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BComplicate%5D) 4 [Mage's Guile](https://web.archive.org/web/20030814000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMage%5D+%5BGuile%5D) 4 [Mana Leak](https://web.archive.org/web/20030814000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMana%5D+%5BLeak%5D) 4 [Mental Note](https://web.archive.org/web/20030814000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMental%5D+%5BNote%5D) 4 [Standstill](https://web.archive.org/web/20030814000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStandstill%5D) 
-
-##### Colorless (28)
-
-13 [Island](https://web.archive.org/web/20030814000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 3 [Cephalid Coliseum](https://web.archive.org/web/20030814000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCephalid%5D+%5BColiseum%5D) 3 [Flooded Strand](https://web.archive.org/web/20030814000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlooded%5D+%5BStrand%5D) 4 [Lonely Sandbar](https://web.archive.org/web/20030814000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLonely%5D+%5BSandbar%5D) 1 [Temple of the False God](https://web.archive.org/web/20030814000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTemple%5D+%5Bof%5D+%5Bthe%5D+%5BFalse%5D+%5BGod%5D) 4 Aether Burst 
-
-60 Cards 
-
-##### 1 (4)
-
-4 [Mental Note](https://web.archive.org/web/20030814000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMental%5D+%5BNote%5D) 
-
-##### 2 (18)
-
-4 [Backslide](https://web.archive.org/web/20030814000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBackslide%5D) 2 [Boomerang](https://web.archive.org/web/20030814000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBoomerang%5D) 4 [Mage's Guile](https://web.archive.org/web/20030814000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMage%5D+%5BGuile%5D) 4 [Mana Leak](https://web.archive.org/web/20030814000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMana%5D+%5BLeak%5D) 4 [Standstill](https://web.archive.org/web/20030814000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStandstill%5D) 
-
-##### 3 (6)
-
-2 [Circular Logic](https://web.archive.org/web/20030814000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCircular%5D+%5BLogic%5D) 4 [Complicate](https://web.archive.org/web/20030814000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BComplicate%5D) 
-
-##### 8 (4)
-
-4 [Cognivore](https://web.archive.org/web/20030814000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCognivore%5D) 
-
-32 Cards 
-
-##### Common (37)
-
-13 [Island](https://web.archive.org/web/20030814000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 4 Aether Burst 4 [Backslide](https://web.archive.org/web/20030814000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBackslide%5D) 2 [Boomerang](https://web.archive.org/web/20030814000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBoomerang%5D) 2 [Circular Logic](https://web.archive.org/web/20030814000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCircular%5D+%5BLogic%5D) 4 [Mage's Guile](https://web.archive.org/web/20030814000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMage%5D+%5BGuile%5D) 4 [Mana Leak](https://web.archive.org/web/20030814000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMana%5D+%5BLeak%5D) 4 [Mental Note](https://web.archive.org/web/20030814000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMental%5D+%5BNote%5D) 
-
-##### Uncommon (13)
-
-4 [Lonely Sandbar](https://web.archive.org/web/20030814000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLonely%5D+%5BSandbar%5D) 1 [Temple of the False God](https://web.archive.org/web/20030814000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTemple%5D+%5Bof%5D+%5Bthe%5D+%5BFalse%5D+%5BGod%5D) 4 [Complicate](https://web.archive.org/web/20030814000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BComplicate%5D) 4 [Standstill](https://web.archive.org/web/20030814000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStandstill%5D) 
-
-##### Rare (4)
-
-4 [Cognivore](https://web.archive.org/web/20030814000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCognivore%5D) 
-
-##### Mythic (6)
-
-3 [Cephalid Coliseum](https://web.archive.org/web/20030814000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCephalid%5D+%5BColiseum%5D) 3 [Flooded Strand](https://web.archive.org/web/20030814000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlooded%5D+%5BStrand%5D) 
-
-60 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-
-[Deal Another Hand](https://web.archive.org/web/20030814000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Complicate)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Complicate)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mana+Leak)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Backslide)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mage%27s+Guile)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mental+Note)
-
-a:15:{i:0;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Island";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"13";}i:1;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Cephalid Coliseum";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"3";}i:2;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Flooded Strand";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"3";}i:3;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Lonely Sandbar";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";}i:4;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:23:"Temple of the False God";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";}i:5;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Cognivore";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:6;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":0:{}s:4:"type";s:5:"Other";s:10:"deck\_count";s:1:"4";}i:7;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Backslide";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";}i:8;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Boomerang";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"2";}i:9;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Circular Logic";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"2";}i:10;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Complicate";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";}i:11;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Mage's Guile";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";}i:12;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Mana Leak";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";}i:13;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Mental Note";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";}i:14;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Standstill";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"4";}} 
+<section class="archive-deck" data-deck id="instant_nothing">
+<h2>Instant Nothing</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCognivore%5D">Cognivore</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (24)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBackslide%5D">Backslide</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBoomerang%5D">Boomerang</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCircular%5D+%5BLogic%5D">Circular Logic</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BComplicate%5D">Complicate</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMage%5D+%5BGuile%5D">Mage's Guile</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMana%5D+%5BLeak%5D">Mana Leak</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMental%5D+%5BNote%5D">Mental Note</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStandstill%5D">Standstill</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (24)</h4>
+<ul>
+<li data-quantity="13"><span class="archive-deck-quantity">13</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D">Island</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCephalid%5D+%5BColiseum%5D">Cephalid Coliseum</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlooded%5D+%5BStrand%5D">Flooded Strand</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLonely%5D+%5BSandbar%5D">Lonely Sandbar</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTemple%5D+%5Bof%5D+%5Bthe%5D+%5BFalse%5D+%5BGod%5D">Temple of the False God</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Other (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Aether+Burst">Aether Burst</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 ### ![Coastal Piracy](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Coastal+Piracy)
 
@@ -187,85 +146,49 @@ The idea behind this deck is very, very simple. Play unblockable creatures. Atta
 
 I can't figure out whether or not to label this a LITE! deck. The only rare it's got is the *Eighth Edition* [Coastal Piracy](https://web.archive.org/web/20030814000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Coastal+Piracy) (arguably the most vital card in the deck)—but [Coastal Piracy](https://web.archive.org/web/20030814000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Coastal+Piracy) was merely uncommon in *Mercadian Masques!* Does that make the card any easier to come by today? Beats me. I guess this deck is Litelike.
 
-#### Curious Pirates
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (26)
-
-3 [Cephalid Inkshrouder](https://web.archive.org/web/20030814000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCephalid%5D+%5BInkshrouder%5D) 3 [Escape Artist](https://web.archive.org/web/20030814000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEscape%5D+%5BArtist%5D) 4 [Hapless Researcher](https://web.archive.org/web/20030814000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHapless%5D+%5BResearcher%5D) 3 [Phantom Warrior](https://web.archive.org/web/20030814000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPhantom%5D+%5BWarrior%5D) 4 [Sage Owl](https://web.archive.org/web/20030814000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSage%5D+%5BOwl%5D) 4 [Spiketail Hatchling](https://web.archive.org/web/20030814000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpiketail%5D+%5BHatchling%5D) 2 [Thought Nibbler](https://web.archive.org/web/20030814000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThought%5D+%5BNibbler%5D) 3 [Wormfang Drake](https://web.archive.org/web/20030814000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWormfang%5D+%5BDrake%5D) 
-
-##### Enchantment (8)
-
-4 [Coastal Piracy](https://web.archive.org/web/20030814000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCoastal%5D+%5BPiracy%5D) 4 [Curiosity](https://web.archive.org/web/20030814000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCuriosity%5D) 
-
-##### Land (22)
-
-18 [Island](https://web.archive.org/web/20030814000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 4 [Lonely Sandbar](https://web.archive.org/web/20030814000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLonely%5D+%5BSandbar%5D) 
-
-##### Other (4)
-
-4 Aether Burst 
-
-60 Cards 
-
-##### Blue (34)
-
-3 [Cephalid Inkshrouder](https://web.archive.org/web/20030814000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCephalid%5D+%5BInkshrouder%5D) 3 [Escape Artist](https://web.archive.org/web/20030814000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEscape%5D+%5BArtist%5D) 4 [Hapless Researcher](https://web.archive.org/web/20030814000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHapless%5D+%5BResearcher%5D) 3 [Phantom Warrior](https://web.archive.org/web/20030814000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPhantom%5D+%5BWarrior%5D) 4 [Sage Owl](https://web.archive.org/web/20030814000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSage%5D+%5BOwl%5D) 4 [Spiketail Hatchling](https://web.archive.org/web/20030814000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpiketail%5D+%5BHatchling%5D) 2 [Thought Nibbler](https://web.archive.org/web/20030814000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThought%5D+%5BNibbler%5D) 3 [Wormfang Drake](https://web.archive.org/web/20030814000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWormfang%5D+%5BDrake%5D) 4 [Coastal Piracy](https://web.archive.org/web/20030814000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCoastal%5D+%5BPiracy%5D) 4 [Curiosity](https://web.archive.org/web/20030814000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCuriosity%5D) 
-
-##### Colorless (26)
-
-18 [Island](https://web.archive.org/web/20030814000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 4 [Lonely Sandbar](https://web.archive.org/web/20030814000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLonely%5D+%5BSandbar%5D) 4 Aether Burst 
-
-60 Cards 
-
-##### 1 (10)
-
-4 [Hapless Researcher](https://web.archive.org/web/20030814000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHapless%5D+%5BResearcher%5D) 2 [Thought Nibbler](https://web.archive.org/web/20030814000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThought%5D+%5BNibbler%5D) 4 [Curiosity](https://web.archive.org/web/20030814000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCuriosity%5D) 
-
-##### 2 (11)
-
-3 [Escape Artist](https://web.archive.org/web/20030814000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEscape%5D+%5BArtist%5D) 4 [Sage Owl](https://web.archive.org/web/20030814000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSage%5D+%5BOwl%5D) 4 [Spiketail Hatchling](https://web.archive.org/web/20030814000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpiketail%5D+%5BHatchling%5D) 
-
-##### 3 (9)
-
-3 [Cephalid Inkshrouder](https://web.archive.org/web/20030814000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCephalid%5D+%5BInkshrouder%5D) 3 [Phantom Warrior](https://web.archive.org/web/20030814000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPhantom%5D+%5BWarrior%5D) 3 [Wormfang Drake](https://web.archive.org/web/20030814000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWormfang%5D+%5BDrake%5D) 
-
-##### 4 (4)
-
-4 [Coastal Piracy](https://web.archive.org/web/20030814000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCoastal%5D+%5BPiracy%5D) 
-
-34 Cards 
-
-##### Common (41)
-
-18 [Island](https://web.archive.org/web/20030814000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 3 [Escape Artist](https://web.archive.org/web/20030814000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEscape%5D+%5BArtist%5D) 4 [Hapless Researcher](https://web.archive.org/web/20030814000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHapless%5D+%5BResearcher%5D) 3 [Phantom Warrior](https://web.archive.org/web/20030814000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPhantom%5D+%5BWarrior%5D) 4 [Sage Owl](https://web.archive.org/web/20030814000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSage%5D+%5BOwl%5D) 2 [Thought Nibbler](https://web.archive.org/web/20030814000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThought%5D+%5BNibbler%5D) 3 [Wormfang Drake](https://web.archive.org/web/20030814000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWormfang%5D+%5BDrake%5D) 4 Aether Burst 
-
-##### Uncommon (19)
-
-4 [Lonely Sandbar](https://web.archive.org/web/20030814000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLonely%5D+%5BSandbar%5D) 3 [Cephalid Inkshrouder](https://web.archive.org/web/20030814000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCephalid%5D+%5BInkshrouder%5D) 4 [Spiketail Hatchling](https://web.archive.org/web/20030814000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpiketail%5D+%5BHatchling%5D) 4 [Coastal Piracy](https://web.archive.org/web/20030814000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCoastal%5D+%5BPiracy%5D) 4 [Curiosity](https://web.archive.org/web/20030814000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCuriosity%5D) 
-
-60 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-
-[Deal Another Hand](https://web.archive.org/web/20030814000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Escape+Artist)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Sage+Owl)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Hapless+Researcher)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Curiosity)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Cephalid+Inkshrouder)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-
-a:13:{i:0;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Island";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"18";}i:1;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Lonely Sandbar";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";}i:2;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Cephalid Inkshrouder";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";}i:3;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Escape Artist";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";}i:4;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Hapless Researcher";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:5;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Phantom Warrior";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";}i:6;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Sage Owl";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:7;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Spiketail Hatchling";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:8;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Thought Nibbler";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";}i:9;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Wormfang Drake";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";}i:10;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":0:{}s:4:"type";s:5:"Other";s:10:"deck\_count";s:1:"4";}i:11;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Coastal Piracy";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"4";}i:12;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Curiosity";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"4";}} 
+<section class="archive-deck" data-deck id="curious_pirates">
+<h2>Curious Pirates</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (26)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCephalid%5D+%5BInkshrouder%5D">Cephalid Inkshrouder</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEscape%5D+%5BArtist%5D">Escape Artist</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHapless%5D+%5BResearcher%5D">Hapless Researcher</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPhantom%5D+%5BWarrior%5D">Phantom Warrior</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSage%5D+%5BOwl%5D">Sage Owl</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpiketail%5D+%5BHatchling%5D">Spiketail Hatchling</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThought%5D+%5BNibbler%5D">Thought Nibbler</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWormfang%5D+%5BDrake%5D">Wormfang Drake</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (8)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCoastal%5D+%5BPiracy%5D">Coastal Piracy</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCuriosity%5D">Curiosity</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (22)</h4>
+<ul>
+<li data-quantity="18"><span class="archive-deck-quantity">18</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D">Island</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLonely%5D+%5BSandbar%5D">Lonely Sandbar</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Other (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Aether+Burst">Aether Burst</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 It's unclear to me how [Coastal Piracy](https://web.archive.org/web/20030814000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Coastal+Piracy) is the global [Curiosity](https://web.archive.org/web/20030814000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Curiosity). There seems to be a bit of a flavor disconnect there. But maybe that explains why pirates are always raiding and looting and pillaging—they're just curious about other cultures.
 
@@ -277,85 +200,42 @@ This week's final deck is a Wizard deck. And I mean it has 24 lands and 36 Wizar
 
 [Voidmage Prodigy](https://web.archive.org/web/20030814000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Voidmage+Prodigy) is controversial because of that art. I mean, seriously, let's talk about Kai's pants . . . or not. No, those two choices make waves because they turn all your Wizards into [Counterspell](https://web.archive.org/web/20030814000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Counterspell)s and [Force Spike](https://web.archive.org/web/20030814000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Force+Spike)s, respectively. (And you thought those weren't in the Standard environment anymore.) That can become very frustrating very quickly. I've had casual players online concede to me the moment my [Patron Wizard](https://web.archive.org/web/20030814000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Patron+Wizard) hit the table. They abandoned the game because it was no longer fun to them. The uberwizards aren't the focus of the deck; they're a way to take advantage of the abundant Wizard resources the deck has and to make sure nothing horribly bad happens that would make you lose. (Except cycled [Slice and Dice](https://web.archive.org/web/20030814000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Slice+and+Dice). That'll end your game right quick.) So while the Prodigy and the Patron are intended as support for the goofier Wizards, they have the unfortunate tendency to completely lock down a game and turn it into a slog through the mud. (“I cast [Wild Mongrel](https://web.archive.org/web/20030814000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wild+Mongrel).” “I tap a Wizard.” “I pay ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless1.gif).” “I tap a Wizard.” “I pay ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless1.gif).” “I tap a Wizard” “I pay ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless1.gif).” \*yawn\* “I tap a Wizard.” “I pay ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless1.gif).” “I sacrifice [Hapless Researcher](https://web.archive.org/web/20030814000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hapless+Researcher) to counter it.” Who wants to play that game?) How many Prodigies and Patrons you want to play with is up to your style and what you play group will tolerate. Oddly, explaining that the Patron is just buying time until [Supreme Inquisitor](https://web.archive.org/web/20030814000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Supreme+Inquisitor) comes down doesn't make anyone any happier. 
 
-#### Inquiring Minds
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (36)
-
-2 [Archivist](https://web.archive.org/web/20030814000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArchivist%5D) 4 [Crafty Pathmage](https://web.archive.org/web/20030814000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrafty%5D+%5BPathmage%5D) 4 [Echo Tracer](https://web.archive.org/web/20030814000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEcho%5D+%5BTracer%5D) 4 [Hapless Researcher](https://web.archive.org/web/20030814000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHapless%5D+%5BResearcher%5D) 1 [Information Dealer](https://web.archive.org/web/20030814000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInformation%5D+%5BDealer%5D) 2 [Patron Wizard](https://web.archive.org/web/20030814000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPatron%5D+%5BWizard%5D) 4 [Raven Guild Master](https://web.archive.org/web/20030814000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRaven%5D+%5BGuild%5D+%5BMaster%5D) 2 [Riptide Director](https://web.archive.org/web/20030814000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRiptide%5D+%5BDirector%5D) 3 [Riptide Entrancer](https://web.archive.org/web/20030814000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRiptide%5D+%5BEntrancer%5D) 4 [Supreme Inquisitor](https://web.archive.org/web/20030814000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSupreme%5D+%5BInquisitor%5D) 1 [Temporal Adept](https://web.archive.org/web/20030814000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTemporal%5D+%5BAdept%5D) 2 [Voidmage Prodigy](https://web.archive.org/web/20030814000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVoidmage%5D+%5BProdigy%5D) 3 [Willbender](https://web.archive.org/web/20030814000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWillbender%5D) 
-
-##### Land (24)
-
-17 [Island](https://web.archive.org/web/20030814000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 4 [Lonely Sandbar](https://web.archive.org/web/20030814000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLonely%5D+%5BSandbar%5D) 3 [Riptide Laboratory](https://web.archive.org/web/20030814000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRiptide%5D+%5BLaboratory%5D) 
-
-60 Cards 
-
-##### Blue (36)
-
-2 [Archivist](https://web.archive.org/web/20030814000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArchivist%5D) 4 [Crafty Pathmage](https://web.archive.org/web/20030814000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrafty%5D+%5BPathmage%5D) 4 [Echo Tracer](https://web.archive.org/web/20030814000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEcho%5D+%5BTracer%5D) 4 [Hapless Researcher](https://web.archive.org/web/20030814000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHapless%5D+%5BResearcher%5D) 1 [Information Dealer](https://web.archive.org/web/20030814000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInformation%5D+%5BDealer%5D) 2 [Patron Wizard](https://web.archive.org/web/20030814000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPatron%5D+%5BWizard%5D) 4 [Raven Guild Master](https://web.archive.org/web/20030814000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRaven%5D+%5BGuild%5D+%5BMaster%5D) 2 [Riptide Director](https://web.archive.org/web/20030814000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRiptide%5D+%5BDirector%5D) 3 [Riptide Entrancer](https://web.archive.org/web/20030814000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRiptide%5D+%5BEntrancer%5D) 4 [Supreme Inquisitor](https://web.archive.org/web/20030814000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSupreme%5D+%5BInquisitor%5D) 1 [Temporal Adept](https://web.archive.org/web/20030814000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTemporal%5D+%5BAdept%5D) 2 [Voidmage Prodigy](https://web.archive.org/web/20030814000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVoidmage%5D+%5BProdigy%5D) 3 [Willbender](https://web.archive.org/web/20030814000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWillbender%5D) 
-
-##### Colorless (24)
-
-17 [Island](https://web.archive.org/web/20030814000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 4 [Lonely Sandbar](https://web.archive.org/web/20030814000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLonely%5D+%5BSandbar%5D) 3 [Riptide Laboratory](https://web.archive.org/web/20030814000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRiptide%5D+%5BLaboratory%5D) 
-
-60 Cards 
-
-##### 1 (4)
-
-4 [Hapless Researcher](https://web.archive.org/web/20030814000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHapless%5D+%5BResearcher%5D) 
-
-##### 2 (6)
-
-1 [Information Dealer](https://web.archive.org/web/20030814000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInformation%5D+%5BDealer%5D) 2 [Voidmage Prodigy](https://web.archive.org/web/20030814000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVoidmage%5D+%5BProdigy%5D) 3 [Willbender](https://web.archive.org/web/20030814000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWillbender%5D) 
-
-##### 3 (18)
-
-4 [Crafty Pathmage](https://web.archive.org/web/20030814000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrafty%5D+%5BPathmage%5D) 4 [Echo Tracer](https://web.archive.org/web/20030814000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEcho%5D+%5BTracer%5D) 2 [Patron Wizard](https://web.archive.org/web/20030814000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPatron%5D+%5BWizard%5D) 4 [Raven Guild Master](https://web.archive.org/web/20030814000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRaven%5D+%5BGuild%5D+%5BMaster%5D) 3 [Riptide Entrancer](https://web.archive.org/web/20030814000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRiptide%5D+%5BEntrancer%5D) 1 [Temporal Adept](https://web.archive.org/web/20030814000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTemporal%5D+%5BAdept%5D) 
-
-##### 4 (4)
-
-2 [Archivist](https://web.archive.org/web/20030814000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArchivist%5D) 2 [Riptide Director](https://web.archive.org/web/20030814000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRiptide%5D+%5BDirector%5D) 
-
-##### 5 (4)
-
-4 [Supreme Inquisitor](https://web.archive.org/web/20030814000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSupreme%5D+%5BInquisitor%5D) 
-
-36 Cards 
-
-##### Common (32)
-
-17 [Island](https://web.archive.org/web/20030814000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 4 [Crafty Pathmage](https://web.archive.org/web/20030814000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrafty%5D+%5BPathmage%5D) 4 [Echo Tracer](https://web.archive.org/web/20030814000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEcho%5D+%5BTracer%5D) 4 [Hapless Researcher](https://web.archive.org/web/20030814000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHapless%5D+%5BResearcher%5D) 1 [Information Dealer](https://web.archive.org/web/20030814000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInformation%5D+%5BDealer%5D) 2 [Voidmage Prodigy](https://web.archive.org/web/20030814000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVoidmage%5D+%5BProdigy%5D) 
-
-##### Uncommon (7)
-
-4 [Lonely Sandbar](https://web.archive.org/web/20030814000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLonely%5D+%5BSandbar%5D) 3 [Willbender](https://web.archive.org/web/20030814000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWillbender%5D) 
-
-##### Rare (21)
-
-3 [Riptide Laboratory](https://web.archive.org/web/20030814000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRiptide%5D+%5BLaboratory%5D) 2 [Archivist](https://web.archive.org/web/20030814000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArchivist%5D) 2 [Patron Wizard](https://web.archive.org/web/20030814000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPatron%5D+%5BWizard%5D) 4 [Raven Guild Master](https://web.archive.org/web/20030814000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRaven%5D+%5BGuild%5D+%5BMaster%5D) 2 [Riptide Director](https://web.archive.org/web/20030814000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRiptide%5D+%5BDirector%5D) 3 [Riptide Entrancer](https://web.archive.org/web/20030814000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRiptide%5D+%5BEntrancer%5D) 4 [Supreme Inquisitor](https://web.archive.org/web/20030814000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSupreme%5D+%5BInquisitor%5D) 1 [Temporal Adept](https://web.archive.org/web/20030814000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTemporal%5D+%5BAdept%5D) 
-
-60 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-
-[Deal Another Hand](https://web.archive.org/web/20030814000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Raven+Guild+Master)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Willbender)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Lonely+Sandbar)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Hapless+Researcher)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-
-a:16:{i:0;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Island";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"17";}i:1;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Lonely Sandbar";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";}i:2;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Riptide Laboratory";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"3";}i:3;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Archivist";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";}i:4;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Crafty Pathmage";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:5;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Echo Tracer";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:6;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Hapless Researcher";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:7;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Information Dealer";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:8;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Patron Wizard";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";}i:9;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Raven Guild Master";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:10;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Riptide Director";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";}i:11;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Riptide Entrancer";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";}i:12;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Supreme Inquisitor";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:13;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Temporal Adept";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:14;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Voidmage Prodigy";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";}i:15;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Willbender";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";}} 
+<section class="archive-deck" data-deck id="inquiring_minds">
+<h2>Inquiring Minds</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (36)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArchivist%5D">Archivist</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrafty%5D+%5BPathmage%5D">Crafty Pathmage</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEcho%5D+%5BTracer%5D">Echo Tracer</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHapless%5D+%5BResearcher%5D">Hapless Researcher</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInformation%5D+%5BDealer%5D">Information Dealer</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPatron%5D+%5BWizard%5D">Patron Wizard</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRaven%5D+%5BGuild%5D+%5BMaster%5D">Raven Guild Master</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRiptide%5D+%5BDirector%5D">Riptide Director</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRiptide%5D+%5BEntrancer%5D">Riptide Entrancer</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSupreme%5D+%5BInquisitor%5D">Supreme Inquisitor</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTemporal%5D+%5BAdept%5D">Temporal Adept</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVoidmage%5D+%5BProdigy%5D">Voidmage Prodigy</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWillbender%5D">Willbender</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (24)</h4>
+<ul>
+<li data-quantity="17"><span class="archive-deck-quantity">17</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D">Island</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLonely%5D+%5BSandbar%5D">Lonely Sandbar</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRiptide%5D+%5BLaboratory%5D">Riptide Laboratory</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 One great thing about the deck is its variety of morph creatures. Everyone expects [Echo Tracer](https://web.archive.org/web/20030814000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Echo+Tracer) and [Willbender](https://web.archive.org/web/20030814000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Willbender), but the [Voidmage Prodigy](https://web.archive.org/web/20030814000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Voidmage%2BProdigy), [Riptide Entrancer](https://web.archive.org/web/20030814000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Riptide%2BEntrancer), and [Raven Guild Master](https://web.archive.org/web/20030814000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Raven+Guild+Master) (even though it's usually better to play it face up) will surprise people. And, of course, *nobody expects the Supreme Inquisition!*
 

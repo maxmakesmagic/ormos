@@ -135,105 +135,53 @@ To round off the deck, I added a couple of quirky creatures that force discard o
 
 <table><tbody><tr><td><div><div><a href="https://web.archive.org/web/20090408000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Needle+Specter"><img alt="" src="https://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Needle+Specter"></a></div></div></td><td><div><div><a href="https://web.archive.org/web/20090408000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ghastlord+of+Fugue"><img alt="" src="https://gatherer.wizards.com/Handlers/Image.ashx?type=card&amp;name=Ghastlord+of+Fugue"></a></div></div></td></tr></tbody></table>
 
-#### New York Nyx
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (23)
-
-4 [Nyxathid](https://web.archive.org/web/20090408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNyxathid%5D) 4 [Sedraxis Specter](https://web.archive.org/web/20090408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSedraxis%5D+%5BSpecter%5D) 4 [Academy Researchers](https://web.archive.org/web/20090408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAcademy%5D+%5BResearchers%5D) 4 [Cunning Lethemancer](https://web.archive.org/web/20090408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCunning%5D+%5BLethemancer%5D) 3 [Shambling Remains](https://web.archive.org/web/20090408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShambling%5D+%5BRemains%5D) 2 [Needle Specter](https://web.archive.org/web/20090408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNeedle%5D+%5BSpecter%5D) 1 [Kederekt Leviathan](https://web.archive.org/web/20090408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKederekt%5D+%5BLeviathan%5D) 1 [Ghastlord of Fugue](https://web.archive.org/web/20090408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGhastlord%5D+%5Bof%5D+%5BFugue%5D) 
-
-##### Instant (5)
-
-4 [Grixis Charm](https://web.archive.org/web/20090408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrixis%5D+%5BCharm%5D) 1 [Aura Graft](https://web.archive.org/web/20090408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAura%5D+%5BGraft%5D) 
-
-##### Enchantment (8)
-
-4 [Elder Mastery](https://web.archive.org/web/20090408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElder%5D+%5BMastery%5D) 4 [Helm of the Ghastlord](https://web.archive.org/web/20090408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHelm%5D+%5Bof%5D+%5Bthe%5D+%5BGhastlord%5D) 
-
-##### Land (24)
-
-4 [Vivid Creek](https://web.archive.org/web/20090408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVivid%5D+%5BCreek%5D) 4 [Crumbling Necropolis](https://web.archive.org/web/20090408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrumbling%5D+%5BNecropolis%5D) 7 [Swamp](https://web.archive.org/web/20090408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 6 [Island](https://web.archive.org/web/20090408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 3 [Mountain](https://web.archive.org/web/20090408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 
-
-60 Cards 
-
-##### Blue (6)
-
-4 [Academy Researchers](https://web.archive.org/web/20090408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAcademy%5D+%5BResearchers%5D) 1 [Kederekt Leviathan](https://web.archive.org/web/20090408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKederekt%5D+%5BLeviathan%5D) 1 [Aura Graft](https://web.archive.org/web/20090408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAura%5D+%5BGraft%5D) 
-
-##### Black (10)
-
-4 [Nyxathid](https://web.archive.org/web/20090408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNyxathid%5D) 4 [Cunning Lethemancer](https://web.archive.org/web/20090408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCunning%5D+%5BLethemancer%5D) 2 [Needle Specter](https://web.archive.org/web/20090408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNeedle%5D+%5BSpecter%5D) 
-
-##### Multi colored (20)
-
-4 [Sedraxis Specter](https://web.archive.org/web/20090408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSedraxis%5D+%5BSpecter%5D) 3 [Shambling Remains](https://web.archive.org/web/20090408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShambling%5D+%5BRemains%5D) 1 [Ghastlord of Fugue](https://web.archive.org/web/20090408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGhastlord%5D+%5Bof%5D+%5BFugue%5D) 4 [Elder Mastery](https://web.archive.org/web/20090408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElder%5D+%5BMastery%5D) 4 [Helm of the Ghastlord](https://web.archive.org/web/20090408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHelm%5D+%5Bof%5D+%5Bthe%5D+%5BGhastlord%5D) 4 [Grixis Charm](https://web.archive.org/web/20090408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrixis%5D+%5BCharm%5D) 
-
-##### Colorless (24)
-
-4 [Vivid Creek](https://web.archive.org/web/20090408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVivid%5D+%5BCreek%5D) 4 [Crumbling Necropolis](https://web.archive.org/web/20090408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrumbling%5D+%5BNecropolis%5D) 7 [Swamp](https://web.archive.org/web/20090408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 6 [Island](https://web.archive.org/web/20090408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 3 [Mountain](https://web.archive.org/web/20090408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 
-
-60 Cards 
-
-##### 2 (1)
-
-1 [Aura Graft](https://web.archive.org/web/20090408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAura%5D+%5BGraft%5D) 
-
-##### 3 (25)
-
-4 [Nyxathid](https://web.archive.org/web/20090408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNyxathid%5D) 4 [Sedraxis Specter](https://web.archive.org/web/20090408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSedraxis%5D+%5BSpecter%5D) 4 [Academy Researchers](https://web.archive.org/web/20090408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAcademy%5D+%5BResearchers%5D) 4 [Cunning Lethemancer](https://web.archive.org/web/20090408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCunning%5D+%5BLethemancer%5D) 3 [Shambling Remains](https://web.archive.org/web/20090408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShambling%5D+%5BRemains%5D) 2 [Needle Specter](https://web.archive.org/web/20090408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNeedle%5D+%5BSpecter%5D) 4 [Grixis Charm](https://web.archive.org/web/20090408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrixis%5D+%5BCharm%5D) 
-
-##### 4 (4)
-
-4 [Helm of the Ghastlord](https://web.archive.org/web/20090408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHelm%5D+%5Bof%5D+%5Bthe%5D+%5BGhastlord%5D) 
-
-##### 5 (1)
-
-1 [Ghastlord of Fugue](https://web.archive.org/web/20090408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGhastlord%5D+%5Bof%5D+%5BFugue%5D) 
-
-##### 6 (4)
-
-4 [Elder Mastery](https://web.archive.org/web/20090408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElder%5D+%5BMastery%5D) 
-
-##### 8 (1)
-
-1 [Kederekt Leviathan](https://web.archive.org/web/20090408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKederekt%5D+%5BLeviathan%5D) 
-
-36 Cards 
-
-##### Common (20)
-
-7 [Swamp](https://web.archive.org/web/20090408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 6 [Island](https://web.archive.org/web/20090408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 3 [Mountain](https://web.archive.org/web/20090408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 4 [Helm of the Ghastlord](https://web.archive.org/web/20090408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHelm%5D+%5Bof%5D+%5Bthe%5D+%5BGhastlord%5D) 
-
-##### Uncommon (24)
-
-4 [Vivid Creek](https://web.archive.org/web/20090408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVivid%5D+%5BCreek%5D) 4 [Crumbling Necropolis](https://web.archive.org/web/20090408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrumbling%5D+%5BNecropolis%5D) 4 [Academy Researchers](https://web.archive.org/web/20090408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAcademy%5D+%5BResearchers%5D) 3 [Shambling Remains](https://web.archive.org/web/20090408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShambling%5D+%5BRemains%5D) 4 [Elder Mastery](https://web.archive.org/web/20090408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElder%5D+%5BMastery%5D) 4 [Grixis Charm](https://web.archive.org/web/20090408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrixis%5D+%5BCharm%5D) 1 [Aura Graft](https://web.archive.org/web/20090408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAura%5D+%5BGraft%5D) 
-
-##### Rare (16)
-
-4 [Nyxathid](https://web.archive.org/web/20090408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNyxathid%5D) 4 [Sedraxis Specter](https://web.archive.org/web/20090408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSedraxis%5D+%5BSpecter%5D) 4 [Cunning Lethemancer](https://web.archive.org/web/20090408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCunning%5D+%5BLethemancer%5D) 2 [Needle Specter](https://web.archive.org/web/20090408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNeedle%5D+%5BSpecter%5D) 1 [Kederekt Leviathan](https://web.archive.org/web/20090408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKederekt%5D+%5BLeviathan%5D) 1 [Ghastlord of Fugue](https://web.archive.org/web/20090408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGhastlord%5D+%5Bof%5D+%5BFugue%5D) 
-
-60 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Vivid+Creek)
-
-[Deal Another Hand](https://web.archive.org/web/20090408000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Cunning+Lethemancer)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Nyxathid)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Academy+Researchers)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Elder+Mastery)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Grixis+Charm)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Sedraxis+Specter)
-
-a:17:{i:0;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Vivid Creek";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Crumbling Necropolis";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"7";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:5:"Swamp";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"6";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Island";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Mountain";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Nyxathid";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Sedraxis Specter";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Academy Researchers";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Cunning Lethemancer";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Shambling Remains";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Needle Specter";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Kederekt Leviathan";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Ghastlord of Fugue";s:22:"field\_card\_image\_front";a:0:{}}}i:13;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Elder Mastery";s:22:"field\_card\_image\_front";a:0:{}}}i:14;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:21:"Helm of the Ghastlord";s:22:"field\_card\_image\_front";a:0:{}}}i:15;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Grixis Charm";s:22:"field\_card\_image\_front";a:0:{}}}i:16;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Aura Graft";s:22:"field\_card\_image\_front";a:0:{}}}} 
+<section class="archive-deck" data-deck id="new_york_nyx">
+<h2>New York Nyx</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (23)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNyxathid%5D">Nyxathid</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSedraxis%5D+%5BSpecter%5D">Sedraxis Specter</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAcademy%5D+%5BResearchers%5D">Academy Researchers</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCunning%5D+%5BLethemancer%5D">Cunning Lethemancer</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShambling%5D+%5BRemains%5D">Shambling Remains</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNeedle%5D+%5BSpecter%5D">Needle Specter</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKederekt%5D+%5BLeviathan%5D">Kederekt Leviathan</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGhastlord%5D+%5Bof%5D+%5BFugue%5D">Ghastlord of Fugue</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (5)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrixis%5D+%5BCharm%5D">Grixis Charm</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAura%5D+%5BGraft%5D">Aura Graft</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (8)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElder%5D+%5BMastery%5D">Elder Mastery</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHelm%5D+%5Bof%5D+%5Bthe%5D+%5BGhastlord%5D">Helm of the Ghastlord</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (24)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVivid%5D+%5BCreek%5D">Vivid Creek</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrumbling%5D+%5BNecropolis%5D">Crumbling Necropolis</a></li>
+<li data-quantity="7"><span class="archive-deck-quantity">7</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D">Swamp</a></li>
+<li data-quantity="6"><span class="archive-deck-quantity">6</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D">Island</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D">Mountain</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
   
 
@@ -265,125 +213,51 @@ To keep things fun, Kelly suggested other, less Spikey pitch spells from **Magic
 
 Here's a revamped list I cooked up based on both Kelly's suggestions and the pioneering deck.
 
-#### Manaless Pitch-orid
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (20)
-
-4 [Reaper King](https://web.archive.org/web/20090408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReaper%5D+%5BKing%5D) 4 [Progenitus](https://web.archive.org/web/20090408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BProgenitus%5D) 4 [Autochthon Wurm](https://web.archive.org/web/20090408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAutochthon%5D+%5BWurm%5D) 4 [Vine Dryad](https://web.archive.org/web/20090408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVine%5D+%5BDryad%5D) 4 [Ornithopter](https://web.archive.org/web/20090408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOrnithopter%5D) 
-
-##### Sorcery (16)
-
-4 [Conflux](https://web.archive.org/web/20090408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BConflux%5D) 4 [Coalition Victory](https://web.archive.org/web/20090408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCoalition%5D+%5BVictory%5D) 4 [Cave-In](https://web.archive.org/web/20090408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCave-In%5D) 4 [Sunscour](https://web.archive.org/web/20090408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSunscour%5D) 
-
-##### Instant (16)
-
-4 [Blazing Shoal](https://web.archive.org/web/20090408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlazing%5D+%5BShoal%5D) 4 [Shining Shoal](https://web.archive.org/web/20090408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShining%5D+%5BShoal%5D) 4 [Pyrokinesis](https://web.archive.org/web/20090408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPyrokinesis%5D) 4 [Sickening Shoal](https://web.archive.org/web/20090408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSickening%5D+%5BShoal%5D) 
-
-##### Land (8)
-
-4 [Maze of Ith](https://web.archive.org/web/20090408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMaze%5D+%5Bof%5D+%5BIth%5D) 4 [Quicksand](https://web.archive.org/web/20090408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BQuicksand%5D) 
-
-60 Cards 
-
-##### White (8)
-
-4 [Shining Shoal](https://web.archive.org/web/20090408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShining%5D+%5BShoal%5D) 4 [Sunscour](https://web.archive.org/web/20090408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSunscour%5D) 
-
-##### Black (4)
-
-4 [Sickening Shoal](https://web.archive.org/web/20090408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSickening%5D+%5BShoal%5D) 
-
-##### Red (12)
-
-4 [Blazing Shoal](https://web.archive.org/web/20090408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlazing%5D+%5BShoal%5D) 4 [Pyrokinesis](https://web.archive.org/web/20090408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPyrokinesis%5D) 4 [Cave-In](https://web.archive.org/web/20090408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCave-In%5D) 
-
-##### Green (4)
-
-4 [Vine Dryad](https://web.archive.org/web/20090408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVine%5D+%5BDryad%5D) 
-
-##### Multi colored (20)
-
-4 [Reaper King](https://web.archive.org/web/20090408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReaper%5D+%5BKing%5D) 4 [Progenitus](https://web.archive.org/web/20090408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BProgenitus%5D) 4 [Autochthon Wurm](https://web.archive.org/web/20090408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAutochthon%5D+%5BWurm%5D) 4 [Conflux](https://web.archive.org/web/20090408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BConflux%5D) 4 [Coalition Victory](https://web.archive.org/web/20090408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCoalition%5D+%5BVictory%5D) 
-
-##### Colorless (12)
-
-4 [Maze of Ith](https://web.archive.org/web/20090408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMaze%5D+%5Bof%5D+%5BIth%5D) 4 [Quicksand](https://web.archive.org/web/20090408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BQuicksand%5D) 4 [Ornithopter](https://web.archive.org/web/20090408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOrnithopter%5D) 
-
-60 Cards 
-
-##### 2 (12)
-
-4 [Blazing Shoal](https://web.archive.org/web/20090408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlazing%5D+%5BShoal%5D) 4 [Shining Shoal](https://web.archive.org/web/20090408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShining%5D+%5BShoal%5D) 4 [Sickening Shoal](https://web.archive.org/web/20090408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSickening%5D+%5BShoal%5D) 
-
-##### 4 (4)
-
-4 [Vine Dryad](https://web.archive.org/web/20090408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVine%5D+%5BDryad%5D) 
-
-##### 5 (4)
-
-4 [Cave-In](https://web.archive.org/web/20090408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCave-In%5D) 
-
-##### 6 (4)
-
-4 [Pyrokinesis](https://web.archive.org/web/20090408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPyrokinesis%5D) 
-
-##### 7 (4)
-
-4 [Sunscour](https://web.archive.org/web/20090408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSunscour%5D) 
-
-##### 8 (8)
-
-4 [Conflux](https://web.archive.org/web/20090408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BConflux%5D) 4 [Coalition Victory](https://web.archive.org/web/20090408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCoalition%5D+%5BVictory%5D) 
-
-##### 10 (8)
-
-4 [Reaper King](https://web.archive.org/web/20090408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReaper%5D+%5BKing%5D) 4 [Progenitus](https://web.archive.org/web/20090408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BProgenitus%5D) 
-
-##### 15 (4)
-
-4 [Autochthon Wurm](https://web.archive.org/web/20090408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAutochthon%5D+%5BWurm%5D) 
-
-48 Cards 
-
-##### Common (4)
-
-4 [Coalition Victory](https://web.archive.org/web/20090408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCoalition%5D+%5BVictory%5D) 
-
-##### Uncommon (12)
-
-4 [Quicksand](https://web.archive.org/web/20090408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BQuicksand%5D) 4 [Ornithopter](https://web.archive.org/web/20090408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOrnithopter%5D) 4 [Pyrokinesis](https://web.archive.org/web/20090408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPyrokinesis%5D) 
-
-##### Rare (36)
-
-4 [Reaper King](https://web.archive.org/web/20090408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReaper%5D+%5BKing%5D) 4 [Autochthon Wurm](https://web.archive.org/web/20090408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAutochthon%5D+%5BWurm%5D) 4 [Vine Dryad](https://web.archive.org/web/20090408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVine%5D+%5BDryad%5D) 4 [Blazing Shoal](https://web.archive.org/web/20090408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlazing%5D+%5BShoal%5D) 4 [Conflux](https://web.archive.org/web/20090408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BConflux%5D) 4 [Shining Shoal](https://web.archive.org/web/20090408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShining%5D+%5BShoal%5D) 4 [Sickening Shoal](https://web.archive.org/web/20090408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSickening%5D+%5BShoal%5D) 4 [Cave-In](https://web.archive.org/web/20090408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCave-In%5D) 4 [Sunscour](https://web.archive.org/web/20090408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSunscour%5D) 
-
-##### Mythic (8)
-
-4 [Maze of Ith](https://web.archive.org/web/20090408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMaze%5D+%5Bof%5D+%5BIth%5D) 4 [Progenitus](https://web.archive.org/web/20090408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BProgenitus%5D) 
-
-60 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Maze+of+Ith)
-
-[Deal Another Hand](https://web.archive.org/web/20090408000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Blazing+Shoal)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Coalition+Victory)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Shining+Shoal)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Shining+Shoal)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Cave-In)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Reaper+King)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Maze+of+Ith)
-
-a:15:{i:0;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Maze of Ith";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Quicksand";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Reaper King";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Progenitus";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Autochthon Wurm";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Vine Dryad";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Ornithopter";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Blazing Shoal";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:7:"Conflux";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Coalition Victory";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Shining Shoal";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Pyrokinesis";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Sickening Shoal";s:22:"field\_card\_image\_front";a:0:{}}}i:13;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:7:"Cave-In";s:22:"field\_card\_image\_front";a:0:{}}}i:14;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Sunscour";s:22:"field\_card\_image\_front";a:0:{}}}} 
+<section class="archive-deck" data-deck id="manaless_pitch-orid">
+<h2>Manaless Pitch-orid</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (20)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReaper%5D+%5BKing%5D">Reaper King</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BProgenitus%5D">Progenitus</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAutochthon%5D+%5BWurm%5D">Autochthon Wurm</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVine%5D+%5BDryad%5D">Vine Dryad</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOrnithopter%5D">Ornithopter</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (16)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BConflux%5D">Conflux</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCoalition%5D+%5BVictory%5D">Coalition Victory</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCave-In%5D">Cave-In</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSunscour%5D">Sunscour</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (16)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlazing%5D+%5BShoal%5D">Blazing Shoal</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShining%5D+%5BShoal%5D">Shining Shoal</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPyrokinesis%5D">Pyrokinesis</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSickening%5D+%5BShoal%5D">Sickening Shoal</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (8)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMaze%5D+%5Bof%5D+%5BIth%5D">Maze of Ith</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BQuicksand%5D">Quicksand</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
   
 
@@ -409,113 +283,62 @@ From here, I decided to go with the storm mechanic as my win condition. Since [D
 
 And thanks to [Dream Halls](https://web.archive.org/web/20090408000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dream+Halls), we can cast these [Brain Freeze](https://web.archive.org/web/20090408000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Brain+Freeze)s for free! But wait: don't we need blue cards to do that? And can't [Conflux](https://web.archive.org/web/20090408000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Conflux) only find one blue card? Thanks to the magic of hybrid and gold, each time you cast [Conflux](https://web.archive.org/web/20090408000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Conflux), you can look for a [Brain Freeze](https://web.archive.org/web/20090408000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Brain+Freeze), another [Conflux](https://web.archive.org/web/20090408000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Conflux), and three multicolored spells of your choice that fit the color requirements. If you tutor correctly, you'll have four other blue cards in your hand to cast your [Brain Freeze](https://web.archive.org/web/20090408000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Brain+Freeze)s.
 
-#### Dream Freeze
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Planeswalker (1)
-
-1 [Nicol Bolas, Planeswalker](https://web.archive.org/web/20090408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNicol%5D+%5BBolas,%5D+%5BPlaneswalker%5D) 
-
-##### Creature (19)
-
-3 [Transguild Courier](https://web.archive.org/web/20090408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTransguild%5D+%5BCourier%5D) 4 [Sakura-Tribe Elder](https://web.archive.org/web/20090408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSakura-Tribe%5D+%5BElder%5D) 4 [Wistful Selkie](https://web.archive.org/web/20090408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWistful%5D+%5BSelkie%5D) 4 [Crag Puca](https://web.archive.org/web/20090408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrag%5D+%5BPuca%5D) 4 [Plumeveil](https://web.archive.org/web/20090408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlumeveil%5D) 
-
-##### Sorcery (4)
-
-4 [Conflux](https://web.archive.org/web/20090408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BConflux%5D) 
-
-##### Instant (12)
-
-4 [Electrolyze](https://web.archive.org/web/20090408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElectrolyze%5D) 4 [Esper Charm](https://web.archive.org/web/20090408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEsper%5D+%5BCharm%5D) 4 [Brain Freeze](https://web.archive.org/web/20090408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrain%5D+%5BFreeze%5D) 
-
-##### Enchantment (4)
-
-4 [Dream Halls](https://web.archive.org/web/20090408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDream%5D+%5BHalls%5D) 
-
-##### Land (20)
-
-10 [Island](https://web.archive.org/web/20090408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 4 [Steam Vents](https://web.archive.org/web/20090408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSteam%5D+%5BVents%5D) 4 [Breeding Pool](https://web.archive.org/web/20090408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBreeding%5D+%5BPool%5D) 1 [Forest](https://web.archive.org/web/20090408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 1 [Mountain](https://web.archive.org/web/20090408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 
-
-60 Cards 
-
-##### Blue (8)
-
-4 [Dream Halls](https://web.archive.org/web/20090408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDream%5D+%5BHalls%5D) 4 [Brain Freeze](https://web.archive.org/web/20090408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrain%5D+%5BFreeze%5D) 
-
-##### Green (4)
-
-4 [Sakura-Tribe Elder](https://web.archive.org/web/20090408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSakura-Tribe%5D+%5BElder%5D) 
-
-##### Multi colored (25)
-
-4 [Wistful Selkie](https://web.archive.org/web/20090408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWistful%5D+%5BSelkie%5D) 4 [Crag Puca](https://web.archive.org/web/20090408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrag%5D+%5BPuca%5D) 4 [Plumeveil](https://web.archive.org/web/20090408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlumeveil%5D) 4 [Electrolyze](https://web.archive.org/web/20090408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElectrolyze%5D) 4 [Esper Charm](https://web.archive.org/web/20090408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEsper%5D+%5BCharm%5D) 4 [Conflux](https://web.archive.org/web/20090408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BConflux%5D) 1 [Nicol Bolas, Planeswalker](https://web.archive.org/web/20090408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNicol%5D+%5BBolas,%5D+%5BPlaneswalker%5D) 
-
-##### Colorless (23)
-
-10 [Island](https://web.archive.org/web/20090408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 4 [Steam Vents](https://web.archive.org/web/20090408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSteam%5D+%5BVents%5D) 4 [Breeding Pool](https://web.archive.org/web/20090408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBreeding%5D+%5BPool%5D) 1 [Forest](https://web.archive.org/web/20090408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 1 [Mountain](https://web.archive.org/web/20090408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 3 [Transguild Courier](https://web.archive.org/web/20090408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTransguild%5D+%5BCourier%5D) 
-
-60 Cards 
-
-##### 2 (8)
-
-4 [Sakura-Tribe Elder](https://web.archive.org/web/20090408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSakura-Tribe%5D+%5BElder%5D) 4 [Brain Freeze](https://web.archive.org/web/20090408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrain%5D+%5BFreeze%5D) 
-
-##### 3 (20)
-
-4 [Wistful Selkie](https://web.archive.org/web/20090408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWistful%5D+%5BSelkie%5D) 4 [Crag Puca](https://web.archive.org/web/20090408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrag%5D+%5BPuca%5D) 4 [Plumeveil](https://web.archive.org/web/20090408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlumeveil%5D) 4 [Electrolyze](https://web.archive.org/web/20090408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElectrolyze%5D) 4 [Esper Charm](https://web.archive.org/web/20090408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEsper%5D+%5BCharm%5D) 
-
-##### 4 (3)
-
-3 [Transguild Courier](https://web.archive.org/web/20090408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTransguild%5D+%5BCourier%5D) 
-
-##### 5 (4)
-
-4 [Dream Halls](https://web.archive.org/web/20090408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDream%5D+%5BHalls%5D) 
-
-##### 8 (5)
-
-4 [Conflux](https://web.archive.org/web/20090408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BConflux%5D) 1 [Nicol Bolas, Planeswalker](https://web.archive.org/web/20090408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNicol%5D+%5BBolas,%5D+%5BPlaneswalker%5D) 
-
-40 Cards 
-
-##### Common (16)
-
-10 [Island](https://web.archive.org/web/20090408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 1 [Forest](https://web.archive.org/web/20090408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 1 [Mountain](https://web.archive.org/web/20090408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 4 [Sakura-Tribe Elder](https://web.archive.org/web/20090408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSakura-Tribe%5D+%5BElder%5D) 
-
-##### Uncommon (23)
-
-3 [Transguild Courier](https://web.archive.org/web/20090408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTransguild%5D+%5BCourier%5D) 4 [Wistful Selkie](https://web.archive.org/web/20090408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWistful%5D+%5BSelkie%5D) 4 [Crag Puca](https://web.archive.org/web/20090408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrag%5D+%5BPuca%5D) 4 [Plumeveil](https://web.archive.org/web/20090408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlumeveil%5D) 4 [Esper Charm](https://web.archive.org/web/20090408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEsper%5D+%5BCharm%5D) 4 [Brain Freeze](https://web.archive.org/web/20090408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrain%5D+%5BFreeze%5D) 
-
-##### Rare (16)
-
-4 [Steam Vents](https://web.archive.org/web/20090408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSteam%5D+%5BVents%5D) 4 [Breeding Pool](https://web.archive.org/web/20090408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBreeding%5D+%5BPool%5D) 4 [Electrolyze](https://web.archive.org/web/20090408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElectrolyze%5D) 4 [Conflux](https://web.archive.org/web/20090408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BConflux%5D) 
-
-##### Mythic (5)
-
-4 [Dream Halls](https://web.archive.org/web/20090408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDream%5D+%5BHalls%5D) 1 [Nicol Bolas, Planeswalker](https://web.archive.org/web/20090408000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNicol%5D+%5BBolas,%5D+%5BPlaneswalker%5D) 
-
-60 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-
-[Deal Another Hand](https://web.archive.org/web/20090408000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Plumeveil)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Brain+Freeze)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Crag+Puca)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Brain+Freeze)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Brain+Freeze)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Brain+Freeze)
-
-a:16:{i:0;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"10";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Island";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Steam Vents";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Breeding Pool";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Forest";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Mountain";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Transguild Courier";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Sakura-Tribe Elder";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Wistful Selkie";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Crag Puca";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Plumeveil";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Electrolyze";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Esper Charm";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Dream Halls";s:22:"field\_card\_image\_front";a:0:{}}}i:13;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:7:"Conflux";s:22:"field\_card\_image\_front";a:0:{}}}i:14;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Brain Freeze";s:22:"field\_card\_image\_front";a:0:{}}}i:15;O:8:"stdClass":3:{s:4:"type";s:12:"planeswalker";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:25:"Nicol Bolas, Planeswalker";s:22:"field\_card\_image\_front";a:0:{}}}} 
+<section class="archive-deck" data-deck id="dream_freeze">
+<h2>Dream Freeze</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Planeswalker (1)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNicol%5D+%5BBolas,%5D+%5BPlaneswalker%5D">Nicol Bolas, Planeswalker</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Creature (19)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTransguild%5D+%5BCourier%5D">Transguild Courier</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSakura-Tribe%5D+%5BElder%5D">Sakura-Tribe Elder</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWistful%5D+%5BSelkie%5D">Wistful Selkie</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrag%5D+%5BPuca%5D">Crag Puca</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlumeveil%5D">Plumeveil</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BConflux%5D">Conflux</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (12)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElectrolyze%5D">Electrolyze</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEsper%5D+%5BCharm%5D">Esper Charm</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrain%5D+%5BFreeze%5D">Brain Freeze</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDream%5D+%5BHalls%5D">Dream Halls</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (20)</h4>
+<ul>
+<li data-quantity="10"><span class="archive-deck-quantity">10</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D">Island</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSteam%5D+%5BVents%5D">Steam Vents</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBreeding%5D+%5BPool%5D">Breeding Pool</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D">Forest</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D">Mountain</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
   
 

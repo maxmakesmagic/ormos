@@ -102,109 +102,68 @@ The one thing a deck based on buyback doesn't want is to run short of mana, so g
 
 Ben Rub in and Daniel Clegg designed this version of the deck, which took Rubin all the way to the finals at 1998 Pro Tour–Los Angeles.
 
-#### Ben Rubin's Dancing Gnomes
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (20)
-
-1 [Cloudchaser Eagle](https://web.archive.org/web/20081124000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCloudchaser%5D+%5BEagle%5D) 1 [Kezzerdrix](https://web.archive.org/web/20081124000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKezzerdrix%5D) 1 [Mawcor](https://web.archive.org/web/20081124000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMawcor%5D) 4 [Bottle Gnomes](https://web.archive.org/web/20081124000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBottle%5D+%5BGnomes%5D) 2 [Dauthi Mindripper](https://web.archive.org/web/20081124000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDauthi%5D+%5BMindripper%5D) 4 [Manakin](https://web.archive.org/web/20081124000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BManakin%5D) 3 [Staunch Defenders](https://web.archive.org/web/20081124000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStaunch%5D+%5BDefenders%5D) 4 [Tradewind Rider](https://web.archive.org/web/20081124000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTradewind%5D+%5BRider%5D) 
-
-##### Sorcery (8)
-
-4 [Living Death](https://web.archive.org/web/20081124000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLiving%5D+%5BDeath%5D) 4 [Lobotomy](https://web.archive.org/web/20081124000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLobotomy%5D) 
-
-##### Instant (9)
-
-2 [Corpse Dance](https://web.archive.org/web/20081124000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCorpse%5D+%5BDance%5D) 3 [Disenchant](https://web.archive.org/web/20081124000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDisenchant%5D) 4 [Intuition](https://web.archive.org/web/20081124000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIntuition%5D) 
-
-##### Land (23)
-
-4 [Island](https://web.archive.org/web/20081124000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 4 [Reflecting Pool](https://web.archive.org/web/20081124000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReflecting%5D+%5BPool%5D) 3 [Rootwater Depths](https://web.archive.org/web/20081124000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRootwater%5D+%5BDepths%5D) 4 [Salt Flats](https://web.archive.org/web/20081124000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSalt%5D+%5BFlats%5D) 4 [Swamp](https://web.archive.org/web/20081124000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 4 [Thalakos Lowlands](https://web.archive.org/web/20081124000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThalakos%5D+%5BLowlands%5D) 
-
-60 Cards 
-
-##### Sideboard (15)
-
-2 [Cloudchaser Eagle](https://web.archive.org/web/20081124000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCloudchaser%5D+%5BEagle%5D) 1 [Kezzerdrix](https://web.archive.org/web/20081124000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKezzerdrix%5D) 1 [Disenchant](https://web.archive.org/web/20081124000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDisenchant%5D) 4 [Chill](https://web.archive.org/web/20081124000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChill%5D) 4 [Dread of Night](https://web.archive.org/web/20081124000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDread%5D+%5Bof%5D+%5BNight%5D) 3 [Rats of Rath](https://web.archive.org/web/20081124000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRats%5D+%5Bof%5D+%5BRath%5D) 
-
-##### White (10)
-
-3 [Cloudchaser Eagle](https://web.archive.org/web/20081124000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCloudchaser%5D+%5BEagle%5D) 3 [Staunch Defenders](https://web.archive.org/web/20081124000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStaunch%5D+%5BDefenders%5D) 4 [Disenchant](https://web.archive.org/web/20081124000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDisenchant%5D) 
-
-##### Blue (13)
-
-1 [Mawcor](https://web.archive.org/web/20081124000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMawcor%5D) 4 [Tradewind Rider](https://web.archive.org/web/20081124000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTradewind%5D+%5BRider%5D) 4 [Intuition](https://web.archive.org/web/20081124000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIntuition%5D) 4 [Chill](https://web.archive.org/web/20081124000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChill%5D) 
-
-##### Black (17)
-
-2 [Kezzerdrix](https://web.archive.org/web/20081124000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKezzerdrix%5D) 2 [Dauthi Mindripper](https://web.archive.org/web/20081124000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDauthi%5D+%5BMindripper%5D) 2 [Corpse Dance](https://web.archive.org/web/20081124000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCorpse%5D+%5BDance%5D) 4 [Living Death](https://web.archive.org/web/20081124000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLiving%5D+%5BDeath%5D) 4 [Dread of Night](https://web.archive.org/web/20081124000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDread%5D+%5Bof%5D+%5BNight%5D) 3 [Rats of Rath](https://web.archive.org/web/20081124000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRats%5D+%5Bof%5D+%5BRath%5D) 
-
-##### Multi colored (4)
-
-4 [Lobotomy](https://web.archive.org/web/20081124000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLobotomy%5D) 
-
-##### Colorless (31)
-
-4 [Island](https://web.archive.org/web/20081124000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 4 [Reflecting Pool](https://web.archive.org/web/20081124000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReflecting%5D+%5BPool%5D) 3 [Rootwater Depths](https://web.archive.org/web/20081124000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRootwater%5D+%5BDepths%5D) 4 [Salt Flats](https://web.archive.org/web/20081124000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSalt%5D+%5BFlats%5D) 4 [Swamp](https://web.archive.org/web/20081124000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 4 [Thalakos Lowlands](https://web.archive.org/web/20081124000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThalakos%5D+%5BLowlands%5D) 4 [Bottle Gnomes](https://web.archive.org/web/20081124000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBottle%5D+%5BGnomes%5D) 4 [Manakin](https://web.archive.org/web/20081124000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BManakin%5D) 
-
-75 Cards 
-
-##### 1 (4)
-
-4 [Dread of Night](https://web.archive.org/web/20081124000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDread%5D+%5Bof%5D+%5BNight%5D) 
-
-##### 2 (15)
-
-4 [Manakin](https://web.archive.org/web/20081124000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BManakin%5D) 4 [Disenchant](https://web.archive.org/web/20081124000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDisenchant%5D) 4 [Chill](https://web.archive.org/web/20081124000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChill%5D) 3 [Rats of Rath](https://web.archive.org/web/20081124000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRats%5D+%5Bof%5D+%5BRath%5D) 
-
-##### 3 (10)
-
-4 [Bottle Gnomes](https://web.archive.org/web/20081124000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBottle%5D+%5BGnomes%5D) 2 [Corpse Dance](https://web.archive.org/web/20081124000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCorpse%5D+%5BDance%5D) 4 [Intuition](https://web.archive.org/web/20081124000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIntuition%5D) 
-
-##### 4 (15)
-
-3 [Cloudchaser Eagle](https://web.archive.org/web/20081124000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCloudchaser%5D+%5BEagle%5D) 2 [Kezzerdrix](https://web.archive.org/web/20081124000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKezzerdrix%5D) 2 [Dauthi Mindripper](https://web.archive.org/web/20081124000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDauthi%5D+%5BMindripper%5D) 4 [Tradewind Rider](https://web.archive.org/web/20081124000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTradewind%5D+%5BRider%5D) 4 [Lobotomy](https://web.archive.org/web/20081124000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLobotomy%5D) 
-
-##### 5 (8)
-
-1 [Mawcor](https://web.archive.org/web/20081124000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMawcor%5D) 3 [Staunch Defenders](https://web.archive.org/web/20081124000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStaunch%5D+%5BDefenders%5D) 4 [Living Death](https://web.archive.org/web/20081124000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLiving%5D+%5BDeath%5D) 
-
-52 Cards 
-
-##### Common (29)
-
-4 [Island](https://web.archive.org/web/20081124000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 4 [Swamp](https://web.archive.org/web/20081124000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 3 [Cloudchaser Eagle](https://web.archive.org/web/20081124000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCloudchaser%5D+%5BEagle%5D) 4 [Bottle Gnomes](https://web.archive.org/web/20081124000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBottle%5D+%5BGnomes%5D) 4 [Manakin](https://web.archive.org/web/20081124000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BManakin%5D) 3 [Staunch Defenders](https://web.archive.org/web/20081124000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStaunch%5D+%5BDefenders%5D) 4 [Disenchant](https://web.archive.org/web/20081124000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDisenchant%5D) 3 [Rats of Rath](https://web.archive.org/web/20081124000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRats%5D+%5Bof%5D+%5BRath%5D) 
-
-##### Uncommon (25)
-
-3 [Rootwater Depths](https://web.archive.org/web/20081124000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRootwater%5D+%5BDepths%5D) 4 [Salt Flats](https://web.archive.org/web/20081124000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSalt%5D+%5BFlats%5D) 4 [Thalakos Lowlands](https://web.archive.org/web/20081124000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThalakos%5D+%5BLowlands%5D) 2 [Dauthi Mindripper](https://web.archive.org/web/20081124000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDauthi%5D+%5BMindripper%5D) 4 [Lobotomy](https://web.archive.org/web/20081124000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLobotomy%5D) 4 [Chill](https://web.archive.org/web/20081124000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChill%5D) 4 [Dread of Night](https://web.archive.org/web/20081124000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDread%5D+%5Bof%5D+%5BNight%5D) 
-
-##### Rare (21)
-
-4 [Reflecting Pool](https://web.archive.org/web/20081124000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReflecting%5D+%5BPool%5D) 2 [Kezzerdrix](https://web.archive.org/web/20081124000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKezzerdrix%5D) 1 [Mawcor](https://web.archive.org/web/20081124000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMawcor%5D) 4 [Tradewind Rider](https://web.archive.org/web/20081124000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTradewind%5D+%5BRider%5D) 2 [Corpse Dance](https://web.archive.org/web/20081124000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCorpse%5D+%5BDance%5D) 4 [Intuition](https://web.archive.org/web/20081124000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIntuition%5D) 4 [Living Death](https://web.archive.org/web/20081124000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLiving%5D+%5BDeath%5D) 
-
-75 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-
-[Deal Another Hand](https://web.archive.org/web/20081124000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Reflecting+Pool)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Tradewind+Rider)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Tradewind+Rider)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Bottle+Gnomes)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Kezzerdrix)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Bottle+Gnomes)
-
-a:22:{i:0;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Island";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Reflecting Pool";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Rootwater Depths";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Salt Flats";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:5:"Swamp";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Thalakos Lowlands";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Cloudchaser Eagle";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Kezzerdrix";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Mawcor";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Bottle Gnomes";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Dauthi Mindripper";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:7:"Manakin";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Staunch Defenders";s:22:"field\_card\_image\_front";a:0:{}}}i:13;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Tradewind Rider";s:22:"field\_card\_image\_front";a:0:{}}}i:14;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Corpse Dance";s:22:"field\_card\_image\_front";a:0:{}}}i:15;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Disenchant";s:22:"field\_card\_image\_front";a:0:{}}}i:16;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Intuition";s:22:"field\_card\_image\_front";a:0:{}}}i:17;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Living Death";s:22:"field\_card\_image\_front";a:0:{}}}i:18;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Lobotomy";s:22:"field\_card\_image\_front";a:0:{}}}i:19;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:5:"Chill";s:22:"field\_card\_image\_front";a:0:{}}}i:20;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Dread of Night";s:22:"field\_card\_image\_front";a:0:{}}}i:21;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Rats of Rath";s:22:"field\_card\_image\_front";a:0:{}}}} 
+<section class="archive-deck" data-deck id="ben_rubins_dancing_gnomes">
+<h2>Ben Rubin's Dancing Gnomes</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (20)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCloudchaser%5D+%5BEagle%5D">Cloudchaser Eagle</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKezzerdrix%5D">Kezzerdrix</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMawcor%5D">Mawcor</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBottle%5D+%5BGnomes%5D">Bottle Gnomes</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDauthi%5D+%5BMindripper%5D">Dauthi Mindripper</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BManakin%5D">Manakin</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStaunch%5D+%5BDefenders%5D">Staunch Defenders</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTradewind%5D+%5BRider%5D">Tradewind Rider</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (8)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLiving%5D+%5BDeath%5D">Living Death</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLobotomy%5D">Lobotomy</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (9)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCorpse%5D+%5BDance%5D">Corpse Dance</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDisenchant%5D">Disenchant</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIntuition%5D">Intuition</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (23)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D">Island</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReflecting%5D+%5BPool%5D">Reflecting Pool</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRootwater%5D+%5BDepths%5D">Rootwater Depths</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSalt%5D+%5BFlats%5D">Salt Flats</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D">Swamp</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThalakos%5D+%5BLowlands%5D">Thalakos Lowlands</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (15)</h3>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCloudchaser%5D+%5BEagle%5D">Cloudchaser Eagle</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKezzerdrix%5D">Kezzerdrix</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDisenchant%5D">Disenchant</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChill%5D">Chill</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDread%5D+%5Bof%5D+%5BNight%5D">Dread of Night</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRats%5D+%5Bof%5D+%5BRath%5D">Rats of Rath</a></li>
+</ul>
+</div>
+</div>
+</div>
+</section>
 
 ### Shut Up and Dance
 

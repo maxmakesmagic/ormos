@@ -126,121 +126,61 @@ Finally, the new ***Magic** 2011*[Titans](https://web.archive.org/web/2010082600
 
 With all this in mind, here's my attempt at a straightforward Sedris deck.
 
-#### Unearthable
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (31)
-
-3 [Æthersnipe](https://web.archive.org/web/20100826000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%C3%86thersnipe%5D) 4 [Looter il-Kor](https://web.archive.org/web/20100826000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLooter%5D+%5Bil-Kor%5D) 4 [Sedris, the Traitor King](https://web.archive.org/web/20100826000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSedris,%5D+%5Bthe%5D+%5BTraitor%5D+%5BKing%5D) 4 [Solemn Simulacrum](https://web.archive.org/web/20100826000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSolemn%5D+%5BSimulacrum%5D) 4 [Mulldrifter](https://web.archive.org/web/20100826000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMulldrifter%5D) 3 [Murderous Redcap](https://web.archive.org/web/20100826000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMurderous%5D+%5BRedcap%5D) 3 [Grave Titan](https://web.archive.org/web/20100826000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrave%5D+%5BTitan%5D) 2 [Shriekmaw](https://web.archive.org/web/20100826000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShriekmaw%5D) 2 [Fleshbag Marauder](https://web.archive.org/web/20100826000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFleshbag%5D+%5BMarauder%5D) 2 [Inferno Titan](https://web.archive.org/web/20100826000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInferno%5D+%5BTitan%5D) 
-
-##### Instant (1)
-
-1 [Pull from Eternity](https://web.archive.org/web/20100826000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPull%5D+%5Bfrom%5D+%5BEternity%5D) 
-
-##### Artifact (4)
-
-4 [Dimir Signet](https://web.archive.org/web/20100826000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDimir%5D+%5BSignet%5D) 
-
-##### Enchantment (2)
-
-2 [Leyline of Anticipation](https://web.archive.org/web/20100826000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLeyline%5D+%5Bof%5D+%5BAnticipation%5D) 
-
-##### Land (22)
-
-5 [Swamp](https://web.archive.org/web/20100826000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 4 [Island](https://web.archive.org/web/20100826000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 2 [Mountain](https://web.archive.org/web/20100826000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 1 [Plains](https://web.archive.org/web/20100826000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 3 [Graven Cairns](https://web.archive.org/web/20100826000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGraven%5D+%5BCairns%5D) 3 [Cascade Bluffs](https://web.archive.org/web/20100826000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCascade%5D+%5BBluffs%5D) 4 [Evolving Wilds](https://web.archive.org/web/20100826000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEvolving%5D+%5BWilds%5D) 
-
-60 Cards 
-
-##### White (1)
-
-1 [Pull from Eternity](https://web.archive.org/web/20100826000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPull%5D+%5Bfrom%5D+%5BEternity%5D) 
-
-##### Blue (13)
-
-3 [Æthersnipe](https://web.archive.org/web/20100826000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%C3%86thersnipe%5D) 4 [Looter il-Kor](https://web.archive.org/web/20100826000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLooter%5D+%5Bil-Kor%5D) 4 [Mulldrifter](https://web.archive.org/web/20100826000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMulldrifter%5D) 2 [Leyline of Anticipation](https://web.archive.org/web/20100826000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLeyline%5D+%5Bof%5D+%5BAnticipation%5D) 
-
-##### Black (7)
-
-3 [Grave Titan](https://web.archive.org/web/20100826000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrave%5D+%5BTitan%5D) 2 [Shriekmaw](https://web.archive.org/web/20100826000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShriekmaw%5D) 2 [Fleshbag Marauder](https://web.archive.org/web/20100826000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFleshbag%5D+%5BMarauder%5D) 
-
-##### Red (2)
-
-2 [Inferno Titan](https://web.archive.org/web/20100826000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInferno%5D+%5BTitan%5D) 
-
-##### Multi colored (7)
-
-4 [Sedris, the Traitor King](https://web.archive.org/web/20100826000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSedris,%5D+%5Bthe%5D+%5BTraitor%5D+%5BKing%5D) 3 [Murderous Redcap](https://web.archive.org/web/20100826000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMurderous%5D+%5BRedcap%5D) 
-
-##### Colorless (30)
-
-5 [Swamp](https://web.archive.org/web/20100826000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 4 [Island](https://web.archive.org/web/20100826000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 2 [Mountain](https://web.archive.org/web/20100826000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 1 [Plains](https://web.archive.org/web/20100826000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 3 [Graven Cairns](https://web.archive.org/web/20100826000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGraven%5D+%5BCairns%5D) 3 [Cascade Bluffs](https://web.archive.org/web/20100826000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCascade%5D+%5BBluffs%5D) 4 [Evolving Wilds](https://web.archive.org/web/20100826000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEvolving%5D+%5BWilds%5D) 4 [Solemn Simulacrum](https://web.archive.org/web/20100826000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSolemn%5D+%5BSimulacrum%5D) 4 [Dimir Signet](https://web.archive.org/web/20100826000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDimir%5D+%5BSignet%5D) 
-
-60 Cards 
-
-##### 1 (1)
-
-1 [Pull from Eternity](https://web.archive.org/web/20100826000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPull%5D+%5Bfrom%5D+%5BEternity%5D) 
-
-##### 2 (8)
-
-4 [Looter il-Kor](https://web.archive.org/web/20100826000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLooter%5D+%5Bil-Kor%5D) 4 [Dimir Signet](https://web.archive.org/web/20100826000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDimir%5D+%5BSignet%5D) 
-
-##### 3 (2)
-
-2 [Fleshbag Marauder](https://web.archive.org/web/20100826000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFleshbag%5D+%5BMarauder%5D) 
-
-##### 4 (9)
-
-4 [Solemn Simulacrum](https://web.archive.org/web/20100826000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSolemn%5D+%5BSimulacrum%5D) 3 [Murderous Redcap](https://web.archive.org/web/20100826000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMurderous%5D+%5BRedcap%5D) 2 [Leyline of Anticipation](https://web.archive.org/web/20100826000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLeyline%5D+%5Bof%5D+%5BAnticipation%5D) 
-
-##### 5 (6)
-
-4 [Mulldrifter](https://web.archive.org/web/20100826000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMulldrifter%5D) 2 [Shriekmaw](https://web.archive.org/web/20100826000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShriekmaw%5D) 
-
-##### 6 (12)
-
-3 [Æthersnipe](https://web.archive.org/web/20100826000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%C3%86thersnipe%5D) 4 [Sedris, the Traitor King](https://web.archive.org/web/20100826000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSedris,%5D+%5Bthe%5D+%5BTraitor%5D+%5BKing%5D) 3 [Grave Titan](https://web.archive.org/web/20100826000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrave%5D+%5BTitan%5D) 2 [Inferno Titan](https://web.archive.org/web/20100826000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInferno%5D+%5BTitan%5D) 
-
-38 Cards 
-
-##### Common (27)
-
-5 [Swamp](https://web.archive.org/web/20100826000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 4 [Island](https://web.archive.org/web/20100826000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 2 [Mountain](https://web.archive.org/web/20100826000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 1 [Plains](https://web.archive.org/web/20100826000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 4 [Evolving Wilds](https://web.archive.org/web/20100826000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEvolving%5D+%5BWilds%5D) 3 [Æthersnipe](https://web.archive.org/web/20100826000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%C3%86thersnipe%5D) 4 [Looter il-Kor](https://web.archive.org/web/20100826000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLooter%5D+%5Bil-Kor%5D) 4 [Dimir Signet](https://web.archive.org/web/20100826000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDimir%5D+%5BSignet%5D) 
-
-##### Uncommon (12)
-
-4 [Mulldrifter](https://web.archive.org/web/20100826000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMulldrifter%5D) 3 [Murderous Redcap](https://web.archive.org/web/20100826000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMurderous%5D+%5BRedcap%5D) 2 [Shriekmaw](https://web.archive.org/web/20100826000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShriekmaw%5D) 2 [Fleshbag Marauder](https://web.archive.org/web/20100826000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFleshbag%5D+%5BMarauder%5D) 1 [Pull from Eternity](https://web.archive.org/web/20100826000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPull%5D+%5Bfrom%5D+%5BEternity%5D) 
-
-##### Rare (12)
-
-3 [Graven Cairns](https://web.archive.org/web/20100826000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGraven%5D+%5BCairns%5D) 3 [Cascade Bluffs](https://web.archive.org/web/20100826000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCascade%5D+%5BBluffs%5D) 4 [Solemn Simulacrum](https://web.archive.org/web/20100826000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSolemn%5D+%5BSimulacrum%5D) 2 [Leyline of Anticipation](https://web.archive.org/web/20100826000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLeyline%5D+%5Bof%5D+%5BAnticipation%5D) 
-
-##### Mythic (9)
-
-4 [Sedris, the Traitor King](https://web.archive.org/web/20100826000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSedris,%5D+%5Bthe%5D+%5BTraitor%5D+%5BKing%5D) 3 [Grave Titan](https://web.archive.org/web/20100826000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrave%5D+%5BTitan%5D) 2 [Inferno Titan](https://web.archive.org/web/20100826000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInferno%5D+%5BTitan%5D) 
-
-60 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-
-[Deal Another Hand](https://web.archive.org/web/20100826000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Murderous+Redcap)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Fleshbag+Marauder)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Inferno+Titan)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Grave+Titan)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Cascade+Bluffs)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Murderous+Redcap)
-
-a:20:{i:0;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:5:"Swamp";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"5";}i:1;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Island";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";}i:2;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Mountain";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"2";}i:3;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Plains";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";}i:4;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Graven Cairns";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"3";}i:5;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Cascade Bluffs";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"3";}i:6;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Evolving Wilds";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";}i:7;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Æthersnipe";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";}i:8;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Looter il-Kor";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:9;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:24:"Sedris, the Traitor King";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:10;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Solemn Simulacrum";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:11;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Mulldrifter";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:12;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Murderous Redcap";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";}i:13;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Grave Titan";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";}i:14;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Shriekmaw";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";}i:15;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Fleshbag Marauder";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";}i:16;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Inferno Titan";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";}i:17;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:23:"Leyline of Anticipation";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"2";}i:18;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Dimir Signet";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"4";}i:19;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Pull from Eternity";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";}} 
+<section class="archive-deck" data-deck id="unearthable">
+<h2>Unearthable</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (31)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%C3%86thersnipe%5D">Æthersnipe</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLooter%5D+%5Bil-Kor%5D">Looter il-Kor</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSedris,%5D+%5Bthe%5D+%5BTraitor%5D+%5BKing%5D">Sedris, the Traitor King</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSolemn%5D+%5BSimulacrum%5D">Solemn Simulacrum</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMulldrifter%5D">Mulldrifter</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMurderous%5D+%5BRedcap%5D">Murderous Redcap</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrave%5D+%5BTitan%5D">Grave Titan</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShriekmaw%5D">Shriekmaw</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFleshbag%5D+%5BMarauder%5D">Fleshbag Marauder</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInferno%5D+%5BTitan%5D">Inferno Titan</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (1)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPull%5D+%5Bfrom%5D+%5BEternity%5D">Pull from Eternity</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDimir%5D+%5BSignet%5D">Dimir Signet</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (2)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLeyline%5D+%5Bof%5D+%5BAnticipation%5D">Leyline of Anticipation</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (22)</h4>
+<ul>
+<li data-quantity="5"><span class="archive-deck-quantity">5</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D">Swamp</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D">Island</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D">Mountain</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D">Plains</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGraven%5D+%5BCairns%5D">Graven Cairns</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCascade%5D+%5BBluffs%5D">Cascade Bluffs</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEvolving%5D+%5BWilds%5D">Evolving Wilds</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
   
 
@@ -274,105 +214,59 @@ Another pumper I went with was [Bear Umbra](https://web.archive.org/web/20100826
 
 I wanted [Soul's Fire](https://web.archive.org/web/20100826000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Soul%27s+Fire) to be as versatile as possible, so I used a smattering of 5 power creatures (which lets [Mighty Emergence](https://web.archive.org/web/20100826000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mighty+Emergence) do its job.) [Rage Nimbus](https://web.archive.org/web/20100826000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rage+Nimbus) is a nifty guy; It'll be a 7/5 after Emerging Mightily, and can basically pick off opposing creatures with its activated ability. If you're worried the 7 power will go to waste, that's what [Soul's Fire](https://web.archive.org/web/20100826000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Soul%27s+Fire) is for! [Spellbreaker Behemoth](https://web.archive.org/web/20100826000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spellbreaker+Behemoth), meanwhile, is pretty broken, plus I've never used it. [Summit Apes](https://web.archive.org/web/20100826000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Summit+Apes) are a lot more frightening with the Emergence on the battlefield. 
 
-#### Soul Soup
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (20)
-
-2 [Arc Runner](https://web.archive.org/web/20100826000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArc%5D+%5BRunner%5D) 4 [Rage Nimbus](https://web.archive.org/web/20100826000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRage%5D+%5BNimbus%5D) 3 [Summit Apes](https://web.archive.org/web/20100826000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSummit%5D+%5BApes%5D) 3 [Spellbreaker Behemoth](https://web.archive.org/web/20100826000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpellbreaker%5D+%5BBehemoth%5D) 4 [Ridge Rannet](https://web.archive.org/web/20100826000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRidge%5D+%5BRannet%5D) 1 [Paleoloth](https://web.archive.org/web/20100826000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPaleoloth%5D) 3 [Charnelhoard Wurm](https://web.archive.org/web/20100826000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCharnelhoard%5D+%5BWurm%5D) 
-
-##### Sorcery (4)
-
-4 [Rampant Growth](https://web.archive.org/web/20100826000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRampant%5D+%5BGrowth%5D) 
-
-##### Instant (6)
-
-4 [Soul's Fire](https://web.archive.org/web/20100826000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoul%5D+%5BFire%5D) 2 [Naturalize](https://web.archive.org/web/20100826000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNaturalize%5D) 
-
-##### Enchantment (6)
-
-4 [Mighty Emergence](https://web.archive.org/web/20100826000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMighty%5D+%5BEmergence%5D) 2 [Bear Umbra](https://web.archive.org/web/20100826000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBear%5D+%5BUmbra%5D) 
-
-##### Land (24)
-
-4 [Savage Lands](https://web.archive.org/web/20100826000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSavage%5D+%5BLands%5D) 4 [Rootbound Crag](https://web.archive.org/web/20100826000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRootbound%5D+%5BCrag%5D) 2 [Dragonskull Summit](https://web.archive.org/web/20100826000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDragonskull%5D+%5BSummit%5D) 7 [Forest](https://web.archive.org/web/20100826000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 5 [Mountain](https://web.archive.org/web/20100826000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 2 [Swamp](https://web.archive.org/web/20100826000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 
-
-60 Cards 
-
-##### Red (14)
-
-2 [Arc Runner](https://web.archive.org/web/20100826000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArc%5D+%5BRunner%5D) 4 [Rage Nimbus](https://web.archive.org/web/20100826000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRage%5D+%5BNimbus%5D) 4 [Ridge Rannet](https://web.archive.org/web/20100826000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRidge%5D+%5BRannet%5D) 4 [Soul's Fire](https://web.archive.org/web/20100826000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoul%5D+%5BFire%5D) 
-
-##### Green (16)
-
-3 [Summit Apes](https://web.archive.org/web/20100826000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSummit%5D+%5BApes%5D) 1 [Paleoloth](https://web.archive.org/web/20100826000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPaleoloth%5D) 4 [Mighty Emergence](https://web.archive.org/web/20100826000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMighty%5D+%5BEmergence%5D) 2 [Bear Umbra](https://web.archive.org/web/20100826000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBear%5D+%5BUmbra%5D) 4 [Rampant Growth](https://web.archive.org/web/20100826000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRampant%5D+%5BGrowth%5D) 2 [Naturalize](https://web.archive.org/web/20100826000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNaturalize%5D) 
-
-##### Multi colored (6)
-
-3 [Spellbreaker Behemoth](https://web.archive.org/web/20100826000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpellbreaker%5D+%5BBehemoth%5D) 3 [Charnelhoard Wurm](https://web.archive.org/web/20100826000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCharnelhoard%5D+%5BWurm%5D) 
-
-##### Colorless (24)
-
-4 [Savage Lands](https://web.archive.org/web/20100826000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSavage%5D+%5BLands%5D) 4 [Rootbound Crag](https://web.archive.org/web/20100826000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRootbound%5D+%5BCrag%5D) 2 [Dragonskull Summit](https://web.archive.org/web/20100826000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDragonskull%5D+%5BSummit%5D) 7 [Forest](https://web.archive.org/web/20100826000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 5 [Mountain](https://web.archive.org/web/20100826000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 2 [Swamp](https://web.archive.org/web/20100826000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 
-
-60 Cards 
-
-##### 2 (6)
-
-4 [Rampant Growth](https://web.archive.org/web/20100826000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRampant%5D+%5BGrowth%5D) 2 [Naturalize](https://web.archive.org/web/20100826000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNaturalize%5D) 
-
-##### 3 (14)
-
-2 [Arc Runner](https://web.archive.org/web/20100826000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArc%5D+%5BRunner%5D) 4 [Rage Nimbus](https://web.archive.org/web/20100826000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRage%5D+%5BNimbus%5D) 4 [Mighty Emergence](https://web.archive.org/web/20100826000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMighty%5D+%5BEmergence%5D) 4 [Soul's Fire](https://web.archive.org/web/20100826000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoul%5D+%5BFire%5D) 
-
-##### 4 (8)
-
-3 [Summit Apes](https://web.archive.org/web/20100826000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSummit%5D+%5BApes%5D) 3 [Spellbreaker Behemoth](https://web.archive.org/web/20100826000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpellbreaker%5D+%5BBehemoth%5D) 2 [Bear Umbra](https://web.archive.org/web/20100826000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBear%5D+%5BUmbra%5D) 
-
-##### 6 (1)
-
-1 [Paleoloth](https://web.archive.org/web/20100826000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPaleoloth%5D) 
-
-##### 7 (7)
-
-4 [Ridge Rannet](https://web.archive.org/web/20100826000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRidge%5D+%5BRannet%5D) 3 [Charnelhoard Wurm](https://web.archive.org/web/20100826000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCharnelhoard%5D+%5BWurm%5D) 
-
-36 Cards 
-
-##### Common (30)
-
-7 [Forest](https://web.archive.org/web/20100826000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 5 [Mountain](https://web.archive.org/web/20100826000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 2 [Swamp](https://web.archive.org/web/20100826000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 2 [Arc Runner](https://web.archive.org/web/20100826000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArc%5D+%5BRunner%5D) 4 [Ridge Rannet](https://web.archive.org/web/20100826000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRidge%5D+%5BRannet%5D) 4 [Soul's Fire](https://web.archive.org/web/20100826000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoul%5D+%5BFire%5D) 4 [Rampant Growth](https://web.archive.org/web/20100826000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRampant%5D+%5BGrowth%5D) 2 [Naturalize](https://web.archive.org/web/20100826000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNaturalize%5D) 
-
-##### Uncommon (11)
-
-4 [Savage Lands](https://web.archive.org/web/20100826000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSavage%5D+%5BLands%5D) 3 [Summit Apes](https://web.archive.org/web/20100826000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSummit%5D+%5BApes%5D) 4 [Mighty Emergence](https://web.archive.org/web/20100826000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMighty%5D+%5BEmergence%5D) 
-
-##### Rare (19)
-
-4 [Rootbound Crag](https://web.archive.org/web/20100826000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRootbound%5D+%5BCrag%5D) 2 [Dragonskull Summit](https://web.archive.org/web/20100826000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDragonskull%5D+%5BSummit%5D) 4 [Rage Nimbus](https://web.archive.org/web/20100826000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRage%5D+%5BNimbus%5D) 3 [Spellbreaker Behemoth](https://web.archive.org/web/20100826000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpellbreaker%5D+%5BBehemoth%5D) 1 [Paleoloth](https://web.archive.org/web/20100826000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPaleoloth%5D) 3 [Charnelhoard Wurm](https://web.archive.org/web/20100826000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCharnelhoard%5D+%5BWurm%5D) 2 [Bear Umbra](https://web.archive.org/web/20100826000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBear%5D+%5BUmbra%5D) 
-
-60 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Savage+Lands)
-
-[Deal Another Hand](https://web.archive.org/web/20100826000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Bear+Umbra)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Arc+Runner)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Rage+Nimbus)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Spellbreaker+Behemoth)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Rootbound+Crag)
-
-a:18:{i:0;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Savage Lands";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";}i:1;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Rootbound Crag";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";}i:2;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Dragonskull Summit";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"2";}i:3;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Forest";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"7";}i:4;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Mountain";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"5";}i:5;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:5:"Swamp";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"2";}i:6;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Arc Runner";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";}i:7;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Rage Nimbus";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:8;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Summit Apes";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";}i:9;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:21:"Spellbreaker Behemoth";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";}i:10;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Ridge Rannet";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:11;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Paleoloth";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:12;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Charnelhoard Wurm";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";}i:13;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Mighty Emergence";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"4";}i:14;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Soul's Fire";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";}i:15;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Bear Umbra";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"2";}i:16;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Rampant Growth";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";}i:17;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Naturalize";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"2";}} 
+<section class="archive-deck" data-deck id="soul_soup">
+<h2>Soul Soup</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (20)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArc%5D+%5BRunner%5D">Arc Runner</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRage%5D+%5BNimbus%5D">Rage Nimbus</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSummit%5D+%5BApes%5D">Summit Apes</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpellbreaker%5D+%5BBehemoth%5D">Spellbreaker Behemoth</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRidge%5D+%5BRannet%5D">Ridge Rannet</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPaleoloth%5D">Paleoloth</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCharnelhoard%5D+%5BWurm%5D">Charnelhoard Wurm</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRampant%5D+%5BGrowth%5D">Rampant Growth</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (6)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoul%5D+%5BFire%5D">Soul's Fire</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNaturalize%5D">Naturalize</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (6)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMighty%5D+%5BEmergence%5D">Mighty Emergence</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBear%5D+%5BUmbra%5D">Bear Umbra</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (24)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSavage%5D+%5BLands%5D">Savage Lands</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRootbound%5D+%5BCrag%5D">Rootbound Crag</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDragonskull%5D+%5BSummit%5D">Dragonskull Summit</a></li>
+<li data-quantity="7"><span class="archive-deck-quantity">7</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D">Forest</a></li>
+<li data-quantity="5"><span class="archive-deck-quantity">5</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D">Mountain</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D">Swamp</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
   
 
@@ -394,93 +288,48 @@ My win condition is swinging with these fatties, with the help of [Voyager Drake
 
 Creature abilities that draw multiple cards, such as [Sphinx of Lost Truths](https://web.archive.org/web/20100826000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sphinx+of+Lost+Truths) or Riptide Survivor, can go nuts with the Sages on the board. [Fathom Seer](https://web.archive.org/web/20100826000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fathom+Seer) ([Aeon Chronicler](https://web.archive.org/web/20100826000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aeon+Chronicler)'s right hand man) can activate the turn you cast the Sages! [Reliquary Tower](https://web.archive.org/web/20100826000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Reliquary+Tower) can keep your hand loaded.
 
-#### Sages for the Aeons
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (34)
-
-4 [Sages of the Anima](https://web.archive.org/web/20100826000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSages%5D+%5Bof%5D+%5Bthe%5D+%5BAnima%5D) 3 [Aeon Chronicler](https://web.archive.org/web/20100826000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAeon%5D+%5BChronicler%5D) 3 [Overbeing of Myth](https://web.archive.org/web/20100826000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOverbeing%5D+%5Bof%5D+%5BMyth%5D) 2 [Voyager Drake](https://web.archive.org/web/20100826000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVoyager%5D+%5BDrake%5D) 4 [Sakura-Tribe Elder](https://web.archive.org/web/20100826000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSakura-Tribe%5D+%5BElder%5D) 3 [Yavimaya Elder](https://web.archive.org/web/20100826000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BYavimaya%5D+%5BElder%5D) 4 [Sylvan Ranger](https://web.archive.org/web/20100826000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSylvan%5D+%5BRanger%5D) 4 [Fathom Seer](https://web.archive.org/web/20100826000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFathom%5D+%5BSeer%5D) 3 [Riptide Survivor](https://web.archive.org/web/20100826000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRiptide%5D+%5BSurvivor%5D) 2 [Sphinx of Lost Truths](https://web.archive.org/web/20100826000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSphinx%5D+%5Bof%5D+%5BLost%5D+%5BTruths%5D) 2 [Loaming Shaman](https://web.archive.org/web/20100826000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLoaming%5D+%5BShaman%5D) 
-
-##### Land (24)
-
-4 [Reliquary Tower](https://web.archive.org/web/20100826000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReliquary%5D+%5BTower%5D) 4 [Breeding Pool](https://web.archive.org/web/20100826000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBreeding%5D+%5BPool%5D) 4 [Flooded Grove](https://web.archive.org/web/20100826000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlooded%5D+%5BGrove%5D) 7 [Island](https://web.archive.org/web/20100826000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 5 [Forest](https://web.archive.org/web/20100826000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 
-
-##### Other (2)
-
-2 Aether Adept 
-
-60 Cards 
-
-##### Blue (14)
-
-3 [Aeon Chronicler](https://web.archive.org/web/20100826000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAeon%5D+%5BChronicler%5D) 2 [Voyager Drake](https://web.archive.org/web/20100826000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVoyager%5D+%5BDrake%5D) 4 [Fathom Seer](https://web.archive.org/web/20100826000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFathom%5D+%5BSeer%5D) 3 [Riptide Survivor](https://web.archive.org/web/20100826000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRiptide%5D+%5BSurvivor%5D) 2 [Sphinx of Lost Truths](https://web.archive.org/web/20100826000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSphinx%5D+%5Bof%5D+%5BLost%5D+%5BTruths%5D) 
-
-##### Green (13)
-
-4 [Sakura-Tribe Elder](https://web.archive.org/web/20100826000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSakura-Tribe%5D+%5BElder%5D) 3 [Yavimaya Elder](https://web.archive.org/web/20100826000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BYavimaya%5D+%5BElder%5D) 4 [Sylvan Ranger](https://web.archive.org/web/20100826000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSylvan%5D+%5BRanger%5D) 2 [Loaming Shaman](https://web.archive.org/web/20100826000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLoaming%5D+%5BShaman%5D) 
-
-##### Multi colored (7)
-
-4 [Sages of the Anima](https://web.archive.org/web/20100826000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSages%5D+%5Bof%5D+%5Bthe%5D+%5BAnima%5D) 3 [Overbeing of Myth](https://web.archive.org/web/20100826000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOverbeing%5D+%5Bof%5D+%5BMyth%5D) 
-
-##### Colorless (26)
-
-4 [Reliquary Tower](https://web.archive.org/web/20100826000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReliquary%5D+%5BTower%5D) 4 [Breeding Pool](https://web.archive.org/web/20100826000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBreeding%5D+%5BPool%5D) 4 [Flooded Grove](https://web.archive.org/web/20100826000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlooded%5D+%5BGrove%5D) 7 [Island](https://web.archive.org/web/20100826000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 5 [Forest](https://web.archive.org/web/20100826000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 2 Aether Adept 
-
-60 Cards 
-
-##### 2 (12)
-
-4 [Sakura-Tribe Elder](https://web.archive.org/web/20100826000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSakura-Tribe%5D+%5BElder%5D) 4 [Sylvan Ranger](https://web.archive.org/web/20100826000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSylvan%5D+%5BRanger%5D) 4 [Fathom Seer](https://web.archive.org/web/20100826000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFathom%5D+%5BSeer%5D) 
-
-##### 3 (8)
-
-3 [Yavimaya Elder](https://web.archive.org/web/20100826000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BYavimaya%5D+%5BElder%5D) 3 [Riptide Survivor](https://web.archive.org/web/20100826000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRiptide%5D+%5BSurvivor%5D) 2 [Loaming Shaman](https://web.archive.org/web/20100826000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLoaming%5D+%5BShaman%5D) 
-
-##### 4 (2)
-
-2 [Voyager Drake](https://web.archive.org/web/20100826000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVoyager%5D+%5BDrake%5D) 
-
-##### 5 (12)
-
-4 [Sages of the Anima](https://web.archive.org/web/20100826000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSages%5D+%5Bof%5D+%5Bthe%5D+%5BAnima%5D) 3 [Aeon Chronicler](https://web.archive.org/web/20100826000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAeon%5D+%5BChronicler%5D) 3 [Overbeing of Myth](https://web.archive.org/web/20100826000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOverbeing%5D+%5Bof%5D+%5BMyth%5D) 2 [Sphinx of Lost Truths](https://web.archive.org/web/20100826000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSphinx%5D+%5Bof%5D+%5BLost%5D+%5BTruths%5D) 
-
-34 Cards 
-
-##### Common (29)
-
-7 [Island](https://web.archive.org/web/20100826000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 5 [Forest](https://web.archive.org/web/20100826000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 2 Aether Adept 4 [Sakura-Tribe Elder](https://web.archive.org/web/20100826000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSakura-Tribe%5D+%5BElder%5D) 3 [Yavimaya Elder](https://web.archive.org/web/20100826000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BYavimaya%5D+%5BElder%5D) 4 [Sylvan Ranger](https://web.archive.org/web/20100826000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSylvan%5D+%5BRanger%5D) 4 [Fathom Seer](https://web.archive.org/web/20100826000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFathom%5D+%5BSeer%5D) 
-
-##### Uncommon (11)
-
-4 [Reliquary Tower](https://web.archive.org/web/20100826000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReliquary%5D+%5BTower%5D) 2 [Voyager Drake](https://web.archive.org/web/20100826000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVoyager%5D+%5BDrake%5D) 3 [Riptide Survivor](https://web.archive.org/web/20100826000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRiptide%5D+%5BSurvivor%5D) 2 [Loaming Shaman](https://web.archive.org/web/20100826000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLoaming%5D+%5BShaman%5D) 
-
-##### Rare (20)
-
-4 [Breeding Pool](https://web.archive.org/web/20100826000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBreeding%5D+%5BPool%5D) 4 [Flooded Grove](https://web.archive.org/web/20100826000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlooded%5D+%5BGrove%5D) 4 [Sages of the Anima](https://web.archive.org/web/20100826000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSages%5D+%5Bof%5D+%5Bthe%5D+%5BAnima%5D) 3 [Aeon Chronicler](https://web.archive.org/web/20100826000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAeon%5D+%5BChronicler%5D) 3 [Overbeing of Myth](https://web.archive.org/web/20100826000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOverbeing%5D+%5Bof%5D+%5BMyth%5D) 2 [Sphinx of Lost Truths](https://web.archive.org/web/20100826000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSphinx%5D+%5Bof%5D+%5BLost%5D+%5BTruths%5D) 
-
-60 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Reliquary+Tower)
-
-[Deal Another Hand](https://web.archive.org/web/20100826000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Loaming+Shaman)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Reliquary+Tower)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Aeon+Chronicler)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Voyager+Drake)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Sages+of+the+Anima)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Sakura-Tribe+Elder)
-
-a:17:{i:0;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Reliquary Tower";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";}i:1;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Breeding Pool";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";}i:2;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Flooded Grove";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";}i:3;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Island";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"7";}i:4;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Forest";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"5";}i:5;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":0:{}s:4:"type";s:5:"Other";s:10:"deck\_count";s:1:"2";}i:6;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Sages of the Anima";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:7;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Aeon Chronicler";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";}i:8;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Overbeing of Myth";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";}i:9;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Voyager Drake";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";}i:10;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Sakura-Tribe Elder";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:11;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Yavimaya Elder";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";}i:12;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Sylvan Ranger";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:13;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Fathom Seer";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:14;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Riptide Survivor";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";}i:15;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:21:"Sphinx of Lost Truths";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";}i:16;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Loaming Shaman";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";}} 
+<section class="archive-deck" data-deck id="sages_for_the_aeons">
+<h2>Sages for the Aeons</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (34)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSages%5D+%5Bof%5D+%5Bthe%5D+%5BAnima%5D">Sages of the Anima</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAeon%5D+%5BChronicler%5D">Aeon Chronicler</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOverbeing%5D+%5Bof%5D+%5BMyth%5D">Overbeing of Myth</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVoyager%5D+%5BDrake%5D">Voyager Drake</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSakura-Tribe%5D+%5BElder%5D">Sakura-Tribe Elder</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BYavimaya%5D+%5BElder%5D">Yavimaya Elder</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSylvan%5D+%5BRanger%5D">Sylvan Ranger</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFathom%5D+%5BSeer%5D">Fathom Seer</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRiptide%5D+%5BSurvivor%5D">Riptide Survivor</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSphinx%5D+%5Bof%5D+%5BLost%5D+%5BTruths%5D">Sphinx of Lost Truths</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLoaming%5D+%5BShaman%5D">Loaming Shaman</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (24)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReliquary%5D+%5BTower%5D">Reliquary Tower</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBreeding%5D+%5BPool%5D">Breeding Pool</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlooded%5D+%5BGrove%5D">Flooded Grove</a></li>
+<li data-quantity="7"><span class="archive-deck-quantity">7</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D">Island</a></li>
+<li data-quantity="5"><span class="archive-deck-quantity">5</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D">Forest</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Other (2)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Aether+Adept">Aether Adept</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
   
 

@@ -147,125 +147,66 @@ No, I can't either. Let's go onto the next idea.
 
 Hmmm. A deck that uses all ten, eh? There's that convenient 5-color format that uses 250 cards, but that feels like cheating now that we're at the moment of truth. Of course, I *will* be using all five colors, within my normal 60-card deck parameters. The tendency toward four copies of cards, however, I throw out the window:
 
-#### KhangeYourLatitude.deq
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (20)
-
-3 [Karona, False God](https://web.archive.org/web/20030520000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKarona,%5D+%5BFalse%5D+%5BGod%5D) 4 [Shivan Zombie](https://web.archive.org/web/20030520000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShivan%5D+%5BZombie%5D) 4 [Intrepid Hero](https://web.archive.org/web/20030520000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIntrepid%5D+%5BHero%5D) 2 [Mistform Wall](https://web.archive.org/web/20030520000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMistform%5D+%5BWall%5D) 1 [Crystalline Sliver](https://web.archive.org/web/20030520000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrystalline%5D+%5BSliver%5D) 1 [Brood Sliver](https://web.archive.org/web/20030520000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrood%5D+%5BSliver%5D) 1 [Ward Sliver](https://web.archive.org/web/20030520000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWard%5D+%5BSliver%5D) 1 [Sliver Overlord](https://web.archive.org/web/20030520000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSliver%5D+%5BOverlord%5D) 1 [Sliver Queen](https://web.archive.org/web/20030520000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSliver%5D+%5BQueen%5D) 1 [Dragon Mage](https://web.archive.org/web/20030520000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDragon%5D+%5BMage%5D) 1 [Archangel](https://web.archive.org/web/20030520000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArchangel%5D) 
-
-##### Sorcery (1)
-
-1 [Kaboom!](https://web.archive.org/web/20030520000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKaboom!%5D) 
-
-##### Instant (6)
-
-2 [Corpse Dance](https://web.archive.org/web/20030520000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCorpse%5D+%5BDance%5D) 4 [Radiant's Judgment](https://web.archive.org/web/20030520000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRadiant%5D+%5BJudgment%5D) 
-
-##### Enchantment (7)
-
-3 [Sneak Attack](https://web.archive.org/web/20030520000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSneak%5D+%5BAttack%5D) 2 [Fervent Charge](https://web.archive.org/web/20030520000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFervent%5D+%5BCharge%5D) 2 [Astral Slide](https://web.archive.org/web/20030520000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAstral%5D+%5BSlide%5D) 
-
-##### Land (26)
-
-4 [Forgotten Cave](https://web.archive.org/web/20030520000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForgotten%5D+%5BCave%5D) 2 [Secluded Steppe](https://web.archive.org/web/20030520000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSecluded%5D+%5BSteppe%5D) 2 [Polluted Mire](https://web.archive.org/web/20030520000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPolluted%5D+%5BMire%5D) 4 [Savannah](https://web.archive.org/web/20030520000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSavannah%5D) 4 [Taiga](https://web.archive.org/web/20030520000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTaiga%5D) 4 [Badlands](https://web.archive.org/web/20030520000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBadlands%5D) 3 [Mountain](https://web.archive.org/web/20030520000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 3 [Plains](https://web.archive.org/web/20030520000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 
-
-60 Cards 
-
-##### White (12)
-
-4 [Intrepid Hero](https://web.archive.org/web/20030520000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIntrepid%5D+%5BHero%5D) 1 [Ward Sliver](https://web.archive.org/web/20030520000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWard%5D+%5BSliver%5D) 1 [Archangel](https://web.archive.org/web/20030520000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArchangel%5D) 4 [Radiant's Judgment](https://web.archive.org/web/20030520000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRadiant%5D+%5BJudgment%5D) 2 [Astral Slide](https://web.archive.org/web/20030520000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAstral%5D+%5BSlide%5D) 
-
-##### Blue (2)
-
-2 [Mistform Wall](https://web.archive.org/web/20030520000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMistform%5D+%5BWall%5D) 
-
-##### Black (2)
-
-2 [Corpse Dance](https://web.archive.org/web/20030520000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCorpse%5D+%5BDance%5D) 
-
-##### Red (5)
-
-1 [Dragon Mage](https://web.archive.org/web/20030520000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDragon%5D+%5BMage%5D) 3 [Sneak Attack](https://web.archive.org/web/20030520000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSneak%5D+%5BAttack%5D) 1 [Kaboom!](https://web.archive.org/web/20030520000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKaboom!%5D) 
-
-##### Green (1)
-
-1 [Brood Sliver](https://web.archive.org/web/20030520000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrood%5D+%5BSliver%5D) 
-
-##### Multi colored (12)
-
-3 [Karona, False God](https://web.archive.org/web/20030520000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKarona,%5D+%5BFalse%5D+%5BGod%5D) 4 [Shivan Zombie](https://web.archive.org/web/20030520000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShivan%5D+%5BZombie%5D) 1 [Crystalline Sliver](https://web.archive.org/web/20030520000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrystalline%5D+%5BSliver%5D) 1 [Sliver Overlord](https://web.archive.org/web/20030520000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSliver%5D+%5BOverlord%5D) 1 [Sliver Queen](https://web.archive.org/web/20030520000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSliver%5D+%5BQueen%5D) 2 [Fervent Charge](https://web.archive.org/web/20030520000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFervent%5D+%5BCharge%5D) 
-
-##### Colorless (26)
-
-4 [Forgotten Cave](https://web.archive.org/web/20030520000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForgotten%5D+%5BCave%5D) 2 [Secluded Steppe](https://web.archive.org/web/20030520000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSecluded%5D+%5BSteppe%5D) 2 [Polluted Mire](https://web.archive.org/web/20030520000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPolluted%5D+%5BMire%5D) 4 [Savannah](https://web.archive.org/web/20030520000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSavannah%5D) 4 [Taiga](https://web.archive.org/web/20030520000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTaiga%5D) 4 [Badlands](https://web.archive.org/web/20030520000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBadlands%5D) 3 [Mountain](https://web.archive.org/web/20030520000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 3 [Plains](https://web.archive.org/web/20030520000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 
-
-60 Cards 
-
-##### 2 (5)
-
-4 [Shivan Zombie](https://web.archive.org/web/20030520000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShivan%5D+%5BZombie%5D) 1 [Crystalline Sliver](https://web.archive.org/web/20030520000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrystalline%5D+%5BSliver%5D) 
-
-##### 3 (14)
-
-4 [Intrepid Hero](https://web.archive.org/web/20030520000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIntrepid%5D+%5BHero%5D) 2 [Mistform Wall](https://web.archive.org/web/20030520000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMistform%5D+%5BWall%5D) 2 [Corpse Dance](https://web.archive.org/web/20030520000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCorpse%5D+%5BDance%5D) 4 [Radiant's Judgment](https://web.archive.org/web/20030520000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRadiant%5D+%5BJudgment%5D) 2 [Astral Slide](https://web.archive.org/web/20030520000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAstral%5D+%5BSlide%5D) 
-
-##### 4 (5)
-
-3 [Sneak Attack](https://web.archive.org/web/20030520000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSneak%5D+%5BAttack%5D) 2 [Fervent Charge](https://web.archive.org/web/20030520000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFervent%5D+%5BCharge%5D) 
-
-##### 5 (5)
-
-1 [Brood Sliver](https://web.archive.org/web/20030520000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrood%5D+%5BSliver%5D) 1 [Ward Sliver](https://web.archive.org/web/20030520000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWard%5D+%5BSliver%5D) 1 [Sliver Overlord](https://web.archive.org/web/20030520000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSliver%5D+%5BOverlord%5D) 1 [Sliver Queen](https://web.archive.org/web/20030520000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSliver%5D+%5BQueen%5D) 1 [Kaboom!](https://web.archive.org/web/20030520000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKaboom!%5D) 
-
-##### 6 (3)
-
-3 [Karona, False God](https://web.archive.org/web/20030520000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKarona,%5D+%5BFalse%5D+%5BGod%5D) 
-
-##### 7 (2)
-
-1 [Dragon Mage](https://web.archive.org/web/20030520000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDragon%5D+%5BMage%5D) 1 [Archangel](https://web.archive.org/web/20030520000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArchangel%5D) 
-
-34 Cards 
-
-##### Common (22)
-
-4 [Forgotten Cave](https://web.archive.org/web/20030520000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForgotten%5D+%5BCave%5D) 2 [Polluted Mire](https://web.archive.org/web/20030520000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPolluted%5D+%5BMire%5D) 3 [Mountain](https://web.archive.org/web/20030520000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 3 [Plains](https://web.archive.org/web/20030520000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 4 [Shivan Zombie](https://web.archive.org/web/20030520000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShivan%5D+%5BZombie%5D) 2 [Mistform Wall](https://web.archive.org/web/20030520000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMistform%5D+%5BWall%5D) 4 [Radiant's Judgment](https://web.archive.org/web/20030520000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRadiant%5D+%5BJudgment%5D) 
-
-##### Uncommon (8)
-
-2 [Secluded Steppe](https://web.archive.org/web/20030520000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSecluded%5D+%5BSteppe%5D) 1 [Crystalline Sliver](https://web.archive.org/web/20030520000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrystalline%5D+%5BSliver%5D) 1 [Ward Sliver](https://web.archive.org/web/20030520000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWard%5D+%5BSliver%5D) 1 [Dragon Mage](https://web.archive.org/web/20030520000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDragon%5D+%5BMage%5D) 1 [Archangel](https://web.archive.org/web/20030520000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArchangel%5D) 2 [Astral Slide](https://web.archive.org/web/20030520000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAstral%5D+%5BSlide%5D) 
-
-##### Rare (29)
-
-4 [Savannah](https://web.archive.org/web/20030520000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSavannah%5D) 4 [Taiga](https://web.archive.org/web/20030520000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTaiga%5D) 4 [Badlands](https://web.archive.org/web/20030520000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBadlands%5D) 3 [Karona, False God](https://web.archive.org/web/20030520000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKarona,%5D+%5BFalse%5D+%5BGod%5D) 4 [Intrepid Hero](https://web.archive.org/web/20030520000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIntrepid%5D+%5BHero%5D) 1 [Brood Sliver](https://web.archive.org/web/20030520000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrood%5D+%5BSliver%5D) 1 [Sliver Overlord](https://web.archive.org/web/20030520000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSliver%5D+%5BOverlord%5D) 3 [Sneak Attack](https://web.archive.org/web/20030520000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSneak%5D+%5BAttack%5D) 2 [Corpse Dance](https://web.archive.org/web/20030520000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCorpse%5D+%5BDance%5D) 2 [Fervent Charge](https://web.archive.org/web/20030520000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFervent%5D+%5BCharge%5D) 1 [Kaboom!](https://web.archive.org/web/20030520000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKaboom!%5D) 
-
-##### Mythic (1)
-
-1 [Sliver Queen](https://web.archive.org/web/20030520000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSliver%5D+%5BQueen%5D) 
-
-60 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forgotten+Cave)
-
-[Deal Another Hand](https://web.archive.org/web/20030520000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Radiant%27s+Judgment)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Taiga)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Radiant%27s+Judgment)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Radiant%27s+Judgment)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Astral+Slide)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Plains)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mistform+Wall)
-
-a:25:{i:0;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Forgotten Cave";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Secluded Steppe";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Polluted Mire";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Savannah";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:5:"Taiga";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Badlands";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Mountain";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Plains";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Karona, False God";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Shivan Zombie";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Intrepid Hero";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Mistform Wall";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Crystalline Sliver";s:22:"field\_card\_image\_front";a:0:{}}}i:13;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Brood Sliver";s:22:"field\_card\_image\_front";a:0:{}}}i:14;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Ward Sliver";s:22:"field\_card\_image\_front";a:0:{}}}i:15;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Sliver Overlord";s:22:"field\_card\_image\_front";a:0:{}}}i:16;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Sliver Queen";s:22:"field\_card\_image\_front";a:0:{}}}i:17;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Dragon Mage";s:22:"field\_card\_image\_front";a:0:{}}}i:18;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Archangel";s:22:"field\_card\_image\_front";a:0:{}}}i:19;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Sneak Attack";s:22:"field\_card\_image\_front";a:0:{}}}i:20;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Corpse Dance";s:22:"field\_card\_image\_front";a:0:{}}}i:21;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Fervent Charge";s:22:"field\_card\_image\_front";a:0:{}}}i:22;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:7:"Kaboom!";s:22:"field\_card\_image\_front";a:0:{}}}i:23;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Radiant's Judgment";s:22:"field\_card\_image\_front";a:0:{}}}i:24;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Astral Slide";s:22:"field\_card\_image\_front";a:0:{}}}} 
+<section class="archive-deck" data-deck id="khangeyourlatitudedeq">
+<h2>KhangeYourLatitude.deq</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (20)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKarona,%5D+%5BFalse%5D+%5BGod%5D">Karona, False God</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShivan%5D+%5BZombie%5D">Shivan Zombie</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIntrepid%5D+%5BHero%5D">Intrepid Hero</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMistform%5D+%5BWall%5D">Mistform Wall</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrystalline%5D+%5BSliver%5D">Crystalline Sliver</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrood%5D+%5BSliver%5D">Brood Sliver</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWard%5D+%5BSliver%5D">Ward Sliver</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSliver%5D+%5BOverlord%5D">Sliver Overlord</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSliver%5D+%5BQueen%5D">Sliver Queen</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDragon%5D+%5BMage%5D">Dragon Mage</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArchangel%5D">Archangel</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (1)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKaboom!%5D">Kaboom!</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (6)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCorpse%5D+%5BDance%5D">Corpse Dance</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRadiant%5D+%5BJudgment%5D">Radiant's Judgment</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (7)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSneak%5D+%5BAttack%5D">Sneak Attack</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFervent%5D+%5BCharge%5D">Fervent Charge</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAstral%5D+%5BSlide%5D">Astral Slide</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (26)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForgotten%5D+%5BCave%5D">Forgotten Cave</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSecluded%5D+%5BSteppe%5D">Secluded Steppe</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPolluted%5D+%5BMire%5D">Polluted Mire</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSavannah%5D">Savannah</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTaiga%5D">Taiga</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBadlands%5D">Badlands</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D">Mountain</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D">Plains</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 Nothing like a five-color deck with green as the "least" color, am I right? The aggressive nature of the deck, combined with the major tricks ([Sneak Attack](https://web.archive.org/web/20030520000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sneak+Attack)/[Corpse Dance](https://web.archive.org/web/20030520000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Corpse+Dance), as well as [Intrepid Hero](https://web.archive.org/web/20030520000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Intrepid+Hero)), requires red-black-white. This makes [Fervent Charge](https://web.archive.org/web/20030520000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fervent+Charge) a better choice, perhaps, than [Gratuitous Violence](https://web.archive.org/web/20030520000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gratuitous+Violence). (Tough call. You can get an honest 10/10 with the former for lower converted cost, or a virtual 16/8 with the latter with a higher but easier mana cost. Since the Charge pumps all your creatures no matter what you call, I'm sticking with that one.)
 

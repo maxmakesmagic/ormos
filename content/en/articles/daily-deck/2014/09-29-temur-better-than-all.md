@@ -66,116 +66,76 @@ Today's Deck is from Hall of Famer Paulo Vitor Damo da Rosa, and is his winning 
 
 The backbone of the deck comes from its mana acceleration. [Lotus Cobra](https://web.archive.org/web/20140929000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lotus+Cobra), [Explore](https://web.archive.org/web/20140929000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Explore), and [Oracle of Mul Daya](https://web.archive.org/web/20140929000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Oracle+of+Mul+Daya) make it easy to quickly put lots of lands into play. This makes [Avenger of Zendikar](https://web.archive.org/web/20140929000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Avenger+of+Zendikar) an incredible threat, and it can easily provide a lethal attack in one turn cycle. Red provides some efficient removal to help buy you enough time to develop lands (and kill opposing Cobras and Oracles!). Blue? How about [Jace, the Mind Sculptor](https://web.archive.org/web/20140929000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jace%2C+the+Mind+Sculptor)? That seems like a great reason to play blue by itself.
 
-#### Paulo Vitor's Temur Ramp
-
-##### 
-
-[![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)](https://web.archive.org/web/20140929000000/http://magic.wizards.com/en/decklist/deck-list-7b266e45c1c0d1762df65086ebdf3d15.txt?n=Paulo%20Vitor%27s%20Temur%20Ramp)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Planeswalker (4)
-
-4 [Jace, the Mind Sculptor](https://web.archive.org/web/20140929000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Jace%252C%2Bthe%2BMind%2BSculptor) 
-
-##### Creature (14)
-
-3 [Oracle of Mul Daya](https://web.archive.org/web/20140929000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Oracle%2Bof%2BMul%2BDaya) 4 [Lotus Cobra](https://web.archive.org/web/20140929000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Lotus%2BCobra) 3 [Goblin Ruinblaster](https://web.archive.org/web/20140929000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Goblin%2BRuinblaster) 2 [Sphinx of Lost Truths](https://web.archive.org/web/20140929000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Sphinx%2Bof%2BLost%2BTruths) 2 [Avenger of Zendikar](https://web.archive.org/web/20140929000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Avenger%2Bof%2BZendikar) 
-
-##### Sorcery (6)
-
-4 [Explore](https://web.archive.org/web/20140929000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Explore) 2 [Flame Slash](https://web.archive.org/web/20140929000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Flame%2BSlash) 
-
-##### Instant (8)
-
-4 [Burst Lightning](https://web.archive.org/web/20140929000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Burst%2BLightning) 2 [Deprive](https://web.archive.org/web/20140929000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Deprive) 2 [Comet Storm](https://web.archive.org/web/20140929000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Comet%2BStorm) 
-
-##### Land (28)
-
-4 [Raging Ravine](https://web.archive.org/web/20140929000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Raging%2BRavine) 4 [Misty Rainforest](https://web.archive.org/web/20140929000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Misty%2BRainforest) 4 [Scalding Tarn](https://web.archive.org/web/20140929000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Scalding%2BTarn) 3 [Halimar Depths](https://web.archive.org/web/20140929000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Halimar%2BDepths) 2 [Kazandu Refuge](https://web.archive.org/web/20140929000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Kazandu%2BRefuge) 1 [Evolving Wilds](https://web.archive.org/web/20140929000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Evolving%2BWilds) 4 [Island](https://web.archive.org/web/20140929000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Island) 3 [Mountain](https://web.archive.org/web/20140929000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Mountain) 3 [Forest](https://web.archive.org/web/20140929000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Forest) 
-
-60 Cards 
-
-##### Sideboard (15)
-
-1 [Goblin Ruinblaster](https://web.archive.org/web/20140929000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Goblin%2BRuinblaster) 1 [Deprive](https://web.archive.org/web/20140929000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Deprive) 2 [Flame Slash](https://web.archive.org/web/20140929000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Flame%2BSlash) 1 [Hellkite Charger](https://web.archive.org/web/20140929000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Hellkite%2BCharger) 1 [Rampaging Baloths](https://web.archive.org/web/20140929000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Rampaging%2BBaloths) 2 [Spell Pierce](https://web.archive.org/web/20140929000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Spell%2BPierce) 2 [Searing Blaze](https://web.archive.org/web/20140929000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Searing%2BBlaze) 1 [Cunning Sparkmage](https://web.archive.org/web/20140929000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Cunning%2BSparkmage) 2 [Vapor Snare](https://web.archive.org/web/20140929000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Vapor%2BSnare) 1 [Forked Bolt](https://web.archive.org/web/20140929000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Forked%2BBolt) 1 [Mold Shambler](https://web.archive.org/web/20140929000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Mold%2BShambler) 
-
-##### Blue (13)
-
-2 [Sphinx of Lost Truths](https://web.archive.org/web/20140929000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Sphinx%2Bof%2BLost%2BTruths) 4 [Jace, the Mind Sculptor](https://web.archive.org/web/20140929000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Jace%252C%2Bthe%2BMind%2BSculptor) 3 [Deprive](https://web.archive.org/web/20140929000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Deprive) 2 [Spell Pierce](https://web.archive.org/web/20140929000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Spell%2BPierce) 2 [Vapor Snare](https://web.archive.org/web/20140929000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Vapor%2BSnare) 
-
-##### Red (19)
-
-4 [Goblin Ruinblaster](https://web.archive.org/web/20140929000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Goblin%2BRuinblaster) 4 [Burst Lightning](https://web.archive.org/web/20140929000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Burst%2BLightning) 4 [Flame Slash](https://web.archive.org/web/20140929000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Flame%2BSlash) 2 [Comet Storm](https://web.archive.org/web/20140929000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Comet%2BStorm) 1 [Hellkite Charger](https://web.archive.org/web/20140929000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Hellkite%2BCharger) 2 [Searing Blaze](https://web.archive.org/web/20140929000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Searing%2BBlaze) 1 [Cunning Sparkmage](https://web.archive.org/web/20140929000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Cunning%2BSparkmage) 1 [Forked Bolt](https://web.archive.org/web/20140929000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Forked%2BBolt) 
-
-##### Green (15)
-
-3 [Oracle of Mul Daya](https://web.archive.org/web/20140929000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Oracle%2Bof%2BMul%2BDaya) 4 [Lotus Cobra](https://web.archive.org/web/20140929000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Lotus%2BCobra) 2 [Avenger of Zendikar](https://web.archive.org/web/20140929000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Avenger%2Bof%2BZendikar) 4 [Explore](https://web.archive.org/web/20140929000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Explore) 1 [Rampaging Baloths](https://web.archive.org/web/20140929000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Rampaging%2BBaloths) 1 [Mold Shambler](https://web.archive.org/web/20140929000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Mold%2BShambler) 
-
-##### Colorless (28)
-
-4 [Raging Ravine](https://web.archive.org/web/20140929000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Raging%2BRavine) 4 [Misty Rainforest](https://web.archive.org/web/20140929000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Misty%2BRainforest) 4 [Scalding Tarn](https://web.archive.org/web/20140929000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Scalding%2BTarn) 3 [Halimar Depths](https://web.archive.org/web/20140929000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Halimar%2BDepths) 2 [Kazandu Refuge](https://web.archive.org/web/20140929000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Kazandu%2BRefuge) 1 [Evolving Wilds](https://web.archive.org/web/20140929000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Evolving%2BWilds) 4 [Island](https://web.archive.org/web/20140929000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Island) 3 [Mountain](https://web.archive.org/web/20140929000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Mountain) 3 [Forest](https://web.archive.org/web/20140929000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Forest) 
-
-75 Cards 
-
-##### 1 (11)
-
-4 [Burst Lightning](https://web.archive.org/web/20140929000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Burst%2BLightning) 4 [Flame Slash](https://web.archive.org/web/20140929000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Flame%2BSlash) 2 [Spell Pierce](https://web.archive.org/web/20140929000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Spell%2BPierce) 1 [Forked Bolt](https://web.archive.org/web/20140929000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Forked%2BBolt) 
-
-##### 2 (15)
-
-4 [Lotus Cobra](https://web.archive.org/web/20140929000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Lotus%2BCobra) 4 [Explore](https://web.archive.org/web/20140929000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Explore) 3 [Deprive](https://web.archive.org/web/20140929000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Deprive) 2 [Comet Storm](https://web.archive.org/web/20140929000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Comet%2BStorm) 2 [Searing Blaze](https://web.archive.org/web/20140929000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Searing%2BBlaze) 
-
-##### 3 (5)
-
-4 [Goblin Ruinblaster](https://web.archive.org/web/20140929000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Goblin%2BRuinblaster) 1 [Cunning Sparkmage](https://web.archive.org/web/20140929000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Cunning%2BSparkmage) 
-
-##### 4 (8)
-
-3 [Oracle of Mul Daya](https://web.archive.org/web/20140929000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Oracle%2Bof%2BMul%2BDaya) 4 [Jace, the Mind Sculptor](https://web.archive.org/web/20140929000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Jace%252C%2Bthe%2BMind%2BSculptor) 1 [Mold Shambler](https://web.archive.org/web/20140929000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Mold%2BShambler) 
-
-##### 5 (4)
-
-2 [Sphinx of Lost Truths](https://web.archive.org/web/20140929000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Sphinx%2Bof%2BLost%2BTruths) 2 [Vapor Snare](https://web.archive.org/web/20140929000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Vapor%2BSnare) 
-
-##### 6 (2)
-
-1 [Hellkite Charger](https://web.archive.org/web/20140929000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Hellkite%2BCharger) 1 [Rampaging Baloths](https://web.archive.org/web/20140929000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Rampaging%2BBaloths) 
-
-##### 7 (2)
-
-2 [Avenger of Zendikar](https://web.archive.org/web/20140929000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Avenger%2Bof%2BZendikar) 
-
-47 Cards 
-
-##### Common (34)
-
-3 [Halimar Depths](https://web.archive.org/web/20140929000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Halimar%2BDepths) 1 [Evolving Wilds](https://web.archive.org/web/20140929000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Evolving%2BWilds) 4 [Island](https://web.archive.org/web/20140929000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Island) 3 [Mountain](https://web.archive.org/web/20140929000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Mountain) 3 [Forest](https://web.archive.org/web/20140929000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Forest) 4 [Explore](https://web.archive.org/web/20140929000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Explore) 4 [Burst Lightning](https://web.archive.org/web/20140929000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Burst%2BLightning) 3 [Deprive](https://web.archive.org/web/20140929000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Deprive) 4 [Flame Slash](https://web.archive.org/web/20140929000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Flame%2BSlash) 2 [Spell Pierce](https://web.archive.org/web/20140929000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Spell%2BPierce) 2 [Searing Blaze](https://web.archive.org/web/20140929000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Searing%2BBlaze) 1 [Mold Shambler](https://web.archive.org/web/20140929000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Mold%2BShambler) 
-
-##### Uncommon (10)
-
-2 [Kazandu Refuge](https://web.archive.org/web/20140929000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Kazandu%2BRefuge) 4 [Goblin Ruinblaster](https://web.archive.org/web/20140929000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Goblin%2BRuinblaster) 1 [Cunning Sparkmage](https://web.archive.org/web/20140929000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Cunning%2BSparkmage) 2 [Vapor Snare](https://web.archive.org/web/20140929000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Vapor%2BSnare) 1 [Forked Bolt](https://web.archive.org/web/20140929000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Forked%2BBolt) 
-
-##### Rare (18)
-
-4 [Raging Ravine](https://web.archive.org/web/20140929000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Raging%2BRavine) 4 [Misty Rainforest](https://web.archive.org/web/20140929000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Misty%2BRainforest) 4 [Scalding Tarn](https://web.archive.org/web/20140929000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Scalding%2BTarn) 3 [Oracle of Mul Daya](https://web.archive.org/web/20140929000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Oracle%2Bof%2BMul%2BDaya) 2 [Sphinx of Lost Truths](https://web.archive.org/web/20140929000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Sphinx%2Bof%2BLost%2BTruths) 1 [Hellkite Charger](https://web.archive.org/web/20140929000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Hellkite%2BCharger) 
-
-##### Mythic (13)
-
-4 [Lotus Cobra](https://web.archive.org/web/20140929000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Lotus%2BCobra) 2 [Avenger of Zendikar](https://web.archive.org/web/20140929000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Avenger%2Bof%2BZendikar) 4 [Jace, the Mind Sculptor](https://web.archive.org/web/20140929000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Jace%252C%2Bthe%2BMind%2BSculptor) 2 [Comet Storm](https://web.archive.org/web/20140929000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Comet%2BStorm) 1 [Rampaging Baloths](https://web.archive.org/web/20140929000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Rampaging%2BBaloths) 
-
-75 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Raging+Ravine) 
-
-[Deal Another Hand](https://web.archive.org/web/20140929000000/http://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Deprive)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Scalding+Tarn)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Jace%2C+the+Mind+Sculptor)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Goblin+Ruinblaster)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Sphinx+of+Lost+Truths)
+<section class="archive-deck" data-deck id="paulo_vitors_temur_ramp">
+<h2>Paulo Vitor's Temur Ramp</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Planeswalker (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Jace%252C%2Bthe%2BMind%2BSculptor">Jace, the Mind Sculptor</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Creature (14)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Oracle%2Bof%2BMul%2BDaya">Oracle of Mul Daya</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Lotus%2BCobra">Lotus Cobra</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Goblin%2BRuinblaster">Goblin Ruinblaster</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Sphinx%2Bof%2BLost%2BTruths">Sphinx of Lost Truths</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Avenger%2Bof%2BZendikar">Avenger of Zendikar</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (6)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Explore">Explore</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Flame%2BSlash">Flame Slash</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (8)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Burst%2BLightning">Burst Lightning</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Deprive">Deprive</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Comet%2BStorm">Comet Storm</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (28)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Raging%2BRavine">Raging Ravine</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Misty%2BRainforest">Misty Rainforest</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Scalding%2BTarn">Scalding Tarn</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Halimar%2BDepths">Halimar Depths</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Kazandu%2BRefuge">Kazandu Refuge</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Evolving%2BWilds">Evolving Wilds</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Island">Island</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Mountain">Mountain</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Forest">Forest</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (15)</h3>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Goblin%2BRuinblaster">Goblin Ruinblaster</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Deprive">Deprive</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Flame%2BSlash">Flame Slash</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Hellkite%2BCharger">Hellkite Charger</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Rampaging%2BBaloths">Rampaging Baloths</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Spell%2BPierce">Spell Pierce</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Searing%2BBlaze">Searing Blaze</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Cunning%2BSparkmage">Cunning Sparkmage</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Vapor%2BSnare">Vapor Snare</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Forked%2BBolt">Forked Bolt</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Mold%2BShambler">Mold Shambler</a></li>
+</ul>
+</div>
+</div>
+</div>
+</section>

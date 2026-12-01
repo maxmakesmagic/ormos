@@ -118,102 +118,65 @@ Because why wouldn't they be? If you've never played an *Un*\- set, get ready fo
 
 With plenty of fliers, [Hour of Eternity](https://web.archive.org/web/20170725000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hour+of+Eternity), and some powerful removal, Atsuki managed to push this unconventional *Hour of Devastation* Draft deck all the way to second place at Grand Prix Kyoto. Well done, Atsuki!
 
-#### Atsuki Kira's Hour of Devastation Draft
-
-##### 
-
- ![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (12)
-
-2 [Spellweaver Eternal](https://web.archive.org/web/20170725000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpellweaver%5D+%5BEternal%5D) 2 [Ruin Rat](https://web.archive.org/web/20170725000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRuin%5D+%5BRat%5D) 1 [Angler Drake](https://web.archive.org/web/20170725000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAngler%5D+%5BDrake%5D) 1 [River Serpent](https://web.archive.org/web/20170725000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRiver%5D+%5BSerpent%5D) 1 [Seeker of Insight](https://web.archive.org/web/20170725000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeeker%5D+%5Bof%5D+%5BInsight%5D) 1 [Horror of the Broken Lands](https://web.archive.org/web/20170725000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHorror%5D+%5Bof%5D+%5Bthe%5D+%5BBroken%5D+%5BLands%5D) 1 [Aven Reedstalker](https://web.archive.org/web/20170725000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAven%5D+%5BReedstalker%5D) 1 [Nimble Obstructionist](https://web.archive.org/web/20170725000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNimble%5D+%5BObstructionist%5D) 1 [Carrion Screecher](https://web.archive.org/web/20170725000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCarrion%5D+%5BScreecher%5D) 1 [Scrounger of Souls](https://web.archive.org/web/20170725000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScrounger%5D+%5Bof%5D+%5BSouls%5D) 
-
-##### Sorcery (5)
-
-1 [Stir the Sands](https://web.archive.org/web/20170725000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStir%5D+%5Bthe%5D+%5BSands%5D) 1 [Rags // Riches](https://web.archive.org/web/20170725000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRags%5D+%5B&%5D+%5BRiches%5D) 1 [Hour of Eternity](https://web.archive.org/web/20170725000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHour%5D+%5Bof%5D+%5BEternity%5D) 1 [Lethal Sting](https://web.archive.org/web/20170725000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLethal%5D+%5BSting%5D) 1 [Torment of Hailfire](https://web.archive.org/web/20170725000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTorment%5D+%5Bof%5D+%5BHailfire%5D) 
-
-##### Instant (5)
-
-1 [Hieroglyphic Illumination](https://web.archive.org/web/20170725000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHieroglyphic%5D+%5BIllumination%5D) 1 [Winds of Rebuke](https://web.archive.org/web/20170725000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWinds%5D+%5Bof%5D+%5BRebuke%5D) 1 [Splendid Agony](https://web.archive.org/web/20170725000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSplendid%5D+%5BAgony%5D) 1 [Tragic Lesson](https://web.archive.org/web/20170725000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTragic%5D+%5BLesson%5D) 1 [Consign // Oblivion](https://web.archive.org/web/20170725000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BConsign%5D+%5B&%5D+%5BOblivion%5D) 
-
-##### Enchantment (2)
-
-1 [Illusory Wrappings](https://web.archive.org/web/20170725000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIllusory%5D+%5BWrappings%5D) 1 [Riddleform](https://web.archive.org/web/20170725000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRiddleform%5D) 
-
-##### Land (16)
-
-7 [Island](https://web.archive.org/web/20170725000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 6 [Swamp](https://web.archive.org/web/20170725000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 1 [Desert of the Glorified](https://web.archive.org/web/20170725000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDesert%5D+%5Bof%5D+%5Bthe%5D+%5BGlorified%5D) 1 [Desert of the Mindful](https://web.archive.org/web/20170725000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDesert%5D+%5Bof%5D+%5Bthe%5D+%5BMindful%5D) 1 [Ipnu Rivulet](https://web.archive.org/web/20170725000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIpnu%5D+%5BRivulet%5D) 
-
-40 Cards 
-
-##### Blue (15)
-
-2 [Spellweaver Eternal](https://web.archive.org/web/20170725000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpellweaver%5D+%5BEternal%5D) 1 [Angler Drake](https://web.archive.org/web/20170725000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAngler%5D+%5BDrake%5D) 1 [River Serpent](https://web.archive.org/web/20170725000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRiver%5D+%5BSerpent%5D) 1 [Seeker of Insight](https://web.archive.org/web/20170725000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeeker%5D+%5Bof%5D+%5BInsight%5D) 1 [Aven Reedstalker](https://web.archive.org/web/20170725000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAven%5D+%5BReedstalker%5D) 1 [Nimble Obstructionist](https://web.archive.org/web/20170725000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNimble%5D+%5BObstructionist%5D) 1 [Rags // Riches](https://web.archive.org/web/20170725000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRags%5D+%5B&%5D+%5BRiches%5D) 1 [Hour of Eternity](https://web.archive.org/web/20170725000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHour%5D+%5Bof%5D+%5BEternity%5D) 1 [Illusory Wrappings](https://web.archive.org/web/20170725000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIllusory%5D+%5BWrappings%5D) 1 [Riddleform](https://web.archive.org/web/20170725000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRiddleform%5D) 1 [Hieroglyphic Illumination](https://web.archive.org/web/20170725000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHieroglyphic%5D+%5BIllumination%5D) 1 [Winds of Rebuke](https://web.archive.org/web/20170725000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWinds%5D+%5Bof%5D+%5BRebuke%5D) 1 [Tragic Lesson](https://web.archive.org/web/20170725000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTragic%5D+%5BLesson%5D) 1 [Consign // Oblivion](https://web.archive.org/web/20170725000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BConsign%5D+%5B&%5D+%5BOblivion%5D) 
-
-##### Black (9)
-
-2 [Ruin Rat](https://web.archive.org/web/20170725000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRuin%5D+%5BRat%5D) 1 [Horror of the Broken Lands](https://web.archive.org/web/20170725000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHorror%5D+%5Bof%5D+%5Bthe%5D+%5BBroken%5D+%5BLands%5D) 1 [Carrion Screecher](https://web.archive.org/web/20170725000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCarrion%5D+%5BScreecher%5D) 1 [Scrounger of Souls](https://web.archive.org/web/20170725000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScrounger%5D+%5Bof%5D+%5BSouls%5D) 1 [Stir the Sands](https://web.archive.org/web/20170725000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStir%5D+%5Bthe%5D+%5BSands%5D) 1 [Lethal Sting](https://web.archive.org/web/20170725000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLethal%5D+%5BSting%5D) 1 [Torment of Hailfire](https://web.archive.org/web/20170725000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTorment%5D+%5Bof%5D+%5BHailfire%5D) 1 [Splendid Agony](https://web.archive.org/web/20170725000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSplendid%5D+%5BAgony%5D) 
-
-##### Colorless (16)
-
-7 [Island](https://web.archive.org/web/20170725000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 6 [Swamp](https://web.archive.org/web/20170725000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 1 [Desert of the Glorified](https://web.archive.org/web/20170725000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDesert%5D+%5Bof%5D+%5Bthe%5D+%5BGlorified%5D) 1 [Desert of the Mindful](https://web.archive.org/web/20170725000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDesert%5D+%5Bof%5D+%5Bthe%5D+%5BMindful%5D) 1 [Ipnu Rivulet](https://web.archive.org/web/20170725000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIpnu%5D+%5BRivulet%5D) 
-
-40 Cards 
-
-##### 2 (9)
-
-2 [Spellweaver Eternal](https://web.archive.org/web/20170725000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpellweaver%5D+%5BEternal%5D) 2 [Ruin Rat](https://web.archive.org/web/20170725000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRuin%5D+%5BRat%5D) 1 [Seeker of Insight](https://web.archive.org/web/20170725000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeeker%5D+%5Bof%5D+%5BInsight%5D) 1 [Torment of Hailfire](https://web.archive.org/web/20170725000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTorment%5D+%5Bof%5D+%5BHailfire%5D) 1 [Riddleform](https://web.archive.org/web/20170725000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRiddleform%5D) 1 [Winds of Rebuke](https://web.archive.org/web/20170725000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWinds%5D+%5Bof%5D+%5BRebuke%5D) 1 [Consign // Oblivion](https://web.archive.org/web/20170725000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BConsign%5D+%5B&%5D+%5BOblivion%5D) 
-
-##### 3 (6)
-
-1 [Nimble Obstructionist](https://web.archive.org/web/20170725000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNimble%5D+%5BObstructionist%5D) 1 [Hour of Eternity](https://web.archive.org/web/20170725000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHour%5D+%5Bof%5D+%5BEternity%5D) 1 [Lethal Sting](https://web.archive.org/web/20170725000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLethal%5D+%5BSting%5D) 1 [Illusory Wrappings](https://web.archive.org/web/20170725000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIllusory%5D+%5BWrappings%5D) 1 [Splendid Agony](https://web.archive.org/web/20170725000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSplendid%5D+%5BAgony%5D) 1 [Tragic Lesson](https://web.archive.org/web/20170725000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTragic%5D+%5BLesson%5D) 
-
-##### 4 (3)
-
-1 [Aven Reedstalker](https://web.archive.org/web/20170725000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAven%5D+%5BReedstalker%5D) 1 [Carrion Screecher](https://web.archive.org/web/20170725000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCarrion%5D+%5BScreecher%5D) 1 [Hieroglyphic Illumination](https://web.archive.org/web/20170725000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHieroglyphic%5D+%5BIllumination%5D) 
-
-##### 5 (2)
-
-1 [Horror of the Broken Lands](https://web.archive.org/web/20170725000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHorror%5D+%5Bof%5D+%5Bthe%5D+%5BBroken%5D+%5BLands%5D) 1 [Scrounger of Souls](https://web.archive.org/web/20170725000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScrounger%5D+%5Bof%5D+%5BSouls%5D) 
-
-##### 6 (3)
-
-1 [Angler Drake](https://web.archive.org/web/20170725000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAngler%5D+%5BDrake%5D) 1 [River Serpent](https://web.archive.org/web/20170725000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRiver%5D+%5BSerpent%5D) 1 [Stir the Sands](https://web.archive.org/web/20170725000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStir%5D+%5Bthe%5D+%5BSands%5D) 
-
-##### 7 (1)
-
-1 [Rags // Riches](https://web.archive.org/web/20170725000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRags%5D+%5B&%5D+%5BRiches%5D) 
-
-24 Cards 
-
-##### Common (31)
-
-2 [Spellweaver Eternal](https://web.archive.org/web/20170725000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpellweaver%5D+%5BEternal%5D) 2 [Ruin Rat](https://web.archive.org/web/20170725000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRuin%5D+%5BRat%5D) 1 [River Serpent](https://web.archive.org/web/20170725000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRiver%5D+%5BSerpent%5D) 1 [Seeker of Insight](https://web.archive.org/web/20170725000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeeker%5D+%5Bof%5D+%5BInsight%5D) 1 [Horror of the Broken Lands](https://web.archive.org/web/20170725000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHorror%5D+%5Bof%5D+%5Bthe%5D+%5BBroken%5D+%5BLands%5D) 1 [Aven Reedstalker](https://web.archive.org/web/20170725000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAven%5D+%5BReedstalker%5D) 1 [Carrion Screecher](https://web.archive.org/web/20170725000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCarrion%5D+%5BScreecher%5D) 1 [Scrounger of Souls](https://web.archive.org/web/20170725000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScrounger%5D+%5Bof%5D+%5BSouls%5D) 1 [Lethal Sting](https://web.archive.org/web/20170725000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLethal%5D+%5BSting%5D) 7 [Island](https://web.archive.org/web/20170725000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 6 [Swamp](https://web.archive.org/web/20170725000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 1 [Desert of the Glorified](https://web.archive.org/web/20170725000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDesert%5D+%5Bof%5D+%5Bthe%5D+%5BGlorified%5D) 1 [Desert of the Mindful](https://web.archive.org/web/20170725000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDesert%5D+%5Bof%5D+%5Bthe%5D+%5BMindful%5D) 1 [Illusory Wrappings](https://web.archive.org/web/20170725000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIllusory%5D+%5BWrappings%5D) 1 [Hieroglyphic Illumination](https://web.archive.org/web/20170725000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHieroglyphic%5D+%5BIllumination%5D) 1 [Winds of Rebuke](https://web.archive.org/web/20170725000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWinds%5D+%5Bof%5D+%5BRebuke%5D) 1 [Splendid Agony](https://web.archive.org/web/20170725000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSplendid%5D+%5BAgony%5D) 1 [Tragic Lesson](https://web.archive.org/web/20170725000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTragic%5D+%5BLesson%5D) 
-
-##### Uncommon (5)
-
-1 [Angler Drake](https://web.archive.org/web/20170725000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAngler%5D+%5BDrake%5D) 1 [Stir the Sands](https://web.archive.org/web/20170725000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStir%5D+%5Bthe%5D+%5BSands%5D) 1 [Ipnu Rivulet](https://web.archive.org/web/20170725000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIpnu%5D+%5BRivulet%5D) 1 [Riddleform](https://web.archive.org/web/20170725000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRiddleform%5D) 1 [Consign // Oblivion](https://web.archive.org/web/20170725000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BConsign%5D+%5B&%5D+%5BOblivion%5D) 
-
-##### Rare (4)
-
-1 [Nimble Obstructionist](https://web.archive.org/web/20170725000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNimble%5D+%5BObstructionist%5D) 1 [Rags // Riches](https://web.archive.org/web/20170725000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRags%5D+%5B&%5D+%5BRiches%5D) 1 [Hour of Eternity](https://web.archive.org/web/20170725000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHour%5D+%5Bof%5D+%5BEternity%5D) 1 [Torment of Hailfire](https://web.archive.org/web/20170725000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTorment%5D+%5Bof%5D+%5BHailfire%5D) 
-
-40 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Spellweaver+Eternal)
-
-[Deal Another Hand](https://web.archive.org/web/20170725000000/http://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Torment+of+Hailfire)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Angler+Drake)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Seeker+of+Insight)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Spellweaver+Eternal)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Lethal+Sting)
-
-a:27:{i:0;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Spellweaver Eternal";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Ruin Rat";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Angler Drake";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"River Serpent";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Seeker of Insight";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:26:"Horror of the Broken Lands";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Aven Reedstalker";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:21:"Nimble Obstructionist";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Carrion Screecher";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Scrounger of Souls";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Stir the Sands";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Rags // Riches";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Hour of Eternity";s:22:"field\_card\_image\_front";a:0:{}}}i:13;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Lethal Sting";s:22:"field\_card\_image\_front";a:0:{}}}i:14;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Torment of Hailfire";s:22:"field\_card\_image\_front";a:0:{}}}i:15;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"7";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Island";s:22:"field\_card\_image\_front";a:0:{}}}i:16;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"6";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:5:"Swamp";s:22:"field\_card\_image\_front";a:0:{}}}i:17;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:23:"Desert of the Glorified";s:22:"field\_card\_image\_front";a:0:{}}}i:18;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:21:"Desert of the Mindful";s:22:"field\_card\_image\_front";a:0:{}}}i:19;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Ipnu Rivulet";s:22:"field\_card\_image\_front";a:0:{}}}i:20;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Illusory Wrappings";s:22:"field\_card\_image\_front";a:0:{}}}i:21;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Riddleform";s:22:"field\_card\_image\_front";a:0:{}}}i:22;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:25:"Hieroglyphic Illumination";s:22:"field\_card\_image\_front";a:0:{}}}i:23;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Winds of Rebuke";s:22:"field\_card\_image\_front";a:0:{}}}i:24;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Splendid Agony";s:22:"field\_card\_image\_front";a:0:{}}}i:25;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Tragic Lesson";s:22:"field\_card\_image\_front";a:0:{}}}i:26;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Consign // Oblivion";s:22:"field\_card\_image\_front";a:0:{}}}}
+<section class="archive-deck" data-deck id="atsuki_kiras_hour_of_devastation_draft">
+<h2>Atsuki Kira's Hour of Devastation Draft</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (40)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (12)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpellweaver%5D+%5BEternal%5D">Spellweaver Eternal</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRuin%5D+%5BRat%5D">Ruin Rat</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAngler%5D+%5BDrake%5D">Angler Drake</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRiver%5D+%5BSerpent%5D">River Serpent</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeeker%5D+%5Bof%5D+%5BInsight%5D">Seeker of Insight</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHorror%5D+%5Bof%5D+%5Bthe%5D+%5BBroken%5D+%5BLands%5D">Horror of the Broken Lands</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAven%5D+%5BReedstalker%5D">Aven Reedstalker</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNimble%5D+%5BObstructionist%5D">Nimble Obstructionist</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCarrion%5D+%5BScreecher%5D">Carrion Screecher</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScrounger%5D+%5Bof%5D+%5BSouls%5D">Scrounger of Souls</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (5)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStir%5D+%5Bthe%5D+%5BSands%5D">Stir the Sands</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRags%5D+%5B&amp;%5D+%5BRiches%5D">Rags // Riches</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHour%5D+%5Bof%5D+%5BEternity%5D">Hour of Eternity</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLethal%5D+%5BSting%5D">Lethal Sting</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTorment%5D+%5Bof%5D+%5BHailfire%5D">Torment of Hailfire</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (5)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHieroglyphic%5D+%5BIllumination%5D">Hieroglyphic Illumination</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWinds%5D+%5Bof%5D+%5BRebuke%5D">Winds of Rebuke</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSplendid%5D+%5BAgony%5D">Splendid Agony</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTragic%5D+%5BLesson%5D">Tragic Lesson</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BConsign%5D+%5B&amp;%5D+%5BOblivion%5D">Consign // Oblivion</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (2)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIllusory%5D+%5BWrappings%5D">Illusory Wrappings</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRiddleform%5D">Riddleform</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (16)</h4>
+<ul>
+<li data-quantity="7"><span class="archive-deck-quantity">7</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D">Island</a></li>
+<li data-quantity="6"><span class="archive-deck-quantity">6</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D">Swamp</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDesert%5D+%5Bof%5D+%5Bthe%5D+%5BGlorified%5D">Desert of the Glorified</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDesert%5D+%5Bof%5D+%5Bthe%5D+%5BMindful%5D">Desert of the Mindful</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIpnu%5D+%5BRivulet%5D">Ipnu Rivulet</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>

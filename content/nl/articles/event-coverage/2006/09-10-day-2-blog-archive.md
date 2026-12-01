@@ -189,113 +189,72 @@ Rudy is a player known in Holland for always playing a deck no one expects in co
 
 Here's the full decklist:
 
-#### Rudy Meijer
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (14)
-
-1 [Agrus Kos, Wojek Veteran](https://web.archive.org/web/20060910000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAgrus%5D+%5BKos,%5D+%5BWojek%5D+%5BVeteran%5D) 1 [Sparkmage Apprentice](https://web.archive.org/web/20060910000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSparkmage%5D+%5BApprentice%5D) 1 [Ghost Warden](https://web.archive.org/web/20060910000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGhost%5D+%5BWarden%5D) 1 [Mistral Charger](https://web.archive.org/web/20060910000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMistral%5D+%5BCharger%5D) 1 [Wee Dragonauts](https://web.archive.org/web/20060910000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWee%5D+%5BDragonauts%5D) 1 [Soulsworn Jury](https://web.archive.org/web/20060910000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoulsworn%5D+%5BJury%5D) 1 [Ostiary Thrull](https://web.archive.org/web/20060910000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOstiary%5D+%5BThrull%5D) 1 [Aurora Eidolon](https://web.archive.org/web/20060910000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAurora%5D+%5BEidolon%5D) 1 [Entropic Eidolon](https://web.archive.org/web/20060910000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEntropic%5D+%5BEidolon%5D) 1 [Vedalken Entrancer](https://web.archive.org/web/20060910000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVedalken%5D+%5BEntrancer%5D) 2 [Ink-Treader Nephilim](https://web.archive.org/web/20060910000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInk-Treader%5D+%5BNephilim%5D) 1 [Conclave Equenaut](https://web.archive.org/web/20060910000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BConclave%5D+%5BEquenaut%5D) 1 [Niv-Mizzet, the Firemind](https://web.archive.org/web/20060910000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNiv-Mizzet,%5D+%5Bthe%5D+%5BFiremind%5D) 
-
-##### Sorcery (3)
-
-1 [Rain of Embers](https://web.archive.org/web/20060910000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRain%5D+%5Bof%5D+%5BEmbers%5D) 1 [Brainspoil](https://web.archive.org/web/20060910000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrainspoil%5D) 1 [Brightflame](https://web.archive.org/web/20060910000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrightflame%5D) 
-
-##### Instant (4)
-
-1 [Lightning Helix](https://web.archive.org/web/20060910000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLightning%5D+%5BHelix%5D) 1 [Mortify](https://web.archive.org/web/20060910000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMortify%5D) 1 [Seize the Soul](https://web.archive.org/web/20060910000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeize%5D+%5Bthe%5D+%5BSoul%5D) 1 [Twinstrike](https://web.archive.org/web/20060910000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTwinstrike%5D) 
-
-##### Artifact (5)
-
-1 [Azorius Signet](https://web.archive.org/web/20060910000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAzorius%5D+%5BSignet%5D) 1 [Boros Signet](https://web.archive.org/web/20060910000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBoros%5D+%5BSignet%5D) 1 [Orzhov Signet](https://web.archive.org/web/20060910000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOrzhov%5D+%5BSignet%5D) 1 [Rakdos Signet](https://web.archive.org/web/20060910000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRakdos%5D+%5BSignet%5D) 1 [Simic Signet](https://web.archive.org/web/20060910000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSimic%5D+%5BSignet%5D) 
-
-##### Land (14)
-
-1 [Simic Growth Chamber](https://web.archive.org/web/20060910000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSimic%5D+%5BGrowth%5D+%5BChamber%5D) 1 [Sunhome, Fortress of the Legion](https://web.archive.org/web/20060910000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSunhome,%5D+%5BFortress%5D+%5Bof%5D+%5Bthe%5D+%5BLegion%5D) 4 [Plains](https://web.archive.org/web/20060910000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 4 [Mountain](https://web.archive.org/web/20060910000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 3 [Swamp](https://web.archive.org/web/20060910000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 1 [Island](https://web.archive.org/web/20060910000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 
-
-40 Cards 
-
-##### White (5)
-
-1 [Ghost Warden](https://web.archive.org/web/20060910000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGhost%5D+%5BWarden%5D) 1 [Mistral Charger](https://web.archive.org/web/20060910000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMistral%5D+%5BCharger%5D) 1 [Soulsworn Jury](https://web.archive.org/web/20060910000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoulsworn%5D+%5BJury%5D) 1 [Aurora Eidolon](https://web.archive.org/web/20060910000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAurora%5D+%5BEidolon%5D) 1 [Conclave Equenaut](https://web.archive.org/web/20060910000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BConclave%5D+%5BEquenaut%5D) 
-
-##### Blue (1)
-
-1 [Vedalken Entrancer](https://web.archive.org/web/20060910000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVedalken%5D+%5BEntrancer%5D) 
-
-##### Black (4)
-
-1 [Ostiary Thrull](https://web.archive.org/web/20060910000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOstiary%5D+%5BThrull%5D) 1 [Entropic Eidolon](https://web.archive.org/web/20060910000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEntropic%5D+%5BEidolon%5D) 1 [Seize the Soul](https://web.archive.org/web/20060910000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeize%5D+%5Bthe%5D+%5BSoul%5D) 1 [Brainspoil](https://web.archive.org/web/20060910000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrainspoil%5D) 
-
-##### Red (2)
-
-1 [Sparkmage Apprentice](https://web.archive.org/web/20060910000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSparkmage%5D+%5BApprentice%5D) 1 [Rain of Embers](https://web.archive.org/web/20060910000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRain%5D+%5Bof%5D+%5BEmbers%5D) 
-
-##### Multi colored (9)
-
-1 [Agrus Kos, Wojek Veteran](https://web.archive.org/web/20060910000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAgrus%5D+%5BKos,%5D+%5BWojek%5D+%5BVeteran%5D) 1 [Wee Dragonauts](https://web.archive.org/web/20060910000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWee%5D+%5BDragonauts%5D) 2 [Ink-Treader Nephilim](https://web.archive.org/web/20060910000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInk-Treader%5D+%5BNephilim%5D) 1 [Niv-Mizzet, the Firemind](https://web.archive.org/web/20060910000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNiv-Mizzet,%5D+%5Bthe%5D+%5BFiremind%5D) 1 [Lightning Helix](https://web.archive.org/web/20060910000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLightning%5D+%5BHelix%5D) 1 [Mortify](https://web.archive.org/web/20060910000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMortify%5D) 1 [Twinstrike](https://web.archive.org/web/20060910000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTwinstrike%5D) 1 [Brightflame](https://web.archive.org/web/20060910000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrightflame%5D) 
-
-##### Colorless (19)
-
-1 [Simic Growth Chamber](https://web.archive.org/web/20060910000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSimic%5D+%5BGrowth%5D+%5BChamber%5D) 1 [Sunhome, Fortress of the Legion](https://web.archive.org/web/20060910000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSunhome,%5D+%5BFortress%5D+%5Bof%5D+%5Bthe%5D+%5BLegion%5D) 4 [Plains](https://web.archive.org/web/20060910000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 4 [Mountain](https://web.archive.org/web/20060910000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 3 [Swamp](https://web.archive.org/web/20060910000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 1 [Island](https://web.archive.org/web/20060910000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 1 [Azorius Signet](https://web.archive.org/web/20060910000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAzorius%5D+%5BSignet%5D) 1 [Boros Signet](https://web.archive.org/web/20060910000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBoros%5D+%5BSignet%5D) 1 [Orzhov Signet](https://web.archive.org/web/20060910000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOrzhov%5D+%5BSignet%5D) 1 [Rakdos Signet](https://web.archive.org/web/20060910000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRakdos%5D+%5BSignet%5D) 1 [Simic Signet](https://web.archive.org/web/20060910000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSimic%5D+%5BSignet%5D) 
-
-40 Cards 
-
-##### 2 (10)
-
-1 [Sparkmage Apprentice](https://web.archive.org/web/20060910000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSparkmage%5D+%5BApprentice%5D) 1 [Ghost Warden](https://web.archive.org/web/20060910000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGhost%5D+%5BWarden%5D) 1 [Mistral Charger](https://web.archive.org/web/20060910000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMistral%5D+%5BCharger%5D) 1 [Azorius Signet](https://web.archive.org/web/20060910000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAzorius%5D+%5BSignet%5D) 1 [Boros Signet](https://web.archive.org/web/20060910000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBoros%5D+%5BSignet%5D) 1 [Orzhov Signet](https://web.archive.org/web/20060910000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOrzhov%5D+%5BSignet%5D) 1 [Rakdos Signet](https://web.archive.org/web/20060910000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRakdos%5D+%5BSignet%5D) 1 [Simic Signet](https://web.archive.org/web/20060910000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSimic%5D+%5BSignet%5D) 1 [Lightning Helix](https://web.archive.org/web/20060910000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLightning%5D+%5BHelix%5D) 1 [Rain of Embers](https://web.archive.org/web/20060910000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRain%5D+%5Bof%5D+%5BEmbers%5D) 
-
-##### 3 (3)
-
-1 [Wee Dragonauts](https://web.archive.org/web/20060910000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWee%5D+%5BDragonauts%5D) 1 [Soulsworn Jury](https://web.archive.org/web/20060910000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoulsworn%5D+%5BJury%5D) 1 [Mortify](https://web.archive.org/web/20060910000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMortify%5D) 
-
-##### 4 (8)
-
-1 [Ostiary Thrull](https://web.archive.org/web/20060910000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOstiary%5D+%5BThrull%5D) 1 [Aurora Eidolon](https://web.archive.org/web/20060910000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAurora%5D+%5BEidolon%5D) 1 [Entropic Eidolon](https://web.archive.org/web/20060910000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEntropic%5D+%5BEidolon%5D) 1 [Vedalken Entrancer](https://web.archive.org/web/20060910000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVedalken%5D+%5BEntrancer%5D) 2 [Ink-Treader Nephilim](https://web.archive.org/web/20060910000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInk-Treader%5D+%5BNephilim%5D) 1 [Seize the Soul](https://web.archive.org/web/20060910000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeize%5D+%5Bthe%5D+%5BSoul%5D) 1 [Brightflame](https://web.archive.org/web/20060910000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrightflame%5D) 
-
-##### 5 (3)
-
-1 [Agrus Kos, Wojek Veteran](https://web.archive.org/web/20060910000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAgrus%5D+%5BKos,%5D+%5BWojek%5D+%5BVeteran%5D) 1 [Twinstrike](https://web.archive.org/web/20060910000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTwinstrike%5D) 1 [Brainspoil](https://web.archive.org/web/20060910000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrainspoil%5D) 
-
-##### 6 (2)
-
-1 [Conclave Equenaut](https://web.archive.org/web/20060910000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BConclave%5D+%5BEquenaut%5D) 1 [Niv-Mizzet, the Firemind](https://web.archive.org/web/20060910000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNiv-Mizzet,%5D+%5Bthe%5D+%5BFiremind%5D) 
-
-26 Cards 
-
-##### Common (24)
-
-4 [Plains](https://web.archive.org/web/20060910000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 4 [Mountain](https://web.archive.org/web/20060910000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 3 [Swamp](https://web.archive.org/web/20060910000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 1 [Island](https://web.archive.org/web/20060910000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 1 [Sparkmage Apprentice](https://web.archive.org/web/20060910000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSparkmage%5D+%5BApprentice%5D) 1 [Ghost Warden](https://web.archive.org/web/20060910000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGhost%5D+%5BWarden%5D) 1 [Soulsworn Jury](https://web.archive.org/web/20060910000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoulsworn%5D+%5BJury%5D) 1 [Ostiary Thrull](https://web.archive.org/web/20060910000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOstiary%5D+%5BThrull%5D) 1 [Aurora Eidolon](https://web.archive.org/web/20060910000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAurora%5D+%5BEidolon%5D) 1 [Entropic Eidolon](https://web.archive.org/web/20060910000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEntropic%5D+%5BEidolon%5D) 1 [Vedalken Entrancer](https://web.archive.org/web/20060910000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVedalken%5D+%5BEntrancer%5D) 1 [Conclave Equenaut](https://web.archive.org/web/20060910000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BConclave%5D+%5BEquenaut%5D) 1 [Orzhov Signet](https://web.archive.org/web/20060910000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOrzhov%5D+%5BSignet%5D) 1 [Simic Signet](https://web.archive.org/web/20060910000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSimic%5D+%5BSignet%5D) 1 [Rain of Embers](https://web.archive.org/web/20060910000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRain%5D+%5Bof%5D+%5BEmbers%5D) 1 [Brainspoil](https://web.archive.org/web/20060910000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrainspoil%5D) 
-
-##### Uncommon (10)
-
-1 [Simic Growth Chamber](https://web.archive.org/web/20060910000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSimic%5D+%5BGrowth%5D+%5BChamber%5D) 1 [Sunhome, Fortress of the Legion](https://web.archive.org/web/20060910000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSunhome,%5D+%5BFortress%5D+%5Bof%5D+%5Bthe%5D+%5BLegion%5D) 1 [Mistral Charger](https://web.archive.org/web/20060910000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMistral%5D+%5BCharger%5D) 1 [Wee Dragonauts](https://web.archive.org/web/20060910000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWee%5D+%5BDragonauts%5D) 1 [Azorius Signet](https://web.archive.org/web/20060910000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAzorius%5D+%5BSignet%5D) 1 [Boros Signet](https://web.archive.org/web/20060910000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBoros%5D+%5BSignet%5D) 1 [Rakdos Signet](https://web.archive.org/web/20060910000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRakdos%5D+%5BSignet%5D) 1 [Lightning Helix](https://web.archive.org/web/20060910000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLightning%5D+%5BHelix%5D) 1 [Mortify](https://web.archive.org/web/20060910000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMortify%5D) 1 [Twinstrike](https://web.archive.org/web/20060910000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTwinstrike%5D) 
-
-##### Rare (6)
-
-1 [Agrus Kos, Wojek Veteran](https://web.archive.org/web/20060910000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAgrus%5D+%5BKos,%5D+%5BWojek%5D+%5BVeteran%5D) 2 [Ink-Treader Nephilim](https://web.archive.org/web/20060910000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInk-Treader%5D+%5BNephilim%5D) 1 [Niv-Mizzet, the Firemind](https://web.archive.org/web/20060910000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNiv-Mizzet,%5D+%5Bthe%5D+%5BFiremind%5D) 1 [Seize the Soul](https://web.archive.org/web/20060910000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeize%5D+%5Bthe%5D+%5BSoul%5D) 1 [Brightflame](https://web.archive.org/web/20060910000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrightflame%5D) 
-
-40 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Simic+Growth+Chamber)
-
-[Deal Another Hand](https://web.archive.org/web/20060910000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Aurora+Eidolon)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Ghost+Warden)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Plains)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Sunhome%2C+Fortress+of+the+Legion)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Sparkmage+Apprentice)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-
-a:31:{i:0;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Simic Growth Chamber";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";}i:1;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:31:"Sunhome, Fortress of the Legion";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";}i:2;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Plains";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";}i:3;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Mountain";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";}i:4;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:5:"Swamp";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"3";}i:5;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Island";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";}i:6;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:24:"Agrus Kos, Wojek Veteran";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:7;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Sparkmage Apprentice";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:8;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Ghost Warden";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:9;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Mistral Charger";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:10;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Wee Dragonauts";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:11;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Soulsworn Jury";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:12;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Ostiary Thrull";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:13;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Aurora Eidolon";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:14;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Entropic Eidolon";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:15;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Vedalken Entrancer";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:16;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Ink-Treader Nephilim";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";}i:17;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Conclave Equenaut";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:18;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:24:"Niv-Mizzet, the Firemind";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:19;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Azorius Signet";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"1";}i:20;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Boros Signet";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"1";}i:21;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Orzhov Signet";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"1";}i:22;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Rakdos Signet";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"1";}i:23;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Simic Signet";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"1";}i:24;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Lightning Helix";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";}i:25;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Rain of Embers";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";}i:26;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:7:"Mortify";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";}i:27;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Seize the Soul";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";}i:28;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Twinstrike";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";}i:29;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Brainspoil";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";}i:30;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Brightflame";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";}} 
+<section class="archive-deck" data-deck id="rudy_meijer">
+<h2>Rudy Meijer</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (40)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (14)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAgrus%5D+%5BKos,%5D+%5BWojek%5D+%5BVeteran%5D">Agrus Kos, Wojek Veteran</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSparkmage%5D+%5BApprentice%5D">Sparkmage Apprentice</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGhost%5D+%5BWarden%5D">Ghost Warden</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMistral%5D+%5BCharger%5D">Mistral Charger</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWee%5D+%5BDragonauts%5D">Wee Dragonauts</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoulsworn%5D+%5BJury%5D">Soulsworn Jury</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOstiary%5D+%5BThrull%5D">Ostiary Thrull</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAurora%5D+%5BEidolon%5D">Aurora Eidolon</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEntropic%5D+%5BEidolon%5D">Entropic Eidolon</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVedalken%5D+%5BEntrancer%5D">Vedalken Entrancer</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInk-Treader%5D+%5BNephilim%5D">Ink-Treader Nephilim</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BConclave%5D+%5BEquenaut%5D">Conclave Equenaut</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNiv-Mizzet,%5D+%5Bthe%5D+%5BFiremind%5D">Niv-Mizzet, the Firemind</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (3)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRain%5D+%5Bof%5D+%5BEmbers%5D">Rain of Embers</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrainspoil%5D">Brainspoil</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrightflame%5D">Brightflame</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (4)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLightning%5D+%5BHelix%5D">Lightning Helix</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMortify%5D">Mortify</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeize%5D+%5Bthe%5D+%5BSoul%5D">Seize the Soul</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTwinstrike%5D">Twinstrike</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (5)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAzorius%5D+%5BSignet%5D">Azorius Signet</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBoros%5D+%5BSignet%5D">Boros Signet</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOrzhov%5D+%5BSignet%5D">Orzhov Signet</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRakdos%5D+%5BSignet%5D">Rakdos Signet</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSimic%5D+%5BSignet%5D">Simic Signet</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (14)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSimic%5D+%5BGrowth%5D+%5BChamber%5D">Simic Growth Chamber</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSunhome,%5D+%5BFortress%5D+%5Bof%5D+%5Bthe%5D+%5BLegion%5D">Sunhome, Fortress of the Legion</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D">Plains</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D">Mountain</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D">Swamp</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D">Island</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 Roy Thijsen is a local Dutch player, he's a trader more than he is a player, and he's pretty good at both. When he fails at a tournament, you'll mostly see him opening booster boxes in the corner of the room.
 

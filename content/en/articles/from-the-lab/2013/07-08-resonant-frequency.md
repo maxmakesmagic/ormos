@@ -103,117 +103,62 @@ If 1/1 Soldiers aren't big enough for you, [Márton Stromgald](https://web.archi
 
 [Idyllic Tutor](https://web.archive.org/web/20130708000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Idyllic+Tutor) can search for [Assemble the Legion](https://web.archive.org/web/20130708000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Assemble+the+Legion) or [Paradox Haze](https://web.archive.org/web/20130708000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Paradox+Haze), and [Enlightened Tutor](https://web.archive.org/web/20130708000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Enlightened+Tutor) can search for those as well as Strionic Resonator. [Coalition Relic](https://web.archive.org/web/20130708000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Coalition+Relic) helps you get to five mana more quickly, and makes sure you have all three colors. Finally, [Lightning Helix](https://web.archive.org/web/20130708000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Helix) and [Path to Exile](https://web.archive.org/web/20130708000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Path+to+Exile) will help you stay alive until you start pumping out tokens with [Assemble the Legion](https://web.archive.org/web/20130708000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Assemble+the+Legion). 
 
-#### Strionic Legion
-
-##### 
-
- ![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Lista de mazo](#none) [Estadísticas](#none) [Mano de muestra](#none) 
-
-Ordenar por 
-
-##### Criatura (4)
-
-4 [Márton Stromgald](https://web.archive.org/web/20130708000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BM%C3%A1rton%5D+%5BStromgald%5D) 
-
-##### Conjuro (4)
-
-4 [Idyllic Tutor](https://web.archive.org/web/20130708000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIdyllic%5D+%5BTutor%5D) 
-
-##### Instantáneo (12)
-
-4 [Enlightened Tutor](https://web.archive.org/web/20130708000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEnlightened%5D+%5BTutor%5D) 4 [Path to Exile](https://web.archive.org/web/20130708000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPath%5D+%5Bto%5D+%5BExile%5D) 4 [Lightning Helix](https://web.archive.org/web/20130708000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLightning%5D+%5BHelix%5D) 
-
-##### Artefacto (4)
-
-4 [Coalition Relic](https://web.archive.org/web/20130708000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCoalition%5D+%5BRelic%5D) 
-
-##### Encantamiento (8)
-
-4 [Assemble the Legion](https://web.archive.org/web/20130708000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAssemble%5D+%5Bthe%5D+%5BLegion%5D) 4 [Paradox Haze](https://web.archive.org/web/20130708000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BParadox%5D+%5BHaze%5D) 
-
-##### Tierra (24)
-
-4 [Clifftop Retreat](https://web.archive.org/web/20130708000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BClifftop%5D+%5BRetreat%5D) 4 [Sacred Foundry](https://web.archive.org/web/20130708000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSacred%5D+%5BFoundry%5D) 4 [Steam Vents](https://web.archive.org/web/20130708000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSteam%5D+%5BVents%5D) 4 [Hallowed Fountain](https://web.archive.org/web/20130708000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHallowed%5D+%5BFountain%5D) 3 [Sulfur Falls](https://web.archive.org/web/20130708000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSulfur%5D+%5BFalls%5D) 1 [Glacial Fortress](https://web.archive.org/web/20130708000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGlacial%5D+%5BFortress%5D) 2 [Mountain](https://web.archive.org/web/20130708000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 2 [Plains](https://web.archive.org/web/20130708000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 
-
-56 Cartas 
-
-##### Blanco (12)
-
-4 [Enlightened Tutor](https://web.archive.org/web/20130708000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEnlightened%5D+%5BTutor%5D) 4 [Path to Exile](https://web.archive.org/web/20130708000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPath%5D+%5Bto%5D+%5BExile%5D) 4 [Idyllic Tutor](https://web.archive.org/web/20130708000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIdyllic%5D+%5BTutor%5D) 
-
-##### Azul (4)
-
-4 [Paradox Haze](https://web.archive.org/web/20130708000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BParadox%5D+%5BHaze%5D) 
-
-##### Rojo (4)
-
-4 [Márton Stromgald](https://web.archive.org/web/20130708000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BM%C3%A1rton%5D+%5BStromgald%5D) 
-
-##### Multicolor (8)
-
-4 [Assemble the Legion](https://web.archive.org/web/20130708000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAssemble%5D+%5Bthe%5D+%5BLegion%5D) 4 [Lightning Helix](https://web.archive.org/web/20130708000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLightning%5D+%5BHelix%5D) 
-
-##### Incoloro (28)
-
-4 [Clifftop Retreat](https://web.archive.org/web/20130708000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BClifftop%5D+%5BRetreat%5D) 4 [Sacred Foundry](https://web.archive.org/web/20130708000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSacred%5D+%5BFoundry%5D) 4 [Steam Vents](https://web.archive.org/web/20130708000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSteam%5D+%5BVents%5D) 4 [Hallowed Fountain](https://web.archive.org/web/20130708000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHallowed%5D+%5BFountain%5D) 3 [Sulfur Falls](https://web.archive.org/web/20130708000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSulfur%5D+%5BFalls%5D) 1 [Glacial Fortress](https://web.archive.org/web/20130708000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGlacial%5D+%5BFortress%5D) 2 [Mountain](https://web.archive.org/web/20130708000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 2 [Plains](https://web.archive.org/web/20130708000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 4 [Coalition Relic](https://web.archive.org/web/20130708000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCoalition%5D+%5BRelic%5D) 
-
-56 Cartas 
-
-##### 1 (8)
-
-4 [Enlightened Tutor](https://web.archive.org/web/20130708000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEnlightened%5D+%5BTutor%5D) 4 [Path to Exile](https://web.archive.org/web/20130708000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPath%5D+%5Bto%5D+%5BExile%5D) 
-
-##### 2 (4)
-
-4 [Lightning Helix](https://web.archive.org/web/20130708000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLightning%5D+%5BHelix%5D) 
-
-##### 3 (12)
-
-4 [Coalition Relic](https://web.archive.org/web/20130708000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCoalition%5D+%5BRelic%5D) 4 [Paradox Haze](https://web.archive.org/web/20130708000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BParadox%5D+%5BHaze%5D) 4 [Idyllic Tutor](https://web.archive.org/web/20130708000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIdyllic%5D+%5BTutor%5D) 
-
-##### 4 (4)
-
-4 [Márton Stromgald](https://web.archive.org/web/20130708000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BM%C3%A1rton%5D+%5BStromgald%5D) 
-
-##### 5 (4)
-
-4 [Assemble the Legion](https://web.archive.org/web/20130708000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAssemble%5D+%5Bthe%5D+%5BLegion%5D) 
-
-32 Cartas 
-
-##### Común (4)
-
-2 [Mountain](https://web.archive.org/web/20130708000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 2 [Plains](https://web.archive.org/web/20130708000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 
-
-##### Poco común (16)
-
-4 [Enlightened Tutor](https://web.archive.org/web/20130708000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEnlightened%5D+%5BTutor%5D) 4 [Path to Exile](https://web.archive.org/web/20130708000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPath%5D+%5Bto%5D+%5BExile%5D) 4 [Paradox Haze](https://web.archive.org/web/20130708000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BParadox%5D+%5BHaze%5D) 4 [Lightning Helix](https://web.archive.org/web/20130708000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLightning%5D+%5BHelix%5D) 
-
-##### Rara (24)
-
-4 [Clifftop Retreat](https://web.archive.org/web/20130708000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BClifftop%5D+%5BRetreat%5D) 3 [Sulfur Falls](https://web.archive.org/web/20130708000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSulfur%5D+%5BFalls%5D) 1 [Glacial Fortress](https://web.archive.org/web/20130708000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGlacial%5D+%5BFortress%5D) 4 [Márton Stromgald](https://web.archive.org/web/20130708000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BM%C3%A1rton%5D+%5BStromgald%5D) 4 [Assemble the Legion](https://web.archive.org/web/20130708000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAssemble%5D+%5Bthe%5D+%5BLegion%5D) 4 [Coalition Relic](https://web.archive.org/web/20130708000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCoalition%5D+%5BRelic%5D) 4 [Idyllic Tutor](https://web.archive.org/web/20130708000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIdyllic%5D+%5BTutor%5D) 
-
-##### Mítica (12)
-
-4 [Sacred Foundry](https://web.archive.org/web/20130708000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSacred%5D+%5BFoundry%5D) 4 [Steam Vents](https://web.archive.org/web/20130708000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSteam%5D+%5BVents%5D) 4 [Hallowed Fountain](https://web.archive.org/web/20130708000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHallowed%5D+%5BFountain%5D) 
-
-56 Cartas 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Clifftop+Retreat)
-
-[Robar nueva mano](https://web.archive.org/web/20130708000000/http://magic.wizards.com/es)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Plains)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Sacred+Foundry)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Path+to+Exile)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Coalition+Relic)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Clifftop+Retreat)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Path+to+Exile)
-
-a:16:{i:0;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Clifftop Retreat";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Sacred Foundry";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Steam Vents";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Hallowed Fountain";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Sulfur Falls";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Glacial Fortress";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Mountain";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Plains";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Márton Stromgald";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Assemble the Legion";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Enlightened Tutor";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Path to Exile";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Coalition Relic";s:22:"field\_card\_image\_front";a:0:{}}}i:13;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Paradox Haze";s:22:"field\_card\_image\_front";a:0:{}}}i:14;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Idyllic Tutor";s:22:"field\_card\_image\_front";a:0:{}}}i:15;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Lightning Helix";s:22:"field\_card\_image\_front";a:0:{}}}} 
+<section class="archive-deck" data-deck id="strionic_legion">
+<h2>Strionic Legion</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (56)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Criatura (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BM%C3%A1rton%5D+%5BStromgald%5D">Márton Stromgald</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Conjuro (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIdyllic%5D+%5BTutor%5D">Idyllic Tutor</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instantáneo (12)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEnlightened%5D+%5BTutor%5D">Enlightened Tutor</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPath%5D+%5Bto%5D+%5BExile%5D">Path to Exile</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLightning%5D+%5BHelix%5D">Lightning Helix</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artefacto (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCoalition%5D+%5BRelic%5D">Coalition Relic</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Encantamiento (8)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAssemble%5D+%5Bthe%5D+%5BLegion%5D">Assemble the Legion</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BParadox%5D+%5BHaze%5D">Paradox Haze</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Tierra (24)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BClifftop%5D+%5BRetreat%5D">Clifftop Retreat</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSacred%5D+%5BFoundry%5D">Sacred Foundry</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSteam%5D+%5BVents%5D">Steam Vents</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHallowed%5D+%5BFountain%5D">Hallowed Fountain</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSulfur%5D+%5BFalls%5D">Sulfur Falls</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGlacial%5D+%5BFortress%5D">Glacial Fortress</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D">Mountain</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D">Plains</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
   
 
@@ -231,101 +176,49 @@ Once you have the pieces assembled, here's how it works: Attack with [Aurelia, t
 
 Unfortunately, a 3/4 with flying won't always be able to get through. In that case, [Goblin Fireslinger](https://web.archive.org/web/20130708000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Fireslinger) can tap to deal 1 damage to your opponent over and over again until death. [Enlightened Tutor](https://web.archive.org/web/20130708000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Enlightened+Tutor) makes another appearance here, searching for Strionic Resonator, [Toymaker](https://web.archive.org/web/20130708000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Toymaker), or [Palladium Myr](https://web.archive.org/web/20130708000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Palladium+Myr). [Rebuff the Wicked](https://web.archive.org/web/20130708000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rebuff+the+Wicked) helps protect the fragile creatures you rely on for your combo, and [Oblivion Ring](https://web.archive.org/web/20130708000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Oblivion+Ring) can get rid of anything that stands in your way. 
 
-#### Aurelia's Resonator
-
-##### 
-
- ![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Lista de mazo](#none) [Estadísticas](#none) [Mano de muestra](#none) 
-
-Ordenar por 
-
-##### Criatura (20)
-
-4 [Aurelia, the Warleader](https://web.archive.org/web/20130708000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAurelia,%5D+%5Bthe%5D+%5BWarleader%5D) 4 [Palladium Myr](https://web.archive.org/web/20130708000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPalladium%5D+%5BMyr%5D) 2 [Gold Myr](https://web.archive.org/web/20130708000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGold%5D+%5BMyr%5D) 2 [Iron Myr](https://web.archive.org/web/20130708000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIron%5D+%5BMyr%5D) 4 [Toymaker](https://web.archive.org/web/20130708000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BToymaker%5D) 4 [Goblin Fireslinger](https://web.archive.org/web/20130708000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BFireslinger%5D) 
-
-##### Instantáneo (8)
-
-4 [Enlightened Tutor](https://web.archive.org/web/20130708000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEnlightened%5D+%5BTutor%5D) 4 [Rebuff the Wicked](https://web.archive.org/web/20130708000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRebuff%5D+%5Bthe%5D+%5BWicked%5D) 
-
-##### Encantamiento (4)
-
-4 [Oblivion Ring](https://web.archive.org/web/20130708000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOblivion%5D+%5BRing%5D) 
-
-##### Tierra (24)
-
-4 [Clifftop Retreat](https://web.archive.org/web/20130708000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BClifftop%5D+%5BRetreat%5D) 4 [Sacred Foundry](https://web.archive.org/web/20130708000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSacred%5D+%5BFoundry%5D) 9 [Plains](https://web.archive.org/web/20130708000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 7 [Mountain](https://web.archive.org/web/20130708000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 
-
-56 Cartas 
-
-##### Blanco (12)
-
-4 [Enlightened Tutor](https://web.archive.org/web/20130708000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEnlightened%5D+%5BTutor%5D) 4 [Rebuff the Wicked](https://web.archive.org/web/20130708000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRebuff%5D+%5Bthe%5D+%5BWicked%5D) 4 [Oblivion Ring](https://web.archive.org/web/20130708000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOblivion%5D+%5BRing%5D) 
-
-##### Rojo (4)
-
-4 [Goblin Fireslinger](https://web.archive.org/web/20130708000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BFireslinger%5D) 
-
-##### Multicolor (4)
-
-4 [Aurelia, the Warleader](https://web.archive.org/web/20130708000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAurelia,%5D+%5Bthe%5D+%5BWarleader%5D) 
-
-##### Incoloro (36)
-
-4 [Clifftop Retreat](https://web.archive.org/web/20130708000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BClifftop%5D+%5BRetreat%5D) 4 [Sacred Foundry](https://web.archive.org/web/20130708000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSacred%5D+%5BFoundry%5D) 9 [Plains](https://web.archive.org/web/20130708000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 7 [Mountain](https://web.archive.org/web/20130708000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 4 [Palladium Myr](https://web.archive.org/web/20130708000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPalladium%5D+%5BMyr%5D) 2 [Gold Myr](https://web.archive.org/web/20130708000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGold%5D+%5BMyr%5D) 2 [Iron Myr](https://web.archive.org/web/20130708000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIron%5D+%5BMyr%5D) 4 [Toymaker](https://web.archive.org/web/20130708000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BToymaker%5D) 
-
-56 Cartas 
-
-##### 1 (12)
-
-4 [Goblin Fireslinger](https://web.archive.org/web/20130708000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BFireslinger%5D) 4 [Enlightened Tutor](https://web.archive.org/web/20130708000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEnlightened%5D+%5BTutor%5D) 4 [Rebuff the Wicked](https://web.archive.org/web/20130708000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRebuff%5D+%5Bthe%5D+%5BWicked%5D) 
-
-##### 2 (8)
-
-2 [Gold Myr](https://web.archive.org/web/20130708000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGold%5D+%5BMyr%5D) 2 [Iron Myr](https://web.archive.org/web/20130708000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIron%5D+%5BMyr%5D) 4 [Toymaker](https://web.archive.org/web/20130708000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BToymaker%5D) 
-
-##### 3 (8)
-
-4 [Palladium Myr](https://web.archive.org/web/20130708000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPalladium%5D+%5BMyr%5D) 4 [Oblivion Ring](https://web.archive.org/web/20130708000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOblivion%5D+%5BRing%5D) 
-
-##### 6 (4)
-
-4 [Aurelia, the Warleader](https://web.archive.org/web/20130708000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAurelia,%5D+%5Bthe%5D+%5BWarleader%5D) 
-
-32 Cartas 
-
-##### Común (24)
-
-9 [Plains](https://web.archive.org/web/20130708000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 7 [Mountain](https://web.archive.org/web/20130708000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 2 [Gold Myr](https://web.archive.org/web/20130708000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGold%5D+%5BMyr%5D) 2 [Iron Myr](https://web.archive.org/web/20130708000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIron%5D+%5BMyr%5D) 4 [Goblin Fireslinger](https://web.archive.org/web/20130708000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BFireslinger%5D) 
-
-##### Poco común (20)
-
-4 [Palladium Myr](https://web.archive.org/web/20130708000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPalladium%5D+%5BMyr%5D) 4 [Toymaker](https://web.archive.org/web/20130708000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BToymaker%5D) 4 [Enlightened Tutor](https://web.archive.org/web/20130708000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEnlightened%5D+%5BTutor%5D) 4 [Rebuff the Wicked](https://web.archive.org/web/20130708000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRebuff%5D+%5Bthe%5D+%5BWicked%5D) 4 [Oblivion Ring](https://web.archive.org/web/20130708000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOblivion%5D+%5BRing%5D) 
-
-##### Rara (4)
-
-4 [Clifftop Retreat](https://web.archive.org/web/20130708000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BClifftop%5D+%5BRetreat%5D) 
-
-##### Mítica (8)
-
-4 [Sacred Foundry](https://web.archive.org/web/20130708000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSacred%5D+%5BFoundry%5D) 4 [Aurelia, the Warleader](https://web.archive.org/web/20130708000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAurelia,%5D+%5Bthe%5D+%5BWarleader%5D) 
-
-56 Cartas 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Clifftop+Retreat)
-
-[Robar nueva mano](https://web.archive.org/web/20130708000000/http://magic.wizards.com/es)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Sacred+Foundry)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Plains)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Goblin+Fireslinger)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Gold+Myr)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Aurelia%2C+the+Warleader)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Plains)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Goblin+Fireslinger)
-
-a:13:{i:0;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Clifftop Retreat";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Sacred Foundry";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"9";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Plains";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"7";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Mountain";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:22:"Aurelia, the Warleader";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Palladium Myr";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Gold Myr";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Iron Myr";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Toymaker";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Goblin Fireslinger";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Enlightened Tutor";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Rebuff the Wicked";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Oblivion Ring";s:22:"field\_card\_image\_front";a:0:{}}}} 
+<section class="archive-deck" data-deck id="aurelias_resonator">
+<h2>Aurelia's Resonator</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (56)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Criatura (20)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAurelia,%5D+%5Bthe%5D+%5BWarleader%5D">Aurelia, the Warleader</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPalladium%5D+%5BMyr%5D">Palladium Myr</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGold%5D+%5BMyr%5D">Gold Myr</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIron%5D+%5BMyr%5D">Iron Myr</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BToymaker%5D">Toymaker</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BFireslinger%5D">Goblin Fireslinger</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instantáneo (8)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEnlightened%5D+%5BTutor%5D">Enlightened Tutor</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRebuff%5D+%5Bthe%5D+%5BWicked%5D">Rebuff the Wicked</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Encantamiento (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOblivion%5D+%5BRing%5D">Oblivion Ring</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Tierra (24)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BClifftop%5D+%5BRetreat%5D">Clifftop Retreat</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSacred%5D+%5BFoundry%5D">Sacred Foundry</a></li>
+<li data-quantity="9"><span class="archive-deck-quantity">9</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D">Plains</a></li>
+<li data-quantity="7"><span class="archive-deck-quantity">7</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D">Mountain</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
   
 

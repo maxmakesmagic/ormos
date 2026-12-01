@@ -174,216 +174,123 @@ Tomの1ターン目《ヴィセリッドの深み歩き/[Viscerid Deepwalker](ht
 最近、流行と評判の、「タッチダブルシンボル」。  
  シンボルだけでなく、中村に勝ち星も2つ与えてくれると良いのだが…
 
-#### Shuuhei Nakamura
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (19)
-
-1 [Clockwork Hydra](https://web.archive.org/web/20061020000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BClockwork%5D+%5BHydra%5D) 2 [Amrou Seekers](https://web.archive.org/web/20061020000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAmrou%5D+%5BSeekers%5D) 1 [Benalish Cavalry](https://web.archive.org/web/20061020000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBenalish%5D+%5BCavalry%5D) 1 [Castle Raptors](https://web.archive.org/web/20061020000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCastle%5D+%5BRaptors%5D) 1 [Cavalry Master](https://web.archive.org/web/20061020000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCavalry%5D+%5BMaster%5D) 2 [Celestial Crusader](https://web.archive.org/web/20061020000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCelestial%5D+%5BCrusader%5D) 1 [Cloudchaser Kestrel](https://web.archive.org/web/20061020000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCloudchaser%5D+%5BKestrel%5D) 1 [D'Avenant Healer](https://web.archive.org/web/20061020000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BD%27Avenant%5D+%5BHealer%5D) 1 [Icatian Crier](https://web.archive.org/web/20061020000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIcatian%5D+%5BCrier%5D) 1 [Outrider en-Kor](https://web.archive.org/web/20061020000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOutrider%5D+%5Ben-Kor%5D) 1 [Pentarch Paladin](https://web.archive.org/web/20061020000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPentarch%5D+%5BPaladin%5D) 2 [Watcher Sliver](https://web.archive.org/web/20061020000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWatcher%5D+%5BSliver%5D) 1 [Corpulent Corpse](https://web.archive.org/web/20061020000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCorpulent%5D+%5BCorpse%5D) 1 [Deathspore Thallid](https://web.archive.org/web/20061020000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeathspore%5D+%5BThallid%5D) 1 [Sengir Nosferatu](https://web.archive.org/web/20061020000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSengir%5D+%5BNosferatu%5D) 1 [Avatar of Woe](https://web.archive.org/web/20061020000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAvatar%5D+%5Bof%5D+%5BWoe%5D) 
-
-##### Sorcery (1)
-
-1 [Psychotic Episode](https://web.archive.org/web/20061020000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPsychotic%5D+%5BEpisode%5D) 
-
-##### Instant (1)
-
-1 [Pull from Eternity](https://web.archive.org/web/20061020000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPull%5D+%5Bfrom%5D+%5BEternity%5D) 
-
-##### Enchantment (1)
-
-1 [Detainment Spell](https://web.archive.org/web/20061020000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDetainment%5D+%5BSpell%5D) 
-
-##### Land (18)
-
-11 [Plains](https://web.archive.org/web/20061020000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 7 [Swamp](https://web.archive.org/web/20061020000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 
-
-40 Cards 
-
-##### White (16)
-
-2 [Amrou Seekers](https://web.archive.org/web/20061020000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAmrou%5D+%5BSeekers%5D) 1 [Benalish Cavalry](https://web.archive.org/web/20061020000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBenalish%5D+%5BCavalry%5D) 1 [Castle Raptors](https://web.archive.org/web/20061020000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCastle%5D+%5BRaptors%5D) 1 [Cavalry Master](https://web.archive.org/web/20061020000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCavalry%5D+%5BMaster%5D) 2 [Celestial Crusader](https://web.archive.org/web/20061020000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCelestial%5D+%5BCrusader%5D) 1 [Cloudchaser Kestrel](https://web.archive.org/web/20061020000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCloudchaser%5D+%5BKestrel%5D) 1 [D'Avenant Healer](https://web.archive.org/web/20061020000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BD%27Avenant%5D+%5BHealer%5D) 1 [Icatian Crier](https://web.archive.org/web/20061020000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIcatian%5D+%5BCrier%5D) 1 [Outrider en-Kor](https://web.archive.org/web/20061020000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOutrider%5D+%5Ben-Kor%5D) 1 [Pentarch Paladin](https://web.archive.org/web/20061020000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPentarch%5D+%5BPaladin%5D) 2 [Watcher Sliver](https://web.archive.org/web/20061020000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWatcher%5D+%5BSliver%5D) 1 [Detainment Spell](https://web.archive.org/web/20061020000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDetainment%5D+%5BSpell%5D) 1 [Pull from Eternity](https://web.archive.org/web/20061020000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPull%5D+%5Bfrom%5D+%5BEternity%5D) 
-
-##### Black (5)
-
-1 [Corpulent Corpse](https://web.archive.org/web/20061020000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCorpulent%5D+%5BCorpse%5D) 1 [Deathspore Thallid](https://web.archive.org/web/20061020000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeathspore%5D+%5BThallid%5D) 1 [Sengir Nosferatu](https://web.archive.org/web/20061020000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSengir%5D+%5BNosferatu%5D) 1 [Avatar of Woe](https://web.archive.org/web/20061020000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAvatar%5D+%5Bof%5D+%5BWoe%5D) 1 [Psychotic Episode](https://web.archive.org/web/20061020000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPsychotic%5D+%5BEpisode%5D) 
-
-##### Colorless (19)
-
-11 [Plains](https://web.archive.org/web/20061020000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 7 [Swamp](https://web.archive.org/web/20061020000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 1 [Clockwork Hydra](https://web.archive.org/web/20061020000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BClockwork%5D+%5BHydra%5D) 
-
-40 Cards 
-
-##### 1 (2)
-
-1 [Detainment Spell](https://web.archive.org/web/20061020000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDetainment%5D+%5BSpell%5D) 1 [Pull from Eternity](https://web.archive.org/web/20061020000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPull%5D+%5Bfrom%5D+%5BEternity%5D) 
-
-##### 2 (2)
-
-1 [Benalish Cavalry](https://web.archive.org/web/20061020000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBenalish%5D+%5BCavalry%5D) 1 [Deathspore Thallid](https://web.archive.org/web/20061020000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeathspore%5D+%5BThallid%5D) 
-
-##### 3 (7)
-
-2 [Amrou Seekers](https://web.archive.org/web/20061020000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAmrou%5D+%5BSeekers%5D) 1 [Cloudchaser Kestrel](https://web.archive.org/web/20061020000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCloudchaser%5D+%5BKestrel%5D) 1 [D'Avenant Healer](https://web.archive.org/web/20061020000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BD%27Avenant%5D+%5BHealer%5D) 1 [Icatian Crier](https://web.archive.org/web/20061020000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIcatian%5D+%5BCrier%5D) 1 [Outrider en-Kor](https://web.archive.org/web/20061020000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOutrider%5D+%5Ben-Kor%5D) 1 [Psychotic Episode](https://web.archive.org/web/20061020000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPsychotic%5D+%5BEpisode%5D) 
-
-##### 4 (5)
-
-1 [Cavalry Master](https://web.archive.org/web/20061020000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCavalry%5D+%5BMaster%5D) 2 [Celestial Crusader](https://web.archive.org/web/20061020000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCelestial%5D+%5BCrusader%5D) 2 [Watcher Sliver](https://web.archive.org/web/20061020000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWatcher%5D+%5BSliver%5D) 
-
-##### 5 (4)
-
-1 [Clockwork Hydra](https://web.archive.org/web/20061020000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BClockwork%5D+%5BHydra%5D) 1 [Castle Raptors](https://web.archive.org/web/20061020000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCastle%5D+%5BRaptors%5D) 1 [Pentarch Paladin](https://web.archive.org/web/20061020000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPentarch%5D+%5BPaladin%5D) 1 [Sengir Nosferatu](https://web.archive.org/web/20061020000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSengir%5D+%5BNosferatu%5D) 
-
-##### 6 (1)
-
-1 [Corpulent Corpse](https://web.archive.org/web/20061020000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCorpulent%5D+%5BCorpse%5D) 
-
-##### 8 (1)
-
-1 [Avatar of Woe](https://web.archive.org/web/20061020000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAvatar%5D+%5Bof%5D+%5BWoe%5D) 
-
-22 Cards 
-
-##### Common (32)
-
-11 [Plains](https://web.archive.org/web/20061020000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 7 [Swamp](https://web.archive.org/web/20061020000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 2 [Amrou Seekers](https://web.archive.org/web/20061020000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAmrou%5D+%5BSeekers%5D) 1 [Benalish Cavalry](https://web.archive.org/web/20061020000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBenalish%5D+%5BCavalry%5D) 1 [Castle Raptors](https://web.archive.org/web/20061020000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCastle%5D+%5BRaptors%5D) 1 [Cloudchaser Kestrel](https://web.archive.org/web/20061020000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCloudchaser%5D+%5BKestrel%5D) 1 [D'Avenant Healer](https://web.archive.org/web/20061020000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BD%27Avenant%5D+%5BHealer%5D) 1 [Icatian Crier](https://web.archive.org/web/20061020000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIcatian%5D+%5BCrier%5D) 2 [Watcher Sliver](https://web.archive.org/web/20061020000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWatcher%5D+%5BSliver%5D) 1 [Corpulent Corpse](https://web.archive.org/web/20061020000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCorpulent%5D+%5BCorpse%5D) 1 [Deathspore Thallid](https://web.archive.org/web/20061020000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeathspore%5D+%5BThallid%5D) 1 [Avatar of Woe](https://web.archive.org/web/20061020000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAvatar%5D+%5Bof%5D+%5BWoe%5D) 1 [Detainment Spell](https://web.archive.org/web/20061020000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDetainment%5D+%5BSpell%5D) 1 [Psychotic Episode](https://web.archive.org/web/20061020000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPsychotic%5D+%5BEpisode%5D) 
-
-##### Uncommon (6)
-
-1 [Clockwork Hydra](https://web.archive.org/web/20061020000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BClockwork%5D+%5BHydra%5D) 1 [Cavalry Master](https://web.archive.org/web/20061020000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCavalry%5D+%5BMaster%5D) 2 [Celestial Crusader](https://web.archive.org/web/20061020000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCelestial%5D+%5BCrusader%5D) 1 [Outrider en-Kor](https://web.archive.org/web/20061020000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOutrider%5D+%5Ben-Kor%5D) 1 [Pull from Eternity](https://web.archive.org/web/20061020000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPull%5D+%5Bfrom%5D+%5BEternity%5D) 
-
-##### Rare (2)
-
-1 [Pentarch Paladin](https://web.archive.org/web/20061020000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPentarch%5D+%5BPaladin%5D) 1 [Sengir Nosferatu](https://web.archive.org/web/20061020000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSengir%5D+%5BNosferatu%5D) 
-
-40 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Plains)
-
-[Deal Another Hand](https://web.archive.org/web/20061020000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Amrou+Seekers)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Plains)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Clockwork+Hydra)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Cloudchaser+Kestrel)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Plains)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Amrou+Seekers)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Psychotic+Episode)
-
-a:21:{i:0;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Plains";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"11";}i:1;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:5:"Swamp";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"7";}i:2;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Clockwork Hydra";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:3;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Amrou Seekers";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";}i:4;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Benalish Cavalry";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:5;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Castle Raptors";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:6;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Cavalry Master";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:7;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Celestial Crusader";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";}i:8;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Cloudchaser Kestrel";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:9;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"D'Avenant Healer";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:10;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Icatian Crier";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:11;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Outrider en-Kor";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:12;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Pentarch Paladin";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:13;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Watcher Sliver";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";}i:14;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Corpulent Corpse";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:15;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Deathspore Thallid";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:16;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Sengir Nosferatu";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:17;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Avatar of Woe";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:18;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Detainment Spell";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"1";}i:19;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Pull from Eternity";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";}i:20;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Psychotic Episode";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";}} 
-
-  
-
-#### Tom van de Logt
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (14)
-
-1 [Benalish Cavalry](https://web.archive.org/web/20061020000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBenalish%5D+%5BCavalry%5D) 1 [Castle Raptors](https://web.archive.org/web/20061020000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCastle%5D+%5BRaptors%5D) 2 [D'Avenant Healer](https://web.archive.org/web/20061020000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BD%27Avenant%5D+%5BHealer%5D) 1 [Ivory Giant](https://web.archive.org/web/20061020000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIvory%5D+%5BGiant%5D) 1 [Jedit's Dragoons](https://web.archive.org/web/20061020000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJedit%5D+%5BDragoons%5D) 1 [Outrider en-Kor](https://web.archive.org/web/20061020000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOutrider%5D+%5Ben-Kor%5D) 1 [Pulmonic Sliver](https://web.archive.org/web/20061020000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPulmonic%5D+%5BSliver%5D) 1 [Coral Trickster](https://web.archive.org/web/20061020000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCoral%5D+%5BTrickster%5D) 1 [Errant Ephemeron](https://web.archive.org/web/20061020000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BErrant%5D+%5BEphemeron%5D) 1 [Looter il-Kor](https://web.archive.org/web/20061020000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLooter%5D+%5Bil-Kor%5D) 1 [Vesuvan Shapeshifter](https://web.archive.org/web/20061020000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVesuvan%5D+%5BShapeshifter%5D) 2 [Viscerid Deepwalker](https://web.archive.org/web/20061020000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BViscerid%5D+%5BDeepwalker%5D) 
-
-##### Sorcery (1)
-
-1 [Temporal Eddy](https://web.archive.org/web/20061020000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTemporal%5D+%5BEddy%5D) 
-
-##### Instant (1)
-
-1 [Careful Consideration](https://web.archive.org/web/20061020000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCareful%5D+%5BConsideration%5D) 
-
-##### Artifact (1)
-
-1 [Chromatic Star](https://web.archive.org/web/20061020000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChromatic%5D+%5BStar%5D) 
-
-##### Enchantment (5)
-
-2 [Griffin Guide](https://web.archive.org/web/20061020000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGriffin%5D+%5BGuide%5D) 1 [Pentarch Ward](https://web.archive.org/web/20061020000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPentarch%5D+%5BWard%5D) 2 [Temporal Isolation](https://web.archive.org/web/20061020000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTemporal%5D+%5BIsolation%5D) 
-
-##### Land (18)
-
-8 [Island](https://web.archive.org/web/20061020000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 9 [Plains](https://web.archive.org/web/20061020000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 1 [Desert](https://web.archive.org/web/20061020000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDesert%5D) 
-
-40 Cards 
-
-##### White (13)
-
-1 [Benalish Cavalry](https://web.archive.org/web/20061020000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBenalish%5D+%5BCavalry%5D) 1 [Castle Raptors](https://web.archive.org/web/20061020000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCastle%5D+%5BRaptors%5D) 2 [D'Avenant Healer](https://web.archive.org/web/20061020000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BD%27Avenant%5D+%5BHealer%5D) 1 [Ivory Giant](https://web.archive.org/web/20061020000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIvory%5D+%5BGiant%5D) 1 [Jedit's Dragoons](https://web.archive.org/web/20061020000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJedit%5D+%5BDragoons%5D) 1 [Outrider en-Kor](https://web.archive.org/web/20061020000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOutrider%5D+%5Ben-Kor%5D) 1 [Pulmonic Sliver](https://web.archive.org/web/20061020000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPulmonic%5D+%5BSliver%5D) 2 [Griffin Guide](https://web.archive.org/web/20061020000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGriffin%5D+%5BGuide%5D) 1 [Pentarch Ward](https://web.archive.org/web/20061020000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPentarch%5D+%5BWard%5D) 2 [Temporal Isolation](https://web.archive.org/web/20061020000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTemporal%5D+%5BIsolation%5D) 
-
-##### Blue (8)
-
-1 [Coral Trickster](https://web.archive.org/web/20061020000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCoral%5D+%5BTrickster%5D) 1 [Errant Ephemeron](https://web.archive.org/web/20061020000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BErrant%5D+%5BEphemeron%5D) 1 [Looter il-Kor](https://web.archive.org/web/20061020000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLooter%5D+%5Bil-Kor%5D) 1 [Vesuvan Shapeshifter](https://web.archive.org/web/20061020000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVesuvan%5D+%5BShapeshifter%5D) 2 [Viscerid Deepwalker](https://web.archive.org/web/20061020000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BViscerid%5D+%5BDeepwalker%5D) 1 [Careful Consideration](https://web.archive.org/web/20061020000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCareful%5D+%5BConsideration%5D) 1 [Temporal Eddy](https://web.archive.org/web/20061020000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTemporal%5D+%5BEddy%5D) 
-
-##### Colorless (19)
-
-8 [Island](https://web.archive.org/web/20061020000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 9 [Plains](https://web.archive.org/web/20061020000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 1 [Desert](https://web.archive.org/web/20061020000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDesert%5D) 1 [Chromatic Star](https://web.archive.org/web/20061020000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChromatic%5D+%5BStar%5D) 
-
-40 Cards 
-
-##### 1 (1)
-
-1 [Chromatic Star](https://web.archive.org/web/20061020000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChromatic%5D+%5BStar%5D) 
-
-##### 2 (5)
-
-1 [Benalish Cavalry](https://web.archive.org/web/20061020000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBenalish%5D+%5BCavalry%5D) 1 [Coral Trickster](https://web.archive.org/web/20061020000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCoral%5D+%5BTrickster%5D) 1 [Looter il-Kor](https://web.archive.org/web/20061020000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLooter%5D+%5Bil-Kor%5D) 2 [Temporal Isolation](https://web.archive.org/web/20061020000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTemporal%5D+%5BIsolation%5D) 
-
-##### 3 (6)
-
-2 [D'Avenant Healer](https://web.archive.org/web/20061020000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BD%27Avenant%5D+%5BHealer%5D) 1 [Outrider en-Kor](https://web.archive.org/web/20061020000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOutrider%5D+%5Ben-Kor%5D) 2 [Griffin Guide](https://web.archive.org/web/20061020000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGriffin%5D+%5BGuide%5D) 1 [Pentarch Ward](https://web.archive.org/web/20061020000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPentarch%5D+%5BWard%5D) 
-
-##### 4 (2)
-
-1 [Careful Consideration](https://web.archive.org/web/20061020000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCareful%5D+%5BConsideration%5D) 1 [Temporal Eddy](https://web.archive.org/web/20061020000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTemporal%5D+%5BEddy%5D) 
-
-##### 5 (5)
-
-1 [Castle Raptors](https://web.archive.org/web/20061020000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCastle%5D+%5BRaptors%5D) 1 [Pulmonic Sliver](https://web.archive.org/web/20061020000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPulmonic%5D+%5BSliver%5D) 1 [Vesuvan Shapeshifter](https://web.archive.org/web/20061020000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVesuvan%5D+%5BShapeshifter%5D) 2 [Viscerid Deepwalker](https://web.archive.org/web/20061020000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BViscerid%5D+%5BDeepwalker%5D) 
-
-##### 6 (1)
-
-1 [Jedit's Dragoons](https://web.archive.org/web/20061020000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJedit%5D+%5BDragoons%5D) 
-
-##### 7 (2)
-
-1 [Ivory Giant](https://web.archive.org/web/20061020000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIvory%5D+%5BGiant%5D) 1 [Errant Ephemeron](https://web.archive.org/web/20061020000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BErrant%5D+%5BEphemeron%5D) 
-
-22 Cards 
-
-##### Common (33)
-
-8 [Island](https://web.archive.org/web/20061020000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 9 [Plains](https://web.archive.org/web/20061020000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 1 [Benalish Cavalry](https://web.archive.org/web/20061020000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBenalish%5D+%5BCavalry%5D) 1 [Castle Raptors](https://web.archive.org/web/20061020000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCastle%5D+%5BRaptors%5D) 2 [D'Avenant Healer](https://web.archive.org/web/20061020000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BD%27Avenant%5D+%5BHealer%5D) 1 [Ivory Giant](https://web.archive.org/web/20061020000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIvory%5D+%5BGiant%5D) 1 [Jedit's Dragoons](https://web.archive.org/web/20061020000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJedit%5D+%5BDragoons%5D) 1 [Coral Trickster](https://web.archive.org/web/20061020000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCoral%5D+%5BTrickster%5D) 1 [Errant Ephemeron](https://web.archive.org/web/20061020000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BErrant%5D+%5BEphemeron%5D) 1 [Looter il-Kor](https://web.archive.org/web/20061020000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLooter%5D+%5Bil-Kor%5D) 2 [Viscerid Deepwalker](https://web.archive.org/web/20061020000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BViscerid%5D+%5BDeepwalker%5D) 1 [Chromatic Star](https://web.archive.org/web/20061020000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChromatic%5D+%5BStar%5D) 1 [Pentarch Ward](https://web.archive.org/web/20061020000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPentarch%5D+%5BWard%5D) 2 [Temporal Isolation](https://web.archive.org/web/20061020000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTemporal%5D+%5BIsolation%5D) 1 [Temporal Eddy](https://web.archive.org/web/20061020000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTemporal%5D+%5BEddy%5D) 
-
-##### Uncommon (5)
-
-1 [Desert](https://web.archive.org/web/20061020000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDesert%5D) 1 [Outrider en-Kor](https://web.archive.org/web/20061020000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOutrider%5D+%5Ben-Kor%5D) 2 [Griffin Guide](https://web.archive.org/web/20061020000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGriffin%5D+%5BGuide%5D) 1 [Careful Consideration](https://web.archive.org/web/20061020000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCareful%5D+%5BConsideration%5D) 
-
-##### Rare (2)
-
-1 [Pulmonic Sliver](https://web.archive.org/web/20061020000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPulmonic%5D+%5BSliver%5D) 1 [Vesuvan Shapeshifter](https://web.archive.org/web/20061020000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVesuvan%5D+%5BShapeshifter%5D) 
-
-40 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-
-[Deal Another Hand](https://web.archive.org/web/20061020000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Ivory+Giant)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Outrider+en-Kor)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Looter+il-Kor)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Plains)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-
-a:21:{i:0;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Island";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"8";}i:1;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Plains";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"9";}i:2;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Desert";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";}i:3;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Benalish Cavalry";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:4;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Castle Raptors";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:5;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"D'Avenant Healer";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";}i:6;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Ivory Giant";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:7;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Jedit's Dragoons";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:8;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Outrider en-Kor";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:9;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Pulmonic Sliver";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:10;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Coral Trickster";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:11;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Errant Ephemeron";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:12;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Looter il-Kor";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:13;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Vesuvan Shapeshifter";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:14;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Viscerid Deepwalker";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";}i:15;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Chromatic Star";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"1";}i:16;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Griffin Guide";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"2";}i:17;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Pentarch Ward";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"1";}i:18;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Temporal Isolation";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"2";}i:19;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:21:"Careful Consideration";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";}i:20;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Temporal Eddy";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";}}
+<section class="archive-deck" data-deck id="shuuhei_nakamura">
+<h2>Shuuhei Nakamura</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (40)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (19)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BClockwork%5D+%5BHydra%5D">Clockwork Hydra</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAmrou%5D+%5BSeekers%5D">Amrou Seekers</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBenalish%5D+%5BCavalry%5D">Benalish Cavalry</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCastle%5D+%5BRaptors%5D">Castle Raptors</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCavalry%5D+%5BMaster%5D">Cavalry Master</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCelestial%5D+%5BCrusader%5D">Celestial Crusader</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCloudchaser%5D+%5BKestrel%5D">Cloudchaser Kestrel</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BD%27Avenant%5D+%5BHealer%5D">D'Avenant Healer</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIcatian%5D+%5BCrier%5D">Icatian Crier</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOutrider%5D+%5Ben-Kor%5D">Outrider en-Kor</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPentarch%5D+%5BPaladin%5D">Pentarch Paladin</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWatcher%5D+%5BSliver%5D">Watcher Sliver</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCorpulent%5D+%5BCorpse%5D">Corpulent Corpse</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeathspore%5D+%5BThallid%5D">Deathspore Thallid</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSengir%5D+%5BNosferatu%5D">Sengir Nosferatu</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAvatar%5D+%5Bof%5D+%5BWoe%5D">Avatar of Woe</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (1)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPsychotic%5D+%5BEpisode%5D">Psychotic Episode</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (1)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPull%5D+%5Bfrom%5D+%5BEternity%5D">Pull from Eternity</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (1)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDetainment%5D+%5BSpell%5D">Detainment Spell</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (18)</h4>
+<ul>
+<li data-quantity="11"><span class="archive-deck-quantity">11</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D">Plains</a></li>
+<li data-quantity="7"><span class="archive-deck-quantity">7</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D">Swamp</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
+
+
+
+<section class="archive-deck" data-deck id="tom_van_de_logt">
+<h2>Tom van de Logt</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (40)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (14)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBenalish%5D+%5BCavalry%5D">Benalish Cavalry</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCastle%5D+%5BRaptors%5D">Castle Raptors</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BD%27Avenant%5D+%5BHealer%5D">D'Avenant Healer</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIvory%5D+%5BGiant%5D">Ivory Giant</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJedit%5D+%5BDragoons%5D">Jedit's Dragoons</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOutrider%5D+%5Ben-Kor%5D">Outrider en-Kor</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPulmonic%5D+%5BSliver%5D">Pulmonic Sliver</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCoral%5D+%5BTrickster%5D">Coral Trickster</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BErrant%5D+%5BEphemeron%5D">Errant Ephemeron</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLooter%5D+%5Bil-Kor%5D">Looter il-Kor</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVesuvan%5D+%5BShapeshifter%5D">Vesuvan Shapeshifter</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BViscerid%5D+%5BDeepwalker%5D">Viscerid Deepwalker</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (1)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTemporal%5D+%5BEddy%5D">Temporal Eddy</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (1)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCareful%5D+%5BConsideration%5D">Careful Consideration</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (1)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChromatic%5D+%5BStar%5D">Chromatic Star</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (5)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGriffin%5D+%5BGuide%5D">Griffin Guide</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPentarch%5D+%5BWard%5D">Pentarch Ward</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTemporal%5D+%5BIsolation%5D">Temporal Isolation</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (18)</h4>
+<ul>
+<li data-quantity="8"><span class="archive-deck-quantity">8</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D">Island</a></li>
+<li data-quantity="9"><span class="archive-deck-quantity">9</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D">Plains</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDesert%5D">Desert</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>

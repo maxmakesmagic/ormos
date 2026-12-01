@@ -64,108 +64,68 @@ Over the course of his career, Makihito Mihara has had many impressive finishes.
 
 Makihito Mihara's Standard deck of choice was a [Dragonstorm](https://web.archive.org/web/20140812000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dragonstorm) combo deck. Harnessing the power of [Seething Song](https://web.archive.org/web/20140812000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Seething+Song), [Rite of Flame](https://web.archive.org/web/20140812000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rite+of+Flame), and [Lotus Bloom](https://web.archive.org/web/20140812000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lotus+Bloom), Mihara could get to nine mana to cast a [Dragonstorm](https://web.archive.org/web/20140812000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dragonstorm) with a storm count of four. Then, four [Bogardan Hellkite](https://web.archive.org/web/20140812000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bogardan+Hellkite)s would enter the battlefield, dealing 20 damage to the opponent. [Hunted Dragon](https://web.archive.org/web/20140812000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hunted+Dragon) provided a backup in case more than 20 damage was needed or one of the [Bogardan Hellkite](https://web.archive.org/web/20140812000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bogardan+Hellkite)s were stuck in Mihara's hand.
 
-#### Makihito Mihara's Dragonstorm
-
-##### 
-
-[![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)](https://web.archive.org/web/20140812000000/http://magic.wizards.com/en/decklist/deck-list-660c190bf6eddd8e4d3f52d064828a0a.txt?n=Makihito%20Mihara%27s%20Dragonstorm)
-
-[Decklist](#none)[Stats](#none)[Sample Hand](#none)
-
-Sort by: 
-
-##### Creature (6)
-
-4 [Bogardan Hellkite](https://web.archive.org/web/20140812000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Bogardan%2BHellkite)2 [Hunted Dragon](https://web.archive.org/web/20140812000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Hunted%2BDragon)
-
-##### Sorcery (12)
-
-4 [Dragonstorm](https://web.archive.org/web/20140812000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Dragonstorm)4 [Sleight of Hand](https://web.archive.org/web/20140812000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Sleight%2Bof%2BHand)4 [Rite of Flame](https://web.archive.org/web/20140812000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Rite%2Bof%2BFlame)
-
-##### Instant (16)
-
-4 [Telling Time](https://web.archive.org/web/20140812000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Telling%2BTime)4 [Seething Song](https://web.archive.org/web/20140812000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Seething%2BSong)4 [Gigadrowse](https://web.archive.org/web/20140812000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Gigadrowse)4 [Remand](https://web.archive.org/web/20140812000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Remand)
-
-##### Artifact (4)
-
-4 [Lotus Bloom](https://web.archive.org/web/20140812000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Lotus%2BBloom)
-
-##### Land (22)
-
-1 [Dreadship Reef](https://web.archive.org/web/20140812000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Dreadship%2BReef)1 [Calciform Pools](https://web.archive.org/web/20140812000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Calciform%2BPools)8 [Island](https://web.archive.org/web/20140812000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Island)4 [Steam Vents](https://web.archive.org/web/20140812000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Steam%2BVents)4 [Mountain](https://web.archive.org/web/20140812000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Mountain)4 [Shivan Reef](https://web.archive.org/web/20140812000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Shivan%2BReef)
-
-60 Cards
-
-##### Sideboard (15)
-
-2 [Dreadship Reef](https://web.archive.org/web/20140812000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Dreadship%2BReef)1 [Calciform Pools](https://web.archive.org/web/20140812000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Calciform%2BPools)1 [Trickbind](https://web.archive.org/web/20140812000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Trickbind)3 [Pyroclasm](https://web.archive.org/web/20140812000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Pyroclasm)3 [Ignorant Bliss](https://web.archive.org/web/20140812000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Ignorant%2BBliss)4 [Repeal](https://web.archive.org/web/20140812000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Repeal)1 [Teferi, Mage of Zhalfir](https://web.archive.org/web/20140812000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Teferi%252C%2BMage%2Bof%2BZhalfir)
-
-##### Blue (22)
-
-4 [Telling Time](https://web.archive.org/web/20140812000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Telling%2BTime)4 [Sleight of Hand](https://web.archive.org/web/20140812000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Sleight%2Bof%2BHand)4 [Gigadrowse](https://web.archive.org/web/20140812000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Gigadrowse)4 [Remand](https://web.archive.org/web/20140812000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Remand)1 [Trickbind](https://web.archive.org/web/20140812000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Trickbind)4 [Repeal](https://web.archive.org/web/20140812000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Repeal)1 [Teferi, Mage of Zhalfir](https://web.archive.org/web/20140812000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Teferi%252C%2BMage%2Bof%2BZhalfir)
-
-##### Red (24)
-
-4 [Bogardan Hellkite](https://web.archive.org/web/20140812000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Bogardan%2BHellkite)2 [Hunted Dragon](https://web.archive.org/web/20140812000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Hunted%2BDragon)4 [Dragonstorm](https://web.archive.org/web/20140812000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Dragonstorm)4 [Seething Song](https://web.archive.org/web/20140812000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Seething%2BSong)4 [Rite of Flame](https://web.archive.org/web/20140812000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Rite%2Bof%2BFlame)3 [Pyroclasm](https://web.archive.org/web/20140812000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Pyroclasm)3 [Ignorant Bliss](https://web.archive.org/web/20140812000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Ignorant%2BBliss)
-
-##### Colorless (29)
-
-3 [Dreadship Reef](https://web.archive.org/web/20140812000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Dreadship%2BReef)2 [Calciform Pools](https://web.archive.org/web/20140812000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Calciform%2BPools)8 [Island](https://web.archive.org/web/20140812000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Island)4 [Steam Vents](https://web.archive.org/web/20140812000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Steam%2BVents)4 [Mountain](https://web.archive.org/web/20140812000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Mountain)4 [Shivan Reef](https://web.archive.org/web/20140812000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Shivan%2BReef)4 [Lotus Bloom](https://web.archive.org/web/20140812000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Lotus%2BBloom)
-
-75 Cards
-
-##### 1 (16)
-
-4 [Sleight of Hand](https://web.archive.org/web/20140812000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Sleight%2Bof%2BHand)4 [Rite of Flame](https://web.archive.org/web/20140812000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Rite%2Bof%2BFlame)4 [Gigadrowse](https://web.archive.org/web/20140812000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Gigadrowse)4 [Repeal](https://web.archive.org/web/20140812000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Repeal)
-
-##### 2 (15)
-
-4 [Telling Time](https://web.archive.org/web/20140812000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Telling%2BTime)4 [Remand](https://web.archive.org/web/20140812000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Remand)1 [Trickbind](https://web.archive.org/web/20140812000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Trickbind)3 [Pyroclasm](https://web.archive.org/web/20140812000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Pyroclasm)3 [Ignorant Bliss](https://web.archive.org/web/20140812000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Ignorant%2BBliss)
-
-##### 3 (4)
-
-4 [Seething Song](https://web.archive.org/web/20140812000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Seething%2BSong)
-
-##### 5 (3)
-
-2 [Hunted Dragon](https://web.archive.org/web/20140812000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Hunted%2BDragon)1 [Teferi, Mage of Zhalfir](https://web.archive.org/web/20140812000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Teferi%252C%2BMage%2Bof%2BZhalfir)
-
-##### 8 (4)
-
-4 [Bogardan Hellkite](https://web.archive.org/web/20140812000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Bogardan%2BHellkite)
-
-##### 9 (4)
-
-4 [Dragonstorm](https://web.archive.org/web/20140812000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Dragonstorm)
-
-46 Cards
-
-##### Common (32)
-
-8 [Island](https://web.archive.org/web/20140812000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Island)4 [Mountain](https://web.archive.org/web/20140812000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Mountain)4 [Seething Song](https://web.archive.org/web/20140812000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Seething%2BSong)4 [Sleight of Hand](https://web.archive.org/web/20140812000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Sleight%2Bof%2BHand)4 [Rite of Flame](https://web.archive.org/web/20140812000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Rite%2Bof%2BFlame)4 [Gigadrowse](https://web.archive.org/web/20140812000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Gigadrowse)4 [Repeal](https://web.archive.org/web/20140812000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Repeal)
-
-##### Uncommon (19)
-
-3 [Dreadship Reef](https://web.archive.org/web/20140812000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Dreadship%2BReef)2 [Calciform Pools](https://web.archive.org/web/20140812000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Calciform%2BPools)4 [Telling Time](https://web.archive.org/web/20140812000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Telling%2BTime)4 [Remand](https://web.archive.org/web/20140812000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Remand)3 [Pyroclasm](https://web.archive.org/web/20140812000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Pyroclasm)3 [Ignorant Bliss](https://web.archive.org/web/20140812000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Ignorant%2BBliss)
-
-##### Rare (19)
-
-4 [Steam Vents](https://web.archive.org/web/20140812000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Steam%2BVents)4 [Shivan Reef](https://web.archive.org/web/20140812000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Shivan%2BReef)2 [Hunted Dragon](https://web.archive.org/web/20140812000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Hunted%2BDragon)4 [Lotus Bloom](https://web.archive.org/web/20140812000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Lotus%2BBloom)4 [Dragonstorm](https://web.archive.org/web/20140812000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Dragonstorm)1 [Trickbind](https://web.archive.org/web/20140812000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Trickbind)
-
-##### Mythic (5)
-
-4 [Bogardan Hellkite](https://web.archive.org/web/20140812000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Bogardan%2BHellkite)1 [Teferi, Mage of Zhalfir](https://web.archive.org/web/20140812000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Teferi%252C%2BMage%2Bof%2BZhalfir)
-
-75 Cards
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Dreadship+Reef)
-
-[Deal Another Hand](https://web.archive.org/web/20140812000000/http://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Remand)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Remand)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Rite+of+Flame)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Calciform+Pools)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Bogardan+Hellkite)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Telling+Time)
+<section class="archive-deck" data-deck id="makihito_miharas_dragonstorm">
+<h2>Makihito Mihara's Dragonstorm</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (6)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Bogardan%2BHellkite">Bogardan Hellkite</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Hunted%2BDragon">Hunted Dragon</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (12)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Dragonstorm">Dragonstorm</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Sleight%2Bof%2BHand">Sleight of Hand</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Rite%2Bof%2BFlame">Rite of Flame</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (16)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Telling%2BTime">Telling Time</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Seething%2BSong">Seething Song</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Gigadrowse">Gigadrowse</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Remand">Remand</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Lotus%2BBloom">Lotus Bloom</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (22)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Dreadship%2BReef">Dreadship Reef</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Calciform%2BPools">Calciform Pools</a></li>
+<li data-quantity="8"><span class="archive-deck-quantity">8</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Island">Island</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Steam%2BVents">Steam Vents</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Mountain">Mountain</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Shivan%2BReef">Shivan Reef</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (15)</h3>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Dreadship%2BReef">Dreadship Reef</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Calciform%2BPools">Calciform Pools</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Trickbind">Trickbind</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Pyroclasm">Pyroclasm</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Ignorant%2BBliss">Ignorant Bliss</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Repeal">Repeal</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Teferi%252C%2BMage%2Bof%2BZhalfir">Teferi, Mage of Zhalfir</a></li>
+</ul>
+</div>
+</div>
+</div>
+</section>

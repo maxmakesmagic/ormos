@@ -134,125 +134,75 @@ If you are trying to maximize in this way, keep in mind your creature will likel
 
 Perhaps you could try this deck on for size?
 
-#### Can Wurms Climb Stairs?
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Planeswalker (2)
-
-2 [Liliana Vess](https://web.archive.org/web/20140520000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLiliana%5D+%5BVess%5D) 
-
-##### Creature (21)
-
-2 [Deadeye Navigator](https://web.archive.org/web/20140520000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeadeye%5D+%5BNavigator%5D) 1 [Avatar of Woe](https://web.archive.org/web/20140520000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAvatar%5D+%5Bof%5D+%5BWoe%5D) 1 [Carrion Feeder](https://web.archive.org/web/20140520000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCarrion%5D+%5BFeeder%5D) 1 [Extractor Demon](https://web.archive.org/web/20140520000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BExtractor%5D+%5BDemon%5D) 2 [Falkenrath Noble](https://web.archive.org/web/20140520000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFalkenrath%5D+%5BNoble%5D) 1 [Mindslicer](https://web.archive.org/web/20140520000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMindslicer%5D) 1 [Necrotic Ooze](https://web.archive.org/web/20140520000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNecrotic%5D+%5BOoze%5D) 1 [Sangromancer](https://web.archive.org/web/20140520000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSangromancer%5D) 2 [Vampire Nighthawk](https://web.archive.org/web/20140520000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVampire%5D+%5BNighthawk%5D) 4 [Massacre Wurm](https://web.archive.org/web/20140520000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMassacre%5D+%5BWurm%5D) 1 [Silver Myr](https://web.archive.org/web/20140520000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSilver%5D+%5BMyr%5D) 4 [Drakestown Forgotten](https://web.archive.org/web/20140520000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDrakestown%5D+%5BForgotten%5D) 
-
-##### Sorcery (2)
-
-1 [Recall](https://web.archive.org/web/20140520000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRecall%5D) 1 [Windfall](https://web.archive.org/web/20140520000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWindfall%5D) 
-
-##### Instant (6)
-
-2 [Dark Ritual](https://web.archive.org/web/20140520000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDark%5D+%5BRitual%5D) 3 [Fact or Fiction](https://web.archive.org/web/20140520000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFact%5D+%5Bor%5D+%5BFiction%5D) 1 [Noxious Revival](https://web.archive.org/web/20140520000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNoxious%5D+%5BRevival%5D) 
-
-##### Artifact (2)
-
-1 [Dimir Signet](https://web.archive.org/web/20140520000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDimir%5D+%5BSignet%5D) 1 [Nevinyrral's Disk](https://web.archive.org/web/20140520000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNevinyrral%5D+%5BDisk%5D) 
-
-##### Enchantment (3)
-
-3 [Tombstone Stairwell](https://web.archive.org/web/20140520000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTombstone%5D+%5BStairwell%5D) 
-
-##### Land (24)
-
-16 [Swamp](https://web.archive.org/web/20140520000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 4 [Watery Grave](https://web.archive.org/web/20140520000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWatery%5D+%5BGrave%5D) 4 [Temple of Deceit](https://web.archive.org/web/20140520000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTemple%5D+%5Bof%5D+%5BDeceit%5D) 
-
-60 Cards 
-
-##### Blue (7)
-
-2 [Deadeye Navigator](https://web.archive.org/web/20140520000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeadeye%5D+%5BNavigator%5D) 3 [Fact or Fiction](https://web.archive.org/web/20140520000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFact%5D+%5Bor%5D+%5BFiction%5D) 1 [Recall](https://web.archive.org/web/20140520000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRecall%5D) 1 [Windfall](https://web.archive.org/web/20140520000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWindfall%5D) 
-
-##### Black (25)
-
-1 [Avatar of Woe](https://web.archive.org/web/20140520000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAvatar%5D+%5Bof%5D+%5BWoe%5D) 1 [Carrion Feeder](https://web.archive.org/web/20140520000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCarrion%5D+%5BFeeder%5D) 1 [Extractor Demon](https://web.archive.org/web/20140520000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BExtractor%5D+%5BDemon%5D) 2 [Falkenrath Noble](https://web.archive.org/web/20140520000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFalkenrath%5D+%5BNoble%5D) 1 [Mindslicer](https://web.archive.org/web/20140520000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMindslicer%5D) 1 [Necrotic Ooze](https://web.archive.org/web/20140520000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNecrotic%5D+%5BOoze%5D) 1 [Sangromancer](https://web.archive.org/web/20140520000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSangromancer%5D) 2 [Vampire Nighthawk](https://web.archive.org/web/20140520000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVampire%5D+%5BNighthawk%5D) 4 [Massacre Wurm](https://web.archive.org/web/20140520000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMassacre%5D+%5BWurm%5D) 4 [Drakestown Forgotten](https://web.archive.org/web/20140520000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDrakestown%5D+%5BForgotten%5D) 3 [Tombstone Stairwell](https://web.archive.org/web/20140520000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTombstone%5D+%5BStairwell%5D) 2 [Dark Ritual](https://web.archive.org/web/20140520000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDark%5D+%5BRitual%5D) 2 [Liliana Vess](https://web.archive.org/web/20140520000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLiliana%5D+%5BVess%5D) 
-
-##### Green (1)
-
-1 [Noxious Revival](https://web.archive.org/web/20140520000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNoxious%5D+%5BRevival%5D) 
-
-##### Colorless (27)
-
-16 [Swamp](https://web.archive.org/web/20140520000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 4 [Watery Grave](https://web.archive.org/web/20140520000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWatery%5D+%5BGrave%5D) 4 [Temple of Deceit](https://web.archive.org/web/20140520000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTemple%5D+%5Bof%5D+%5BDeceit%5D) 1 [Silver Myr](https://web.archive.org/web/20140520000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSilver%5D+%5BMyr%5D) 1 [Dimir Signet](https://web.archive.org/web/20140520000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDimir%5D+%5BSignet%5D) 1 [Nevinyrral's Disk](https://web.archive.org/web/20140520000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNevinyrral%5D+%5BDisk%5D) 
-
-60 Cards 
-
-##### 1 (5)
-
-1 [Carrion Feeder](https://web.archive.org/web/20140520000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCarrion%5D+%5BFeeder%5D) 2 [Dark Ritual](https://web.archive.org/web/20140520000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDark%5D+%5BRitual%5D) 1 [Recall](https://web.archive.org/web/20140520000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRecall%5D) 1 [Noxious Revival](https://web.archive.org/web/20140520000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNoxious%5D+%5BRevival%5D) 
-
-##### 2 (2)
-
-1 [Silver Myr](https://web.archive.org/web/20140520000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSilver%5D+%5BMyr%5D) 1 [Dimir Signet](https://web.archive.org/web/20140520000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDimir%5D+%5BSignet%5D) 
-
-##### 3 (3)
-
-2 [Vampire Nighthawk](https://web.archive.org/web/20140520000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVampire%5D+%5BNighthawk%5D) 1 [Windfall](https://web.archive.org/web/20140520000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWindfall%5D) 
-
-##### 4 (12)
-
-2 [Falkenrath Noble](https://web.archive.org/web/20140520000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFalkenrath%5D+%5BNoble%5D) 1 [Mindslicer](https://web.archive.org/web/20140520000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMindslicer%5D) 1 [Necrotic Ooze](https://web.archive.org/web/20140520000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNecrotic%5D+%5BOoze%5D) 1 [Sangromancer](https://web.archive.org/web/20140520000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSangromancer%5D) 3 [Tombstone Stairwell](https://web.archive.org/web/20140520000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTombstone%5D+%5BStairwell%5D) 3 [Fact or Fiction](https://web.archive.org/web/20140520000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFact%5D+%5Bor%5D+%5BFiction%5D) 1 [Nevinyrral's Disk](https://web.archive.org/web/20140520000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNevinyrral%5D+%5BDisk%5D) 
-
-##### 5 (6)
-
-4 [Drakestown Forgotten](https://web.archive.org/web/20140520000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDrakestown%5D+%5BForgotten%5D) 2 [Liliana Vess](https://web.archive.org/web/20140520000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLiliana%5D+%5BVess%5D) 
-
-##### 6 (7)
-
-2 [Deadeye Navigator](https://web.archive.org/web/20140520000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeadeye%5D+%5BNavigator%5D) 1 [Extractor Demon](https://web.archive.org/web/20140520000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BExtractor%5D+%5BDemon%5D) 4 [Massacre Wurm](https://web.archive.org/web/20140520000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMassacre%5D+%5BWurm%5D) 
-
-##### 8 (1)
-
-1 [Avatar of Woe](https://web.archive.org/web/20140520000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAvatar%5D+%5Bof%5D+%5BWoe%5D) 
-
-36 Cards 
-
-##### Common (19)
-
-16 [Swamp](https://web.archive.org/web/20140520000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 1 [Avatar of Woe](https://web.archive.org/web/20140520000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAvatar%5D+%5Bof%5D+%5BWoe%5D) 1 [Silver Myr](https://web.archive.org/web/20140520000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSilver%5D+%5BMyr%5D) 1 [Dimir Signet](https://web.archive.org/web/20140520000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDimir%5D+%5BSignet%5D) 
-
-##### Uncommon (11)
-
-1 [Carrion Feeder](https://web.archive.org/web/20140520000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCarrion%5D+%5BFeeder%5D) 2 [Falkenrath Noble](https://web.archive.org/web/20140520000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFalkenrath%5D+%5BNoble%5D) 2 [Vampire Nighthawk](https://web.archive.org/web/20140520000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVampire%5D+%5BNighthawk%5D) 3 [Fact or Fiction](https://web.archive.org/web/20140520000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFact%5D+%5Bor%5D+%5BFiction%5D) 1 [Recall](https://web.archive.org/web/20140520000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRecall%5D) 1 [Windfall](https://web.archive.org/web/20140520000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWindfall%5D) 1 [Noxious Revival](https://web.archive.org/web/20140520000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNoxious%5D+%5BRevival%5D) 
-
-##### Rare (24)
-
-4 [Watery Grave](https://web.archive.org/web/20140520000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWatery%5D+%5BGrave%5D) 4 [Temple of Deceit](https://web.archive.org/web/20140520000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTemple%5D+%5Bof%5D+%5BDeceit%5D) 2 [Deadeye Navigator](https://web.archive.org/web/20140520000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeadeye%5D+%5BNavigator%5D) 1 [Extractor Demon](https://web.archive.org/web/20140520000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BExtractor%5D+%5BDemon%5D) 1 [Mindslicer](https://web.archive.org/web/20140520000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMindslicer%5D) 1 [Necrotic Ooze](https://web.archive.org/web/20140520000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNecrotic%5D+%5BOoze%5D) 1 [Sangromancer](https://web.archive.org/web/20140520000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSangromancer%5D) 4 [Drakestown Forgotten](https://web.archive.org/web/20140520000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDrakestown%5D+%5BForgotten%5D) 3 [Tombstone Stairwell](https://web.archive.org/web/20140520000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTombstone%5D+%5BStairwell%5D) 2 [Dark Ritual](https://web.archive.org/web/20140520000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDark%5D+%5BRitual%5D) 1 [Nevinyrral's Disk](https://web.archive.org/web/20140520000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNevinyrral%5D+%5BDisk%5D) 
-
-##### Mythic (6)
-
-4 [Massacre Wurm](https://web.archive.org/web/20140520000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMassacre%5D+%5BWurm%5D) 2 [Liliana Vess](https://web.archive.org/web/20140520000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLiliana%5D+%5BVess%5D) 
-
-60 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-
-[Deal Another Hand](https://web.archive.org/web/20140520000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Drakestown+Forgotten)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Fact+or+Fiction)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Nevinyrral%27s+Disk)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Massacre+Wurm)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Massacre+Wurm)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Fact+or+Fiction)
-
-a:24:{i:0;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:5:"Swamp";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"16";}i:1;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Watery Grave";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";}i:2;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Temple of Deceit";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";}i:3;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Deadeye Navigator";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";}i:4;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Avatar of Woe";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:5;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Carrion Feeder";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:6;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Extractor Demon";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:7;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Falkenrath Noble";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";}i:8;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Mindslicer";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:9;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Necrotic Ooze";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:10;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Sangromancer";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:11;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Vampire Nighthawk";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";}i:12;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Massacre Wurm";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:13;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Silver Myr";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:14;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Drakestown Forgotten";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:15;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Tombstone Stairwell";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"3";}i:16;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Dark Ritual";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"2";}i:17;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Fact or Fiction";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"3";}i:18;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Recall";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";}i:19;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Windfall";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";}i:20;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Dimir Signet";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"1";}i:21;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Nevinyrral's Disk";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"1";}i:22;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Noxious Revival";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";}i:23;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Liliana Vess";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:12:"planeswalker";s:10:"deck\_count";s:1:"2";}} 
+<section class="archive-deck" data-deck id="can_wurms_climb_stairs">
+<h2>Can Wurms Climb Stairs?</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Planeswalker (2)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLiliana%5D+%5BVess%5D">Liliana Vess</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Creature (21)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeadeye%5D+%5BNavigator%5D">Deadeye Navigator</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAvatar%5D+%5Bof%5D+%5BWoe%5D">Avatar of Woe</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCarrion%5D+%5BFeeder%5D">Carrion Feeder</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BExtractor%5D+%5BDemon%5D">Extractor Demon</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFalkenrath%5D+%5BNoble%5D">Falkenrath Noble</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMindslicer%5D">Mindslicer</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNecrotic%5D+%5BOoze%5D">Necrotic Ooze</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSangromancer%5D">Sangromancer</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVampire%5D+%5BNighthawk%5D">Vampire Nighthawk</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMassacre%5D+%5BWurm%5D">Massacre Wurm</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSilver%5D+%5BMyr%5D">Silver Myr</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDrakestown%5D+%5BForgotten%5D">Drakestown Forgotten</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (2)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRecall%5D">Recall</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWindfall%5D">Windfall</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (6)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDark%5D+%5BRitual%5D">Dark Ritual</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFact%5D+%5Bor%5D+%5BFiction%5D">Fact or Fiction</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNoxious%5D+%5BRevival%5D">Noxious Revival</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (2)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDimir%5D+%5BSignet%5D">Dimir Signet</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNevinyrral%5D+%5BDisk%5D">Nevinyrral's Disk</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (3)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTombstone%5D+%5BStairwell%5D">Tombstone Stairwell</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (24)</h4>
+<ul>
+<li data-quantity="16"><span class="archive-deck-quantity">16</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D">Swamp</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWatery%5D+%5BGrave%5D">Watery Grave</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTemple%5D+%5Bof%5D+%5BDeceit%5D">Temple of Deceit</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 This is a deck I already run, with a few changes in it. The purpose of the deck is to fill graveyards with creatures, then get [Tombstone Stairwell](https://web.archive.org/web/20140520000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tombstone+Stairwell) out, with a [Massacre Wurm](https://web.archive.org/web/20140520000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Massacre+Wurm). As the tokens enter the battlefield and die each turn, everyone's life total dwindles dramatically. Drakestown [Forgotten](http://en.wikipedia.org/wiki/The_Forgotten_%28Star_Trek:_Enterprise%29) provides another way to kill creatures, while taking advantage of the thick graveyards to become huge and the deck's ability to get significant mana in the later game to use the -1/-1 ability multiple times. [Deadeye Navigator](https://web.archive.org/web/20140520000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Deadeye+Navigator) can bring the Forgotten back onto the battlefield repeatedly (or bring the [Massacre Wurm](https://web.archive.org/web/20140520000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Massacre+Wurm) back repeatedly if that is what needs to happen). Drakestown Forgotten is not the feature of this deck, but it is a perfect role player for what the deck wants to do. 
 

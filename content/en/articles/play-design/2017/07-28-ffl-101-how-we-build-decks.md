@@ -93,113 +93,61 @@ Marvel decks from right after [Pro Tour *Kaladesh*](/en/articles/event-coverage/
 
 Here is a decklist Andrew Brown came up with for [Hazoret's Undying Fury](https://web.archive.org/web/20170728000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hazoret%27s+Undying+Fury).
 
-#### Andrew Brown's Hazoret's Undying Fury
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Planeswalker (6)
-
-3 [Chandra, Torch of Defiance](https://web.archive.org/web/20170728000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChandra,%5D+%5BTorch%5D+%5Bof%5D+%5BDefiance%5D) 3 [Arlinn Kord](https://web.archive.org/web/20170728000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArlinn%5D+%5BKord%5D) 
-
-##### Creature (18)
-
-4 [Servant of the Conduit](https://web.archive.org/web/20170728000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BServant%5D+%5Bof%5D+%5Bthe%5D+%5BConduit%5D) 4 [Channeler Initiate](https://web.archive.org/web/20170728000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChanneler%5D+%5BInitiate%5D) 4 [Glorybringer](https://web.archive.org/web/20170728000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGlorybringer%5D) 2 [Ishkanah, Grafwidow](https://web.archive.org/web/20170728000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIshkanah,%5D+%5BGrafwidow%5D) 4 [Bristling Hydra](https://web.archive.org/web/20170728000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBristling%5D+%5BHydra%5D) 
-
-##### Sorcery (12)
-
-4 [Hazoret's Undying Fury](https://web.archive.org/web/20170728000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHazoret%5D+%5BUndying%5D+%5BFury%5D) 4 [Attune with Aether](https://web.archive.org/web/20170728000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAttune%5D+%5Bwith%5D+%5BAether%5D) 4 [Traverse the Ulvenwald](https://web.archive.org/web/20170728000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTraverse%5D+%5Bthe%5D+%5BUlvenwald%5D) 
-
-##### Instant (4)
-
-4 [Harnessed Lightning](https://web.archive.org/web/20170728000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHarnessed%5D+%5BLightning%5D) 
-
-##### Artifact (4)
-
-4 [Renegade Map](https://web.archive.org/web/20170728000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRenegade%5D+%5BMap%5D) 
-
-##### Land (16)
-
-9 [Forest](https://web.archive.org/web/20170728000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 4 [Game Trail](https://web.archive.org/web/20170728000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGame%5D+%5BTrail%5D) 3 [Mountain](https://web.archive.org/web/20170728000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 
-
-60 Cards 
-
-##### Red (15)
-
-4 [Hazoret's Undying Fury](https://web.archive.org/web/20170728000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHazoret%5D+%5BUndying%5D+%5BFury%5D) 3 [Chandra, Torch of Defiance](https://web.archive.org/web/20170728000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChandra,%5D+%5BTorch%5D+%5Bof%5D+%5BDefiance%5D) 4 [Harnessed Lightning](https://web.archive.org/web/20170728000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHarnessed%5D+%5BLightning%5D) 4 [Glorybringer](https://web.archive.org/web/20170728000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGlorybringer%5D) 
-
-##### Green (22)
-
-4 [Servant of the Conduit](https://web.archive.org/web/20170728000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BServant%5D+%5Bof%5D+%5Bthe%5D+%5BConduit%5D) 4 [Channeler Initiate](https://web.archive.org/web/20170728000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChanneler%5D+%5BInitiate%5D) 4 [Attune with Aether](https://web.archive.org/web/20170728000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAttune%5D+%5Bwith%5D+%5BAether%5D) 4 [Traverse the Ulvenwald](https://web.archive.org/web/20170728000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTraverse%5D+%5Bthe%5D+%5BUlvenwald%5D) 2 [Ishkanah, Grafwidow](https://web.archive.org/web/20170728000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIshkanah,%5D+%5BGrafwidow%5D) 4 [Bristling Hydra](https://web.archive.org/web/20170728000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBristling%5D+%5BHydra%5D) 
-
-##### Multi colored (3)
-
-3 [Arlinn Kord](https://web.archive.org/web/20170728000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArlinn%5D+%5BKord%5D) 
-
-##### Colorless (20)
-
-4 [Renegade Map](https://web.archive.org/web/20170728000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRenegade%5D+%5BMap%5D) 9 [Forest](https://web.archive.org/web/20170728000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 4 [Game Trail](https://web.archive.org/web/20170728000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGame%5D+%5BTrail%5D) 3 [Mountain](https://web.archive.org/web/20170728000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 
-
-60 Cards 
-
-##### 1 (12)
-
-4 [Attune with Aether](https://web.archive.org/web/20170728000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAttune%5D+%5Bwith%5D+%5BAether%5D) 4 [Traverse the Ulvenwald](https://web.archive.org/web/20170728000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTraverse%5D+%5Bthe%5D+%5BUlvenwald%5D) 4 [Renegade Map](https://web.archive.org/web/20170728000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRenegade%5D+%5BMap%5D) 
-
-##### 2 (12)
-
-4 [Servant of the Conduit](https://web.archive.org/web/20170728000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BServant%5D+%5Bof%5D+%5Bthe%5D+%5BConduit%5D) 4 [Channeler Initiate](https://web.archive.org/web/20170728000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChanneler%5D+%5BInitiate%5D) 4 [Harnessed Lightning](https://web.archive.org/web/20170728000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHarnessed%5D+%5BLightning%5D) 
-
-##### 4 (10)
-
-3 [Chandra, Torch of Defiance](https://web.archive.org/web/20170728000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChandra,%5D+%5BTorch%5D+%5Bof%5D+%5BDefiance%5D) 3 [Arlinn Kord](https://web.archive.org/web/20170728000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArlinn%5D+%5BKord%5D) 4 [Bristling Hydra](https://web.archive.org/web/20170728000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBristling%5D+%5BHydra%5D) 
-
-##### 5 (6)
-
-4 [Glorybringer](https://web.archive.org/web/20170728000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGlorybringer%5D) 2 [Ishkanah, Grafwidow](https://web.archive.org/web/20170728000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIshkanah,%5D+%5BGrafwidow%5D) 
-
-##### 6 (4)
-
-4 [Hazoret's Undying Fury](https://web.archive.org/web/20170728000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHazoret%5D+%5BUndying%5D+%5BFury%5D) 
-
-44 Cards 
-
-##### Common (20)
-
-4 [Attune with Aether](https://web.archive.org/web/20170728000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAttune%5D+%5Bwith%5D+%5BAether%5D) 4 [Renegade Map](https://web.archive.org/web/20170728000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRenegade%5D+%5BMap%5D) 9 [Forest](https://web.archive.org/web/20170728000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 3 [Mountain](https://web.archive.org/web/20170728000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 
-
-##### Uncommon (8)
-
-4 [Servant of the Conduit](https://web.archive.org/web/20170728000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BServant%5D+%5Bof%5D+%5Bthe%5D+%5BConduit%5D) 4 [Harnessed Lightning](https://web.archive.org/web/20170728000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHarnessed%5D+%5BLightning%5D) 
-
-##### Rare (24)
-
-4 [Hazoret's Undying Fury](https://web.archive.org/web/20170728000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHazoret%5D+%5BUndying%5D+%5BFury%5D) 4 [Channeler Initiate](https://web.archive.org/web/20170728000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChanneler%5D+%5BInitiate%5D) 4 [Traverse the Ulvenwald](https://web.archive.org/web/20170728000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTraverse%5D+%5Bthe%5D+%5BUlvenwald%5D) 4 [Glorybringer](https://web.archive.org/web/20170728000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGlorybringer%5D) 4 [Game Trail](https://web.archive.org/web/20170728000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGame%5D+%5BTrail%5D) 4 [Bristling Hydra](https://web.archive.org/web/20170728000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBristling%5D+%5BHydra%5D) 
-
-##### Mythic (8)
-
-3 [Chandra, Torch of Defiance](https://web.archive.org/web/20170728000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChandra,%5D+%5BTorch%5D+%5Bof%5D+%5BDefiance%5D) 3 [Arlinn Kord](https://web.archive.org/web/20170728000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArlinn%5D+%5BKord%5D) 2 [Ishkanah, Grafwidow](https://web.archive.org/web/20170728000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIshkanah,%5D+%5BGrafwidow%5D) 
-
-60 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Hazoret%27s+Undying+Fury)
-
-[Deal Another Hand](https://web.archive.org/web/20170728000000/https://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Glorybringer)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Channeler+Initiate)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Harnessed+Lightning)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Renegade+Map)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Traverse+the+Ulvenwald)
-
-a:15:{i:0;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:22:"Hazoret's Undying Fury";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:22:"Servant of the Conduit";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Channeler Initiate";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:12:"planeswalker";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:26:"Chandra, Torch of Defiance";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Attune with Aether";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:22:"Traverse the Ulvenwald";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Harnessed Lightning";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:12:"planeswalker";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Arlinn Kord";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Glorybringer";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Ishkanah, Grafwidow";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Renegade Map";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"9";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Forest";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Game Trail";s:22:"field\_card\_image\_front";a:0:{}}}i:13;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Mountain";s:22:"field\_card\_image\_front";a:0:{}}}i:14;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Bristling Hydra";s:22:"field\_card\_image\_front";a:0:{}}}} 
+<section class="archive-deck" data-deck id="andrew_browns_hazorets_undying_fury">
+<h2>Andrew Brown's Hazoret's Undying Fury</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Planeswalker (6)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChandra,%5D+%5BTorch%5D+%5Bof%5D+%5BDefiance%5D">Chandra, Torch of Defiance</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArlinn%5D+%5BKord%5D">Arlinn Kord</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Creature (18)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BServant%5D+%5Bof%5D+%5Bthe%5D+%5BConduit%5D">Servant of the Conduit</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChanneler%5D+%5BInitiate%5D">Channeler Initiate</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGlorybringer%5D">Glorybringer</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIshkanah,%5D+%5BGrafwidow%5D">Ishkanah, Grafwidow</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBristling%5D+%5BHydra%5D">Bristling Hydra</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (12)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHazoret%5D+%5BUndying%5D+%5BFury%5D">Hazoret's Undying Fury</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAttune%5D+%5Bwith%5D+%5BAether%5D">Attune with Aether</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTraverse%5D+%5Bthe%5D+%5BUlvenwald%5D">Traverse the Ulvenwald</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHarnessed%5D+%5BLightning%5D">Harnessed Lightning</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRenegade%5D+%5BMap%5D">Renegade Map</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (16)</h4>
+<ul>
+<li data-quantity="9"><span class="archive-deck-quantity">9</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D">Forest</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGame%5D+%5BTrail%5D">Game Trail</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D">Mountain</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 The first thing I want to point out about this list is the low land count and the eight ways we have to search out lands. Deck thinning is really important in a deck that's looking at random cards from the top of your library. Like I mentioned in the Marvel example above, the fewer lands you have in your deck, the more potent your "flips" will be.
 

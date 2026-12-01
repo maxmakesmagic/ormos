@@ -174,101 +174,72 @@ Since I didn't want to start with any duplication, I rerolled the second copies 
  122 [Patron of the Nezumi](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Patron+of+the+Nezumi)  
  179 [Western Paladin](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Western+Paladin)
 
-#### Final Five Black 1
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (18)
-
-1 [Repentant Vampire](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRepentant%5D+%5BVampire%5D) 1 [Toshiro Umezawa](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BToshiro%5D+%5BUmezawa%5D) 1 [Chainer, Dementia Master](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChainer,%5D+%5BDementia%5D+%5BMaster%5D) 1 [Patron of the Nezumi](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPatron%5D+%5Bof%5D+%5Bthe%5D+%5BNezumi%5D) 1 [Silent Specter](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSilent%5D+%5BSpecter%5D) 1 [Cemetery Puca](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCemetery%5D+%5BPuca%5D) 1 [Gravespawn Sovereign](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGravespawn%5D+%5BSovereign%5D) 1 [Gangrenous Goliath](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGangrenous%5D+%5BGoliath%5D) 1 [Bane of the Living](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBane%5D+%5Bof%5D+%5Bthe%5D+%5BLiving%5D) 1 [Western Paladin](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWestern%5D+%5BPaladin%5D) 1 [Necroplasm](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNecroplasm%5D) 1 [Nightmare](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNightmare%5D) 1 [Stronghold Assassin](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStronghold%5D+%5BAssassin%5D) 1 [Midnight Banshee](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMidnight%5D+%5BBanshee%5D) 1 [Hollow Specter](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHollow%5D+%5BSpecter%5D) 1 [Horobi, Death's Wail](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHorobi,%5D+%5BDeath%5D+%5BWail%5D) 1 [Sengir Vampire](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSengir%5D+%5BVampire%5D) 1 [Phyrexian Delver](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPhyrexian%5D+%5BDelver%5D) 
-
-##### Sorcery (6)
-
-1 [Persecute](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPersecute%5D) 1 [Sins of the Past](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSins%5D+%5Bof%5D+%5Bthe%5D+%5BPast%5D) 1 [Endemic Plague](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEndemic%5D+%5BPlague%5D) 1 [Strongarm Tactics](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStrongarm%5D+%5BTactics%5D) 1 [Midnight Ritual](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMidnight%5D+%5BRitual%5D) 1 [Empty the Catacombs](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEmpty%5D+%5Bthe%5D+%5BCatacombs%5D) 
-
-##### Enchantment (11)
-
-1 [Death Match](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeath%5D+%5BMatch%5D) 1 [Wound Reflection](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWound%5D+%5BReflection%5D) 1 [Last Laugh](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLast%5D+%5BLaugh%5D) 1 [Lethal Vapors](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLethal%5D+%5BVapors%5D) 1 [Mortal Combat](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMortal%5D+%5BCombat%5D) 1 [Murderous Betrayal](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMurderous%5D+%5BBetrayal%5D) 1 [Nihilistic Glee](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNihilistic%5D+%5BGlee%5D) 1 [Polluted Bonds](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPolluted%5D+%5BBonds%5D) 1 [Warped Devotion](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWarped%5D+%5BDevotion%5D) 1 [Death Pits of Rath](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeath%5D+%5BPits%5D+%5Bof%5D+%5BRath%5D) 1 [Colfenor's Plans](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BColfenor%5D+%5BPlans%5D) 
-
-##### Land (25)
-
-25 [Swamp](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 
-
-60 Cards 
-
-##### Black (34)
-
-1 [Repentant Vampire](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRepentant%5D+%5BVampire%5D) 1 [Toshiro Umezawa](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BToshiro%5D+%5BUmezawa%5D) 1 [Chainer, Dementia Master](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChainer,%5D+%5BDementia%5D+%5BMaster%5D) 1 [Patron of the Nezumi](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPatron%5D+%5Bof%5D+%5Bthe%5D+%5BNezumi%5D) 1 [Silent Specter](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSilent%5D+%5BSpecter%5D) 1 [Gravespawn Sovereign](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGravespawn%5D+%5BSovereign%5D) 1 [Gangrenous Goliath](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGangrenous%5D+%5BGoliath%5D) 1 [Bane of the Living](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBane%5D+%5Bof%5D+%5Bthe%5D+%5BLiving%5D) 1 [Western Paladin](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWestern%5D+%5BPaladin%5D) 1 [Necroplasm](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNecroplasm%5D) 1 [Nightmare](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNightmare%5D) 1 [Stronghold Assassin](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStronghold%5D+%5BAssassin%5D) 1 [Midnight Banshee](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMidnight%5D+%5BBanshee%5D) 1 [Hollow Specter](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHollow%5D+%5BSpecter%5D) 1 [Horobi, Death's Wail](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHorobi,%5D+%5BDeath%5D+%5BWail%5D) 1 [Sengir Vampire](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSengir%5D+%5BVampire%5D) 1 [Phyrexian Delver](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPhyrexian%5D+%5BDelver%5D) 1 [Persecute](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPersecute%5D) 1 [Sins of the Past](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSins%5D+%5Bof%5D+%5Bthe%5D+%5BPast%5D) 1 [Endemic Plague](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEndemic%5D+%5BPlague%5D) 1 [Death Match](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeath%5D+%5BMatch%5D) 1 [Strongarm Tactics](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStrongarm%5D+%5BTactics%5D) 1 [Wound Reflection](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWound%5D+%5BReflection%5D) 1 [Last Laugh](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLast%5D+%5BLaugh%5D) 1 [Midnight Ritual](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMidnight%5D+%5BRitual%5D) 1 [Lethal Vapors](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLethal%5D+%5BVapors%5D) 1 [Empty the Catacombs](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEmpty%5D+%5Bthe%5D+%5BCatacombs%5D) 1 [Mortal Combat](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMortal%5D+%5BCombat%5D) 1 [Murderous Betrayal](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMurderous%5D+%5BBetrayal%5D) 1 [Nihilistic Glee](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNihilistic%5D+%5BGlee%5D) 1 [Polluted Bonds](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPolluted%5D+%5BBonds%5D) 1 [Warped Devotion](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWarped%5D+%5BDevotion%5D) 1 [Death Pits of Rath](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeath%5D+%5BPits%5D+%5Bof%5D+%5BRath%5D) 1 [Colfenor's Plans](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BColfenor%5D+%5BPlans%5D) 
-
-##### Multi colored (1)
-
-1 [Cemetery Puca](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCemetery%5D+%5BPuca%5D) 
-
-##### Colorless (25)
-
-25 [Swamp](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 
-
-60 Cards 
-
-##### 2 (1)
-
-1 [Strongarm Tactics](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStrongarm%5D+%5BTactics%5D) 
-
-##### 3 (8)
-
-1 [Toshiro Umezawa](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BToshiro%5D+%5BUmezawa%5D) 1 [Cemetery Puca](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCemetery%5D+%5BPuca%5D) 1 [Necroplasm](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNecroplasm%5D) 1 [Stronghold Assassin](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStronghold%5D+%5BAssassin%5D) 1 [Hollow Specter](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHollow%5D+%5BSpecter%5D) 1 [Midnight Ritual](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMidnight%5D+%5BRitual%5D) 1 [Murderous Betrayal](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMurderous%5D+%5BBetrayal%5D) 1 [Warped Devotion](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWarped%5D+%5BDevotion%5D) 
-
-##### 4 (12)
-
-1 [Bane of the Living](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBane%5D+%5Bof%5D+%5Bthe%5D+%5BLiving%5D) 1 [Western Paladin](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWestern%5D+%5BPaladin%5D) 1 [Horobi, Death's Wail](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHorobi,%5D+%5BDeath%5D+%5BWail%5D) 1 [Persecute](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPersecute%5D) 1 [Endemic Plague](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEndemic%5D+%5BPlague%5D) 1 [Death Match](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeath%5D+%5BMatch%5D) 1 [Last Laugh](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLast%5D+%5BLaugh%5D) 1 [Lethal Vapors](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLethal%5D+%5BVapors%5D) 1 [Empty the Catacombs](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEmpty%5D+%5Bthe%5D+%5BCatacombs%5D) 1 [Mortal Combat](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMortal%5D+%5BCombat%5D) 1 [Nihilistic Glee](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNihilistic%5D+%5BGlee%5D) 1 [Colfenor's Plans](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BColfenor%5D+%5BPlans%5D) 
-
-##### 5 (7)
-
-1 [Repentant Vampire](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRepentant%5D+%5BVampire%5D) 1 [Chainer, Dementia Master](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChainer,%5D+%5BDementia%5D+%5BMaster%5D) 1 [Gangrenous Goliath](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGangrenous%5D+%5BGoliath%5D) 1 [Sengir Vampire](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSengir%5D+%5BVampire%5D) 1 [Phyrexian Delver](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPhyrexian%5D+%5BDelver%5D) 1 [Polluted Bonds](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPolluted%5D+%5BBonds%5D) 1 [Death Pits of Rath](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeath%5D+%5BPits%5D+%5Bof%5D+%5BRath%5D) 
-
-##### 6 (6)
-
-1 [Silent Specter](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSilent%5D+%5BSpecter%5D) 1 [Gravespawn Sovereign](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGravespawn%5D+%5BSovereign%5D) 1 [Nightmare](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNightmare%5D) 1 [Midnight Banshee](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMidnight%5D+%5BBanshee%5D) 1 [Sins of the Past](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSins%5D+%5Bof%5D+%5Bthe%5D+%5BPast%5D) 1 [Wound Reflection](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWound%5D+%5BReflection%5D) 
-
-##### 7 (1)
-
-1 [Patron of the Nezumi](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPatron%5D+%5Bof%5D+%5Bthe%5D+%5BNezumi%5D) 
-
-35 Cards 
-
-##### Common (25)
-
-25 [Swamp](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 
-
-##### Uncommon (1)
-
-1 [Sengir Vampire](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSengir%5D+%5BVampire%5D) 
-
-##### Rare (34)
-
-1 [Repentant Vampire](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRepentant%5D+%5BVampire%5D) 1 [Toshiro Umezawa](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BToshiro%5D+%5BUmezawa%5D) 1 [Chainer, Dementia Master](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChainer,%5D+%5BDementia%5D+%5BMaster%5D) 1 [Patron of the Nezumi](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPatron%5D+%5Bof%5D+%5Bthe%5D+%5BNezumi%5D) 1 [Silent Specter](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSilent%5D+%5BSpecter%5D) 1 [Cemetery Puca](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCemetery%5D+%5BPuca%5D) 1 [Gravespawn Sovereign](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGravespawn%5D+%5BSovereign%5D) 1 [Gangrenous Goliath](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGangrenous%5D+%5BGoliath%5D) 1 [Bane of the Living](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBane%5D+%5Bof%5D+%5Bthe%5D+%5BLiving%5D) 1 [Western Paladin](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWestern%5D+%5BPaladin%5D) 1 [Necroplasm](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNecroplasm%5D) 1 [Nightmare](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNightmare%5D) 1 [Stronghold Assassin](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStronghold%5D+%5BAssassin%5D) 1 [Midnight Banshee](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMidnight%5D+%5BBanshee%5D) 1 [Hollow Specter](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHollow%5D+%5BSpecter%5D) 1 [Horobi, Death's Wail](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHorobi,%5D+%5BDeath%5D+%5BWail%5D) 1 [Phyrexian Delver](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPhyrexian%5D+%5BDelver%5D) 1 [Persecute](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPersecute%5D) 1 [Sins of the Past](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSins%5D+%5Bof%5D+%5Bthe%5D+%5BPast%5D) 1 [Endemic Plague](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEndemic%5D+%5BPlague%5D) 1 [Death Match](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeath%5D+%5BMatch%5D) 1 [Strongarm Tactics](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStrongarm%5D+%5BTactics%5D) 1 [Wound Reflection](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWound%5D+%5BReflection%5D) 1 [Last Laugh](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLast%5D+%5BLaugh%5D) 1 [Midnight Ritual](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMidnight%5D+%5BRitual%5D) 1 [Lethal Vapors](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLethal%5D+%5BVapors%5D) 1 [Empty the Catacombs](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEmpty%5D+%5Bthe%5D+%5BCatacombs%5D) 1 [Mortal Combat](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMortal%5D+%5BCombat%5D) 1 [Murderous Betrayal](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMurderous%5D+%5BBetrayal%5D) 1 [Nihilistic Glee](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNihilistic%5D+%5BGlee%5D) 1 [Polluted Bonds](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPolluted%5D+%5BBonds%5D) 1 [Warped Devotion](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWarped%5D+%5BDevotion%5D) 1 [Death Pits of Rath](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeath%5D+%5BPits%5D+%5Bof%5D+%5BRath%5D) 1 [Colfenor's Plans](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BColfenor%5D+%5BPlans%5D) 
-
-60 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-
-[Deal Another Hand](https://web.archive.org/web/20080709000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Colfenor%27s+Plans)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Western+Paladin)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Empty+the+Catacombs)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Patron+of+the+Nezumi)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Hollow+Specter)
-
-a:36:{i:0;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:5:"Swamp";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"25";}i:1;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Repentant Vampire";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:2;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Toshiro Umezawa";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:3;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:24:"Chainer, Dementia Master";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:4;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Patron of the Nezumi";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:5;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Silent Specter";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:6;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Cemetery Puca";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:7;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Gravespawn Sovereign";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:8;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Gangrenous Goliath";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:9;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Bane of the Living";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:10;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Western Paladin";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:11;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Necroplasm";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:12;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Nightmare";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:13;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Stronghold Assassin";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:14;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Midnight Banshee";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:15;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Hollow Specter";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:16;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Horobi, Death's Wail";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:17;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Sengir Vampire";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:18;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Phyrexian Delver";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:19;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Persecute";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";}i:20;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Sins of the Past";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";}i:21;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Endemic Plague";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";}i:22;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Death Match";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"1";}i:23;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Strongarm Tactics";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";}i:24;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Wound Reflection";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"1";}i:25;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Last Laugh";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"1";}i:26;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Midnight Ritual";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";}i:27;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Lethal Vapors";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"1";}i:28;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Empty the Catacombs";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";}i:29;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Mortal Combat";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"1";}i:30;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Murderous Betrayal";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"1";}i:31;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Nihilistic Glee";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"1";}i:32;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Polluted Bonds";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"1";}i:33;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Warped Devotion";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"1";}i:34;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Death Pits of Rath";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"1";}i:35;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Colfenor's Plans";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"1";}} 
+<section class="archive-deck" data-deck id="final_five_black_">
+<h2>Final Five Black 1</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (18)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRepentant%5D+%5BVampire%5D">Repentant Vampire</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BToshiro%5D+%5BUmezawa%5D">Toshiro Umezawa</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChainer,%5D+%5BDementia%5D+%5BMaster%5D">Chainer, Dementia Master</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPatron%5D+%5Bof%5D+%5Bthe%5D+%5BNezumi%5D">Patron of the Nezumi</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSilent%5D+%5BSpecter%5D">Silent Specter</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCemetery%5D+%5BPuca%5D">Cemetery Puca</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGravespawn%5D+%5BSovereign%5D">Gravespawn Sovereign</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGangrenous%5D+%5BGoliath%5D">Gangrenous Goliath</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBane%5D+%5Bof%5D+%5Bthe%5D+%5BLiving%5D">Bane of the Living</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWestern%5D+%5BPaladin%5D">Western Paladin</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNecroplasm%5D">Necroplasm</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNightmare%5D">Nightmare</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStronghold%5D+%5BAssassin%5D">Stronghold Assassin</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMidnight%5D+%5BBanshee%5D">Midnight Banshee</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHollow%5D+%5BSpecter%5D">Hollow Specter</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHorobi,%5D+%5BDeath%5D+%5BWail%5D">Horobi, Death's Wail</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSengir%5D+%5BVampire%5D">Sengir Vampire</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPhyrexian%5D+%5BDelver%5D">Phyrexian Delver</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (6)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPersecute%5D">Persecute</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSins%5D+%5Bof%5D+%5Bthe%5D+%5BPast%5D">Sins of the Past</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEndemic%5D+%5BPlague%5D">Endemic Plague</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStrongarm%5D+%5BTactics%5D">Strongarm Tactics</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMidnight%5D+%5BRitual%5D">Midnight Ritual</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEmpty%5D+%5Bthe%5D+%5BCatacombs%5D">Empty the Catacombs</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (11)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeath%5D+%5BMatch%5D">Death Match</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWound%5D+%5BReflection%5D">Wound Reflection</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLast%5D+%5BLaugh%5D">Last Laugh</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLethal%5D+%5BVapors%5D">Lethal Vapors</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMortal%5D+%5BCombat%5D">Mortal Combat</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMurderous%5D+%5BBetrayal%5D">Murderous Betrayal</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNihilistic%5D+%5BGlee%5D">Nihilistic Glee</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPolluted%5D+%5BBonds%5D">Polluted Bonds</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWarped%5D+%5BDevotion%5D">Warped Devotion</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeath%5D+%5BPits%5D+%5Bof%5D+%5BRath%5D">Death Pits of Rath</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BColfenor%5D+%5BPlans%5D">Colfenor's Plans</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (25)</h4>
+<ul>
+<li data-quantity="25"><span class="archive-deck-quantity">25</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D">Swamp</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
  
 
@@ -301,97 +272,67 @@ In a deck with a lot of high-cost black cards, I'm finding that 25 lands just ar
 **Out:** [Death Pits of Rath](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Death+Pits+of+Rath), [Mortal Combat](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mortal+Combat), [Sins of the Past](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sins+of+the+Past), [Strongarm Tactics](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Strongarm+Tactics), [Warped Devotion](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Warped+Devotion)  
 **In:** 5x [Swamp](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Swamp)
 
-#### Final Five Black 2
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (18)
-
-1 [Sengir Vampire](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSengir%5D+%5BVampire%5D) 1 [Gangrenous Goliath](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGangrenous%5D+%5BGoliath%5D) 1 [Chainer, Dementia Master](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChainer,%5D+%5BDementia%5D+%5BMaster%5D) 1 [Toshiro Umezawa](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BToshiro%5D+%5BUmezawa%5D) 1 [Phyrexian Delver](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPhyrexian%5D+%5BDelver%5D) 1 [Hollow Specter](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHollow%5D+%5BSpecter%5D) 1 [Horobi, Death's Wail](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHorobi,%5D+%5BDeath%5D+%5BWail%5D) 1 [Stronghold Assassin](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStronghold%5D+%5BAssassin%5D) 1 [Cemetery Puca](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCemetery%5D+%5BPuca%5D) 1 [Western Paladin](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWestern%5D+%5BPaladin%5D) 1 [Midnight Banshee](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMidnight%5D+%5BBanshee%5D) 1 [Repentant Vampire](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRepentant%5D+%5BVampire%5D) 1 [Bane of the Living](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBane%5D+%5Bof%5D+%5Bthe%5D+%5BLiving%5D) 1 [Gravespawn Sovereign](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGravespawn%5D+%5BSovereign%5D) 1 [Necroplasm](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNecroplasm%5D) 1 [Nightmare](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNightmare%5D) 1 [Silent Specter](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSilent%5D+%5BSpecter%5D) 1 [Patron of the Nezumi](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPatron%5D+%5Bof%5D+%5Bthe%5D+%5BNezumi%5D) 
-
-##### Sorcery (4)
-
-1 [Empty the Catacombs](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEmpty%5D+%5Bthe%5D+%5BCatacombs%5D) 1 [Persecute](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPersecute%5D) 1 [Midnight Ritual](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMidnight%5D+%5BRitual%5D) 1 [Endemic Plague](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEndemic%5D+%5BPlague%5D) 
-
-##### Enchantment (8)
-
-1 [Polluted Bonds](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPolluted%5D+%5BBonds%5D) 1 [Wound Reflection](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWound%5D+%5BReflection%5D) 1 [Nihilistic Glee](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNihilistic%5D+%5BGlee%5D) 1 [Lethal Vapors](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLethal%5D+%5BVapors%5D) 1 [Colfenor's Plans](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BColfenor%5D+%5BPlans%5D) 1 [Murderous Betrayal](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMurderous%5D+%5BBetrayal%5D) 1 [Last Laugh](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLast%5D+%5BLaugh%5D) 1 [Death Match](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeath%5D+%5BMatch%5D) 
-
-##### Land (30)
-
-30 [Swamp](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 
-
-60 Cards 
-
-##### Black (29)
-
-1 [Sengir Vampire](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSengir%5D+%5BVampire%5D) 1 [Gangrenous Goliath](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGangrenous%5D+%5BGoliath%5D) 1 [Chainer, Dementia Master](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChainer,%5D+%5BDementia%5D+%5BMaster%5D) 1 [Toshiro Umezawa](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BToshiro%5D+%5BUmezawa%5D) 1 [Phyrexian Delver](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPhyrexian%5D+%5BDelver%5D) 1 [Hollow Specter](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHollow%5D+%5BSpecter%5D) 1 [Horobi, Death's Wail](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHorobi,%5D+%5BDeath%5D+%5BWail%5D) 1 [Stronghold Assassin](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStronghold%5D+%5BAssassin%5D) 1 [Western Paladin](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWestern%5D+%5BPaladin%5D) 1 [Midnight Banshee](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMidnight%5D+%5BBanshee%5D) 1 [Repentant Vampire](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRepentant%5D+%5BVampire%5D) 1 [Bane of the Living](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBane%5D+%5Bof%5D+%5Bthe%5D+%5BLiving%5D) 1 [Gravespawn Sovereign](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGravespawn%5D+%5BSovereign%5D) 1 [Necroplasm](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNecroplasm%5D) 1 [Nightmare](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNightmare%5D) 1 [Silent Specter](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSilent%5D+%5BSpecter%5D) 1 [Patron of the Nezumi](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPatron%5D+%5Bof%5D+%5Bthe%5D+%5BNezumi%5D) 1 [Polluted Bonds](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPolluted%5D+%5BBonds%5D) 1 [Wound Reflection](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWound%5D+%5BReflection%5D) 1 [Nihilistic Glee](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNihilistic%5D+%5BGlee%5D) 1 [Lethal Vapors](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLethal%5D+%5BVapors%5D) 1 [Empty the Catacombs](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEmpty%5D+%5Bthe%5D+%5BCatacombs%5D) 1 [Colfenor's Plans](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BColfenor%5D+%5BPlans%5D) 1 [Persecute](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPersecute%5D) 1 [Murderous Betrayal](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMurderous%5D+%5BBetrayal%5D) 1 [Midnight Ritual](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMidnight%5D+%5BRitual%5D) 1 [Endemic Plague](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEndemic%5D+%5BPlague%5D) 1 [Last Laugh](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLast%5D+%5BLaugh%5D) 1 [Death Match](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeath%5D+%5BMatch%5D) 
-
-##### Multi colored (1)
-
-1 [Cemetery Puca](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCemetery%5D+%5BPuca%5D) 
-
-##### Colorless (30)
-
-30 [Swamp](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 
-
-60 Cards 
-
-##### 3 (7)
-
-1 [Toshiro Umezawa](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BToshiro%5D+%5BUmezawa%5D) 1 [Hollow Specter](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHollow%5D+%5BSpecter%5D) 1 [Stronghold Assassin](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStronghold%5D+%5BAssassin%5D) 1 [Cemetery Puca](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCemetery%5D+%5BPuca%5D) 1 [Necroplasm](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNecroplasm%5D) 1 [Murderous Betrayal](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMurderous%5D+%5BBetrayal%5D) 1 [Midnight Ritual](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMidnight%5D+%5BRitual%5D) 
-
-##### 4 (11)
-
-1 [Horobi, Death's Wail](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHorobi,%5D+%5BDeath%5D+%5BWail%5D) 1 [Western Paladin](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWestern%5D+%5BPaladin%5D) 1 [Bane of the Living](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBane%5D+%5Bof%5D+%5Bthe%5D+%5BLiving%5D) 1 [Nihilistic Glee](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNihilistic%5D+%5BGlee%5D) 1 [Lethal Vapors](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLethal%5D+%5BVapors%5D) 1 [Empty the Catacombs](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEmpty%5D+%5Bthe%5D+%5BCatacombs%5D) 1 [Colfenor's Plans](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BColfenor%5D+%5BPlans%5D) 1 [Persecute](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPersecute%5D) 1 [Endemic Plague](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEndemic%5D+%5BPlague%5D) 1 [Last Laugh](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLast%5D+%5BLaugh%5D) 1 [Death Match](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeath%5D+%5BMatch%5D) 
-
-##### 5 (6)
-
-1 [Sengir Vampire](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSengir%5D+%5BVampire%5D) 1 [Gangrenous Goliath](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGangrenous%5D+%5BGoliath%5D) 1 [Chainer, Dementia Master](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChainer,%5D+%5BDementia%5D+%5BMaster%5D) 1 [Phyrexian Delver](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPhyrexian%5D+%5BDelver%5D) 1 [Repentant Vampire](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRepentant%5D+%5BVampire%5D) 1 [Polluted Bonds](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPolluted%5D+%5BBonds%5D) 
-
-##### 6 (5)
-
-1 [Midnight Banshee](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMidnight%5D+%5BBanshee%5D) 1 [Gravespawn Sovereign](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGravespawn%5D+%5BSovereign%5D) 1 [Nightmare](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNightmare%5D) 1 [Silent Specter](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSilent%5D+%5BSpecter%5D) 1 [Wound Reflection](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWound%5D+%5BReflection%5D) 
-
-##### 7 (1)
-
-1 [Patron of the Nezumi](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPatron%5D+%5Bof%5D+%5Bthe%5D+%5BNezumi%5D) 
-
-30 Cards 
-
-##### Common (30)
-
-30 [Swamp](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 
-
-##### Uncommon (1)
-
-1 [Sengir Vampire](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSengir%5D+%5BVampire%5D) 
-
-##### Rare (29)
-
-1 [Gangrenous Goliath](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGangrenous%5D+%5BGoliath%5D) 1 [Chainer, Dementia Master](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChainer,%5D+%5BDementia%5D+%5BMaster%5D) 1 [Toshiro Umezawa](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BToshiro%5D+%5BUmezawa%5D) 1 [Phyrexian Delver](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPhyrexian%5D+%5BDelver%5D) 1 [Hollow Specter](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHollow%5D+%5BSpecter%5D) 1 [Horobi, Death's Wail](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHorobi,%5D+%5BDeath%5D+%5BWail%5D) 1 [Stronghold Assassin](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStronghold%5D+%5BAssassin%5D) 1 [Cemetery Puca](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCemetery%5D+%5BPuca%5D) 1 [Western Paladin](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWestern%5D+%5BPaladin%5D) 1 [Midnight Banshee](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMidnight%5D+%5BBanshee%5D) 1 [Repentant Vampire](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRepentant%5D+%5BVampire%5D) 1 [Bane of the Living](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBane%5D+%5Bof%5D+%5Bthe%5D+%5BLiving%5D) 1 [Gravespawn Sovereign](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGravespawn%5D+%5BSovereign%5D) 1 [Necroplasm](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNecroplasm%5D) 1 [Nightmare](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNightmare%5D) 1 [Silent Specter](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSilent%5D+%5BSpecter%5D) 1 [Patron of the Nezumi](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPatron%5D+%5Bof%5D+%5Bthe%5D+%5BNezumi%5D) 1 [Polluted Bonds](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPolluted%5D+%5BBonds%5D) 1 [Wound Reflection](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWound%5D+%5BReflection%5D) 1 [Nihilistic Glee](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNihilistic%5D+%5BGlee%5D) 1 [Lethal Vapors](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLethal%5D+%5BVapors%5D) 1 [Empty the Catacombs](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEmpty%5D+%5Bthe%5D+%5BCatacombs%5D) 1 [Colfenor's Plans](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BColfenor%5D+%5BPlans%5D) 1 [Persecute](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPersecute%5D) 1 [Murderous Betrayal](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMurderous%5D+%5BBetrayal%5D) 1 [Midnight Ritual](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMidnight%5D+%5BRitual%5D) 1 [Endemic Plague](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEndemic%5D+%5BPlague%5D) 1 [Last Laugh](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLast%5D+%5BLaugh%5D) 1 [Death Match](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeath%5D+%5BMatch%5D) 
-
-60 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-
-[Deal Another Hand](https://web.archive.org/web/20080709000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Empty+the+Catacombs)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Silent+Specter)
-
-a:31:{i:0;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:5:"Swamp";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"30";}i:1;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Sengir Vampire";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:2;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Gangrenous Goliath";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:3;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:24:"Chainer, Dementia Master";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:4;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Toshiro Umezawa";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:5;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Phyrexian Delver";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:6;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Hollow Specter";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:7;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Horobi, Death's Wail";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:8;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Stronghold Assassin";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:9;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Cemetery Puca";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:10;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Western Paladin";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:11;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Midnight Banshee";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:12;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Repentant Vampire";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:13;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Bane of the Living";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:14;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Gravespawn Sovereign";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:15;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Necroplasm";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:16;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Nightmare";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:17;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Silent Specter";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:18;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Patron of the Nezumi";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:19;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Polluted Bonds";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"1";}i:20;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Wound Reflection";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"1";}i:21;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Nihilistic Glee";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"1";}i:22;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Lethal Vapors";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"1";}i:23;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Empty the Catacombs";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";}i:24;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Colfenor's Plans";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"1";}i:25;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Persecute";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";}i:26;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Murderous Betrayal";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"1";}i:27;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Midnight Ritual";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";}i:28;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Endemic Plague";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";}i:29;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Last Laugh";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"1";}i:30;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Death Match";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"1";}} 
+<section class="archive-deck" data-deck id="final_five_black_">
+<h2>Final Five Black 2</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (18)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSengir%5D+%5BVampire%5D">Sengir Vampire</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGangrenous%5D+%5BGoliath%5D">Gangrenous Goliath</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChainer,%5D+%5BDementia%5D+%5BMaster%5D">Chainer, Dementia Master</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BToshiro%5D+%5BUmezawa%5D">Toshiro Umezawa</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPhyrexian%5D+%5BDelver%5D">Phyrexian Delver</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHollow%5D+%5BSpecter%5D">Hollow Specter</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHorobi,%5D+%5BDeath%5D+%5BWail%5D">Horobi, Death's Wail</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStronghold%5D+%5BAssassin%5D">Stronghold Assassin</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCemetery%5D+%5BPuca%5D">Cemetery Puca</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWestern%5D+%5BPaladin%5D">Western Paladin</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMidnight%5D+%5BBanshee%5D">Midnight Banshee</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRepentant%5D+%5BVampire%5D">Repentant Vampire</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBane%5D+%5Bof%5D+%5Bthe%5D+%5BLiving%5D">Bane of the Living</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGravespawn%5D+%5BSovereign%5D">Gravespawn Sovereign</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNecroplasm%5D">Necroplasm</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNightmare%5D">Nightmare</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSilent%5D+%5BSpecter%5D">Silent Specter</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPatron%5D+%5Bof%5D+%5Bthe%5D+%5BNezumi%5D">Patron of the Nezumi</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (4)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEmpty%5D+%5Bthe%5D+%5BCatacombs%5D">Empty the Catacombs</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPersecute%5D">Persecute</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMidnight%5D+%5BRitual%5D">Midnight Ritual</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEndemic%5D+%5BPlague%5D">Endemic Plague</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (8)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPolluted%5D+%5BBonds%5D">Polluted Bonds</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWound%5D+%5BReflection%5D">Wound Reflection</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNihilistic%5D+%5BGlee%5D">Nihilistic Glee</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLethal%5D+%5BVapors%5D">Lethal Vapors</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BColfenor%5D+%5BPlans%5D">Colfenor's Plans</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMurderous%5D+%5BBetrayal%5D">Murderous Betrayal</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLast%5D+%5BLaugh%5D">Last Laugh</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeath%5D+%5BMatch%5D">Death Match</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (30)</h4>
+<ul>
+<li data-quantity="30"><span class="archive-deck-quantity">30</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D">Swamp</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 **Game 4: dragonbear ([Wildfire](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wildfire))**
 
@@ -433,105 +374,62 @@ Time for another round of cuts. [Silent Specter](https://web.archive.org/web/200
 **Out:** [Gravespawn Sovereign](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gravespawn+Sovereign), [Necroplasm](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Necroplasm), [Colfenor's Plans](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Colfenor%27s+Plans), [Polluted Bonds](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Polluted+Bonds), [Murderous Betrayal](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Murderous+Betrayal), [Death Match](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Death+Match), [Midnight Ritual](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Midnight+Ritual)  
 **In:** 3 [Stronghold Assassin](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stronghold+Assassin), 2 [Silent Specter](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Silent+Specter)
 
-#### Final Five Black 4
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (23)
-
-3 [Silent Specter](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSilent%5D+%5BSpecter%5D) 1 [Western Paladin](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWestern%5D+%5BPaladin%5D) 1 [Repentant Vampire](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRepentant%5D+%5BVampire%5D) 1 [Nightmare](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNightmare%5D) 1 [Gangrenous Goliath](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGangrenous%5D+%5BGoliath%5D) 1 [Toshiro Umezawa](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BToshiro%5D+%5BUmezawa%5D) 1 [Patron of the Nezumi](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPatron%5D+%5Bof%5D+%5Bthe%5D+%5BNezumi%5D) 4 [Stronghold Assassin](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStronghold%5D+%5BAssassin%5D) 1 [Chainer, Dementia Master](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChainer,%5D+%5BDementia%5D+%5BMaster%5D) 1 [Bane of the Living](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBane%5D+%5Bof%5D+%5Bthe%5D+%5BLiving%5D) 3 [Cemetery Puca](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCemetery%5D+%5BPuca%5D) 1 [Phyrexian Delver](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPhyrexian%5D+%5BDelver%5D) 1 [Horobi, Death's Wail](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHorobi,%5D+%5BDeath%5D+%5BWail%5D) 1 [Midnight Banshee](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMidnight%5D+%5BBanshee%5D) 1 [Hollow Specter](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHollow%5D+%5BSpecter%5D) 1 [Sengir Vampire](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSengir%5D+%5BVampire%5D) 
-
-##### Sorcery (2)
-
-1 [Persecute](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPersecute%5D) 1 [Corrupt](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCorrupt%5D) 
-
-##### Instant (4)
-
-4 [Terror](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTerror%5D) 
-
-##### Enchantment (1)
-
-1 [Wound Reflection](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWound%5D+%5BReflection%5D) 
-
-##### Land (30)
-
-30 [Swamp](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 
-
-60 Cards 
-
-##### Black (27)
-
-3 [Silent Specter](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSilent%5D+%5BSpecter%5D) 1 [Western Paladin](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWestern%5D+%5BPaladin%5D) 1 [Repentant Vampire](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRepentant%5D+%5BVampire%5D) 1 [Nightmare](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNightmare%5D) 1 [Gangrenous Goliath](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGangrenous%5D+%5BGoliath%5D) 1 [Toshiro Umezawa](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BToshiro%5D+%5BUmezawa%5D) 1 [Patron of the Nezumi](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPatron%5D+%5Bof%5D+%5Bthe%5D+%5BNezumi%5D) 4 [Stronghold Assassin](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStronghold%5D+%5BAssassin%5D) 1 [Chainer, Dementia Master](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChainer,%5D+%5BDementia%5D+%5BMaster%5D) 1 [Bane of the Living](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBane%5D+%5Bof%5D+%5Bthe%5D+%5BLiving%5D) 1 [Phyrexian Delver](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPhyrexian%5D+%5BDelver%5D) 1 [Horobi, Death's Wail](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHorobi,%5D+%5BDeath%5D+%5BWail%5D) 1 [Midnight Banshee](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMidnight%5D+%5BBanshee%5D) 1 [Hollow Specter](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHollow%5D+%5BSpecter%5D) 1 [Sengir Vampire](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSengir%5D+%5BVampire%5D) 1 [Wound Reflection](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWound%5D+%5BReflection%5D) 1 [Persecute](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPersecute%5D) 4 [Terror](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTerror%5D) 1 [Corrupt](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCorrupt%5D) 
-
-##### Multi colored (3)
-
-3 [Cemetery Puca](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCemetery%5D+%5BPuca%5D) 
-
-##### Colorless (30)
-
-30 [Swamp](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 
-
-60 Cards 
-
-##### 2 (4)
-
-4 [Terror](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTerror%5D) 
-
-##### 3 (9)
-
-1 [Toshiro Umezawa](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BToshiro%5D+%5BUmezawa%5D) 4 [Stronghold Assassin](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStronghold%5D+%5BAssassin%5D) 3 [Cemetery Puca](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCemetery%5D+%5BPuca%5D) 1 [Hollow Specter](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHollow%5D+%5BSpecter%5D) 
-
-##### 4 (4)
-
-1 [Western Paladin](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWestern%5D+%5BPaladin%5D) 1 [Bane of the Living](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBane%5D+%5Bof%5D+%5Bthe%5D+%5BLiving%5D) 1 [Horobi, Death's Wail](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHorobi,%5D+%5BDeath%5D+%5BWail%5D) 1 [Persecute](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPersecute%5D) 
-
-##### 5 (5)
-
-1 [Repentant Vampire](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRepentant%5D+%5BVampire%5D) 1 [Gangrenous Goliath](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGangrenous%5D+%5BGoliath%5D) 1 [Chainer, Dementia Master](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChainer,%5D+%5BDementia%5D+%5BMaster%5D) 1 [Phyrexian Delver](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPhyrexian%5D+%5BDelver%5D) 1 [Sengir Vampire](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSengir%5D+%5BVampire%5D) 
-
-##### 6 (7)
-
-3 [Silent Specter](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSilent%5D+%5BSpecter%5D) 1 [Nightmare](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNightmare%5D) 1 [Midnight Banshee](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMidnight%5D+%5BBanshee%5D) 1 [Wound Reflection](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWound%5D+%5BReflection%5D) 1 [Corrupt](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCorrupt%5D) 
-
-##### 7 (1)
-
-1 [Patron of the Nezumi](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPatron%5D+%5Bof%5D+%5Bthe%5D+%5BNezumi%5D) 
-
-30 Cards 
-
-##### Common (34)
-
-30 [Swamp](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 4 [Terror](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTerror%5D) 
-
-##### Uncommon (2)
-
-1 [Sengir Vampire](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSengir%5D+%5BVampire%5D) 1 [Corrupt](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCorrupt%5D) 
-
-##### Rare (24)
-
-3 [Silent Specter](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSilent%5D+%5BSpecter%5D) 1 [Western Paladin](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWestern%5D+%5BPaladin%5D) 1 [Repentant Vampire](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRepentant%5D+%5BVampire%5D) 1 [Nightmare](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNightmare%5D) 1 [Gangrenous Goliath](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGangrenous%5D+%5BGoliath%5D) 1 [Toshiro Umezawa](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BToshiro%5D+%5BUmezawa%5D) 1 [Patron of the Nezumi](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPatron%5D+%5Bof%5D+%5Bthe%5D+%5BNezumi%5D) 4 [Stronghold Assassin](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStronghold%5D+%5BAssassin%5D) 1 [Chainer, Dementia Master](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChainer,%5D+%5BDementia%5D+%5BMaster%5D) 1 [Bane of the Living](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBane%5D+%5Bof%5D+%5Bthe%5D+%5BLiving%5D) 3 [Cemetery Puca](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCemetery%5D+%5BPuca%5D) 1 [Phyrexian Delver](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPhyrexian%5D+%5BDelver%5D) 1 [Horobi, Death's Wail](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHorobi,%5D+%5BDeath%5D+%5BWail%5D) 1 [Midnight Banshee](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMidnight%5D+%5BBanshee%5D) 1 [Hollow Specter](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHollow%5D+%5BSpecter%5D) 1 [Wound Reflection](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWound%5D+%5BReflection%5D) 1 [Persecute](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPersecute%5D) 
-
-60 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-
-[Deal Another Hand](https://web.archive.org/web/20080709000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Hollow+Specter)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Persecute)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-
-a:21:{i:0;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:5:"Swamp";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"30";}i:1;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Silent Specter";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";}i:2;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Western Paladin";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:3;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Repentant Vampire";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:4;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Nightmare";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:5;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Gangrenous Goliath";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:6;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Toshiro Umezawa";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:7;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Patron of the Nezumi";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:8;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Stronghold Assassin";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:9;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:24:"Chainer, Dementia Master";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:10;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Bane of the Living";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:11;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Cemetery Puca";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";}i:12;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Phyrexian Delver";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:13;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Horobi, Death's Wail";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:14;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Midnight Banshee";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:15;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Hollow Specter";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:16;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Sengir Vampire";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:17;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Wound Reflection";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"1";}i:18;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Persecute";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";}i:19;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Terror";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";}i:20;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:7:"Corrupt";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";}} 
+<section class="archive-deck" data-deck id="final_five_black_">
+<h2>Final Five Black 4</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (23)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSilent%5D+%5BSpecter%5D">Silent Specter</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWestern%5D+%5BPaladin%5D">Western Paladin</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRepentant%5D+%5BVampire%5D">Repentant Vampire</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNightmare%5D">Nightmare</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGangrenous%5D+%5BGoliath%5D">Gangrenous Goliath</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BToshiro%5D+%5BUmezawa%5D">Toshiro Umezawa</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPatron%5D+%5Bof%5D+%5Bthe%5D+%5BNezumi%5D">Patron of the Nezumi</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStronghold%5D+%5BAssassin%5D">Stronghold Assassin</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChainer,%5D+%5BDementia%5D+%5BMaster%5D">Chainer, Dementia Master</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBane%5D+%5Bof%5D+%5Bthe%5D+%5BLiving%5D">Bane of the Living</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCemetery%5D+%5BPuca%5D">Cemetery Puca</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPhyrexian%5D+%5BDelver%5D">Phyrexian Delver</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHorobi,%5D+%5BDeath%5D+%5BWail%5D">Horobi, Death's Wail</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMidnight%5D+%5BBanshee%5D">Midnight Banshee</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHollow%5D+%5BSpecter%5D">Hollow Specter</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSengir%5D+%5BVampire%5D">Sengir Vampire</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (2)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPersecute%5D">Persecute</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCorrupt%5D">Corrupt</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTerror%5D">Terror</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (1)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWound%5D+%5BReflection%5D">Wound Reflection</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (30)</h4>
+<ul>
+<li data-quantity="30"><span class="archive-deck-quantity">30</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D">Swamp</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
  
 
@@ -556,105 +454,58 @@ Now that I've got a little more of a curve, I can probably go back down to a mor
 **Out:** 4 [Swamp](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Swamp), [Gangrenous Goliath](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gangrenous+Goliath), [Horobi, Death's Wail](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Horobi%2C+Death%27s+Wail), [Chainer, Dementia Master](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chainer%2C+Dementia+Master)  
 **In:** 2 [Wound Reflection](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wound+Reflection), 3 [Corrupt](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Corrupt), 1 [Midnight Banshee](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Midnight+Banshee), 2 [Hollow Specter](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hollow+Specter)
 
-#### Final Five Black 5
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (22)
-
-3 [Silent Specter](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSilent%5D+%5BSpecter%5D) 1 [Repentant Vampire](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRepentant%5D+%5BVampire%5D) 4 [Stronghold Assassin](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStronghold%5D+%5BAssassin%5D) 1 [Bane of the Living](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBane%5D+%5Bof%5D+%5Bthe%5D+%5BLiving%5D) 1 [Patron of the Nezumi](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPatron%5D+%5Bof%5D+%5Bthe%5D+%5BNezumi%5D) 2 [Midnight Banshee](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMidnight%5D+%5BBanshee%5D) 1 [Phyrexian Delver](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPhyrexian%5D+%5BDelver%5D) 1 [Toshiro Umezawa](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BToshiro%5D+%5BUmezawa%5D) 1 [Nightmare](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNightmare%5D) 3 [Cemetery Puca](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCemetery%5D+%5BPuca%5D) 1 [Sengir Vampire](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSengir%5D+%5BVampire%5D) 3 [Hollow Specter](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHollow%5D+%5BSpecter%5D) 
-
-##### Sorcery (5)
-
-1 [Persecute](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPersecute%5D) 4 [Corrupt](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCorrupt%5D) 
-
-##### Instant (4)
-
-4 [Terror](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTerror%5D) 
-
-##### Enchantment (3)
-
-3 [Wound Reflection](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWound%5D+%5BReflection%5D) 
-
-##### Land (26)
-
-26 [Swamp](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 
-
-60 Cards 
-
-##### Black (31)
-
-3 [Silent Specter](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSilent%5D+%5BSpecter%5D) 1 [Repentant Vampire](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRepentant%5D+%5BVampire%5D) 4 [Stronghold Assassin](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStronghold%5D+%5BAssassin%5D) 1 [Bane of the Living](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBane%5D+%5Bof%5D+%5Bthe%5D+%5BLiving%5D) 1 [Patron of the Nezumi](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPatron%5D+%5Bof%5D+%5Bthe%5D+%5BNezumi%5D) 2 [Midnight Banshee](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMidnight%5D+%5BBanshee%5D) 1 [Phyrexian Delver](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPhyrexian%5D+%5BDelver%5D) 1 [Toshiro Umezawa](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BToshiro%5D+%5BUmezawa%5D) 1 [Nightmare](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNightmare%5D) 1 [Sengir Vampire](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSengir%5D+%5BVampire%5D) 3 [Hollow Specter](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHollow%5D+%5BSpecter%5D) 1 [Persecute](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPersecute%5D) 3 [Wound Reflection](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWound%5D+%5BReflection%5D) 4 [Terror](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTerror%5D) 4 [Corrupt](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCorrupt%5D) 
-
-##### Multi colored (3)
-
-3 [Cemetery Puca](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCemetery%5D+%5BPuca%5D) 
-
-##### Colorless (26)
-
-26 [Swamp](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 
-
-60 Cards 
-
-##### 2 (4)
-
-4 [Terror](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTerror%5D) 
-
-##### 3 (11)
-
-4 [Stronghold Assassin](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStronghold%5D+%5BAssassin%5D) 1 [Toshiro Umezawa](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BToshiro%5D+%5BUmezawa%5D) 3 [Cemetery Puca](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCemetery%5D+%5BPuca%5D) 3 [Hollow Specter](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHollow%5D+%5BSpecter%5D) 
-
-##### 4 (2)
-
-1 [Bane of the Living](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBane%5D+%5Bof%5D+%5Bthe%5D+%5BLiving%5D) 1 [Persecute](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPersecute%5D) 
-
-##### 5 (3)
-
-1 [Repentant Vampire](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRepentant%5D+%5BVampire%5D) 1 [Phyrexian Delver](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPhyrexian%5D+%5BDelver%5D) 1 [Sengir Vampire](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSengir%5D+%5BVampire%5D) 
-
-##### 6 (13)
-
-3 [Silent Specter](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSilent%5D+%5BSpecter%5D) 2 [Midnight Banshee](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMidnight%5D+%5BBanshee%5D) 1 [Nightmare](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNightmare%5D) 3 [Wound Reflection](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWound%5D+%5BReflection%5D) 4 [Corrupt](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCorrupt%5D) 
-
-##### 7 (1)
-
-1 [Patron of the Nezumi](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPatron%5D+%5Bof%5D+%5Bthe%5D+%5BNezumi%5D) 
-
-34 Cards 
-
-##### Common (30)
-
-26 [Swamp](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 4 [Terror](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTerror%5D) 
-
-##### Uncommon (5)
-
-1 [Sengir Vampire](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSengir%5D+%5BVampire%5D) 4 [Corrupt](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCorrupt%5D) 
-
-##### Rare (25)
-
-3 [Silent Specter](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSilent%5D+%5BSpecter%5D) 1 [Repentant Vampire](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRepentant%5D+%5BVampire%5D) 4 [Stronghold Assassin](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStronghold%5D+%5BAssassin%5D) 1 [Bane of the Living](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBane%5D+%5Bof%5D+%5Bthe%5D+%5BLiving%5D) 1 [Patron of the Nezumi](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPatron%5D+%5Bof%5D+%5Bthe%5D+%5BNezumi%5D) 2 [Midnight Banshee](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMidnight%5D+%5BBanshee%5D) 1 [Phyrexian Delver](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPhyrexian%5D+%5BDelver%5D) 1 [Toshiro Umezawa](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BToshiro%5D+%5BUmezawa%5D) 1 [Nightmare](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNightmare%5D) 3 [Cemetery Puca](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCemetery%5D+%5BPuca%5D) 3 [Hollow Specter](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHollow%5D+%5BSpecter%5D) 1 [Persecute](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPersecute%5D) 3 [Wound Reflection](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWound%5D+%5BReflection%5D) 
-
-60 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-
-[Deal Another Hand](https://web.archive.org/web/20080709000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Terror)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Stronghold+Assassin)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Terror)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Bane+of+the+Living)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Phyrexian+Delver)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Corrupt)
-
-a:17:{i:0;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:5:"Swamp";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"26";}i:1;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Silent Specter";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";}i:2;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Repentant Vampire";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:3;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Stronghold Assassin";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:4;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Bane of the Living";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:5;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Patron of the Nezumi";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:6;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Midnight Banshee";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";}i:7;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Phyrexian Delver";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:8;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Toshiro Umezawa";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:9;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Nightmare";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:10;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Cemetery Puca";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";}i:11;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Sengir Vampire";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:12;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Hollow Specter";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";}i:13;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Persecute";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";}i:14;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Wound Reflection";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"3";}i:15;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Terror";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";}i:16;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:7:"Corrupt";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";}} 
+<section class="archive-deck" data-deck id="final_five_black_">
+<h2>Final Five Black 5</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (22)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSilent%5D+%5BSpecter%5D">Silent Specter</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRepentant%5D+%5BVampire%5D">Repentant Vampire</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStronghold%5D+%5BAssassin%5D">Stronghold Assassin</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBane%5D+%5Bof%5D+%5Bthe%5D+%5BLiving%5D">Bane of the Living</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPatron%5D+%5Bof%5D+%5Bthe%5D+%5BNezumi%5D">Patron of the Nezumi</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMidnight%5D+%5BBanshee%5D">Midnight Banshee</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPhyrexian%5D+%5BDelver%5D">Phyrexian Delver</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BToshiro%5D+%5BUmezawa%5D">Toshiro Umezawa</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNightmare%5D">Nightmare</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCemetery%5D+%5BPuca%5D">Cemetery Puca</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSengir%5D+%5BVampire%5D">Sengir Vampire</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHollow%5D+%5BSpecter%5D">Hollow Specter</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (5)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPersecute%5D">Persecute</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCorrupt%5D">Corrupt</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTerror%5D">Terror</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (3)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWound%5D+%5BReflection%5D">Wound Reflection</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (26)</h4>
+<ul>
+<li data-quantity="26"><span class="archive-deck-quantity">26</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D">Swamp</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
  
 
@@ -679,105 +530,56 @@ Remember how I said that there are subtle shades of difference in similar-lookin
 **Out:** 4 [Terror](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Terror), 1 [Toshiro Umezawa](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Toshiro+Umezawa), 1 [Sengir Vampire](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sengir+Vampire)  
 **In:** 4 [Last Gasp](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Last+Gasp), 2 [Repentant Vampire](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Repentant+Vampire)
 
-#### Final Five Black 6
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (22)
-
-3 [Silent Specter](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSilent%5D+%5BSpecter%5D) 3 [Repentant Vampire](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRepentant%5D+%5BVampire%5D) 4 [Stronghold Assassin](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStronghold%5D+%5BAssassin%5D) 1 [Bane of the Living](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBane%5D+%5Bof%5D+%5Bthe%5D+%5BLiving%5D) 1 [Patron of the Nezumi](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPatron%5D+%5Bof%5D+%5Bthe%5D+%5BNezumi%5D) 2 [Midnight Banshee](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMidnight%5D+%5BBanshee%5D) 1 [Phyrexian Delver](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPhyrexian%5D+%5BDelver%5D) 1 [Nightmare](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNightmare%5D) 3 [Cemetery Puca](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCemetery%5D+%5BPuca%5D) 3 [Hollow Specter](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHollow%5D+%5BSpecter%5D) 
-
-##### Sorcery (5)
-
-1 [Persecute](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPersecute%5D) 4 [Corrupt](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCorrupt%5D) 
-
-##### Instant (4)
-
-4 [Last Gasp](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLast%5D+%5BGasp%5D) 
-
-##### Enchantment (3)
-
-3 [Wound Reflection](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWound%5D+%5BReflection%5D) 
-
-##### Land (26)
-
-26 [Swamp](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 
-
-60 Cards 
-
-##### Black (31)
-
-3 [Silent Specter](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSilent%5D+%5BSpecter%5D) 3 [Repentant Vampire](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRepentant%5D+%5BVampire%5D) 4 [Stronghold Assassin](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStronghold%5D+%5BAssassin%5D) 1 [Bane of the Living](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBane%5D+%5Bof%5D+%5Bthe%5D+%5BLiving%5D) 1 [Patron of the Nezumi](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPatron%5D+%5Bof%5D+%5Bthe%5D+%5BNezumi%5D) 2 [Midnight Banshee](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMidnight%5D+%5BBanshee%5D) 1 [Phyrexian Delver](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPhyrexian%5D+%5BDelver%5D) 1 [Nightmare](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNightmare%5D) 3 [Hollow Specter](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHollow%5D+%5BSpecter%5D) 1 [Persecute](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPersecute%5D) 3 [Wound Reflection](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWound%5D+%5BReflection%5D) 4 [Last Gasp](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLast%5D+%5BGasp%5D) 4 [Corrupt](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCorrupt%5D) 
-
-##### Multi colored (3)
-
-3 [Cemetery Puca](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCemetery%5D+%5BPuca%5D) 
-
-##### Colorless (26)
-
-26 [Swamp](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 
-
-60 Cards 
-
-##### 2 (4)
-
-4 [Last Gasp](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLast%5D+%5BGasp%5D) 
-
-##### 3 (10)
-
-4 [Stronghold Assassin](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStronghold%5D+%5BAssassin%5D) 3 [Cemetery Puca](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCemetery%5D+%5BPuca%5D) 3 [Hollow Specter](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHollow%5D+%5BSpecter%5D) 
-
-##### 4 (2)
-
-1 [Bane of the Living](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBane%5D+%5Bof%5D+%5Bthe%5D+%5BLiving%5D) 1 [Persecute](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPersecute%5D) 
-
-##### 5 (4)
-
-3 [Repentant Vampire](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRepentant%5D+%5BVampire%5D) 1 [Phyrexian Delver](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPhyrexian%5D+%5BDelver%5D) 
-
-##### 6 (13)
-
-3 [Silent Specter](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSilent%5D+%5BSpecter%5D) 2 [Midnight Banshee](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMidnight%5D+%5BBanshee%5D) 1 [Nightmare](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNightmare%5D) 3 [Wound Reflection](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWound%5D+%5BReflection%5D) 4 [Corrupt](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCorrupt%5D) 
-
-##### 7 (1)
-
-1 [Patron of the Nezumi](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPatron%5D+%5Bof%5D+%5Bthe%5D+%5BNezumi%5D) 
-
-34 Cards 
-
-##### Common (30)
-
-26 [Swamp](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 4 [Last Gasp](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLast%5D+%5BGasp%5D) 
-
-##### Uncommon (4)
-
-4 [Corrupt](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCorrupt%5D) 
-
-##### Rare (26)
-
-3 [Silent Specter](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSilent%5D+%5BSpecter%5D) 3 [Repentant Vampire](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRepentant%5D+%5BVampire%5D) 4 [Stronghold Assassin](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStronghold%5D+%5BAssassin%5D) 1 [Bane of the Living](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBane%5D+%5Bof%5D+%5Bthe%5D+%5BLiving%5D) 1 [Patron of the Nezumi](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPatron%5D+%5Bof%5D+%5Bthe%5D+%5BNezumi%5D) 2 [Midnight Banshee](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMidnight%5D+%5BBanshee%5D) 1 [Phyrexian Delver](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPhyrexian%5D+%5BDelver%5D) 1 [Nightmare](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNightmare%5D) 3 [Cemetery Puca](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCemetery%5D+%5BPuca%5D) 3 [Hollow Specter](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHollow%5D+%5BSpecter%5D) 1 [Persecute](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPersecute%5D) 3 [Wound Reflection](https://web.archive.org/web/20080709000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWound%5D+%5BReflection%5D) 
-
-60 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-
-[Deal Another Hand](https://web.archive.org/web/20080709000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Bane+of+the+Living)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Wound+Reflection)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Last+Gasp)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Cemetery+Puca)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Midnight+Banshee)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Cemetery+Puca)
-
-a:15:{i:0;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:5:"Swamp";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"26";}i:1;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Silent Specter";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";}i:2;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Repentant Vampire";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";}i:3;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Stronghold Assassin";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:4;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Bane of the Living";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:5;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Patron of the Nezumi";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:6;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Midnight Banshee";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";}i:7;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Phyrexian Delver";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:8;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Nightmare";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:9;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Cemetery Puca";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";}i:10;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Hollow Specter";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";}i:11;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Persecute";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";}i:12;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Wound Reflection";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"3";}i:13;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Last Gasp";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";}i:14;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:7:"Corrupt";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";}} 
+<section class="archive-deck" data-deck id="final_five_black_">
+<h2>Final Five Black 6</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (22)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSilent%5D+%5BSpecter%5D">Silent Specter</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRepentant%5D+%5BVampire%5D">Repentant Vampire</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStronghold%5D+%5BAssassin%5D">Stronghold Assassin</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBane%5D+%5Bof%5D+%5Bthe%5D+%5BLiving%5D">Bane of the Living</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPatron%5D+%5Bof%5D+%5Bthe%5D+%5BNezumi%5D">Patron of the Nezumi</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMidnight%5D+%5BBanshee%5D">Midnight Banshee</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPhyrexian%5D+%5BDelver%5D">Phyrexian Delver</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNightmare%5D">Nightmare</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCemetery%5D+%5BPuca%5D">Cemetery Puca</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHollow%5D+%5BSpecter%5D">Hollow Specter</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (5)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPersecute%5D">Persecute</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCorrupt%5D">Corrupt</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLast%5D+%5BGasp%5D">Last Gasp</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (3)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWound%5D+%5BReflection%5D">Wound Reflection</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (26)</h4>
+<ul>
+<li data-quantity="26"><span class="archive-deck-quantity">26</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D">Swamp</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
  
 

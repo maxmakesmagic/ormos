@@ -81,104 +81,66 @@ How do you find your combo? By casting [Warriors' Lesson](https://web.archive.or
 
 This is a really cool take on a heroic strategy and, while going all-in on a creature is a little dangerous, the payoff is huge. Here's the list that James Wray piloted to a 9-0 finish on Day One at [Grand Prix Toronto](/en/articles/event-coverage/undated/grand-prix-toronto-2015).
 
-#### James Wray’s Naya Heroic
-
-##### 
-
-[![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)](https://web.archive.org/web/20150519000000/http://magic.wizards.com/en/decklist/deck-list-d52c7ee87f5686c7775da6c0149904f7?n=James%20Wray%E2%80%99s%20Naya%20Heroic)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (12)
-
-4 [Satyr Hoplite](https://web.archive.org/web/20150519000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Satyr]+[Hoplite]) 4 [Lagonna-Band Trailblazer](https://web.archive.org/web/20150519000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Lagonna-Band]+[Trailblazer]) 4 [Favored Hoplite](https://web.archive.org/web/20150519000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Favored]+[Hoplite]) 
-
-##### Instant (26)
-
-3 [Titan's Strength](https://web.archive.org/web/20150519000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Titan]+[Strength]) 3 [Ajani's Presence](https://web.archive.org/web/20150519000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ajani]+[Presence]) 4 [Dromoka's Command](https://web.archive.org/web/20150519000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dromoka]+[Command]) 4 [Defiant Strike](https://web.archive.org/web/20150519000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Defiant]+[Strike]) 4 [Gods Willing](https://web.archive.org/web/20150519000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Gods]+[Willing]) 2 [Warriors' Lesson](https://web.archive.org/web/20150519000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Warriors%27]+[Lesson]) 3 [Temur Battle Rage](https://web.archive.org/web/20150519000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Temur]+[Battle]+[Rage]) 2 [Become Immense](https://web.archive.org/web/20150519000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Become]+[Immense]) 1 [Center Soul](https://web.archive.org/web/20150519000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Center]+[Soul]) 
-
-##### Enchantment (2)
-
-2 [Ordeal of Heliod](https://web.archive.org/web/20150519000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ordeal]+[of]+[Heliod]) 
-
-##### Land (20)
-
-1 [Forest](https://web.archive.org/web/20150519000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Forest]) 2 [Plains](https://web.archive.org/web/20150519000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Plains]) 4 [Battlefield Forge](https://web.archive.org/web/20150519000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Battlefield]+[Forge]) 4 [Mana Confluence](https://web.archive.org/web/20150519000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mana]+[Confluence]) 3 [Temple of Triumph](https://web.archive.org/web/20150519000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Temple]+[of]+[Triumph]) 3 [Windswept Heath](https://web.archive.org/web/20150519000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Windswept]+[Heath]) 3 [Temple of Plenty](https://web.archive.org/web/20150519000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Temple]+[of]+[Plenty]) 
-
-60 Cards 
-
-##### Sideboard (15)
-
-2 [Ordeal of Heliod](https://web.archive.org/web/20150519000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ordeal]+[of]+[Heliod]) 3 [Aegis of the Gods](https://web.archive.org/web/20150519000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Aegis]+[of]+[the]+[Gods]) 2 [Valorous Stance](https://web.archive.org/web/20150519000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Valorous]+[Stance]) 2 [Mortal's Ardor](https://web.archive.org/web/20150519000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mortal]+[Ardor]) 3 [Myth Realized](https://web.archive.org/web/20150519000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Myth]+[Realized]) 3 [Xenagos, the Reveler](https://web.archive.org/web/20150519000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Xenagos,]+[the]+[Reveler]) 
-
-##### White (34)
-
-4 [Lagonna-Band Trailblazer](https://web.archive.org/web/20150519000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Lagonna-Band]+[Trailblazer]) 4 [Favored Hoplite](https://web.archive.org/web/20150519000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Favored]+[Hoplite]) 3 [Ajani's Presence](https://web.archive.org/web/20150519000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ajani]+[Presence]) 4 [Defiant Strike](https://web.archive.org/web/20150519000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Defiant]+[Strike]) 4 [Ordeal of Heliod](https://web.archive.org/web/20150519000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ordeal]+[of]+[Heliod]) 4 [Gods Willing](https://web.archive.org/web/20150519000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Gods]+[Willing]) 1 [Center Soul](https://web.archive.org/web/20150519000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Center]+[Soul]) 3 [Aegis of the Gods](https://web.archive.org/web/20150519000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Aegis]+[of]+[the]+[Gods]) 2 [Valorous Stance](https://web.archive.org/web/20150519000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Valorous]+[Stance]) 2 [Mortal's Ardor](https://web.archive.org/web/20150519000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mortal]+[Ardor]) 3 [Myth Realized](https://web.archive.org/web/20150519000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Myth]+[Realized]) 
-
-##### Red (10)
-
-4 [Satyr Hoplite](https://web.archive.org/web/20150519000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Satyr]+[Hoplite]) 3 [Titan's Strength](https://web.archive.org/web/20150519000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Titan]+[Strength]) 3 [Temur Battle Rage](https://web.archive.org/web/20150519000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Temur]+[Battle]+[Rage]) 
-
-##### Green (4)
-
-2 [Warriors' Lesson](https://web.archive.org/web/20150519000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Warriors%27]+[Lesson]) 2 [Become Immense](https://web.archive.org/web/20150519000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Become]+[Immense]) 
-
-##### Multi colored (7)
-
-4 [Dromoka's Command](https://web.archive.org/web/20150519000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dromoka]+[Command]) 3 [Xenagos, the Reveler](https://web.archive.org/web/20150519000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Xenagos,]+[the]+[Reveler]) 
-
-##### Colorless (20)
-
-1 [Forest](https://web.archive.org/web/20150519000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Forest]) 2 [Plains](https://web.archive.org/web/20150519000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Plains]) 4 [Battlefield Forge](https://web.archive.org/web/20150519000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Battlefield]+[Forge]) 4 [Mana Confluence](https://web.archive.org/web/20150519000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mana]+[Confluence]) 3 [Temple of Triumph](https://web.archive.org/web/20150519000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Temple]+[of]+[Triumph]) 3 [Windswept Heath](https://web.archive.org/web/20150519000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Windswept]+[Heath]) 3 [Temple of Plenty](https://web.archive.org/web/20150519000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Temple]+[of]+[Plenty]) 
-
-75 Cards 
-
-##### 1 (33)
-
-4 [Satyr Hoplite](https://web.archive.org/web/20150519000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Satyr]+[Hoplite]) 4 [Lagonna-Band Trailblazer](https://web.archive.org/web/20150519000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Lagonna-Band]+[Trailblazer]) 4 [Favored Hoplite](https://web.archive.org/web/20150519000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Favored]+[Hoplite]) 3 [Titan's Strength](https://web.archive.org/web/20150519000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Titan]+[Strength]) 3 [Ajani's Presence](https://web.archive.org/web/20150519000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ajani]+[Presence]) 4 [Defiant Strike](https://web.archive.org/web/20150519000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Defiant]+[Strike]) 4 [Gods Willing](https://web.archive.org/web/20150519000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Gods]+[Willing]) 2 [Warriors' Lesson](https://web.archive.org/web/20150519000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Warriors%27]+[Lesson]) 2 [Mortal's Ardor](https://web.archive.org/web/20150519000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mortal]+[Ardor]) 3 [Myth Realized](https://web.archive.org/web/20150519000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Myth]+[Realized]) 
-
-##### 2 (17)
-
-4 [Dromoka's Command](https://web.archive.org/web/20150519000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dromoka]+[Command]) 4 [Ordeal of Heliod](https://web.archive.org/web/20150519000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ordeal]+[of]+[Heliod]) 3 [Temur Battle Rage](https://web.archive.org/web/20150519000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Temur]+[Battle]+[Rage]) 1 [Center Soul](https://web.archive.org/web/20150519000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Center]+[Soul]) 3 [Aegis of the Gods](https://web.archive.org/web/20150519000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Aegis]+[of]+[the]+[Gods]) 2 [Valorous Stance](https://web.archive.org/web/20150519000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Valorous]+[Stance]) 
-
-##### 4 (3)
-
-3 [Xenagos, the Reveler](https://web.archive.org/web/20150519000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Xenagos,]+[the]+[Reveler]) 
-
-##### 6 (2)
-
-2 [Become Immense](https://web.archive.org/web/20150519000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Become]+[Immense]) 
-
-55 Cards 
-
-##### Common (31)
-
-4 [Satyr Hoplite](https://web.archive.org/web/20150519000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Satyr]+[Hoplite]) 4 [Lagonna-Band Trailblazer](https://web.archive.org/web/20150519000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Lagonna-Band]+[Trailblazer]) 3 [Titan's Strength](https://web.archive.org/web/20150519000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Titan]+[Strength]) 3 [Ajani's Presence](https://web.archive.org/web/20150519000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ajani]+[Presence]) 4 [Defiant Strike](https://web.archive.org/web/20150519000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Defiant]+[Strike]) 4 [Gods Willing](https://web.archive.org/web/20150519000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Gods]+[Willing]) 3 [Temur Battle Rage](https://web.archive.org/web/20150519000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Temur]+[Battle]+[Rage]) 1 [Center Soul](https://web.archive.org/web/20150519000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Center]+[Soul]) 1 [Forest](https://web.archive.org/web/20150519000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Forest]) 2 [Plains](https://web.archive.org/web/20150519000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Plains]) 2 [Mortal's Ardor](https://web.archive.org/web/20150519000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mortal]+[Ardor]) 
-
-##### Uncommon (14)
-
-4 [Favored Hoplite](https://web.archive.org/web/20150519000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Favored]+[Hoplite]) 4 [Ordeal of Heliod](https://web.archive.org/web/20150519000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ordeal]+[of]+[Heliod]) 2 [Warriors' Lesson](https://web.archive.org/web/20150519000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Warriors%27]+[Lesson]) 2 [Become Immense](https://web.archive.org/web/20150519000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Become]+[Immense]) 2 [Valorous Stance](https://web.archive.org/web/20150519000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Valorous]+[Stance]) 
-
-##### Rare (27)
-
-4 [Dromoka's Command](https://web.archive.org/web/20150519000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dromoka]+[Command]) 4 [Battlefield Forge](https://web.archive.org/web/20150519000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Battlefield]+[Forge]) 4 [Mana Confluence](https://web.archive.org/web/20150519000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mana]+[Confluence]) 3 [Temple of Triumph](https://web.archive.org/web/20150519000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Temple]+[of]+[Triumph]) 3 [Windswept Heath](https://web.archive.org/web/20150519000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Windswept]+[Heath]) 3 [Temple of Plenty](https://web.archive.org/web/20150519000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Temple]+[of]+[Plenty]) 3 [Aegis of the Gods](https://web.archive.org/web/20150519000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Aegis]+[of]+[the]+[Gods]) 3 [Myth Realized](https://web.archive.org/web/20150519000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Myth]+[Realized]) 
-
-##### Mythic (3)
-
-3 [Xenagos, the Reveler](https://web.archive.org/web/20150519000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Xenagos,]+[the]+[Reveler]) 
-
-75 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Satyr+Hoplite) 
-
-[Deal Another Hand](https://web.archive.org/web/20150519000000/http://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Center+Soul)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Gods+Willing)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Favored+Hoplite)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Windswept+Heath)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Dromoka%27s+Command)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Ajani%27s+Presence)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Titan%27s+Strength)
+<section class="archive-deck" data-deck id="james_wrays_naya_heroic">
+<h2>James Wray’s Naya Heroic</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (12)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Satyr]+[Hoplite]">Satyr Hoplite</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Lagonna-Band]+[Trailblazer]">Lagonna-Band Trailblazer</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Favored]+[Hoplite]">Favored Hoplite</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (26)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Titan]+[Strength]">Titan's Strength</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ajani]+[Presence]">Ajani's Presence</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dromoka]+[Command]">Dromoka's Command</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Defiant]+[Strike]">Defiant Strike</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Gods]+[Willing]">Gods Willing</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Warriors%27]+[Lesson]">Warriors' Lesson</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Temur]+[Battle]+[Rage]">Temur Battle Rage</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Become]+[Immense]">Become Immense</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Center]+[Soul]">Center Soul</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (2)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ordeal]+[of]+[Heliod]">Ordeal of Heliod</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (20)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Forest]">Forest</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Plains]">Plains</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Battlefield]+[Forge]">Battlefield Forge</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mana]+[Confluence]">Mana Confluence</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Temple]+[of]+[Triumph]">Temple of Triumph</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Windswept]+[Heath]">Windswept Heath</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Temple]+[of]+[Plenty]">Temple of Plenty</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (15)</h3>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ordeal]+[of]+[Heliod]">Ordeal of Heliod</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Aegis]+[of]+[the]+[Gods]">Aegis of the Gods</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Valorous]+[Stance]">Valorous Stance</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mortal]+[Ardor]">Mortal's Ardor</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Myth]+[Realized]">Myth Realized</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Xenagos,]+[the]+[Reveler]">Xenagos, the Reveler</a></li>
+</ul>
+</div>
+</div>
+</div>
+</section>

@@ -94,105 +94,61 @@ Last week we just finished constructing the following draft deck:
 
   
 
-#### Bonus Exercise Draft Deck
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (15)
-
-1 [Puppet Conjurer](https://web.archive.org/web/20090310000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPuppet%5D+%5BConjurer%5D) 1 [Dregscape Zombie](https://web.archive.org/web/20090310000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDregscape%5D+%5BZombie%5D) 1 [Zombie Outlander](https://web.archive.org/web/20090310000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BZombie%5D+%5BOutlander%5D) 1 [Vithian Stinger](https://web.archive.org/web/20090310000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVithian%5D+%5BStinger%5D) 1 [Sedraxis Alchemist](https://web.archive.org/web/20090310000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSedraxis%5D+%5BAlchemist%5D) 1 [Kathari Screecher](https://web.archive.org/web/20090310000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKathari%5D+%5BScreecher%5D) 1 [Parasitic Strix](https://web.archive.org/web/20090310000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BParasitic%5D+%5BStrix%5D) 2 [Sedraxis Specter](https://web.archive.org/web/20090310000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSedraxis%5D+%5BSpecter%5D) 1 [Kederekt Creeper](https://web.archive.org/web/20090310000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKederekt%5D+%5BCreeper%5D) 2 [Fatestitcher](https://web.archive.org/web/20090310000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFatestitcher%5D) 1 [Vectis Agents](https://web.archive.org/web/20090310000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVectis%5D+%5BAgents%5D) 1 [Tidehollow Strix](https://web.archive.org/web/20090310000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTidehollow%5D+%5BStrix%5D) 1 [Viscera Dragger](https://web.archive.org/web/20090310000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BViscera%5D+%5BDragger%5D) 
-
-##### Sorcery (2)
-
-2 [Wretched Banquet](https://web.archive.org/web/20090310000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWretched%5D+%5BBanquet%5D) 
-
-##### Instant (6)
-
-1 [Unsummon](https://web.archive.org/web/20090310000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUnsummon%5D) 1 [Grixis Charm](https://web.archive.org/web/20090310000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrixis%5D+%5BCharm%5D) 2 [Agony Warp](https://web.archive.org/web/20090310000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAgony%5D+%5BWarp%5D) 1 [Dark Temper](https://web.archive.org/web/20090310000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDark%5D+%5BTemper%5D) 1 [Cancel](https://web.archive.org/web/20090310000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCancel%5D) 
-
-##### Land (17)
-
-1 [Crumbling Necropolis](https://web.archive.org/web/20090310000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrumbling%5D+%5BNecropolis%5D) 2 [Rupture Spire](https://web.archive.org/web/20090310000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRupture%5D+%5BSpire%5D) 2 [Esper Panorama](https://web.archive.org/web/20090310000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEsper%5D+%5BPanorama%5D) 5 [Swamp](https://web.archive.org/web/20090310000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 4 [Island](https://web.archive.org/web/20090310000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 3 [Mountain](https://web.archive.org/web/20090310000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 
-
-40 Cards 
-
-##### Blue (6)
-
-1 [Kathari Screecher](https://web.archive.org/web/20090310000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKathari%5D+%5BScreecher%5D) 1 [Parasitic Strix](https://web.archive.org/web/20090310000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BParasitic%5D+%5BStrix%5D) 2 [Fatestitcher](https://web.archive.org/web/20090310000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFatestitcher%5D) 1 [Unsummon](https://web.archive.org/web/20090310000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUnsummon%5D) 1 [Cancel](https://web.archive.org/web/20090310000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCancel%5D) 
-
-##### Black (6)
-
-1 [Puppet Conjurer](https://web.archive.org/web/20090310000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPuppet%5D+%5BConjurer%5D) 1 [Dregscape Zombie](https://web.archive.org/web/20090310000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDregscape%5D+%5BZombie%5D) 1 [Sedraxis Alchemist](https://web.archive.org/web/20090310000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSedraxis%5D+%5BAlchemist%5D) 1 [Viscera Dragger](https://web.archive.org/web/20090310000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BViscera%5D+%5BDragger%5D) 2 [Wretched Banquet](https://web.archive.org/web/20090310000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWretched%5D+%5BBanquet%5D) 
-
-##### Red (2)
-
-1 [Vithian Stinger](https://web.archive.org/web/20090310000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVithian%5D+%5BStinger%5D) 1 [Dark Temper](https://web.archive.org/web/20090310000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDark%5D+%5BTemper%5D) 
-
-##### Multi colored (9)
-
-1 [Zombie Outlander](https://web.archive.org/web/20090310000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BZombie%5D+%5BOutlander%5D) 2 [Sedraxis Specter](https://web.archive.org/web/20090310000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSedraxis%5D+%5BSpecter%5D) 1 [Kederekt Creeper](https://web.archive.org/web/20090310000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKederekt%5D+%5BCreeper%5D) 1 [Vectis Agents](https://web.archive.org/web/20090310000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVectis%5D+%5BAgents%5D) 1 [Tidehollow Strix](https://web.archive.org/web/20090310000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTidehollow%5D+%5BStrix%5D) 1 [Grixis Charm](https://web.archive.org/web/20090310000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrixis%5D+%5BCharm%5D) 2 [Agony Warp](https://web.archive.org/web/20090310000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAgony%5D+%5BWarp%5D) 
-
-##### Colorless (17)
-
-1 [Crumbling Necropolis](https://web.archive.org/web/20090310000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrumbling%5D+%5BNecropolis%5D) 2 [Rupture Spire](https://web.archive.org/web/20090310000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRupture%5D+%5BSpire%5D) 2 [Esper Panorama](https://web.archive.org/web/20090310000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEsper%5D+%5BPanorama%5D) 5 [Swamp](https://web.archive.org/web/20090310000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 4 [Island](https://web.archive.org/web/20090310000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 3 [Mountain](https://web.archive.org/web/20090310000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 
-
-40 Cards 
-
-##### 1 (3)
-
-1 [Unsummon](https://web.archive.org/web/20090310000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUnsummon%5D) 2 [Wretched Banquet](https://web.archive.org/web/20090310000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWretched%5D+%5BBanquet%5D) 
-
-##### 2 (6)
-
-1 [Puppet Conjurer](https://web.archive.org/web/20090310000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPuppet%5D+%5BConjurer%5D) 1 [Dregscape Zombie](https://web.archive.org/web/20090310000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDregscape%5D+%5BZombie%5D) 1 [Zombie Outlander](https://web.archive.org/web/20090310000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BZombie%5D+%5BOutlander%5D) 1 [Tidehollow Strix](https://web.archive.org/web/20090310000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTidehollow%5D+%5BStrix%5D) 2 [Agony Warp](https://web.archive.org/web/20090310000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAgony%5D+%5BWarp%5D) 
-
-##### 3 (10)
-
-1 [Vithian Stinger](https://web.archive.org/web/20090310000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVithian%5D+%5BStinger%5D) 1 [Sedraxis Alchemist](https://web.archive.org/web/20090310000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSedraxis%5D+%5BAlchemist%5D) 1 [Kathari Screecher](https://web.archive.org/web/20090310000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKathari%5D+%5BScreecher%5D) 1 [Parasitic Strix](https://web.archive.org/web/20090310000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BParasitic%5D+%5BStrix%5D) 2 [Sedraxis Specter](https://web.archive.org/web/20090310000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSedraxis%5D+%5BSpecter%5D) 1 [Kederekt Creeper](https://web.archive.org/web/20090310000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKederekt%5D+%5BCreeper%5D) 1 [Grixis Charm](https://web.archive.org/web/20090310000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrixis%5D+%5BCharm%5D) 1 [Dark Temper](https://web.archive.org/web/20090310000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDark%5D+%5BTemper%5D) 1 [Cancel](https://web.archive.org/web/20090310000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCancel%5D) 
-
-##### 4 (3)
-
-2 [Fatestitcher](https://web.archive.org/web/20090310000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFatestitcher%5D) 1 [Viscera Dragger](https://web.archive.org/web/20090310000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BViscera%5D+%5BDragger%5D) 
-
-##### 5 (1)
-
-1 [Vectis Agents](https://web.archive.org/web/20090310000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVectis%5D+%5BAgents%5D) 
-
-23 Cards 
-
-##### Common (31)
-
-2 [Rupture Spire](https://web.archive.org/web/20090310000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRupture%5D+%5BSpire%5D) 2 [Esper Panorama](https://web.archive.org/web/20090310000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEsper%5D+%5BPanorama%5D) 5 [Swamp](https://web.archive.org/web/20090310000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 4 [Island](https://web.archive.org/web/20090310000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 3 [Mountain](https://web.archive.org/web/20090310000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 1 [Dregscape Zombie](https://web.archive.org/web/20090310000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDregscape%5D+%5BZombie%5D) 1 [Zombie Outlander](https://web.archive.org/web/20090310000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BZombie%5D+%5BOutlander%5D) 1 [Vithian Stinger](https://web.archive.org/web/20090310000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVithian%5D+%5BStinger%5D) 1 [Sedraxis Alchemist](https://web.archive.org/web/20090310000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSedraxis%5D+%5BAlchemist%5D) 1 [Kathari Screecher](https://web.archive.org/web/20090310000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKathari%5D+%5BScreecher%5D) 1 [Parasitic Strix](https://web.archive.org/web/20090310000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BParasitic%5D+%5BStrix%5D) 1 [Kederekt Creeper](https://web.archive.org/web/20090310000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKederekt%5D+%5BCreeper%5D) 1 [Vectis Agents](https://web.archive.org/web/20090310000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVectis%5D+%5BAgents%5D) 1 [Tidehollow Strix](https://web.archive.org/web/20090310000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTidehollow%5D+%5BStrix%5D) 1 [Viscera Dragger](https://web.archive.org/web/20090310000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BViscera%5D+%5BDragger%5D) 1 [Unsummon](https://web.archive.org/web/20090310000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUnsummon%5D) 2 [Wretched Banquet](https://web.archive.org/web/20090310000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWretched%5D+%5BBanquet%5D) 1 [Dark Temper](https://web.archive.org/web/20090310000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDark%5D+%5BTemper%5D) 1 [Cancel](https://web.archive.org/web/20090310000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCancel%5D) 
-
-##### Uncommon (7)
-
-1 [Crumbling Necropolis](https://web.archive.org/web/20090310000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrumbling%5D+%5BNecropolis%5D) 1 [Puppet Conjurer](https://web.archive.org/web/20090310000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPuppet%5D+%5BConjurer%5D) 2 [Fatestitcher](https://web.archive.org/web/20090310000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFatestitcher%5D) 1 [Grixis Charm](https://web.archive.org/web/20090310000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrixis%5D+%5BCharm%5D) 2 [Agony Warp](https://web.archive.org/web/20090310000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAgony%5D+%5BWarp%5D) 
-
-##### Rare (2)
-
-2 [Sedraxis Specter](https://web.archive.org/web/20090310000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSedraxis%5D+%5BSpecter%5D) 
-
-40 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Crumbling+Necropolis)
-
-[Deal Another Hand](https://web.archive.org/web/20090310000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Dregscape+Zombie)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Puppet+Conjurer)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Cancel)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Crumbling+Necropolis)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Rupture+Spire)
-
-a:25:{i:0;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Crumbling Necropolis";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Rupture Spire";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Esper Panorama";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"5";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:5:"Swamp";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Island";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Mountain";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Puppet Conjurer";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Dregscape Zombie";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Zombie Outlander";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Vithian Stinger";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Sedraxis Alchemist";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Kathari Screecher";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Parasitic Strix";s:22:"field\_card\_image\_front";a:0:{}}}i:13;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Sedraxis Specter";s:22:"field\_card\_image\_front";a:0:{}}}i:14;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Kederekt Creeper";s:22:"field\_card\_image\_front";a:0:{}}}i:15;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Fatestitcher";s:22:"field\_card\_image\_front";a:0:{}}}i:16;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Vectis Agents";s:22:"field\_card\_image\_front";a:0:{}}}i:17;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Tidehollow Strix";s:22:"field\_card\_image\_front";a:0:{}}}i:18;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Viscera Dragger";s:22:"field\_card\_image\_front";a:0:{}}}i:19;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Unsummon";s:22:"field\_card\_image\_front";a:0:{}}}i:20;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Wretched Banquet";s:22:"field\_card\_image\_front";a:0:{}}}i:21;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Grixis Charm";s:22:"field\_card\_image\_front";a:0:{}}}i:22;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Agony Warp";s:22:"field\_card\_image\_front";a:0:{}}}i:23;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Dark Temper";s:22:"field\_card\_image\_front";a:0:{}}}i:24;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Cancel";s:22:"field\_card\_image\_front";a:0:{}}}} 
+<section class="archive-deck" data-deck id="bonus_exercise_draft_deck">
+<h2>Bonus Exercise Draft Deck</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (40)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (15)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPuppet%5D+%5BConjurer%5D">Puppet Conjurer</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDregscape%5D+%5BZombie%5D">Dregscape Zombie</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BZombie%5D+%5BOutlander%5D">Zombie Outlander</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVithian%5D+%5BStinger%5D">Vithian Stinger</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSedraxis%5D+%5BAlchemist%5D">Sedraxis Alchemist</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKathari%5D+%5BScreecher%5D">Kathari Screecher</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BParasitic%5D+%5BStrix%5D">Parasitic Strix</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSedraxis%5D+%5BSpecter%5D">Sedraxis Specter</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKederekt%5D+%5BCreeper%5D">Kederekt Creeper</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFatestitcher%5D">Fatestitcher</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVectis%5D+%5BAgents%5D">Vectis Agents</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTidehollow%5D+%5BStrix%5D">Tidehollow Strix</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BViscera%5D+%5BDragger%5D">Viscera Dragger</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (2)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWretched%5D+%5BBanquet%5D">Wretched Banquet</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (6)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUnsummon%5D">Unsummon</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrixis%5D+%5BCharm%5D">Grixis Charm</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAgony%5D+%5BWarp%5D">Agony Warp</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDark%5D+%5BTemper%5D">Dark Temper</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCancel%5D">Cancel</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (17)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrumbling%5D+%5BNecropolis%5D">Crumbling Necropolis</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRupture%5D+%5BSpire%5D">Rupture Spire</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEsper%5D+%5BPanorama%5D">Esper Panorama</a></li>
+<li data-quantity="5"><span class="archive-deck-quantity">5</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D">Swamp</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D">Island</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D">Mountain</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
   
 
@@ -292,117 +248,67 @@ Sometimes 2 Is Less Than 1
 
 You've drafted the following deck:
 
-#### Mulligan Exercise Draft Deck
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (15)
-
-1 [Beacon Behemoth](https://web.archive.org/web/20090310000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBeacon%5D+%5BBehemoth%5D) 1 [Blood Cultist](https://web.archive.org/web/20090310000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlood%5D+%5BCultist%5D) 2 [Cavern Thoctar](https://web.archive.org/web/20090310000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCavern%5D+%5BThoctar%5D) 1 [Charnelhoard Wurm](https://web.archive.org/web/20090310000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCharnelhoard%5D+%5BWurm%5D) 1 [Corpse Connoisseur](https://web.archive.org/web/20090310000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCorpse%5D+%5BConnoisseur%5D) 1 [Court Archers](https://web.archive.org/web/20090310000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCourt%5D+%5BArchers%5D) 1 [Cylian Elf](https://web.archive.org/web/20090310000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCylian%5D+%5BElf%5D) 1 [Dreg Reaver](https://web.archive.org/web/20090310000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDreg%5D+%5BReaver%5D) 1 [Druid of the Anima](https://web.archive.org/web/20090310000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDruid%5D+%5Bof%5D+%5Bthe%5D+%5BAnima%5D) 1 [Grixis Slavedriver](https://web.archive.org/web/20090310000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrixis%5D+%5BSlavedriver%5D) 1 [Rhox Charger](https://web.archive.org/web/20090310000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRhox%5D+%5BCharger%5D) 1 [Sacellum Archers](https://web.archive.org/web/20090310000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSacellum%5D+%5BArchers%5D) 1 [Salvage Titan](https://web.archive.org/web/20090310000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSalvage%5D+%5BTitan%5D) 1 [Viscera Dragger](https://web.archive.org/web/20090310000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BViscera%5D+%5BDragger%5D) 
-
-##### Sorcery (3)
-
-1 [Absorb Vis](https://web.archive.org/web/20090310000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAbsorb%5D+%5BVis%5D) 1 [Infest](https://web.archive.org/web/20090310000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInfest%5D) 1 [Wretched Banquet](https://web.archive.org/web/20090310000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWretched%5D+%5BBanquet%5D) 
-
-##### Instant (3)
-
-1 [Dark Temper](https://web.archive.org/web/20090310000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDark%5D+%5BTemper%5D) 1 [Drag Down](https://web.archive.org/web/20090310000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDrag%5D+%5BDown%5D) 1 [Sylvan Bounty](https://web.archive.org/web/20090310000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSylvan%5D+%5BBounty%5D) 
-
-##### Artifact (2)
-
-1 [Executioner's Capsule](https://web.archive.org/web/20090310000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BExecutioner%5D+%5BCapsule%5D) 1 [Obelisk of Naya](https://web.archive.org/web/20090310000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BObelisk%5D+%5Bof%5D+%5BNaya%5D) 
-
-##### Land (17)
-
-7 [Forest](https://web.archive.org/web/20090310000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 1 [Jund Panorama](https://web.archive.org/web/20090310000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJund%5D+%5BPanorama%5D) 2 [Mountain](https://web.archive.org/web/20090310000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 7 [Swamp](https://web.archive.org/web/20090310000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 
-
-40 Cards 
-
-##### Black (10)
-
-1 [Corpse Connoisseur](https://web.archive.org/web/20090310000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCorpse%5D+%5BConnoisseur%5D) 1 [Dreg Reaver](https://web.archive.org/web/20090310000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDreg%5D+%5BReaver%5D) 1 [Grixis Slavedriver](https://web.archive.org/web/20090310000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrixis%5D+%5BSlavedriver%5D) 1 [Salvage Titan](https://web.archive.org/web/20090310000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSalvage%5D+%5BTitan%5D) 1 [Viscera Dragger](https://web.archive.org/web/20090310000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BViscera%5D+%5BDragger%5D) 1 [Absorb Vis](https://web.archive.org/web/20090310000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAbsorb%5D+%5BVis%5D) 1 [Drag Down](https://web.archive.org/web/20090310000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDrag%5D+%5BDown%5D) 1 [Executioner's Capsule](https://web.archive.org/web/20090310000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BExecutioner%5D+%5BCapsule%5D) 1 [Infest](https://web.archive.org/web/20090310000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInfest%5D) 1 [Wretched Banquet](https://web.archive.org/web/20090310000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWretched%5D+%5BBanquet%5D) 
-
-##### Red (1)
-
-1 [Dark Temper](https://web.archive.org/web/20090310000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDark%5D+%5BTemper%5D) 
-
-##### Green (9)
-
-1 [Beacon Behemoth](https://web.archive.org/web/20090310000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBeacon%5D+%5BBehemoth%5D) 2 [Cavern Thoctar](https://web.archive.org/web/20090310000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCavern%5D+%5BThoctar%5D) 1 [Court Archers](https://web.archive.org/web/20090310000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCourt%5D+%5BArchers%5D) 1 [Cylian Elf](https://web.archive.org/web/20090310000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCylian%5D+%5BElf%5D) 1 [Druid of the Anima](https://web.archive.org/web/20090310000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDruid%5D+%5Bof%5D+%5Bthe%5D+%5BAnima%5D) 1 [Rhox Charger](https://web.archive.org/web/20090310000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRhox%5D+%5BCharger%5D) 1 [Sacellum Archers](https://web.archive.org/web/20090310000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSacellum%5D+%5BArchers%5D) 1 [Sylvan Bounty](https://web.archive.org/web/20090310000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSylvan%5D+%5BBounty%5D) 
-
-##### Multi colored (2)
-
-1 [Blood Cultist](https://web.archive.org/web/20090310000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlood%5D+%5BCultist%5D) 1 [Charnelhoard Wurm](https://web.archive.org/web/20090310000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCharnelhoard%5D+%5BWurm%5D) 
-
-##### Colorless (18)
-
-7 [Forest](https://web.archive.org/web/20090310000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 1 [Jund Panorama](https://web.archive.org/web/20090310000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJund%5D+%5BPanorama%5D) 2 [Mountain](https://web.archive.org/web/20090310000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 7 [Swamp](https://web.archive.org/web/20090310000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 1 [Obelisk of Naya](https://web.archive.org/web/20090310000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BObelisk%5D+%5Bof%5D+%5BNaya%5D) 
-
-40 Cards 
-
-##### 1 (2)
-
-1 [Executioner's Capsule](https://web.archive.org/web/20090310000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BExecutioner%5D+%5BCapsule%5D) 1 [Wretched Banquet](https://web.archive.org/web/20090310000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWretched%5D+%5BBanquet%5D) 
-
-##### 2 (2)
-
-1 [Cylian Elf](https://web.archive.org/web/20090310000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCylian%5D+%5BElf%5D) 1 [Druid of the Anima](https://web.archive.org/web/20090310000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDruid%5D+%5Bof%5D+%5Bthe%5D+%5BAnima%5D) 
-
-##### 3 (7)
-
-1 [Blood Cultist](https://web.archive.org/web/20090310000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlood%5D+%5BCultist%5D) 1 [Court Archers](https://web.archive.org/web/20090310000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCourt%5D+%5BArchers%5D) 1 [Sacellum Archers](https://web.archive.org/web/20090310000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSacellum%5D+%5BArchers%5D) 1 [Dark Temper](https://web.archive.org/web/20090310000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDark%5D+%5BTemper%5D) 1 [Drag Down](https://web.archive.org/web/20090310000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDrag%5D+%5BDown%5D) 1 [Infest](https://web.archive.org/web/20090310000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInfest%5D) 1 [Obelisk of Naya](https://web.archive.org/web/20090310000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BObelisk%5D+%5Bof%5D+%5BNaya%5D) 
-
-##### 4 (2)
-
-1 [Rhox Charger](https://web.archive.org/web/20090310000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRhox%5D+%5BCharger%5D) 1 [Viscera Dragger](https://web.archive.org/web/20090310000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BViscera%5D+%5BDragger%5D) 
-
-##### 5 (3)
-
-1 [Beacon Behemoth](https://web.archive.org/web/20090310000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBeacon%5D+%5BBehemoth%5D) 1 [Corpse Connoisseur](https://web.archive.org/web/20090310000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCorpse%5D+%5BConnoisseur%5D) 1 [Dreg Reaver](https://web.archive.org/web/20090310000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDreg%5D+%5BReaver%5D) 
-
-##### 6 (5)
-
-2 [Cavern Thoctar](https://web.archive.org/web/20090310000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCavern%5D+%5BThoctar%5D) 1 [Grixis Slavedriver](https://web.archive.org/web/20090310000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrixis%5D+%5BSlavedriver%5D) 1 [Salvage Titan](https://web.archive.org/web/20090310000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSalvage%5D+%5BTitan%5D) 1 [Sylvan Bounty](https://web.archive.org/web/20090310000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSylvan%5D+%5BBounty%5D) 
-
-##### 7 (2)
-
-1 [Charnelhoard Wurm](https://web.archive.org/web/20090310000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCharnelhoard%5D+%5BWurm%5D) 1 [Absorb Vis](https://web.archive.org/web/20090310000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAbsorb%5D+%5BVis%5D) 
-
-23 Cards 
-
-##### Common (32)
-
-7 [Forest](https://web.archive.org/web/20090310000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 1 [Jund Panorama](https://web.archive.org/web/20090310000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJund%5D+%5BPanorama%5D) 2 [Mountain](https://web.archive.org/web/20090310000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 7 [Swamp](https://web.archive.org/web/20090310000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 1 [Beacon Behemoth](https://web.archive.org/web/20090310000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBeacon%5D+%5BBehemoth%5D) 2 [Cavern Thoctar](https://web.archive.org/web/20090310000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCavern%5D+%5BThoctar%5D) 1 [Court Archers](https://web.archive.org/web/20090310000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCourt%5D+%5BArchers%5D) 1 [Cylian Elf](https://web.archive.org/web/20090310000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCylian%5D+%5BElf%5D) 1 [Dreg Reaver](https://web.archive.org/web/20090310000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDreg%5D+%5BReaver%5D) 1 [Druid of the Anima](https://web.archive.org/web/20090310000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDruid%5D+%5Bof%5D+%5Bthe%5D+%5BAnima%5D) 1 [Viscera Dragger](https://web.archive.org/web/20090310000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BViscera%5D+%5BDragger%5D) 1 [Absorb Vis](https://web.archive.org/web/20090310000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAbsorb%5D+%5BVis%5D) 1 [Dark Temper](https://web.archive.org/web/20090310000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDark%5D+%5BTemper%5D) 1 [Drag Down](https://web.archive.org/web/20090310000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDrag%5D+%5BDown%5D) 1 [Executioner's Capsule](https://web.archive.org/web/20090310000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BExecutioner%5D+%5BCapsule%5D) 1 [Obelisk of Naya](https://web.archive.org/web/20090310000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BObelisk%5D+%5Bof%5D+%5BNaya%5D) 1 [Sylvan Bounty](https://web.archive.org/web/20090310000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSylvan%5D+%5BBounty%5D) 1 [Wretched Banquet](https://web.archive.org/web/20090310000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWretched%5D+%5BBanquet%5D) 
-
-##### Uncommon (6)
-
-1 [Blood Cultist](https://web.archive.org/web/20090310000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlood%5D+%5BCultist%5D) 1 [Corpse Connoisseur](https://web.archive.org/web/20090310000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCorpse%5D+%5BConnoisseur%5D) 1 [Grixis Slavedriver](https://web.archive.org/web/20090310000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrixis%5D+%5BSlavedriver%5D) 1 [Rhox Charger](https://web.archive.org/web/20090310000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRhox%5D+%5BCharger%5D) 1 [Sacellum Archers](https://web.archive.org/web/20090310000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSacellum%5D+%5BArchers%5D) 1 [Infest](https://web.archive.org/web/20090310000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInfest%5D) 
-
-##### Rare (2)
-
-1 [Charnelhoard Wurm](https://web.archive.org/web/20090310000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCharnelhoard%5D+%5BWurm%5D) 1 [Salvage Titan](https://web.archive.org/web/20090310000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSalvage%5D+%5BTitan%5D) 
-
-40 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-
-[Deal Another Hand](https://web.archive.org/web/20090310000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Cylian+Elf)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Jund+Panorama)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Dreg+Reaver)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-
-a:26:{i:0;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"7";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Forest";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Jund Panorama";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Mountain";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"7";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:5:"Swamp";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Beacon Behemoth";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Blood Cultist";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Cavern Thoctar";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Charnelhoard Wurm";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Corpse Connoisseur";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Court Archers";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Cylian Elf";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Dreg Reaver";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Druid of the Anima";s:22:"field\_card\_image\_front";a:0:{}}}i:13;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Grixis Slavedriver";s:22:"field\_card\_image\_front";a:0:{}}}i:14;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Rhox Charger";s:22:"field\_card\_image\_front";a:0:{}}}i:15;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Sacellum Archers";s:22:"field\_card\_image\_front";a:0:{}}}i:16;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Salvage Titan";s:22:"field\_card\_image\_front";a:0:{}}}i:17;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Viscera Dragger";s:22:"field\_card\_image\_front";a:0:{}}}i:18;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Absorb Vis";s:22:"field\_card\_image\_front";a:0:{}}}i:19;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Dark Temper";s:22:"field\_card\_image\_front";a:0:{}}}i:20;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Drag Down";s:22:"field\_card\_image\_front";a:0:{}}}i:21;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:21:"Executioner's Capsule";s:22:"field\_card\_image\_front";a:0:{}}}i:22;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Infest";s:22:"field\_card\_image\_front";a:0:{}}}i:23;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Obelisk of Naya";s:22:"field\_card\_image\_front";a:0:{}}}i:24;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Sylvan Bounty";s:22:"field\_card\_image\_front";a:0:{}}}i:25;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Wretched Banquet";s:22:"field\_card\_image\_front";a:0:{}}}} 
+<section class="archive-deck" data-deck id="mulligan_exercise_draft_deck">
+<h2>Mulligan Exercise Draft Deck</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (40)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (15)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBeacon%5D+%5BBehemoth%5D">Beacon Behemoth</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlood%5D+%5BCultist%5D">Blood Cultist</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCavern%5D+%5BThoctar%5D">Cavern Thoctar</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCharnelhoard%5D+%5BWurm%5D">Charnelhoard Wurm</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCorpse%5D+%5BConnoisseur%5D">Corpse Connoisseur</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCourt%5D+%5BArchers%5D">Court Archers</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCylian%5D+%5BElf%5D">Cylian Elf</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDreg%5D+%5BReaver%5D">Dreg Reaver</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDruid%5D+%5Bof%5D+%5Bthe%5D+%5BAnima%5D">Druid of the Anima</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrixis%5D+%5BSlavedriver%5D">Grixis Slavedriver</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRhox%5D+%5BCharger%5D">Rhox Charger</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSacellum%5D+%5BArchers%5D">Sacellum Archers</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSalvage%5D+%5BTitan%5D">Salvage Titan</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BViscera%5D+%5BDragger%5D">Viscera Dragger</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (3)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAbsorb%5D+%5BVis%5D">Absorb Vis</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInfest%5D">Infest</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWretched%5D+%5BBanquet%5D">Wretched Banquet</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (3)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDark%5D+%5BTemper%5D">Dark Temper</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDrag%5D+%5BDown%5D">Drag Down</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSylvan%5D+%5BBounty%5D">Sylvan Bounty</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (2)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BExecutioner%5D+%5BCapsule%5D">Executioner's Capsule</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BObelisk%5D+%5Bof%5D+%5BNaya%5D">Obelisk of Naya</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (17)</h4>
+<ul>
+<li data-quantity="7"><span class="archive-deck-quantity">7</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D">Forest</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJund%5D+%5BPanorama%5D">Jund Panorama</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D">Mountain</a></li>
+<li data-quantity="7"><span class="archive-deck-quantity">7</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D">Swamp</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
   
 
@@ -488,109 +394,66 @@ You won the second game on the back of a turn-three [Sedraxis Specter](https://w
 
 After sideboarding, your deck now looks like this:
 
-#### Bonus Exercise Draft Deck (Sideboarded)
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (14)
-
-1 [Kederekt Creeper](https://web.archive.org/web/20090310000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKederekt%5D+%5BCreeper%5D) 1 [Puppet Conjurer](https://web.archive.org/web/20090310000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPuppet%5D+%5BConjurer%5D) 1 [Zombie Outlander](https://web.archive.org/web/20090310000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BZombie%5D+%5BOutlander%5D) 1 [Tidehollow Strix](https://web.archive.org/web/20090310000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTidehollow%5D+%5BStrix%5D) 1 [Vithian Stinger](https://web.archive.org/web/20090310000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVithian%5D+%5BStinger%5D) 1 [Sedraxis Alchemist](https://web.archive.org/web/20090310000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSedraxis%5D+%5BAlchemist%5D) 1 [Kathari Screecher](https://web.archive.org/web/20090310000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKathari%5D+%5BScreecher%5D) 1 [Parasitic Strix](https://web.archive.org/web/20090310000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BParasitic%5D+%5BStrix%5D) 2 [Sedraxis Specter](https://web.archive.org/web/20090310000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSedraxis%5D+%5BSpecter%5D) 2 [Fatestitcher](https://web.archive.org/web/20090310000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFatestitcher%5D) 1 [Vectis Agents](https://web.archive.org/web/20090310000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVectis%5D+%5BAgents%5D) 1 [Viscera Dragger](https://web.archive.org/web/20090310000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BViscera%5D+%5BDragger%5D) 
-
-##### Sorcery (2)
-
-2 [Wretched Banquet](https://web.archive.org/web/20090310000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWretched%5D+%5BBanquet%5D) 
-
-##### Instant (6)
-
-1 [Unsummon](https://web.archive.org/web/20090310000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUnsummon%5D) 1 [Grixis Charm](https://web.archive.org/web/20090310000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrixis%5D+%5BCharm%5D) 2 [Agony Warp](https://web.archive.org/web/20090310000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAgony%5D+%5BWarp%5D) 1 [Dark Temper](https://web.archive.org/web/20090310000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDark%5D+%5BTemper%5D) 1 [Cancel](https://web.archive.org/web/20090310000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCancel%5D) 
-
-##### Artifact (1)
-
-1 [Relic of Progenitus](https://web.archive.org/web/20090310000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRelic%5D+%5Bof%5D+%5BProgenitus%5D) 
-
-##### Land (17)
-
-1 [Crumbling Necropolis](https://web.archive.org/web/20090310000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrumbling%5D+%5BNecropolis%5D) 2 [Rupture Spire](https://web.archive.org/web/20090310000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRupture%5D+%5BSpire%5D) 2 [Esper Panorama](https://web.archive.org/web/20090310000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEsper%5D+%5BPanorama%5D) 5 [Swamp](https://web.archive.org/web/20090310000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 4 [Island](https://web.archive.org/web/20090310000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 3 [Mountain](https://web.archive.org/web/20090310000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 
-
-40 Cards 
-
-##### Blue (6)
-
-1 [Kathari Screecher](https://web.archive.org/web/20090310000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKathari%5D+%5BScreecher%5D) 1 [Parasitic Strix](https://web.archive.org/web/20090310000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BParasitic%5D+%5BStrix%5D) 2 [Fatestitcher](https://web.archive.org/web/20090310000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFatestitcher%5D) 1 [Unsummon](https://web.archive.org/web/20090310000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUnsummon%5D) 1 [Cancel](https://web.archive.org/web/20090310000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCancel%5D) 
-
-##### Black (5)
-
-1 [Puppet Conjurer](https://web.archive.org/web/20090310000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPuppet%5D+%5BConjurer%5D) 1 [Sedraxis Alchemist](https://web.archive.org/web/20090310000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSedraxis%5D+%5BAlchemist%5D) 1 [Viscera Dragger](https://web.archive.org/web/20090310000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BViscera%5D+%5BDragger%5D) 2 [Wretched Banquet](https://web.archive.org/web/20090310000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWretched%5D+%5BBanquet%5D) 
-
-##### Red (2)
-
-1 [Vithian Stinger](https://web.archive.org/web/20090310000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVithian%5D+%5BStinger%5D) 1 [Dark Temper](https://web.archive.org/web/20090310000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDark%5D+%5BTemper%5D) 
-
-##### Multi colored (9)
-
-1 [Kederekt Creeper](https://web.archive.org/web/20090310000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKederekt%5D+%5BCreeper%5D) 1 [Zombie Outlander](https://web.archive.org/web/20090310000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BZombie%5D+%5BOutlander%5D) 1 [Tidehollow Strix](https://web.archive.org/web/20090310000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTidehollow%5D+%5BStrix%5D) 2 [Sedraxis Specter](https://web.archive.org/web/20090310000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSedraxis%5D+%5BSpecter%5D) 1 [Vectis Agents](https://web.archive.org/web/20090310000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVectis%5D+%5BAgents%5D) 1 [Grixis Charm](https://web.archive.org/web/20090310000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrixis%5D+%5BCharm%5D) 2 [Agony Warp](https://web.archive.org/web/20090310000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAgony%5D+%5BWarp%5D) 
-
-##### Colorless (18)
-
-1 [Crumbling Necropolis](https://web.archive.org/web/20090310000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrumbling%5D+%5BNecropolis%5D) 2 [Rupture Spire](https://web.archive.org/web/20090310000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRupture%5D+%5BSpire%5D) 2 [Esper Panorama](https://web.archive.org/web/20090310000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEsper%5D+%5BPanorama%5D) 5 [Swamp](https://web.archive.org/web/20090310000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 4 [Island](https://web.archive.org/web/20090310000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 3 [Mountain](https://web.archive.org/web/20090310000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 1 [Relic of Progenitus](https://web.archive.org/web/20090310000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRelic%5D+%5Bof%5D+%5BProgenitus%5D) 
-
-40 Cards 
-
-##### 1 (4)
-
-1 [Unsummon](https://web.archive.org/web/20090310000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUnsummon%5D) 2 [Wretched Banquet](https://web.archive.org/web/20090310000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWretched%5D+%5BBanquet%5D) 1 [Relic of Progenitus](https://web.archive.org/web/20090310000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRelic%5D+%5Bof%5D+%5BProgenitus%5D) 
-
-##### 2 (5)
-
-1 [Puppet Conjurer](https://web.archive.org/web/20090310000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPuppet%5D+%5BConjurer%5D) 1 [Zombie Outlander](https://web.archive.org/web/20090310000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BZombie%5D+%5BOutlander%5D) 1 [Tidehollow Strix](https://web.archive.org/web/20090310000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTidehollow%5D+%5BStrix%5D) 2 [Agony Warp](https://web.archive.org/web/20090310000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAgony%5D+%5BWarp%5D) 
-
-##### 3 (10)
-
-1 [Kederekt Creeper](https://web.archive.org/web/20090310000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKederekt%5D+%5BCreeper%5D) 1 [Vithian Stinger](https://web.archive.org/web/20090310000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVithian%5D+%5BStinger%5D) 1 [Sedraxis Alchemist](https://web.archive.org/web/20090310000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSedraxis%5D+%5BAlchemist%5D) 1 [Kathari Screecher](https://web.archive.org/web/20090310000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKathari%5D+%5BScreecher%5D) 1 [Parasitic Strix](https://web.archive.org/web/20090310000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BParasitic%5D+%5BStrix%5D) 2 [Sedraxis Specter](https://web.archive.org/web/20090310000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSedraxis%5D+%5BSpecter%5D) 1 [Grixis Charm](https://web.archive.org/web/20090310000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrixis%5D+%5BCharm%5D) 1 [Dark Temper](https://web.archive.org/web/20090310000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDark%5D+%5BTemper%5D) 1 [Cancel](https://web.archive.org/web/20090310000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCancel%5D) 
-
-##### 4 (3)
-
-2 [Fatestitcher](https://web.archive.org/web/20090310000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFatestitcher%5D) 1 [Viscera Dragger](https://web.archive.org/web/20090310000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BViscera%5D+%5BDragger%5D) 
-
-##### 5 (1)
-
-1 [Vectis Agents](https://web.archive.org/web/20090310000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVectis%5D+%5BAgents%5D) 
-
-23 Cards 
-
-##### Common (31)
-
-2 [Rupture Spire](https://web.archive.org/web/20090310000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRupture%5D+%5BSpire%5D) 2 [Esper Panorama](https://web.archive.org/web/20090310000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEsper%5D+%5BPanorama%5D) 5 [Swamp](https://web.archive.org/web/20090310000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 4 [Island](https://web.archive.org/web/20090310000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 3 [Mountain](https://web.archive.org/web/20090310000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 1 [Kederekt Creeper](https://web.archive.org/web/20090310000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKederekt%5D+%5BCreeper%5D) 1 [Zombie Outlander](https://web.archive.org/web/20090310000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BZombie%5D+%5BOutlander%5D) 1 [Tidehollow Strix](https://web.archive.org/web/20090310000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTidehollow%5D+%5BStrix%5D) 1 [Vithian Stinger](https://web.archive.org/web/20090310000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVithian%5D+%5BStinger%5D) 1 [Sedraxis Alchemist](https://web.archive.org/web/20090310000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSedraxis%5D+%5BAlchemist%5D) 1 [Kathari Screecher](https://web.archive.org/web/20090310000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKathari%5D+%5BScreecher%5D) 1 [Parasitic Strix](https://web.archive.org/web/20090310000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BParasitic%5D+%5BStrix%5D) 1 [Vectis Agents](https://web.archive.org/web/20090310000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVectis%5D+%5BAgents%5D) 1 [Viscera Dragger](https://web.archive.org/web/20090310000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BViscera%5D+%5BDragger%5D) 1 [Unsummon](https://web.archive.org/web/20090310000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUnsummon%5D) 2 [Wretched Banquet](https://web.archive.org/web/20090310000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWretched%5D+%5BBanquet%5D) 1 [Dark Temper](https://web.archive.org/web/20090310000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDark%5D+%5BTemper%5D) 1 [Cancel](https://web.archive.org/web/20090310000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCancel%5D) 1 [Relic of Progenitus](https://web.archive.org/web/20090310000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRelic%5D+%5Bof%5D+%5BProgenitus%5D) 
-
-##### Uncommon (7)
-
-1 [Crumbling Necropolis](https://web.archive.org/web/20090310000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrumbling%5D+%5BNecropolis%5D) 1 [Puppet Conjurer](https://web.archive.org/web/20090310000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPuppet%5D+%5BConjurer%5D) 2 [Fatestitcher](https://web.archive.org/web/20090310000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFatestitcher%5D) 1 [Grixis Charm](https://web.archive.org/web/20090310000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrixis%5D+%5BCharm%5D) 2 [Agony Warp](https://web.archive.org/web/20090310000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAgony%5D+%5BWarp%5D) 
-
-##### Rare (2)
-
-2 [Sedraxis Specter](https://web.archive.org/web/20090310000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSedraxis%5D+%5BSpecter%5D) 
-
-40 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Crumbling+Necropolis)
-
-[Deal Another Hand](https://web.archive.org/web/20090310000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Vithian+Stinger)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Viscera+Dragger)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Kathari+Screecher)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Crumbling+Necropolis)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Agony+Warp)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Rupture+Spire)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-
-a:25:{i:0;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Crumbling Necropolis";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Rupture Spire";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Esper Panorama";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"5";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:5:"Swamp";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Island";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Mountain";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Kederekt Creeper";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Puppet Conjurer";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Zombie Outlander";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Tidehollow Strix";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Vithian Stinger";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Sedraxis Alchemist";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Kathari Screecher";s:22:"field\_card\_image\_front";a:0:{}}}i:13;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Parasitic Strix";s:22:"field\_card\_image\_front";a:0:{}}}i:14;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Sedraxis Specter";s:22:"field\_card\_image\_front";a:0:{}}}i:15;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Fatestitcher";s:22:"field\_card\_image\_front";a:0:{}}}i:16;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Vectis Agents";s:22:"field\_card\_image\_front";a:0:{}}}i:17;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Viscera Dragger";s:22:"field\_card\_image\_front";a:0:{}}}i:18;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Unsummon";s:22:"field\_card\_image\_front";a:0:{}}}i:19;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Wretched Banquet";s:22:"field\_card\_image\_front";a:0:{}}}i:20;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Grixis Charm";s:22:"field\_card\_image\_front";a:0:{}}}i:21;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Agony Warp";s:22:"field\_card\_image\_front";a:0:{}}}i:22;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Dark Temper";s:22:"field\_card\_image\_front";a:0:{}}}i:23;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Cancel";s:22:"field\_card\_image\_front";a:0:{}}}i:24;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Relic of Progenitus";s:22:"field\_card\_image\_front";a:0:{}}}} 
+<section class="archive-deck" data-deck id="bonus_exercise_draft_deck_sideboarded">
+<h2>Bonus Exercise Draft Deck (Sideboarded)</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (40)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (14)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKederekt%5D+%5BCreeper%5D">Kederekt Creeper</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPuppet%5D+%5BConjurer%5D">Puppet Conjurer</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BZombie%5D+%5BOutlander%5D">Zombie Outlander</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTidehollow%5D+%5BStrix%5D">Tidehollow Strix</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVithian%5D+%5BStinger%5D">Vithian Stinger</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSedraxis%5D+%5BAlchemist%5D">Sedraxis Alchemist</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKathari%5D+%5BScreecher%5D">Kathari Screecher</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BParasitic%5D+%5BStrix%5D">Parasitic Strix</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSedraxis%5D+%5BSpecter%5D">Sedraxis Specter</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFatestitcher%5D">Fatestitcher</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVectis%5D+%5BAgents%5D">Vectis Agents</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BViscera%5D+%5BDragger%5D">Viscera Dragger</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (2)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWretched%5D+%5BBanquet%5D">Wretched Banquet</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (6)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUnsummon%5D">Unsummon</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrixis%5D+%5BCharm%5D">Grixis Charm</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAgony%5D+%5BWarp%5D">Agony Warp</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDark%5D+%5BTemper%5D">Dark Temper</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCancel%5D">Cancel</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (1)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRelic%5D+%5Bof%5D+%5BProgenitus%5D">Relic of Progenitus</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (17)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrumbling%5D+%5BNecropolis%5D">Crumbling Necropolis</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRupture%5D+%5BSpire%5D">Rupture Spire</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEsper%5D+%5BPanorama%5D">Esper Panorama</a></li>
+<li data-quantity="5"><span class="archive-deck-quantity">5</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D">Swamp</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D">Island</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D">Mountain</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
   
 

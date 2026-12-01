@@ -902,16 +902,70 @@ As you can see, some card-song connections were amazing, while others were a bit
 
 I love Pink Floyd. They're one of my favorite bands, and the following deck wound up being one of my favorites as well. While picking the decks to showcase here, I was, of course, very subjective. I looked for both how well the deck worked and how well the thematic connections worked, but since most people's decks were excellent on both counts, I fell back on how interesting I thought the deck was. This deck was created by an over-40 player who's been into **Magic** for less than a year. And although it needs more land, it's otherwise great. Check out his fantastic card-song connections, noting that some (like Vengeance) reference the art. In fact, Ron specified the basic lands to use so the pictures match the songs: *Odyssey* mountain #346/350 and *Seventh Edition* plains #344/350.
 
-“The Narrow Way” 
-
-Standard-legal Pink Floyd deck by Ron Wirth
-
-[![View a sample hand of this deck](https://i.ormos.uk/b4/b1/b4b1cd4db83413dd60cb392a5774d1cb699cdbad1c855057956f91e70ab413bc.png)](https://web.archive.org/web/20070908100635/http://www.wizards.com/magic/samplehand.asp?x=mtgcom/daily/mg74&decknum=1) 
-
-  
- 
-
-<table>&#10;        <tbody><tr>&#10;          <td>&#10;            <table>&#10;              <tbody><tr>&#10;                <td colspan="2">&#10;                  <p>Main Deck</p>&#10;                  <p>60 cards&#10;                    </p>&#10;                </td>&#10;              </tr>&#10;              <tr>&#10;                <td>9 &#10;                      <a>Mountain</a> (Alan's Psychedelic Breakfast)<br>9 &#10;                      <a>Plains</a> (Grantchester Meadows)<br><hr>18 lands<br><br><br>3 &#10;                      <a>Goblin Digging Team</a> (Several Species of Small Furry Animals Gathered Together in a Cave and Grooving with a Pict)<br>4 &#10;                      <a>Goblin Machinist</a> (Welcome to the Machine)<br>4 &#10;                      <a>Pitchstone Wall</a> (Another Brick in the Wall, Part 1)<br>4 &#10;                      <a>Reborn Hero</a> (The Hero's Return)<br><hr>15 creatures</td>&#10;                <td>1 &#10;                      <a>Aurification</a> (Another Brick in the Wall, Part 2)<br>3 &#10;                      <a>Burning Wish</a> (Wish You Were Here)<br>2 &#10;                      <a>Ensnaring Bridge</a> (Burning Bridges)<br>3 &#10;                      <a>Fire Diamond</a> (Shine on You Crazy Diamond, Parts I-V)<br>4 &#10;                      <a>Golden Wish</a> (The Gold It's in The…)<br>2 &#10;                      <a>Grafted Skullcap</a> (Brain Damage)<br>3 &#10;                      <a>Marble Diamond</a> (Shine on You Crazy Diamond, Parts VI-IX)<br>3 &#10;                      <a>Recoup</a> (Your Possible Pasts)<br>3 &#10;                      <a>Unquestioned Authority</a> (Mother)<br>3 &#10;                      <a>Vengeful Dreams</a> (The Post War Dream)<br><hr>27 other spells</td>&#10;              </tr>&#10;            </tbody></table>&#10;          </td>&#10;          <td>&#10;            <table>&#10;              <tbody><tr>&#10;                <td>&#10;                  <p>Sideboard</p>&#10;                  <p>&#10;                </p></td>&#10;              </tr>&#10;              <tr>&#10;                <td>1 &#10;                            <a>Aegis of Honor</a> (Take It Back)<br>1 &#10;                            <a>Aurification</a> (Another Brick in the Wall, Part 2)<br>1 &#10;                            <a>Breath of Life</a> (Coming Back to Life)<br>1 &#10;                            <a>Devastating Dreams</a> (The Gunner's Dream)<br>1 &#10;                            <a>Ensnaring Bridge</a> (Burning Bridges)<br>1 &#10;                            <a>Grafted Skullcap</a> (Brain Damage)<br>1 &#10;                            <a>Jayemdae Tome</a> (One of My Turns)<br>1 &#10;                            <a>Price of Glory</a> (Money)<br>1 &#10;                            <a>Pyroclasm</a> (Goodbye Blue Sky)<br>1 &#10;                            <a>Searing Flesh</a> (In the Flesh)<br>1 &#10;                            <a>Solitary Confinement</a> (Is There Anybody Out There?)<br>1 &#10;                            <a>Unquestioned Authority</a> (Mother)<br>1 &#10;                            <a>Vengeance</a> (Careful with That Axe, Eugene)<br>1 &#10;                            <a>Words of War</a> (Keep Talking)<br>1 &#10;                            <a>Wrath of God</a> (The Great Gig in the Sky)<br><hr>15 sideboard cards</td>&#10;              </tr>&#10;            </tbody></table>&#10;          </td>&#10;        </tr>&#10;      </tbody></table>
+<section class="archive-deck" data-deck>
+<h2>“The Narrow Way”</h2>
+<p class="archive-deck-subtitle">Standard-legal Pink Floyd deck by Ron Wirth</p>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>18 lands</h4>
+<ul>
+<li data-quantity="9"><span class="archive-deck-quantity">9</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Mountain">Mountain</a></li>
+<li data-quantity="9"><span class="archive-deck-quantity">9</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Plains">Plains</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>15 creatures</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Goblin+Digging+Team">Goblin Digging Team</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Goblin+Machinist">Goblin Machinist</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Pitchstone+Wall">Pitchstone Wall</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Reborn+Hero">Reborn Hero</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>27 other spells</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Aurification">Aurification</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Burning+Wish">Burning Wish</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Ensnaring+Bridge">Ensnaring Bridge</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Fire+Diamond">Fire Diamond</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Golden+Wish">Golden Wish</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Grafted+Skullcap">Grafted Skullcap</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Marble+Diamond">Marble Diamond</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Recoup">Recoup</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Unquestioned+Authority">Unquestioned Authority</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Vengeful+Dreams">Vengeful Dreams</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (15)</h3>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Aegis+of+Honor">Aegis of Honor</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Aurification">Aurification</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Breath+of+Life">Breath of Life</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Devastating+Dreams">Devastating Dreams</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Ensnaring+Bridge">Ensnaring Bridge</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Grafted+Skullcap">Grafted Skullcap</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Jayemdae+Tome">Jayemdae Tome</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Price+of+Glory">Price of Glory</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Pyroclasm">Pyroclasm</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Searing+Flesh">Searing Flesh</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Solitary+Confinement">Solitary Confinement</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Unquestioned+Authority">Unquestioned Authority</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Vengeance">Vengeance</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Words+of+War">Words of War</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Wrath+of+God">Wrath of God</a></li>
+</ul>
+</div>
+</div>
+</div>
+</section>
 
   
  
@@ -924,16 +978,52 @@ Here's what Ron says about his deck: “The premise of the deck is to establish 
 
 I was surprised by Iron Maiden's popularity, but I shouldn't have been—the band itself is a **Magic** card! The only other submitted bands that share that distinction are the Rolling Stones and Oasis. Alex made sure he used at least one song from each Iron Maiden studio album when constructing this deck.
 
-“The Edge of Darkness” 
-
-Type 1 Iron Maiden deck by Alex Kallend
-
-[![View a sample hand of this deck](https://i.ormos.uk/b4/b1/b4b1cd4db83413dd60cb392a5774d1cb699cdbad1c855057956f91e70ab413bc.png)](https://web.archive.org/web/20070908100749/http://www.wizards.com/magic/samplehand.asp?x=mtgcom/daily/mg74&decknum=2) 
-
-  
- 
-
-<table>&#10;        <tbody><tr>&#10;          <td colspan="3">&#10;            <p>Main Deck</p>&#10;            <p>60 cards&#10;                    </p>&#10;          </td>&#10;        </tr>&#10;        <tr>&#10;          <td>12 &#10;                      <a>Plains</a><br>12 &#10;                      <a>Swamp</a><br><hr>24 lands</td>&#10;          <td>1 &#10;                      <a>Enslaved Horror</a> (Powerslave)<br>2 &#10;                      <a>Exalted Angel</a> (The Angel and the Gambler)<br>3 &#10;                      <a>Expendable Troops</a> (The Trooper)<br>4 &#10;                      <a>Fallen Angel</a> (The Fallen Angel)<br>1 &#10;                      <a>Gloomdrifter</a> (Drifter)<br>4 &#10;                      <a>Highway Robber</a> (The Mercenary)<br>2 &#10;                      <a>Royal Assassin</a> (The Assassin)<br>1 &#10;                      <a>Shambling Swarm</a> (Lord of the Flies)<br>1 &#10;                      <a>Trap Runner</a> (The Loneliness of the Long Distance Runner)<br>2 &#10;                      <a>Weathered Wayfarer</a> (The Nomad)<br><hr>21 creatures</td>&#10;          <td>1 &#10;                      <a>Dirge of Dread</a> (Fear is the Key)<br>2 &#10;                      <a>Insidious Dreams</a> (Infinite Dreams)<br>2 &#10;                      <a>Iron Maiden</a><br>1 &#10;                      <a>Necra Sanctuary</a> (Sanctuary)<br>2 &#10;                      <a>Psychotic Haze</a> (Can I Play with Madness)<br>4 &#10;                      <a>Purgatory</a> (Purgatory)<br>2 &#10;                      <a>Ray of Revelation</a> (Revelations)<br>1 &#10;                      <a>Wrath of God</a> (Judgement of Heaven)<br><hr>15 other spells</td>&#10;        </tr>&#10;      </tbody></table>
+<section class="archive-deck" data-deck>
+<h2>“The Edge of Darkness”</h2>
+<p class="archive-deck-subtitle">Type 1 Iron Maiden deck by Alex Kallend</p>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>24 lands</h4>
+<ul>
+<li data-quantity="12"><span class="archive-deck-quantity">12</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Plains">Plains</a></li>
+<li data-quantity="12"><span class="archive-deck-quantity">12</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Swamp">Swamp</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>21 creatures</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Enslaved+Horror">Enslaved Horror</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Exalted+Angel">Exalted Angel</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Expendable+Troops">Expendable Troops</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Fallen+Angel">Fallen Angel</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Gloomdrifter">Gloomdrifter</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Highway+Robber">Highway Robber</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Royal+Assassin">Royal Assassin</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Shambling+Swarm">Shambling Swarm</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Trap+Runner">Trap Runner</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Weathered+Wayfarer">Weathered Wayfarer</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>15 other spells</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Dirge+of+Dread">Dirge of Dread</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Insidious+Dreams">Insidious Dreams</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Iron+Maiden">Iron Maiden</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Necra+Sanctuary">Necra Sanctuary</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Psychotic+Haze">Psychotic Haze</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Purgatory">Purgatory</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Ray+of+Revelation">Ray of Revelation</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Wrath+of+God">Wrath of God</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
   
  
@@ -944,16 +1034,48 @@ This deck revolves around Purgatory. The main combo is to sacrifice Highway Robb
 
 The decks I picked for both Queen and Metallica are monoblack decks, though they have quite different styles. I'd expect Metallica to provide a vicious, death-filled deck, but Queen's effectiveness at evil surprised me a bit. Check out the nice song-card connections on Chainer's Edict (great art reference), Smother, and Duress.
 
-“The March of the Black Queen” 
-
-Standard-legal Queen deck by Jim Cawlo
-
-[![View a sample hand of this deck](https://i.ormos.uk/b4/b1/b4b1cd4db83413dd60cb392a5774d1cb699cdbad1c855057956f91e70ab413bc.png)](https://web.archive.org/web/20070906013556/http://www.wizards.com/magic/samplehand.asp?x=mtgcom/daily/mg74&decknum=3) 
-
-  
- 
-
-<table>&#10;        <tbody><tr>&#10;          <td colspan="3">&#10;            <p>Main Deck</p>&#10;            <p>60 cards&#10;                    </p>&#10;          </td>&#10;        </tr>&#10;        <tr>&#10;          <td>24 &#10;                      <a>Swamp</a><br><hr>24 lands</td>&#10;          <td>2 &#10;                      <a>Ebonblade Reaper</a> (The Hitman)<br>2 &#10;                      <a>Phage the Untouchable</a> (Death on Two Legs)<br>1 &#10;                      <a>Visara the Dreadful</a> (Killer Queen)<br><hr>5 creatures</td>&#10;          <td>4 &#10;                      <a>Chainer's Edict</a> (Don't Lose Your Head)<br>4 &#10;                      <a>Charcoal Diamond</a> (Bijou)<br>2 &#10;                      <a>Corrupt</a> (Pain Is So Close to Pleasure)<br>1 &#10;                      <a>Cover of Darkness</a> (The Night Comes Down)<br>2 &#10;                      <a>Dark Banishing</a> (Another One Bites the Dust)<br>2 &#10;                      <a>Death Pulse</a> (Sheer Heart Attack)<br>4 &#10;                      <a>Diabolic Tutor</a> (Gimme the Prize)<br>2 &#10;                      <a>Dirge of Dread</a> (Breakthru)<br>4 &#10;                      <a>Duress</a> (Under Pressure)<br>2 &#10;                      <a>Mutilate</a> (All Dead, All Dead)<br>2 &#10;                      <a>Skeletal Scrying</a> (One Vision)<br>2 &#10;                      <a>Smother</a> (You Take My Breath Away)<br><hr>31 other spells</td>&#10;        </tr>&#10;      </tbody></table>
+<section class="archive-deck" data-deck>
+<h2>“The March of the Black Queen”</h2>
+<p class="archive-deck-subtitle">Standard-legal Queen deck by Jim Cawlo</p>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>24 lands</h4>
+<ul>
+<li data-quantity="24"><span class="archive-deck-quantity">24</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Swamp">Swamp</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>5 creatures</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Ebonblade+Reaper">Ebonblade Reaper</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Phage+the+Untouchable">Phage the Untouchable</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Visara+the+Dreadful">Visara the Dreadful</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>31 other spells</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Chainer%27s+Edict">Chainer's Edict</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Charcoal+Diamond">Charcoal Diamond</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Corrupt">Corrupt</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Cover+of+Darkness">Cover of Darkness</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Dark+Banishing">Dark Banishing</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Death+Pulse">Death Pulse</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Diabolic+Tutor">Diabolic Tutor</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Dirge+of+Dread">Dirge of Dread</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Duress">Duress</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Mutilate">Mutilate</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Skeletal+Scrying">Skeletal Scrying</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Smother">Smother</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
   
  
@@ -966,16 +1088,46 @@ Here's the other monoblack deck, and the last of the four most popular bands. Th
 
 This deck includes the one card reference I changed in this whole column. Steven used “Fight Fire with Fire” for Corrupt. Sorry Steven, but that felt too much like a burn spell to me, especially with so many other great choices among Metallica's gloomy oeuvre: “Damage Inc.,” “Killing Time,” “Bleeding Me,” the song I used for the deck title, and the one I eventually substituted for Corrupt.
 
-“Die, Die, My Darling” 
-
-Standard-legal Metallica deck by Steven Powell
-
-[![View a sample hand of this deck](https://i.ormos.uk/b4/b1/b4b1cd4db83413dd60cb392a5774d1cb699cdbad1c855057956f91e70ab413bc.png)](https://web.archive.org/web/20070909121733/http://www.wizards.com/magic/samplehand.asp?x=mtgcom/daily/mg74&decknum=4) 
-
-  
- 
-
-<table>&#10;        <tbody><tr>&#10;          <td colspan="3">&#10;            <p>Main Deck</p>&#10;            <p>60 cards&#10;                    </p>&#10;          </td>&#10;        </tr>&#10;        <tr>&#10;          <td>2 &#10;                      <a>Barren Moor</a> (Wherever I May Roam)<br>2 &#10;                      <a>Cabal Coffers</a> (Fixxxer)<br>20 &#10;                      <a>Swamp</a> (Fuel)<br><hr>24 lands</td>&#10;          <td>4 &#10;                      <a>Dark Supplicant</a> (Sad but True)<br>4 &#10;                      <a>Drinker of Sorrow</a> (Harvester of Sorrow)<br>4 &#10;                      <a>Festering Goblin</a> (Disposable Heroes)<br>4 &#10;                      <a>Rotlung Reanimator</a> (My Friend of Misery)<br>1 &#10;                      <a>Scion of Darkness</a> (The Thing That Should Not Be)<br>4 &#10;                      <a>Shepherd of Rot</a> (The Unforgiven)<br><hr>21 creatures</td>&#10;          <td>2 &#10;                      <a>Corrupt</a> (To Live is to Die)<br>4 &#10;                      <a>Diabolic Tutor</a> (Seek and Destroy)<br>3 &#10;                      <a>Mutilate</a> (Creeping Death)<br>2 &#10;                      <a>Oversold Cemetery</a> (The Memory Remains)<br>4 &#10;                      <a>Smother</a> (Don't Tread on Me)<br><hr>15 other spells</td>&#10;        </tr>&#10;      </tbody></table>
+<section class="archive-deck" data-deck>
+<h2>“Die, Die, My Darling”</h2>
+<p class="archive-deck-subtitle">Standard-legal Metallica deck by Steven Powell</p>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>24 lands</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Barren+Moor">Barren Moor</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Cabal+Coffers">Cabal Coffers</a></li>
+<li data-quantity="20"><span class="archive-deck-quantity">20</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Swamp">Swamp</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>21 creatures</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Dark+Supplicant">Dark Supplicant</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Drinker+of+Sorrow">Drinker of Sorrow</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Festering+Goblin">Festering Goblin</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Rotlung+Reanimator">Rotlung Reanimator</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Scion+of+Darkness">Scion of Darkness</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Shepherd+of+Rot">Shepherd of Rot</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>15 other spells</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Corrupt">Corrupt</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Diabolic+Tutor">Diabolic Tutor</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Mutilate">Mutilate</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Oversold+Cemetery">Oversold Cemetery</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Smother">Smother</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
   
  
@@ -986,16 +1138,51 @@ Steven's card-song connections are a little more conceptual, which is cool. For 
 
 A few people were adventuresome enough to base their decks not on the song titles of a band, but on the lyrics of a song. The “Stairway to Heaven” and “Bohemian Rhapsody” decks were very cool, but I was especially struck by BlackDiamondDragon's deck based on the emphatic anti-bigotry song “The Power of Equality” by the Red Hot Chili Peppers. The deck as a whole is thematic to the song because it's dedicated to preventing combat (although I don't know how the Peppers feel about pinging your opponent to death).
 
-The Power of Equality 
-
-Type 1 Red Hot Chili Peppers deck by BlackDiamondDragon
-
-[![View a sample hand of this deck](https://i.ormos.uk/b4/b1/b4b1cd4db83413dd60cb392a5774d1cb699cdbad1c855057956f91e70ab413bc.png)](https://web.archive.org/web/20070904151325/http://www.wizards.com/magic/samplehand.asp?x=mtgcom/daily/mg74&decknum=5) 
-
-  
- 
-
-<table>&#10;        <tbody><tr>&#10;          <td colspan="3">&#10;            <p>Main Deck</p>&#10;            <p>60 cards&#10;                    </p>&#10;          </td>&#10;        </tr>&#10;        <tr>&#10;          <td>1 &#10;                      <a>Glacial Chasm</a> (Giving up blood/Just to exist)<br>7 &#10;                      <a>Mountain</a><br>7 &#10;                      <a>Plains</a><br>7 &#10;                      <a>Swamp</a><br><hr>22 lands</td>&#10;          <td>4 &#10;                      <a>Goblin Sharpshooter</a> (Count ‘em off quick)<br>1 &#10;                      <a>Orim, Samite Healer</a> (People in pain/I do not dig it)<br>4 &#10;                      <a>Peacekeeper</a> (My name is peace/This is my hour/Can I get/Just a little bit of power)<br>3 &#10;                      <a>Witch Hunter</a> (I've got my Public Enemy)<br><hr>12 creatures</td>&#10;          <td>1 &#10;                      <a>Balance</a> (The Power of Equality)<br>3 &#10;                      <a>Bend or Break</a> (But I'll break before I bend)<br>1 &#10;                      <a>Fervent Charge</a> (Red black or white/This is my fight)<br>4 &#10;                      <a>Hatred</a> (Blackest anger)<br>1 &#10;                      <a>Misery Charm</a> (Misery is not my friend)<br>2 &#10;                      <a>Pox</a> (Little Piccadilly sickness)<br>2 &#10;                      <a>Seeker</a> (Whitest fear)<br>2 &#10;                      <a>Temporary Insanity</a> (What I see is insanity)<br>2 &#10;                      <a>Winds of Change</a> (Dealing with the hand/That I've been dealt)<br>4 &#10;                      <a>Winter Orb</a> (Sitting in the grip/Of a killing fist)<br>4 &#10;                      <a>Zombify</a> (Whatever happened to humanity)<br><hr>26 other spells</td>&#10;        </tr>&#10;      </tbody></table>
+<section class="archive-deck" data-deck>
+<h2>The Power of Equality</h2>
+<p class="archive-deck-subtitle">Type 1 Red Hot Chili Peppers deck by BlackDiamondDragon</p>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>22 lands</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Glacial+Chasm">Glacial Chasm</a></li>
+<li data-quantity="7"><span class="archive-deck-quantity">7</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Mountain">Mountain</a></li>
+<li data-quantity="7"><span class="archive-deck-quantity">7</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Plains">Plains</a></li>
+<li data-quantity="7"><span class="archive-deck-quantity">7</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Swamp">Swamp</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>12 creatures</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Goblin+Sharpshooter">Goblin Sharpshooter</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Orim%2C+Samite+Healer">Orim, Samite Healer</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Peacekeeper">Peacekeeper</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Witch+Hunter">Witch Hunter</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>26 other spells</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Balance">Balance</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Bend+or+Break">Bend or Break</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Fervent+Charge">Fervent Charge</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Hatred">Hatred</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Misery+Charm">Misery Charm</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Pox">Pox</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Seeker">Seeker</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Temporary+Insanity">Temporary Insanity</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Winds+of+Change">Winds of Change</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Winter+Orb">Winter Orb</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Zombify">Zombify</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
   
  

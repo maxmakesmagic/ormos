@@ -68,1251 +68,1607 @@ See the draft viewer for this event [here](https://web.archive.org/web/201406190
 
 ## Decklists
 
-#### Diem4x (4-0)
-
-##### Modern Daily #7190551 on 06/18/2014
-
-[![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)](https://web.archive.org/web/20140619000000/http://magic.wizards.com/ja/decklist/deck-list-78a450e4aedb62750b27b9679f17558f.txt?n=Diem4x%20%284-0%29)
-
-[デッキリスト](#none)[データ](#none)[サンプル手札](#none)
-
-ソート順： 
-
-##### クリーチャー (4)
-
-4 [Birds of Paradise](https://web.archive.org/web/20140619000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Birds%2Bof%2BParadise)
-
-##### 土地 (4)
-
-3 [Forest](https://web.archive.org/web/20140619000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Forest)1 [Swamp](https://web.archive.org/web/20140619000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Swamp)
-
-##### ALTRI (52)
-
-3 Gavony Township1 Godless Shrine1 Marsh Flats3 Misty Rainforest2 Overgrown Tomb4 Razorverge Thicket1 Temple Garden4 Verdant Catacombs1 Archangel of Thune1 Eternal Witness1 Harmonic Sliver1 Kitchen Finks1 Linvala, Keeper of Silence1 Murderous Redcap2 Noble Hierarch1 Orzhov Pontiff1 Restoration Angel1 Reveillark1 Scavenging Ooze1 Shriekmaw1 Sin Collector1 Spellskite1 Spike Feeder3 Voice of Resurgence2 Wall of Roots3 Abrupt Decay4 Birthing Pod2 Chord of Calling3 Thoughtseize
-
-60 Cards
-
-##### Sideboard (15)
-
-1 Linvala, Keeper of Silence1 Orzhov Pontiff1 Thoughtseize1 Aven Mindcensor2 Creeping Corrosion2 Dismember1 Eidolon of Rhetoric1 Entomber Exarch2 Lingering Souls2 Path to Exile1 Qasali Pridemage
-
-##### 緑 (4)
-
-4 [Birds of Paradise](https://web.archive.org/web/20140619000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Birds%2Bof%2BParadise)
-
-##### 無色 (71)
-
-3 [Forest](https://web.archive.org/web/20140619000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Forest)3 Gavony Township1 Godless Shrine1 Marsh Flats3 Misty Rainforest2 Overgrown Tomb4 Razorverge Thicket1 [Swamp](https://web.archive.org/web/20140619000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Swamp)1 Temple Garden4 Verdant Catacombs1 Archangel of Thune1 Eternal Witness1 Harmonic Sliver1 Kitchen Finks2 Linvala, Keeper of Silence1 Murderous Redcap2 Noble Hierarch2 Orzhov Pontiff1 Restoration Angel1 Reveillark1 Scavenging Ooze1 Shriekmaw1 Sin Collector1 Spellskite1 Spike Feeder3 Voice of Resurgence2 Wall of Roots3 Abrupt Decay4 Birthing Pod2 Chord of Calling4 Thoughtseize1 Aven Mindcensor2 Creeping Corrosion2 Dismember1 Eidolon of Rhetoric1 Entomber Exarch2 Lingering Souls2 Path to Exile1 Qasali Pridemage
-
-75 Cards
-
-##### (67)
-
-3 Gavony Township1 Godless Shrine1 Marsh Flats3 Misty Rainforest2 Overgrown Tomb4 Razorverge Thicket1 Temple Garden4 Verdant Catacombs1 Archangel of Thune1 Eternal Witness1 Harmonic Sliver1 Kitchen Finks2 Linvala, Keeper of Silence1 Murderous Redcap2 Noble Hierarch2 Orzhov Pontiff1 Restoration Angel1 Reveillark1 Scavenging Ooze1 Shriekmaw1 Sin Collector1 Spellskite1 Spike Feeder3 Voice of Resurgence2 Wall of Roots3 Abrupt Decay4 Birthing Pod2 Chord of Calling4 Thoughtseize1 Aven Mindcensor2 Creeping Corrosion2 Dismember1 Eidolon of Rhetoric1 Entomber Exarch2 Lingering Souls2 Path to Exile1 Qasali Pridemage
-
-##### 1 (4)
-
-4 [Birds of Paradise](https://web.archive.org/web/20140619000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Birds%2Bof%2BParadise)
-
-71 Cards
-
-##### コモン (71)
-
-3 [Forest](https://web.archive.org/web/20140619000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Forest)3 Gavony Township1 Godless Shrine1 Marsh Flats3 Misty Rainforest2 Overgrown Tomb4 Razorverge Thicket1 [Swamp](https://web.archive.org/web/20140619000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Swamp)1 Temple Garden4 Verdant Catacombs1 Archangel of Thune1 Eternal Witness1 Harmonic Sliver1 Kitchen Finks2 Linvala, Keeper of Silence1 Murderous Redcap2 Noble Hierarch2 Orzhov Pontiff1 Restoration Angel1 Reveillark1 Scavenging Ooze1 Shriekmaw1 Sin Collector1 Spellskite1 Spike Feeder3 Voice of Resurgence2 Wall of Roots3 Abrupt Decay4 Birthing Pod2 Chord of Calling4 Thoughtseize1 Aven Mindcensor2 Creeping Corrosion2 Dismember1 Eidolon of Rhetoric1 Entomber Exarch2 Lingering Souls2 Path to Exile1 Qasali Pridemage
-
-##### レア (4)
-
-4 [Birds of Paradise](https://web.archive.org/web/20140619000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Birds%2Bof%2BParadise)
-
-75 Cards
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-
-[手札を引き直す](https://web.archive.org/web/20140619000000/http://magic.wizards.com/ja)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Birds+of+Paradise)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Birds+of+Paradise)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Birds+of+Paradise)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-
-#### Hocking (4-0)
-
-##### Modern Daily #7190551 on 06/18/2014
-
-[![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)](https://web.archive.org/web/20140619000000/http://magic.wizards.com/en/decklist/deck-list-506f800c1eeeca30d4c3e937421e4169.txt?n=Hocking%20%284-0%29)
-
-[デッキリスト](#none)[データ](#none)[サンプル手札](#none)
-
-Sort by: 
-
-##### 他 (60)
-
-19 Mountain4 Eidolon of the Great Revel4 Goblin Guide4 Hellspark Elemental2 Spark Elemental4 Flames of the Blood Hand4 Lava Spike4 Lightning Bolt4 Rift Bolt4 Searing Blaze3 Shard Volley4 Skullcrack
-
-60 Cards
-
-##### Sideboard (15)
-
-3 Combust3 Dragon's Claw2 Molten Rain3 Relic of Progenitus4 Shattering Spree
-
-##### 無色 (75)
-
-19 Mountain4 Eidolon of the Great Revel4 Goblin Guide4 Hellspark Elemental2 Spark Elemental4 Flames of the Blood Hand4 Lava Spike4 Lightning Bolt4 Rift Bolt4 Searing Blaze3 Shard Volley4 Skullcrack3 Combust3 Dragon's Claw2 Molten Rain3 Relic of Progenitus4 Shattering Spree
-
-75 Cards
-
-##### (75)
-
-19 Mountain4 Eidolon of the Great Revel4 Goblin Guide4 Hellspark Elemental2 Spark Elemental4 Flames of the Blood Hand4 Lava Spike4 Lightning Bolt4 Rift Bolt4 Searing Blaze3 Shard Volley4 Skullcrack3 Combust3 Dragon's Claw2 Molten Rain3 Relic of Progenitus4 Shattering Spree
-
-75 Cards
-
-##### コモン (75)
-
-19 Mountain4 Eidolon of the Great Revel4 Goblin Guide4 Hellspark Elemental2 Spark Elemental4 Flames of the Blood Hand4 Lava Spike4 Lightning Bolt4 Rift Bolt4 Searing Blaze3 Shard Volley4 Skullcrack3 Combust3 Dragon's Claw2 Molten Rain3 Relic of Progenitus4 Shattering Spree
-
-75 Cards
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-
-[手札を引き直す](https://web.archive.org/web/20140619000000/http://magic.wizards.com/ja)
-
-#### Landstar (4-0)
-
-##### Modern Daily #7190551 on 06/18/2014
-
-[![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)](https://web.archive.org/web/20140619000000/http://magic.wizards.com/ja/decklist/deck-list-d12d9bd1a59546f11992cf5211dcf9ba.txt?n=Landstar%20%284-0%29)
-
-[デッキリスト](#none)[データ](#none)[サンプル手札](#none)
-
-ソート順： 
-
-##### 他 (60)
-
-1 Eye of Ugin2 Forest2 Ghost Quarter4 Stomping Ground4 Urza's Mine4 Urza's Power Plant4 Urza's Tower1 Emrakul, the Aeons Torn3 Wurmcoil Engine4 Ancient Stirrings4 Chromatic Sphere4 Chromatic Star4 Expedition Map4 Karn Liberated4 Oblivion Stone4 Pyroclasm3 Relic of Progenitus4 Sylvan Scrying
-
-60 Cards
-
-##### Sideboard (15)
-
-1 Wurmcoil Engine1 Boil1 Combust1 Crucible of Worlds3 Defense Grid1 Dismember3 Nature's Claim3 Torpor Orb1 Vandalblast
-
-##### 無色 (75)
-
-1 Eye of Ugin2 Forest2 Ghost Quarter4 Stomping Ground4 Urza's Mine4 Urza's Power Plant4 Urza's Tower1 Emrakul, the Aeons Torn4 Wurmcoil Engine4 Ancient Stirrings4 Chromatic Sphere4 Chromatic Star4 Expedition Map4 Karn Liberated4 Oblivion Stone4 Pyroclasm3 Relic of Progenitus4 Sylvan Scrying1 Boil1 Combust1 Crucible of Worlds3 Defense Grid1 Dismember3 Nature's Claim3 Torpor Orb1 Vandalblast
-
-75 Cards
-
-##### (75)
-
-1 Eye of Ugin2 Forest2 Ghost Quarter4 Stomping Ground4 Urza's Mine4 Urza's Power Plant4 Urza's Tower1 Emrakul, the Aeons Torn4 Wurmcoil Engine4 Ancient Stirrings4 Chromatic Sphere4 Chromatic Star4 Expedition Map4 Karn Liberated4 Oblivion Stone4 Pyroclasm3 Relic of Progenitus4 Sylvan Scrying1 Boil1 Combust1 Crucible of Worlds3 Defense Grid1 Dismember3 Nature's Claim3 Torpor Orb1 Vandalblast
-
-75 Cards
-
-##### コモン (75)
-
-1 Eye of Ugin2 Forest2 Ghost Quarter4 Stomping Ground4 Urza's Mine4 Urza's Power Plant4 Urza's Tower1 Emrakul, the Aeons Torn4 Wurmcoil Engine4 Ancient Stirrings4 Chromatic Sphere4 Chromatic Star4 Expedition Map4 Karn Liberated4 Oblivion Stone4 Pyroclasm3 Relic of Progenitus4 Sylvan Scrying1 Boil1 Combust1 Crucible of Worlds3 Defense Grid1 Dismember3 Nature's Claim3 Torpor Orb1 Vandalblast
-
-75 Cards
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Eye+of+Ugin)
-
-[手札を引き直す](https://web.archive.org/web/20140619000000/http://magic.wizards.com/ja)
-
-#### F8iscruel (4-0)
-
-##### Modern Daily #7190551 on 06/18/2014
-
-[![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)](https://web.archive.org/web/20140619000000/http://magic.wizards.com/en/decklist/deck-list-f1ddb9e288e45c6f3e3dfea0b6e22d8b.txt?n=F8iscruel%20%284-0%29)
-
-[デッキリスト](#none)[データ](#none)[サンプル手札](#none)
-
-Sort by: 
-
-##### 他 (60)
-
-4 Blinkmoth Nexus4 Darksteel Citadel4 Glimmervoid4 Inkmoth Nexus4 Arcbound Ravager1 Etched Champion1 Master of Etherium2 Memnite4 Ornithopter4 Signal Pest1 Spellskite3 Steel Overseer4 Vault Skirge4 Cranial Plating4 Galvanic Blast4 Mox Opal4 Springleaf Drum3 Thoughtcast1 Welding Jar
-
-60 Cards
-
-##### Sideboard (15)
-
-2 Etched Champion1 Spellskite2 Ancient Grudge1 Grafdigger's Cage1 Ray of Revelation1 Relic of Progenitus2 Spell Pierce3 Thoughtseize1 Torpor Orb1 Whipflare
-
-##### 無色 (75)
-
-4 Blinkmoth Nexus4 Darksteel Citadel4 Glimmervoid4 Inkmoth Nexus4 Arcbound Ravager3 Etched Champion1 Master of Etherium2 Memnite4 Ornithopter4 Signal Pest2 Spellskite3 Steel Overseer4 Vault Skirge4 Cranial Plating4 Galvanic Blast4 Mox Opal4 Springleaf Drum3 Thoughtcast1 Welding Jar2 Ancient Grudge1 Grafdigger's Cage1 Ray of Revelation1 Relic of Progenitus2 Spell Pierce3 Thoughtseize1 Torpor Orb1 Whipflare
-
-75 Cards
-
-##### (75)
-
-4 Blinkmoth Nexus4 Darksteel Citadel4 Glimmervoid4 Inkmoth Nexus4 Arcbound Ravager3 Etched Champion1 Master of Etherium2 Memnite4 Ornithopter4 Signal Pest2 Spellskite3 Steel Overseer4 Vault Skirge4 Cranial Plating4 Galvanic Blast4 Mox Opal4 Springleaf Drum3 Thoughtcast1 Welding Jar2 Ancient Grudge1 Grafdigger's Cage1 Ray of Revelation1 Relic of Progenitus2 Spell Pierce3 Thoughtseize1 Torpor Orb1 Whipflare
-
-75 Cards
-
-##### コモン (75)
-
-4 Blinkmoth Nexus4 Darksteel Citadel4 Glimmervoid4 Inkmoth Nexus4 Arcbound Ravager3 Etched Champion1 Master of Etherium2 Memnite4 Ornithopter4 Signal Pest2 Spellskite3 Steel Overseer4 Vault Skirge4 Cranial Plating4 Galvanic Blast4 Mox Opal4 Springleaf Drum3 Thoughtcast1 Welding Jar2 Ancient Grudge1 Grafdigger's Cage1 Ray of Revelation1 Relic of Progenitus2 Spell Pierce3 Thoughtseize1 Torpor Orb1 Whipflare
-
-75 Cards
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Blinkmoth+Nexus)
-
-[手札を引き直す](https://web.archive.org/web/20140619000000/http://magic.wizards.com/ja)
-
-#### JoeSlayer (4-0)
-
-##### Modern Daily #7190551 on 06/18/2014
-
-[![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)](https://web.archive.org/web/20140619000000/http://magic.wizards.com/ja/decklist/deck-list-d39270c7142b60fc9933215cb73d356a.txt?n=JoeSlayer%20%284-0%29)
-
-[デッキリスト](#none)[データ](#none)[サンプル手札](#none)
-
-ソート順： 
-
-##### 他 (60)
-
-1 Boros Garrison1 Cavern of Souls1 Forest3 Gemstone Mine1 Golgari Rot Farm3 Gruul Turf1 Kabira Crossroads1 Khalni Garden1 Selesnya Sanctuary4 Simic Growth Chamber1 Slayers' Stronghold1 Sunhome, Fortress of the Legion1 Temple of Mystery3 Tendo Ice Bridge3 Tolaria West1 Vesuva3 Azusa, Lost but Seeking4 Primeval Titan4 Amulet of Vigor4 Ancient Stirrings3 Hive Mind2 Pact of Negation4 Serum Visions1 Slaughter Pact4 Summer Bloom4 Summoner's Pact
-
-60 Cards
-
-##### Sideboard (15)
-
-1 Damping Matrix1 Engineered Explosives3 Eternal Witness1 Ghost Quarter1 Grafdigger's Cage1 Pithing Needle2 Pyroclasm3 Seal of Primordium2 Stony Silence
-
-##### 無色 (75)
-
-1 Boros Garrison1 Cavern of Souls1 Forest3 Gemstone Mine1 Golgari Rot Farm3 Gruul Turf1 Kabira Crossroads1 Khalni Garden1 Selesnya Sanctuary4 Simic Growth Chamber1 Slayers' Stronghold1 Sunhome, Fortress of the Legion1 Temple of Mystery3 Tendo Ice Bridge3 Tolaria West1 Vesuva3 Azusa, Lost but Seeking4 Primeval Titan4 Amulet of Vigor4 Ancient Stirrings3 Hive Mind2 Pact of Negation4 Serum Visions1 Slaughter Pact4 Summer Bloom4 Summoner's Pact1 Damping Matrix1 Engineered Explosives3 Eternal Witness1 Ghost Quarter1 Grafdigger's Cage1 Pithing Needle2 Pyroclasm3 Seal of Primordium2 Stony Silence
-
-75 Cards
-
-##### (75)
-
-1 Boros Garrison1 Cavern of Souls1 Forest3 Gemstone Mine1 Golgari Rot Farm3 Gruul Turf1 Kabira Crossroads1 Khalni Garden1 Selesnya Sanctuary4 Simic Growth Chamber1 Slayers' Stronghold1 Sunhome, Fortress of the Legion1 Temple of Mystery3 Tendo Ice Bridge3 Tolaria West1 Vesuva3 Azusa, Lost but Seeking4 Primeval Titan4 Amulet of Vigor4 Ancient Stirrings3 Hive Mind2 Pact of Negation4 Serum Visions1 Slaughter Pact4 Summer Bloom4 Summoner's Pact1 Damping Matrix1 Engineered Explosives3 Eternal Witness1 Ghost Quarter1 Grafdigger's Cage1 Pithing Needle2 Pyroclasm3 Seal of Primordium2 Stony Silence
-
-75 Cards
-
-##### コモン (75)
-
-1 Boros Garrison1 Cavern of Souls1 Forest3 Gemstone Mine1 Golgari Rot Farm3 Gruul Turf1 Kabira Crossroads1 Khalni Garden1 Selesnya Sanctuary4 Simic Growth Chamber1 Slayers' Stronghold1 Sunhome, Fortress of the Legion1 Temple of Mystery3 Tendo Ice Bridge3 Tolaria West1 Vesuva3 Azusa, Lost but Seeking4 Primeval Titan4 Amulet of Vigor4 Ancient Stirrings3 Hive Mind2 Pact of Negation4 Serum Visions1 Slaughter Pact4 Summer Bloom4 Summoner's Pact1 Damping Matrix1 Engineered Explosives3 Eternal Witness1 Ghost Quarter1 Grafdigger's Cage1 Pithing Needle2 Pyroclasm3 Seal of Primordium2 Stony Silence
-
-75 Cards
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Boros+Garrison)
-
-[手札を引き直す](https://web.archive.org/web/20140619000000/http://magic.wizards.com/ja)
-
-#### rastaf (4-0)
-
-##### Modern Daily #7190551 on 06/18/2014
-
-[![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)](https://web.archive.org/web/20140619000000/http://magic.wizards.com/ja/decklist/deck-list-7a9b54129c9aed63db05fb142e895445.txt?n=rastaf%20%284-0%29)
-
-[デッキリスト](#none)[データ](#none)[サンプル手札](#none)
-
-ソート順： 
-
-##### 他 (60)
-
-1 Breeding Pool1 Cascade Bluffs1 Flooded Grove3 Forest1 Halimar Depths3 Island2 Misty Rainforest2 Mountain4 Steam Vents4 Stomping Ground2 Valakut, the Molten Pinnacle4 Sakura-Tribe Elder3 Snapcaster Mage3 Cryptic Command2 Electrolyze1 Farseek3 Izzet Charm4 Remand1 Repeal4 Scapeshift4 Search for Tomorrow4 Serum Visions3 Telling Time
-
-60 Cards
-
-##### Sideboard (15)
-
-2 Ancient Grudge2 Anger of the Gods1 Batterskull1 Engineered Explosives2 Obstinate Baloth2 Relic of Progenitus1 Spellskite2 Swan Song2 Vendilion Clique
-
-##### 無色 (75)
-
-1 Breeding Pool1 Cascade Bluffs1 Flooded Grove3 Forest1 Halimar Depths3 Island2 Misty Rainforest2 Mountain4 Steam Vents4 Stomping Ground2 Valakut, the Molten Pinnacle4 Sakura-Tribe Elder3 Snapcaster Mage3 Cryptic Command2 Electrolyze1 Farseek3 Izzet Charm4 Remand1 Repeal4 Scapeshift4 Search for Tomorrow4 Serum Visions3 Telling Time2 Ancient Grudge2 Anger of the Gods1 Batterskull1 Engineered Explosives2 Obstinate Baloth2 Relic of Progenitus1 Spellskite2 Swan Song2 Vendilion Clique
-
-75 Cards
-
-##### (75)
-
-1 Breeding Pool1 Cascade Bluffs1 Flooded Grove3 Forest1 Halimar Depths3 Island2 Misty Rainforest2 Mountain4 Steam Vents4 Stomping Ground2 Valakut, the Molten Pinnacle4 Sakura-Tribe Elder3 Snapcaster Mage3 Cryptic Command2 Electrolyze1 Farseek3 Izzet Charm4 Remand1 Repeal4 Scapeshift4 Search for Tomorrow4 Serum Visions3 Telling Time2 Ancient Grudge2 Anger of the Gods1 Batterskull1 Engineered Explosives2 Obstinate Baloth2 Relic of Progenitus1 Spellskite2 Swan Song2 Vendilion Clique
-
-75 Cards
-
-##### コモン (75)
-
-1 Breeding Pool1 Cascade Bluffs1 Flooded Grove3 Forest1 Halimar Depths3 Island2 Misty Rainforest2 Mountain4 Steam Vents4 Stomping Ground2 Valakut, the Molten Pinnacle4 Sakura-Tribe Elder3 Snapcaster Mage3 Cryptic Command2 Electrolyze1 Farseek3 Izzet Charm4 Remand1 Repeal4 Scapeshift4 Search for Tomorrow4 Serum Visions3 Telling Time2 Ancient Grudge2 Anger of the Gods1 Batterskull1 Engineered Explosives2 Obstinate Baloth2 Relic of Progenitus1 Spellskite2 Swan Song2 Vendilion Clique
-
-75 Cards
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Breeding+Pool)
-
-[手札を引き直す](https://web.archive.org/web/20140619000000/http://magic.wizards.com/ja)
-
-#### \_ToW (3-1)
-
-##### Modern Daily #7190551 on 06/18/2014
-
-[![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)](https://web.archive.org/web/20140619000000/http://magic.wizards.com/ja/decklist/deck-list-828a04ebbf13a23d5ef0a1dc679379d8.txt?n=_ToW%20%283-1%29)
-
-[デッキリスト](#none)[データ](#none)[サンプル手札](#none)
-
-ソート順： 
-
-##### 他 (60)
-
-5 Island3 Misty Rainforest1 Mountain4 Scalding Tarn3 Steam Vents3 Sulfur Falls4 Delver of Secrets2 Grim Lavamancer4 Snapcaster Mage4 Young Pyromancer1 Electrolyze4 Gitaxian Probe4 Lightning Bolt4 Mana Leak2 Pillar of Flame2 Remand4 Serum Visions1 Spell Pierce2 Spell Snare1 Sword of Fire and Ice2 Vapor Snag
-
-60 Cards
-
-##### Sideboard (15)
-
-2 Combust2 Counterflux1 Dispel1 Izzet Staticaster3 Molten Rain1 Negate2 Relic of Progenitus2 Shatterstorm1 Twisted Image
-
-##### 無色 (75)
-
-5 Island3 Misty Rainforest1 Mountain4 Scalding Tarn3 Steam Vents3 Sulfur Falls4 Delver of Secrets2 Grim Lavamancer4 Snapcaster Mage4 Young Pyromancer1 Electrolyze4 Gitaxian Probe4 Lightning Bolt4 Mana Leak2 Pillar of Flame2 Remand4 Serum Visions1 Spell Pierce2 Spell Snare1 Sword of Fire and Ice2 Vapor Snag2 Combust2 Counterflux1 Dispel1 Izzet Staticaster3 Molten Rain1 Negate2 Relic of Progenitus2 Shatterstorm1 Twisted Image
-
-75 Cards
-
-##### (75)
-
-5 Island3 Misty Rainforest1 Mountain4 Scalding Tarn3 Steam Vents3 Sulfur Falls4 Delver of Secrets2 Grim Lavamancer4 Snapcaster Mage4 Young Pyromancer1 Electrolyze4 Gitaxian Probe4 Lightning Bolt4 Mana Leak2 Pillar of Flame2 Remand4 Serum Visions1 Spell Pierce2 Spell Snare1 Sword of Fire and Ice2 Vapor Snag2 Combust2 Counterflux1 Dispel1 Izzet Staticaster3 Molten Rain1 Negate2 Relic of Progenitus2 Shatterstorm1 Twisted Image
-
-75 Cards
-
-##### コモン (75)
-
-5 Island3 Misty Rainforest1 Mountain4 Scalding Tarn3 Steam Vents3 Sulfur Falls4 Delver of Secrets2 Grim Lavamancer4 Snapcaster Mage4 Young Pyromancer1 Electrolyze4 Gitaxian Probe4 Lightning Bolt4 Mana Leak2 Pillar of Flame2 Remand4 Serum Visions1 Spell Pierce2 Spell Snare1 Sword of Fire and Ice2 Vapor Snag2 Combust2 Counterflux1 Dispel1 Izzet Staticaster3 Molten Rain1 Negate2 Relic of Progenitus2 Shatterstorm1 Twisted Image
-
-75 Cards
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-
-[手札を引き直す](https://web.archive.org/web/20140619000000/http://magic.wizards.com/ja)
-
-#### Blind\_Kid (3-1)
-
-##### Modern Daily #7190551 on 06/18/2014
-
-[![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)](https://web.archive.org/web/20140619000000/http://magic.wizards.com/en/decklist/deck-list-be0b505b44adcf64882b64f573570878.txt?n=Blind_Kid%20%283-1%29)
-
-[デッキリスト](#none)[データ](#none)[サンプル手札](#none)
-
-Sort by: 
-
-##### 他 (60)
-
-20 Mountain4 Goblin Guide4 Hellspark Elemental4 Spark Elemental4 Flames of the Blood Hand4 Lava Spike4 Lightning Bolt4 Rift Bolt4 Searing Blaze4 Shard Volley4 Skullcrack
-
-60 Cards
-
-##### Sideboard (15)
-
-2 Aura Barbs3 Combust2 Relic of Progenitus2 Satyr Firedancer3 Searing Blood3 Smash to Smithereens
-
-##### 無色 (75)
-
-20 Mountain4 Goblin Guide4 Hellspark Elemental4 Spark Elemental4 Flames of the Blood Hand4 Lava Spike4 Lightning Bolt4 Rift Bolt4 Searing Blaze4 Shard Volley4 Skullcrack2 Aura Barbs3 Combust2 Relic of Progenitus2 Satyr Firedancer3 Searing Blood3 Smash to Smithereens
-
-75 Cards
-
-##### (75)
-
-20 Mountain4 Goblin Guide4 Hellspark Elemental4 Spark Elemental4 Flames of the Blood Hand4 Lava Spike4 Lightning Bolt4 Rift Bolt4 Searing Blaze4 Shard Volley4 Skullcrack2 Aura Barbs3 Combust2 Relic of Progenitus2 Satyr Firedancer3 Searing Blood3 Smash to Smithereens
-
-75 Cards
-
-##### コモン (75)
-
-20 Mountain4 Goblin Guide4 Hellspark Elemental4 Spark Elemental4 Flames of the Blood Hand4 Lava Spike4 Lightning Bolt4 Rift Bolt4 Searing Blaze4 Shard Volley4 Skullcrack2 Aura Barbs3 Combust2 Relic of Progenitus2 Satyr Firedancer3 Searing Blood3 Smash to Smithereens
-
-75 Cards
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-
-[手札を引き直す](https://web.archive.org/web/20140619000000/http://magic.wizards.com/ja)
-
-#### bweezy (3-1)
-
-##### Modern Daily #7190551 on 06/18/2014
-
-[![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)](https://web.archive.org/web/20140619000000/http://magic.wizards.com/ja/decklist/deck-list-a470974632d30c6c37d9723d48cccb06.txt?n=bweezy%20%283-1%29)
-
-[デッキリスト](#none)[データ](#none)[サンプル手札](#none)
-
-ソート順： 
-
-##### 他 (60)
-
-4 Celestial Colonnade4 Hallowed Fountain3 Island2 Marsh Flats3 Misty Rainforest1 Plains2 Scalding Tarn4 Tectonic Edge2 Watery Grave3 Blade Splicer3 Restoration Angel4 Snapcaster Mage2 Vendilion Clique3 Cryptic Command1 Gitaxian Probe3 Lingering Souls3 Mana Leak4 Path to Exile1 Remand4 Serum Visions2 Spell Snare1 Sunlance1 Twisted Image
-
-60 Cards
-
-##### Sideboard (15)
-
-2 Aven Mindcensor2 Batterskull1 Disenchant2 Meddling Mage2 Relic of Progenitus2 Stony Silence2 Supreme Verdict2 Timely Reinforcements
-
-##### 無色 (75)
-
-4 Celestial Colonnade4 Hallowed Fountain3 Island2 Marsh Flats3 Misty Rainforest1 Plains2 Scalding Tarn4 Tectonic Edge2 Watery Grave3 Blade Splicer3 Restoration Angel4 Snapcaster Mage2 Vendilion Clique3 Cryptic Command1 Gitaxian Probe3 Lingering Souls3 Mana Leak4 Path to Exile1 Remand4 Serum Visions2 Spell Snare1 Sunlance1 Twisted Image2 Aven Mindcensor2 Batterskull1 Disenchant2 Meddling Mage2 Relic of Progenitus2 Stony Silence2 Supreme Verdict2 Timely Reinforcements
-
-75 Cards
-
-##### (75)
-
-4 Celestial Colonnade4 Hallowed Fountain3 Island2 Marsh Flats3 Misty Rainforest1 Plains2 Scalding Tarn4 Tectonic Edge2 Watery Grave3 Blade Splicer3 Restoration Angel4 Snapcaster Mage2 Vendilion Clique3 Cryptic Command1 Gitaxian Probe3 Lingering Souls3 Mana Leak4 Path to Exile1 Remand4 Serum Visions2 Spell Snare1 Sunlance1 Twisted Image2 Aven Mindcensor2 Batterskull1 Disenchant2 Meddling Mage2 Relic of Progenitus2 Stony Silence2 Supreme Verdict2 Timely Reinforcements
-
-75 Cards
-
-##### コモン (75)
-
-4 Celestial Colonnade4 Hallowed Fountain3 Island2 Marsh Flats3 Misty Rainforest1 Plains2 Scalding Tarn4 Tectonic Edge2 Watery Grave3 Blade Splicer3 Restoration Angel4 Snapcaster Mage2 Vendilion Clique3 Cryptic Command1 Gitaxian Probe3 Lingering Souls3 Mana Leak4 Path to Exile1 Remand4 Serum Visions2 Spell Snare1 Sunlance1 Twisted Image2 Aven Mindcensor2 Batterskull1 Disenchant2 Meddling Mage2 Relic of Progenitus2 Stony Silence2 Supreme Verdict2 Timely Reinforcements
-
-75 Cards
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Celestial+Colonnade)
-
-[手札を引き直す](https://web.archive.org/web/20140619000000/http://magic.wizards.com/ja)
-
-#### midorli (3-1)
-
-##### Modern Daily #7190551 on 06/18/2014
-
-[![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)](https://web.archive.org/web/20140619000000/http://magic.wizards.com/ja/decklist/deck-list-a4b786f8fdc74795b5c921c409c1e7c0.txt?n=midorli%20%283-1%29)
-
-[デッキリスト](#none)[データ](#none)[サンプル手札](#none)
-
-ソート順： 
-
-##### 他 (60)
-
-1 Forest2 Gavony Township4 Ghost Quarter4 Horizon Canopy3 Plains4 Razorverge Thicket4 Temple Garden2 Aven Mindcensor3 Blade Splicer3 Flickerwisp4 Leonin Arbiter1 Linvala, Keeper of Silence3 Loxodon Smiter4 Noble Hierarch4 Restoration Angel3 Scavenging Ooze3 Thalia, Guardian of Thraben4 Aether Vial4 Path to Exile
-
-60 Cards
-
-##### Sideboard (15)
-
-2 Burrenton Forge-Tender2 Creeping Corrosion2 Dismember1 Gaddock Teeg2 Kor Firewalker2 Mark of Asylum2 Qasali Pridemage1 Rule of Law1 Sunlance
-
-##### 無色 (75)
-
-1 Forest2 Gavony Township4 Ghost Quarter4 Horizon Canopy3 Plains4 Razorverge Thicket4 Temple Garden2 Aven Mindcensor3 Blade Splicer3 Flickerwisp4 Leonin Arbiter1 Linvala, Keeper of Silence3 Loxodon Smiter4 Noble Hierarch4 Restoration Angel3 Scavenging Ooze3 Thalia, Guardian of Thraben4 Aether Vial4 Path to Exile2 Burrenton Forge-Tender2 Creeping Corrosion2 Dismember1 Gaddock Teeg2 Kor Firewalker2 Mark of Asylum2 Qasali Pridemage1 Rule of Law1 Sunlance
-
-75 Cards
-
-##### (75)
-
-1 Forest2 Gavony Township4 Ghost Quarter4 Horizon Canopy3 Plains4 Razorverge Thicket4 Temple Garden2 Aven Mindcensor3 Blade Splicer3 Flickerwisp4 Leonin Arbiter1 Linvala, Keeper of Silence3 Loxodon Smiter4 Noble Hierarch4 Restoration Angel3 Scavenging Ooze3 Thalia, Guardian of Thraben4 Aether Vial4 Path to Exile2 Burrenton Forge-Tender2 Creeping Corrosion2 Dismember1 Gaddock Teeg2 Kor Firewalker2 Mark of Asylum2 Qasali Pridemage1 Rule of Law1 Sunlance
-
-75 Cards
-
-##### コモン (75)
-
-1 Forest2 Gavony Township4 Ghost Quarter4 Horizon Canopy3 Plains4 Razorverge Thicket4 Temple Garden2 Aven Mindcensor3 Blade Splicer3 Flickerwisp4 Leonin Arbiter1 Linvala, Keeper of Silence3 Loxodon Smiter4 Noble Hierarch4 Restoration Angel3 Scavenging Ooze3 Thalia, Guardian of Thraben4 Aether Vial4 Path to Exile2 Burrenton Forge-Tender2 Creeping Corrosion2 Dismember1 Gaddock Teeg2 Kor Firewalker2 Mark of Asylum2 Qasali Pridemage1 Rule of Law1 Sunlance
-
-75 Cards
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-
-[手札を引き直す](https://web.archive.org/web/20140619000000/http://magic.wizards.com/ja)
-
-#### Sand\_\_Crab (3-1)
-
-##### Modern Daily #7190551 on 06/18/2014
-
-[![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)](https://web.archive.org/web/20140619000000/http://magic.wizards.com/en/decklist/deck-list-ea0d0b61e94f4136a571c78e8b8bf89c.txt?n=Sand__Crab%20%283-1%29)
-
-[デッキリスト](#none)[データ](#none)[サンプル手札](#none)
-
-Sort by: 
-
-##### 他 (60)
-
-3 Blackcleave Cliffs2 Blood Crypt3 Copperline Gorge2 Forest2 Misty Rainforest1 Overgrown Tomb2 Swamp4 Verdant Catacombs4 Deadshot Minotaur3 Fulminator Mage4 Monstrous Carabid4 Simian Spirit Guide4 Street Wraith2 Twisted Abomination2 Valley Rannet4 Blood Moon4 Demonic Dread3 Dismember3 Living End4 Violent Outburst
-
-60 Cards
-
-##### Sideboard (15)
-
-3 Faerie Macabre4 Ingot Chewer4 Ricochet Trap4 Slaughter Games
-
-##### 無色 (75)
-
-3 Blackcleave Cliffs2 Blood Crypt3 Copperline Gorge2 Forest2 Misty Rainforest1 Overgrown Tomb2 Swamp4 Verdant Catacombs4 Deadshot Minotaur3 Fulminator Mage4 Monstrous Carabid4 Simian Spirit Guide4 Street Wraith2 Twisted Abomination2 Valley Rannet4 Blood Moon4 Demonic Dread3 Dismember3 Living End4 Violent Outburst3 Faerie Macabre4 Ingot Chewer4 Ricochet Trap4 Slaughter Games
-
-75 Cards
-
-##### (75)
-
-3 Blackcleave Cliffs2 Blood Crypt3 Copperline Gorge2 Forest2 Misty Rainforest1 Overgrown Tomb2 Swamp4 Verdant Catacombs4 Deadshot Minotaur3 Fulminator Mage4 Monstrous Carabid4 Simian Spirit Guide4 Street Wraith2 Twisted Abomination2 Valley Rannet4 Blood Moon4 Demonic Dread3 Dismember3 Living End4 Violent Outburst3 Faerie Macabre4 Ingot Chewer4 Ricochet Trap4 Slaughter Games
-
-75 Cards
-
-##### コモン (75)
-
-3 Blackcleave Cliffs2 Blood Crypt3 Copperline Gorge2 Forest2 Misty Rainforest1 Overgrown Tomb2 Swamp4 Verdant Catacombs4 Deadshot Minotaur3 Fulminator Mage4 Monstrous Carabid4 Simian Spirit Guide4 Street Wraith2 Twisted Abomination2 Valley Rannet4 Blood Moon4 Demonic Dread3 Dismember3 Living End4 Violent Outburst3 Faerie Macabre4 Ingot Chewer4 Ricochet Trap4 Slaughter Games
-
-75 Cards
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Blackcleave+Cliffs)
-
-[手札を引き直す](https://web.archive.org/web/20140619000000/http://magic.wizards.com/ja)
-
-#### Yatre (3-1)
-
-##### Modern Daily #7190551 on 06/18/2014
-
-[![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)](https://web.archive.org/web/20140619000000/http://magic.wizards.com/ja/decklist/deck-list-376880d4b3e68b79de9c490b601ba1a1.txt?n=Yatre%20%283-1%29)
-
-[デッキリスト](#none)[データ](#none)[サンプル手札](#none)
-
-ソート順： 
-
-##### 他 (60)
-
-2 Forest3 Gavony Township1 Godless Shrine3 Marsh Flats1 Misty Rainforest2 Overgrown Tomb1 Plains3 Razorverge Thicket1 Swamp2 Temple Garden4 Verdant Catacombs1 Archangel of Thune4 Birds of Paradise1 Eternal Witness1 Harmonic Sliver2 Kitchen Finks1 Linvala, Keeper of Silence1 Murderous Redcap2 Noble Hierarch1 Orzhov Pontiff1 Phyrexian Metamorph1 Restoration Angel1 Reveillark1 Scavenging Ooze1 Shriekmaw1 Sin Collector1 Spellskite1 Spike Feeder3 Voice of Resurgence2 Wall of Roots2 Abrupt Decay4 Birthing Pod2 Chord of Calling2 Thoughtseize
-
-60 Cards
-
-##### Sideboard (15)
-
-1 Linvala, Keeper of Silence1 Scavenging Ooze1 Abrupt Decay2 Thoughtseize1 Dismember1 Eidolon of Rhetoric1 Entomber Exarch1 Kataki, War's Wage1 Lingering Souls1 Mirran Crusader1 Path to Exile1 Qasali Pridemage1 Sigarda, Host of Herons1 Slaughter Pact
-
-##### 無色 (75)
-
-2 Forest3 Gavony Township1 Godless Shrine3 Marsh Flats1 Misty Rainforest2 Overgrown Tomb1 Plains3 Razorverge Thicket1 Swamp2 Temple Garden4 Verdant Catacombs1 Archangel of Thune4 Birds of Paradise1 Eternal Witness1 Harmonic Sliver2 Kitchen Finks2 Linvala, Keeper of Silence1 Murderous Redcap2 Noble Hierarch1 Orzhov Pontiff1 Phyrexian Metamorph1 Restoration Angel1 Reveillark2 Scavenging Ooze1 Shriekmaw1 Sin Collector1 Spellskite1 Spike Feeder3 Voice of Resurgence2 Wall of Roots3 Abrupt Decay4 Birthing Pod2 Chord of Calling4 Thoughtseize1 Dismember1 Eidolon of Rhetoric1 Entomber Exarch1 Kataki, War's Wage1 Lingering Souls1 Mirran Crusader1 Path to Exile1 Qasali Pridemage1 Sigarda, Host of Herons1 Slaughter Pact
-
-75 Cards
-
-##### (75)
-
-2 Forest3 Gavony Township1 Godless Shrine3 Marsh Flats1 Misty Rainforest2 Overgrown Tomb1 Plains3 Razorverge Thicket1 Swamp2 Temple Garden4 Verdant Catacombs1 Archangel of Thune4 Birds of Paradise1 Eternal Witness1 Harmonic Sliver2 Kitchen Finks2 Linvala, Keeper of Silence1 Murderous Redcap2 Noble Hierarch1 Orzhov Pontiff1 Phyrexian Metamorph1 Restoration Angel1 Reveillark2 Scavenging Ooze1 Shriekmaw1 Sin Collector1 Spellskite1 Spike Feeder3 Voice of Resurgence2 Wall of Roots3 Abrupt Decay4 Birthing Pod2 Chord of Calling4 Thoughtseize1 Dismember1 Eidolon of Rhetoric1 Entomber Exarch1 Kataki, War's Wage1 Lingering Souls1 Mirran Crusader1 Path to Exile1 Qasali Pridemage1 Sigarda, Host of Herons1 Slaughter Pact
-
-75 Cards
-
-##### コモン (75)
-
-2 Forest3 Gavony Township1 Godless Shrine3 Marsh Flats1 Misty Rainforest2 Overgrown Tomb1 Plains3 Razorverge Thicket1 Swamp2 Temple Garden4 Verdant Catacombs1 Archangel of Thune4 Birds of Paradise1 Eternal Witness1 Harmonic Sliver2 Kitchen Finks2 Linvala, Keeper of Silence1 Murderous Redcap2 Noble Hierarch1 Orzhov Pontiff1 Phyrexian Metamorph1 Restoration Angel1 Reveillark2 Scavenging Ooze1 Shriekmaw1 Sin Collector1 Spellskite1 Spike Feeder3 Voice of Resurgence2 Wall of Roots3 Abrupt Decay4 Birthing Pod2 Chord of Calling4 Thoughtseize1 Dismember1 Eidolon of Rhetoric1 Entomber Exarch1 Kataki, War's Wage1 Lingering Souls1 Mirran Crusader1 Path to Exile1 Qasali Pridemage1 Sigarda, Host of Herons1 Slaughter Pact
-
-75 Cards
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-
-[手札を引き直す](https://web.archive.org/web/20140619000000/http://magic.wizards.com/ja)
-
-#### the\_royce (3-1)
-
-##### Modern Daily #7190551 on 06/18/2014
-
-[![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)](https://web.archive.org/web/20140619000000/http://magic.wizards.com/ja/decklist/deck-list-dc2cc0ad25c7bc7f15ce4bac754d21e9.txt?n=the_royce%20%283-1%29)
-
-[デッキリスト](#none)[データ](#none)[サンプル手札](#none)
-
-ソート順： 
-
-##### 他 (60)
-
-6 Island4 Misty Rainforest1 Mountain4 Scalding Tarn3 Steam Vents1 Stomping Ground4 Sulfur Falls1 Tectonic Edge4 Deceiver Exarch1 Kiki-Jiki, Mirror Breaker2 Pestermite4 Snapcaster Mage1 Spellskite2 Vendilion Clique2 Cryptic Command1 Dispel4 Lightning Bolt4 Remand4 Serum Visions4 Splinter Twin3 Twisted Image
-
-60 Cards
-
-##### Sideboard (15)
-
-1 Tectonic Edge1 Spellskite1 Dispel2 Ancient Grudge2 Anger of the Gods2 Batterskull2 Blood Moon1 Echoing Truth1 Flame Slash2 Relic of Progenitus
-
-##### 無色 (75)
-
-6 Island4 Misty Rainforest1 Mountain4 Scalding Tarn3 Steam Vents1 Stomping Ground4 Sulfur Falls2 Tectonic Edge4 Deceiver Exarch1 Kiki-Jiki, Mirror Breaker2 Pestermite4 Snapcaster Mage2 Spellskite2 Vendilion Clique2 Cryptic Command2 Dispel4 Lightning Bolt4 Remand4 Serum Visions4 Splinter Twin3 Twisted Image2 Ancient Grudge2 Anger of the Gods2 Batterskull2 Blood Moon1 Echoing Truth1 Flame Slash2 Relic of Progenitus
-
-75 Cards
-
-##### (75)
-
-6 Island4 Misty Rainforest1 Mountain4 Scalding Tarn3 Steam Vents1 Stomping Ground4 Sulfur Falls2 Tectonic Edge4 Deceiver Exarch1 Kiki-Jiki, Mirror Breaker2 Pestermite4 Snapcaster Mage2 Spellskite2 Vendilion Clique2 Cryptic Command2 Dispel4 Lightning Bolt4 Remand4 Serum Visions4 Splinter Twin3 Twisted Image2 Ancient Grudge2 Anger of the Gods2 Batterskull2 Blood Moon1 Echoing Truth1 Flame Slash2 Relic of Progenitus
-
-75 Cards
-
-##### コモン (75)
-
-6 Island4 Misty Rainforest1 Mountain4 Scalding Tarn3 Steam Vents1 Stomping Ground4 Sulfur Falls2 Tectonic Edge4 Deceiver Exarch1 Kiki-Jiki, Mirror Breaker2 Pestermite4 Snapcaster Mage2 Spellskite2 Vendilion Clique2 Cryptic Command2 Dispel4 Lightning Bolt4 Remand4 Serum Visions4 Splinter Twin3 Twisted Image2 Ancient Grudge2 Anger of the Gods2 Batterskull2 Blood Moon1 Echoing Truth1 Flame Slash2 Relic of Progenitus
-
-75 Cards
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-
-[手札を引き直す](https://web.archive.org/web/20140619000000/http://magic.wizards.com/ja)
-
-#### folkstyle (3-1)
-
-##### Modern Daily #7190551 on 06/18/2014
-
-[![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)](https://web.archive.org/web/20140619000000/http://magic.wizards.com/en/decklist/deck-list-08344910010c14342c50e74c057f99c2.txt?n=folkstyle%20%283-1%29)
-
-[デッキリスト](#none)[データ](#none)[サンプル手札](#none)
-
-Sort by: 
-
-##### 他 (60)
-
-20 Mountain4 Goblin Guide4 Hellspark Elemental4 Spark Elemental4 Flames of the Blood Hand4 Lava Spike4 Lightning Bolt1 Magma Jet4 Rift Bolt4 Searing Blaze3 Shard Volley4 Skullcrack
-
-60 Cards
-
-##### Sideboard (15)
-
-2 Anger of the Gods3 Combust3 Dragon's Claw2 Relic of Progenitus2 Searing Blood3 Smash to Smithereens
-
-##### 無色 (75)
-
-20 Mountain4 Goblin Guide4 Hellspark Elemental4 Spark Elemental4 Flames of the Blood Hand4 Lava Spike4 Lightning Bolt1 Magma Jet4 Rift Bolt4 Searing Blaze3 Shard Volley4 Skullcrack2 Anger of the Gods3 Combust3 Dragon's Claw2 Relic of Progenitus2 Searing Blood3 Smash to Smithereens
-
-75 Cards
-
-##### (75)
-
-20 Mountain4 Goblin Guide4 Hellspark Elemental4 Spark Elemental4 Flames of the Blood Hand4 Lava Spike4 Lightning Bolt1 Magma Jet4 Rift Bolt4 Searing Blaze3 Shard Volley4 Skullcrack2 Anger of the Gods3 Combust3 Dragon's Claw2 Relic of Progenitus2 Searing Blood3 Smash to Smithereens
-
-75 Cards
-
-##### コモン (75)
-
-20 Mountain4 Goblin Guide4 Hellspark Elemental4 Spark Elemental4 Flames of the Blood Hand4 Lava Spike4 Lightning Bolt1 Magma Jet4 Rift Bolt4 Searing Blaze3 Shard Volley4 Skullcrack2 Anger of the Gods3 Combust3 Dragon's Claw2 Relic of Progenitus2 Searing Blood3 Smash to Smithereens
-
-75 Cards
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-
-[手札を引き直す](https://web.archive.org/web/20140619000000/http://magic.wizards.com/ja)
-
-#### jready (3-1)
-
-##### Modern Daily #7190551 on 06/18/2014
-
-[![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)](https://web.archive.org/web/20140619000000/http://magic.wizards.com/ja/decklist/deck-list-8bbe2658d4849167cc846cd90d0b285b.txt?n=jready%20%283-1%29)
-
-[デッキリスト](#none)[データ](#none)[サンプル手札](#none)
-
-ソート順： 
-
-##### 他 (60)
-
-4 Blinkmoth Nexus4 Darksteel Citadel1 Ghost Quarter3 Glimmervoid4 Inkmoth Nexus1 Island4 Arcbound Ravager3 Etched Champion1 Master of Etherium2 Memnite4 Ornithopter4 Signal Pest4 Steel Overseer4 Vault Skirge4 Cranial Plating3 Galvanic Blast4 Mox Opal4 Springleaf Drum2 Thoughtcast
-
-60 Cards
-
-##### Sideboard (15)
-
-2 Master of Etherium1 Ancient Grudge1 Dismember1 Electrickery1 Ethersworn Canonist1 Grafdigger's Cage1 Illness in the Ranks1 Relic of Progenitus1 Spellskite3 Thoughtseize1 Wear // Tear1 Whipflare
-
-##### 無色 (75)
-
-4 Blinkmoth Nexus4 Darksteel Citadel1 Ghost Quarter3 Glimmervoid4 Inkmoth Nexus1 Island4 Arcbound Ravager3 Etched Champion3 Master of Etherium2 Memnite4 Ornithopter4 Signal Pest4 Steel Overseer4 Vault Skirge4 Cranial Plating3 Galvanic Blast4 Mox Opal4 Springleaf Drum2 Thoughtcast1 Ancient Grudge1 Dismember1 Electrickery1 Ethersworn Canonist1 Grafdigger's Cage1 Illness in the Ranks1 Relic of Progenitus1 Spellskite3 Thoughtseize1 Wear // Tear1 Whipflare
-
-75 Cards
-
-##### (75)
-
-4 Blinkmoth Nexus4 Darksteel Citadel1 Ghost Quarter3 Glimmervoid4 Inkmoth Nexus1 Island4 Arcbound Ravager3 Etched Champion3 Master of Etherium2 Memnite4 Ornithopter4 Signal Pest4 Steel Overseer4 Vault Skirge4 Cranial Plating3 Galvanic Blast4 Mox Opal4 Springleaf Drum2 Thoughtcast1 Ancient Grudge1 Dismember1 Electrickery1 Ethersworn Canonist1 Grafdigger's Cage1 Illness in the Ranks1 Relic of Progenitus1 Spellskite3 Thoughtseize1 Wear // Tear1 Whipflare
-
-75 Cards
-
-##### コモン (75)
-
-4 Blinkmoth Nexus4 Darksteel Citadel1 Ghost Quarter3 Glimmervoid4 Inkmoth Nexus1 Island4 Arcbound Ravager3 Etched Champion3 Master of Etherium2 Memnite4 Ornithopter4 Signal Pest4 Steel Overseer4 Vault Skirge4 Cranial Plating3 Galvanic Blast4 Mox Opal4 Springleaf Drum2 Thoughtcast1 Ancient Grudge1 Dismember1 Electrickery1 Ethersworn Canonist1 Grafdigger's Cage1 Illness in the Ranks1 Relic of Progenitus1 Spellskite3 Thoughtseize1 Wear // Tear1 Whipflare
-
-75 Cards
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Blinkmoth+Nexus)
-
-[手札を引き直す](https://web.archive.org/web/20140619000000/http://magic.wizards.com/ja)
-
-#### fumou (3-1)
-
-##### Modern Daily #7190551 on 06/18/2014
-
-[![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)](https://web.archive.org/web/20140619000000/http://magic.wizards.com/ja/decklist/deck-list-12b1462bff3d1b2f5752a1cba4f31e23.txt?n=fumou%20%283-1%29)
-
-[デッキリスト](#none)[データ](#none)[サンプル手札](#none)
-
-ソート順： 
-
-##### 他 (60)
-
-4 Blackcleave Cliffs1 Blood Crypt1 Forest1 Graven Cairns1 Grove of the Burnwillows3 Marsh Flats1 Overgrown Tomb4 Raging Ravine1 Stomping Ground2 Swamp1 Twilight Mire4 Verdant Catacombs4 Dark Confidant2 Prophetic Flamespeaker4 Scavenging Ooze4 Tarmogoyf2 Abrupt Decay2 Chandra, Pyromaster4 Inquisition of Kozilek4 Lightning Bolt4 Liliana of the Veil1 Slaughter Pact2 Terminate3 Thoughtseize
-
-60 Cards
-
-##### Sideboard (15)
-
-1 Abrupt Decay1 Thoughtseize1 Ancient Grudge2 Anger of the Gods3 Fulminator Mage1 Golgari Charm2 Jund Charm1 Phyrexian Arena1 Sowing Salt2 Thrun, the Last Troll
-
-##### 無色 (75)
-
-4 Blackcleave Cliffs1 Blood Crypt1 Forest1 Graven Cairns1 Grove of the Burnwillows3 Marsh Flats1 Overgrown Tomb4 Raging Ravine1 Stomping Ground2 Swamp1 Twilight Mire4 Verdant Catacombs4 Dark Confidant2 Prophetic Flamespeaker4 Scavenging Ooze4 Tarmogoyf3 Abrupt Decay2 Chandra, Pyromaster4 Inquisition of Kozilek4 Lightning Bolt4 Liliana of the Veil1 Slaughter Pact2 Terminate4 Thoughtseize1 Ancient Grudge2 Anger of the Gods3 Fulminator Mage1 Golgari Charm2 Jund Charm1 Phyrexian Arena1 Sowing Salt2 Thrun, the Last Troll
-
-75 Cards
-
-##### (75)
-
-4 Blackcleave Cliffs1 Blood Crypt1 Forest1 Graven Cairns1 Grove of the Burnwillows3 Marsh Flats1 Overgrown Tomb4 Raging Ravine1 Stomping Ground2 Swamp1 Twilight Mire4 Verdant Catacombs4 Dark Confidant2 Prophetic Flamespeaker4 Scavenging Ooze4 Tarmogoyf3 Abrupt Decay2 Chandra, Pyromaster4 Inquisition of Kozilek4 Lightning Bolt4 Liliana of the Veil1 Slaughter Pact2 Terminate4 Thoughtseize1 Ancient Grudge2 Anger of the Gods3 Fulminator Mage1 Golgari Charm2 Jund Charm1 Phyrexian Arena1 Sowing Salt2 Thrun, the Last Troll
-
-75 Cards
-
-##### コモン (75)
-
-4 Blackcleave Cliffs1 Blood Crypt1 Forest1 Graven Cairns1 Grove of the Burnwillows3 Marsh Flats1 Overgrown Tomb4 Raging Ravine1 Stomping Ground2 Swamp1 Twilight Mire4 Verdant Catacombs4 Dark Confidant2 Prophetic Flamespeaker4 Scavenging Ooze4 Tarmogoyf3 Abrupt Decay2 Chandra, Pyromaster4 Inquisition of Kozilek4 Lightning Bolt4 Liliana of the Veil1 Slaughter Pact2 Terminate4 Thoughtseize1 Ancient Grudge2 Anger of the Gods3 Fulminator Mage1 Golgari Charm2 Jund Charm1 Phyrexian Arena1 Sowing Salt2 Thrun, the Last Troll
-
-75 Cards
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Blackcleave+Cliffs)
-
-[手札を引き直す](https://web.archive.org/web/20140619000000/http://magic.wizards.com/ja)
-
-#### HermonHero (3-1)
-
-##### Modern Daily #7190551 on 06/18/2014
-
-[![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)](https://web.archive.org/web/20140619000000/http://magic.wizards.com/ja/decklist/deck-list-0a701afaec6e1f1296b60b50fa6d2565.txt?n=HermonHero%20%283-1%29)
-
-[デッキリスト](#none)[データ](#none)[サンプル手札](#none)
-
-ソート順： 
-
-##### 他 (60)
-
-3 Forest3 Gavony Township1 Godless Shrine4 Misty Rainforest2 Overgrown Tomb3 Razorverge Thicket1 Swamp1 Temple Garden4 Verdant Catacombs1 Woodland Cemetery1 Archangel of Thune4 Birds of Paradise1 Eternal Witness4 Kitchen Finks1 Linvala, Keeper of Silence1 Murderous Redcap3 Noble Hierarch1 Orzhov Pontiff1 Qasali Pridemage1 Restoration Angel1 Scavenging Ooze1 Shriekmaw1 Spellskite1 Spike Feeder3 Voice of Resurgence1 Wall of Roots2 Abrupt Decay4 Birthing Pod3 Chord of Calling2 Thoughtseize
-
-60 Cards
-
-##### Sideboard (15)
-
-2 Thoughtseize1 Aven Mindcensor1 Eidolon of Rhetoric1 Entomber Exarch1 Harmonic Sliver1 Kataki, War's Wage2 Lingering Souls2 Path to Exile1 Sin Collector1 Slaughter Pact1 Thragtusk1 Thrun, the Last Troll
-
-##### 無色 (75)
-
-3 Forest3 Gavony Township1 Godless Shrine4 Misty Rainforest2 Overgrown Tomb3 Razorverge Thicket1 Swamp1 Temple Garden4 Verdant Catacombs1 Woodland Cemetery1 Archangel of Thune4 Birds of Paradise1 Eternal Witness4 Kitchen Finks1 Linvala, Keeper of Silence1 Murderous Redcap3 Noble Hierarch1 Orzhov Pontiff1 Qasali Pridemage1 Restoration Angel1 Scavenging Ooze1 Shriekmaw1 Spellskite1 Spike Feeder3 Voice of Resurgence1 Wall of Roots2 Abrupt Decay4 Birthing Pod3 Chord of Calling4 Thoughtseize1 Aven Mindcensor1 Eidolon of Rhetoric1 Entomber Exarch1 Harmonic Sliver1 Kataki, War's Wage2 Lingering Souls2 Path to Exile1 Sin Collector1 Slaughter Pact1 Thragtusk1 Thrun, the Last Troll
-
-75 Cards
-
-##### (75)
-
-3 Forest3 Gavony Township1 Godless Shrine4 Misty Rainforest2 Overgrown Tomb3 Razorverge Thicket1 Swamp1 Temple Garden4 Verdant Catacombs1 Woodland Cemetery1 Archangel of Thune4 Birds of Paradise1 Eternal Witness4 Kitchen Finks1 Linvala, Keeper of Silence1 Murderous Redcap3 Noble Hierarch1 Orzhov Pontiff1 Qasali Pridemage1 Restoration Angel1 Scavenging Ooze1 Shriekmaw1 Spellskite1 Spike Feeder3 Voice of Resurgence1 Wall of Roots2 Abrupt Decay4 Birthing Pod3 Chord of Calling4 Thoughtseize1 Aven Mindcensor1 Eidolon of Rhetoric1 Entomber Exarch1 Harmonic Sliver1 Kataki, War's Wage2 Lingering Souls2 Path to Exile1 Sin Collector1 Slaughter Pact1 Thragtusk1 Thrun, the Last Troll
-
-75 Cards
-
-##### コモン (75)
-
-3 Forest3 Gavony Township1 Godless Shrine4 Misty Rainforest2 Overgrown Tomb3 Razorverge Thicket1 Swamp1 Temple Garden4 Verdant Catacombs1 Woodland Cemetery1 Archangel of Thune4 Birds of Paradise1 Eternal Witness4 Kitchen Finks1 Linvala, Keeper of Silence1 Murderous Redcap3 Noble Hierarch1 Orzhov Pontiff1 Qasali Pridemage1 Restoration Angel1 Scavenging Ooze1 Shriekmaw1 Spellskite1 Spike Feeder3 Voice of Resurgence1 Wall of Roots2 Abrupt Decay4 Birthing Pod3 Chord of Calling4 Thoughtseize1 Aven Mindcensor1 Eidolon of Rhetoric1 Entomber Exarch1 Harmonic Sliver1 Kataki, War's Wage2 Lingering Souls2 Path to Exile1 Sin Collector1 Slaughter Pact1 Thragtusk1 Thrun, the Last Troll
-
-75 Cards
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-
-[手札を引き直す](https://web.archive.org/web/20140619000000/http://magic.wizards.com/ja)
-
-#### Ellison (3-1)
-
-##### Modern Daily #7190551 on 06/18/2014
-
-[![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)](https://web.archive.org/web/20140619000000/http://magic.wizards.com/ja/decklist/deck-list-77482c0dc5d0db308cc88d5dd9ea9201.txt?n=Ellison%20%283-1%29)
-
-[デッキリスト](#none)[データ](#none)[サンプル手札](#none)
-
-ソート順： 
-
-##### 他 (60)
-
-4 Blinkmoth Nexus4 Darksteel Citadel3 Glimmervoid4 Inkmoth Nexus1 Island4 Arcbound Ravager3 Etched Champion1 Master of Etherium2 Memnite4 Ornithopter4 Signal Pest4 Steel Overseer4 Vault Skirge4 Cranial Plating3 Galvanic Blast4 Mox Opal4 Springleaf Drum3 Thoughtcast
-
-60 Cards
-
-##### Sideboard (15)
-
-2 Ancient Grudge1 Echoing Truth1 Ethersworn Canonist1 Grafdigger's Cage2 Relic of Progenitus2 Spell Pierce1 Spellskite4 Thoughtseize1 Whipflare
-
-##### 無色 (75)
-
-4 Blinkmoth Nexus4 Darksteel Citadel3 Glimmervoid4 Inkmoth Nexus1 Island4 Arcbound Ravager3 Etched Champion1 Master of Etherium2 Memnite4 Ornithopter4 Signal Pest4 Steel Overseer4 Vault Skirge4 Cranial Plating3 Galvanic Blast4 Mox Opal4 Springleaf Drum3 Thoughtcast2 Ancient Grudge1 Echoing Truth1 Ethersworn Canonist1 Grafdigger's Cage2 Relic of Progenitus2 Spell Pierce1 Spellskite4 Thoughtseize1 Whipflare
-
-75 Cards
-
-##### (75)
-
-4 Blinkmoth Nexus4 Darksteel Citadel3 Glimmervoid4 Inkmoth Nexus1 Island4 Arcbound Ravager3 Etched Champion1 Master of Etherium2 Memnite4 Ornithopter4 Signal Pest4 Steel Overseer4 Vault Skirge4 Cranial Plating3 Galvanic Blast4 Mox Opal4 Springleaf Drum3 Thoughtcast2 Ancient Grudge1 Echoing Truth1 Ethersworn Canonist1 Grafdigger's Cage2 Relic of Progenitus2 Spell Pierce1 Spellskite4 Thoughtseize1 Whipflare
-
-75 Cards
-
-##### コモン (75)
-
-4 Blinkmoth Nexus4 Darksteel Citadel3 Glimmervoid4 Inkmoth Nexus1 Island4 Arcbound Ravager3 Etched Champion1 Master of Etherium2 Memnite4 Ornithopter4 Signal Pest4 Steel Overseer4 Vault Skirge4 Cranial Plating3 Galvanic Blast4 Mox Opal4 Springleaf Drum3 Thoughtcast2 Ancient Grudge1 Echoing Truth1 Ethersworn Canonist1 Grafdigger's Cage2 Relic of Progenitus2 Spell Pierce1 Spellskite4 Thoughtseize1 Whipflare
-
-75 Cards
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Blinkmoth+Nexus)
-
-[手札を引き直す](https://web.archive.org/web/20140619000000/http://magic.wizards.com/ja)
-
-#### shoktroopa (3-1)
-
-##### Modern Daily #7190551 on 06/18/2014
-
-[![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)](https://web.archive.org/web/20140619000000/http://magic.wizards.com/ja/decklist/deck-list-82b9fdb00f18e5732646031049e45c5a.txt?n=shoktroopa%20%283-1%29)
-
-[デッキリスト](#none)[データ](#none)[サンプル手札](#none)
-
-ソート順： 
-
-##### 他 (60)
-
-1 Academy Ruins8 Island1 Oboro, Palace in the Clouds1 Tectonic Edge4 Urza's Mine4 Urza's Power Plant4 Urza's Tower1 Platinum Angel1 Snapcaster Mage3 Solemn Simulacrum1 Sundering Titan1 Treasure Mage1 Wurmcoil Engine4 Condescend1 Cyclonic Rift4 Expedition Map2 Gifts Ungiven2 Mindslaver1 Oblivion Stone4 Remand3 Repeal4 Talisman of Dominance4 Thirst for Knowledge
-
-60 Cards
-
-##### Sideboard (15)
-
-1 Snapcaster Mage1 Wurmcoil Engine1 Repeal1 Crucible of Worlds4 Dismember2 Spell Pierce2 Spell Snare3 Squelch
-
-##### 無色 (75)
-
-1 Academy Ruins8 Island1 Oboro, Palace in the Clouds1 Tectonic Edge4 Urza's Mine4 Urza's Power Plant4 Urza's Tower1 Platinum Angel2 Snapcaster Mage3 Solemn Simulacrum1 Sundering Titan1 Treasure Mage2 Wurmcoil Engine4 Condescend1 Cyclonic Rift4 Expedition Map2 Gifts Ungiven2 Mindslaver1 Oblivion Stone4 Remand4 Repeal4 Talisman of Dominance4 Thirst for Knowledge1 Crucible of Worlds4 Dismember2 Spell Pierce2 Spell Snare3 Squelch
-
-75 Cards
-
-##### (75)
-
-1 Academy Ruins8 Island1 Oboro, Palace in the Clouds1 Tectonic Edge4 Urza's Mine4 Urza's Power Plant4 Urza's Tower1 Platinum Angel2 Snapcaster Mage3 Solemn Simulacrum1 Sundering Titan1 Treasure Mage2 Wurmcoil Engine4 Condescend1 Cyclonic Rift4 Expedition Map2 Gifts Ungiven2 Mindslaver1 Oblivion Stone4 Remand4 Repeal4 Talisman of Dominance4 Thirst for Knowledge1 Crucible of Worlds4 Dismember2 Spell Pierce2 Spell Snare3 Squelch
-
-75 Cards
-
-##### コモン (75)
-
-1 Academy Ruins8 Island1 Oboro, Palace in the Clouds1 Tectonic Edge4 Urza's Mine4 Urza's Power Plant4 Urza's Tower1 Platinum Angel2 Snapcaster Mage3 Solemn Simulacrum1 Sundering Titan1 Treasure Mage2 Wurmcoil Engine4 Condescend1 Cyclonic Rift4 Expedition Map2 Gifts Ungiven2 Mindslaver1 Oblivion Stone4 Remand4 Repeal4 Talisman of Dominance4 Thirst for Knowledge1 Crucible of Worlds4 Dismember2 Spell Pierce2 Spell Snare3 Squelch
-
-75 Cards
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Academy+Ruins)
-
-[手札を引き直す](https://web.archive.org/web/20140619000000/http://magic.wizards.com/ja)
-
-#### viktor\_von\_muerte (3-1)
-
-##### Modern Daily #7190551 on 06/18/2014
-
-[![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)](https://web.archive.org/web/20140619000000/http://magic.wizards.com/ja/decklist/deck-list-37cd7439eeeb8fa92c132a77a0452b1e.txt?n=viktor_von_muerte%20%283-1%29)
-
-[デッキリスト](#none)[データ](#none)[サンプル手札](#none)
-
-ソート順： 
-
-##### 他 (60)
-
-4 Arid Mesa1 Breeding Pool1 Fire-Lit Thicket1 Forest1 Gavony Township4 Grove of the Burnwillows1 Hallowed Fountain4 Misty Rainforest1 Plains1 Sacred Foundry1 Scalding Tarn1 Steam Vents1 Stomping Ground1 Temple Garden4 Birds of Paradise1 Deceiver Exarch1 Eternal Witness1 Glen Elendra Archmage2 Kiki-Jiki, Mirror Breaker2 Kitchen Finks1 Linvala, Keeper of Silence1 Murderous Redcap4 Noble Hierarch1 Phantasmal Image1 Qasali Pridemage3 Restoration Angel1 Scavenging Ooze1 Spellskite2 Vendilion Clique2 Voice of Resurgence2 Wall of Roots1 Zealous Conscripts4 Birthing Pod2 Chord of Calling
-
-60 Cards
-
-##### Sideboard (15)
-
-1 Ancient Grudge1 Avalanche Riders1 Aven Mindcensor1 Bant Charm1 Eidolon of Rhetoric1 Fiery Justice1 Harmonic Sliver1 Loxodon Hierarch2 Negate3 Path to Exile1 Sigarda, Host of Herons1 Thrun, the Last Troll
-
-##### 無色 (75)
-
-4 Arid Mesa1 Breeding Pool1 Fire-Lit Thicket1 Forest1 Gavony Township4 Grove of the Burnwillows1 Hallowed Fountain4 Misty Rainforest1 Plains1 Sacred Foundry1 Scalding Tarn1 Steam Vents1 Stomping Ground1 Temple Garden4 Birds of Paradise1 Deceiver Exarch1 Eternal Witness1 Glen Elendra Archmage2 Kiki-Jiki, Mirror Breaker2 Kitchen Finks1 Linvala, Keeper of Silence1 Murderous Redcap4 Noble Hierarch1 Phantasmal Image1 Qasali Pridemage3 Restoration Angel1 Scavenging Ooze1 Spellskite2 Vendilion Clique2 Voice of Resurgence2 Wall of Roots1 Zealous Conscripts4 Birthing Pod2 Chord of Calling1 Ancient Grudge1 Avalanche Riders1 Aven Mindcensor1 Bant Charm1 Eidolon of Rhetoric1 Fiery Justice1 Harmonic Sliver1 Loxodon Hierarch2 Negate3 Path to Exile1 Sigarda, Host of Herons1 Thrun, the Last Troll
-
-75 Cards
-
-##### (75)
-
-4 Arid Mesa1 Breeding Pool1 Fire-Lit Thicket1 Forest1 Gavony Township4 Grove of the Burnwillows1 Hallowed Fountain4 Misty Rainforest1 Plains1 Sacred Foundry1 Scalding Tarn1 Steam Vents1 Stomping Ground1 Temple Garden4 Birds of Paradise1 Deceiver Exarch1 Eternal Witness1 Glen Elendra Archmage2 Kiki-Jiki, Mirror Breaker2 Kitchen Finks1 Linvala, Keeper of Silence1 Murderous Redcap4 Noble Hierarch1 Phantasmal Image1 Qasali Pridemage3 Restoration Angel1 Scavenging Ooze1 Spellskite2 Vendilion Clique2 Voice of Resurgence2 Wall of Roots1 Zealous Conscripts4 Birthing Pod2 Chord of Calling1 Ancient Grudge1 Avalanche Riders1 Aven Mindcensor1 Bant Charm1 Eidolon of Rhetoric1 Fiery Justice1 Harmonic Sliver1 Loxodon Hierarch2 Negate3 Path to Exile1 Sigarda, Host of Herons1 Thrun, the Last Troll
-
-75 Cards
-
-##### コモン (75)
-
-4 Arid Mesa1 Breeding Pool1 Fire-Lit Thicket1 Forest1 Gavony Township4 Grove of the Burnwillows1 Hallowed Fountain4 Misty Rainforest1 Plains1 Sacred Foundry1 Scalding Tarn1 Steam Vents1 Stomping Ground1 Temple Garden4 Birds of Paradise1 Deceiver Exarch1 Eternal Witness1 Glen Elendra Archmage2 Kiki-Jiki, Mirror Breaker2 Kitchen Finks1 Linvala, Keeper of Silence1 Murderous Redcap4 Noble Hierarch1 Phantasmal Image1 Qasali Pridemage3 Restoration Angel1 Scavenging Ooze1 Spellskite2 Vendilion Clique2 Voice of Resurgence2 Wall of Roots1 Zealous Conscripts4 Birthing Pod2 Chord of Calling1 Ancient Grudge1 Avalanche Riders1 Aven Mindcensor1 Bant Charm1 Eidolon of Rhetoric1 Fiery Justice1 Harmonic Sliver1 Loxodon Hierarch2 Negate3 Path to Exile1 Sigarda, Host of Herons1 Thrun, the Last Troll
-
-75 Cards
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Arid+Mesa)
-
-[手札を引き直す](https://web.archive.org/web/20140619000000/http://magic.wizards.com/ja)
-
-#### pig222 (3-1)
-
-##### Modern Daily #7190551 on 06/18/2014
-
-[![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)](https://web.archive.org/web/20140619000000/http://magic.wizards.com/ja/decklist/deck-list-56bdd8b8e6d143c1a78087e15b071473.txt?n=pig222%20%283-1%29)
-
-[デッキリスト](#none)[データ](#none)[サンプル手札](#none)
-
-ソート順： 
-
-##### 他 (60)
-
-4 Blinkmoth Nexus4 Darksteel Citadel4 Glimmervoid4 Inkmoth Nexus1 Island1 Steam Vents4 Arcbound Ravager3 Etched Champion1 Master of Etherium2 Memnite4 Ornithopter4 Signal Pest3 Steel Overseer4 Vault Skirge4 Cranial Plating3 Galvanic Blast2 Mox Opal4 Springleaf Drum3 Thoughtcast1 Welding Jar
-
-60 Cards
-
-##### Sideboard (15)
-
-1 Etched Champion2 Ancient Grudge2 Dismember2 Grafdigger's Cage1 Relic of Progenitus1 Spell Pierce1 Spellskite3 Thoughtseize1 Torpor Orb1 Whipflare
-
-##### 無色 (75)
-
-4 Blinkmoth Nexus4 Darksteel Citadel4 Glimmervoid4 Inkmoth Nexus1 Island1 Steam Vents4 Arcbound Ravager4 Etched Champion1 Master of Etherium2 Memnite4 Ornithopter4 Signal Pest3 Steel Overseer4 Vault Skirge4 Cranial Plating3 Galvanic Blast2 Mox Opal4 Springleaf Drum3 Thoughtcast1 Welding Jar2 Ancient Grudge2 Dismember2 Grafdigger's Cage1 Relic of Progenitus1 Spell Pierce1 Spellskite3 Thoughtseize1 Torpor Orb1 Whipflare
-
-75 Cards
-
-##### (75)
-
-4 Blinkmoth Nexus4 Darksteel Citadel4 Glimmervoid4 Inkmoth Nexus1 Island1 Steam Vents4 Arcbound Ravager4 Etched Champion1 Master of Etherium2 Memnite4 Ornithopter4 Signal Pest3 Steel Overseer4 Vault Skirge4 Cranial Plating3 Galvanic Blast2 Mox Opal4 Springleaf Drum3 Thoughtcast1 Welding Jar2 Ancient Grudge2 Dismember2 Grafdigger's Cage1 Relic of Progenitus1 Spell Pierce1 Spellskite3 Thoughtseize1 Torpor Orb1 Whipflare
-
-75 Cards
-
-##### コモン (75)
-
-4 Blinkmoth Nexus4 Darksteel Citadel4 Glimmervoid4 Inkmoth Nexus1 Island1 Steam Vents4 Arcbound Ravager4 Etched Champion1 Master of Etherium2 Memnite4 Ornithopter4 Signal Pest3 Steel Overseer4 Vault Skirge4 Cranial Plating3 Galvanic Blast2 Mox Opal4 Springleaf Drum3 Thoughtcast1 Welding Jar2 Ancient Grudge2 Dismember2 Grafdigger's Cage1 Relic of Progenitus1 Spell Pierce1 Spellskite3 Thoughtseize1 Torpor Orb1 Whipflare
-
-75 Cards
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Blinkmoth+Nexus)
-
-[手札を引き直す](https://web.archive.org/web/20140619000000/http://magic.wizards.com/ja)
-
-#### SergioGideon (3-1)
-
-##### Modern Daily #7190551 on 06/18/2014
-
-[![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)](https://web.archive.org/web/20140619000000/http://magic.wizards.com/ja/decklist/deck-list-0380f8c56c9389e7a300fa63bb0db441.txt?n=SergioGideon%20%283-1%29)
-
-[デッキリスト](#none)[データ](#none)[サンプル手札](#none)
-
-ソート順： 
-
-##### 他 (60)
-
-20 Mountain4 Eidolon of the Great Revel4 Goblin Guide4 Spark Elemental4 Flames of the Blood Hand4 Lava Spike4 Lightning Bolt4 Rift Bolt4 Searing Blaze4 Shard Volley4 Skullcrack
-
-60 Cards
-
-##### Sideboard (15)
-
-3 Dragon's Claw3 Molten Rain2 Relic of Progenitus3 Searing Blood2 Smash to Smithereens2 Volcanic Fallout
-
-##### 無色 (75)
-
-20 Mountain4 Eidolon of the Great Revel4 Goblin Guide4 Spark Elemental4 Flames of the Blood Hand4 Lava Spike4 Lightning Bolt4 Rift Bolt4 Searing Blaze4 Shard Volley4 Skullcrack3 Dragon's Claw3 Molten Rain2 Relic of Progenitus3 Searing Blood2 Smash to Smithereens2 Volcanic Fallout
-
-75 Cards
-
-##### (75)
-
-20 Mountain4 Eidolon of the Great Revel4 Goblin Guide4 Spark Elemental4 Flames of the Blood Hand4 Lava Spike4 Lightning Bolt4 Rift Bolt4 Searing Blaze4 Shard Volley4 Skullcrack3 Dragon's Claw3 Molten Rain2 Relic of Progenitus3 Searing Blood2 Smash to Smithereens2 Volcanic Fallout
-
-75 Cards
-
-##### コモン (75)
-
-20 Mountain4 Eidolon of the Great Revel4 Goblin Guide4 Spark Elemental4 Flames of the Blood Hand4 Lava Spike4 Lightning Bolt4 Rift Bolt4 Searing Blaze4 Shard Volley4 Skullcrack3 Dragon's Claw3 Molten Rain2 Relic of Progenitus3 Searing Blood2 Smash to Smithereens2 Volcanic Fallout
-
-75 Cards
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-
-[手札を引き直す](https://web.archive.org/web/20140619000000/http://magic.wizards.com/ja)
-
-#### Bane\_Bane (3-1)
-
-##### Modern Daily #7190551 on 06/18/2014
-
-[![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)](https://web.archive.org/web/20140619000000/http://magic.wizards.com/ja/decklist/deck-list-432b8bf93f5c858946e831a406d5516d.txt?n=Bane_Bane%20%283-1%29)
-
-[デッキリスト](#none)[データ](#none)[サンプル手札](#none)
-
-ソート順： 
-
-##### 他 (60)
-
-1 Desolate Lighthouse5 Island3 Misty Rainforest4 Mountain4 Scalding Tarn3 Steam Vents1 Stomping Ground2 Sulfur Falls4 Deceiver Exarch2 Grim Lavamancer2 Kiki-Jiki, Mirror Breaker2 Pestermite3 Snapcaster Mage2 Spellskite1 Blood Moon2 Dispel2 Flame Slash1 Izzet Charm2 Lightning Bolt2 Peek4 Remand4 Serum Visions4 Splinter Twin
-
-60 Cards
-
-##### Sideboard (15)
-
-1 Blood Moon1 Dispel2 Ancient Grudge2 Anger of the Gods2 Combust2 Counterflux2 Mizzium Skin1 Negate2 Relic of Progenitus
-
-##### 無色 (75)
-
-1 Desolate Lighthouse5 Island3 Misty Rainforest4 Mountain4 Scalding Tarn3 Steam Vents1 Stomping Ground2 Sulfur Falls4 Deceiver Exarch2 Grim Lavamancer2 Kiki-Jiki, Mirror Breaker2 Pestermite3 Snapcaster Mage2 Spellskite2 Blood Moon3 Dispel2 Flame Slash1 Izzet Charm2 Lightning Bolt2 Peek4 Remand4 Serum Visions4 Splinter Twin2 Ancient Grudge2 Anger of the Gods2 Combust2 Counterflux2 Mizzium Skin1 Negate2 Relic of Progenitus
-
-75 Cards
-
-##### (75)
-
-1 Desolate Lighthouse5 Island3 Misty Rainforest4 Mountain4 Scalding Tarn3 Steam Vents1 Stomping Ground2 Sulfur Falls4 Deceiver Exarch2 Grim Lavamancer2 Kiki-Jiki, Mirror Breaker2 Pestermite3 Snapcaster Mage2 Spellskite2 Blood Moon3 Dispel2 Flame Slash1 Izzet Charm2 Lightning Bolt2 Peek4 Remand4 Serum Visions4 Splinter Twin2 Ancient Grudge2 Anger of the Gods2 Combust2 Counterflux2 Mizzium Skin1 Negate2 Relic of Progenitus
-
-75 Cards
-
-##### コモン (75)
-
-1 Desolate Lighthouse5 Island3 Misty Rainforest4 Mountain4 Scalding Tarn3 Steam Vents1 Stomping Ground2 Sulfur Falls4 Deceiver Exarch2 Grim Lavamancer2 Kiki-Jiki, Mirror Breaker2 Pestermite3 Snapcaster Mage2 Spellskite2 Blood Moon3 Dispel2 Flame Slash1 Izzet Charm2 Lightning Bolt2 Peek4 Remand4 Serum Visions4 Splinter Twin2 Ancient Grudge2 Anger of the Gods2 Combust2 Counterflux2 Mizzium Skin1 Negate2 Relic of Progenitus
-
-75 Cards
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Desolate+Lighthouse)
-
-[手札を引き直す](https://web.archive.org/web/20140619000000/http://magic.wizards.com/ja)
-
-#### MarkiBolt (3-1)
-
-##### Modern Daily #7190551 on 06/18/2014
-
-[![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)](https://web.archive.org/web/20140619000000/http://magic.wizards.com/ja/decklist/deck-list-f6379aa40138c6589b8316d488870cac.txt?n=MarkiBolt%20%283-1%29)
-
-[デッキリスト](#none)[データ](#none)[サンプル手札](#none)
-
-ソート順： 
-
-##### 他 (60)
-
-9 Island2 Mountain4 Steam Vents4 Sulfur Falls4 Delver of Secrets1 Grim Lavamancer4 Snapcaster Mage1 Thundermaw Hellkite4 Young Pyromancer2 Electrolyze4 Gitaxian Probe4 Lightning Bolt3 Mana Leak4 Remand4 Serum Visions2 Spell Pierce1 Spell Snare3 Vapor Snag
-
-60 Cards
-
-##### Sideboard (15)
-
-1 Combust1 Counterflux1 Dispel1 Hibernation1 Keranos, God of Storms2 Magma Spray2 Molten Rain2 Negate2 Relic of Progenitus2 Shatterstorm
-
-##### 無色 (75)
-
-9 Island2 Mountain4 Steam Vents4 Sulfur Falls4 Delver of Secrets1 Grim Lavamancer4 Snapcaster Mage1 Thundermaw Hellkite4 Young Pyromancer2 Electrolyze4 Gitaxian Probe4 Lightning Bolt3 Mana Leak4 Remand4 Serum Visions2 Spell Pierce1 Spell Snare3 Vapor Snag1 Combust1 Counterflux1 Dispel1 Hibernation1 Keranos, God of Storms2 Magma Spray2 Molten Rain2 Negate2 Relic of Progenitus2 Shatterstorm
-
-75 Cards
-
-##### (75)
-
-9 Island2 Mountain4 Steam Vents4 Sulfur Falls4 Delver of Secrets1 Grim Lavamancer4 Snapcaster Mage1 Thundermaw Hellkite4 Young Pyromancer2 Electrolyze4 Gitaxian Probe4 Lightning Bolt3 Mana Leak4 Remand4 Serum Visions2 Spell Pierce1 Spell Snare3 Vapor Snag1 Combust1 Counterflux1 Dispel1 Hibernation1 Keranos, God of Storms2 Magma Spray2 Molten Rain2 Negate2 Relic of Progenitus2 Shatterstorm
-
-75 Cards
-
-##### コモン (75)
-
-9 Island2 Mountain4 Steam Vents4 Sulfur Falls4 Delver of Secrets1 Grim Lavamancer4 Snapcaster Mage1 Thundermaw Hellkite4 Young Pyromancer2 Electrolyze4 Gitaxian Probe4 Lightning Bolt3 Mana Leak4 Remand4 Serum Visions2 Spell Pierce1 Spell Snare3 Vapor Snag1 Combust1 Counterflux1 Dispel1 Hibernation1 Keranos, God of Storms2 Magma Spray2 Molten Rain2 Negate2 Relic of Progenitus2 Shatterstorm
-
-75 Cards
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-
-[手札を引き直す](https://web.archive.org/web/20140619000000/http://magic.wizards.com/ja)
-
-#### Bellons (3-1)
-
-##### Modern Daily #7190551 on 06/18/2014
-
-[![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)](https://web.archive.org/web/20140619000000/http://magic.wizards.com/ja/decklist/deck-list-41f48c0cc8d0cb7a65d2409f7787cd1b.txt?n=Bellons%20%283-1%29)
-
-[デッキリスト](#none)[データ](#none)[サンプル手札](#none)
-
-ソート順： 
-
-##### 他 (60)
-
-4 Arid Mesa2 Forest1 Horizon Canopy1 Kessig Wolf Run4 Misty Rainforest1 Mountain2 Plains1 Sacred Foundry2 Stomping Ground2 Temple Garden2 Verdant Catacombs4 Knight of the Reliquary3 Loxodon Smiter4 Noble Hierarch3 Qasali Pridemage2 Scavenging Ooze4 Tarmogoyf4 Wild Nacatl4 Lightning Bolt4 Lightning Helix4 Path to Exile1 Sword of Feast and Famine1 Sword of War and Peace
-
-60 Cards
-
-##### Sideboard (15)
-
-2 Aven Mindcensor3 Blood Moon2 Choke2 Combust3 Stony Silence1 Thrun, the Last Troll2 Torpor Orb
-
-##### 無色 (75)
-
-4 Arid Mesa2 Forest1 Horizon Canopy1 Kessig Wolf Run4 Misty Rainforest1 Mountain2 Plains1 Sacred Foundry2 Stomping Ground2 Temple Garden2 Verdant Catacombs4 Knight of the Reliquary3 Loxodon Smiter4 Noble Hierarch3 Qasali Pridemage2 Scavenging Ooze4 Tarmogoyf4 Wild Nacatl4 Lightning Bolt4 Lightning Helix4 Path to Exile1 Sword of Feast and Famine1 Sword of War and Peace2 Aven Mindcensor3 Blood Moon2 Choke2 Combust3 Stony Silence1 Thrun, the Last Troll2 Torpor Orb
-
-75 Cards
-
-##### (75)
-
-4 Arid Mesa2 Forest1 Horizon Canopy1 Kessig Wolf Run4 Misty Rainforest1 Mountain2 Plains1 Sacred Foundry2 Stomping Ground2 Temple Garden2 Verdant Catacombs4 Knight of the Reliquary3 Loxodon Smiter4 Noble Hierarch3 Qasali Pridemage2 Scavenging Ooze4 Tarmogoyf4 Wild Nacatl4 Lightning Bolt4 Lightning Helix4 Path to Exile1 Sword of Feast and Famine1 Sword of War and Peace2 Aven Mindcensor3 Blood Moon2 Choke2 Combust3 Stony Silence1 Thrun, the Last Troll2 Torpor Orb
-
-75 Cards
-
-##### コモン (75)
-
-4 Arid Mesa2 Forest1 Horizon Canopy1 Kessig Wolf Run4 Misty Rainforest1 Mountain2 Plains1 Sacred Foundry2 Stomping Ground2 Temple Garden2 Verdant Catacombs4 Knight of the Reliquary3 Loxodon Smiter4 Noble Hierarch3 Qasali Pridemage2 Scavenging Ooze4 Tarmogoyf4 Wild Nacatl4 Lightning Bolt4 Lightning Helix4 Path to Exile1 Sword of Feast and Famine1 Sword of War and Peace2 Aven Mindcensor3 Blood Moon2 Choke2 Combust3 Stony Silence1 Thrun, the Last Troll2 Torpor Orb
-
-75 Cards
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Arid+Mesa)
-
-[手札を引き直す](https://web.archive.org/web/20140619000000/http://magic.wizards.com/ja)
-
-#### tamachan (3-1)
-
-##### Modern Daily #7190551 on 06/18/2014
-
-[![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)](https://web.archive.org/web/20140619000000/http://magic.wizards.com/ja/decklist/deck-list-8f6a7b5f1e14acaa49ce4955105a3315.txt?n=tamachan%20%283-1%29)
-
-[デッキリスト](#none)[データ](#none)[サンプル手札](#none)
-
-ソート順： 
-
-##### 他 (60)
-
-6 Island2 Mountain4 Scalding Tarn4 Steam Vents3 Sulfur Falls4 Delver of Secrets2 Grim Lavamancer4 Snapcaster Mage4 Young Pyromancer1 Deprive1 Electrolyze4 Gitaxian Probe4 Lightning Bolt2 Mana Leak2 Pillar of Flame2 Remand4 Serum Visions2 Spell Pierce2 Spell Snare1 Sword of Fire and Ice2 Vapor Snag
-
-60 Cards
-
-##### Sideboard (15)
-
-1 Deprive2 Blood Moon1 Combust1 Dismember1 Dispel1 Engineered Explosives1 Izzet Staticaster2 Relic of Progenitus2 Shattering Spree2 Spellskite1 Threads of Disloyalty
-
-##### 無色 (75)
-
-6 Island2 Mountain4 Scalding Tarn4 Steam Vents3 Sulfur Falls4 Delver of Secrets2 Grim Lavamancer4 Snapcaster Mage4 Young Pyromancer2 Deprive1 Electrolyze4 Gitaxian Probe4 Lightning Bolt2 Mana Leak2 Pillar of Flame2 Remand4 Serum Visions2 Spell Pierce2 Spell Snare1 Sword of Fire and Ice2 Vapor Snag2 Blood Moon1 Combust1 Dismember1 Dispel1 Engineered Explosives1 Izzet Staticaster2 Relic of Progenitus2 Shattering Spree2 Spellskite1 Threads of Disloyalty
-
-75 Cards
-
-##### (75)
-
-6 Island2 Mountain4 Scalding Tarn4 Steam Vents3 Sulfur Falls4 Delver of Secrets2 Grim Lavamancer4 Snapcaster Mage4 Young Pyromancer2 Deprive1 Electrolyze4 Gitaxian Probe4 Lightning Bolt2 Mana Leak2 Pillar of Flame2 Remand4 Serum Visions2 Spell Pierce2 Spell Snare1 Sword of Fire and Ice2 Vapor Snag2 Blood Moon1 Combust1 Dismember1 Dispel1 Engineered Explosives1 Izzet Staticaster2 Relic of Progenitus2 Shattering Spree2 Spellskite1 Threads of Disloyalty
-
-75 Cards
-
-##### コモン (75)
-
-6 Island2 Mountain4 Scalding Tarn4 Steam Vents3 Sulfur Falls4 Delver of Secrets2 Grim Lavamancer4 Snapcaster Mage4 Young Pyromancer2 Deprive1 Electrolyze4 Gitaxian Probe4 Lightning Bolt2 Mana Leak2 Pillar of Flame2 Remand4 Serum Visions2 Spell Pierce2 Spell Snare1 Sword of Fire and Ice2 Vapor Snag2 Blood Moon1 Combust1 Dismember1 Dispel1 Engineered Explosives1 Izzet Staticaster2 Relic of Progenitus2 Shattering Spree2 Spellskite1 Threads of Disloyalty
-
-75 Cards
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-
-[手札を引き直す](https://web.archive.org/web/20140619000000/http://magic.wizards.com/ja)
-
-#### Vlancef1 (3-1)
-
-##### Modern Daily #7190551 on 06/18/2014
-
-[![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)](https://web.archive.org/web/20140619000000/http://magic.wizards.com/ja/decklist/deck-list-c3e296e917fed3c3483d790d4436afd4.txt?n=Vlancef1%20%283-1%29)
-
-[デッキリスト](#none)[データ](#none)[サンプル手札](#none)
-
-ソート順： 
-
-##### 他 (60)
-
-4 Arid Mesa1 Blood Crypt1 Breeding Pool1 Hallowed Fountain2 Marsh Flats4 Misty Rainforest1 Plains1 Sacred Foundry3 Scalding Tarn1 Steam Vents1 Stomping Ground1 Temple Garden3 Geist of Saint Traft2 Ghor-Clan Rampager2 Qasali Pridemage3 Snapcaster Mage4 Steppe Lynx4 Tarmogoyf4 Wild Nacatl2 Boros Charm4 Lightning Bolt4 Lightning Helix3 Path to Exile4 Tribal Flames
-
-60 Cards
-
-##### Sideboard (15)
-
-1 Path to Exile1 Ancient Grudge1 Destructive Revelry1 Elspeth, Knight-Errant1 Ethersworn Canonist1 Go for the Throat1 Kataki, War's Wage1 Rakdos Charm1 Rule of Law2 Spell Pierce1 Thalia, Guardian of Thraben2 Unflinching Courage1 Wear // Tear
-
-##### 無色 (75)
-
-4 Arid Mesa1 Blood Crypt1 Breeding Pool1 Hallowed Fountain2 Marsh Flats4 Misty Rainforest1 Plains1 Sacred Foundry3 Scalding Tarn1 Steam Vents1 Stomping Ground1 Temple Garden3 Geist of Saint Traft2 Ghor-Clan Rampager2 Qasali Pridemage3 Snapcaster Mage4 Steppe Lynx4 Tarmogoyf4 Wild Nacatl2 Boros Charm4 Lightning Bolt4 Lightning Helix4 Path to Exile4 Tribal Flames1 Ancient Grudge1 Destructive Revelry1 Elspeth, Knight-Errant1 Ethersworn Canonist1 Go for the Throat1 Kataki, War's Wage1 Rakdos Charm1 Rule of Law2 Spell Pierce1 Thalia, Guardian of Thraben2 Unflinching Courage1 Wear // Tear
-
-75 Cards
-
-##### (75)
-
-4 Arid Mesa1 Blood Crypt1 Breeding Pool1 Hallowed Fountain2 Marsh Flats4 Misty Rainforest1 Plains1 Sacred Foundry3 Scalding Tarn1 Steam Vents1 Stomping Ground1 Temple Garden3 Geist of Saint Traft2 Ghor-Clan Rampager2 Qasali Pridemage3 Snapcaster Mage4 Steppe Lynx4 Tarmogoyf4 Wild Nacatl2 Boros Charm4 Lightning Bolt4 Lightning Helix4 Path to Exile4 Tribal Flames1 Ancient Grudge1 Destructive Revelry1 Elspeth, Knight-Errant1 Ethersworn Canonist1 Go for the Throat1 Kataki, War's Wage1 Rakdos Charm1 Rule of Law2 Spell Pierce1 Thalia, Guardian of Thraben2 Unflinching Courage1 Wear // Tear
-
-75 Cards
-
-##### コモン (75)
-
-4 Arid Mesa1 Blood Crypt1 Breeding Pool1 Hallowed Fountain2 Marsh Flats4 Misty Rainforest1 Plains1 Sacred Foundry3 Scalding Tarn1 Steam Vents1 Stomping Ground1 Temple Garden3 Geist of Saint Traft2 Ghor-Clan Rampager2 Qasali Pridemage3 Snapcaster Mage4 Steppe Lynx4 Tarmogoyf4 Wild Nacatl2 Boros Charm4 Lightning Bolt4 Lightning Helix4 Path to Exile4 Tribal Flames1 Ancient Grudge1 Destructive Revelry1 Elspeth, Knight-Errant1 Ethersworn Canonist1 Go for the Throat1 Kataki, War's Wage1 Rakdos Charm1 Rule of Law2 Spell Pierce1 Thalia, Guardian of Thraben2 Unflinching Courage1 Wear // Tear
-
-75 Cards
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Arid+Mesa)
-
-[手札を引き直す](https://web.archive.org/web/20140619000000/http://magic.wizards.com/ja)
-
-#### ccomakoto (3-1)
-
-##### Modern Daily #7190551 on 06/18/2014
-
-[![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)](https://web.archive.org/web/20140619000000/http://magic.wizards.com/ja/decklist/deck-list-7cacab8448b93fde7159891875e3d8d1.txt?n=ccomakoto%20%283-1%29)
-
-[デッキリスト](#none)[データ](#none)[サンプル手札](#none)
-
-ソート順： 
-
-##### 他 (60)
-
-3 Blackcleave Cliffs1 Blood Crypt1 Forest2 Marsh Flats2 Misty Rainforest2 Overgrown Tomb4 Raging Ravine1 Stomping Ground2 Swamp1 Tectonic Edge1 Twilight Mire4 Verdant Catacombs2 Courser of Kruphix3 Dark Confidant4 Scavenging Ooze4 Tarmogoyf3 Abrupt Decay1 Burst Lightning2 Chandra, Pyromaster1 Dismember3 Inquisition of Kozilek2 Jund Charm2 Lightning Bolt4 Liliana of the Veil1 Maelstrom Pulse1 Slaughter Pact3 Thoughtseize
-
-60 Cards
-
-##### Sideboard (15)
-
-1 Thoughtseize2 Anger of the Gods4 Fulminator Mage1 Golgari Charm2 Obstinate Baloth1 Olivia Voldaren1 Putrefy1 Seal of Primordium2 Shatterstorm
-
-##### 無色 (75)
-
-3 Blackcleave Cliffs1 Blood Crypt1 Forest2 Marsh Flats2 Misty Rainforest2 Overgrown Tomb4 Raging Ravine1 Stomping Ground2 Swamp1 Tectonic Edge1 Twilight Mire4 Verdant Catacombs2 Courser of Kruphix3 Dark Confidant4 Scavenging Ooze4 Tarmogoyf3 Abrupt Decay1 Burst Lightning2 Chandra, Pyromaster1 Dismember3 Inquisition of Kozilek2 Jund Charm2 Lightning Bolt4 Liliana of the Veil1 Maelstrom Pulse1 Slaughter Pact4 Thoughtseize2 Anger of the Gods4 Fulminator Mage1 Golgari Charm2 Obstinate Baloth1 Olivia Voldaren1 Putrefy1 Seal of Primordium2 Shatterstorm
-
-75 Cards
-
-##### (75)
-
-3 Blackcleave Cliffs1 Blood Crypt1 Forest2 Marsh Flats2 Misty Rainforest2 Overgrown Tomb4 Raging Ravine1 Stomping Ground2 Swamp1 Tectonic Edge1 Twilight Mire4 Verdant Catacombs2 Courser of Kruphix3 Dark Confidant4 Scavenging Ooze4 Tarmogoyf3 Abrupt Decay1 Burst Lightning2 Chandra, Pyromaster1 Dismember3 Inquisition of Kozilek2 Jund Charm2 Lightning Bolt4 Liliana of the Veil1 Maelstrom Pulse1 Slaughter Pact4 Thoughtseize2 Anger of the Gods4 Fulminator Mage1 Golgari Charm2 Obstinate Baloth1 Olivia Voldaren1 Putrefy1 Seal of Primordium2 Shatterstorm
-
-75 Cards
-
-##### コモン (75)
-
-3 Blackcleave Cliffs1 Blood Crypt1 Forest2 Marsh Flats2 Misty Rainforest2 Overgrown Tomb4 Raging Ravine1 Stomping Ground2 Swamp1 Tectonic Edge1 Twilight Mire4 Verdant Catacombs2 Courser of Kruphix3 Dark Confidant4 Scavenging Ooze4 Tarmogoyf3 Abrupt Decay1 Burst Lightning2 Chandra, Pyromaster1 Dismember3 Inquisition of Kozilek2 Jund Charm2 Lightning Bolt4 Liliana of the Veil1 Maelstrom Pulse1 Slaughter Pact4 Thoughtseize2 Anger of the Gods4 Fulminator Mage1 Golgari Charm2 Obstinate Baloth1 Olivia Voldaren1 Putrefy1 Seal of Primordium2 Shatterstorm
-
-75 Cards
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Blackcleave+Cliffs)
-
-[手札を引き直す](https://web.archive.org/web/20140619000000/http://magic.wizards.com/ja)
-
-#### marioivo (3-1)
-
-##### Modern Daily #7190551 on 06/18/2014
-
-[![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)](https://web.archive.org/web/20140619000000/http://magic.wizards.com/ja/decklist/deck-list-5f71c94650c97ffaec8ee17efe80df9a.txt?n=marioivo%20%283-1%29)
-
-[デッキリスト](#none)[データ](#none)[サンプル手札](#none)
-
-ソート順： 
-
-##### 他 (60)
-
-4 Blackcleave Cliffs1 Blood Crypt2 Forest1 Marsh Flats1 Misty Rainforest1 Overgrown Tomb3 Raging Ravine1 Stomping Ground2 Swamp1 Treetop Village3 Twilight Mire4 Verdant Catacombs2 Courser of Kruphix4 Dark Confidant2 Huntmaster of the Fells3 Scavenging Ooze4 Tarmogoyf4 Abrupt Decay2 Dismember3 Inquisition of Kozilek4 Lightning Bolt3 Liliana of the Veil2 Maelstrom Pulse3 Thoughtseize
-
-60 Cards
-
-##### Sideboard (15)
-
-1 Inquisition of Kozilek1 Thoughtseize2 Ancient Grudge2 Chandra, Pyromaster1 Choke3 Fulminator Mage1 Grafdigger's Cage2 Magma Spray2 Obstinate Baloth
-
-##### 無色 (75)
-
-4 Blackcleave Cliffs1 Blood Crypt2 Forest1 Marsh Flats1 Misty Rainforest1 Overgrown Tomb3 Raging Ravine1 Stomping Ground2 Swamp1 Treetop Village3 Twilight Mire4 Verdant Catacombs2 Courser of Kruphix4 Dark Confidant2 Huntmaster of the Fells3 Scavenging Ooze4 Tarmogoyf4 Abrupt Decay2 Dismember4 Inquisition of Kozilek4 Lightning Bolt3 Liliana of the Veil2 Maelstrom Pulse4 Thoughtseize2 Ancient Grudge2 Chandra, Pyromaster1 Choke3 Fulminator Mage1 Grafdigger's Cage2 Magma Spray2 Obstinate Baloth
-
-75 Cards
-
-##### (75)
-
-4 Blackcleave Cliffs1 Blood Crypt2 Forest1 Marsh Flats1 Misty Rainforest1 Overgrown Tomb3 Raging Ravine1 Stomping Ground2 Swamp1 Treetop Village3 Twilight Mire4 Verdant Catacombs2 Courser of Kruphix4 Dark Confidant2 Huntmaster of the Fells3 Scavenging Ooze4 Tarmogoyf4 Abrupt Decay2 Dismember4 Inquisition of Kozilek4 Lightning Bolt3 Liliana of the Veil2 Maelstrom Pulse4 Thoughtseize2 Ancient Grudge2 Chandra, Pyromaster1 Choke3 Fulminator Mage1 Grafdigger's Cage2 Magma Spray2 Obstinate Baloth
-
-75 Cards
-
-##### コモン (75)
-
-4 Blackcleave Cliffs1 Blood Crypt2 Forest1 Marsh Flats1 Misty Rainforest1 Overgrown Tomb3 Raging Ravine1 Stomping Ground2 Swamp1 Treetop Village3 Twilight Mire4 Verdant Catacombs2 Courser of Kruphix4 Dark Confidant2 Huntmaster of the Fells3 Scavenging Ooze4 Tarmogoyf4 Abrupt Decay2 Dismember4 Inquisition of Kozilek4 Lightning Bolt3 Liliana of the Veil2 Maelstrom Pulse4 Thoughtseize2 Ancient Grudge2 Chandra, Pyromaster1 Choke3 Fulminator Mage1 Grafdigger's Cage2 Magma Spray2 Obstinate Baloth
-
-75 Cards
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Blackcleave+Cliffs)
-
-[手札を引き直す](https://web.archive.org/web/20140619000000/http://magic.wizards.com/ja)
+<section class="archive-deck" data-deck id="diemx_-">
+<h2>Diem4x (4-0)</h2>
+<p class="archive-deck-subtitle">Modern Daily #7190551 on 06/18/2014</p>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>クリーチャー (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Birds%2Bof%2BParadise">Birds of Paradise</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>土地 (4)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Forest">Forest</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Swamp">Swamp</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>ALTRI (52)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Gavony+Township">Gavony Township</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Godless+Shrine">Godless Shrine</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Marsh+Flats">Marsh Flats</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Misty+Rainforest">Misty Rainforest</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Overgrown+Tomb">Overgrown Tomb</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Razorverge+Thicket">Razorverge Thicket</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Temple+Garden">Temple Garden</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Verdant+Catacombs">Verdant Catacombs</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Archangel+of+Thune">Archangel of Thune</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Eternal+Witness">Eternal Witness</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Harmonic+Sliver">Harmonic Sliver</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Kitchen+Finks">Kitchen Finks</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Linvala%2C+Keeper+of+Silence">Linvala, Keeper of Silence</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Murderous+Redcap">Murderous Redcap</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Noble+Hierarch">Noble Hierarch</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Orzhov+Pontiff">Orzhov Pontiff</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Restoration+Angel">Restoration Angel</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Reveillark">Reveillark</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Scavenging+Ooze">Scavenging Ooze</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Shriekmaw">Shriekmaw</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Sin+Collector">Sin Collector</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Spellskite">Spellskite</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Spike+Feeder">Spike Feeder</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Voice+of+Resurgence">Voice of Resurgence</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Wall+of+Roots">Wall of Roots</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Abrupt+Decay">Abrupt Decay</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Birthing+Pod">Birthing Pod</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Chord+of+Calling">Chord of Calling</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Thoughtseize">Thoughtseize</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (15)</h3>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Linvala%2C+Keeper+of+Silence">Linvala, Keeper of Silence</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Orzhov+Pontiff">Orzhov Pontiff</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Thoughtseize">Thoughtseize</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Aven+Mindcensor">Aven Mindcensor</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Creeping+Corrosion">Creeping Corrosion</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Dismember">Dismember</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Eidolon+of+Rhetoric">Eidolon of Rhetoric</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Entomber+Exarch">Entomber Exarch</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Lingering+Souls">Lingering Souls</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Path+to+Exile">Path to Exile</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Qasali+Pridemage">Qasali Pridemage</a></li>
+</ul>
+</div>
+</div>
+</div>
+</section>
+
+<section class="archive-deck" data-deck id="hocking_-">
+<h2>Hocking (4-0)</h2>
+<p class="archive-deck-subtitle">Modern Daily #7190551 on 06/18/2014</p>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>他 (60)</h4>
+<ul>
+<li data-quantity="19"><span class="archive-deck-quantity">19</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Mountain">Mountain</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Eidolon+of+the+Great+Revel">Eidolon of the Great Revel</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Goblin+Guide">Goblin Guide</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Hellspark+Elemental">Hellspark Elemental</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Spark+Elemental">Spark Elemental</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Flames+of+the+Blood+Hand">Flames of the Blood Hand</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Lava+Spike">Lava Spike</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Lightning+Bolt">Lightning Bolt</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Rift+Bolt">Rift Bolt</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Searing+Blaze">Searing Blaze</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Shard+Volley">Shard Volley</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Skullcrack">Skullcrack</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (15)</h3>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Combust">Combust</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Dragon%27s+Claw">Dragon's Claw</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Molten+Rain">Molten Rain</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Relic+of+Progenitus">Relic of Progenitus</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Shattering+Spree">Shattering Spree</a></li>
+</ul>
+</div>
+</div>
+</div>
+</section>
+
+<section class="archive-deck" data-deck id="landstar_-">
+<h2>Landstar (4-0)</h2>
+<p class="archive-deck-subtitle">Modern Daily #7190551 on 06/18/2014</p>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>他 (60)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Eye+of+Ugin">Eye of Ugin</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Forest">Forest</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Ghost+Quarter">Ghost Quarter</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Stomping+Ground">Stomping Ground</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Urza%27s+Mine">Urza's Mine</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Urza%27s+Power+Plant">Urza's Power Plant</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Urza%27s+Tower">Urza's Tower</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Emrakul%2C+the+Aeons+Torn">Emrakul, the Aeons Torn</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Wurmcoil+Engine">Wurmcoil Engine</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Ancient+Stirrings">Ancient Stirrings</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Chromatic+Sphere">Chromatic Sphere</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Chromatic+Star">Chromatic Star</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Expedition+Map">Expedition Map</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Karn+Liberated">Karn Liberated</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Oblivion+Stone">Oblivion Stone</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Pyroclasm">Pyroclasm</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Relic+of+Progenitus">Relic of Progenitus</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Sylvan+Scrying">Sylvan Scrying</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (15)</h3>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Wurmcoil+Engine">Wurmcoil Engine</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Boil">Boil</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Combust">Combust</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Crucible+of+Worlds">Crucible of Worlds</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Defense+Grid">Defense Grid</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Dismember">Dismember</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Nature%27s+Claim">Nature's Claim</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Torpor+Orb">Torpor Orb</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Vandalblast">Vandalblast</a></li>
+</ul>
+</div>
+</div>
+</div>
+</section>
+
+<section class="archive-deck" data-deck id="fiscruel_-">
+<h2>F8iscruel (4-0)</h2>
+<p class="archive-deck-subtitle">Modern Daily #7190551 on 06/18/2014</p>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>他 (60)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Blinkmoth+Nexus">Blinkmoth Nexus</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Darksteel+Citadel">Darksteel Citadel</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Glimmervoid">Glimmervoid</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Inkmoth+Nexus">Inkmoth Nexus</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Arcbound+Ravager">Arcbound Ravager</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Etched+Champion">Etched Champion</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Master+of+Etherium">Master of Etherium</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Memnite">Memnite</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Ornithopter">Ornithopter</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Signal+Pest">Signal Pest</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Spellskite">Spellskite</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Steel+Overseer">Steel Overseer</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Vault+Skirge">Vault Skirge</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Cranial+Plating">Cranial Plating</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Galvanic+Blast">Galvanic Blast</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Mox+Opal">Mox Opal</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Springleaf+Drum">Springleaf Drum</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Thoughtcast">Thoughtcast</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Welding+Jar">Welding Jar</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (15)</h3>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Etched+Champion">Etched Champion</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Spellskite">Spellskite</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Ancient+Grudge">Ancient Grudge</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Grafdigger%27s+Cage">Grafdigger's Cage</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Ray+of+Revelation">Ray of Revelation</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Relic+of+Progenitus">Relic of Progenitus</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Spell+Pierce">Spell Pierce</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Thoughtseize">Thoughtseize</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Torpor+Orb">Torpor Orb</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Whipflare">Whipflare</a></li>
+</ul>
+</div>
+</div>
+</div>
+</section>
+
+<section class="archive-deck" data-deck id="joeslayer_-">
+<h2>JoeSlayer (4-0)</h2>
+<p class="archive-deck-subtitle">Modern Daily #7190551 on 06/18/2014</p>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>他 (60)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Boros+Garrison">Boros Garrison</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Cavern+of+Souls">Cavern of Souls</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Forest">Forest</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Gemstone+Mine">Gemstone Mine</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Golgari+Rot+Farm">Golgari Rot Farm</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Gruul+Turf">Gruul Turf</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Kabira+Crossroads">Kabira Crossroads</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Khalni+Garden">Khalni Garden</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Selesnya+Sanctuary">Selesnya Sanctuary</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Simic+Growth+Chamber">Simic Growth Chamber</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Slayers%27+Stronghold">Slayers' Stronghold</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Sunhome%2C+Fortress+of+the+Legion">Sunhome, Fortress of the Legion</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Temple+of+Mystery">Temple of Mystery</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Tendo+Ice+Bridge">Tendo Ice Bridge</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Tolaria+West">Tolaria West</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Vesuva">Vesuva</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Azusa%2C+Lost+but+Seeking">Azusa, Lost but Seeking</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Primeval+Titan">Primeval Titan</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Amulet+of+Vigor">Amulet of Vigor</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Ancient+Stirrings">Ancient Stirrings</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Hive+Mind">Hive Mind</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Pact+of+Negation">Pact of Negation</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Serum+Visions">Serum Visions</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Slaughter+Pact">Slaughter Pact</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Summer+Bloom">Summer Bloom</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Summoner%27s+Pact">Summoner's Pact</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (15)</h3>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Damping+Matrix">Damping Matrix</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Engineered+Explosives">Engineered Explosives</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Eternal+Witness">Eternal Witness</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Ghost+Quarter">Ghost Quarter</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Grafdigger%27s+Cage">Grafdigger's Cage</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Pithing+Needle">Pithing Needle</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Pyroclasm">Pyroclasm</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Seal+of+Primordium">Seal of Primordium</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Stony+Silence">Stony Silence</a></li>
+</ul>
+</div>
+</div>
+</div>
+</section>
+
+<section class="archive-deck" data-deck id="rastaf_-">
+<h2>rastaf (4-0)</h2>
+<p class="archive-deck-subtitle">Modern Daily #7190551 on 06/18/2014</p>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>他 (60)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Breeding+Pool">Breeding Pool</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Cascade+Bluffs">Cascade Bluffs</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Flooded+Grove">Flooded Grove</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Forest">Forest</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Halimar+Depths">Halimar Depths</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Island">Island</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Misty+Rainforest">Misty Rainforest</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Mountain">Mountain</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Steam+Vents">Steam Vents</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Stomping+Ground">Stomping Ground</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Valakut%2C+the+Molten+Pinnacle">Valakut, the Molten Pinnacle</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Sakura-Tribe+Elder">Sakura-Tribe Elder</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Snapcaster+Mage">Snapcaster Mage</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Cryptic+Command">Cryptic Command</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Electrolyze">Electrolyze</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Farseek">Farseek</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Izzet+Charm">Izzet Charm</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Remand">Remand</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Repeal">Repeal</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Scapeshift">Scapeshift</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Search+for+Tomorrow">Search for Tomorrow</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Serum+Visions">Serum Visions</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Telling+Time">Telling Time</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (15)</h3>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Ancient+Grudge">Ancient Grudge</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Anger+of+the+Gods">Anger of the Gods</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Batterskull">Batterskull</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Engineered+Explosives">Engineered Explosives</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Obstinate+Baloth">Obstinate Baloth</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Relic+of+Progenitus">Relic of Progenitus</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Spellskite">Spellskite</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Swan+Song">Swan Song</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Vendilion+Clique">Vendilion Clique</a></li>
+</ul>
+</div>
+</div>
+</div>
+</section>
+
+<section class="archive-deck" data-deck id="_tow_-">
+<h2>_ToW (3-1)</h2>
+<p class="archive-deck-subtitle">Modern Daily #7190551 on 06/18/2014</p>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>他 (60)</h4>
+<ul>
+<li data-quantity="5"><span class="archive-deck-quantity">5</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Island">Island</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Misty+Rainforest">Misty Rainforest</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Mountain">Mountain</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Scalding+Tarn">Scalding Tarn</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Steam+Vents">Steam Vents</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Sulfur+Falls">Sulfur Falls</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Delver+of+Secrets">Delver of Secrets</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Grim+Lavamancer">Grim Lavamancer</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Snapcaster+Mage">Snapcaster Mage</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Young+Pyromancer">Young Pyromancer</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Electrolyze">Electrolyze</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Gitaxian+Probe">Gitaxian Probe</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Lightning+Bolt">Lightning Bolt</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Mana+Leak">Mana Leak</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Pillar+of+Flame">Pillar of Flame</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Remand">Remand</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Serum+Visions">Serum Visions</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Spell+Pierce">Spell Pierce</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Spell+Snare">Spell Snare</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Sword+of+Fire+and+Ice">Sword of Fire and Ice</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Vapor+Snag">Vapor Snag</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (15)</h3>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Combust">Combust</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Counterflux">Counterflux</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Dispel">Dispel</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Izzet+Staticaster">Izzet Staticaster</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Molten+Rain">Molten Rain</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Negate">Negate</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Relic+of+Progenitus">Relic of Progenitus</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Shatterstorm">Shatterstorm</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Twisted+Image">Twisted Image</a></li>
+</ul>
+</div>
+</div>
+</div>
+</section>
+
+<section class="archive-deck" data-deck id="blind_kid_-">
+<h2>Blind_Kid (3-1)</h2>
+<p class="archive-deck-subtitle">Modern Daily #7190551 on 06/18/2014</p>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>他 (60)</h4>
+<ul>
+<li data-quantity="20"><span class="archive-deck-quantity">20</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Mountain">Mountain</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Goblin+Guide">Goblin Guide</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Hellspark+Elemental">Hellspark Elemental</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Spark+Elemental">Spark Elemental</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Flames+of+the+Blood+Hand">Flames of the Blood Hand</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Lava+Spike">Lava Spike</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Lightning+Bolt">Lightning Bolt</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Rift+Bolt">Rift Bolt</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Searing+Blaze">Searing Blaze</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Shard+Volley">Shard Volley</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Skullcrack">Skullcrack</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (15)</h3>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Aura+Barbs">Aura Barbs</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Combust">Combust</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Relic+of+Progenitus">Relic of Progenitus</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Satyr+Firedancer">Satyr Firedancer</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Searing+Blood">Searing Blood</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Smash+to+Smithereens">Smash to Smithereens</a></li>
+</ul>
+</div>
+</div>
+</div>
+</section>
+
+<section class="archive-deck" data-deck id="bweezy_-">
+<h2>bweezy (3-1)</h2>
+<p class="archive-deck-subtitle">Modern Daily #7190551 on 06/18/2014</p>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>他 (60)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Celestial+Colonnade">Celestial Colonnade</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Hallowed+Fountain">Hallowed Fountain</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Island">Island</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Marsh+Flats">Marsh Flats</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Misty+Rainforest">Misty Rainforest</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Plains">Plains</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Scalding+Tarn">Scalding Tarn</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Tectonic+Edge">Tectonic Edge</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Watery+Grave">Watery Grave</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Blade+Splicer">Blade Splicer</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Restoration+Angel">Restoration Angel</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Snapcaster+Mage">Snapcaster Mage</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Vendilion+Clique">Vendilion Clique</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Cryptic+Command">Cryptic Command</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Gitaxian+Probe">Gitaxian Probe</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Lingering+Souls">Lingering Souls</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Mana+Leak">Mana Leak</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Path+to+Exile">Path to Exile</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Remand">Remand</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Serum+Visions">Serum Visions</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Spell+Snare">Spell Snare</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Sunlance">Sunlance</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Twisted+Image">Twisted Image</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (15)</h3>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Aven+Mindcensor">Aven Mindcensor</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Batterskull">Batterskull</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Disenchant">Disenchant</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Meddling+Mage">Meddling Mage</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Relic+of+Progenitus">Relic of Progenitus</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Stony+Silence">Stony Silence</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Supreme+Verdict">Supreme Verdict</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Timely+Reinforcements">Timely Reinforcements</a></li>
+</ul>
+</div>
+</div>
+</div>
+</section>
+
+<section class="archive-deck" data-deck id="midorli_-">
+<h2>midorli (3-1)</h2>
+<p class="archive-deck-subtitle">Modern Daily #7190551 on 06/18/2014</p>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>他 (60)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Forest">Forest</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Gavony+Township">Gavony Township</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Ghost+Quarter">Ghost Quarter</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Horizon+Canopy">Horizon Canopy</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Plains">Plains</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Razorverge+Thicket">Razorverge Thicket</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Temple+Garden">Temple Garden</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Aven+Mindcensor">Aven Mindcensor</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Blade+Splicer">Blade Splicer</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Flickerwisp">Flickerwisp</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Leonin+Arbiter">Leonin Arbiter</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Linvala%2C+Keeper+of+Silence">Linvala, Keeper of Silence</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Loxodon+Smiter">Loxodon Smiter</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Noble+Hierarch">Noble Hierarch</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Restoration+Angel">Restoration Angel</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Scavenging+Ooze">Scavenging Ooze</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Thalia%2C+Guardian+of+Thraben">Thalia, Guardian of Thraben</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Aether+Vial">Aether Vial</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Path+to+Exile">Path to Exile</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (15)</h3>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Burrenton+Forge-Tender">Burrenton Forge-Tender</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Creeping+Corrosion">Creeping Corrosion</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Dismember">Dismember</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Gaddock+Teeg">Gaddock Teeg</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Kor+Firewalker">Kor Firewalker</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Mark+of+Asylum">Mark of Asylum</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Qasali+Pridemage">Qasali Pridemage</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Rule+of+Law">Rule of Law</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Sunlance">Sunlance</a></li>
+</ul>
+</div>
+</div>
+</div>
+</section>
+
+<section class="archive-deck" data-deck id="sand__crab_-">
+<h2>Sand__Crab (3-1)</h2>
+<p class="archive-deck-subtitle">Modern Daily #7190551 on 06/18/2014</p>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>他 (60)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Blackcleave+Cliffs">Blackcleave Cliffs</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Blood+Crypt">Blood Crypt</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Copperline+Gorge">Copperline Gorge</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Forest">Forest</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Misty+Rainforest">Misty Rainforest</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Overgrown+Tomb">Overgrown Tomb</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Swamp">Swamp</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Verdant+Catacombs">Verdant Catacombs</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Deadshot+Minotaur">Deadshot Minotaur</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Fulminator+Mage">Fulminator Mage</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Monstrous+Carabid">Monstrous Carabid</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Simian+Spirit+Guide">Simian Spirit Guide</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Street+Wraith">Street Wraith</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Twisted+Abomination">Twisted Abomination</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Valley+Rannet">Valley Rannet</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Blood+Moon">Blood Moon</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Demonic+Dread">Demonic Dread</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Dismember">Dismember</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Living+End">Living End</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Violent+Outburst">Violent Outburst</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (15)</h3>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Faerie+Macabre">Faerie Macabre</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Ingot+Chewer">Ingot Chewer</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Ricochet+Trap">Ricochet Trap</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Slaughter+Games">Slaughter Games</a></li>
+</ul>
+</div>
+</div>
+</div>
+</section>
+
+<section class="archive-deck" data-deck id="yatre_-">
+<h2>Yatre (3-1)</h2>
+<p class="archive-deck-subtitle">Modern Daily #7190551 on 06/18/2014</p>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>他 (60)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Forest">Forest</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Gavony+Township">Gavony Township</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Godless+Shrine">Godless Shrine</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Marsh+Flats">Marsh Flats</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Misty+Rainforest">Misty Rainforest</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Overgrown+Tomb">Overgrown Tomb</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Plains">Plains</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Razorverge+Thicket">Razorverge Thicket</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Swamp">Swamp</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Temple+Garden">Temple Garden</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Verdant+Catacombs">Verdant Catacombs</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Archangel+of+Thune">Archangel of Thune</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Birds+of+Paradise">Birds of Paradise</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Eternal+Witness">Eternal Witness</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Harmonic+Sliver">Harmonic Sliver</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Kitchen+Finks">Kitchen Finks</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Linvala%2C+Keeper+of+Silence">Linvala, Keeper of Silence</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Murderous+Redcap">Murderous Redcap</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Noble+Hierarch">Noble Hierarch</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Orzhov+Pontiff">Orzhov Pontiff</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Phyrexian+Metamorph">Phyrexian Metamorph</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Restoration+Angel">Restoration Angel</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Reveillark">Reveillark</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Scavenging+Ooze">Scavenging Ooze</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Shriekmaw">Shriekmaw</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Sin+Collector">Sin Collector</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Spellskite">Spellskite</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Spike+Feeder">Spike Feeder</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Voice+of+Resurgence">Voice of Resurgence</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Wall+of+Roots">Wall of Roots</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Abrupt+Decay">Abrupt Decay</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Birthing+Pod">Birthing Pod</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Chord+of+Calling">Chord of Calling</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Thoughtseize">Thoughtseize</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (15)</h3>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Linvala%2C+Keeper+of+Silence">Linvala, Keeper of Silence</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Scavenging+Ooze">Scavenging Ooze</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Abrupt+Decay">Abrupt Decay</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Thoughtseize">Thoughtseize</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Dismember">Dismember</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Eidolon+of+Rhetoric">Eidolon of Rhetoric</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Entomber+Exarch">Entomber Exarch</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Kataki%2C+War%27s+Wage">Kataki, War's Wage</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Lingering+Souls">Lingering Souls</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Mirran+Crusader">Mirran Crusader</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Path+to+Exile">Path to Exile</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Qasali+Pridemage">Qasali Pridemage</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Sigarda%2C+Host+of+Herons">Sigarda, Host of Herons</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Slaughter+Pact">Slaughter Pact</a></li>
+</ul>
+</div>
+</div>
+</div>
+</section>
+
+<section class="archive-deck" data-deck id="the_royce_-">
+<h2>the_royce (3-1)</h2>
+<p class="archive-deck-subtitle">Modern Daily #7190551 on 06/18/2014</p>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>他 (60)</h4>
+<ul>
+<li data-quantity="6"><span class="archive-deck-quantity">6</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Island">Island</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Misty+Rainforest">Misty Rainforest</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Mountain">Mountain</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Scalding+Tarn">Scalding Tarn</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Steam+Vents">Steam Vents</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Stomping+Ground">Stomping Ground</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Sulfur+Falls">Sulfur Falls</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Tectonic+Edge">Tectonic Edge</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Deceiver+Exarch">Deceiver Exarch</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Kiki-Jiki%2C+Mirror+Breaker">Kiki-Jiki, Mirror Breaker</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Pestermite">Pestermite</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Snapcaster+Mage">Snapcaster Mage</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Spellskite">Spellskite</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Vendilion+Clique">Vendilion Clique</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Cryptic+Command">Cryptic Command</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Dispel">Dispel</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Lightning+Bolt">Lightning Bolt</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Remand">Remand</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Serum+Visions">Serum Visions</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Splinter+Twin">Splinter Twin</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Twisted+Image">Twisted Image</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (15)</h3>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Tectonic+Edge">Tectonic Edge</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Spellskite">Spellskite</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Dispel">Dispel</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Ancient+Grudge">Ancient Grudge</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Anger+of+the+Gods">Anger of the Gods</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Batterskull">Batterskull</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Blood+Moon">Blood Moon</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Echoing+Truth">Echoing Truth</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Flame+Slash">Flame Slash</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Relic+of+Progenitus">Relic of Progenitus</a></li>
+</ul>
+</div>
+</div>
+</div>
+</section>
+
+<section class="archive-deck" data-deck id="folkstyle_-">
+<h2>folkstyle (3-1)</h2>
+<p class="archive-deck-subtitle">Modern Daily #7190551 on 06/18/2014</p>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>他 (60)</h4>
+<ul>
+<li data-quantity="20"><span class="archive-deck-quantity">20</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Mountain">Mountain</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Goblin+Guide">Goblin Guide</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Hellspark+Elemental">Hellspark Elemental</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Spark+Elemental">Spark Elemental</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Flames+of+the+Blood+Hand">Flames of the Blood Hand</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Lava+Spike">Lava Spike</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Lightning+Bolt">Lightning Bolt</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Magma+Jet">Magma Jet</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Rift+Bolt">Rift Bolt</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Searing+Blaze">Searing Blaze</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Shard+Volley">Shard Volley</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Skullcrack">Skullcrack</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (15)</h3>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Anger+of+the+Gods">Anger of the Gods</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Combust">Combust</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Dragon%27s+Claw">Dragon's Claw</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Relic+of+Progenitus">Relic of Progenitus</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Searing+Blood">Searing Blood</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Smash+to+Smithereens">Smash to Smithereens</a></li>
+</ul>
+</div>
+</div>
+</div>
+</section>
+
+<section class="archive-deck" data-deck id="jready_-">
+<h2>jready (3-1)</h2>
+<p class="archive-deck-subtitle">Modern Daily #7190551 on 06/18/2014</p>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>他 (60)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Blinkmoth+Nexus">Blinkmoth Nexus</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Darksteel+Citadel">Darksteel Citadel</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Ghost+Quarter">Ghost Quarter</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Glimmervoid">Glimmervoid</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Inkmoth+Nexus">Inkmoth Nexus</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Island">Island</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Arcbound+Ravager">Arcbound Ravager</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Etched+Champion">Etched Champion</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Master+of+Etherium">Master of Etherium</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Memnite">Memnite</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Ornithopter">Ornithopter</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Signal+Pest">Signal Pest</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Steel+Overseer">Steel Overseer</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Vault+Skirge">Vault Skirge</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Cranial+Plating">Cranial Plating</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Galvanic+Blast">Galvanic Blast</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Mox+Opal">Mox Opal</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Springleaf+Drum">Springleaf Drum</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Thoughtcast">Thoughtcast</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (15)</h3>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Master+of+Etherium">Master of Etherium</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Ancient+Grudge">Ancient Grudge</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Dismember">Dismember</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Electrickery">Electrickery</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Ethersworn+Canonist">Ethersworn Canonist</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Grafdigger%27s+Cage">Grafdigger's Cage</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Illness+in+the+Ranks">Illness in the Ranks</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Relic+of+Progenitus">Relic of Progenitus</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Spellskite">Spellskite</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Thoughtseize">Thoughtseize</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Wear+%2F%2F+Tear">Wear // Tear</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Whipflare">Whipflare</a></li>
+</ul>
+</div>
+</div>
+</div>
+</section>
+
+<section class="archive-deck" data-deck id="fumou_-">
+<h2>fumou (3-1)</h2>
+<p class="archive-deck-subtitle">Modern Daily #7190551 on 06/18/2014</p>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>他 (60)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Blackcleave+Cliffs">Blackcleave Cliffs</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Blood+Crypt">Blood Crypt</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Forest">Forest</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Graven+Cairns">Graven Cairns</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Grove+of+the+Burnwillows">Grove of the Burnwillows</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Marsh+Flats">Marsh Flats</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Overgrown+Tomb">Overgrown Tomb</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Raging+Ravine">Raging Ravine</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Stomping+Ground">Stomping Ground</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Swamp">Swamp</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Twilight+Mire">Twilight Mire</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Verdant+Catacombs">Verdant Catacombs</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Dark+Confidant">Dark Confidant</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Prophetic+Flamespeaker">Prophetic Flamespeaker</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Scavenging+Ooze">Scavenging Ooze</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Tarmogoyf">Tarmogoyf</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Abrupt+Decay">Abrupt Decay</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Chandra%2C+Pyromaster">Chandra, Pyromaster</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Inquisition+of+Kozilek">Inquisition of Kozilek</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Lightning+Bolt">Lightning Bolt</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Liliana+of+the+Veil">Liliana of the Veil</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Slaughter+Pact">Slaughter Pact</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Terminate">Terminate</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Thoughtseize">Thoughtseize</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (15)</h3>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Abrupt+Decay">Abrupt Decay</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Thoughtseize">Thoughtseize</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Ancient+Grudge">Ancient Grudge</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Anger+of+the+Gods">Anger of the Gods</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Fulminator+Mage">Fulminator Mage</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Golgari+Charm">Golgari Charm</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Jund+Charm">Jund Charm</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Phyrexian+Arena">Phyrexian Arena</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Sowing+Salt">Sowing Salt</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Thrun%2C+the+Last+Troll">Thrun, the Last Troll</a></li>
+</ul>
+</div>
+</div>
+</div>
+</section>
+
+<section class="archive-deck" data-deck id="hermonhero_-">
+<h2>HermonHero (3-1)</h2>
+<p class="archive-deck-subtitle">Modern Daily #7190551 on 06/18/2014</p>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>他 (60)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Forest">Forest</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Gavony+Township">Gavony Township</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Godless+Shrine">Godless Shrine</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Misty+Rainforest">Misty Rainforest</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Overgrown+Tomb">Overgrown Tomb</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Razorverge+Thicket">Razorverge Thicket</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Swamp">Swamp</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Temple+Garden">Temple Garden</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Verdant+Catacombs">Verdant Catacombs</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Woodland+Cemetery">Woodland Cemetery</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Archangel+of+Thune">Archangel of Thune</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Birds+of+Paradise">Birds of Paradise</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Eternal+Witness">Eternal Witness</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Kitchen+Finks">Kitchen Finks</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Linvala%2C+Keeper+of+Silence">Linvala, Keeper of Silence</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Murderous+Redcap">Murderous Redcap</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Noble+Hierarch">Noble Hierarch</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Orzhov+Pontiff">Orzhov Pontiff</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Qasali+Pridemage">Qasali Pridemage</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Restoration+Angel">Restoration Angel</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Scavenging+Ooze">Scavenging Ooze</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Shriekmaw">Shriekmaw</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Spellskite">Spellskite</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Spike+Feeder">Spike Feeder</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Voice+of+Resurgence">Voice of Resurgence</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Wall+of+Roots">Wall of Roots</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Abrupt+Decay">Abrupt Decay</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Birthing+Pod">Birthing Pod</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Chord+of+Calling">Chord of Calling</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Thoughtseize">Thoughtseize</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (15)</h3>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Thoughtseize">Thoughtseize</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Aven+Mindcensor">Aven Mindcensor</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Eidolon+of+Rhetoric">Eidolon of Rhetoric</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Entomber+Exarch">Entomber Exarch</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Harmonic+Sliver">Harmonic Sliver</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Kataki%2C+War%27s+Wage">Kataki, War's Wage</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Lingering+Souls">Lingering Souls</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Path+to+Exile">Path to Exile</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Sin+Collector">Sin Collector</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Slaughter+Pact">Slaughter Pact</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Thragtusk">Thragtusk</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Thrun%2C+the+Last+Troll">Thrun, the Last Troll</a></li>
+</ul>
+</div>
+</div>
+</div>
+</section>
+
+<section class="archive-deck" data-deck id="ellison_-">
+<h2>Ellison (3-1)</h2>
+<p class="archive-deck-subtitle">Modern Daily #7190551 on 06/18/2014</p>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>他 (60)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Blinkmoth+Nexus">Blinkmoth Nexus</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Darksteel+Citadel">Darksteel Citadel</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Glimmervoid">Glimmervoid</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Inkmoth+Nexus">Inkmoth Nexus</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Island">Island</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Arcbound+Ravager">Arcbound Ravager</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Etched+Champion">Etched Champion</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Master+of+Etherium">Master of Etherium</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Memnite">Memnite</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Ornithopter">Ornithopter</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Signal+Pest">Signal Pest</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Steel+Overseer">Steel Overseer</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Vault+Skirge">Vault Skirge</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Cranial+Plating">Cranial Plating</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Galvanic+Blast">Galvanic Blast</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Mox+Opal">Mox Opal</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Springleaf+Drum">Springleaf Drum</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Thoughtcast">Thoughtcast</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (15)</h3>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Ancient+Grudge">Ancient Grudge</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Echoing+Truth">Echoing Truth</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Ethersworn+Canonist">Ethersworn Canonist</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Grafdigger%27s+Cage">Grafdigger's Cage</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Relic+of+Progenitus">Relic of Progenitus</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Spell+Pierce">Spell Pierce</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Spellskite">Spellskite</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Thoughtseize">Thoughtseize</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Whipflare">Whipflare</a></li>
+</ul>
+</div>
+</div>
+</div>
+</section>
+
+<section class="archive-deck" data-deck id="shoktroopa_-">
+<h2>shoktroopa (3-1)</h2>
+<p class="archive-deck-subtitle">Modern Daily #7190551 on 06/18/2014</p>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>他 (60)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Academy+Ruins">Academy Ruins</a></li>
+<li data-quantity="8"><span class="archive-deck-quantity">8</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Island">Island</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Oboro%2C+Palace+in+the+Clouds">Oboro, Palace in the Clouds</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Tectonic+Edge">Tectonic Edge</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Urza%27s+Mine">Urza's Mine</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Urza%27s+Power+Plant">Urza's Power Plant</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Urza%27s+Tower">Urza's Tower</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Platinum+Angel">Platinum Angel</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Snapcaster+Mage">Snapcaster Mage</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Solemn+Simulacrum">Solemn Simulacrum</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Sundering+Titan">Sundering Titan</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Treasure+Mage">Treasure Mage</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Wurmcoil+Engine">Wurmcoil Engine</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Condescend">Condescend</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Cyclonic+Rift">Cyclonic Rift</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Expedition+Map">Expedition Map</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Gifts+Ungiven">Gifts Ungiven</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Mindslaver">Mindslaver</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Oblivion+Stone">Oblivion Stone</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Remand">Remand</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Repeal">Repeal</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Talisman+of+Dominance">Talisman of Dominance</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Thirst+for+Knowledge">Thirst for Knowledge</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (15)</h3>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Snapcaster+Mage">Snapcaster Mage</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Wurmcoil+Engine">Wurmcoil Engine</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Repeal">Repeal</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Crucible+of+Worlds">Crucible of Worlds</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Dismember">Dismember</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Spell+Pierce">Spell Pierce</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Spell+Snare">Spell Snare</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Squelch">Squelch</a></li>
+</ul>
+</div>
+</div>
+</div>
+</section>
+
+<section class="archive-deck" data-deck id="viktor_von_muerte_-">
+<h2>viktor_von_muerte (3-1)</h2>
+<p class="archive-deck-subtitle">Modern Daily #7190551 on 06/18/2014</p>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>他 (60)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Arid+Mesa">Arid Mesa</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Breeding+Pool">Breeding Pool</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Fire-Lit+Thicket">Fire-Lit Thicket</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Forest">Forest</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Gavony+Township">Gavony Township</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Grove+of+the+Burnwillows">Grove of the Burnwillows</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Hallowed+Fountain">Hallowed Fountain</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Misty+Rainforest">Misty Rainforest</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Plains">Plains</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Sacred+Foundry">Sacred Foundry</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Scalding+Tarn">Scalding Tarn</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Steam+Vents">Steam Vents</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Stomping+Ground">Stomping Ground</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Temple+Garden">Temple Garden</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Birds+of+Paradise">Birds of Paradise</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Deceiver+Exarch">Deceiver Exarch</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Eternal+Witness">Eternal Witness</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Glen+Elendra+Archmage">Glen Elendra Archmage</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Kiki-Jiki%2C+Mirror+Breaker">Kiki-Jiki, Mirror Breaker</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Kitchen+Finks">Kitchen Finks</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Linvala%2C+Keeper+of+Silence">Linvala, Keeper of Silence</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Murderous+Redcap">Murderous Redcap</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Noble+Hierarch">Noble Hierarch</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Phantasmal+Image">Phantasmal Image</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Qasali+Pridemage">Qasali Pridemage</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Restoration+Angel">Restoration Angel</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Scavenging+Ooze">Scavenging Ooze</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Spellskite">Spellskite</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Vendilion+Clique">Vendilion Clique</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Voice+of+Resurgence">Voice of Resurgence</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Wall+of+Roots">Wall of Roots</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Zealous+Conscripts">Zealous Conscripts</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Birthing+Pod">Birthing Pod</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Chord+of+Calling">Chord of Calling</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (15)</h3>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Ancient+Grudge">Ancient Grudge</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Avalanche+Riders">Avalanche Riders</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Aven+Mindcensor">Aven Mindcensor</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Bant+Charm">Bant Charm</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Eidolon+of+Rhetoric">Eidolon of Rhetoric</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Fiery+Justice">Fiery Justice</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Harmonic+Sliver">Harmonic Sliver</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Loxodon+Hierarch">Loxodon Hierarch</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Negate">Negate</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Path+to+Exile">Path to Exile</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Sigarda%2C+Host+of+Herons">Sigarda, Host of Herons</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Thrun%2C+the+Last+Troll">Thrun, the Last Troll</a></li>
+</ul>
+</div>
+</div>
+</div>
+</section>
+
+<section class="archive-deck" data-deck id="pig_-">
+<h2>pig222 (3-1)</h2>
+<p class="archive-deck-subtitle">Modern Daily #7190551 on 06/18/2014</p>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>他 (60)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Blinkmoth+Nexus">Blinkmoth Nexus</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Darksteel+Citadel">Darksteel Citadel</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Glimmervoid">Glimmervoid</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Inkmoth+Nexus">Inkmoth Nexus</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Island">Island</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Steam+Vents">Steam Vents</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Arcbound+Ravager">Arcbound Ravager</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Etched+Champion">Etched Champion</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Master+of+Etherium">Master of Etherium</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Memnite">Memnite</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Ornithopter">Ornithopter</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Signal+Pest">Signal Pest</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Steel+Overseer">Steel Overseer</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Vault+Skirge">Vault Skirge</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Cranial+Plating">Cranial Plating</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Galvanic+Blast">Galvanic Blast</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Mox+Opal">Mox Opal</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Springleaf+Drum">Springleaf Drum</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Thoughtcast">Thoughtcast</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Welding+Jar">Welding Jar</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (15)</h3>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Etched+Champion">Etched Champion</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Ancient+Grudge">Ancient Grudge</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Dismember">Dismember</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Grafdigger%27s+Cage">Grafdigger's Cage</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Relic+of+Progenitus">Relic of Progenitus</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Spell+Pierce">Spell Pierce</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Spellskite">Spellskite</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Thoughtseize">Thoughtseize</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Torpor+Orb">Torpor Orb</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Whipflare">Whipflare</a></li>
+</ul>
+</div>
+</div>
+</div>
+</section>
+
+<section class="archive-deck" data-deck id="sergiogideon_-">
+<h2>SergioGideon (3-1)</h2>
+<p class="archive-deck-subtitle">Modern Daily #7190551 on 06/18/2014</p>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>他 (60)</h4>
+<ul>
+<li data-quantity="20"><span class="archive-deck-quantity">20</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Mountain">Mountain</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Eidolon+of+the+Great+Revel">Eidolon of the Great Revel</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Goblin+Guide">Goblin Guide</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Spark+Elemental">Spark Elemental</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Flames+of+the+Blood+Hand">Flames of the Blood Hand</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Lava+Spike">Lava Spike</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Lightning+Bolt">Lightning Bolt</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Rift+Bolt">Rift Bolt</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Searing+Blaze">Searing Blaze</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Shard+Volley">Shard Volley</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Skullcrack">Skullcrack</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (15)</h3>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Dragon%27s+Claw">Dragon's Claw</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Molten+Rain">Molten Rain</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Relic+of+Progenitus">Relic of Progenitus</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Searing+Blood">Searing Blood</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Smash+to+Smithereens">Smash to Smithereens</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Volcanic+Fallout">Volcanic Fallout</a></li>
+</ul>
+</div>
+</div>
+</div>
+</section>
+
+<section class="archive-deck" data-deck id="bane_bane_-">
+<h2>Bane_Bane (3-1)</h2>
+<p class="archive-deck-subtitle">Modern Daily #7190551 on 06/18/2014</p>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>他 (60)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Desolate+Lighthouse">Desolate Lighthouse</a></li>
+<li data-quantity="5"><span class="archive-deck-quantity">5</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Island">Island</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Misty+Rainforest">Misty Rainforest</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Mountain">Mountain</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Scalding+Tarn">Scalding Tarn</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Steam+Vents">Steam Vents</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Stomping+Ground">Stomping Ground</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Sulfur+Falls">Sulfur Falls</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Deceiver+Exarch">Deceiver Exarch</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Grim+Lavamancer">Grim Lavamancer</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Kiki-Jiki%2C+Mirror+Breaker">Kiki-Jiki, Mirror Breaker</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Pestermite">Pestermite</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Snapcaster+Mage">Snapcaster Mage</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Spellskite">Spellskite</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Blood+Moon">Blood Moon</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Dispel">Dispel</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Flame+Slash">Flame Slash</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Izzet+Charm">Izzet Charm</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Lightning+Bolt">Lightning Bolt</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Peek">Peek</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Remand">Remand</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Serum+Visions">Serum Visions</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Splinter+Twin">Splinter Twin</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (15)</h3>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Blood+Moon">Blood Moon</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Dispel">Dispel</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Ancient+Grudge">Ancient Grudge</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Anger+of+the+Gods">Anger of the Gods</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Combust">Combust</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Counterflux">Counterflux</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Mizzium+Skin">Mizzium Skin</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Negate">Negate</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Relic+of+Progenitus">Relic of Progenitus</a></li>
+</ul>
+</div>
+</div>
+</div>
+</section>
+
+<section class="archive-deck" data-deck id="markibolt_-">
+<h2>MarkiBolt (3-1)</h2>
+<p class="archive-deck-subtitle">Modern Daily #7190551 on 06/18/2014</p>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>他 (60)</h4>
+<ul>
+<li data-quantity="9"><span class="archive-deck-quantity">9</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Island">Island</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Mountain">Mountain</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Steam+Vents">Steam Vents</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Sulfur+Falls">Sulfur Falls</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Delver+of+Secrets">Delver of Secrets</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Grim+Lavamancer">Grim Lavamancer</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Snapcaster+Mage">Snapcaster Mage</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Thundermaw+Hellkite">Thundermaw Hellkite</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Young+Pyromancer">Young Pyromancer</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Electrolyze">Electrolyze</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Gitaxian+Probe">Gitaxian Probe</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Lightning+Bolt">Lightning Bolt</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Mana+Leak">Mana Leak</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Remand">Remand</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Serum+Visions">Serum Visions</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Spell+Pierce">Spell Pierce</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Spell+Snare">Spell Snare</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Vapor+Snag">Vapor Snag</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (15)</h3>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Combust">Combust</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Counterflux">Counterflux</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Dispel">Dispel</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Hibernation">Hibernation</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Keranos%2C+God+of+Storms">Keranos, God of Storms</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Magma+Spray">Magma Spray</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Molten+Rain">Molten Rain</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Negate">Negate</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Relic+of+Progenitus">Relic of Progenitus</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Shatterstorm">Shatterstorm</a></li>
+</ul>
+</div>
+</div>
+</div>
+</section>
+
+<section class="archive-deck" data-deck id="bellons_-">
+<h2>Bellons (3-1)</h2>
+<p class="archive-deck-subtitle">Modern Daily #7190551 on 06/18/2014</p>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>他 (60)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Arid+Mesa">Arid Mesa</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Forest">Forest</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Horizon+Canopy">Horizon Canopy</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Kessig+Wolf+Run">Kessig Wolf Run</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Misty+Rainforest">Misty Rainforest</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Mountain">Mountain</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Plains">Plains</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Sacred+Foundry">Sacred Foundry</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Stomping+Ground">Stomping Ground</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Temple+Garden">Temple Garden</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Verdant+Catacombs">Verdant Catacombs</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Knight+of+the+Reliquary">Knight of the Reliquary</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Loxodon+Smiter">Loxodon Smiter</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Noble+Hierarch">Noble Hierarch</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Qasali+Pridemage">Qasali Pridemage</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Scavenging+Ooze">Scavenging Ooze</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Tarmogoyf">Tarmogoyf</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Wild+Nacatl">Wild Nacatl</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Lightning+Bolt">Lightning Bolt</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Lightning+Helix">Lightning Helix</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Path+to+Exile">Path to Exile</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Sword+of+Feast+and+Famine">Sword of Feast and Famine</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Sword+of+War+and+Peace">Sword of War and Peace</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (15)</h3>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Aven+Mindcensor">Aven Mindcensor</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Blood+Moon">Blood Moon</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Choke">Choke</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Combust">Combust</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Stony+Silence">Stony Silence</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Thrun%2C+the+Last+Troll">Thrun, the Last Troll</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Torpor+Orb">Torpor Orb</a></li>
+</ul>
+</div>
+</div>
+</div>
+</section>
+
+<section class="archive-deck" data-deck id="tamachan_-">
+<h2>tamachan (3-1)</h2>
+<p class="archive-deck-subtitle">Modern Daily #7190551 on 06/18/2014</p>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>他 (60)</h4>
+<ul>
+<li data-quantity="6"><span class="archive-deck-quantity">6</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Island">Island</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Mountain">Mountain</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Scalding+Tarn">Scalding Tarn</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Steam+Vents">Steam Vents</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Sulfur+Falls">Sulfur Falls</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Delver+of+Secrets">Delver of Secrets</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Grim+Lavamancer">Grim Lavamancer</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Snapcaster+Mage">Snapcaster Mage</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Young+Pyromancer">Young Pyromancer</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Deprive">Deprive</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Electrolyze">Electrolyze</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Gitaxian+Probe">Gitaxian Probe</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Lightning+Bolt">Lightning Bolt</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Mana+Leak">Mana Leak</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Pillar+of+Flame">Pillar of Flame</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Remand">Remand</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Serum+Visions">Serum Visions</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Spell+Pierce">Spell Pierce</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Spell+Snare">Spell Snare</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Sword+of+Fire+and+Ice">Sword of Fire and Ice</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Vapor+Snag">Vapor Snag</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (15)</h3>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Deprive">Deprive</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Blood+Moon">Blood Moon</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Combust">Combust</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Dismember">Dismember</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Dispel">Dispel</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Engineered+Explosives">Engineered Explosives</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Izzet+Staticaster">Izzet Staticaster</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Relic+of+Progenitus">Relic of Progenitus</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Shattering+Spree">Shattering Spree</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Spellskite">Spellskite</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Threads+of+Disloyalty">Threads of Disloyalty</a></li>
+</ul>
+</div>
+</div>
+</div>
+</section>
+
+<section class="archive-deck" data-deck id="vlancef_-">
+<h2>Vlancef1 (3-1)</h2>
+<p class="archive-deck-subtitle">Modern Daily #7190551 on 06/18/2014</p>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>他 (60)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Arid+Mesa">Arid Mesa</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Blood+Crypt">Blood Crypt</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Breeding+Pool">Breeding Pool</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Hallowed+Fountain">Hallowed Fountain</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Marsh+Flats">Marsh Flats</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Misty+Rainforest">Misty Rainforest</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Plains">Plains</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Sacred+Foundry">Sacred Foundry</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Scalding+Tarn">Scalding Tarn</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Steam+Vents">Steam Vents</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Stomping+Ground">Stomping Ground</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Temple+Garden">Temple Garden</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Geist+of+Saint+Traft">Geist of Saint Traft</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Ghor-Clan+Rampager">Ghor-Clan Rampager</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Qasali+Pridemage">Qasali Pridemage</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Snapcaster+Mage">Snapcaster Mage</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Steppe+Lynx">Steppe Lynx</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Tarmogoyf">Tarmogoyf</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Wild+Nacatl">Wild Nacatl</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Boros+Charm">Boros Charm</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Lightning+Bolt">Lightning Bolt</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Lightning+Helix">Lightning Helix</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Path+to+Exile">Path to Exile</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Tribal+Flames">Tribal Flames</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (15)</h3>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Path+to+Exile">Path to Exile</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Ancient+Grudge">Ancient Grudge</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Destructive+Revelry">Destructive Revelry</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Elspeth%2C+Knight-Errant">Elspeth, Knight-Errant</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Ethersworn+Canonist">Ethersworn Canonist</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Go+for+the+Throat">Go for the Throat</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Kataki%2C+War%27s+Wage">Kataki, War's Wage</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Rakdos+Charm">Rakdos Charm</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Rule+of+Law">Rule of Law</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Spell+Pierce">Spell Pierce</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Thalia%2C+Guardian+of+Thraben">Thalia, Guardian of Thraben</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Unflinching+Courage">Unflinching Courage</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Wear+%2F%2F+Tear">Wear // Tear</a></li>
+</ul>
+</div>
+</div>
+</div>
+</section>
+
+<section class="archive-deck" data-deck id="ccomakoto_-">
+<h2>ccomakoto (3-1)</h2>
+<p class="archive-deck-subtitle">Modern Daily #7190551 on 06/18/2014</p>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>他 (60)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Blackcleave+Cliffs">Blackcleave Cliffs</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Blood+Crypt">Blood Crypt</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Forest">Forest</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Marsh+Flats">Marsh Flats</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Misty+Rainforest">Misty Rainforest</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Overgrown+Tomb">Overgrown Tomb</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Raging+Ravine">Raging Ravine</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Stomping+Ground">Stomping Ground</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Swamp">Swamp</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Tectonic+Edge">Tectonic Edge</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Twilight+Mire">Twilight Mire</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Verdant+Catacombs">Verdant Catacombs</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Courser+of+Kruphix">Courser of Kruphix</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Dark+Confidant">Dark Confidant</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Scavenging+Ooze">Scavenging Ooze</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Tarmogoyf">Tarmogoyf</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Abrupt+Decay">Abrupt Decay</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Burst+Lightning">Burst Lightning</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Chandra%2C+Pyromaster">Chandra, Pyromaster</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Dismember">Dismember</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Inquisition+of+Kozilek">Inquisition of Kozilek</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Jund+Charm">Jund Charm</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Lightning+Bolt">Lightning Bolt</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Liliana+of+the+Veil">Liliana of the Veil</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Maelstrom+Pulse">Maelstrom Pulse</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Slaughter+Pact">Slaughter Pact</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Thoughtseize">Thoughtseize</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (15)</h3>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Thoughtseize">Thoughtseize</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Anger+of+the+Gods">Anger of the Gods</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Fulminator+Mage">Fulminator Mage</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Golgari+Charm">Golgari Charm</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Obstinate+Baloth">Obstinate Baloth</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Olivia+Voldaren">Olivia Voldaren</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Putrefy">Putrefy</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Seal+of+Primordium">Seal of Primordium</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Shatterstorm">Shatterstorm</a></li>
+</ul>
+</div>
+</div>
+</div>
+</section>
+
+<section class="archive-deck" data-deck id="marioivo_-">
+<h2>marioivo (3-1)</h2>
+<p class="archive-deck-subtitle">Modern Daily #7190551 on 06/18/2014</p>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>他 (60)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Blackcleave+Cliffs">Blackcleave Cliffs</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Blood+Crypt">Blood Crypt</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Forest">Forest</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Marsh+Flats">Marsh Flats</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Misty+Rainforest">Misty Rainforest</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Overgrown+Tomb">Overgrown Tomb</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Raging+Ravine">Raging Ravine</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Stomping+Ground">Stomping Ground</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Swamp">Swamp</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Treetop+Village">Treetop Village</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Twilight+Mire">Twilight Mire</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Verdant+Catacombs">Verdant Catacombs</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Courser+of+Kruphix">Courser of Kruphix</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Dark+Confidant">Dark Confidant</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Huntmaster+of+the+Fells">Huntmaster of the Fells</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Scavenging+Ooze">Scavenging Ooze</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Tarmogoyf">Tarmogoyf</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Abrupt+Decay">Abrupt Decay</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Dismember">Dismember</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Inquisition+of+Kozilek">Inquisition of Kozilek</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Lightning+Bolt">Lightning Bolt</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Liliana+of+the+Veil">Liliana of the Veil</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Maelstrom+Pulse">Maelstrom Pulse</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Thoughtseize">Thoughtseize</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (15)</h3>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Inquisition+of+Kozilek">Inquisition of Kozilek</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Thoughtseize">Thoughtseize</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Ancient+Grudge">Ancient Grudge</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Chandra%2C+Pyromaster">Chandra, Pyromaster</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Choke">Choke</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Fulminator+Mage">Fulminator Mage</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Grafdigger%27s+Cage">Grafdigger's Cage</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Magma+Spray">Magma Spray</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Obstinate+Baloth">Obstinate Baloth</a></li>
+</ul>
+</div>
+</div>
+</div>
+</section>
 
 ## Standings
 

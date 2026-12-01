@@ -96,103 +96,57 @@ It’s not a difficult loophole to plug – we knew all we had to do was add “
 
 Gottleib proceeded to build the following deck:
 
-#### Slithery Sky
-
-##### 
-
- ![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (4)
-
-4 [Slithery Stalker](https://web.archive.org/web/20020111000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSlithery%5D+%5BStalker%5D) 
-
-##### Sorcery (18)
-
-4 [Duress](https://web.archive.org/web/20020111000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDuress%5D) 4 [Chainer's Edict](https://web.archive.org/web/20020111000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChainer%5D+%5BEdict%5D) 4 [Mutilate](https://web.archive.org/web/20020111000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMutilate%5D) 1 [Diabolic Tutor](https://web.archive.org/web/20020111000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDiabolic%5D+%5BTutor%5D) 1 [Traumatize](https://web.archive.org/web/20020111000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTraumatize%5D) 2 [Haunting Echoes](https://web.archive.org/web/20020111000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHaunting%5D+%5BEchoes%5D) 2 [Mind Sludge](https://web.archive.org/web/20020111000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMind%5D+%5BSludge%5D) 
-
-##### Instant (8)
-
-4 [Recoil](https://web.archive.org/web/20020111000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRecoil%5D) 4 [Fact or Fiction](https://web.archive.org/web/20020111000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFact%5D+%5Bor%5D+%5BFiction%5D) 
-
-##### Enchantment (6)
-
-4 [Shifting Sky](https://web.archive.org/web/20020111000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShifting%5D+%5BSky%5D) 2 [Compulsión](https://web.archive.org/web/20020111000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCompulsi%C3%B3n%5D) 
-
-##### Land (24)
-
-12 [Swamp](https://web.archive.org/web/20020111000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 4 [Tainted Isle](https://web.archive.org/web/20020111000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTainted%5D+%5BIsle%5D) 4 [Darkwater Catacombs](https://web.archive.org/web/20020111000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDarkwater%5D+%5BCatacombs%5D) 4 [Underground River](https://web.archive.org/web/20020111000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUnderground%5D+%5BRiver%5D) 
-
-60 Cards 
-
-##### Blue (11)
-
-4 [Shifting Sky](https://web.archive.org/web/20020111000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShifting%5D+%5BSky%5D) 2 [Compulsión](https://web.archive.org/web/20020111000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCompulsi%C3%B3n%5D) 4 [Fact or Fiction](https://web.archive.org/web/20020111000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFact%5D+%5Bor%5D+%5BFiction%5D) 1 [Traumatize](https://web.archive.org/web/20020111000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTraumatize%5D) 
-
-##### Black (21)
-
-4 [Slithery Stalker](https://web.archive.org/web/20020111000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSlithery%5D+%5BStalker%5D) 4 [Duress](https://web.archive.org/web/20020111000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDuress%5D) 4 [Chainer's Edict](https://web.archive.org/web/20020111000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChainer%5D+%5BEdict%5D) 4 [Mutilate](https://web.archive.org/web/20020111000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMutilate%5D) 1 [Diabolic Tutor](https://web.archive.org/web/20020111000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDiabolic%5D+%5BTutor%5D) 2 [Haunting Echoes](https://web.archive.org/web/20020111000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHaunting%5D+%5BEchoes%5D) 2 [Mind Sludge](https://web.archive.org/web/20020111000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMind%5D+%5BSludge%5D) 
-
-##### Multi colored (4)
-
-4 [Recoil](https://web.archive.org/web/20020111000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRecoil%5D) 
-
-##### Colorless (24)
-
-12 [Swamp](https://web.archive.org/web/20020111000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 4 [Tainted Isle](https://web.archive.org/web/20020111000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTainted%5D+%5BIsle%5D) 4 [Darkwater Catacombs](https://web.archive.org/web/20020111000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDarkwater%5D+%5BCatacombs%5D) 4 [Underground River](https://web.archive.org/web/20020111000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUnderground%5D+%5BRiver%5D) 
-
-60 Cards 
-
-##### 1 (4)
-
-4 [Duress](https://web.archive.org/web/20020111000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDuress%5D) 
-
-##### 2 (6)
-
-4 [Chainer's Edict](https://web.archive.org/web/20020111000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChainer%5D+%5BEdict%5D) 2 [Compulsión](https://web.archive.org/web/20020111000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCompulsi%C3%B3n%5D) 
-
-##### 3 (12)
-
-4 [Slithery Stalker](https://web.archive.org/web/20020111000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSlithery%5D+%5BStalker%5D) 4 [Shifting Sky](https://web.archive.org/web/20020111000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShifting%5D+%5BSky%5D) 4 [Recoil](https://web.archive.org/web/20020111000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRecoil%5D) 
-
-##### 4 (9)
-
-4 [Mutilate](https://web.archive.org/web/20020111000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMutilate%5D) 4 [Fact or Fiction](https://web.archive.org/web/20020111000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFact%5D+%5Bor%5D+%5BFiction%5D) 1 [Diabolic Tutor](https://web.archive.org/web/20020111000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDiabolic%5D+%5BTutor%5D) 
-
-##### 5 (5)
-
-1 [Traumatize](https://web.archive.org/web/20020111000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTraumatize%5D) 2 [Haunting Echoes](https://web.archive.org/web/20020111000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHaunting%5D+%5BEchoes%5D) 2 [Mind Sludge](https://web.archive.org/web/20020111000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMind%5D+%5BSludge%5D) 
-
-36 Cards 
-
-##### Common (24)
-
-12 [Swamp](https://web.archive.org/web/20020111000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 4 [Duress](https://web.archive.org/web/20020111000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDuress%5D) 4 [Chainer's Edict](https://web.archive.org/web/20020111000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChainer%5D+%5BEdict%5D) 4 [Recoil](https://web.archive.org/web/20020111000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRecoil%5D) 
-
-##### Uncommon (21)
-
-4 [Tainted Isle](https://web.archive.org/web/20020111000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTainted%5D+%5BIsle%5D) 4 [Slithery Stalker](https://web.archive.org/web/20020111000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSlithery%5D+%5BStalker%5D) 4 [Shifting Sky](https://web.archive.org/web/20020111000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShifting%5D+%5BSky%5D) 2 [Compulsión](https://web.archive.org/web/20020111000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCompulsi%C3%B3n%5D) 4 [Fact or Fiction](https://web.archive.org/web/20020111000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFact%5D+%5Bor%5D+%5BFiction%5D) 1 [Diabolic Tutor](https://web.archive.org/web/20020111000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDiabolic%5D+%5BTutor%5D) 2 [Mind Sludge](https://web.archive.org/web/20020111000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMind%5D+%5BSludge%5D) 
-
-##### Rare (15)
-
-4 [Darkwater Catacombs](https://web.archive.org/web/20020111000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDarkwater%5D+%5BCatacombs%5D) 4 [Underground River](https://web.archive.org/web/20020111000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUnderground%5D+%5BRiver%5D) 4 [Mutilate](https://web.archive.org/web/20020111000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMutilate%5D) 1 [Traumatize](https://web.archive.org/web/20020111000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTraumatize%5D) 2 [Haunting Echoes](https://web.archive.org/web/20020111000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHaunting%5D+%5BEchoes%5D) 
-
-60 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-
-[Deal Another Hand](https://web.archive.org/web/20020111000000/http://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Duress)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Recoil)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Duress)
+<section class="archive-deck" data-deck id="slithery_sky">
+<h2>Slithery Sky</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSlithery%5D+%5BStalker%5D">Slithery Stalker</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (18)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDuress%5D">Duress</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChainer%5D+%5BEdict%5D">Chainer's Edict</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMutilate%5D">Mutilate</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDiabolic%5D+%5BTutor%5D">Diabolic Tutor</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTraumatize%5D">Traumatize</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHaunting%5D+%5BEchoes%5D">Haunting Echoes</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMind%5D+%5BSludge%5D">Mind Sludge</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (8)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRecoil%5D">Recoil</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFact%5D+%5Bor%5D+%5BFiction%5D">Fact or Fiction</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (6)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShifting%5D+%5BSky%5D">Shifting Sky</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCompulsi%C3%B3n%5D">Compulsión</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (24)</h4>
+<ul>
+<li data-quantity="12"><span class="archive-deck-quantity">12</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D">Swamp</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTainted%5D+%5BIsle%5D">Tainted Isle</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDarkwater%5D+%5BCatacombs%5D">Darkwater Catacombs</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUnderground%5D+%5BRiver%5D">Underground River</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 [Tainted Isle](https://web.archive.org/web/20020111000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tainted+Isle) and [Mutilate](https://web.archive.org/web/20020111000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mutilate) are new in *Torment*, so you don’t know them yet ([Compulsion](https://web.archive.org/web/20020111000000/http://archive.wizards.com/default.asp?x=sideboard/feature/sb20020107a) and [Chainer's Edict](https://web.archive.org/web/20020111000000/http://archive.wizards.com/default.asp?x=sideboard/feature/sb20020103a) have been previewed on the [Sideboard](https://web.archive.org/web/20020111000000/http://archive.wizards.com/sideboard/)), but you get the idea. He could try to win with [Haunting Echoes](https://web.archive.org/web/20020111000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Haunting+Echoes) and [Traumatize](https://web.archive.org/web/20020111000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Traumatize), but if that didn’t work out he was more than happy to just draw the game. The rest of the deck is searching plus creature control. The creature removal both slows the game down and makes sure that Slithering Stalker is the only creature in play.
 

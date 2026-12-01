@@ -64,245 +64,120 @@ render_recovery:
 
 ## Decklists
 
-#### JUJUBEAN\_\_2004 (4-0)
-
-##### Pauper Preliminary #12351501 on 11/02/2021
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (4)
-
-4 [Faerie Miscreant](https://web.archive.org/web/20211103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFaerie%5D+%5BMiscreant%5D) 
-
-##### Land (56)
-
-56 [Wastes](https://web.archive.org/web/20211103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWastes%5D) 
-
-60 Cards 
-
-##### Sideboard (15)
-
-4 [Atog](https://web.archive.org/web/20211103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAtog%5D) 11 [Shadowborn Apostle](https://web.archive.org/web/20211103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShadowborn%5D+%5BApostle%5D) 
-
-##### Blue (4)
-
-4 [Faerie Miscreant](https://web.archive.org/web/20211103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFaerie%5D+%5BMiscreant%5D) 
-
-##### Black (11)
-
-11 [Shadowborn Apostle](https://web.archive.org/web/20211103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShadowborn%5D+%5BApostle%5D) 
-
-##### Red (4)
-
-4 [Atog](https://web.archive.org/web/20211103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAtog%5D) 
-
-##### Colorless (56)
-
-56 [Wastes](https://web.archive.org/web/20211103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWastes%5D) 
-
-75 Cards 
-
-##### 1 (15)
-
-4 [Faerie Miscreant](https://web.archive.org/web/20211103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFaerie%5D+%5BMiscreant%5D) 11 [Shadowborn Apostle](https://web.archive.org/web/20211103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShadowborn%5D+%5BApostle%5D) 
-
-##### 2 (4)
-
-4 [Atog](https://web.archive.org/web/20211103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAtog%5D) 
-
-19 Cards 
-
-##### Common (75)
-
-56 [Wastes](https://web.archive.org/web/20211103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWastes%5D) 4 [Faerie Miscreant](https://web.archive.org/web/20211103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFaerie%5D+%5BMiscreant%5D) 4 [Atog](https://web.archive.org/web/20211103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAtog%5D) 11 [Shadowborn Apostle](https://web.archive.org/web/20211103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShadowborn%5D+%5BApostle%5D) 
-
-75 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Wastes)
-
-[Deal Another Hand](https://web.archive.org/web/20211103000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Wastes)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Wastes)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Wastes)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Wastes)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Wastes)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Wastes)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Faerie+Miscreant)
-
-a:4:{i:0;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"56";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Wastes";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Faerie Miscreant";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:4:"Atog";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Shadowborn Apostle";s:22:"field\_card\_image\_front";a:0:{}}}} 
-
-#### Toggen (3-1)
-
-##### Pauper Preliminary #12351501 on 11/02/2021
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (4)
-
-4 [Faerie Miscreant](https://web.archive.org/web/20211103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFaerie%5D+%5BMiscreant%5D) 
-
-##### Land (56)
-
-56 [Wastes](https://web.archive.org/web/20211103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWastes%5D) 
-
-60 Cards 
-
-##### Sideboard (4)
-
-4 [Crushing Disappointment](https://web.archive.org/web/20211103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrushing%5D+%5BDisappointment%5D) 
-
-##### Blue (4)
-
-4 [Faerie Miscreant](https://web.archive.org/web/20211103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFaerie%5D+%5BMiscreant%5D) 
-
-##### Black (4)
-
-4 [Crushing Disappointment](https://web.archive.org/web/20211103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrushing%5D+%5BDisappointment%5D) 
-
-##### Colorless (56)
-
-56 [Wastes](https://web.archive.org/web/20211103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWastes%5D) 
-
-64 Cards 
-
-##### 1 (4)
-
-4 [Faerie Miscreant](https://web.archive.org/web/20211103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFaerie%5D+%5BMiscreant%5D) 
-
-##### 4 (4)
-
-4 [Crushing Disappointment](https://web.archive.org/web/20211103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrushing%5D+%5BDisappointment%5D) 
-
-8 Cards 
-
-##### Common (64)
-
-56 [Wastes](https://web.archive.org/web/20211103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWastes%5D) 4 [Faerie Miscreant](https://web.archive.org/web/20211103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFaerie%5D+%5BMiscreant%5D) 4 [Crushing Disappointment](https://web.archive.org/web/20211103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrushing%5D+%5BDisappointment%5D) 
-
-64 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Wastes)
-
-[Deal Another Hand](https://web.archive.org/web/20211103000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Wastes)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Wastes)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Wastes)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Wastes)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Wastes)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Wastes)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Wastes)
-
-a:3:{i:0;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"56";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Wastes";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Faerie Miscreant";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:23:"Crushing Disappointment";s:22:"field\_card\_image\_front";a:0:{}}}} 
-
-#### SquirtleTheaeonsTorn (3-1)
-
-##### Pauper Preliminary #12351501 on 11/02/2021
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Land (60)
-
-24 [Forest](https://web.archive.org/web/20211103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 5 [Island](https://web.archive.org/web/20211103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 2 [Mountain](https://web.archive.org/web/20211103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 9 [Plains](https://web.archive.org/web/20211103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 17 [Snow-Covered Mountain](https://web.archive.org/web/20211103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSnow-Covered%5D+%5BMountain%5D) 3 [Swamp](https://web.archive.org/web/20211103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 
-
-60 Cards 
-
-##### Colorless (60)
-
-24 [Forest](https://web.archive.org/web/20211103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 5 [Island](https://web.archive.org/web/20211103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 2 [Mountain](https://web.archive.org/web/20211103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 9 [Plains](https://web.archive.org/web/20211103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 17 [Snow-Covered Mountain](https://web.archive.org/web/20211103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSnow-Covered%5D+%5BMountain%5D) 3 [Swamp](https://web.archive.org/web/20211103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 
-
-60 Cards 
-
-0 Cards 
-
-##### Common (60)
-
-24 [Forest](https://web.archive.org/web/20211103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 5 [Island](https://web.archive.org/web/20211103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 2 [Mountain](https://web.archive.org/web/20211103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 9 [Plains](https://web.archive.org/web/20211103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 17 [Snow-Covered Mountain](https://web.archive.org/web/20211103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSnow-Covered%5D+%5BMountain%5D) 3 [Swamp](https://web.archive.org/web/20211103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 
-
-60 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-
-[Deal Another Hand](https://web.archive.org/web/20211103000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Snow-Covered+Mountain)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Plains)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Snow-Covered+Mountain)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Plains)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-
-a:6:{i:0;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"24";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Forest";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"5";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Island";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Mountain";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"9";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Plains";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"17";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:21:"Snow-Covered Mountain";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:5:"Swamp";s:22:"field\_card\_image\_front";a:0:{}}}} 
-
-#### Slasher21 (3-1)
-
-##### Pauper Preliminary #12351501 on 11/02/2021
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Land (60)
-
-40 [Forest](https://web.archive.org/web/20211103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 20 [Mountain](https://web.archive.org/web/20211103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 
-
-60 Cards 
-
-##### Sideboard (3)
-
-3 [Pyroblast](https://web.archive.org/web/20211103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPyroblast%5D) 
-
-##### Red (3)
-
-3 [Pyroblast](https://web.archive.org/web/20211103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPyroblast%5D) 
-
-##### Colorless (60)
-
-40 [Forest](https://web.archive.org/web/20211103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 20 [Mountain](https://web.archive.org/web/20211103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 
-
-63 Cards 
-
-##### 1 (3)
-
-3 [Pyroblast](https://web.archive.org/web/20211103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPyroblast%5D) 
-
-3 Cards 
-
-##### Common (63)
-
-40 [Forest](https://web.archive.org/web/20211103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 20 [Mountain](https://web.archive.org/web/20211103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 3 [Pyroblast](https://web.archive.org/web/20211103000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPyroblast%5D) 
-
-63 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-
-[Deal Another Hand](https://web.archive.org/web/20211103000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-
-a:3:{i:0;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"40";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Forest";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"20";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Mountain";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Pyroblast";s:22:"field\_card\_image\_front";a:0:{}}}} 
+<section class="archive-deck" data-deck id="jujubean___-">
+<h2>JUJUBEAN__2004 (4-0)</h2>
+<p class="archive-deck-subtitle">Pauper Preliminary #12351501 on 11/02/2021</p>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFaerie%5D+%5BMiscreant%5D">Faerie Miscreant</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (56)</h4>
+<ul>
+<li data-quantity="56"><span class="archive-deck-quantity">56</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWastes%5D">Wastes</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (15)</h3>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAtog%5D">Atog</a></li>
+<li data-quantity="11"><span class="archive-deck-quantity">11</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShadowborn%5D+%5BApostle%5D">Shadowborn Apostle</a></li>
+</ul>
+</div>
+</div>
+</div>
+</section>
+
+<section class="archive-deck" data-deck id="toggen_-">
+<h2>Toggen (3-1)</h2>
+<p class="archive-deck-subtitle">Pauper Preliminary #12351501 on 11/02/2021</p>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFaerie%5D+%5BMiscreant%5D">Faerie Miscreant</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (56)</h4>
+<ul>
+<li data-quantity="56"><span class="archive-deck-quantity">56</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWastes%5D">Wastes</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (4)</h3>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrushing%5D+%5BDisappointment%5D">Crushing Disappointment</a></li>
+</ul>
+</div>
+</div>
+</div>
+</section>
+
+<section class="archive-deck" data-deck id="squirtletheaeonstorn_-">
+<h2>SquirtleTheaeonsTorn (3-1)</h2>
+<p class="archive-deck-subtitle">Pauper Preliminary #12351501 on 11/02/2021</p>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Land (60)</h4>
+<ul>
+<li data-quantity="24"><span class="archive-deck-quantity">24</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D">Forest</a></li>
+<li data-quantity="5"><span class="archive-deck-quantity">5</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D">Island</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D">Mountain</a></li>
+<li data-quantity="9"><span class="archive-deck-quantity">9</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D">Plains</a></li>
+<li data-quantity="17"><span class="archive-deck-quantity">17</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSnow-Covered%5D+%5BMountain%5D">Snow-Covered Mountain</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D">Swamp</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
+
+<section class="archive-deck" data-deck id="slasher_-">
+<h2>Slasher21 (3-1)</h2>
+<p class="archive-deck-subtitle">Pauper Preliminary #12351501 on 11/02/2021</p>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Land (60)</h4>
+<ul>
+<li data-quantity="40"><span class="archive-deck-quantity">40</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D">Forest</a></li>
+<li data-quantity="20"><span class="archive-deck-quantity">20</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D">Mountain</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (3)</h3>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPyroblast%5D">Pyroblast</a></li>
+</ul>
+</div>
+</div>
+</div>
+</section>
 
 ## Standings
 

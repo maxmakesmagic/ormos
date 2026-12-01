@@ -144,95 +144,55 @@ Not wanting to lose your artifacts and enchantments is another weak argument. Th
 
 It won't take long for your opponents to realize the danger of lifegain and try to stop the Predator from getting any bigger. One of my friends used to run the Predator and decided that if we weren't going to gain the life ourselves, he would do it for us. [Wall of Shards](https://web.archive.org/web/20140106000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wall+of+Shards) worked very well with [Kavu Predator](https://web.archive.org/web/20140106000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kavu+Predator), giving various opponents increasingly more life, while the Predator became increasingly bigger. 
 
-#### It's a Wonderful Life
-
-##### 
-
- ![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (12)
-
-4 [Kavu Predator](https://web.archive.org/web/20140106000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKavu%5D+%5BPredator%5D) 4 [Wall of Shards](https://web.archive.org/web/20140106000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWall%5D+%5Bof%5D+%5BShards%5D) 4 [Skyshroud Cutter](https://web.archive.org/web/20140106000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkyshroud%5D+%5BCutter%5D) 
-
-##### Sorcery (8)
-
-4 [Reverent Silence](https://web.archive.org/web/20140106000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReverent%5D+%5BSilence%5D) 4 [Hunters' Feast](https://web.archive.org/web/20140106000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHunters%27%5D+%5BFeast%5D) 
-
-##### Instant (15)
-
-3 [Eladamri's Call](https://web.archive.org/web/20140106000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEladamri%5D+%5BCall%5D) 2 [Condemn](https://web.archive.org/web/20140106000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCondemn%5D) 4 [Rebuff the Wicked](https://web.archive.org/web/20140106000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRebuff%5D+%5Bthe%5D+%5BWicked%5D) 2 [Emerge Unscathed](https://web.archive.org/web/20140106000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEmerge%5D+%5BUnscathed%5D) 2 [Avoid Fate](https://web.archive.org/web/20140106000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAvoid%5D+%5BFate%5D) 2 [Evolution Charm](https://web.archive.org/web/20140106000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEvolution%5D+%5BCharm%5D) 
-
-##### Artifact (4)
-
-4 [Lightning Greaves](https://web.archive.org/web/20140106000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLightning%5D+%5BGreaves%5D) 
-
-##### Land (21)
-
-8 [Plains](https://web.archive.org/web/20140106000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 13 [Forest](https://web.archive.org/web/20140106000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 
-
-60 Cards 
-
-##### White (12)
-
-4 [Wall of Shards](https://web.archive.org/web/20140106000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWall%5D+%5Bof%5D+%5BShards%5D) 2 [Condemn](https://web.archive.org/web/20140106000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCondemn%5D) 4 [Rebuff the Wicked](https://web.archive.org/web/20140106000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRebuff%5D+%5Bthe%5D+%5BWicked%5D) 2 [Emerge Unscathed](https://web.archive.org/web/20140106000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEmerge%5D+%5BUnscathed%5D) 
-
-##### Green (20)
-
-4 [Kavu Predator](https://web.archive.org/web/20140106000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKavu%5D+%5BPredator%5D) 4 [Skyshroud Cutter](https://web.archive.org/web/20140106000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkyshroud%5D+%5BCutter%5D) 4 [Reverent Silence](https://web.archive.org/web/20140106000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReverent%5D+%5BSilence%5D) 4 [Hunters' Feast](https://web.archive.org/web/20140106000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHunters%27%5D+%5BFeast%5D) 2 [Avoid Fate](https://web.archive.org/web/20140106000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAvoid%5D+%5BFate%5D) 2 [Evolution Charm](https://web.archive.org/web/20140106000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEvolution%5D+%5BCharm%5D) 
-
-##### Multi colored (3)
-
-3 [Eladamri's Call](https://web.archive.org/web/20140106000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEladamri%5D+%5BCall%5D) 
-
-##### Colorless (25)
-
-8 [Plains](https://web.archive.org/web/20140106000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 13 [Forest](https://web.archive.org/web/20140106000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 4 [Lightning Greaves](https://web.archive.org/web/20140106000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLightning%5D+%5BGreaves%5D) 
-
-60 Cards 
-
-##### 1 (10)
-
-2 [Condemn](https://web.archive.org/web/20140106000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCondemn%5D) 4 [Rebuff the Wicked](https://web.archive.org/web/20140106000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRebuff%5D+%5Bthe%5D+%5BWicked%5D) 2 [Emerge Unscathed](https://web.archive.org/web/20140106000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEmerge%5D+%5BUnscathed%5D) 2 [Avoid Fate](https://web.archive.org/web/20140106000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAvoid%5D+%5BFate%5D) 
-
-##### 2 (17)
-
-4 [Kavu Predator](https://web.archive.org/web/20140106000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKavu%5D+%5BPredator%5D) 4 [Wall of Shards](https://web.archive.org/web/20140106000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWall%5D+%5Bof%5D+%5BShards%5D) 3 [Eladamri's Call](https://web.archive.org/web/20140106000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEladamri%5D+%5BCall%5D) 4 [Lightning Greaves](https://web.archive.org/web/20140106000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLightning%5D+%5BGreaves%5D) 2 [Evolution Charm](https://web.archive.org/web/20140106000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEvolution%5D+%5BCharm%5D) 
-
-##### 4 (12)
-
-4 [Skyshroud Cutter](https://web.archive.org/web/20140106000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkyshroud%5D+%5BCutter%5D) 4 [Reverent Silence](https://web.archive.org/web/20140106000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReverent%5D+%5BSilence%5D) 4 [Hunters' Feast](https://web.archive.org/web/20140106000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHunters%27%5D+%5BFeast%5D) 
-
-39 Cards 
-
-##### Common (37)
-
-8 [Plains](https://web.archive.org/web/20140106000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 13 [Forest](https://web.archive.org/web/20140106000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 4 [Skyshroud Cutter](https://web.archive.org/web/20140106000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkyshroud%5D+%5BCutter%5D) 4 [Reverent Silence](https://web.archive.org/web/20140106000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReverent%5D+%5BSilence%5D) 4 [Hunters' Feast](https://web.archive.org/web/20140106000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHunters%27%5D+%5BFeast%5D) 2 [Avoid Fate](https://web.archive.org/web/20140106000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAvoid%5D+%5BFate%5D) 2 [Evolution Charm](https://web.archive.org/web/20140106000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEvolution%5D+%5BCharm%5D) 
-
-##### Uncommon (20)
-
-4 [Kavu Predator](https://web.archive.org/web/20140106000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKavu%5D+%5BPredator%5D) 4 [Wall of Shards](https://web.archive.org/web/20140106000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWall%5D+%5Bof%5D+%5BShards%5D) 2 [Condemn](https://web.archive.org/web/20140106000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCondemn%5D) 4 [Rebuff the Wicked](https://web.archive.org/web/20140106000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRebuff%5D+%5Bthe%5D+%5BWicked%5D) 2 [Emerge Unscathed](https://web.archive.org/web/20140106000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEmerge%5D+%5BUnscathed%5D) 4 [Lightning Greaves](https://web.archive.org/web/20140106000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLightning%5D+%5BGreaves%5D) 
-
-##### Rare (3)
-
-3 [Eladamri's Call](https://web.archive.org/web/20140106000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEladamri%5D+%5BCall%5D) 
-
-60 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Plains)
-
-[Deal Another Hand](https://web.archive.org/web/20140106000000/http://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Lightning+Greaves)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Plains)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Hunters%27+Feast)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Skyshroud+Cutter)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Condemn)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Plains)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Kavu+Predator)
+<section class="archive-deck" data-deck id="its_a_wonderful_life">
+<h2>It's a Wonderful Life</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (12)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKavu%5D+%5BPredator%5D">Kavu Predator</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWall%5D+%5Bof%5D+%5BShards%5D">Wall of Shards</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkyshroud%5D+%5BCutter%5D">Skyshroud Cutter</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (8)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReverent%5D+%5BSilence%5D">Reverent Silence</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHunters%27%5D+%5BFeast%5D">Hunters' Feast</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (15)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEladamri%5D+%5BCall%5D">Eladamri's Call</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCondemn%5D">Condemn</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRebuff%5D+%5Bthe%5D+%5BWicked%5D">Rebuff the Wicked</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEmerge%5D+%5BUnscathed%5D">Emerge Unscathed</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAvoid%5D+%5BFate%5D">Avoid Fate</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEvolution%5D+%5BCharm%5D">Evolution Charm</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLightning%5D+%5BGreaves%5D">Lightning Greaves</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (21)</h4>
+<ul>
+<li data-quantity="8"><span class="archive-deck-quantity">8</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D">Plains</a></li>
+<li data-quantity="13"><span class="archive-deck-quantity">13</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D">Forest</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
   
 

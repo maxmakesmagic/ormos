@@ -81,98 +81,58 @@ The Ally deck is very powerful once it gets going. The creatures start out small
 
 The Ally deck is very meaningful to me, because I remember winning lots of drafts with the Ally strategy in *Zendikar* Limited. Early white creatures such as [Hada Freeblade](https://web.archive.org/web/20150909000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hada+Freeblade) and [Kazandu Blademaster](https://web.archive.org/web/20150909000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kazandu+Blademaster) were high picks for me, and [Ondu Cleric](https://web.archive.org/web/20150909000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ondu+Cleric) gained me so much life that the game would be put out of reach for my opponent very quickly. [Umara Raptor](https://web.archive.org/web/20150909000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Umara+Raptor) was my main finisher. It starts out as a [Wind Drake](https://web.archive.org/web/20150909000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wind+Drake), but keeps growing whenever you play an Ally. This deck is the definition of working together as a team, and I'm glad that the Ally mechanic is coming back in *Battle for Zendikar*.
 
-#### PAX Prime Allies
-
-##### 
-
- ![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (28)
-
-1 [Kabira Evangel](https://web.archive.org/web/20150909000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKabira%5D+%5BEvangel%5D) 4 [Hada Freeblade](https://web.archive.org/web/20150909000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHada%5D+%5BFreeblade%5D) 4 [Kazandu Blademaster](https://web.archive.org/web/20150909000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKazandu%5D+%5BBlademaster%5D) 2 [Ondu Cleric](https://web.archive.org/web/20150909000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOndu%5D+%5BCleric%5D) 4 [Oran-Rief Survivalist](https://web.archive.org/web/20150909000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOran-Rief%5D+%5BSurvivalist%5D) 2 [Sea Gate Loremaster](https://web.archive.org/web/20150909000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSea%5D+%5BGate%5D+%5BLoremaster%5D) 1 [Talus Paladin](https://web.archive.org/web/20150909000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTalus%5D+%5BPaladin%5D) 4 [Umara Raptor](https://web.archive.org/web/20150909000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUmara%5D+%5BRaptor%5D) 3 [Graypelt Hunter](https://web.archive.org/web/20150909000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGraypelt%5D+%5BHunter%5D) 2 [Stonework Puma](https://web.archive.org/web/20150909000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStonework%5D+%5BPuma%5D) 1 [Seascape Aerialist](https://web.archive.org/web/20150909000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeascape%5D+%5BAerialist%5D) 
-
-##### Sorcery (4)
-
-2 [Windborne Charge](https://web.archive.org/web/20150909000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWindborne%5D+%5BCharge%5D) 2 [Overrun](https://web.archive.org/web/20150909000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOverrun%5D) 
-
-##### Instant (4)
-
-2 [Stave Off](https://web.archive.org/web/20150909000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStave%5D+%5BOff%5D) 2 [Might of the Masses](https://web.archive.org/web/20150909000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMight%5D+%5Bof%5D+%5Bthe%5D+%5BMasses%5D) 
-
-##### Land (24)
-
-4 [Evolving Wilds](https://web.archive.org/web/20150909000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEvolving%5D+%5BWilds%5D) 4 [Graypelt Refuge](https://web.archive.org/web/20150909000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGraypelt%5D+%5BRefuge%5D) 4 [Sejiri Refuge](https://web.archive.org/web/20150909000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSejiri%5D+%5BRefuge%5D) 1 [Soaring Seacliff](https://web.archive.org/web/20150909000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoaring%5D+%5BSeacliff%5D) 1 [Island](https://web.archive.org/web/20150909000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 1 [Stirring Wildwood](https://web.archive.org/web/20150909000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStirring%5D+%5BWildwood%5D) 3 [Plains](https://web.archive.org/web/20150909000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 6 [Forest](https://web.archive.org/web/20150909000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 
-
-60 Cards 
-
-##### White (16)
-
-1 [Kabira Evangel](https://web.archive.org/web/20150909000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKabira%5D+%5BEvangel%5D) 4 [Hada Freeblade](https://web.archive.org/web/20150909000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHada%5D+%5BFreeblade%5D) 4 [Kazandu Blademaster](https://web.archive.org/web/20150909000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKazandu%5D+%5BBlademaster%5D) 2 [Ondu Cleric](https://web.archive.org/web/20150909000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOndu%5D+%5BCleric%5D) 1 [Talus Paladin](https://web.archive.org/web/20150909000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTalus%5D+%5BPaladin%5D) 2 [Stave Off](https://web.archive.org/web/20150909000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStave%5D+%5BOff%5D) 2 [Windborne Charge](https://web.archive.org/web/20150909000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWindborne%5D+%5BCharge%5D) 
-
-##### Blue (7)
-
-2 [Sea Gate Loremaster](https://web.archive.org/web/20150909000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSea%5D+%5BGate%5D+%5BLoremaster%5D) 4 [Umara Raptor](https://web.archive.org/web/20150909000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUmara%5D+%5BRaptor%5D) 1 [Seascape Aerialist](https://web.archive.org/web/20150909000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeascape%5D+%5BAerialist%5D) 
-
-##### Green (11)
-
-4 [Oran-Rief Survivalist](https://web.archive.org/web/20150909000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOran-Rief%5D+%5BSurvivalist%5D) 3 [Graypelt Hunter](https://web.archive.org/web/20150909000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGraypelt%5D+%5BHunter%5D) 2 [Overrun](https://web.archive.org/web/20150909000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOverrun%5D) 2 [Might of the Masses](https://web.archive.org/web/20150909000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMight%5D+%5Bof%5D+%5Bthe%5D+%5BMasses%5D) 
-
-##### Colorless (26)
-
-2 [Stonework Puma](https://web.archive.org/web/20150909000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStonework%5D+%5BPuma%5D) 4 [Evolving Wilds](https://web.archive.org/web/20150909000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEvolving%5D+%5BWilds%5D) 4 [Graypelt Refuge](https://web.archive.org/web/20150909000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGraypelt%5D+%5BRefuge%5D) 4 [Sejiri Refuge](https://web.archive.org/web/20150909000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSejiri%5D+%5BRefuge%5D) 1 [Soaring Seacliff](https://web.archive.org/web/20150909000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoaring%5D+%5BSeacliff%5D) 1 [Island](https://web.archive.org/web/20150909000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 1 [Stirring Wildwood](https://web.archive.org/web/20150909000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStirring%5D+%5BWildwood%5D) 3 [Plains](https://web.archive.org/web/20150909000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 6 [Forest](https://web.archive.org/web/20150909000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 
-
-60 Cards 
-
-##### 1 (8)
-
-4 [Hada Freeblade](https://web.archive.org/web/20150909000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHada%5D+%5BFreeblade%5D) 2 [Stave Off](https://web.archive.org/web/20150909000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStave%5D+%5BOff%5D) 2 [Might of the Masses](https://web.archive.org/web/20150909000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMight%5D+%5Bof%5D+%5Bthe%5D+%5BMasses%5D) 
-
-##### 2 (10)
-
-4 [Kazandu Blademaster](https://web.archive.org/web/20150909000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKazandu%5D+%5BBlademaster%5D) 2 [Ondu Cleric](https://web.archive.org/web/20150909000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOndu%5D+%5BCleric%5D) 4 [Oran-Rief Survivalist](https://web.archive.org/web/20150909000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOran-Rief%5D+%5BSurvivalist%5D) 
-
-##### 3 (7)
-
-1 [Kabira Evangel](https://web.archive.org/web/20150909000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKabira%5D+%5BEvangel%5D) 4 [Umara Raptor](https://web.archive.org/web/20150909000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUmara%5D+%5BRaptor%5D) 2 [Stonework Puma](https://web.archive.org/web/20150909000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStonework%5D+%5BPuma%5D) 
-
-##### 4 (6)
-
-1 [Talus Paladin](https://web.archive.org/web/20150909000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTalus%5D+%5BPaladin%5D) 3 [Graypelt Hunter](https://web.archive.org/web/20150909000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGraypelt%5D+%5BHunter%5D) 2 [Windborne Charge](https://web.archive.org/web/20150909000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWindborne%5D+%5BCharge%5D) 
-
-##### 5 (5)
-
-2 [Sea Gate Loremaster](https://web.archive.org/web/20150909000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSea%5D+%5BGate%5D+%5BLoremaster%5D) 1 [Seascape Aerialist](https://web.archive.org/web/20150909000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeascape%5D+%5BAerialist%5D) 2 [Overrun](https://web.archive.org/web/20150909000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOverrun%5D) 
-
-36 Cards 
-
-##### Common (34)
-
-2 [Ondu Cleric](https://web.archive.org/web/20150909000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOndu%5D+%5BCleric%5D) 4 [Oran-Rief Survivalist](https://web.archive.org/web/20150909000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOran-Rief%5D+%5BSurvivalist%5D) 4 [Umara Raptor](https://web.archive.org/web/20150909000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUmara%5D+%5BRaptor%5D) 3 [Graypelt Hunter](https://web.archive.org/web/20150909000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGraypelt%5D+%5BHunter%5D) 2 [Stonework Puma](https://web.archive.org/web/20150909000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStonework%5D+%5BPuma%5D) 2 [Stave Off](https://web.archive.org/web/20150909000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStave%5D+%5BOff%5D) 2 [Might of the Masses](https://web.archive.org/web/20150909000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMight%5D+%5Bof%5D+%5Bthe%5D+%5BMasses%5D) 4 [Evolving Wilds](https://web.archive.org/web/20150909000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEvolving%5D+%5BWilds%5D) 1 [Soaring Seacliff](https://web.archive.org/web/20150909000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoaring%5D+%5BSeacliff%5D) 1 [Island](https://web.archive.org/web/20150909000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 3 [Plains](https://web.archive.org/web/20150909000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 6 [Forest](https://web.archive.org/web/20150909000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 
-
-##### Uncommon (21)
-
-4 [Hada Freeblade](https://web.archive.org/web/20150909000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHada%5D+%5BFreeblade%5D) 4 [Kazandu Blademaster](https://web.archive.org/web/20150909000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKazandu%5D+%5BBlademaster%5D) 1 [Seascape Aerialist](https://web.archive.org/web/20150909000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeascape%5D+%5BAerialist%5D) 2 [Windborne Charge](https://web.archive.org/web/20150909000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWindborne%5D+%5BCharge%5D) 2 [Overrun](https://web.archive.org/web/20150909000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOverrun%5D) 4 [Graypelt Refuge](https://web.archive.org/web/20150909000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGraypelt%5D+%5BRefuge%5D) 4 [Sejiri Refuge](https://web.archive.org/web/20150909000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSejiri%5D+%5BRefuge%5D) 
-
-##### Rare (5)
-
-1 [Kabira Evangel](https://web.archive.org/web/20150909000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKabira%5D+%5BEvangel%5D) 2 [Sea Gate Loremaster](https://web.archive.org/web/20150909000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSea%5D+%5BGate%5D+%5BLoremaster%5D) 1 [Talus Paladin](https://web.archive.org/web/20150909000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTalus%5D+%5BPaladin%5D) 1 [Stirring Wildwood](https://web.archive.org/web/20150909000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStirring%5D+%5BWildwood%5D) 
-
-60 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Kabira+Evangel)
-
-[Deal Another Hand](https://web.archive.org/web/20150909000000/http://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Evolving+Wilds)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Windborne+Charge)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Oran-Rief+Survivalist)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Oran-Rief+Survivalist)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Sejiri+Refuge)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Graypelt+Refuge)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Ondu+Cleric)
+<section class="archive-deck" data-deck id="pax_prime_allies">
+<h2>PAX Prime Allies</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (28)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKabira%5D+%5BEvangel%5D">Kabira Evangel</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHada%5D+%5BFreeblade%5D">Hada Freeblade</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKazandu%5D+%5BBlademaster%5D">Kazandu Blademaster</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOndu%5D+%5BCleric%5D">Ondu Cleric</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOran-Rief%5D+%5BSurvivalist%5D">Oran-Rief Survivalist</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSea%5D+%5BGate%5D+%5BLoremaster%5D">Sea Gate Loremaster</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTalus%5D+%5BPaladin%5D">Talus Paladin</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUmara%5D+%5BRaptor%5D">Umara Raptor</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGraypelt%5D+%5BHunter%5D">Graypelt Hunter</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStonework%5D+%5BPuma%5D">Stonework Puma</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeascape%5D+%5BAerialist%5D">Seascape Aerialist</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (4)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWindborne%5D+%5BCharge%5D">Windborne Charge</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOverrun%5D">Overrun</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (4)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStave%5D+%5BOff%5D">Stave Off</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMight%5D+%5Bof%5D+%5Bthe%5D+%5BMasses%5D">Might of the Masses</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (24)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEvolving%5D+%5BWilds%5D">Evolving Wilds</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGraypelt%5D+%5BRefuge%5D">Graypelt Refuge</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSejiri%5D+%5BRefuge%5D">Sejiri Refuge</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoaring%5D+%5BSeacliff%5D">Soaring Seacliff</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D">Island</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStirring%5D+%5BWildwood%5D">Stirring Wildwood</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D">Plains</a></li>
+<li data-quantity="6"><span class="archive-deck-quantity">6</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D">Forest</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
  

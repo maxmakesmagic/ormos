@@ -167,193 +167,98 @@ Needless to say, cards like [Spontaneous Generation](https://web.archive.org/web
 
 As I focused more on “breaking” [Greater Good](https://web.archive.org/web/20050804000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Greater+Good) in multiplayer (one game I'd cast [Spontaneous Generation](https://web.archive.org/web/20050804000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spontaneous+Generation) for 20-odd tokens, then tapped [Gaea's Cradle](https://web.archive.org/web/20050804000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gaea%27s+Cradle) and cast [Vitalizing Wind](https://web.archive.org/web/20050804000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vitalizing+Wind) and started sacrificing 8/8 tokens and drawing more cards), I couldn't help but wonder if I actually could get it to work in tournament decks. I ended up cooking up this little decklist:
 
-#### Marogeyser, circa August, 1999
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (24)
-
-4 [Pouncing Jaguar](https://web.archive.org/web/20050804000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPouncing%5D+%5BJaguar%5D) 3 [Llanowar Elves](https://web.archive.org/web/20050804000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLlanowar%5D+%5BElves%5D) 3 [Albino Troll](https://web.archive.org/web/20050804000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAlbino%5D+%5BTroll%5D) 3 [Rofellos, Llanowar Emissary](https://web.archive.org/web/20050804000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRofellos,%5D+%5BLlanowar%5D+%5BEmissary%5D) 4 [Yavimaya Elder](https://web.archive.org/web/20050804000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BYavimaya%5D+%5BElder%5D) 4 [Maro](https://web.archive.org/web/20050804000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMaro%5D) 3 [Weatherseed Treefolk](https://web.archive.org/web/20050804000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWeatherseed%5D+%5BTreefolk%5D) 
-
-##### Instant (4)
-
-4 [Scent of Ivy](https://web.archive.org/web/20050804000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScent%5D+%5Bof%5D+%5BIvy%5D) 
-
-##### Enchantment (8)
-
-4 [Rancor](https://web.archive.org/web/20050804000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRancor%5D) 4 [Greater Good](https://web.archive.org/web/20050804000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGreater%5D+%5BGood%5D) 
-
-##### Land (24)
-
-2 [Gaea's Cradle](https://web.archive.org/web/20050804000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGaea%5D+%5BCradle%5D) 3 [Treetop Village](https://web.archive.org/web/20050804000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTreetop%5D+%5BVillage%5D) 19 [Forest](https://web.archive.org/web/20050804000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 
-
-60 Cards 
-
-##### Green (36)
-
-4 [Pouncing Jaguar](https://web.archive.org/web/20050804000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPouncing%5D+%5BJaguar%5D) 3 [Llanowar Elves](https://web.archive.org/web/20050804000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLlanowar%5D+%5BElves%5D) 3 [Albino Troll](https://web.archive.org/web/20050804000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAlbino%5D+%5BTroll%5D) 3 [Rofellos, Llanowar Emissary](https://web.archive.org/web/20050804000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRofellos,%5D+%5BLlanowar%5D+%5BEmissary%5D) 4 [Yavimaya Elder](https://web.archive.org/web/20050804000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BYavimaya%5D+%5BElder%5D) 4 [Maro](https://web.archive.org/web/20050804000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMaro%5D) 3 [Weatherseed Treefolk](https://web.archive.org/web/20050804000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWeatherseed%5D+%5BTreefolk%5D) 4 [Rancor](https://web.archive.org/web/20050804000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRancor%5D) 4 [Scent of Ivy](https://web.archive.org/web/20050804000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScent%5D+%5Bof%5D+%5BIvy%5D) 4 [Greater Good](https://web.archive.org/web/20050804000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGreater%5D+%5BGood%5D) 
-
-##### Colorless (24)
-
-2 [Gaea's Cradle](https://web.archive.org/web/20050804000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGaea%5D+%5BCradle%5D) 3 [Treetop Village](https://web.archive.org/web/20050804000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTreetop%5D+%5BVillage%5D) 19 [Forest](https://web.archive.org/web/20050804000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 
-
-60 Cards 
-
-##### 1 (15)
-
-4 [Pouncing Jaguar](https://web.archive.org/web/20050804000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPouncing%5D+%5BJaguar%5D) 3 [Llanowar Elves](https://web.archive.org/web/20050804000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLlanowar%5D+%5BElves%5D) 4 [Rancor](https://web.archive.org/web/20050804000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRancor%5D) 4 [Scent of Ivy](https://web.archive.org/web/20050804000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScent%5D+%5Bof%5D+%5BIvy%5D) 
-
-##### 2 (6)
-
-3 [Albino Troll](https://web.archive.org/web/20050804000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAlbino%5D+%5BTroll%5D) 3 [Rofellos, Llanowar Emissary](https://web.archive.org/web/20050804000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRofellos,%5D+%5BLlanowar%5D+%5BEmissary%5D) 
-
-##### 3 (4)
-
-4 [Yavimaya Elder](https://web.archive.org/web/20050804000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BYavimaya%5D+%5BElder%5D) 
-
-##### 4 (8)
-
-4 [Maro](https://web.archive.org/web/20050804000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMaro%5D) 4 [Greater Good](https://web.archive.org/web/20050804000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGreater%5D+%5BGood%5D) 
-
-##### 5 (3)
-
-3 [Weatherseed Treefolk](https://web.archive.org/web/20050804000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWeatherseed%5D+%5BTreefolk%5D) 
-
-36 Cards 
-
-##### Common (34)
-
-19 [Forest](https://web.archive.org/web/20050804000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 4 [Pouncing Jaguar](https://web.archive.org/web/20050804000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPouncing%5D+%5BJaguar%5D) 3 [Llanowar Elves](https://web.archive.org/web/20050804000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLlanowar%5D+%5BElves%5D) 4 [Yavimaya Elder](https://web.archive.org/web/20050804000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BYavimaya%5D+%5BElder%5D) 4 [Scent of Ivy](https://web.archive.org/web/20050804000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScent%5D+%5Bof%5D+%5BIvy%5D) 
-
-##### Uncommon (10)
-
-3 [Treetop Village](https://web.archive.org/web/20050804000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTreetop%5D+%5BVillage%5D) 3 [Albino Troll](https://web.archive.org/web/20050804000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAlbino%5D+%5BTroll%5D) 4 [Rancor](https://web.archive.org/web/20050804000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRancor%5D) 
-
-##### Rare (16)
-
-2 [Gaea's Cradle](https://web.archive.org/web/20050804000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGaea%5D+%5BCradle%5D) 3 [Rofellos, Llanowar Emissary](https://web.archive.org/web/20050804000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRofellos,%5D+%5BLlanowar%5D+%5BEmissary%5D) 4 [Maro](https://web.archive.org/web/20050804000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMaro%5D) 3 [Weatherseed Treefolk](https://web.archive.org/web/20050804000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWeatherseed%5D+%5BTreefolk%5D) 4 [Greater Good](https://web.archive.org/web/20050804000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGreater%5D+%5BGood%5D) 
-
-60 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Gaea%27s+Cradle)
-
-[Deal Another Hand](https://web.archive.org/web/20050804000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Maro)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Scent+of+Ivy)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Greater+Good)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Rofellos%2C+Llanowar+Emissary)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Rofellos%2C+Llanowar+Emissary)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Scent+of+Ivy)
-
-a:13:{i:0;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Gaea's Cradle";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"2";}i:1;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Treetop Village";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"3";}i:2;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Forest";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"19";}i:3;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Pouncing Jaguar";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:4;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Llanowar Elves";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";}i:5;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Albino Troll";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";}i:6;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:27:"Rofellos, Llanowar Emissary";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";}i:7;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Yavimaya Elder";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:8;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:4:"Maro";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:9;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Weatherseed Treefolk";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";}i:10;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Rancor";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"4";}i:11;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Scent of Ivy";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";}i:12;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Greater Good";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"4";}} 
+<section class="archive-deck" data-deck id="marogeyser_circa_august_">
+<h2>Marogeyser, circa August, 1999</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (24)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPouncing%5D+%5BJaguar%5D">Pouncing Jaguar</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLlanowar%5D+%5BElves%5D">Llanowar Elves</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAlbino%5D+%5BTroll%5D">Albino Troll</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRofellos,%5D+%5BLlanowar%5D+%5BEmissary%5D">Rofellos, Llanowar Emissary</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BYavimaya%5D+%5BElder%5D">Yavimaya Elder</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMaro%5D">Maro</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWeatherseed%5D+%5BTreefolk%5D">Weatherseed Treefolk</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScent%5D+%5Bof%5D+%5BIvy%5D">Scent of Ivy</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (8)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRancor%5D">Rancor</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGreater%5D+%5BGood%5D">Greater Good</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (24)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGaea%5D+%5BCradle%5D">Gaea's Cradle</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTreetop%5D+%5BVillage%5D">Treetop Village</a></li>
+<li data-quantity="19"><span class="archive-deck-quantity">19</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D">Forest</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 I was capable of some spectacular plays, such as attacking with 26/24 trampling Jaguars on turn 6 or so. But that still wasn't good enough for the times.
 
 Thankfully, [Greater Good](https://web.archive.org/web/20050804000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Greater+Good) returns to considerably different times by showing up in *9th Edition*! There are plenty of decks that spend the mid-game setting up spectacular end-games. We also just got *Saviors of Kamigawa*, where “hand size matters” and a whole host of Maro variants have hit the scene, and we still have [Maro](https://web.archive.org/web/20050804000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Maro) himself. Naturally, my wheels have been turning on various ideas centered around [Greater Good](https://web.archive.org/web/20050804000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Greater+Good); here's one idea I'm looking forward to trying out:
 
-#### Vanguard Marogeyser 2K5
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (22)
-
-4 [Llanowar Elves](https://web.archive.org/web/20050804000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLlanowar%5D+%5BElves%5D) 4 [Werebear](https://web.archive.org/web/20050804000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWerebear%5D) 4 [Seton's Scout](https://web.archive.org/web/20050804000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeton%5D+%5BScout%5D) 4 [Spikeshot Goblin](https://web.archive.org/web/20050804000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpikeshot%5D+%5BGoblin%5D) 4 [Maro](https://web.archive.org/web/20050804000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMaro%5D) 2 [Masumaro, First to Live](https://web.archive.org/web/20050804000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMasumaro,%5D+%5BFirst%5D+%5Bto%5D+%5BLive%5D) 
-
-##### Artifact (11)
-
-4 [Bonesplitter](https://web.archive.org/web/20050804000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBonesplitter%5D) 3 [Empyrial Plate](https://web.archive.org/web/20050804000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEmpyrial%5D+%5BPlate%5D) 4 [Ronin Warclub](https://web.archive.org/web/20050804000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRonin%5D+%5BWarclub%5D) 
-
-##### Enchantment (4)
-
-4 [Greater Good](https://web.archive.org/web/20050804000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGreater%5D+%5BGood%5D) 
-
-##### Land (23)
-
-4 [Karplusan Forest](https://web.archive.org/web/20050804000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKarplusan%5D+%5BForest%5D) 4 [Wooded Foothills](https://web.archive.org/web/20050804000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWooded%5D+%5BFoothills%5D) 3 [Mountain](https://web.archive.org/web/20050804000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 12 [Forest](https://web.archive.org/web/20050804000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 
-
-60 Cards 
-
-##### Red (4)
-
-4 [Spikeshot Goblin](https://web.archive.org/web/20050804000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpikeshot%5D+%5BGoblin%5D) 
-
-##### Green (22)
-
-4 [Llanowar Elves](https://web.archive.org/web/20050804000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLlanowar%5D+%5BElves%5D) 4 [Werebear](https://web.archive.org/web/20050804000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWerebear%5D) 4 [Seton's Scout](https://web.archive.org/web/20050804000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeton%5D+%5BScout%5D) 4 [Maro](https://web.archive.org/web/20050804000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMaro%5D) 2 [Masumaro, First to Live](https://web.archive.org/web/20050804000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMasumaro,%5D+%5BFirst%5D+%5Bto%5D+%5BLive%5D) 4 [Greater Good](https://web.archive.org/web/20050804000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGreater%5D+%5BGood%5D) 
-
-##### Colorless (34)
-
-4 [Karplusan Forest](https://web.archive.org/web/20050804000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKarplusan%5D+%5BForest%5D) 4 [Wooded Foothills](https://web.archive.org/web/20050804000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWooded%5D+%5BFoothills%5D) 3 [Mountain](https://web.archive.org/web/20050804000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 12 [Forest](https://web.archive.org/web/20050804000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 4 [Bonesplitter](https://web.archive.org/web/20050804000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBonesplitter%5D) 3 [Empyrial Plate](https://web.archive.org/web/20050804000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEmpyrial%5D+%5BPlate%5D) 4 [Ronin Warclub](https://web.archive.org/web/20050804000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRonin%5D+%5BWarclub%5D) 
-
-60 Cards 
-
-##### 1 (8)
-
-4 [Llanowar Elves](https://web.archive.org/web/20050804000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLlanowar%5D+%5BElves%5D) 4 [Bonesplitter](https://web.archive.org/web/20050804000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBonesplitter%5D) 
-
-##### 2 (11)
-
-4 [Werebear](https://web.archive.org/web/20050804000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWerebear%5D) 4 [Seton's Scout](https://web.archive.org/web/20050804000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeton%5D+%5BScout%5D) 3 [Empyrial Plate](https://web.archive.org/web/20050804000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEmpyrial%5D+%5BPlate%5D) 
-
-##### 3 (8)
-
-4 [Spikeshot Goblin](https://web.archive.org/web/20050804000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpikeshot%5D+%5BGoblin%5D) 4 [Ronin Warclub](https://web.archive.org/web/20050804000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRonin%5D+%5BWarclub%5D) 
-
-##### 4 (8)
-
-4 [Maro](https://web.archive.org/web/20050804000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMaro%5D) 4 [Greater Good](https://web.archive.org/web/20050804000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGreater%5D+%5BGood%5D) 
-
-##### 6 (2)
-
-2 [Masumaro, First to Live](https://web.archive.org/web/20050804000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMasumaro,%5D+%5BFirst%5D+%5Bto%5D+%5BLive%5D) 
-
-37 Cards 
-
-##### Common (27)
-
-3 [Mountain](https://web.archive.org/web/20050804000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 12 [Forest](https://web.archive.org/web/20050804000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 4 [Llanowar Elves](https://web.archive.org/web/20050804000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLlanowar%5D+%5BElves%5D) 4 [Werebear](https://web.archive.org/web/20050804000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWerebear%5D) 4 [Bonesplitter](https://web.archive.org/web/20050804000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBonesplitter%5D) 
-
-##### Uncommon (12)
-
-4 [Seton's Scout](https://web.archive.org/web/20050804000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeton%5D+%5BScout%5D) 4 [Spikeshot Goblin](https://web.archive.org/web/20050804000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpikeshot%5D+%5BGoblin%5D) 4 [Ronin Warclub](https://web.archive.org/web/20050804000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRonin%5D+%5BWarclub%5D) 
-
-##### Rare (17)
-
-4 [Karplusan Forest](https://web.archive.org/web/20050804000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKarplusan%5D+%5BForest%5D) 4 [Maro](https://web.archive.org/web/20050804000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMaro%5D) 2 [Masumaro, First to Live](https://web.archive.org/web/20050804000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMasumaro,%5D+%5BFirst%5D+%5Bto%5D+%5BLive%5D) 3 [Empyrial Plate](https://web.archive.org/web/20050804000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEmpyrial%5D+%5BPlate%5D) 4 [Greater Good](https://web.archive.org/web/20050804000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGreater%5D+%5BGood%5D) 
-
-##### Mythic (4)
-
-4 [Wooded Foothills](https://web.archive.org/web/20050804000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWooded%5D+%5BFoothills%5D) 
-
-60 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Karplusan+Forest)
-
-[Deal Another Hand](https://web.archive.org/web/20050804000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Bonesplitter)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Spikeshot+Goblin)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Spikeshot+Goblin)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Masumaro%2C+First+to+Live)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-
-a:14:{i:0;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Karplusan Forest";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";}i:1;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Wooded Foothills";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";}i:2;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Mountain";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"3";}i:3;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Forest";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"12";}i:4;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Llanowar Elves";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:5;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Werebear";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:6;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Seton's Scout";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:7;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Spikeshot Goblin";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:8;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:4:"Maro";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:9;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:23:"Masumaro, First to Live";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";}i:10;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Bonesplitter";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"4";}i:11;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Empyrial Plate";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"3";}i:12;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Ronin Warclub";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"4";}i:13;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Greater Good";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"4";}} 
+<section class="archive-deck" data-deck id="vanguard_marogeyser_k">
+<h2>Vanguard Marogeyser 2K5</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (22)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLlanowar%5D+%5BElves%5D">Llanowar Elves</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWerebear%5D">Werebear</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeton%5D+%5BScout%5D">Seton's Scout</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpikeshot%5D+%5BGoblin%5D">Spikeshot Goblin</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMaro%5D">Maro</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMasumaro,%5D+%5BFirst%5D+%5Bto%5D+%5BLive%5D">Masumaro, First to Live</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (11)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBonesplitter%5D">Bonesplitter</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEmpyrial%5D+%5BPlate%5D">Empyrial Plate</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRonin%5D+%5BWarclub%5D">Ronin Warclub</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGreater%5D+%5BGood%5D">Greater Good</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (23)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKarplusan%5D+%5BForest%5D">Karplusan Forest</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWooded%5D+%5BFoothills%5D">Wooded Foothills</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D">Mountain</a></li>
+<li data-quantity="12"><span class="archive-deck-quantity">12</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D">Forest</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 Raksha seems the perfect avatar, starting with a bonus +1 to hand size right off the bat. Equipment is a perfect complement to [Greater Good](https://web.archive.org/web/20050804000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Greater+Good), serving the [Rancor](https://web.archive.org/web/20050804000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rancor) role as a way to boost creature power to enhance card-drawing without really losing cards to do it, and Raksha granting an additional +1 power to equipped creatures is just gravy. I'm a little unsure about [Ronin Warclub](https://web.archive.org/web/20050804000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ronin+Warclub), but being able to equip for free could be crucial. If it doesn't work so well I'm sure swapping for various Swords would be decent (particularly the card-drawing Fire and Ice).
 

@@ -141,121 +141,77 @@ For the one duplicate, I selected another card at random.
 Reroll:  
  169: [Thought Reflection](https://web.archive.org/web/20080730000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thought+Reflection)
 
-#### Final Five: Blue! 1
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (15)
-
-1 [Tidal Kraken](https://web.archive.org/web/20080730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTidal%5D+%5BKraken%5D) 1 [Aboshan, Cephalid Emperor](https://web.archive.org/web/20080730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAboshan,%5D+%5BCephalid%5D+%5BEmperor%5D) 1 [Shapesharer](https://web.archive.org/web/20080730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShapesharer%5D) 1 [Myojin of Seeing Winds](https://web.archive.org/web/20080730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMyojin%5D+%5Bof%5D+%5BSeeing%5D+%5BWinds%5D) 1 [Cytoplast Manipulator](https://web.archive.org/web/20080730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCytoplast%5D+%5BManipulator%5D) 1 [Maelstrom Djinn](https://web.archive.org/web/20080730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMaelstrom%5D+%5BDjinn%5D) 1 [Grozoth](https://web.archive.org/web/20080730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrozoth%5D) 1 [Riptide Mangler](https://web.archive.org/web/20080730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRiptide%5D+%5BMangler%5D) 1 [Denizen of the Deep](https://web.archive.org/web/20080730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDenizen%5D+%5Bof%5D+%5Bthe%5D+%5BDeep%5D) 1 [The Unspeakable](https://web.archive.org/web/20080730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThe%5D+%5BUnspeakable%5D) 1 [Novijen Sages](https://web.archive.org/web/20080730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNovijen%5D+%5BSages%5D) 1 [Ixidor, Reality Sculptor](https://web.archive.org/web/20080730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIxidor,%5D+%5BReality%5D+%5BSculptor%5D) 1 [Arcanis the Omnipotent](https://web.archive.org/web/20080730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArcanis%5D+%5Bthe%5D+%5BOmnipotent%5D) 1 [Magus of the Future](https://web.archive.org/web/20080730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMagus%5D+%5Bof%5D+%5Bthe%5D+%5BFuture%5D) 1 [Sprite Noble](https://web.archive.org/web/20080730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSprite%5D+%5BNoble%5D) 
-
-##### Sorcery (6)
-
-1 [Trade Secrets](https://web.archive.org/web/20080730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTrade%5D+%5BSecrets%5D) 1 [Planar Overlay](https://web.archive.org/web/20080730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlanar%5D+%5BOverlay%5D) 1 [Fathom Trawl](https://web.archive.org/web/20080730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFathom%5D+%5BTrawl%5D) 1 [Govern the Guildless](https://web.archive.org/web/20080730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGovern%5D+%5Bthe%5D+%5BGuildless%5D) 1 [Breaking Wave](https://web.archive.org/web/20080730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBreaking%5D+%5BWave%5D) 1 [Temporal Cascade](https://web.archive.org/web/20080730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTemporal%5D+%5BCascade%5D) 
-
-##### Instant (7)
-
-1 [Memory Plunder](https://web.archive.org/web/20080730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMemory%5D+%5BPlunder%5D) 1 [Mind Bend](https://web.archive.org/web/20080730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMind%5D+%5BBend%5D) 1 [Shadow of Doubt](https://web.archive.org/web/20080730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShadow%5D+%5Bof%5D+%5BDoubt%5D) 1 [Disrupting Shoal](https://web.archive.org/web/20080730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDisrupting%5D+%5BShoal%5D) 1 [Crystal Spray](https://web.archive.org/web/20080730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrystal%5D+%5BSpray%5D) 1 [Deflection](https://web.archive.org/web/20080730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeflection%5D) 1 [Moonlace](https://web.archive.org/web/20080730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMoonlace%5D) 
-
-##### Enchantment (7)
-
-1 [Copy Enchantment](https://web.archive.org/web/20080730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCopy%5D+%5BEnchantment%5D) 1 [Leyline of Singularity](https://web.archive.org/web/20080730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLeyline%5D+%5Bof%5D+%5BSingularity%5D) 1 [Thought Reflection](https://web.archive.org/web/20080730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThought%5D+%5BReflection%5D) 1 [Dire Undercurrents](https://web.archive.org/web/20080730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDire%5D+%5BUndercurrents%5D) 1 [Mist of Stagnation](https://web.archive.org/web/20080730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMist%5D+%5Bof%5D+%5BStagnation%5D) 1 [Hatching Plans](https://web.archive.org/web/20080730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHatching%5D+%5BPlans%5D) 1 [Delusions of Mediocrity](https://web.archive.org/web/20080730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDelusions%5D+%5Bof%5D+%5BMediocrity%5D) 
-
-##### Land (25)
-
-25 [Island](https://web.archive.org/web/20080730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 
-
-60 Cards 
-
-##### Blue (32)
-
-1 [Tidal Kraken](https://web.archive.org/web/20080730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTidal%5D+%5BKraken%5D) 1 [Aboshan, Cephalid Emperor](https://web.archive.org/web/20080730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAboshan,%5D+%5BCephalid%5D+%5BEmperor%5D) 1 [Shapesharer](https://web.archive.org/web/20080730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShapesharer%5D) 1 [Myojin of Seeing Winds](https://web.archive.org/web/20080730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMyojin%5D+%5Bof%5D+%5BSeeing%5D+%5BWinds%5D) 1 [Cytoplast Manipulator](https://web.archive.org/web/20080730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCytoplast%5D+%5BManipulator%5D) 1 [Maelstrom Djinn](https://web.archive.org/web/20080730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMaelstrom%5D+%5BDjinn%5D) 1 [Grozoth](https://web.archive.org/web/20080730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrozoth%5D) 1 [Riptide Mangler](https://web.archive.org/web/20080730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRiptide%5D+%5BMangler%5D) 1 [Denizen of the Deep](https://web.archive.org/web/20080730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDenizen%5D+%5Bof%5D+%5Bthe%5D+%5BDeep%5D) 1 [The Unspeakable](https://web.archive.org/web/20080730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThe%5D+%5BUnspeakable%5D) 1 [Novijen Sages](https://web.archive.org/web/20080730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNovijen%5D+%5BSages%5D) 1 [Ixidor, Reality Sculptor](https://web.archive.org/web/20080730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIxidor,%5D+%5BReality%5D+%5BSculptor%5D) 1 [Arcanis the Omnipotent](https://web.archive.org/web/20080730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArcanis%5D+%5Bthe%5D+%5BOmnipotent%5D) 1 [Magus of the Future](https://web.archive.org/web/20080730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMagus%5D+%5Bof%5D+%5Bthe%5D+%5BFuture%5D) 1 [Sprite Noble](https://web.archive.org/web/20080730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSprite%5D+%5BNoble%5D) 1 [Trade Secrets](https://web.archive.org/web/20080730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTrade%5D+%5BSecrets%5D) 1 [Copy Enchantment](https://web.archive.org/web/20080730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCopy%5D+%5BEnchantment%5D) 1 [Mind Bend](https://web.archive.org/web/20080730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMind%5D+%5BBend%5D) 1 [Leyline of Singularity](https://web.archive.org/web/20080730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLeyline%5D+%5Bof%5D+%5BSingularity%5D) 1 [Disrupting Shoal](https://web.archive.org/web/20080730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDisrupting%5D+%5BShoal%5D) 1 [Planar Overlay](https://web.archive.org/web/20080730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlanar%5D+%5BOverlay%5D) 1 [Thought Reflection](https://web.archive.org/web/20080730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThought%5D+%5BReflection%5D) 1 [Crystal Spray](https://web.archive.org/web/20080730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrystal%5D+%5BSpray%5D) 1 [Fathom Trawl](https://web.archive.org/web/20080730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFathom%5D+%5BTrawl%5D) 1 [Govern the Guildless](https://web.archive.org/web/20080730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGovern%5D+%5Bthe%5D+%5BGuildless%5D) 1 [Breaking Wave](https://web.archive.org/web/20080730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBreaking%5D+%5BWave%5D) 1 [Temporal Cascade](https://web.archive.org/web/20080730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTemporal%5D+%5BCascade%5D) 1 [Mist of Stagnation](https://web.archive.org/web/20080730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMist%5D+%5Bof%5D+%5BStagnation%5D) 1 [Hatching Plans](https://web.archive.org/web/20080730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHatching%5D+%5BPlans%5D) 1 [Deflection](https://web.archive.org/web/20080730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeflection%5D) 1 [Moonlace](https://web.archive.org/web/20080730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMoonlace%5D) 1 [Delusions of Mediocrity](https://web.archive.org/web/20080730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDelusions%5D+%5Bof%5D+%5BMediocrity%5D) 
-
-##### Multi colored (3)
-
-1 [Memory Plunder](https://web.archive.org/web/20080730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMemory%5D+%5BPlunder%5D) 1 [Shadow of Doubt](https://web.archive.org/web/20080730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShadow%5D+%5Bof%5D+%5BDoubt%5D) 1 [Dire Undercurrents](https://web.archive.org/web/20080730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDire%5D+%5BUndercurrents%5D) 
-
-##### Colorless (25)
-
-25 [Island](https://web.archive.org/web/20080730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 
-
-60 Cards 
-
-##### 1 (2)
-
-1 [Mind Bend](https://web.archive.org/web/20080730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMind%5D+%5BBend%5D) 1 [Moonlace](https://web.archive.org/web/20080730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMoonlace%5D) 
-
-##### 2 (5)
-
-1 [Shapesharer](https://web.archive.org/web/20080730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShapesharer%5D) 1 [Riptide Mangler](https://web.archive.org/web/20080730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRiptide%5D+%5BMangler%5D) 1 [Shadow of Doubt](https://web.archive.org/web/20080730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShadow%5D+%5Bof%5D+%5BDoubt%5D) 1 [Disrupting Shoal](https://web.archive.org/web/20080730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDisrupting%5D+%5BShoal%5D) 1 [Hatching Plans](https://web.archive.org/web/20080730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHatching%5D+%5BPlans%5D) 
-
-##### 3 (5)
-
-1 [Sprite Noble](https://web.archive.org/web/20080730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSprite%5D+%5BNoble%5D) 1 [Trade Secrets](https://web.archive.org/web/20080730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTrade%5D+%5BSecrets%5D) 1 [Copy Enchantment](https://web.archive.org/web/20080730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCopy%5D+%5BEnchantment%5D) 1 [Planar Overlay](https://web.archive.org/web/20080730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlanar%5D+%5BOverlay%5D) 1 [Crystal Spray](https://web.archive.org/web/20080730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrystal%5D+%5BSpray%5D) 
-
-##### 4 (6)
-
-1 [Cytoplast Manipulator](https://web.archive.org/web/20080730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCytoplast%5D+%5BManipulator%5D) 1 [Memory Plunder](https://web.archive.org/web/20080730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMemory%5D+%5BPlunder%5D) 1 [Leyline of Singularity](https://web.archive.org/web/20080730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLeyline%5D+%5Bof%5D+%5BSingularity%5D) 1 [Breaking Wave](https://web.archive.org/web/20080730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBreaking%5D+%5BWave%5D) 1 [Deflection](https://web.archive.org/web/20080730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeflection%5D) 1 [Delusions of Mediocrity](https://web.archive.org/web/20080730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDelusions%5D+%5Bof%5D+%5BMediocrity%5D) 
-
-##### 5 (5)
-
-1 [Ixidor, Reality Sculptor](https://web.archive.org/web/20080730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIxidor,%5D+%5BReality%5D+%5BSculptor%5D) 1 [Magus of the Future](https://web.archive.org/web/20080730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMagus%5D+%5Bof%5D+%5Bthe%5D+%5BFuture%5D) 1 [Fathom Trawl](https://web.archive.org/web/20080730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFathom%5D+%5BTrawl%5D) 1 [Dire Undercurrents](https://web.archive.org/web/20080730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDire%5D+%5BUndercurrents%5D) 1 [Mist of Stagnation](https://web.archive.org/web/20080730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMist%5D+%5Bof%5D+%5BStagnation%5D) 
-
-##### 6 (4)
-
-1 [Aboshan, Cephalid Emperor](https://web.archive.org/web/20080730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAboshan,%5D+%5BCephalid%5D+%5BEmperor%5D) 1 [Novijen Sages](https://web.archive.org/web/20080730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNovijen%5D+%5BSages%5D) 1 [Arcanis the Omnipotent](https://web.archive.org/web/20080730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArcanis%5D+%5Bthe%5D+%5BOmnipotent%5D) 1 [Govern the Guildless](https://web.archive.org/web/20080730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGovern%5D+%5Bthe%5D+%5BGuildless%5D) 
-
-##### 7 (2)
-
-1 [Thought Reflection](https://web.archive.org/web/20080730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThought%5D+%5BReflection%5D) 1 [Temporal Cascade](https://web.archive.org/web/20080730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTemporal%5D+%5BCascade%5D) 
-
-##### 8 (3)
-
-1 [Tidal Kraken](https://web.archive.org/web/20080730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTidal%5D+%5BKraken%5D) 1 [Maelstrom Djinn](https://web.archive.org/web/20080730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMaelstrom%5D+%5BDjinn%5D) 1 [Denizen of the Deep](https://web.archive.org/web/20080730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDenizen%5D+%5Bof%5D+%5Bthe%5D+%5BDeep%5D) 
-
-##### 9 (2)
-
-1 [Grozoth](https://web.archive.org/web/20080730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrozoth%5D) 1 [The Unspeakable](https://web.archive.org/web/20080730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThe%5D+%5BUnspeakable%5D) 
-
-##### 10 (1)
-
-1 [Myojin of Seeing Winds](https://web.archive.org/web/20080730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMyojin%5D+%5Bof%5D+%5BSeeing%5D+%5BWinds%5D) 
-
-35 Cards 
-
-##### Common (25)
-
-25 [Island](https://web.archive.org/web/20080730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 
-
-##### Uncommon (1)
-
-1 [Novijen Sages](https://web.archive.org/web/20080730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNovijen%5D+%5BSages%5D) 
-
-##### Rare (34)
-
-1 [Tidal Kraken](https://web.archive.org/web/20080730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTidal%5D+%5BKraken%5D) 1 [Aboshan, Cephalid Emperor](https://web.archive.org/web/20080730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAboshan,%5D+%5BCephalid%5D+%5BEmperor%5D) 1 [Shapesharer](https://web.archive.org/web/20080730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShapesharer%5D) 1 [Myojin of Seeing Winds](https://web.archive.org/web/20080730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMyojin%5D+%5Bof%5D+%5BSeeing%5D+%5BWinds%5D) 1 [Cytoplast Manipulator](https://web.archive.org/web/20080730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCytoplast%5D+%5BManipulator%5D) 1 [Maelstrom Djinn](https://web.archive.org/web/20080730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMaelstrom%5D+%5BDjinn%5D) 1 [Grozoth](https://web.archive.org/web/20080730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrozoth%5D) 1 [Riptide Mangler](https://web.archive.org/web/20080730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRiptide%5D+%5BMangler%5D) 1 [Denizen of the Deep](https://web.archive.org/web/20080730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDenizen%5D+%5Bof%5D+%5Bthe%5D+%5BDeep%5D) 1 [The Unspeakable](https://web.archive.org/web/20080730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThe%5D+%5BUnspeakable%5D) 1 [Ixidor, Reality Sculptor](https://web.archive.org/web/20080730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIxidor,%5D+%5BReality%5D+%5BSculptor%5D) 1 [Arcanis the Omnipotent](https://web.archive.org/web/20080730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArcanis%5D+%5Bthe%5D+%5BOmnipotent%5D) 1 [Magus of the Future](https://web.archive.org/web/20080730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMagus%5D+%5Bof%5D+%5Bthe%5D+%5BFuture%5D) 1 [Sprite Noble](https://web.archive.org/web/20080730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSprite%5D+%5BNoble%5D) 1 [Memory Plunder](https://web.archive.org/web/20080730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMemory%5D+%5BPlunder%5D) 1 [Trade Secrets](https://web.archive.org/web/20080730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTrade%5D+%5BSecrets%5D) 1 [Copy Enchantment](https://web.archive.org/web/20080730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCopy%5D+%5BEnchantment%5D) 1 [Mind Bend](https://web.archive.org/web/20080730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMind%5D+%5BBend%5D) 1 [Leyline of Singularity](https://web.archive.org/web/20080730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLeyline%5D+%5Bof%5D+%5BSingularity%5D) 1 [Shadow of Doubt](https://web.archive.org/web/20080730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShadow%5D+%5Bof%5D+%5BDoubt%5D) 1 [Disrupting Shoal](https://web.archive.org/web/20080730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDisrupting%5D+%5BShoal%5D) 1 [Planar Overlay](https://web.archive.org/web/20080730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlanar%5D+%5BOverlay%5D) 1 [Thought Reflection](https://web.archive.org/web/20080730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThought%5D+%5BReflection%5D) 1 [Crystal Spray](https://web.archive.org/web/20080730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrystal%5D+%5BSpray%5D) 1 [Fathom Trawl](https://web.archive.org/web/20080730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFathom%5D+%5BTrawl%5D) 1 [Govern the Guildless](https://web.archive.org/web/20080730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGovern%5D+%5Bthe%5D+%5BGuildless%5D) 1 [Breaking Wave](https://web.archive.org/web/20080730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBreaking%5D+%5BWave%5D) 1 [Temporal Cascade](https://web.archive.org/web/20080730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTemporal%5D+%5BCascade%5D) 1 [Dire Undercurrents](https://web.archive.org/web/20080730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDire%5D+%5BUndercurrents%5D) 1 [Mist of Stagnation](https://web.archive.org/web/20080730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMist%5D+%5Bof%5D+%5BStagnation%5D) 1 [Hatching Plans](https://web.archive.org/web/20080730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHatching%5D+%5BPlans%5D) 1 [Deflection](https://web.archive.org/web/20080730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeflection%5D) 1 [Moonlace](https://web.archive.org/web/20080730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMoonlace%5D) 1 [Delusions of Mediocrity](https://web.archive.org/web/20080730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDelusions%5D+%5Bof%5D+%5BMediocrity%5D) 
-
-60 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-
-[Deal Another Hand](https://web.archive.org/web/20080730000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Govern+the+Guildless)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Cytoplast+Manipulator)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mind+Bend)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mist+of+Stagnation)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Trade+Secrets)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Shadow+of+Doubt)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-
-a:36:{i:0;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Island";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"25";}i:1;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Tidal Kraken";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:2;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:25:"Aboshan, Cephalid Emperor";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:3;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Shapesharer";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:4;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:22:"Myojin of Seeing Winds";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:5;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:21:"Cytoplast Manipulator";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:6;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Maelstrom Djinn";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:7;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:7:"Grozoth";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:8;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Riptide Mangler";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:9;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Denizen of the Deep";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:10;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"The Unspeakable";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:11;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Novijen Sages";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:12;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:24:"Ixidor, Reality Sculptor";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:13;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:22:"Arcanis the Omnipotent";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:14;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Magus of the Future";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:15;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Sprite Noble";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:16;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Memory Plunder";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";}i:17;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Trade Secrets";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";}i:18;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Copy Enchantment";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"1";}i:19;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Mind Bend";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";}i:20;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:22:"Leyline of Singularity";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"1";}i:21;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Shadow of Doubt";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";}i:22;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Disrupting Shoal";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";}i:23;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Planar Overlay";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";}i:24;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Thought Reflection";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"1";}i:25;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Crystal Spray";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";}i:26;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Fathom Trawl";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";}i:27;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Govern the Guildless";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";}i:28;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Breaking Wave";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";}i:29;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Temporal Cascade";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";}i:30;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Dire Undercurrents";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"1";}i:31;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Mist of Stagnation";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"1";}i:32;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Hatching Plans";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"1";}i:33;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Deflection";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";}i:34;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Moonlace";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";}i:35;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:23:"Delusions of Mediocrity";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"1";}} 
+<section class="archive-deck" data-deck id="final_five_blue_">
+<h2>Final Five: Blue! 1</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (15)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTidal%5D+%5BKraken%5D">Tidal Kraken</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAboshan,%5D+%5BCephalid%5D+%5BEmperor%5D">Aboshan, Cephalid Emperor</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShapesharer%5D">Shapesharer</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMyojin%5D+%5Bof%5D+%5BSeeing%5D+%5BWinds%5D">Myojin of Seeing Winds</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCytoplast%5D+%5BManipulator%5D">Cytoplast Manipulator</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMaelstrom%5D+%5BDjinn%5D">Maelstrom Djinn</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrozoth%5D">Grozoth</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRiptide%5D+%5BMangler%5D">Riptide Mangler</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDenizen%5D+%5Bof%5D+%5Bthe%5D+%5BDeep%5D">Denizen of the Deep</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThe%5D+%5BUnspeakable%5D">The Unspeakable</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNovijen%5D+%5BSages%5D">Novijen Sages</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIxidor,%5D+%5BReality%5D+%5BSculptor%5D">Ixidor, Reality Sculptor</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArcanis%5D+%5Bthe%5D+%5BOmnipotent%5D">Arcanis the Omnipotent</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMagus%5D+%5Bof%5D+%5Bthe%5D+%5BFuture%5D">Magus of the Future</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSprite%5D+%5BNoble%5D">Sprite Noble</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (6)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTrade%5D+%5BSecrets%5D">Trade Secrets</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlanar%5D+%5BOverlay%5D">Planar Overlay</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFathom%5D+%5BTrawl%5D">Fathom Trawl</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGovern%5D+%5Bthe%5D+%5BGuildless%5D">Govern the Guildless</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBreaking%5D+%5BWave%5D">Breaking Wave</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTemporal%5D+%5BCascade%5D">Temporal Cascade</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (7)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMemory%5D+%5BPlunder%5D">Memory Plunder</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMind%5D+%5BBend%5D">Mind Bend</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShadow%5D+%5Bof%5D+%5BDoubt%5D">Shadow of Doubt</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDisrupting%5D+%5BShoal%5D">Disrupting Shoal</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrystal%5D+%5BSpray%5D">Crystal Spray</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeflection%5D">Deflection</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMoonlace%5D">Moonlace</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (7)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCopy%5D+%5BEnchantment%5D">Copy Enchantment</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLeyline%5D+%5Bof%5D+%5BSingularity%5D">Leyline of Singularity</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThought%5D+%5BReflection%5D">Thought Reflection</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDire%5D+%5BUndercurrents%5D">Dire Undercurrents</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMist%5D+%5Bof%5D+%5BStagnation%5D">Mist of Stagnation</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHatching%5D+%5BPlans%5D">Hatching Plans</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDelusions%5D+%5Bof%5D+%5BMediocrity%5D">Delusions of Mediocrity</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (25)</h4>
+<ul>
+<li data-quantity="25"><span class="archive-deck-quantity">25</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D">Island</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
  
 
@@ -318,105 +274,62 @@ The cards I took out were ones that didn't really fit this theme, or that overal
 **In:** 3x [Leyline of Singularity](https://web.archive.org/web/20080730000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Leyline+of+Singularity), 4x [Clone](https://web.archive.org/web/20080730000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Clone), 3x [Copy Enchantment](https://web.archive.org/web/20080730000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Copy+Enchantment), 3x [Hatching Plans](https://web.archive.org/web/20080730000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hatching+Plans), 3x [Shapesharer](https://web.archive.org/web/20080730000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shapesharer)  
 **Out:** [Breaking Wave](https://web.archive.org/web/20080730000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Breaking+Wave), [Crystal Spray](https://web.archive.org/web/20080730000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Crystal+Spray), [Govern the Guildless](https://web.archive.org/web/20080730000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Govern+the+Guildless), [Grozoth](https://web.archive.org/web/20080730000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grozoth), Ixidor Reality Sculptor, [Mind Bend](https://web.archive.org/web/20080730000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mind+Bend), Mists of Stagnation, [Moonlace](https://web.archive.org/web/20080730000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Moonlace), [Myojin of Seeing Winds](https://web.archive.org/web/20080730000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Myojin+of+Seeing+Winds), [The Unspeakable](https://web.archive.org/web/20080730000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=The+Unspeakable), [Sprite Noble](https://web.archive.org/web/20080730000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sprite+Noble), [Temporal Cascade](https://web.archive.org/web/20080730000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Temporal+Cascade), [Trade Secrets](https://web.archive.org/web/20080730000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Trade+Secrets), [Tidal Kraken](https://web.archive.org/web/20080730000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tidal+Kraken), [Denizen of the Deep](https://web.archive.org/web/20080730000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Denizen+of+the+Deep), [Novijen Sages](https://web.archive.org/web/20080730000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Novijen+Sages)
 
-#### Final Five: Blue! 2
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (14)
-
-1 [Aboshan, Cephalid Emperor](https://web.archive.org/web/20080730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAboshan,%5D+%5BCephalid%5D+%5BEmperor%5D) 4 [Shapesharer](https://web.archive.org/web/20080730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShapesharer%5D) 1 [Riptide Mangler](https://web.archive.org/web/20080730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRiptide%5D+%5BMangler%5D) 1 [Arcanis the Omnipotent](https://web.archive.org/web/20080730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArcanis%5D+%5Bthe%5D+%5BOmnipotent%5D) 4 [Clone](https://web.archive.org/web/20080730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BClone%5D) 1 [Maelstrom Djinn](https://web.archive.org/web/20080730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMaelstrom%5D+%5BDjinn%5D) 1 [Cytoplast Manipulator](https://web.archive.org/web/20080730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCytoplast%5D+%5BManipulator%5D) 1 [Magus of the Future](https://web.archive.org/web/20080730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMagus%5D+%5Bof%5D+%5Bthe%5D+%5BFuture%5D) 
-
-##### Sorcery (2)
-
-1 [Fathom Trawl](https://web.archive.org/web/20080730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFathom%5D+%5BTrawl%5D) 1 [Planar Overlay](https://web.archive.org/web/20080730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlanar%5D+%5BOverlay%5D) 
-
-##### Instant (4)
-
-1 [Deflection](https://web.archive.org/web/20080730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeflection%5D) 1 [Shadow of Doubt](https://web.archive.org/web/20080730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShadow%5D+%5Bof%5D+%5BDoubt%5D) 1 [Memory Plunder](https://web.archive.org/web/20080730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMemory%5D+%5BPlunder%5D) 1 [Disrupting Shoal](https://web.archive.org/web/20080730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDisrupting%5D+%5BShoal%5D) 
-
-##### Enchantment (15)
-
-1 [Delusions of Mediocrity](https://web.archive.org/web/20080730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDelusions%5D+%5Bof%5D+%5BMediocrity%5D) 4 [Hatching Plans](https://web.archive.org/web/20080730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHatching%5D+%5BPlans%5D) 1 [Dire Undercurrents](https://web.archive.org/web/20080730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDire%5D+%5BUndercurrents%5D) 4 [Leyline of Singularity](https://web.archive.org/web/20080730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLeyline%5D+%5Bof%5D+%5BSingularity%5D) 1 [Thought Reflection](https://web.archive.org/web/20080730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThought%5D+%5BReflection%5D) 4 [Copy Enchantment](https://web.archive.org/web/20080730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCopy%5D+%5BEnchantment%5D) 
-
-##### Land (25)
-
-25 [Island](https://web.archive.org/web/20080730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 
-
-60 Cards 
-
-##### Blue (32)
-
-1 [Aboshan, Cephalid Emperor](https://web.archive.org/web/20080730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAboshan,%5D+%5BCephalid%5D+%5BEmperor%5D) 4 [Shapesharer](https://web.archive.org/web/20080730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShapesharer%5D) 1 [Riptide Mangler](https://web.archive.org/web/20080730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRiptide%5D+%5BMangler%5D) 1 [Arcanis the Omnipotent](https://web.archive.org/web/20080730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArcanis%5D+%5Bthe%5D+%5BOmnipotent%5D) 4 [Clone](https://web.archive.org/web/20080730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BClone%5D) 1 [Maelstrom Djinn](https://web.archive.org/web/20080730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMaelstrom%5D+%5BDjinn%5D) 1 [Cytoplast Manipulator](https://web.archive.org/web/20080730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCytoplast%5D+%5BManipulator%5D) 1 [Magus of the Future](https://web.archive.org/web/20080730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMagus%5D+%5Bof%5D+%5Bthe%5D+%5BFuture%5D) 1 [Delusions of Mediocrity](https://web.archive.org/web/20080730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDelusions%5D+%5Bof%5D+%5BMediocrity%5D) 4 [Hatching Plans](https://web.archive.org/web/20080730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHatching%5D+%5BPlans%5D) 1 [Fathom Trawl](https://web.archive.org/web/20080730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFathom%5D+%5BTrawl%5D) 4 [Leyline of Singularity](https://web.archive.org/web/20080730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLeyline%5D+%5Bof%5D+%5BSingularity%5D) 1 [Thought Reflection](https://web.archive.org/web/20080730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThought%5D+%5BReflection%5D) 1 [Deflection](https://web.archive.org/web/20080730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeflection%5D) 1 [Disrupting Shoal](https://web.archive.org/web/20080730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDisrupting%5D+%5BShoal%5D) 1 [Planar Overlay](https://web.archive.org/web/20080730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlanar%5D+%5BOverlay%5D) 4 [Copy Enchantment](https://web.archive.org/web/20080730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCopy%5D+%5BEnchantment%5D) 
-
-##### Multi colored (3)
-
-1 [Dire Undercurrents](https://web.archive.org/web/20080730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDire%5D+%5BUndercurrents%5D) 1 [Shadow of Doubt](https://web.archive.org/web/20080730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShadow%5D+%5Bof%5D+%5BDoubt%5D) 1 [Memory Plunder](https://web.archive.org/web/20080730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMemory%5D+%5BPlunder%5D) 
-
-##### Colorless (25)
-
-25 [Island](https://web.archive.org/web/20080730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 
-
-60 Cards 
-
-##### 2 (11)
-
-4 [Shapesharer](https://web.archive.org/web/20080730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShapesharer%5D) 1 [Riptide Mangler](https://web.archive.org/web/20080730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRiptide%5D+%5BMangler%5D) 4 [Hatching Plans](https://web.archive.org/web/20080730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHatching%5D+%5BPlans%5D) 1 [Shadow of Doubt](https://web.archive.org/web/20080730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShadow%5D+%5Bof%5D+%5BDoubt%5D) 1 [Disrupting Shoal](https://web.archive.org/web/20080730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDisrupting%5D+%5BShoal%5D) 
-
-##### 3 (5)
-
-1 [Planar Overlay](https://web.archive.org/web/20080730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlanar%5D+%5BOverlay%5D) 4 [Copy Enchantment](https://web.archive.org/web/20080730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCopy%5D+%5BEnchantment%5D) 
-
-##### 4 (12)
-
-4 [Clone](https://web.archive.org/web/20080730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BClone%5D) 1 [Cytoplast Manipulator](https://web.archive.org/web/20080730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCytoplast%5D+%5BManipulator%5D) 1 [Delusions of Mediocrity](https://web.archive.org/web/20080730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDelusions%5D+%5Bof%5D+%5BMediocrity%5D) 4 [Leyline of Singularity](https://web.archive.org/web/20080730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLeyline%5D+%5Bof%5D+%5BSingularity%5D) 1 [Deflection](https://web.archive.org/web/20080730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeflection%5D) 1 [Memory Plunder](https://web.archive.org/web/20080730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMemory%5D+%5BPlunder%5D) 
-
-##### 5 (3)
-
-1 [Magus of the Future](https://web.archive.org/web/20080730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMagus%5D+%5Bof%5D+%5Bthe%5D+%5BFuture%5D) 1 [Dire Undercurrents](https://web.archive.org/web/20080730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDire%5D+%5BUndercurrents%5D) 1 [Fathom Trawl](https://web.archive.org/web/20080730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFathom%5D+%5BTrawl%5D) 
-
-##### 6 (2)
-
-1 [Aboshan, Cephalid Emperor](https://web.archive.org/web/20080730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAboshan,%5D+%5BCephalid%5D+%5BEmperor%5D) 1 [Arcanis the Omnipotent](https://web.archive.org/web/20080730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArcanis%5D+%5Bthe%5D+%5BOmnipotent%5D) 
-
-##### 7 (1)
-
-1 [Thought Reflection](https://web.archive.org/web/20080730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThought%5D+%5BReflection%5D) 
-
-##### 8 (1)
-
-1 [Maelstrom Djinn](https://web.archive.org/web/20080730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMaelstrom%5D+%5BDjinn%5D) 
-
-35 Cards 
-
-##### Common (25)
-
-25 [Island](https://web.archive.org/web/20080730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 
-
-##### Rare (35)
-
-1 [Aboshan, Cephalid Emperor](https://web.archive.org/web/20080730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAboshan,%5D+%5BCephalid%5D+%5BEmperor%5D) 4 [Shapesharer](https://web.archive.org/web/20080730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShapesharer%5D) 1 [Riptide Mangler](https://web.archive.org/web/20080730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRiptide%5D+%5BMangler%5D) 1 [Arcanis the Omnipotent](https://web.archive.org/web/20080730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArcanis%5D+%5Bthe%5D+%5BOmnipotent%5D) 4 [Clone](https://web.archive.org/web/20080730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BClone%5D) 1 [Maelstrom Djinn](https://web.archive.org/web/20080730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMaelstrom%5D+%5BDjinn%5D) 1 [Cytoplast Manipulator](https://web.archive.org/web/20080730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCytoplast%5D+%5BManipulator%5D) 1 [Magus of the Future](https://web.archive.org/web/20080730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMagus%5D+%5Bof%5D+%5Bthe%5D+%5BFuture%5D) 1 [Delusions of Mediocrity](https://web.archive.org/web/20080730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDelusions%5D+%5Bof%5D+%5BMediocrity%5D) 4 [Hatching Plans](https://web.archive.org/web/20080730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHatching%5D+%5BPlans%5D) 1 [Dire Undercurrents](https://web.archive.org/web/20080730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDire%5D+%5BUndercurrents%5D) 1 [Fathom Trawl](https://web.archive.org/web/20080730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFathom%5D+%5BTrawl%5D) 4 [Leyline of Singularity](https://web.archive.org/web/20080730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLeyline%5D+%5Bof%5D+%5BSingularity%5D) 1 [Thought Reflection](https://web.archive.org/web/20080730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThought%5D+%5BReflection%5D) 1 [Deflection](https://web.archive.org/web/20080730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeflection%5D) 1 [Shadow of Doubt](https://web.archive.org/web/20080730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShadow%5D+%5Bof%5D+%5BDoubt%5D) 1 [Memory Plunder](https://web.archive.org/web/20080730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMemory%5D+%5BPlunder%5D) 1 [Disrupting Shoal](https://web.archive.org/web/20080730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDisrupting%5D+%5BShoal%5D) 1 [Planar Overlay](https://web.archive.org/web/20080730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlanar%5D+%5BOverlay%5D) 4 [Copy Enchantment](https://web.archive.org/web/20080730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCopy%5D+%5BEnchantment%5D) 
-
-60 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-
-[Deal Another Hand](https://web.archive.org/web/20080730000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Shapesharer)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Shadow+of+Doubt)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Delusions+of+Mediocrity)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Maelstrom+Djinn)
-
-a:21:{i:0;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Island";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"25";}i:1;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:25:"Aboshan, Cephalid Emperor";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:2;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Shapesharer";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:3;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Riptide Mangler";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:4;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:22:"Arcanis the Omnipotent";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:5;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:5:"Clone";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:6;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Maelstrom Djinn";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:7;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:21:"Cytoplast Manipulator";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:8;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Magus of the Future";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:9;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:23:"Delusions of Mediocrity";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"1";}i:10;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Hatching Plans";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"4";}i:11;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Dire Undercurrents";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"1";}i:12;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Fathom Trawl";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";}i:13;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:22:"Leyline of Singularity";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"4";}i:14;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Thought Reflection";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"1";}i:15;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Deflection";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";}i:16;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Shadow of Doubt";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";}i:17;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Memory Plunder";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";}i:18;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Disrupting Shoal";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";}i:19;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Planar Overlay";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";}i:20;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Copy Enchantment";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"4";}} 
+<section class="archive-deck" data-deck id="final_five_blue_">
+<h2>Final Five: Blue! 2</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (14)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAboshan,%5D+%5BCephalid%5D+%5BEmperor%5D">Aboshan, Cephalid Emperor</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShapesharer%5D">Shapesharer</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRiptide%5D+%5BMangler%5D">Riptide Mangler</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArcanis%5D+%5Bthe%5D+%5BOmnipotent%5D">Arcanis the Omnipotent</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BClone%5D">Clone</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMaelstrom%5D+%5BDjinn%5D">Maelstrom Djinn</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCytoplast%5D+%5BManipulator%5D">Cytoplast Manipulator</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMagus%5D+%5Bof%5D+%5Bthe%5D+%5BFuture%5D">Magus of the Future</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (2)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFathom%5D+%5BTrawl%5D">Fathom Trawl</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlanar%5D+%5BOverlay%5D">Planar Overlay</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (4)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeflection%5D">Deflection</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShadow%5D+%5Bof%5D+%5BDoubt%5D">Shadow of Doubt</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMemory%5D+%5BPlunder%5D">Memory Plunder</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDisrupting%5D+%5BShoal%5D">Disrupting Shoal</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (15)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDelusions%5D+%5Bof%5D+%5BMediocrity%5D">Delusions of Mediocrity</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHatching%5D+%5BPlans%5D">Hatching Plans</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDire%5D+%5BUndercurrents%5D">Dire Undercurrents</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLeyline%5D+%5Bof%5D+%5BSingularity%5D">Leyline of Singularity</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThought%5D+%5BReflection%5D">Thought Reflection</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCopy%5D+%5BEnchantment%5D">Copy Enchantment</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (25)</h4>
+<ul>
+<li data-quantity="25"><span class="archive-deck-quantity">25</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D">Island</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
  
 
@@ -461,97 +374,54 @@ Ok, time for some more cuts - I'm ready to get in [Hunted Phantasm](https://web.
 **Out:** [Deflection](https://web.archive.org/web/20080730000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Deflection), [Cytoplast Manipulator](https://web.archive.org/web/20080730000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cytoplast+Manipulator), [Delusions of Mediocrity](https://web.archive.org/web/20080730000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Delusions+of+Mediocrity), [Dire Undercurrents](https://web.archive.org/web/20080730000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dire+Undercurrents), [Disrupting Shoal](https://web.archive.org/web/20080730000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Disrupting+Shoal), [Maelstrom Djinn](https://web.archive.org/web/20080730000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Maelstrom+Djinn), [Memory Plunder](https://web.archive.org/web/20080730000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Memory+Plunder), [Planar Overlay](https://web.archive.org/web/20080730000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Planar+Overlay), [Thought Reflection](https://web.archive.org/web/20080730000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thought+Reflection), [Shadow of Doubt](https://web.archive.org/web/20080730000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shadow+of+Doubt), [Riptide Mangler](https://web.archive.org/web/20080730000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Riptide+Mangler), 1x [Clone](https://web.archive.org/web/20080730000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Clone)  
 **In:** 4 [Hunted Phantasm](https://web.archive.org/web/20080730000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hunted+Phantasm), 4 [Echoing Truth](https://web.archive.org/web/20080730000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Echoing+Truth), 4 [Counterspell](https://web.archive.org/web/20080730000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Counterspell)
 
-#### Final Five: Blue! 3
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (14)
-
-1 [Aboshan, Cephalid Emperor](https://web.archive.org/web/20080730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAboshan,%5D+%5BCephalid%5D+%5BEmperor%5D) 1 [Arcanis the Omnipotent](https://web.archive.org/web/20080730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArcanis%5D+%5Bthe%5D+%5BOmnipotent%5D) 1 [Magus of the Future](https://web.archive.org/web/20080730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMagus%5D+%5Bof%5D+%5Bthe%5D+%5BFuture%5D) 3 [Clone](https://web.archive.org/web/20080730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BClone%5D) 4 [Hunted Phantasm](https://web.archive.org/web/20080730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHunted%5D+%5BPhantasm%5D) 4 [Shapesharer](https://web.archive.org/web/20080730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShapesharer%5D) 
-
-##### Sorcery (1)
-
-1 [Fathom Trawl](https://web.archive.org/web/20080730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFathom%5D+%5BTrawl%5D) 
-
-##### Instant (8)
-
-4 [Echoing Truth](https://web.archive.org/web/20080730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEchoing%5D+%5BTruth%5D) 4 [Counterspell](https://web.archive.org/web/20080730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCounterspell%5D) 
-
-##### Enchantment (12)
-
-4 [Copy Enchantment](https://web.archive.org/web/20080730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCopy%5D+%5BEnchantment%5D) 4 [Hatching Plans](https://web.archive.org/web/20080730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHatching%5D+%5BPlans%5D) 4 [Leyline of Singularity](https://web.archive.org/web/20080730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLeyline%5D+%5Bof%5D+%5BSingularity%5D) 
-
-##### Land (25)
-
-25 [Island](https://web.archive.org/web/20080730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 
-
-60 Cards 
-
-##### Blue (35)
-
-1 [Aboshan, Cephalid Emperor](https://web.archive.org/web/20080730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAboshan,%5D+%5BCephalid%5D+%5BEmperor%5D) 1 [Arcanis the Omnipotent](https://web.archive.org/web/20080730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArcanis%5D+%5Bthe%5D+%5BOmnipotent%5D) 1 [Magus of the Future](https://web.archive.org/web/20080730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMagus%5D+%5Bof%5D+%5Bthe%5D+%5BFuture%5D) 3 [Clone](https://web.archive.org/web/20080730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BClone%5D) 4 [Hunted Phantasm](https://web.archive.org/web/20080730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHunted%5D+%5BPhantasm%5D) 4 [Shapesharer](https://web.archive.org/web/20080730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShapesharer%5D) 4 [Copy Enchantment](https://web.archive.org/web/20080730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCopy%5D+%5BEnchantment%5D) 4 [Hatching Plans](https://web.archive.org/web/20080730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHatching%5D+%5BPlans%5D) 1 [Fathom Trawl](https://web.archive.org/web/20080730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFathom%5D+%5BTrawl%5D) 4 [Leyline of Singularity](https://web.archive.org/web/20080730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLeyline%5D+%5Bof%5D+%5BSingularity%5D) 4 [Echoing Truth](https://web.archive.org/web/20080730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEchoing%5D+%5BTruth%5D) 4 [Counterspell](https://web.archive.org/web/20080730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCounterspell%5D) 
-
-##### Colorless (25)
-
-25 [Island](https://web.archive.org/web/20080730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 
-
-60 Cards 
-
-##### 2 (16)
-
-4 [Shapesharer](https://web.archive.org/web/20080730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShapesharer%5D) 4 [Hatching Plans](https://web.archive.org/web/20080730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHatching%5D+%5BPlans%5D) 4 [Echoing Truth](https://web.archive.org/web/20080730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEchoing%5D+%5BTruth%5D) 4 [Counterspell](https://web.archive.org/web/20080730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCounterspell%5D) 
-
-##### 3 (8)
-
-4 [Hunted Phantasm](https://web.archive.org/web/20080730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHunted%5D+%5BPhantasm%5D) 4 [Copy Enchantment](https://web.archive.org/web/20080730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCopy%5D+%5BEnchantment%5D) 
-
-##### 4 (7)
-
-3 [Clone](https://web.archive.org/web/20080730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BClone%5D) 4 [Leyline of Singularity](https://web.archive.org/web/20080730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLeyline%5D+%5Bof%5D+%5BSingularity%5D) 
-
-##### 5 (2)
-
-1 [Magus of the Future](https://web.archive.org/web/20080730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMagus%5D+%5Bof%5D+%5Bthe%5D+%5BFuture%5D) 1 [Fathom Trawl](https://web.archive.org/web/20080730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFathom%5D+%5BTrawl%5D) 
-
-##### 6 (2)
-
-1 [Aboshan, Cephalid Emperor](https://web.archive.org/web/20080730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAboshan,%5D+%5BCephalid%5D+%5BEmperor%5D) 1 [Arcanis the Omnipotent](https://web.archive.org/web/20080730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArcanis%5D+%5Bthe%5D+%5BOmnipotent%5D) 
-
-35 Cards 
-
-##### Common (29)
-
-25 [Island](https://web.archive.org/web/20080730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 4 [Echoing Truth](https://web.archive.org/web/20080730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEchoing%5D+%5BTruth%5D) 
-
-##### Uncommon (4)
-
-4 [Counterspell](https://web.archive.org/web/20080730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCounterspell%5D) 
-
-##### Rare (27)
-
-1 [Aboshan, Cephalid Emperor](https://web.archive.org/web/20080730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAboshan,%5D+%5BCephalid%5D+%5BEmperor%5D) 1 [Arcanis the Omnipotent](https://web.archive.org/web/20080730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArcanis%5D+%5Bthe%5D+%5BOmnipotent%5D) 1 [Magus of the Future](https://web.archive.org/web/20080730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMagus%5D+%5Bof%5D+%5Bthe%5D+%5BFuture%5D) 3 [Clone](https://web.archive.org/web/20080730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BClone%5D) 4 [Hunted Phantasm](https://web.archive.org/web/20080730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHunted%5D+%5BPhantasm%5D) 4 [Shapesharer](https://web.archive.org/web/20080730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShapesharer%5D) 4 [Copy Enchantment](https://web.archive.org/web/20080730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCopy%5D+%5BEnchantment%5D) 4 [Hatching Plans](https://web.archive.org/web/20080730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHatching%5D+%5BPlans%5D) 1 [Fathom Trawl](https://web.archive.org/web/20080730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFathom%5D+%5BTrawl%5D) 4 [Leyline of Singularity](https://web.archive.org/web/20080730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLeyline%5D+%5Bof%5D+%5BSingularity%5D) 
-
-60 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-
-[Deal Another Hand](https://web.archive.org/web/20080730000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Hunted+Phantasm)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Copy+Enchantment)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Hunted+Phantasm)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Copy+Enchantment)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Aboshan%2C+Cephalid+Emperor)
-
-a:13:{i:0;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Island";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"25";}i:1;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:25:"Aboshan, Cephalid Emperor";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:2;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:22:"Arcanis the Omnipotent";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:3;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Magus of the Future";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:4;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:5:"Clone";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";}i:5;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Hunted Phantasm";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:6;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Shapesharer";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:7;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Copy Enchantment";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"4";}i:8;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Hatching Plans";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"4";}i:9;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Fathom Trawl";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";}i:10;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:22:"Leyline of Singularity";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"4";}i:11;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Echoing Truth";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";}i:12;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Counterspell";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";}} 
+<section class="archive-deck" data-deck id="final_five_blue_">
+<h2>Final Five: Blue! 3</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (14)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAboshan,%5D+%5BCephalid%5D+%5BEmperor%5D">Aboshan, Cephalid Emperor</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArcanis%5D+%5Bthe%5D+%5BOmnipotent%5D">Arcanis the Omnipotent</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMagus%5D+%5Bof%5D+%5Bthe%5D+%5BFuture%5D">Magus of the Future</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BClone%5D">Clone</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHunted%5D+%5BPhantasm%5D">Hunted Phantasm</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShapesharer%5D">Shapesharer</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (1)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFathom%5D+%5BTrawl%5D">Fathom Trawl</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (8)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEchoing%5D+%5BTruth%5D">Echoing Truth</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCounterspell%5D">Counterspell</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (12)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCopy%5D+%5BEnchantment%5D">Copy Enchantment</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHatching%5D+%5BPlans%5D">Hatching Plans</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLeyline%5D+%5Bof%5D+%5BSingularity%5D">Leyline of Singularity</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (25)</h4>
+<ul>
+<li data-quantity="25"><span class="archive-deck-quantity">25</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D">Island</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 **Game 9: Cashmere (Blue-Green Elves/Swords)**
 

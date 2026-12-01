@@ -66,96 +66,61 @@ This is a focused beatdown deck that really wants to win in combat and plays com
 
 [Strangleroot Geist](https://web.archive.org/web/20140918000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Strangleroot+Geist), [Leatherback Baloth](https://web.archive.org/web/20140918000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Leatherback+Baloth), and [Kalonian Tusker](https://web.archive.org/web/20140918000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kalonian+Tusker) are particularly useful in a deck like this with a nearly all-Forest mana base. The Modern card pool even allows green access to a removal spell in [Dismember](https://web.archive.org/web/20140918000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dismember), which can be essential in breaking up a [Splinter Twin](https://web.archive.org/web/20140918000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Splinter+Twin) combo or a [Cranial Plating](https://web.archive.org/web/20140918000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cranial+Plating) kill.
 
-#### BloodyBill420's Mono-Green Beatdown
-
-##### 
-
-[![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)](https://web.archive.org/web/20140918000000/http://magic.wizards.com/en/decklist/deck-list-c722664e3018d9e16d90fa760830261d.txt?n=BloodyBill420%27s%20Mono-Green%20Beatdown)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (25)
-
-4 [Dryad Militant](https://web.archive.org/web/20140918000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Dryad%2BMilitant) 4 [Experiment One](https://web.archive.org/web/20140918000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Experiment%2BOne) 4 [Kalonian Tusker](https://web.archive.org/web/20140918000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Kalonian%2BTusker) 4 [Leatherback Baloth](https://web.archive.org/web/20140918000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Leatherback%2BBaloth) 3 [Scavenging Ooze](https://web.archive.org/web/20140918000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Scavenging%2BOoze) 2 [Slaughterhorn](https://web.archive.org/web/20140918000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Slaughterhorn) 4 [Strangleroot Geist](https://web.archive.org/web/20140918000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Strangleroot%2BGeist) 
-
-##### Instant (9)
-
-2 [Aspect of Hydra](https://web.archive.org/web/20140918000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Aspect%2Bof%2BHydra) 3 [Dismember](https://web.archive.org/web/20140918000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Dismember) 4 [Vines of Vastwood](https://web.archive.org/web/20140918000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Vines%2Bof%2BVastwood) 
-
-##### Enchantment (4)
-
-4 [Rancor](https://web.archive.org/web/20140918000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Rancor) 
-
-##### Land (22)
-
-20 [Forest](https://web.archive.org/web/20140918000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Forest) 2 [Treetop Village](https://web.archive.org/web/20140918000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Treetop%2BVillage) 
-
-60 Cards 
-
-##### Sideboard (15)
-
-2 [Choke](https://web.archive.org/web/20140918000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Choke) 2 [Creeping Corrosion](https://web.archive.org/web/20140918000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Creeping%2BCorrosion) 1 [Deglamer](https://web.archive.org/web/20140918000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Deglamer) 2 [Obstinate Baloth](https://web.archive.org/web/20140918000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Obstinate%2BBaloth) 2 [Pithing Needle](https://web.archive.org/web/20140918000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Pithing%2BNeedle) 2 [Raking Canopy](https://web.archive.org/web/20140918000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Raking%2BCanopy) 2 [Setessan Tactics](https://web.archive.org/web/20140918000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Setessan%2BTactics) 2 [Unravel the Æther](https://web.archive.org/web/20140918000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Unravel%2Bthe%2B%25C3%2586ther) 
-
-##### Black (3)
-
-3 [Dismember](https://web.archive.org/web/20140918000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Dismember) 
-
-##### Green (44)
-
-4 [Experiment One](https://web.archive.org/web/20140918000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Experiment%2BOne) 4 [Kalonian Tusker](https://web.archive.org/web/20140918000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Kalonian%2BTusker) 4 [Leatherback Baloth](https://web.archive.org/web/20140918000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Leatherback%2BBaloth) 3 [Scavenging Ooze](https://web.archive.org/web/20140918000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Scavenging%2BOoze) 2 [Slaughterhorn](https://web.archive.org/web/20140918000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Slaughterhorn) 4 [Strangleroot Geist](https://web.archive.org/web/20140918000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Strangleroot%2BGeist) 2 [Aspect of Hydra](https://web.archive.org/web/20140918000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Aspect%2Bof%2BHydra) 4 [Rancor](https://web.archive.org/web/20140918000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Rancor) 4 [Vines of Vastwood](https://web.archive.org/web/20140918000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Vines%2Bof%2BVastwood) 2 [Choke](https://web.archive.org/web/20140918000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Choke) 2 [Creeping Corrosion](https://web.archive.org/web/20140918000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Creeping%2BCorrosion) 1 [Deglamer](https://web.archive.org/web/20140918000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Deglamer) 2 [Obstinate Baloth](https://web.archive.org/web/20140918000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Obstinate%2BBaloth) 2 [Raking Canopy](https://web.archive.org/web/20140918000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Raking%2BCanopy) 2 [Setessan Tactics](https://web.archive.org/web/20140918000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Setessan%2BTactics) 2 [Unravel the Æther](https://web.archive.org/web/20140918000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Unravel%2Bthe%2B%25C3%2586ther) 
-
-##### Multi colored (4)
-
-4 [Dryad Militant](https://web.archive.org/web/20140918000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Dryad%2BMilitant) 
-
-##### Colorless (24)
-
-20 [Forest](https://web.archive.org/web/20140918000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Forest) 2 [Treetop Village](https://web.archive.org/web/20140918000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Treetop%2BVillage) 2 [Pithing Needle](https://web.archive.org/web/20140918000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Pithing%2BNeedle) 
-
-75 Cards 
-
-##### 1 (20)
-
-4 [Dryad Militant](https://web.archive.org/web/20140918000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Dryad%2BMilitant) 4 [Experiment One](https://web.archive.org/web/20140918000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Experiment%2BOne) 2 [Aspect of Hydra](https://web.archive.org/web/20140918000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Aspect%2Bof%2BHydra) 4 [Rancor](https://web.archive.org/web/20140918000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Rancor) 4 [Vines of Vastwood](https://web.archive.org/web/20140918000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Vines%2Bof%2BVastwood) 2 [Pithing Needle](https://web.archive.org/web/20140918000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Pithing%2BNeedle) 
-
-##### 2 (16)
-
-4 [Kalonian Tusker](https://web.archive.org/web/20140918000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Kalonian%2BTusker) 3 [Scavenging Ooze](https://web.archive.org/web/20140918000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Scavenging%2BOoze) 4 [Strangleroot Geist](https://web.archive.org/web/20140918000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Strangleroot%2BGeist) 1 [Deglamer](https://web.archive.org/web/20140918000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Deglamer) 2 [Setessan Tactics](https://web.archive.org/web/20140918000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Setessan%2BTactics) 2 [Unravel the Æther](https://web.archive.org/web/20140918000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Unravel%2Bthe%2B%25C3%2586ther) 
-
-##### 3 (13)
-
-4 [Leatherback Baloth](https://web.archive.org/web/20140918000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Leatherback%2BBaloth) 2 [Slaughterhorn](https://web.archive.org/web/20140918000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Slaughterhorn) 3 [Dismember](https://web.archive.org/web/20140918000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Dismember) 2 [Choke](https://web.archive.org/web/20140918000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Choke) 2 [Raking Canopy](https://web.archive.org/web/20140918000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Raking%2BCanopy) 
-
-##### 4 (4)
-
-2 [Creeping Corrosion](https://web.archive.org/web/20140918000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Creeping%2BCorrosion) 2 [Obstinate Baloth](https://web.archive.org/web/20140918000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Obstinate%2BBaloth) 
-
-53 Cards 
-
-##### Common (29)
-
-20 [Forest](https://web.archive.org/web/20140918000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Forest) 2 [Slaughterhorn](https://web.archive.org/web/20140918000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Slaughterhorn) 2 [Aspect of Hydra](https://web.archive.org/web/20140918000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Aspect%2Bof%2BHydra) 4 [Vines of Vastwood](https://web.archive.org/web/20140918000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Vines%2Bof%2BVastwood) 1 [Deglamer](https://web.archive.org/web/20140918000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Deglamer) 
-
-##### Uncommon (35)
-
-2 [Treetop Village](https://web.archive.org/web/20140918000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Treetop%2BVillage) 4 [Dryad Militant](https://web.archive.org/web/20140918000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Dryad%2BMilitant) 4 [Experiment One](https://web.archive.org/web/20140918000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Experiment%2BOne) 4 [Kalonian Tusker](https://web.archive.org/web/20140918000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Kalonian%2BTusker) 4 [Leatherback Baloth](https://web.archive.org/web/20140918000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Leatherback%2BBaloth) 4 [Strangleroot Geist](https://web.archive.org/web/20140918000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Strangleroot%2BGeist) 3 [Dismember](https://web.archive.org/web/20140918000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Dismember) 4 [Rancor](https://web.archive.org/web/20140918000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Rancor) 2 [Choke](https://web.archive.org/web/20140918000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Choke) 2 [Raking Canopy](https://web.archive.org/web/20140918000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Raking%2BCanopy) 2 [Unravel the Æther](https://web.archive.org/web/20140918000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Unravel%2Bthe%2B%25C3%2586ther) 
-
-##### Rare (11)
-
-3 [Scavenging Ooze](https://web.archive.org/web/20140918000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Scavenging%2BOoze) 2 [Creeping Corrosion](https://web.archive.org/web/20140918000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Creeping%2BCorrosion) 2 [Obstinate Baloth](https://web.archive.org/web/20140918000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Obstinate%2BBaloth) 2 [Pithing Needle](https://web.archive.org/web/20140918000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Pithing%2BNeedle) 2 [Setessan Tactics](https://web.archive.org/web/20140918000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Setessan%2BTactics) 
-
-75 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest) 
-
-[Deal Another Hand](https://web.archive.org/web/20140918000000/http://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Treetop+Village)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Scavenging+Ooze)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
+<section class="archive-deck" data-deck id="bloodybills_mono-green_beatdown">
+<h2>BloodyBill420's Mono-Green Beatdown</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (25)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Dryad%2BMilitant">Dryad Militant</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Experiment%2BOne">Experiment One</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Kalonian%2BTusker">Kalonian Tusker</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Leatherback%2BBaloth">Leatherback Baloth</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Scavenging%2BOoze">Scavenging Ooze</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Slaughterhorn">Slaughterhorn</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Strangleroot%2BGeist">Strangleroot Geist</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (9)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Aspect%2Bof%2BHydra">Aspect of Hydra</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Dismember">Dismember</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Vines%2Bof%2BVastwood">Vines of Vastwood</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Rancor">Rancor</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (22)</h4>
+<ul>
+<li data-quantity="20"><span class="archive-deck-quantity">20</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Forest">Forest</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Treetop%2BVillage">Treetop Village</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (15)</h3>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Choke">Choke</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Creeping%2BCorrosion">Creeping Corrosion</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Deglamer">Deglamer</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Obstinate%2BBaloth">Obstinate Baloth</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Pithing%2BNeedle">Pithing Needle</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Raking%2BCanopy">Raking Canopy</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Setessan%2BTactics">Setessan Tactics</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Unravel%2Bthe%2B%25C3%2586ther">Unravel the Æther</a></li>
+</ul>
+</div>
+</div>
+</div>
+</section>

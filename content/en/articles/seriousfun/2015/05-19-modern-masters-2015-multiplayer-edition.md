@@ -153,103 +153,61 @@ The joy of [Puppeteer Clique](https://web.archive.org/web/20150519000000/http://
 
 I was thinking, [Midnight Banshee](https://web.archive.org/web/20150519000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Midnight+Banshee) will give you plenty of creature options in opponents' graveyards. Even in a deck with [Necroskitter](https://web.archive.org/web/20150519000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Necroskitter), the Clique will work. When an opponent's creature dies with a -1/-1 counter on it, the [Necroskitter](https://web.archive.org/web/20150519000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Necroskitter) returns it to the battlefield under your control. When that creature dies, it ends up back in an opponent's graveyard. [Necroskitter](https://web.archive.org/web/20150519000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Necroskitter) doesn't activate again since the creature was under your control, so it stays there. Now the [Puppeteer Clique](https://web.archive.org/web/20150519000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Puppeteer+Clique) can jump in and give you a further one-turn use, all while helping to keep your opponents' graveyards uncluttered with less fortunate creatures.
 
-#### Leave no Headstone Unturned
-
-##### 
-
-[![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)](https://web.archive.org/web/20150519000000/http://magic.wizards.com/en/decklist/deck-list-0e9ee9685b6dcfc29f8216fb5f163508?n=Leave%20no%20Headstone%20Unturned)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (18)
-
-4 [Midnight Banshee](https://web.archive.org/web/20150519000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Midnight]+[Banshee]) 4 [Necroskitter](https://web.archive.org/web/20150519000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Necroskitter]) 3 [Vulturous Zombie](https://web.archive.org/web/20150519000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Vulturous]+[Zombie]) 3 [Puppeteer Clique](https://web.archive.org/web/20150519000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Puppeteer]+[Clique]) 4 [Deathrite Shaman](https://web.archive.org/web/20150519000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Deathrite]+[Shaman]) 
-
-##### Sorcery (3)
-
-3 [Black Sun's Zenith](https://web.archive.org/web/20150519000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Black]+[Sun]+[Zenith]) 
-
-##### Instant (7)
-
-3 [Grim Affliction](https://web.archive.org/web/20150519000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Grim]+[Affliction]) 4 [Culling the Weak](https://web.archive.org/web/20150519000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Culling]+[the]+[Weak]) 
-
-##### Artifact (4)
-
-4 [Darksteel Plate](https://web.archive.org/web/20150519000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Darksteel]+[Plate]) 
-
-##### Enchantment (4)
-
-4 [Necrogenesis](https://web.archive.org/web/20150519000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Necrogenesis]) 
-
-##### Land (24)
-
-4 [Verdant Catacombs](https://web.archive.org/web/20150519000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Verdant]+[Catacombs]) 4 [Overgrown Tomb](https://web.archive.org/web/20150519000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Overgrown]+[Tomb]) 4 [Tainted Wood](https://web.archive.org/web/20150519000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Tainted]+[Wood]) 2 [Forest](https://web.archive.org/web/20150519000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Forest]) 10 [Swamp](https://web.archive.org/web/20150519000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Swamp]) 
-
-60 Cards 
-
-##### Black (21)
-
-4 [Midnight Banshee](https://web.archive.org/web/20150519000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Midnight]+[Banshee]) 4 [Necroskitter](https://web.archive.org/web/20150519000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Necroskitter]) 3 [Black Sun's Zenith](https://web.archive.org/web/20150519000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Black]+[Sun]+[Zenith]) 3 [Grim Affliction](https://web.archive.org/web/20150519000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Grim]+[Affliction]) 3 [Puppeteer Clique](https://web.archive.org/web/20150519000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Puppeteer]+[Clique]) 4 [Culling the Weak](https://web.archive.org/web/20150519000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Culling]+[the]+[Weak]) 
-
-##### Multi colored (11)
-
-4 [Necrogenesis](https://web.archive.org/web/20150519000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Necrogenesis]) 3 [Vulturous Zombie](https://web.archive.org/web/20150519000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Vulturous]+[Zombie]) 4 [Deathrite Shaman](https://web.archive.org/web/20150519000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Deathrite]+[Shaman]) 
-
-##### Colorless (28)
-
-4 [Darksteel Plate](https://web.archive.org/web/20150519000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Darksteel]+[Plate]) 4 [Verdant Catacombs](https://web.archive.org/web/20150519000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Verdant]+[Catacombs]) 4 [Overgrown Tomb](https://web.archive.org/web/20150519000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Overgrown]+[Tomb]) 4 [Tainted Wood](https://web.archive.org/web/20150519000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Tainted]+[Wood]) 2 [Forest](https://web.archive.org/web/20150519000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Forest]) 10 [Swamp](https://web.archive.org/web/20150519000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Swamp]) 
-
-60 Cards 
-
-##### 1 (8)
-
-4 [Deathrite Shaman](https://web.archive.org/web/20150519000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Deathrite]+[Shaman]) 4 [Culling the Weak](https://web.archive.org/web/20150519000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Culling]+[the]+[Weak]) 
-
-##### 2 (7)
-
-4 [Necrogenesis](https://web.archive.org/web/20150519000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Necrogenesis]) 3 [Black Sun's Zenith](https://web.archive.org/web/20150519000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Black]+[Sun]+[Zenith]) 
-
-##### 3 (11)
-
-4 [Necroskitter](https://web.archive.org/web/20150519000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Necroskitter]) 3 [Grim Affliction](https://web.archive.org/web/20150519000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Grim]+[Affliction]) 4 [Darksteel Plate](https://web.archive.org/web/20150519000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Darksteel]+[Plate]) 
-
-##### 5 (6)
-
-3 [Vulturous Zombie](https://web.archive.org/web/20150519000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Vulturous]+[Zombie]) 3 [Puppeteer Clique](https://web.archive.org/web/20150519000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Puppeteer]+[Clique]) 
-
-##### 6 (4)
-
-4 [Midnight Banshee](https://web.archive.org/web/20150519000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Midnight]+[Banshee]) 
-
-36 Cards 
-
-##### Common (19)
-
-3 [Grim Affliction](https://web.archive.org/web/20150519000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Grim]+[Affliction]) 4 [Culling the Weak](https://web.archive.org/web/20150519000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Culling]+[the]+[Weak]) 2 [Forest](https://web.archive.org/web/20150519000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Forest]) 10 [Swamp](https://web.archive.org/web/20150519000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Swamp]) 
-
-##### Uncommon (8)
-
-4 [Necrogenesis](https://web.archive.org/web/20150519000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Necrogenesis]) 4 [Tainted Wood](https://web.archive.org/web/20150519000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Tainted]+[Wood]) 
-
-##### Rare (33)
-
-4 [Midnight Banshee](https://web.archive.org/web/20150519000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Midnight]+[Banshee]) 4 [Necroskitter](https://web.archive.org/web/20150519000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Necroskitter]) 3 [Black Sun's Zenith](https://web.archive.org/web/20150519000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Black]+[Sun]+[Zenith]) 3 [Vulturous Zombie](https://web.archive.org/web/20150519000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Vulturous]+[Zombie]) 3 [Puppeteer Clique](https://web.archive.org/web/20150519000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Puppeteer]+[Clique]) 4 [Darksteel Plate](https://web.archive.org/web/20150519000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Darksteel]+[Plate]) 4 [Deathrite Shaman](https://web.archive.org/web/20150519000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Deathrite]+[Shaman]) 4 [Verdant Catacombs](https://web.archive.org/web/20150519000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Verdant]+[Catacombs]) 4 [Overgrown Tomb](https://web.archive.org/web/20150519000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Overgrown]+[Tomb]) 
-
-60 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Midnight+Banshee) 
-
-[Deal Another Hand](https://web.archive.org/web/20150519000000/http://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Vulturous+Zombie)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Necrogenesis)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Midnight+Banshee)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Culling+the+Weak)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Black+Sun%27s+Zenith)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Puppeteer+Clique)
+<section class="archive-deck" data-deck id="leave_no_headstone_unturned">
+<h2>Leave no Headstone Unturned</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (18)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Midnight]+[Banshee]">Midnight Banshee</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Necroskitter]">Necroskitter</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Vulturous]+[Zombie]">Vulturous Zombie</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Puppeteer]+[Clique]">Puppeteer Clique</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Deathrite]+[Shaman]">Deathrite Shaman</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (3)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Black]+[Sun]+[Zenith]">Black Sun's Zenith</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (7)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Grim]+[Affliction]">Grim Affliction</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Culling]+[the]+[Weak]">Culling the Weak</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Darksteel]+[Plate]">Darksteel Plate</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Necrogenesis]">Necrogenesis</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (24)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Verdant]+[Catacombs]">Verdant Catacombs</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Overgrown]+[Tomb]">Overgrown Tomb</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Tainted]+[Wood]">Tainted Wood</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Forest]">Forest</a></li>
+<li data-quantity="10"><span class="archive-deck-quantity">10</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Swamp]">Swamp</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 The deck churns through opponents' graveyards rather effectively. [Necrogenesis](https://web.archive.org/web/20150519000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Necrogenesis) clears out the less desired creatures, giving you Saprolings to sacrifice to [Culling the Weak](https://web.archive.org/web/20150519000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Culling+the+Weak) to get the mana to play your more expensive spells. [Deathrite Shaman](https://web.archive.org/web/20150519000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Deathrite+Shaman) is happy to use your opponents' graveyards for a variety of benefits as well. I've included [Vulturous Zombie](https://web.archive.org/web/20150519000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vulturous+Zombie) as well. I know that sort of goes in the face of the -1/-1 counter theme we have, but with so many creatures dying, hopefully repeatedly, the Zombie can become a creature opponents will want to deal with even more than the [Midnight Banshee](https://web.archive.org/web/20150519000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Midnight+Banshee).
 

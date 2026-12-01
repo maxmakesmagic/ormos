@@ -81,90 +81,57 @@ Brad thought his deck was fine but did not like that he had no way to deal with 
 
 *Brad Nelson*
 
-#### Brad Nelson
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (17)
-
-1 [Glimmerpoint Stag](https://web.archive.org/web/20101024000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGlimmerpoint%5D+%5BStag%5D) 2 [Glint Hawk](https://web.archive.org/web/20101024000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGlint%5D+%5BHawk%5D) 1 [Myrsmith](https://web.archive.org/web/20101024000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMyrsmith%5D) 1 [Razor Hippogriff](https://web.archive.org/web/20101024000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRazor%5D+%5BHippogriff%5D) 2 [Sunspear Shikari](https://web.archive.org/web/20101024000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSunspear%5D+%5BShikari%5D) 1 [Barrage Ogre](https://web.archive.org/web/20101024000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBarrage%5D+%5BOgre%5D) 1 [Oxidda Scrapmelter](https://web.archive.org/web/20101024000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOxidda%5D+%5BScrapmelter%5D) 1 [Auriok Replica](https://web.archive.org/web/20101024000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAuriok%5D+%5BReplica%5D) 1 [Chrome Steed](https://web.archive.org/web/20101024000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChrome%5D+%5BSteed%5D) 1 [Gold Myr](https://web.archive.org/web/20101024000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGold%5D+%5BMyr%5D) 1 [Golem Artisan](https://web.archive.org/web/20101024000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGolem%5D+%5BArtisan%5D) 1 [Leaden Myr](https://web.archive.org/web/20101024000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLeaden%5D+%5BMyr%5D) 1 [Necropede](https://web.archive.org/web/20101024000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNecropede%5D) 1 [Silver Myr](https://web.archive.org/web/20101024000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSilver%5D+%5BMyr%5D) 1 [Vulshok Replica](https://web.archive.org/web/20101024000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVulshok%5D+%5BReplica%5D) 
-
-##### Sorcery (1)
-
-1 [Arc Trail](https://web.archive.org/web/20101024000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArc%5D+%5BTrail%5D) 
-
-##### Artifact (6)
-
-1 [Barbed Battlegear](https://web.archive.org/web/20101024000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBarbed%5D+%5BBattlegear%5D) 1 [Contagion Clasp](https://web.archive.org/web/20101024000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BContagion%5D+%5BClasp%5D) 1 [Panic Spellbomb](https://web.archive.org/web/20101024000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPanic%5D+%5BSpellbomb%5D) 1 [Strider Harness](https://web.archive.org/web/20101024000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStrider%5D+%5BHarness%5D) 1 [Trigon of Corruption](https://web.archive.org/web/20101024000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTrigon%5D+%5Bof%5D+%5BCorruption%5D) 1 [Trigon of Rage](https://web.archive.org/web/20101024000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTrigon%5D+%5Bof%5D+%5BRage%5D) 
-
-##### Land (16)
-
-9 [Plains](https://web.archive.org/web/20101024000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 7 [Mountain](https://web.archive.org/web/20101024000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 
-
-40 Cards 
-
-##### White (7)
-
-1 [Glimmerpoint Stag](https://web.archive.org/web/20101024000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGlimmerpoint%5D+%5BStag%5D) 2 [Glint Hawk](https://web.archive.org/web/20101024000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGlint%5D+%5BHawk%5D) 1 [Myrsmith](https://web.archive.org/web/20101024000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMyrsmith%5D) 1 [Razor Hippogriff](https://web.archive.org/web/20101024000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRazor%5D+%5BHippogriff%5D) 2 [Sunspear Shikari](https://web.archive.org/web/20101024000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSunspear%5D+%5BShikari%5D) 
-
-##### Red (3)
-
-1 [Barrage Ogre](https://web.archive.org/web/20101024000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBarrage%5D+%5BOgre%5D) 1 [Oxidda Scrapmelter](https://web.archive.org/web/20101024000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOxidda%5D+%5BScrapmelter%5D) 1 [Arc Trail](https://web.archive.org/web/20101024000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArc%5D+%5BTrail%5D) 
-
-##### Colorless (30)
-
-9 [Plains](https://web.archive.org/web/20101024000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 7 [Mountain](https://web.archive.org/web/20101024000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 1 [Auriok Replica](https://web.archive.org/web/20101024000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAuriok%5D+%5BReplica%5D) 1 [Chrome Steed](https://web.archive.org/web/20101024000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChrome%5D+%5BSteed%5D) 1 [Gold Myr](https://web.archive.org/web/20101024000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGold%5D+%5BMyr%5D) 1 [Golem Artisan](https://web.archive.org/web/20101024000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGolem%5D+%5BArtisan%5D) 1 [Leaden Myr](https://web.archive.org/web/20101024000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLeaden%5D+%5BMyr%5D) 1 [Necropede](https://web.archive.org/web/20101024000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNecropede%5D) 1 [Silver Myr](https://web.archive.org/web/20101024000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSilver%5D+%5BMyr%5D) 1 [Vulshok Replica](https://web.archive.org/web/20101024000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVulshok%5D+%5BReplica%5D) 1 [Barbed Battlegear](https://web.archive.org/web/20101024000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBarbed%5D+%5BBattlegear%5D) 1 [Contagion Clasp](https://web.archive.org/web/20101024000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BContagion%5D+%5BClasp%5D) 1 [Panic Spellbomb](https://web.archive.org/web/20101024000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPanic%5D+%5BSpellbomb%5D) 1 [Strider Harness](https://web.archive.org/web/20101024000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStrider%5D+%5BHarness%5D) 1 [Trigon of Corruption](https://web.archive.org/web/20101024000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTrigon%5D+%5Bof%5D+%5BCorruption%5D) 1 [Trigon of Rage](https://web.archive.org/web/20101024000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTrigon%5D+%5Bof%5D+%5BRage%5D) 
-
-40 Cards 
-
-##### 1 (3)
-
-2 [Glint Hawk](https://web.archive.org/web/20101024000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGlint%5D+%5BHawk%5D) 1 [Panic Spellbomb](https://web.archive.org/web/20101024000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPanic%5D+%5BSpellbomb%5D) 
-
-##### 2 (10)
-
-1 [Myrsmith](https://web.archive.org/web/20101024000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMyrsmith%5D) 2 [Sunspear Shikari](https://web.archive.org/web/20101024000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSunspear%5D+%5BShikari%5D) 1 [Gold Myr](https://web.archive.org/web/20101024000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGold%5D+%5BMyr%5D) 1 [Leaden Myr](https://web.archive.org/web/20101024000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLeaden%5D+%5BMyr%5D) 1 [Necropede](https://web.archive.org/web/20101024000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNecropede%5D) 1 [Silver Myr](https://web.archive.org/web/20101024000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSilver%5D+%5BMyr%5D) 1 [Arc Trail](https://web.archive.org/web/20101024000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArc%5D+%5BTrail%5D) 1 [Contagion Clasp](https://web.archive.org/web/20101024000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BContagion%5D+%5BClasp%5D) 1 [Trigon of Rage](https://web.archive.org/web/20101024000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTrigon%5D+%5Bof%5D+%5BRage%5D) 
-
-##### 3 (4)
-
-1 [Auriok Replica](https://web.archive.org/web/20101024000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAuriok%5D+%5BReplica%5D) 1 [Vulshok Replica](https://web.archive.org/web/20101024000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVulshok%5D+%5BReplica%5D) 1 [Barbed Battlegear](https://web.archive.org/web/20101024000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBarbed%5D+%5BBattlegear%5D) 1 [Strider Harness](https://web.archive.org/web/20101024000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStrider%5D+%5BHarness%5D) 
-
-##### 4 (4)
-
-1 [Glimmerpoint Stag](https://web.archive.org/web/20101024000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGlimmerpoint%5D+%5BStag%5D) 1 [Oxidda Scrapmelter](https://web.archive.org/web/20101024000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOxidda%5D+%5BScrapmelter%5D) 1 [Chrome Steed](https://web.archive.org/web/20101024000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChrome%5D+%5BSteed%5D) 1 [Trigon of Corruption](https://web.archive.org/web/20101024000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTrigon%5D+%5Bof%5D+%5BCorruption%5D) 
-
-##### 5 (3)
-
-1 [Razor Hippogriff](https://web.archive.org/web/20101024000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRazor%5D+%5BHippogriff%5D) 1 [Barrage Ogre](https://web.archive.org/web/20101024000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBarrage%5D+%5BOgre%5D) 1 [Golem Artisan](https://web.archive.org/web/20101024000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGolem%5D+%5BArtisan%5D) 
-
-24 Cards 
-
-##### Common (29)
-
-9 [Plains](https://web.archive.org/web/20101024000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 7 [Mountain](https://web.archive.org/web/20101024000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 2 [Glint Hawk](https://web.archive.org/web/20101024000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGlint%5D+%5BHawk%5D) 2 [Sunspear Shikari](https://web.archive.org/web/20101024000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSunspear%5D+%5BShikari%5D) 1 [Auriok Replica](https://web.archive.org/web/20101024000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAuriok%5D+%5BReplica%5D) 1 [Chrome Steed](https://web.archive.org/web/20101024000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChrome%5D+%5BSteed%5D) 1 [Gold Myr](https://web.archive.org/web/20101024000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGold%5D+%5BMyr%5D) 1 [Leaden Myr](https://web.archive.org/web/20101024000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLeaden%5D+%5BMyr%5D) 1 [Silver Myr](https://web.archive.org/web/20101024000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSilver%5D+%5BMyr%5D) 1 [Vulshok Replica](https://web.archive.org/web/20101024000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVulshok%5D+%5BReplica%5D) 1 [Contagion Clasp](https://web.archive.org/web/20101024000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BContagion%5D+%5BClasp%5D) 1 [Panic Spellbomb](https://web.archive.org/web/20101024000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPanic%5D+%5BSpellbomb%5D) 1 [Strider Harness](https://web.archive.org/web/20101024000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStrider%5D+%5BHarness%5D) 
-
-##### Uncommon (11)
-
-1 [Glimmerpoint Stag](https://web.archive.org/web/20101024000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGlimmerpoint%5D+%5BStag%5D) 1 [Myrsmith](https://web.archive.org/web/20101024000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMyrsmith%5D) 1 [Razor Hippogriff](https://web.archive.org/web/20101024000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRazor%5D+%5BHippogriff%5D) 1 [Barrage Ogre](https://web.archive.org/web/20101024000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBarrage%5D+%5BOgre%5D) 1 [Oxidda Scrapmelter](https://web.archive.org/web/20101024000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOxidda%5D+%5BScrapmelter%5D) 1 [Golem Artisan](https://web.archive.org/web/20101024000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGolem%5D+%5BArtisan%5D) 1 [Necropede](https://web.archive.org/web/20101024000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNecropede%5D) 1 [Arc Trail](https://web.archive.org/web/20101024000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArc%5D+%5BTrail%5D) 1 [Barbed Battlegear](https://web.archive.org/web/20101024000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBarbed%5D+%5BBattlegear%5D) 1 [Trigon of Corruption](https://web.archive.org/web/20101024000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTrigon%5D+%5Bof%5D+%5BCorruption%5D) 1 [Trigon of Rage](https://web.archive.org/web/20101024000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTrigon%5D+%5Bof%5D+%5BRage%5D) 
-
-40 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Plains)
-
-[Deal Another Hand](https://web.archive.org/web/20101024000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Plains)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Plains)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Glint+Hawk)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Myrsmith)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Vulshok+Replica)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Glint+Hawk)
-
-a:24:{i:0;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"9";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Plains";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"7";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Mountain";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Glimmerpoint Stag";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Glint Hawk";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Myrsmith";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Razor Hippogriff";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Sunspear Shikari";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Barrage Ogre";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Oxidda Scrapmelter";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Auriok Replica";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Chrome Steed";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Gold Myr";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Golem Artisan";s:22:"field\_card\_image\_front";a:0:{}}}i:13;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Leaden Myr";s:22:"field\_card\_image\_front";a:0:{}}}i:14;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Necropede";s:22:"field\_card\_image\_front";a:0:{}}}i:15;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Silver Myr";s:22:"field\_card\_image\_front";a:0:{}}}i:16;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Vulshok Replica";s:22:"field\_card\_image\_front";a:0:{}}}i:17;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Arc Trail";s:22:"field\_card\_image\_front";a:0:{}}}i:18;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Barbed Battlegear";s:22:"field\_card\_image\_front";a:0:{}}}i:19;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Contagion Clasp";s:22:"field\_card\_image\_front";a:0:{}}}i:20;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Panic Spellbomb";s:22:"field\_card\_image\_front";a:0:{}}}i:21;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Strider Harness";s:22:"field\_card\_image\_front";a:0:{}}}i:22;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Trigon of Corruption";s:22:"field\_card\_image\_front";a:0:{}}}i:23;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Trigon of Rage";s:22:"field\_card\_image\_front";a:0:{}}}}
+<section class="archive-deck" data-deck id="brad_nelson">
+<h2>Brad Nelson</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (40)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (17)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGlimmerpoint%5D+%5BStag%5D">Glimmerpoint Stag</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGlint%5D+%5BHawk%5D">Glint Hawk</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMyrsmith%5D">Myrsmith</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRazor%5D+%5BHippogriff%5D">Razor Hippogriff</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSunspear%5D+%5BShikari%5D">Sunspear Shikari</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBarrage%5D+%5BOgre%5D">Barrage Ogre</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOxidda%5D+%5BScrapmelter%5D">Oxidda Scrapmelter</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAuriok%5D+%5BReplica%5D">Auriok Replica</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChrome%5D+%5BSteed%5D">Chrome Steed</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGold%5D+%5BMyr%5D">Gold Myr</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGolem%5D+%5BArtisan%5D">Golem Artisan</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLeaden%5D+%5BMyr%5D">Leaden Myr</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNecropede%5D">Necropede</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSilver%5D+%5BMyr%5D">Silver Myr</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVulshok%5D+%5BReplica%5D">Vulshok Replica</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (1)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArc%5D+%5BTrail%5D">Arc Trail</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (6)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBarbed%5D+%5BBattlegear%5D">Barbed Battlegear</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BContagion%5D+%5BClasp%5D">Contagion Clasp</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPanic%5D+%5BSpellbomb%5D">Panic Spellbomb</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStrider%5D+%5BHarness%5D">Strider Harness</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTrigon%5D+%5Bof%5D+%5BCorruption%5D">Trigon of Corruption</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTrigon%5D+%5Bof%5D+%5BRage%5D">Trigon of Rage</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (16)</h4>
+<ul>
+<li data-quantity="9"><span class="archive-deck-quantity">9</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D">Plains</a></li>
+<li data-quantity="7"><span class="archive-deck-quantity">7</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D">Mountain</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>

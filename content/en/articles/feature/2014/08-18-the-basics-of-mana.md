@@ -171,109 +171,64 @@ Example: Grand Prix Portland
 
 By way of example, here's a 40-card deck that I played with in a recent tournament.
 
-#### Grand Prix Portland Finals
-
-##### 
-
-![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png)![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (11)
-
-2 [Zof Shade](https://web.archive.org/web/20140818000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BZof%5D+%5BShade%5D) 1 [Indulgent Tormentor](https://web.archive.org/web/20140818000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIndulgent%5D+%5BTormentor%5D) 1 [Stormtide Leviathan](https://web.archive.org/web/20140818000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStormtide%5D+%5BLeviathan%5D) 2 [Jorubai Murk Lurker](https://web.archive.org/web/20140818000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJorubai%5D+%5BMurk%5D+%5BLurker%5D) 1 [Gravedigger](https://web.archive.org/web/20140818000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGravedigger%5D) 1 [Necromancer's Assistant](https://web.archive.org/web/20140818000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNecromancer%5D+%5BAssistant%5D) 1 [Gargoyle Sentinel](https://web.archive.org/web/20140818000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGargoyle%5D+%5BSentinel%5D) 1 [Witch's Familiar](https://web.archive.org/web/20140818000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWitch%5D+%5BFamiliar%5D) 1 [Wall of Frost](https://web.archive.org/web/20140818000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWall%5D+%5Bof%5D+%5BFrost%5D)
-
-##### Sorcery (4)
-
-1 [Festergloom](https://web.archive.org/web/20140818000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFestergloom%5D) 1 [Divination](https://web.archive.org/web/20140818000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDivination%5D) 1 [Covenant of Blood](https://web.archive.org/web/20140818000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCovenant%5D+%5Bof%5D+%5BBlood%5D) 1 [Sign in Blood](https://web.archive.org/web/20140818000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSign%5D+%5Bin%5D+%5BBlood%5D)
-
-##### Instant (5)
-
-1 [Lightning Strike](https://web.archive.org/web/20140818000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLightning%5D+%5BStrike%5D) 1 [Negate](https://web.archive.org/web/20140818000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNegate%5D) 1 [Dissipate](https://web.archive.org/web/20140818000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDissipate%5D) 1 [Unmake the Graves](https://web.archive.org/web/20140818000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUnmake%5D+%5Bthe%5D+%5BGraves%5D) 1 [Flesh to Dust](https://web.archive.org/web/20140818000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlesh%5D+%5Bto%5D+%5BDust%5D)
-
-##### Enchantment (1)
-
-1 [Encrust](https://web.archive.org/web/20140818000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEncrust%5D)
-
-##### Land (19)
-
-3 [Evolving Wilds](https://web.archive.org/web/20140818000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEvolving%5D+%5BWilds%5D) 1 [Mountain](https://web.archive.org/web/20140818000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 7 [Island](https://web.archive.org/web/20140818000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 8 [Swamp](https://web.archive.org/web/20140818000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D)
-
-40 Cards
-
-##### Blue (8)
-
-1 [Negate](https://web.archive.org/web/20140818000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNegate%5D) 1 [Dissipate](https://web.archive.org/web/20140818000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDissipate%5D) 1 [Divination](https://web.archive.org/web/20140818000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDivination%5D) 1 [Encrust](https://web.archive.org/web/20140818000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEncrust%5D) 1 [Stormtide Leviathan](https://web.archive.org/web/20140818000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStormtide%5D+%5BLeviathan%5D) 2 [Jorubai Murk Lurker](https://web.archive.org/web/20140818000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJorubai%5D+%5BMurk%5D+%5BLurker%5D) 1 [Wall of Frost](https://web.archive.org/web/20140818000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWall%5D+%5Bof%5D+%5BFrost%5D)
-
-##### Black (11)
-
-1 [Festergloom](https://web.archive.org/web/20140818000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFestergloom%5D) 1 [Unmake the Graves](https://web.archive.org/web/20140818000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUnmake%5D+%5Bthe%5D+%5BGraves%5D) 1 [Flesh to Dust](https://web.archive.org/web/20140818000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlesh%5D+%5Bto%5D+%5BDust%5D) 1 [Covenant of Blood](https://web.archive.org/web/20140818000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCovenant%5D+%5Bof%5D+%5BBlood%5D) 2 [Zof Shade](https://web.archive.org/web/20140818000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BZof%5D+%5BShade%5D) 1 [Indulgent Tormentor](https://web.archive.org/web/20140818000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIndulgent%5D+%5BTormentor%5D) 1 [Gravedigger](https://web.archive.org/web/20140818000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGravedigger%5D) 1 [Necromancer's Assistant](https://web.archive.org/web/20140818000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNecromancer%5D+%5BAssistant%5D) 1 [Witch's Familiar](https://web.archive.org/web/20140818000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWitch%5D+%5BFamiliar%5D) 1 [Sign in Blood](https://web.archive.org/web/20140818000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSign%5D+%5Bin%5D+%5BBlood%5D)
-
-##### Red (1)
-
-1 [Lightning Strike](https://web.archive.org/web/20140818000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLightning%5D+%5BStrike%5D)
-
-##### Colorless (20)
-
-3 [Evolving Wilds](https://web.archive.org/web/20140818000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEvolving%5D+%5BWilds%5D) 1 [Mountain](https://web.archive.org/web/20140818000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 7 [Island](https://web.archive.org/web/20140818000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 8 [Swamp](https://web.archive.org/web/20140818000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 1 [Gargoyle Sentinel](https://web.archive.org/web/20140818000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGargoyle%5D+%5BSentinel%5D)
-
-40 Cards
-
-##### 2 (3)
-
-1 [Lightning Strike](https://web.archive.org/web/20140818000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLightning%5D+%5BStrike%5D) 1 [Negate](https://web.archive.org/web/20140818000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNegate%5D) 1 [Sign in Blood](https://web.archive.org/web/20140818000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSign%5D+%5Bin%5D+%5BBlood%5D)
-
-##### 3 (10)
-
-1 [Festergloom](https://web.archive.org/web/20140818000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFestergloom%5D) 1 [Dissipate](https://web.archive.org/web/20140818000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDissipate%5D) 1 [Divination](https://web.archive.org/web/20140818000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDivination%5D) 1 [Encrust](https://web.archive.org/web/20140818000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEncrust%5D) 2 [Jorubai Murk Lurker](https://web.archive.org/web/20140818000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJorubai%5D+%5BMurk%5D+%5BLurker%5D) 1 [Necromancer's Assistant](https://web.archive.org/web/20140818000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNecromancer%5D+%5BAssistant%5D) 1 [Gargoyle Sentinel](https://web.archive.org/web/20140818000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGargoyle%5D+%5BSentinel%5D) 1 [Witch's Familiar](https://web.archive.org/web/20140818000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWitch%5D+%5BFamiliar%5D) 1 [Wall of Frost](https://web.archive.org/web/20140818000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWall%5D+%5Bof%5D+%5BFrost%5D)
-
-##### 4 (3)
-
-2 [Zof Shade](https://web.archive.org/web/20140818000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BZof%5D+%5BShade%5D) 1 [Gravedigger](https://web.archive.org/web/20140818000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGravedigger%5D)
-
-##### 5 (3)
-
-1 [Unmake the Graves](https://web.archive.org/web/20140818000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUnmake%5D+%5Bthe%5D+%5BGraves%5D) 1 [Flesh to Dust](https://web.archive.org/web/20140818000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlesh%5D+%5Bto%5D+%5BDust%5D) 1 [Indulgent Tormentor](https://web.archive.org/web/20140818000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIndulgent%5D+%5BTormentor%5D)
-
-##### 7 (1)
-
-1 [Covenant of Blood](https://web.archive.org/web/20140818000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCovenant%5D+%5Bof%5D+%5BBlood%5D)
-
-##### 8 (1)
-
-1 [Stormtide Leviathan](https://web.archive.org/web/20140818000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStormtide%5D+%5BLeviathan%5D)
-
-21 Cards
-
-##### Common (31)
-
-3 [Evolving Wilds](https://web.archive.org/web/20140818000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEvolving%5D+%5BWilds%5D) 1 [Mountain](https://web.archive.org/web/20140818000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 7 [Island](https://web.archive.org/web/20140818000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 8 [Swamp](https://web.archive.org/web/20140818000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 1 [Lightning Strike](https://web.archive.org/web/20140818000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLightning%5D+%5BStrike%5D) 1 [Negate](https://web.archive.org/web/20140818000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNegate%5D) 1 [Festergloom](https://web.archive.org/web/20140818000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFestergloom%5D) 1 [Divination](https://web.archive.org/web/20140818000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDivination%5D) 1 [Encrust](https://web.archive.org/web/20140818000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEncrust%5D) 1 [Unmake the Graves](https://web.archive.org/web/20140818000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUnmake%5D+%5Bthe%5D+%5BGraves%5D) 1 [Flesh to Dust](https://web.archive.org/web/20140818000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlesh%5D+%5Bto%5D+%5BDust%5D) 1 [Covenant of Blood](https://web.archive.org/web/20140818000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCovenant%5D+%5Bof%5D+%5BBlood%5D) 2 [Zof Shade](https://web.archive.org/web/20140818000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BZof%5D+%5BShade%5D) 1 [Necromancer's Assistant](https://web.archive.org/web/20140818000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNecromancer%5D+%5BAssistant%5D) 1 [Witch's Familiar](https://web.archive.org/web/20140818000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWitch%5D+%5BFamiliar%5D)
-
-##### Uncommon (7)
-
-1 [Dissipate](https://web.archive.org/web/20140818000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDissipate%5D) 1 [Indulgent Tormentor](https://web.archive.org/web/20140818000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIndulgent%5D+%5BTormentor%5D) 2 [Jorubai Murk Lurker](https://web.archive.org/web/20140818000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJorubai%5D+%5BMurk%5D+%5BLurker%5D) 1 [Gravedigger](https://web.archive.org/web/20140818000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGravedigger%5D) 1 [Gargoyle Sentinel](https://web.archive.org/web/20140818000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGargoyle%5D+%5BSentinel%5D) 1 [Wall of Frost](https://web.archive.org/web/20140818000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWall%5D+%5Bof%5D+%5BFrost%5D)
-
-##### Rare (2)
-
-1 [Stormtide Leviathan](https://web.archive.org/web/20140818000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStormtide%5D+%5BLeviathan%5D) 1 [Sign in Blood](https://web.archive.org/web/20140818000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSign%5D+%5Bin%5D+%5BBlood%5D)
-
-40 Cards
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Evolving+Wilds)
-
-[Deal Another Hand](https://web.archive.org/web/20140818000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Stormtide+Leviathan)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Covenant+of+Blood)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Zof+Shade)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Wall+of+Frost)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Zof+Shade)
-
-a:23:{i:0;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Evolving Wilds";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"3";}i:1;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Mountain";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";}i:2;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Island";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"7";}i:3;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:5:"Swamp";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"8";}i:4;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Lightning Strike";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";}i:5;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Negate";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";}i:6;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Festergloom";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";}i:7;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Dissipate";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";}i:8;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Divination";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";}i:9;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:7:"Encrust";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"1";}i:10;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Unmake the Graves";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";}i:11;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Flesh to Dust";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";}i:12;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Covenant of Blood";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";}i:13;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Zof Shade";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";}i:14;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Indulgent Tormentor";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:15;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Stormtide Leviathan";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:16;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Jorubai Murk Lurker";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";}i:17;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Gravedigger";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:18;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:23:"Necromancer's Assistant";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:19;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Gargoyle Sentinel";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:20;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Witch's Familiar";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:21;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Wall of Frost";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:22;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Sign in Blood";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";}}
+<section class="archive-deck" data-deck id="grand_prix_portland_finals">
+<h2>Grand Prix Portland Finals</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (40)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (11)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BZof%5D+%5BShade%5D">Zof Shade</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIndulgent%5D+%5BTormentor%5D">Indulgent Tormentor</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStormtide%5D+%5BLeviathan%5D">Stormtide Leviathan</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJorubai%5D+%5BMurk%5D+%5BLurker%5D">Jorubai Murk Lurker</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGravedigger%5D">Gravedigger</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNecromancer%5D+%5BAssistant%5D">Necromancer's Assistant</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGargoyle%5D+%5BSentinel%5D">Gargoyle Sentinel</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWitch%5D+%5BFamiliar%5D">Witch's Familiar</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWall%5D+%5Bof%5D+%5BFrost%5D">Wall of Frost</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (4)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFestergloom%5D">Festergloom</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDivination%5D">Divination</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCovenant%5D+%5Bof%5D+%5BBlood%5D">Covenant of Blood</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSign%5D+%5Bin%5D+%5BBlood%5D">Sign in Blood</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (5)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLightning%5D+%5BStrike%5D">Lightning Strike</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNegate%5D">Negate</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDissipate%5D">Dissipate</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUnmake%5D+%5Bthe%5D+%5BGraves%5D">Unmake the Graves</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlesh%5D+%5Bto%5D+%5BDust%5D">Flesh to Dust</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (1)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEncrust%5D">Encrust</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (19)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEvolving%5D+%5BWilds%5D">Evolving Wilds</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D">Mountain</a></li>
+<li data-quantity="7"><span class="archive-deck-quantity">7</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D">Island</a></li>
+<li data-quantity="8"><span class="archive-deck-quantity">8</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D">Swamp</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 Right off the bat, I've already deviated from one of the recommended formulas offered. It's true that almost all 40-card decks should play with either seventeen or eighteen lands, but in this case extreme circumstances led me to deviate and play with nineteen lands instead.
 

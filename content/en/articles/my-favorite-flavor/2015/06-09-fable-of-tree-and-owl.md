@@ -146,119 +146,68 @@ I also think it's worth including a copy of [Paradise Mantle](https://web.archiv
 
 Here's the build I'm going with for now:
 
-#### The Bird's The Word
-
-##### 
-
- ![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (21)
-
-1 [Soraya the Falconer](https://web.archive.org/web/20150609000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoraya%5D+%5Bthe%5D+%5BFalconer%5D) 1 [Windbrisk Raptor](https://web.archive.org/web/20150609000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWindbrisk%5D+%5BRaptor%5D) 1 [Storm Crow](https://web.archive.org/web/20150609000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStorm%5D+%5BCrow%5D) 1 [Wingmate Roc](https://web.archive.org/web/20150609000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWingmate%5D+%5BRoc%5D) 1 [Murder of Crows](https://web.archive.org/web/20150609000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMurder%5D+%5Bof%5D+%5BCrows%5D) 2 [Thieving Magpie](https://web.archive.org/web/20150609000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThieving%5D+%5BMagpie%5D) 2 [Steeple Roc](https://web.archive.org/web/20150609000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSteeple%5D+%5BRoc%5D) 2 [Jötun Owl Keeper](https://web.archive.org/web/20150609000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJ%C3%B6tun%5D+%5BOwl%5D+%5BKeeper%5D) 2 [Mist Raven](https://web.archive.org/web/20150609000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMist%5D+%5BRaven%5D) 4 [Suntail Hawk](https://web.archive.org/web/20150609000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSuntail%5D+%5BHawk%5D) 4 [Squadron Hawk](https://web.archive.org/web/20150609000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSquadron%5D+%5BHawk%5D) 
-
-##### Sorcery (6)
-
-4 [Battle Screech](https://web.archive.org/web/20150609000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBattle%5D+%5BScreech%5D) 2 [Airborne Aid](https://web.archive.org/web/20150609000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAirborne%5D+%5BAid%5D) 
-
-##### Instant (4)
-
-4 [Swords to Plowshares](https://web.archive.org/web/20150609000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwords%5D+%5Bto%5D+%5BPlowshares%5D) 
-
-##### Artifact (3)
-
-2 [Basilisk Collar](https://web.archive.org/web/20150609000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBasilisk%5D+%5BCollar%5D) 1 [Paradise Mantle](https://web.archive.org/web/20150609000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BParadise%5D+%5BMantle%5D) 
-
-##### Enchantment (4)
-
-2 [Soulcatchers' Aerie](https://web.archive.org/web/20150609000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoulcatchers%27%5D+%5BAerie%5D) 2 [Dovescape](https://web.archive.org/web/20150609000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDovescape%5D) 
-
-##### Land (22)
-
-2 [Seaside Haven](https://web.archive.org/web/20150609000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeaside%5D+%5BHaven%5D) 2 [Temple of Enlightenment](https://web.archive.org/web/20150609000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTemple%5D+%5Bof%5D+%5BEnlightenment%5D) 8 [Island](https://web.archive.org/web/20150609000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 10 [Plains](https://web.archive.org/web/20150609000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 
-
-60 Cards 
-
-##### White (25)
-
-1 [Soraya the Falconer](https://web.archive.org/web/20150609000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoraya%5D+%5Bthe%5D+%5BFalconer%5D) 1 [Windbrisk Raptor](https://web.archive.org/web/20150609000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWindbrisk%5D+%5BRaptor%5D) 1 [Wingmate Roc](https://web.archive.org/web/20150609000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWingmate%5D+%5BRoc%5D) 2 [Steeple Roc](https://web.archive.org/web/20150609000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSteeple%5D+%5BRoc%5D) 2 [Jötun Owl Keeper](https://web.archive.org/web/20150609000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJ%C3%B6tun%5D+%5BOwl%5D+%5BKeeper%5D) 4 [Suntail Hawk](https://web.archive.org/web/20150609000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSuntail%5D+%5BHawk%5D) 4 [Squadron Hawk](https://web.archive.org/web/20150609000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSquadron%5D+%5BHawk%5D) 4 [Battle Screech](https://web.archive.org/web/20150609000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBattle%5D+%5BScreech%5D) 4 [Swords to Plowshares](https://web.archive.org/web/20150609000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwords%5D+%5Bto%5D+%5BPlowshares%5D) 2 [Soulcatchers' Aerie](https://web.archive.org/web/20150609000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoulcatchers%27%5D+%5BAerie%5D) 
-
-##### Blue (8)
-
-1 [Storm Crow](https://web.archive.org/web/20150609000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStorm%5D+%5BCrow%5D) 1 [Murder of Crows](https://web.archive.org/web/20150609000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMurder%5D+%5Bof%5D+%5BCrows%5D) 2 [Thieving Magpie](https://web.archive.org/web/20150609000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThieving%5D+%5BMagpie%5D) 2 [Mist Raven](https://web.archive.org/web/20150609000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMist%5D+%5BRaven%5D) 2 [Airborne Aid](https://web.archive.org/web/20150609000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAirborne%5D+%5BAid%5D) 
-
-##### Multi colored (2)
-
-2 [Dovescape](https://web.archive.org/web/20150609000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDovescape%5D) 
-
-##### Colorless (25)
-
-2 [Basilisk Collar](https://web.archive.org/web/20150609000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBasilisk%5D+%5BCollar%5D) 1 [Paradise Mantle](https://web.archive.org/web/20150609000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BParadise%5D+%5BMantle%5D) 2 [Seaside Haven](https://web.archive.org/web/20150609000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeaside%5D+%5BHaven%5D) 2 [Temple of Enlightenment](https://web.archive.org/web/20150609000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTemple%5D+%5Bof%5D+%5BEnlightenment%5D) 8 [Island](https://web.archive.org/web/20150609000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 10 [Plains](https://web.archive.org/web/20150609000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 
-
-60 Cards 
-
-##### 1 (10)
-
-4 [Suntail Hawk](https://web.archive.org/web/20150609000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSuntail%5D+%5BHawk%5D) 4 [Swords to Plowshares](https://web.archive.org/web/20150609000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwords%5D+%5Bto%5D+%5BPlowshares%5D) 2 [Basilisk Collar](https://web.archive.org/web/20150609000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBasilisk%5D+%5BCollar%5D) 
-
-##### 2 (7)
-
-1 [Storm Crow](https://web.archive.org/web/20150609000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStorm%5D+%5BCrow%5D) 4 [Squadron Hawk](https://web.archive.org/web/20150609000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSquadron%5D+%5BHawk%5D) 2 [Soulcatchers' Aerie](https://web.archive.org/web/20150609000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoulcatchers%27%5D+%5BAerie%5D) 
-
-##### 3 (3)
-
-1 [Soraya the Falconer](https://web.archive.org/web/20150609000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoraya%5D+%5Bthe%5D+%5BFalconer%5D) 2 [Jötun Owl Keeper](https://web.archive.org/web/20150609000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJ%C3%B6tun%5D+%5BOwl%5D+%5BKeeper%5D) 
-
-##### 4 (10)
-
-2 [Thieving Magpie](https://web.archive.org/web/20150609000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThieving%5D+%5BMagpie%5D) 2 [Mist Raven](https://web.archive.org/web/20150609000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMist%5D+%5BRaven%5D) 4 [Battle Screech](https://web.archive.org/web/20150609000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBattle%5D+%5BScreech%5D) 2 [Airborne Aid](https://web.archive.org/web/20150609000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAirborne%5D+%5BAid%5D) 
-
-##### 5 (4)
-
-1 [Wingmate Roc](https://web.archive.org/web/20150609000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWingmate%5D+%5BRoc%5D) 1 [Murder of Crows](https://web.archive.org/web/20150609000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMurder%5D+%5Bof%5D+%5BCrows%5D) 2 [Steeple Roc](https://web.archive.org/web/20150609000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSteeple%5D+%5BRoc%5D) 
-
-##### 6 (2)
-
-2 [Dovescape](https://web.archive.org/web/20150609000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDovescape%5D) 
-
-##### 7 (1)
-
-1 [Windbrisk Raptor](https://web.archive.org/web/20150609000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWindbrisk%5D+%5BRaptor%5D) 
-
-37 Cards 
-
-##### Common (37)
-
-1 [Storm Crow](https://web.archive.org/web/20150609000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStorm%5D+%5BCrow%5D) 2 [Steeple Roc](https://web.archive.org/web/20150609000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSteeple%5D+%5BRoc%5D) 2 [Mist Raven](https://web.archive.org/web/20150609000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMist%5D+%5BRaven%5D) 4 [Suntail Hawk](https://web.archive.org/web/20150609000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSuntail%5D+%5BHawk%5D) 4 [Squadron Hawk](https://web.archive.org/web/20150609000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSquadron%5D+%5BHawk%5D) 4 [Battle Screech](https://web.archive.org/web/20150609000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBattle%5D+%5BScreech%5D) 2 [Airborne Aid](https://web.archive.org/web/20150609000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAirborne%5D+%5BAid%5D) 8 [Island](https://web.archive.org/web/20150609000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 10 [Plains](https://web.archive.org/web/20150609000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 
-
-##### Uncommon (14)
-
-1 [Murder of Crows](https://web.archive.org/web/20150609000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMurder%5D+%5Bof%5D+%5BCrows%5D) 2 [Thieving Magpie](https://web.archive.org/web/20150609000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThieving%5D+%5BMagpie%5D) 2 [Jötun Owl Keeper](https://web.archive.org/web/20150609000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJ%C3%B6tun%5D+%5BOwl%5D+%5BKeeper%5D) 4 [Swords to Plowshares](https://web.archive.org/web/20150609000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwords%5D+%5Bto%5D+%5BPlowshares%5D) 2 [Soulcatchers' Aerie](https://web.archive.org/web/20150609000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoulcatchers%27%5D+%5BAerie%5D) 1 [Paradise Mantle](https://web.archive.org/web/20150609000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BParadise%5D+%5BMantle%5D) 2 [Seaside Haven](https://web.archive.org/web/20150609000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeaside%5D+%5BHaven%5D) 
-
-##### Rare (8)
-
-1 [Soraya the Falconer](https://web.archive.org/web/20150609000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoraya%5D+%5Bthe%5D+%5BFalconer%5D) 1 [Windbrisk Raptor](https://web.archive.org/web/20150609000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWindbrisk%5D+%5BRaptor%5D) 2 [Dovescape](https://web.archive.org/web/20150609000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDovescape%5D) 2 [Basilisk Collar](https://web.archive.org/web/20150609000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBasilisk%5D+%5BCollar%5D) 2 [Temple of Enlightenment](https://web.archive.org/web/20150609000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTemple%5D+%5Bof%5D+%5BEnlightenment%5D) 
-
-##### Mythic (1)
-
-1 [Wingmate Roc](https://web.archive.org/web/20150609000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWingmate%5D+%5BRoc%5D) 
-
-60 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Soraya+the+Falconer)
-
-[Deal Another Hand](https://web.archive.org/web/20150609000000/http://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Squadron+Hawk)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Squadron+Hawk)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Plains)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Soraya+the+Falconer)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Squadron+Hawk)
+<section class="archive-deck" data-deck id="the_birds_the_word">
+<h2>The Bird's The Word</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (21)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoraya%5D+%5Bthe%5D+%5BFalconer%5D">Soraya the Falconer</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWindbrisk%5D+%5BRaptor%5D">Windbrisk Raptor</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStorm%5D+%5BCrow%5D">Storm Crow</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWingmate%5D+%5BRoc%5D">Wingmate Roc</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMurder%5D+%5Bof%5D+%5BCrows%5D">Murder of Crows</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThieving%5D+%5BMagpie%5D">Thieving Magpie</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSteeple%5D+%5BRoc%5D">Steeple Roc</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJ%C3%B6tun%5D+%5BOwl%5D+%5BKeeper%5D">Jötun Owl Keeper</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMist%5D+%5BRaven%5D">Mist Raven</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSuntail%5D+%5BHawk%5D">Suntail Hawk</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSquadron%5D+%5BHawk%5D">Squadron Hawk</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (6)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBattle%5D+%5BScreech%5D">Battle Screech</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAirborne%5D+%5BAid%5D">Airborne Aid</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwords%5D+%5Bto%5D+%5BPlowshares%5D">Swords to Plowshares</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (3)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBasilisk%5D+%5BCollar%5D">Basilisk Collar</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BParadise%5D+%5BMantle%5D">Paradise Mantle</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (4)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoulcatchers%27%5D+%5BAerie%5D">Soulcatchers' Aerie</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDovescape%5D">Dovescape</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (22)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeaside%5D+%5BHaven%5D">Seaside Haven</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTemple%5D+%5Bof%5D+%5BEnlightenment%5D">Temple of Enlightenment</a></li>
+<li data-quantity="8"><span class="archive-deck-quantity">8</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D">Island</a></li>
+<li data-quantity="10"><span class="archive-deck-quantity">10</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D">Plains</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 This is a pretty top-heavy version of the deck, and it's important to watch your curve when you've got to pay for [Jötun Owl Keeper](https://web.archive.org/web/20150609000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=J%C3%B6tun+Owl+Keeper)'s cumulative upkeep on a fairly regular basis. As long as your opening hand has a [Squadron Hawk](https://web.archive.org/web/20150609000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Squadron+Hawk) in it, though, you should be set on two-drops for the rest of the game.
 

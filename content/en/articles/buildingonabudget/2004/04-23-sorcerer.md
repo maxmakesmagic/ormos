@@ -93,93 +93,43 @@ This deck uses Black and Red, the colors with the most powerful sorceries. Many 
 
 This deck will systematically destroy all of your opponent's threats and either kill them with direct damage or a large Demon token…created from a Sorcery (and the only rare in the deck), [Promise of Power](https://web.archive.org/web/20040423000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Promise+of+Power). This deck plays a lot of mana and [Promise of Power](https://web.archive.org/web/20040423000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Promise+of+Power) can make use of it. In general you don't want to miss land drops on any turn of the game, making your [Fireball](https://web.archive.org/web/20040423000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fireball)s and [Consume Spirit](https://web.archive.org/web/20040423000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Consume+Spirit)s into monster effects.
 
-#### Building on a Budget: Sorcerer (under 30 Tickets)
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Sorcery (30)
-
-2 [Slice and Dice](https://web.archive.org/web/20040423000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSlice%5D+%5Band%5D+%5BDice%5D) 4 [Fireball](https://web.archive.org/web/20040423000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFireball%5D) 4 [Pyroclasm](https://web.archive.org/web/20040423000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPyroclasm%5D) 4 [Sever Soul](https://web.archive.org/web/20040423000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSever%5D+%5BSoul%5D) 4 [Volcanic Hammer](https://web.archive.org/web/20040423000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVolcanic%5D+%5BHammer%5D) 4 [Promise of Power](https://web.archive.org/web/20040423000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPromise%5D+%5Bof%5D+%5BPower%5D) 4 [Consume Spirit](https://web.archive.org/web/20040423000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BConsume%5D+%5BSpirit%5D) 4 [Barter in Blood](https://web.archive.org/web/20040423000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBarter%5D+%5Bin%5D+%5BBlood%5D) 
-
-##### Artifact (8)
-
-4 [Chromatic Sphere](https://web.archive.org/web/20040423000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChromatic%5D+%5BSphere%5D) 4 [Talisman of Indulgence](https://web.archive.org/web/20040423000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTalisman%5D+%5Bof%5D+%5BIndulgence%5D) 
-
-##### Land (22)
-
-8 [Mountain](https://web.archive.org/web/20040423000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 14 [Swamp](https://web.archive.org/web/20040423000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 
-
-60 Cards 
-
-##### Black (16)
-
-4 [Sever Soul](https://web.archive.org/web/20040423000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSever%5D+%5BSoul%5D) 4 [Promise of Power](https://web.archive.org/web/20040423000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPromise%5D+%5Bof%5D+%5BPower%5D) 4 [Consume Spirit](https://web.archive.org/web/20040423000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BConsume%5D+%5BSpirit%5D) 4 [Barter in Blood](https://web.archive.org/web/20040423000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBarter%5D+%5Bin%5D+%5BBlood%5D) 
-
-##### Red (14)
-
-2 [Slice and Dice](https://web.archive.org/web/20040423000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSlice%5D+%5Band%5D+%5BDice%5D) 4 [Fireball](https://web.archive.org/web/20040423000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFireball%5D) 4 [Pyroclasm](https://web.archive.org/web/20040423000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPyroclasm%5D) 4 [Volcanic Hammer](https://web.archive.org/web/20040423000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVolcanic%5D+%5BHammer%5D) 
-
-##### Colorless (30)
-
-8 [Mountain](https://web.archive.org/web/20040423000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 14 [Swamp](https://web.archive.org/web/20040423000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 4 [Chromatic Sphere](https://web.archive.org/web/20040423000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChromatic%5D+%5BSphere%5D) 4 [Talisman of Indulgence](https://web.archive.org/web/20040423000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTalisman%5D+%5Bof%5D+%5BIndulgence%5D) 
-
-60 Cards 
-
-##### 1 (8)
-
-4 [Chromatic Sphere](https://web.archive.org/web/20040423000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChromatic%5D+%5BSphere%5D) 4 [Fireball](https://web.archive.org/web/20040423000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFireball%5D) 
-
-##### 2 (16)
-
-4 [Pyroclasm](https://web.archive.org/web/20040423000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPyroclasm%5D) 4 [Volcanic Hammer](https://web.archive.org/web/20040423000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVolcanic%5D+%5BHammer%5D) 4 [Consume Spirit](https://web.archive.org/web/20040423000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BConsume%5D+%5BSpirit%5D) 4 [Talisman of Indulgence](https://web.archive.org/web/20040423000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTalisman%5D+%5Bof%5D+%5BIndulgence%5D) 
-
-##### 4 (4)
-
-4 [Barter in Blood](https://web.archive.org/web/20040423000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBarter%5D+%5Bin%5D+%5BBlood%5D) 
-
-##### 5 (8)
-
-4 [Sever Soul](https://web.archive.org/web/20040423000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSever%5D+%5BSoul%5D) 4 [Promise of Power](https://web.archive.org/web/20040423000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPromise%5D+%5Bof%5D+%5BPower%5D) 
-
-##### 6 (2)
-
-2 [Slice and Dice](https://web.archive.org/web/20040423000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSlice%5D+%5Band%5D+%5BDice%5D) 
-
-38 Cards 
-
-##### Common (30)
-
-8 [Mountain](https://web.archive.org/web/20040423000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 14 [Swamp](https://web.archive.org/web/20040423000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 4 [Chromatic Sphere](https://web.archive.org/web/20040423000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChromatic%5D+%5BSphere%5D) 4 [Volcanic Hammer](https://web.archive.org/web/20040423000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVolcanic%5D+%5BHammer%5D) 
-
-##### Uncommon (26)
-
-2 [Slice and Dice](https://web.archive.org/web/20040423000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSlice%5D+%5Band%5D+%5BDice%5D) 4 [Fireball](https://web.archive.org/web/20040423000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFireball%5D) 4 [Pyroclasm](https://web.archive.org/web/20040423000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPyroclasm%5D) 4 [Sever Soul](https://web.archive.org/web/20040423000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSever%5D+%5BSoul%5D) 4 [Consume Spirit](https://web.archive.org/web/20040423000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BConsume%5D+%5BSpirit%5D) 4 [Barter in Blood](https://web.archive.org/web/20040423000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBarter%5D+%5Bin%5D+%5BBlood%5D) 4 [Talisman of Indulgence](https://web.archive.org/web/20040423000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTalisman%5D+%5Bof%5D+%5BIndulgence%5D) 
-
-##### Rare (4)
-
-4 [Promise of Power](https://web.archive.org/web/20040423000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPromise%5D+%5Bof%5D+%5BPower%5D) 
-
-60 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-
-[Deal Another Hand](https://web.archive.org/web/20040423000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Barter+in+Blood)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Barter+in+Blood)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Slice+and+Dice)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-
-a:12:{i:0;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"8";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Mountain";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"14";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:5:"Swamp";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Chromatic Sphere";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Slice and Dice";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Fireball";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Pyroclasm";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Sever Soul";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Volcanic Hammer";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Promise of Power";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Consume Spirit";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Barter in Blood";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:22:"Talisman of Indulgence";s:22:"field\_card\_image\_front";a:0:{}}}} 
+<section class="archive-deck" data-deck id="building_on_a_budget_sorcerer_under__tickets">
+<h2>Building on a Budget: Sorcerer (under 30 Tickets)</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Sorcery (30)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSlice%5D+%5Band%5D+%5BDice%5D">Slice and Dice</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFireball%5D">Fireball</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPyroclasm%5D">Pyroclasm</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSever%5D+%5BSoul%5D">Sever Soul</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVolcanic%5D+%5BHammer%5D">Volcanic Hammer</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPromise%5D+%5Bof%5D+%5BPower%5D">Promise of Power</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BConsume%5D+%5BSpirit%5D">Consume Spirit</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBarter%5D+%5Bin%5D+%5BBlood%5D">Barter in Blood</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (8)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChromatic%5D+%5BSphere%5D">Chromatic Sphere</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTalisman%5D+%5Bof%5D+%5BIndulgence%5D">Talisman of Indulgence</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (22)</h4>
+<ul>
+<li data-quantity="8"><span class="archive-deck-quantity">8</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D">Mountain</a></li>
+<li data-quantity="14"><span class="archive-deck-quantity">14</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D">Swamp</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 That's right – all sorceries except for [Chromatic Sphere](https://web.archive.org/web/20040423000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chromatic+Sphere)s and [Talisman of Indulgence](https://web.archive.org/web/20040423000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Talisman+of+Indulgence). You don't absolutely need the Spheres, but they make your [Consume Spirit](https://web.archive.org/web/20040423000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Consume+Spirit)s bigger and effectively make your deck smaller – a nice effect to have. As you can see, this deck is all about converting its mana into damage and creature kill. The deck is rather easy to play. Just kill every creature you see – using [Barter in Blood](https://web.archive.org/web/20040423000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Barter+in+Blood), [Pyroclasm](https://web.archive.org/web/20040423000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pyroclasm), [Sever Soul](https://web.archive.org/web/20040423000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sever+Soul), and [Slice and Dice](https://web.archive.org/web/20040423000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Slice+and+Dice) before your other direct damage spells. You want to try and save [Fireball](https://web.archive.org/web/20040423000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fireball) and [Consume Spirit](https://web.archive.org/web/20040423000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Consume+Spirit) for your opponent, and the same can be said for [Volcanic Hammer](https://web.archive.org/web/20040423000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Volcanic+Hammer) at times as well.
 

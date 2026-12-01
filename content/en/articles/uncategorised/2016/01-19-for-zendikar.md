@@ -115,111 +115,62 @@ Oh, and did I mention you can Tazri for Tazri? While you won't want to cast the 
 
 Let's take a look at what exactly I'm talking about here:
 
-#### Gavin Verhey's Five-Color Allies
-
-##### 
-
- ![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Planeswalker (3)
-
-3 [Gideon, Ally of Zendikar](https://web.archive.org/web/20160119000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGideon,%5D+%5BAlly%5D+%5Bof%5D+%5BZendikar%5D) 
-
-##### Creature (30)
-
-3 [Munda, Ambush Leader](https://web.archive.org/web/20160119000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMunda,%5D+%5BAmbush%5D+%5BLeader%5D) 4 [Expedition Envoy](https://web.archive.org/web/20160119000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BExpedition%5D+%5BEnvoy%5D) 4 [Sylvan Advocate](https://web.archive.org/web/20160119000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSylvan%5D+%5BAdvocate%5D) 4 [Beastcaller Savant](https://web.archive.org/web/20160119000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBeastcaller%5D+%5BSavant%5D) 3 [Kor Bladewhirl](https://web.archive.org/web/20160119000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKor%5D+%5BBladewhirl%5D) 3 [Skyrider Elf](https://web.archive.org/web/20160119000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkyrider%5D+%5BElf%5D) 1 [Firemantle Mage](https://web.archive.org/web/20160119000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFiremantle%5D+%5BMage%5D) 1 [Lantern Scout](https://web.archive.org/web/20160119000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLantern%5D+%5BScout%5D) 1 [Reckless Bushwhacker](https://web.archive.org/web/20160119000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReckless%5D+%5BBushwhacker%5D) 1 [Drana's Chosen](https://web.archive.org/web/20160119000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDrana%5D+%5BChosen%5D) 2 [Tajuru Warcaller](https://web.archive.org/web/20160119000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTajuru%5D+%5BWarcaller%5D) 3 [General Tazri](https://web.archive.org/web/20160119000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGeneral%5D+%5BTazri%5D) 
-
-##### Instant (2)
-
-2 [Dromoka's Command](https://web.archive.org/web/20160119000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDromoka%5D+%5BCommand%5D) 
-
-##### Land (25)
-
-4 [Ally Encampment](https://web.archive.org/web/20160119000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAlly%5D+%5BEncampment%5D) 4 [Wooded Foothills](https://web.archive.org/web/20160119000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWooded%5D+%5BFoothills%5D) 4 [Windswept Heath](https://web.archive.org/web/20160119000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWindswept%5D+%5BHeath%5D) 3 [Flooded Strand](https://web.archive.org/web/20160119000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlooded%5D+%5BStrand%5D) 1 [Bloodstained Mire](https://web.archive.org/web/20160119000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBloodstained%5D+%5BMire%5D) 2 [Forest](https://web.archive.org/web/20160119000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 2 [Plains](https://web.archive.org/web/20160119000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 1 [Mountain](https://web.archive.org/web/20160119000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 1 [Cinder Glade](https://web.archive.org/web/20160119000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCinder%5D+%5BGlade%5D) 1 [Smoldering Marsh](https://web.archive.org/web/20160119000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSmoldering%5D+%5BMarsh%5D) 1 [Prairie Stream](https://web.archive.org/web/20160119000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPrairie%5D+%5BStream%5D) 1 [Canopy Vista](https://web.archive.org/web/20160119000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCanopy%5D+%5BVista%5D) 
-
-60 Cards 
-
-##### White (14)
-
-4 [Expedition Envoy](https://web.archive.org/web/20160119000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BExpedition%5D+%5BEnvoy%5D) 3 [Kor Bladewhirl](https://web.archive.org/web/20160119000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKor%5D+%5BBladewhirl%5D) 1 [Lantern Scout](https://web.archive.org/web/20160119000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLantern%5D+%5BScout%5D) 3 [Gideon, Ally of Zendikar](https://web.archive.org/web/20160119000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGideon,%5D+%5BAlly%5D+%5Bof%5D+%5BZendikar%5D) 3 [General Tazri](https://web.archive.org/web/20160119000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGeneral%5D+%5BTazri%5D) 
-
-##### Black (1)
-
-1 [Drana's Chosen](https://web.archive.org/web/20160119000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDrana%5D+%5BChosen%5D) 
-
-##### Red (2)
-
-1 [Firemantle Mage](https://web.archive.org/web/20160119000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFiremantle%5D+%5BMage%5D) 1 [Reckless Bushwhacker](https://web.archive.org/web/20160119000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReckless%5D+%5BBushwhacker%5D) 
-
-##### Green (10)
-
-4 [Sylvan Advocate](https://web.archive.org/web/20160119000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSylvan%5D+%5BAdvocate%5D) 4 [Beastcaller Savant](https://web.archive.org/web/20160119000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBeastcaller%5D+%5BSavant%5D) 2 [Tajuru Warcaller](https://web.archive.org/web/20160119000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTajuru%5D+%5BWarcaller%5D) 
-
-##### Multi colored (8)
-
-3 [Munda, Ambush Leader](https://web.archive.org/web/20160119000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMunda,%5D+%5BAmbush%5D+%5BLeader%5D) 3 [Skyrider Elf](https://web.archive.org/web/20160119000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkyrider%5D+%5BElf%5D) 2 [Dromoka's Command](https://web.archive.org/web/20160119000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDromoka%5D+%5BCommand%5D) 
-
-##### Colorless (25)
-
-4 [Ally Encampment](https://web.archive.org/web/20160119000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAlly%5D+%5BEncampment%5D) 4 [Wooded Foothills](https://web.archive.org/web/20160119000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWooded%5D+%5BFoothills%5D) 4 [Windswept Heath](https://web.archive.org/web/20160119000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWindswept%5D+%5BHeath%5D) 3 [Flooded Strand](https://web.archive.org/web/20160119000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlooded%5D+%5BStrand%5D) 1 [Bloodstained Mire](https://web.archive.org/web/20160119000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBloodstained%5D+%5BMire%5D) 2 [Forest](https://web.archive.org/web/20160119000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 2 [Plains](https://web.archive.org/web/20160119000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 1 [Mountain](https://web.archive.org/web/20160119000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 1 [Cinder Glade](https://web.archive.org/web/20160119000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCinder%5D+%5BGlade%5D) 1 [Smoldering Marsh](https://web.archive.org/web/20160119000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSmoldering%5D+%5BMarsh%5D) 1 [Prairie Stream](https://web.archive.org/web/20160119000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPrairie%5D+%5BStream%5D) 1 [Canopy Vista](https://web.archive.org/web/20160119000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCanopy%5D+%5BVista%5D) 
-
-60 Cards 
-
-##### 1 (4)
-
-4 [Expedition Envoy](https://web.archive.org/web/20160119000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BExpedition%5D+%5BEnvoy%5D) 
-
-##### 2 (16)
-
-4 [Sylvan Advocate](https://web.archive.org/web/20160119000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSylvan%5D+%5BAdvocate%5D) 4 [Beastcaller Savant](https://web.archive.org/web/20160119000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBeastcaller%5D+%5BSavant%5D) 3 [Kor Bladewhirl](https://web.archive.org/web/20160119000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKor%5D+%5BBladewhirl%5D) 3 [Skyrider Elf](https://web.archive.org/web/20160119000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkyrider%5D+%5BElf%5D) 2 [Dromoka's Command](https://web.archive.org/web/20160119000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDromoka%5D+%5BCommand%5D) 
-
-##### 3 (3)
-
-1 [Firemantle Mage](https://web.archive.org/web/20160119000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFiremantle%5D+%5BMage%5D) 1 [Lantern Scout](https://web.archive.org/web/20160119000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLantern%5D+%5BScout%5D) 1 [Reckless Bushwhacker](https://web.archive.org/web/20160119000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReckless%5D+%5BBushwhacker%5D) 
-
-##### 4 (7)
-
-3 [Munda, Ambush Leader](https://web.archive.org/web/20160119000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMunda,%5D+%5BAmbush%5D+%5BLeader%5D) 3 [Gideon, Ally of Zendikar](https://web.archive.org/web/20160119000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGideon,%5D+%5BAlly%5D+%5Bof%5D+%5BZendikar%5D) 1 [Drana's Chosen](https://web.archive.org/web/20160119000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDrana%5D+%5BChosen%5D) 
-
-##### 5 (5)
-
-2 [Tajuru Warcaller](https://web.archive.org/web/20160119000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTajuru%5D+%5BWarcaller%5D) 3 [General Tazri](https://web.archive.org/web/20160119000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGeneral%5D+%5BTazri%5D) 
-
-35 Cards 
-
-##### Common (5)
-
-2 [Forest](https://web.archive.org/web/20160119000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 2 [Plains](https://web.archive.org/web/20160119000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 1 [Mountain](https://web.archive.org/web/20160119000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 
-
-##### Uncommon (14)
-
-4 [Expedition Envoy](https://web.archive.org/web/20160119000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BExpedition%5D+%5BEnvoy%5D) 3 [Kor Bladewhirl](https://web.archive.org/web/20160119000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKor%5D+%5BBladewhirl%5D) 3 [Skyrider Elf](https://web.archive.org/web/20160119000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkyrider%5D+%5BElf%5D) 1 [Firemantle Mage](https://web.archive.org/web/20160119000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFiremantle%5D+%5BMage%5D) 1 [Reckless Bushwhacker](https://web.archive.org/web/20160119000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReckless%5D+%5BBushwhacker%5D) 2 [Tajuru Warcaller](https://web.archive.org/web/20160119000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTajuru%5D+%5BWarcaller%5D) 
-
-##### Rare (19)
-
-3 [Munda, Ambush Leader](https://web.archive.org/web/20160119000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMunda,%5D+%5BAmbush%5D+%5BLeader%5D) 4 [Ally Encampment](https://web.archive.org/web/20160119000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAlly%5D+%5BEncampment%5D) 4 [Sylvan Advocate](https://web.archive.org/web/20160119000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSylvan%5D+%5BAdvocate%5D) 4 [Beastcaller Savant](https://web.archive.org/web/20160119000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBeastcaller%5D+%5BSavant%5D) 1 [Lantern Scout](https://web.archive.org/web/20160119000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLantern%5D+%5BScout%5D) 1 [Drana's Chosen](https://web.archive.org/web/20160119000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDrana%5D+%5BChosen%5D) 2 [Dromoka's Command](https://web.archive.org/web/20160119000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDromoka%5D+%5BCommand%5D) 
-
-##### Mythic (22)
-
-4 [Wooded Foothills](https://web.archive.org/web/20160119000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWooded%5D+%5BFoothills%5D) 4 [Windswept Heath](https://web.archive.org/web/20160119000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWindswept%5D+%5BHeath%5D) 3 [Flooded Strand](https://web.archive.org/web/20160119000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlooded%5D+%5BStrand%5D) 1 [Bloodstained Mire](https://web.archive.org/web/20160119000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBloodstained%5D+%5BMire%5D) 1 [Cinder Glade](https://web.archive.org/web/20160119000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCinder%5D+%5BGlade%5D) 1 [Smoldering Marsh](https://web.archive.org/web/20160119000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSmoldering%5D+%5BMarsh%5D) 1 [Prairie Stream](https://web.archive.org/web/20160119000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPrairie%5D+%5BStream%5D) 1 [Canopy Vista](https://web.archive.org/web/20160119000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCanopy%5D+%5BVista%5D) 3 [Gideon, Ally of Zendikar](https://web.archive.org/web/20160119000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGideon,%5D+%5BAlly%5D+%5Bof%5D+%5BZendikar%5D) 3 [General Tazri](https://web.archive.org/web/20160119000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGeneral%5D+%5BTazri%5D) 
-
-60 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Munda%2C+Ambush+Leader)
-
-[Deal Another Hand](https://web.archive.org/web/20160119000000/http://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Cinder+Glade)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Beastcaller+Savant)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Wooded+Foothills)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Skyrider+Elf)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Flooded+Strand)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Ally+Encampment)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Expedition+Envoy)
+<section class="archive-deck" data-deck id="gavin_verheys_five-color_allies">
+<h2>Gavin Verhey's Five-Color Allies</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Planeswalker (3)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGideon,%5D+%5BAlly%5D+%5Bof%5D+%5BZendikar%5D">Gideon, Ally of Zendikar</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Creature (30)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMunda,%5D+%5BAmbush%5D+%5BLeader%5D">Munda, Ambush Leader</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BExpedition%5D+%5BEnvoy%5D">Expedition Envoy</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSylvan%5D+%5BAdvocate%5D">Sylvan Advocate</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBeastcaller%5D+%5BSavant%5D">Beastcaller Savant</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKor%5D+%5BBladewhirl%5D">Kor Bladewhirl</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkyrider%5D+%5BElf%5D">Skyrider Elf</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFiremantle%5D+%5BMage%5D">Firemantle Mage</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLantern%5D+%5BScout%5D">Lantern Scout</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReckless%5D+%5BBushwhacker%5D">Reckless Bushwhacker</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDrana%5D+%5BChosen%5D">Drana's Chosen</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTajuru%5D+%5BWarcaller%5D">Tajuru Warcaller</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGeneral%5D+%5BTazri%5D">General Tazri</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (2)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDromoka%5D+%5BCommand%5D">Dromoka's Command</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (25)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAlly%5D+%5BEncampment%5D">Ally Encampment</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWooded%5D+%5BFoothills%5D">Wooded Foothills</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWindswept%5D+%5BHeath%5D">Windswept Heath</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlooded%5D+%5BStrand%5D">Flooded Strand</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBloodstained%5D+%5BMire%5D">Bloodstained Mire</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D">Forest</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D">Plains</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D">Mountain</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCinder%5D+%5BGlade%5D">Cinder Glade</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSmoldering%5D+%5BMarsh%5D">Smoldering Marsh</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPrairie%5D+%5BStream%5D">Prairie Stream</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCanopy%5D+%5BVista%5D">Canopy Vista</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 Bam! This deck can play all kinds of different game plans.
 
@@ -241,115 +192,67 @@ The four Oaths are a cycle of enchantments that improve your planeswalkers by be
 
 Let's take a look:
 
-#### Gavin Verhey's Five-Color Gatewatch Control
-
-##### 
-
- ![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Planeswalker (13)
-
-1 [Sarkhan Unbroken](https://web.archive.org/web/20160119000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSarkhan%5D+%5BUnbroken%5D) 3 [Gideon, Ally of Zendikar](https://web.archive.org/web/20160119000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGideon,%5D+%5BAlly%5D+%5Bof%5D+%5BZendikar%5D) 2 [Narset Transcendent](https://web.archive.org/web/20160119000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNarset%5D+%5BTranscendent%5D) 2 [Sorin, Solemn Visitor](https://web.archive.org/web/20160119000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSorin,%5D+%5BSolemn%5D+%5BVisitor%5D) 3 [Nissa, Voice of Zendikar](https://web.archive.org/web/20160119000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNissa,%5D+%5BVoice%5D+%5Bof%5D+%5BZendikar%5D) 1 [Chandra, Flamecaller](https://web.archive.org/web/20160119000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChandra,%5D+%5BFlamecaller%5D) 1 [Ugin, the Spirit Dragon](https://web.archive.org/web/20160119000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUgin,%5D+%5Bthe%5D+%5BSpirit%5D+%5BDragon%5D) 
-
-##### Sorcery (6)
-
-4 [Radiant Flames](https://web.archive.org/web/20160119000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRadiant%5D+%5BFlames%5D) 2 [Planar Outburst](https://web.archive.org/web/20160119000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlanar%5D+%5BOutburst%5D) 
-
-##### Instant (4)
-
-4 [Dig Through Time](https://web.archive.org/web/20160119000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDig%5D+%5BThrough%5D+%5BTime%5D) 
-
-##### Enchantment (11)
-
-4 [Oath of Gideon](https://web.archive.org/web/20160119000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOath%5D+%5Bof%5D+%5BGideon%5D) 4 [Oath of Nissa](https://web.archive.org/web/20160119000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOath%5D+%5Bof%5D+%5BNissa%5D) 3 [Oath of Jace](https://web.archive.org/web/20160119000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOath%5D+%5Bof%5D+%5BJace%5D) 
-
-##### Land (26)
-
-4 [Windswept Heath](https://web.archive.org/web/20160119000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWindswept%5D+%5BHeath%5D) 4 [Wooded Foothills](https://web.archive.org/web/20160119000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWooded%5D+%5BFoothills%5D) 4 [Flooded Strand](https://web.archive.org/web/20160119000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlooded%5D+%5BStrand%5D) 1 [Bloodstained Mire](https://web.archive.org/web/20160119000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBloodstained%5D+%5BMire%5D) 2 [Plains](https://web.archive.org/web/20160119000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 1 [Island](https://web.archive.org/web/20160119000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 2 [Forest](https://web.archive.org/web/20160119000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 1 [Mountain](https://web.archive.org/web/20160119000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 1 [Cinder Glade](https://web.archive.org/web/20160119000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCinder%5D+%5BGlade%5D) 2 [Canopy Vista](https://web.archive.org/web/20160119000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCanopy%5D+%5BVista%5D) 1 [Prairie Stream](https://web.archive.org/web/20160119000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPrairie%5D+%5BStream%5D) 1 [Sunken Hollow](https://web.archive.org/web/20160119000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSunken%5D+%5BHollow%5D) 2 [Wandering Fumarole](https://web.archive.org/web/20160119000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWandering%5D+%5BFumarole%5D) 
-
-60 Cards 
-
-##### White (9)
-
-4 [Oath of Gideon](https://web.archive.org/web/20160119000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOath%5D+%5Bof%5D+%5BGideon%5D) 3 [Gideon, Ally of Zendikar](https://web.archive.org/web/20160119000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGideon,%5D+%5BAlly%5D+%5Bof%5D+%5BZendikar%5D) 2 [Planar Outburst](https://web.archive.org/web/20160119000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlanar%5D+%5BOutburst%5D) 
-
-##### Blue (7)
-
-3 [Oath of Jace](https://web.archive.org/web/20160119000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOath%5D+%5Bof%5D+%5BJace%5D) 4 [Dig Through Time](https://web.archive.org/web/20160119000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDig%5D+%5BThrough%5D+%5BTime%5D) 
-
-##### Red (5)
-
-1 [Chandra, Flamecaller](https://web.archive.org/web/20160119000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChandra,%5D+%5BFlamecaller%5D) 4 [Radiant Flames](https://web.archive.org/web/20160119000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRadiant%5D+%5BFlames%5D) 
-
-##### Green (7)
-
-4 [Oath of Nissa](https://web.archive.org/web/20160119000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOath%5D+%5Bof%5D+%5BNissa%5D) 3 [Nissa, Voice of Zendikar](https://web.archive.org/web/20160119000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNissa,%5D+%5BVoice%5D+%5Bof%5D+%5BZendikar%5D) 
-
-##### Multi colored (5)
-
-1 [Sarkhan Unbroken](https://web.archive.org/web/20160119000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSarkhan%5D+%5BUnbroken%5D) 2 [Narset Transcendent](https://web.archive.org/web/20160119000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNarset%5D+%5BTranscendent%5D) 2 [Sorin, Solemn Visitor](https://web.archive.org/web/20160119000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSorin,%5D+%5BSolemn%5D+%5BVisitor%5D) 
-
-##### Colorless (27)
-
-4 [Windswept Heath](https://web.archive.org/web/20160119000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWindswept%5D+%5BHeath%5D) 4 [Wooded Foothills](https://web.archive.org/web/20160119000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWooded%5D+%5BFoothills%5D) 4 [Flooded Strand](https://web.archive.org/web/20160119000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlooded%5D+%5BStrand%5D) 1 [Bloodstained Mire](https://web.archive.org/web/20160119000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBloodstained%5D+%5BMire%5D) 2 [Plains](https://web.archive.org/web/20160119000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 1 [Island](https://web.archive.org/web/20160119000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 2 [Forest](https://web.archive.org/web/20160119000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 1 [Mountain](https://web.archive.org/web/20160119000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 1 [Cinder Glade](https://web.archive.org/web/20160119000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCinder%5D+%5BGlade%5D) 2 [Canopy Vista](https://web.archive.org/web/20160119000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCanopy%5D+%5BVista%5D) 1 [Prairie Stream](https://web.archive.org/web/20160119000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPrairie%5D+%5BStream%5D) 1 [Sunken Hollow](https://web.archive.org/web/20160119000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSunken%5D+%5BHollow%5D) 2 [Wandering Fumarole](https://web.archive.org/web/20160119000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWandering%5D+%5BFumarole%5D) 1 [Ugin, the Spirit Dragon](https://web.archive.org/web/20160119000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUgin,%5D+%5Bthe%5D+%5BSpirit%5D+%5BDragon%5D) 
-
-60 Cards 
-
-##### 1 (4)
-
-4 [Oath of Nissa](https://web.archive.org/web/20160119000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOath%5D+%5Bof%5D+%5BNissa%5D) 
-
-##### 3 (14)
-
-4 [Oath of Gideon](https://web.archive.org/web/20160119000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOath%5D+%5Bof%5D+%5BGideon%5D) 3 [Oath of Jace](https://web.archive.org/web/20160119000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOath%5D+%5Bof%5D+%5BJace%5D) 3 [Nissa, Voice of Zendikar](https://web.archive.org/web/20160119000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNissa,%5D+%5BVoice%5D+%5Bof%5D+%5BZendikar%5D) 4 [Radiant Flames](https://web.archive.org/web/20160119000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRadiant%5D+%5BFlames%5D) 
-
-##### 4 (7)
-
-3 [Gideon, Ally of Zendikar](https://web.archive.org/web/20160119000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGideon,%5D+%5BAlly%5D+%5Bof%5D+%5BZendikar%5D) 2 [Narset Transcendent](https://web.archive.org/web/20160119000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNarset%5D+%5BTranscendent%5D) 2 [Sorin, Solemn Visitor](https://web.archive.org/web/20160119000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSorin,%5D+%5BSolemn%5D+%5BVisitor%5D) 
-
-##### 5 (3)
-
-1 [Sarkhan Unbroken](https://web.archive.org/web/20160119000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSarkhan%5D+%5BUnbroken%5D) 2 [Planar Outburst](https://web.archive.org/web/20160119000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlanar%5D+%5BOutburst%5D) 
-
-##### 6 (1)
-
-1 [Chandra, Flamecaller](https://web.archive.org/web/20160119000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChandra,%5D+%5BFlamecaller%5D) 
-
-##### 8 (5)
-
-1 [Ugin, the Spirit Dragon](https://web.archive.org/web/20160119000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUgin,%5D+%5Bthe%5D+%5BSpirit%5D+%5BDragon%5D) 4 [Dig Through Time](https://web.archive.org/web/20160119000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDig%5D+%5BThrough%5D+%5BTime%5D) 
-
-34 Cards 
-
-##### Common (6)
-
-2 [Plains](https://web.archive.org/web/20160119000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 1 [Island](https://web.archive.org/web/20160119000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 2 [Forest](https://web.archive.org/web/20160119000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 1 [Mountain](https://web.archive.org/web/20160119000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 
-
-##### Rare (23)
-
-2 [Wandering Fumarole](https://web.archive.org/web/20160119000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWandering%5D+%5BFumarole%5D) 4 [Oath of Gideon](https://web.archive.org/web/20160119000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOath%5D+%5Bof%5D+%5BGideon%5D) 4 [Oath of Nissa](https://web.archive.org/web/20160119000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOath%5D+%5Bof%5D+%5BNissa%5D) 3 [Oath of Jace](https://web.archive.org/web/20160119000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOath%5D+%5Bof%5D+%5BJace%5D) 4 [Radiant Flames](https://web.archive.org/web/20160119000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRadiant%5D+%5BFlames%5D) 2 [Planar Outburst](https://web.archive.org/web/20160119000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlanar%5D+%5BOutburst%5D) 4 [Dig Through Time](https://web.archive.org/web/20160119000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDig%5D+%5BThrough%5D+%5BTime%5D) 
-
-##### Mythic (31)
-
-1 [Sarkhan Unbroken](https://web.archive.org/web/20160119000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSarkhan%5D+%5BUnbroken%5D) 4 [Windswept Heath](https://web.archive.org/web/20160119000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWindswept%5D+%5BHeath%5D) 4 [Wooded Foothills](https://web.archive.org/web/20160119000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWooded%5D+%5BFoothills%5D) 4 [Flooded Strand](https://web.archive.org/web/20160119000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlooded%5D+%5BStrand%5D) 1 [Bloodstained Mire](https://web.archive.org/web/20160119000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBloodstained%5D+%5BMire%5D) 1 [Cinder Glade](https://web.archive.org/web/20160119000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCinder%5D+%5BGlade%5D) 2 [Canopy Vista](https://web.archive.org/web/20160119000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCanopy%5D+%5BVista%5D) 1 [Prairie Stream](https://web.archive.org/web/20160119000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPrairie%5D+%5BStream%5D) 1 [Sunken Hollow](https://web.archive.org/web/20160119000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSunken%5D+%5BHollow%5D) 3 [Gideon, Ally of Zendikar](https://web.archive.org/web/20160119000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGideon,%5D+%5BAlly%5D+%5Bof%5D+%5BZendikar%5D) 2 [Narset Transcendent](https://web.archive.org/web/20160119000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNarset%5D+%5BTranscendent%5D) 2 [Sorin, Solemn Visitor](https://web.archive.org/web/20160119000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSorin,%5D+%5BSolemn%5D+%5BVisitor%5D) 3 [Nissa, Voice of Zendikar](https://web.archive.org/web/20160119000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNissa,%5D+%5BVoice%5D+%5Bof%5D+%5BZendikar%5D) 1 [Chandra, Flamecaller](https://web.archive.org/web/20160119000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChandra,%5D+%5BFlamecaller%5D) 1 [Ugin, the Spirit Dragon](https://web.archive.org/web/20160119000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUgin,%5D+%5Bthe%5D+%5BSpirit%5D+%5BDragon%5D) 
-
-60 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Sarkhan+Unbroken)
-
-[Deal Another Hand](https://web.archive.org/web/20160119000000/http://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Sorin%2C+Solemn+Visitor)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Planar+Outburst)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Wooded+Foothills)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Nissa%2C+Voice+of+Zendikar)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Oath+of+Gideon)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Narset+Transcendent)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Cinder+Glade)
+<section class="archive-deck" data-deck id="gavin_verheys_five-color_gatewatch_control">
+<h2>Gavin Verhey's Five-Color Gatewatch Control</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Planeswalker (13)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSarkhan%5D+%5BUnbroken%5D">Sarkhan Unbroken</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGideon,%5D+%5BAlly%5D+%5Bof%5D+%5BZendikar%5D">Gideon, Ally of Zendikar</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNarset%5D+%5BTranscendent%5D">Narset Transcendent</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSorin,%5D+%5BSolemn%5D+%5BVisitor%5D">Sorin, Solemn Visitor</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNissa,%5D+%5BVoice%5D+%5Bof%5D+%5BZendikar%5D">Nissa, Voice of Zendikar</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChandra,%5D+%5BFlamecaller%5D">Chandra, Flamecaller</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUgin,%5D+%5Bthe%5D+%5BSpirit%5D+%5BDragon%5D">Ugin, the Spirit Dragon</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (6)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRadiant%5D+%5BFlames%5D">Radiant Flames</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlanar%5D+%5BOutburst%5D">Planar Outburst</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDig%5D+%5BThrough%5D+%5BTime%5D">Dig Through Time</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (11)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOath%5D+%5Bof%5D+%5BGideon%5D">Oath of Gideon</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOath%5D+%5Bof%5D+%5BNissa%5D">Oath of Nissa</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOath%5D+%5Bof%5D+%5BJace%5D">Oath of Jace</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (26)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWindswept%5D+%5BHeath%5D">Windswept Heath</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWooded%5D+%5BFoothills%5D">Wooded Foothills</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlooded%5D+%5BStrand%5D">Flooded Strand</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBloodstained%5D+%5BMire%5D">Bloodstained Mire</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D">Plains</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D">Island</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D">Forest</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D">Mountain</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCinder%5D+%5BGlade%5D">Cinder Glade</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCanopy%5D+%5BVista%5D">Canopy Vista</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPrairie%5D+%5BStream%5D">Prairie Stream</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSunken%5D+%5BHollow%5D">Sunken Hollow</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWandering%5D+%5BFumarole%5D">Wandering Fumarole</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 Playing all five colors of planeswalkers is a cinch thanks to [Oath of Nissa](https://web.archive.org/web/20160119000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Oath+of+Nissa), letting people into the Gatewatch easy-peasy. Sorin and Sarkhan might not be Gatewatch members—but hey, they can get in the club too, thanks to Nissa! There's no Jace; I considered [Jace, Vryn's Prodigy](https://web.archive.org/web/20160119000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jace%2C+Vryn%27s+Prodigy), but decided I'd rather make removal spells weak in my opponent's hand and not give them a vital target to take out—but there *is* his Oath. That counts, right?
 

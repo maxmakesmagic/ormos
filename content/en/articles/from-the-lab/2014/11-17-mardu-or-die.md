@@ -100,99 +100,54 @@ I like a lot of redundancy in my combo decks, so I've added [Hellraiser Goblin](
 
 There's not really a substitute for [Breath of Fury](https://web.archive.org/web/20141117000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Breath+of+Fury), so I added [Enlightened Tutor](https://web.archive.org/web/20141117000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Enlightened+Tutor) to search for it instead. The Tutor can also get [Bedlam](https://web.archive.org/web/20141117000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bedlam), [Mardu Ascendancy](https://web.archive.org/web/20141117000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mardu+Ascendancy), or the singleton [Fervor](https://web.archive.org/web/20141117000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fervor) I added in just for this purpose.
 
-#### Breath of Ascendancy
-
-##### 
-
-[![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)](https://web.archive.org/web/20141117000000/http://magic.wizards.com/en/decklist/deck-list-1c3b169a6efd23d53a70c0daa0468c44?n=Breath%20of%20Ascendancy)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (15)
-
-4 [Goblin Rabblemaster](https://web.archive.org/web/20141117000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Goblin]+[Rabblemaster]) 4 [Brimaz, King of Oreskos](https://web.archive.org/web/20141117000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Brimaz,]+[King]+[of]+[Oreskos]) 4 [Lightning Mauler](https://web.archive.org/web/20141117000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Lightning]+[Mauler]) 3 [Hellraiser Goblin](https://web.archive.org/web/20141117000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Hellraiser]+[Goblin]) 
-
-##### Instant (8)
-
-4 [Order // Chaos](https://web.archive.org/web/20141117000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Order]+[&]+[Chaos]) 4 [Enlightened Tutor](https://web.archive.org/web/20141117000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Enlightened]+[Tutor]) 
-
-##### Enchantment (13)
-
-4 [Mardu Ascendancy](https://web.archive.org/web/20141117000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mardu]+[Ascendancy]) 4 [Breath of Fury](https://web.archive.org/web/20141117000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Breath]+[of]+[Fury]) 4 [Bedlam](https://web.archive.org/web/20141117000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Bedlam]) 1 [Fervor](https://web.archive.org/web/20141117000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Fervor]) 
-
-##### Land (24)
-
-4 [Nomad Outpost](https://web.archive.org/web/20141117000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Nomad]+[Outpost]) 4 [Sacred Foundry](https://web.archive.org/web/20141117000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sacred]+[Foundry]) 2 [Rugged Prairie](https://web.archive.org/web/20141117000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Rugged]+[Prairie]) 2 [Dragonskull Summit](https://web.archive.org/web/20141117000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dragonskull]+[Summit]) 4 [Blood Crypt](https://web.archive.org/web/20141117000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Blood]+[Crypt]) 5 [Mountain](https://web.archive.org/web/20141117000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mountain]) 2 [Clifftop Retreat](https://web.archive.org/web/20141117000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Clifftop]+[Retreat]) 1 [Plains](https://web.archive.org/web/20141117000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Plains]) 
-
-60 Cards 
-
-##### White (12)
-
-4 [Order // Chaos](https://web.archive.org/web/20141117000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Order]+[&]+[Chaos]) 4 [Brimaz, King of Oreskos](https://web.archive.org/web/20141117000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Brimaz,]+[King]+[of]+[Oreskos]) 4 [Enlightened Tutor](https://web.archive.org/web/20141117000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Enlightened]+[Tutor]) 
-
-##### Red (20)
-
-4 [Breath of Fury](https://web.archive.org/web/20141117000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Breath]+[of]+[Fury]) 4 [Bedlam](https://web.archive.org/web/20141117000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Bedlam]) 4 [Goblin Rabblemaster](https://web.archive.org/web/20141117000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Goblin]+[Rabblemaster]) 4 [Lightning Mauler](https://web.archive.org/web/20141117000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Lightning]+[Mauler]) 3 [Hellraiser Goblin](https://web.archive.org/web/20141117000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Hellraiser]+[Goblin]) 1 [Fervor](https://web.archive.org/web/20141117000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Fervor]) 
-
-##### Multi colored (4)
-
-4 [Mardu Ascendancy](https://web.archive.org/web/20141117000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mardu]+[Ascendancy]) 
-
-##### Colorless (24)
-
-4 [Nomad Outpost](https://web.archive.org/web/20141117000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Nomad]+[Outpost]) 4 [Sacred Foundry](https://web.archive.org/web/20141117000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sacred]+[Foundry]) 2 [Rugged Prairie](https://web.archive.org/web/20141117000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Rugged]+[Prairie]) 2 [Dragonskull Summit](https://web.archive.org/web/20141117000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dragonskull]+[Summit]) 4 [Blood Crypt](https://web.archive.org/web/20141117000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Blood]+[Crypt]) 5 [Mountain](https://web.archive.org/web/20141117000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mountain]) 2 [Clifftop Retreat](https://web.archive.org/web/20141117000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Clifftop]+[Retreat]) 1 [Plains](https://web.archive.org/web/20141117000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Plains]) 
-
-60 Cards 
-
-##### 1 (4)
-
-4 [Enlightened Tutor](https://web.archive.org/web/20141117000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Enlightened]+[Tutor]) 
-
-##### 2 (4)
-
-4 [Lightning Mauler](https://web.archive.org/web/20141117000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Lightning]+[Mauler]) 
-
-##### 3 (16)
-
-4 [Mardu Ascendancy](https://web.archive.org/web/20141117000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mardu]+[Ascendancy]) 4 [Goblin Rabblemaster](https://web.archive.org/web/20141117000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Goblin]+[Rabblemaster]) 4 [Brimaz, King of Oreskos](https://web.archive.org/web/20141117000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Brimaz,]+[King]+[of]+[Oreskos]) 3 [Hellraiser Goblin](https://web.archive.org/web/20141117000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Hellraiser]+[Goblin]) 1 [Fervor](https://web.archive.org/web/20141117000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Fervor]) 
-
-##### 4 (12)
-
-4 [Breath of Fury](https://web.archive.org/web/20141117000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Breath]+[of]+[Fury]) 4 [Order // Chaos](https://web.archive.org/web/20141117000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Order]+[&]+[Chaos]) 4 [Bedlam](https://web.archive.org/web/20141117000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Bedlam]) 
-
-36 Cards 
-
-##### Common (6)
-
-5 [Mountain](https://web.archive.org/web/20141117000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mountain]) 1 [Plains](https://web.archive.org/web/20141117000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Plains]) 
-
-##### Uncommon (19)
-
-4 [Order // Chaos](https://web.archive.org/web/20141117000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Order]+[&]+[Chaos]) 4 [Nomad Outpost](https://web.archive.org/web/20141117000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Nomad]+[Outpost]) 4 [Lightning Mauler](https://web.archive.org/web/20141117000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Lightning]+[Mauler]) 3 [Hellraiser Goblin](https://web.archive.org/web/20141117000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Hellraiser]+[Goblin]) 4 [Enlightened Tutor](https://web.archive.org/web/20141117000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Enlightened]+[Tutor]) 
-
-##### Rare (31)
-
-4 [Mardu Ascendancy](https://web.archive.org/web/20141117000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mardu]+[Ascendancy]) 4 [Breath of Fury](https://web.archive.org/web/20141117000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Breath]+[of]+[Fury]) 4 [Bedlam](https://web.archive.org/web/20141117000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Bedlam]) 4 [Goblin Rabblemaster](https://web.archive.org/web/20141117000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Goblin]+[Rabblemaster]) 4 [Sacred Foundry](https://web.archive.org/web/20141117000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sacred]+[Foundry]) 2 [Rugged Prairie](https://web.archive.org/web/20141117000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Rugged]+[Prairie]) 2 [Dragonskull Summit](https://web.archive.org/web/20141117000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dragonskull]+[Summit]) 4 [Blood Crypt](https://web.archive.org/web/20141117000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Blood]+[Crypt]) 2 [Clifftop Retreat](https://web.archive.org/web/20141117000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Clifftop]+[Retreat]) 1 [Fervor](https://web.archive.org/web/20141117000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Fervor]) 
-
-##### Mythic (4)
-
-4 [Brimaz, King of Oreskos](https://web.archive.org/web/20141117000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Brimaz,]+[King]+[of]+[Oreskos]) 
-
-60 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mardu+Ascendancy) 
-
-[Deal Another Hand](https://web.archive.org/web/20141117000000/http://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Clifftop+Retreat)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Rugged+Prairie)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Enlightened+Tutor)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Hellraiser+Goblin)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Blood+Crypt)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Sacred+Foundry)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Sacred+Foundry)
+<section class="archive-deck" data-deck id="breath_of_ascendancy">
+<h2>Breath of Ascendancy</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (15)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Goblin]+[Rabblemaster]">Goblin Rabblemaster</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Brimaz,]+[King]+[of]+[Oreskos]">Brimaz, King of Oreskos</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Lightning]+[Mauler]">Lightning Mauler</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Hellraiser]+[Goblin]">Hellraiser Goblin</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (8)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Order]+[&amp;]+[Chaos]">Order // Chaos</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Enlightened]+[Tutor]">Enlightened Tutor</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (13)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mardu]+[Ascendancy]">Mardu Ascendancy</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Breath]+[of]+[Fury]">Breath of Fury</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Bedlam]">Bedlam</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Fervor]">Fervor</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (24)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Nomad]+[Outpost]">Nomad Outpost</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sacred]+[Foundry]">Sacred Foundry</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Rugged]+[Prairie]">Rugged Prairie</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dragonskull]+[Summit]">Dragonskull Summit</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Blood]+[Crypt]">Blood Crypt</a></li>
+<li data-quantity="5"><span class="archive-deck-quantity">5</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mountain]">Mountain</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Clifftop]+[Retreat]">Clifftop Retreat</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Plains]">Plains</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 # Smashing More Than Helms
 
@@ -216,99 +171,60 @@ Of course, Zurgo isn't the only creature that can wield the power of [Worldslaye
 
 To make sure your opponent doesn't murder you before you slay the world, I've included [Path to Exile](https://web.archive.org/web/20141117000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Path+to+Exile) as a strong defensive measure. It can also be used offensively if your opponent has only one creature to block with. Finally, it seems that many of the key cards in this deck require five mana to cast. To help you get there sooner, I've added in [Boros Signet](https://web.archive.org/web/20141117000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Boros+Signet) and [Orzhov Signet](https://web.archive.org/web/20141117000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Orzhov+Signet). They can be cast as soon as turn two, and if cast later have a net cost of only one mana since you can activate them right away.
 
-#### Zurgo Worldsmasher
-
-##### 
-
-[![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)](https://web.archive.org/web/20141117000000/http://magic.wizards.com/en/decklist/deck-list-2981f27f09533cb7714570e39dab8bfa?n=Zurgo%20Worldsmasher)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (15)
-
-4 [Zurgo Helmsmasher](https://web.archive.org/web/20141117000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Zurgo]+[Helmsmasher]) 4 [Stoneforge Mystic](https://web.archive.org/web/20141117000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Stoneforge]+[Mystic]) 3 [Stonehewer Giant](https://web.archive.org/web/20141117000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Stonehewer]+[Giant]) 4 [Tajic, Blade of the Legion](https://web.archive.org/web/20141117000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Tajic,]+[Blade]+[of]+[the]+[Legion]) 
-
-##### Sorcery (4)
-
-4 [Steelshaper's Gift](https://web.archive.org/web/20141117000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Steelshaper]+[Gift]) 
-
-##### Instant (4)
-
-4 [Path to Exile](https://web.archive.org/web/20141117000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Path]+[to]+[Exile]) 
-
-##### Artifact (13)
-
-2 [Worldslayer](https://web.archive.org/web/20141117000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Worldslayer]) 2 [Prowler's Helm](https://web.archive.org/web/20141117000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Prowler]+[Helm]) 1 [Swiftfoot Boots](https://web.archive.org/web/20141117000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Swiftfoot]+[Boots]) 4 [Boros Signet](https://web.archive.org/web/20141117000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Boros]+[Signet]) 4 [Orzhov Signet](https://web.archive.org/web/20141117000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Orzhov]+[Signet]) 
-
-##### Land (24)
-
-4 [Nomad Outpost](https://web.archive.org/web/20141117000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Nomad]+[Outpost]) 3 [Sacred Foundry](https://web.archive.org/web/20141117000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sacred]+[Foundry]) 3 [Godless Shrine](https://web.archive.org/web/20141117000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Godless]+[Shrine]) 1 [Mountain](https://web.archive.org/web/20141117000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mountain]) 1 [Swamp](https://web.archive.org/web/20141117000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Swamp]) 4 [Marsh Flats](https://web.archive.org/web/20141117000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Marsh]+[Flats]) 4 [Arid Mesa](https://web.archive.org/web/20141117000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Arid]+[Mesa]) 4 [Plains](https://web.archive.org/web/20141117000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Plains]) 
-
-60 Cards 
-
-##### White (15)
-
-4 [Stoneforge Mystic](https://web.archive.org/web/20141117000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Stoneforge]+[Mystic]) 4 [Steelshaper's Gift](https://web.archive.org/web/20141117000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Steelshaper]+[Gift]) 3 [Stonehewer Giant](https://web.archive.org/web/20141117000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Stonehewer]+[Giant]) 4 [Path to Exile](https://web.archive.org/web/20141117000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Path]+[to]+[Exile]) 
-
-##### Multi colored (8)
-
-4 [Zurgo Helmsmasher](https://web.archive.org/web/20141117000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Zurgo]+[Helmsmasher]) 4 [Tajic, Blade of the Legion](https://web.archive.org/web/20141117000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Tajic,]+[Blade]+[of]+[the]+[Legion]) 
-
-##### Colorless (37)
-
-2 [Worldslayer](https://web.archive.org/web/20141117000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Worldslayer]) 2 [Prowler's Helm](https://web.archive.org/web/20141117000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Prowler]+[Helm]) 1 [Swiftfoot Boots](https://web.archive.org/web/20141117000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Swiftfoot]+[Boots]) 4 [Boros Signet](https://web.archive.org/web/20141117000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Boros]+[Signet]) 4 [Orzhov Signet](https://web.archive.org/web/20141117000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Orzhov]+[Signet]) 4 [Nomad Outpost](https://web.archive.org/web/20141117000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Nomad]+[Outpost]) 3 [Sacred Foundry](https://web.archive.org/web/20141117000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sacred]+[Foundry]) 3 [Godless Shrine](https://web.archive.org/web/20141117000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Godless]+[Shrine]) 1 [Mountain](https://web.archive.org/web/20141117000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mountain]) 1 [Swamp](https://web.archive.org/web/20141117000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Swamp]) 4 [Marsh Flats](https://web.archive.org/web/20141117000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Marsh]+[Flats]) 4 [Arid Mesa](https://web.archive.org/web/20141117000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Arid]+[Mesa]) 4 [Plains](https://web.archive.org/web/20141117000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Plains]) 
-
-60 Cards 
-
-##### 1 (8)
-
-4 [Steelshaper's Gift](https://web.archive.org/web/20141117000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Steelshaper]+[Gift]) 4 [Path to Exile](https://web.archive.org/web/20141117000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Path]+[to]+[Exile]) 
-
-##### 2 (15)
-
-4 [Stoneforge Mystic](https://web.archive.org/web/20141117000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Stoneforge]+[Mystic]) 2 [Prowler's Helm](https://web.archive.org/web/20141117000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Prowler]+[Helm]) 1 [Swiftfoot Boots](https://web.archive.org/web/20141117000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Swiftfoot]+[Boots]) 4 [Boros Signet](https://web.archive.org/web/20141117000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Boros]+[Signet]) 4 [Orzhov Signet](https://web.archive.org/web/20141117000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Orzhov]+[Signet]) 
-
-##### 4 (4)
-
-4 [Tajic, Blade of the Legion](https://web.archive.org/web/20141117000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Tajic,]+[Blade]+[of]+[the]+[Legion]) 
-
-##### 5 (9)
-
-4 [Zurgo Helmsmasher](https://web.archive.org/web/20141117000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Zurgo]+[Helmsmasher]) 2 [Worldslayer](https://web.archive.org/web/20141117000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Worldslayer]) 3 [Stonehewer Giant](https://web.archive.org/web/20141117000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Stonehewer]+[Giant]) 
-
-36 Cards 
-
-##### Common (14)
-
-4 [Boros Signet](https://web.archive.org/web/20141117000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Boros]+[Signet]) 4 [Orzhov Signet](https://web.archive.org/web/20141117000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Orzhov]+[Signet]) 1 [Mountain](https://web.archive.org/web/20141117000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mountain]) 1 [Swamp](https://web.archive.org/web/20141117000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Swamp]) 4 [Plains](https://web.archive.org/web/20141117000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Plains]) 
-
-##### Uncommon (15)
-
-4 [Steelshaper's Gift](https://web.archive.org/web/20141117000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Steelshaper]+[Gift]) 2 [Prowler's Helm](https://web.archive.org/web/20141117000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Prowler]+[Helm]) 4 [Path to Exile](https://web.archive.org/web/20141117000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Path]+[to]+[Exile]) 1 [Swiftfoot Boots](https://web.archive.org/web/20141117000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Swiftfoot]+[Boots]) 4 [Nomad Outpost](https://web.archive.org/web/20141117000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Nomad]+[Outpost]) 
-
-##### Rare (27)
-
-2 [Worldslayer](https://web.archive.org/web/20141117000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Worldslayer]) 4 [Stoneforge Mystic](https://web.archive.org/web/20141117000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Stoneforge]+[Mystic]) 3 [Stonehewer Giant](https://web.archive.org/web/20141117000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Stonehewer]+[Giant]) 4 [Tajic, Blade of the Legion](https://web.archive.org/web/20141117000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Tajic,]+[Blade]+[of]+[the]+[Legion]) 3 [Sacred Foundry](https://web.archive.org/web/20141117000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sacred]+[Foundry]) 3 [Godless Shrine](https://web.archive.org/web/20141117000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Godless]+[Shrine]) 4 [Marsh Flats](https://web.archive.org/web/20141117000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Marsh]+[Flats]) 4 [Arid Mesa](https://web.archive.org/web/20141117000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Arid]+[Mesa]) 
-
-##### Mythic (4)
-
-4 [Zurgo Helmsmasher](https://web.archive.org/web/20141117000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Zurgo]+[Helmsmasher]) 
-
-60 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Zurgo+Helmsmasher) 
-
-[Deal Another Hand](https://web.archive.org/web/20141117000000/http://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Marsh+Flats)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Godless+Shrine)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Stonehewer+Giant)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Plains)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Plains)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Zurgo+Helmsmasher)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Plains)
+<section class="archive-deck" data-deck id="zurgo_worldsmasher">
+<h2>Zurgo Worldsmasher</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (15)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Zurgo]+[Helmsmasher]">Zurgo Helmsmasher</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Stoneforge]+[Mystic]">Stoneforge Mystic</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Stonehewer]+[Giant]">Stonehewer Giant</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Tajic,]+[Blade]+[of]+[the]+[Legion]">Tajic, Blade of the Legion</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Steelshaper]+[Gift]">Steelshaper's Gift</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Path]+[to]+[Exile]">Path to Exile</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (13)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Worldslayer]">Worldslayer</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Prowler]+[Helm]">Prowler's Helm</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Swiftfoot]+[Boots]">Swiftfoot Boots</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Boros]+[Signet]">Boros Signet</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Orzhov]+[Signet]">Orzhov Signet</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (24)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Nomad]+[Outpost]">Nomad Outpost</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sacred]+[Foundry]">Sacred Foundry</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Godless]+[Shrine]">Godless Shrine</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mountain]">Mountain</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Swamp]">Swamp</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Marsh]+[Flats]">Marsh Flats</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Arid]+[Mesa]">Arid Mesa</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Plains]">Plains</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 # A Wild Contest Has Appeared!
 

@@ -66,112 +66,75 @@ Adrian Throop won a Pro Tour Qualifier at [Giga Bytes in Marietta, Georgia](http
 
 There are definitely some important updates to the deck to react the current Modern metagame. [Loxodon Smiter](https://web.archive.org/web/20140826000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Loxodon+Smiter) is great against [Liliana of the Veil](https://web.archive.org/web/20140826000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Liliana+of+the+Veil), [Kessig Wolf Run](https://web.archive.org/web/20140826000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kessig+Wolf+Run) is a potent land to get with [Knight of the Reliquary](https://web.archive.org/web/20140826000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Knight+of+the+Reliquary), and the sideboard contains many potent responses to popular Modern decks. [Thalia, Guardian of Thraben](https://web.archive.org/web/20140826000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thalia%2C+Guardian+of+Thraben) shuts down Storm decks while [Stony Silence](https://web.archive.org/web/20140826000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stony+Silence) puts a hurt on Affinity decks. [Aven Mindcensor](https://web.archive.org/web/20140826000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aven+Mindcensor) and [Grafdigger's Cage](https://web.archive.org/web/20140826000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grafdigger%27s+Cage) are great against [Birthing Pod](https://web.archive.org/web/20140826000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Birthing+Pod) strategies, while [Kor Firewalker](https://web.archive.org/web/20140826000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kor+Firewalker) makes life very difficult for a burn deck. A pile of efficient creatures and removal spells backed by a few hate cards for nearly every archetype in Modern provided Adrian with an invitation to Pro Tour *Khans of Tarkir*. Congrats Adrian!
 
-#### Adrian Throop's Naya Midrange
-
-##### 
-
-[![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)](https://web.archive.org/web/20140826000000/http://magic.wizards.com/en/decklist/deck-list-e5dd9ca7c07f268aeb4995286cac0e50.txt?n=Adrian%20Throop%27s%20Naya%20Midrange)
-
-[Decklist](#none)[Stats](#none)[Sample Hand](#none)
-
-Sort by: 
-
-##### Planeswalker (2)
-
-2 [Ajani Vengeant](https://web.archive.org/web/20140826000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Ajani%2BVengeant)
-
-##### Creature (26)
-
-4 [Wild Nacatl](https://web.archive.org/web/20140826000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Wild%2BNacatl)4 [Noble Hierarch](https://web.archive.org/web/20140826000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Noble%2BHierarch)1 [Birds of Paradise](https://web.archive.org/web/20140826000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Birds%2Bof%2BParadise)3 [Tarmogoyf](https://web.archive.org/web/20140826000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Tarmogoyf)3 [Scavenging Ooze](https://web.archive.org/web/20140826000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Scavenging%2BOoze)4 [Qasali Pridemage](https://web.archive.org/web/20140826000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Qasali%2BPridemage)3 [Loxodon Smiter](https://web.archive.org/web/20140826000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Loxodon%2BSmiter)4 [Knight of the Reliquary](https://web.archive.org/web/20140826000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Knight%2Bof%2Bthe%2BReliquary)
-
-##### Instant (10)
-
-4 [Lightning Bolt](https://web.archive.org/web/20140826000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Lightning%2BBolt)4 [Path to Exile](https://web.archive.org/web/20140826000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Path%2Bto%2BExile)2 [Lightning Helix](https://web.archive.org/web/20140826000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Lightning%2BHelix)
-
-##### Land (19)
-
-2 [Forest](https://web.archive.org/web/20140826000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Forest)1 [Plains](https://web.archive.org/web/20140826000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Plains)2 [Stomping Ground](https://web.archive.org/web/20140826000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Stomping%2BGround)2 [Temple Garden](https://web.archive.org/web/20140826000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Temple%2BGarden)1 [Sacred Foundry](https://web.archive.org/web/20140826000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Sacred%2BFoundry)4 [Misty Rainforest](https://web.archive.org/web/20140826000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Misty%2BRainforest)4 [Arid Mesa](https://web.archive.org/web/20140826000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Arid%2BMesa)1 [Marsh Flats](https://web.archive.org/web/20140826000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Marsh%2BFlats)1 [Horizon Canopy](https://web.archive.org/web/20140826000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Horizon%2BCanopy)1 [Kessig Wolf Run](https://web.archive.org/web/20140826000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Kessig%2BWolf%2BRun)
-
-##### Other (3)
-
-3 Verdant Catacomb
-
-60 Cards
-
-##### Sideboard (15)
-
-3 [Blood Moon](https://web.archive.org/web/20140826000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Blood%2BMoon)3 [Thalia, Guardian of Thraben](https://web.archive.org/web/20140826000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Thalia%252C%2BGuardian%2Bof%2BThraben)2 [Stony Silence](https://web.archive.org/web/20140826000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Stony%2BSilence)2 [Aven Mindcensor](https://web.archive.org/web/20140826000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Aven%2BMindcensor)1 [Thrun, the Last Troll](https://web.archive.org/web/20140826000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Thrun%252C%2Bthe%2BLast%2BTroll)3 [Kor Firewalker](https://web.archive.org/web/20140826000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Kor%2BFirewalker)1 [Grafdigger's Cage](https://web.archive.org/web/20140826000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Grafdigger%2527s%2BCage)
-
-##### White (14)
-
-4 [Path to Exile](https://web.archive.org/web/20140826000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Path%2Bto%2BExile)3 [Thalia, Guardian of Thraben](https://web.archive.org/web/20140826000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Thalia%252C%2BGuardian%2Bof%2BThraben)2 [Stony Silence](https://web.archive.org/web/20140826000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Stony%2BSilence)2 [Aven Mindcensor](https://web.archive.org/web/20140826000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Aven%2BMindcensor)3 [Kor Firewalker](https://web.archive.org/web/20140826000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Kor%2BFirewalker)
-
-##### Red (7)
-
-4 [Lightning Bolt](https://web.archive.org/web/20140826000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Lightning%2BBolt)3 [Blood Moon](https://web.archive.org/web/20140826000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Blood%2BMoon)
-
-##### Green (16)
-
-4 [Wild Nacatl](https://web.archive.org/web/20140826000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Wild%2BNacatl)4 [Noble Hierarch](https://web.archive.org/web/20140826000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Noble%2BHierarch)1 [Birds of Paradise](https://web.archive.org/web/20140826000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Birds%2Bof%2BParadise)3 [Tarmogoyf](https://web.archive.org/web/20140826000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Tarmogoyf)3 [Scavenging Ooze](https://web.archive.org/web/20140826000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Scavenging%2BOoze)1 [Thrun, the Last Troll](https://web.archive.org/web/20140826000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Thrun%252C%2Bthe%2BLast%2BTroll)
-
-##### Multi colored (15)
-
-4 [Qasali Pridemage](https://web.archive.org/web/20140826000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Qasali%2BPridemage)3 [Loxodon Smiter](https://web.archive.org/web/20140826000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Loxodon%2BSmiter)4 [Knight of the Reliquary](https://web.archive.org/web/20140826000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Knight%2Bof%2Bthe%2BReliquary)2 [Ajani Vengeant](https://web.archive.org/web/20140826000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Ajani%2BVengeant)2 [Lightning Helix](https://web.archive.org/web/20140826000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Lightning%2BHelix)
-
-##### Colorless (23)
-
-2 [Forest](https://web.archive.org/web/20140826000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Forest)1 [Plains](https://web.archive.org/web/20140826000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Plains)2 [Stomping Ground](https://web.archive.org/web/20140826000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Stomping%2BGround)2 [Temple Garden](https://web.archive.org/web/20140826000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Temple%2BGarden)1 [Sacred Foundry](https://web.archive.org/web/20140826000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Sacred%2BFoundry)4 [Misty Rainforest](https://web.archive.org/web/20140826000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Misty%2BRainforest)4 [Arid Mesa](https://web.archive.org/web/20140826000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Arid%2BMesa)3 Verdant Catacomb1 [Marsh Flats](https://web.archive.org/web/20140826000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Marsh%2BFlats)1 [Horizon Canopy](https://web.archive.org/web/20140826000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Horizon%2BCanopy)1 [Kessig Wolf Run](https://web.archive.org/web/20140826000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Kessig%2BWolf%2BRun)1 [Grafdigger's Cage](https://web.archive.org/web/20140826000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Grafdigger%2527s%2BCage)
-
-75 Cards
-
-##### (3)
-
-3 Verdant Catacomb
-
-##### 1 (18)
-
-4 [Wild Nacatl](https://web.archive.org/web/20140826000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Wild%2BNacatl)4 [Noble Hierarch](https://web.archive.org/web/20140826000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Noble%2BHierarch)1 [Birds of Paradise](https://web.archive.org/web/20140826000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Birds%2Bof%2BParadise)4 [Lightning Bolt](https://web.archive.org/web/20140826000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Lightning%2BBolt)4 [Path to Exile](https://web.archive.org/web/20140826000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Path%2Bto%2BExile)1 [Grafdigger's Cage](https://web.archive.org/web/20140826000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Grafdigger%2527s%2BCage)
-
-##### 2 (20)
-
-3 [Tarmogoyf](https://web.archive.org/web/20140826000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Tarmogoyf)3 [Scavenging Ooze](https://web.archive.org/web/20140826000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Scavenging%2BOoze)4 [Qasali Pridemage](https://web.archive.org/web/20140826000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Qasali%2BPridemage)2 [Lightning Helix](https://web.archive.org/web/20140826000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Lightning%2BHelix)3 [Thalia, Guardian of Thraben](https://web.archive.org/web/20140826000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Thalia%252C%2BGuardian%2Bof%2BThraben)2 [Stony Silence](https://web.archive.org/web/20140826000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Stony%2BSilence)3 [Kor Firewalker](https://web.archive.org/web/20140826000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Kor%2BFirewalker)
-
-##### 3 (12)
-
-3 [Loxodon Smiter](https://web.archive.org/web/20140826000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Loxodon%2BSmiter)4 [Knight of the Reliquary](https://web.archive.org/web/20140826000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Knight%2Bof%2Bthe%2BReliquary)3 [Blood Moon](https://web.archive.org/web/20140826000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Blood%2BMoon)2 [Aven Mindcensor](https://web.archive.org/web/20140826000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Aven%2BMindcensor)
-
-##### 4 (3)
-
-2 [Ajani Vengeant](https://web.archive.org/web/20140826000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Ajani%2BVengeant)1 [Thrun, the Last Troll](https://web.archive.org/web/20140826000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Thrun%252C%2Bthe%2BLast%2BTroll)
-
-56 Cards
-
-##### Common (18)
-
-4 [Wild Nacatl](https://web.archive.org/web/20140826000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Wild%2BNacatl)4 [Qasali Pridemage](https://web.archive.org/web/20140826000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Qasali%2BPridemage)4 [Lightning Bolt](https://web.archive.org/web/20140826000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Lightning%2BBolt)2 [Forest](https://web.archive.org/web/20140826000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Forest)1 [Plains](https://web.archive.org/web/20140826000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Plains)3 Verdant Catacomb
-
-##### Uncommon (11)
-
-4 [Path to Exile](https://web.archive.org/web/20140826000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Path%2Bto%2BExile)2 [Lightning Helix](https://web.archive.org/web/20140826000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Lightning%2BHelix)2 [Aven Mindcensor](https://web.archive.org/web/20140826000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Aven%2BMindcensor)3 [Kor Firewalker](https://web.archive.org/web/20140826000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Kor%2BFirewalker)
-
-##### Rare (39)
-
-4 [Noble Hierarch](https://web.archive.org/web/20140826000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Noble%2BHierarch)1 [Birds of Paradise](https://web.archive.org/web/20140826000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Birds%2Bof%2BParadise)3 [Scavenging Ooze](https://web.archive.org/web/20140826000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Scavenging%2BOoze)3 [Loxodon Smiter](https://web.archive.org/web/20140826000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Loxodon%2BSmiter)4 [Knight of the Reliquary](https://web.archive.org/web/20140826000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Knight%2Bof%2Bthe%2BReliquary)2 [Stomping Ground](https://web.archive.org/web/20140826000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Stomping%2BGround)2 [Temple Garden](https://web.archive.org/web/20140826000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Temple%2BGarden)1 [Sacred Foundry](https://web.archive.org/web/20140826000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Sacred%2BFoundry)4 [Misty Rainforest](https://web.archive.org/web/20140826000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Misty%2BRainforest)4 [Arid Mesa](https://web.archive.org/web/20140826000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Arid%2BMesa)1 [Marsh Flats](https://web.archive.org/web/20140826000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Marsh%2BFlats)1 [Horizon Canopy](https://web.archive.org/web/20140826000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Horizon%2BCanopy)3 [Blood Moon](https://web.archive.org/web/20140826000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Blood%2BMoon)3 [Thalia, Guardian of Thraben](https://web.archive.org/web/20140826000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Thalia%252C%2BGuardian%2Bof%2BThraben)2 [Stony Silence](https://web.archive.org/web/20140826000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Stony%2BSilence)1 [Grafdigger's Cage](https://web.archive.org/web/20140826000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Grafdigger%2527s%2BCage)
-
-##### Mythic (7)
-
-3 [Tarmogoyf](https://web.archive.org/web/20140826000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Tarmogoyf)2 [Ajani Vengeant](https://web.archive.org/web/20140826000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Ajani%2BVengeant)1 [Kessig Wolf Run](https://web.archive.org/web/20140826000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Kessig%2BWolf%2BRun)1 [Thrun, the Last Troll](https://web.archive.org/web/20140826000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Thrun%252C%2Bthe%2BLast%2BTroll)
-
-75 Cards
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Wild+Nacatl)
-
-[Deal Another Hand](https://web.archive.org/web/20140826000000/http://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Loxodon+Smiter)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Knight+of+the+Reliquary)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Noble+Hierarch)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Horizon+Canopy)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Tarmogoyf)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Ajani+Vengeant)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Kessig+Wolf+Run)
+<section class="archive-deck" data-deck id="adrian_throops_naya_midrange">
+<h2>Adrian Throop's Naya Midrange</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Planeswalker (2)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Ajani%2BVengeant">Ajani Vengeant</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Creature (26)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Wild%2BNacatl">Wild Nacatl</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Noble%2BHierarch">Noble Hierarch</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Birds%2Bof%2BParadise">Birds of Paradise</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Tarmogoyf">Tarmogoyf</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Scavenging%2BOoze">Scavenging Ooze</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Qasali%2BPridemage">Qasali Pridemage</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Loxodon%2BSmiter">Loxodon Smiter</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Knight%2Bof%2Bthe%2BReliquary">Knight of the Reliquary</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (10)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Lightning%2BBolt">Lightning Bolt</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Path%2Bto%2BExile">Path to Exile</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Lightning%2BHelix">Lightning Helix</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (19)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Forest">Forest</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Plains">Plains</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Stomping%2BGround">Stomping Ground</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Temple%2BGarden">Temple Garden</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Sacred%2BFoundry">Sacred Foundry</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Misty%2BRainforest">Misty Rainforest</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Arid%2BMesa">Arid Mesa</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Marsh%2BFlats">Marsh Flats</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Horizon%2BCanopy">Horizon Canopy</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Kessig%2BWolf%2BRun">Kessig Wolf Run</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Other (3)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Verdant+Catacomb">Verdant Catacomb</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (15)</h3>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Blood%2BMoon">Blood Moon</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Thalia%252C%2BGuardian%2Bof%2BThraben">Thalia, Guardian of Thraben</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Stony%2BSilence">Stony Silence</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Aven%2BMindcensor">Aven Mindcensor</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Thrun%252C%2Bthe%2BLast%2BTroll">Thrun, the Last Troll</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Kor%2BFirewalker">Kor Firewalker</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Grafdigger%2527s%2BCage">Grafdigger's Cage</a></li>
+</ul>
+</div>
+</div>
+</div>
+</section>

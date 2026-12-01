@@ -141,113 +141,71 @@ Of course, how the booster draft itself went is irrelevant. The point is that I,
 
 Below is my draft deck. There's a lot to like about the deck, including dredge galore, [Thoughtpicker Witch](https://web.archive.org/web/20060123000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thoughtpicker+Witch) and [Golgari Rotwurm](https://web.archive.org/web/20060123000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Golgari+Rotwurm) plus token generators, the beefy goodness of [Hunted Horror](https://web.archive.org/web/20060123000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hunted+Horror) and [Helldozer](https://web.archive.org/web/20060123000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Helldozer), [Mortipede](https://web.archive.org/web/20060123000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mortipede) plus [Gaze of the Gorgon](https://web.archive.org/web/20060123000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gaze+of+the+Gorgon), and [Bramble Elemental](https://web.archive.org/web/20060123000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bramble+Elemental) and [Stinkweed Imp](https://web.archive.org/web/20060123000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stinkweed+Imp) plus [Strands of Undeath](https://web.archive.org/web/20060123000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Strands+of+Undeath). Of these themes, the one that makes me smile the most is the [Mortipede](https://web.archive.org/web/20060123000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mortipede)-Gaze combo. Here is where I'll focus my initial attention.
 
-#### DRAFTING GOLGARI
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (15)
-
-2 [Stinkweed Imp](https://web.archive.org/web/20060123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStinkweed%5D+%5BImp%5D) 1 [Thoughtpicker Witch](https://web.archive.org/web/20060123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThoughtpicker%5D+%5BWitch%5D) 1 [Hunted Horror](https://web.archive.org/web/20060123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHunted%5D+%5BHorror%5D) 1 [Civic Wayfinder](https://web.archive.org/web/20060123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCivic%5D+%5BWayfinder%5D) 1 [Trophy Hunter](https://web.archive.org/web/20060123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTrophy%5D+%5BHunter%5D) 1 [Shambling Shell](https://web.archive.org/web/20060123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShambling%5D+%5BShell%5D) 1 [Golgari Brownscale](https://web.archive.org/web/20060123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGolgari%5D+%5BBrownscale%5D) 1 [Junktroller](https://web.archive.org/web/20060123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJunktroller%5D) 1 [Mortipede](https://web.archive.org/web/20060123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMortipede%5D) 1 [Greater Mossdog](https://web.archive.org/web/20060123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGreater%5D+%5BMossdog%5D) 1 [Sewerdreg](https://web.archive.org/web/20060123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSewerdreg%5D) 1 [Bramble Elemental](https://web.archive.org/web/20060123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBramble%5D+%5BElemental%5D) 1 [Golgari Rotwurm](https://web.archive.org/web/20060123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGolgari%5D+%5BRotwurm%5D) 1 [Helldozer](https://web.archive.org/web/20060123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHelldozer%5D) 
-
-##### Sorcery (1)
-
-1 [Vigor Mortis](https://web.archive.org/web/20060123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVigor%5D+%5BMortis%5D) 
-
-##### Instant (4)
-
-1 [Disembowel](https://web.archive.org/web/20060123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDisembowel%5D) 1 [Last Gasp](https://web.archive.org/web/20060123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLast%5D+%5BGasp%5D) 1 [Gaze of the Gorgon](https://web.archive.org/web/20060123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGaze%5D+%5Bof%5D+%5Bthe%5D+%5BGorgon%5D) 1 [Scatter the Seeds](https://web.archive.org/web/20060123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScatter%5D+%5Bthe%5D+%5BSeeds%5D) 
-
-##### Artifact (1)
-
-1 [Golgari Signet](https://web.archive.org/web/20060123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGolgari%5D+%5BSignet%5D) 
-
-##### Enchantment (2)
-
-1 [Golgari Germination](https://web.archive.org/web/20060123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGolgari%5D+%5BGermination%5D) 1 [Strands of Undeath](https://web.archive.org/web/20060123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStrands%5D+%5Bof%5D+%5BUndeath%5D) 
-
-##### Land (17)
-
-9 [Swamp](https://web.archive.org/web/20060123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 7 [Forest](https://web.archive.org/web/20060123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 1 [Golgari Rot Farm](https://web.archive.org/web/20060123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGolgari%5D+%5BRot%5D+%5BFarm%5D) 
-
-40 Cards 
-
-##### Black (11)
-
-2 [Stinkweed Imp](https://web.archive.org/web/20060123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStinkweed%5D+%5BImp%5D) 1 [Thoughtpicker Witch](https://web.archive.org/web/20060123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThoughtpicker%5D+%5BWitch%5D) 1 [Hunted Horror](https://web.archive.org/web/20060123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHunted%5D+%5BHorror%5D) 1 [Mortipede](https://web.archive.org/web/20060123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMortipede%5D) 1 [Sewerdreg](https://web.archive.org/web/20060123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSewerdreg%5D) 1 [Helldozer](https://web.archive.org/web/20060123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHelldozer%5D) 1 [Disembowel](https://web.archive.org/web/20060123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDisembowel%5D) 1 [Last Gasp](https://web.archive.org/web/20060123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLast%5D+%5BGasp%5D) 1 [Strands of Undeath](https://web.archive.org/web/20060123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStrands%5D+%5Bof%5D+%5BUndeath%5D) 1 [Vigor Mortis](https://web.archive.org/web/20060123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVigor%5D+%5BMortis%5D) 
-
-##### Green (6)
-
-1 [Civic Wayfinder](https://web.archive.org/web/20060123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCivic%5D+%5BWayfinder%5D) 1 [Trophy Hunter](https://web.archive.org/web/20060123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTrophy%5D+%5BHunter%5D) 1 [Golgari Brownscale](https://web.archive.org/web/20060123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGolgari%5D+%5BBrownscale%5D) 1 [Greater Mossdog](https://web.archive.org/web/20060123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGreater%5D+%5BMossdog%5D) 1 [Bramble Elemental](https://web.archive.org/web/20060123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBramble%5D+%5BElemental%5D) 1 [Scatter the Seeds](https://web.archive.org/web/20060123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScatter%5D+%5Bthe%5D+%5BSeeds%5D) 
-
-##### Multi colored (4)
-
-1 [Shambling Shell](https://web.archive.org/web/20060123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShambling%5D+%5BShell%5D) 1 [Golgari Rotwurm](https://web.archive.org/web/20060123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGolgari%5D+%5BRotwurm%5D) 1 [Golgari Germination](https://web.archive.org/web/20060123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGolgari%5D+%5BGermination%5D) 1 [Gaze of the Gorgon](https://web.archive.org/web/20060123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGaze%5D+%5Bof%5D+%5Bthe%5D+%5BGorgon%5D) 
-
-##### Colorless (19)
-
-9 [Swamp](https://web.archive.org/web/20060123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 7 [Forest](https://web.archive.org/web/20060123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 1 [Golgari Rot Farm](https://web.archive.org/web/20060123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGolgari%5D+%5BRot%5D+%5BFarm%5D) 1 [Junktroller](https://web.archive.org/web/20060123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJunktroller%5D) 1 [Golgari Signet](https://web.archive.org/web/20060123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGolgari%5D+%5BSignet%5D) 
-
-40 Cards 
-
-##### 1 (2)
-
-1 [Thoughtpicker Witch](https://web.archive.org/web/20060123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThoughtpicker%5D+%5BWitch%5D) 1 [Disembowel](https://web.archive.org/web/20060123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDisembowel%5D) 
-
-##### 2 (3)
-
-1 [Hunted Horror](https://web.archive.org/web/20060123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHunted%5D+%5BHorror%5D) 1 [Golgari Signet](https://web.archive.org/web/20060123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGolgari%5D+%5BSignet%5D) 1 [Last Gasp](https://web.archive.org/web/20060123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLast%5D+%5BGasp%5D) 
-
-##### 3 (7)
-
-2 [Stinkweed Imp](https://web.archive.org/web/20060123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStinkweed%5D+%5BImp%5D) 1 [Civic Wayfinder](https://web.archive.org/web/20060123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCivic%5D+%5BWayfinder%5D) 1 [Trophy Hunter](https://web.archive.org/web/20060123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTrophy%5D+%5BHunter%5D) 1 [Shambling Shell](https://web.archive.org/web/20060123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShambling%5D+%5BShell%5D) 1 [Golgari Brownscale](https://web.archive.org/web/20060123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGolgari%5D+%5BBrownscale%5D) 1 [Golgari Germination](https://web.archive.org/web/20060123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGolgari%5D+%5BGermination%5D) 
-
-##### 4 (6)
-
-1 [Junktroller](https://web.archive.org/web/20060123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJunktroller%5D) 1 [Mortipede](https://web.archive.org/web/20060123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMortipede%5D) 1 [Greater Mossdog](https://web.archive.org/web/20060123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGreater%5D+%5BMossdog%5D) 1 [Gaze of the Gorgon](https://web.archive.org/web/20060123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGaze%5D+%5Bof%5D+%5Bthe%5D+%5BGorgon%5D) 1 [Strands of Undeath](https://web.archive.org/web/20060123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStrands%5D+%5Bof%5D+%5BUndeath%5D) 1 [Vigor Mortis](https://web.archive.org/web/20060123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVigor%5D+%5BMortis%5D) 
-
-##### 5 (4)
-
-1 [Sewerdreg](https://web.archive.org/web/20060123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSewerdreg%5D) 1 [Bramble Elemental](https://web.archive.org/web/20060123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBramble%5D+%5BElemental%5D) 1 [Golgari Rotwurm](https://web.archive.org/web/20060123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGolgari%5D+%5BRotwurm%5D) 1 [Scatter the Seeds](https://web.archive.org/web/20060123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScatter%5D+%5Bthe%5D+%5BSeeds%5D) 
-
-##### 6 (1)
-
-1 [Helldozer](https://web.archive.org/web/20060123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHelldozer%5D) 
-
-23 Cards 
-
-##### Common (33)
-
-9 [Swamp](https://web.archive.org/web/20060123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 7 [Forest](https://web.archive.org/web/20060123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 2 [Stinkweed Imp](https://web.archive.org/web/20060123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStinkweed%5D+%5BImp%5D) 1 [Thoughtpicker Witch](https://web.archive.org/web/20060123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThoughtpicker%5D+%5BWitch%5D) 1 [Civic Wayfinder](https://web.archive.org/web/20060123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCivic%5D+%5BWayfinder%5D) 1 [Shambling Shell](https://web.archive.org/web/20060123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShambling%5D+%5BShell%5D) 1 [Golgari Brownscale](https://web.archive.org/web/20060123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGolgari%5D+%5BBrownscale%5D) 1 [Mortipede](https://web.archive.org/web/20060123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMortipede%5D) 1 [Greater Mossdog](https://web.archive.org/web/20060123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGreater%5D+%5BMossdog%5D) 1 [Sewerdreg](https://web.archive.org/web/20060123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSewerdreg%5D) 1 [Bramble Elemental](https://web.archive.org/web/20060123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBramble%5D+%5BElemental%5D) 1 [Golgari Rotwurm](https://web.archive.org/web/20060123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGolgari%5D+%5BRotwurm%5D) 1 [Disembowel](https://web.archive.org/web/20060123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDisembowel%5D) 1 [Golgari Signet](https://web.archive.org/web/20060123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGolgari%5D+%5BSignet%5D) 1 [Last Gasp](https://web.archive.org/web/20060123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLast%5D+%5BGasp%5D) 1 [Gaze of the Gorgon](https://web.archive.org/web/20060123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGaze%5D+%5Bof%5D+%5Bthe%5D+%5BGorgon%5D) 1 [Strands of Undeath](https://web.archive.org/web/20060123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStrands%5D+%5Bof%5D+%5BUndeath%5D) 1 [Scatter the Seeds](https://web.archive.org/web/20060123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScatter%5D+%5Bthe%5D+%5BSeeds%5D) 
-
-##### Uncommon (5)
-
-1 [Golgari Rot Farm](https://web.archive.org/web/20060123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGolgari%5D+%5BRot%5D+%5BFarm%5D) 1 [Trophy Hunter](https://web.archive.org/web/20060123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTrophy%5D+%5BHunter%5D) 1 [Junktroller](https://web.archive.org/web/20060123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJunktroller%5D) 1 [Golgari Germination](https://web.archive.org/web/20060123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGolgari%5D+%5BGermination%5D) 1 [Vigor Mortis](https://web.archive.org/web/20060123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVigor%5D+%5BMortis%5D) 
-
-##### Rare (2)
-
-1 [Hunted Horror](https://web.archive.org/web/20060123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHunted%5D+%5BHorror%5D) 1 [Helldozer](https://web.archive.org/web/20060123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHelldozer%5D) 
-
-40 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-
-[Deal Another Hand](https://web.archive.org/web/20060123000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Golgari+Brownscale)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Scatter+the+Seeds)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Last+Gasp)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Trophy+Hunter)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Stinkweed+Imp)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Bramble+Elemental)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Golgari+Signet)
-
-a:25:{i:0;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:5:"Swamp";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"9";}i:1;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Forest";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"7";}i:2;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Golgari Rot Farm";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";}i:3;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Stinkweed Imp";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";}i:4;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Thoughtpicker Witch";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:5;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Hunted Horror";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:6;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Civic Wayfinder";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:7;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Trophy Hunter";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:8;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Shambling Shell";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:9;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Golgari Brownscale";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:10;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Junktroller";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:11;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Mortipede";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:12;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Greater Mossdog";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:13;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Sewerdreg";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:14;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Bramble Elemental";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:15;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Golgari Rotwurm";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:16;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Helldozer";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:17;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Disembowel";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";}i:18;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Golgari Signet";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"1";}i:19;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Last Gasp";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";}i:20;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Golgari Germination";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"1";}i:21;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Gaze of the Gorgon";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";}i:22;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Strands of Undeath";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"1";}i:23;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Vigor Mortis";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";}i:24;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Scatter the Seeds";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";}} 
+<section class="archive-deck" data-deck id="drafting_golgari">
+<h2>DRAFTING GOLGARI</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (40)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (15)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStinkweed%5D+%5BImp%5D">Stinkweed Imp</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThoughtpicker%5D+%5BWitch%5D">Thoughtpicker Witch</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHunted%5D+%5BHorror%5D">Hunted Horror</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCivic%5D+%5BWayfinder%5D">Civic Wayfinder</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTrophy%5D+%5BHunter%5D">Trophy Hunter</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShambling%5D+%5BShell%5D">Shambling Shell</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGolgari%5D+%5BBrownscale%5D">Golgari Brownscale</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJunktroller%5D">Junktroller</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMortipede%5D">Mortipede</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGreater%5D+%5BMossdog%5D">Greater Mossdog</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSewerdreg%5D">Sewerdreg</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBramble%5D+%5BElemental%5D">Bramble Elemental</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGolgari%5D+%5BRotwurm%5D">Golgari Rotwurm</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHelldozer%5D">Helldozer</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (1)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVigor%5D+%5BMortis%5D">Vigor Mortis</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (4)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDisembowel%5D">Disembowel</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLast%5D+%5BGasp%5D">Last Gasp</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGaze%5D+%5Bof%5D+%5Bthe%5D+%5BGorgon%5D">Gaze of the Gorgon</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScatter%5D+%5Bthe%5D+%5BSeeds%5D">Scatter the Seeds</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (1)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGolgari%5D+%5BSignet%5D">Golgari Signet</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (2)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGolgari%5D+%5BGermination%5D">Golgari Germination</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStrands%5D+%5Bof%5D+%5BUndeath%5D">Strands of Undeath</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (17)</h4>
+<ul>
+<li data-quantity="9"><span class="archive-deck-quantity">9</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D">Swamp</a></li>
+<li data-quantity="7"><span class="archive-deck-quantity">7</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D">Forest</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGolgari%5D+%5BRot%5D+%5BFarm%5D">Golgari Rot Farm</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 Now clearly that's a forty-card deck, so I need to add twenty cards to start playing games in the Casual Decks room. Let's assume that I'll be starting with twenty-four land, which means I have roughly thirteen non-land cards to my deck. I've said that I like the [Mortipede](https://web.archive.org/web/20060123000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mortipede)-[Gaze of the Gorgon](https://web.archive.org/web/20060123000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gaze+of+the+Gorgon) interaction, so a lot of the cards I'll add are meant to beef up this theme. For this first round of additions, I'll only add copies of cards already in the deck.
 
@@ -297,113 +255,71 @@ That leaves seven land to round out the deck. Given the rest of the cards in my 
 
 That leaves me here as a draft deck on its way to the Casual Decks room...
 
-#### DRAFTING GOLGARI v.1.0
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (19)
-
-3 [Stinkweed Imp](https://web.archive.org/web/20060123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStinkweed%5D+%5BImp%5D) 3 [Mortipede](https://web.archive.org/web/20060123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMortipede%5D) 2 [Shambling Shell](https://web.archive.org/web/20060123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShambling%5D+%5BShell%5D) 1 [Thoughtpicker Witch](https://web.archive.org/web/20060123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThoughtpicker%5D+%5BWitch%5D) 1 [Hunted Horror](https://web.archive.org/web/20060123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHunted%5D+%5BHorror%5D) 1 [Civic Wayfinder](https://web.archive.org/web/20060123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCivic%5D+%5BWayfinder%5D) 1 [Trophy Hunter](https://web.archive.org/web/20060123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTrophy%5D+%5BHunter%5D) 1 [Golgari Brownscale](https://web.archive.org/web/20060123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGolgari%5D+%5BBrownscale%5D) 1 [Junktroller](https://web.archive.org/web/20060123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJunktroller%5D) 1 [Greater Mossdog](https://web.archive.org/web/20060123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGreater%5D+%5BMossdog%5D) 1 [Sewerdreg](https://web.archive.org/web/20060123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSewerdreg%5D) 1 [Bramble Elemental](https://web.archive.org/web/20060123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBramble%5D+%5BElemental%5D) 1 [Golgari Rotwurm](https://web.archive.org/web/20060123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGolgari%5D+%5BRotwurm%5D) 1 [Helldozer](https://web.archive.org/web/20060123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHelldozer%5D) 
-
-##### Sorcery (2)
-
-2 [Vigor Mortis](https://web.archive.org/web/20060123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVigor%5D+%5BMortis%5D) 
-
-##### Instant (9)
-
-4 [Last Gasp](https://web.archive.org/web/20060123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLast%5D+%5BGasp%5D) 3 [Gaze of the Gorgon](https://web.archive.org/web/20060123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGaze%5D+%5Bof%5D+%5Bthe%5D+%5BGorgon%5D) 1 [Disembowel](https://web.archive.org/web/20060123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDisembowel%5D) 1 [Scatter the Seeds](https://web.archive.org/web/20060123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScatter%5D+%5Bthe%5D+%5BSeeds%5D) 
-
-##### Artifact (2)
-
-2 [Golgari Signet](https://web.archive.org/web/20060123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGolgari%5D+%5BSignet%5D) 
-
-##### Enchantment (4)
-
-3 [Strands of Undeath](https://web.archive.org/web/20060123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStrands%5D+%5Bof%5D+%5BUndeath%5D) 1 [Golgari Germination](https://web.archive.org/web/20060123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGolgari%5D+%5BGermination%5D) 
-
-##### Land (24)
-
-13 [Swamp](https://web.archive.org/web/20060123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 9 [Forest](https://web.archive.org/web/20060123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 2 [Golgari Rot Farm](https://web.archive.org/web/20060123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGolgari%5D+%5BRot%5D+%5BFarm%5D) 
-
-60 Cards 
-
-##### Black (20)
-
-3 [Stinkweed Imp](https://web.archive.org/web/20060123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStinkweed%5D+%5BImp%5D) 3 [Mortipede](https://web.archive.org/web/20060123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMortipede%5D) 1 [Thoughtpicker Witch](https://web.archive.org/web/20060123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThoughtpicker%5D+%5BWitch%5D) 1 [Hunted Horror](https://web.archive.org/web/20060123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHunted%5D+%5BHorror%5D) 1 [Sewerdreg](https://web.archive.org/web/20060123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSewerdreg%5D) 1 [Helldozer](https://web.archive.org/web/20060123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHelldozer%5D) 4 [Last Gasp](https://web.archive.org/web/20060123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLast%5D+%5BGasp%5D) 3 [Strands of Undeath](https://web.archive.org/web/20060123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStrands%5D+%5Bof%5D+%5BUndeath%5D) 2 [Vigor Mortis](https://web.archive.org/web/20060123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVigor%5D+%5BMortis%5D) 1 [Disembowel](https://web.archive.org/web/20060123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDisembowel%5D) 
-
-##### Green (6)
-
-1 [Civic Wayfinder](https://web.archive.org/web/20060123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCivic%5D+%5BWayfinder%5D) 1 [Trophy Hunter](https://web.archive.org/web/20060123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTrophy%5D+%5BHunter%5D) 1 [Golgari Brownscale](https://web.archive.org/web/20060123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGolgari%5D+%5BBrownscale%5D) 1 [Greater Mossdog](https://web.archive.org/web/20060123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGreater%5D+%5BMossdog%5D) 1 [Bramble Elemental](https://web.archive.org/web/20060123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBramble%5D+%5BElemental%5D) 1 [Scatter the Seeds](https://web.archive.org/web/20060123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScatter%5D+%5Bthe%5D+%5BSeeds%5D) 
-
-##### Multi colored (7)
-
-2 [Shambling Shell](https://web.archive.org/web/20060123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShambling%5D+%5BShell%5D) 1 [Golgari Rotwurm](https://web.archive.org/web/20060123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGolgari%5D+%5BRotwurm%5D) 3 [Gaze of the Gorgon](https://web.archive.org/web/20060123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGaze%5D+%5Bof%5D+%5Bthe%5D+%5BGorgon%5D) 1 [Golgari Germination](https://web.archive.org/web/20060123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGolgari%5D+%5BGermination%5D) 
-
-##### Colorless (27)
-
-13 [Swamp](https://web.archive.org/web/20060123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 9 [Forest](https://web.archive.org/web/20060123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 2 [Golgari Rot Farm](https://web.archive.org/web/20060123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGolgari%5D+%5BRot%5D+%5BFarm%5D) 1 [Junktroller](https://web.archive.org/web/20060123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJunktroller%5D) 2 [Golgari Signet](https://web.archive.org/web/20060123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGolgari%5D+%5BSignet%5D) 
-
-60 Cards 
-
-##### 1 (2)
-
-1 [Thoughtpicker Witch](https://web.archive.org/web/20060123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThoughtpicker%5D+%5BWitch%5D) 1 [Disembowel](https://web.archive.org/web/20060123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDisembowel%5D) 
-
-##### 2 (7)
-
-1 [Hunted Horror](https://web.archive.org/web/20060123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHunted%5D+%5BHorror%5D) 4 [Last Gasp](https://web.archive.org/web/20060123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLast%5D+%5BGasp%5D) 2 [Golgari Signet](https://web.archive.org/web/20060123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGolgari%5D+%5BSignet%5D) 
-
-##### 3 (9)
-
-3 [Stinkweed Imp](https://web.archive.org/web/20060123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStinkweed%5D+%5BImp%5D) 2 [Shambling Shell](https://web.archive.org/web/20060123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShambling%5D+%5BShell%5D) 1 [Civic Wayfinder](https://web.archive.org/web/20060123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCivic%5D+%5BWayfinder%5D) 1 [Trophy Hunter](https://web.archive.org/web/20060123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTrophy%5D+%5BHunter%5D) 1 [Golgari Brownscale](https://web.archive.org/web/20060123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGolgari%5D+%5BBrownscale%5D) 1 [Golgari Germination](https://web.archive.org/web/20060123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGolgari%5D+%5BGermination%5D) 
-
-##### 4 (13)
-
-3 [Mortipede](https://web.archive.org/web/20060123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMortipede%5D) 1 [Junktroller](https://web.archive.org/web/20060123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJunktroller%5D) 1 [Greater Mossdog](https://web.archive.org/web/20060123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGreater%5D+%5BMossdog%5D) 3 [Gaze of the Gorgon](https://web.archive.org/web/20060123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGaze%5D+%5Bof%5D+%5Bthe%5D+%5BGorgon%5D) 3 [Strands of Undeath](https://web.archive.org/web/20060123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStrands%5D+%5Bof%5D+%5BUndeath%5D) 2 [Vigor Mortis](https://web.archive.org/web/20060123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVigor%5D+%5BMortis%5D) 
-
-##### 5 (4)
-
-1 [Sewerdreg](https://web.archive.org/web/20060123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSewerdreg%5D) 1 [Bramble Elemental](https://web.archive.org/web/20060123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBramble%5D+%5BElemental%5D) 1 [Golgari Rotwurm](https://web.archive.org/web/20060123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGolgari%5D+%5BRotwurm%5D) 1 [Scatter the Seeds](https://web.archive.org/web/20060123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScatter%5D+%5Bthe%5D+%5BSeeds%5D) 
-
-##### 6 (1)
-
-1 [Helldozer](https://web.archive.org/web/20060123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHelldozer%5D) 
-
-36 Cards 
-
-##### Common (51)
-
-13 [Swamp](https://web.archive.org/web/20060123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 9 [Forest](https://web.archive.org/web/20060123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 3 [Stinkweed Imp](https://web.archive.org/web/20060123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStinkweed%5D+%5BImp%5D) 3 [Mortipede](https://web.archive.org/web/20060123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMortipede%5D) 2 [Shambling Shell](https://web.archive.org/web/20060123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShambling%5D+%5BShell%5D) 1 [Thoughtpicker Witch](https://web.archive.org/web/20060123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThoughtpicker%5D+%5BWitch%5D) 1 [Civic Wayfinder](https://web.archive.org/web/20060123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCivic%5D+%5BWayfinder%5D) 1 [Golgari Brownscale](https://web.archive.org/web/20060123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGolgari%5D+%5BBrownscale%5D) 1 [Greater Mossdog](https://web.archive.org/web/20060123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGreater%5D+%5BMossdog%5D) 1 [Sewerdreg](https://web.archive.org/web/20060123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSewerdreg%5D) 1 [Bramble Elemental](https://web.archive.org/web/20060123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBramble%5D+%5BElemental%5D) 1 [Golgari Rotwurm](https://web.archive.org/web/20060123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGolgari%5D+%5BRotwurm%5D) 4 [Last Gasp](https://web.archive.org/web/20060123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLast%5D+%5BGasp%5D) 3 [Gaze of the Gorgon](https://web.archive.org/web/20060123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGaze%5D+%5Bof%5D+%5Bthe%5D+%5BGorgon%5D) 3 [Strands of Undeath](https://web.archive.org/web/20060123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStrands%5D+%5Bof%5D+%5BUndeath%5D) 2 [Golgari Signet](https://web.archive.org/web/20060123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGolgari%5D+%5BSignet%5D) 1 [Disembowel](https://web.archive.org/web/20060123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDisembowel%5D) 1 [Scatter the Seeds](https://web.archive.org/web/20060123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScatter%5D+%5Bthe%5D+%5BSeeds%5D) 
-
-##### Uncommon (7)
-
-2 [Golgari Rot Farm](https://web.archive.org/web/20060123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGolgari%5D+%5BRot%5D+%5BFarm%5D) 1 [Trophy Hunter](https://web.archive.org/web/20060123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTrophy%5D+%5BHunter%5D) 1 [Junktroller](https://web.archive.org/web/20060123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJunktroller%5D) 2 [Vigor Mortis](https://web.archive.org/web/20060123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVigor%5D+%5BMortis%5D) 1 [Golgari Germination](https://web.archive.org/web/20060123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGolgari%5D+%5BGermination%5D) 
-
-##### Rare (2)
-
-1 [Hunted Horror](https://web.archive.org/web/20060123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHunted%5D+%5BHorror%5D) 1 [Helldozer](https://web.archive.org/web/20060123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHelldozer%5D) 
-
-60 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-
-[Deal Another Hand](https://web.archive.org/web/20060123000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Junktroller)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Vigor+Mortis)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Stinkweed+Imp)
-
-a:25:{i:0;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:5:"Swamp";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"13";}i:1;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Forest";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"9";}i:2;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Golgari Rot Farm";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"2";}i:3;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Stinkweed Imp";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";}i:4;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Mortipede";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";}i:5;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Shambling Shell";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";}i:6;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Thoughtpicker Witch";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:7;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Hunted Horror";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:8;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Civic Wayfinder";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:9;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Trophy Hunter";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:10;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Golgari Brownscale";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:11;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Junktroller";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:12;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Greater Mossdog";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:13;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Sewerdreg";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:14;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Bramble Elemental";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:15;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Golgari Rotwurm";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:16;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Helldozer";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:17;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Last Gasp";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";}i:18;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Gaze of the Gorgon";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"3";}i:19;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Strands of Undeath";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"3";}i:20;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Vigor Mortis";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"2";}i:21;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Golgari Signet";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"2";}i:22;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Disembowel";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";}i:23;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Golgari Germination";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"1";}i:24;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Scatter the Seeds";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";}} 
+<section class="archive-deck" data-deck id="drafting_golgari_v">
+<h2>DRAFTING GOLGARI v.1.0</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (19)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStinkweed%5D+%5BImp%5D">Stinkweed Imp</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMortipede%5D">Mortipede</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShambling%5D+%5BShell%5D">Shambling Shell</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThoughtpicker%5D+%5BWitch%5D">Thoughtpicker Witch</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHunted%5D+%5BHorror%5D">Hunted Horror</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCivic%5D+%5BWayfinder%5D">Civic Wayfinder</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTrophy%5D+%5BHunter%5D">Trophy Hunter</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGolgari%5D+%5BBrownscale%5D">Golgari Brownscale</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJunktroller%5D">Junktroller</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGreater%5D+%5BMossdog%5D">Greater Mossdog</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSewerdreg%5D">Sewerdreg</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBramble%5D+%5BElemental%5D">Bramble Elemental</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGolgari%5D+%5BRotwurm%5D">Golgari Rotwurm</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHelldozer%5D">Helldozer</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (2)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVigor%5D+%5BMortis%5D">Vigor Mortis</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (9)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLast%5D+%5BGasp%5D">Last Gasp</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGaze%5D+%5Bof%5D+%5Bthe%5D+%5BGorgon%5D">Gaze of the Gorgon</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDisembowel%5D">Disembowel</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScatter%5D+%5Bthe%5D+%5BSeeds%5D">Scatter the Seeds</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (2)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGolgari%5D+%5BSignet%5D">Golgari Signet</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (4)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStrands%5D+%5Bof%5D+%5BUndeath%5D">Strands of Undeath</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGolgari%5D+%5BGermination%5D">Golgari Germination</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (24)</h4>
+<ul>
+<li data-quantity="13"><span class="archive-deck-quantity">13</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D">Swamp</a></li>
+<li data-quantity="9"><span class="archive-deck-quantity">9</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D">Forest</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGolgari%5D+%5BRot%5D+%5BFarm%5D">Golgari Rot Farm</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 Hey, you know, that sort of looks like a preconstructed deck. Neat. What I like about this deck as a starting point over, say, thinking up my own Golgari deck out of the blue is that there are a lot of cards I might not otherwise use but am trying because of the draft. I'm not just talking about the one-ofs that are likely to get dropped as I go along, but also the idea of using [Vigor Mortis](https://web.archive.org/web/20060123000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vigor+Mortis) or [Strands of Undeath](https://web.archive.org/web/20060123000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Strands+of+Undeath) in a [Mortipede](https://web.archive.org/web/20060123000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mortipede) deck, or starting with [Last Gasp](https://web.archive.org/web/20060123000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Last+Gasp) as removal over [Putrefy](https://web.archive.org/web/20060123000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Putrefy). I think this different starting place will end up manifesting itself in interesting ways by the time I get to a final decklist. Be prepared for the final deck to look completely different from what I have right now, though.
 
@@ -483,113 +399,67 @@ As I said above, my deck isn't going to be built around the fun Golgari mages ca
 
 After these changes, my deck looks like this:
 
-#### DRAFTING GOLGARI v.1.1
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (20)
-
-4 [Sakura-Tribe Elder](https://web.archive.org/web/20060123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSakura-Tribe%5D+%5BElder%5D) 4 [Mortipede](https://web.archive.org/web/20060123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMortipede%5D) 3 [Stinkweed Imp](https://web.archive.org/web/20060123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStinkweed%5D+%5BImp%5D) 2 [Shambling Shell](https://web.archive.org/web/20060123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShambling%5D+%5BShell%5D) 1 [Civic Wayfinder](https://web.archive.org/web/20060123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCivic%5D+%5BWayfinder%5D) 1 [Trophy Hunter](https://web.archive.org/web/20060123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTrophy%5D+%5BHunter%5D) 1 [Junktroller](https://web.archive.org/web/20060123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJunktroller%5D) 1 [Greater Mossdog](https://web.archive.org/web/20060123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGreater%5D+%5BMossdog%5D) 1 [Bramble Elemental](https://web.archive.org/web/20060123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBramble%5D+%5BElemental%5D) 1 [Golgari Rotwurm](https://web.archive.org/web/20060123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGolgari%5D+%5BRotwurm%5D) 1 [Helldozer](https://web.archive.org/web/20060123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHelldozer%5D) 
-
-##### Sorcery (2)
-
-2 [Vigor Mortis](https://web.archive.org/web/20060123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVigor%5D+%5BMortis%5D) 
-
-##### Instant (8)
-
-4 [Last Gasp](https://web.archive.org/web/20060123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLast%5D+%5BGasp%5D) 3 [Gaze of the Gorgon](https://web.archive.org/web/20060123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGaze%5D+%5Bof%5D+%5Bthe%5D+%5BGorgon%5D) 1 [Disembowel](https://web.archive.org/web/20060123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDisembowel%5D) 
-
-##### Artifact (2)
-
-2 [Golgari Signet](https://web.archive.org/web/20060123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGolgari%5D+%5BSignet%5D) 
-
-##### Enchantment (4)
-
-3 [Strands of Undeath](https://web.archive.org/web/20060123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStrands%5D+%5Bof%5D+%5BUndeath%5D) 1 [Golgari Germination](https://web.archive.org/web/20060123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGolgari%5D+%5BGermination%5D) 
-
-##### Land (24)
-
-13 [Swamp](https://web.archive.org/web/20060123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 9 [Forest](https://web.archive.org/web/20060123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 2 [Golgari Rot Farm](https://web.archive.org/web/20060123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGolgari%5D+%5BRot%5D+%5BFarm%5D) 
-
-60 Cards 
-
-##### Black (18)
-
-4 [Mortipede](https://web.archive.org/web/20060123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMortipede%5D) 3 [Stinkweed Imp](https://web.archive.org/web/20060123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStinkweed%5D+%5BImp%5D) 1 [Helldozer](https://web.archive.org/web/20060123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHelldozer%5D) 4 [Last Gasp](https://web.archive.org/web/20060123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLast%5D+%5BGasp%5D) 3 [Strands of Undeath](https://web.archive.org/web/20060123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStrands%5D+%5Bof%5D+%5BUndeath%5D) 2 [Vigor Mortis](https://web.archive.org/web/20060123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVigor%5D+%5BMortis%5D) 1 [Disembowel](https://web.archive.org/web/20060123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDisembowel%5D) 
-
-##### Green (8)
-
-4 [Sakura-Tribe Elder](https://web.archive.org/web/20060123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSakura-Tribe%5D+%5BElder%5D) 1 [Civic Wayfinder](https://web.archive.org/web/20060123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCivic%5D+%5BWayfinder%5D) 1 [Trophy Hunter](https://web.archive.org/web/20060123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTrophy%5D+%5BHunter%5D) 1 [Greater Mossdog](https://web.archive.org/web/20060123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGreater%5D+%5BMossdog%5D) 1 [Bramble Elemental](https://web.archive.org/web/20060123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBramble%5D+%5BElemental%5D) 
-
-##### Multi colored (7)
-
-2 [Shambling Shell](https://web.archive.org/web/20060123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShambling%5D+%5BShell%5D) 1 [Golgari Rotwurm](https://web.archive.org/web/20060123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGolgari%5D+%5BRotwurm%5D) 3 [Gaze of the Gorgon](https://web.archive.org/web/20060123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGaze%5D+%5Bof%5D+%5Bthe%5D+%5BGorgon%5D) 1 [Golgari Germination](https://web.archive.org/web/20060123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGolgari%5D+%5BGermination%5D) 
-
-##### Colorless (27)
-
-13 [Swamp](https://web.archive.org/web/20060123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 9 [Forest](https://web.archive.org/web/20060123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 2 [Golgari Rot Farm](https://web.archive.org/web/20060123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGolgari%5D+%5BRot%5D+%5BFarm%5D) 1 [Junktroller](https://web.archive.org/web/20060123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJunktroller%5D) 2 [Golgari Signet](https://web.archive.org/web/20060123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGolgari%5D+%5BSignet%5D) 
-
-60 Cards 
-
-##### 1 (1)
-
-1 [Disembowel](https://web.archive.org/web/20060123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDisembowel%5D) 
-
-##### 2 (10)
-
-4 [Sakura-Tribe Elder](https://web.archive.org/web/20060123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSakura-Tribe%5D+%5BElder%5D) 4 [Last Gasp](https://web.archive.org/web/20060123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLast%5D+%5BGasp%5D) 2 [Golgari Signet](https://web.archive.org/web/20060123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGolgari%5D+%5BSignet%5D) 
-
-##### 3 (8)
-
-3 [Stinkweed Imp](https://web.archive.org/web/20060123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStinkweed%5D+%5BImp%5D) 2 [Shambling Shell](https://web.archive.org/web/20060123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShambling%5D+%5BShell%5D) 1 [Civic Wayfinder](https://web.archive.org/web/20060123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCivic%5D+%5BWayfinder%5D) 1 [Trophy Hunter](https://web.archive.org/web/20060123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTrophy%5D+%5BHunter%5D) 1 [Golgari Germination](https://web.archive.org/web/20060123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGolgari%5D+%5BGermination%5D) 
-
-##### 4 (14)
-
-4 [Mortipede](https://web.archive.org/web/20060123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMortipede%5D) 1 [Junktroller](https://web.archive.org/web/20060123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJunktroller%5D) 1 [Greater Mossdog](https://web.archive.org/web/20060123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGreater%5D+%5BMossdog%5D) 3 [Gaze of the Gorgon](https://web.archive.org/web/20060123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGaze%5D+%5Bof%5D+%5Bthe%5D+%5BGorgon%5D) 3 [Strands of Undeath](https://web.archive.org/web/20060123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStrands%5D+%5Bof%5D+%5BUndeath%5D) 2 [Vigor Mortis](https://web.archive.org/web/20060123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVigor%5D+%5BMortis%5D) 
-
-##### 5 (2)
-
-1 [Bramble Elemental](https://web.archive.org/web/20060123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBramble%5D+%5BElemental%5D) 1 [Golgari Rotwurm](https://web.archive.org/web/20060123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGolgari%5D+%5BRotwurm%5D) 
-
-##### 6 (1)
-
-1 [Helldozer](https://web.archive.org/web/20060123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHelldozer%5D) 
-
-36 Cards 
-
-##### Common (52)
-
-13 [Swamp](https://web.archive.org/web/20060123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 9 [Forest](https://web.archive.org/web/20060123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 4 [Sakura-Tribe Elder](https://web.archive.org/web/20060123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSakura-Tribe%5D+%5BElder%5D) 4 [Mortipede](https://web.archive.org/web/20060123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMortipede%5D) 3 [Stinkweed Imp](https://web.archive.org/web/20060123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStinkweed%5D+%5BImp%5D) 2 [Shambling Shell](https://web.archive.org/web/20060123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShambling%5D+%5BShell%5D) 1 [Civic Wayfinder](https://web.archive.org/web/20060123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCivic%5D+%5BWayfinder%5D) 1 [Greater Mossdog](https://web.archive.org/web/20060123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGreater%5D+%5BMossdog%5D) 1 [Bramble Elemental](https://web.archive.org/web/20060123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBramble%5D+%5BElemental%5D) 1 [Golgari Rotwurm](https://web.archive.org/web/20060123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGolgari%5D+%5BRotwurm%5D) 4 [Last Gasp](https://web.archive.org/web/20060123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLast%5D+%5BGasp%5D) 3 [Gaze of the Gorgon](https://web.archive.org/web/20060123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGaze%5D+%5Bof%5D+%5Bthe%5D+%5BGorgon%5D) 3 [Strands of Undeath](https://web.archive.org/web/20060123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStrands%5D+%5Bof%5D+%5BUndeath%5D) 2 [Golgari Signet](https://web.archive.org/web/20060123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGolgari%5D+%5BSignet%5D) 1 [Disembowel](https://web.archive.org/web/20060123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDisembowel%5D) 
-
-##### Uncommon (7)
-
-2 [Golgari Rot Farm](https://web.archive.org/web/20060123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGolgari%5D+%5BRot%5D+%5BFarm%5D) 1 [Trophy Hunter](https://web.archive.org/web/20060123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTrophy%5D+%5BHunter%5D) 1 [Junktroller](https://web.archive.org/web/20060123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJunktroller%5D) 2 [Vigor Mortis](https://web.archive.org/web/20060123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVigor%5D+%5BMortis%5D) 1 [Golgari Germination](https://web.archive.org/web/20060123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGolgari%5D+%5BGermination%5D) 
-
-##### Rare (1)
-
-1 [Helldozer](https://web.archive.org/web/20060123000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHelldozer%5D) 
-
-60 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-
-[Deal Another Hand](https://web.archive.org/web/20060123000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mortipede)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Helldozer)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Stinkweed+Imp)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Bramble+Elemental)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Civic+Wayfinder)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Golgari+Signet)
-
-a:21:{i:0;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:5:"Swamp";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"13";}i:1;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Forest";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"9";}i:2;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Golgari Rot Farm";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"2";}i:3;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Sakura-Tribe Elder";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:4;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Mortipede";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:5;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Stinkweed Imp";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";}i:6;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Shambling Shell";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";}i:7;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Civic Wayfinder";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:8;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Trophy Hunter";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:9;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Junktroller";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:10;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Greater Mossdog";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:11;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Bramble Elemental";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:12;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Golgari Rotwurm";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:13;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Helldozer";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:14;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Last Gasp";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";}i:15;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Gaze of the Gorgon";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"3";}i:16;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Strands of Undeath";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"3";}i:17;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Vigor Mortis";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"2";}i:18;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Golgari Signet";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"2";}i:19;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Disembowel";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";}i:20;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Golgari Germination";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"1";}} 
+<section class="archive-deck" data-deck id="drafting_golgari_v">
+<h2>DRAFTING GOLGARI v.1.1</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (20)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSakura-Tribe%5D+%5BElder%5D">Sakura-Tribe Elder</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMortipede%5D">Mortipede</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStinkweed%5D+%5BImp%5D">Stinkweed Imp</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShambling%5D+%5BShell%5D">Shambling Shell</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCivic%5D+%5BWayfinder%5D">Civic Wayfinder</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTrophy%5D+%5BHunter%5D">Trophy Hunter</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJunktroller%5D">Junktroller</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGreater%5D+%5BMossdog%5D">Greater Mossdog</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBramble%5D+%5BElemental%5D">Bramble Elemental</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGolgari%5D+%5BRotwurm%5D">Golgari Rotwurm</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHelldozer%5D">Helldozer</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (2)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVigor%5D+%5BMortis%5D">Vigor Mortis</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (8)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLast%5D+%5BGasp%5D">Last Gasp</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGaze%5D+%5Bof%5D+%5Bthe%5D+%5BGorgon%5D">Gaze of the Gorgon</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDisembowel%5D">Disembowel</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (2)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGolgari%5D+%5BSignet%5D">Golgari Signet</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (4)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStrands%5D+%5Bof%5D+%5BUndeath%5D">Strands of Undeath</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGolgari%5D+%5BGermination%5D">Golgari Germination</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (24)</h4>
+<ul>
+<li data-quantity="13"><span class="archive-deck-quantity">13</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D">Swamp</a></li>
+<li data-quantity="9"><span class="archive-deck-quantity">9</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D">Forest</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGolgari%5D+%5BRot%5D+%5BFarm%5D">Golgari Rot Farm</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 There are still a dizzying number of changes I'd like to make to this deck, but it's early yet. Join me next week as I continue to play and evolve my Golgari draft deck into something that [Mortipede](https://web.archive.org/web/20060123000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mortipede), Gorgons, and the undead can call home. As always, speak up on the Message Boards and let me know what cards you would take out, what cards you would put in, and generally what you think of the deck.
 

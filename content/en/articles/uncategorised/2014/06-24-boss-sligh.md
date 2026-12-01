@@ -63,96 +63,69 @@ That has drastic implications in terms of how the deck operates. To function wit
 
 In order to get enough cheap red cards to fill out a deck, Tom had to dig deep into the Standard format and pull out many surprises. [Akroan Crusader](https://web.archive.org/web/20140624000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Akroan+Crusader), [Titan's Strength](https://web.archive.org/web/20140624000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Titan%27s+Strength), [Blinding Flare](https://web.archive.org/web/20140624000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blinding+Flare), and [Seismic Stomp](https://web.archive.org/web/20140624000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Seismic+Stomp) are not cards commonly seen in Constructed decks, but Tom made it work *en route* to winning the StarCityGames Invitational.
 
-#### Tom Ross's Mono-Red
-
-##### 
-
-[![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)](https://web.archive.org/web/20140624000000/http://magic.wizards.com/en/decklist/deck-list-0c77633ee9f2f6de9d1dbe7b20afa0b2.txt?n=Tom%20Ross%27s%20Mono-Red)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (26)
-
-4 [Firedrinker Satyr](https://web.archive.org/web/20140624000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Firedrinker%2BSatyr) 4 [Akroan Crusader](https://web.archive.org/web/20140624000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Akroan%2BCrusader) 2 [Rubblebelt Maaka](https://web.archive.org/web/20140624000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Rubblebelt%2BMaaka) 4 [Foundry Street Denizen](https://web.archive.org/web/20140624000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Foundry%2BStreet%2BDenizen) 4 [Legion Loyalist](https://web.archive.org/web/20140624000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Legion%2BLoyalist) 4 [Rakdos Cackler](https://web.archive.org/web/20140624000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Rakdos%2BCackler) 4 [Ash Zealot](https://web.archive.org/web/20140624000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Ash%2BZealot) 
-
-##### Sorcery (1)
-
-1 [Blinding Flare](https://web.archive.org/web/20140624000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Blinding%2BFlare) 
-
-##### Instant (8)
-
-2 [Lightning Strike](https://web.archive.org/web/20140624000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Lightning%2BStrike) 4 [Titan's Strength](https://web.archive.org/web/20140624000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Titan%2527s%2BStrength) 2 [Shock](https://web.archive.org/web/20140624000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Shock) 
-
-##### Enchantment (8)
-
-4 [Dragon Mantle](https://web.archive.org/web/20140624000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Dragon%2BMantle) 4 [Madcap Skills](https://web.archive.org/web/20140624000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Madcap%2BSkills) 
-
-##### Land (17)
-
-17 [Mountain](https://web.archive.org/web/20140624000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Mountain) 
-
-60 Cards 
-
-##### Sideboard (15)
-
-1 [Lightning Strike](https://web.archive.org/web/20140624000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Lightning%2BStrike) 1 [Harness by Force](https://web.archive.org/web/20140624000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Harness%2Bby%2BForce) 2 [Eidolon of the Great Revel](https://web.archive.org/web/20140624000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Eidolon%2Bof%2Bthe%2BGreat%2BRevel) 1 [Searing Blood](https://web.archive.org/web/20140624000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Searing%2BBlood) 4 [Skullcrack](https://web.archive.org/web/20140624000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Skullcrack) 1 [Peak Eruption](https://web.archive.org/web/20140624000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Peak%2BEruption) 1 [Seismic Stomp](https://web.archive.org/web/20140624000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Seismic%2BStomp) 1 [Mizzium Mortars](https://web.archive.org/web/20140624000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Mizzium%2BMortars) 2 [Magma Spray](https://web.archive.org/web/20140624000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Magma%2BSpray) 1 [Mutavault](https://web.archive.org/web/20140624000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Mutavault) 
-
-##### Red (53)
-
-1 [Blinding Flare](https://web.archive.org/web/20140624000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Blinding%2BFlare) 3 [Lightning Strike](https://web.archive.org/web/20140624000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Lightning%2BStrike) 4 [Dragon Mantle](https://web.archive.org/web/20140624000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Dragon%2BMantle) 4 [Titan's Strength](https://web.archive.org/web/20140624000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Titan%2527s%2BStrength) 4 [Firedrinker Satyr](https://web.archive.org/web/20140624000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Firedrinker%2BSatyr) 4 [Akroan Crusader](https://web.archive.org/web/20140624000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Akroan%2BCrusader) 2 [Rubblebelt Maaka](https://web.archive.org/web/20140624000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Rubblebelt%2BMaaka) 4 [Foundry Street Denizen](https://web.archive.org/web/20140624000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Foundry%2BStreet%2BDenizen) 4 [Madcap Skills](https://web.archive.org/web/20140624000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Madcap%2BSkills) 4 [Legion Loyalist](https://web.archive.org/web/20140624000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Legion%2BLoyalist) 4 [Ash Zealot](https://web.archive.org/web/20140624000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Ash%2BZealot) 2 [Shock](https://web.archive.org/web/20140624000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Shock) 1 [Harness by Force](https://web.archive.org/web/20140624000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Harness%2Bby%2BForce) 2 [Eidolon of the Great Revel](https://web.archive.org/web/20140624000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Eidolon%2Bof%2Bthe%2BGreat%2BRevel) 1 [Searing Blood](https://web.archive.org/web/20140624000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Searing%2BBlood) 4 [Skullcrack](https://web.archive.org/web/20140624000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Skullcrack) 1 [Peak Eruption](https://web.archive.org/web/20140624000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Peak%2BEruption) 1 [Seismic Stomp](https://web.archive.org/web/20140624000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Seismic%2BStomp) 1 [Mizzium Mortars](https://web.archive.org/web/20140624000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Mizzium%2BMortars) 2 [Magma Spray](https://web.archive.org/web/20140624000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Magma%2BSpray) 
-
-##### Multi colored (4)
-
-4 [Rakdos Cackler](https://web.archive.org/web/20140624000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Rakdos%2BCackler) 
-
-##### Colorless (18)
-
-17 [Mountain](https://web.archive.org/web/20140624000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Mountain) 1 [Mutavault](https://web.archive.org/web/20140624000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Mutavault) 
-
-75 Cards 
-
-##### 1 (33)
-
-1 [Blinding Flare](https://web.archive.org/web/20140624000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Blinding%2BFlare) 4 [Dragon Mantle](https://web.archive.org/web/20140624000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Dragon%2BMantle) 4 [Titan's Strength](https://web.archive.org/web/20140624000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Titan%2527s%2BStrength) 4 [Firedrinker Satyr](https://web.archive.org/web/20140624000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Firedrinker%2BSatyr) 4 [Akroan Crusader](https://web.archive.org/web/20140624000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Akroan%2BCrusader) 4 [Foundry Street Denizen](https://web.archive.org/web/20140624000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Foundry%2BStreet%2BDenizen) 4 [Legion Loyalist](https://web.archive.org/web/20140624000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Legion%2BLoyalist) 4 [Rakdos Cackler](https://web.archive.org/web/20140624000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Rakdos%2BCackler) 2 [Shock](https://web.archive.org/web/20140624000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Shock) 2 [Magma Spray](https://web.archive.org/web/20140624000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Magma%2BSpray) 
-
-##### 2 (20)
-
-3 [Lightning Strike](https://web.archive.org/web/20140624000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Lightning%2BStrike) 4 [Madcap Skills](https://web.archive.org/web/20140624000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Madcap%2BSkills) 4 [Ash Zealot](https://web.archive.org/web/20140624000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Ash%2BZealot) 2 [Eidolon of the Great Revel](https://web.archive.org/web/20140624000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Eidolon%2Bof%2Bthe%2BGreat%2BRevel) 1 [Searing Blood](https://web.archive.org/web/20140624000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Searing%2BBlood) 4 [Skullcrack](https://web.archive.org/web/20140624000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Skullcrack) 1 [Seismic Stomp](https://web.archive.org/web/20140624000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Seismic%2BStomp) 1 [Mizzium Mortars](https://web.archive.org/web/20140624000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Mizzium%2BMortars) 
-
-##### 3 (2)
-
-1 [Harness by Force](https://web.archive.org/web/20140624000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Harness%2Bby%2BForce) 1 [Peak Eruption](https://web.archive.org/web/20140624000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Peak%2BEruption) 
-
-##### 4 (2)
-
-2 [Rubblebelt Maaka](https://web.archive.org/web/20140624000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Rubblebelt%2BMaaka) 
-
-57 Cards 
-
-##### Common (47)
-
-3 [Lightning Strike](https://web.archive.org/web/20140624000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Lightning%2BStrike) 4 [Dragon Mantle](https://web.archive.org/web/20140624000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Dragon%2BMantle) 4 [Titan's Strength](https://web.archive.org/web/20140624000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Titan%2527s%2BStrength) 4 [Akroan Crusader](https://web.archive.org/web/20140624000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Akroan%2BCrusader) 2 [Rubblebelt Maaka](https://web.archive.org/web/20140624000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Rubblebelt%2BMaaka) 4 [Foundry Street Denizen](https://web.archive.org/web/20140624000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Foundry%2BStreet%2BDenizen) 4 [Madcap Skills](https://web.archive.org/web/20140624000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Madcap%2BSkills) 17 [Mountain](https://web.archive.org/web/20140624000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Mountain) 2 [Shock](https://web.archive.org/web/20140624000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Shock) 1 [Seismic Stomp](https://web.archive.org/web/20140624000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Seismic%2BStomp) 2 [Magma Spray](https://web.archive.org/web/20140624000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Magma%2BSpray) 
-
-##### Uncommon (11)
-
-1 [Blinding Flare](https://web.archive.org/web/20140624000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Blinding%2BFlare) 4 [Rakdos Cackler](https://web.archive.org/web/20140624000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Rakdos%2BCackler) 1 [Searing Blood](https://web.archive.org/web/20140624000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Searing%2BBlood) 4 [Skullcrack](https://web.archive.org/web/20140624000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Skullcrack) 1 [Peak Eruption](https://web.archive.org/web/20140624000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Peak%2BEruption) 
-
-##### Rare (17)
-
-4 [Firedrinker Satyr](https://web.archive.org/web/20140624000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Firedrinker%2BSatyr) 4 [Legion Loyalist](https://web.archive.org/web/20140624000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Legion%2BLoyalist) 4 [Ash Zealot](https://web.archive.org/web/20140624000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Ash%2BZealot) 1 [Harness by Force](https://web.archive.org/web/20140624000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Harness%2Bby%2BForce) 2 [Eidolon of the Great Revel](https://web.archive.org/web/20140624000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Eidolon%2Bof%2Bthe%2BGreat%2BRevel) 1 [Mizzium Mortars](https://web.archive.org/web/20140624000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Mizzium%2BMortars) 1 [Mutavault](https://web.archive.org/web/20140624000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Mutavault) 
-
-75 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Blinding+Flare) 
-
-[Deal Another Hand](https://web.archive.org/web/20140624000000/http://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Dragon+Mantle)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Akroan+Crusader)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Rakdos+Cackler)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Legion+Loyalist)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Rubblebelt+Maaka)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
+<section class="archive-deck" data-deck id="tom_rosss_mono-red">
+<h2>Tom Ross's Mono-Red</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (26)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Firedrinker%2BSatyr">Firedrinker Satyr</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Akroan%2BCrusader">Akroan Crusader</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Rubblebelt%2BMaaka">Rubblebelt Maaka</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Foundry%2BStreet%2BDenizen">Foundry Street Denizen</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Legion%2BLoyalist">Legion Loyalist</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Rakdos%2BCackler">Rakdos Cackler</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Ash%2BZealot">Ash Zealot</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (1)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Blinding%2BFlare">Blinding Flare</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (8)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Lightning%2BStrike">Lightning Strike</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Titan%2527s%2BStrength">Titan's Strength</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Shock">Shock</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (8)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Dragon%2BMantle">Dragon Mantle</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Madcap%2BSkills">Madcap Skills</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (17)</h4>
+<ul>
+<li data-quantity="17"><span class="archive-deck-quantity">17</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Mountain">Mountain</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (15)</h3>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Lightning%2BStrike">Lightning Strike</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Harness%2Bby%2BForce">Harness by Force</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Eidolon%2Bof%2Bthe%2BGreat%2BRevel">Eidolon of the Great Revel</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Searing%2BBlood">Searing Blood</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Skullcrack">Skullcrack</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Peak%2BEruption">Peak Eruption</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Seismic%2BStomp">Seismic Stomp</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Mizzium%2BMortars">Mizzium Mortars</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Magma%2BSpray">Magma Spray</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Mutavault">Mutavault</a></li>
+</ul>
+</div>
+</div>
+</div>
+</section>

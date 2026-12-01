@@ -160,121 +160,81 @@ Putting it all together, here's our full Walls + Seismic decklist.
 
 **NOTE**: Decklists automatically pull the most recently printed card images from Gatherer. The card images you see here will differ from the received product depending on when you last visited this page, including any special frame treatments which aren't already in *Jumpstart*. Once *Jumpstart* has been added to Gatherer, you can view the exact printings there.
 
-#### Walls + Seismic
-
-##### 
-
-![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png)![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (15)
-
-1 [Towering Titan](https://web.archive.org/web/20200618000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTowering%5D+%5BTitan%5D) 1 [Carven Caryatid](https://web.archive.org/web/20200618000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCarven%5D+%5BCaryatid%5D) 1 [Gargoyle Sentinel](https://web.archive.org/web/20200618000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGargoyle%5D+%5BSentinel%5D) 1 [Overgrown Battlement](https://web.archive.org/web/20200618000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOvergrown%5D+%5BBattlement%5D) 1 [Wall of Blossoms](https://web.archive.org/web/20200618000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWall%5D+%5Bof%5D+%5BBlossoms%5D) 1 [Grave Bramble](https://web.archive.org/web/20200618000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrave%5D+%5BBramble%5D) 1 [Wall of Vines](https://web.archive.org/web/20200618000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWall%5D+%5Bof%5D+%5BVines%5D) 1 [Roving Keep](https://web.archive.org/web/20200618000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRoving%5D+%5BKeep%5D) 1 [Portcullis Vine](https://web.archive.org/web/20200618000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPortcullis%5D+%5BVine%5D) 1 [Grim Lavamancer](https://web.archive.org/web/20200618000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrim%5D+%5BLavamancer%5D) 1 [Cinder Elemental](https://web.archive.org/web/20200618000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCinder%5D+%5BElemental%5D) 1 [Seismic Elemental](https://web.archive.org/web/20200618000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeismic%5D+%5BElemental%5D) 1 [Ashmouth Hound](https://web.archive.org/web/20200618000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAshmouth%5D+%5BHound%5D) 1 [Bloodrock Cyclops](https://web.archive.org/web/20200618000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBloodrock%5D+%5BCyclops%5D) 1 [Molten Ravager](https://web.archive.org/web/20200618000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMolten%5D+%5BRavager%5D)
-
-##### Sorcery (1)
-
-1 [Spitting Earth](https://web.archive.org/web/20200618000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpitting%5D+%5BEarth%5D)
-
-##### Instant (5)
-
-1 [Crushing Canopy](https://web.archive.org/web/20200618000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrushing%5D+%5BCanopy%5D) 1 [Magmaquake](https://web.archive.org/web/20200618000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMagmaquake%5D) 1 [Magma Jet](https://web.archive.org/web/20200618000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMagma%5D+%5BJet%5D) 1 [Volcanic Fallout](https://web.archive.org/web/20200618000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVolcanic%5D+%5BFallout%5D) 1 [Volcanic Geyser](https://web.archive.org/web/20200618000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVolcanic%5D+%5BGeyser%5D)
-
-##### Artifact (2)
-
-1 [Warmonger's Chariot](https://web.archive.org/web/20200618000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWarmonger%5D+%5BChariot%5D) 1 [Mana Geode](https://web.archive.org/web/20200618000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMana%5D+%5BGeode%5D)
-
-##### Enchantment (1)
-
-1 [Assault Formation](https://web.archive.org/web/20200618000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAssault%5D+%5BFormation%5D)
-
-##### Land (14)
-
-1 [Thriving Grove](https://web.archive.org/web/20200618000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThriving%5D+%5BGrove%5D) 6 [Forest](https://web.archive.org/web/20200618000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 1 [Thriving Bluff](https://web.archive.org/web/20200618000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThriving%5D+%5BBluff%5D) 6 [Mountain](https://web.archive.org/web/20200618000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D)
-
-##### Other (2)
-
-1 Walls Forest 1 Seismic Mountain
-
-40 Cards
-
-##### Red (11)
-
-1 [Grim Lavamancer](https://web.archive.org/web/20200618000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrim%5D+%5BLavamancer%5D) 1 [Magmaquake](https://web.archive.org/web/20200618000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMagmaquake%5D) 1 [Cinder Elemental](https://web.archive.org/web/20200618000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCinder%5D+%5BElemental%5D) 1 [Magma Jet](https://web.archive.org/web/20200618000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMagma%5D+%5BJet%5D) 1 [Seismic Elemental](https://web.archive.org/web/20200618000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeismic%5D+%5BElemental%5D) 1 [Volcanic Fallout](https://web.archive.org/web/20200618000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVolcanic%5D+%5BFallout%5D) 1 [Ashmouth Hound](https://web.archive.org/web/20200618000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAshmouth%5D+%5BHound%5D) 1 [Bloodrock Cyclops](https://web.archive.org/web/20200618000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBloodrock%5D+%5BCyclops%5D) 1 [Molten Ravager](https://web.archive.org/web/20200618000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMolten%5D+%5BRavager%5D) 1 [Spitting Earth](https://web.archive.org/web/20200618000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpitting%5D+%5BEarth%5D) 1 [Volcanic Geyser](https://web.archive.org/web/20200618000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVolcanic%5D+%5BGeyser%5D)
-
-##### Green (9)
-
-1 [Towering Titan](https://web.archive.org/web/20200618000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTowering%5D+%5BTitan%5D) 1 [Assault Formation](https://web.archive.org/web/20200618000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAssault%5D+%5BFormation%5D) 1 [Carven Caryatid](https://web.archive.org/web/20200618000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCarven%5D+%5BCaryatid%5D) 1 [Overgrown Battlement](https://web.archive.org/web/20200618000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOvergrown%5D+%5BBattlement%5D) 1 [Wall of Blossoms](https://web.archive.org/web/20200618000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWall%5D+%5Bof%5D+%5BBlossoms%5D) 1 [Crushing Canopy](https://web.archive.org/web/20200618000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrushing%5D+%5BCanopy%5D) 1 [Grave Bramble](https://web.archive.org/web/20200618000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrave%5D+%5BBramble%5D) 1 [Wall of Vines](https://web.archive.org/web/20200618000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWall%5D+%5Bof%5D+%5BVines%5D) 1 [Portcullis Vine](https://web.archive.org/web/20200618000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPortcullis%5D+%5BVine%5D)
-
-##### Colorless (20)
-
-1 [Gargoyle Sentinel](https://web.archive.org/web/20200618000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGargoyle%5D+%5BSentinel%5D) 1 [Warmonger's Chariot](https://web.archive.org/web/20200618000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWarmonger%5D+%5BChariot%5D) 1 [Thriving Grove](https://web.archive.org/web/20200618000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThriving%5D+%5BGrove%5D) 1 [Roving Keep](https://web.archive.org/web/20200618000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRoving%5D+%5BKeep%5D) 1 Walls Forest 6 [Forest](https://web.archive.org/web/20200618000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 1 [Mana Geode](https://web.archive.org/web/20200618000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMana%5D+%5BGeode%5D) 1 [Thriving Bluff](https://web.archive.org/web/20200618000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThriving%5D+%5BBluff%5D) 1 Seismic Mountain 6 [Mountain](https://web.archive.org/web/20200618000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D)
-
-40 Cards
-
-##### 1 (3)
-
-1 [Wall of Vines](https://web.archive.org/web/20200618000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWall%5D+%5Bof%5D+%5BVines%5D) 1 [Portcullis Vine](https://web.archive.org/web/20200618000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPortcullis%5D+%5BVine%5D) 1 [Grim Lavamancer](https://web.archive.org/web/20200618000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrim%5D+%5BLavamancer%5D)
-
-##### 2 (9)
-
-1 [Assault Formation](https://web.archive.org/web/20200618000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAssault%5D+%5BFormation%5D) 1 [Overgrown Battlement](https://web.archive.org/web/20200618000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOvergrown%5D+%5BBattlement%5D) 1 [Wall of Blossoms](https://web.archive.org/web/20200618000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWall%5D+%5Bof%5D+%5BBlossoms%5D) 1 [Warmonger's Chariot](https://web.archive.org/web/20200618000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWarmonger%5D+%5BChariot%5D) 1 [Magmaquake](https://web.archive.org/web/20200618000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMagmaquake%5D) 1 [Magma Jet](https://web.archive.org/web/20200618000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMagma%5D+%5BJet%5D) 1 [Ashmouth Hound](https://web.archive.org/web/20200618000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAshmouth%5D+%5BHound%5D) 1 [Spitting Earth](https://web.archive.org/web/20200618000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpitting%5D+%5BEarth%5D) 1 [Volcanic Geyser](https://web.archive.org/web/20200618000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVolcanic%5D+%5BGeyser%5D)
-
-##### 3 (8)
-
-1 [Carven Caryatid](https://web.archive.org/web/20200618000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCarven%5D+%5BCaryatid%5D) 1 [Gargoyle Sentinel](https://web.archive.org/web/20200618000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGargoyle%5D+%5BSentinel%5D) 1 [Crushing Canopy](https://web.archive.org/web/20200618000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrushing%5D+%5BCanopy%5D) 1 [Grave Bramble](https://web.archive.org/web/20200618000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrave%5D+%5BBramble%5D) 1 [Volcanic Fallout](https://web.archive.org/web/20200618000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVolcanic%5D+%5BFallout%5D) 1 [Bloodrock Cyclops](https://web.archive.org/web/20200618000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBloodrock%5D+%5BCyclops%5D) 1 [Mana Geode](https://web.archive.org/web/20200618000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMana%5D+%5BGeode%5D) 1 [Molten Ravager](https://web.archive.org/web/20200618000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMolten%5D+%5BRavager%5D)
-
-##### 4 (1)
-
-1 [Cinder Elemental](https://web.archive.org/web/20200618000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCinder%5D+%5BElemental%5D)
-
-##### 5 (1)
-
-1 [Seismic Elemental](https://web.archive.org/web/20200618000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeismic%5D+%5BElemental%5D)
-
-##### 6 (1)
-
-1 [Towering Titan](https://web.archive.org/web/20200618000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTowering%5D+%5BTitan%5D)
-
-##### 7 (1)
-
-1 [Roving Keep](https://web.archive.org/web/20200618000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRoving%5D+%5BKeep%5D)
-
-24 Cards
-
-##### Common (26)
-
-1 [Crushing Canopy](https://web.archive.org/web/20200618000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrushing%5D+%5BCanopy%5D) 1 [Grave Bramble](https://web.archive.org/web/20200618000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrave%5D+%5BBramble%5D) 1 [Thriving Grove](https://web.archive.org/web/20200618000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThriving%5D+%5BGrove%5D) 1 [Wall of Vines](https://web.archive.org/web/20200618000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWall%5D+%5Bof%5D+%5BVines%5D) 1 [Roving Keep](https://web.archive.org/web/20200618000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRoving%5D+%5BKeep%5D) 1 Walls Forest 1 [Portcullis Vine](https://web.archive.org/web/20200618000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPortcullis%5D+%5BVine%5D) 6 [Forest](https://web.archive.org/web/20200618000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 1 [Ashmouth Hound](https://web.archive.org/web/20200618000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAshmouth%5D+%5BHound%5D) 1 [Bloodrock Cyclops](https://web.archive.org/web/20200618000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBloodrock%5D+%5BCyclops%5D) 1 [Mana Geode](https://web.archive.org/web/20200618000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMana%5D+%5BGeode%5D) 1 [Molten Ravager](https://web.archive.org/web/20200618000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMolten%5D+%5BRavager%5D) 1 [Spitting Earth](https://web.archive.org/web/20200618000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpitting%5D+%5BEarth%5D) 1 [Thriving Bluff](https://web.archive.org/web/20200618000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThriving%5D+%5BBluff%5D) 1 Seismic Mountain 6 [Mountain](https://web.archive.org/web/20200618000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D)
-
-##### Uncommon (10)
-
-1 [Carven Caryatid](https://web.archive.org/web/20200618000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCarven%5D+%5BCaryatid%5D) 1 [Gargoyle Sentinel](https://web.archive.org/web/20200618000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGargoyle%5D+%5BSentinel%5D) 1 [Overgrown Battlement](https://web.archive.org/web/20200618000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOvergrown%5D+%5BBattlement%5D) 1 [Wall of Blossoms](https://web.archive.org/web/20200618000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWall%5D+%5Bof%5D+%5BBlossoms%5D) 1 [Warmonger's Chariot](https://web.archive.org/web/20200618000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWarmonger%5D+%5BChariot%5D) 1 [Cinder Elemental](https://web.archive.org/web/20200618000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCinder%5D+%5BElemental%5D) 1 [Magma Jet](https://web.archive.org/web/20200618000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMagma%5D+%5BJet%5D) 1 [Seismic Elemental](https://web.archive.org/web/20200618000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeismic%5D+%5BElemental%5D) 1 [Volcanic Fallout](https://web.archive.org/web/20200618000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVolcanic%5D+%5BFallout%5D) 1 [Volcanic Geyser](https://web.archive.org/web/20200618000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVolcanic%5D+%5BGeyser%5D)
-
-##### Rare (3)
-
-1 [Assault Formation](https://web.archive.org/web/20200618000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAssault%5D+%5BFormation%5D) 1 [Grim Lavamancer](https://web.archive.org/web/20200618000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrim%5D+%5BLavamancer%5D) 1 [Magmaquake](https://web.archive.org/web/20200618000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMagmaquake%5D)
-
-##### Mythic (1)
-
-1 [Towering Titan](https://web.archive.org/web/20200618000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTowering%5D+%5BTitan%5D)
-
-40 Cards
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Towering+Titan)
-
-[Deal Another Hand](https://web.archive.org/web/20200618000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Grim+Lavamancer)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Towering+Titan)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Roving+Keep)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Spitting+Earth)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Warmonger%27s+Chariot)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Volcanic+Fallout)
-
-a:30:{i:0;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Towering Titan";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:1;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Assault Formation";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"1";}i:2;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Carven Caryatid";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:3;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Gargoyle Sentinel";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:4;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Overgrown Battlement";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:5;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Wall of Blossoms";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:6;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Warmonger's Chariot";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"1";}i:7;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Crushing Canopy";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";}i:8;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Grave Bramble";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:9;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Thriving Grove";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";}i:10;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Wall of Vines";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:11;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Roving Keep";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:12;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":0:{}s:4:"type";s:5:"Other";s:10:"deck\_count";s:1:"1";}i:13;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Portcullis Vine";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:14;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Forest";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"6";}i:15;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Grim Lavamancer";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:16;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Magmaquake";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";}i:17;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Cinder Elemental";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:18;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Magma Jet";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";}i:19;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Seismic Elemental";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:20;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Volcanic Fallout";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";}i:21;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Ashmouth Hound";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:22;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Bloodrock Cyclops";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:23;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Mana Geode";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"1";}i:24;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Molten Ravager";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:25;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Spitting Earth";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";}i:26;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Thriving Bluff";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";}i:27;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":0:{}s:4:"type";s:5:"Other";s:10:"deck\_count";s:1:"1";}i:28;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Volcanic Geyser";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";}i:29;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Mountain";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"6";}}
+<section class="archive-deck" data-deck id="walls__seismic">
+<h2>Walls + Seismic</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (40)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (15)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTowering%5D+%5BTitan%5D">Towering Titan</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCarven%5D+%5BCaryatid%5D">Carven Caryatid</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGargoyle%5D+%5BSentinel%5D">Gargoyle Sentinel</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOvergrown%5D+%5BBattlement%5D">Overgrown Battlement</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWall%5D+%5Bof%5D+%5BBlossoms%5D">Wall of Blossoms</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrave%5D+%5BBramble%5D">Grave Bramble</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWall%5D+%5Bof%5D+%5BVines%5D">Wall of Vines</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRoving%5D+%5BKeep%5D">Roving Keep</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPortcullis%5D+%5BVine%5D">Portcullis Vine</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrim%5D+%5BLavamancer%5D">Grim Lavamancer</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCinder%5D+%5BElemental%5D">Cinder Elemental</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeismic%5D+%5BElemental%5D">Seismic Elemental</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAshmouth%5D+%5BHound%5D">Ashmouth Hound</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBloodrock%5D+%5BCyclops%5D">Bloodrock Cyclops</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMolten%5D+%5BRavager%5D">Molten Ravager</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (1)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpitting%5D+%5BEarth%5D">Spitting Earth</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (5)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrushing%5D+%5BCanopy%5D">Crushing Canopy</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMagmaquake%5D">Magmaquake</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMagma%5D+%5BJet%5D">Magma Jet</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVolcanic%5D+%5BFallout%5D">Volcanic Fallout</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVolcanic%5D+%5BGeyser%5D">Volcanic Geyser</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (2)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWarmonger%5D+%5BChariot%5D">Warmonger's Chariot</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMana%5D+%5BGeode%5D">Mana Geode</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (1)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAssault%5D+%5BFormation%5D">Assault Formation</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (14)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThriving%5D+%5BGrove%5D">Thriving Grove</a></li>
+<li data-quantity="6"><span class="archive-deck-quantity">6</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D">Forest</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThriving%5D+%5BBluff%5D">Thriving Bluff</a></li>
+<li data-quantity="6"><span class="archive-deck-quantity">6</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D">Mountain</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Other (2)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Walls+Forest">Walls Forest</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Seismic+Mountain">Seismic Mountain</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 Every combination in *Jumpstart* creates a unique deck structure and experience, and you can imagine how differently combinations like Walls + Milling or Seismic + Cats would play out—it really is a totally different experience each time you mix these boosters.
 

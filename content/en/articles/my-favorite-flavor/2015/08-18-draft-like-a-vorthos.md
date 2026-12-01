@@ -156,107 +156,62 @@ The rest of the pack wasn't great for me, but I did manage to get another [Skaab
 
 In the end, this was my deck:
 
-#### Skaab Attack
-
-##### 
-
- ![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (13)
-
-2 [Skaab goliath](https://web.archive.org/web/20150818000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkaab%5D+%5Bgoliath%5D) 1 [Screeching Skaab](https://web.archive.org/web/20150818000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScreeching%5D+%5BSkaab%5D) 2 [Shambling Ghoul](https://web.archive.org/web/20150818000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShambling%5D+%5BGhoul%5D) 2 [Scrapskin Drake](https://web.archive.org/web/20150818000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScrapskin%5D+%5BDrake%5D) 1 [Fleshbag Marauder](https://web.archive.org/web/20150818000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFleshbag%5D+%5BMarauder%5D) 1 [Returned Centaur](https://web.archive.org/web/20150818000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReturned%5D+%5BCentaur%5D) 1 [Catacomb Slug](https://web.archive.org/web/20150818000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCatacomb%5D+%5BSlug%5D) 1 [Revenant](https://web.archive.org/web/20150818000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRevenant%5D) 1 [Deep-Sea Terror](https://web.archive.org/web/20150818000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeep-Sea%5D+%5BTerror%5D) 1 [Alhammarret, High Arbiter](https://web.archive.org/web/20150818000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAlhammarret,%5D+%5BHigh%5D+%5BArbiter%5D) 
-
-##### Sorcery (3)
-
-1 [Macabre Waltz](https://web.archive.org/web/20150818000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMacabre%5D+%5BWaltz%5D) 1 [Read the Bones](https://web.archive.org/web/20150818000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRead%5D+%5Bthe%5D+%5BBones%5D) 1 [Necromantic Summons](https://web.archive.org/web/20150818000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNecromantic%5D+%5BSummons%5D) 
-
-##### Instant (6)
-
-1 [Touch of Moonglove](https://web.archive.org/web/20150818000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTouch%5D+%5Bof%5D+%5BMoonglove%5D) 1 [Disperse](https://web.archive.org/web/20150818000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDisperse%5D) 1 [Turn to Frog](https://web.archive.org/web/20150818000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTurn%5D+%5Bto%5D+%5BFrog%5D) 1 [Dark Dabbling](https://web.archive.org/web/20150818000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDark%5D+%5BDabbling%5D) 2 [Bone to Ash](https://web.archive.org/web/20150818000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBone%5D+%5Bto%5D+%5BAsh%5D) 
-
-##### Enchantment (1)
-
-1 [Claustrophobia](https://web.archive.org/web/20150818000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BClaustrophobia%5D) 
-
-##### Land (17)
-
-9 [Island](https://web.archive.org/web/20150818000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 8 [Swamp](https://web.archive.org/web/20150818000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 
-
-40 Cards 
-
-##### Blue (12)
-
-2 [Skaab goliath](https://web.archive.org/web/20150818000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkaab%5D+%5Bgoliath%5D) 1 [Disperse](https://web.archive.org/web/20150818000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDisperse%5D) 1 [Screeching Skaab](https://web.archive.org/web/20150818000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScreeching%5D+%5BSkaab%5D) 1 [Turn to Frog](https://web.archive.org/web/20150818000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTurn%5D+%5Bto%5D+%5BFrog%5D) 2 [Scrapskin Drake](https://web.archive.org/web/20150818000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScrapskin%5D+%5BDrake%5D) 1 [Claustrophobia](https://web.archive.org/web/20150818000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BClaustrophobia%5D) 2 [Bone to Ash](https://web.archive.org/web/20150818000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBone%5D+%5Bto%5D+%5BAsh%5D) 1 [Deep-Sea Terror](https://web.archive.org/web/20150818000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeep-Sea%5D+%5BTerror%5D) 1 [Alhammarret, High Arbiter](https://web.archive.org/web/20150818000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAlhammarret,%5D+%5BHigh%5D+%5BArbiter%5D) 
-
-##### Black (11)
-
-1 [Touch of Moonglove](https://web.archive.org/web/20150818000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTouch%5D+%5Bof%5D+%5BMoonglove%5D) 1 [Macabre Waltz](https://web.archive.org/web/20150818000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMacabre%5D+%5BWaltz%5D) 2 [Shambling Ghoul](https://web.archive.org/web/20150818000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShambling%5D+%5BGhoul%5D) 1 [Dark Dabbling](https://web.archive.org/web/20150818000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDark%5D+%5BDabbling%5D) 1 [Fleshbag Marauder](https://web.archive.org/web/20150818000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFleshbag%5D+%5BMarauder%5D) 1 [Read the Bones](https://web.archive.org/web/20150818000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRead%5D+%5Bthe%5D+%5BBones%5D) 1 [Returned Centaur](https://web.archive.org/web/20150818000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReturned%5D+%5BCentaur%5D) 1 [Catacomb Slug](https://web.archive.org/web/20150818000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCatacomb%5D+%5BSlug%5D) 1 [Necromantic Summons](https://web.archive.org/web/20150818000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNecromantic%5D+%5BSummons%5D) 1 [Revenant](https://web.archive.org/web/20150818000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRevenant%5D) 
-
-##### Colorless (17)
-
-9 [Island](https://web.archive.org/web/20150818000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 8 [Swamp](https://web.archive.org/web/20150818000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 
-
-40 Cards 
-
-##### 1 (1)
-
-1 [Touch of Moonglove](https://web.archive.org/web/20150818000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTouch%5D+%5Bof%5D+%5BMoonglove%5D) 
-
-##### 2 (6)
-
-1 [Disperse](https://web.archive.org/web/20150818000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDisperse%5D) 1 [Screeching Skaab](https://web.archive.org/web/20150818000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScreeching%5D+%5BSkaab%5D) 1 [Turn to Frog](https://web.archive.org/web/20150818000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTurn%5D+%5Bto%5D+%5BFrog%5D) 1 [Macabre Waltz](https://web.archive.org/web/20150818000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMacabre%5D+%5BWaltz%5D) 2 [Shambling Ghoul](https://web.archive.org/web/20150818000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShambling%5D+%5BGhoul%5D) 
-
-##### 3 (6)
-
-2 [Scrapskin Drake](https://web.archive.org/web/20150818000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScrapskin%5D+%5BDrake%5D) 1 [Claustrophobia](https://web.archive.org/web/20150818000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BClaustrophobia%5D) 1 [Dark Dabbling](https://web.archive.org/web/20150818000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDark%5D+%5BDabbling%5D) 1 [Fleshbag Marauder](https://web.archive.org/web/20150818000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFleshbag%5D+%5BMarauder%5D) 1 [Read the Bones](https://web.archive.org/web/20150818000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRead%5D+%5Bthe%5D+%5BBones%5D) 
-
-##### 4 (3)
-
-2 [Bone to Ash](https://web.archive.org/web/20150818000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBone%5D+%5Bto%5D+%5BAsh%5D) 1 [Returned Centaur](https://web.archive.org/web/20150818000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReturned%5D+%5BCentaur%5D) 
-
-##### 5 (3)
-
-1 [Catacomb Slug](https://web.archive.org/web/20150818000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCatacomb%5D+%5BSlug%5D) 1 [Necromantic Summons](https://web.archive.org/web/20150818000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNecromantic%5D+%5BSummons%5D) 1 [Revenant](https://web.archive.org/web/20150818000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRevenant%5D) 
-
-##### 6 (3)
-
-2 [Skaab goliath](https://web.archive.org/web/20150818000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkaab%5D+%5Bgoliath%5D) 1 [Deep-Sea Terror](https://web.archive.org/web/20150818000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeep-Sea%5D+%5BTerror%5D) 
-
-##### 7 (1)
-
-1 [Alhammarret, High Arbiter](https://web.archive.org/web/20150818000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAlhammarret,%5D+%5BHigh%5D+%5BArbiter%5D) 
-
-23 Cards 
-
-##### Common (33)
-
-1 [Touch of Moonglove](https://web.archive.org/web/20150818000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTouch%5D+%5Bof%5D+%5BMoonglove%5D) 1 [Disperse](https://web.archive.org/web/20150818000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDisperse%5D) 1 [Screeching Skaab](https://web.archive.org/web/20150818000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScreeching%5D+%5BSkaab%5D) 1 [Macabre Waltz](https://web.archive.org/web/20150818000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMacabre%5D+%5BWaltz%5D) 2 [Shambling Ghoul](https://web.archive.org/web/20150818000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShambling%5D+%5BGhoul%5D) 2 [Scrapskin Drake](https://web.archive.org/web/20150818000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScrapskin%5D+%5BDrake%5D) 1 [Claustrophobia](https://web.archive.org/web/20150818000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BClaustrophobia%5D) 1 [Dark Dabbling](https://web.archive.org/web/20150818000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDark%5D+%5BDabbling%5D) 1 [Read the Bones](https://web.archive.org/web/20150818000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRead%5D+%5Bthe%5D+%5BBones%5D) 2 [Bone to Ash](https://web.archive.org/web/20150818000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBone%5D+%5Bto%5D+%5BAsh%5D) 1 [Returned Centaur](https://web.archive.org/web/20150818000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReturned%5D+%5BCentaur%5D) 1 [Catacomb Slug](https://web.archive.org/web/20150818000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCatacomb%5D+%5BSlug%5D) 1 [Deep-Sea Terror](https://web.archive.org/web/20150818000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeep-Sea%5D+%5BTerror%5D) 9 [Island](https://web.archive.org/web/20150818000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 8 [Swamp](https://web.archive.org/web/20150818000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 
-
-##### Uncommon (6)
-
-2 [Skaab goliath](https://web.archive.org/web/20150818000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkaab%5D+%5Bgoliath%5D) 1 [Turn to Frog](https://web.archive.org/web/20150818000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTurn%5D+%5Bto%5D+%5BFrog%5D) 1 [Fleshbag Marauder](https://web.archive.org/web/20150818000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFleshbag%5D+%5BMarauder%5D) 1 [Necromantic Summons](https://web.archive.org/web/20150818000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNecromantic%5D+%5BSummons%5D) 1 [Revenant](https://web.archive.org/web/20150818000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRevenant%5D) 
-
-##### Rare (1)
-
-1 [Alhammarret, High Arbiter](https://web.archive.org/web/20150818000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAlhammarret,%5D+%5BHigh%5D+%5BArbiter%5D) 
-
-40 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Skaab+goliath)
-
-[Deal Another Hand](https://web.archive.org/web/20150818000000/http://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Shambling+Ghoul)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Read+the+Bones)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Disperse)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Scrapskin+Drake)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Bone+to+Ash)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
+<section class="archive-deck" data-deck id="skaab_attack">
+<h2>Skaab Attack</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (40)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (13)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkaab%5D+%5Bgoliath%5D">Skaab goliath</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScreeching%5D+%5BSkaab%5D">Screeching Skaab</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShambling%5D+%5BGhoul%5D">Shambling Ghoul</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScrapskin%5D+%5BDrake%5D">Scrapskin Drake</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFleshbag%5D+%5BMarauder%5D">Fleshbag Marauder</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReturned%5D+%5BCentaur%5D">Returned Centaur</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCatacomb%5D+%5BSlug%5D">Catacomb Slug</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRevenant%5D">Revenant</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeep-Sea%5D+%5BTerror%5D">Deep-Sea Terror</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAlhammarret,%5D+%5BHigh%5D+%5BArbiter%5D">Alhammarret, High Arbiter</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (3)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMacabre%5D+%5BWaltz%5D">Macabre Waltz</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRead%5D+%5Bthe%5D+%5BBones%5D">Read the Bones</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNecromantic%5D+%5BSummons%5D">Necromantic Summons</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (6)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTouch%5D+%5Bof%5D+%5BMoonglove%5D">Touch of Moonglove</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDisperse%5D">Disperse</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTurn%5D+%5Bto%5D+%5BFrog%5D">Turn to Frog</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDark%5D+%5BDabbling%5D">Dark Dabbling</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBone%5D+%5Bto%5D+%5BAsh%5D">Bone to Ash</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (1)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BClaustrophobia%5D">Claustrophobia</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (17)</h4>
+<ul>
+<li data-quantity="9"><span class="archive-deck-quantity">9</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D">Island</a></li>
+<li data-quantity="8"><span class="archive-deck-quantity">8</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D">Swamp</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 One of the biggest benefits of pulling off a flavor-based draft is that your cards tend to play really well together. In Game 1, I was able to chain an early [Screeching Skaab](https://web.archive.org/web/20150818000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Screeching+Skaab) into a midgame [Macabre Waltz](https://web.archive.org/web/20150818000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Macabre+Waltz) that allowed me to trade off with my opponents' army until [Skaab Goliath](https://web.archive.org/web/20150818000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Skaab+Goliath) could get online. I took Game 3 (and the match) with a looped [Fleshbag Marauder](https://web.archive.org/web/20150818000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fleshbag+Marauder), [Necromantic Summons](https://web.archive.org/web/20150818000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Necromantic+Summons) on [Alhammarret, High Arbiter](https://web.archive.org/web/20150818000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Alhammarret%2C+High+Arbiter), and a well-timed [Dark Dabbling](https://web.archive.org/web/20150818000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dark+Dabbling).
 

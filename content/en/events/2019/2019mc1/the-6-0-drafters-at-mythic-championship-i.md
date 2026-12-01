@@ -67,105 +67,61 @@ The archetypes for those six players? Five different guilds. Two players went un
 
 Azorius may be one of the more surprising archetypes to lead the way on Day Two—and it's definitely been referred to at times this weekend as "white-blue nonsense."
 
-#### Reid Duke's Azorius
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (8)
-
-1 [Faerie Duelist](https://web.archive.org/web/20190223000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFaerie%5D+%5BDuelist%5D) 1 [Pteramander](https://web.archive.org/web/20190223000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPteramander%5D) 1 [Sphinx of Foresight](https://web.archive.org/web/20190223000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSphinx%5D+%5Bof%5D+%5BForesight%5D) 2 [Windstorm Drake](https://web.archive.org/web/20190223000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWindstorm%5D+%5BDrake%5D) 3 [Sphinx of New Prahv](https://web.archive.org/web/20190223000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSphinx%5D+%5Bof%5D+%5BNew%5D+%5BPrahv%5D) 
-
-##### Sorcery (2)
-
-1 [Shimmer of Possibility](https://web.archive.org/web/20190223000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShimmer%5D+%5Bof%5D+%5BPossibility%5D) 1 [Swirling Torrent](https://web.archive.org/web/20190223000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwirling%5D+%5BTorrent%5D) 
-
-##### Instant (8)
-
-1 [Absorb](https://web.archive.org/web/20190223000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAbsorb%5D) 1 [Depose // Deploy](https://web.archive.org/web/20190223000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDepose%5D+%5B&%5D+%5BDeploy%5D) 1 [Arrester's Admonition](https://web.archive.org/web/20190223000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArrester%5D+%5BAdmonition%5D) 1 [Code of Constraint](https://web.archive.org/web/20190223000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCode%5D+%5Bof%5D+%5BConstraint%5D) 1 [Prying Eyes](https://web.archive.org/web/20190223000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPrying%5D+%5BEyes%5D) 1 [Quench](https://web.archive.org/web/20190223000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BQuench%5D) 1 [Thought Collapse](https://web.archive.org/web/20190223000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThought%5D+%5BCollapse%5D) 1 [Sphinx's Insight](https://web.archive.org/web/20190223000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSphinx%5D+%5BInsight%5D) 
-
-##### Enchantment (4)
-
-3 [Slimebind](https://web.archive.org/web/20190223000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSlimebind%5D) 1 [Lawmage's Binding](https://web.archive.org/web/20190223000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLawmage%5D+%5BBinding%5D) 
-
-##### Land (18)
-
-9 [Island](https://web.archive.org/web/20190223000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 7 [Plains](https://web.archive.org/web/20190223000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 2 [Azorius Guildgate](https://web.archive.org/web/20190223000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAzorius%5D+%5BGuildgate%5D) 
-
-40 Cards 
-
-##### Blue (15)
-
-1 [Arrester's Admonition](https://web.archive.org/web/20190223000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArrester%5D+%5BAdmonition%5D) 1 [Code of Constraint](https://web.archive.org/web/20190223000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCode%5D+%5Bof%5D+%5BConstraint%5D) 1 [Faerie Duelist](https://web.archive.org/web/20190223000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFaerie%5D+%5BDuelist%5D) 1 [Prying Eyes](https://web.archive.org/web/20190223000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPrying%5D+%5BEyes%5D) 1 [Pteramander](https://web.archive.org/web/20190223000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPteramander%5D) 1 [Quench](https://web.archive.org/web/20190223000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BQuench%5D) 1 [Shimmer of Possibility](https://web.archive.org/web/20190223000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShimmer%5D+%5Bof%5D+%5BPossibility%5D) 3 [Slimebind](https://web.archive.org/web/20190223000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSlimebind%5D) 1 [Sphinx of Foresight](https://web.archive.org/web/20190223000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSphinx%5D+%5Bof%5D+%5BForesight%5D) 1 [Swirling Torrent](https://web.archive.org/web/20190223000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwirling%5D+%5BTorrent%5D) 1 [Thought Collapse](https://web.archive.org/web/20190223000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThought%5D+%5BCollapse%5D) 2 [Windstorm Drake](https://web.archive.org/web/20190223000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWindstorm%5D+%5BDrake%5D) 
-
-##### Multi colored (7)
-
-1 [Absorb](https://web.archive.org/web/20190223000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAbsorb%5D) 1 [Depose // Deploy](https://web.archive.org/web/20190223000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDepose%5D+%5B&%5D+%5BDeploy%5D) 1 [Lawmage's Binding](https://web.archive.org/web/20190223000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLawmage%5D+%5BBinding%5D) 3 [Sphinx of New Prahv](https://web.archive.org/web/20190223000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSphinx%5D+%5Bof%5D+%5BNew%5D+%5BPrahv%5D) 1 [Sphinx's Insight](https://web.archive.org/web/20190223000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSphinx%5D+%5BInsight%5D) 
-
-##### Colorless (18)
-
-9 [Island](https://web.archive.org/web/20190223000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 7 [Plains](https://web.archive.org/web/20190223000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 2 [Azorius Guildgate](https://web.archive.org/web/20190223000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAzorius%5D+%5BGuildgate%5D) 
-
-40 Cards 
-
-##### 1 (1)
-
-1 [Pteramander](https://web.archive.org/web/20190223000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPteramander%5D) 
-
-##### 2 (7)
-
-1 [Depose // Deploy](https://web.archive.org/web/20190223000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDepose%5D+%5B&%5D+%5BDeploy%5D) 1 [Faerie Duelist](https://web.archive.org/web/20190223000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFaerie%5D+%5BDuelist%5D) 1 [Quench](https://web.archive.org/web/20190223000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BQuench%5D) 1 [Shimmer of Possibility](https://web.archive.org/web/20190223000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShimmer%5D+%5Bof%5D+%5BPossibility%5D) 3 [Slimebind](https://web.archive.org/web/20190223000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSlimebind%5D) 
-
-##### 3 (5)
-
-1 [Absorb](https://web.archive.org/web/20190223000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAbsorb%5D) 1 [Arrester's Admonition](https://web.archive.org/web/20190223000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArrester%5D+%5BAdmonition%5D) 1 [Code of Constraint](https://web.archive.org/web/20190223000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCode%5D+%5Bof%5D+%5BConstraint%5D) 1 [Thought Collapse](https://web.archive.org/web/20190223000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThought%5D+%5BCollapse%5D) 1 [Lawmage's Binding](https://web.archive.org/web/20190223000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLawmage%5D+%5BBinding%5D) 
-
-##### 4 (5)
-
-1 [Sphinx of Foresight](https://web.archive.org/web/20190223000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSphinx%5D+%5Bof%5D+%5BForesight%5D) 3 [Sphinx of New Prahv](https://web.archive.org/web/20190223000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSphinx%5D+%5Bof%5D+%5BNew%5D+%5BPrahv%5D) 1 [Sphinx's Insight](https://web.archive.org/web/20190223000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSphinx%5D+%5BInsight%5D) 
-
-##### 5 (2)
-
-2 [Windstorm Drake](https://web.archive.org/web/20190223000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWindstorm%5D+%5BDrake%5D) 
-
-##### 6 (2)
-
-1 [Prying Eyes](https://web.archive.org/web/20190223000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPrying%5D+%5BEyes%5D) 1 [Swirling Torrent](https://web.archive.org/web/20190223000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwirling%5D+%5BTorrent%5D) 
-
-22 Cards 
-
-##### Common (29)
-
-9 [Island](https://web.archive.org/web/20190223000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 7 [Plains](https://web.archive.org/web/20190223000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 2 [Azorius Guildgate](https://web.archive.org/web/20190223000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAzorius%5D+%5BGuildgate%5D) 1 [Arrester's Admonition](https://web.archive.org/web/20190223000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArrester%5D+%5BAdmonition%5D) 1 [Faerie Duelist](https://web.archive.org/web/20190223000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFaerie%5D+%5BDuelist%5D) 1 [Prying Eyes](https://web.archive.org/web/20190223000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPrying%5D+%5BEyes%5D) 1 [Quench](https://web.archive.org/web/20190223000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BQuench%5D) 1 [Shimmer of Possibility](https://web.archive.org/web/20190223000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShimmer%5D+%5Bof%5D+%5BPossibility%5D) 3 [Slimebind](https://web.archive.org/web/20190223000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSlimebind%5D) 1 [Thought Collapse](https://web.archive.org/web/20190223000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThought%5D+%5BCollapse%5D) 1 [Lawmage's Binding](https://web.archive.org/web/20190223000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLawmage%5D+%5BBinding%5D) 1 [Sphinx's Insight](https://web.archive.org/web/20190223000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSphinx%5D+%5BInsight%5D) 
-
-##### Uncommon (9)
-
-1 [Depose // Deploy](https://web.archive.org/web/20190223000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDepose%5D+%5B&%5D+%5BDeploy%5D) 1 [Code of Constraint](https://web.archive.org/web/20190223000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCode%5D+%5Bof%5D+%5BConstraint%5D) 1 [Pteramander](https://web.archive.org/web/20190223000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPteramander%5D) 1 [Swirling Torrent](https://web.archive.org/web/20190223000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwirling%5D+%5BTorrent%5D) 2 [Windstorm Drake](https://web.archive.org/web/20190223000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWindstorm%5D+%5BDrake%5D) 3 [Sphinx of New Prahv](https://web.archive.org/web/20190223000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSphinx%5D+%5Bof%5D+%5BNew%5D+%5BPrahv%5D) 
-
-##### Rare (2)
-
-1 [Absorb](https://web.archive.org/web/20190223000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAbsorb%5D) 1 [Sphinx of Foresight](https://web.archive.org/web/20190223000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSphinx%5D+%5Bof%5D+%5BForesight%5D) 
-
-40 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Absorb)
-
-[Deal Another Hand](https://web.archive.org/web/20190223000000/https://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Azorius+Guildgate)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Windstorm+Drake)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Plains)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Faerie+Duelist)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-
-a:20:{i:0;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Absorb";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"9";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Island";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"7";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Plains";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Azorius Guildgate";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Depose // Deploy";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:21:"Arrester's Admonition";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Code of Constraint";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Faerie Duelist";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Prying Eyes";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Pteramander";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Quench";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:22:"Shimmer of Possibility";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Slimebind";s:22:"field\_card\_image\_front";a:0:{}}}i:13;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Sphinx of Foresight";s:22:"field\_card\_image\_front";a:0:{}}}i:14;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Swirling Torrent";s:22:"field\_card\_image\_front";a:0:{}}}i:15;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Thought Collapse";s:22:"field\_card\_image\_front";a:0:{}}}i:16;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Windstorm Drake";s:22:"field\_card\_image\_front";a:0:{}}}i:17;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Lawmage's Binding";s:22:"field\_card\_image\_front";a:0:{}}}i:18;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Sphinx of New Prahv";s:22:"field\_card\_image\_front";a:0:{}}}i:19;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Sphinx's Insight";s:22:"field\_card\_image\_front";a:0:{}}}} 
+<section class="archive-deck" data-deck id="reid_dukes_azorius">
+<h2>Reid Duke's Azorius</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (40)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (8)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFaerie%5D+%5BDuelist%5D">Faerie Duelist</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPteramander%5D">Pteramander</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSphinx%5D+%5Bof%5D+%5BForesight%5D">Sphinx of Foresight</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWindstorm%5D+%5BDrake%5D">Windstorm Drake</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSphinx%5D+%5Bof%5D+%5BNew%5D+%5BPrahv%5D">Sphinx of New Prahv</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (2)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShimmer%5D+%5Bof%5D+%5BPossibility%5D">Shimmer of Possibility</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwirling%5D+%5BTorrent%5D">Swirling Torrent</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (8)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAbsorb%5D">Absorb</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDepose%5D+%5B&amp;%5D+%5BDeploy%5D">Depose // Deploy</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArrester%5D+%5BAdmonition%5D">Arrester's Admonition</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCode%5D+%5Bof%5D+%5BConstraint%5D">Code of Constraint</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPrying%5D+%5BEyes%5D">Prying Eyes</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BQuench%5D">Quench</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThought%5D+%5BCollapse%5D">Thought Collapse</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSphinx%5D+%5BInsight%5D">Sphinx's Insight</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (4)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSlimebind%5D">Slimebind</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLawmage%5D+%5BBinding%5D">Lawmage's Binding</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (18)</h4>
+<ul>
+<li data-quantity="9"><span class="archive-deck-quantity">9</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D">Island</a></li>
+<li data-quantity="7"><span class="archive-deck-quantity">7</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D">Plains</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAzorius%5D+%5BGuildgate%5D">Azorius Guildgate</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 Of course, that's a perfect description for the Azorius Senate, and with cards like [Senate Courier](https://web.archive.org/web/20190223000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Senate+Courier), [Azorius Knight-Arbiter](https://web.archive.org/web/20190223000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Azorius+Knight-Arbiter), [Lawmage's Binding](https://web.archive.org/web/20190223000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lawmage%27s+Binding), [Slimebind](https://web.archive.org/web/20190223000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Slimebind), and more, Azorius decks can grind the game to a halt. Once there, options abound. Mike Sigrist found success in his first draft with [Screaming Shield](https://web.archive.org/web/20190223000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Screaming+Shield), for instance, though most Azorius decks stick to the tried-and-true strategy of attacking with fliers.
 

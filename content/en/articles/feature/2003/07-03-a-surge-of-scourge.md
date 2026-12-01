@@ -85,89 +85,51 @@ The two cards that make this deck hum are [Aphetto Runecaster](https://web.archi
 
 The deck is rounded out by some other creatures with cheap morph costs, including [Wall of Deceit](https://web.archive.org/web/20030703000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wall+of+Deceit), which can flip itself both up *and* down, and [Aphetto Alchemist](https://web.archive.org/web/20030703000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aphetto+Alchemist), which lets you get two shots in with your [Lavamancer's Skill](https://web.archive.org/web/20030703000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lavamancer%27s+Skill)-enchanted Wizard. If you like an overstuffed arsenal of tricks, you’ll enjoy playing this deck. I know I do.
 
-#### Flip Out
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (30)
-
-2 [Aphetto Alchemist](https://web.archive.org/web/20030703000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAphetto%5D+%5BAlchemist%5D) 4 [Aphetto Runecaster](https://web.archive.org/web/20030703000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAphetto%5D+%5BRunecaster%5D) 4 [Bonethorn Valesk](https://web.archive.org/web/20030703000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBonethorn%5D+%5BValesk%5D) 4 [Echo Tracer](https://web.archive.org/web/20030703000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEcho%5D+%5BTracer%5D) 1 [Master of the Veil](https://web.archive.org/web/20030703000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMaster%5D+%5Bof%5D+%5Bthe%5D+%5BVeil%5D) 2 [Mistform Seaswift](https://web.archive.org/web/20030703000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMistform%5D+%5BSeaswift%5D) 4 [Proteus Machine](https://web.archive.org/web/20030703000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BProteus%5D+%5BMachine%5D) 2 [Skirk Volcanist](https://web.archive.org/web/20030703000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkirk%5D+%5BVolcanist%5D) 4 [Wall of Deceit](https://web.archive.org/web/20030703000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWall%5D+%5Bof%5D+%5BDeceit%5D) 3 [Willbender](https://web.archive.org/web/20030703000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWillbender%5D) 
-
-##### Instant (4)
-
-4 [Backslide](https://web.archive.org/web/20030703000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBackslide%5D) 
-
-##### Enchantment (2)
-
-2 [Lavamancer's Skill](https://web.archive.org/web/20030703000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLavamancer%5D+%5BSkill%5D) 
-
-##### Land (24)
-
-12 [Island](https://web.archive.org/web/20030703000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 10 [Mountain](https://web.archive.org/web/20030703000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 2 [Lonely Sandbar](https://web.archive.org/web/20030703000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLonely%5D+%5BSandbar%5D) 
-
-60 Cards 
-
-##### Blue (24)
-
-2 [Aphetto Alchemist](https://web.archive.org/web/20030703000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAphetto%5D+%5BAlchemist%5D) 4 [Aphetto Runecaster](https://web.archive.org/web/20030703000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAphetto%5D+%5BRunecaster%5D) 4 [Echo Tracer](https://web.archive.org/web/20030703000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEcho%5D+%5BTracer%5D) 1 [Master of the Veil](https://web.archive.org/web/20030703000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMaster%5D+%5Bof%5D+%5Bthe%5D+%5BVeil%5D) 2 [Mistform Seaswift](https://web.archive.org/web/20030703000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMistform%5D+%5BSeaswift%5D) 4 [Wall of Deceit](https://web.archive.org/web/20030703000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWall%5D+%5Bof%5D+%5BDeceit%5D) 3 [Willbender](https://web.archive.org/web/20030703000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWillbender%5D) 4 [Backslide](https://web.archive.org/web/20030703000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBackslide%5D) 
-
-##### Red (8)
-
-4 [Bonethorn Valesk](https://web.archive.org/web/20030703000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBonethorn%5D+%5BValesk%5D) 2 [Skirk Volcanist](https://web.archive.org/web/20030703000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkirk%5D+%5BVolcanist%5D) 2 [Lavamancer's Skill](https://web.archive.org/web/20030703000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLavamancer%5D+%5BSkill%5D) 
-
-##### Colorless (28)
-
-12 [Island](https://web.archive.org/web/20030703000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 10 [Mountain](https://web.archive.org/web/20030703000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 2 [Lonely Sandbar](https://web.archive.org/web/20030703000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLonely%5D+%5BSandbar%5D) 4 [Proteus Machine](https://web.archive.org/web/20030703000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BProteus%5D+%5BMachine%5D) 
-
-60 Cards 
-
-##### 2 (15)
-
-2 [Aphetto Alchemist](https://web.archive.org/web/20030703000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAphetto%5D+%5BAlchemist%5D) 4 [Wall of Deceit](https://web.archive.org/web/20030703000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWall%5D+%5Bof%5D+%5BDeceit%5D) 3 [Willbender](https://web.archive.org/web/20030703000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWillbender%5D) 4 [Backslide](https://web.archive.org/web/20030703000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBackslide%5D) 2 [Lavamancer's Skill](https://web.archive.org/web/20030703000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLavamancer%5D+%5BSkill%5D) 
-
-##### 3 (8)
-
-4 [Echo Tracer](https://web.archive.org/web/20030703000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEcho%5D+%5BTracer%5D) 4 [Proteus Machine](https://web.archive.org/web/20030703000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BProteus%5D+%5BMachine%5D) 
-
-##### 4 (9)
-
-4 [Aphetto Runecaster](https://web.archive.org/web/20030703000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAphetto%5D+%5BRunecaster%5D) 1 [Master of the Veil](https://web.archive.org/web/20030703000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMaster%5D+%5Bof%5D+%5Bthe%5D+%5BVeil%5D) 2 [Mistform Seaswift](https://web.archive.org/web/20030703000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMistform%5D+%5BSeaswift%5D) 2 [Skirk Volcanist](https://web.archive.org/web/20030703000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkirk%5D+%5BVolcanist%5D) 
-
-##### 5 (4)
-
-4 [Bonethorn Valesk](https://web.archive.org/web/20030703000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBonethorn%5D+%5BValesk%5D) 
-
-36 Cards 
-
-##### Common (38)
-
-12 [Island](https://web.archive.org/web/20030703000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 10 [Mountain](https://web.archive.org/web/20030703000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 4 [Bonethorn Valesk](https://web.archive.org/web/20030703000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBonethorn%5D+%5BValesk%5D) 4 [Echo Tracer](https://web.archive.org/web/20030703000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEcho%5D+%5BTracer%5D) 2 [Mistform Seaswift](https://web.archive.org/web/20030703000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMistform%5D+%5BSeaswift%5D) 4 [Backslide](https://web.archive.org/web/20030703000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBackslide%5D) 2 [Lavamancer's Skill](https://web.archive.org/web/20030703000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLavamancer%5D+%5BSkill%5D) 
-
-##### Uncommon (22)
-
-2 [Lonely Sandbar](https://web.archive.org/web/20030703000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLonely%5D+%5BSandbar%5D) 2 [Aphetto Alchemist](https://web.archive.org/web/20030703000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAphetto%5D+%5BAlchemist%5D) 4 [Aphetto Runecaster](https://web.archive.org/web/20030703000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAphetto%5D+%5BRunecaster%5D) 1 [Master of the Veil](https://web.archive.org/web/20030703000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMaster%5D+%5Bof%5D+%5Bthe%5D+%5BVeil%5D) 4 [Proteus Machine](https://web.archive.org/web/20030703000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BProteus%5D+%5BMachine%5D) 2 [Skirk Volcanist](https://web.archive.org/web/20030703000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkirk%5D+%5BVolcanist%5D) 4 [Wall of Deceit](https://web.archive.org/web/20030703000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWall%5D+%5Bof%5D+%5BDeceit%5D) 3 [Willbender](https://web.archive.org/web/20030703000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWillbender%5D) 
-
-60 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-
-[Deal Another Hand](https://web.archive.org/web/20030703000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Aphetto+Alchemist)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Aphetto+Alchemist)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Wall+of+Deceit)
-
-a:15:{i:0;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Island";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"12";}i:1;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Mountain";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"10";}i:2;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Lonely Sandbar";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"2";}i:3;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Aphetto Alchemist";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";}i:4;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Aphetto Runecaster";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:5;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Bonethorn Valesk";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:6;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Echo Tracer";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:7;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Master of the Veil";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:8;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Mistform Seaswift";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";}i:9;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Proteus Machine";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:10;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Skirk Volcanist";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";}i:11;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Wall of Deceit";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:12;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Willbender";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";}i:13;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Backslide";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";}i:14;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Lavamancer's Skill";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"2";}} 
+<section class="archive-deck" data-deck id="flip_out">
+<h2>Flip Out</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (30)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAphetto%5D+%5BAlchemist%5D">Aphetto Alchemist</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAphetto%5D+%5BRunecaster%5D">Aphetto Runecaster</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBonethorn%5D+%5BValesk%5D">Bonethorn Valesk</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEcho%5D+%5BTracer%5D">Echo Tracer</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMaster%5D+%5Bof%5D+%5Bthe%5D+%5BVeil%5D">Master of the Veil</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMistform%5D+%5BSeaswift%5D">Mistform Seaswift</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BProteus%5D+%5BMachine%5D">Proteus Machine</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkirk%5D+%5BVolcanist%5D">Skirk Volcanist</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWall%5D+%5Bof%5D+%5BDeceit%5D">Wall of Deceit</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWillbender%5D">Willbender</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBackslide%5D">Backslide</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (2)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLavamancer%5D+%5BSkill%5D">Lavamancer's Skill</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (24)</h4>
+<ul>
+<li data-quantity="12"><span class="archive-deck-quantity">12</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D">Island</a></li>
+<li data-quantity="10"><span class="archive-deck-quantity">10</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D">Mountain</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLonely%5D+%5BSandbar%5D">Lonely Sandbar</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 Some people have written in asking about the .dec files that you can download from this column. Those are ***Magic** Online* files (and it only gives you the decklist, not the cards!) Now that *Scourge* is available online, I’ve been testing decks there again under the handle Doctor Wombat—but that will stop for a while as I shift my attention to *Eighth Edition* next week.
 
@@ -179,105 +141,59 @@ I’d like to say that [Skulltap](https://web.archive.org/web/20030703000000/htt
 
 Once you establish sacrificing your creatures as a deck theme, you should throw in more cards that do that: [Carrion Feeder](https://web.archive.org/web/20030703000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Carrion+Feeder), [Stronghold Assassin](https://web.archive.org/web/20030703000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stronghold+Assassin), etc. And once you have cards that sacrifice creatures, you need some fine creatures to sacrifice: [Rotlung Reanimator](https://web.archive.org/web/20030703000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rotlung+Reanimator), [Death's-Head Buzzard](https://web.archive.org/web/20030703000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Death%27s-Head+Buzzard), etc. And since you intend to fatten your graveyard, you might as well take advantage of that with the 4/4 black flier for ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless2.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif)![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/blue.gif) (at threshold), [Possessed Aven](https://web.archive.org/web/20030703000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Possessed+Aven), and one of my all-time favorite cards, [Oversold Cemetery](https://web.archive.org/web/20030703000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Oversold+Cemetery). And as long as you want to toss creatures into your graveyard, [Twisted Abomination](https://web.archive.org/web/20030703000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Twisted+Abomination) can only help. And once you have four swampcyclers in the deck, you can safely max out on [Tainted Isle](https://web.archive.org/web/20030703000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tainted+Isle)s as blue mana sources. It’s all quite logical.
 
-#### Take One for the Team
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (23)
-
-2 [Callous Oppressor](https://web.archive.org/web/20030703000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCallous%5D+%5BOppressor%5D) 2 [Carrion Feeder](https://web.archive.org/web/20030703000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCarrion%5D+%5BFeeder%5D) 1 [Death's-Head Buzzard](https://web.archive.org/web/20030703000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeath-Head%5D+%5BBuzzard%5D) 3 [Festering Goblin](https://web.archive.org/web/20030703000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFestering%5D+%5BGoblin%5D) 1 [Havoc Demon](https://web.archive.org/web/20030703000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHavoc%5D+%5BDemon%5D) 1 [Nantuko Husk](https://web.archive.org/web/20030703000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNantuko%5D+%5BHusk%5D) 2 [Possessed Aven](https://web.archive.org/web/20030703000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPossessed%5D+%5BAven%5D) 4 [Rotlung Reanimator](https://web.archive.org/web/20030703000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRotlung%5D+%5BReanimator%5D) 2 [Shambling Swarm](https://web.archive.org/web/20030703000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShambling%5D+%5BSwarm%5D) 1 [Stronghold Assassin](https://web.archive.org/web/20030703000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStronghold%5D+%5BAssassin%5D) 4 [Twisted Abomination](https://web.archive.org/web/20030703000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTwisted%5D+%5BAbomination%5D) 
-
-##### Sorcery (7)
-
-3 [Innocent Blood](https://web.archive.org/web/20030703000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInnocent%5D+%5BBlood%5D) 4 [Skulltap](https://web.archive.org/web/20030703000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkulltap%5D) 
-
-##### Enchantment (6)
-
-4 [Chamber of Manipulation](https://web.archive.org/web/20030703000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChamber%5D+%5Bof%5D+%5BManipulation%5D) 2 [Oversold Cemetery](https://web.archive.org/web/20030703000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOversold%5D+%5BCemetery%5D) 
-
-##### Land (24)
-
-2 [Island](https://web.archive.org/web/20030703000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 11 [Swamp](https://web.archive.org/web/20030703000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 1 [Cabal Pit](https://web.archive.org/web/20030703000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCabal%5D+%5BPit%5D) 1 [Cephalid Coliseum](https://web.archive.org/web/20030703000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCephalid%5D+%5BColiseum%5D) 1 [Darkwater Catacombs](https://web.archive.org/web/20030703000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDarkwater%5D+%5BCatacombs%5D) 2 [Polluted Delta](https://web.archive.org/web/20030703000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPolluted%5D+%5BDelta%5D) 4 [Tainted Isle](https://web.archive.org/web/20030703000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTainted%5D+%5BIsle%5D) 2 [Underground River](https://web.archive.org/web/20030703000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUnderground%5D+%5BRiver%5D) 
-
-60 Cards 
-
-##### Blue (8)
-
-2 [Callous Oppressor](https://web.archive.org/web/20030703000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCallous%5D+%5BOppressor%5D) 2 [Possessed Aven](https://web.archive.org/web/20030703000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPossessed%5D+%5BAven%5D) 4 [Chamber of Manipulation](https://web.archive.org/web/20030703000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChamber%5D+%5Bof%5D+%5BManipulation%5D) 
-
-##### Black (28)
-
-2 [Carrion Feeder](https://web.archive.org/web/20030703000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCarrion%5D+%5BFeeder%5D) 1 [Death's-Head Buzzard](https://web.archive.org/web/20030703000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeath-Head%5D+%5BBuzzard%5D) 3 [Festering Goblin](https://web.archive.org/web/20030703000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFestering%5D+%5BGoblin%5D) 1 [Havoc Demon](https://web.archive.org/web/20030703000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHavoc%5D+%5BDemon%5D) 1 [Nantuko Husk](https://web.archive.org/web/20030703000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNantuko%5D+%5BHusk%5D) 4 [Rotlung Reanimator](https://web.archive.org/web/20030703000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRotlung%5D+%5BReanimator%5D) 2 [Shambling Swarm](https://web.archive.org/web/20030703000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShambling%5D+%5BSwarm%5D) 1 [Stronghold Assassin](https://web.archive.org/web/20030703000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStronghold%5D+%5BAssassin%5D) 4 [Twisted Abomination](https://web.archive.org/web/20030703000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTwisted%5D+%5BAbomination%5D) 3 [Innocent Blood](https://web.archive.org/web/20030703000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInnocent%5D+%5BBlood%5D) 2 [Oversold Cemetery](https://web.archive.org/web/20030703000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOversold%5D+%5BCemetery%5D) 4 [Skulltap](https://web.archive.org/web/20030703000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkulltap%5D) 
-
-##### Colorless (24)
-
-2 [Island](https://web.archive.org/web/20030703000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 11 [Swamp](https://web.archive.org/web/20030703000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 1 [Cabal Pit](https://web.archive.org/web/20030703000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCabal%5D+%5BPit%5D) 1 [Cephalid Coliseum](https://web.archive.org/web/20030703000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCephalid%5D+%5BColiseum%5D) 1 [Darkwater Catacombs](https://web.archive.org/web/20030703000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDarkwater%5D+%5BCatacombs%5D) 2 [Polluted Delta](https://web.archive.org/web/20030703000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPolluted%5D+%5BDelta%5D) 4 [Tainted Isle](https://web.archive.org/web/20030703000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTainted%5D+%5BIsle%5D) 2 [Underground River](https://web.archive.org/web/20030703000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUnderground%5D+%5BRiver%5D) 
-
-60 Cards 
-
-##### 1 (8)
-
-2 [Carrion Feeder](https://web.archive.org/web/20030703000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCarrion%5D+%5BFeeder%5D) 3 [Festering Goblin](https://web.archive.org/web/20030703000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFestering%5D+%5BGoblin%5D) 3 [Innocent Blood](https://web.archive.org/web/20030703000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInnocent%5D+%5BBlood%5D) 
-
-##### 2 (6)
-
-2 [Oversold Cemetery](https://web.archive.org/web/20030703000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOversold%5D+%5BCemetery%5D) 4 [Skulltap](https://web.archive.org/web/20030703000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkulltap%5D) 
-
-##### 3 (9)
-
-2 [Callous Oppressor](https://web.archive.org/web/20030703000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCallous%5D+%5BOppressor%5D) 1 [Death's-Head Buzzard](https://web.archive.org/web/20030703000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeath-Head%5D+%5BBuzzard%5D) 1 [Nantuko Husk](https://web.archive.org/web/20030703000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNantuko%5D+%5BHusk%5D) 4 [Rotlung Reanimator](https://web.archive.org/web/20030703000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRotlung%5D+%5BReanimator%5D) 1 [Stronghold Assassin](https://web.archive.org/web/20030703000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStronghold%5D+%5BAssassin%5D) 
-
-##### 4 (8)
-
-2 [Possessed Aven](https://web.archive.org/web/20030703000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPossessed%5D+%5BAven%5D) 2 [Shambling Swarm](https://web.archive.org/web/20030703000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShambling%5D+%5BSwarm%5D) 4 [Chamber of Manipulation](https://web.archive.org/web/20030703000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChamber%5D+%5Bof%5D+%5BManipulation%5D) 
-
-##### 6 (4)
-
-4 [Twisted Abomination](https://web.archive.org/web/20030703000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTwisted%5D+%5BAbomination%5D) 
-
-##### 7 (1)
-
-1 [Havoc Demon](https://web.archive.org/web/20030703000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHavoc%5D+%5BDemon%5D) 
-
-36 Cards 
-
-##### Common (29)
-
-2 [Island](https://web.archive.org/web/20030703000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 11 [Swamp](https://web.archive.org/web/20030703000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 1 [Death's-Head Buzzard](https://web.archive.org/web/20030703000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeath-Head%5D+%5BBuzzard%5D) 3 [Festering Goblin](https://web.archive.org/web/20030703000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFestering%5D+%5BGoblin%5D) 1 [Nantuko Husk](https://web.archive.org/web/20030703000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNantuko%5D+%5BHusk%5D) 4 [Twisted Abomination](https://web.archive.org/web/20030703000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTwisted%5D+%5BAbomination%5D) 3 [Innocent Blood](https://web.archive.org/web/20030703000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInnocent%5D+%5BBlood%5D) 4 [Skulltap](https://web.archive.org/web/20030703000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkulltap%5D) 
-
-##### Uncommon (11)
-
-1 [Cabal Pit](https://web.archive.org/web/20030703000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCabal%5D+%5BPit%5D) 4 [Tainted Isle](https://web.archive.org/web/20030703000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTainted%5D+%5BIsle%5D) 2 [Carrion Feeder](https://web.archive.org/web/20030703000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCarrion%5D+%5BFeeder%5D) 4 [Chamber of Manipulation](https://web.archive.org/web/20030703000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChamber%5D+%5Bof%5D+%5BManipulation%5D) 
-
-##### Rare (17)
-
-1 [Darkwater Catacombs](https://web.archive.org/web/20030703000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDarkwater%5D+%5BCatacombs%5D) 2 [Underground River](https://web.archive.org/web/20030703000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUnderground%5D+%5BRiver%5D) 2 [Callous Oppressor](https://web.archive.org/web/20030703000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCallous%5D+%5BOppressor%5D) 1 [Havoc Demon](https://web.archive.org/web/20030703000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHavoc%5D+%5BDemon%5D) 2 [Possessed Aven](https://web.archive.org/web/20030703000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPossessed%5D+%5BAven%5D) 4 [Rotlung Reanimator](https://web.archive.org/web/20030703000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRotlung%5D+%5BReanimator%5D) 2 [Shambling Swarm](https://web.archive.org/web/20030703000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShambling%5D+%5BSwarm%5D) 1 [Stronghold Assassin](https://web.archive.org/web/20030703000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStronghold%5D+%5BAssassin%5D) 2 [Oversold Cemetery](https://web.archive.org/web/20030703000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOversold%5D+%5BCemetery%5D) 
-
-##### Mythic (3)
-
-1 [Cephalid Coliseum](https://web.archive.org/web/20030703000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCephalid%5D+%5BColiseum%5D) 2 [Polluted Delta](https://web.archive.org/web/20030703000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPolluted%5D+%5BDelta%5D) 
-
-60 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-
-[Deal Another Hand](https://web.archive.org/web/20030703000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Chamber+of+Manipulation)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Rotlung+Reanimator)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Callous+Oppressor)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Havoc+Demon)
-
-a:23:{i:0;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Island";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"2";}i:1;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:5:"Swamp";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"11";}i:2;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Cabal Pit";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";}i:3;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Cephalid Coliseum";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";}i:4;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Darkwater Catacombs";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";}i:5;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Polluted Delta";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"2";}i:6;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Tainted Isle";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";}i:7;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Underground River";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"2";}i:8;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Callous Oppressor";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";}i:9;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Carrion Feeder";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";}i:10;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Death's-Head Buzzard";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:11;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Festering Goblin";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";}i:12;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Havoc Demon";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:13;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Nantuko Husk";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:14;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Possessed Aven";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";}i:15;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Rotlung Reanimator";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:16;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Shambling Swarm";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";}i:17;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Stronghold Assassin";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:18;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Twisted Abomination";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:19;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:23:"Chamber of Manipulation";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"4";}i:20;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Innocent Blood";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"3";}i:21;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Oversold Cemetery";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"2";}i:22;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Skulltap";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";}} 
+<section class="archive-deck" data-deck id="take_one_for_the_team">
+<h2>Take One for the Team</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (23)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCallous%5D+%5BOppressor%5D">Callous Oppressor</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCarrion%5D+%5BFeeder%5D">Carrion Feeder</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeath-Head%5D+%5BBuzzard%5D">Death's-Head Buzzard</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFestering%5D+%5BGoblin%5D">Festering Goblin</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHavoc%5D+%5BDemon%5D">Havoc Demon</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNantuko%5D+%5BHusk%5D">Nantuko Husk</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPossessed%5D+%5BAven%5D">Possessed Aven</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRotlung%5D+%5BReanimator%5D">Rotlung Reanimator</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShambling%5D+%5BSwarm%5D">Shambling Swarm</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStronghold%5D+%5BAssassin%5D">Stronghold Assassin</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTwisted%5D+%5BAbomination%5D">Twisted Abomination</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (7)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInnocent%5D+%5BBlood%5D">Innocent Blood</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkulltap%5D">Skulltap</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (6)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChamber%5D+%5Bof%5D+%5BManipulation%5D">Chamber of Manipulation</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOversold%5D+%5BCemetery%5D">Oversold Cemetery</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (24)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D">Island</a></li>
+<li data-quantity="11"><span class="archive-deck-quantity">11</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D">Swamp</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCabal%5D+%5BPit%5D">Cabal Pit</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCephalid%5D+%5BColiseum%5D">Cephalid Coliseum</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDarkwater%5D+%5BCatacombs%5D">Darkwater Catacombs</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPolluted%5D+%5BDelta%5D">Polluted Delta</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTainted%5D+%5BIsle%5D">Tainted Isle</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUnderground%5D+%5BRiver%5D">Underground River</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 ### ![Forgotten Ancient](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forgotten+Ancient)
 
@@ -293,89 +209,45 @@ The Symbiote seems like it’s printed backwards. Its ability says that for the 
 
 Another *Scourge* card the deck takes advantage of is [Primitive Etchings](https://web.archive.org/web/20030703000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Primitive+Etchings). Thirty-six of the deck’s 60 cards are creatures, so the odds are in your favor for drawing extra cards. They’ll help you out in the long game, if you ever get into one. The Elves can be explosive. The fourteen 1-mana Elves are great for replaying and are strikingly useful. [Birchlore Rangers](https://web.archive.org/web/20030703000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Birchlore+Rangers) and [Llanowar Elves](https://web.archive.org/web/20030703000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Llanowar+Elves) provide mana acceleration, [Taunting Elf](https://web.archive.org/web/20030703000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Taunting+Elf) provides a breakthrough or is an assassin when you have a [Timberwatch Elf](https://web.archive.org/web/20030703000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Timberwatch+Elf) out, and [Treetop Scout](https://web.archive.org/web/20030703000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Treetop+Scout) is one of the prime victory conditions of the deck—it’s the most likely recipient of [Forgotten Ancient](https://web.archive.org/web/20030703000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Forgotten+Ancient)’s generosity. Attacking with hordes of expendable Insects, courtesy of the Hivemaster, is another way to end the game. Some fun Elf lords (in the loose sense of “lord”) complete the deck.
 
-#### Ancient Elves
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (36)
-
-1 [Ambush Commander](https://web.archive.org/web/20030703000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAmbush%5D+%5BCommander%5D) 4 [Birchlore Rangers](https://web.archive.org/web/20030703000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBirchlore%5D+%5BRangers%5D) 3 [Elvish Warrior](https://web.archive.org/web/20030703000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElvish%5D+%5BWarrior%5D) 4 [Forgotten Ancient](https://web.archive.org/web/20030703000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForgotten%5D+%5BAncient%5D) 2 [Heedless One](https://web.archive.org/web/20030703000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHeedless%5D+%5BOne%5D) 4 [Llanowar Elves](https://web.archive.org/web/20030703000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLlanowar%5D+%5BElves%5D) 3 [Taunting Elf](https://web.archive.org/web/20030703000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTaunting%5D+%5BElf%5D) 4 [Timberwatch Elf](https://web.archive.org/web/20030703000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTimberwatch%5D+%5BElf%5D) 3 [Treetop Scout](https://web.archive.org/web/20030703000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTreetop%5D+%5BScout%5D) 1 [Voice of the Woods](https://web.archive.org/web/20030703000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVoice%5D+%5Bof%5D+%5Bthe%5D+%5BWoods%5D) 3 [Wirewood Hivemaster](https://web.archive.org/web/20030703000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWirewood%5D+%5BHivemaster%5D) 4 [Wirewood Symbiote](https://web.archive.org/web/20030703000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWirewood%5D+%5BSymbiote%5D) 
-
-##### Enchantment (2)
-
-2 [Primitive Etchings](https://web.archive.org/web/20030703000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPrimitive%5D+%5BEtchings%5D) 
-
-##### Land (22)
-
-22 [Forest](https://web.archive.org/web/20030703000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 
-
-60 Cards 
-
-##### Green (38)
-
-1 [Ambush Commander](https://web.archive.org/web/20030703000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAmbush%5D+%5BCommander%5D) 4 [Birchlore Rangers](https://web.archive.org/web/20030703000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBirchlore%5D+%5BRangers%5D) 3 [Elvish Warrior](https://web.archive.org/web/20030703000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElvish%5D+%5BWarrior%5D) 4 [Forgotten Ancient](https://web.archive.org/web/20030703000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForgotten%5D+%5BAncient%5D) 2 [Heedless One](https://web.archive.org/web/20030703000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHeedless%5D+%5BOne%5D) 4 [Llanowar Elves](https://web.archive.org/web/20030703000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLlanowar%5D+%5BElves%5D) 3 [Taunting Elf](https://web.archive.org/web/20030703000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTaunting%5D+%5BElf%5D) 4 [Timberwatch Elf](https://web.archive.org/web/20030703000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTimberwatch%5D+%5BElf%5D) 3 [Treetop Scout](https://web.archive.org/web/20030703000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTreetop%5D+%5BScout%5D) 1 [Voice of the Woods](https://web.archive.org/web/20030703000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVoice%5D+%5Bof%5D+%5Bthe%5D+%5BWoods%5D) 3 [Wirewood Hivemaster](https://web.archive.org/web/20030703000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWirewood%5D+%5BHivemaster%5D) 4 [Wirewood Symbiote](https://web.archive.org/web/20030703000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWirewood%5D+%5BSymbiote%5D) 2 [Primitive Etchings](https://web.archive.org/web/20030703000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPrimitive%5D+%5BEtchings%5D) 
-
-##### Colorless (22)
-
-22 [Forest](https://web.archive.org/web/20030703000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 
-
-60 Cards 
-
-##### 1 (18)
-
-4 [Birchlore Rangers](https://web.archive.org/web/20030703000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBirchlore%5D+%5BRangers%5D) 4 [Llanowar Elves](https://web.archive.org/web/20030703000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLlanowar%5D+%5BElves%5D) 3 [Taunting Elf](https://web.archive.org/web/20030703000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTaunting%5D+%5BElf%5D) 3 [Treetop Scout](https://web.archive.org/web/20030703000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTreetop%5D+%5BScout%5D) 4 [Wirewood Symbiote](https://web.archive.org/web/20030703000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWirewood%5D+%5BSymbiote%5D) 
-
-##### 2 (6)
-
-3 [Elvish Warrior](https://web.archive.org/web/20030703000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElvish%5D+%5BWarrior%5D) 3 [Wirewood Hivemaster](https://web.archive.org/web/20030703000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWirewood%5D+%5BHivemaster%5D) 
-
-##### 3 (4)
-
-4 [Timberwatch Elf](https://web.archive.org/web/20030703000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTimberwatch%5D+%5BElf%5D) 
-
-##### 4 (8)
-
-4 [Forgotten Ancient](https://web.archive.org/web/20030703000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForgotten%5D+%5BAncient%5D) 2 [Heedless One](https://web.archive.org/web/20030703000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHeedless%5D+%5BOne%5D) 2 [Primitive Etchings](https://web.archive.org/web/20030703000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPrimitive%5D+%5BEtchings%5D) 
-
-##### 5 (2)
-
-1 [Ambush Commander](https://web.archive.org/web/20030703000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAmbush%5D+%5BCommander%5D) 1 [Voice of the Woods](https://web.archive.org/web/20030703000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVoice%5D+%5Bof%5D+%5Bthe%5D+%5BWoods%5D) 
-
-38 Cards 
-
-##### Common (43)
-
-22 [Forest](https://web.archive.org/web/20030703000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 4 [Birchlore Rangers](https://web.archive.org/web/20030703000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBirchlore%5D+%5BRangers%5D) 3 [Elvish Warrior](https://web.archive.org/web/20030703000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElvish%5D+%5BWarrior%5D) 4 [Llanowar Elves](https://web.archive.org/web/20030703000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLlanowar%5D+%5BElves%5D) 3 [Taunting Elf](https://web.archive.org/web/20030703000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTaunting%5D+%5BElf%5D) 4 [Timberwatch Elf](https://web.archive.org/web/20030703000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTimberwatch%5D+%5BElf%5D) 3 [Treetop Scout](https://web.archive.org/web/20030703000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTreetop%5D+%5BScout%5D) 
-
-##### Uncommon (9)
-
-2 [Heedless One](https://web.archive.org/web/20030703000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHeedless%5D+%5BOne%5D) 3 [Wirewood Hivemaster](https://web.archive.org/web/20030703000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWirewood%5D+%5BHivemaster%5D) 4 [Wirewood Symbiote](https://web.archive.org/web/20030703000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWirewood%5D+%5BSymbiote%5D) 
-
-##### Rare (8)
-
-1 [Ambush Commander](https://web.archive.org/web/20030703000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAmbush%5D+%5BCommander%5D) 4 [Forgotten Ancient](https://web.archive.org/web/20030703000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForgotten%5D+%5BAncient%5D) 1 [Voice of the Woods](https://web.archive.org/web/20030703000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVoice%5D+%5Bof%5D+%5Bthe%5D+%5BWoods%5D) 2 [Primitive Etchings](https://web.archive.org/web/20030703000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPrimitive%5D+%5BEtchings%5D) 
-
-60 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-
-[Deal Another Hand](https://web.archive.org/web/20030703000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Timberwatch+Elf)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Taunting+Elf)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Birchlore+Rangers)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Primitive+Etchings)
-
-a:14:{i:0;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Forest";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"22";}i:1;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Ambush Commander";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:2;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Birchlore Rangers";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:3;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Elvish Warrior";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";}i:4;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Forgotten Ancient";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:5;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Heedless One";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";}i:6;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Llanowar Elves";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:7;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Taunting Elf";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";}i:8;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Timberwatch Elf";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:9;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Treetop Scout";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";}i:10;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Voice of the Woods";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:11;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Wirewood Hivemaster";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";}i:12;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Wirewood Symbiote";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:13;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Primitive Etchings";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"2";}} 
+<section class="archive-deck" data-deck id="ancient_elves">
+<h2>Ancient Elves</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (36)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAmbush%5D+%5BCommander%5D">Ambush Commander</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBirchlore%5D+%5BRangers%5D">Birchlore Rangers</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElvish%5D+%5BWarrior%5D">Elvish Warrior</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForgotten%5D+%5BAncient%5D">Forgotten Ancient</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHeedless%5D+%5BOne%5D">Heedless One</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLlanowar%5D+%5BElves%5D">Llanowar Elves</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTaunting%5D+%5BElf%5D">Taunting Elf</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTimberwatch%5D+%5BElf%5D">Timberwatch Elf</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTreetop%5D+%5BScout%5D">Treetop Scout</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVoice%5D+%5Bof%5D+%5Bthe%5D+%5BWoods%5D">Voice of the Woods</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWirewood%5D+%5BHivemaster%5D">Wirewood Hivemaster</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWirewood%5D+%5BSymbiote%5D">Wirewood Symbiote</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (2)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPrimitive%5D+%5BEtchings%5D">Primitive Etchings</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (22)</h4>
+<ul>
+<li data-quantity="22"><span class="archive-deck-quantity">22</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D">Forest</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 Until next week, have fun with *Scourge*.
 

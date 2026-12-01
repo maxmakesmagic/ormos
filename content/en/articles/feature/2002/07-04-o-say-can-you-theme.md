@@ -156,310 +156,180 @@ Next week: Kill them, please!
 
 -j
 
-#### Deck
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (20)
-
-2 [Bomb Squad](https://web.archive.org/web/20020704000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBomb%5D+%5BSquad%5D) 4 [Cloudchaser Eagle](https://web.archive.org/web/20020704000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCloudchaser%5D+%5BEagle%5D) 3 [Glory](https://web.archive.org/web/20020704000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGlory%5D) 4 [Lightning Angel](https://web.archive.org/web/20020704000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLightning%5D+%5BAngel%5D) 4 [Standard Bearer](https://web.archive.org/web/20020704000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStandard%5D+%5BBearer%5D) 3 [Valor](https://web.archive.org/web/20020704000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BValor%5D) 
-
-##### Sorcery (4)
-
-1 [Ancestral Tribute](https://web.archive.org/web/20020704000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAncestral%5D+%5BTribute%5D) 3 [Illuminate](https://web.archive.org/web/20020704000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIlluminate%5D) 
-
-##### Instant (5)
-
-2 [Gallantry](https://web.archive.org/web/20020704000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGallantry%5D) 3 [Liberate](https://web.archive.org/web/20020704000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLiberate%5D) 
-
-##### Artifact (2)
-
-2 [Star Compass](https://web.archive.org/web/20020704000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStar%5D+%5BCompass%5D) 
-
-##### Enchantment (5)
-
-1 [Coalition Flag](https://web.archive.org/web/20020704000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCoalition%5D+%5BFlag%5D) 4 [Glorious Anthem](https://web.archive.org/web/20020704000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGlorious%5D+%5BAnthem%5D) 
-
-##### Land (24)
-
-4 [Adarkar Wastes](https://web.archive.org/web/20020704000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAdarkar%5D+%5BWastes%5D) 4 [Battlefield Forge](https://web.archive.org/web/20020704000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBattlefield%5D+%5BForge%5D) 2 [Island](https://web.archive.org/web/20020704000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 2 [Mountain](https://web.archive.org/web/20020704000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 9 [Plains](https://web.archive.org/web/20020704000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 3 [Terminal Moraine](https://web.archive.org/web/20020704000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTerminal%5D+%5BMoraine%5D) 
-
-60 Cards 
-
-##### White (25)
-
-4 [Cloudchaser Eagle](https://web.archive.org/web/20020704000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCloudchaser%5D+%5BEagle%5D) 3 [Glory](https://web.archive.org/web/20020704000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGlory%5D) 4 [Standard Bearer](https://web.archive.org/web/20020704000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStandard%5D+%5BBearer%5D) 3 [Valor](https://web.archive.org/web/20020704000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BValor%5D) 1 [Ancestral Tribute](https://web.archive.org/web/20020704000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAncestral%5D+%5BTribute%5D) 1 [Coalition Flag](https://web.archive.org/web/20020704000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCoalition%5D+%5BFlag%5D) 2 [Gallantry](https://web.archive.org/web/20020704000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGallantry%5D) 4 [Glorious Anthem](https://web.archive.org/web/20020704000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGlorious%5D+%5BAnthem%5D) 3 [Liberate](https://web.archive.org/web/20020704000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLiberate%5D) 
-
-##### Red (5)
-
-2 [Bomb Squad](https://web.archive.org/web/20020704000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBomb%5D+%5BSquad%5D) 3 [Illuminate](https://web.archive.org/web/20020704000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIlluminate%5D) 
-
-##### Multi colored (4)
-
-4 [Lightning Angel](https://web.archive.org/web/20020704000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLightning%5D+%5BAngel%5D) 
-
-##### Colorless (26)
-
-4 [Adarkar Wastes](https://web.archive.org/web/20020704000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAdarkar%5D+%5BWastes%5D) 4 [Battlefield Forge](https://web.archive.org/web/20020704000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBattlefield%5D+%5BForge%5D) 2 [Island](https://web.archive.org/web/20020704000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 2 [Mountain](https://web.archive.org/web/20020704000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 9 [Plains](https://web.archive.org/web/20020704000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 3 [Terminal Moraine](https://web.archive.org/web/20020704000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTerminal%5D+%5BMoraine%5D) 2 [Star Compass](https://web.archive.org/web/20020704000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStar%5D+%5BCompass%5D) 
-
-60 Cards 
-
-##### 1 (4)
-
-1 [Coalition Flag](https://web.archive.org/web/20020704000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCoalition%5D+%5BFlag%5D) 3 [Illuminate](https://web.archive.org/web/20020704000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIlluminate%5D) 
-
-##### 2 (11)
-
-4 [Standard Bearer](https://web.archive.org/web/20020704000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStandard%5D+%5BBearer%5D) 2 [Gallantry](https://web.archive.org/web/20020704000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGallantry%5D) 3 [Liberate](https://web.archive.org/web/20020704000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLiberate%5D) 2 [Star Compass](https://web.archive.org/web/20020704000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStar%5D+%5BCompass%5D) 
-
-##### 3 (4)
-
-4 [Glorious Anthem](https://web.archive.org/web/20020704000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGlorious%5D+%5BAnthem%5D) 
-
-##### 4 (13)
-
-2 [Bomb Squad](https://web.archive.org/web/20020704000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBomb%5D+%5BSquad%5D) 4 [Cloudchaser Eagle](https://web.archive.org/web/20020704000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCloudchaser%5D+%5BEagle%5D) 4 [Lightning Angel](https://web.archive.org/web/20020704000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLightning%5D+%5BAngel%5D) 3 [Valor](https://web.archive.org/web/20020704000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BValor%5D) 
-
-##### 5 (3)
-
-3 [Glory](https://web.archive.org/web/20020704000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGlory%5D) 
-
-##### 7 (1)
-
-1 [Ancestral Tribute](https://web.archive.org/web/20020704000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAncestral%5D+%5BTribute%5D) 
-
-36 Cards 
-
-##### Common (23)
-
-2 [Island](https://web.archive.org/web/20020704000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 2 [Mountain](https://web.archive.org/web/20020704000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 9 [Plains](https://web.archive.org/web/20020704000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 4 [Cloudchaser Eagle](https://web.archive.org/web/20020704000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCloudchaser%5D+%5BEagle%5D) 4 [Standard Bearer](https://web.archive.org/web/20020704000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStandard%5D+%5BBearer%5D) 2 [Star Compass](https://web.archive.org/web/20020704000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStar%5D+%5BCompass%5D) 
-
-##### Uncommon (15)
-
-3 [Terminal Moraine](https://web.archive.org/web/20020704000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTerminal%5D+%5BMoraine%5D) 3 [Valor](https://web.archive.org/web/20020704000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BValor%5D) 1 [Coalition Flag](https://web.archive.org/web/20020704000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCoalition%5D+%5BFlag%5D) 2 [Gallantry](https://web.archive.org/web/20020704000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGallantry%5D) 3 [Illuminate](https://web.archive.org/web/20020704000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIlluminate%5D) 3 [Liberate](https://web.archive.org/web/20020704000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLiberate%5D) 
-
-##### Rare (22)
-
-4 [Adarkar Wastes](https://web.archive.org/web/20020704000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAdarkar%5D+%5BWastes%5D) 4 [Battlefield Forge](https://web.archive.org/web/20020704000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBattlefield%5D+%5BForge%5D) 2 [Bomb Squad](https://web.archive.org/web/20020704000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBomb%5D+%5BSquad%5D) 3 [Glory](https://web.archive.org/web/20020704000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGlory%5D) 4 [Lightning Angel](https://web.archive.org/web/20020704000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLightning%5D+%5BAngel%5D) 1 [Ancestral Tribute](https://web.archive.org/web/20020704000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAncestral%5D+%5BTribute%5D) 4 [Glorious Anthem](https://web.archive.org/web/20020704000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGlorious%5D+%5BAnthem%5D) 
-
-60 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Adarkar+Wastes)
-
-[Deal Another Hand](https://web.archive.org/web/20020704000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Adarkar+Wastes)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Star+Compass)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Gallantry)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Plains)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Standard+Bearer)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Battlefield+Forge)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Plains)
-
-a:19:{i:0;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Adarkar Wastes";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Battlefield Forge";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Island";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Mountain";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"9";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Plains";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Terminal Moraine";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Bomb Squad";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Cloudchaser Eagle";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:5:"Glory";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Lightning Angel";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Standard Bearer";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:5:"Valor";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Ancestral Tribute";s:22:"field\_card\_image\_front";a:0:{}}}i:13;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Coalition Flag";s:22:"field\_card\_image\_front";a:0:{}}}i:14;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Gallantry";s:22:"field\_card\_image\_front";a:0:{}}}i:15;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Glorious Anthem";s:22:"field\_card\_image\_front";a:0:{}}}i:16;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Illuminate";s:22:"field\_card\_image\_front";a:0:{}}}i:17;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Liberate";s:22:"field\_card\_image\_front";a:0:{}}}i:18;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Star Compass";s:22:"field\_card\_image\_front";a:0:{}}}} 
-
-  
-  
-
-#### Deck
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (16)
-
-4 [Cloudchaser Eagle](https://web.archive.org/web/20020704000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCloudchaser%5D+%5BEagle%5D) 3 [Coalition Honor Guard](https://web.archive.org/web/20020704000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCoalition%5D+%5BHonor%5D+%5BGuard%5D) 4 [Standard Bearer](https://web.archive.org/web/20020704000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStandard%5D+%5BBearer%5D) 3 [Valor](https://web.archive.org/web/20020704000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BValor%5D) 2 [Wall of Swords](https://web.archive.org/web/20020704000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWall%5D+%5Bof%5D+%5BSwords%5D) 
-
-##### Sorcery (4)
-
-2 [Blinding Light](https://web.archive.org/web/20020704000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlinding%5D+%5BLight%5D) 2 [Illuminate](https://web.archive.org/web/20020704000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIlluminate%5D) 
-
-##### Instant (8)
-
-2 [Liberate](https://web.archive.org/web/20020704000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLiberate%5D) 2 [Magma Burst](https://web.archive.org/web/20020704000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMagma%5D+%5BBurst%5D) 4 [Shelter](https://web.archive.org/web/20020704000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShelter%5D) 
-
-##### Artifact (4)
-
-4 [Star Compass](https://web.archive.org/web/20020704000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStar%5D+%5BCompass%5D) 
-
-##### Enchantment (4)
-
-4 [Wings of Hope](https://web.archive.org/web/20020704000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWings%5D+%5Bof%5D+%5BHope%5D) 
-
-##### Land (24)
-
-3 [Island](https://web.archive.org/web/20020704000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 3 [Mountain](https://web.archive.org/web/20020704000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 14 [Plains](https://web.archive.org/web/20020704000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 4 [Terminal Moraine](https://web.archive.org/web/20020704000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTerminal%5D+%5BMoraine%5D) 
-
-60 Cards 
-
-##### White (24)
-
-4 [Cloudchaser Eagle](https://web.archive.org/web/20020704000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCloudchaser%5D+%5BEagle%5D) 3 [Coalition Honor Guard](https://web.archive.org/web/20020704000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCoalition%5D+%5BHonor%5D+%5BGuard%5D) 4 [Standard Bearer](https://web.archive.org/web/20020704000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStandard%5D+%5BBearer%5D) 3 [Valor](https://web.archive.org/web/20020704000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BValor%5D) 2 [Wall of Swords](https://web.archive.org/web/20020704000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWall%5D+%5Bof%5D+%5BSwords%5D) 2 [Blinding Light](https://web.archive.org/web/20020704000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlinding%5D+%5BLight%5D) 2 [Liberate](https://web.archive.org/web/20020704000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLiberate%5D) 4 [Shelter](https://web.archive.org/web/20020704000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShelter%5D) 
-
-##### Red (4)
-
-2 [Illuminate](https://web.archive.org/web/20020704000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIlluminate%5D) 2 [Magma Burst](https://web.archive.org/web/20020704000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMagma%5D+%5BBurst%5D) 
-
-##### Multi colored (4)
-
-4 [Wings of Hope](https://web.archive.org/web/20020704000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWings%5D+%5Bof%5D+%5BHope%5D) 
-
-##### Colorless (28)
-
-3 [Island](https://web.archive.org/web/20020704000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 3 [Mountain](https://web.archive.org/web/20020704000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 14 [Plains](https://web.archive.org/web/20020704000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 4 [Terminal Moraine](https://web.archive.org/web/20020704000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTerminal%5D+%5BMoraine%5D) 4 [Star Compass](https://web.archive.org/web/20020704000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStar%5D+%5BCompass%5D) 
-
-60 Cards 
-
-##### 1 (2)
-
-2 [Illuminate](https://web.archive.org/web/20020704000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIlluminate%5D) 
-
-##### 2 (18)
-
-4 [Standard Bearer](https://web.archive.org/web/20020704000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStandard%5D+%5BBearer%5D) 2 [Liberate](https://web.archive.org/web/20020704000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLiberate%5D) 4 [Shelter](https://web.archive.org/web/20020704000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShelter%5D) 4 [Star Compass](https://web.archive.org/web/20020704000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStar%5D+%5BCompass%5D) 4 [Wings of Hope](https://web.archive.org/web/20020704000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWings%5D+%5Bof%5D+%5BHope%5D) 
-
-##### 3 (2)
-
-2 [Blinding Light](https://web.archive.org/web/20020704000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlinding%5D+%5BLight%5D) 
-
-##### 4 (14)
-
-4 [Cloudchaser Eagle](https://web.archive.org/web/20020704000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCloudchaser%5D+%5BEagle%5D) 3 [Coalition Honor Guard](https://web.archive.org/web/20020704000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCoalition%5D+%5BHonor%5D+%5BGuard%5D) 3 [Valor](https://web.archive.org/web/20020704000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BValor%5D) 2 [Wall of Swords](https://web.archive.org/web/20020704000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWall%5D+%5Bof%5D+%5BSwords%5D) 2 [Magma Burst](https://web.archive.org/web/20020704000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMagma%5D+%5BBurst%5D) 
-
-36 Cards 
-
-##### Common (45)
-
-3 [Island](https://web.archive.org/web/20020704000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 3 [Mountain](https://web.archive.org/web/20020704000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 14 [Plains](https://web.archive.org/web/20020704000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 4 [Cloudchaser Eagle](https://web.archive.org/web/20020704000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCloudchaser%5D+%5BEagle%5D) 3 [Coalition Honor Guard](https://web.archive.org/web/20020704000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCoalition%5D+%5BHonor%5D+%5BGuard%5D) 4 [Standard Bearer](https://web.archive.org/web/20020704000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStandard%5D+%5BBearer%5D) 2 [Magma Burst](https://web.archive.org/web/20020704000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMagma%5D+%5BBurst%5D) 4 [Shelter](https://web.archive.org/web/20020704000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShelter%5D) 4 [Star Compass](https://web.archive.org/web/20020704000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStar%5D+%5BCompass%5D) 4 [Wings of Hope](https://web.archive.org/web/20020704000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWings%5D+%5Bof%5D+%5BHope%5D) 
-
-##### Uncommon (15)
-
-4 [Terminal Moraine](https://web.archive.org/web/20020704000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTerminal%5D+%5BMoraine%5D) 3 [Valor](https://web.archive.org/web/20020704000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BValor%5D) 2 [Wall of Swords](https://web.archive.org/web/20020704000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWall%5D+%5Bof%5D+%5BSwords%5D) 2 [Blinding Light](https://web.archive.org/web/20020704000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlinding%5D+%5BLight%5D) 2 [Illuminate](https://web.archive.org/web/20020704000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIlluminate%5D) 2 [Liberate](https://web.archive.org/web/20020704000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLiberate%5D) 
-
-60 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-
-[Deal Another Hand](https://web.archive.org/web/20020704000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Standard+Bearer)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Wings+of+Hope)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Plains)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Illuminate)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Shelter)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Magma+Burst)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Plains)
-
-a:16:{i:0;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Island";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Mountain";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"14";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Plains";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Terminal Moraine";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Cloudchaser Eagle";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:21:"Coalition Honor Guard";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Standard Bearer";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:5:"Valor";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Wall of Swords";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Blinding Light";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Illuminate";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Liberate";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Magma Burst";s:22:"field\_card\_image\_front";a:0:{}}}i:13;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:7:"Shelter";s:22:"field\_card\_image\_front";a:0:{}}}i:14;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Star Compass";s:22:"field\_card\_image\_front";a:0:{}}}i:15;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Wings of Hope";s:22:"field\_card\_image\_front";a:0:{}}}} 
-
-  
-  
-
-#### U.S.A. Deck (all-set version)
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (25)
-
-3 [Cloudchaser Eagle](https://web.archive.org/web/20020704000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCloudchaser%5D+%5BEagle%5D) 4 [Freewind Falcon](https://web.archive.org/web/20020704000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFreewind%5D+%5BFalcon%5D) 2 [Battle Rampart](https://web.archive.org/web/20020704000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBattle%5D+%5BRampart%5D) 4 [Lightning Angel](https://web.archive.org/web/20020704000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLightning%5D+%5BAngel%5D) 1 [Rakavolver](https://web.archive.org/web/20020704000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRakavolver%5D) 3 [Sea Eagle](https://web.archive.org/web/20020704000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSea%5D+%5BEagle%5D) 4 [Standard Bearer](https://web.archive.org/web/20020704000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStandard%5D+%5BBearer%5D) 4 [Stormwatch Eagle](https://web.archive.org/web/20020704000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStormwatch%5D+%5BEagle%5D) 
-
-##### Sorcery (3)
-
-3 [Falling Star](https://web.archive.org/web/20020704000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFalling%5D+%5BStar%5D) 
-
-##### Instant (4)
-
-4 [Liberate](https://web.archive.org/web/20020704000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLiberate%5D) 
-
-##### Enchantment (4)
-
-4 [Free-for-All](https://web.archive.org/web/20020704000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFree-for-All%5D) 
-
-##### Land (24)
-
-4 [Adarkar Wastes](https://web.archive.org/web/20020704000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAdarkar%5D+%5BWastes%5D) 4 [Island](https://web.archive.org/web/20020704000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 4 [Plains](https://web.archive.org/web/20020704000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 4 [Plateau](https://web.archive.org/web/20020704000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlateau%5D) 4 [Tundra](https://web.archive.org/web/20020704000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTundra%5D) 4 [Volcanic Island](https://web.archive.org/web/20020704000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVolcanic%5D+%5BIsland%5D) 
-
-60 Cards 
-
-##### White (15)
-
-3 [Cloudchaser Eagle](https://web.archive.org/web/20020704000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCloudchaser%5D+%5BEagle%5D) 4 [Freewind Falcon](https://web.archive.org/web/20020704000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFreewind%5D+%5BFalcon%5D) 4 [Standard Bearer](https://web.archive.org/web/20020704000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStandard%5D+%5BBearer%5D) 4 [Liberate](https://web.archive.org/web/20020704000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLiberate%5D) 
-
-##### Blue (11)
-
-3 [Sea Eagle](https://web.archive.org/web/20020704000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSea%5D+%5BEagle%5D) 4 [Stormwatch Eagle](https://web.archive.org/web/20020704000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStormwatch%5D+%5BEagle%5D) 4 [Free-for-All](https://web.archive.org/web/20020704000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFree-for-All%5D) 
-
-##### Red (6)
-
-2 [Battle Rampart](https://web.archive.org/web/20020704000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBattle%5D+%5BRampart%5D) 1 [Rakavolver](https://web.archive.org/web/20020704000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRakavolver%5D) 3 [Falling Star](https://web.archive.org/web/20020704000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFalling%5D+%5BStar%5D) 
-
-##### Multi colored (4)
-
-4 [Lightning Angel](https://web.archive.org/web/20020704000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLightning%5D+%5BAngel%5D) 
-
-##### Colorless (24)
-
-4 [Adarkar Wastes](https://web.archive.org/web/20020704000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAdarkar%5D+%5BWastes%5D) 4 [Island](https://web.archive.org/web/20020704000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 4 [Plains](https://web.archive.org/web/20020704000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 4 [Plateau](https://web.archive.org/web/20020704000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlateau%5D) 4 [Tundra](https://web.archive.org/web/20020704000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTundra%5D) 4 [Volcanic Island](https://web.archive.org/web/20020704000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVolcanic%5D+%5BIsland%5D) 
-
-60 Cards 
-
-##### 2 (15)
-
-4 [Freewind Falcon](https://web.archive.org/web/20020704000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFreewind%5D+%5BFalcon%5D) 3 [Sea Eagle](https://web.archive.org/web/20020704000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSea%5D+%5BEagle%5D) 4 [Standard Bearer](https://web.archive.org/web/20020704000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStandard%5D+%5BBearer%5D) 4 [Liberate](https://web.archive.org/web/20020704000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLiberate%5D) 
-
-##### 3 (6)
-
-2 [Battle Rampart](https://web.archive.org/web/20020704000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBattle%5D+%5BRampart%5D) 1 [Rakavolver](https://web.archive.org/web/20020704000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRakavolver%5D) 3 [Falling Star](https://web.archive.org/web/20020704000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFalling%5D+%5BStar%5D) 
-
-##### 4 (15)
-
-3 [Cloudchaser Eagle](https://web.archive.org/web/20020704000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCloudchaser%5D+%5BEagle%5D) 4 [Lightning Angel](https://web.archive.org/web/20020704000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLightning%5D+%5BAngel%5D) 4 [Stormwatch Eagle](https://web.archive.org/web/20020704000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStormwatch%5D+%5BEagle%5D) 4 [Free-for-All](https://web.archive.org/web/20020704000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFree-for-All%5D) 
-
-36 Cards 
-
-##### Common (28)
-
-4 [Island](https://web.archive.org/web/20020704000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 4 [Plains](https://web.archive.org/web/20020704000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 3 [Cloudchaser Eagle](https://web.archive.org/web/20020704000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCloudchaser%5D+%5BEagle%5D) 4 [Freewind Falcon](https://web.archive.org/web/20020704000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFreewind%5D+%5BFalcon%5D) 2 [Battle Rampart](https://web.archive.org/web/20020704000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBattle%5D+%5BRampart%5D) 3 [Sea Eagle](https://web.archive.org/web/20020704000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSea%5D+%5BEagle%5D) 4 [Standard Bearer](https://web.archive.org/web/20020704000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStandard%5D+%5BBearer%5D) 4 [Stormwatch Eagle](https://web.archive.org/web/20020704000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStormwatch%5D+%5BEagle%5D) 
-
-##### Uncommon (4)
-
-4 [Liberate](https://web.archive.org/web/20020704000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLiberate%5D) 
-
-##### Rare (28)
-
-4 [Adarkar Wastes](https://web.archive.org/web/20020704000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAdarkar%5D+%5BWastes%5D) 4 [Plateau](https://web.archive.org/web/20020704000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlateau%5D) 4 [Tundra](https://web.archive.org/web/20020704000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTundra%5D) 4 [Volcanic Island](https://web.archive.org/web/20020704000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVolcanic%5D+%5BIsland%5D) 4 [Lightning Angel](https://web.archive.org/web/20020704000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLightning%5D+%5BAngel%5D) 1 [Rakavolver](https://web.archive.org/web/20020704000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRakavolver%5D) 3 [Falling Star](https://web.archive.org/web/20020704000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFalling%5D+%5BStar%5D) 4 [Free-for-All](https://web.archive.org/web/20020704000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFree-for-All%5D) 
-
-60 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Adarkar+Wastes)
-
-[Deal Another Hand](https://web.archive.org/web/20020704000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Tundra)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Falling+Star)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Adarkar+Wastes)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Standard+Bearer)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Sea+Eagle)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Lightning+Angel)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Adarkar+Wastes)
-
-a:17:{i:0;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Adarkar Wastes";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Island";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Plains";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:7:"Plateau";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Tundra";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Volcanic Island";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Cloudchaser Eagle";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Freewind Falcon";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Battle Rampart";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Lightning Angel";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Rakavolver";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Sea Eagle";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Standard Bearer";s:22:"field\_card\_image\_front";a:0:{}}}i:13;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Stormwatch Eagle";s:22:"field\_card\_image\_front";a:0:{}}}i:14;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Falling Star";s:22:"field\_card\_image\_front";a:0:{}}}i:15;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Free-for-All";s:22:"field\_card\_image\_front";a:0:{}}}i:16;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Liberate";s:22:"field\_card\_image\_front";a:0:{}}}} 
+<section class="archive-deck" data-deck id="deck">
+<h2>Deck</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (20)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBomb%5D+%5BSquad%5D">Bomb Squad</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCloudchaser%5D+%5BEagle%5D">Cloudchaser Eagle</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGlory%5D">Glory</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLightning%5D+%5BAngel%5D">Lightning Angel</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStandard%5D+%5BBearer%5D">Standard Bearer</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BValor%5D">Valor</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (4)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAncestral%5D+%5BTribute%5D">Ancestral Tribute</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIlluminate%5D">Illuminate</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (5)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGallantry%5D">Gallantry</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLiberate%5D">Liberate</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (2)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStar%5D+%5BCompass%5D">Star Compass</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (5)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCoalition%5D+%5BFlag%5D">Coalition Flag</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGlorious%5D+%5BAnthem%5D">Glorious Anthem</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (24)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAdarkar%5D+%5BWastes%5D">Adarkar Wastes</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBattlefield%5D+%5BForge%5D">Battlefield Forge</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D">Island</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D">Mountain</a></li>
+<li data-quantity="9"><span class="archive-deck-quantity">9</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D">Plains</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTerminal%5D+%5BMoraine%5D">Terminal Moraine</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
+
+
+
+
+<section class="archive-deck" data-deck id="deck">
+<h2>Deck</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (16)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCloudchaser%5D+%5BEagle%5D">Cloudchaser Eagle</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCoalition%5D+%5BHonor%5D+%5BGuard%5D">Coalition Honor Guard</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStandard%5D+%5BBearer%5D">Standard Bearer</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BValor%5D">Valor</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWall%5D+%5Bof%5D+%5BSwords%5D">Wall of Swords</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (4)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlinding%5D+%5BLight%5D">Blinding Light</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIlluminate%5D">Illuminate</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (8)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLiberate%5D">Liberate</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMagma%5D+%5BBurst%5D">Magma Burst</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShelter%5D">Shelter</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStar%5D+%5BCompass%5D">Star Compass</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWings%5D+%5Bof%5D+%5BHope%5D">Wings of Hope</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (24)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D">Island</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D">Mountain</a></li>
+<li data-quantity="14"><span class="archive-deck-quantity">14</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D">Plains</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTerminal%5D+%5BMoraine%5D">Terminal Moraine</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
+
+
+
+
+<section class="archive-deck" data-deck id="usa_deck_all-set_version">
+<h2>U.S.A. Deck (all-set version)</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (25)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCloudchaser%5D+%5BEagle%5D">Cloudchaser Eagle</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFreewind%5D+%5BFalcon%5D">Freewind Falcon</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBattle%5D+%5BRampart%5D">Battle Rampart</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLightning%5D+%5BAngel%5D">Lightning Angel</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRakavolver%5D">Rakavolver</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSea%5D+%5BEagle%5D">Sea Eagle</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStandard%5D+%5BBearer%5D">Standard Bearer</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStormwatch%5D+%5BEagle%5D">Stormwatch Eagle</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (3)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFalling%5D+%5BStar%5D">Falling Star</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLiberate%5D">Liberate</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFree-for-All%5D">Free-for-All</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (24)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAdarkar%5D+%5BWastes%5D">Adarkar Wastes</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D">Island</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D">Plains</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlateau%5D">Plateau</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTundra%5D">Tundra</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVolcanic%5D+%5BIsland%5D">Volcanic Island</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 *Jay may be reached at houseofcards@wizards.com.*

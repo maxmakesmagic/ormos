@@ -76,123 +76,83 @@ If you were watching the coverage of Pro Tour–San Juan, you know that *[Archen
 
  
 
-#### Assemble the Doomsday Machine
-
-##### 
-
- ![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (14)
-
-1 [Metallurgeon](https://web.archive.org/web/20100601000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMetallurgeon%5D) 1 [Ethersworn Shieldmage](https://web.archive.org/web/20100601000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEthersworn%5D+%5BShieldmage%5D) 1 [Juggernaut](https://web.archive.org/web/20100601000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJuggernaut%5D) 1 [Lodestone Golem](https://web.archive.org/web/20100601000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLodestone%5D+%5BGolem%5D) 1 [Synod Centurion](https://web.archive.org/web/20100601000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSynod%5D+%5BCenturion%5D) 1 [Leonin Abunas](https://web.archive.org/web/20100601000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLeonin%5D+%5BAbunas%5D) 2 [Sanctum Gargoyle](https://web.archive.org/web/20100601000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSanctum%5D+%5BGargoyle%5D) 1 [Master Transmuter](https://web.archive.org/web/20100601000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMaster%5D+%5BTransmuter%5D) 1 [Architects of Will](https://web.archive.org/web/20100601000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArchitects%5D+%5Bof%5D+%5BWill%5D) 1 [Duplicant](https://web.archive.org/web/20100601000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDuplicant%5D) 1 [Magister Sphinx](https://web.archive.org/web/20100601000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMagister%5D+%5BSphinx%5D) 1 [Memnarch](https://web.archive.org/web/20100601000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMemnarch%5D) 1 [Sundering Titan](https://web.archive.org/web/20100601000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSundering%5D+%5BTitan%5D) 
-
-##### Instant (5)
-
-1 [Batwing Brume](https://web.archive.org/web/20100601000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBatwing%5D+%5BBrume%5D) 2 [Agony Warp](https://web.archive.org/web/20100601000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAgony%5D+%5BWarp%5D) 1 [Unmake](https://web.archive.org/web/20100601000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUnmake%5D) 1 [Spin into Myth](https://web.archive.org/web/20100601000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpin%5D+%5Binto%5D+%5BMyth%5D) 
-
-##### Artifact (15)
-
-2 [Æther Spellbomb](https://web.archive.org/web/20100601000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%C3%86ther%5D+%5BSpellbomb%5D) 1 [Synod Sanctum](https://web.archive.org/web/20100601000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSynod%5D+%5BSanctum%5D) 1 [Azorius Signet](https://web.archive.org/web/20100601000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAzorius%5D+%5BSignet%5D) 1 [Dimir Signet](https://web.archive.org/web/20100601000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDimir%5D+%5BSignet%5D) 1 [Lightning Greaves](https://web.archive.org/web/20100601000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLightning%5D+%5BGreaves%5D) 1 [Sun Droplet](https://web.archive.org/web/20100601000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSun%5D+%5BDroplet%5D) 1 [Obelisk of Esper](https://web.archive.org/web/20100601000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BObelisk%5D+%5Bof%5D+%5BEsper%5D) 1 [Thunderstaff](https://web.archive.org/web/20100601000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThunderstaff%5D) 1 [Fieldmist Borderpost](https://web.archive.org/web/20100601000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFieldmist%5D+%5BBorderpost%5D) 1 [Mistvein Borderpost](https://web.archive.org/web/20100601000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMistvein%5D+%5BBorderpost%5D) 1 [Skullcage](https://web.archive.org/web/20100601000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkullcage%5D) 1 [Sorcerer's Strongbox](https://web.archive.org/web/20100601000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSorcerer%5D+%5BStrongbox%5D) 1 [Unbender Tine](https://web.archive.org/web/20100601000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUnbender%5D+%5BTine%5D) 1 [Dreamstone Hedron](https://web.archive.org/web/20100601000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDreamstone%5D+%5BHedron%5D) 
-
-##### Enchantment (1)
-
-1 [March of the Machines](https://web.archive.org/web/20100601000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMarch%5D+%5Bof%5D+%5Bthe%5D+%5BMachines%5D) 
-
-##### Land (24)
-
-7 [Plains](https://web.archive.org/web/20100601000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 10 [Island](https://web.archive.org/web/20100601000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 5 [Swamp](https://web.archive.org/web/20100601000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 2 [Terramorphic Expanse](https://web.archive.org/web/20100601000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTerramorphic%5D+%5BExpanse%5D) 
-
-##### Other (1)
-
-1 Everfl owing Chalice 
-
-60 Cards 
-
-##### White (4)
-
-1 [Metallurgeon](https://web.archive.org/web/20100601000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMetallurgeon%5D) 1 [Leonin Abunas](https://web.archive.org/web/20100601000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLeonin%5D+%5BAbunas%5D) 2 [Sanctum Gargoyle](https://web.archive.org/web/20100601000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSanctum%5D+%5BGargoyle%5D) 
-
-##### Blue (3)
-
-1 [Master Transmuter](https://web.archive.org/web/20100601000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMaster%5D+%5BTransmuter%5D) 1 [March of the Machines](https://web.archive.org/web/20100601000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMarch%5D+%5Bof%5D+%5Bthe%5D+%5BMachines%5D) 1 [Spin into Myth](https://web.archive.org/web/20100601000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpin%5D+%5Binto%5D+%5BMyth%5D) 
-
-##### Multi colored (10)
-
-1 [Ethersworn Shieldmage](https://web.archive.org/web/20100601000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEthersworn%5D+%5BShieldmage%5D) 1 [Architects of Will](https://web.archive.org/web/20100601000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArchitects%5D+%5Bof%5D+%5BWill%5D) 1 [Magister Sphinx](https://web.archive.org/web/20100601000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMagister%5D+%5BSphinx%5D) 1 [Batwing Brume](https://web.archive.org/web/20100601000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBatwing%5D+%5BBrume%5D) 2 [Agony Warp](https://web.archive.org/web/20100601000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAgony%5D+%5BWarp%5D) 1 [Fieldmist Borderpost](https://web.archive.org/web/20100601000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFieldmist%5D+%5BBorderpost%5D) 1 [Mistvein Borderpost](https://web.archive.org/web/20100601000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMistvein%5D+%5BBorderpost%5D) 1 [Unmake](https://web.archive.org/web/20100601000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUnmake%5D) 1 [Unbender Tine](https://web.archive.org/web/20100601000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUnbender%5D+%5BTine%5D) 
-
-##### Colorless (43)
-
-1 [Juggernaut](https://web.archive.org/web/20100601000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJuggernaut%5D) 1 [Lodestone Golem](https://web.archive.org/web/20100601000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLodestone%5D+%5BGolem%5D) 1 [Synod Centurion](https://web.archive.org/web/20100601000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSynod%5D+%5BCenturion%5D) 1 [Duplicant](https://web.archive.org/web/20100601000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDuplicant%5D) 1 [Memnarch](https://web.archive.org/web/20100601000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMemnarch%5D) 1 [Sundering Titan](https://web.archive.org/web/20100601000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSundering%5D+%5BTitan%5D) 1 Everfl owing Chalice 2 [Æther Spellbomb](https://web.archive.org/web/20100601000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%C3%86ther%5D+%5BSpellbomb%5D) 1 [Synod Sanctum](https://web.archive.org/web/20100601000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSynod%5D+%5BSanctum%5D) 1 [Azorius Signet](https://web.archive.org/web/20100601000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAzorius%5D+%5BSignet%5D) 1 [Dimir Signet](https://web.archive.org/web/20100601000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDimir%5D+%5BSignet%5D) 1 [Lightning Greaves](https://web.archive.org/web/20100601000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLightning%5D+%5BGreaves%5D) 1 [Sun Droplet](https://web.archive.org/web/20100601000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSun%5D+%5BDroplet%5D) 1 [Obelisk of Esper](https://web.archive.org/web/20100601000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BObelisk%5D+%5Bof%5D+%5BEsper%5D) 1 [Thunderstaff](https://web.archive.org/web/20100601000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThunderstaff%5D) 1 [Skullcage](https://web.archive.org/web/20100601000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkullcage%5D) 1 [Sorcerer's Strongbox](https://web.archive.org/web/20100601000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSorcerer%5D+%5BStrongbox%5D) 1 [Dreamstone Hedron](https://web.archive.org/web/20100601000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDreamstone%5D+%5BHedron%5D) 7 [Plains](https://web.archive.org/web/20100601000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 10 [Island](https://web.archive.org/web/20100601000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 5 [Swamp](https://web.archive.org/web/20100601000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 2 [Terramorphic Expanse](https://web.archive.org/web/20100601000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTerramorphic%5D+%5BExpanse%5D) 
-
-60 Cards 
-
-##### 1 (3)
-
-2 [Æther Spellbomb](https://web.archive.org/web/20100601000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%C3%86ther%5D+%5BSpellbomb%5D) 1 [Synod Sanctum](https://web.archive.org/web/20100601000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSynod%5D+%5BSanctum%5D) 
-
-##### 2 (8)
-
-1 [Metallurgeon](https://web.archive.org/web/20100601000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMetallurgeon%5D) 1 [Azorius Signet](https://web.archive.org/web/20100601000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAzorius%5D+%5BSignet%5D) 1 [Dimir Signet](https://web.archive.org/web/20100601000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDimir%5D+%5BSignet%5D) 1 [Lightning Greaves](https://web.archive.org/web/20100601000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLightning%5D+%5BGreaves%5D) 1 [Sun Droplet](https://web.archive.org/web/20100601000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSun%5D+%5BDroplet%5D) 1 [Batwing Brume](https://web.archive.org/web/20100601000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBatwing%5D+%5BBrume%5D) 2 [Agony Warp](https://web.archive.org/web/20100601000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAgony%5D+%5BWarp%5D) 
-
-##### 3 (6)
-
-1 [Ethersworn Shieldmage](https://web.archive.org/web/20100601000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEthersworn%5D+%5BShieldmage%5D) 1 [Obelisk of Esper](https://web.archive.org/web/20100601000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BObelisk%5D+%5Bof%5D+%5BEsper%5D) 1 [Thunderstaff](https://web.archive.org/web/20100601000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThunderstaff%5D) 1 [Fieldmist Borderpost](https://web.archive.org/web/20100601000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFieldmist%5D+%5BBorderpost%5D) 1 [Mistvein Borderpost](https://web.archive.org/web/20100601000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMistvein%5D+%5BBorderpost%5D) 1 [Unmake](https://web.archive.org/web/20100601000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUnmake%5D) 
-
-##### 4 (12)
-
-1 [Juggernaut](https://web.archive.org/web/20100601000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJuggernaut%5D) 1 [Lodestone Golem](https://web.archive.org/web/20100601000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLodestone%5D+%5BGolem%5D) 1 [Synod Centurion](https://web.archive.org/web/20100601000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSynod%5D+%5BCenturion%5D) 1 [Leonin Abunas](https://web.archive.org/web/20100601000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLeonin%5D+%5BAbunas%5D) 2 [Sanctum Gargoyle](https://web.archive.org/web/20100601000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSanctum%5D+%5BGargoyle%5D) 1 [Master Transmuter](https://web.archive.org/web/20100601000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMaster%5D+%5BTransmuter%5D) 1 [Architects of Will](https://web.archive.org/web/20100601000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArchitects%5D+%5Bof%5D+%5BWill%5D) 1 [Skullcage](https://web.archive.org/web/20100601000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkullcage%5D) 1 [Sorcerer's Strongbox](https://web.archive.org/web/20100601000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSorcerer%5D+%5BStrongbox%5D) 1 [March of the Machines](https://web.archive.org/web/20100601000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMarch%5D+%5Bof%5D+%5Bthe%5D+%5BMachines%5D) 1 [Unbender Tine](https://web.archive.org/web/20100601000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUnbender%5D+%5BTine%5D) 
-
-##### 5 (1)
-
-1 [Spin into Myth](https://web.archive.org/web/20100601000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpin%5D+%5Binto%5D+%5BMyth%5D) 
-
-##### 6 (2)
-
-1 [Duplicant](https://web.archive.org/web/20100601000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDuplicant%5D) 1 [Dreamstone Hedron](https://web.archive.org/web/20100601000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDreamstone%5D+%5BHedron%5D) 
-
-##### 7 (2)
-
-1 [Magister Sphinx](https://web.archive.org/web/20100601000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMagister%5D+%5BSphinx%5D) 1 [Memnarch](https://web.archive.org/web/20100601000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMemnarch%5D) 
-
-##### 8 (1)
-
-1 [Sundering Titan](https://web.archive.org/web/20100601000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSundering%5D+%5BTitan%5D) 
-
-35 Cards 
-
-##### Common (37)
-
-1 [Ethersworn Shieldmage](https://web.archive.org/web/20100601000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEthersworn%5D+%5BShieldmage%5D) 2 [Sanctum Gargoyle](https://web.archive.org/web/20100601000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSanctum%5D+%5BGargoyle%5D) 1 [Architects of Will](https://web.archive.org/web/20100601000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArchitects%5D+%5Bof%5D+%5BWill%5D) 1 Everfl owing Chalice 2 [Æther Spellbomb](https://web.archive.org/web/20100601000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%C3%86ther%5D+%5BSpellbomb%5D) 1 [Azorius Signet](https://web.archive.org/web/20100601000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAzorius%5D+%5BSignet%5D) 1 [Dimir Signet](https://web.archive.org/web/20100601000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDimir%5D+%5BSignet%5D) 1 [Obelisk of Esper](https://web.archive.org/web/20100601000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BObelisk%5D+%5Bof%5D+%5BEsper%5D) 1 [Fieldmist Borderpost](https://web.archive.org/web/20100601000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFieldmist%5D+%5BBorderpost%5D) 1 [Mistvein Borderpost](https://web.archive.org/web/20100601000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMistvein%5D+%5BBorderpost%5D) 1 [Unmake](https://web.archive.org/web/20100601000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUnmake%5D) 7 [Plains](https://web.archive.org/web/20100601000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 10 [Island](https://web.archive.org/web/20100601000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 5 [Swamp](https://web.archive.org/web/20100601000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 2 [Terramorphic Expanse](https://web.archive.org/web/20100601000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTerramorphic%5D+%5BExpanse%5D) 
-
-##### Uncommon (15)
-
-1 [Metallurgeon](https://web.archive.org/web/20100601000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMetallurgeon%5D) 1 [Juggernaut](https://web.archive.org/web/20100601000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJuggernaut%5D) 1 [Synod Centurion](https://web.archive.org/web/20100601000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSynod%5D+%5BCenturion%5D) 1 [Synod Sanctum](https://web.archive.org/web/20100601000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSynod%5D+%5BSanctum%5D) 1 [Lightning Greaves](https://web.archive.org/web/20100601000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLightning%5D+%5BGreaves%5D) 1 [Sun Droplet](https://web.archive.org/web/20100601000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSun%5D+%5BDroplet%5D) 1 [Batwing Brume](https://web.archive.org/web/20100601000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBatwing%5D+%5BBrume%5D) 2 [Agony Warp](https://web.archive.org/web/20100601000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAgony%5D+%5BWarp%5D) 1 [Thunderstaff](https://web.archive.org/web/20100601000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThunderstaff%5D) 1 [Skullcage](https://web.archive.org/web/20100601000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkullcage%5D) 1 [Sorcerer's Strongbox](https://web.archive.org/web/20100601000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSorcerer%5D+%5BStrongbox%5D) 1 [Unbender Tine](https://web.archive.org/web/20100601000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUnbender%5D+%5BTine%5D) 1 [Spin into Myth](https://web.archive.org/web/20100601000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpin%5D+%5Binto%5D+%5BMyth%5D) 1 [Dreamstone Hedron](https://web.archive.org/web/20100601000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDreamstone%5D+%5BHedron%5D) 
-
-##### Rare (7)
-
-1 [Lodestone Golem](https://web.archive.org/web/20100601000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLodestone%5D+%5BGolem%5D) 1 [Leonin Abunas](https://web.archive.org/web/20100601000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLeonin%5D+%5BAbunas%5D) 1 [Master Transmuter](https://web.archive.org/web/20100601000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMaster%5D+%5BTransmuter%5D) 1 [Duplicant](https://web.archive.org/web/20100601000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDuplicant%5D) 1 [Magister Sphinx](https://web.archive.org/web/20100601000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMagister%5D+%5BSphinx%5D) 1 [Memnarch](https://web.archive.org/web/20100601000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMemnarch%5D) 1 [March of the Machines](https://web.archive.org/web/20100601000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMarch%5D+%5Bof%5D+%5Bthe%5D+%5BMachines%5D) 
-
-##### Mythic (1)
-
-1 [Sundering Titan](https://web.archive.org/web/20100601000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSundering%5D+%5BTitan%5D) 
-
-60 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Metallurgeon)
-
-[Deal Another Hand](https://web.archive.org/web/20100601000000/http://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=%C3%86ther+Spellbomb)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Fieldmist+Borderpost)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Thunderstaff)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Ethersworn+Shieldmage)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Unbender+Tine)
+<section class="archive-deck" data-deck id="assemble_the_doomsday_machine">
+<h2>Assemble the Doomsday Machine</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (14)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMetallurgeon%5D">Metallurgeon</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEthersworn%5D+%5BShieldmage%5D">Ethersworn Shieldmage</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJuggernaut%5D">Juggernaut</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLodestone%5D+%5BGolem%5D">Lodestone Golem</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSynod%5D+%5BCenturion%5D">Synod Centurion</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLeonin%5D+%5BAbunas%5D">Leonin Abunas</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSanctum%5D+%5BGargoyle%5D">Sanctum Gargoyle</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMaster%5D+%5BTransmuter%5D">Master Transmuter</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArchitects%5D+%5Bof%5D+%5BWill%5D">Architects of Will</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDuplicant%5D">Duplicant</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMagister%5D+%5BSphinx%5D">Magister Sphinx</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMemnarch%5D">Memnarch</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSundering%5D+%5BTitan%5D">Sundering Titan</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (5)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBatwing%5D+%5BBrume%5D">Batwing Brume</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAgony%5D+%5BWarp%5D">Agony Warp</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUnmake%5D">Unmake</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpin%5D+%5Binto%5D+%5BMyth%5D">Spin into Myth</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (15)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5B%C3%86ther%5D+%5BSpellbomb%5D">Æther Spellbomb</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSynod%5D+%5BSanctum%5D">Synod Sanctum</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAzorius%5D+%5BSignet%5D">Azorius Signet</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDimir%5D+%5BSignet%5D">Dimir Signet</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLightning%5D+%5BGreaves%5D">Lightning Greaves</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSun%5D+%5BDroplet%5D">Sun Droplet</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BObelisk%5D+%5Bof%5D+%5BEsper%5D">Obelisk of Esper</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThunderstaff%5D">Thunderstaff</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFieldmist%5D+%5BBorderpost%5D">Fieldmist Borderpost</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMistvein%5D+%5BBorderpost%5D">Mistvein Borderpost</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkullcage%5D">Skullcage</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSorcerer%5D+%5BStrongbox%5D">Sorcerer's Strongbox</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUnbender%5D+%5BTine%5D">Unbender Tine</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDreamstone%5D+%5BHedron%5D">Dreamstone Hedron</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (1)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMarch%5D+%5Bof%5D+%5Bthe%5D+%5BMachines%5D">March of the Machines</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (24)</h4>
+<ul>
+<li data-quantity="7"><span class="archive-deck-quantity">7</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D">Plains</a></li>
+<li data-quantity="10"><span class="archive-deck-quantity">10</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D">Island</a></li>
+<li data-quantity="5"><span class="archive-deck-quantity">5</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D">Swamp</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTerramorphic%5D+%5BExpanse%5D">Terramorphic Expanse</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Other (1)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Everfl+owing+Chalice">Everfl owing Chalice</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
  
 

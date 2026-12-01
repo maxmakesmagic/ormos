@@ -155,97 +155,48 @@ Remember how I noted that a lot of Golgari followers are Elves? I think this fac
 
 Finally, a card I've always loved is [Might of Oaks](https://web.archive.org/web/20060220000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Might+of+Oaks). Golgari aggro decks have a lot of unblockability built in, so a surprise Might can win a lot of games. In fact, [Might of Oaks](https://web.archive.org/web/20060220000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Might+of+Oaks) has me intrigued enough to include it as my only rare in the decklist below. Essentially, my beatdown deck started with the premise that a third-turn [Moldervine Cloak](https://web.archive.org/web/20060220000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Moldervine+Cloak) should always follow a second-turn creature. Evasion became so commonplace that [Might of Oaks](https://web.archive.org/web/20060220000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Might+of+Oaks) fit right in. I've updated the decklist for *Guildpact*, dropping [Nezumi Cutthroat](https://web.archive.org/web/20060220000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nezumi+Cutthroat) and [Zodiac Monkey](https://web.archive.org/web/20060220000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Zodiac+Monkey) for [Plagued Rusalka](https://web.archive.org/web/20060220000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Plagued+Rusalka) and [Dryad Sophisticate](https://web.archive.org/web/20060220000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dryad+Sophisticate). 
 
-#### Dead Oaks
-
-##### 
-
- ![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (24)
-
-4 [Plagued Rusalka](https://web.archive.org/web/20060220000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlagued%5D+%5BRusalka%5D) 4 [Dryad Sophisticate](https://web.archive.org/web/20060220000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDryad%5D+%5BSophisticate%5D) 4 [Nezumi Graverobber](https://web.archive.org/web/20060220000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNezumi%5D+%5BGraverobber%5D) 4 [Sakura-Tribe Elder](https://web.archive.org/web/20060220000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSakura-Tribe%5D+%5BElder%5D) 4 [Golgari Guildmage](https://web.archive.org/web/20060220000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGolgari%5D+%5BGuildmage%5D) 4 [Shambling Shell](https://web.archive.org/web/20060220000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShambling%5D+%5BShell%5D) 
-
-##### Instant (10)
-
-4 [Last Gasp](https://web.archive.org/web/20060220000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLast%5D+%5BGasp%5D) 4 [Putrefy](https://web.archive.org/web/20060220000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPutrefy%5D) 2 [Might of Oaks](https://web.archive.org/web/20060220000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMight%5D+%5Bof%5D+%5BOaks%5D) 
-
-##### Enchantment (4)
-
-4 [Moldervine Cloak](https://web.archive.org/web/20060220000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMoldervine%5D+%5BCloak%5D) 
-
-##### Land (22)
-
-11 [Forest](https://web.archive.org/web/20060220000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 11 [Swamp](https://web.archive.org/web/20060220000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 
-
-60 Cards 
-
-##### Black (12)
-
-4 [Plagued Rusalka](https://web.archive.org/web/20060220000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlagued%5D+%5BRusalka%5D) 4 [Nezumi Graverobber](https://web.archive.org/web/20060220000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNezumi%5D+%5BGraverobber%5D) 4 [Last Gasp](https://web.archive.org/web/20060220000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLast%5D+%5BGasp%5D) 
-
-##### Green (14)
-
-4 [Dryad Sophisticate](https://web.archive.org/web/20060220000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDryad%5D+%5BSophisticate%5D) 4 [Sakura-Tribe Elder](https://web.archive.org/web/20060220000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSakura-Tribe%5D+%5BElder%5D) 4 [Moldervine Cloak](https://web.archive.org/web/20060220000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMoldervine%5D+%5BCloak%5D) 2 [Might of Oaks](https://web.archive.org/web/20060220000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMight%5D+%5Bof%5D+%5BOaks%5D) 
-
-##### Multi colored (12)
-
-4 [Golgari Guildmage](https://web.archive.org/web/20060220000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGolgari%5D+%5BGuildmage%5D) 4 [Shambling Shell](https://web.archive.org/web/20060220000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShambling%5D+%5BShell%5D) 4 [Putrefy](https://web.archive.org/web/20060220000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPutrefy%5D) 
-
-##### Colorless (22)
-
-11 [Forest](https://web.archive.org/web/20060220000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 11 [Swamp](https://web.archive.org/web/20060220000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 
-
-60 Cards 
-
-##### 1 (4)
-
-4 [Plagued Rusalka](https://web.archive.org/web/20060220000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlagued%5D+%5BRusalka%5D) 
-
-##### 2 (20)
-
-4 [Dryad Sophisticate](https://web.archive.org/web/20060220000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDryad%5D+%5BSophisticate%5D) 4 [Nezumi Graverobber](https://web.archive.org/web/20060220000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNezumi%5D+%5BGraverobber%5D) 4 [Sakura-Tribe Elder](https://web.archive.org/web/20060220000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSakura-Tribe%5D+%5BElder%5D) 4 [Golgari Guildmage](https://web.archive.org/web/20060220000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGolgari%5D+%5BGuildmage%5D) 4 [Last Gasp](https://web.archive.org/web/20060220000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLast%5D+%5BGasp%5D) 
-
-##### 3 (12)
-
-4 [Shambling Shell](https://web.archive.org/web/20060220000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShambling%5D+%5BShell%5D) 4 [Moldervine Cloak](https://web.archive.org/web/20060220000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMoldervine%5D+%5BCloak%5D) 4 [Putrefy](https://web.archive.org/web/20060220000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPutrefy%5D) 
-
-##### 4 (2)
-
-2 [Might of Oaks](https://web.archive.org/web/20060220000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMight%5D+%5Bof%5D+%5BOaks%5D) 
-
-38 Cards 
-
-##### Common (42)
-
-11 [Forest](https://web.archive.org/web/20060220000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 11 [Swamp](https://web.archive.org/web/20060220000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 4 [Plagued Rusalka](https://web.archive.org/web/20060220000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlagued%5D+%5BRusalka%5D) 4 [Sakura-Tribe Elder](https://web.archive.org/web/20060220000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSakura-Tribe%5D+%5BElder%5D) 4 [Shambling Shell](https://web.archive.org/web/20060220000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShambling%5D+%5BShell%5D) 4 [Last Gasp](https://web.archive.org/web/20060220000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLast%5D+%5BGasp%5D) 4 [Moldervine Cloak](https://web.archive.org/web/20060220000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMoldervine%5D+%5BCloak%5D) 
-
-##### Uncommon (16)
-
-4 [Dryad Sophisticate](https://web.archive.org/web/20060220000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDryad%5D+%5BSophisticate%5D) 4 [Nezumi Graverobber](https://web.archive.org/web/20060220000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNezumi%5D+%5BGraverobber%5D) 4 [Golgari Guildmage](https://web.archive.org/web/20060220000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGolgari%5D+%5BGuildmage%5D) 4 [Putrefy](https://web.archive.org/web/20060220000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPutrefy%5D) 
-
-##### Rare (2)
-
-2 [Might of Oaks](https://web.archive.org/web/20060220000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMight%5D+%5Bof%5D+%5BOaks%5D) 
-
-60 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-
-[Deal Another Hand](https://web.archive.org/web/20060220000000/http://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Dryad+Sophisticate)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Golgari+Guildmage)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Putrefy)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-
-a:12:{i:0;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"11";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Forest";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"11";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:5:"Swamp";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Plagued Rusalka";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Dryad Sophisticate";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Nezumi Graverobber";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Sakura-Tribe Elder";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Golgari Guildmage";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Shambling Shell";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Last Gasp";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Moldervine Cloak";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:7:"Putrefy";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Might of Oaks";s:22:"field\_card\_image\_front";a:0:{}}}} 
+<section class="archive-deck" data-deck id="dead_oaks">
+<h2>Dead Oaks</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (24)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlagued%5D+%5BRusalka%5D">Plagued Rusalka</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDryad%5D+%5BSophisticate%5D">Dryad Sophisticate</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNezumi%5D+%5BGraverobber%5D">Nezumi Graverobber</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSakura-Tribe%5D+%5BElder%5D">Sakura-Tribe Elder</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGolgari%5D+%5BGuildmage%5D">Golgari Guildmage</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShambling%5D+%5BShell%5D">Shambling Shell</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (10)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLast%5D+%5BGasp%5D">Last Gasp</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPutrefy%5D">Putrefy</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMight%5D+%5Bof%5D+%5BOaks%5D">Might of Oaks</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMoldervine%5D+%5BCloak%5D">Moldervine Cloak</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (22)</h4>
+<ul>
+<li data-quantity="11"><span class="archive-deck-quantity">11</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D">Forest</a></li>
+<li data-quantity="11"><span class="archive-deck-quantity">11</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D">Swamp</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 ### Golgari Control
 
@@ -283,109 +234,55 @@ The third rare that seems custom built to hang out with Golgari hoards is [Morti
 
 Putting all of these ideas together, I made the below deck. It's a bit non-traditional as far as Golgari control decks go. I tried to focus on classic control elements, which had me dropping a bunch of potentially-aggressive creatures like [Shambling Shell](https://web.archive.org/web/20060220000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shambling+Shell). What resulted is a deck designed first and foremost to abuse [Nezumi Graverobber](https://web.archive.org/web/20060220000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nezumi+Graverobber) as fully as possible. [Sisters of Stone Death](https://web.archive.org/web/20060220000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sisters+of+Stone+Death) was originally there for style points more than anything, but she's proved to be a wonderful addition to the deck.
 
-#### Slow Roller
-
-##### 
-
- ![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (16)
-
-4 [Nezumi Graverobber](https://web.archive.org/web/20060220000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNezumi%5D+%5BGraverobber%5D) 4 [Sakura-Tribe Elder](https://web.archive.org/web/20060220000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSakura-Tribe%5D+%5BElder%5D) 4 [Stinkweed Imp](https://web.archive.org/web/20060220000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStinkweed%5D+%5BImp%5D) 3 [Bottle Gnomes](https://web.archive.org/web/20060220000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBottle%5D+%5BGnomes%5D) 1 [Sisters of Stone Death](https://web.archive.org/web/20060220000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSisters%5D+%5Bof%5D+%5BStone%5D+%5BDeath%5D) 
-
-##### Sorcery (11)
-
-4 [Kodama's Reach](https://web.archive.org/web/20060220000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKodama%5D+%5BReach%5D) 4 [Recollect](https://web.archive.org/web/20060220000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRecollect%5D) 3 [Nightmare Void](https://web.archive.org/web/20060220000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNightmare%5D+%5BVoid%5D) 
-
-##### Instant (7)
-
-4 [Putrefy](https://web.archive.org/web/20060220000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPutrefy%5D) 3 [Darkblast](https://web.archive.org/web/20060220000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDarkblast%5D) 
-
-##### Artifact (3)
-
-3 [Sensei's Divining Top](https://web.archive.org/web/20060220000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSensei%5D+%5BDivining%5D+%5BTop%5D) 
-
-##### Land (23)
-
-11 [Forest](https://web.archive.org/web/20060220000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 10 [Swamp](https://web.archive.org/web/20060220000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 2 [Svogthos, the Restless Tomb](https://web.archive.org/web/20060220000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSvogthos,%5D+%5Bthe%5D+%5BRestless%5D+%5BTomb%5D) 
-
-60 Cards 
-
-##### Black (14)
-
-4 [Nezumi Graverobber](https://web.archive.org/web/20060220000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNezumi%5D+%5BGraverobber%5D) 4 [Stinkweed Imp](https://web.archive.org/web/20060220000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStinkweed%5D+%5BImp%5D) 3 [Darkblast](https://web.archive.org/web/20060220000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDarkblast%5D) 3 [Nightmare Void](https://web.archive.org/web/20060220000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNightmare%5D+%5BVoid%5D) 
-
-##### Green (12)
-
-4 [Sakura-Tribe Elder](https://web.archive.org/web/20060220000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSakura-Tribe%5D+%5BElder%5D) 4 [Kodama's Reach](https://web.archive.org/web/20060220000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKodama%5D+%5BReach%5D) 4 [Recollect](https://web.archive.org/web/20060220000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRecollect%5D) 
-
-##### Multi colored (5)
-
-1 [Sisters of Stone Death](https://web.archive.org/web/20060220000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSisters%5D+%5Bof%5D+%5BStone%5D+%5BDeath%5D) 4 [Putrefy](https://web.archive.org/web/20060220000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPutrefy%5D) 
-
-##### Colorless (29)
-
-11 [Forest](https://web.archive.org/web/20060220000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 10 [Swamp](https://web.archive.org/web/20060220000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 2 [Svogthos, the Restless Tomb](https://web.archive.org/web/20060220000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSvogthos,%5D+%5Bthe%5D+%5BRestless%5D+%5BTomb%5D) 3 [Bottle Gnomes](https://web.archive.org/web/20060220000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBottle%5D+%5BGnomes%5D) 3 [Sensei's Divining Top](https://web.archive.org/web/20060220000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSensei%5D+%5BDivining%5D+%5BTop%5D) 
-
-60 Cards 
-
-##### 1 (6)
-
-3 [Sensei's Divining Top](https://web.archive.org/web/20060220000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSensei%5D+%5BDivining%5D+%5BTop%5D) 3 [Darkblast](https://web.archive.org/web/20060220000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDarkblast%5D) 
-
-##### 2 (8)
-
-4 [Nezumi Graverobber](https://web.archive.org/web/20060220000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNezumi%5D+%5BGraverobber%5D) 4 [Sakura-Tribe Elder](https://web.archive.org/web/20060220000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSakura-Tribe%5D+%5BElder%5D) 
-
-##### 3 (19)
-
-4 [Stinkweed Imp](https://web.archive.org/web/20060220000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStinkweed%5D+%5BImp%5D) 3 [Bottle Gnomes](https://web.archive.org/web/20060220000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBottle%5D+%5BGnomes%5D) 4 [Kodama's Reach](https://web.archive.org/web/20060220000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKodama%5D+%5BReach%5D) 4 [Recollect](https://web.archive.org/web/20060220000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRecollect%5D) 4 [Putrefy](https://web.archive.org/web/20060220000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPutrefy%5D) 
-
-##### 4 (3)
-
-3 [Nightmare Void](https://web.archive.org/web/20060220000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNightmare%5D+%5BVoid%5D) 
-
-##### 8 (1)
-
-1 [Sisters of Stone Death](https://web.archive.org/web/20060220000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSisters%5D+%5Bof%5D+%5BStone%5D+%5BDeath%5D) 
-
-37 Cards 
-
-##### Common (36)
-
-11 [Forest](https://web.archive.org/web/20060220000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 10 [Swamp](https://web.archive.org/web/20060220000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 4 [Sakura-Tribe Elder](https://web.archive.org/web/20060220000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSakura-Tribe%5D+%5BElder%5D) 4 [Stinkweed Imp](https://web.archive.org/web/20060220000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStinkweed%5D+%5BImp%5D) 3 [Bottle Gnomes](https://web.archive.org/web/20060220000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBottle%5D+%5BGnomes%5D) 4 [Kodama's Reach](https://web.archive.org/web/20060220000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKodama%5D+%5BReach%5D) 
-
-##### Uncommon (20)
-
-2 [Svogthos, the Restless Tomb](https://web.archive.org/web/20060220000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSvogthos,%5D+%5Bthe%5D+%5BRestless%5D+%5BTomb%5D) 4 [Nezumi Graverobber](https://web.archive.org/web/20060220000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNezumi%5D+%5BGraverobber%5D) 4 [Recollect](https://web.archive.org/web/20060220000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRecollect%5D) 4 [Putrefy](https://web.archive.org/web/20060220000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPutrefy%5D) 3 [Darkblast](https://web.archive.org/web/20060220000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDarkblast%5D) 3 [Nightmare Void](https://web.archive.org/web/20060220000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNightmare%5D+%5BVoid%5D) 
-
-##### Rare (1)
-
-1 [Sisters of Stone Death](https://web.archive.org/web/20060220000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSisters%5D+%5Bof%5D+%5BStone%5D+%5BDeath%5D) 
-
-##### Mythic (3)
-
-3 [Sensei's Divining Top](https://web.archive.org/web/20060220000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSensei%5D+%5BDivining%5D+%5BTop%5D) 
-
-60 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-
-[Deal Another Hand](https://web.archive.org/web/20060220000000/http://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Sensei%27s+Divining+Top)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Darkblast)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Nezumi+Graverobber)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Putrefy)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-
-a:14:{i:0;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"11";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Forest";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"10";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:5:"Swamp";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:27:"Svogthos, the Restless Tomb";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Nezumi Graverobber";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Sakura-Tribe Elder";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Stinkweed Imp";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Bottle Gnomes";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:22:"Sisters of Stone Death";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Kodama's Reach";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Recollect";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:7:"Putrefy";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:21:"Sensei's Divining Top";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Darkblast";s:22:"field\_card\_image\_front";a:0:{}}}i:13;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Nightmare Void";s:22:"field\_card\_image\_front";a:0:{}}}} 
+<section class="archive-deck" data-deck id="slow_roller">
+<h2>Slow Roller</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (16)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNezumi%5D+%5BGraverobber%5D">Nezumi Graverobber</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSakura-Tribe%5D+%5BElder%5D">Sakura-Tribe Elder</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStinkweed%5D+%5BImp%5D">Stinkweed Imp</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBottle%5D+%5BGnomes%5D">Bottle Gnomes</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSisters%5D+%5Bof%5D+%5BStone%5D+%5BDeath%5D">Sisters of Stone Death</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (11)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKodama%5D+%5BReach%5D">Kodama's Reach</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRecollect%5D">Recollect</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNightmare%5D+%5BVoid%5D">Nightmare Void</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (7)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPutrefy%5D">Putrefy</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDarkblast%5D">Darkblast</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (3)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSensei%5D+%5BDivining%5D+%5BTop%5D">Sensei's Divining Top</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (23)</h4>
+<ul>
+<li data-quantity="11"><span class="archive-deck-quantity">11</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D">Forest</a></li>
+<li data-quantity="10"><span class="archive-deck-quantity">10</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D">Swamp</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSvogthos,%5D+%5Bthe%5D+%5BRestless%5D+%5BTomb%5D">Svogthos, the Restless Tomb</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 ### Other Golgari Deck Ideas
 
@@ -425,97 +322,55 @@ I remember back in the Urza days (I feel like I need to say this in my grumpy ol
 
 One of the subthemes in *Ravnica* that hasn't gotten much attention is the focus on Auras generally and Enchant Creature cards specifically. I love this subtheme, and previously considered it mostly the domain of the Selesnya Conclave thanks to cards like [Auratouched Mage](https://web.archive.org/web/20060220000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Auratouched+Mage), [Three Dreams](https://web.archive.org/web/20060220000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Three+Dreams), and [Bramble Elemental](https://web.archive.org/web/20060220000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bramble+Elemental). It seems to me, though, that [Dowsing Shaman](https://web.archive.org/web/20060220000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dowsing+Shaman) has all of the important Golgari ideals firmly embedded in its Centaur skull. [Bramble Elemental](https://web.archive.org/web/20060220000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bramble+Elemental) still works for such a deck, as does [Moldervine Cloak](https://web.archive.org/web/20060220000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Moldervine+Cloak), [Fists of Ironwood](https://web.archive.org/web/20060220000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fists+of+Ironwood), [Gatherer of Graces](https://web.archive.org/web/20060220000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gatherer+of+Graces), [Necromancer's Magemark](https://web.archive.org/web/20060220000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Necromancer%27s+Magemark), [Strands of Undeath](https://web.archive.org/web/20060220000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Strands+of+Undeath), and [Beastmaster's Magemark](https://web.archive.org/web/20060220000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Beastmaster%27s+Magemark). Here's an untested draft of a deck that I'll try out next week once *Guildpact* is available online:
 
-#### Golgari Magemark
-
-##### 
-
- ![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (20)
-
-4 [Gatherer of Graces](https://web.archive.org/web/20060220000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGatherer%5D+%5Bof%5D+%5BGraces%5D) 4 [Sakura-Tribe Elder](https://web.archive.org/web/20060220000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSakura-Tribe%5D+%5BElder%5D) 4 [Yavimaya Enchantress](https://web.archive.org/web/20060220000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BYavimaya%5D+%5BEnchantress%5D) 4 [Verduran Enchantress](https://web.archive.org/web/20060220000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVerduran%5D+%5BEnchantress%5D) 2 [Dowsing Shaman](https://web.archive.org/web/20060220000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDowsing%5D+%5BShaman%5D) 2 [Bramble Elemental](https://web.archive.org/web/20060220000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBramble%5D+%5BElemental%5D) 
-
-##### Sorcery (2)
-
-2 [Recollect](https://web.archive.org/web/20060220000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRecollect%5D) 
-
-##### Instant (4)
-
-4 [Putrefy](https://web.archive.org/web/20060220000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPutrefy%5D) 
-
-##### Enchantment (12)
-
-4 [Fists of Ironwood](https://web.archive.org/web/20060220000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFists%5D+%5Bof%5D+%5BIronwood%5D) 4 [Moldervine Cloak](https://web.archive.org/web/20060220000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMoldervine%5D+%5BCloak%5D) 4 [Necromancer's Magemark](https://web.archive.org/web/20060220000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNecromancer%5D+%5BMagemark%5D) 
-
-##### Land (22)
-
-16 [Forest](https://web.archive.org/web/20060220000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 4 [Swamp](https://web.archive.org/web/20060220000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 2 [Svogthos, the Restless Tomb](https://web.archive.org/web/20060220000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSvogthos,%5D+%5Bthe%5D+%5BRestless%5D+%5BTomb%5D) 
-
-60 Cards 
-
-##### Black (4)
-
-4 [Necromancer's Magemark](https://web.archive.org/web/20060220000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNecromancer%5D+%5BMagemark%5D) 
-
-##### Green (30)
-
-4 [Gatherer of Graces](https://web.archive.org/web/20060220000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGatherer%5D+%5Bof%5D+%5BGraces%5D) 4 [Sakura-Tribe Elder](https://web.archive.org/web/20060220000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSakura-Tribe%5D+%5BElder%5D) 4 [Yavimaya Enchantress](https://web.archive.org/web/20060220000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BYavimaya%5D+%5BEnchantress%5D) 4 [Verduran Enchantress](https://web.archive.org/web/20060220000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVerduran%5D+%5BEnchantress%5D) 2 [Dowsing Shaman](https://web.archive.org/web/20060220000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDowsing%5D+%5BShaman%5D) 2 [Bramble Elemental](https://web.archive.org/web/20060220000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBramble%5D+%5BElemental%5D) 4 [Fists of Ironwood](https://web.archive.org/web/20060220000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFists%5D+%5Bof%5D+%5BIronwood%5D) 4 [Moldervine Cloak](https://web.archive.org/web/20060220000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMoldervine%5D+%5BCloak%5D) 2 [Recollect](https://web.archive.org/web/20060220000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRecollect%5D) 
-
-##### Multi colored (4)
-
-4 [Putrefy](https://web.archive.org/web/20060220000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPutrefy%5D) 
-
-##### Colorless (22)
-
-16 [Forest](https://web.archive.org/web/20060220000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 4 [Swamp](https://web.archive.org/web/20060220000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 2 [Svogthos, the Restless Tomb](https://web.archive.org/web/20060220000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSvogthos,%5D+%5Bthe%5D+%5BRestless%5D+%5BTomb%5D) 
-
-60 Cards 
-
-##### 2 (12)
-
-4 [Gatherer of Graces](https://web.archive.org/web/20060220000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGatherer%5D+%5Bof%5D+%5BGraces%5D) 4 [Sakura-Tribe Elder](https://web.archive.org/web/20060220000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSakura-Tribe%5D+%5BElder%5D) 4 [Fists of Ironwood](https://web.archive.org/web/20060220000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFists%5D+%5Bof%5D+%5BIronwood%5D) 
-
-##### 3 (22)
-
-4 [Yavimaya Enchantress](https://web.archive.org/web/20060220000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BYavimaya%5D+%5BEnchantress%5D) 4 [Verduran Enchantress](https://web.archive.org/web/20060220000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVerduran%5D+%5BEnchantress%5D) 4 [Moldervine Cloak](https://web.archive.org/web/20060220000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMoldervine%5D+%5BCloak%5D) 4 [Necromancer's Magemark](https://web.archive.org/web/20060220000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNecromancer%5D+%5BMagemark%5D) 4 [Putrefy](https://web.archive.org/web/20060220000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPutrefy%5D) 2 [Recollect](https://web.archive.org/web/20060220000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRecollect%5D) 
-
-##### 5 (4)
-
-2 [Dowsing Shaman](https://web.archive.org/web/20060220000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDowsing%5D+%5BShaman%5D) 2 [Bramble Elemental](https://web.archive.org/web/20060220000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBramble%5D+%5BElemental%5D) 
-
-38 Cards 
-
-##### Common (38)
-
-16 [Forest](https://web.archive.org/web/20060220000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 4 [Swamp](https://web.archive.org/web/20060220000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 4 [Sakura-Tribe Elder](https://web.archive.org/web/20060220000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSakura-Tribe%5D+%5BElder%5D) 2 [Bramble Elemental](https://web.archive.org/web/20060220000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBramble%5D+%5BElemental%5D) 4 [Fists of Ironwood](https://web.archive.org/web/20060220000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFists%5D+%5Bof%5D+%5BIronwood%5D) 4 [Moldervine Cloak](https://web.archive.org/web/20060220000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMoldervine%5D+%5BCloak%5D) 4 [Necromancer's Magemark](https://web.archive.org/web/20060220000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNecromancer%5D+%5BMagemark%5D) 
-
-##### Uncommon (18)
-
-2 [Svogthos, the Restless Tomb](https://web.archive.org/web/20060220000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSvogthos,%5D+%5Bthe%5D+%5BRestless%5D+%5BTomb%5D) 4 [Gatherer of Graces](https://web.archive.org/web/20060220000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGatherer%5D+%5Bof%5D+%5BGraces%5D) 4 [Yavimaya Enchantress](https://web.archive.org/web/20060220000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BYavimaya%5D+%5BEnchantress%5D) 2 [Dowsing Shaman](https://web.archive.org/web/20060220000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDowsing%5D+%5BShaman%5D) 4 [Putrefy](https://web.archive.org/web/20060220000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPutrefy%5D) 2 [Recollect](https://web.archive.org/web/20060220000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRecollect%5D) 
-
-##### Rare (4)
-
-4 [Verduran Enchantress](https://web.archive.org/web/20060220000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVerduran%5D+%5BEnchantress%5D) 
-
-60 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-
-[Deal Another Hand](https://web.archive.org/web/20060220000000/http://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Yavimaya+Enchantress)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Svogthos%2C+the+Restless+Tomb)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Recollect)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Yavimaya+Enchantress)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Yavimaya+Enchantress)
-
-a:14:{i:0;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"16";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Forest";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:5:"Swamp";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:27:"Svogthos, the Restless Tomb";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Gatherer of Graces";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Sakura-Tribe Elder";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Yavimaya Enchantress";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Verduran Enchantress";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Dowsing Shaman";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Bramble Elemental";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Fists of Ironwood";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Moldervine Cloak";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:22:"Necromancer's Magemark";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:7:"Putrefy";s:22:"field\_card\_image\_front";a:0:{}}}i:13;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Recollect";s:22:"field\_card\_image\_front";a:0:{}}}} 
+<section class="archive-deck" data-deck id="golgari_magemark">
+<h2>Golgari Magemark</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (20)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGatherer%5D+%5Bof%5D+%5BGraces%5D">Gatherer of Graces</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSakura-Tribe%5D+%5BElder%5D">Sakura-Tribe Elder</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BYavimaya%5D+%5BEnchantress%5D">Yavimaya Enchantress</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVerduran%5D+%5BEnchantress%5D">Verduran Enchantress</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDowsing%5D+%5BShaman%5D">Dowsing Shaman</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBramble%5D+%5BElemental%5D">Bramble Elemental</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (2)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRecollect%5D">Recollect</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPutrefy%5D">Putrefy</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (12)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFists%5D+%5Bof%5D+%5BIronwood%5D">Fists of Ironwood</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMoldervine%5D+%5BCloak%5D">Moldervine Cloak</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNecromancer%5D+%5BMagemark%5D">Necromancer's Magemark</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (22)</h4>
+<ul>
+<li data-quantity="16"><span class="archive-deck-quantity">16</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D">Forest</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D">Swamp</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSvogthos,%5D+%5Bthe%5D+%5BRestless%5D+%5BTomb%5D">Svogthos, the Restless Tomb</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 *Fun With Colors*
 

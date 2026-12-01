@@ -68,73 +68,40 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
-#### Fabian Rockwell
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (26)
-
-4 [Headless Horseman](https://web.archive.org/web/20090401000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHeadless%5D+%5BHorseman%5D) 4 [Goblin Hero](https://web.archive.org/web/20090401000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BHero%5D) 4 [Gray Ogre](https://web.archive.org/web/20090401000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGray%5D+%5BOgre%5D) 4 [Raging Bull](https://web.archive.org/web/20090401000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRaging%5D+%5BBull%5D) 2 [Proteus Machine](https://web.archive.org/web/20090401000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BProteus%5D+%5BMachine%5D) 4 [Scathe Zombies](https://web.archive.org/web/20090401000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScathe%5D+%5BZombies%5D) 4 [Pearled Unicorn](https://web.archive.org/web/20090401000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPearled%5D+%5BUnicorn%5D) 
-
-##### Land (16)
-
-1 [Secluded Steppe](https://web.archive.org/web/20090401000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSecluded%5D+%5BSteppe%5D) 1 [Smoldering Crater](https://web.archive.org/web/20090401000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSmoldering%5D+%5BCrater%5D) 2 [Vault of Whispers](https://web.archive.org/web/20090401000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVault%5D+%5Bof%5D+%5BWhispers%5D) 4 [Mountain](https://web.archive.org/web/20090401000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 4 [Orzhov Basilica](https://web.archive.org/web/20090401000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOrzhov%5D+%5BBasilica%5D) 2 [Abandoned Outpost](https://web.archive.org/web/20090401000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAbandoned%5D+%5BOutpost%5D) 2 [Boros Garrison](https://web.archive.org/web/20090401000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBoros%5D+%5BGarrison%5D) 
-
-42 Cards 
-
-##### White (4)
-
-4 [Pearled Unicorn](https://web.archive.org/web/20090401000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPearled%5D+%5BUnicorn%5D) 
-
-##### Black (8)
-
-4 [Headless Horseman](https://web.archive.org/web/20090401000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHeadless%5D+%5BHorseman%5D) 4 [Scathe Zombies](https://web.archive.org/web/20090401000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScathe%5D+%5BZombies%5D) 
-
-##### Red (12)
-
-4 [Goblin Hero](https://web.archive.org/web/20090401000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BHero%5D) 4 [Gray Ogre](https://web.archive.org/web/20090401000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGray%5D+%5BOgre%5D) 4 [Raging Bull](https://web.archive.org/web/20090401000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRaging%5D+%5BBull%5D) 
-
-##### Colorless (18)
-
-1 [Secluded Steppe](https://web.archive.org/web/20090401000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSecluded%5D+%5BSteppe%5D) 1 [Smoldering Crater](https://web.archive.org/web/20090401000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSmoldering%5D+%5BCrater%5D) 2 [Vault of Whispers](https://web.archive.org/web/20090401000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVault%5D+%5Bof%5D+%5BWhispers%5D) 4 [Mountain](https://web.archive.org/web/20090401000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 4 [Orzhov Basilica](https://web.archive.org/web/20090401000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOrzhov%5D+%5BBasilica%5D) 2 [Abandoned Outpost](https://web.archive.org/web/20090401000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAbandoned%5D+%5BOutpost%5D) 2 [Boros Garrison](https://web.archive.org/web/20090401000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBoros%5D+%5BGarrison%5D) 2 [Proteus Machine](https://web.archive.org/web/20090401000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BProteus%5D+%5BMachine%5D) 
-
-42 Cards 
-
-##### 3 (26)
-
-4 [Headless Horseman](https://web.archive.org/web/20090401000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHeadless%5D+%5BHorseman%5D) 4 [Goblin Hero](https://web.archive.org/web/20090401000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BHero%5D) 4 [Gray Ogre](https://web.archive.org/web/20090401000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGray%5D+%5BOgre%5D) 4 [Raging Bull](https://web.archive.org/web/20090401000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRaging%5D+%5BBull%5D) 2 [Proteus Machine](https://web.archive.org/web/20090401000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BProteus%5D+%5BMachine%5D) 4 [Scathe Zombies](https://web.archive.org/web/20090401000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScathe%5D+%5BZombies%5D) 4 [Pearled Unicorn](https://web.archive.org/web/20090401000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPearled%5D+%5BUnicorn%5D) 
-
-26 Cards 
-
-##### Common (33)
-
-1 [Smoldering Crater](https://web.archive.org/web/20090401000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSmoldering%5D+%5BCrater%5D) 2 [Vault of Whispers](https://web.archive.org/web/20090401000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVault%5D+%5Bof%5D+%5BWhispers%5D) 4 [Mountain](https://web.archive.org/web/20090401000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 2 [Abandoned Outpost](https://web.archive.org/web/20090401000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAbandoned%5D+%5BOutpost%5D) 4 [Headless Horseman](https://web.archive.org/web/20090401000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHeadless%5D+%5BHorseman%5D) 4 [Goblin Hero](https://web.archive.org/web/20090401000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BHero%5D) 4 [Gray Ogre](https://web.archive.org/web/20090401000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGray%5D+%5BOgre%5D) 4 [Raging Bull](https://web.archive.org/web/20090401000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRaging%5D+%5BBull%5D) 4 [Scathe Zombies](https://web.archive.org/web/20090401000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScathe%5D+%5BZombies%5D) 4 [Pearled Unicorn](https://web.archive.org/web/20090401000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPearled%5D+%5BUnicorn%5D) 
-
-##### Uncommon (9)
-
-1 [Secluded Steppe](https://web.archive.org/web/20090401000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSecluded%5D+%5BSteppe%5D) 4 [Orzhov Basilica](https://web.archive.org/web/20090401000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOrzhov%5D+%5BBasilica%5D) 2 [Boros Garrison](https://web.archive.org/web/20090401000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBoros%5D+%5BGarrison%5D) 2 [Proteus Machine](https://web.archive.org/web/20090401000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BProteus%5D+%5BMachine%5D) 
-
-42 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Secluded+Steppe)
-
-[Deal Another Hand](https://web.archive.org/web/20090401000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Goblin+Hero)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Boros+Garrison)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Proteus+Machine)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Raging+Bull)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Orzhov+Basilica)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Pearled+Unicorn)
-
-a:14:{i:0;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Secluded Steppe";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Smoldering Crater";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Vault of Whispers";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Mountain";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Orzhov Basilica";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Abandoned Outpost";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Boros Garrison";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Headless Horseman";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Goblin Hero";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Gray Ogre";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Raging Bull";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Proteus Machine";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Scathe Zombies";s:22:"field\_card\_image\_front";a:0:{}}}i:13;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Pearled Unicorn";s:22:"field\_card\_image\_front";a:0:{}}}} 
+<section class="archive-deck" data-deck id="fabian_rockwell">
+<h2>Fabian Rockwell</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (42)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (26)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHeadless%5D+%5BHorseman%5D">Headless Horseman</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BHero%5D">Goblin Hero</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGray%5D+%5BOgre%5D">Gray Ogre</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRaging%5D+%5BBull%5D">Raging Bull</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BProteus%5D+%5BMachine%5D">Proteus Machine</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScathe%5D+%5BZombies%5D">Scathe Zombies</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPearled%5D+%5BUnicorn%5D">Pearled Unicorn</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (16)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSecluded%5D+%5BSteppe%5D">Secluded Steppe</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSmoldering%5D+%5BCrater%5D">Smoldering Crater</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVault%5D+%5Bof%5D+%5BWhispers%5D">Vault of Whispers</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D">Mountain</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOrzhov%5D+%5BBasilica%5D">Orzhov Basilica</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAbandoned%5D+%5BOutpost%5D">Abandoned Outpost</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBoros%5D+%5BGarrison%5D">Boros Garrison</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
   
 

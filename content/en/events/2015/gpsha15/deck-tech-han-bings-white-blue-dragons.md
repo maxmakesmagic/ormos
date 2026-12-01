@@ -66,119 +66,82 @@ Known as a master of control decks amongst the local community, he has shown up 
 ![](http://media.wizards.com/2015/events/gpsha15/gpShanghai15_DeckTechHanBing.jpg)  
 *Han's made the Top 8 at Grand Prix Shanghai 2014 and hopes to do it again!*
 
-#### Han Bing's White Blue Dragons
-
-##### 
-
-[![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)](https://web.archive.org/web/20150516000000/http://magic.wizards.com/en/decklist/deck-list-a2e65cd029f717bd5c25ea3c7e9a297a?n=Han%20Bing%27s%20White%20Blue%20Dragons)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Planeswalker (3)
-
-2 [Elspeth, Sun's Champion](https://web.archive.org/web/20150516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Elspeth,]+[Sun]+[Champion]) 1 [Ugin, the Spirit Dragon](https://web.archive.org/web/20150516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ugin,]+[the]+[Spirit]+[Dragon]) 
-
-##### Creature (5)
-
-3 [Dragonlord Ojutai](https://web.archive.org/web/20150516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dragonlord]+[Ojutai]) 2 [Icefall Regent](https://web.archive.org/web/20150516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Icefall]+[Regent]) 
-
-##### Sorcery (2)
-
-2 [End Hostilities](https://web.archive.org/web/20150516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[End]+[Hostilities]) 
-
-##### Instant (21)
-
-4 [Anticipate](https://web.archive.org/web/20150516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Anticipate]) 4 [Silumgar's Scorn](https://web.archive.org/web/20150516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Silumgar]+[Scorn]) 1 [Last Breath](https://web.archive.org/web/20150516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Last]+[Breath]) 4 [Dissolve](https://web.archive.org/web/20150516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dissolve]) 2 [Devouring Light](https://web.archive.org/web/20150516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Devouring]+[Light]) 2 [Ojutai's Command](https://web.archive.org/web/20150516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ojutai]+[Command]) 4 [Dig Through Time](https://web.archive.org/web/20150516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dig]+[Through]+[Time]) 
-
-##### Artifact (2)
-
-2 [Perilous Vault](https://web.archive.org/web/20150516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Perilous]+[Vault]) 
-
-##### Land (27)
-
-4 [Island](https://web.archive.org/web/20150516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Island]) 3 [Plains](https://web.archive.org/web/20150516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Plains]) 3 [Radiant Fountain](https://web.archive.org/web/20150516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Radiant]+[Fountain]) 1 [Haven of the Spirit Dragon](https://web.archive.org/web/20150516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Haven]+[of]+[the]+[Spirit]+[Dragon]) 2 [Mystic Monastery](https://web.archive.org/web/20150516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mystic]+[Monastery]) 4 [Temple of Enlightenment](https://web.archive.org/web/20150516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Temple]+[of]+[Enlightenment]) 4 [Tranquil Cove](https://web.archive.org/web/20150516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Tranquil]+[Cove]) 4 [Flooded Strand](https://web.archive.org/web/20150516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Flooded]+[Strand]) 1 [Temple of Epiphany](https://web.archive.org/web/20150516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Temple]+[of]+[Epiphany]) 1 [Temple of Deceit](https://web.archive.org/web/20150516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Temple]+[of]+[Deceit]) 
-
-60 Cards 
-
-##### Sideboard (15)
-
-3 [Brimaz, King of Oreskos](https://web.archive.org/web/20150516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Brimaz,]+[King]+[of]+[Oreskos]) 4 [Arashin Cleric](https://web.archive.org/web/20150516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Arashin]+[Cleric]) 3 [Mastery of the Unseen](https://web.archive.org/web/20150516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mastery]+[of]+[the]+[Unseen]) 1 [Stratus Dancer](https://web.archive.org/web/20150516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Stratus]+[Dancer]) 2 [Negate](https://web.archive.org/web/20150516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Negate]) 2 [Encase in Ice](https://web.archive.org/web/20150516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Encase]+[in]+[Ice]) 
-
-##### White (17)
-
-1 [Last Breath](https://web.archive.org/web/20150516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Last]+[Breath]) 2 [Devouring Light](https://web.archive.org/web/20150516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Devouring]+[Light]) 2 [End Hostilities](https://web.archive.org/web/20150516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[End]+[Hostilities]) 2 [Elspeth, Sun's Champion](https://web.archive.org/web/20150516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Elspeth,]+[Sun]+[Champion]) 3 [Brimaz, King of Oreskos](https://web.archive.org/web/20150516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Brimaz,]+[King]+[of]+[Oreskos]) 4 [Arashin Cleric](https://web.archive.org/web/20150516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Arashin]+[Cleric]) 3 [Mastery of the Unseen](https://web.archive.org/web/20150516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mastery]+[of]+[the]+[Unseen]) 
-
-##### Blue (23)
-
-4 [Anticipate](https://web.archive.org/web/20150516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Anticipate]) 4 [Silumgar's Scorn](https://web.archive.org/web/20150516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Silumgar]+[Scorn]) 4 [Dissolve](https://web.archive.org/web/20150516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dissolve]) 2 [Icefall Regent](https://web.archive.org/web/20150516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Icefall]+[Regent]) 4 [Dig Through Time](https://web.archive.org/web/20150516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dig]+[Through]+[Time]) 1 [Stratus Dancer](https://web.archive.org/web/20150516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Stratus]+[Dancer]) 2 [Negate](https://web.archive.org/web/20150516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Negate]) 2 [Encase in Ice](https://web.archive.org/web/20150516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Encase]+[in]+[Ice]) 
-
-##### Multi colored (5)
-
-2 [Ojutai's Command](https://web.archive.org/web/20150516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ojutai]+[Command]) 3 [Dragonlord Ojutai](https://web.archive.org/web/20150516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dragonlord]+[Ojutai]) 
-
-##### Colorless (30)
-
-2 [Perilous Vault](https://web.archive.org/web/20150516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Perilous]+[Vault]) 1 [Ugin, the Spirit Dragon](https://web.archive.org/web/20150516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ugin,]+[the]+[Spirit]+[Dragon]) 4 [Island](https://web.archive.org/web/20150516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Island]) 3 [Plains](https://web.archive.org/web/20150516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Plains]) 3 [Radiant Fountain](https://web.archive.org/web/20150516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Radiant]+[Fountain]) 1 [Haven of the Spirit Dragon](https://web.archive.org/web/20150516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Haven]+[of]+[the]+[Spirit]+[Dragon]) 2 [Mystic Monastery](https://web.archive.org/web/20150516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mystic]+[Monastery]) 4 [Temple of Enlightenment](https://web.archive.org/web/20150516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Temple]+[of]+[Enlightenment]) 4 [Tranquil Cove](https://web.archive.org/web/20150516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Tranquil]+[Cove]) 4 [Flooded Strand](https://web.archive.org/web/20150516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Flooded]+[Strand]) 1 [Temple of Epiphany](https://web.archive.org/web/20150516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Temple]+[of]+[Epiphany]) 1 [Temple of Deceit](https://web.archive.org/web/20150516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Temple]+[of]+[Deceit]) 
-
-75 Cards 
-
-##### 2 (21)
-
-4 [Anticipate](https://web.archive.org/web/20150516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Anticipate]) 4 [Silumgar's Scorn](https://web.archive.org/web/20150516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Silumgar]+[Scorn]) 1 [Last Breath](https://web.archive.org/web/20150516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Last]+[Breath]) 4 [Arashin Cleric](https://web.archive.org/web/20150516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Arashin]+[Cleric]) 3 [Mastery of the Unseen](https://web.archive.org/web/20150516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mastery]+[of]+[the]+[Unseen]) 1 [Stratus Dancer](https://web.archive.org/web/20150516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Stratus]+[Dancer]) 2 [Negate](https://web.archive.org/web/20150516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Negate]) 2 [Encase in Ice](https://web.archive.org/web/20150516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Encase]+[in]+[Ice]) 
-
-##### 3 (9)
-
-4 [Dissolve](https://web.archive.org/web/20150516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dissolve]) 2 [Devouring Light](https://web.archive.org/web/20150516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Devouring]+[Light]) 3 [Brimaz, King of Oreskos](https://web.archive.org/web/20150516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Brimaz,]+[King]+[of]+[Oreskos]) 
-
-##### 4 (4)
-
-2 [Perilous Vault](https://web.archive.org/web/20150516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Perilous]+[Vault]) 2 [Ojutai's Command](https://web.archive.org/web/20150516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ojutai]+[Command]) 
-
-##### 5 (7)
-
-3 [Dragonlord Ojutai](https://web.archive.org/web/20150516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dragonlord]+[Ojutai]) 2 [Icefall Regent](https://web.archive.org/web/20150516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Icefall]+[Regent]) 2 [End Hostilities](https://web.archive.org/web/20150516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[End]+[Hostilities]) 
-
-##### 6 (2)
-
-2 [Elspeth, Sun's Champion](https://web.archive.org/web/20150516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Elspeth,]+[Sun]+[Champion]) 
-
-##### 8 (5)
-
-4 [Dig Through Time](https://web.archive.org/web/20150516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dig]+[Through]+[Time]) 1 [Ugin, the Spirit Dragon](https://web.archive.org/web/20150516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ugin,]+[the]+[Spirit]+[Dragon]) 
-
-48 Cards 
-
-##### Common (25)
-
-4 [Anticipate](https://web.archive.org/web/20150516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Anticipate]) 1 [Last Breath](https://web.archive.org/web/20150516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Last]+[Breath]) 4 [Island](https://web.archive.org/web/20150516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Island]) 3 [Plains](https://web.archive.org/web/20150516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Plains]) 3 [Radiant Fountain](https://web.archive.org/web/20150516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Radiant]+[Fountain]) 4 [Tranquil Cove](https://web.archive.org/web/20150516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Tranquil]+[Cove]) 4 [Arashin Cleric](https://web.archive.org/web/20150516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Arashin]+[Cleric]) 2 [Negate](https://web.archive.org/web/20150516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Negate]) 
-
-##### Uncommon (14)
-
-4 [Silumgar's Scorn](https://web.archive.org/web/20150516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Silumgar]+[Scorn]) 4 [Dissolve](https://web.archive.org/web/20150516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dissolve]) 2 [Devouring Light](https://web.archive.org/web/20150516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Devouring]+[Light]) 2 [Mystic Monastery](https://web.archive.org/web/20150516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mystic]+[Monastery]) 2 [Encase in Ice](https://web.archive.org/web/20150516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Encase]+[in]+[Ice]) 
-
-##### Rare (25)
-
-2 [Ojutai's Command](https://web.archive.org/web/20150516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ojutai]+[Command]) 2 [Icefall Regent](https://web.archive.org/web/20150516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Icefall]+[Regent]) 2 [End Hostilities](https://web.archive.org/web/20150516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[End]+[Hostilities]) 4 [Dig Through Time](https://web.archive.org/web/20150516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dig]+[Through]+[Time]) 1 [Haven of the Spirit Dragon](https://web.archive.org/web/20150516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Haven]+[of]+[the]+[Spirit]+[Dragon]) 4 [Temple of Enlightenment](https://web.archive.org/web/20150516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Temple]+[of]+[Enlightenment]) 4 [Flooded Strand](https://web.archive.org/web/20150516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Flooded]+[Strand]) 1 [Temple of Epiphany](https://web.archive.org/web/20150516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Temple]+[of]+[Epiphany]) 1 [Temple of Deceit](https://web.archive.org/web/20150516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Temple]+[of]+[Deceit]) 3 [Mastery of the Unseen](https://web.archive.org/web/20150516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mastery]+[of]+[the]+[Unseen]) 1 [Stratus Dancer](https://web.archive.org/web/20150516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Stratus]+[Dancer]) 
-
-##### Mythic (11)
-
-2 [Perilous Vault](https://web.archive.org/web/20150516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Perilous]+[Vault]) 3 [Dragonlord Ojutai](https://web.archive.org/web/20150516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dragonlord]+[Ojutai]) 2 [Elspeth, Sun's Champion](https://web.archive.org/web/20150516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Elspeth,]+[Sun]+[Champion]) 1 [Ugin, the Spirit Dragon](https://web.archive.org/web/20150516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ugin,]+[the]+[Spirit]+[Dragon]) 3 [Brimaz, King of Oreskos](https://web.archive.org/web/20150516000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Brimaz,]+[King]+[of]+[Oreskos]) 
-
-75 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Anticipate) 
-
-[Deal Another Hand](https://web.archive.org/web/20150516000000/http://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Devouring+Light)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Dragonlord+Ojutai)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Last+Breath)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Tranquil+Cove)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Dissolve)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Silumgar%27s+Scorn)
+<section class="archive-deck" data-deck id="han_bings_white_blue_dragons">
+<h2>Han Bing's White Blue Dragons</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Planeswalker (3)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Elspeth,]+[Sun]+[Champion]">Elspeth, Sun's Champion</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ugin,]+[the]+[Spirit]+[Dragon]">Ugin, the Spirit Dragon</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Creature (5)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dragonlord]+[Ojutai]">Dragonlord Ojutai</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Icefall]+[Regent]">Icefall Regent</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (2)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[End]+[Hostilities]">End Hostilities</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (21)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Anticipate]">Anticipate</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Silumgar]+[Scorn]">Silumgar's Scorn</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Last]+[Breath]">Last Breath</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dissolve]">Dissolve</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Devouring]+[Light]">Devouring Light</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ojutai]+[Command]">Ojutai's Command</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dig]+[Through]+[Time]">Dig Through Time</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (2)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Perilous]+[Vault]">Perilous Vault</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (27)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Island]">Island</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Plains]">Plains</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Radiant]+[Fountain]">Radiant Fountain</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Haven]+[of]+[the]+[Spirit]+[Dragon]">Haven of the Spirit Dragon</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mystic]+[Monastery]">Mystic Monastery</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Temple]+[of]+[Enlightenment]">Temple of Enlightenment</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Tranquil]+[Cove]">Tranquil Cove</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Flooded]+[Strand]">Flooded Strand</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Temple]+[of]+[Epiphany]">Temple of Epiphany</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Temple]+[of]+[Deceit]">Temple of Deceit</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (15)</h3>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Brimaz,]+[King]+[of]+[Oreskos]">Brimaz, King of Oreskos</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Arashin]+[Cleric]">Arashin Cleric</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mastery]+[of]+[the]+[Unseen]">Mastery of the Unseen</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Stratus]+[Dancer]">Stratus Dancer</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Negate]">Negate</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Encase]+[in]+[Ice]">Encase in Ice</a></li>
+</ul>
+</div>
+</div>
+</div>
+</section>
 
 ![](http://media.wizards.com/2015/events/gpsha15/gpShanghai15_DeckTechHanBingDeck.jpg)  
 *A brew of his own specifically for this metagame!*

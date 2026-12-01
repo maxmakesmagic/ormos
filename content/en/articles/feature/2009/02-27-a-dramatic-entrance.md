@@ -68,109 +68,62 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
-#### Ajnar25's Mono-Green
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (29)
-
-4 [Birds of Paradise](https://web.archive.org/web/20090227000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBirds%5D+%5Bof%5D+%5BParadise%5D) 2 [Deity of Scars](https://web.archive.org/web/20090227000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeity%5D+%5Bof%5D+%5BScars%5D) 4 [Deus of Calamity](https://web.archive.org/web/20090227000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeus%5D+%5Bof%5D+%5BCalamity%5D) 4 [Devoted Druid](https://web.archive.org/web/20090227000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDevoted%5D+%5BDruid%5D) 4 [Llanowar Elves](https://web.archive.org/web/20090227000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLlanowar%5D+%5BElves%5D) 4 [Oversoul of Dusk](https://web.archive.org/web/20090227000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOversoul%5D+%5Bof%5D+%5BDusk%5D) 4 [Primalcrux](https://web.archive.org/web/20090227000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPrimalcrux%5D) 3 [Woodfall Primus](https://web.archive.org/web/20090227000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWoodfall%5D+%5BPrimus%5D) 
-
-##### Instant (3)
-
-3 [Dramatic Entrance](https://web.archive.org/web/20090227000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDramatic%5D+%5BEntrance%5D) 
-
-##### Enchantment (8)
-
-4 [Impromptu Raid](https://web.archive.org/web/20090227000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BImpromptu%5D+%5BRaid%5D) 4 [Overgrowth](https://web.archive.org/web/20090227000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOvergrowth%5D) 
-
-##### Land (20)
-
-16 [Forest](https://web.archive.org/web/20090227000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 4 [Mosswort Bridge](https://web.archive.org/web/20090227000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMosswort%5D+%5BBridge%5D) 
-
-60 Cards 
-
-##### Sideboard (15)
-
-2 [Deity of Scars](https://web.archive.org/web/20090227000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeity%5D+%5Bof%5D+%5BScars%5D) 1 [Woodfall Primus](https://web.archive.org/web/20090227000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWoodfall%5D+%5BPrimus%5D) 1 [Dramatic Entrance](https://web.archive.org/web/20090227000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDramatic%5D+%5BEntrance%5D) 3 [Cloudthresher](https://web.archive.org/web/20090227000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCloudthresher%5D) 4 [Eyes of the Wisent](https://web.archive.org/web/20090227000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEyes%5D+%5Bof%5D+%5Bthe%5D+%5BWisent%5D) 4 [Naturalize](https://web.archive.org/web/20090227000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNaturalize%5D) 
-
-##### Green (39)
-
-4 [Birds of Paradise](https://web.archive.org/web/20090227000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBirds%5D+%5Bof%5D+%5BParadise%5D) 4 [Devoted Druid](https://web.archive.org/web/20090227000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDevoted%5D+%5BDruid%5D) 4 [Llanowar Elves](https://web.archive.org/web/20090227000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLlanowar%5D+%5BElves%5D) 4 [Primalcrux](https://web.archive.org/web/20090227000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPrimalcrux%5D) 4 [Woodfall Primus](https://web.archive.org/web/20090227000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWoodfall%5D+%5BPrimus%5D) 4 [Dramatic Entrance](https://web.archive.org/web/20090227000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDramatic%5D+%5BEntrance%5D) 4 [Overgrowth](https://web.archive.org/web/20090227000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOvergrowth%5D) 3 [Cloudthresher](https://web.archive.org/web/20090227000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCloudthresher%5D) 4 [Eyes of the Wisent](https://web.archive.org/web/20090227000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEyes%5D+%5Bof%5D+%5Bthe%5D+%5BWisent%5D) 4 [Naturalize](https://web.archive.org/web/20090227000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNaturalize%5D) 
-
-##### Multi colored (16)
-
-4 [Deity of Scars](https://web.archive.org/web/20090227000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeity%5D+%5Bof%5D+%5BScars%5D) 4 [Deus of Calamity](https://web.archive.org/web/20090227000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeus%5D+%5Bof%5D+%5BCalamity%5D) 4 [Oversoul of Dusk](https://web.archive.org/web/20090227000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOversoul%5D+%5Bof%5D+%5BDusk%5D) 4 [Impromptu Raid](https://web.archive.org/web/20090227000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BImpromptu%5D+%5BRaid%5D) 
-
-##### Colorless (20)
-
-16 [Forest](https://web.archive.org/web/20090227000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 4 [Mosswort Bridge](https://web.archive.org/web/20090227000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMosswort%5D+%5BBridge%5D) 
-
-75 Cards 
-
-##### 1 (8)
-
-4 [Birds of Paradise](https://web.archive.org/web/20090227000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBirds%5D+%5Bof%5D+%5BParadise%5D) 4 [Llanowar Elves](https://web.archive.org/web/20090227000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLlanowar%5D+%5BElves%5D) 
-
-##### 2 (12)
-
-4 [Devoted Druid](https://web.archive.org/web/20090227000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDevoted%5D+%5BDruid%5D) 4 [Eyes of the Wisent](https://web.archive.org/web/20090227000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEyes%5D+%5Bof%5D+%5Bthe%5D+%5BWisent%5D) 4 [Naturalize](https://web.archive.org/web/20090227000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNaturalize%5D) 
-
-##### 3 (4)
-
-4 [Overgrowth](https://web.archive.org/web/20090227000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOvergrowth%5D) 
-
-##### 4 (4)
-
-4 [Impromptu Raid](https://web.archive.org/web/20090227000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BImpromptu%5D+%5BRaid%5D) 
-
-##### 5 (16)
-
-4 [Deity of Scars](https://web.archive.org/web/20090227000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeity%5D+%5Bof%5D+%5BScars%5D) 4 [Deus of Calamity](https://web.archive.org/web/20090227000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeus%5D+%5Bof%5D+%5BCalamity%5D) 4 [Oversoul of Dusk](https://web.archive.org/web/20090227000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOversoul%5D+%5Bof%5D+%5BDusk%5D) 4 [Dramatic Entrance](https://web.archive.org/web/20090227000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDramatic%5D+%5BEntrance%5D) 
-
-##### 6 (7)
-
-4 [Primalcrux](https://web.archive.org/web/20090227000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPrimalcrux%5D) 3 [Cloudthresher](https://web.archive.org/web/20090227000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCloudthresher%5D) 
-
-##### 8 (4)
-
-4 [Woodfall Primus](https://web.archive.org/web/20090227000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWoodfall%5D+%5BPrimus%5D) 
-
-55 Cards 
-
-##### Common (28)
-
-16 [Forest](https://web.archive.org/web/20090227000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 4 [Llanowar Elves](https://web.archive.org/web/20090227000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLlanowar%5D+%5BElves%5D) 4 [Overgrowth](https://web.archive.org/web/20090227000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOvergrowth%5D) 4 [Naturalize](https://web.archive.org/web/20090227000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNaturalize%5D) 
-
-##### Uncommon (4)
-
-4 [Devoted Druid](https://web.archive.org/web/20090227000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDevoted%5D+%5BDruid%5D) 
-
-##### Rare (43)
-
-4 [Mosswort Bridge](https://web.archive.org/web/20090227000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMosswort%5D+%5BBridge%5D) 4 [Birds of Paradise](https://web.archive.org/web/20090227000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBirds%5D+%5Bof%5D+%5BParadise%5D) 4 [Deity of Scars](https://web.archive.org/web/20090227000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeity%5D+%5Bof%5D+%5BScars%5D) 4 [Deus of Calamity](https://web.archive.org/web/20090227000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeus%5D+%5Bof%5D+%5BCalamity%5D) 4 [Oversoul of Dusk](https://web.archive.org/web/20090227000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOversoul%5D+%5Bof%5D+%5BDusk%5D) 4 [Primalcrux](https://web.archive.org/web/20090227000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPrimalcrux%5D) 4 [Woodfall Primus](https://web.archive.org/web/20090227000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWoodfall%5D+%5BPrimus%5D) 4 [Dramatic Entrance](https://web.archive.org/web/20090227000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDramatic%5D+%5BEntrance%5D) 4 [Impromptu Raid](https://web.archive.org/web/20090227000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BImpromptu%5D+%5BRaid%5D) 3 [Cloudthresher](https://web.archive.org/web/20090227000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCloudthresher%5D) 4 [Eyes of the Wisent](https://web.archive.org/web/20090227000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEyes%5D+%5Bof%5D+%5Bthe%5D+%5BWisent%5D) 
-
-75 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-
-[Deal Another Hand](https://web.archive.org/web/20090227000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Overgrowth)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Llanowar+Elves)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Llanowar+Elves)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Devoted+Druid)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Overgrowth)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Deity+of+Scars)
-
-a:16:{i:0;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Forest";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"16";}i:1;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Mosswort Bridge";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";}i:2;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Birds of Paradise";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:3;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Deity of Scars";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";}i:4;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Deus of Calamity";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:5;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Devoted Druid";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:6;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Llanowar Elves";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:7;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Oversoul of Dusk";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:8;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Primalcrux";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:9;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Woodfall Primus";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";}i:10;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Dramatic Entrance";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"3";}i:11;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Impromptu Raid";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"4";}i:12;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Overgrowth";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"4";}i:13;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Cloudthresher";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";i:0;}i:14;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Eyes of the Wisent";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:11:"enchantment";s:10:"deck\_count";i:0;}i:15;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Naturalize";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";i:0;}} 
+<section class="archive-deck" data-deck id="ajnars_mono-green">
+<h2>Ajnar25's Mono-Green</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (29)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBirds%5D+%5Bof%5D+%5BParadise%5D">Birds of Paradise</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeity%5D+%5Bof%5D+%5BScars%5D">Deity of Scars</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeus%5D+%5Bof%5D+%5BCalamity%5D">Deus of Calamity</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDevoted%5D+%5BDruid%5D">Devoted Druid</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLlanowar%5D+%5BElves%5D">Llanowar Elves</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOversoul%5D+%5Bof%5D+%5BDusk%5D">Oversoul of Dusk</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPrimalcrux%5D">Primalcrux</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWoodfall%5D+%5BPrimus%5D">Woodfall Primus</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (3)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDramatic%5D+%5BEntrance%5D">Dramatic Entrance</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (8)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BImpromptu%5D+%5BRaid%5D">Impromptu Raid</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOvergrowth%5D">Overgrowth</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (20)</h4>
+<ul>
+<li data-quantity="16"><span class="archive-deck-quantity">16</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D">Forest</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMosswort%5D+%5BBridge%5D">Mosswort Bridge</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (15)</h3>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeity%5D+%5Bof%5D+%5BScars%5D">Deity of Scars</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWoodfall%5D+%5BPrimus%5D">Woodfall Primus</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDramatic%5D+%5BEntrance%5D">Dramatic Entrance</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCloudthresher%5D">Cloudthresher</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEyes%5D+%5Bof%5D+%5Bthe%5D+%5BWisent%5D">Eyes of the Wisent</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNaturalize%5D">Naturalize</a></li>
+</ul>
+</div>
+</div>
+</div>
+</section>
 
   
 

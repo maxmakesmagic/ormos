@@ -129,107 +129,63 @@ Chandra, in one form or another, needs to be on the battlefield, untouched, for 
 
 So what does a Chandra deck look like?
 
-#### Chandra, Fire of Kaladesh
-
-##### 
-
- ![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Planeswalker (4)
-
-2 [Koth of the Hammer](https://web.archive.org/web/20150804000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKoth%5D+%5Bof%5D+%5Bthe%5D+%5BHammer%5D) 2 [Daretti, Scrap Savant](https://web.archive.org/web/20150804000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDaretti,%5D+%5BScrap%5D+%5BSavant%5D) 
-
-##### Creature (11)
-
-3 [Chandra, Fire of Kaladesh](https://web.archive.org/web/20150804000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChandra,%5D+%5BFire%5D+%5Bof%5D+%5BKaladesh%5D) 2 [Pia and Kiran Nalaar](https://web.archive.org/web/20150804000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPia%5D+%5Band%5D+%5BKiran%5D+%5BNalaar%5D) 4 [Wall of Fire](https://web.archive.org/web/20150804000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWall%5D+%5Bof%5D+%5BFire%5D) 2 [Spawn of Thraxes](https://web.archive.org/web/20150804000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpawn%5D+%5Bof%5D+%5BThraxes%5D) 
-
-##### Sorcery (6)
-
-3 [Anger of the Gods](https://web.archive.org/web/20150804000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAnger%5D+%5Bof%5D+%5Bthe%5D+%5BGods%5D) 3 [Harness by Force](https://web.archive.org/web/20150804000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHarness%5D+%5Bby%5D+%5BForce%5D) 
-
-##### Instant (4)
-
-4 [Coordinated Assault](https://web.archive.org/web/20150804000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCoordinated%5D+%5BAssault%5D) 
-
-##### Artifact (11)
-
-3 [The Chain Veil](https://web.archive.org/web/20150804000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThe%5D+%5BChain%5D+%5BVeil%5D) 2 [Nevinyrral's Disk](https://web.archive.org/web/20150804000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNevinyrral%5D+%5BDisk%5D) 4 [Fire Diamond](https://web.archive.org/web/20150804000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFire%5D+%5BDiamond%5D) 2 [Pyromancer's Goggles](https://web.archive.org/web/20150804000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPyromancer%5D+%5BGoggles%5D) 
-
-##### Land (24)
-
-4 [Sandstone Needle](https://web.archive.org/web/20150804000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSandstone%5D+%5BNeedle%5D) 2 [Shinka, the Bloodsoaked Keep](https://web.archive.org/web/20150804000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShinka,%5D+%5Bthe%5D+%5BBloodsoaked%5D+%5BKeep%5D) 2 [Valakut, the Molten Pinnacle](https://web.archive.org/web/20150804000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BValakut,%5D+%5Bthe%5D+%5BMolten%5D+%5BPinnacle%5D) 16 [Mountain](https://web.archive.org/web/20150804000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 
-
-60 Cards 
-
-##### Red (25)
-
-3 [Chandra, Fire of Kaladesh](https://web.archive.org/web/20150804000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChandra,%5D+%5BFire%5D+%5Bof%5D+%5BKaladesh%5D) 4 [Coordinated Assault](https://web.archive.org/web/20150804000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCoordinated%5D+%5BAssault%5D) 2 [Koth of the Hammer](https://web.archive.org/web/20150804000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKoth%5D+%5Bof%5D+%5Bthe%5D+%5BHammer%5D) 2 [Daretti, Scrap Savant](https://web.archive.org/web/20150804000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDaretti,%5D+%5BScrap%5D+%5BSavant%5D) 2 [Pia and Kiran Nalaar](https://web.archive.org/web/20150804000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPia%5D+%5Band%5D+%5BKiran%5D+%5BNalaar%5D) 4 [Wall of Fire](https://web.archive.org/web/20150804000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWall%5D+%5Bof%5D+%5BFire%5D) 2 [Spawn of Thraxes](https://web.archive.org/web/20150804000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpawn%5D+%5Bof%5D+%5BThraxes%5D) 3 [Anger of the Gods](https://web.archive.org/web/20150804000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAnger%5D+%5Bof%5D+%5Bthe%5D+%5BGods%5D) 3 [Harness by Force](https://web.archive.org/web/20150804000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHarness%5D+%5Bby%5D+%5BForce%5D) 
-
-##### Colorless (35)
-
-3 [The Chain Veil](https://web.archive.org/web/20150804000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThe%5D+%5BChain%5D+%5BVeil%5D) 2 [Nevinyrral's Disk](https://web.archive.org/web/20150804000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNevinyrral%5D+%5BDisk%5D) 4 [Fire Diamond](https://web.archive.org/web/20150804000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFire%5D+%5BDiamond%5D) 2 [Pyromancer's Goggles](https://web.archive.org/web/20150804000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPyromancer%5D+%5BGoggles%5D) 4 [Sandstone Needle](https://web.archive.org/web/20150804000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSandstone%5D+%5BNeedle%5D) 2 [Shinka, the Bloodsoaked Keep](https://web.archive.org/web/20150804000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShinka,%5D+%5Bthe%5D+%5BBloodsoaked%5D+%5BKeep%5D) 2 [Valakut, the Molten Pinnacle](https://web.archive.org/web/20150804000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BValakut,%5D+%5Bthe%5D+%5BMolten%5D+%5BPinnacle%5D) 16 [Mountain](https://web.archive.org/web/20150804000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 
-
-60 Cards 
-
-##### 1 (4)
-
-4 [Coordinated Assault](https://web.archive.org/web/20150804000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCoordinated%5D+%5BAssault%5D) 
-
-##### 2 (4)
-
-4 [Fire Diamond](https://web.archive.org/web/20150804000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFire%5D+%5BDiamond%5D) 
-
-##### 3 (13)
-
-3 [Chandra, Fire of Kaladesh](https://web.archive.org/web/20150804000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChandra,%5D+%5BFire%5D+%5Bof%5D+%5BKaladesh%5D) 4 [Wall of Fire](https://web.archive.org/web/20150804000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWall%5D+%5Bof%5D+%5BFire%5D) 3 [Anger of the Gods](https://web.archive.org/web/20150804000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAnger%5D+%5Bof%5D+%5Bthe%5D+%5BGods%5D) 3 [Harness by Force](https://web.archive.org/web/20150804000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHarness%5D+%5Bby%5D+%5BForce%5D) 
-
-##### 4 (11)
-
-3 [The Chain Veil](https://web.archive.org/web/20150804000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThe%5D+%5BChain%5D+%5BVeil%5D) 2 [Koth of the Hammer](https://web.archive.org/web/20150804000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKoth%5D+%5Bof%5D+%5Bthe%5D+%5BHammer%5D) 2 [Daretti, Scrap Savant](https://web.archive.org/web/20150804000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDaretti,%5D+%5BScrap%5D+%5BSavant%5D) 2 [Nevinyrral's Disk](https://web.archive.org/web/20150804000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNevinyrral%5D+%5BDisk%5D) 2 [Pia and Kiran Nalaar](https://web.archive.org/web/20150804000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPia%5D+%5Band%5D+%5BKiran%5D+%5BNalaar%5D) 
-
-##### 5 (2)
-
-2 [Pyromancer's Goggles](https://web.archive.org/web/20150804000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPyromancer%5D+%5BGoggles%5D) 
-
-##### 7 (2)
-
-2 [Spawn of Thraxes](https://web.archive.org/web/20150804000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpawn%5D+%5Bof%5D+%5BThraxes%5D) 
-
-36 Cards 
-
-##### Common (24)
-
-4 [Wall of Fire](https://web.archive.org/web/20150804000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWall%5D+%5Bof%5D+%5BFire%5D) 4 [Sandstone Needle](https://web.archive.org/web/20150804000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSandstone%5D+%5BNeedle%5D) 16 [Mountain](https://web.archive.org/web/20150804000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 
-
-##### Uncommon (8)
-
-4 [Coordinated Assault](https://web.archive.org/web/20150804000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCoordinated%5D+%5BAssault%5D) 4 [Fire Diamond](https://web.archive.org/web/20150804000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFire%5D+%5BDiamond%5D) 
-
-##### Rare (16)
-
-2 [Nevinyrral's Disk](https://web.archive.org/web/20150804000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNevinyrral%5D+%5BDisk%5D) 2 [Pia and Kiran Nalaar](https://web.archive.org/web/20150804000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPia%5D+%5Band%5D+%5BKiran%5D+%5BNalaar%5D) 2 [Spawn of Thraxes](https://web.archive.org/web/20150804000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpawn%5D+%5Bof%5D+%5BThraxes%5D) 3 [Anger of the Gods](https://web.archive.org/web/20150804000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAnger%5D+%5Bof%5D+%5Bthe%5D+%5BGods%5D) 3 [Harness by Force](https://web.archive.org/web/20150804000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHarness%5D+%5Bby%5D+%5BForce%5D) 2 [Shinka, the Bloodsoaked Keep](https://web.archive.org/web/20150804000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShinka,%5D+%5Bthe%5D+%5BBloodsoaked%5D+%5BKeep%5D) 2 [Valakut, the Molten Pinnacle](https://web.archive.org/web/20150804000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BValakut,%5D+%5Bthe%5D+%5BMolten%5D+%5BPinnacle%5D) 
-
-##### Mythic (12)
-
-3 [Chandra, Fire of Kaladesh](https://web.archive.org/web/20150804000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChandra,%5D+%5BFire%5D+%5Bof%5D+%5BKaladesh%5D) 3 [The Chain Veil](https://web.archive.org/web/20150804000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThe%5D+%5BChain%5D+%5BVeil%5D) 2 [Koth of the Hammer](https://web.archive.org/web/20150804000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKoth%5D+%5Bof%5D+%5Bthe%5D+%5BHammer%5D) 2 [Daretti, Scrap Savant](https://web.archive.org/web/20150804000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDaretti,%5D+%5BScrap%5D+%5BSavant%5D) 2 [Pyromancer's Goggles](https://web.archive.org/web/20150804000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPyromancer%5D+%5BGoggles%5D) 
-
-60 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Chandra%2C+Fire+of+Kaladesh)
-
-[Deal Another Hand](https://web.archive.org/web/20150804000000/http://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Spawn+of+Thraxes)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Shinka%2C+the+Bloodsoaked+Keep)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Spawn+of+Thraxes)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Wall+of+Fire)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Koth+of+the+Hammer)
+<section class="archive-deck" data-deck id="chandra_fire_of_kaladesh">
+<h2>Chandra, Fire of Kaladesh</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Planeswalker (4)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKoth%5D+%5Bof%5D+%5Bthe%5D+%5BHammer%5D">Koth of the Hammer</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDaretti,%5D+%5BScrap%5D+%5BSavant%5D">Daretti, Scrap Savant</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Creature (11)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChandra,%5D+%5BFire%5D+%5Bof%5D+%5BKaladesh%5D">Chandra, Fire of Kaladesh</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPia%5D+%5Band%5D+%5BKiran%5D+%5BNalaar%5D">Pia and Kiran Nalaar</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWall%5D+%5Bof%5D+%5BFire%5D">Wall of Fire</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpawn%5D+%5Bof%5D+%5BThraxes%5D">Spawn of Thraxes</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (6)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAnger%5D+%5Bof%5D+%5Bthe%5D+%5BGods%5D">Anger of the Gods</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHarness%5D+%5Bby%5D+%5BForce%5D">Harness by Force</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCoordinated%5D+%5BAssault%5D">Coordinated Assault</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (11)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThe%5D+%5BChain%5D+%5BVeil%5D">The Chain Veil</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNevinyrral%5D+%5BDisk%5D">Nevinyrral's Disk</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFire%5D+%5BDiamond%5D">Fire Diamond</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPyromancer%5D+%5BGoggles%5D">Pyromancer's Goggles</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (24)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSandstone%5D+%5BNeedle%5D">Sandstone Needle</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShinka,%5D+%5Bthe%5D+%5BBloodsoaked%5D+%5BKeep%5D">Shinka, the Bloodsoaked Keep</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BValakut,%5D+%5Bthe%5D+%5BMolten%5D+%5BPinnacle%5D">Valakut, the Molten Pinnacle</a></li>
+<li data-quantity="16"><span class="archive-deck-quantity">16</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D">Mountain</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 I figured that if I was going to use [The Chain Veil](https://web.archive.org/web/20150804000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=The+Chain+Veil), then I should get something out of it. I'm also hoping that Koth and Daretti can take some of the pressure off Chandra. My opponents will have to choose which planeswalker to go after if I have two or more out at once. I included [Pia and Kiran Nalaar](https://web.archive.org/web/20150804000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pia+and+Kiran+Nalaar) for the Thopter tokens. They can block early flyers and be sacrificed for damage, or to Daretti if you need to get another artifact from your graveyard. I included [Nevinyrral's Disk](https://web.archive.org/web/20150804000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nevinyrral%27s+Disk), as it clears the board of everything but planeswalkers and land. The [Fire Diamond](https://web.archive.org/web/20150804000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fire+Diamond), [Pyromancer's Goggles](https://web.archive.org/web/20150804000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pyromancer%27s+Goggles), and [Sandstone Needle](https://web.archive.org/web/20150804000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sandstone+Needle) help to speed things along. [Shinka, the Bloodsoaked Keep](https://web.archive.org/web/20150804000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shinka%2C+the+Bloodsoaked+Keep) gives first strike to legendary creatures, which is nice, but don't think it will fill in for [Coordinated Assault](https://web.archive.org/web/20150804000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Coordinated+Assault) to help you flip Chandra. It isn't the spell you need to untap her. It's a land that taps for red and offers a bonus ability at no real cost, so I included it. I like more options. I expect the rest of the cards are pretty self-explanatory.
 

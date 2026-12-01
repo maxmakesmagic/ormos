@@ -176,121 +176,83 @@ I can hear some of you moaning already. My bad drafting skills are legendary, I 
 
 Here's what I played and my sideboard:
 
-#### Bennie Smith - 8-person draft \*Finalist\*
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (16)
-
-1 [Benevolent Ancestor](https://web.archive.org/web/20051110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBenevolent%5D+%5BAncestor%5D) 1 [Civic Wayfinder](https://web.archive.org/web/20051110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCivic%5D+%5BWayfinder%5D) 1 [Conclave Equenaut](https://web.archive.org/web/20051110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BConclave%5D+%5BEquenaut%5D) 2 [Elvish Skysweeper](https://web.archive.org/web/20051110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElvish%5D+%5BSkysweeper%5D) 1 [Golgari Guildmage](https://web.archive.org/web/20051110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGolgari%5D+%5BGuildmage%5D) 2 [Selesnya Evangel](https://web.archive.org/web/20051110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSelesnya%5D+%5BEvangel%5D) 1 [Shambling Shell](https://web.archive.org/web/20051110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShambling%5D+%5BShell%5D) 1 [Siege Wurm](https://web.archive.org/web/20051110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSiege%5D+%5BWurm%5D) 3 [Stinkweed Imp](https://web.archive.org/web/20051110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStinkweed%5D+%5BImp%5D) 1 [Thoughtpicker Witch](https://web.archive.org/web/20051110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThoughtpicker%5D+%5BWitch%5D) 1 [Transluminant](https://web.archive.org/web/20051110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTransluminant%5D) 1 [Trophy Hunter](https://web.archive.org/web/20051110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTrophy%5D+%5BHunter%5D) 
-
-##### Instant (5)
-
-1 [Gaze of the Gorgon](https://web.archive.org/web/20051110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGaze%5D+%5Bof%5D+%5Bthe%5D+%5BGorgon%5D) 2 [Last Gasp](https://web.archive.org/web/20051110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLast%5D+%5BGasp%5D) 1 [Scatter the Seeds](https://web.archive.org/web/20051110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScatter%5D+%5Bthe%5D+%5BSeeds%5D) 1 [Seeds of Strength](https://web.archive.org/web/20051110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeeds%5D+%5Bof%5D+%5BStrength%5D) 
-
-##### Enchantment (2)
-
-1 [Faith's Fetters](https://web.archive.org/web/20051110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFaith%5D+%5BFetters%5D) 1 [Golgari Germination](https://web.archive.org/web/20051110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGolgari%5D+%5BGermination%5D) 
-
-##### Land (17)
-
-6 [Forest](https://web.archive.org/web/20051110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 6 [Plains](https://web.archive.org/web/20051110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 3 [Swamp](https://web.archive.org/web/20051110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 2 [Golgari Rot Farm](https://web.archive.org/web/20051110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGolgari%5D+%5BRot%5D+%5BFarm%5D) 
-
-40 Cards 
-
-##### Sideboard (21)
-
-1 [Swamp](https://web.archive.org/web/20051110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 1 [Goblin Spelunkers](https://web.archive.org/web/20051110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BSpelunkers%5D) 1 [Boros Guildmage](https://web.archive.org/web/20051110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBoros%5D+%5BGuildmage%5D) 2 [Caregiver](https://web.archive.org/web/20051110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCaregiver%5D) 1 [Conclave's Blessing](https://web.archive.org/web/20051110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BConclave%5D+%5BBlessing%5D) 1 [Dromad Purebred](https://web.archive.org/web/20051110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDromad%5D+%5BPurebred%5D) 1 [Dryad's Caress](https://web.archive.org/web/20051110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDryad%5D+%5BCaress%5D) 1 [Fists of Ironwood](https://web.archive.org/web/20051110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFists%5D+%5Bof%5D+%5BIronwood%5D) 1 [Incite Hysteria](https://web.archive.org/web/20051110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIncite%5D+%5BHysteria%5D) 1 [Ivy Dancer](https://web.archive.org/web/20051110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIvy%5D+%5BDancer%5D) 1 [Leave No Trace](https://web.archive.org/web/20051110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLeave%5D+%5BNo%5D+%5BTrace%5D) 1 [Nightguard Patrol](https://web.archive.org/web/20051110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNightguard%5D+%5BPatrol%5D) 1 [Peregrine Mask](https://web.archive.org/web/20051110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPeregrine%5D+%5BMask%5D) 1 [Shred Memory](https://web.archive.org/web/20051110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShred%5D+%5BMemory%5D) 2 [Strands of Undeath](https://web.archive.org/web/20051110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStrands%5D+%5Bof%5D+%5BUndeath%5D) 1 [Sundering Vitae](https://web.archive.org/web/20051110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSundering%5D+%5BVitae%5D) 2 [Torpid Moloch](https://web.archive.org/web/20051110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTorpid%5D+%5BMoloch%5D) 1 [Zephyr Spirit](https://web.archive.org/web/20051110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BZephyr%5D+%5BSpirit%5D) 
-
-##### White (9)
-
-1 [Benevolent Ancestor](https://web.archive.org/web/20051110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBenevolent%5D+%5BAncestor%5D) 1 [Conclave Equenaut](https://web.archive.org/web/20051110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BConclave%5D+%5BEquenaut%5D) 1 [Faith's Fetters](https://web.archive.org/web/20051110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFaith%5D+%5BFetters%5D) 2 [Caregiver](https://web.archive.org/web/20051110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCaregiver%5D) 1 [Conclave's Blessing](https://web.archive.org/web/20051110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BConclave%5D+%5BBlessing%5D) 1 [Dromad Purebred](https://web.archive.org/web/20051110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDromad%5D+%5BPurebred%5D) 1 [Leave No Trace](https://web.archive.org/web/20051110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLeave%5D+%5BNo%5D+%5BTrace%5D) 1 [Nightguard Patrol](https://web.archive.org/web/20051110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNightguard%5D+%5BPatrol%5D) 
-
-##### Blue (1)
-
-1 [Zephyr Spirit](https://web.archive.org/web/20051110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BZephyr%5D+%5BSpirit%5D) 
-
-##### Black (9)
-
-3 [Stinkweed Imp](https://web.archive.org/web/20051110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStinkweed%5D+%5BImp%5D) 1 [Thoughtpicker Witch](https://web.archive.org/web/20051110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThoughtpicker%5D+%5BWitch%5D) 2 [Last Gasp](https://web.archive.org/web/20051110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLast%5D+%5BGasp%5D) 1 [Shred Memory](https://web.archive.org/web/20051110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShred%5D+%5BMemory%5D) 2 [Strands of Undeath](https://web.archive.org/web/20051110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStrands%5D+%5Bof%5D+%5BUndeath%5D) 
-
-##### Red (4)
-
-1 [Goblin Spelunkers](https://web.archive.org/web/20051110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BSpelunkers%5D) 1 [Incite Hysteria](https://web.archive.org/web/20051110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIncite%5D+%5BHysteria%5D) 2 [Torpid Moloch](https://web.archive.org/web/20051110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTorpid%5D+%5BMoloch%5D) 
-
-##### Green (11)
-
-1 [Civic Wayfinder](https://web.archive.org/web/20051110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCivic%5D+%5BWayfinder%5D) 2 [Elvish Skysweeper](https://web.archive.org/web/20051110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElvish%5D+%5BSkysweeper%5D) 1 [Siege Wurm](https://web.archive.org/web/20051110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSiege%5D+%5BWurm%5D) 1 [Transluminant](https://web.archive.org/web/20051110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTransluminant%5D) 1 [Trophy Hunter](https://web.archive.org/web/20051110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTrophy%5D+%5BHunter%5D) 1 [Scatter the Seeds](https://web.archive.org/web/20051110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScatter%5D+%5Bthe%5D+%5BSeeds%5D) 1 [Dryad's Caress](https://web.archive.org/web/20051110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDryad%5D+%5BCaress%5D) 1 [Fists of Ironwood](https://web.archive.org/web/20051110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFists%5D+%5Bof%5D+%5BIronwood%5D) 1 [Ivy Dancer](https://web.archive.org/web/20051110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIvy%5D+%5BDancer%5D) 1 [Sundering Vitae](https://web.archive.org/web/20051110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSundering%5D+%5BVitae%5D) 
-
-##### Multi colored (8)
-
-1 [Golgari Guildmage](https://web.archive.org/web/20051110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGolgari%5D+%5BGuildmage%5D) 2 [Selesnya Evangel](https://web.archive.org/web/20051110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSelesnya%5D+%5BEvangel%5D) 1 [Shambling Shell](https://web.archive.org/web/20051110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShambling%5D+%5BShell%5D) 1 [Gaze of the Gorgon](https://web.archive.org/web/20051110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGaze%5D+%5Bof%5D+%5Bthe%5D+%5BGorgon%5D) 1 [Golgari Germination](https://web.archive.org/web/20051110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGolgari%5D+%5BGermination%5D) 1 [Seeds of Strength](https://web.archive.org/web/20051110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeeds%5D+%5Bof%5D+%5BStrength%5D) 1 [Boros Guildmage](https://web.archive.org/web/20051110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBoros%5D+%5BGuildmage%5D) 
-
-##### Colorless (19)
-
-6 [Forest](https://web.archive.org/web/20051110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 6 [Plains](https://web.archive.org/web/20051110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 4 [Swamp](https://web.archive.org/web/20051110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 2 [Golgari Rot Farm](https://web.archive.org/web/20051110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGolgari%5D+%5BRot%5D+%5BFarm%5D) 1 [Peregrine Mask](https://web.archive.org/web/20051110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPeregrine%5D+%5BMask%5D) 
-
-61 Cards 
-
-##### 1 (8)
-
-2 [Elvish Skysweeper](https://web.archive.org/web/20051110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElvish%5D+%5BSkysweeper%5D) 1 [Thoughtpicker Witch](https://web.archive.org/web/20051110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThoughtpicker%5D+%5BWitch%5D) 2 [Caregiver](https://web.archive.org/web/20051110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCaregiver%5D) 1 [Peregrine Mask](https://web.archive.org/web/20051110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPeregrine%5D+%5BMask%5D) 2 [Torpid Moloch](https://web.archive.org/web/20051110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTorpid%5D+%5BMoloch%5D) 
-
-##### 2 (11)
-
-1 [Golgari Guildmage](https://web.archive.org/web/20051110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGolgari%5D+%5BGuildmage%5D) 2 [Selesnya Evangel](https://web.archive.org/web/20051110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSelesnya%5D+%5BEvangel%5D) 1 [Transluminant](https://web.archive.org/web/20051110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTransluminant%5D) 2 [Last Gasp](https://web.archive.org/web/20051110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLast%5D+%5BGasp%5D) 1 [Seeds of Strength](https://web.archive.org/web/20051110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeeds%5D+%5Bof%5D+%5BStrength%5D) 1 [Boros Guildmage](https://web.archive.org/web/20051110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBoros%5D+%5BGuildmage%5D) 1 [Fists of Ironwood](https://web.archive.org/web/20051110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFists%5D+%5Bof%5D+%5BIronwood%5D) 1 [Leave No Trace](https://web.archive.org/web/20051110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLeave%5D+%5BNo%5D+%5BTrace%5D) 1 [Shred Memory](https://web.archive.org/web/20051110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShred%5D+%5BMemory%5D) 
-
-##### 3 (13)
-
-1 [Benevolent Ancestor](https://web.archive.org/web/20051110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBenevolent%5D+%5BAncestor%5D) 1 [Civic Wayfinder](https://web.archive.org/web/20051110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCivic%5D+%5BWayfinder%5D) 1 [Shambling Shell](https://web.archive.org/web/20051110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShambling%5D+%5BShell%5D) 3 [Stinkweed Imp](https://web.archive.org/web/20051110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStinkweed%5D+%5BImp%5D) 1 [Trophy Hunter](https://web.archive.org/web/20051110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTrophy%5D+%5BHunter%5D) 1 [Golgari Germination](https://web.archive.org/web/20051110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGolgari%5D+%5BGermination%5D) 1 [Goblin Spelunkers](https://web.archive.org/web/20051110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BSpelunkers%5D) 1 [Incite Hysteria](https://web.archive.org/web/20051110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIncite%5D+%5BHysteria%5D) 1 [Ivy Dancer](https://web.archive.org/web/20051110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIvy%5D+%5BDancer%5D) 1 [Nightguard Patrol](https://web.archive.org/web/20051110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNightguard%5D+%5BPatrol%5D) 1 [Sundering Vitae](https://web.archive.org/web/20051110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSundering%5D+%5BVitae%5D) 
-
-##### 4 (5)
-
-1 [Faith's Fetters](https://web.archive.org/web/20051110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFaith%5D+%5BFetters%5D) 1 [Gaze of the Gorgon](https://web.archive.org/web/20051110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGaze%5D+%5Bof%5D+%5Bthe%5D+%5BGorgon%5D) 1 [Conclave's Blessing](https://web.archive.org/web/20051110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BConclave%5D+%5BBlessing%5D) 2 [Strands of Undeath](https://web.archive.org/web/20051110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStrands%5D+%5Bof%5D+%5BUndeath%5D) 
-
-##### 5 (2)
-
-1 [Scatter the Seeds](https://web.archive.org/web/20051110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScatter%5D+%5Bthe%5D+%5BSeeds%5D) 1 [Dromad Purebred](https://web.archive.org/web/20051110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDromad%5D+%5BPurebred%5D) 
-
-##### 6 (3)
-
-1 [Conclave Equenaut](https://web.archive.org/web/20051110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BConclave%5D+%5BEquenaut%5D) 1 [Dryad's Caress](https://web.archive.org/web/20051110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDryad%5D+%5BCaress%5D) 1 [Zephyr Spirit](https://web.archive.org/web/20051110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BZephyr%5D+%5BSpirit%5D) 
-
-##### 7 (1)
-
-1 [Siege Wurm](https://web.archive.org/web/20051110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSiege%5D+%5BWurm%5D) 
-
-43 Cards 
-
-##### Common (52)
-
-6 [Forest](https://web.archive.org/web/20051110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 6 [Plains](https://web.archive.org/web/20051110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 4 [Swamp](https://web.archive.org/web/20051110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 1 [Benevolent Ancestor](https://web.archive.org/web/20051110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBenevolent%5D+%5BAncestor%5D) 1 [Civic Wayfinder](https://web.archive.org/web/20051110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCivic%5D+%5BWayfinder%5D) 1 [Conclave Equenaut](https://web.archive.org/web/20051110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BConclave%5D+%5BEquenaut%5D) 2 [Elvish Skysweeper](https://web.archive.org/web/20051110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElvish%5D+%5BSkysweeper%5D) 2 [Selesnya Evangel](https://web.archive.org/web/20051110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSelesnya%5D+%5BEvangel%5D) 1 [Shambling Shell](https://web.archive.org/web/20051110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShambling%5D+%5BShell%5D) 1 [Siege Wurm](https://web.archive.org/web/20051110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSiege%5D+%5BWurm%5D) 3 [Stinkweed Imp](https://web.archive.org/web/20051110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStinkweed%5D+%5BImp%5D) 1 [Thoughtpicker Witch](https://web.archive.org/web/20051110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThoughtpicker%5D+%5BWitch%5D) 1 [Transluminant](https://web.archive.org/web/20051110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTransluminant%5D) 1 [Gaze of the Gorgon](https://web.archive.org/web/20051110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGaze%5D+%5Bof%5D+%5Bthe%5D+%5BGorgon%5D) 2 [Last Gasp](https://web.archive.org/web/20051110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLast%5D+%5BGasp%5D) 1 [Scatter the Seeds](https://web.archive.org/web/20051110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScatter%5D+%5Bthe%5D+%5BSeeds%5D) 1 [Seeds of Strength](https://web.archive.org/web/20051110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeeds%5D+%5Bof%5D+%5BStrength%5D) 1 [Goblin Spelunkers](https://web.archive.org/web/20051110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BSpelunkers%5D) 2 [Caregiver](https://web.archive.org/web/20051110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCaregiver%5D) 1 [Conclave's Blessing](https://web.archive.org/web/20051110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BConclave%5D+%5BBlessing%5D) 1 [Dromad Purebred](https://web.archive.org/web/20051110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDromad%5D+%5BPurebred%5D) 1 [Dryad's Caress](https://web.archive.org/web/20051110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDryad%5D+%5BCaress%5D) 1 [Fists of Ironwood](https://web.archive.org/web/20051110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFists%5D+%5Bof%5D+%5BIronwood%5D) 1 [Incite Hysteria](https://web.archive.org/web/20051110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIncite%5D+%5BHysteria%5D) 1 [Leave No Trace](https://web.archive.org/web/20051110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLeave%5D+%5BNo%5D+%5BTrace%5D) 1 [Nightguard Patrol](https://web.archive.org/web/20051110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNightguard%5D+%5BPatrol%5D) 1 [Shred Memory](https://web.archive.org/web/20051110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShred%5D+%5BMemory%5D) 2 [Strands of Undeath](https://web.archive.org/web/20051110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStrands%5D+%5Bof%5D+%5BUndeath%5D) 1 [Sundering Vitae](https://web.archive.org/web/20051110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSundering%5D+%5BVitae%5D) 2 [Torpid Moloch](https://web.archive.org/web/20051110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTorpid%5D+%5BMoloch%5D) 1 [Zephyr Spirit](https://web.archive.org/web/20051110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BZephyr%5D+%5BSpirit%5D) 
-
-##### Uncommon (9)
-
-2 [Golgari Rot Farm](https://web.archive.org/web/20051110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGolgari%5D+%5BRot%5D+%5BFarm%5D) 1 [Golgari Guildmage](https://web.archive.org/web/20051110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGolgari%5D+%5BGuildmage%5D) 1 [Trophy Hunter](https://web.archive.org/web/20051110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTrophy%5D+%5BHunter%5D) 1 [Faith's Fetters](https://web.archive.org/web/20051110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFaith%5D+%5BFetters%5D) 1 [Golgari Germination](https://web.archive.org/web/20051110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGolgari%5D+%5BGermination%5D) 1 [Boros Guildmage](https://web.archive.org/web/20051110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBoros%5D+%5BGuildmage%5D) 1 [Ivy Dancer](https://web.archive.org/web/20051110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIvy%5D+%5BDancer%5D) 1 [Peregrine Mask](https://web.archive.org/web/20051110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPeregrine%5D+%5BMask%5D) 
-
-61 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-
-[Deal Another Hand](https://web.archive.org/web/20051110000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Gaze+of+the+Gorgon)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Golgari+Germination)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Plains)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Selesnya+Evangel)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Conclave+Equenaut)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Elvish+Skysweeper)
-
-a:39:{i:0;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"6";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Forest";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"6";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Plains";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:5:"Swamp";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Golgari Rot Farm";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Benevolent Ancestor";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Civic Wayfinder";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Conclave Equenaut";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Elvish Skysweeper";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Golgari Guildmage";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Selesnya Evangel";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Shambling Shell";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Siege Wurm";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Stinkweed Imp";s:22:"field\_card\_image\_front";a:0:{}}}i:13;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Thoughtpicker Witch";s:22:"field\_card\_image\_front";a:0:{}}}i:14;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Transluminant";s:22:"field\_card\_image\_front";a:0:{}}}i:15;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Trophy Hunter";s:22:"field\_card\_image\_front";a:0:{}}}i:16;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Faith's Fetters";s:22:"field\_card\_image\_front";a:0:{}}}i:17;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Gaze of the Gorgon";s:22:"field\_card\_image\_front";a:0:{}}}i:18;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Golgari Germination";s:22:"field\_card\_image\_front";a:0:{}}}i:19;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Last Gasp";s:22:"field\_card\_image\_front";a:0:{}}}i:20;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Scatter the Seeds";s:22:"field\_card\_image\_front";a:0:{}}}i:21;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Seeds of Strength";s:22:"field\_card\_image\_front";a:0:{}}}i:22;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Goblin Spelunkers";s:22:"field\_card\_image\_front";a:0:{}}}i:23;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Boros Guildmage";s:22:"field\_card\_image\_front";a:0:{}}}i:24;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Caregiver";s:22:"field\_card\_image\_front";a:0:{}}}i:25;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Conclave's Blessing";s:22:"field\_card\_image\_front";a:0:{}}}i:26;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Dromad Purebred";s:22:"field\_card\_image\_front";a:0:{}}}i:27;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Dryad's Caress";s:22:"field\_card\_image\_front";a:0:{}}}i:28;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Fists of Ironwood";s:22:"field\_card\_image\_front";a:0:{}}}i:29;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Incite Hysteria";s:22:"field\_card\_image\_front";a:0:{}}}i:30;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Ivy Dancer";s:22:"field\_card\_image\_front";a:0:{}}}i:31;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Leave No Trace";s:22:"field\_card\_image\_front";a:0:{}}}i:32;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Nightguard Patrol";s:22:"field\_card\_image\_front";a:0:{}}}i:33;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Peregrine Mask";s:22:"field\_card\_image\_front";a:0:{}}}i:34;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Shred Memory";s:22:"field\_card\_image\_front";a:0:{}}}i:35;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Strands of Undeath";s:22:"field\_card\_image\_front";a:0:{}}}i:36;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Sundering Vitae";s:22:"field\_card\_image\_front";a:0:{}}}i:37;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Torpid Moloch";s:22:"field\_card\_image\_front";a:0:{}}}i:38;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Zephyr Spirit";s:22:"field\_card\_image\_front";a:0:{}}}} 
+<section class="archive-deck" data-deck id="bennie_smith_-_-person_draft_*finalist*">
+<h2>Bennie Smith - 8-person draft *Finalist*</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (40)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (16)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBenevolent%5D+%5BAncestor%5D">Benevolent Ancestor</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCivic%5D+%5BWayfinder%5D">Civic Wayfinder</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BConclave%5D+%5BEquenaut%5D">Conclave Equenaut</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElvish%5D+%5BSkysweeper%5D">Elvish Skysweeper</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGolgari%5D+%5BGuildmage%5D">Golgari Guildmage</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSelesnya%5D+%5BEvangel%5D">Selesnya Evangel</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShambling%5D+%5BShell%5D">Shambling Shell</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSiege%5D+%5BWurm%5D">Siege Wurm</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStinkweed%5D+%5BImp%5D">Stinkweed Imp</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThoughtpicker%5D+%5BWitch%5D">Thoughtpicker Witch</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTransluminant%5D">Transluminant</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTrophy%5D+%5BHunter%5D">Trophy Hunter</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (5)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGaze%5D+%5Bof%5D+%5Bthe%5D+%5BGorgon%5D">Gaze of the Gorgon</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLast%5D+%5BGasp%5D">Last Gasp</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScatter%5D+%5Bthe%5D+%5BSeeds%5D">Scatter the Seeds</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeeds%5D+%5Bof%5D+%5BStrength%5D">Seeds of Strength</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (2)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFaith%5D+%5BFetters%5D">Faith's Fetters</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGolgari%5D+%5BGermination%5D">Golgari Germination</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (17)</h4>
+<ul>
+<li data-quantity="6"><span class="archive-deck-quantity">6</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D">Forest</a></li>
+<li data-quantity="6"><span class="archive-deck-quantity">6</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D">Plains</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D">Swamp</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGolgari%5D+%5BRot%5D+%5BFarm%5D">Golgari Rot Farm</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (21)</h3>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D">Swamp</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BSpelunkers%5D">Goblin Spelunkers</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBoros%5D+%5BGuildmage%5D">Boros Guildmage</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCaregiver%5D">Caregiver</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BConclave%5D+%5BBlessing%5D">Conclave's Blessing</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDromad%5D+%5BPurebred%5D">Dromad Purebred</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDryad%5D+%5BCaress%5D">Dryad's Caress</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFists%5D+%5Bof%5D+%5BIronwood%5D">Fists of Ironwood</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIncite%5D+%5BHysteria%5D">Incite Hysteria</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIvy%5D+%5BDancer%5D">Ivy Dancer</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLeave%5D+%5BNo%5D+%5BTrace%5D">Leave No Trace</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNightguard%5D+%5BPatrol%5D">Nightguard Patrol</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPeregrine%5D+%5BMask%5D">Peregrine Mask</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShred%5D+%5BMemory%5D">Shred Memory</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStrands%5D+%5Bof%5D+%5BUndeath%5D">Strands of Undeath</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSundering%5D+%5BVitae%5D">Sundering Vitae</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTorpid%5D+%5BMoloch%5D">Torpid Moloch</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BZephyr%5D+%5BSpirit%5D">Zephyr Spirit</a></li>
+</ul>
+</div>
+</div>
+</div>
+</section>
 
 Even though my black is a tad heavier, I leaned a bit more on white mana because most of my white cards are better early game. The mana seemed to work fine for me, but I know I was skirting disaster going three colors. I was particularly happy with the [Selesnya Evangel](https://web.archive.org/web/20051110000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Selesnya+Evangel) and [Elvish Skysweeper](https://web.archive.org/web/20051110000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Elvish+Skysweeper) combination (two of each!) that teamed up a few times to wreak havoc on my opponent's flying army. The big flaw I felt the deck had was a distinct lack of finishers, with the exception of one [Siege Wurm](https://web.archive.org/web/20051110000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Siege+Wurm). Most all of my creatures are small, and my finals opponent snoogms and his Boros pingers exploited that weakness. We had two pretty good games, both of which had me start pretty well and then him turning the game around with his creature control elements. In the last game, I was having a tough time punching through, and got him to one life but finally ran out of time on the clock. Afterwards I asked snoogms to share his deck and tell us a little bit about himself.
 
@@ -300,106 +262,62 @@ Even though my black is a tad heavier, I leaned a bit more on white mana because
 
 "Thx again for the games m8, looking forward to play with you some time;)"
 
-#### snoogms - 8-Person Draft \*Winner\*
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (16)
-
-1 [Boros Recruit](https://web.archive.org/web/20051110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBoros%5D+%5BRecruit%5D) 2 [Courier Hawk](https://web.archive.org/web/20051110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCourier%5D+%5BHawk%5D) 1 [Sell-Sword Brute](https://web.archive.org/web/20051110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSell-Sword%5D+%5BBrute%5D) 1 [Thundersong Trumpeter](https://web.archive.org/web/20051110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThundersong%5D+%5BTrumpeter%5D) 1 [Goblin Spelunkers](https://web.archive.org/web/20051110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BSpelunkers%5D) 2 [Skyknight Legionnaire](https://web.archive.org/web/20051110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkyknight%5D+%5BLegionnaire%5D) 1 [Twilight Drover](https://web.archive.org/web/20051110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTwilight%5D+%5BDrover%5D) 1 [Ordruun Commando](https://web.archive.org/web/20051110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOrdruun%5D+%5BCommando%5D) 1 [Screeching Griffin](https://web.archive.org/web/20051110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScreeching%5D+%5BGriffin%5D) 1 [Sunhome Enforcer](https://web.archive.org/web/20051110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSunhome%5D+%5BEnforcer%5D) 1 [Viashino Fangtail](https://web.archive.org/web/20051110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BViashino%5D+%5BFangtail%5D) 1 [Wojek Embermage](https://web.archive.org/web/20051110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWojek%5D+%5BEmbermage%5D) 1 [Auratouched Mage](https://web.archive.org/web/20051110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAuratouched%5D+%5BMage%5D) 1 [Conclave Equenaut](https://web.archive.org/web/20051110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BConclave%5D+%5BEquenaut%5D) 
-
-##### Instant (4)
-
-1 [Fiery Conclusion](https://web.archive.org/web/20051110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFiery%5D+%5BConclusion%5D) 1 [Dogpile](https://web.archive.org/web/20051110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDogpile%5D) 1 [Cleansing Beam](https://web.archive.org/web/20051110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCleansing%5D+%5BBeam%5D) 1 [Flash Conscription](https://web.archive.org/web/20051110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlash%5D+%5BConscription%5D) 
-
-##### Artifact (2)
-
-1 [Boros Signet](https://web.archive.org/web/20051110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBoros%5D+%5BSignet%5D) 1 [Sunforger](https://web.archive.org/web/20051110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSunforger%5D) 
-
-##### Enchantment (2)
-
-2 [Galvanic Arc](https://web.archive.org/web/20051110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGalvanic%5D+%5BArc%5D) 
-
-##### Land (16)
-
-8 [Mountain](https://web.archive.org/web/20051110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 7 [Plains](https://web.archive.org/web/20051110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 1 [Boros Garrison](https://web.archive.org/web/20051110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBoros%5D+%5BGarrison%5D) 
-
-40 Cards 
-
-##### White (6)
-
-2 [Courier Hawk](https://web.archive.org/web/20051110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCourier%5D+%5BHawk%5D) 1 [Twilight Drover](https://web.archive.org/web/20051110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTwilight%5D+%5BDrover%5D) 1 [Screeching Griffin](https://web.archive.org/web/20051110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScreeching%5D+%5BGriffin%5D) 1 [Auratouched Mage](https://web.archive.org/web/20051110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAuratouched%5D+%5BMage%5D) 1 [Conclave Equenaut](https://web.archive.org/web/20051110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BConclave%5D+%5BEquenaut%5D) 
-
-##### Red (11)
-
-1 [Sell-Sword Brute](https://web.archive.org/web/20051110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSell-Sword%5D+%5BBrute%5D) 1 [Goblin Spelunkers](https://web.archive.org/web/20051110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BSpelunkers%5D) 1 [Ordruun Commando](https://web.archive.org/web/20051110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOrdruun%5D+%5BCommando%5D) 1 [Viashino Fangtail](https://web.archive.org/web/20051110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BViashino%5D+%5BFangtail%5D) 1 [Wojek Embermage](https://web.archive.org/web/20051110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWojek%5D+%5BEmbermage%5D) 1 [Fiery Conclusion](https://web.archive.org/web/20051110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFiery%5D+%5BConclusion%5D) 2 [Galvanic Arc](https://web.archive.org/web/20051110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGalvanic%5D+%5BArc%5D) 1 [Dogpile](https://web.archive.org/web/20051110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDogpile%5D) 1 [Cleansing Beam](https://web.archive.org/web/20051110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCleansing%5D+%5BBeam%5D) 1 [Flash Conscription](https://web.archive.org/web/20051110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlash%5D+%5BConscription%5D) 
-
-##### Multi colored (5)
-
-1 [Boros Recruit](https://web.archive.org/web/20051110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBoros%5D+%5BRecruit%5D) 1 [Thundersong Trumpeter](https://web.archive.org/web/20051110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThundersong%5D+%5BTrumpeter%5D) 2 [Skyknight Legionnaire](https://web.archive.org/web/20051110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkyknight%5D+%5BLegionnaire%5D) 1 [Sunhome Enforcer](https://web.archive.org/web/20051110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSunhome%5D+%5BEnforcer%5D) 
-
-##### Colorless (18)
-
-8 [Mountain](https://web.archive.org/web/20051110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 7 [Plains](https://web.archive.org/web/20051110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 1 [Boros Garrison](https://web.archive.org/web/20051110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBoros%5D+%5BGarrison%5D) 1 [Boros Signet](https://web.archive.org/web/20051110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBoros%5D+%5BSignet%5D) 1 [Sunforger](https://web.archive.org/web/20051110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSunforger%5D) 
-
-40 Cards 
-
-##### 1 (1)
-
-1 [Boros Recruit](https://web.archive.org/web/20051110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBoros%5D+%5BRecruit%5D) 
-
-##### 2 (6)
-
-2 [Courier Hawk](https://web.archive.org/web/20051110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCourier%5D+%5BHawk%5D) 1 [Sell-Sword Brute](https://web.archive.org/web/20051110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSell-Sword%5D+%5BBrute%5D) 1 [Thundersong Trumpeter](https://web.archive.org/web/20051110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThundersong%5D+%5BTrumpeter%5D) 1 [Boros Signet](https://web.archive.org/web/20051110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBoros%5D+%5BSignet%5D) 1 [Fiery Conclusion](https://web.archive.org/web/20051110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFiery%5D+%5BConclusion%5D) 
-
-##### 3 (7)
-
-1 [Goblin Spelunkers](https://web.archive.org/web/20051110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BSpelunkers%5D) 2 [Skyknight Legionnaire](https://web.archive.org/web/20051110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkyknight%5D+%5BLegionnaire%5D) 1 [Twilight Drover](https://web.archive.org/web/20051110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTwilight%5D+%5BDrover%5D) 2 [Galvanic Arc](https://web.archive.org/web/20051110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGalvanic%5D+%5BArc%5D) 1 [Sunforger](https://web.archive.org/web/20051110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSunforger%5D) 
-
-##### 4 (6)
-
-1 [Ordruun Commando](https://web.archive.org/web/20051110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOrdruun%5D+%5BCommando%5D) 1 [Screeching Griffin](https://web.archive.org/web/20051110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScreeching%5D+%5BGriffin%5D) 1 [Sunhome Enforcer](https://web.archive.org/web/20051110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSunhome%5D+%5BEnforcer%5D) 1 [Viashino Fangtail](https://web.archive.org/web/20051110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BViashino%5D+%5BFangtail%5D) 1 [Wojek Embermage](https://web.archive.org/web/20051110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWojek%5D+%5BEmbermage%5D) 1 [Dogpile](https://web.archive.org/web/20051110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDogpile%5D) 
-
-##### 5 (1)
-
-1 [Cleansing Beam](https://web.archive.org/web/20051110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCleansing%5D+%5BBeam%5D) 
-
-##### 6 (3)
-
-1 [Auratouched Mage](https://web.archive.org/web/20051110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAuratouched%5D+%5BMage%5D) 1 [Conclave Equenaut](https://web.archive.org/web/20051110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BConclave%5D+%5BEquenaut%5D) 1 [Flash Conscription](https://web.archive.org/web/20051110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlash%5D+%5BConscription%5D) 
-
-24 Cards 
-
-##### Common (30)
-
-8 [Mountain](https://web.archive.org/web/20051110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 7 [Plains](https://web.archive.org/web/20051110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 1 [Boros Recruit](https://web.archive.org/web/20051110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBoros%5D+%5BRecruit%5D) 2 [Courier Hawk](https://web.archive.org/web/20051110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCourier%5D+%5BHawk%5D) 1 [Sell-Sword Brute](https://web.archive.org/web/20051110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSell-Sword%5D+%5BBrute%5D) 1 [Thundersong Trumpeter](https://web.archive.org/web/20051110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThundersong%5D+%5BTrumpeter%5D) 1 [Goblin Spelunkers](https://web.archive.org/web/20051110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BSpelunkers%5D) 2 [Skyknight Legionnaire](https://web.archive.org/web/20051110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkyknight%5D+%5BLegionnaire%5D) 1 [Ordruun Commando](https://web.archive.org/web/20051110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOrdruun%5D+%5BCommando%5D) 1 [Screeching Griffin](https://web.archive.org/web/20051110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScreeching%5D+%5BGriffin%5D) 1 [Viashino Fangtail](https://web.archive.org/web/20051110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BViashino%5D+%5BFangtail%5D) 1 [Conclave Equenaut](https://web.archive.org/web/20051110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BConclave%5D+%5BEquenaut%5D) 2 [Galvanic Arc](https://web.archive.org/web/20051110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGalvanic%5D+%5BArc%5D) 1 [Dogpile](https://web.archive.org/web/20051110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDogpile%5D) 
-
-##### Uncommon (8)
-
-1 [Boros Garrison](https://web.archive.org/web/20051110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBoros%5D+%5BGarrison%5D) 1 [Sunhome Enforcer](https://web.archive.org/web/20051110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSunhome%5D+%5BEnforcer%5D) 1 [Wojek Embermage](https://web.archive.org/web/20051110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWojek%5D+%5BEmbermage%5D) 1 [Auratouched Mage](https://web.archive.org/web/20051110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAuratouched%5D+%5BMage%5D) 1 [Boros Signet](https://web.archive.org/web/20051110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBoros%5D+%5BSignet%5D) 1 [Fiery Conclusion](https://web.archive.org/web/20051110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFiery%5D+%5BConclusion%5D) 1 [Cleansing Beam](https://web.archive.org/web/20051110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCleansing%5D+%5BBeam%5D) 1 [Flash Conscription](https://web.archive.org/web/20051110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlash%5D+%5BConscription%5D) 
-
-##### Rare (2)
-
-1 [Twilight Drover](https://web.archive.org/web/20051110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTwilight%5D+%5BDrover%5D) 1 [Sunforger](https://web.archive.org/web/20051110000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSunforger%5D) 
-
-40 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-
-[Deal Another Hand](https://web.archive.org/web/20051110000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Boros+Recruit)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Plains)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Thundersong+Trumpeter)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Galvanic+Arc)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Sell-Sword+Brute)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Sunforger)
-
-a:24:{i:0;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"8";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Mountain";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"7";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Plains";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Boros Garrison";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Boros Recruit";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Courier Hawk";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Sell-Sword Brute";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:21:"Thundersong Trumpeter";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Goblin Spelunkers";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:21:"Skyknight Legionnaire";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Twilight Drover";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Ordruun Commando";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Screeching Griffin";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Sunhome Enforcer";s:22:"field\_card\_image\_front";a:0:{}}}i:13;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Viashino Fangtail";s:22:"field\_card\_image\_front";a:0:{}}}i:14;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Wojek Embermage";s:22:"field\_card\_image\_front";a:0:{}}}i:15;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Auratouched Mage";s:22:"field\_card\_image\_front";a:0:{}}}i:16;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Conclave Equenaut";s:22:"field\_card\_image\_front";a:0:{}}}i:17;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Boros Signet";s:22:"field\_card\_image\_front";a:0:{}}}i:18;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Fiery Conclusion";s:22:"field\_card\_image\_front";a:0:{}}}i:19;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Galvanic Arc";s:22:"field\_card\_image\_front";a:0:{}}}i:20;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Sunforger";s:22:"field\_card\_image\_front";a:0:{}}}i:21;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:7:"Dogpile";s:22:"field\_card\_image\_front";a:0:{}}}i:22;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Cleansing Beam";s:22:"field\_card\_image\_front";a:0:{}}}i:23;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Flash Conscription";s:22:"field\_card\_image\_front";a:0:{}}}}
+<section class="archive-deck" data-deck id="snoogms_-_-person_draft_*winner*">
+<h2>snoogms - 8-Person Draft *Winner*</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (40)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (16)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBoros%5D+%5BRecruit%5D">Boros Recruit</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCourier%5D+%5BHawk%5D">Courier Hawk</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSell-Sword%5D+%5BBrute%5D">Sell-Sword Brute</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThundersong%5D+%5BTrumpeter%5D">Thundersong Trumpeter</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BSpelunkers%5D">Goblin Spelunkers</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkyknight%5D+%5BLegionnaire%5D">Skyknight Legionnaire</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTwilight%5D+%5BDrover%5D">Twilight Drover</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOrdruun%5D+%5BCommando%5D">Ordruun Commando</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScreeching%5D+%5BGriffin%5D">Screeching Griffin</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSunhome%5D+%5BEnforcer%5D">Sunhome Enforcer</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BViashino%5D+%5BFangtail%5D">Viashino Fangtail</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWojek%5D+%5BEmbermage%5D">Wojek Embermage</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAuratouched%5D+%5BMage%5D">Auratouched Mage</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BConclave%5D+%5BEquenaut%5D">Conclave Equenaut</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (4)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFiery%5D+%5BConclusion%5D">Fiery Conclusion</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDogpile%5D">Dogpile</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCleansing%5D+%5BBeam%5D">Cleansing Beam</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlash%5D+%5BConscription%5D">Flash Conscription</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (2)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBoros%5D+%5BSignet%5D">Boros Signet</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSunforger%5D">Sunforger</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (2)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGalvanic%5D+%5BArc%5D">Galvanic Arc</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (16)</h4>
+<ul>
+<li data-quantity="8"><span class="archive-deck-quantity">8</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D">Mountain</a></li>
+<li data-quantity="7"><span class="archive-deck-quantity">7</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D">Plains</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBoros%5D+%5BGarrison%5D">Boros Garrison</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>

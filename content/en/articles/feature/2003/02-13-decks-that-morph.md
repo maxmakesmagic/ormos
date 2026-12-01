@@ -84,93 +84,48 @@ Morph brought a great deal of bluffing into **Magic’s** creature battles. Most
 
 Here is an example of deck meant to maximize this surprise factor:
 
-#### From the Shadows
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (23)
-
-4 [Blood Pet](https://web.archive.org/web/20030213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlood%5D+%5BPet%5D) 4 [Headhunter](https://web.archive.org/web/20030213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHeadhunter%5D) 4 [Skinthinner](https://web.archive.org/web/20030213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkinthinner%5D) 4 [Aphetto Exterminator](https://web.archive.org/web/20030213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAphetto%5D+%5BExterminator%5D) 4 [Grinning Demon](https://web.archive.org/web/20030213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrinning%5D+%5BDemon%5D) 3 [Silent Specter](https://web.archive.org/web/20030213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSilent%5D+%5BSpecter%5D) 
-
-##### Sorcery (7)
-
-4 [Duress](https://web.archive.org/web/20030213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDuress%5D) 3 [Dirge of Dread](https://web.archive.org/web/20030213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDirge%5D+%5Bof%5D+%5BDread%5D) 
-
-##### Instant (6)
-
-4 [Cabal Ritual](https://web.archive.org/web/20030213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCabal%5D+%5BRitual%5D) 2 [Smother](https://web.archive.org/web/20030213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSmother%5D) 
-
-##### Land (24)
-
-21 [Swamp](https://web.archive.org/web/20030213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 3 [Cabal Coffers](https://web.archive.org/web/20030213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCabal%5D+%5BCoffers%5D) 
-
-60 Cards 
-
-##### Black (36)
-
-4 [Blood Pet](https://web.archive.org/web/20030213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlood%5D+%5BPet%5D) 4 [Headhunter](https://web.archive.org/web/20030213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHeadhunter%5D) 4 [Skinthinner](https://web.archive.org/web/20030213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkinthinner%5D) 4 [Aphetto Exterminator](https://web.archive.org/web/20030213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAphetto%5D+%5BExterminator%5D) 4 [Grinning Demon](https://web.archive.org/web/20030213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrinning%5D+%5BDemon%5D) 3 [Silent Specter](https://web.archive.org/web/20030213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSilent%5D+%5BSpecter%5D) 4 [Duress](https://web.archive.org/web/20030213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDuress%5D) 4 [Cabal Ritual](https://web.archive.org/web/20030213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCabal%5D+%5BRitual%5D) 3 [Dirge of Dread](https://web.archive.org/web/20030213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDirge%5D+%5Bof%5D+%5BDread%5D) 2 [Smother](https://web.archive.org/web/20030213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSmother%5D) 
-
-##### Colorless (24)
-
-21 [Swamp](https://web.archive.org/web/20030213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 3 [Cabal Coffers](https://web.archive.org/web/20030213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCabal%5D+%5BCoffers%5D) 
-
-60 Cards 
-
-##### 1 (8)
-
-4 [Blood Pet](https://web.archive.org/web/20030213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlood%5D+%5BPet%5D) 4 [Duress](https://web.archive.org/web/20030213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDuress%5D) 
-
-##### 2 (14)
-
-4 [Headhunter](https://web.archive.org/web/20030213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHeadhunter%5D) 4 [Skinthinner](https://web.archive.org/web/20030213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkinthinner%5D) 4 [Cabal Ritual](https://web.archive.org/web/20030213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCabal%5D+%5BRitual%5D) 2 [Smother](https://web.archive.org/web/20030213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSmother%5D) 
-
-##### 3 (7)
-
-4 [Aphetto Exterminator](https://web.archive.org/web/20030213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAphetto%5D+%5BExterminator%5D) 3 [Dirge of Dread](https://web.archive.org/web/20030213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDirge%5D+%5Bof%5D+%5BDread%5D) 
-
-##### 4 (4)
-
-4 [Grinning Demon](https://web.archive.org/web/20030213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrinning%5D+%5BDemon%5D) 
-
-##### 6 (3)
-
-3 [Silent Specter](https://web.archive.org/web/20030213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSilent%5D+%5BSpecter%5D) 
-
-36 Cards 
-
-##### Common (32)
-
-21 [Swamp](https://web.archive.org/web/20030213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 4 [Blood Pet](https://web.archive.org/web/20030213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlood%5D+%5BPet%5D) 4 [Skinthinner](https://web.archive.org/web/20030213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkinthinner%5D) 3 [Dirge of Dread](https://web.archive.org/web/20030213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDirge%5D+%5Bof%5D+%5BDread%5D) 
-
-##### Uncommon (21)
-
-3 [Cabal Coffers](https://web.archive.org/web/20030213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCabal%5D+%5BCoffers%5D) 4 [Headhunter](https://web.archive.org/web/20030213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHeadhunter%5D) 4 [Aphetto Exterminator](https://web.archive.org/web/20030213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAphetto%5D+%5BExterminator%5D) 4 [Duress](https://web.archive.org/web/20030213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDuress%5D) 4 [Cabal Ritual](https://web.archive.org/web/20030213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCabal%5D+%5BRitual%5D) 2 [Smother](https://web.archive.org/web/20030213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSmother%5D) 
-
-##### Rare (7)
-
-4 [Grinning Demon](https://web.archive.org/web/20030213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrinning%5D+%5BDemon%5D) 3 [Silent Specter](https://web.archive.org/web/20030213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSilent%5D+%5BSpecter%5D) 
-
-60 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-
-[Deal Another Hand](https://web.archive.org/web/20030213000000/https://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Cabal+Ritual)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Cabal+Ritual)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Cabal+Ritual)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-
-a:12:{i:0;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"21";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:5:"Swamp";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Cabal Coffers";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Blood Pet";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Headhunter";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Skinthinner";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Aphetto Exterminator";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Grinning Demon";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Silent Specter";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Duress";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Cabal Ritual";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Dirge of Dread";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:7:"Smother";s:22:"field\_card\_image\_front";a:0:{}}}} 
+<section class="archive-deck" data-deck id="from_the_shadows">
+<h2>From the Shadows</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (23)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlood%5D+%5BPet%5D">Blood Pet</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHeadhunter%5D">Headhunter</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkinthinner%5D">Skinthinner</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAphetto%5D+%5BExterminator%5D">Aphetto Exterminator</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrinning%5D+%5BDemon%5D">Grinning Demon</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSilent%5D+%5BSpecter%5D">Silent Specter</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (7)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDuress%5D">Duress</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDirge%5D+%5Bof%5D+%5BDread%5D">Dirge of Dread</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (6)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCabal%5D+%5BRitual%5D">Cabal Ritual</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSmother%5D">Smother</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (24)</h4>
+<ul>
+<li data-quantity="21"><span class="archive-deck-quantity">21</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D">Swamp</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCabal%5D+%5BCoffers%5D">Cabal Coffers</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 Unfortunately, these decks sacrifice a lot of speed for their surprise. They want to win through creatures, but they essentially have to cast them creatures twice if they want to gain the advantage of morphing. The bluffing part is great fun, but you might be dead before you can do anything which is, as we all know, less fun.
 
@@ -208,101 +163,44 @@ Along comes *Legions* and now the incentives start to look pretty attractive:
 
 [Primal Whisperer](https://web.archive.org/web/20030213000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Primal+Whisperer) is to morph decks what [Yavimaya Enchantress](https://web.archive.org/web/20030213000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Yavimaya+Enchantress) is to [Enchantress decks](/en/articles/houseofcards/2002/04-18-two-enchanting-sisters-and-you)--he (hopefully) gets really big as the game progresses. He is by far the least exciting new addition to the morph parade, but he fits into existing morph deck reasonably well. For example, if you can’t find your Ixidor, at least you have a backup plan for generating offense from the faceless 2/2s you may or may not be able to morph. Here’s a deck that hopefully illustrates this point...
 
-#### Lies & Whispers
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (31)
-
-4 [Wall of Deceit](https://web.archive.org/web/20030213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWall%5D+%5Bof%5D+%5BDeceit%5D) 4 [Willbender](https://web.archive.org/web/20030213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWillbender%5D) 4 [Echo Tracer](https://web.archive.org/web/20030213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEcho%5D+%5BTracer%5D) 4 [Nantuko Vigilante](https://web.archive.org/web/20030213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNantuko%5D+%5BVigilante%5D) 4 [Ixidor, Reality Sculptor](https://web.archive.org/web/20030213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIxidor,%5D+%5BReality%5D+%5BSculptor%5D) 4 [Primal Whisperer](https://web.archive.org/web/20030213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPrimal%5D+%5BWhisperer%5D) 3 [Hystrodon](https://web.archive.org/web/20030213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHystrodon%5D) 2 [Clone](https://web.archive.org/web/20030213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BClone%5D) 1 [Quicksilver Dragon](https://web.archive.org/web/20030213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BQuicksilver%5D+%5BDragon%5D) 1 [Krosan Cloudscraper](https://web.archive.org/web/20030213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKrosan%5D+%5BCloudscraper%5D) 
-
-##### Instant (3)
-
-3 [Chain of Vapor](https://web.archive.org/web/20030213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChain%5D+%5Bof%5D+%5BVapor%5D) 
-
-##### Land (26)
-
-14 [Island](https://web.archive.org/web/20030213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 12 [Forest](https://web.archive.org/web/20030213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 
-
-60 Cards 
-
-##### Blue (22)
-
-4 [Wall of Deceit](https://web.archive.org/web/20030213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWall%5D+%5Bof%5D+%5BDeceit%5D) 4 [Willbender](https://web.archive.org/web/20030213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWillbender%5D) 4 [Echo Tracer](https://web.archive.org/web/20030213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEcho%5D+%5BTracer%5D) 4 [Ixidor, Reality Sculptor](https://web.archive.org/web/20030213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIxidor,%5D+%5BReality%5D+%5BSculptor%5D) 2 [Clone](https://web.archive.org/web/20030213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BClone%5D) 1 [Quicksilver Dragon](https://web.archive.org/web/20030213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BQuicksilver%5D+%5BDragon%5D) 3 [Chain of Vapor](https://web.archive.org/web/20030213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChain%5D+%5Bof%5D+%5BVapor%5D) 
-
-##### Green (12)
-
-4 [Nantuko Vigilante](https://web.archive.org/web/20030213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNantuko%5D+%5BVigilante%5D) 4 [Primal Whisperer](https://web.archive.org/web/20030213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPrimal%5D+%5BWhisperer%5D) 3 [Hystrodon](https://web.archive.org/web/20030213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHystrodon%5D) 1 [Krosan Cloudscraper](https://web.archive.org/web/20030213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKrosan%5D+%5BCloudscraper%5D) 
-
-##### Colorless (26)
-
-14 [Island](https://web.archive.org/web/20030213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 12 [Forest](https://web.archive.org/web/20030213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 
-
-60 Cards 
-
-##### 1 (3)
-
-3 [Chain of Vapor](https://web.archive.org/web/20030213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChain%5D+%5Bof%5D+%5BVapor%5D) 
-
-##### 2 (8)
-
-4 [Wall of Deceit](https://web.archive.org/web/20030213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWall%5D+%5Bof%5D+%5BDeceit%5D) 4 [Willbender](https://web.archive.org/web/20030213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWillbender%5D) 
-
-##### 3 (4)
-
-4 [Echo Tracer](https://web.archive.org/web/20030213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEcho%5D+%5BTracer%5D) 
-
-##### 4 (6)
-
-4 [Nantuko Vigilante](https://web.archive.org/web/20030213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNantuko%5D+%5BVigilante%5D) 2 [Clone](https://web.archive.org/web/20030213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BClone%5D) 
-
-##### 5 (11)
-
-4 [Ixidor, Reality Sculptor](https://web.archive.org/web/20030213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIxidor,%5D+%5BReality%5D+%5BSculptor%5D) 4 [Primal Whisperer](https://web.archive.org/web/20030213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPrimal%5D+%5BWhisperer%5D) 3 [Hystrodon](https://web.archive.org/web/20030213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHystrodon%5D) 
-
-##### 6 (1)
-
-1 [Quicksilver Dragon](https://web.archive.org/web/20030213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BQuicksilver%5D+%5BDragon%5D) 
-
-##### 10 (1)
-
-1 [Krosan Cloudscraper](https://web.archive.org/web/20030213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKrosan%5D+%5BCloudscraper%5D) 
-
-34 Cards 
-
-##### Common (35)
-
-14 [Island](https://web.archive.org/web/20030213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 12 [Forest](https://web.archive.org/web/20030213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 4 [Echo Tracer](https://web.archive.org/web/20030213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEcho%5D+%5BTracer%5D) 4 [Nantuko Vigilante](https://web.archive.org/web/20030213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNantuko%5D+%5BVigilante%5D) 1 [Krosan Cloudscraper](https://web.archive.org/web/20030213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKrosan%5D+%5BCloudscraper%5D) 
-
-##### Uncommon (11)
-
-4 [Wall of Deceit](https://web.archive.org/web/20030213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWall%5D+%5Bof%5D+%5BDeceit%5D) 4 [Willbender](https://web.archive.org/web/20030213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWillbender%5D) 3 [Chain of Vapor](https://web.archive.org/web/20030213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChain%5D+%5Bof%5D+%5BVapor%5D) 
-
-##### Rare (14)
-
-4 [Ixidor, Reality Sculptor](https://web.archive.org/web/20030213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIxidor,%5D+%5BReality%5D+%5BSculptor%5D) 4 [Primal Whisperer](https://web.archive.org/web/20030213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPrimal%5D+%5BWhisperer%5D) 3 [Hystrodon](https://web.archive.org/web/20030213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHystrodon%5D) 2 [Clone](https://web.archive.org/web/20030213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BClone%5D) 1 [Quicksilver Dragon](https://web.archive.org/web/20030213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BQuicksilver%5D+%5BDragon%5D) 
-
-60 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-
-[Deal Another Hand](https://web.archive.org/web/20030213000000/https://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Hystrodon)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Echo+Tracer)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Chain+of+Vapor)
-
-a:13:{i:0;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"14";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Island";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"12";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Forest";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Wall of Deceit";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Willbender";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Echo Tracer";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Nantuko Vigilante";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:24:"Ixidor, Reality Sculptor";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Primal Whisperer";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Hystrodon";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:5:"Clone";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Quicksilver Dragon";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Krosan Cloudscraper";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Chain of Vapor";s:22:"field\_card\_image\_front";a:0:{}}}} 
+<section class="archive-deck" data-deck id="lies_amp_whispers">
+<h2>Lies &amp; Whispers</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (31)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWall%5D+%5Bof%5D+%5BDeceit%5D">Wall of Deceit</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWillbender%5D">Willbender</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEcho%5D+%5BTracer%5D">Echo Tracer</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNantuko%5D+%5BVigilante%5D">Nantuko Vigilante</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIxidor,%5D+%5BReality%5D+%5BSculptor%5D">Ixidor, Reality Sculptor</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPrimal%5D+%5BWhisperer%5D">Primal Whisperer</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHystrodon%5D">Hystrodon</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BClone%5D">Clone</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BQuicksilver%5D+%5BDragon%5D">Quicksilver Dragon</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKrosan%5D+%5BCloudscraper%5D">Krosan Cloudscraper</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (3)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChain%5D+%5Bof%5D+%5BVapor%5D">Chain of Vapor</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (26)</h4>
+<ul>
+<li data-quantity="14"><span class="archive-deck-quantity">14</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D">Island</a></li>
+<li data-quantity="12"><span class="archive-deck-quantity">12</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D">Forest</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 ### Master of the Veil and Weaver of Lies
 
@@ -314,101 +212,50 @@ As I said when [previewing Warbreak Trumpeter](/en/articles/houseofcards/2003/01
 
 Here is an expensive deck to build because of its high rare-count, but it sure is packed with morph-trigger tricks...
 
-#### Wiz-Bang
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (29)
-
-3 [Voidmage Apprentice](https://web.archive.org/web/20030213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVoidmage%5D+%5BApprentice%5D) 4 [Willbender](https://web.archive.org/web/20030213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWillbender%5D) 4 [Voidmage Prodigy](https://web.archive.org/web/20030213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVoidmage%5D+%5BProdigy%5D) 4 [Echo Tracer](https://web.archive.org/web/20030213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEcho%5D+%5BTracer%5D) 4 [Merchant of Secrets](https://web.archive.org/web/20030213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMerchant%5D+%5Bof%5D+%5BSecrets%5D) 3 [Master of the Veil](https://web.archive.org/web/20030213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMaster%5D+%5Bof%5D+%5Bthe%5D+%5BVeil%5D) 3 [Tribal Forcemage](https://web.archive.org/web/20030213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTribal%5D+%5BForcemage%5D) 2 [Ixidor, Reality Sculptor](https://web.archive.org/web/20030213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIxidor,%5D+%5BReality%5D+%5BSculptor%5D) 2 [Weaver of Lies](https://web.archive.org/web/20030213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWeaver%5D+%5Bof%5D+%5BLies%5D) 
-
-##### Instant (6)
-
-4 [Backslide](https://web.archive.org/web/20030213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBackslide%5D) 2 [Chain of Vapor](https://web.archive.org/web/20030213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChain%5D+%5Bof%5D+%5BVapor%5D) 
-
-##### Land (24)
-
-20 [Island](https://web.archive.org/web/20030213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 4 [Grand Coliseum](https://web.archive.org/web/20030213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrand%5D+%5BColiseum%5D) 
-
-##### Other (1)
-
-1 Arcanis the Ominipotent 
-
-60 Cards 
-
-##### Blue (32)
-
-3 [Voidmage Apprentice](https://web.archive.org/web/20030213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVoidmage%5D+%5BApprentice%5D) 4 [Willbender](https://web.archive.org/web/20030213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWillbender%5D) 4 [Voidmage Prodigy](https://web.archive.org/web/20030213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVoidmage%5D+%5BProdigy%5D) 4 [Echo Tracer](https://web.archive.org/web/20030213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEcho%5D+%5BTracer%5D) 4 [Merchant of Secrets](https://web.archive.org/web/20030213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMerchant%5D+%5Bof%5D+%5BSecrets%5D) 3 [Master of the Veil](https://web.archive.org/web/20030213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMaster%5D+%5Bof%5D+%5Bthe%5D+%5BVeil%5D) 2 [Ixidor, Reality Sculptor](https://web.archive.org/web/20030213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIxidor,%5D+%5BReality%5D+%5BSculptor%5D) 2 [Weaver of Lies](https://web.archive.org/web/20030213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWeaver%5D+%5Bof%5D+%5BLies%5D) 4 [Backslide](https://web.archive.org/web/20030213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBackslide%5D) 2 [Chain of Vapor](https://web.archive.org/web/20030213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChain%5D+%5Bof%5D+%5BVapor%5D) 
-
-##### Green (3)
-
-3 [Tribal Forcemage](https://web.archive.org/web/20030213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTribal%5D+%5BForcemage%5D) 
-
-##### Colorless (25)
-
-20 [Island](https://web.archive.org/web/20030213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 4 [Grand Coliseum](https://web.archive.org/web/20030213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrand%5D+%5BColiseum%5D) 1 Arcanis the Ominipotent 
-
-60 Cards 
-
-##### 1 (2)
-
-2 [Chain of Vapor](https://web.archive.org/web/20030213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChain%5D+%5Bof%5D+%5BVapor%5D) 
-
-##### 2 (18)
-
-3 [Voidmage Apprentice](https://web.archive.org/web/20030213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVoidmage%5D+%5BApprentice%5D) 4 [Willbender](https://web.archive.org/web/20030213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWillbender%5D) 4 [Voidmage Prodigy](https://web.archive.org/web/20030213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVoidmage%5D+%5BProdigy%5D) 3 [Tribal Forcemage](https://web.archive.org/web/20030213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTribal%5D+%5BForcemage%5D) 4 [Backslide](https://web.archive.org/web/20030213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBackslide%5D) 
-
-##### 3 (8)
-
-4 [Echo Tracer](https://web.archive.org/web/20030213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEcho%5D+%5BTracer%5D) 4 [Merchant of Secrets](https://web.archive.org/web/20030213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMerchant%5D+%5Bof%5D+%5BSecrets%5D) 
-
-##### 4 (3)
-
-3 [Master of the Veil](https://web.archive.org/web/20030213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMaster%5D+%5Bof%5D+%5Bthe%5D+%5BVeil%5D) 
-
-##### 5 (2)
-
-2 [Ixidor, Reality Sculptor](https://web.archive.org/web/20030213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIxidor,%5D+%5BReality%5D+%5BSculptor%5D) 
-
-##### 7 (2)
-
-2 [Weaver of Lies](https://web.archive.org/web/20030213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWeaver%5D+%5Bof%5D+%5BLies%5D) 
-
-35 Cards 
-
-##### Common (40)
-
-20 [Island](https://web.archive.org/web/20030213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 3 [Voidmage Apprentice](https://web.archive.org/web/20030213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVoidmage%5D+%5BApprentice%5D) 4 [Voidmage Prodigy](https://web.archive.org/web/20030213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVoidmage%5D+%5BProdigy%5D) 4 [Echo Tracer](https://web.archive.org/web/20030213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEcho%5D+%5BTracer%5D) 4 [Merchant of Secrets](https://web.archive.org/web/20030213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMerchant%5D+%5Bof%5D+%5BSecrets%5D) 1 Arcanis the Ominipotent 4 [Backslide](https://web.archive.org/web/20030213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBackslide%5D) 
-
-##### Uncommon (9)
-
-4 [Willbender](https://web.archive.org/web/20030213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWillbender%5D) 3 [Master of the Veil](https://web.archive.org/web/20030213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMaster%5D+%5Bof%5D+%5Bthe%5D+%5BVeil%5D) 2 [Chain of Vapor](https://web.archive.org/web/20030213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChain%5D+%5Bof%5D+%5BVapor%5D) 
-
-##### Rare (11)
-
-4 [Grand Coliseum](https://web.archive.org/web/20030213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrand%5D+%5BColiseum%5D) 3 [Tribal Forcemage](https://web.archive.org/web/20030213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTribal%5D+%5BForcemage%5D) 2 [Ixidor, Reality Sculptor](https://web.archive.org/web/20030213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIxidor,%5D+%5BReality%5D+%5BSculptor%5D) 2 [Weaver of Lies](https://web.archive.org/web/20030213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWeaver%5D+%5Bof%5D+%5BLies%5D) 
-
-60 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-
-[Deal Another Hand](https://web.archive.org/web/20030213000000/https://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Voidmage+Prodigy)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Chain+of+Vapor)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Grand+Coliseum)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Backslide)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Ixidor%2C+Reality+Sculptor)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Tribal+Forcemage)
-
-a:14:{i:0;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"20";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Island";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Grand Coliseum";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Voidmage Apprentice";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Willbender";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Voidmage Prodigy";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Echo Tracer";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Merchant of Secrets";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Master of the Veil";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Tribal Forcemage";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:24:"Ixidor, Reality Sculptor";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Weaver of Lies";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:5:"Other";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";N;s:22:"field\_card\_image\_front";N;}}i:12;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Backslide";s:22:"field\_card\_image\_front";a:0:{}}}i:13;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Chain of Vapor";s:22:"field\_card\_image\_front";a:0:{}}}} 
+<section class="archive-deck" data-deck id="wiz-bang">
+<h2>Wiz-Bang</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (29)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVoidmage%5D+%5BApprentice%5D">Voidmage Apprentice</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWillbender%5D">Willbender</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVoidmage%5D+%5BProdigy%5D">Voidmage Prodigy</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEcho%5D+%5BTracer%5D">Echo Tracer</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMerchant%5D+%5Bof%5D+%5BSecrets%5D">Merchant of Secrets</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMaster%5D+%5Bof%5D+%5Bthe%5D+%5BVeil%5D">Master of the Veil</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTribal%5D+%5BForcemage%5D">Tribal Forcemage</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIxidor,%5D+%5BReality%5D+%5BSculptor%5D">Ixidor, Reality Sculptor</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWeaver%5D+%5Bof%5D+%5BLies%5D">Weaver of Lies</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (6)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBackslide%5D">Backslide</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChain%5D+%5Bof%5D+%5BVapor%5D">Chain of Vapor</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (24)</h4>
+<ul>
+<li data-quantity="20"><span class="archive-deck-quantity">20</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D">Island</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrand%5D+%5BColiseum%5D">Grand Coliseum</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Other (1)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Arcanis+the+Ominipotent">Arcanis the Ominipotent</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 ### Planar Guide
 
@@ -432,101 +279,54 @@ In fact, [Dermoplasm](https://web.archive.org/web/20030213000000/http://gatherer
 
 Everything I have said about [Ixidor, Reality Sculptor](https://web.archive.org/web/20030213000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ixidor%2C+Reality+Sculptor) applies to [Skirk Alarmist](https://web.archive.org/web/20030213000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Skirk+Alarmist) except that the Alarmist is cheaper and isn’t a Legend. It isn’t blue, either, which means a really dedicated morph deck with the Alarmist in it is going to run the same too-reliant-on-a-single-card problem as Ixidor decks unless the deck dips into a second color (in particular, blue). Either that, or it needs a backup plan. An example backup plan is in the deck below, which can quickly become a threshold-Dragon deck.
 
-#### Dinner Bells
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (24)
-
-4 [Skirk Alarmist](https://web.archive.org/web/20030213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkirk%5D+%5BAlarmist%5D) 4 [Skirk Marauder](https://web.archive.org/web/20030213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkirk%5D+%5BMarauder%5D) 4 [Shaleskin Plower](https://web.archive.org/web/20030213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShaleskin%5D+%5BPlower%5D) 4 [Fledgling Dragon](https://web.archive.org/web/20030213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFledgling%5D+%5BDragon%5D) 4 [Imperial Hellkite](https://web.archive.org/web/20030213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BImperial%5D+%5BHellkite%5D) 3 [Snapping Thragg](https://web.archive.org/web/20030213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSnapping%5D+%5BThragg%5D) 1 [Rorix Bladewing](https://web.archive.org/web/20030213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRorix%5D+%5BBladewing%5D) 
-
-##### Sorcery (4)
-
-4 [Firebolt](https://web.archive.org/web/20030213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFirebolt%5D) 
-
-##### Instant (4)
-
-4 [Chain of Plasma](https://web.archive.org/web/20030213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChain%5D+%5Bof%5D+%5BPlasma%5D) 
-
-##### Artifact (4)
-
-4 [Fire Diamond](https://web.archive.org/web/20030213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFire%5D+%5BDiamond%5D) 
-
-##### Land (24)
-
-16 [Mountain](https://web.archive.org/web/20030213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 4 [Forgotten Cave](https://web.archive.org/web/20030213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForgotten%5D+%5BCave%5D) 4 [Barbarian Ring](https://web.archive.org/web/20030213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBarbarian%5D+%5BRing%5D) 
-
-60 Cards 
-
-##### Red (32)
-
-4 [Skirk Alarmist](https://web.archive.org/web/20030213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkirk%5D+%5BAlarmist%5D) 4 [Skirk Marauder](https://web.archive.org/web/20030213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkirk%5D+%5BMarauder%5D) 4 [Shaleskin Plower](https://web.archive.org/web/20030213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShaleskin%5D+%5BPlower%5D) 4 [Fledgling Dragon](https://web.archive.org/web/20030213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFledgling%5D+%5BDragon%5D) 4 [Imperial Hellkite](https://web.archive.org/web/20030213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BImperial%5D+%5BHellkite%5D) 3 [Snapping Thragg](https://web.archive.org/web/20030213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSnapping%5D+%5BThragg%5D) 1 [Rorix Bladewing](https://web.archive.org/web/20030213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRorix%5D+%5BBladewing%5D) 4 [Firebolt](https://web.archive.org/web/20030213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFirebolt%5D) 4 [Chain of Plasma](https://web.archive.org/web/20030213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChain%5D+%5Bof%5D+%5BPlasma%5D) 
-
-##### Colorless (28)
-
-16 [Mountain](https://web.archive.org/web/20030213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 4 [Forgotten Cave](https://web.archive.org/web/20030213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForgotten%5D+%5BCave%5D) 4 [Barbarian Ring](https://web.archive.org/web/20030213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBarbarian%5D+%5BRing%5D) 4 [Fire Diamond](https://web.archive.org/web/20030213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFire%5D+%5BDiamond%5D) 
-
-60 Cards 
-
-##### 1 (4)
-
-4 [Firebolt](https://web.archive.org/web/20030213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFirebolt%5D) 
-
-##### 2 (16)
-
-4 [Skirk Alarmist](https://web.archive.org/web/20030213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkirk%5D+%5BAlarmist%5D) 4 [Skirk Marauder](https://web.archive.org/web/20030213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkirk%5D+%5BMarauder%5D) 4 [Fire Diamond](https://web.archive.org/web/20030213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFire%5D+%5BDiamond%5D) 4 [Chain of Plasma](https://web.archive.org/web/20030213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChain%5D+%5Bof%5D+%5BPlasma%5D) 
-
-##### 4 (8)
-
-4 [Shaleskin Plower](https://web.archive.org/web/20030213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShaleskin%5D+%5BPlower%5D) 4 [Fledgling Dragon](https://web.archive.org/web/20030213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFledgling%5D+%5BDragon%5D) 
-
-##### 5 (3)
-
-3 [Snapping Thragg](https://web.archive.org/web/20030213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSnapping%5D+%5BThragg%5D) 
-
-##### 6 (1)
-
-1 [Rorix Bladewing](https://web.archive.org/web/20030213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRorix%5D+%5BBladewing%5D) 
-
-##### 7 (4)
-
-4 [Imperial Hellkite](https://web.archive.org/web/20030213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BImperial%5D+%5BHellkite%5D) 
-
-36 Cards 
-
-##### Common (28)
-
-16 [Mountain](https://web.archive.org/web/20030213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 4 [Forgotten Cave](https://web.archive.org/web/20030213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForgotten%5D+%5BCave%5D) 4 [Skirk Marauder](https://web.archive.org/web/20030213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkirk%5D+%5BMarauder%5D) 4 [Shaleskin Plower](https://web.archive.org/web/20030213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShaleskin%5D+%5BPlower%5D) 
-
-##### Uncommon (19)
-
-4 [Barbarian Ring](https://web.archive.org/web/20030213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBarbarian%5D+%5BRing%5D) 3 [Snapping Thragg](https://web.archive.org/web/20030213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSnapping%5D+%5BThragg%5D) 4 [Firebolt](https://web.archive.org/web/20030213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFirebolt%5D) 4 [Fire Diamond](https://web.archive.org/web/20030213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFire%5D+%5BDiamond%5D) 4 [Chain of Plasma](https://web.archive.org/web/20030213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChain%5D+%5Bof%5D+%5BPlasma%5D) 
-
-##### Rare (13)
-
-4 [Skirk Alarmist](https://web.archive.org/web/20030213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkirk%5D+%5BAlarmist%5D) 4 [Fledgling Dragon](https://web.archive.org/web/20030213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFledgling%5D+%5BDragon%5D) 4 [Imperial Hellkite](https://web.archive.org/web/20030213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BImperial%5D+%5BHellkite%5D) 1 [Rorix Bladewing](https://web.archive.org/web/20030213000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRorix%5D+%5BBladewing%5D) 
-
-60 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-
-[Deal Another Hand](https://web.archive.org/web/20030213000000/https://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Imperial+Hellkite)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Skirk+Marauder)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Imperial+Hellkite)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Chain+of+Plasma)
-
-a:13:{i:0;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"16";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Mountain";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Forgotten Cave";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Barbarian Ring";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Skirk Alarmist";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Skirk Marauder";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Shaleskin Plower";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Fledgling Dragon";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Imperial Hellkite";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Snapping Thragg";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Rorix Bladewing";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Firebolt";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Fire Diamond";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Chain of Plasma";s:22:"field\_card\_image\_front";a:0:{}}}} 
+<section class="archive-deck" data-deck id="dinner_bells">
+<h2>Dinner Bells</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (24)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkirk%5D+%5BAlarmist%5D">Skirk Alarmist</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkirk%5D+%5BMarauder%5D">Skirk Marauder</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShaleskin%5D+%5BPlower%5D">Shaleskin Plower</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFledgling%5D+%5BDragon%5D">Fledgling Dragon</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BImperial%5D+%5BHellkite%5D">Imperial Hellkite</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSnapping%5D+%5BThragg%5D">Snapping Thragg</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRorix%5D+%5BBladewing%5D">Rorix Bladewing</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFirebolt%5D">Firebolt</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChain%5D+%5Bof%5D+%5BPlasma%5D">Chain of Plasma</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFire%5D+%5BDiamond%5D">Fire Diamond</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (24)</h4>
+<ul>
+<li data-quantity="16"><span class="archive-deck-quantity">16</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D">Mountain</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForgotten%5D+%5BCave%5D">Forgotten Cave</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBarbarian%5D+%5BRing%5D">Barbarian Ring</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 Hopefully today has tickled your brain a little about the possibilities surrounding morph-based decks. Thanks to *Legions*, now every color--even black because of [Faceless Butcher](https://web.archive.org/web/20030213000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Faceless+Butcher)--can play around with gargantuan morph cards and morph-trigger effects. Play around with the options and see what you can create. Pretty soon, maybe you can even earn the impressive nickname “Sir Morph-A-Lot,” “Flipper,” or “Trigger Happy” amongst your group of friends.
 

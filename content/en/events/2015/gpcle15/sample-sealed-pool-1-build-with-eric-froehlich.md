@@ -63,111 +63,66 @@ If you haven’t taken the chance to look over the options this sample *Fate Ref
 
 This where I took my chance to defeat fellow coverage writer Jacob Van Lunen:
 
-#### Sample Sealed Pool #1 – Adam Styborski – Temur
-
-##### 
-
- ![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (17)
-
-1 [Jeskai Windscout](https://web.archive.org/web/20150314000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJeskai%5D+%5BWindscout%5D) 2 [Whisperer of the Wilds](https://web.archive.org/web/20150314000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWhisperer%5D+%5Bof%5D+%5Bthe%5D+%5BWilds%5D) 1 [Whisperwood Elemental](https://web.archive.org/web/20150314000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWhisperwood%5D+%5BElemental%5D) 1 [Hooting Mandrills](https://web.archive.org/web/20150314000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHooting%5D+%5BMandrills%5D) 1 [Summit Prowler](https://web.archive.org/web/20150314000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSummit%5D+%5BProwler%5D) 1 [Destructor Dragon](https://web.archive.org/web/20150314000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDestructor%5D+%5BDragon%5D) 1 [Surrak Dragonclaw](https://web.archive.org/web/20150314000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSurrak%5D+%5BDragonclaw%5D) 1 [Frontier Mastodon](https://web.archive.org/web/20150314000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFrontier%5D+%5BMastodon%5D) 1 [Dragon-Style Twins](https://web.archive.org/web/20150314000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDragon-Style%5D+%5BTwins%5D) 1 [Mardu Scout](https://web.archive.org/web/20150314000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMardu%5D+%5BScout%5D) 2 [Gore Swine](https://web.archive.org/web/20150314000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGore%5D+%5BSwine%5D) 1 [Lotus Path Djinn](https://web.archive.org/web/20150314000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLotus%5D+%5BPath%5D+%5BDjinn%5D) 1 [Humble Defector](https://web.archive.org/web/20150314000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHumble%5D+%5BDefector%5D) 1 [Flamerush Rider](https://web.archive.org/web/20150314000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlamerush%5D+%5BRider%5D) 1 [Vaultbreaker](https://web.archive.org/web/20150314000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVaultbreaker%5D) 
-
-##### Sorcery (1)
-
-1 [Pyrotechnics](https://web.archive.org/web/20150314000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPyrotechnics%5D) 
-
-##### Instant (3)
-
-1 [Enhanced Awareness](https://web.archive.org/web/20150314000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEnhanced%5D+%5BAwareness%5D) 1 [Become Immense](https://web.archive.org/web/20150314000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBecome%5D+%5BImmense%5D) 1 [Reality Shift](https://web.archive.org/web/20150314000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReality%5D+%5BShift%5D) 
-
-##### Enchantment (1)
-
-1 [Outpost Siege](https://web.archive.org/web/20150314000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOutpost%5D+%5BSiege%5D) 
-
-##### Land (18)
-
-2 [Swiftwater Cliffs](https://web.archive.org/web/20150314000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwiftwater%5D+%5BCliffs%5D) 1 [Rugged Highlands](https://web.archive.org/web/20150314000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRugged%5D+%5BHighlands%5D) 5 [Mountain](https://web.archive.org/web/20150314000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 7 [Forest](https://web.archive.org/web/20150314000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 3 [Island](https://web.archive.org/web/20150314000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 
-
-40 Cards 
-
-##### Blue (4)
-
-1 [Jeskai Windscout](https://web.archive.org/web/20150314000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJeskai%5D+%5BWindscout%5D) 1 [Enhanced Awareness](https://web.archive.org/web/20150314000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEnhanced%5D+%5BAwareness%5D) 1 [Reality Shift](https://web.archive.org/web/20150314000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReality%5D+%5BShift%5D) 1 [Lotus Path Djinn](https://web.archive.org/web/20150314000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLotus%5D+%5BPath%5D+%5BDjinn%5D) 
-
-##### Red (10)
-
-1 [Summit Prowler](https://web.archive.org/web/20150314000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSummit%5D+%5BProwler%5D) 1 [Dragon-Style Twins](https://web.archive.org/web/20150314000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDragon-Style%5D+%5BTwins%5D) 1 [Mardu Scout](https://web.archive.org/web/20150314000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMardu%5D+%5BScout%5D) 2 [Gore Swine](https://web.archive.org/web/20150314000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGore%5D+%5BSwine%5D) 1 [Humble Defector](https://web.archive.org/web/20150314000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHumble%5D+%5BDefector%5D) 1 [Flamerush Rider](https://web.archive.org/web/20150314000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlamerush%5D+%5BRider%5D) 1 [Vaultbreaker](https://web.archive.org/web/20150314000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVaultbreaker%5D) 1 [Pyrotechnics](https://web.archive.org/web/20150314000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPyrotechnics%5D) 1 [Outpost Siege](https://web.archive.org/web/20150314000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOutpost%5D+%5BSiege%5D) 
-
-##### Green (7)
-
-2 [Whisperer of the Wilds](https://web.archive.org/web/20150314000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWhisperer%5D+%5Bof%5D+%5Bthe%5D+%5BWilds%5D) 1 [Whisperwood Elemental](https://web.archive.org/web/20150314000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWhisperwood%5D+%5BElemental%5D) 1 [Hooting Mandrills](https://web.archive.org/web/20150314000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHooting%5D+%5BMandrills%5D) 1 [Destructor Dragon](https://web.archive.org/web/20150314000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDestructor%5D+%5BDragon%5D) 1 [Frontier Mastodon](https://web.archive.org/web/20150314000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFrontier%5D+%5BMastodon%5D) 1 [Become Immense](https://web.archive.org/web/20150314000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBecome%5D+%5BImmense%5D) 
-
-##### Multi colored (1)
-
-1 [Surrak Dragonclaw](https://web.archive.org/web/20150314000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSurrak%5D+%5BDragonclaw%5D) 
-
-##### Colorless (18)
-
-2 [Swiftwater Cliffs](https://web.archive.org/web/20150314000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwiftwater%5D+%5BCliffs%5D) 1 [Rugged Highlands](https://web.archive.org/web/20150314000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRugged%5D+%5BHighlands%5D) 5 [Mountain](https://web.archive.org/web/20150314000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 7 [Forest](https://web.archive.org/web/20150314000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 3 [Island](https://web.archive.org/web/20150314000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 
-
-40 Cards 
-
-##### 2 (5)
-
-2 [Whisperer of the Wilds](https://web.archive.org/web/20150314000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWhisperer%5D+%5Bof%5D+%5Bthe%5D+%5BWilds%5D) 1 [Reality Shift](https://web.archive.org/web/20150314000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReality%5D+%5BShift%5D) 1 [Mardu Scout](https://web.archive.org/web/20150314000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMardu%5D+%5BScout%5D) 1 [Humble Defector](https://web.archive.org/web/20150314000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHumble%5D+%5BDefector%5D) 
-
-##### 3 (4)
-
-1 [Jeskai Windscout](https://web.archive.org/web/20150314000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJeskai%5D+%5BWindscout%5D) 1 [Frontier Mastodon](https://web.archive.org/web/20150314000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFrontier%5D+%5BMastodon%5D) 2 [Gore Swine](https://web.archive.org/web/20150314000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGore%5D+%5BSwine%5D) 
-
-##### 4 (4)
-
-1 [Summit Prowler](https://web.archive.org/web/20150314000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSummit%5D+%5BProwler%5D) 1 [Lotus Path Djinn](https://web.archive.org/web/20150314000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLotus%5D+%5BPath%5D+%5BDjinn%5D) 1 [Vaultbreaker](https://web.archive.org/web/20150314000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVaultbreaker%5D) 1 [Outpost Siege](https://web.archive.org/web/20150314000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOutpost%5D+%5BSiege%5D) 
-
-##### 5 (6)
-
-1 [Whisperwood Elemental](https://web.archive.org/web/20150314000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWhisperwood%5D+%5BElemental%5D) 1 [Enhanced Awareness](https://web.archive.org/web/20150314000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEnhanced%5D+%5BAwareness%5D) 1 [Surrak Dragonclaw](https://web.archive.org/web/20150314000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSurrak%5D+%5BDragonclaw%5D) 1 [Dragon-Style Twins](https://web.archive.org/web/20150314000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDragon-Style%5D+%5BTwins%5D) 1 [Flamerush Rider](https://web.archive.org/web/20150314000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlamerush%5D+%5BRider%5D) 1 [Pyrotechnics](https://web.archive.org/web/20150314000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPyrotechnics%5D) 
-
-##### 6 (3)
-
-1 [Hooting Mandrills](https://web.archive.org/web/20150314000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHooting%5D+%5BMandrills%5D) 1 [Destructor Dragon](https://web.archive.org/web/20150314000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDestructor%5D+%5BDragon%5D) 1 [Become Immense](https://web.archive.org/web/20150314000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBecome%5D+%5BImmense%5D) 
-
-22 Cards 
-
-##### Common (29)
-
-1 [Jeskai Windscout](https://web.archive.org/web/20150314000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJeskai%5D+%5BWindscout%5D) 2 [Whisperer of the Wilds](https://web.archive.org/web/20150314000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWhisperer%5D+%5Bof%5D+%5Bthe%5D+%5BWilds%5D) 1 [Hooting Mandrills](https://web.archive.org/web/20150314000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHooting%5D+%5BMandrills%5D) 1 [Summit Prowler](https://web.archive.org/web/20150314000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSummit%5D+%5BProwler%5D) 1 [Enhanced Awareness](https://web.archive.org/web/20150314000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEnhanced%5D+%5BAwareness%5D) 1 [Frontier Mastodon](https://web.archive.org/web/20150314000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFrontier%5D+%5BMastodon%5D) 1 [Mardu Scout](https://web.archive.org/web/20150314000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMardu%5D+%5BScout%5D) 2 [Gore Swine](https://web.archive.org/web/20150314000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGore%5D+%5BSwine%5D) 1 [Lotus Path Djinn](https://web.archive.org/web/20150314000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLotus%5D+%5BPath%5D+%5BDjinn%5D) 2 [Swiftwater Cliffs](https://web.archive.org/web/20150314000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwiftwater%5D+%5BCliffs%5D) 1 [Rugged Highlands](https://web.archive.org/web/20150314000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRugged%5D+%5BHighlands%5D) 5 [Mountain](https://web.archive.org/web/20150314000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 7 [Forest](https://web.archive.org/web/20150314000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 3 [Island](https://web.archive.org/web/20150314000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 
-
-##### Uncommon (6)
-
-1 [Destructor Dragon](https://web.archive.org/web/20150314000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDestructor%5D+%5BDragon%5D) 1 [Become Immense](https://web.archive.org/web/20150314000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBecome%5D+%5BImmense%5D) 1 [Reality Shift](https://web.archive.org/web/20150314000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReality%5D+%5BShift%5D) 1 [Humble Defector](https://web.archive.org/web/20150314000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHumble%5D+%5BDefector%5D) 1 [Vaultbreaker](https://web.archive.org/web/20150314000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVaultbreaker%5D) 1 [Pyrotechnics](https://web.archive.org/web/20150314000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPyrotechnics%5D) 
-
-##### Rare (3)
-
-1 [Dragon-Style Twins](https://web.archive.org/web/20150314000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDragon-Style%5D+%5BTwins%5D) 1 [Flamerush Rider](https://web.archive.org/web/20150314000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlamerush%5D+%5BRider%5D) 1 [Outpost Siege](https://web.archive.org/web/20150314000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOutpost%5D+%5BSiege%5D) 
-
-##### Mythic (2)
-
-1 [Whisperwood Elemental](https://web.archive.org/web/20150314000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWhisperwood%5D+%5BElemental%5D) 1 [Surrak Dragonclaw](https://web.archive.org/web/20150314000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSurrak%5D+%5BDragonclaw%5D) 
-
-40 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Jeskai+Windscout)
-
-[Deal Another Hand](https://web.archive.org/web/20150314000000/http://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Destructor+Dragon)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Summit+Prowler)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Flamerush+Rider)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
+<section class="archive-deck" data-deck id="sample_sealed_pool___adam_styborski__temur">
+<h2>Sample Sealed Pool #1 – Adam Styborski – Temur</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (40)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (17)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJeskai%5D+%5BWindscout%5D">Jeskai Windscout</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWhisperer%5D+%5Bof%5D+%5Bthe%5D+%5BWilds%5D">Whisperer of the Wilds</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWhisperwood%5D+%5BElemental%5D">Whisperwood Elemental</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHooting%5D+%5BMandrills%5D">Hooting Mandrills</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSummit%5D+%5BProwler%5D">Summit Prowler</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDestructor%5D+%5BDragon%5D">Destructor Dragon</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSurrak%5D+%5BDragonclaw%5D">Surrak Dragonclaw</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFrontier%5D+%5BMastodon%5D">Frontier Mastodon</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDragon-Style%5D+%5BTwins%5D">Dragon-Style Twins</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMardu%5D+%5BScout%5D">Mardu Scout</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGore%5D+%5BSwine%5D">Gore Swine</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLotus%5D+%5BPath%5D+%5BDjinn%5D">Lotus Path Djinn</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHumble%5D+%5BDefector%5D">Humble Defector</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlamerush%5D+%5BRider%5D">Flamerush Rider</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVaultbreaker%5D">Vaultbreaker</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (1)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPyrotechnics%5D">Pyrotechnics</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (3)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEnhanced%5D+%5BAwareness%5D">Enhanced Awareness</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBecome%5D+%5BImmense%5D">Become Immense</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReality%5D+%5BShift%5D">Reality Shift</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (1)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOutpost%5D+%5BSiege%5D">Outpost Siege</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (18)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwiftwater%5D+%5BCliffs%5D">Swiftwater Cliffs</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRugged%5D+%5BHighlands%5D">Rugged Highlands</a></li>
+<li data-quantity="5"><span class="archive-deck-quantity">5</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D">Mountain</a></li>
+<li data-quantity="7"><span class="archive-deck-quantity">7</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D">Forest</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D">Island</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 With solid fixing making a blue splash into red-green easy, I went with the obvious play to jamming the most powerful card I could. With Siege Outpost to set up “drawing” two cards every turn, [Dragon-Style Twins](https://web.archive.org/web/20150314000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dragon-Style+Twins) and [Whisperwood Elemental](https://web.archive.org/web/20150314000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Whisperwood+Elemental) as “must-answer” threats, and a tricky Surrak Dragoncaller and [Flamerush Rider](https://web.archive.org/web/20150314000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Flamerush+Rider) to surprise opponents with it felt right.
 
@@ -184,111 +139,65 @@ The question as I was left asking myself was “Was this a fluke, or did things 
 
 “White is looks unplayable, but there’s a Duneblast.” Froehlich began. His piles moves in similar ways, setting aside colors like white and black and looking through red and green carefully. “Red is the deepest and strongest color: theres rares, and pretty close to the best uncommon in the set. Green helps to cast these five-drops.”
 
-#### Sample Sealed Pool #1 – Eric Froehlich – Temur
-
-##### 
-
- ![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (16)
-
-2 [Hooting Mandrills](https://web.archive.org/web/20150314000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHooting%5D+%5BMandrills%5D) 1 [Whisperwood Elemental](https://web.archive.org/web/20150314000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWhisperwood%5D+%5BElemental%5D) 1 [Kin-Tree Warden](https://web.archive.org/web/20150314000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKin-Tree%5D+%5BWarden%5D) 1 [Frontier Mastodon](https://web.archive.org/web/20150314000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFrontier%5D+%5BMastodon%5D) 2 [Whisperer of the Wilds](https://web.archive.org/web/20150314000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWhisperer%5D+%5Bof%5D+%5Bthe%5D+%5BWilds%5D) 1 [Surrak Dragonclaw](https://web.archive.org/web/20150314000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSurrak%5D+%5BDragonclaw%5D) 1 [Dragon-Style Twins](https://web.archive.org/web/20150314000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDragon-Style%5D+%5BTwins%5D) 1 [Flamerush Rider](https://web.archive.org/web/20150314000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlamerush%5D+%5BRider%5D) 1 [Summit Prowler](https://web.archive.org/web/20150314000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSummit%5D+%5BProwler%5D) 1 [Humble Defector](https://web.archive.org/web/20150314000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHumble%5D+%5BDefector%5D) 1 [Mardu Scout](https://web.archive.org/web/20150314000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMardu%5D+%5BScout%5D) 2 [Gore Swine](https://web.archive.org/web/20150314000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGore%5D+%5BSwine%5D) 1 [Vaultbreaker](https://web.archive.org/web/20150314000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVaultbreaker%5D) 
-
-##### Sorcery (2)
-
-1 [Arrow Storm](https://web.archive.org/web/20150314000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArrow%5D+%5BStorm%5D) 1 [Pyrotechnics](https://web.archive.org/web/20150314000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPyrotechnics%5D) 
-
-##### Instant (3)
-
-1 [Become Immense](https://web.archive.org/web/20150314000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBecome%5D+%5BImmense%5D) 1 [Return to the Earth](https://web.archive.org/web/20150314000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReturn%5D+%5Bto%5D+%5Bthe%5D+%5BEarth%5D) 1 [Burn Away](https://web.archive.org/web/20150314000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBurn%5D+%5BAway%5D) 
-
-##### Enchantment (1)
-
-1 [Outpost Siege](https://web.archive.org/web/20150314000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOutpost%5D+%5BSiege%5D) 
-
-##### Land (18)
-
-8 [Forest](https://web.archive.org/web/20150314000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 6 [Mountain](https://web.archive.org/web/20150314000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 1 [Island](https://web.archive.org/web/20150314000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 1 [Rugged Highlands](https://web.archive.org/web/20150314000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRugged%5D+%5BHighlands%5D) 2 [Swiftwater Cliffs](https://web.archive.org/web/20150314000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwiftwater%5D+%5BCliffs%5D) 
-
-40 Cards 
-
-##### Red (12)
-
-1 [Dragon-Style Twins](https://web.archive.org/web/20150314000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDragon-Style%5D+%5BTwins%5D) 1 [Outpost Siege](https://web.archive.org/web/20150314000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOutpost%5D+%5BSiege%5D) 1 [Arrow Storm](https://web.archive.org/web/20150314000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArrow%5D+%5BStorm%5D) 1 [Burn Away](https://web.archive.org/web/20150314000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBurn%5D+%5BAway%5D) 1 [Pyrotechnics](https://web.archive.org/web/20150314000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPyrotechnics%5D) 1 [Flamerush Rider](https://web.archive.org/web/20150314000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlamerush%5D+%5BRider%5D) 1 [Summit Prowler](https://web.archive.org/web/20150314000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSummit%5D+%5BProwler%5D) 1 [Humble Defector](https://web.archive.org/web/20150314000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHumble%5D+%5BDefector%5D) 1 [Mardu Scout](https://web.archive.org/web/20150314000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMardu%5D+%5BScout%5D) 2 [Gore Swine](https://web.archive.org/web/20150314000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGore%5D+%5BSwine%5D) 1 [Vaultbreaker](https://web.archive.org/web/20150314000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVaultbreaker%5D) 
-
-##### Green (9)
-
-2 [Hooting Mandrills](https://web.archive.org/web/20150314000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHooting%5D+%5BMandrills%5D) 1 [Whisperwood Elemental](https://web.archive.org/web/20150314000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWhisperwood%5D+%5BElemental%5D) 1 [Become Immense](https://web.archive.org/web/20150314000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBecome%5D+%5BImmense%5D) 1 [Return to the Earth](https://web.archive.org/web/20150314000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReturn%5D+%5Bto%5D+%5Bthe%5D+%5BEarth%5D) 1 [Kin-Tree Warden](https://web.archive.org/web/20150314000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKin-Tree%5D+%5BWarden%5D) 1 [Frontier Mastodon](https://web.archive.org/web/20150314000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFrontier%5D+%5BMastodon%5D) 2 [Whisperer of the Wilds](https://web.archive.org/web/20150314000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWhisperer%5D+%5Bof%5D+%5Bthe%5D+%5BWilds%5D) 
-
-##### Multi colored (1)
-
-1 [Surrak Dragonclaw](https://web.archive.org/web/20150314000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSurrak%5D+%5BDragonclaw%5D) 
-
-##### Colorless (18)
-
-8 [Forest](https://web.archive.org/web/20150314000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 6 [Mountain](https://web.archive.org/web/20150314000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 1 [Island](https://web.archive.org/web/20150314000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 1 [Rugged Highlands](https://web.archive.org/web/20150314000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRugged%5D+%5BHighlands%5D) 2 [Swiftwater Cliffs](https://web.archive.org/web/20150314000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwiftwater%5D+%5BCliffs%5D) 
-
-40 Cards 
-
-##### 1 (1)
-
-1 [Kin-Tree Warden](https://web.archive.org/web/20150314000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKin-Tree%5D+%5BWarden%5D) 
-
-##### 2 (4)
-
-2 [Whisperer of the Wilds](https://web.archive.org/web/20150314000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWhisperer%5D+%5Bof%5D+%5Bthe%5D+%5BWilds%5D) 1 [Humble Defector](https://web.archive.org/web/20150314000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHumble%5D+%5BDefector%5D) 1 [Mardu Scout](https://web.archive.org/web/20150314000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMardu%5D+%5BScout%5D) 
-
-##### 3 (3)
-
-1 [Frontier Mastodon](https://web.archive.org/web/20150314000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFrontier%5D+%5BMastodon%5D) 2 [Gore Swine](https://web.archive.org/web/20150314000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGore%5D+%5BSwine%5D) 
-
-##### 4 (4)
-
-1 [Return to the Earth](https://web.archive.org/web/20150314000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReturn%5D+%5Bto%5D+%5Bthe%5D+%5BEarth%5D) 1 [Outpost Siege](https://web.archive.org/web/20150314000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOutpost%5D+%5BSiege%5D) 1 [Summit Prowler](https://web.archive.org/web/20150314000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSummit%5D+%5BProwler%5D) 1 [Vaultbreaker](https://web.archive.org/web/20150314000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVaultbreaker%5D) 
-
-##### 5 (7)
-
-1 [Whisperwood Elemental](https://web.archive.org/web/20150314000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWhisperwood%5D+%5BElemental%5D) 1 [Surrak Dragonclaw](https://web.archive.org/web/20150314000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSurrak%5D+%5BDragonclaw%5D) 1 [Dragon-Style Twins](https://web.archive.org/web/20150314000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDragon-Style%5D+%5BTwins%5D) 1 [Arrow Storm](https://web.archive.org/web/20150314000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArrow%5D+%5BStorm%5D) 1 [Burn Away](https://web.archive.org/web/20150314000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBurn%5D+%5BAway%5D) 1 [Pyrotechnics](https://web.archive.org/web/20150314000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPyrotechnics%5D) 1 [Flamerush Rider](https://web.archive.org/web/20150314000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlamerush%5D+%5BRider%5D) 
-
-##### 6 (3)
-
-2 [Hooting Mandrills](https://web.archive.org/web/20150314000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHooting%5D+%5BMandrills%5D) 1 [Become Immense](https://web.archive.org/web/20150314000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBecome%5D+%5BImmense%5D) 
-
-22 Cards 
-
-##### Common (30)
-
-8 [Forest](https://web.archive.org/web/20150314000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 6 [Mountain](https://web.archive.org/web/20150314000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 1 [Island](https://web.archive.org/web/20150314000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 1 [Rugged Highlands](https://web.archive.org/web/20150314000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRugged%5D+%5BHighlands%5D) 2 [Swiftwater Cliffs](https://web.archive.org/web/20150314000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwiftwater%5D+%5BCliffs%5D) 2 [Hooting Mandrills](https://web.archive.org/web/20150314000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHooting%5D+%5BMandrills%5D) 1 [Return to the Earth](https://web.archive.org/web/20150314000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReturn%5D+%5Bto%5D+%5Bthe%5D+%5BEarth%5D) 1 [Kin-Tree Warden](https://web.archive.org/web/20150314000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKin-Tree%5D+%5BWarden%5D) 1 [Frontier Mastodon](https://web.archive.org/web/20150314000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFrontier%5D+%5BMastodon%5D) 2 [Whisperer of the Wilds](https://web.archive.org/web/20150314000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWhisperer%5D+%5Bof%5D+%5Bthe%5D+%5BWilds%5D) 1 [Arrow Storm](https://web.archive.org/web/20150314000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArrow%5D+%5BStorm%5D) 1 [Summit Prowler](https://web.archive.org/web/20150314000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSummit%5D+%5BProwler%5D) 1 [Mardu Scout](https://web.archive.org/web/20150314000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMardu%5D+%5BScout%5D) 2 [Gore Swine](https://web.archive.org/web/20150314000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGore%5D+%5BSwine%5D) 
-
-##### Uncommon (5)
-
-1 [Become Immense](https://web.archive.org/web/20150314000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBecome%5D+%5BImmense%5D) 1 [Burn Away](https://web.archive.org/web/20150314000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBurn%5D+%5BAway%5D) 1 [Pyrotechnics](https://web.archive.org/web/20150314000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPyrotechnics%5D) 1 [Humble Defector](https://web.archive.org/web/20150314000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHumble%5D+%5BDefector%5D) 1 [Vaultbreaker](https://web.archive.org/web/20150314000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVaultbreaker%5D) 
-
-##### Rare (3)
-
-1 [Dragon-Style Twins](https://web.archive.org/web/20150314000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDragon-Style%5D+%5BTwins%5D) 1 [Outpost Siege](https://web.archive.org/web/20150314000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOutpost%5D+%5BSiege%5D) 1 [Flamerush Rider](https://web.archive.org/web/20150314000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlamerush%5D+%5BRider%5D) 
-
-##### Mythic (2)
-
-1 [Whisperwood Elemental](https://web.archive.org/web/20150314000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWhisperwood%5D+%5BElemental%5D) 1 [Surrak Dragonclaw](https://web.archive.org/web/20150314000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSurrak%5D+%5BDragonclaw%5D) 
-
-40 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-
-[Deal Another Hand](https://web.archive.org/web/20150314000000/http://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Whisperer+of+the+Wilds)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swiftwater+Cliffs)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Gore+Swine)
+<section class="archive-deck" data-deck id="sample_sealed_pool___eric_froehlich__temur">
+<h2>Sample Sealed Pool #1 – Eric Froehlich – Temur</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (40)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (16)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHooting%5D+%5BMandrills%5D">Hooting Mandrills</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWhisperwood%5D+%5BElemental%5D">Whisperwood Elemental</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKin-Tree%5D+%5BWarden%5D">Kin-Tree Warden</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFrontier%5D+%5BMastodon%5D">Frontier Mastodon</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWhisperer%5D+%5Bof%5D+%5Bthe%5D+%5BWilds%5D">Whisperer of the Wilds</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSurrak%5D+%5BDragonclaw%5D">Surrak Dragonclaw</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDragon-Style%5D+%5BTwins%5D">Dragon-Style Twins</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlamerush%5D+%5BRider%5D">Flamerush Rider</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSummit%5D+%5BProwler%5D">Summit Prowler</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHumble%5D+%5BDefector%5D">Humble Defector</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMardu%5D+%5BScout%5D">Mardu Scout</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGore%5D+%5BSwine%5D">Gore Swine</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVaultbreaker%5D">Vaultbreaker</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (2)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArrow%5D+%5BStorm%5D">Arrow Storm</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPyrotechnics%5D">Pyrotechnics</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (3)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBecome%5D+%5BImmense%5D">Become Immense</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReturn%5D+%5Bto%5D+%5Bthe%5D+%5BEarth%5D">Return to the Earth</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBurn%5D+%5BAway%5D">Burn Away</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (1)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOutpost%5D+%5BSiege%5D">Outpost Siege</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (18)</h4>
+<ul>
+<li data-quantity="8"><span class="archive-deck-quantity">8</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D">Forest</a></li>
+<li data-quantity="6"><span class="archive-deck-quantity">6</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D">Mountain</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D">Island</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRugged%5D+%5BHighlands%5D">Rugged Highlands</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwiftwater%5D+%5BCliffs%5D">Swiftwater Cliffs</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 It didn’t take long before a familiar-yet-different deck took shape:
 

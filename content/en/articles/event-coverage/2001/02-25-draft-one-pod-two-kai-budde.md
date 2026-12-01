@@ -77,106 +77,63 @@ He also added a Phyrexian Bloodstock and a Sinister Strength to his deck, but mo
 
 Kai's decklist:
 
-#### Kai Budde
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (14)
-
-1 [Ancient Kavu](https://web.archive.org/web/20010225000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAncient%5D+%5BKavu%5D) 1 [Duskwalker](https://web.archive.org/web/20010225000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDuskwalker%5D) 2 [Hooded Kavu](https://web.archive.org/web/20010225000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHooded%5D+%5BKavu%5D) 2 [Kavu Aggressor](https://web.archive.org/web/20010225000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKavu%5D+%5BAggressor%5D) 1 [Phyrexian Bloodstock](https://web.archive.org/web/20010225000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPhyrexian%5D+%5BBloodstock%5D) 1 [Rage Weaver](https://web.archive.org/web/20010225000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRage%5D+%5BWeaver%5D) 1 [Rogue Kavu](https://web.archive.org/web/20010225000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRogue%5D+%5BKavu%5D) 1 [Shivan Zombie](https://web.archive.org/web/20010225000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShivan%5D+%5BZombie%5D) 1 [Sparring Golem](https://web.archive.org/web/20010225000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSparring%5D+%5BGolem%5D) 1 [Vicious Kavu](https://web.archive.org/web/20010225000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVicious%5D+%5BKavu%5D) 2 [Mire Kavu](https://web.archive.org/web/20010225000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMire%5D+%5BKavu%5D) 
-
-##### Sorcery (2)
-
-1 [Hypnotic Cloud](https://web.archive.org/web/20010225000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHypnotic%5D+%5BCloud%5D) 1 [Tribal Flames](https://web.archive.org/web/20010225000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTribal%5D+%5BFlames%5D) 
-
-##### Instant (2)
-
-1 [Scorching Lava](https://web.archive.org/web/20010225000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScorching%5D+%5BLava%5D) 1 [Zap](https://web.archive.org/web/20010225000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BZap%5D) 
-
-##### Enchantment (3)
-
-1 [Sinister Strength](https://web.archive.org/web/20010225000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSinister%5D+%5BStrength%5D) 2 [Yawgmoth's Agenda](https://web.archive.org/web/20010225000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BYawgmoth%5D+%5BAgenda%5D) 
-
-##### Land (18)
-
-10 [Mountain](https://web.archive.org/web/20010225000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 8 [Swamp](https://web.archive.org/web/20010225000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 
-
-##### Other (1)
-
-1 Spite / Malice 
-
-40 Cards 
-
-##### Black (6)
-
-1 [Duskwalker](https://web.archive.org/web/20010225000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDuskwalker%5D) 1 [Phyrexian Bloodstock](https://web.archive.org/web/20010225000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPhyrexian%5D+%5BBloodstock%5D) 1 [Hypnotic Cloud](https://web.archive.org/web/20010225000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHypnotic%5D+%5BCloud%5D) 1 [Sinister Strength](https://web.archive.org/web/20010225000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSinister%5D+%5BStrength%5D) 2 [Yawgmoth's Agenda](https://web.archive.org/web/20010225000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BYawgmoth%5D+%5BAgenda%5D) 
-
-##### Red (12)
-
-1 [Ancient Kavu](https://web.archive.org/web/20010225000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAncient%5D+%5BKavu%5D) 2 [Hooded Kavu](https://web.archive.org/web/20010225000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHooded%5D+%5BKavu%5D) 2 [Kavu Aggressor](https://web.archive.org/web/20010225000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKavu%5D+%5BAggressor%5D) 1 [Rage Weaver](https://web.archive.org/web/20010225000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRage%5D+%5BWeaver%5D) 1 [Rogue Kavu](https://web.archive.org/web/20010225000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRogue%5D+%5BKavu%5D) 2 [Mire Kavu](https://web.archive.org/web/20010225000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMire%5D+%5BKavu%5D) 1 [Scorching Lava](https://web.archive.org/web/20010225000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScorching%5D+%5BLava%5D) 1 [Tribal Flames](https://web.archive.org/web/20010225000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTribal%5D+%5BFlames%5D) 1 [Zap](https://web.archive.org/web/20010225000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BZap%5D) 
-
-##### Multi colored (2)
-
-1 [Shivan Zombie](https://web.archive.org/web/20010225000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShivan%5D+%5BZombie%5D) 1 [Vicious Kavu](https://web.archive.org/web/20010225000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVicious%5D+%5BKavu%5D) 
-
-##### Colorless (20)
-
-10 [Mountain](https://web.archive.org/web/20010225000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 8 [Swamp](https://web.archive.org/web/20010225000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 1 [Sparring Golem](https://web.archive.org/web/20010225000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSparring%5D+%5BGolem%5D) 1 Spite / Malice 
-
-40 Cards 
-
-##### 1 (1)
-
-1 [Duskwalker](https://web.archive.org/web/20010225000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDuskwalker%5D) 
-
-##### 2 (7)
-
-1 [Rage Weaver](https://web.archive.org/web/20010225000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRage%5D+%5BWeaver%5D) 1 [Rogue Kavu](https://web.archive.org/web/20010225000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRogue%5D+%5BKavu%5D) 1 [Shivan Zombie](https://web.archive.org/web/20010225000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShivan%5D+%5BZombie%5D) 1 [Hypnotic Cloud](https://web.archive.org/web/20010225000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHypnotic%5D+%5BCloud%5D) 1 [Scorching Lava](https://web.archive.org/web/20010225000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScorching%5D+%5BLava%5D) 1 [Sinister Strength](https://web.archive.org/web/20010225000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSinister%5D+%5BStrength%5D) 1 [Tribal Flames](https://web.archive.org/web/20010225000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTribal%5D+%5BFlames%5D) 
-
-##### 3 (7)
-
-2 [Hooded Kavu](https://web.archive.org/web/20010225000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHooded%5D+%5BKavu%5D) 2 [Kavu Aggressor](https://web.archive.org/web/20010225000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKavu%5D+%5BAggressor%5D) 1 [Sparring Golem](https://web.archive.org/web/20010225000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSparring%5D+%5BGolem%5D) 1 [Vicious Kavu](https://web.archive.org/web/20010225000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVicious%5D+%5BKavu%5D) 1 [Zap](https://web.archive.org/web/20010225000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BZap%5D) 
-
-##### 4 (3)
-
-1 [Ancient Kavu](https://web.archive.org/web/20010225000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAncient%5D+%5BKavu%5D) 2 [Mire Kavu](https://web.archive.org/web/20010225000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMire%5D+%5BKavu%5D) 
-
-##### 5 (3)
-
-1 [Phyrexian Bloodstock](https://web.archive.org/web/20010225000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPhyrexian%5D+%5BBloodstock%5D) 2 [Yawgmoth's Agenda](https://web.archive.org/web/20010225000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BYawgmoth%5D+%5BAgenda%5D) 
-
-21 Cards 
-
-##### Common (35)
-
-10 [Mountain](https://web.archive.org/web/20010225000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 8 [Swamp](https://web.archive.org/web/20010225000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 1 [Ancient Kavu](https://web.archive.org/web/20010225000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAncient%5D+%5BKavu%5D) 1 [Duskwalker](https://web.archive.org/web/20010225000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDuskwalker%5D) 2 [Hooded Kavu](https://web.archive.org/web/20010225000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHooded%5D+%5BKavu%5D) 2 [Kavu Aggressor](https://web.archive.org/web/20010225000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKavu%5D+%5BAggressor%5D) 1 [Phyrexian Bloodstock](https://web.archive.org/web/20010225000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPhyrexian%5D+%5BBloodstock%5D) 1 [Rogue Kavu](https://web.archive.org/web/20010225000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRogue%5D+%5BKavu%5D) 1 [Shivan Zombie](https://web.archive.org/web/20010225000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShivan%5D+%5BZombie%5D) 2 [Mire Kavu](https://web.archive.org/web/20010225000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMire%5D+%5BKavu%5D) 1 [Hypnotic Cloud](https://web.archive.org/web/20010225000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHypnotic%5D+%5BCloud%5D) 1 [Scorching Lava](https://web.archive.org/web/20010225000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScorching%5D+%5BLava%5D) 1 [Sinister Strength](https://web.archive.org/web/20010225000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSinister%5D+%5BStrength%5D) 1 Spite / Malice 1 [Tribal Flames](https://web.archive.org/web/20010225000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTribal%5D+%5BFlames%5D) 1 [Zap](https://web.archive.org/web/20010225000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BZap%5D) 
-
-##### Uncommon (3)
-
-1 [Rage Weaver](https://web.archive.org/web/20010225000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRage%5D+%5BWeaver%5D) 1 [Sparring Golem](https://web.archive.org/web/20010225000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSparring%5D+%5BGolem%5D) 1 [Vicious Kavu](https://web.archive.org/web/20010225000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVicious%5D+%5BKavu%5D) 
-
-##### Rare (2)
-
-2 [Yawgmoth's Agenda](https://web.archive.org/web/20010225000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BYawgmoth%5D+%5BAgenda%5D) 
-
-40 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-
-[Deal Another Hand](https://web.archive.org/web/20010225000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Hypnotic+Cloud)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mire+Kavu)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Rage+Weaver)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Sparring+Golem)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mire+Kavu)
-
-a:20:{i:0;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Mountain";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"10";}i:1;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:5:"Swamp";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"8";}i:2;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Ancient Kavu";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:3;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Duskwalker";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:4;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Hooded Kavu";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";}i:5;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Kavu Aggressor";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";}i:6;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Phyrexian Bloodstock";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:7;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Rage Weaver";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:8;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Rogue Kavu";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:9;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Shivan Zombie";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:10;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Sparring Golem";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:11;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Vicious Kavu";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:12;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Mire Kavu";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";}i:13;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Hypnotic Cloud";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";}i:14;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Scorching Lava";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";}i:15;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Sinister Strength";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"1";}i:16;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":0:{}s:4:"type";s:5:"Other";s:10:"deck\_count";s:1:"1";}i:17;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Tribal Flames";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";}i:18;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Yawgmoth's Agenda";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"2";}i:19;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:3:"Zap";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";}}
+<section class="archive-deck" data-deck id="kai_budde">
+<h2>Kai Budde</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (40)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (14)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAncient%5D+%5BKavu%5D">Ancient Kavu</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDuskwalker%5D">Duskwalker</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHooded%5D+%5BKavu%5D">Hooded Kavu</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKavu%5D+%5BAggressor%5D">Kavu Aggressor</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPhyrexian%5D+%5BBloodstock%5D">Phyrexian Bloodstock</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRage%5D+%5BWeaver%5D">Rage Weaver</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRogue%5D+%5BKavu%5D">Rogue Kavu</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShivan%5D+%5BZombie%5D">Shivan Zombie</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSparring%5D+%5BGolem%5D">Sparring Golem</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVicious%5D+%5BKavu%5D">Vicious Kavu</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMire%5D+%5BKavu%5D">Mire Kavu</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (2)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHypnotic%5D+%5BCloud%5D">Hypnotic Cloud</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTribal%5D+%5BFlames%5D">Tribal Flames</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (2)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScorching%5D+%5BLava%5D">Scorching Lava</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BZap%5D">Zap</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (3)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSinister%5D+%5BStrength%5D">Sinister Strength</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BYawgmoth%5D+%5BAgenda%5D">Yawgmoth's Agenda</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (18)</h4>
+<ul>
+<li data-quantity="10"><span class="archive-deck-quantity">10</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D">Mountain</a></li>
+<li data-quantity="8"><span class="archive-deck-quantity">8</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D">Swamp</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Other (1)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Spite+%2F+Malice">Spite / Malice</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>

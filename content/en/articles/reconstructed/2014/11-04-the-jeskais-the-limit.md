@@ -86,115 +86,73 @@ Now, if you'll notice, we already took [one look at Jeskai](/en/articles/reconst
 
 Well, there are still plenty of interesting ways to take a Jeskai deck. Today, we're going to take a look at yet another way you can build Jeskai: tokens-centric! Let's take a look at our initial list, courtesy of Lex Taylor:
 
-#### Lex Taylor's Kung Fu Tokens
-
-##### 
-
-[![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)](https://web.archive.org/web/20141104000000/http://magic.wizards.com/en/decklist/deck-list-d0089335e0e4292b92f9d424a5ff7af9?n=Lex%20Taylor%27s%20Kung%20Fu%20Tokens)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Planeswalker (2)
-
-2 [Elspeth, Sun's Champion](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Elspeth,]+[Sun]+[Champion]) 
-
-##### Creature (5)
-
-2 [Goblin Rabblemaster](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Goblin]+[Rabblemaster]) 3 [Nyx-Fleece Ram](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Nyx-Fleece]+[Ram]) 
-
-##### Sorcery (8)
-
-4 [Hordeling Outburst](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Hordeling]+[Outburst]) 4 [Triplicate Spirits](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Triplicate]+[Spirits]) 
-
-##### Instant (14)
-
-4 [Raise the Alarm](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Raise]+[the]+[Alarm]) 4 [Stoke the Flames](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Stoke]+[the]+[Flames]) 4 [Jeskai Charm](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Jeskai]+[Charm]) 2 [Lightning Strike](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Lightning]+[Strike]) 
-
-##### Artifact (1)
-
-1 [Spear of Heliod](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Spear]+[of]+[Heliod]) 
-
-##### Enchantment (6)
-
-4 [Jeskai Ascendancy](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Jeskai]+[Ascendancy]) 2 [Dictate of Heliod](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dictate]+[of]+[Heliod]) 
-
-##### Land (24)
-
-4 [Temple of Triumph](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Temple]+[of]+[Triumph]) 3 [Temple of Epiphany](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Temple]+[of]+[Epiphany]) 3 [Mystic Monastery](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mystic]+[Monastery]) 4 [Battlefield Forge](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Battlefield]+[Forge]) 3 [Shivan Reef](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Shivan]+[Reef]) 2 [Flooded Strand](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Flooded]+[Strand]) 1 [Mana Confluence](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mana]+[Confluence]) 2 [Plains](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Plains]) 1 [Island](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Island]) 1 [Mountain](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mountain]) 
-
-60 Cards 
-
-##### White (16)
-
-3 [Nyx-Fleece Ram](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Nyx-Fleece]+[Ram]) 4 [Raise the Alarm](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Raise]+[the]+[Alarm]) 4 [Triplicate Spirits](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Triplicate]+[Spirits]) 2 [Elspeth, Sun's Champion](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Elspeth,]+[Sun]+[Champion]) 2 [Dictate of Heliod](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dictate]+[of]+[Heliod]) 1 [Spear of Heliod](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Spear]+[of]+[Heliod]) 
-
-##### Red (12)
-
-2 [Goblin Rabblemaster](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Goblin]+[Rabblemaster]) 4 [Hordeling Outburst](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Hordeling]+[Outburst]) 4 [Stoke the Flames](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Stoke]+[the]+[Flames]) 2 [Lightning Strike](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Lightning]+[Strike]) 
-
-##### Multi colored (8)
-
-4 [Jeskai Ascendancy](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Jeskai]+[Ascendancy]) 4 [Jeskai Charm](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Jeskai]+[Charm]) 
-
-##### Colorless (24)
-
-4 [Temple of Triumph](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Temple]+[of]+[Triumph]) 3 [Temple of Epiphany](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Temple]+[of]+[Epiphany]) 3 [Mystic Monastery](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mystic]+[Monastery]) 4 [Battlefield Forge](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Battlefield]+[Forge]) 3 [Shivan Reef](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Shivan]+[Reef]) 2 [Flooded Strand](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Flooded]+[Strand]) 1 [Mana Confluence](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mana]+[Confluence]) 2 [Plains](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Plains]) 1 [Island](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Island]) 1 [Mountain](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mountain]) 
-
-60 Cards 
-
-##### 2 (9)
-
-3 [Nyx-Fleece Ram](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Nyx-Fleece]+[Ram]) 4 [Raise the Alarm](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Raise]+[the]+[Alarm]) 2 [Lightning Strike](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Lightning]+[Strike]) 
-
-##### 3 (15)
-
-2 [Goblin Rabblemaster](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Goblin]+[Rabblemaster]) 4 [Hordeling Outburst](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Hordeling]+[Outburst]) 4 [Jeskai Ascendancy](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Jeskai]+[Ascendancy]) 1 [Spear of Heliod](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Spear]+[of]+[Heliod]) 4 [Jeskai Charm](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Jeskai]+[Charm]) 
-
-##### 4 (4)
-
-4 [Stoke the Flames](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Stoke]+[the]+[Flames]) 
-
-##### 5 (2)
-
-2 [Dictate of Heliod](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dictate]+[of]+[Heliod]) 
-
-##### 6 (6)
-
-4 [Triplicate Spirits](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Triplicate]+[Spirits]) 2 [Elspeth, Sun's Champion](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Elspeth,]+[Sun]+[Champion]) 
-
-36 Cards 
-
-##### Common (14)
-
-4 [Raise the Alarm](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Raise]+[the]+[Alarm]) 4 [Triplicate Spirits](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Triplicate]+[Spirits]) 2 [Lightning Strike](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Lightning]+[Strike]) 2 [Plains](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Plains]) 1 [Island](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Island]) 1 [Mountain](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mountain]) 
-
-##### Uncommon (18)
-
-3 [Nyx-Fleece Ram](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Nyx-Fleece]+[Ram]) 4 [Hordeling Outburst](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Hordeling]+[Outburst]) 4 [Stoke the Flames](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Stoke]+[the]+[Flames]) 4 [Jeskai Charm](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Jeskai]+[Charm]) 3 [Mystic Monastery](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mystic]+[Monastery]) 
-
-##### Rare (26)
-
-2 [Goblin Rabblemaster](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Goblin]+[Rabblemaster]) 4 [Jeskai Ascendancy](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Jeskai]+[Ascendancy]) 2 [Dictate of Heliod](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dictate]+[of]+[Heliod]) 1 [Spear of Heliod](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Spear]+[of]+[Heliod]) 4 [Temple of Triumph](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Temple]+[of]+[Triumph]) 3 [Temple of Epiphany](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Temple]+[of]+[Epiphany]) 4 [Battlefield Forge](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Battlefield]+[Forge]) 3 [Shivan Reef](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Shivan]+[Reef]) 2 [Flooded Strand](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Flooded]+[Strand]) 1 [Mana Confluence](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mana]+[Confluence]) 
-
-##### Mythic (2)
-
-2 [Elspeth, Sun's Champion](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Elspeth,]+[Sun]+[Champion]) 
-
-60 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Goblin+Rabblemaster) 
-
-[Deal Another Hand](https://web.archive.org/web/20141104000000/http://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Triplicate+Spirits)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Battlefield+Forge)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Battlefield+Forge)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Battlefield+Forge)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Raise+the+Alarm)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Temple+of+Triumph)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Lightning+Strike)
+<section class="archive-deck" data-deck id="lex_taylors_kung_fu_tokens">
+<h2>Lex Taylor's Kung Fu Tokens</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Planeswalker (2)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Elspeth,]+[Sun]+[Champion]">Elspeth, Sun's Champion</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Creature (5)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Goblin]+[Rabblemaster]">Goblin Rabblemaster</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Nyx-Fleece]+[Ram]">Nyx-Fleece Ram</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (8)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Hordeling]+[Outburst]">Hordeling Outburst</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Triplicate]+[Spirits]">Triplicate Spirits</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (14)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Raise]+[the]+[Alarm]">Raise the Alarm</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Stoke]+[the]+[Flames]">Stoke the Flames</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Jeskai]+[Charm]">Jeskai Charm</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Lightning]+[Strike]">Lightning Strike</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (1)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Spear]+[of]+[Heliod]">Spear of Heliod</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (6)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Jeskai]+[Ascendancy]">Jeskai Ascendancy</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dictate]+[of]+[Heliod]">Dictate of Heliod</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (24)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Temple]+[of]+[Triumph]">Temple of Triumph</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Temple]+[of]+[Epiphany]">Temple of Epiphany</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mystic]+[Monastery]">Mystic Monastery</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Battlefield]+[Forge]">Battlefield Forge</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Shivan]+[Reef]">Shivan Reef</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Flooded]+[Strand]">Flooded Strand</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mana]+[Confluence]">Mana Confluence</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Plains]">Plains</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Island]">Island</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mountain]">Mountain</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 # The Battle Plan
 
@@ -306,103 +264,59 @@ The global-pumping cards are great for this kind of strategy. However, since thi
 
 Okay, with all of those changes made, that brings the decklist to:
 
-#### Gavin Verhey's Jeskai Tokens
-
-##### 
-
-[![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)](https://web.archive.org/web/20141104000000/http://magic.wizards.com/en/decklist/deck-list-452103c8839683f0d1317876586ca4d0?n=Gavin%20Verhey%27s%20Jeskai%20Tokens)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (10)
-
-4 [Goblin Rabblemaster](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Goblin]+[Rabblemaster]) 4 [Akroan Hoplite](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Akroan]+[Hoplite]) 2 [Seeker of the Way](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Seeker]+[of]+[the]+[Way]) 
-
-##### Sorcery (7)
-
-4 [Hordeling Outburst](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Hordeling]+[Outburst]) 3 [Triplicate Spirits](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Triplicate]+[Spirits]) 
-
-##### Instant (12)
-
-4 [Raise the Alarm](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Raise]+[the]+[Alarm]) 4 [Stoke the Flames](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Stoke]+[the]+[Flames]) 4 [Jeskai Charm](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Jeskai]+[Charm]) 
-
-##### Enchantment (7)
-
-4 [Jeskai Ascendancy](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Jeskai]+[Ascendancy]) 3 [Dictate of Heliod](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dictate]+[of]+[Heliod]) 
-
-##### Land (24)
-
-4 [Temple of Triumph](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Temple]+[of]+[Triumph]) 4 [Temple of Epiphany](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Temple]+[of]+[Epiphany]) 4 [Battlefield Forge](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Battlefield]+[Forge]) 3 [Shivan Reef](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Shivan]+[Reef]) 3 [Flooded Strand](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Flooded]+[Strand]) 2 [Mana Confluence](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mana]+[Confluence]) 3 [Plains](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Plains]) 1 [Island](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Island]) 
-
-60 Cards 
-
-##### White (12)
-
-2 [Seeker of the Way](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Seeker]+[of]+[the]+[Way]) 4 [Raise the Alarm](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Raise]+[the]+[Alarm]) 3 [Triplicate Spirits](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Triplicate]+[Spirits]) 3 [Dictate of Heliod](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dictate]+[of]+[Heliod]) 
-
-##### Red (12)
-
-4 [Goblin Rabblemaster](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Goblin]+[Rabblemaster]) 4 [Hordeling Outburst](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Hordeling]+[Outburst]) 4 [Stoke the Flames](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Stoke]+[the]+[Flames]) 
-
-##### Multi colored (12)
-
-4 [Akroan Hoplite](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Akroan]+[Hoplite]) 4 [Jeskai Ascendancy](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Jeskai]+[Ascendancy]) 4 [Jeskai Charm](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Jeskai]+[Charm]) 
-
-##### Colorless (24)
-
-4 [Temple of Triumph](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Temple]+[of]+[Triumph]) 4 [Temple of Epiphany](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Temple]+[of]+[Epiphany]) 4 [Battlefield Forge](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Battlefield]+[Forge]) 3 [Shivan Reef](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Shivan]+[Reef]) 3 [Flooded Strand](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Flooded]+[Strand]) 2 [Mana Confluence](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mana]+[Confluence]) 3 [Plains](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Plains]) 1 [Island](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Island]) 
-
-60 Cards 
-
-##### 2 (10)
-
-4 [Akroan Hoplite](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Akroan]+[Hoplite]) 2 [Seeker of the Way](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Seeker]+[of]+[the]+[Way]) 4 [Raise the Alarm](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Raise]+[the]+[Alarm]) 
-
-##### 3 (16)
-
-4 [Goblin Rabblemaster](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Goblin]+[Rabblemaster]) 4 [Hordeling Outburst](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Hordeling]+[Outburst]) 4 [Jeskai Ascendancy](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Jeskai]+[Ascendancy]) 4 [Jeskai Charm](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Jeskai]+[Charm]) 
-
-##### 4 (4)
-
-4 [Stoke the Flames](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Stoke]+[the]+[Flames]) 
-
-##### 5 (3)
-
-3 [Dictate of Heliod](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dictate]+[of]+[Heliod]) 
-
-##### 6 (3)
-
-3 [Triplicate Spirits](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Triplicate]+[Spirits]) 
-
-36 Cards 
-
-##### Common (11)
-
-4 [Raise the Alarm](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Raise]+[the]+[Alarm]) 3 [Triplicate Spirits](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Triplicate]+[Spirits]) 3 [Plains](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Plains]) 1 [Island](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Island]) 
-
-##### Uncommon (18)
-
-4 [Akroan Hoplite](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Akroan]+[Hoplite]) 2 [Seeker of the Way](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Seeker]+[of]+[the]+[Way]) 4 [Hordeling Outburst](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Hordeling]+[Outburst]) 4 [Stoke the Flames](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Stoke]+[the]+[Flames]) 4 [Jeskai Charm](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Jeskai]+[Charm]) 
-
-##### Rare (31)
-
-4 [Goblin Rabblemaster](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Goblin]+[Rabblemaster]) 4 [Jeskai Ascendancy](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Jeskai]+[Ascendancy]) 3 [Dictate of Heliod](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dictate]+[of]+[Heliod]) 4 [Temple of Triumph](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Temple]+[of]+[Triumph]) 4 [Temple of Epiphany](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Temple]+[of]+[Epiphany]) 4 [Battlefield Forge](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Battlefield]+[Forge]) 3 [Shivan Reef](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Shivan]+[Reef]) 3 [Flooded Strand](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Flooded]+[Strand]) 2 [Mana Confluence](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mana]+[Confluence]) 
-
-60 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Goblin+Rabblemaster) 
-
-[Deal Another Hand](https://web.archive.org/web/20141104000000/http://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Stoke+the+Flames)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Plains)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Jeskai+Ascendancy)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Battlefield+Forge)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Jeskai+Charm)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Jeskai+Ascendancy)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Temple+of+Triumph)
+<section class="archive-deck" data-deck id="gavin_verheys_jeskai_tokens">
+<h2>Gavin Verhey's Jeskai Tokens</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (10)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Goblin]+[Rabblemaster]">Goblin Rabblemaster</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Akroan]+[Hoplite]">Akroan Hoplite</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Seeker]+[of]+[the]+[Way]">Seeker of the Way</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (7)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Hordeling]+[Outburst]">Hordeling Outburst</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Triplicate]+[Spirits]">Triplicate Spirits</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (12)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Raise]+[the]+[Alarm]">Raise the Alarm</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Stoke]+[the]+[Flames]">Stoke the Flames</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Jeskai]+[Charm]">Jeskai Charm</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (7)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Jeskai]+[Ascendancy]">Jeskai Ascendancy</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dictate]+[of]+[Heliod]">Dictate of Heliod</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (24)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Temple]+[of]+[Triumph]">Temple of Triumph</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Temple]+[of]+[Epiphany]">Temple of Epiphany</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Battlefield]+[Forge]">Battlefield Forge</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Shivan]+[Reef]">Shivan Reef</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Flooded]+[Strand]">Flooded Strand</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mana]+[Confluence]">Mana Confluence</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Plains]">Plains</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Island]">Island</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 This version tightens up the initial decklist, giving it a better mana curve and enhancing its strongest features.
 
@@ -414,935 +328,509 @@ Regardless, this deck is pretty strong, has some good synergies, and is fun to p
 
 What were some of the Jeskai decks that didn't quite make the article? Let's take a look!
 
-#### Jaymic Schliesman's Howling Jeskai
-
-##### 
-
-[![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)](https://web.archive.org/web/20141104000000/http://magic.wizards.com/en/decklist/deck-list-bd40c47ae9d3d96eb621fb008f16ec90?n=Jaymic%20Schliesman%27s%20Howling%20Jeskai)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Planeswalker (3)
-
-1 [Chandra, Pyromaster](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Chandra,]+[Pyromaster]) 2 [Sarkhan, the Dragonspeaker](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sarkhan,]+[the]+[Dragonspeaker]) 
-
-##### Creature (12)
-
-3 [Mantis Rider](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mantis]+[Rider]) 3 [Narset, Enlightened Master](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Narset,]+[Enlightened]+[Master]) 3 [Monastery Swiftspear](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Monastery]+[Swiftspear]) 3 [Seeker of the Way](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Seeker]+[of]+[the]+[Way]) 
-
-##### Sorcery (5)
-
-2 [Howl of the Horde](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Howl]+[of]+[the]+[Horde]) 3 [Treasure Cruise](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Treasure]+[Cruise]) 
-
-##### Instant (16)
-
-4 [Jeskai Charm](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Jeskai]+[Charm]) 4 [Lightning Strike](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Lightning]+[Strike]) 4 [Stoke the Flames](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Stoke]+[the]+[Flames]) 4 [Magma Jet](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Magma]+[Jet]) 
-
-##### Land (24)
-
-10 [Mountain](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mountain]) 1 [Plains](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Plains]) 1 [Island](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Island]) 4 [Mystic Monastery](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mystic]+[Monastery]) 4 [Temple of Epiphany](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Temple]+[of]+[Epiphany]) 4 [Temple of Triumph](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Temple]+[of]+[Triumph]) 
-
-60 Cards 
-
-##### White (3)
-
-3 [Seeker of the Way](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Seeker]+[of]+[the]+[Way]) 
-
-##### Blue (3)
-
-3 [Treasure Cruise](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Treasure]+[Cruise]) 
-
-##### Red (20)
-
-2 [Howl of the Horde](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Howl]+[of]+[the]+[Horde]) 1 [Chandra, Pyromaster](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Chandra,]+[Pyromaster]) 2 [Sarkhan, the Dragonspeaker](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sarkhan,]+[the]+[Dragonspeaker]) 4 [Lightning Strike](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Lightning]+[Strike]) 4 [Stoke the Flames](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Stoke]+[the]+[Flames]) 4 [Magma Jet](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Magma]+[Jet]) 3 [Monastery Swiftspear](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Monastery]+[Swiftspear]) 
-
-##### Multi colored (10)
-
-4 [Jeskai Charm](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Jeskai]+[Charm]) 3 [Mantis Rider](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mantis]+[Rider]) 3 [Narset, Enlightened Master](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Narset,]+[Enlightened]+[Master]) 
-
-##### Colorless (24)
-
-10 [Mountain](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mountain]) 1 [Plains](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Plains]) 1 [Island](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Island]) 4 [Mystic Monastery](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mystic]+[Monastery]) 4 [Temple of Epiphany](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Temple]+[of]+[Epiphany]) 4 [Temple of Triumph](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Temple]+[of]+[Triumph]) 
-
-60 Cards 
-
-##### 1 (3)
-
-3 [Monastery Swiftspear](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Monastery]+[Swiftspear]) 
-
-##### 2 (11)
-
-4 [Lightning Strike](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Lightning]+[Strike]) 4 [Magma Jet](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Magma]+[Jet]) 3 [Seeker of the Way](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Seeker]+[of]+[the]+[Way]) 
-
-##### 3 (9)
-
-2 [Howl of the Horde](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Howl]+[of]+[the]+[Horde]) 4 [Jeskai Charm](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Jeskai]+[Charm]) 3 [Mantis Rider](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mantis]+[Rider]) 
-
-##### 4 (5)
-
-1 [Chandra, Pyromaster](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Chandra,]+[Pyromaster]) 4 [Stoke the Flames](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Stoke]+[the]+[Flames]) 
-
-##### 5 (2)
-
-2 [Sarkhan, the Dragonspeaker](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sarkhan,]+[the]+[Dragonspeaker]) 
-
-##### 6 (3)
-
-3 [Narset, Enlightened Master](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Narset,]+[Enlightened]+[Master]) 
-
-##### 8 (3)
-
-3 [Treasure Cruise](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Treasure]+[Cruise]) 
-
-36 Cards 
-
-##### Common (19)
-
-10 [Mountain](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mountain]) 1 [Plains](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Plains]) 1 [Island](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Island]) 3 [Treasure Cruise](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Treasure]+[Cruise]) 4 [Lightning Strike](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Lightning]+[Strike]) 
-
-##### Uncommon (22)
-
-4 [Mystic Monastery](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mystic]+[Monastery]) 4 [Jeskai Charm](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Jeskai]+[Charm]) 4 [Stoke the Flames](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Stoke]+[the]+[Flames]) 4 [Magma Jet](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Magma]+[Jet]) 3 [Monastery Swiftspear](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Monastery]+[Swiftspear]) 3 [Seeker of the Way](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Seeker]+[of]+[the]+[Way]) 
-
-##### Rare (13)
-
-4 [Temple of Epiphany](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Temple]+[of]+[Epiphany]) 4 [Temple of Triumph](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Temple]+[of]+[Triumph]) 2 [Howl of the Horde](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Howl]+[of]+[the]+[Horde]) 3 [Mantis Rider](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mantis]+[Rider]) 
-
-##### Mythic (6)
-
-1 [Chandra, Pyromaster](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Chandra,]+[Pyromaster]) 2 [Sarkhan, the Dragonspeaker](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sarkhan,]+[the]+[Dragonspeaker]) 3 [Narset, Enlightened Master](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Narset,]+[Enlightened]+[Master]) 
-
-60 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain) 
-
-[Deal Another Hand](https://web.archive.org/web/20141104000000/http://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Temple+of+Epiphany)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Lightning+Strike)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Treasure+Cruise)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Treasure+Cruise)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Lightning+Strike)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Magma+Jet)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Lightning+Strike)
-
-#### James Mullen's Jeskai Basketball
-
-##### 
-
-[![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)](https://web.archive.org/web/20141104000000/http://magic.wizards.com/en/decklist/deck-list-ef9a33979ef32ae37b618df361c3a5fd?n=James%20Mullen%27s%20Jeskai%20Basketball)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (17)
-
-4 [Battlefield Thaumaturge](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Battlefield]+[Thaumaturge]) 3 [Seeker of the Way](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Seeker]+[of]+[the]+[Way]) 4 [Spellheart Chimera](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Spellheart]+[Chimera]) 3 [Flame-Wreathed Phoenix](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Flame-Wreathed]+[Phoenix]) 3 [Warden of the Eye](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Warden]+[of]+[the]+[Eye]) 
-
-##### Instant (18)
-
-4 [Icy Blast](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Icy]+[Blast]) 4 [Force Away](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Force]+[Away]) 4 [Voyage's End](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Voyage]+[End]) 3 [Jeskai Charm](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Jeskai]+[Charm]) 3 [Steam Augury](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Steam]+[Augury]) 
-
-##### Enchantment (2)
-
-2 [Jeskai Ascendancy](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Jeskai]+[Ascendancy]) 
-
-##### Land (23)
-
-4 [Battlefield Forge](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Battlefield]+[Forge]) 4 [Shivan Reef](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Shivan]+[Reef]) 6 [Island](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Island]) 4 [Temple of Epiphany](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Temple]+[of]+[Epiphany]) 4 [Temple of Enlightenment](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Temple]+[of]+[Enlightenment]) 1 [Mountain](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mountain]) 
-
-60 Cards 
-
-##### White (3)
-
-3 [Seeker of the Way](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Seeker]+[of]+[the]+[Way]) 
-
-##### Blue (16)
-
-4 [Battlefield Thaumaturge](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Battlefield]+[Thaumaturge]) 4 [Icy Blast](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Icy]+[Blast]) 4 [Force Away](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Force]+[Away]) 4 [Voyage's End](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Voyage]+[End]) 
-
-##### Red (3)
-
-3 [Flame-Wreathed Phoenix](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Flame-Wreathed]+[Phoenix]) 
-
-##### Multi colored (15)
-
-4 [Spellheart Chimera](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Spellheart]+[Chimera]) 3 [Warden of the Eye](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Warden]+[of]+[the]+[Eye]) 3 [Jeskai Charm](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Jeskai]+[Charm]) 2 [Jeskai Ascendancy](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Jeskai]+[Ascendancy]) 3 [Steam Augury](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Steam]+[Augury]) 
-
-##### Colorless (23)
-
-4 [Battlefield Forge](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Battlefield]+[Forge]) 4 [Shivan Reef](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Shivan]+[Reef]) 6 [Island](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Island]) 4 [Temple of Epiphany](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Temple]+[of]+[Epiphany]) 4 [Temple of Enlightenment](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Temple]+[of]+[Enlightenment]) 1 [Mountain](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mountain]) 
-
-60 Cards 
-
-##### 1 (4)
-
-4 [Icy Blast](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Icy]+[Blast]) 
-
-##### 2 (15)
-
-4 [Battlefield Thaumaturge](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Battlefield]+[Thaumaturge]) 3 [Seeker of the Way](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Seeker]+[of]+[the]+[Way]) 4 [Force Away](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Force]+[Away]) 4 [Voyage's End](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Voyage]+[End]) 
-
-##### 3 (9)
-
-4 [Spellheart Chimera](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Spellheart]+[Chimera]) 3 [Jeskai Charm](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Jeskai]+[Charm]) 2 [Jeskai Ascendancy](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Jeskai]+[Ascendancy]) 
-
-##### 4 (6)
-
-3 [Flame-Wreathed Phoenix](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Flame-Wreathed]+[Phoenix]) 3 [Steam Augury](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Steam]+[Augury]) 
-
-##### 5 (3)
-
-3 [Warden of the Eye](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Warden]+[of]+[the]+[Eye]) 
-
-37 Cards 
-
-##### Common (15)
-
-4 [Force Away](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Force]+[Away]) 4 [Voyage's End](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Voyage]+[End]) 6 [Island](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Island]) 1 [Mountain](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mountain]) 
-
-##### Uncommon (13)
-
-3 [Seeker of the Way](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Seeker]+[of]+[the]+[Way]) 4 [Spellheart Chimera](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Spellheart]+[Chimera]) 3 [Warden of the Eye](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Warden]+[of]+[the]+[Eye]) 3 [Jeskai Charm](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Jeskai]+[Charm]) 
-
-##### Rare (29)
-
-4 [Battlefield Thaumaturge](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Battlefield]+[Thaumaturge]) 4 [Icy Blast](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Icy]+[Blast]) 2 [Jeskai Ascendancy](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Jeskai]+[Ascendancy]) 3 [Steam Augury](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Steam]+[Augury]) 4 [Battlefield Forge](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Battlefield]+[Forge]) 4 [Shivan Reef](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Shivan]+[Reef]) 4 [Temple of Epiphany](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Temple]+[of]+[Epiphany]) 4 [Temple of Enlightenment](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Temple]+[of]+[Enlightenment]) 
-
-##### Mythic (3)
-
-3 [Flame-Wreathed Phoenix](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Flame-Wreathed]+[Phoenix]) 
-
-60 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Battlefield+Thaumaturge) 
-
-[Deal Another Hand](https://web.archive.org/web/20141104000000/http://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Icy+Blast)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Jeskai+Ascendancy)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Battlefield+Forge)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Spellheart+Chimera)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Battlefield+Forge)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Force+Away)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-
-#### Noda Teppei's Double Double Double!
-
-##### 
-
-[![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)](https://web.archive.org/web/20141104000000/http://magic.wizards.com/en/decklist/deck-list-7c8070803445cab8297d076f513c6971?n=Noda%20Teppei%27s%20Double%20Double%20Double%21)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Planeswalker (1)
-
-1 [Jace, the Living Guildpact](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Jace,]+[the]+[Living]+[Guildpact]) 
-
-##### Sorcery (3)
-
-1 [Anger of the Gods](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Anger]+[of]+[the]+[Gods]) 1 [End Hostilities](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[End]+[Hostilities]) 1 [Treasure Cruise](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Treasure]+[Cruise]) 
-
-##### Instant (29)
-
-4 [Magma Jet](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Magma]+[Jet]) 2 [Lightning Strike](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Lightning]+[Strike]) 1 [Voyage's End](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Voyage]+[End]) 2 [Deflecting Palm](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Deflecting]+[Palm]) 1 [Negate](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Negate]) 1 [Disdainful Stroke](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Disdainful]+[Stroke]) 4 [Dissolve](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dissolve]) 1 [Dissipate](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dissipate]) 1 [Pillar of Light](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Pillar]+[of]+[Light]) 4 [Jeskai Charm](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Jeskai]+[Charm]) 4 [Steam Augury](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Steam]+[Augury]) 1 [Mindswipe](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mindswipe]) 3 [Dig Through Time](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dig]+[Through]+[Time]) 
-
-##### Enchantment (3)
-
-1 [Quiet Contemplation](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Quiet]+[Contemplation]) 2 [Dictate of the Twin Gods](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dictate]+[of]+[the]+[Twin]+[Gods]) 
-
-##### Land (24)
-
-2 [Temple of Enlightenment](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Temple]+[of]+[Enlightenment]) 2 [Temple of Triumph](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Temple]+[of]+[Triumph]) 3 [Temple of Epiphany](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Temple]+[of]+[Epiphany]) 3 [Mystic Monastery](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mystic]+[Monastery]) 3 [Shivan Reef](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Shivan]+[Reef]) 2 [Plains](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Plains]) 5 [Island](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Island]) 4 [Mountain](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mountain]) 
-
-60 Cards 
-
-##### White (2)
-
-1 [Pillar of Light](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Pillar]+[of]+[Light]) 1 [End Hostilities](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[End]+[Hostilities]) 
-
-##### Blue (14)
-
-1 [Voyage's End](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Voyage]+[End]) 1 [Negate](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Negate]) 1 [Disdainful Stroke](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Disdainful]+[Stroke]) 4 [Dissolve](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dissolve]) 1 [Dissipate](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dissipate]) 1 [Quiet Contemplation](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Quiet]+[Contemplation]) 1 [Jace, the Living Guildpact](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Jace,]+[the]+[Living]+[Guildpact]) 3 [Dig Through Time](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dig]+[Through]+[Time]) 1 [Treasure Cruise](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Treasure]+[Cruise]) 
-
-##### Red (9)
-
-4 [Magma Jet](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Magma]+[Jet]) 2 [Lightning Strike](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Lightning]+[Strike]) 1 [Anger of the Gods](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Anger]+[of]+[the]+[Gods]) 2 [Dictate of the Twin Gods](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dictate]+[of]+[the]+[Twin]+[Gods]) 
-
-##### Multi colored (11)
-
-2 [Deflecting Palm](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Deflecting]+[Palm]) 4 [Jeskai Charm](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Jeskai]+[Charm]) 4 [Steam Augury](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Steam]+[Augury]) 1 [Mindswipe](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mindswipe]) 
-
-##### Colorless (24)
-
-2 [Temple of Enlightenment](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Temple]+[of]+[Enlightenment]) 2 [Temple of Triumph](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Temple]+[of]+[Triumph]) 3 [Temple of Epiphany](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Temple]+[of]+[Epiphany]) 3 [Mystic Monastery](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mystic]+[Monastery]) 3 [Shivan Reef](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Shivan]+[Reef]) 2 [Plains](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Plains]) 5 [Island](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Island]) 4 [Mountain](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mountain]) 
-
-60 Cards 
-
-##### 2 (12)
-
-4 [Magma Jet](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Magma]+[Jet]) 2 [Lightning Strike](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Lightning]+[Strike]) 1 [Voyage's End](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Voyage]+[End]) 2 [Deflecting Palm](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Deflecting]+[Palm]) 1 [Negate](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Negate]) 1 [Disdainful Stroke](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Disdainful]+[Stroke]) 1 [Mindswipe](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mindswipe]) 
-
-##### 3 (12)
-
-4 [Dissolve](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dissolve]) 1 [Dissipate](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dissipate]) 1 [Pillar of Light](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Pillar]+[of]+[Light]) 1 [Quiet Contemplation](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Quiet]+[Contemplation]) 4 [Jeskai Charm](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Jeskai]+[Charm]) 1 [Anger of the Gods](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Anger]+[of]+[the]+[Gods]) 
-
-##### 4 (5)
-
-4 [Steam Augury](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Steam]+[Augury]) 1 [Jace, the Living Guildpact](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Jace,]+[the]+[Living]+[Guildpact]) 
-
-##### 5 (3)
-
-1 [End Hostilities](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[End]+[Hostilities]) 2 [Dictate of the Twin Gods](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dictate]+[of]+[the]+[Twin]+[Gods]) 
-
-##### 8 (4)
-
-3 [Dig Through Time](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dig]+[Through]+[Time]) 1 [Treasure Cruise](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Treasure]+[Cruise]) 
-
-36 Cards 
-
-##### Common (18)
-
-2 [Plains](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Plains]) 5 [Island](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Island]) 4 [Mountain](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mountain]) 2 [Lightning Strike](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Lightning]+[Strike]) 1 [Voyage's End](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Voyage]+[End]) 1 [Negate](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Negate]) 1 [Disdainful Stroke](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Disdainful]+[Stroke]) 1 [Pillar of Light](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Pillar]+[of]+[Light]) 1 [Treasure Cruise](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Treasure]+[Cruise]) 
-
-##### Uncommon (17)
-
-3 [Mystic Monastery](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mystic]+[Monastery]) 4 [Magma Jet](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Magma]+[Jet]) 4 [Dissolve](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dissolve]) 1 [Dissipate](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dissipate]) 1 [Quiet Contemplation](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Quiet]+[Contemplation]) 4 [Jeskai Charm](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Jeskai]+[Charm]) 
-
-##### Rare (24)
-
-2 [Temple of Enlightenment](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Temple]+[of]+[Enlightenment]) 2 [Temple of Triumph](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Temple]+[of]+[Triumph]) 3 [Temple of Epiphany](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Temple]+[of]+[Epiphany]) 3 [Shivan Reef](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Shivan]+[Reef]) 2 [Deflecting Palm](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Deflecting]+[Palm]) 1 [Anger of the Gods](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Anger]+[of]+[the]+[Gods]) 4 [Steam Augury](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Steam]+[Augury]) 1 [End Hostilities](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[End]+[Hostilities]) 2 [Dictate of the Twin Gods](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dictate]+[of]+[the]+[Twin]+[Gods]) 1 [Mindswipe](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mindswipe]) 3 [Dig Through Time](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dig]+[Through]+[Time]) 
-
-##### Mythic (1)
-
-1 [Jace, the Living Guildpact](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Jace,]+[the]+[Living]+[Guildpact]) 
-
-60 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Temple+of+Enlightenment) 
-
-[Deal Another Hand](https://web.archive.org/web/20141104000000/http://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Temple+of+Epiphany)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Anger+of+the+Gods)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Magma+Jet)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mindswipe)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Quiet+Contemplation)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Steam+Augury)
-
-#### OklamahoMixer's Ascen-dance!
-
-##### 
-
-[![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)](https://web.archive.org/web/20141104000000/http://magic.wizards.com/en/decklist/deck-list-141e995f8a095f2edbbee12175df15fa?n=OklamahoMixer%27s%20Ascen-dance%21)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (8)
-
-4 [Dakra Mystic](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dakra]+[Mystic]) 4 [Ornithopter](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ornithopter]) 
-
-##### Sorcery (11)
-
-4 [Taigam's Scheming](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Taigam]+[Scheming]) 4 [Treasure Cruise](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Treasure]+[Cruise]) 3 [Tormenting Voice](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Tormenting]+[Voice]) 
-
-##### Instant (7)
-
-1 [Swan Song](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Swan]+[Song]) 2 [Defiant Strike](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Defiant]+[Strike]) 4 [Retraction Helix](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Retraction]+[Helix]) 
-
-##### Artifact (10)
-
-3 [Astral Cornucopia](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Astral]+[Cornucopia]) 3 [Briber's Purse](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Briber]+[Purse]) 3 [Springleaf Drum](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Springleaf]+[Drum]) 1 [Altar of the Brood](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Altar]+[of]+[the]+[Brood]) 
-
-##### Enchantment (4)
-
-4 [Jeskai Ascendancy](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Jeskai]+[Ascendancy]) 
-
-##### Land (20)
-
-2 [Temple of Epiphany](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Temple]+[of]+[Epiphany]) 4 [Mana Confluence](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mana]+[Confluence]) 2 [Battlefield Forge](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Battlefield]+[Forge]) 4 [Shivan Reef](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Shivan]+[Reef]) 4 [Flooded Strand](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Flooded]+[Strand]) 2 [Plains](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Plains]) 2 [Island](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Island]) 
-
-60 Cards 
-
-##### White (2)
-
-2 [Defiant Strike](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Defiant]+[Strike]) 
-
-##### Blue (17)
-
-4 [Dakra Mystic](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dakra]+[Mystic]) 1 [Swan Song](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Swan]+[Song]) 4 [Retraction Helix](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Retraction]+[Helix]) 4 [Taigam's Scheming](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Taigam]+[Scheming]) 4 [Treasure Cruise](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Treasure]+[Cruise]) 
-
-##### Red (3)
-
-3 [Tormenting Voice](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Tormenting]+[Voice]) 
-
-##### Multi colored (4)
-
-4 [Jeskai Ascendancy](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Jeskai]+[Ascendancy]) 
-
-##### Colorless (34)
-
-4 [Ornithopter](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ornithopter]) 3 [Astral Cornucopia](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Astral]+[Cornucopia]) 3 [Briber's Purse](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Briber]+[Purse]) 3 [Springleaf Drum](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Springleaf]+[Drum]) 1 [Altar of the Brood](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Altar]+[of]+[the]+[Brood]) 2 [Temple of Epiphany](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Temple]+[of]+[Epiphany]) 4 [Mana Confluence](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mana]+[Confluence]) 2 [Battlefield Forge](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Battlefield]+[Forge]) 4 [Shivan Reef](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Shivan]+[Reef]) 4 [Flooded Strand](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Flooded]+[Strand]) 2 [Plains](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Plains]) 2 [Island](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Island]) 
-
-60 Cards 
-
-##### 1 (15)
-
-4 [Dakra Mystic](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dakra]+[Mystic]) 1 [Swan Song](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Swan]+[Song]) 2 [Defiant Strike](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Defiant]+[Strike]) 4 [Retraction Helix](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Retraction]+[Helix]) 3 [Springleaf Drum](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Springleaf]+[Drum]) 1 [Altar of the Brood](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Altar]+[of]+[the]+[Brood]) 
-
-##### 2 (7)
-
-4 [Taigam's Scheming](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Taigam]+[Scheming]) 3 [Tormenting Voice](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Tormenting]+[Voice]) 
-
-##### 3 (4)
-
-4 [Jeskai Ascendancy](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Jeskai]+[Ascendancy]) 
-
-##### 8 (4)
-
-4 [Treasure Cruise](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Treasure]+[Cruise]) 
-
-30 Cards 
-
-##### Common (28)
-
-4 [Ornithopter](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ornithopter]) 2 [Defiant Strike](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Defiant]+[Strike]) 4 [Retraction Helix](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Retraction]+[Helix]) 4 [Taigam's Scheming](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Taigam]+[Scheming]) 4 [Treasure Cruise](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Treasure]+[Cruise]) 3 [Tormenting Voice](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Tormenting]+[Voice]) 3 [Springleaf Drum](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Springleaf]+[Drum]) 2 [Plains](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Plains]) 2 [Island](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Island]) 
-
-##### Uncommon (7)
-
-4 [Dakra Mystic](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dakra]+[Mystic]) 3 [Briber's Purse](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Briber]+[Purse]) 
-
-##### Rare (25)
-
-1 [Swan Song](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Swan]+[Song]) 4 [Jeskai Ascendancy](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Jeskai]+[Ascendancy]) 3 [Astral Cornucopia](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Astral]+[Cornucopia]) 1 [Altar of the Brood](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Altar]+[of]+[the]+[Brood]) 2 [Temple of Epiphany](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Temple]+[of]+[Epiphany]) 4 [Mana Confluence](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mana]+[Confluence]) 2 [Battlefield Forge](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Battlefield]+[Forge]) 4 [Shivan Reef](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Shivan]+[Reef]) 4 [Flooded Strand](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Flooded]+[Strand]) 
-
-60 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Dakra+Mystic) 
-
-[Deal Another Hand](https://web.archive.org/web/20141104000000/http://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Briber%27s+Purse)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Shivan+Reef)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mana+Confluence)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Flooded+Strand)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Treasure+Cruise)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Defiant+Strike)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Defiant+Strike)
-
-#### Brandon Dauer's Jeskai Heroic
-
-##### 
-
-[![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)](https://web.archive.org/web/20141104000000/http://magic.wizards.com/en/decklist/deck-list-ed49dd4e004910690afea2f4c8038efb?n=Brandon%20Dauer%27s%20Jeskai%20Heroic)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (16)
-
-4 [Favored Hoplite](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Favored]+[Hoplite]) 4 [Akroan Crusader](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Akroan]+[Crusader]) 4 [Battlewise Hoplite](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Battlewise]+[Hoplite]) 4 [Akroan Skyguard](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Akroan]+[Skyguard]) 
-
-##### Sorcery (4)
-
-4 [Launch the Fleet](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Launch]+[the]+[Fleet]) 
-
-##### Instant (12)
-
-4 [Titan's Strength](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Titan]+[Strength]) 4 [Defiant Strike](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Defiant]+[Strike]) 4 [Gods Willing](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Gods]+[Willing]) 
-
-##### Enchantment (8)
-
-4 [Aqueous Form](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Aqueous]+[Form]) 4 [Dragon Mantle](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dragon]+[Mantle]) 
-
-##### Land (20)
-
-4 [Battlefield Forge](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Battlefield]+[Forge]) 4 [Mana Confluence](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mana]+[Confluence]) 4 [Flooded Strand](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Flooded]+[Strand]) 3 [Plains](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Plains]) 1 [Island](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Island]) 4 [Shivan Reef](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Shivan]+[Reef]) 
-
-60 Cards 
-
-##### White (20)
-
-4 [Favored Hoplite](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Favored]+[Hoplite]) 4 [Akroan Skyguard](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Akroan]+[Skyguard]) 4 [Defiant Strike](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Defiant]+[Strike]) 4 [Gods Willing](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Gods]+[Willing]) 4 [Launch the Fleet](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Launch]+[the]+[Fleet]) 
-
-##### Blue (4)
-
-4 [Aqueous Form](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Aqueous]+[Form]) 
-
-##### Red (12)
-
-4 [Akroan Crusader](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Akroan]+[Crusader]) 4 [Titan's Strength](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Titan]+[Strength]) 4 [Dragon Mantle](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dragon]+[Mantle]) 
-
-##### Multi colored (4)
-
-4 [Battlewise Hoplite](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Battlewise]+[Hoplite]) 
-
-##### Colorless (20)
-
-4 [Battlefield Forge](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Battlefield]+[Forge]) 4 [Mana Confluence](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mana]+[Confluence]) 4 [Flooded Strand](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Flooded]+[Strand]) 3 [Plains](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Plains]) 1 [Island](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Island]) 4 [Shivan Reef](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Shivan]+[Reef]) 
-
-60 Cards 
-
-##### 1 (32)
-
-4 [Favored Hoplite](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Favored]+[Hoplite]) 4 [Akroan Crusader](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Akroan]+[Crusader]) 4 [Titan's Strength](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Titan]+[Strength]) 4 [Defiant Strike](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Defiant]+[Strike]) 4 [Aqueous Form](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Aqueous]+[Form]) 4 [Dragon Mantle](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dragon]+[Mantle]) 4 [Gods Willing](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Gods]+[Willing]) 4 [Launch the Fleet](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Launch]+[the]+[Fleet]) 
-
-##### 2 (8)
-
-4 [Battlewise Hoplite](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Battlewise]+[Hoplite]) 4 [Akroan Skyguard](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Akroan]+[Skyguard]) 
-
-40 Cards 
-
-##### Common (32)
-
-3 [Plains](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Plains]) 1 [Island](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Island]) 4 [Akroan Crusader](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Akroan]+[Crusader]) 4 [Akroan Skyguard](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Akroan]+[Skyguard]) 4 [Titan's Strength](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Titan]+[Strength]) 4 [Defiant Strike](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Defiant]+[Strike]) 4 [Aqueous Form](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Aqueous]+[Form]) 4 [Dragon Mantle](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dragon]+[Mantle]) 4 [Gods Willing](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Gods]+[Willing]) 
-
-##### Uncommon (8)
-
-4 [Favored Hoplite](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Favored]+[Hoplite]) 4 [Battlewise Hoplite](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Battlewise]+[Hoplite]) 
-
-##### Rare (20)
-
-4 [Battlefield Forge](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Battlefield]+[Forge]) 4 [Mana Confluence](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mana]+[Confluence]) 4 [Flooded Strand](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Flooded]+[Strand]) 4 [Shivan Reef](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Shivan]+[Reef]) 4 [Launch the Fleet](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Launch]+[the]+[Fleet]) 
-
-60 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Battlefield+Forge) 
-
-[Deal Another Hand](https://web.archive.org/web/20141104000000/http://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mana+Confluence)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Flooded+Strand)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Battlewise+Hoplite)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Gods+Willing)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Battlewise+Hoplite)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Gods+Willing)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-
-#### Dav's Jeskai 'Walkers
-
-##### 
-
-[![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)](https://web.archive.org/web/20141104000000/http://magic.wizards.com/en/decklist/deck-list-34f4741b4391e2c676352cb408b926a3?n=Dav%27s%20Jeskai%20%27Walkers)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Planeswalker (6)
-
-3 [Sarkhan, the Dragonspeaker](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sarkhan,]+[the]+[Dragonspeaker]) 3 [Elspeth, Sun's Champion](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Elspeth,]+[Sun]+[Champion]) 
-
-##### Sorcery (10)
-
-4 [End Hostilities](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[End]+[Hostilities]) 4 [Anger of the Gods](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Anger]+[of]+[the]+[Gods]) 2 [Divination](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Divination]) 
-
-##### Instant (19)
-
-4 [Lightning Strike](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Lightning]+[Strike]) 4 [Magma Jet](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Magma]+[Jet]) 4 [Jeskai Charm](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Jeskai]+[Charm]) 3 [Dissolve](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dissolve]) 4 [Dig Through Time](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dig]+[Through]+[Time]) 
-
-##### Land (25)
-
-4 [Mystic Monastery](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mystic]+[Monastery]) 4 [Temple of Epiphany](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Temple]+[of]+[Epiphany]) 4 [Temple of Triumph](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Temple]+[of]+[Triumph]) 4 [Temple of Enlightenment](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Temple]+[of]+[Enlightenment]) 7 [Mountain](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mountain]) 1 [Plains](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Plains]) 1 [Island](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Island]) 
-
-60 Cards 
-
-##### White (7)
-
-4 [End Hostilities](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[End]+[Hostilities]) 3 [Elspeth, Sun's Champion](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Elspeth,]+[Sun]+[Champion]) 
-
-##### Blue (9)
-
-3 [Dissolve](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dissolve]) 4 [Dig Through Time](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dig]+[Through]+[Time]) 2 [Divination](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Divination]) 
-
-##### Red (15)
-
-4 [Lightning Strike](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Lightning]+[Strike]) 4 [Magma Jet](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Magma]+[Jet]) 4 [Anger of the Gods](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Anger]+[of]+[the]+[Gods]) 3 [Sarkhan, the Dragonspeaker](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sarkhan,]+[the]+[Dragonspeaker]) 
-
-##### Multi colored (4)
-
-4 [Jeskai Charm](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Jeskai]+[Charm]) 
-
-##### Colorless (25)
-
-4 [Mystic Monastery](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mystic]+[Monastery]) 4 [Temple of Epiphany](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Temple]+[of]+[Epiphany]) 4 [Temple of Triumph](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Temple]+[of]+[Triumph]) 4 [Temple of Enlightenment](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Temple]+[of]+[Enlightenment]) 7 [Mountain](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mountain]) 1 [Plains](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Plains]) 1 [Island](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Island]) 
-
-60 Cards 
-
-##### 2 (8)
-
-4 [Lightning Strike](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Lightning]+[Strike]) 4 [Magma Jet](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Magma]+[Jet]) 
-
-##### 3 (13)
-
-4 [Jeskai Charm](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Jeskai]+[Charm]) 4 [Anger of the Gods](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Anger]+[of]+[the]+[Gods]) 3 [Dissolve](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dissolve]) 2 [Divination](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Divination]) 
-
-##### 5 (7)
-
-4 [End Hostilities](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[End]+[Hostilities]) 3 [Sarkhan, the Dragonspeaker](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sarkhan,]+[the]+[Dragonspeaker]) 
-
-##### 6 (3)
-
-3 [Elspeth, Sun's Champion](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Elspeth,]+[Sun]+[Champion]) 
-
-##### 8 (4)
-
-4 [Dig Through Time](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dig]+[Through]+[Time]) 
-
-35 Cards 
-
-##### Common (15)
-
-4 [Lightning Strike](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Lightning]+[Strike]) 2 [Divination](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Divination]) 7 [Mountain](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mountain]) 1 [Plains](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Plains]) 1 [Island](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Island]) 
-
-##### Uncommon (15)
-
-4 [Magma Jet](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Magma]+[Jet]) 4 [Jeskai Charm](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Jeskai]+[Charm]) 3 [Dissolve](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dissolve]) 4 [Mystic Monastery](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mystic]+[Monastery]) 
-
-##### Rare (24)
-
-4 [End Hostilities](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[End]+[Hostilities]) 4 [Anger of the Gods](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Anger]+[of]+[the]+[Gods]) 4 [Dig Through Time](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dig]+[Through]+[Time]) 4 [Temple of Epiphany](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Temple]+[of]+[Epiphany]) 4 [Temple of Triumph](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Temple]+[of]+[Triumph]) 4 [Temple of Enlightenment](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Temple]+[of]+[Enlightenment]) 
-
-##### Mythic (6)
-
-3 [Sarkhan, the Dragonspeaker](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sarkhan,]+[the]+[Dragonspeaker]) 3 [Elspeth, Sun's Champion](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Elspeth,]+[Sun]+[Champion]) 
-
-60 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Lightning+Strike) 
-
-[Deal Another Hand](https://web.archive.org/web/20141104000000/http://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Dig+Through+Time)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Elspeth%2C+Sun%27s+Champion)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Lightning+Strike)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Anger+of+the+Gods)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Temple+of+Enlightenment)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mystic+Monastery)
-
-#### Ryota Nishimura's Skybind Tokens
-
-##### 
-
-[![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)](https://web.archive.org/web/20141104000000/http://magic.wizards.com/en/decklist/deck-list-9081c934202600261aedd4e42dcd2ab0?n=Ryota%20Nishimura%27s%20Skybind%20Tokens)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (11)
-
-2 [Forgeborn Oreads](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Forgeborn]+[Oreads]) 1 [Mnemonic Wall](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mnemonic]+[Wall]) 3 [Clever Impersonator](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Clever]+[Impersonator]) 3 [Warden of the Eye](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Warden]+[of]+[the]+[Eye]) 2 [Heliod, God of the Sun](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Heliod,]+[God]+[of]+[the]+[Sun]) 
-
-##### Sorcery (8)
-
-4 [End Hostilities](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[End]+[Hostilities]) 2 [Divination](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Divination]) 1 [Whelming Wave](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Whelming]+[Wave]) 1 [Twinflame](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Twinflame]) 
-
-##### Instant (8)
-
-3 [Fated Infatuation](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Fated]+[Infatuation]) 2 [Stoke the Flames](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Stoke]+[the]+[Flames]) 3 [Lightning Strike](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Lightning]+[Strike]) 
-
-##### Artifact (2)
-
-2 [Spear of Heliod](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Spear]+[of]+[Heliod]) 
-
-##### Enchantment (7)
-
-4 [Skybind](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Skybind]) 3 [Font of Fortunes](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Font]+[of]+[Fortunes]) 
-
-##### Land (24)
-
-1 [Temple of Enlightenment](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Temple]+[of]+[Enlightenment]) 1 [Temple of Epiphany](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Temple]+[of]+[Epiphany]) 1 [Temple of Triumph](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Temple]+[of]+[Triumph]) 3 [Mystic Monastery](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mystic]+[Monastery]) 1 [Swiftwater Cliffs](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Swiftwater]+[Cliffs]) 2 [Tranquil Cove](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Tranquil]+[Cove]) 3 [Evolving Wilds](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Evolving]+[Wilds]) 2 [Nykthos, Shrine to Nyx](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Nykthos,]+[Shrine]+[to]+[Nyx]) 3 [Mountain](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mountain]) 3 [Plains](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Plains]) 4 [Island](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Island]) 
-
-60 Cards 
-
-##### White (12)
-
-4 [Skybind](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Skybind]) 2 [Spear of Heliod](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Spear]+[of]+[Heliod]) 2 [Heliod, God of the Sun](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Heliod,]+[God]+[of]+[the]+[Sun]) 4 [End Hostilities](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[End]+[Hostilities]) 
-
-##### Blue (13)
-
-3 [Font of Fortunes](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Font]+[of]+[Fortunes]) 1 [Mnemonic Wall](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mnemonic]+[Wall]) 3 [Clever Impersonator](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Clever]+[Impersonator]) 3 [Fated Infatuation](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Fated]+[Infatuation]) 2 [Divination](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Divination]) 1 [Whelming Wave](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Whelming]+[Wave]) 
-
-##### Red (8)
-
-2 [Forgeborn Oreads](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Forgeborn]+[Oreads]) 1 [Twinflame](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Twinflame]) 2 [Stoke the Flames](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Stoke]+[the]+[Flames]) 3 [Lightning Strike](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Lightning]+[Strike]) 
-
-##### Multi colored (3)
-
-3 [Warden of the Eye](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Warden]+[of]+[the]+[Eye]) 
-
-##### Colorless (24)
-
-1 [Temple of Enlightenment](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Temple]+[of]+[Enlightenment]) 1 [Temple of Epiphany](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Temple]+[of]+[Epiphany]) 1 [Temple of Triumph](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Temple]+[of]+[Triumph]) 3 [Mystic Monastery](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mystic]+[Monastery]) 1 [Swiftwater Cliffs](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Swiftwater]+[Cliffs]) 2 [Tranquil Cove](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Tranquil]+[Cove]) 3 [Evolving Wilds](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Evolving]+[Wilds]) 2 [Nykthos, Shrine to Nyx](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Nykthos,]+[Shrine]+[to]+[Nyx]) 3 [Mountain](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mountain]) 3 [Plains](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Plains]) 4 [Island](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Island]) 
-
-60 Cards 
-
-##### 2 (7)
-
-3 [Font of Fortunes](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Font]+[of]+[Fortunes]) 1 [Twinflame](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Twinflame]) 3 [Lightning Strike](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Lightning]+[Strike]) 
-
-##### 3 (7)
-
-2 [Spear of Heliod](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Spear]+[of]+[Heliod]) 3 [Fated Infatuation](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Fated]+[Infatuation]) 2 [Divination](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Divination]) 
-
-##### 4 (10)
-
-2 [Forgeborn Oreads](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Forgeborn]+[Oreads]) 3 [Clever Impersonator](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Clever]+[Impersonator]) 2 [Heliod, God of the Sun](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Heliod,]+[God]+[of]+[the]+[Sun]) 1 [Whelming Wave](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Whelming]+[Wave]) 2 [Stoke the Flames](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Stoke]+[the]+[Flames]) 
-
-##### 5 (12)
-
-4 [Skybind](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Skybind]) 1 [Mnemonic Wall](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mnemonic]+[Wall]) 3 [Warden of the Eye](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Warden]+[of]+[the]+[Eye]) 4 [End Hostilities](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[End]+[Hostilities]) 
-
-36 Cards 
-
-##### Common (25)
-
-1 [Swiftwater Cliffs](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Swiftwater]+[Cliffs]) 2 [Tranquil Cove](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Tranquil]+[Cove]) 3 [Evolving Wilds](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Evolving]+[Wilds]) 3 [Mountain](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mountain]) 3 [Plains](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Plains]) 4 [Island](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Island]) 3 [Font of Fortunes](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Font]+[of]+[Fortunes]) 1 [Mnemonic Wall](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mnemonic]+[Wall]) 2 [Divination](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Divination]) 3 [Lightning Strike](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Lightning]+[Strike]) 
-
-##### Uncommon (10)
-
-3 [Mystic Monastery](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mystic]+[Monastery]) 2 [Forgeborn Oreads](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Forgeborn]+[Oreads]) 3 [Warden of the Eye](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Warden]+[of]+[the]+[Eye]) 2 [Stoke the Flames](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Stoke]+[the]+[Flames]) 
-
-##### Rare (20)
-
-1 [Temple of Enlightenment](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Temple]+[of]+[Enlightenment]) 1 [Temple of Epiphany](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Temple]+[of]+[Epiphany]) 1 [Temple of Triumph](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Temple]+[of]+[Triumph]) 2 [Nykthos, Shrine to Nyx](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Nykthos,]+[Shrine]+[to]+[Nyx]) 4 [Skybind](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Skybind]) 2 [Spear of Heliod](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Spear]+[of]+[Heliod]) 3 [Fated Infatuation](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Fated]+[Infatuation]) 4 [End Hostilities](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[End]+[Hostilities]) 1 [Whelming Wave](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Whelming]+[Wave]) 1 [Twinflame](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Twinflame]) 
-
-##### Mythic (5)
-
-3 [Clever Impersonator](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Clever]+[Impersonator]) 2 [Heliod, God of the Sun](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Heliod,]+[God]+[of]+[the]+[Sun]) 
-
-60 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Temple+of+Enlightenment) 
-
-[Deal Another Hand](https://web.archive.org/web/20141104000000/http://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Plains)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mystic+Monastery)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=End+Hostilities)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Font+of+Fortunes)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Tranquil+Cove)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Clever+Impersonator)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Spear+of+Heliod)
-
-#### FROGUE's Prowess Tempo
-
-##### 
-
-[![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)](https://web.archive.org/web/20141104000000/http://magic.wizards.com/en/decklist/deck-list-6159657c0c00aec690879ca27007fa8a?n=FROGUE%27s%20Prowess%20Tempo)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Planeswalker (1)
-
-1 [Chandra, Pyromaster](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Chandra,]+[Pyromaster]) 
-
-##### Creature (15)
-
-4 [Monastery Swiftspear](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Monastery]+[Swiftspear]) 4 [Seeker of the Way](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Seeker]+[of]+[the]+[Way]) 2 [Jeskai Elder](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Jeskai]+[Elder]) 4 [Mantis Rider](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mantis]+[Rider]) 1 [Whirlwind Adept](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Whirlwind]+[Adept]) 
-
-##### Instant (16)
-
-3 [Jeskai Charm](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Jeskai]+[Charm]) 4 [Lightning Strike](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Lightning]+[Strike]) 3 [Voyage's End](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Voyage]+[End]) 2 [Negate](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Negate]) 2 [Gods Willing](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Gods]+[Willing]) 2 [Disdainful Stroke](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Disdainful]+[Stroke]) 
-
-##### Enchantment (5)
-
-2 [Jeskai Ascendancy](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Jeskai]+[Ascendancy]) 3 [Suspension Field](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Suspension]+[Field]) 
-
-##### Land (23)
-
-4 [Mystic Monastery](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mystic]+[Monastery]) 4 [Flooded Strand](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Flooded]+[Strand]) 4 [Battlefield Forge](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Battlefield]+[Forge]) 4 [Shivan Reef](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Shivan]+[Reef]) 4 [Mountain](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mountain]) 2 [Plains](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Plains]) 1 [Island](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Island]) 
-
-60 Cards 
-
-##### White (9)
-
-4 [Seeker of the Way](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Seeker]+[of]+[the]+[Way]) 3 [Suspension Field](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Suspension]+[Field]) 2 [Gods Willing](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Gods]+[Willing]) 
-
-##### Blue (10)
-
-2 [Jeskai Elder](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Jeskai]+[Elder]) 1 [Whirlwind Adept](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Whirlwind]+[Adept]) 3 [Voyage's End](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Voyage]+[End]) 2 [Negate](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Negate]) 2 [Disdainful Stroke](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Disdainful]+[Stroke]) 
-
-##### Red (9)
-
-4 [Monastery Swiftspear](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Monastery]+[Swiftspear]) 1 [Chandra, Pyromaster](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Chandra,]+[Pyromaster]) 4 [Lightning Strike](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Lightning]+[Strike]) 
-
-##### Multi colored (9)
-
-4 [Mantis Rider](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mantis]+[Rider]) 2 [Jeskai Ascendancy](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Jeskai]+[Ascendancy]) 3 [Jeskai Charm](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Jeskai]+[Charm]) 
-
-##### Colorless (23)
-
-4 [Mystic Monastery](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mystic]+[Monastery]) 4 [Flooded Strand](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Flooded]+[Strand]) 4 [Battlefield Forge](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Battlefield]+[Forge]) 4 [Shivan Reef](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Shivan]+[Reef]) 4 [Mountain](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mountain]) 2 [Plains](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Plains]) 1 [Island](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Island]) 
-
-60 Cards 
-
-##### 1 (6)
-
-4 [Monastery Swiftspear](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Monastery]+[Swiftspear]) 2 [Gods Willing](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Gods]+[Willing]) 
-
-##### 2 (20)
-
-4 [Seeker of the Way](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Seeker]+[of]+[the]+[Way]) 2 [Jeskai Elder](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Jeskai]+[Elder]) 4 [Lightning Strike](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Lightning]+[Strike]) 3 [Suspension Field](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Suspension]+[Field]) 3 [Voyage's End](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Voyage]+[End]) 2 [Negate](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Negate]) 2 [Disdainful Stroke](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Disdainful]+[Stroke]) 
-
-##### 3 (9)
-
-4 [Mantis Rider](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mantis]+[Rider]) 2 [Jeskai Ascendancy](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Jeskai]+[Ascendancy]) 3 [Jeskai Charm](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Jeskai]+[Charm]) 
-
-##### 4 (1)
-
-1 [Chandra, Pyromaster](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Chandra,]+[Pyromaster]) 
-
-##### 5 (1)
-
-1 [Whirlwind Adept](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Whirlwind]+[Adept]) 
-
-37 Cards 
-
-##### Common (21)
-
-4 [Mountain](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mountain]) 2 [Plains](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Plains]) 1 [Island](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Island]) 1 [Whirlwind Adept](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Whirlwind]+[Adept]) 4 [Lightning Strike](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Lightning]+[Strike]) 3 [Voyage's End](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Voyage]+[End]) 2 [Negate](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Negate]) 2 [Gods Willing](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Gods]+[Willing]) 2 [Disdainful Stroke](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Disdainful]+[Stroke]) 
-
-##### Uncommon (20)
-
-4 [Mystic Monastery](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mystic]+[Monastery]) 4 [Monastery Swiftspear](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Monastery]+[Swiftspear]) 4 [Seeker of the Way](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Seeker]+[of]+[the]+[Way]) 2 [Jeskai Elder](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Jeskai]+[Elder]) 3 [Jeskai Charm](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Jeskai]+[Charm]) 3 [Suspension Field](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Suspension]+[Field]) 
-
-##### Rare (18)
-
-4 [Flooded Strand](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Flooded]+[Strand]) 4 [Battlefield Forge](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Battlefield]+[Forge]) 4 [Shivan Reef](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Shivan]+[Reef]) 4 [Mantis Rider](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mantis]+[Rider]) 2 [Jeskai Ascendancy](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Jeskai]+[Ascendancy]) 
-
-##### Mythic (1)
-
-1 [Chandra, Pyromaster](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Chandra,]+[Pyromaster]) 
-
-60 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mystic+Monastery) 
-
-[Deal Another Hand](https://web.archive.org/web/20141104000000/http://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Flooded+Strand)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Battlefield+Forge)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Gods+Willing)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Battlefield+Forge)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Voyage%27s+End)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Negate)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mantis+Rider)
-
-#### Yuichi Kouide's Boros Touch Blue
-
-##### 
-
-[![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)](https://web.archive.org/web/20141104000000/http://magic.wizards.com/en/decklist/deck-list-10cde1f1e51a85343d139d921476d299?n=Yuichi%20Kouide%27s%20Boros%20Touch%20Blue)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (10)
-
-4 [Monastery Swiftspear](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Monastery]+[Swiftspear]) 4 [Goblin Rabblemaster](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Goblin]+[Rabblemaster]) 2 [Hushwing Gryff](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Hushwing]+[Gryff]) 
-
-##### Sorcery (3)
-
-3 [Treasure Cruise](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Treasure]+[Cruise]) 
-
-##### Instant (25)
-
-4 [Titan's Strength](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Titan]+[Strength]) 4 [Magma Jet](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Magma]+[Jet]) 4 [Searing Blood](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Searing]+[Blood]) 4 [Lightning Strike](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Lightning]+[Strike]) 4 [Deflecting Palm](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Deflecting]+[Palm]) 2 [Raise the Alarm](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Raise]+[the]+[Alarm]) 3 [Stoke the Flames](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Stoke]+[the]+[Flames]) 
-
-##### Enchantment (4)
-
-4 [Chained to the Rocks](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Chained]+[to]+[the]+[Rocks]) 
-
-##### Land (18)
-
-5 [Mountain](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mountain]) 4 [Bloodstained Mire](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Bloodstained]+[Mire]) 3 [Battlefield Forge](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Battlefield]+[Forge]) 2 [Temple of Triumph](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Temple]+[of]+[Triumph]) 2 [Shivan Reef](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Shivan]+[Reef]) 2 [Mana Confluence](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mana]+[Confluence]) 
-
-60 Cards 
-
-##### White (8)
-
-2 [Hushwing Gryff](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Hushwing]+[Gryff]) 4 [Chained to the Rocks](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Chained]+[to]+[the]+[Rocks]) 2 [Raise the Alarm](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Raise]+[the]+[Alarm]) 
-
-##### Blue (3)
-
-3 [Treasure Cruise](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Treasure]+[Cruise]) 
-
-##### Red (27)
-
-4 [Monastery Swiftspear](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Monastery]+[Swiftspear]) 4 [Goblin Rabblemaster](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Goblin]+[Rabblemaster]) 4 [Titan's Strength](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Titan]+[Strength]) 4 [Magma Jet](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Magma]+[Jet]) 4 [Searing Blood](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Searing]+[Blood]) 4 [Lightning Strike](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Lightning]+[Strike]) 3 [Stoke the Flames](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Stoke]+[the]+[Flames]) 
-
-##### Multi colored (4)
-
-4 [Deflecting Palm](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Deflecting]+[Palm]) 
-
-##### Colorless (18)
-
-5 [Mountain](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mountain]) 4 [Bloodstained Mire](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Bloodstained]+[Mire]) 3 [Battlefield Forge](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Battlefield]+[Forge]) 2 [Temple of Triumph](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Temple]+[of]+[Triumph]) 2 [Shivan Reef](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Shivan]+[Reef]) 2 [Mana Confluence](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mana]+[Confluence]) 
-
-60 Cards 
-
-##### 1 (12)
-
-4 [Monastery Swiftspear](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Monastery]+[Swiftspear]) 4 [Titan's Strength](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Titan]+[Strength]) 4 [Chained to the Rocks](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Chained]+[to]+[the]+[Rocks]) 
-
-##### 2 (18)
-
-4 [Magma Jet](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Magma]+[Jet]) 4 [Searing Blood](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Searing]+[Blood]) 4 [Lightning Strike](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Lightning]+[Strike]) 4 [Deflecting Palm](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Deflecting]+[Palm]) 2 [Raise the Alarm](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Raise]+[the]+[Alarm]) 
-
-##### 3 (6)
-
-4 [Goblin Rabblemaster](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Goblin]+[Rabblemaster]) 2 [Hushwing Gryff](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Hushwing]+[Gryff]) 
-
-##### 4 (3)
-
-3 [Stoke the Flames](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Stoke]+[the]+[Flames]) 
-
-##### 8 (3)
-
-3 [Treasure Cruise](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Treasure]+[Cruise]) 
-
-42 Cards 
-
-##### Common (18)
-
-5 [Mountain](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mountain]) 4 [Titan's Strength](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Titan]+[Strength]) 4 [Lightning Strike](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Lightning]+[Strike]) 2 [Raise the Alarm](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Raise]+[the]+[Alarm]) 3 [Treasure Cruise](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Treasure]+[Cruise]) 
-
-##### Uncommon (15)
-
-4 [Monastery Swiftspear](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Monastery]+[Swiftspear]) 4 [Magma Jet](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Magma]+[Jet]) 4 [Searing Blood](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Searing]+[Blood]) 3 [Stoke the Flames](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Stoke]+[the]+[Flames]) 
-
-##### Rare (27)
-
-4 [Bloodstained Mire](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Bloodstained]+[Mire]) 3 [Battlefield Forge](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Battlefield]+[Forge]) 2 [Temple of Triumph](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Temple]+[of]+[Triumph]) 2 [Shivan Reef](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Shivan]+[Reef]) 2 [Mana Confluence](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mana]+[Confluence]) 4 [Goblin Rabblemaster](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Goblin]+[Rabblemaster]) 2 [Hushwing Gryff](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Hushwing]+[Gryff]) 4 [Chained to the Rocks](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Chained]+[to]+[the]+[Rocks]) 4 [Deflecting Palm](https://web.archive.org/web/20141104000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Deflecting]+[Palm]) 
-
-60 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain) 
-
-[Deal Another Hand](https://web.archive.org/web/20141104000000/http://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Magma+Jet)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Searing+Blood)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Raise+the+Alarm)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Chained+to+the+Rocks)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mana+Confluence)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Titan%27s+Strength)
+<section class="archive-deck" data-deck id="jaymic_schliesmans_howling_jeskai">
+<h2>Jaymic Schliesman's Howling Jeskai</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Planeswalker (3)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Chandra,]+[Pyromaster]">Chandra, Pyromaster</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sarkhan,]+[the]+[Dragonspeaker]">Sarkhan, the Dragonspeaker</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Creature (12)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mantis]+[Rider]">Mantis Rider</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Narset,]+[Enlightened]+[Master]">Narset, Enlightened Master</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Monastery]+[Swiftspear]">Monastery Swiftspear</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Seeker]+[of]+[the]+[Way]">Seeker of the Way</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (5)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Howl]+[of]+[the]+[Horde]">Howl of the Horde</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Treasure]+[Cruise]">Treasure Cruise</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (16)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Jeskai]+[Charm]">Jeskai Charm</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Lightning]+[Strike]">Lightning Strike</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Stoke]+[the]+[Flames]">Stoke the Flames</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Magma]+[Jet]">Magma Jet</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (24)</h4>
+<ul>
+<li data-quantity="10"><span class="archive-deck-quantity">10</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mountain]">Mountain</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Plains]">Plains</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Island]">Island</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mystic]+[Monastery]">Mystic Monastery</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Temple]+[of]+[Epiphany]">Temple of Epiphany</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Temple]+[of]+[Triumph]">Temple of Triumph</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
+
+<section class="archive-deck" data-deck id="james_mullens_jeskai_basketball">
+<h2>James Mullen's Jeskai Basketball</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (17)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Battlefield]+[Thaumaturge]">Battlefield Thaumaturge</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Seeker]+[of]+[the]+[Way]">Seeker of the Way</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Spellheart]+[Chimera]">Spellheart Chimera</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Flame-Wreathed]+[Phoenix]">Flame-Wreathed Phoenix</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Warden]+[of]+[the]+[Eye]">Warden of the Eye</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (18)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Icy]+[Blast]">Icy Blast</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Force]+[Away]">Force Away</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Voyage]+[End]">Voyage's End</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Jeskai]+[Charm]">Jeskai Charm</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Steam]+[Augury]">Steam Augury</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (2)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Jeskai]+[Ascendancy]">Jeskai Ascendancy</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (23)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Battlefield]+[Forge]">Battlefield Forge</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Shivan]+[Reef]">Shivan Reef</a></li>
+<li data-quantity="6"><span class="archive-deck-quantity">6</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Island]">Island</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Temple]+[of]+[Epiphany]">Temple of Epiphany</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Temple]+[of]+[Enlightenment]">Temple of Enlightenment</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mountain]">Mountain</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
+
+<section class="archive-deck" data-deck id="noda_teppeis_double_double_double">
+<h2>Noda Teppei's Double Double Double!</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Planeswalker (1)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Jace,]+[the]+[Living]+[Guildpact]">Jace, the Living Guildpact</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (3)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Anger]+[of]+[the]+[Gods]">Anger of the Gods</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[End]+[Hostilities]">End Hostilities</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Treasure]+[Cruise]">Treasure Cruise</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (29)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Magma]+[Jet]">Magma Jet</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Lightning]+[Strike]">Lightning Strike</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Voyage]+[End]">Voyage's End</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Deflecting]+[Palm]">Deflecting Palm</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Negate]">Negate</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Disdainful]+[Stroke]">Disdainful Stroke</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dissolve]">Dissolve</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dissipate]">Dissipate</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Pillar]+[of]+[Light]">Pillar of Light</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Jeskai]+[Charm]">Jeskai Charm</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Steam]+[Augury]">Steam Augury</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mindswipe]">Mindswipe</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dig]+[Through]+[Time]">Dig Through Time</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (3)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Quiet]+[Contemplation]">Quiet Contemplation</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dictate]+[of]+[the]+[Twin]+[Gods]">Dictate of the Twin Gods</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (24)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Temple]+[of]+[Enlightenment]">Temple of Enlightenment</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Temple]+[of]+[Triumph]">Temple of Triumph</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Temple]+[of]+[Epiphany]">Temple of Epiphany</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mystic]+[Monastery]">Mystic Monastery</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Shivan]+[Reef]">Shivan Reef</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Plains]">Plains</a></li>
+<li data-quantity="5"><span class="archive-deck-quantity">5</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Island]">Island</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mountain]">Mountain</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
+
+<section class="archive-deck" data-deck id="oklamahomixers_ascen-dance">
+<h2>OklamahoMixer's Ascen-dance!</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (8)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dakra]+[Mystic]">Dakra Mystic</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ornithopter]">Ornithopter</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (11)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Taigam]+[Scheming]">Taigam's Scheming</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Treasure]+[Cruise]">Treasure Cruise</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Tormenting]+[Voice]">Tormenting Voice</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (7)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Swan]+[Song]">Swan Song</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Defiant]+[Strike]">Defiant Strike</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Retraction]+[Helix]">Retraction Helix</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (10)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Astral]+[Cornucopia]">Astral Cornucopia</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Briber]+[Purse]">Briber's Purse</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Springleaf]+[Drum]">Springleaf Drum</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Altar]+[of]+[the]+[Brood]">Altar of the Brood</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Jeskai]+[Ascendancy]">Jeskai Ascendancy</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (20)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Temple]+[of]+[Epiphany]">Temple of Epiphany</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mana]+[Confluence]">Mana Confluence</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Battlefield]+[Forge]">Battlefield Forge</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Shivan]+[Reef]">Shivan Reef</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Flooded]+[Strand]">Flooded Strand</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Plains]">Plains</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Island]">Island</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
+
+<section class="archive-deck" data-deck id="brandon_dauers_jeskai_heroic">
+<h2>Brandon Dauer's Jeskai Heroic</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (16)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Favored]+[Hoplite]">Favored Hoplite</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Akroan]+[Crusader]">Akroan Crusader</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Battlewise]+[Hoplite]">Battlewise Hoplite</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Akroan]+[Skyguard]">Akroan Skyguard</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Launch]+[the]+[Fleet]">Launch the Fleet</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (12)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Titan]+[Strength]">Titan's Strength</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Defiant]+[Strike]">Defiant Strike</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Gods]+[Willing]">Gods Willing</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (8)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Aqueous]+[Form]">Aqueous Form</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dragon]+[Mantle]">Dragon Mantle</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (20)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Battlefield]+[Forge]">Battlefield Forge</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mana]+[Confluence]">Mana Confluence</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Flooded]+[Strand]">Flooded Strand</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Plains]">Plains</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Island]">Island</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Shivan]+[Reef]">Shivan Reef</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
+
+<section class="archive-deck" data-deck id="davs_jeskai_walkers">
+<h2>Dav's Jeskai 'Walkers</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Planeswalker (6)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sarkhan,]+[the]+[Dragonspeaker]">Sarkhan, the Dragonspeaker</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Elspeth,]+[Sun]+[Champion]">Elspeth, Sun's Champion</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (10)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[End]+[Hostilities]">End Hostilities</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Anger]+[of]+[the]+[Gods]">Anger of the Gods</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Divination]">Divination</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (19)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Lightning]+[Strike]">Lightning Strike</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Magma]+[Jet]">Magma Jet</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Jeskai]+[Charm]">Jeskai Charm</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dissolve]">Dissolve</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dig]+[Through]+[Time]">Dig Through Time</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (25)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mystic]+[Monastery]">Mystic Monastery</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Temple]+[of]+[Epiphany]">Temple of Epiphany</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Temple]+[of]+[Triumph]">Temple of Triumph</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Temple]+[of]+[Enlightenment]">Temple of Enlightenment</a></li>
+<li data-quantity="7"><span class="archive-deck-quantity">7</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mountain]">Mountain</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Plains]">Plains</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Island]">Island</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
+
+<section class="archive-deck" data-deck id="ryota_nishimuras_skybind_tokens">
+<h2>Ryota Nishimura's Skybind Tokens</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (11)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Forgeborn]+[Oreads]">Forgeborn Oreads</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mnemonic]+[Wall]">Mnemonic Wall</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Clever]+[Impersonator]">Clever Impersonator</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Warden]+[of]+[the]+[Eye]">Warden of the Eye</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Heliod,]+[God]+[of]+[the]+[Sun]">Heliod, God of the Sun</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (8)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[End]+[Hostilities]">End Hostilities</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Divination]">Divination</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Whelming]+[Wave]">Whelming Wave</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Twinflame]">Twinflame</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (8)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Fated]+[Infatuation]">Fated Infatuation</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Stoke]+[the]+[Flames]">Stoke the Flames</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Lightning]+[Strike]">Lightning Strike</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (2)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Spear]+[of]+[Heliod]">Spear of Heliod</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (7)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Skybind]">Skybind</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Font]+[of]+[Fortunes]">Font of Fortunes</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (24)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Temple]+[of]+[Enlightenment]">Temple of Enlightenment</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Temple]+[of]+[Epiphany]">Temple of Epiphany</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Temple]+[of]+[Triumph]">Temple of Triumph</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mystic]+[Monastery]">Mystic Monastery</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Swiftwater]+[Cliffs]">Swiftwater Cliffs</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Tranquil]+[Cove]">Tranquil Cove</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Evolving]+[Wilds]">Evolving Wilds</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Nykthos,]+[Shrine]+[to]+[Nyx]">Nykthos, Shrine to Nyx</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mountain]">Mountain</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Plains]">Plains</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Island]">Island</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
+
+<section class="archive-deck" data-deck id="frogues_prowess_tempo">
+<h2>FROGUE's Prowess Tempo</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Planeswalker (1)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Chandra,]+[Pyromaster]">Chandra, Pyromaster</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Creature (15)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Monastery]+[Swiftspear]">Monastery Swiftspear</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Seeker]+[of]+[the]+[Way]">Seeker of the Way</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Jeskai]+[Elder]">Jeskai Elder</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mantis]+[Rider]">Mantis Rider</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Whirlwind]+[Adept]">Whirlwind Adept</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (16)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Jeskai]+[Charm]">Jeskai Charm</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Lightning]+[Strike]">Lightning Strike</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Voyage]+[End]">Voyage's End</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Negate]">Negate</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Gods]+[Willing]">Gods Willing</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Disdainful]+[Stroke]">Disdainful Stroke</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (5)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Jeskai]+[Ascendancy]">Jeskai Ascendancy</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Suspension]+[Field]">Suspension Field</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (23)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mystic]+[Monastery]">Mystic Monastery</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Flooded]+[Strand]">Flooded Strand</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Battlefield]+[Forge]">Battlefield Forge</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Shivan]+[Reef]">Shivan Reef</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mountain]">Mountain</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Plains]">Plains</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Island]">Island</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
+
+<section class="archive-deck" data-deck id="yuichi_kouides_boros_touch_blue">
+<h2>Yuichi Kouide's Boros Touch Blue</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (10)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Monastery]+[Swiftspear]">Monastery Swiftspear</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Goblin]+[Rabblemaster]">Goblin Rabblemaster</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Hushwing]+[Gryff]">Hushwing Gryff</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (3)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Treasure]+[Cruise]">Treasure Cruise</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (25)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Titan]+[Strength]">Titan's Strength</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Magma]+[Jet]">Magma Jet</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Searing]+[Blood]">Searing Blood</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Lightning]+[Strike]">Lightning Strike</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Deflecting]+[Palm]">Deflecting Palm</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Raise]+[the]+[Alarm]">Raise the Alarm</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Stoke]+[the]+[Flames]">Stoke the Flames</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Chained]+[to]+[the]+[Rocks]">Chained to the Rocks</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (18)</h4>
+<ul>
+<li data-quantity="5"><span class="archive-deck-quantity">5</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mountain]">Mountain</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Bloodstained]+[Mire]">Bloodstained Mire</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Battlefield]+[Forge]">Battlefield Forge</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Temple]+[of]+[Triumph]">Temple of Triumph</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Shivan]+[Reef]">Shivan Reef</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mana]+[Confluence]">Mana Confluence</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 # Goodbye Jeskai, Hello Mardu!
 

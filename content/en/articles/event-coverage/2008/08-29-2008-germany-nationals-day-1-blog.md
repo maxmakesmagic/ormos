@@ -223,109 +223,76 @@ If that happens to you at home, Wizards representative Ingo Muhs noted that you 
 
 ![](https://i.ormos.uk/eb/3a/eb3a4664255f0f2f38180fd362785c0b5845f698f958336ef07b7a96a336f1e8.jpg)*Hands up! Baby, hands up! Gimme boosters, gimme gimme boosters...*Back to Teardrop’s draft, Morningtide bestowed two [Pack’s Disdain](https://web.archive.org/web/20080829000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pack%E2%80%99s+Disdain) (first and third pick) on him, as well as Violette Blüte for his second pick. He ended up with a 41-card deck that had more than ten actual removal spells. “I hope I can go 2-2 with this”, said Thomas Jungmann. That largely depends on his opponents. His Mono-Red deck took him to a 2-1 result in the first three Standard rounds, so 2-2 would not be enough to keep Thomas Jungmann in serious contention.
 
-#### Thomas Jungmann
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (13)
-
-2 [Goldmeadow Dodger](https://web.archive.org/web/20080829000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoldmeadow%5D+%5BDodger%5D) 1 [Prickly Boggart](https://web.archive.org/web/20080829000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPrickly%5D+%5BBoggart%5D) 1 [Frogtosser Banneret](https://web.archive.org/web/20080829000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFrogtosser%5D+%5BBanneret%5D) 1 [Ghostly Changeling](https://web.archive.org/web/20080829000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGhostly%5D+%5BChangeling%5D) 1 [Boggart Loggers](https://web.archive.org/web/20080829000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBoggart%5D+%5BLoggers%5D) 2 [Kinsbaile Balloonist](https://web.archive.org/web/20080829000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKinsbaile%5D+%5BBalloonist%5D) 1 [Kithkin Healer](https://web.archive.org/web/20080829000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKithkin%5D+%5BHealer%5D) 1 [Hornet Harasser](https://web.archive.org/web/20080829000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHornet%5D+%5BHarasser%5D) 1 [Stinkdrinker Bandit](https://web.archive.org/web/20080829000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStinkdrinker%5D+%5BBandit%5D) 1 [Shriekmaw](https://web.archive.org/web/20080829000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShriekmaw%5D) 1 [Cairn Wanderer](https://web.archive.org/web/20080829000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCairn%5D+%5BWanderer%5D) 
-
-##### Sorcery (4)
-
-1 [Fodder Launch](https://web.archive.org/web/20080829000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFodder%5D+%5BLaunch%5D) 1 [Morsel Theft](https://web.archive.org/web/20080829000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMorsel%5D+%5BTheft%5D) 1 [Weed Strangle](https://web.archive.org/web/20080829000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWeed%5D+%5BStrangle%5D) 1 [Final Revels](https://web.archive.org/web/20080829000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFinal%5D+%5BRevels%5D) 
-
-##### Instant (2)
-
-2 [Pack's Disdain](https://web.archive.org/web/20080829000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPack%5D+%5BDisdain%5D) 
-
-##### Artifact (2)
-
-1 [Springleaf Drum](https://web.archive.org/web/20080829000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpringleaf%5D+%5BDrum%5D) 1 [Runed Stalactite](https://web.archive.org/web/20080829000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRuned%5D+%5BStalactite%5D) 
-
-##### Enchantment (1)
-
-1 [Oblivion Ring](https://web.archive.org/web/20080829000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOblivion%5D+%5BRing%5D) 
-
-##### Land (17)
-
-1 [Vivid Marsh](https://web.archive.org/web/20080829000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVivid%5D+%5BMarsh%5D) 1 [Vivid Meadow](https://web.archive.org/web/20080829000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVivid%5D+%5BMeadow%5D) 6 [Plains](https://web.archive.org/web/20080829000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 9 [Swamp](https://web.archive.org/web/20080829000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 
-
-##### Tribal instant (2)
-
-1 [Crib Swap](https://web.archive.org/web/20080829000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrib%5D+%5BSwap%5D) 1 [Violet Pall](https://web.archive.org/web/20080829000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BViolet%5D+%5BPall%5D) 
-
-41 Cards 
-
-##### White (7)
-
-2 [Goldmeadow Dodger](https://web.archive.org/web/20080829000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoldmeadow%5D+%5BDodger%5D) 2 [Kinsbaile Balloonist](https://web.archive.org/web/20080829000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKinsbaile%5D+%5BBalloonist%5D) 1 [Kithkin Healer](https://web.archive.org/web/20080829000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKithkin%5D+%5BHealer%5D) 1 [Oblivion Ring](https://web.archive.org/web/20080829000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOblivion%5D+%5BRing%5D) 1 [Crib Swap](https://web.archive.org/web/20080829000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrib%5D+%5BSwap%5D) 
-
-##### Black (15)
-
-1 [Prickly Boggart](https://web.archive.org/web/20080829000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPrickly%5D+%5BBoggart%5D) 1 [Frogtosser Banneret](https://web.archive.org/web/20080829000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFrogtosser%5D+%5BBanneret%5D) 1 [Ghostly Changeling](https://web.archive.org/web/20080829000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGhostly%5D+%5BChangeling%5D) 1 [Boggart Loggers](https://web.archive.org/web/20080829000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBoggart%5D+%5BLoggers%5D) 1 [Hornet Harasser](https://web.archive.org/web/20080829000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHornet%5D+%5BHarasser%5D) 1 [Stinkdrinker Bandit](https://web.archive.org/web/20080829000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStinkdrinker%5D+%5BBandit%5D) 1 [Shriekmaw](https://web.archive.org/web/20080829000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShriekmaw%5D) 1 [Cairn Wanderer](https://web.archive.org/web/20080829000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCairn%5D+%5BWanderer%5D) 2 [Pack's Disdain](https://web.archive.org/web/20080829000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPack%5D+%5BDisdain%5D) 1 [Fodder Launch](https://web.archive.org/web/20080829000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFodder%5D+%5BLaunch%5D) 1 [Morsel Theft](https://web.archive.org/web/20080829000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMorsel%5D+%5BTheft%5D) 1 [Weed Strangle](https://web.archive.org/web/20080829000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWeed%5D+%5BStrangle%5D) 1 [Final Revels](https://web.archive.org/web/20080829000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFinal%5D+%5BRevels%5D) 1 [Violet Pall](https://web.archive.org/web/20080829000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BViolet%5D+%5BPall%5D) 
-
-##### Colorless (19)
-
-1 [Vivid Marsh](https://web.archive.org/web/20080829000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVivid%5D+%5BMarsh%5D) 1 [Vivid Meadow](https://web.archive.org/web/20080829000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVivid%5D+%5BMeadow%5D) 6 [Plains](https://web.archive.org/web/20080829000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 9 [Swamp](https://web.archive.org/web/20080829000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 1 [Springleaf Drum](https://web.archive.org/web/20080829000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpringleaf%5D+%5BDrum%5D) 1 [Runed Stalactite](https://web.archive.org/web/20080829000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRuned%5D+%5BStalactite%5D) 
-
-41 Cards 
-
-##### 1 (5)
-
-2 [Goldmeadow Dodger](https://web.archive.org/web/20080829000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoldmeadow%5D+%5BDodger%5D) 1 [Prickly Boggart](https://web.archive.org/web/20080829000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPrickly%5D+%5BBoggart%5D) 1 [Springleaf Drum](https://web.archive.org/web/20080829000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpringleaf%5D+%5BDrum%5D) 1 [Runed Stalactite](https://web.archive.org/web/20080829000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRuned%5D+%5BStalactite%5D) 
-
-##### 2 (3)
-
-1 [Frogtosser Banneret](https://web.archive.org/web/20080829000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFrogtosser%5D+%5BBanneret%5D) 2 [Pack's Disdain](https://web.archive.org/web/20080829000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPack%5D+%5BDisdain%5D) 
-
-##### 3 (5)
-
-1 [Ghostly Changeling](https://web.archive.org/web/20080829000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGhostly%5D+%5BChangeling%5D) 1 [Boggart Loggers](https://web.archive.org/web/20080829000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBoggart%5D+%5BLoggers%5D) 1 [Kithkin Healer](https://web.archive.org/web/20080829000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKithkin%5D+%5BHealer%5D) 1 [Oblivion Ring](https://web.archive.org/web/20080829000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOblivion%5D+%5BRing%5D) 1 [Crib Swap](https://web.archive.org/web/20080829000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrib%5D+%5BSwap%5D) 
-
-##### 4 (6)
-
-2 [Kinsbaile Balloonist](https://web.archive.org/web/20080829000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKinsbaile%5D+%5BBalloonist%5D) 1 [Hornet Harasser](https://web.archive.org/web/20080829000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHornet%5D+%5BHarasser%5D) 1 [Stinkdrinker Bandit](https://web.archive.org/web/20080829000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStinkdrinker%5D+%5BBandit%5D) 1 [Fodder Launch](https://web.archive.org/web/20080829000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFodder%5D+%5BLaunch%5D) 1 [Morsel Theft](https://web.archive.org/web/20080829000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMorsel%5D+%5BTheft%5D) 
-
-##### 5 (5)
-
-1 [Shriekmaw](https://web.archive.org/web/20080829000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShriekmaw%5D) 1 [Cairn Wanderer](https://web.archive.org/web/20080829000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCairn%5D+%5BWanderer%5D) 1 [Weed Strangle](https://web.archive.org/web/20080829000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWeed%5D+%5BStrangle%5D) 1 [Final Revels](https://web.archive.org/web/20080829000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFinal%5D+%5BRevels%5D) 1 [Violet Pall](https://web.archive.org/web/20080829000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BViolet%5D+%5BPall%5D) 
-
-24 Cards 
-
-##### Common (31)
-
-6 [Plains](https://web.archive.org/web/20080829000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 9 [Swamp](https://web.archive.org/web/20080829000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 2 [Goldmeadow Dodger](https://web.archive.org/web/20080829000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoldmeadow%5D+%5BDodger%5D) 1 [Prickly Boggart](https://web.archive.org/web/20080829000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPrickly%5D+%5BBoggart%5D) 1 [Frogtosser Banneret](https://web.archive.org/web/20080829000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFrogtosser%5D+%5BBanneret%5D) 1 [Ghostly Changeling](https://web.archive.org/web/20080829000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGhostly%5D+%5BChangeling%5D) 1 [Boggart Loggers](https://web.archive.org/web/20080829000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBoggart%5D+%5BLoggers%5D) 2 [Kinsbaile Balloonist](https://web.archive.org/web/20080829000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKinsbaile%5D+%5BBalloonist%5D) 1 [Kithkin Healer](https://web.archive.org/web/20080829000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKithkin%5D+%5BHealer%5D) 1 [Hornet Harasser](https://web.archive.org/web/20080829000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHornet%5D+%5BHarasser%5D) 2 [Pack's Disdain](https://web.archive.org/web/20080829000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPack%5D+%5BDisdain%5D) 1 [Runed Stalactite](https://web.archive.org/web/20080829000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRuned%5D+%5BStalactite%5D) 1 [Morsel Theft](https://web.archive.org/web/20080829000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMorsel%5D+%5BTheft%5D) 1 [Weed Strangle](https://web.archive.org/web/20080829000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWeed%5D+%5BStrangle%5D) 1 [Violet Pall](https://web.archive.org/web/20080829000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BViolet%5D+%5BPall%5D) 
-
-##### Uncommon (9)
-
-1 [Vivid Marsh](https://web.archive.org/web/20080829000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVivid%5D+%5BMarsh%5D) 1 [Vivid Meadow](https://web.archive.org/web/20080829000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVivid%5D+%5BMeadow%5D) 1 [Stinkdrinker Bandit](https://web.archive.org/web/20080829000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStinkdrinker%5D+%5BBandit%5D) 1 [Shriekmaw](https://web.archive.org/web/20080829000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShriekmaw%5D) 1 [Springleaf Drum](https://web.archive.org/web/20080829000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpringleaf%5D+%5BDrum%5D) 1 [Oblivion Ring](https://web.archive.org/web/20080829000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOblivion%5D+%5BRing%5D) 1 [Crib Swap](https://web.archive.org/web/20080829000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrib%5D+%5BSwap%5D) 1 [Fodder Launch](https://web.archive.org/web/20080829000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFodder%5D+%5BLaunch%5D) 1 [Final Revels](https://web.archive.org/web/20080829000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFinal%5D+%5BRevels%5D) 
-
-##### Rare (1)
-
-1 [Cairn Wanderer](https://web.archive.org/web/20080829000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCairn%5D+%5BWanderer%5D) 
-
-41 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Vivid+Marsh)
-
-[Deal Another Hand](https://web.archive.org/web/20080829000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Morsel+Theft)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Final+Revels)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Violet+Pall)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Plains)
-
-a:25:{i:0;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Vivid Marsh";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Vivid Meadow";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"6";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Plains";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"9";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:5:"Swamp";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Goldmeadow Dodger";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Prickly Boggart";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Frogtosser Banneret";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Ghostly Changeling";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Boggart Loggers";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Kinsbaile Balloonist";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Kithkin Healer";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Hornet Harasser";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Stinkdrinker Bandit";s:22:"field\_card\_image\_front";a:0:{}}}i:13;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Shriekmaw";s:22:"field\_card\_image\_front";a:0:{}}}i:14;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Cairn Wanderer";s:22:"field\_card\_image\_front";a:0:{}}}i:15;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Pack's Disdain";s:22:"field\_card\_image\_front";a:0:{}}}i:16;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Springleaf Drum";s:22:"field\_card\_image\_front";a:0:{}}}i:17;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Runed Stalactite";s:22:"field\_card\_image\_front";a:0:{}}}i:18;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Oblivion Ring";s:22:"field\_card\_image\_front";a:0:{}}}i:19;O:8:"stdClass":3:{s:4:"type";s:14:"tribal instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Crib Swap";s:22:"field\_card\_image\_front";a:0:{}}}i:20;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Fodder Launch";s:22:"field\_card\_image\_front";a:0:{}}}i:21;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Morsel Theft";s:22:"field\_card\_image\_front";a:0:{}}}i:22;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Weed Strangle";s:22:"field\_card\_image\_front";a:0:{}}}i:23;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Final Revels";s:22:"field\_card\_image\_front";a:0:{}}}i:24;O:8:"stdClass":3:{s:4:"type";s:14:"tribal instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Violet Pall";s:22:"field\_card\_image\_front";a:0:{}}}} 
+<section class="archive-deck" data-deck id="thomas_jungmann">
+<h2>Thomas Jungmann</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (41)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (13)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoldmeadow%5D+%5BDodger%5D">Goldmeadow Dodger</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPrickly%5D+%5BBoggart%5D">Prickly Boggart</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFrogtosser%5D+%5BBanneret%5D">Frogtosser Banneret</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGhostly%5D+%5BChangeling%5D">Ghostly Changeling</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBoggart%5D+%5BLoggers%5D">Boggart Loggers</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKinsbaile%5D+%5BBalloonist%5D">Kinsbaile Balloonist</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKithkin%5D+%5BHealer%5D">Kithkin Healer</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHornet%5D+%5BHarasser%5D">Hornet Harasser</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStinkdrinker%5D+%5BBandit%5D">Stinkdrinker Bandit</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShriekmaw%5D">Shriekmaw</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCairn%5D+%5BWanderer%5D">Cairn Wanderer</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (4)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFodder%5D+%5BLaunch%5D">Fodder Launch</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMorsel%5D+%5BTheft%5D">Morsel Theft</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWeed%5D+%5BStrangle%5D">Weed Strangle</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFinal%5D+%5BRevels%5D">Final Revels</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (2)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPack%5D+%5BDisdain%5D">Pack's Disdain</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (2)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpringleaf%5D+%5BDrum%5D">Springleaf Drum</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRuned%5D+%5BStalactite%5D">Runed Stalactite</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (1)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOblivion%5D+%5BRing%5D">Oblivion Ring</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (17)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVivid%5D+%5BMarsh%5D">Vivid Marsh</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVivid%5D+%5BMeadow%5D">Vivid Meadow</a></li>
+<li data-quantity="6"><span class="archive-deck-quantity">6</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D">Plains</a></li>
+<li data-quantity="9"><span class="archive-deck-quantity">9</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D">Swamp</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Tribal instant (2)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrib%5D+%5BSwap%5D">Crib Swap</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BViolet%5D+%5BPall%5D">Violet Pall</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
  
 

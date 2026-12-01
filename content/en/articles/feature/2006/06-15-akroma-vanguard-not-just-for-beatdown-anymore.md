@@ -102,109 +102,75 @@ Did some more playtesting and had some great results in the casual room, especia
 
 After playing more games in the casual room, I start to feel more and more confident in the deck. It just keeps winning! I decide to check to see if there are any 2x Standard Vanguard tournaments coming up, and sure enough one starts in 5 minutes! I suddenly realize I have no sideboard, so I scramble to put one together and sign up in time to jump in. This is what I played:
 
-#### Akroma Nephilim, by Bennie Smith
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (20)
-
-4 [Dune-Brood Nephilim](https://web.archive.org/web/20060615000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDune-Brood%5D+%5BNephilim%5D) 4 [Glint-Eye Nephilim](https://web.archive.org/web/20060615000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGlint-Eye%5D+%5BNephilim%5D) 4 [Ink-Treader Nephilim](https://web.archive.org/web/20060615000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInk-Treader%5D+%5BNephilim%5D) 4 [Witch-Maw Nephilim](https://web.archive.org/web/20060615000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWitch-Maw%5D+%5BNephilim%5D) 4 [Yore-Tiller Nephilim](https://web.archive.org/web/20060615000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BYore-Tiller%5D+%5BNephilim%5D) 
-
-##### Sorcery (4)
-
-4 [Farseek](https://web.archive.org/web/20060615000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFarseek%5D) 
-
-##### Instant (4)
-
-4 [Might of the Nephilim](https://web.archive.org/web/20060615000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMight%5D+%5Bof%5D+%5Bthe%5D+%5BNephilim%5D) 
-
-##### Enchantment (4)
-
-4 [Utopia Sprawl](https://web.archive.org/web/20060615000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUtopia%5D+%5BSprawl%5D) 
-
-##### Land (24)
-
-1 [Island](https://web.archive.org/web/20060615000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 1 [Mountain](https://web.archive.org/web/20060615000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 4 [Overgrown Tomb](https://web.archive.org/web/20060615000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOvergrown%5D+%5BTomb%5D) 1 [Plains](https://web.archive.org/web/20060615000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 4 [Stomping Ground](https://web.archive.org/web/20060615000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStomping%5D+%5BGround%5D) 1 [Swamp](https://web.archive.org/web/20060615000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 4 [Temple Garden](https://web.archive.org/web/20060615000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTemple%5D+%5BGarden%5D) 4 [Breeding Pool](https://web.archive.org/web/20060615000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBreeding%5D+%5BPool%5D) 4 [Pillar of the Paruns](https://web.archive.org/web/20060615000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPillar%5D+%5Bof%5D+%5Bthe%5D+%5BParuns%5D) 
-
-##### Other (4)
-
-4 Crime/Punishment 
-
-60 Cards 
-
-##### Sideboard (15)
-
-3 [Arashi, the Sky Asunder](https://web.archive.org/web/20060615000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArashi,%5D+%5Bthe%5D+%5BSky%5D+%5BAsunder%5D) 4 [Leyline of Lifeforce](https://web.archive.org/web/20060615000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLeyline%5D+%5Bof%5D+%5BLifeforce%5D) 4 [Worship](https://web.archive.org/web/20060615000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWorship%5D) 4 Hide/Seek 
-
-##### White (4)
-
-4 [Worship](https://web.archive.org/web/20060615000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWorship%5D) 
-
-##### Green (19)
-
-4 [Farseek](https://web.archive.org/web/20060615000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFarseek%5D) 4 [Might of the Nephilim](https://web.archive.org/web/20060615000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMight%5D+%5Bof%5D+%5Bthe%5D+%5BNephilim%5D) 4 [Utopia Sprawl](https://web.archive.org/web/20060615000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUtopia%5D+%5BSprawl%5D) 3 [Arashi, the Sky Asunder](https://web.archive.org/web/20060615000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArashi,%5D+%5Bthe%5D+%5BSky%5D+%5BAsunder%5D) 4 [Leyline of Lifeforce](https://web.archive.org/web/20060615000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLeyline%5D+%5Bof%5D+%5BLifeforce%5D) 
-
-##### Multi colored (20)
-
-4 [Dune-Brood Nephilim](https://web.archive.org/web/20060615000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDune-Brood%5D+%5BNephilim%5D) 4 [Glint-Eye Nephilim](https://web.archive.org/web/20060615000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGlint-Eye%5D+%5BNephilim%5D) 4 [Ink-Treader Nephilim](https://web.archive.org/web/20060615000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInk-Treader%5D+%5BNephilim%5D) 4 [Witch-Maw Nephilim](https://web.archive.org/web/20060615000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWitch-Maw%5D+%5BNephilim%5D) 4 [Yore-Tiller Nephilim](https://web.archive.org/web/20060615000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BYore-Tiller%5D+%5BNephilim%5D) 
-
-##### Colorless (32)
-
-1 [Island](https://web.archive.org/web/20060615000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 1 [Mountain](https://web.archive.org/web/20060615000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 4 [Overgrown Tomb](https://web.archive.org/web/20060615000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOvergrown%5D+%5BTomb%5D) 1 [Plains](https://web.archive.org/web/20060615000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 4 [Stomping Ground](https://web.archive.org/web/20060615000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStomping%5D+%5BGround%5D) 1 [Swamp](https://web.archive.org/web/20060615000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 4 [Temple Garden](https://web.archive.org/web/20060615000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTemple%5D+%5BGarden%5D) 4 [Breeding Pool](https://web.archive.org/web/20060615000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBreeding%5D+%5BPool%5D) 4 [Pillar of the Paruns](https://web.archive.org/web/20060615000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPillar%5D+%5Bof%5D+%5Bthe%5D+%5BParuns%5D) 4 Crime/Punishment 4 Hide/Seek 
-
-75 Cards 
-
-##### 1 (4)
-
-4 [Utopia Sprawl](https://web.archive.org/web/20060615000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUtopia%5D+%5BSprawl%5D) 
-
-##### 2 (8)
-
-4 [Farseek](https://web.archive.org/web/20060615000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFarseek%5D) 4 [Might of the Nephilim](https://web.archive.org/web/20060615000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMight%5D+%5Bof%5D+%5Bthe%5D+%5BNephilim%5D) 
-
-##### 4 (28)
-
-4 [Dune-Brood Nephilim](https://web.archive.org/web/20060615000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDune-Brood%5D+%5BNephilim%5D) 4 [Glint-Eye Nephilim](https://web.archive.org/web/20060615000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGlint-Eye%5D+%5BNephilim%5D) 4 [Ink-Treader Nephilim](https://web.archive.org/web/20060615000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInk-Treader%5D+%5BNephilim%5D) 4 [Witch-Maw Nephilim](https://web.archive.org/web/20060615000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWitch-Maw%5D+%5BNephilim%5D) 4 [Yore-Tiller Nephilim](https://web.archive.org/web/20060615000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BYore-Tiller%5D+%5BNephilim%5D) 4 [Leyline of Lifeforce](https://web.archive.org/web/20060615000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLeyline%5D+%5Bof%5D+%5BLifeforce%5D) 4 [Worship](https://web.archive.org/web/20060615000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWorship%5D) 
-
-##### 5 (3)
-
-3 [Arashi, the Sky Asunder](https://web.archive.org/web/20060615000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArashi,%5D+%5Bthe%5D+%5BSky%5D+%5BAsunder%5D) 
-
-43 Cards 
-
-##### Common (24)
-
-1 [Island](https://web.archive.org/web/20060615000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 1 [Mountain](https://web.archive.org/web/20060615000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 1 [Plains](https://web.archive.org/web/20060615000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 1 [Swamp](https://web.archive.org/web/20060615000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 4 [Farseek](https://web.archive.org/web/20060615000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFarseek%5D) 4 Crime/Punishment 4 [Utopia Sprawl](https://web.archive.org/web/20060615000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUtopia%5D+%5BSprawl%5D) 4 [Worship](https://web.archive.org/web/20060615000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWorship%5D) 4 Hide/Seek 
-
-##### Uncommon (4)
-
-4 [Might of the Nephilim](https://web.archive.org/web/20060615000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMight%5D+%5Bof%5D+%5Bthe%5D+%5BNephilim%5D) 
-
-##### Rare (47)
-
-4 [Overgrown Tomb](https://web.archive.org/web/20060615000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOvergrown%5D+%5BTomb%5D) 4 [Stomping Ground](https://web.archive.org/web/20060615000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStomping%5D+%5BGround%5D) 4 [Temple Garden](https://web.archive.org/web/20060615000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTemple%5D+%5BGarden%5D) 4 [Breeding Pool](https://web.archive.org/web/20060615000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBreeding%5D+%5BPool%5D) 4 [Pillar of the Paruns](https://web.archive.org/web/20060615000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPillar%5D+%5Bof%5D+%5Bthe%5D+%5BParuns%5D) 4 [Dune-Brood Nephilim](https://web.archive.org/web/20060615000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDune-Brood%5D+%5BNephilim%5D) 4 [Glint-Eye Nephilim](https://web.archive.org/web/20060615000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGlint-Eye%5D+%5BNephilim%5D) 4 [Ink-Treader Nephilim](https://web.archive.org/web/20060615000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInk-Treader%5D+%5BNephilim%5D) 4 [Witch-Maw Nephilim](https://web.archive.org/web/20060615000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWitch-Maw%5D+%5BNephilim%5D) 4 [Yore-Tiller Nephilim](https://web.archive.org/web/20060615000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BYore-Tiller%5D+%5BNephilim%5D) 3 [Arashi, the Sky Asunder](https://web.archive.org/web/20060615000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArashi,%5D+%5Bthe%5D+%5BSky%5D+%5BAsunder%5D) 4 [Leyline of Lifeforce](https://web.archive.org/web/20060615000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLeyline%5D+%5Bof%5D+%5BLifeforce%5D) 
-
-75 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-
-[Deal Another Hand](https://web.archive.org/web/20060615000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Dune-Brood+Nephilim)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Farseek)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Farseek)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Utopia+Sprawl)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Might+of+the+Nephilim)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Yore-Tiller+Nephilim)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Glint-Eye+Nephilim)
-
-a:22:{i:0;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Island";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Mountain";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Overgrown Tomb";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Plains";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Stomping Ground";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:5:"Swamp";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Temple Garden";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Breeding Pool";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Pillar of the Paruns";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Dune-Brood Nephilim";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Glint-Eye Nephilim";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Ink-Treader Nephilim";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Witch-Maw Nephilim";s:22:"field\_card\_image\_front";a:0:{}}}i:13;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Yore-Tiller Nephilim";s:22:"field\_card\_image\_front";a:0:{}}}i:14;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:7:"Farseek";s:22:"field\_card\_image\_front";a:0:{}}}i:15;O:8:"stdClass":3:{s:4:"type";s:5:"Other";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";N;s:22:"field\_card\_image\_front";N;}}i:16;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:21:"Might of the Nephilim";s:22:"field\_card\_image\_front";a:0:{}}}i:17;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Utopia Sprawl";s:22:"field\_card\_image\_front";a:0:{}}}i:18;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:23:"Arashi, the Sky Asunder";s:22:"field\_card\_image\_front";a:0:{}}}i:19;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Leyline of Lifeforce";s:22:"field\_card\_image\_front";a:0:{}}}i:20;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:7:"Worship";s:22:"field\_card\_image\_front";a:0:{}}}i:21;O:8:"stdClass":3:{s:4:"type";s:5:"Other";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";N;s:22:"field\_card\_image\_front";N;}}} 
+<section class="archive-deck" data-deck id="akroma_nephilim_by_bennie_smith">
+<h2>Akroma Nephilim, by Bennie Smith</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (20)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDune-Brood%5D+%5BNephilim%5D">Dune-Brood Nephilim</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGlint-Eye%5D+%5BNephilim%5D">Glint-Eye Nephilim</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInk-Treader%5D+%5BNephilim%5D">Ink-Treader Nephilim</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWitch-Maw%5D+%5BNephilim%5D">Witch-Maw Nephilim</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BYore-Tiller%5D+%5BNephilim%5D">Yore-Tiller Nephilim</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFarseek%5D">Farseek</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMight%5D+%5Bof%5D+%5Bthe%5D+%5BNephilim%5D">Might of the Nephilim</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUtopia%5D+%5BSprawl%5D">Utopia Sprawl</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (24)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D">Island</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D">Mountain</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOvergrown%5D+%5BTomb%5D">Overgrown Tomb</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D">Plains</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStomping%5D+%5BGround%5D">Stomping Ground</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D">Swamp</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTemple%5D+%5BGarden%5D">Temple Garden</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBreeding%5D+%5BPool%5D">Breeding Pool</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPillar%5D+%5Bof%5D+%5Bthe%5D+%5BParuns%5D">Pillar of the Paruns</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Other (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Crime%2FPunishment">Crime/Punishment</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (15)</h3>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArashi,%5D+%5Bthe%5D+%5BSky%5D+%5BAsunder%5D">Arashi, the Sky Asunder</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLeyline%5D+%5Bof%5D+%5BLifeforce%5D">Leyline of Lifeforce</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWorship%5D">Worship</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Hide%2FSeek">Hide/Seek</a></li>
+</ul>
+</div>
+</div>
+</div>
+</section>
 
 Most of you familiar with the more competitive Vanguard decks can guess how I fared with this deck: I got annihilated! I get schooled by a Loxodon Hierarch/Zubera deck (with [Shirei, Shizo's Caretaker](https://web.archive.org/web/20060615000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shirei%2C+Shizo%27s+Caretaker)), I get crushed by a Nekrataal/[Glimpse of Nature](https://web.archive.org/web/20060615000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Glimpse+of+Nature) deck in two quick games, and then lose a hard-fought battle against Rumbling Slum Zoo beatdown.
 

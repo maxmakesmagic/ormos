@@ -89,103 +89,60 @@ The Sultai just give you a push into a pit of crocodiles and end it now.
 
 So how do you bring a Sultai level of ruthlessness to your casual games? While withholding food, water, and the use of the bathroom are all effective ways to Sultai some wins, perhaps keeping your efforts in-game would be a better plan. One of the ways to demonstrate ruthlessness in your casual games is the cold, calculated elimination of one of your opponents. My [Master of Cruelties](https://web.archive.org/web/20150203000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Master+of+Cruelties) deck is designed to hit an opponent with my deathstriking[\[2\]](#_ftn2 "") [Master of Cruelties](https://web.archive.org/web/20150203000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Master+of+Cruelties), usually relying on [Goblin Tunneler](https://web.archive.org/web/20150203000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Tunneler) to make the Master unblockable. While the opponent is still on 1 life, there are a variety of ways to do the last point of damage.
 
-#### Man of Distinction
-
-##### 
-
-[![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)](https://web.archive.org/web/20150203000000/http://magic.wizards.com/en/decklist/deck-list-511433993fd1a4a0ddbe876b1d7bc95b.txt?n=Man%20of%20Distinction)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (17)
-
-4 [Master of Cruelties](https://web.archive.org/web/20150203000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Master]+[of]+[Cruelties]) 2 [Hypnotic Specter](https://web.archive.org/web/20150203000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Hypnotic]+[Specter]) 2 [Vampire Nighthawk](https://web.archive.org/web/20150203000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Vampire]+[Nighthawk]) 4 [Rix Maadi Guildmage](https://web.archive.org/web/20150203000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Rix]+[Maadi]+[Guildmage]) 4 [Goblin Tunneler](https://web.archive.org/web/20150203000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Goblin]+[Tunneler]) 1 [Bloodthirsty Ogre](https://web.archive.org/web/20150203000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Bloodthirsty]+[Ogre]) 
-
-##### Sorcery (3)
-
-3 [Seize the Day](https://web.archive.org/web/20150203000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Seize]+[the]+[Day]) 
-
-##### Instant (8)
-
-4 [Terminate](https://web.archive.org/web/20150203000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Terminate]) 4 [Rakdos Charm](https://web.archive.org/web/20150203000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Rakdos]+[Charm]) 
-
-##### Artifact (8)
-
-1 [Rakdos Keyrune](https://web.archive.org/web/20150203000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Rakdos]+[Keyrune]) 4 [Mimic Vat](https://web.archive.org/web/20150203000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mimic]+[Vat]) 3 [Lightning Greaves](https://web.archive.org/web/20150203000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Lightning]+[Greaves]) 
-
-##### Land (24)
-
-1 [Dragonskull Summit](https://web.archive.org/web/20150203000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dragonskull]+[Summit]) 4 [Lavaclaw Reaches](https://web.archive.org/web/20150203000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Lavaclaw]+[Reaches]) 7 [Mountain](https://web.archive.org/web/20150203000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mountain]) 1 [Badlands](https://web.archive.org/web/20150203000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Badlands]) 3 [Graven Cairns](https://web.archive.org/web/20150203000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Graven]+[Cairns]) 7 [Swamp](https://web.archive.org/web/20150203000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Swamp]) 1 [Bojuka Bog](https://web.archive.org/web/20150203000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Bojuka]+[Bog]) 
-
-60 Cards 
-
-##### Black (5)
-
-2 [Hypnotic Specter](https://web.archive.org/web/20150203000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Hypnotic]+[Specter]) 2 [Vampire Nighthawk](https://web.archive.org/web/20150203000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Vampire]+[Nighthawk]) 1 [Bloodthirsty Ogre](https://web.archive.org/web/20150203000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Bloodthirsty]+[Ogre]) 
-
-##### Red (7)
-
-4 [Goblin Tunneler](https://web.archive.org/web/20150203000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Goblin]+[Tunneler]) 3 [Seize the Day](https://web.archive.org/web/20150203000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Seize]+[the]+[Day]) 
-
-##### Multi colored (16)
-
-4 [Master of Cruelties](https://web.archive.org/web/20150203000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Master]+[of]+[Cruelties]) 4 [Rix Maadi Guildmage](https://web.archive.org/web/20150203000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Rix]+[Maadi]+[Guildmage]) 4 [Terminate](https://web.archive.org/web/20150203000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Terminate]) 4 [Rakdos Charm](https://web.archive.org/web/20150203000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Rakdos]+[Charm]) 
-
-##### Colorless (32)
-
-1 [Rakdos Keyrune](https://web.archive.org/web/20150203000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Rakdos]+[Keyrune]) 4 [Mimic Vat](https://web.archive.org/web/20150203000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mimic]+[Vat]) 3 [Lightning Greaves](https://web.archive.org/web/20150203000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Lightning]+[Greaves]) 1 [Dragonskull Summit](https://web.archive.org/web/20150203000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dragonskull]+[Summit]) 4 [Lavaclaw Reaches](https://web.archive.org/web/20150203000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Lavaclaw]+[Reaches]) 7 [Mountain](https://web.archive.org/web/20150203000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mountain]) 1 [Badlands](https://web.archive.org/web/20150203000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Badlands]) 3 [Graven Cairns](https://web.archive.org/web/20150203000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Graven]+[Cairns]) 7 [Swamp](https://web.archive.org/web/20150203000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Swamp]) 1 [Bojuka Bog](https://web.archive.org/web/20150203000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Bojuka]+[Bog]) 
-
-60 Cards 
-
-##### 2 (19)
-
-4 [Rix Maadi Guildmage](https://web.archive.org/web/20150203000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Rix]+[Maadi]+[Guildmage]) 4 [Goblin Tunneler](https://web.archive.org/web/20150203000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Goblin]+[Tunneler]) 3 [Lightning Greaves](https://web.archive.org/web/20150203000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Lightning]+[Greaves]) 4 [Terminate](https://web.archive.org/web/20150203000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Terminate]) 4 [Rakdos Charm](https://web.archive.org/web/20150203000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Rakdos]+[Charm]) 
-
-##### 3 (10)
-
-2 [Hypnotic Specter](https://web.archive.org/web/20150203000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Hypnotic]+[Specter]) 2 [Vampire Nighthawk](https://web.archive.org/web/20150203000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Vampire]+[Nighthawk]) 1 [Bloodthirsty Ogre](https://web.archive.org/web/20150203000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Bloodthirsty]+[Ogre]) 1 [Rakdos Keyrune](https://web.archive.org/web/20150203000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Rakdos]+[Keyrune]) 4 [Mimic Vat](https://web.archive.org/web/20150203000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mimic]+[Vat]) 
-
-##### 4 (3)
-
-3 [Seize the Day](https://web.archive.org/web/20150203000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Seize]+[the]+[Day]) 
-
-##### 5 (4)
-
-4 [Master of Cruelties](https://web.archive.org/web/20150203000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Master]+[of]+[Cruelties]) 
-
-36 Cards 
-
-##### Common (23)
-
-4 [Goblin Tunneler](https://web.archive.org/web/20150203000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Goblin]+[Tunneler]) 4 [Terminate](https://web.archive.org/web/20150203000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Terminate]) 7 [Mountain](https://web.archive.org/web/20150203000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mountain]) 7 [Swamp](https://web.archive.org/web/20150203000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Swamp]) 1 [Bojuka Bog](https://web.archive.org/web/20150203000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Bojuka]+[Bog]) 
-
-##### Uncommon (15)
-
-2 [Vampire Nighthawk](https://web.archive.org/web/20150203000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Vampire]+[Nighthawk]) 4 [Rix Maadi Guildmage](https://web.archive.org/web/20150203000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Rix]+[Maadi]+[Guildmage]) 1 [Bloodthirsty Ogre](https://web.archive.org/web/20150203000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Bloodthirsty]+[Ogre]) 1 [Rakdos Keyrune](https://web.archive.org/web/20150203000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Rakdos]+[Keyrune]) 3 [Lightning Greaves](https://web.archive.org/web/20150203000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Lightning]+[Greaves]) 4 [Rakdos Charm](https://web.archive.org/web/20150203000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Rakdos]+[Charm]) 
-
-##### Rare (18)
-
-2 [Hypnotic Specter](https://web.archive.org/web/20150203000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Hypnotic]+[Specter]) 4 [Mimic Vat](https://web.archive.org/web/20150203000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mimic]+[Vat]) 3 [Seize the Day](https://web.archive.org/web/20150203000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Seize]+[the]+[Day]) 1 [Dragonskull Summit](https://web.archive.org/web/20150203000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dragonskull]+[Summit]) 4 [Lavaclaw Reaches](https://web.archive.org/web/20150203000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Lavaclaw]+[Reaches]) 1 [Badlands](https://web.archive.org/web/20150203000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Badlands]) 3 [Graven Cairns](https://web.archive.org/web/20150203000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Graven]+[Cairns]) 
-
-##### Mythic (4)
-
-4 [Master of Cruelties](https://web.archive.org/web/20150203000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Master]+[of]+[Cruelties]) 
-
-60 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Master+of+Cruelties) 
-
-[Deal Another Hand](https://web.archive.org/web/20150203000000/http://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Bojuka+Bog)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Rix+Maadi+Guildmage)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Rix+Maadi+Guildmage)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Master+of+Cruelties)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Lightning+Greaves)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mimic+Vat)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mimic+Vat)
+<section class="archive-deck" data-deck id="man_of_distinction">
+<h2>Man of Distinction</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (17)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Master]+[of]+[Cruelties]">Master of Cruelties</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Hypnotic]+[Specter]">Hypnotic Specter</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Vampire]+[Nighthawk]">Vampire Nighthawk</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Rix]+[Maadi]+[Guildmage]">Rix Maadi Guildmage</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Goblin]+[Tunneler]">Goblin Tunneler</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Bloodthirsty]+[Ogre]">Bloodthirsty Ogre</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (3)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Seize]+[the]+[Day]">Seize the Day</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (8)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Terminate]">Terminate</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Rakdos]+[Charm]">Rakdos Charm</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (8)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Rakdos]+[Keyrune]">Rakdos Keyrune</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mimic]+[Vat]">Mimic Vat</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Lightning]+[Greaves]">Lightning Greaves</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (24)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dragonskull]+[Summit]">Dragonskull Summit</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Lavaclaw]+[Reaches]">Lavaclaw Reaches</a></li>
+<li data-quantity="7"><span class="archive-deck-quantity">7</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mountain]">Mountain</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Badlands]">Badlands</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Graven]+[Cairns]">Graven Cairns</a></li>
+<li data-quantity="7"><span class="archive-deck-quantity">7</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Swamp]">Swamp</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Bojuka]+[Bog]">Bojuka Bog</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 The deck demands a level of ruthlessness. You look at your opponents and determine which opponent is the biggest threat to you, then begin the elimination. The Sultai clan would be proud of this cutthroat style.
 

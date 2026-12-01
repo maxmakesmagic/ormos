@@ -95,111 +95,63 @@ Slivers were the bane of my existence. I didn't have enough of them, particularl
 
 Trying to fight Slivers even proved very difficult. The best way to deal with any Sliver deck was through mass removal, and I just didn't have enough. A single [Wrath of God](https://web.archive.org/web/20150428000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wrath+of+God), a single [Balance](https://web.archive.org/web/20150428000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Balance), and [Nevinyrral's Disk](https://web.archive.org/web/20150428000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nevinyrral%27s+Disk) were my only options back then and they were spread thin through my decks. I was left to rely on other players to take out the Slivers, and that proved to be a dangerous game. If only I'd had the cards back then to build this deck:
 
-#### How does a Sliver wear a Coat?
-
-##### 
-
- ![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (15)
-
-4 [Crystalline Sliver](https://web.archive.org/web/20150428000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrystalline%5D+%5BSliver%5D) 4 [Muscle Sliver](https://web.archive.org/web/20150428000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMuscle%5D+%5BSliver%5D) 3 [Sliver Queen](https://web.archive.org/web/20150428000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSliver%5D+%5BQueen%5D) 4 [Winged Sliver](https://web.archive.org/web/20150428000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWinged%5D+%5BSliver%5D) 
-
-##### Sorcery (4)
-
-4 [Rampant Growth](https://web.archive.org/web/20150428000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRampant%5D+%5BGrowth%5D) 
-
-##### Instant (4)
-
-4 [Harrow](https://web.archive.org/web/20150428000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHarrow%5D) 
-
-##### Artifact (3)
-
-3 [Coat of Arms](https://web.archive.org/web/20150428000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCoat%5D+%5Bof%5D+%5BArms%5D) 
-
-##### Enchantment (8)
-
-4 [Aluren](https://web.archive.org/web/20150428000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAluren%5D) 4 [Curiosity](https://web.archive.org/web/20150428000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCuriosity%5D) 
-
-##### Land (26)
-
-2 [Swamp](https://web.archive.org/web/20150428000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 2 [Mountain](https://web.archive.org/web/20150428000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 1 [Mogg Hollows](https://web.archive.org/web/20150428000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMogg%5D+%5BHollows%5D) 1 [Pine Barrens](https://web.archive.org/web/20150428000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPine%5D+%5BBarrens%5D) 1 [Vec Townships](https://web.archive.org/web/20150428000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVec%5D+%5BTownships%5D) 2 [Plains](https://web.archive.org/web/20150428000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 8 [Island](https://web.archive.org/web/20150428000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 9 [Forest](https://web.archive.org/web/20150428000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 
-
-60 Cards 
-
-##### Blue (8)
-
-4 [Winged Sliver](https://web.archive.org/web/20150428000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWinged%5D+%5BSliver%5D) 4 [Curiosity](https://web.archive.org/web/20150428000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCuriosity%5D) 
-
-##### Green (16)
-
-4 [Aluren](https://web.archive.org/web/20150428000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAluren%5D) 4 [Muscle Sliver](https://web.archive.org/web/20150428000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMuscle%5D+%5BSliver%5D) 4 [Harrow](https://web.archive.org/web/20150428000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHarrow%5D) 4 [Rampant Growth](https://web.archive.org/web/20150428000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRampant%5D+%5BGrowth%5D) 
-
-##### Multi colored (7)
-
-4 [Crystalline Sliver](https://web.archive.org/web/20150428000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrystalline%5D+%5BSliver%5D) 3 [Sliver Queen](https://web.archive.org/web/20150428000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSliver%5D+%5BQueen%5D) 
-
-##### Colorless (29)
-
-3 [Coat of Arms](https://web.archive.org/web/20150428000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCoat%5D+%5Bof%5D+%5BArms%5D) 2 [Swamp](https://web.archive.org/web/20150428000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 2 [Mountain](https://web.archive.org/web/20150428000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 1 [Mogg Hollows](https://web.archive.org/web/20150428000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMogg%5D+%5BHollows%5D) 1 [Pine Barrens](https://web.archive.org/web/20150428000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPine%5D+%5BBarrens%5D) 1 [Vec Townships](https://web.archive.org/web/20150428000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVec%5D+%5BTownships%5D) 2 [Plains](https://web.archive.org/web/20150428000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 8 [Island](https://web.archive.org/web/20150428000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 9 [Forest](https://web.archive.org/web/20150428000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 
-
-60 Cards 
-
-##### 1 (4)
-
-4 [Curiosity](https://web.archive.org/web/20150428000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCuriosity%5D) 
-
-##### 2 (16)
-
-4 [Crystalline Sliver](https://web.archive.org/web/20150428000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrystalline%5D+%5BSliver%5D) 4 [Muscle Sliver](https://web.archive.org/web/20150428000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMuscle%5D+%5BSliver%5D) 4 [Winged Sliver](https://web.archive.org/web/20150428000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWinged%5D+%5BSliver%5D) 4 [Rampant Growth](https://web.archive.org/web/20150428000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRampant%5D+%5BGrowth%5D) 
-
-##### 3 (4)
-
-4 [Harrow](https://web.archive.org/web/20150428000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHarrow%5D) 
-
-##### 4 (4)
-
-4 [Aluren](https://web.archive.org/web/20150428000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAluren%5D) 
-
-##### 5 (6)
-
-3 [Coat of Arms](https://web.archive.org/web/20150428000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCoat%5D+%5Bof%5D+%5BArms%5D) 3 [Sliver Queen](https://web.archive.org/web/20150428000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSliver%5D+%5BQueen%5D) 
-
-34 Cards 
-
-##### Common (39)
-
-4 [Muscle Sliver](https://web.archive.org/web/20150428000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMuscle%5D+%5BSliver%5D) 4 [Winged Sliver](https://web.archive.org/web/20150428000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWinged%5D+%5BSliver%5D) 4 [Harrow](https://web.archive.org/web/20150428000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHarrow%5D) 4 [Rampant Growth](https://web.archive.org/web/20150428000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRampant%5D+%5BGrowth%5D) 2 [Swamp](https://web.archive.org/web/20150428000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 2 [Mountain](https://web.archive.org/web/20150428000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 2 [Plains](https://web.archive.org/web/20150428000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 8 [Island](https://web.archive.org/web/20150428000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 9 [Forest](https://web.archive.org/web/20150428000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 
-
-##### Uncommon (11)
-
-4 [Crystalline Sliver](https://web.archive.org/web/20150428000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrystalline%5D+%5BSliver%5D) 4 [Curiosity](https://web.archive.org/web/20150428000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCuriosity%5D) 1 [Mogg Hollows](https://web.archive.org/web/20150428000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMogg%5D+%5BHollows%5D) 1 [Pine Barrens](https://web.archive.org/web/20150428000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPine%5D+%5BBarrens%5D) 1 [Vec Townships](https://web.archive.org/web/20150428000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVec%5D+%5BTownships%5D) 
-
-##### Rare (7)
-
-4 [Aluren](https://web.archive.org/web/20150428000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAluren%5D) 3 [Coat of Arms](https://web.archive.org/web/20150428000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCoat%5D+%5Bof%5D+%5BArms%5D) 
-
-##### Mythic (3)
-
-3 [Sliver Queen](https://web.archive.org/web/20150428000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSliver%5D+%5BQueen%5D) 
-
-60 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Aluren)
-
-[Deal Another Hand](https://web.archive.org/web/20150428000000/http://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Rampant+Growth)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Pine+Barrens)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Sliver+Queen)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Coat+of+Arms)
+<section class="archive-deck" data-deck id="how_does_a_sliver_wear_a_coat">
+<h2>How does a Sliver wear a Coat?</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (15)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrystalline%5D+%5BSliver%5D">Crystalline Sliver</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMuscle%5D+%5BSliver%5D">Muscle Sliver</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSliver%5D+%5BQueen%5D">Sliver Queen</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWinged%5D+%5BSliver%5D">Winged Sliver</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRampant%5D+%5BGrowth%5D">Rampant Growth</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHarrow%5D">Harrow</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (3)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCoat%5D+%5Bof%5D+%5BArms%5D">Coat of Arms</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (8)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAluren%5D">Aluren</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCuriosity%5D">Curiosity</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (26)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D">Swamp</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D">Mountain</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMogg%5D+%5BHollows%5D">Mogg Hollows</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPine%5D+%5BBarrens%5D">Pine Barrens</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVec%5D+%5BTownships%5D">Vec Townships</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D">Plains</a></li>
+<li data-quantity="8"><span class="archive-deck-quantity">8</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D">Island</a></li>
+<li data-quantity="9"><span class="archive-deck-quantity">9</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D">Forest</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 A Sliver deck from today would be far more streamlined, but even this deck can get ugly. [Aluren](https://web.archive.org/web/20150428000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aluren) was simply an unfair card every time it saw play. My creatures that cost three mana or less were rarely good and I just never seemed to be able to take advantage of [Aluren](https://web.archive.org/web/20150428000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aluren) the way my opponents did. In this deck, [Aluren](https://web.archive.org/web/20150428000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aluren) makes every Sliver, with the exception of [Sliver Queen](https://web.archive.org/web/20150428000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sliver+Queen), free.
 
@@ -221,107 +173,58 @@ I made a couple of attempts to abuse shadow, using [Dauthi Embrace](https://web.
 
 Unfortunately, neither [Dauthi Embrace](https://web.archive.org/web/20150428000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dauthi+Embrace) nor [Phyrexian Splicer](https://web.archive.org/web/20150428000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Phyrexian+Splicer) is in *Tempest Remastered*. However, there is another shadow creature in the set…
 
-#### Guerrillas in the Mist
-
-##### 
-
- ![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (18)
-
-3 [Orim, Samite Healer](https://web.archive.org/web/20150428000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOrim,%5D+%5BSamite%5D+%5BHealer%5D) 3 [Wall of Essence](https://web.archive.org/web/20150428000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWall%5D+%5Bof%5D+%5BEssence%5D) 4 [Mogg Maniac](https://web.archive.org/web/20150428000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMogg%5D+%5BManiac%5D) 4 [Shaman en-Kor](https://web.archive.org/web/20150428000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShaman%5D+%5Ben-Kor%5D) 4 [Soltari Guerrillas](https://web.archive.org/web/20150428000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoltari%5D+%5BGuerrillas%5D) 
-
-##### Sorcery (7)
-
-3 [Cataclysm](https://web.archive.org/web/20150428000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCataclysm%5D) 4 [Seething Anger](https://web.archive.org/web/20150428000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeething%5D+%5BAnger%5D) 
-
-##### Instant (3)
-
-3 [Kor Chant](https://web.archive.org/web/20150428000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKor%5D+%5BChant%5D) 
-
-##### Artifact (4)
-
-4 [Lotus Petal](https://web.archive.org/web/20150428000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLotus%5D+%5BPetal%5D) 
-
-##### Enchantment (4)
-
-4 [Maniacal Rage](https://web.archive.org/web/20150428000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BManiacal%5D+%5BRage%5D) 
-
-##### Land (24)
-
-12 [Plains](https://web.archive.org/web/20150428000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 12 [Mountain](https://web.archive.org/web/20150428000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 
-
-60 Cards 
-
-##### White (16)
-
-3 [Cataclysm](https://web.archive.org/web/20150428000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCataclysm%5D) 3 [Kor Chant](https://web.archive.org/web/20150428000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKor%5D+%5BChant%5D) 3 [Orim, Samite Healer](https://web.archive.org/web/20150428000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOrim,%5D+%5BSamite%5D+%5BHealer%5D) 3 [Wall of Essence](https://web.archive.org/web/20150428000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWall%5D+%5Bof%5D+%5BEssence%5D) 4 [Shaman en-Kor](https://web.archive.org/web/20150428000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShaman%5D+%5Ben-Kor%5D) 
-
-##### Red (12)
-
-4 [Mogg Maniac](https://web.archive.org/web/20150428000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMogg%5D+%5BManiac%5D) 4 [Seething Anger](https://web.archive.org/web/20150428000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeething%5D+%5BAnger%5D) 4 [Maniacal Rage](https://web.archive.org/web/20150428000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BManiacal%5D+%5BRage%5D) 
-
-##### Multi colored (4)
-
-4 [Soltari Guerrillas](https://web.archive.org/web/20150428000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoltari%5D+%5BGuerrillas%5D) 
-
-##### Colorless (28)
-
-4 [Lotus Petal](https://web.archive.org/web/20150428000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLotus%5D+%5BPetal%5D) 12 [Plains](https://web.archive.org/web/20150428000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 12 [Mountain](https://web.archive.org/web/20150428000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 
-
-60 Cards 
-
-##### 1 (4)
-
-4 [Seething Anger](https://web.archive.org/web/20150428000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeething%5D+%5BAnger%5D) 
-
-##### 2 (15)
-
-3 [Wall of Essence](https://web.archive.org/web/20150428000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWall%5D+%5Bof%5D+%5BEssence%5D) 4 [Mogg Maniac](https://web.archive.org/web/20150428000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMogg%5D+%5BManiac%5D) 4 [Shaman en-Kor](https://web.archive.org/web/20150428000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShaman%5D+%5Ben-Kor%5D) 4 [Maniacal Rage](https://web.archive.org/web/20150428000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BManiacal%5D+%5BRage%5D) 
-
-##### 3 (6)
-
-3 [Kor Chant](https://web.archive.org/web/20150428000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKor%5D+%5BChant%5D) 3 [Orim, Samite Healer](https://web.archive.org/web/20150428000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOrim,%5D+%5BSamite%5D+%5BHealer%5D) 
-
-##### 4 (7)
-
-3 [Cataclysm](https://web.archive.org/web/20150428000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCataclysm%5D) 4 [Soltari Guerrillas](https://web.archive.org/web/20150428000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoltari%5D+%5BGuerrillas%5D) 
-
-32 Cards 
-
-##### Common (32)
-
-4 [Seething Anger](https://web.archive.org/web/20150428000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeething%5D+%5BAnger%5D) 4 [Maniacal Rage](https://web.archive.org/web/20150428000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BManiacal%5D+%5BRage%5D) 12 [Plains](https://web.archive.org/web/20150428000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 12 [Mountain](https://web.archive.org/web/20150428000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 
-
-##### Uncommon (14)
-
-3 [Kor Chant](https://web.archive.org/web/20150428000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKor%5D+%5BChant%5D) 3 [Wall of Essence](https://web.archive.org/web/20150428000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWall%5D+%5Bof%5D+%5BEssence%5D) 4 [Mogg Maniac](https://web.archive.org/web/20150428000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMogg%5D+%5BManiac%5D) 4 [Lotus Petal](https://web.archive.org/web/20150428000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLotus%5D+%5BPetal%5D) 
-
-##### Rare (11)
-
-3 [Orim, Samite Healer](https://web.archive.org/web/20150428000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOrim,%5D+%5BSamite%5D+%5BHealer%5D) 4 [Shaman en-Kor](https://web.archive.org/web/20150428000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShaman%5D+%5Ben-Kor%5D) 4 [Soltari Guerrillas](https://web.archive.org/web/20150428000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoltari%5D+%5BGuerrillas%5D) 
-
-##### Mythic (3)
-
-3 [Cataclysm](https://web.archive.org/web/20150428000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCataclysm%5D) 
-
-60 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Cataclysm)
-
-[Deal Another Hand](https://web.archive.org/web/20150428000000/http://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Plains)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Plains)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mogg+Maniac)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Cataclysm)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Wall+of+Essence)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Plains)
+<section class="archive-deck" data-deck id="guerrillas_in_the_mist">
+<h2>Guerrillas in the Mist</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (18)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOrim,%5D+%5BSamite%5D+%5BHealer%5D">Orim, Samite Healer</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWall%5D+%5Bof%5D+%5BEssence%5D">Wall of Essence</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMogg%5D+%5BManiac%5D">Mogg Maniac</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShaman%5D+%5Ben-Kor%5D">Shaman en-Kor</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoltari%5D+%5BGuerrillas%5D">Soltari Guerrillas</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (7)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCataclysm%5D">Cataclysm</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeething%5D+%5BAnger%5D">Seething Anger</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (3)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKor%5D+%5BChant%5D">Kor Chant</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLotus%5D+%5BPetal%5D">Lotus Petal</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BManiacal%5D+%5BRage%5D">Maniacal Rage</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (24)</h4>
+<ul>
+<li data-quantity="12"><span class="archive-deck-quantity">12</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D">Plains</a></li>
+<li data-quantity="12"><span class="archive-deck-quantity">12</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D">Mountain</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 [Soltari Guerrillas](https://web.archive.org/web/20150428000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Soltari+Guerrillas) is still a great card. It was essentially a 3/2 unblockable creature that could deal 3 damage to a creature if it did damage to an opponent. The key to the card is to realize that you can do the damage to any creature, and not just the opponent you attacked. Once your opponents realize what you are doing, most won't even try to kill your creature, and they'll be happy to let you take out the worst creature with three toughness or less.
 
@@ -337,111 +240,71 @@ I've just casually added a [Lotus Petal](https://web.archive.org/web/20150428000
 
 I have a current deck that is using the Guerrillas as utility removal. Rather than relying on just Auras to make the Guerrillas do their damage, I've added [Sword of War and Peace](https://web.archive.org/web/20150428000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sword+of+War+and+Peace). Adding in [Balefire Liege](https://web.archive.org/web/20150428000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Balefire+Liege), [Squee's Embrace](https://web.archive.org/web/20150428000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Squee%27s+Embrace) and [Cleaver Riot](https://web.archive.org/web/20150428000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cleaver+Riot) can make for some pretty unpleasant swings for my opponents!
 
-#### Gorillas with Swords
-
-##### 
-
- ![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Planeswalker (1)
-
-1 [Ajani Vengeant](https://web.archive.org/web/20150428000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAjani%5D+%5BVengeant%5D) 
-
-##### Creature (24)
-
-4 [Soltari Guerrillas](https://web.archive.org/web/20150428000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoltari%5D+%5BGuerrillas%5D) 4 [Balefire Liege](https://web.archive.org/web/20150428000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBalefire%5D+%5BLiege%5D) 4 [Duergar Hedge-Mage](https://web.archive.org/web/20150428000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDuergar%5D+%5BHedge-Mage%5D) 3 [Solemn Simulacrum](https://web.archive.org/web/20150428000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSolemn%5D+%5BSimulacrum%5D) 1 [Boros Guildmage](https://web.archive.org/web/20150428000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBoros%5D+%5BGuildmage%5D) 1 [Boros Reckoner](https://web.archive.org/web/20150428000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBoros%5D+%5BReckoner%5D) 2 [Skyknight Legionnaire](https://web.archive.org/web/20150428000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkyknight%5D+%5BLegionnaire%5D) 1 [Knight of Obligation](https://web.archive.org/web/20150428000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKnight%5D+%5Bof%5D+%5BObligation%5D) 2 [Brion Stoutarm](https://web.archive.org/web/20150428000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrion%5D+%5BStoutarm%5D) 1 [Basandra, Battle Seraph](https://web.archive.org/web/20150428000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBasandra,%5D+%5BBattle%5D+%5BSeraph%5D) 1 [Gisela, Blade of Goldnight](https://web.archive.org/web/20150428000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGisela,%5D+%5BBlade%5D+%5Bof%5D+%5BGoldnight%5D) 
-
-##### Sorcery (2)
-
-2 [Cleaver Riot](https://web.archive.org/web/20150428000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCleaver%5D+%5BRiot%5D) 
-
-##### Artifact (9)
-
-1 [Nim Deathmantle](https://web.archive.org/web/20150428000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNim%5D+%5BDeathmantle%5D) 4 [Sword of War and Peace](https://web.archive.org/web/20150428000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSword%5D+%5Bof%5D+%5BWar%5D+%5Band%5D+%5BPeace%5D) 4 [Boros Signet](https://web.archive.org/web/20150428000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBoros%5D+%5BSignet%5D) 
-
-##### Enchantment (1)
-
-1 [Squee's Embrace](https://web.archive.org/web/20150428000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSquee%5D+%5BEmbrace%5D) 
-
-##### Land (23)
-
-2 [Temple of Triumph](https://web.archive.org/web/20150428000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTemple%5D+%5Bof%5D+%5BTriumph%5D) 1 [Boros Garrison](https://web.archive.org/web/20150428000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBoros%5D+%5BGarrison%5D) 1 [Slayers' Stronghold](https://web.archive.org/web/20150428000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSlayers%27%5D+%5BStronghold%5D) 1 [Sunhome, Fortress of the Legion](https://web.archive.org/web/20150428000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSunhome,%5D+%5BFortress%5D+%5Bof%5D+%5Bthe%5D+%5BLegion%5D) 2 [Clifftop Retreat](https://web.archive.org/web/20150428000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BClifftop%5D+%5BRetreat%5D) 4 [Sacred Foundry](https://web.archive.org/web/20150428000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSacred%5D+%5BFoundry%5D) 6 [Mountain](https://web.archive.org/web/20150428000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 6 [Plains](https://web.archive.org/web/20150428000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 
-
-60 Cards 
-
-##### White (1)
-
-1 [Knight of Obligation](https://web.archive.org/web/20150428000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKnight%5D+%5Bof%5D+%5BObligation%5D) 
-
-##### Red (2)
-
-2 [Cleaver Riot](https://web.archive.org/web/20150428000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCleaver%5D+%5BRiot%5D) 
-
-##### Multi colored (22)
-
-4 [Soltari Guerrillas](https://web.archive.org/web/20150428000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoltari%5D+%5BGuerrillas%5D) 4 [Balefire Liege](https://web.archive.org/web/20150428000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBalefire%5D+%5BLiege%5D) 4 [Duergar Hedge-Mage](https://web.archive.org/web/20150428000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDuergar%5D+%5BHedge-Mage%5D) 1 [Boros Guildmage](https://web.archive.org/web/20150428000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBoros%5D+%5BGuildmage%5D) 1 [Boros Reckoner](https://web.archive.org/web/20150428000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBoros%5D+%5BReckoner%5D) 2 [Skyknight Legionnaire](https://web.archive.org/web/20150428000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkyknight%5D+%5BLegionnaire%5D) 2 [Brion Stoutarm](https://web.archive.org/web/20150428000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrion%5D+%5BStoutarm%5D) 1 [Basandra, Battle Seraph](https://web.archive.org/web/20150428000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBasandra,%5D+%5BBattle%5D+%5BSeraph%5D) 1 [Gisela, Blade of Goldnight](https://web.archive.org/web/20150428000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGisela,%5D+%5BBlade%5D+%5Bof%5D+%5BGoldnight%5D) 1 [Squee's Embrace](https://web.archive.org/web/20150428000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSquee%5D+%5BEmbrace%5D) 1 [Ajani Vengeant](https://web.archive.org/web/20150428000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAjani%5D+%5BVengeant%5D) 
-
-##### Colorless (35)
-
-3 [Solemn Simulacrum](https://web.archive.org/web/20150428000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSolemn%5D+%5BSimulacrum%5D) 1 [Nim Deathmantle](https://web.archive.org/web/20150428000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNim%5D+%5BDeathmantle%5D) 4 [Sword of War and Peace](https://web.archive.org/web/20150428000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSword%5D+%5Bof%5D+%5BWar%5D+%5Band%5D+%5BPeace%5D) 4 [Boros Signet](https://web.archive.org/web/20150428000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBoros%5D+%5BSignet%5D) 2 [Temple of Triumph](https://web.archive.org/web/20150428000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTemple%5D+%5Bof%5D+%5BTriumph%5D) 1 [Boros Garrison](https://web.archive.org/web/20150428000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBoros%5D+%5BGarrison%5D) 1 [Slayers' Stronghold](https://web.archive.org/web/20150428000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSlayers%27%5D+%5BStronghold%5D) 1 [Sunhome, Fortress of the Legion](https://web.archive.org/web/20150428000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSunhome,%5D+%5BFortress%5D+%5Bof%5D+%5Bthe%5D+%5BLegion%5D) 2 [Clifftop Retreat](https://web.archive.org/web/20150428000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BClifftop%5D+%5BRetreat%5D) 4 [Sacred Foundry](https://web.archive.org/web/20150428000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSacred%5D+%5BFoundry%5D) 6 [Mountain](https://web.archive.org/web/20150428000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 6 [Plains](https://web.archive.org/web/20150428000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 
-
-60 Cards 
-
-##### 2 (7)
-
-1 [Boros Guildmage](https://web.archive.org/web/20150428000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBoros%5D+%5BGuildmage%5D) 1 [Nim Deathmantle](https://web.archive.org/web/20150428000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNim%5D+%5BDeathmantle%5D) 1 [Squee's Embrace](https://web.archive.org/web/20150428000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSquee%5D+%5BEmbrace%5D) 4 [Boros Signet](https://web.archive.org/web/20150428000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBoros%5D+%5BSignet%5D) 
-
-##### 3 (11)
-
-4 [Duergar Hedge-Mage](https://web.archive.org/web/20150428000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDuergar%5D+%5BHedge-Mage%5D) 1 [Boros Reckoner](https://web.archive.org/web/20150428000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBoros%5D+%5BReckoner%5D) 2 [Skyknight Legionnaire](https://web.archive.org/web/20150428000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkyknight%5D+%5BLegionnaire%5D) 4 [Sword of War and Peace](https://web.archive.org/web/20150428000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSword%5D+%5Bof%5D+%5BWar%5D+%5Band%5D+%5BPeace%5D) 
-
-##### 4 (11)
-
-4 [Soltari Guerrillas](https://web.archive.org/web/20150428000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoltari%5D+%5BGuerrillas%5D) 3 [Solemn Simulacrum](https://web.archive.org/web/20150428000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSolemn%5D+%5BSimulacrum%5D) 1 [Knight of Obligation](https://web.archive.org/web/20150428000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKnight%5D+%5Bof%5D+%5BObligation%5D) 2 [Brion Stoutarm](https://web.archive.org/web/20150428000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrion%5D+%5BStoutarm%5D) 1 [Ajani Vengeant](https://web.archive.org/web/20150428000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAjani%5D+%5BVengeant%5D) 
-
-##### 5 (7)
-
-4 [Balefire Liege](https://web.archive.org/web/20150428000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBalefire%5D+%5BLiege%5D) 1 [Basandra, Battle Seraph](https://web.archive.org/web/20150428000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBasandra,%5D+%5BBattle%5D+%5BSeraph%5D) 2 [Cleaver Riot](https://web.archive.org/web/20150428000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCleaver%5D+%5BRiot%5D) 
-
-##### 7 (1)
-
-1 [Gisela, Blade of Goldnight](https://web.archive.org/web/20150428000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGisela,%5D+%5BBlade%5D+%5Bof%5D+%5BGoldnight%5D) 
-
-37 Cards 
-
-##### Common (20)
-
-2 [Skyknight Legionnaire](https://web.archive.org/web/20150428000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkyknight%5D+%5BLegionnaire%5D) 1 [Squee's Embrace](https://web.archive.org/web/20150428000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSquee%5D+%5BEmbrace%5D) 4 [Boros Signet](https://web.archive.org/web/20150428000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBoros%5D+%5BSignet%5D) 1 [Boros Garrison](https://web.archive.org/web/20150428000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBoros%5D+%5BGarrison%5D) 6 [Mountain](https://web.archive.org/web/20150428000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 6 [Plains](https://web.archive.org/web/20150428000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 
-
-##### Uncommon (9)
-
-4 [Duergar Hedge-Mage](https://web.archive.org/web/20150428000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDuergar%5D+%5BHedge-Mage%5D) 1 [Boros Guildmage](https://web.archive.org/web/20150428000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBoros%5D+%5BGuildmage%5D) 1 [Knight of Obligation](https://web.archive.org/web/20150428000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKnight%5D+%5Bof%5D+%5BObligation%5D) 2 [Cleaver Riot](https://web.archive.org/web/20150428000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCleaver%5D+%5BRiot%5D) 1 [Sunhome, Fortress of the Legion](https://web.archive.org/web/20150428000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSunhome,%5D+%5BFortress%5D+%5Bof%5D+%5Bthe%5D+%5BLegion%5D) 
-
-##### Rare (21)
-
-4 [Soltari Guerrillas](https://web.archive.org/web/20150428000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoltari%5D+%5BGuerrillas%5D) 4 [Balefire Liege](https://web.archive.org/web/20150428000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBalefire%5D+%5BLiege%5D) 3 [Solemn Simulacrum](https://web.archive.org/web/20150428000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSolemn%5D+%5BSimulacrum%5D) 1 [Boros Reckoner](https://web.archive.org/web/20150428000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBoros%5D+%5BReckoner%5D) 2 [Brion Stoutarm](https://web.archive.org/web/20150428000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrion%5D+%5BStoutarm%5D) 1 [Basandra, Battle Seraph](https://web.archive.org/web/20150428000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBasandra,%5D+%5BBattle%5D+%5BSeraph%5D) 1 [Nim Deathmantle](https://web.archive.org/web/20150428000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNim%5D+%5BDeathmantle%5D) 2 [Temple of Triumph](https://web.archive.org/web/20150428000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTemple%5D+%5Bof%5D+%5BTriumph%5D) 1 [Slayers' Stronghold](https://web.archive.org/web/20150428000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSlayers%27%5D+%5BStronghold%5D) 2 [Clifftop Retreat](https://web.archive.org/web/20150428000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BClifftop%5D+%5BRetreat%5D) 
-
-##### Mythic (10)
-
-1 [Gisela, Blade of Goldnight](https://web.archive.org/web/20150428000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGisela,%5D+%5BBlade%5D+%5Bof%5D+%5BGoldnight%5D) 4 [Sword of War and Peace](https://web.archive.org/web/20150428000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSword%5D+%5Bof%5D+%5BWar%5D+%5Band%5D+%5BPeace%5D) 1 [Ajani Vengeant](https://web.archive.org/web/20150428000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAjani%5D+%5BVengeant%5D) 4 [Sacred Foundry](https://web.archive.org/web/20150428000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSacred%5D+%5BFoundry%5D) 
-
-60 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Soltari+Guerrillas)
-
-[Deal Another Hand](https://web.archive.org/web/20150428000000/http://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Balefire+Liege)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Soltari+Guerrillas)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Boros+Signet)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Sword+of+War+and+Peace)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Boros+Reckoner)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Basandra%2C+Battle+Seraph)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Plains)
+<section class="archive-deck" data-deck id="gorillas_with_swords">
+<h2>Gorillas with Swords</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Planeswalker (1)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAjani%5D+%5BVengeant%5D">Ajani Vengeant</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Creature (24)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoltari%5D+%5BGuerrillas%5D">Soltari Guerrillas</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBalefire%5D+%5BLiege%5D">Balefire Liege</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDuergar%5D+%5BHedge-Mage%5D">Duergar Hedge-Mage</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSolemn%5D+%5BSimulacrum%5D">Solemn Simulacrum</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBoros%5D+%5BGuildmage%5D">Boros Guildmage</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBoros%5D+%5BReckoner%5D">Boros Reckoner</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkyknight%5D+%5BLegionnaire%5D">Skyknight Legionnaire</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKnight%5D+%5Bof%5D+%5BObligation%5D">Knight of Obligation</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrion%5D+%5BStoutarm%5D">Brion Stoutarm</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBasandra,%5D+%5BBattle%5D+%5BSeraph%5D">Basandra, Battle Seraph</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGisela,%5D+%5BBlade%5D+%5Bof%5D+%5BGoldnight%5D">Gisela, Blade of Goldnight</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (2)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCleaver%5D+%5BRiot%5D">Cleaver Riot</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (9)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNim%5D+%5BDeathmantle%5D">Nim Deathmantle</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSword%5D+%5Bof%5D+%5BWar%5D+%5Band%5D+%5BPeace%5D">Sword of War and Peace</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBoros%5D+%5BSignet%5D">Boros Signet</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (1)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSquee%5D+%5BEmbrace%5D">Squee's Embrace</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (23)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTemple%5D+%5Bof%5D+%5BTriumph%5D">Temple of Triumph</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBoros%5D+%5BGarrison%5D">Boros Garrison</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSlayers%27%5D+%5BStronghold%5D">Slayers' Stronghold</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSunhome,%5D+%5BFortress%5D+%5Bof%5D+%5Bthe%5D+%5BLegion%5D">Sunhome, Fortress of the Legion</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BClifftop%5D+%5BRetreat%5D">Clifftop Retreat</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSacred%5D+%5BFoundry%5D">Sacred Foundry</a></li>
+<li data-quantity="6"><span class="archive-deck-quantity">6</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D">Mountain</a></li>
+<li data-quantity="6"><span class="archive-deck-quantity">6</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D">Plains</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 This deck doesn't run [Cataclysm](https://web.archive.org/web/20150428000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cataclysm), but also doesn't need to. With [Gisela, Blade of Goldnight](https://web.archive.org/web/20150428000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gisela%2C+Blade+of+Goldnight) and [Basandra, Battle Seraph](https://web.archive.org/web/20150428000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Basandra%2C+Battle+Seraph), my opponents tend to focus their removal on targets other than the Guerrillas. While this deck can still win with pumped up Guerrillas doing the damage, it offers a variety of paths to victory. Often a [Balefire Liege](https://web.archive.org/web/20150428000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Balefire+Liege) can do enough damage when you cast spells that you are able to finish off opponents who are at 10 or less. This really doesn't leave them much time to find answers.
 

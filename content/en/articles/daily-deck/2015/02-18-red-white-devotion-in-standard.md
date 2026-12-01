@@ -81,112 +81,82 @@ There are now eight cards in the two-mana slot, including [Eidolon of the Great 
 
 [Mardu Scout](https://web.archive.org/web/20150218000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mardu+Scout) brought life back to this devotion strategy, but its merit is not only its mana cost. Not only can it attack with haste by playing its dash cost, but it can reuse Purphoros's 2 damage trigger ability continuously. Don't overlook this common. He's a real pest.
 
-#### Manwithplane251's RW Devotion
-
-##### 
-
-[![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)](https://web.archive.org/web/20150218000000/http://magic.wizards.com/en/decklist/deck-list-b8b4ec4b371093451a4d3fd97e268ee3?n=Manwithplane251%27s%20RW%20Devotion)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Planeswalker (2)
-
-2 [Chandra, Pyromaster](https://web.archive.org/web/20150218000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Chandra,]+[Pyromaster]) 
-
-##### Creature (19)
-
-4 [Flamewake Phoenix](https://web.archive.org/web/20150218000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Flamewake]+[Phoenix]) 4 [Mardu Scout](https://web.archive.org/web/20150218000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mardu]+[Scout]) 4 [Eidolon of the Great Revel](https://web.archive.org/web/20150218000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Eidolon]+[of]+[the]+[Great]+[Revel]) 3 [Purphoros, God of the Forge](https://web.archive.org/web/20150218000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Purphoros,]+[God]+[of]+[the]+[Forge]) 4 [Goblin Rabblemaster](https://web.archive.org/web/20150218000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Goblin]+[Rabblemaster]) 
-
-##### Sorcery (3)
-
-3 [Hordeling Outburst](https://web.archive.org/web/20150218000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Hordeling]+[Outburst]) 
-
-##### Instant (6)
-
-3 [Stoke the Flames](https://web.archive.org/web/20150218000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Stoke]+[the]+[Flames]) 3 [Lightning Strike](https://web.archive.org/web/20150218000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Lightning]+[Strike]) 
-
-##### Artifact (2)
-
-2 [Hammer of Purphoros](https://web.archive.org/web/20150218000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Hammer]+[of]+[Purphoros]) 
-
-##### Enchantment (4)
-
-4 [Chained to the Rocks](https://web.archive.org/web/20150218000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Chained]+[to]+[the]+[Rocks]) 
-
-##### Land (24)
-
-2 [Mana Confluence](https://web.archive.org/web/20150218000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mana]+[Confluence]) 4 [Temple of Triumph](https://web.archive.org/web/20150218000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Temple]+[of]+[Triumph]) 2 [Nykthos, Shrine to Nyx](https://web.archive.org/web/20150218000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Nykthos,]+[Shrine]+[to]+[Nyx]) 2 [Evolving Wilds](https://web.archive.org/web/20150218000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Evolving]+[Wilds]) 1 [Plains](https://web.archive.org/web/20150218000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Plains]) 9 [Mountain](https://web.archive.org/web/20150218000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mountain]) 4 [Battlefield Forge](https://web.archive.org/web/20150218000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Battlefield]+[Forge]) 
-
-60 Cards 
-
-##### Sideboard (15)
-
-1 [Stoke the Flames](https://web.archive.org/web/20150218000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Stoke]+[the]+[Flames]) 1 [Lightning Strike](https://web.archive.org/web/20150218000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Lightning]+[Strike]) 1 [Outpost Siege](https://web.archive.org/web/20150218000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Outpost]+[Siege]) 2 [Sarkhan, the Dragonspeaker](https://web.archive.org/web/20150218000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sarkhan,]+[the]+[Dragonspeaker]) 3 [Hushwing Gryff](https://web.archive.org/web/20150218000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Hushwing]+[Gryff]) 2 [Searing Blood](https://web.archive.org/web/20150218000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Searing]+[Blood]) 1 [Peak Eruption](https://web.archive.org/web/20150218000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Peak]+[Eruption]) 1 [Erase](https://web.archive.org/web/20150218000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Erase]) 3 [Arc Lightning](https://web.archive.org/web/20150218000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Arc]+[Lightning]) 
-
-##### White (8)
-
-4 [Chained to the Rocks](https://web.archive.org/web/20150218000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Chained]+[to]+[the]+[Rocks]) 3 [Hushwing Gryff](https://web.archive.org/web/20150218000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Hushwing]+[Gryff]) 1 [Erase](https://web.archive.org/web/20150218000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Erase]) 
-
-##### Red (43)
-
-4 [Flamewake Phoenix](https://web.archive.org/web/20150218000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Flamewake]+[Phoenix]) 4 [Mardu Scout](https://web.archive.org/web/20150218000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mardu]+[Scout]) 3 [Hordeling Outburst](https://web.archive.org/web/20150218000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Hordeling]+[Outburst]) 4 [Stoke the Flames](https://web.archive.org/web/20150218000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Stoke]+[the]+[Flames]) 4 [Eidolon of the Great Revel](https://web.archive.org/web/20150218000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Eidolon]+[of]+[the]+[Great]+[Revel]) 2 [Hammer of Purphoros](https://web.archive.org/web/20150218000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Hammer]+[of]+[Purphoros]) 3 [Purphoros, God of the Forge](https://web.archive.org/web/20150218000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Purphoros,]+[God]+[of]+[the]+[Forge]) 4 [Lightning Strike](https://web.archive.org/web/20150218000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Lightning]+[Strike]) 2 [Chandra, Pyromaster](https://web.archive.org/web/20150218000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Chandra,]+[Pyromaster]) 4 [Goblin Rabblemaster](https://web.archive.org/web/20150218000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Goblin]+[Rabblemaster]) 1 [Outpost Siege](https://web.archive.org/web/20150218000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Outpost]+[Siege]) 2 [Sarkhan, the Dragonspeaker](https://web.archive.org/web/20150218000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sarkhan,]+[the]+[Dragonspeaker]) 2 [Searing Blood](https://web.archive.org/web/20150218000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Searing]+[Blood]) 1 [Peak Eruption](https://web.archive.org/web/20150218000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Peak]+[Eruption]) 3 [Arc Lightning](https://web.archive.org/web/20150218000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Arc]+[Lightning]) 
-
-##### Colorless (24)
-
-2 [Mana Confluence](https://web.archive.org/web/20150218000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mana]+[Confluence]) 4 [Temple of Triumph](https://web.archive.org/web/20150218000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Temple]+[of]+[Triumph]) 2 [Nykthos, Shrine to Nyx](https://web.archive.org/web/20150218000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Nykthos,]+[Shrine]+[to]+[Nyx]) 2 [Evolving Wilds](https://web.archive.org/web/20150218000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Evolving]+[Wilds]) 1 [Plains](https://web.archive.org/web/20150218000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Plains]) 9 [Mountain](https://web.archive.org/web/20150218000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mountain]) 4 [Battlefield Forge](https://web.archive.org/web/20150218000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Battlefield]+[Forge]) 
-
-75 Cards 
-
-##### 1 (5)
-
-4 [Chained to the Rocks](https://web.archive.org/web/20150218000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Chained]+[to]+[the]+[Rocks]) 1 [Erase](https://web.archive.org/web/20150218000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Erase]) 
-
-##### 2 (14)
-
-4 [Mardu Scout](https://web.archive.org/web/20150218000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mardu]+[Scout]) 4 [Eidolon of the Great Revel](https://web.archive.org/web/20150218000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Eidolon]+[of]+[the]+[Great]+[Revel]) 4 [Lightning Strike](https://web.archive.org/web/20150218000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Lightning]+[Strike]) 2 [Searing Blood](https://web.archive.org/web/20150218000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Searing]+[Blood]) 
-
-##### 3 (20)
-
-4 [Flamewake Phoenix](https://web.archive.org/web/20150218000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Flamewake]+[Phoenix]) 3 [Hordeling Outburst](https://web.archive.org/web/20150218000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Hordeling]+[Outburst]) 2 [Hammer of Purphoros](https://web.archive.org/web/20150218000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Hammer]+[of]+[Purphoros]) 4 [Goblin Rabblemaster](https://web.archive.org/web/20150218000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Goblin]+[Rabblemaster]) 3 [Hushwing Gryff](https://web.archive.org/web/20150218000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Hushwing]+[Gryff]) 1 [Peak Eruption](https://web.archive.org/web/20150218000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Peak]+[Eruption]) 3 [Arc Lightning](https://web.archive.org/web/20150218000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Arc]+[Lightning]) 
-
-##### 4 (10)
-
-4 [Stoke the Flames](https://web.archive.org/web/20150218000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Stoke]+[the]+[Flames]) 3 [Purphoros, God of the Forge](https://web.archive.org/web/20150218000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Purphoros,]+[God]+[of]+[the]+[Forge]) 2 [Chandra, Pyromaster](https://web.archive.org/web/20150218000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Chandra,]+[Pyromaster]) 1 [Outpost Siege](https://web.archive.org/web/20150218000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Outpost]+[Siege]) 
-
-##### 5 (2)
-
-2 [Sarkhan, the Dragonspeaker](https://web.archive.org/web/20150218000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sarkhan,]+[the]+[Dragonspeaker]) 
-
-51 Cards 
-
-##### Common (21)
-
-4 [Mardu Scout](https://web.archive.org/web/20150218000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mardu]+[Scout]) 4 [Lightning Strike](https://web.archive.org/web/20150218000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Lightning]+[Strike]) 2 [Evolving Wilds](https://web.archive.org/web/20150218000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Evolving]+[Wilds]) 1 [Plains](https://web.archive.org/web/20150218000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Plains]) 9 [Mountain](https://web.archive.org/web/20150218000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mountain]) 1 [Erase](https://web.archive.org/web/20150218000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Erase]) 
-
-##### Uncommon (13)
-
-3 [Hordeling Outburst](https://web.archive.org/web/20150218000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Hordeling]+[Outburst]) 4 [Stoke the Flames](https://web.archive.org/web/20150218000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Stoke]+[the]+[Flames]) 2 [Searing Blood](https://web.archive.org/web/20150218000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Searing]+[Blood]) 1 [Peak Eruption](https://web.archive.org/web/20150218000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Peak]+[Eruption]) 3 [Arc Lightning](https://web.archive.org/web/20150218000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Arc]+[Lightning]) 
-
-##### Rare (34)
-
-4 [Flamewake Phoenix](https://web.archive.org/web/20150218000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Flamewake]+[Phoenix]) 4 [Eidolon of the Great Revel](https://web.archive.org/web/20150218000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Eidolon]+[of]+[the]+[Great]+[Revel]) 2 [Mana Confluence](https://web.archive.org/web/20150218000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mana]+[Confluence]) 4 [Chained to the Rocks](https://web.archive.org/web/20150218000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Chained]+[to]+[the]+[Rocks]) 4 [Temple of Triumph](https://web.archive.org/web/20150218000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Temple]+[of]+[Triumph]) 2 [Hammer of Purphoros](https://web.archive.org/web/20150218000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Hammer]+[of]+[Purphoros]) 2 [Nykthos, Shrine to Nyx](https://web.archive.org/web/20150218000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Nykthos,]+[Shrine]+[to]+[Nyx]) 4 [Battlefield Forge](https://web.archive.org/web/20150218000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Battlefield]+[Forge]) 4 [Goblin Rabblemaster](https://web.archive.org/web/20150218000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Goblin]+[Rabblemaster]) 1 [Outpost Siege](https://web.archive.org/web/20150218000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Outpost]+[Siege]) 3 [Hushwing Gryff](https://web.archive.org/web/20150218000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Hushwing]+[Gryff]) 
-
-##### Mythic (7)
-
-3 [Purphoros, God of the Forge](https://web.archive.org/web/20150218000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Purphoros,]+[God]+[of]+[the]+[Forge]) 2 [Chandra, Pyromaster](https://web.archive.org/web/20150218000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Chandra,]+[Pyromaster]) 2 [Sarkhan, the Dragonspeaker](https://web.archive.org/web/20150218000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sarkhan,]+[the]+[Dragonspeaker]) 
-
-75 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Flamewake+Phoenix) 
-
-[Deal Another Hand](https://web.archive.org/web/20150218000000/http://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Plains)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Goblin+Rabblemaster)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Purphoros%2C+God+of+the+Forge)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Flamewake+Phoenix)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Lightning+Strike)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Stoke+the+Flames)
+<section class="archive-deck" data-deck id="manwithplanes_rw_devotion">
+<h2>Manwithplane251's RW Devotion</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Planeswalker (2)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Chandra,]+[Pyromaster]">Chandra, Pyromaster</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Creature (19)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Flamewake]+[Phoenix]">Flamewake Phoenix</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mardu]+[Scout]">Mardu Scout</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Eidolon]+[of]+[the]+[Great]+[Revel]">Eidolon of the Great Revel</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Purphoros,]+[God]+[of]+[the]+[Forge]">Purphoros, God of the Forge</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Goblin]+[Rabblemaster]">Goblin Rabblemaster</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (3)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Hordeling]+[Outburst]">Hordeling Outburst</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (6)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Stoke]+[the]+[Flames]">Stoke the Flames</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Lightning]+[Strike]">Lightning Strike</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (2)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Hammer]+[of]+[Purphoros]">Hammer of Purphoros</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Chained]+[to]+[the]+[Rocks]">Chained to the Rocks</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (24)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mana]+[Confluence]">Mana Confluence</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Temple]+[of]+[Triumph]">Temple of Triumph</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Nykthos,]+[Shrine]+[to]+[Nyx]">Nykthos, Shrine to Nyx</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Evolving]+[Wilds]">Evolving Wilds</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Plains]">Plains</a></li>
+<li data-quantity="9"><span class="archive-deck-quantity">9</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mountain]">Mountain</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Battlefield]+[Forge]">Battlefield Forge</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (15)</h3>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Stoke]+[the]+[Flames]">Stoke the Flames</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Lightning]+[Strike]">Lightning Strike</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Outpost]+[Siege]">Outpost Siege</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sarkhan,]+[the]+[Dragonspeaker]">Sarkhan, the Dragonspeaker</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Hushwing]+[Gryff]">Hushwing Gryff</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Searing]+[Blood]">Searing Blood</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Peak]+[Eruption]">Peak Eruption</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Erase]">Erase</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Arc]+[Lightning]">Arc Lightning</a></li>
+</ul>
+</div>
+</div>
+</div>
+</section>

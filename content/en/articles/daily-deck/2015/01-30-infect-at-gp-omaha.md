@@ -85,104 +85,72 @@ I almost forgot, the Modern [Giant Growth](https://web.archive.org/web/201501300
 
 Just remember that infect creatures are weak little 1/1s. Don't take any risks. Protect your precious creatures with [Apostle's Blessing](https://web.archive.org/web/20150130000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Apostle%27s+Blessing) and [Vines of Vastwood](https://web.archive.org/web/20150130000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vines+of+Vastwood).
 
-#### Adam Boyd's Infect—Top 32, GP Omaha
-
-##### 
-
-[![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)](https://web.archive.org/web/20150130000000/http://magic.wizards.com/en/decklist/deck-list-404d8634b543d1f6ccb342652232269b?n=Adam%20Boyd%27s%20Infect%E2%80%94Top%2032%2C%20GP%20Omaha)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (13)
-
-4 [Noble Hierarch](https://web.archive.org/web/20150130000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Noble]+[Hierarch]) 4 [Glistener Elf](https://web.archive.org/web/20150130000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Glistener]+[Elf]) 4 [Blighted Agent](https://web.archive.org/web/20150130000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Blighted]+[Agent]) 1 [Viridian Corrupter](https://web.archive.org/web/20150130000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Viridian]+[Corrupter]) 
-
-##### Sorcery (6)
-
-3 [Gitaxian Probe](https://web.archive.org/web/20150130000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Gitaxian]+[Probe]) 1 [Sylvan Scrying](https://web.archive.org/web/20150130000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sylvan]+[Scrying]) 2 [Distortion Strike](https://web.archive.org/web/20150130000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Distortion]+[Strike]) 
-
-##### Instant (19)
-
-2 [Apostle's Blessing](https://web.archive.org/web/20150130000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Apostle]+[Blessing]) 4 [Might of Old Krosa](https://web.archive.org/web/20150130000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Might]+[of]+[Old]+[Krosa]) 4 [Groundswell](https://web.archive.org/web/20150130000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Groundswell]) 4 [Vines of Vastwood](https://web.archive.org/web/20150130000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Vines]+[of]+[Vastwood]) 4 [Mutagenic Growth](https://web.archive.org/web/20150130000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mutagenic]+[Growth]) 1 [Become Immense](https://web.archive.org/web/20150130000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Become]+[Immense]) 
-
-##### Enchantment (2)
-
-2 [Wild Defiance](https://web.archive.org/web/20150130000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Wild]+[Defiance]) 
-
-##### Land (20)
-
-2 [Forest](https://web.archive.org/web/20150130000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Forest]) 3 [Breeding Pool](https://web.archive.org/web/20150130000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Breeding]+[Pool]) 4 [Inkmoth Nexus](https://web.archive.org/web/20150130000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Inkmoth]+[Nexus]) 2 [Pendelhaven](https://web.archive.org/web/20150130000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Pendelhaven]) 1 [Wooded Foothills](https://web.archive.org/web/20150130000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Wooded]+[Foothills]) 4 [Verdant Catacombs](https://web.archive.org/web/20150130000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Verdant]+[Catacombs]) 4 [Windswept Heath](https://web.archive.org/web/20150130000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Windswept]+[Heath]) 
-
-60 Cards 
-
-##### Sideboard (15)
-
-3 [Viridian Corrupter](https://web.archive.org/web/20150130000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Viridian]+[Corrupter]) 1 [Wild Defiance](https://web.archive.org/web/20150130000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Wild]+[Defiance]) 1 [Dryad Arbor](https://web.archive.org/web/20150130000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dryad]+[Arbor]) 2 [Dispel](https://web.archive.org/web/20150130000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dispel]) 4 [Nature's Claim](https://web.archive.org/web/20150130000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Nature]+[Claim]) 4 [Spellskite](https://web.archive.org/web/20150130000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Spellskite]) 
-
-##### White (2)
-
-2 [Apostle's Blessing](https://web.archive.org/web/20150130000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Apostle]+[Blessing]) 
-
-##### Blue (11)
-
-4 [Blighted Agent](https://web.archive.org/web/20150130000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Blighted]+[Agent]) 3 [Gitaxian Probe](https://web.archive.org/web/20150130000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Gitaxian]+[Probe]) 2 [Distortion Strike](https://web.archive.org/web/20150130000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Distortion]+[Strike]) 2 [Dispel](https://web.archive.org/web/20150130000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dispel]) 
-
-##### Green (37)
-
-4 [Noble Hierarch](https://web.archive.org/web/20150130000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Noble]+[Hierarch]) 4 [Glistener Elf](https://web.archive.org/web/20150130000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Glistener]+[Elf]) 4 [Viridian Corrupter](https://web.archive.org/web/20150130000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Viridian]+[Corrupter]) 1 [Sylvan Scrying](https://web.archive.org/web/20150130000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sylvan]+[Scrying]) 3 [Wild Defiance](https://web.archive.org/web/20150130000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Wild]+[Defiance]) 4 [Might of Old Krosa](https://web.archive.org/web/20150130000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Might]+[of]+[Old]+[Krosa]) 4 [Groundswell](https://web.archive.org/web/20150130000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Groundswell]) 4 [Vines of Vastwood](https://web.archive.org/web/20150130000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Vines]+[of]+[Vastwood]) 4 [Mutagenic Growth](https://web.archive.org/web/20150130000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mutagenic]+[Growth]) 1 [Become Immense](https://web.archive.org/web/20150130000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Become]+[Immense]) 4 [Nature's Claim](https://web.archive.org/web/20150130000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Nature]+[Claim]) 
-
-##### Colorless (25)
-
-2 [Forest](https://web.archive.org/web/20150130000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Forest]) 3 [Breeding Pool](https://web.archive.org/web/20150130000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Breeding]+[Pool]) 4 [Inkmoth Nexus](https://web.archive.org/web/20150130000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Inkmoth]+[Nexus]) 2 [Pendelhaven](https://web.archive.org/web/20150130000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Pendelhaven]) 1 [Wooded Foothills](https://web.archive.org/web/20150130000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Wooded]+[Foothills]) 4 [Verdant Catacombs](https://web.archive.org/web/20150130000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Verdant]+[Catacombs]) 4 [Windswept Heath](https://web.archive.org/web/20150130000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Windswept]+[Heath]) 1 [Dryad Arbor](https://web.archive.org/web/20150130000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dryad]+[Arbor]) 4 [Spellskite](https://web.archive.org/web/20150130000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Spellskite]) 
-
-75 Cards 
-
-##### 1 (35)
-
-4 [Noble Hierarch](https://web.archive.org/web/20150130000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Noble]+[Hierarch]) 4 [Glistener Elf](https://web.archive.org/web/20150130000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Glistener]+[Elf]) 3 [Gitaxian Probe](https://web.archive.org/web/20150130000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Gitaxian]+[Probe]) 2 [Distortion Strike](https://web.archive.org/web/20150130000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Distortion]+[Strike]) 4 [Might of Old Krosa](https://web.archive.org/web/20150130000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Might]+[of]+[Old]+[Krosa]) 4 [Groundswell](https://web.archive.org/web/20150130000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Groundswell]) 4 [Vines of Vastwood](https://web.archive.org/web/20150130000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Vines]+[of]+[Vastwood]) 4 [Mutagenic Growth](https://web.archive.org/web/20150130000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mutagenic]+[Growth]) 2 [Dispel](https://web.archive.org/web/20150130000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dispel]) 4 [Nature's Claim](https://web.archive.org/web/20150130000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Nature]+[Claim]) 
-
-##### 2 (11)
-
-4 [Blighted Agent](https://web.archive.org/web/20150130000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Blighted]+[Agent]) 1 [Sylvan Scrying](https://web.archive.org/web/20150130000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sylvan]+[Scrying]) 2 [Apostle's Blessing](https://web.archive.org/web/20150130000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Apostle]+[Blessing]) 4 [Spellskite](https://web.archive.org/web/20150130000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Spellskite]) 
-
-##### 3 (7)
-
-4 [Viridian Corrupter](https://web.archive.org/web/20150130000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Viridian]+[Corrupter]) 3 [Wild Defiance](https://web.archive.org/web/20150130000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Wild]+[Defiance]) 
-
-##### 6 (1)
-
-1 [Become Immense](https://web.archive.org/web/20150130000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Become]+[Immense]) 
-
-54 Cards 
-
-##### Common (33)
-
-4 [Glistener Elf](https://web.archive.org/web/20150130000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Glistener]+[Elf]) 4 [Blighted Agent](https://web.archive.org/web/20150130000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Blighted]+[Agent]) 3 [Gitaxian Probe](https://web.archive.org/web/20150130000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Gitaxian]+[Probe]) 2 [Apostle's Blessing](https://web.archive.org/web/20150130000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Apostle]+[Blessing]) 2 [Distortion Strike](https://web.archive.org/web/20150130000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Distortion]+[Strike]) 4 [Groundswell](https://web.archive.org/web/20150130000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Groundswell]) 4 [Vines of Vastwood](https://web.archive.org/web/20150130000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Vines]+[of]+[Vastwood]) 2 [Forest](https://web.archive.org/web/20150130000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Forest]) 2 [Pendelhaven](https://web.archive.org/web/20150130000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Pendelhaven]) 2 [Dispel](https://web.archive.org/web/20150130000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dispel]) 4 [Nature's Claim](https://web.archive.org/web/20150130000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Nature]+[Claim]) 
-
-##### Uncommon (14)
-
-4 [Viridian Corrupter](https://web.archive.org/web/20150130000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Viridian]+[Corrupter]) 1 [Sylvan Scrying](https://web.archive.org/web/20150130000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sylvan]+[Scrying]) 4 [Might of Old Krosa](https://web.archive.org/web/20150130000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Might]+[of]+[Old]+[Krosa]) 4 [Mutagenic Growth](https://web.archive.org/web/20150130000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mutagenic]+[Growth]) 1 [Become Immense](https://web.archive.org/web/20150130000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Become]+[Immense]) 
-
-##### Rare (27)
-
-4 [Noble Hierarch](https://web.archive.org/web/20150130000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Noble]+[Hierarch]) 3 [Wild Defiance](https://web.archive.org/web/20150130000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Wild]+[Defiance]) 3 [Breeding Pool](https://web.archive.org/web/20150130000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Breeding]+[Pool]) 4 [Inkmoth Nexus](https://web.archive.org/web/20150130000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Inkmoth]+[Nexus]) 1 [Wooded Foothills](https://web.archive.org/web/20150130000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Wooded]+[Foothills]) 4 [Verdant Catacombs](https://web.archive.org/web/20150130000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Verdant]+[Catacombs]) 4 [Windswept Heath](https://web.archive.org/web/20150130000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Windswept]+[Heath]) 4 [Spellskite](https://web.archive.org/web/20150130000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Spellskite]) 
-
-##### Mythic (1)
-
-1 [Dryad Arbor](https://web.archive.org/web/20150130000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dryad]+[Arbor]) 
-
-75 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Noble+Hierarch) 
-
-[Deal Another Hand](https://web.archive.org/web/20150130000000/http://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Noble+Hierarch)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Vines+of+Vastwood)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Breeding+Pool)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Viridian+Corrupter)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Inkmoth+Nexus)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Pendelhaven)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Windswept+Heath)
+<section class="archive-deck" data-deck id="adam_boyds_infecttop__gp_omaha">
+<h2>Adam Boyd's Infect—Top 32, GP Omaha</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (13)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Noble]+[Hierarch]">Noble Hierarch</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Glistener]+[Elf]">Glistener Elf</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Blighted]+[Agent]">Blighted Agent</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Viridian]+[Corrupter]">Viridian Corrupter</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (6)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Gitaxian]+[Probe]">Gitaxian Probe</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sylvan]+[Scrying]">Sylvan Scrying</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Distortion]+[Strike]">Distortion Strike</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (19)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Apostle]+[Blessing]">Apostle's Blessing</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Might]+[of]+[Old]+[Krosa]">Might of Old Krosa</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Groundswell]">Groundswell</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Vines]+[of]+[Vastwood]">Vines of Vastwood</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mutagenic]+[Growth]">Mutagenic Growth</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Become]+[Immense]">Become Immense</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (2)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Wild]+[Defiance]">Wild Defiance</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (20)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Forest]">Forest</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Breeding]+[Pool]">Breeding Pool</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Inkmoth]+[Nexus]">Inkmoth Nexus</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Pendelhaven]">Pendelhaven</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Wooded]+[Foothills]">Wooded Foothills</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Verdant]+[Catacombs]">Verdant Catacombs</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Windswept]+[Heath]">Windswept Heath</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (15)</h3>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Viridian]+[Corrupter]">Viridian Corrupter</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Wild]+[Defiance]">Wild Defiance</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dryad]+[Arbor]">Dryad Arbor</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dispel]">Dispel</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Nature]+[Claim]">Nature's Claim</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Spellskite]">Spellskite</a></li>
+</ul>
+</div>
+</div>
+</div>
+</section>

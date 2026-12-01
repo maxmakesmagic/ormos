@@ -109,87 +109,44 @@ Since this idea nugget involves Pacts, I reached for a card that makes them quit
 
 This is sort of clunky, since it delays your final swing with 117 Giant tokens. Luckily you have [Pact of Negation](https://web.archive.org/web/20110629000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pact+of+Negation) and other mean blue spells to protect them during your opponent's final turn.
 
-#### Pact of Infinity
-
-##### 
-
-[![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)](https://web.archive.org/web/20110629000000/http://magic.wizards.com/en/decklist/deck-list-b50842c8cd8082e851c5c1228740089c?n=Pact%20of%20Infinity)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (4)
-
-4 [Djinn Illuminatus](https://web.archive.org/web/20110629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Djinn]+[Illuminatus]) 
-
-##### Instant (28)
-
-4 [Pact of Negation](https://web.archive.org/web/20110629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Pact]+[of]+[Negation]) 4 [Pact of the Titan](https://web.archive.org/web/20110629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Pact]+[of]+[the]+[Titan]) 4 [Disperse](https://web.archive.org/web/20110629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Disperse]) 4 [Hinder](https://web.archive.org/web/20110629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Hinder]) 4 [Remand](https://web.archive.org/web/20110629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Remand]) 4 [Seething Song](https://web.archive.org/web/20110629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Seething]+[Song]) 4 [Incinerate](https://web.archive.org/web/20110629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Incinerate]) 
-
-##### Land (24)
-
-4 [Steam Vents](https://web.archive.org/web/20110629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Steam]+[Vents]) 4 [Shivan Reef](https://web.archive.org/web/20110629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Shivan]+[Reef]) 4 [Halimar Depths](https://web.archive.org/web/20110629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Halimar]+[Depths]) 6 [Island](https://web.archive.org/web/20110629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Island]) 6 [Mountain](https://web.archive.org/web/20110629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mountain]) 
-
-56 Cards 
-
-##### Blue (12)
-
-4 [Disperse](https://web.archive.org/web/20110629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Disperse]) 4 [Hinder](https://web.archive.org/web/20110629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Hinder]) 4 [Remand](https://web.archive.org/web/20110629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Remand]) 
-
-##### Red (8)
-
-4 [Seething Song](https://web.archive.org/web/20110629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Seething]+[Song]) 4 [Incinerate](https://web.archive.org/web/20110629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Incinerate]) 
-
-##### Multi colored (4)
-
-4 [Djinn Illuminatus](https://web.archive.org/web/20110629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Djinn]+[Illuminatus]) 
-
-##### Colorless (32)
-
-4 [Steam Vents](https://web.archive.org/web/20110629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Steam]+[Vents]) 4 [Shivan Reef](https://web.archive.org/web/20110629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Shivan]+[Reef]) 4 [Halimar Depths](https://web.archive.org/web/20110629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Halimar]+[Depths]) 6 [Island](https://web.archive.org/web/20110629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Island]) 6 [Mountain](https://web.archive.org/web/20110629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mountain]) 4 [Pact of Negation](https://web.archive.org/web/20110629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Pact]+[of]+[Negation]) 4 [Pact of the Titan](https://web.archive.org/web/20110629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Pact]+[of]+[the]+[Titan]) 
-
-56 Cards 
-
-##### 2 (12)
-
-4 [Disperse](https://web.archive.org/web/20110629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Disperse]) 4 [Remand](https://web.archive.org/web/20110629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Remand]) 4 [Incinerate](https://web.archive.org/web/20110629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Incinerate]) 
-
-##### 3 (8)
-
-4 [Hinder](https://web.archive.org/web/20110629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Hinder]) 4 [Seething Song](https://web.archive.org/web/20110629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Seething]+[Song]) 
-
-##### 7 (4)
-
-4 [Djinn Illuminatus](https://web.archive.org/web/20110629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Djinn]+[Illuminatus]) 
-
-24 Cards 
-
-##### Common (28)
-
-4 [Halimar Depths](https://web.archive.org/web/20110629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Halimar]+[Depths]) 6 [Island](https://web.archive.org/web/20110629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Island]) 6 [Mountain](https://web.archive.org/web/20110629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mountain]) 4 [Disperse](https://web.archive.org/web/20110629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Disperse]) 4 [Seething Song](https://web.archive.org/web/20110629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Seething]+[Song]) 4 [Incinerate](https://web.archive.org/web/20110629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Incinerate]) 
-
-##### Uncommon (8)
-
-4 [Hinder](https://web.archive.org/web/20110629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Hinder]) 4 [Remand](https://web.archive.org/web/20110629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Remand]) 
-
-##### Rare (20)
-
-4 [Steam Vents](https://web.archive.org/web/20110629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Steam]+[Vents]) 4 [Shivan Reef](https://web.archive.org/web/20110629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Shivan]+[Reef]) 4 [Djinn Illuminatus](https://web.archive.org/web/20110629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Djinn]+[Illuminatus]) 4 [Pact of Negation](https://web.archive.org/web/20110629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Pact]+[of]+[Negation]) 4 [Pact of the Titan](https://web.archive.org/web/20110629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Pact]+[of]+[the]+[Titan]) 
-
-56 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Steam+Vents) 
-
-[Deal Another Hand](https://web.archive.org/web/20110629000000/http://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Halimar+Depths)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Steam+Vents)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Hinder)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Seething+Song)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Incinerate)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Disperse)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Incinerate)
+<section class="archive-deck" data-deck id="pact_of_infinity">
+<h2>Pact of Infinity</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (56)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Djinn]+[Illuminatus]">Djinn Illuminatus</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (28)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Pact]+[of]+[Negation]">Pact of Negation</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Pact]+[of]+[the]+[Titan]">Pact of the Titan</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Disperse]">Disperse</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Hinder]">Hinder</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Remand]">Remand</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Seething]+[Song]">Seething Song</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Incinerate]">Incinerate</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (24)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Steam]+[Vents]">Steam Vents</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Shivan]+[Reef]">Shivan Reef</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Halimar]+[Depths]">Halimar Depths</a></li>
+<li data-quantity="6"><span class="archive-deck-quantity">6</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Island]">Island</a></li>
+<li data-quantity="6"><span class="archive-deck-quantity">6</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mountain]">Mountain</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 Another fun trick is to activate the Sundial during your upkeep, so you miss your draw step. How fun is that??? Of course, you have something like [Azure Mage](https://web.archive.org/web/20110629000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Azure+Mage) (hey, didn't I mention [Azure Mage](https://web.archive.org/web/20110629000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Azure+Mage) sometime before?) to get your fill of cards during your opponents turn. But why would you skip your draw step in the first place? If you had a symmetrical upkeep effect that you'd be better off dodging, like [Braids, Cabal Minion](https://web.archive.org/web/20110629000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Braids%2C+Cabal+Minion). End your turn during your every upkeep to avoid Braids' offering, then play your turn on your opponent's with [Azure Mage](https://web.archive.org/web/20110629000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Azure+Mage) or anything similar, or even instants and flashy things.
 
@@ -219,111 +176,62 @@ After (or even while) [Smokestack](https://web.archive.org/web/20110629000000/ht
 
 I'm aware this is cruel and unusual punishment as far as sympathetic deckbuilding goes; nevertheless, these kinds of decks should exist, I think. On some level of the Infinite.
 
-#### ...And the Infinite Sadness
-
-##### 
-
-[![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)](https://web.archive.org/web/20110629000000/http://magic.wizards.com/en/decklist/deck-list-ece25f5ba5b545855d4c507a682dab3b?n=...And%20the%20Infinite%20Sadness)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (3)
-
-1 [Jin-Gitaxias, Core Augur](https://web.archive.org/web/20110629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Jin-Gitaxias,]+[Core]+[Augur]) 2 [Leonin Abunas](https://web.archive.org/web/20110629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Leonin]+[Abunas]) 
-
-##### Sorcery (2)
-
-2 [Nature's Spiral](https://web.archive.org/web/20110629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Nature]+[Spiral]) 
-
-##### Instant (4)
-
-4 [Steady Progress](https://web.archive.org/web/20110629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Steady]+[Progress]) 
-
-##### Artifact (14)
-
-4 [Everflowing Chalice](https://web.archive.org/web/20110629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Everflowing]+[Chalice]) 4 [Contagion Clasp](https://web.archive.org/web/20110629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Contagion]+[Clasp]) 4 [Smokestack](https://web.archive.org/web/20110629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Smokestack]) 2 [Tangle Wire](https://web.archive.org/web/20110629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Tangle]+[Wire]) 
-
-##### Enchantment (4)
-
-4 [Helix Pinnacle](https://web.archive.org/web/20110629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Helix]+[Pinnacle]) 
-
-##### Land (24)
-
-4 [Calciform Pools](https://web.archive.org/web/20110629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Calciform]+[Pools]) 4 [Seaside Citadel](https://web.archive.org/web/20110629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Seaside]+[Citadel]) 4 [Vivid Creek](https://web.archive.org/web/20110629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Vivid]+[Creek]) 3 [Gemstone Mine](https://web.archive.org/web/20110629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Gemstone]+[Mine]) 3 [Forest](https://web.archive.org/web/20110629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Forest]) 2 [Plains](https://web.archive.org/web/20110629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Plains]) 4 [Island](https://web.archive.org/web/20110629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Island]) 
-
-51 Cards 
-
-##### White (2)
-
-2 [Leonin Abunas](https://web.archive.org/web/20110629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Leonin]+[Abunas]) 
-
-##### Blue (5)
-
-1 [Jin-Gitaxias, Core Augur](https://web.archive.org/web/20110629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Jin-Gitaxias,]+[Core]+[Augur]) 4 [Steady Progress](https://web.archive.org/web/20110629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Steady]+[Progress]) 
-
-##### Green (6)
-
-4 [Helix Pinnacle](https://web.archive.org/web/20110629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Helix]+[Pinnacle]) 2 [Nature's Spiral](https://web.archive.org/web/20110629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Nature]+[Spiral]) 
-
-##### Colorless (38)
-
-4 [Calciform Pools](https://web.archive.org/web/20110629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Calciform]+[Pools]) 4 [Seaside Citadel](https://web.archive.org/web/20110629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Seaside]+[Citadel]) 4 [Vivid Creek](https://web.archive.org/web/20110629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Vivid]+[Creek]) 3 [Gemstone Mine](https://web.archive.org/web/20110629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Gemstone]+[Mine]) 3 [Forest](https://web.archive.org/web/20110629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Forest]) 2 [Plains](https://web.archive.org/web/20110629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Plains]) 4 [Island](https://web.archive.org/web/20110629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Island]) 4 [Everflowing Chalice](https://web.archive.org/web/20110629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Everflowing]+[Chalice]) 4 [Contagion Clasp](https://web.archive.org/web/20110629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Contagion]+[Clasp]) 4 [Smokestack](https://web.archive.org/web/20110629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Smokestack]) 2 [Tangle Wire](https://web.archive.org/web/20110629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Tangle]+[Wire]) 
-
-51 Cards 
-
-##### 1 (4)
-
-4 [Helix Pinnacle](https://web.archive.org/web/20110629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Helix]+[Pinnacle]) 
-
-##### 2 (6)
-
-4 [Contagion Clasp](https://web.archive.org/web/20110629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Contagion]+[Clasp]) 2 [Nature's Spiral](https://web.archive.org/web/20110629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Nature]+[Spiral]) 
-
-##### 3 (6)
-
-4 [Steady Progress](https://web.archive.org/web/20110629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Steady]+[Progress]) 2 [Tangle Wire](https://web.archive.org/web/20110629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Tangle]+[Wire]) 
-
-##### 4 (6)
-
-2 [Leonin Abunas](https://web.archive.org/web/20110629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Leonin]+[Abunas]) 4 [Smokestack](https://web.archive.org/web/20110629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Smokestack]) 
-
-##### 10 (1)
-
-1 [Jin-Gitaxias, Core Augur](https://web.archive.org/web/20110629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Jin-Gitaxias,]+[Core]+[Augur]) 
-
-23 Cards 
-
-##### Common (16)
-
-3 [Gemstone Mine](https://web.archive.org/web/20110629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Gemstone]+[Mine]) 3 [Forest](https://web.archive.org/web/20110629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Forest]) 2 [Plains](https://web.archive.org/web/20110629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Plains]) 4 [Island](https://web.archive.org/web/20110629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Island]) 4 [Steady Progress](https://web.archive.org/web/20110629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Steady]+[Progress]) 
-
-##### Uncommon (22)
-
-4 [Calciform Pools](https://web.archive.org/web/20110629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Calciform]+[Pools]) 4 [Seaside Citadel](https://web.archive.org/web/20110629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Seaside]+[Citadel]) 4 [Vivid Creek](https://web.archive.org/web/20110629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Vivid]+[Creek]) 4 [Everflowing Chalice](https://web.archive.org/web/20110629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Everflowing]+[Chalice]) 4 [Contagion Clasp](https://web.archive.org/web/20110629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Contagion]+[Clasp]) 2 [Nature's Spiral](https://web.archive.org/web/20110629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Nature]+[Spiral]) 
-
-##### Rare (6)
-
-2 [Leonin Abunas](https://web.archive.org/web/20110629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Leonin]+[Abunas]) 4 [Helix Pinnacle](https://web.archive.org/web/20110629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Helix]+[Pinnacle]) 
-
-##### Mythic (7)
-
-1 [Jin-Gitaxias, Core Augur](https://web.archive.org/web/20110629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Jin-Gitaxias,]+[Core]+[Augur]) 4 [Smokestack](https://web.archive.org/web/20110629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Smokestack]) 2 [Tangle Wire](https://web.archive.org/web/20110629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Tangle]+[Wire]) 
-
-51 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Calciform+Pools) 
-
-[Deal Another Hand](https://web.archive.org/web/20110629000000/http://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Contagion+Clasp)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Contagion+Clasp)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Smokestack)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Helix+Pinnacle)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Gemstone+Mine)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Seaside+Citadel)
+<section class="archive-deck" data-deck id="and_the_infinite_sadness">
+<h2>...And the Infinite Sadness</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (51)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (3)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Jin-Gitaxias,]+[Core]+[Augur]">Jin-Gitaxias, Core Augur</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Leonin]+[Abunas]">Leonin Abunas</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (2)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Nature]+[Spiral]">Nature's Spiral</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Steady]+[Progress]">Steady Progress</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (14)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Everflowing]+[Chalice]">Everflowing Chalice</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Contagion]+[Clasp]">Contagion Clasp</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Smokestack]">Smokestack</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Tangle]+[Wire]">Tangle Wire</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Helix]+[Pinnacle]">Helix Pinnacle</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (24)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Calciform]+[Pools]">Calciform Pools</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Seaside]+[Citadel]">Seaside Citadel</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Vivid]+[Creek]">Vivid Creek</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Gemstone]+[Mine]">Gemstone Mine</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Forest]">Forest</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Plains]">Plains</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Island]">Island</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 The final trick I want to pull (with a little brainstorming push from Kelly Digges) is to completely break effects that trigger "at the beginning of the next end step." End the turn with these effects on the stack, and they fade, never to recur. (You have to let them hit the stack first, or they'll just trigger at the beginning of the next end step that actually happens.)
 
@@ -341,98 +249,54 @@ In the end I decided to balance the cycling with permanents that liked to be bli
 
 [![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Rise+of+the+Hobgoblins)](https://web.archive.org/web/20110629000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rise+of+the+Hobgoblins)
 
-#### Sunslide
-
-##### 
-
-[![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)](https://web.archive.org/web/20110629000000/http://magic.wizards.com/en/decklist/deck-list-af1e2c991483a731db3021e5fa9483d7?n=Sunslide)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (20)
-
-4 [Flickerwisp](https://web.archive.org/web/20110629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Flickerwisp]) 3 [Glimmerpoint Stag](https://web.archive.org/web/20110629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Glimmerpoint]+[Stag]) 2 [Galepowder Mage](https://web.archive.org/web/20110629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Galepowder]+[Mage]) 4 [Cloudgoat Ranger](https://web.archive.org/web/20110629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Cloudgoat]+[Ranger]) 3 [Eternal Dragon](https://web.archive.org/web/20110629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Eternal]+[Dragon]) 4 [Glassdust Hulk](https://web.archive.org/web/20110629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Glassdust]+[Hulk]) 
-
-##### Sorcery (3)
-
-3 [Marshaling Cry](https://web.archive.org/web/20110629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Marshaling]+[Cry]) 
-
-##### Artifact (4)
-
-4 [Mind Stone](https://web.archive.org/web/20110629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mind]+[Stone]) 
-
-##### Enchantment (7)
-
-4 [Astral Slide](https://web.archive.org/web/20110629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Astral]+[Slide]) 3 [Rise of the Hobgoblins](https://web.archive.org/web/20110629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Rise]+[of]+[the]+[Hobgoblins]) 
-
-##### Land (22)
-
-4 [Secluded Steppe](https://web.archive.org/web/20110629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Secluded]+[Steppe]) 1 [New Benalia](https://web.archive.org/web/20110629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[New]+[Benalia]) 1 [Sejiri Steppe](https://web.archive.org/web/20110629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sejiri]+[Steppe]) 16 [Plains](https://web.archive.org/web/20110629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Plains]) 
-
-56 Cards 
-
-##### White (23)
-
-4 [Flickerwisp](https://web.archive.org/web/20110629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Flickerwisp]) 3 [Glimmerpoint Stag](https://web.archive.org/web/20110629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Glimmerpoint]+[Stag]) 2 [Galepowder Mage](https://web.archive.org/web/20110629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Galepowder]+[Mage]) 4 [Cloudgoat Ranger](https://web.archive.org/web/20110629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Cloudgoat]+[Ranger]) 3 [Eternal Dragon](https://web.archive.org/web/20110629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Eternal]+[Dragon]) 4 [Astral Slide](https://web.archive.org/web/20110629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Astral]+[Slide]) 3 [Marshaling Cry](https://web.archive.org/web/20110629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Marshaling]+[Cry]) 
-
-##### Multi colored (7)
-
-4 [Glassdust Hulk](https://web.archive.org/web/20110629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Glassdust]+[Hulk]) 3 [Rise of the Hobgoblins](https://web.archive.org/web/20110629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Rise]+[of]+[the]+[Hobgoblins]) 
-
-##### Colorless (26)
-
-4 [Secluded Steppe](https://web.archive.org/web/20110629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Secluded]+[Steppe]) 1 [New Benalia](https://web.archive.org/web/20110629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[New]+[Benalia]) 1 [Sejiri Steppe](https://web.archive.org/web/20110629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sejiri]+[Steppe]) 16 [Plains](https://web.archive.org/web/20110629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Plains]) 4 [Mind Stone](https://web.archive.org/web/20110629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mind]+[Stone]) 
-
-56 Cards 
-
-##### 2 (7)
-
-4 [Mind Stone](https://web.archive.org/web/20110629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mind]+[Stone]) 3 [Rise of the Hobgoblins](https://web.archive.org/web/20110629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Rise]+[of]+[the]+[Hobgoblins]) 
-
-##### 3 (11)
-
-4 [Flickerwisp](https://web.archive.org/web/20110629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Flickerwisp]) 4 [Astral Slide](https://web.archive.org/web/20110629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Astral]+[Slide]) 3 [Marshaling Cry](https://web.archive.org/web/20110629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Marshaling]+[Cry]) 
-
-##### 4 (5)
-
-3 [Glimmerpoint Stag](https://web.archive.org/web/20110629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Glimmerpoint]+[Stag]) 2 [Galepowder Mage](https://web.archive.org/web/20110629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Galepowder]+[Mage]) 
-
-##### 5 (8)
-
-4 [Cloudgoat Ranger](https://web.archive.org/web/20110629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Cloudgoat]+[Ranger]) 4 [Glassdust Hulk](https://web.archive.org/web/20110629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Glassdust]+[Hulk]) 
-
-##### 7 (3)
-
-3 [Eternal Dragon](https://web.archive.org/web/20110629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Eternal]+[Dragon]) 
-
-34 Cards 
-
-##### Common (24)
-
-4 [Secluded Steppe](https://web.archive.org/web/20110629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Secluded]+[Steppe]) 1 [Sejiri Steppe](https://web.archive.org/web/20110629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sejiri]+[Steppe]) 16 [Plains](https://web.archive.org/web/20110629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Plains]) 3 [Marshaling Cry](https://web.archive.org/web/20110629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Marshaling]+[Cry]) 
-
-##### Uncommon (24)
-
-1 [New Benalia](https://web.archive.org/web/20110629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[New]+[Benalia]) 4 [Flickerwisp](https://web.archive.org/web/20110629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Flickerwisp]) 3 [Glimmerpoint Stag](https://web.archive.org/web/20110629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Glimmerpoint]+[Stag]) 4 [Cloudgoat Ranger](https://web.archive.org/web/20110629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Cloudgoat]+[Ranger]) 4 [Glassdust Hulk](https://web.archive.org/web/20110629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Glassdust]+[Hulk]) 4 [Astral Slide](https://web.archive.org/web/20110629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Astral]+[Slide]) 4 [Mind Stone](https://web.archive.org/web/20110629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mind]+[Stone]) 
-
-##### Rare (8)
-
-2 [Galepowder Mage](https://web.archive.org/web/20110629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Galepowder]+[Mage]) 3 [Eternal Dragon](https://web.archive.org/web/20110629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Eternal]+[Dragon]) 3 [Rise of the Hobgoblins](https://web.archive.org/web/20110629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Rise]+[of]+[the]+[Hobgoblins]) 
-
-56 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Secluded+Steppe) 
-
-[Deal Another Hand](https://web.archive.org/web/20110629000000/http://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mind+Stone)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Plains)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Eternal+Dragon)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Cloudgoat+Ranger)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Plains)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Glimmerpoint+Stag)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=New+Benalia)
+<section class="archive-deck" data-deck id="sunslide">
+<h2>Sunslide</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (56)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (20)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Flickerwisp]">Flickerwisp</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Glimmerpoint]+[Stag]">Glimmerpoint Stag</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Galepowder]+[Mage]">Galepowder Mage</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Cloudgoat]+[Ranger]">Cloudgoat Ranger</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Eternal]+[Dragon]">Eternal Dragon</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Glassdust]+[Hulk]">Glassdust Hulk</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (3)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Marshaling]+[Cry]">Marshaling Cry</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mind]+[Stone]">Mind Stone</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (7)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Astral]+[Slide]">Astral Slide</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Rise]+[of]+[the]+[Hobgoblins]">Rise of the Hobgoblins</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (22)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Secluded]+[Steppe]">Secluded Steppe</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[New]+[Benalia]">New Benalia</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sejiri]+[Steppe]">Sejiri Steppe</a></li>
+<li data-quantity="16"><span class="archive-deck-quantity">16</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Plains]">Plains</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 Whew! That's one tricky Sundial. Until next time.

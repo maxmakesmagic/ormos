@@ -85,96 +85,65 @@ I finished up with Stark asking him what his favorite and best decks in the *Cor
 
 Stark is currently 2-0 in his first draft of the day, bringing his total record to 9-2 for the weekend. He'll need to close out this draft and perform well in his second draft to find himself in the top 8, but with his drafting prowess I wouldn't put it past him.
 
-#### Ben Stark – Draft 1 Grand Prix Sacramento Mono Blue Mill.
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (16)
-
-3 [Gearsmith Guardian](https://web.archive.org/web/20180722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGearsmith%5D+%5BGuardian%5D) 2 [Skyscanner](https://web.archive.org/web/20180722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkyscanner%5D) 1 [Aviation Pioneer](https://web.archive.org/web/20180722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAviation%5D+%5BPioneer%5D) 1 [Departed Deckhand](https://web.archive.org/web/20180722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeparted%5D+%5BDeckhand%5D) 1 [Djinn of Wishes](https://web.archive.org/web/20180722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDjinn%5D+%5Bof%5D+%5BWishes%5D) 1 [Exclusion Mage](https://web.archive.org/web/20180722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BExclusion%5D+%5BMage%5D) 2 [Omenspeaker](https://web.archive.org/web/20180722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOmenspeaker%5D) 1 [Supreme Phantom](https://web.archive.org/web/20180722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSupreme%5D+%5BPhantom%5D) 1 [Scholar of Stars](https://web.archive.org/web/20180722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScholar%5D+%5Bof%5D+%5BStars%5D) 1 [Surge Mare](https://web.archive.org/web/20180722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSurge%5D+%5BMare%5D) 1 [Tolarian Scholar](https://web.archive.org/web/20180722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTolarian%5D+%5BScholar%5D) 1 [Wall of Mist](https://web.archive.org/web/20180722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWall%5D+%5Bof%5D+%5BMist%5D) 
-
-##### Sorcery (1)
-
-1 [Divination](https://web.archive.org/web/20180722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDivination%5D) 
-
-##### Instant (4)
-
-1 [Anticipate](https://web.archive.org/web/20180722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAnticipate%5D) 2 [Cancel](https://web.archive.org/web/20180722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCancel%5D) 1 [Essence Scatter](https://web.archive.org/web/20180722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEssence%5D+%5BScatter%5D) 
-
-##### Artifact (1)
-
-1 [Transmogrifying Wand](https://web.archive.org/web/20180722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTransmogrifying%5D+%5BWand%5D) 
-
-##### Enchantment (2)
-
-1 [Patient Rebuilding](https://web.archive.org/web/20180722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPatient%5D+%5BRebuilding%5D) 1 [Psychic Corrosion](https://web.archive.org/web/20180722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPsychic%5D+%5BCorrosion%5D) 
-
-##### Land (16)
-
-16 [Island](https://web.archive.org/web/20180722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 
-
-40 Cards 
-
-##### Blue (18)
-
-1 [Anticipate](https://web.archive.org/web/20180722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAnticipate%5D) 1 [Aviation Pioneer](https://web.archive.org/web/20180722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAviation%5D+%5BPioneer%5D) 2 [Cancel](https://web.archive.org/web/20180722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCancel%5D) 1 [Departed Deckhand](https://web.archive.org/web/20180722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeparted%5D+%5BDeckhand%5D) 1 [Divination](https://web.archive.org/web/20180722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDivination%5D) 1 [Djinn of Wishes](https://web.archive.org/web/20180722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDjinn%5D+%5Bof%5D+%5BWishes%5D) 1 [Essence Scatter](https://web.archive.org/web/20180722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEssence%5D+%5BScatter%5D) 1 [Exclusion Mage](https://web.archive.org/web/20180722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BExclusion%5D+%5BMage%5D) 2 [Omenspeaker](https://web.archive.org/web/20180722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOmenspeaker%5D) 1 [Patient Rebuilding](https://web.archive.org/web/20180722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPatient%5D+%5BRebuilding%5D) 1 [Psychic Corrosion](https://web.archive.org/web/20180722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPsychic%5D+%5BCorrosion%5D) 1 [Supreme Phantom](https://web.archive.org/web/20180722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSupreme%5D+%5BPhantom%5D) 1 [Scholar of Stars](https://web.archive.org/web/20180722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScholar%5D+%5Bof%5D+%5BStars%5D) 1 [Surge Mare](https://web.archive.org/web/20180722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSurge%5D+%5BMare%5D) 1 [Tolarian Scholar](https://web.archive.org/web/20180722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTolarian%5D+%5BScholar%5D) 1 [Wall of Mist](https://web.archive.org/web/20180722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWall%5D+%5Bof%5D+%5BMist%5D) 
-
-##### Colorless (22)
-
-3 [Gearsmith Guardian](https://web.archive.org/web/20180722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGearsmith%5D+%5BGuardian%5D) 2 [Skyscanner](https://web.archive.org/web/20180722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkyscanner%5D) 1 [Transmogrifying Wand](https://web.archive.org/web/20180722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTransmogrifying%5D+%5BWand%5D) 16 [Island](https://web.archive.org/web/20180722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 
-
-40 Cards 
-
-##### 2 (8)
-
-1 [Anticipate](https://web.archive.org/web/20180722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAnticipate%5D) 1 [Departed Deckhand](https://web.archive.org/web/20180722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeparted%5D+%5BDeckhand%5D) 1 [Essence Scatter](https://web.archive.org/web/20180722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEssence%5D+%5BScatter%5D) 2 [Omenspeaker](https://web.archive.org/web/20180722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOmenspeaker%5D) 1 [Supreme Phantom](https://web.archive.org/web/20180722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSupreme%5D+%5BPhantom%5D) 1 [Surge Mare](https://web.archive.org/web/20180722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSurge%5D+%5BMare%5D) 1 [Wall of Mist](https://web.archive.org/web/20180722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWall%5D+%5Bof%5D+%5BMist%5D) 
-
-##### 3 (10)
-
-2 [Skyscanner](https://web.archive.org/web/20180722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkyscanner%5D) 1 [Transmogrifying Wand](https://web.archive.org/web/20180722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTransmogrifying%5D+%5BWand%5D) 1 [Aviation Pioneer](https://web.archive.org/web/20180722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAviation%5D+%5BPioneer%5D) 2 [Cancel](https://web.archive.org/web/20180722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCancel%5D) 1 [Divination](https://web.archive.org/web/20180722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDivination%5D) 1 [Exclusion Mage](https://web.archive.org/web/20180722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BExclusion%5D+%5BMage%5D) 1 [Psychic Corrosion](https://web.archive.org/web/20180722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPsychic%5D+%5BCorrosion%5D) 1 [Tolarian Scholar](https://web.archive.org/web/20180722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTolarian%5D+%5BScholar%5D) 
-
-##### 4 (1)
-
-1 [Scholar of Stars](https://web.archive.org/web/20180722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScholar%5D+%5Bof%5D+%5BStars%5D) 
-
-##### 5 (5)
-
-3 [Gearsmith Guardian](https://web.archive.org/web/20180722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGearsmith%5D+%5BGuardian%5D) 1 [Djinn of Wishes](https://web.archive.org/web/20180722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDjinn%5D+%5Bof%5D+%5BWishes%5D) 1 [Patient Rebuilding](https://web.archive.org/web/20180722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPatient%5D+%5BRebuilding%5D) 
-
-24 Cards 
-
-##### Common (32)
-
-3 [Gearsmith Guardian](https://web.archive.org/web/20180722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGearsmith%5D+%5BGuardian%5D) 2 [Skyscanner](https://web.archive.org/web/20180722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkyscanner%5D) 1 [Anticipate](https://web.archive.org/web/20180722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAnticipate%5D) 1 [Aviation Pioneer](https://web.archive.org/web/20180722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAviation%5D+%5BPioneer%5D) 2 [Cancel](https://web.archive.org/web/20180722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCancel%5D) 1 [Divination](https://web.archive.org/web/20180722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDivination%5D) 1 [Essence Scatter](https://web.archive.org/web/20180722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEssence%5D+%5BScatter%5D) 2 [Omenspeaker](https://web.archive.org/web/20180722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOmenspeaker%5D) 1 [Scholar of Stars](https://web.archive.org/web/20180722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScholar%5D+%5Bof%5D+%5BStars%5D) 1 [Tolarian Scholar](https://web.archive.org/web/20180722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTolarian%5D+%5BScholar%5D) 1 [Wall of Mist](https://web.archive.org/web/20180722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWall%5D+%5Bof%5D+%5BMist%5D) 16 [Island](https://web.archive.org/web/20180722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 
-
-##### Uncommon (4)
-
-1 [Departed Deckhand](https://web.archive.org/web/20180722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeparted%5D+%5BDeckhand%5D) 1 [Exclusion Mage](https://web.archive.org/web/20180722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BExclusion%5D+%5BMage%5D) 1 [Psychic Corrosion](https://web.archive.org/web/20180722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPsychic%5D+%5BCorrosion%5D) 1 [Surge Mare](https://web.archive.org/web/20180722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSurge%5D+%5BMare%5D) 
-
-##### Rare (4)
-
-1 [Transmogrifying Wand](https://web.archive.org/web/20180722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTransmogrifying%5D+%5BWand%5D) 1 [Djinn of Wishes](https://web.archive.org/web/20180722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDjinn%5D+%5Bof%5D+%5BWishes%5D) 1 [Patient Rebuilding](https://web.archive.org/web/20180722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPatient%5D+%5BRebuilding%5D) 1 [Supreme Phantom](https://web.archive.org/web/20180722000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSupreme%5D+%5BPhantom%5D) 
-
-40 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Gearsmith+Guardian)
-
-[Deal Another Hand](https://web.archive.org/web/20180722000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Skyscanner)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Omenspeaker)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Exclusion+Mage)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Skyscanner)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Djinn+of+Wishes)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-
-a:20:{i:0;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Gearsmith Guardian";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Skyscanner";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Transmogrifying Wand";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Anticipate";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Aviation Pioneer";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Cancel";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Departed Deckhand";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Divination";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Djinn of Wishes";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Essence Scatter";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Exclusion Mage";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Omenspeaker";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Patient Rebuilding";s:22:"field\_card\_image\_front";a:0:{}}}i:13;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Psychic Corrosion";s:22:"field\_card\_image\_front";a:0:{}}}i:14;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Supreme Phantom";s:22:"field\_card\_image\_front";a:0:{}}}i:15;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Scholar of Stars";s:22:"field\_card\_image\_front";a:0:{}}}i:16;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Surge Mare";s:22:"field\_card\_image\_front";a:0:{}}}i:17;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Tolarian Scholar";s:22:"field\_card\_image\_front";a:0:{}}}i:18;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Wall of Mist";s:22:"field\_card\_image\_front";a:0:{}}}i:19;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"16";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Island";s:22:"field\_card\_image\_front";a:0:{}}}} 
+<section class="archive-deck" data-deck id="ben_stark__draft__grand_prix_sacramento_mono_blue_mill">
+<h2>Ben Stark – Draft 1 Grand Prix Sacramento Mono Blue Mill.</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (40)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (16)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGearsmith%5D+%5BGuardian%5D">Gearsmith Guardian</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkyscanner%5D">Skyscanner</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAviation%5D+%5BPioneer%5D">Aviation Pioneer</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeparted%5D+%5BDeckhand%5D">Departed Deckhand</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDjinn%5D+%5Bof%5D+%5BWishes%5D">Djinn of Wishes</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BExclusion%5D+%5BMage%5D">Exclusion Mage</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOmenspeaker%5D">Omenspeaker</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSupreme%5D+%5BPhantom%5D">Supreme Phantom</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScholar%5D+%5Bof%5D+%5BStars%5D">Scholar of Stars</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSurge%5D+%5BMare%5D">Surge Mare</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTolarian%5D+%5BScholar%5D">Tolarian Scholar</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWall%5D+%5Bof%5D+%5BMist%5D">Wall of Mist</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (1)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDivination%5D">Divination</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (4)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAnticipate%5D">Anticipate</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCancel%5D">Cancel</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEssence%5D+%5BScatter%5D">Essence Scatter</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (1)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTransmogrifying%5D+%5BWand%5D">Transmogrifying Wand</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (2)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPatient%5D+%5BRebuilding%5D">Patient Rebuilding</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPsychic%5D+%5BCorrosion%5D">Psychic Corrosion</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (16)</h4>
+<ul>
+<li data-quantity="16"><span class="archive-deck-quantity">16</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D">Island</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 ![](http://media.wizards.com/2018/events/gpsac18/2018_GPSAC_BenStarkMonoUMill.jpg)

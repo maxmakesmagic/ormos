@@ -57,105 +57,64 @@ Over the past two seasons, the Pro Tour schedule has featured an extra Pro Tour 
 
 It is not the first major tournament to feature the format, though. Olivier Ruel recently won [Grand Prix-Bologna](https://web.archive.org/web/20050630000000/https://magic.wizards.com/en/events/coverage/ruel-rampage-road-trip-continues) which featured the full *Kamigawa* Block with Sealed Deck on Day One and Booster Draft on Day Two and in the Top 8. His draft deck for the Top 8 was a nearly monoblack deck that showcased [Okiba-Gang Shinobi](https://web.archive.org/web/20050630000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Okiba-Gang+Shinobi) and [Waking Nightmare](https://web.archive.org/web/20050630000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Waking+Nightmare).
 
-#### Olivier Ruel
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (17)
-
-1 [Cruel Deceiver](https://web.archive.org/web/20050630000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCruel%5D+%5BDeceiver%5D) 1 [Cursed Ronin](https://web.archive.org/web/20050630000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCursed%5D+%5BRonin%5D) 1 [Kiku, Night's Flower](https://web.archive.org/web/20050630000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKiku,%5D+%5BNight%5D+%5BFlower%5D) 1 [Nezumi Ronin](https://web.archive.org/web/20050630000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNezumi%5D+%5BRonin%5D) 1 [Wicked Akuba](https://web.archive.org/web/20050630000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWicked%5D+%5BAkuba%5D) 1 [Okiba-Gang Shinobi](https://web.archive.org/web/20050630000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOkiba-Gang%5D+%5BShinobi%5D) 1 [Patron of the Nezumi](https://web.archive.org/web/20050630000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPatron%5D+%5Bof%5D+%5Bthe%5D+%5BNezumi%5D) 1 [Takenuma Bleeder](https://web.archive.org/web/20050630000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTakenuma%5D+%5BBleeder%5D) 1 [Throat Slitter](https://web.archive.org/web/20050630000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThroat%5D+%5BSlitter%5D) 1 [Lifespinner](https://web.archive.org/web/20050630000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLifespinner%5D) 1 [Matsu-Tribe Sniper](https://web.archive.org/web/20050630000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMatsu-Tribe%5D+%5BSniper%5D) 1 [Hand of Cruelty](https://web.archive.org/web/20050630000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHand%5D+%5Bof%5D+%5BCruelty%5D) 1 [Kami of Empty Graves](https://web.archive.org/web/20050630000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKami%5D+%5Bof%5D+%5BEmpty%5D+%5BGraves%5D) 3 [Kuro's Taken](https://web.archive.org/web/20050630000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKuro%5D+%5BTaken%5D) 1 [Skull Collector](https://web.archive.org/web/20050630000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkull%5D+%5BCollector%5D) 
-
-##### Sorcery (1)
-
-1 [Waking Nightmare](https://web.archive.org/web/20050630000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWaking%5D+%5BNightmare%5D) 
-
-##### Instant (2)
-
-1 [Unchecked Growth](https://web.archive.org/web/20050630000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUnchecked%5D+%5BGrowth%5D) 1 [Hideous Laughter](https://web.archive.org/web/20050630000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHideous%5D+%5BLaughter%5D) 
-
-##### Artifact (3)
-
-1 [Hankyu](https://web.archive.org/web/20050630000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHankyu%5D) 1 [Moonring Mirror](https://web.archive.org/web/20050630000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMoonring%5D+%5BMirror%5D) 1 [Manriki-Gusari](https://web.archive.org/web/20050630000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BManriki-Gusari%5D) 
-
-##### Land (17)
-
-4 [Forest](https://web.archive.org/web/20050630000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 13 [Swamp](https://web.archive.org/web/20050630000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 
-
-40 Cards 
-
-##### Black (17)
-
-1 [Cruel Deceiver](https://web.archive.org/web/20050630000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCruel%5D+%5BDeceiver%5D) 1 [Cursed Ronin](https://web.archive.org/web/20050630000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCursed%5D+%5BRonin%5D) 1 [Kiku, Night's Flower](https://web.archive.org/web/20050630000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKiku,%5D+%5BNight%5D+%5BFlower%5D) 1 [Nezumi Ronin](https://web.archive.org/web/20050630000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNezumi%5D+%5BRonin%5D) 1 [Wicked Akuba](https://web.archive.org/web/20050630000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWicked%5D+%5BAkuba%5D) 1 [Okiba-Gang Shinobi](https://web.archive.org/web/20050630000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOkiba-Gang%5D+%5BShinobi%5D) 1 [Patron of the Nezumi](https://web.archive.org/web/20050630000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPatron%5D+%5Bof%5D+%5Bthe%5D+%5BNezumi%5D) 1 [Takenuma Bleeder](https://web.archive.org/web/20050630000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTakenuma%5D+%5BBleeder%5D) 1 [Throat Slitter](https://web.archive.org/web/20050630000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThroat%5D+%5BSlitter%5D) 1 [Hand of Cruelty](https://web.archive.org/web/20050630000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHand%5D+%5Bof%5D+%5BCruelty%5D) 1 [Kami of Empty Graves](https://web.archive.org/web/20050630000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKami%5D+%5Bof%5D+%5BEmpty%5D+%5BGraves%5D) 3 [Kuro's Taken](https://web.archive.org/web/20050630000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKuro%5D+%5BTaken%5D) 1 [Skull Collector](https://web.archive.org/web/20050630000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkull%5D+%5BCollector%5D) 1 [Waking Nightmare](https://web.archive.org/web/20050630000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWaking%5D+%5BNightmare%5D) 1 [Hideous Laughter](https://web.archive.org/web/20050630000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHideous%5D+%5BLaughter%5D) 
-
-##### Green (3)
-
-1 [Lifespinner](https://web.archive.org/web/20050630000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLifespinner%5D) 1 [Matsu-Tribe Sniper](https://web.archive.org/web/20050630000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMatsu-Tribe%5D+%5BSniper%5D) 1 [Unchecked Growth](https://web.archive.org/web/20050630000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUnchecked%5D+%5BGrowth%5D) 
-
-##### Colorless (20)
-
-4 [Forest](https://web.archive.org/web/20050630000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 13 [Swamp](https://web.archive.org/web/20050630000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 1 [Hankyu](https://web.archive.org/web/20050630000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHankyu%5D) 1 [Moonring Mirror](https://web.archive.org/web/20050630000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMoonring%5D+%5BMirror%5D) 1 [Manriki-Gusari](https://web.archive.org/web/20050630000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BManriki-Gusari%5D) 
-
-40 Cards 
-
-##### 1 (1)
-
-1 [Hankyu](https://web.archive.org/web/20050630000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHankyu%5D) 
-
-##### 2 (9)
-
-1 [Cruel Deceiver](https://web.archive.org/web/20050630000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCruel%5D+%5BDeceiver%5D) 1 [Kiku, Night's Flower](https://web.archive.org/web/20050630000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKiku,%5D+%5BNight%5D+%5BFlower%5D) 1 [Wicked Akuba](https://web.archive.org/web/20050630000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWicked%5D+%5BAkuba%5D) 1 [Matsu-Tribe Sniper](https://web.archive.org/web/20050630000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMatsu-Tribe%5D+%5BSniper%5D) 1 [Hand of Cruelty](https://web.archive.org/web/20050630000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHand%5D+%5Bof%5D+%5BCruelty%5D) 3 [Kuro's Taken](https://web.archive.org/web/20050630000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKuro%5D+%5BTaken%5D) 1 [Manriki-Gusari](https://web.archive.org/web/20050630000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BManriki-Gusari%5D) 
-
-##### 3 (5)
-
-1 [Nezumi Ronin](https://web.archive.org/web/20050630000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNezumi%5D+%5BRonin%5D) 1 [Takenuma Bleeder](https://web.archive.org/web/20050630000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTakenuma%5D+%5BBleeder%5D) 1 [Skull Collector](https://web.archive.org/web/20050630000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkull%5D+%5BCollector%5D) 1 [Waking Nightmare](https://web.archive.org/web/20050630000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWaking%5D+%5BNightmare%5D) 1 [Unchecked Growth](https://web.archive.org/web/20050630000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUnchecked%5D+%5BGrowth%5D) 
-
-##### 4 (4)
-
-1 [Cursed Ronin](https://web.archive.org/web/20050630000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCursed%5D+%5BRonin%5D) 1 [Lifespinner](https://web.archive.org/web/20050630000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLifespinner%5D) 1 [Kami of Empty Graves](https://web.archive.org/web/20050630000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKami%5D+%5Bof%5D+%5BEmpty%5D+%5BGraves%5D) 1 [Hideous Laughter](https://web.archive.org/web/20050630000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHideous%5D+%5BLaughter%5D) 
-
-##### 5 (3)
-
-1 [Okiba-Gang Shinobi](https://web.archive.org/web/20050630000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOkiba-Gang%5D+%5BShinobi%5D) 1 [Throat Slitter](https://web.archive.org/web/20050630000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThroat%5D+%5BSlitter%5D) 1 [Moonring Mirror](https://web.archive.org/web/20050630000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMoonring%5D+%5BMirror%5D) 
-
-##### 7 (1)
-
-1 [Patron of the Nezumi](https://web.archive.org/web/20050630000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPatron%5D+%5Bof%5D+%5Bthe%5D+%5BNezumi%5D) 
-
-23 Cards 
-
-##### Common (29)
-
-4 [Forest](https://web.archive.org/web/20050630000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 13 [Swamp](https://web.archive.org/web/20050630000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 1 [Cruel Deceiver](https://web.archive.org/web/20050630000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCruel%5D+%5BDeceiver%5D) 1 [Cursed Ronin](https://web.archive.org/web/20050630000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCursed%5D+%5BRonin%5D) 1 [Nezumi Ronin](https://web.archive.org/web/20050630000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNezumi%5D+%5BRonin%5D) 1 [Wicked Akuba](https://web.archive.org/web/20050630000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWicked%5D+%5BAkuba%5D) 1 [Okiba-Gang Shinobi](https://web.archive.org/web/20050630000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOkiba-Gang%5D+%5BShinobi%5D) 1 [Takenuma Bleeder](https://web.archive.org/web/20050630000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTakenuma%5D+%5BBleeder%5D) 1 [Matsu-Tribe Sniper](https://web.archive.org/web/20050630000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMatsu-Tribe%5D+%5BSniper%5D) 1 [Kami of Empty Graves](https://web.archive.org/web/20050630000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKami%5D+%5Bof%5D+%5BEmpty%5D+%5BGraves%5D) 3 [Kuro's Taken](https://web.archive.org/web/20050630000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKuro%5D+%5BTaken%5D) 1 [Waking Nightmare](https://web.archive.org/web/20050630000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWaking%5D+%5BNightmare%5D) 
-
-##### Uncommon (8)
-
-1 [Throat Slitter](https://web.archive.org/web/20050630000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThroat%5D+%5BSlitter%5D) 1 [Lifespinner](https://web.archive.org/web/20050630000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLifespinner%5D) 1 [Hand of Cruelty](https://web.archive.org/web/20050630000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHand%5D+%5Bof%5D+%5BCruelty%5D) 1 [Skull Collector](https://web.archive.org/web/20050630000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkull%5D+%5BCollector%5D) 1 [Hankyu](https://web.archive.org/web/20050630000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHankyu%5D) 1 [Unchecked Growth](https://web.archive.org/web/20050630000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUnchecked%5D+%5BGrowth%5D) 1 [Manriki-Gusari](https://web.archive.org/web/20050630000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BManriki-Gusari%5D) 1 [Hideous Laughter](https://web.archive.org/web/20050630000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHideous%5D+%5BLaughter%5D) 
-
-##### Rare (3)
-
-1 [Kiku, Night's Flower](https://web.archive.org/web/20050630000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKiku,%5D+%5BNight%5D+%5BFlower%5D) 1 [Patron of the Nezumi](https://web.archive.org/web/20050630000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPatron%5D+%5Bof%5D+%5Bthe%5D+%5BNezumi%5D) 1 [Moonring Mirror](https://web.archive.org/web/20050630000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMoonring%5D+%5BMirror%5D) 
-
-40 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-
-[Deal Another Hand](https://web.archive.org/web/20050630000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Nezumi+Ronin)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Hand+of+Cruelty)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Matsu-Tribe+Sniper)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-
-a:23:{i:0;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Forest";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"13";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:5:"Swamp";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Cruel Deceiver";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Cursed Ronin";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Kiku, Night's Flower";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Nezumi Ronin";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Wicked Akuba";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Okiba-Gang Shinobi";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Patron of the Nezumi";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Takenuma Bleeder";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Throat Slitter";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Lifespinner";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Matsu-Tribe Sniper";s:22:"field\_card\_image\_front";a:0:{}}}i:13;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Hand of Cruelty";s:22:"field\_card\_image\_front";a:0:{}}}i:14;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Kami of Empty Graves";s:22:"field\_card\_image\_front";a:0:{}}}i:15;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Kuro's Taken";s:22:"field\_card\_image\_front";a:0:{}}}i:16;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Skull Collector";s:22:"field\_card\_image\_front";a:0:{}}}i:17;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Hankyu";s:22:"field\_card\_image\_front";a:0:{}}}i:18;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Moonring Mirror";s:22:"field\_card\_image\_front";a:0:{}}}i:19;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Waking Nightmare";s:22:"field\_card\_image\_front";a:0:{}}}i:20;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Unchecked Growth";s:22:"field\_card\_image\_front";a:0:{}}}i:21;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Manriki-Gusari";s:22:"field\_card\_image\_front";a:0:{}}}i:22;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Hideous Laughter";s:22:"field\_card\_image\_front";a:0:{}}}} 
+<section class="archive-deck" data-deck id="olivier_ruel">
+<h2>Olivier Ruel</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (40)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (17)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCruel%5D+%5BDeceiver%5D">Cruel Deceiver</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCursed%5D+%5BRonin%5D">Cursed Ronin</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKiku,%5D+%5BNight%5D+%5BFlower%5D">Kiku, Night's Flower</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNezumi%5D+%5BRonin%5D">Nezumi Ronin</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWicked%5D+%5BAkuba%5D">Wicked Akuba</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOkiba-Gang%5D+%5BShinobi%5D">Okiba-Gang Shinobi</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPatron%5D+%5Bof%5D+%5Bthe%5D+%5BNezumi%5D">Patron of the Nezumi</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTakenuma%5D+%5BBleeder%5D">Takenuma Bleeder</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThroat%5D+%5BSlitter%5D">Throat Slitter</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLifespinner%5D">Lifespinner</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMatsu-Tribe%5D+%5BSniper%5D">Matsu-Tribe Sniper</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHand%5D+%5Bof%5D+%5BCruelty%5D">Hand of Cruelty</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKami%5D+%5Bof%5D+%5BEmpty%5D+%5BGraves%5D">Kami of Empty Graves</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKuro%5D+%5BTaken%5D">Kuro's Taken</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkull%5D+%5BCollector%5D">Skull Collector</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (1)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWaking%5D+%5BNightmare%5D">Waking Nightmare</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (2)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUnchecked%5D+%5BGrowth%5D">Unchecked Growth</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHideous%5D+%5BLaughter%5D">Hideous Laughter</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (3)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHankyu%5D">Hankyu</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMoonring%5D+%5BMirror%5D">Moonring Mirror</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BManriki-Gusari%5D">Manriki-Gusari</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (17)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D">Forest</a></li>
+<li data-quantity="13"><span class="archive-deck-quantity">13</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D">Swamp</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 With the emphasis on the number of cards a player has in hand that *Saviors* introduced, several cards have seen their stock take a tremendous upturn. None have gone up as much as the Okiba-Gang with at least one Limited pundit claiming that he now drafts the [Mind-Rot](https://web.archive.org/web/20050630000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mind-Rot)-on-wheels higher than [Horobi's Whisper](https://web.archive.org/web/20050630000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Horobi%27s+Whisper). That opinion is shared by some, but it is far from a consensus. It is sure to be a story that will warrant further attention over the weekend. Look for an article polling the game's top Limited players as to the correct answer as well as draft coverage focusing on this particular pick.
 

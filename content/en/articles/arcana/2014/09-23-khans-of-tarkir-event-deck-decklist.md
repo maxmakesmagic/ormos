@@ -65,108 +65,83 @@ Well then, the Khans of Tarkir Event Deck is for you! This Warrior-based white-b
 
 Khans of Tarkir releases September 26!
 
-#### Conquering Hordes
-
-##### 
-
-[![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)](https://web.archive.org/web/20140923000000/http://magic.wizards.com/en/decklist/deck-list-5425a6901eeacf456157b32cd9dee9fe.txt?n=Conquering%20Hordes)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (25)
-
-1 [Herald of Anafenza](https://web.archive.org/web/20140923000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Herald%2Bof%2BAnafenza) 3 [Mardu Hateblade](https://web.archive.org/web/20140923000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Mardu%2BHateblade) 3 [Tormented Hero](https://web.archive.org/web/20140923000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Tormented%2BHero) 1 [Bloodsoaked Champion](https://web.archive.org/web/20140923000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Bloodsoaked%2BChampion) 2 [Chief of the Edge](https://web.archive.org/web/20140923000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Chief%2Bof%2Bthe%2BEdge) 2 [Chief of the Scale](https://web.archive.org/web/20140923000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Chief%2Bof%2Bthe%2BScale) 2 [Seeker of the Way](https://web.archive.org/web/20140923000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Seeker%2Bof%2Bthe%2BWay) 3 [Oreskos Swiftclaw](https://web.archive.org/web/20140923000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Oreskos%2BSwiftclaw) 3 [Mardu Skullhunter](https://web.archive.org/web/20140923000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Mardu%2BSkullhunter) 1 [Pain Seer](https://web.archive.org/web/20140923000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Pain%2BSeer) 1 [Mardu Hordechief](https://web.archive.org/web/20140923000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Mardu%2BHordechief) 1 [Herald of Torment](https://web.archive.org/web/20140923000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Herald%2Bof%2BTorment) 2 [Timely Hordemate](https://web.archive.org/web/20140923000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Timely%2BHordemate) 
-
-##### Sorcery (1)
-
-1 [Rush of Battle](https://web.archive.org/web/20140923000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Rush%2Bof%2BBattle) 
-
-##### Instant (2)
-
-1 [Bile Blight](https://web.archive.org/web/20140923000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Bile%2BBlight) 1 [Silence the Believers](https://web.archive.org/web/20140923000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Silence%2Bthe%2BBelievers) 
-
-##### Artifact (1)
-
-1 [Spear of Heliod](https://web.archive.org/web/20140923000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Spear%2Bof%2BHeliod) 
-
-##### Enchantment (7)
-
-1 [Spirit Bonds](https://web.archive.org/web/20140923000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Spirit%2BBonds) 2 [Banishing Light](https://web.archive.org/web/20140923000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Banishing%2BLight) 2 [Raiders' Spoils](https://web.archive.org/web/20140923000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Raiders%2527%2BSpoils) 1 [Dictate of Erebos](https://web.archive.org/web/20140923000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Dictate%2Bof%2BErebos) 1 [Dictate of Heliod](https://web.archive.org/web/20140923000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Dictate%2Bof%2BHeliod) 
-
-##### Land (24)
-
-1 [Caves of Koilos](https://web.archive.org/web/20140923000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Caves%2Bof%2BKoilos) 4 [Scoured Barrens](https://web.archive.org/web/20140923000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Scoured%2BBarrens) 10 [Plains](https://web.archive.org/web/20140923000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Plains) 9 [Swamp](https://web.archive.org/web/20140923000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Swamp) 
-
-60 Cards 
-
-##### Sideboard (15)
-
-2 [Despise](https://web.archive.org/web/20140923000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Despise) 2 [Solemn Offering](https://web.archive.org/web/20140923000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Solemn%2BOffering) 3 [Glare of Heresy](https://web.archive.org/web/20140923000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Glare%2Bof%2BHeresy) 3 [Dark Betrayal](https://web.archive.org/web/20140923000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Dark%2BBetrayal) 1 [Drown in Sorrow](https://web.archive.org/web/20140923000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Drown%2Bin%2BSorrow) 2 [Tormod's Crypt](https://web.archive.org/web/20140923000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Tormod%2527s%2BCrypt) 2 [Brain Maggot](https://web.archive.org/web/20140923000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Brain%2BMaggot) 
-
-##### White (23)
-
-1 [Herald of Anafenza](https://web.archive.org/web/20140923000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Herald%2Bof%2BAnafenza) 3 [Mardu Hateblade](https://web.archive.org/web/20140923000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Mardu%2BHateblade) 2 [Seeker of the Way](https://web.archive.org/web/20140923000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Seeker%2Bof%2Bthe%2BWay) 3 [Oreskos Swiftclaw](https://web.archive.org/web/20140923000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Oreskos%2BSwiftclaw) 1 [Mardu Hordechief](https://web.archive.org/web/20140923000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Mardu%2BHordechief) 2 [Timely Hordemate](https://web.archive.org/web/20140923000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Timely%2BHordemate) 1 [Spirit Bonds](https://web.archive.org/web/20140923000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Spirit%2BBonds) 2 [Banishing Light](https://web.archive.org/web/20140923000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Banishing%2BLight) 1 [Spear of Heliod](https://web.archive.org/web/20140923000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Spear%2Bof%2BHeliod) 1 [Rush of Battle](https://web.archive.org/web/20140923000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Rush%2Bof%2BBattle) 1 [Dictate of Heliod](https://web.archive.org/web/20140923000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Dictate%2Bof%2BHeliod) 2 [Solemn Offering](https://web.archive.org/web/20140923000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Solemn%2BOffering) 3 [Glare of Heresy](https://web.archive.org/web/20140923000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Glare%2Bof%2BHeresy) 
-
-##### Black (22)
-
-3 [Tormented Hero](https://web.archive.org/web/20140923000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Tormented%2BHero) 1 [Bloodsoaked Champion](https://web.archive.org/web/20140923000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Bloodsoaked%2BChampion) 3 [Mardu Skullhunter](https://web.archive.org/web/20140923000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Mardu%2BSkullhunter) 1 [Pain Seer](https://web.archive.org/web/20140923000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Pain%2BSeer) 1 [Herald of Torment](https://web.archive.org/web/20140923000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Herald%2Bof%2BTorment) 1 [Bile Blight](https://web.archive.org/web/20140923000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Bile%2BBlight) 2 [Raiders' Spoils](https://web.archive.org/web/20140923000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Raiders%2527%2BSpoils) 1 [Silence the Believers](https://web.archive.org/web/20140923000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Silence%2Bthe%2BBelievers) 1 [Dictate of Erebos](https://web.archive.org/web/20140923000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Dictate%2Bof%2BErebos) 2 [Despise](https://web.archive.org/web/20140923000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Despise) 3 [Dark Betrayal](https://web.archive.org/web/20140923000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Dark%2BBetrayal) 1 [Drown in Sorrow](https://web.archive.org/web/20140923000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Drown%2Bin%2BSorrow) 2 [Brain Maggot](https://web.archive.org/web/20140923000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Brain%2BMaggot) 
-
-##### Multi colored (4)
-
-2 [Chief of the Edge](https://web.archive.org/web/20140923000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Chief%2Bof%2Bthe%2BEdge) 2 [Chief of the Scale](https://web.archive.org/web/20140923000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Chief%2Bof%2Bthe%2BScale) 
-
-##### Colorless (26)
-
-1 [Caves of Koilos](https://web.archive.org/web/20140923000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Caves%2Bof%2BKoilos) 4 [Scoured Barrens](https://web.archive.org/web/20140923000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Scoured%2BBarrens) 10 [Plains](https://web.archive.org/web/20140923000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Plains) 9 [Swamp](https://web.archive.org/web/20140923000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Swamp) 2 [Tormod's Crypt](https://web.archive.org/web/20140923000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Tormod%2527s%2BCrypt) 
-
-75 Cards 
-
-##### 1 (13)
-
-1 [Herald of Anafenza](https://web.archive.org/web/20140923000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Herald%2Bof%2BAnafenza) 3 [Mardu Hateblade](https://web.archive.org/web/20140923000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Mardu%2BHateblade) 3 [Tormented Hero](https://web.archive.org/web/20140923000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Tormented%2BHero) 1 [Bloodsoaked Champion](https://web.archive.org/web/20140923000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Bloodsoaked%2BChampion) 2 [Despise](https://web.archive.org/web/20140923000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Despise) 3 [Dark Betrayal](https://web.archive.org/web/20140923000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Dark%2BBetrayal) 
-
-##### 2 (20)
-
-2 [Chief of the Edge](https://web.archive.org/web/20140923000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Chief%2Bof%2Bthe%2BEdge) 2 [Chief of the Scale](https://web.archive.org/web/20140923000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Chief%2Bof%2Bthe%2BScale) 2 [Seeker of the Way](https://web.archive.org/web/20140923000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Seeker%2Bof%2Bthe%2BWay) 3 [Oreskos Swiftclaw](https://web.archive.org/web/20140923000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Oreskos%2BSwiftclaw) 3 [Mardu Skullhunter](https://web.archive.org/web/20140923000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Mardu%2BSkullhunter) 1 [Pain Seer](https://web.archive.org/web/20140923000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Pain%2BSeer) 1 [Bile Blight](https://web.archive.org/web/20140923000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Bile%2BBlight) 1 [Spirit Bonds](https://web.archive.org/web/20140923000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Spirit%2BBonds) 3 [Glare of Heresy](https://web.archive.org/web/20140923000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Glare%2Bof%2BHeresy) 2 [Brain Maggot](https://web.archive.org/web/20140923000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Brain%2BMaggot) 
-
-##### 3 (8)
-
-1 [Mardu Hordechief](https://web.archive.org/web/20140923000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Mardu%2BHordechief) 1 [Herald of Torment](https://web.archive.org/web/20140923000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Herald%2Bof%2BTorment) 2 [Banishing Light](https://web.archive.org/web/20140923000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Banishing%2BLight) 1 [Spear of Heliod](https://web.archive.org/web/20140923000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Spear%2Bof%2BHeliod) 2 [Solemn Offering](https://web.archive.org/web/20140923000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Solemn%2BOffering) 1 [Drown in Sorrow](https://web.archive.org/web/20140923000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Drown%2Bin%2BSorrow) 
-
-##### 4 (6)
-
-2 [Timely Hordemate](https://web.archive.org/web/20140923000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Timely%2BHordemate) 2 [Raiders' Spoils](https://web.archive.org/web/20140923000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Raiders%2527%2BSpoils) 1 [Silence the Believers](https://web.archive.org/web/20140923000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Silence%2Bthe%2BBelievers) 1 [Rush of Battle](https://web.archive.org/web/20140923000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Rush%2Bof%2BBattle) 
-
-##### 5 (2)
-
-1 [Dictate of Erebos](https://web.archive.org/web/20140923000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Dictate%2Bof%2BErebos) 1 [Dictate of Heliod](https://web.archive.org/web/20140923000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Dictate%2Bof%2BHeliod) 
-
-49 Cards 
-
-##### Common (36)
-
-3 [Mardu Hateblade](https://web.archive.org/web/20140923000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Mardu%2BHateblade) 3 [Oreskos Swiftclaw](https://web.archive.org/web/20140923000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Oreskos%2BSwiftclaw) 3 [Mardu Skullhunter](https://web.archive.org/web/20140923000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Mardu%2BSkullhunter) 1 [Mardu Hordechief](https://web.archive.org/web/20140923000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Mardu%2BHordechief) 1 [Rush of Battle](https://web.archive.org/web/20140923000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Rush%2Bof%2BBattle) 4 [Scoured Barrens](https://web.archive.org/web/20140923000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Scoured%2BBarrens) 10 [Plains](https://web.archive.org/web/20140923000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Plains) 9 [Swamp](https://web.archive.org/web/20140923000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Swamp) 2 [Solemn Offering](https://web.archive.org/web/20140923000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Solemn%2BOffering) 
-
-##### Uncommon (29)
-
-3 [Tormented Hero](https://web.archive.org/web/20140923000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Tormented%2BHero) 2 [Chief of the Edge](https://web.archive.org/web/20140923000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Chief%2Bof%2Bthe%2BEdge) 2 [Chief of the Scale](https://web.archive.org/web/20140923000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Chief%2Bof%2Bthe%2BScale) 2 [Seeker of the Way](https://web.archive.org/web/20140923000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Seeker%2Bof%2Bthe%2BWay) 2 [Timely Hordemate](https://web.archive.org/web/20140923000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Timely%2BHordemate) 1 [Bile Blight](https://web.archive.org/web/20140923000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Bile%2BBlight) 2 [Banishing Light](https://web.archive.org/web/20140923000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Banishing%2BLight) 2 [Raiders' Spoils](https://web.archive.org/web/20140923000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Raiders%2527%2BSpoils) 2 [Despise](https://web.archive.org/web/20140923000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Despise) 3 [Glare of Heresy](https://web.archive.org/web/20140923000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Glare%2Bof%2BHeresy) 3 [Dark Betrayal](https://web.archive.org/web/20140923000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Dark%2BBetrayal) 1 [Drown in Sorrow](https://web.archive.org/web/20140923000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Drown%2Bin%2BSorrow) 2 [Tormod's Crypt](https://web.archive.org/web/20140923000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Tormod%2527s%2BCrypt) 2 [Brain Maggot](https://web.archive.org/web/20140923000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Brain%2BMaggot) 
-
-##### Rare (10)
-
-1 [Herald of Anafenza](https://web.archive.org/web/20140923000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Herald%2Bof%2BAnafenza) 1 [Bloodsoaked Champion](https://web.archive.org/web/20140923000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Bloodsoaked%2BChampion) 1 [Pain Seer](https://web.archive.org/web/20140923000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Pain%2BSeer) 1 [Herald of Torment](https://web.archive.org/web/20140923000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Herald%2Bof%2BTorment) 1 [Spirit Bonds](https://web.archive.org/web/20140923000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Spirit%2BBonds) 1 [Spear of Heliod](https://web.archive.org/web/20140923000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Spear%2Bof%2BHeliod) 1 [Silence the Believers](https://web.archive.org/web/20140923000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Silence%2Bthe%2BBelievers) 1 [Dictate of Erebos](https://web.archive.org/web/20140923000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Dictate%2Bof%2BErebos) 1 [Dictate of Heliod](https://web.archive.org/web/20140923000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Dictate%2Bof%2BHeliod) 1 [Caves of Koilos](https://web.archive.org/web/20140923000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Caves%2Bof%2BKoilos) 
-
-75 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Herald+of+Anafenza) 
-
-[Deal Another Hand](https://web.archive.org/web/20140923000000/http://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Bloodsoaked+Champion)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Plains)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Plains)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Plains)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Seeker+of+the+Way)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mardu+Hordechief)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mardu+Hateblade)
+<section class="archive-deck" data-deck id="conquering_hordes">
+<h2>Conquering Hordes</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (25)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Herald%2Bof%2BAnafenza">Herald of Anafenza</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Mardu%2BHateblade">Mardu Hateblade</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Tormented%2BHero">Tormented Hero</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Bloodsoaked%2BChampion">Bloodsoaked Champion</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Chief%2Bof%2Bthe%2BEdge">Chief of the Edge</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Chief%2Bof%2Bthe%2BScale">Chief of the Scale</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Seeker%2Bof%2Bthe%2BWay">Seeker of the Way</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Oreskos%2BSwiftclaw">Oreskos Swiftclaw</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Mardu%2BSkullhunter">Mardu Skullhunter</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Pain%2BSeer">Pain Seer</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Mardu%2BHordechief">Mardu Hordechief</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Herald%2Bof%2BTorment">Herald of Torment</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Timely%2BHordemate">Timely Hordemate</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (1)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Rush%2Bof%2BBattle">Rush of Battle</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (2)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Bile%2BBlight">Bile Blight</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Silence%2Bthe%2BBelievers">Silence the Believers</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (1)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Spear%2Bof%2BHeliod">Spear of Heliod</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (7)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Spirit%2BBonds">Spirit Bonds</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Banishing%2BLight">Banishing Light</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Raiders%2527%2BSpoils">Raiders' Spoils</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Dictate%2Bof%2BErebos">Dictate of Erebos</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Dictate%2Bof%2BHeliod">Dictate of Heliod</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (24)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Caves%2Bof%2BKoilos">Caves of Koilos</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Scoured%2BBarrens">Scoured Barrens</a></li>
+<li data-quantity="10"><span class="archive-deck-quantity">10</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Plains">Plains</a></li>
+<li data-quantity="9"><span class="archive-deck-quantity">9</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Swamp">Swamp</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (15)</h3>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Despise">Despise</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Solemn%2BOffering">Solemn Offering</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Glare%2Bof%2BHeresy">Glare of Heresy</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Dark%2BBetrayal">Dark Betrayal</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Drown%2Bin%2BSorrow">Drown in Sorrow</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Tormod%2527s%2BCrypt">Tormod's Crypt</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Brain%2BMaggot">Brain Maggot</a></li>
+</ul>
+</div>
+</div>
+</div>
+</section>

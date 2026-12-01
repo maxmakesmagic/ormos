@@ -95,109 +95,62 @@ Being on the Pro Tour coverage team means I get to have a hand in naming decks a
 
 The worst culprit when it comes to the crime of anti-whimsy is the most prevalent deck in the current Standard format. I am talking, of course, about Caw-Blade. This is a deck that is going to define this era of Standard. Ten years from now, when Bella Flores is holocasting the latest edition of Top Decks and educating her viewers about the history of Standard, people are going to wish this deck had a more clever name.
 
-#### Gerry Thompson's Caw-Blade
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (20)
-
-4 [Screeching Silcaw](https://web.archive.org/web/20110401000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScreeching%5D+%5BSilcaw%5D) 4 [Bladed Sentinel](https://web.archive.org/web/20110401000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBladed%5D+%5BSentinel%5D) 4 [Hada Freeblade](https://web.archive.org/web/20110401000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHada%5D+%5BFreeblade%5D) 4 [Hero of Bladehold](https://web.archive.org/web/20110401000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHero%5D+%5Bof%5D+%5BBladehold%5D) 4 [Kazandu Blademaster](https://web.archive.org/web/20110401000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKazandu%5D+%5BBlademaster%5D) 
-
-##### Instant (4)
-
-4 [Doom Blade](https://web.archive.org/web/20110401000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDoom%5D+%5BBlade%5D) 
-
-##### Artifact (12)
-
-4 [Blade of the Bloodchief](https://web.archive.org/web/20110401000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlade%5D+%5Bof%5D+%5Bthe%5D+%5BBloodchief%5D) 4 [Bladed Pinions](https://web.archive.org/web/20110401000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBladed%5D+%5BPinions%5D) 4 [Pennon Blade](https://web.archive.org/web/20110401000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPennon%5D+%5BBlade%5D) 
-
-##### Land (24)
-
-4 [Marsh Flats](https://web.archive.org/web/20110401000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMarsh%5D+%5BFlats%5D) 1 [Swamp](https://web.archive.org/web/20110401000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 4 [Seachrome Coast](https://web.archive.org/web/20110401000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeachrome%5D+%5BCoast%5D) 4 [Celestial Colonnade](https://web.archive.org/web/20110401000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCelestial%5D+%5BColonnade%5D) 4 [Glacial Fortress](https://web.archive.org/web/20110401000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGlacial%5D+%5BFortress%5D) 7 [Plains](https://web.archive.org/web/20110401000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 
-
-60 Cards 
-
-##### Sideboard (15)
-
-4 [Blade-Tribe Berserkers](https://web.archive.org/web/20110401000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlade-Tribe%5D+%5BBerserkers%5D) 4 [Bladetusk Boar](https://web.archive.org/web/20110401000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBladetusk%5D+%5BBoar%5D) 4 [Arid Mesa](https://web.archive.org/web/20110401000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArid%5D+%5BMesa%5D) 3 [Mountain](https://web.archive.org/web/20110401000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 
-
-##### White (12)
-
-4 [Hada Freeblade](https://web.archive.org/web/20110401000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHada%5D+%5BFreeblade%5D) 4 [Hero of Bladehold](https://web.archive.org/web/20110401000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHero%5D+%5Bof%5D+%5BBladehold%5D) 4 [Kazandu Blademaster](https://web.archive.org/web/20110401000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKazandu%5D+%5BBlademaster%5D) 
-
-##### Blue (4)
-
-4 [Screeching Silcaw](https://web.archive.org/web/20110401000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScreeching%5D+%5BSilcaw%5D) 
-
-##### Black (4)
-
-4 [Doom Blade](https://web.archive.org/web/20110401000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDoom%5D+%5BBlade%5D) 
-
-##### Red (8)
-
-4 [Blade-Tribe Berserkers](https://web.archive.org/web/20110401000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlade-Tribe%5D+%5BBerserkers%5D) 4 [Bladetusk Boar](https://web.archive.org/web/20110401000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBladetusk%5D+%5BBoar%5D) 
-
-##### Colorless (47)
-
-4 [Marsh Flats](https://web.archive.org/web/20110401000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMarsh%5D+%5BFlats%5D) 1 [Swamp](https://web.archive.org/web/20110401000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 4 [Seachrome Coast](https://web.archive.org/web/20110401000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeachrome%5D+%5BCoast%5D) 4 [Celestial Colonnade](https://web.archive.org/web/20110401000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCelestial%5D+%5BColonnade%5D) 4 [Glacial Fortress](https://web.archive.org/web/20110401000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGlacial%5D+%5BFortress%5D) 7 [Plains](https://web.archive.org/web/20110401000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 4 [Bladed Sentinel](https://web.archive.org/web/20110401000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBladed%5D+%5BSentinel%5D) 4 [Blade of the Bloodchief](https://web.archive.org/web/20110401000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlade%5D+%5Bof%5D+%5Bthe%5D+%5BBloodchief%5D) 4 [Bladed Pinions](https://web.archive.org/web/20110401000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBladed%5D+%5BPinions%5D) 4 [Pennon Blade](https://web.archive.org/web/20110401000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPennon%5D+%5BBlade%5D) 4 [Arid Mesa](https://web.archive.org/web/20110401000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArid%5D+%5BMesa%5D) 3 [Mountain](https://web.archive.org/web/20110401000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 
-
-75 Cards 
-
-##### 1 (8)
-
-4 [Hada Freeblade](https://web.archive.org/web/20110401000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHada%5D+%5BFreeblade%5D) 4 [Blade of the Bloodchief](https://web.archive.org/web/20110401000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlade%5D+%5Bof%5D+%5Bthe%5D+%5BBloodchief%5D) 
-
-##### 2 (16)
-
-4 [Screeching Silcaw](https://web.archive.org/web/20110401000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScreeching%5D+%5BSilcaw%5D) 4 [Kazandu Blademaster](https://web.archive.org/web/20110401000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKazandu%5D+%5BBlademaster%5D) 4 [Bladed Pinions](https://web.archive.org/web/20110401000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBladed%5D+%5BPinions%5D) 4 [Doom Blade](https://web.archive.org/web/20110401000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDoom%5D+%5BBlade%5D) 
-
-##### 3 (4)
-
-4 [Pennon Blade](https://web.archive.org/web/20110401000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPennon%5D+%5BBlade%5D) 
-
-##### 4 (16)
-
-4 [Bladed Sentinel](https://web.archive.org/web/20110401000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBladed%5D+%5BSentinel%5D) 4 [Hero of Bladehold](https://web.archive.org/web/20110401000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHero%5D+%5Bof%5D+%5BBladehold%5D) 4 [Blade-Tribe Berserkers](https://web.archive.org/web/20110401000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlade-Tribe%5D+%5BBerserkers%5D) 4 [Bladetusk Boar](https://web.archive.org/web/20110401000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBladetusk%5D+%5BBoar%5D) 
-
-44 Cards 
-
-##### Common (31)
-
-1 [Swamp](https://web.archive.org/web/20110401000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 7 [Plains](https://web.archive.org/web/20110401000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 4 [Screeching Silcaw](https://web.archive.org/web/20110401000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScreeching%5D+%5BSilcaw%5D) 4 [Bladed Sentinel](https://web.archive.org/web/20110401000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBladed%5D+%5BSentinel%5D) 4 [Bladed Pinions](https://web.archive.org/web/20110401000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBladed%5D+%5BPinions%5D) 4 [Blade-Tribe Berserkers](https://web.archive.org/web/20110401000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlade-Tribe%5D+%5BBerserkers%5D) 4 [Bladetusk Boar](https://web.archive.org/web/20110401000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBladetusk%5D+%5BBoar%5D) 3 [Mountain](https://web.archive.org/web/20110401000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 
-
-##### Uncommon (12)
-
-4 [Hada Freeblade](https://web.archive.org/web/20110401000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHada%5D+%5BFreeblade%5D) 4 [Kazandu Blademaster](https://web.archive.org/web/20110401000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKazandu%5D+%5BBlademaster%5D) 4 [Pennon Blade](https://web.archive.org/web/20110401000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPennon%5D+%5BBlade%5D) 
-
-##### Rare (20)
-
-4 [Marsh Flats](https://web.archive.org/web/20110401000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMarsh%5D+%5BFlats%5D) 4 [Glacial Fortress](https://web.archive.org/web/20110401000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGlacial%5D+%5BFortress%5D) 4 [Blade of the Bloodchief](https://web.archive.org/web/20110401000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlade%5D+%5Bof%5D+%5Bthe%5D+%5BBloodchief%5D) 4 [Doom Blade](https://web.archive.org/web/20110401000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDoom%5D+%5BBlade%5D) 4 [Arid Mesa](https://web.archive.org/web/20110401000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArid%5D+%5BMesa%5D) 
-
-##### Mythic (12)
-
-4 [Seachrome Coast](https://web.archive.org/web/20110401000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeachrome%5D+%5BCoast%5D) 4 [Celestial Colonnade](https://web.archive.org/web/20110401000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCelestial%5D+%5BColonnade%5D) 4 [Hero of Bladehold](https://web.archive.org/web/20110401000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHero%5D+%5Bof%5D+%5BBladehold%5D) 
-
-75 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Marsh+Flats)
-
-[Deal Another Hand](https://web.archive.org/web/20110401000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Plains)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Plains)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Pennon+Blade)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Bladed+Pinions)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Hero+of+Bladehold)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Seachrome+Coast)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Hada+Freeblade)
-
-a:19:{i:0;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Marsh Flats";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";}i:1;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:5:"Swamp";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";}i:2;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Seachrome Coast";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";}i:3;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Celestial Colonnade";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";}i:4;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Glacial Fortress";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";}i:5;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Plains";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"7";}i:6;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Screeching Silcaw";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:7;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Bladed Sentinel";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:8;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Hada Freeblade";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:9;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Hero of Bladehold";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:10;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Kazandu Blademaster";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:11;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:23:"Blade of the Bloodchief";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"4";}i:12;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Bladed Pinions";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"4";}i:13;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Doom Blade";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";}i:14;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Pennon Blade";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"4";}i:15;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:22:"Blade-Tribe Berserkers";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";i:0;}i:16;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Bladetusk Boar";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";i:0;}i:17;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Arid Mesa";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";i:0;}i:18;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Mountain";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";i:0;}} 
+<section class="archive-deck" data-deck id="gerry_thompsons_caw-blade">
+<h2>Gerry Thompson's Caw-Blade</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (20)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScreeching%5D+%5BSilcaw%5D">Screeching Silcaw</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBladed%5D+%5BSentinel%5D">Bladed Sentinel</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHada%5D+%5BFreeblade%5D">Hada Freeblade</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHero%5D+%5Bof%5D+%5BBladehold%5D">Hero of Bladehold</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKazandu%5D+%5BBlademaster%5D">Kazandu Blademaster</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDoom%5D+%5BBlade%5D">Doom Blade</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (12)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlade%5D+%5Bof%5D+%5Bthe%5D+%5BBloodchief%5D">Blade of the Bloodchief</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBladed%5D+%5BPinions%5D">Bladed Pinions</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPennon%5D+%5BBlade%5D">Pennon Blade</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (24)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMarsh%5D+%5BFlats%5D">Marsh Flats</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D">Swamp</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeachrome%5D+%5BCoast%5D">Seachrome Coast</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCelestial%5D+%5BColonnade%5D">Celestial Colonnade</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGlacial%5D+%5BFortress%5D">Glacial Fortress</a></li>
+<li data-quantity="7"><span class="archive-deck-quantity">7</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D">Plains</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (15)</h3>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlade-Tribe%5D+%5BBerserkers%5D">Blade-Tribe Berserkers</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBladetusk%5D+%5BBoar%5D">Bladetusk Boar</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArid%5D+%5BMesa%5D">Arid Mesa</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D">Mountain</a></li>
+</ul>
+</div>
+</div>
+</div>
+</section>
 
   
 
@@ -215,105 +168,70 @@ Gerry was at it again heading into Los Angeles. Never content to rest on his lau
 
 Sigh. I just wish the deck had a more clever name. Not that this is something new. If you go back through the years there has always been a struggle between whimsical and utilitarian deck names. One of the worst culprits of the latter is elder statesman and deck builder extraordinaire Brian Kowal. Just look into the recent past at his Boat Brew and you find a format-defining deck with one of the most literal names anyone can recall.
 
-#### Brian Kowal's Boat Brew
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (16)
-
-4 [Ghost Ship](https://web.archive.org/web/20110401000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGhost%5D+%5BShip%5D) 4 [Merchant Ship](https://web.archive.org/web/20110401000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMerchant%5D+%5BShip%5D) 4 [Pirate Ship](https://web.archive.org/web/20110401000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPirate%5D+%5BShip%5D) 4 [Skeleton Ship](https://web.archive.org/web/20110401000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkeleton%5D+%5BShip%5D) 
-
-##### Instant (7)
-
-4 [Thirst for Knowledge](https://web.archive.org/web/20110401000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThirst%5D+%5Bfor%5D+%5BKnowledge%5D) 3 [Liquify](https://web.archive.org/web/20110401000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLiquify%5D) 
-
-##### Artifact (9)
-
-3 [Chalice of the Void](https://web.archive.org/web/20110401000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChalice%5D+%5Bof%5D+%5Bthe%5D+%5BVoid%5D) 3 [Quicksilver Fountain](https://web.archive.org/web/20110401000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BQuicksilver%5D+%5BFountain%5D) 3 [Barbed Sextant](https://web.archive.org/web/20110401000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBarbed%5D+%5BSextant%5D) 
-
-##### Enchantment (4)
-
-4 [Thirst](https://web.archive.org/web/20110401000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThirst%5D) 
-
-##### Land (24)
-
-4 [Dreadship Reef](https://web.archive.org/web/20110401000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDreadship%5D+%5BReef%5D) 3 [Flood Plain](https://web.archive.org/web/20110401000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlood%5D+%5BPlain%5D) 4 [Shivan Reef](https://web.archive.org/web/20110401000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShivan%5D+%5BReef%5D) 3 [Seafloor Debris](https://web.archive.org/web/20110401000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeafloor%5D+%5BDebris%5D) 4 [Seaside Citadel](https://web.archive.org/web/20110401000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeaside%5D+%5BCitadel%5D) 4 [Underground Sea](https://web.archive.org/web/20110401000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUnderground%5D+%5BSea%5D) 1 [Seafarer's Quay](https://web.archive.org/web/20110401000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeafarer%5D+%5BQuay%5D) 1 [Mikokoro, Center of the Sea](https://web.archive.org/web/20110401000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMikokoro,%5D+%5BCenter%5D+%5Bof%5D+%5Bthe%5D+%5BSea%5D) 
-
-60 Cards 
-
-##### Sideboard (15)
-
-4 [Clearwater Goblet](https://web.archive.org/web/20110401000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BClearwater%5D+%5BGoblet%5D) 4 [High Seas](https://web.archive.org/web/20110401000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHigh%5D+%5BSeas%5D) 4 [Coral Reef](https://web.archive.org/web/20110401000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCoral%5D+%5BReef%5D) 3 [Reef Pirates](https://web.archive.org/web/20110401000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReef%5D+%5BPirates%5D) 
-
-##### Blue (34)
-
-4 [Ghost Ship](https://web.archive.org/web/20110401000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGhost%5D+%5BShip%5D) 4 [Merchant Ship](https://web.archive.org/web/20110401000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMerchant%5D+%5BShip%5D) 4 [Pirate Ship](https://web.archive.org/web/20110401000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPirate%5D+%5BShip%5D) 4 [Thirst for Knowledge](https://web.archive.org/web/20110401000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThirst%5D+%5Bfor%5D+%5BKnowledge%5D) 4 [Thirst](https://web.archive.org/web/20110401000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThirst%5D) 3 [Liquify](https://web.archive.org/web/20110401000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLiquify%5D) 4 [High Seas](https://web.archive.org/web/20110401000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHigh%5D+%5BSeas%5D) 4 [Coral Reef](https://web.archive.org/web/20110401000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCoral%5D+%5BReef%5D) 3 [Reef Pirates](https://web.archive.org/web/20110401000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReef%5D+%5BPirates%5D) 
-
-##### Multi colored (4)
-
-4 [Skeleton Ship](https://web.archive.org/web/20110401000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkeleton%5D+%5BShip%5D) 
-
-##### Colorless (37)
-
-4 [Dreadship Reef](https://web.archive.org/web/20110401000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDreadship%5D+%5BReef%5D) 3 [Flood Plain](https://web.archive.org/web/20110401000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlood%5D+%5BPlain%5D) 4 [Shivan Reef](https://web.archive.org/web/20110401000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShivan%5D+%5BReef%5D) 3 [Seafloor Debris](https://web.archive.org/web/20110401000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeafloor%5D+%5BDebris%5D) 4 [Seaside Citadel](https://web.archive.org/web/20110401000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeaside%5D+%5BCitadel%5D) 4 [Underground Sea](https://web.archive.org/web/20110401000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUnderground%5D+%5BSea%5D) 1 [Seafarer's Quay](https://web.archive.org/web/20110401000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeafarer%5D+%5BQuay%5D) 1 [Mikokoro, Center of the Sea](https://web.archive.org/web/20110401000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMikokoro,%5D+%5BCenter%5D+%5Bof%5D+%5Bthe%5D+%5BSea%5D) 3 [Chalice of the Void](https://web.archive.org/web/20110401000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChalice%5D+%5Bof%5D+%5Bthe%5D+%5BVoid%5D) 3 [Quicksilver Fountain](https://web.archive.org/web/20110401000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BQuicksilver%5D+%5BFountain%5D) 3 [Barbed Sextant](https://web.archive.org/web/20110401000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBarbed%5D+%5BSextant%5D) 4 [Clearwater Goblet](https://web.archive.org/web/20110401000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BClearwater%5D+%5BGoblet%5D) 
-
-75 Cards 
-
-##### 1 (7)
-
-4 [Merchant Ship](https://web.archive.org/web/20110401000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMerchant%5D+%5BShip%5D) 3 [Barbed Sextant](https://web.archive.org/web/20110401000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBarbed%5D+%5BSextant%5D) 
-
-##### 2 (4)
-
-4 [Coral Reef](https://web.archive.org/web/20110401000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCoral%5D+%5BReef%5D) 
-
-##### 3 (21)
-
-4 [Thirst for Knowledge](https://web.archive.org/web/20110401000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThirst%5D+%5Bfor%5D+%5BKnowledge%5D) 4 [Thirst](https://web.archive.org/web/20110401000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThirst%5D) 3 [Liquify](https://web.archive.org/web/20110401000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLiquify%5D) 3 [Quicksilver Fountain](https://web.archive.org/web/20110401000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BQuicksilver%5D+%5BFountain%5D) 4 [High Seas](https://web.archive.org/web/20110401000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHigh%5D+%5BSeas%5D) 3 [Reef Pirates](https://web.archive.org/web/20110401000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReef%5D+%5BPirates%5D) 
-
-##### 4 (4)
-
-4 [Ghost Ship](https://web.archive.org/web/20110401000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGhost%5D+%5BShip%5D) 
-
-##### 5 (12)
-
-4 [Pirate Ship](https://web.archive.org/web/20110401000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPirate%5D+%5BShip%5D) 4 [Skeleton Ship](https://web.archive.org/web/20110401000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkeleton%5D+%5BShip%5D) 4 [Clearwater Goblet](https://web.archive.org/web/20110401000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BClearwater%5D+%5BGoblet%5D) 
-
-48 Cards 
-
-##### Common (31)
-
-3 [Seafloor Debris](https://web.archive.org/web/20110401000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeafloor%5D+%5BDebris%5D) 4 [Ghost Ship](https://web.archive.org/web/20110401000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGhost%5D+%5BShip%5D) 4 [Pirate Ship](https://web.archive.org/web/20110401000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPirate%5D+%5BShip%5D) 3 [Chalice of the Void](https://web.archive.org/web/20110401000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChalice%5D+%5Bof%5D+%5Bthe%5D+%5BVoid%5D) 4 [Thirst](https://web.archive.org/web/20110401000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThirst%5D) 3 [Liquify](https://web.archive.org/web/20110401000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLiquify%5D) 3 [Barbed Sextant](https://web.archive.org/web/20110401000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBarbed%5D+%5BSextant%5D) 4 [Coral Reef](https://web.archive.org/web/20110401000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCoral%5D+%5BReef%5D) 3 [Reef Pirates](https://web.archive.org/web/20110401000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReef%5D+%5BPirates%5D) 
-
-##### Uncommon (24)
-
-4 [Dreadship Reef](https://web.archive.org/web/20110401000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDreadship%5D+%5BReef%5D) 3 [Flood Plain](https://web.archive.org/web/20110401000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlood%5D+%5BPlain%5D) 4 [Seaside Citadel](https://web.archive.org/web/20110401000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeaside%5D+%5BCitadel%5D) 1 [Seafarer's Quay](https://web.archive.org/web/20110401000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeafarer%5D+%5BQuay%5D) 4 [Merchant Ship](https://web.archive.org/web/20110401000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMerchant%5D+%5BShip%5D) 4 [Thirst for Knowledge](https://web.archive.org/web/20110401000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThirst%5D+%5Bfor%5D+%5BKnowledge%5D) 4 [High Seas](https://web.archive.org/web/20110401000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHigh%5D+%5BSeas%5D) 
-
-##### Rare (20)
-
-4 [Shivan Reef](https://web.archive.org/web/20110401000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShivan%5D+%5BReef%5D) 4 [Underground Sea](https://web.archive.org/web/20110401000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUnderground%5D+%5BSea%5D) 1 [Mikokoro, Center of the Sea](https://web.archive.org/web/20110401000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMikokoro,%5D+%5BCenter%5D+%5Bof%5D+%5Bthe%5D+%5BSea%5D) 4 [Skeleton Ship](https://web.archive.org/web/20110401000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkeleton%5D+%5BShip%5D) 3 [Quicksilver Fountain](https://web.archive.org/web/20110401000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BQuicksilver%5D+%5BFountain%5D) 4 [Clearwater Goblet](https://web.archive.org/web/20110401000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BClearwater%5D+%5BGoblet%5D) 
-
-75 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Dreadship+Reef)
-
-[Deal Another Hand](https://web.archive.org/web/20110401000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Pirate+Ship)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mikokoro%2C+Center+of+the+Sea)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Ghost+Ship)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Quicksilver+Fountain)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Thirst+for+Knowledge)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Quicksilver+Fountain)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Underground+Sea)
-
-a:22:{i:0;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Dreadship Reef";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";}i:1;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Flood Plain";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"3";}i:2;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Shivan Reef";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";}i:3;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Seafloor Debris";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"3";}i:4;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Seaside Citadel";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";}i:5;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Underground Sea";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";}i:6;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Seafarer's Quay";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";}i:7;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:27:"Mikokoro, Center of the Sea";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";}i:8;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Ghost Ship";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:9;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Merchant Ship";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:10;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Pirate Ship";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:11;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Skeleton Ship";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:12;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Chalice of the Void";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"3";}i:13;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Thirst for Knowledge";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";}i:14;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Thirst";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"4";}i:15;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:7:"Liquify";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"3";}i:16;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Quicksilver Fountain";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"3";}i:17;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Barbed Sextant";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"3";}i:18;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Clearwater Goblet";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"artifact";s:10:"deck\_count";i:0;}i:19;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"High Seas";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:11:"enchantment";s:10:"deck\_count";i:0;}i:20;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Coral Reef";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:11:"enchantment";s:10:"deck\_count";i:0;}i:21;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Reef Pirates";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";i:0;}} 
+<section class="archive-deck" data-deck id="brian_kowals_boat_brew">
+<h2>Brian Kowal's Boat Brew</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (16)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGhost%5D+%5BShip%5D">Ghost Ship</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMerchant%5D+%5BShip%5D">Merchant Ship</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPirate%5D+%5BShip%5D">Pirate Ship</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkeleton%5D+%5BShip%5D">Skeleton Ship</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (7)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThirst%5D+%5Bfor%5D+%5BKnowledge%5D">Thirst for Knowledge</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLiquify%5D">Liquify</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (9)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChalice%5D+%5Bof%5D+%5Bthe%5D+%5BVoid%5D">Chalice of the Void</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BQuicksilver%5D+%5BFountain%5D">Quicksilver Fountain</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBarbed%5D+%5BSextant%5D">Barbed Sextant</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThirst%5D">Thirst</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (24)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDreadship%5D+%5BReef%5D">Dreadship Reef</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlood%5D+%5BPlain%5D">Flood Plain</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShivan%5D+%5BReef%5D">Shivan Reef</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeafloor%5D+%5BDebris%5D">Seafloor Debris</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeaside%5D+%5BCitadel%5D">Seaside Citadel</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUnderground%5D+%5BSea%5D">Underground Sea</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeafarer%5D+%5BQuay%5D">Seafarer's Quay</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMikokoro,%5D+%5BCenter%5D+%5Bof%5D+%5Bthe%5D+%5BSea%5D">Mikokoro, Center of the Sea</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (15)</h3>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BClearwater%5D+%5BGoblet%5D">Clearwater Goblet</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHigh%5D+%5BSeas%5D">High Seas</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCoral%5D+%5BReef%5D">Coral Reef</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReef%5D+%5BPirates%5D">Reef Pirates</a></li>
+</ul>
+</div>
+</div>
+</div>
+</section>
 
   
 
@@ -323,109 +241,58 @@ With recent printings of [Everflowing Chalice](https://web.archive.org/web/20110
 
 Going back a little further into tournament history we find another deck-building genius at the helm—although "holding the leash" is probably more appropriate when discussing Billy Moreno's Dirty Kitty. If not for a misplayed [Mudhole](https://web.archive.org/web/20110401000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mudhole) by Osyp Lebedowicz at Worlds in Paris, the deck would likely have carried at least one player into the Top 8 of that event.
 
-#### Osyp Lebedowicz's Dirty Kitty
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (28)
-
-4 [Canyon Wildcat](https://web.archive.org/web/20110401000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCanyon%5D+%5BWildcat%5D) 4 [Blistering Firecat](https://web.archive.org/web/20110401000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlistering%5D+%5BFirecat%5D) 4 [Crazed Firecat](https://web.archive.org/web/20110401000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrazed%5D+%5BFirecat%5D) 4 [Guma](https://web.archive.org/web/20110401000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGuma%5D) 4 [Pardic Firecat](https://web.archive.org/web/20110401000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPardic%5D+%5BFirecat%5D) 4 [Sabretooth Tiger](https://web.archive.org/web/20110401000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSabretooth%5D+%5BTiger%5D) 4 [Savage Firecat](https://web.archive.org/web/20110401000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSavage%5D+%5BFirecat%5D) 
-
-##### Sorcery (4)
-
-4 [Firecat Blitz](https://web.archive.org/web/20110401000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFirecat%5D+%5BBlitz%5D) 
-
-##### Instant (4)
-
-4 [Mudhole](https://web.archive.org/web/20110401000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMudhole%5D) 
-
-##### Land (24)
-
-20 [Mountain](https://web.archive.org/web/20110401000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 4 [Bloodstained Mire](https://web.archive.org/web/20110401000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBloodstained%5D+%5BMire%5D) 
-
-60 Cards 
-
-##### Sideboard (15)
-
-4 [Crawling Filth](https://web.archive.org/web/20110401000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrawling%5D+%5BFilth%5D) 4 [Filth](https://web.archive.org/web/20110401000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFilth%5D) 4 [Filthy Cur](https://web.archive.org/web/20110401000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFilthy%5D+%5BCur%5D) 3 [Swamp](https://web.archive.org/web/20110401000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 
-
-##### Black (12)
-
-4 [Crawling Filth](https://web.archive.org/web/20110401000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrawling%5D+%5BFilth%5D) 4 [Filth](https://web.archive.org/web/20110401000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFilth%5D) 4 [Filthy Cur](https://web.archive.org/web/20110401000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFilthy%5D+%5BCur%5D) 
-
-##### Red (36)
-
-4 [Canyon Wildcat](https://web.archive.org/web/20110401000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCanyon%5D+%5BWildcat%5D) 4 [Blistering Firecat](https://web.archive.org/web/20110401000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlistering%5D+%5BFirecat%5D) 4 [Crazed Firecat](https://web.archive.org/web/20110401000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrazed%5D+%5BFirecat%5D) 4 [Guma](https://web.archive.org/web/20110401000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGuma%5D) 4 [Pardic Firecat](https://web.archive.org/web/20110401000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPardic%5D+%5BFirecat%5D) 4 [Sabretooth Tiger](https://web.archive.org/web/20110401000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSabretooth%5D+%5BTiger%5D) 4 [Savage Firecat](https://web.archive.org/web/20110401000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSavage%5D+%5BFirecat%5D) 4 [Firecat Blitz](https://web.archive.org/web/20110401000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFirecat%5D+%5BBlitz%5D) 4 [Mudhole](https://web.archive.org/web/20110401000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMudhole%5D) 
-
-##### Colorless (27)
-
-20 [Mountain](https://web.archive.org/web/20110401000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 4 [Bloodstained Mire](https://web.archive.org/web/20110401000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBloodstained%5D+%5BMire%5D) 3 [Swamp](https://web.archive.org/web/20110401000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 
-
-75 Cards 
-
-##### 2 (12)
-
-4 [Canyon Wildcat](https://web.archive.org/web/20110401000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCanyon%5D+%5BWildcat%5D) 4 [Firecat Blitz](https://web.archive.org/web/20110401000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFirecat%5D+%5BBlitz%5D) 4 [Filthy Cur](https://web.archive.org/web/20110401000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFilthy%5D+%5BCur%5D) 
-
-##### 3 (12)
-
-4 [Guma](https://web.archive.org/web/20110401000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGuma%5D) 4 [Sabretooth Tiger](https://web.archive.org/web/20110401000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSabretooth%5D+%5BTiger%5D) 4 [Mudhole](https://web.archive.org/web/20110401000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMudhole%5D) 
-
-##### 4 (12)
-
-4 [Blistering Firecat](https://web.archive.org/web/20110401000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlistering%5D+%5BFirecat%5D) 4 [Pardic Firecat](https://web.archive.org/web/20110401000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPardic%5D+%5BFirecat%5D) 4 [Filth](https://web.archive.org/web/20110401000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFilth%5D) 
-
-##### 5 (4)
-
-4 [Savage Firecat](https://web.archive.org/web/20110401000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSavage%5D+%5BFirecat%5D) 
-
-##### 6 (4)
-
-4 [Crawling Filth](https://web.archive.org/web/20110401000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrawling%5D+%5BFilth%5D) 
-
-##### 7 (4)
-
-4 [Crazed Firecat](https://web.archive.org/web/20110401000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrazed%5D+%5BFirecat%5D) 
-
-48 Cards 
-
-##### Common (43)
-
-20 [Mountain](https://web.archive.org/web/20110401000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 4 [Canyon Wildcat](https://web.archive.org/web/20110401000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCanyon%5D+%5BWildcat%5D) 4 [Pardic Firecat](https://web.archive.org/web/20110401000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPardic%5D+%5BFirecat%5D) 4 [Sabretooth Tiger](https://web.archive.org/web/20110401000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSabretooth%5D+%5BTiger%5D) 4 [Crawling Filth](https://web.archive.org/web/20110401000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrawling%5D+%5BFilth%5D) 4 [Filthy Cur](https://web.archive.org/web/20110401000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFilthy%5D+%5BCur%5D) 3 [Swamp](https://web.archive.org/web/20110401000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 
-
-##### Uncommon (16)
-
-4 [Crazed Firecat](https://web.archive.org/web/20110401000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrazed%5D+%5BFirecat%5D) 4 [Guma](https://web.archive.org/web/20110401000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGuma%5D) 4 [Firecat Blitz](https://web.archive.org/web/20110401000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFirecat%5D+%5BBlitz%5D) 4 [Filth](https://web.archive.org/web/20110401000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFilth%5D) 
-
-##### Rare (12)
-
-4 [Blistering Firecat](https://web.archive.org/web/20110401000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlistering%5D+%5BFirecat%5D) 4 [Savage Firecat](https://web.archive.org/web/20110401000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSavage%5D+%5BFirecat%5D) 4 [Mudhole](https://web.archive.org/web/20110401000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMudhole%5D) 
-
-##### Mythic (4)
-
-4 [Bloodstained Mire](https://web.archive.org/web/20110401000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBloodstained%5D+%5BMire%5D) 
-
-75 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-
-[Deal Another Hand](https://web.archive.org/web/20110401000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Savage+Firecat)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Savage+Firecat)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Pardic+Firecat)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Savage+Firecat)
-
-a:15:{i:0;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Mountain";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"20";}i:1;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Bloodstained Mire";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";}i:2;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Canyon Wildcat";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:3;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Blistering Firecat";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:4;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Crazed Firecat";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:5;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:4:"Guma";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:6;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Pardic Firecat";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:7;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Sabretooth Tiger";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:8;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Savage Firecat";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:9;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Firecat Blitz";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";}i:10;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:7:"Mudhole";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";}i:11;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Crawling Filth";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";i:0;}i:12;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:5:"Filth";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";i:0;}i:13;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Filthy Cur";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";i:0;}i:14;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:5:"Swamp";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";i:0;}} 
+<section class="archive-deck" data-deck id="osyp_lebedowiczs_dirty_kitty">
+<h2>Osyp Lebedowicz's Dirty Kitty</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (28)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCanyon%5D+%5BWildcat%5D">Canyon Wildcat</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlistering%5D+%5BFirecat%5D">Blistering Firecat</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrazed%5D+%5BFirecat%5D">Crazed Firecat</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGuma%5D">Guma</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPardic%5D+%5BFirecat%5D">Pardic Firecat</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSabretooth%5D+%5BTiger%5D">Sabretooth Tiger</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSavage%5D+%5BFirecat%5D">Savage Firecat</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFirecat%5D+%5BBlitz%5D">Firecat Blitz</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMudhole%5D">Mudhole</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (24)</h4>
+<ul>
+<li data-quantity="20"><span class="archive-deck-quantity">20</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D">Mountain</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBloodstained%5D+%5BMire%5D">Bloodstained Mire</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (15)</h3>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrawling%5D+%5BFilth%5D">Crawling Filth</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFilth%5D">Filth</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFilthy%5D+%5BCur%5D">Filthy Cur</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D">Swamp</a></li>
+</ul>
+</div>
+</div>
+</div>
+</section>
 
   
 
@@ -443,121 +310,62 @@ Going back even further in **Magic** history to the very first of the so-called 
 
 If you are an aficionado of the golden age of **Magic** you know that I am referring to the word "the," which was the cornerstone of Brian Weissman's The Deck that was very much the definite article when it came to describing Vintage (a.k.a. Type 1) **Magic** back in the day.
 
-#### Brian Weissman's The Deck
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (20)
-
-4 [Will-o'-the-Wisp](https://web.archive.org/web/20110401000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWill-o%27-the-Wisp%5D) 4 [The Fallen](https://web.archive.org/web/20110401000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThe%5D+%5BFallen%5D) 4 [The Lady of the Mountain](https://web.archive.org/web/20110401000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThe%5D+%5BLady%5D+%5Bof%5D+%5Bthe%5D+%5BMountain%5D) 4 [The Wretched](https://web.archive.org/web/20110401000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThe%5D+%5BWretched%5D) 4 [Lord of the Pit](https://web.archive.org/web/20110401000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLord%5D+%5Bof%5D+%5Bthe%5D+%5BPit%5D) 
-
-##### Artifact (8)
-
-4 [The Rack](https://web.archive.org/web/20110401000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThe%5D+%5BRack%5D) 4 [The Hive](https://web.archive.org/web/20110401000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThe%5D+%5BHive%5D) 
-
-##### Enchantment (4)
-
-4 [The Abyss](https://web.archive.org/web/20110401000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThe%5D+%5BAbyss%5D) 
-
-##### Land (28)
-
-4 [Bayou](https://web.archive.org/web/20110401000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBayou%5D) 4 [Underground Sea](https://web.archive.org/web/20110401000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUnderground%5D+%5BSea%5D) 4 [Taiga](https://web.archive.org/web/20110401000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTaiga%5D) 4 [The Tabernacle at Pendrell Vale](https://web.archive.org/web/20110401000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThe%5D+%5BTabernacle%5D+%5Bat%5D+%5BPendrell%5D+%5BVale%5D) 4 [Badlands](https://web.archive.org/web/20110401000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBadlands%5D) 4 [Scrubland](https://web.archive.org/web/20110401000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScrubland%5D) 4 [Plateau](https://web.archive.org/web/20110401000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlateau%5D) 
-
-60 Cards 
-
-##### Sideboard (15)
-
-4 [The Brute](https://web.archive.org/web/20110401000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThe%5D+%5BBrute%5D) 4 [Clergy of the Holy Nimbus](https://web.archive.org/web/20110401000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BClergy%5D+%5Bof%5D+%5Bthe%5D+%5BHoly%5D+%5BNimbus%5D) 4 [Master of the Hunt](https://web.archive.org/web/20110401000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMaster%5D+%5Bof%5D+%5Bthe%5D+%5BHunt%5D) 3 [Arena of the Ancients](https://web.archive.org/web/20110401000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArena%5D+%5Bof%5D+%5Bthe%5D+%5BAncients%5D) 
-
-##### White (4)
-
-4 [Clergy of the Holy Nimbus](https://web.archive.org/web/20110401000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BClergy%5D+%5Bof%5D+%5Bthe%5D+%5BHoly%5D+%5BNimbus%5D) 
-
-##### Black (20)
-
-4 [Will-o'-the-Wisp](https://web.archive.org/web/20110401000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWill-o%27-the-Wisp%5D) 4 [The Fallen](https://web.archive.org/web/20110401000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThe%5D+%5BFallen%5D) 4 [The Wretched](https://web.archive.org/web/20110401000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThe%5D+%5BWretched%5D) 4 [Lord of the Pit](https://web.archive.org/web/20110401000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLord%5D+%5Bof%5D+%5Bthe%5D+%5BPit%5D) 4 [The Abyss](https://web.archive.org/web/20110401000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThe%5D+%5BAbyss%5D) 
-
-##### Red (4)
-
-4 [The Brute](https://web.archive.org/web/20110401000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThe%5D+%5BBrute%5D) 
-
-##### Green (4)
-
-4 [Master of the Hunt](https://web.archive.org/web/20110401000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMaster%5D+%5Bof%5D+%5Bthe%5D+%5BHunt%5D) 
-
-##### Multi colored (4)
-
-4 [The Lady of the Mountain](https://web.archive.org/web/20110401000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThe%5D+%5BLady%5D+%5Bof%5D+%5Bthe%5D+%5BMountain%5D) 
-
-##### Colorless (39)
-
-4 [Bayou](https://web.archive.org/web/20110401000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBayou%5D) 4 [Underground Sea](https://web.archive.org/web/20110401000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUnderground%5D+%5BSea%5D) 4 [Taiga](https://web.archive.org/web/20110401000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTaiga%5D) 4 [The Tabernacle at Pendrell Vale](https://web.archive.org/web/20110401000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThe%5D+%5BTabernacle%5D+%5Bat%5D+%5BPendrell%5D+%5BVale%5D) 4 [Badlands](https://web.archive.org/web/20110401000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBadlands%5D) 4 [Scrubland](https://web.archive.org/web/20110401000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScrubland%5D) 4 [Plateau](https://web.archive.org/web/20110401000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlateau%5D) 4 [The Rack](https://web.archive.org/web/20110401000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThe%5D+%5BRack%5D) 4 [The Hive](https://web.archive.org/web/20110401000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThe%5D+%5BHive%5D) 3 [Arena of the Ancients](https://web.archive.org/web/20110401000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArena%5D+%5Bof%5D+%5Bthe%5D+%5BAncients%5D) 
-
-75 Cards 
-
-##### 1 (12)
-
-4 [Will-o'-the-Wisp](https://web.archive.org/web/20110401000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWill-o%27-the-Wisp%5D) 4 [The Rack](https://web.archive.org/web/20110401000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThe%5D+%5BRack%5D) 4 [Clergy of the Holy Nimbus](https://web.archive.org/web/20110401000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BClergy%5D+%5Bof%5D+%5Bthe%5D+%5BHoly%5D+%5BNimbus%5D) 
-
-##### 2 (4)
-
-4 [The Brute](https://web.archive.org/web/20110401000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThe%5D+%5BBrute%5D) 
-
-##### 3 (3)
-
-3 [Arena of the Ancients](https://web.archive.org/web/20110401000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArena%5D+%5Bof%5D+%5Bthe%5D+%5BAncients%5D) 
-
-##### 4 (12)
-
-4 [The Fallen](https://web.archive.org/web/20110401000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThe%5D+%5BFallen%5D) 4 [The Abyss](https://web.archive.org/web/20110401000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThe%5D+%5BAbyss%5D) 4 [Master of the Hunt](https://web.archive.org/web/20110401000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMaster%5D+%5Bof%5D+%5Bthe%5D+%5BHunt%5D) 
-
-##### 5 (8)
-
-4 [The Wretched](https://web.archive.org/web/20110401000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThe%5D+%5BWretched%5D) 4 [The Hive](https://web.archive.org/web/20110401000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThe%5D+%5BHive%5D) 
-
-##### 6 (4)
-
-4 [The Lady of the Mountain](https://web.archive.org/web/20110401000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThe%5D+%5BLady%5D+%5Bof%5D+%5Bthe%5D+%5BMountain%5D) 
-
-##### 7 (4)
-
-4 [Lord of the Pit](https://web.archive.org/web/20110401000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLord%5D+%5Bof%5D+%5Bthe%5D+%5BPit%5D) 
-
-47 Cards 
-
-##### Common (16)
-
-4 [The Lady of the Mountain](https://web.archive.org/web/20110401000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThe%5D+%5BLady%5D+%5Bof%5D+%5Bthe%5D+%5BMountain%5D) 4 [The Rack](https://web.archive.org/web/20110401000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThe%5D+%5BRack%5D) 4 [The Brute](https://web.archive.org/web/20110401000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThe%5D+%5BBrute%5D) 4 [Clergy of the Holy Nimbus](https://web.archive.org/web/20110401000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BClergy%5D+%5Bof%5D+%5Bthe%5D+%5BHoly%5D+%5BNimbus%5D) 
-
-##### Uncommon (12)
-
-4 [Will-o'-the-Wisp](https://web.archive.org/web/20110401000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWill-o%27-the-Wisp%5D) 4 [The Fallen](https://web.archive.org/web/20110401000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThe%5D+%5BFallen%5D) 4 [The Wretched](https://web.archive.org/web/20110401000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThe%5D+%5BWretched%5D) 
-
-##### Rare (47)
-
-4 [Bayou](https://web.archive.org/web/20110401000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBayou%5D) 4 [Underground Sea](https://web.archive.org/web/20110401000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUnderground%5D+%5BSea%5D) 4 [Taiga](https://web.archive.org/web/20110401000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTaiga%5D) 4 [The Tabernacle at Pendrell Vale](https://web.archive.org/web/20110401000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThe%5D+%5BTabernacle%5D+%5Bat%5D+%5BPendrell%5D+%5BVale%5D) 4 [Badlands](https://web.archive.org/web/20110401000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBadlands%5D) 4 [Scrubland](https://web.archive.org/web/20110401000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScrubland%5D) 4 [Plateau](https://web.archive.org/web/20110401000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlateau%5D) 4 [Lord of the Pit](https://web.archive.org/web/20110401000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLord%5D+%5Bof%5D+%5Bthe%5D+%5BPit%5D) 4 [The Abyss](https://web.archive.org/web/20110401000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThe%5D+%5BAbyss%5D) 4 [The Hive](https://web.archive.org/web/20110401000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThe%5D+%5BHive%5D) 4 [Master of the Hunt](https://web.archive.org/web/20110401000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMaster%5D+%5Bof%5D+%5Bthe%5D+%5BHunt%5D) 3 [Arena of the Ancients](https://web.archive.org/web/20110401000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArena%5D+%5Bof%5D+%5Bthe%5D+%5BAncients%5D) 
-
-75 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Bayou)
-
-[Deal Another Hand](https://web.archive.org/web/20110401000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Lord+of+the+Pit)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=The+Rack)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Plateau)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Scrubland)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Will-o%27-the-Wisp)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Taiga)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=The+Tabernacle+at+Pendrell+Vale)
-
-a:19:{i:0;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:5:"Bayou";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";}i:1;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Underground Sea";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";}i:2;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:5:"Taiga";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";}i:3;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:31:"The Tabernacle at Pendrell Vale";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";}i:4;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Badlands";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";}i:5;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Scrubland";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";}i:6;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:7:"Plateau";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";}i:7;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Will-o'-the-Wisp";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:8;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"The Fallen";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:9;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:24:"The Lady of the Mountain";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:10;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"The Wretched";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:11;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Lord of the Pit";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:12;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"The Abyss";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"4";}i:13;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"The Rack";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"4";}i:14;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"The Hive";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"4";}i:15;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"The Brute";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:11:"enchantment";s:10:"deck\_count";i:0;}i:16;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:25:"Clergy of the Holy Nimbus";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";i:0;}i:17;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Master of the Hunt";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";i:0;}i:18;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:21:"Arena of the Ancients";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"artifact";s:10:"deck\_count";i:0;}} 
+<section class="archive-deck" data-deck id="brian_weissmans_the_deck">
+<h2>Brian Weissman's The Deck</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (20)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWill-o%27-the-Wisp%5D">Will-o'-the-Wisp</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThe%5D+%5BFallen%5D">The Fallen</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThe%5D+%5BLady%5D+%5Bof%5D+%5Bthe%5D+%5BMountain%5D">The Lady of the Mountain</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThe%5D+%5BWretched%5D">The Wretched</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLord%5D+%5Bof%5D+%5Bthe%5D+%5BPit%5D">Lord of the Pit</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (8)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThe%5D+%5BRack%5D">The Rack</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThe%5D+%5BHive%5D">The Hive</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThe%5D+%5BAbyss%5D">The Abyss</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (28)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBayou%5D">Bayou</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUnderground%5D+%5BSea%5D">Underground Sea</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTaiga%5D">Taiga</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThe%5D+%5BTabernacle%5D+%5Bat%5D+%5BPendrell%5D+%5BVale%5D">The Tabernacle at Pendrell Vale</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBadlands%5D">Badlands</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScrubland%5D">Scrubland</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlateau%5D">Plateau</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (15)</h3>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThe%5D+%5BBrute%5D">The Brute</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BClergy%5D+%5Bof%5D+%5Bthe%5D+%5BHoly%5D+%5BNimbus%5D">Clergy of the Holy Nimbus</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMaster%5D+%5Bof%5D+%5Bthe%5D+%5BHunt%5D">Master of the Hunt</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArena%5D+%5Bof%5D+%5Bthe%5D+%5BAncients%5D">Arena of the Ancients</a></li>
+</ul>
+</div>
+</div>
+</div>
+</section>
 
   
 

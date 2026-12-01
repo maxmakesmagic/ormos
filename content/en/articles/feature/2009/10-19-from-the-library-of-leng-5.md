@@ -122,16 +122,49 @@ Lord of Tresserhorn is a powerful minion of Lim-Dûl; thus, I wanted to create a
 Lord of Tresserhorn is a little like Marlon Brando: impressive, but sometimes unwieldy. When the card comes into play, you have to pay 2 life and sacrifice two creatures, and a target opponent draws two cards. The deck below, affectionately called "Apocalypse Now," utilizes the card's strong points. Burn your opponents' land with Hack and Flashfires and waste their creatures with Withering Wisps. After Withering Wisps has damaged your own Spiny Starfish (from *Alliances*) a few times you should have enough 0/1 Starfish tokens to sacrifice to Lord of Tresserhorn when it comes into play. The Lord is hard to get out, but once you do get it out, it'll quickly take out any remaining blockers. Sol'kanar can also help out, and a single Hack can make it unblockable. The deck even has a light spicing of direct damage and countering ability!  
  —Jon Wilkie
 
-Apocalypse Now 
-
-[![View a sample hand of this deck](https://i.ormos.uk/b4/b1/b4b1cd4db83413dd60cb392a5774d1cb699cdbad1c855057956f91e70ab413bc.png)](https://web.archive.org/web/20091019000000/http://www.wizards.com/magic/samplehand.asp?x=mtg/daily/feature/61&decknum=3) 
-
-  
- 
-
-<table>&#10;          <tbody><tr>&#10;            <td colspan="2">&#10;              <p>Main Deck</p>&#10;              <p>61 cards&#10;									</p>&#10;            </td>&#10;            <td>&#10;          </td></tr>&#10;          <tr>&#10;            <td>7 &#10;&#10;		<a>Island</a><br>7 &#10;&#10;		<a>Mountain</a><br>10 &#10;&#10;		<a>Snow-Covered Swamp</a><br><hr>24 lands<br><br>2 &#10;&#10;		<a>Lord of Tresserhorn</a><br>2 &#10;&#10;		<a>Sol'kanar the Swamp King</a><br>4 &#10;&#10;		<a>Spiny Starfish</a><br>2 &#10;&#10;		<a>Will-o'-the-Wisp</a><br><hr>10 creatures<br><br></td>&#10;            <td>1 &#10;&#10;		<a>Black Vise</a><br>2 &#10;&#10;		<a>Dark Banishing</a><br>3 &#10;&#10;		<a>Dark Ritual</a><br>2 &#10;&#10;		<a>Demonic Consultation</a><br>2 &#10;&#10;		<a>Fireball</a><br>4 &#10;&#10;		<a>Flashfires</a><br>1 &#10;&#10;		<a>Fountain of Youth</a><br>4 &#10;&#10;		<a>Magical Hack</a><br>4 &#10;&#10;		<a>Power Sink</a><br>3 &#10;&#10;		<a>Withering Wisps</a><br>1 &#10;&#10;		<a>Zuran Orb</a><br><hr>27 other spells<br><br></td>&#10;            <td>&#10;              <div>&#10;                &#10;              </div>&#10;              <div>&#10;            </div></td>&#10;          </tr>&#10;        </tbody></table>
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&multiverseid=10100000&type=card) 
+<section class="archive-deck" data-deck>
+<h2>Apocalypse Now</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (61)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>24 lands</h4>
+<ul>
+<li data-quantity="7"><span class="archive-deck-quantity">7</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Island">Island</a></li>
+<li data-quantity="7"><span class="archive-deck-quantity">7</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Mountain">Mountain</a></li>
+<li data-quantity="10"><span class="archive-deck-quantity">10</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Snow-Covered+Swamp">Snow-Covered Swamp</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>10 creatures</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Lord+of+Tresserhorn">Lord of Tresserhorn</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Sol%27kanar+the+Swamp+King">Sol'kanar the Swamp King</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Spiny+Starfish">Spiny Starfish</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Will-o%27-the-Wisp">Will-o'-the-Wisp</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>27 other spells</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Black+Vise">Black Vise</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Dark+Banishing">Dark Banishing</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Dark+Ritual">Dark Ritual</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Demonic+Consultation">Demonic Consultation</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Fireball">Fireball</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Flashfires">Flashfires</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Fountain+of+Youth">Fountain of Youth</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Magical+Hack">Magical Hack</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Power+Sink">Power Sink</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Withering+Wisps">Withering Wisps</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Zuran+Orb">Zuran Orb</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
   
  

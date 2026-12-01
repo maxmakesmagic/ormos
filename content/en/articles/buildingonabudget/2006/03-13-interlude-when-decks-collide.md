@@ -111,105 +111,66 @@ All this has really just been the intro. Now the fun begins. Time to get our han
 
 To begin we should first look at the deck that I'll be starting with: a little theme deck named Izzet Gizmometry (designed as I said earlier by R&D member Devin Low). Here's the breakdown of the deck:
 
-#### Izzet Gizmometry
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (9)
-
-1 [Gelectrode](https://web.archive.org/web/20060313000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGelectrode%5D) 2 [Wee Dragonauts](https://web.archive.org/web/20060313000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWee%5D+%5BDragonauts%5D) 1 [Tibor and Lumia](https://web.archive.org/web/20060313000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTibor%5D+%5Band%5D+%5BLumia%5D) 2 [Izzet Chronarch](https://web.archive.org/web/20060313000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIzzet%5D+%5BChronarch%5D) 1 [Izzet Guildmage](https://web.archive.org/web/20060313000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIzzet%5D+%5BGuildmage%5D) 2 [Petrahydrox](https://web.archive.org/web/20060313000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPetrahydrox%5D) 
-
-##### Sorcery (5)
-
-3 [Train of Thought](https://web.archive.org/web/20060313000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTrain%5D+%5Bof%5D+%5BThought%5D) 1 [Vacuumelt](https://web.archive.org/web/20060313000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVacuumelt%5D) 1 [Rain of Embers](https://web.archive.org/web/20060313000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRain%5D+%5Bof%5D+%5BEmbers%5D) 
-
-##### Instant (19)
-
-2 [Peel from Reality](https://web.archive.org/web/20060313000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPeel%5D+%5Bfrom%5D+%5BReality%5D) 2 [Telling Time](https://web.archive.org/web/20060313000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTelling%5D+%5BTime%5D) 2 [Convolute](https://web.archive.org/web/20060313000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BConvolute%5D) 2 [Runeboggle](https://web.archive.org/web/20060313000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRuneboggle%5D) 2 [Thunderheads](https://web.archive.org/web/20060313000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThunderheads%5D) 2 [Frazzle](https://web.archive.org/web/20060313000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFrazzle%5D) 2 [Repeal](https://web.archive.org/web/20060313000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRepeal%5D) 3 [Pyromatics](https://web.archive.org/web/20060313000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPyromatics%5D) 1 [Reroute](https://web.archive.org/web/20060313000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReroute%5D) 1 [Electrolyze](https://web.archive.org/web/20060313000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElectrolyze%5D) 
-
-##### Enchantment (2)
-
-1 [Mark of Eviction](https://web.archive.org/web/20060313000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMark%5D+%5Bof%5D+%5BEviction%5D) 1 [Leyline of Lightning](https://web.archive.org/web/20060313000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLeyline%5D+%5Bof%5D+%5BLightning%5D) 
-
-##### Land (25)
-
-12 [Island](https://web.archive.org/web/20060313000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 10 [Mountain](https://web.archive.org/web/20060313000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 2 [Izzet Boilerworks](https://web.archive.org/web/20060313000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIzzet%5D+%5BBoilerworks%5D) 1 [Nivix, Aerie of the Firemind](https://web.archive.org/web/20060313000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNivix,%5D+%5BAerie%5D+%5Bof%5D+%5Bthe%5D+%5BFiremind%5D) 
-
-60 Cards 
-
-##### Blue (19)
-
-1 [Mark of Eviction](https://web.archive.org/web/20060313000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMark%5D+%5Bof%5D+%5BEviction%5D) 2 [Peel from Reality](https://web.archive.org/web/20060313000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPeel%5D+%5Bfrom%5D+%5BReality%5D) 2 [Telling Time](https://web.archive.org/web/20060313000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTelling%5D+%5BTime%5D) 3 [Train of Thought](https://web.archive.org/web/20060313000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTrain%5D+%5Bof%5D+%5BThought%5D) 2 [Convolute](https://web.archive.org/web/20060313000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BConvolute%5D) 2 [Runeboggle](https://web.archive.org/web/20060313000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRuneboggle%5D) 2 [Thunderheads](https://web.archive.org/web/20060313000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThunderheads%5D) 1 [Vacuumelt](https://web.archive.org/web/20060313000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVacuumelt%5D) 2 [Frazzle](https://web.archive.org/web/20060313000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFrazzle%5D) 2 [Repeal](https://web.archive.org/web/20060313000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRepeal%5D) 
-
-##### Red (6)
-
-3 [Pyromatics](https://web.archive.org/web/20060313000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPyromatics%5D) 1 [Rain of Embers](https://web.archive.org/web/20060313000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRain%5D+%5Bof%5D+%5BEmbers%5D) 1 [Reroute](https://web.archive.org/web/20060313000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReroute%5D) 1 [Leyline of Lightning](https://web.archive.org/web/20060313000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLeyline%5D+%5Bof%5D+%5BLightning%5D) 
-
-##### Multi colored (10)
-
-1 [Gelectrode](https://web.archive.org/web/20060313000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGelectrode%5D) 2 [Wee Dragonauts](https://web.archive.org/web/20060313000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWee%5D+%5BDragonauts%5D) 1 [Tibor and Lumia](https://web.archive.org/web/20060313000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTibor%5D+%5Band%5D+%5BLumia%5D) 2 [Izzet Chronarch](https://web.archive.org/web/20060313000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIzzet%5D+%5BChronarch%5D) 1 [Izzet Guildmage](https://web.archive.org/web/20060313000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIzzet%5D+%5BGuildmage%5D) 2 [Petrahydrox](https://web.archive.org/web/20060313000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPetrahydrox%5D) 1 [Electrolyze](https://web.archive.org/web/20060313000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElectrolyze%5D) 
-
-##### Colorless (25)
-
-12 [Island](https://web.archive.org/web/20060313000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 10 [Mountain](https://web.archive.org/web/20060313000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 2 [Izzet Boilerworks](https://web.archive.org/web/20060313000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIzzet%5D+%5BBoilerworks%5D) 1 [Nivix, Aerie of the Firemind](https://web.archive.org/web/20060313000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNivix,%5D+%5BAerie%5D+%5Bof%5D+%5Bthe%5D+%5BFiremind%5D) 
-
-60 Cards 
-
-##### 1 (3)
-
-1 [Mark of Eviction](https://web.archive.org/web/20060313000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMark%5D+%5Bof%5D+%5BEviction%5D) 2 [Repeal](https://web.archive.org/web/20060313000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRepeal%5D) 
-
-##### 2 (13)
-
-1 [Izzet Guildmage](https://web.archive.org/web/20060313000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIzzet%5D+%5BGuildmage%5D) 2 [Peel from Reality](https://web.archive.org/web/20060313000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPeel%5D+%5Bfrom%5D+%5BReality%5D) 2 [Telling Time](https://web.archive.org/web/20060313000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTelling%5D+%5BTime%5D) 3 [Train of Thought](https://web.archive.org/web/20060313000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTrain%5D+%5Bof%5D+%5BThought%5D) 3 [Pyromatics](https://web.archive.org/web/20060313000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPyromatics%5D) 1 [Rain of Embers](https://web.archive.org/web/20060313000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRain%5D+%5Bof%5D+%5BEmbers%5D) 1 [Reroute](https://web.archive.org/web/20060313000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReroute%5D) 
-
-##### 3 (11)
-
-1 [Gelectrode](https://web.archive.org/web/20060313000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGelectrode%5D) 2 [Wee Dragonauts](https://web.archive.org/web/20060313000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWee%5D+%5BDragonauts%5D) 2 [Convolute](https://web.archive.org/web/20060313000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BConvolute%5D) 2 [Runeboggle](https://web.archive.org/web/20060313000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRuneboggle%5D) 2 [Thunderheads](https://web.archive.org/web/20060313000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThunderheads%5D) 1 [Vacuumelt](https://web.archive.org/web/20060313000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVacuumelt%5D) 1 [Electrolyze](https://web.archive.org/web/20060313000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElectrolyze%5D) 
-
-##### 4 (6)
-
-1 [Tibor and Lumia](https://web.archive.org/web/20060313000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTibor%5D+%5Band%5D+%5BLumia%5D) 2 [Petrahydrox](https://web.archive.org/web/20060313000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPetrahydrox%5D) 2 [Frazzle](https://web.archive.org/web/20060313000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFrazzle%5D) 1 [Leyline of Lightning](https://web.archive.org/web/20060313000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLeyline%5D+%5Bof%5D+%5BLightning%5D) 
-
-##### 5 (2)
-
-2 [Izzet Chronarch](https://web.archive.org/web/20060313000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIzzet%5D+%5BChronarch%5D) 
-
-35 Cards 
-
-##### Common (43)
-
-12 [Island](https://web.archive.org/web/20060313000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 10 [Mountain](https://web.archive.org/web/20060313000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 2 [Izzet Chronarch](https://web.archive.org/web/20060313000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIzzet%5D+%5BChronarch%5D) 2 [Petrahydrox](https://web.archive.org/web/20060313000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPetrahydrox%5D) 2 [Peel from Reality](https://web.archive.org/web/20060313000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPeel%5D+%5Bfrom%5D+%5BReality%5D) 2 [Telling Time](https://web.archive.org/web/20060313000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTelling%5D+%5BTime%5D) 3 [Train of Thought](https://web.archive.org/web/20060313000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTrain%5D+%5Bof%5D+%5BThought%5D) 2 [Convolute](https://web.archive.org/web/20060313000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BConvolute%5D) 2 [Runeboggle](https://web.archive.org/web/20060313000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRuneboggle%5D) 2 [Repeal](https://web.archive.org/web/20060313000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRepeal%5D) 3 [Pyromatics](https://web.archive.org/web/20060313000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPyromatics%5D) 1 [Rain of Embers](https://web.archive.org/web/20060313000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRain%5D+%5Bof%5D+%5BEmbers%5D) 
-
-##### Uncommon (14)
-
-2 [Izzet Boilerworks](https://web.archive.org/web/20060313000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIzzet%5D+%5BBoilerworks%5D) 1 [Nivix, Aerie of the Firemind](https://web.archive.org/web/20060313000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNivix,%5D+%5BAerie%5D+%5Bof%5D+%5Bthe%5D+%5BFiremind%5D) 1 [Gelectrode](https://web.archive.org/web/20060313000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGelectrode%5D) 2 [Wee Dragonauts](https://web.archive.org/web/20060313000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWee%5D+%5BDragonauts%5D) 1 [Izzet Guildmage](https://web.archive.org/web/20060313000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIzzet%5D+%5BGuildmage%5D) 1 [Mark of Eviction](https://web.archive.org/web/20060313000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMark%5D+%5Bof%5D+%5BEviction%5D) 2 [Thunderheads](https://web.archive.org/web/20060313000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThunderheads%5D) 1 [Vacuumelt](https://web.archive.org/web/20060313000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVacuumelt%5D) 2 [Frazzle](https://web.archive.org/web/20060313000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFrazzle%5D) 1 [Reroute](https://web.archive.org/web/20060313000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReroute%5D) 
-
-##### Rare (3)
-
-1 [Tibor and Lumia](https://web.archive.org/web/20060313000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTibor%5D+%5Band%5D+%5BLumia%5D) 1 [Leyline of Lightning](https://web.archive.org/web/20060313000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLeyline%5D+%5Bof%5D+%5BLightning%5D) 1 [Electrolyze](https://web.archive.org/web/20060313000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElectrolyze%5D) 
-
-60 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-
-[Deal Another Hand](https://web.archive.org/web/20060313000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Telling+Time)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Petrahydrox)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Train+of+Thought)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-
-a:25:{i:0;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"12";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Island";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"10";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Mountain";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Izzet Boilerworks";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:28:"Nivix, Aerie of the Firemind";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Gelectrode";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Wee Dragonauts";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Tibor and Lumia";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Izzet Chronarch";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Izzet Guildmage";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Petrahydrox";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Mark of Eviction";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Peel from Reality";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Telling Time";s:22:"field\_card\_image\_front";a:0:{}}}i:13;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Train of Thought";s:22:"field\_card\_image\_front";a:0:{}}}i:14;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Convolute";s:22:"field\_card\_image\_front";a:0:{}}}i:15;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Runeboggle";s:22:"field\_card\_image\_front";a:0:{}}}i:16;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Thunderheads";s:22:"field\_card\_image\_front";a:0:{}}}i:17;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Vacuumelt";s:22:"field\_card\_image\_front";a:0:{}}}i:18;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:7:"Frazzle";s:22:"field\_card\_image\_front";a:0:{}}}i:19;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Repeal";s:22:"field\_card\_image\_front";a:0:{}}}i:20;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Pyromatics";s:22:"field\_card\_image\_front";a:0:{}}}i:21;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Rain of Embers";s:22:"field\_card\_image\_front";a:0:{}}}i:22;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:7:"Reroute";s:22:"field\_card\_image\_front";a:0:{}}}i:23;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Leyline of Lightning";s:22:"field\_card\_image\_front";a:0:{}}}i:24;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Electrolyze";s:22:"field\_card\_image\_front";a:0:{}}}} 
+<section class="archive-deck" data-deck id="izzet_gizmometry">
+<h2>Izzet Gizmometry</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (9)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGelectrode%5D">Gelectrode</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWee%5D+%5BDragonauts%5D">Wee Dragonauts</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTibor%5D+%5Band%5D+%5BLumia%5D">Tibor and Lumia</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIzzet%5D+%5BChronarch%5D">Izzet Chronarch</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIzzet%5D+%5BGuildmage%5D">Izzet Guildmage</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPetrahydrox%5D">Petrahydrox</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (5)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTrain%5D+%5Bof%5D+%5BThought%5D">Train of Thought</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVacuumelt%5D">Vacuumelt</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRain%5D+%5Bof%5D+%5BEmbers%5D">Rain of Embers</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (19)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPeel%5D+%5Bfrom%5D+%5BReality%5D">Peel from Reality</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTelling%5D+%5BTime%5D">Telling Time</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BConvolute%5D">Convolute</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRuneboggle%5D">Runeboggle</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThunderheads%5D">Thunderheads</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFrazzle%5D">Frazzle</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRepeal%5D">Repeal</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPyromatics%5D">Pyromatics</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReroute%5D">Reroute</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElectrolyze%5D">Electrolyze</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (2)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMark%5D+%5Bof%5D+%5BEviction%5D">Mark of Eviction</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLeyline%5D+%5Bof%5D+%5BLightning%5D">Leyline of Lightning</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (25)</h4>
+<ul>
+<li data-quantity="12"><span class="archive-deck-quantity">12</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D">Island</a></li>
+<li data-quantity="10"><span class="archive-deck-quantity">10</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D">Mountain</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIzzet%5D+%5BBoilerworks%5D">Izzet Boilerworks</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNivix,%5D+%5BAerie%5D+%5Bof%5D+%5Bthe%5D+%5BFiremind%5D">Nivix, Aerie of the Firemind</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 Let's dive in and look at the deck.
 
@@ -271,113 +232,70 @@ After examining the Izzet deck, I took a look at the other three guild theme dec
 
 Before I begin merging, I thought I would start by taking a look at the Dimir deck. Here's what you get:
 
-#### Dimir Intrigues
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (21)
-
-2 [Lore Broker](https://web.archive.org/web/20060313000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLore%5D+%5BBroker%5D) 3 [Vedalken Entrancer](https://web.archive.org/web/20060313000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVedalken%5D+%5BEntrancer%5D) 2 [Wizened Snitches](https://web.archive.org/web/20060313000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWizened%5D+%5BSnitches%5D) 2 [Belltower Sphinx](https://web.archive.org/web/20060313000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBelltower%5D+%5BSphinx%5D) 2 [Dimir House Guard](https://web.archive.org/web/20060313000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDimir%5D+%5BHouse%5D+%5BGuard%5D) 1 [Mausoleum Turnkey](https://web.archive.org/web/20060313000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMausoleum%5D+%5BTurnkey%5D) 2 [Sewerdreg](https://web.archive.org/web/20060313000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSewerdreg%5D) 2 [Dimir Infiltrator](https://web.archive.org/web/20060313000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDimir%5D+%5BInfiltrator%5D) 1 [Szadek, Lord of Secrets](https://web.archive.org/web/20060313000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSzadek,%5D+%5BLord%5D+%5Bof%5D+%5BSecrets%5D) 3 [Lurking Informant](https://web.archive.org/web/20060313000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLurking%5D+%5BInformant%5D) 1 [Dimir Guildmage](https://web.archive.org/web/20060313000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDimir%5D+%5BGuildmage%5D) 
-
-##### Sorcery (6)
-
-1 [Ribbons of Night](https://web.archive.org/web/20060313000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRibbons%5D+%5Bof%5D+%5BNight%5D) 3 [Consult the Necrosages](https://web.archive.org/web/20060313000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BConsult%5D+%5Bthe%5D+%5BNecrosages%5D) 2 [Psychic Drain](https://web.archive.org/web/20060313000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPsychic%5D+%5BDrain%5D) 
-
-##### Instant (7)
-
-2 [Induce Paranoia](https://web.archive.org/web/20060313000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInduce%5D+%5BParanoia%5D) 2 [Last Gasp](https://web.archive.org/web/20060313000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLast%5D+%5BGasp%5D) 2 [Disembowel](https://web.archive.org/web/20060313000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDisembowel%5D) 1 [Clutch of the Undercity](https://web.archive.org/web/20060313000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BClutch%5D+%5Bof%5D+%5Bthe%5D+%5BUndercity%5D) 
-
-##### Artifact (1)
-
-1 [Dimir Signet](https://web.archive.org/web/20060313000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDimir%5D+%5BSignet%5D) 
-
-##### Enchantment (1)
-
-1 [Dream Leash](https://web.archive.org/web/20060313000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDream%5D+%5BLeash%5D) 
-
-##### Land (24)
-
-11 [Island](https://web.archive.org/web/20060313000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 10 [Swamp](https://web.archive.org/web/20060313000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 2 [Dimir Aqueduct](https://web.archive.org/web/20060313000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDimir%5D+%5BAqueduct%5D) 1 [Duskmantle, House of Shadow](https://web.archive.org/web/20060313000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDuskmantle,%5D+%5BHouse%5D+%5Bof%5D+%5BShadow%5D) 
-
-60 Cards 
-
-##### Blue (12)
-
-2 [Lore Broker](https://web.archive.org/web/20060313000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLore%5D+%5BBroker%5D) 3 [Vedalken Entrancer](https://web.archive.org/web/20060313000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVedalken%5D+%5BEntrancer%5D) 2 [Wizened Snitches](https://web.archive.org/web/20060313000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWizened%5D+%5BSnitches%5D) 2 [Belltower Sphinx](https://web.archive.org/web/20060313000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBelltower%5D+%5BSphinx%5D) 2 [Induce Paranoia](https://web.archive.org/web/20060313000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInduce%5D+%5BParanoia%5D) 1 [Dream Leash](https://web.archive.org/web/20060313000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDream%5D+%5BLeash%5D) 
-
-##### Black (10)
-
-2 [Dimir House Guard](https://web.archive.org/web/20060313000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDimir%5D+%5BHouse%5D+%5BGuard%5D) 1 [Mausoleum Turnkey](https://web.archive.org/web/20060313000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMausoleum%5D+%5BTurnkey%5D) 2 [Sewerdreg](https://web.archive.org/web/20060313000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSewerdreg%5D) 2 [Last Gasp](https://web.archive.org/web/20060313000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLast%5D+%5BGasp%5D) 1 [Ribbons of Night](https://web.archive.org/web/20060313000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRibbons%5D+%5Bof%5D+%5BNight%5D) 2 [Disembowel](https://web.archive.org/web/20060313000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDisembowel%5D) 
-
-##### Multi colored (13)
-
-2 [Dimir Infiltrator](https://web.archive.org/web/20060313000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDimir%5D+%5BInfiltrator%5D) 1 [Szadek, Lord of Secrets](https://web.archive.org/web/20060313000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSzadek,%5D+%5BLord%5D+%5Bof%5D+%5BSecrets%5D) 3 [Lurking Informant](https://web.archive.org/web/20060313000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLurking%5D+%5BInformant%5D) 1 [Dimir Guildmage](https://web.archive.org/web/20060313000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDimir%5D+%5BGuildmage%5D) 3 [Consult the Necrosages](https://web.archive.org/web/20060313000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BConsult%5D+%5Bthe%5D+%5BNecrosages%5D) 1 [Clutch of the Undercity](https://web.archive.org/web/20060313000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BClutch%5D+%5Bof%5D+%5Bthe%5D+%5BUndercity%5D) 2 [Psychic Drain](https://web.archive.org/web/20060313000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPsychic%5D+%5BDrain%5D) 
-
-##### Colorless (25)
-
-11 [Island](https://web.archive.org/web/20060313000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 10 [Swamp](https://web.archive.org/web/20060313000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 2 [Dimir Aqueduct](https://web.archive.org/web/20060313000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDimir%5D+%5BAqueduct%5D) 1 [Duskmantle, House of Shadow](https://web.archive.org/web/20060313000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDuskmantle,%5D+%5BHouse%5D+%5Bof%5D+%5BShadow%5D) 1 [Dimir Signet](https://web.archive.org/web/20060313000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDimir%5D+%5BSignet%5D) 
-
-60 Cards 
-
-##### 1 (2)
-
-2 [Disembowel](https://web.archive.org/web/20060313000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDisembowel%5D) 
-
-##### 2 (13)
-
-2 [Lore Broker](https://web.archive.org/web/20060313000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLore%5D+%5BBroker%5D) 2 [Dimir Infiltrator](https://web.archive.org/web/20060313000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDimir%5D+%5BInfiltrator%5D) 3 [Lurking Informant](https://web.archive.org/web/20060313000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLurking%5D+%5BInformant%5D) 1 [Dimir Guildmage](https://web.archive.org/web/20060313000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDimir%5D+%5BGuildmage%5D) 2 [Last Gasp](https://web.archive.org/web/20060313000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLast%5D+%5BGasp%5D) 2 [Psychic Drain](https://web.archive.org/web/20060313000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPsychic%5D+%5BDrain%5D) 1 [Dimir Signet](https://web.archive.org/web/20060313000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDimir%5D+%5BSignet%5D) 
-
-##### 3 (3)
-
-3 [Consult the Necrosages](https://web.archive.org/web/20060313000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BConsult%5D+%5Bthe%5D+%5BNecrosages%5D) 
-
-##### 4 (11)
-
-3 [Vedalken Entrancer](https://web.archive.org/web/20060313000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVedalken%5D+%5BEntrancer%5D) 2 [Wizened Snitches](https://web.archive.org/web/20060313000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWizened%5D+%5BSnitches%5D) 2 [Dimir House Guard](https://web.archive.org/web/20060313000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDimir%5D+%5BHouse%5D+%5BGuard%5D) 1 [Mausoleum Turnkey](https://web.archive.org/web/20060313000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMausoleum%5D+%5BTurnkey%5D) 2 [Induce Paranoia](https://web.archive.org/web/20060313000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInduce%5D+%5BParanoia%5D) 1 [Clutch of the Undercity](https://web.archive.org/web/20060313000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BClutch%5D+%5Bof%5D+%5Bthe%5D+%5BUndercity%5D) 
-
-##### 5 (6)
-
-2 [Belltower Sphinx](https://web.archive.org/web/20060313000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBelltower%5D+%5BSphinx%5D) 2 [Sewerdreg](https://web.archive.org/web/20060313000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSewerdreg%5D) 1 [Dream Leash](https://web.archive.org/web/20060313000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDream%5D+%5BLeash%5D) 1 [Ribbons of Night](https://web.archive.org/web/20060313000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRibbons%5D+%5Bof%5D+%5BNight%5D) 
-
-##### 7 (1)
-
-1 [Szadek, Lord of Secrets](https://web.archive.org/web/20060313000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSzadek,%5D+%5BLord%5D+%5Bof%5D+%5BSecrets%5D) 
-
-36 Cards 
-
-##### Common (43)
-
-11 [Island](https://web.archive.org/web/20060313000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 10 [Swamp](https://web.archive.org/web/20060313000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 3 [Vedalken Entrancer](https://web.archive.org/web/20060313000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVedalken%5D+%5BEntrancer%5D) 2 [Dimir House Guard](https://web.archive.org/web/20060313000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDimir%5D+%5BHouse%5D+%5BGuard%5D) 2 [Sewerdreg](https://web.archive.org/web/20060313000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSewerdreg%5D) 2 [Dimir Infiltrator](https://web.archive.org/web/20060313000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDimir%5D+%5BInfiltrator%5D) 3 [Lurking Informant](https://web.archive.org/web/20060313000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLurking%5D+%5BInformant%5D) 2 [Induce Paranoia](https://web.archive.org/web/20060313000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInduce%5D+%5BParanoia%5D) 2 [Last Gasp](https://web.archive.org/web/20060313000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLast%5D+%5BGasp%5D) 2 [Disembowel](https://web.archive.org/web/20060313000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDisembowel%5D) 3 [Consult the Necrosages](https://web.archive.org/web/20060313000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BConsult%5D+%5Bthe%5D+%5BNecrosages%5D) 1 [Dimir Signet](https://web.archive.org/web/20060313000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDimir%5D+%5BSignet%5D) 
-
-##### Uncommon (15)
-
-2 [Dimir Aqueduct](https://web.archive.org/web/20060313000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDimir%5D+%5BAqueduct%5D) 1 [Duskmantle, House of Shadow](https://web.archive.org/web/20060313000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDuskmantle,%5D+%5BHouse%5D+%5Bof%5D+%5BShadow%5D) 2 [Lore Broker](https://web.archive.org/web/20060313000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLore%5D+%5BBroker%5D) 2 [Wizened Snitches](https://web.archive.org/web/20060313000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWizened%5D+%5BSnitches%5D) 2 [Belltower Sphinx](https://web.archive.org/web/20060313000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBelltower%5D+%5BSphinx%5D) 1 [Mausoleum Turnkey](https://web.archive.org/web/20060313000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMausoleum%5D+%5BTurnkey%5D) 1 [Dimir Guildmage](https://web.archive.org/web/20060313000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDimir%5D+%5BGuildmage%5D) 1 [Ribbons of Night](https://web.archive.org/web/20060313000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRibbons%5D+%5Bof%5D+%5BNight%5D) 1 [Clutch of the Undercity](https://web.archive.org/web/20060313000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BClutch%5D+%5Bof%5D+%5Bthe%5D+%5BUndercity%5D) 2 [Psychic Drain](https://web.archive.org/web/20060313000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPsychic%5D+%5BDrain%5D) 
-
-##### Rare (2)
-
-1 [Szadek, Lord of Secrets](https://web.archive.org/web/20060313000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSzadek,%5D+%5BLord%5D+%5Bof%5D+%5BSecrets%5D) 1 [Dream Leash](https://web.archive.org/web/20060313000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDream%5D+%5BLeash%5D) 
-
-60 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-
-[Deal Another Hand](https://web.archive.org/web/20060313000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Wizened+Snitches)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Consult+the+Necrosages)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Duskmantle%2C+House+of+Shadow)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Lore+Broker)
-
-a:24:{i:0;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"11";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Island";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"10";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:5:"Swamp";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Dimir Aqueduct";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:27:"Duskmantle, House of Shadow";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Lore Broker";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Vedalken Entrancer";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Wizened Snitches";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Belltower Sphinx";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Dimir House Guard";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Mausoleum Turnkey";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Sewerdreg";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Dimir Infiltrator";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:23:"Szadek, Lord of Secrets";s:22:"field\_card\_image\_front";a:0:{}}}i:13;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Lurking Informant";s:22:"field\_card\_image\_front";a:0:{}}}i:14;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Dimir Guildmage";s:22:"field\_card\_image\_front";a:0:{}}}i:15;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Induce Paranoia";s:22:"field\_card\_image\_front";a:0:{}}}i:16;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Dream Leash";s:22:"field\_card\_image\_front";a:0:{}}}i:17;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Last Gasp";s:22:"field\_card\_image\_front";a:0:{}}}i:18;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Ribbons of Night";s:22:"field\_card\_image\_front";a:0:{}}}i:19;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Disembowel";s:22:"field\_card\_image\_front";a:0:{}}}i:20;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:22:"Consult the Necrosages";s:22:"field\_card\_image\_front";a:0:{}}}i:21;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:23:"Clutch of the Undercity";s:22:"field\_card\_image\_front";a:0:{}}}i:22;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Psychic Drain";s:22:"field\_card\_image\_front";a:0:{}}}i:23;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Dimir Signet";s:22:"field\_card\_image\_front";a:0:{}}}} 
+<section class="archive-deck" data-deck id="dimir_intrigues">
+<h2>Dimir Intrigues</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (21)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLore%5D+%5BBroker%5D">Lore Broker</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVedalken%5D+%5BEntrancer%5D">Vedalken Entrancer</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWizened%5D+%5BSnitches%5D">Wizened Snitches</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBelltower%5D+%5BSphinx%5D">Belltower Sphinx</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDimir%5D+%5BHouse%5D+%5BGuard%5D">Dimir House Guard</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMausoleum%5D+%5BTurnkey%5D">Mausoleum Turnkey</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSewerdreg%5D">Sewerdreg</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDimir%5D+%5BInfiltrator%5D">Dimir Infiltrator</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSzadek,%5D+%5BLord%5D+%5Bof%5D+%5BSecrets%5D">Szadek, Lord of Secrets</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLurking%5D+%5BInformant%5D">Lurking Informant</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDimir%5D+%5BGuildmage%5D">Dimir Guildmage</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (6)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRibbons%5D+%5Bof%5D+%5BNight%5D">Ribbons of Night</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BConsult%5D+%5Bthe%5D+%5BNecrosages%5D">Consult the Necrosages</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPsychic%5D+%5BDrain%5D">Psychic Drain</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (7)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInduce%5D+%5BParanoia%5D">Induce Paranoia</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLast%5D+%5BGasp%5D">Last Gasp</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDisembowel%5D">Disembowel</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BClutch%5D+%5Bof%5D+%5Bthe%5D+%5BUndercity%5D">Clutch of the Undercity</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (1)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDimir%5D+%5BSignet%5D">Dimir Signet</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (1)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDream%5D+%5BLeash%5D">Dream Leash</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (24)</h4>
+<ul>
+<li data-quantity="11"><span class="archive-deck-quantity">11</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D">Island</a></li>
+<li data-quantity="10"><span class="archive-deck-quantity">10</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D">Swamp</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDimir%5D+%5BAqueduct%5D">Dimir Aqueduct</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDuskmantle,%5D+%5BHouse%5D+%5Bof%5D+%5BShadow%5D">Duskmantle, House of Shadow</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 So what's going on here? Let's break it down:
 
@@ -706,105 +624,65 @@ But wait, we have four “karoos” (the common *Ravnica* multicolor lands). It'
 
 Mix this all together and here's our deck:
 
-#### Gizmometry Intrigues
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (12)
-
-2 [Izzet Chronarch](https://web.archive.org/web/20060313000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIzzet%5D+%5BChronarch%5D) 3 [Lurking Informant](https://web.archive.org/web/20060313000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLurking%5D+%5BInformant%5D) 1 [Gelectrode](https://web.archive.org/web/20060313000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGelectrode%5D) 1 [Izzet Guildmage](https://web.archive.org/web/20060313000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIzzet%5D+%5BGuildmage%5D) 3 [Vedalken Entrancer](https://web.archive.org/web/20060313000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVedalken%5D+%5BEntrancer%5D) 2 [Wee Dragonauts](https://web.archive.org/web/20060313000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWee%5D+%5BDragonauts%5D) 
-
-##### Sorcery (9)
-
-3 [Consult the Necrosages](https://web.archive.org/web/20060313000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BConsult%5D+%5Bthe%5D+%5BNecrosages%5D) 2 [Psychic Drain](https://web.archive.org/web/20060313000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPsychic%5D+%5BDrain%5D) 1 [Ribbons of Night](https://web.archive.org/web/20060313000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRibbons%5D+%5Bof%5D+%5BNight%5D) 3 [Train of Thought](https://web.archive.org/web/20060313000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTrain%5D+%5Bof%5D+%5BThought%5D) 
-
-##### Instant (14)
-
-1 [Convolute](https://web.archive.org/web/20060313000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BConvolute%5D) 2 [Disembowel](https://web.archive.org/web/20060313000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDisembowel%5D) 1 [Electrolyze](https://web.archive.org/web/20060313000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElectrolyze%5D) 2 [Frazzle](https://web.archive.org/web/20060313000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFrazzle%5D) 2 [Induce Paranoia](https://web.archive.org/web/20060313000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInduce%5D+%5BParanoia%5D) 2 [Last Gasp](https://web.archive.org/web/20060313000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLast%5D+%5BGasp%5D) 2 [Peel from Reality](https://web.archive.org/web/20060313000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPeel%5D+%5Bfrom%5D+%5BReality%5D) 2 [Telling Time](https://web.archive.org/web/20060313000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTelling%5D+%5BTime%5D) 
-
-##### Artifact (1)
-
-1 [Dimir Signet](https://web.archive.org/web/20060313000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDimir%5D+%5BSignet%5D) 
-
-##### Land (24)
-
-2 [Dimir Aqueduct](https://web.archive.org/web/20060313000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDimir%5D+%5BAqueduct%5D) 11 [Island](https://web.archive.org/web/20060313000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 2 [Izzet Boilerworks](https://web.archive.org/web/20060313000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIzzet%5D+%5BBoilerworks%5D) 5 [Swamp](https://web.archive.org/web/20060313000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 4 [Mountain](https://web.archive.org/web/20060313000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 
-
-60 Cards 
-
-##### Blue (15)
-
-3 [Vedalken Entrancer](https://web.archive.org/web/20060313000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVedalken%5D+%5BEntrancer%5D) 1 [Convolute](https://web.archive.org/web/20060313000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BConvolute%5D) 2 [Frazzle](https://web.archive.org/web/20060313000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFrazzle%5D) 2 [Induce Paranoia](https://web.archive.org/web/20060313000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInduce%5D+%5BParanoia%5D) 2 [Peel from Reality](https://web.archive.org/web/20060313000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPeel%5D+%5Bfrom%5D+%5BReality%5D) 2 [Telling Time](https://web.archive.org/web/20060313000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTelling%5D+%5BTime%5D) 3 [Train of Thought](https://web.archive.org/web/20060313000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTrain%5D+%5Bof%5D+%5BThought%5D) 
-
-##### Black (5)
-
-2 [Disembowel](https://web.archive.org/web/20060313000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDisembowel%5D) 2 [Last Gasp](https://web.archive.org/web/20060313000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLast%5D+%5BGasp%5D) 1 [Ribbons of Night](https://web.archive.org/web/20060313000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRibbons%5D+%5Bof%5D+%5BNight%5D) 
-
-##### Multi colored (15)
-
-2 [Izzet Chronarch](https://web.archive.org/web/20060313000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIzzet%5D+%5BChronarch%5D) 3 [Lurking Informant](https://web.archive.org/web/20060313000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLurking%5D+%5BInformant%5D) 1 [Gelectrode](https://web.archive.org/web/20060313000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGelectrode%5D) 1 [Izzet Guildmage](https://web.archive.org/web/20060313000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIzzet%5D+%5BGuildmage%5D) 2 [Wee Dragonauts](https://web.archive.org/web/20060313000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWee%5D+%5BDragonauts%5D) 3 [Consult the Necrosages](https://web.archive.org/web/20060313000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BConsult%5D+%5Bthe%5D+%5BNecrosages%5D) 1 [Electrolyze](https://web.archive.org/web/20060313000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElectrolyze%5D) 2 [Psychic Drain](https://web.archive.org/web/20060313000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPsychic%5D+%5BDrain%5D) 
-
-##### Colorless (25)
-
-2 [Dimir Aqueduct](https://web.archive.org/web/20060313000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDimir%5D+%5BAqueduct%5D) 11 [Island](https://web.archive.org/web/20060313000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 2 [Izzet Boilerworks](https://web.archive.org/web/20060313000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIzzet%5D+%5BBoilerworks%5D) 5 [Swamp](https://web.archive.org/web/20060313000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 4 [Mountain](https://web.archive.org/web/20060313000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 1 [Dimir Signet](https://web.archive.org/web/20060313000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDimir%5D+%5BSignet%5D) 
-
-60 Cards 
-
-##### 1 (2)
-
-2 [Disembowel](https://web.archive.org/web/20060313000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDisembowel%5D) 
-
-##### 2 (16)
-
-3 [Lurking Informant](https://web.archive.org/web/20060313000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLurking%5D+%5BInformant%5D) 1 [Izzet Guildmage](https://web.archive.org/web/20060313000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIzzet%5D+%5BGuildmage%5D) 1 [Dimir Signet](https://web.archive.org/web/20060313000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDimir%5D+%5BSignet%5D) 2 [Last Gasp](https://web.archive.org/web/20060313000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLast%5D+%5BGasp%5D) 2 [Peel from Reality](https://web.archive.org/web/20060313000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPeel%5D+%5Bfrom%5D+%5BReality%5D) 2 [Psychic Drain](https://web.archive.org/web/20060313000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPsychic%5D+%5BDrain%5D) 2 [Telling Time](https://web.archive.org/web/20060313000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTelling%5D+%5BTime%5D) 3 [Train of Thought](https://web.archive.org/web/20060313000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTrain%5D+%5Bof%5D+%5BThought%5D) 
-
-##### 3 (8)
-
-1 [Gelectrode](https://web.archive.org/web/20060313000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGelectrode%5D) 2 [Wee Dragonauts](https://web.archive.org/web/20060313000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWee%5D+%5BDragonauts%5D) 3 [Consult the Necrosages](https://web.archive.org/web/20060313000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BConsult%5D+%5Bthe%5D+%5BNecrosages%5D) 1 [Convolute](https://web.archive.org/web/20060313000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BConvolute%5D) 1 [Electrolyze](https://web.archive.org/web/20060313000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElectrolyze%5D) 
-
-##### 4 (7)
-
-3 [Vedalken Entrancer](https://web.archive.org/web/20060313000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVedalken%5D+%5BEntrancer%5D) 2 [Frazzle](https://web.archive.org/web/20060313000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFrazzle%5D) 2 [Induce Paranoia](https://web.archive.org/web/20060313000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInduce%5D+%5BParanoia%5D) 
-
-##### 5 (3)
-
-2 [Izzet Chronarch](https://web.archive.org/web/20060313000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIzzet%5D+%5BChronarch%5D) 1 [Ribbons of Night](https://web.archive.org/web/20060313000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRibbons%5D+%5Bof%5D+%5BNight%5D) 
-
-36 Cards 
-
-##### Common (46)
-
-11 [Island](https://web.archive.org/web/20060313000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 5 [Swamp](https://web.archive.org/web/20060313000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 4 [Mountain](https://web.archive.org/web/20060313000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 2 [Izzet Chronarch](https://web.archive.org/web/20060313000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIzzet%5D+%5BChronarch%5D) 3 [Lurking Informant](https://web.archive.org/web/20060313000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLurking%5D+%5BInformant%5D) 3 [Vedalken Entrancer](https://web.archive.org/web/20060313000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVedalken%5D+%5BEntrancer%5D) 3 [Consult the Necrosages](https://web.archive.org/web/20060313000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BConsult%5D+%5Bthe%5D+%5BNecrosages%5D) 1 [Convolute](https://web.archive.org/web/20060313000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BConvolute%5D) 1 [Dimir Signet](https://web.archive.org/web/20060313000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDimir%5D+%5BSignet%5D) 2 [Disembowel](https://web.archive.org/web/20060313000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDisembowel%5D) 2 [Induce Paranoia](https://web.archive.org/web/20060313000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInduce%5D+%5BParanoia%5D) 2 [Last Gasp](https://web.archive.org/web/20060313000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLast%5D+%5BGasp%5D) 2 [Peel from Reality](https://web.archive.org/web/20060313000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPeel%5D+%5Bfrom%5D+%5BReality%5D) 2 [Telling Time](https://web.archive.org/web/20060313000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTelling%5D+%5BTime%5D) 3 [Train of Thought](https://web.archive.org/web/20060313000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTrain%5D+%5Bof%5D+%5BThought%5D) 
-
-##### Uncommon (13)
-
-2 [Dimir Aqueduct](https://web.archive.org/web/20060313000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDimir%5D+%5BAqueduct%5D) 2 [Izzet Boilerworks](https://web.archive.org/web/20060313000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIzzet%5D+%5BBoilerworks%5D) 1 [Gelectrode](https://web.archive.org/web/20060313000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGelectrode%5D) 1 [Izzet Guildmage](https://web.archive.org/web/20060313000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIzzet%5D+%5BGuildmage%5D) 2 [Wee Dragonauts](https://web.archive.org/web/20060313000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWee%5D+%5BDragonauts%5D) 2 [Frazzle](https://web.archive.org/web/20060313000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFrazzle%5D) 2 [Psychic Drain](https://web.archive.org/web/20060313000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPsychic%5D+%5BDrain%5D) 1 [Ribbons of Night](https://web.archive.org/web/20060313000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRibbons%5D+%5Bof%5D+%5BNight%5D) 
-
-##### Rare (1)
-
-1 [Electrolyze](https://web.archive.org/web/20060313000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElectrolyze%5D) 
-
-60 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Dimir+Aqueduct)
-
-[Deal Another Hand](https://web.archive.org/web/20060313000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Lurking+Informant)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Telling+Time)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Disembowel)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-
-a:24:{i:0;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Dimir Aqueduct";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"11";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Island";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Izzet Boilerworks";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"5";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:5:"Swamp";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Mountain";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Izzet Chronarch";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Lurking Informant";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Gelectrode";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Izzet Guildmage";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Vedalken Entrancer";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Wee Dragonauts";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:22:"Consult the Necrosages";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Convolute";s:22:"field\_card\_image\_front";a:0:{}}}i:13;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Dimir Signet";s:22:"field\_card\_image\_front";a:0:{}}}i:14;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Disembowel";s:22:"field\_card\_image\_front";a:0:{}}}i:15;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Electrolyze";s:22:"field\_card\_image\_front";a:0:{}}}i:16;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:7:"Frazzle";s:22:"field\_card\_image\_front";a:0:{}}}i:17;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Induce Paranoia";s:22:"field\_card\_image\_front";a:0:{}}}i:18;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Last Gasp";s:22:"field\_card\_image\_front";a:0:{}}}i:19;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Peel from Reality";s:22:"field\_card\_image\_front";a:0:{}}}i:20;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Psychic Drain";s:22:"field\_card\_image\_front";a:0:{}}}i:21;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Ribbons of Night";s:22:"field\_card\_image\_front";a:0:{}}}i:22;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Telling Time";s:22:"field\_card\_image\_front";a:0:{}}}i:23;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Train of Thought";s:22:"field\_card\_image\_front";a:0:{}}}} 
+<section class="archive-deck" data-deck id="gizmometry_intrigues">
+<h2>Gizmometry Intrigues</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (12)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIzzet%5D+%5BChronarch%5D">Izzet Chronarch</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLurking%5D+%5BInformant%5D">Lurking Informant</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGelectrode%5D">Gelectrode</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIzzet%5D+%5BGuildmage%5D">Izzet Guildmage</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVedalken%5D+%5BEntrancer%5D">Vedalken Entrancer</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWee%5D+%5BDragonauts%5D">Wee Dragonauts</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (9)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BConsult%5D+%5Bthe%5D+%5BNecrosages%5D">Consult the Necrosages</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPsychic%5D+%5BDrain%5D">Psychic Drain</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRibbons%5D+%5Bof%5D+%5BNight%5D">Ribbons of Night</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTrain%5D+%5Bof%5D+%5BThought%5D">Train of Thought</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (14)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BConvolute%5D">Convolute</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDisembowel%5D">Disembowel</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElectrolyze%5D">Electrolyze</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFrazzle%5D">Frazzle</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInduce%5D+%5BParanoia%5D">Induce Paranoia</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLast%5D+%5BGasp%5D">Last Gasp</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPeel%5D+%5Bfrom%5D+%5BReality%5D">Peel from Reality</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTelling%5D+%5BTime%5D">Telling Time</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (1)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDimir%5D+%5BSignet%5D">Dimir Signet</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (24)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDimir%5D+%5BAqueduct%5D">Dimir Aqueduct</a></li>
+<li data-quantity="11"><span class="archive-deck-quantity">11</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D">Island</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIzzet%5D+%5BBoilerworks%5D">Izzet Boilerworks</a></li>
+<li data-quantity="5"><span class="archive-deck-quantity">5</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D">Swamp</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D">Mountain</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 ### If You Build It…
 

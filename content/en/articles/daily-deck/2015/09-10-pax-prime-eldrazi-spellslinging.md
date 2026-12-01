@@ -79,123 +79,60 @@ I knew that I had to include some Eldrazi creatures that had annihilator because
 
 Finally, we had to include a few surprises in the deck. We added one copy each of Kozilek's Channeler and Eldrazi Devastator from *Battle for Zendikar* so our players could see some sweet new spoiler cards. It was pretty fun to cast these and see the look on my opponent's face when he realized what set it was from!
 
-#### PAX Prime Eldrazi
-
-##### 
-
- ![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (17)
-
-1 [Ulamog, the Infinite Gyre](https://web.archive.org/web/20150910000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUlamog,%5D+%5Bthe%5D+%5BInfinite%5D+%5BGyre%5D) 1 [Eldrazi Devastator](https://web.archive.org/web/20150910000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEldrazi%5D+%5BDevastator%5D) 2 [Broodwarden](https://web.archive.org/web/20150910000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBroodwarden%5D) 3 [Kozilek's Predator](https://web.archive.org/web/20150910000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKozilek%5D+%5BPredator%5D) 4 [Nest Invader](https://web.archive.org/web/20150910000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNest%5D+%5BInvader%5D) 1 [Artisan of Kozilek](https://web.archive.org/web/20150910000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArtisan%5D+%5Bof%5D+%5BKozilek%5D) 3 [Ulamog's Crusher](https://web.archive.org/web/20150910000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUlamog%5D+%5BCrusher%5D) 1 [Kozilek's Channeler](https://web.archive.org/web/20150910000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKozilek%5D+%5BChanneler%5D) 1 [Pawn of Ulamog](https://web.archive.org/web/20150910000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPawn%5D+%5Bof%5D+%5BUlamog%5D) 
-
-##### Sorcery (7)
-
-2 [Corpsehatch](https://web.archive.org/web/20150910000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCorpsehatch%5D) 4 [Growth Spasm](https://web.archive.org/web/20150910000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrowth%5D+%5BSpasm%5D) 1 [All Is Dust](https://web.archive.org/web/20150910000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAll%5D+%5BIs%5D+%5BDust%5D) 
-
-##### Instant (8)
-
-3 [Disfigure](https://web.archive.org/web/20150910000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDisfigure%5D) 2 [Induce Despair](https://web.archive.org/web/20150910000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInduce%5D+%5BDespair%5D) 3 [Smother](https://web.archive.org/web/20150910000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSmother%5D) 
-
-##### Artifact (2)
-
-2 [Dreamstone Hedron](https://web.archive.org/web/20150910000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDreamstone%5D+%5BHedron%5D) 
-
-##### Land (26)
-
-4 [Eldrazi Temple](https://web.archive.org/web/20150910000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEldrazi%5D+%5BTemple%5D) 12 [Forest](https://web.archive.org/web/20150910000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 10 [Swamp](https://web.archive.org/web/20150910000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 
-
-60 Cards 
-
-##### Black (11)
-
-2 [Corpsehatch](https://web.archive.org/web/20150910000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCorpsehatch%5D) 3 [Disfigure](https://web.archive.org/web/20150910000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDisfigure%5D) 2 [Induce Despair](https://web.archive.org/web/20150910000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInduce%5D+%5BDespair%5D) 3 [Smother](https://web.archive.org/web/20150910000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSmother%5D) 1 [Pawn of Ulamog](https://web.archive.org/web/20150910000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPawn%5D+%5Bof%5D+%5BUlamog%5D) 
-
-##### Green (13)
-
-2 [Broodwarden](https://web.archive.org/web/20150910000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBroodwarden%5D) 3 [Kozilek's Predator](https://web.archive.org/web/20150910000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKozilek%5D+%5BPredator%5D) 4 [Nest Invader](https://web.archive.org/web/20150910000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNest%5D+%5BInvader%5D) 4 [Growth Spasm](https://web.archive.org/web/20150910000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrowth%5D+%5BSpasm%5D) 
-
-##### Colorless (36)
-
-1 [Ulamog, the Infinite Gyre](https://web.archive.org/web/20150910000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUlamog,%5D+%5Bthe%5D+%5BInfinite%5D+%5BGyre%5D) 1 [Eldrazi Devastator](https://web.archive.org/web/20150910000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEldrazi%5D+%5BDevastator%5D) 1 [Artisan of Kozilek](https://web.archive.org/web/20150910000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArtisan%5D+%5Bof%5D+%5BKozilek%5D) 3 [Ulamog's Crusher](https://web.archive.org/web/20150910000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUlamog%5D+%5BCrusher%5D) 2 [Dreamstone Hedron](https://web.archive.org/web/20150910000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDreamstone%5D+%5BHedron%5D) 1 [All Is Dust](https://web.archive.org/web/20150910000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAll%5D+%5BIs%5D+%5BDust%5D) 1 [Kozilek's Channeler](https://web.archive.org/web/20150910000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKozilek%5D+%5BChanneler%5D) 4 [Eldrazi Temple](https://web.archive.org/web/20150910000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEldrazi%5D+%5BTemple%5D) 12 [Forest](https://web.archive.org/web/20150910000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 10 [Swamp](https://web.archive.org/web/20150910000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 
-
-60 Cards 
-
-##### 1 (3)
-
-3 [Disfigure](https://web.archive.org/web/20150910000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDisfigure%5D) 
-
-##### 2 (7)
-
-4 [Nest Invader](https://web.archive.org/web/20150910000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNest%5D+%5BInvader%5D) 3 [Smother](https://web.archive.org/web/20150910000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSmother%5D) 
-
-##### 3 (7)
-
-4 [Growth Spasm](https://web.archive.org/web/20150910000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrowth%5D+%5BSpasm%5D) 2 [Induce Despair](https://web.archive.org/web/20150910000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInduce%5D+%5BDespair%5D) 1 [Pawn of Ulamog](https://web.archive.org/web/20150910000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPawn%5D+%5Bof%5D+%5BUlamog%5D) 
-
-##### 4 (3)
-
-3 [Kozilek's Predator](https://web.archive.org/web/20150910000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKozilek%5D+%5BPredator%5D) 
-
-##### 5 (5)
-
-2 [Broodwarden](https://web.archive.org/web/20150910000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBroodwarden%5D) 2 [Corpsehatch](https://web.archive.org/web/20150910000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCorpsehatch%5D) 1 [Kozilek's Channeler](https://web.archive.org/web/20150910000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKozilek%5D+%5BChanneler%5D) 
-
-##### 6 (2)
-
-2 [Dreamstone Hedron](https://web.archive.org/web/20150910000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDreamstone%5D+%5BHedron%5D) 
-
-##### 7 (1)
-
-1 [All Is Dust](https://web.archive.org/web/20150910000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAll%5D+%5BIs%5D+%5BDust%5D) 
-
-##### 8 (4)
-
-1 [Eldrazi Devastator](https://web.archive.org/web/20150910000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEldrazi%5D+%5BDevastator%5D) 3 [Ulamog's Crusher](https://web.archive.org/web/20150910000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUlamog%5D+%5BCrusher%5D) 
-
-##### 9 (1)
-
-1 [Artisan of Kozilek](https://web.archive.org/web/20150910000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArtisan%5D+%5Bof%5D+%5BKozilek%5D) 
-
-##### 11 (1)
-
-1 [Ulamog, the Infinite Gyre](https://web.archive.org/web/20150910000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUlamog,%5D+%5Bthe%5D+%5BInfinite%5D+%5BGyre%5D) 
-
-34 Cards 
-
-##### Common (43)
-
-1 [Eldrazi Devastator](https://web.archive.org/web/20150910000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEldrazi%5D+%5BDevastator%5D) 3 [Kozilek's Predator](https://web.archive.org/web/20150910000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKozilek%5D+%5BPredator%5D) 4 [Nest Invader](https://web.archive.org/web/20150910000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNest%5D+%5BInvader%5D) 3 [Ulamog's Crusher](https://web.archive.org/web/20150910000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUlamog%5D+%5BCrusher%5D) 4 [Growth Spasm](https://web.archive.org/web/20150910000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrowth%5D+%5BSpasm%5D) 3 [Disfigure](https://web.archive.org/web/20150910000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDisfigure%5D) 2 [Induce Despair](https://web.archive.org/web/20150910000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInduce%5D+%5BDespair%5D) 1 [Kozilek's Channeler](https://web.archive.org/web/20150910000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKozilek%5D+%5BChanneler%5D) 12 [Forest](https://web.archive.org/web/20150910000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 10 [Swamp](https://web.archive.org/web/20150910000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 
-
-##### Uncommon (15)
-
-2 [Broodwarden](https://web.archive.org/web/20150910000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBroodwarden%5D) 1 [Artisan of Kozilek](https://web.archive.org/web/20150910000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArtisan%5D+%5Bof%5D+%5BKozilek%5D) 2 [Corpsehatch](https://web.archive.org/web/20150910000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCorpsehatch%5D) 2 [Dreamstone Hedron](https://web.archive.org/web/20150910000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDreamstone%5D+%5BHedron%5D) 3 [Smother](https://web.archive.org/web/20150910000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSmother%5D) 1 [Pawn of Ulamog](https://web.archive.org/web/20150910000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPawn%5D+%5Bof%5D+%5BUlamog%5D) 4 [Eldrazi Temple](https://web.archive.org/web/20150910000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEldrazi%5D+%5BTemple%5D) 
-
-##### Rare (1)
-
-1 [All Is Dust](https://web.archive.org/web/20150910000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAll%5D+%5BIs%5D+%5BDust%5D) 
-
-##### Mythic (1)
-
-1 [Ulamog, the Infinite Gyre](https://web.archive.org/web/20150910000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUlamog,%5D+%5Bthe%5D+%5BInfinite%5D+%5BGyre%5D) 
-
-60 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Ulamog%2C+the+Infinite+Gyre)
-
-[Deal Another Hand](https://web.archive.org/web/20150910000000/http://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Induce+Despair)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Growth+Spasm)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Induce+Despair)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Kozilek%27s+Predator)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Eldrazi+Temple)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Broodwarden)
+<section class="archive-deck" data-deck id="pax_prime_eldrazi">
+<h2>PAX Prime Eldrazi</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (17)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUlamog,%5D+%5Bthe%5D+%5BInfinite%5D+%5BGyre%5D">Ulamog, the Infinite Gyre</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEldrazi%5D+%5BDevastator%5D">Eldrazi Devastator</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBroodwarden%5D">Broodwarden</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKozilek%5D+%5BPredator%5D">Kozilek's Predator</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNest%5D+%5BInvader%5D">Nest Invader</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArtisan%5D+%5Bof%5D+%5BKozilek%5D">Artisan of Kozilek</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUlamog%5D+%5BCrusher%5D">Ulamog's Crusher</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKozilek%5D+%5BChanneler%5D">Kozilek's Channeler</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPawn%5D+%5Bof%5D+%5BUlamog%5D">Pawn of Ulamog</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (7)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCorpsehatch%5D">Corpsehatch</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrowth%5D+%5BSpasm%5D">Growth Spasm</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAll%5D+%5BIs%5D+%5BDust%5D">All Is Dust</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (8)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDisfigure%5D">Disfigure</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInduce%5D+%5BDespair%5D">Induce Despair</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSmother%5D">Smother</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (2)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDreamstone%5D+%5BHedron%5D">Dreamstone Hedron</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (26)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEldrazi%5D+%5BTemple%5D">Eldrazi Temple</a></li>
+<li data-quantity="12"><span class="archive-deck-quantity">12</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D">Forest</a></li>
+<li data-quantity="10"><span class="archive-deck-quantity">10</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D">Swamp</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
  
 

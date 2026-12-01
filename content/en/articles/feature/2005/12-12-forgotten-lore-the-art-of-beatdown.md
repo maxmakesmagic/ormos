@@ -122,177 +122,100 @@ It's not always easy to decide which creatures are right for a deck. You want to
 
 The best way to illustrate these principles is to look at version of the two most successful aggressive decks: Deadguy Red and Suicide Black.
 
-#### Deadguy Red - Dave Price
-
-##### 
-
- ![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (23)
-
-4 [Ball Lightning](https://web.archive.org/web/20051212000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBall%5D+%5BLightning%5D) 4 [Fireslinger](https://web.archive.org/web/20051212000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFireslinger%5D) 4 [Ironclaw Orcs](https://web.archive.org/web/20051212000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIronclaw%5D+%5BOrcs%5D) 4 [Jackal Pup](https://web.archive.org/web/20051212000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJackal%5D+%5BPup%5D) 3 [Mogg Conscripts](https://web.archive.org/web/20051212000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMogg%5D+%5BConscripts%5D) 4 [Mogg Fanatic](https://web.archive.org/web/20051212000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMogg%5D+%5BFanatic%5D) 
-
-##### Instant (12)
-
-4 [Fireblast](https://web.archive.org/web/20051212000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFireblast%5D) 4 [Incinerate](https://web.archive.org/web/20051212000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIncinerate%5D) 4 [Shock](https://web.archive.org/web/20051212000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShock%5D) 
-
-##### Artifact (4)
-
-4 [Cursed Scroll](https://web.archive.org/web/20051212000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCursed%5D+%5BScroll%5D) 
-
-##### Land (21)
-
-17 [Mountain](https://web.archive.org/web/20051212000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 4 [Wasteland](https://web.archive.org/web/20051212000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWasteland%5D) 
-
-60 Cards 
-
-##### Red (35)
-
-4 [Ball Lightning](https://web.archive.org/web/20051212000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBall%5D+%5BLightning%5D) 4 [Fireslinger](https://web.archive.org/web/20051212000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFireslinger%5D) 4 [Ironclaw Orcs](https://web.archive.org/web/20051212000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIronclaw%5D+%5BOrcs%5D) 4 [Jackal Pup](https://web.archive.org/web/20051212000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJackal%5D+%5BPup%5D) 3 [Mogg Conscripts](https://web.archive.org/web/20051212000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMogg%5D+%5BConscripts%5D) 4 [Mogg Fanatic](https://web.archive.org/web/20051212000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMogg%5D+%5BFanatic%5D) 4 [Fireblast](https://web.archive.org/web/20051212000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFireblast%5D) 4 [Incinerate](https://web.archive.org/web/20051212000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIncinerate%5D) 4 [Shock](https://web.archive.org/web/20051212000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShock%5D) 
-
-##### Colorless (25)
-
-17 [Mountain](https://web.archive.org/web/20051212000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 4 [Wasteland](https://web.archive.org/web/20051212000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWasteland%5D) 4 [Cursed Scroll](https://web.archive.org/web/20051212000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCursed%5D+%5BScroll%5D) 
-
-60 Cards 
-
-##### 1 (19)
-
-4 [Jackal Pup](https://web.archive.org/web/20051212000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJackal%5D+%5BPup%5D) 3 [Mogg Conscripts](https://web.archive.org/web/20051212000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMogg%5D+%5BConscripts%5D) 4 [Mogg Fanatic](https://web.archive.org/web/20051212000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMogg%5D+%5BFanatic%5D) 4 [Shock](https://web.archive.org/web/20051212000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShock%5D) 4 [Cursed Scroll](https://web.archive.org/web/20051212000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCursed%5D+%5BScroll%5D) 
-
-##### 2 (12)
-
-4 [Fireslinger](https://web.archive.org/web/20051212000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFireslinger%5D) 4 [Ironclaw Orcs](https://web.archive.org/web/20051212000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIronclaw%5D+%5BOrcs%5D) 4 [Incinerate](https://web.archive.org/web/20051212000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIncinerate%5D) 
-
-##### 3 (4)
-
-4 [Ball Lightning](https://web.archive.org/web/20051212000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBall%5D+%5BLightning%5D) 
-
-##### 6 (4)
-
-4 [Fireblast](https://web.archive.org/web/20051212000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFireblast%5D) 
-
-39 Cards 
-
-##### Common (40)
-
-17 [Mountain](https://web.archive.org/web/20051212000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 4 [Fireslinger](https://web.archive.org/web/20051212000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFireslinger%5D) 4 [Ironclaw Orcs](https://web.archive.org/web/20051212000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIronclaw%5D+%5BOrcs%5D) 3 [Mogg Conscripts](https://web.archive.org/web/20051212000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMogg%5D+%5BConscripts%5D) 4 [Mogg Fanatic](https://web.archive.org/web/20051212000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMogg%5D+%5BFanatic%5D) 4 [Incinerate](https://web.archive.org/web/20051212000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIncinerate%5D) 4 [Shock](https://web.archive.org/web/20051212000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShock%5D) 
-
-##### Uncommon (8)
-
-4 [Jackal Pup](https://web.archive.org/web/20051212000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJackal%5D+%5BPup%5D) 4 [Fireblast](https://web.archive.org/web/20051212000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFireblast%5D) 
-
-##### Rare (4)
-
-4 [Ball Lightning](https://web.archive.org/web/20051212000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBall%5D+%5BLightning%5D) 
-
-##### Mythic (8)
-
-4 [Wasteland](https://web.archive.org/web/20051212000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWasteland%5D) 4 [Cursed Scroll](https://web.archive.org/web/20051212000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCursed%5D+%5BScroll%5D) 
-
-60 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-
-[Deal Another Hand](https://web.archive.org/web/20051212000000/http://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Ironclaw+Orcs)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Jackal+Pup)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mogg+Fanatic)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Incinerate)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Shock)
-
-a:12:{i:0;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"17";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Mountain";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Wasteland";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Ball Lightning";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Fireslinger";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Ironclaw Orcs";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Jackal Pup";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Mogg Conscripts";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Mogg Fanatic";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Fireblast";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Incinerate";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:5:"Shock";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Cursed Scroll";s:22:"field\_card\_image\_front";a:0:{}}}} 
+<section class="archive-deck" data-deck id="deadguy_red_-_dave_price">
+<h2>Deadguy Red - Dave Price</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (23)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBall%5D+%5BLightning%5D">Ball Lightning</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFireslinger%5D">Fireslinger</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIronclaw%5D+%5BOrcs%5D">Ironclaw Orcs</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJackal%5D+%5BPup%5D">Jackal Pup</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMogg%5D+%5BConscripts%5D">Mogg Conscripts</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMogg%5D+%5BFanatic%5D">Mogg Fanatic</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (12)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFireblast%5D">Fireblast</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIncinerate%5D">Incinerate</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShock%5D">Shock</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCursed%5D+%5BScroll%5D">Cursed Scroll</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (21)</h4>
+<ul>
+<li data-quantity="17"><span class="archive-deck-quantity">17</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D">Mountain</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWasteland%5D">Wasteland</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 While many different versions of mono-red can be successful, I made this deck for an environment in which I expect to see a number of other aggressive decks. As you can see, I decided to include 11 one-casting-cost creatures. With four [Jackal Pup](https://web.archive.org/web/20051212000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jackal+Pup)s, four [Mogg Fanatic](https://web.archive.org/web/20051212000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mogg+Fanatic)s, and three [Mogg Conscripts](https://web.archive.org/web/20051212000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mogg+Conscripts), there's a good chance I'll have a creature to cast on the first turn. The [Jackal Pup](https://web.archive.org/web/20051212000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jackal+Pup)s and [Mogg Conscripts](https://web.archive.org/web/20051212000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mogg+Conscripts) were selected for their high power-to-casting-cost ratio. The [Mogg Fanatic](https://web.archive.org/web/20051212000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mogg+Fanatic)s are also excellent one-casting-cost creatures, being 1/1 for one red mana, with the ability to remove blockers or do an extra point of damage.
 
 I also included eight two-casting-cost creatures in the deck. Generally I'll be able to play a two-casting-cost creature on the second turn, or perhaps one or more one-casting-cost creatures. Although [Mogg Flunkies](https://web.archive.org/web/20051212000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mogg+Flunkies) appears at first to be an efficient creature at 3/3 for ![](http://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless1.gif)![](http://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif), I've chosen not to include it because it's rarely effective against other red decks. Instead, there are four [Ironclaw Orcs](https://web.archive.org/web/20051212000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ironclaw+Orcs), which have a fair power-to-casting-cost ratio, and four [Fireslinger](https://web.archive.org/web/20051212000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fireslinger)s, which are extremely good creatures for removing annoying blockers and doing damage later in the game if a creature stalemate develops. Finally, there are four three-casting-cost: all [Ball Lightning](https://web.archive.org/web/20051212000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ball+Lightning)s—6/1 tramplers for ![](http://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif)![](http://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif)![](http://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/red.gif); these creatures can do a lot of damage. All of these creatures a supplemented by [Shock](https://web.archive.org/web/20051212000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shock) and [Incinerate](https://web.archive.org/web/20051212000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Incinerate), two of red's most efficient removal spells. I also included [Fireblast](https://web.archive.org/web/20051212000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fireblast) for a finishing blow, and [Cursed Scroll](https://web.archive.org/web/20051212000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cursed+Scroll) to help out in the late game (if it gets that far).
 
-#### Suicide Black - Dave Price
-
-##### 
-
- ![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (20)
-
-4 [Black Knight](https://web.archive.org/web/20051212000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlack%5D+%5BKnight%5D) 4 [Carnophage](https://web.archive.org/web/20051212000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCarnophage%5D) 4 [Dauthi Horror](https://web.archive.org/web/20051212000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDauthi%5D+%5BHorror%5D) 4 [Dauthi Slayer](https://web.archive.org/web/20051212000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDauthi%5D+%5BSlayer%5D) 4 [Erg Raiders](https://web.archive.org/web/20051212000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BErg%5D+%5BRaiders%5D) 
-
-##### Instant (4)
-
-4 [Dark Ritual](https://web.archive.org/web/20051212000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDark%5D+%5BRitual%5D) 
-
-##### Artifact (4)
-
-4 [Cursed Scroll](https://web.archive.org/web/20051212000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCursed%5D+%5BScroll%5D) 
-
-##### Enchantment (12)
-
-4 [Paralyze](https://web.archive.org/web/20051212000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BParalyze%5D) 4 [Sarcomancy](https://web.archive.org/web/20051212000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSarcomancy%5D) 4 [Unholy Strength](https://web.archive.org/web/20051212000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUnholy%5D+%5BStrength%5D) 
-
-##### Land (20)
-
-16 [Swamp](https://web.archive.org/web/20051212000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 4 [Wasteland](https://web.archive.org/web/20051212000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWasteland%5D) 
-
-60 Cards 
-
-##### Black (36)
-
-4 [Black Knight](https://web.archive.org/web/20051212000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlack%5D+%5BKnight%5D) 4 [Carnophage](https://web.archive.org/web/20051212000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCarnophage%5D) 4 [Dauthi Horror](https://web.archive.org/web/20051212000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDauthi%5D+%5BHorror%5D) 4 [Dauthi Slayer](https://web.archive.org/web/20051212000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDauthi%5D+%5BSlayer%5D) 4 [Erg Raiders](https://web.archive.org/web/20051212000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BErg%5D+%5BRaiders%5D) 4 [Dark Ritual](https://web.archive.org/web/20051212000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDark%5D+%5BRitual%5D) 4 [Paralyze](https://web.archive.org/web/20051212000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BParalyze%5D) 4 [Sarcomancy](https://web.archive.org/web/20051212000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSarcomancy%5D) 4 [Unholy Strength](https://web.archive.org/web/20051212000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUnholy%5D+%5BStrength%5D) 
-
-##### Colorless (24)
-
-16 [Swamp](https://web.archive.org/web/20051212000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 4 [Wasteland](https://web.archive.org/web/20051212000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWasteland%5D) 4 [Cursed Scroll](https://web.archive.org/web/20051212000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCursed%5D+%5BScroll%5D) 
-
-60 Cards 
-
-##### 1 (24)
-
-4 [Carnophage](https://web.archive.org/web/20051212000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCarnophage%5D) 4 [Dark Ritual](https://web.archive.org/web/20051212000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDark%5D+%5BRitual%5D) 4 [Paralyze](https://web.archive.org/web/20051212000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BParalyze%5D) 4 [Sarcomancy](https://web.archive.org/web/20051212000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSarcomancy%5D) 4 [Unholy Strength](https://web.archive.org/web/20051212000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUnholy%5D+%5BStrength%5D) 4 [Cursed Scroll](https://web.archive.org/web/20051212000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCursed%5D+%5BScroll%5D) 
-
-##### 2 (16)
-
-4 [Black Knight](https://web.archive.org/web/20051212000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlack%5D+%5BKnight%5D) 4 [Dauthi Horror](https://web.archive.org/web/20051212000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDauthi%5D+%5BHorror%5D) 4 [Dauthi Slayer](https://web.archive.org/web/20051212000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDauthi%5D+%5BSlayer%5D) 4 [Erg Raiders](https://web.archive.org/web/20051212000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BErg%5D+%5BRaiders%5D) 
-
-40 Cards 
-
-##### Common (40)
-
-16 [Swamp](https://web.archive.org/web/20051212000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 4 [Carnophage](https://web.archive.org/web/20051212000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCarnophage%5D) 4 [Dauthi Horror](https://web.archive.org/web/20051212000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDauthi%5D+%5BHorror%5D) 4 [Erg Raiders](https://web.archive.org/web/20051212000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BErg%5D+%5BRaiders%5D) 4 [Dark Ritual](https://web.archive.org/web/20051212000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDark%5D+%5BRitual%5D) 4 [Paralyze](https://web.archive.org/web/20051212000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BParalyze%5D) 4 [Unholy Strength](https://web.archive.org/web/20051212000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUnholy%5D+%5BStrength%5D) 
-
-##### Uncommon (12)
-
-4 [Black Knight](https://web.archive.org/web/20051212000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlack%5D+%5BKnight%5D) 4 [Dauthi Slayer](https://web.archive.org/web/20051212000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDauthi%5D+%5BSlayer%5D) 4 [Sarcomancy](https://web.archive.org/web/20051212000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSarcomancy%5D) 
-
-##### Mythic (8)
-
-4 [Wasteland](https://web.archive.org/web/20051212000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWasteland%5D) 4 [Cursed Scroll](https://web.archive.org/web/20051212000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCursed%5D+%5BScroll%5D) 
-
-60 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-
-[Deal Another Hand](https://web.archive.org/web/20051212000000/http://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Carnophage)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Erg+Raiders)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Dauthi+Slayer)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Sarcomancy)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Sarcomancy)
-
-a:12:{i:0;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"16";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:5:"Swamp";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Wasteland";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Black Knight";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Carnophage";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Dauthi Horror";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Dauthi Slayer";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Erg Raiders";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Dark Ritual";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Paralyze";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Sarcomancy";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Unholy Strength";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Cursed Scroll";s:22:"field\_card\_image\_front";a:0:{}}}} 
+<section class="archive-deck" data-deck id="suicide_black_-_dave_price">
+<h2>Suicide Black - Dave Price</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (20)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlack%5D+%5BKnight%5D">Black Knight</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCarnophage%5D">Carnophage</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDauthi%5D+%5BHorror%5D">Dauthi Horror</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDauthi%5D+%5BSlayer%5D">Dauthi Slayer</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BErg%5D+%5BRaiders%5D">Erg Raiders</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDark%5D+%5BRitual%5D">Dark Ritual</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCursed%5D+%5BScroll%5D">Cursed Scroll</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (12)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BParalyze%5D">Paralyze</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSarcomancy%5D">Sarcomancy</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUnholy%5D+%5BStrength%5D">Unholy Strength</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (20)</h4>
+<ul>
+<li data-quantity="16"><span class="archive-deck-quantity">16</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D">Swamp</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWasteland%5D">Wasteland</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 I included only eight one-casting-cost creatures in this Suicide Black deck because [Dark Ritual](https://web.archive.org/web/20051212000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dark+Ritual) allows me to cast more expensive creatures on the first turn. Both [Sarcomancy](https://web.archive.org/web/20051212000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sarcomancy) and [Carnophage](https://web.archive.org/web/20051212000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Carnophage) have a high power-to-casting-cost ratio, being 2/2 creatures for ![](http://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/black.gif). While they both have significant drawbacks, [Carnophage](https://web.archive.org/web/20051212000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Carnophage) reduces [Sarcomancy](https://web.archive.org/web/20051212000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sarcomancy)'s drawback because it's also a zombie. In addition to eight one-casting-cost creatures, all of which are two-power creatures for two mana (which is reasonably efficient). The [Dauthi Slayer](https://web.archive.org/web/20051212000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dauthi+Slayer) and [Dauthi Horror](https://web.archive.org/web/20051212000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dauthi+Horror) have shadow, which allows them to cruise through blockers, while [Black Knight](https://web.archive.org/web/20051212000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Black+Knight) and [Erg Raiders](https://web.archive.org/web/20051212000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Erg+Raiders) are top-of-the-line creatures that have appeared in aggressive black decks for ages.
 

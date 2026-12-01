@@ -163,83 +163,40 @@ Your opponent has a single 4/4 creature and five life. The opponent knows that t
 
 I asked folks for creatures that do something a little special when they do some combat damage. You people are nasty!
 
-#### Online Manifesto
-
-##### 
-
- ![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (36)
-
-4 [Jeskai Infiltrator](https://web.archive.org/web/20141230000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJeskai%5D+%5BInfiltrator%5D) 4 [Ninja of the Deep Hours](https://web.archive.org/web/20141230000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNinja%5D+%5Bof%5D+%5Bthe%5D+%5BDeep%5D+%5BHours%5D) 3 [Thada Adel, Acquisitor](https://web.archive.org/web/20141230000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThada%5D+%5BAdel,%5D+%5BAcquisitor%5D) 4 [Cephalid Constable](https://web.archive.org/web/20141230000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCephalid%5D+%5BConstable%5D) 4 [Marchesa's Infiltrator](https://web.archive.org/web/20141230000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMarchesa%5D+%5BInfiltrator%5D) 4 [Sphinx Ambassador](https://web.archive.org/web/20141230000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSphinx%5D+%5BAmbassador%5D) 4 [Kukemssa Pirates](https://web.archive.org/web/20141230000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKukemssa%5D+%5BPirates%5D) 4 [Solemn Simulacrum](https://web.archive.org/web/20141230000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSolemn%5D+%5BSimulacrum%5D) 1 [Silver Myr](https://web.archive.org/web/20141230000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSilver%5D+%5BMyr%5D) 4 [Apprentice Wizard](https://web.archive.org/web/20141230000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BApprentice%5D+%5BWizard%5D) 
-
-##### Land (24)
-
-4 [Halimar Depths](https://web.archive.org/web/20141230000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHalimar%5D+%5BDepths%5D) 4 [Moonring Island](https://web.archive.org/web/20141230000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMoonring%5D+%5BIsland%5D) 4 [Soaring Seacliff](https://web.archive.org/web/20141230000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoaring%5D+%5BSeacliff%5D) 12 [Island](https://web.archive.org/web/20141230000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 
-
-60 Cards 
-
-##### Blue (31)
-
-4 [Jeskai Infiltrator](https://web.archive.org/web/20141230000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJeskai%5D+%5BInfiltrator%5D) 4 [Ninja of the Deep Hours](https://web.archive.org/web/20141230000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNinja%5D+%5Bof%5D+%5Bthe%5D+%5BDeep%5D+%5BHours%5D) 3 [Thada Adel, Acquisitor](https://web.archive.org/web/20141230000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThada%5D+%5BAdel,%5D+%5BAcquisitor%5D) 4 [Cephalid Constable](https://web.archive.org/web/20141230000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCephalid%5D+%5BConstable%5D) 4 [Marchesa's Infiltrator](https://web.archive.org/web/20141230000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMarchesa%5D+%5BInfiltrator%5D) 4 [Sphinx Ambassador](https://web.archive.org/web/20141230000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSphinx%5D+%5BAmbassador%5D) 4 [Kukemssa Pirates](https://web.archive.org/web/20141230000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKukemssa%5D+%5BPirates%5D) 4 [Apprentice Wizard](https://web.archive.org/web/20141230000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BApprentice%5D+%5BWizard%5D) 
-
-##### Colorless (29)
-
-4 [Solemn Simulacrum](https://web.archive.org/web/20141230000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSolemn%5D+%5BSimulacrum%5D) 1 [Silver Myr](https://web.archive.org/web/20141230000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSilver%5D+%5BMyr%5D) 4 [Halimar Depths](https://web.archive.org/web/20141230000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHalimar%5D+%5BDepths%5D) 4 [Moonring Island](https://web.archive.org/web/20141230000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMoonring%5D+%5BIsland%5D) 4 [Soaring Seacliff](https://web.archive.org/web/20141230000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoaring%5D+%5BSeacliff%5D) 12 [Island](https://web.archive.org/web/20141230000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 
-
-60 Cards 
-
-##### 2 (1)
-
-1 [Silver Myr](https://web.archive.org/web/20141230000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSilver%5D+%5BMyr%5D) 
-
-##### 3 (19)
-
-4 [Jeskai Infiltrator](https://web.archive.org/web/20141230000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJeskai%5D+%5BInfiltrator%5D) 3 [Thada Adel, Acquisitor](https://web.archive.org/web/20141230000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThada%5D+%5BAdel,%5D+%5BAcquisitor%5D) 4 [Cephalid Constable](https://web.archive.org/web/20141230000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCephalid%5D+%5BConstable%5D) 4 [Marchesa's Infiltrator](https://web.archive.org/web/20141230000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMarchesa%5D+%5BInfiltrator%5D) 4 [Apprentice Wizard](https://web.archive.org/web/20141230000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BApprentice%5D+%5BWizard%5D) 
-
-##### 4 (12)
-
-4 [Ninja of the Deep Hours](https://web.archive.org/web/20141230000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNinja%5D+%5Bof%5D+%5Bthe%5D+%5BDeep%5D+%5BHours%5D) 4 [Kukemssa Pirates](https://web.archive.org/web/20141230000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKukemssa%5D+%5BPirates%5D) 4 [Solemn Simulacrum](https://web.archive.org/web/20141230000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSolemn%5D+%5BSimulacrum%5D) 
-
-##### 7 (4)
-
-4 [Sphinx Ambassador](https://web.archive.org/web/20141230000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSphinx%5D+%5BAmbassador%5D) 
-
-36 Cards 
-
-##### Common (29)
-
-4 [Ninja of the Deep Hours](https://web.archive.org/web/20141230000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNinja%5D+%5Bof%5D+%5Bthe%5D+%5BDeep%5D+%5BHours%5D) 1 [Silver Myr](https://web.archive.org/web/20141230000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSilver%5D+%5BMyr%5D) 4 [Apprentice Wizard](https://web.archive.org/web/20141230000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BApprentice%5D+%5BWizard%5D) 4 [Halimar Depths](https://web.archive.org/web/20141230000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHalimar%5D+%5BDepths%5D) 4 [Soaring Seacliff](https://web.archive.org/web/20141230000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoaring%5D+%5BSeacliff%5D) 12 [Island](https://web.archive.org/web/20141230000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 
-
-##### Uncommon (8)
-
-4 [Marchesa's Infiltrator](https://web.archive.org/web/20141230000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMarchesa%5D+%5BInfiltrator%5D) 4 [Moonring Island](https://web.archive.org/web/20141230000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMoonring%5D+%5BIsland%5D) 
-
-##### Rare (19)
-
-4 [Jeskai Infiltrator](https://web.archive.org/web/20141230000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJeskai%5D+%5BInfiltrator%5D) 3 [Thada Adel, Acquisitor](https://web.archive.org/web/20141230000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThada%5D+%5BAdel,%5D+%5BAcquisitor%5D) 4 [Cephalid Constable](https://web.archive.org/web/20141230000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCephalid%5D+%5BConstable%5D) 4 [Kukemssa Pirates](https://web.archive.org/web/20141230000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKukemssa%5D+%5BPirates%5D) 4 [Solemn Simulacrum](https://web.archive.org/web/20141230000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSolemn%5D+%5BSimulacrum%5D) 
-
-##### Mythic (4)
-
-4 [Sphinx Ambassador](https://web.archive.org/web/20141230000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSphinx%5D+%5BAmbassador%5D) 
-
-60 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Jeskai+Infiltrator)
-
-[Deal Another Hand](https://web.archive.org/web/20141230000000/http://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Moonring+Island)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Solemn+Simulacrum)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Halimar+Depths)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Thada+Adel%2C+Acquisitor)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Soaring+Seacliff)
+<section class="archive-deck" data-deck id="online_manifesto">
+<h2>Online Manifesto</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (36)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJeskai%5D+%5BInfiltrator%5D">Jeskai Infiltrator</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNinja%5D+%5Bof%5D+%5Bthe%5D+%5BDeep%5D+%5BHours%5D">Ninja of the Deep Hours</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThada%5D+%5BAdel,%5D+%5BAcquisitor%5D">Thada Adel, Acquisitor</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCephalid%5D+%5BConstable%5D">Cephalid Constable</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMarchesa%5D+%5BInfiltrator%5D">Marchesa's Infiltrator</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSphinx%5D+%5BAmbassador%5D">Sphinx Ambassador</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKukemssa%5D+%5BPirates%5D">Kukemssa Pirates</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSolemn%5D+%5BSimulacrum%5D">Solemn Simulacrum</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSilver%5D+%5BMyr%5D">Silver Myr</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BApprentice%5D+%5BWizard%5D">Apprentice Wizard</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (24)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHalimar%5D+%5BDepths%5D">Halimar Depths</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMoonring%5D+%5BIsland%5D">Moonring Island</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoaring%5D+%5BSeacliff%5D">Soaring Seacliff</a></li>
+<li data-quantity="12"><span class="archive-deck-quantity">12</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D">Island</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 The deck is mostly ramping and a way to get a land that has been manifested back to your hand using [Ninja of the Deep Hours](https://web.archive.org/web/20141230000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ninja+of+the+Deep+Hours). The deck is straightforward and looks absolutely miserable to play against. My thanks to everyone who contributed cards on Twitter.
 
@@ -247,103 +204,57 @@ Normally, I wrap things up with one deck, but as I was putting the finishing tou
 
 [![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Phyrexian+Dreadnought)](https://web.archive.org/web/20141230000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Phyrexian+Dreadnought)
 
-#### Ship's Manifest
-
-##### 
-
- ![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Planeswalker (3)
-
-3 [Liliana Vess](https://web.archive.org/web/20141230000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLiliana%5D+%5BVess%5D) 
-
-##### Creature (23)
-
-4 [Jeskai Infiltrator](https://web.archive.org/web/20141230000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJeskai%5D+%5BInfiltrator%5D) 3 [Linessa, Zephyr Mage](https://web.archive.org/web/20141230000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLinessa,%5D+%5BZephyr%5D+%5BMage%5D) 4 [Phyrexian Dreadnought](https://web.archive.org/web/20141230000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPhyrexian%5D+%5BDreadnought%5D) 4 [Augury Owl](https://web.archive.org/web/20141230000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAugury%5D+%5BOwl%5D) 4 [Solemn Simulacrum](https://web.archive.org/web/20141230000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSolemn%5D+%5BSimulacrum%5D) 4 [Leaden Myr](https://web.archive.org/web/20141230000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLeaden%5D+%5BMyr%5D) 
-
-##### Instant (4)
-
-4 [Long-Term Plans](https://web.archive.org/web/20141230000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLong-Term%5D+%5BPlans%5D) 
-
-##### Artifact (6)
-
-4 [Sensei's Divining Top](https://web.archive.org/web/20141230000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSensei%5D+%5BDivining%5D+%5BTop%5D) 2 [Journeyer's Kite](https://web.archive.org/web/20141230000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJourneyer%5D+%5BKite%5D) 
-
-##### Land (24)
-
-4 [Temple of Deceit](https://web.archive.org/web/20141230000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTemple%5D+%5Bof%5D+%5BDeceit%5D) 4 [Temple of Mystery](https://web.archive.org/web/20141230000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTemple%5D+%5Bof%5D+%5BMystery%5D) 4 [Halimar Depths](https://web.archive.org/web/20141230000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHalimar%5D+%5BDepths%5D) 4 [Moonring Island](https://web.archive.org/web/20141230000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMoonring%5D+%5BIsland%5D) 4 [Soaring Seacliff](https://web.archive.org/web/20141230000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoaring%5D+%5BSeacliff%5D) 4 [Island](https://web.archive.org/web/20141230000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 
-
-60 Cards 
-
-##### Blue (15)
-
-4 [Jeskai Infiltrator](https://web.archive.org/web/20141230000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJeskai%5D+%5BInfiltrator%5D) 3 [Linessa, Zephyr Mage](https://web.archive.org/web/20141230000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLinessa,%5D+%5BZephyr%5D+%5BMage%5D) 4 [Long-Term Plans](https://web.archive.org/web/20141230000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLong-Term%5D+%5BPlans%5D) 4 [Augury Owl](https://web.archive.org/web/20141230000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAugury%5D+%5BOwl%5D) 
-
-##### Black (3)
-
-3 [Liliana Vess](https://web.archive.org/web/20141230000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLiliana%5D+%5BVess%5D) 
-
-##### Colorless (42)
-
-4 [Phyrexian Dreadnought](https://web.archive.org/web/20141230000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPhyrexian%5D+%5BDreadnought%5D) 4 [Sensei's Divining Top](https://web.archive.org/web/20141230000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSensei%5D+%5BDivining%5D+%5BTop%5D) 2 [Journeyer's Kite](https://web.archive.org/web/20141230000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJourneyer%5D+%5BKite%5D) 4 [Solemn Simulacrum](https://web.archive.org/web/20141230000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSolemn%5D+%5BSimulacrum%5D) 4 [Leaden Myr](https://web.archive.org/web/20141230000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLeaden%5D+%5BMyr%5D) 4 [Temple of Deceit](https://web.archive.org/web/20141230000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTemple%5D+%5Bof%5D+%5BDeceit%5D) 4 [Temple of Mystery](https://web.archive.org/web/20141230000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTemple%5D+%5Bof%5D+%5BMystery%5D) 4 [Halimar Depths](https://web.archive.org/web/20141230000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHalimar%5D+%5BDepths%5D) 4 [Moonring Island](https://web.archive.org/web/20141230000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMoonring%5D+%5BIsland%5D) 4 [Soaring Seacliff](https://web.archive.org/web/20141230000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoaring%5D+%5BSeacliff%5D) 4 [Island](https://web.archive.org/web/20141230000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 
-
-60 Cards 
-
-##### 1 (8)
-
-4 [Phyrexian Dreadnought](https://web.archive.org/web/20141230000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPhyrexian%5D+%5BDreadnought%5D) 4 [Sensei's Divining Top](https://web.archive.org/web/20141230000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSensei%5D+%5BDivining%5D+%5BTop%5D) 
-
-##### 2 (10)
-
-4 [Augury Owl](https://web.archive.org/web/20141230000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAugury%5D+%5BOwl%5D) 2 [Journeyer's Kite](https://web.archive.org/web/20141230000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJourneyer%5D+%5BKite%5D) 4 [Leaden Myr](https://web.archive.org/web/20141230000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLeaden%5D+%5BMyr%5D) 
-
-##### 3 (8)
-
-4 [Jeskai Infiltrator](https://web.archive.org/web/20141230000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJeskai%5D+%5BInfiltrator%5D) 4 [Long-Term Plans](https://web.archive.org/web/20141230000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLong-Term%5D+%5BPlans%5D) 
-
-##### 4 (7)
-
-3 [Linessa, Zephyr Mage](https://web.archive.org/web/20141230000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLinessa,%5D+%5BZephyr%5D+%5BMage%5D) 4 [Solemn Simulacrum](https://web.archive.org/web/20141230000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSolemn%5D+%5BSimulacrum%5D) 
-
-##### 5 (3)
-
-3 [Liliana Vess](https://web.archive.org/web/20141230000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLiliana%5D+%5BVess%5D) 
-
-36 Cards 
-
-##### Common (20)
-
-4 [Augury Owl](https://web.archive.org/web/20141230000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAugury%5D+%5BOwl%5D) 4 [Leaden Myr](https://web.archive.org/web/20141230000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLeaden%5D+%5BMyr%5D) 4 [Halimar Depths](https://web.archive.org/web/20141230000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHalimar%5D+%5BDepths%5D) 4 [Soaring Seacliff](https://web.archive.org/web/20141230000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoaring%5D+%5BSeacliff%5D) 4 [Island](https://web.archive.org/web/20141230000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 
-
-##### Uncommon (8)
-
-4 [Long-Term Plans](https://web.archive.org/web/20141230000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLong-Term%5D+%5BPlans%5D) 4 [Moonring Island](https://web.archive.org/web/20141230000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMoonring%5D+%5BIsland%5D) 
-
-##### Rare (25)
-
-4 [Jeskai Infiltrator](https://web.archive.org/web/20141230000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJeskai%5D+%5BInfiltrator%5D) 3 [Linessa, Zephyr Mage](https://web.archive.org/web/20141230000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLinessa,%5D+%5BZephyr%5D+%5BMage%5D) 4 [Phyrexian Dreadnought](https://web.archive.org/web/20141230000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPhyrexian%5D+%5BDreadnought%5D) 2 [Journeyer's Kite](https://web.archive.org/web/20141230000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJourneyer%5D+%5BKite%5D) 4 [Solemn Simulacrum](https://web.archive.org/web/20141230000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSolemn%5D+%5BSimulacrum%5D) 4 [Temple of Deceit](https://web.archive.org/web/20141230000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTemple%5D+%5Bof%5D+%5BDeceit%5D) 4 [Temple of Mystery](https://web.archive.org/web/20141230000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTemple%5D+%5Bof%5D+%5BMystery%5D) 
-
-##### Mythic (7)
-
-4 [Sensei's Divining Top](https://web.archive.org/web/20141230000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSensei%5D+%5BDivining%5D+%5BTop%5D) 3 [Liliana Vess](https://web.archive.org/web/20141230000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLiliana%5D+%5BVess%5D) 
-
-60 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Jeskai+Infiltrator)
-
-[Deal Another Hand](https://web.archive.org/web/20141230000000/http://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Phyrexian+Dreadnought)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Leaden+Myr)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Solemn+Simulacrum)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Journeyer%27s+Kite)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Leaden+Myr)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Phyrexian+Dreadnought)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Solemn+Simulacrum)
+<section class="archive-deck" data-deck id="ships_manifest">
+<h2>Ship's Manifest</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Planeswalker (3)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLiliana%5D+%5BVess%5D">Liliana Vess</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Creature (23)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJeskai%5D+%5BInfiltrator%5D">Jeskai Infiltrator</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLinessa,%5D+%5BZephyr%5D+%5BMage%5D">Linessa, Zephyr Mage</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPhyrexian%5D+%5BDreadnought%5D">Phyrexian Dreadnought</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAugury%5D+%5BOwl%5D">Augury Owl</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSolemn%5D+%5BSimulacrum%5D">Solemn Simulacrum</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLeaden%5D+%5BMyr%5D">Leaden Myr</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLong-Term%5D+%5BPlans%5D">Long-Term Plans</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (6)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSensei%5D+%5BDivining%5D+%5BTop%5D">Sensei's Divining Top</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJourneyer%5D+%5BKite%5D">Journeyer's Kite</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (24)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTemple%5D+%5Bof%5D+%5BDeceit%5D">Temple of Deceit</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTemple%5D+%5Bof%5D+%5BMystery%5D">Temple of Mystery</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHalimar%5D+%5BDepths%5D">Halimar Depths</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMoonring%5D+%5BIsland%5D">Moonring Island</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoaring%5D+%5BSeacliff%5D">Soaring Seacliff</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D">Island</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 The deck tries to control the top card of your library using [Sensei's Divining Top](https://web.archive.org/web/20141230000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sensei%27s+Divining+Top), scry, and [Liliana Vess](https://web.archive.org/web/20141230000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Liliana+Vess) to search for the Dreadnaught when you are ready. The deck is creature-light and likely involves jumping through too many hoops, but it looks like a blast to me, and promises a real shock the first time out. After that, even when players know what is coming, there may not be much they can do about it.
 

@@ -66,88 +66,59 @@ Naturally, this deck was present in the [*Theros* block](/en/articles/event-cove
 
 While the mono-red deck loses some choice elements with the rotation, it likely more than makes up for it with new additions, and it would be a foolish bet to think that there's a chance it will disappear. It will survive—the question is what form will it take in the new metagame.
 
-#### Rayan Alessio's Mono-Red
-
-##### 
-
-[![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)](https://web.archive.org/web/20141003000000/http://magic.wizards.com/en/decklist/deck-list-b56ff8682b6efa5422ebe448706dcece.txt?n=Rayan%20Alessio%27s%20Mono-Red)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (28)
-
-4 [Akroan Crusader](https://web.archive.org/web/20141003000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Akroan%2BCrusader) 4 [Arena Athlete](https://web.archive.org/web/20141003000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Arena%2BAthlete) 3 [Everflame Eidolon](https://web.archive.org/web/20141003000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Everflame%2BEidolon) 4 [Firedrinker Satyr](https://web.archive.org/web/20141003000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Firedrinker%2BSatyr) 4 [Mogis's Warhound](https://web.archive.org/web/20141003000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Mogis%2527s%2BWarhound) 1 [Nyxborn Rollicker](https://web.archive.org/web/20141003000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Nyxborn%2BRollicker) 4 [Prophetic Flamespeaker](https://web.archive.org/web/20141003000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Prophetic%2BFlamespeaker) 4 [Satyr Hoplite](https://web.archive.org/web/20141003000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Satyr%2BHoplite) 
-
-##### Instant (8)
-
-4 [Lightning Strike](https://web.archive.org/web/20141003000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Lightning%2BStrike) 4 [Titan's Strength](https://web.archive.org/web/20141003000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Titan%2527s%2BStrength) 
-
-##### Enchantment (4)
-
-4 [Dragon Mantle](https://web.archive.org/web/20141003000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Dragon%2BMantle) 
-
-##### Land (20)
-
-20 [Mountain](https://web.archive.org/web/20141003000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Mountain) 
-
-60 Cards 
-
-##### Sideboard (15)
-
-2 [Blinding Flare](https://web.archive.org/web/20141003000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Blinding%2BFlare) 2 [Eidolon of the Great Revel](https://web.archive.org/web/20141003000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Eidolon%2Bof%2Bthe%2BGreat%2BRevel) 2 [Hammer of Purphoros](https://web.archive.org/web/20141003000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Hammer%2Bof%2BPurphoros) 2 [Harness by Force](https://web.archive.org/web/20141003000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Harness%2Bby%2BForce) 2 [Magma Spray](https://web.archive.org/web/20141003000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Magma%2BSpray) 3 [Peak Eruption](https://web.archive.org/web/20141003000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Peak%2BEruption) 2 [Searing Blood](https://web.archive.org/web/20141003000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Searing%2BBlood) 
-
-##### Red (55)
-
-4 [Akroan Crusader](https://web.archive.org/web/20141003000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Akroan%2BCrusader) 4 [Arena Athlete](https://web.archive.org/web/20141003000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Arena%2BAthlete) 3 [Everflame Eidolon](https://web.archive.org/web/20141003000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Everflame%2BEidolon) 4 [Firedrinker Satyr](https://web.archive.org/web/20141003000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Firedrinker%2BSatyr) 4 [Mogis's Warhound](https://web.archive.org/web/20141003000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Mogis%2527s%2BWarhound) 1 [Nyxborn Rollicker](https://web.archive.org/web/20141003000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Nyxborn%2BRollicker) 4 [Prophetic Flamespeaker](https://web.archive.org/web/20141003000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Prophetic%2BFlamespeaker) 4 [Satyr Hoplite](https://web.archive.org/web/20141003000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Satyr%2BHoplite) 4 [Dragon Mantle](https://web.archive.org/web/20141003000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Dragon%2BMantle) 4 [Lightning Strike](https://web.archive.org/web/20141003000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Lightning%2BStrike) 4 [Titan's Strength](https://web.archive.org/web/20141003000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Titan%2527s%2BStrength) 2 [Blinding Flare](https://web.archive.org/web/20141003000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Blinding%2BFlare) 2 [Eidolon of the Great Revel](https://web.archive.org/web/20141003000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Eidolon%2Bof%2Bthe%2BGreat%2BRevel) 2 [Hammer of Purphoros](https://web.archive.org/web/20141003000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Hammer%2Bof%2BPurphoros) 2 [Harness by Force](https://web.archive.org/web/20141003000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Harness%2Bby%2BForce) 2 [Magma Spray](https://web.archive.org/web/20141003000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Magma%2BSpray) 3 [Peak Eruption](https://web.archive.org/web/20141003000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Peak%2BEruption) 2 [Searing Blood](https://web.archive.org/web/20141003000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Searing%2BBlood) 
-
-##### Colorless (20)
-
-20 [Mountain](https://web.archive.org/web/20141003000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Mountain) 
-
-75 Cards 
-
-##### 1 (25)
-
-4 [Akroan Crusader](https://web.archive.org/web/20141003000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Akroan%2BCrusader) 4 [Firedrinker Satyr](https://web.archive.org/web/20141003000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Firedrinker%2BSatyr) 1 [Nyxborn Rollicker](https://web.archive.org/web/20141003000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Nyxborn%2BRollicker) 4 [Satyr Hoplite](https://web.archive.org/web/20141003000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Satyr%2BHoplite) 4 [Dragon Mantle](https://web.archive.org/web/20141003000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Dragon%2BMantle) 4 [Titan's Strength](https://web.archive.org/web/20141003000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Titan%2527s%2BStrength) 2 [Blinding Flare](https://web.archive.org/web/20141003000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Blinding%2BFlare) 2 [Magma Spray](https://web.archive.org/web/20141003000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Magma%2BSpray) 
-
-##### 2 (19)
-
-4 [Arena Athlete](https://web.archive.org/web/20141003000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Arena%2BAthlete) 3 [Everflame Eidolon](https://web.archive.org/web/20141003000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Everflame%2BEidolon) 4 [Mogis's Warhound](https://web.archive.org/web/20141003000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Mogis%2527s%2BWarhound) 4 [Lightning Strike](https://web.archive.org/web/20141003000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Lightning%2BStrike) 2 [Eidolon of the Great Revel](https://web.archive.org/web/20141003000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Eidolon%2Bof%2Bthe%2BGreat%2BRevel) 2 [Searing Blood](https://web.archive.org/web/20141003000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Searing%2BBlood) 
-
-##### 3 (11)
-
-4 [Prophetic Flamespeaker](https://web.archive.org/web/20141003000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Prophetic%2BFlamespeaker) 2 [Hammer of Purphoros](https://web.archive.org/web/20141003000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Hammer%2Bof%2BPurphoros) 2 [Harness by Force](https://web.archive.org/web/20141003000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Harness%2Bby%2BForce) 3 [Peak Eruption](https://web.archive.org/web/20141003000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Peak%2BEruption) 
-
-55 Cards 
-
-##### Common (43)
-
-20 [Mountain](https://web.archive.org/web/20141003000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Mountain) 4 [Akroan Crusader](https://web.archive.org/web/20141003000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Akroan%2BCrusader) 1 [Nyxborn Rollicker](https://web.archive.org/web/20141003000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Nyxborn%2BRollicker) 4 [Satyr Hoplite](https://web.archive.org/web/20141003000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Satyr%2BHoplite) 4 [Dragon Mantle](https://web.archive.org/web/20141003000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Dragon%2BMantle) 4 [Lightning Strike](https://web.archive.org/web/20141003000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Lightning%2BStrike) 4 [Titan's Strength](https://web.archive.org/web/20141003000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Titan%2527s%2BStrength) 2 [Magma Spray](https://web.archive.org/web/20141003000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Magma%2BSpray) 
-
-##### Uncommon (18)
-
-4 [Arena Athlete](https://web.archive.org/web/20141003000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Arena%2BAthlete) 3 [Everflame Eidolon](https://web.archive.org/web/20141003000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Everflame%2BEidolon) 4 [Mogis's Warhound](https://web.archive.org/web/20141003000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Mogis%2527s%2BWarhound) 2 [Blinding Flare](https://web.archive.org/web/20141003000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Blinding%2BFlare) 3 [Peak Eruption](https://web.archive.org/web/20141003000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Peak%2BEruption) 2 [Searing Blood](https://web.archive.org/web/20141003000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Searing%2BBlood) 
-
-##### Rare (10)
-
-4 [Firedrinker Satyr](https://web.archive.org/web/20141003000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Firedrinker%2BSatyr) 2 [Eidolon of the Great Revel](https://web.archive.org/web/20141003000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Eidolon%2Bof%2Bthe%2BGreat%2BRevel) 2 [Hammer of Purphoros](https://web.archive.org/web/20141003000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Hammer%2Bof%2BPurphoros) 2 [Harness by Force](https://web.archive.org/web/20141003000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Harness%2Bby%2BForce) 
-
-##### Mythic (4)
-
-4 [Prophetic Flamespeaker](https://web.archive.org/web/20141003000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Prophetic%2BFlamespeaker) 
-
-75 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain) 
-
-[Deal Another Hand](https://web.archive.org/web/20141003000000/http://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Dragon+Mantle)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Dragon+Mantle)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Satyr+Hoplite)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Prophetic+Flamespeaker)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Firedrinker+Satyr)
+<section class="archive-deck" data-deck id="rayan_alessios_mono-red">
+<h2>Rayan Alessio's Mono-Red</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (28)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Akroan%2BCrusader">Akroan Crusader</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Arena%2BAthlete">Arena Athlete</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Everflame%2BEidolon">Everflame Eidolon</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Firedrinker%2BSatyr">Firedrinker Satyr</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Mogis%2527s%2BWarhound">Mogis's Warhound</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Nyxborn%2BRollicker">Nyxborn Rollicker</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Prophetic%2BFlamespeaker">Prophetic Flamespeaker</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Satyr%2BHoplite">Satyr Hoplite</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (8)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Lightning%2BStrike">Lightning Strike</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Titan%2527s%2BStrength">Titan's Strength</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Dragon%2BMantle">Dragon Mantle</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (20)</h4>
+<ul>
+<li data-quantity="20"><span class="archive-deck-quantity">20</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Mountain">Mountain</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (15)</h3>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Blinding%2BFlare">Blinding Flare</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Eidolon%2Bof%2Bthe%2BGreat%2BRevel">Eidolon of the Great Revel</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Hammer%2Bof%2BPurphoros">Hammer of Purphoros</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Harness%2Bby%2BForce">Harness by Force</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Magma%2BSpray">Magma Spray</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Peak%2BEruption">Peak Eruption</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Searing%2BBlood">Searing Blood</a></li>
+</ul>
+</div>
+</div>
+</div>
+</section>

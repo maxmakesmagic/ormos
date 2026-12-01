@@ -392,105 +392,60 @@ I quickly recognized that [Frostburn Weird](https://web.archive.org/web/20121014
 
 Fortunately, while I was walking by the top tables of Grand Prix San Jose, I found someone who had an incredibly good handle on how to draft Izzet. Hall of Famer Raphael Levy.
 
-#### Raphael Levy Izzet Beatdown
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (14)
-
-1 [Izzet Staticaster](https://web.archive.org/web/20121014000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIzzet%5D+%5BStaticaster%5D) 1 [Goblin Electromancer](https://web.archive.org/web/20121014000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BElectromancer%5D) 1 [Runewing](https://web.archive.org/web/20121014000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRunewing%5D) 2 [Gore-House Chainwalker](https://web.archive.org/web/20121014000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGore-House%5D+%5BChainwalker%5D) 2 [Guttersnipe](https://web.archive.org/web/20121014000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGuttersnipe%5D) 3 [Splatter Thug](https://web.archive.org/web/20121014000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSplatter%5D+%5BThug%5D) 1 [Mercurial Chemister](https://web.archive.org/web/20121014000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMercurial%5D+%5BChemister%5D) 2 [Frostburn Weird](https://web.archive.org/web/20121014000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFrostburn%5D+%5BWeird%5D) 1 [Rakdos Cackler](https://web.archive.org/web/20121014000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRakdos%5D+%5BCackler%5D) 
-
-##### Sorcery (4)
-
-2 [Inaction Injunction](https://web.archive.org/web/20121014000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInaction%5D+%5BInjunction%5D) 2 [Traitorous Instinct](https://web.archive.org/web/20121014000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTraitorous%5D+%5BInstinct%5D) 
-
-##### Instant (4)
-
-1 [Blustersquall](https://web.archive.org/web/20121014000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlustersquall%5D) 1 [Annihilating Fire](https://web.archive.org/web/20121014000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAnnihilating%5D+%5BFire%5D) 1 [Street Spasm](https://web.archive.org/web/20121014000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStreet%5D+%5BSpasm%5D) 1 [Chemister's Trick](https://web.archive.org/web/20121014000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChemister%5D+%5BTrick%5D) 
-
-##### Enchantment (1)
-
-1 [Pursuit of Flight](https://web.archive.org/web/20121014000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPursuit%5D+%5Bof%5D+%5BFlight%5D) 
-
-##### Land (17)
-
-7 [Island](https://web.archive.org/web/20121014000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 9 [Mountain](https://web.archive.org/web/20121014000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 1 [Izzet Guildgate](https://web.archive.org/web/20121014000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIzzet%5D+%5BGuildgate%5D) 
-
-40 Cards 
-
-##### Blue (4)
-
-1 [Runewing](https://web.archive.org/web/20121014000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRunewing%5D) 2 [Inaction Injunction](https://web.archive.org/web/20121014000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInaction%5D+%5BInjunction%5D) 1 [Blustersquall](https://web.archive.org/web/20121014000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlustersquall%5D) 
-
-##### Red (12)
-
-2 [Gore-House Chainwalker](https://web.archive.org/web/20121014000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGore-House%5D+%5BChainwalker%5D) 2 [Guttersnipe](https://web.archive.org/web/20121014000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGuttersnipe%5D) 3 [Splatter Thug](https://web.archive.org/web/20121014000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSplatter%5D+%5BThug%5D) 1 [Annihilating Fire](https://web.archive.org/web/20121014000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAnnihilating%5D+%5BFire%5D) 1 [Pursuit of Flight](https://web.archive.org/web/20121014000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPursuit%5D+%5Bof%5D+%5BFlight%5D) 1 [Street Spasm](https://web.archive.org/web/20121014000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStreet%5D+%5BSpasm%5D) 2 [Traitorous Instinct](https://web.archive.org/web/20121014000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTraitorous%5D+%5BInstinct%5D) 
-
-##### Multi colored (7)
-
-1 [Izzet Staticaster](https://web.archive.org/web/20121014000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIzzet%5D+%5BStaticaster%5D) 1 [Goblin Electromancer](https://web.archive.org/web/20121014000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BElectromancer%5D) 1 [Mercurial Chemister](https://web.archive.org/web/20121014000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMercurial%5D+%5BChemister%5D) 2 [Frostburn Weird](https://web.archive.org/web/20121014000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFrostburn%5D+%5BWeird%5D) 1 [Rakdos Cackler](https://web.archive.org/web/20121014000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRakdos%5D+%5BCackler%5D) 1 [Chemister's Trick](https://web.archive.org/web/20121014000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChemister%5D+%5BTrick%5D) 
-
-##### Colorless (17)
-
-7 [Island](https://web.archive.org/web/20121014000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 9 [Mountain](https://web.archive.org/web/20121014000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 1 [Izzet Guildgate](https://web.archive.org/web/20121014000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIzzet%5D+%5BGuildgate%5D) 
-
-40 Cards 
-
-##### 1 (3)
-
-1 [Rakdos Cackler](https://web.archive.org/web/20121014000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRakdos%5D+%5BCackler%5D) 1 [Blustersquall](https://web.archive.org/web/20121014000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlustersquall%5D) 1 [Street Spasm](https://web.archive.org/web/20121014000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStreet%5D+%5BSpasm%5D) 
-
-##### 2 (9)
-
-1 [Goblin Electromancer](https://web.archive.org/web/20121014000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BElectromancer%5D) 2 [Gore-House Chainwalker](https://web.archive.org/web/20121014000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGore-House%5D+%5BChainwalker%5D) 2 [Frostburn Weird](https://web.archive.org/web/20121014000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFrostburn%5D+%5BWeird%5D) 2 [Inaction Injunction](https://web.archive.org/web/20121014000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInaction%5D+%5BInjunction%5D) 1 [Pursuit of Flight](https://web.archive.org/web/20121014000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPursuit%5D+%5Bof%5D+%5BFlight%5D) 1 [Chemister's Trick](https://web.archive.org/web/20121014000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChemister%5D+%5BTrick%5D) 
-
-##### 3 (7)
-
-1 [Izzet Staticaster](https://web.archive.org/web/20121014000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIzzet%5D+%5BStaticaster%5D) 2 [Guttersnipe](https://web.archive.org/web/20121014000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGuttersnipe%5D) 3 [Splatter Thug](https://web.archive.org/web/20121014000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSplatter%5D+%5BThug%5D) 1 [Annihilating Fire](https://web.archive.org/web/20121014000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAnnihilating%5D+%5BFire%5D) 
-
-##### 4 (3)
-
-1 [Runewing](https://web.archive.org/web/20121014000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRunewing%5D) 2 [Traitorous Instinct](https://web.archive.org/web/20121014000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTraitorous%5D+%5BInstinct%5D) 
-
-##### 5 (1)
-
-1 [Mercurial Chemister](https://web.archive.org/web/20121014000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMercurial%5D+%5BChemister%5D) 
-
-23 Cards 
-
-##### Common (33)
-
-7 [Island](https://web.archive.org/web/20121014000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 9 [Mountain](https://web.archive.org/web/20121014000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 1 [Izzet Guildgate](https://web.archive.org/web/20121014000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIzzet%5D+%5BGuildgate%5D) 1 [Goblin Electromancer](https://web.archive.org/web/20121014000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BElectromancer%5D) 1 [Runewing](https://web.archive.org/web/20121014000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRunewing%5D) 2 [Gore-House Chainwalker](https://web.archive.org/web/20121014000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGore-House%5D+%5BChainwalker%5D) 3 [Splatter Thug](https://web.archive.org/web/20121014000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSplatter%5D+%5BThug%5D) 2 [Frostburn Weird](https://web.archive.org/web/20121014000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFrostburn%5D+%5BWeird%5D) 2 [Inaction Injunction](https://web.archive.org/web/20121014000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInaction%5D+%5BInjunction%5D) 1 [Annihilating Fire](https://web.archive.org/web/20121014000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAnnihilating%5D+%5BFire%5D) 1 [Pursuit of Flight](https://web.archive.org/web/20121014000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPursuit%5D+%5Bof%5D+%5BFlight%5D) 2 [Traitorous Instinct](https://web.archive.org/web/20121014000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTraitorous%5D+%5BInstinct%5D) 1 [Chemister's Trick](https://web.archive.org/web/20121014000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChemister%5D+%5BTrick%5D) 
-
-##### Uncommon (6)
-
-1 [Izzet Staticaster](https://web.archive.org/web/20121014000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIzzet%5D+%5BStaticaster%5D) 2 [Guttersnipe](https://web.archive.org/web/20121014000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGuttersnipe%5D) 1 [Rakdos Cackler](https://web.archive.org/web/20121014000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRakdos%5D+%5BCackler%5D) 1 [Blustersquall](https://web.archive.org/web/20121014000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlustersquall%5D) 1 [Street Spasm](https://web.archive.org/web/20121014000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStreet%5D+%5BSpasm%5D) 
-
-##### Rare (1)
-
-1 [Mercurial Chemister](https://web.archive.org/web/20121014000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMercurial%5D+%5BChemister%5D) 
-
-40 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-
-[Deal Another Hand](https://web.archive.org/web/20121014000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Izzet+Staticaster)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Blustersquall)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Pursuit+of+Flight)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Street+Spasm)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mercurial+Chemister)
-
-a:19:{i:0;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Island";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"7";}i:1;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Mountain";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"9";}i:2;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Izzet Guildgate";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";}i:3;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Izzet Staticaster";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:4;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Goblin Electromancer";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:5;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Runewing";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:6;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:22:"Gore-House Chainwalker";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";}i:7;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Guttersnipe";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";}i:8;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Splatter Thug";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";}i:9;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Mercurial Chemister";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:10;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Frostburn Weird";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";}i:11;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Rakdos Cackler";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:12;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Inaction Injunction";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"2";}i:13;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Blustersquall";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";}i:14;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Annihilating Fire";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";}i:15;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Pursuit of Flight";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"1";}i:16;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Street Spasm";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";}i:17;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Traitorous Instinct";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"2";}i:18;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Chemister's Trick";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";}} 
+<section class="archive-deck" data-deck id="raphael_levy_izzet_beatdown">
+<h2>Raphael Levy Izzet Beatdown</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (40)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (14)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIzzet%5D+%5BStaticaster%5D">Izzet Staticaster</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BElectromancer%5D">Goblin Electromancer</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRunewing%5D">Runewing</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGore-House%5D+%5BChainwalker%5D">Gore-House Chainwalker</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGuttersnipe%5D">Guttersnipe</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSplatter%5D+%5BThug%5D">Splatter Thug</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMercurial%5D+%5BChemister%5D">Mercurial Chemister</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFrostburn%5D+%5BWeird%5D">Frostburn Weird</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRakdos%5D+%5BCackler%5D">Rakdos Cackler</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (4)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInaction%5D+%5BInjunction%5D">Inaction Injunction</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTraitorous%5D+%5BInstinct%5D">Traitorous Instinct</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (4)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlustersquall%5D">Blustersquall</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAnnihilating%5D+%5BFire%5D">Annihilating Fire</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStreet%5D+%5BSpasm%5D">Street Spasm</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChemister%5D+%5BTrick%5D">Chemister's Trick</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (1)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPursuit%5D+%5Bof%5D+%5BFlight%5D">Pursuit of Flight</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (17)</h4>
+<ul>
+<li data-quantity="7"><span class="archive-deck-quantity">7</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D">Island</a></li>
+<li data-quantity="9"><span class="archive-deck-quantity">9</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D">Mountain</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIzzet%5D+%5BGuildgate%5D">Izzet Guildgate</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 Aggressive unleash creatures backed up by [Blustersquall](https://web.archive.org/web/20121014000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blustersquall) , with some extra reach from a pair of [Guttersnipe](https://web.archive.org/web/20121014000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Guttersnipe) s?
 

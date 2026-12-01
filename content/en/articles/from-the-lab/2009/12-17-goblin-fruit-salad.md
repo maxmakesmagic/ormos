@@ -149,97 +149,55 @@ Now, this is the column where I like to make use of underused cards. Something a
 
 Of course, attacking like crazy each turn leaves you open to counterattack. Fortunately, since we're in red, we'll have the burn to put the opponent to zero in a quicker fashion.
 
-#### Tactical Self-Destruction
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (25)
-
-3 [Goblin Guide](https://web.archive.org/web/20091217000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BGuide%5D) 4 [Akki Raider](https://web.archive.org/web/20091217000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAkki%5D+%5BRaider%5D) 4 [Goblin Chieftain](https://web.archive.org/web/20091217000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BChieftain%5D) 3 [Goblin Ruinblaster](https://web.archive.org/web/20091217000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BRuinblaster%5D) 3 [Skirk Volcanist](https://web.archive.org/web/20091217000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkirk%5D+%5BVolcanist%5D) 2 [Hungry Spriggan](https://web.archive.org/web/20091217000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHungry%5D+%5BSpriggan%5D) 3 [Ib Halfheart, Goblin Tactician](https://web.archive.org/web/20091217000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIb%5D+%5BHalfheart,%5D+%5BGoblin%5D+%5BTactician%5D) 3 [Goblin Razerunners](https://web.archive.org/web/20091217000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BRazerunners%5D) 
-
-##### Sorcery (2)
-
-2 [Life from the Loam](https://web.archive.org/web/20091217000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLife%5D+%5Bfrom%5D+%5Bthe%5D+%5BLoam%5D) 
-
-##### Artifact (2)
-
-2 [Dolmen Gate](https://web.archive.org/web/20091217000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDolmen%5D+%5BGate%5D) 
-
-##### Land (27)
-
-22 [Mountain](https://web.archive.org/web/20091217000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 4 [Stomping Ground](https://web.archive.org/web/20091217000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStomping%5D+%5BGround%5D) 1 [Petrified Field](https://web.archive.org/web/20091217000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPetrified%5D+%5BField%5D) 
-
-##### Tribal instant (4)
-
-4 [Tarfire](https://web.archive.org/web/20091217000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTarfire%5D) 
-
-60 Cards 
-
-##### Red (27)
-
-3 [Goblin Guide](https://web.archive.org/web/20091217000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BGuide%5D) 4 [Akki Raider](https://web.archive.org/web/20091217000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAkki%5D+%5BRaider%5D) 4 [Goblin Chieftain](https://web.archive.org/web/20091217000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BChieftain%5D) 3 [Goblin Ruinblaster](https://web.archive.org/web/20091217000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BRuinblaster%5D) 3 [Skirk Volcanist](https://web.archive.org/web/20091217000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkirk%5D+%5BVolcanist%5D) 3 [Ib Halfheart, Goblin Tactician](https://web.archive.org/web/20091217000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIb%5D+%5BHalfheart,%5D+%5BGoblin%5D+%5BTactician%5D) 3 [Goblin Razerunners](https://web.archive.org/web/20091217000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BRazerunners%5D) 4 [Tarfire](https://web.archive.org/web/20091217000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTarfire%5D) 
-
-##### Green (4)
-
-2 [Hungry Spriggan](https://web.archive.org/web/20091217000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHungry%5D+%5BSpriggan%5D) 2 [Life from the Loam](https://web.archive.org/web/20091217000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLife%5D+%5Bfrom%5D+%5Bthe%5D+%5BLoam%5D) 
-
-##### Colorless (29)
-
-22 [Mountain](https://web.archive.org/web/20091217000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 4 [Stomping Ground](https://web.archive.org/web/20091217000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStomping%5D+%5BGround%5D) 1 [Petrified Field](https://web.archive.org/web/20091217000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPetrified%5D+%5BField%5D) 2 [Dolmen Gate](https://web.archive.org/web/20091217000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDolmen%5D+%5BGate%5D) 
-
-60 Cards 
-
-##### 1 (7)
-
-3 [Goblin Guide](https://web.archive.org/web/20091217000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BGuide%5D) 4 [Tarfire](https://web.archive.org/web/20091217000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTarfire%5D) 
-
-##### 2 (8)
-
-4 [Akki Raider](https://web.archive.org/web/20091217000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAkki%5D+%5BRaider%5D) 2 [Life from the Loam](https://web.archive.org/web/20091217000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLife%5D+%5Bfrom%5D+%5Bthe%5D+%5BLoam%5D) 2 [Dolmen Gate](https://web.archive.org/web/20091217000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDolmen%5D+%5BGate%5D) 
-
-##### 3 (9)
-
-4 [Goblin Chieftain](https://web.archive.org/web/20091217000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BChieftain%5D) 3 [Goblin Ruinblaster](https://web.archive.org/web/20091217000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BRuinblaster%5D) 2 [Hungry Spriggan](https://web.archive.org/web/20091217000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHungry%5D+%5BSpriggan%5D) 
-
-##### 4 (9)
-
-3 [Skirk Volcanist](https://web.archive.org/web/20091217000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkirk%5D+%5BVolcanist%5D) 3 [Ib Halfheart, Goblin Tactician](https://web.archive.org/web/20091217000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIb%5D+%5BHalfheart,%5D+%5BGoblin%5D+%5BTactician%5D) 3 [Goblin Razerunners](https://web.archive.org/web/20091217000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BRazerunners%5D) 
-
-33 Cards 
-
-##### Common (28)
-
-22 [Mountain](https://web.archive.org/web/20091217000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 2 [Hungry Spriggan](https://web.archive.org/web/20091217000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHungry%5D+%5BSpriggan%5D) 4 [Tarfire](https://web.archive.org/web/20091217000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTarfire%5D) 
-
-##### Uncommon (10)
-
-4 [Akki Raider](https://web.archive.org/web/20091217000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAkki%5D+%5BRaider%5D) 3 [Goblin Ruinblaster](https://web.archive.org/web/20091217000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BRuinblaster%5D) 3 [Skirk Volcanist](https://web.archive.org/web/20091217000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkirk%5D+%5BVolcanist%5D) 
-
-##### Rare (22)
-
-4 [Stomping Ground](https://web.archive.org/web/20091217000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStomping%5D+%5BGround%5D) 1 [Petrified Field](https://web.archive.org/web/20091217000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPetrified%5D+%5BField%5D) 3 [Goblin Guide](https://web.archive.org/web/20091217000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BGuide%5D) 4 [Goblin Chieftain](https://web.archive.org/web/20091217000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BChieftain%5D) 3 [Ib Halfheart, Goblin Tactician](https://web.archive.org/web/20091217000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIb%5D+%5BHalfheart,%5D+%5BGoblin%5D+%5BTactician%5D) 3 [Goblin Razerunners](https://web.archive.org/web/20091217000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BRazerunners%5D) 2 [Life from the Loam](https://web.archive.org/web/20091217000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLife%5D+%5Bfrom%5D+%5Bthe%5D+%5BLoam%5D) 2 [Dolmen Gate](https://web.archive.org/web/20091217000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDolmen%5D+%5BGate%5D) 
-
-60 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-
-[Deal Another Hand](https://web.archive.org/web/20091217000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Ib+Halfheart%2C+Goblin+Tactician)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Goblin+Ruinblaster)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Life+from+the+Loam)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Goblin+Chieftain)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Goblin+Guide)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Stomping+Ground)
-
-a:14:{i:0;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Mountain";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"22";}i:1;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Stomping Ground";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";}i:2;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Petrified Field";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";}i:3;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Goblin Guide";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";}i:4;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Akki Raider";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:5;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Goblin Chieftain";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:6;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Goblin Ruinblaster";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";}i:7;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Skirk Volcanist";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";}i:8;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Hungry Spriggan";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";}i:9;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:30:"Ib Halfheart, Goblin Tactician";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";}i:10;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Goblin Razerunners";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";}i:11;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Life from the Loam";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"2";}i:12;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Dolmen Gate";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"2";}i:13;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:7:"Tarfire";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:14:"tribal instant";s:10:"deck\_count";s:1:"4";}} 
+<section class="archive-deck" data-deck id="tactical_self-destruction">
+<h2>Tactical Self-Destruction</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (25)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BGuide%5D">Goblin Guide</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAkki%5D+%5BRaider%5D">Akki Raider</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BChieftain%5D">Goblin Chieftain</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BRuinblaster%5D">Goblin Ruinblaster</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkirk%5D+%5BVolcanist%5D">Skirk Volcanist</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHungry%5D+%5BSpriggan%5D">Hungry Spriggan</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIb%5D+%5BHalfheart,%5D+%5BGoblin%5D+%5BTactician%5D">Ib Halfheart, Goblin Tactician</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BRazerunners%5D">Goblin Razerunners</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (2)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLife%5D+%5Bfrom%5D+%5Bthe%5D+%5BLoam%5D">Life from the Loam</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (2)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDolmen%5D+%5BGate%5D">Dolmen Gate</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (27)</h4>
+<ul>
+<li data-quantity="22"><span class="archive-deck-quantity">22</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D">Mountain</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStomping%5D+%5BGround%5D">Stomping Ground</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPetrified%5D+%5BField%5D">Petrified Field</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Tribal instant (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTarfire%5D">Tarfire</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
   
 
@@ -259,101 +217,53 @@ The main combo of the deck was Ib Halfheart + [Kithkin Mourncaller](https://web.
 
 The deck is pretty straightforward: Attack with changelings and reap one reward or another. Some creature type lords are in there, and actually the deck is far more Elf-based than Goblin based. I'm sure there are many ways to update this skeleton for 2009 ([Bloodbraid Elf](https://web.archive.org/web/20091217000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bloodbraid+Elf) comes readily to mind) but this was my favorite quirky Standard deck of that time, complete with one of my favorite commons, [Evolution Charm](https://web.archive.org/web/20091217000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Evolution+Charm).
 
-#### Mourning Tactics
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (29)
-
-3 [Taurean Mauler](https://web.archive.org/web/20091217000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTaurean%5D+%5BMauler%5D) 4 [Llanowar Elves](https://web.archive.org/web/20091217000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLlanowar%5D+%5BElves%5D) 3 [Fire-Belly Changeling](https://web.archive.org/web/20091217000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFire-Belly%5D+%5BChangeling%5D) 4 [Woodland Changeling](https://web.archive.org/web/20091217000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWoodland%5D+%5BChangeling%5D) 3 [Imperious Perfect](https://web.archive.org/web/20091217000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BImperious%5D+%5BPerfect%5D) 2 [Chameleon Colossus](https://web.archive.org/web/20091217000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChameleon%5D+%5BColossus%5D) 3 [Kithkin Mourncaller](https://web.archive.org/web/20091217000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKithkin%5D+%5BMourncaller%5D) 3 [Ib Halfheart, Goblin Tactician](https://web.archive.org/web/20091217000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIb%5D+%5BHalfheart,%5D+%5BGoblin%5D+%5BTactician%5D) 2 [Rimehorn Aurochs](https://web.archive.org/web/20091217000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRimehorn%5D+%5BAurochs%5D) 2 [Deadwood Treefolk](https://web.archive.org/web/20091217000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeadwood%5D+%5BTreefolk%5D) 
-
-##### Instant (3)
-
-3 [Evolution Charm](https://web.archive.org/web/20091217000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEvolution%5D+%5BCharm%5D) 
-
-##### Artifact (4)
-
-4 [Runed Stalactite](https://web.archive.org/web/20091217000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRuned%5D+%5BStalactite%5D) 
-
-##### Land (24)
-
-9 [Mountain](https://web.archive.org/web/20091217000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 9 [Forest](https://web.archive.org/web/20091217000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 4 [Terramorphic Expanse](https://web.archive.org/web/20091217000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTerramorphic%5D+%5BExpanse%5D) 1 [Kher Keep](https://web.archive.org/web/20091217000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKher%5D+%5BKeep%5D) 1 [Pendelhaven](https://web.archive.org/web/20091217000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPendelhaven%5D) 
-
-60 Cards 
-
-##### Red (9)
-
-3 [Taurean Mauler](https://web.archive.org/web/20091217000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTaurean%5D+%5BMauler%5D) 3 [Fire-Belly Changeling](https://web.archive.org/web/20091217000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFire-Belly%5D+%5BChangeling%5D) 3 [Ib Halfheart, Goblin Tactician](https://web.archive.org/web/20091217000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIb%5D+%5BHalfheart,%5D+%5BGoblin%5D+%5BTactician%5D) 
-
-##### Green (23)
-
-4 [Llanowar Elves](https://web.archive.org/web/20091217000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLlanowar%5D+%5BElves%5D) 4 [Woodland Changeling](https://web.archive.org/web/20091217000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWoodland%5D+%5BChangeling%5D) 3 [Imperious Perfect](https://web.archive.org/web/20091217000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BImperious%5D+%5BPerfect%5D) 2 [Chameleon Colossus](https://web.archive.org/web/20091217000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChameleon%5D+%5BColossus%5D) 3 [Kithkin Mourncaller](https://web.archive.org/web/20091217000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKithkin%5D+%5BMourncaller%5D) 2 [Rimehorn Aurochs](https://web.archive.org/web/20091217000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRimehorn%5D+%5BAurochs%5D) 2 [Deadwood Treefolk](https://web.archive.org/web/20091217000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeadwood%5D+%5BTreefolk%5D) 3 [Evolution Charm](https://web.archive.org/web/20091217000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEvolution%5D+%5BCharm%5D) 
-
-##### Colorless (28)
-
-9 [Mountain](https://web.archive.org/web/20091217000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 9 [Forest](https://web.archive.org/web/20091217000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 4 [Terramorphic Expanse](https://web.archive.org/web/20091217000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTerramorphic%5D+%5BExpanse%5D) 1 [Kher Keep](https://web.archive.org/web/20091217000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKher%5D+%5BKeep%5D) 1 [Pendelhaven](https://web.archive.org/web/20091217000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPendelhaven%5D) 4 [Runed Stalactite](https://web.archive.org/web/20091217000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRuned%5D+%5BStalactite%5D) 
-
-60 Cards 
-
-##### 1 (8)
-
-4 [Llanowar Elves](https://web.archive.org/web/20091217000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLlanowar%5D+%5BElves%5D) 4 [Runed Stalactite](https://web.archive.org/web/20091217000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRuned%5D+%5BStalactite%5D) 
-
-##### 2 (10)
-
-3 [Fire-Belly Changeling](https://web.archive.org/web/20091217000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFire-Belly%5D+%5BChangeling%5D) 4 [Woodland Changeling](https://web.archive.org/web/20091217000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWoodland%5D+%5BChangeling%5D) 3 [Evolution Charm](https://web.archive.org/web/20091217000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEvolution%5D+%5BCharm%5D) 
-
-##### 3 (9)
-
-3 [Taurean Mauler](https://web.archive.org/web/20091217000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTaurean%5D+%5BMauler%5D) 3 [Imperious Perfect](https://web.archive.org/web/20091217000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BImperious%5D+%5BPerfect%5D) 3 [Kithkin Mourncaller](https://web.archive.org/web/20091217000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKithkin%5D+%5BMourncaller%5D) 
-
-##### 4 (5)
-
-2 [Chameleon Colossus](https://web.archive.org/web/20091217000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChameleon%5D+%5BColossus%5D) 3 [Ib Halfheart, Goblin Tactician](https://web.archive.org/web/20091217000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIb%5D+%5BHalfheart,%5D+%5BGoblin%5D+%5BTactician%5D) 
-
-##### 5 (2)
-
-2 [Rimehorn Aurochs](https://web.archive.org/web/20091217000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRimehorn%5D+%5BAurochs%5D) 
-
-##### 6 (2)
-
-2 [Deadwood Treefolk](https://web.archive.org/web/20091217000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeadwood%5D+%5BTreefolk%5D) 
-
-36 Cards 
-
-##### Common (40)
-
-9 [Mountain](https://web.archive.org/web/20091217000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 9 [Forest](https://web.archive.org/web/20091217000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 4 [Terramorphic Expanse](https://web.archive.org/web/20091217000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTerramorphic%5D+%5BExpanse%5D) 4 [Llanowar Elves](https://web.archive.org/web/20091217000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLlanowar%5D+%5BElves%5D) 3 [Fire-Belly Changeling](https://web.archive.org/web/20091217000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFire-Belly%5D+%5BChangeling%5D) 4 [Woodland Changeling](https://web.archive.org/web/20091217000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWoodland%5D+%5BChangeling%5D) 4 [Runed Stalactite](https://web.archive.org/web/20091217000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRuned%5D+%5BStalactite%5D) 3 [Evolution Charm](https://web.archive.org/web/20091217000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEvolution%5D+%5BCharm%5D) 
-
-##### Uncommon (10)
-
-3 [Imperious Perfect](https://web.archive.org/web/20091217000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BImperious%5D+%5BPerfect%5D) 3 [Kithkin Mourncaller](https://web.archive.org/web/20091217000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKithkin%5D+%5BMourncaller%5D) 2 [Rimehorn Aurochs](https://web.archive.org/web/20091217000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRimehorn%5D+%5BAurochs%5D) 2 [Deadwood Treefolk](https://web.archive.org/web/20091217000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeadwood%5D+%5BTreefolk%5D) 
-
-##### Rare (10)
-
-1 [Kher Keep](https://web.archive.org/web/20091217000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKher%5D+%5BKeep%5D) 1 [Pendelhaven](https://web.archive.org/web/20091217000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPendelhaven%5D) 3 [Taurean Mauler](https://web.archive.org/web/20091217000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTaurean%5D+%5BMauler%5D) 2 [Chameleon Colossus](https://web.archive.org/web/20091217000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChameleon%5D+%5BColossus%5D) 3 [Ib Halfheart, Goblin Tactician](https://web.archive.org/web/20091217000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIb%5D+%5BHalfheart,%5D+%5BGoblin%5D+%5BTactician%5D) 
-
-60 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-
-[Deal Another Hand](https://web.archive.org/web/20091217000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Runed+Stalactite)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Runed+Stalactite)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Deadwood+Treefolk)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Fire-Belly+Changeling)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Evolution+Charm)
-
-a:17:{i:0;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Mountain";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"9";}i:1;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Forest";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"9";}i:2;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Terramorphic Expanse";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";}i:3;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Kher Keep";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";}i:4;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Pendelhaven";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";}i:5;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Taurean Mauler";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";}i:6;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Llanowar Elves";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:7;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:21:"Fire-Belly Changeling";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";}i:8;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Woodland Changeling";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:9;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Imperious Perfect";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";}i:10;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Chameleon Colossus";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";}i:11;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Kithkin Mourncaller";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";}i:12;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:30:"Ib Halfheart, Goblin Tactician";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";}i:13;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Rimehorn Aurochs";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";}i:14;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Deadwood Treefolk";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";}i:15;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Runed Stalactite";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"4";}i:16;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Evolution Charm";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"3";}} 
+<section class="archive-deck" data-deck id="mourning_tactics">
+<h2>Mourning Tactics</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (29)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTaurean%5D+%5BMauler%5D">Taurean Mauler</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLlanowar%5D+%5BElves%5D">Llanowar Elves</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFire-Belly%5D+%5BChangeling%5D">Fire-Belly Changeling</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWoodland%5D+%5BChangeling%5D">Woodland Changeling</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BImperious%5D+%5BPerfect%5D">Imperious Perfect</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChameleon%5D+%5BColossus%5D">Chameleon Colossus</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKithkin%5D+%5BMourncaller%5D">Kithkin Mourncaller</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIb%5D+%5BHalfheart,%5D+%5BGoblin%5D+%5BTactician%5D">Ib Halfheart, Goblin Tactician</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRimehorn%5D+%5BAurochs%5D">Rimehorn Aurochs</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeadwood%5D+%5BTreefolk%5D">Deadwood Treefolk</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (3)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEvolution%5D+%5BCharm%5D">Evolution Charm</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRuned%5D+%5BStalactite%5D">Runed Stalactite</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (24)</h4>
+<ul>
+<li data-quantity="9"><span class="archive-deck-quantity">9</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D">Mountain</a></li>
+<li data-quantity="9"><span class="archive-deck-quantity">9</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D">Forest</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTerramorphic%5D+%5BExpanse%5D">Terramorphic Expanse</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKher%5D+%5BKeep%5D">Kher Keep</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPendelhaven%5D">Pendelhaven</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
   
 
@@ -383,101 +293,53 @@ You want to have a [Power of Fire](https://web.archive.org/web/20091217000000/ht
 
 Using the changeling, transform your Instigator into a Goat. Ping your opponent once with the Instigator. Pop a [Goatnapper](https://web.archive.org/web/20091217000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goatnapper) onto the battlefield; it will untap the Goatified Instigator. Ping your opponent again. Pop a second [Goatnapper](https://web.archive.org/web/20091217000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goatnapper) onto the battlefield. This time, use the Curio to bounce the first [Goatnapper](https://web.archive.org/web/20091217000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goatnapper) to your hand. In this way you will always have a [Goatnapper](https://web.archive.org/web/20091217000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goatnapper) to pop in. Repeat until opponent is pinged to death.
 
-#### Fire of GoblinGoats
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (28)
-
-4 [Warren Instigator](https://web.archive.org/web/20091217000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWarren%5D+%5BInstigator%5D) 4 [Amoeboid Changeling](https://web.archive.org/web/20091217000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAmoeboid%5D+%5BChangeling%5D) 4 [Goblin Matron](https://web.archive.org/web/20091217000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BMatron%5D) 4 [Goatnapper](https://web.archive.org/web/20091217000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoatnapper%5D) 4 [Embermage Goblin](https://web.archive.org/web/20091217000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEmbermage%5D+%5BGoblin%5D) 1 [Sensation Gorger](https://web.archive.org/web/20091217000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSensation%5D+%5BGorger%5D) 1 [Gempalm Incinerator](https://web.archive.org/web/20091217000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGempalm%5D+%5BIncinerator%5D) 2 [Murderous Redcap](https://web.archive.org/web/20091217000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMurderous%5D+%5BRedcap%5D) 2 [Outrage Shaman](https://web.archive.org/web/20091217000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOutrage%5D+%5BShaman%5D) 1 [Stingscourger](https://web.archive.org/web/20091217000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStingscourger%5D) 1 [Shrieking Mogg](https://web.archive.org/web/20091217000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShrieking%5D+%5BMogg%5D) 
-
-##### Artifact (4)
-
-4 [Cloudstone Curio](https://web.archive.org/web/20091217000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCloudstone%5D+%5BCurio%5D) 
-
-##### Enchantment (4)
-
-4 [Power of Fire](https://web.archive.org/web/20091217000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPower%5D+%5Bof%5D+%5BFire%5D) 
-
-##### Land (24)
-
-15 [Mountain](https://web.archive.org/web/20091217000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 4 [Steam Vents](https://web.archive.org/web/20091217000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSteam%5D+%5BVents%5D) 4 [Scalding Tarn](https://web.archive.org/web/20091217000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScalding%5D+%5BTarn%5D) 1 [Island](https://web.archive.org/web/20091217000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 
-
-60 Cards 
-
-##### Blue (4)
-
-4 [Amoeboid Changeling](https://web.archive.org/web/20091217000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAmoeboid%5D+%5BChangeling%5D) 
-
-##### Red (26)
-
-4 [Warren Instigator](https://web.archive.org/web/20091217000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWarren%5D+%5BInstigator%5D) 4 [Goblin Matron](https://web.archive.org/web/20091217000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BMatron%5D) 4 [Goatnapper](https://web.archive.org/web/20091217000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoatnapper%5D) 4 [Embermage Goblin](https://web.archive.org/web/20091217000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEmbermage%5D+%5BGoblin%5D) 1 [Sensation Gorger](https://web.archive.org/web/20091217000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSensation%5D+%5BGorger%5D) 1 [Gempalm Incinerator](https://web.archive.org/web/20091217000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGempalm%5D+%5BIncinerator%5D) 2 [Outrage Shaman](https://web.archive.org/web/20091217000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOutrage%5D+%5BShaman%5D) 1 [Stingscourger](https://web.archive.org/web/20091217000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStingscourger%5D) 1 [Shrieking Mogg](https://web.archive.org/web/20091217000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShrieking%5D+%5BMogg%5D) 4 [Power of Fire](https://web.archive.org/web/20091217000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPower%5D+%5Bof%5D+%5BFire%5D) 
-
-##### Multi colored (2)
-
-2 [Murderous Redcap](https://web.archive.org/web/20091217000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMurderous%5D+%5BRedcap%5D) 
-
-##### Colorless (28)
-
-15 [Mountain](https://web.archive.org/web/20091217000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 4 [Steam Vents](https://web.archive.org/web/20091217000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSteam%5D+%5BVents%5D) 4 [Scalding Tarn](https://web.archive.org/web/20091217000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScalding%5D+%5BTarn%5D) 1 [Island](https://web.archive.org/web/20091217000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 4 [Cloudstone Curio](https://web.archive.org/web/20091217000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCloudstone%5D+%5BCurio%5D) 
-
-60 Cards 
-
-##### 2 (14)
-
-4 [Warren Instigator](https://web.archive.org/web/20091217000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWarren%5D+%5BInstigator%5D) 4 [Amoeboid Changeling](https://web.archive.org/web/20091217000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAmoeboid%5D+%5BChangeling%5D) 1 [Stingscourger](https://web.archive.org/web/20091217000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStingscourger%5D) 1 [Shrieking Mogg](https://web.archive.org/web/20091217000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShrieking%5D+%5BMogg%5D) 4 [Power of Fire](https://web.archive.org/web/20091217000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPower%5D+%5Bof%5D+%5BFire%5D) 
-
-##### 3 (14)
-
-4 [Goblin Matron](https://web.archive.org/web/20091217000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BMatron%5D) 4 [Goatnapper](https://web.archive.org/web/20091217000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoatnapper%5D) 1 [Sensation Gorger](https://web.archive.org/web/20091217000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSensation%5D+%5BGorger%5D) 1 [Gempalm Incinerator](https://web.archive.org/web/20091217000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGempalm%5D+%5BIncinerator%5D) 4 [Cloudstone Curio](https://web.archive.org/web/20091217000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCloudstone%5D+%5BCurio%5D) 
-
-##### 4 (6)
-
-4 [Embermage Goblin](https://web.archive.org/web/20091217000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEmbermage%5D+%5BGoblin%5D) 2 [Murderous Redcap](https://web.archive.org/web/20091217000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMurderous%5D+%5BRedcap%5D) 
-
-##### 5 (2)
-
-2 [Outrage Shaman](https://web.archive.org/web/20091217000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOutrage%5D+%5BShaman%5D) 
-
-36 Cards 
-
-##### Common (25)
-
-15 [Mountain](https://web.archive.org/web/20091217000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 1 [Island](https://web.archive.org/web/20091217000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 4 [Amoeboid Changeling](https://web.archive.org/web/20091217000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAmoeboid%5D+%5BChangeling%5D) 1 [Stingscourger](https://web.archive.org/web/20091217000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStingscourger%5D) 4 [Power of Fire](https://web.archive.org/web/20091217000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPower%5D+%5Bof%5D+%5BFire%5D) 
-
-##### Uncommon (17)
-
-4 [Goblin Matron](https://web.archive.org/web/20091217000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BMatron%5D) 4 [Goatnapper](https://web.archive.org/web/20091217000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoatnapper%5D) 4 [Embermage Goblin](https://web.archive.org/web/20091217000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEmbermage%5D+%5BGoblin%5D) 1 [Gempalm Incinerator](https://web.archive.org/web/20091217000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGempalm%5D+%5BIncinerator%5D) 2 [Murderous Redcap](https://web.archive.org/web/20091217000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMurderous%5D+%5BRedcap%5D) 2 [Outrage Shaman](https://web.archive.org/web/20091217000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOutrage%5D+%5BShaman%5D) 
-
-##### Rare (14)
-
-4 [Steam Vents](https://web.archive.org/web/20091217000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSteam%5D+%5BVents%5D) 4 [Scalding Tarn](https://web.archive.org/web/20091217000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScalding%5D+%5BTarn%5D) 1 [Sensation Gorger](https://web.archive.org/web/20091217000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSensation%5D+%5BGorger%5D) 1 [Shrieking Mogg](https://web.archive.org/web/20091217000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShrieking%5D+%5BMogg%5D) 4 [Cloudstone Curio](https://web.archive.org/web/20091217000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCloudstone%5D+%5BCurio%5D) 
-
-##### Mythic (4)
-
-4 [Warren Instigator](https://web.archive.org/web/20091217000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWarren%5D+%5BInstigator%5D) 
-
-60 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-
-[Deal Another Hand](https://web.archive.org/web/20091217000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Murderous+Redcap)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Scalding+Tarn)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Cloudstone+Curio)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Amoeboid+Changeling)
-
-a:17:{i:0;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Mountain";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"15";}i:1;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Steam Vents";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";}i:2;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Scalding Tarn";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";}i:3;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Island";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";}i:4;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Warren Instigator";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:5;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Amoeboid Changeling";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:6;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Goblin Matron";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:7;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Goatnapper";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:8;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Embermage Goblin";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:9;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Sensation Gorger";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:10;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Gempalm Incinerator";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:11;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Murderous Redcap";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";}i:12;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Outrage Shaman";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";}i:13;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Stingscourger";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:14;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Shrieking Mogg";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:15;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Power of Fire";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"4";}i:16;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Cloudstone Curio";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"4";}} 
+<section class="archive-deck" data-deck id="fire_of_goblingoats">
+<h2>Fire of GoblinGoats</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (28)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWarren%5D+%5BInstigator%5D">Warren Instigator</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAmoeboid%5D+%5BChangeling%5D">Amoeboid Changeling</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BMatron%5D">Goblin Matron</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoatnapper%5D">Goatnapper</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEmbermage%5D+%5BGoblin%5D">Embermage Goblin</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSensation%5D+%5BGorger%5D">Sensation Gorger</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGempalm%5D+%5BIncinerator%5D">Gempalm Incinerator</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMurderous%5D+%5BRedcap%5D">Murderous Redcap</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOutrage%5D+%5BShaman%5D">Outrage Shaman</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStingscourger%5D">Stingscourger</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShrieking%5D+%5BMogg%5D">Shrieking Mogg</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCloudstone%5D+%5BCurio%5D">Cloudstone Curio</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPower%5D+%5Bof%5D+%5BFire%5D">Power of Fire</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (24)</h4>
+<ul>
+<li data-quantity="15"><span class="archive-deck-quantity">15</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D">Mountain</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSteam%5D+%5BVents%5D">Steam Vents</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScalding%5D+%5BTarn%5D">Scalding Tarn</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D">Island</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
   
 

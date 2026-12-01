@@ -145,218 +145,132 @@ Afterward, Reitzl was shaking his head. "I played that wrong. I had the [Orzhov 
 
 **Rietzl 1, Shenhar 2**
 
-#### Shahar Shenhar's Gruul Aggro
-
-##### 
-
-[![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)](https://web.archive.org/web/20130215000000/http://magic.wizards.com/en/decklist/deck-list-3eadc4374b1393bf3e7d0543e3755939?n=Shahar%20Shenhar%27s%20Gruul%20Aggro)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (28)
-
-4 [Stromkirk Noble](https://web.archive.org/web/20130215000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Stromkirk]+[Noble]) 4 [Rakdos Cackler](https://web.archive.org/web/20130215000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Rakdos]+[Cackler]) 4 [Burning-Tree Emissary](https://web.archive.org/web/20130215000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Burning-Tree]+[Emissary]) 4 [Lightning Mauler](https://web.archive.org/web/20130215000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Lightning]+[Mauler]) 4 [Ash Zealot](https://web.archive.org/web/20130215000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ash]+[Zealot]) 4 [Flinthoof Boar](https://web.archive.org/web/20130215000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Flinthoof]+[Boar]) 4 [Boros Reckoner](https://web.archive.org/web/20130215000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Boros]+[Reckoner]) 
-
-##### Sorcery (4)
-
-4 [Pillar of Flame](https://web.archive.org/web/20130215000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Pillar]+[of]+[Flame]) 
-
-##### Instant (4)
-
-4 [Searing Spear](https://web.archive.org/web/20130215000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Searing]+[Spear]) 
-
-##### Enchantment (6)
-
-4 [Rancor](https://web.archive.org/web/20130215000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Rancor]) 2 [Volcanic Strength](https://web.archive.org/web/20130215000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Volcanic]+[Strength]) 
-
-##### Land (18)
-
-4 [Stomping Ground](https://web.archive.org/web/20130215000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Stomping]+[Ground]) 4 [Rootbound Crag](https://web.archive.org/web/20130215000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Rootbound]+[Crag]) 10 [Mountain](https://web.archive.org/web/20130215000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mountain]) 
-
-60 Cards 
-
-##### Sideboard (15)
-
-2 [Volcanic Strength](https://web.archive.org/web/20130215000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Volcanic]+[Strength]) 4 [Skullcrack](https://web.archive.org/web/20130215000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Skullcrack]) 2 [Blasphemous Act](https://web.archive.org/web/20130215000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Blasphemous]+[Act]) 3 [Domri Rade](https://web.archive.org/web/20130215000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Domri]+[Rade]) 3 [Mizzium Mortars](https://web.archive.org/web/20130215000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mizzium]+[Mortars]) 1 [Hellrider](https://web.archive.org/web/20130215000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Hellrider]) 
-
-##### Red (34)
-
-4 [Stromkirk Noble](https://web.archive.org/web/20130215000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Stromkirk]+[Noble]) 4 [Lightning Mauler](https://web.archive.org/web/20130215000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Lightning]+[Mauler]) 4 [Ash Zealot](https://web.archive.org/web/20130215000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ash]+[Zealot]) 4 [Pillar of Flame](https://web.archive.org/web/20130215000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Pillar]+[of]+[Flame]) 4 [Searing Spear](https://web.archive.org/web/20130215000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Searing]+[Spear]) 4 [Volcanic Strength](https://web.archive.org/web/20130215000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Volcanic]+[Strength]) 4 [Skullcrack](https://web.archive.org/web/20130215000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Skullcrack]) 2 [Blasphemous Act](https://web.archive.org/web/20130215000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Blasphemous]+[Act]) 3 [Mizzium Mortars](https://web.archive.org/web/20130215000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mizzium]+[Mortars]) 1 [Hellrider](https://web.archive.org/web/20130215000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Hellrider]) 
-
-##### Green (8)
-
-4 [Flinthoof Boar](https://web.archive.org/web/20130215000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Flinthoof]+[Boar]) 4 [Rancor](https://web.archive.org/web/20130215000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Rancor]) 
-
-##### Multi colored (15)
-
-4 [Rakdos Cackler](https://web.archive.org/web/20130215000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Rakdos]+[Cackler]) 4 [Burning-Tree Emissary](https://web.archive.org/web/20130215000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Burning-Tree]+[Emissary]) 4 [Boros Reckoner](https://web.archive.org/web/20130215000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Boros]+[Reckoner]) 3 [Domri Rade](https://web.archive.org/web/20130215000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Domri]+[Rade]) 
-
-##### Colorless (18)
-
-4 [Stomping Ground](https://web.archive.org/web/20130215000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Stomping]+[Ground]) 4 [Rootbound Crag](https://web.archive.org/web/20130215000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Rootbound]+[Crag]) 10 [Mountain](https://web.archive.org/web/20130215000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mountain]) 
-
-75 Cards 
-
-##### 1 (16)
-
-4 [Stromkirk Noble](https://web.archive.org/web/20130215000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Stromkirk]+[Noble]) 4 [Rakdos Cackler](https://web.archive.org/web/20130215000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Rakdos]+[Cackler]) 4 [Pillar of Flame](https://web.archive.org/web/20130215000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Pillar]+[of]+[Flame]) 4 [Rancor](https://web.archive.org/web/20130215000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Rancor]) 
-
-##### 2 (31)
-
-4 [Burning-Tree Emissary](https://web.archive.org/web/20130215000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Burning-Tree]+[Emissary]) 4 [Lightning Mauler](https://web.archive.org/web/20130215000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Lightning]+[Mauler]) 4 [Ash Zealot](https://web.archive.org/web/20130215000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ash]+[Zealot]) 4 [Flinthoof Boar](https://web.archive.org/web/20130215000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Flinthoof]+[Boar]) 4 [Searing Spear](https://web.archive.org/web/20130215000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Searing]+[Spear]) 4 [Volcanic Strength](https://web.archive.org/web/20130215000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Volcanic]+[Strength]) 4 [Skullcrack](https://web.archive.org/web/20130215000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Skullcrack]) 3 [Mizzium Mortars](https://web.archive.org/web/20130215000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mizzium]+[Mortars]) 
-
-##### 3 (7)
-
-4 [Boros Reckoner](https://web.archive.org/web/20130215000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Boros]+[Reckoner]) 3 [Domri Rade](https://web.archive.org/web/20130215000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Domri]+[Rade]) 
-
-##### 4 (1)
-
-1 [Hellrider](https://web.archive.org/web/20130215000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Hellrider]) 
-
-##### 9 (2)
-
-2 [Blasphemous Act](https://web.archive.org/web/20130215000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Blasphemous]+[Act]) 
-
-57 Cards 
-
-##### Common (26)
-
-10 [Mountain](https://web.archive.org/web/20130215000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mountain]) 4 [Pillar of Flame](https://web.archive.org/web/20130215000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Pillar]+[of]+[Flame]) 4 [Searing Spear](https://web.archive.org/web/20130215000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Searing]+[Spear]) 4 [Rancor](https://web.archive.org/web/20130215000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Rancor]) 4 [Volcanic Strength](https://web.archive.org/web/20130215000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Volcanic]+[Strength]) 
-
-##### Uncommon (20)
-
-4 [Rakdos Cackler](https://web.archive.org/web/20130215000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Rakdos]+[Cackler]) 4 [Burning-Tree Emissary](https://web.archive.org/web/20130215000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Burning-Tree]+[Emissary]) 4 [Lightning Mauler](https://web.archive.org/web/20130215000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Lightning]+[Mauler]) 4 [Flinthoof Boar](https://web.archive.org/web/20130215000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Flinthoof]+[Boar]) 4 [Skullcrack](https://web.archive.org/web/20130215000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Skullcrack]) 
-
-##### Rare (26)
-
-4 [Stomping Ground](https://web.archive.org/web/20130215000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Stomping]+[Ground]) 4 [Rootbound Crag](https://web.archive.org/web/20130215000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Rootbound]+[Crag]) 4 [Stromkirk Noble](https://web.archive.org/web/20130215000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Stromkirk]+[Noble]) 4 [Ash Zealot](https://web.archive.org/web/20130215000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ash]+[Zealot]) 4 [Boros Reckoner](https://web.archive.org/web/20130215000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Boros]+[Reckoner]) 2 [Blasphemous Act](https://web.archive.org/web/20130215000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Blasphemous]+[Act]) 3 [Mizzium Mortars](https://web.archive.org/web/20130215000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mizzium]+[Mortars]) 1 [Hellrider](https://web.archive.org/web/20130215000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Hellrider]) 
-
-##### Mythic (3)
-
-3 [Domri Rade](https://web.archive.org/web/20130215000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Domri]+[Rade]) 
-
-75 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Stomping+Ground) 
-
-[Deal Another Hand](https://web.archive.org/web/20130215000000/http://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Burning-Tree+Emissary)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Boros+Reckoner)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Lightning+Mauler)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Ash+Zealot)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Stomping+Ground)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Stomping+Ground)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Flinthoof+Boar)
-
-#### Paul Rietzl's The Aristocrats
-
-##### 
-
-[![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)](https://web.archive.org/web/20130215000000/http://magic.wizards.com/en/decklist/deck-list-6eb0fdc47933573b9a4899815edf3d32?n=Paul%20Rietzl%27s%20The%20Aristocrats)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (30)
-
-4 [Doomed Traveler](https://web.archive.org/web/20130215000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Doomed]+[Traveler]) 4 [Champion of the Parish](https://web.archive.org/web/20130215000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Champion]+[of]+[the]+[Parish]) 4 [Cartel Aristocrat](https://web.archive.org/web/20130215000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Cartel]+[Aristocrat]) 4 [Boros Reckoner](https://web.archive.org/web/20130215000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Boros]+[Reckoner]) 4 [Falkenrath Aristocrat](https://web.archive.org/web/20130215000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Falkenrath]+[Aristocrat]) 2 [Skirsdag High Priest](https://web.archive.org/web/20130215000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Skirsdag]+[High]+[Priest]) 2 [Zealous Conscripts](https://web.archive.org/web/20130215000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Zealous]+[Conscripts]) 3 [Knight of Infamy](https://web.archive.org/web/20130215000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Knight]+[of]+[Infamy]) 2 [Silverblade Paladin](https://web.archive.org/web/20130215000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Silverblade]+[Paladin]) 1 [Restoration Angel](https://web.archive.org/web/20130215000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Restoration]+[Angel]) 
-
-##### Sorcery (2)
-
-2 [Lingering Souls](https://web.archive.org/web/20130215000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Lingering]+[Souls]) 
-
-##### Instant (4)
-
-4 [Orzhov Charm](https://web.archive.org/web/20130215000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Orzhov]+[Charm]) 
-
-##### Land (24)
-
-1 [Vault of the Archangel](https://web.archive.org/web/20130215000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Vault]+[of]+[the]+[Archangel]) 4 [Blood Crypt](https://web.archive.org/web/20130215000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Blood]+[Crypt]) 4 [Sacred Foundry](https://web.archive.org/web/20130215000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sacred]+[Foundry]) 4 [Godless Shrine](https://web.archive.org/web/20130215000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Godless]+[Shrine]) 3 [Plains](https://web.archive.org/web/20130215000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Plains]) 3 [Cavern of Souls](https://web.archive.org/web/20130215000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Cavern]+[of]+[Souls]) 4 [Isolated Chapel](https://web.archive.org/web/20130215000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Isolated]+[Chapel]) 1 [Clifftop Retreat](https://web.archive.org/web/20130215000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Clifftop]+[Retreat]) 
-
-60 Cards 
-
-##### Sideboard (15)
-
-1 [Zealous Conscripts](https://web.archive.org/web/20130215000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Zealous]+[Conscripts]) 2 [Lingering Souls](https://web.archive.org/web/20130215000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Lingering]+[Souls]) 2 [Sorin, Lord of Innistrad](https://web.archive.org/web/20130215000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sorin,]+[Lord]+[of]+[Innistrad]) 2 [Blasphemous Act](https://web.archive.org/web/20130215000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Blasphemous]+[Act]) 2 [Rest in Peace](https://web.archive.org/web/20130215000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Rest]+[in]+[Peace]) 3 [Tragic Slip](https://web.archive.org/web/20130215000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Tragic]+[Slip]) 1 [Obzedat, Ghost Council](https://web.archive.org/web/20130215000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Obzedat,]+[Ghost]+[Council]) 1 [Oblivion Ring](https://web.archive.org/web/20130215000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Oblivion]+[Ring]) 1 [Mentor of the Meek](https://web.archive.org/web/20130215000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mentor]+[of]+[the]+[Meek]) 
-
-##### White (19)
-
-4 [Doomed Traveler](https://web.archive.org/web/20130215000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Doomed]+[Traveler]) 4 [Champion of the Parish](https://web.archive.org/web/20130215000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Champion]+[of]+[the]+[Parish]) 2 [Silverblade Paladin](https://web.archive.org/web/20130215000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Silverblade]+[Paladin]) 1 [Restoration Angel](https://web.archive.org/web/20130215000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Restoration]+[Angel]) 4 [Lingering Souls](https://web.archive.org/web/20130215000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Lingering]+[Souls]) 2 [Rest in Peace](https://web.archive.org/web/20130215000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Rest]+[in]+[Peace]) 1 [Oblivion Ring](https://web.archive.org/web/20130215000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Oblivion]+[Ring]) 1 [Mentor of the Meek](https://web.archive.org/web/20130215000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mentor]+[of]+[the]+[Meek]) 
-
-##### Black (8)
-
-2 [Skirsdag High Priest](https://web.archive.org/web/20130215000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Skirsdag]+[High]+[Priest]) 3 [Knight of Infamy](https://web.archive.org/web/20130215000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Knight]+[of]+[Infamy]) 3 [Tragic Slip](https://web.archive.org/web/20130215000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Tragic]+[Slip]) 
-
-##### Red (5)
-
-3 [Zealous Conscripts](https://web.archive.org/web/20130215000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Zealous]+[Conscripts]) 2 [Blasphemous Act](https://web.archive.org/web/20130215000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Blasphemous]+[Act]) 
-
-##### Multi colored (19)
-
-4 [Cartel Aristocrat](https://web.archive.org/web/20130215000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Cartel]+[Aristocrat]) 4 [Boros Reckoner](https://web.archive.org/web/20130215000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Boros]+[Reckoner]) 4 [Falkenrath Aristocrat](https://web.archive.org/web/20130215000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Falkenrath]+[Aristocrat]) 4 [Orzhov Charm](https://web.archive.org/web/20130215000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Orzhov]+[Charm]) 2 [Sorin, Lord of Innistrad](https://web.archive.org/web/20130215000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sorin,]+[Lord]+[of]+[Innistrad]) 1 [Obzedat, Ghost Council](https://web.archive.org/web/20130215000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Obzedat,]+[Ghost]+[Council]) 
-
-##### Colorless (24)
-
-1 [Vault of the Archangel](https://web.archive.org/web/20130215000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Vault]+[of]+[the]+[Archangel]) 4 [Blood Crypt](https://web.archive.org/web/20130215000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Blood]+[Crypt]) 4 [Sacred Foundry](https://web.archive.org/web/20130215000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sacred]+[Foundry]) 4 [Godless Shrine](https://web.archive.org/web/20130215000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Godless]+[Shrine]) 3 [Plains](https://web.archive.org/web/20130215000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Plains]) 3 [Cavern of Souls](https://web.archive.org/web/20130215000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Cavern]+[of]+[Souls]) 4 [Isolated Chapel](https://web.archive.org/web/20130215000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Isolated]+[Chapel]) 1 [Clifftop Retreat](https://web.archive.org/web/20130215000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Clifftop]+[Retreat]) 
-
-75 Cards 
-
-##### 1 (11)
-
-4 [Doomed Traveler](https://web.archive.org/web/20130215000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Doomed]+[Traveler]) 4 [Champion of the Parish](https://web.archive.org/web/20130215000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Champion]+[of]+[the]+[Parish]) 3 [Tragic Slip](https://web.archive.org/web/20130215000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Tragic]+[Slip]) 
-
-##### 2 (15)
-
-4 [Cartel Aristocrat](https://web.archive.org/web/20130215000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Cartel]+[Aristocrat]) 2 [Skirsdag High Priest](https://web.archive.org/web/20130215000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Skirsdag]+[High]+[Priest]) 3 [Knight of Infamy](https://web.archive.org/web/20130215000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Knight]+[of]+[Infamy]) 4 [Orzhov Charm](https://web.archive.org/web/20130215000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Orzhov]+[Charm]) 2 [Rest in Peace](https://web.archive.org/web/20130215000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Rest]+[in]+[Peace]) 
-
-##### 3 (12)
-
-4 [Boros Reckoner](https://web.archive.org/web/20130215000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Boros]+[Reckoner]) 2 [Silverblade Paladin](https://web.archive.org/web/20130215000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Silverblade]+[Paladin]) 4 [Lingering Souls](https://web.archive.org/web/20130215000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Lingering]+[Souls]) 1 [Oblivion Ring](https://web.archive.org/web/20130215000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Oblivion]+[Ring]) 1 [Mentor of the Meek](https://web.archive.org/web/20130215000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mentor]+[of]+[the]+[Meek]) 
-
-##### 4 (7)
-
-4 [Falkenrath Aristocrat](https://web.archive.org/web/20130215000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Falkenrath]+[Aristocrat]) 1 [Restoration Angel](https://web.archive.org/web/20130215000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Restoration]+[Angel]) 2 [Sorin, Lord of Innistrad](https://web.archive.org/web/20130215000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sorin,]+[Lord]+[of]+[Innistrad]) 
-
-##### 5 (4)
-
-3 [Zealous Conscripts](https://web.archive.org/web/20130215000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Zealous]+[Conscripts]) 1 [Obzedat, Ghost Council](https://web.archive.org/web/20130215000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Obzedat,]+[Ghost]+[Council]) 
-
-##### 9 (2)
-
-2 [Blasphemous Act](https://web.archive.org/web/20130215000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Blasphemous]+[Act]) 
-
-51 Cards 
-
-##### Common (10)
-
-3 [Plains](https://web.archive.org/web/20130215000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Plains]) 4 [Doomed Traveler](https://web.archive.org/web/20130215000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Doomed]+[Traveler]) 3 [Tragic Slip](https://web.archive.org/web/20130215000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Tragic]+[Slip]) 
-
-##### Uncommon (16)
-
-4 [Cartel Aristocrat](https://web.archive.org/web/20130215000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Cartel]+[Aristocrat]) 3 [Knight of Infamy](https://web.archive.org/web/20130215000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Knight]+[of]+[Infamy]) 4 [Orzhov Charm](https://web.archive.org/web/20130215000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Orzhov]+[Charm]) 4 [Lingering Souls](https://web.archive.org/web/20130215000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Lingering]+[Souls]) 1 [Oblivion Ring](https://web.archive.org/web/20130215000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Oblivion]+[Ring]) 
-
-##### Rare (42)
-
-1 [Vault of the Archangel](https://web.archive.org/web/20130215000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Vault]+[of]+[the]+[Archangel]) 4 [Blood Crypt](https://web.archive.org/web/20130215000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Blood]+[Crypt]) 4 [Sacred Foundry](https://web.archive.org/web/20130215000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sacred]+[Foundry]) 4 [Godless Shrine](https://web.archive.org/web/20130215000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Godless]+[Shrine]) 3 [Cavern of Souls](https://web.archive.org/web/20130215000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Cavern]+[of]+[Souls]) 4 [Isolated Chapel](https://web.archive.org/web/20130215000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Isolated]+[Chapel]) 1 [Clifftop Retreat](https://web.archive.org/web/20130215000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Clifftop]+[Retreat]) 4 [Champion of the Parish](https://web.archive.org/web/20130215000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Champion]+[of]+[the]+[Parish]) 4 [Boros Reckoner](https://web.archive.org/web/20130215000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Boros]+[Reckoner]) 2 [Skirsdag High Priest](https://web.archive.org/web/20130215000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Skirsdag]+[High]+[Priest]) 3 [Zealous Conscripts](https://web.archive.org/web/20130215000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Zealous]+[Conscripts]) 2 [Silverblade Paladin](https://web.archive.org/web/20130215000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Silverblade]+[Paladin]) 1 [Restoration Angel](https://web.archive.org/web/20130215000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Restoration]+[Angel]) 2 [Blasphemous Act](https://web.archive.org/web/20130215000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Blasphemous]+[Act]) 2 [Rest in Peace](https://web.archive.org/web/20130215000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Rest]+[in]+[Peace]) 1 [Mentor of the Meek](https://web.archive.org/web/20130215000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mentor]+[of]+[the]+[Meek]) 
-
-##### Mythic (7)
-
-4 [Falkenrath Aristocrat](https://web.archive.org/web/20130215000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Falkenrath]+[Aristocrat]) 2 [Sorin, Lord of Innistrad](https://web.archive.org/web/20130215000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sorin,]+[Lord]+[of]+[Innistrad]) 1 [Obzedat, Ghost Council](https://web.archive.org/web/20130215000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Obzedat,]+[Ghost]+[Council]) 
-
-75 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Vault+of+the+Archangel) 
-
-[Deal Another Hand](https://web.archive.org/web/20130215000000/http://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Orzhov+Charm)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Boros+Reckoner)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Champion+of+the+Parish)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Blood+Crypt)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Doomed+Traveler)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Plains)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Boros+Reckoner)
+<section class="archive-deck" data-deck id="shahar_shenhars_gruul_aggro">
+<h2>Shahar Shenhar's Gruul Aggro</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (28)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Stromkirk]+[Noble]">Stromkirk Noble</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Rakdos]+[Cackler]">Rakdos Cackler</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Burning-Tree]+[Emissary]">Burning-Tree Emissary</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Lightning]+[Mauler]">Lightning Mauler</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ash]+[Zealot]">Ash Zealot</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Flinthoof]+[Boar]">Flinthoof Boar</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Boros]+[Reckoner]">Boros Reckoner</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Pillar]+[of]+[Flame]">Pillar of Flame</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Searing]+[Spear]">Searing Spear</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (6)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Rancor]">Rancor</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Volcanic]+[Strength]">Volcanic Strength</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (18)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Stomping]+[Ground]">Stomping Ground</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Rootbound]+[Crag]">Rootbound Crag</a></li>
+<li data-quantity="10"><span class="archive-deck-quantity">10</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mountain]">Mountain</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (15)</h3>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Volcanic]+[Strength]">Volcanic Strength</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Skullcrack]">Skullcrack</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Blasphemous]+[Act]">Blasphemous Act</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Domri]+[Rade]">Domri Rade</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mizzium]+[Mortars]">Mizzium Mortars</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Hellrider]">Hellrider</a></li>
+</ul>
+</div>
+</div>
+</div>
+</section>
+
+<section class="archive-deck" data-deck id="paul_rietzls_the_aristocrats">
+<h2>Paul Rietzl's The Aristocrats</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (30)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Doomed]+[Traveler]">Doomed Traveler</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Champion]+[of]+[the]+[Parish]">Champion of the Parish</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Cartel]+[Aristocrat]">Cartel Aristocrat</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Boros]+[Reckoner]">Boros Reckoner</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Falkenrath]+[Aristocrat]">Falkenrath Aristocrat</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Skirsdag]+[High]+[Priest]">Skirsdag High Priest</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Zealous]+[Conscripts]">Zealous Conscripts</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Knight]+[of]+[Infamy]">Knight of Infamy</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Silverblade]+[Paladin]">Silverblade Paladin</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Restoration]+[Angel]">Restoration Angel</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (2)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Lingering]+[Souls]">Lingering Souls</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Orzhov]+[Charm]">Orzhov Charm</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (24)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Vault]+[of]+[the]+[Archangel]">Vault of the Archangel</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Blood]+[Crypt]">Blood Crypt</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sacred]+[Foundry]">Sacred Foundry</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Godless]+[Shrine]">Godless Shrine</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Plains]">Plains</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Cavern]+[of]+[Souls]">Cavern of Souls</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Isolated]+[Chapel]">Isolated Chapel</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Clifftop]+[Retreat]">Clifftop Retreat</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (15)</h3>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Zealous]+[Conscripts]">Zealous Conscripts</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Lingering]+[Souls]">Lingering Souls</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sorin,]+[Lord]+[of]+[Innistrad]">Sorin, Lord of Innistrad</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Blasphemous]+[Act]">Blasphemous Act</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Rest]+[in]+[Peace]">Rest in Peace</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Tragic]+[Slip]">Tragic Slip</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Obzedat,]+[Ghost]+[Council]">Obzedat, Ghost Council</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Oblivion]+[Ring]">Oblivion Ring</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mentor]+[of]+[the]+[Meek]">Mentor of the Meek</a></li>
+</ul>
+</div>
+</div>
+</div>
+</section>

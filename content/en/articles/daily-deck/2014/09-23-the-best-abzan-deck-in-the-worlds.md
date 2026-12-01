@@ -66,116 +66,76 @@ Today's deck belongs to none other than [2007 World Champion](https://web.archiv
 
 You might see some familiar faces in this deck, as many of its cards are currently Standard legal! [Llanowar Elves](https://web.archive.org/web/20140923000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Llanowar+Elves) has gotten a facelift and become [Elvish Mystic](https://web.archive.org/web/20140923000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Elvish+Mystic), while [Thoughtseize](https://web.archive.org/web/20140923000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thoughtseize); [Liliana Vess](https://web.archive.org/web/20140923000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Liliana+Vess); and [Urborg, Tomb of Yawgmoth](https://web.archive.org/web/20140923000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Urborg%2C+Tomb+of+Yawgmoth) are cards that are again Standard legal. When building your Abzan decks, perhaps you can learn a thing or two from a World Champion!
 
-#### Uri Peleg's Abzan Midrange deck
-
-##### 
-
-[![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)](https://web.archive.org/web/20140923000000/http://magic.wizards.com/en/decklist/deck-list-c624d8643a93d1e40baa5fc6a0b02a90.txt?n=Uri%20Peleg%27s%20Abzan%20Midrange%20deck)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Planeswalker (4)
-
-3 [Garruk Wildspeaker](https://web.archive.org/web/20140923000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Garruk%2BWildspeaker) 1 [Liliana Vess](https://web.archive.org/web/20140923000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Liliana%2BVess) 
-
-##### Creature (23)
-
-3 [Shriekmaw](https://web.archive.org/web/20140923000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Shriekmaw) 4 [Tarmogoyf](https://web.archive.org/web/20140923000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Tarmogoyf) 4 [Doran, the Siege Tower](https://web.archive.org/web/20140923000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Doran%252C%2Bthe%2BSiege%2BTower) 4 [Birds of Paradise](https://web.archive.org/web/20140923000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Birds%2Bof%2BParadise) 3 [Llanowar Elves](https://web.archive.org/web/20140923000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Llanowar%2BElves) 4 [Ohran Viper](https://web.archive.org/web/20140923000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Ohran%2BViper) 1 [Hypnotic Specter](https://web.archive.org/web/20140923000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Hypnotic%2BSpecter) 
-
-##### Sorcery (6)
-
-4 [Thoughtseize](https://web.archive.org/web/20140923000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Thoughtseize) 2 [Profane Command](https://web.archive.org/web/20140923000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Profane%2BCommand) 
-
-##### Land (23)
-
-4 [Gilt-Leaf Palace](https://web.archive.org/web/20140923000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Gilt-Leaf%2BPalace) 2 [Urborg, Tomb of Yawgmoth](https://web.archive.org/web/20140923000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Urborg%252C%2BTomb%2Bof%2BYawgmoth) 4 [Llanowar Wastes](https://web.archive.org/web/20140923000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Llanowar%2BWastes) 1 [Brushland](https://web.archive.org/web/20140923000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Brushland) 3 [Caves of Koilos](https://web.archive.org/web/20140923000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Caves%2Bof%2BKoilos) 2 [Gemstone Mine](https://web.archive.org/web/20140923000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Gemstone%2BMine) 4 [Treetop Village](https://web.archive.org/web/20140923000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Treetop%2BVillage) 1 [Horizon Canopy](https://web.archive.org/web/20140923000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Horizon%2BCanopy) 1 [Pendelhaven](https://web.archive.org/web/20140923000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Pendelhaven) 1 [Forest](https://web.archive.org/web/20140923000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Forest) 
-
-##### Tribal instant (4)
-
-2 [Eyeblight's Ending](https://web.archive.org/web/20140923000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Eyeblight%2527s%2BEnding) 2 [Nameless Inversion](https://web.archive.org/web/20140923000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Nameless%2BInversion) 
-
-60 Cards 
-
-##### Sideboard (15)
-
-1 [Shriekmaw](https://web.archive.org/web/20140923000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Shriekmaw) 3 [Riftsweeper](https://web.archive.org/web/20140923000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Riftsweeper) 2 [Stupor](https://web.archive.org/web/20140923000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Stupor) 2 [Nath of the Gilt-Leaf](https://web.archive.org/web/20140923000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Nath%2Bof%2Bthe%2BGilt-Leaf) 2 [Cloudthresher](https://web.archive.org/web/20140923000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Cloudthresher) 1 [Oblivion Ring](https://web.archive.org/web/20140923000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Oblivion%2BRing) 2 [Loxodon Warhammer](https://web.archive.org/web/20140923000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Loxodon%2BWarhammer) 2 [Serrated Arrows](https://web.archive.org/web/20140923000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Serrated%2BArrows) 
-
-##### White (1)
-
-1 [Oblivion Ring](https://web.archive.org/web/20140923000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Oblivion%2BRing) 
-
-##### Black (18)
-
-4 [Shriekmaw](https://web.archive.org/web/20140923000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Shriekmaw) 1 [Hypnotic Specter](https://web.archive.org/web/20140923000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Hypnotic%2BSpecter) 2 [Eyeblight's Ending](https://web.archive.org/web/20140923000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Eyeblight%2527s%2BEnding) 2 [Nameless Inversion](https://web.archive.org/web/20140923000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Nameless%2BInversion) 1 [Liliana Vess](https://web.archive.org/web/20140923000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Liliana%2BVess) 4 [Thoughtseize](https://web.archive.org/web/20140923000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Thoughtseize) 2 [Profane Command](https://web.archive.org/web/20140923000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Profane%2BCommand) 2 [Stupor](https://web.archive.org/web/20140923000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Stupor) 
-
-##### Green (23)
-
-4 [Tarmogoyf](https://web.archive.org/web/20140923000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Tarmogoyf) 4 [Birds of Paradise](https://web.archive.org/web/20140923000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Birds%2Bof%2BParadise) 3 [Llanowar Elves](https://web.archive.org/web/20140923000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Llanowar%2BElves) 4 [Ohran Viper](https://web.archive.org/web/20140923000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Ohran%2BViper) 3 [Garruk Wildspeaker](https://web.archive.org/web/20140923000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Garruk%2BWildspeaker) 3 [Riftsweeper](https://web.archive.org/web/20140923000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Riftsweeper) 2 [Cloudthresher](https://web.archive.org/web/20140923000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Cloudthresher) 
-
-##### Multi colored (6)
-
-4 [Doran, the Siege Tower](https://web.archive.org/web/20140923000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Doran%252C%2Bthe%2BSiege%2BTower) 2 [Nath of the Gilt-Leaf](https://web.archive.org/web/20140923000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Nath%2Bof%2Bthe%2BGilt-Leaf) 
-
-##### Colorless (27)
-
-4 [Gilt-Leaf Palace](https://web.archive.org/web/20140923000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Gilt-Leaf%2BPalace) 2 [Urborg, Tomb of Yawgmoth](https://web.archive.org/web/20140923000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Urborg%252C%2BTomb%2Bof%2BYawgmoth) 4 [Llanowar Wastes](https://web.archive.org/web/20140923000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Llanowar%2BWastes) 1 [Brushland](https://web.archive.org/web/20140923000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Brushland) 3 [Caves of Koilos](https://web.archive.org/web/20140923000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Caves%2Bof%2BKoilos) 2 [Gemstone Mine](https://web.archive.org/web/20140923000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Gemstone%2BMine) 4 [Treetop Village](https://web.archive.org/web/20140923000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Treetop%2BVillage) 1 [Horizon Canopy](https://web.archive.org/web/20140923000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Horizon%2BCanopy) 1 [Pendelhaven](https://web.archive.org/web/20140923000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Pendelhaven) 1 [Forest](https://web.archive.org/web/20140923000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Forest) 2 [Loxodon Warhammer](https://web.archive.org/web/20140923000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Loxodon%2BWarhammer) 2 [Serrated Arrows](https://web.archive.org/web/20140923000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Serrated%2BArrows) 
-
-75 Cards 
-
-##### 1 (11)
-
-4 [Birds of Paradise](https://web.archive.org/web/20140923000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Birds%2Bof%2BParadise) 3 [Llanowar Elves](https://web.archive.org/web/20140923000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Llanowar%2BElves) 4 [Thoughtseize](https://web.archive.org/web/20140923000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Thoughtseize) 
-
-##### 2 (11)
-
-4 [Tarmogoyf](https://web.archive.org/web/20140923000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Tarmogoyf) 2 [Nameless Inversion](https://web.archive.org/web/20140923000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Nameless%2BInversion) 2 [Profane Command](https://web.archive.org/web/20140923000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Profane%2BCommand) 3 [Riftsweeper](https://web.archive.org/web/20140923000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Riftsweeper) 
-
-##### 3 (16)
-
-4 [Doran, the Siege Tower](https://web.archive.org/web/20140923000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Doran%252C%2Bthe%2BSiege%2BTower) 4 [Ohran Viper](https://web.archive.org/web/20140923000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Ohran%2BViper) 1 [Hypnotic Specter](https://web.archive.org/web/20140923000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Hypnotic%2BSpecter) 2 [Eyeblight's Ending](https://web.archive.org/web/20140923000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Eyeblight%2527s%2BEnding) 2 [Stupor](https://web.archive.org/web/20140923000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Stupor) 1 [Oblivion Ring](https://web.archive.org/web/20140923000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Oblivion%2BRing) 2 [Loxodon Warhammer](https://web.archive.org/web/20140923000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Loxodon%2BWarhammer) 
-
-##### 4 (5)
-
-3 [Garruk Wildspeaker](https://web.archive.org/web/20140923000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Garruk%2BWildspeaker) 2 [Serrated Arrows](https://web.archive.org/web/20140923000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Serrated%2BArrows) 
-
-##### 5 (7)
-
-4 [Shriekmaw](https://web.archive.org/web/20140923000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Shriekmaw) 1 [Liliana Vess](https://web.archive.org/web/20140923000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Liliana%2BVess) 2 [Nath of the Gilt-Leaf](https://web.archive.org/web/20140923000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Nath%2Bof%2Bthe%2BGilt-Leaf) 
-
-##### 6 (2)
-
-2 [Cloudthresher](https://web.archive.org/web/20140923000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Cloudthresher) 
-
-52 Cards 
-
-##### Common (15)
-
-2 [Gemstone Mine](https://web.archive.org/web/20140923000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Gemstone%2BMine) 1 [Pendelhaven](https://web.archive.org/web/20140923000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Pendelhaven) 1 [Forest](https://web.archive.org/web/20140923000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Forest) 3 [Llanowar Elves](https://web.archive.org/web/20140923000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Llanowar%2BElves) 2 [Eyeblight's Ending](https://web.archive.org/web/20140923000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Eyeblight%2527s%2BEnding) 2 [Nameless Inversion](https://web.archive.org/web/20140923000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Nameless%2BInversion) 2 [Stupor](https://web.archive.org/web/20140923000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Stupor) 2 [Serrated Arrows](https://web.archive.org/web/20140923000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Serrated%2BArrows) 
-
-##### Uncommon (12)
-
-4 [Treetop Village](https://web.archive.org/web/20140923000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Treetop%2BVillage) 4 [Shriekmaw](https://web.archive.org/web/20140923000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Shriekmaw) 3 [Riftsweeper](https://web.archive.org/web/20140923000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Riftsweeper) 1 [Oblivion Ring](https://web.archive.org/web/20140923000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Oblivion%2BRing) 
-
-##### Rare (36)
-
-4 [Gilt-Leaf Palace](https://web.archive.org/web/20140923000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Gilt-Leaf%2BPalace) 2 [Urborg, Tomb of Yawgmoth](https://web.archive.org/web/20140923000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Urborg%252C%2BTomb%2Bof%2BYawgmoth) 4 [Llanowar Wastes](https://web.archive.org/web/20140923000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Llanowar%2BWastes) 1 [Brushland](https://web.archive.org/web/20140923000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Brushland) 3 [Caves of Koilos](https://web.archive.org/web/20140923000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Caves%2Bof%2BKoilos) 1 [Horizon Canopy](https://web.archive.org/web/20140923000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Horizon%2BCanopy) 4 [Birds of Paradise](https://web.archive.org/web/20140923000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Birds%2Bof%2BParadise) 4 [Ohran Viper](https://web.archive.org/web/20140923000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Ohran%2BViper) 1 [Hypnotic Specter](https://web.archive.org/web/20140923000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Hypnotic%2BSpecter) 4 [Thoughtseize](https://web.archive.org/web/20140923000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Thoughtseize) 2 [Profane Command](https://web.archive.org/web/20140923000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Profane%2BCommand) 2 [Nath of the Gilt-Leaf](https://web.archive.org/web/20140923000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Nath%2Bof%2Bthe%2BGilt-Leaf) 2 [Cloudthresher](https://web.archive.org/web/20140923000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Cloudthresher) 2 [Loxodon Warhammer](https://web.archive.org/web/20140923000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Loxodon%2BWarhammer) 
-
-##### Mythic (12)
-
-4 [Tarmogoyf](https://web.archive.org/web/20140923000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Tarmogoyf) 4 [Doran, the Siege Tower](https://web.archive.org/web/20140923000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Doran%252C%2Bthe%2BSiege%2BTower) 3 [Garruk Wildspeaker](https://web.archive.org/web/20140923000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Garruk%2BWildspeaker) 1 [Liliana Vess](https://web.archive.org/web/20140923000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Liliana%2BVess) 
-
-75 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Gilt-Leaf+Palace) 
-
-[Deal Another Hand](https://web.archive.org/web/20140923000000/http://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Tarmogoyf)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Nameless+Inversion)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Gilt-Leaf+Palace)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Llanowar+Wastes)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Brushland)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Nameless+Inversion)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Doran%2C+the+Siege+Tower)
+<section class="archive-deck" data-deck id="uri_pelegs_abzan_midrange_deck">
+<h2>Uri Peleg's Abzan Midrange deck</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Planeswalker (4)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Garruk%2BWildspeaker">Garruk Wildspeaker</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Liliana%2BVess">Liliana Vess</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Creature (23)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Shriekmaw">Shriekmaw</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Tarmogoyf">Tarmogoyf</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Doran%252C%2Bthe%2BSiege%2BTower">Doran, the Siege Tower</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Birds%2Bof%2BParadise">Birds of Paradise</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Llanowar%2BElves">Llanowar Elves</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Ohran%2BViper">Ohran Viper</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Hypnotic%2BSpecter">Hypnotic Specter</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (6)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Thoughtseize">Thoughtseize</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Profane%2BCommand">Profane Command</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (23)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Gilt-Leaf%2BPalace">Gilt-Leaf Palace</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Urborg%252C%2BTomb%2Bof%2BYawgmoth">Urborg, Tomb of Yawgmoth</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Llanowar%2BWastes">Llanowar Wastes</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Brushland">Brushland</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Caves%2Bof%2BKoilos">Caves of Koilos</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Gemstone%2BMine">Gemstone Mine</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Treetop%2BVillage">Treetop Village</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Horizon%2BCanopy">Horizon Canopy</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Pendelhaven">Pendelhaven</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Forest">Forest</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Tribal instant (4)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Eyeblight%2527s%2BEnding">Eyeblight's Ending</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Nameless%2BInversion">Nameless Inversion</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (15)</h3>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Shriekmaw">Shriekmaw</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Riftsweeper">Riftsweeper</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Stupor">Stupor</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Nath%2Bof%2Bthe%2BGilt-Leaf">Nath of the Gilt-Leaf</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Cloudthresher">Cloudthresher</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Oblivion%2BRing">Oblivion Ring</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Loxodon%2BWarhammer">Loxodon Warhammer</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Serrated%2BArrows">Serrated Arrows</a></li>
+</ul>
+</div>
+</div>
+</div>
+</section>

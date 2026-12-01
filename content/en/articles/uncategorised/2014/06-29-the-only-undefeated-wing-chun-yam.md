@@ -97,123 +97,89 @@ He hopes he'll have some hardware to take back with him.
 
 With three rounds to play, Yam needs one win to secure a Top 8 berth. Here's the deck he'll be battling with to get there.
 
-#### Wing Chun Yam, Red-Green Aggro
-
-##### 
-
- ![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (16)
-
-1 [Satyr Rambler](https://web.archive.org/web/20140629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSatyr%5D+%5BRambler%5D) 1 [Agent of Horizons](https://web.archive.org/web/20140629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAgent%5D+%5Bof%5D+%5BHorizons%5D) 1 [Nessian Asp](https://web.archive.org/web/20140629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNessian%5D+%5BAsp%5D) 1 [Satyr Hedonist](https://web.archive.org/web/20140629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSatyr%5D+%5BHedonist%5D) 1 [Thunder Brute](https://web.archive.org/web/20140629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThunder%5D+%5BBrute%5D) 1 [Hero of Leina Tower](https://web.archive.org/web/20140629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHero%5D+%5Bof%5D+%5BLeina%5D+%5BTower%5D) 1 [Satyr Wayfinder](https://web.archive.org/web/20140629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSatyr%5D+%5BWayfinder%5D) 1 [Scourge of Skola Vale](https://web.archive.org/web/20140629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScourge%5D+%5Bof%5D+%5BSkola%5D+%5BVale%5D) 1 [Snake of the Golden Grove](https://web.archive.org/web/20140629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSnake%5D+%5Bof%5D+%5Bthe%5D+%5BGolden%5D+%5BGrove%5D) 1 [Swordwise Centaur](https://web.archive.org/web/20140629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwordwise%5D+%5BCentaur%5D) 1 [Bladetusk Boar](https://web.archive.org/web/20140629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBladetusk%5D+%5BBoar%5D) 2 [Pensive Minotaur](https://web.archive.org/web/20140629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPensive%5D+%5BMinotaur%5D) 1 [Pheres-Band Thunderhoof](https://web.archive.org/web/20140629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPheres-Band%5D+%5BThunderhoof%5D) 1 [Ravenous Leucrocota](https://web.archive.org/web/20140629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRavenous%5D+%5BLeucrocota%5D) 1 [Satyr Grovedancer](https://web.archive.org/web/20140629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSatyr%5D+%5BGrovedancer%5D) 
-
-##### Sorcery (1)
-
-1 [Portent of Betrayal](https://web.archive.org/web/20140629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPortent%5D+%5Bof%5D+%5BBetrayal%5D) 
-
-##### Instant (5)
-
-1 [Fall of the Hammer](https://web.archive.org/web/20140629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFall%5D+%5Bof%5D+%5Bthe%5D+%5BHammer%5D) 2 [Rise to the Challenge](https://web.archive.org/web/20140629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRise%5D+%5Bto%5D+%5Bthe%5D+%5BChallenge%5D) 1 [Magma Spray](https://web.archive.org/web/20140629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMagma%5D+%5BSpray%5D) 1 [Rouse the Mob](https://web.archive.org/web/20140629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRouse%5D+%5Bthe%5D+%5BMob%5D) 
-
-##### Enchantment (1)
-
-1 [Raised by Wolves](https://web.archive.org/web/20140629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRaised%5D+%5Bby%5D+%5BWolves%5D) 
-
-##### Land (17)
-
-9 [Forest](https://web.archive.org/web/20140629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 8 [Mountain](https://web.archive.org/web/20140629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 
-
-40 Cards 
-
-##### Sideboard (18)
-
-1 [Fleetfeather Sandals](https://web.archive.org/web/20140629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFleetfeather%5D+%5BSandals%5D) 1 [Fleshmad Steed](https://web.archive.org/web/20140629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFleshmad%5D+%5BSteed%5D) 1 [Boulderfall](https://web.archive.org/web/20140629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBoulderfall%5D) 1 [Spearpoint Oread](https://web.archive.org/web/20140629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpearpoint%5D+%5BOread%5D) 1 [Titan's Strength](https://web.archive.org/web/20140629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTitan%5D+%5BStrength%5D) 1 [Nylea's Presence](https://web.archive.org/web/20140629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNylea%5D+%5BPresence%5D) 1 [Ordeal of Nylea](https://web.archive.org/web/20140629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOrdeal%5D+%5Bof%5D+%5BNylea%5D) 1 [Shredding Winds](https://web.archive.org/web/20140629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShredding%5D+%5BWinds%5D) 1 [Kiora's Follower](https://web.archive.org/web/20140629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKiora%5D+%5BFollower%5D) 1 [Akroan Conscriptor](https://web.archive.org/web/20140629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAkroan%5D+%5BConscriptor%5D) 1 [Cyclops of One-Eyed Pass](https://web.archive.org/web/20140629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCyclops%5D+%5Bof%5D+%5BOne-Eyed%5D+%5BPass%5D) 1 [Aspect of Hydra](https://web.archive.org/web/20140629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAspect%5D+%5Bof%5D+%5BHydra%5D) 1 [Stonewise Fortifier](https://web.archive.org/web/20140629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStonewise%5D+%5BFortifier%5D) 1 [Eidolon of the Great Revel](https://web.archive.org/web/20140629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEidolon%5D+%5Bof%5D+%5Bthe%5D+%5BGreat%5D+%5BRevel%5D) 1 [Font of Ire](https://web.archive.org/web/20140629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFont%5D+%5Bof%5D+%5BIre%5D) 1 [Desecration Plague](https://web.archive.org/web/20140629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDesecration%5D+%5BPlague%5D) 1 [Font of Fertility](https://web.archive.org/web/20140629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFont%5D+%5Bof%5D+%5BFertility%5D) 1 [Strength from the Fallen](https://web.archive.org/web/20140629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStrength%5D+%5Bfrom%5D+%5Bthe%5D+%5BFallen%5D) 
-
-##### White (1)
-
-1 [Stonewise Fortifier](https://web.archive.org/web/20140629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStonewise%5D+%5BFortifier%5D) 
-
-##### Black (1)
-
-1 [Fleshmad Steed](https://web.archive.org/web/20140629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFleshmad%5D+%5BSteed%5D) 
-
-##### Red (18)
-
-1 [Portent of Betrayal](https://web.archive.org/web/20140629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPortent%5D+%5Bof%5D+%5BBetrayal%5D) 1 [Satyr Rambler](https://web.archive.org/web/20140629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSatyr%5D+%5BRambler%5D) 1 [Fall of the Hammer](https://web.archive.org/web/20140629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFall%5D+%5Bof%5D+%5Bthe%5D+%5BHammer%5D) 2 [Rise to the Challenge](https://web.archive.org/web/20140629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRise%5D+%5Bto%5D+%5Bthe%5D+%5BChallenge%5D) 1 [Thunder Brute](https://web.archive.org/web/20140629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThunder%5D+%5BBrute%5D) 1 [Bladetusk Boar](https://web.archive.org/web/20140629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBladetusk%5D+%5BBoar%5D) 1 [Magma Spray](https://web.archive.org/web/20140629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMagma%5D+%5BSpray%5D) 2 [Pensive Minotaur](https://web.archive.org/web/20140629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPensive%5D+%5BMinotaur%5D) 1 [Rouse the Mob](https://web.archive.org/web/20140629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRouse%5D+%5Bthe%5D+%5BMob%5D) 1 [Boulderfall](https://web.archive.org/web/20140629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBoulderfall%5D) 1 [Spearpoint Oread](https://web.archive.org/web/20140629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpearpoint%5D+%5BOread%5D) 1 [Titan's Strength](https://web.archive.org/web/20140629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTitan%5D+%5BStrength%5D) 1 [Akroan Conscriptor](https://web.archive.org/web/20140629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAkroan%5D+%5BConscriptor%5D) 1 [Cyclops of One-Eyed Pass](https://web.archive.org/web/20140629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCyclops%5D+%5Bof%5D+%5BOne-Eyed%5D+%5BPass%5D) 1 [Eidolon of the Great Revel](https://web.archive.org/web/20140629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEidolon%5D+%5Bof%5D+%5Bthe%5D+%5BGreat%5D+%5BRevel%5D) 1 [Font of Ire](https://web.archive.org/web/20140629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFont%5D+%5Bof%5D+%5BIre%5D) 
-
-##### Green (19)
-
-1 [Agent of Horizons](https://web.archive.org/web/20140629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAgent%5D+%5Bof%5D+%5BHorizons%5D) 1 [Nessian Asp](https://web.archive.org/web/20140629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNessian%5D+%5BAsp%5D) 1 [Satyr Hedonist](https://web.archive.org/web/20140629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSatyr%5D+%5BHedonist%5D) 1 [Hero of Leina Tower](https://web.archive.org/web/20140629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHero%5D+%5Bof%5D+%5BLeina%5D+%5BTower%5D) 1 [Raised by Wolves](https://web.archive.org/web/20140629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRaised%5D+%5Bby%5D+%5BWolves%5D) 1 [Satyr Wayfinder](https://web.archive.org/web/20140629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSatyr%5D+%5BWayfinder%5D) 1 [Scourge of Skola Vale](https://web.archive.org/web/20140629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScourge%5D+%5Bof%5D+%5BSkola%5D+%5BVale%5D) 1 [Snake of the Golden Grove](https://web.archive.org/web/20140629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSnake%5D+%5Bof%5D+%5Bthe%5D+%5BGolden%5D+%5BGrove%5D) 1 [Swordwise Centaur](https://web.archive.org/web/20140629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwordwise%5D+%5BCentaur%5D) 1 [Pheres-Band Thunderhoof](https://web.archive.org/web/20140629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPheres-Band%5D+%5BThunderhoof%5D) 1 [Ravenous Leucrocota](https://web.archive.org/web/20140629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRavenous%5D+%5BLeucrocota%5D) 1 [Satyr Grovedancer](https://web.archive.org/web/20140629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSatyr%5D+%5BGrovedancer%5D) 1 [Nylea's Presence](https://web.archive.org/web/20140629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNylea%5D+%5BPresence%5D) 1 [Ordeal of Nylea](https://web.archive.org/web/20140629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOrdeal%5D+%5Bof%5D+%5BNylea%5D) 1 [Shredding Winds](https://web.archive.org/web/20140629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShredding%5D+%5BWinds%5D) 1 [Aspect of Hydra](https://web.archive.org/web/20140629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAspect%5D+%5Bof%5D+%5BHydra%5D) 1 [Desecration Plague](https://web.archive.org/web/20140629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDesecration%5D+%5BPlague%5D) 1 [Font of Fertility](https://web.archive.org/web/20140629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFont%5D+%5Bof%5D+%5BFertility%5D) 1 [Strength from the Fallen](https://web.archive.org/web/20140629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStrength%5D+%5Bfrom%5D+%5Bthe%5D+%5BFallen%5D) 
-
-##### Multi colored (1)
-
-1 [Kiora's Follower](https://web.archive.org/web/20140629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKiora%5D+%5BFollower%5D) 
-
-##### Colorless (18)
-
-9 [Forest](https://web.archive.org/web/20140629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 8 [Mountain](https://web.archive.org/web/20140629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 1 [Fleetfeather Sandals](https://web.archive.org/web/20140629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFleetfeather%5D+%5BSandals%5D) 
-
-58 Cards 
-
-##### 1 (6)
-
-1 [Hero of Leina Tower](https://web.archive.org/web/20140629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHero%5D+%5Bof%5D+%5BLeina%5D+%5BTower%5D) 1 [Magma Spray](https://web.archive.org/web/20140629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMagma%5D+%5BSpray%5D) 1 [Rouse the Mob](https://web.archive.org/web/20140629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRouse%5D+%5Bthe%5D+%5BMob%5D) 1 [Titan's Strength](https://web.archive.org/web/20140629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTitan%5D+%5BStrength%5D) 1 [Aspect of Hydra](https://web.archive.org/web/20140629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAspect%5D+%5Bof%5D+%5BHydra%5D) 1 [Font of Fertility](https://web.archive.org/web/20140629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFont%5D+%5Bof%5D+%5BFertility%5D) 
-
-##### 2 (17)
-
-1 [Satyr Rambler](https://web.archive.org/web/20140629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSatyr%5D+%5BRambler%5D) 1 [Satyr Hedonist](https://web.archive.org/web/20140629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSatyr%5D+%5BHedonist%5D) 1 [Fall of the Hammer](https://web.archive.org/web/20140629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFall%5D+%5Bof%5D+%5Bthe%5D+%5BHammer%5D) 2 [Rise to the Challenge](https://web.archive.org/web/20140629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRise%5D+%5Bto%5D+%5Bthe%5D+%5BChallenge%5D) 1 [Satyr Wayfinder](https://web.archive.org/web/20140629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSatyr%5D+%5BWayfinder%5D) 1 [Swordwise Centaur](https://web.archive.org/web/20140629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwordwise%5D+%5BCentaur%5D) 1 [Satyr Grovedancer](https://web.archive.org/web/20140629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSatyr%5D+%5BGrovedancer%5D) 1 [Fleetfeather Sandals](https://web.archive.org/web/20140629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFleetfeather%5D+%5BSandals%5D) 1 [Fleshmad Steed](https://web.archive.org/web/20140629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFleshmad%5D+%5BSteed%5D) 1 [Nylea's Presence](https://web.archive.org/web/20140629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNylea%5D+%5BPresence%5D) 1 [Ordeal of Nylea](https://web.archive.org/web/20140629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOrdeal%5D+%5Bof%5D+%5BNylea%5D) 1 [Kiora's Follower](https://web.archive.org/web/20140629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKiora%5D+%5BFollower%5D) 1 [Stonewise Fortifier](https://web.archive.org/web/20140629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStonewise%5D+%5BFortifier%5D) 1 [Eidolon of the Great Revel](https://web.archive.org/web/20140629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEidolon%5D+%5Bof%5D+%5Bthe%5D+%5BGreat%5D+%5BRevel%5D) 1 [Font of Ire](https://web.archive.org/web/20140629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFont%5D+%5Bof%5D+%5BIre%5D) 1 [Strength from the Fallen](https://web.archive.org/web/20140629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStrength%5D+%5Bfrom%5D+%5Bthe%5D+%5BFallen%5D) 
-
-##### 3 (6)
-
-1 [Agent of Horizons](https://web.archive.org/web/20140629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAgent%5D+%5Bof%5D+%5BHorizons%5D) 1 [Scourge of Skola Vale](https://web.archive.org/web/20140629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScourge%5D+%5Bof%5D+%5BSkola%5D+%5BVale%5D) 2 [Pensive Minotaur](https://web.archive.org/web/20140629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPensive%5D+%5BMinotaur%5D) 1 [Spearpoint Oread](https://web.archive.org/web/20140629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpearpoint%5D+%5BOread%5D) 1 [Shredding Winds](https://web.archive.org/web/20140629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShredding%5D+%5BWinds%5D) 
-
-##### 4 (5)
-
-1 [Portent of Betrayal](https://web.archive.org/web/20140629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPortent%5D+%5Bof%5D+%5BBetrayal%5D) 1 [Bladetusk Boar](https://web.archive.org/web/20140629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBladetusk%5D+%5BBoar%5D) 1 [Ravenous Leucrocota](https://web.archive.org/web/20140629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRavenous%5D+%5BLeucrocota%5D) 1 [Cyclops of One-Eyed Pass](https://web.archive.org/web/20140629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCyclops%5D+%5Bof%5D+%5BOne-Eyed%5D+%5BPass%5D) 1 [Desecration Plague](https://web.archive.org/web/20140629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDesecration%5D+%5BPlague%5D) 
-
-##### 5 (5)
-
-1 [Nessian Asp](https://web.archive.org/web/20140629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNessian%5D+%5BAsp%5D) 1 [Raised by Wolves](https://web.archive.org/web/20140629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRaised%5D+%5Bby%5D+%5BWolves%5D) 1 [Snake of the Golden Grove](https://web.archive.org/web/20140629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSnake%5D+%5Bof%5D+%5Bthe%5D+%5BGolden%5D+%5BGrove%5D) 1 [Pheres-Band Thunderhoof](https://web.archive.org/web/20140629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPheres-Band%5D+%5BThunderhoof%5D) 1 [Akroan Conscriptor](https://web.archive.org/web/20140629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAkroan%5D+%5BConscriptor%5D) 
-
-##### 6 (1)
-
-1 [Thunder Brute](https://web.archive.org/web/20140629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThunder%5D+%5BBrute%5D) 
-
-##### 8 (1)
-
-1 [Boulderfall](https://web.archive.org/web/20140629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBoulderfall%5D) 
-
-41 Cards 
-
-##### Common (49)
-
-9 [Forest](https://web.archive.org/web/20140629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 8 [Mountain](https://web.archive.org/web/20140629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 1 [Portent of Betrayal](https://web.archive.org/web/20140629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPortent%5D+%5Bof%5D+%5BBetrayal%5D) 1 [Satyr Rambler](https://web.archive.org/web/20140629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSatyr%5D+%5BRambler%5D) 1 [Agent of Horizons](https://web.archive.org/web/20140629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAgent%5D+%5Bof%5D+%5BHorizons%5D) 1 [Nessian Asp](https://web.archive.org/web/20140629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNessian%5D+%5BAsp%5D) 1 [Satyr Hedonist](https://web.archive.org/web/20140629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSatyr%5D+%5BHedonist%5D) 1 [Fall of the Hammer](https://web.archive.org/web/20140629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFall%5D+%5Bof%5D+%5Bthe%5D+%5BHammer%5D) 2 [Rise to the Challenge](https://web.archive.org/web/20140629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRise%5D+%5Bto%5D+%5Bthe%5D+%5BChallenge%5D) 1 [Satyr Wayfinder](https://web.archive.org/web/20140629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSatyr%5D+%5BWayfinder%5D) 1 [Snake of the Golden Grove](https://web.archive.org/web/20140629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSnake%5D+%5Bof%5D+%5Bthe%5D+%5BGolden%5D+%5BGrove%5D) 1 [Swordwise Centaur](https://web.archive.org/web/20140629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwordwise%5D+%5BCentaur%5D) 1 [Bladetusk Boar](https://web.archive.org/web/20140629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBladetusk%5D+%5BBoar%5D) 1 [Magma Spray](https://web.archive.org/web/20140629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMagma%5D+%5BSpray%5D) 2 [Pensive Minotaur](https://web.archive.org/web/20140629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPensive%5D+%5BMinotaur%5D) 1 [Rouse the Mob](https://web.archive.org/web/20140629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRouse%5D+%5Bthe%5D+%5BMob%5D) 1 [Pheres-Band Thunderhoof](https://web.archive.org/web/20140629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPheres-Band%5D+%5BThunderhoof%5D) 1 [Ravenous Leucrocota](https://web.archive.org/web/20140629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRavenous%5D+%5BLeucrocota%5D) 1 [Satyr Grovedancer](https://web.archive.org/web/20140629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSatyr%5D+%5BGrovedancer%5D) 1 [Fleetfeather Sandals](https://web.archive.org/web/20140629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFleetfeather%5D+%5BSandals%5D) 1 [Fleshmad Steed](https://web.archive.org/web/20140629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFleshmad%5D+%5BSteed%5D) 1 [Boulderfall](https://web.archive.org/web/20140629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBoulderfall%5D) 1 [Spearpoint Oread](https://web.archive.org/web/20140629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpearpoint%5D+%5BOread%5D) 1 [Titan's Strength](https://web.archive.org/web/20140629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTitan%5D+%5BStrength%5D) 1 [Nylea's Presence](https://web.archive.org/web/20140629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNylea%5D+%5BPresence%5D) 1 [Shredding Winds](https://web.archive.org/web/20140629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShredding%5D+%5BWinds%5D) 1 [Cyclops of One-Eyed Pass](https://web.archive.org/web/20140629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCyclops%5D+%5Bof%5D+%5BOne-Eyed%5D+%5BPass%5D) 1 [Aspect of Hydra](https://web.archive.org/web/20140629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAspect%5D+%5Bof%5D+%5BHydra%5D) 1 [Stonewise Fortifier](https://web.archive.org/web/20140629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStonewise%5D+%5BFortifier%5D) 1 [Font of Ire](https://web.archive.org/web/20140629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFont%5D+%5Bof%5D+%5BIre%5D) 1 [Desecration Plague](https://web.archive.org/web/20140629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDesecration%5D+%5BPlague%5D) 1 [Font of Fertility](https://web.archive.org/web/20140629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFont%5D+%5Bof%5D+%5BFertility%5D) 
-
-##### Uncommon (6)
-
-1 [Thunder Brute](https://web.archive.org/web/20140629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThunder%5D+%5BBrute%5D) 1 [Raised by Wolves](https://web.archive.org/web/20140629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRaised%5D+%5Bby%5D+%5BWolves%5D) 1 [Ordeal of Nylea](https://web.archive.org/web/20140629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOrdeal%5D+%5Bof%5D+%5BNylea%5D) 1 [Kiora's Follower](https://web.archive.org/web/20140629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKiora%5D+%5BFollower%5D) 1 [Akroan Conscriptor](https://web.archive.org/web/20140629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAkroan%5D+%5BConscriptor%5D) 1 [Strength from the Fallen](https://web.archive.org/web/20140629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStrength%5D+%5Bfrom%5D+%5Bthe%5D+%5BFallen%5D) 
-
-##### Rare (3)
-
-1 [Hero of Leina Tower](https://web.archive.org/web/20140629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHero%5D+%5Bof%5D+%5BLeina%5D+%5BTower%5D) 1 [Scourge of Skola Vale](https://web.archive.org/web/20140629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScourge%5D+%5Bof%5D+%5BSkola%5D+%5BVale%5D) 1 [Eidolon of the Great Revel](https://web.archive.org/web/20140629000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEidolon%5D+%5Bof%5D+%5Bthe%5D+%5BGreat%5D+%5BRevel%5D) 
-
-58 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-
-[Deal Another Hand](https://web.archive.org/web/20140629000000/http://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Pensive+Minotaur)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Nessian+Asp)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Satyr+Wayfinder)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Hero+of+Leina+Tower)
+<section class="archive-deck" data-deck id="wing_chun_yam_red-green_aggro">
+<h2>Wing Chun Yam, Red-Green Aggro</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (40)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (16)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSatyr%5D+%5BRambler%5D">Satyr Rambler</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAgent%5D+%5Bof%5D+%5BHorizons%5D">Agent of Horizons</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNessian%5D+%5BAsp%5D">Nessian Asp</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSatyr%5D+%5BHedonist%5D">Satyr Hedonist</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThunder%5D+%5BBrute%5D">Thunder Brute</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHero%5D+%5Bof%5D+%5BLeina%5D+%5BTower%5D">Hero of Leina Tower</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSatyr%5D+%5BWayfinder%5D">Satyr Wayfinder</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScourge%5D+%5Bof%5D+%5BSkola%5D+%5BVale%5D">Scourge of Skola Vale</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSnake%5D+%5Bof%5D+%5Bthe%5D+%5BGolden%5D+%5BGrove%5D">Snake of the Golden Grove</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwordwise%5D+%5BCentaur%5D">Swordwise Centaur</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBladetusk%5D+%5BBoar%5D">Bladetusk Boar</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPensive%5D+%5BMinotaur%5D">Pensive Minotaur</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPheres-Band%5D+%5BThunderhoof%5D">Pheres-Band Thunderhoof</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRavenous%5D+%5BLeucrocota%5D">Ravenous Leucrocota</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSatyr%5D+%5BGrovedancer%5D">Satyr Grovedancer</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (1)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPortent%5D+%5Bof%5D+%5BBetrayal%5D">Portent of Betrayal</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (5)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFall%5D+%5Bof%5D+%5Bthe%5D+%5BHammer%5D">Fall of the Hammer</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRise%5D+%5Bto%5D+%5Bthe%5D+%5BChallenge%5D">Rise to the Challenge</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMagma%5D+%5BSpray%5D">Magma Spray</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRouse%5D+%5Bthe%5D+%5BMob%5D">Rouse the Mob</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (1)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRaised%5D+%5Bby%5D+%5BWolves%5D">Raised by Wolves</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (17)</h4>
+<ul>
+<li data-quantity="9"><span class="archive-deck-quantity">9</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D">Forest</a></li>
+<li data-quantity="8"><span class="archive-deck-quantity">8</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D">Mountain</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (18)</h3>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFleetfeather%5D+%5BSandals%5D">Fleetfeather Sandals</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFleshmad%5D+%5BSteed%5D">Fleshmad Steed</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBoulderfall%5D">Boulderfall</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpearpoint%5D+%5BOread%5D">Spearpoint Oread</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTitan%5D+%5BStrength%5D">Titan's Strength</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNylea%5D+%5BPresence%5D">Nylea's Presence</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOrdeal%5D+%5Bof%5D+%5BNylea%5D">Ordeal of Nylea</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShredding%5D+%5BWinds%5D">Shredding Winds</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKiora%5D+%5BFollower%5D">Kiora's Follower</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAkroan%5D+%5BConscriptor%5D">Akroan Conscriptor</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCyclops%5D+%5Bof%5D+%5BOne-Eyed%5D+%5BPass%5D">Cyclops of One-Eyed Pass</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAspect%5D+%5Bof%5D+%5BHydra%5D">Aspect of Hydra</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStonewise%5D+%5BFortifier%5D">Stonewise Fortifier</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEidolon%5D+%5Bof%5D+%5Bthe%5D+%5BGreat%5D+%5BRevel%5D">Eidolon of the Great Revel</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFont%5D+%5Bof%5D+%5BIre%5D">Font of Ire</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDesecration%5D+%5BPlague%5D">Desecration Plague</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFont%5D+%5Bof%5D+%5BFertility%5D">Font of Fertility</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStrength%5D+%5Bfrom%5D+%5Bthe%5D+%5BFallen%5D">Strength from the Fallen</a></li>
+</ul>
+</div>
+</div>
+</div>
+</section>
 
 It's a deck that Yam initially thought would be a "train wreck" after how poorly the final pack went. But after spreading his cards in front of him he realized just how good the first two packs were to him. *Born of the Gods*, in particular, was spectacular. He found a pair of [Rise to the Challenge](https://web.archive.org/web/20140629000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rise+to+the+Challenge) as well as a late [Hero of Leina Tower](https://web.archive.org/web/20140629000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hero+of+Leina+Tower) and [Scourge of Skola Vale](https://web.archive.org/web/20140629000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scourge+of+Skola+Vale) to join a host of value creatures. In all, he's playing 10 of the 14 cards he drafted in the second pack after successfully cutting green, as opposed to just five from *Theros*.
 

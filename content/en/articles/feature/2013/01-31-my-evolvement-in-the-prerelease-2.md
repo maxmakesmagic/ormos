@@ -84,101 +84,60 @@ Not a soul in the room was tired and you could feel the excitement roll througho
 
 Once the clock struck midnight, it was time to open our fated Prerelease packs. I felt like a kid on Christmas busting into my Simic Prerelease pack. After listening to the energized chatter in the room and reading the guild letter from [Zegana](https://web.archive.org/web/20130131000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Zegana), I opened up my packs and sorted my cards. My rares were the Prerelease card [Fathom Mage](https://web.archive.org/web/20130131000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fathom+Mage), [Biovisionary](https://web.archive.org/web/20130131000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Biovisionary), two [Watery Grave](https://web.archive.org/web/20130131000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Watery+Grave)s, [Deathpact Angel](https://web.archive.org/web/20130131000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Deathpact+Angel), [Stomping Ground](https://web.archive.org/web/20130131000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stomping+Ground), and [Gyre Sage](https://web.archive.org/web/20130131000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gyre+Sage). I knew for sure I would play Simic no matter what, but I must be honest, I was pretty disappointed to open [Biovisionary](https://web.archive.org/web/20130131000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Biovisionary) in a Limited pool. I felt like my pool was mediocre: it held nothing that would immediately win the game but it definitely had plenty of playables. It actually took me way longer than normal to make my cuts down to twenty-three spells. The lands did open me up to potentially splash black or red in my Simic deck, however. With my pool the way it was, I decided splashing red would be easy and well worth it. This is the decklist I created:
 
-#### Tifa's Prerelease Deck
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (15)
-
-1 [Experiment One](https://web.archive.org/web/20130131000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BExperiment%5D+%5BOne%5D) 1 [Frilled Oculus](https://web.archive.org/web/20130131000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFrilled%5D+%5BOculus%5D) 1 [Disciple of the Old Ways](https://web.archive.org/web/20130131000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDisciple%5D+%5Bof%5D+%5Bthe%5D+%5BOld%5D+%5BWays%5D) 1 [Greenside Watcher](https://web.archive.org/web/20130131000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGreenside%5D+%5BWatcher%5D) 1 [Gyre Sage](https://web.archive.org/web/20130131000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGyre%5D+%5BSage%5D) 1 [Burning-Tree Emissary](https://web.archive.org/web/20130131000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBurning-Tree%5D+%5BEmissary%5D) 1 [Shambleshark](https://web.archive.org/web/20130131000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShambleshark%5D) 1 [Crocanura](https://web.archive.org/web/20130131000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrocanura%5D) 1 [Slaughterhorn](https://web.archive.org/web/20130131000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSlaughterhorn%5D) 1 [Elusive Krasis](https://web.archive.org/web/20130131000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElusive%5D+%5BKrasis%5D) 2 [Ivy Lane Denizen](https://web.archive.org/web/20130131000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIvy%5D+%5BLane%5D+%5BDenizen%5D) 1 [Fathom Mage](https://web.archive.org/web/20130131000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFathom%5D+%5BMage%5D) 2 [Zhur-Taa Swine](https://web.archive.org/web/20130131000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BZhur-Taa%5D+%5BSwine%5D) 
-
-##### Instant (7)
-
-1 [Aetherize](https://web.archive.org/web/20130131000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAetherize%5D) 2 [Burst of Strength](https://web.archive.org/web/20130131000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBurst%5D+%5Bof%5D+%5BStrength%5D) 1 [Pit Fight](https://web.archive.org/web/20130131000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPit%5D+%5BFight%5D) 2 [Hydroform](https://web.archive.org/web/20130131000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHydroform%5D) 1 [Simic Charm](https://web.archive.org/web/20130131000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSimic%5D+%5BCharm%5D) 
-
-##### Artifact (1)
-
-1 [Simic Keyrune](https://web.archive.org/web/20130131000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSimic%5D+%5BKeyrune%5D) 
-
-##### Land (17)
-
-2 [Simic Guildgate](https://web.archive.org/web/20130131000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSimic%5D+%5BGuildgate%5D) 1 [Stomping Ground](https://web.archive.org/web/20130131000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStomping%5D+%5BGround%5D) 6 [Forest](https://web.archive.org/web/20130131000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 3 [Mountain](https://web.archive.org/web/20130131000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 5 [Island](https://web.archive.org/web/20130131000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 
-
-40 Cards 
-
-##### Blue (2)
-
-1 [Frilled Oculus](https://web.archive.org/web/20130131000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFrilled%5D+%5BOculus%5D) 1 [Aetherize](https://web.archive.org/web/20130131000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAetherize%5D) 
-
-##### Green (10)
-
-1 [Experiment One](https://web.archive.org/web/20130131000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BExperiment%5D+%5BOne%5D) 1 [Disciple of the Old Ways](https://web.archive.org/web/20130131000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDisciple%5D+%5Bof%5D+%5Bthe%5D+%5BOld%5D+%5BWays%5D) 1 [Greenside Watcher](https://web.archive.org/web/20130131000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGreenside%5D+%5BWatcher%5D) 1 [Gyre Sage](https://web.archive.org/web/20130131000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGyre%5D+%5BSage%5D) 1 [Crocanura](https://web.archive.org/web/20130131000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrocanura%5D) 1 [Slaughterhorn](https://web.archive.org/web/20130131000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSlaughterhorn%5D) 2 [Ivy Lane Denizen](https://web.archive.org/web/20130131000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIvy%5D+%5BLane%5D+%5BDenizen%5D) 2 [Burst of Strength](https://web.archive.org/web/20130131000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBurst%5D+%5Bof%5D+%5BStrength%5D) 
-
-##### Multi colored (10)
-
-1 [Burning-Tree Emissary](https://web.archive.org/web/20130131000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBurning-Tree%5D+%5BEmissary%5D) 1 [Shambleshark](https://web.archive.org/web/20130131000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShambleshark%5D) 1 [Elusive Krasis](https://web.archive.org/web/20130131000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElusive%5D+%5BKrasis%5D) 1 [Fathom Mage](https://web.archive.org/web/20130131000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFathom%5D+%5BMage%5D) 2 [Zhur-Taa Swine](https://web.archive.org/web/20130131000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BZhur-Taa%5D+%5BSwine%5D) 1 [Pit Fight](https://web.archive.org/web/20130131000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPit%5D+%5BFight%5D) 2 [Hydroform](https://web.archive.org/web/20130131000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHydroform%5D) 1 [Simic Charm](https://web.archive.org/web/20130131000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSimic%5D+%5BCharm%5D) 
-
-##### Colorless (18)
-
-2 [Simic Guildgate](https://web.archive.org/web/20130131000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSimic%5D+%5BGuildgate%5D) 1 [Stomping Ground](https://web.archive.org/web/20130131000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStomping%5D+%5BGround%5D) 6 [Forest](https://web.archive.org/web/20130131000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 3 [Mountain](https://web.archive.org/web/20130131000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 5 [Island](https://web.archive.org/web/20130131000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 1 [Simic Keyrune](https://web.archive.org/web/20130131000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSimic%5D+%5BKeyrune%5D) 
-
-40 Cards 
-
-##### 1 (3)
-
-1 [Experiment One](https://web.archive.org/web/20130131000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BExperiment%5D+%5BOne%5D) 2 [Burst of Strength](https://web.archive.org/web/20130131000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBurst%5D+%5Bof%5D+%5BStrength%5D) 
-
-##### 2 (10)
-
-1 [Frilled Oculus](https://web.archive.org/web/20130131000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFrilled%5D+%5BOculus%5D) 1 [Disciple of the Old Ways](https://web.archive.org/web/20130131000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDisciple%5D+%5Bof%5D+%5Bthe%5D+%5BOld%5D+%5BWays%5D) 1 [Greenside Watcher](https://web.archive.org/web/20130131000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGreenside%5D+%5BWatcher%5D) 1 [Gyre Sage](https://web.archive.org/web/20130131000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGyre%5D+%5BSage%5D) 1 [Burning-Tree Emissary](https://web.archive.org/web/20130131000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBurning-Tree%5D+%5BEmissary%5D) 1 [Shambleshark](https://web.archive.org/web/20130131000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShambleshark%5D) 1 [Pit Fight](https://web.archive.org/web/20130131000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPit%5D+%5BFight%5D) 2 [Hydroform](https://web.archive.org/web/20130131000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHydroform%5D) 1 [Simic Charm](https://web.archive.org/web/20130131000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSimic%5D+%5BCharm%5D) 
-
-##### 3 (4)
-
-1 [Crocanura](https://web.archive.org/web/20130131000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrocanura%5D) 1 [Slaughterhorn](https://web.archive.org/web/20130131000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSlaughterhorn%5D) 1 [Elusive Krasis](https://web.archive.org/web/20130131000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElusive%5D+%5BKrasis%5D) 1 [Simic Keyrune](https://web.archive.org/web/20130131000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSimic%5D+%5BKeyrune%5D) 
-
-##### 4 (4)
-
-2 [Ivy Lane Denizen](https://web.archive.org/web/20130131000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIvy%5D+%5BLane%5D+%5BDenizen%5D) 1 [Fathom Mage](https://web.archive.org/web/20130131000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFathom%5D+%5BMage%5D) 1 [Aetherize](https://web.archive.org/web/20130131000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAetherize%5D) 
-
-##### 5 (2)
-
-2 [Zhur-Taa Swine](https://web.archive.org/web/20130131000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BZhur-Taa%5D+%5BSwine%5D) 
-
-23 Cards 
-
-##### Common (33)
-
-2 [Simic Guildgate](https://web.archive.org/web/20130131000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSimic%5D+%5BGuildgate%5D) 6 [Forest](https://web.archive.org/web/20130131000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 3 [Mountain](https://web.archive.org/web/20130131000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 5 [Island](https://web.archive.org/web/20130131000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 1 [Experiment One](https://web.archive.org/web/20130131000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BExperiment%5D+%5BOne%5D) 1 [Frilled Oculus](https://web.archive.org/web/20130131000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFrilled%5D+%5BOculus%5D) 1 [Disciple of the Old Ways](https://web.archive.org/web/20130131000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDisciple%5D+%5Bof%5D+%5Bthe%5D+%5BOld%5D+%5BWays%5D) 1 [Greenside Watcher](https://web.archive.org/web/20130131000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGreenside%5D+%5BWatcher%5D) 1 [Burning-Tree Emissary](https://web.archive.org/web/20130131000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBurning-Tree%5D+%5BEmissary%5D) 1 [Shambleshark](https://web.archive.org/web/20130131000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShambleshark%5D) 1 [Crocanura](https://web.archive.org/web/20130131000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrocanura%5D) 1 [Slaughterhorn](https://web.archive.org/web/20130131000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSlaughterhorn%5D) 2 [Ivy Lane Denizen](https://web.archive.org/web/20130131000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIvy%5D+%5BLane%5D+%5BDenizen%5D) 2 [Zhur-Taa Swine](https://web.archive.org/web/20130131000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BZhur-Taa%5D+%5BSwine%5D) 2 [Burst of Strength](https://web.archive.org/web/20130131000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBurst%5D+%5Bof%5D+%5BStrength%5D) 1 [Pit Fight](https://web.archive.org/web/20130131000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPit%5D+%5BFight%5D) 2 [Hydroform](https://web.archive.org/web/20130131000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHydroform%5D) 
-
-##### Uncommon (4)
-
-1 [Elusive Krasis](https://web.archive.org/web/20130131000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElusive%5D+%5BKrasis%5D) 1 [Aetherize](https://web.archive.org/web/20130131000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAetherize%5D) 1 [Simic Charm](https://web.archive.org/web/20130131000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSimic%5D+%5BCharm%5D) 1 [Simic Keyrune](https://web.archive.org/web/20130131000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSimic%5D+%5BKeyrune%5D) 
-
-##### Rare (3)
-
-1 [Stomping Ground](https://web.archive.org/web/20130131000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStomping%5D+%5BGround%5D) 1 [Gyre Sage](https://web.archive.org/web/20130131000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGyre%5D+%5BSage%5D) 1 [Fathom Mage](https://web.archive.org/web/20130131000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFathom%5D+%5BMage%5D) 
-
-40 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Simic+Guildgate)
-
-[Deal Another Hand](https://web.archive.org/web/20130131000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Hydroform)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Ivy+Lane+Denizen)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Simic+Charm)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Gyre+Sage)
-
-a:24:{i:0;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Simic Guildgate";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"2";}i:1;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Stomping Ground";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";}i:2;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Forest";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"6";}i:3;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Mountain";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"3";}i:4;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Island";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"5";}i:5;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Experiment One";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:6;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Frilled Oculus";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:7;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:24:"Disciple of the Old Ways";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:8;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Greenside Watcher";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:9;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Gyre Sage";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:10;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:21:"Burning-Tree Emissary";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:11;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Shambleshark";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:12;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Crocanura";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:13;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Slaughterhorn";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:14;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Elusive Krasis";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:15;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Ivy Lane Denizen";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";}i:16;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Fathom Mage";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:17;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Zhur-Taa Swine";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";}i:18;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Aetherize";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";}i:19;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Burst of Strength";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"2";}i:20;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Pit Fight";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";}i:21;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Hydroform";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"2";}i:22;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Simic Charm";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";}i:23;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Simic Keyrune";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"1";}} 
+<section class="archive-deck" data-deck id="tifas_prerelease_deck">
+<h2>Tifa's Prerelease Deck</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (40)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (15)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BExperiment%5D+%5BOne%5D">Experiment One</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFrilled%5D+%5BOculus%5D">Frilled Oculus</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDisciple%5D+%5Bof%5D+%5Bthe%5D+%5BOld%5D+%5BWays%5D">Disciple of the Old Ways</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGreenside%5D+%5BWatcher%5D">Greenside Watcher</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGyre%5D+%5BSage%5D">Gyre Sage</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBurning-Tree%5D+%5BEmissary%5D">Burning-Tree Emissary</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShambleshark%5D">Shambleshark</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrocanura%5D">Crocanura</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSlaughterhorn%5D">Slaughterhorn</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElusive%5D+%5BKrasis%5D">Elusive Krasis</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIvy%5D+%5BLane%5D+%5BDenizen%5D">Ivy Lane Denizen</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFathom%5D+%5BMage%5D">Fathom Mage</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BZhur-Taa%5D+%5BSwine%5D">Zhur-Taa Swine</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (7)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAetherize%5D">Aetherize</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBurst%5D+%5Bof%5D+%5BStrength%5D">Burst of Strength</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPit%5D+%5BFight%5D">Pit Fight</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHydroform%5D">Hydroform</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSimic%5D+%5BCharm%5D">Simic Charm</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (1)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSimic%5D+%5BKeyrune%5D">Simic Keyrune</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (17)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSimic%5D+%5BGuildgate%5D">Simic Guildgate</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStomping%5D+%5BGround%5D">Stomping Ground</a></li>
+<li data-quantity="6"><span class="archive-deck-quantity">6</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D">Forest</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D">Mountain</a></li>
+<li data-quantity="5"><span class="archive-deck-quantity">5</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D">Island</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
  
 

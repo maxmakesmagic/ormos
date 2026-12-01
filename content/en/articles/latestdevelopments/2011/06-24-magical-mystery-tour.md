@@ -108,105 +108,65 @@ As luck would have it, Hareruya runs drafts on Monday night. It's normally sanct
 
 Here's what I drafted:
 
-#### Tom's Hareruya Draft Deck
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (12)
-
-2 [Gust-Skimmer](https://web.archive.org/web/20110624000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGust-Skimmer%5D) 1 [Riddlesmith](https://web.archive.org/web/20110624000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRiddlesmith%5D) 1 [Blisterstick Shaman](https://web.archive.org/web/20110624000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlisterstick%5D+%5BShaman%5D) 1 [Trespassing Souleater](https://web.archive.org/web/20110624000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTrespassing%5D+%5BSouleater%5D) 1 [Spined Thopter](https://web.archive.org/web/20110624000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpined%5D+%5BThopter%5D) 1 [Vulshok Replica](https://web.archive.org/web/20110624000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVulshok%5D+%5BReplica%5D) 1 [Peace Strider](https://web.archive.org/web/20110624000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPeace%5D+%5BStrider%5D) 1 [Serum Raker](https://web.archive.org/web/20110624000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSerum%5D+%5BRaker%5D) 1 [Tormentor Exarch](https://web.archive.org/web/20110624000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTormentor%5D+%5BExarch%5D) 1 [Spire Monitor](https://web.archive.org/web/20110624000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpire%5D+%5BMonitor%5D) 1 [Flameborn Hellion](https://web.archive.org/web/20110624000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlameborn%5D+%5BHellion%5D) 
-
-##### Instant (7)
-
-1 [Steel Sabotage](https://web.archive.org/web/20110624000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSteel%5D+%5BSabotage%5D) 1 [Mutagenic Growth](https://web.archive.org/web/20110624000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMutagenic%5D+%5BGrowth%5D) 1 [Burn the Impure](https://web.archive.org/web/20110624000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBurn%5D+%5Bthe%5D+%5BImpure%5D) 1 [Shatter](https://web.archive.org/web/20110624000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShatter%5D) 1 [Psychic Barrier](https://web.archive.org/web/20110624000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPsychic%5D+%5BBarrier%5D) 1 [Volt Charge](https://web.archive.org/web/20110624000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVolt%5D+%5BCharge%5D) 1 [Quicksilver Geyser](https://web.archive.org/web/20110624000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BQuicksilver%5D+%5BGeyser%5D) 
-
-##### Artifact (3)
-
-1 [Strandwalker](https://web.archive.org/web/20110624000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStrandwalker%5D) 1 [Panic Spellbomb](https://web.archive.org/web/20110624000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPanic%5D+%5BSpellbomb%5D) 1 [Tumble Magnet](https://web.archive.org/web/20110624000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTumble%5D+%5BMagnet%5D) 
-
-##### Enchantment (1)
-
-1 [Volition Reins](https://web.archive.org/web/20110624000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVolition%5D+%5BReins%5D) 
-
-##### Land (17)
-
-9 [Island](https://web.archive.org/web/20110624000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 8 [Mountain](https://web.archive.org/web/20110624000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 
-
-40 Cards 
-
-##### Blue (8)
-
-1 [Riddlesmith](https://web.archive.org/web/20110624000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRiddlesmith%5D) 1 [Spined Thopter](https://web.archive.org/web/20110624000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpined%5D+%5BThopter%5D) 1 [Serum Raker](https://web.archive.org/web/20110624000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSerum%5D+%5BRaker%5D) 1 [Spire Monitor](https://web.archive.org/web/20110624000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpire%5D+%5BMonitor%5D) 1 [Volition Reins](https://web.archive.org/web/20110624000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVolition%5D+%5BReins%5D) 1 [Steel Sabotage](https://web.archive.org/web/20110624000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSteel%5D+%5BSabotage%5D) 1 [Psychic Barrier](https://web.archive.org/web/20110624000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPsychic%5D+%5BBarrier%5D) 1 [Quicksilver Geyser](https://web.archive.org/web/20110624000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BQuicksilver%5D+%5BGeyser%5D) 
-
-##### Red (6)
-
-1 [Blisterstick Shaman](https://web.archive.org/web/20110624000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlisterstick%5D+%5BShaman%5D) 1 [Tormentor Exarch](https://web.archive.org/web/20110624000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTormentor%5D+%5BExarch%5D) 1 [Flameborn Hellion](https://web.archive.org/web/20110624000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlameborn%5D+%5BHellion%5D) 1 [Burn the Impure](https://web.archive.org/web/20110624000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBurn%5D+%5Bthe%5D+%5BImpure%5D) 1 [Shatter](https://web.archive.org/web/20110624000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShatter%5D) 1 [Volt Charge](https://web.archive.org/web/20110624000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVolt%5D+%5BCharge%5D) 
-
-##### Green (1)
-
-1 [Mutagenic Growth](https://web.archive.org/web/20110624000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMutagenic%5D+%5BGrowth%5D) 
-
-##### Colorless (25)
-
-9 [Island](https://web.archive.org/web/20110624000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 8 [Mountain](https://web.archive.org/web/20110624000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 2 [Gust-Skimmer](https://web.archive.org/web/20110624000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGust-Skimmer%5D) 1 [Trespassing Souleater](https://web.archive.org/web/20110624000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTrespassing%5D+%5BSouleater%5D) 1 [Vulshok Replica](https://web.archive.org/web/20110624000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVulshok%5D+%5BReplica%5D) 1 [Peace Strider](https://web.archive.org/web/20110624000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPeace%5D+%5BStrider%5D) 1 [Strandwalker](https://web.archive.org/web/20110624000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStrandwalker%5D) 1 [Panic Spellbomb](https://web.archive.org/web/20110624000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPanic%5D+%5BSpellbomb%5D) 1 [Tumble Magnet](https://web.archive.org/web/20110624000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTumble%5D+%5BMagnet%5D) 
-
-40 Cards 
-
-##### 1 (3)
-
-1 [Steel Sabotage](https://web.archive.org/web/20110624000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSteel%5D+%5BSabotage%5D) 1 [Mutagenic Growth](https://web.archive.org/web/20110624000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMutagenic%5D+%5BGrowth%5D) 1 [Panic Spellbomb](https://web.archive.org/web/20110624000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPanic%5D+%5BSpellbomb%5D) 
-
-##### 2 (6)
-
-2 [Gust-Skimmer](https://web.archive.org/web/20110624000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGust-Skimmer%5D) 1 [Riddlesmith](https://web.archive.org/web/20110624000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRiddlesmith%5D) 1 [Burn the Impure](https://web.archive.org/web/20110624000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBurn%5D+%5Bthe%5D+%5BImpure%5D) 1 [Shatter](https://web.archive.org/web/20110624000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShatter%5D) 1 [Psychic Barrier](https://web.archive.org/web/20110624000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPsychic%5D+%5BBarrier%5D) 
-
-##### 3 (6)
-
-1 [Blisterstick Shaman](https://web.archive.org/web/20110624000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlisterstick%5D+%5BShaman%5D) 1 [Trespassing Souleater](https://web.archive.org/web/20110624000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTrespassing%5D+%5BSouleater%5D) 1 [Spined Thopter](https://web.archive.org/web/20110624000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpined%5D+%5BThopter%5D) 1 [Vulshok Replica](https://web.archive.org/web/20110624000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVulshok%5D+%5BReplica%5D) 1 [Volt Charge](https://web.archive.org/web/20110624000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVolt%5D+%5BCharge%5D) 1 [Tumble Magnet](https://web.archive.org/web/20110624000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTumble%5D+%5BMagnet%5D) 
-
-##### 4 (3)
-
-1 [Peace Strider](https://web.archive.org/web/20110624000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPeace%5D+%5BStrider%5D) 1 [Serum Raker](https://web.archive.org/web/20110624000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSerum%5D+%5BRaker%5D) 1 [Tormentor Exarch](https://web.archive.org/web/20110624000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTormentor%5D+%5BExarch%5D) 
-
-##### 5 (3)
-
-1 [Spire Monitor](https://web.archive.org/web/20110624000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpire%5D+%5BMonitor%5D) 1 [Strandwalker](https://web.archive.org/web/20110624000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStrandwalker%5D) 1 [Quicksilver Geyser](https://web.archive.org/web/20110624000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BQuicksilver%5D+%5BGeyser%5D) 
-
-##### 6 (2)
-
-1 [Flameborn Hellion](https://web.archive.org/web/20110624000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlameborn%5D+%5BHellion%5D) 1 [Volition Reins](https://web.archive.org/web/20110624000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVolition%5D+%5BReins%5D) 
-
-23 Cards 
-
-##### Common (34)
-
-9 [Island](https://web.archive.org/web/20110624000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 8 [Mountain](https://web.archive.org/web/20110624000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 2 [Gust-Skimmer](https://web.archive.org/web/20110624000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGust-Skimmer%5D) 1 [Blisterstick Shaman](https://web.archive.org/web/20110624000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlisterstick%5D+%5BShaman%5D) 1 [Trespassing Souleater](https://web.archive.org/web/20110624000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTrespassing%5D+%5BSouleater%5D) 1 [Spined Thopter](https://web.archive.org/web/20110624000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpined%5D+%5BThopter%5D) 1 [Vulshok Replica](https://web.archive.org/web/20110624000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVulshok%5D+%5BReplica%5D) 1 [Peace Strider](https://web.archive.org/web/20110624000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPeace%5D+%5BStrider%5D) 1 [Serum Raker](https://web.archive.org/web/20110624000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSerum%5D+%5BRaker%5D) 1 [Spire Monitor](https://web.archive.org/web/20110624000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpire%5D+%5BMonitor%5D) 1 [Flameborn Hellion](https://web.archive.org/web/20110624000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlameborn%5D+%5BHellion%5D) 1 [Steel Sabotage](https://web.archive.org/web/20110624000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSteel%5D+%5BSabotage%5D) 1 [Panic Spellbomb](https://web.archive.org/web/20110624000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPanic%5D+%5BSpellbomb%5D) 1 [Burn the Impure](https://web.archive.org/web/20110624000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBurn%5D+%5Bthe%5D+%5BImpure%5D) 1 [Shatter](https://web.archive.org/web/20110624000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShatter%5D) 1 [Psychic Barrier](https://web.archive.org/web/20110624000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPsychic%5D+%5BBarrier%5D) 1 [Volt Charge](https://web.archive.org/web/20110624000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVolt%5D+%5BCharge%5D) 1 [Quicksilver Geyser](https://web.archive.org/web/20110624000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BQuicksilver%5D+%5BGeyser%5D) 
-
-##### Uncommon (6)
-
-1 [Riddlesmith](https://web.archive.org/web/20110624000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRiddlesmith%5D) 1 [Tormentor Exarch](https://web.archive.org/web/20110624000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTormentor%5D+%5BExarch%5D) 1 [Strandwalker](https://web.archive.org/web/20110624000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStrandwalker%5D) 1 [Volition Reins](https://web.archive.org/web/20110624000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVolition%5D+%5BReins%5D) 1 [Mutagenic Growth](https://web.archive.org/web/20110624000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMutagenic%5D+%5BGrowth%5D) 1 [Tumble Magnet](https://web.archive.org/web/20110624000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTumble%5D+%5BMagnet%5D) 
-
-40 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-
-[Deal Another Hand](https://web.archive.org/web/20110624000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mutagenic+Growth)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Panic+Spellbomb)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Psychic+Barrier)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-
-a:24:{i:0;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Island";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"9";}i:1;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Mountain";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"8";}i:2;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Gust-Skimmer";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";}i:3;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Riddlesmith";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:4;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Blisterstick Shaman";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:5;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:21:"Trespassing Souleater";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:6;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Spined Thopter";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:7;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Vulshok Replica";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:8;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Peace Strider";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:9;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Serum Raker";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:10;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Tormentor Exarch";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:11;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Spire Monitor";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:12;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Flameborn Hellion";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:13;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Strandwalker";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"1";}i:14;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Volition Reins";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"1";}i:15;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Steel Sabotage";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";}i:16;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Mutagenic Growth";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";}i:17;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Panic Spellbomb";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"1";}i:18;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Burn the Impure";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";}i:19;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:7:"Shatter";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";}i:20;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Psychic Barrier";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";}i:21;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Volt Charge";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";}i:22;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Tumble Magnet";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"1";}i:23;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Quicksilver Geyser";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";}} 
+<section class="archive-deck" data-deck id="toms_hareruya_draft_deck">
+<h2>Tom's Hareruya Draft Deck</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (40)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (12)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGust-Skimmer%5D">Gust-Skimmer</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRiddlesmith%5D">Riddlesmith</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlisterstick%5D+%5BShaman%5D">Blisterstick Shaman</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTrespassing%5D+%5BSouleater%5D">Trespassing Souleater</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpined%5D+%5BThopter%5D">Spined Thopter</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVulshok%5D+%5BReplica%5D">Vulshok Replica</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPeace%5D+%5BStrider%5D">Peace Strider</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSerum%5D+%5BRaker%5D">Serum Raker</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTormentor%5D+%5BExarch%5D">Tormentor Exarch</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpire%5D+%5BMonitor%5D">Spire Monitor</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlameborn%5D+%5BHellion%5D">Flameborn Hellion</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (7)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSteel%5D+%5BSabotage%5D">Steel Sabotage</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMutagenic%5D+%5BGrowth%5D">Mutagenic Growth</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBurn%5D+%5Bthe%5D+%5BImpure%5D">Burn the Impure</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShatter%5D">Shatter</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPsychic%5D+%5BBarrier%5D">Psychic Barrier</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVolt%5D+%5BCharge%5D">Volt Charge</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BQuicksilver%5D+%5BGeyser%5D">Quicksilver Geyser</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (3)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStrandwalker%5D">Strandwalker</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPanic%5D+%5BSpellbomb%5D">Panic Spellbomb</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTumble%5D+%5BMagnet%5D">Tumble Magnet</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (1)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVolition%5D+%5BReins%5D">Volition Reins</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (17)</h4>
+<ul>
+<li data-quantity="9"><span class="archive-deck-quantity">9</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D">Island</a></li>
+<li data-quantity="8"><span class="archive-deck-quantity">8</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D">Mountain</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
  
 

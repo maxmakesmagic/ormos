@@ -113,108 +113,73 @@ Okay fine, so maybe you're in the States and you don't want to wake up incredibl
 
 Gaby Spartz's Community Super League deck prominently featured a most fearsome card: [Triskaidekaphobia](https://web.archive.org/web/20160513000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Triskaidekaphobia). It focuses on whittling your opponent's life total to that magical 13 range. Burn spells, life gain, and more help you manipulate life totals for [Triskaidekaphobia](https://web.archive.org/web/20160513000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Triskaidekaphobia). With a little work, you can modify this deck for your Standard FNM! [Brimstone Volley](https://web.archive.org/web/20160513000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Brimstone+Volley) can be replaced with [Fiery Temper](https://web.archive.org/web/20160513000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fiery+Temper), just to name an example. Also, be sure to note how many thirteens there are in this deck. If you can catch them all, you're definitely a super clever *Magic* person. Be sure to stay tuned for more Community Super League coming up soon! Something about these sentences is making me really uneasy, sorry if anyone noticed.
 
-#### Gaby Spartz's TriskaDECKaphobia
-
-##### 
-
- ![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (13)
-
-3 [Bloodmad Vampire](https://web.archive.org/web/20160513000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBloodmad%5D+%5BVampire%5D) 1 [Falkenrath Gorger](https://web.archive.org/web/20160513000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFalkenrath%5D+%5BGorger%5D) 4 [Heir of Falkenrath](https://web.archive.org/web/20160513000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHeir%5D+%5Bof%5D+%5BFalkenrath%5D) 1 [Insolent Neonate](https://web.archive.org/web/20160513000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInsolent%5D+%5BNeonate%5D) 1 [Stromkirk Noble](https://web.archive.org/web/20160513000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStromkirk%5D+%5BNoble%5D) 3 [Vexing Devil](https://web.archive.org/web/20160513000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVexing%5D+%5BDevil%5D) 
-
-##### Sorcery (13)
-
-4 [Alms of the Vein](https://web.archive.org/web/20160513000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAlms%5D+%5Bof%5D+%5Bthe%5D+%5BVein%5D) 3 [Avacyn's Judgment](https://web.archive.org/web/20160513000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAvacyn%5D+%5BJudgment%5D) 2 [Bump in the Night](https://web.archive.org/web/20160513000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBump%5D+%5Bin%5D+%5Bthe%5D+%5BNight%5D) 4 [Faithless Looting](https://web.archive.org/web/20160513000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFaithless%5D+%5BLooting%5D) 
-
-##### Instant (7)
-
-3 [Brimstone Volley](https://web.archive.org/web/20160513000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrimstone%5D+%5BVolley%5D) 3 [Fiery Temper](https://web.archive.org/web/20160513000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFiery%5D+%5BTemper%5D) 1 [Tragic Slip](https://web.archive.org/web/20160513000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTragic%5D+%5BSlip%5D) 
-
-##### Enchantment (4)
-
-4 [Triskaidekaphobia](https://web.archive.org/web/20160513000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTriskaidekaphobia%5D) 
-
-##### Land (23)
-
-4 [Foreboding Ruins](https://web.archive.org/web/20160513000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForeboding%5D+%5BRuins%5D) 11 [Mountain](https://web.archive.org/web/20160513000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 8 [Swamp](https://web.archive.org/web/20160513000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 
-
-60 Cards 
-
-##### Sideboard (13)
-
-2 [Olivia, Mobilized for War](https://web.archive.org/web/20160513000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOlivia,%5D+%5BMobilized%5D+%5Bfor%5D+%5BWar%5D) 1 [Blasphemous Act](https://web.archive.org/web/20160513000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlasphemous%5D+%5BAct%5D) 1 [Ravenous Bloodseeker](https://web.archive.org/web/20160513000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRavenous%5D+%5BBloodseeker%5D) 1 [Rolling Temblor](https://web.archive.org/web/20160513000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRolling%5D+%5BTemblor%5D) 1 [Curse of the Pierced Heart](https://web.archive.org/web/20160513000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCurse%5D+%5Bof%5D+%5Bthe%5D+%5BPierced%5D+%5BHeart%5D) 1 [Harvest Pyre](https://web.archive.org/web/20160513000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHarvest%5D+%5BPyre%5D) 1 [Victim of Night](https://web.archive.org/web/20160513000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVictim%5D+%5Bof%5D+%5BNight%5D) 2 [Tribute to Hunger](https://web.archive.org/web/20160513000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTribute%5D+%5Bto%5D+%5BHunger%5D) 1 [Increasing Vengeance](https://web.archive.org/web/20160513000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIncreasing%5D+%5BVengeance%5D) 1 [Lightning Axe](https://web.archive.org/web/20160513000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLightning%5D+%5BAxe%5D) 1 [Grotesque Mutation](https://web.archive.org/web/20160513000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrotesque%5D+%5BMutation%5D) 
-
-##### Black (19)
-
-4 [Heir of Falkenrath](https://web.archive.org/web/20160513000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHeir%5D+%5Bof%5D+%5BFalkenrath%5D) 4 [Alms of the Vein](https://web.archive.org/web/20160513000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAlms%5D+%5Bof%5D+%5Bthe%5D+%5BVein%5D) 2 [Bump in the Night](https://web.archive.org/web/20160513000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBump%5D+%5Bin%5D+%5Bthe%5D+%5BNight%5D) 1 [Tragic Slip](https://web.archive.org/web/20160513000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTragic%5D+%5BSlip%5D) 4 [Triskaidekaphobia](https://web.archive.org/web/20160513000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTriskaidekaphobia%5D) 1 [Victim of Night](https://web.archive.org/web/20160513000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVictim%5D+%5Bof%5D+%5BNight%5D) 2 [Tribute to Hunger](https://web.archive.org/web/20160513000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTribute%5D+%5Bto%5D+%5BHunger%5D) 1 [Grotesque Mutation](https://web.archive.org/web/20160513000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrotesque%5D+%5BMutation%5D) 
-
-##### Red (29)
-
-3 [Bloodmad Vampire](https://web.archive.org/web/20160513000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBloodmad%5D+%5BVampire%5D) 1 [Falkenrath Gorger](https://web.archive.org/web/20160513000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFalkenrath%5D+%5BGorger%5D) 1 [Insolent Neonate](https://web.archive.org/web/20160513000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInsolent%5D+%5BNeonate%5D) 1 [Stromkirk Noble](https://web.archive.org/web/20160513000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStromkirk%5D+%5BNoble%5D) 3 [Vexing Devil](https://web.archive.org/web/20160513000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVexing%5D+%5BDevil%5D) 3 [Avacyn's Judgment](https://web.archive.org/web/20160513000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAvacyn%5D+%5BJudgment%5D) 4 [Faithless Looting](https://web.archive.org/web/20160513000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFaithless%5D+%5BLooting%5D) 3 [Brimstone Volley](https://web.archive.org/web/20160513000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrimstone%5D+%5BVolley%5D) 3 [Fiery Temper](https://web.archive.org/web/20160513000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFiery%5D+%5BTemper%5D) 1 [Blasphemous Act](https://web.archive.org/web/20160513000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlasphemous%5D+%5BAct%5D) 1 [Ravenous Bloodseeker](https://web.archive.org/web/20160513000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRavenous%5D+%5BBloodseeker%5D) 1 [Rolling Temblor](https://web.archive.org/web/20160513000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRolling%5D+%5BTemblor%5D) 1 [Curse of the Pierced Heart](https://web.archive.org/web/20160513000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCurse%5D+%5Bof%5D+%5Bthe%5D+%5BPierced%5D+%5BHeart%5D) 1 [Harvest Pyre](https://web.archive.org/web/20160513000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHarvest%5D+%5BPyre%5D) 1 [Increasing Vengeance](https://web.archive.org/web/20160513000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIncreasing%5D+%5BVengeance%5D) 1 [Lightning Axe](https://web.archive.org/web/20160513000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLightning%5D+%5BAxe%5D) 
-
-##### Multi colored (2)
-
-2 [Olivia, Mobilized for War](https://web.archive.org/web/20160513000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOlivia,%5D+%5BMobilized%5D+%5Bfor%5D+%5BWar%5D) 
-
-##### Colorless (23)
-
-4 [Foreboding Ruins](https://web.archive.org/web/20160513000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForeboding%5D+%5BRuins%5D) 11 [Mountain](https://web.archive.org/web/20160513000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 8 [Swamp](https://web.archive.org/web/20160513000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 
-
-73 Cards 
-
-##### 1 (14)
-
-1 [Falkenrath Gorger](https://web.archive.org/web/20160513000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFalkenrath%5D+%5BGorger%5D) 1 [Insolent Neonate](https://web.archive.org/web/20160513000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInsolent%5D+%5BNeonate%5D) 1 [Stromkirk Noble](https://web.archive.org/web/20160513000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStromkirk%5D+%5BNoble%5D) 3 [Vexing Devil](https://web.archive.org/web/20160513000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVexing%5D+%5BDevil%5D) 2 [Bump in the Night](https://web.archive.org/web/20160513000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBump%5D+%5Bin%5D+%5Bthe%5D+%5BNight%5D) 4 [Faithless Looting](https://web.archive.org/web/20160513000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFaithless%5D+%5BLooting%5D) 1 [Tragic Slip](https://web.archive.org/web/20160513000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTragic%5D+%5BSlip%5D) 1 [Lightning Axe](https://web.archive.org/web/20160513000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLightning%5D+%5BAxe%5D) 
-
-##### 2 (13)
-
-4 [Heir of Falkenrath](https://web.archive.org/web/20160513000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHeir%5D+%5Bof%5D+%5BFalkenrath%5D) 3 [Avacyn's Judgment](https://web.archive.org/web/20160513000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAvacyn%5D+%5BJudgment%5D) 1 [Ravenous Bloodseeker](https://web.archive.org/web/20160513000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRavenous%5D+%5BBloodseeker%5D) 1 [Curse of the Pierced Heart](https://web.archive.org/web/20160513000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCurse%5D+%5Bof%5D+%5Bthe%5D+%5BPierced%5D+%5BHeart%5D) 1 [Harvest Pyre](https://web.archive.org/web/20160513000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHarvest%5D+%5BPyre%5D) 1 [Victim of Night](https://web.archive.org/web/20160513000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVictim%5D+%5Bof%5D+%5BNight%5D) 1 [Increasing Vengeance](https://web.archive.org/web/20160513000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIncreasing%5D+%5BVengeance%5D) 1 [Grotesque Mutation](https://web.archive.org/web/20160513000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrotesque%5D+%5BMutation%5D) 
-
-##### 3 (18)
-
-3 [Bloodmad Vampire](https://web.archive.org/web/20160513000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBloodmad%5D+%5BVampire%5D) 4 [Alms of the Vein](https://web.archive.org/web/20160513000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAlms%5D+%5Bof%5D+%5Bthe%5D+%5BVein%5D) 3 [Brimstone Volley](https://web.archive.org/web/20160513000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrimstone%5D+%5BVolley%5D) 3 [Fiery Temper](https://web.archive.org/web/20160513000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFiery%5D+%5BTemper%5D) 2 [Olivia, Mobilized for War](https://web.archive.org/web/20160513000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOlivia,%5D+%5BMobilized%5D+%5Bfor%5D+%5BWar%5D) 1 [Rolling Temblor](https://web.archive.org/web/20160513000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRolling%5D+%5BTemblor%5D) 2 [Tribute to Hunger](https://web.archive.org/web/20160513000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTribute%5D+%5Bto%5D+%5BHunger%5D) 
-
-##### 4 (4)
-
-4 [Triskaidekaphobia](https://web.archive.org/web/20160513000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTriskaidekaphobia%5D) 
-
-##### 9 (1)
-
-1 [Blasphemous Act](https://web.archive.org/web/20160513000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlasphemous%5D+%5BAct%5D) 
-
-50 Cards 
-
-##### Common (44)
-
-3 [Bloodmad Vampire](https://web.archive.org/web/20160513000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBloodmad%5D+%5BVampire%5D) 1 [Insolent Neonate](https://web.archive.org/web/20160513000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInsolent%5D+%5BNeonate%5D) 4 [Alms of the Vein](https://web.archive.org/web/20160513000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAlms%5D+%5Bof%5D+%5Bthe%5D+%5BVein%5D) 2 [Bump in the Night](https://web.archive.org/web/20160513000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBump%5D+%5Bin%5D+%5Bthe%5D+%5BNight%5D) 4 [Faithless Looting](https://web.archive.org/web/20160513000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFaithless%5D+%5BLooting%5D) 3 [Brimstone Volley](https://web.archive.org/web/20160513000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrimstone%5D+%5BVolley%5D) 3 [Fiery Temper](https://web.archive.org/web/20160513000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFiery%5D+%5BTemper%5D) 1 [Tragic Slip](https://web.archive.org/web/20160513000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTragic%5D+%5BSlip%5D) 11 [Mountain](https://web.archive.org/web/20160513000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 8 [Swamp](https://web.archive.org/web/20160513000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 1 [Curse of the Pierced Heart](https://web.archive.org/web/20160513000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCurse%5D+%5Bof%5D+%5Bthe%5D+%5BPierced%5D+%5BHeart%5D) 1 [Harvest Pyre](https://web.archive.org/web/20160513000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHarvest%5D+%5BPyre%5D) 1 [Victim of Night](https://web.archive.org/web/20160513000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVictim%5D+%5Bof%5D+%5BNight%5D) 1 [Grotesque Mutation](https://web.archive.org/web/20160513000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrotesque%5D+%5BMutation%5D) 
-
-##### Uncommon (9)
-
-4 [Heir of Falkenrath](https://web.archive.org/web/20160513000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHeir%5D+%5Bof%5D+%5BFalkenrath%5D) 1 [Ravenous Bloodseeker](https://web.archive.org/web/20160513000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRavenous%5D+%5BBloodseeker%5D) 1 [Rolling Temblor](https://web.archive.org/web/20160513000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRolling%5D+%5BTemblor%5D) 2 [Tribute to Hunger](https://web.archive.org/web/20160513000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTribute%5D+%5Bto%5D+%5BHunger%5D) 1 [Lightning Axe](https://web.archive.org/web/20160513000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLightning%5D+%5BAxe%5D) 
-
-##### Rare (18)
-
-1 [Falkenrath Gorger](https://web.archive.org/web/20160513000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFalkenrath%5D+%5BGorger%5D) 1 [Stromkirk Noble](https://web.archive.org/web/20160513000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStromkirk%5D+%5BNoble%5D) 3 [Vexing Devil](https://web.archive.org/web/20160513000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVexing%5D+%5BDevil%5D) 3 [Avacyn's Judgment](https://web.archive.org/web/20160513000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAvacyn%5D+%5BJudgment%5D) 4 [Triskaidekaphobia](https://web.archive.org/web/20160513000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTriskaidekaphobia%5D) 4 [Foreboding Ruins](https://web.archive.org/web/20160513000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForeboding%5D+%5BRuins%5D) 1 [Blasphemous Act](https://web.archive.org/web/20160513000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlasphemous%5D+%5BAct%5D) 1 [Increasing Vengeance](https://web.archive.org/web/20160513000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIncreasing%5D+%5BVengeance%5D) 
-
-##### Mythic (2)
-
-2 [Olivia, Mobilized for War](https://web.archive.org/web/20160513000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOlivia,%5D+%5BMobilized%5D+%5Bfor%5D+%5BWar%5D) 
-
-73 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Bloodmad+Vampire)
-
-[Deal Another Hand](https://web.archive.org/web/20160513000000/http://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Bloodmad+Vampire)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Alms+of+the+Vein)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Foreboding+Ruins)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Bump+in+the+Night)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Bloodmad+Vampire)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Faithless+Looting)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
+<section class="archive-deck" data-deck id="gaby_spartzs_triskadeckaphobia">
+<h2>Gaby Spartz's TriskaDECKaphobia</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (13)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBloodmad%5D+%5BVampire%5D">Bloodmad Vampire</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFalkenrath%5D+%5BGorger%5D">Falkenrath Gorger</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHeir%5D+%5Bof%5D+%5BFalkenrath%5D">Heir of Falkenrath</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInsolent%5D+%5BNeonate%5D">Insolent Neonate</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStromkirk%5D+%5BNoble%5D">Stromkirk Noble</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVexing%5D+%5BDevil%5D">Vexing Devil</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (13)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAlms%5D+%5Bof%5D+%5Bthe%5D+%5BVein%5D">Alms of the Vein</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAvacyn%5D+%5BJudgment%5D">Avacyn's Judgment</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBump%5D+%5Bin%5D+%5Bthe%5D+%5BNight%5D">Bump in the Night</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFaithless%5D+%5BLooting%5D">Faithless Looting</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (7)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrimstone%5D+%5BVolley%5D">Brimstone Volley</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFiery%5D+%5BTemper%5D">Fiery Temper</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTragic%5D+%5BSlip%5D">Tragic Slip</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTriskaidekaphobia%5D">Triskaidekaphobia</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (23)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForeboding%5D+%5BRuins%5D">Foreboding Ruins</a></li>
+<li data-quantity="11"><span class="archive-deck-quantity">11</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D">Mountain</a></li>
+<li data-quantity="8"><span class="archive-deck-quantity">8</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D">Swamp</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (13)</h3>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOlivia,%5D+%5BMobilized%5D+%5Bfor%5D+%5BWar%5D">Olivia, Mobilized for War</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlasphemous%5D+%5BAct%5D">Blasphemous Act</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRavenous%5D+%5BBloodseeker%5D">Ravenous Bloodseeker</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRolling%5D+%5BTemblor%5D">Rolling Temblor</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCurse%5D+%5Bof%5D+%5Bthe%5D+%5BPierced%5D+%5BHeart%5D">Curse of the Pierced Heart</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHarvest%5D+%5BPyre%5D">Harvest Pyre</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVictim%5D+%5Bof%5D+%5BNight%5D">Victim of Night</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTribute%5D+%5Bto%5D+%5BHunger%5D">Tribute to Hunger</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIncreasing%5D+%5BVengeance%5D">Increasing Vengeance</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLightning%5D+%5BAxe%5D">Lightning Axe</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrotesque%5D+%5BMutation%5D">Grotesque Mutation</a></li>
+</ul>
+</div>
+</div>
+</div>
+</section>

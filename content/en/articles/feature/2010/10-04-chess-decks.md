@@ -68,159 +68,68 @@ render_recovery:
   - Decklist
   occurrences: 2
 ---
-#### Chess-themed deck: Black Pieces
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (14)
-
-8 [Pawn of Ulamog](https://web.archive.org/web/20101004000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPawn%5D+%5Bof%5D+%5BUlamog%5D) 2 [Black Knight](https://web.archive.org/web/20101004000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlack%5D+%5BKnight%5D) 2 [Priest of Gix](https://web.archive.org/web/20101004000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPriest%5D+%5Bof%5D+%5BGix%5D) 1 [Coffin Queen](https://web.archive.org/web/20101004000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCoffin%5D+%5BQueen%5D) 1 [Lord of the Undead](https://web.archive.org/web/20101004000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLord%5D+%5Bof%5D+%5Bthe%5D+%5BUndead%5D) 
-
-##### Land (18)
-
-2 [Castle Sengir](https://web.archive.org/web/20101004000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCastle%5D+%5BSengir%5D) 16 [Swamp](https://web.archive.org/web/20101004000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 
-
-32 Cards 
-
-##### Black (14)
-
-8 [Pawn of Ulamog](https://web.archive.org/web/20101004000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPawn%5D+%5Bof%5D+%5BUlamog%5D) 2 [Black Knight](https://web.archive.org/web/20101004000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlack%5D+%5BKnight%5D) 2 [Priest of Gix](https://web.archive.org/web/20101004000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPriest%5D+%5Bof%5D+%5BGix%5D) 1 [Coffin Queen](https://web.archive.org/web/20101004000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCoffin%5D+%5BQueen%5D) 1 [Lord of the Undead](https://web.archive.org/web/20101004000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLord%5D+%5Bof%5D+%5Bthe%5D+%5BUndead%5D) 
-
-##### Colorless (18)
-
-2 [Castle Sengir](https://web.archive.org/web/20101004000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCastle%5D+%5BSengir%5D) 16 [Swamp](https://web.archive.org/web/20101004000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 
-
-32 Cards 
-
-##### 2 (2)
-
-2 [Black Knight](https://web.archive.org/web/20101004000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlack%5D+%5BKnight%5D) 
-
-##### 3 (12)
-
-8 [Pawn of Ulamog](https://web.archive.org/web/20101004000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPawn%5D+%5Bof%5D+%5BUlamog%5D) 2 [Priest of Gix](https://web.archive.org/web/20101004000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPriest%5D+%5Bof%5D+%5BGix%5D) 1 [Coffin Queen](https://web.archive.org/web/20101004000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCoffin%5D+%5BQueen%5D) 1 [Lord of the Undead](https://web.archive.org/web/20101004000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLord%5D+%5Bof%5D+%5Bthe%5D+%5BUndead%5D) 
-
-14 Cards 
-
-##### Common (16)
-
-16 [Swamp](https://web.archive.org/web/20101004000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 
-
-##### Uncommon (14)
-
-2 [Castle Sengir](https://web.archive.org/web/20101004000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCastle%5D+%5BSengir%5D) 8 [Pawn of Ulamog](https://web.archive.org/web/20101004000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPawn%5D+%5Bof%5D+%5BUlamog%5D) 2 [Black Knight](https://web.archive.org/web/20101004000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlack%5D+%5BKnight%5D) 2 [Priest of Gix](https://web.archive.org/web/20101004000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPriest%5D+%5Bof%5D+%5BGix%5D) 
-
-##### Rare (2)
-
-1 [Coffin Queen](https://web.archive.org/web/20101004000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCoffin%5D+%5BQueen%5D) 1 [Lord of the Undead](https://web.archive.org/web/20101004000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLord%5D+%5Bof%5D+%5Bthe%5D+%5BUndead%5D) 
-
-32 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Castle+Sengir)
-
-[Deal Another Hand](https://web.archive.org/web/20101004000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Pawn+of+Ulamog)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Black+Knight)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Castle+Sengir)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Priest+of+Gix)
-
-a:7:{i:0;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Castle Sengir";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"16";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:5:"Swamp";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"8";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Pawn of Ulamog";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Black Knight";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Priest of Gix";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Coffin Queen";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Lord of the Undead";s:22:"field\_card\_image\_front";a:0:{}}}} 
-
-  
-
-#### Chess-themed deck: White Pieces
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (14)
-
-8 [Eager Cadet](https://web.archive.org/web/20101004000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEager%5D+%5BCadet%5D) 2 [White Knight](https://web.archive.org/web/20101004000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWhite%5D+%5BKnight%5D) 2 [Preacher](https://web.archive.org/web/20101004000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPreacher%5D) 1 [Jhovall Queen](https://web.archive.org/web/20101004000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJhovall%5D+%5BQueen%5D) 1 [King Suleiman](https://web.archive.org/web/20101004000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKing%5D+%5BSuleiman%5D) 
-
-##### Enchantment (2)
-
-2 [Castle](https://web.archive.org/web/20101004000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCastle%5D) 
-
-##### Land (16)
-
-16 [Plains](https://web.archive.org/web/20101004000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 
-
-32 Cards 
-
-##### White (16)
-
-8 [Eager Cadet](https://web.archive.org/web/20101004000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEager%5D+%5BCadet%5D) 2 [White Knight](https://web.archive.org/web/20101004000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWhite%5D+%5BKnight%5D) 2 [Preacher](https://web.archive.org/web/20101004000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPreacher%5D) 1 [Jhovall Queen](https://web.archive.org/web/20101004000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJhovall%5D+%5BQueen%5D) 1 [King Suleiman](https://web.archive.org/web/20101004000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKing%5D+%5BSuleiman%5D) 2 [Castle](https://web.archive.org/web/20101004000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCastle%5D) 
-
-##### Colorless (16)
-
-16 [Plains](https://web.archive.org/web/20101004000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 
-
-32 Cards 
-
-##### 1 (8)
-
-8 [Eager Cadet](https://web.archive.org/web/20101004000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEager%5D+%5BCadet%5D) 
-
-##### 2 (3)
-
-2 [White Knight](https://web.archive.org/web/20101004000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWhite%5D+%5BKnight%5D) 1 [King Suleiman](https://web.archive.org/web/20101004000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKing%5D+%5BSuleiman%5D) 
-
-##### 3 (2)
-
-2 [Preacher](https://web.archive.org/web/20101004000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPreacher%5D) 
-
-##### 4 (2)
-
-2 [Castle](https://web.archive.org/web/20101004000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCastle%5D) 
-
-##### 6 (1)
-
-1 [Jhovall Queen](https://web.archive.org/web/20101004000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJhovall%5D+%5BQueen%5D) 
-
-16 Cards 
-
-##### Common (24)
-
-16 [Plains](https://web.archive.org/web/20101004000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 8 [Eager Cadet](https://web.archive.org/web/20101004000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEager%5D+%5BCadet%5D) 
-
-##### Uncommon (4)
-
-2 [White Knight](https://web.archive.org/web/20101004000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWhite%5D+%5BKnight%5D) 2 [Castle](https://web.archive.org/web/20101004000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCastle%5D) 
-
-##### Rare (4)
-
-2 [Preacher](https://web.archive.org/web/20101004000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPreacher%5D) 1 [Jhovall Queen](https://web.archive.org/web/20101004000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJhovall%5D+%5BQueen%5D) 1 [King Suleiman](https://web.archive.org/web/20101004000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKing%5D+%5BSuleiman%5D) 
-
-32 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Plains)
-
-[Deal Another Hand](https://web.archive.org/web/20101004000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=White+Knight)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=White+Knight)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Plains)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Plains)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Eager+Cadet)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Plains)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Plains)
-
-a:7:{i:0;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"16";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Plains";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"8";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Eager Cadet";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"White Knight";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Preacher";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Jhovall Queen";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"King Suleiman";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Castle";s:22:"field\_card\_image\_front";a:0:{}}}} 
+<section class="archive-deck" data-deck id="chess-themed_deck_black_pieces">
+<h2>Chess-themed deck: Black Pieces</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (32)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (14)</h4>
+<ul>
+<li data-quantity="8"><span class="archive-deck-quantity">8</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPawn%5D+%5Bof%5D+%5BUlamog%5D">Pawn of Ulamog</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlack%5D+%5BKnight%5D">Black Knight</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPriest%5D+%5Bof%5D+%5BGix%5D">Priest of Gix</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCoffin%5D+%5BQueen%5D">Coffin Queen</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLord%5D+%5Bof%5D+%5Bthe%5D+%5BUndead%5D">Lord of the Undead</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (18)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCastle%5D+%5BSengir%5D">Castle Sengir</a></li>
+<li data-quantity="16"><span class="archive-deck-quantity">16</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D">Swamp</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
+
+
+
+<section class="archive-deck" data-deck id="chess-themed_deck_white_pieces">
+<h2>Chess-themed deck: White Pieces</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (32)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (14)</h4>
+<ul>
+<li data-quantity="8"><span class="archive-deck-quantity">8</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEager%5D+%5BCadet%5D">Eager Cadet</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWhite%5D+%5BKnight%5D">White Knight</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPreacher%5D">Preacher</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJhovall%5D+%5BQueen%5D">Jhovall Queen</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKing%5D+%5BSuleiman%5D">King Suleiman</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (2)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCastle%5D">Castle</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (16)</h4>
+<ul>
+<li data-quantity="16"><span class="archive-deck-quantity">16</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D">Plains</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
   
 

@@ -119,103 +119,57 @@ All that power pumping won't do much without other creatures, so I also included
 
 Batting cleanup is [Márton Stromgald](https://web.archive.org/web/20140901000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=M%C3%A1rton+Stromgald). This guy pumps up attackers like no other, but he himself is only a 1/1, and therefore unlikely to survive attacking. [Soltari Champion](https://web.archive.org/web/20140901000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Soltari+Champion) could help, but even if Márton is doomed to die immediately he can still give everything else a huge power and toughness boost before he goes. That should help your other creatures survive combat like he could not, which makes it pretty easy to win the game with three more combat phases coming up.
 
-#### Howling Fury
-
-##### 
-
- ![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (18)
-
-4 [Goblin Rabblemaster](https://web.archive.org/web/20140901000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BRabblemaster%5D) 4 [Soltari Champion](https://web.archive.org/web/20140901000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoltari%5D+%5BChampion%5D) 2 [Márton Stromgald](https://web.archive.org/web/20140901000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BM%C3%A1rton%5D+%5BStromgald%5D) 4 [Hero of Bladehold](https://web.archive.org/web/20140901000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHero%5D+%5Bof%5D+%5BBladehold%5D) 4 [Signal Pest](https://web.archive.org/web/20140901000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSignal%5D+%5BPest%5D) 
-
-##### Sorcery (11)
-
-4 [Relentless Assault](https://web.archive.org/web/20140901000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRelentless%5D+%5BAssault%5D) 4 [Howl of the Horde](https://web.archive.org/web/20140901000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHowl%5D+%5Bof%5D+%5Bthe%5D+%5BHorde%5D) 3 [Fury of the Horde](https://web.archive.org/web/20140901000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFury%5D+%5Bof%5D+%5Bthe%5D+%5BHorde%5D) 
-
-##### Artifact (3)
-
-3 [Angel's Trumpet](https://web.archive.org/web/20140901000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAngel%5D+%5BTrumpet%5D) 
-
-##### Enchantment (4)
-
-4 [Serra's Blessing](https://web.archive.org/web/20140901000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSerra%5D+%5BBlessing%5D) 
-
-##### Land (24)
-
-4 [Sacred Foundry](https://web.archive.org/web/20140901000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSacred%5D+%5BFoundry%5D) 3 [Rugged Prairie](https://web.archive.org/web/20140901000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRugged%5D+%5BPrairie%5D) 4 [Battlefield Forge](https://web.archive.org/web/20140901000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBattlefield%5D+%5BForge%5D) 4 [Plains](https://web.archive.org/web/20140901000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 5 [Mountain](https://web.archive.org/web/20140901000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 4 [Arid Mesa](https://web.archive.org/web/20140901000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArid%5D+%5BMesa%5D) 
-
-60 Cards 
-
-##### White (12)
-
-4 [Serra's Blessing](https://web.archive.org/web/20140901000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSerra%5D+%5BBlessing%5D) 4 [Soltari Champion](https://web.archive.org/web/20140901000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoltari%5D+%5BChampion%5D) 4 [Hero of Bladehold](https://web.archive.org/web/20140901000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHero%5D+%5Bof%5D+%5BBladehold%5D) 
-
-##### Red (17)
-
-4 [Relentless Assault](https://web.archive.org/web/20140901000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRelentless%5D+%5BAssault%5D) 4 [Howl of the Horde](https://web.archive.org/web/20140901000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHowl%5D+%5Bof%5D+%5Bthe%5D+%5BHorde%5D) 3 [Fury of the Horde](https://web.archive.org/web/20140901000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFury%5D+%5Bof%5D+%5Bthe%5D+%5BHorde%5D) 4 [Goblin Rabblemaster](https://web.archive.org/web/20140901000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BRabblemaster%5D) 2 [Márton Stromgald](https://web.archive.org/web/20140901000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BM%C3%A1rton%5D+%5BStromgald%5D) 
-
-##### Colorless (31)
-
-3 [Angel's Trumpet](https://web.archive.org/web/20140901000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAngel%5D+%5BTrumpet%5D) 4 [Sacred Foundry](https://web.archive.org/web/20140901000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSacred%5D+%5BFoundry%5D) 3 [Rugged Prairie](https://web.archive.org/web/20140901000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRugged%5D+%5BPrairie%5D) 4 [Battlefield Forge](https://web.archive.org/web/20140901000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBattlefield%5D+%5BForge%5D) 4 [Plains](https://web.archive.org/web/20140901000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 5 [Mountain](https://web.archive.org/web/20140901000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 4 [Arid Mesa](https://web.archive.org/web/20140901000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArid%5D+%5BMesa%5D) 4 [Signal Pest](https://web.archive.org/web/20140901000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSignal%5D+%5BPest%5D) 
-
-60 Cards 
-
-##### 1 (4)
-
-4 [Signal Pest](https://web.archive.org/web/20140901000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSignal%5D+%5BPest%5D) 
-
-##### 2 (4)
-
-4 [Serra's Blessing](https://web.archive.org/web/20140901000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSerra%5D+%5BBlessing%5D) 
-
-##### 3 (15)
-
-4 [Howl of the Horde](https://web.archive.org/web/20140901000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHowl%5D+%5Bof%5D+%5Bthe%5D+%5BHorde%5D) 3 [Angel's Trumpet](https://web.archive.org/web/20140901000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAngel%5D+%5BTrumpet%5D) 4 [Goblin Rabblemaster](https://web.archive.org/web/20140901000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BRabblemaster%5D) 4 [Soltari Champion](https://web.archive.org/web/20140901000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoltari%5D+%5BChampion%5D) 
-
-##### 4 (10)
-
-4 [Relentless Assault](https://web.archive.org/web/20140901000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRelentless%5D+%5BAssault%5D) 2 [Márton Stromgald](https://web.archive.org/web/20140901000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BM%C3%A1rton%5D+%5BStromgald%5D) 4 [Hero of Bladehold](https://web.archive.org/web/20140901000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHero%5D+%5Bof%5D+%5BBladehold%5D) 
-
-##### 7 (3)
-
-3 [Fury of the Horde](https://web.archive.org/web/20140901000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFury%5D+%5Bof%5D+%5Bthe%5D+%5BHorde%5D) 
-
-36 Cards 
-
-##### Common (9)
-
-4 [Plains](https://web.archive.org/web/20140901000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 5 [Mountain](https://web.archive.org/web/20140901000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 
-
-##### Uncommon (15)
-
-4 [Serra's Blessing](https://web.archive.org/web/20140901000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSerra%5D+%5BBlessing%5D) 3 [Angel's Trumpet](https://web.archive.org/web/20140901000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAngel%5D+%5BTrumpet%5D) 4 [Soltari Champion](https://web.archive.org/web/20140901000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoltari%5D+%5BChampion%5D) 4 [Signal Pest](https://web.archive.org/web/20140901000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSignal%5D+%5BPest%5D) 
-
-##### Rare (21)
-
-4 [Relentless Assault](https://web.archive.org/web/20140901000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRelentless%5D+%5BAssault%5D) 4 [Howl of the Horde](https://web.archive.org/web/20140901000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHowl%5D+%5Bof%5D+%5Bthe%5D+%5BHorde%5D) 3 [Fury of the Horde](https://web.archive.org/web/20140901000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFury%5D+%5Bof%5D+%5Bthe%5D+%5BHorde%5D) 4 [Goblin Rabblemaster](https://web.archive.org/web/20140901000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BRabblemaster%5D) 2 [Márton Stromgald](https://web.archive.org/web/20140901000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BM%C3%A1rton%5D+%5BStromgald%5D) 4 [Battlefield Forge](https://web.archive.org/web/20140901000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBattlefield%5D+%5BForge%5D) 
-
-##### Mythic (15)
-
-4 [Hero of Bladehold](https://web.archive.org/web/20140901000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHero%5D+%5Bof%5D+%5BBladehold%5D) 4 [Sacred Foundry](https://web.archive.org/web/20140901000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSacred%5D+%5BFoundry%5D) 3 [Rugged Prairie](https://web.archive.org/web/20140901000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRugged%5D+%5BPrairie%5D) 4 [Arid Mesa](https://web.archive.org/web/20140901000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArid%5D+%5BMesa%5D) 
-
-60 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Relentless+Assault)
-
-[Deal Another Hand](https://web.archive.org/web/20140901000000/http://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Sacred+Foundry)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Signal+Pest)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Goblin+Rabblemaster)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Signal+Pest)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Battlefield+Forge)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Sacred+Foundry)
+<section class="archive-deck" data-deck id="howling_fury">
+<h2>Howling Fury</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (18)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BRabblemaster%5D">Goblin Rabblemaster</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoltari%5D+%5BChampion%5D">Soltari Champion</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BM%C3%A1rton%5D+%5BStromgald%5D">Márton Stromgald</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHero%5D+%5Bof%5D+%5BBladehold%5D">Hero of Bladehold</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSignal%5D+%5BPest%5D">Signal Pest</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (11)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRelentless%5D+%5BAssault%5D">Relentless Assault</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHowl%5D+%5Bof%5D+%5Bthe%5D+%5BHorde%5D">Howl of the Horde</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFury%5D+%5Bof%5D+%5Bthe%5D+%5BHorde%5D">Fury of the Horde</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (3)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAngel%5D+%5BTrumpet%5D">Angel's Trumpet</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSerra%5D+%5BBlessing%5D">Serra's Blessing</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (24)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSacred%5D+%5BFoundry%5D">Sacred Foundry</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRugged%5D+%5BPrairie%5D">Rugged Prairie</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBattlefield%5D+%5BForge%5D">Battlefield Forge</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D">Plains</a></li>
+<li data-quantity="5"><span class="archive-deck-quantity">5</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D">Mountain</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArid%5D+%5BMesa%5D">Arid Mesa</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 # Burn Burn Burn
 
@@ -243,91 +197,54 @@ We still need to add some Goblins to sacrifice. The [Goblin Grenade](https://web
 
 [Skirk Prospector](https://web.archive.org/web/20140901000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Skirk+Prospector) can sacrifice Goblins to give you red mana. That makes it easier to reach the six mana necessary for Howl of the Horde and [Brimstone Volley](https://web.archive.org/web/20140901000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Brimstone+Volley) while also making morbid active. [Goblin Chirurgeon](https://web.archive.org/web/20140901000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Goblin+Chirurgeon) is another option whose main selling points are a one-mana price and the ability to save a Goblin or two from a card like [Pyroclasm](https://web.archive.org/web/20140901000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pyroclasm) or [Supreme Verdict](https://web.archive.org/web/20140901000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Supreme+Verdict).
 
-#### Goblin Horde
-
-##### 
-
- ![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (8)
-
-4 [Skirk Prospector](https://web.archive.org/web/20140901000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkirk%5D+%5BProspector%5D) 4 [Goblin Chirurgeon](https://web.archive.org/web/20140901000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BChirurgeon%5D) 
-
-##### Sorcery (16)
-
-4 [Goblin Grenade](https://web.archive.org/web/20140901000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BGrenade%5D) 4 [Howl of the Horde](https://web.archive.org/web/20140901000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHowl%5D+%5Bof%5D+%5Bthe%5D+%5BHorde%5D) 4 [Dragon Fodder](https://web.archive.org/web/20140901000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDragon%5D+%5BFodder%5D) 4 [Krenko's Command](https://web.archive.org/web/20140901000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKrenko%5D+%5BCommand%5D) 
-
-##### Instant (12)
-
-4 [Brimstone Volley](https://web.archive.org/web/20140901000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrimstone%5D+%5BVolley%5D) 4 [Shrapnel Blast](https://web.archive.org/web/20140901000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShrapnel%5D+%5BBlast%5D) 4 [Artillerize](https://web.archive.org/web/20140901000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArtillerize%5D) 
-
-##### Artifact (10)
-
-4 [Darksteel Citadel](https://web.archive.org/web/20140901000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDarksteel%5D+%5BCitadel%5D) 4 [Great Furnace](https://web.archive.org/web/20140901000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGreat%5D+%5BFurnace%5D) 2 [Ancient Den](https://web.archive.org/web/20140901000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAncient%5D+%5BDen%5D) 
-
-##### Land (14)
-
-14 [Mountain](https://web.archive.org/web/20140901000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 
-
-60 Cards 
-
-##### Red (36)
-
-4 [Goblin Grenade](https://web.archive.org/web/20140901000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BGrenade%5D) 4 [Brimstone Volley](https://web.archive.org/web/20140901000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrimstone%5D+%5BVolley%5D) 4 [Howl of the Horde](https://web.archive.org/web/20140901000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHowl%5D+%5Bof%5D+%5Bthe%5D+%5BHorde%5D) 4 [Shrapnel Blast](https://web.archive.org/web/20140901000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShrapnel%5D+%5BBlast%5D) 4 [Dragon Fodder](https://web.archive.org/web/20140901000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDragon%5D+%5BFodder%5D) 4 [Krenko's Command](https://web.archive.org/web/20140901000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKrenko%5D+%5BCommand%5D) 4 [Skirk Prospector](https://web.archive.org/web/20140901000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkirk%5D+%5BProspector%5D) 4 [Goblin Chirurgeon](https://web.archive.org/web/20140901000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BChirurgeon%5D) 4 [Artillerize](https://web.archive.org/web/20140901000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArtillerize%5D) 
-
-##### Colorless (24)
-
-4 [Darksteel Citadel](https://web.archive.org/web/20140901000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDarksteel%5D+%5BCitadel%5D) 4 [Great Furnace](https://web.archive.org/web/20140901000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGreat%5D+%5BFurnace%5D) 2 [Ancient Den](https://web.archive.org/web/20140901000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAncient%5D+%5BDen%5D) 14 [Mountain](https://web.archive.org/web/20140901000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 
-
-60 Cards 
-
-##### 1 (12)
-
-4 [Goblin Grenade](https://web.archive.org/web/20140901000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BGrenade%5D) 4 [Skirk Prospector](https://web.archive.org/web/20140901000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkirk%5D+%5BProspector%5D) 4 [Goblin Chirurgeon](https://web.archive.org/web/20140901000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BChirurgeon%5D) 
-
-##### 2 (12)
-
-4 [Shrapnel Blast](https://web.archive.org/web/20140901000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShrapnel%5D+%5BBlast%5D) 4 [Dragon Fodder](https://web.archive.org/web/20140901000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDragon%5D+%5BFodder%5D) 4 [Krenko's Command](https://web.archive.org/web/20140901000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKrenko%5D+%5BCommand%5D) 
-
-##### 3 (8)
-
-4 [Brimstone Volley](https://web.archive.org/web/20140901000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrimstone%5D+%5BVolley%5D) 4 [Howl of the Horde](https://web.archive.org/web/20140901000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHowl%5D+%5Bof%5D+%5Bthe%5D+%5BHorde%5D) 
-
-##### 4 (4)
-
-4 [Artillerize](https://web.archive.org/web/20140901000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArtillerize%5D) 
-
-36 Cards 
-
-##### Common (48)
-
-4 [Brimstone Volley](https://web.archive.org/web/20140901000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrimstone%5D+%5BVolley%5D) 4 [Dragon Fodder](https://web.archive.org/web/20140901000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDragon%5D+%5BFodder%5D) 4 [Krenko's Command](https://web.archive.org/web/20140901000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKrenko%5D+%5BCommand%5D) 4 [Skirk Prospector](https://web.archive.org/web/20140901000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkirk%5D+%5BProspector%5D) 4 [Goblin Chirurgeon](https://web.archive.org/web/20140901000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BChirurgeon%5D) 4 [Darksteel Citadel](https://web.archive.org/web/20140901000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDarksteel%5D+%5BCitadel%5D) 4 [Great Furnace](https://web.archive.org/web/20140901000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGreat%5D+%5BFurnace%5D) 2 [Ancient Den](https://web.archive.org/web/20140901000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAncient%5D+%5BDen%5D) 4 [Artillerize](https://web.archive.org/web/20140901000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArtillerize%5D) 14 [Mountain](https://web.archive.org/web/20140901000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 
-
-##### Uncommon (8)
-
-4 [Goblin Grenade](https://web.archive.org/web/20140901000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BGrenade%5D) 4 [Shrapnel Blast](https://web.archive.org/web/20140901000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShrapnel%5D+%5BBlast%5D) 
-
-##### Rare (4)
-
-4 [Howl of the Horde](https://web.archive.org/web/20140901000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHowl%5D+%5Bof%5D+%5Bthe%5D+%5BHorde%5D) 
-
-60 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Goblin+Grenade)
-
-[Deal Another Hand](https://web.archive.org/web/20140901000000/http://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Goblin+Grenade)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Shrapnel+Blast)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Darksteel+Citadel)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Brimstone+Volley)
+<section class="archive-deck" data-deck id="goblin_horde">
+<h2>Goblin Horde</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (8)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkirk%5D+%5BProspector%5D">Skirk Prospector</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BChirurgeon%5D">Goblin Chirurgeon</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (16)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BGrenade%5D">Goblin Grenade</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHowl%5D+%5Bof%5D+%5Bthe%5D+%5BHorde%5D">Howl of the Horde</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDragon%5D+%5BFodder%5D">Dragon Fodder</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKrenko%5D+%5BCommand%5D">Krenko's Command</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (12)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrimstone%5D+%5BVolley%5D">Brimstone Volley</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShrapnel%5D+%5BBlast%5D">Shrapnel Blast</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArtillerize%5D">Artillerize</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (10)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDarksteel%5D+%5BCitadel%5D">Darksteel Citadel</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGreat%5D+%5BFurnace%5D">Great Furnace</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAncient%5D+%5BDen%5D">Ancient Den</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (14)</h4>
+<ul>
+<li data-quantity="14"><span class="archive-deck-quantity">14</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D">Mountain</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 # For the Horde! Wait, Which One?
 

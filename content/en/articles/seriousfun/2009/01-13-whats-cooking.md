@@ -137,105 +137,59 @@ I immediately settled on [Devoted Druid](https://web.archive.org/web/20090113000
 
 The lure of third-turn [Deus of Calamity](https://web.archive.org/web/20090113000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Deus+of+Calamity) led me to throw that in, and [Aerie Ouphes](https://web.archive.org/web/20090113000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aerie+Ouphes) let me at least pretend I'm worrying about flyers. And finally, [Triskelion](https://web.archive.org/web/20090113000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Triskelion) and [Mycoloth](https://web.archive.org/web/20090113000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mycoloth) are both there for big dreams with [Shape of the Wiitigo](https://web.archive.org/web/20090113000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Shape+of+the+Wiitigo) (and [Doubling Season](https://web.archive.org/web/20090113000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Doubling+Season)). [Triskelion](https://web.archive.org/web/20090113000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Triskelion) becomes a machine gun that reloads a counter every turn if I keep attacking, and [Mycoloth](https://web.archive.org/web/20090113000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mycoloth) is too hilarious to pass up. Sure, a lot has to go right for that to work out, but ... man, when it does, it's going to be nuts!
 
-#### Wiitigo Long
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (29)
-
-4 [Llanowar Elves](https://web.archive.org/web/20090113000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLlanowar%5D+%5BElves%5D) 4 [Devoted Druid](https://web.archive.org/web/20090113000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDevoted%5D+%5BDruid%5D) 2 [Silhana Ledgewalker](https://web.archive.org/web/20090113000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSilhana%5D+%5BLedgewalker%5D) 2 [Bramblewood Paragon](https://web.archive.org/web/20090113000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBramblewood%5D+%5BParagon%5D) 2 [Feral Hydra](https://web.archive.org/web/20090113000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFeral%5D+%5BHydra%5D) 2 [Spawnwrithe](https://web.archive.org/web/20090113000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpawnwrithe%5D) 1 [Ohran Viper](https://web.archive.org/web/20090113000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOhran%5D+%5BViper%5D) 1 [Cold-Eyed Selkie](https://web.archive.org/web/20090113000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCold-Eyed%5D+%5BSelkie%5D) 1 [Manaplasm](https://web.archive.org/web/20090113000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BManaplasm%5D) 2 [Drumhunter](https://web.archive.org/web/20090113000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDrumhunter%5D) 2 [Rhox Charger](https://web.archive.org/web/20090113000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRhox%5D+%5BCharger%5D) 1 [Talara's Battalion](https://web.archive.org/web/20090113000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTalara%5D+%5BBattalion%5D) 1 [Deus of Calamity](https://web.archive.org/web/20090113000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeus%5D+%5Bof%5D+%5BCalamity%5D) 2 [Aerie Ouphes](https://web.archive.org/web/20090113000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAerie%5D+%5BOuphes%5D) 1 [Mycoloth](https://web.archive.org/web/20090113000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMycoloth%5D) 1 [Triskelion](https://web.archive.org/web/20090113000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTriskelion%5D) 
-
-##### Sorcery (3)
-
-3 [Tower Above](https://web.archive.org/web/20090113000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTower%5D+%5BAbove%5D) 
-
-##### Enchantment (5)
-
-4 [Shape of the Wiitigo](https://web.archive.org/web/20090113000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShape%5D+%5Bof%5D+%5Bthe%5D+%5BWiitigo%5D) 1 [Doubling Season](https://web.archive.org/web/20090113000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDoubling%5D+%5BSeason%5D) 
-
-##### Land (23)
-
-1 [Llanowar Reborn](https://web.archive.org/web/20090113000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLlanowar%5D+%5BReborn%5D) 1 [Treetop Village](https://web.archive.org/web/20090113000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTreetop%5D+%5BVillage%5D) 2 [Mosswort Bridge](https://web.archive.org/web/20090113000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMosswort%5D+%5BBridge%5D) 19 [Forest](https://web.archive.org/web/20090113000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 
-
-60 Cards 
-
-##### Green (34)
-
-4 [Llanowar Elves](https://web.archive.org/web/20090113000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLlanowar%5D+%5BElves%5D) 4 [Devoted Druid](https://web.archive.org/web/20090113000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDevoted%5D+%5BDruid%5D) 2 [Silhana Ledgewalker](https://web.archive.org/web/20090113000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSilhana%5D+%5BLedgewalker%5D) 2 [Bramblewood Paragon](https://web.archive.org/web/20090113000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBramblewood%5D+%5BParagon%5D) 2 [Feral Hydra](https://web.archive.org/web/20090113000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFeral%5D+%5BHydra%5D) 2 [Spawnwrithe](https://web.archive.org/web/20090113000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpawnwrithe%5D) 1 [Ohran Viper](https://web.archive.org/web/20090113000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOhran%5D+%5BViper%5D) 1 [Manaplasm](https://web.archive.org/web/20090113000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BManaplasm%5D) 2 [Drumhunter](https://web.archive.org/web/20090113000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDrumhunter%5D) 2 [Rhox Charger](https://web.archive.org/web/20090113000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRhox%5D+%5BCharger%5D) 1 [Talara's Battalion](https://web.archive.org/web/20090113000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTalara%5D+%5BBattalion%5D) 2 [Aerie Ouphes](https://web.archive.org/web/20090113000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAerie%5D+%5BOuphes%5D) 1 [Mycoloth](https://web.archive.org/web/20090113000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMycoloth%5D) 3 [Tower Above](https://web.archive.org/web/20090113000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTower%5D+%5BAbove%5D) 4 [Shape of the Wiitigo](https://web.archive.org/web/20090113000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShape%5D+%5Bof%5D+%5Bthe%5D+%5BWiitigo%5D) 1 [Doubling Season](https://web.archive.org/web/20090113000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDoubling%5D+%5BSeason%5D) 
-
-##### Multi colored (2)
-
-1 [Cold-Eyed Selkie](https://web.archive.org/web/20090113000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCold-Eyed%5D+%5BSelkie%5D) 1 [Deus of Calamity](https://web.archive.org/web/20090113000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeus%5D+%5Bof%5D+%5BCalamity%5D) 
-
-##### Colorless (24)
-
-1 [Llanowar Reborn](https://web.archive.org/web/20090113000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLlanowar%5D+%5BReborn%5D) 1 [Treetop Village](https://web.archive.org/web/20090113000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTreetop%5D+%5BVillage%5D) 2 [Mosswort Bridge](https://web.archive.org/web/20090113000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMosswort%5D+%5BBridge%5D) 19 [Forest](https://web.archive.org/web/20090113000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 1 [Triskelion](https://web.archive.org/web/20090113000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTriskelion%5D) 
-
-60 Cards 
-
-##### 1 (6)
-
-4 [Llanowar Elves](https://web.archive.org/web/20090113000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLlanowar%5D+%5BElves%5D) 2 [Feral Hydra](https://web.archive.org/web/20090113000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFeral%5D+%5BHydra%5D) 
-
-##### 2 (9)
-
-4 [Devoted Druid](https://web.archive.org/web/20090113000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDevoted%5D+%5BDruid%5D) 2 [Silhana Ledgewalker](https://web.archive.org/web/20090113000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSilhana%5D+%5BLedgewalker%5D) 2 [Bramblewood Paragon](https://web.archive.org/web/20090113000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBramblewood%5D+%5BParagon%5D) 1 [Talara's Battalion](https://web.archive.org/web/20090113000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTalara%5D+%5BBattalion%5D) 
-
-##### 3 (5)
-
-2 [Spawnwrithe](https://web.archive.org/web/20090113000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpawnwrithe%5D) 1 [Ohran Viper](https://web.archive.org/web/20090113000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOhran%5D+%5BViper%5D) 1 [Cold-Eyed Selkie](https://web.archive.org/web/20090113000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCold-Eyed%5D+%5BSelkie%5D) 1 [Manaplasm](https://web.archive.org/web/20090113000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BManaplasm%5D) 
-
-##### 4 (4)
-
-2 [Drumhunter](https://web.archive.org/web/20090113000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDrumhunter%5D) 2 [Rhox Charger](https://web.archive.org/web/20090113000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRhox%5D+%5BCharger%5D) 
-
-##### 5 (5)
-
-1 [Deus of Calamity](https://web.archive.org/web/20090113000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeus%5D+%5Bof%5D+%5BCalamity%5D) 2 [Aerie Ouphes](https://web.archive.org/web/20090113000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAerie%5D+%5BOuphes%5D) 1 [Mycoloth](https://web.archive.org/web/20090113000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMycoloth%5D) 1 [Doubling Season](https://web.archive.org/web/20090113000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDoubling%5D+%5BSeason%5D) 
-
-##### 6 (8)
-
-1 [Triskelion](https://web.archive.org/web/20090113000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTriskelion%5D) 3 [Tower Above](https://web.archive.org/web/20090113000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTower%5D+%5BAbove%5D) 4 [Shape of the Wiitigo](https://web.archive.org/web/20090113000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShape%5D+%5Bof%5D+%5Bthe%5D+%5BWiitigo%5D) 
-
-37 Cards 
-
-##### Common (31)
-
-19 [Forest](https://web.archive.org/web/20090113000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 4 [Llanowar Elves](https://web.archive.org/web/20090113000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLlanowar%5D+%5BElves%5D) 4 [Devoted Druid](https://web.archive.org/web/20090113000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDevoted%5D+%5BDruid%5D) 2 [Silhana Ledgewalker](https://web.archive.org/web/20090113000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSilhana%5D+%5BLedgewalker%5D) 2 [Aerie Ouphes](https://web.archive.org/web/20090113000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAerie%5D+%5BOuphes%5D) 
-
-##### Uncommon (14)
-
-1 [Llanowar Reborn](https://web.archive.org/web/20090113000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLlanowar%5D+%5BReborn%5D) 1 [Treetop Village](https://web.archive.org/web/20090113000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTreetop%5D+%5BVillage%5D) 2 [Bramblewood Paragon](https://web.archive.org/web/20090113000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBramblewood%5D+%5BParagon%5D) 2 [Feral Hydra](https://web.archive.org/web/20090113000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFeral%5D+%5BHydra%5D) 1 [Manaplasm](https://web.archive.org/web/20090113000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BManaplasm%5D) 2 [Drumhunter](https://web.archive.org/web/20090113000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDrumhunter%5D) 2 [Rhox Charger](https://web.archive.org/web/20090113000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRhox%5D+%5BCharger%5D) 3 [Tower Above](https://web.archive.org/web/20090113000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTower%5D+%5BAbove%5D) 
-
-##### Rare (14)
-
-2 [Mosswort Bridge](https://web.archive.org/web/20090113000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMosswort%5D+%5BBridge%5D) 2 [Spawnwrithe](https://web.archive.org/web/20090113000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpawnwrithe%5D) 1 [Ohran Viper](https://web.archive.org/web/20090113000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOhran%5D+%5BViper%5D) 1 [Cold-Eyed Selkie](https://web.archive.org/web/20090113000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCold-Eyed%5D+%5BSelkie%5D) 1 [Talara's Battalion](https://web.archive.org/web/20090113000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTalara%5D+%5BBattalion%5D) 1 [Deus of Calamity](https://web.archive.org/web/20090113000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeus%5D+%5Bof%5D+%5BCalamity%5D) 1 [Mycoloth](https://web.archive.org/web/20090113000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMycoloth%5D) 1 [Triskelion](https://web.archive.org/web/20090113000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTriskelion%5D) 4 [Shape of the Wiitigo](https://web.archive.org/web/20090113000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShape%5D+%5Bof%5D+%5Bthe%5D+%5BWiitigo%5D) 
-
-##### Mythic (1)
-
-1 [Doubling Season](https://web.archive.org/web/20090113000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDoubling%5D+%5BSeason%5D) 
-
-60 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Llanowar+Reborn)
-
-[Deal Another Hand](https://web.archive.org/web/20090113000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Aerie+Ouphes)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Deus+of+Calamity)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mosswort+Bridge)
-
-a:23:{i:0;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Llanowar Reborn";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Treetop Village";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Mosswort Bridge";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"19";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Forest";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Llanowar Elves";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Devoted Druid";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Silhana Ledgewalker";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Bramblewood Paragon";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Feral Hydra";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Spawnwrithe";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Ohran Viper";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Cold-Eyed Selkie";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Manaplasm";s:22:"field\_card\_image\_front";a:0:{}}}i:13;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Drumhunter";s:22:"field\_card\_image\_front";a:0:{}}}i:14;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Rhox Charger";s:22:"field\_card\_image\_front";a:0:{}}}i:15;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Talara's Battalion";s:22:"field\_card\_image\_front";a:0:{}}}i:16;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Deus of Calamity";s:22:"field\_card\_image\_front";a:0:{}}}i:17;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Aerie Ouphes";s:22:"field\_card\_image\_front";a:0:{}}}i:18;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Mycoloth";s:22:"field\_card\_image\_front";a:0:{}}}i:19;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Triskelion";s:22:"field\_card\_image\_front";a:0:{}}}i:20;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Tower Above";s:22:"field\_card\_image\_front";a:0:{}}}i:21;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Shape of the Wiitigo";s:22:"field\_card\_image\_front";a:0:{}}}i:22;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Doubling Season";s:22:"field\_card\_image\_front";a:0:{}}}} 
+<section class="archive-deck" data-deck id="wiitigo_long">
+<h2>Wiitigo Long</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (29)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLlanowar%5D+%5BElves%5D">Llanowar Elves</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDevoted%5D+%5BDruid%5D">Devoted Druid</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSilhana%5D+%5BLedgewalker%5D">Silhana Ledgewalker</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBramblewood%5D+%5BParagon%5D">Bramblewood Paragon</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFeral%5D+%5BHydra%5D">Feral Hydra</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpawnwrithe%5D">Spawnwrithe</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOhran%5D+%5BViper%5D">Ohran Viper</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCold-Eyed%5D+%5BSelkie%5D">Cold-Eyed Selkie</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BManaplasm%5D">Manaplasm</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDrumhunter%5D">Drumhunter</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRhox%5D+%5BCharger%5D">Rhox Charger</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTalara%5D+%5BBattalion%5D">Talara's Battalion</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeus%5D+%5Bof%5D+%5BCalamity%5D">Deus of Calamity</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAerie%5D+%5BOuphes%5D">Aerie Ouphes</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMycoloth%5D">Mycoloth</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTriskelion%5D">Triskelion</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (3)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTower%5D+%5BAbove%5D">Tower Above</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (5)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShape%5D+%5Bof%5D+%5Bthe%5D+%5BWiitigo%5D">Shape of the Wiitigo</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDoubling%5D+%5BSeason%5D">Doubling Season</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (23)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLlanowar%5D+%5BReborn%5D">Llanowar Reborn</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTreetop%5D+%5BVillage%5D">Treetop Village</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMosswort%5D+%5BBridge%5D">Mosswort Bridge</a></li>
+<li data-quantity="19"><span class="archive-deck-quantity">19</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D">Forest</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
   
 
@@ -253,113 +207,58 @@ I mentioned some time ago that I'd proven very good at opening [Crucible of Fire
 
 I know I'm playing red, so I started with those changelings: a mix of [Fire-Belly Changeling](https://web.archive.org/web/20090113000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fire-Belly+Changeling)s, [War-Spike Changeling](https://web.archive.org/web/20090113000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=War-Spike+Changeling)s, [Changeling Berserker](https://web.archive.org/web/20090113000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Changeling+Berserker)s, and [Taurean Mauler](https://web.archive.org/web/20090113000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Taurean+Mauler)s, the last of those borrowed from my friend Laura's Changeling Lord deck and its Elder Dragon Highlander counterpart. She was also nice enough to loan me two [Chameleon Colossus](https://web.archive.org/web/20090113000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chameleon+Colossus)es and a suite of *Lorwyn* dual lands from those decks. The result is a tough little aggro deck stitched together by a slightly saner version of the wonky mana base that powers Changeling Lord.
 
-#### Giant Dragon Archers (Who Are Goblins and Also Elves)
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (28)
-
-4 [Elvish Handservant](https://web.archive.org/web/20090113000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElvish%5D+%5BHandservant%5D) 4 [Fire-Belly Changeling](https://web.archive.org/web/20090113000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFire-Belly%5D+%5BChangeling%5D) 3 [Taurean Mauler](https://web.archive.org/web/20090113000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTaurean%5D+%5BMauler%5D) 3 [Moonglove Changeling](https://web.archive.org/web/20090113000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMoonglove%5D+%5BChangeling%5D) 2 [Changeling Berserker](https://web.archive.org/web/20090113000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChangeling%5D+%5BBerserker%5D) 2 [War-Spike Changeling](https://web.archive.org/web/20090113000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWar-Spike%5D+%5BChangeling%5D) 2 [Chameleon Colossus](https://web.archive.org/web/20090113000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChameleon%5D+%5BColossus%5D) 3 [Game-Trail Changeling](https://web.archive.org/web/20090113000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGame-Trail%5D+%5BChangeling%5D) 1 [Cairn Wanderer](https://web.archive.org/web/20090113000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCairn%5D+%5BWanderer%5D) 1 [Greatbow Doyen](https://web.archive.org/web/20090113000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGreatbow%5D+%5BDoyen%5D) 2 [Broodmate Dragon](https://web.archive.org/web/20090113000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBroodmate%5D+%5BDragon%5D) 1 [Sunrise Sovereign](https://web.archive.org/web/20090113000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSunrise%5D+%5BSovereign%5D) 
-
-##### Enchantment (4)
-
-4 [Crucible of Fire](https://web.archive.org/web/20090113000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrucible%5D+%5Bof%5D+%5BFire%5D) 
-
-##### Land (24)
-
-4 [Auntie's Hovel](https://web.archive.org/web/20090113000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAuntie%5D+%5BHovel%5D) 4 [Gilt-Leaf Palace](https://web.archive.org/web/20090113000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGilt-Leaf%5D+%5BPalace%5D) 1 [Karplusan Forest](https://web.archive.org/web/20090113000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKarplusan%5D+%5BForest%5D) 2 [Fire-Lit Thicket](https://web.archive.org/web/20090113000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFire-Lit%5D+%5BThicket%5D) 1 [Sulfurous Springs](https://web.archive.org/web/20090113000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSulfurous%5D+%5BSprings%5D) 5 [Forest](https://web.archive.org/web/20090113000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 5 [Mountain](https://web.archive.org/web/20090113000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 2 [Swamp](https://web.archive.org/web/20090113000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 
-
-##### Tribal instant (4)
-
-4 [Tarfire](https://web.archive.org/web/20090113000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTarfire%5D) 
-
-60 Cards 
-
-##### Black (4)
-
-3 [Moonglove Changeling](https://web.archive.org/web/20090113000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMoonglove%5D+%5BChangeling%5D) 1 [Cairn Wanderer](https://web.archive.org/web/20090113000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCairn%5D+%5BWanderer%5D) 
-
-##### Red (20)
-
-4 [Fire-Belly Changeling](https://web.archive.org/web/20090113000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFire-Belly%5D+%5BChangeling%5D) 3 [Taurean Mauler](https://web.archive.org/web/20090113000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTaurean%5D+%5BMauler%5D) 2 [Changeling Berserker](https://web.archive.org/web/20090113000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChangeling%5D+%5BBerserker%5D) 2 [War-Spike Changeling](https://web.archive.org/web/20090113000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWar-Spike%5D+%5BChangeling%5D) 1 [Sunrise Sovereign](https://web.archive.org/web/20090113000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSunrise%5D+%5BSovereign%5D) 4 [Crucible of Fire](https://web.archive.org/web/20090113000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrucible%5D+%5Bof%5D+%5BFire%5D) 4 [Tarfire](https://web.archive.org/web/20090113000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTarfire%5D) 
-
-##### Green (10)
-
-4 [Elvish Handservant](https://web.archive.org/web/20090113000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElvish%5D+%5BHandservant%5D) 2 [Chameleon Colossus](https://web.archive.org/web/20090113000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChameleon%5D+%5BColossus%5D) 3 [Game-Trail Changeling](https://web.archive.org/web/20090113000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGame-Trail%5D+%5BChangeling%5D) 1 [Greatbow Doyen](https://web.archive.org/web/20090113000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGreatbow%5D+%5BDoyen%5D) 
-
-##### Multi colored (2)
-
-2 [Broodmate Dragon](https://web.archive.org/web/20090113000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBroodmate%5D+%5BDragon%5D) 
-
-##### Colorless (24)
-
-4 [Auntie's Hovel](https://web.archive.org/web/20090113000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAuntie%5D+%5BHovel%5D) 4 [Gilt-Leaf Palace](https://web.archive.org/web/20090113000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGilt-Leaf%5D+%5BPalace%5D) 1 [Karplusan Forest](https://web.archive.org/web/20090113000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKarplusan%5D+%5BForest%5D) 2 [Fire-Lit Thicket](https://web.archive.org/web/20090113000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFire-Lit%5D+%5BThicket%5D) 1 [Sulfurous Springs](https://web.archive.org/web/20090113000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSulfurous%5D+%5BSprings%5D) 5 [Forest](https://web.archive.org/web/20090113000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 5 [Mountain](https://web.archive.org/web/20090113000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 2 [Swamp](https://web.archive.org/web/20090113000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 
-
-60 Cards 
-
-##### 1 (8)
-
-4 [Elvish Handservant](https://web.archive.org/web/20090113000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElvish%5D+%5BHandservant%5D) 4 [Tarfire](https://web.archive.org/web/20090113000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTarfire%5D) 
-
-##### 2 (4)
-
-4 [Fire-Belly Changeling](https://web.archive.org/web/20090113000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFire-Belly%5D+%5BChangeling%5D) 
-
-##### 3 (6)
-
-3 [Taurean Mauler](https://web.archive.org/web/20090113000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTaurean%5D+%5BMauler%5D) 3 [Moonglove Changeling](https://web.archive.org/web/20090113000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMoonglove%5D+%5BChangeling%5D) 
-
-##### 4 (10)
-
-2 [Changeling Berserker](https://web.archive.org/web/20090113000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChangeling%5D+%5BBerserker%5D) 2 [War-Spike Changeling](https://web.archive.org/web/20090113000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWar-Spike%5D+%5BChangeling%5D) 2 [Chameleon Colossus](https://web.archive.org/web/20090113000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChameleon%5D+%5BColossus%5D) 4 [Crucible of Fire](https://web.archive.org/web/20090113000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrucible%5D+%5Bof%5D+%5BFire%5D) 
-
-##### 5 (5)
-
-3 [Game-Trail Changeling](https://web.archive.org/web/20090113000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGame-Trail%5D+%5BChangeling%5D) 1 [Cairn Wanderer](https://web.archive.org/web/20090113000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCairn%5D+%5BWanderer%5D) 1 [Greatbow Doyen](https://web.archive.org/web/20090113000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGreatbow%5D+%5BDoyen%5D) 
-
-##### 6 (3)
-
-2 [Broodmate Dragon](https://web.archive.org/web/20090113000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBroodmate%5D+%5BDragon%5D) 1 [Sunrise Sovereign](https://web.archive.org/web/20090113000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSunrise%5D+%5BSovereign%5D) 
-
-36 Cards 
-
-##### Common (32)
-
-5 [Forest](https://web.archive.org/web/20090113000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 5 [Mountain](https://web.archive.org/web/20090113000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 2 [Swamp](https://web.archive.org/web/20090113000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 4 [Elvish Handservant](https://web.archive.org/web/20090113000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElvish%5D+%5BHandservant%5D) 4 [Fire-Belly Changeling](https://web.archive.org/web/20090113000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFire-Belly%5D+%5BChangeling%5D) 3 [Moonglove Changeling](https://web.archive.org/web/20090113000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMoonglove%5D+%5BChangeling%5D) 2 [War-Spike Changeling](https://web.archive.org/web/20090113000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWar-Spike%5D+%5BChangeling%5D) 3 [Game-Trail Changeling](https://web.archive.org/web/20090113000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGame-Trail%5D+%5BChangeling%5D) 4 [Tarfire](https://web.archive.org/web/20090113000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTarfire%5D) 
-
-##### Uncommon (2)
-
-2 [Changeling Berserker](https://web.archive.org/web/20090113000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChangeling%5D+%5BBerserker%5D) 
-
-##### Rare (24)
-
-4 [Auntie's Hovel](https://web.archive.org/web/20090113000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAuntie%5D+%5BHovel%5D) 4 [Gilt-Leaf Palace](https://web.archive.org/web/20090113000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGilt-Leaf%5D+%5BPalace%5D) 1 [Karplusan Forest](https://web.archive.org/web/20090113000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKarplusan%5D+%5BForest%5D) 1 [Sulfurous Springs](https://web.archive.org/web/20090113000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSulfurous%5D+%5BSprings%5D) 3 [Taurean Mauler](https://web.archive.org/web/20090113000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTaurean%5D+%5BMauler%5D) 2 [Chameleon Colossus](https://web.archive.org/web/20090113000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChameleon%5D+%5BColossus%5D) 1 [Cairn Wanderer](https://web.archive.org/web/20090113000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCairn%5D+%5BWanderer%5D) 1 [Greatbow Doyen](https://web.archive.org/web/20090113000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGreatbow%5D+%5BDoyen%5D) 2 [Broodmate Dragon](https://web.archive.org/web/20090113000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBroodmate%5D+%5BDragon%5D) 1 [Sunrise Sovereign](https://web.archive.org/web/20090113000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSunrise%5D+%5BSovereign%5D) 4 [Crucible of Fire](https://web.archive.org/web/20090113000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrucible%5D+%5Bof%5D+%5BFire%5D) 
-
-##### Mythic (2)
-
-2 [Fire-Lit Thicket](https://web.archive.org/web/20090113000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFire-Lit%5D+%5BThicket%5D) 
-
-60 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Auntie%27s+Hovel)
-
-[Deal Another Hand](https://web.archive.org/web/20090113000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Fire-Belly+Changeling)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Elvish+Handservant)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Crucible+of+Fire)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Sunrise+Sovereign)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Game-Trail+Changeling)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Gilt-Leaf+Palace)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Broodmate+Dragon)
-
-a:22:{i:0;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Auntie's Hovel";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Gilt-Leaf Palace";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Karplusan Forest";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Fire-Lit Thicket";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Sulfurous Springs";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"5";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Forest";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"5";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Mountain";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:5:"Swamp";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Elvish Handservant";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:21:"Fire-Belly Changeling";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Taurean Mauler";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Moonglove Changeling";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Changeling Berserker";s:22:"field\_card\_image\_front";a:0:{}}}i:13;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"War-Spike Changeling";s:22:"field\_card\_image\_front";a:0:{}}}i:14;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Chameleon Colossus";s:22:"field\_card\_image\_front";a:0:{}}}i:15;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:21:"Game-Trail Changeling";s:22:"field\_card\_image\_front";a:0:{}}}i:16;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Cairn Wanderer";s:22:"field\_card\_image\_front";a:0:{}}}i:17;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Greatbow Doyen";s:22:"field\_card\_image\_front";a:0:{}}}i:18;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Broodmate Dragon";s:22:"field\_card\_image\_front";a:0:{}}}i:19;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Sunrise Sovereign";s:22:"field\_card\_image\_front";a:0:{}}}i:20;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Crucible of Fire";s:22:"field\_card\_image\_front";a:0:{}}}i:21;O:8:"stdClass":3:{s:4:"type";s:14:"tribal instant";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:7:"Tarfire";s:22:"field\_card\_image\_front";a:0:{}}}} 
+<section class="archive-deck" data-deck id="giant_dragon_archers_who_are_goblins_and_also_elves">
+<h2>Giant Dragon Archers (Who Are Goblins and Also Elves)</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (28)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElvish%5D+%5BHandservant%5D">Elvish Handservant</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFire-Belly%5D+%5BChangeling%5D">Fire-Belly Changeling</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTaurean%5D+%5BMauler%5D">Taurean Mauler</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMoonglove%5D+%5BChangeling%5D">Moonglove Changeling</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChangeling%5D+%5BBerserker%5D">Changeling Berserker</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWar-Spike%5D+%5BChangeling%5D">War-Spike Changeling</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChameleon%5D+%5BColossus%5D">Chameleon Colossus</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGame-Trail%5D+%5BChangeling%5D">Game-Trail Changeling</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCairn%5D+%5BWanderer%5D">Cairn Wanderer</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGreatbow%5D+%5BDoyen%5D">Greatbow Doyen</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBroodmate%5D+%5BDragon%5D">Broodmate Dragon</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSunrise%5D+%5BSovereign%5D">Sunrise Sovereign</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrucible%5D+%5Bof%5D+%5BFire%5D">Crucible of Fire</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (24)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAuntie%5D+%5BHovel%5D">Auntie's Hovel</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGilt-Leaf%5D+%5BPalace%5D">Gilt-Leaf Palace</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKarplusan%5D+%5BForest%5D">Karplusan Forest</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFire-Lit%5D+%5BThicket%5D">Fire-Lit Thicket</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSulfurous%5D+%5BSprings%5D">Sulfurous Springs</a></li>
+<li data-quantity="5"><span class="archive-deck-quantity">5</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D">Forest</a></li>
+<li data-quantity="5"><span class="archive-deck-quantity">5</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D">Mountain</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D">Swamp</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Tribal instant (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTarfire%5D">Tarfire</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
   
 

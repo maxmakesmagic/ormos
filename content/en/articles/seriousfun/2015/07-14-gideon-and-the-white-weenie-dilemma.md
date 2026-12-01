@@ -133,103 +133,66 @@ While I do love keeping your opponents off balance, multiplayer games demand so 
 
 The downside with using equipment is the loss of surprise. The combat math may not be great for your opponents, but at least it is predictable. They'll be able to set up their blocks to minimize their pain. I do like to try to keep a few instants as a surprise, but we are probably best choosing creatures and equipment that help us avoid the blocks in the first place!
 
-#### Kytheon, Weenie Hero
-
-##### 
-
- ![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (17)
-
-2 [Kytheon, Hero of Akros](https://web.archive.org/web/20150714000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKytheon,%5D+%5BHero%5D+%5Bof%5D+%5BAkros%5D) 2 [Relic Seeker](https://web.archive.org/web/20150714000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRelic%5D+%5BSeeker%5D) 2 [Consul's Lieutenant](https://web.archive.org/web/20150714000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BConsul%5D+%5BLieutenant%5D) 2 [Knight of the White Orchid](https://web.archive.org/web/20150714000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKnight%5D+%5Bof%5D+%5Bthe%5D+%5BWhite%5D+%5BOrchid%5D) 3 [Mirran Crusader](https://web.archive.org/web/20150714000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMirran%5D+%5BCrusader%5D) 2 [Transcendent Master](https://web.archive.org/web/20150714000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTranscendent%5D+%5BMaster%5D) 2 [Exalted Angel](https://web.archive.org/web/20150714000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BExalted%5D+%5BAngel%5D) 2 [Archangel of Tithes](https://web.archive.org/web/20150714000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArchangel%5D+%5Bof%5D+%5BTithes%5D) 
-
-##### Sorcery (5)
-
-1 [Martial Coup](https://web.archive.org/web/20150714000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMartial%5D+%5BCoup%5D) 1 [Fell the Mighty](https://web.archive.org/web/20150714000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFell%5D+%5Bthe%5D+%5BMighty%5D) 2 [Austere Command](https://web.archive.org/web/20150714000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAustere%5D+%5BCommand%5D) 1 [Phyrexian Rebirth](https://web.archive.org/web/20150714000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPhyrexian%5D+%5BRebirth%5D) 
-
-##### Instant (5)
-
-2 [White Sun's Zenith](https://web.archive.org/web/20150714000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWhite%5D+%5BSun%5D+%5BZenith%5D) 3 [Celestial Flare](https://web.archive.org/web/20150714000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCelestial%5D+%5BFlare%5D) 
-
-##### Artifact (9)
-
-2 [Quietus Spike](https://web.archive.org/web/20150714000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BQuietus%5D+%5BSpike%5D) 1 [Sword of Vengeance](https://web.archive.org/web/20150714000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSword%5D+%5Bof%5D+%5BVengeance%5D) 2 [Basilisk Collar](https://web.archive.org/web/20150714000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBasilisk%5D+%5BCollar%5D) 2 [Umezawa's Jitte](https://web.archive.org/web/20150714000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUmezawa%5D+%5BJitte%5D) 2 [Godsend](https://web.archive.org/web/20150714000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGodsend%5D) 
-
-##### Land (24)
-
-4 [Secluded Steppe](https://web.archive.org/web/20150714000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSecluded%5D+%5BSteppe%5D) 2 [Emeria, the Sky Ruin](https://web.archive.org/web/20150714000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEmeria,%5D+%5Bthe%5D+%5BSky%5D+%5BRuin%5D) 1 [Flagstones of Trokair](https://web.archive.org/web/20150714000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlagstones%5D+%5Bof%5D+%5BTrokair%5D) 4 [Sejiri Steppe](https://web.archive.org/web/20150714000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSejiri%5D+%5BSteppe%5D) 2 [Windbrisk Heights](https://web.archive.org/web/20150714000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWindbrisk%5D+%5BHeights%5D) 11 [Plains](https://web.archive.org/web/20150714000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 
-
-60 Cards 
-
-##### White (29)
-
-2 [Kytheon, Hero of Akros](https://web.archive.org/web/20150714000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKytheon,%5D+%5BHero%5D+%5Bof%5D+%5BAkros%5D) 2 [Relic Seeker](https://web.archive.org/web/20150714000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRelic%5D+%5BSeeker%5D) 2 [Consul's Lieutenant](https://web.archive.org/web/20150714000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BConsul%5D+%5BLieutenant%5D) 2 [Knight of the White Orchid](https://web.archive.org/web/20150714000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKnight%5D+%5Bof%5D+%5Bthe%5D+%5BWhite%5D+%5BOrchid%5D) 3 [Mirran Crusader](https://web.archive.org/web/20150714000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMirran%5D+%5BCrusader%5D) 2 [Transcendent Master](https://web.archive.org/web/20150714000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTranscendent%5D+%5BMaster%5D) 2 [Exalted Angel](https://web.archive.org/web/20150714000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BExalted%5D+%5BAngel%5D) 2 [Archangel of Tithes](https://web.archive.org/web/20150714000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArchangel%5D+%5Bof%5D+%5BTithes%5D) 2 [White Sun's Zenith](https://web.archive.org/web/20150714000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWhite%5D+%5BSun%5D+%5BZenith%5D) 3 [Celestial Flare](https://web.archive.org/web/20150714000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCelestial%5D+%5BFlare%5D) 1 [Martial Coup](https://web.archive.org/web/20150714000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMartial%5D+%5BCoup%5D) 1 [Fell the Mighty](https://web.archive.org/web/20150714000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFell%5D+%5Bthe%5D+%5BMighty%5D) 2 [Austere Command](https://web.archive.org/web/20150714000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAustere%5D+%5BCommand%5D) 1 [Phyrexian Rebirth](https://web.archive.org/web/20150714000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPhyrexian%5D+%5BRebirth%5D) 2 [Godsend](https://web.archive.org/web/20150714000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGodsend%5D) 
-
-##### Colorless (31)
-
-2 [Quietus Spike](https://web.archive.org/web/20150714000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BQuietus%5D+%5BSpike%5D) 1 [Sword of Vengeance](https://web.archive.org/web/20150714000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSword%5D+%5Bof%5D+%5BVengeance%5D) 2 [Basilisk Collar](https://web.archive.org/web/20150714000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBasilisk%5D+%5BCollar%5D) 2 [Umezawa's Jitte](https://web.archive.org/web/20150714000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUmezawa%5D+%5BJitte%5D) 4 [Secluded Steppe](https://web.archive.org/web/20150714000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSecluded%5D+%5BSteppe%5D) 2 [Emeria, the Sky Ruin](https://web.archive.org/web/20150714000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEmeria,%5D+%5Bthe%5D+%5BSky%5D+%5BRuin%5D) 1 [Flagstones of Trokair](https://web.archive.org/web/20150714000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlagstones%5D+%5Bof%5D+%5BTrokair%5D) 4 [Sejiri Steppe](https://web.archive.org/web/20150714000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSejiri%5D+%5BSteppe%5D) 2 [Windbrisk Heights](https://web.archive.org/web/20150714000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWindbrisk%5D+%5BHeights%5D) 11 [Plains](https://web.archive.org/web/20150714000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 
-
-60 Cards 
-
-##### 1 (4)
-
-2 [Kytheon, Hero of Akros](https://web.archive.org/web/20150714000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKytheon,%5D+%5BHero%5D+%5Bof%5D+%5BAkros%5D) 2 [Basilisk Collar](https://web.archive.org/web/20150714000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBasilisk%5D+%5BCollar%5D) 
-
-##### 2 (12)
-
-2 [Relic Seeker](https://web.archive.org/web/20150714000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRelic%5D+%5BSeeker%5D) 2 [Consul's Lieutenant](https://web.archive.org/web/20150714000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BConsul%5D+%5BLieutenant%5D) 2 [Knight of the White Orchid](https://web.archive.org/web/20150714000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKnight%5D+%5Bof%5D+%5Bthe%5D+%5BWhite%5D+%5BOrchid%5D) 3 [Celestial Flare](https://web.archive.org/web/20150714000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCelestial%5D+%5BFlare%5D) 1 [Martial Coup](https://web.archive.org/web/20150714000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMartial%5D+%5BCoup%5D) 2 [Umezawa's Jitte](https://web.archive.org/web/20150714000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUmezawa%5D+%5BJitte%5D) 
-
-##### 3 (12)
-
-3 [Mirran Crusader](https://web.archive.org/web/20150714000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMirran%5D+%5BCrusader%5D) 2 [Transcendent Master](https://web.archive.org/web/20150714000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTranscendent%5D+%5BMaster%5D) 2 [White Sun's Zenith](https://web.archive.org/web/20150714000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWhite%5D+%5BSun%5D+%5BZenith%5D) 2 [Quietus Spike](https://web.archive.org/web/20150714000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BQuietus%5D+%5BSpike%5D) 1 [Sword of Vengeance](https://web.archive.org/web/20150714000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSword%5D+%5Bof%5D+%5BVengeance%5D) 2 [Godsend](https://web.archive.org/web/20150714000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGodsend%5D) 
-
-##### 4 (2)
-
-2 [Archangel of Tithes](https://web.archive.org/web/20150714000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArchangel%5D+%5Bof%5D+%5BTithes%5D) 
-
-##### 5 (1)
-
-1 [Fell the Mighty](https://web.archive.org/web/20150714000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFell%5D+%5Bthe%5D+%5BMighty%5D) 
-
-##### 6 (5)
-
-2 [Exalted Angel](https://web.archive.org/web/20150714000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BExalted%5D+%5BAngel%5D) 2 [Austere Command](https://web.archive.org/web/20150714000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAustere%5D+%5BCommand%5D) 1 [Phyrexian Rebirth](https://web.archive.org/web/20150714000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPhyrexian%5D+%5BRebirth%5D) 
-
-36 Cards 
-
-##### Common (22)
-
-3 [Celestial Flare](https://web.archive.org/web/20150714000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCelestial%5D+%5BFlare%5D) 4 [Secluded Steppe](https://web.archive.org/web/20150714000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSecluded%5D+%5BSteppe%5D) 4 [Sejiri Steppe](https://web.archive.org/web/20150714000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSejiri%5D+%5BSteppe%5D) 11 [Plains](https://web.archive.org/web/20150714000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 
-
-##### Uncommon (2)
-
-2 [Consul's Lieutenant](https://web.archive.org/web/20150714000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BConsul%5D+%5BLieutenant%5D) 
-
-##### Rare (25)
-
-2 [Relic Seeker](https://web.archive.org/web/20150714000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRelic%5D+%5BSeeker%5D) 2 [Knight of the White Orchid](https://web.archive.org/web/20150714000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKnight%5D+%5Bof%5D+%5Bthe%5D+%5BWhite%5D+%5BOrchid%5D) 3 [Mirran Crusader](https://web.archive.org/web/20150714000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMirran%5D+%5BCrusader%5D) 2 [Exalted Angel](https://web.archive.org/web/20150714000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BExalted%5D+%5BAngel%5D) 2 [White Sun's Zenith](https://web.archive.org/web/20150714000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWhite%5D+%5BSun%5D+%5BZenith%5D) 1 [Fell the Mighty](https://web.archive.org/web/20150714000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFell%5D+%5Bthe%5D+%5BMighty%5D) 2 [Austere Command](https://web.archive.org/web/20150714000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAustere%5D+%5BCommand%5D) 1 [Phyrexian Rebirth](https://web.archive.org/web/20150714000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPhyrexian%5D+%5BRebirth%5D) 2 [Quietus Spike](https://web.archive.org/web/20150714000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BQuietus%5D+%5BSpike%5D) 1 [Sword of Vengeance](https://web.archive.org/web/20150714000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSword%5D+%5Bof%5D+%5BVengeance%5D) 2 [Basilisk Collar](https://web.archive.org/web/20150714000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBasilisk%5D+%5BCollar%5D) 2 [Umezawa's Jitte](https://web.archive.org/web/20150714000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUmezawa%5D+%5BJitte%5D) 2 [Emeria, the Sky Ruin](https://web.archive.org/web/20150714000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEmeria,%5D+%5Bthe%5D+%5BSky%5D+%5BRuin%5D) 1 [Flagstones of Trokair](https://web.archive.org/web/20150714000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlagstones%5D+%5Bof%5D+%5BTrokair%5D) 
-
-##### Mythic (11)
-
-2 [Kytheon, Hero of Akros](https://web.archive.org/web/20150714000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKytheon,%5D+%5BHero%5D+%5Bof%5D+%5BAkros%5D) 2 [Transcendent Master](https://web.archive.org/web/20150714000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTranscendent%5D+%5BMaster%5D) 2 [Archangel of Tithes](https://web.archive.org/web/20150714000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArchangel%5D+%5Bof%5D+%5BTithes%5D) 1 [Martial Coup](https://web.archive.org/web/20150714000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMartial%5D+%5BCoup%5D) 2 [Godsend](https://web.archive.org/web/20150714000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGodsend%5D) 2 [Windbrisk Heights](https://web.archive.org/web/20150714000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWindbrisk%5D+%5BHeights%5D) 
-
-60 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Kytheon%2C+Hero+of+Akros)
-
-[Deal Another Hand](https://web.archive.org/web/20150714000000/http://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Flagstones+of+Trokair)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Secluded+Steppe)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Emeria%2C+the+Sky+Ruin)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Austere+Command)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Plains)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Plains)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Plains)
+<section class="archive-deck" data-deck id="kytheon_weenie_hero">
+<h2>Kytheon, Weenie Hero</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (17)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKytheon,%5D+%5BHero%5D+%5Bof%5D+%5BAkros%5D">Kytheon, Hero of Akros</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRelic%5D+%5BSeeker%5D">Relic Seeker</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BConsul%5D+%5BLieutenant%5D">Consul's Lieutenant</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKnight%5D+%5Bof%5D+%5Bthe%5D+%5BWhite%5D+%5BOrchid%5D">Knight of the White Orchid</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMirran%5D+%5BCrusader%5D">Mirran Crusader</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTranscendent%5D+%5BMaster%5D">Transcendent Master</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BExalted%5D+%5BAngel%5D">Exalted Angel</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArchangel%5D+%5Bof%5D+%5BTithes%5D">Archangel of Tithes</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (5)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMartial%5D+%5BCoup%5D">Martial Coup</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFell%5D+%5Bthe%5D+%5BMighty%5D">Fell the Mighty</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAustere%5D+%5BCommand%5D">Austere Command</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPhyrexian%5D+%5BRebirth%5D">Phyrexian Rebirth</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (5)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWhite%5D+%5BSun%5D+%5BZenith%5D">White Sun's Zenith</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCelestial%5D+%5BFlare%5D">Celestial Flare</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (9)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BQuietus%5D+%5BSpike%5D">Quietus Spike</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSword%5D+%5Bof%5D+%5BVengeance%5D">Sword of Vengeance</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBasilisk%5D+%5BCollar%5D">Basilisk Collar</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUmezawa%5D+%5BJitte%5D">Umezawa's Jitte</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGodsend%5D">Godsend</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (24)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSecluded%5D+%5BSteppe%5D">Secluded Steppe</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEmeria,%5D+%5Bthe%5D+%5BSky%5D+%5BRuin%5D">Emeria, the Sky Ruin</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlagstones%5D+%5Bof%5D+%5BTrokair%5D">Flagstones of Trokair</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSejiri%5D+%5BSteppe%5D">Sejiri Steppe</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWindbrisk%5D+%5BHeights%5D">Windbrisk Heights</a></li>
+<li data-quantity="11"><span class="archive-deck-quantity">11</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D">Plains</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 The deck applies early pressure with the smaller creatures, then ramps up with Equipment and bigger creatures. [Stoneforge Mystic](https://web.archive.org/web/20150714000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stoneforge+Mystic)'s younger cousin, [Relic Seeker](https://web.archive.org/web/20150714000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Relic+Seeker), is there to find your Equipment when the deck isn't supplying them off the top. [Mirran Crusader](https://web.archive.org/web/20150714000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mirran+Crusader) is one of my favorite small creatures, since it protects itself from so many cards. Even without flying or trample, it can usually find an opponent who will die quickly to it.
 

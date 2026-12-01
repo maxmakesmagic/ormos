@@ -11,7 +11,12 @@ from shutil import copyfile
 from tempfile import TemporaryDirectory
 
 from .card_links import CARD_PREVIEW_SCRIPT, CardLinks
-from .content import ASSOCIATED_PAGES_SCRIPT, Document, render_document
+from .content import (
+    ASSOCIATED_PAGES_SCRIPT,
+    SAMPLE_HAND_SCRIPT,
+    Document,
+    render_document,
+)
 from .flash import FlashLibrary, FlashReferences
 from .html import FLASH_ROUTE, FLASH_SCRIPT, MEDIA_ROUTE, PODCAST_ROUTE, render_page
 from .media_links import MEDIA_NOT_FOUND_ROUTE, MEDIA_NOT_FOUND_SCRIPT, MediaLinks
@@ -31,6 +36,7 @@ SITE_ASSETS = (
     ASSOCIATED_PAGES_SCRIPT,
     MEDIA_NOT_FOUND_SCRIPT,
     CARD_PREVIEW_SCRIPT,
+    SAMPLE_HAND_SCRIPT,
 )
 URL_MAPS = ("wizards-urls.csv", "wizards-urls.jsonl")
 logger = logging.getLogger(__name__)

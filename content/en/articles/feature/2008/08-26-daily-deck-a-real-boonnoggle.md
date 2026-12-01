@@ -68,112 +68,70 @@ render_recovery:
   - Decklist
   occurrences: 1
 ---
-#### A Real BoonNoggle
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (18)
-
-4 [Crag Puca](https://web.archive.org/web/20080826000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrag%5D+%5BPuca%5D) 2 [Dominus of Fealty](https://web.archive.org/web/20080826000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDominus%5D+%5Bof%5D+%5BFealty%5D) 4 [Noggle Bandit](https://web.archive.org/web/20080826000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNoggle%5D+%5BBandit%5D) 4 [Noggle Hedge-Mage](https://web.archive.org/web/20080826000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNoggle%5D+%5BHedge-Mage%5D) 4 [Riverfall Mimic](https://web.archive.org/web/20080826000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRiverfall%5D+%5BMimic%5D) 
-
-##### Instant (8)
-
-4 [Flame Javelin](https://web.archive.org/web/20080826000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlame%5D+%5BJavelin%5D) 4 [Lash Out](https://web.archive.org/web/20080826000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLash%5D+%5BOut%5D) 
-
-##### Artifact (2)
-
-2 [Cloak and Dagger](https://web.archive.org/web/20080826000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCloak%5D+%5Band%5D+%5BDagger%5D) 
-
-##### Enchantment (4)
-
-4 [Clout of the Dominus](https://web.archive.org/web/20080826000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BClout%5D+%5Bof%5D+%5Bthe%5D+%5BDominus%5D) 
-
-##### Land (24)
-
-23 [Mountain](https://web.archive.org/web/20080826000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 1 [Mutavault](https://web.archive.org/web/20080826000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMutavault%5D) 
-
-##### Tribal instant (4)
-
-4 [Tarfire](https://web.archive.org/web/20080826000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTarfire%5D) 
-
-60 Cards 
-
-##### Sideboard (15)
-
-2 [Dominus of Fealty](https://web.archive.org/web/20080826000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDominus%5D+%5Bof%5D+%5BFealty%5D) 1 [Figure of Destiny](https://web.archive.org/web/20080826000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFigure%5D+%5Bof%5D+%5BDestiny%5D) 4 [Guttural Response](https://web.archive.org/web/20080826000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGuttural%5D+%5BResponse%5D) 4 [Incendiary Command](https://web.archive.org/web/20080826000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIncendiary%5D+%5BCommand%5D) 3 [Inside Out](https://web.archive.org/web/20080826000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInside%5D+%5BOut%5D) 1 [Wild Ricochet](https://web.archive.org/web/20080826000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWild%5D+%5BRicochet%5D) 
-
-##### Red (17)
-
-4 [Flame Javelin](https://web.archive.org/web/20080826000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlame%5D+%5BJavelin%5D) 4 [Lash Out](https://web.archive.org/web/20080826000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLash%5D+%5BOut%5D) 4 [Tarfire](https://web.archive.org/web/20080826000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTarfire%5D) 4 [Incendiary Command](https://web.archive.org/web/20080826000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIncendiary%5D+%5BCommand%5D) 1 [Wild Ricochet](https://web.archive.org/web/20080826000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWild%5D+%5BRicochet%5D) 
-
-##### Multi colored (32)
-
-4 [Crag Puca](https://web.archive.org/web/20080826000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrag%5D+%5BPuca%5D) 4 [Dominus of Fealty](https://web.archive.org/web/20080826000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDominus%5D+%5Bof%5D+%5BFealty%5D) 4 [Noggle Bandit](https://web.archive.org/web/20080826000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNoggle%5D+%5BBandit%5D) 4 [Noggle Hedge-Mage](https://web.archive.org/web/20080826000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNoggle%5D+%5BHedge-Mage%5D) 4 [Riverfall Mimic](https://web.archive.org/web/20080826000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRiverfall%5D+%5BMimic%5D) 4 [Clout of the Dominus](https://web.archive.org/web/20080826000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BClout%5D+%5Bof%5D+%5Bthe%5D+%5BDominus%5D) 1 [Figure of Destiny](https://web.archive.org/web/20080826000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFigure%5D+%5Bof%5D+%5BDestiny%5D) 4 [Guttural Response](https://web.archive.org/web/20080826000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGuttural%5D+%5BResponse%5D) 3 [Inside Out](https://web.archive.org/web/20080826000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInside%5D+%5BOut%5D) 
-
-##### Colorless (26)
-
-23 [Mountain](https://web.archive.org/web/20080826000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 1 [Mutavault](https://web.archive.org/web/20080826000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMutavault%5D) 2 [Cloak and Dagger](https://web.archive.org/web/20080826000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCloak%5D+%5Band%5D+%5BDagger%5D) 
-
-75 Cards 
-
-##### 1 (13)
-
-4 [Clout of the Dominus](https://web.archive.org/web/20080826000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BClout%5D+%5Bof%5D+%5Bthe%5D+%5BDominus%5D) 4 [Tarfire](https://web.archive.org/web/20080826000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTarfire%5D) 1 [Figure of Destiny](https://web.archive.org/web/20080826000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFigure%5D+%5Bof%5D+%5BDestiny%5D) 4 [Guttural Response](https://web.archive.org/web/20080826000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGuttural%5D+%5BResponse%5D) 
-
-##### 2 (13)
-
-4 [Riverfall Mimic](https://web.archive.org/web/20080826000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRiverfall%5D+%5BMimic%5D) 2 [Cloak and Dagger](https://web.archive.org/web/20080826000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCloak%5D+%5Band%5D+%5BDagger%5D) 4 [Lash Out](https://web.archive.org/web/20080826000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLash%5D+%5BOut%5D) 3 [Inside Out](https://web.archive.org/web/20080826000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInside%5D+%5BOut%5D) 
-
-##### 3 (12)
-
-4 [Crag Puca](https://web.archive.org/web/20080826000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrag%5D+%5BPuca%5D) 4 [Noggle Bandit](https://web.archive.org/web/20080826000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNoggle%5D+%5BBandit%5D) 4 [Noggle Hedge-Mage](https://web.archive.org/web/20080826000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNoggle%5D+%5BHedge-Mage%5D) 
-
-##### 4 (1)
-
-1 [Wild Ricochet](https://web.archive.org/web/20080826000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWild%5D+%5BRicochet%5D) 
-
-##### 5 (8)
-
-4 [Dominus of Fealty](https://web.archive.org/web/20080826000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDominus%5D+%5Bof%5D+%5BFealty%5D) 4 [Incendiary Command](https://web.archive.org/web/20080826000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIncendiary%5D+%5BCommand%5D) 
-
-##### 6 (4)
-
-4 [Flame Javelin](https://web.archive.org/web/20080826000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlame%5D+%5BJavelin%5D) 
-
-51 Cards 
-
-##### Common (46)
-
-23 [Mountain](https://web.archive.org/web/20080826000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 4 [Noggle Bandit](https://web.archive.org/web/20080826000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNoggle%5D+%5BBandit%5D) 4 [Riverfall Mimic](https://web.archive.org/web/20080826000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRiverfall%5D+%5BMimic%5D) 4 [Clout of the Dominus](https://web.archive.org/web/20080826000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BClout%5D+%5Bof%5D+%5Bthe%5D+%5BDominus%5D) 4 [Lash Out](https://web.archive.org/web/20080826000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLash%5D+%5BOut%5D) 4 [Tarfire](https://web.archive.org/web/20080826000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTarfire%5D) 3 [Inside Out](https://web.archive.org/web/20080826000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInside%5D+%5BOut%5D) 
-
-##### Uncommon (18)
-
-4 [Crag Puca](https://web.archive.org/web/20080826000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrag%5D+%5BPuca%5D) 4 [Noggle Hedge-Mage](https://web.archive.org/web/20080826000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNoggle%5D+%5BHedge-Mage%5D) 2 [Cloak and Dagger](https://web.archive.org/web/20080826000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCloak%5D+%5Band%5D+%5BDagger%5D) 4 [Flame Javelin](https://web.archive.org/web/20080826000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlame%5D+%5BJavelin%5D) 4 [Guttural Response](https://web.archive.org/web/20080826000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGuttural%5D+%5BResponse%5D) 
-
-##### Rare (11)
-
-1 [Mutavault](https://web.archive.org/web/20080826000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMutavault%5D) 4 [Dominus of Fealty](https://web.archive.org/web/20080826000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDominus%5D+%5Bof%5D+%5BFealty%5D) 1 [Figure of Destiny](https://web.archive.org/web/20080826000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFigure%5D+%5Bof%5D+%5BDestiny%5D) 4 [Incendiary Command](https://web.archive.org/web/20080826000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIncendiary%5D+%5BCommand%5D) 1 [Wild Ricochet](https://web.archive.org/web/20080826000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWild%5D+%5BRicochet%5D) 
-
-75 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-
-[Deal Another Hand](https://web.archive.org/web/20080826000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Tarfire)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Crag+Puca)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Clout+of+the+Dominus)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Clout+of+the+Dominus)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mutavault)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Flame+Javelin)
-
-a:17:{i:0;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Mountain";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"23";}i:1;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Mutavault";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";}i:2;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Crag Puca";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:3;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Dominus of Fealty";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";}i:4;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Noggle Bandit";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:5;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Noggle Hedge-Mage";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:6;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Riverfall Mimic";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:7;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Cloak and Dagger";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"2";}i:8;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Clout of the Dominus";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"4";}i:9;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Flame Javelin";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";}i:10;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Lash Out";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";}i:11;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:7:"Tarfire";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:14:"tribal instant";s:10:"deck\_count";s:1:"4";}i:12;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Figure of Destiny";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";i:0;}i:13;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Guttural Response";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";i:0;}i:14;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Incendiary Command";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";i:0;}i:15;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Inside Out";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";i:0;}i:16;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Wild Ricochet";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";i:0;}} 
+<section class="archive-deck" data-deck id="a_real_boonnoggle">
+<h2>A Real BoonNoggle</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (18)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrag%5D+%5BPuca%5D">Crag Puca</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDominus%5D+%5Bof%5D+%5BFealty%5D">Dominus of Fealty</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNoggle%5D+%5BBandit%5D">Noggle Bandit</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNoggle%5D+%5BHedge-Mage%5D">Noggle Hedge-Mage</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRiverfall%5D+%5BMimic%5D">Riverfall Mimic</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (8)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlame%5D+%5BJavelin%5D">Flame Javelin</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLash%5D+%5BOut%5D">Lash Out</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (2)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCloak%5D+%5Band%5D+%5BDagger%5D">Cloak and Dagger</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BClout%5D+%5Bof%5D+%5Bthe%5D+%5BDominus%5D">Clout of the Dominus</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (24)</h4>
+<ul>
+<li data-quantity="23"><span class="archive-deck-quantity">23</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D">Mountain</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMutavault%5D">Mutavault</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Tribal instant (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTarfire%5D">Tarfire</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (15)</h3>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDominus%5D+%5Bof%5D+%5BFealty%5D">Dominus of Fealty</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFigure%5D+%5Bof%5D+%5BDestiny%5D">Figure of Destiny</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGuttural%5D+%5BResponse%5D">Guttural Response</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIncendiary%5D+%5BCommand%5D">Incendiary Command</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInside%5D+%5BOut%5D">Inside Out</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWild%5D+%5BRicochet%5D">Wild Ricochet</a></li>
+</ul>
+</div>
+</div>
+</div>
+</section>
 
 Levi Howa certainly made the most out of *Eventide*’s noggles. His Top 4 list from a Salt Lake City PTQ played Noggle Bandit *and* Noggle Hedge-Mage. Now that’s using your, er, noggle!

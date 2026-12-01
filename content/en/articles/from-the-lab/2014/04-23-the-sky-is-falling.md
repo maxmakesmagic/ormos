@@ -101,43 +101,32 @@ Note that with any of these options, Bearer of the Heavens will die after the be
 
 Finally, [Hero's Downfall](https://web.archive.org/web/20140423000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hero%27s+Downfall) lets you buy time against opposing creatures or Planeswalkers, making it easier to stay alive until you get the combo set up. In fact, it's often better to wait, even if you can make the combo happen right away. By holding off until your opponent misses a land drop, you can be fairly certain he or she won't be able to rebuild quickly after you destroy all permanents.
 
-#### Butterfingers
-
-##### 
-
-[![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)](https://web.archive.org/web/20140423000000/http://magic.wizards.com/en/decklist/deck-list-52d6fac78ab41db3908656d1c352f8c4.txt?n=Butterfingers)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Other (60)
-
-24   Swamp 4   Apprentice Necromancer 4   Bearer of the Heavens 4   Butcher Ghoul 4   Geralf's Messenger 2   Sightless Ghoul 4   Buried Alive 4   Entomb 4   Footsteps of the Goryo 4   Hero's Downfall 2   Necromancy 
-
-60 Cards 
-
-##### Colorless (60)
-
-24   Swamp 4   Apprentice Necromancer 4   Bearer of the Heavens 4   Butcher Ghoul 4   Geralf's Messenger 2   Sightless Ghoul 4   Buried Alive 4   Entomb 4   Footsteps of the Goryo 4   Hero's Downfall 2   Necromancy 
-
-60 Cards 
-
-##### (60)
-
-24   Swamp 4   Apprentice Necromancer 4   Bearer of the Heavens 4   Butcher Ghoul 4   Geralf's Messenger 2   Sightless Ghoul 4   Buried Alive 4   Entomb 4   Footsteps of the Goryo 4   Hero's Downfall 2   Necromancy 
-
-60 Cards 
-
-##### Common (60)
-
-24   Swamp 4   Apprentice Necromancer 4   Bearer of the Heavens 4   Butcher Ghoul 4   Geralf's Messenger 2   Sightless Ghoul 4   Buried Alive 4   Entomb 4   Footsteps of the Goryo 4   Hero's Downfall 2   Necromancy 
-
-60 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=%C2%A0+Swamp) 
-
-[Deal Another Hand](https://web.archive.org/web/20140423000000/http://magic.wizards.com/en)
+<section class="archive-deck" data-deck id="butterfingers">
+<h2>Butterfingers</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Other (60)</h4>
+<ul>
+<li data-quantity="24"><span class="archive-deck-quantity">24</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Swamp">Swamp</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Apprentice+Necromancer">Apprentice Necromancer</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Bearer+of+the+Heavens">Bearer of the Heavens</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Butcher+Ghoul">Butcher Ghoul</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Geralf%27s+Messenger">Geralf's Messenger</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Sightless+Ghoul">Sightless Ghoul</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Buried+Alive">Buried Alive</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Entomb">Entomb</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Footsteps+of+the+Goryo">Footsteps of the Goryo</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Hero%27s+Downfall">Hero's Downfall</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Necromancy">Necromancy</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 ### Gods and Demigods
 
@@ -159,43 +148,38 @@ Initially, I had Iroas instead of Erebos. By using [Demigod of Revenge](https://
 
 With so many creatures giving you five devotion, I couldn't resist adding in a couple copies of [Gray Merchant of Asphodel](https://web.archive.org/web/20140423000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gray+Merchant+of+Asphodel). The amount of life you can drain in this deck is absurd, with every Spirit Avatar you cast giving you five devotion to black. I also included [Thoughtseize](https://web.archive.org/web/20140423000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thoughtseize) to give you something to cast before turn three and to protect you from cards that might kill you before you get your Gods online.
 
-#### Deification
-
-##### 
-
-[![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)](https://web.archive.org/web/20140423000000/http://magic.wizards.com/en/decklist/deck-list-1ee5d85081c64ea19d325ae0da77452f.txt?n=Deification)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Other (61)
-
-4   Blood Crypt 4   Godless Shrine 4   Marsh Flats 4   Overgrown Tomb 2   Swamp 4   Verdant Catacombs 4   Athreos, God of Passage 4   Demigod of Revenge 4   Divinity of Pride 2   Erebos, God of the Dead 3   Ghastlord of Fugue 2   Gray Merchant of Asphodel 4   Mana Confluence 4   Mogis, God of Slaughter 4   Pharika, God of Affliction 4   Terminate 4   Thoughtseize 
-
-61 Cards 
-
-##### Colorless (61)
-
-4   Blood Crypt 4   Godless Shrine 4   Marsh Flats 4   Overgrown Tomb 2   Swamp 4   Verdant Catacombs 4   Athreos, God of Passage 4   Demigod of Revenge 4   Divinity of Pride 2   Erebos, God of the Dead 3   Ghastlord of Fugue 2   Gray Merchant of Asphodel 4   Mana Confluence 4   Mogis, God of Slaughter 4   Pharika, God of Affliction 4   Terminate 4   Thoughtseize 
-
-61 Cards 
-
-##### (61)
-
-4   Blood Crypt 4   Godless Shrine 4   Marsh Flats 4   Overgrown Tomb 2   Swamp 4   Verdant Catacombs 4   Athreos, God of Passage 4   Demigod of Revenge 4   Divinity of Pride 2   Erebos, God of the Dead 3   Ghastlord of Fugue 2   Gray Merchant of Asphodel 4   Mana Confluence 4   Mogis, God of Slaughter 4   Pharika, God of Affliction 4   Terminate 4   Thoughtseize 
-
-61 Cards 
-
-##### Common (61)
-
-4   Blood Crypt 4   Godless Shrine 4   Marsh Flats 4   Overgrown Tomb 2   Swamp 4   Verdant Catacombs 4   Athreos, God of Passage 4   Demigod of Revenge 4   Divinity of Pride 2   Erebos, God of the Dead 3   Ghastlord of Fugue 2   Gray Merchant of Asphodel 4   Mana Confluence 4   Mogis, God of Slaughter 4   Pharika, God of Affliction 4   Terminate 4   Thoughtseize 
-
-61 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=%C2%A0+Blood+Crypt) 
-
-[Deal Another Hand](https://web.archive.org/web/20140423000000/http://magic.wizards.com/en)
+<section class="archive-deck" data-deck id="deification">
+<h2>Deification</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (61)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Other (61)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Blood+Crypt">Blood Crypt</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Godless+Shrine">Godless Shrine</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Marsh+Flats">Marsh Flats</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Overgrown+Tomb">Overgrown Tomb</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Swamp">Swamp</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Verdant+Catacombs">Verdant Catacombs</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Athreos%2C+God+of+Passage">Athreos, God of Passage</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Demigod+of+Revenge">Demigod of Revenge</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Divinity+of+Pride">Divinity of Pride</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Erebos%2C+God+of+the+Dead">Erebos, God of the Dead</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Ghastlord+of+Fugue">Ghastlord of Fugue</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Gray+Merchant+of+Asphodel">Gray Merchant of Asphodel</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Mana+Confluence">Mana Confluence</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Mogis%2C+God+of+Slaughter">Mogis, God of Slaughter</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Pharika%2C+God+of+Affliction">Pharika, God of Affliction</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Terminate">Terminate</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Thoughtseize">Thoughtseize</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 ### Shadow War
 

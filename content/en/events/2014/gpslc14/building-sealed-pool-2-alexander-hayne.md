@@ -162,113 +162,69 @@ After dismissing the other three colors to go with the definitely-being-played W
 
 The last few cuts were pretty easy, although he wasn't sure on the Crowd's Favor, but made a semi-final deck that looked something like this:
 
-#### Sealed Pool #2, Alex Hayne Rough Build (Unfinished)
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (15)
-
-1 [Forge Devil](https://web.archive.org/web/20140906000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForge%5D+%5BDevil%5D) 1 [Frenzied Goblin](https://web.archive.org/web/20140906000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFrenzied%5D+%5BGoblin%5D) 1 [Generator Servant](https://web.archive.org/web/20140906000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGenerator%5D+%5BServant%5D) 1 [Krenko's Enforcer](https://web.archive.org/web/20140906000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKrenko%5D+%5BEnforcer%5D) 2 [Scrapyard Mongrel](https://web.archive.org/web/20140906000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScrapyard%5D+%5BMongrel%5D) 2 [Thundering Giant](https://web.archive.org/web/20140906000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThundering%5D+%5BGiant%5D) 1 [Selfless Cathar](https://web.archive.org/web/20140906000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSelfless%5D+%5BCathar%5D) 1 [Seraph of the Masses](https://web.archive.org/web/20140906000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeraph%5D+%5Bof%5D+%5Bthe%5D+%5BMasses%5D) 1 [Soul of Theros](https://web.archive.org/web/20140906000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoul%5D+%5Bof%5D+%5BTheros%5D) 1 [Sungrace Pegasus](https://web.archive.org/web/20140906000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSungrace%5D+%5BPegasus%5D) 1 [Oreskos Swiftclaw](https://web.archive.org/web/20140906000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOreskos%5D+%5BSwiftclaw%5D) 1 [Bronze Sable](https://web.archive.org/web/20140906000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBronze%5D+%5BSable%5D) 1 [Will-Forged Golem](https://web.archive.org/web/20140906000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWill-Forged%5D+%5BGolem%5D) 
-
-##### Sorcery (2)
-
-1 [Cone of Flame](https://web.archive.org/web/20140906000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCone%5D+%5Bof%5D+%5BFlame%5D) 1 [Triplicate Spirits](https://web.archive.org/web/20140906000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTriplicate%5D+%5BSpirits%5D) 
-
-##### Instant (3)
-
-1 [Pillar of Light](https://web.archive.org/web/20140906000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPillar%5D+%5Bof%5D+%5BLight%5D) 1 [Ephemeral Shields](https://web.archive.org/web/20140906000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEphemeral%5D+%5BShields%5D) 1 [Raise the Alarm](https://web.archive.org/web/20140906000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRaise%5D+%5Bthe%5D+%5BAlarm%5D) 
-
-##### Artifact (2)
-
-1 [Hot Soup](https://web.archive.org/web/20140906000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHot%5D+%5BSoup%5D) 1 [Sacred Armory](https://web.archive.org/web/20140906000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSacred%5D+%5BArmory%5D) 
-
-##### Enchantment (1)
-
-1 [Marked by Honor](https://web.archive.org/web/20140906000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMarked%5D+%5Bby%5D+%5BHonor%5D) 
-
-##### Land (17)
-
-9 [Plains](https://web.archive.org/web/20140906000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 8 [Mountain](https://web.archive.org/web/20140906000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 
-
-40 Cards 
-
-##### White (10)
-
-1 [Pillar of Light](https://web.archive.org/web/20140906000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPillar%5D+%5Bof%5D+%5BLight%5D) 1 [Selfless Cathar](https://web.archive.org/web/20140906000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSelfless%5D+%5BCathar%5D) 1 [Marked by Honor](https://web.archive.org/web/20140906000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMarked%5D+%5Bby%5D+%5BHonor%5D) 1 [Seraph of the Masses](https://web.archive.org/web/20140906000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeraph%5D+%5Bof%5D+%5Bthe%5D+%5BMasses%5D) 1 [Soul of Theros](https://web.archive.org/web/20140906000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoul%5D+%5Bof%5D+%5BTheros%5D) 1 [Ephemeral Shields](https://web.archive.org/web/20140906000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEphemeral%5D+%5BShields%5D) 1 [Sungrace Pegasus](https://web.archive.org/web/20140906000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSungrace%5D+%5BPegasus%5D) 1 [Triplicate Spirits](https://web.archive.org/web/20140906000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTriplicate%5D+%5BSpirits%5D) 1 [Raise the Alarm](https://web.archive.org/web/20140906000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRaise%5D+%5Bthe%5D+%5BAlarm%5D) 1 [Oreskos Swiftclaw](https://web.archive.org/web/20140906000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOreskos%5D+%5BSwiftclaw%5D) 
-
-##### Red (9)
-
-1 [Cone of Flame](https://web.archive.org/web/20140906000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCone%5D+%5Bof%5D+%5BFlame%5D) 1 [Forge Devil](https://web.archive.org/web/20140906000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForge%5D+%5BDevil%5D) 1 [Frenzied Goblin](https://web.archive.org/web/20140906000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFrenzied%5D+%5BGoblin%5D) 1 [Generator Servant](https://web.archive.org/web/20140906000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGenerator%5D+%5BServant%5D) 1 [Krenko's Enforcer](https://web.archive.org/web/20140906000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKrenko%5D+%5BEnforcer%5D) 2 [Scrapyard Mongrel](https://web.archive.org/web/20140906000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScrapyard%5D+%5BMongrel%5D) 2 [Thundering Giant](https://web.archive.org/web/20140906000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThundering%5D+%5BGiant%5D) 
-
-##### Colorless (21)
-
-9 [Plains](https://web.archive.org/web/20140906000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 8 [Mountain](https://web.archive.org/web/20140906000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 1 [Bronze Sable](https://web.archive.org/web/20140906000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBronze%5D+%5BSable%5D) 1 [Hot Soup](https://web.archive.org/web/20140906000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHot%5D+%5BSoup%5D) 1 [Sacred Armory](https://web.archive.org/web/20140906000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSacred%5D+%5BArmory%5D) 1 [Will-Forged Golem](https://web.archive.org/web/20140906000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWill-Forged%5D+%5BGolem%5D) 
-
-40 Cards 
-
-##### 1 (4)
-
-1 [Forge Devil](https://web.archive.org/web/20140906000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForge%5D+%5BDevil%5D) 1 [Frenzied Goblin](https://web.archive.org/web/20140906000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFrenzied%5D+%5BGoblin%5D) 1 [Selfless Cathar](https://web.archive.org/web/20140906000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSelfless%5D+%5BCathar%5D) 1 [Hot Soup](https://web.archive.org/web/20140906000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHot%5D+%5BSoup%5D) 
-
-##### 2 (7)
-
-1 [Generator Servant](https://web.archive.org/web/20140906000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGenerator%5D+%5BServant%5D) 1 [Ephemeral Shields](https://web.archive.org/web/20140906000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEphemeral%5D+%5BShields%5D) 1 [Sungrace Pegasus](https://web.archive.org/web/20140906000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSungrace%5D+%5BPegasus%5D) 1 [Raise the Alarm](https://web.archive.org/web/20140906000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRaise%5D+%5Bthe%5D+%5BAlarm%5D) 1 [Oreskos Swiftclaw](https://web.archive.org/web/20140906000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOreskos%5D+%5BSwiftclaw%5D) 1 [Bronze Sable](https://web.archive.org/web/20140906000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBronze%5D+%5BSable%5D) 1 [Sacred Armory](https://web.archive.org/web/20140906000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSacred%5D+%5BArmory%5D) 
-
-##### 3 (2)
-
-1 [Krenko's Enforcer](https://web.archive.org/web/20140906000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKrenko%5D+%5BEnforcer%5D) 1 [Pillar of Light](https://web.archive.org/web/20140906000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPillar%5D+%5Bof%5D+%5BLight%5D) 
-
-##### 4 (3)
-
-2 [Scrapyard Mongrel](https://web.archive.org/web/20140906000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScrapyard%5D+%5BMongrel%5D) 1 [Marked by Honor](https://web.archive.org/web/20140906000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMarked%5D+%5Bby%5D+%5BHonor%5D) 
-
-##### 5 (3)
-
-1 [Cone of Flame](https://web.archive.org/web/20140906000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCone%5D+%5Bof%5D+%5BFlame%5D) 2 [Thundering Giant](https://web.archive.org/web/20140906000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThundering%5D+%5BGiant%5D) 
-
-##### 6 (3)
-
-1 [Soul of Theros](https://web.archive.org/web/20140906000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoul%5D+%5Bof%5D+%5BTheros%5D) 1 [Triplicate Spirits](https://web.archive.org/web/20140906000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTriplicate%5D+%5BSpirits%5D) 1 [Will-Forged Golem](https://web.archive.org/web/20140906000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWill-Forged%5D+%5BGolem%5D) 
-
-##### 7 (1)
-
-1 [Seraph of the Masses](https://web.archive.org/web/20140906000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeraph%5D+%5Bof%5D+%5Bthe%5D+%5BMasses%5D) 
-
-23 Cards 
-
-##### Common (35)
-
-9 [Plains](https://web.archive.org/web/20140906000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 8 [Mountain](https://web.archive.org/web/20140906000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 1 [Forge Devil](https://web.archive.org/web/20140906000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForge%5D+%5BDevil%5D) 1 [Frenzied Goblin](https://web.archive.org/web/20140906000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFrenzied%5D+%5BGoblin%5D) 1 [Generator Servant](https://web.archive.org/web/20140906000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGenerator%5D+%5BServant%5D) 1 [Krenko's Enforcer](https://web.archive.org/web/20140906000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKrenko%5D+%5BEnforcer%5D) 2 [Scrapyard Mongrel](https://web.archive.org/web/20140906000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScrapyard%5D+%5BMongrel%5D) 2 [Thundering Giant](https://web.archive.org/web/20140906000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThundering%5D+%5BGiant%5D) 1 [Pillar of Light](https://web.archive.org/web/20140906000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPillar%5D+%5Bof%5D+%5BLight%5D) 1 [Selfless Cathar](https://web.archive.org/web/20140906000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSelfless%5D+%5BCathar%5D) 1 [Marked by Honor](https://web.archive.org/web/20140906000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMarked%5D+%5Bby%5D+%5BHonor%5D) 1 [Ephemeral Shields](https://web.archive.org/web/20140906000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEphemeral%5D+%5BShields%5D) 1 [Sungrace Pegasus](https://web.archive.org/web/20140906000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSungrace%5D+%5BPegasus%5D) 1 [Triplicate Spirits](https://web.archive.org/web/20140906000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTriplicate%5D+%5BSpirits%5D) 1 [Raise the Alarm](https://web.archive.org/web/20140906000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRaise%5D+%5Bthe%5D+%5BAlarm%5D) 1 [Oreskos Swiftclaw](https://web.archive.org/web/20140906000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOreskos%5D+%5BSwiftclaw%5D) 1 [Bronze Sable](https://web.archive.org/web/20140906000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBronze%5D+%5BSable%5D) 1 [Will-Forged Golem](https://web.archive.org/web/20140906000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWill-Forged%5D+%5BGolem%5D) 
-
-##### Uncommon (4)
-
-1 [Cone of Flame](https://web.archive.org/web/20140906000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCone%5D+%5Bof%5D+%5BFlame%5D) 1 [Seraph of the Masses](https://web.archive.org/web/20140906000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeraph%5D+%5Bof%5D+%5Bthe%5D+%5BMasses%5D) 1 [Hot Soup](https://web.archive.org/web/20140906000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHot%5D+%5BSoup%5D) 1 [Sacred Armory](https://web.archive.org/web/20140906000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSacred%5D+%5BArmory%5D) 
-
-##### Mythic (1)
-
-1 [Soul of Theros](https://web.archive.org/web/20140906000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoul%5D+%5Bof%5D+%5BTheros%5D) 
-
-40 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Plains)
-
-[Deal Another Hand](https://web.archive.org/web/20140906000000/https://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Plains)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Plains)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Will-Forged+Golem)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Sungrace+Pegasus)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Raise+the+Alarm)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Scrapyard+Mongrel)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-
-a:23:{i:0;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"9";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Plains";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"8";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Mountain";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";i:1;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Cone of Flame";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";i:1;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Forge Devil";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";i:1;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Frenzied Goblin";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";i:1;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Generator Servant";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";i:1;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Krenko's Enforcer";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Scrapyard Mongrel";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Thundering Giant";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";i:1;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Pillar of Light";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";i:1;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Selfless Cathar";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";i:1;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Marked by Honor";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";i:1;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Seraph of the Masses";s:22:"field\_card\_image\_front";a:0:{}}}i:13;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";i:1;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Soul of Theros";s:22:"field\_card\_image\_front";a:0:{}}}i:14;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";i:1;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Ephemeral Shields";s:22:"field\_card\_image\_front";a:0:{}}}i:15;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";i:1;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Sungrace Pegasus";s:22:"field\_card\_image\_front";a:0:{}}}i:16;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";i:1;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Triplicate Spirits";s:22:"field\_card\_image\_front";a:0:{}}}i:17;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";i:1;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Raise the Alarm";s:22:"field\_card\_image\_front";a:0:{}}}i:18;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";i:1;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Oreskos Swiftclaw";s:22:"field\_card\_image\_front";a:0:{}}}i:19;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";i:1;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Bronze Sable";s:22:"field\_card\_image\_front";a:0:{}}}i:20;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";i:1;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Hot Soup";s:22:"field\_card\_image\_front";a:0:{}}}i:21;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";i:1;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Sacred Armory";s:22:"field\_card\_image\_front";a:0:{}}}i:22;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";i:1;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Will-Forged Golem";s:22:"field\_card\_image\_front";a:0:{}}}} 
+<section class="archive-deck" data-deck id="sealed_pool__alex_hayne_rough_build_unfinished">
+<h2>Sealed Pool #2, Alex Hayne Rough Build (Unfinished)</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (40)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (15)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForge%5D+%5BDevil%5D">Forge Devil</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFrenzied%5D+%5BGoblin%5D">Frenzied Goblin</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGenerator%5D+%5BServant%5D">Generator Servant</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKrenko%5D+%5BEnforcer%5D">Krenko's Enforcer</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScrapyard%5D+%5BMongrel%5D">Scrapyard Mongrel</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThundering%5D+%5BGiant%5D">Thundering Giant</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSelfless%5D+%5BCathar%5D">Selfless Cathar</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeraph%5D+%5Bof%5D+%5Bthe%5D+%5BMasses%5D">Seraph of the Masses</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoul%5D+%5Bof%5D+%5BTheros%5D">Soul of Theros</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSungrace%5D+%5BPegasus%5D">Sungrace Pegasus</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOreskos%5D+%5BSwiftclaw%5D">Oreskos Swiftclaw</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBronze%5D+%5BSable%5D">Bronze Sable</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWill-Forged%5D+%5BGolem%5D">Will-Forged Golem</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (2)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCone%5D+%5Bof%5D+%5BFlame%5D">Cone of Flame</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTriplicate%5D+%5BSpirits%5D">Triplicate Spirits</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (3)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPillar%5D+%5Bof%5D+%5BLight%5D">Pillar of Light</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEphemeral%5D+%5BShields%5D">Ephemeral Shields</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRaise%5D+%5Bthe%5D+%5BAlarm%5D">Raise the Alarm</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (2)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHot%5D+%5BSoup%5D">Hot Soup</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSacred%5D+%5BArmory%5D">Sacred Armory</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (1)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMarked%5D+%5Bby%5D+%5BHonor%5D">Marked by Honor</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (17)</h4>
+<ul>
+<li data-quantity="9"><span class="archive-deck-quantity">9</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D">Plains</a></li>
+<li data-quantity="8"><span class="archive-deck-quantity">8</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D">Mountain</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 There was still a cut or two to be made, and Crowd's Favor was still moving around, but Hayne was happy with the deck. It was aggressive enough and it had bulges in the right places. The only decks Hayne was worried about were the ones with tons of flyers or tons of bombs. "We have some flyers with the Pegasus, Spirit tokens, and the Seraph. I'm only really scared of the slower decks with lots of bombs and cheap removal—but you're always scared of those decks."
 

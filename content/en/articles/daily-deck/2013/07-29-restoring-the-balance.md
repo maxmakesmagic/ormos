@@ -79,47 +79,54 @@ That casting cost restriction applies to the sideboard as well, where [Ingot Che
 
 If you want a deck that feels (and plays) dramatically different from everything else that's going on, this can certainly restore your interest in Modern. All it's trying to do is [Armageddon](https://web.archive.org/web/20130729000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Armageddon), [Wrath of God](https://web.archive.org/web/20130729000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wrath+of+God), and [Mind Twist](https://web.archive.org/web/20130729000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mind+Twist) both players, and who doesn't want to cast that trio of powerhouses? 
 
-#### Spanky\_kc's Restore Balance
-
-##### 
-
-[![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)](https://web.archive.org/web/20130729000000/http://magic.wizards.com/pt-br/decklist/deck-list-1ead13fcae16e24f294114f6e2a0fdaf.txt?n=Spanky_kc%27s%20Restore%20Balance)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### OUTRAS (60)
-
-3 Blackcleave Cliffs 1 Blood Crypt 3 Copperline Gorge 1 Forbidden Orchard 2 Forest 2 Mountain 1 Overgrown Tomb 1 Stomping Ground 2 Swamp 2 Treetop Village 4 Verdant Catacombs 4 Deadshot Minotaur 4 Greater Gargadon 4 Monstrous Carabid 4 Nihilith 4 Simian Spirit Guide 4 Demonic Dread 1 Golgari Keyrune 2 Rakdos Keyrune 3 Restore Balance 4 Search for Tomorrow 4 Violent Outburst 
-
-60 Cards 
-
-##### Sideboard (15)
-
-3 Ingot Chewer 4 Leyline of Sanctity 4 Leyline of the Void 4 Slaughter Games 
-
-##### Colorless (75)
-
-3 Blackcleave Cliffs 1 Blood Crypt 3 Copperline Gorge 1 Forbidden Orchard 2 Forest 2 Mountain 1 Overgrown Tomb 1 Stomping Ground 2 Swamp 2 Treetop Village 4 Verdant Catacombs 4 Deadshot Minotaur 4 Greater Gargadon 4 Monstrous Carabid 4 Nihilith 4 Simian Spirit Guide 4 Demonic Dread 1 Golgari Keyrune 2 Rakdos Keyrune 3 Restore Balance 4 Search for Tomorrow 4 Violent Outburst 3 Ingot Chewer 4 Leyline of Sanctity 4 Leyline of the Void 4 Slaughter Games 
-
-75 Cards 
-
-##### (75)
-
-3 Blackcleave Cliffs 1 Blood Crypt 3 Copperline Gorge 1 Forbidden Orchard 2 Forest 2 Mountain 1 Overgrown Tomb 1 Stomping Ground 2 Swamp 2 Treetop Village 4 Verdant Catacombs 4 Deadshot Minotaur 4 Greater Gargadon 4 Monstrous Carabid 4 Nihilith 4 Simian Spirit Guide 4 Demonic Dread 1 Golgari Keyrune 2 Rakdos Keyrune 3 Restore Balance 4 Search for Tomorrow 4 Violent Outburst 3 Ingot Chewer 4 Leyline of Sanctity 4 Leyline of the Void 4 Slaughter Games 
-
-75 Cards 
-
-##### Common (75)
-
-3 Blackcleave Cliffs 1 Blood Crypt 3 Copperline Gorge 1 Forbidden Orchard 2 Forest 2 Mountain 1 Overgrown Tomb 1 Stomping Ground 2 Swamp 2 Treetop Village 4 Verdant Catacombs 4 Deadshot Minotaur 4 Greater Gargadon 4 Monstrous Carabid 4 Nihilith 4 Simian Spirit Guide 4 Demonic Dread 1 Golgari Keyrune 2 Rakdos Keyrune 3 Restore Balance 4 Search for Tomorrow 4 Violent Outburst 3 Ingot Chewer 4 Leyline of Sanctity 4 Leyline of the Void 4 Slaughter Games 
-
-75 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Blackcleave+Cliffs) 
-
-[Deal Another Hand](https://web.archive.org/web/20130729000000/http://magic.wizards.com/en)
+<section class="archive-deck" data-deck id="spanky_kcs_restore_balance">
+<h2>Spanky_kc's Restore Balance</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>OUTRAS (60)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Blackcleave+Cliffs">Blackcleave Cliffs</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Blood+Crypt">Blood Crypt</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Copperline+Gorge">Copperline Gorge</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Forbidden+Orchard">Forbidden Orchard</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Forest">Forest</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Mountain">Mountain</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Overgrown+Tomb">Overgrown Tomb</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Stomping+Ground">Stomping Ground</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Swamp">Swamp</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Treetop+Village">Treetop Village</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Verdant+Catacombs">Verdant Catacombs</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Deadshot+Minotaur">Deadshot Minotaur</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Greater+Gargadon">Greater Gargadon</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Monstrous+Carabid">Monstrous Carabid</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Nihilith">Nihilith</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Simian+Spirit+Guide">Simian Spirit Guide</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Demonic+Dread">Demonic Dread</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Golgari+Keyrune">Golgari Keyrune</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Rakdos+Keyrune">Rakdos Keyrune</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Restore+Balance">Restore Balance</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Search+for+Tomorrow">Search for Tomorrow</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Violent+Outburst">Violent Outburst</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (15)</h3>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Ingot+Chewer">Ingot Chewer</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Leyline+of+Sanctity">Leyline of Sanctity</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Leyline+of+the+Void">Leyline of the Void</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Slaughter+Games">Slaughter Games</a></li>
+</ul>
+</div>
+</div>
+</div>
+</section>
 
   
 

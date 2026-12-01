@@ -103,117 +103,78 @@ A big Standard tournament called Regionals came and went. (At the time, Regional
 
 But, like many others at the time, one of the first events I remember seeing [Tarmogoyf](https://web.archive.org/web/20170302000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=397682) making a splash in was a *Time Spiral* Block Constructed Grand Prix—a format in which only cards from *Time Spiral* block were legal—in Montreal. A few decks featuring [Tarmogoyf](https://web.archive.org/web/20170302000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=397682) made the Top 8, and one ended up winning the tournament. Let's take a look at the decklist from Top 8 competitor Jason Imperiale:
 
-#### Jason Imperiale's Green-White Beatdown
-
-##### 
-
- ![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (21)
-
-4 [Tarmogoyf](https://web.archive.org/web/20170302000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=397682) 3 [Saffi Eriksdotter](https://web.archive.org/web/20170302000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=113540) 3 [Serra Avenger](https://web.archive.org/web/20170302000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSerra%5D+%5BAvenger%5D) 4 [Mire Boa](https://web.archive.org/web/20170302000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=122420) 3 [Riftsweeper](https://web.archive.org/web/20170302000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=370365) 4 [Mystic Enforcer](https://web.archive.org/web/20170302000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=108828) 
-
-##### Sorcery (7)
-
-3 [Call of the Herd](https://web.archive.org/web/20170302000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=109672) 4 [Edge of Autumn](https://web.archive.org/web/20170302000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=243442) 
-
-##### Instant (3)
-
-2 [Thrill of the Hunt](https://web.archive.org/web/20170302000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=109675) 1 [Stonewood Invocation](https://web.archive.org/web/20170302000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=118890) 
-
-##### Artifact (3)
-
-3 [Chromatic Star](https://web.archive.org/web/20170302000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChromatic%5D+%5BStar%5D) 
-
-##### Enchantment (4)
-
-4 [Griffin Guide](https://web.archive.org/web/20170302000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGriffin%5D+%5BGuide%5D) 
-
-##### Land (22)
-
-4 [Flagstones of Trokair](https://web.archive.org/web/20170302000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=116733) 4 [Horizon Canopy](https://web.archive.org/web/20170302000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=409571) 4 [Forest](https://web.archive.org/web/20170302000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 3 [Plains](https://web.archive.org/web/20170302000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 4 [Terramorphic Expanse](https://web.archive.org/web/20170302000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTerramorphic%5D+%5BExpanse%5D) 2 [Llanowar Reborn](https://web.archive.org/web/20170302000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=405285) 1 [Vesuva](https://web.archive.org/web/20170302000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=287332) 
-
-60 Cards 
-
-##### Sideboard (15)
-
-1 [Vesuva](https://web.archive.org/web/20170302000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=287332) 3 [Thornweald Archer](https://web.archive.org/web/20170302000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThornweald%5D+%5BArcher%5D) 3 [Whirling Dervish](https://web.archive.org/web/20170302000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=109683) 3 [Cloudchaser Kestrel](https://web.archive.org/web/20170302000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=113507) 4 [Temporal Isolation](https://web.archive.org/web/20170302000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=106654) 1 [Crovax, Ascendant Hero](https://web.archive.org/web/20170302000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=122487) 
-
-##### White (15)
-
-3 [Serra Avenger](https://web.archive.org/web/20170302000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSerra%5D+%5BAvenger%5D) 4 [Griffin Guide](https://web.archive.org/web/20170302000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGriffin%5D+%5BGuide%5D) 3 [Cloudchaser Kestrel](https://web.archive.org/web/20170302000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=113507) 4 [Temporal Isolation](https://web.archive.org/web/20170302000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=106654) 1 [Crovax, Ascendant Hero](https://web.archive.org/web/20170302000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=122487) 
-
-##### Green (27)
-
-4 [Tarmogoyf](https://web.archive.org/web/20170302000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=397682) 4 [Mire Boa](https://web.archive.org/web/20170302000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=122420) 3 [Riftsweeper](https://web.archive.org/web/20170302000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=370365) 3 [Call of the Herd](https://web.archive.org/web/20170302000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=109672) 4 [Edge of Autumn](https://web.archive.org/web/20170302000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=243442) 2 [Thrill of the Hunt](https://web.archive.org/web/20170302000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=109675) 1 [Stonewood Invocation](https://web.archive.org/web/20170302000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=118890) 3 [Thornweald Archer](https://web.archive.org/web/20170302000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThornweald%5D+%5BArcher%5D) 3 [Whirling Dervish](https://web.archive.org/web/20170302000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=109683) 
-
-##### Multi colored (7)
-
-3 [Saffi Eriksdotter](https://web.archive.org/web/20170302000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=113540) 4 [Mystic Enforcer](https://web.archive.org/web/20170302000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=108828) 
-
-##### Colorless (26)
-
-3 [Chromatic Star](https://web.archive.org/web/20170302000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChromatic%5D+%5BStar%5D) 4 [Flagstones of Trokair](https://web.archive.org/web/20170302000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=116733) 4 [Horizon Canopy](https://web.archive.org/web/20170302000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=409571) 4 [Forest](https://web.archive.org/web/20170302000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 3 [Plains](https://web.archive.org/web/20170302000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 4 [Terramorphic Expanse](https://web.archive.org/web/20170302000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTerramorphic%5D+%5BExpanse%5D) 2 [Llanowar Reborn](https://web.archive.org/web/20170302000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=405285) 2 [Vesuva](https://web.archive.org/web/20170302000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=287332) 
-
-75 Cards 
-
-##### 1 (5)
-
-2 [Thrill of the Hunt](https://web.archive.org/web/20170302000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=109675) 3 [Chromatic Star](https://web.archive.org/web/20170302000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChromatic%5D+%5BStar%5D) 
-
-##### 2 (31)
-
-4 [Tarmogoyf](https://web.archive.org/web/20170302000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=397682) 3 [Saffi Eriksdotter](https://web.archive.org/web/20170302000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=113540) 3 [Serra Avenger](https://web.archive.org/web/20170302000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSerra%5D+%5BAvenger%5D) 4 [Mire Boa](https://web.archive.org/web/20170302000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=122420) 3 [Riftsweeper](https://web.archive.org/web/20170302000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=370365) 4 [Edge of Autumn](https://web.archive.org/web/20170302000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=243442) 3 [Thornweald Archer](https://web.archive.org/web/20170302000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThornweald%5D+%5BArcher%5D) 3 [Whirling Dervish](https://web.archive.org/web/20170302000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=109683) 4 [Temporal Isolation](https://web.archive.org/web/20170302000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=106654) 
-
-##### 3 (10)
-
-3 [Call of the Herd](https://web.archive.org/web/20170302000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=109672) 4 [Griffin Guide](https://web.archive.org/web/20170302000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGriffin%5D+%5BGuide%5D) 3 [Cloudchaser Kestrel](https://web.archive.org/web/20170302000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=113507) 
-
-##### 4 (5)
-
-4 [Mystic Enforcer](https://web.archive.org/web/20170302000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=108828) 1 [Stonewood Invocation](https://web.archive.org/web/20170302000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=118890) 
-
-##### 6 (1)
-
-1 [Crovax, Ascendant Hero](https://web.archive.org/web/20170302000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=122487) 
-
-52 Cards 
-
-##### Common (41)
-
-4 [Mire Boa](https://web.archive.org/web/20170302000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=122420) 4 [Mystic Enforcer](https://web.archive.org/web/20170302000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=108828) 4 [Edge of Autumn](https://web.archive.org/web/20170302000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=243442) 2 [Thrill of the Hunt](https://web.archive.org/web/20170302000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=109675) 3 [Chromatic Star](https://web.archive.org/web/20170302000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChromatic%5D+%5BStar%5D) 4 [Forest](https://web.archive.org/web/20170302000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 3 [Plains](https://web.archive.org/web/20170302000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 4 [Terramorphic Expanse](https://web.archive.org/web/20170302000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTerramorphic%5D+%5BExpanse%5D) 3 [Thornweald Archer](https://web.archive.org/web/20170302000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThornweald%5D+%5BArcher%5D) 3 [Whirling Dervish](https://web.archive.org/web/20170302000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=109683) 3 [Cloudchaser Kestrel](https://web.archive.org/web/20170302000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=113507) 4 [Temporal Isolation](https://web.archive.org/web/20170302000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=106654) 
-
-##### Uncommon (9)
-
-3 [Riftsweeper](https://web.archive.org/web/20170302000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=370365) 4 [Griffin Guide](https://web.archive.org/web/20170302000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGriffin%5D+%5BGuide%5D) 2 [Llanowar Reborn](https://web.archive.org/web/20170302000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=405285) 
-
-##### Rare (15)
-
-3 [Saffi Eriksdotter](https://web.archive.org/web/20170302000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=113540) 3 [Serra Avenger](https://web.archive.org/web/20170302000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSerra%5D+%5BAvenger%5D) 3 [Call of the Herd](https://web.archive.org/web/20170302000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=109672) 1 [Stonewood Invocation](https://web.archive.org/web/20170302000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=118890) 4 [Flagstones of Trokair](https://web.archive.org/web/20170302000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=116733) 1 [Crovax, Ascendant Hero](https://web.archive.org/web/20170302000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=122487) 
-
-##### Mythic (10)
-
-4 [Tarmogoyf](https://web.archive.org/web/20170302000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=397682) 4 [Horizon Canopy](https://web.archive.org/web/20170302000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=409571) 2 [Vesuva](https://web.archive.org/web/20170302000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=287332) 
-
-75 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Tarmogoyf)
-
-[Deal Another Hand](https://web.archive.org/web/20170302000000/http://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Saffi+Eriksdotter)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Flagstones+of+Trokair)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Flagstones+of+Trokair)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Edge+of+Autumn)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Griffin+Guide)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Plains)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Tarmogoyf)
-
-a:24:{i:0;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Tarmogoyf";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Saffi Eriksdotter";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Serra Avenger";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Mire Boa";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Riftsweeper";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Mystic Enforcer";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Call of the Herd";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Edge of Autumn";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Thrill of the Hunt";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Stonewood Invocation";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Chromatic Star";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Griffin Guide";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:21:"Flagstones of Trokair";s:22:"field\_card\_image\_front";a:0:{}}}i:13;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Horizon Canopy";s:22:"field\_card\_image\_front";a:0:{}}}i:14;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Forest";s:22:"field\_card\_image\_front";a:0:{}}}i:15;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Plains";s:22:"field\_card\_image\_front";a:0:{}}}i:16;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Terramorphic Expanse";s:22:"field\_card\_image\_front";a:0:{}}}i:17;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Llanowar Reborn";s:22:"field\_card\_image\_front";a:0:{}}}i:18;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Vesuva";s:22:"field\_card\_image\_front";a:0:{}}}i:19;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Thornweald Archer";s:22:"field\_card\_image\_front";a:0:{}}}i:20;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Whirling Dervish";s:22:"field\_card\_image\_front";a:0:{}}}i:21;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Cloudchaser Kestrel";s:22:"field\_card\_image\_front";a:0:{}}}i:22;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Temporal Isolation";s:22:"field\_card\_image\_front";a:0:{}}}i:23;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:22:"Crovax, Ascendant Hero";s:22:"field\_card\_image\_front";a:0:{}}}} 
+<section class="archive-deck" data-deck id="jason_imperiales_green-white_beatdown">
+<h2>Jason Imperiale's Green-White Beatdown</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (21)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=397682">Tarmogoyf</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=113540">Saffi Eriksdotter</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSerra%5D+%5BAvenger%5D">Serra Avenger</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=122420">Mire Boa</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=370365">Riftsweeper</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=108828">Mystic Enforcer</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (7)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=109672">Call of the Herd</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=243442">Edge of Autumn</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (3)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=109675">Thrill of the Hunt</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=118890">Stonewood Invocation</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (3)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChromatic%5D+%5BStar%5D">Chromatic Star</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGriffin%5D+%5BGuide%5D">Griffin Guide</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (22)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=116733">Flagstones of Trokair</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=409571">Horizon Canopy</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D">Forest</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D">Plains</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTerramorphic%5D+%5BExpanse%5D">Terramorphic Expanse</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=405285">Llanowar Reborn</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=287332">Vesuva</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (15)</h3>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=287332">Vesuva</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThornweald%5D+%5BArcher%5D">Thornweald Archer</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=109683">Whirling Dervish</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=113507">Cloudchaser Kestrel</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=106654">Temporal Isolation</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=122487">Crovax, Ascendant Hero</a></li>
+</ul>
+</div>
+</div>
+</div>
+</section>
 
 Jason's deck is a green-white beatdown deck, aiming to defeat the opponent by laying down efficient creatures and attacking. What all the specific cards do here isn't all that important—it's not crucial to learn everything about this decade-old decklist—but there is something major I want to highlight.
 
@@ -245,117 +206,76 @@ Patrick's brilliant deck, Next Level Blue, not only catapulted the phrase "next 
 
 Here's a version of Next Level Blue, played by eventual-and-former Wizards designer Tom LaPille:
 
-#### Tom LaPille's Next Level Blue
-
-##### 
-
- ![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (7)
-
-4 [Tarmogoyf](https://web.archive.org/web/20170302000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=397682) 3 [Trinket Mage](https://web.archive.org/web/20170302000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTrinket%5D+%5BMage%5D) 
-
-##### Instant (11)
-
-4 [Counterspell](https://web.archive.org/web/20170302000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=413585) 3 [Spell Snare](https://web.archive.org/web/20170302000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=370447) 4 [Thirst for Knowledge](https://web.archive.org/web/20170302000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=370525) 
-
-##### Artifact (15)
-
-1 [Tree of Tales](https://web.archive.org/web/20170302000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=205312) 4 [Chrome Mox](https://web.archive.org/web/20170302000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=420596) 1 [Engineered Explosives](https://web.archive.org/web/20170302000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=425807) 1 [Pithing Needle](https://web.archive.org/web/20170302000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPithing%5D+%5BNeedle%5D) 4 [Sensei's Divining Top](https://web.archive.org/web/20170302000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=413774) 1 [Tormod's Crypt](https://web.archive.org/web/20170302000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTormod%5D+%5BCrypt%5D) 3 [Vedalken Shackles](https://web.archive.org/web/20170302000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=425824) 
-
-##### Enchantment (7)
-
-4 [Counterbalance](https://web.archive.org/web/20170302000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=121159) 3 [Threads of Disloyalty](https://web.archive.org/web/20170302000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=74652) 
-
-##### Land (20)
-
-1 [Academy Ruins](https://web.archive.org/web/20170302000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=370424) 1 [Breeding Pool](https://web.archive.org/web/20170302000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBreeding%5D+%5BPool%5D) 4 [Flooded Strand](https://web.archive.org/web/20170302000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlooded%5D+%5BStrand%5D) 1 [Hallowed Fountain](https://web.archive.org/web/20170302000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHallowed%5D+%5BFountain%5D) 8 [Island](https://web.archive.org/web/20170302000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 4 [Polluted Delta](https://web.archive.org/web/20170302000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPolluted%5D+%5BDelta%5D) 1 [Steam Vents](https://web.archive.org/web/20170302000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSteam%5D+%5BVents%5D) 
-
-60 Cards 
-
-##### Sideboard (15)
-
-1 [Engineered Explosives](https://web.archive.org/web/20170302000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=425807) 1 [Threads of Disloyalty](https://web.archive.org/web/20170302000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=74652) 3 [Tormod's Crypt](https://web.archive.org/web/20170302000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTormod%5D+%5BCrypt%5D) 3 [Ancient Grudge](https://web.archive.org/web/20170302000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAncient%5D+%5BGrudge%5D) 2 [Global Ruin](https://web.archive.org/web/20170302000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=22967) 2 [Krosan Grip](https://web.archive.org/web/20170302000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKrosan%5D+%5BGrip%5D) 3 [Sower of Temptation](https://web.archive.org/web/20170302000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSower%5D+%5Bof%5D+%5BTemptation%5D) 
-
-##### White (2)
-
-2 [Global Ruin](https://web.archive.org/web/20170302000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=22967) 
-
-##### Blue (25)
-
-4 [Counterspell](https://web.archive.org/web/20170302000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=413585) 3 [Trinket Mage](https://web.archive.org/web/20170302000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTrinket%5D+%5BMage%5D) 3 [Spell Snare](https://web.archive.org/web/20170302000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=370447) 4 [Thirst for Knowledge](https://web.archive.org/web/20170302000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=370525) 4 [Counterbalance](https://web.archive.org/web/20170302000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=121159) 4 [Threads of Disloyalty](https://web.archive.org/web/20170302000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=74652) 3 [Sower of Temptation](https://web.archive.org/web/20170302000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSower%5D+%5Bof%5D+%5BTemptation%5D) 
-
-##### Red (3)
-
-3 [Ancient Grudge](https://web.archive.org/web/20170302000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAncient%5D+%5BGrudge%5D) 
-
-##### Green (6)
-
-4 [Tarmogoyf](https://web.archive.org/web/20170302000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=397682) 2 [Krosan Grip](https://web.archive.org/web/20170302000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKrosan%5D+%5BGrip%5D) 
-
-##### Colorless (39)
-
-1 [Academy Ruins](https://web.archive.org/web/20170302000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=370424) 1 [Breeding Pool](https://web.archive.org/web/20170302000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBreeding%5D+%5BPool%5D) 4 [Flooded Strand](https://web.archive.org/web/20170302000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlooded%5D+%5BStrand%5D) 1 [Hallowed Fountain](https://web.archive.org/web/20170302000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHallowed%5D+%5BFountain%5D) 8 [Island](https://web.archive.org/web/20170302000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 4 [Polluted Delta](https://web.archive.org/web/20170302000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPolluted%5D+%5BDelta%5D) 1 [Steam Vents](https://web.archive.org/web/20170302000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSteam%5D+%5BVents%5D) 1 [Tree of Tales](https://web.archive.org/web/20170302000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=205312) 4 [Chrome Mox](https://web.archive.org/web/20170302000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=420596) 2 [Engineered Explosives](https://web.archive.org/web/20170302000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=425807) 1 [Pithing Needle](https://web.archive.org/web/20170302000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPithing%5D+%5BNeedle%5D) 4 [Sensei's Divining Top](https://web.archive.org/web/20170302000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=413774) 4 [Tormod's Crypt](https://web.archive.org/web/20170302000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTormod%5D+%5BCrypt%5D) 3 [Vedalken Shackles](https://web.archive.org/web/20170302000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=425824) 
-
-75 Cards 
-
-##### 1 (8)
-
-3 [Spell Snare](https://web.archive.org/web/20170302000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=370447) 1 [Pithing Needle](https://web.archive.org/web/20170302000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPithing%5D+%5BNeedle%5D) 4 [Sensei's Divining Top](https://web.archive.org/web/20170302000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=413774) 
-
-##### 2 (15)
-
-4 [Counterspell](https://web.archive.org/web/20170302000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=413585) 4 [Tarmogoyf](https://web.archive.org/web/20170302000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=397682) 4 [Counterbalance](https://web.archive.org/web/20170302000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=121159) 3 [Ancient Grudge](https://web.archive.org/web/20170302000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAncient%5D+%5BGrudge%5D) 
-
-##### 3 (16)
-
-3 [Trinket Mage](https://web.archive.org/web/20170302000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTrinket%5D+%5BMage%5D) 4 [Thirst for Knowledge](https://web.archive.org/web/20170302000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=370525) 4 [Threads of Disloyalty](https://web.archive.org/web/20170302000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=74652) 3 [Vedalken Shackles](https://web.archive.org/web/20170302000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=425824) 2 [Krosan Grip](https://web.archive.org/web/20170302000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKrosan%5D+%5BGrip%5D) 
-
-##### 4 (3)
-
-3 [Sower of Temptation](https://web.archive.org/web/20170302000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSower%5D+%5Bof%5D+%5BTemptation%5D) 
-
-##### 5 (2)
-
-2 [Global Ruin](https://web.archive.org/web/20170302000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=22967) 
-
-44 Cards 
-
-##### Common (15)
-
-8 [Island](https://web.archive.org/web/20170302000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 1 [Tree of Tales](https://web.archive.org/web/20170302000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=205312) 3 [Trinket Mage](https://web.archive.org/web/20170302000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTrinket%5D+%5BMage%5D) 3 [Ancient Grudge](https://web.archive.org/web/20170302000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAncient%5D+%5BGrudge%5D) 
-
-##### Uncommon (21)
-
-4 [Counterspell](https://web.archive.org/web/20170302000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=413585) 3 [Spell Snare](https://web.archive.org/web/20170302000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=370447) 4 [Thirst for Knowledge](https://web.archive.org/web/20170302000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=370525) 4 [Counterbalance](https://web.archive.org/web/20170302000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=121159) 4 [Tormod's Crypt](https://web.archive.org/web/20170302000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTormod%5D+%5BCrypt%5D) 2 [Krosan Grip](https://web.archive.org/web/20170302000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKrosan%5D+%5BGrip%5D) 
-
-##### Rare (17)
-
-1 [Academy Ruins](https://web.archive.org/web/20170302000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=370424) 4 [Chrome Mox](https://web.archive.org/web/20170302000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=420596) 2 [Engineered Explosives](https://web.archive.org/web/20170302000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=425807) 1 [Pithing Needle](https://web.archive.org/web/20170302000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPithing%5D+%5BNeedle%5D) 4 [Threads of Disloyalty](https://web.archive.org/web/20170302000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=74652) 2 [Global Ruin](https://web.archive.org/web/20170302000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=22967) 3 [Sower of Temptation](https://web.archive.org/web/20170302000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSower%5D+%5Bof%5D+%5BTemptation%5D) 
-
-##### Mythic (22)
-
-1 [Breeding Pool](https://web.archive.org/web/20170302000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBreeding%5D+%5BPool%5D) 4 [Flooded Strand](https://web.archive.org/web/20170302000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlooded%5D+%5BStrand%5D) 1 [Hallowed Fountain](https://web.archive.org/web/20170302000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHallowed%5D+%5BFountain%5D) 4 [Polluted Delta](https://web.archive.org/web/20170302000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPolluted%5D+%5BDelta%5D) 1 [Steam Vents](https://web.archive.org/web/20170302000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSteam%5D+%5BVents%5D) 4 [Tarmogoyf](https://web.archive.org/web/20170302000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=397682) 4 [Sensei's Divining Top](https://web.archive.org/web/20170302000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=413774) 3 [Vedalken Shackles](https://web.archive.org/web/20170302000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=425824) 
-
-75 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Counterspell)
-
-[Deal Another Hand](https://web.archive.org/web/20170302000000/http://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Spell+Snare)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Chrome+Mox)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Tarmogoyf)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Counterbalance)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Trinket+Mage)
-
-a:25:{i:0;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Counterspell";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Academy Ruins";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Breeding Pool";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Flooded Strand";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Hallowed Fountain";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"8";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Island";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Polluted Delta";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Steam Vents";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Tree of Tales";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Tarmogoyf";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Trinket Mage";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Spell Snare";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Thirst for Knowledge";s:22:"field\_card\_image\_front";a:0:{}}}i:13;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Chrome Mox";s:22:"field\_card\_image\_front";a:0:{}}}i:14;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Counterbalance";s:22:"field\_card\_image\_front";a:0:{}}}i:15;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:21:"Engineered Explosives";s:22:"field\_card\_image\_front";a:0:{}}}i:16;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Pithing Needle";s:22:"field\_card\_image\_front";a:0:{}}}i:17;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:21:"Sensei's Divining Top";s:22:"field\_card\_image\_front";a:0:{}}}i:18;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:21:"Threads of Disloyalty";s:22:"field\_card\_image\_front";a:0:{}}}i:19;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Tormod's Crypt";s:22:"field\_card\_image\_front";a:0:{}}}i:20;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Vedalken Shackles";s:22:"field\_card\_image\_front";a:0:{}}}i:21;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Ancient Grudge";s:22:"field\_card\_image\_front";a:0:{}}}i:22;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Global Ruin";s:22:"field\_card\_image\_front";a:0:{}}}i:23;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Krosan Grip";s:22:"field\_card\_image\_front";a:0:{}}}i:24;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Sower of Temptation";s:22:"field\_card\_image\_front";a:0:{}}}} 
+<section class="archive-deck" data-deck id="tom_lapilles_next_level_blue">
+<h2>Tom LaPille's Next Level Blue</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (7)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=397682">Tarmogoyf</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTrinket%5D+%5BMage%5D">Trinket Mage</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (11)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=413585">Counterspell</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=370447">Spell Snare</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=370525">Thirst for Knowledge</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (15)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=205312">Tree of Tales</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=420596">Chrome Mox</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=425807">Engineered Explosives</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPithing%5D+%5BNeedle%5D">Pithing Needle</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=413774">Sensei's Divining Top</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTormod%5D+%5BCrypt%5D">Tormod's Crypt</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=425824">Vedalken Shackles</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (7)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=121159">Counterbalance</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=74652">Threads of Disloyalty</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (20)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=370424">Academy Ruins</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBreeding%5D+%5BPool%5D">Breeding Pool</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlooded%5D+%5BStrand%5D">Flooded Strand</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHallowed%5D+%5BFountain%5D">Hallowed Fountain</a></li>
+<li data-quantity="8"><span class="archive-deck-quantity">8</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D">Island</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPolluted%5D+%5BDelta%5D">Polluted Delta</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSteam%5D+%5BVents%5D">Steam Vents</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (15)</h3>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=425807">Engineered Explosives</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=74652">Threads of Disloyalty</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTormod%5D+%5BCrypt%5D">Tormod's Crypt</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAncient%5D+%5BGrudge%5D">Ancient Grudge</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=22967">Global Ruin</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKrosan%5D+%5BGrip%5D">Krosan Grip</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSower%5D+%5Bof%5D+%5BTemptation%5D">Sower of Temptation</a></li>
+</ul>
+</div>
+</div>
+</div>
+</section>
 
 This is a blue control deck through and through, playing [Counterspell](https://web.archive.org/web/20170302000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=413585) and [Spell Snare](https://web.archive.org/web/20170302000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=370447) for early countermagic, the eternally potent [Counterbalance](https://web.archive.org/web/20170302000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=121159) and [Sensei's Divining Top](https://web.archive.org/web/20170302000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=413774) to lock your opponent out of the game, and [Vedalken Shackles](https://web.archive.org/web/20170302000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=425824). Check out those sleek [Threads of Disloyalty](https://web.archive.org/web/20170302000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=74652), poised to steal any [Tarmogoyf](https://web.archive.org/web/20170302000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=397682)s that came across its path.
 

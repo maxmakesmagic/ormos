@@ -106,122 +106,79 @@ We sat down as he registered he deck and he had 31 playable cards—nine of whic
 
 Zvi: "If I get a turn 2 [Lightning Rift](https://web.archive.org/web/20021027000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Rift) I have the best deck at the table. If I don't... I have a mediocre deck that can win. I have FOUR each of [Choking Tethers](https://web.archive.org/web/20021027000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Choking+Tethers) and [Mistform Dreamer](https://web.archive.org/web/20021027000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mistform+Dreamer)s. I could win."
 
-#### GP Philadelphia 2002: Draft One Decklist
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (13)
-
-1 [Ixidor, Reality Sculptor](https://web.archive.org/web/20021027000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIxidor,%5D+%5BReality%5D+%5BSculptor%5D) 4 [Mistform Dreamer](https://web.archive.org/web/20021027000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMistform%5D+%5BDreamer%5D) 1 [Mistform Wall](https://web.archive.org/web/20021027000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMistform%5D+%5BWall%5D) 1 [Riptide Biologist](https://web.archive.org/web/20021027000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRiptide%5D+%5BBiologist%5D) 1 [Riptide Entrancer](https://web.archive.org/web/20021027000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRiptide%5D+%5BEntrancer%5D) 3 [Charging Slateback](https://web.archive.org/web/20021027000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCharging%5D+%5BSlateback%5D) 1 [Skirk Commando](https://web.archive.org/web/20021027000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkirk%5D+%5BCommando%5D) 1 [Spitfire Handler](https://web.archive.org/web/20021027000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpitfire%5D+%5BHandler%5D) 
-
-##### Sorcery (3)
-
-1 [Essence Fracture](https://web.archive.org/web/20021027000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEssence%5D+%5BFracture%5D) 1 [Erratic Explosion](https://web.archive.org/web/20021027000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BErratic%5D+%5BExplosion%5D) 1 [Lay Waste](https://web.archive.org/web/20021027000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLay%5D+%5BWaste%5D) 
-
-##### Instant (6)
-
-4 [Choking Tethers](https://web.archive.org/web/20021027000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChoking%5D+%5BTethers%5D) 2 [Complicate](https://web.archive.org/web/20021027000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BComplicate%5D) 
-
-##### Enchantment (2)
-
-1 [Crown of Fury](https://web.archive.org/web/20021027000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrown%5D+%5Bof%5D+%5BFury%5D) 1 [Lightning Rift](https://web.archive.org/web/20021027000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLightning%5D+%5BRift%5D) 
-
-##### Land (16)
-
-9 [Island](https://web.archive.org/web/20021027000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 6 [Mountain](https://web.archive.org/web/20021027000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 1 [Forgotten Cave](https://web.archive.org/web/20021027000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForgotten%5D+%5BCave%5D) 
-
-40 Cards 
-
-##### Sideboard (20)
-
-1 [Flooded Strand](https://web.archive.org/web/20021027000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlooded%5D+%5BStrand%5D) 1 [Aura Extraction](https://web.archive.org/web/20021027000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAura%5D+%5BExtraction%5D) 1 [Airborne Aid](https://web.archive.org/web/20021027000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAirborne%5D+%5BAid%5D) 1 [Annex](https://web.archive.org/web/20021027000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAnnex%5D) 1 [Crafty Pathmage](https://web.archive.org/web/20021027000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrafty%5D+%5BPathmage%5D) 1 [Graxiplon](https://web.archive.org/web/20021027000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGraxiplon%5D) 3 [Ixidor's Will](https://web.archive.org/web/20021027000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIxidor%5D+%5BWill%5D) 1 [Rummaging Wizard](https://web.archive.org/web/20021027000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRummaging%5D+%5BWizard%5D) 2 [Sage Aven](https://web.archive.org/web/20021027000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSage%5D+%5BAven%5D) 2 [Screaming Seahawk](https://web.archive.org/web/20021027000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScreaming%5D+%5BSeahawk%5D) 1 [Trickery Charm](https://web.archive.org/web/20021027000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTrickery%5D+%5BCharm%5D) 1 [Fade from Memory](https://web.archive.org/web/20021027000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFade%5D+%5Bfrom%5D+%5BMemory%5D) 1 [Brightstone Ritual](https://web.archive.org/web/20021027000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrightstone%5D+%5BRitual%5D) 1 [Nosy Goblin](https://web.archive.org/web/20021027000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNosy%5D+%5BGoblin%5D) 1 [Crown of Vigor](https://web.archive.org/web/20021027000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrown%5D+%5Bof%5D+%5BVigor%5D) 1 [Invigorating Boon](https://web.archive.org/web/20021027000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInvigorating%5D+%5BBoon%5D) 
-
-##### White (1)
-
-1 [Aura Extraction](https://web.archive.org/web/20021027000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAura%5D+%5BExtraction%5D) 
-
-##### Blue (28)
-
-1 [Ixidor, Reality Sculptor](https://web.archive.org/web/20021027000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIxidor,%5D+%5BReality%5D+%5BSculptor%5D) 4 [Mistform Dreamer](https://web.archive.org/web/20021027000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMistform%5D+%5BDreamer%5D) 1 [Mistform Wall](https://web.archive.org/web/20021027000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMistform%5D+%5BWall%5D) 1 [Riptide Biologist](https://web.archive.org/web/20021027000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRiptide%5D+%5BBiologist%5D) 1 [Riptide Entrancer](https://web.archive.org/web/20021027000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRiptide%5D+%5BEntrancer%5D) 4 [Choking Tethers](https://web.archive.org/web/20021027000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChoking%5D+%5BTethers%5D) 2 [Complicate](https://web.archive.org/web/20021027000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BComplicate%5D) 1 [Essence Fracture](https://web.archive.org/web/20021027000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEssence%5D+%5BFracture%5D) 1 [Airborne Aid](https://web.archive.org/web/20021027000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAirborne%5D+%5BAid%5D) 1 [Annex](https://web.archive.org/web/20021027000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAnnex%5D) 1 [Crafty Pathmage](https://web.archive.org/web/20021027000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrafty%5D+%5BPathmage%5D) 1 [Graxiplon](https://web.archive.org/web/20021027000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGraxiplon%5D) 3 [Ixidor's Will](https://web.archive.org/web/20021027000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIxidor%5D+%5BWill%5D) 1 [Rummaging Wizard](https://web.archive.org/web/20021027000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRummaging%5D+%5BWizard%5D) 2 [Sage Aven](https://web.archive.org/web/20021027000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSage%5D+%5BAven%5D) 2 [Screaming Seahawk](https://web.archive.org/web/20021027000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScreaming%5D+%5BSeahawk%5D) 1 [Trickery Charm](https://web.archive.org/web/20021027000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTrickery%5D+%5BCharm%5D) 
-
-##### Black (1)
-
-1 [Fade from Memory](https://web.archive.org/web/20021027000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFade%5D+%5Bfrom%5D+%5BMemory%5D) 
-
-##### Red (11)
-
-3 [Charging Slateback](https://web.archive.org/web/20021027000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCharging%5D+%5BSlateback%5D) 1 [Skirk Commando](https://web.archive.org/web/20021027000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkirk%5D+%5BCommando%5D) 1 [Spitfire Handler](https://web.archive.org/web/20021027000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpitfire%5D+%5BHandler%5D) 1 [Crown of Fury](https://web.archive.org/web/20021027000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrown%5D+%5Bof%5D+%5BFury%5D) 1 [Erratic Explosion](https://web.archive.org/web/20021027000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BErratic%5D+%5BExplosion%5D) 1 [Lay Waste](https://web.archive.org/web/20021027000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLay%5D+%5BWaste%5D) 1 [Lightning Rift](https://web.archive.org/web/20021027000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLightning%5D+%5BRift%5D) 1 [Brightstone Ritual](https://web.archive.org/web/20021027000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrightstone%5D+%5BRitual%5D) 1 [Nosy Goblin](https://web.archive.org/web/20021027000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNosy%5D+%5BGoblin%5D) 
-
-##### Green (2)
-
-1 [Crown of Vigor](https://web.archive.org/web/20021027000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrown%5D+%5Bof%5D+%5BVigor%5D) 1 [Invigorating Boon](https://web.archive.org/web/20021027000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInvigorating%5D+%5BBoon%5D) 
-
-##### Colorless (17)
-
-9 [Island](https://web.archive.org/web/20021027000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 6 [Mountain](https://web.archive.org/web/20021027000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 1 [Forgotten Cave](https://web.archive.org/web/20021027000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForgotten%5D+%5BCave%5D) 1 [Flooded Strand](https://web.archive.org/web/20021027000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlooded%5D+%5BStrand%5D) 
-
-60 Cards 
-
-##### 1 (3)
-
-1 [Trickery Charm](https://web.archive.org/web/20021027000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTrickery%5D+%5BCharm%5D) 1 [Fade from Memory](https://web.archive.org/web/20021027000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFade%5D+%5Bfrom%5D+%5BMemory%5D) 1 [Brightstone Ritual](https://web.archive.org/web/20021027000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrightstone%5D+%5BRitual%5D) 
-
-##### 2 (7)
-
-1 [Riptide Biologist](https://web.archive.org/web/20021027000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRiptide%5D+%5BBiologist%5D) 1 [Spitfire Handler](https://web.archive.org/web/20021027000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpitfire%5D+%5BHandler%5D) 1 [Crown of Fury](https://web.archive.org/web/20021027000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrown%5D+%5Bof%5D+%5BFury%5D) 1 [Lightning Rift](https://web.archive.org/web/20021027000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLightning%5D+%5BRift%5D) 1 [Aura Extraction](https://web.archive.org/web/20021027000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAura%5D+%5BExtraction%5D) 1 [Crown of Vigor](https://web.archive.org/web/20021027000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrown%5D+%5Bof%5D+%5BVigor%5D) 1 [Invigorating Boon](https://web.archive.org/web/20021027000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInvigorating%5D+%5BBoon%5D) 
-
-##### 3 (15)
-
-4 [Mistform Dreamer](https://web.archive.org/web/20021027000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMistform%5D+%5BDreamer%5D) 1 [Mistform Wall](https://web.archive.org/web/20021027000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMistform%5D+%5BWall%5D) 1 [Riptide Entrancer](https://web.archive.org/web/20021027000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRiptide%5D+%5BEntrancer%5D) 1 [Skirk Commando](https://web.archive.org/web/20021027000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkirk%5D+%5BCommando%5D) 2 [Complicate](https://web.archive.org/web/20021027000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BComplicate%5D) 1 [Erratic Explosion](https://web.archive.org/web/20021027000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BErratic%5D+%5BExplosion%5D) 1 [Crafty Pathmage](https://web.archive.org/web/20021027000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrafty%5D+%5BPathmage%5D) 3 [Ixidor's Will](https://web.archive.org/web/20021027000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIxidor%5D+%5BWill%5D) 1 [Nosy Goblin](https://web.archive.org/web/20021027000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNosy%5D+%5BGoblin%5D) 
-
-##### 4 (10)
-
-4 [Choking Tethers](https://web.archive.org/web/20021027000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChoking%5D+%5BTethers%5D) 1 [Lay Waste](https://web.archive.org/web/20021027000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLay%5D+%5BWaste%5D) 1 [Airborne Aid](https://web.archive.org/web/20021027000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAirborne%5D+%5BAid%5D) 1 [Annex](https://web.archive.org/web/20021027000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAnnex%5D) 1 [Rummaging Wizard](https://web.archive.org/web/20021027000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRummaging%5D+%5BWizard%5D) 2 [Sage Aven](https://web.archive.org/web/20021027000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSage%5D+%5BAven%5D) 
-
-##### 5 (7)
-
-1 [Ixidor, Reality Sculptor](https://web.archive.org/web/20021027000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIxidor,%5D+%5BReality%5D+%5BSculptor%5D) 3 [Charging Slateback](https://web.archive.org/web/20021027000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCharging%5D+%5BSlateback%5D) 1 [Essence Fracture](https://web.archive.org/web/20021027000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEssence%5D+%5BFracture%5D) 2 [Screaming Seahawk](https://web.archive.org/web/20021027000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScreaming%5D+%5BSeahawk%5D) 
-
-##### 6 (1)
-
-1 [Graxiplon](https://web.archive.org/web/20021027000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGraxiplon%5D) 
-
-43 Cards 
-
-##### Common (46)
-
-9 [Island](https://web.archive.org/web/20021027000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 6 [Mountain](https://web.archive.org/web/20021027000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 1 [Forgotten Cave](https://web.archive.org/web/20021027000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForgotten%5D+%5BCave%5D) 4 [Mistform Dreamer](https://web.archive.org/web/20021027000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMistform%5D+%5BDreamer%5D) 1 [Mistform Wall](https://web.archive.org/web/20021027000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMistform%5D+%5BWall%5D) 1 [Riptide Biologist](https://web.archive.org/web/20021027000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRiptide%5D+%5BBiologist%5D) 3 [Charging Slateback](https://web.archive.org/web/20021027000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCharging%5D+%5BSlateback%5D) 1 [Skirk Commando](https://web.archive.org/web/20021027000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkirk%5D+%5BCommando%5D) 4 [Choking Tethers](https://web.archive.org/web/20021027000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChoking%5D+%5BTethers%5D) 1 [Crown of Fury](https://web.archive.org/web/20021027000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrown%5D+%5Bof%5D+%5BFury%5D) 1 [Erratic Explosion](https://web.archive.org/web/20021027000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BErratic%5D+%5BExplosion%5D) 1 [Lay Waste](https://web.archive.org/web/20021027000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLay%5D+%5BWaste%5D) 1 [Airborne Aid](https://web.archive.org/web/20021027000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAirborne%5D+%5BAid%5D) 1 [Crafty Pathmage](https://web.archive.org/web/20021027000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrafty%5D+%5BPathmage%5D) 3 [Ixidor's Will](https://web.archive.org/web/20021027000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIxidor%5D+%5BWill%5D) 2 [Sage Aven](https://web.archive.org/web/20021027000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSage%5D+%5BAven%5D) 2 [Screaming Seahawk](https://web.archive.org/web/20021027000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScreaming%5D+%5BSeahawk%5D) 1 [Trickery Charm](https://web.archive.org/web/20021027000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTrickery%5D+%5BCharm%5D) 1 [Brightstone Ritual](https://web.archive.org/web/20021027000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrightstone%5D+%5BRitual%5D) 1 [Nosy Goblin](https://web.archive.org/web/20021027000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNosy%5D+%5BGoblin%5D) 1 [Crown of Vigor](https://web.archive.org/web/20021027000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrown%5D+%5Bof%5D+%5BVigor%5D) 
-
-##### Uncommon (11)
-
-1 [Spitfire Handler](https://web.archive.org/web/20021027000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpitfire%5D+%5BHandler%5D) 2 [Complicate](https://web.archive.org/web/20021027000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BComplicate%5D) 1 [Essence Fracture](https://web.archive.org/web/20021027000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEssence%5D+%5BFracture%5D) 1 [Lightning Rift](https://web.archive.org/web/20021027000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLightning%5D+%5BRift%5D) 1 [Aura Extraction](https://web.archive.org/web/20021027000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAura%5D+%5BExtraction%5D) 1 [Annex](https://web.archive.org/web/20021027000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAnnex%5D) 1 [Graxiplon](https://web.archive.org/web/20021027000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGraxiplon%5D) 1 [Rummaging Wizard](https://web.archive.org/web/20021027000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRummaging%5D+%5BWizard%5D) 1 [Fade from Memory](https://web.archive.org/web/20021027000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFade%5D+%5Bfrom%5D+%5BMemory%5D) 1 [Invigorating Boon](https://web.archive.org/web/20021027000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInvigorating%5D+%5BBoon%5D) 
-
-##### Rare (2)
-
-1 [Ixidor, Reality Sculptor](https://web.archive.org/web/20021027000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIxidor,%5D+%5BReality%5D+%5BSculptor%5D) 1 [Riptide Entrancer](https://web.archive.org/web/20021027000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRiptide%5D+%5BEntrancer%5D) 
-
-##### Mythic (1)
-
-1 [Flooded Strand](https://web.archive.org/web/20021027000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlooded%5D+%5BStrand%5D) 
-
-60 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-
-[Deal Another Hand](https://web.archive.org/web/20021027000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Skirk+Commando)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mistform+Wall)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Choking+Tethers)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mistform+Dreamer)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Complicate)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mistform+Dreamer)
-
-a:34:{i:0;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"9";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Island";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"6";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Mountain";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Forgotten Cave";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:24:"Ixidor, Reality Sculptor";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Mistform Dreamer";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Mistform Wall";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Riptide Biologist";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Riptide Entrancer";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Charging Slateback";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Skirk Commando";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Spitfire Handler";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Choking Tethers";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Complicate";s:22:"field\_card\_image\_front";a:0:{}}}i:13;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Essence Fracture";s:22:"field\_card\_image\_front";a:0:{}}}i:14;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Crown of Fury";s:22:"field\_card\_image\_front";a:0:{}}}i:15;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Erratic Explosion";s:22:"field\_card\_image\_front";a:0:{}}}i:16;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Lay Waste";s:22:"field\_card\_image\_front";a:0:{}}}i:17;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Lightning Rift";s:22:"field\_card\_image\_front";a:0:{}}}i:18;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Flooded Strand";s:22:"field\_card\_image\_front";a:0:{}}}i:19;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Aura Extraction";s:22:"field\_card\_image\_front";a:0:{}}}i:20;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Airborne Aid";s:22:"field\_card\_image\_front";a:0:{}}}i:21;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:5:"Annex";s:22:"field\_card\_image\_front";a:0:{}}}i:22;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Crafty Pathmage";s:22:"field\_card\_image\_front";a:0:{}}}i:23;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Graxiplon";s:22:"field\_card\_image\_front";a:0:{}}}i:24;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Ixidor's Will";s:22:"field\_card\_image\_front";a:0:{}}}i:25;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Rummaging Wizard";s:22:"field\_card\_image\_front";a:0:{}}}i:26;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Sage Aven";s:22:"field\_card\_image\_front";a:0:{}}}i:27;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Screaming Seahawk";s:22:"field\_card\_image\_front";a:0:{}}}i:28;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Trickery Charm";s:22:"field\_card\_image\_front";a:0:{}}}i:29;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Fade from Memory";s:22:"field\_card\_image\_front";a:0:{}}}i:30;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Brightstone Ritual";s:22:"field\_card\_image\_front";a:0:{}}}i:31;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Nosy Goblin";s:22:"field\_card\_image\_front";a:0:{}}}i:32;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Crown of Vigor";s:22:"field\_card\_image\_front";a:0:{}}}i:33;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Invigorating Boon";s:22:"field\_card\_image\_front";a:0:{}}}}
+<section class="archive-deck" data-deck id="gp_philadelphia__draft_one_decklist">
+<h2>GP Philadelphia 2002: Draft One Decklist</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (40)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (13)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIxidor,%5D+%5BReality%5D+%5BSculptor%5D">Ixidor, Reality Sculptor</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMistform%5D+%5BDreamer%5D">Mistform Dreamer</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMistform%5D+%5BWall%5D">Mistform Wall</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRiptide%5D+%5BBiologist%5D">Riptide Biologist</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRiptide%5D+%5BEntrancer%5D">Riptide Entrancer</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCharging%5D+%5BSlateback%5D">Charging Slateback</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkirk%5D+%5BCommando%5D">Skirk Commando</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpitfire%5D+%5BHandler%5D">Spitfire Handler</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (3)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEssence%5D+%5BFracture%5D">Essence Fracture</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BErratic%5D+%5BExplosion%5D">Erratic Explosion</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLay%5D+%5BWaste%5D">Lay Waste</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (6)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChoking%5D+%5BTethers%5D">Choking Tethers</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BComplicate%5D">Complicate</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (2)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrown%5D+%5Bof%5D+%5BFury%5D">Crown of Fury</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLightning%5D+%5BRift%5D">Lightning Rift</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (16)</h4>
+<ul>
+<li data-quantity="9"><span class="archive-deck-quantity">9</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D">Island</a></li>
+<li data-quantity="6"><span class="archive-deck-quantity">6</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D">Mountain</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForgotten%5D+%5BCave%5D">Forgotten Cave</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (20)</h3>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlooded%5D+%5BStrand%5D">Flooded Strand</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAura%5D+%5BExtraction%5D">Aura Extraction</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAirborne%5D+%5BAid%5D">Airborne Aid</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAnnex%5D">Annex</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrafty%5D+%5BPathmage%5D">Crafty Pathmage</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGraxiplon%5D">Graxiplon</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIxidor%5D+%5BWill%5D">Ixidor's Will</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRummaging%5D+%5BWizard%5D">Rummaging Wizard</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSage%5D+%5BAven%5D">Sage Aven</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScreaming%5D+%5BSeahawk%5D">Screaming Seahawk</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTrickery%5D+%5BCharm%5D">Trickery Charm</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFade%5D+%5Bfrom%5D+%5BMemory%5D">Fade from Memory</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrightstone%5D+%5BRitual%5D">Brightstone Ritual</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNosy%5D+%5BGoblin%5D">Nosy Goblin</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrown%5D+%5Bof%5D+%5BVigor%5D">Crown of Vigor</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInvigorating%5D+%5BBoon%5D">Invigorating Boon</a></li>
+</ul>
+</div>
+</div>
+</div>
+</section>

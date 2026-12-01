@@ -163,109 +163,54 @@ Tribute cards are not for every situation. They are best when you have built up 
 
 Tribute cards can add a level of gamesmanship to many groups and feed the strategy found in others. I'll wrap up with a deck that ties the subtitles and the article all together.
 
-#### Glimmer Twins
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (35)
-
-3 [Beast of Burden](https://web.archive.org/web/20140225000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBeast%5D+%5Bof%5D+%5BBurden%5D) 4 [Benalish Hero](https://web.archive.org/web/20140225000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBenalish%5D+%5BHero%5D) 2 [Benalish Infantry](https://web.archive.org/web/20140225000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBenalish%5D+%5BInfantry%5D) 3 [Fanatic of Xenagos](https://web.archive.org/web/20140225000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFanatic%5D+%5Bof%5D+%5BXenagos%5D) 2 [Flame-Wreathed Phoenix](https://web.archive.org/web/20140225000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlame-Wreathed%5D+%5BPhoenix%5D) 3 [Knights of Thorn](https://web.archive.org/web/20140225000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKnights%5D+%5Bof%5D+%5BThorn%5D) 2 [Mesa Pegasus](https://web.archive.org/web/20140225000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMesa%5D+%5BPegasus%5D) 2 [Nalathni Dragon](https://web.archive.org/web/20140225000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNalathni%5D+%5BDragon%5D) 2 [Nessian Demolok](https://web.archive.org/web/20140225000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNessian%5D+%5BDemolok%5D) 2 [Nessian Wilds Ravager](https://web.archive.org/web/20140225000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNessian%5D+%5BWilds%5D+%5BRavager%5D) 2 [Oracle of Bones](https://web.archive.org/web/20140225000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOracle%5D+%5Bof%5D+%5BBones%5D) 2 [Ornitharch](https://web.archive.org/web/20140225000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOrnitharch%5D) 3 [Pharagax Giant](https://web.archive.org/web/20140225000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPharagax%5D+%5BGiant%5D) 3 [Wall of Shields](https://web.archive.org/web/20140225000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWall%5D+%5Bof%5D+%5BShields%5D) 
-
-##### Artifact (1)
-
-1 [Baton of Morale](https://web.archive.org/web/20140225000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBaton%5D+%5Bof%5D+%5BMorale%5D) 
-
-##### Land (24)
-
-4 [Forest](https://web.archive.org/web/20140225000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 3 [Gemstone Caverns](https://web.archive.org/web/20140225000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGemstone%5D+%5BCaverns%5D) 3 [Grand Coliseum](https://web.archive.org/web/20140225000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrand%5D+%5BColiseum%5D) 4 [Mountain](https://web.archive.org/web/20140225000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 4 [Plains](https://web.archive.org/web/20140225000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 2 [Vivid Crag](https://web.archive.org/web/20140225000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVivid%5D+%5BCrag%5D) 2 [Vivid Grove](https://web.archive.org/web/20140225000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVivid%5D+%5BGrove%5D) 2 [Vivid Meadow](https://web.archive.org/web/20140225000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVivid%5D+%5BMeadow%5D) 
-
-60 Cards 
-
-##### White (13)
-
-4 [Benalish Hero](https://web.archive.org/web/20140225000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBenalish%5D+%5BHero%5D) 2 [Benalish Infantry](https://web.archive.org/web/20140225000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBenalish%5D+%5BInfantry%5D) 3 [Knights of Thorn](https://web.archive.org/web/20140225000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKnights%5D+%5Bof%5D+%5BThorn%5D) 2 [Mesa Pegasus](https://web.archive.org/web/20140225000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMesa%5D+%5BPegasus%5D) 2 [Ornitharch](https://web.archive.org/web/20140225000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOrnitharch%5D) 
-
-##### Red (9)
-
-2 [Flame-Wreathed Phoenix](https://web.archive.org/web/20140225000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlame-Wreathed%5D+%5BPhoenix%5D) 2 [Nalathni Dragon](https://web.archive.org/web/20140225000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNalathni%5D+%5BDragon%5D) 2 [Oracle of Bones](https://web.archive.org/web/20140225000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOracle%5D+%5Bof%5D+%5BBones%5D) 3 [Pharagax Giant](https://web.archive.org/web/20140225000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPharagax%5D+%5BGiant%5D) 
-
-##### Green (4)
-
-2 [Nessian Demolok](https://web.archive.org/web/20140225000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNessian%5D+%5BDemolok%5D) 2 [Nessian Wilds Ravager](https://web.archive.org/web/20140225000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNessian%5D+%5BWilds%5D+%5BRavager%5D) 
-
-##### Multi colored (3)
-
-3 [Fanatic of Xenagos](https://web.archive.org/web/20140225000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFanatic%5D+%5Bof%5D+%5BXenagos%5D) 
-
-##### Colorless (31)
-
-4 [Forest](https://web.archive.org/web/20140225000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 3 [Gemstone Caverns](https://web.archive.org/web/20140225000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGemstone%5D+%5BCaverns%5D) 3 [Grand Coliseum](https://web.archive.org/web/20140225000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrand%5D+%5BColiseum%5D) 4 [Mountain](https://web.archive.org/web/20140225000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 4 [Plains](https://web.archive.org/web/20140225000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 2 [Vivid Crag](https://web.archive.org/web/20140225000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVivid%5D+%5BCrag%5D) 2 [Vivid Grove](https://web.archive.org/web/20140225000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVivid%5D+%5BGrove%5D) 2 [Vivid Meadow](https://web.archive.org/web/20140225000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVivid%5D+%5BMeadow%5D) 3 [Beast of Burden](https://web.archive.org/web/20140225000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBeast%5D+%5Bof%5D+%5BBurden%5D) 3 [Wall of Shields](https://web.archive.org/web/20140225000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWall%5D+%5Bof%5D+%5BShields%5D) 1 [Baton of Morale](https://web.archive.org/web/20140225000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBaton%5D+%5Bof%5D+%5BMorale%5D) 
-
-60 Cards 
-
-##### 1 (4)
-
-4 [Benalish Hero](https://web.archive.org/web/20140225000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBenalish%5D+%5BHero%5D) 
-
-##### 2 (3)
-
-2 [Mesa Pegasus](https://web.archive.org/web/20140225000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMesa%5D+%5BPegasus%5D) 1 [Baton of Morale](https://web.archive.org/web/20140225000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBaton%5D+%5Bof%5D+%5BMorale%5D) 
-
-##### 3 (8)
-
-2 [Benalish Infantry](https://web.archive.org/web/20140225000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBenalish%5D+%5BInfantry%5D) 3 [Fanatic of Xenagos](https://web.archive.org/web/20140225000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFanatic%5D+%5Bof%5D+%5BXenagos%5D) 3 [Wall of Shields](https://web.archive.org/web/20140225000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWall%5D+%5Bof%5D+%5BShields%5D) 
-
-##### 4 (9)
-
-2 [Flame-Wreathed Phoenix](https://web.archive.org/web/20140225000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlame-Wreathed%5D+%5BPhoenix%5D) 3 [Knights of Thorn](https://web.archive.org/web/20140225000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKnights%5D+%5Bof%5D+%5BThorn%5D) 2 [Nalathni Dragon](https://web.archive.org/web/20140225000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNalathni%5D+%5BDragon%5D) 2 [Oracle of Bones](https://web.archive.org/web/20140225000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOracle%5D+%5Bof%5D+%5BBones%5D) 
-
-##### 5 (7)
-
-2 [Nessian Demolok](https://web.archive.org/web/20140225000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNessian%5D+%5BDemolok%5D) 2 [Ornitharch](https://web.archive.org/web/20140225000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOrnitharch%5D) 3 [Pharagax Giant](https://web.archive.org/web/20140225000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPharagax%5D+%5BGiant%5D) 
-
-##### 6 (5)
-
-3 [Beast of Burden](https://web.archive.org/web/20140225000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBeast%5D+%5Bof%5D+%5BBurden%5D) 2 [Nessian Wilds Ravager](https://web.archive.org/web/20140225000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNessian%5D+%5BWilds%5D+%5BRavager%5D) 
-
-36 Cards 
-
-##### Common (28)
-
-4 [Forest](https://web.archive.org/web/20140225000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 4 [Mountain](https://web.archive.org/web/20140225000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 4 [Plains](https://web.archive.org/web/20140225000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 4 [Benalish Hero](https://web.archive.org/web/20140225000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBenalish%5D+%5BHero%5D) 2 [Benalish Infantry](https://web.archive.org/web/20140225000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBenalish%5D+%5BInfantry%5D) 3 [Knights of Thorn](https://web.archive.org/web/20140225000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKnights%5D+%5Bof%5D+%5BThorn%5D) 2 [Mesa Pegasus](https://web.archive.org/web/20140225000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMesa%5D+%5BPegasus%5D) 2 [Nalathni Dragon](https://web.archive.org/web/20140225000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNalathni%5D+%5BDragon%5D) 3 [Pharagax Giant](https://web.archive.org/web/20140225000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPharagax%5D+%5BGiant%5D) 
-
-##### Uncommon (17)
-
-2 [Vivid Crag](https://web.archive.org/web/20140225000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVivid%5D+%5BCrag%5D) 2 [Vivid Grove](https://web.archive.org/web/20140225000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVivid%5D+%5BGrove%5D) 2 [Vivid Meadow](https://web.archive.org/web/20140225000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVivid%5D+%5BMeadow%5D) 3 [Fanatic of Xenagos](https://web.archive.org/web/20140225000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFanatic%5D+%5Bof%5D+%5BXenagos%5D) 2 [Nessian Demolok](https://web.archive.org/web/20140225000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNessian%5D+%5BDemolok%5D) 2 [Ornitharch](https://web.archive.org/web/20140225000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOrnitharch%5D) 3 [Wall of Shields](https://web.archive.org/web/20140225000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWall%5D+%5Bof%5D+%5BShields%5D) 1 [Baton of Morale](https://web.archive.org/web/20140225000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBaton%5D+%5Bof%5D+%5BMorale%5D) 
-
-##### Rare (10)
-
-3 [Grand Coliseum](https://web.archive.org/web/20140225000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrand%5D+%5BColiseum%5D) 3 [Beast of Burden](https://web.archive.org/web/20140225000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBeast%5D+%5Bof%5D+%5BBurden%5D) 2 [Nessian Wilds Ravager](https://web.archive.org/web/20140225000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNessian%5D+%5BWilds%5D+%5BRavager%5D) 2 [Oracle of Bones](https://web.archive.org/web/20140225000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOracle%5D+%5Bof%5D+%5BBones%5D) 
-
-##### Mythic (5)
-
-3 [Gemstone Caverns](https://web.archive.org/web/20140225000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGemstone%5D+%5BCaverns%5D) 2 [Flame-Wreathed Phoenix](https://web.archive.org/web/20140225000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlame-Wreathed%5D+%5BPhoenix%5D) 
-
-60 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-
-[Deal Another Hand](https://web.archive.org/web/20140225000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Vivid+Meadow)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Benalish+Infantry)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Grand+Coliseum)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Plains)
-
-a:23:{i:0;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Forest";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";}i:1;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Gemstone Caverns";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"3";}i:2;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Grand Coliseum";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"3";}i:3;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Mountain";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";}i:4;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Plains";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";}i:5;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Vivid Crag";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"2";}i:6;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Vivid Grove";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"2";}i:7;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Vivid Meadow";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"2";}i:8;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Beast of Burden";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";}i:9;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Benalish Hero";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:10;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Benalish Infantry";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";}i:11;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Fanatic of Xenagos";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";}i:12;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:22:"Flame-Wreathed Phoenix";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";}i:13;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Knights of Thorn";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";}i:14;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Mesa Pegasus";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";}i:15;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Nalathni Dragon";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";}i:16;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Nessian Demolok";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";}i:17;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:21:"Nessian Wilds Ravager";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";}i:18;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Oracle of Bones";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";}i:19;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Ornitharch";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";}i:20;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Pharagax Giant";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";}i:21;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Wall of Shields";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";}i:22;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Baton of Morale";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"1";}} 
+<section class="archive-deck" data-deck id="glimmer_twins">
+<h2>Glimmer Twins</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (35)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBeast%5D+%5Bof%5D+%5BBurden%5D">Beast of Burden</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBenalish%5D+%5BHero%5D">Benalish Hero</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBenalish%5D+%5BInfantry%5D">Benalish Infantry</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFanatic%5D+%5Bof%5D+%5BXenagos%5D">Fanatic of Xenagos</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlame-Wreathed%5D+%5BPhoenix%5D">Flame-Wreathed Phoenix</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKnights%5D+%5Bof%5D+%5BThorn%5D">Knights of Thorn</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMesa%5D+%5BPegasus%5D">Mesa Pegasus</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNalathni%5D+%5BDragon%5D">Nalathni Dragon</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNessian%5D+%5BDemolok%5D">Nessian Demolok</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNessian%5D+%5BWilds%5D+%5BRavager%5D">Nessian Wilds Ravager</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOracle%5D+%5Bof%5D+%5BBones%5D">Oracle of Bones</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOrnitharch%5D">Ornitharch</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPharagax%5D+%5BGiant%5D">Pharagax Giant</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWall%5D+%5Bof%5D+%5BShields%5D">Wall of Shields</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (1)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBaton%5D+%5Bof%5D+%5BMorale%5D">Baton of Morale</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (24)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D">Forest</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGemstone%5D+%5BCaverns%5D">Gemstone Caverns</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrand%5D+%5BColiseum%5D">Grand Coliseum</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D">Mountain</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D">Plains</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVivid%5D+%5BCrag%5D">Vivid Crag</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVivid%5D+%5BGrove%5D">Vivid Grove</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVivid%5D+%5BMeadow%5D">Vivid Meadow</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 Bruce Richard
 

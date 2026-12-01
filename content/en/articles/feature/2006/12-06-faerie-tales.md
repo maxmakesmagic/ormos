@@ -92,109 +92,62 @@ They're the only tribe that shares its name with two major professional (North A
 
 I built it. I played it. I smashed face with it. Sometimes. To win, you basically have to draw all the right cards in the right order. Occasionally, you'd be able to play a fourth-turn [Bloodfire Colossus](https://web.archive.org/web/20061206000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bloodfire+Colossus) off of two Signets and an [Ur-Golem's Eye](https://web.archive.org/web/20061206000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ur-Golem%27s+Eye), but other times you'd “kick things off” with a turn-four [Sunhome Enforcer](https://web.archive.org/web/20061206000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sunhome+Enforcer), which somehow wasn't as good.
 
-#### They Probably Are Giants – Standard Tribal Wars
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (20)
-
-4 [Hill Giant](https://web.archive.org/web/20061206000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHill%5D+%5BGiant%5D) 4 [Sunhome Enforcer](https://web.archive.org/web/20061206000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSunhome%5D+%5BEnforcer%5D) 4 [Hammerfist Giant](https://web.archive.org/web/20061206000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHammerfist%5D+%5BGiant%5D) 4 [Oathsworn Giant](https://web.archive.org/web/20061206000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOathsworn%5D+%5BGiant%5D) 4 [Bloodfire Colossus](https://web.archive.org/web/20061206000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBloodfire%5D+%5BColossus%5D) 
-
-##### Sorcery (4)
-
-4 [Pyroclasm](https://web.archive.org/web/20061206000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPyroclasm%5D) 
-
-##### Instant (4)
-
-4 [Lightning Helix](https://web.archive.org/web/20061206000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLightning%5D+%5BHelix%5D) 
-
-##### Artifact (6)
-
-4 [Boros Signet](https://web.archive.org/web/20061206000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBoros%5D+%5BSignet%5D) 2 [Ur-Golem's Eye](https://web.archive.org/web/20061206000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUr-Golem%5D+%5BEye%5D) 
-
-##### Enchantment (2)
-
-2 [Light of Sanction](https://web.archive.org/web/20061206000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLight%5D+%5Bof%5D+%5BSanction%5D) 
-
-##### Land (24)
-
-6 [Mountain](https://web.archive.org/web/20061206000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 5 [Plains](https://web.archive.org/web/20061206000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 4 [Sacred Foundry](https://web.archive.org/web/20061206000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSacred%5D+%5BFoundry%5D) 4 [Battlefield Forge](https://web.archive.org/web/20061206000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBattlefield%5D+%5BForge%5D) 4 [Boros Garrison](https://web.archive.org/web/20061206000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBoros%5D+%5BGarrison%5D) 1 [Sunhome, Fortress of the Legion](https://web.archive.org/web/20061206000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSunhome,%5D+%5BFortress%5D+%5Bof%5D+%5Bthe%5D+%5BLegion%5D) 
-
-60 Cards 
-
-##### White (6)
-
-4 [Oathsworn Giant](https://web.archive.org/web/20061206000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOathsworn%5D+%5BGiant%5D) 2 [Light of Sanction](https://web.archive.org/web/20061206000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLight%5D+%5Bof%5D+%5BSanction%5D) 
-
-##### Red (16)
-
-4 [Hill Giant](https://web.archive.org/web/20061206000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHill%5D+%5BGiant%5D) 4 [Hammerfist Giant](https://web.archive.org/web/20061206000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHammerfist%5D+%5BGiant%5D) 4 [Bloodfire Colossus](https://web.archive.org/web/20061206000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBloodfire%5D+%5BColossus%5D) 4 [Pyroclasm](https://web.archive.org/web/20061206000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPyroclasm%5D) 
-
-##### Multi colored (8)
-
-4 [Sunhome Enforcer](https://web.archive.org/web/20061206000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSunhome%5D+%5BEnforcer%5D) 4 [Lightning Helix](https://web.archive.org/web/20061206000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLightning%5D+%5BHelix%5D) 
-
-##### Colorless (30)
-
-6 [Mountain](https://web.archive.org/web/20061206000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 5 [Plains](https://web.archive.org/web/20061206000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 4 [Sacred Foundry](https://web.archive.org/web/20061206000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSacred%5D+%5BFoundry%5D) 4 [Battlefield Forge](https://web.archive.org/web/20061206000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBattlefield%5D+%5BForge%5D) 4 [Boros Garrison](https://web.archive.org/web/20061206000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBoros%5D+%5BGarrison%5D) 1 [Sunhome, Fortress of the Legion](https://web.archive.org/web/20061206000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSunhome,%5D+%5BFortress%5D+%5Bof%5D+%5Bthe%5D+%5BLegion%5D) 4 [Boros Signet](https://web.archive.org/web/20061206000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBoros%5D+%5BSignet%5D) 2 [Ur-Golem's Eye](https://web.archive.org/web/20061206000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUr-Golem%5D+%5BEye%5D) 
-
-60 Cards 
-
-##### 2 (12)
-
-4 [Boros Signet](https://web.archive.org/web/20061206000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBoros%5D+%5BSignet%5D) 4 [Lightning Helix](https://web.archive.org/web/20061206000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLightning%5D+%5BHelix%5D) 4 [Pyroclasm](https://web.archive.org/web/20061206000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPyroclasm%5D) 
-
-##### 3 (2)
-
-2 [Light of Sanction](https://web.archive.org/web/20061206000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLight%5D+%5Bof%5D+%5BSanction%5D) 
-
-##### 4 (10)
-
-4 [Hill Giant](https://web.archive.org/web/20061206000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHill%5D+%5BGiant%5D) 4 [Sunhome Enforcer](https://web.archive.org/web/20061206000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSunhome%5D+%5BEnforcer%5D) 2 [Ur-Golem's Eye](https://web.archive.org/web/20061206000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUr-Golem%5D+%5BEye%5D) 
-
-##### 6 (8)
-
-4 [Hammerfist Giant](https://web.archive.org/web/20061206000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHammerfist%5D+%5BGiant%5D) 4 [Oathsworn Giant](https://web.archive.org/web/20061206000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOathsworn%5D+%5BGiant%5D) 
-
-##### 8 (4)
-
-4 [Bloodfire Colossus](https://web.archive.org/web/20061206000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBloodfire%5D+%5BColossus%5D) 
-
-36 Cards 
-
-##### Common (15)
-
-6 [Mountain](https://web.archive.org/web/20061206000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 5 [Plains](https://web.archive.org/web/20061206000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 4 [Hill Giant](https://web.archive.org/web/20061206000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHill%5D+%5BGiant%5D) 
-
-##### Uncommon (23)
-
-4 [Boros Garrison](https://web.archive.org/web/20061206000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBoros%5D+%5BGarrison%5D) 1 [Sunhome, Fortress of the Legion](https://web.archive.org/web/20061206000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSunhome,%5D+%5BFortress%5D+%5Bof%5D+%5Bthe%5D+%5BLegion%5D) 4 [Sunhome Enforcer](https://web.archive.org/web/20061206000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSunhome%5D+%5BEnforcer%5D) 4 [Oathsworn Giant](https://web.archive.org/web/20061206000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOathsworn%5D+%5BGiant%5D) 4 [Boros Signet](https://web.archive.org/web/20061206000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBoros%5D+%5BSignet%5D) 4 [Pyroclasm](https://web.archive.org/web/20061206000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPyroclasm%5D) 2 [Ur-Golem's Eye](https://web.archive.org/web/20061206000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUr-Golem%5D+%5BEye%5D) 
-
-##### Rare (22)
-
-4 [Sacred Foundry](https://web.archive.org/web/20061206000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSacred%5D+%5BFoundry%5D) 4 [Battlefield Forge](https://web.archive.org/web/20061206000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBattlefield%5D+%5BForge%5D) 4 [Hammerfist Giant](https://web.archive.org/web/20061206000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHammerfist%5D+%5BGiant%5D) 4 [Bloodfire Colossus](https://web.archive.org/web/20061206000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBloodfire%5D+%5BColossus%5D) 4 [Lightning Helix](https://web.archive.org/web/20061206000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLightning%5D+%5BHelix%5D) 2 [Light of Sanction](https://web.archive.org/web/20061206000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLight%5D+%5Bof%5D+%5BSanction%5D) 
-
-60 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-
-[Deal Another Hand](https://web.archive.org/web/20061206000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Plains)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Hill+Giant)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Pyroclasm)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Battlefield+Forge)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Sunhome+Enforcer)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Hammerfist+Giant)
-
-a:16:{i:0;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"6";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Mountain";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"5";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Plains";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Sacred Foundry";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Battlefield Forge";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Boros Garrison";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:31:"Sunhome, Fortress of the Legion";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Hill Giant";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Sunhome Enforcer";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Hammerfist Giant";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Oathsworn Giant";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Bloodfire Colossus";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Boros Signet";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Lightning Helix";s:22:"field\_card\_image\_front";a:0:{}}}i:13;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Pyroclasm";s:22:"field\_card\_image\_front";a:0:{}}}i:14;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Ur-Golem's Eye";s:22:"field\_card\_image\_front";a:0:{}}}i:15;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Light of Sanction";s:22:"field\_card\_image\_front";a:0:{}}}} 
+<section class="archive-deck" data-deck id="they_probably_are_giants__standard_tribal_wars">
+<h2>They Probably Are Giants – Standard Tribal Wars</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (20)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHill%5D+%5BGiant%5D">Hill Giant</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSunhome%5D+%5BEnforcer%5D">Sunhome Enforcer</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHammerfist%5D+%5BGiant%5D">Hammerfist Giant</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOathsworn%5D+%5BGiant%5D">Oathsworn Giant</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBloodfire%5D+%5BColossus%5D">Bloodfire Colossus</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPyroclasm%5D">Pyroclasm</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLightning%5D+%5BHelix%5D">Lightning Helix</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (6)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBoros%5D+%5BSignet%5D">Boros Signet</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUr-Golem%5D+%5BEye%5D">Ur-Golem's Eye</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (2)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLight%5D+%5Bof%5D+%5BSanction%5D">Light of Sanction</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (24)</h4>
+<ul>
+<li data-quantity="6"><span class="archive-deck-quantity">6</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D">Mountain</a></li>
+<li data-quantity="5"><span class="archive-deck-quantity">5</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D">Plains</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSacred%5D+%5BFoundry%5D">Sacred Foundry</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBattlefield%5D+%5BForge%5D">Battlefield Forge</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBoros%5D+%5BGarrison%5D">Boros Garrison</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSunhome,%5D+%5BFortress%5D+%5Bof%5D+%5Bthe%5D+%5BLegion%5D">Sunhome, Fortress of the Legion</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 Yes, that's a [Hill Giant](https://web.archive.org/web/20061206000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hill+Giant). Four of ‘em. Normally, I wouldn't use a vanilla animal unless I was baking a cake that for some reason wanted animals in it. In this case, I didn't have much say in the matter, since at the time, the only R/W Giant sitting on the sidelines was *Ninth Edition's* [Marble Titan](https://web.archive.org/web/20061206000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Marble+Titan). Don't get me wrong. I like ol' Marbles. He rules the schoolyard. Unfortunately, he quite inconveniently hoses the rest of the deck. He's the black sheep of the Giant family, an attention-hog who picks on others his own size (and larger). You'd be much better off slipping him into a weenie deck, something with Knights or Soldiers or one of the other tribes I'm going to look at this week.
 
@@ -206,113 +159,58 @@ Standard Tribal Wars is tricky because the decks just don't have a lot of room o
 
 With all these new tools, can Giants be a contender? Robby Bullis, aka Redland Jack, certainly thought so. Since [Chronosavant](https://web.archive.org/web/20061206000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chronosavant) complements a reanimation strategy (you'll want to be dumping creatures into your graveyard anyway) and [Resurrection](https://web.archive.org/web/20061206000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Resurrection) enables such a strategy, Robby was all over it like someone who loves Smarties would be all over a Smartie. A turn-one [Lightning Axe](https://web.archive.org/web/20061206000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Axe) allows you to get a turn-two [Chronosavant](https://web.archive.org/web/20061206000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chronosavant), which is about the best time to both skip a turn and have a 5/5 monster in play. There aren't a whole lot of ways to fast-track creatures to your graveyard in R/W, but either of the new Spellshapers ([Icatian Crier](https://web.archive.org/web/20061206000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Icatian+Crier) or [Flowstone Channeler](https://web.archive.org/web/20061206000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Flowstone+Channeler)) will do the trick. The Crier makes chump-blocker tokens while binning fatties like [Bloodfire Colossus](https://web.archive.org/web/20061206000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bloodfire+Colossus). He does a decent job of holding back opposing forces, but I wouldn't hold it against you if you wanted to swap them out for [Lightning Helix](https://web.archive.org/web/20061206000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Helix)es or [Pyroclasm](https://web.archive.org/web/20061206000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pyroclasm)s.
 
-#### Pennant Winner – Standard Tribal Wars
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (24)
-
-4 [Icatian Crier](https://web.archive.org/web/20061206000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIcatian%5D+%5BCrier%5D) 4 [Jötun Owl Keeper](https://web.archive.org/web/20061206000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJ%C3%B6tun%5D+%5BOwl%5D+%5BKeeper%5D) 2 [Desolation Giant](https://web.archive.org/web/20061206000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDesolation%5D+%5BGiant%5D) 4 [Sunhome Enforcer](https://web.archive.org/web/20061206000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSunhome%5D+%5BEnforcer%5D) 3 [Chronosavant](https://web.archive.org/web/20061206000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChronosavant%5D) 2 [Hammerfist Giant](https://web.archive.org/web/20061206000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHammerfist%5D+%5BGiant%5D) 1 [Oathsworn Giant](https://web.archive.org/web/20061206000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOathsworn%5D+%5BGiant%5D) 2 [Ivory Giant](https://web.archive.org/web/20061206000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIvory%5D+%5BGiant%5D) 2 [Bloodfire Colossus](https://web.archive.org/web/20061206000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBloodfire%5D+%5BColossus%5D) 
-
-##### Sorcery (4)
-
-4 [Resurrection](https://web.archive.org/web/20061206000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BResurrection%5D) 
-
-##### Instant (4)
-
-4 [Lightning Axe](https://web.archive.org/web/20061206000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLightning%5D+%5BAxe%5D) 
-
-##### Artifact (4)
-
-4 [Boros Signet](https://web.archive.org/web/20061206000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBoros%5D+%5BSignet%5D) 
-
-##### Land (24)
-
-7 [Plains](https://web.archive.org/web/20061206000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 7 [Mountain](https://web.archive.org/web/20061206000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 4 [Boros Garrison](https://web.archive.org/web/20061206000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBoros%5D+%5BGarrison%5D) 4 [Sacred Foundry](https://web.archive.org/web/20061206000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSacred%5D+%5BFoundry%5D) 2 [Sunhome, Fortress of the Legion](https://web.archive.org/web/20061206000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSunhome,%5D+%5BFortress%5D+%5Bof%5D+%5Bthe%5D+%5BLegion%5D) 
-
-60 Cards 
-
-##### White (18)
-
-4 [Icatian Crier](https://web.archive.org/web/20061206000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIcatian%5D+%5BCrier%5D) 4 [Jötun Owl Keeper](https://web.archive.org/web/20061206000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJ%C3%B6tun%5D+%5BOwl%5D+%5BKeeper%5D) 3 [Chronosavant](https://web.archive.org/web/20061206000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChronosavant%5D) 1 [Oathsworn Giant](https://web.archive.org/web/20061206000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOathsworn%5D+%5BGiant%5D) 2 [Ivory Giant](https://web.archive.org/web/20061206000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIvory%5D+%5BGiant%5D) 4 [Resurrection](https://web.archive.org/web/20061206000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BResurrection%5D) 
-
-##### Red (10)
-
-2 [Desolation Giant](https://web.archive.org/web/20061206000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDesolation%5D+%5BGiant%5D) 2 [Hammerfist Giant](https://web.archive.org/web/20061206000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHammerfist%5D+%5BGiant%5D) 2 [Bloodfire Colossus](https://web.archive.org/web/20061206000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBloodfire%5D+%5BColossus%5D) 4 [Lightning Axe](https://web.archive.org/web/20061206000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLightning%5D+%5BAxe%5D) 
-
-##### Multi colored (4)
-
-4 [Sunhome Enforcer](https://web.archive.org/web/20061206000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSunhome%5D+%5BEnforcer%5D) 
-
-##### Colorless (28)
-
-7 [Plains](https://web.archive.org/web/20061206000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 7 [Mountain](https://web.archive.org/web/20061206000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 4 [Boros Garrison](https://web.archive.org/web/20061206000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBoros%5D+%5BGarrison%5D) 4 [Sacred Foundry](https://web.archive.org/web/20061206000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSacred%5D+%5BFoundry%5D) 2 [Sunhome, Fortress of the Legion](https://web.archive.org/web/20061206000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSunhome,%5D+%5BFortress%5D+%5Bof%5D+%5Bthe%5D+%5BLegion%5D) 4 [Boros Signet](https://web.archive.org/web/20061206000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBoros%5D+%5BSignet%5D) 
-
-60 Cards 
-
-##### 1 (4)
-
-4 [Lightning Axe](https://web.archive.org/web/20061206000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLightning%5D+%5BAxe%5D) 
-
-##### 2 (4)
-
-4 [Boros Signet](https://web.archive.org/web/20061206000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBoros%5D+%5BSignet%5D) 
-
-##### 3 (8)
-
-4 [Icatian Crier](https://web.archive.org/web/20061206000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIcatian%5D+%5BCrier%5D) 4 [Jötun Owl Keeper](https://web.archive.org/web/20061206000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJ%C3%B6tun%5D+%5BOwl%5D+%5BKeeper%5D) 
-
-##### 4 (10)
-
-2 [Desolation Giant](https://web.archive.org/web/20061206000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDesolation%5D+%5BGiant%5D) 4 [Sunhome Enforcer](https://web.archive.org/web/20061206000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSunhome%5D+%5BEnforcer%5D) 4 [Resurrection](https://web.archive.org/web/20061206000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BResurrection%5D) 
-
-##### 6 (6)
-
-3 [Chronosavant](https://web.archive.org/web/20061206000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChronosavant%5D) 2 [Hammerfist Giant](https://web.archive.org/web/20061206000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHammerfist%5D+%5BGiant%5D) 1 [Oathsworn Giant](https://web.archive.org/web/20061206000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOathsworn%5D+%5BGiant%5D) 
-
-##### 7 (2)
-
-2 [Ivory Giant](https://web.archive.org/web/20061206000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIvory%5D+%5BGiant%5D) 
-
-##### 8 (2)
-
-2 [Bloodfire Colossus](https://web.archive.org/web/20061206000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBloodfire%5D+%5BColossus%5D) 
-
-36 Cards 
-
-##### Common (24)
-
-7 [Plains](https://web.archive.org/web/20061206000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 7 [Mountain](https://web.archive.org/web/20061206000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 4 [Icatian Crier](https://web.archive.org/web/20061206000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIcatian%5D+%5BCrier%5D) 2 [Ivory Giant](https://web.archive.org/web/20061206000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIvory%5D+%5BGiant%5D) 4 [Resurrection](https://web.archive.org/web/20061206000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BResurrection%5D) 
-
-##### Uncommon (23)
-
-4 [Boros Garrison](https://web.archive.org/web/20061206000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBoros%5D+%5BGarrison%5D) 2 [Sunhome, Fortress of the Legion](https://web.archive.org/web/20061206000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSunhome,%5D+%5BFortress%5D+%5Bof%5D+%5Bthe%5D+%5BLegion%5D) 4 [Jötun Owl Keeper](https://web.archive.org/web/20061206000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJ%C3%B6tun%5D+%5BOwl%5D+%5BKeeper%5D) 4 [Sunhome Enforcer](https://web.archive.org/web/20061206000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSunhome%5D+%5BEnforcer%5D) 1 [Oathsworn Giant](https://web.archive.org/web/20061206000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOathsworn%5D+%5BGiant%5D) 4 [Lightning Axe](https://web.archive.org/web/20061206000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLightning%5D+%5BAxe%5D) 4 [Boros Signet](https://web.archive.org/web/20061206000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBoros%5D+%5BSignet%5D) 
-
-##### Rare (13)
-
-4 [Sacred Foundry](https://web.archive.org/web/20061206000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSacred%5D+%5BFoundry%5D) 2 [Desolation Giant](https://web.archive.org/web/20061206000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDesolation%5D+%5BGiant%5D) 3 [Chronosavant](https://web.archive.org/web/20061206000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChronosavant%5D) 2 [Hammerfist Giant](https://web.archive.org/web/20061206000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHammerfist%5D+%5BGiant%5D) 2 [Bloodfire Colossus](https://web.archive.org/web/20061206000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBloodfire%5D+%5BColossus%5D) 
-
-60 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Plains)
-
-[Deal Another Hand](https://web.archive.org/web/20061206000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Plains)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Chronosavant)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Sacred+Foundry)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Boros+Garrison)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Plains)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-
-a:17:{i:0;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"7";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Plains";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"7";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Mountain";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Boros Garrison";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Sacred Foundry";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:31:"Sunhome, Fortress of the Legion";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Icatian Crier";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Jötun Owl Keeper";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Desolation Giant";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Sunhome Enforcer";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Chronosavant";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Hammerfist Giant";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Oathsworn Giant";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Ivory Giant";s:22:"field\_card\_image\_front";a:0:{}}}i:13;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Bloodfire Colossus";s:22:"field\_card\_image\_front";a:0:{}}}i:14;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Lightning Axe";s:22:"field\_card\_image\_front";a:0:{}}}i:15;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Boros Signet";s:22:"field\_card\_image\_front";a:0:{}}}i:16;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Resurrection";s:22:"field\_card\_image\_front";a:0:{}}}} 
+<section class="archive-deck" data-deck id="pennant_winner__standard_tribal_wars">
+<h2>Pennant Winner – Standard Tribal Wars</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (24)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIcatian%5D+%5BCrier%5D">Icatian Crier</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJ%C3%B6tun%5D+%5BOwl%5D+%5BKeeper%5D">Jötun Owl Keeper</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDesolation%5D+%5BGiant%5D">Desolation Giant</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSunhome%5D+%5BEnforcer%5D">Sunhome Enforcer</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChronosavant%5D">Chronosavant</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHammerfist%5D+%5BGiant%5D">Hammerfist Giant</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOathsworn%5D+%5BGiant%5D">Oathsworn Giant</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIvory%5D+%5BGiant%5D">Ivory Giant</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBloodfire%5D+%5BColossus%5D">Bloodfire Colossus</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BResurrection%5D">Resurrection</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLightning%5D+%5BAxe%5D">Lightning Axe</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBoros%5D+%5BSignet%5D">Boros Signet</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (24)</h4>
+<ul>
+<li data-quantity="7"><span class="archive-deck-quantity">7</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D">Plains</a></li>
+<li data-quantity="7"><span class="archive-deck-quantity">7</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D">Mountain</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBoros%5D+%5BGarrison%5D">Boros Garrison</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSacred%5D+%5BFoundry%5D">Sacred Foundry</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSunhome,%5D+%5BFortress%5D+%5Bof%5D+%5Bthe%5D+%5BLegion%5D">Sunhome, Fortress of the Legion</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 In one particularly long, drawn-out game against Jack345's Insect deck, I had three [Sunhome Enforcer](https://web.archive.org/web/20061206000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sunhome+Enforcer)s, an [Ivory Giant](https://web.archive.org/web/20061206000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ivory+Giant), a [Chronosavant](https://web.archive.org/web/20061206000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chronosavant), and [Oathsworn Giant](https://web.archive.org/web/20061206000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Oathsworn+Giant) holding off his [Gleancrawler](https://web.archive.org/web/20061206000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gleancrawler)s and [Grave-Shell Scarab](https://web.archive.org/web/20061206000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grave-Shell+Scarab)s. In the meantime, I was slowly being poisoned to death by a [Swamp Mosquito](https://web.archive.org/web/20061206000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Swamp+Mosquito). A turn before I could reanimate my second [Ivory Giant](https://web.archive.org/web/20061206000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ivory+Giant), tap down his guys, and swing for the win, he played [Hex](https://web.archive.org/web/20061206000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hex), killing six of my Giants with one blow. Unbelievable!
 
@@ -330,93 +228,46 @@ What kind of “tricks” can this faerie perform? Well, for starters, it can ef
 
 The rest of the starting five include [Surveilling Sprite](https://web.archive.org/web/20061206000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Surveilling+Sprite), [Silkwing Scout](https://web.archive.org/web/20061206000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Silkwing+Scout), and [Diamond Faerie](https://web.archive.org/web/20061206000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Diamond+Faerie). Only [Wizened Snitches](https://web.archive.org/web/20061206000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wizened+Snitches) and [Wee Dragonauts](https://web.archive.org/web/20061206000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wee+Dragonauts) didn't make the team. Sorry guys! To fill out the rest of the roster, I turned to the Simic's own [Trygon Predator](https://web.archive.org/web/20061206000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Trygon+Predator) and [Plaxmanta](https://web.archive.org/web/20061206000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Plaxmanta), a [Naturalize](https://web.archive.org/web/20061206000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Naturalize) that gets pumped up by [Sprite Noble](https://web.archive.org/web/20061206000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sprite+Noble) and an answer to opposing removal spells.
 
-#### Faeries Wear Cloaks – Standard Tribal Wars
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (34)
-
-4 [Birds of Paradise](https://web.archive.org/web/20061206000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBirds%5D+%5Bof%5D+%5BParadise%5D) 4 [Surveilling Sprite](https://web.archive.org/web/20061206000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSurveilling%5D+%5BSprite%5D) 4 [Scryb Ranger](https://web.archive.org/web/20061206000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScryb%5D+%5BRanger%5D) 3 [Plaxmanta](https://web.archive.org/web/20061206000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlaxmanta%5D) 4 [Silkwing Scout](https://web.archive.org/web/20061206000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSilkwing%5D+%5BScout%5D) 4 [Ohran Viper](https://web.archive.org/web/20061206000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOhran%5D+%5BViper%5D) 3 [Trygon Predator](https://web.archive.org/web/20061206000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTrygon%5D+%5BPredator%5D) 4 [Sprite Noble](https://web.archive.org/web/20061206000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSprite%5D+%5BNoble%5D) 4 [Diamond Faerie](https://web.archive.org/web/20061206000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDiamond%5D+%5BFaerie%5D) 
-
-##### Enchantment (3)
-
-3 [Moldervine Cloak](https://web.archive.org/web/20061206000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMoldervine%5D+%5BCloak%5D) 
-
-##### Land (23)
-
-7 [Snow-Covered Island](https://web.archive.org/web/20061206000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSnow-Covered%5D+%5BIsland%5D) 7 [Snow-Covered Forest](https://web.archive.org/web/20061206000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSnow-Covered%5D+%5BForest%5D) 4 [Breeding Pool](https://web.archive.org/web/20061206000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBreeding%5D+%5BPool%5D) 4 [Terramorphic Expanse](https://web.archive.org/web/20061206000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTerramorphic%5D+%5BExpanse%5D) 1 [Snow-Covered Plains](https://web.archive.org/web/20061206000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSnow-Covered%5D+%5BPlains%5D) 
-
-60 Cards 
-
-##### Blue (15)
-
-4 [Surveilling Sprite](https://web.archive.org/web/20061206000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSurveilling%5D+%5BSprite%5D) 3 [Plaxmanta](https://web.archive.org/web/20061206000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlaxmanta%5D) 4 [Silkwing Scout](https://web.archive.org/web/20061206000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSilkwing%5D+%5BScout%5D) 4 [Sprite Noble](https://web.archive.org/web/20061206000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSprite%5D+%5BNoble%5D) 
-
-##### Green (15)
-
-4 [Birds of Paradise](https://web.archive.org/web/20061206000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBirds%5D+%5Bof%5D+%5BParadise%5D) 4 [Scryb Ranger](https://web.archive.org/web/20061206000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScryb%5D+%5BRanger%5D) 4 [Ohran Viper](https://web.archive.org/web/20061206000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOhran%5D+%5BViper%5D) 3 [Moldervine Cloak](https://web.archive.org/web/20061206000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMoldervine%5D+%5BCloak%5D) 
-
-##### Multi colored (7)
-
-3 [Trygon Predator](https://web.archive.org/web/20061206000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTrygon%5D+%5BPredator%5D) 4 [Diamond Faerie](https://web.archive.org/web/20061206000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDiamond%5D+%5BFaerie%5D) 
-
-##### Colorless (23)
-
-7 [Snow-Covered Island](https://web.archive.org/web/20061206000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSnow-Covered%5D+%5BIsland%5D) 7 [Snow-Covered Forest](https://web.archive.org/web/20061206000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSnow-Covered%5D+%5BForest%5D) 4 [Breeding Pool](https://web.archive.org/web/20061206000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBreeding%5D+%5BPool%5D) 4 [Terramorphic Expanse](https://web.archive.org/web/20061206000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTerramorphic%5D+%5BExpanse%5D) 1 [Snow-Covered Plains](https://web.archive.org/web/20061206000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSnow-Covered%5D+%5BPlains%5D) 
-
-60 Cards 
-
-##### 1 (4)
-
-4 [Birds of Paradise](https://web.archive.org/web/20061206000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBirds%5D+%5Bof%5D+%5BParadise%5D) 
-
-##### 2 (11)
-
-4 [Surveilling Sprite](https://web.archive.org/web/20061206000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSurveilling%5D+%5BSprite%5D) 4 [Scryb Ranger](https://web.archive.org/web/20061206000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScryb%5D+%5BRanger%5D) 3 [Plaxmanta](https://web.archive.org/web/20061206000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlaxmanta%5D) 
-
-##### 3 (18)
-
-4 [Silkwing Scout](https://web.archive.org/web/20061206000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSilkwing%5D+%5BScout%5D) 4 [Ohran Viper](https://web.archive.org/web/20061206000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOhran%5D+%5BViper%5D) 3 [Trygon Predator](https://web.archive.org/web/20061206000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTrygon%5D+%5BPredator%5D) 4 [Sprite Noble](https://web.archive.org/web/20061206000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSprite%5D+%5BNoble%5D) 3 [Moldervine Cloak](https://web.archive.org/web/20061206000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMoldervine%5D+%5BCloak%5D) 
-
-##### 5 (4)
-
-4 [Diamond Faerie](https://web.archive.org/web/20061206000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDiamond%5D+%5BFaerie%5D) 
-
-37 Cards 
-
-##### Common (30)
-
-7 [Snow-Covered Island](https://web.archive.org/web/20061206000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSnow-Covered%5D+%5BIsland%5D) 7 [Snow-Covered Forest](https://web.archive.org/web/20061206000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSnow-Covered%5D+%5BForest%5D) 4 [Terramorphic Expanse](https://web.archive.org/web/20061206000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTerramorphic%5D+%5BExpanse%5D) 1 [Snow-Covered Plains](https://web.archive.org/web/20061206000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSnow-Covered%5D+%5BPlains%5D) 4 [Surveilling Sprite](https://web.archive.org/web/20061206000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSurveilling%5D+%5BSprite%5D) 4 [Silkwing Scout](https://web.archive.org/web/20061206000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSilkwing%5D+%5BScout%5D) 3 [Moldervine Cloak](https://web.archive.org/web/20061206000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMoldervine%5D+%5BCloak%5D) 
-
-##### Uncommon (10)
-
-4 [Scryb Ranger](https://web.archive.org/web/20061206000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScryb%5D+%5BRanger%5D) 3 [Plaxmanta](https://web.archive.org/web/20061206000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlaxmanta%5D) 3 [Trygon Predator](https://web.archive.org/web/20061206000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTrygon%5D+%5BPredator%5D) 
-
-##### Rare (20)
-
-4 [Breeding Pool](https://web.archive.org/web/20061206000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBreeding%5D+%5BPool%5D) 4 [Birds of Paradise](https://web.archive.org/web/20061206000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBirds%5D+%5Bof%5D+%5BParadise%5D) 4 [Ohran Viper](https://web.archive.org/web/20061206000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOhran%5D+%5BViper%5D) 4 [Sprite Noble](https://web.archive.org/web/20061206000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSprite%5D+%5BNoble%5D) 4 [Diamond Faerie](https://web.archive.org/web/20061206000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDiamond%5D+%5BFaerie%5D) 
-
-60 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Snow-Covered+Island)
-
-[Deal Another Hand](https://web.archive.org/web/20061206000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Diamond+Faerie)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Snow-Covered+Forest)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Terramorphic+Expanse)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Sprite+Noble)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Snow-Covered+Forest)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Snow-Covered+Plains)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Birds+of+Paradise)
-
-a:15:{i:0;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"7";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Snow-Covered Island";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"7";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Snow-Covered Forest";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Breeding Pool";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Terramorphic Expanse";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Snow-Covered Plains";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Birds of Paradise";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Surveilling Sprite";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Scryb Ranger";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Plaxmanta";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Silkwing Scout";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Ohran Viper";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Trygon Predator";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Sprite Noble";s:22:"field\_card\_image\_front";a:0:{}}}i:13;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Diamond Faerie";s:22:"field\_card\_image\_front";a:0:{}}}i:14;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Moldervine Cloak";s:22:"field\_card\_image\_front";a:0:{}}}} 
+<section class="archive-deck" data-deck id="faeries_wear_cloaks__standard_tribal_wars">
+<h2>Faeries Wear Cloaks – Standard Tribal Wars</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (34)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBirds%5D+%5Bof%5D+%5BParadise%5D">Birds of Paradise</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSurveilling%5D+%5BSprite%5D">Surveilling Sprite</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScryb%5D+%5BRanger%5D">Scryb Ranger</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlaxmanta%5D">Plaxmanta</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSilkwing%5D+%5BScout%5D">Silkwing Scout</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOhran%5D+%5BViper%5D">Ohran Viper</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTrygon%5D+%5BPredator%5D">Trygon Predator</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSprite%5D+%5BNoble%5D">Sprite Noble</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDiamond%5D+%5BFaerie%5D">Diamond Faerie</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (3)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMoldervine%5D+%5BCloak%5D">Moldervine Cloak</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (23)</h4>
+<ul>
+<li data-quantity="7"><span class="archive-deck-quantity">7</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSnow-Covered%5D+%5BIsland%5D">Snow-Covered Island</a></li>
+<li data-quantity="7"><span class="archive-deck-quantity">7</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSnow-Covered%5D+%5BForest%5D">Snow-Covered Forest</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBreeding%5D+%5BPool%5D">Breeding Pool</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTerramorphic%5D+%5BExpanse%5D">Terramorphic Expanse</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSnow-Covered%5D+%5BPlains%5D">Snow-Covered Plains</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 Budget players will probably want to forgo the [Ohran Viper](https://web.archive.org/web/20061206000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ohran+Viper)s, as awesome as they are, in favour of something that won't break the bank. If you want to maintain a certain level of snowiness, I'd recommend [Frost Raptor](https://web.archive.org/web/20061206000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Frost+Raptor). It's common, it gets pumped by both [Diamond Faerie](https://web.archive.org/web/20061206000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Diamond+Faerie) and [Sprite Noble](https://web.archive.org/web/20061206000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sprite+Noble), and it shrugs off removal like so many, uh, loose-fitting shoulder accessories. 
 
@@ -434,97 +285,45 @@ To further the Forestwalking theme, I decided to use an old favourite: [Gaea's L
 
 [Scryb Ranger](https://web.archive.org/web/20061206000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Scryb+Ranger) does many of the same things in this deck as it did in the Faerie deck. It also allows you to get double use out of [Ivy Dancer](https://web.archive.org/web/20061206000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ivy+Dancer) and [Gaea's Liege](https://web.archive.org/web/20061206000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gaea%27s+Liege), which can be pretty devastating against a non-green deck. [Indrik Stomphowler](https://web.archive.org/web/20061206000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Indrik+Stomphowler) is a nice utility creature, a [Naturalize](https://web.archive.org/web/20061206000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Naturalize) on a [Durkwood Boards](https://web.archive.org/web/20061206000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Durkwood%2BBoards)-sized stick, that also happens to be a one of the only decent targets for [Ivy Dancer](https://web.archive.org/web/20061206000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ivy+Dancer)'s ability (since so many of your guys can Forestwalk already).
 
-#### Great Forest Spirit – Standard Tribal Wars
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (33)
-
-4 [Birds of Paradise](https://web.archive.org/web/20061206000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBirds%5D+%5Bof%5D+%5BParadise%5D) 4 [Transluminant](https://web.archive.org/web/20061206000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTransluminant%5D) 4 [Dryad Sophisticate](https://web.archive.org/web/20061206000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDryad%5D+%5BSophisticate%5D) 4 [Scryb Ranger](https://web.archive.org/web/20061206000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScryb%5D+%5BRanger%5D) 4 [Yavimaya Dryad](https://web.archive.org/web/20061206000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BYavimaya%5D+%5BDryad%5D) 3 [Ivy Dancer](https://web.archive.org/web/20061206000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIvy%5D+%5BDancer%5D) 4 [Wormwood Dryad](https://web.archive.org/web/20061206000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWormwood%5D+%5BDryad%5D) 3 [Indrik Stomphowler](https://web.archive.org/web/20061206000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIndrik%5D+%5BStomphowler%5D) 2 [Gaea's Liege](https://web.archive.org/web/20061206000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGaea%5D+%5BLiege%5D) 1 [Chorus of the Conclave](https://web.archive.org/web/20061206000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChorus%5D+%5Bof%5D+%5Bthe%5D+%5BConclave%5D) 
-
-##### Enchantment (3)
-
-3 [Blanchwood Armor](https://web.archive.org/web/20061206000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlanchwood%5D+%5BArmor%5D) 
-
-##### Land (24)
-
-18 [Forest](https://web.archive.org/web/20061206000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 4 [Temple Garden](https://web.archive.org/web/20061206000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTemple%5D+%5BGarden%5D) 2 [Overgrown Tomb](https://web.archive.org/web/20061206000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOvergrown%5D+%5BTomb%5D) 
-
-60 Cards 
-
-##### Green (35)
-
-4 [Birds of Paradise](https://web.archive.org/web/20061206000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBirds%5D+%5Bof%5D+%5BParadise%5D) 4 [Transluminant](https://web.archive.org/web/20061206000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTransluminant%5D) 4 [Dryad Sophisticate](https://web.archive.org/web/20061206000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDryad%5D+%5BSophisticate%5D) 4 [Scryb Ranger](https://web.archive.org/web/20061206000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScryb%5D+%5BRanger%5D) 4 [Yavimaya Dryad](https://web.archive.org/web/20061206000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BYavimaya%5D+%5BDryad%5D) 3 [Ivy Dancer](https://web.archive.org/web/20061206000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIvy%5D+%5BDancer%5D) 4 [Wormwood Dryad](https://web.archive.org/web/20061206000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWormwood%5D+%5BDryad%5D) 3 [Indrik Stomphowler](https://web.archive.org/web/20061206000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIndrik%5D+%5BStomphowler%5D) 2 [Gaea's Liege](https://web.archive.org/web/20061206000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGaea%5D+%5BLiege%5D) 3 [Blanchwood Armor](https://web.archive.org/web/20061206000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlanchwood%5D+%5BArmor%5D) 
-
-##### Multi colored (1)
-
-1 [Chorus of the Conclave](https://web.archive.org/web/20061206000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChorus%5D+%5Bof%5D+%5Bthe%5D+%5BConclave%5D) 
-
-##### Colorless (24)
-
-18 [Forest](https://web.archive.org/web/20061206000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 4 [Temple Garden](https://web.archive.org/web/20061206000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTemple%5D+%5BGarden%5D) 2 [Overgrown Tomb](https://web.archive.org/web/20061206000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOvergrown%5D+%5BTomb%5D) 
-
-60 Cards 
-
-##### 1 (4)
-
-4 [Birds of Paradise](https://web.archive.org/web/20061206000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBirds%5D+%5Bof%5D+%5BParadise%5D) 
-
-##### 2 (12)
-
-4 [Transluminant](https://web.archive.org/web/20061206000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTransluminant%5D) 4 [Dryad Sophisticate](https://web.archive.org/web/20061206000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDryad%5D+%5BSophisticate%5D) 4 [Scryb Ranger](https://web.archive.org/web/20061206000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScryb%5D+%5BRanger%5D) 
-
-##### 3 (14)
-
-4 [Yavimaya Dryad](https://web.archive.org/web/20061206000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BYavimaya%5D+%5BDryad%5D) 3 [Ivy Dancer](https://web.archive.org/web/20061206000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIvy%5D+%5BDancer%5D) 4 [Wormwood Dryad](https://web.archive.org/web/20061206000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWormwood%5D+%5BDryad%5D) 3 [Blanchwood Armor](https://web.archive.org/web/20061206000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlanchwood%5D+%5BArmor%5D) 
-
-##### 5 (3)
-
-3 [Indrik Stomphowler](https://web.archive.org/web/20061206000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIndrik%5D+%5BStomphowler%5D) 
-
-##### 6 (2)
-
-2 [Gaea's Liege](https://web.archive.org/web/20061206000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGaea%5D+%5BLiege%5D) 
-
-##### 8 (1)
-
-1 [Chorus of the Conclave](https://web.archive.org/web/20061206000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChorus%5D+%5Bof%5D+%5Bthe%5D+%5BConclave%5D) 
-
-36 Cards 
-
-##### Common (28)
-
-18 [Forest](https://web.archive.org/web/20061206000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 4 [Transluminant](https://web.archive.org/web/20061206000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTransluminant%5D) 4 [Wormwood Dryad](https://web.archive.org/web/20061206000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWormwood%5D+%5BDryad%5D) 2 [Gaea's Liege](https://web.archive.org/web/20061206000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGaea%5D+%5BLiege%5D) 
-
-##### Uncommon (21)
-
-4 [Dryad Sophisticate](https://web.archive.org/web/20061206000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDryad%5D+%5BSophisticate%5D) 4 [Scryb Ranger](https://web.archive.org/web/20061206000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScryb%5D+%5BRanger%5D) 4 [Yavimaya Dryad](https://web.archive.org/web/20061206000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BYavimaya%5D+%5BDryad%5D) 3 [Ivy Dancer](https://web.archive.org/web/20061206000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIvy%5D+%5BDancer%5D) 3 [Indrik Stomphowler](https://web.archive.org/web/20061206000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIndrik%5D+%5BStomphowler%5D) 3 [Blanchwood Armor](https://web.archive.org/web/20061206000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlanchwood%5D+%5BArmor%5D) 
-
-##### Rare (11)
-
-4 [Temple Garden](https://web.archive.org/web/20061206000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTemple%5D+%5BGarden%5D) 2 [Overgrown Tomb](https://web.archive.org/web/20061206000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOvergrown%5D+%5BTomb%5D) 4 [Birds of Paradise](https://web.archive.org/web/20061206000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBirds%5D+%5Bof%5D+%5BParadise%5D) 1 [Chorus of the Conclave](https://web.archive.org/web/20061206000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChorus%5D+%5Bof%5D+%5Bthe%5D+%5BConclave%5D) 
-
-60 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-
-[Deal Another Hand](https://web.archive.org/web/20061206000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Wormwood+Dryad)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Temple+Garden)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Transluminant)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-
-a:14:{i:0;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"18";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Forest";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Temple Garden";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Overgrown Tomb";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Birds of Paradise";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Transluminant";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Dryad Sophisticate";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Scryb Ranger";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Yavimaya Dryad";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Ivy Dancer";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Wormwood Dryad";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Indrik Stomphowler";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Gaea's Liege";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:22:"Chorus of the Conclave";s:22:"field\_card\_image\_front";a:0:{}}}i:13;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Blanchwood Armor";s:22:"field\_card\_image\_front";a:0:{}}}} 
+<section class="archive-deck" data-deck id="great_forest_spirit__standard_tribal_wars">
+<h2>Great Forest Spirit – Standard Tribal Wars</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (33)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBirds%5D+%5Bof%5D+%5BParadise%5D">Birds of Paradise</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTransluminant%5D">Transluminant</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDryad%5D+%5BSophisticate%5D">Dryad Sophisticate</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScryb%5D+%5BRanger%5D">Scryb Ranger</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BYavimaya%5D+%5BDryad%5D">Yavimaya Dryad</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIvy%5D+%5BDancer%5D">Ivy Dancer</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWormwood%5D+%5BDryad%5D">Wormwood Dryad</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIndrik%5D+%5BStomphowler%5D">Indrik Stomphowler</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGaea%5D+%5BLiege%5D">Gaea's Liege</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChorus%5D+%5Bof%5D+%5Bthe%5D+%5BConclave%5D">Chorus of the Conclave</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (3)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlanchwood%5D+%5BArmor%5D">Blanchwood Armor</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (24)</h4>
+<ul>
+<li data-quantity="18"><span class="archive-deck-quantity">18</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D">Forest</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTemple%5D+%5BGarden%5D">Temple Garden</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOvergrown%5D+%5BTomb%5D">Overgrown Tomb</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 Until next time, get your tribal on!
 

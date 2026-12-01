@@ -61,108 +61,76 @@ I asked if the format felt very different to M11, despite his lack of experience
 
 Here's the draft deck Wilfy smashed Draft Pod One with yesterday.
 
-#### Wilfy Horig
-
-##### 
-
-[![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)](https://web.archive.org/web/20110723000000/http://magic.wizards.com/en/decklist/deck-list-f6f5c5f79086d36d3e648bafb3e20b22?n=Wilfy%20Horig)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (18)
-
-1 [Arbalest Elite](https://web.archive.org/web/20110723000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Arbalest]+[Elite]) 2 [Armored Warhorse](https://web.archive.org/web/20110723000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Armored]+[Warhorse]) 3 [Assault Griffin](https://web.archive.org/web/20110723000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Assault]+[Griffin]) 1 [Benalish Veteran](https://web.archive.org/web/20110723000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Benalish]+[Veteran]) 1 [Elite Vanguard](https://web.archive.org/web/20110723000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Elite]+[Vanguard]) 1 [Gideon's Lawkeeper](https://web.archive.org/web/20110723000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Gideon]+[Lawkeeper]) 1 [Griffin Rider](https://web.archive.org/web/20110723000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Griffin]+[Rider]) 1 [Peregrine Griffin](https://web.archive.org/web/20110723000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Peregrine]+[Griffin]) 1 [Siege Mastodon](https://web.archive.org/web/20110723000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Siege]+[Mastodon]) 2 [Stormfront Pegasus](https://web.archive.org/web/20110723000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Stormfront]+[Pegasus]) 1 [Crimson Mage](https://web.archive.org/web/20110723000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Crimson]+[Mage]) 1 [Goblin Fireslinger](https://web.archive.org/web/20110723000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Goblin]+[Fireslinger]) 1 [Stormblood Berserker](https://web.archive.org/web/20110723000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Stormblood]+[Berserker]) 1 [Pentavus](https://web.archive.org/web/20110723000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Pentavus]) 
-
-##### Instant (2)
-
-1 [Chandra's Outrage](https://web.archive.org/web/20110723000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Chandra]+[Outrage]) 1 [Shock](https://web.archive.org/web/20110723000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Shock]) 
-
-##### Enchantment (3)
-
-1 [Oblivion Ring](https://web.archive.org/web/20110723000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Oblivion]+[Ring]) 2 [Pacifism](https://web.archive.org/web/20110723000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Pacifism]) 
-
-##### Land (17)
-
-6 [Mountain](https://web.archive.org/web/20110723000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mountain]) 11 [Plains](https://web.archive.org/web/20110723000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Plains]) 
-
-40 Cards 
-
-##### Sideboard (17)
-
-1 [Siege Mastodon](https://web.archive.org/web/20110723000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Siege]+[Mastodon]) 1 [Mighty Leap](https://web.archive.org/web/20110723000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mighty]+[Leap]) 1 [Tectonic Rift](https://web.archive.org/web/20110723000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Tectonic]+[Rift]) 1 [Brindle Boar](https://web.archive.org/web/20110723000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Brindle]+[Boar]) 1 [Gladecover Scout](https://web.archive.org/web/20110723000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Gladecover]+[Scout]) 1 [Slaughter Cry](https://web.archive.org/web/20110723000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Slaughter]+[Cry]) 1 [Goblin War Paint](https://web.archive.org/web/20110723000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Goblin]+[War]+[Paint]) 1 [Circle of Flame](https://web.archive.org/web/20110723000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Circle]+[of]+[Flame]) 1 [Combust](https://web.archive.org/web/20110723000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Combust]) 1 [Coral Merfolk](https://web.archive.org/web/20110723000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Coral]+[Merfolk]) 1 [Stave Off](https://web.archive.org/web/20110723000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Stave]+[Off]) 1 [Stonehorn Dignitary](https://web.archive.org/web/20110723000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Stonehorn]+[Dignitary]) 1 [Guardians' Pledge](https://web.archive.org/web/20110723000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Guardians%27]+[Pledge]) 1 [Demystify](https://web.archive.org/web/20110723000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Demystify]) 1 [Divine Favor](https://web.archive.org/web/20110723000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Divine]+[Favor]) 2 [Auramancer](https://web.archive.org/web/20110723000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Auramancer]) 
-
-##### White (26)
-
-1 [Arbalest Elite](https://web.archive.org/web/20110723000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Arbalest]+[Elite]) 2 [Armored Warhorse](https://web.archive.org/web/20110723000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Armored]+[Warhorse]) 3 [Assault Griffin](https://web.archive.org/web/20110723000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Assault]+[Griffin]) 1 [Benalish Veteran](https://web.archive.org/web/20110723000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Benalish]+[Veteran]) 1 [Elite Vanguard](https://web.archive.org/web/20110723000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Elite]+[Vanguard]) 1 [Gideon's Lawkeeper](https://web.archive.org/web/20110723000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Gideon]+[Lawkeeper]) 1 [Griffin Rider](https://web.archive.org/web/20110723000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Griffin]+[Rider]) 1 [Peregrine Griffin](https://web.archive.org/web/20110723000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Peregrine]+[Griffin]) 2 [Siege Mastodon](https://web.archive.org/web/20110723000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Siege]+[Mastodon]) 2 [Stormfront Pegasus](https://web.archive.org/web/20110723000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Stormfront]+[Pegasus]) 1 [Oblivion Ring](https://web.archive.org/web/20110723000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Oblivion]+[Ring]) 2 [Pacifism](https://web.archive.org/web/20110723000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Pacifism]) 1 [Mighty Leap](https://web.archive.org/web/20110723000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mighty]+[Leap]) 1 [Stave Off](https://web.archive.org/web/20110723000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Stave]+[Off]) 1 [Stonehorn Dignitary](https://web.archive.org/web/20110723000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Stonehorn]+[Dignitary]) 1 [Guardians' Pledge](https://web.archive.org/web/20110723000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Guardians%27]+[Pledge]) 1 [Demystify](https://web.archive.org/web/20110723000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Demystify]) 1 [Divine Favor](https://web.archive.org/web/20110723000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Divine]+[Favor]) 2 [Auramancer](https://web.archive.org/web/20110723000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Auramancer]) 
-
-##### Blue (1)
-
-1 [Coral Merfolk](https://web.archive.org/web/20110723000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Coral]+[Merfolk]) 
-
-##### Red (10)
-
-1 [Crimson Mage](https://web.archive.org/web/20110723000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Crimson]+[Mage]) 1 [Goblin Fireslinger](https://web.archive.org/web/20110723000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Goblin]+[Fireslinger]) 1 [Stormblood Berserker](https://web.archive.org/web/20110723000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Stormblood]+[Berserker]) 1 [Chandra's Outrage](https://web.archive.org/web/20110723000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Chandra]+[Outrage]) 1 [Shock](https://web.archive.org/web/20110723000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Shock]) 1 [Tectonic Rift](https://web.archive.org/web/20110723000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Tectonic]+[Rift]) 1 [Slaughter Cry](https://web.archive.org/web/20110723000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Slaughter]+[Cry]) 1 [Goblin War Paint](https://web.archive.org/web/20110723000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Goblin]+[War]+[Paint]) 1 [Circle of Flame](https://web.archive.org/web/20110723000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Circle]+[of]+[Flame]) 1 [Combust](https://web.archive.org/web/20110723000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Combust]) 
-
-##### Green (2)
-
-1 [Brindle Boar](https://web.archive.org/web/20110723000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Brindle]+[Boar]) 1 [Gladecover Scout](https://web.archive.org/web/20110723000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Gladecover]+[Scout]) 
-
-##### Colorless (18)
-
-6 [Mountain](https://web.archive.org/web/20110723000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mountain]) 11 [Plains](https://web.archive.org/web/20110723000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Plains]) 1 [Pentavus](https://web.archive.org/web/20110723000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Pentavus]) 
-
-57 Cards 
-
-##### 1 (7)
-
-1 [Elite Vanguard](https://web.archive.org/web/20110723000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Elite]+[Vanguard]) 1 [Gideon's Lawkeeper](https://web.archive.org/web/20110723000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Gideon]+[Lawkeeper]) 1 [Goblin Fireslinger](https://web.archive.org/web/20110723000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Goblin]+[Fireslinger]) 1 [Shock](https://web.archive.org/web/20110723000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Shock]) 1 [Gladecover Scout](https://web.archive.org/web/20110723000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Gladecover]+[Scout]) 1 [Stave Off](https://web.archive.org/web/20110723000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Stave]+[Off]) 1 [Demystify](https://web.archive.org/web/20110723000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Demystify]) 
-
-##### 2 (15)
-
-2 [Armored Warhorse](https://web.archive.org/web/20110723000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Armored]+[Warhorse]) 1 [Griffin Rider](https://web.archive.org/web/20110723000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Griffin]+[Rider]) 2 [Stormfront Pegasus](https://web.archive.org/web/20110723000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Stormfront]+[Pegasus]) 1 [Crimson Mage](https://web.archive.org/web/20110723000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Crimson]+[Mage]) 1 [Stormblood Berserker](https://web.archive.org/web/20110723000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Stormblood]+[Berserker]) 2 [Pacifism](https://web.archive.org/web/20110723000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Pacifism]) 1 [Mighty Leap](https://web.archive.org/web/20110723000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mighty]+[Leap]) 1 [Goblin War Paint](https://web.archive.org/web/20110723000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Goblin]+[War]+[Paint]) 1 [Circle of Flame](https://web.archive.org/web/20110723000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Circle]+[of]+[Flame]) 1 [Combust](https://web.archive.org/web/20110723000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Combust]) 1 [Coral Merfolk](https://web.archive.org/web/20110723000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Coral]+[Merfolk]) 1 [Divine Favor](https://web.archive.org/web/20110723000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Divine]+[Favor]) 
-
-##### 3 (7)
-
-1 [Benalish Veteran](https://web.archive.org/web/20110723000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Benalish]+[Veteran]) 1 [Oblivion Ring](https://web.archive.org/web/20110723000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Oblivion]+[Ring]) 1 [Brindle Boar](https://web.archive.org/web/20110723000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Brindle]+[Boar]) 1 [Slaughter Cry](https://web.archive.org/web/20110723000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Slaughter]+[Cry]) 1 [Guardians' Pledge](https://web.archive.org/web/20110723000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Guardians%27]+[Pledge]) 2 [Auramancer](https://web.archive.org/web/20110723000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Auramancer]) 
-
-##### 4 (7)
-
-1 [Arbalest Elite](https://web.archive.org/web/20110723000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Arbalest]+[Elite]) 3 [Assault Griffin](https://web.archive.org/web/20110723000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Assault]+[Griffin]) 1 [Chandra's Outrage](https://web.archive.org/web/20110723000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Chandra]+[Outrage]) 1 [Tectonic Rift](https://web.archive.org/web/20110723000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Tectonic]+[Rift]) 1 [Stonehorn Dignitary](https://web.archive.org/web/20110723000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Stonehorn]+[Dignitary]) 
-
-##### 5 (3)
-
-1 [Peregrine Griffin](https://web.archive.org/web/20110723000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Peregrine]+[Griffin]) 2 [Siege Mastodon](https://web.archive.org/web/20110723000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Siege]+[Mastodon]) 
-
-##### 7 (1)
-
-1 [Pentavus](https://web.archive.org/web/20110723000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Pentavus]) 
-
-40 Cards 
-
-##### Common (46)
-
-6 [Mountain](https://web.archive.org/web/20110723000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mountain]) 11 [Plains](https://web.archive.org/web/20110723000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Plains]) 2 [Armored Warhorse](https://web.archive.org/web/20110723000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Armored]+[Warhorse]) 3 [Assault Griffin](https://web.archive.org/web/20110723000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Assault]+[Griffin]) 1 [Benalish Veteran](https://web.archive.org/web/20110723000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Benalish]+[Veteran]) 1 [Gideon's Lawkeeper](https://web.archive.org/web/20110723000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Gideon]+[Lawkeeper]) 1 [Griffin Rider](https://web.archive.org/web/20110723000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Griffin]+[Rider]) 1 [Peregrine Griffin](https://web.archive.org/web/20110723000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Peregrine]+[Griffin]) 2 [Siege Mastodon](https://web.archive.org/web/20110723000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Siege]+[Mastodon]) 2 [Stormfront Pegasus](https://web.archive.org/web/20110723000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Stormfront]+[Pegasus]) 1 [Goblin Fireslinger](https://web.archive.org/web/20110723000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Goblin]+[Fireslinger]) 1 [Chandra's Outrage](https://web.archive.org/web/20110723000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Chandra]+[Outrage]) 1 [Shock](https://web.archive.org/web/20110723000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Shock]) 1 [Mighty Leap](https://web.archive.org/web/20110723000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mighty]+[Leap]) 1 [Brindle Boar](https://web.archive.org/web/20110723000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Brindle]+[Boar]) 1 [Gladecover Scout](https://web.archive.org/web/20110723000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Gladecover]+[Scout]) 1 [Slaughter Cry](https://web.archive.org/web/20110723000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Slaughter]+[Cry]) 1 [Goblin War Paint](https://web.archive.org/web/20110723000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Goblin]+[War]+[Paint]) 1 [Coral Merfolk](https://web.archive.org/web/20110723000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Coral]+[Merfolk]) 1 [Stave Off](https://web.archive.org/web/20110723000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Stave]+[Off]) 1 [Stonehorn Dignitary](https://web.archive.org/web/20110723000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Stonehorn]+[Dignitary]) 1 [Guardians' Pledge](https://web.archive.org/web/20110723000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Guardians%27]+[Pledge]) 1 [Demystify](https://web.archive.org/web/20110723000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Demystify]) 1 [Divine Favor](https://web.archive.org/web/20110723000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Divine]+[Favor]) 2 [Auramancer](https://web.archive.org/web/20110723000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Auramancer]) 
-
-##### Uncommon (10)
-
-1 [Arbalest Elite](https://web.archive.org/web/20110723000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Arbalest]+[Elite]) 1 [Elite Vanguard](https://web.archive.org/web/20110723000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Elite]+[Vanguard]) 1 [Crimson Mage](https://web.archive.org/web/20110723000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Crimson]+[Mage]) 1 [Stormblood Berserker](https://web.archive.org/web/20110723000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Stormblood]+[Berserker]) 1 [Oblivion Ring](https://web.archive.org/web/20110723000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Oblivion]+[Ring]) 2 [Pacifism](https://web.archive.org/web/20110723000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Pacifism]) 1 [Tectonic Rift](https://web.archive.org/web/20110723000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Tectonic]+[Rift]) 1 [Circle of Flame](https://web.archive.org/web/20110723000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Circle]+[of]+[Flame]) 1 [Combust](https://web.archive.org/web/20110723000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Combust]) 
-
-##### Rare (1)
-
-1 [Pentavus](https://web.archive.org/web/20110723000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Pentavus]) 
-
-57 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain) 
-
-[Deal Another Hand](https://web.archive.org/web/20110723000000/http://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Plains)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Plains)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Plains)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Assault+Griffin)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Arbalest+Elite)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Pacifism)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
+<section class="archive-deck" data-deck id="wilfy_horig">
+<h2>Wilfy Horig</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (40)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (18)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Arbalest]+[Elite]">Arbalest Elite</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Armored]+[Warhorse]">Armored Warhorse</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Assault]+[Griffin]">Assault Griffin</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Benalish]+[Veteran]">Benalish Veteran</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Elite]+[Vanguard]">Elite Vanguard</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Gideon]+[Lawkeeper]">Gideon's Lawkeeper</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Griffin]+[Rider]">Griffin Rider</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Peregrine]+[Griffin]">Peregrine Griffin</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Siege]+[Mastodon]">Siege Mastodon</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Stormfront]+[Pegasus]">Stormfront Pegasus</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Crimson]+[Mage]">Crimson Mage</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Goblin]+[Fireslinger]">Goblin Fireslinger</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Stormblood]+[Berserker]">Stormblood Berserker</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Pentavus]">Pentavus</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (2)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Chandra]+[Outrage]">Chandra's Outrage</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Shock]">Shock</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (3)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Oblivion]+[Ring]">Oblivion Ring</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Pacifism]">Pacifism</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (17)</h4>
+<ul>
+<li data-quantity="6"><span class="archive-deck-quantity">6</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mountain]">Mountain</a></li>
+<li data-quantity="11"><span class="archive-deck-quantity">11</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Plains]">Plains</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (17)</h3>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Siege]+[Mastodon]">Siege Mastodon</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mighty]+[Leap]">Mighty Leap</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Tectonic]+[Rift]">Tectonic Rift</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Brindle]+[Boar]">Brindle Boar</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Gladecover]+[Scout]">Gladecover Scout</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Slaughter]+[Cry]">Slaughter Cry</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Goblin]+[War]+[Paint]">Goblin War Paint</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Circle]+[of]+[Flame]">Circle of Flame</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Combust]">Combust</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Coral]+[Merfolk]">Coral Merfolk</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Stave]+[Off]">Stave Off</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Stonehorn]+[Dignitary]">Stonehorn Dignitary</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Guardians%27]+[Pledge]">Guardians' Pledge</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Demystify]">Demystify</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Divine]+[Favor]">Divine Favor</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Auramancer]">Auramancer</a></li>
+</ul>
+</div>
+</div>
+</div>
+</section>

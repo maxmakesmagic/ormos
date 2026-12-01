@@ -119,110 +119,63 @@ It's strange. Sometimes that bomb mythic you open might just be a trap.
 
 Maybe. Rigby's deck still has a lot of power. Maybe that might be enough.
 
-#### Neil Rigby's White-Black Top 8 Draft Deck
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (14)
-
-2 [Maulfist Squad](https://web.archive.org/web/20161010000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMaulfist%5D+%5BSquad%5D) 1 [Restoration Gearsmith](https://web.archive.org/web/20161010000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRestoration%5D+%5BGearsmith%5D) 1 [Chief of the Foundry](https://web.archive.org/web/20161010000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChief%5D+%5Bof%5D+%5Bthe%5D+%5BFoundry%5D) 1 [Consulate Skygate](https://web.archive.org/web/20161010000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BConsulate%5D+%5BSkygate%5D) 1 [Foundry Inspector](https://web.archive.org/web/20161010000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFoundry%5D+%5BInspector%5D) 1 [Prakhata Pillar-Bug](https://web.archive.org/web/20161010000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPrakhata%5D+%5BPillar-Bug%5D) 1 [Angel of Invention](https://web.archive.org/web/20161010000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAngel%5D+%5Bof%5D+%5BInvention%5D) 1 [Aviary Mechanic](https://web.archive.org/web/20161010000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAviary%5D+%5BMechanic%5D) 1 [Glint-Sleeve Artisan](https://web.archive.org/web/20161010000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGlint-Sleeve%5D+%5BArtisan%5D) 1 [Master Trinketeer](https://web.archive.org/web/20161010000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMaster%5D+%5BTrinketeer%5D) 1 [Wispweaver Angel](https://web.archive.org/web/20161010000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWispweaver%5D+%5BAngel%5D) 1 [Aetherborn Marauder](https://web.archive.org/web/20161010000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAetherborn%5D+%5BMarauder%5D) 1 [Foundry Screecher](https://web.archive.org/web/20161010000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFoundry%5D+%5BScreecher%5D) 
-
-##### Instant (5)
-
-1 [Acrobatic Maneuver](https://web.archive.org/web/20161010000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAcrobatic%5D+%5BManeuver%5D) 1 [Impeccable Timing](https://web.archive.org/web/20161010000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BImpeccable%5D+%5BTiming%5D) 1 [Rush of Vitality](https://web.archive.org/web/20161010000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRush%5D+%5Bof%5D+%5BVitality%5D) 1 [Subtle Strike](https://web.archive.org/web/20161010000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSubtle%5D+%5BStrike%5D) 1 [Tidy Conclusion](https://web.archive.org/web/20161010000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTidy%5D+%5BConclusion%5D) 
-
-##### Artifact (4)
-
-1 [Fleetwheel Cruiser](https://web.archive.org/web/20161010000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFleetwheel%5D+%5BCruiser%5D) 1 [Inventor's Goggles](https://web.archive.org/web/20161010000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInventor%5D+%5BGoggles%5D) 1 [Metalspinner's Puzzleknot](https://web.archive.org/web/20161010000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMetalspinner%5D+%5BPuzzleknot%5D) 1 [Prophetic Prism](https://web.archive.org/web/20161010000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BProphetic%5D+%5BPrism%5D) 
-
-##### Enchantment (1)
-
-1 [Underhanded Designs](https://web.archive.org/web/20161010000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUnderhanded%5D+%5BDesigns%5D) 
-
-##### Land (17)
-
-9 [Plains](https://web.archive.org/web/20161010000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 8 [Swamp](https://web.archive.org/web/20161010000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 
-
-41 Cards 
-
-##### White (7)
-
-1 [Acrobatic Maneuver](https://web.archive.org/web/20161010000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAcrobatic%5D+%5BManeuver%5D) 1 [Angel of Invention](https://web.archive.org/web/20161010000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAngel%5D+%5Bof%5D+%5BInvention%5D) 1 [Aviary Mechanic](https://web.archive.org/web/20161010000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAviary%5D+%5BMechanic%5D) 1 [Glint-Sleeve Artisan](https://web.archive.org/web/20161010000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGlint-Sleeve%5D+%5BArtisan%5D) 1 [Impeccable Timing](https://web.archive.org/web/20161010000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BImpeccable%5D+%5BTiming%5D) 1 [Master Trinketeer](https://web.archive.org/web/20161010000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMaster%5D+%5BTrinketeer%5D) 1 [Wispweaver Angel](https://web.archive.org/web/20161010000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWispweaver%5D+%5BAngel%5D) 
-
-##### Black (8)
-
-2 [Maulfist Squad](https://web.archive.org/web/20161010000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMaulfist%5D+%5BSquad%5D) 1 [Aetherborn Marauder](https://web.archive.org/web/20161010000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAetherborn%5D+%5BMarauder%5D) 1 [Foundry Screecher](https://web.archive.org/web/20161010000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFoundry%5D+%5BScreecher%5D) 1 [Rush of Vitality](https://web.archive.org/web/20161010000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRush%5D+%5Bof%5D+%5BVitality%5D) 1 [Subtle Strike](https://web.archive.org/web/20161010000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSubtle%5D+%5BStrike%5D) 1 [Tidy Conclusion](https://web.archive.org/web/20161010000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTidy%5D+%5BConclusion%5D) 1 [Underhanded Designs](https://web.archive.org/web/20161010000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUnderhanded%5D+%5BDesigns%5D) 
-
-##### Multi colored (1)
-
-1 [Restoration Gearsmith](https://web.archive.org/web/20161010000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRestoration%5D+%5BGearsmith%5D) 
-
-##### Colorless (25)
-
-9 [Plains](https://web.archive.org/web/20161010000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 8 [Swamp](https://web.archive.org/web/20161010000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 1 [Chief of the Foundry](https://web.archive.org/web/20161010000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChief%5D+%5Bof%5D+%5Bthe%5D+%5BFoundry%5D) 1 [Consulate Skygate](https://web.archive.org/web/20161010000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BConsulate%5D+%5BSkygate%5D) 1 [Fleetwheel Cruiser](https://web.archive.org/web/20161010000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFleetwheel%5D+%5BCruiser%5D) 1 [Foundry Inspector](https://web.archive.org/web/20161010000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFoundry%5D+%5BInspector%5D) 1 [Inventor's Goggles](https://web.archive.org/web/20161010000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInventor%5D+%5BGoggles%5D) 1 [Metalspinner's Puzzleknot](https://web.archive.org/web/20161010000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMetalspinner%5D+%5BPuzzleknot%5D) 1 [Prakhata Pillar-Bug](https://web.archive.org/web/20161010000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPrakhata%5D+%5BPillar-Bug%5D) 1 [Prophetic Prism](https://web.archive.org/web/20161010000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BProphetic%5D+%5BPrism%5D) 
-
-41 Cards 
-
-##### 1 (1)
-
-1 [Inventor's Goggles](https://web.archive.org/web/20161010000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInventor%5D+%5BGoggles%5D) 
-
-##### 2 (8)
-
-1 [Consulate Skygate](https://web.archive.org/web/20161010000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BConsulate%5D+%5BSkygate%5D) 1 [Metalspinner's Puzzleknot](https://web.archive.org/web/20161010000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMetalspinner%5D+%5BPuzzleknot%5D) 1 [Prophetic Prism](https://web.archive.org/web/20161010000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BProphetic%5D+%5BPrism%5D) 1 [Aviary Mechanic](https://web.archive.org/web/20161010000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAviary%5D+%5BMechanic%5D) 1 [Impeccable Timing](https://web.archive.org/web/20161010000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BImpeccable%5D+%5BTiming%5D) 1 [Rush of Vitality](https://web.archive.org/web/20161010000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRush%5D+%5Bof%5D+%5BVitality%5D) 1 [Subtle Strike](https://web.archive.org/web/20161010000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSubtle%5D+%5BStrike%5D) 1 [Underhanded Designs](https://web.archive.org/web/20161010000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUnderhanded%5D+%5BDesigns%5D) 
-
-##### 3 (7)
-
-1 [Chief of the Foundry](https://web.archive.org/web/20161010000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChief%5D+%5Bof%5D+%5Bthe%5D+%5BFoundry%5D) 1 [Foundry Inspector](https://web.archive.org/web/20161010000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFoundry%5D+%5BInspector%5D) 1 [Prakhata Pillar-Bug](https://web.archive.org/web/20161010000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPrakhata%5D+%5BPillar-Bug%5D) 1 [Acrobatic Maneuver](https://web.archive.org/web/20161010000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAcrobatic%5D+%5BManeuver%5D) 1 [Glint-Sleeve Artisan](https://web.archive.org/web/20161010000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGlint-Sleeve%5D+%5BArtisan%5D) 1 [Master Trinketeer](https://web.archive.org/web/20161010000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMaster%5D+%5BTrinketeer%5D) 1 [Foundry Screecher](https://web.archive.org/web/20161010000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFoundry%5D+%5BScreecher%5D) 
-
-##### 4 (5)
-
-2 [Maulfist Squad](https://web.archive.org/web/20161010000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMaulfist%5D+%5BSquad%5D) 1 [Restoration Gearsmith](https://web.archive.org/web/20161010000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRestoration%5D+%5BGearsmith%5D) 1 [Fleetwheel Cruiser](https://web.archive.org/web/20161010000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFleetwheel%5D+%5BCruiser%5D) 1 [Aetherborn Marauder](https://web.archive.org/web/20161010000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAetherborn%5D+%5BMarauder%5D) 
-
-##### 5 (2)
-
-1 [Angel of Invention](https://web.archive.org/web/20161010000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAngel%5D+%5Bof%5D+%5BInvention%5D) 1 [Tidy Conclusion](https://web.archive.org/web/20161010000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTidy%5D+%5BConclusion%5D) 
-
-##### 6 (1)
-
-1 [Wispweaver Angel](https://web.archive.org/web/20161010000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWispweaver%5D+%5BAngel%5D) 
-
-24 Cards 
-
-##### Common (32)
-
-9 [Plains](https://web.archive.org/web/20161010000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 8 [Swamp](https://web.archive.org/web/20161010000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 2 [Maulfist Squad](https://web.archive.org/web/20161010000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMaulfist%5D+%5BSquad%5D) 1 [Consulate Skygate](https://web.archive.org/web/20161010000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BConsulate%5D+%5BSkygate%5D) 1 [Inventor's Goggles](https://web.archive.org/web/20161010000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInventor%5D+%5BGoggles%5D) 1 [Metalspinner's Puzzleknot](https://web.archive.org/web/20161010000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMetalspinner%5D+%5BPuzzleknot%5D) 1 [Prakhata Pillar-Bug](https://web.archive.org/web/20161010000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPrakhata%5D+%5BPillar-Bug%5D) 1 [Prophetic Prism](https://web.archive.org/web/20161010000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BProphetic%5D+%5BPrism%5D) 1 [Acrobatic Maneuver](https://web.archive.org/web/20161010000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAcrobatic%5D+%5BManeuver%5D) 1 [Aviary Mechanic](https://web.archive.org/web/20161010000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAviary%5D+%5BMechanic%5D) 1 [Glint-Sleeve Artisan](https://web.archive.org/web/20161010000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGlint-Sleeve%5D+%5BArtisan%5D) 1 [Impeccable Timing](https://web.archive.org/web/20161010000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BImpeccable%5D+%5BTiming%5D) 1 [Foundry Screecher](https://web.archive.org/web/20161010000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFoundry%5D+%5BScreecher%5D) 1 [Rush of Vitality](https://web.archive.org/web/20161010000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRush%5D+%5Bof%5D+%5BVitality%5D) 1 [Subtle Strike](https://web.archive.org/web/20161010000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSubtle%5D+%5BStrike%5D) 1 [Tidy Conclusion](https://web.archive.org/web/20161010000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTidy%5D+%5BConclusion%5D) 
-
-##### Uncommon (6)
-
-1 [Restoration Gearsmith](https://web.archive.org/web/20161010000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRestoration%5D+%5BGearsmith%5D) 1 [Chief of the Foundry](https://web.archive.org/web/20161010000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChief%5D+%5Bof%5D+%5Bthe%5D+%5BFoundry%5D) 1 [Foundry Inspector](https://web.archive.org/web/20161010000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFoundry%5D+%5BInspector%5D) 1 [Wispweaver Angel](https://web.archive.org/web/20161010000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWispweaver%5D+%5BAngel%5D) 1 [Aetherborn Marauder](https://web.archive.org/web/20161010000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAetherborn%5D+%5BMarauder%5D) 1 [Underhanded Designs](https://web.archive.org/web/20161010000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUnderhanded%5D+%5BDesigns%5D) 
-
-##### Rare (2)
-
-1 [Fleetwheel Cruiser](https://web.archive.org/web/20161010000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFleetwheel%5D+%5BCruiser%5D) 1 [Master Trinketeer](https://web.archive.org/web/20161010000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMaster%5D+%5BTrinketeer%5D) 
-
-##### Mythic (1)
-
-1 [Angel of Invention](https://web.archive.org/web/20161010000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAngel%5D+%5Bof%5D+%5BInvention%5D) 
-
-41 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Plains)
-
-[Deal Another Hand](https://web.archive.org/web/20161010000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Fleetwheel+Cruiser)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Plains)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Foundry+Screecher)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Metalspinner%27s+Puzzleknot)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Aetherborn+Marauder)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Angel+of+Invention)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Plains)
-
-a:25:{i:0;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"9";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Plains";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"8";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:5:"Swamp";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Maulfist Squad";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:21:"Restoration Gearsmith";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Chief of the Foundry";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Consulate Skygate";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Fleetwheel Cruiser";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Foundry Inspector";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Inventor's Goggles";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:25:"Metalspinner's Puzzleknot";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Prakhata Pillar-Bug";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Prophetic Prism";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Acrobatic Maneuver";s:22:"field\_card\_image\_front";a:0:{}}}i:13;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Angel of Invention";s:22:"field\_card\_image\_front";a:0:{}}}i:14;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Aviary Mechanic";s:22:"field\_card\_image\_front";a:0:{}}}i:15;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Glint-Sleeve Artisan";s:22:"field\_card\_image\_front";a:0:{}}}i:16;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Impeccable Timing";s:22:"field\_card\_image\_front";a:0:{}}}i:17;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Master Trinketeer";s:22:"field\_card\_image\_front";a:0:{}}}i:18;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Wispweaver Angel";s:22:"field\_card\_image\_front";a:0:{}}}i:19;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Aetherborn Marauder";s:22:"field\_card\_image\_front";a:0:{}}}i:20;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Foundry Screecher";s:22:"field\_card\_image\_front";a:0:{}}}i:21;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Rush of Vitality";s:22:"field\_card\_image\_front";a:0:{}}}i:22;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Subtle Strike";s:22:"field\_card\_image\_front";a:0:{}}}i:23;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Tidy Conclusion";s:22:"field\_card\_image\_front";a:0:{}}}i:24;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Underhanded Designs";s:22:"field\_card\_image\_front";a:0:{}}}}
+<section class="archive-deck" data-deck id="neil_rigbys_white-black_top__draft_deck">
+<h2>Neil Rigby's White-Black Top 8 Draft Deck</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (41)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (14)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMaulfist%5D+%5BSquad%5D">Maulfist Squad</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRestoration%5D+%5BGearsmith%5D">Restoration Gearsmith</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChief%5D+%5Bof%5D+%5Bthe%5D+%5BFoundry%5D">Chief of the Foundry</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BConsulate%5D+%5BSkygate%5D">Consulate Skygate</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFoundry%5D+%5BInspector%5D">Foundry Inspector</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPrakhata%5D+%5BPillar-Bug%5D">Prakhata Pillar-Bug</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAngel%5D+%5Bof%5D+%5BInvention%5D">Angel of Invention</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAviary%5D+%5BMechanic%5D">Aviary Mechanic</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGlint-Sleeve%5D+%5BArtisan%5D">Glint-Sleeve Artisan</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMaster%5D+%5BTrinketeer%5D">Master Trinketeer</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWispweaver%5D+%5BAngel%5D">Wispweaver Angel</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAetherborn%5D+%5BMarauder%5D">Aetherborn Marauder</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFoundry%5D+%5BScreecher%5D">Foundry Screecher</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (5)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAcrobatic%5D+%5BManeuver%5D">Acrobatic Maneuver</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BImpeccable%5D+%5BTiming%5D">Impeccable Timing</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRush%5D+%5Bof%5D+%5BVitality%5D">Rush of Vitality</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSubtle%5D+%5BStrike%5D">Subtle Strike</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTidy%5D+%5BConclusion%5D">Tidy Conclusion</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (4)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFleetwheel%5D+%5BCruiser%5D">Fleetwheel Cruiser</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInventor%5D+%5BGoggles%5D">Inventor's Goggles</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMetalspinner%5D+%5BPuzzleknot%5D">Metalspinner's Puzzleknot</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BProphetic%5D+%5BPrism%5D">Prophetic Prism</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (1)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUnderhanded%5D+%5BDesigns%5D">Underhanded Designs</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (17)</h4>
+<ul>
+<li data-quantity="9"><span class="archive-deck-quantity">9</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D">Plains</a></li>
+<li data-quantity="8"><span class="archive-deck-quantity">8</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D">Swamp</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>

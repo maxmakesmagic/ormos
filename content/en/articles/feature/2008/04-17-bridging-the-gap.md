@@ -92,111 +92,62 @@ Meanwhile, the split cards continue their parade of bizarre interactions. If you
 
 [Twinning Glass](https://web.archive.org/web/20080417000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Twinning+Glass) also has some fringe uses. If you're playing a mirror match (How apt!), but you have [Twinning Glass](https://web.archive.org/web/20080417000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Twinning+Glass) "technology," you can piggyback your opponent's spells. I was almost tempted to build a 500-card deck (with [Planar Portal](https://web.archive.org/web/20080417000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Planar+Portal)s) to see if this was even remotely viable, but I was simply too exhausted from leaping out of the bathtub earlier. In the end, I built a nearly mono-black control deck using many of the ideas I just discussed. Some cards were left on the cutting-room floor, including [Night Dealings](https://web.archive.org/web/20080417000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Night+Dealings), [Bringer of the Black Dawn](https://web.archive.org/web/20080417000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bringer+of+the+Black+Dawn) (any repeatable tutor seems good with [Twinning Glass](https://web.archive.org/web/20080417000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Twinning+Glass)), and [Panoptic Mirror](https://web.archive.org/web/20080417000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Panoptic+Mirror).
 
-#### Gemini Man
-
-##### 
-
- ![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (4)
-
-4 [Shriekmaw](https://web.archive.org/web/20080417000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShriekmaw%5D) 
-
-##### Sorcery (18)
-
-4 [Infernal Tutor](https://web.archive.org/web/20080417000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInfernal%5D+%5BTutor%5D) 2 [Pulse of the Dross](https://web.archive.org/web/20080417000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPulse%5D+%5Bof%5D+%5Bthe%5D+%5BDross%5D) 4 [Festering March](https://web.archive.org/web/20080417000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFestering%5D+%5BMarch%5D) 4 [Crime // Punishment](https://web.archive.org/web/20080417000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrime%5D+%5B&%5D+%5BPunishment%5D) 4 [Corrupt](https://web.archive.org/web/20080417000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCorrupt%5D) 
-
-##### Instant (3)
-
-3 [Soul Spike](https://web.archive.org/web/20080417000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoul%5D+%5BSpike%5D) 
-
-##### Artifact (7)
-
-4 [Selesnya Signet](https://web.archive.org/web/20080417000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSelesnya%5D+%5BSignet%5D) 3 [Twinning Glass](https://web.archive.org/web/20080417000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTwinning%5D+%5BGlass%5D) 
-
-##### Enchantment (4)
-
-4 [Phyrexian Arena](https://web.archive.org/web/20080417000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPhyrexian%5D+%5BArena%5D) 
-
-##### Land (24)
-
-13 [Swamp](https://web.archive.org/web/20080417000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 4 [Polluted Delta](https://web.archive.org/web/20080417000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPolluted%5D+%5BDelta%5D) 2 [Overgrown Tomb](https://web.archive.org/web/20080417000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOvergrown%5D+%5BTomb%5D) 2 [Godless Shrine](https://web.archive.org/web/20080417000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGodless%5D+%5BShrine%5D) 2 [Cabal Coffers](https://web.archive.org/web/20080417000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCabal%5D+%5BCoffers%5D) 1 [Urborg, Tomb of Yawgmoth](https://web.archive.org/web/20080417000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUrborg,%5D+%5BTomb%5D+%5Bof%5D+%5BYawgmoth%5D) 
-
-60 Cards 
-
-##### Black (25)
-
-4 [Shriekmaw](https://web.archive.org/web/20080417000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShriekmaw%5D) 4 [Infernal Tutor](https://web.archive.org/web/20080417000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInfernal%5D+%5BTutor%5D) 4 [Phyrexian Arena](https://web.archive.org/web/20080417000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPhyrexian%5D+%5BArena%5D) 2 [Pulse of the Dross](https://web.archive.org/web/20080417000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPulse%5D+%5Bof%5D+%5Bthe%5D+%5BDross%5D) 4 [Festering March](https://web.archive.org/web/20080417000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFestering%5D+%5BMarch%5D) 4 [Corrupt](https://web.archive.org/web/20080417000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCorrupt%5D) 3 [Soul Spike](https://web.archive.org/web/20080417000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoul%5D+%5BSpike%5D) 
-
-##### Multi colored (4)
-
-4 [Crime // Punishment](https://web.archive.org/web/20080417000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrime%5D+%5B&%5D+%5BPunishment%5D) 
-
-##### Colorless (31)
-
-13 [Swamp](https://web.archive.org/web/20080417000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 4 [Polluted Delta](https://web.archive.org/web/20080417000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPolluted%5D+%5BDelta%5D) 2 [Overgrown Tomb](https://web.archive.org/web/20080417000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOvergrown%5D+%5BTomb%5D) 2 [Godless Shrine](https://web.archive.org/web/20080417000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGodless%5D+%5BShrine%5D) 2 [Cabal Coffers](https://web.archive.org/web/20080417000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCabal%5D+%5BCoffers%5D) 1 [Urborg, Tomb of Yawgmoth](https://web.archive.org/web/20080417000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUrborg,%5D+%5BTomb%5D+%5Bof%5D+%5BYawgmoth%5D) 4 [Selesnya Signet](https://web.archive.org/web/20080417000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSelesnya%5D+%5BSignet%5D) 3 [Twinning Glass](https://web.archive.org/web/20080417000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTwinning%5D+%5BGlass%5D) 
-
-60 Cards 
-
-##### 2 (12)
-
-4 [Infernal Tutor](https://web.archive.org/web/20080417000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInfernal%5D+%5BTutor%5D) 4 [Selesnya Signet](https://web.archive.org/web/20080417000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSelesnya%5D+%5BSignet%5D) 4 [Crime // Punishment](https://web.archive.org/web/20080417000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrime%5D+%5B&%5D+%5BPunishment%5D) 
-
-##### 3 (6)
-
-4 [Phyrexian Arena](https://web.archive.org/web/20080417000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPhyrexian%5D+%5BArena%5D) 2 [Pulse of the Dross](https://web.archive.org/web/20080417000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPulse%5D+%5Bof%5D+%5Bthe%5D+%5BDross%5D) 
-
-##### 4 (3)
-
-3 [Twinning Glass](https://web.archive.org/web/20080417000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTwinning%5D+%5BGlass%5D) 
-
-##### 5 (8)
-
-4 [Shriekmaw](https://web.archive.org/web/20080417000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShriekmaw%5D) 4 [Festering March](https://web.archive.org/web/20080417000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFestering%5D+%5BMarch%5D) 
-
-##### 6 (4)
-
-4 [Corrupt](https://web.archive.org/web/20080417000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCorrupt%5D) 
-
-##### 7 (3)
-
-3 [Soul Spike](https://web.archive.org/web/20080417000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoul%5D+%5BSpike%5D) 
-
-36 Cards 
-
-##### Common (17)
-
-13 [Swamp](https://web.archive.org/web/20080417000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 4 [Selesnya Signet](https://web.archive.org/web/20080417000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSelesnya%5D+%5BSignet%5D) 
-
-##### Uncommon (14)
-
-2 [Cabal Coffers](https://web.archive.org/web/20080417000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCabal%5D+%5BCoffers%5D) 4 [Shriekmaw](https://web.archive.org/web/20080417000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShriekmaw%5D) 4 [Festering March](https://web.archive.org/web/20080417000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFestering%5D+%5BMarch%5D) 4 [Corrupt](https://web.archive.org/web/20080417000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCorrupt%5D) 
-
-##### Rare (21)
-
-1 [Urborg, Tomb of Yawgmoth](https://web.archive.org/web/20080417000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUrborg,%5D+%5BTomb%5D+%5Bof%5D+%5BYawgmoth%5D) 4 [Infernal Tutor](https://web.archive.org/web/20080417000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInfernal%5D+%5BTutor%5D) 4 [Phyrexian Arena](https://web.archive.org/web/20080417000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPhyrexian%5D+%5BArena%5D) 2 [Pulse of the Dross](https://web.archive.org/web/20080417000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPulse%5D+%5Bof%5D+%5Bthe%5D+%5BDross%5D) 3 [Twinning Glass](https://web.archive.org/web/20080417000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTwinning%5D+%5BGlass%5D) 4 [Crime // Punishment](https://web.archive.org/web/20080417000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrime%5D+%5B&%5D+%5BPunishment%5D) 3 [Soul Spike](https://web.archive.org/web/20080417000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoul%5D+%5BSpike%5D) 
-
-##### Mythic (8)
-
-4 [Polluted Delta](https://web.archive.org/web/20080417000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPolluted%5D+%5BDelta%5D) 2 [Overgrown Tomb](https://web.archive.org/web/20080417000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOvergrown%5D+%5BTomb%5D) 2 [Godless Shrine](https://web.archive.org/web/20080417000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGodless%5D+%5BShrine%5D) 
-
-60 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-
-[Deal Another Hand](https://web.archive.org/web/20080417000000/http://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Twinning+Glass)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Phyrexian+Arena)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Shriekmaw)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Shriekmaw)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Crime+%2F%2F+Punishment)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Twinning+Glass)
+<section class="archive-deck" data-deck id="gemini_man">
+<h2>Gemini Man</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShriekmaw%5D">Shriekmaw</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (18)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInfernal%5D+%5BTutor%5D">Infernal Tutor</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPulse%5D+%5Bof%5D+%5Bthe%5D+%5BDross%5D">Pulse of the Dross</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFestering%5D+%5BMarch%5D">Festering March</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrime%5D+%5B&amp;%5D+%5BPunishment%5D">Crime // Punishment</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCorrupt%5D">Corrupt</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (3)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoul%5D+%5BSpike%5D">Soul Spike</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (7)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSelesnya%5D+%5BSignet%5D">Selesnya Signet</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTwinning%5D+%5BGlass%5D">Twinning Glass</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPhyrexian%5D+%5BArena%5D">Phyrexian Arena</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (24)</h4>
+<ul>
+<li data-quantity="13"><span class="archive-deck-quantity">13</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D">Swamp</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPolluted%5D+%5BDelta%5D">Polluted Delta</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOvergrown%5D+%5BTomb%5D">Overgrown Tomb</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGodless%5D+%5BShrine%5D">Godless Shrine</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCabal%5D+%5BCoffers%5D">Cabal Coffers</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUrborg,%5D+%5BTomb%5D+%5Bof%5D+%5BYawgmoth%5D">Urborg, Tomb of Yawgmoth</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 If that deck is a too straightforward for your liking, you could always try something a touch more convoluted. Who could forget the old [Teller of Tales](https://web.archive.org/web/20080417000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Teller+of+Tales), [Blinking Spirit](https://web.archive.org/web/20080417000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Blinking+Spirit), [Twinning Glass](https://web.archive.org/web/20080417000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Twinning+Glass), [Thief of Hope](https://web.archive.org/web/20080417000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thief+of+Hope), [March of the Machines](https://web.archive.org/web/20080417000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=March+of+the+Machines), and [Carnival of Souls](https://web.archive.org/web/20080417000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Carnival+of+Souls) combo? Just watch out for [Decimate](https://web.archive.org/web/20080417000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Decimate).
 
@@ -334,99 +285,68 @@ In this case, I'm going to use [Leech Bonder](https://web.archive.org/web/200804
 
 For an added dash of wackiness, and since I wanted to use [Trinket Mage](https://web.archive.org/web/20080417000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Trinket+Mage) anyway, I added single copies of [Lifespark Spellbomb](https://web.archive.org/web/20080417000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lifespark+Spellbomb) and, since I wanted to use [Tolaria West](https://web.archive.org/web/20080417000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tolaria+West), [Dark Depths](https://web.archive.org/web/20080417000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dark+Depths). Like a said, Leech Bonder can move any kind of counter, but it can only move them from creatures. By animating your [Dark Depths](https://web.archive.org/web/20080417000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dark+Depths) with [Lifespark Spellbomb](https://web.archive.org/web/20080417000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lifespark+Spellbomb), you can use the Bonder-Mantle combo to remove all of the ice counters, thus freeing the tentacled Avatar from its icy prison.
 
-#### Robbin’ Leech
-
-##### 
-
- ![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (19)
-
-4 [Birds of Paradise](https://web.archive.org/web/20080417000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBirds%5D+%5Bof%5D+%5BParadise%5D) 4 [Leech Bonder](https://web.archive.org/web/20080417000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLeech%5D+%5BBonder%5D) 3 [Llanowar Elves](https://web.archive.org/web/20080417000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLlanowar%5D+%5BElves%5D) 2 [Trinket Mage](https://web.archive.org/web/20080417000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTrinket%5D+%5BMage%5D) 1 [Eternal Witness](https://web.archive.org/web/20080417000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEternal%5D+%5BWitness%5D) 1 [Tidewalker](https://web.archive.org/web/20080417000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTidewalker%5D) 4 [Chronozoa](https://web.archive.org/web/20080417000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChronozoa%5D) 
-
-##### Sorcery (2)
-
-2 [Fabricate](https://web.archive.org/web/20080417000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFabricate%5D) 
-
-##### Instant (4)
-
-4 [Worldly Tutor](https://web.archive.org/web/20080417000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWorldly%5D+%5BTutor%5D) 
-
-##### Artifact (10)
-
-1 [Tree of Tales](https://web.archive.org/web/20080417000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTree%5D+%5Bof%5D+%5BTales%5D) 1 [Seat of the Synod](https://web.archive.org/web/20080417000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeat%5D+%5Bof%5D+%5Bthe%5D+%5BSynod%5D) 4 [Paradise Mantle](https://web.archive.org/web/20080417000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BParadise%5D+%5BMantle%5D) 1 [Lifespark Spellbomb](https://web.archive.org/web/20080417000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLifespark%5D+%5BSpellbomb%5D) 1 [Viridian Longbow](https://web.archive.org/web/20080417000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BViridian%5D+%5BLongbow%5D) 1 [Altar of Dementia](https://web.archive.org/web/20080417000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAltar%5D+%5Bof%5D+%5BDementia%5D) 1 [Lightning Greaves](https://web.archive.org/web/20080417000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLightning%5D+%5BGreaves%5D) 
-
-##### Enchantment (4)
-
-4 [Utopia Vow](https://web.archive.org/web/20080417000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUtopia%5D+%5BVow%5D) 
-
-##### Land (22)
-
-7 [Forest](https://web.archive.org/web/20080417000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 6 [Island](https://web.archive.org/web/20080417000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 4 [Simic Growth Chamber](https://web.archive.org/web/20080417000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSimic%5D+%5BGrowth%5D+%5BChamber%5D) 4 [Tolaria West](https://web.archive.org/web/20080417000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTolaria%5D+%5BWest%5D) 1 [Dark Depths](https://web.archive.org/web/20080417000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDark%5D+%5BDepths%5D) 
-
-61 Cards 
-
-##### Blue (13)
-
-4 [Leech Bonder](https://web.archive.org/web/20080417000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLeech%5D+%5BBonder%5D) 2 [Trinket Mage](https://web.archive.org/web/20080417000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTrinket%5D+%5BMage%5D) 1 [Tidewalker](https://web.archive.org/web/20080417000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTidewalker%5D) 4 [Chronozoa](https://web.archive.org/web/20080417000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChronozoa%5D) 2 [Fabricate](https://web.archive.org/web/20080417000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFabricate%5D) 
-
-##### Green (16)
-
-4 [Birds of Paradise](https://web.archive.org/web/20080417000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBirds%5D+%5Bof%5D+%5BParadise%5D) 3 [Llanowar Elves](https://web.archive.org/web/20080417000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLlanowar%5D+%5BElves%5D) 1 [Eternal Witness](https://web.archive.org/web/20080417000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEternal%5D+%5BWitness%5D) 4 [Worldly Tutor](https://web.archive.org/web/20080417000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWorldly%5D+%5BTutor%5D) 4 [Utopia Vow](https://web.archive.org/web/20080417000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUtopia%5D+%5BVow%5D) 
-
-##### Colorless (32)
-
-7 [Forest](https://web.archive.org/web/20080417000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 6 [Island](https://web.archive.org/web/20080417000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 4 [Simic Growth Chamber](https://web.archive.org/web/20080417000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSimic%5D+%5BGrowth%5D+%5BChamber%5D) 4 [Tolaria West](https://web.archive.org/web/20080417000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTolaria%5D+%5BWest%5D) 1 [Dark Depths](https://web.archive.org/web/20080417000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDark%5D+%5BDepths%5D) 1 [Tree of Tales](https://web.archive.org/web/20080417000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTree%5D+%5Bof%5D+%5BTales%5D) 1 [Seat of the Synod](https://web.archive.org/web/20080417000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeat%5D+%5Bof%5D+%5Bthe%5D+%5BSynod%5D) 4 [Paradise Mantle](https://web.archive.org/web/20080417000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BParadise%5D+%5BMantle%5D) 1 [Lifespark Spellbomb](https://web.archive.org/web/20080417000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLifespark%5D+%5BSpellbomb%5D) 1 [Viridian Longbow](https://web.archive.org/web/20080417000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BViridian%5D+%5BLongbow%5D) 1 [Altar of Dementia](https://web.archive.org/web/20080417000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAltar%5D+%5Bof%5D+%5BDementia%5D) 1 [Lightning Greaves](https://web.archive.org/web/20080417000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLightning%5D+%5BGreaves%5D) 
-
-61 Cards 
-
-##### 1 (13)
-
-4 [Birds of Paradise](https://web.archive.org/web/20080417000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBirds%5D+%5Bof%5D+%5BParadise%5D) 3 [Llanowar Elves](https://web.archive.org/web/20080417000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLlanowar%5D+%5BElves%5D) 1 [Lifespark Spellbomb](https://web.archive.org/web/20080417000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLifespark%5D+%5BSpellbomb%5D) 1 [Viridian Longbow](https://web.archive.org/web/20080417000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BViridian%5D+%5BLongbow%5D) 4 [Worldly Tutor](https://web.archive.org/web/20080417000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWorldly%5D+%5BTutor%5D) 
-
-##### 2 (6)
-
-4 [Utopia Vow](https://web.archive.org/web/20080417000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUtopia%5D+%5BVow%5D) 1 [Altar of Dementia](https://web.archive.org/web/20080417000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAltar%5D+%5Bof%5D+%5BDementia%5D) 1 [Lightning Greaves](https://web.archive.org/web/20080417000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLightning%5D+%5BGreaves%5D) 
-
-##### 3 (10)
-
-4 [Leech Bonder](https://web.archive.org/web/20080417000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLeech%5D+%5BBonder%5D) 2 [Trinket Mage](https://web.archive.org/web/20080417000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTrinket%5D+%5BMage%5D) 1 [Eternal Witness](https://web.archive.org/web/20080417000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEternal%5D+%5BWitness%5D) 1 [Tidewalker](https://web.archive.org/web/20080417000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTidewalker%5D) 2 [Fabricate](https://web.archive.org/web/20080417000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFabricate%5D) 
-
-##### 4 (4)
-
-4 [Chronozoa](https://web.archive.org/web/20080417000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChronozoa%5D) 
-
-33 Cards 
-
-##### Common (28)
-
-7 [Forest](https://web.archive.org/web/20080417000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 6 [Island](https://web.archive.org/web/20080417000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 4 [Simic Growth Chamber](https://web.archive.org/web/20080417000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSimic%5D+%5BGrowth%5D+%5BChamber%5D) 1 [Tree of Tales](https://web.archive.org/web/20080417000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTree%5D+%5Bof%5D+%5BTales%5D) 1 [Seat of the Synod](https://web.archive.org/web/20080417000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeat%5D+%5Bof%5D+%5Bthe%5D+%5BSynod%5D) 3 [Llanowar Elves](https://web.archive.org/web/20080417000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLlanowar%5D+%5BElves%5D) 1 [Lifespark Spellbomb](https://web.archive.org/web/20080417000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLifespark%5D+%5BSpellbomb%5D) 1 [Viridian Longbow](https://web.archive.org/web/20080417000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BViridian%5D+%5BLongbow%5D) 4 [Utopia Vow](https://web.archive.org/web/20080417000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUtopia%5D+%5BVow%5D) 
-
-##### Uncommon (23)
-
-4 [Tolaria West](https://web.archive.org/web/20080417000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTolaria%5D+%5BWest%5D) 4 [Leech Bonder](https://web.archive.org/web/20080417000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLeech%5D+%5BBonder%5D) 2 [Trinket Mage](https://web.archive.org/web/20080417000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTrinket%5D+%5BMage%5D) 1 [Eternal Witness](https://web.archive.org/web/20080417000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEternal%5D+%5BWitness%5D) 1 [Tidewalker](https://web.archive.org/web/20080417000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTidewalker%5D) 4 [Paradise Mantle](https://web.archive.org/web/20080417000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BParadise%5D+%5BMantle%5D) 4 [Worldly Tutor](https://web.archive.org/web/20080417000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWorldly%5D+%5BTutor%5D) 1 [Lightning Greaves](https://web.archive.org/web/20080417000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLightning%5D+%5BGreaves%5D) 2 [Fabricate](https://web.archive.org/web/20080417000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFabricate%5D) 
-
-##### Rare (10)
-
-1 [Dark Depths](https://web.archive.org/web/20080417000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDark%5D+%5BDepths%5D) 4 [Birds of Paradise](https://web.archive.org/web/20080417000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBirds%5D+%5Bof%5D+%5BParadise%5D) 4 [Chronozoa](https://web.archive.org/web/20080417000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChronozoa%5D) 1 [Altar of Dementia](https://web.archive.org/web/20080417000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAltar%5D+%5Bof%5D+%5BDementia%5D) 
-
-61 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-
-[Deal Another Hand](https://web.archive.org/web/20080417000000/http://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Utopia+Vow)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Paradise+Mantle)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Paradise+Mantle)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Chronozoa)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Simic+Growth+Chamber)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Birds+of+Paradise)
+<section class="archive-deck" data-deck id="robbin_leech">
+<h2>Robbin’ Leech</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (61)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (19)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBirds%5D+%5Bof%5D+%5BParadise%5D">Birds of Paradise</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLeech%5D+%5BBonder%5D">Leech Bonder</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLlanowar%5D+%5BElves%5D">Llanowar Elves</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTrinket%5D+%5BMage%5D">Trinket Mage</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEternal%5D+%5BWitness%5D">Eternal Witness</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTidewalker%5D">Tidewalker</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChronozoa%5D">Chronozoa</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (2)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFabricate%5D">Fabricate</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWorldly%5D+%5BTutor%5D">Worldly Tutor</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (10)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTree%5D+%5Bof%5D+%5BTales%5D">Tree of Tales</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeat%5D+%5Bof%5D+%5Bthe%5D+%5BSynod%5D">Seat of the Synod</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BParadise%5D+%5BMantle%5D">Paradise Mantle</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLifespark%5D+%5BSpellbomb%5D">Lifespark Spellbomb</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BViridian%5D+%5BLongbow%5D">Viridian Longbow</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAltar%5D+%5Bof%5D+%5BDementia%5D">Altar of Dementia</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLightning%5D+%5BGreaves%5D">Lightning Greaves</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUtopia%5D+%5BVow%5D">Utopia Vow</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (22)</h4>
+<ul>
+<li data-quantity="7"><span class="archive-deck-quantity">7</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D">Forest</a></li>
+<li data-quantity="6"><span class="archive-deck-quantity">6</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D">Island</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSimic%5D+%5BGrowth%5D+%5BChamber%5D">Simic Growth Chamber</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTolaria%5D+%5BWest%5D">Tolaria West</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDark%5D+%5BDepths%5D">Dark Depths</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 Next week, when the entire set has been spoiled, we'll dip (nay, dive) right into *Shadowmoor*. I always like hearing from readers, even if I'm not always able to reply, so if you have some fun *Shadowmoor* combos you want to share, or you stumble across some wacky interaction at the [Prerelease](https://web.archive.org/web/20080417000000/http://archive.wizards.com/Magic/Magazine/Article.aspx?x=mtgcom/events/prereleases), feel free to share it with me by clicking the link at the bottom of the page. I'll do what I can to work the best of them into House of Cards in the coming weeks.
 

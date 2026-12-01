@@ -76,115 +76,82 @@ Given that his rounds were pretty universally over with plenty of time to spare,
 
 First, the deck:
 
-#### Paul Rietzl's Boros
-
-##### 
-
- ![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (16)
-
-1 [Knight of Obligation](https://web.archive.org/web/20130214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKnight%5D+%5Bof%5D+%5BObligation%5D) 1 [Boros Elite](https://web.archive.org/web/20130214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBoros%5D+%5BElite%5D) 1 [Court Street Denizen](https://web.archive.org/web/20130214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCourt%5D+%5BStreet%5D+%5BDenizen%5D) 1 [Daring Skyjek](https://web.archive.org/web/20130214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDaring%5D+%5BSkyjek%5D) 1 [Nav Squad Commandos](https://web.archive.org/web/20130214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNav%5D+%5BSquad%5D+%5BCommandos%5D) 2 [Bomber Corps](https://web.archive.org/web/20130214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBomber%5D+%5BCorps%5D) 1 [Foundry Street Denizen](https://web.archive.org/web/20130214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFoundry%5D+%5BStreet%5D+%5BDenizen%5D) 1 [Hellraiser Goblin](https://web.archive.org/web/20130214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHellraiser%5D+%5BGoblin%5D) 1 [Fortress Cyclops](https://web.archive.org/web/20130214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFortress%5D+%5BCyclops%5D) 1 [Foundry Champion](https://web.archive.org/web/20130214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFoundry%5D+%5BChampion%5D) 3 [Skyknight Legionnaire](https://web.archive.org/web/20130214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkyknight%5D+%5BLegionnaire%5D) 1 [Truefire Paladin](https://web.archive.org/web/20130214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTruefire%5D+%5BPaladin%5D) 1 [Wojek Halberdiers](https://web.archive.org/web/20130214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWojek%5D+%5BHalberdiers%5D) 
-
-##### Sorcery (4)
-
-1 [Angelic Edict](https://web.archive.org/web/20130214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAngelic%5D+%5BEdict%5D) 2 [Act of Treason](https://web.archive.org/web/20130214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAct%5D+%5Bof%5D+%5BTreason%5D) 1 [Mugging](https://web.archive.org/web/20130214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMugging%5D) 
-
-##### Instant (2)
-
-1 [Aerial Maneuver](https://web.archive.org/web/20130214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAerial%5D+%5BManeuver%5D) 1 [Beckon Apparition](https://web.archive.org/web/20130214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBeckon%5D+%5BApparition%5D) 
-
-##### Enchantment (1)
-
-1 [Holy Mantle](https://web.archive.org/web/20130214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHoly%5D+%5BMantle%5D) 
-
-##### Land (17)
-
-8 [Mountain](https://web.archive.org/web/20130214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 9 [Plains](https://web.archive.org/web/20130214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 
-
-40 Cards 
-
-##### Sideboard (19)
-
-1 [Gruul Guildgate](https://web.archive.org/web/20130214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGruul%5D+%5BGuildgate%5D) 1 [Illusionist's Bracers](https://web.archive.org/web/20130214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIllusionist%5D+%5BBracers%5D) 3 [Riot Gear](https://web.archive.org/web/20130214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRiot%5D+%5BGear%5D) 1 [Skyblinder Staff](https://web.archive.org/web/20130214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkyblinder%5D+%5BStaff%5D) 2 [Dutiful Thrull](https://web.archive.org/web/20130214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDutiful%5D+%5BThrull%5D) 3 [Guildscorn Ward](https://web.archive.org/web/20130214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGuildscorn%5D+%5BWard%5D) 1 [Shielded Passage](https://web.archive.org/web/20130214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShielded%5D+%5BPassage%5D) 2 [Zarichi Tiger](https://web.archive.org/web/20130214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BZarichi%5D+%5BTiger%5D) 1 [Skygames](https://web.archive.org/web/20130214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkygames%5D) 1 [Way of the Thief](https://web.archive.org/web/20130214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWay%5D+%5Bof%5D+%5Bthe%5D+%5BThief%5D) 1 [Furious Resistance](https://web.archive.org/web/20130214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFurious%5D+%5BResistance%5D) 1 [Bioshift](https://web.archive.org/web/20130214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBioshift%5D) 1 [Shattering Blow](https://web.archive.org/web/20130214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShattering%5D+%5BBlow%5D) 
-
-##### White (16)
-
-1 [Knight of Obligation](https://web.archive.org/web/20130214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKnight%5D+%5Bof%5D+%5BObligation%5D) 1 [Boros Elite](https://web.archive.org/web/20130214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBoros%5D+%5BElite%5D) 1 [Court Street Denizen](https://web.archive.org/web/20130214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCourt%5D+%5BStreet%5D+%5BDenizen%5D) 1 [Daring Skyjek](https://web.archive.org/web/20130214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDaring%5D+%5BSkyjek%5D) 1 [Nav Squad Commandos](https://web.archive.org/web/20130214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNav%5D+%5BSquad%5D+%5BCommandos%5D) 1 [Aerial Maneuver](https://web.archive.org/web/20130214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAerial%5D+%5BManeuver%5D) 1 [Angelic Edict](https://web.archive.org/web/20130214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAngelic%5D+%5BEdict%5D) 1 [Holy Mantle](https://web.archive.org/web/20130214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHoly%5D+%5BMantle%5D) 2 [Dutiful Thrull](https://web.archive.org/web/20130214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDutiful%5D+%5BThrull%5D) 3 [Guildscorn Ward](https://web.archive.org/web/20130214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGuildscorn%5D+%5BWard%5D) 1 [Shielded Passage](https://web.archive.org/web/20130214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShielded%5D+%5BPassage%5D) 2 [Zarichi Tiger](https://web.archive.org/web/20130214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BZarichi%5D+%5BTiger%5D) 
-
-##### Blue (2)
-
-1 [Skygames](https://web.archive.org/web/20130214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkygames%5D) 1 [Way of the Thief](https://web.archive.org/web/20130214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWay%5D+%5Bof%5D+%5Bthe%5D+%5BThief%5D) 
-
-##### Red (8)
-
-2 [Bomber Corps](https://web.archive.org/web/20130214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBomber%5D+%5BCorps%5D) 1 [Foundry Street Denizen](https://web.archive.org/web/20130214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFoundry%5D+%5BStreet%5D+%5BDenizen%5D) 1 [Hellraiser Goblin](https://web.archive.org/web/20130214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHellraiser%5D+%5BGoblin%5D) 2 [Act of Treason](https://web.archive.org/web/20130214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAct%5D+%5Bof%5D+%5BTreason%5D) 1 [Mugging](https://web.archive.org/web/20130214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMugging%5D) 1 [Furious Resistance](https://web.archive.org/web/20130214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFurious%5D+%5BResistance%5D) 
-
-##### Multi colored (10)
-
-1 [Fortress Cyclops](https://web.archive.org/web/20130214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFortress%5D+%5BCyclops%5D) 1 [Foundry Champion](https://web.archive.org/web/20130214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFoundry%5D+%5BChampion%5D) 3 [Skyknight Legionnaire](https://web.archive.org/web/20130214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkyknight%5D+%5BLegionnaire%5D) 1 [Truefire Paladin](https://web.archive.org/web/20130214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTruefire%5D+%5BPaladin%5D) 1 [Wojek Halberdiers](https://web.archive.org/web/20130214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWojek%5D+%5BHalberdiers%5D) 1 [Beckon Apparition](https://web.archive.org/web/20130214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBeckon%5D+%5BApparition%5D) 1 [Bioshift](https://web.archive.org/web/20130214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBioshift%5D) 1 [Shattering Blow](https://web.archive.org/web/20130214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShattering%5D+%5BBlow%5D) 
-
-##### Colorless (23)
-
-8 [Mountain](https://web.archive.org/web/20130214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 9 [Plains](https://web.archive.org/web/20130214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 1 [Gruul Guildgate](https://web.archive.org/web/20130214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGruul%5D+%5BGuildgate%5D) 1 [Illusionist's Bracers](https://web.archive.org/web/20130214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIllusionist%5D+%5BBracers%5D) 3 [Riot Gear](https://web.archive.org/web/20130214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRiot%5D+%5BGear%5D) 1 [Skyblinder Staff](https://web.archive.org/web/20130214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkyblinder%5D+%5BStaff%5D) 
-
-59 Cards 
-
-##### 1 (13)
-
-1 [Boros Elite](https://web.archive.org/web/20130214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBoros%5D+%5BElite%5D) 1 [Foundry Street Denizen](https://web.archive.org/web/20130214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFoundry%5D+%5BStreet%5D+%5BDenizen%5D) 1 [Mugging](https://web.archive.org/web/20130214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMugging%5D) 1 [Beckon Apparition](https://web.archive.org/web/20130214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBeckon%5D+%5BApparition%5D) 1 [Skyblinder Staff](https://web.archive.org/web/20130214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkyblinder%5D+%5BStaff%5D) 2 [Dutiful Thrull](https://web.archive.org/web/20130214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDutiful%5D+%5BThrull%5D) 3 [Guildscorn Ward](https://web.archive.org/web/20130214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGuildscorn%5D+%5BWard%5D) 1 [Shielded Passage](https://web.archive.org/web/20130214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShielded%5D+%5BPassage%5D) 1 [Furious Resistance](https://web.archive.org/web/20130214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFurious%5D+%5BResistance%5D) 1 [Bioshift](https://web.archive.org/web/20130214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBioshift%5D) 
-
-##### 2 (12)
-
-1 [Daring Skyjek](https://web.archive.org/web/20130214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDaring%5D+%5BSkyjek%5D) 2 [Bomber Corps](https://web.archive.org/web/20130214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBomber%5D+%5BCorps%5D) 1 [Truefire Paladin](https://web.archive.org/web/20130214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTruefire%5D+%5BPaladin%5D) 1 [Wojek Halberdiers](https://web.archive.org/web/20130214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWojek%5D+%5BHalberdiers%5D) 1 [Aerial Maneuver](https://web.archive.org/web/20130214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAerial%5D+%5BManeuver%5D) 1 [Illusionist's Bracers](https://web.archive.org/web/20130214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIllusionist%5D+%5BBracers%5D) 3 [Riot Gear](https://web.archive.org/web/20130214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRiot%5D+%5BGear%5D) 1 [Skygames](https://web.archive.org/web/20130214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkygames%5D) 1 [Shattering Blow](https://web.archive.org/web/20130214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShattering%5D+%5BBlow%5D) 
-
-##### 3 (7)
-
-1 [Court Street Denizen](https://web.archive.org/web/20130214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCourt%5D+%5BStreet%5D+%5BDenizen%5D) 1 [Hellraiser Goblin](https://web.archive.org/web/20130214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHellraiser%5D+%5BGoblin%5D) 3 [Skyknight Legionnaire](https://web.archive.org/web/20130214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkyknight%5D+%5BLegionnaire%5D) 2 [Act of Treason](https://web.archive.org/web/20130214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAct%5D+%5Bof%5D+%5BTreason%5D) 
-
-##### 4 (5)
-
-1 [Knight of Obligation](https://web.archive.org/web/20130214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKnight%5D+%5Bof%5D+%5BObligation%5D) 1 [Holy Mantle](https://web.archive.org/web/20130214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHoly%5D+%5BMantle%5D) 2 [Zarichi Tiger](https://web.archive.org/web/20130214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BZarichi%5D+%5BTiger%5D) 1 [Way of the Thief](https://web.archive.org/web/20130214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWay%5D+%5Bof%5D+%5Bthe%5D+%5BThief%5D) 
-
-##### 5 (3)
-
-1 [Nav Squad Commandos](https://web.archive.org/web/20130214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNav%5D+%5BSquad%5D+%5BCommandos%5D) 1 [Fortress Cyclops](https://web.archive.org/web/20130214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFortress%5D+%5BCyclops%5D) 1 [Angelic Edict](https://web.archive.org/web/20130214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAngelic%5D+%5BEdict%5D) 
-
-##### 6 (1)
-
-1 [Foundry Champion](https://web.archive.org/web/20130214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFoundry%5D+%5BChampion%5D) 
-
-41 Cards 
-
-##### Common (51)
-
-8 [Mountain](https://web.archive.org/web/20130214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 9 [Plains](https://web.archive.org/web/20130214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 1 [Court Street Denizen](https://web.archive.org/web/20130214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCourt%5D+%5BStreet%5D+%5BDenizen%5D) 1 [Daring Skyjek](https://web.archive.org/web/20130214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDaring%5D+%5BSkyjek%5D) 1 [Nav Squad Commandos](https://web.archive.org/web/20130214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNav%5D+%5BSquad%5D+%5BCommandos%5D) 2 [Bomber Corps](https://web.archive.org/web/20130214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBomber%5D+%5BCorps%5D) 1 [Foundry Street Denizen](https://web.archive.org/web/20130214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFoundry%5D+%5BStreet%5D+%5BDenizen%5D) 3 [Skyknight Legionnaire](https://web.archive.org/web/20130214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkyknight%5D+%5BLegionnaire%5D) 1 [Wojek Halberdiers](https://web.archive.org/web/20130214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWojek%5D+%5BHalberdiers%5D) 1 [Aerial Maneuver](https://web.archive.org/web/20130214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAerial%5D+%5BManeuver%5D) 1 [Angelic Edict](https://web.archive.org/web/20130214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAngelic%5D+%5BEdict%5D) 2 [Act of Treason](https://web.archive.org/web/20130214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAct%5D+%5Bof%5D+%5BTreason%5D) 1 [Mugging](https://web.archive.org/web/20130214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMugging%5D) 1 [Beckon Apparition](https://web.archive.org/web/20130214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBeckon%5D+%5BApparition%5D) 1 [Gruul Guildgate](https://web.archive.org/web/20130214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGruul%5D+%5BGuildgate%5D) 3 [Riot Gear](https://web.archive.org/web/20130214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRiot%5D+%5BGear%5D) 1 [Skyblinder Staff](https://web.archive.org/web/20130214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkyblinder%5D+%5BStaff%5D) 2 [Dutiful Thrull](https://web.archive.org/web/20130214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDutiful%5D+%5BThrull%5D) 3 [Guildscorn Ward](https://web.archive.org/web/20130214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGuildscorn%5D+%5BWard%5D) 1 [Shielded Passage](https://web.archive.org/web/20130214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShielded%5D+%5BPassage%5D) 2 [Zarichi Tiger](https://web.archive.org/web/20130214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BZarichi%5D+%5BTiger%5D) 1 [Skygames](https://web.archive.org/web/20130214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkygames%5D) 1 [Way of the Thief](https://web.archive.org/web/20130214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWay%5D+%5Bof%5D+%5Bthe%5D+%5BThief%5D) 1 [Furious Resistance](https://web.archive.org/web/20130214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFurious%5D+%5BResistance%5D) 1 [Bioshift](https://web.archive.org/web/20130214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBioshift%5D) 1 [Shattering Blow](https://web.archive.org/web/20130214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShattering%5D+%5BBlow%5D) 
-
-##### Uncommon (6)
-
-1 [Knight of Obligation](https://web.archive.org/web/20130214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKnight%5D+%5Bof%5D+%5BObligation%5D) 1 [Boros Elite](https://web.archive.org/web/20130214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBoros%5D+%5BElite%5D) 1 [Hellraiser Goblin](https://web.archive.org/web/20130214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHellraiser%5D+%5BGoblin%5D) 1 [Fortress Cyclops](https://web.archive.org/web/20130214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFortress%5D+%5BCyclops%5D) 1 [Truefire Paladin](https://web.archive.org/web/20130214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTruefire%5D+%5BPaladin%5D) 1 [Holy Mantle](https://web.archive.org/web/20130214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHoly%5D+%5BMantle%5D) 
-
-##### Rare (2)
-
-1 [Foundry Champion](https://web.archive.org/web/20130214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFoundry%5D+%5BChampion%5D) 1 [Illusionist's Bracers](https://web.archive.org/web/20130214000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIllusionist%5D+%5BBracers%5D) 
-
-59 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-
-[Deal Another Hand](https://web.archive.org/web/20130214000000/http://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Angelic+Edict)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Plains)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Plains)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Daring+Skyjek)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Skyknight+Legionnaire)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Nav+Squad+Commandos)
+<section class="archive-deck" data-deck id="paul_rietzls_boros">
+<h2>Paul Rietzl's Boros</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (40)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (16)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKnight%5D+%5Bof%5D+%5BObligation%5D">Knight of Obligation</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBoros%5D+%5BElite%5D">Boros Elite</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCourt%5D+%5BStreet%5D+%5BDenizen%5D">Court Street Denizen</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDaring%5D+%5BSkyjek%5D">Daring Skyjek</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNav%5D+%5BSquad%5D+%5BCommandos%5D">Nav Squad Commandos</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBomber%5D+%5BCorps%5D">Bomber Corps</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFoundry%5D+%5BStreet%5D+%5BDenizen%5D">Foundry Street Denizen</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHellraiser%5D+%5BGoblin%5D">Hellraiser Goblin</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFortress%5D+%5BCyclops%5D">Fortress Cyclops</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFoundry%5D+%5BChampion%5D">Foundry Champion</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkyknight%5D+%5BLegionnaire%5D">Skyknight Legionnaire</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTruefire%5D+%5BPaladin%5D">Truefire Paladin</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWojek%5D+%5BHalberdiers%5D">Wojek Halberdiers</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (4)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAngelic%5D+%5BEdict%5D">Angelic Edict</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAct%5D+%5Bof%5D+%5BTreason%5D">Act of Treason</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMugging%5D">Mugging</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (2)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAerial%5D+%5BManeuver%5D">Aerial Maneuver</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBeckon%5D+%5BApparition%5D">Beckon Apparition</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (1)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHoly%5D+%5BMantle%5D">Holy Mantle</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (17)</h4>
+<ul>
+<li data-quantity="8"><span class="archive-deck-quantity">8</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D">Mountain</a></li>
+<li data-quantity="9"><span class="archive-deck-quantity">9</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D">Plains</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (19)</h3>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGruul%5D+%5BGuildgate%5D">Gruul Guildgate</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIllusionist%5D+%5BBracers%5D">Illusionist's Bracers</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRiot%5D+%5BGear%5D">Riot Gear</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkyblinder%5D+%5BStaff%5D">Skyblinder Staff</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDutiful%5D+%5BThrull%5D">Dutiful Thrull</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGuildscorn%5D+%5BWard%5D">Guildscorn Ward</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShielded%5D+%5BPassage%5D">Shielded Passage</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BZarichi%5D+%5BTiger%5D">Zarichi Tiger</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkygames%5D">Skygames</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWay%5D+%5Bof%5D+%5Bthe%5D+%5BThief%5D">Way of the Thief</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFurious%5D+%5BResistance%5D">Furious Resistance</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBioshift%5D">Bioshift</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShattering%5D+%5BBlow%5D">Shattering Blow</a></li>
+</ul>
+</div>
+</div>
+</div>
+</section>
 
 The plan, as it were, was to force Boros right from the get-go, a plan Rietzl cultivated over about twenty-five practice drafts...about twenty-three of which were Boros.
 

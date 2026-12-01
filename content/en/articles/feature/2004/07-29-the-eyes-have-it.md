@@ -83,89 +83,49 @@ The deck isn't monodimensional. It has some back-up plans. If your opponent wise
 
 The other plan is to use the annoying little Robo-Roach itself, [Myr Servitor](https://web.archive.org/web/20040729000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Myr+Servitor), which is a natural combo with [Artificer's Intuition](https://web.archive.org/web/20040729000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Artificer%27s+Intuition). It's always great to pitch a Servitor to fetch something up with the Intuition. Of course, the best thing to fetch is usually another Servitor. Which fetches the third. Which fetches the fourth. Play the fourth one, the other three will pop back out of the graveyard during your next upkeep, and you've thinned your deck while creating either a reasonable attacking force or a ridiculous blocking force. I did this while playing the deck on ***Magic** Online*, and I got criticized by some guy watching the game (not even my opponent!) for being unoriginal since apparently everyone and his horse is playing the Servitor + Intuition combo. Me. Unoriginal. The ultra-irony of this ironic comment is that I *was* being unoriginal since this is Alexis's deck. Even though I hadn't seen any other Servitors in the dozen games I played that night, I can easily believe it's a popular combo—so I switched into steal-all-relevant-permanents-with-[Avarice Totem](https://web.archive.org/web/20040729000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Avarice+Totem) mode. Hey, that's the more fun thing to do anyway.
 
-#### Batting Avarice
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (8)
-
-4 [Myr Servitor](https://web.archive.org/web/20040729000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMyr%5D+%5BServitor%5D) 4 [Trinket Mage](https://web.archive.org/web/20040729000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTrinket%5D+%5BMage%5D) 
-
-##### Artifact (24)
-
-4 [Avarice Totem](https://web.archive.org/web/20040729000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAvarice%5D+%5BTotem%5D) 4 [Chimeric Coils](https://web.archive.org/web/20040729000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChimeric%5D+%5BCoils%5D) 4 [Conjurer's Bauble](https://web.archive.org/web/20040729000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BConjurer%5D+%5BBauble%5D) 4 [Tel-Jilad Stylus](https://web.archive.org/web/20040729000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTel-Jilad%5D+%5BStylus%5D) 4 [Ur-Golem's Eye](https://web.archive.org/web/20040729000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUr-Golem%5D+%5BEye%5D) 4 [Wayfarer's Bauble](https://web.archive.org/web/20040729000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWayfarer%5D+%5BBauble%5D) 
-
-##### Enchantment (4)
-
-4 [Artificer's Intuition](https://web.archive.org/web/20040729000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArtificer%5D+%5BIntuition%5D) 
-
-##### Land (24)
-
-12 [Island](https://web.archive.org/web/20040729000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 4 [Cloudpost](https://web.archive.org/web/20040729000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCloudpost%5D) 4 [Darksteel Citadel](https://web.archive.org/web/20040729000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDarksteel%5D+%5BCitadel%5D) 4 [Seat of the Synod](https://web.archive.org/web/20040729000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeat%5D+%5Bof%5D+%5Bthe%5D+%5BSynod%5D) 
-
-60 Cards 
-
-##### Blue (8)
-
-4 [Trinket Mage](https://web.archive.org/web/20040729000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTrinket%5D+%5BMage%5D) 4 [Artificer's Intuition](https://web.archive.org/web/20040729000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArtificer%5D+%5BIntuition%5D) 
-
-##### Colorless (52)
-
-12 [Island](https://web.archive.org/web/20040729000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 4 [Cloudpost](https://web.archive.org/web/20040729000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCloudpost%5D) 4 [Darksteel Citadel](https://web.archive.org/web/20040729000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDarksteel%5D+%5BCitadel%5D) 4 [Seat of the Synod](https://web.archive.org/web/20040729000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeat%5D+%5Bof%5D+%5Bthe%5D+%5BSynod%5D) 4 [Myr Servitor](https://web.archive.org/web/20040729000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMyr%5D+%5BServitor%5D) 4 [Avarice Totem](https://web.archive.org/web/20040729000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAvarice%5D+%5BTotem%5D) 4 [Chimeric Coils](https://web.archive.org/web/20040729000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChimeric%5D+%5BCoils%5D) 4 [Conjurer's Bauble](https://web.archive.org/web/20040729000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BConjurer%5D+%5BBauble%5D) 4 [Tel-Jilad Stylus](https://web.archive.org/web/20040729000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTel-Jilad%5D+%5BStylus%5D) 4 [Ur-Golem's Eye](https://web.archive.org/web/20040729000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUr-Golem%5D+%5BEye%5D) 4 [Wayfarer's Bauble](https://web.archive.org/web/20040729000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWayfarer%5D+%5BBauble%5D) 
-
-60 Cards 
-
-##### 1 (24)
-
-4 [Myr Servitor](https://web.archive.org/web/20040729000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMyr%5D+%5BServitor%5D) 4 [Avarice Totem](https://web.archive.org/web/20040729000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAvarice%5D+%5BTotem%5D) 4 [Chimeric Coils](https://web.archive.org/web/20040729000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChimeric%5D+%5BCoils%5D) 4 [Conjurer's Bauble](https://web.archive.org/web/20040729000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BConjurer%5D+%5BBauble%5D) 4 [Tel-Jilad Stylus](https://web.archive.org/web/20040729000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTel-Jilad%5D+%5BStylus%5D) 4 [Wayfarer's Bauble](https://web.archive.org/web/20040729000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWayfarer%5D+%5BBauble%5D) 
-
-##### 2 (4)
-
-4 [Artificer's Intuition](https://web.archive.org/web/20040729000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArtificer%5D+%5BIntuition%5D) 
-
-##### 3 (4)
-
-4 [Trinket Mage](https://web.archive.org/web/20040729000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTrinket%5D+%5BMage%5D) 
-
-##### 4 (4)
-
-4 [Ur-Golem's Eye](https://web.archive.org/web/20040729000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUr-Golem%5D+%5BEye%5D) 
-
-36 Cards 
-
-##### Common (36)
-
-12 [Island](https://web.archive.org/web/20040729000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 4 [Cloudpost](https://web.archive.org/web/20040729000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCloudpost%5D) 4 [Seat of the Synod](https://web.archive.org/web/20040729000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeat%5D+%5Bof%5D+%5Bthe%5D+%5BSynod%5D) 4 [Myr Servitor](https://web.archive.org/web/20040729000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMyr%5D+%5BServitor%5D) 4 [Trinket Mage](https://web.archive.org/web/20040729000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTrinket%5D+%5BMage%5D) 4 [Conjurer's Bauble](https://web.archive.org/web/20040729000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BConjurer%5D+%5BBauble%5D) 4 [Wayfarer's Bauble](https://web.archive.org/web/20040729000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWayfarer%5D+%5BBauble%5D) 
-
-##### Uncommon (20)
-
-4 [Darksteel Citadel](https://web.archive.org/web/20040729000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDarksteel%5D+%5BCitadel%5D) 4 [Avarice Totem](https://web.archive.org/web/20040729000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAvarice%5D+%5BTotem%5D) 4 [Chimeric Coils](https://web.archive.org/web/20040729000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChimeric%5D+%5BCoils%5D) 4 [Tel-Jilad Stylus](https://web.archive.org/web/20040729000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTel-Jilad%5D+%5BStylus%5D) 4 [Ur-Golem's Eye](https://web.archive.org/web/20040729000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUr-Golem%5D+%5BEye%5D) 
-
-##### Rare (4)
-
-4 [Artificer's Intuition](https://web.archive.org/web/20040729000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArtificer%5D+%5BIntuition%5D) 
-
-60 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-
-[Deal Another Hand](https://web.archive.org/web/20040729000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Conjurer%27s+Bauble)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Trinket+Mage)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Darksteel+Citadel)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Cloudpost)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Wayfarer%27s+Bauble)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Chimeric+Coils)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Trinket+Mage)
-
-a:13:{i:0;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"12";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Island";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Cloudpost";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Darksteel Citadel";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Seat of the Synod";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Myr Servitor";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Trinket Mage";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:21:"Artificer's Intuition";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Avarice Totem";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Chimeric Coils";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Conjurer's Bauble";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Tel-Jilad Stylus";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Ur-Golem's Eye";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Wayfarer's Bauble";s:22:"field\_card\_image\_front";a:0:{}}}} 
+<section class="archive-deck" data-deck id="batting_avarice">
+<h2>Batting Avarice</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (8)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMyr%5D+%5BServitor%5D">Myr Servitor</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTrinket%5D+%5BMage%5D">Trinket Mage</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (24)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAvarice%5D+%5BTotem%5D">Avarice Totem</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChimeric%5D+%5BCoils%5D">Chimeric Coils</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BConjurer%5D+%5BBauble%5D">Conjurer's Bauble</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTel-Jilad%5D+%5BStylus%5D">Tel-Jilad Stylus</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUr-Golem%5D+%5BEye%5D">Ur-Golem's Eye</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWayfarer%5D+%5BBauble%5D">Wayfarer's Bauble</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArtificer%5D+%5BIntuition%5D">Artificer's Intuition</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (24)</h4>
+<ul>
+<li data-quantity="12"><span class="archive-deck-quantity">12</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D">Island</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCloudpost%5D">Cloudpost</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDarksteel%5D+%5BCitadel%5D">Darksteel Citadel</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeat%5D+%5Bof%5D+%5Bthe%5D+%5BSynod%5D">Seat of the Synod</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 If your cog-joggers never show up, [Avarice Totem](https://web.archive.org/web/20040729000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Avarice+Totem) can play the cat burglar all by itself… if you have 10 mana free. Pay ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless5.gif) and activate the Totem targeting your own worst permanent. Before that resolves, pay another ![](https://magic.wizards.com/sites/all/modules/custom/wiz_autocard/wiz_manacost/manasymbols/colorless5.gif) and activate the Totem targeting your opponent's best permanent. The Totem and your opponent's goodie will swap. Then *your opponent's* Totem and your awful permanent will swap. (Note that if your opponent has enough mana open, he can derail your plans while he's got the Totem by activating it himself.) You've got the good thing, your opponent's got the bad thing, and you still have the Totem ready to go again. But how—*how?*—to generate 10 mana in a single turn? Oh, if only there were some sort of mana-generating Eye… perhaps from an Ur-Golem… 
 
@@ -179,97 +139,55 @@ But that's not the combo. The combo is [Emblazoned Golem](https://web.archive.or
 
   
 
-#### Heavy Metal
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (23)
-
-4 [Battered Golem](https://web.archive.org/web/20040729000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBattered%5D+%5BGolem%5D) 4 [Bosh, Iron Golem](https://web.archive.org/web/20040729000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBosh,%5D+%5BIron%5D+%5BGolem%5D) 4 [Brass Herald](https://web.archive.org/web/20040729000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrass%5D+%5BHerald%5D) 3 [Composite Golem](https://web.archive.org/web/20040729000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BComposite%5D+%5BGolem%5D) 4 [Emblazoned Golem](https://web.archive.org/web/20040729000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEmblazoned%5D+%5BGolem%5D) 4 [Mycosynth Golem](https://web.archive.org/web/20040729000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMycosynth%5D+%5BGolem%5D) 
-
-##### Sorcery (3)
-
-3 [Fabricate](https://web.archive.org/web/20040729000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFabricate%5D) 
-
-##### Artifact (9)
-
-2 [Skeleton Shard](https://web.archive.org/web/20040729000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkeleton%5D+%5BShard%5D) 2 [Talisman of Dominance](https://web.archive.org/web/20040729000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTalisman%5D+%5Bof%5D+%5BDominance%5D) 3 [Talisman of Indulgence](https://web.archive.org/web/20040729000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTalisman%5D+%5Bof%5D+%5BIndulgence%5D) 2 [Ur-Golem's Eye](https://web.archive.org/web/20040729000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUr-Golem%5D+%5BEye%5D) 
-
-##### Land (25)
-
-2 [Ancient Den](https://web.archive.org/web/20040729000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAncient%5D+%5BDen%5D) 4 [Cloudpost](https://web.archive.org/web/20040729000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCloudpost%5D) 4 [Darksteel Citadel](https://web.archive.org/web/20040729000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDarksteel%5D+%5BCitadel%5D) 4 [Great Furnace](https://web.archive.org/web/20040729000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGreat%5D+%5BFurnace%5D) 1 [Mirrodin's Core](https://web.archive.org/web/20040729000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMirrodin%5D+%5BCore%5D) 4 [Seat of the Synod](https://web.archive.org/web/20040729000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeat%5D+%5Bof%5D+%5Bthe%5D+%5BSynod%5D) 2 [Tree of Tales](https://web.archive.org/web/20040729000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTree%5D+%5Bof%5D+%5BTales%5D) 4 [Vault of Whispers](https://web.archive.org/web/20040729000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVault%5D+%5Bof%5D+%5BWhispers%5D) 
-
-60 Cards 
-
-##### Blue (3)
-
-3 [Fabricate](https://web.archive.org/web/20040729000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFabricate%5D) 
-
-##### Colorless (57)
-
-2 [Ancient Den](https://web.archive.org/web/20040729000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAncient%5D+%5BDen%5D) 4 [Cloudpost](https://web.archive.org/web/20040729000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCloudpost%5D) 4 [Darksteel Citadel](https://web.archive.org/web/20040729000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDarksteel%5D+%5BCitadel%5D) 4 [Great Furnace](https://web.archive.org/web/20040729000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGreat%5D+%5BFurnace%5D) 1 [Mirrodin's Core](https://web.archive.org/web/20040729000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMirrodin%5D+%5BCore%5D) 4 [Seat of the Synod](https://web.archive.org/web/20040729000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeat%5D+%5Bof%5D+%5Bthe%5D+%5BSynod%5D) 2 [Tree of Tales](https://web.archive.org/web/20040729000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTree%5D+%5Bof%5D+%5BTales%5D) 4 [Vault of Whispers](https://web.archive.org/web/20040729000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVault%5D+%5Bof%5D+%5BWhispers%5D) 4 [Battered Golem](https://web.archive.org/web/20040729000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBattered%5D+%5BGolem%5D) 4 [Bosh, Iron Golem](https://web.archive.org/web/20040729000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBosh,%5D+%5BIron%5D+%5BGolem%5D) 4 [Brass Herald](https://web.archive.org/web/20040729000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrass%5D+%5BHerald%5D) 3 [Composite Golem](https://web.archive.org/web/20040729000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BComposite%5D+%5BGolem%5D) 4 [Emblazoned Golem](https://web.archive.org/web/20040729000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEmblazoned%5D+%5BGolem%5D) 4 [Mycosynth Golem](https://web.archive.org/web/20040729000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMycosynth%5D+%5BGolem%5D) 2 [Skeleton Shard](https://web.archive.org/web/20040729000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkeleton%5D+%5BShard%5D) 2 [Talisman of Dominance](https://web.archive.org/web/20040729000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTalisman%5D+%5Bof%5D+%5BDominance%5D) 3 [Talisman of Indulgence](https://web.archive.org/web/20040729000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTalisman%5D+%5Bof%5D+%5BIndulgence%5D) 2 [Ur-Golem's Eye](https://web.archive.org/web/20040729000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUr-Golem%5D+%5BEye%5D) 
-
-60 Cards 
-
-##### 2 (9)
-
-4 [Emblazoned Golem](https://web.archive.org/web/20040729000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEmblazoned%5D+%5BGolem%5D) 2 [Talisman of Dominance](https://web.archive.org/web/20040729000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTalisman%5D+%5Bof%5D+%5BDominance%5D) 3 [Talisman of Indulgence](https://web.archive.org/web/20040729000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTalisman%5D+%5Bof%5D+%5BIndulgence%5D) 
-
-##### 3 (9)
-
-4 [Battered Golem](https://web.archive.org/web/20040729000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBattered%5D+%5BGolem%5D) 3 [Fabricate](https://web.archive.org/web/20040729000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFabricate%5D) 2 [Skeleton Shard](https://web.archive.org/web/20040729000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkeleton%5D+%5BShard%5D) 
-
-##### 4 (2)
-
-2 [Ur-Golem's Eye](https://web.archive.org/web/20040729000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUr-Golem%5D+%5BEye%5D) 
-
-##### 6 (7)
-
-4 [Brass Herald](https://web.archive.org/web/20040729000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrass%5D+%5BHerald%5D) 3 [Composite Golem](https://web.archive.org/web/20040729000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BComposite%5D+%5BGolem%5D) 
-
-##### 8 (4)
-
-4 [Bosh, Iron Golem](https://web.archive.org/web/20040729000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBosh,%5D+%5BIron%5D+%5BGolem%5D) 
-
-##### 11 (4)
-
-4 [Mycosynth Golem](https://web.archive.org/web/20040729000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMycosynth%5D+%5BGolem%5D) 
-
-35 Cards 
-
-##### Common (24)
-
-2 [Ancient Den](https://web.archive.org/web/20040729000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAncient%5D+%5BDen%5D) 4 [Cloudpost](https://web.archive.org/web/20040729000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCloudpost%5D) 4 [Great Furnace](https://web.archive.org/web/20040729000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGreat%5D+%5BFurnace%5D) 4 [Seat of the Synod](https://web.archive.org/web/20040729000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeat%5D+%5Bof%5D+%5Bthe%5D+%5BSynod%5D) 2 [Tree of Tales](https://web.archive.org/web/20040729000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTree%5D+%5Bof%5D+%5BTales%5D) 4 [Vault of Whispers](https://web.archive.org/web/20040729000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVault%5D+%5Bof%5D+%5BWhispers%5D) 4 [Battered Golem](https://web.archive.org/web/20040729000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBattered%5D+%5BGolem%5D) 
-
-##### Uncommon (28)
-
-4 [Darksteel Citadel](https://web.archive.org/web/20040729000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDarksteel%5D+%5BCitadel%5D) 1 [Mirrodin's Core](https://web.archive.org/web/20040729000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMirrodin%5D+%5BCore%5D) 4 [Brass Herald](https://web.archive.org/web/20040729000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrass%5D+%5BHerald%5D) 3 [Composite Golem](https://web.archive.org/web/20040729000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BComposite%5D+%5BGolem%5D) 4 [Emblazoned Golem](https://web.archive.org/web/20040729000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEmblazoned%5D+%5BGolem%5D) 3 [Fabricate](https://web.archive.org/web/20040729000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFabricate%5D) 2 [Skeleton Shard](https://web.archive.org/web/20040729000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkeleton%5D+%5BShard%5D) 2 [Talisman of Dominance](https://web.archive.org/web/20040729000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTalisman%5D+%5Bof%5D+%5BDominance%5D) 3 [Talisman of Indulgence](https://web.archive.org/web/20040729000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTalisman%5D+%5Bof%5D+%5BIndulgence%5D) 2 [Ur-Golem's Eye](https://web.archive.org/web/20040729000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUr-Golem%5D+%5BEye%5D) 
-
-##### Rare (8)
-
-4 [Bosh, Iron Golem](https://web.archive.org/web/20040729000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBosh,%5D+%5BIron%5D+%5BGolem%5D) 4 [Mycosynth Golem](https://web.archive.org/web/20040729000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMycosynth%5D+%5BGolem%5D) 
-
-60 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Ancient+Den)
-
-[Deal Another Hand](https://web.archive.org/web/20040729000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Ur-Golem%27s+Eye)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Brass+Herald)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mycosynth+Golem)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Cloudpost)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Brass+Herald)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Emblazoned+Golem)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Cloudpost)
-
-a:19:{i:0;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Ancient Den";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Cloudpost";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Darksteel Citadel";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Great Furnace";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Mirrodin's Core";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Seat of the Synod";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Tree of Tales";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Vault of Whispers";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Battered Golem";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Bosh, Iron Golem";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Brass Herald";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Composite Golem";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Emblazoned Golem";s:22:"field\_card\_image\_front";a:0:{}}}i:13;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Mycosynth Golem";s:22:"field\_card\_image\_front";a:0:{}}}i:14;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Fabricate";s:22:"field\_card\_image\_front";a:0:{}}}i:15;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Skeleton Shard";s:22:"field\_card\_image\_front";a:0:{}}}i:16;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:21:"Talisman of Dominance";s:22:"field\_card\_image\_front";a:0:{}}}i:17;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:22:"Talisman of Indulgence";s:22:"field\_card\_image\_front";a:0:{}}}i:18;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Ur-Golem's Eye";s:22:"field\_card\_image\_front";a:0:{}}}} 
+<section class="archive-deck" data-deck id="heavy_metal">
+<h2>Heavy Metal</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (23)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBattered%5D+%5BGolem%5D">Battered Golem</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBosh,%5D+%5BIron%5D+%5BGolem%5D">Bosh, Iron Golem</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrass%5D+%5BHerald%5D">Brass Herald</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BComposite%5D+%5BGolem%5D">Composite Golem</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEmblazoned%5D+%5BGolem%5D">Emblazoned Golem</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMycosynth%5D+%5BGolem%5D">Mycosynth Golem</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (3)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFabricate%5D">Fabricate</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (9)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkeleton%5D+%5BShard%5D">Skeleton Shard</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTalisman%5D+%5Bof%5D+%5BDominance%5D">Talisman of Dominance</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTalisman%5D+%5Bof%5D+%5BIndulgence%5D">Talisman of Indulgence</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUr-Golem%5D+%5BEye%5D">Ur-Golem's Eye</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (25)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAncient%5D+%5BDen%5D">Ancient Den</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCloudpost%5D">Cloudpost</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDarksteel%5D+%5BCitadel%5D">Darksteel Citadel</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGreat%5D+%5BFurnace%5D">Great Furnace</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMirrodin%5D+%5BCore%5D">Mirrodin's Core</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeat%5D+%5Bof%5D+%5Bthe%5D+%5BSynod%5D">Seat of the Synod</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTree%5D+%5Bof%5D+%5BTales%5D">Tree of Tales</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVault%5D+%5Bof%5D+%5BWhispers%5D">Vault of Whispers</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 My deck is a little different than Darren's. I lowered the number of [Skeleton Shard](https://web.archive.org/web/20040729000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Skeleton+Shard)s and threw in some [Fabricate](https://web.archive.org/web/20040729000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fabricate)s (and bluified the mana base a little). While playing the deck, I usually wanted to fetch a Golem from my deck, not my graveyard. Also, Darren's deck includes a single [Karn, Silver Golem](https://web.archive.org/web/20040729000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Karn%2C+Silver+Golem) and four copies of [Urza's Incubator](https://web.archive.org/web/20040729000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Urza%27s+Incubator). The Incubator is no doubt fantastic: It reduces the cost of all your Golems by 2, which is huge when you're trying to get that first [Brass Herald](https://web.archive.org/web/20040729000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Brass+Herald) out. After [Mycosynth Golem](https://web.archive.org/web/20040729000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mycosynth+Golem) enters the picture, it reduces the cost of all your Golems by 3 since it's an affinity-helping artifact! Not that that's important, since [Mycosynth Golem](https://web.archive.org/web/20040729000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mycosynth+Golem) will make all of your Golems free anyway. It still helps your [Emblazoned Golem](https://web.archive.org/web/20040729000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Emblazoned+Golem) grow to even more unnatural proportions. However, since Karn and the Incubator were the only cards preventing me from playing the deck on ***Magic** Online*, I replaced them. Karn and a couple of other random Golems became [Composite Golem](https://web.archive.org/web/20040729000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Composite+Golem)s, which can pay Bosh's activation cost if you're tapped out because you just played [Mycosynth Golem](https://web.archive.org/web/20040729000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mycosynth+Golem) and, say, half a dozen other Golems. The [Urza's Incubator](https://web.archive.org/web/20040729000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Urza%27s+Incubator)s became different mana accelerators: a couple of Talismans and a couple of—you know it!—[Ur-Golem's Eye](https://web.archive.org/web/20040729000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ur-Golem%27s+Eye)s. Oooh, how flavorful! Is there nothing that card can't do?
 
@@ -283,109 +201,59 @@ The combo is also strongly helped by self-sacrificing permanents. Normally when 
 
 Does the deck end there? Nah. Over the past few months, the migraine-inducing combo of [Thieves' Auction](https://web.archive.org/web/20040729000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thieves%27+Auction) + [Confusion in the Ranks](https://web.archive.org/web/20040729000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Confusion+in+the+Ranks) has been brought to my attention a few times. (I'm *sure* I saw it in a headache commercial once.) Nathan Lee aka The Feared Avocado, Chris Peterson, and Andrew Who Has No Last Name all put forth the idea in email, while Dragon Bloodthirsty posted it in the message boards for my Phage + [Summoner's Egg](https://web.archive.org/web/20040729000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Summoner%27s+Egg) article. There's no strategic advantage to following up a [Confusion in the Ranks](https://web.archive.org/web/20040729000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Confusion+in+the+Ranks) with a [Thieves' Auction](https://web.archive.org/web/20040729000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thieves%27+Auction)—it just causes bloody chaos. Sounds fun to me!
 
-#### Sick as Thieves
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (11)
-
-2 [Carrion Feeder](https://web.archive.org/web/20040729000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCarrion%5D+%5BFeeder%5D) 3 [Nantuko Husk](https://web.archive.org/web/20040729000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNantuko%5D+%5BHusk%5D) 4 [Phage the Untouchable](https://web.archive.org/web/20040729000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPhage%5D+%5Bthe%5D+%5BUntouchable%5D) 2 [Skirk Prospector](https://web.archive.org/web/20040729000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkirk%5D+%5BProspector%5D) 
-
-##### Sorcery (11)
-
-4 [Diabolic Tutor](https://web.archive.org/web/20040729000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDiabolic%5D+%5BTutor%5D) 3 [Night's Whisper](https://web.archive.org/web/20040729000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNight%5D+%5BWhisper%5D) 4 [Thieves' Auction](https://web.archive.org/web/20040729000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThieves%27%5D+%5BAuction%5D) 
-
-##### Artifact (12)
-
-2 [Nuisance Engine](https://web.archive.org/web/20040729000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNuisance%5D+%5BEngine%5D) 3 [Pyrite Spellbomb](https://web.archive.org/web/20040729000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPyrite%5D+%5BSpellbomb%5D) 4 [Talisman of Indulgence](https://web.archive.org/web/20040729000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTalisman%5D+%5Bof%5D+%5BIndulgence%5D) 3 [Ur-Golem's Eye](https://web.archive.org/web/20040729000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUr-Golem%5D+%5BEye%5D) 
-
-##### Enchantment (2)
-
-2 [Confusion in the Ranks](https://web.archive.org/web/20040729000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BConfusion%5D+%5Bin%5D+%5Bthe%5D+%5BRanks%5D) 
-
-##### Land (24)
-
-7 [Swamp](https://web.archive.org/web/20040729000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 6 [Mountain](https://web.archive.org/web/20040729000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 2 [Bloodstained Mire](https://web.archive.org/web/20040729000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBloodstained%5D+%5BMire%5D) 1 [Shadowblood Ridge](https://web.archive.org/web/20040729000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShadowblood%5D+%5BRidge%5D) 4 [Sulfurous Springs](https://web.archive.org/web/20040729000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSulfurous%5D+%5BSprings%5D) 4 [Urborg Volcano](https://web.archive.org/web/20040729000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUrborg%5D+%5BVolcano%5D) 
-
-60 Cards 
-
-##### Black (16)
-
-2 [Carrion Feeder](https://web.archive.org/web/20040729000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCarrion%5D+%5BFeeder%5D) 3 [Nantuko Husk](https://web.archive.org/web/20040729000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNantuko%5D+%5BHusk%5D) 4 [Phage the Untouchable](https://web.archive.org/web/20040729000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPhage%5D+%5Bthe%5D+%5BUntouchable%5D) 4 [Diabolic Tutor](https://web.archive.org/web/20040729000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDiabolic%5D+%5BTutor%5D) 3 [Night's Whisper](https://web.archive.org/web/20040729000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNight%5D+%5BWhisper%5D) 
-
-##### Red (8)
-
-2 [Skirk Prospector](https://web.archive.org/web/20040729000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkirk%5D+%5BProspector%5D) 2 [Confusion in the Ranks](https://web.archive.org/web/20040729000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BConfusion%5D+%5Bin%5D+%5Bthe%5D+%5BRanks%5D) 4 [Thieves' Auction](https://web.archive.org/web/20040729000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThieves%27%5D+%5BAuction%5D) 
-
-##### Colorless (36)
-
-7 [Swamp](https://web.archive.org/web/20040729000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 6 [Mountain](https://web.archive.org/web/20040729000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 2 [Bloodstained Mire](https://web.archive.org/web/20040729000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBloodstained%5D+%5BMire%5D) 1 [Shadowblood Ridge](https://web.archive.org/web/20040729000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShadowblood%5D+%5BRidge%5D) 4 [Sulfurous Springs](https://web.archive.org/web/20040729000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSulfurous%5D+%5BSprings%5D) 4 [Urborg Volcano](https://web.archive.org/web/20040729000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUrborg%5D+%5BVolcano%5D) 2 [Nuisance Engine](https://web.archive.org/web/20040729000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNuisance%5D+%5BEngine%5D) 3 [Pyrite Spellbomb](https://web.archive.org/web/20040729000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPyrite%5D+%5BSpellbomb%5D) 4 [Talisman of Indulgence](https://web.archive.org/web/20040729000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTalisman%5D+%5Bof%5D+%5BIndulgence%5D) 3 [Ur-Golem's Eye](https://web.archive.org/web/20040729000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUr-Golem%5D+%5BEye%5D) 
-
-60 Cards 
-
-##### 1 (7)
-
-2 [Carrion Feeder](https://web.archive.org/web/20040729000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCarrion%5D+%5BFeeder%5D) 2 [Skirk Prospector](https://web.archive.org/web/20040729000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkirk%5D+%5BProspector%5D) 3 [Pyrite Spellbomb](https://web.archive.org/web/20040729000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPyrite%5D+%5BSpellbomb%5D) 
-
-##### 2 (7)
-
-3 [Night's Whisper](https://web.archive.org/web/20040729000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNight%5D+%5BWhisper%5D) 4 [Talisman of Indulgence](https://web.archive.org/web/20040729000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTalisman%5D+%5Bof%5D+%5BIndulgence%5D) 
-
-##### 3 (5)
-
-3 [Nantuko Husk](https://web.archive.org/web/20040729000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNantuko%5D+%5BHusk%5D) 2 [Nuisance Engine](https://web.archive.org/web/20040729000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNuisance%5D+%5BEngine%5D) 
-
-##### 4 (7)
-
-4 [Diabolic Tutor](https://web.archive.org/web/20040729000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDiabolic%5D+%5BTutor%5D) 3 [Ur-Golem's Eye](https://web.archive.org/web/20040729000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUr-Golem%5D+%5BEye%5D) 
-
-##### 5 (2)
-
-2 [Confusion in the Ranks](https://web.archive.org/web/20040729000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BConfusion%5D+%5Bin%5D+%5Bthe%5D+%5BRanks%5D) 
-
-##### 7 (8)
-
-4 [Phage the Untouchable](https://web.archive.org/web/20040729000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPhage%5D+%5Bthe%5D+%5BUntouchable%5D) 4 [Thieves' Auction](https://web.archive.org/web/20040729000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThieves%27%5D+%5BAuction%5D) 
-
-36 Cards 
-
-##### Common (24)
-
-7 [Swamp](https://web.archive.org/web/20040729000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 6 [Mountain](https://web.archive.org/web/20040729000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 3 [Nantuko Husk](https://web.archive.org/web/20040729000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNantuko%5D+%5BHusk%5D) 2 [Skirk Prospector](https://web.archive.org/web/20040729000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkirk%5D+%5BProspector%5D) 3 [Night's Whisper](https://web.archive.org/web/20040729000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNight%5D+%5BWhisper%5D) 3 [Pyrite Spellbomb](https://web.archive.org/web/20040729000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPyrite%5D+%5BSpellbomb%5D) 
-
-##### Uncommon (19)
-
-4 [Urborg Volcano](https://web.archive.org/web/20040729000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUrborg%5D+%5BVolcano%5D) 2 [Carrion Feeder](https://web.archive.org/web/20040729000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCarrion%5D+%5BFeeder%5D) 4 [Diabolic Tutor](https://web.archive.org/web/20040729000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDiabolic%5D+%5BTutor%5D) 2 [Nuisance Engine](https://web.archive.org/web/20040729000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNuisance%5D+%5BEngine%5D) 4 [Talisman of Indulgence](https://web.archive.org/web/20040729000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTalisman%5D+%5Bof%5D+%5BIndulgence%5D) 3 [Ur-Golem's Eye](https://web.archive.org/web/20040729000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUr-Golem%5D+%5BEye%5D) 
-
-##### Rare (11)
-
-1 [Shadowblood Ridge](https://web.archive.org/web/20040729000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShadowblood%5D+%5BRidge%5D) 4 [Sulfurous Springs](https://web.archive.org/web/20040729000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSulfurous%5D+%5BSprings%5D) 2 [Confusion in the Ranks](https://web.archive.org/web/20040729000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BConfusion%5D+%5Bin%5D+%5Bthe%5D+%5BRanks%5D) 4 [Thieves' Auction](https://web.archive.org/web/20040729000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThieves%27%5D+%5BAuction%5D) 
-
-##### Mythic (6)
-
-2 [Bloodstained Mire](https://web.archive.org/web/20040729000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBloodstained%5D+%5BMire%5D) 4 [Phage the Untouchable](https://web.archive.org/web/20040729000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPhage%5D+%5Bthe%5D+%5BUntouchable%5D) 
-
-60 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-
-[Deal Another Hand](https://web.archive.org/web/20040729000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Talisman+of+Indulgence)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Confusion+in+the+Ranks)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Thieves%27+Auction)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Diabolic+Tutor)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Phage+the+Untouchable)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Nantuko+Husk)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Ur-Golem%27s+Eye)
-
-a:18:{i:0;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"7";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:5:"Swamp";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"6";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Mountain";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Bloodstained Mire";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Shadowblood Ridge";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Sulfurous Springs";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Urborg Volcano";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Carrion Feeder";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Nantuko Husk";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:21:"Phage the Untouchable";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Skirk Prospector";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:22:"Confusion in the Ranks";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Diabolic Tutor";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Night's Whisper";s:22:"field\_card\_image\_front";a:0:{}}}i:13;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Nuisance Engine";s:22:"field\_card\_image\_front";a:0:{}}}i:14;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Pyrite Spellbomb";s:22:"field\_card\_image\_front";a:0:{}}}i:15;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:22:"Talisman of Indulgence";s:22:"field\_card\_image\_front";a:0:{}}}i:16;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Thieves' Auction";s:22:"field\_card\_image\_front";a:0:{}}}i:17;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Ur-Golem's Eye";s:22:"field\_card\_image\_front";a:0:{}}}} 
+<section class="archive-deck" data-deck id="sick_as_thieves">
+<h2>Sick as Thieves</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (11)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCarrion%5D+%5BFeeder%5D">Carrion Feeder</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNantuko%5D+%5BHusk%5D">Nantuko Husk</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPhage%5D+%5Bthe%5D+%5BUntouchable%5D">Phage the Untouchable</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkirk%5D+%5BProspector%5D">Skirk Prospector</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (11)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDiabolic%5D+%5BTutor%5D">Diabolic Tutor</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNight%5D+%5BWhisper%5D">Night's Whisper</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThieves%27%5D+%5BAuction%5D">Thieves' Auction</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (12)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNuisance%5D+%5BEngine%5D">Nuisance Engine</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPyrite%5D+%5BSpellbomb%5D">Pyrite Spellbomb</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTalisman%5D+%5Bof%5D+%5BIndulgence%5D">Talisman of Indulgence</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUr-Golem%5D+%5BEye%5D">Ur-Golem's Eye</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (2)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BConfusion%5D+%5Bin%5D+%5Bthe%5D+%5BRanks%5D">Confusion in the Ranks</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (24)</h4>
+<ul>
+<li data-quantity="7"><span class="archive-deck-quantity">7</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D">Swamp</a></li>
+<li data-quantity="6"><span class="archive-deck-quantity">6</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D">Mountain</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBloodstained%5D+%5BMire%5D">Bloodstained Mire</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShadowblood%5D+%5BRidge%5D">Shadowblood Ridge</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSulfurous%5D+%5BSprings%5D">Sulfurous Springs</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUrborg%5D+%5BVolcano%5D">Urborg Volcano</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 Note that while Phage + Auction is good, and Confusion + Auction is good, Confusion + Phage is *not* a combo. Phage's ability won't trigger when it changes control (only when it comes into play in an unnatural fashion), so all you've done is give your opponent a quick means to kill you.
 

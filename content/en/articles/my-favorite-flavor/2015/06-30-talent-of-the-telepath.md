@@ -81,119 +81,74 @@ As much as I'd dislike having telepathy as a real-world superpower, I really lov
 
 What sort of deck wants to play Talent of the Telepath? Well, the card certainly gets better in multiplayer because you can target whichever opponent is likeliest to have the splashy spell you most want. It also makes sense to have a high ratio of instants and sorceries in your deck so that you can turn on spell mastery. Being able to manipulate the top of your opponent's library is pretty good, too. Here's the list I built, tailored for a casual multiplayer game:
 
-####   Talent of the Telepath
-
-##### 
-
- ![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Planeswalker (1)
-
-1 [Jace, Architect of Thought](https://web.archive.org/web/20150630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJace,%5D+%5BArchitect%5D+%5Bof%5D+%5BThought%5D) 
-
-##### Creature (1)
-
-1 [Jace's Archivist](https://web.archive.org/web/20150630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJace%5D+%5BArchivist%5D) 
-
-##### Sorcery (15)
-
-4 [Talent of the Telepath](https://web.archive.org/web/20150630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTalent%5D+%5Bof%5D+%5Bthe%5D+%5BTelepath%5D) 2 [Blackmail](https://web.archive.org/web/20150630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlackmail%5D) 1 [Bribery](https://web.archive.org/web/20150630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBribery%5D) 1 [Acquire](https://web.archive.org/web/20150630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAcquire%5D) 1 [Reap Intellect](https://web.archive.org/web/20150630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReap%5D+%5BIntellect%5D) 2 [Life's Finale](https://web.archive.org/web/20150630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLife%5D+%5BFinale%5D) 2 [Sealed Fate](https://web.archive.org/web/20150630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSealed%5D+%5BFate%5D) 2 [Painful Memories](https://web.archive.org/web/20150630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPainful%5D+%5BMemories%5D) 
-
-##### Instant (5)
-
-3 [Jace's Ingenuity](https://web.archive.org/web/20150630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJace%5D+%5BIngenuity%5D) 2 [Misinformation](https://web.archive.org/web/20150630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMisinformation%5D) 
-
-##### Artifact (1)
-
-1 [Mindslaver](https://web.archive.org/web/20150630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMindslaver%5D) 
-
-##### Enchantment (13)
-
-4 [Mind Control](https://web.archive.org/web/20150630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMind%5D+%5BControl%5D) 4 [Control Magic](https://web.archive.org/web/20150630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BControl%5D+%5BMagic%5D) 4 [Telepathy](https://web.archive.org/web/20150630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTelepathy%5D) 1 [Precognition](https://web.archive.org/web/20150630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPrecognition%5D) 
-
-##### Land (24)
-
-1 [Academy Ruins](https://web.archive.org/web/20150630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAcademy%5D+%5BRuins%5D) 1 [Watery Grave](https://web.archive.org/web/20150630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWatery%5D+%5BGrave%5D) 2 [Dimir Aqueduct](https://web.archive.org/web/20150630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDimir%5D+%5BAqueduct%5D) 4 [Dimir Guildgate](https://web.archive.org/web/20150630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDimir%5D+%5BGuildgate%5D) 5 [Swamp](https://web.archive.org/web/20150630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 11 [Island](https://web.archive.org/web/20150630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 
-
-60 Cards 
-
-##### Blue (24)
-
-1 [Jace, Architect of Thought](https://web.archive.org/web/20150630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJace,%5D+%5BArchitect%5D+%5Bof%5D+%5BThought%5D) 4 [Mind Control](https://web.archive.org/web/20150630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMind%5D+%5BControl%5D) 4 [Talent of the Telepath](https://web.archive.org/web/20150630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTalent%5D+%5Bof%5D+%5Bthe%5D+%5BTelepath%5D) 4 [Control Magic](https://web.archive.org/web/20150630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BControl%5D+%5BMagic%5D) 4 [Telepathy](https://web.archive.org/web/20150630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTelepathy%5D) 3 [Jace's Ingenuity](https://web.archive.org/web/20150630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJace%5D+%5BIngenuity%5D) 1 [Jace's Archivist](https://web.archive.org/web/20150630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJace%5D+%5BArchivist%5D) 1 [Bribery](https://web.archive.org/web/20150630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBribery%5D) 1 [Acquire](https://web.archive.org/web/20150630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAcquire%5D) 1 [Precognition](https://web.archive.org/web/20150630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPrecognition%5D) 
-
-##### Black (8)
-
-2 [Blackmail](https://web.archive.org/web/20150630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlackmail%5D) 2 [Misinformation](https://web.archive.org/web/20150630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMisinformation%5D) 2 [Life's Finale](https://web.archive.org/web/20150630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLife%5D+%5BFinale%5D) 2 [Painful Memories](https://web.archive.org/web/20150630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPainful%5D+%5BMemories%5D) 
-
-##### Multi colored (3)
-
-1 [Reap Intellect](https://web.archive.org/web/20150630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReap%5D+%5BIntellect%5D) 2 [Sealed Fate](https://web.archive.org/web/20150630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSealed%5D+%5BFate%5D) 
-
-##### Colorless (25)
-
-1 [Mindslaver](https://web.archive.org/web/20150630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMindslaver%5D) 1 [Academy Ruins](https://web.archive.org/web/20150630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAcademy%5D+%5BRuins%5D) 1 [Watery Grave](https://web.archive.org/web/20150630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWatery%5D+%5BGrave%5D) 2 [Dimir Aqueduct](https://web.archive.org/web/20150630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDimir%5D+%5BAqueduct%5D) 4 [Dimir Guildgate](https://web.archive.org/web/20150630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDimir%5D+%5BGuildgate%5D) 5 [Swamp](https://web.archive.org/web/20150630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 11 [Island](https://web.archive.org/web/20150630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 
-
-60 Cards 
-
-##### 1 (8)
-
-4 [Telepathy](https://web.archive.org/web/20150630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTelepathy%5D) 2 [Blackmail](https://web.archive.org/web/20150630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlackmail%5D) 2 [Misinformation](https://web.archive.org/web/20150630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMisinformation%5D) 
-
-##### 2 (4)
-
-2 [Sealed Fate](https://web.archive.org/web/20150630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSealed%5D+%5BFate%5D) 2 [Painful Memories](https://web.archive.org/web/20150630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPainful%5D+%5BMemories%5D) 
-
-##### 3 (1)
-
-1 [Jace's Archivist](https://web.archive.org/web/20150630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJace%5D+%5BArchivist%5D) 
-
-##### 4 (10)
-
-1 [Jace, Architect of Thought](https://web.archive.org/web/20150630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJace,%5D+%5BArchitect%5D+%5Bof%5D+%5BThought%5D) 4 [Talent of the Telepath](https://web.archive.org/web/20150630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTalent%5D+%5Bof%5D+%5Bthe%5D+%5BTelepath%5D) 4 [Control Magic](https://web.archive.org/web/20150630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BControl%5D+%5BMagic%5D) 1 [Reap Intellect](https://web.archive.org/web/20150630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReap%5D+%5BIntellect%5D) 
-
-##### 5 (10)
-
-4 [Mind Control](https://web.archive.org/web/20150630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMind%5D+%5BControl%5D) 3 [Jace's Ingenuity](https://web.archive.org/web/20150630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJace%5D+%5BIngenuity%5D) 1 [Bribery](https://web.archive.org/web/20150630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBribery%5D) 1 [Acquire](https://web.archive.org/web/20150630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAcquire%5D) 1 [Precognition](https://web.archive.org/web/20150630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPrecognition%5D) 
-
-##### 6 (3)
-
-1 [Mindslaver](https://web.archive.org/web/20150630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMindslaver%5D) 2 [Life's Finale](https://web.archive.org/web/20150630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLife%5D+%5BFinale%5D) 
-
-36 Cards 
-
-##### Common (20)
-
-4 [Dimir Guildgate](https://web.archive.org/web/20150630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDimir%5D+%5BGuildgate%5D) 5 [Swamp](https://web.archive.org/web/20150630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 11 [Island](https://web.archive.org/web/20150630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 
-
-##### Uncommon (21)
-
-4 [Mind Control](https://web.archive.org/web/20150630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMind%5D+%5BControl%5D) 4 [Telepathy](https://web.archive.org/web/20150630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTelepathy%5D) 3 [Jace's Ingenuity](https://web.archive.org/web/20150630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJace%5D+%5BIngenuity%5D) 2 [Blackmail](https://web.archive.org/web/20150630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlackmail%5D) 2 [Misinformation](https://web.archive.org/web/20150630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMisinformation%5D) 2 [Sealed Fate](https://web.archive.org/web/20150630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSealed%5D+%5BFate%5D) 2 [Painful Memories](https://web.archive.org/web/20150630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPainful%5D+%5BMemories%5D) 2 [Dimir Aqueduct](https://web.archive.org/web/20150630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDimir%5D+%5BAqueduct%5D) 
-
-##### Rare (16)
-
-4 [Talent of the Telepath](https://web.archive.org/web/20150630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTalent%5D+%5Bof%5D+%5Bthe%5D+%5BTelepath%5D) 4 [Control Magic](https://web.archive.org/web/20150630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BControl%5D+%5BMagic%5D) 1 [Jace's Archivist](https://web.archive.org/web/20150630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJace%5D+%5BArchivist%5D) 1 [Bribery](https://web.archive.org/web/20150630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBribery%5D) 1 [Acquire](https://web.archive.org/web/20150630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAcquire%5D) 1 [Precognition](https://web.archive.org/web/20150630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPrecognition%5D) 2 [Life's Finale](https://web.archive.org/web/20150630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLife%5D+%5BFinale%5D) 1 [Academy Ruins](https://web.archive.org/web/20150630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAcademy%5D+%5BRuins%5D) 1 [Watery Grave](https://web.archive.org/web/20150630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWatery%5D+%5BGrave%5D) 
-
-##### Mythic (3)
-
-1 [Jace, Architect of Thought](https://web.archive.org/web/20150630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJace,%5D+%5BArchitect%5D+%5Bof%5D+%5BThought%5D) 1 [Mindslaver](https://web.archive.org/web/20150630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMindslaver%5D) 1 [Reap Intellect](https://web.archive.org/web/20150630000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReap%5D+%5BIntellect%5D) 
-
-60 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Jace%2C+Architect+of+Thought)
-
-[Deal Another Hand](https://web.archive.org/web/20150630000000/http://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mindslaver)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Telepathy)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Dimir+Guildgate)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mind+Control)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Talent+of+the+Telepath)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
+<section class="archive-deck" data-deck id="_talent_of_the_telepath">
+<h2>Talent of the Telepath</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Planeswalker (1)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJace,%5D+%5BArchitect%5D+%5Bof%5D+%5BThought%5D">Jace, Architect of Thought</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Creature (1)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJace%5D+%5BArchivist%5D">Jace's Archivist</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (15)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTalent%5D+%5Bof%5D+%5Bthe%5D+%5BTelepath%5D">Talent of the Telepath</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlackmail%5D">Blackmail</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBribery%5D">Bribery</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAcquire%5D">Acquire</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReap%5D+%5BIntellect%5D">Reap Intellect</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLife%5D+%5BFinale%5D">Life's Finale</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSealed%5D+%5BFate%5D">Sealed Fate</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPainful%5D+%5BMemories%5D">Painful Memories</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (5)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJace%5D+%5BIngenuity%5D">Jace's Ingenuity</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMisinformation%5D">Misinformation</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (1)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMindslaver%5D">Mindslaver</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (13)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMind%5D+%5BControl%5D">Mind Control</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BControl%5D+%5BMagic%5D">Control Magic</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTelepathy%5D">Telepathy</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPrecognition%5D">Precognition</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (24)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAcademy%5D+%5BRuins%5D">Academy Ruins</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWatery%5D+%5BGrave%5D">Watery Grave</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDimir%5D+%5BAqueduct%5D">Dimir Aqueduct</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDimir%5D+%5BGuildgate%5D">Dimir Guildgate</a></li>
+<li data-quantity="5"><span class="archive-deck-quantity">5</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D">Swamp</a></li>
+<li data-quantity="11"><span class="archive-deck-quantity">11</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D">Island</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 This deck is designed to maximize your ability to fire off a really impactful Talent of the Telepath. [Misinformation](https://web.archive.org/web/20150630000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Misinformation) and [Painful Memories](https://web.archive.org/web/20150630000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Painful+Memories) allow you to manipulate the top of your opponent's library and ensure that there will always be at least one good spell to steal. [Sealed Fate](https://web.archive.org/web/20150630000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Sealed+Fate) gives you the power to control the future, forcing your opponent to draw their worst cards while informing you of what steal-able spells are lurking in their top seven.
 

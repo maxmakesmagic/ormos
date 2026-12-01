@@ -73,108 +73,71 @@ At the [Community Cup](https://web.archive.org/web/20150127070652/http://magic.w
 
 Erin Campbell decided to build her deck around [Athreos, God of Passage](https://web.archive.org/web/20140916000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Athreos%2C+God+of+Passage) and included cards that dealt with worshipping Athreos and other cards related to the Underworld. Erin’s deck focused heavily on *Theros* block and its story. Many cards in the deck regulate the passage to and from the Underworld. While staying flavorful, Erin focused on the constellation theme present among Athreos’s story. This earned her maximum flavor points while maintaining a strong enough deck to win matches against the Wizards team.
 
-#### Erin Campbell’s Athreos Ironroot Chef
-
-##### 
-
-[![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)](https://web.archive.org/web/20140916000000/http://magic.wizards.com/en/decklist/deck-list-d2390b6dec91ce364865782dd4fbc7ae.txt?n=Erin%20Campbell%E2%80%99s%20Athreos%20Ironroot%20Chef)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (28)
-
-2 [Sentry of the Underworld](https://web.archive.org/web/20140916000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sentry]+[of]+[the]+[Underworld]) 4 [Cavern Lampad](https://web.archive.org/web/20140916000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Cavern]+[Lampad]) 4 [Scholar of Athreos](https://web.archive.org/web/20140916000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Scholar]+[of]+[Athreos]) 4 [Spiteful Returned](https://web.archive.org/web/20140916000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Spiteful]+[Returned]) 4 [Grim Guardian](https://web.archive.org/web/20140916000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Grim]+[Guardian]) 2 [Dreadbringer Lampads](https://web.archive.org/web/20140916000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dreadbringer]+[Lampads]) 4 [Athreos, God of Passage](https://web.archive.org/web/20140916000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Athreos,]+[God]+[of]+[Passage]) 4 [Underworld Coinsmith](https://web.archive.org/web/20140916000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Underworld]+[Coinsmith]) 
-
-##### Instant (4)
-
-2 [Hero's Downfall](https://web.archive.org/web/20140916000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Hero]+[Downfall]) 2 [Rescue from the Underworld](https://web.archive.org/web/20140916000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Rescue]+[from]+[the]+[Underworld]) 
-
-##### Enchantment (2)
-
-2 [Spirit Bonds](https://web.archive.org/web/20140916000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Spirit]+[Bonds]) 
-
-##### Land (26)
-
-8 [Swamp](https://web.archive.org/web/20140916000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Swamp]) 9 [Plains](https://web.archive.org/web/20140916000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Plains]) 4 [Caves of Koilos](https://web.archive.org/web/20140916000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Caves]+[of]+[Koilos]) 1 [Urborg, Tomb of Yawgmoth](https://web.archive.org/web/20140916000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Urborg,]+[Tomb]+[of]+[Yawgmoth]) 4 [Temple of Silence](https://web.archive.org/web/20140916000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Temple]+[of]+[Silence]) 
-
-60 Cards 
-
-##### Sideboard (15)
-
-1 [Cast into Darkness](https://web.archive.org/web/20140916000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Cast]+[into]+[Darkness]) 1 Elspeth, Sun’s Champion 1 [Flesh to Dust](https://web.archive.org/web/20140916000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Flesh]+[to]+[Dust]) 1 [Gift of Immortality](https://web.archive.org/web/20140916000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Gift]+[of]+[Immortality]) 1 Hero’s Downfall 1 [Last Breath](https://web.archive.org/web/20140916000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Last]+[Breath]) 1 [Nightmarish End](https://web.archive.org/web/20140916000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Nightmarish]+[End]) 1 [Stab Wound](https://web.archive.org/web/20140916000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Stab]+[Wound]) 1 Traveler’s Amulet 1 [Unmake the Graves](https://web.archive.org/web/20140916000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Unmake]+[the]+[Graves]) 1 [Weight of the Underworld](https://web.archive.org/web/20140916000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Weight]+[of]+[the]+[Underworld]) 1 [Aegis of the Gods](https://web.archive.org/web/20140916000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Aegis]+[of]+[the]+[Gods]) 1 [Champion of Stray Souls](https://web.archive.org/web/20140916000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Champion]+[of]+[Stray]+[Souls]) 1 [Odunos River Trawler](https://web.archive.org/web/20140916000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Odunos]+[River]+[Trawler]) 1 [Wall of Essence](https://web.archive.org/web/20140916000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Wall]+[of]+[Essence]) 
-
-##### White (10)
-
-4 [Scholar of Athreos](https://web.archive.org/web/20140916000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Scholar]+[of]+[Athreos]) 2 [Spirit Bonds](https://web.archive.org/web/20140916000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Spirit]+[Bonds]) 1 [Gift of Immortality](https://web.archive.org/web/20140916000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Gift]+[of]+[Immortality]) 1 [Last Breath](https://web.archive.org/web/20140916000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Last]+[Breath]) 1 [Aegis of the Gods](https://web.archive.org/web/20140916000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Aegis]+[of]+[the]+[Gods]) 1 [Wall of Essence](https://web.archive.org/web/20140916000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Wall]+[of]+[Essence]) 
-
-##### Black (26)
-
-4 [Cavern Lampad](https://web.archive.org/web/20140916000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Cavern]+[Lampad]) 4 [Spiteful Returned](https://web.archive.org/web/20140916000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Spiteful]+[Returned]) 4 [Grim Guardian](https://web.archive.org/web/20140916000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Grim]+[Guardian]) 2 [Dreadbringer Lampads](https://web.archive.org/web/20140916000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dreadbringer]+[Lampads]) 2 [Hero's Downfall](https://web.archive.org/web/20140916000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Hero]+[Downfall]) 2 [Rescue from the Underworld](https://web.archive.org/web/20140916000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Rescue]+[from]+[the]+[Underworld]) 1 [Cast into Darkness](https://web.archive.org/web/20140916000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Cast]+[into]+[Darkness]) 1 [Flesh to Dust](https://web.archive.org/web/20140916000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Flesh]+[to]+[Dust]) 1 [Nightmarish End](https://web.archive.org/web/20140916000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Nightmarish]+[End]) 1 [Stab Wound](https://web.archive.org/web/20140916000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Stab]+[Wound]) 1 [Unmake the Graves](https://web.archive.org/web/20140916000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Unmake]+[the]+[Graves]) 1 [Weight of the Underworld](https://web.archive.org/web/20140916000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Weight]+[of]+[the]+[Underworld]) 1 [Champion of Stray Souls](https://web.archive.org/web/20140916000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Champion]+[of]+[Stray]+[Souls]) 1 [Odunos River Trawler](https://web.archive.org/web/20140916000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Odunos]+[River]+[Trawler]) 
-
-##### Multi colored (10)
-
-2 [Sentry of the Underworld](https://web.archive.org/web/20140916000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sentry]+[of]+[the]+[Underworld]) 4 [Athreos, God of Passage](https://web.archive.org/web/20140916000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Athreos,]+[God]+[of]+[Passage]) 4 [Underworld Coinsmith](https://web.archive.org/web/20140916000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Underworld]+[Coinsmith]) 
-
-##### Colorless (29)
-
-8 [Swamp](https://web.archive.org/web/20140916000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Swamp]) 9 [Plains](https://web.archive.org/web/20140916000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Plains]) 4 [Caves of Koilos](https://web.archive.org/web/20140916000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Caves]+[of]+[Koilos]) 1 [Urborg, Tomb of Yawgmoth](https://web.archive.org/web/20140916000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Urborg,]+[Tomb]+[of]+[Yawgmoth]) 4 [Temple of Silence](https://web.archive.org/web/20140916000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Temple]+[of]+[Silence]) 1 Elspeth, Sun’s Champion 1 Hero’s Downfall 1 Traveler’s Amulet 
-
-75 Cards 
-
-##### (3)
-
-1 Elspeth, Sun’s Champion 1 Hero’s Downfall 1 Traveler’s Amulet 
-
-##### 2 (14)
-
-4 [Spiteful Returned](https://web.archive.org/web/20140916000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Spiteful]+[Returned]) 4 [Underworld Coinsmith](https://web.archive.org/web/20140916000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Underworld]+[Coinsmith]) 2 [Spirit Bonds](https://web.archive.org/web/20140916000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Spirit]+[Bonds]) 1 [Cast into Darkness](https://web.archive.org/web/20140916000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Cast]+[into]+[Darkness]) 1 [Last Breath](https://web.archive.org/web/20140916000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Last]+[Breath]) 1 [Aegis of the Gods](https://web.archive.org/web/20140916000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Aegis]+[of]+[the]+[Gods]) 1 [Wall of Essence](https://web.archive.org/web/20140916000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Wall]+[of]+[Essence]) 
-
-##### 3 (18)
-
-4 [Scholar of Athreos](https://web.archive.org/web/20140916000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Scholar]+[of]+[Athreos]) 4 [Grim Guardian](https://web.archive.org/web/20140916000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Grim]+[Guardian]) 4 [Athreos, God of Passage](https://web.archive.org/web/20140916000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Athreos,]+[God]+[of]+[Passage]) 2 [Hero's Downfall](https://web.archive.org/web/20140916000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Hero]+[Downfall]) 1 [Gift of Immortality](https://web.archive.org/web/20140916000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Gift]+[of]+[Immortality]) 1 [Nightmarish End](https://web.archive.org/web/20140916000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Nightmarish]+[End]) 1 [Stab Wound](https://web.archive.org/web/20140916000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Stab]+[Wound]) 1 [Odunos River Trawler](https://web.archive.org/web/20140916000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Odunos]+[River]+[Trawler]) 
-
-##### 4 (5)
-
-4 [Cavern Lampad](https://web.archive.org/web/20140916000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Cavern]+[Lampad]) 1 [Weight of the Underworld](https://web.archive.org/web/20140916000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Weight]+[of]+[the]+[Underworld]) 
-
-##### 5 (8)
-
-2 [Sentry of the Underworld](https://web.archive.org/web/20140916000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sentry]+[of]+[the]+[Underworld]) 2 [Dreadbringer Lampads](https://web.archive.org/web/20140916000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dreadbringer]+[Lampads]) 2 [Rescue from the Underworld](https://web.archive.org/web/20140916000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Rescue]+[from]+[the]+[Underworld]) 1 [Flesh to Dust](https://web.archive.org/web/20140916000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Flesh]+[to]+[Dust]) 1 [Unmake the Graves](https://web.archive.org/web/20140916000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Unmake]+[the]+[Graves]) 
-
-##### 6 (1)
-
-1 [Champion of Stray Souls](https://web.archive.org/web/20140916000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Champion]+[of]+[Stray]+[Souls]) 
-
-49 Cards 
-
-##### Common (39)
-
-8 [Swamp](https://web.archive.org/web/20140916000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Swamp]) 9 [Plains](https://web.archive.org/web/20140916000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Plains]) 4 [Cavern Lampad](https://web.archive.org/web/20140916000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Cavern]+[Lampad]) 4 [Scholar of Athreos](https://web.archive.org/web/20140916000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Scholar]+[of]+[Athreos]) 4 [Grim Guardian](https://web.archive.org/web/20140916000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Grim]+[Guardian]) 2 [Dreadbringer Lampads](https://web.archive.org/web/20140916000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dreadbringer]+[Lampads]) 1 [Cast into Darkness](https://web.archive.org/web/20140916000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Cast]+[into]+[Darkness]) 1 Elspeth, Sun’s Champion 1 [Flesh to Dust](https://web.archive.org/web/20140916000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Flesh]+[to]+[Dust]) 1 Hero’s Downfall 1 [Last Breath](https://web.archive.org/web/20140916000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Last]+[Breath]) 1 Traveler’s Amulet 1 [Unmake the Graves](https://web.archive.org/web/20140916000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Unmake]+[the]+[Graves]) 1 [Weight of the Underworld](https://web.archive.org/web/20140916000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Weight]+[of]+[the]+[Underworld]) 
-
-##### Uncommon (16)
-
-2 [Sentry of the Underworld](https://web.archive.org/web/20140916000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sentry]+[of]+[the]+[Underworld]) 4 [Spiteful Returned](https://web.archive.org/web/20140916000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Spiteful]+[Returned]) 4 [Underworld Coinsmith](https://web.archive.org/web/20140916000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Underworld]+[Coinsmith]) 2 [Rescue from the Underworld](https://web.archive.org/web/20140916000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Rescue]+[from]+[the]+[Underworld]) 1 [Nightmarish End](https://web.archive.org/web/20140916000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Nightmarish]+[End]) 1 [Stab Wound](https://web.archive.org/web/20140916000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Stab]+[Wound]) 1 [Odunos River Trawler](https://web.archive.org/web/20140916000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Odunos]+[River]+[Trawler]) 1 [Wall of Essence](https://web.archive.org/web/20140916000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Wall]+[of]+[Essence]) 
-
-##### Rare (15)
-
-4 [Caves of Koilos](https://web.archive.org/web/20140916000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Caves]+[of]+[Koilos]) 1 [Urborg, Tomb of Yawgmoth](https://web.archive.org/web/20140916000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Urborg,]+[Tomb]+[of]+[Yawgmoth]) 4 [Temple of Silence](https://web.archive.org/web/20140916000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Temple]+[of]+[Silence]) 2 [Hero's Downfall](https://web.archive.org/web/20140916000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Hero]+[Downfall]) 2 [Spirit Bonds](https://web.archive.org/web/20140916000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Spirit]+[Bonds]) 1 [Gift of Immortality](https://web.archive.org/web/20140916000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Gift]+[of]+[Immortality]) 1 [Aegis of the Gods](https://web.archive.org/web/20140916000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Aegis]+[of]+[the]+[Gods]) 
-
-##### Mythic (5)
-
-4 [Athreos, God of Passage](https://web.archive.org/web/20140916000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Athreos,]+[God]+[of]+[Passage]) 1 [Champion of Stray Souls](https://web.archive.org/web/20140916000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Champion]+[of]+[Stray]+[Souls]) 
-
-75 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp) 
-
-[Deal Another Hand](https://web.archive.org/web/20140916000000/http://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Sentry+of+the+Underworld)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Athreos%2C+God+of+Passage)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Caves+of+Koilos)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Scholar+of+Athreos)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Caves+of+Koilos)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Temple+of+Silence)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Scholar+of+Athreos)
+<section class="archive-deck" data-deck id="erin_campbells_athreos_ironroot_chef">
+<h2>Erin Campbell’s Athreos Ironroot Chef</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (28)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sentry]+[of]+[the]+[Underworld]">Sentry of the Underworld</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Cavern]+[Lampad]">Cavern Lampad</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Scholar]+[of]+[Athreos]">Scholar of Athreos</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Spiteful]+[Returned]">Spiteful Returned</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Grim]+[Guardian]">Grim Guardian</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Dreadbringer]+[Lampads]">Dreadbringer Lampads</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Athreos,]+[God]+[of]+[Passage]">Athreos, God of Passage</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Underworld]+[Coinsmith]">Underworld Coinsmith</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (4)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Hero]+[Downfall]">Hero's Downfall</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Rescue]+[from]+[the]+[Underworld]">Rescue from the Underworld</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (2)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Spirit]+[Bonds]">Spirit Bonds</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (26)</h4>
+<ul>
+<li data-quantity="8"><span class="archive-deck-quantity">8</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Swamp]">Swamp</a></li>
+<li data-quantity="9"><span class="archive-deck-quantity">9</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Plains]">Plains</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Caves]+[of]+[Koilos]">Caves of Koilos</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Urborg,]+[Tomb]+[of]+[Yawgmoth]">Urborg, Tomb of Yawgmoth</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Temple]+[of]+[Silence]">Temple of Silence</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (15)</h3>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Cast]+[into]+[Darkness]">Cast into Darkness</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Elspeth%2C+Sun%E2%80%99s+Champion">Elspeth, Sun’s Champion</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Flesh]+[to]+[Dust]">Flesh to Dust</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Gift]+[of]+[Immortality]">Gift of Immortality</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Hero%E2%80%99s+Downfall">Hero’s Downfall</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Last]+[Breath]">Last Breath</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Nightmarish]+[End]">Nightmarish End</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Stab]+[Wound]">Stab Wound</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Traveler%E2%80%99s+Amulet">Traveler’s Amulet</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Unmake]+[the]+[Graves]">Unmake the Graves</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Weight]+[of]+[the]+[Underworld]">Weight of the Underworld</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Aegis]+[of]+[the]+[Gods]">Aegis of the Gods</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Champion]+[of]+[Stray]+[Souls]">Champion of Stray Souls</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Odunos]+[River]+[Trawler]">Odunos River Trawler</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Wall]+[of]+[Essence]">Wall of Essence</a></li>
+</ul>
+</div>
+</div>
+</div>
+</section>

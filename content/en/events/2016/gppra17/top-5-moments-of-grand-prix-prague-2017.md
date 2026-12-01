@@ -183,117 +183,70 @@ For improvise, a great example was Top 8 competitor Ivan Floch's red-black deck 
 ![](http://media.wizards.com/2017/events/gppra17/Top-moments-2.jpg)  
 *Ivan Floch also drafted red-black in the Top 8, but didn't get the good improvise cards there, and he promptly lost in the quarterfinals.*
 
-#### Ivan Floch's Red-Black Improvise Deck – Grand Prix Prague 2017 Draft #2
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (13)
-
-1 [Hope of Ghirapur](https://web.archive.org/web/20170129000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHope%5D+%5Bof%5D+%5BGhirapur%5D) 1 [Ravenous Intruder](https://web.archive.org/web/20170129000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRavenous%5D+%5BIntruder%5D) 1 [Kari Zev, Skyship Raider](https://web.archive.org/web/20170129000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKari%5D+%5BZev,%5D+%5BSkyship%5D+%5BRaider%5D) 1 [Aether Chaser](https://web.archive.org/web/20170129000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAether%5D+%5BChaser%5D) 1 [Embraal Bruiser](https://web.archive.org/web/20170129000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEmbraal%5D+%5BBruiser%5D) 1 [Chief of the Foundry](https://web.archive.org/web/20170129000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChief%5D+%5Bof%5D+%5Bthe%5D+%5BFoundry%5D) 1 [Weldfast Engineer](https://web.archive.org/web/20170129000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWeldfast%5D+%5BEngineer%5D) 1 [Sweatworks Brawler](https://web.archive.org/web/20170129000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSweatworks%5D+%5BBrawler%5D) 1 [Foundry Assembler](https://web.archive.org/web/20170129000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFoundry%5D+%5BAssembler%5D) 1 [Snare Thopter](https://web.archive.org/web/20170129000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSnare%5D+%5BThopter%5D) 1 [Maulfist Squad](https://web.archive.org/web/20170129000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMaulfist%5D+%5BSquad%5D) 1 [Barricade Breaker](https://web.archive.org/web/20170129000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBarricade%5D+%5BBreaker%5D) 1 [Enraged Giant](https://web.archive.org/web/20170129000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEnraged%5D+%5BGiant%5D) 
-
-##### Sorcery (1)
-
-1 [Destructive Tampering](https://web.archive.org/web/20170129000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDestructive%5D+%5BTampering%5D) 
-
-##### Instant (1)
-
-1 [Invigorated Rampage](https://web.archive.org/web/20170129000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInvigorated%5D+%5BRampage%5D) 
-
-##### Artifact (9)
-
-4 [Implement of Combustion](https://web.archive.org/web/20170129000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BImplement%5D+%5Bof%5D+%5BCombustion%5D) 1 [Pacification Array](https://web.archive.org/web/20170129000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPacification%5D+%5BArray%5D) 1 [Consulate Dreadnought](https://web.archive.org/web/20170129000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BConsulate%5D+%5BDreadnought%5D) 1 [Servo Schematic](https://web.archive.org/web/20170129000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BServo%5D+%5BSchematic%5D) 1 [Renegade Freighter](https://web.archive.org/web/20170129000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRenegade%5D+%5BFreighter%5D) 1 [Ovalchase Dragster](https://web.archive.org/web/20170129000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOvalchase%5D+%5BDragster%5D) 
-
-##### Enchantment (1)
-
-1 [Underhanded Designs](https://web.archive.org/web/20170129000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUnderhanded%5D+%5BDesigns%5D) 
-
-##### Land (15)
-
-9 [Mountain](https://web.archive.org/web/20170129000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 6 [Swamp](https://web.archive.org/web/20170129000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 
-
-40 Cards 
-
-##### Black (3)
-
-1 [Embraal Bruiser](https://web.archive.org/web/20170129000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEmbraal%5D+%5BBruiser%5D) 1 [Underhanded Designs](https://web.archive.org/web/20170129000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUnderhanded%5D+%5BDesigns%5D) 1 [Maulfist Squad](https://web.archive.org/web/20170129000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMaulfist%5D+%5BSquad%5D) 
-
-##### Red (7)
-
-1 [Ravenous Intruder](https://web.archive.org/web/20170129000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRavenous%5D+%5BIntruder%5D) 1 [Kari Zev, Skyship Raider](https://web.archive.org/web/20170129000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKari%5D+%5BZev,%5D+%5BSkyship%5D+%5BRaider%5D) 1 [Aether Chaser](https://web.archive.org/web/20170129000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAether%5D+%5BChaser%5D) 1 [Invigorated Rampage](https://web.archive.org/web/20170129000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInvigorated%5D+%5BRampage%5D) 1 [Destructive Tampering](https://web.archive.org/web/20170129000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDestructive%5D+%5BTampering%5D) 1 [Sweatworks Brawler](https://web.archive.org/web/20170129000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSweatworks%5D+%5BBrawler%5D) 1 [Enraged Giant](https://web.archive.org/web/20170129000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEnraged%5D+%5BGiant%5D) 
-
-##### Multi colored (1)
-
-1 [Weldfast Engineer](https://web.archive.org/web/20170129000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWeldfast%5D+%5BEngineer%5D) 
-
-##### Colorless (29)
-
-4 [Implement of Combustion](https://web.archive.org/web/20170129000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BImplement%5D+%5Bof%5D+%5BCombustion%5D) 1 [Pacification Array](https://web.archive.org/web/20170129000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPacification%5D+%5BArray%5D) 1 [Consulate Dreadnought](https://web.archive.org/web/20170129000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BConsulate%5D+%5BDreadnought%5D) 1 [Hope of Ghirapur](https://web.archive.org/web/20170129000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHope%5D+%5Bof%5D+%5BGhirapur%5D) 1 [Servo Schematic](https://web.archive.org/web/20170129000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BServo%5D+%5BSchematic%5D) 1 [Chief of the Foundry](https://web.archive.org/web/20170129000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChief%5D+%5Bof%5D+%5Bthe%5D+%5BFoundry%5D) 1 [Foundry Assembler](https://web.archive.org/web/20170129000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFoundry%5D+%5BAssembler%5D) 1 [Renegade Freighter](https://web.archive.org/web/20170129000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRenegade%5D+%5BFreighter%5D) 1 [Snare Thopter](https://web.archive.org/web/20170129000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSnare%5D+%5BThopter%5D) 1 [Ovalchase Dragster](https://web.archive.org/web/20170129000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOvalchase%5D+%5BDragster%5D) 1 [Barricade Breaker](https://web.archive.org/web/20170129000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBarricade%5D+%5BBreaker%5D) 9 [Mountain](https://web.archive.org/web/20170129000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 6 [Swamp](https://web.archive.org/web/20170129000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 
-
-40 Cards 
-
-##### 1 (7)
-
-4 [Implement of Combustion](https://web.archive.org/web/20170129000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BImplement%5D+%5Bof%5D+%5BCombustion%5D) 1 [Pacification Array](https://web.archive.org/web/20170129000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPacification%5D+%5BArray%5D) 1 [Consulate Dreadnought](https://web.archive.org/web/20170129000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BConsulate%5D+%5BDreadnought%5D) 1 [Hope of Ghirapur](https://web.archive.org/web/20170129000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHope%5D+%5Bof%5D+%5BGhirapur%5D) 
-
-##### 2 (7)
-
-1 [Ravenous Intruder](https://web.archive.org/web/20170129000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRavenous%5D+%5BIntruder%5D) 1 [Kari Zev, Skyship Raider](https://web.archive.org/web/20170129000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKari%5D+%5BZev,%5D+%5BSkyship%5D+%5BRaider%5D) 1 [Aether Chaser](https://web.archive.org/web/20170129000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAether%5D+%5BChaser%5D) 1 [Embraal Bruiser](https://web.archive.org/web/20170129000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEmbraal%5D+%5BBruiser%5D) 1 [Underhanded Designs](https://web.archive.org/web/20170129000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUnderhanded%5D+%5BDesigns%5D) 1 [Invigorated Rampage](https://web.archive.org/web/20170129000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInvigorated%5D+%5BRampage%5D) 1 [Servo Schematic](https://web.archive.org/web/20170129000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BServo%5D+%5BSchematic%5D) 
-
-##### 3 (4)
-
-1 [Destructive Tampering](https://web.archive.org/web/20170129000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDestructive%5D+%5BTampering%5D) 1 [Chief of the Foundry](https://web.archive.org/web/20170129000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChief%5D+%5Bof%5D+%5Bthe%5D+%5BFoundry%5D) 1 [Weldfast Engineer](https://web.archive.org/web/20170129000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWeldfast%5D+%5BEngineer%5D) 1 [Renegade Freighter](https://web.archive.org/web/20170129000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRenegade%5D+%5BFreighter%5D) 
-
-##### 4 (4)
-
-1 [Sweatworks Brawler](https://web.archive.org/web/20170129000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSweatworks%5D+%5BBrawler%5D) 1 [Snare Thopter](https://web.archive.org/web/20170129000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSnare%5D+%5BThopter%5D) 1 [Maulfist Squad](https://web.archive.org/web/20170129000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMaulfist%5D+%5BSquad%5D) 1 [Ovalchase Dragster](https://web.archive.org/web/20170129000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOvalchase%5D+%5BDragster%5D) 
-
-##### 5 (1)
-
-1 [Foundry Assembler](https://web.archive.org/web/20170129000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFoundry%5D+%5BAssembler%5D) 
-
-##### 6 (1)
-
-1 [Enraged Giant](https://web.archive.org/web/20170129000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEnraged%5D+%5BGiant%5D) 
-
-##### 7 (1)
-
-1 [Barricade Breaker](https://web.archive.org/web/20170129000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBarricade%5D+%5BBreaker%5D) 
-
-25 Cards 
-
-##### Common (25)
-
-4 [Implement of Combustion](https://web.archive.org/web/20170129000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BImplement%5D+%5Bof%5D+%5BCombustion%5D) 1 [Aether Chaser](https://web.archive.org/web/20170129000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAether%5D+%5BChaser%5D) 1 [Destructive Tampering](https://web.archive.org/web/20170129000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDestructive%5D+%5BTampering%5D) 1 [Sweatworks Brawler](https://web.archive.org/web/20170129000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSweatworks%5D+%5BBrawler%5D) 1 [Foundry Assembler](https://web.archive.org/web/20170129000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFoundry%5D+%5BAssembler%5D) 1 [Renegade Freighter](https://web.archive.org/web/20170129000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRenegade%5D+%5BFreighter%5D) 1 [Maulfist Squad](https://web.archive.org/web/20170129000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMaulfist%5D+%5BSquad%5D) 9 [Mountain](https://web.archive.org/web/20170129000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 6 [Swamp](https://web.archive.org/web/20170129000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 
-
-##### Uncommon (13)
-
-1 [Pacification Array](https://web.archive.org/web/20170129000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPacification%5D+%5BArray%5D) 1 [Consulate Dreadnought](https://web.archive.org/web/20170129000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BConsulate%5D+%5BDreadnought%5D) 1 [Ravenous Intruder](https://web.archive.org/web/20170129000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRavenous%5D+%5BIntruder%5D) 1 [Embraal Bruiser](https://web.archive.org/web/20170129000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEmbraal%5D+%5BBruiser%5D) 1 [Underhanded Designs](https://web.archive.org/web/20170129000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUnderhanded%5D+%5BDesigns%5D) 1 [Invigorated Rampage](https://web.archive.org/web/20170129000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInvigorated%5D+%5BRampage%5D) 1 [Servo Schematic](https://web.archive.org/web/20170129000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BServo%5D+%5BSchematic%5D) 1 [Chief of the Foundry](https://web.archive.org/web/20170129000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChief%5D+%5Bof%5D+%5Bthe%5D+%5BFoundry%5D) 1 [Weldfast Engineer](https://web.archive.org/web/20170129000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWeldfast%5D+%5BEngineer%5D) 1 [Snare Thopter](https://web.archive.org/web/20170129000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSnare%5D+%5BThopter%5D) 1 [Ovalchase Dragster](https://web.archive.org/web/20170129000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOvalchase%5D+%5BDragster%5D) 1 [Barricade Breaker](https://web.archive.org/web/20170129000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBarricade%5D+%5BBreaker%5D) 1 [Enraged Giant](https://web.archive.org/web/20170129000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEnraged%5D+%5BGiant%5D) 
-
-##### Rare (2)
-
-1 [Hope of Ghirapur](https://web.archive.org/web/20170129000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHope%5D+%5Bof%5D+%5BGhirapur%5D) 1 [Kari Zev, Skyship Raider](https://web.archive.org/web/20170129000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKari%5D+%5BZev,%5D+%5BSkyship%5D+%5BRaider%5D) 
-
-40 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Implement+of+Combustion)
-
-[Deal Another Hand](https://web.archive.org/web/20170129000000/https://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Chief+of+the+Foundry)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Maulfist+Squad)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-
-a:24:{i:0;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:23:"Implement of Combustion";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Pacification Array";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:21:"Consulate Dreadnought";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Hope of Ghirapur";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Ravenous Intruder";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:24:"Kari Zev, Skyship Raider";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Aether Chaser";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Embraal Bruiser";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Underhanded Designs";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Invigorated Rampage";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Servo Schematic";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:21:"Destructive Tampering";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Chief of the Foundry";s:22:"field\_card\_image\_front";a:0:{}}}i:13;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Weldfast Engineer";s:22:"field\_card\_image\_front";a:0:{}}}i:14;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Sweatworks Brawler";s:22:"field\_card\_image\_front";a:0:{}}}i:15;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Foundry Assembler";s:22:"field\_card\_image\_front";a:0:{}}}i:16;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Renegade Freighter";s:22:"field\_card\_image\_front";a:0:{}}}i:17;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Snare Thopter";s:22:"field\_card\_image\_front";a:0:{}}}i:18;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Maulfist Squad";s:22:"field\_card\_image\_front";a:0:{}}}i:19;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Ovalchase Dragster";s:22:"field\_card\_image\_front";a:0:{}}}i:20;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Barricade Breaker";s:22:"field\_card\_image\_front";a:0:{}}}i:21;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Enraged Giant";s:22:"field\_card\_image\_front";a:0:{}}}i:22;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"9";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Mountain";s:22:"field\_card\_image\_front";a:0:{}}}i:23;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"6";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:5:"Swamp";s:22:"field\_card\_image\_front";a:0:{}}}} 
+<section class="archive-deck" data-deck id="ivan_flochs_red-black_improvise_deck__grand_prix_prague__draft_">
+<h2>Ivan Floch's Red-Black Improvise Deck – Grand Prix Prague 2017 Draft #2</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (40)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (13)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHope%5D+%5Bof%5D+%5BGhirapur%5D">Hope of Ghirapur</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRavenous%5D+%5BIntruder%5D">Ravenous Intruder</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKari%5D+%5BZev,%5D+%5BSkyship%5D+%5BRaider%5D">Kari Zev, Skyship Raider</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAether%5D+%5BChaser%5D">Aether Chaser</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEmbraal%5D+%5BBruiser%5D">Embraal Bruiser</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChief%5D+%5Bof%5D+%5Bthe%5D+%5BFoundry%5D">Chief of the Foundry</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWeldfast%5D+%5BEngineer%5D">Weldfast Engineer</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSweatworks%5D+%5BBrawler%5D">Sweatworks Brawler</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFoundry%5D+%5BAssembler%5D">Foundry Assembler</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSnare%5D+%5BThopter%5D">Snare Thopter</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMaulfist%5D+%5BSquad%5D">Maulfist Squad</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBarricade%5D+%5BBreaker%5D">Barricade Breaker</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEnraged%5D+%5BGiant%5D">Enraged Giant</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (1)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDestructive%5D+%5BTampering%5D">Destructive Tampering</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (1)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInvigorated%5D+%5BRampage%5D">Invigorated Rampage</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (9)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BImplement%5D+%5Bof%5D+%5BCombustion%5D">Implement of Combustion</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPacification%5D+%5BArray%5D">Pacification Array</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BConsulate%5D+%5BDreadnought%5D">Consulate Dreadnought</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BServo%5D+%5BSchematic%5D">Servo Schematic</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRenegade%5D+%5BFreighter%5D">Renegade Freighter</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOvalchase%5D+%5BDragster%5D">Ovalchase Dragster</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (1)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUnderhanded%5D+%5BDesigns%5D">Underhanded Designs</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (15)</h4>
+<ul>
+<li data-quantity="9"><span class="archive-deck-quantity">9</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D">Mountain</a></li>
+<li data-quantity="6"><span class="archive-deck-quantity">6</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D">Swamp</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 With four improvise creatures and seven one-mana artifacts, this deck had it all. Floch didn't recommend to always take enables over payoff cards, however. "I judge it based on the power level of cards." But thanks to the large amount of cheap enablers, he was happy to put [Foundry Assembler](https://web.archive.org/web/20170129000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Foundry+Assembler) in the three-drop slot when he laid out his mana curve.
 

@@ -77,96 +77,46 @@ Bryan's "deck" was a five-color monstrosity, consisting of almost every card he 
 
 Here's Bryan's 40-card [Trained Orgg](https://web.archive.org/web/20150708000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Trained+Orgg) Aggro deck. Back during this time, while the rules did require a 60-card minimum decklist for Constructed, learn-to-play products recommended only 40 cards. Bryan actually still owns his first deck card-for-card. It's sitting on his desk at work, just waiting to be played.
 
-#### Bryan Hawley's Trained Orgg Aggro
-
-##### 
-
- ![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (15)
-
-1 [Trained Orgg](https://web.archive.org/web/20150708000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTrained%5D+%5BOrgg%5D) 2 [Bog Imp](https://web.archive.org/web/20150708000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBog%5D+%5BImp%5D) 1 [Durkwood Boars](https://web.archive.org/web/20150708000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDurkwood%5D+%5BBoars%5D) 1 [Grizzly Bears](https://web.archive.org/web/20150708000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrizzly%5D+%5BBears%5D) 2 [Goblin Hero](https://web.archive.org/web/20150708000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BHero%5D) 1 [Mons's Goblin Raiders](https://web.archive.org/web/20150708000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMons%5D+%5BGoblin%5D+%5BRaiders%5D) 1 [Moon Sprite](https://web.archive.org/web/20150708000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMoon%5D+%5BSprite%5D) 1 [Muck Rats](https://web.archive.org/web/20150708000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMuck%5D+%5BRats%5D) 1 [Ogre Warrior](https://web.archive.org/web/20150708000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOgre%5D+%5BWarrior%5D) 2 [Scathe Zombies](https://web.archive.org/web/20150708000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScathe%5D+%5BZombies%5D) 2 [Willow Elf](https://web.archive.org/web/20150708000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWillow%5D+%5BElf%5D) 
-
-##### Sorcery (7)
-
-1 [Coercion](https://web.archive.org/web/20150708000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCoercion%5D) 2 [Hand of Death](https://web.archive.org/web/20150708000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHand%5D+%5Bof%5D+%5BDeath%5D) 2 [Lava Axe](https://web.archive.org/web/20150708000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLava%5D+%5BAxe%5D) 2 [Monstrous Growth](https://web.archive.org/web/20150708000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMonstrous%5D+%5BGrowth%5D) 
-
-##### Land (18)
-
-6 [Forest](https://web.archive.org/web/20150708000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 6 [Mountain](https://web.archive.org/web/20150708000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 6 [Swamp](https://web.archive.org/web/20150708000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 
-
-40 Cards 
-
-##### Black (8)
-
-2 [Bog Imp](https://web.archive.org/web/20150708000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBog%5D+%5BImp%5D) 1 [Muck Rats](https://web.archive.org/web/20150708000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMuck%5D+%5BRats%5D) 2 [Scathe Zombies](https://web.archive.org/web/20150708000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScathe%5D+%5BZombies%5D) 1 [Coercion](https://web.archive.org/web/20150708000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCoercion%5D) 2 [Hand of Death](https://web.archive.org/web/20150708000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHand%5D+%5Bof%5D+%5BDeath%5D) 
-
-##### Red (7)
-
-1 [Trained Orgg](https://web.archive.org/web/20150708000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTrained%5D+%5BOrgg%5D) 2 [Goblin Hero](https://web.archive.org/web/20150708000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BHero%5D) 1 [Mons's Goblin Raiders](https://web.archive.org/web/20150708000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMons%5D+%5BGoblin%5D+%5BRaiders%5D) 1 [Ogre Warrior](https://web.archive.org/web/20150708000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOgre%5D+%5BWarrior%5D) 2 [Lava Axe](https://web.archive.org/web/20150708000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLava%5D+%5BAxe%5D) 
-
-##### Green (7)
-
-1 [Durkwood Boars](https://web.archive.org/web/20150708000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDurkwood%5D+%5BBoars%5D) 1 [Grizzly Bears](https://web.archive.org/web/20150708000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrizzly%5D+%5BBears%5D) 1 [Moon Sprite](https://web.archive.org/web/20150708000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMoon%5D+%5BSprite%5D) 2 [Willow Elf](https://web.archive.org/web/20150708000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWillow%5D+%5BElf%5D) 2 [Monstrous Growth](https://web.archive.org/web/20150708000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMonstrous%5D+%5BGrowth%5D) 
-
-##### Colorless (18)
-
-6 [Forest](https://web.archive.org/web/20150708000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 6 [Mountain](https://web.archive.org/web/20150708000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 6 [Swamp](https://web.archive.org/web/20150708000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 
-
-40 Cards 
-
-##### 1 (4)
-
-1 [Mons's Goblin Raiders](https://web.archive.org/web/20150708000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMons%5D+%5BGoblin%5D+%5BRaiders%5D) 1 [Muck Rats](https://web.archive.org/web/20150708000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMuck%5D+%5BRats%5D) 2 [Willow Elf](https://web.archive.org/web/20150708000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWillow%5D+%5BElf%5D) 
-
-##### 2 (6)
-
-2 [Bog Imp](https://web.archive.org/web/20150708000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBog%5D+%5BImp%5D) 1 [Grizzly Bears](https://web.archive.org/web/20150708000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrizzly%5D+%5BBears%5D) 1 [Moon Sprite](https://web.archive.org/web/20150708000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMoon%5D+%5BSprite%5D) 2 [Monstrous Growth](https://web.archive.org/web/20150708000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMonstrous%5D+%5BGrowth%5D) 
-
-##### 3 (7)
-
-2 [Goblin Hero](https://web.archive.org/web/20150708000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BHero%5D) 2 [Scathe Zombies](https://web.archive.org/web/20150708000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScathe%5D+%5BZombies%5D) 1 [Coercion](https://web.archive.org/web/20150708000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCoercion%5D) 2 [Hand of Death](https://web.archive.org/web/20150708000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHand%5D+%5Bof%5D+%5BDeath%5D) 
-
-##### 4 (1)
-
-1 [Ogre Warrior](https://web.archive.org/web/20150708000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOgre%5D+%5BWarrior%5D) 
-
-##### 5 (3)
-
-1 [Durkwood Boars](https://web.archive.org/web/20150708000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDurkwood%5D+%5BBoars%5D) 2 [Lava Axe](https://web.archive.org/web/20150708000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLava%5D+%5BAxe%5D) 
-
-##### 7 (1)
-
-1 [Trained Orgg](https://web.archive.org/web/20150708000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTrained%5D+%5BOrgg%5D) 
-
-22 Cards 
-
-##### Common (38)
-
-2 [Bog Imp](https://web.archive.org/web/20150708000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBog%5D+%5BImp%5D) 1 [Durkwood Boars](https://web.archive.org/web/20150708000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDurkwood%5D+%5BBoars%5D) 1 [Grizzly Bears](https://web.archive.org/web/20150708000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrizzly%5D+%5BBears%5D) 2 [Goblin Hero](https://web.archive.org/web/20150708000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BHero%5D) 1 [Mons's Goblin Raiders](https://web.archive.org/web/20150708000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMons%5D+%5BGoblin%5D+%5BRaiders%5D) 1 [Muck Rats](https://web.archive.org/web/20150708000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMuck%5D+%5BRats%5D) 1 [Ogre Warrior](https://web.archive.org/web/20150708000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOgre%5D+%5BWarrior%5D) 2 [Scathe Zombies](https://web.archive.org/web/20150708000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScathe%5D+%5BZombies%5D) 2 [Willow Elf](https://web.archive.org/web/20150708000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWillow%5D+%5BElf%5D) 1 [Coercion](https://web.archive.org/web/20150708000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCoercion%5D) 2 [Hand of Death](https://web.archive.org/web/20150708000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHand%5D+%5Bof%5D+%5BDeath%5D) 2 [Lava Axe](https://web.archive.org/web/20150708000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLava%5D+%5BAxe%5D) 2 [Monstrous Growth](https://web.archive.org/web/20150708000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMonstrous%5D+%5BGrowth%5D) 6 [Forest](https://web.archive.org/web/20150708000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 6 [Mountain](https://web.archive.org/web/20150708000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 6 [Swamp](https://web.archive.org/web/20150708000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 
-
-##### Uncommon (1)
-
-1 [Moon Sprite](https://web.archive.org/web/20150708000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMoon%5D+%5BSprite%5D) 
-
-##### Rare (1)
-
-1 [Trained Orgg](https://web.archive.org/web/20150708000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTrained%5D+%5BOrgg%5D) 
-
-40 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Trained+Orgg)
-
-[Deal Another Hand](https://web.archive.org/web/20150708000000/http://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mons%27s+Goblin+Raiders)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Scathe+Zombies)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Willow+Elf)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
+<section class="archive-deck" data-deck id="bryan_hawleys_trained_orgg_aggro">
+<h2>Bryan Hawley's Trained Orgg Aggro</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (40)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (15)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTrained%5D+%5BOrgg%5D">Trained Orgg</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBog%5D+%5BImp%5D">Bog Imp</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDurkwood%5D+%5BBoars%5D">Durkwood Boars</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrizzly%5D+%5BBears%5D">Grizzly Bears</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BHero%5D">Goblin Hero</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMons%5D+%5BGoblin%5D+%5BRaiders%5D">Mons's Goblin Raiders</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMoon%5D+%5BSprite%5D">Moon Sprite</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMuck%5D+%5BRats%5D">Muck Rats</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOgre%5D+%5BWarrior%5D">Ogre Warrior</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScathe%5D+%5BZombies%5D">Scathe Zombies</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWillow%5D+%5BElf%5D">Willow Elf</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (7)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCoercion%5D">Coercion</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHand%5D+%5Bof%5D+%5BDeath%5D">Hand of Death</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLava%5D+%5BAxe%5D">Lava Axe</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMonstrous%5D+%5BGrowth%5D">Monstrous Growth</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (18)</h4>
+<ul>
+<li data-quantity="6"><span class="archive-deck-quantity">6</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D">Forest</a></li>
+<li data-quantity="6"><span class="archive-deck-quantity">6</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D">Mountain</a></li>
+<li data-quantity="6"><span class="archive-deck-quantity">6</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D">Swamp</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>

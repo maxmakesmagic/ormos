@@ -171,773 +171,423 @@ Standings
 
 ## Top 8 - Decklists
 
-#### Sean Inoue
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (12)
-
-1 [Squall Drifter](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Squall]+[Drifter]) 2 [Boreal Griffin](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Boreal]+[Griffin]) 1 [Jötun Owl Keeper](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[J%C3%B6tun]+[Owl]+[Keeper]) 1 [Kjeldoran Outrider](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Kjeldoran]+[Outrider]) 1 [Surging Sentinels](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Surging]+[Sentinels]) 3 [Krovikan Scoundrel](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Krovikan]+[Scoundrel]) 2 [Stromgald Crusader](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Stromgald]+[Crusader]) 1 [Zombie Musher](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Zombie]+[Musher]) 
-
-##### Sorcery (7)
-
-2 [Deathmark](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Deathmark]) 5 [Feast of Flesh](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Feast]+[of]+[Flesh]) 
-
-##### Instant (4)
-
-2 [Kjeldoran War Cry](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Kjeldoran]+[War]+[Cry]) 2 [Grim Harvest](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Grim]+[Harvest]) 
-
-##### Artifact (1)
-
-1 [Mishra's Bauble](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mishra]+[Bauble]) 
-
-##### Enchantment (1)
-
-1 [Gelid Shackles](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Gelid]+[Shackles]) 
-
-##### Land (15)
-
-5 [Plains](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Plains]) 9 [Swamp](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Swamp]) 1 [Snow-Covered Plains](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Snow-Covered]+[Plains]) 
-
-40 Cards 
-
-##### White (9)
-
-1 [Squall Drifter](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Squall]+[Drifter]) 2 [Boreal Griffin](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Boreal]+[Griffin]) 1 [Jötun Owl Keeper](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[J%C3%B6tun]+[Owl]+[Keeper]) 1 [Kjeldoran Outrider](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Kjeldoran]+[Outrider]) 1 [Surging Sentinels](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Surging]+[Sentinels]) 1 [Gelid Shackles](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Gelid]+[Shackles]) 2 [Kjeldoran War Cry](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Kjeldoran]+[War]+[Cry]) 
-
-##### Black (15)
-
-3 [Krovikan Scoundrel](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Krovikan]+[Scoundrel]) 2 [Stromgald Crusader](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Stromgald]+[Crusader]) 1 [Zombie Musher](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Zombie]+[Musher]) 2 [Deathmark](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Deathmark]) 5 [Feast of Flesh](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Feast]+[of]+[Flesh]) 2 [Grim Harvest](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Grim]+[Harvest]) 
-
-##### Colorless (16)
-
-5 [Plains](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Plains]) 9 [Swamp](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Swamp]) 1 [Snow-Covered Plains](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Snow-Covered]+[Plains]) 1 [Mishra's Bauble](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mishra]+[Bauble]) 
-
-40 Cards 
-
-##### 1 (8)
-
-1 [Gelid Shackles](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Gelid]+[Shackles]) 2 [Deathmark](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Deathmark]) 5 [Feast of Flesh](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Feast]+[of]+[Flesh]) 
-
-##### 2 (11)
-
-1 [Squall Drifter](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Squall]+[Drifter]) 1 [Kjeldoran Outrider](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Kjeldoran]+[Outrider]) 3 [Krovikan Scoundrel](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Krovikan]+[Scoundrel]) 2 [Stromgald Crusader](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Stromgald]+[Crusader]) 2 [Kjeldoran War Cry](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Kjeldoran]+[War]+[Cry]) 2 [Grim Harvest](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Grim]+[Harvest]) 
-
-##### 3 (2)
-
-1 [Jötun Owl Keeper](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[J%C3%B6tun]+[Owl]+[Keeper]) 1 [Surging Sentinels](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Surging]+[Sentinels]) 
-
-##### 4 (1)
-
-1 [Zombie Musher](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Zombie]+[Musher]) 
-
-##### 5 (2)
-
-2 [Boreal Griffin](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Boreal]+[Griffin]) 
-
-24 Cards 
-
-##### Common (34)
-
-5 [Plains](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Plains]) 9 [Swamp](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Swamp]) 1 [Snow-Covered Plains](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Snow-Covered]+[Plains]) 1 [Squall Drifter](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Squall]+[Drifter]) 2 [Boreal Griffin](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Boreal]+[Griffin]) 1 [Kjeldoran Outrider](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Kjeldoran]+[Outrider]) 1 [Surging Sentinels](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Surging]+[Sentinels]) 3 [Krovikan Scoundrel](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Krovikan]+[Scoundrel]) 1 [Zombie Musher](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Zombie]+[Musher]) 1 [Gelid Shackles](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Gelid]+[Shackles]) 2 [Kjeldoran War Cry](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Kjeldoran]+[War]+[Cry]) 5 [Feast of Flesh](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Feast]+[of]+[Flesh]) 2 [Grim Harvest](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Grim]+[Harvest]) 
-
-##### Uncommon (6)
-
-1 [Jötun Owl Keeper](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[J%C3%B6tun]+[Owl]+[Keeper]) 2 [Stromgald Crusader](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Stromgald]+[Crusader]) 1 [Mishra's Bauble](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mishra]+[Bauble]) 2 [Deathmark](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Deathmark]) 
-
-40 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Plains) 
-
-[Deal Another Hand](https://web.archive.org/web/20220814060204/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Krovikan+Scoundrel)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Snow-Covered+Plains)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Kjeldoran+War+Cry)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Deathmark)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Krovikan+Scoundrel)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-
-a:17:{i:0;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Plains";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"5";}i:1;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:5:"Swamp";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"9";}i:2;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Snow-Covered Plains";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";}i:3;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Squall Drifter";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:4;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Boreal Griffin";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";}i:5;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Jötun Owl Keeper";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:6;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Kjeldoran Outrider";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:7;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Surging Sentinels";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:8;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Krovikan Scoundrel";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";}i:9;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Stromgald Crusader";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";}i:10;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Zombie Musher";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:11;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Mishra's Bauble";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"1";}i:12;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Gelid Shackles";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"1";}i:13;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Kjeldoran War Cry";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"2";}i:14;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Deathmark";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"2";}i:15;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Feast of Flesh";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"5";}i:16;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Grim Harvest";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"2";}} 
-
-#### Gadiel Szleifer
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (15)
-
-1 [Goblin Rimerunner](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Goblin]+[Rimerunner]) 2 [Simian Brawler](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Simian]+[Brawler]) 2 [Arctic Nishoba](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Arctic]+[Nishoba]) 2 [Aurochs Herd](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Aurochs]+[Herd]) 2 [Boreal Druid](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Boreal]+[Druid]) 1 [Bull Aurochs](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Bull]+[Aurochs]) 2 [Frostweb Spider](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Frostweb]+[Spider]) 1 [Karplusan Strider](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Karplusan]+[Strider]) 2 [Ronom Hulk](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ronom]+[Hulk]) 
-
-##### Sorcery (5)
-
-1 [Into the North](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Into]+[the]+[North]) 4 [Sound the Call](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sound]+[the]+[Call]) 
-
-##### Instant (2)
-
-1 [Skred](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Skred]) 1 [Surging Flame](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Surging]+[Flame]) 
-
-##### Enchantment (1)
-
-1 [Surging Might](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Surging]+[Might]) 
-
-##### Land (17)
-
-7 [Forest](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Forest]) 6 [Mountain](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mountain]) 4 [Snow-Covered Forest](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Snow-Covered]+[Forest]) 
-
-40 Cards 
-
-##### Red (3)
-
-1 [Goblin Rimerunner](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Goblin]+[Rimerunner]) 1 [Skred](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Skred]) 1 [Surging Flame](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Surging]+[Flame]) 
-
-##### Green (20)
-
-2 [Simian Brawler](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Simian]+[Brawler]) 2 [Arctic Nishoba](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Arctic]+[Nishoba]) 2 [Aurochs Herd](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Aurochs]+[Herd]) 2 [Boreal Druid](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Boreal]+[Druid]) 1 [Bull Aurochs](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Bull]+[Aurochs]) 2 [Frostweb Spider](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Frostweb]+[Spider]) 1 [Karplusan Strider](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Karplusan]+[Strider]) 2 [Ronom Hulk](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ronom]+[Hulk]) 1 [Surging Might](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Surging]+[Might]) 1 [Into the North](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Into]+[the]+[North]) 4 [Sound the Call](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sound]+[the]+[Call]) 
-
-##### Colorless (17)
-
-7 [Forest](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Forest]) 6 [Mountain](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mountain]) 4 [Snow-Covered Forest](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Snow-Covered]+[Forest]) 
-
-40 Cards 
-
-##### 1 (3)
-
-2 [Boreal Druid](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Boreal]+[Druid]) 1 [Skred](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Skred]) 
-
-##### 2 (3)
-
-1 [Bull Aurochs](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Bull]+[Aurochs]) 1 [Surging Flame](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Surging]+[Flame]) 1 [Into the North](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Into]+[the]+[North]) 
-
-##### 3 (8)
-
-1 [Goblin Rimerunner](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Goblin]+[Rimerunner]) 2 [Frostweb Spider](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Frostweb]+[Spider]) 1 [Surging Might](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Surging]+[Might]) 4 [Sound the Call](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sound]+[the]+[Call]) 
-
-##### 4 (3)
-
-2 [Simian Brawler](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Simian]+[Brawler]) 1 [Karplusan Strider](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Karplusan]+[Strider]) 
-
-##### 5 (2)
-
-2 [Ronom Hulk](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ronom]+[Hulk]) 
-
-##### 6 (4)
-
-2 [Arctic Nishoba](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Arctic]+[Nishoba]) 2 [Aurochs Herd](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Aurochs]+[Herd]) 
-
-23 Cards 
-
-##### Common (37)
-
-7 [Forest](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Forest]) 6 [Mountain](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mountain]) 4 [Snow-Covered Forest](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Snow-Covered]+[Forest]) 1 [Goblin Rimerunner](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Goblin]+[Rimerunner]) 2 [Simian Brawler](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Simian]+[Brawler]) 2 [Aurochs Herd](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Aurochs]+[Herd]) 2 [Boreal Druid](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Boreal]+[Druid]) 1 [Bull Aurochs](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Bull]+[Aurochs]) 2 [Frostweb Spider](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Frostweb]+[Spider]) 2 [Ronom Hulk](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ronom]+[Hulk]) 1 [Surging Might](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Surging]+[Might]) 1 [Skred](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Skred]) 1 [Surging Flame](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Surging]+[Flame]) 1 [Into the North](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Into]+[the]+[North]) 4 [Sound the Call](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sound]+[the]+[Call]) 
-
-##### Uncommon (3)
-
-2 [Arctic Nishoba](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Arctic]+[Nishoba]) 1 [Karplusan Strider](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Karplusan]+[Strider]) 
-
-40 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest) 
-
-[Deal Another Hand](https://web.archive.org/web/20220814060204/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Ronom+Hulk)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Into+the+North)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Arctic+Nishoba)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Boreal+Druid)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Arctic+Nishoba)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Sound+the+Call)
-
-a:17:{i:0;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Forest";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"7";}i:1;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Mountain";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"6";}i:2;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Snow-Covered Forest";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";}i:3;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Goblin Rimerunner";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:4;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Simian Brawler";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";}i:5;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Arctic Nishoba";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";}i:6;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Aurochs Herd";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";}i:7;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Boreal Druid";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";}i:8;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Bull Aurochs";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:9;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Frostweb Spider";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";}i:10;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Karplusan Strider";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:11;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Ronom Hulk";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";}i:12;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Surging Might";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"1";}i:13;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:5:"Skred";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";}i:14;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Surging Flame";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";}i:15;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Into the North";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";}i:16;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Sound the Call";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";}} 
-
-#### Geoffrey Siron
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (16)
-
-1 [Simian Brawler](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Simian]+[Brawler]) 1 [Phyrexian Ironfoot](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Phyrexian]+[Ironfoot]) 1 [Disciple of Tevesh Szat](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Disciple]+[of]+[Tevesh]+[Szat]) 1 [Krovikan Scoundrel](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Krovikan]+[Scoundrel]) 1 [Rimebound Dead](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Rimebound]+[Dead]) 1 [Stromgald Crusader](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Stromgald]+[Crusader]) 1 [Tresserhorn Skyknight](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Tresserhorn]+[Skyknight]) 1 [Allosaurus Rider](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Allosaurus]+[Rider]) 1 [Boreal Druid](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Boreal]+[Druid]) 1 [Frostweb Spider](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Frostweb]+[Spider]) 1 [Karplusan Strider](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Karplusan]+[Strider]) 1 [Martyr of Spores](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Martyr]+[of]+[Spores]) 1 [Ohran Viper](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ohran]+[Viper]) 2 [Ronom Hulk](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ronom]+[Hulk]) 1 [Steam Spitter](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Steam]+[Spitter]) 
-
-##### Sorcery (3)
-
-2 [Feast of Flesh](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Feast]+[of]+[Flesh]) 1 [Into the North](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Into]+[the]+[North]) 
-
-##### Instant (3)
-
-1 [Chill to the Bone](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Chill]+[to]+[the]+[Bone]) 1 [Krovikan Rot](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Krovikan]+[Rot]) 1 [Resize](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Resize]) 
-
-##### Enchantment (1)
-
-1 [Surging Might](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Surging]+[Might]) 
-
-##### Land (17)
-
-7 [Forest](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Forest]) 6 [Swamp](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Swamp]) 1 [Snow-Covered Forest](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Snow-Covered]+[Forest]) 1 [Snow-Covered Mountain](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Snow-Covered]+[Mountain]) 1 [Snow-Covered Swamp](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Snow-Covered]+[Swamp]) 1 [Mouth of Ronom](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mouth]+[of]+[Ronom]) 
-
-40 Cards 
-
-##### Black (9)
-
-1 [Disciple of Tevesh Szat](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Disciple]+[of]+[Tevesh]+[Szat]) 1 [Krovikan Scoundrel](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Krovikan]+[Scoundrel]) 1 [Rimebound Dead](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Rimebound]+[Dead]) 1 [Stromgald Crusader](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Stromgald]+[Crusader]) 1 [Tresserhorn Skyknight](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Tresserhorn]+[Skyknight]) 1 [Chill to the Bone](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Chill]+[to]+[the]+[Bone]) 2 [Feast of Flesh](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Feast]+[of]+[Flesh]) 1 [Krovikan Rot](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Krovikan]+[Rot]) 
-
-##### Green (13)
-
-1 [Simian Brawler](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Simian]+[Brawler]) 1 [Allosaurus Rider](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Allosaurus]+[Rider]) 1 [Boreal Druid](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Boreal]+[Druid]) 1 [Frostweb Spider](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Frostweb]+[Spider]) 1 [Karplusan Strider](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Karplusan]+[Strider]) 1 [Martyr of Spores](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Martyr]+[of]+[Spores]) 1 [Ohran Viper](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ohran]+[Viper]) 2 [Ronom Hulk](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ronom]+[Hulk]) 1 [Steam Spitter](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Steam]+[Spitter]) 1 [Into the North](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Into]+[the]+[North]) 1 [Resize](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Resize]) 1 [Surging Might](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Surging]+[Might]) 
-
-##### Colorless (18)
-
-7 [Forest](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Forest]) 6 [Swamp](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Swamp]) 1 [Snow-Covered Forest](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Snow-Covered]+[Forest]) 1 [Snow-Covered Mountain](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Snow-Covered]+[Mountain]) 1 [Snow-Covered Swamp](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Snow-Covered]+[Swamp]) 1 [Mouth of Ronom](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mouth]+[of]+[Ronom]) 1 [Phyrexian Ironfoot](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Phyrexian]+[Ironfoot]) 
-
-40 Cards 
-
-##### 1 (5)
-
-1 [Rimebound Dead](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Rimebound]+[Dead]) 1 [Boreal Druid](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Boreal]+[Druid]) 1 [Martyr of Spores](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Martyr]+[of]+[Spores]) 2 [Feast of Flesh](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Feast]+[of]+[Flesh]) 
-
-##### 2 (4)
-
-1 [Krovikan Scoundrel](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Krovikan]+[Scoundrel]) 1 [Stromgald Crusader](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Stromgald]+[Crusader]) 1 [Into the North](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Into]+[the]+[North]) 1 [Resize](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Resize]) 
-
-##### 3 (5)
-
-1 [Phyrexian Ironfoot](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Phyrexian]+[Ironfoot]) 1 [Frostweb Spider](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Frostweb]+[Spider]) 1 [Ohran Viper](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ohran]+[Viper]) 1 [Krovikan Rot](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Krovikan]+[Rot]) 1 [Surging Might](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Surging]+[Might]) 
-
-##### 4 (4)
-
-1 [Simian Brawler](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Simian]+[Brawler]) 1 [Disciple of Tevesh Szat](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Disciple]+[of]+[Tevesh]+[Szat]) 1 [Karplusan Strider](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Karplusan]+[Strider]) 1 [Chill to the Bone](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Chill]+[to]+[the]+[Bone]) 
-
-##### 5 (3)
-
-2 [Ronom Hulk](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ronom]+[Hulk]) 1 [Steam Spitter](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Steam]+[Spitter]) 
-
-##### 7 (2)
-
-1 [Tresserhorn Skyknight](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Tresserhorn]+[Skyknight]) 1 [Allosaurus Rider](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Allosaurus]+[Rider]) 
-
-23 Cards 
-
-##### Common (30)
-
-7 [Forest](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Forest]) 6 [Swamp](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Swamp]) 1 [Snow-Covered Forest](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Snow-Covered]+[Forest]) 1 [Snow-Covered Mountain](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Snow-Covered]+[Mountain]) 1 [Snow-Covered Swamp](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Snow-Covered]+[Swamp]) 1 [Simian Brawler](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Simian]+[Brawler]) 1 [Disciple of Tevesh Szat](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Disciple]+[of]+[Tevesh]+[Szat]) 1 [Krovikan Scoundrel](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Krovikan]+[Scoundrel]) 1 [Rimebound Dead](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Rimebound]+[Dead]) 1 [Boreal Druid](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Boreal]+[Druid]) 1 [Frostweb Spider](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Frostweb]+[Spider]) 1 [Martyr of Spores](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Martyr]+[of]+[Spores]) 2 [Ronom Hulk](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ronom]+[Hulk]) 1 [Chill to the Bone](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Chill]+[to]+[the]+[Bone]) 2 [Feast of Flesh](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Feast]+[of]+[Flesh]) 1 [Into the North](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Into]+[the]+[North]) 1 [Surging Might](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Surging]+[Might]) 
-
-##### Uncommon (8)
-
-1 [Mouth of Ronom](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mouth]+[of]+[Ronom]) 1 [Phyrexian Ironfoot](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Phyrexian]+[Ironfoot]) 1 [Stromgald Crusader](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Stromgald]+[Crusader]) 1 [Tresserhorn Skyknight](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Tresserhorn]+[Skyknight]) 1 [Karplusan Strider](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Karplusan]+[Strider]) 1 [Steam Spitter](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Steam]+[Spitter]) 1 [Krovikan Rot](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Krovikan]+[Rot]) 1 [Resize](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Resize]) 
-
-##### Rare (2)
-
-1 [Allosaurus Rider](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Allosaurus]+[Rider]) 1 [Ohran Viper](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ohran]+[Viper]) 
-
-40 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest) 
-
-[Deal Another Hand](https://web.archive.org/web/20220814060204/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Tresserhorn+Skyknight)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Simian+Brawler)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Ohran+Viper)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Karplusan+Strider)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Snow-Covered+Swamp)
-
-a:27:{i:0;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Forest";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"7";}i:1;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:5:"Swamp";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"6";}i:2;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Snow-Covered Forest";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";}i:3;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:21:"Snow-Covered Mountain";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";}i:4;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Snow-Covered Swamp";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";}i:5;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Mouth of Ronom";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";}i:6;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Simian Brawler";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:7;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Phyrexian Ironfoot";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:8;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:23:"Disciple of Tevesh Szat";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:9;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Krovikan Scoundrel";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:10;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Rimebound Dead";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:11;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Stromgald Crusader";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:12;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:21:"Tresserhorn Skyknight";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:13;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Allosaurus Rider";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:14;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Boreal Druid";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:15;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Frostweb Spider";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:16;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Karplusan Strider";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:17;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Martyr of Spores";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:18;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Ohran Viper";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:19;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Ronom Hulk";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";}i:20;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Steam Spitter";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:21;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Chill to the Bone";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";}i:22;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Feast of Flesh";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"2";}i:23;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Krovikan Rot";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";}i:24;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Into the North";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";}i:25;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Resize";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";}i:26;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Surging Might";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"1";}} 
-
-#### Carlos E Romao
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (20)
-
-1 [Phyrexian Ironfoot](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Phyrexian]+[Ironfoot]) 2 [Disciple of Tevesh Szat](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Disciple]+[of]+[Tevesh]+[Szat]) 2 [Gutless Ghoul](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Gutless]+[Ghoul]) 1 [Krovikan Scoundrel](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Krovikan]+[Scoundrel]) 1 [Rimebound Dead](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Rimebound]+[Dead]) 2 [Zombie Musher](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Zombie]+[Musher]) 1 [Earthen Goo](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Earthen]+[Goo]) 2 [Goblin Furrier](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Goblin]+[Furrier]) 1 [Goblin Rimerunner](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Goblin]+[Rimerunner]) 1 [Martyr of Ashes](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Martyr]+[of]+[Ashes]) 1 [Orcish Bloodpainter](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Orcish]+[Bloodpainter]) 2 [Stalking Yeti](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Stalking]+[Yeti]) 3 [Thermopod](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Thermopod]) 
-
-##### Instant (3)
-
-1 [Chill to the Bone](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Chill]+[to]+[the]+[Bone]) 1 [Grim Harvest](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Grim]+[Harvest]) 1 [Soul Spike](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Soul]+[Spike]) 
-
-##### Land (17)
-
-7 [Mountain](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mountain]) 6 [Swamp](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Swamp]) 1 [Snow-Covered Mountain](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Snow-Covered]+[Mountain]) 2 [Snow-Covered Swamp](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Snow-Covered]+[Swamp]) 1 [Mouth of Ronom](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mouth]+[of]+[Ronom]) 
-
-40 Cards 
-
-##### Black (11)
-
-2 [Disciple of Tevesh Szat](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Disciple]+[of]+[Tevesh]+[Szat]) 2 [Gutless Ghoul](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Gutless]+[Ghoul]) 1 [Krovikan Scoundrel](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Krovikan]+[Scoundrel]) 1 [Rimebound Dead](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Rimebound]+[Dead]) 2 [Zombie Musher](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Zombie]+[Musher]) 1 [Chill to the Bone](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Chill]+[to]+[the]+[Bone]) 1 [Grim Harvest](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Grim]+[Harvest]) 1 [Soul Spike](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Soul]+[Spike]) 
-
-##### Red (11)
-
-1 [Earthen Goo](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Earthen]+[Goo]) 2 [Goblin Furrier](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Goblin]+[Furrier]) 1 [Goblin Rimerunner](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Goblin]+[Rimerunner]) 1 [Martyr of Ashes](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Martyr]+[of]+[Ashes]) 1 [Orcish Bloodpainter](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Orcish]+[Bloodpainter]) 2 [Stalking Yeti](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Stalking]+[Yeti]) 3 [Thermopod](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Thermopod]) 
-
-##### Colorless (18)
-
-7 [Mountain](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mountain]) 6 [Swamp](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Swamp]) 1 [Snow-Covered Mountain](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Snow-Covered]+[Mountain]) 2 [Snow-Covered Swamp](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Snow-Covered]+[Swamp]) 1 [Mouth of Ronom](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mouth]+[of]+[Ronom]) 1 [Phyrexian Ironfoot](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Phyrexian]+[Ironfoot]) 
-
-40 Cards 
-
-##### 1 (2)
-
-1 [Rimebound Dead](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Rimebound]+[Dead]) 1 [Martyr of Ashes](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Martyr]+[of]+[Ashes]) 
-
-##### 2 (4)
-
-1 [Krovikan Scoundrel](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Krovikan]+[Scoundrel]) 2 [Goblin Furrier](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Goblin]+[Furrier]) 1 [Grim Harvest](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Grim]+[Harvest]) 
-
-##### 3 (6)
-
-1 [Phyrexian Ironfoot](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Phyrexian]+[Ironfoot]) 2 [Gutless Ghoul](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Gutless]+[Ghoul]) 1 [Earthen Goo](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Earthen]+[Goo]) 1 [Goblin Rimerunner](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Goblin]+[Rimerunner]) 1 [Orcish Bloodpainter](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Orcish]+[Bloodpainter]) 
-
-##### 4 (7)
-
-2 [Disciple of Tevesh Szat](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Disciple]+[of]+[Tevesh]+[Szat]) 2 [Zombie Musher](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Zombie]+[Musher]) 2 [Stalking Yeti](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Stalking]+[Yeti]) 1 [Chill to the Bone](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Chill]+[to]+[the]+[Bone]) 
-
-##### 5 (3)
-
-3 [Thermopod](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Thermopod]) 
-
-##### 7 (1)
-
-1 [Soul Spike](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Soul]+[Spike]) 
-
-23 Cards 
-
-##### Common (34)
-
-7 [Mountain](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mountain]) 6 [Swamp](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Swamp]) 1 [Snow-Covered Mountain](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Snow-Covered]+[Mountain]) 2 [Snow-Covered Swamp](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Snow-Covered]+[Swamp]) 2 [Disciple of Tevesh Szat](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Disciple]+[of]+[Tevesh]+[Szat]) 2 [Gutless Ghoul](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Gutless]+[Ghoul]) 1 [Krovikan Scoundrel](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Krovikan]+[Scoundrel]) 1 [Rimebound Dead](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Rimebound]+[Dead]) 2 [Zombie Musher](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Zombie]+[Musher]) 2 [Goblin Furrier](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Goblin]+[Furrier]) 1 [Goblin Rimerunner](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Goblin]+[Rimerunner]) 1 [Martyr of Ashes](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Martyr]+[of]+[Ashes]) 1 [Orcish Bloodpainter](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Orcish]+[Bloodpainter]) 3 [Thermopod](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Thermopod]) 1 [Chill to the Bone](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Chill]+[to]+[the]+[Bone]) 1 [Grim Harvest](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Grim]+[Harvest]) 
-
-##### Uncommon (5)
-
-1 [Mouth of Ronom](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mouth]+[of]+[Ronom]) 1 [Phyrexian Ironfoot](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Phyrexian]+[Ironfoot]) 1 [Earthen Goo](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Earthen]+[Goo]) 2 [Stalking Yeti](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Stalking]+[Yeti]) 
-
-##### Rare (1)
-
-1 [Soul Spike](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Soul]+[Spike]) 
-
-40 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain) 
-
-[Deal Another Hand](https://web.archive.org/web/20220814060204/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Stalking+Yeti)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Krovikan+Scoundrel)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Goblin+Furrier)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Thermopod)
-
-a:21:{i:0;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Mountain";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"7";}i:1;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:5:"Swamp";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"6";}i:2;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:21:"Snow-Covered Mountain";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";}i:3;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Snow-Covered Swamp";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"2";}i:4;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Mouth of Ronom";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";}i:5;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Phyrexian Ironfoot";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:6;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:23:"Disciple of Tevesh Szat";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";}i:7;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Gutless Ghoul";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";}i:8;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Krovikan Scoundrel";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:9;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Rimebound Dead";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:10;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Zombie Musher";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";}i:11;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Earthen Goo";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:12;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Goblin Furrier";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";}i:13;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Goblin Rimerunner";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:14;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Martyr of Ashes";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:15;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Orcish Bloodpainter";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:16;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Stalking Yeti";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";}i:17;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Thermopod";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";}i:18;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Chill to the Bone";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";}i:19;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Grim Harvest";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";}i:20;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Soul Spike";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";}} 
-
-#### Sam Stein
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (17)
-
-1 [Phyrexian Ironfoot](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Phyrexian]+[Ironfoot]) 1 [Adarkar Windform](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Adarkar]+[Windform]) 5 [Frost Raptor](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Frost]+[Raptor]) 2 [Krovikan Mist](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Krovikan]+[Mist]) 2 [Rimefeather Owl](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Rimefeather]+[Owl]) 1 [Rimewind Taskmage](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Rimewind]+[Taskmage]) 1 [Ronom Serpent](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ronom]+[Serpent]) 1 [Vexing Sphinx](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Vexing]+[Sphinx]) 1 [Goblin Rimerunner](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Goblin]+[Rimerunner]) 2 [Ohran Yeti](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ohran]+[Yeti]) 
-
-##### Instant (4)
-
-1 [Thermal Flux](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Thermal]+[Flux]) 2 [Skred](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Skred]) 1 [Surging Flame](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Surging]+[Flame]) 
-
-##### Enchantment (2)
-
-1 [Frozen Solid](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Frozen]+[Solid]) 1 [Krovikan Whispers](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Krovikan]+[Whispers]) 
-
-##### Land (17)
-
-7 [Island](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Island]) 5 [Mountain](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mountain]) 3 [Snow-Covered Island](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Snow-Covered]+[Island]) 1 [Snow-Covered Mountain](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Snow-Covered]+[Mountain]) 1 [Boreal Shelf](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Boreal]+[Shelf]) 
-
-40 Cards 
-
-##### Blue (16)
-
-1 [Adarkar Windform](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Adarkar]+[Windform]) 5 [Frost Raptor](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Frost]+[Raptor]) 2 [Krovikan Mist](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Krovikan]+[Mist]) 2 [Rimefeather Owl](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Rimefeather]+[Owl]) 1 [Rimewind Taskmage](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Rimewind]+[Taskmage]) 1 [Ronom Serpent](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ronom]+[Serpent]) 1 [Vexing Sphinx](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Vexing]+[Sphinx]) 1 [Frozen Solid](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Frozen]+[Solid]) 1 [Krovikan Whispers](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Krovikan]+[Whispers]) 1 [Thermal Flux](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Thermal]+[Flux]) 
-
-##### Red (6)
-
-1 [Goblin Rimerunner](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Goblin]+[Rimerunner]) 2 [Ohran Yeti](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ohran]+[Yeti]) 2 [Skred](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Skred]) 1 [Surging Flame](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Surging]+[Flame]) 
-
-##### Colorless (18)
-
-7 [Island](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Island]) 5 [Mountain](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mountain]) 3 [Snow-Covered Island](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Snow-Covered]+[Island]) 1 [Snow-Covered Mountain](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Snow-Covered]+[Mountain]) 1 [Boreal Shelf](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Boreal]+[Shelf]) 1 [Phyrexian Ironfoot](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Phyrexian]+[Ironfoot]) 
-
-40 Cards 
-
-##### 1 (3)
-
-1 [Thermal Flux](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Thermal]+[Flux]) 2 [Skred](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Skred]) 
-
-##### 2 (4)
-
-2 [Krovikan Mist](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Krovikan]+[Mist]) 1 [Rimewind Taskmage](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Rimewind]+[Taskmage]) 1 [Surging Flame](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Surging]+[Flame]) 
-
-##### 3 (9)
-
-1 [Phyrexian Ironfoot](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Phyrexian]+[Ironfoot]) 5 [Frost Raptor](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Frost]+[Raptor]) 1 [Vexing Sphinx](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Vexing]+[Sphinx]) 1 [Goblin Rimerunner](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Goblin]+[Rimerunner]) 1 [Frozen Solid](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Frozen]+[Solid]) 
-
-##### 4 (3)
-
-2 [Ohran Yeti](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ohran]+[Yeti]) 1 [Krovikan Whispers](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Krovikan]+[Whispers]) 
-
-##### 5 (1)
-
-1 [Adarkar Windform](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Adarkar]+[Windform]) 
-
-##### 6 (1)
-
-1 [Ronom Serpent](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ronom]+[Serpent]) 
-
-##### 7 (2)
-
-2 [Rimefeather Owl](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Rimefeather]+[Owl]) 
-
-23 Cards 
-
-##### Common (33)
-
-7 [Island](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Island]) 5 [Mountain](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mountain]) 3 [Snow-Covered Island](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Snow-Covered]+[Island]) 1 [Snow-Covered Mountain](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Snow-Covered]+[Mountain]) 5 [Frost Raptor](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Frost]+[Raptor]) 2 [Krovikan Mist](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Krovikan]+[Mist]) 1 [Rimewind Taskmage](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Rimewind]+[Taskmage]) 1 [Ronom Serpent](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ronom]+[Serpent]) 1 [Goblin Rimerunner](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Goblin]+[Rimerunner]) 2 [Ohran Yeti](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ohran]+[Yeti]) 1 [Frozen Solid](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Frozen]+[Solid]) 1 [Thermal Flux](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Thermal]+[Flux]) 2 [Skred](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Skred]) 1 [Surging Flame](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Surging]+[Flame]) 
-
-##### Uncommon (4)
-
-1 [Boreal Shelf](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Boreal]+[Shelf]) 1 [Phyrexian Ironfoot](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Phyrexian]+[Ironfoot]) 1 [Adarkar Windform](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Adarkar]+[Windform]) 1 [Krovikan Whispers](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Krovikan]+[Whispers]) 
-
-##### Rare (3)
-
-2 [Rimefeather Owl](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Rimefeather]+[Owl]) 1 [Vexing Sphinx](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Vexing]+[Sphinx]) 
-
-40 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island) 
-
-[Deal Another Hand](https://web.archive.org/web/20220814060204/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Phyrexian+Ironfoot)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Frozen+Solid)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Frost+Raptor)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Surging+Flame)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Ohran+Yeti)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-
-a:20:{i:0;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Island";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"7";}i:1;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Mountain";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"5";}i:2;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Snow-Covered Island";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"3";}i:3;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:21:"Snow-Covered Mountain";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";}i:4;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Boreal Shelf";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";}i:5;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Phyrexian Ironfoot";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:6;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Adarkar Windform";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:7;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Frost Raptor";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"5";}i:8;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Krovikan Mist";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";}i:9;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Rimefeather Owl";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";}i:10;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Rimewind Taskmage";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:11;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Ronom Serpent";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:12;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Vexing Sphinx";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:13;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Goblin Rimerunner";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:14;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Ohran Yeti";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";}i:15;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Frozen Solid";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"1";}i:16;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Krovikan Whispers";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"1";}i:17;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Thermal Flux";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";}i:18;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:5:"Skred";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"2";}i:19;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Surging Flame";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";}} 
-
-#### Andre Coimbra
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (16)
-
-1 [Balduvian Fallen](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Balduvian]+[Fallen]) 2 [Disciple of Tevesh Szat](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Disciple]+[of]+[Tevesh]+[Szat]) 1 [Gutless Ghoul](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Gutless]+[Ghoul]) 1 [Herald of Leshrac](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Herald]+[of]+[Leshrac]) 1 [Earthen Goo](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Earthen]+[Goo]) 1 [Karplusan Wolverine](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Karplusan]+[Wolverine]) 3 [Martyr of Ashes](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Martyr]+[of]+[Ashes]) 1 [Ohran Yeti](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ohran]+[Yeti]) 1 [Rimescale Dragon](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Rimescale]+[Dragon]) 1 [Stalking Yeti](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Stalking]+[Yeti]) 2 [Deepfire Elemental](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Deepfire]+[Elemental]) 1 [Garza Zol, Plague Queen](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Garza]+[Zol,]+[Plague]+[Queen]) 
-
-##### Sorcery (1)
-
-1 [Feast of Flesh](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Feast]+[of]+[Flesh]) 
-
-##### Instant (4)
-
-3 [Chill to the Bone](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Chill]+[to]+[the]+[Bone]) 1 [Surging Flame](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Surging]+[Flame]) 
-
-##### Enchantment (1)
-
-1 [Krovikan Whispers](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Krovikan]+[Whispers]) 
-
-##### Land (18)
-
-1 [Snow-Covered Island](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Snow-Covered]+[Island]) 2 [Island](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Island]) 6 [Mountain](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mountain]) 8 [Swamp](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Swamp]) 1 [Snow-Covered Mountain](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Snow-Covered]+[Mountain]) 
-
-40 Cards 
-
-##### Blue (1)
-
-1 [Krovikan Whispers](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Krovikan]+[Whispers]) 
-
-##### Black (9)
-
-1 [Balduvian Fallen](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Balduvian]+[Fallen]) 2 [Disciple of Tevesh Szat](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Disciple]+[of]+[Tevesh]+[Szat]) 1 [Gutless Ghoul](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Gutless]+[Ghoul]) 1 [Herald of Leshrac](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Herald]+[of]+[Leshrac]) 3 [Chill to the Bone](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Chill]+[to]+[the]+[Bone]) 1 [Feast of Flesh](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Feast]+[of]+[Flesh]) 
-
-##### Red (9)
-
-1 [Earthen Goo](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Earthen]+[Goo]) 1 [Karplusan Wolverine](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Karplusan]+[Wolverine]) 3 [Martyr of Ashes](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Martyr]+[of]+[Ashes]) 1 [Ohran Yeti](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ohran]+[Yeti]) 1 [Rimescale Dragon](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Rimescale]+[Dragon]) 1 [Stalking Yeti](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Stalking]+[Yeti]) 1 [Surging Flame](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Surging]+[Flame]) 
-
-##### Multi colored (3)
-
-2 [Deepfire Elemental](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Deepfire]+[Elemental]) 1 [Garza Zol, Plague Queen](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Garza]+[Zol,]+[Plague]+[Queen]) 
-
-##### Colorless (18)
-
-1 [Snow-Covered Island](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Snow-Covered]+[Island]) 2 [Island](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Island]) 6 [Mountain](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mountain]) 8 [Swamp](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Swamp]) 1 [Snow-Covered Mountain](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Snow-Covered]+[Mountain]) 
-
-40 Cards 
-
-##### 1 (5)
-
-1 [Karplusan Wolverine](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Karplusan]+[Wolverine]) 3 [Martyr of Ashes](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Martyr]+[of]+[Ashes]) 1 [Feast of Flesh](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Feast]+[of]+[Flesh]) 
-
-##### 2 (1)
-
-1 [Surging Flame](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Surging]+[Flame]) 
-
-##### 3 (2)
-
-1 [Gutless Ghoul](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Gutless]+[Ghoul]) 1 [Earthen Goo](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Earthen]+[Goo]) 
-
-##### 4 (9)
-
-1 [Balduvian Fallen](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Balduvian]+[Fallen]) 2 [Disciple of Tevesh Szat](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Disciple]+[of]+[Tevesh]+[Szat]) 1 [Ohran Yeti](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ohran]+[Yeti]) 1 [Stalking Yeti](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Stalking]+[Yeti]) 1 [Krovikan Whispers](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Krovikan]+[Whispers]) 3 [Chill to the Bone](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Chill]+[to]+[the]+[Bone]) 
-
-##### 6 (2)
-
-2 [Deepfire Elemental](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Deepfire]+[Elemental]) 
-
-##### 7 (3)
-
-1 [Herald of Leshrac](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Herald]+[of]+[Leshrac]) 1 [Rimescale Dragon](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Rimescale]+[Dragon]) 1 [Garza Zol, Plague Queen](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Garza]+[Zol,]+[Plague]+[Queen]) 
-
-22 Cards 
-
-##### Common (31)
-
-1 [Snow-Covered Island](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Snow-Covered]+[Island]) 2 [Island](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Island]) 6 [Mountain](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mountain]) 8 [Swamp](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Swamp]) 1 [Snow-Covered Mountain](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Snow-Covered]+[Mountain]) 2 [Disciple of Tevesh Szat](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Disciple]+[of]+[Tevesh]+[Szat]) 1 [Gutless Ghoul](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Gutless]+[Ghoul]) 1 [Karplusan Wolverine](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Karplusan]+[Wolverine]) 3 [Martyr of Ashes](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Martyr]+[of]+[Ashes]) 1 [Ohran Yeti](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ohran]+[Yeti]) 3 [Chill to the Bone](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Chill]+[to]+[the]+[Bone]) 1 [Feast of Flesh](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Feast]+[of]+[Flesh]) 1 [Surging Flame](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Surging]+[Flame]) 
-
-##### Uncommon (6)
-
-1 [Balduvian Fallen](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Balduvian]+[Fallen]) 1 [Earthen Goo](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Earthen]+[Goo]) 1 [Stalking Yeti](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Stalking]+[Yeti]) 2 [Deepfire Elemental](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Deepfire]+[Elemental]) 1 [Krovikan Whispers](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Krovikan]+[Whispers]) 
-
-##### Rare (3)
-
-1 [Herald of Leshrac](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Herald]+[of]+[Leshrac]) 1 [Rimescale Dragon](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Rimescale]+[Dragon]) 1 [Garza Zol, Plague Queen](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Garza]+[Zol,]+[Plague]+[Queen]) 
-
-40 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Snow-Covered+Island) 
-
-[Deal Another Hand](https://web.archive.org/web/20220814060204/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Deepfire+Elemental)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Gutless+Ghoul)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Surging+Flame)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Deepfire+Elemental)
-
-a:21:{i:0;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Snow-Covered Island";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";}i:1;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Island";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"2";}i:2;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Mountain";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"6";}i:3;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:5:"Swamp";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"8";}i:4;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:21:"Snow-Covered Mountain";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";}i:5;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Balduvian Fallen";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:6;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:23:"Disciple of Tevesh Szat";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";}i:7;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Gutless Ghoul";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:8;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Herald of Leshrac";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:9;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Earthen Goo";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:10;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Karplusan Wolverine";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:11;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Martyr of Ashes";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";}i:12;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Ohran Yeti";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:13;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Rimescale Dragon";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:14;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Stalking Yeti";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:15;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Deepfire Elemental";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";}i:16;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:23:"Garza Zol, Plague Queen";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:17;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Krovikan Whispers";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"1";}i:18;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Chill to the Bone";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"3";}i:19;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Feast of Flesh";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";}i:20;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Surging Flame";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";}} 
-
-#### Raphael Levy
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (22)
-
-1 [Earthen Goo](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Earthen]+[Goo]) 1 [Goblin Rimerunner](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Goblin]+[Rimerunner]) 1 [Orcish Bloodpainter](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Orcish]+[Bloodpainter]) 2 [Thermopod](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Thermopod]) 2 [Aurochs Herd](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Aurochs]+[Herd]) 2 [Boreal Centaur](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Boreal]+[Centaur]) 2 [Boreal Druid](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Boreal]+[Druid]) 3 [Bull Aurochs](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Bull]+[Aurochs]) 1 [Karplusan Strider](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Karplusan]+[Strider]) 3 [Martyr of Spores](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Martyr]+[of]+[Spores]) 1 [Ohran Viper](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ohran]+[Viper]) 1 [Ronom Hulk](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ronom]+[Hulk]) 2 [Simian Brawler](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Simian]+[Brawler]) 
-
-##### Enchantment (1)
-
-1 [Hibernation's End](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Hibernation]+[End]) 
-
-##### Land (17)
-
-9 [Forest](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Forest]) 6 [Mountain](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mountain]) 1 [Snow-Covered Forest](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Snow-Covered]+[Forest]) 1 [Mouth of Ronom](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mouth]+[of]+[Ronom]) 
-
-40 Cards 
-
-##### Red (5)
-
-1 [Earthen Goo](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Earthen]+[Goo]) 1 [Goblin Rimerunner](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Goblin]+[Rimerunner]) 1 [Orcish Bloodpainter](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Orcish]+[Bloodpainter]) 2 [Thermopod](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Thermopod]) 
-
-##### Green (18)
-
-2 [Aurochs Herd](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Aurochs]+[Herd]) 2 [Boreal Centaur](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Boreal]+[Centaur]) 2 [Boreal Druid](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Boreal]+[Druid]) 3 [Bull Aurochs](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Bull]+[Aurochs]) 1 [Karplusan Strider](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Karplusan]+[Strider]) 3 [Martyr of Spores](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Martyr]+[of]+[Spores]) 1 [Ohran Viper](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ohran]+[Viper]) 1 [Ronom Hulk](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ronom]+[Hulk]) 2 [Simian Brawler](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Simian]+[Brawler]) 1 [Hibernation's End](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Hibernation]+[End]) 
-
-##### Colorless (17)
-
-9 [Forest](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Forest]) 6 [Mountain](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mountain]) 1 [Snow-Covered Forest](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Snow-Covered]+[Forest]) 1 [Mouth of Ronom](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mouth]+[of]+[Ronom]) 
-
-40 Cards 
-
-##### 1 (5)
-
-2 [Boreal Druid](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Boreal]+[Druid]) 3 [Martyr of Spores](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Martyr]+[of]+[Spores]) 
-
-##### 2 (5)
-
-2 [Boreal Centaur](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Boreal]+[Centaur]) 3 [Bull Aurochs](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Bull]+[Aurochs]) 
-
-##### 3 (4)
-
-1 [Earthen Goo](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Earthen]+[Goo]) 1 [Goblin Rimerunner](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Goblin]+[Rimerunner]) 1 [Orcish Bloodpainter](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Orcish]+[Bloodpainter]) 1 [Ohran Viper](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ohran]+[Viper]) 
-
-##### 4 (3)
-
-1 [Karplusan Strider](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Karplusan]+[Strider]) 2 [Simian Brawler](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Simian]+[Brawler]) 
-
-##### 5 (4)
-
-2 [Thermopod](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Thermopod]) 1 [Ronom Hulk](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ronom]+[Hulk]) 1 [Hibernation's End](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Hibernation]+[End]) 
-
-##### 6 (2)
-
-2 [Aurochs Herd](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Aurochs]+[Herd]) 
-
-23 Cards 
-
-##### Common (35)
-
-9 [Forest](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Forest]) 6 [Mountain](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mountain]) 1 [Snow-Covered Forest](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Snow-Covered]+[Forest]) 1 [Goblin Rimerunner](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Goblin]+[Rimerunner]) 1 [Orcish Bloodpainter](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Orcish]+[Bloodpainter]) 2 [Thermopod](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Thermopod]) 2 [Aurochs Herd](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Aurochs]+[Herd]) 2 [Boreal Centaur](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Boreal]+[Centaur]) 2 [Boreal Druid](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Boreal]+[Druid]) 3 [Bull Aurochs](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Bull]+[Aurochs]) 3 [Martyr of Spores](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Martyr]+[of]+[Spores]) 1 [Ronom Hulk](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ronom]+[Hulk]) 2 [Simian Brawler](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Simian]+[Brawler]) 
-
-##### Uncommon (3)
-
-1 [Mouth of Ronom](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mouth]+[of]+[Ronom]) 1 [Earthen Goo](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Earthen]+[Goo]) 1 [Karplusan Strider](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Karplusan]+[Strider]) 
-
-##### Rare (2)
-
-1 [Ohran Viper](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ohran]+[Viper]) 1 [Hibernation's End](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Hibernation]+[End]) 
-
-40 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest) 
-
-[Deal Another Hand](https://web.archive.org/web/20220814060204/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Martyr+of+Spores)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Earthen+Goo)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Bull+Aurochs)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-
-a:18:{i:0;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Forest";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"9";}i:1;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Mountain";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"6";}i:2;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Snow-Covered Forest";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";}i:3;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Mouth of Ronom";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";}i:4;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Earthen Goo";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:5;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Goblin Rimerunner";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:6;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Orcish Bloodpainter";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:7;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Thermopod";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";}i:8;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Aurochs Herd";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";}i:9;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Boreal Centaur";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";}i:10;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Boreal Druid";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";}i:11;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Bull Aurochs";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";}i:12;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Karplusan Strider";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:13;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Martyr of Spores";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";}i:14;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Ohran Viper";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:15;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Ronom Hulk";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:16;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Simian Brawler";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";}i:17;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Hibernation's End";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"1";}} 
-
-#### Shu Komura
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (15)
-
-1 [Field Marshal](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Field]+[Marshal]) 2 [Boreal Griffin](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Boreal]+[Griffin]) 2 [Kjeldoran Outrider](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Kjeldoran]+[Outrider]) 1 [Martyr of Sands](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Martyr]+[of]+[Sands]) 2 [Ronom Unicorn](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ronom]+[Unicorn]) 2 [Squall Drifter](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Squall]+[Drifter]) 4 [Surging Sentinels](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Surging]+[Sentinels]) 1 [White Shield Crusader](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[White]+[Shield]+[Crusader]) 
-
-##### Instant (5)
-
-4 [Kjeldoran War Cry](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Kjeldoran]+[War]+[Cry]) 1 [Swift Maneuver](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Swift]+[Maneuver]) 
-
-##### Enchantment (3)
-
-3 [Gelid Shackles](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Gelid]+[Shackles]) 
-
-##### Land (17)
-
-15 [Plains](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Plains]) 1 [Snow-Covered Mountain](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Snow-Covered]+[Mountain]) 1 [Snow-Covered Plains](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Snow-Covered]+[Plains]) 
-
-40 Cards 
-
-##### White (23)
-
-1 [Field Marshal](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Field]+[Marshal]) 2 [Boreal Griffin](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Boreal]+[Griffin]) 2 [Kjeldoran Outrider](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Kjeldoran]+[Outrider]) 1 [Martyr of Sands](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Martyr]+[of]+[Sands]) 2 [Ronom Unicorn](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ronom]+[Unicorn]) 2 [Squall Drifter](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Squall]+[Drifter]) 4 [Surging Sentinels](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Surging]+[Sentinels]) 1 [White Shield Crusader](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[White]+[Shield]+[Crusader]) 3 [Gelid Shackles](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Gelid]+[Shackles]) 4 [Kjeldoran War Cry](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Kjeldoran]+[War]+[Cry]) 1 [Swift Maneuver](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Swift]+[Maneuver]) 
-
-##### Colorless (17)
-
-15 [Plains](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Plains]) 1 [Snow-Covered Mountain](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Snow-Covered]+[Mountain]) 1 [Snow-Covered Plains](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Snow-Covered]+[Plains]) 
-
-40 Cards 
-
-##### 1 (4)
-
-1 [Martyr of Sands](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Martyr]+[of]+[Sands]) 3 [Gelid Shackles](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Gelid]+[Shackles]) 
-
-##### 2 (12)
-
-2 [Kjeldoran Outrider](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Kjeldoran]+[Outrider]) 2 [Ronom Unicorn](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ronom]+[Unicorn]) 2 [Squall Drifter](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Squall]+[Drifter]) 1 [White Shield Crusader](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[White]+[Shield]+[Crusader]) 4 [Kjeldoran War Cry](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Kjeldoran]+[War]+[Cry]) 1 [Swift Maneuver](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Swift]+[Maneuver]) 
-
-##### 3 (5)
-
-1 [Field Marshal](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Field]+[Marshal]) 4 [Surging Sentinels](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Surging]+[Sentinels]) 
-
-##### 5 (2)
-
-2 [Boreal Griffin](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Boreal]+[Griffin]) 
-
-23 Cards 
-
-##### Common (38)
-
-15 [Plains](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Plains]) 1 [Snow-Covered Mountain](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Snow-Covered]+[Mountain]) 1 [Snow-Covered Plains](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Snow-Covered]+[Plains]) 2 [Boreal Griffin](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Boreal]+[Griffin]) 2 [Kjeldoran Outrider](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Kjeldoran]+[Outrider]) 1 [Martyr of Sands](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Martyr]+[of]+[Sands]) 2 [Ronom Unicorn](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ronom]+[Unicorn]) 2 [Squall Drifter](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Squall]+[Drifter]) 4 [Surging Sentinels](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Surging]+[Sentinels]) 3 [Gelid Shackles](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Gelid]+[Shackles]) 4 [Kjeldoran War Cry](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Kjeldoran]+[War]+[Cry]) 1 [Swift Maneuver](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Swift]+[Maneuver]) 
-
-##### Uncommon (1)
-
-1 [White Shield Crusader](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[White]+[Shield]+[Crusader]) 
-
-##### Rare (1)
-
-1 [Field Marshal](https://web.archive.org/web/20220814060204/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Field]+[Marshal]) 
-
-40 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Plains) 
-
-[Deal Another Hand](https://web.archive.org/web/20220814060204/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Plains)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Plains)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Surging+Sentinels)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Plains)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Gelid+Shackles)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Plains)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Martyr+of+Sands)
-
-a:14:{i:0;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Plains";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"15";}i:1;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:21:"Snow-Covered Mountain";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";}i:2;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Snow-Covered Plains";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";}i:3;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Field Marshal";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:4;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Boreal Griffin";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";}i:5;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Kjeldoran Outrider";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";}i:6;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Martyr of Sands";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:7;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Ronom Unicorn";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";}i:8;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Squall Drifter";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";}i:9;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Surging Sentinels";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:10;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:21:"White Shield Crusader";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:11;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Gelid Shackles";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"3";}i:12;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Kjeldoran War Cry";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";}i:13;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Swift Maneuver";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";}} 
+<section class="archive-deck" data-deck id="sean_inoue">
+<h2>Sean Inoue</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (40)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (12)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Squall]+[Drifter]">Squall Drifter</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Boreal]+[Griffin]">Boreal Griffin</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[J%C3%B6tun]+[Owl]+[Keeper]">Jötun Owl Keeper</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Kjeldoran]+[Outrider]">Kjeldoran Outrider</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Surging]+[Sentinels]">Surging Sentinels</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Krovikan]+[Scoundrel]">Krovikan Scoundrel</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Stromgald]+[Crusader]">Stromgald Crusader</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Zombie]+[Musher]">Zombie Musher</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (7)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Deathmark]">Deathmark</a></li>
+<li data-quantity="5"><span class="archive-deck-quantity">5</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Feast]+[of]+[Flesh]">Feast of Flesh</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (4)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Kjeldoran]+[War]+[Cry]">Kjeldoran War Cry</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Grim]+[Harvest]">Grim Harvest</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (1)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mishra]+[Bauble]">Mishra's Bauble</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (1)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Gelid]+[Shackles]">Gelid Shackles</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (15)</h4>
+<ul>
+<li data-quantity="5"><span class="archive-deck-quantity">5</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Plains]">Plains</a></li>
+<li data-quantity="9"><span class="archive-deck-quantity">9</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Swamp]">Swamp</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Snow-Covered]+[Plains]">Snow-Covered Plains</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
+
+<section class="archive-deck" data-deck id="gadiel_szleifer">
+<h2>Gadiel Szleifer</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (40)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (15)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Goblin]+[Rimerunner]">Goblin Rimerunner</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Simian]+[Brawler]">Simian Brawler</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Arctic]+[Nishoba]">Arctic Nishoba</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Aurochs]+[Herd]">Aurochs Herd</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Boreal]+[Druid]">Boreal Druid</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Bull]+[Aurochs]">Bull Aurochs</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Frostweb]+[Spider]">Frostweb Spider</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Karplusan]+[Strider]">Karplusan Strider</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ronom]+[Hulk]">Ronom Hulk</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (5)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Into]+[the]+[North]">Into the North</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sound]+[the]+[Call]">Sound the Call</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (2)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Skred]">Skred</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Surging]+[Flame]">Surging Flame</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (1)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Surging]+[Might]">Surging Might</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (17)</h4>
+<ul>
+<li data-quantity="7"><span class="archive-deck-quantity">7</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Forest]">Forest</a></li>
+<li data-quantity="6"><span class="archive-deck-quantity">6</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mountain]">Mountain</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Snow-Covered]+[Forest]">Snow-Covered Forest</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
+
+<section class="archive-deck" data-deck id="geoffrey_siron">
+<h2>Geoffrey Siron</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (40)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (16)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Simian]+[Brawler]">Simian Brawler</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Phyrexian]+[Ironfoot]">Phyrexian Ironfoot</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Disciple]+[of]+[Tevesh]+[Szat]">Disciple of Tevesh Szat</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Krovikan]+[Scoundrel]">Krovikan Scoundrel</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Rimebound]+[Dead]">Rimebound Dead</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Stromgald]+[Crusader]">Stromgald Crusader</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Tresserhorn]+[Skyknight]">Tresserhorn Skyknight</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Allosaurus]+[Rider]">Allosaurus Rider</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Boreal]+[Druid]">Boreal Druid</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Frostweb]+[Spider]">Frostweb Spider</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Karplusan]+[Strider]">Karplusan Strider</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Martyr]+[of]+[Spores]">Martyr of Spores</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ohran]+[Viper]">Ohran Viper</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ronom]+[Hulk]">Ronom Hulk</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Steam]+[Spitter]">Steam Spitter</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (3)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Feast]+[of]+[Flesh]">Feast of Flesh</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Into]+[the]+[North]">Into the North</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (3)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Chill]+[to]+[the]+[Bone]">Chill to the Bone</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Krovikan]+[Rot]">Krovikan Rot</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Resize]">Resize</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (1)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Surging]+[Might]">Surging Might</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (17)</h4>
+<ul>
+<li data-quantity="7"><span class="archive-deck-quantity">7</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Forest]">Forest</a></li>
+<li data-quantity="6"><span class="archive-deck-quantity">6</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Swamp]">Swamp</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Snow-Covered]+[Forest]">Snow-Covered Forest</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Snow-Covered]+[Mountain]">Snow-Covered Mountain</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Snow-Covered]+[Swamp]">Snow-Covered Swamp</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mouth]+[of]+[Ronom]">Mouth of Ronom</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
+
+<section class="archive-deck" data-deck id="carlos_e_romao">
+<h2>Carlos E Romao</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (40)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (20)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Phyrexian]+[Ironfoot]">Phyrexian Ironfoot</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Disciple]+[of]+[Tevesh]+[Szat]">Disciple of Tevesh Szat</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Gutless]+[Ghoul]">Gutless Ghoul</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Krovikan]+[Scoundrel]">Krovikan Scoundrel</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Rimebound]+[Dead]">Rimebound Dead</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Zombie]+[Musher]">Zombie Musher</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Earthen]+[Goo]">Earthen Goo</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Goblin]+[Furrier]">Goblin Furrier</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Goblin]+[Rimerunner]">Goblin Rimerunner</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Martyr]+[of]+[Ashes]">Martyr of Ashes</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Orcish]+[Bloodpainter]">Orcish Bloodpainter</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Stalking]+[Yeti]">Stalking Yeti</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Thermopod]">Thermopod</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (3)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Chill]+[to]+[the]+[Bone]">Chill to the Bone</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Grim]+[Harvest]">Grim Harvest</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Soul]+[Spike]">Soul Spike</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (17)</h4>
+<ul>
+<li data-quantity="7"><span class="archive-deck-quantity">7</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mountain]">Mountain</a></li>
+<li data-quantity="6"><span class="archive-deck-quantity">6</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Swamp]">Swamp</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Snow-Covered]+[Mountain]">Snow-Covered Mountain</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Snow-Covered]+[Swamp]">Snow-Covered Swamp</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mouth]+[of]+[Ronom]">Mouth of Ronom</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
+
+<section class="archive-deck" data-deck id="sam_stein">
+<h2>Sam Stein</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (40)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (17)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Phyrexian]+[Ironfoot]">Phyrexian Ironfoot</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Adarkar]+[Windform]">Adarkar Windform</a></li>
+<li data-quantity="5"><span class="archive-deck-quantity">5</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Frost]+[Raptor]">Frost Raptor</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Krovikan]+[Mist]">Krovikan Mist</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Rimefeather]+[Owl]">Rimefeather Owl</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Rimewind]+[Taskmage]">Rimewind Taskmage</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ronom]+[Serpent]">Ronom Serpent</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Vexing]+[Sphinx]">Vexing Sphinx</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Goblin]+[Rimerunner]">Goblin Rimerunner</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ohran]+[Yeti]">Ohran Yeti</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (4)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Thermal]+[Flux]">Thermal Flux</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Skred]">Skred</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Surging]+[Flame]">Surging Flame</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (2)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Frozen]+[Solid]">Frozen Solid</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Krovikan]+[Whispers]">Krovikan Whispers</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (17)</h4>
+<ul>
+<li data-quantity="7"><span class="archive-deck-quantity">7</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Island]">Island</a></li>
+<li data-quantity="5"><span class="archive-deck-quantity">5</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mountain]">Mountain</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Snow-Covered]+[Island]">Snow-Covered Island</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Snow-Covered]+[Mountain]">Snow-Covered Mountain</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Boreal]+[Shelf]">Boreal Shelf</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
+
+<section class="archive-deck" data-deck id="andre_coimbra">
+<h2>Andre Coimbra</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (40)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (16)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Balduvian]+[Fallen]">Balduvian Fallen</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Disciple]+[of]+[Tevesh]+[Szat]">Disciple of Tevesh Szat</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Gutless]+[Ghoul]">Gutless Ghoul</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Herald]+[of]+[Leshrac]">Herald of Leshrac</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Earthen]+[Goo]">Earthen Goo</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Karplusan]+[Wolverine]">Karplusan Wolverine</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Martyr]+[of]+[Ashes]">Martyr of Ashes</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ohran]+[Yeti]">Ohran Yeti</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Rimescale]+[Dragon]">Rimescale Dragon</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Stalking]+[Yeti]">Stalking Yeti</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Deepfire]+[Elemental]">Deepfire Elemental</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Garza]+[Zol,]+[Plague]+[Queen]">Garza Zol, Plague Queen</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (1)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Feast]+[of]+[Flesh]">Feast of Flesh</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (4)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Chill]+[to]+[the]+[Bone]">Chill to the Bone</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Surging]+[Flame]">Surging Flame</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (1)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Krovikan]+[Whispers]">Krovikan Whispers</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (18)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Snow-Covered]+[Island]">Snow-Covered Island</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Island]">Island</a></li>
+<li data-quantity="6"><span class="archive-deck-quantity">6</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mountain]">Mountain</a></li>
+<li data-quantity="8"><span class="archive-deck-quantity">8</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Swamp]">Swamp</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Snow-Covered]+[Mountain]">Snow-Covered Mountain</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
+
+<section class="archive-deck" data-deck id="raphael_levy">
+<h2>Raphael Levy</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (40)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (22)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Earthen]+[Goo]">Earthen Goo</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Goblin]+[Rimerunner]">Goblin Rimerunner</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Orcish]+[Bloodpainter]">Orcish Bloodpainter</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Thermopod]">Thermopod</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Aurochs]+[Herd]">Aurochs Herd</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Boreal]+[Centaur]">Boreal Centaur</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Boreal]+[Druid]">Boreal Druid</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Bull]+[Aurochs]">Bull Aurochs</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Karplusan]+[Strider]">Karplusan Strider</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Martyr]+[of]+[Spores]">Martyr of Spores</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ohran]+[Viper]">Ohran Viper</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ronom]+[Hulk]">Ronom Hulk</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Simian]+[Brawler]">Simian Brawler</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (1)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Hibernation]+[End]">Hibernation's End</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (17)</h4>
+<ul>
+<li data-quantity="9"><span class="archive-deck-quantity">9</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Forest]">Forest</a></li>
+<li data-quantity="6"><span class="archive-deck-quantity">6</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mountain]">Mountain</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Snow-Covered]+[Forest]">Snow-Covered Forest</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mouth]+[of]+[Ronom]">Mouth of Ronom</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
+
+<section class="archive-deck" data-deck id="shu_komura">
+<h2>Shu Komura</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (40)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (15)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Field]+[Marshal]">Field Marshal</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Boreal]+[Griffin]">Boreal Griffin</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Kjeldoran]+[Outrider]">Kjeldoran Outrider</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Martyr]+[of]+[Sands]">Martyr of Sands</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ronom]+[Unicorn]">Ronom Unicorn</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Squall]+[Drifter]">Squall Drifter</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Surging]+[Sentinels]">Surging Sentinels</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[White]+[Shield]+[Crusader]">White Shield Crusader</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (5)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Kjeldoran]+[War]+[Cry]">Kjeldoran War Cry</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Swift]+[Maneuver]">Swift Maneuver</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (3)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Gelid]+[Shackles]">Gelid Shackles</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (17)</h4>
+<ul>
+<li data-quantity="15"><span class="archive-deck-quantity">15</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Plains]">Plains</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Snow-Covered]+[Mountain]">Snow-Covered Mountain</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Snow-Covered]+[Plains]">Snow-Covered Plains</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 ## Sunday, Sept 3: 7:57 p.m. - Quarterfinals - Gadiel Szleifer vs. Sam Stein
 

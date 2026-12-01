@@ -155,106 +155,67 @@ The players at Table 2 eyed each other warily as they sat down to draft. All 5-1
 
 "It's going to be an uphill battle." This was the only comment Ishida was willing to give about his deck. He started out trying to make a UG deck with *Odyssey*, but wasn't able to pick up any decent green, and eventually switched to black in *Torment* with [Crippling Fatigue](https://web.archive.org/web/20020531000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Crippling+Fatigue). This proved to be a good choice, as he was able to get a [Balshan Collaborator](https://web.archive.org/web/20020531000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Balshan+Collaborator) and [Gloomdrifter](https://web.archive.org/web/20020531000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gloomdrifter), and added to his blue with the solid [Hydromorph Gull](https://web.archive.org/web/20020531000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hydromorph+Gull). However, the blue and black dried up after that, leaving him with suboptimal support cards. Unfortunately for Ishida, he was stuck between Sasahara, drafting UW, and Higashino, who was forcing RB. Ishida continued with blue-black in *Judgment*, but branched into green with his third pick, [Nullmage Advocate](https://web.archive.org/web/20020531000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nullmage+Advocate). In the end, this worked out for him, enabling him to put together a UG deck with a splash of black. In hindsight, he expressed regret about not taking the [Compulsion](https://web.archive.org/web/20020531000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Compulsion) and [Basking Rootwalla](https://web.archive.org/web/20020531000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Basking+Rootwalla) from his *Torment* packs. In the end, Ishida said "I don't know if the packs were weak, or if people were trying to cut me off from my colors. I just wasn't able to open good cards."
 
-#### Itaru Ishida
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (13)
-
-1 [Cephalid Scout](https://web.archive.org/web/20020531000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCephalid%5D+%5BScout%5D) 1 [Rabid Elephant](https://web.archive.org/web/20020531000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRabid%5D+%5BElephant%5D) 2 [Cartographer](https://web.archive.org/web/20020531000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCartographer%5D) 1 [Gloomdrifter](https://web.archive.org/web/20020531000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGloomdrifter%5D) 1 [Balshan Collaborator](https://web.archive.org/web/20020531000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBalshan%5D+%5BCollaborator%5D) 1 [Hydromorph Guardian](https://web.archive.org/web/20020531000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHydromorph%5D+%5BGuardian%5D) 1 [Hydromorph Gull](https://web.archive.org/web/20020531000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHydromorph%5D+%5BGull%5D) 1 [Anurid Barkripper](https://web.archive.org/web/20020531000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAnurid%5D+%5BBarkripper%5D) 1 [Giant Warthog](https://web.archive.org/web/20020531000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGiant%5D+%5BWarthog%5D) 1 [Harvester Druid](https://web.archive.org/web/20020531000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHarvester%5D+%5BDruid%5D) 1 [Nantuko Tracer](https://web.archive.org/web/20020531000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNantuko%5D+%5BTracer%5D) 1 [Nullmage Advocate](https://web.archive.org/web/20020531000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNullmage%5D+%5BAdvocate%5D) 
-
-##### Sorcery (3)
-
-1 [Morgue Theft](https://web.archive.org/web/20020531000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMorgue%5D+%5BTheft%5D) 1 [Chatter of the Squirrel](https://web.archive.org/web/20020531000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChatter%5D+%5Bof%5D+%5Bthe%5D+%5BSquirrel%5D) 1 [Acorn Harvest](https://web.archive.org/web/20020531000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAcorn%5D+%5BHarvest%5D) 
-
-##### Instant (2)
-
-1 [Deluge](https://web.archive.org/web/20020531000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeluge%5D) 1 [Flash of Insight](https://web.archive.org/web/20020531000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlash%5D+%5Bof%5D+%5BInsight%5D) 
-
-##### Enchantment (4)
-
-1 [Patriarch's Desire](https://web.archive.org/web/20020531000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPatriarch%5D+%5BDesire%5D) 2 [Ghostly Wings](https://web.archive.org/web/20020531000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGhostly%5D+%5BWings%5D) 1 [Lost in Thought](https://web.archive.org/web/20020531000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLost%5D+%5Bin%5D+%5BThought%5D) 
-
-##### Land (18)
-
-7 [Forest](https://web.archive.org/web/20020531000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 8 [Island](https://web.archive.org/web/20020531000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 3 [Swamp](https://web.archive.org/web/20020531000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 
-
-##### Other (1)
-
-1 AEther Burst 
-
-41 Cards 
-
-##### Blue (9)
-
-1 [Cephalid Scout](https://web.archive.org/web/20020531000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCephalid%5D+%5BScout%5D) 1 [Balshan Collaborator](https://web.archive.org/web/20020531000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBalshan%5D+%5BCollaborator%5D) 1 [Hydromorph Guardian](https://web.archive.org/web/20020531000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHydromorph%5D+%5BGuardian%5D) 1 [Hydromorph Gull](https://web.archive.org/web/20020531000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHydromorph%5D+%5BGull%5D) 1 [Deluge](https://web.archive.org/web/20020531000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeluge%5D) 2 [Ghostly Wings](https://web.archive.org/web/20020531000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGhostly%5D+%5BWings%5D) 1 [Flash of Insight](https://web.archive.org/web/20020531000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlash%5D+%5Bof%5D+%5BInsight%5D) 1 [Lost in Thought](https://web.archive.org/web/20020531000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLost%5D+%5Bin%5D+%5BThought%5D) 
-
-##### Black (3)
-
-1 [Gloomdrifter](https://web.archive.org/web/20020531000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGloomdrifter%5D) 1 [Morgue Theft](https://web.archive.org/web/20020531000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMorgue%5D+%5BTheft%5D) 1 [Patriarch's Desire](https://web.archive.org/web/20020531000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPatriarch%5D+%5BDesire%5D) 
-
-##### Green (10)
-
-1 [Rabid Elephant](https://web.archive.org/web/20020531000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRabid%5D+%5BElephant%5D) 2 [Cartographer](https://web.archive.org/web/20020531000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCartographer%5D) 1 [Anurid Barkripper](https://web.archive.org/web/20020531000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAnurid%5D+%5BBarkripper%5D) 1 [Giant Warthog](https://web.archive.org/web/20020531000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGiant%5D+%5BWarthog%5D) 1 [Harvester Druid](https://web.archive.org/web/20020531000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHarvester%5D+%5BDruid%5D) 1 [Nantuko Tracer](https://web.archive.org/web/20020531000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNantuko%5D+%5BTracer%5D) 1 [Nullmage Advocate](https://web.archive.org/web/20020531000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNullmage%5D+%5BAdvocate%5D) 1 [Chatter of the Squirrel](https://web.archive.org/web/20020531000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChatter%5D+%5Bof%5D+%5Bthe%5D+%5BSquirrel%5D) 1 [Acorn Harvest](https://web.archive.org/web/20020531000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAcorn%5D+%5BHarvest%5D) 
-
-##### Colorless (19)
-
-7 [Forest](https://web.archive.org/web/20020531000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 8 [Island](https://web.archive.org/web/20020531000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 3 [Swamp](https://web.archive.org/web/20020531000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 1 AEther Burst 
-
-41 Cards 
-
-##### 1 (1)
-
-1 [Chatter of the Squirrel](https://web.archive.org/web/20020531000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChatter%5D+%5Bof%5D+%5Bthe%5D+%5BSquirrel%5D) 
-
-##### 2 (8)
-
-1 [Cephalid Scout](https://web.archive.org/web/20020531000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCephalid%5D+%5BScout%5D) 1 [Harvester Druid](https://web.archive.org/web/20020531000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHarvester%5D+%5BDruid%5D) 1 [Nantuko Tracer](https://web.archive.org/web/20020531000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNantuko%5D+%5BTracer%5D) 1 [Morgue Theft](https://web.archive.org/web/20020531000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMorgue%5D+%5BTheft%5D) 2 [Ghostly Wings](https://web.archive.org/web/20020531000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGhostly%5D+%5BWings%5D) 1 [Flash of Insight](https://web.archive.org/web/20020531000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlash%5D+%5Bof%5D+%5BInsight%5D) 1 [Lost in Thought](https://web.archive.org/web/20020531000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLost%5D+%5Bin%5D+%5BThought%5D) 
-
-##### 3 (6)
-
-2 [Cartographer](https://web.archive.org/web/20020531000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCartographer%5D) 1 [Hydromorph Guardian](https://web.archive.org/web/20020531000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHydromorph%5D+%5BGuardian%5D) 1 [Anurid Barkripper](https://web.archive.org/web/20020531000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAnurid%5D+%5BBarkripper%5D) 1 [Nullmage Advocate](https://web.archive.org/web/20020531000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNullmage%5D+%5BAdvocate%5D) 1 [Deluge](https://web.archive.org/web/20020531000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeluge%5D) 
-
-##### 4 (4)
-
-1 [Gloomdrifter](https://web.archive.org/web/20020531000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGloomdrifter%5D) 1 [Balshan Collaborator](https://web.archive.org/web/20020531000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBalshan%5D+%5BCollaborator%5D) 1 [Patriarch's Desire](https://web.archive.org/web/20020531000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPatriarch%5D+%5BDesire%5D) 1 [Acorn Harvest](https://web.archive.org/web/20020531000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAcorn%5D+%5BHarvest%5D) 
-
-##### 5 (2)
-
-1 [Rabid Elephant](https://web.archive.org/web/20020531000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRabid%5D+%5BElephant%5D) 1 [Hydromorph Gull](https://web.archive.org/web/20020531000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHydromorph%5D+%5BGull%5D) 
-
-##### 6 (1)
-
-1 [Giant Warthog](https://web.archive.org/web/20020531000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGiant%5D+%5BWarthog%5D) 
-
-22 Cards 
-
-##### Common (36)
-
-7 [Forest](https://web.archive.org/web/20020531000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 8 [Island](https://web.archive.org/web/20020531000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 3 [Swamp](https://web.archive.org/web/20020531000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 1 [Cephalid Scout](https://web.archive.org/web/20020531000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCephalid%5D+%5BScout%5D) 1 [Rabid Elephant](https://web.archive.org/web/20020531000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRabid%5D+%5BElephant%5D) 2 [Cartographer](https://web.archive.org/web/20020531000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCartographer%5D) 1 [Hydromorph Guardian](https://web.archive.org/web/20020531000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHydromorph%5D+%5BGuardian%5D) 1 [Anurid Barkripper](https://web.archive.org/web/20020531000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAnurid%5D+%5BBarkripper%5D) 1 [Giant Warthog](https://web.archive.org/web/20020531000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGiant%5D+%5BWarthog%5D) 1 [Harvester Druid](https://web.archive.org/web/20020531000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHarvester%5D+%5BDruid%5D) 1 [Nantuko Tracer](https://web.archive.org/web/20020531000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNantuko%5D+%5BTracer%5D) 1 [Nullmage Advocate](https://web.archive.org/web/20020531000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNullmage%5D+%5BAdvocate%5D) 1 AEther Burst 1 [Morgue Theft](https://web.archive.org/web/20020531000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMorgue%5D+%5BTheft%5D) 1 [Patriarch's Desire](https://web.archive.org/web/20020531000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPatriarch%5D+%5BDesire%5D) 1 [Chatter of the Squirrel](https://web.archive.org/web/20020531000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChatter%5D+%5Bof%5D+%5Bthe%5D+%5BSquirrel%5D) 2 [Ghostly Wings](https://web.archive.org/web/20020531000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGhostly%5D+%5BWings%5D) 1 [Acorn Harvest](https://web.archive.org/web/20020531000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAcorn%5D+%5BHarvest%5D) 1 [Lost in Thought](https://web.archive.org/web/20020531000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLost%5D+%5Bin%5D+%5BThought%5D) 
-
-##### Uncommon (5)
-
-1 [Gloomdrifter](https://web.archive.org/web/20020531000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGloomdrifter%5D) 1 [Balshan Collaborator](https://web.archive.org/web/20020531000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBalshan%5D+%5BCollaborator%5D) 1 [Hydromorph Gull](https://web.archive.org/web/20020531000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHydromorph%5D+%5BGull%5D) 1 [Deluge](https://web.archive.org/web/20020531000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeluge%5D) 1 [Flash of Insight](https://web.archive.org/web/20020531000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlash%5D+%5Bof%5D+%5BInsight%5D) 
-
-41 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-
-[Deal Another Hand](https://web.archive.org/web/20020531000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Giant+Warthog)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Cephalid+Scout)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Flash+of+Insight)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Hydromorph+Gull)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Morgue+Theft)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Cartographer)
-
-a:24:{i:0;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"7";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Forest";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"8";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Island";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:5:"Swamp";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Cephalid Scout";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Rabid Elephant";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Cartographer";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Gloomdrifter";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Balshan Collaborator";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Hydromorph Guardian";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Hydromorph Gull";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Anurid Barkripper";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Giant Warthog";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Harvester Druid";s:22:"field\_card\_image\_front";a:0:{}}}i:13;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Nantuko Tracer";s:22:"field\_card\_image\_front";a:0:{}}}i:14;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Nullmage Advocate";s:22:"field\_card\_image\_front";a:0:{}}}i:15;O:8:"stdClass":2:{s:4:"type";s:5:"Other";s:10:"deck\_count";s:1:"1";}i:16;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Deluge";s:22:"field\_card\_image\_front";a:0:{}}}i:17;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Morgue Theft";s:22:"field\_card\_image\_front";a:0:{}}}i:18;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Patriarch's Desire";s:22:"field\_card\_image\_front";a:0:{}}}i:19;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:23:"Chatter of the Squirrel";s:22:"field\_card\_image\_front";a:0:{}}}i:20;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Ghostly Wings";s:22:"field\_card\_image\_front";a:0:{}}}i:21;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Acorn Harvest";s:22:"field\_card\_image\_front";a:0:{}}}i:22;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Flash of Insight";s:22:"field\_card\_image\_front";a:0:{}}}i:23;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Lost in Thought";s:22:"field\_card\_image\_front";a:0:{}}}}
+<section class="archive-deck" data-deck id="itaru_ishida">
+<h2>Itaru Ishida</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (41)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (13)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCephalid%5D+%5BScout%5D">Cephalid Scout</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRabid%5D+%5BElephant%5D">Rabid Elephant</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCartographer%5D">Cartographer</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGloomdrifter%5D">Gloomdrifter</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBalshan%5D+%5BCollaborator%5D">Balshan Collaborator</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHydromorph%5D+%5BGuardian%5D">Hydromorph Guardian</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHydromorph%5D+%5BGull%5D">Hydromorph Gull</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAnurid%5D+%5BBarkripper%5D">Anurid Barkripper</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGiant%5D+%5BWarthog%5D">Giant Warthog</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHarvester%5D+%5BDruid%5D">Harvester Druid</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNantuko%5D+%5BTracer%5D">Nantuko Tracer</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNullmage%5D+%5BAdvocate%5D">Nullmage Advocate</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (3)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMorgue%5D+%5BTheft%5D">Morgue Theft</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChatter%5D+%5Bof%5D+%5Bthe%5D+%5BSquirrel%5D">Chatter of the Squirrel</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAcorn%5D+%5BHarvest%5D">Acorn Harvest</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (2)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeluge%5D">Deluge</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlash%5D+%5Bof%5D+%5BInsight%5D">Flash of Insight</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (4)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPatriarch%5D+%5BDesire%5D">Patriarch's Desire</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGhostly%5D+%5BWings%5D">Ghostly Wings</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLost%5D+%5Bin%5D+%5BThought%5D">Lost in Thought</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (18)</h4>
+<ul>
+<li data-quantity="7"><span class="archive-deck-quantity">7</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D">Forest</a></li>
+<li data-quantity="8"><span class="archive-deck-quantity">8</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D">Island</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D">Swamp</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Other (1)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=AEther+Burst">AEther Burst</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>

@@ -152,206 +152,122 @@ Does Blume's deck deliver a bomb this turn?
 
 The answer is yes in a big way. Magma Burst! Kicking it up, Blume knocks over Angelfire Crusader, Forsythe, and the Car Acrobatic Team's chance for back-to-back final appearances.
 
-#### Aaron Forsythe
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (13)
-
-1 [Shivan Zombie](https://web.archive.org/web/20010909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShivan%5D+%5BZombie%5D) 1 [Plague Spitter](https://web.archive.org/web/20010909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlague%5D+%5BSpitter%5D) 1 [Hooded Kavu](https://web.archive.org/web/20010909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHooded%5D+%5BKavu%5D) 1 [Kavu Scout](https://web.archive.org/web/20010909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKavu%5D+%5BScout%5D) 1 [Pouncing Kavu](https://web.archive.org/web/20010909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPouncing%5D+%5BKavu%5D) 1 [Lord of the Undead](https://web.archive.org/web/20010909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLord%5D+%5Bof%5D+%5Bthe%5D+%5BUndead%5D) 1 [Volcano Imp](https://web.archive.org/web/20010909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVolcano%5D+%5BImp%5D) 2 [Mire Kavu](https://web.archive.org/web/20010909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMire%5D+%5BKavu%5D) 1 [Quagmire Druid](https://web.archive.org/web/20010909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BQuagmire%5D+%5BDruid%5D) 1 [Zombie Boa](https://web.archive.org/web/20010909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BZombie%5D+%5BBoa%5D) 1 [Tundra Kavu](https://web.archive.org/web/20010909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTundra%5D+%5BKavu%5D) 1 [Putrid Warrior](https://web.archive.org/web/20010909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPutrid%5D+%5BWarrior%5D) 
-
-##### Sorcery (3)
-
-1 [Bog Down](https://web.archive.org/web/20010909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBog%5D+%5BDown%5D) 1 [Dead Ringers](https://web.archive.org/web/20010909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDead%5D+%5BRingers%5D) 1 [Urborg Uprising](https://web.archive.org/web/20010909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUrborg%5D+%5BUprising%5D) 
-
-##### Instant (2)
-
-1 [Pollen Remedy](https://web.archive.org/web/20010909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPollen%5D+%5BRemedy%5D) 1 [Terminate](https://web.archive.org/web/20010909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTerminate%5D) 
-
-##### Enchantment (2)
-
-1 [Shackles](https://web.archive.org/web/20010909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShackles%5D) 1 [Bloodfire Infusion](https://web.archive.org/web/20010909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBloodfire%5D+%5BInfusion%5D) 
-
-##### Land (11)
-
-4 [Plains](https://web.archive.org/web/20010909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 7 [Swamp](https://web.archive.org/web/20010909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 
-
-##### Other (8)
-
-6 Mountains 1 Angelic Crusader 1 Night/Day 
-
-39 Cards 
-
-##### White (2)
-
-1 [Shackles](https://web.archive.org/web/20010909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShackles%5D) 1 [Pollen Remedy](https://web.archive.org/web/20010909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPollen%5D+%5BRemedy%5D) 
-
-##### Black (8)
-
-1 [Plague Spitter](https://web.archive.org/web/20010909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlague%5D+%5BSpitter%5D) 1 [Lord of the Undead](https://web.archive.org/web/20010909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLord%5D+%5Bof%5D+%5Bthe%5D+%5BUndead%5D) 1 [Volcano Imp](https://web.archive.org/web/20010909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVolcano%5D+%5BImp%5D) 1 [Quagmire Druid](https://web.archive.org/web/20010909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BQuagmire%5D+%5BDruid%5D) 1 [Zombie Boa](https://web.archive.org/web/20010909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BZombie%5D+%5BBoa%5D) 1 [Bog Down](https://web.archive.org/web/20010909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBog%5D+%5BDown%5D) 1 [Dead Ringers](https://web.archive.org/web/20010909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDead%5D+%5BRingers%5D) 1 [Urborg Uprising](https://web.archive.org/web/20010909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUrborg%5D+%5BUprising%5D) 
-
-##### Red (7)
-
-1 [Hooded Kavu](https://web.archive.org/web/20010909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHooded%5D+%5BKavu%5D) 1 [Kavu Scout](https://web.archive.org/web/20010909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKavu%5D+%5BScout%5D) 1 [Pouncing Kavu](https://web.archive.org/web/20010909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPouncing%5D+%5BKavu%5D) 2 [Mire Kavu](https://web.archive.org/web/20010909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMire%5D+%5BKavu%5D) 1 [Tundra Kavu](https://web.archive.org/web/20010909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTundra%5D+%5BKavu%5D) 1 [Bloodfire Infusion](https://web.archive.org/web/20010909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBloodfire%5D+%5BInfusion%5D) 
-
-##### Multi colored (3)
-
-1 [Shivan Zombie](https://web.archive.org/web/20010909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShivan%5D+%5BZombie%5D) 1 [Putrid Warrior](https://web.archive.org/web/20010909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPutrid%5D+%5BWarrior%5D) 1 [Terminate](https://web.archive.org/web/20010909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTerminate%5D) 
-
-##### Colorless (19)
-
-6 Mountains 4 [Plains](https://web.archive.org/web/20010909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 7 [Swamp](https://web.archive.org/web/20010909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 1 Angelic Crusader 1 Night/Day 
-
-39 Cards 
-
-##### 1 (1)
-
-1 [Pollen Remedy](https://web.archive.org/web/20010909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPollen%5D+%5BRemedy%5D) 
-
-##### 2 (4)
-
-1 [Shivan Zombie](https://web.archive.org/web/20010909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShivan%5D+%5BZombie%5D) 1 [Pouncing Kavu](https://web.archive.org/web/20010909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPouncing%5D+%5BKavu%5D) 1 [Putrid Warrior](https://web.archive.org/web/20010909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPutrid%5D+%5BWarrior%5D) 1 [Terminate](https://web.archive.org/web/20010909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTerminate%5D) 
-
-##### 3 (9)
-
-1 [Plague Spitter](https://web.archive.org/web/20010909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlague%5D+%5BSpitter%5D) 1 [Hooded Kavu](https://web.archive.org/web/20010909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHooded%5D+%5BKavu%5D) 1 [Kavu Scout](https://web.archive.org/web/20010909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKavu%5D+%5BScout%5D) 1 [Lord of the Undead](https://web.archive.org/web/20010909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLord%5D+%5Bof%5D+%5Bthe%5D+%5BUndead%5D) 1 [Quagmire Druid](https://web.archive.org/web/20010909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BQuagmire%5D+%5BDruid%5D) 1 [Tundra Kavu](https://web.archive.org/web/20010909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTundra%5D+%5BKavu%5D) 1 [Shackles](https://web.archive.org/web/20010909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShackles%5D) 1 [Bog Down](https://web.archive.org/web/20010909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBog%5D+%5BDown%5D) 1 [Bloodfire Infusion](https://web.archive.org/web/20010909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBloodfire%5D+%5BInfusion%5D) 
-
-##### 4 (3)
-
-1 [Volcano Imp](https://web.archive.org/web/20010909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVolcano%5D+%5BImp%5D) 2 [Mire Kavu](https://web.archive.org/web/20010909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMire%5D+%5BKavu%5D) 
-
-##### 5 (3)
-
-1 [Zombie Boa](https://web.archive.org/web/20010909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BZombie%5D+%5BBoa%5D) 1 [Dead Ringers](https://web.archive.org/web/20010909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDead%5D+%5BRingers%5D) 1 [Urborg Uprising](https://web.archive.org/web/20010909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUrborg%5D+%5BUprising%5D) 
-
-20 Cards 
-
-##### Common (36)
-
-6 Mountains 4 [Plains](https://web.archive.org/web/20010909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 7 [Swamp](https://web.archive.org/web/20010909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 1 [Shivan Zombie](https://web.archive.org/web/20010909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShivan%5D+%5BZombie%5D) 1 [Hooded Kavu](https://web.archive.org/web/20010909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHooded%5D+%5BKavu%5D) 1 [Kavu Scout](https://web.archive.org/web/20010909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKavu%5D+%5BScout%5D) 1 [Pouncing Kavu](https://web.archive.org/web/20010909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPouncing%5D+%5BKavu%5D) 1 [Volcano Imp](https://web.archive.org/web/20010909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVolcano%5D+%5BImp%5D) 2 [Mire Kavu](https://web.archive.org/web/20010909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMire%5D+%5BKavu%5D) 1 [Quagmire Druid](https://web.archive.org/web/20010909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BQuagmire%5D+%5BDruid%5D) 1 [Zombie Boa](https://web.archive.org/web/20010909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BZombie%5D+%5BBoa%5D) 1 Angelic Crusader 1 [Tundra Kavu](https://web.archive.org/web/20010909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTundra%5D+%5BKavu%5D) 1 [Putrid Warrior](https://web.archive.org/web/20010909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPutrid%5D+%5BWarrior%5D) 1 [Shackles](https://web.archive.org/web/20010909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShackles%5D) 1 [Bog Down](https://web.archive.org/web/20010909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBog%5D+%5BDown%5D) 1 [Pollen Remedy](https://web.archive.org/web/20010909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPollen%5D+%5BRemedy%5D) 1 Night/Day 1 [Dead Ringers](https://web.archive.org/web/20010909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDead%5D+%5BRingers%5D) 1 [Urborg Uprising](https://web.archive.org/web/20010909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUrborg%5D+%5BUprising%5D) 1 [Bloodfire Infusion](https://web.archive.org/web/20010909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBloodfire%5D+%5BInfusion%5D) 
-
-##### Uncommon (2)
-
-1 [Plague Spitter](https://web.archive.org/web/20010909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlague%5D+%5BSpitter%5D) 1 [Terminate](https://web.archive.org/web/20010909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTerminate%5D) 
-
-##### Rare (1)
-
-1 [Lord of the Undead](https://web.archive.org/web/20010909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLord%5D+%5Bof%5D+%5Bthe%5D+%5BUndead%5D) 
-
-39 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountains)
-
-[Deal Another Hand](https://web.archive.org/web/20010909000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Plains)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Volcano+Imp)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Bloodfire+Infusion)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Plains)
-
-a:24:{i:0;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":0:{}s:4:"type";s:5:"Other";s:10:"deck\_count";s:1:"6";}i:1;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Plains";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";}i:2;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:5:"Swamp";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"7";}i:3;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Shivan Zombie";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:4;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Plague Spitter";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:5;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Hooded Kavu";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:6;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Kavu Scout";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:7;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Pouncing Kavu";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:8;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Lord of the Undead";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:9;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Volcano Imp";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:10;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Mire Kavu";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";}i:11;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Quagmire Druid";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:12;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Zombie Boa";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:13;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":0:{}s:4:"type";s:5:"Other";s:10:"deck\_count";s:1:"1";}i:14;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Tundra Kavu";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:15;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Putrid Warrior";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:16;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Shackles";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"1";}i:17;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Bog Down";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";}i:18;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Pollen Remedy";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";}i:19;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Terminate";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";}i:20;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":0:{}s:4:"type";s:5:"Other";s:10:"deck\_count";s:1:"1";}i:21;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Dead Ringers";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";}i:22;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Urborg Uprising";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";}i:23;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Bloodfire Infusion";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"1";}} 
-
-#### Marco Blume
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (16)
-
-1 [Galina's Knight](https://web.archive.org/web/20010909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGalina%5D+%5BKnight%5D) 1 [Obsidian Acolyte](https://web.archive.org/web/20010909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BObsidian%5D+%5BAcolyte%5D) 1 [Prison Barricade](https://web.archive.org/web/20010909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPrison%5D+%5BBarricade%5D) 1 [Treva's Attendant](https://web.archive.org/web/20010909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTreva%5D+%5BAttendant%5D) 1 [Sparring Golem](https://web.archive.org/web/20010909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSparring%5D+%5BGolem%5D) 1 [Disciple of Kangee](https://web.archive.org/web/20010909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDisciple%5D+%5Bof%5D+%5BKangee%5D) 1 [Samite Pilgrim](https://web.archive.org/web/20010909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSamite%5D+%5BPilgrim%5D) 2 [Kavu Recluse](https://web.archive.org/web/20010909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKavu%5D+%5BRecluse%5D) 1 [Mire Kavu](https://web.archive.org/web/20010909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMire%5D+%5BKavu%5D) 1 [Tahngarth, Talruum Hero](https://web.archive.org/web/20010909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTahngarth,%5D+%5BTalruum%5D+%5BHero%5D) 1 [Angelfire Crusader](https://web.archive.org/web/20010909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAngelfire%5D+%5BCrusader%5D) 1 [Enlistment Officer](https://web.archive.org/web/20010909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEnlistment%5D+%5BOfficer%5D) 1 [Standard Bearer](https://web.archive.org/web/20010909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStandard%5D+%5BBearer%5D) 1 [Bloodfire Dwarf](https://web.archive.org/web/20010909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBloodfire%5D+%5BDwarf%5D) 1 [Minotaur Illusionist](https://web.archive.org/web/20010909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMinotaur%5D+%5BIllusionist%5D) 
-
-##### Instant (3)
-
-1 [Zap](https://web.archive.org/web/20010909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BZap%5D) 1 [Magma Burst](https://web.archive.org/web/20010909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMagma%5D+%5BBurst%5D) 1 [Prophetic Bolt](https://web.archive.org/web/20010909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BProphetic%5D+%5BBolt%5D) 
-
-##### Enchantment (2)
-
-1 [Manacles of Decay](https://web.archive.org/web/20010909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BManacles%5D+%5Bof%5D+%5BDecay%5D) 1 [Squee's Embrace](https://web.archive.org/web/20010909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSquee%5D+%5BEmbrace%5D) 
-
-##### Land (18)
-
-4 [Island](https://web.archive.org/web/20010909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 6 [Mountain](https://web.archive.org/web/20010909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 7 [Plains](https://web.archive.org/web/20010909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 1 [Battlefield Forge](https://web.archive.org/web/20010909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBattlefield%5D+%5BForge%5D) 
-
-39 Cards 
-
-##### White (8)
-
-1 [Obsidian Acolyte](https://web.archive.org/web/20010909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BObsidian%5D+%5BAcolyte%5D) 1 [Prison Barricade](https://web.archive.org/web/20010909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPrison%5D+%5BBarricade%5D) 1 [Disciple of Kangee](https://web.archive.org/web/20010909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDisciple%5D+%5Bof%5D+%5BKangee%5D) 1 [Samite Pilgrim](https://web.archive.org/web/20010909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSamite%5D+%5BPilgrim%5D) 1 [Angelfire Crusader](https://web.archive.org/web/20010909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAngelfire%5D+%5BCrusader%5D) 1 [Enlistment Officer](https://web.archive.org/web/20010909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEnlistment%5D+%5BOfficer%5D) 1 [Standard Bearer](https://web.archive.org/web/20010909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStandard%5D+%5BBearer%5D) 1 [Manacles of Decay](https://web.archive.org/web/20010909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BManacles%5D+%5Bof%5D+%5BDecay%5D) 
-
-##### Red (7)
-
-2 [Kavu Recluse](https://web.archive.org/web/20010909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKavu%5D+%5BRecluse%5D) 1 [Mire Kavu](https://web.archive.org/web/20010909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMire%5D+%5BKavu%5D) 1 [Tahngarth, Talruum Hero](https://web.archive.org/web/20010909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTahngarth,%5D+%5BTalruum%5D+%5BHero%5D) 1 [Bloodfire Dwarf](https://web.archive.org/web/20010909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBloodfire%5D+%5BDwarf%5D) 1 [Zap](https://web.archive.org/web/20010909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BZap%5D) 1 [Magma Burst](https://web.archive.org/web/20010909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMagma%5D+%5BBurst%5D) 
-
-##### Multi colored (4)
-
-1 [Galina's Knight](https://web.archive.org/web/20010909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGalina%5D+%5BKnight%5D) 1 [Minotaur Illusionist](https://web.archive.org/web/20010909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMinotaur%5D+%5BIllusionist%5D) 1 [Prophetic Bolt](https://web.archive.org/web/20010909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BProphetic%5D+%5BBolt%5D) 1 [Squee's Embrace](https://web.archive.org/web/20010909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSquee%5D+%5BEmbrace%5D) 
-
-##### Colorless (20)
-
-4 [Island](https://web.archive.org/web/20010909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 6 [Mountain](https://web.archive.org/web/20010909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 7 [Plains](https://web.archive.org/web/20010909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 1 [Battlefield Forge](https://web.archive.org/web/20010909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBattlefield%5D+%5BForge%5D) 1 [Treva's Attendant](https://web.archive.org/web/20010909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTreva%5D+%5BAttendant%5D) 1 [Sparring Golem](https://web.archive.org/web/20010909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSparring%5D+%5BGolem%5D) 
-
-39 Cards 
-
-##### 1 (1)
-
-1 [Bloodfire Dwarf](https://web.archive.org/web/20010909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBloodfire%5D+%5BDwarf%5D) 
-
-##### 2 (7)
-
-1 [Galina's Knight](https://web.archive.org/web/20010909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGalina%5D+%5BKnight%5D) 1 [Obsidian Acolyte](https://web.archive.org/web/20010909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BObsidian%5D+%5BAcolyte%5D) 1 [Prison Barricade](https://web.archive.org/web/20010909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPrison%5D+%5BBarricade%5D) 1 [Samite Pilgrim](https://web.archive.org/web/20010909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSamite%5D+%5BPilgrim%5D) 1 [Standard Bearer](https://web.archive.org/web/20010909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStandard%5D+%5BBearer%5D) 1 [Manacles of Decay](https://web.archive.org/web/20010909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BManacles%5D+%5Bof%5D+%5BDecay%5D) 1 [Squee's Embrace](https://web.archive.org/web/20010909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSquee%5D+%5BEmbrace%5D) 
-
-##### 3 (5)
-
-1 [Sparring Golem](https://web.archive.org/web/20010909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSparring%5D+%5BGolem%5D) 1 [Disciple of Kangee](https://web.archive.org/web/20010909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDisciple%5D+%5Bof%5D+%5BKangee%5D) 2 [Kavu Recluse](https://web.archive.org/web/20010909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKavu%5D+%5BRecluse%5D) 1 [Zap](https://web.archive.org/web/20010909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BZap%5D) 
-
-##### 4 (4)
-
-1 [Mire Kavu](https://web.archive.org/web/20010909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMire%5D+%5BKavu%5D) 1 [Angelfire Crusader](https://web.archive.org/web/20010909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAngelfire%5D+%5BCrusader%5D) 1 [Enlistment Officer](https://web.archive.org/web/20010909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEnlistment%5D+%5BOfficer%5D) 1 [Magma Burst](https://web.archive.org/web/20010909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMagma%5D+%5BBurst%5D) 
-
-##### 5 (4)
-
-1 [Treva's Attendant](https://web.archive.org/web/20010909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTreva%5D+%5BAttendant%5D) 1 [Tahngarth, Talruum Hero](https://web.archive.org/web/20010909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTahngarth,%5D+%5BTalruum%5D+%5BHero%5D) 1 [Minotaur Illusionist](https://web.archive.org/web/20010909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMinotaur%5D+%5BIllusionist%5D) 1 [Prophetic Bolt](https://web.archive.org/web/20010909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BProphetic%5D+%5BBolt%5D) 
-
-21 Cards 
-
-##### Common (32)
-
-4 [Island](https://web.archive.org/web/20010909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 6 [Mountain](https://web.archive.org/web/20010909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 7 [Plains](https://web.archive.org/web/20010909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 1 [Galina's Knight](https://web.archive.org/web/20010909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGalina%5D+%5BKnight%5D) 1 [Obsidian Acolyte](https://web.archive.org/web/20010909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BObsidian%5D+%5BAcolyte%5D) 1 [Prison Barricade](https://web.archive.org/web/20010909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPrison%5D+%5BBarricade%5D) 1 [Disciple of Kangee](https://web.archive.org/web/20010909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDisciple%5D+%5Bof%5D+%5BKangee%5D) 1 [Samite Pilgrim](https://web.archive.org/web/20010909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSamite%5D+%5BPilgrim%5D) 2 [Kavu Recluse](https://web.archive.org/web/20010909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKavu%5D+%5BRecluse%5D) 1 [Mire Kavu](https://web.archive.org/web/20010909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMire%5D+%5BKavu%5D) 1 [Angelfire Crusader](https://web.archive.org/web/20010909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAngelfire%5D+%5BCrusader%5D) 1 [Standard Bearer](https://web.archive.org/web/20010909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStandard%5D+%5BBearer%5D) 1 [Bloodfire Dwarf](https://web.archive.org/web/20010909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBloodfire%5D+%5BDwarf%5D) 1 [Zap](https://web.archive.org/web/20010909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BZap%5D) 1 [Magma Burst](https://web.archive.org/web/20010909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMagma%5D+%5BBurst%5D) 1 [Manacles of Decay](https://web.archive.org/web/20010909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BManacles%5D+%5Bof%5D+%5BDecay%5D) 1 [Squee's Embrace](https://web.archive.org/web/20010909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSquee%5D+%5BEmbrace%5D) 
-
-##### Uncommon (5)
-
-1 [Treva's Attendant](https://web.archive.org/web/20010909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTreva%5D+%5BAttendant%5D) 1 [Sparring Golem](https://web.archive.org/web/20010909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSparring%5D+%5BGolem%5D) 1 [Enlistment Officer](https://web.archive.org/web/20010909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEnlistment%5D+%5BOfficer%5D) 1 [Minotaur Illusionist](https://web.archive.org/web/20010909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMinotaur%5D+%5BIllusionist%5D) 1 [Prophetic Bolt](https://web.archive.org/web/20010909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BProphetic%5D+%5BBolt%5D) 
-
-##### Rare (2)
-
-1 [Battlefield Forge](https://web.archive.org/web/20010909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBattlefield%5D+%5BForge%5D) 1 [Tahngarth, Talruum Hero](https://web.archive.org/web/20010909000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTahngarth,%5D+%5BTalruum%5D+%5BHero%5D) 
-
-39 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-
-[Deal Another Hand](https://web.archive.org/web/20010909000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Plains)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mire+Kavu)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Kavu+Recluse)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Plains)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Sparring+Golem)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Plains)
-
-a:24:{i:0;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Island";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";}i:1;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Mountain";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"6";}i:2;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Plains";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"7";}i:3;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Battlefield Forge";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";}i:4;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Galina's Knight";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:5;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Obsidian Acolyte";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:6;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Prison Barricade";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:7;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Treva's Attendant";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:8;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Sparring Golem";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:9;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Disciple of Kangee";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:10;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Samite Pilgrim";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:11;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Kavu Recluse";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";}i:12;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Mire Kavu";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:13;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:23:"Tahngarth, Talruum Hero";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:14;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Angelfire Crusader";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:15;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Enlistment Officer";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:16;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Standard Bearer";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:17;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Bloodfire Dwarf";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:18;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Minotaur Illusionist";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";}i:19;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:3:"Zap";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";}i:20;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Magma Burst";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";}i:21;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Manacles of Decay";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"1";}i:22;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Prophetic Bolt";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";}i:23;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Squee's Embrace";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"1";}}
+<section class="archive-deck" data-deck id="aaron_forsythe">
+<h2>Aaron Forsythe</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (39)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (13)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShivan%5D+%5BZombie%5D">Shivan Zombie</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlague%5D+%5BSpitter%5D">Plague Spitter</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHooded%5D+%5BKavu%5D">Hooded Kavu</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKavu%5D+%5BScout%5D">Kavu Scout</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPouncing%5D+%5BKavu%5D">Pouncing Kavu</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLord%5D+%5Bof%5D+%5Bthe%5D+%5BUndead%5D">Lord of the Undead</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVolcano%5D+%5BImp%5D">Volcano Imp</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMire%5D+%5BKavu%5D">Mire Kavu</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BQuagmire%5D+%5BDruid%5D">Quagmire Druid</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BZombie%5D+%5BBoa%5D">Zombie Boa</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTundra%5D+%5BKavu%5D">Tundra Kavu</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPutrid%5D+%5BWarrior%5D">Putrid Warrior</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (3)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBog%5D+%5BDown%5D">Bog Down</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDead%5D+%5BRingers%5D">Dead Ringers</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUrborg%5D+%5BUprising%5D">Urborg Uprising</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (2)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPollen%5D+%5BRemedy%5D">Pollen Remedy</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTerminate%5D">Terminate</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (2)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShackles%5D">Shackles</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBloodfire%5D+%5BInfusion%5D">Bloodfire Infusion</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (11)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D">Plains</a></li>
+<li data-quantity="7"><span class="archive-deck-quantity">7</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D">Swamp</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Other (8)</h4>
+<ul>
+<li data-quantity="6"><span class="archive-deck-quantity">6</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Mountains">Mountains</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Angelic+Crusader">Angelic Crusader</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Night%2FDay">Night/Day</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
+
+<section class="archive-deck" data-deck id="marco_blume">
+<h2>Marco Blume</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (39)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (16)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGalina%5D+%5BKnight%5D">Galina's Knight</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BObsidian%5D+%5BAcolyte%5D">Obsidian Acolyte</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPrison%5D+%5BBarricade%5D">Prison Barricade</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTreva%5D+%5BAttendant%5D">Treva's Attendant</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSparring%5D+%5BGolem%5D">Sparring Golem</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDisciple%5D+%5Bof%5D+%5BKangee%5D">Disciple of Kangee</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSamite%5D+%5BPilgrim%5D">Samite Pilgrim</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKavu%5D+%5BRecluse%5D">Kavu Recluse</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMire%5D+%5BKavu%5D">Mire Kavu</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTahngarth,%5D+%5BTalruum%5D+%5BHero%5D">Tahngarth, Talruum Hero</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAngelfire%5D+%5BCrusader%5D">Angelfire Crusader</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEnlistment%5D+%5BOfficer%5D">Enlistment Officer</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStandard%5D+%5BBearer%5D">Standard Bearer</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBloodfire%5D+%5BDwarf%5D">Bloodfire Dwarf</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMinotaur%5D+%5BIllusionist%5D">Minotaur Illusionist</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (3)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BZap%5D">Zap</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMagma%5D+%5BBurst%5D">Magma Burst</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BProphetic%5D+%5BBolt%5D">Prophetic Bolt</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (2)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BManacles%5D+%5Bof%5D+%5BDecay%5D">Manacles of Decay</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSquee%5D+%5BEmbrace%5D">Squee's Embrace</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (18)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D">Island</a></li>
+<li data-quantity="6"><span class="archive-deck-quantity">6</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D">Mountain</a></li>
+<li data-quantity="7"><span class="archive-deck-quantity">7</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D">Plains</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBattlefield%5D+%5BForge%5D">Battlefield Forge</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>

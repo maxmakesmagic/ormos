@@ -77,100 +77,58 @@ There are a whopping 27 instants capable of dealing damage directly to the oppon
 
 Congratulations to Rahman for winning the Japanese WMCQ! If you want to qualify for your national team, check out [the World *Magic* Cup Qualifier list](https://web.archive.org/web/20140821000000/http://magic.wizards.com/en/wmcq/schedule) .
 
-#### Rahman Aryabhima's Boros Burn
-
-##### 
-
-[![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)](https://web.archive.org/web/20140821000000/http://magic.wizards.com/en/decklist/deck-list-c47b7f18667d258996f11a66819ea506?n=Rahman%20Aryabhima%27s%20Boros%20Burn)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (9)
-
-4 [Young Pyromancer](https://web.archive.org/web/20140821000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Young]+[Pyromancer]) 1 [Eidolon of the Great Revel](https://web.archive.org/web/20140821000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Eidolon]+[of]+[the]+[Great]+[Revel]) 4 [Chandra's Phoenix](https://web.archive.org/web/20140821000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Chandra]+[Phoenix]) 
-
-##### Instant (27)
-
-4 [Lightning Strike](https://web.archive.org/web/20140821000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Lightning]+[Strike]) 4 [Boros Charm](https://web.archive.org/web/20140821000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Boros]+[Charm]) 4 [Skullcrack](https://web.archive.org/web/20140821000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Skullcrack]) 4 [Searing Blood](https://web.archive.org/web/20140821000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Searing]+[Blood]) 4 [Stoke the Flames](https://web.archive.org/web/20140821000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Stoke]+[the]+[Flames]) 3 [Warleader's Helix](https://web.archive.org/web/20140821000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Warleader]+[Helix]) 4 [Shock](https://web.archive.org/web/20140821000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Shock]) 
-
-##### Land (24)
-
-9 [Mountain](https://web.archive.org/web/20140821000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mountain]) 4 [Sacred Foundry](https://web.archive.org/web/20140821000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sacred]+[Foundry]) 4 [Battlefield Forge](https://web.archive.org/web/20140821000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Battlefield]+[Forge]) 4 [Temple of Triumph](https://web.archive.org/web/20140821000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Temple]+[of]+[Triumph]) 3 [Mutavault](https://web.archive.org/web/20140821000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mutavault]) 
-
-60 Cards 
-
-##### Sideboard (15)
-
-1 [Warleader's Helix](https://web.archive.org/web/20140821000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Warleader]+[Helix]) 4 [Satyr Firedancer](https://web.archive.org/web/20140821000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Satyr]+[Firedancer]) 2 [Glare of Heresy](https://web.archive.org/web/20140821000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Glare]+[of]+[Heresy]) 2 Toil//Trouble 2 [Chained to the Rocks](https://web.archive.org/web/20140821000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Chained]+[to]+[the]+[Rocks]) 2 [Chandra, Pyromaster](https://web.archive.org/web/20140821000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Chandra,]+[Pyromaster]) 1 Wear//Tear 1 [Anger of the Gods](https://web.archive.org/web/20140821000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Anger]+[of]+[the]+[Gods]) 
-
-##### White (4)
-
-2 [Glare of Heresy](https://web.archive.org/web/20140821000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Glare]+[of]+[Heresy]) 2 [Chained to the Rocks](https://web.archive.org/web/20140821000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Chained]+[to]+[the]+[Rocks]) 
-
-##### Red (36)
-
-4 [Young Pyromancer](https://web.archive.org/web/20140821000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Young]+[Pyromancer]) 1 [Eidolon of the Great Revel](https://web.archive.org/web/20140821000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Eidolon]+[of]+[the]+[Great]+[Revel]) 4 [Chandra's Phoenix](https://web.archive.org/web/20140821000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Chandra]+[Phoenix]) 4 [Lightning Strike](https://web.archive.org/web/20140821000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Lightning]+[Strike]) 4 [Skullcrack](https://web.archive.org/web/20140821000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Skullcrack]) 4 [Searing Blood](https://web.archive.org/web/20140821000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Searing]+[Blood]) 4 [Stoke the Flames](https://web.archive.org/web/20140821000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Stoke]+[the]+[Flames]) 4 [Shock](https://web.archive.org/web/20140821000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Shock]) 4 [Satyr Firedancer](https://web.archive.org/web/20140821000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Satyr]+[Firedancer]) 2 [Chandra, Pyromaster](https://web.archive.org/web/20140821000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Chandra,]+[Pyromaster]) 1 [Anger of the Gods](https://web.archive.org/web/20140821000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Anger]+[of]+[the]+[Gods]) 
-
-##### Multi colored (8)
-
-4 [Boros Charm](https://web.archive.org/web/20140821000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Boros]+[Charm]) 4 [Warleader's Helix](https://web.archive.org/web/20140821000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Warleader]+[Helix]) 
-
-##### Colorless (27)
-
-9 [Mountain](https://web.archive.org/web/20140821000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mountain]) 4 [Sacred Foundry](https://web.archive.org/web/20140821000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sacred]+[Foundry]) 4 [Battlefield Forge](https://web.archive.org/web/20140821000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Battlefield]+[Forge]) 4 [Temple of Triumph](https://web.archive.org/web/20140821000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Temple]+[of]+[Triumph]) 3 [Mutavault](https://web.archive.org/web/20140821000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mutavault]) 2 Toil//Trouble 1 Wear//Tear 
-
-75 Cards 
-
-##### (3)
-
-2 Toil//Trouble 1 Wear//Tear 
-
-##### 1 (6)
-
-4 [Shock](https://web.archive.org/web/20140821000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Shock]) 2 [Chained to the Rocks](https://web.archive.org/web/20140821000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Chained]+[to]+[the]+[Rocks]) 
-
-##### 2 (27)
-
-4 [Young Pyromancer](https://web.archive.org/web/20140821000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Young]+[Pyromancer]) 1 [Eidolon of the Great Revel](https://web.archive.org/web/20140821000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Eidolon]+[of]+[the]+[Great]+[Revel]) 4 [Lightning Strike](https://web.archive.org/web/20140821000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Lightning]+[Strike]) 4 [Boros Charm](https://web.archive.org/web/20140821000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Boros]+[Charm]) 4 [Skullcrack](https://web.archive.org/web/20140821000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Skullcrack]) 4 [Searing Blood](https://web.archive.org/web/20140821000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Searing]+[Blood]) 4 [Satyr Firedancer](https://web.archive.org/web/20140821000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Satyr]+[Firedancer]) 2 [Glare of Heresy](https://web.archive.org/web/20140821000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Glare]+[of]+[Heresy]) 
-
-##### 3 (5)
-
-4 [Chandra's Phoenix](https://web.archive.org/web/20140821000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Chandra]+[Phoenix]) 1 [Anger of the Gods](https://web.archive.org/web/20140821000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Anger]+[of]+[the]+[Gods]) 
-
-##### 4 (10)
-
-4 [Stoke the Flames](https://web.archive.org/web/20140821000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Stoke]+[the]+[Flames]) 4 [Warleader's Helix](https://web.archive.org/web/20140821000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Warleader]+[Helix]) 2 [Chandra, Pyromaster](https://web.archive.org/web/20140821000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Chandra,]+[Pyromaster]) 
-
-51 Cards 
-
-##### Common (20)
-
-9 [Mountain](https://web.archive.org/web/20140821000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mountain]) 4 [Lightning Strike](https://web.archive.org/web/20140821000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Lightning]+[Strike]) 4 [Shock](https://web.archive.org/web/20140821000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Shock]) 2 Toil//Trouble 1 Wear//Tear 
-
-##### Uncommon (26)
-
-4 [Young Pyromancer](https://web.archive.org/web/20140821000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Young]+[Pyromancer]) 4 [Boros Charm](https://web.archive.org/web/20140821000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Boros]+[Charm]) 4 [Skullcrack](https://web.archive.org/web/20140821000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Skullcrack]) 4 [Searing Blood](https://web.archive.org/web/20140821000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Searing]+[Blood]) 4 [Stoke the Flames](https://web.archive.org/web/20140821000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Stoke]+[the]+[Flames]) 4 [Warleader's Helix](https://web.archive.org/web/20140821000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Warleader]+[Helix]) 2 [Glare of Heresy](https://web.archive.org/web/20140821000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Glare]+[of]+[Heresy]) 
-
-##### Rare (27)
-
-4 [Sacred Foundry](https://web.archive.org/web/20140821000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sacred]+[Foundry]) 4 [Battlefield Forge](https://web.archive.org/web/20140821000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Battlefield]+[Forge]) 4 [Temple of Triumph](https://web.archive.org/web/20140821000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Temple]+[of]+[Triumph]) 3 [Mutavault](https://web.archive.org/web/20140821000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mutavault]) 1 [Eidolon of the Great Revel](https://web.archive.org/web/20140821000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Eidolon]+[of]+[the]+[Great]+[Revel]) 4 [Chandra's Phoenix](https://web.archive.org/web/20140821000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Chandra]+[Phoenix]) 4 [Satyr Firedancer](https://web.archive.org/web/20140821000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Satyr]+[Firedancer]) 2 [Chained to the Rocks](https://web.archive.org/web/20140821000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Chained]+[to]+[the]+[Rocks]) 1 [Anger of the Gods](https://web.archive.org/web/20140821000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Anger]+[of]+[the]+[Gods]) 
-
-##### Mythic (2)
-
-2 [Chandra, Pyromaster](https://web.archive.org/web/20140821000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Chandra,]+[Pyromaster]) 
-
-75 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain) 
-
-[Deal Another Hand](https://web.archive.org/web/20140821000000/http://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Sacred+Foundry)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Warleader%27s+Helix)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Skullcrack)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Temple+of+Triumph)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Young+Pyromancer)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Shock)
+<section class="archive-deck" data-deck id="rahman_aryabhimas_boros_burn">
+<h2>Rahman Aryabhima's Boros Burn</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (9)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Young]+[Pyromancer]">Young Pyromancer</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Eidolon]+[of]+[the]+[Great]+[Revel]">Eidolon of the Great Revel</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Chandra]+[Phoenix]">Chandra's Phoenix</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (27)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Lightning]+[Strike]">Lightning Strike</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Boros]+[Charm]">Boros Charm</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Skullcrack]">Skullcrack</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Searing]+[Blood]">Searing Blood</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Stoke]+[the]+[Flames]">Stoke the Flames</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Warleader]+[Helix]">Warleader's Helix</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Shock]">Shock</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (24)</h4>
+<ul>
+<li data-quantity="9"><span class="archive-deck-quantity">9</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mountain]">Mountain</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sacred]+[Foundry]">Sacred Foundry</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Battlefield]+[Forge]">Battlefield Forge</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Temple]+[of]+[Triumph]">Temple of Triumph</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mutavault]">Mutavault</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (15)</h3>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Warleader]+[Helix]">Warleader's Helix</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Satyr]+[Firedancer]">Satyr Firedancer</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Glare]+[of]+[Heresy]">Glare of Heresy</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Toil%2F%2FTrouble">Toil//Trouble</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Chained]+[to]+[the]+[Rocks]">Chained to the Rocks</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Chandra,]+[Pyromaster]">Chandra, Pyromaster</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Wear%2F%2FTear">Wear//Tear</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Anger]+[of]+[the]+[Gods]">Anger of the Gods</a></li>
+</ul>
+</div>
+</div>
+</div>
+</section>

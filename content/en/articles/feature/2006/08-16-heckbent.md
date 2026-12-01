@@ -90,109 +90,58 @@ You'll want to get a [Pain Magnification](https://web.archive.org/web/2006081600
 
 When your opponent gets down to a mere two cards in hand (or less), [Lavaborn Muse](https://web.archive.org/web/20060816000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lavaborn+Muse) really puts the boots to him. It's hard to come back from there, since the Muse will deal three damage to your opponent during his or her upkeep which will cause another discard if you have [Pain Magnification](https://web.archive.org/web/20060816000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Pain+Magnification) on the board. Playing Hellbent can be fun, but not if your opponent put you in that position and won't let you out of it.
 
-#### Chain of Pain – Extended Legal
-
-##### 
-
- ![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (4)
-
-4 [Lavaborn Muse](https://web.archive.org/web/20060816000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLavaborn%5D+%5BMuse%5D) 
-
-##### Sorcery (4)
-
-4 [Chain of Smog](https://web.archive.org/web/20060816000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChain%5D+%5Bof%5D+%5BSmog%5D) 
-
-##### Instant (20)
-
-4 [Sonic Seizure](https://web.archive.org/web/20060816000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSonic%5D+%5BSeizure%5D) 4 [Chain of Plasma](https://web.archive.org/web/20060816000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChain%5D+%5Bof%5D+%5BPlasma%5D) 4 [Fiery Temper](https://web.archive.org/web/20060816000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFiery%5D+%5BTemper%5D) 4 [Char](https://web.archive.org/web/20060816000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChar%5D) 4 [Violent Eruption](https://web.archive.org/web/20060816000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BViolent%5D+%5BEruption%5D) 
-
-##### Enchantment (8)
-
-4 [Pain Magnification](https://web.archive.org/web/20060816000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPain%5D+%5BMagnification%5D) 2 [Megrim](https://web.archive.org/web/20060816000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMegrim%5D) 2 [Anthem of Rakdos](https://web.archive.org/web/20060816000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAnthem%5D+%5Bof%5D+%5BRakdos%5D) 
-
-##### Land (24)
-
-8 [Mountain](https://web.archive.org/web/20060816000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 5 [Swamp](https://web.archive.org/web/20060816000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 4 [Blood Crypt](https://web.archive.org/web/20060816000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlood%5D+%5BCrypt%5D) 4 [Sulfurous Springs](https://web.archive.org/web/20060816000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSulfurous%5D+%5BSprings%5D) 1 [Barbarian Ring](https://web.archive.org/web/20060816000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBarbarian%5D+%5BRing%5D) 1 [Rix Maadi, Dungeon Palace](https://web.archive.org/web/20060816000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRix%5D+%5BMaadi,%5D+%5BDungeon%5D+%5BPalace%5D) 1 [Mikokoro, Center of the Sea](https://web.archive.org/web/20060816000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMikokoro,%5D+%5BCenter%5D+%5Bof%5D+%5Bthe%5D+%5BSea%5D) 
-
-60 Cards 
-
-##### Black (6)
-
-4 [Chain of Smog](https://web.archive.org/web/20060816000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChain%5D+%5Bof%5D+%5BSmog%5D) 2 [Megrim](https://web.archive.org/web/20060816000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMegrim%5D) 
-
-##### Red (24)
-
-4 [Lavaborn Muse](https://web.archive.org/web/20060816000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLavaborn%5D+%5BMuse%5D) 4 [Sonic Seizure](https://web.archive.org/web/20060816000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSonic%5D+%5BSeizure%5D) 4 [Chain of Plasma](https://web.archive.org/web/20060816000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChain%5D+%5Bof%5D+%5BPlasma%5D) 4 [Fiery Temper](https://web.archive.org/web/20060816000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFiery%5D+%5BTemper%5D) 4 [Char](https://web.archive.org/web/20060816000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChar%5D) 4 [Violent Eruption](https://web.archive.org/web/20060816000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BViolent%5D+%5BEruption%5D) 
-
-##### Multi colored (6)
-
-4 [Pain Magnification](https://web.archive.org/web/20060816000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPain%5D+%5BMagnification%5D) 2 [Anthem of Rakdos](https://web.archive.org/web/20060816000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAnthem%5D+%5Bof%5D+%5BRakdos%5D) 
-
-##### Colorless (24)
-
-8 [Mountain](https://web.archive.org/web/20060816000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 5 [Swamp](https://web.archive.org/web/20060816000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 4 [Blood Crypt](https://web.archive.org/web/20060816000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlood%5D+%5BCrypt%5D) 4 [Sulfurous Springs](https://web.archive.org/web/20060816000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSulfurous%5D+%5BSprings%5D) 1 [Barbarian Ring](https://web.archive.org/web/20060816000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBarbarian%5D+%5BRing%5D) 1 [Rix Maadi, Dungeon Palace](https://web.archive.org/web/20060816000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRix%5D+%5BMaadi,%5D+%5BDungeon%5D+%5BPalace%5D) 1 [Mikokoro, Center of the Sea](https://web.archive.org/web/20060816000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMikokoro,%5D+%5BCenter%5D+%5Bof%5D+%5Bthe%5D+%5BSea%5D) 
-
-60 Cards 
-
-##### 1 (4)
-
-4 [Sonic Seizure](https://web.archive.org/web/20060816000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSonic%5D+%5BSeizure%5D) 
-
-##### 2 (8)
-
-4 [Chain of Plasma](https://web.archive.org/web/20060816000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChain%5D+%5Bof%5D+%5BPlasma%5D) 4 [Chain of Smog](https://web.archive.org/web/20060816000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChain%5D+%5Bof%5D+%5BSmog%5D) 
-
-##### 3 (14)
-
-4 [Pain Magnification](https://web.archive.org/web/20060816000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPain%5D+%5BMagnification%5D) 4 [Fiery Temper](https://web.archive.org/web/20060816000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFiery%5D+%5BTemper%5D) 4 [Char](https://web.archive.org/web/20060816000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChar%5D) 2 [Megrim](https://web.archive.org/web/20060816000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMegrim%5D) 
-
-##### 4 (8)
-
-4 [Lavaborn Muse](https://web.archive.org/web/20060816000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLavaborn%5D+%5BMuse%5D) 4 [Violent Eruption](https://web.archive.org/web/20060816000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BViolent%5D+%5BEruption%5D) 
-
-##### 5 (2)
-
-2 [Anthem of Rakdos](https://web.archive.org/web/20060816000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAnthem%5D+%5Bof%5D+%5BRakdos%5D) 
-
-36 Cards 
-
-##### Common (21)
-
-8 [Mountain](https://web.archive.org/web/20060816000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 5 [Swamp](https://web.archive.org/web/20060816000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 4 [Sonic Seizure](https://web.archive.org/web/20060816000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSonic%5D+%5BSeizure%5D) 4 [Fiery Temper](https://web.archive.org/web/20060816000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFiery%5D+%5BTemper%5D) 
-
-##### Uncommon (20)
-
-1 [Barbarian Ring](https://web.archive.org/web/20060816000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBarbarian%5D+%5BRing%5D) 1 [Rix Maadi, Dungeon Palace](https://web.archive.org/web/20060816000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRix%5D+%5BMaadi,%5D+%5BDungeon%5D+%5BPalace%5D) 4 [Pain Magnification](https://web.archive.org/web/20060816000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPain%5D+%5BMagnification%5D) 4 [Chain of Plasma](https://web.archive.org/web/20060816000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChain%5D+%5Bof%5D+%5BPlasma%5D) 4 [Chain of Smog](https://web.archive.org/web/20060816000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChain%5D+%5Bof%5D+%5BSmog%5D) 4 [Violent Eruption](https://web.archive.org/web/20060816000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BViolent%5D+%5BEruption%5D) 2 [Megrim](https://web.archive.org/web/20060816000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMegrim%5D) 
-
-##### Rare (11)
-
-4 [Sulfurous Springs](https://web.archive.org/web/20060816000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSulfurous%5D+%5BSprings%5D) 1 [Mikokoro, Center of the Sea](https://web.archive.org/web/20060816000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMikokoro,%5D+%5BCenter%5D+%5Bof%5D+%5Bthe%5D+%5BSea%5D) 4 [Lavaborn Muse](https://web.archive.org/web/20060816000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLavaborn%5D+%5BMuse%5D) 2 [Anthem of Rakdos](https://web.archive.org/web/20060816000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAnthem%5D+%5Bof%5D+%5BRakdos%5D) 
-
-##### Mythic (8)
-
-4 [Blood Crypt](https://web.archive.org/web/20060816000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlood%5D+%5BCrypt%5D) 4 [Char](https://web.archive.org/web/20060816000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChar%5D) 
-
-60 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-
-[Deal Another Hand](https://web.archive.org/web/20060816000000/http://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Chain+of+Plasma)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Pain+Magnification)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Lavaborn+Muse)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Violent+Eruption)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Sonic+Seizure)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Violent+Eruption)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Rix+Maadi%2C+Dungeon+Palace)
-
-a:17:{i:0;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"8";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Mountain";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"5";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:5:"Swamp";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Blood Crypt";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Sulfurous Springs";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Barbarian Ring";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:25:"Rix Maadi, Dungeon Palace";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:27:"Mikokoro, Center of the Sea";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Lavaborn Muse";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Pain Magnification";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Sonic Seizure";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Chain of Plasma";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Chain of Smog";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Fiery Temper";s:22:"field\_card\_image\_front";a:0:{}}}i:13;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:4:"Char";s:22:"field\_card\_image\_front";a:0:{}}}i:14;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Violent Eruption";s:22:"field\_card\_image\_front";a:0:{}}}i:15;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Megrim";s:22:"field\_card\_image\_front";a:0:{}}}i:16;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Anthem of Rakdos";s:22:"field\_card\_image\_front";a:0:{}}}} 
+<section class="archive-deck" data-deck id="chain_of_pain__extended_legal">
+<h2>Chain of Pain – Extended Legal</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLavaborn%5D+%5BMuse%5D">Lavaborn Muse</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChain%5D+%5Bof%5D+%5BSmog%5D">Chain of Smog</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (20)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSonic%5D+%5BSeizure%5D">Sonic Seizure</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChain%5D+%5Bof%5D+%5BPlasma%5D">Chain of Plasma</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFiery%5D+%5BTemper%5D">Fiery Temper</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChar%5D">Char</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BViolent%5D+%5BEruption%5D">Violent Eruption</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (8)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPain%5D+%5BMagnification%5D">Pain Magnification</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMegrim%5D">Megrim</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAnthem%5D+%5Bof%5D+%5BRakdos%5D">Anthem of Rakdos</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (24)</h4>
+<ul>
+<li data-quantity="8"><span class="archive-deck-quantity">8</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D">Mountain</a></li>
+<li data-quantity="5"><span class="archive-deck-quantity">5</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D">Swamp</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlood%5D+%5BCrypt%5D">Blood Crypt</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSulfurous%5D+%5BSprings%5D">Sulfurous Springs</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBarbarian%5D+%5BRing%5D">Barbarian Ring</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRix%5D+%5BMaadi,%5D+%5BDungeon%5D+%5BPalace%5D">Rix Maadi, Dungeon Palace</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMikokoro,%5D+%5BCenter%5D+%5Bof%5D+%5Bthe%5D+%5BSea%5D">Mikokoro, Center of the Sea</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 ### Hold Me, Thrill Me, Kill Me, Keep Killing Me
 
@@ -202,93 +151,49 @@ If the Rakdos like anything besides pain, it's tapping. Turning sideways is one 
 
 To complement all this creature-tapping, I turned to another *Dissension* card, [Magewright's Stone](https://web.archive.org/web/20060816000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Magewright%27s+Stone). Now you can get double use out your tapping creatures, which not only includes the trio I mentioned above, but also Ravnica's own [Helldozer](https://web.archive.org/web/20060816000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Helldozer) and *9th Edition's* [Lord of the Undead](https://web.archive.org/web/20060816000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lord+of+the+Undead) (who can raise a number of creatures from the dead, including [Rakdos Guildmage](https://web.archive.org/web/20060816000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rakdos+Guildmage) and [Crypt Champion](https://web.archive.org/web/20060816000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Crypt+Champion)). [Ragamuffyn](https://web.archive.org/web/20060816000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ragamuffyn) and [Rakdos Riteknife](https://web.archive.org/web/20060816000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rakdos+Riteknife) are big on having you sacrifice your own creatures, and that augurs well for the [Grave Pact](https://web.archive.org/web/20060816000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grave+Pact)s in the deck.
 
-#### Right Stone, Right Knife – Standard Legal
-
-##### 
-
- ![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (26)
-
-4 [Rakdos Guildmage](https://web.archive.org/web/20060816000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRakdos%5D+%5BGuildmage%5D) 4 [Rakdos Augermage](https://web.archive.org/web/20060816000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRakdos%5D+%5BAugermage%5D) 4 [Rakdos Ickspitter](https://web.archive.org/web/20060816000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRakdos%5D+%5BIckspitter%5D) 4 [Ragamuffyn](https://web.archive.org/web/20060816000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRagamuffyn%5D) 4 [Lord of the Undead](https://web.archive.org/web/20060816000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLord%5D+%5Bof%5D+%5Bthe%5D+%5BUndead%5D) 4 [Crypt Champion](https://web.archive.org/web/20060816000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrypt%5D+%5BChampion%5D) 2 [Helldozer](https://web.archive.org/web/20060816000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHelldozer%5D) 
-
-##### Artifact (7)
-
-4 [Magewright's Stone](https://web.archive.org/web/20060816000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMagewright%5D+%5BStone%5D) 3 [Rakdos Riteknife](https://web.archive.org/web/20060816000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRakdos%5D+%5BRiteknife%5D) 
-
-##### Enchantment (4)
-
-4 [Grave Pact](https://web.archive.org/web/20060816000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrave%5D+%5BPact%5D) 
-
-##### Land (23)
-
-13 [Swamp](https://web.archive.org/web/20060816000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 6 [Mountain](https://web.archive.org/web/20060816000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 4 [Rakdos Carnarium](https://web.archive.org/web/20060816000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRakdos%5D+%5BCarnarium%5D) 
-
-60 Cards 
-
-##### Black (18)
-
-4 [Ragamuffyn](https://web.archive.org/web/20060816000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRagamuffyn%5D) 4 [Lord of the Undead](https://web.archive.org/web/20060816000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLord%5D+%5Bof%5D+%5Bthe%5D+%5BUndead%5D) 4 [Crypt Champion](https://web.archive.org/web/20060816000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrypt%5D+%5BChampion%5D) 2 [Helldozer](https://web.archive.org/web/20060816000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHelldozer%5D) 4 [Grave Pact](https://web.archive.org/web/20060816000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrave%5D+%5BPact%5D) 
-
-##### Multi colored (12)
-
-4 [Rakdos Guildmage](https://web.archive.org/web/20060816000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRakdos%5D+%5BGuildmage%5D) 4 [Rakdos Augermage](https://web.archive.org/web/20060816000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRakdos%5D+%5BAugermage%5D) 4 [Rakdos Ickspitter](https://web.archive.org/web/20060816000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRakdos%5D+%5BIckspitter%5D) 
-
-##### Colorless (30)
-
-13 [Swamp](https://web.archive.org/web/20060816000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 6 [Mountain](https://web.archive.org/web/20060816000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 4 [Rakdos Carnarium](https://web.archive.org/web/20060816000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRakdos%5D+%5BCarnarium%5D) 4 [Magewright's Stone](https://web.archive.org/web/20060816000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMagewright%5D+%5BStone%5D) 3 [Rakdos Riteknife](https://web.archive.org/web/20060816000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRakdos%5D+%5BRiteknife%5D) 
-
-60 Cards 
-
-##### 2 (11)
-
-4 [Rakdos Guildmage](https://web.archive.org/web/20060816000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRakdos%5D+%5BGuildmage%5D) 4 [Magewright's Stone](https://web.archive.org/web/20060816000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMagewright%5D+%5BStone%5D) 3 [Rakdos Riteknife](https://web.archive.org/web/20060816000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRakdos%5D+%5BRiteknife%5D) 
-
-##### 3 (16)
-
-4 [Rakdos Augermage](https://web.archive.org/web/20060816000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRakdos%5D+%5BAugermage%5D) 4 [Rakdos Ickspitter](https://web.archive.org/web/20060816000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRakdos%5D+%5BIckspitter%5D) 4 [Ragamuffyn](https://web.archive.org/web/20060816000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRagamuffyn%5D) 4 [Lord of the Undead](https://web.archive.org/web/20060816000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLord%5D+%5Bof%5D+%5Bthe%5D+%5BUndead%5D) 
-
-##### 4 (8)
-
-4 [Crypt Champion](https://web.archive.org/web/20060816000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrypt%5D+%5BChampion%5D) 4 [Grave Pact](https://web.archive.org/web/20060816000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrave%5D+%5BPact%5D) 
-
-##### 6 (2)
-
-2 [Helldozer](https://web.archive.org/web/20060816000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHelldozer%5D) 
-
-37 Cards 
-
-##### Common (23)
-
-13 [Swamp](https://web.archive.org/web/20060816000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 6 [Mountain](https://web.archive.org/web/20060816000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 4 [Rakdos Ickspitter](https://web.archive.org/web/20060816000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRakdos%5D+%5BIckspitter%5D) 
-
-##### Uncommon (20)
-
-4 [Rakdos Carnarium](https://web.archive.org/web/20060816000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRakdos%5D+%5BCarnarium%5D) 4 [Rakdos Guildmage](https://web.archive.org/web/20060816000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRakdos%5D+%5BGuildmage%5D) 4 [Ragamuffyn](https://web.archive.org/web/20060816000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRagamuffyn%5D) 4 [Crypt Champion](https://web.archive.org/web/20060816000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrypt%5D+%5BChampion%5D) 4 [Magewright's Stone](https://web.archive.org/web/20060816000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMagewright%5D+%5BStone%5D) 
-
-##### Rare (17)
-
-4 [Rakdos Augermage](https://web.archive.org/web/20060816000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRakdos%5D+%5BAugermage%5D) 4 [Lord of the Undead](https://web.archive.org/web/20060816000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLord%5D+%5Bof%5D+%5Bthe%5D+%5BUndead%5D) 2 [Helldozer](https://web.archive.org/web/20060816000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHelldozer%5D) 3 [Rakdos Riteknife](https://web.archive.org/web/20060816000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRakdos%5D+%5BRiteknife%5D) 4 [Grave Pact](https://web.archive.org/web/20060816000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrave%5D+%5BPact%5D) 
-
-60 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-
-[Deal Another Hand](https://web.archive.org/web/20060816000000/http://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Ragamuffyn)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Rakdos+Augermage)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Rakdos+Ickspitter)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Ragamuffyn)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Rakdos+Riteknife)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Rakdos+Carnarium)
-
-a:13:{i:0;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"13";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:5:"Swamp";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"6";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Mountain";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Rakdos Carnarium";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Rakdos Guildmage";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Rakdos Augermage";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Rakdos Ickspitter";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Ragamuffyn";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Lord of the Undead";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Crypt Champion";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Helldozer";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Magewright's Stone";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Rakdos Riteknife";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Grave Pact";s:22:"field\_card\_image\_front";a:0:{}}}} 
+<section class="archive-deck" data-deck id="right_stone_right_knife__standard_legal">
+<h2>Right Stone, Right Knife – Standard Legal</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (26)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRakdos%5D+%5BGuildmage%5D">Rakdos Guildmage</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRakdos%5D+%5BAugermage%5D">Rakdos Augermage</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRakdos%5D+%5BIckspitter%5D">Rakdos Ickspitter</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRagamuffyn%5D">Ragamuffyn</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLord%5D+%5Bof%5D+%5Bthe%5D+%5BUndead%5D">Lord of the Undead</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrypt%5D+%5BChampion%5D">Crypt Champion</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHelldozer%5D">Helldozer</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (7)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMagewright%5D+%5BStone%5D">Magewright's Stone</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRakdos%5D+%5BRiteknife%5D">Rakdos Riteknife</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrave%5D+%5BPact%5D">Grave Pact</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (23)</h4>
+<ul>
+<li data-quantity="13"><span class="archive-deck-quantity">13</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D">Swamp</a></li>
+<li data-quantity="6"><span class="archive-deck-quantity">6</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D">Mountain</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRakdos%5D+%5BCarnarium%5D">Rakdos Carnarium</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 Aficionados of Standard Tribal Wars might notice that, except for [Rakdos Ickspitter](https://web.archive.org/web/20060816000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rakdos+Ickspitter) and [Rakdos Augermage](https://web.archive.org/web/20060816000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rakdos+Augermage), each creature in the deck is a Zombie. In fact, I've been goofing around with a Zombie deck very similar to this one. The key differences are the addition of [Nantuko Husk](https://web.archive.org/web/20060816000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nantuko+Husk) and [Festering Goblin](https://web.archive.org/web/20060816000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Festering+Goblin) over the aforementioned duo. With fewer creatures with tap abilities, I changed the [Magewright's Stone](https://web.archive.org/web/20060816000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Magewright%27s+Stone)s to [Wrecking Ball](https://web.archive.org/web/20060816000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wrecking+Ball)s, and then cut the Riteknifes for [Rakdos Signet](https://web.archive.org/web/20060816000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rakdos+Signet)s. [Grave Pact](https://web.archive.org/web/20060816000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grave+Pact) is still the key card, and is a complete, er, wrecking ball when combined with [Nantuko Husk](https://web.archive.org/web/20060816000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nantuko+Husk).
 
@@ -304,105 +209,51 @@ Another way to empty your hand quickly is by using *Betrayers of Kamigawa*'s “
 
 The deck is filled with multi-coloured cards, beginning with [Gobhobbler Rats](https://web.archive.org/web/20060816000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gobhobbler+Rats) and [Rakdos Guildmage](https://web.archive.org/web/20060816000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rakdos+Guildmage) in the two-slot, [Avatar of Discord](https://web.archive.org/web/20060816000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Avatar+of+Discord) and [Jagged Poppet](https://web.archive.org/web/20060816000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Jagged+Poppet) in the three-slot, and going all the way up to [Anthem of Rakdos](https://web.archive.org/web/20060816000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Anthem+of+Rakdos) in the five-slot. This makes it much easier to pay the alternate play cost of your Shoals, since so many of your cards can be pitched to either one of them.
 
-#### Get ‘Bent – Standard Legal
-
-##### 
-
- ![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (23)
-
-4 [Frostling](https://web.archive.org/web/20060816000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFrostling%5D) 4 [Gobhobbler Rats](https://web.archive.org/web/20060816000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGobhobbler%5D+%5BRats%5D) 4 [Rakdos Guildmage](https://web.archive.org/web/20060816000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRakdos%5D+%5BGuildmage%5D) 4 [Avatar of Discord](https://web.archive.org/web/20060816000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAvatar%5D+%5Bof%5D+%5BDiscord%5D) 4 [Jagged Poppet](https://web.archive.org/web/20060816000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJagged%5D+%5BPoppet%5D) 3 [Rakdos Pit Dragon](https://web.archive.org/web/20060816000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRakdos%5D+%5BPit%5D+%5BDragon%5D) 
-
-##### Instant (7)
-
-4 [Sickening Shoal](https://web.archive.org/web/20060816000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSickening%5D+%5BShoal%5D) 3 [Blazing Shoal](https://web.archive.org/web/20060816000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlazing%5D+%5BShoal%5D) 
-
-##### Enchantment (6)
-
-4 [Seal of Fire](https://web.archive.org/web/20060816000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeal%5D+%5Bof%5D+%5BFire%5D) 2 [Anthem of Rakdos](https://web.archive.org/web/20060816000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAnthem%5D+%5Bof%5D+%5BRakdos%5D) 
-
-##### Land (24)
-
-8 [Mountain](https://web.archive.org/web/20060816000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 7 [Swamp](https://web.archive.org/web/20060816000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 4 [Blood Crypt](https://web.archive.org/web/20060816000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlood%5D+%5BCrypt%5D) 4 [Sulfurous Springs](https://web.archive.org/web/20060816000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSulfurous%5D+%5BSprings%5D) 1 [Tomb of Urami](https://web.archive.org/web/20060816000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTomb%5D+%5Bof%5D+%5BUrami%5D) 
-
-60 Cards 
-
-##### Black (4)
-
-4 [Sickening Shoal](https://web.archive.org/web/20060816000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSickening%5D+%5BShoal%5D) 
-
-##### Red (14)
-
-4 [Frostling](https://web.archive.org/web/20060816000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFrostling%5D) 3 [Rakdos Pit Dragon](https://web.archive.org/web/20060816000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRakdos%5D+%5BPit%5D+%5BDragon%5D) 4 [Seal of Fire](https://web.archive.org/web/20060816000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeal%5D+%5Bof%5D+%5BFire%5D) 3 [Blazing Shoal](https://web.archive.org/web/20060816000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlazing%5D+%5BShoal%5D) 
-
-##### Multi colored (18)
-
-4 [Gobhobbler Rats](https://web.archive.org/web/20060816000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGobhobbler%5D+%5BRats%5D) 4 [Rakdos Guildmage](https://web.archive.org/web/20060816000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRakdos%5D+%5BGuildmage%5D) 4 [Avatar of Discord](https://web.archive.org/web/20060816000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAvatar%5D+%5Bof%5D+%5BDiscord%5D) 4 [Jagged Poppet](https://web.archive.org/web/20060816000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJagged%5D+%5BPoppet%5D) 2 [Anthem of Rakdos](https://web.archive.org/web/20060816000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAnthem%5D+%5Bof%5D+%5BRakdos%5D) 
-
-##### Colorless (24)
-
-8 [Mountain](https://web.archive.org/web/20060816000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 7 [Swamp](https://web.archive.org/web/20060816000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 4 [Blood Crypt](https://web.archive.org/web/20060816000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlood%5D+%5BCrypt%5D) 4 [Sulfurous Springs](https://web.archive.org/web/20060816000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSulfurous%5D+%5BSprings%5D) 1 [Tomb of Urami](https://web.archive.org/web/20060816000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTomb%5D+%5Bof%5D+%5BUrami%5D) 
-
-60 Cards 
-
-##### 1 (8)
-
-4 [Frostling](https://web.archive.org/web/20060816000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFrostling%5D) 4 [Seal of Fire](https://web.archive.org/web/20060816000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeal%5D+%5Bof%5D+%5BFire%5D) 
-
-##### 2 (15)
-
-4 [Gobhobbler Rats](https://web.archive.org/web/20060816000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGobhobbler%5D+%5BRats%5D) 4 [Rakdos Guildmage](https://web.archive.org/web/20060816000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRakdos%5D+%5BGuildmage%5D) 4 [Sickening Shoal](https://web.archive.org/web/20060816000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSickening%5D+%5BShoal%5D) 3 [Blazing Shoal](https://web.archive.org/web/20060816000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlazing%5D+%5BShoal%5D) 
-
-##### 3 (8)
-
-4 [Avatar of Discord](https://web.archive.org/web/20060816000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAvatar%5D+%5Bof%5D+%5BDiscord%5D) 4 [Jagged Poppet](https://web.archive.org/web/20060816000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJagged%5D+%5BPoppet%5D) 
-
-##### 4 (3)
-
-3 [Rakdos Pit Dragon](https://web.archive.org/web/20060816000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRakdos%5D+%5BPit%5D+%5BDragon%5D) 
-
-##### 5 (2)
-
-2 [Anthem of Rakdos](https://web.archive.org/web/20060816000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAnthem%5D+%5Bof%5D+%5BRakdos%5D) 
-
-36 Cards 
-
-##### Common (27)
-
-8 [Mountain](https://web.archive.org/web/20060816000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 7 [Swamp](https://web.archive.org/web/20060816000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 4 [Frostling](https://web.archive.org/web/20060816000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFrostling%5D) 4 [Gobhobbler Rats](https://web.archive.org/web/20060816000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGobhobbler%5D+%5BRats%5D) 4 [Seal of Fire](https://web.archive.org/web/20060816000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeal%5D+%5Bof%5D+%5BFire%5D) 
-
-##### Uncommon (8)
-
-4 [Rakdos Guildmage](https://web.archive.org/web/20060816000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRakdos%5D+%5BGuildmage%5D) 4 [Jagged Poppet](https://web.archive.org/web/20060816000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJagged%5D+%5BPoppet%5D) 
-
-##### Rare (21)
-
-4 [Sulfurous Springs](https://web.archive.org/web/20060816000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSulfurous%5D+%5BSprings%5D) 1 [Tomb of Urami](https://web.archive.org/web/20060816000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTomb%5D+%5Bof%5D+%5BUrami%5D) 4 [Avatar of Discord](https://web.archive.org/web/20060816000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAvatar%5D+%5Bof%5D+%5BDiscord%5D) 3 [Rakdos Pit Dragon](https://web.archive.org/web/20060816000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRakdos%5D+%5BPit%5D+%5BDragon%5D) 4 [Sickening Shoal](https://web.archive.org/web/20060816000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSickening%5D+%5BShoal%5D) 3 [Blazing Shoal](https://web.archive.org/web/20060816000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlazing%5D+%5BShoal%5D) 2 [Anthem of Rakdos](https://web.archive.org/web/20060816000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAnthem%5D+%5Bof%5D+%5BRakdos%5D) 
-
-##### Mythic (4)
-
-4 [Blood Crypt](https://web.archive.org/web/20060816000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlood%5D+%5BCrypt%5D) 
-
-60 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-
-[Deal Another Hand](https://web.archive.org/web/20060816000000/http://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Avatar+of+Discord)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Frostling)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Avatar+of+Discord)
-
-a:15:{i:0;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"8";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Mountain";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"7";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:5:"Swamp";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Blood Crypt";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Sulfurous Springs";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Tomb of Urami";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Frostling";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Gobhobbler Rats";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Rakdos Guildmage";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Avatar of Discord";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Jagged Poppet";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Rakdos Pit Dragon";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Seal of Fire";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Sickening Shoal";s:22:"field\_card\_image\_front";a:0:{}}}i:13;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Blazing Shoal";s:22:"field\_card\_image\_front";a:0:{}}}i:14;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Anthem of Rakdos";s:22:"field\_card\_image\_front";a:0:{}}}} 
+<section class="archive-deck" data-deck id="get_bent__standard_legal">
+<h2>Get ‘Bent – Standard Legal</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (23)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFrostling%5D">Frostling</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGobhobbler%5D+%5BRats%5D">Gobhobbler Rats</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRakdos%5D+%5BGuildmage%5D">Rakdos Guildmage</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAvatar%5D+%5Bof%5D+%5BDiscord%5D">Avatar of Discord</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJagged%5D+%5BPoppet%5D">Jagged Poppet</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRakdos%5D+%5BPit%5D+%5BDragon%5D">Rakdos Pit Dragon</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (7)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSickening%5D+%5BShoal%5D">Sickening Shoal</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlazing%5D+%5BShoal%5D">Blazing Shoal</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (6)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSeal%5D+%5Bof%5D+%5BFire%5D">Seal of Fire</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAnthem%5D+%5Bof%5D+%5BRakdos%5D">Anthem of Rakdos</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (24)</h4>
+<ul>
+<li data-quantity="8"><span class="archive-deck-quantity">8</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D">Mountain</a></li>
+<li data-quantity="7"><span class="archive-deck-quantity">7</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D">Swamp</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlood%5D+%5BCrypt%5D">Blood Crypt</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSulfurous%5D+%5BSprings%5D">Sulfurous Springs</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTomb%5D+%5Bof%5D+%5BUrami%5D">Tomb of Urami</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 ### Tying up loose ends
 

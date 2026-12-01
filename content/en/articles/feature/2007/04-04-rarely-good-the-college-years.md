@@ -92,99 +92,57 @@ If there's an amount of mana I like, it's an insane amount. With that much mana,
 
 Christian also notes, "One thing to remember when playing this deck is to use your last Cloud of Faeries to untap [City of Brass](https://web.archive.org/web/20070404000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=City+of+Brass) in order to play [Fireball](https://web.archive.org/web/20070404000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fireball), unless of course you've got an untapped [Quirion Elves](https://web.archive.org/web/20070404000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Quirion+Elves) set to red."
 
-#### Au Pair
-
-##### 
-
- ![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (28)
-
-4 [Cloud of Faeries](https://web.archive.org/web/20070404000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCloud%5D+%5Bof%5D+%5BFaeries%5D) 4 [Shrieking Drake](https://web.archive.org/web/20070404000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShrieking%5D+%5BDrake%5D) 4 [Llanowar Elves](https://web.archive.org/web/20070404000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLlanowar%5D+%5BElves%5D) 4 [Fyndhorn Elves](https://web.archive.org/web/20070404000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFyndhorn%5D+%5BElves%5D) 4 [Wirewood Symbiote](https://web.archive.org/web/20070404000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWirewood%5D+%5BSymbiote%5D) 4 [Priest of Titania](https://web.archive.org/web/20070404000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPriest%5D+%5Bof%5D+%5BTitania%5D) 4 [Quirion Elves](https://web.archive.org/web/20070404000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BQuirion%5D+%5BElves%5D) 
-
-##### Sorcery (7)
-
-3 [Glimpse of Nature](https://web.archive.org/web/20070404000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGlimpse%5D+%5Bof%5D+%5BNature%5D) 4 [Fireball](https://web.archive.org/web/20070404000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFireball%5D) 
-
-##### Instant (2)
-
-2 [Worldly Tutor](https://web.archive.org/web/20070404000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWorldly%5D+%5BTutor%5D) 
-
-##### Enchantment (4)
-
-4 [Wild Pair](https://web.archive.org/web/20070404000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWild%5D+%5BPair%5D) 
-
-##### Land (19)
-
-4 [Breeding Pool](https://web.archive.org/web/20070404000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBreeding%5D+%5BPool%5D) 4 [Tropical Island](https://web.archive.org/web/20070404000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTropical%5D+%5BIsland%5D) 4 [Gaea's Cradle](https://web.archive.org/web/20070404000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGaea%5D+%5BCradle%5D) 4 [City of Brass](https://web.archive.org/web/20070404000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCity%5D+%5Bof%5D+%5BBrass%5D) 3 [Island](https://web.archive.org/web/20070404000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 
-
-60 Cards 
-
-##### Blue (8)
-
-4 [Cloud of Faeries](https://web.archive.org/web/20070404000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCloud%5D+%5Bof%5D+%5BFaeries%5D) 4 [Shrieking Drake](https://web.archive.org/web/20070404000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShrieking%5D+%5BDrake%5D) 
-
-##### Red (4)
-
-4 [Fireball](https://web.archive.org/web/20070404000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFireball%5D) 
-
-##### Green (29)
-
-4 [Llanowar Elves](https://web.archive.org/web/20070404000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLlanowar%5D+%5BElves%5D) 4 [Fyndhorn Elves](https://web.archive.org/web/20070404000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFyndhorn%5D+%5BElves%5D) 4 [Wirewood Symbiote](https://web.archive.org/web/20070404000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWirewood%5D+%5BSymbiote%5D) 4 [Priest of Titania](https://web.archive.org/web/20070404000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPriest%5D+%5Bof%5D+%5BTitania%5D) 4 [Quirion Elves](https://web.archive.org/web/20070404000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BQuirion%5D+%5BElves%5D) 4 [Wild Pair](https://web.archive.org/web/20070404000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWild%5D+%5BPair%5D) 3 [Glimpse of Nature](https://web.archive.org/web/20070404000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGlimpse%5D+%5Bof%5D+%5BNature%5D) 2 [Worldly Tutor](https://web.archive.org/web/20070404000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWorldly%5D+%5BTutor%5D) 
-
-##### Colorless (19)
-
-4 [Breeding Pool](https://web.archive.org/web/20070404000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBreeding%5D+%5BPool%5D) 4 [Tropical Island](https://web.archive.org/web/20070404000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTropical%5D+%5BIsland%5D) 4 [Gaea's Cradle](https://web.archive.org/web/20070404000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGaea%5D+%5BCradle%5D) 4 [City of Brass](https://web.archive.org/web/20070404000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCity%5D+%5Bof%5D+%5BBrass%5D) 3 [Island](https://web.archive.org/web/20070404000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 
-
-60 Cards 
-
-##### 1 (25)
-
-4 [Shrieking Drake](https://web.archive.org/web/20070404000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShrieking%5D+%5BDrake%5D) 4 [Llanowar Elves](https://web.archive.org/web/20070404000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLlanowar%5D+%5BElves%5D) 4 [Fyndhorn Elves](https://web.archive.org/web/20070404000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFyndhorn%5D+%5BElves%5D) 4 [Wirewood Symbiote](https://web.archive.org/web/20070404000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWirewood%5D+%5BSymbiote%5D) 3 [Glimpse of Nature](https://web.archive.org/web/20070404000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGlimpse%5D+%5Bof%5D+%5BNature%5D) 2 [Worldly Tutor](https://web.archive.org/web/20070404000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWorldly%5D+%5BTutor%5D) 4 [Fireball](https://web.archive.org/web/20070404000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFireball%5D) 
-
-##### 2 (12)
-
-4 [Cloud of Faeries](https://web.archive.org/web/20070404000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCloud%5D+%5Bof%5D+%5BFaeries%5D) 4 [Priest of Titania](https://web.archive.org/web/20070404000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPriest%5D+%5Bof%5D+%5BTitania%5D) 4 [Quirion Elves](https://web.archive.org/web/20070404000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BQuirion%5D+%5BElves%5D) 
-
-##### 6 (4)
-
-4 [Wild Pair](https://web.archive.org/web/20070404000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWild%5D+%5BPair%5D) 
-
-41 Cards 
-
-##### Common (27)
-
-3 [Island](https://web.archive.org/web/20070404000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 4 [Cloud of Faeries](https://web.archive.org/web/20070404000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCloud%5D+%5Bof%5D+%5BFaeries%5D) 4 [Shrieking Drake](https://web.archive.org/web/20070404000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShrieking%5D+%5BDrake%5D) 4 [Llanowar Elves](https://web.archive.org/web/20070404000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLlanowar%5D+%5BElves%5D) 4 [Fyndhorn Elves](https://web.archive.org/web/20070404000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFyndhorn%5D+%5BElves%5D) 4 [Priest of Titania](https://web.archive.org/web/20070404000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPriest%5D+%5Bof%5D+%5BTitania%5D) 4 [Quirion Elves](https://web.archive.org/web/20070404000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BQuirion%5D+%5BElves%5D) 
-
-##### Uncommon (10)
-
-4 [Wirewood Symbiote](https://web.archive.org/web/20070404000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWirewood%5D+%5BSymbiote%5D) 2 [Worldly Tutor](https://web.archive.org/web/20070404000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWorldly%5D+%5BTutor%5D) 4 [Fireball](https://web.archive.org/web/20070404000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFireball%5D) 
-
-##### Rare (19)
-
-4 [Tropical Island](https://web.archive.org/web/20070404000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTropical%5D+%5BIsland%5D) 4 [Gaea's Cradle](https://web.archive.org/web/20070404000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGaea%5D+%5BCradle%5D) 4 [City of Brass](https://web.archive.org/web/20070404000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCity%5D+%5Bof%5D+%5BBrass%5D) 4 [Wild Pair](https://web.archive.org/web/20070404000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWild%5D+%5BPair%5D) 3 [Glimpse of Nature](https://web.archive.org/web/20070404000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGlimpse%5D+%5Bof%5D+%5BNature%5D) 
-
-##### Mythic (4)
-
-4 [Breeding Pool](https://web.archive.org/web/20070404000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBreeding%5D+%5BPool%5D) 
-
-60 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Breeding+Pool)
-
-[Deal Another Hand](https://web.archive.org/web/20070404000000/http://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Fyndhorn+Elves)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Wild+Pair)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Gaea%27s+Cradle)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Fireball)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Wirewood+Symbiote)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Gaea%27s+Cradle)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Llanowar+Elves)
+<section class="archive-deck" data-deck id="au_pair">
+<h2>Au Pair</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (28)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCloud%5D+%5Bof%5D+%5BFaeries%5D">Cloud of Faeries</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShrieking%5D+%5BDrake%5D">Shrieking Drake</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLlanowar%5D+%5BElves%5D">Llanowar Elves</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFyndhorn%5D+%5BElves%5D">Fyndhorn Elves</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWirewood%5D+%5BSymbiote%5D">Wirewood Symbiote</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPriest%5D+%5Bof%5D+%5BTitania%5D">Priest of Titania</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BQuirion%5D+%5BElves%5D">Quirion Elves</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (7)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGlimpse%5D+%5Bof%5D+%5BNature%5D">Glimpse of Nature</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFireball%5D">Fireball</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (2)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWorldly%5D+%5BTutor%5D">Worldly Tutor</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWild%5D+%5BPair%5D">Wild Pair</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (19)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBreeding%5D+%5BPool%5D">Breeding Pool</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTropical%5D+%5BIsland%5D">Tropical Island</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGaea%5D+%5BCradle%5D">Gaea's Cradle</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCity%5D+%5Bof%5D+%5BBrass%5D">City of Brass</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D">Island</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 The only thing I might want to add is [Corcordant Crossroads](https://web.archive.org/web/20070404000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Corcordant+Crossroads) or [Lightning Greaves](https://web.archive.org/web/20070404000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Lightning+Greaves), which would allow you to use your mana elves right away, making the deck a little more explosive.
 
@@ -204,87 +162,51 @@ The other important card is [Merfolk Thaumaturgist](https://web.archive.org/web/
 
 [Momentary Blink](https://web.archive.org/web/20070404000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Momentary+Blink) does its usual thing, allowing your critters to dodge spot removal or reuse their comes-into-play abilities. [Telling Time](https://web.archive.org/web/20070404000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Telling+Time) and [Compulsive Research](https://web.archive.org/web/20070404000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Compulsive+Research) help you find everything you need, while [Academy Ruins](https://web.archive.org/web/20070404000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Academy+Ruins) lets you keep trading your Bombshells away after they done blowed up good.
 
-#### Blinkbroker
-
-##### 
-
- ![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (21)
-
-4 [Court Hussar](https://web.archive.org/web/20070404000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCourt%5D+%5BHussar%5D) 4 [Spawnbroker](https://web.archive.org/web/20070404000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpawnbroker%5D) 3 [Merfolk Thaumaturgist](https://web.archive.org/web/20070404000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMerfolk%5D+%5BThaumaturgist%5D) 4 [Serendib Sorcerer](https://web.archive.org/web/20070404000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSerendib%5D+%5BSorcerer%5D) 3 [Bronze Bombshell](https://web.archive.org/web/20070404000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBronze%5D+%5BBombshell%5D) 3 [Hunted Lammasu](https://web.archive.org/web/20070404000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHunted%5D+%5BLammasu%5D) 
-
-##### Sorcery (4)
-
-4 [Compulsive Research](https://web.archive.org/web/20070404000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCompulsive%5D+%5BResearch%5D) 
-
-##### Instant (12)
-
-4 [Telling Time](https://web.archive.org/web/20070404000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTelling%5D+%5BTime%5D) 4 [Ovinize](https://web.archive.org/web/20070404000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOvinize%5D) 4 [Momentary Blink](https://web.archive.org/web/20070404000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMomentary%5D+%5BBlink%5D) 
-
-##### Land (23)
-
-7 [Island](https://web.archive.org/web/20070404000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 6 [Plains](https://web.archive.org/web/20070404000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 4 [Adarkar Wastes](https://web.archive.org/web/20070404000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAdarkar%5D+%5BWastes%5D) 4 [Calciform Pools](https://web.archive.org/web/20070404000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCalciform%5D+%5BPools%5D) 2 [Academy Ruins](https://web.archive.org/web/20070404000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAcademy%5D+%5BRuins%5D) 
-
-60 Cards 
-
-##### White (7)
-
-3 [Hunted Lammasu](https://web.archive.org/web/20070404000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHunted%5D+%5BLammasu%5D) 4 [Momentary Blink](https://web.archive.org/web/20070404000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMomentary%5D+%5BBlink%5D) 
-
-##### Blue (27)
-
-4 [Court Hussar](https://web.archive.org/web/20070404000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCourt%5D+%5BHussar%5D) 4 [Spawnbroker](https://web.archive.org/web/20070404000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpawnbroker%5D) 3 [Merfolk Thaumaturgist](https://web.archive.org/web/20070404000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMerfolk%5D+%5BThaumaturgist%5D) 4 [Serendib Sorcerer](https://web.archive.org/web/20070404000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSerendib%5D+%5BSorcerer%5D) 4 [Telling Time](https://web.archive.org/web/20070404000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTelling%5D+%5BTime%5D) 4 [Ovinize](https://web.archive.org/web/20070404000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOvinize%5D) 4 [Compulsive Research](https://web.archive.org/web/20070404000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCompulsive%5D+%5BResearch%5D) 
-
-##### Colorless (26)
-
-7 [Island](https://web.archive.org/web/20070404000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 6 [Plains](https://web.archive.org/web/20070404000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 4 [Adarkar Wastes](https://web.archive.org/web/20070404000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAdarkar%5D+%5BWastes%5D) 4 [Calciform Pools](https://web.archive.org/web/20070404000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCalciform%5D+%5BPools%5D) 2 [Academy Ruins](https://web.archive.org/web/20070404000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAcademy%5D+%5BRuins%5D) 3 [Bronze Bombshell](https://web.archive.org/web/20070404000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBronze%5D+%5BBombshell%5D) 
-
-60 Cards 
-
-##### 2 (12)
-
-4 [Telling Time](https://web.archive.org/web/20070404000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTelling%5D+%5BTime%5D) 4 [Ovinize](https://web.archive.org/web/20070404000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOvinize%5D) 4 [Momentary Blink](https://web.archive.org/web/20070404000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMomentary%5D+%5BBlink%5D) 
-
-##### 3 (19)
-
-4 [Court Hussar](https://web.archive.org/web/20070404000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCourt%5D+%5BHussar%5D) 4 [Spawnbroker](https://web.archive.org/web/20070404000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpawnbroker%5D) 3 [Merfolk Thaumaturgist](https://web.archive.org/web/20070404000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMerfolk%5D+%5BThaumaturgist%5D) 4 [Serendib Sorcerer](https://web.archive.org/web/20070404000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSerendib%5D+%5BSorcerer%5D) 4 [Compulsive Research](https://web.archive.org/web/20070404000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCompulsive%5D+%5BResearch%5D) 
-
-##### 4 (6)
-
-3 [Bronze Bombshell](https://web.archive.org/web/20070404000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBronze%5D+%5BBombshell%5D) 3 [Hunted Lammasu](https://web.archive.org/web/20070404000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHunted%5D+%5BLammasu%5D) 
-
-37 Cards 
-
-##### Common (28)
-
-7 [Island](https://web.archive.org/web/20070404000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 6 [Plains](https://web.archive.org/web/20070404000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 3 [Merfolk Thaumaturgist](https://web.archive.org/web/20070404000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMerfolk%5D+%5BThaumaturgist%5D) 4 [Telling Time](https://web.archive.org/web/20070404000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTelling%5D+%5BTime%5D) 4 [Momentary Blink](https://web.archive.org/web/20070404000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMomentary%5D+%5BBlink%5D) 4 [Compulsive Research](https://web.archive.org/web/20070404000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCompulsive%5D+%5BResearch%5D) 
-
-##### Uncommon (12)
-
-4 [Calciform Pools](https://web.archive.org/web/20070404000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCalciform%5D+%5BPools%5D) 4 [Court Hussar](https://web.archive.org/web/20070404000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCourt%5D+%5BHussar%5D) 4 [Ovinize](https://web.archive.org/web/20070404000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOvinize%5D) 
-
-##### Rare (20)
-
-4 [Adarkar Wastes](https://web.archive.org/web/20070404000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAdarkar%5D+%5BWastes%5D) 2 [Academy Ruins](https://web.archive.org/web/20070404000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAcademy%5D+%5BRuins%5D) 4 [Spawnbroker](https://web.archive.org/web/20070404000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpawnbroker%5D) 4 [Serendib Sorcerer](https://web.archive.org/web/20070404000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSerendib%5D+%5BSorcerer%5D) 3 [Bronze Bombshell](https://web.archive.org/web/20070404000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBronze%5D+%5BBombshell%5D) 3 [Hunted Lammasu](https://web.archive.org/web/20070404000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHunted%5D+%5BLammasu%5D) 
-
-60 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-
-[Deal Another Hand](https://web.archive.org/web/20070404000000/http://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Adarkar+Wastes)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Plains)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Hunted+Lammasu)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Serendib+Sorcerer)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Ovinize)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Serendib+Sorcerer)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Merfolk+Thaumaturgist)
+<section class="archive-deck" data-deck id="blinkbroker">
+<h2>Blinkbroker</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (21)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCourt%5D+%5BHussar%5D">Court Hussar</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpawnbroker%5D">Spawnbroker</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMerfolk%5D+%5BThaumaturgist%5D">Merfolk Thaumaturgist</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSerendib%5D+%5BSorcerer%5D">Serendib Sorcerer</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBronze%5D+%5BBombshell%5D">Bronze Bombshell</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHunted%5D+%5BLammasu%5D">Hunted Lammasu</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCompulsive%5D+%5BResearch%5D">Compulsive Research</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (12)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTelling%5D+%5BTime%5D">Telling Time</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOvinize%5D">Ovinize</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMomentary%5D+%5BBlink%5D">Momentary Blink</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (23)</h4>
+<ul>
+<li data-quantity="7"><span class="archive-deck-quantity">7</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D">Island</a></li>
+<li data-quantity="6"><span class="archive-deck-quantity">6</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D">Plains</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAdarkar%5D+%5BWastes%5D">Adarkar Wastes</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCalciform%5D+%5BPools%5D">Calciform Pools</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAcademy%5D+%5BRuins%5D">Academy Ruins</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 ### Roilin' Roilin' Roilin'
 
@@ -294,99 +216,59 @@ If you looked up the term "win-more card" in some sort of Magic glossary, you'd 
 
 Still, I wanted to take ol' Roily out for a spin. There were a bunch of other *Planar Chaos* cards that I wanted to try out, and most of them happened to be black. Very black. Like [Magus of the Coffers](https://web.archive.org/web/20070404000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Magus+of+the+Coffers) and the new "punisher" spells, [Dash Hopes](https://web.archive.org/web/20070404000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dash+Hopes) and [Temporal Extortion](https://web.archive.org/web/20070404000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Temporal+Extortion). I didn't end up dashing too many hopes, but I did extort plenty of extra turns, which I used to play [Roiling Horror](https://web.archive.org/web/20070404000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Roiling+Horror)s that promptly kicked the bucket. The other, slightly-less-black card that I wanted to use was [Circle of Affliction](https://web.archive.org/web/20070404000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Circle+of+Affliction). It turned out to be good against swarms of 1/1s, and I laughed heartily at my opponent's stormed-up [Grapeshot](https://web.archive.org/web/20070404000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grapeshot) before I ran out of mana and died, but it's not so good against, say, [Giant Solifuge](https://web.archive.org/web/20070404000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Giant+Solifuge). Here's where I ended up before moving on to another idea:
 
-#### Roil Call
-
-##### 
-
- ![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (11)
-
-4 [Stromgald Crusader](https://web.archive.org/web/20070404000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStromgald%5D+%5BCrusader%5D) 4 [Roiling Horror](https://web.archive.org/web/20070404000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRoiling%5D+%5BHorror%5D) 3 [Magus of the Coffers](https://web.archive.org/web/20070404000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMagus%5D+%5Bof%5D+%5Bthe%5D+%5BCoffers%5D) 
-
-##### Sorcery (10)
-
-3 [Consume Spirit](https://web.archive.org/web/20070404000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BConsume%5D+%5BSpirit%5D) 2 [Temporal Extortion](https://web.archive.org/web/20070404000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTemporal%5D+%5BExtortion%5D) 3 [Soul Feast](https://web.archive.org/web/20070404000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoul%5D+%5BFeast%5D) 2 [Brainspoil](https://web.archive.org/web/20070404000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrainspoil%5D) 
-
-##### Instant (8)
-
-4 [Dash Hopes](https://web.archive.org/web/20070404000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDash%5D+%5BHopes%5D) 4 [Tendrils of Corruption](https://web.archive.org/web/20070404000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTendrils%5D+%5Bof%5D+%5BCorruption%5D) 
-
-##### Artifact (2)
-
-2 [Loxodon Warhammer](https://web.archive.org/web/20070404000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLoxodon%5D+%5BWarhammer%5D) 
-
-##### Enchantment (5)
-
-4 [Circle of Affliction](https://web.archive.org/web/20070404000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCircle%5D+%5Bof%5D+%5BAffliction%5D) 1 [Null Profusion](https://web.archive.org/web/20070404000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNull%5D+%5BProfusion%5D) 
-
-##### Land (24)
-
-24 [Swamp](https://web.archive.org/web/20070404000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 
-
-60 Cards 
-
-##### Black (34)
-
-4 [Stromgald Crusader](https://web.archive.org/web/20070404000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStromgald%5D+%5BCrusader%5D) 4 [Roiling Horror](https://web.archive.org/web/20070404000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRoiling%5D+%5BHorror%5D) 3 [Magus of the Coffers](https://web.archive.org/web/20070404000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMagus%5D+%5Bof%5D+%5Bthe%5D+%5BCoffers%5D) 4 [Dash Hopes](https://web.archive.org/web/20070404000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDash%5D+%5BHopes%5D) 4 [Circle of Affliction](https://web.archive.org/web/20070404000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCircle%5D+%5Bof%5D+%5BAffliction%5D) 3 [Consume Spirit](https://web.archive.org/web/20070404000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BConsume%5D+%5BSpirit%5D) 4 [Tendrils of Corruption](https://web.archive.org/web/20070404000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTendrils%5D+%5Bof%5D+%5BCorruption%5D) 2 [Temporal Extortion](https://web.archive.org/web/20070404000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTemporal%5D+%5BExtortion%5D) 3 [Soul Feast](https://web.archive.org/web/20070404000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoul%5D+%5BFeast%5D) 2 [Brainspoil](https://web.archive.org/web/20070404000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrainspoil%5D) 1 [Null Profusion](https://web.archive.org/web/20070404000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNull%5D+%5BProfusion%5D) 
-
-##### Colorless (26)
-
-24 [Swamp](https://web.archive.org/web/20070404000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 2 [Loxodon Warhammer](https://web.archive.org/web/20070404000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLoxodon%5D+%5BWarhammer%5D) 
-
-60 Cards 
-
-##### 2 (15)
-
-4 [Stromgald Crusader](https://web.archive.org/web/20070404000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStromgald%5D+%5BCrusader%5D) 4 [Dash Hopes](https://web.archive.org/web/20070404000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDash%5D+%5BHopes%5D) 4 [Circle of Affliction](https://web.archive.org/web/20070404000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCircle%5D+%5Bof%5D+%5BAffliction%5D) 3 [Consume Spirit](https://web.archive.org/web/20070404000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BConsume%5D+%5BSpirit%5D) 
-
-##### 3 (2)
-
-2 [Loxodon Warhammer](https://web.archive.org/web/20070404000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLoxodon%5D+%5BWarhammer%5D) 
-
-##### 4 (6)
-
-4 [Tendrils of Corruption](https://web.archive.org/web/20070404000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTendrils%5D+%5Bof%5D+%5BCorruption%5D) 2 [Temporal Extortion](https://web.archive.org/web/20070404000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTemporal%5D+%5BExtortion%5D) 
-
-##### 5 (12)
-
-4 [Roiling Horror](https://web.archive.org/web/20070404000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRoiling%5D+%5BHorror%5D) 3 [Magus of the Coffers](https://web.archive.org/web/20070404000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMagus%5D+%5Bof%5D+%5Bthe%5D+%5BCoffers%5D) 3 [Soul Feast](https://web.archive.org/web/20070404000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoul%5D+%5BFeast%5D) 2 [Brainspoil](https://web.archive.org/web/20070404000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrainspoil%5D) 
-
-##### 6 (1)
-
-1 [Null Profusion](https://web.archive.org/web/20070404000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNull%5D+%5BProfusion%5D) 
-
-36 Cards 
-
-##### Common (34)
-
-24 [Swamp](https://web.archive.org/web/20070404000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 4 [Dash Hopes](https://web.archive.org/web/20070404000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDash%5D+%5BHopes%5D) 4 [Tendrils of Corruption](https://web.archive.org/web/20070404000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTendrils%5D+%5Bof%5D+%5BCorruption%5D) 2 [Brainspoil](https://web.archive.org/web/20070404000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrainspoil%5D) 
-
-##### Uncommon (14)
-
-4 [Stromgald Crusader](https://web.archive.org/web/20070404000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStromgald%5D+%5BCrusader%5D) 4 [Circle of Affliction](https://web.archive.org/web/20070404000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCircle%5D+%5Bof%5D+%5BAffliction%5D) 3 [Consume Spirit](https://web.archive.org/web/20070404000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BConsume%5D+%5BSpirit%5D) 3 [Soul Feast](https://web.archive.org/web/20070404000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoul%5D+%5BFeast%5D) 
-
-##### Rare (12)
-
-4 [Roiling Horror](https://web.archive.org/web/20070404000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRoiling%5D+%5BHorror%5D) 3 [Magus of the Coffers](https://web.archive.org/web/20070404000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMagus%5D+%5Bof%5D+%5Bthe%5D+%5BCoffers%5D) 2 [Temporal Extortion](https://web.archive.org/web/20070404000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTemporal%5D+%5BExtortion%5D) 1 [Null Profusion](https://web.archive.org/web/20070404000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNull%5D+%5BProfusion%5D) 2 [Loxodon Warhammer](https://web.archive.org/web/20070404000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLoxodon%5D+%5BWarhammer%5D) 
-
-60 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-
-[Deal Another Hand](https://web.archive.org/web/20070404000000/http://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Soul+Feast)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Circle+of+Affliction)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Consume+Spirit)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Consume+Spirit)
+<section class="archive-deck" data-deck id="roil_call">
+<h2>Roil Call</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (11)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStromgald%5D+%5BCrusader%5D">Stromgald Crusader</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRoiling%5D+%5BHorror%5D">Roiling Horror</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMagus%5D+%5Bof%5D+%5Bthe%5D+%5BCoffers%5D">Magus of the Coffers</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (10)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BConsume%5D+%5BSpirit%5D">Consume Spirit</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTemporal%5D+%5BExtortion%5D">Temporal Extortion</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSoul%5D+%5BFeast%5D">Soul Feast</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrainspoil%5D">Brainspoil</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (8)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDash%5D+%5BHopes%5D">Dash Hopes</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTendrils%5D+%5Bof%5D+%5BCorruption%5D">Tendrils of Corruption</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (2)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLoxodon%5D+%5BWarhammer%5D">Loxodon Warhammer</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (5)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCircle%5D+%5Bof%5D+%5BAffliction%5D">Circle of Affliction</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNull%5D+%5BProfusion%5D">Null Profusion</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (24)</h4>
+<ul>
+<li data-quantity="24"><span class="archive-deck-quantity">24</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D">Swamp</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 It has often been said that life-gain is bad because it prevents you from losing instead of helping you to win. Hmm. Now, I wonder what would happen if we combined a win-more card like [Roiling Horror](https://web.archive.org/web/20070404000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Roiling+Horror) with a bunch of win-less cards? Surely, they would have to balance each other out and leave me with a win-*some* deck.
 
@@ -394,111 +276,64 @@ I wanted more bodies, because I'm the kind of goofball that likes equipping my t
 
 [Faith's Fetters](https://web.archive.org/web/20070404000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Faith%27s+Fetters) and [Chastise](https://web.archive.org/web/20070404000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chastise) provide more life-gain while handling problem permanents. Their mana cost, being four, means that they can be fetched with [Dimir House Guard](https://web.archive.org/web/20070404000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Dimir+House+Guard). I also included a single copy of [Ivory Mask](https://web.archive.org/web/20070404000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ivory+Mask), which has worked wonders against the creatureless or near-creatureless burn decks I've been facing online. It's also fine against decks that just have a bit of burn, because you don't have to worry so much about your [Roiling Horror](https://web.archive.org/web/20070404000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Roiling+Horror) suddenly biting the dust. I had much more success with this deck:
 
-#### Roil Call 2
-
-##### 
-
- ![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (21)
-
-4 [Martyr of Sands](https://web.archive.org/web/20070404000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMartyr%5D+%5Bof%5D+%5BSands%5D) 4 [Orzhov Guildmage](https://web.archive.org/web/20070404000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOrzhov%5D+%5BGuildmage%5D) 4 [Aven Riftwatcher](https://web.archive.org/web/20070404000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAven%5D+%5BRiftwatcher%5D) 3 [Blind Hunter](https://web.archive.org/web/20070404000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlind%5D+%5BHunter%5D) 2 [Dimir House Guard](https://web.archive.org/web/20070404000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDimir%5D+%5BHouse%5D+%5BGuard%5D) 4 [Roiling Horror](https://web.archive.org/web/20070404000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRoiling%5D+%5BHorror%5D) 
-
-##### Sorcery (6)
-
-4 [Castigate](https://web.archive.org/web/20070404000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCastigate%5D) 2 [Proclamation of Rebirth](https://web.archive.org/web/20070404000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BProclamation%5D+%5Bof%5D+%5BRebirth%5D) 
-
-##### Instant (2)
-
-2 [Chastise](https://web.archive.org/web/20070404000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChastise%5D) 
-
-##### Artifact (3)
-
-3 [Loxodon Warhammer](https://web.archive.org/web/20070404000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLoxodon%5D+%5BWarhammer%5D) 
-
-##### Enchantment (5)
-
-4 [Faith's Fetters](https://web.archive.org/web/20070404000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFaith%5D+%5BFetters%5D) 1 [Ivory Mask](https://web.archive.org/web/20070404000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIvory%5D+%5BMask%5D) 
-
-##### Land (23)
-
-1 [Orzhova, the Church of Deals](https://web.archive.org/web/20070404000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOrzhova,%5D+%5Bthe%5D+%5BChurch%5D+%5Bof%5D+%5BDeals%5D) 7 [Plains](https://web.archive.org/web/20070404000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 6 [Swamp](https://web.archive.org/web/20070404000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 4 [Orzhov Basilica](https://web.archive.org/web/20070404000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOrzhov%5D+%5BBasilica%5D) 4 [Godless Shrine](https://web.archive.org/web/20070404000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGodless%5D+%5BShrine%5D) 1 [Urza's Factory](https://web.archive.org/web/20070404000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUrza%5D+%5BFactory%5D) 
-
-60 Cards 
-
-##### White (17)
-
-4 [Martyr of Sands](https://web.archive.org/web/20070404000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMartyr%5D+%5Bof%5D+%5BSands%5D) 4 [Aven Riftwatcher](https://web.archive.org/web/20070404000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAven%5D+%5BRiftwatcher%5D) 4 [Faith's Fetters](https://web.archive.org/web/20070404000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFaith%5D+%5BFetters%5D) 2 [Chastise](https://web.archive.org/web/20070404000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChastise%5D) 1 [Ivory Mask](https://web.archive.org/web/20070404000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIvory%5D+%5BMask%5D) 2 [Proclamation of Rebirth](https://web.archive.org/web/20070404000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BProclamation%5D+%5Bof%5D+%5BRebirth%5D) 
-
-##### Black (6)
-
-2 [Dimir House Guard](https://web.archive.org/web/20070404000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDimir%5D+%5BHouse%5D+%5BGuard%5D) 4 [Roiling Horror](https://web.archive.org/web/20070404000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRoiling%5D+%5BHorror%5D) 
-
-##### Multi colored (11)
-
-4 [Orzhov Guildmage](https://web.archive.org/web/20070404000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOrzhov%5D+%5BGuildmage%5D) 3 [Blind Hunter](https://web.archive.org/web/20070404000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlind%5D+%5BHunter%5D) 4 [Castigate](https://web.archive.org/web/20070404000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCastigate%5D) 
-
-##### Colorless (26)
-
-1 [Orzhova, the Church of Deals](https://web.archive.org/web/20070404000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOrzhova,%5D+%5Bthe%5D+%5BChurch%5D+%5Bof%5D+%5BDeals%5D) 7 [Plains](https://web.archive.org/web/20070404000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 6 [Swamp](https://web.archive.org/web/20070404000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 4 [Orzhov Basilica](https://web.archive.org/web/20070404000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOrzhov%5D+%5BBasilica%5D) 4 [Godless Shrine](https://web.archive.org/web/20070404000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGodless%5D+%5BShrine%5D) 1 [Urza's Factory](https://web.archive.org/web/20070404000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUrza%5D+%5BFactory%5D) 3 [Loxodon Warhammer](https://web.archive.org/web/20070404000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLoxodon%5D+%5BWarhammer%5D) 
-
-60 Cards 
-
-##### 1 (4)
-
-4 [Martyr of Sands](https://web.archive.org/web/20070404000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMartyr%5D+%5Bof%5D+%5BSands%5D) 
-
-##### 2 (8)
-
-4 [Orzhov Guildmage](https://web.archive.org/web/20070404000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOrzhov%5D+%5BGuildmage%5D) 4 [Castigate](https://web.archive.org/web/20070404000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCastigate%5D) 
-
-##### 3 (9)
-
-4 [Aven Riftwatcher](https://web.archive.org/web/20070404000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAven%5D+%5BRiftwatcher%5D) 2 [Proclamation of Rebirth](https://web.archive.org/web/20070404000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BProclamation%5D+%5Bof%5D+%5BRebirth%5D) 3 [Loxodon Warhammer](https://web.archive.org/web/20070404000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLoxodon%5D+%5BWarhammer%5D) 
-
-##### 4 (12)
-
-3 [Blind Hunter](https://web.archive.org/web/20070404000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlind%5D+%5BHunter%5D) 2 [Dimir House Guard](https://web.archive.org/web/20070404000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDimir%5D+%5BHouse%5D+%5BGuard%5D) 4 [Faith's Fetters](https://web.archive.org/web/20070404000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFaith%5D+%5BFetters%5D) 2 [Chastise](https://web.archive.org/web/20070404000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChastise%5D) 1 [Ivory Mask](https://web.archive.org/web/20070404000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIvory%5D+%5BMask%5D) 
-
-##### 5 (4)
-
-4 [Roiling Horror](https://web.archive.org/web/20070404000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRoiling%5D+%5BHorror%5D) 
-
-37 Cards 
-
-##### Common (38)
-
-7 [Plains](https://web.archive.org/web/20070404000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 6 [Swamp](https://web.archive.org/web/20070404000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 4 [Orzhov Basilica](https://web.archive.org/web/20070404000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOrzhov%5D+%5BBasilica%5D) 4 [Martyr of Sands](https://web.archive.org/web/20070404000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMartyr%5D+%5Bof%5D+%5BSands%5D) 4 [Aven Riftwatcher](https://web.archive.org/web/20070404000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAven%5D+%5BRiftwatcher%5D) 3 [Blind Hunter](https://web.archive.org/web/20070404000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlind%5D+%5BHunter%5D) 2 [Dimir House Guard](https://web.archive.org/web/20070404000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDimir%5D+%5BHouse%5D+%5BGuard%5D) 4 [Castigate](https://web.archive.org/web/20070404000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCastigate%5D) 4 [Faith's Fetters](https://web.archive.org/web/20070404000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFaith%5D+%5BFetters%5D) 
-
-##### Uncommon (8)
-
-1 [Orzhova, the Church of Deals](https://web.archive.org/web/20070404000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOrzhova,%5D+%5Bthe%5D+%5BChurch%5D+%5Bof%5D+%5BDeals%5D) 1 [Urza's Factory](https://web.archive.org/web/20070404000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUrza%5D+%5BFactory%5D) 4 [Orzhov Guildmage](https://web.archive.org/web/20070404000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOrzhov%5D+%5BGuildmage%5D) 2 [Chastise](https://web.archive.org/web/20070404000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChastise%5D) 
-
-##### Rare (10)
-
-4 [Roiling Horror](https://web.archive.org/web/20070404000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRoiling%5D+%5BHorror%5D) 1 [Ivory Mask](https://web.archive.org/web/20070404000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIvory%5D+%5BMask%5D) 2 [Proclamation of Rebirth](https://web.archive.org/web/20070404000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BProclamation%5D+%5Bof%5D+%5BRebirth%5D) 3 [Loxodon Warhammer](https://web.archive.org/web/20070404000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLoxodon%5D+%5BWarhammer%5D) 
-
-##### Mythic (4)
-
-4 [Godless Shrine](https://web.archive.org/web/20070404000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGodless%5D+%5BShrine%5D) 
-
-60 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Orzhova%2C+the+Church+of+Deals)
-
-[Deal Another Hand](https://web.archive.org/web/20070404000000/http://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Plains)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Plains)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Orzhov+Guildmage)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Proclamation+of+Rebirth)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Blind+Hunter)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Martyr+of+Sands)
+<section class="archive-deck" data-deck id="roil_call_">
+<h2>Roil Call 2</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (21)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMartyr%5D+%5Bof%5D+%5BSands%5D">Martyr of Sands</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOrzhov%5D+%5BGuildmage%5D">Orzhov Guildmage</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAven%5D+%5BRiftwatcher%5D">Aven Riftwatcher</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlind%5D+%5BHunter%5D">Blind Hunter</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDimir%5D+%5BHouse%5D+%5BGuard%5D">Dimir House Guard</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRoiling%5D+%5BHorror%5D">Roiling Horror</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (6)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCastigate%5D">Castigate</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BProclamation%5D+%5Bof%5D+%5BRebirth%5D">Proclamation of Rebirth</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (2)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChastise%5D">Chastise</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (3)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLoxodon%5D+%5BWarhammer%5D">Loxodon Warhammer</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (5)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFaith%5D+%5BFetters%5D">Faith's Fetters</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIvory%5D+%5BMask%5D">Ivory Mask</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (23)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOrzhova,%5D+%5Bthe%5D+%5BChurch%5D+%5Bof%5D+%5BDeals%5D">Orzhova, the Church of Deals</a></li>
+<li data-quantity="7"><span class="archive-deck-quantity">7</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D">Plains</a></li>
+<li data-quantity="6"><span class="archive-deck-quantity">6</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D">Swamp</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOrzhov%5D+%5BBasilica%5D">Orzhov Basilica</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGodless%5D+%5BShrine%5D">Godless Shrine</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUrza%5D+%5BFactory%5D">Urza's Factory</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 Until next time, win more!
 

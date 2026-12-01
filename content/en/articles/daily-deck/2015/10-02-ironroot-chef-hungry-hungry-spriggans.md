@@ -77,112 +77,87 @@ This deck is a work of pure genius, and although the Community team lost the mat
 
 The fifteen-point swing put the Community team in a great spot to win the Cup, and their effort in the Ironroot Chef rounds really showed that they were hungry for a win.
 
-#### Maria Bartholdi's Hungry Hungry Spriggans
-
-##### 
-
- ![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (9)
-
-4 [Hungry Spriggan](https://web.archive.org/web/20151002000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHungry%5D+%5BSpriggan%5D) 1 [Eater of Days](https://web.archive.org/web/20151002000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEater%5D+%5Bof%5D+%5BDays%5D) 2 [He Who Hungers](https://web.archive.org/web/20151002000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHe%5D+%5BWho%5D+%5BHungers%5D) 1 [Polukranos, World Eater](https://web.archive.org/web/20151002000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPolukranos,%5D+%5BWorld%5D+%5BEater%5D) 1 [Vorinclex, Voice of Hunger](https://web.archive.org/web/20151002000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVorinclex,%5D+%5BVoice%5D+%5Bof%5D+%5BHunger%5D) 
-
-##### Sorcery (2)
-
-1 [Rite of Consumption](https://web.archive.org/web/20151002000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRite%5D+%5Bof%5D+%5BConsumption%5D) 1 [Time to Feed](https://web.archive.org/web/20151002000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTime%5D+%5Bto%5D+%5BFeed%5D) 
-
-##### Instant (17)
-
-2 [Fresh Meat](https://web.archive.org/web/20151002000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFresh%5D+%5BMeat%5D) 2 [Scatter the Seeds](https://web.archive.org/web/20151002000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScatter%5D+%5Bthe%5D+%5BSeeds%5D) 4 [Sprout](https://web.archive.org/web/20151002000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSprout%5D) 4 [Sprout Swarm](https://web.archive.org/web/20151002000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSprout%5D+%5BSwarm%5D) 1 [Tribute to Hunger](https://web.archive.org/web/20151002000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTribute%5D+%5Bto%5D+%5BHunger%5D) 1 [Unholy Hunger](https://web.archive.org/web/20151002000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUnholy%5D+%5BHunger%5D) 2 [Urge to Feed](https://web.archive.org/web/20151002000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUrge%5D+%5Bto%5D+%5BFeed%5D) 1 [Wild Hunger](https://web.archive.org/web/20151002000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWild%5D+%5BHunger%5D) 
-
-##### Artifact (2)
-
-1 [Butcher's Cleaver](https://web.archive.org/web/20151002000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BButcher%5D+%5BCleaver%5D) 1 [Darksteel Plate](https://web.archive.org/web/20151002000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDarksteel%5D+%5BPlate%5D) 
-
-##### Enchantment (6)
-
-4 [Demonic Appetite](https://web.archive.org/web/20151002000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDemonic%5D+%5BAppetite%5D) 1 [Fruit of the First Tree](https://web.archive.org/web/20151002000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFruit%5D+%5Bof%5D+%5Bthe%5D+%5BFirst%5D+%5BTree%5D) 1 [Savage Hunger](https://web.archive.org/web/20151002000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSavage%5D+%5BHunger%5D) 
-
-##### Land (24)
-
-8 [Forest](https://web.archive.org/web/20151002000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 2 [Golgari Rot Farm](https://web.archive.org/web/20151002000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGolgari%5D+%5BRot%5D+%5BFarm%5D) 4 [Khalni Garden](https://web.archive.org/web/20151002000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKhalni%5D+%5BGarden%5D) 1 [Mouth of Ronom](https://web.archive.org/web/20151002000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMouth%5D+%5Bof%5D+%5BRonom%5D) 7 [Swamp](https://web.archive.org/web/20151002000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 2 [Temple Garden](https://web.archive.org/web/20151002000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTemple%5D+%5BGarden%5D) 
-
-60 Cards 
-
-##### Sideboard (15)
-
-1 [Polukranos, World Eater](https://web.archive.org/web/20151002000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPolukranos,%5D+%5BWorld%5D+%5BEater%5D) 1 [Rite of Consumption](https://web.archive.org/web/20151002000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRite%5D+%5Bof%5D+%5BConsumption%5D) 1 [Time to Feed](https://web.archive.org/web/20151002000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTime%5D+%5Bto%5D+%5BFeed%5D) 2 [Urge to Feed](https://web.archive.org/web/20151002000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUrge%5D+%5Bto%5D+%5BFeed%5D) 1 [Devouring Swarm](https://web.archive.org/web/20151002000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDevouring%5D+%5BSwarm%5D) 2 [Gluttonous Slime](https://web.archive.org/web/20151002000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGluttonous%5D+%5BSlime%5D) 1 [Gobbling Ooze](https://web.archive.org/web/20151002000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGobbling%5D+%5BOoze%5D) 1 [Master of the Feast](https://web.archive.org/web/20151002000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMaster%5D+%5Bof%5D+%5Bthe%5D+%5BFeast%5D) 2 [Skullmulcher](https://web.archive.org/web/20151002000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkullmulcher%5D) 1 [Cruel Feeding](https://web.archive.org/web/20151002000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCruel%5D+%5BFeeding%5D) 2 [Devour Flesh](https://web.archive.org/web/20151002000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDevour%5D+%5BFlesh%5D) 
-
-##### Black (19)
-
-2 [He Who Hungers](https://web.archive.org/web/20151002000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHe%5D+%5BWho%5D+%5BHungers%5D) 4 [Demonic Appetite](https://web.archive.org/web/20151002000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDemonic%5D+%5BAppetite%5D) 2 [Rite of Consumption](https://web.archive.org/web/20151002000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRite%5D+%5Bof%5D+%5BConsumption%5D) 1 [Tribute to Hunger](https://web.archive.org/web/20151002000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTribute%5D+%5Bto%5D+%5BHunger%5D) 1 [Unholy Hunger](https://web.archive.org/web/20151002000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUnholy%5D+%5BHunger%5D) 4 [Urge to Feed](https://web.archive.org/web/20151002000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUrge%5D+%5Bto%5D+%5BFeed%5D) 1 [Devouring Swarm](https://web.archive.org/web/20151002000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDevouring%5D+%5BSwarm%5D) 1 [Master of the Feast](https://web.archive.org/web/20151002000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMaster%5D+%5Bof%5D+%5Bthe%5D+%5BFeast%5D) 1 [Cruel Feeding](https://web.archive.org/web/20151002000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCruel%5D+%5BFeeding%5D) 2 [Devour Flesh](https://web.archive.org/web/20151002000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDevour%5D+%5BFlesh%5D) 
-
-##### Green (29)
-
-4 [Hungry Spriggan](https://web.archive.org/web/20151002000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHungry%5D+%5BSpriggan%5D) 2 [Polukranos, World Eater](https://web.archive.org/web/20151002000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPolukranos,%5D+%5BWorld%5D+%5BEater%5D) 1 [Vorinclex, Voice of Hunger](https://web.archive.org/web/20151002000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVorinclex,%5D+%5BVoice%5D+%5Bof%5D+%5BHunger%5D) 2 [Fresh Meat](https://web.archive.org/web/20151002000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFresh%5D+%5BMeat%5D) 1 [Fruit of the First Tree](https://web.archive.org/web/20151002000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFruit%5D+%5Bof%5D+%5Bthe%5D+%5BFirst%5D+%5BTree%5D) 1 [Savage Hunger](https://web.archive.org/web/20151002000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSavage%5D+%5BHunger%5D) 2 [Scatter the Seeds](https://web.archive.org/web/20151002000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScatter%5D+%5Bthe%5D+%5BSeeds%5D) 4 [Sprout](https://web.archive.org/web/20151002000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSprout%5D) 4 [Sprout Swarm](https://web.archive.org/web/20151002000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSprout%5D+%5BSwarm%5D) 2 [Time to Feed](https://web.archive.org/web/20151002000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTime%5D+%5Bto%5D+%5BFeed%5D) 1 [Wild Hunger](https://web.archive.org/web/20151002000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWild%5D+%5BHunger%5D) 2 [Gluttonous Slime](https://web.archive.org/web/20151002000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGluttonous%5D+%5BSlime%5D) 1 [Gobbling Ooze](https://web.archive.org/web/20151002000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGobbling%5D+%5BOoze%5D) 2 [Skullmulcher](https://web.archive.org/web/20151002000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkullmulcher%5D) 
-
-##### Colorless (27)
-
-8 [Forest](https://web.archive.org/web/20151002000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 2 [Golgari Rot Farm](https://web.archive.org/web/20151002000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGolgari%5D+%5BRot%5D+%5BFarm%5D) 4 [Khalni Garden](https://web.archive.org/web/20151002000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKhalni%5D+%5BGarden%5D) 1 [Mouth of Ronom](https://web.archive.org/web/20151002000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMouth%5D+%5Bof%5D+%5BRonom%5D) 7 [Swamp](https://web.archive.org/web/20151002000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 2 [Temple Garden](https://web.archive.org/web/20151002000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTemple%5D+%5BGarden%5D) 1 [Eater of Days](https://web.archive.org/web/20151002000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEater%5D+%5Bof%5D+%5BDays%5D) 1 [Butcher's Cleaver](https://web.archive.org/web/20151002000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BButcher%5D+%5BCleaver%5D) 1 [Darksteel Plate](https://web.archive.org/web/20151002000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDarksteel%5D+%5BPlate%5D) 
-
-75 Cards 
-
-##### 1 (9)
-
-4 [Demonic Appetite](https://web.archive.org/web/20151002000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDemonic%5D+%5BAppetite%5D) 4 [Sprout](https://web.archive.org/web/20151002000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSprout%5D) 1 [Cruel Feeding](https://web.archive.org/web/20151002000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCruel%5D+%5BFeeding%5D) 
-
-##### 2 (12)
-
-2 [Rite of Consumption](https://web.archive.org/web/20151002000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRite%5D+%5Bof%5D+%5BConsumption%5D) 4 [Sprout Swarm](https://web.archive.org/web/20151002000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSprout%5D+%5BSwarm%5D) 4 [Urge to Feed](https://web.archive.org/web/20151002000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUrge%5D+%5Bto%5D+%5BFeed%5D) 2 [Devour Flesh](https://web.archive.org/web/20151002000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDevour%5D+%5BFlesh%5D) 
-
-##### 3 (15)
-
-4 [Hungry Spriggan](https://web.archive.org/web/20151002000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHungry%5D+%5BSpriggan%5D) 1 [Butcher's Cleaver](https://web.archive.org/web/20151002000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BButcher%5D+%5BCleaver%5D) 1 [Darksteel Plate](https://web.archive.org/web/20151002000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDarksteel%5D+%5BPlate%5D) 1 [Savage Hunger](https://web.archive.org/web/20151002000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSavage%5D+%5BHunger%5D) 2 [Time to Feed](https://web.archive.org/web/20151002000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTime%5D+%5Bto%5D+%5BFeed%5D) 1 [Tribute to Hunger](https://web.archive.org/web/20151002000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTribute%5D+%5Bto%5D+%5BHunger%5D) 1 [Wild Hunger](https://web.archive.org/web/20151002000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWild%5D+%5BHunger%5D) 1 [Devouring Swarm](https://web.archive.org/web/20151002000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDevouring%5D+%5BSwarm%5D) 2 [Gluttonous Slime](https://web.archive.org/web/20151002000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGluttonous%5D+%5BSlime%5D) 1 [Master of the Feast](https://web.archive.org/web/20151002000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMaster%5D+%5Bof%5D+%5Bthe%5D+%5BFeast%5D) 
-
-##### 4 (6)
-
-1 [Eater of Days](https://web.archive.org/web/20151002000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEater%5D+%5Bof%5D+%5BDays%5D) 2 [Polukranos, World Eater](https://web.archive.org/web/20151002000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPolukranos,%5D+%5BWorld%5D+%5BEater%5D) 2 [Fresh Meat](https://web.archive.org/web/20151002000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFresh%5D+%5BMeat%5D) 1 [Fruit of the First Tree](https://web.archive.org/web/20151002000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFruit%5D+%5Bof%5D+%5Bthe%5D+%5BFirst%5D+%5BTree%5D) 
-
-##### 5 (8)
-
-2 [He Who Hungers](https://web.archive.org/web/20151002000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHe%5D+%5BWho%5D+%5BHungers%5D) 2 [Scatter the Seeds](https://web.archive.org/web/20151002000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScatter%5D+%5Bthe%5D+%5BSeeds%5D) 1 [Unholy Hunger](https://web.archive.org/web/20151002000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUnholy%5D+%5BHunger%5D) 1 [Gobbling Ooze](https://web.archive.org/web/20151002000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGobbling%5D+%5BOoze%5D) 2 [Skullmulcher](https://web.archive.org/web/20151002000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkullmulcher%5D) 
-
-##### 8 (1)
-
-1 [Vorinclex, Voice of Hunger](https://web.archive.org/web/20151002000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVorinclex,%5D+%5BVoice%5D+%5Bof%5D+%5BHunger%5D) 
-
-51 Cards 
-
-##### Common (50)
-
-4 [Hungry Spriggan](https://web.archive.org/web/20151002000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHungry%5D+%5BSpriggan%5D) 8 [Forest](https://web.archive.org/web/20151002000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 2 [Golgari Rot Farm](https://web.archive.org/web/20151002000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGolgari%5D+%5BRot%5D+%5BFarm%5D) 4 [Khalni Garden](https://web.archive.org/web/20151002000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKhalni%5D+%5BGarden%5D) 7 [Swamp](https://web.archive.org/web/20151002000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 4 [Demonic Appetite](https://web.archive.org/web/20151002000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDemonic%5D+%5BAppetite%5D) 2 [Rite of Consumption](https://web.archive.org/web/20151002000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRite%5D+%5Bof%5D+%5BConsumption%5D) 1 [Savage Hunger](https://web.archive.org/web/20151002000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSavage%5D+%5BHunger%5D) 2 [Scatter the Seeds](https://web.archive.org/web/20151002000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScatter%5D+%5Bthe%5D+%5BSeeds%5D) 4 [Sprout](https://web.archive.org/web/20151002000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSprout%5D) 4 [Sprout Swarm](https://web.archive.org/web/20151002000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSprout%5D+%5BSwarm%5D) 2 [Time to Feed](https://web.archive.org/web/20151002000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTime%5D+%5Bto%5D+%5BFeed%5D) 1 [Unholy Hunger](https://web.archive.org/web/20151002000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUnholy%5D+%5BHunger%5D) 1 [Wild Hunger](https://web.archive.org/web/20151002000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWild%5D+%5BHunger%5D) 1 [Devouring Swarm](https://web.archive.org/web/20151002000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDevouring%5D+%5BSwarm%5D) 1 [Cruel Feeding](https://web.archive.org/web/20151002000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCruel%5D+%5BFeeding%5D) 2 [Devour Flesh](https://web.archive.org/web/20151002000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDevour%5D+%5BFlesh%5D) 
-
-##### Uncommon (11)
-
-1 [Mouth of Ronom](https://web.archive.org/web/20151002000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMouth%5D+%5Bof%5D+%5BRonom%5D) 1 [Butcher's Cleaver](https://web.archive.org/web/20151002000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BButcher%5D+%5BCleaver%5D) 1 [Fruit of the First Tree](https://web.archive.org/web/20151002000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFruit%5D+%5Bof%5D+%5Bthe%5D+%5BFirst%5D+%5BTree%5D) 1 [Tribute to Hunger](https://web.archive.org/web/20151002000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTribute%5D+%5Bto%5D+%5BHunger%5D) 4 [Urge to Feed](https://web.archive.org/web/20151002000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUrge%5D+%5Bto%5D+%5BFeed%5D) 2 [Gluttonous Slime](https://web.archive.org/web/20151002000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGluttonous%5D+%5BSlime%5D) 1 [Gobbling Ooze](https://web.archive.org/web/20151002000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGobbling%5D+%5BOoze%5D) 
-
-##### Rare (9)
-
-1 [Eater of Days](https://web.archive.org/web/20151002000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEater%5D+%5Bof%5D+%5BDays%5D) 2 [He Who Hungers](https://web.archive.org/web/20151002000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHe%5D+%5BWho%5D+%5BHungers%5D) 1 [Darksteel Plate](https://web.archive.org/web/20151002000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDarksteel%5D+%5BPlate%5D) 2 [Fresh Meat](https://web.archive.org/web/20151002000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFresh%5D+%5BMeat%5D) 1 [Master of the Feast](https://web.archive.org/web/20151002000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMaster%5D+%5Bof%5D+%5Bthe%5D+%5BFeast%5D) 2 [Skullmulcher](https://web.archive.org/web/20151002000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkullmulcher%5D) 
-
-##### Mythic (5)
-
-2 [Temple Garden](https://web.archive.org/web/20151002000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTemple%5D+%5BGarden%5D) 2 [Polukranos, World Eater](https://web.archive.org/web/20151002000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPolukranos,%5D+%5BWorld%5D+%5BEater%5D) 1 [Vorinclex, Voice of Hunger](https://web.archive.org/web/20151002000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVorinclex,%5D+%5BVoice%5D+%5Bof%5D+%5BHunger%5D) 
-
-75 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Hungry+Spriggan)
-
-[Deal Another Hand](https://web.archive.org/web/20151002000000/http://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Hungry+Spriggan)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Demonic+Appetite)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Khalni+Garden)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Urge+to+Feed)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Darksteel+Plate)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
+<section class="archive-deck" data-deck id="maria_bartholdis_hungry_hungry_spriggans">
+<h2>Maria Bartholdi's Hungry Hungry Spriggans</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (9)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHungry%5D+%5BSpriggan%5D">Hungry Spriggan</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEater%5D+%5Bof%5D+%5BDays%5D">Eater of Days</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHe%5D+%5BWho%5D+%5BHungers%5D">He Who Hungers</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPolukranos,%5D+%5BWorld%5D+%5BEater%5D">Polukranos, World Eater</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVorinclex,%5D+%5BVoice%5D+%5Bof%5D+%5BHunger%5D">Vorinclex, Voice of Hunger</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (2)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRite%5D+%5Bof%5D+%5BConsumption%5D">Rite of Consumption</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTime%5D+%5Bto%5D+%5BFeed%5D">Time to Feed</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (17)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFresh%5D+%5BMeat%5D">Fresh Meat</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScatter%5D+%5Bthe%5D+%5BSeeds%5D">Scatter the Seeds</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSprout%5D">Sprout</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSprout%5D+%5BSwarm%5D">Sprout Swarm</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTribute%5D+%5Bto%5D+%5BHunger%5D">Tribute to Hunger</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUnholy%5D+%5BHunger%5D">Unholy Hunger</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUrge%5D+%5Bto%5D+%5BFeed%5D">Urge to Feed</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWild%5D+%5BHunger%5D">Wild Hunger</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (2)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BButcher%5D+%5BCleaver%5D">Butcher's Cleaver</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDarksteel%5D+%5BPlate%5D">Darksteel Plate</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (6)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDemonic%5D+%5BAppetite%5D">Demonic Appetite</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFruit%5D+%5Bof%5D+%5Bthe%5D+%5BFirst%5D+%5BTree%5D">Fruit of the First Tree</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSavage%5D+%5BHunger%5D">Savage Hunger</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (24)</h4>
+<ul>
+<li data-quantity="8"><span class="archive-deck-quantity">8</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D">Forest</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGolgari%5D+%5BRot%5D+%5BFarm%5D">Golgari Rot Farm</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKhalni%5D+%5BGarden%5D">Khalni Garden</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMouth%5D+%5Bof%5D+%5BRonom%5D">Mouth of Ronom</a></li>
+<li data-quantity="7"><span class="archive-deck-quantity">7</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D">Swamp</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTemple%5D+%5BGarden%5D">Temple Garden</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (15)</h3>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPolukranos,%5D+%5BWorld%5D+%5BEater%5D">Polukranos, World Eater</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRite%5D+%5Bof%5D+%5BConsumption%5D">Rite of Consumption</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTime%5D+%5Bto%5D+%5BFeed%5D">Time to Feed</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUrge%5D+%5Bto%5D+%5BFeed%5D">Urge to Feed</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDevouring%5D+%5BSwarm%5D">Devouring Swarm</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGluttonous%5D+%5BSlime%5D">Gluttonous Slime</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGobbling%5D+%5BOoze%5D">Gobbling Ooze</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMaster%5D+%5Bof%5D+%5Bthe%5D+%5BFeast%5D">Master of the Feast</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkullmulcher%5D">Skullmulcher</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCruel%5D+%5BFeeding%5D">Cruel Feeding</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDevour%5D+%5BFlesh%5D">Devour Flesh</a></li>
+</ul>
+</div>
+</div>
+</div>
+</section>

@@ -96,47 +96,50 @@ Another is the Esper approach, where you play twelve [Temples](https://web.archi
 
 What's a deck to do that wants to play multiple colors, has a low enough curve that it wants to play twenty lands, and really doesn't want taplands? Say, a deck like the Dredge deck Ari Lax made [Top 16 of Grand Prix Cincinnati](https://web.archive.org/web/20140411000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/gpcin14/welcome#1a) with?
 
-#### Ari Lax
-
-##### 
-
- ![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Other (60)
-
-9   Forest 4   Overgrown Tomb 7   Swamp 2   Deathrite Shaman 4   Elvish Mystic 3   Herald of Torment 2   Jarad, Golgari Lich Lord 3   Lotleth Troll 4   Nemesis of Mortals 4   Nighthowler 4   Satyr Wayfinder 2   Shadowborn Demon 4   Sylvan Caryatid 4   Commune with the Gods 4   Grisly Salvage 
-
-60 Cards 
-
-##### Sideboard (15)
-
-2   Shadowborn Demon 1   Devour Flesh 1   Golgari Charm 4   Mistcutter Hydra 1   Scavenging Ooze 4   Thoughtseize 2   Whip of Erebos 
-
-##### Colorless (75)
-
-9   Forest 4   Overgrown Tomb 7   Swamp 2   Deathrite Shaman 4   Elvish Mystic 3   Herald of Torment 2   Jarad, Golgari Lich Lord 3   Lotleth Troll 4   Nemesis of Mortals 4   Nighthowler 4   Satyr Wayfinder 4   Shadowborn Demon 4   Sylvan Caryatid 4   Commune with the Gods 4   Grisly Salvage 1   Devour Flesh 1   Golgari Charm 4   Mistcutter Hydra 1   Scavenging Ooze 4   Thoughtseize 2   Whip of Erebos 
-
-75 Cards 
-
-##### (75)
-
-9   Forest 4   Overgrown Tomb 7   Swamp 2   Deathrite Shaman 4   Elvish Mystic 3   Herald of Torment 2   Jarad, Golgari Lich Lord 3   Lotleth Troll 4   Nemesis of Mortals 4   Nighthowler 4   Satyr Wayfinder 4   Shadowborn Demon 4   Sylvan Caryatid 4   Commune with the Gods 4   Grisly Salvage 1   Devour Flesh 1   Golgari Charm 4   Mistcutter Hydra 1   Scavenging Ooze 4   Thoughtseize 2   Whip of Erebos 
-
-75 Cards 
-
-##### Common (75)
-
-9   Forest 4   Overgrown Tomb 7   Swamp 2   Deathrite Shaman 4   Elvish Mystic 3   Herald of Torment 2   Jarad, Golgari Lich Lord 3   Lotleth Troll 4   Nemesis of Mortals 4   Nighthowler 4   Satyr Wayfinder 4   Shadowborn Demon 4   Sylvan Caryatid 4   Commune with the Gods 4   Grisly Salvage 1   Devour Flesh 1   Golgari Charm 4   Mistcutter Hydra 1   Scavenging Ooze 4   Thoughtseize 2   Whip of Erebos 
-
-75 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=%C2%A0+Forest)
-
-[Deal Another Hand](https://web.archive.org/web/20140411000000/http://magic.wizards.com/en)
+<section class="archive-deck" data-deck id="ari_lax">
+<h2>Ari Lax</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Other (60)</h4>
+<ul>
+<li data-quantity="9"><span class="archive-deck-quantity">9</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Forest">Forest</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Overgrown+Tomb">Overgrown Tomb</a></li>
+<li data-quantity="7"><span class="archive-deck-quantity">7</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Swamp">Swamp</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Deathrite+Shaman">Deathrite Shaman</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Elvish+Mystic">Elvish Mystic</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Herald+of+Torment">Herald of Torment</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Jarad%2C+Golgari+Lich+Lord">Jarad, Golgari Lich Lord</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Lotleth+Troll">Lotleth Troll</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Nemesis+of+Mortals">Nemesis of Mortals</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Nighthowler">Nighthowler</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Satyr+Wayfinder">Satyr Wayfinder</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Shadowborn+Demon">Shadowborn Demon</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Sylvan+Caryatid">Sylvan Caryatid</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Commune+with+the+Gods">Commune with the Gods</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Grisly+Salvage">Grisly Salvage</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (15)</h3>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Shadowborn+Demon">Shadowborn Demon</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Devour+Flesh">Devour Flesh</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Golgari+Charm">Golgari Charm</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Mistcutter+Hydra">Mistcutter Hydra</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Scavenging+Ooze">Scavenging Ooze</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Thoughtseize">Thoughtseize</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Whip+of+Erebos">Whip of Erebos</a></li>
+</ul>
+</div>
+</div>
+</div>
+</section>
 
 In talking to Conley Woods (who has championed this deck for months), he expressed frustration with the lands available. The deck really can't afford to play more than twenty or twenty-one lands because of how low the curve is, especially with all the spells that find you land. The deck also doesn't want very many taplands at all, and to add insult to injury, the black-green Temple was one of the last Temples to see print, leaving the deck with Guildgates as the only non-[Overgrown Tomb](https://web.archive.org/web/20140411000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Overgrown+Tomb) option.
 
@@ -185,47 +188,54 @@ Playing four Confluences might be aggressive, but I think this is the deck that 
 
 What other decks fit this bill?
 
-#### Gary Wong’s U/w Devotion
-
-##### 
-
- ![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Other (60)
-
-1   Godless Shrine 4   Hallowed Fountain 11   Island 4   Mutavault 4   Temple of Enlightenment 4   Cloudfin Raptor 4   Frostburn Weird 4   Judge's Familiar 4   Master of Waves 4   Nightveil Specter 4   Thassa, God of the Sea 4   Tidebinder Mage 2   Bident of Thassa 4   Detention Sphere 1   Rapid Hybridization 1   Jace, Architect of Thought 
-
-60 Cards 
-
-##### Sideboard (15)
-
-1   Rapid Hybridization 1   Jace, Architect of Thought 1   Ætherling 1   Dispel 1   Dissolve 2   Domestication 3   Gainsay 2   Glare of Heresy 2   Negate 1   Ratchet Bomb 
-
-##### Colorless (75)
-
-1   Godless Shrine 4   Hallowed Fountain 11   Island 4   Mutavault 4   Temple of Enlightenment 4   Cloudfin Raptor 4   Frostburn Weird 4   Judge's Familiar 4   Master of Waves 4   Nightveil Specter 4   Thassa, God of the Sea 4   Tidebinder Mage 2   Bident of Thassa 4   Detention Sphere 2   Rapid Hybridization 2   Jace, Architect of Thought 1   Ætherling 1   Dispel 1   Dissolve 2   Domestication 3   Gainsay 2   Glare of Heresy 2   Negate 1   Ratchet Bomb 
-
-75 Cards 
-
-##### (75)
-
-1   Godless Shrine 4   Hallowed Fountain 11   Island 4   Mutavault 4   Temple of Enlightenment 4   Cloudfin Raptor 4   Frostburn Weird 4   Judge's Familiar 4   Master of Waves 4   Nightveil Specter 4   Thassa, God of the Sea 4   Tidebinder Mage 2   Bident of Thassa 4   Detention Sphere 2   Rapid Hybridization 2   Jace, Architect of Thought 1   Ætherling 1   Dispel 1   Dissolve 2   Domestication 3   Gainsay 2   Glare of Heresy 2   Negate 1   Ratchet Bomb 
-
-75 Cards 
-
-##### Common (75)
-
-1   Godless Shrine 4   Hallowed Fountain 11   Island 4   Mutavault 4   Temple of Enlightenment 4   Cloudfin Raptor 4   Frostburn Weird 4   Judge's Familiar 4   Master of Waves 4   Nightveil Specter 4   Thassa, God of the Sea 4   Tidebinder Mage 2   Bident of Thassa 4   Detention Sphere 2   Rapid Hybridization 2   Jace, Architect of Thought 1   Ætherling 1   Dispel 1   Dissolve 2   Domestication 3   Gainsay 2   Glare of Heresy 2   Negate 1   Ratchet Bomb 
-
-75 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=%C2%A0+Godless+Shrine)
-
-[Deal Another Hand](https://web.archive.org/web/20140411000000/http://magic.wizards.com/en)
+<section class="archive-deck" data-deck id="gary_wongs_uw_devotion">
+<h2>Gary Wong’s U/w Devotion</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Other (60)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Godless+Shrine">Godless Shrine</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Hallowed+Fountain">Hallowed Fountain</a></li>
+<li data-quantity="11"><span class="archive-deck-quantity">11</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Island">Island</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Mutavault">Mutavault</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Temple+of+Enlightenment">Temple of Enlightenment</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Cloudfin+Raptor">Cloudfin Raptor</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Frostburn+Weird">Frostburn Weird</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Judge%27s+Familiar">Judge's Familiar</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Master+of+Waves">Master of Waves</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Nightveil+Specter">Nightveil Specter</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Thassa%2C+God+of+the+Sea">Thassa, God of the Sea</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Tidebinder+Mage">Tidebinder Mage</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Bident+of+Thassa">Bident of Thassa</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Detention+Sphere">Detention Sphere</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Rapid+Hybridization">Rapid Hybridization</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Jace%2C+Architect+of+Thought">Jace, Architect of Thought</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (15)</h3>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Rapid+Hybridization">Rapid Hybridization</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Jace%2C+Architect+of+Thought">Jace, Architect of Thought</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=%C3%86therling">Ætherling</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Dispel">Dispel</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Dissolve">Dissolve</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Domestication">Domestication</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Gainsay">Gainsay</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Glare+of+Heresy">Glare of Heresy</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Negate">Negate</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Ratchet+Bomb">Ratchet Bomb</a></li>
+</ul>
+</div>
+</div>
+</div>
+</section>
 
 This UW Devotion deck isn't as aggressive as what I've been talking about, but I think it's a decent candidate for one or two Mana Confluences. [Godless Shrine](https://web.archive.org/web/20140411000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Godless+Shrine) often deals 2 damage already, and as I saw in the quarterfinals, Gary lost Game 1 to not being able to cast blue spells off [Godless Shrine](https://web.archive.org/web/20140411000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Godless+Shrine) (it's there as an additional white source that also casts [Nightveil Specter](https://web.archive.org/web/20140411000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Nightveil+Specter)). This deck is already stretching it with the four Temples, and it's even possible that Mana Confluence could lead to a mana base like such:
 
@@ -241,47 +251,53 @@ A cute interaction here is also that Mana Confluence plus [Nightveil Specter](ht
 
 Another deck that has the right confluence of factors to play the card:
 
-#### Pat Cox
-
-##### 
-
- ![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Other (60)
-
-4   Godless Shrine 4   Mutavault 1   Orzhov Guildgate 8   Plains 1   Swamp 4   Temple of Silence 3   Banisher Priest 4   Boros Elite 3   Brimaz, King of Oreskos 4   Daring Skyjek 4   Dryad Militant 2   Imposing Sovereign 4   Precinct Captain 4   Soldier of the Pantheon 1   Spirit of the Labyrinth 4   Brave the Elements 2   Orzhov Charm 1   Spear of Heliod 2   Ajani, Caller of the Pride 
-
-60 Cards 
-
-##### Sideboard (15)
-
-3   Dark Betrayal 2   Doom Blade 2   Fiendslayer Paladin 2   Renounce the Guilds 3   Thoughtseize 3   Xathrid Necromancer 
-
-##### Colorless (75)
-
-4   Godless Shrine 4   Mutavault 1   Orzhov Guildgate 8   Plains 1   Swamp 4   Temple of Silence 3   Banisher Priest 4   Boros Elite 3   Brimaz, King of Oreskos 4   Daring Skyjek 4   Dryad Militant 2   Imposing Sovereign 4   Precinct Captain 4   Soldier of the Pantheon 1   Spirit of the Labyrinth 4   Brave the Elements 2   Orzhov Charm 1   Spear of Heliod 2   Ajani, Caller of the Pride 3   Dark Betrayal 2   Doom Blade 2   Fiendslayer Paladin 2   Renounce the Guilds 3   Thoughtseize 3   Xathrid Necromancer 
-
-75 Cards 
-
-##### (75)
-
-4   Godless Shrine 4   Mutavault 1   Orzhov Guildgate 8   Plains 1   Swamp 4   Temple of Silence 3   Banisher Priest 4   Boros Elite 3   Brimaz, King of Oreskos 4   Daring Skyjek 4   Dryad Militant 2   Imposing Sovereign 4   Precinct Captain 4   Soldier of the Pantheon 1   Spirit of the Labyrinth 4   Brave the Elements 2   Orzhov Charm 1   Spear of Heliod 2   Ajani, Caller of the Pride 3   Dark Betrayal 2   Doom Blade 2   Fiendslayer Paladin 2   Renounce the Guilds 3   Thoughtseize 3   Xathrid Necromancer 
-
-75 Cards 
-
-##### Common (75)
-
-4   Godless Shrine 4   Mutavault 1   Orzhov Guildgate 8   Plains 1   Swamp 4   Temple of Silence 3   Banisher Priest 4   Boros Elite 3   Brimaz, King of Oreskos 4   Daring Skyjek 4   Dryad Militant 2   Imposing Sovereign 4   Precinct Captain 4   Soldier of the Pantheon 1   Spirit of the Labyrinth 4   Brave the Elements 2   Orzhov Charm 1   Spear of Heliod 2   Ajani, Caller of the Pride 3   Dark Betrayal 2   Doom Blade 2   Fiendslayer Paladin 2   Renounce the Guilds 3   Thoughtseize 3   Xathrid Necromancer 
-
-75 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=%C2%A0+Godless+Shrine)
-
-[Deal Another Hand](https://web.archive.org/web/20140411000000/http://magic.wizards.com/en)
+<section class="archive-deck" data-deck id="pat_cox">
+<h2>Pat Cox</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Other (60)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Godless+Shrine">Godless Shrine</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Mutavault">Mutavault</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Orzhov+Guildgate">Orzhov Guildgate</a></li>
+<li data-quantity="8"><span class="archive-deck-quantity">8</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Plains">Plains</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Swamp">Swamp</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Temple+of+Silence">Temple of Silence</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Banisher+Priest">Banisher Priest</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Boros+Elite">Boros Elite</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Brimaz%2C+King+of+Oreskos">Brimaz, King of Oreskos</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Daring+Skyjek">Daring Skyjek</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Dryad+Militant">Dryad Militant</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Imposing+Sovereign">Imposing Sovereign</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Precinct+Captain">Precinct Captain</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Soldier+of+the+Pantheon">Soldier of the Pantheon</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Spirit+of+the+Labyrinth">Spirit of the Labyrinth</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Brave+the+Elements">Brave the Elements</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Orzhov+Charm">Orzhov Charm</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Spear+of+Heliod">Spear of Heliod</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Ajani%2C+Caller+of+the+Pride">Ajani, Caller of the Pride</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (15)</h3>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Dark+Betrayal">Dark Betrayal</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Doom+Blade">Doom Blade</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Fiendslayer+Paladin">Fiendslayer Paladin</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Renounce+the+Guilds">Renounce the Guilds</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Thoughtseize">Thoughtseize</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Xathrid+Necromancer">Xathrid Necromancer</a></li>
+</ul>
+</div>
+</div>
+</div>
+</section>
 
 As someone who played this deck at [Grand Prix Dallas](https://web.archive.org/web/20140411000000/http://archive.wizards.com/magic/magazine/article.aspx?x=mtg/daily/eventcoverage/gpdfw13/welcome) late last year, I can firmly say that playing Swamp and [Orzhov Guildgate](https://web.archive.org/web/20140411000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Orzhov+Guildgate) in a deck with [Boros Elite](https://web.archive.org/web/20140411000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Boros+Elite), [Soldier of the Pantheon](https://web.archive.org/web/20140411000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Soldier+of+the+Pantheon), and [Precinct Captain](https://web.archive.org/web/20140411000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Precinct+Captain) is just painful. I think it was right, given the lands we had available, but this deck would vastly prefer Mana Confluence over any of those other cards. This mana base looks much improved:
 

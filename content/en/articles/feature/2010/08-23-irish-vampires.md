@@ -68,99 +68,62 @@ render_recovery:
   - Lista de deck
   occurrences: 1
 ---
-#### Simon Carmichael's Irish Vampires
-
-##### 
-
- ![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Lista de deck](#none) [Estatísticas](#none) [Mão de exemplo](#none) 
-
-Ordenar Por 
-
-##### Criatura (27)
-
-4 [Bloodghast](https://web.archive.org/web/20100823000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBloodghast%5D) 2 [Captivating Vampire](https://web.archive.org/web/20100823000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCaptivating%5D+%5BVampire%5D) 4 [Gatekeeper of Malakir](https://web.archive.org/web/20100823000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGatekeeper%5D+%5Bof%5D+%5BMalakir%5D) 4 [Kalastria Highborn](https://web.archive.org/web/20100823000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKalastria%5D+%5BHighborn%5D) 3 [Malakir Bloodwitch](https://web.archive.org/web/20100823000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMalakir%5D+%5BBloodwitch%5D) 4 [Vampire Hexmage](https://web.archive.org/web/20100823000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVampire%5D+%5BHexmage%5D) 2 [Vampire Nighthawk](https://web.archive.org/web/20100823000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVampire%5D+%5BNighthawk%5D) 4 [Vampire Nocturnus](https://web.archive.org/web/20100823000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVampire%5D+%5BNocturnus%5D) 
-
-##### Feitiço (8)
-
-4 [Consuming Vapors](https://web.archive.org/web/20100823000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BConsuming%5D+%5BVapors%5D) 4 [Inquisition of Kozilek](https://web.archive.org/web/20100823000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInquisition%5D+%5Bof%5D+%5BKozilek%5D) 
-
-##### Mágica Instantânea (3)
-
-3 [Urge to Feed](https://web.archive.org/web/20100823000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUrge%5D+%5Bto%5D+%5BFeed%5D) 
-
-##### Terreno (22)
-
-2 [Crypt of Agadeem](https://web.archive.org/web/20100823000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrypt%5D+%5Bof%5D+%5BAgadeem%5D) 4 [Marsh Flats](https://web.archive.org/web/20100823000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMarsh%5D+%5BFlats%5D) 16 [Swamp](https://web.archive.org/web/20100823000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 
-
-60 Cards 
-
-##### Reserva (15)
-
-2 [Bloodhusk Ritualist](https://web.archive.org/web/20100823000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBloodhusk%5D+%5BRitualist%5D) 4 [Marsh Casualties](https://web.archive.org/web/20100823000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMarsh%5D+%5BCasualties%5D) 3 [Mind Shatter](https://web.archive.org/web/20100823000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMind%5D+%5BShatter%5D) 2 [Sadistic Sacrament](https://web.archive.org/web/20100823000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSadistic%5D+%5BSacrament%5D) 4 [Contaminated Ground](https://web.archive.org/web/20100823000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BContaminated%5D+%5BGround%5D) 
-
-##### Preto (53)
-
-4 [Bloodghast](https://web.archive.org/web/20100823000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBloodghast%5D) 2 [Captivating Vampire](https://web.archive.org/web/20100823000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCaptivating%5D+%5BVampire%5D) 4 [Gatekeeper of Malakir](https://web.archive.org/web/20100823000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGatekeeper%5D+%5Bof%5D+%5BMalakir%5D) 4 [Kalastria Highborn](https://web.archive.org/web/20100823000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKalastria%5D+%5BHighborn%5D) 3 [Malakir Bloodwitch](https://web.archive.org/web/20100823000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMalakir%5D+%5BBloodwitch%5D) 4 [Vampire Hexmage](https://web.archive.org/web/20100823000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVampire%5D+%5BHexmage%5D) 2 [Vampire Nighthawk](https://web.archive.org/web/20100823000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVampire%5D+%5BNighthawk%5D) 4 [Vampire Nocturnus](https://web.archive.org/web/20100823000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVampire%5D+%5BNocturnus%5D) 3 [Urge to Feed](https://web.archive.org/web/20100823000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUrge%5D+%5Bto%5D+%5BFeed%5D) 4 [Consuming Vapors](https://web.archive.org/web/20100823000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BConsuming%5D+%5BVapors%5D) 4 [Inquisition of Kozilek](https://web.archive.org/web/20100823000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInquisition%5D+%5Bof%5D+%5BKozilek%5D) 2 [Bloodhusk Ritualist](https://web.archive.org/web/20100823000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBloodhusk%5D+%5BRitualist%5D) 4 [Marsh Casualties](https://web.archive.org/web/20100823000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMarsh%5D+%5BCasualties%5D) 3 [Mind Shatter](https://web.archive.org/web/20100823000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMind%5D+%5BShatter%5D) 2 [Sadistic Sacrament](https://web.archive.org/web/20100823000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSadistic%5D+%5BSacrament%5D) 4 [Contaminated Ground](https://web.archive.org/web/20100823000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BContaminated%5D+%5BGround%5D) 
-
-##### Incolor (22)
-
-2 [Crypt of Agadeem](https://web.archive.org/web/20100823000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrypt%5D+%5Bof%5D+%5BAgadeem%5D) 4 [Marsh Flats](https://web.archive.org/web/20100823000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMarsh%5D+%5BFlats%5D) 16 [Swamp](https://web.archive.org/web/20100823000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 
-
-75 Cards 
-
-##### 1 (4)
-
-4 [Inquisition of Kozilek](https://web.archive.org/web/20100823000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInquisition%5D+%5Bof%5D+%5BKozilek%5D) 
-
-##### 2 (30)
-
-4 [Bloodghast](https://web.archive.org/web/20100823000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBloodghast%5D) 4 [Gatekeeper of Malakir](https://web.archive.org/web/20100823000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGatekeeper%5D+%5Bof%5D+%5BMalakir%5D) 4 [Kalastria Highborn](https://web.archive.org/web/20100823000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKalastria%5D+%5BHighborn%5D) 4 [Vampire Hexmage](https://web.archive.org/web/20100823000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVampire%5D+%5BHexmage%5D) 3 [Urge to Feed](https://web.archive.org/web/20100823000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUrge%5D+%5Bto%5D+%5BFeed%5D) 4 [Marsh Casualties](https://web.archive.org/web/20100823000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMarsh%5D+%5BCasualties%5D) 3 [Mind Shatter](https://web.archive.org/web/20100823000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMind%5D+%5BShatter%5D) 4 [Contaminated Ground](https://web.archive.org/web/20100823000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BContaminated%5D+%5BGround%5D) 
-
-##### 3 (8)
-
-2 [Captivating Vampire](https://web.archive.org/web/20100823000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCaptivating%5D+%5BVampire%5D) 2 [Vampire Nighthawk](https://web.archive.org/web/20100823000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVampire%5D+%5BNighthawk%5D) 2 [Bloodhusk Ritualist](https://web.archive.org/web/20100823000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBloodhusk%5D+%5BRitualist%5D) 2 [Sadistic Sacrament](https://web.archive.org/web/20100823000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSadistic%5D+%5BSacrament%5D) 
-
-##### 4 (8)
-
-4 [Vampire Nocturnus](https://web.archive.org/web/20100823000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVampire%5D+%5BNocturnus%5D) 4 [Consuming Vapors](https://web.archive.org/web/20100823000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BConsuming%5D+%5BVapors%5D) 
-
-##### 5 (3)
-
-3 [Malakir Bloodwitch](https://web.archive.org/web/20100823000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMalakir%5D+%5BBloodwitch%5D) 
-
-53 Cards 
-
-##### Comum (20)
-
-16 [Swamp](https://web.archive.org/web/20100823000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 4 [Contaminated Ground](https://web.archive.org/web/20100823000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BContaminated%5D+%5BGround%5D) 
-
-##### Incomum (23)
-
-4 [Gatekeeper of Malakir](https://web.archive.org/web/20100823000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGatekeeper%5D+%5Bof%5D+%5BMalakir%5D) 4 [Vampire Hexmage](https://web.archive.org/web/20100823000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVampire%5D+%5BHexmage%5D) 2 [Vampire Nighthawk](https://web.archive.org/web/20100823000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVampire%5D+%5BNighthawk%5D) 3 [Urge to Feed](https://web.archive.org/web/20100823000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUrge%5D+%5Bto%5D+%5BFeed%5D) 4 [Inquisition of Kozilek](https://web.archive.org/web/20100823000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInquisition%5D+%5Bof%5D+%5BKozilek%5D) 2 [Bloodhusk Ritualist](https://web.archive.org/web/20100823000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBloodhusk%5D+%5BRitualist%5D) 4 [Marsh Casualties](https://web.archive.org/web/20100823000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMarsh%5D+%5BCasualties%5D) 
-
-##### Raro (24)
-
-2 [Crypt of Agadeem](https://web.archive.org/web/20100823000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrypt%5D+%5Bof%5D+%5BAgadeem%5D) 4 [Bloodghast](https://web.archive.org/web/20100823000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBloodghast%5D) 2 [Captivating Vampire](https://web.archive.org/web/20100823000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCaptivating%5D+%5BVampire%5D) 4 [Kalastria Highborn](https://web.archive.org/web/20100823000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKalastria%5D+%5BHighborn%5D) 3 [Malakir Bloodwitch](https://web.archive.org/web/20100823000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMalakir%5D+%5BBloodwitch%5D) 4 [Consuming Vapors](https://web.archive.org/web/20100823000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BConsuming%5D+%5BVapors%5D) 3 [Mind Shatter](https://web.archive.org/web/20100823000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMind%5D+%5BShatter%5D) 2 [Sadistic Sacrament](https://web.archive.org/web/20100823000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSadistic%5D+%5BSacrament%5D) 
-
-##### Mítico (8)
-
-4 [Marsh Flats](https://web.archive.org/web/20100823000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMarsh%5D+%5BFlats%5D) 4 [Vampire Nocturnus](https://web.archive.org/web/20100823000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVampire%5D+%5BNocturnus%5D) 
-
-75 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Crypt+of+Agadeem)
-
-[Nova mão](https://web.archive.org/web/20100823000000/http://magic.wizards.com/pt-br)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Urge+to+Feed)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Urge+to+Feed)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Bloodghast)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
+<section class="archive-deck" data-deck id="simon_carmichaels_irish_vampires">
+<h2>Simon Carmichael's Irish Vampires</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Criatura (27)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBloodghast%5D">Bloodghast</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCaptivating%5D+%5BVampire%5D">Captivating Vampire</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGatekeeper%5D+%5Bof%5D+%5BMalakir%5D">Gatekeeper of Malakir</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKalastria%5D+%5BHighborn%5D">Kalastria Highborn</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMalakir%5D+%5BBloodwitch%5D">Malakir Bloodwitch</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVampire%5D+%5BHexmage%5D">Vampire Hexmage</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVampire%5D+%5BNighthawk%5D">Vampire Nighthawk</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVampire%5D+%5BNocturnus%5D">Vampire Nocturnus</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Feitiço (8)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BConsuming%5D+%5BVapors%5D">Consuming Vapors</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInquisition%5D+%5Bof%5D+%5BKozilek%5D">Inquisition of Kozilek</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Mágica Instantânea (3)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUrge%5D+%5Bto%5D+%5BFeed%5D">Urge to Feed</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Terreno (22)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrypt%5D+%5Bof%5D+%5BAgadeem%5D">Crypt of Agadeem</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMarsh%5D+%5BFlats%5D">Marsh Flats</a></li>
+<li data-quantity="16"><span class="archive-deck-quantity">16</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D">Swamp</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (15)</h3>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBloodhusk%5D+%5BRitualist%5D">Bloodhusk Ritualist</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMarsh%5D+%5BCasualties%5D">Marsh Casualties</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMind%5D+%5BShatter%5D">Mind Shatter</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSadistic%5D+%5BSacrament%5D">Sadistic Sacrament</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BContaminated%5D+%5BGround%5D">Contaminated Ground</a></li>
+</ul>
+</div>
+</div>
+</div>
+</section>
 
   
 

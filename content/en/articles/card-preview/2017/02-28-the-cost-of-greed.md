@@ -111,129 +111,71 @@ Fortunately, no one ever thinks about playing fairly with [Griselbrand](https://
 
 [Griselbrand](https://web.archive.org/web/20170228000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Griselbrand) plus life gain equals a lot of cards, as the "Grishoalbrand" deck clearly illustrates.
 
-#### Grishoalbrand
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (14)
-
-4 [Griselbrand](https://web.archive.org/web/20170228000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGriselbrand%5D) 2 [Borborygmos Enraged](https://web.archive.org/web/20170228000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBorborygmos%5D+%5BEnraged%5D) 4 [Simian Spirit Guide](https://web.archive.org/web/20170228000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=124474) 4 [Worldspine Wurm](https://web.archive.org/web/20170228000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWorldspine%5D+%5BWurm%5D) 
-
-##### Sorcery (12)
-
-4 [Cathartic Reunion](https://web.archive.org/web/20170228000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCathartic%5D+%5BReunion%5D) 4 [Faithless Looting](https://web.archive.org/web/20170228000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFaithless%5D+%5BLooting%5D) 4 [Night's Whisper](https://web.archive.org/web/20170228000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=413642) 
-
-##### Instant (15)
-
-2 [Desperate Ritual](https://web.archive.org/web/20170228000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=370546) 4 [Goryo's Vengeance](https://web.archive.org/web/20170228000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=74475) 1 [Manamorphose](https://web.archive.org/web/20170228000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BManamorphose%5D) 4 [Nourishing Shoal](https://web.archive.org/web/20170228000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=74100) 4 [Through the Breach](https://web.archive.org/web/20170228000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=80250) 
-
-##### Land (19)
-
-2 [Blackcleave Cliffs](https://web.archive.org/web/20170228000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlackcleave%5D+%5BCliffs%5D) 1 [Blood Crypt](https://web.archive.org/web/20170228000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlood%5D+%5BCrypt%5D) 4 [Bloodstained Mire](https://web.archive.org/web/20170228000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBloodstained%5D+%5BMire%5D) 3 [Mountain](https://web.archive.org/web/20170228000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 5 [Swamp](https://web.archive.org/web/20170228000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 4 [Temple of Malice](https://web.archive.org/web/20170228000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTemple%5D+%5Bof%5D+%5BMalice%5D) 
-
-60 Cards 
-
-##### Sideboard (15)
-
-2 [Blood Moon](https://web.archive.org/web/20170228000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=370419) 1 [Boseiju, Who Shelters All](https://web.archive.org/web/20170228000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=291507) 2 [Collective Brutality](https://web.archive.org/web/20170228000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCollective%5D+%5BBrutality%5D) 1 [Emrakul, the Aeons Torn](https://web.archive.org/web/20170228000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEmrakul,%5D+%5Bthe%5D+%5BAeons%5D+%5BTorn%5D) 1 [Engineered Explosives](https://web.archive.org/web/20170228000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=425807) 3 [Pact of Negation](https://web.archive.org/web/20170228000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPact%5D+%5Bof%5D+%5BNegation%5D) 2 [Pyroclasm](https://web.archive.org/web/20170228000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPyroclasm%5D) 1 [Shattering Spree](https://web.archive.org/web/20170228000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=97233) 1 [Shatterstorm](https://web.archive.org/web/20170228000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShatterstorm%5D) 1 [Thoughtseize](https://web.archive.org/web/20170228000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThoughtseize%5D) 
-
-##### Blue (3)
-
-3 [Pact of Negation](https://web.archive.org/web/20170228000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPact%5D+%5Bof%5D+%5BNegation%5D) 
-
-##### Black (15)
-
-4 [Griselbrand](https://web.archive.org/web/20170228000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGriselbrand%5D) 4 [Goryo's Vengeance](https://web.archive.org/web/20170228000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=74475) 4 [Night's Whisper](https://web.archive.org/web/20170228000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=413642) 2 [Collective Brutality](https://web.archive.org/web/20170228000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCollective%5D+%5BBrutality%5D) 1 [Thoughtseize](https://web.archive.org/web/20170228000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThoughtseize%5D) 
-
-##### Red (24)
-
-4 [Cathartic Reunion](https://web.archive.org/web/20170228000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCathartic%5D+%5BReunion%5D) 2 [Desperate Ritual](https://web.archive.org/web/20170228000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=370546) 4 [Faithless Looting](https://web.archive.org/web/20170228000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFaithless%5D+%5BLooting%5D) 4 [Simian Spirit Guide](https://web.archive.org/web/20170228000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=124474) 4 [Through the Breach](https://web.archive.org/web/20170228000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=80250) 2 [Blood Moon](https://web.archive.org/web/20170228000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=370419) 2 [Pyroclasm](https://web.archive.org/web/20170228000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPyroclasm%5D) 1 [Shattering Spree](https://web.archive.org/web/20170228000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=97233) 1 [Shatterstorm](https://web.archive.org/web/20170228000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShatterstorm%5D) 
-
-##### Green (8)
-
-4 [Nourishing Shoal](https://web.archive.org/web/20170228000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=74100) 4 [Worldspine Wurm](https://web.archive.org/web/20170228000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWorldspine%5D+%5BWurm%5D) 
-
-##### Multi colored (3)
-
-2 [Borborygmos Enraged](https://web.archive.org/web/20170228000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBorborygmos%5D+%5BEnraged%5D) 1 [Manamorphose](https://web.archive.org/web/20170228000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BManamorphose%5D) 
-
-##### Colorless (22)
-
-2 [Blackcleave Cliffs](https://web.archive.org/web/20170228000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlackcleave%5D+%5BCliffs%5D) 1 [Blood Crypt](https://web.archive.org/web/20170228000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlood%5D+%5BCrypt%5D) 4 [Bloodstained Mire](https://web.archive.org/web/20170228000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBloodstained%5D+%5BMire%5D) 3 [Mountain](https://web.archive.org/web/20170228000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 5 [Swamp](https://web.archive.org/web/20170228000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 4 [Temple of Malice](https://web.archive.org/web/20170228000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTemple%5D+%5Bof%5D+%5BMalice%5D) 1 [Boseiju, Who Shelters All](https://web.archive.org/web/20170228000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=291507) 1 [Emrakul, the Aeons Torn](https://web.archive.org/web/20170228000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEmrakul,%5D+%5Bthe%5D+%5BAeons%5D+%5BTorn%5D) 1 [Engineered Explosives](https://web.archive.org/web/20170228000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=425807) 
-
-75 Cards 
-
-##### 1 (6)
-
-4 [Faithless Looting](https://web.archive.org/web/20170228000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFaithless%5D+%5BLooting%5D) 1 [Shattering Spree](https://web.archive.org/web/20170228000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=97233) 1 [Thoughtseize](https://web.archive.org/web/20170228000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThoughtseize%5D) 
-
-##### 2 (23)
-
-4 [Cathartic Reunion](https://web.archive.org/web/20170228000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCathartic%5D+%5BReunion%5D) 2 [Desperate Ritual](https://web.archive.org/web/20170228000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=370546) 4 [Goryo's Vengeance](https://web.archive.org/web/20170228000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=74475) 1 [Manamorphose](https://web.archive.org/web/20170228000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BManamorphose%5D) 4 [Night's Whisper](https://web.archive.org/web/20170228000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=413642) 4 [Nourishing Shoal](https://web.archive.org/web/20170228000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=74100) 2 [Collective Brutality](https://web.archive.org/web/20170228000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCollective%5D+%5BBrutality%5D) 2 [Pyroclasm](https://web.archive.org/web/20170228000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPyroclasm%5D) 
-
-##### 3 (6)
-
-4 [Simian Spirit Guide](https://web.archive.org/web/20170228000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=124474) 2 [Blood Moon](https://web.archive.org/web/20170228000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=370419) 
-
-##### 4 (1)
-
-1 [Shatterstorm](https://web.archive.org/web/20170228000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShatterstorm%5D) 
-
-##### 5 (4)
-
-4 [Through the Breach](https://web.archive.org/web/20170228000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=80250) 
-
-##### 8 (6)
-
-4 [Griselbrand](https://web.archive.org/web/20170228000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGriselbrand%5D) 2 [Borborygmos Enraged](https://web.archive.org/web/20170228000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBorborygmos%5D+%5BEnraged%5D) 
-
-##### 11 (4)
-
-4 [Worldspine Wurm](https://web.archive.org/web/20170228000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWorldspine%5D+%5BWurm%5D) 
-
-##### 15 (1)
-
-1 [Emrakul, the Aeons Torn](https://web.archive.org/web/20170228000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEmrakul,%5D+%5Bthe%5D+%5BAeons%5D+%5BTorn%5D) 
-
-51 Cards 
-
-##### Common (26)
-
-4 [Cathartic Reunion](https://web.archive.org/web/20170228000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCathartic%5D+%5BReunion%5D) 4 [Faithless Looting](https://web.archive.org/web/20170228000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFaithless%5D+%5BLooting%5D) 3 [Mountain](https://web.archive.org/web/20170228000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 4 [Simian Spirit Guide](https://web.archive.org/web/20170228000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=124474) 5 [Swamp](https://web.archive.org/web/20170228000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 4 [Through the Breach](https://web.archive.org/web/20170228000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=80250) 1 [Shatterstorm](https://web.archive.org/web/20170228000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShatterstorm%5D) 1 [Thoughtseize](https://web.archive.org/web/20170228000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThoughtseize%5D) 
-
-##### Uncommon (10)
-
-2 [Desperate Ritual](https://web.archive.org/web/20170228000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=370546) 1 [Manamorphose](https://web.archive.org/web/20170228000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BManamorphose%5D) 4 [Night's Whisper](https://web.archive.org/web/20170228000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=413642) 2 [Pyroclasm](https://web.archive.org/web/20170228000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPyroclasm%5D) 1 [Shattering Spree](https://web.archive.org/web/20170228000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=97233) 
-
-##### Rare (21)
-
-1 [Blood Crypt](https://web.archive.org/web/20170228000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlood%5D+%5BCrypt%5D) 4 [Goryo's Vengeance](https://web.archive.org/web/20170228000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=74475) 4 [Nourishing Shoal](https://web.archive.org/web/20170228000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=74100) 4 [Temple of Malice](https://web.archive.org/web/20170228000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTemple%5D+%5Bof%5D+%5BMalice%5D) 2 [Blood Moon](https://web.archive.org/web/20170228000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=370419) 2 [Collective Brutality](https://web.archive.org/web/20170228000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCollective%5D+%5BBrutality%5D) 1 [Engineered Explosives](https://web.archive.org/web/20170228000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=425807) 3 [Pact of Negation](https://web.archive.org/web/20170228000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPact%5D+%5Bof%5D+%5BNegation%5D) 
-
-##### Mythic (18)
-
-4 [Griselbrand](https://web.archive.org/web/20170228000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGriselbrand%5D) 2 [Blackcleave Cliffs](https://web.archive.org/web/20170228000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlackcleave%5D+%5BCliffs%5D) 4 [Bloodstained Mire](https://web.archive.org/web/20170228000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBloodstained%5D+%5BMire%5D) 2 [Borborygmos Enraged](https://web.archive.org/web/20170228000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBorborygmos%5D+%5BEnraged%5D) 4 [Worldspine Wurm](https://web.archive.org/web/20170228000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWorldspine%5D+%5BWurm%5D) 1 [Boseiju, Who Shelters All](https://web.archive.org/web/20170228000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=291507) 1 [Emrakul, the Aeons Torn](https://web.archive.org/web/20170228000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEmrakul,%5D+%5Bthe%5D+%5BAeons%5D+%5BTorn%5D) 
-
-75 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Griselbrand)
-
-[Deal Another Hand](https://web.archive.org/web/20170228000000/https://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Through+the+Breach)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Worldspine+Wurm)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Night%27s+Whisper)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Griselbrand)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Simian+Spirit+Guide)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Cathartic+Reunion)
-
-a:28:{i:0;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Griselbrand";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Blackcleave Cliffs";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Blood Crypt";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Bloodstained Mire";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Borborygmos Enraged";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Cathartic Reunion";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Desperate Ritual";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Faithless Looting";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Goryo's Vengeance";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Manamorphose";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Mountain";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Night's Whisper";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Nourishing Shoal";s:22:"field\_card\_image\_front";a:0:{}}}i:13;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Simian Spirit Guide";s:22:"field\_card\_image\_front";a:0:{}}}i:14;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"5";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:5:"Swamp";s:22:"field\_card\_image\_front";a:0:{}}}i:15;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Temple of Malice";s:22:"field\_card\_image\_front";a:0:{}}}i:16;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Through the Breach";s:22:"field\_card\_image\_front";a:0:{}}}i:17;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Worldspine Wurm";s:22:"field\_card\_image\_front";a:0:{}}}i:18;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Blood Moon";s:22:"field\_card\_image\_front";a:0:{}}}i:19;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:25:"Boseiju, Who Shelters All";s:22:"field\_card\_image\_front";a:0:{}}}i:20;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Collective Brutality";s:22:"field\_card\_image\_front";a:0:{}}}i:21;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:23:"Emrakul, the Aeons Torn";s:22:"field\_card\_image\_front";a:0:{}}}i:22;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:21:"Engineered Explosives";s:22:"field\_card\_image\_front";a:0:{}}}i:23;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Pact of Negation";s:22:"field\_card\_image\_front";a:0:{}}}i:24;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Pyroclasm";s:22:"field\_card\_image\_front";a:0:{}}}i:25;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Shattering Spree";s:22:"field\_card\_image\_front";a:0:{}}}i:26;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Shatterstorm";s:22:"field\_card\_image\_front";a:0:{}}}i:27;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Thoughtseize";s:22:"field\_card\_image\_front";a:0:{}}}} 
+<section class="archive-deck" data-deck id="grishoalbrand">
+<h2>Grishoalbrand</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (14)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGriselbrand%5D">Griselbrand</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBorborygmos%5D+%5BEnraged%5D">Borborygmos Enraged</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=124474">Simian Spirit Guide</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWorldspine%5D+%5BWurm%5D">Worldspine Wurm</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (12)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCathartic%5D+%5BReunion%5D">Cathartic Reunion</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFaithless%5D+%5BLooting%5D">Faithless Looting</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=413642">Night's Whisper</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (15)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=370546">Desperate Ritual</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=74475">Goryo's Vengeance</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BManamorphose%5D">Manamorphose</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=74100">Nourishing Shoal</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=80250">Through the Breach</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (19)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlackcleave%5D+%5BCliffs%5D">Blackcleave Cliffs</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlood%5D+%5BCrypt%5D">Blood Crypt</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBloodstained%5D+%5BMire%5D">Bloodstained Mire</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D">Mountain</a></li>
+<li data-quantity="5"><span class="archive-deck-quantity">5</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D">Swamp</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTemple%5D+%5Bof%5D+%5BMalice%5D">Temple of Malice</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (15)</h3>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=370419">Blood Moon</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=291507">Boseiju, Who Shelters All</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCollective%5D+%5BBrutality%5D">Collective Brutality</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEmrakul,%5D+%5Bthe%5D+%5BAeons%5D+%5BTorn%5D">Emrakul, the Aeons Torn</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=425807">Engineered Explosives</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPact%5D+%5Bof%5D+%5BNegation%5D">Pact of Negation</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPyroclasm%5D">Pyroclasm</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=97233">Shattering Spree</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShatterstorm%5D">Shatterstorm</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThoughtseize%5D">Thoughtseize</a></li>
+</ul>
+</div>
+</div>
+</div>
+</section>
 
 The plan here is to cheat [Griselbrand](https://web.archive.org/web/20170228000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Griselbrand) into play, then draw into [Nourishing Shoal](https://web.archive.org/web/20170228000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=74100)s. From there we can use [Through the Breach](https://web.archive.org/web/20170228000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Through+the+Breach) with [Worldspine Wurm](https://web.archive.org/web/20170228000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Worldspine+Wurm) or [Goryo's Vengeance](https://web.archive.org/web/20170228000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=74475) with [Borborygmos Enraged](https://web.archive.org/web/20170228000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Borborygmos+Enraged) to finish our opponent off.
 
@@ -247,137 +189,89 @@ The plan here is to cheat [Griselbrand](https://web.archive.org/web/201702280000
 
 Any format where you have ways to cheat our card-drawing Demon out is going to be good times, and Legacy has more ways to cheat him into play than you can count!
 
-#### Sneak and Show
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (6)
-
-3 [Emrakul, the Aeons Torn](https://web.archive.org/web/20170228000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEmrakul,%5D+%5Bthe%5D+%5BAeons%5D+%5BTorn%5D) 3 [Griselbrand](https://web.archive.org/web/20170228000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGriselbrand%5D) 
-
-##### Sorcery (12)
-
-4 [Ponder](https://web.archive.org/web/20170228000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPonder%5D) 4 [Preordain](https://web.archive.org/web/20170228000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPreordain%5D) 4 [Show and Tell](https://web.archive.org/web/20170228000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=416878) 
-
-##### Instant (15)
-
-4 [Brainstorm](https://web.archive.org/web/20170228000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrainstorm%5D) 3 [Cunning Wish](https://web.archive.org/web/20170228000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=34400) 4 [Force of Will](https://web.archive.org/web/20170228000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=413591) 1 [Impulse](https://web.archive.org/web/20170228000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=386330) 1 [Intuition](https://web.archive.org/web/20170228000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=397633) 2 [Spell Pierce](https://web.archive.org/web/20170228000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpell%5D+%5BPierce%5D) 
-
-##### Artifact (3)
-
-3 [Lotus Petal](https://web.archive.org/web/20170228000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=420602) 
-
-##### Enchantment (6)
-
-3 [Omniscience](https://web.archive.org/web/20170228000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOmniscience%5D) 3 [Sneak Attack](https://web.archive.org/web/20170228000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=413690) 
-
-##### Land (18)
-
-3 [Ancient Tomb](https://web.archive.org/web/20170228000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=409567) 2 [City of Traitors](https://web.archive.org/web/20170228000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=397543) 4 [Flooded Strand](https://web.archive.org/web/20170228000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlooded%5D+%5BStrand%5D) 3 [Island](https://web.archive.org/web/20170228000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 1 [Misty Rainforest](https://web.archive.org/web/20170228000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMisty%5D+%5BRainforest%5D) 1 [Polluted Delta](https://web.archive.org/web/20170228000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPolluted%5D+%5BDelta%5D) 1 [Scalding Tarn](https://web.archive.org/web/20170228000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScalding%5D+%5BTarn%5D) 3 [Volcanic Island](https://web.archive.org/web/20170228000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=383147) 
-
-60 Cards 
-
-##### Sideboard (15)
-
-1 [Intuition](https://web.archive.org/web/20170228000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=397633) 2 [Blood Moon](https://web.archive.org/web/20170228000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=370419) 1 [Boseiju, Who Shelters All](https://web.archive.org/web/20170228000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=291507) 1 [Firemind's Foresight](https://web.archive.org/web/20170228000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFiremind%5D+%5BForesight%5D) 1 [Flusterstorm](https://web.archive.org/web/20170228000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlusterstorm%5D) 1 [Kozilek's Return](https://web.archive.org/web/20170228000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKozilek%5D+%5BReturn%5D) 1 [Pyroclasm](https://web.archive.org/web/20170228000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPyroclasm%5D) 1 [Red Elemental Blast](https://web.archive.org/web/20170228000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=202447) 1 [Release the Ants](https://web.archive.org/web/20170228000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRelease%5D+%5Bthe%5D+%5BAnts%5D) 1 [Sudden Shock](https://web.archive.org/web/20170228000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=370388) 1 [Surgical Extraction](https://web.archive.org/web/20170228000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSurgical%5D+%5BExtraction%5D) 1 [Through the Breach](https://web.archive.org/web/20170228000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=80250) 1 [Trickbind](https://web.archive.org/web/20170228000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=110499) 1 [Wipe Away](https://web.archive.org/web/20170228000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=118911) 
-
-##### Blue (34)
-
-4 [Brainstorm](https://web.archive.org/web/20170228000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrainstorm%5D) 3 [Cunning Wish](https://web.archive.org/web/20170228000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=34400) 4 [Force of Will](https://web.archive.org/web/20170228000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=413591) 1 [Impulse](https://web.archive.org/web/20170228000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=386330) 2 [Intuition](https://web.archive.org/web/20170228000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=397633) 3 [Omniscience](https://web.archive.org/web/20170228000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOmniscience%5D) 4 [Ponder](https://web.archive.org/web/20170228000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPonder%5D) 4 [Preordain](https://web.archive.org/web/20170228000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPreordain%5D) 4 [Show and Tell](https://web.archive.org/web/20170228000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=416878) 2 [Spell Pierce](https://web.archive.org/web/20170228000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpell%5D+%5BPierce%5D) 1 [Flusterstorm](https://web.archive.org/web/20170228000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlusterstorm%5D) 1 [Trickbind](https://web.archive.org/web/20170228000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=110499) 1 [Wipe Away](https://web.archive.org/web/20170228000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=118911) 
-
-##### Black (4)
-
-3 [Griselbrand](https://web.archive.org/web/20170228000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGriselbrand%5D) 1 [Surgical Extraction](https://web.archive.org/web/20170228000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSurgical%5D+%5BExtraction%5D) 
-
-##### Red (10)
-
-3 [Sneak Attack](https://web.archive.org/web/20170228000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=413690) 2 [Blood Moon](https://web.archive.org/web/20170228000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=370419) 1 [Pyroclasm](https://web.archive.org/web/20170228000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPyroclasm%5D) 1 [Red Elemental Blast](https://web.archive.org/web/20170228000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=202447) 1 [Release the Ants](https://web.archive.org/web/20170228000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRelease%5D+%5Bthe%5D+%5BAnts%5D) 1 [Sudden Shock](https://web.archive.org/web/20170228000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=370388) 1 [Through the Breach](https://web.archive.org/web/20170228000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=80250) 
-
-##### Multi colored (1)
-
-1 [Firemind's Foresight](https://web.archive.org/web/20170228000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFiremind%5D+%5BForesight%5D) 
-
-##### Colorless (26)
-
-3 [Ancient Tomb](https://web.archive.org/web/20170228000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=409567) 2 [City of Traitors](https://web.archive.org/web/20170228000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=397543) 3 [Emrakul, the Aeons Torn](https://web.archive.org/web/20170228000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEmrakul,%5D+%5Bthe%5D+%5BAeons%5D+%5BTorn%5D) 4 [Flooded Strand](https://web.archive.org/web/20170228000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlooded%5D+%5BStrand%5D) 3 [Island](https://web.archive.org/web/20170228000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 3 [Lotus Petal](https://web.archive.org/web/20170228000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=420602) 1 [Misty Rainforest](https://web.archive.org/web/20170228000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMisty%5D+%5BRainforest%5D) 1 [Polluted Delta](https://web.archive.org/web/20170228000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPolluted%5D+%5BDelta%5D) 1 [Scalding Tarn](https://web.archive.org/web/20170228000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScalding%5D+%5BTarn%5D) 3 [Volcanic Island](https://web.archive.org/web/20170228000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=383147) 1 [Boseiju, Who Shelters All](https://web.archive.org/web/20170228000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=291507) 1 [Kozilek's Return](https://web.archive.org/web/20170228000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKozilek%5D+%5BReturn%5D) 
-
-75 Cards 
-
-##### 1 (17)
-
-4 [Brainstorm](https://web.archive.org/web/20170228000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrainstorm%5D) 4 [Ponder](https://web.archive.org/web/20170228000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPonder%5D) 4 [Preordain](https://web.archive.org/web/20170228000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPreordain%5D) 2 [Spell Pierce](https://web.archive.org/web/20170228000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpell%5D+%5BPierce%5D) 1 [Flusterstorm](https://web.archive.org/web/20170228000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlusterstorm%5D) 1 [Red Elemental Blast](https://web.archive.org/web/20170228000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=202447) 1 [Surgical Extraction](https://web.archive.org/web/20170228000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSurgical%5D+%5BExtraction%5D) 
-
-##### 2 (5)
-
-1 [Impulse](https://web.archive.org/web/20170228000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=386330) 1 [Pyroclasm](https://web.archive.org/web/20170228000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPyroclasm%5D) 1 [Release the Ants](https://web.archive.org/web/20170228000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRelease%5D+%5Bthe%5D+%5BAnts%5D) 1 [Sudden Shock](https://web.archive.org/web/20170228000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=370388) 1 [Trickbind](https://web.archive.org/web/20170228000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=110499) 
-
-##### 3 (13)
-
-3 [Cunning Wish](https://web.archive.org/web/20170228000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=34400) 2 [Intuition](https://web.archive.org/web/20170228000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=397633) 4 [Show and Tell](https://web.archive.org/web/20170228000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=416878) 2 [Blood Moon](https://web.archive.org/web/20170228000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=370419) 1 [Kozilek's Return](https://web.archive.org/web/20170228000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKozilek%5D+%5BReturn%5D) 1 [Wipe Away](https://web.archive.org/web/20170228000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=118911) 
-
-##### 4 (3)
-
-3 [Sneak Attack](https://web.archive.org/web/20170228000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=413690) 
-
-##### 5 (5)
-
-4 [Force of Will](https://web.archive.org/web/20170228000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=413591) 1 [Through the Breach](https://web.archive.org/web/20170228000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=80250) 
-
-##### 7 (1)
-
-1 [Firemind's Foresight](https://web.archive.org/web/20170228000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFiremind%5D+%5BForesight%5D) 
-
-##### 8 (3)
-
-3 [Griselbrand](https://web.archive.org/web/20170228000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGriselbrand%5D) 
-
-##### 10 (3)
-
-3 [Omniscience](https://web.archive.org/web/20170228000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOmniscience%5D) 
-
-##### 15 (3)
-
-3 [Emrakul, the Aeons Torn](https://web.archive.org/web/20170228000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEmrakul,%5D+%5Bthe%5D+%5BAeons%5D+%5BTorn%5D) 
-
-53 Cards 
-
-##### Common (21)
-
-4 [Brainstorm](https://web.archive.org/web/20170228000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrainstorm%5D) 4 [Force of Will](https://web.archive.org/web/20170228000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=413591) 1 [Impulse](https://web.archive.org/web/20170228000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=386330) 3 [Island](https://web.archive.org/web/20170228000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 4 [Ponder](https://web.archive.org/web/20170228000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPonder%5D) 4 [Preordain](https://web.archive.org/web/20170228000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPreordain%5D) 1 [Through the Breach](https://web.archive.org/web/20170228000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=80250) 
-
-##### Uncommon (8)
-
-3 [Lotus Petal](https://web.archive.org/web/20170228000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=420602) 1 [Pyroclasm](https://web.archive.org/web/20170228000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPyroclasm%5D) 1 [Red Elemental Blast](https://web.archive.org/web/20170228000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=202447) 1 [Release the Ants](https://web.archive.org/web/20170228000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRelease%5D+%5Bthe%5D+%5BAnts%5D) 1 [Sudden Shock](https://web.archive.org/web/20170228000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=370388) 1 [Wipe Away](https://web.archive.org/web/20170228000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=118911) 
-
-##### Rare (21)
-
-2 [City of Traitors](https://web.archive.org/web/20170228000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=397543) 3 [Cunning Wish](https://web.archive.org/web/20170228000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=34400) 2 [Intuition](https://web.archive.org/web/20170228000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=397633) 3 [Sneak Attack](https://web.archive.org/web/20170228000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=413690) 2 [Spell Pierce](https://web.archive.org/web/20170228000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpell%5D+%5BPierce%5D) 3 [Volcanic Island](https://web.archive.org/web/20170228000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=383147) 2 [Blood Moon](https://web.archive.org/web/20170228000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=370419) 1 [Firemind's Foresight](https://web.archive.org/web/20170228000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFiremind%5D+%5BForesight%5D) 1 [Flusterstorm](https://web.archive.org/web/20170228000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlusterstorm%5D) 1 [Surgical Extraction](https://web.archive.org/web/20170228000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSurgical%5D+%5BExtraction%5D) 1 [Trickbind](https://web.archive.org/web/20170228000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=110499) 
-
-##### Mythic (25)
-
-3 [Ancient Tomb](https://web.archive.org/web/20170228000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=409567) 3 [Emrakul, the Aeons Torn](https://web.archive.org/web/20170228000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEmrakul,%5D+%5Bthe%5D+%5BAeons%5D+%5BTorn%5D) 4 [Flooded Strand](https://web.archive.org/web/20170228000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlooded%5D+%5BStrand%5D) 3 [Griselbrand](https://web.archive.org/web/20170228000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGriselbrand%5D) 1 [Misty Rainforest](https://web.archive.org/web/20170228000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMisty%5D+%5BRainforest%5D) 3 [Omniscience](https://web.archive.org/web/20170228000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOmniscience%5D) 1 [Polluted Delta](https://web.archive.org/web/20170228000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPolluted%5D+%5BDelta%5D) 1 [Scalding Tarn](https://web.archive.org/web/20170228000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScalding%5D+%5BTarn%5D) 4 [Show and Tell](https://web.archive.org/web/20170228000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=416878) 1 [Boseiju, Who Shelters All](https://web.archive.org/web/20170228000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=291507) 1 [Kozilek's Return](https://web.archive.org/web/20170228000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKozilek%5D+%5BReturn%5D) 
-
-75 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Ancient+Tomb)
-
-[Deal Another Hand](https://web.archive.org/web/20170228000000/https://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Lotus+Petal)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Ancient+Tomb)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Cunning+Wish)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Omniscience)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Preordain)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Force+of+Will)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Show+and+Tell)
-
-a:35:{i:0;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Ancient Tomb";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Brainstorm";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"City of Traitors";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Cunning Wish";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:23:"Emrakul, the Aeons Torn";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Flooded Strand";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Force of Will";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Griselbrand";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:7:"Impulse";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Intuition";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Island";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Lotus Petal";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Misty Rainforest";s:22:"field\_card\_image\_front";a:0:{}}}i:13;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Omniscience";s:22:"field\_card\_image\_front";a:0:{}}}i:14;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Polluted Delta";s:22:"field\_card\_image\_front";a:0:{}}}i:15;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Ponder";s:22:"field\_card\_image\_front";a:0:{}}}i:16;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Preordain";s:22:"field\_card\_image\_front";a:0:{}}}i:17;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Scalding Tarn";s:22:"field\_card\_image\_front";a:0:{}}}i:18;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Show and Tell";s:22:"field\_card\_image\_front";a:0:{}}}i:19;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Sneak Attack";s:22:"field\_card\_image\_front";a:0:{}}}i:20;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Spell Pierce";s:22:"field\_card\_image\_front";a:0:{}}}i:21;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Volcanic Island";s:22:"field\_card\_image\_front";a:0:{}}}i:22;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Blood Moon";s:22:"field\_card\_image\_front";a:0:{}}}i:23;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:25:"Boseiju, Who Shelters All";s:22:"field\_card\_image\_front";a:0:{}}}i:24;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Firemind's Foresight";s:22:"field\_card\_image\_front";a:0:{}}}i:25;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Flusterstorm";s:22:"field\_card\_image\_front";a:0:{}}}i:26;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Kozilek's Return";s:22:"field\_card\_image\_front";a:0:{}}}i:27;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Pyroclasm";s:22:"field\_card\_image\_front";a:0:{}}}i:28;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Red Elemental Blast";s:22:"field\_card\_image\_front";a:0:{}}}i:29;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Release the Ants";s:22:"field\_card\_image\_front";a:0:{}}}i:30;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Sudden Shock";s:22:"field\_card\_image\_front";a:0:{}}}i:31;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Surgical Extraction";s:22:"field\_card\_image\_front";a:0:{}}}i:32;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Through the Breach";s:22:"field\_card\_image\_front";a:0:{}}}i:33;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Trickbind";s:22:"field\_card\_image\_front";a:0:{}}}i:34;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Wipe Away";s:22:"field\_card\_image\_front";a:0:{}}}} 
+<section class="archive-deck" data-deck id="sneak_and_show">
+<h2>Sneak and Show</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (6)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEmrakul,%5D+%5Bthe%5D+%5BAeons%5D+%5BTorn%5D">Emrakul, the Aeons Torn</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGriselbrand%5D">Griselbrand</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (12)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPonder%5D">Ponder</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPreordain%5D">Preordain</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=416878">Show and Tell</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (15)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrainstorm%5D">Brainstorm</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=34400">Cunning Wish</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=413591">Force of Will</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=386330">Impulse</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=397633">Intuition</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpell%5D+%5BPierce%5D">Spell Pierce</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (3)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=420602">Lotus Petal</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (6)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOmniscience%5D">Omniscience</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=413690">Sneak Attack</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (18)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=409567">Ancient Tomb</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=397543">City of Traitors</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlooded%5D+%5BStrand%5D">Flooded Strand</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D">Island</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMisty%5D+%5BRainforest%5D">Misty Rainforest</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPolluted%5D+%5BDelta%5D">Polluted Delta</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BScalding%5D+%5BTarn%5D">Scalding Tarn</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=383147">Volcanic Island</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (15)</h3>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=397633">Intuition</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=370419">Blood Moon</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=291507">Boseiju, Who Shelters All</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFiremind%5D+%5BForesight%5D">Firemind's Foresight</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlusterstorm%5D">Flusterstorm</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKozilek%5D+%5BReturn%5D">Kozilek's Return</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPyroclasm%5D">Pyroclasm</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=202447">Red Elemental Blast</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRelease%5D+%5Bthe%5D+%5BAnts%5D">Release the Ants</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=370388">Sudden Shock</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSurgical%5D+%5BExtraction%5D">Surgical Extraction</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=80250">Through the Breach</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=110499">Trickbind</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?multiverseid=118911">Wipe Away</a></li>
+</ul>
+</div>
+</div>
+</div>
+</section>
 
 This classic deck puts [Griselbrand](https://web.archive.org/web/20170228000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Griselbrand) and his Eldrazi BFF ([Emrakul, the Aeons Torn](https://web.archive.org/web/20170228000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Emrakul%2C+the+Aeons+Torn)) on the battlefield in many different ways, with countermagic backup to boot. When these two epic baddies are having a good time, you can be sure your opponent will be having the direct opposite of a good time.
 

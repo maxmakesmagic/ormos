@@ -104,101 +104,53 @@ Almost.
 
 The deck looked something like this:
 
-#### Paper
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (16)
-
-4 [Vine Trellis](https://web.archive.org/web/20030723000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVine%5D+%5BTrellis%5D) 4 [Skyshroud Sentinel](https://web.archive.org/web/20030723000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkyshroud%5D+%5BSentinel%5D) 4 [Howling Wolf](https://web.archive.org/web/20030723000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHowling%5D+%5BWolf%5D) 4 [Nesting Wurm](https://web.archive.org/web/20030723000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNesting%5D+%5BWurm%5D) 
-
-##### Sorcery (7)
-
-4 [Skyshroud Claim](https://web.archive.org/web/20030723000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkyshroud%5D+%5BClaim%5D) 3 [Revive](https://web.archive.org/web/20030723000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRevive%5D) 
-
-##### Instant (12)
-
-4 [Natural Affinity](https://web.archive.org/web/20030723000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNatural%5D+%5BAffinity%5D) 4 [Ensnare](https://web.archive.org/web/20030723000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEnsnare%5D) 4 [Brainstorm](https://web.archive.org/web/20030723000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrainstorm%5D) 
-
-##### Artifact (4)
-
-4 [Credit Voucher](https://web.archive.org/web/20030723000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCredit%5D+%5BVoucher%5D) 
-
-##### Land (21)
-
-14 [Forest](https://web.archive.org/web/20030723000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 7 [Island](https://web.archive.org/web/20030723000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 
-
-60 Cards 
-
-##### Blue (8)
-
-4 [Ensnare](https://web.archive.org/web/20030723000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEnsnare%5D) 4 [Brainstorm](https://web.archive.org/web/20030723000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrainstorm%5D) 
-
-##### Green (27)
-
-4 [Vine Trellis](https://web.archive.org/web/20030723000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVine%5D+%5BTrellis%5D) 4 [Skyshroud Sentinel](https://web.archive.org/web/20030723000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkyshroud%5D+%5BSentinel%5D) 4 [Howling Wolf](https://web.archive.org/web/20030723000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHowling%5D+%5BWolf%5D) 4 [Nesting Wurm](https://web.archive.org/web/20030723000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNesting%5D+%5BWurm%5D) 4 [Skyshroud Claim](https://web.archive.org/web/20030723000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkyshroud%5D+%5BClaim%5D) 3 [Revive](https://web.archive.org/web/20030723000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRevive%5D) 4 [Natural Affinity](https://web.archive.org/web/20030723000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNatural%5D+%5BAffinity%5D) 
-
-##### Colorless (25)
-
-14 [Forest](https://web.archive.org/web/20030723000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 7 [Island](https://web.archive.org/web/20030723000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 4 [Credit Voucher](https://web.archive.org/web/20030723000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCredit%5D+%5BVoucher%5D) 
-
-60 Cards 
-
-##### 1 (4)
-
-4 [Brainstorm](https://web.archive.org/web/20030723000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrainstorm%5D) 
-
-##### 2 (11)
-
-4 [Vine Trellis](https://web.archive.org/web/20030723000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVine%5D+%5BTrellis%5D) 3 [Revive](https://web.archive.org/web/20030723000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRevive%5D) 4 [Credit Voucher](https://web.archive.org/web/20030723000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCredit%5D+%5BVoucher%5D) 
-
-##### 3 (8)
-
-4 [Skyshroud Sentinel](https://web.archive.org/web/20030723000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkyshroud%5D+%5BSentinel%5D) 4 [Natural Affinity](https://web.archive.org/web/20030723000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNatural%5D+%5BAffinity%5D) 
-
-##### 4 (12)
-
-4 [Howling Wolf](https://web.archive.org/web/20030723000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHowling%5D+%5BWolf%5D) 4 [Skyshroud Claim](https://web.archive.org/web/20030723000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkyshroud%5D+%5BClaim%5D) 4 [Ensnare](https://web.archive.org/web/20030723000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEnsnare%5D) 
-
-##### 6 (4)
-
-4 [Nesting Wurm](https://web.archive.org/web/20030723000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNesting%5D+%5BWurm%5D) 
-
-39 Cards 
-
-##### Common (41)
-
-14 [Forest](https://web.archive.org/web/20030723000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 7 [Island](https://web.archive.org/web/20030723000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 4 [Vine Trellis](https://web.archive.org/web/20030723000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVine%5D+%5BTrellis%5D) 4 [Skyshroud Sentinel](https://web.archive.org/web/20030723000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkyshroud%5D+%5BSentinel%5D) 4 [Howling Wolf](https://web.archive.org/web/20030723000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHowling%5D+%5BWolf%5D) 4 [Skyshroud Claim](https://web.archive.org/web/20030723000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkyshroud%5D+%5BClaim%5D) 4 [Brainstorm](https://web.archive.org/web/20030723000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrainstorm%5D) 
-
-##### Uncommon (15)
-
-4 [Nesting Wurm](https://web.archive.org/web/20030723000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNesting%5D+%5BWurm%5D) 3 [Revive](https://web.archive.org/web/20030723000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRevive%5D) 4 [Ensnare](https://web.archive.org/web/20030723000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEnsnare%5D) 4 [Credit Voucher](https://web.archive.org/web/20030723000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCredit%5D+%5BVoucher%5D) 
-
-##### Rare (4)
-
-4 [Natural Affinity](https://web.archive.org/web/20030723000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNatural%5D+%5BAffinity%5D) 
-
-60 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-
-[Deal Another Hand](https://web.archive.org/web/20030723000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Vine+Trellis)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Skyshroud+Sentinel)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Revive)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Natural+Affinity)
-
-a:12:{i:0;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"14";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Forest";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"7";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Island";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Vine Trellis";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Skyshroud Sentinel";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Howling Wolf";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Nesting Wurm";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Skyshroud Claim";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Revive";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Natural Affinity";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:7:"Ensnare";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Credit Voucher";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Brainstorm";s:22:"field\_card\_image\_front";a:0:{}}}} 
+<section class="archive-deck" data-deck id="paper">
+<h2>Paper</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (16)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVine%5D+%5BTrellis%5D">Vine Trellis</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkyshroud%5D+%5BSentinel%5D">Skyshroud Sentinel</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHowling%5D+%5BWolf%5D">Howling Wolf</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNesting%5D+%5BWurm%5D">Nesting Wurm</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (7)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkyshroud%5D+%5BClaim%5D">Skyshroud Claim</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRevive%5D">Revive</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (12)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNatural%5D+%5BAffinity%5D">Natural Affinity</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEnsnare%5D">Ensnare</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBrainstorm%5D">Brainstorm</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCredit%5D+%5BVoucher%5D">Credit Voucher</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (21)</h4>
+<ul>
+<li data-quantity="14"><span class="archive-deck-quantity">14</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D">Forest</a></li>
+<li data-quantity="7"><span class="archive-deck-quantity">7</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D">Island</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 The idea behind the deck was to explode your mana with a [Vine Trellis](https://web.archive.org/web/20030723000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Vine+Trellis) and [Skyshroud Claim](https://web.archive.org/web/20030723000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Skyshroud+Claim). [Skyshroud Claim](https://web.archive.org/web/20030723000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Skyshroud+Claim) was similar to [Explosive Vegetation](https://web.archive.org/web/20030723000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Explosive+Vegetation) except that it only fetched forests AND they came into play untapped. This would allow you to [Revive](https://web.archive.org/web/20030723000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Revive) your Claim after casting it on turn three. The deck would almost always have eight or nine mana in play by turn four.
 
@@ -220,109 +172,75 @@ Sadly, the card I needed to have reprinted was [Ensnare](https://web.archive.org
 
 I can’t complain, though. *Eighth Edition* is like a treasure trove for me. [Natural Affinity](https://web.archive.org/web/20030723000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Natural+Affinity), [Revive](https://web.archive.org/web/20030723000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Revive), [Intruder Alarm](https://web.archive.org/web/20030723000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Intruder+Alarm), [Cowardice](https://web.archive.org/web/20030723000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Cowardice), [Phyrexian Plaguelord](https://web.archive.org/web/20030723000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Phyrexian+Plaguelord), and so many other of my favorite cards. I guess hoping for [Ensnare](https://web.archive.org/web/20030723000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ensnare) was a tad greedy. Fortunatley there was another [Natural Affinity](https://web.archive.org/web/20030723000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Natural+Affinity) combo that emerged from that same Pro Tour. Designed by a group of deck doctors that included Adrian Sullivan, Mike Flores, and Bob Maher, Jr., the deck’s name also played off of the notion of a Rock-Paper-Scissors (Hey, did you know there is actually a “Pro Tour” for rock-paper-scissors?) environment. It went by the “official” name for the childhood game, “Roshambo.” 
 
-#### Roshambo
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (10)
-
-4 [Divining Witch](https://web.archive.org/web/20030723000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDivining%5D+%5BWitch%5D) 4 [Thrashing Wumpus](https://web.archive.org/web/20030723000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThrashing%5D+%5BWumpus%5D) 2 [Ascendant Evincar](https://web.archive.org/web/20030723000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAscendant%5D+%5BEvincar%5D) 
-
-##### Sorcery (9)
-
-4 [Massacre](https://web.archive.org/web/20030723000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMassacre%5D) 3 [Forced March](https://web.archive.org/web/20030723000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForced%5D+%5BMarch%5D) 2 [Extortion](https://web.archive.org/web/20030723000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BExtortion%5D) 
-
-##### Instant (3)
-
-3 [Natural Affinity](https://web.archive.org/web/20030723000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNatural%5D+%5BAffinity%5D) 
-
-##### Artifact (5)
-
-3 [Horn of Ramos](https://web.archive.org/web/20030723000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHorn%5D+%5Bof%5D+%5BRamos%5D) 2 [Skull of Ramos](https://web.archive.org/web/20030723000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkull%5D+%5Bof%5D+%5BRamos%5D) 
-
-##### Enchantment (8)
-
-4 [Death Pit Offering](https://web.archive.org/web/20030723000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeath%5D+%5BPit%5D+%5BOffering%5D) 4 [Saproling Burst](https://web.archive.org/web/20030723000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSaproling%5D+%5BBurst%5D) 
-
-##### Land (26)
-
-15 [Swamp](https://web.archive.org/web/20030723000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 7 [Forest](https://web.archive.org/web/20030723000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 4 [Rishadan Port](https://web.archive.org/web/20030723000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRishadan%5D+%5BPort%5D) 
-
-61 Cards 
-
-##### Sideboard (15)
-
-1 [Forced March](https://web.archive.org/web/20030723000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForced%5D+%5BMarch%5D) 1 [Extortion](https://web.archive.org/web/20030723000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BExtortion%5D) 1 [Natural Affinity](https://web.archive.org/web/20030723000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNatural%5D+%5BAffinity%5D) 2 [Predator, Flagship](https://web.archive.org/web/20030723000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPredator,%5D+%5BFlagship%5D) 2 [Desert Twister](https://web.archive.org/web/20030723000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDesert%5D+%5BTwister%5D) 3 [Hunted Wumpus](https://web.archive.org/web/20030723000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHunted%5D+%5BWumpus%5D) 3 [Reverent Silence](https://web.archive.org/web/20030723000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReverent%5D+%5BSilence%5D) 2 [Woodripper](https://web.archive.org/web/20030723000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWoodripper%5D) 
-
-##### Black (25)
-
-4 [Divining Witch](https://web.archive.org/web/20030723000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDivining%5D+%5BWitch%5D) 4 [Thrashing Wumpus](https://web.archive.org/web/20030723000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThrashing%5D+%5BWumpus%5D) 2 [Ascendant Evincar](https://web.archive.org/web/20030723000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAscendant%5D+%5BEvincar%5D) 4 [Massacre](https://web.archive.org/web/20030723000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMassacre%5D) 4 [Forced March](https://web.archive.org/web/20030723000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForced%5D+%5BMarch%5D) 3 [Extortion](https://web.archive.org/web/20030723000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BExtortion%5D) 4 [Death Pit Offering](https://web.archive.org/web/20030723000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeath%5D+%5BPit%5D+%5BOffering%5D) 
-
-##### Green (18)
-
-4 [Saproling Burst](https://web.archive.org/web/20030723000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSaproling%5D+%5BBurst%5D) 4 [Natural Affinity](https://web.archive.org/web/20030723000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNatural%5D+%5BAffinity%5D) 2 [Desert Twister](https://web.archive.org/web/20030723000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDesert%5D+%5BTwister%5D) 3 [Hunted Wumpus](https://web.archive.org/web/20030723000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHunted%5D+%5BWumpus%5D) 3 [Reverent Silence](https://web.archive.org/web/20030723000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReverent%5D+%5BSilence%5D) 2 [Woodripper](https://web.archive.org/web/20030723000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWoodripper%5D) 
-
-##### Colorless (33)
-
-15 [Swamp](https://web.archive.org/web/20030723000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 7 [Forest](https://web.archive.org/web/20030723000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 4 [Rishadan Port](https://web.archive.org/web/20030723000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRishadan%5D+%5BPort%5D) 3 [Horn of Ramos](https://web.archive.org/web/20030723000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHorn%5D+%5Bof%5D+%5BRamos%5D) 2 [Skull of Ramos](https://web.archive.org/web/20030723000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkull%5D+%5Bof%5D+%5BRamos%5D) 2 [Predator, Flagship](https://web.archive.org/web/20030723000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPredator,%5D+%5BFlagship%5D) 
-
-76 Cards 
-
-##### 2 (4)
-
-4 [Divining Witch](https://web.archive.org/web/20030723000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDivining%5D+%5BWitch%5D) 
-
-##### 3 (13)
-
-4 [Forced March](https://web.archive.org/web/20030723000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForced%5D+%5BMarch%5D) 4 [Natural Affinity](https://web.archive.org/web/20030723000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNatural%5D+%5BAffinity%5D) 3 [Horn of Ramos](https://web.archive.org/web/20030723000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHorn%5D+%5Bof%5D+%5BRamos%5D) 2 [Skull of Ramos](https://web.archive.org/web/20030723000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkull%5D+%5Bof%5D+%5BRamos%5D) 
-
-##### 4 (14)
-
-4 [Massacre](https://web.archive.org/web/20030723000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMassacre%5D) 4 [Death Pit Offering](https://web.archive.org/web/20030723000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeath%5D+%5BPit%5D+%5BOffering%5D) 3 [Hunted Wumpus](https://web.archive.org/web/20030723000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHunted%5D+%5BWumpus%5D) 3 [Reverent Silence](https://web.archive.org/web/20030723000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReverent%5D+%5BSilence%5D) 
-
-##### 5 (15)
-
-4 [Thrashing Wumpus](https://web.archive.org/web/20030723000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThrashing%5D+%5BWumpus%5D) 3 [Extortion](https://web.archive.org/web/20030723000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BExtortion%5D) 4 [Saproling Burst](https://web.archive.org/web/20030723000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSaproling%5D+%5BBurst%5D) 2 [Predator, Flagship](https://web.archive.org/web/20030723000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPredator,%5D+%5BFlagship%5D) 2 [Woodripper](https://web.archive.org/web/20030723000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWoodripper%5D) 
-
-##### 6 (4)
-
-2 [Ascendant Evincar](https://web.archive.org/web/20030723000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAscendant%5D+%5BEvincar%5D) 2 [Desert Twister](https://web.archive.org/web/20030723000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDesert%5D+%5BTwister%5D) 
-
-50 Cards 
-
-##### Common (25)
-
-15 [Swamp](https://web.archive.org/web/20030723000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 7 [Forest](https://web.archive.org/web/20030723000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 3 [Reverent Silence](https://web.archive.org/web/20030723000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReverent%5D+%5BSilence%5D) 
-
-##### Uncommon (11)
-
-4 [Massacre](https://web.archive.org/web/20030723000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMassacre%5D) 2 [Desert Twister](https://web.archive.org/web/20030723000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDesert%5D+%5BTwister%5D) 3 [Hunted Wumpus](https://web.archive.org/web/20030723000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHunted%5D+%5BWumpus%5D) 2 [Woodripper](https://web.archive.org/web/20030723000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWoodripper%5D) 
-
-##### Rare (40)
-
-4 [Rishadan Port](https://web.archive.org/web/20030723000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRishadan%5D+%5BPort%5D) 4 [Divining Witch](https://web.archive.org/web/20030723000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDivining%5D+%5BWitch%5D) 4 [Thrashing Wumpus](https://web.archive.org/web/20030723000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThrashing%5D+%5BWumpus%5D) 2 [Ascendant Evincar](https://web.archive.org/web/20030723000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAscendant%5D+%5BEvincar%5D) 4 [Forced March](https://web.archive.org/web/20030723000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForced%5D+%5BMarch%5D) 3 [Extortion](https://web.archive.org/web/20030723000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BExtortion%5D) 4 [Death Pit Offering](https://web.archive.org/web/20030723000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeath%5D+%5BPit%5D+%5BOffering%5D) 4 [Saproling Burst](https://web.archive.org/web/20030723000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSaproling%5D+%5BBurst%5D) 4 [Natural Affinity](https://web.archive.org/web/20030723000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNatural%5D+%5BAffinity%5D) 3 [Horn of Ramos](https://web.archive.org/web/20030723000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHorn%5D+%5Bof%5D+%5BRamos%5D) 2 [Skull of Ramos](https://web.archive.org/web/20030723000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkull%5D+%5Bof%5D+%5BRamos%5D) 2 [Predator, Flagship](https://web.archive.org/web/20030723000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPredator,%5D+%5BFlagship%5D) 
-
-76 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-
-[Deal Another Hand](https://web.archive.org/web/20030723000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Rishadan+Port)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Thrashing+Wumpus)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Skull+of+Ramos)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Death+Pit+Offering)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Saproling+Burst)
-
-a:19:{i:0;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"15";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:5:"Swamp";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"7";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Forest";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Rishadan Port";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Divining Witch";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Thrashing Wumpus";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Ascendant Evincar";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Massacre";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Forced March";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Extortion";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Death Pit Offering";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Saproling Burst";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Natural Affinity";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Horn of Ramos";s:22:"field\_card\_image\_front";a:0:{}}}i:13;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Skull of Ramos";s:22:"field\_card\_image\_front";a:0:{}}}i:14;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Predator, Flagship";s:22:"field\_card\_image\_front";a:0:{}}}i:15;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Desert Twister";s:22:"field\_card\_image\_front";a:0:{}}}i:16;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Hunted Wumpus";s:22:"field\_card\_image\_front";a:0:{}}}i:17;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Reverent Silence";s:22:"field\_card\_image\_front";a:0:{}}}i:18;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Woodripper";s:22:"field\_card\_image\_front";a:0:{}}}} 
+<section class="archive-deck" data-deck id="roshambo">
+<h2>Roshambo</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (61)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (10)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDivining%5D+%5BWitch%5D">Divining Witch</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThrashing%5D+%5BWumpus%5D">Thrashing Wumpus</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAscendant%5D+%5BEvincar%5D">Ascendant Evincar</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (9)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMassacre%5D">Massacre</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForced%5D+%5BMarch%5D">Forced March</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BExtortion%5D">Extortion</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (3)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNatural%5D+%5BAffinity%5D">Natural Affinity</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (5)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHorn%5D+%5Bof%5D+%5BRamos%5D">Horn of Ramos</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkull%5D+%5Bof%5D+%5BRamos%5D">Skull of Ramos</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (8)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeath%5D+%5BPit%5D+%5BOffering%5D">Death Pit Offering</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSaproling%5D+%5BBurst%5D">Saproling Burst</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (26)</h4>
+<ul>
+<li data-quantity="15"><span class="archive-deck-quantity">15</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D">Swamp</a></li>
+<li data-quantity="7"><span class="archive-deck-quantity">7</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D">Forest</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRishadan%5D+%5BPort%5D">Rishadan Port</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (15)</h3>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForced%5D+%5BMarch%5D">Forced March</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BExtortion%5D">Extortion</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNatural%5D+%5BAffinity%5D">Natural Affinity</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPredator,%5D+%5BFlagship%5D">Predator, Flagship</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDesert%5D+%5BTwister%5D">Desert Twister</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHunted%5D+%5BWumpus%5D">Hunted Wumpus</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BReverent%5D+%5BSilence%5D">Reverent Silence</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWoodripper%5D">Woodripper</a></li>
+</ul>
+</div>
+</div>
+</div>
+</section>
 
 The core of this deck is a simple combo. [Death Pit Offering](https://web.archive.org/web/20030723000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Death+Pit+Offering) and [Natural Affinity](https://web.archive.org/web/20030723000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Natural+Affinity) allows you to destroy all of your opponent’s lands with a [Massacre](https://web.archive.org/web/20030723000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Massacre) while your’s remained intact. With so many players opting for Rebel decks, [Massacre](https://web.archive.org/web/20030723000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Massacre) was a free spell most of the time. The deck was a modest success at the Pro Tour and is remembered fondly by rogue deck enthusiasts.
 

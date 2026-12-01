@@ -111,91 +111,57 @@ Instead, I added [Cloud Key](https://web.archive.org/web/20150330000000/http://g
 
 Every part of this deck has multiple redundant cards doing the job, which makes it remarkably consistent. Well, every part except one. To make sure you always have access to [Ancestral Statue](https://web.archive.org/web/20150330000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ancestral+Statue), I added in four copies of [Fabricate](https://web.archive.org/web/20150330000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fabricate) to search for it. If you already have a Statue in hand, [Fabricate](https://web.archive.org/web/20150330000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Fabricate) can get something like [Urza's Incubator](https://web.archive.org/web/20150330000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Urza%27s+Incubator) or [Genesis Chamber](https://web.archive.org/web/20150330000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Genesis+Chamber) instead. It's basically a wild card that can find whichever combo piece you're missing.
 
-#### Bouncing Statues
-
-##### 
-
-[![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)](https://web.archive.org/web/20150330000000/http://magic.wizards.com/fr/decklist/deck-list-1d97170689324ea74fcba9a6242069e8?n=Bouncing%20Statues)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (12)
-
-4 [Ancestral Statue](https://web.archive.org/web/20150330000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ancestral]+[Statue]) 4 [Etherium Sculptor](https://web.archive.org/web/20150330000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Etherium]+[Sculptor]) 2 [Arcbound Crusher](https://web.archive.org/web/20150330000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Arcbound]+[Crusher]) 2 [Mistform Warchief](https://web.archive.org/web/20150330000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mistform]+[Warchief]) 
-
-##### Sorcery (4)
-
-4 [Fabricate](https://web.archive.org/web/20150330000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Fabricate]) 
-
-##### Artifact (16)
-
-4 [Cloud Key](https://web.archive.org/web/20150330000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Cloud]+[Key]) 4 [Urza's Incubator](https://web.archive.org/web/20150330000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Urza]+[Incubator]) 4 [Genesis Chamber](https://web.archive.org/web/20150330000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Genesis]+[Chamber]) 4 [Helm of Awakening](https://web.archive.org/web/20150330000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Helm]+[of]+[Awakening]) 
-
-##### Enchantment (4)
-
-4 [Impact Tremors](https://web.archive.org/web/20150330000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Impact]+[Tremors]) 
-
-##### Land (24)
-
-4 [Steam Vents](https://web.archive.org/web/20150330000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Steam]+[Vents]) 4 [Scalding Tarn](https://web.archive.org/web/20150330000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Scalding]+[Tarn]) 6 [Island](https://web.archive.org/web/20150330000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Island]) 4 [Mountain](https://web.archive.org/web/20150330000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mountain]) 4 [Sulfur Falls](https://web.archive.org/web/20150330000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sulfur]+[Falls]) 2 [Cascade Bluffs](https://web.archive.org/web/20150330000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Cascade]+[Bluffs]) 
-
-60 Cards 
-
-##### Blue (10)
-
-4 [Etherium Sculptor](https://web.archive.org/web/20150330000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Etherium]+[Sculptor]) 4 [Fabricate](https://web.archive.org/web/20150330000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Fabricate]) 2 [Mistform Warchief](https://web.archive.org/web/20150330000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mistform]+[Warchief]) 
-
-##### Red (4)
-
-4 [Impact Tremors](https://web.archive.org/web/20150330000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Impact]+[Tremors]) 
-
-##### Colorless (46)
-
-4 [Ancestral Statue](https://web.archive.org/web/20150330000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ancestral]+[Statue]) 4 [Cloud Key](https://web.archive.org/web/20150330000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Cloud]+[Key]) 4 [Urza's Incubator](https://web.archive.org/web/20150330000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Urza]+[Incubator]) 4 [Genesis Chamber](https://web.archive.org/web/20150330000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Genesis]+[Chamber]) 4 [Steam Vents](https://web.archive.org/web/20150330000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Steam]+[Vents]) 4 [Scalding Tarn](https://web.archive.org/web/20150330000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Scalding]+[Tarn]) 6 [Island](https://web.archive.org/web/20150330000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Island]) 4 [Mountain](https://web.archive.org/web/20150330000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mountain]) 2 [Arcbound Crusher](https://web.archive.org/web/20150330000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Arcbound]+[Crusher]) 4 [Sulfur Falls](https://web.archive.org/web/20150330000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sulfur]+[Falls]) 2 [Cascade Bluffs](https://web.archive.org/web/20150330000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Cascade]+[Bluffs]) 4 [Helm of Awakening](https://web.archive.org/web/20150330000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Helm]+[of]+[Awakening]) 
-
-60 Cards 
-
-##### 2 (16)
-
-4 [Etherium Sculptor](https://web.archive.org/web/20150330000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Etherium]+[Sculptor]) 4 [Impact Tremors](https://web.archive.org/web/20150330000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Impact]+[Tremors]) 4 [Genesis Chamber](https://web.archive.org/web/20150330000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Genesis]+[Chamber]) 4 [Helm of Awakening](https://web.archive.org/web/20150330000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Helm]+[of]+[Awakening]) 
-
-##### 3 (14)
-
-4 [Cloud Key](https://web.archive.org/web/20150330000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Cloud]+[Key]) 4 [Urza's Incubator](https://web.archive.org/web/20150330000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Urza]+[Incubator]) 4 [Fabricate](https://web.archive.org/web/20150330000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Fabricate]) 2 [Mistform Warchief](https://web.archive.org/web/20150330000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mistform]+[Warchief]) 
-
-##### 4 (6)
-
-4 [Ancestral Statue](https://web.archive.org/web/20150330000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ancestral]+[Statue]) 2 [Arcbound Crusher](https://web.archive.org/web/20150330000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Arcbound]+[Crusher]) 
-
-36 Cards 
-
-##### Common (22)
-
-4 [Ancestral Statue](https://web.archive.org/web/20150330000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ancestral]+[Statue]) 4 [Etherium Sculptor](https://web.archive.org/web/20150330000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Etherium]+[Sculptor]) 4 [Impact Tremors](https://web.archive.org/web/20150330000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Impact]+[Tremors]) 6 [Island](https://web.archive.org/web/20150330000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Island]) 4 [Mountain](https://web.archive.org/web/20150330000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mountain]) 
-
-##### Uncommon (16)
-
-4 [Genesis Chamber](https://web.archive.org/web/20150330000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Genesis]+[Chamber]) 4 [Fabricate](https://web.archive.org/web/20150330000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Fabricate]) 2 [Arcbound Crusher](https://web.archive.org/web/20150330000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Arcbound]+[Crusher]) 4 [Helm of Awakening](https://web.archive.org/web/20150330000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Helm]+[of]+[Awakening]) 2 [Mistform Warchief](https://web.archive.org/web/20150330000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mistform]+[Warchief]) 
-
-##### Rare (22)
-
-4 [Cloud Key](https://web.archive.org/web/20150330000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Cloud]+[Key]) 4 [Urza's Incubator](https://web.archive.org/web/20150330000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Urza]+[Incubator]) 4 [Steam Vents](https://web.archive.org/web/20150330000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Steam]+[Vents]) 4 [Scalding Tarn](https://web.archive.org/web/20150330000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Scalding]+[Tarn]) 4 [Sulfur Falls](https://web.archive.org/web/20150330000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sulfur]+[Falls]) 2 [Cascade Bluffs](https://web.archive.org/web/20150330000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Cascade]+[Bluffs]) 
-
-60 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Ancestral+Statue) 
-
-[Deal Another Hand](https://web.archive.org/web/20150330000000/http://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Arcbound+Crusher)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Urza%27s+Incubator)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Helm+of+Awakening)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Urza%27s+Incubator)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Ancestral+Statue)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mistform+Warchief)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Fabricate)
+<section class="archive-deck" data-deck id="bouncing_statues">
+<h2>Bouncing Statues</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (12)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ancestral]+[Statue]">Ancestral Statue</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Etherium]+[Sculptor]">Etherium Sculptor</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Arcbound]+[Crusher]">Arcbound Crusher</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mistform]+[Warchief]">Mistform Warchief</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Fabricate]">Fabricate</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (16)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Cloud]+[Key]">Cloud Key</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Urza]+[Incubator]">Urza's Incubator</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Genesis]+[Chamber]">Genesis Chamber</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Helm]+[of]+[Awakening]">Helm of Awakening</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Impact]+[Tremors]">Impact Tremors</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (24)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Steam]+[Vents]">Steam Vents</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Scalding]+[Tarn]">Scalding Tarn</a></li>
+<li data-quantity="6"><span class="archive-deck-quantity">6</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Island]">Island</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mountain]">Mountain</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sulfur]+[Falls]">Sulfur Falls</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Cascade]+[Bluffs]">Cascade Bluffs</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 * * *
 
@@ -233,99 +199,60 @@ I started out with one of Paul's suggestions: [Desecration Elemental](https://we
 
 To make sure you have access to one or more copies of [Assault Suit](https://web.archive.org/web/20150330000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Assault+Suit) every game, I added in [Stoneforge Mystic](https://web.archive.org/web/20150330000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stoneforge+Mystic) and [Steelshaper's Gift](https://web.archive.org/web/20150330000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Steelshaper%27s+Gift). [Stoneforge Mystic](https://web.archive.org/web/20150330000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stoneforge+Mystic) also helps with the Suit's hefty mana cost. [Worn Powerstone](https://web.archive.org/web/20150330000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Worn+Powerstone) and [Boros Signet](https://web.archive.org/web/20150330000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Boros+Signet) help make sure you have enough mana to cast a big creature and equip it with [Assault Suit](https://web.archive.org/web/20150330000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Assault+Suit) immediately, avoiding any drawback. Finally, [Banishing Light](https://web.archive.org/web/20150330000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Banishing+Light) can get rid of any problematic permanents you might run into. It's a nice catch-all that can deal with almost anything that comes your way.
 
-#### Cosmic Assault
-
-##### 
-
-[![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)](https://web.archive.org/web/20150330000000/http://magic.wizards.com/fr/decklist/deck-list-44b374ccd1c6cb99a54f9304cca3478d?n=Cosmic%20Assault)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (18)
-
-4 [Cosmic Larva](https://web.archive.org/web/20150330000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Cosmic]+[Larva]) 4 [Desecration Elemental](https://web.archive.org/web/20150330000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Desecration]+[Elemental]) 4 [Stoneforge Mystic](https://web.archive.org/web/20150330000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Stoneforge]+[Mystic]) 4 [Phyrexian Soulgorger](https://web.archive.org/web/20150330000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Phyrexian]+[Soulgorger]) 2 [Volcano Hellion](https://web.archive.org/web/20150330000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Volcano]+[Hellion]) 
-
-##### Sorcery (4)
-
-4 [Steelshaper's Gift](https://web.archive.org/web/20150330000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Steelshaper]+[Gift]) 
-
-##### Artifact (10)
-
-4 [Assault Suit](https://web.archive.org/web/20150330000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Assault]+[Suit]) 4 [Worn Powerstone](https://web.archive.org/web/20150330000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Worn]+[Powerstone]) 2 [Boros Signet](https://web.archive.org/web/20150330000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Boros]+[Signet]) 
-
-##### Enchantment (4)
-
-4 [Banishing Light](https://web.archive.org/web/20150330000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Banishing]+[Light]) 
-
-##### Land (24)
-
-4 [Sacred Foundry](https://web.archive.org/web/20150330000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sacred]+[Foundry]) 3 [Blood Crypt](https://web.archive.org/web/20150330000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Blood]+[Crypt]) 2 [Godless Shrine](https://web.archive.org/web/20150330000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Godless]+[Shrine]) 4 [Arid Mesa](https://web.archive.org/web/20150330000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Arid]+[Mesa]) 3 [Bloodstained Mire](https://web.archive.org/web/20150330000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Bloodstained]+[Mire]) 3 [Marsh Flats](https://web.archive.org/web/20150330000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Marsh]+[Flats]) 2 [Mountain](https://web.archive.org/web/20150330000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mountain]) 2 [Plains](https://web.archive.org/web/20150330000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Plains]) 1 [Swamp](https://web.archive.org/web/20150330000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Swamp]) 
-
-60 Cards 
-
-##### White (12)
-
-4 [Stoneforge Mystic](https://web.archive.org/web/20150330000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Stoneforge]+[Mystic]) 4 [Steelshaper's Gift](https://web.archive.org/web/20150330000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Steelshaper]+[Gift]) 4 [Banishing Light](https://web.archive.org/web/20150330000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Banishing]+[Light]) 
-
-##### Black (4)
-
-4 [Desecration Elemental](https://web.archive.org/web/20150330000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Desecration]+[Elemental]) 
-
-##### Red (6)
-
-4 [Cosmic Larva](https://web.archive.org/web/20150330000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Cosmic]+[Larva]) 2 [Volcano Hellion](https://web.archive.org/web/20150330000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Volcano]+[Hellion]) 
-
-##### Colorless (38)
-
-4 [Assault Suit](https://web.archive.org/web/20150330000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Assault]+[Suit]) 4 [Phyrexian Soulgorger](https://web.archive.org/web/20150330000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Phyrexian]+[Soulgorger]) 4 [Worn Powerstone](https://web.archive.org/web/20150330000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Worn]+[Powerstone]) 2 [Boros Signet](https://web.archive.org/web/20150330000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Boros]+[Signet]) 4 [Sacred Foundry](https://web.archive.org/web/20150330000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sacred]+[Foundry]) 3 [Blood Crypt](https://web.archive.org/web/20150330000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Blood]+[Crypt]) 2 [Godless Shrine](https://web.archive.org/web/20150330000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Godless]+[Shrine]) 4 [Arid Mesa](https://web.archive.org/web/20150330000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Arid]+[Mesa]) 3 [Bloodstained Mire](https://web.archive.org/web/20150330000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Bloodstained]+[Mire]) 3 [Marsh Flats](https://web.archive.org/web/20150330000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Marsh]+[Flats]) 2 [Mountain](https://web.archive.org/web/20150330000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mountain]) 2 [Plains](https://web.archive.org/web/20150330000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Plains]) 1 [Swamp](https://web.archive.org/web/20150330000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Swamp]) 
-
-60 Cards 
-
-##### 1 (4)
-
-4 [Steelshaper's Gift](https://web.archive.org/web/20150330000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Steelshaper]+[Gift]) 
-
-##### 2 (6)
-
-4 [Stoneforge Mystic](https://web.archive.org/web/20150330000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Stoneforge]+[Mystic]) 2 [Boros Signet](https://web.archive.org/web/20150330000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Boros]+[Signet]) 
-
-##### 3 (16)
-
-4 [Cosmic Larva](https://web.archive.org/web/20150330000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Cosmic]+[Larva]) 4 [Phyrexian Soulgorger](https://web.archive.org/web/20150330000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Phyrexian]+[Soulgorger]) 4 [Worn Powerstone](https://web.archive.org/web/20150330000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Worn]+[Powerstone]) 4 [Banishing Light](https://web.archive.org/web/20150330000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Banishing]+[Light]) 
-
-##### 4 (10)
-
-4 [Assault Suit](https://web.archive.org/web/20150330000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Assault]+[Suit]) 4 [Desecration Elemental](https://web.archive.org/web/20150330000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Desecration]+[Elemental]) 2 [Volcano Hellion](https://web.archive.org/web/20150330000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Volcano]+[Hellion]) 
-
-36 Cards 
-
-##### Common (7)
-
-2 [Boros Signet](https://web.archive.org/web/20150330000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Boros]+[Signet]) 2 [Mountain](https://web.archive.org/web/20150330000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mountain]) 2 [Plains](https://web.archive.org/web/20150330000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Plains]) 1 [Swamp](https://web.archive.org/web/20150330000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Swamp]) 
-
-##### Uncommon (16)
-
-4 [Assault Suit](https://web.archive.org/web/20150330000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Assault]+[Suit]) 4 [Steelshaper's Gift](https://web.archive.org/web/20150330000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Steelshaper]+[Gift]) 4 [Worn Powerstone](https://web.archive.org/web/20150330000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Worn]+[Powerstone]) 4 [Banishing Light](https://web.archive.org/web/20150330000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Banishing]+[Light]) 
-
-##### Rare (37)
-
-4 [Cosmic Larva](https://web.archive.org/web/20150330000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Cosmic]+[Larva]) 4 [Desecration Elemental](https://web.archive.org/web/20150330000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Desecration]+[Elemental]) 4 [Stoneforge Mystic](https://web.archive.org/web/20150330000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Stoneforge]+[Mystic]) 4 [Phyrexian Soulgorger](https://web.archive.org/web/20150330000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Phyrexian]+[Soulgorger]) 2 [Volcano Hellion](https://web.archive.org/web/20150330000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Volcano]+[Hellion]) 4 [Sacred Foundry](https://web.archive.org/web/20150330000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sacred]+[Foundry]) 3 [Blood Crypt](https://web.archive.org/web/20150330000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Blood]+[Crypt]) 2 [Godless Shrine](https://web.archive.org/web/20150330000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Godless]+[Shrine]) 4 [Arid Mesa](https://web.archive.org/web/20150330000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Arid]+[Mesa]) 3 [Bloodstained Mire](https://web.archive.org/web/20150330000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Bloodstained]+[Mire]) 3 [Marsh Flats](https://web.archive.org/web/20150330000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Marsh]+[Flats]) 
-
-60 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Assault+Suit) 
-
-[Deal Another Hand](https://web.archive.org/web/20150330000000/http://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Stoneforge+Mystic)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Godless+Shrine)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Arid+Mesa)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Boros+Signet)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Phyrexian+Soulgorger)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Marsh+Flats)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
+<section class="archive-deck" data-deck id="cosmic_assault">
+<h2>Cosmic Assault</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (18)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Cosmic]+[Larva]">Cosmic Larva</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Desecration]+[Elemental]">Desecration Elemental</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Stoneforge]+[Mystic]">Stoneforge Mystic</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Phyrexian]+[Soulgorger]">Phyrexian Soulgorger</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Volcano]+[Hellion]">Volcano Hellion</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Steelshaper]+[Gift]">Steelshaper's Gift</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (10)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Assault]+[Suit]">Assault Suit</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Worn]+[Powerstone]">Worn Powerstone</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Boros]+[Signet]">Boros Signet</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Banishing]+[Light]">Banishing Light</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (24)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sacred]+[Foundry]">Sacred Foundry</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Blood]+[Crypt]">Blood Crypt</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Godless]+[Shrine]">Godless Shrine</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Arid]+[Mesa]">Arid Mesa</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Bloodstained]+[Mire]">Bloodstained Mire</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Marsh]+[Flats]">Marsh Flats</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mountain]">Mountain</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Plains]">Plains</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Swamp]">Swamp</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 * * *
 

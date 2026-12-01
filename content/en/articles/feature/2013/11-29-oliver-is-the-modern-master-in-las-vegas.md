@@ -382,115 +382,422 @@ Kokusho, the Evening Star, Skeletal Vampire, Tromp the Domains, Rude Awakening
   
 *    
 
-Lance Hartbarger
-
-Grand Prix Las Vegas 2013
-
-[![View a sample hand of this deck](http://archive.wizards.com/magic/assets/decklist/handIcon.png)](https://web.archive.org/web/20131129000000/http://archive.wizards.com/magic/samplehand.asp?x=mtg/daily/eventcoverage/gpveg13/welcome&decknum=1)
-
-[![Download a .dek file for use in Magic Online](http://archive.wizards.com/magic/assets/decklist/dekdownload.png)](https://web.archive.org/web/20131129000000/http://archive.wizards.com/magic/mtgdailyeventcoveragegpveg13welcomex1.dek?x=mtg/daily/eventcoverage/gpveg13/welcome&decknum=1)
-
-<table><tbody><tr><td colspan="2">&#10;			<p>Main Deck</p>&#10;&#10;			<p>40 cards</p>&#10;			</td>&#10;			<td> </td>&#10;		</tr><tr><td>10  <a>Forest</a><br>&#10;			3  <a>Mountain</a><br>&#10;			3  <a>Plains</a>&#10;			<hr>16 lands<br><br>&#10;			1  <a>Durkwood Baloth</a><br>&#10;			1  <a>Eternal Witness</a><br>&#10;			2  <a>Giant Dustwasp</a><br>&#10;			1  <a>Kitchen Finks</a><br>&#10;			1  <a>Pallid Mycoderm</a><br>&#10;			1  <a>Penumbra Spider</a><br>&#10;			1  <a>Ryusei, the Falling Star</a><br>&#10;			1  <a>Sporesower Thallid</a><br>&#10;			2  <a>Sporoloth Ancient</a><br>&#10;			1  <a>Thallid Germinator</a><br>&#10;			2  <a>Thallid Shell-Dweller</a>&#10;&#10;			<hr>14 creatures<br>&#10;			 </td>&#10;			<td>1  <a>Blinding Beam</a><br>&#10;			1  <a>Kodama's Reach</a><br>&#10;			1  <a>Moldervine Cloak</a><br>&#10;			1  <a>Rift Bolt</a><br>&#10;			1  <a>Rude Awakening</a><br>&#10;			2  <a>Search for Tomorrow</a><br>&#10;			2  <a>Torrent of Stone</a><br>&#10;			1  <a>Tromp the Domains</a>&#10;			<hr>10 other spells<br>&#10;			 </td>&#10;			<td>&#10;			<div> </div>&#10;			</td>&#10;		</tr></tbody></table>
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&multiverseid=10100000&type=card)
-
- 
-
-Neal Oliver
-
-Grand Prix Las Vegas 2013
-
-[![View a sample hand of this deck](http://archive.wizards.com/magic/assets/decklist/handIcon.png)](https://web.archive.org/web/20131129000000/http://archive.wizards.com/magic/samplehand.asp?x=mtg/daily/eventcoverage/gpveg13/welcome&decknum=2)
-
-[![Download a .dek file for use in Magic Online](http://archive.wizards.com/magic/assets/decklist/dekdownload.png)](https://web.archive.org/web/20131129000000/http://archive.wizards.com/magic/mtgdailyeventcoveragegpveg13welcomex2.dek?x=mtg/daily/eventcoverage/gpveg13/welcome&decknum=2)
-
-<table><tbody><tr><td colspan="2">&#10;			<p>Main Deck</p>&#10;&#10;			<p>40 cards</p>&#10;			</td>&#10;			<td> </td>&#10;		</tr><tr><td>1  <a>Blinkmoth Nexus</a><br>&#10;			8  <a>Island</a><br>&#10;			1  <a>Mountain</a><br>&#10;			6  <a>Plains</a><br>&#10;			1  <a>Vivid Meadow</a>&#10;			<hr>17 lands<br><br>&#10;			1  <a>Auriok Salvagers</a><br>&#10;			1  <a>Avian Changeling</a><br>&#10;			2  <a>Flickerwisp</a><br>&#10;			1  <a>Glen Elendra Archmage</a><br>&#10;			1  <a>Kitchen Finks</a><br>&#10;			3  <a>Mothdust Changeling</a><br>&#10;			1  <a>Mulldrifter</a><br>&#10;			2  <a>Pestermite</a><br>&#10;			2  <a>Spellstutter Sprite</a>&#10;&#10;			<hr>14 creatures<br>&#10;			 </td>&#10;			<td>2  <a>Bonesplitter</a><br>&#10;			1  <a>Bound in Silence</a><br>&#10;			1  <a>Careful Consideration</a><br>&#10;			1  <a>Lightning Helix</a><br>&#10;			2  <a>Pyrite Spellbomb</a><br>&#10;			2  <a>Traumatic Visions</a>&#10;			<hr>9 other spells<br>&#10;			 </td>&#10;			<td>&#10;			<div> </div>&#10;			</td>&#10;		</tr></tbody></table>
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&multiverseid=10100000&type=card)
-
- 
-
-Sean Collins
-
-Grand Prix Las Vegas 2013
-
-[![View a sample hand of this deck](http://archive.wizards.com/magic/assets/decklist/handIcon.png)](https://web.archive.org/web/20131129000000/http://archive.wizards.com/magic/samplehand.asp?x=mtg/daily/eventcoverage/gpveg13/welcome&decknum=3)
-
-[![Download a .dek file for use in Magic Online](http://archive.wizards.com/magic/assets/decklist/dekdownload.png)](https://web.archive.org/web/20131129000000/http://archive.wizards.com/magic/mtgdailyeventcoveragegpveg13welcomex3.dek?x=mtg/daily/eventcoverage/gpveg13/welcome&decknum=3)
-
-<table><tbody><tr><td colspan="2">&#10;			<p>Main Deck</p>&#10;&#10;			<p>40 cards</p>&#10;			</td>&#10;			<td> </td>&#10;		</tr><tr><td>7  <a>Island</a><br>&#10;			10  <a>Plains</a>&#10;			<hr>17 lands<br><br>&#10;			1  <a>Aethersnipe</a><br>&#10;			1  <a>Amrou Seekers</a><br>&#10;			1  <a>Avian Changeling</a><br>&#10;			2  <a>Cloudgoat Ranger</a><br>&#10;			1  <a>Errant Ephemeron</a><br>&#10;			1  <a>Kithkin Greatheart</a><br>&#10;			1  <a>Oona, Queen of the Fae</a><br>&#10;			2  <a>Plumeveil</a><br>&#10;			1  <a>Reveillark</a><br>&#10;			1  <a>Saltfield Recluse</a><br>&#10;			2  <a>Sanctum Gargoyle</a><br>&#10;			2  <a>Vedalken Dismisser</a><br>&#10;			1  <a>Veteran Armorer</a>&#10;&#10;			<hr>17 creatures<br>&#10;			 </td>&#10;			<td>1  <a>Bound in Silence</a><br>&#10;			1  <a>Cenn's Enlistment</a><br>&#10;			1  <a>Gleam of Resistance</a><br>&#10;			2  <a>Otherworldly Journey</a><br>&#10;			1  <a>Stir the Pride</a>&#10;			<hr>6 other spells<br>&#10;			 </td>&#10;			<td>&#10;			<div> </div>&#10;			</td>&#10;		</tr></tbody></table>
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&multiverseid=10100000&type=card)
-
- 
-
-Madison Jonas
-
-Grand Prix Las Vegas 2013
-
-[![View a sample hand of this deck](http://archive.wizards.com/magic/assets/decklist/handIcon.png)](https://web.archive.org/web/20131129000000/http://archive.wizards.com/magic/samplehand.asp?x=mtg/daily/eventcoverage/gpveg13/welcome&decknum=4)
-
-[![Download a .dek file for use in Magic Online](http://archive.wizards.com/magic/assets/decklist/dekdownload.png)](https://web.archive.org/web/20131129000000/http://archive.wizards.com/magic/mtgdailyeventcoveragegpveg13welcomex4.dek?x=mtg/daily/eventcoverage/gpveg13/welcome&decknum=4)
-
-<table><tbody><tr><td colspan="2">&#10;			<p>Main Deck</p>&#10;&#10;			<p>40 cards</p>&#10;			</td>&#10;			<td> </td>&#10;		</tr><tr><td>7  <a>Island</a><br>&#10;			7  <a>Mountain</a><br>&#10;			1  <a>Plains</a><br>&#10;			1  <a>Vivid Crag</a><br>&#10;			1  <a>Vivid Meadow</a>&#10;			<hr>17 lands<br><br>&#10;			1  <a>Aethersnipe</a><br>&#10;			2  <a>Errant Ephemeron</a><br>&#10;			1  <a>Grand Arbiter Augustin IV</a><br>&#10;			1  <a>Kiki-Jiki, Mirror Breaker</a><br>&#10;			1  <a>Mogg War Marshal</a><br>&#10;			1  <a>Pardic Dragon</a><br>&#10;			1  <a>Pestermite</a><br>&#10;			1  <a>Thundercloud Shaman</a><br>&#10;			1  <a>War-Spike Changeling</a>&#10;&#10;			<hr>10 creatures<br>&#10;			 </td>&#10;			<td>1  <a>Bound in Silence</a><br>&#10;			1  <a>Cenn's Enlistment</a><br>&#10;			1  <a>Electrolyze</a><br>&#10;			2  <a>Erratic Mutation</a><br>&#10;			1  <a>Fiery Fall</a><br>&#10;			1  <a>Glacial Ray</a><br>&#10;			1  <a>Logic Knot</a><br>&#10;			1  <a>Rift Bolt</a><br>&#10;			1  <a>Torrent of Stone</a><br>&#10;			1  <a>Traumatic Visions</a><br>&#10;			1  <a>Tribal Flames</a><br>&#10;			1  <a>Vedalken Shackles</a>&#10;			<hr>13 other spells<br>&#10;			 </td>&#10;			<td>&#10;			<div> </div>&#10;&#10;			<div> </div>&#10;			</td>&#10;		</tr></tbody></table>
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&multiverseid=10100000&type=card)
+<section class="archive-deck" data-deck>
+<h2>Lance Hartbarger</h2>
+<p class="archive-deck-subtitle">Grand Prix Las Vegas 2013</p>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (40)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>16 lands</h4>
+<ul>
+<li data-quantity="10"><span class="archive-deck-quantity">10</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Forest">Forest</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Mountain">Mountain</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Plains">Plains</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>14 creatures</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Durkwood+Baloth">Durkwood Baloth</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Eternal+Witness">Eternal Witness</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Giant+Dustwasp">Giant Dustwasp</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Kitchen+Finks">Kitchen Finks</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Pallid+Mycoderm">Pallid Mycoderm</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Penumbra+Spider">Penumbra Spider</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Ryusei%2C+the+Falling+Star">Ryusei, the Falling Star</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Sporesower+Thallid">Sporesower Thallid</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Sporoloth+Ancient">Sporoloth Ancient</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Thallid+Germinator">Thallid Germinator</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Thallid+Shell-Dweller">Thallid Shell-Dweller</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>10 other spells</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Blinding+Beam">Blinding Beam</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Kodama%27s+Reach">Kodama's Reach</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Moldervine+Cloak">Moldervine Cloak</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Rift+Bolt">Rift Bolt</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Rude+Awakening">Rude Awakening</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Search+for+Tomorrow">Search for Tomorrow</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Torrent+of+Stone">Torrent of Stone</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Tromp+the+Domains">Tromp the Domains</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+<p><a href="http://archive.wizards.com/magic/mtgdailyeventcoveragegpveg13welcomex1.dek?x=mtg/daily/eventcoverage/gpveg13/welcome&amp;decknum=1">Download Magic Online deck</a></p>
+</section>
 
  
 
-Steve Cahill
-
-Grand Prix Las Vegas 2013
-
-[![View a sample hand of this deck](http://archive.wizards.com/magic/assets/decklist/handIcon.png)](https://web.archive.org/web/20131129000000/http://archive.wizards.com/magic/samplehand.asp?x=mtg/daily/eventcoverage/gpveg13/welcome&decknum=5)
-
-[![Download a .dek file for use in Magic Online](http://archive.wizards.com/magic/assets/decklist/dekdownload.png)](https://web.archive.org/web/20131129000000/http://archive.wizards.com/magic/mtgdailyeventcoveragegpveg13welcomex5.dek?x=mtg/daily/eventcoverage/gpveg13/welcome&decknum=5)
-
-<table><tbody><tr><td colspan="2">&#10;			<p>Main Deck</p>&#10;&#10;			<p>40 cards</p>&#10;			</td>&#10;			<td> </td>&#10;		</tr><tr><td>1  <a>Academy Ruins</a><br>&#10;			7  <a>Island</a><br>&#10;			7  <a>Plains</a><br>&#10;			1  <a>Swamp</a>&#10;			<hr>16 lands<br><br>&#10;			1  <a>Arcbound Ravager</a><br>&#10;			2  <a>Arcbound Stinger</a><br>&#10;			1  <a>Arcbound Worker</a><br>&#10;			2  <a>Court Homunculus</a><br>&#10;			1  <a>Esperzoa</a><br>&#10;			3  <a>Etherium Sculptor</a><br>&#10;			1  <a>Faerie Mechanist</a><br>&#10;			3  <a>Frogmite</a><br>&#10;			1  <a>Myr Enforcer</a>&#10;&#10;			<hr>15 creatures<br>&#10;			 </td>&#10;			<td>2  <a>Aether Spellbomb</a><br>&#10;			1  <a>Blinding Beam</a><br>&#10;			1  <a>Engineered Explosives</a><br>&#10;			1  <a>Executioner's Capsule</a><br>&#10;			1  <a>Gleam of Resistance</a><br>&#10;			1  <a>Paradise Mantle</a><br>&#10;			1  <a>Test of Faith</a><br>&#10;			1  <a>Thirst for Knowledge</a>&#10;			<hr>9 other spells<br>&#10;			 </td>&#10;			<td>&#10;			<div> </div>&#10;			</td>&#10;		</tr></tbody></table>
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&multiverseid=10100000&type=card)
+<section class="archive-deck" data-deck>
+<h2>Neal Oliver</h2>
+<p class="archive-deck-subtitle">Grand Prix Las Vegas 2013</p>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (40)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>17 lands</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Blinkmoth+Nexus">Blinkmoth Nexus</a></li>
+<li data-quantity="8"><span class="archive-deck-quantity">8</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Island">Island</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Mountain">Mountain</a></li>
+<li data-quantity="6"><span class="archive-deck-quantity">6</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Plains">Plains</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Vivid+Meadow">Vivid Meadow</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>14 creatures</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Auriok+Salvagers">Auriok Salvagers</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Avian+Changeling">Avian Changeling</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Flickerwisp">Flickerwisp</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Glen+Elendra+Archmage">Glen Elendra Archmage</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Kitchen+Finks">Kitchen Finks</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Mothdust+Changeling">Mothdust Changeling</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Mulldrifter">Mulldrifter</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Pestermite">Pestermite</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Spellstutter+Sprite">Spellstutter Sprite</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>9 other spells</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Bonesplitter">Bonesplitter</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Bound+in+Silence">Bound in Silence</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Careful+Consideration">Careful Consideration</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Lightning+Helix">Lightning Helix</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Pyrite+Spellbomb">Pyrite Spellbomb</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Traumatic+Visions">Traumatic Visions</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+<p><a href="http://archive.wizards.com/magic/mtgdailyeventcoveragegpveg13welcomex2.dek?x=mtg/daily/eventcoverage/gpveg13/welcome&amp;decknum=2">Download Magic Online deck</a></p>
+</section>
 
  
 
-Justin Nguyen
-
-Grand Prix Las Vegas 2013
-
-[![View a sample hand of this deck](http://archive.wizards.com/magic/assets/decklist/handIcon.png)](https://web.archive.org/web/20131129000000/http://archive.wizards.com/magic/samplehand.asp?x=mtg/daily/eventcoverage/gpveg13/welcome&decknum=6)
-
-[![Download a .dek file for use in Magic Online](http://archive.wizards.com/magic/assets/decklist/dekdownload.png)](https://web.archive.org/web/20131129000000/http://archive.wizards.com/magic/mtgdailyeventcoveragegpveg13welcomex6.dek?x=mtg/daily/eventcoverage/gpveg13/welcome&decknum=6)
-
-<table><tbody><tr><td colspan="2">&#10;			<p>Main Deck</p>&#10;&#10;			<p>40 cards</p>&#10;			</td>&#10;			<td> </td>&#10;		</tr><tr><td>8  <a>Plains</a><br>&#10;			8  <a>Swamp</a><br>&#10;			1  <a>Vivid Marsh</a>&#10;			<hr>17 lands<br><br>&#10;			2  <a>Amrou Scout</a><br>&#10;			1  <a>Avian Changeling</a><br>&#10;			2  <a>Blightspeaker</a><br>&#10;			1  <a>Faerie Macabre</a><br>&#10;			1  <a>Hillcomber Giant</a><br>&#10;			1  <a>Kithkin Greatheart</a><br>&#10;			1  <a>Marsh Flitter</a><br>&#10;			2  <a>Rathi Trapper</a><br>&#10;			1  <a>Saltfield Recluse</a><br>&#10;			1  <a>Thieving Sprite</a><br>&#10;			1  <a>Tidehollow Sculler</a><br>&#10;			1  <a>Tombstalker</a><br>&#10;			1  <a>Veteran Armorer</a><br>&#10;			1  <a>Warren Pilferers</a>&#10;&#10;			<hr>17 creatures<br>&#10;			 </td>&#10;			<td>1  <a>Absorb Vis</a><br>&#10;			1  <a>Bound in Silence</a><br>&#10;			1  <a>Drag Down</a><br>&#10;			1  <a>Otherworldly Journey</a><br>&#10;			1  <a>Peppersmoke</a><br>&#10;			1  <a>Phthisis</a>&#10;			<hr>6 other spells<br>&#10;			 </td>&#10;			<td>&#10;			<div> </div>&#10;			</td>&#10;		</tr></tbody></table>
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&multiverseid=10100000&type=card)
+<section class="archive-deck" data-deck>
+<h2>Sean Collins</h2>
+<p class="archive-deck-subtitle">Grand Prix Las Vegas 2013</p>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (40)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>17 lands</h4>
+<ul>
+<li data-quantity="7"><span class="archive-deck-quantity">7</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Island">Island</a></li>
+<li data-quantity="10"><span class="archive-deck-quantity">10</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Plains">Plains</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>17 creatures</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Aethersnipe">Aethersnipe</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Amrou+Seekers">Amrou Seekers</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Avian+Changeling">Avian Changeling</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Cloudgoat+Ranger">Cloudgoat Ranger</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Errant+Ephemeron">Errant Ephemeron</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Kithkin+Greatheart">Kithkin Greatheart</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Oona%2C+Queen+of+the+Fae">Oona, Queen of the Fae</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Plumeveil">Plumeveil</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Reveillark">Reveillark</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Saltfield+Recluse">Saltfield Recluse</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Sanctum+Gargoyle">Sanctum Gargoyle</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Vedalken+Dismisser">Vedalken Dismisser</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Veteran+Armorer">Veteran Armorer</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>6 other spells</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Bound+in+Silence">Bound in Silence</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Cenn%27s+Enlistment">Cenn's Enlistment</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Gleam+of+Resistance">Gleam of Resistance</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Otherworldly+Journey">Otherworldly Journey</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Stir+the+Pride">Stir the Pride</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+<p><a href="http://archive.wizards.com/magic/mtgdailyeventcoveragegpveg13welcomex3.dek?x=mtg/daily/eventcoverage/gpveg13/welcome&amp;decknum=3">Download Magic Online deck</a></p>
+</section>
 
  
 
-Jeff Psyhos
-
-Grand Prix Las Vegas 2013
-
-[![View a sample hand of this deck](http://archive.wizards.com/magic/assets/decklist/handIcon.png)](https://web.archive.org/web/20131129000000/http://archive.wizards.com/magic/samplehand.asp?x=mtg/daily/eventcoverage/gpveg13/welcome&decknum=7)
-
-[![Download a .dek file for use in Magic Online](http://archive.wizards.com/magic/assets/decklist/dekdownload.png)](https://web.archive.org/web/20131129000000/http://archive.wizards.com/magic/mtgdailyeventcoveragegpveg13welcomex7.dek?x=mtg/daily/eventcoverage/gpveg13/welcome&decknum=7)
-
-<table><tbody><tr><td colspan="2">&#10;			<p>Main Deck</p>&#10;&#10;			<p>40 cards</p>&#10;			</td>&#10;			<td> </td>&#10;		</tr><tr><td>8  <a>Island</a><br>&#10;			8  <a>Swamp</a><br>&#10;			1  <a>Terramorphic Expanse</a>&#10;			<hr>17 lands<br><br>&#10;			1  <a>Aethersnipe</a><br>&#10;			1  <a>Epochrasite</a><br>&#10;			1  <a>Errant Ephemeron</a><br>&#10;			1  <a>Faerie Macabre</a><br>&#10;			1  <a>Kira, Great Glass-Spinner</a><br>&#10;			2  <a>Latchkey Faerie</a><br>&#10;			1  <a>Murderous Redcap</a><br>&#10;			1  <a>Rathi Trapper</a><br>&#10;			2  <a>Stinkweed Imp</a><br>&#10;			1  <a>Street Wraith</a><br>&#10;			1  <a>Thieving Sprite</a><br>&#10;			1  <a>Vedalken Dismisser</a><br>&#10;			1  <a>Warren Pilferers</a>&#10;&#10;			<hr>15 creatures<br>&#10;			 </td>&#10;			<td>1  <a>Death Cloud</a><br>&#10;			1  <a>Erratic Mutation</a><br>&#10;			1  <a>Horobi's Whisper</a><br>&#10;			1  <a>Logic Knot</a><br>&#10;			1  <a>Petals of Insight</a><br>&#10;			1  <a>Phthisis</a><br>&#10;			1  <a>Take Possession</a><br>&#10;			1  <a>Warren Weirding</a>&#10;			<hr>8 other spells<br>&#10;			 </td>&#10;			<td>&#10;			<div> </div>&#10;			</td>&#10;		</tr></tbody></table>
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&multiverseid=10100000&type=card)
+<section class="archive-deck" data-deck>
+<h2>Madison Jonas</h2>
+<p class="archive-deck-subtitle">Grand Prix Las Vegas 2013</p>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (40)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>17 lands</h4>
+<ul>
+<li data-quantity="7"><span class="archive-deck-quantity">7</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Island">Island</a></li>
+<li data-quantity="7"><span class="archive-deck-quantity">7</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Mountain">Mountain</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Plains">Plains</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Vivid+Crag">Vivid Crag</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Vivid+Meadow">Vivid Meadow</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>10 creatures</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Aethersnipe">Aethersnipe</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Errant+Ephemeron">Errant Ephemeron</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Grand+Arbiter+Augustin+IV">Grand Arbiter Augustin IV</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Kiki-Jiki%2C+Mirror+Breaker">Kiki-Jiki, Mirror Breaker</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Mogg+War+Marshal">Mogg War Marshal</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Pardic+Dragon">Pardic Dragon</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Pestermite">Pestermite</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Thundercloud+Shaman">Thundercloud Shaman</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=War-Spike+Changeling">War-Spike Changeling</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>13 other spells</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Bound+in+Silence">Bound in Silence</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Cenn%27s+Enlistment">Cenn's Enlistment</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Electrolyze">Electrolyze</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Erratic+Mutation">Erratic Mutation</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Fiery+Fall">Fiery Fall</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Glacial+Ray">Glacial Ray</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Logic+Knot">Logic Knot</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Rift+Bolt">Rift Bolt</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Torrent+of+Stone">Torrent of Stone</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Traumatic+Visions">Traumatic Visions</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Tribal+Flames">Tribal Flames</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Vedalken+Shackles">Vedalken Shackles</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+<p><a href="http://archive.wizards.com/magic/mtgdailyeventcoveragegpveg13welcomex4.dek?x=mtg/daily/eventcoverage/gpveg13/welcome&amp;decknum=4">Download Magic Online deck</a></p>
+</section>
 
  
 
-Dustin Ochoa
+<section class="archive-deck" data-deck>
+<h2>Steve Cahill</h2>
+<p class="archive-deck-subtitle">Grand Prix Las Vegas 2013</p>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (40)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>16 lands</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Academy+Ruins">Academy Ruins</a></li>
+<li data-quantity="7"><span class="archive-deck-quantity">7</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Island">Island</a></li>
+<li data-quantity="7"><span class="archive-deck-quantity">7</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Plains">Plains</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Swamp">Swamp</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>15 creatures</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Arcbound+Ravager">Arcbound Ravager</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Arcbound+Stinger">Arcbound Stinger</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Arcbound+Worker">Arcbound Worker</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Court+Homunculus">Court Homunculus</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Esperzoa">Esperzoa</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Etherium+Sculptor">Etherium Sculptor</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Faerie+Mechanist">Faerie Mechanist</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Frogmite">Frogmite</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Myr+Enforcer">Myr Enforcer</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>9 other spells</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Aether+Spellbomb">Aether Spellbomb</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Blinding+Beam">Blinding Beam</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Engineered+Explosives">Engineered Explosives</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Executioner%27s+Capsule">Executioner's Capsule</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Gleam+of+Resistance">Gleam of Resistance</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Paradise+Mantle">Paradise Mantle</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Test+of+Faith">Test of Faith</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Thirst+for+Knowledge">Thirst for Knowledge</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+<p><a href="http://archive.wizards.com/magic/mtgdailyeventcoveragegpveg13welcomex5.dek?x=mtg/daily/eventcoverage/gpveg13/welcome&amp;decknum=5">Download Magic Online deck</a></p>
+</section>
 
-Grand Prix Las Vegas 2013
+ 
 
-[![View a sample hand of this deck](http://archive.wizards.com/magic/assets/decklist/handIcon.png)](https://web.archive.org/web/20131129000000/http://archive.wizards.com/magic/samplehand.asp?x=mtg/daily/eventcoverage/gpveg13/welcome&decknum=8)
+<section class="archive-deck" data-deck>
+<h2>Justin Nguyen</h2>
+<p class="archive-deck-subtitle">Grand Prix Las Vegas 2013</p>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (40)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>17 lands</h4>
+<ul>
+<li data-quantity="8"><span class="archive-deck-quantity">8</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Plains">Plains</a></li>
+<li data-quantity="8"><span class="archive-deck-quantity">8</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Swamp">Swamp</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Vivid+Marsh">Vivid Marsh</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>17 creatures</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Amrou+Scout">Amrou Scout</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Avian+Changeling">Avian Changeling</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Blightspeaker">Blightspeaker</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Faerie+Macabre">Faerie Macabre</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Hillcomber+Giant">Hillcomber Giant</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Kithkin+Greatheart">Kithkin Greatheart</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Marsh+Flitter">Marsh Flitter</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Rathi+Trapper">Rathi Trapper</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Saltfield+Recluse">Saltfield Recluse</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Thieving+Sprite">Thieving Sprite</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Tidehollow+Sculler">Tidehollow Sculler</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Tombstalker">Tombstalker</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Veteran+Armorer">Veteran Armorer</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Warren+Pilferers">Warren Pilferers</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>6 other spells</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Absorb+Vis">Absorb Vis</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Bound+in+Silence">Bound in Silence</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Drag+Down">Drag Down</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Otherworldly+Journey">Otherworldly Journey</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Peppersmoke">Peppersmoke</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Phthisis">Phthisis</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+<p><a href="http://archive.wizards.com/magic/mtgdailyeventcoveragegpveg13welcomex6.dek?x=mtg/daily/eventcoverage/gpveg13/welcome&amp;decknum=6">Download Magic Online deck</a></p>
+</section>
 
-[![Download a .dek file for use in Magic Online](http://archive.wizards.com/magic/assets/decklist/dekdownload.png)](https://web.archive.org/web/20131129000000/http://archive.wizards.com/magic/mtgdailyeventcoveragegpveg13welcomex8.dek?x=mtg/daily/eventcoverage/gpveg13/welcome&decknum=8)
+ 
 
-<table><tbody><tr><td colspan="2">&#10;			<p>Main Deck</p>&#10;&#10;			<p>40 cards</p>&#10;			</td>&#10;			<td> </td>&#10;		</tr><tr><td>8  <a>Forest</a><br>&#10;			1  <a>Island</a><br>&#10;			5  <a>Mountain</a><br>&#10;			1  <a>Terramorphic Expanse</a><br>&#10;			1  <a>Vivid Crag</a><br>&#10;			1  <a>Vivid Grove</a>&#10;			<hr>17 lands<br><br>&#10;			3  <a>Citanul Woodreaders</a><br>&#10;			2  <a>Durkwood Baloth</a><br>&#10;			1  <a>Etched Oracle</a><br>&#10;			1  <a>Imperiosaur</a><br>&#10;			1  <a>Meloku the Clouded Mirror</a><br>&#10;			2  <a>Mogg War Marshal</a><br>&#10;			1  <a>Pardic Dragon</a><br>&#10;			1  <a>Penumbra Spider</a><br>&#10;			1  <a>Sporoloth Ancient</a>&#10;&#10;			<hr>13 creatures<br>&#10;			 </td>&#10;			<td>1  <a>Fiery Fall</a><br>&#10;			1  <a>Glacial Ray</a><br>&#10;			3  <a>Kodama's Reach</a><br>&#10;			1  <a>Moldervine Cloak</a><br>&#10;			1  <a>Molten Disaster</a><br>&#10;			1  <a>Petals of Insight</a><br>&#10;			1  <a>Pyrite Spellbomb</a><br>&#10;			1  <a>Torrent of Stone</a>&#10;			<hr>10 other spells<br>&#10;			 </td>&#10;			<td>&#10;			<div> </div>&#10;			</td>&#10;		</tr></tbody></table>
+<section class="archive-deck" data-deck>
+<h2>Jeff Psyhos</h2>
+<p class="archive-deck-subtitle">Grand Prix Las Vegas 2013</p>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (40)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>17 lands</h4>
+<ul>
+<li data-quantity="8"><span class="archive-deck-quantity">8</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Island">Island</a></li>
+<li data-quantity="8"><span class="archive-deck-quantity">8</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Swamp">Swamp</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Terramorphic+Expanse">Terramorphic Expanse</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>15 creatures</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Aethersnipe">Aethersnipe</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Epochrasite">Epochrasite</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Errant+Ephemeron">Errant Ephemeron</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Faerie+Macabre">Faerie Macabre</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Kira%2C+Great+Glass-Spinner">Kira, Great Glass-Spinner</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Latchkey+Faerie">Latchkey Faerie</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Murderous+Redcap">Murderous Redcap</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Rathi+Trapper">Rathi Trapper</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Stinkweed+Imp">Stinkweed Imp</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Street+Wraith">Street Wraith</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Thieving+Sprite">Thieving Sprite</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Vedalken+Dismisser">Vedalken Dismisser</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Warren+Pilferers">Warren Pilferers</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>8 other spells</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Death+Cloud">Death Cloud</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Erratic+Mutation">Erratic Mutation</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Horobi%27s+Whisper">Horobi's Whisper</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Logic+Knot">Logic Knot</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Petals+of+Insight">Petals of Insight</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Phthisis">Phthisis</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Take+Possession">Take Possession</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Warren+Weirding">Warren Weirding</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+<p><a href="http://archive.wizards.com/magic/mtgdailyeventcoveragegpveg13welcomex7.dek?x=mtg/daily/eventcoverage/gpveg13/welcome&amp;decknum=7">Download Magic Online deck</a></p>
+</section>
 
-![](http://gatherer.wizards.com/Handlers/Image.ashx?size=small&multiverseid=10100000&type=card)
+ 
+
+<section class="archive-deck" data-deck>
+<h2>Dustin Ochoa</h2>
+<p class="archive-deck-subtitle">Grand Prix Las Vegas 2013</p>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (40)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>17 lands</h4>
+<ul>
+<li data-quantity="8"><span class="archive-deck-quantity">8</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Forest">Forest</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Island">Island</a></li>
+<li data-quantity="5"><span class="archive-deck-quantity">5</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Mountain">Mountain</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Terramorphic+Expanse">Terramorphic Expanse</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Vivid+Crag">Vivid Crag</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Vivid+Grove">Vivid Grove</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>13 creatures</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Citanul+Woodreaders">Citanul Woodreaders</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Durkwood+Baloth">Durkwood Baloth</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Etched+Oracle">Etched Oracle</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Imperiosaur">Imperiosaur</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Meloku+the+Clouded+Mirror">Meloku the Clouded Mirror</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Mogg+War+Marshal">Mogg War Marshal</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Pardic+Dragon">Pardic Dragon</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Penumbra+Spider">Penumbra Spider</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Sporoloth+Ancient">Sporoloth Ancient</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>10 other spells</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Fiery+Fall">Fiery Fall</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Glacial+Ray">Glacial Ray</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Kodama%27s+Reach">Kodama's Reach</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Moldervine+Cloak">Moldervine Cloak</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Molten+Disaster">Molten Disaster</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Petals+of+Insight">Petals of Insight</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Pyrite+Spellbomb">Pyrite Spellbomb</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Torrent+of+Stone">Torrent of Stone</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+<p><a href="http://archive.wizards.com/magic/mtgdailyeventcoveragegpveg13welcomex8.dek?x=mtg/daily/eventcoverage/gpveg13/welcome&amp;decknum=8">Download Magic Online deck</a></p>
+</section>
 
  
 

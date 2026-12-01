@@ -154,101 +154,51 @@ The better way to use these legends is to take advantage of the obvious: run fou
 
 Sixty-card decks also lets you use four copies of other Kobolds!
 
-#### You Keep Your Squirrels!
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (28)
-
-4 [Crimson Kobolds](https://web.archive.org/web/20130730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrimson%5D+%5BKobolds%5D) 4 [Crookshank Kobolds](https://web.archive.org/web/20130730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrookshank%5D+%5BKobolds%5D) 4 [Kobold Overlord](https://web.archive.org/web/20130730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKobold%5D+%5BOverlord%5D) 4 [Prossh, Skyraider of Kher](https://web.archive.org/web/20130730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BProssh,%5D+%5BSkyraider%5D+%5Bof%5D+%5BKher%5D) 4 [Kobold Taskmaster](https://web.archive.org/web/20130730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKobold%5D+%5BTaskmaster%5D) 4 [Kobolds of Kher Keep](https://web.archive.org/web/20130730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKobolds%5D+%5Bof%5D+%5BKher%5D+%5BKeep%5D) 4 [Rohgahh of Kher Keep](https://web.archive.org/web/20130730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRohgahh%5D+%5Bof%5D+%5BKher%5D+%5BKeep%5D) 
-
-##### Artifact (4)
-
-2 [Door of Destinies](https://web.archive.org/web/20130730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDoor%5D+%5Bof%5D+%5BDestinies%5D) 2 [Gauntlet of Might](https://web.archive.org/web/20130730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGauntlet%5D+%5Bof%5D+%5BMight%5D) 
-
-##### Enchantment (4)
-
-4 [Beastmaster Ascension](https://web.archive.org/web/20130730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBeastmaster%5D+%5BAscension%5D) 
-
-##### Land (24)
-
-4 [Badlands](https://web.archive.org/web/20130730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBadlands%5D) 4 [Tundra](https://web.archive.org/web/20130730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTundra%5D) 4 [Stomping Ground](https://web.archive.org/web/20130730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStomping%5D+%5BGround%5D) 2 [Kher Keep](https://web.archive.org/web/20130730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKher%5D+%5BKeep%5D) 10 [Mountain](https://web.archive.org/web/20130730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 
-
-60 Cards 
-
-##### Red (8)
-
-4 [Kobold Overlord](https://web.archive.org/web/20130730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKobold%5D+%5BOverlord%5D) 4 [Kobold Taskmaster](https://web.archive.org/web/20130730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKobold%5D+%5BTaskmaster%5D) 
-
-##### Green (4)
-
-4 [Beastmaster Ascension](https://web.archive.org/web/20130730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBeastmaster%5D+%5BAscension%5D) 
-
-##### Multi colored (8)
-
-4 [Prossh, Skyraider of Kher](https://web.archive.org/web/20130730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BProssh,%5D+%5BSkyraider%5D+%5Bof%5D+%5BKher%5D) 4 [Rohgahh of Kher Keep](https://web.archive.org/web/20130730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRohgahh%5D+%5Bof%5D+%5BKher%5D+%5BKeep%5D) 
-
-##### Colorless (40)
-
-4 [Badlands](https://web.archive.org/web/20130730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBadlands%5D) 4 [Tundra](https://web.archive.org/web/20130730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTundra%5D) 4 [Stomping Ground](https://web.archive.org/web/20130730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStomping%5D+%5BGround%5D) 2 [Kher Keep](https://web.archive.org/web/20130730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKher%5D+%5BKeep%5D) 10 [Mountain](https://web.archive.org/web/20130730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 4 [Crimson Kobolds](https://web.archive.org/web/20130730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrimson%5D+%5BKobolds%5D) 4 [Crookshank Kobolds](https://web.archive.org/web/20130730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrookshank%5D+%5BKobolds%5D) 4 [Kobolds of Kher Keep](https://web.archive.org/web/20130730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKobolds%5D+%5Bof%5D+%5BKher%5D+%5BKeep%5D) 2 [Door of Destinies](https://web.archive.org/web/20130730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDoor%5D+%5Bof%5D+%5BDestinies%5D) 2 [Gauntlet of Might](https://web.archive.org/web/20130730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGauntlet%5D+%5Bof%5D+%5BMight%5D) 
-
-60 Cards 
-
-##### 2 (8)
-
-4 [Kobold Overlord](https://web.archive.org/web/20130730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKobold%5D+%5BOverlord%5D) 4 [Kobold Taskmaster](https://web.archive.org/web/20130730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKobold%5D+%5BTaskmaster%5D) 
-
-##### 3 (4)
-
-4 [Beastmaster Ascension](https://web.archive.org/web/20130730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBeastmaster%5D+%5BAscension%5D) 
-
-##### 4 (4)
-
-2 [Door of Destinies](https://web.archive.org/web/20130730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDoor%5D+%5Bof%5D+%5BDestinies%5D) 2 [Gauntlet of Might](https://web.archive.org/web/20130730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGauntlet%5D+%5Bof%5D+%5BMight%5D) 
-
-##### 6 (8)
-
-4 [Prossh, Skyraider of Kher](https://web.archive.org/web/20130730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BProssh,%5D+%5BSkyraider%5D+%5Bof%5D+%5BKher%5D) 4 [Rohgahh of Kher Keep](https://web.archive.org/web/20130730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRohgahh%5D+%5Bof%5D+%5BKher%5D+%5BKeep%5D) 
-
-24 Cards 
-
-##### Common (26)
-
-10 [Mountain](https://web.archive.org/web/20130730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 4 [Crimson Kobolds](https://web.archive.org/web/20130730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrimson%5D+%5BKobolds%5D) 4 [Crookshank Kobolds](https://web.archive.org/web/20130730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrookshank%5D+%5BKobolds%5D) 4 [Kobold Taskmaster](https://web.archive.org/web/20130730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKobold%5D+%5BTaskmaster%5D) 4 [Kobolds of Kher Keep](https://web.archive.org/web/20130730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKobolds%5D+%5Bof%5D+%5BKher%5D+%5BKeep%5D) 
-
-##### Uncommon (4)
-
-4 [Kobold Overlord](https://web.archive.org/web/20130730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKobold%5D+%5BOverlord%5D) 
-
-##### Rare (26)
-
-4 [Badlands](https://web.archive.org/web/20130730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBadlands%5D) 4 [Tundra](https://web.archive.org/web/20130730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTundra%5D) 4 [Stomping Ground](https://web.archive.org/web/20130730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStomping%5D+%5BGround%5D) 2 [Kher Keep](https://web.archive.org/web/20130730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKher%5D+%5BKeep%5D) 4 [Rohgahh of Kher Keep](https://web.archive.org/web/20130730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRohgahh%5D+%5Bof%5D+%5BKher%5D+%5BKeep%5D) 4 [Beastmaster Ascension](https://web.archive.org/web/20130730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBeastmaster%5D+%5BAscension%5D) 2 [Door of Destinies](https://web.archive.org/web/20130730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDoor%5D+%5Bof%5D+%5BDestinies%5D) 2 [Gauntlet of Might](https://web.archive.org/web/20130730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGauntlet%5D+%5Bof%5D+%5BMight%5D) 
-
-##### Mythic (4)
-
-4 [Prossh, Skyraider of Kher](https://web.archive.org/web/20130730000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BProssh,%5D+%5BSkyraider%5D+%5Bof%5D+%5BKher%5D) 
-
-60 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Badlands)
-
-[Deal Another Hand](https://web.archive.org/web/20130730000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Tundra)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Prossh%2C+Skyraider+of+Kher)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Kobold+Overlord)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Rohgahh+of+Kher+Keep)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Gauntlet+of+Might)
-
-a:15:{i:0;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Badlands";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";}i:1;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Tundra";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";}i:2;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Stomping Ground";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";}i:3;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Kher Keep";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"2";}i:4;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Mountain";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"10";}i:5;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Crimson Kobolds";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:6;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Crookshank Kobolds";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:7;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Kobold Overlord";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:8;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:25:"Prossh, Skyraider of Kher";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:9;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Kobold Taskmaster";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:10;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Kobolds of Kher Keep";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:11;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Rohgahh of Kher Keep";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";}i:12;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:21:"Beastmaster Ascension";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"4";}i:13;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Door of Destinies";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"2";}i:14;O:8:"stdClass":3:{s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Gauntlet of Might";s:22:"field\_card\_image\_front";a:0:{}}s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"2";}} 
+<section class="archive-deck" data-deck id="you_keep_your_squirrels">
+<h2>You Keep Your Squirrels!</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (28)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrimson%5D+%5BKobolds%5D">Crimson Kobolds</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrookshank%5D+%5BKobolds%5D">Crookshank Kobolds</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKobold%5D+%5BOverlord%5D">Kobold Overlord</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BProssh,%5D+%5BSkyraider%5D+%5Bof%5D+%5BKher%5D">Prossh, Skyraider of Kher</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKobold%5D+%5BTaskmaster%5D">Kobold Taskmaster</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKobolds%5D+%5Bof%5D+%5BKher%5D+%5BKeep%5D">Kobolds of Kher Keep</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRohgahh%5D+%5Bof%5D+%5BKher%5D+%5BKeep%5D">Rohgahh of Kher Keep</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (4)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDoor%5D+%5Bof%5D+%5BDestinies%5D">Door of Destinies</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGauntlet%5D+%5Bof%5D+%5BMight%5D">Gauntlet of Might</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBeastmaster%5D+%5BAscension%5D">Beastmaster Ascension</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (24)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBadlands%5D">Badlands</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTundra%5D">Tundra</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStomping%5D+%5BGround%5D">Stomping Ground</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKher%5D+%5BKeep%5D">Kher Keep</a></li>
+<li data-quantity="10"><span class="archive-deck-quantity">10</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D">Mountain</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
  
 

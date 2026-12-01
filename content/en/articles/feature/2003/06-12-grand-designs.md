@@ -87,105 +87,61 @@ That was fun. I normally don't have the “making of” stories that Mark R. and
 
 Another nifty top-down card to add in is [Frozen Solid](https://web.archive.org/web/20030612000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Frozen+Solid). The concept: the enchanted creature is (guess what) frozen solid—it can't move, and if it's hit, it shatters like Robert Patrick in *T2*. Making a creature nice and fragile seems to go well with the Sharpshooter. One more top-down *Scourge* card fits in with both the Sharpshooter and [Frozen Solid](https://web.archive.org/web/20030612000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Frozen+Solid), and that's [Extra Arms](https://web.archive.org/web/20030612000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Extra+Arms). The concept: well, take a guess. Put it together with some other creatures just begging to be [Morphling](https://web.archive.org/web/20030612000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Morphling)-ized, and we've got a deck.
 
-#### We Are Supermen
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (20)
-
-1 [Arcanis the Omnipotent](https://web.archive.org/web/20030612000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArcanis%5D+%5Bthe%5D+%5BOmnipotent%5D) 1 [Bomb Squad](https://web.archive.org/web/20030612000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBomb%5D+%5BSquad%5D) 1 [Cephalid Broker](https://web.archive.org/web/20030612000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCephalid%5D+%5BBroker%5D) 1 [Disruptive Pitmage](https://web.archive.org/web/20030612000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDisruptive%5D+%5BPitmage%5D) 1 [Dwarven Driller](https://web.archive.org/web/20030612000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDwarven%5D+%5BDriller%5D) 4 [Goblin Brigand](https://web.archive.org/web/20030612000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BBrigand%5D) 2 [Goblin Goon](https://web.archive.org/web/20030612000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BGoon%5D) 4 [Goblin Sharpshooter](https://web.archive.org/web/20030612000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BSharpshooter%5D) 2 [Goblin Sledder](https://web.archive.org/web/20030612000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BSledder%5D) 1 [Kamahl, Pit Fighter](https://web.archive.org/web/20030612000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKamahl,%5D+%5BPit%5D+%5BFighter%5D) 2 [Siege-Gang Commander](https://web.archive.org/web/20030612000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSiege-Gang%5D+%5BCommander%5D) 
-
-##### Sorcery (2)
-
-2 [Sleight of Hand](https://web.archive.org/web/20030612000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSleight%5D+%5Bof%5D+%5BHand%5D) 
-
-##### Instant (4)
-
-4 [Shock](https://web.archive.org/web/20030612000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShock%5D) 
-
-##### Enchantment (10)
-
-2 [Extra Arms](https://web.archive.org/web/20030612000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BExtra%5D+%5BArms%5D) 4 [Frozen Solid](https://web.archive.org/web/20030612000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFrozen%5D+%5BSolid%5D) 4 [Pemmin's Aura](https://web.archive.org/web/20030612000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPemmin%5D+%5BAura%5D) 
-
-##### Land (24)
-
-10 [Island](https://web.archive.org/web/20030612000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 10 [Mountain](https://web.archive.org/web/20030612000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 2 [Forgotten Cave](https://web.archive.org/web/20030612000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForgotten%5D+%5BCave%5D) 2 [Lonely Sandbar](https://web.archive.org/web/20030612000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLonely%5D+%5BSandbar%5D) 
-
-60 Cards 
-
-##### Blue (13)
-
-1 [Arcanis the Omnipotent](https://web.archive.org/web/20030612000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArcanis%5D+%5Bthe%5D+%5BOmnipotent%5D) 1 [Cephalid Broker](https://web.archive.org/web/20030612000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCephalid%5D+%5BBroker%5D) 1 [Disruptive Pitmage](https://web.archive.org/web/20030612000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDisruptive%5D+%5BPitmage%5D) 4 [Frozen Solid](https://web.archive.org/web/20030612000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFrozen%5D+%5BSolid%5D) 4 [Pemmin's Aura](https://web.archive.org/web/20030612000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPemmin%5D+%5BAura%5D) 2 [Sleight of Hand](https://web.archive.org/web/20030612000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSleight%5D+%5Bof%5D+%5BHand%5D) 
-
-##### Red (23)
-
-1 [Bomb Squad](https://web.archive.org/web/20030612000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBomb%5D+%5BSquad%5D) 1 [Dwarven Driller](https://web.archive.org/web/20030612000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDwarven%5D+%5BDriller%5D) 4 [Goblin Brigand](https://web.archive.org/web/20030612000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BBrigand%5D) 2 [Goblin Goon](https://web.archive.org/web/20030612000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BGoon%5D) 4 [Goblin Sharpshooter](https://web.archive.org/web/20030612000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BSharpshooter%5D) 2 [Goblin Sledder](https://web.archive.org/web/20030612000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BSledder%5D) 1 [Kamahl, Pit Fighter](https://web.archive.org/web/20030612000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKamahl,%5D+%5BPit%5D+%5BFighter%5D) 2 [Siege-Gang Commander](https://web.archive.org/web/20030612000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSiege-Gang%5D+%5BCommander%5D) 2 [Extra Arms](https://web.archive.org/web/20030612000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BExtra%5D+%5BArms%5D) 4 [Shock](https://web.archive.org/web/20030612000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShock%5D) 
-
-##### Colorless (24)
-
-10 [Island](https://web.archive.org/web/20030612000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 10 [Mountain](https://web.archive.org/web/20030612000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 2 [Forgotten Cave](https://web.archive.org/web/20030612000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForgotten%5D+%5BCave%5D) 2 [Lonely Sandbar](https://web.archive.org/web/20030612000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLonely%5D+%5BSandbar%5D) 
-
-60 Cards 
-
-##### 1 (8)
-
-2 [Goblin Sledder](https://web.archive.org/web/20030612000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BSledder%5D) 2 [Sleight of Hand](https://web.archive.org/web/20030612000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSleight%5D+%5Bof%5D+%5BHand%5D) 4 [Shock](https://web.archive.org/web/20030612000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShock%5D) 
-
-##### 2 (4)
-
-4 [Goblin Brigand](https://web.archive.org/web/20030612000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BBrigand%5D) 
-
-##### 3 (13)
-
-1 [Disruptive Pitmage](https://web.archive.org/web/20030612000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDisruptive%5D+%5BPitmage%5D) 4 [Goblin Sharpshooter](https://web.archive.org/web/20030612000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BSharpshooter%5D) 4 [Frozen Solid](https://web.archive.org/web/20030612000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFrozen%5D+%5BSolid%5D) 4 [Pemmin's Aura](https://web.archive.org/web/20030612000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPemmin%5D+%5BAura%5D) 
-
-##### 4 (5)
-
-1 [Bomb Squad](https://web.archive.org/web/20030612000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBomb%5D+%5BSquad%5D) 1 [Cephalid Broker](https://web.archive.org/web/20030612000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCephalid%5D+%5BBroker%5D) 1 [Dwarven Driller](https://web.archive.org/web/20030612000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDwarven%5D+%5BDriller%5D) 2 [Goblin Goon](https://web.archive.org/web/20030612000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BGoon%5D) 
-
-##### 5 (4)
-
-2 [Siege-Gang Commander](https://web.archive.org/web/20030612000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSiege-Gang%5D+%5BCommander%5D) 2 [Extra Arms](https://web.archive.org/web/20030612000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BExtra%5D+%5BArms%5D) 
-
-##### 6 (2)
-
-1 [Arcanis the Omnipotent](https://web.archive.org/web/20030612000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArcanis%5D+%5Bthe%5D+%5BOmnipotent%5D) 1 [Kamahl, Pit Fighter](https://web.archive.org/web/20030612000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKamahl,%5D+%5BPit%5D+%5BFighter%5D) 
-
-36 Cards 
-
-##### Common (35)
-
-10 [Island](https://web.archive.org/web/20030612000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 10 [Mountain](https://web.archive.org/web/20030612000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 2 [Forgotten Cave](https://web.archive.org/web/20030612000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForgotten%5D+%5BCave%5D) 1 [Disruptive Pitmage](https://web.archive.org/web/20030612000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDisruptive%5D+%5BPitmage%5D) 4 [Goblin Brigand](https://web.archive.org/web/20030612000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BBrigand%5D) 2 [Goblin Sledder](https://web.archive.org/web/20030612000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BSledder%5D) 4 [Frozen Solid](https://web.archive.org/web/20030612000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFrozen%5D+%5BSolid%5D) 2 [Sleight of Hand](https://web.archive.org/web/20030612000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSleight%5D+%5Bof%5D+%5BHand%5D) 
-
-##### Uncommon (14)
-
-2 [Lonely Sandbar](https://web.archive.org/web/20030612000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLonely%5D+%5BSandbar%5D) 1 [Cephalid Broker](https://web.archive.org/web/20030612000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCephalid%5D+%5BBroker%5D) 1 [Dwarven Driller](https://web.archive.org/web/20030612000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDwarven%5D+%5BDriller%5D) 2 [Extra Arms](https://web.archive.org/web/20030612000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BExtra%5D+%5BArms%5D) 4 [Pemmin's Aura](https://web.archive.org/web/20030612000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPemmin%5D+%5BAura%5D) 4 [Shock](https://web.archive.org/web/20030612000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShock%5D) 
-
-##### Rare (11)
-
-1 [Arcanis the Omnipotent](https://web.archive.org/web/20030612000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArcanis%5D+%5Bthe%5D+%5BOmnipotent%5D) 1 [Bomb Squad](https://web.archive.org/web/20030612000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBomb%5D+%5BSquad%5D) 2 [Goblin Goon](https://web.archive.org/web/20030612000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BGoon%5D) 4 [Goblin Sharpshooter](https://web.archive.org/web/20030612000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BSharpshooter%5D) 1 [Kamahl, Pit Fighter](https://web.archive.org/web/20030612000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKamahl,%5D+%5BPit%5D+%5BFighter%5D) 2 [Siege-Gang Commander](https://web.archive.org/web/20030612000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSiege-Gang%5D+%5BCommander%5D) 
-
-60 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-
-[Deal Another Hand](https://web.archive.org/web/20030612000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Frozen+Solid)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Dwarven+Driller)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Cephalid+Broker)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Goblin+Sledder)
-
-a:20:{i:0;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"10";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Island";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"10";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Mountain";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Forgotten Cave";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Lonely Sandbar";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:22:"Arcanis the Omnipotent";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Bomb Squad";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Cephalid Broker";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Disruptive Pitmage";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Dwarven Driller";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Goblin Brigand";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Goblin Goon";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Goblin Sharpshooter";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Goblin Sledder";s:22:"field\_card\_image\_front";a:0:{}}}i:13;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Kamahl, Pit Fighter";s:22:"field\_card\_image\_front";a:0:{}}}i:14;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Siege-Gang Commander";s:22:"field\_card\_image\_front";a:0:{}}}i:15;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Extra Arms";s:22:"field\_card\_image\_front";a:0:{}}}i:16;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Frozen Solid";s:22:"field\_card\_image\_front";a:0:{}}}i:17;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Pemmin's Aura";s:22:"field\_card\_image\_front";a:0:{}}}i:18;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Sleight of Hand";s:22:"field\_card\_image\_front";a:0:{}}}i:19;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:5:"Shock";s:22:"field\_card\_image\_front";a:0:{}}}} 
+<section class="archive-deck" data-deck id="we_are_supermen">
+<h2>We Are Supermen</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (20)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArcanis%5D+%5Bthe%5D+%5BOmnipotent%5D">Arcanis the Omnipotent</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBomb%5D+%5BSquad%5D">Bomb Squad</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCephalid%5D+%5BBroker%5D">Cephalid Broker</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDisruptive%5D+%5BPitmage%5D">Disruptive Pitmage</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDwarven%5D+%5BDriller%5D">Dwarven Driller</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BBrigand%5D">Goblin Brigand</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BGoon%5D">Goblin Goon</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BSharpshooter%5D">Goblin Sharpshooter</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoblin%5D+%5BSledder%5D">Goblin Sledder</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKamahl,%5D+%5BPit%5D+%5BFighter%5D">Kamahl, Pit Fighter</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSiege-Gang%5D+%5BCommander%5D">Siege-Gang Commander</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (2)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSleight%5D+%5Bof%5D+%5BHand%5D">Sleight of Hand</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShock%5D">Shock</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (10)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BExtra%5D+%5BArms%5D">Extra Arms</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFrozen%5D+%5BSolid%5D">Frozen Solid</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPemmin%5D+%5BAura%5D">Pemmin's Aura</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (24)</h4>
+<ul>
+<li data-quantity="10"><span class="archive-deck-quantity">10</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D">Island</a></li>
+<li data-quantity="10"><span class="archive-deck-quantity">10</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D">Mountain</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForgotten%5D+%5BCave%5D">Forgotten Cave</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLonely%5D+%5BSandbar%5D">Lonely Sandbar</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 ### Urza's Dentistry
 
@@ -201,117 +157,71 @@ The third step is to whittle the card pool down to just the best cards. Keep the
 
 The first deck was a blue-black construction that focused on [Psychatog](https://web.archive.org/web/20030612000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Psychatog). I didn't automatically resort to our toothy little friend, but it just fit so perfectly with a deck that had a lot of cheap instants and sorceries to fill the graveyard. It also goes particularly well with [Ensnaring Bridge](https://web.archive.org/web/20030612000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ensnaring+Bridge). (Bridge! Get it? Ah, ask your parents.) 
 
-#### Tooth Decay
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (14)
-
-2 [Cephalid Retainer](https://web.archive.org/web/20030612000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCephalid%5D+%5BRetainer%5D) 2 [Childhood Horror](https://web.archive.org/web/20030612000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChildhood%5D+%5BHorror%5D) 1 [Grinning Demon](https://web.archive.org/web/20030612000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrinning%5D+%5BDemon%5D) 1 [Mirror Wall](https://web.archive.org/web/20030612000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMirror%5D+%5BWall%5D) 2 [Painbringer](https://web.archive.org/web/20030612000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPainbringer%5D) 3 [Psychatog](https://web.archive.org/web/20030612000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPsychatog%5D) 2 [Razortooth Rats](https://web.archive.org/web/20030612000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRazortooth%5D+%5BRats%5D) 1 [Wormfang Drake](https://web.archive.org/web/20030612000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWormfang%5D+%5BDrake%5D) 
-
-##### Sorcery (9)
-
-2 [Careful Study](https://web.archive.org/web/20030612000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCareful%5D+%5BStudy%5D) 1 [Decree of Pain](https://web.archive.org/web/20030612000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDecree%5D+%5Bof%5D+%5BPain%5D) 1 [Extract](https://web.archive.org/web/20030612000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BExtract%5D) 1 [Head Games](https://web.archive.org/web/20030612000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHead%5D+%5BGames%5D) 2 [Innocent Blood](https://web.archive.org/web/20030612000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInnocent%5D+%5BBlood%5D) 1 [Skulltap](https://web.archive.org/web/20030612000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkulltap%5D) 1 [Unhinge](https://web.archive.org/web/20030612000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUnhinge%5D) 
-
-##### Instant (7)
-
-1 [Divert](https://web.archive.org/web/20030612000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDivert%5D) 2 [Peek](https://web.archive.org/web/20030612000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPeek%5D) 2 [Toxic Stench](https://web.archive.org/web/20030612000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BToxic%5D+%5BStench%5D) 2 [Words of Wisdom](https://web.archive.org/web/20030612000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWords%5D+%5Bof%5D+%5BWisdom%5D) 
-
-##### Artifact (3)
-
-2 [Ensnaring Bridge](https://web.archive.org/web/20030612000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEnsnaring%5D+%5BBridge%5D) 1 [Throne of Bone](https://web.archive.org/web/20030612000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThrone%5D+%5Bof%5D+%5BBone%5D) 
-
-##### Enchantment (3)
-
-2 [Crown of Suspicion](https://web.archive.org/web/20030612000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrown%5D+%5Bof%5D+%5BSuspicion%5D) 1 [Mistform Mask](https://web.archive.org/web/20030612000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMistform%5D+%5BMask%5D) 
-
-##### Land (24)
-
-12 [Island](https://web.archive.org/web/20030612000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 12 [Swamp](https://web.archive.org/web/20030612000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 
-
-60 Cards 
-
-##### Blue (13)
-
-2 [Cephalid Retainer](https://web.archive.org/web/20030612000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCephalid%5D+%5BRetainer%5D) 1 [Mirror Wall](https://web.archive.org/web/20030612000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMirror%5D+%5BWall%5D) 1 [Wormfang Drake](https://web.archive.org/web/20030612000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWormfang%5D+%5BDrake%5D) 2 [Careful Study](https://web.archive.org/web/20030612000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCareful%5D+%5BStudy%5D) 1 [Divert](https://web.archive.org/web/20030612000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDivert%5D) 1 [Extract](https://web.archive.org/web/20030612000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BExtract%5D) 1 [Mistform Mask](https://web.archive.org/web/20030612000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMistform%5D+%5BMask%5D) 2 [Peek](https://web.archive.org/web/20030612000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPeek%5D) 2 [Words of Wisdom](https://web.archive.org/web/20030612000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWords%5D+%5Bof%5D+%5BWisdom%5D) 
-
-##### Black (17)
-
-2 [Childhood Horror](https://web.archive.org/web/20030612000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChildhood%5D+%5BHorror%5D) 1 [Grinning Demon](https://web.archive.org/web/20030612000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrinning%5D+%5BDemon%5D) 2 [Painbringer](https://web.archive.org/web/20030612000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPainbringer%5D) 2 [Razortooth Rats](https://web.archive.org/web/20030612000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRazortooth%5D+%5BRats%5D) 2 [Crown of Suspicion](https://web.archive.org/web/20030612000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrown%5D+%5Bof%5D+%5BSuspicion%5D) 1 [Decree of Pain](https://web.archive.org/web/20030612000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDecree%5D+%5Bof%5D+%5BPain%5D) 1 [Head Games](https://web.archive.org/web/20030612000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHead%5D+%5BGames%5D) 2 [Innocent Blood](https://web.archive.org/web/20030612000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInnocent%5D+%5BBlood%5D) 1 [Skulltap](https://web.archive.org/web/20030612000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkulltap%5D) 2 [Toxic Stench](https://web.archive.org/web/20030612000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BToxic%5D+%5BStench%5D) 1 [Unhinge](https://web.archive.org/web/20030612000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUnhinge%5D) 
-
-##### Multi colored (3)
-
-3 [Psychatog](https://web.archive.org/web/20030612000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPsychatog%5D) 
-
-##### Colorless (27)
-
-12 [Island](https://web.archive.org/web/20030612000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 12 [Swamp](https://web.archive.org/web/20030612000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 2 [Ensnaring Bridge](https://web.archive.org/web/20030612000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEnsnaring%5D+%5BBridge%5D) 1 [Throne of Bone](https://web.archive.org/web/20030612000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThrone%5D+%5Bof%5D+%5BBone%5D) 
-
-60 Cards 
-
-##### 1 (9)
-
-2 [Careful Study](https://web.archive.org/web/20030612000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCareful%5D+%5BStudy%5D) 1 [Divert](https://web.archive.org/web/20030612000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDivert%5D) 1 [Extract](https://web.archive.org/web/20030612000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BExtract%5D) 2 [Innocent Blood](https://web.archive.org/web/20030612000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInnocent%5D+%5BBlood%5D) 2 [Peek](https://web.archive.org/web/20030612000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPeek%5D) 1 [Throne of Bone](https://web.archive.org/web/20030612000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThrone%5D+%5Bof%5D+%5BBone%5D) 
-
-##### 2 (8)
-
-2 [Crown of Suspicion](https://web.archive.org/web/20030612000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrown%5D+%5Bof%5D+%5BSuspicion%5D) 1 [Mistform Mask](https://web.archive.org/web/20030612000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMistform%5D+%5BMask%5D) 1 [Skulltap](https://web.archive.org/web/20030612000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkulltap%5D) 2 [Toxic Stench](https://web.archive.org/web/20030612000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BToxic%5D+%5BStench%5D) 2 [Words of Wisdom](https://web.archive.org/web/20030612000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWords%5D+%5Bof%5D+%5BWisdom%5D) 
-
-##### 3 (9)
-
-3 [Psychatog](https://web.archive.org/web/20030612000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPsychatog%5D) 2 [Razortooth Rats](https://web.archive.org/web/20030612000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRazortooth%5D+%5BRats%5D) 1 [Wormfang Drake](https://web.archive.org/web/20030612000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWormfang%5D+%5BDrake%5D) 2 [Ensnaring Bridge](https://web.archive.org/web/20030612000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEnsnaring%5D+%5BBridge%5D) 1 [Unhinge](https://web.archive.org/web/20030612000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUnhinge%5D) 
-
-##### 4 (8)
-
-2 [Cephalid Retainer](https://web.archive.org/web/20030612000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCephalid%5D+%5BRetainer%5D) 2 [Childhood Horror](https://web.archive.org/web/20030612000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChildhood%5D+%5BHorror%5D) 1 [Grinning Demon](https://web.archive.org/web/20030612000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrinning%5D+%5BDemon%5D) 1 [Mirror Wall](https://web.archive.org/web/20030612000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMirror%5D+%5BWall%5D) 2 [Painbringer](https://web.archive.org/web/20030612000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPainbringer%5D) 
-
-##### 5 (1)
-
-1 [Head Games](https://web.archive.org/web/20030612000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHead%5D+%5BGames%5D) 
-
-##### 8 (1)
-
-1 [Decree of Pain](https://web.archive.org/web/20030612000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDecree%5D+%5Bof%5D+%5BPain%5D) 
-
-36 Cards 
-
-##### Common (44)
-
-12 [Island](https://web.archive.org/web/20030612000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 12 [Swamp](https://web.archive.org/web/20030612000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 1 [Mirror Wall](https://web.archive.org/web/20030612000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMirror%5D+%5BWall%5D) 2 [Razortooth Rats](https://web.archive.org/web/20030612000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRazortooth%5D+%5BRats%5D) 1 [Wormfang Drake](https://web.archive.org/web/20030612000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWormfang%5D+%5BDrake%5D) 2 [Careful Study](https://web.archive.org/web/20030612000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCareful%5D+%5BStudy%5D) 2 [Crown of Suspicion](https://web.archive.org/web/20030612000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrown%5D+%5Bof%5D+%5BSuspicion%5D) 1 [Divert](https://web.archive.org/web/20030612000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDivert%5D) 2 [Innocent Blood](https://web.archive.org/web/20030612000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInnocent%5D+%5BBlood%5D) 1 [Mistform Mask](https://web.archive.org/web/20030612000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMistform%5D+%5BMask%5D) 2 [Peek](https://web.archive.org/web/20030612000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPeek%5D) 1 [Skulltap](https://web.archive.org/web/20030612000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkulltap%5D) 2 [Toxic Stench](https://web.archive.org/web/20030612000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BToxic%5D+%5BStench%5D) 1 [Unhinge](https://web.archive.org/web/20030612000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUnhinge%5D) 2 [Words of Wisdom](https://web.archive.org/web/20030612000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWords%5D+%5Bof%5D+%5BWisdom%5D) 
-
-##### Uncommon (8)
-
-2 [Childhood Horror](https://web.archive.org/web/20030612000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChildhood%5D+%5BHorror%5D) 2 [Painbringer](https://web.archive.org/web/20030612000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPainbringer%5D) 3 [Psychatog](https://web.archive.org/web/20030612000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPsychatog%5D) 1 [Throne of Bone](https://web.archive.org/web/20030612000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThrone%5D+%5Bof%5D+%5BBone%5D) 
-
-##### Rare (6)
-
-2 [Cephalid Retainer](https://web.archive.org/web/20030612000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCephalid%5D+%5BRetainer%5D) 1 [Grinning Demon](https://web.archive.org/web/20030612000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrinning%5D+%5BDemon%5D) 1 [Decree of Pain](https://web.archive.org/web/20030612000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDecree%5D+%5Bof%5D+%5BPain%5D) 1 [Extract](https://web.archive.org/web/20030612000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BExtract%5D) 1 [Head Games](https://web.archive.org/web/20030612000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHead%5D+%5BGames%5D) 
-
-##### Mythic (2)
-
-2 [Ensnaring Bridge](https://web.archive.org/web/20030612000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEnsnaring%5D+%5BBridge%5D) 
-
-60 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-
-[Deal Another Hand](https://web.archive.org/web/20030612000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Peek)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Words+of+Wisdom)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Decree+of+Pain)
-
-a:25:{i:0;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"12";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Island";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"12";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:5:"Swamp";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Cephalid Retainer";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Childhood Horror";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Grinning Demon";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Mirror Wall";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Painbringer";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Psychatog";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Razortooth Rats";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Wormfang Drake";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Careful Study";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Crown of Suspicion";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Decree of Pain";s:22:"field\_card\_image\_front";a:0:{}}}i:13;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Divert";s:22:"field\_card\_image\_front";a:0:{}}}i:14;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Ensnaring Bridge";s:22:"field\_card\_image\_front";a:0:{}}}i:15;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:7:"Extract";s:22:"field\_card\_image\_front";a:0:{}}}i:16;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Head Games";s:22:"field\_card\_image\_front";a:0:{}}}i:17;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Innocent Blood";s:22:"field\_card\_image\_front";a:0:{}}}i:18;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Mistform Mask";s:22:"field\_card\_image\_front";a:0:{}}}i:19;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:4:"Peek";s:22:"field\_card\_image\_front";a:0:{}}}i:20;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Skulltap";s:22:"field\_card\_image\_front";a:0:{}}}i:21;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Throne of Bone";s:22:"field\_card\_image\_front";a:0:{}}}i:22;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Toxic Stench";s:22:"field\_card\_image\_front";a:0:{}}}i:23;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:7:"Unhinge";s:22:"field\_card\_image\_front";a:0:{}}}i:24;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Words of Wisdom";s:22:"field\_card\_image\_front";a:0:{}}}} 
+<section class="archive-deck" data-deck id="tooth_decay">
+<h2>Tooth Decay</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (14)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCephalid%5D+%5BRetainer%5D">Cephalid Retainer</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChildhood%5D+%5BHorror%5D">Childhood Horror</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrinning%5D+%5BDemon%5D">Grinning Demon</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMirror%5D+%5BWall%5D">Mirror Wall</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPainbringer%5D">Painbringer</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPsychatog%5D">Psychatog</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRazortooth%5D+%5BRats%5D">Razortooth Rats</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWormfang%5D+%5BDrake%5D">Wormfang Drake</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (9)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCareful%5D+%5BStudy%5D">Careful Study</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDecree%5D+%5Bof%5D+%5BPain%5D">Decree of Pain</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BExtract%5D">Extract</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHead%5D+%5BGames%5D">Head Games</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInnocent%5D+%5BBlood%5D">Innocent Blood</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSkulltap%5D">Skulltap</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUnhinge%5D">Unhinge</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (7)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDivert%5D">Divert</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPeek%5D">Peek</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BToxic%5D+%5BStench%5D">Toxic Stench</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWords%5D+%5Bof%5D+%5BWisdom%5D">Words of Wisdom</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (3)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEnsnaring%5D+%5BBridge%5D">Ensnaring Bridge</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThrone%5D+%5Bof%5D+%5BBone%5D">Throne of Bone</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (3)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrown%5D+%5Bof%5D+%5BSuspicion%5D">Crown of Suspicion</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMistform%5D+%5BMask%5D">Mistform Mask</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (24)</h4>
+<ul>
+<li data-quantity="12"><span class="archive-deck-quantity">12</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D">Island</a></li>
+<li data-quantity="12"><span class="archive-deck-quantity">12</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D">Swamp</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 Tenuous connections, you say? Explaining them during a game is part of the fun! [Crown of Suspicion](https://web.archive.org/web/20030612000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Crown+of+Suspicion) is there for “crown,” [Divert](https://web.archive.org/web/20030612000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Divert) made it in on the basis of its flavor text (“What's the fun of being a dentist if you can't mess with people's heads?”), [Mistform Mask](https://web.archive.org/web/20030612000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mistform+Mask) is a pretty good parallel for the nitrous oxide mask, [Throne of Bone](https://web.archive.org/web/20030612000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Throne+of+Bone) is the dentist's chair, [Toxic Stench](https://web.archive.org/web/20030612000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Toxic+Stench) and [Unhinge](https://web.archive.org/web/20030612000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Unhinge) are art-based inclusions, and [Words of Wisdom](https://web.archive.org/web/20030612000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Words+of+Wisdom) is clearly about wisdom teeth. Dentists often use [Cephalid Retainer](https://web.archive.org/web/20030612000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Cephalid%2BRetainer) and [Mirror Wall](https://web.archive.org/web/20030612000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Mirror%2BWall), cause many [childhood horror](https://web.archive.org/web/20030612000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=childhood+horror)s, and the bad ones are aptly described as [painbringer](https://web.archive.org/web/20030612000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=painbringer)s. (I hope my dentist isn't reading this!) When building this deck, flavor often trumped design, as I was more concerned with including as many thematic cards as possible than I was about building a killer deck. Where *you* strike that balance depends on how cutthroat your play group is.
 
@@ -319,113 +229,69 @@ Tenuous connections, you say? Explaining them during a game is part of the fun! 
 
 The second dentist deck quickly asserted itself as a Beast deck. Teeth are a spotlighted feature of many beasts ([Krosan Tusker](https://web.archive.org/web/20030612000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Krosan+Tusker), [Snapping Thragg](https://web.archive.org/web/20030612000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Snapping+Thragg), [Chartooth Cougar](https://web.archive.org/web/20030612000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Chartooth+Cougar)), and I was delighted to discover the flavor text on [Aether Charge](https://web.archive.org/web/20030612000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aether+Charge). 
 
-#### Dentist's Nightmare
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (27)
-
-3 [Berserk Murlodont](https://web.archive.org/web/20030612000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBerserk%5D+%5BMurlodont%5D) 3 [Chartooth Cougar](https://web.archive.org/web/20030612000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChartooth%5D+%5BCougar%5D) 2 [Crested Craghorn](https://web.archive.org/web/20030612000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrested%5D+%5BCraghorn%5D) 1 [Dwarven Driller](https://web.archive.org/web/20030612000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDwarven%5D+%5BDriller%5D) 1 [Goretusk Firebeast](https://web.archive.org/web/20030612000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoretusk%5D+%5BFirebeast%5D) 1 [Kilnmouth Dragon](https://web.archive.org/web/20030612000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKilnmouth%5D+%5BDragon%5D) 2 [Krosan Cloudscraper](https://web.archive.org/web/20030612000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKrosan%5D+%5BCloudscraper%5D) 4 [Krosan Tusker](https://web.archive.org/web/20030612000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKrosan%5D+%5BTusker%5D) 1 [Leery Fogbeast](https://web.archive.org/web/20030612000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLeery%5D+%5BFogbeast%5D) 1 [Nantuko Mentor](https://web.archive.org/web/20030612000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNantuko%5D+%5BMentor%5D) 1 [Needleshot Gourna](https://web.archive.org/web/20030612000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNeedleshot%5D+%5BGourna%5D) 2 [Root Elemental](https://web.archive.org/web/20030612000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRoot%5D+%5BElemental%5D) 1 [Sabretooth Tiger](https://web.archive.org/web/20030612000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSabretooth%5D+%5BTiger%5D) 1 [Snapping Thragg](https://web.archive.org/web/20030612000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSnapping%5D+%5BThragg%5D) 1 [Spitting Gourna](https://web.archive.org/web/20030612000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpitting%5D+%5BGourna%5D) 2 [Wild Mongrel](https://web.archive.org/web/20030612000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWild%5D+%5BMongrel%5D) 
-
-##### Sorcery (2)
-
-2 [Spitting Earth](https://web.archive.org/web/20030612000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpitting%5D+%5BEarth%5D) 
-
-##### Instant (1)
-
-1 [Flaring Pain](https://web.archive.org/web/20030612000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlaring%5D+%5BPain%5D) 
-
-##### Enchantment (3)
-
-2 [Dragon Fangs](https://web.archive.org/web/20030612000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDragon%5D+%5BFangs%5D) 1 [Dragon Breath](https://web.archive.org/web/20030612000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDragon%5D+%5BBreath%5D) 
-
-##### Land (24)
-
-12 [Mountain](https://web.archive.org/web/20030612000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 12 [Forest](https://web.archive.org/web/20030612000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 
-
-##### Other (3)
-
-3 Aether Charge 
-
-60 Cards 
-
-##### Red (14)
-
-3 [Chartooth Cougar](https://web.archive.org/web/20030612000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChartooth%5D+%5BCougar%5D) 2 [Crested Craghorn](https://web.archive.org/web/20030612000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrested%5D+%5BCraghorn%5D) 1 [Dwarven Driller](https://web.archive.org/web/20030612000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDwarven%5D+%5BDriller%5D) 1 [Goretusk Firebeast](https://web.archive.org/web/20030612000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoretusk%5D+%5BFirebeast%5D) 1 [Kilnmouth Dragon](https://web.archive.org/web/20030612000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKilnmouth%5D+%5BDragon%5D) 1 [Sabretooth Tiger](https://web.archive.org/web/20030612000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSabretooth%5D+%5BTiger%5D) 1 [Snapping Thragg](https://web.archive.org/web/20030612000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSnapping%5D+%5BThragg%5D) 1 [Dragon Breath](https://web.archive.org/web/20030612000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDragon%5D+%5BBreath%5D) 1 [Flaring Pain](https://web.archive.org/web/20030612000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlaring%5D+%5BPain%5D) 2 [Spitting Earth](https://web.archive.org/web/20030612000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpitting%5D+%5BEarth%5D) 
-
-##### Green (19)
-
-3 [Berserk Murlodont](https://web.archive.org/web/20030612000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBerserk%5D+%5BMurlodont%5D) 2 [Krosan Cloudscraper](https://web.archive.org/web/20030612000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKrosan%5D+%5BCloudscraper%5D) 4 [Krosan Tusker](https://web.archive.org/web/20030612000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKrosan%5D+%5BTusker%5D) 1 [Leery Fogbeast](https://web.archive.org/web/20030612000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLeery%5D+%5BFogbeast%5D) 1 [Nantuko Mentor](https://web.archive.org/web/20030612000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNantuko%5D+%5BMentor%5D) 1 [Needleshot Gourna](https://web.archive.org/web/20030612000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNeedleshot%5D+%5BGourna%5D) 2 [Root Elemental](https://web.archive.org/web/20030612000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRoot%5D+%5BElemental%5D) 1 [Spitting Gourna](https://web.archive.org/web/20030612000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpitting%5D+%5BGourna%5D) 2 [Wild Mongrel](https://web.archive.org/web/20030612000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWild%5D+%5BMongrel%5D) 2 [Dragon Fangs](https://web.archive.org/web/20030612000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDragon%5D+%5BFangs%5D) 
-
-##### Colorless (27)
-
-12 [Mountain](https://web.archive.org/web/20030612000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 12 [Forest](https://web.archive.org/web/20030612000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 3 Aether Charge 
-
-60 Cards 
-
-##### 2 (8)
-
-2 [Wild Mongrel](https://web.archive.org/web/20030612000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWild%5D+%5BMongrel%5D) 2 [Dragon Fangs](https://web.archive.org/web/20030612000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDragon%5D+%5BFangs%5D) 1 [Dragon Breath](https://web.archive.org/web/20030612000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDragon%5D+%5BBreath%5D) 1 [Flaring Pain](https://web.archive.org/web/20030612000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlaring%5D+%5BPain%5D) 2 [Spitting Earth](https://web.archive.org/web/20030612000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpitting%5D+%5BEarth%5D) 
-
-##### 3 (3)
-
-1 [Leery Fogbeast](https://web.archive.org/web/20030612000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLeery%5D+%5BFogbeast%5D) 1 [Nantuko Mentor](https://web.archive.org/web/20030612000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNantuko%5D+%5BMentor%5D) 1 [Sabretooth Tiger](https://web.archive.org/web/20030612000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSabretooth%5D+%5BTiger%5D) 
-
-##### 4 (1)
-
-1 [Dwarven Driller](https://web.archive.org/web/20030612000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDwarven%5D+%5BDriller%5D) 
-
-##### 5 (7)
-
-3 [Berserk Murlodont](https://web.archive.org/web/20030612000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBerserk%5D+%5BMurlodont%5D) 2 [Crested Craghorn](https://web.archive.org/web/20030612000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrested%5D+%5BCraghorn%5D) 1 [Snapping Thragg](https://web.archive.org/web/20030612000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSnapping%5D+%5BThragg%5D) 1 [Spitting Gourna](https://web.archive.org/web/20030612000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpitting%5D+%5BGourna%5D) 
-
-##### 6 (7)
-
-3 [Chartooth Cougar](https://web.archive.org/web/20030612000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChartooth%5D+%5BCougar%5D) 1 [Goretusk Firebeast](https://web.archive.org/web/20030612000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoretusk%5D+%5BFirebeast%5D) 1 [Needleshot Gourna](https://web.archive.org/web/20030612000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNeedleshot%5D+%5BGourna%5D) 2 [Root Elemental](https://web.archive.org/web/20030612000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRoot%5D+%5BElemental%5D) 
-
-##### 7 (5)
-
-1 [Kilnmouth Dragon](https://web.archive.org/web/20030612000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKilnmouth%5D+%5BDragon%5D) 4 [Krosan Tusker](https://web.archive.org/web/20030612000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKrosan%5D+%5BTusker%5D) 
-
-##### 10 (2)
-
-2 [Krosan Cloudscraper](https://web.archive.org/web/20030612000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKrosan%5D+%5BCloudscraper%5D) 
-
-33 Cards 
-
-##### Common (53)
-
-12 [Mountain](https://web.archive.org/web/20030612000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 12 [Forest](https://web.archive.org/web/20030612000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 3 [Berserk Murlodont](https://web.archive.org/web/20030612000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBerserk%5D+%5BMurlodont%5D) 3 [Chartooth Cougar](https://web.archive.org/web/20030612000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChartooth%5D+%5BCougar%5D) 2 [Crested Craghorn](https://web.archive.org/web/20030612000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrested%5D+%5BCraghorn%5D) 1 [Goretusk Firebeast](https://web.archive.org/web/20030612000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoretusk%5D+%5BFirebeast%5D) 2 [Krosan Cloudscraper](https://web.archive.org/web/20030612000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKrosan%5D+%5BCloudscraper%5D) 4 [Krosan Tusker](https://web.archive.org/web/20030612000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKrosan%5D+%5BTusker%5D) 1 [Leery Fogbeast](https://web.archive.org/web/20030612000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLeery%5D+%5BFogbeast%5D) 1 [Needleshot Gourna](https://web.archive.org/web/20030612000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNeedleshot%5D+%5BGourna%5D) 1 [Sabretooth Tiger](https://web.archive.org/web/20030612000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSabretooth%5D+%5BTiger%5D) 1 [Spitting Gourna](https://web.archive.org/web/20030612000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpitting%5D+%5BGourna%5D) 2 [Wild Mongrel](https://web.archive.org/web/20030612000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWild%5D+%5BMongrel%5D) 2 [Dragon Fangs](https://web.archive.org/web/20030612000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDragon%5D+%5BFangs%5D) 1 [Flaring Pain](https://web.archive.org/web/20030612000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlaring%5D+%5BPain%5D) 2 [Spitting Earth](https://web.archive.org/web/20030612000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpitting%5D+%5BEarth%5D) 3 Aether Charge 
-
-##### Uncommon (3)
-
-1 [Dwarven Driller](https://web.archive.org/web/20030612000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDwarven%5D+%5BDriller%5D) 1 [Snapping Thragg](https://web.archive.org/web/20030612000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSnapping%5D+%5BThragg%5D) 1 [Dragon Breath](https://web.archive.org/web/20030612000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDragon%5D+%5BBreath%5D) 
-
-##### Rare (4)
-
-1 [Kilnmouth Dragon](https://web.archive.org/web/20030612000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKilnmouth%5D+%5BDragon%5D) 1 [Nantuko Mentor](https://web.archive.org/web/20030612000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNantuko%5D+%5BMentor%5D) 2 [Root Elemental](https://web.archive.org/web/20030612000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRoot%5D+%5BElemental%5D) 
-
-60 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-
-[Deal Another Hand](https://web.archive.org/web/20030612000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Chartooth+Cougar)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Krosan+Tusker)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Wild+Mongrel)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Krosan+Tusker)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Kilnmouth+Dragon)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-
-a:23:{i:0;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"12";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Mountain";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"12";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Forest";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Berserk Murlodont";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Chartooth Cougar";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Crested Craghorn";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Dwarven Driller";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Goretusk Firebeast";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Kilnmouth Dragon";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Krosan Cloudscraper";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Krosan Tusker";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Leery Fogbeast";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Nantuko Mentor";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Needleshot Gourna";s:22:"field\_card\_image\_front";a:0:{}}}i:13;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Root Elemental";s:22:"field\_card\_image\_front";a:0:{}}}i:14;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Sabretooth Tiger";s:22:"field\_card\_image\_front";a:0:{}}}i:15;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Snapping Thragg";s:22:"field\_card\_image\_front";a:0:{}}}i:16;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Spitting Gourna";s:22:"field\_card\_image\_front";a:0:{}}}i:17;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Wild Mongrel";s:22:"field\_card\_image\_front";a:0:{}}}i:18;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Dragon Fangs";s:22:"field\_card\_image\_front";a:0:{}}}i:19;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Dragon Breath";s:22:"field\_card\_image\_front";a:0:{}}}i:20;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Flaring Pain";s:22:"field\_card\_image\_front";a:0:{}}}i:21;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Spitting Earth";s:22:"field\_card\_image\_front";a:0:{}}}i:22;O:8:"stdClass":3:{s:4:"type";s:5:"Other";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";N;s:22:"field\_card\_image\_front";N;}}} 
+<section class="archive-deck" data-deck id="dentists_nightmare">
+<h2>Dentist's Nightmare</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (27)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBerserk%5D+%5BMurlodont%5D">Berserk Murlodont</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChartooth%5D+%5BCougar%5D">Chartooth Cougar</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCrested%5D+%5BCraghorn%5D">Crested Craghorn</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDwarven%5D+%5BDriller%5D">Dwarven Driller</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGoretusk%5D+%5BFirebeast%5D">Goretusk Firebeast</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKilnmouth%5D+%5BDragon%5D">Kilnmouth Dragon</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKrosan%5D+%5BCloudscraper%5D">Krosan Cloudscraper</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKrosan%5D+%5BTusker%5D">Krosan Tusker</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLeery%5D+%5BFogbeast%5D">Leery Fogbeast</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNantuko%5D+%5BMentor%5D">Nantuko Mentor</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNeedleshot%5D+%5BGourna%5D">Needleshot Gourna</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRoot%5D+%5BElemental%5D">Root Elemental</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSabretooth%5D+%5BTiger%5D">Sabretooth Tiger</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSnapping%5D+%5BThragg%5D">Snapping Thragg</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpitting%5D+%5BGourna%5D">Spitting Gourna</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWild%5D+%5BMongrel%5D">Wild Mongrel</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (2)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpitting%5D+%5BEarth%5D">Spitting Earth</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (1)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlaring%5D+%5BPain%5D">Flaring Pain</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (3)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDragon%5D+%5BFangs%5D">Dragon Fangs</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDragon%5D+%5BBreath%5D">Dragon Breath</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (24)</h4>
+<ul>
+<li data-quantity="12"><span class="archive-deck-quantity">12</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D">Mountain</a></li>
+<li data-quantity="12"><span class="archive-deck-quantity">12</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D">Forest</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Other (3)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Aether+Charge">Aether Charge</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 More tenuous connections, you say? The [Berserk Murlodont](https://web.archive.org/web/20030612000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Berserk%2BMurlodont) and the [Leery Fogbeast](https://web.archive.org/web/20030612000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Leery%2BFogbeast) made it in on art: the former has possibly the best set of choppers ever, and the latter needs some braces ASAP. I could have built a whole deck around Beasts that bare their teeth, but that would've been pretty lame. Rather, I limited the art inclusions to the absolute best and the absolute worst. [CRESTed Craghorn](https://web.archive.org/web/20030612000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=CRESTed+Craghorn) has a clear toothpaste preference, I believe you're familiar with a dentist's [Krosan Cloudscraper](https://web.archive.org/web/20030612000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Krosan%2BCloudscraper) (made you wince), the [Nantuko Mentor](https://web.archive.org/web/20030612000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Nantuko%2BMentor) and the [Root Elemental](https://web.archive.org/web/20030612000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Root%2BElemental) both reference a tooth's roots (the Mentor has a Zen take on tooth extraction in its flavor text), Novocain is delivered via a [Needleshot Gourna](https://web.archive.org/web/20030612000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Needleshot%2BGourna), and [Spitting Gourna](https://web.archive.org/web/20030612000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spitting+Gourna) and [Spitting Earth](https://web.archive.org/web/20030612000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Spitting+Earth) both take the “Rinse your mouth and spit” direction seriously. [Wild Mongrel](https://web.archive.org/web/20030612000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wild+Mongrel) is, of course, the representation of the canine tooth. Those groans you're hearing yourself make are all part of the theme deck fun.
 

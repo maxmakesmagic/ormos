@@ -85,109 +85,68 @@ Psychogenic Probe reminds me of [Ankh of Mishra](https://web.archive.org/web/200
 
 While acting as a countermeasure is Psychogenic Probe's main function, it's not it's only one. Now that shuffling can be used as a damage source, there's a very bizarre proactive shuffling deck out there you can build. Shuffling has been used as a damage source once before in the history of **Magic**, but in a rather different way. Back when card sleeves weren't as prevalent as they are today, some players who lacked the most expensive cards would use the *Alliances* card [Soldier of Fortune](https://web.archive.org/web/20030911000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Soldier+of+Fortune) to shuffle their opponents' decks many times a game. This wasn't to thwart [Brainstorm](https://web.archive.org/web/20030911000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Brainstorm) tricks or deal damage via a Psychogenic Probe predecessor—it was to scuff up any copies of the Power 9 ([Black Lotus](https://web.archive.org/web/20030911000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Black+Lotus), [Time Walk](https://web.archive.org/web/20030911000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Time+Walk), [Timetwister](https://web.archive.org/web/20030911000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Timetwister), [Ancestral Recall](https://web.archive.org/web/20030911000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ancestral+Recall), and the [Mox Ruby](https://web.archive.org/web/20030911000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Mox%2BRuby)) in that player's deck. An extra seven shuffles a game, every game, would quickly take the minty freshness off those very valuable cards. By forcing competitors to leave their Power 9 at home unless they wanted to face some heavy depreciation, [Soldier of Fortune](https://web.archive.org/web/20030911000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Soldier+of+Fortune) wielders evened the playing field in a pretty slimy way. But back to the bizarre proactive shuffling deck.
 
-#### Shuffle Off
-
-##### 
-
- ![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (3)
-
-3 [Rootwater Thief](https://web.archive.org/web/20030911000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRootwater%5D+%5BThief%5D) 
-
-##### Sorcery (16)
-
-2 [Bribery](https://web.archive.org/web/20030911000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBribery%5D) 2 [Extract](https://web.archive.org/web/20030911000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BExtract%5D) 4 [Gaea's Blessing](https://web.archive.org/web/20030911000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGaea%5D+%5BBlessing%5D) 2 [Polymorph](https://web.archive.org/web/20030911000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPolymorph%5D) 4 [Portent](https://web.archive.org/web/20030911000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPortent%5D) 2 [Splinter](https://web.archive.org/web/20030911000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSplinter%5D) 
-
-##### Instant (4)
-
-2 [Krosan Reclamation](https://web.archive.org/web/20030911000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKrosan%5D+%5BReclamation%5D) 2 [Quash](https://web.archive.org/web/20030911000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BQuash%5D) 
-
-##### Artifact (8)
-
-2 [Grinning Totem](https://web.archive.org/web/20030911000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrinning%5D+%5BTotem%5D) 2 [Jester's Cap](https://web.archive.org/web/20030911000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJester%5D+%5BCap%5D) 4 [Psychogenic Probe](https://web.archive.org/web/20030911000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPsychogenic%5D+%5BProbe%5D) 
-
-##### Enchantment (1)
-
-1 [Copy Artifact](https://web.archive.org/web/20030911000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCopy%5D+%5BArtifact%5D) 
-
-##### Land (24)
-
-4 [Yavimaya Coast](https://web.archive.org/web/20030911000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BYavimaya%5D+%5BCoast%5D) 10 [Forest](https://web.archive.org/web/20030911000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 10 [Island](https://web.archive.org/web/20030911000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 
-
-##### Other (4)
-
-4 Aether Burst 
-
-60 Cards 
-
-##### Blue (16)
-
-3 [Rootwater Thief](https://web.archive.org/web/20030911000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRootwater%5D+%5BThief%5D) 2 [Bribery](https://web.archive.org/web/20030911000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBribery%5D) 1 [Copy Artifact](https://web.archive.org/web/20030911000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCopy%5D+%5BArtifact%5D) 2 [Extract](https://web.archive.org/web/20030911000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BExtract%5D) 2 [Polymorph](https://web.archive.org/web/20030911000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPolymorph%5D) 4 [Portent](https://web.archive.org/web/20030911000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPortent%5D) 2 [Quash](https://web.archive.org/web/20030911000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BQuash%5D) 
-
-##### Green (8)
-
-4 [Gaea's Blessing](https://web.archive.org/web/20030911000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGaea%5D+%5BBlessing%5D) 2 [Krosan Reclamation](https://web.archive.org/web/20030911000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKrosan%5D+%5BReclamation%5D) 2 [Splinter](https://web.archive.org/web/20030911000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSplinter%5D) 
-
-##### Colorless (36)
-
-4 [Yavimaya Coast](https://web.archive.org/web/20030911000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BYavimaya%5D+%5BCoast%5D) 10 [Forest](https://web.archive.org/web/20030911000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 10 [Island](https://web.archive.org/web/20030911000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 4 Aether Burst 2 [Grinning Totem](https://web.archive.org/web/20030911000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrinning%5D+%5BTotem%5D) 2 [Jester's Cap](https://web.archive.org/web/20030911000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJester%5D+%5BCap%5D) 4 [Psychogenic Probe](https://web.archive.org/web/20030911000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPsychogenic%5D+%5BProbe%5D) 
-
-60 Cards 
-
-##### 1 (6)
-
-2 [Extract](https://web.archive.org/web/20030911000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BExtract%5D) 4 [Portent](https://web.archive.org/web/20030911000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPortent%5D) 
-
-##### 2 (14)
-
-3 [Rootwater Thief](https://web.archive.org/web/20030911000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRootwater%5D+%5BThief%5D) 1 [Copy Artifact](https://web.archive.org/web/20030911000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCopy%5D+%5BArtifact%5D) 4 [Gaea's Blessing](https://web.archive.org/web/20030911000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGaea%5D+%5BBlessing%5D) 2 [Krosan Reclamation](https://web.archive.org/web/20030911000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKrosan%5D+%5BReclamation%5D) 4 [Psychogenic Probe](https://web.archive.org/web/20030911000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPsychogenic%5D+%5BProbe%5D) 
-
-##### 4 (10)
-
-2 [Grinning Totem](https://web.archive.org/web/20030911000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrinning%5D+%5BTotem%5D) 2 [Jester's Cap](https://web.archive.org/web/20030911000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJester%5D+%5BCap%5D) 2 [Polymorph](https://web.archive.org/web/20030911000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPolymorph%5D) 2 [Quash](https://web.archive.org/web/20030911000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BQuash%5D) 2 [Splinter](https://web.archive.org/web/20030911000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSplinter%5D) 
-
-##### 5 (2)
-
-2 [Bribery](https://web.archive.org/web/20030911000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBribery%5D) 
-
-32 Cards 
-
-##### Common (28)
-
-10 [Forest](https://web.archive.org/web/20030911000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 10 [Island](https://web.archive.org/web/20030911000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 4 Aether Burst 4 [Portent](https://web.archive.org/web/20030911000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPortent%5D) 
-
-##### Uncommon (10)
-
-4 [Gaea's Blessing](https://web.archive.org/web/20030911000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGaea%5D+%5BBlessing%5D) 2 [Krosan Reclamation](https://web.archive.org/web/20030911000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKrosan%5D+%5BReclamation%5D) 2 [Quash](https://web.archive.org/web/20030911000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BQuash%5D) 2 [Splinter](https://web.archive.org/web/20030911000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSplinter%5D) 
-
-##### Rare (20)
-
-4 [Yavimaya Coast](https://web.archive.org/web/20030911000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BYavimaya%5D+%5BCoast%5D) 3 [Rootwater Thief](https://web.archive.org/web/20030911000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRootwater%5D+%5BThief%5D) 2 [Bribery](https://web.archive.org/web/20030911000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBribery%5D) 1 [Copy Artifact](https://web.archive.org/web/20030911000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCopy%5D+%5BArtifact%5D) 2 [Extract](https://web.archive.org/web/20030911000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BExtract%5D) 2 [Grinning Totem](https://web.archive.org/web/20030911000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrinning%5D+%5BTotem%5D) 4 [Psychogenic Probe](https://web.archive.org/web/20030911000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPsychogenic%5D+%5BProbe%5D) 2 [Polymorph](https://web.archive.org/web/20030911000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPolymorph%5D) 
-
-##### Mythic (2)
-
-2 [Jester's Cap](https://web.archive.org/web/20030911000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJester%5D+%5BCap%5D) 
-
-60 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Yavimaya+Coast)
-
-[Deal Another Hand](https://web.archive.org/web/20030911000000/http://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Portent)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Grinning+Totem)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Yavimaya+Coast)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-
-a:17:{i:0;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Yavimaya Coast";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"10";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Forest";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"10";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Island";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Rootwater Thief";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:5:"Other";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";N;s:22:"field\_card\_image\_front";N;}}i:5;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:7:"Bribery";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Copy Artifact";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:7:"Extract";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Gaea's Blessing";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Grinning Totem";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Jester's Cap";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Krosan Reclamation";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Psychogenic Probe";s:22:"field\_card\_image\_front";a:0:{}}}i:13;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Polymorph";s:22:"field\_card\_image\_front";a:0:{}}}i:14;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:7:"Portent";s:22:"field\_card\_image\_front";a:0:{}}}i:15;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:5:"Quash";s:22:"field\_card\_image\_front";a:0:{}}}i:16;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Splinter";s:22:"field\_card\_image\_front";a:0:{}}}} 
+<section class="archive-deck" data-deck id="shuffle_off">
+<h2>Shuffle Off</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (3)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRootwater%5D+%5BThief%5D">Rootwater Thief</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (16)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBribery%5D">Bribery</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BExtract%5D">Extract</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGaea%5D+%5BBlessing%5D">Gaea's Blessing</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPolymorph%5D">Polymorph</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPortent%5D">Portent</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSplinter%5D">Splinter</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (4)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKrosan%5D+%5BReclamation%5D">Krosan Reclamation</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BQuash%5D">Quash</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (8)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGrinning%5D+%5BTotem%5D">Grinning Totem</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BJester%5D+%5BCap%5D">Jester's Cap</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPsychogenic%5D+%5BProbe%5D">Psychogenic Probe</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (1)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCopy%5D+%5BArtifact%5D">Copy Artifact</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (24)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BYavimaya%5D+%5BCoast%5D">Yavimaya Coast</a></li>
+<li data-quantity="10"><span class="archive-deck-quantity">10</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D">Forest</a></li>
+<li data-quantity="10"><span class="archive-deck-quantity">10</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D">Island</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Other (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=Aether+Burst">Aether Burst</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 The idea, of course, is to make your opponent shuffle his or her deck as many times as possible. Cards like [Repopulate](https://web.archive.org/web/20030911000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Repopulate) and [Gaea's Blessing](https://web.archive.org/web/20030911000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Gaea%27s+Blessing) will force your opponent to shuffle even if there aren't any cards in his or her graveyard. While you're doing that, you're staving off assault by bouncing any immediate threats and by removing the best cards from your opponent's deck. In some cases (thanks to the [Grinning Totem](https://web.archive.org/web/20030911000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Grinning+Totem) and [Bribery](https://web.archive.org/web/20030911000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bribery)), you're even using them yourself. [Splinter](https://web.archive.org/web/20030911000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Splinter), always a fine card, should see a resurgence in popularity after *Mirrodin* comes out. This deck is not very strong—but it's really strange and incredibly annoying. So it's a winner in my book.
 

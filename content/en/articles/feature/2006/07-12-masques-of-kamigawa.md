@@ -100,97 +100,57 @@ I'm going to kick things off with a variation on an old deck: Mono-Blue land des
 
 The Pirates are [Rishadan Cutpurse](https://web.archive.org/web/20060712000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rishadan+Cutpurse) and Dr. Scholls' [Rishadan Footpad](https://web.archive.org/web/20060712000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Rishadan+Footpad). It'll be tough for you opponent to pay their little fines when you've been bouncing their land with [Boomerang](https://web.archive.org/web/20060712000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Boomerang) and [Hoodwink](https://web.archive.org/web/20060712000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hoodwink) all game. [Ninja of the Deep Hours](https://web.archive.org/web/20060712000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ninja+of+the+Deep+Hours) and [Kiki-Jiki, Mirror Breaker](https://web.archive.org/web/20060712000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kiki-Jiki%2C+Mirror+Breaker) let you get extra use out of the pair of Pirates. Since you are already doing a number on your opponent's mana-base, [Thoughts of Ruin](https://web.archive.org/web/20060712000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thoughts+of+Ruin) will be pretty one-sided. Even if you lose two or three lands, you'll be in good shape if your opponent has no lands at all. The other thing you can do with [Thoughts of Ruin](https://web.archive.org/web/20060712000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thoughts+of+Ruin) is to use [Parallax Tide](https://web.archive.org/web/20060712000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Parallax+Tide) to remove your *own* lands from play, floating four mana to play the Thoughts. Now your opponent gets to have all the land-sacrificing fun! So, so sad.
 
-#### Crazy Pirate Ninjas – MOK Standard Legal
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (22)
-
-4 [Spiketail Hatchling](https://web.archive.org/web/20060712000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpiketail%5D+%5BHatchling%5D) 4 [Rishadan Cutpurse](https://web.archive.org/web/20060712000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRishadan%5D+%5BCutpurse%5D) 4 [Rishadan Footpad](https://web.archive.org/web/20060712000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRishadan%5D+%5BFootpad%5D) 4 [Ninja of the Deep Hours](https://web.archive.org/web/20060712000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNinja%5D+%5Bof%5D+%5Bthe%5D+%5BDeep%5D+%5BHours%5D) 4 [Zo-Zu the Punisher](https://web.archive.org/web/20060712000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BZo-Zu%5D+%5Bthe%5D+%5BPunisher%5D) 2 [Kiki-Jiki, Mirror Breaker](https://web.archive.org/web/20060712000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKiki-Jiki,%5D+%5BMirror%5D+%5BBreaker%5D) 
-
-##### Sorcery (2)
-
-2 [Thoughts of Ruin](https://web.archive.org/web/20060712000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThoughts%5D+%5Bof%5D+%5BRuin%5D) 
-
-##### Instant (8)
-
-4 [Boomerang](https://web.archive.org/web/20060712000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBoomerang%5D) 4 [Hoodwink](https://web.archive.org/web/20060712000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHoodwink%5D) 
-
-##### Enchantment (4)
-
-4 [Parallax Tide](https://web.archive.org/web/20060712000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BParallax%5D+%5BTide%5D) 
-
-##### Land (24)
-
-8 [Island](https://web.archive.org/web/20060712000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 6 [Mountain](https://web.archive.org/web/20060712000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 4 [Shivan Reef](https://web.archive.org/web/20060712000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShivan%5D+%5BReef%5D) 4 [Tendo Ice Bridge](https://web.archive.org/web/20060712000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTendo%5D+%5BIce%5D+%5BBridge%5D) 1 [Minamo, School at Water's Edge](https://web.archive.org/web/20060712000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMinamo,%5D+%5BSchool%5D+%5Bat%5D+%5BWater%5D+%5BEdge%5D) 1 [Shinka, the Bloodsoaked Keep](https://web.archive.org/web/20060712000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShinka,%5D+%5Bthe%5D+%5BBloodsoaked%5D+%5BKeep%5D) 
-
-60 Cards 
-
-##### Blue (28)
-
-4 [Spiketail Hatchling](https://web.archive.org/web/20060712000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpiketail%5D+%5BHatchling%5D) 4 [Rishadan Cutpurse](https://web.archive.org/web/20060712000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRishadan%5D+%5BCutpurse%5D) 4 [Rishadan Footpad](https://web.archive.org/web/20060712000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRishadan%5D+%5BFootpad%5D) 4 [Ninja of the Deep Hours](https://web.archive.org/web/20060712000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNinja%5D+%5Bof%5D+%5Bthe%5D+%5BDeep%5D+%5BHours%5D) 4 [Parallax Tide](https://web.archive.org/web/20060712000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BParallax%5D+%5BTide%5D) 4 [Boomerang](https://web.archive.org/web/20060712000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBoomerang%5D) 4 [Hoodwink](https://web.archive.org/web/20060712000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHoodwink%5D) 
-
-##### Red (8)
-
-4 [Zo-Zu the Punisher](https://web.archive.org/web/20060712000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BZo-Zu%5D+%5Bthe%5D+%5BPunisher%5D) 2 [Kiki-Jiki, Mirror Breaker](https://web.archive.org/web/20060712000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKiki-Jiki,%5D+%5BMirror%5D+%5BBreaker%5D) 2 [Thoughts of Ruin](https://web.archive.org/web/20060712000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThoughts%5D+%5Bof%5D+%5BRuin%5D) 
-
-##### Colorless (24)
-
-8 [Island](https://web.archive.org/web/20060712000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 6 [Mountain](https://web.archive.org/web/20060712000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 4 [Shivan Reef](https://web.archive.org/web/20060712000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShivan%5D+%5BReef%5D) 4 [Tendo Ice Bridge](https://web.archive.org/web/20060712000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTendo%5D+%5BIce%5D+%5BBridge%5D) 1 [Minamo, School at Water's Edge](https://web.archive.org/web/20060712000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMinamo,%5D+%5BSchool%5D+%5Bat%5D+%5BWater%5D+%5BEdge%5D) 1 [Shinka, the Bloodsoaked Keep](https://web.archive.org/web/20060712000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShinka,%5D+%5Bthe%5D+%5BBloodsoaked%5D+%5BKeep%5D) 
-
-60 Cards 
-
-##### 2 (12)
-
-4 [Spiketail Hatchling](https://web.archive.org/web/20060712000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpiketail%5D+%5BHatchling%5D) 4 [Boomerang](https://web.archive.org/web/20060712000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBoomerang%5D) 4 [Hoodwink](https://web.archive.org/web/20060712000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHoodwink%5D) 
-
-##### 3 (8)
-
-4 [Rishadan Cutpurse](https://web.archive.org/web/20060712000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRishadan%5D+%5BCutpurse%5D) 4 [Zo-Zu the Punisher](https://web.archive.org/web/20060712000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BZo-Zu%5D+%5Bthe%5D+%5BPunisher%5D) 
-
-##### 4 (14)
-
-4 [Rishadan Footpad](https://web.archive.org/web/20060712000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRishadan%5D+%5BFootpad%5D) 4 [Ninja of the Deep Hours](https://web.archive.org/web/20060712000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNinja%5D+%5Bof%5D+%5Bthe%5D+%5BDeep%5D+%5BHours%5D) 4 [Parallax Tide](https://web.archive.org/web/20060712000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BParallax%5D+%5BTide%5D) 2 [Thoughts of Ruin](https://web.archive.org/web/20060712000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThoughts%5D+%5Bof%5D+%5BRuin%5D) 
-
-##### 5 (2)
-
-2 [Kiki-Jiki, Mirror Breaker](https://web.archive.org/web/20060712000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKiki-Jiki,%5D+%5BMirror%5D+%5BBreaker%5D) 
-
-36 Cards 
-
-##### Common (32)
-
-8 [Island](https://web.archive.org/web/20060712000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 6 [Mountain](https://web.archive.org/web/20060712000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 4 [Rishadan Cutpurse](https://web.archive.org/web/20060712000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRishadan%5D+%5BCutpurse%5D) 4 [Ninja of the Deep Hours](https://web.archive.org/web/20060712000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNinja%5D+%5Bof%5D+%5Bthe%5D+%5BDeep%5D+%5BHours%5D) 2 [Kiki-Jiki, Mirror Breaker](https://web.archive.org/web/20060712000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKiki-Jiki,%5D+%5BMirror%5D+%5BBreaker%5D) 4 [Boomerang](https://web.archive.org/web/20060712000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBoomerang%5D) 4 [Hoodwink](https://web.archive.org/web/20060712000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHoodwink%5D) 
-
-##### Uncommon (8)
-
-4 [Spiketail Hatchling](https://web.archive.org/web/20060712000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpiketail%5D+%5BHatchling%5D) 4 [Rishadan Footpad](https://web.archive.org/web/20060712000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRishadan%5D+%5BFootpad%5D) 
-
-##### Rare (20)
-
-4 [Shivan Reef](https://web.archive.org/web/20060712000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShivan%5D+%5BReef%5D) 4 [Tendo Ice Bridge](https://web.archive.org/web/20060712000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTendo%5D+%5BIce%5D+%5BBridge%5D) 1 [Minamo, School at Water's Edge](https://web.archive.org/web/20060712000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMinamo,%5D+%5BSchool%5D+%5Bat%5D+%5BWater%5D+%5BEdge%5D) 1 [Shinka, the Bloodsoaked Keep](https://web.archive.org/web/20060712000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShinka,%5D+%5Bthe%5D+%5BBloodsoaked%5D+%5BKeep%5D) 4 [Zo-Zu the Punisher](https://web.archive.org/web/20060712000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BZo-Zu%5D+%5Bthe%5D+%5BPunisher%5D) 4 [Parallax Tide](https://web.archive.org/web/20060712000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BParallax%5D+%5BTide%5D) 2 [Thoughts of Ruin](https://web.archive.org/web/20060712000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThoughts%5D+%5Bof%5D+%5BRuin%5D) 
-
-60 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-
-[Deal Another Hand](https://web.archive.org/web/20060712000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Rishadan+Cutpurse)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Spiketail+Hatchling)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Shinka%2C+the+Bloodsoaked+Keep)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Thoughts+of+Ruin)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Parallax+Tide)
-
-a:16:{i:0;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"8";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Island";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"6";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Mountain";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Shivan Reef";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Tendo Ice Bridge";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:30:"Minamo, School at Water's Edge";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:28:"Shinka, the Bloodsoaked Keep";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Spiketail Hatchling";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Rishadan Cutpurse";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Rishadan Footpad";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:23:"Ninja of the Deep Hours";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Zo-Zu the Punisher";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:25:"Kiki-Jiki, Mirror Breaker";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Parallax Tide";s:22:"field\_card\_image\_front";a:0:{}}}i:13;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Boomerang";s:22:"field\_card\_image\_front";a:0:{}}}i:14;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Hoodwink";s:22:"field\_card\_image\_front";a:0:{}}}i:15;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Thoughts of Ruin";s:22:"field\_card\_image\_front";a:0:{}}}} 
+<section class="archive-deck" data-deck id="crazy_pirate_ninjas__mok_standard_legal">
+<h2>Crazy Pirate Ninjas – MOK Standard Legal</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (22)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpiketail%5D+%5BHatchling%5D">Spiketail Hatchling</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRishadan%5D+%5BCutpurse%5D">Rishadan Cutpurse</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRishadan%5D+%5BFootpad%5D">Rishadan Footpad</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNinja%5D+%5Bof%5D+%5Bthe%5D+%5BDeep%5D+%5BHours%5D">Ninja of the Deep Hours</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BZo-Zu%5D+%5Bthe%5D+%5BPunisher%5D">Zo-Zu the Punisher</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKiki-Jiki,%5D+%5BMirror%5D+%5BBreaker%5D">Kiki-Jiki, Mirror Breaker</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (2)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThoughts%5D+%5Bof%5D+%5BRuin%5D">Thoughts of Ruin</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (8)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBoomerang%5D">Boomerang</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHoodwink%5D">Hoodwink</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BParallax%5D+%5BTide%5D">Parallax Tide</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (24)</h4>
+<ul>
+<li data-quantity="8"><span class="archive-deck-quantity">8</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D">Island</a></li>
+<li data-quantity="6"><span class="archive-deck-quantity">6</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D">Mountain</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShivan%5D+%5BReef%5D">Shivan Reef</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTendo%5D+%5BIce%5D+%5BBridge%5D">Tendo Ice Bridge</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMinamo,%5D+%5BSchool%5D+%5Bat%5D+%5BWater%5D+%5BEdge%5D">Minamo, School at Water's Edge</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShinka,%5D+%5Bthe%5D+%5BBloodsoaked%5D+%5BKeep%5D">Shinka, the Bloodsoaked Keep</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 ### Rarely Good: MOK Edition
 
@@ -200,201 +160,116 @@ One of my favourite things to do is to exploit so-called “reject rares.” Uns
 
 One of the great things Oath of Druids can do is fill up your graveyard lickety-split. Foster can do the same thing, albeit less efficiently. Which cards in my fake Standard environment benefit from a full graveyard? I quickly narrowed the choice down to two: [Magnivore](https://web.archive.org/web/20060712000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Magnivore) and [Ire of Kaminari](https://web.archive.org/web/20060712000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ire+of+Kaminari). I opted for the latter. At that point, the creature I was going to use became obvious: [Hana Kami](https://web.archive.org/web/20060712000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hana+Kami)! Since you want to lessen the likelihood of hitting a creature with the Foster activation, but you still need creatures to die to activate it in the first place, I turned to [Genju of the Cedars](https://web.archive.org/web/20060712000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Genju+of+the+Cedars) and [Baku Altar](https://web.archive.org/web/20060712000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Baku+Altar). Now you can still play with “creatures” but also be guaranteed to get your [Hana Kami](https://web.archive.org/web/20060712000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hana+Kami) when you use Foster. Hopefully you will dump a lot of cards into the graveyard with the first activation, so you can play and sacrifice your [Hana Kami](https://web.archive.org/web/20060712000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hana+Kami) to return a milled [Ire of Kaminari](https://web.archive.org/web/20060712000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ire+of+Kaminari). This will trigger Foster again, and let you mill even more cards. Now all you have to do is direct the Kaminari's Ire at your opponent!
 
-#### Australian for Broken – MoK Standard Legal
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (2)
-
-2 [Hana Kami](https://web.archive.org/web/20060712000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHana%5D+%5BKami%5D) 
-
-##### Sorcery (8)
-
-4 [Lava Spike](https://web.archive.org/web/20060712000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLava%5D+%5BSpike%5D) 4 [Kodama's Reach](https://web.archive.org/web/20060712000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKodama%5D+%5BReach%5D) 
-
-##### Instant (15)
-
-4 [Ire of Kaminari](https://web.archive.org/web/20060712000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIre%5D+%5Bof%5D+%5BKaminari%5D) 4 [Glacial Ray](https://web.archive.org/web/20060712000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGlacial%5D+%5BRay%5D) 4 [Vital Surge](https://web.archive.org/web/20060712000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVital%5D+%5BSurge%5D) 3 [Blind with Anger](https://web.archive.org/web/20060712000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlind%5D+%5Bwith%5D+%5BAnger%5D) 
-
-##### Artifact (3)
-
-3 [Baku Altar](https://web.archive.org/web/20060712000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBaku%5D+%5BAltar%5D) 
-
-##### Enchantment (8)
-
-4 [Foster](https://web.archive.org/web/20060712000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFoster%5D) 4 [Genju of the Cedars](https://web.archive.org/web/20060712000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGenju%5D+%5Bof%5D+%5Bthe%5D+%5BCedars%5D) 
-
-##### Land (24)
-
-12 [Forest](https://web.archive.org/web/20060712000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 7 [Mountain](https://web.archive.org/web/20060712000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 4 [Karplusan Forest](https://web.archive.org/web/20060712000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKarplusan%5D+%5BForest%5D) 1 [Miren, the Moaning Well](https://web.archive.org/web/20060712000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMiren,%5D+%5Bthe%5D+%5BMoaning%5D+%5BWell%5D) 
-
-60 Cards 
-
-##### Red (15)
-
-4 [Ire of Kaminari](https://web.archive.org/web/20060712000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIre%5D+%5Bof%5D+%5BKaminari%5D) 4 [Lava Spike](https://web.archive.org/web/20060712000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLava%5D+%5BSpike%5D) 4 [Glacial Ray](https://web.archive.org/web/20060712000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGlacial%5D+%5BRay%5D) 3 [Blind with Anger](https://web.archive.org/web/20060712000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlind%5D+%5Bwith%5D+%5BAnger%5D) 
-
-##### Green (18)
-
-2 [Hana Kami](https://web.archive.org/web/20060712000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHana%5D+%5BKami%5D) 4 [Foster](https://web.archive.org/web/20060712000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFoster%5D) 4 [Kodama's Reach](https://web.archive.org/web/20060712000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKodama%5D+%5BReach%5D) 4 [Vital Surge](https://web.archive.org/web/20060712000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVital%5D+%5BSurge%5D) 4 [Genju of the Cedars](https://web.archive.org/web/20060712000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGenju%5D+%5Bof%5D+%5Bthe%5D+%5BCedars%5D) 
-
-##### Colorless (27)
-
-12 [Forest](https://web.archive.org/web/20060712000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 7 [Mountain](https://web.archive.org/web/20060712000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 4 [Karplusan Forest](https://web.archive.org/web/20060712000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKarplusan%5D+%5BForest%5D) 1 [Miren, the Moaning Well](https://web.archive.org/web/20060712000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMiren,%5D+%5Bthe%5D+%5BMoaning%5D+%5BWell%5D) 3 [Baku Altar](https://web.archive.org/web/20060712000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBaku%5D+%5BAltar%5D) 
-
-60 Cards 
-
-##### 1 (10)
-
-2 [Hana Kami](https://web.archive.org/web/20060712000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHana%5D+%5BKami%5D) 4 [Lava Spike](https://web.archive.org/web/20060712000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLava%5D+%5BSpike%5D) 4 [Genju of the Cedars](https://web.archive.org/web/20060712000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGenju%5D+%5Bof%5D+%5Bthe%5D+%5BCedars%5D) 
-
-##### 2 (11)
-
-4 [Glacial Ray](https://web.archive.org/web/20060712000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGlacial%5D+%5BRay%5D) 4 [Vital Surge](https://web.archive.org/web/20060712000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVital%5D+%5BSurge%5D) 3 [Baku Altar](https://web.archive.org/web/20060712000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBaku%5D+%5BAltar%5D) 
-
-##### 3 (4)
-
-4 [Kodama's Reach](https://web.archive.org/web/20060712000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKodama%5D+%5BReach%5D) 
-
-##### 4 (11)
-
-4 [Foster](https://web.archive.org/web/20060712000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFoster%5D) 4 [Ire of Kaminari](https://web.archive.org/web/20060712000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIre%5D+%5Bof%5D+%5BKaminari%5D) 3 [Blind with Anger](https://web.archive.org/web/20060712000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlind%5D+%5Bwith%5D+%5BAnger%5D) 
-
-36 Cards 
-
-##### Common (41)
-
-12 [Forest](https://web.archive.org/web/20060712000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 7 [Mountain](https://web.archive.org/web/20060712000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 2 [Hana Kami](https://web.archive.org/web/20060712000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHana%5D+%5BKami%5D) 4 [Ire of Kaminari](https://web.archive.org/web/20060712000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIre%5D+%5Bof%5D+%5BKaminari%5D) 4 [Lava Spike](https://web.archive.org/web/20060712000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLava%5D+%5BSpike%5D) 4 [Glacial Ray](https://web.archive.org/web/20060712000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGlacial%5D+%5BRay%5D) 4 [Kodama's Reach](https://web.archive.org/web/20060712000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKodama%5D+%5BReach%5D) 4 [Vital Surge](https://web.archive.org/web/20060712000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVital%5D+%5BSurge%5D) 
-
-##### Uncommon (7)
-
-3 [Blind with Anger](https://web.archive.org/web/20060712000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlind%5D+%5Bwith%5D+%5BAnger%5D) 4 [Genju of the Cedars](https://web.archive.org/web/20060712000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGenju%5D+%5Bof%5D+%5Bthe%5D+%5BCedars%5D) 
-
-##### Rare (12)
-
-4 [Karplusan Forest](https://web.archive.org/web/20060712000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKarplusan%5D+%5BForest%5D) 1 [Miren, the Moaning Well](https://web.archive.org/web/20060712000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMiren,%5D+%5Bthe%5D+%5BMoaning%5D+%5BWell%5D) 4 [Foster](https://web.archive.org/web/20060712000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFoster%5D) 3 [Baku Altar](https://web.archive.org/web/20060712000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBaku%5D+%5BAltar%5D) 
-
-60 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-
-[Deal Another Hand](https://web.archive.org/web/20060712000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Karplusan+Forest)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Kodama%27s+Reach)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Genju+of+the+Cedars)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Ire+of+Kaminari)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Kodama%27s+Reach)
-
-a:14:{i:0;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"12";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Forest";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"7";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Mountain";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Karplusan Forest";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:23:"Miren, the Moaning Well";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Hana Kami";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Foster";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Ire of Kaminari";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Lava Spike";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Glacial Ray";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Kodama's Reach";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Vital Surge";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Blind with Anger";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Genju of the Cedars";s:22:"field\_card\_image\_front";a:0:{}}}i:13;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Baku Altar";s:22:"field\_card\_image\_front";a:0:{}}}} 
+<section class="archive-deck" data-deck id="australian_for_broken__mok_standard_legal">
+<h2>Australian for Broken – MoK Standard Legal</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (2)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHana%5D+%5BKami%5D">Hana Kami</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (8)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLava%5D+%5BSpike%5D">Lava Spike</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKodama%5D+%5BReach%5D">Kodama's Reach</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (15)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIre%5D+%5Bof%5D+%5BKaminari%5D">Ire of Kaminari</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGlacial%5D+%5BRay%5D">Glacial Ray</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVital%5D+%5BSurge%5D">Vital Surge</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBlind%5D+%5Bwith%5D+%5BAnger%5D">Blind with Anger</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (3)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBaku%5D+%5BAltar%5D">Baku Altar</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (8)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFoster%5D">Foster</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGenju%5D+%5Bof%5D+%5Bthe%5D+%5BCedars%5D">Genju of the Cedars</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (24)</h4>
+<ul>
+<li data-quantity="12"><span class="archive-deck-quantity">12</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D">Forest</a></li>
+<li data-quantity="7"><span class="archive-deck-quantity">7</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D">Mountain</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKarplusan%5D+%5BForest%5D">Karplusan Forest</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMiren,%5D+%5Bthe%5D+%5BMoaning%5D+%5BWell%5D">Miren, the Moaning Well</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 ### Charismatic for the People
 
 With the release of *Betrayers of Kamigawa* came one of my favourite combos ever: [Ronin Cliffrider](https://web.archive.org/web/20060712000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Ronin+Cliffrider) and [Neko-Te](https://web.archive.org/web/20060712000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Neko-Te). Since the ninja weapon doesn't require the damage to be combat damage, the Cliffrider's ability will effectively lock-down all of your opponent's creatures for the rest of the game. Why stop there, though? Keeping your opponent's guys tapped is less impressive when you could just steal them instead. How? [Charisma](https://web.archive.org/web/20060712000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Charisma)! Since that card doesn't require the damage to be combat damage either, now the smooth-talking Samurai will cause all of your enemies to turn coats and join your side, where you can do with them as you please (I recommend sacrificing them to Miren). In case you can't find the Cliffrider, [Kris Mage](https://web.archive.org/web/20060712000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kris+Mage), [Arc Mage](https://web.archive.org/web/20060712000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Arc+Mage), [Stinging Barrier](https://web.archive.org/web/20060712000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Stinging+Barrier), and [Kumano, Master Yamabushi](https://web.archive.org/web/20060712000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Kumano%2C+Master+Yamabushi) do a fine job of Charismatically pinging. [Thieving Magpie](https://web.archive.org/web/20060712000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Thieving+Magpie) seems a little out of place in the deck, but it's there to keep the cards flowing for the two Mages.
 
-#### Co-Ping Mechanism – MOK Standard Legal
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (22)
-
-4 [Kris Mage](https://web.archive.org/web/20060712000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKris%5D+%5BMage%5D) 4 [Arc Mage](https://web.archive.org/web/20060712000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArc%5D+%5BMage%5D) 3 [Stinging Barrier](https://web.archive.org/web/20060712000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStinging%5D+%5BBarrier%5D) 4 [Thieving Magpie](https://web.archive.org/web/20060712000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThieving%5D+%5BMagpie%5D) 4 [Ronin Cliffrider](https://web.archive.org/web/20060712000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRonin%5D+%5BCliffrider%5D) 3 [Kumano, Master Yamabushi](https://web.archive.org/web/20060712000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKumano,%5D+%5BMaster%5D+%5BYamabushi%5D) 
-
-##### Instant (4)
-
-4 [Mana Leak](https://web.archive.org/web/20060712000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMana%5D+%5BLeak%5D) 
-
-##### Artifact (6)
-
-4 [Neko-Te](https://web.archive.org/web/20060712000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNeko-Te%5D) 1 [Eye of Ramos](https://web.archive.org/web/20060712000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEye%5D+%5Bof%5D+%5BRamos%5D) 1 [Heart of Ramos](https://web.archive.org/web/20060712000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHeart%5D+%5Bof%5D+%5BRamos%5D) 
-
-##### Enchantment (4)
-
-4 [Charisma](https://web.archive.org/web/20060712000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCharisma%5D) 
-
-##### Land (24)
-
-8 [Mountain](https://web.archive.org/web/20060712000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 7 [Island](https://web.archive.org/web/20060712000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 4 [Shivan Reef](https://web.archive.org/web/20060712000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShivan%5D+%5BReef%5D) 4 [Tendo Ice Bridge](https://web.archive.org/web/20060712000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTendo%5D+%5BIce%5D+%5BBridge%5D) 1 [Miren, the Moaning Well](https://web.archive.org/web/20060712000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMiren,%5D+%5Bthe%5D+%5BMoaning%5D+%5BWell%5D) 
-
-60 Cards 
-
-##### Blue (15)
-
-3 [Stinging Barrier](https://web.archive.org/web/20060712000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStinging%5D+%5BBarrier%5D) 4 [Thieving Magpie](https://web.archive.org/web/20060712000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThieving%5D+%5BMagpie%5D) 4 [Mana Leak](https://web.archive.org/web/20060712000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMana%5D+%5BLeak%5D) 4 [Charisma](https://web.archive.org/web/20060712000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCharisma%5D) 
-
-##### Red (15)
-
-4 [Kris Mage](https://web.archive.org/web/20060712000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKris%5D+%5BMage%5D) 4 [Arc Mage](https://web.archive.org/web/20060712000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArc%5D+%5BMage%5D) 4 [Ronin Cliffrider](https://web.archive.org/web/20060712000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRonin%5D+%5BCliffrider%5D) 3 [Kumano, Master Yamabushi](https://web.archive.org/web/20060712000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKumano,%5D+%5BMaster%5D+%5BYamabushi%5D) 
-
-##### Colorless (30)
-
-8 [Mountain](https://web.archive.org/web/20060712000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 7 [Island](https://web.archive.org/web/20060712000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 4 [Shivan Reef](https://web.archive.org/web/20060712000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShivan%5D+%5BReef%5D) 4 [Tendo Ice Bridge](https://web.archive.org/web/20060712000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTendo%5D+%5BIce%5D+%5BBridge%5D) 1 [Miren, the Moaning Well](https://web.archive.org/web/20060712000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMiren,%5D+%5Bthe%5D+%5BMoaning%5D+%5BWell%5D) 4 [Neko-Te](https://web.archive.org/web/20060712000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNeko-Te%5D) 1 [Eye of Ramos](https://web.archive.org/web/20060712000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEye%5D+%5Bof%5D+%5BRamos%5D) 1 [Heart of Ramos](https://web.archive.org/web/20060712000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHeart%5D+%5Bof%5D+%5BRamos%5D) 
-
-60 Cards 
-
-##### 1 (4)
-
-4 [Kris Mage](https://web.archive.org/web/20060712000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKris%5D+%5BMage%5D) 
-
-##### 2 (4)
-
-4 [Mana Leak](https://web.archive.org/web/20060712000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMana%5D+%5BLeak%5D) 
-
-##### 3 (14)
-
-4 [Arc Mage](https://web.archive.org/web/20060712000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArc%5D+%5BMage%5D) 4 [Charisma](https://web.archive.org/web/20060712000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCharisma%5D) 4 [Neko-Te](https://web.archive.org/web/20060712000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNeko-Te%5D) 1 [Eye of Ramos](https://web.archive.org/web/20060712000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEye%5D+%5Bof%5D+%5BRamos%5D) 1 [Heart of Ramos](https://web.archive.org/web/20060712000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHeart%5D+%5Bof%5D+%5BRamos%5D) 
-
-##### 4 (7)
-
-3 [Stinging Barrier](https://web.archive.org/web/20060712000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStinging%5D+%5BBarrier%5D) 4 [Thieving Magpie](https://web.archive.org/web/20060712000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThieving%5D+%5BMagpie%5D) 
-
-##### 5 (7)
-
-4 [Ronin Cliffrider](https://web.archive.org/web/20060712000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRonin%5D+%5BCliffrider%5D) 3 [Kumano, Master Yamabushi](https://web.archive.org/web/20060712000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKumano,%5D+%5BMaster%5D+%5BYamabushi%5D) 
-
-36 Cards 
-
-##### Common (26)
-
-8 [Mountain](https://web.archive.org/web/20060712000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 7 [Island](https://web.archive.org/web/20060712000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 4 [Kris Mage](https://web.archive.org/web/20060712000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKris%5D+%5BMage%5D) 3 [Stinging Barrier](https://web.archive.org/web/20060712000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStinging%5D+%5BBarrier%5D) 4 [Mana Leak](https://web.archive.org/web/20060712000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMana%5D+%5BLeak%5D) 
-
-##### Uncommon (12)
-
-4 [Arc Mage](https://web.archive.org/web/20060712000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArc%5D+%5BMage%5D) 4 [Thieving Magpie](https://web.archive.org/web/20060712000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThieving%5D+%5BMagpie%5D) 4 [Ronin Cliffrider](https://web.archive.org/web/20060712000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRonin%5D+%5BCliffrider%5D) 
-
-##### Rare (22)
-
-4 [Shivan Reef](https://web.archive.org/web/20060712000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShivan%5D+%5BReef%5D) 4 [Tendo Ice Bridge](https://web.archive.org/web/20060712000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTendo%5D+%5BIce%5D+%5BBridge%5D) 1 [Miren, the Moaning Well](https://web.archive.org/web/20060712000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMiren,%5D+%5Bthe%5D+%5BMoaning%5D+%5BWell%5D) 3 [Kumano, Master Yamabushi](https://web.archive.org/web/20060712000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKumano,%5D+%5BMaster%5D+%5BYamabushi%5D) 4 [Charisma](https://web.archive.org/web/20060712000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCharisma%5D) 4 [Neko-Te](https://web.archive.org/web/20060712000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNeko-Te%5D) 1 [Eye of Ramos](https://web.archive.org/web/20060712000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEye%5D+%5Bof%5D+%5BRamos%5D) 1 [Heart of Ramos](https://web.archive.org/web/20060712000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHeart%5D+%5Bof%5D+%5BRamos%5D) 
-
-60 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-
-[Deal Another Hand](https://web.archive.org/web/20060712000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Kris+Mage)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Arc+Mage)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Ronin+Cliffrider)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Thieving+Magpie)
-
-a:16:{i:0;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"8";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Mountain";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"7";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Island";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Shivan Reef";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Tendo Ice Bridge";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:23:"Miren, the Moaning Well";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Kris Mage";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Arc Mage";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Stinging Barrier";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Thieving Magpie";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Ronin Cliffrider";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:24:"Kumano, Master Yamabushi";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Mana Leak";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Charisma";s:22:"field\_card\_image\_front";a:0:{}}}i:13;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:7:"Neko-Te";s:22:"field\_card\_image\_front";a:0:{}}}i:14;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Eye of Ramos";s:22:"field\_card\_image\_front";a:0:{}}}i:15;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Heart of Ramos";s:22:"field\_card\_image\_front";a:0:{}}}} 
+<section class="archive-deck" data-deck id="co-ping_mechanism__mok_standard_legal">
+<h2>Co-Ping Mechanism – MOK Standard Legal</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (22)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKris%5D+%5BMage%5D">Kris Mage</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BArc%5D+%5BMage%5D">Arc Mage</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BStinging%5D+%5BBarrier%5D">Stinging Barrier</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThieving%5D+%5BMagpie%5D">Thieving Magpie</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRonin%5D+%5BCliffrider%5D">Ronin Cliffrider</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKumano,%5D+%5BMaster%5D+%5BYamabushi%5D">Kumano, Master Yamabushi</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMana%5D+%5BLeak%5D">Mana Leak</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (6)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNeko-Te%5D">Neko-Te</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEye%5D+%5Bof%5D+%5BRamos%5D">Eye of Ramos</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHeart%5D+%5Bof%5D+%5BRamos%5D">Heart of Ramos</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCharisma%5D">Charisma</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (24)</h4>
+<ul>
+<li data-quantity="8"><span class="archive-deck-quantity">8</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D">Mountain</a></li>
+<li data-quantity="7"><span class="archive-deck-quantity">7</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D">Island</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShivan%5D+%5BReef%5D">Shivan Reef</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTendo%5D+%5BIce%5D+%5BBridge%5D">Tendo Ice Bridge</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMiren,%5D+%5Bthe%5D+%5BMoaning%5D+%5BWell%5D">Miren, the Moaning Well</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 ### Kickin' Assets and Liabilities
 
@@ -404,113 +279,60 @@ One of the major sub-themes of Masques Block is “accounting.” [Credit Vouche
 
 Of these cards, the one that gets me the most excited is [Liability](https://web.archive.org/web/20060712000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Liability). Maybe it's because I'm such a fan of debt, or losing life, but I've gotta say, “Owing money is a real hoot!” One card that gets better with [Liability](https://web.archive.org/web/20060712000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Liability) is *Saviors of Kamigawa*'s [Choice of Damnations](https://web.archive.org/web/20060712000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Choice+of+Damnations). Now your opponent gets to choose between even worse damnations, like being forced to watch the Surreal Life or being a Montreal Expos fan. With [Liability](https://web.archive.org/web/20060712000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Liability) (or [Patron of the Nezumi](https://web.archive.org/web/20060712000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Patron+of+the+Nezumi)) kicking around, your opponent will generally be better off choosing a higher number, since they will end up losing life to [Liability](https://web.archive.org/web/20060712000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Liability) anyway if they choose a lower one. Obviously, this combo gets better when your opponent has a ton of permanents on the table. But what if your opponent doesn't have many permanents? We'll just give ‘em some, with Infernal [Genesis](https://web.archive.org/web/20060712000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Genesis) and [Forbidden Orchard](https://web.archive.org/web/20060712000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Forbidden+Orchard). What if the tokens you give them get out of control? Use [Night of Souls' Betrayal](https://web.archive.org/web/20060712000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Night+of+Souls%27+Betrayal). With [Patron of the Nezumi](https://web.archive.org/web/20060712000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Patron+of+the+Nezumi), [Infernal Genesis](https://web.archive.org/web/20060712000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Infernal+Genesis), and [Night of Souls' Betrayal](https://web.archive.org/web/20060712000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Night+of+Souls%27+Betrayal) on the table, your opponent will lose life equal to the converted mana-cost of the card on top of his or her library each upkeep. ([Infernal Genesis](https://web.archive.org/web/20060712000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Infernal+Genesis) makes tokens, [Night of Souls' Betrayal](https://web.archive.org/web/20060712000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Night+of+Souls%27+Betrayal) kills them, the Patron causes life-loss).
 
-#### Fishing with Bob Nezumi – MOK Standard Legal
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (3)
-
-3 [Patron of the Nezumi](https://web.archive.org/web/20060712000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPatron%5D+%5Bof%5D+%5Bthe%5D+%5BNezumi%5D) 
-
-##### Sorcery (11)
-
-3 [Choice of Damnations](https://web.archive.org/web/20060712000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChoice%5D+%5Bof%5D+%5BDamnations%5D) 4 [Vicious Hunger](https://web.archive.org/web/20060712000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVicious%5D+%5BHunger%5D) 4 [Diabolic Tutor](https://web.archive.org/web/20060712000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDiabolic%5D+%5BTutor%5D) 
-
-##### Instant (8)
-
-4 [Sickening Shoal](https://web.archive.org/web/20060712000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSickening%5D+%5BShoal%5D) 4 [Dark Ritual](https://web.archive.org/web/20060712000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDark%5D+%5BRitual%5D) 
-
-##### Artifact (3)
-
-3 [Sensei's Divining Top](https://web.archive.org/web/20060712000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSensei%5D+%5BDivining%5D+%5BTop%5D) 
-
-##### Enchantment (10)
-
-4 [Liability](https://web.archive.org/web/20060712000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLiability%5D) 3 [Infernal Genesis](https://web.archive.org/web/20060712000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInfernal%5D+%5BGenesis%5D) 2 [Night of Souls' Betrayal](https://web.archive.org/web/20060712000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNight%5D+%5Bof%5D+%5BSouls%27%5D+%5BBetrayal%5D) 1 [Moonlit Wake](https://web.archive.org/web/20060712000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMoonlit%5D+%5BWake%5D) 
-
-##### Land (25)
-
-17 [Swamp](https://web.archive.org/web/20060712000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 4 [Caves of Koilos](https://web.archive.org/web/20060712000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCaves%5D+%5Bof%5D+%5BKoilos%5D) 4 [Forbidden Orchard](https://web.archive.org/web/20060712000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForbidden%5D+%5BOrchard%5D) 
-
-60 Cards 
-
-##### White (1)
-
-1 [Moonlit Wake](https://web.archive.org/web/20060712000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMoonlit%5D+%5BWake%5D) 
-
-##### Black (31)
-
-3 [Patron of the Nezumi](https://web.archive.org/web/20060712000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPatron%5D+%5Bof%5D+%5Bthe%5D+%5BNezumi%5D) 4 [Liability](https://web.archive.org/web/20060712000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLiability%5D) 3 [Choice of Damnations](https://web.archive.org/web/20060712000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChoice%5D+%5Bof%5D+%5BDamnations%5D) 3 [Infernal Genesis](https://web.archive.org/web/20060712000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInfernal%5D+%5BGenesis%5D) 4 [Sickening Shoal](https://web.archive.org/web/20060712000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSickening%5D+%5BShoal%5D) 4 [Vicious Hunger](https://web.archive.org/web/20060712000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVicious%5D+%5BHunger%5D) 2 [Night of Souls' Betrayal](https://web.archive.org/web/20060712000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNight%5D+%5Bof%5D+%5BSouls%27%5D+%5BBetrayal%5D) 4 [Diabolic Tutor](https://web.archive.org/web/20060712000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDiabolic%5D+%5BTutor%5D) 4 [Dark Ritual](https://web.archive.org/web/20060712000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDark%5D+%5BRitual%5D) 
-
-##### Colorless (28)
-
-17 [Swamp](https://web.archive.org/web/20060712000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 4 [Caves of Koilos](https://web.archive.org/web/20060712000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCaves%5D+%5Bof%5D+%5BKoilos%5D) 4 [Forbidden Orchard](https://web.archive.org/web/20060712000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForbidden%5D+%5BOrchard%5D) 3 [Sensei's Divining Top](https://web.archive.org/web/20060712000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSensei%5D+%5BDivining%5D+%5BTop%5D) 
-
-60 Cards 
-
-##### 1 (7)
-
-4 [Dark Ritual](https://web.archive.org/web/20060712000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDark%5D+%5BRitual%5D) 3 [Sensei's Divining Top](https://web.archive.org/web/20060712000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSensei%5D+%5BDivining%5D+%5BTop%5D) 
-
-##### 2 (8)
-
-4 [Sickening Shoal](https://web.archive.org/web/20060712000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSickening%5D+%5BShoal%5D) 4 [Vicious Hunger](https://web.archive.org/web/20060712000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVicious%5D+%5BHunger%5D) 
-
-##### 3 (5)
-
-4 [Liability](https://web.archive.org/web/20060712000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLiability%5D) 1 [Moonlit Wake](https://web.archive.org/web/20060712000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMoonlit%5D+%5BWake%5D) 
-
-##### 4 (6)
-
-2 [Night of Souls' Betrayal](https://web.archive.org/web/20060712000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNight%5D+%5Bof%5D+%5BSouls%27%5D+%5BBetrayal%5D) 4 [Diabolic Tutor](https://web.archive.org/web/20060712000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDiabolic%5D+%5BTutor%5D) 
-
-##### 6 (6)
-
-3 [Choice of Damnations](https://web.archive.org/web/20060712000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChoice%5D+%5Bof%5D+%5BDamnations%5D) 3 [Infernal Genesis](https://web.archive.org/web/20060712000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInfernal%5D+%5BGenesis%5D) 
-
-##### 7 (3)
-
-3 [Patron of the Nezumi](https://web.archive.org/web/20060712000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPatron%5D+%5Bof%5D+%5Bthe%5D+%5BNezumi%5D) 
-
-35 Cards 
-
-##### Common (21)
-
-17 [Swamp](https://web.archive.org/web/20060712000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 4 [Vicious Hunger](https://web.archive.org/web/20060712000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVicious%5D+%5BHunger%5D) 
-
-##### Uncommon (5)
-
-4 [Diabolic Tutor](https://web.archive.org/web/20060712000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDiabolic%5D+%5BTutor%5D) 1 [Moonlit Wake](https://web.archive.org/web/20060712000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMoonlit%5D+%5BWake%5D) 
-
-##### Rare (31)
-
-4 [Caves of Koilos](https://web.archive.org/web/20060712000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCaves%5D+%5Bof%5D+%5BKoilos%5D) 4 [Forbidden Orchard](https://web.archive.org/web/20060712000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForbidden%5D+%5BOrchard%5D) 3 [Patron of the Nezumi](https://web.archive.org/web/20060712000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPatron%5D+%5Bof%5D+%5Bthe%5D+%5BNezumi%5D) 4 [Liability](https://web.archive.org/web/20060712000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLiability%5D) 3 [Choice of Damnations](https://web.archive.org/web/20060712000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChoice%5D+%5Bof%5D+%5BDamnations%5D) 3 [Infernal Genesis](https://web.archive.org/web/20060712000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInfernal%5D+%5BGenesis%5D) 4 [Sickening Shoal](https://web.archive.org/web/20060712000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSickening%5D+%5BShoal%5D) 2 [Night of Souls' Betrayal](https://web.archive.org/web/20060712000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNight%5D+%5Bof%5D+%5BSouls%27%5D+%5BBetrayal%5D) 4 [Dark Ritual](https://web.archive.org/web/20060712000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDark%5D+%5BRitual%5D) 
-
-##### Mythic (3)
-
-3 [Sensei's Divining Top](https://web.archive.org/web/20060712000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSensei%5D+%5BDivining%5D+%5BTop%5D) 
-
-60 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-
-[Deal Another Hand](https://web.archive.org/web/20060712000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Sensei%27s+Divining+Top)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Diabolic+Tutor)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Vicious+Hunger)
-
-a:14:{i:0;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"17";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:5:"Swamp";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Caves of Koilos";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Forbidden Orchard";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Patron of the Nezumi";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Liability";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Choice of Damnations";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Infernal Genesis";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Sickening Shoal";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Vicious Hunger";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:24:"Night of Souls' Betrayal";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Diabolic Tutor";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Dark Ritual";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:21:"Sensei's Divining Top";s:22:"field\_card\_image\_front";a:0:{}}}i:13;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Moonlit Wake";s:22:"field\_card\_image\_front";a:0:{}}}} 
+<section class="archive-deck" data-deck id="fishing_with_bob_nezumi__mok_standard_legal">
+<h2>Fishing with Bob Nezumi – MOK Standard Legal</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (3)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPatron%5D+%5Bof%5D+%5Bthe%5D+%5BNezumi%5D">Patron of the Nezumi</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (11)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChoice%5D+%5Bof%5D+%5BDamnations%5D">Choice of Damnations</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVicious%5D+%5BHunger%5D">Vicious Hunger</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDiabolic%5D+%5BTutor%5D">Diabolic Tutor</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (8)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSickening%5D+%5BShoal%5D">Sickening Shoal</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDark%5D+%5BRitual%5D">Dark Ritual</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (3)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSensei%5D+%5BDivining%5D+%5BTop%5D">Sensei's Divining Top</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (10)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLiability%5D">Liability</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInfernal%5D+%5BGenesis%5D">Infernal Genesis</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNight%5D+%5Bof%5D+%5BSouls%27%5D+%5BBetrayal%5D">Night of Souls' Betrayal</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMoonlit%5D+%5BWake%5D">Moonlit Wake</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (25)</h4>
+<ul>
+<li data-quantity="17"><span class="archive-deck-quantity">17</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D">Swamp</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCaves%5D+%5Bof%5D+%5BKoilos%5D">Caves of Koilos</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForbidden%5D+%5BOrchard%5D">Forbidden Orchard</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 If you wanted to make a non-MOK version of this deck, I would recommend [Netherborn Phalanx](https://web.archive.org/web/20060712000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Netherborn+Phalanx), which goes well with [Infernal Genesis](https://web.archive.org/web/20060712000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Infernal+Genesis) and fetches it while also being able to fetch [Choice of Damnations](https://web.archive.org/web/20060712000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Choice+of+Damnations).
 

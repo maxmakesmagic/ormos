@@ -194,100 +194,63 @@ So a prowled [Morsel Theft](https://web.archive.org/web/20080226000000/http://ga
 
 Finally, here's a sample Rogue deck to get the gears turning. It has some staying power, but mostly it's just quick guy into quick prowl, and keeping the pressure on.
 
-#### Essence of Roguery
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (15)
-
-1 [Pestermite](https://web.archive.org/web/20080226000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPestermite%5D) 1 [Paperfin Rascal](https://web.archive.org/web/20080226000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPaperfin%5D+%5BRascal%5D) 2 [Deeptread Merrow](https://web.archive.org/web/20080226000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeeptread%5D+%5BMerrow%5D) 1 [Mulldrifter](https://web.archive.org/web/20080226000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMulldrifter%5D) 1 [Dewdrop Spy](https://web.archive.org/web/20080226000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDewdrop%5D+%5BSpy%5D) 1 [Faerie Harbinger](https://web.archive.org/web/20080226000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFaerie%5D+%5BHarbinger%5D) 2 [Latchkey Faerie](https://web.archive.org/web/20080226000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLatchkey%5D+%5BFaerie%5D) 1 [Prickly Boggart](https://web.archive.org/web/20080226000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPrickly%5D+%5BBoggart%5D) 1 [Ghostly Changeling](https://web.archive.org/web/20080226000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGhostly%5D+%5BChangeling%5D) 1 [Oona's Blackguard](https://web.archive.org/web/20080226000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOona%5D+%5BBlackguard%5D) 1 [Oona's Prowler](https://web.archive.org/web/20080226000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOona%5D+%5BProwler%5D) 1 [Boggart Loggers](https://web.archive.org/web/20080226000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBoggart%5D+%5BLoggers%5D) 1 [Final-Sting Faerie](https://web.archive.org/web/20080226000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFinal-Sting%5D+%5BFaerie%5D) 
-
-##### Sorcery (3)
-
-1 [Noggin Whack](https://web.archive.org/web/20080226000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNoggin%5D+%5BWhack%5D) 1 [Morsel Theft](https://web.archive.org/web/20080226000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMorsel%5D+%5BTheft%5D) 1 [Revive the Fallen](https://web.archive.org/web/20080226000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRevive%5D+%5Bthe%5D+%5BFallen%5D) 
-
-##### Instant (2)
-
-1 [Broken Ambitions](https://web.archive.org/web/20080226000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBroken%5D+%5BAmbitions%5D) 1 [Whirlpool Whelm](https://web.archive.org/web/20080226000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWhirlpool%5D+%5BWhelm%5D) 
-
-##### Land (17)
-
-9 [Swamp](https://web.archive.org/web/20080226000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 8 [Island](https://web.archive.org/web/20080226000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 
-
-##### Tribal instant (3)
-
-1 [Peppersmoke](https://web.archive.org/web/20080226000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPeppersmoke%5D) 1 [Violet Pall](https://web.archive.org/web/20080226000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BViolet%5D+%5BPall%5D) 1 [Eyeblight's Ending](https://web.archive.org/web/20080226000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEyeblight%5D+%5BEnding%5D) 
-
-40 Cards 
-
-##### Blue (11)
-
-1 [Pestermite](https://web.archive.org/web/20080226000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPestermite%5D) 1 [Paperfin Rascal](https://web.archive.org/web/20080226000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPaperfin%5D+%5BRascal%5D) 2 [Deeptread Merrow](https://web.archive.org/web/20080226000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeeptread%5D+%5BMerrow%5D) 1 [Mulldrifter](https://web.archive.org/web/20080226000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMulldrifter%5D) 1 [Dewdrop Spy](https://web.archive.org/web/20080226000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDewdrop%5D+%5BSpy%5D) 1 [Faerie Harbinger](https://web.archive.org/web/20080226000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFaerie%5D+%5BHarbinger%5D) 2 [Latchkey Faerie](https://web.archive.org/web/20080226000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLatchkey%5D+%5BFaerie%5D) 1 [Broken Ambitions](https://web.archive.org/web/20080226000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBroken%5D+%5BAmbitions%5D) 1 [Whirlpool Whelm](https://web.archive.org/web/20080226000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWhirlpool%5D+%5BWhelm%5D) 
-
-##### Black (12)
-
-1 [Prickly Boggart](https://web.archive.org/web/20080226000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPrickly%5D+%5BBoggart%5D) 1 [Ghostly Changeling](https://web.archive.org/web/20080226000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGhostly%5D+%5BChangeling%5D) 1 [Oona's Blackguard](https://web.archive.org/web/20080226000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOona%5D+%5BBlackguard%5D) 1 [Oona's Prowler](https://web.archive.org/web/20080226000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOona%5D+%5BProwler%5D) 1 [Boggart Loggers](https://web.archive.org/web/20080226000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBoggart%5D+%5BLoggers%5D) 1 [Final-Sting Faerie](https://web.archive.org/web/20080226000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFinal-Sting%5D+%5BFaerie%5D) 1 [Peppersmoke](https://web.archive.org/web/20080226000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPeppersmoke%5D) 1 [Noggin Whack](https://web.archive.org/web/20080226000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNoggin%5D+%5BWhack%5D) 1 [Morsel Theft](https://web.archive.org/web/20080226000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMorsel%5D+%5BTheft%5D) 1 [Violet Pall](https://web.archive.org/web/20080226000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BViolet%5D+%5BPall%5D) 1 [Eyeblight's Ending](https://web.archive.org/web/20080226000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEyeblight%5D+%5BEnding%5D) 1 [Revive the Fallen](https://web.archive.org/web/20080226000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRevive%5D+%5Bthe%5D+%5BFallen%5D) 
-
-##### Colorless (17)
-
-9 [Swamp](https://web.archive.org/web/20080226000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 8 [Island](https://web.archive.org/web/20080226000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 
-
-40 Cards 
-
-##### 1 (3)
-
-1 [Prickly Boggart](https://web.archive.org/web/20080226000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPrickly%5D+%5BBoggart%5D) 1 [Peppersmoke](https://web.archive.org/web/20080226000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPeppersmoke%5D) 1 [Broken Ambitions](https://web.archive.org/web/20080226000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBroken%5D+%5BAmbitions%5D) 
-
-##### 2 (6)
-
-2 [Deeptread Merrow](https://web.archive.org/web/20080226000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeeptread%5D+%5BMerrow%5D) 1 [Oona's Blackguard](https://web.archive.org/web/20080226000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOona%5D+%5BBlackguard%5D) 1 [Oona's Prowler](https://web.archive.org/web/20080226000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOona%5D+%5BProwler%5D) 1 [Revive the Fallen](https://web.archive.org/web/20080226000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRevive%5D+%5Bthe%5D+%5BFallen%5D) 1 [Whirlpool Whelm](https://web.archive.org/web/20080226000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWhirlpool%5D+%5BWhelm%5D) 
-
-##### 3 (6)
-
-1 [Pestermite](https://web.archive.org/web/20080226000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPestermite%5D) 1 [Paperfin Rascal](https://web.archive.org/web/20080226000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPaperfin%5D+%5BRascal%5D) 1 [Dewdrop Spy](https://web.archive.org/web/20080226000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDewdrop%5D+%5BSpy%5D) 1 [Ghostly Changeling](https://web.archive.org/web/20080226000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGhostly%5D+%5BChangeling%5D) 1 [Boggart Loggers](https://web.archive.org/web/20080226000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBoggart%5D+%5BLoggers%5D) 1 [Eyeblight's Ending](https://web.archive.org/web/20080226000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEyeblight%5D+%5BEnding%5D) 
-
-##### 4 (6)
-
-1 [Faerie Harbinger](https://web.archive.org/web/20080226000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFaerie%5D+%5BHarbinger%5D) 2 [Latchkey Faerie](https://web.archive.org/web/20080226000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLatchkey%5D+%5BFaerie%5D) 1 [Final-Sting Faerie](https://web.archive.org/web/20080226000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFinal-Sting%5D+%5BFaerie%5D) 1 [Noggin Whack](https://web.archive.org/web/20080226000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNoggin%5D+%5BWhack%5D) 1 [Morsel Theft](https://web.archive.org/web/20080226000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMorsel%5D+%5BTheft%5D) 
-
-##### 5 (2)
-
-1 [Mulldrifter](https://web.archive.org/web/20080226000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMulldrifter%5D) 1 [Violet Pall](https://web.archive.org/web/20080226000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BViolet%5D+%5BPall%5D) 
-
-23 Cards 
-
-##### Common (35)
-
-9 [Swamp](https://web.archive.org/web/20080226000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 8 [Island](https://web.archive.org/web/20080226000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 1 [Pestermite](https://web.archive.org/web/20080226000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPestermite%5D) 1 [Paperfin Rascal](https://web.archive.org/web/20080226000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPaperfin%5D+%5BRascal%5D) 2 [Deeptread Merrow](https://web.archive.org/web/20080226000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeeptread%5D+%5BMerrow%5D) 1 [Mulldrifter](https://web.archive.org/web/20080226000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMulldrifter%5D) 1 [Dewdrop Spy](https://web.archive.org/web/20080226000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDewdrop%5D+%5BSpy%5D) 2 [Latchkey Faerie](https://web.archive.org/web/20080226000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLatchkey%5D+%5BFaerie%5D) 1 [Prickly Boggart](https://web.archive.org/web/20080226000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPrickly%5D+%5BBoggart%5D) 1 [Ghostly Changeling](https://web.archive.org/web/20080226000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGhostly%5D+%5BChangeling%5D) 1 [Boggart Loggers](https://web.archive.org/web/20080226000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBoggart%5D+%5BLoggers%5D) 1 [Final-Sting Faerie](https://web.archive.org/web/20080226000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFinal-Sting%5D+%5BFaerie%5D) 1 [Peppersmoke](https://web.archive.org/web/20080226000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPeppersmoke%5D) 1 [Morsel Theft](https://web.archive.org/web/20080226000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMorsel%5D+%5BTheft%5D) 1 [Violet Pall](https://web.archive.org/web/20080226000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BViolet%5D+%5BPall%5D) 1 [Broken Ambitions](https://web.archive.org/web/20080226000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBroken%5D+%5BAmbitions%5D) 1 [Eyeblight's Ending](https://web.archive.org/web/20080226000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEyeblight%5D+%5BEnding%5D) 1 [Whirlpool Whelm](https://web.archive.org/web/20080226000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWhirlpool%5D+%5BWhelm%5D) 
-
-##### Uncommon (4)
-
-1 [Faerie Harbinger](https://web.archive.org/web/20080226000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFaerie%5D+%5BHarbinger%5D) 1 [Oona's Blackguard](https://web.archive.org/web/20080226000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOona%5D+%5BBlackguard%5D) 1 [Noggin Whack](https://web.archive.org/web/20080226000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNoggin%5D+%5BWhack%5D) 1 [Revive the Fallen](https://web.archive.org/web/20080226000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRevive%5D+%5Bthe%5D+%5BFallen%5D) 
-
-##### Rare (1)
-
-1 [Oona's Prowler](https://web.archive.org/web/20080226000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOona%5D+%5BProwler%5D) 
-
-40 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-
-[Deal Another Hand](https://web.archive.org/web/20080226000000/https://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Prickly+Boggart)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Morsel+Theft)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Eyeblight%27s+Ending)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Oona%27s+Prowler)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Violet+Pall)
-
-a:23:{i:0;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"9";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:5:"Swamp";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"8";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Island";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Pestermite";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Paperfin Rascal";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Deeptread Merrow";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Mulldrifter";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Dewdrop Spy";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Faerie Harbinger";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Latchkey Faerie";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Prickly Boggart";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Ghostly Changeling";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Oona's Blackguard";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Oona's Prowler";s:22:"field\_card\_image\_front";a:0:{}}}i:13;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Boggart Loggers";s:22:"field\_card\_image\_front";a:0:{}}}i:14;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Final-Sting Faerie";s:22:"field\_card\_image\_front";a:0:{}}}i:15;O:8:"stdClass":3:{s:4:"type";s:14:"tribal instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Peppersmoke";s:22:"field\_card\_image\_front";a:0:{}}}i:16;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Noggin Whack";s:22:"field\_card\_image\_front";a:0:{}}}i:17;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Morsel Theft";s:22:"field\_card\_image\_front";a:0:{}}}i:18;O:8:"stdClass":3:{s:4:"type";s:14:"tribal instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Violet Pall";s:22:"field\_card\_image\_front";a:0:{}}}i:19;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Broken Ambitions";s:22:"field\_card\_image\_front";a:0:{}}}i:20;O:8:"stdClass":3:{s:4:"type";s:14:"tribal instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Eyeblight's Ending";s:22:"field\_card\_image\_front";a:0:{}}}i:21;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Revive the Fallen";s:22:"field\_card\_image\_front";a:0:{}}}i:22;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Whirlpool Whelm";s:22:"field\_card\_image\_front";a:0:{}}}} 
+<section class="archive-deck" data-deck id="essence_of_roguery">
+<h2>Essence of Roguery</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (40)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (15)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPestermite%5D">Pestermite</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPaperfin%5D+%5BRascal%5D">Paperfin Rascal</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDeeptread%5D+%5BMerrow%5D">Deeptread Merrow</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMulldrifter%5D">Mulldrifter</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDewdrop%5D+%5BSpy%5D">Dewdrop Spy</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFaerie%5D+%5BHarbinger%5D">Faerie Harbinger</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BLatchkey%5D+%5BFaerie%5D">Latchkey Faerie</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPrickly%5D+%5BBoggart%5D">Prickly Boggart</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGhostly%5D+%5BChangeling%5D">Ghostly Changeling</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOona%5D+%5BBlackguard%5D">Oona's Blackguard</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOona%5D+%5BProwler%5D">Oona's Prowler</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBoggart%5D+%5BLoggers%5D">Boggart Loggers</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFinal-Sting%5D+%5BFaerie%5D">Final-Sting Faerie</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (3)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNoggin%5D+%5BWhack%5D">Noggin Whack</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMorsel%5D+%5BTheft%5D">Morsel Theft</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRevive%5D+%5Bthe%5D+%5BFallen%5D">Revive the Fallen</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (2)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBroken%5D+%5BAmbitions%5D">Broken Ambitions</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BWhirlpool%5D+%5BWhelm%5D">Whirlpool Whelm</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (17)</h4>
+<ul>
+<li data-quantity="9"><span class="archive-deck-quantity">9</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D">Swamp</a></li>
+<li data-quantity="8"><span class="archive-deck-quantity">8</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D">Island</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Tribal instant (3)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPeppersmoke%5D">Peppersmoke</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BViolet%5D+%5BPall%5D">Violet Pall</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEyeblight%5D+%5BEnding%5D">Eyeblight's Ending</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 Drafting Rogues is dangerous, with big rewards and big risks. In short, it's a lot of fun. I hope you all get the chance at some point to give the archetype a spin. Next week looks like another guest piece, this time from an old **Magic** luminary. Again, feedback is appreciated and important. Enjoy the rest of Rogue Week and thanks for reading.

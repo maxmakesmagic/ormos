@@ -81,110 +81,81 @@ Of course, he’d be even happier if he rode [Lantern of Insight](https://web.ar
 
 “The only thing left is to Top 8 this event.”
 
-#### Zac Elsik’s Lantern Control
-
-##### 
-
-[![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)](https://web.archive.org/web/20150913000000/http://magic.wizards.com/en/decklist/deck-list-13fed2d44ad78cb1ef47fc994ea68ace?n=Zac%20Elsik%E2%80%99s%20Lantern%20Control)
-
-[Lista de deck](#none) [Estatísticas](#none) [Mão de exemplo](#none) 
-
-Ordenar Por 
-
-##### Criatura (3)
-
-3 [Spellskite](https://web.archive.org/web/20150913000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Spellskite]) 
-
-##### Feitiço (10)
-
-4 [Ancient Stirrings](https://web.archive.org/web/20150913000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ancient]+[Stirrings]) 4 [Inquisition of Kozilek](https://web.archive.org/web/20150913000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Inquisition]+[of]+[Kozilek]) 2 [Thoughtseize](https://web.archive.org/web/20150913000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Thoughtseize]) 
-
-##### Mágica Instantânea (4)
-
-2 [Surgical Extraction](https://web.archive.org/web/20150913000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Surgical]+[Extraction]) 2 [Abrupt Decay](https://web.archive.org/web/20150913000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Abrupt]+[Decay]) 
-
-##### Artefato (25)
-
-4 [Lantern of Insight](https://web.archive.org/web/20150913000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Lantern]+[of]+[Insight]) 4 [Ghoulcaller's Bell](https://web.archive.org/web/20150913000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ghoulcaller]+[Bell]) 4 [Codex Shredder](https://web.archive.org/web/20150913000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Codex]+[Shredder]) 4 [Ensnaring Bridge](https://web.archive.org/web/20150913000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ensnaring]+[Bridge]) 4 [Mox Opal](https://web.archive.org/web/20150913000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mox]+[Opal]) 3 [Pithing Needle](https://web.archive.org/web/20150913000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Pithing]+[Needle]) 2 [Pyrite Spellbomb](https://web.archive.org/web/20150913000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Pyrite]+[Spellbomb]) 
-
-##### Encantamento (1)
-
-1 [Ghirapur Æther Grid](https://web.archive.org/web/20150913000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ghirapur]+[%C3%86ther]+[Grid]) 
-
-##### Terreno (17)
-
-4 [Glimmervoid](https://web.archive.org/web/20150913000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Glimmervoid]) 4 [Llanowar Wastes](https://web.archive.org/web/20150913000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Llanowar]+[Wastes]) 2 [Blackcleave Cliffs](https://web.archive.org/web/20150913000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Blackcleave]+[Cliffs]) 1 [Copperline Gorge](https://web.archive.org/web/20150913000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Copperline]+[Gorge]) 1 [Tendo Ice Bridge](https://web.archive.org/web/20150913000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Tendo]+[Ice]+[Bridge]) 1 [Forest](https://web.archive.org/web/20150913000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Forest]) 2 [Ghost Quarter](https://web.archive.org/web/20150913000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ghost]+[Quarter]) 2 [Academy Ruins](https://web.archive.org/web/20150913000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Academy]+[Ruins]) 
-
-60 Cards 
-
-##### Reserva (15)
-
-1 [Pithing Needle](https://web.archive.org/web/20150913000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Pithing]+[Needle]) 4 [Sun Droplet](https://web.archive.org/web/20150913000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sun]+[Droplet]) 3 [Pyroclasm](https://web.archive.org/web/20150913000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Pyroclasm]) 3 [Welding Jar](https://web.archive.org/web/20150913000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Welding]+[Jar]) 2 [Grafdigger's Cage](https://web.archive.org/web/20150913000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Grafdigger]+[Cage]) 1 [Ancient Grudge](https://web.archive.org/web/20150913000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ancient]+[Grudge]) 1 [Nature's Claim](https://web.archive.org/web/20150913000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Nature]+[Claim]) 
-
-##### Preto (8)
-
-4 [Inquisition of Kozilek](https://web.archive.org/web/20150913000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Inquisition]+[of]+[Kozilek]) 2 [Thoughtseize](https://web.archive.org/web/20150913000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Thoughtseize]) 2 [Surgical Extraction](https://web.archive.org/web/20150913000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Surgical]+[Extraction]) 
-
-##### Vermelho (5)
-
-1 [Ghirapur Æther Grid](https://web.archive.org/web/20150913000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ghirapur]+[%C3%86ther]+[Grid]) 3 [Pyroclasm](https://web.archive.org/web/20150913000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Pyroclasm]) 1 [Ancient Grudge](https://web.archive.org/web/20150913000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ancient]+[Grudge]) 
-
-##### Verde (5)
-
-4 [Ancient Stirrings](https://web.archive.org/web/20150913000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ancient]+[Stirrings]) 1 [Nature's Claim](https://web.archive.org/web/20150913000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Nature]+[Claim]) 
-
-##### Multicolorido (2)
-
-2 [Abrupt Decay](https://web.archive.org/web/20150913000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Abrupt]+[Decay]) 
-
-##### Incolor (55)
-
-4 [Lantern of Insight](https://web.archive.org/web/20150913000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Lantern]+[of]+[Insight]) 4 [Ghoulcaller's Bell](https://web.archive.org/web/20150913000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ghoulcaller]+[Bell]) 4 [Codex Shredder](https://web.archive.org/web/20150913000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Codex]+[Shredder]) 4 [Ensnaring Bridge](https://web.archive.org/web/20150913000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ensnaring]+[Bridge]) 4 [Mox Opal](https://web.archive.org/web/20150913000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mox]+[Opal]) 3 [Spellskite](https://web.archive.org/web/20150913000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Spellskite]) 4 [Pithing Needle](https://web.archive.org/web/20150913000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Pithing]+[Needle]) 2 [Pyrite Spellbomb](https://web.archive.org/web/20150913000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Pyrite]+[Spellbomb]) 4 [Glimmervoid](https://web.archive.org/web/20150913000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Glimmervoid]) 4 [Llanowar Wastes](https://web.archive.org/web/20150913000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Llanowar]+[Wastes]) 2 [Blackcleave Cliffs](https://web.archive.org/web/20150913000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Blackcleave]+[Cliffs]) 1 [Copperline Gorge](https://web.archive.org/web/20150913000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Copperline]+[Gorge]) 1 [Tendo Ice Bridge](https://web.archive.org/web/20150913000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Tendo]+[Ice]+[Bridge]) 1 [Forest](https://web.archive.org/web/20150913000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Forest]) 2 [Ghost Quarter](https://web.archive.org/web/20150913000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ghost]+[Quarter]) 2 [Academy Ruins](https://web.archive.org/web/20150913000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Academy]+[Ruins]) 4 [Sun Droplet](https://web.archive.org/web/20150913000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sun]+[Droplet]) 3 [Welding Jar](https://web.archive.org/web/20150913000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Welding]+[Jar]) 2 [Grafdigger's Cage](https://web.archive.org/web/20150913000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Grafdigger]+[Cage]) 
-
-75 Cards 
-
-##### 1 (33)
-
-4 [Lantern of Insight](https://web.archive.org/web/20150913000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Lantern]+[of]+[Insight]) 4 [Ghoulcaller's Bell](https://web.archive.org/web/20150913000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ghoulcaller]+[Bell]) 4 [Codex Shredder](https://web.archive.org/web/20150913000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Codex]+[Shredder]) 4 [Pithing Needle](https://web.archive.org/web/20150913000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Pithing]+[Needle]) 2 [Pyrite Spellbomb](https://web.archive.org/web/20150913000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Pyrite]+[Spellbomb]) 4 [Ancient Stirrings](https://web.archive.org/web/20150913000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ancient]+[Stirrings]) 4 [Inquisition of Kozilek](https://web.archive.org/web/20150913000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Inquisition]+[of]+[Kozilek]) 2 [Thoughtseize](https://web.archive.org/web/20150913000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Thoughtseize]) 2 [Surgical Extraction](https://web.archive.org/web/20150913000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Surgical]+[Extraction]) 2 [Grafdigger's Cage](https://web.archive.org/web/20150913000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Grafdigger]+[Cage]) 1 [Nature's Claim](https://web.archive.org/web/20150913000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Nature]+[Claim]) 
-
-##### 2 (13)
-
-3 [Spellskite](https://web.archive.org/web/20150913000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Spellskite]) 2 [Abrupt Decay](https://web.archive.org/web/20150913000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Abrupt]+[Decay]) 4 [Sun Droplet](https://web.archive.org/web/20150913000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sun]+[Droplet]) 3 [Pyroclasm](https://web.archive.org/web/20150913000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Pyroclasm]) 1 [Ancient Grudge](https://web.archive.org/web/20150913000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ancient]+[Grudge]) 
-
-##### 3 (5)
-
-4 [Ensnaring Bridge](https://web.archive.org/web/20150913000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ensnaring]+[Bridge]) 1 [Ghirapur Æther Grid](https://web.archive.org/web/20150913000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ghirapur]+[%C3%86ther]+[Grid]) 
-
-51 Cards 
-
-##### Comum (16)
-
-4 [Ghoulcaller's Bell](https://web.archive.org/web/20150913000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ghoulcaller]+[Bell]) 2 [Pyrite Spellbomb](https://web.archive.org/web/20150913000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Pyrite]+[Spellbomb]) 4 [Ancient Stirrings](https://web.archive.org/web/20150913000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ancient]+[Stirrings]) 1 [Forest](https://web.archive.org/web/20150913000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Forest]) 3 [Welding Jar](https://web.archive.org/web/20150913000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Welding]+[Jar]) 1 [Ancient Grudge](https://web.archive.org/web/20150913000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ancient]+[Grudge]) 1 [Nature's Claim](https://web.archive.org/web/20150913000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Nature]+[Claim]) 
-
-##### Incomum (22)
-
-4 [Lantern of Insight](https://web.archive.org/web/20150913000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Lantern]+[of]+[Insight]) 4 [Codex Shredder](https://web.archive.org/web/20150913000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Codex]+[Shredder]) 4 [Inquisition of Kozilek](https://web.archive.org/web/20150913000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Inquisition]+[of]+[Kozilek]) 1 [Ghirapur Æther Grid](https://web.archive.org/web/20150913000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ghirapur]+[%C3%86ther]+[Grid]) 2 [Ghost Quarter](https://web.archive.org/web/20150913000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ghost]+[Quarter]) 4 [Sun Droplet](https://web.archive.org/web/20150913000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sun]+[Droplet]) 3 [Pyroclasm](https://web.archive.org/web/20150913000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Pyroclasm]) 
-
-##### Raro (33)
-
-4 [Ensnaring Bridge](https://web.archive.org/web/20150913000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ensnaring]+[Bridge]) 3 [Spellskite](https://web.archive.org/web/20150913000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Spellskite]) 4 [Pithing Needle](https://web.archive.org/web/20150913000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Pithing]+[Needle]) 2 [Thoughtseize](https://web.archive.org/web/20150913000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Thoughtseize]) 2 [Surgical Extraction](https://web.archive.org/web/20150913000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Surgical]+[Extraction]) 2 [Abrupt Decay](https://web.archive.org/web/20150913000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Abrupt]+[Decay]) 4 [Glimmervoid](https://web.archive.org/web/20150913000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Glimmervoid]) 4 [Llanowar Wastes](https://web.archive.org/web/20150913000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Llanowar]+[Wastes]) 2 [Blackcleave Cliffs](https://web.archive.org/web/20150913000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Blackcleave]+[Cliffs]) 1 [Copperline Gorge](https://web.archive.org/web/20150913000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Copperline]+[Gorge]) 1 [Tendo Ice Bridge](https://web.archive.org/web/20150913000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Tendo]+[Ice]+[Bridge]) 2 [Academy Ruins](https://web.archive.org/web/20150913000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Academy]+[Ruins]) 2 [Grafdigger's Cage](https://web.archive.org/web/20150913000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Grafdigger]+[Cage]) 
-
-##### Mítico (4)
-
-4 [Mox Opal](https://web.archive.org/web/20150913000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mox]+[Opal]) 
-
-75 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Lantern+of+Insight) 
-
-[Nova mão](https://web.archive.org/web/20150913000000/http://magic.wizards.com/pt-br)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Abrupt+Decay)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Ghost+Quarter)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Inquisition+of+Kozilek)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Spellskite)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Ghoulcaller%27s+Bell)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Ensnaring+Bridge)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Pithing+Needle)
+<section class="archive-deck" data-deck id="zac_elsiks_lantern_control">
+<h2>Zac Elsik’s Lantern Control</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Criatura (3)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Spellskite]">Spellskite</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Feitiço (10)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ancient]+[Stirrings]">Ancient Stirrings</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Inquisition]+[of]+[Kozilek]">Inquisition of Kozilek</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Thoughtseize]">Thoughtseize</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Mágica Instantânea (4)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Surgical]+[Extraction]">Surgical Extraction</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Abrupt]+[Decay]">Abrupt Decay</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artefato (25)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Lantern]+[of]+[Insight]">Lantern of Insight</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ghoulcaller]+[Bell]">Ghoulcaller's Bell</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Codex]+[Shredder]">Codex Shredder</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ensnaring]+[Bridge]">Ensnaring Bridge</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mox]+[Opal]">Mox Opal</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Pithing]+[Needle]">Pithing Needle</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Pyrite]+[Spellbomb]">Pyrite Spellbomb</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Encantamento (1)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ghirapur]+[%C3%86ther]+[Grid]">Ghirapur Æther Grid</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Terreno (17)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Glimmervoid]">Glimmervoid</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Llanowar]+[Wastes]">Llanowar Wastes</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Blackcleave]+[Cliffs]">Blackcleave Cliffs</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Copperline]+[Gorge]">Copperline Gorge</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Tendo]+[Ice]+[Bridge]">Tendo Ice Bridge</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Forest]">Forest</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ghost]+[Quarter]">Ghost Quarter</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Academy]+[Ruins]">Academy Ruins</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (15)</h3>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Pithing]+[Needle]">Pithing Needle</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sun]+[Droplet]">Sun Droplet</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Pyroclasm]">Pyroclasm</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Welding]+[Jar]">Welding Jar</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Grafdigger]+[Cage]">Grafdigger's Cage</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ancient]+[Grudge]">Ancient Grudge</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Nature]+[Claim]">Nature's Claim</a></li>
+</ul>
+</div>
+</div>
+</div>
+</section>
 
 *   [Return to Grand Prix Oklahoma City 2015 Coverage](https://web.archive.org/web/20150913000000/http://magic.wizards.com/node/659866)

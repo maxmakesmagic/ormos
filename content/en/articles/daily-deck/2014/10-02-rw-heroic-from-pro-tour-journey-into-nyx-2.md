@@ -68,96 +68,66 @@ While the deck can put the opponent on the ropes with blinding speed when it wor
 
 With the return of [Battlefield Forge](https://web.archive.org/web/20141002000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Battlefield+Forge) in **Magic** 2015 and the addition of [Wind-Scarred Crag](https://web.archive.org/web/20141002000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Wind-Scarred+Crag) in *Khans of Tarkir*, this deck becomes a lot more reliable.
 
-#### Stanislav Cifka's RW Heroic
-
-##### 
-
-[![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)](https://web.archive.org/web/20141002000000/http://magic.wizards.com/en/decklist/deck-list-abde088b2b3138ab3fd05c16598d6c09.txt?n=Stanislav%20Cifka%27s%20RW%20Heroic)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (20)
-
-4 [Akroan Crusader](https://web.archive.org/web/20141002000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Akroan%2BCrusader) 4 [Favored Hoplite](https://web.archive.org/web/20141002000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Favored%2BHoplite) 1 [Hero of Iroas](https://web.archive.org/web/20141002000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Hero%2Bof%2BIroas) 3 [Mogis's Warhound](https://web.archive.org/web/20141002000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Mogis%2527s%2BWarhound) 4 [Phalanx Leader](https://web.archive.org/web/20141002000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Phalanx%2BLeader) 4 [Satyr Hoplite](https://web.archive.org/web/20141002000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Satyr%2BHoplite) 
-
-##### Sorcery (4)
-
-4 [Launch the Fleet](https://web.archive.org/web/20141002000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Launch%2Bthe%2BFleet) 
-
-##### Instant (8)
-
-4 [Coordinated Assault](https://web.archive.org/web/20141002000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Coordinated%2BAssault) 4 [Gods Willing](https://web.archive.org/web/20141002000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Gods%2BWilling) 
-
-##### Enchantment (8)
-
-4 [Dragon Mantle](https://web.archive.org/web/20141002000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Dragon%2BMantle) 4 [Ordeal of Purphoros](https://web.archive.org/web/20141002000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Ordeal%2Bof%2BPurphoros) 
-
-##### Land (20)
-
-4 [Mana Confluence](https://web.archive.org/web/20141002000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Mana%2BConfluence) 6 [Mountain](https://web.archive.org/web/20141002000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Mountain) 6 [Plains](https://web.archive.org/web/20141002000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Plains) 4 [Temple of Triumph](https://web.archive.org/web/20141002000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Temple%2Bof%2BTriumph) 
-
-60 Cards 
-
-##### Sideboard (15)
-
-1 [Mogis's Warhound](https://web.archive.org/web/20141002000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Mogis%2527s%2BWarhound) 2 [Brimaz, King of Oreskos](https://web.archive.org/web/20141002000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Brimaz%252C%2BKing%2Bof%2BOreskos) 2 [Chained to the Rocks](https://web.archive.org/web/20141002000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Chained%2Bto%2Bthe%2BRocks) 2 [Fall of the Hammer](https://web.archive.org/web/20141002000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Fall%2Bof%2Bthe%2BHammer) 4 [Lagonna-Band Trailblazer](https://web.archive.org/web/20141002000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Lagonna-Band%2BTrailblazer) 4 [Ordeal of Heliod](https://web.archive.org/web/20141002000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Ordeal%2Bof%2BHeliod) 
-
-##### White (29)
-
-4 [Favored Hoplite](https://web.archive.org/web/20141002000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Favored%2BHoplite) 1 [Hero of Iroas](https://web.archive.org/web/20141002000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Hero%2Bof%2BIroas) 4 [Phalanx Leader](https://web.archive.org/web/20141002000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Phalanx%2BLeader) 4 [Gods Willing](https://web.archive.org/web/20141002000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Gods%2BWilling) 4 [Launch the Fleet](https://web.archive.org/web/20141002000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Launch%2Bthe%2BFleet) 2 [Brimaz, King of Oreskos](https://web.archive.org/web/20141002000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Brimaz%252C%2BKing%2Bof%2BOreskos) 2 [Chained to the Rocks](https://web.archive.org/web/20141002000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Chained%2Bto%2Bthe%2BRocks) 4 [Lagonna-Band Trailblazer](https://web.archive.org/web/20141002000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Lagonna-Band%2BTrailblazer) 4 [Ordeal of Heliod](https://web.archive.org/web/20141002000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Ordeal%2Bof%2BHeliod) 
-
-##### Red (26)
-
-4 [Akroan Crusader](https://web.archive.org/web/20141002000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Akroan%2BCrusader) 4 [Mogis's Warhound](https://web.archive.org/web/20141002000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Mogis%2527s%2BWarhound) 4 [Satyr Hoplite](https://web.archive.org/web/20141002000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Satyr%2BHoplite) 4 [Coordinated Assault](https://web.archive.org/web/20141002000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Coordinated%2BAssault) 4 [Dragon Mantle](https://web.archive.org/web/20141002000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Dragon%2BMantle) 4 [Ordeal of Purphoros](https://web.archive.org/web/20141002000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Ordeal%2Bof%2BPurphoros) 2 [Fall of the Hammer](https://web.archive.org/web/20141002000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Fall%2Bof%2Bthe%2BHammer) 
-
-##### Colorless (20)
-
-4 [Mana Confluence](https://web.archive.org/web/20141002000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Mana%2BConfluence) 6 [Mountain](https://web.archive.org/web/20141002000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Mountain) 6 [Plains](https://web.archive.org/web/20141002000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Plains) 4 [Temple of Triumph](https://web.archive.org/web/20141002000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Temple%2Bof%2BTriumph) 
-
-75 Cards 
-
-##### 1 (34)
-
-4 [Akroan Crusader](https://web.archive.org/web/20141002000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Akroan%2BCrusader) 4 [Favored Hoplite](https://web.archive.org/web/20141002000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Favored%2BHoplite) 4 [Satyr Hoplite](https://web.archive.org/web/20141002000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Satyr%2BHoplite) 4 [Coordinated Assault](https://web.archive.org/web/20141002000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Coordinated%2BAssault) 4 [Dragon Mantle](https://web.archive.org/web/20141002000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Dragon%2BMantle) 4 [Gods Willing](https://web.archive.org/web/20141002000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Gods%2BWilling) 4 [Launch the Fleet](https://web.archive.org/web/20141002000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Launch%2Bthe%2BFleet) 2 [Chained to the Rocks](https://web.archive.org/web/20141002000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Chained%2Bto%2Bthe%2BRocks) 4 [Lagonna-Band Trailblazer](https://web.archive.org/web/20141002000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Lagonna-Band%2BTrailblazer) 
-
-##### 2 (19)
-
-1 [Hero of Iroas](https://web.archive.org/web/20141002000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Hero%2Bof%2BIroas) 4 [Mogis's Warhound](https://web.archive.org/web/20141002000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Mogis%2527s%2BWarhound) 4 [Phalanx Leader](https://web.archive.org/web/20141002000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Phalanx%2BLeader) 4 [Ordeal of Purphoros](https://web.archive.org/web/20141002000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Ordeal%2Bof%2BPurphoros) 2 [Fall of the Hammer](https://web.archive.org/web/20141002000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Fall%2Bof%2Bthe%2BHammer) 4 [Ordeal of Heliod](https://web.archive.org/web/20141002000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Ordeal%2Bof%2BHeliod) 
-
-##### 3 (2)
-
-2 [Brimaz, King of Oreskos](https://web.archive.org/web/20141002000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Brimaz%252C%2BKing%2Bof%2BOreskos) 
-
-55 Cards 
-
-##### Common (34)
-
-6 [Mountain](https://web.archive.org/web/20141002000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Mountain) 6 [Plains](https://web.archive.org/web/20141002000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Plains) 4 [Akroan Crusader](https://web.archive.org/web/20141002000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Akroan%2BCrusader) 4 [Satyr Hoplite](https://web.archive.org/web/20141002000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Satyr%2BHoplite) 4 [Dragon Mantle](https://web.archive.org/web/20141002000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Dragon%2BMantle) 4 [Gods Willing](https://web.archive.org/web/20141002000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Gods%2BWilling) 2 [Fall of the Hammer](https://web.archive.org/web/20141002000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Fall%2Bof%2Bthe%2BHammer) 4 [Lagonna-Band Trailblazer](https://web.archive.org/web/20141002000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Lagonna-Band%2BTrailblazer) 
-
-##### Uncommon (24)
-
-4 [Favored Hoplite](https://web.archive.org/web/20141002000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Favored%2BHoplite) 4 [Mogis's Warhound](https://web.archive.org/web/20141002000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Mogis%2527s%2BWarhound) 4 [Phalanx Leader](https://web.archive.org/web/20141002000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Phalanx%2BLeader) 4 [Coordinated Assault](https://web.archive.org/web/20141002000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Coordinated%2BAssault) 4 [Ordeal of Purphoros](https://web.archive.org/web/20141002000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Ordeal%2Bof%2BPurphoros) 4 [Ordeal of Heliod](https://web.archive.org/web/20141002000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Ordeal%2Bof%2BHeliod) 
-
-##### Rare (15)
-
-4 [Mana Confluence](https://web.archive.org/web/20141002000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Mana%2BConfluence) 4 [Temple of Triumph](https://web.archive.org/web/20141002000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Temple%2Bof%2BTriumph) 1 [Hero of Iroas](https://web.archive.org/web/20141002000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Hero%2Bof%2BIroas) 4 [Launch the Fleet](https://web.archive.org/web/20141002000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Launch%2Bthe%2BFleet) 2 [Chained to the Rocks](https://web.archive.org/web/20141002000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Chained%2Bto%2Bthe%2BRocks) 
-
-##### Mythic (2)
-
-2 [Brimaz, King of Oreskos](https://web.archive.org/web/20141002000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Brimaz%252C%2BKing%2Bof%2BOreskos) 
-
-75 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mana+Confluence) 
-
-[Deal Another Hand](https://web.archive.org/web/20141002000000/http://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mana+Confluence)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mogis%27s+Warhound)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Gods+Willing)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Ordeal+of+Purphoros)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Phalanx+Leader)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mountain)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Gods+Willing)
+<section class="archive-deck" data-deck id="stanislav_cifkas_rw_heroic">
+<h2>Stanislav Cifka's RW Heroic</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (20)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Akroan%2BCrusader">Akroan Crusader</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Favored%2BHoplite">Favored Hoplite</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Hero%2Bof%2BIroas">Hero of Iroas</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Mogis%2527s%2BWarhound">Mogis's Warhound</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Phalanx%2BLeader">Phalanx Leader</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Satyr%2BHoplite">Satyr Hoplite</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Launch%2Bthe%2BFleet">Launch the Fleet</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (8)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Coordinated%2BAssault">Coordinated Assault</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Gods%2BWilling">Gods Willing</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (8)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Dragon%2BMantle">Dragon Mantle</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Ordeal%2Bof%2BPurphoros">Ordeal of Purphoros</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (20)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Mana%2BConfluence">Mana Confluence</a></li>
+<li data-quantity="6"><span class="archive-deck-quantity">6</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Mountain">Mountain</a></li>
+<li data-quantity="6"><span class="archive-deck-quantity">6</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Plains">Plains</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Temple%2Bof%2BTriumph">Temple of Triumph</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (15)</h3>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Mogis%2527s%2BWarhound">Mogis's Warhound</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Brimaz%252C%2BKing%2Bof%2BOreskos">Brimaz, King of Oreskos</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Chained%2Bto%2Bthe%2BRocks">Chained to the Rocks</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Fall%2Bof%2Bthe%2BHammer">Fall of the Hammer</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Lagonna-Band%2BTrailblazer">Lagonna-Band Trailblazer</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Ordeal%2Bof%2BHeliod">Ordeal of Heliod</a></li>
+</ul>
+</div>
+</div>
+</div>
+</section>

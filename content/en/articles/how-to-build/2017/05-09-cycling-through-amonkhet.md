@@ -95,101 +95,55 @@ The most powerful Constructed card with cycling in *Amonkhet* is [Censor](https:
 
 Let's take a look at what a [Drake Haven](https://web.archive.org/web/20170509000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Drake+Haven) deck might look like in Standard.
 
-#### Standard Drake Haven
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (8)
-
-4 [Curator of Mysteries](https://web.archive.org/web/20170509000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCurator%5D+%5Bof%5D+%5BMysteries%5D) 4 [Torrential Gearhulk](https://web.archive.org/web/20170509000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTorrential%5D+%5BGearhulk%5D) 
-
-##### Instant (16)
-
-4 [Renewed Faith](https://web.archive.org/web/20170509000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRenewed%5D+%5BFaith%5D) 4 [Engulf the Shore](https://web.archive.org/web/20170509000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEngulf%5D+%5Bthe%5D+%5BShore%5D) 4 [Hieroglyphic Illumination](https://web.archive.org/web/20170509000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHieroglyphic%5D+%5BIllumination%5D) 4 [Censor](https://web.archive.org/web/20170509000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCensor%5D) 
-
-##### Artifact (4)
-
-4 [Corrupted Grafstone](https://web.archive.org/web/20170509000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCorrupted%5D+%5BGrafstone%5D) 
-
-##### Enchantment (8)
-
-4 [Drake Haven](https://web.archive.org/web/20170509000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDrake%5D+%5BHaven%5D) 4 [Cast Out](https://web.archive.org/web/20170509000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCast%5D+%5BOut%5D) 
-
-##### Land (24)
-
-4 [Irrigated Farmland](https://web.archive.org/web/20170509000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIrrigated%5D+%5BFarmland%5D) 1 [Fetid Pools](https://web.archive.org/web/20170509000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFetid%5D+%5BPools%5D) 4 [Port Town](https://web.archive.org/web/20170509000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPort%5D+%5BTown%5D) 4 [Prairie Stream](https://web.archive.org/web/20170509000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPrairie%5D+%5BStream%5D) 11 [Island](https://web.archive.org/web/20170509000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 
-
-60 Cards 
-
-##### White (8)
-
-4 [Renewed Faith](https://web.archive.org/web/20170509000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRenewed%5D+%5BFaith%5D) 4 [Cast Out](https://web.archive.org/web/20170509000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCast%5D+%5BOut%5D) 
-
-##### Blue (24)
-
-4 [Drake Haven](https://web.archive.org/web/20170509000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDrake%5D+%5BHaven%5D) 4 [Curator of Mysteries](https://web.archive.org/web/20170509000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCurator%5D+%5Bof%5D+%5BMysteries%5D) 4 [Torrential Gearhulk](https://web.archive.org/web/20170509000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTorrential%5D+%5BGearhulk%5D) 4 [Engulf the Shore](https://web.archive.org/web/20170509000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEngulf%5D+%5Bthe%5D+%5BShore%5D) 4 [Hieroglyphic Illumination](https://web.archive.org/web/20170509000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHieroglyphic%5D+%5BIllumination%5D) 4 [Censor](https://web.archive.org/web/20170509000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCensor%5D) 
-
-##### Colorless (28)
-
-4 [Irrigated Farmland](https://web.archive.org/web/20170509000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIrrigated%5D+%5BFarmland%5D) 1 [Fetid Pools](https://web.archive.org/web/20170509000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFetid%5D+%5BPools%5D) 4 [Port Town](https://web.archive.org/web/20170509000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPort%5D+%5BTown%5D) 4 [Prairie Stream](https://web.archive.org/web/20170509000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPrairie%5D+%5BStream%5D) 11 [Island](https://web.archive.org/web/20170509000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 4 [Corrupted Grafstone](https://web.archive.org/web/20170509000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCorrupted%5D+%5BGrafstone%5D) 
-
-60 Cards 
-
-##### 2 (8)
-
-4 [Corrupted Grafstone](https://web.archive.org/web/20170509000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCorrupted%5D+%5BGrafstone%5D) 4 [Censor](https://web.archive.org/web/20170509000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCensor%5D) 
-
-##### 3 (8)
-
-4 [Drake Haven](https://web.archive.org/web/20170509000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDrake%5D+%5BHaven%5D) 4 [Renewed Faith](https://web.archive.org/web/20170509000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRenewed%5D+%5BFaith%5D) 
-
-##### 4 (16)
-
-4 [Curator of Mysteries](https://web.archive.org/web/20170509000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCurator%5D+%5Bof%5D+%5BMysteries%5D) 4 [Engulf the Shore](https://web.archive.org/web/20170509000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEngulf%5D+%5Bthe%5D+%5BShore%5D) 4 [Hieroglyphic Illumination](https://web.archive.org/web/20170509000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHieroglyphic%5D+%5BIllumination%5D) 4 [Cast Out](https://web.archive.org/web/20170509000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCast%5D+%5BOut%5D) 
-
-##### 6 (4)
-
-4 [Torrential Gearhulk](https://web.archive.org/web/20170509000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTorrential%5D+%5BGearhulk%5D) 
-
-36 Cards 
-
-##### Common (19)
-
-11 [Island](https://web.archive.org/web/20170509000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 4 [Renewed Faith](https://web.archive.org/web/20170509000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRenewed%5D+%5BFaith%5D) 4 [Hieroglyphic Illumination](https://web.archive.org/web/20170509000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHieroglyphic%5D+%5BIllumination%5D) 
-
-##### Uncommon (8)
-
-4 [Cast Out](https://web.archive.org/web/20170509000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCast%5D+%5BOut%5D) 4 [Censor](https://web.archive.org/web/20170509000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCensor%5D) 
-
-##### Rare (29)
-
-4 [Drake Haven](https://web.archive.org/web/20170509000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDrake%5D+%5BHaven%5D) 4 [Irrigated Farmland](https://web.archive.org/web/20170509000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIrrigated%5D+%5BFarmland%5D) 1 [Fetid Pools](https://web.archive.org/web/20170509000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFetid%5D+%5BPools%5D) 4 [Port Town](https://web.archive.org/web/20170509000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPort%5D+%5BTown%5D) 4 [Prairie Stream](https://web.archive.org/web/20170509000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPrairie%5D+%5BStream%5D) 4 [Curator of Mysteries](https://web.archive.org/web/20170509000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCurator%5D+%5Bof%5D+%5BMysteries%5D) 4 [Corrupted Grafstone](https://web.archive.org/web/20170509000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCorrupted%5D+%5BGrafstone%5D) 4 [Engulf the Shore](https://web.archive.org/web/20170509000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEngulf%5D+%5Bthe%5D+%5BShore%5D) 
-
-##### Mythic (4)
-
-4 [Torrential Gearhulk](https://web.archive.org/web/20170509000000/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTorrential%5D+%5BGearhulk%5D) 
-
-60 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Drake+Haven)
-
-[Deal Another Hand](https://web.archive.org/web/20170509000000/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Curator+of+Mysteries)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Corrupted+Grafstone)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Drake+Haven)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Torrential+Gearhulk)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Corrupted+Grafstone)
-
-a:14:{i:0;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Drake Haven";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Irrigated Farmland";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Fetid Pools";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Port Town";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Prairie Stream";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"11";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Island";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Curator of Mysteries";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Torrential Gearhulk";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Corrupted Grafstone";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Renewed Faith";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Engulf the Shore";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:25:"Hieroglyphic Illumination";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Cast Out";s:22:"field\_card\_image\_front";a:0:{}}}i:13;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Censor";s:22:"field\_card\_image\_front";a:0:{}}}} 
+<section class="archive-deck" data-deck id="standard_drake_haven">
+<h2>Standard Drake Haven</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (8)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCurator%5D+%5Bof%5D+%5BMysteries%5D">Curator of Mysteries</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTorrential%5D+%5BGearhulk%5D">Torrential Gearhulk</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (16)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRenewed%5D+%5BFaith%5D">Renewed Faith</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEngulf%5D+%5Bthe%5D+%5BShore%5D">Engulf the Shore</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHieroglyphic%5D+%5BIllumination%5D">Hieroglyphic Illumination</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCensor%5D">Censor</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCorrupted%5D+%5BGrafstone%5D">Corrupted Grafstone</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (8)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDrake%5D+%5BHaven%5D">Drake Haven</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCast%5D+%5BOut%5D">Cast Out</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (24)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIrrigated%5D+%5BFarmland%5D">Irrigated Farmland</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFetid%5D+%5BPools%5D">Fetid Pools</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPort%5D+%5BTown%5D">Port Town</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPrairie%5D+%5BStream%5D">Prairie Stream</a></li>
+<li data-quantity="11"><span class="archive-deck-quantity">11</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D">Island</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 This list is based on [Neal Oliver's Drake Haven deck](https://www.channelfireball.com/articles/uw-drake-haven/) from ChannelFireball. I was intrigued by Oliver's use of [Engulf the Shore](https://web.archive.org/web/20170509000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Engulf+the+Shore) and [Corrupted Grafstone](https://web.archive.org/web/20170509000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Corrupted+Grafstone), and wanted to take advantage of those innovations. One thing that seems like it may come up a lot in the new Standard is [Hieroglyphic Illumination](https://web.archive.org/web/20170509000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hieroglyphic+Illumination)'s interaction with [Torrential Gearhulk](https://web.archive.org/web/20170509000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Torrential+Gearhulk). [Glimmer of Genius](https://web.archive.org/web/20170509000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Glimmer+of+Genius) is a very strong card, but there were always a lot of games where we never had a chance to cast it before we have mana for [Torrential Gearhulk](https://web.archive.org/web/20170509000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Torrential+Gearhulk). Now, with [Hieroglyphic Illumination](https://web.archive.org/web/20170509000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Hieroglyphic+Illumination), we can simply pay one mana that we have leftover on turn five and still get a ton of value out of our [Torrential Gearhulk](https://web.archive.org/web/20170509000000/https://gatherer.wizards.com/Pages/Card/Details.aspx?name=Torrential+Gearhulk).
 

@@ -123,102 +123,65 @@ Popular Seattle and online *Magic* retailer Card Kingdom was the focus of some s
 
 [Tezzeret's Touch](https://web.archive.org/web/20170202000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Tezzeret%27s+Touch) is not a Draft all-star. Not only is it two colors, but it's also an Aura, which are generally harder to squeeze value out of in Limited. However, John managed to put the card to work for him during [Grand Prix San Jose](/en/articles/event-coverage/undated/grand-prix-san-jose-2017)'s Top 8 last weekend and clinch first place. Backed by one of *Aether Revolt*'s strongest Limited rares, [Aethersphere Harvester](https://web.archive.org/web/20170202000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Aethersphere+Harvester), John brought his own touch to the game and dominated the competition.
 
-#### John Asbach's Blue-Black Draft
-
-##### 
-
- ![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (10)
-
-1 [Prakhata Club Security](https://web.archive.org/web/20170202000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPrakhata%5D+%5BClub%5D+%5BSecurity%5D) 1 [Thriving Rats](https://web.archive.org/web/20170202000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThriving%5D+%5BRats%5D) 1 [Prakhata Pillar-Bug](https://web.archive.org/web/20170202000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPrakhata%5D+%5BPillar-Bug%5D) 2 [Hinterland Drake](https://web.archive.org/web/20170202000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHinterland%5D+%5BDrake%5D) 1 [Trophy Mage](https://web.archive.org/web/20170202000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTrophy%5D+%5BMage%5D) 2 [Augmenting Automaton](https://web.archive.org/web/20170202000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAugmenting%5D+%5BAutomaton%5D) 1 [Gifted Aetherborn](https://web.archive.org/web/20170202000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGifted%5D+%5BAetherborn%5D) 1 [Midnight Entourage](https://web.archive.org/web/20170202000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMidnight%5D+%5BEntourage%5D) 
-
-##### Sorcery (2)
-
-1 [Daring Demolition](https://web.archive.org/web/20170202000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDaring%5D+%5BDemolition%5D) 1 [Resourceful Return](https://web.archive.org/web/20170202000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BResourceful%5D+%5BReturn%5D) 
-
-##### Instant (2)
-
-1 [Metallic Rebuke](https://web.archive.org/web/20170202000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMetallic%5D+%5BRebuke%5D) 1 [Cruel Finality](https://web.archive.org/web/20170202000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCruel%5D+%5BFinality%5D) 
-
-##### Artifact (5)
-
-1 [Metalspinner's Puzzleknot](https://web.archive.org/web/20170202000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMetalspinner%5D+%5BPuzzleknot%5D) 1 [Aethersphere Harvester](https://web.archive.org/web/20170202000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAethersphere%5D+%5BHarvester%5D) 1 [Daredevil Dragster](https://web.archive.org/web/20170202000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDaredevil%5D+%5BDragster%5D) 1 [Implement of Examination](https://web.archive.org/web/20170202000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BImplement%5D+%5Bof%5D+%5BExamination%5D) 1 [Universal Solvent](https://web.archive.org/web/20170202000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUniversal%5D+%5BSolvent%5D) 
-
-##### Enchantment (4)
-
-2 [Tezzeret's Touch](https://web.archive.org/web/20170202000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTezzeret%5D+%5BTouch%5D) 2 [Ice Over](https://web.archive.org/web/20170202000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIce%5D+%5BOver%5D) 
-
-##### Land (17)
-
-7 [Island](https://web.archive.org/web/20170202000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 9 [Swamp](https://web.archive.org/web/20170202000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 1 [Inventors' Fair](https://web.archive.org/web/20170202000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInventors%27%5D+%5BFair%5D) 
-
-40 Cards 
-
-##### Blue (6)
-
-2 [Hinterland Drake](https://web.archive.org/web/20170202000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHinterland%5D+%5BDrake%5D) 2 [Ice Over](https://web.archive.org/web/20170202000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIce%5D+%5BOver%5D) 1 [Metallic Rebuke](https://web.archive.org/web/20170202000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMetallic%5D+%5BRebuke%5D) 1 [Trophy Mage](https://web.archive.org/web/20170202000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTrophy%5D+%5BMage%5D) 
-
-##### Black (7)
-
-1 [Prakhata Club Security](https://web.archive.org/web/20170202000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPrakhata%5D+%5BClub%5D+%5BSecurity%5D) 1 [Thriving Rats](https://web.archive.org/web/20170202000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThriving%5D+%5BRats%5D) 1 [Cruel Finality](https://web.archive.org/web/20170202000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCruel%5D+%5BFinality%5D) 1 [Daring Demolition](https://web.archive.org/web/20170202000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDaring%5D+%5BDemolition%5D) 1 [Gifted Aetherborn](https://web.archive.org/web/20170202000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGifted%5D+%5BAetherborn%5D) 1 [Midnight Entourage](https://web.archive.org/web/20170202000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMidnight%5D+%5BEntourage%5D) 1 [Resourceful Return](https://web.archive.org/web/20170202000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BResourceful%5D+%5BReturn%5D) 
-
-##### Multi colored (2)
-
-2 [Tezzeret's Touch](https://web.archive.org/web/20170202000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTezzeret%5D+%5BTouch%5D) 
-
-##### Colorless (25)
-
-7 [Island](https://web.archive.org/web/20170202000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 9 [Swamp](https://web.archive.org/web/20170202000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 1 [Inventors' Fair](https://web.archive.org/web/20170202000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInventors%27%5D+%5BFair%5D) 1 [Metalspinner's Puzzleknot](https://web.archive.org/web/20170202000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMetalspinner%5D+%5BPuzzleknot%5D) 1 [Prakhata Pillar-Bug](https://web.archive.org/web/20170202000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPrakhata%5D+%5BPillar-Bug%5D) 1 [Aethersphere Harvester](https://web.archive.org/web/20170202000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAethersphere%5D+%5BHarvester%5D) 2 [Augmenting Automaton](https://web.archive.org/web/20170202000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAugmenting%5D+%5BAutomaton%5D) 1 [Daredevil Dragster](https://web.archive.org/web/20170202000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDaredevil%5D+%5BDragster%5D) 1 [Implement of Examination](https://web.archive.org/web/20170202000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BImplement%5D+%5Bof%5D+%5BExamination%5D) 1 [Universal Solvent](https://web.archive.org/web/20170202000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUniversal%5D+%5BSolvent%5D) 
-
-40 Cards 
-
-##### 1 (3)
-
-2 [Augmenting Automaton](https://web.archive.org/web/20170202000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAugmenting%5D+%5BAutomaton%5D) 1 [Universal Solvent](https://web.archive.org/web/20170202000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUniversal%5D+%5BSolvent%5D) 
-
-##### 2 (6)
-
-1 [Thriving Rats](https://web.archive.org/web/20170202000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThriving%5D+%5BRats%5D) 1 [Metalspinner's Puzzleknot](https://web.archive.org/web/20170202000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMetalspinner%5D+%5BPuzzleknot%5D) 2 [Ice Over](https://web.archive.org/web/20170202000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIce%5D+%5BOver%5D) 1 [Gifted Aetherborn](https://web.archive.org/web/20170202000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGifted%5D+%5BAetherborn%5D) 1 [Resourceful Return](https://web.archive.org/web/20170202000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BResourceful%5D+%5BReturn%5D) 
-
-##### 3 (11)
-
-2 [Tezzeret's Touch](https://web.archive.org/web/20170202000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTezzeret%5D+%5BTouch%5D) 1 [Prakhata Pillar-Bug](https://web.archive.org/web/20170202000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPrakhata%5D+%5BPillar-Bug%5D) 2 [Hinterland Drake](https://web.archive.org/web/20170202000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHinterland%5D+%5BDrake%5D) 1 [Metallic Rebuke](https://web.archive.org/web/20170202000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMetallic%5D+%5BRebuke%5D) 1 [Trophy Mage](https://web.archive.org/web/20170202000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTrophy%5D+%5BMage%5D) 1 [Aethersphere Harvester](https://web.archive.org/web/20170202000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAethersphere%5D+%5BHarvester%5D) 1 [Daredevil Dragster](https://web.archive.org/web/20170202000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDaredevil%5D+%5BDragster%5D) 1 [Implement of Examination](https://web.archive.org/web/20170202000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BImplement%5D+%5Bof%5D+%5BExamination%5D) 1 [Cruel Finality](https://web.archive.org/web/20170202000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCruel%5D+%5BFinality%5D) 
-
-##### 4 (3)
-
-1 [Prakhata Club Security](https://web.archive.org/web/20170202000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPrakhata%5D+%5BClub%5D+%5BSecurity%5D) 1 [Daring Demolition](https://web.archive.org/web/20170202000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDaring%5D+%5BDemolition%5D) 1 [Midnight Entourage](https://web.archive.org/web/20170202000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMidnight%5D+%5BEntourage%5D) 
-
-23 Cards 
-
-##### Common (32)
-
-7 [Island](https://web.archive.org/web/20170202000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 9 [Swamp](https://web.archive.org/web/20170202000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D) 1 [Prakhata Club Security](https://web.archive.org/web/20170202000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPrakhata%5D+%5BClub%5D+%5BSecurity%5D) 1 [Thriving Rats](https://web.archive.org/web/20170202000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThriving%5D+%5BRats%5D) 1 [Metalspinner's Puzzleknot](https://web.archive.org/web/20170202000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMetalspinner%5D+%5BPuzzleknot%5D) 1 [Prakhata Pillar-Bug](https://web.archive.org/web/20170202000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPrakhata%5D+%5BPillar-Bug%5D) 2 [Hinterland Drake](https://web.archive.org/web/20170202000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHinterland%5D+%5BDrake%5D) 2 [Ice Over](https://web.archive.org/web/20170202000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIce%5D+%5BOver%5D) 1 [Metallic Rebuke](https://web.archive.org/web/20170202000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMetallic%5D+%5BRebuke%5D) 2 [Augmenting Automaton](https://web.archive.org/web/20170202000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAugmenting%5D+%5BAutomaton%5D) 1 [Implement of Examination](https://web.archive.org/web/20170202000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BImplement%5D+%5Bof%5D+%5BExamination%5D) 1 [Universal Solvent](https://web.archive.org/web/20170202000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUniversal%5D+%5BSolvent%5D) 1 [Cruel Finality](https://web.archive.org/web/20170202000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCruel%5D+%5BFinality%5D) 1 [Daring Demolition](https://web.archive.org/web/20170202000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDaring%5D+%5BDemolition%5D) 1 [Resourceful Return](https://web.archive.org/web/20170202000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BResourceful%5D+%5BReturn%5D) 
-
-##### Uncommon (5)
-
-2 [Tezzeret's Touch](https://web.archive.org/web/20170202000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTezzeret%5D+%5BTouch%5D) 1 [Trophy Mage](https://web.archive.org/web/20170202000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTrophy%5D+%5BMage%5D) 1 [Daredevil Dragster](https://web.archive.org/web/20170202000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDaredevil%5D+%5BDragster%5D) 1 [Gifted Aetherborn](https://web.archive.org/web/20170202000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGifted%5D+%5BAetherborn%5D) 
-
-##### Rare (3)
-
-1 [Inventors' Fair](https://web.archive.org/web/20170202000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInventors%27%5D+%5BFair%5D) 1 [Aethersphere Harvester](https://web.archive.org/web/20170202000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAethersphere%5D+%5BHarvester%5D) 1 [Midnight Entourage](https://web.archive.org/web/20170202000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMidnight%5D+%5BEntourage%5D) 
-
-40 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Tezzeret%27s+Touch)
-
-[Deal Another Hand](https://web.archive.org/web/20170202000000/http://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Prakhata+Club+Security)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Cruel+Finality)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Ice+Over)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Augmenting+Automaton)
-
-a:22:{i:0;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Tezzeret's Touch";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"7";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Island";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"9";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:5:"Swamp";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Inventors' Fair";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:22:"Prakhata Club Security";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Thriving Rats";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:25:"Metalspinner's Puzzleknot";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Prakhata Pillar-Bug";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Hinterland Drake";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Ice Over";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Metallic Rebuke";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Trophy Mage";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:22:"Aethersphere Harvester";s:22:"field\_card\_image\_front";a:0:{}}}i:13;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Augmenting Automaton";s:22:"field\_card\_image\_front";a:0:{}}}i:14;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Daredevil Dragster";s:22:"field\_card\_image\_front";a:0:{}}}i:15;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:24:"Implement of Examination";s:22:"field\_card\_image\_front";a:0:{}}}i:16;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Universal Solvent";s:22:"field\_card\_image\_front";a:0:{}}}i:17;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Cruel Finality";s:22:"field\_card\_image\_front";a:0:{}}}i:18;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Daring Demolition";s:22:"field\_card\_image\_front";a:0:{}}}i:19;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Gifted Aetherborn";s:22:"field\_card\_image\_front";a:0:{}}}i:20;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Midnight Entourage";s:22:"field\_card\_image\_front";a:0:{}}}i:21;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Resourceful Return";s:22:"field\_card\_image\_front";a:0:{}}}}
+<section class="archive-deck" data-deck id="john_asbachs_blue-black_draft">
+<h2>John Asbach's Blue-Black Draft</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (40)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (10)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPrakhata%5D+%5BClub%5D+%5BSecurity%5D">Prakhata Club Security</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BThriving%5D+%5BRats%5D">Thriving Rats</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPrakhata%5D+%5BPillar-Bug%5D">Prakhata Pillar-Bug</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHinterland%5D+%5BDrake%5D">Hinterland Drake</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTrophy%5D+%5BMage%5D">Trophy Mage</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAugmenting%5D+%5BAutomaton%5D">Augmenting Automaton</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BGifted%5D+%5BAetherborn%5D">Gifted Aetherborn</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMidnight%5D+%5BEntourage%5D">Midnight Entourage</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (2)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDaring%5D+%5BDemolition%5D">Daring Demolition</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BResourceful%5D+%5BReturn%5D">Resourceful Return</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (2)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMetallic%5D+%5BRebuke%5D">Metallic Rebuke</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCruel%5D+%5BFinality%5D">Cruel Finality</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (5)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMetalspinner%5D+%5BPuzzleknot%5D">Metalspinner's Puzzleknot</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAethersphere%5D+%5BHarvester%5D">Aethersphere Harvester</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDaredevil%5D+%5BDragster%5D">Daredevil Dragster</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BImplement%5D+%5Bof%5D+%5BExamination%5D">Implement of Examination</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUniversal%5D+%5BSolvent%5D">Universal Solvent</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (4)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTezzeret%5D+%5BTouch%5D">Tezzeret's Touch</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIce%5D+%5BOver%5D">Ice Over</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (17)</h4>
+<ul>
+<li data-quantity="7"><span class="archive-deck-quantity">7</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D">Island</a></li>
+<li data-quantity="9"><span class="archive-deck-quantity">9</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSwamp%5D">Swamp</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BInventors%27%5D+%5BFair%5D">Inventors' Fair</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>

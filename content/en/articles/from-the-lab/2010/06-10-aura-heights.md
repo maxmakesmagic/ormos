@@ -126,105 +126,60 @@ Umbras—both Bear and Boar—show up here, as well as [Snake Umbra](https://web
 
 Some removal (including [Comet Storm](https://web.archive.org/web/20100610000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Comet+Storm): imagine pulling the [Bear Umbra](https://web.archive.org/web/20100610000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Bear+Umbra) mana trick with this puppy in hand!) rounds out the deck.
 
-#### Umbrastic
-
-##### 
-
- ![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (22)
-
-4 [Elvish Visionary](https://web.archive.org/web/20100610000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElvish%5D+%5BVisionary%5D) 2 [Kargan Dragonlord](https://web.archive.org/web/20100610000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKargan%5D+%5BDragonlord%5D) 3 [Aura Gnarlid](https://web.archive.org/web/20100610000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAura%5D+%5BGnarlid%5D) 3 [Ondu Giant](https://web.archive.org/web/20100610000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOndu%5D+%5BGiant%5D) 3 [Hellkite Charger](https://web.archive.org/web/20100610000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHellkite%5D+%5BCharger%5D) 3 [Flameblast Dragon](https://web.archive.org/web/20100610000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlameblast%5D+%5BDragon%5D) 2 [Omnath, Locus of Mana](https://web.archive.org/web/20100610000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOmnath,%5D+%5BLocus%5D+%5Bof%5D+%5BMana%5D) 2 [Feral Hydra](https://web.archive.org/web/20100610000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFeral%5D+%5BHydra%5D) 
-
-##### Sorcery (3)
-
-3 [Rampant Growth](https://web.archive.org/web/20100610000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRampant%5D+%5BGrowth%5D) 
-
-##### Instant (4)
-
-1 [Comet Storm](https://web.archive.org/web/20100610000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BComet%5D+%5BStorm%5D) 3 [Heat Ray](https://web.archive.org/web/20100610000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHeat%5D+%5BRay%5D) 
-
-##### Enchantment (9)
-
-4 [Bear Umbra](https://web.archive.org/web/20100610000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBear%5D+%5BUmbra%5D) 2 [Snake Umbra](https://web.archive.org/web/20100610000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSnake%5D+%5BUmbra%5D) 3 [Boar Umbra](https://web.archive.org/web/20100610000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBoar%5D+%5BUmbra%5D) 
-
-##### Land (22)
-
-4 [Rootbound Crag](https://web.archive.org/web/20100610000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRootbound%5D+%5BCrag%5D) 4 [Evolving Wilds](https://web.archive.org/web/20100610000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEvolving%5D+%5BWilds%5D) 2 [Raging Ravine](https://web.archive.org/web/20100610000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRaging%5D+%5BRavine%5D) 4 [Mountain](https://web.archive.org/web/20100610000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 8 [Forest](https://web.archive.org/web/20100610000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 
-
-60 Cards 
-
-##### Red (12)
-
-2 [Kargan Dragonlord](https://web.archive.org/web/20100610000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKargan%5D+%5BDragonlord%5D) 3 [Hellkite Charger](https://web.archive.org/web/20100610000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHellkite%5D+%5BCharger%5D) 3 [Flameblast Dragon](https://web.archive.org/web/20100610000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlameblast%5D+%5BDragon%5D) 1 [Comet Storm](https://web.archive.org/web/20100610000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BComet%5D+%5BStorm%5D) 3 [Heat Ray](https://web.archive.org/web/20100610000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHeat%5D+%5BRay%5D) 
-
-##### Green (26)
-
-4 [Elvish Visionary](https://web.archive.org/web/20100610000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElvish%5D+%5BVisionary%5D) 3 [Aura Gnarlid](https://web.archive.org/web/20100610000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAura%5D+%5BGnarlid%5D) 3 [Ondu Giant](https://web.archive.org/web/20100610000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOndu%5D+%5BGiant%5D) 2 [Omnath, Locus of Mana](https://web.archive.org/web/20100610000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOmnath,%5D+%5BLocus%5D+%5Bof%5D+%5BMana%5D) 2 [Feral Hydra](https://web.archive.org/web/20100610000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFeral%5D+%5BHydra%5D) 4 [Bear Umbra](https://web.archive.org/web/20100610000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBear%5D+%5BUmbra%5D) 2 [Snake Umbra](https://web.archive.org/web/20100610000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSnake%5D+%5BUmbra%5D) 3 [Rampant Growth](https://web.archive.org/web/20100610000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRampant%5D+%5BGrowth%5D) 3 [Boar Umbra](https://web.archive.org/web/20100610000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBoar%5D+%5BUmbra%5D) 
-
-##### Colorless (22)
-
-4 [Rootbound Crag](https://web.archive.org/web/20100610000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRootbound%5D+%5BCrag%5D) 4 [Evolving Wilds](https://web.archive.org/web/20100610000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEvolving%5D+%5BWilds%5D) 2 [Raging Ravine](https://web.archive.org/web/20100610000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRaging%5D+%5BRavine%5D) 4 [Mountain](https://web.archive.org/web/20100610000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 8 [Forest](https://web.archive.org/web/20100610000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 
-
-60 Cards 
-
-##### 1 (5)
-
-2 [Feral Hydra](https://web.archive.org/web/20100610000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFeral%5D+%5BHydra%5D) 3 [Heat Ray](https://web.archive.org/web/20100610000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHeat%5D+%5BRay%5D) 
-
-##### 2 (10)
-
-4 [Elvish Visionary](https://web.archive.org/web/20100610000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElvish%5D+%5BVisionary%5D) 2 [Kargan Dragonlord](https://web.archive.org/web/20100610000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKargan%5D+%5BDragonlord%5D) 3 [Rampant Growth](https://web.archive.org/web/20100610000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRampant%5D+%5BGrowth%5D) 1 [Comet Storm](https://web.archive.org/web/20100610000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BComet%5D+%5BStorm%5D) 
-
-##### 3 (10)
-
-3 [Aura Gnarlid](https://web.archive.org/web/20100610000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAura%5D+%5BGnarlid%5D) 2 [Omnath, Locus of Mana](https://web.archive.org/web/20100610000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOmnath,%5D+%5BLocus%5D+%5Bof%5D+%5BMana%5D) 2 [Snake Umbra](https://web.archive.org/web/20100610000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSnake%5D+%5BUmbra%5D) 3 [Boar Umbra](https://web.archive.org/web/20100610000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBoar%5D+%5BUmbra%5D) 
-
-##### 4 (7)
-
-3 [Ondu Giant](https://web.archive.org/web/20100610000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOndu%5D+%5BGiant%5D) 4 [Bear Umbra](https://web.archive.org/web/20100610000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBear%5D+%5BUmbra%5D) 
-
-##### 6 (6)
-
-3 [Hellkite Charger](https://web.archive.org/web/20100610000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHellkite%5D+%5BCharger%5D) 3 [Flameblast Dragon](https://web.archive.org/web/20100610000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlameblast%5D+%5BDragon%5D) 
-
-38 Cards 
-
-##### Common (31)
-
-4 [Evolving Wilds](https://web.archive.org/web/20100610000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEvolving%5D+%5BWilds%5D) 4 [Mountain](https://web.archive.org/web/20100610000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 8 [Forest](https://web.archive.org/web/20100610000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 4 [Elvish Visionary](https://web.archive.org/web/20100610000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElvish%5D+%5BVisionary%5D) 3 [Aura Gnarlid](https://web.archive.org/web/20100610000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAura%5D+%5BGnarlid%5D) 3 [Ondu Giant](https://web.archive.org/web/20100610000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOndu%5D+%5BGiant%5D) 2 [Snake Umbra](https://web.archive.org/web/20100610000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSnake%5D+%5BUmbra%5D) 3 [Rampant Growth](https://web.archive.org/web/20100610000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRampant%5D+%5BGrowth%5D) 
-
-##### Uncommon (6)
-
-3 [Boar Umbra](https://web.archive.org/web/20100610000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBoar%5D+%5BUmbra%5D) 3 [Heat Ray](https://web.archive.org/web/20100610000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHeat%5D+%5BRay%5D) 
-
-##### Rare (18)
-
-4 [Rootbound Crag](https://web.archive.org/web/20100610000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRootbound%5D+%5BCrag%5D) 2 [Raging Ravine](https://web.archive.org/web/20100610000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRaging%5D+%5BRavine%5D) 3 [Hellkite Charger](https://web.archive.org/web/20100610000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHellkite%5D+%5BCharger%5D) 3 [Flameblast Dragon](https://web.archive.org/web/20100610000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlameblast%5D+%5BDragon%5D) 2 [Feral Hydra](https://web.archive.org/web/20100610000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFeral%5D+%5BHydra%5D) 4 [Bear Umbra](https://web.archive.org/web/20100610000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBear%5D+%5BUmbra%5D) 
-
-##### Mythic (5)
-
-2 [Kargan Dragonlord](https://web.archive.org/web/20100610000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKargan%5D+%5BDragonlord%5D) 2 [Omnath, Locus of Mana](https://web.archive.org/web/20100610000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOmnath,%5D+%5BLocus%5D+%5Bof%5D+%5BMana%5D) 1 [Comet Storm](https://web.archive.org/web/20100610000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BComet%5D+%5BStorm%5D) 
-
-60 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Rootbound+Crag)
-
-[Deal Another Hand](https://web.archive.org/web/20100610000000/http://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Snake+Umbra)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Aura+Gnarlid)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Boar+Umbra)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Heat+Ray)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Aura+Gnarlid)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Snake+Umbra)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Rampant+Growth)
-
-a:19:{i:0;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Rootbound Crag";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Evolving Wilds";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Raging Ravine";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Mountain";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"8";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Forest";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Elvish Visionary";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Kargan Dragonlord";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Aura Gnarlid";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Ondu Giant";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Hellkite Charger";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Flameblast Dragon";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:21:"Omnath, Locus of Mana";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Feral Hydra";s:22:"field\_card\_image\_front";a:0:{}}}i:13;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Bear Umbra";s:22:"field\_card\_image\_front";a:0:{}}}i:14;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Snake Umbra";s:22:"field\_card\_image\_front";a:0:{}}}i:15;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Rampant Growth";s:22:"field\_card\_image\_front";a:0:{}}}i:16;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Boar Umbra";s:22:"field\_card\_image\_front";a:0:{}}}i:17;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Comet Storm";s:22:"field\_card\_image\_front";a:0:{}}}i:18;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Heat Ray";s:22:"field\_card\_image\_front";a:0:{}}}} 
+<section class="archive-deck" data-deck id="umbrastic">
+<h2>Umbrastic</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (22)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BElvish%5D+%5BVisionary%5D">Elvish Visionary</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKargan%5D+%5BDragonlord%5D">Kargan Dragonlord</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BAura%5D+%5BGnarlid%5D">Aura Gnarlid</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOndu%5D+%5BGiant%5D">Ondu Giant</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHellkite%5D+%5BCharger%5D">Hellkite Charger</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFlameblast%5D+%5BDragon%5D">Flameblast Dragon</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BOmnath,%5D+%5BLocus%5D+%5Bof%5D+%5BMana%5D">Omnath, Locus of Mana</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFeral%5D+%5BHydra%5D">Feral Hydra</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (3)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRampant%5D+%5BGrowth%5D">Rampant Growth</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (4)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BComet%5D+%5BStorm%5D">Comet Storm</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHeat%5D+%5BRay%5D">Heat Ray</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (9)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBear%5D+%5BUmbra%5D">Bear Umbra</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSnake%5D+%5BUmbra%5D">Snake Umbra</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBoar%5D+%5BUmbra%5D">Boar Umbra</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (22)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRootbound%5D+%5BCrag%5D">Rootbound Crag</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEvolving%5D+%5BWilds%5D">Evolving Wilds</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BRaging%5D+%5BRavine%5D">Raging Ravine</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D">Mountain</a></li>
+<li data-quantity="8"><span class="archive-deck-quantity">8</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D">Forest</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
   
 
@@ -250,98 +205,46 @@ Now I want to turn the spotlight on probably the weirdest thing possible, which 
 
 Now substitute the [Faith's Fetters](https://web.archive.org/web/20100610000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Faith%27s+Fetters) with [Quiet Disrepair](https://web.archive.org/web/20100610000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Quiet+Disrepair)s. Okay, an actually viable use of this anomaly (gaining 4 life an upkeep.) Since they're both enchantments, this works. Now, this doesn't actually do much with [Umbra Mystic](https://web.archive.org/web/20100610000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Umbra+Mystic). Destroying the first [Quiet Disrepair](https://web.archive.org/web/20100610000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Quiet+Disrepair) will be replaced by destroying the second one will be replaced by destroying the first one again—and then you'll stop, because each replacement effect has been "used up." But it's a neat trick! In this deck, your plan is to enchant your own Auras with [Quiet Disrepair](https://web.archive.org/web/20100610000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Quiet+Disrepair), gain life for as long as it sticks around, then destroy [Quiet Disrepair](https://web.archive.org/web/20100610000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Quiet+Disrepair) instead of the Aura it's enchanting (which might, thanks to totem armor, be destroyed instead of the creature *that* Aura is enchanting). 
 
-#### Mystic Mythmaking
-
-##### 
-
- ![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (22)
-
-4 [Kor Spiritdancer](https://web.archive.org/web/20100610000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKor%5D+%5BSpiritdancer%5D) 3 [Spellwild Ouphe](https://web.archive.org/web/20100610000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpellwild%5D+%5BOuphe%5D) 4 [Umbra Mystic](https://web.archive.org/web/20100610000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUmbra%5D+%5BMystic%5D) 3 [Nomad Mythmaker](https://web.archive.org/web/20100610000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNomad%5D+%5BMythmaker%5D) 3 [Kitsune Mystic](https://web.archive.org/web/20100610000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKitsune%5D+%5BMystic%5D) 2 [Bramble Elemental](https://web.archive.org/web/20100610000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBramble%5D+%5BElemental%5D) 3 [Evershrike](https://web.archive.org/web/20100610000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEvershrike%5D) 
-
-##### Enchantment (16)
-
-4 [Fists of Ironwood](https://web.archive.org/web/20100610000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFists%5D+%5Bof%5D+%5BIronwood%5D) 4 [Faith's Fetters](https://web.archive.org/web/20100610000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFaith%5D+%5BFetters%5D) 3 [Quiet Disrepair](https://web.archive.org/web/20100610000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BQuiet%5D+%5BDisrepair%5D) 1 [Daybreak Coronet](https://web.archive.org/web/20100610000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDaybreak%5D+%5BCoronet%5D) 2 [Shape of the Wiitigo](https://web.archive.org/web/20100610000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShape%5D+%5Bof%5D+%5Bthe%5D+%5BWiitigo%5D) 2 [Unquestioned Authority](https://web.archive.org/web/20100610000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUnquestioned%5D+%5BAuthority%5D) 
-
-##### Land (23)
-
-4 [Selesnya Sanctuary](https://web.archive.org/web/20100610000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSelesnya%5D+%5BSanctuary%5D) 4 [Temple Garden](https://web.archive.org/web/20100610000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTemple%5D+%5BGarden%5D) 1 [Vitu-Ghazi, the City-Tree](https://web.archive.org/web/20100610000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVitu-Ghazi,%5D+%5Bthe%5D+%5BCity-Tree%5D) 9 [Plains](https://web.archive.org/web/20100610000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 5 [Forest](https://web.archive.org/web/20100610000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 
-
-61 Cards 
-
-##### White (21)
-
-4 [Kor Spiritdancer](https://web.archive.org/web/20100610000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKor%5D+%5BSpiritdancer%5D) 4 [Umbra Mystic](https://web.archive.org/web/20100610000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUmbra%5D+%5BMystic%5D) 3 [Nomad Mythmaker](https://web.archive.org/web/20100610000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNomad%5D+%5BMythmaker%5D) 3 [Kitsune Mystic](https://web.archive.org/web/20100610000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKitsune%5D+%5BMystic%5D) 4 [Faith's Fetters](https://web.archive.org/web/20100610000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFaith%5D+%5BFetters%5D) 1 [Daybreak Coronet](https://web.archive.org/web/20100610000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDaybreak%5D+%5BCoronet%5D) 2 [Unquestioned Authority](https://web.archive.org/web/20100610000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUnquestioned%5D+%5BAuthority%5D) 
-
-##### Green (14)
-
-3 [Spellwild Ouphe](https://web.archive.org/web/20100610000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpellwild%5D+%5BOuphe%5D) 2 [Bramble Elemental](https://web.archive.org/web/20100610000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBramble%5D+%5BElemental%5D) 4 [Fists of Ironwood](https://web.archive.org/web/20100610000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFists%5D+%5Bof%5D+%5BIronwood%5D) 3 [Quiet Disrepair](https://web.archive.org/web/20100610000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BQuiet%5D+%5BDisrepair%5D) 2 [Shape of the Wiitigo](https://web.archive.org/web/20100610000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShape%5D+%5Bof%5D+%5Bthe%5D+%5BWiitigo%5D) 
-
-##### Multi colored (3)
-
-3 [Evershrike](https://web.archive.org/web/20100610000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEvershrike%5D) 
-
-##### Colorless (23)
-
-4 [Selesnya Sanctuary](https://web.archive.org/web/20100610000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSelesnya%5D+%5BSanctuary%5D) 4 [Temple Garden](https://web.archive.org/web/20100610000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTemple%5D+%5BGarden%5D) 1 [Vitu-Ghazi, the City-Tree](https://web.archive.org/web/20100610000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVitu-Ghazi,%5D+%5Bthe%5D+%5BCity-Tree%5D) 9 [Plains](https://web.archive.org/web/20100610000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 5 [Forest](https://web.archive.org/web/20100610000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 
-
-61 Cards 
-
-##### 2 (15)
-
-4 [Kor Spiritdancer](https://web.archive.org/web/20100610000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKor%5D+%5BSpiritdancer%5D) 3 [Spellwild Ouphe](https://web.archive.org/web/20100610000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpellwild%5D+%5BOuphe%5D) 4 [Fists of Ironwood](https://web.archive.org/web/20100610000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFists%5D+%5Bof%5D+%5BIronwood%5D) 3 [Quiet Disrepair](https://web.archive.org/web/20100610000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BQuiet%5D+%5BDisrepair%5D) 1 [Daybreak Coronet](https://web.archive.org/web/20100610000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDaybreak%5D+%5BCoronet%5D) 
-
-##### 3 (9)
-
-4 [Umbra Mystic](https://web.archive.org/web/20100610000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUmbra%5D+%5BMystic%5D) 3 [Nomad Mythmaker](https://web.archive.org/web/20100610000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNomad%5D+%5BMythmaker%5D) 2 [Unquestioned Authority](https://web.archive.org/web/20100610000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUnquestioned%5D+%5BAuthority%5D) 
-
-##### 4 (7)
-
-3 [Kitsune Mystic](https://web.archive.org/web/20100610000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKitsune%5D+%5BMystic%5D) 4 [Faith's Fetters](https://web.archive.org/web/20100610000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFaith%5D+%5BFetters%5D) 
-
-##### 5 (5)
-
-2 [Bramble Elemental](https://web.archive.org/web/20100610000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBramble%5D+%5BElemental%5D) 3 [Evershrike](https://web.archive.org/web/20100610000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEvershrike%5D) 
-
-##### 6 (2)
-
-2 [Shape of the Wiitigo](https://web.archive.org/web/20100610000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShape%5D+%5Bof%5D+%5Bthe%5D+%5BWiitigo%5D) 
-
-38 Cards 
-
-##### Common (27)
-
-9 [Plains](https://web.archive.org/web/20100610000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D) 5 [Forest](https://web.archive.org/web/20100610000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 2 [Bramble Elemental](https://web.archive.org/web/20100610000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBramble%5D+%5BElemental%5D) 4 [Fists of Ironwood](https://web.archive.org/web/20100610000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFists%5D+%5Bof%5D+%5BIronwood%5D) 4 [Faith's Fetters](https://web.archive.org/web/20100610000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFaith%5D+%5BFetters%5D) 3 [Quiet Disrepair](https://web.archive.org/web/20100610000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BQuiet%5D+%5BDisrepair%5D) 
-
-##### Uncommon (10)
-
-4 [Selesnya Sanctuary](https://web.archive.org/web/20100610000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSelesnya%5D+%5BSanctuary%5D) 1 [Vitu-Ghazi, the City-Tree](https://web.archive.org/web/20100610000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVitu-Ghazi,%5D+%5Bthe%5D+%5BCity-Tree%5D) 3 [Spellwild Ouphe](https://web.archive.org/web/20100610000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpellwild%5D+%5BOuphe%5D) 2 [Unquestioned Authority](https://web.archive.org/web/20100610000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUnquestioned%5D+%5BAuthority%5D) 
-
-##### Rare (20)
-
-4 [Kor Spiritdancer](https://web.archive.org/web/20100610000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKor%5D+%5BSpiritdancer%5D) 4 [Umbra Mystic](https://web.archive.org/web/20100610000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUmbra%5D+%5BMystic%5D) 3 [Nomad Mythmaker](https://web.archive.org/web/20100610000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNomad%5D+%5BMythmaker%5D) 3 [Kitsune Mystic](https://web.archive.org/web/20100610000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKitsune%5D+%5BMystic%5D) 3 [Evershrike](https://web.archive.org/web/20100610000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEvershrike%5D) 1 [Daybreak Coronet](https://web.archive.org/web/20100610000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDaybreak%5D+%5BCoronet%5D) 2 [Shape of the Wiitigo](https://web.archive.org/web/20100610000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShape%5D+%5Bof%5D+%5Bthe%5D+%5BWiitigo%5D) 
-
-##### Mythic (4)
-
-4 [Temple Garden](https://web.archive.org/web/20100610000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTemple%5D+%5BGarden%5D) 
-
-61 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Selesnya+Sanctuary)
-
-[Deal Another Hand](https://web.archive.org/web/20100610000000/http://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Quiet+Disrepair)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Vitu-Ghazi%2C+the+City-Tree)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Spellwild+Ouphe)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Unquestioned+Authority)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Fists+of+Ironwood)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Quiet+Disrepair)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Kitsune+Mystic)
-
-a:18:{i:0;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Selesnya Sanctuary";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Temple Garden";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:25:"Vitu-Ghazi, the City-Tree";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"9";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Plains";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"5";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Forest";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Kor Spiritdancer";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Spellwild Ouphe";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Umbra Mystic";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Nomad Mythmaker";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Kitsune Mystic";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Bramble Elemental";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Evershrike";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Fists of Ironwood";s:22:"field\_card\_image\_front";a:0:{}}}i:13;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Faith's Fetters";s:22:"field\_card\_image\_front";a:0:{}}}i:14;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Quiet Disrepair";s:22:"field\_card\_image\_front";a:0:{}}}i:15;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Daybreak Coronet";s:22:"field\_card\_image\_front";a:0:{}}}i:16;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Shape of the Wiitigo";s:22:"field\_card\_image\_front";a:0:{}}}i:17;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:22:"Unquestioned Authority";s:22:"field\_card\_image\_front";a:0:{}}}}
+<section class="archive-deck" data-deck id="mystic_mythmaking">
+<h2>Mystic Mythmaking</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (61)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (22)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKor%5D+%5BSpiritdancer%5D">Kor Spiritdancer</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSpellwild%5D+%5BOuphe%5D">Spellwild Ouphe</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUmbra%5D+%5BMystic%5D">Umbra Mystic</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BNomad%5D+%5BMythmaker%5D">Nomad Mythmaker</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BKitsune%5D+%5BMystic%5D">Kitsune Mystic</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBramble%5D+%5BElemental%5D">Bramble Elemental</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BEvershrike%5D">Evershrike</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (16)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFists%5D+%5Bof%5D+%5BIronwood%5D">Fists of Ironwood</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFaith%5D+%5BFetters%5D">Faith's Fetters</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BQuiet%5D+%5BDisrepair%5D">Quiet Disrepair</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BDaybreak%5D+%5BCoronet%5D">Daybreak Coronet</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BShape%5D+%5Bof%5D+%5Bthe%5D+%5BWiitigo%5D">Shape of the Wiitigo</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BUnquestioned%5D+%5BAuthority%5D">Unquestioned Authority</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (23)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSelesnya%5D+%5BSanctuary%5D">Selesnya Sanctuary</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTemple%5D+%5BGarden%5D">Temple Garden</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BVitu-Ghazi,%5D+%5Bthe%5D+%5BCity-Tree%5D">Vitu-Ghazi, the City-Tree</a></li>
+<li data-quantity="9"><span class="archive-deck-quantity">9</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPlains%5D">Plains</a></li>
+<li data-quantity="5"><span class="archive-deck-quantity">5</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D">Forest</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>

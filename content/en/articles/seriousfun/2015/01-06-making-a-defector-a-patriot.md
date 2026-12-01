@@ -137,107 +137,52 @@ An alternative to [Mimic Vat](https://web.archive.org/web/20150106000000/http://
 
 Sometimes, you just have to go in and get your man before he reveals too much to the enemy. While cards like [Control Magic](https://web.archive.org/web/20150106000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Control+Magic) and [Act of Treason](https://web.archive.org/web/20150106000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Act+of+Treason) can do the job once, it is better to have an option that will let you do it again and again. [Beguiler of Wills](https://web.archive.org/web/20150106000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Beguiler+of+Wills) easily slips behind enemy lines to get the Humble Defector and can do it turn after turn.
 
-#### Soviet Defection
-
-##### 
-
- ![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (24)
-
-4 [Bear's Companion](https://web.archive.org/web/20150106000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBear%5D+%5BCompanion%5D) 4 [Humble Defector](https://web.archive.org/web/20150106000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHumble%5D+%5BDefector%5D) 4 [Beguiler of Wills](https://web.archive.org/web/20150106000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBeguiler%5D+%5Bof%5D+%5BWills%5D) 4 [Perplexing Chimera](https://web.archive.org/web/20150106000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPerplexing%5D+%5BChimera%5D) 4 [Sylvan Caryatid](https://web.archive.org/web/20150106000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSylvan%5D+%5BCaryatid%5D) 2 [Civic Wayfinder](https://web.archive.org/web/20150106000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCivic%5D+%5BWayfinder%5D) 2 [Primeval Titan](https://web.archive.org/web/20150106000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPrimeval%5D+%5BTitan%5D) 
-
-##### Artifact (8)
-
-3 [Magewright's Stone](https://web.archive.org/web/20150106000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMagewright%5D+%5BStone%5D) 3 [Mimic Vat](https://web.archive.org/web/20150106000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMimic%5D+%5BVat%5D) 2 [Chromatic Lantern](https://web.archive.org/web/20150106000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChromatic%5D+%5BLantern%5D) 
-
-##### Enchantment (4)
-
-4 [Mass Hysteria](https://web.archive.org/web/20150106000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMass%5D+%5BHysteria%5D) 
-
-##### Land (24)
-
-6 [Forest](https://web.archive.org/web/20150106000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 5 [Mountain](https://web.archive.org/web/20150106000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 5 [Island](https://web.archive.org/web/20150106000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 4 [Frontier Bivouac](https://web.archive.org/web/20150106000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFrontier%5D+%5BBivouac%5D) 4 [Temple of Abandon](https://web.archive.org/web/20150106000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTemple%5D+%5Bof%5D+%5BAbandon%5D) 
-
-60 Cards 
-
-##### Blue (8)
-
-4 [Beguiler of Wills](https://web.archive.org/web/20150106000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBeguiler%5D+%5Bof%5D+%5BWills%5D) 4 [Perplexing Chimera](https://web.archive.org/web/20150106000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPerplexing%5D+%5BChimera%5D) 
-
-##### Red (8)
-
-4 [Humble Defector](https://web.archive.org/web/20150106000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHumble%5D+%5BDefector%5D) 4 [Mass Hysteria](https://web.archive.org/web/20150106000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMass%5D+%5BHysteria%5D) 
-
-##### Green (8)
-
-4 [Sylvan Caryatid](https://web.archive.org/web/20150106000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSylvan%5D+%5BCaryatid%5D) 2 [Civic Wayfinder](https://web.archive.org/web/20150106000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCivic%5D+%5BWayfinder%5D) 2 [Primeval Titan](https://web.archive.org/web/20150106000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPrimeval%5D+%5BTitan%5D) 
-
-##### Multi colored (4)
-
-4 [Bear's Companion](https://web.archive.org/web/20150106000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBear%5D+%5BCompanion%5D) 
-
-##### Colorless (32)
-
-3 [Magewright's Stone](https://web.archive.org/web/20150106000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMagewright%5D+%5BStone%5D) 3 [Mimic Vat](https://web.archive.org/web/20150106000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMimic%5D+%5BVat%5D) 2 [Chromatic Lantern](https://web.archive.org/web/20150106000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChromatic%5D+%5BLantern%5D) 6 [Forest](https://web.archive.org/web/20150106000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 5 [Mountain](https://web.archive.org/web/20150106000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 5 [Island](https://web.archive.org/web/20150106000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 4 [Frontier Bivouac](https://web.archive.org/web/20150106000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFrontier%5D+%5BBivouac%5D) 4 [Temple of Abandon](https://web.archive.org/web/20150106000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTemple%5D+%5Bof%5D+%5BAbandon%5D) 
-
-60 Cards 
-
-##### 1 (4)
-
-4 [Mass Hysteria](https://web.archive.org/web/20150106000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMass%5D+%5BHysteria%5D) 
-
-##### 2 (11)
-
-4 [Humble Defector](https://web.archive.org/web/20150106000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHumble%5D+%5BDefector%5D) 3 [Magewright's Stone](https://web.archive.org/web/20150106000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMagewright%5D+%5BStone%5D) 4 [Sylvan Caryatid](https://web.archive.org/web/20150106000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSylvan%5D+%5BCaryatid%5D) 
-
-##### 3 (7)
-
-3 [Mimic Vat](https://web.archive.org/web/20150106000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMimic%5D+%5BVat%5D) 2 [Civic Wayfinder](https://web.archive.org/web/20150106000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCivic%5D+%5BWayfinder%5D) 2 [Chromatic Lantern](https://web.archive.org/web/20150106000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChromatic%5D+%5BLantern%5D) 
-
-##### 5 (12)
-
-4 [Bear's Companion](https://web.archive.org/web/20150106000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBear%5D+%5BCompanion%5D) 4 [Beguiler of Wills](https://web.archive.org/web/20150106000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBeguiler%5D+%5Bof%5D+%5BWills%5D) 4 [Perplexing Chimera](https://web.archive.org/web/20150106000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPerplexing%5D+%5BChimera%5D) 
-
-##### 6 (2)
-
-2 [Primeval Titan](https://web.archive.org/web/20150106000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPrimeval%5D+%5BTitan%5D) 
-
-36 Cards 
-
-##### Common (18)
-
-2 [Civic Wayfinder](https://web.archive.org/web/20150106000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCivic%5D+%5BWayfinder%5D) 6 [Forest](https://web.archive.org/web/20150106000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D) 5 [Mountain](https://web.archive.org/web/20150106000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D) 5 [Island](https://web.archive.org/web/20150106000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D) 
-
-##### Uncommon (15)
-
-4 [Bear's Companion](https://web.archive.org/web/20150106000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBear%5D+%5BCompanion%5D) 4 [Humble Defector](https://web.archive.org/web/20150106000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHumble%5D+%5BDefector%5D) 3 [Magewright's Stone](https://web.archive.org/web/20150106000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMagewright%5D+%5BStone%5D) 4 [Frontier Bivouac](https://web.archive.org/web/20150106000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFrontier%5D+%5BBivouac%5D) 
-
-##### Rare (21)
-
-4 [Perplexing Chimera](https://web.archive.org/web/20150106000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPerplexing%5D+%5BChimera%5D) 4 [Sylvan Caryatid](https://web.archive.org/web/20150106000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSylvan%5D+%5BCaryatid%5D) 3 [Mimic Vat](https://web.archive.org/web/20150106000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMimic%5D+%5BVat%5D) 4 [Mass Hysteria](https://web.archive.org/web/20150106000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMass%5D+%5BHysteria%5D) 2 [Chromatic Lantern](https://web.archive.org/web/20150106000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChromatic%5D+%5BLantern%5D) 4 [Temple of Abandon](https://web.archive.org/web/20150106000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTemple%5D+%5Bof%5D+%5BAbandon%5D) 
-
-##### Mythic (6)
-
-4 [Beguiler of Wills](https://web.archive.org/web/20150106000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBeguiler%5D+%5Bof%5D+%5BWills%5D) 2 [Primeval Titan](https://web.archive.org/web/20150106000000/http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPrimeval%5D+%5BTitan%5D) 
-
-60 Cards 
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Bear%27s+Companion)
-
-[Deal Another Hand](https://web.archive.org/web/20150106000000/http://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Beguiler+of+Wills)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Bear%27s+Companion)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mimic+Vat)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mimic+Vat)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Sylvan+Caryatid)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Bear%27s+Companion)
+<section class="archive-deck" data-deck id="soviet_defection">
+<h2>Soviet Defection</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (24)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBear%5D+%5BCompanion%5D">Bear's Companion</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BHumble%5D+%5BDefector%5D">Humble Defector</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BBeguiler%5D+%5Bof%5D+%5BWills%5D">Beguiler of Wills</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPerplexing%5D+%5BChimera%5D">Perplexing Chimera</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BSylvan%5D+%5BCaryatid%5D">Sylvan Caryatid</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BCivic%5D+%5BWayfinder%5D">Civic Wayfinder</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BPrimeval%5D+%5BTitan%5D">Primeval Titan</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (8)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMagewright%5D+%5BStone%5D">Magewright's Stone</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMimic%5D+%5BVat%5D">Mimic Vat</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BChromatic%5D+%5BLantern%5D">Chromatic Lantern</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMass%5D+%5BHysteria%5D">Mass Hysteria</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (24)</h4>
+<ul>
+<li data-quantity="6"><span class="archive-deck-quantity">6</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BForest%5D">Forest</a></li>
+<li data-quantity="5"><span class="archive-deck-quantity">5</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BMountain%5D">Mountain</a></li>
+<li data-quantity="5"><span class="archive-deck-quantity">5</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BIsland%5D">Island</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BFrontier%5D+%5BBivouac%5D">Frontier Bivouac</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Search/Default.aspx?name=+%5BTemple%5D+%5Bof%5D+%5BAbandon%5D">Temple of Abandon</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 The [Beguiler of Wills](https://web.archive.org/web/20150106000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Beguiler+of+Wills), with [Mimic Vat](https://web.archive.org/web/20150106000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Mimic+Vat) backup, keep the Defector drawing cards for only you, while [Perplexing Chimera](https://web.archive.org/web/20150106000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Perplexing+Chimera) confounds and stymies your opponents and [Primeval Titan](https://web.archive.org/web/20150106000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Primeval+Titan) brings the game home.
 

@@ -94,99 +94,58 @@ So far, this is just a plain old devotion deck. I still need to add that little 
 
 Finally, I'll include a few copies of [Path to Exile](https://web.archive.org/web/20131127000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Path+to+Exile). Although [Murderous Betrayal](https://web.archive.org/web/20131127000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Murderous+Betrayal) gives you removal in a pinch, it's nice to have a way to deal with creatures that doesn't cost half your life total. I considered [Swords to Plowshares](https://web.archive.org/web/20131127000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Swords+to+Plowshares) as well, but since this deck is trying to deal a large but finite amount of damage all at once, giving your opponent extra life seemed risky. 
 
-#### Gray Area
-
-##### 
-
-[![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)](https://web.archive.org/web/20131127000000/http://magic.wizards.com/en/decklist/deck-list-b5852eb7b0c4dd55f5d581fa63ffa950.txt?n=Gray%20Area)
-
-[Decklist](#none)[Stats](#none)[Sample Hand](#none)
-
-Sort by: 
-
-##### Creature (8)
-
-4 [Gray Merchant of Asphodel](https://web.archive.org/web/20131127000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Gray%2BMerchant%2Bof%2BAsphodel)4 [Abhorrent Overlord](https://web.archive.org/web/20131127000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Abhorrent%2BOverlord)
-
-##### Sorcery (4)
-
-4 [Flicker](https://web.archive.org/web/20131127000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Flicker)
-
-##### Instant (12)
-
-4 [Cloudshift](https://web.archive.org/web/20131127000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Cloudshift)4 [Momentary Blink](https://web.archive.org/web/20131127000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Momentary%2BBlink)3 [Path to Exile](https://web.archive.org/web/20131127000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Path%2Bto%2BExile)1 [Otherworldly Journey](https://web.archive.org/web/20131127000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Otherworldly%2BJourney)
-
-##### Enchantment (12)
-
-4 [Necropotence](https://web.archive.org/web/20131127000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Necropotence)4 [Gravestorm](https://web.archive.org/web/20131127000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Gravestorm)4 [Murderous Betrayal](https://web.archive.org/web/20131127000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Murderous%2BBetrayal)
-
-##### Land (24)
-
-3 [Urborg, Tomb of Yawgmoth](https://web.archive.org/web/20131127000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Urborg%252C%2BTomb%2Bof%2BYawgmoth)5 [Swamp](https://web.archive.org/web/20131127000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Swamp)4 [Godless Shrine](https://web.archive.org/web/20131127000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Godless%2BShrine)4 [Marsh Flats](https://web.archive.org/web/20131127000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Marsh%2BFlats)3 [Verdant Catacombs](https://web.archive.org/web/20131127000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Verdant%2BCatacombs)3 [Nykthos, Shrine to Nyx](https://web.archive.org/web/20131127000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Nykthos%252C%2BShrine%2Bto%2BNyx)2 [Cabal Coffers](https://web.archive.org/web/20131127000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Cabal%2BCoffers)
-
-60 Cards
-
-##### White (16)
-
-4 [Cloudshift](https://web.archive.org/web/20131127000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Cloudshift)4 [Flicker](https://web.archive.org/web/20131127000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Flicker)4 [Momentary Blink](https://web.archive.org/web/20131127000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Momentary%2BBlink)3 [Path to Exile](https://web.archive.org/web/20131127000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Path%2Bto%2BExile)1 [Otherworldly Journey](https://web.archive.org/web/20131127000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Otherworldly%2BJourney)
-
-##### Black (20)
-
-4 [Gray Merchant of Asphodel](https://web.archive.org/web/20131127000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Gray%2BMerchant%2Bof%2BAsphodel)4 [Abhorrent Overlord](https://web.archive.org/web/20131127000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Abhorrent%2BOverlord)4 [Necropotence](https://web.archive.org/web/20131127000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Necropotence)4 [Gravestorm](https://web.archive.org/web/20131127000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Gravestorm)4 [Murderous Betrayal](https://web.archive.org/web/20131127000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Murderous%2BBetrayal)
-
-##### Colorless (24)
-
-3 [Urborg, Tomb of Yawgmoth](https://web.archive.org/web/20131127000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Urborg%252C%2BTomb%2Bof%2BYawgmoth)5 [Swamp](https://web.archive.org/web/20131127000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Swamp)4 [Godless Shrine](https://web.archive.org/web/20131127000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Godless%2BShrine)4 [Marsh Flats](https://web.archive.org/web/20131127000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Marsh%2BFlats)3 [Verdant Catacombs](https://web.archive.org/web/20131127000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Verdant%2BCatacombs)3 [Nykthos, Shrine to Nyx](https://web.archive.org/web/20131127000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Nykthos%252C%2BShrine%2Bto%2BNyx)2 [Cabal Coffers](https://web.archive.org/web/20131127000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Cabal%2BCoffers)
-
-60 Cards
-
-##### 1 (7)
-
-4 [Cloudshift](https://web.archive.org/web/20131127000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Cloudshift)3 [Path to Exile](https://web.archive.org/web/20131127000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Path%2Bto%2BExile)
-
-##### 2 (9)
-
-4 [Flicker](https://web.archive.org/web/20131127000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Flicker)4 [Momentary Blink](https://web.archive.org/web/20131127000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Momentary%2BBlink)1 [Otherworldly Journey](https://web.archive.org/web/20131127000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Otherworldly%2BJourney)
-
-##### 3 (12)
-
-4 [Necropotence](https://web.archive.org/web/20131127000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Necropotence)4 [Gravestorm](https://web.archive.org/web/20131127000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Gravestorm)4 [Murderous Betrayal](https://web.archive.org/web/20131127000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Murderous%2BBetrayal)
-
-##### 5 (4)
-
-4 [Gray Merchant of Asphodel](https://web.archive.org/web/20131127000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Gray%2BMerchant%2Bof%2BAsphodel)
-
-##### 7 (4)
-
-4 [Abhorrent Overlord](https://web.archive.org/web/20131127000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Abhorrent%2BOverlord)
-
-36 Cards
-
-##### Common (18)
-
-5 [Swamp](https://web.archive.org/web/20131127000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Swamp)4 [Gray Merchant of Asphodel](https://web.archive.org/web/20131127000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Gray%2BMerchant%2Bof%2BAsphodel)4 [Cloudshift](https://web.archive.org/web/20131127000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Cloudshift)4 [Momentary Blink](https://web.archive.org/web/20131127000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Momentary%2BBlink)1 [Otherworldly Journey](https://web.archive.org/web/20131127000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Otherworldly%2BJourney)
-
-##### Uncommon (5)
-
-2 [Cabal Coffers](https://web.archive.org/web/20131127000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Cabal%2BCoffers)3 [Path to Exile](https://web.archive.org/web/20131127000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Path%2Bto%2BExile)
-
-##### Rare (37)
-
-3 [Urborg, Tomb of Yawgmoth](https://web.archive.org/web/20131127000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Urborg%252C%2BTomb%2Bof%2BYawgmoth)4 [Godless Shrine](https://web.archive.org/web/20131127000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Godless%2BShrine)4 [Marsh Flats](https://web.archive.org/web/20131127000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Marsh%2BFlats)3 [Verdant Catacombs](https://web.archive.org/web/20131127000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Verdant%2BCatacombs)3 [Nykthos, Shrine to Nyx](https://web.archive.org/web/20131127000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Nykthos%252C%2BShrine%2Bto%2BNyx)4 [Abhorrent Overlord](https://web.archive.org/web/20131127000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Abhorrent%2BOverlord)4 [Necropotence](https://web.archive.org/web/20131127000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Necropotence)4 [Flicker](https://web.archive.org/web/20131127000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Flicker)4 [Gravestorm](https://web.archive.org/web/20131127000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Gravestorm)4 [Murderous Betrayal](https://web.archive.org/web/20131127000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Murderous%2BBetrayal)
-
-60 Cards
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Urborg%2C+Tomb+of+Yawgmoth)
-
-[Deal Another Hand](https://web.archive.org/web/20131127000000/http://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Momentary+Blink)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Otherworldly+Journey)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Godless+Shrine)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Path+to+Exile)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Gray+Merchant+of+Asphodel)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Murderous+Betrayal)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Urborg%2C+Tomb+of+Yawgmoth)
+<section class="archive-deck" data-deck id="gray_area">
+<h2>Gray Area</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (8)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Gray%2BMerchant%2Bof%2BAsphodel">Gray Merchant of Asphodel</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Abhorrent%2BOverlord">Abhorrent Overlord</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Flicker">Flicker</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (12)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Cloudshift">Cloudshift</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Momentary%2BBlink">Momentary Blink</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Path%2Bto%2BExile">Path to Exile</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Otherworldly%2BJourney">Otherworldly Journey</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (12)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Necropotence">Necropotence</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Gravestorm">Gravestorm</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Murderous%2BBetrayal">Murderous Betrayal</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (24)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Urborg%252C%2BTomb%2Bof%2BYawgmoth">Urborg, Tomb of Yawgmoth</a></li>
+<li data-quantity="5"><span class="archive-deck-quantity">5</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Swamp">Swamp</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Godless%2BShrine">Godless Shrine</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Marsh%2BFlats">Marsh Flats</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Verdant%2BCatacombs">Verdant Catacombs</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Nykthos%252C%2BShrine%2Bto%2BNyx">Nykthos, Shrine to Nyx</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Cabal%2BCoffers">Cabal Coffers</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
   
 
@@ -224,115 +183,64 @@ I also wanted a win condition that you can search for with [Worldly Tutor](https
 
 Finally, [Briar Patch](https://web.archive.org/web/20131127000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?name=Briar+Patch) was my other devotion pick. As an enchantment, it's less vulnerable to removal, and it has an ability that can be quite valuable depending on what deck you're facing. Although it doesn't come near the power level of the black devotion-boosting enchantments, nothing really does. This is unfortunately about as good as you're going to get in green. 
 
-#### Green Lyte
-
-##### 
-
-[![](http://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)](https://web.archive.org/web/20131127000000/http://magic.wizards.com/en/decklist/deck-list-1c4e2ad572b00a3e4510578e98bcedfe.txt?n=Green%20Lyte)
-
-[Decklist](#none)[Stats](#none)[Sample Hand](#none)
-
-Sort by: 
-
-##### Creature (7)
-
-1 [Dryad Arbor](https://web.archive.org/web/20131127000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Dryad%2BArbor)4 [Karametra's Acolyte](https://web.archive.org/web/20131127000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Karametra%2527s%2BAcolyte)1 [Maga, Traitor to Mortals](https://web.archive.org/web/20131127000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Maga%252C%2BTraitor%2Bto%2BMortals)1 [Realmwright](https://web.archive.org/web/20131127000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Realmwright)
-
-##### Sorcery (5)
-
-3 [Banefire](https://web.archive.org/web/20131127000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Banefire)2 [Sylvan Tutor](https://web.archive.org/web/20131127000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Sylvan%2BTutor)
-
-##### Instant (4)
-
-4 [Worldly Tutor](https://web.archive.org/web/20131127000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Worldly%2BTutor)
-
-##### Artifact (4)
-
-4 [Mycosynth Lattice](https://web.archive.org/web/20131127000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Mycosynth%2BLattice)
-
-##### Enchantment (18)
-
-3 [Pemmin's Aura](https://web.archive.org/web/20131127000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Pemmin%2527s%2BAura)4 [Gaea's Touch](https://web.archive.org/web/20131127000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Gaea%2527s%2BTouch)4 [Briar Patch](https://web.archive.org/web/20131127000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Briar%2BPatch)3 [Prismatic Omen](https://web.archive.org/web/20131127000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Prismatic%2BOmen)4 [Freed from the Real](https://web.archive.org/web/20131127000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Freed%2Bfrom%2Bthe%2BReal)
-
-##### Land (22)
-
-9 [Forest](https://web.archive.org/web/20131127000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Forest)4 [Breeding Pool](https://web.archive.org/web/20131127000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Breeding%2BPool)4 [Misty Rainforest](https://web.archive.org/web/20131127000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Misty%2BRainforest)1 [Stomping Ground](https://web.archive.org/web/20131127000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Stomping%2BGround)4 [Verdant Catacombs](https://web.archive.org/web/20131127000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Verdant%2BCatacombs)
-
-60 Cards
-
-##### Blue (8)
-
-1 [Realmwright](https://web.archive.org/web/20131127000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Realmwright)3 [Pemmin's Aura](https://web.archive.org/web/20131127000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Pemmin%2527s%2BAura)4 [Freed from the Real](https://web.archive.org/web/20131127000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Freed%2Bfrom%2Bthe%2BReal)
-
-##### Black (1)
-
-1 [Maga, Traitor to Mortals](https://web.archive.org/web/20131127000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Maga%252C%2BTraitor%2Bto%2BMortals)
-
-##### Red (3)
-
-3 [Banefire](https://web.archive.org/web/20131127000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Banefire)
-
-##### Green (21)
-
-4 [Karametra's Acolyte](https://web.archive.org/web/20131127000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Karametra%2527s%2BAcolyte)4 [Gaea's Touch](https://web.archive.org/web/20131127000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Gaea%2527s%2BTouch)4 [Briar Patch](https://web.archive.org/web/20131127000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Briar%2BPatch)3 [Prismatic Omen](https://web.archive.org/web/20131127000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Prismatic%2BOmen)4 [Worldly Tutor](https://web.archive.org/web/20131127000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Worldly%2BTutor)2 [Sylvan Tutor](https://web.archive.org/web/20131127000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Sylvan%2BTutor)
-
-##### Colorless (27)
-
-9 [Forest](https://web.archive.org/web/20131127000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Forest)1 [Dryad Arbor](https://web.archive.org/web/20131127000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Dryad%2BArbor)4 [Breeding Pool](https://web.archive.org/web/20131127000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Breeding%2BPool)4 [Misty Rainforest](https://web.archive.org/web/20131127000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Misty%2BRainforest)1 [Stomping Ground](https://web.archive.org/web/20131127000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Stomping%2BGround)4 [Verdant Catacombs](https://web.archive.org/web/20131127000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Verdant%2BCatacombs)4 [Mycosynth Lattice](https://web.archive.org/web/20131127000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Mycosynth%2BLattice)
-
-60 Cards
-
-##### 1 (10)
-
-1 [Realmwright](https://web.archive.org/web/20131127000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Realmwright)4 [Worldly Tutor](https://web.archive.org/web/20131127000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Worldly%2BTutor)3 [Banefire](https://web.archive.org/web/20131127000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Banefire)2 [Sylvan Tutor](https://web.archive.org/web/20131127000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Sylvan%2BTutor)
-
-##### 2 (7)
-
-4 [Gaea's Touch](https://web.archive.org/web/20131127000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Gaea%2527s%2BTouch)3 [Prismatic Omen](https://web.archive.org/web/20131127000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Prismatic%2BOmen)
-
-##### 3 (12)
-
-1 [Maga, Traitor to Mortals](https://web.archive.org/web/20131127000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Maga%252C%2BTraitor%2Bto%2BMortals)3 [Pemmin's Aura](https://web.archive.org/web/20131127000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Pemmin%2527s%2BAura)4 [Briar Patch](https://web.archive.org/web/20131127000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Briar%2BPatch)4 [Freed from the Real](https://web.archive.org/web/20131127000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Freed%2Bfrom%2Bthe%2BReal)
-
-##### 4 (4)
-
-4 [Karametra's Acolyte](https://web.archive.org/web/20131127000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Karametra%2527s%2BAcolyte)
-
-##### 6 (4)
-
-4 [Mycosynth Lattice](https://web.archive.org/web/20131127000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Mycosynth%2BLattice)
-
-37 Cards
-
-##### Common (13)
-
-9 [Forest](https://web.archive.org/web/20131127000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Forest)4 [Freed from the Real](https://web.archive.org/web/20131127000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Freed%2Bfrom%2Bthe%2BReal)
-
-##### Uncommon (21)
-
-4 [Karametra's Acolyte](https://web.archive.org/web/20131127000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Karametra%2527s%2BAcolyte)3 [Pemmin's Aura](https://web.archive.org/web/20131127000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Pemmin%2527s%2BAura)4 [Gaea's Touch](https://web.archive.org/web/20131127000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Gaea%2527s%2BTouch)4 [Briar Patch](https://web.archive.org/web/20131127000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Briar%2BPatch)4 [Worldly Tutor](https://web.archive.org/web/20131127000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Worldly%2BTutor)2 [Sylvan Tutor](https://web.archive.org/web/20131127000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Sylvan%2BTutor)
-
-##### Rare (25)
-
-4 [Breeding Pool](https://web.archive.org/web/20131127000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Breeding%2BPool)4 [Misty Rainforest](https://web.archive.org/web/20131127000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Misty%2BRainforest)1 [Stomping Ground](https://web.archive.org/web/20131127000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Stomping%2BGround)4 [Verdant Catacombs](https://web.archive.org/web/20131127000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Verdant%2BCatacombs)1 [Maga, Traitor to Mortals](https://web.archive.org/web/20131127000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Maga%252C%2BTraitor%2Bto%2BMortals)1 [Realmwright](https://web.archive.org/web/20131127000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Realmwright)4 [Mycosynth Lattice](https://web.archive.org/web/20131127000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Mycosynth%2BLattice)3 [Prismatic Omen](https://web.archive.org/web/20131127000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Prismatic%2BOmen)3 [Banefire](https://web.archive.org/web/20131127000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Banefire)
-
-##### Mythic (1)
-
-1 [Dryad Arbor](https://web.archive.org/web/20131127000000/http://gatherer.wizards.com/Pages/Card/Details.aspx?&name=Dryad%2BArbor)
-
-60 Cards
-
-![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Forest)
-
-[Deal Another Hand](https://web.archive.org/web/20131127000000/http://magic.wizards.com/en)
-
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Briar+Patch)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Breeding+Pool)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Pemmin%27s+Aura)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Prismatic+Omen)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mycosynth+Lattice)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Banefire)
-*   ![](http://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Briar+Patch)
+<section class="archive-deck" data-deck id="green_lyte">
+<h2>Green Lyte</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (7)</h4>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Dryad%2BArbor">Dryad Arbor</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Karametra%2527s%2BAcolyte">Karametra's Acolyte</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Maga%252C%2BTraitor%2Bto%2BMortals">Maga, Traitor to Mortals</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Realmwright">Realmwright</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (5)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Banefire">Banefire</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Sylvan%2BTutor">Sylvan Tutor</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Worldly%2BTutor">Worldly Tutor</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Mycosynth%2BLattice">Mycosynth Lattice</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Enchantment (18)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Pemmin%2527s%2BAura">Pemmin's Aura</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Gaea%2527s%2BTouch">Gaea's Touch</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Briar%2BPatch">Briar Patch</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Prismatic%2BOmen">Prismatic Omen</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Freed%2Bfrom%2Bthe%2BReal">Freed from the Real</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (22)</h4>
+<ul>
+<li data-quantity="9"><span class="archive-deck-quantity">9</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Forest">Forest</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Breeding%2BPool">Breeding Pool</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Misty%2BRainforest">Misty Rainforest</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Stomping%2BGround">Stomping Ground</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="http://gatherer.wizards.com/Pages/Card/Details.aspx?&amp;name=Verdant%2BCatacombs">Verdant Catacombs</a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
 
   
 

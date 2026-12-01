@@ -185,859 +185,552 @@ Standings
 
 ## Sunday, August 28: 11:21 am - The Top 8 Decklists
 
-#### Tyler Blum BlueTooth
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (11)
-
-2 [Meloku the Clouded Mirror](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Meloku]+[the]+[Clouded]+[Mirror]) 4 [Triskelion](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Triskelion]) 3 [Solemn Simulacrum](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Solemn]+[Simulacrum]) 2 [Memnarch](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Memnarch]) 
-
-##### Sorcery (3)
-
-3 [Serum Visions](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Serum]+[Visions]) 
-
-##### Instant (16)
-
-4 [Echoing Truth](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Echoing]+[Truth]) 4 [Condescend](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Condescend]) 4 [Thirst for Knowledge](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Thirst]+[for]+[Knowledge]) 4 [Mana Leak](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mana]+[Leak]) 
-
-##### Artifact (9)
-
-3 [Sensei's Divining Top](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sensei]+[Divining]+[Top]) 3 [Chrome Mox](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Chrome]+[Mox]) 3 [Mindslaver](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mindslaver]) 
-
-##### Land (21)
-
-7 [Island](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Island]) 1 [Oboro, Palace in the Clouds](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Oboro,]+[Palace]+[in]+[the]+[Clouds]) 1 [Minamo, School at Water's Edge](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Minamo,]+[School]+[at]+[Water]+[Edge]) 4 [Urza's Mine](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Urza]+[Mine]) 4 [Urza's Power Plant](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Urza]+[Power]+[Plant]) 4 [Urza's Tower](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Urza]+[Tower]) 
-
-60 Cards 
-
-##### Sideboard (15)
-
-1 [Meloku the Clouded Mirror](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Meloku]+[the]+[Clouded]+[Mirror]) 4 [Sun Droplet](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sun]+[Droplet]) 4 [Annex](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Annex]) 1 [Duplicant](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Duplicant]) 1 [Acquire](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Acquire]) 4 [Annul](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Annul]) 
-
-##### Blue (31)
-
-3 [Meloku the Clouded Mirror](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Meloku]+[the]+[Clouded]+[Mirror]) 3 [Serum Visions](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Serum]+[Visions]) 4 [Echoing Truth](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Echoing]+[Truth]) 4 [Condescend](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Condescend]) 4 [Thirst for Knowledge](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Thirst]+[for]+[Knowledge]) 4 [Mana Leak](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mana]+[Leak]) 4 [Annex](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Annex]) 1 [Acquire](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Acquire]) 4 [Annul](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Annul]) 
-
-##### Colorless (44)
-
-7 [Island](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Island]) 1 [Oboro, Palace in the Clouds](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Oboro,]+[Palace]+[in]+[the]+[Clouds]) 1 [Minamo, School at Water's Edge](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Minamo,]+[School]+[at]+[Water]+[Edge]) 4 [Urza's Mine](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Urza]+[Mine]) 4 [Urza's Power Plant](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Urza]+[Power]+[Plant]) 4 [Urza's Tower](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Urza]+[Tower]) 4 [Triskelion](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Triskelion]) 3 [Solemn Simulacrum](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Solemn]+[Simulacrum]) 2 [Memnarch](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Memnarch]) 3 [Sensei's Divining Top](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sensei]+[Divining]+[Top]) 3 [Chrome Mox](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Chrome]+[Mox]) 3 [Mindslaver](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mindslaver]) 4 [Sun Droplet](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sun]+[Droplet]) 1 [Duplicant](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Duplicant]) 
-
-75 Cards 
-
-##### 1 (14)
-
-3 [Serum Visions](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Serum]+[Visions]) 4 [Condescend](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Condescend]) 3 [Sensei's Divining Top](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sensei]+[Divining]+[Top]) 4 [Annul](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Annul]) 
-
-##### 2 (12)
-
-4 [Echoing Truth](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Echoing]+[Truth]) 4 [Mana Leak](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mana]+[Leak]) 4 [Sun Droplet](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sun]+[Droplet]) 
-
-##### 3 (4)
-
-4 [Thirst for Knowledge](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Thirst]+[for]+[Knowledge]) 
-
-##### 4 (7)
-
-3 [Solemn Simulacrum](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Solemn]+[Simulacrum]) 4 [Annex](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Annex]) 
-
-##### 5 (4)
-
-3 [Meloku the Clouded Mirror](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Meloku]+[the]+[Clouded]+[Mirror]) 1 [Acquire](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Acquire]) 
-
-##### 6 (8)
-
-4 [Triskelion](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Triskelion]) 3 [Mindslaver](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mindslaver]) 1 [Duplicant](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Duplicant]) 
-
-##### 7 (2)
-
-2 [Memnarch](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Memnarch]) 
-
-51 Cards 
-
-##### Common (31)
-
-7 [Island](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Island]) 4 [Urza's Mine](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Urza]+[Mine]) 4 [Urza's Power Plant](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Urza]+[Power]+[Plant]) 4 [Urza's Tower](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Urza]+[Tower]) 4 [Echoing Truth](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Echoing]+[Truth]) 4 [Mana Leak](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mana]+[Leak]) 4 [Annul](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Annul]) 
-
-##### Uncommon (19)
-
-3 [Serum Visions](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Serum]+[Visions]) 4 [Condescend](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Condescend]) 4 [Thirst for Knowledge](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Thirst]+[for]+[Knowledge]) 4 [Sun Droplet](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sun]+[Droplet]) 4 [Annex](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Annex]) 
-
-##### Rare (19)
-
-1 [Oboro, Palace in the Clouds](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Oboro,]+[Palace]+[in]+[the]+[Clouds]) 1 [Minamo, School at Water's Edge](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Minamo,]+[School]+[at]+[Water]+[Edge]) 3 [Meloku the Clouded Mirror](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Meloku]+[the]+[Clouded]+[Mirror]) 4 [Triskelion](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Triskelion]) 3 [Solemn Simulacrum](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Solemn]+[Simulacrum]) 2 [Memnarch](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Memnarch]) 3 [Chrome Mox](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Chrome]+[Mox]) 1 [Duplicant](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Duplicant]) 1 [Acquire](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Acquire]) 
-
-##### Mythic (6)
-
-3 [Sensei's Divining Top](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sensei]+[Divining]+[Top]) 3 [Mindslaver](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mindslaver]) 
-
-75 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island) 
-
-[Deal Another Hand](https://web.archive.org/web/20220116230920/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Urza%27s+Power+Plant)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Chrome+Mox)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Serum+Visions)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Urza%27s+Mine)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Thirst+for+Knowledge)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Solemn+Simulacrum)
-
-a:23:{i:0;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"7";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Island";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:27:"Oboro, Palace in the Clouds";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:30:"Minamo, School at Water's Edge";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Urza's Mine";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Urza's Power Plant";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Urza's Tower";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:25:"Meloku the Clouded Mirror";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Triskelion";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Solemn Simulacrum";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Memnarch";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Serum Visions";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Echoing Truth";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Condescend";s:22:"field\_card\_image\_front";a:0:{}}}i:13;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Thirst for Knowledge";s:22:"field\_card\_image\_front";a:0:{}}}i:14;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Mana Leak";s:22:"field\_card\_image\_front";a:0:{}}}i:15;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:21:"Sensei's Divining Top";s:22:"field\_card\_image\_front";a:0:{}}}i:16;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Chrome Mox";s:22:"field\_card\_image\_front";a:0:{}}}i:17;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Mindslaver";s:22:"field\_card\_image\_front";a:0:{}}}i:18;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Sun Droplet";s:22:"field\_card\_image\_front";a:0:{}}}i:19;O:8:"stdClass":3:{s:4:"type";s:11:"enchantment";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:5:"Annex";s:22:"field\_card\_image\_front";a:0:{}}}i:20;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Duplicant";s:22:"field\_card\_image\_front";a:0:{}}}i:21;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:7:"Acquire";s:22:"field\_card\_image\_front";a:0:{}}}i:22;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:5:"Annul";s:22:"field\_card\_image\_front";a:0:{}}}} 
+<section class="archive-deck" data-deck id="tyler_blum_bluetooth">
+<h2>Tyler Blum BlueTooth</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (11)</h4>
+<ul>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Meloku]+[the]+[Clouded]+[Mirror]">Meloku the Clouded Mirror</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Triskelion]">Triskelion</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Solemn]+[Simulacrum]">Solemn Simulacrum</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Memnarch]">Memnarch</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (3)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Serum]+[Visions]">Serum Visions</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (16)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Echoing]+[Truth]">Echoing Truth</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Condescend]">Condescend</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Thirst]+[for]+[Knowledge]">Thirst for Knowledge</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mana]+[Leak]">Mana Leak</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (9)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sensei]+[Divining]+[Top]">Sensei's Divining Top</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Chrome]+[Mox]">Chrome Mox</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mindslaver]">Mindslaver</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (21)</h4>
+<ul>
+<li data-quantity="7"><span class="archive-deck-quantity">7</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Island]">Island</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Oboro,]+[Palace]+[in]+[the]+[Clouds]">Oboro, Palace in the Clouds</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Minamo,]+[School]+[at]+[Water]+[Edge]">Minamo, School at Water's Edge</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Urza]+[Mine]">Urza's Mine</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Urza]+[Power]+[Plant]">Urza's Power Plant</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Urza]+[Tower]">Urza's Tower</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (15)</h3>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Meloku]+[the]+[Clouded]+[Mirror]">Meloku the Clouded Mirror</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sun]+[Droplet]">Sun Droplet</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Annex]">Annex</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Duplicant]">Duplicant</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Acquire]">Acquire</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Annul]">Annul</a></li>
+</ul>
+</div>
+</div>
+</div>
+</section>
 
  
 
-#### J. Evan Dean Viridian Rats
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (19)
-
-4 [Hypnotic Specter](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Hypnotic]+[Specter]) 4 [Ravenous Rats](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ravenous]+[Rats]) 4 [Nezumi Shortfang](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Nezumi]+[Shortfang]) 3 [Chittering Rats](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Chittering]+[Rats]) 4 [Viridian Shaman](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Viridian]+[Shaman]) 
-
-##### Sorcery (7)
-
-3 [Night's Whisper](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Night]+[Whisper]) 4 [Blackmail](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Blackmail]) 
-
-##### Instant (3)
-
-3 [Rend Flesh](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Rend]+[Flesh]) 
-
-##### Artifact (9)
-
-4 [Aether Vial](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Aether]+[Vial]) 3 [Umezawa's Jitte](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Umezawa]+[Jitte]) 2 [Pithing Needle](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Pithing]+[Needle]) 
-
-##### Land (22)
-
-11 [Swamp](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Swamp]) 1 [Tomb of Urami](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Tomb]+[of]+[Urami]) 1 [Shizo, Death's Storehouse](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Shizo,]+[Death]+[Storehouse]) 1 [Forest](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Forest]) 4 [Llanowar Wastes](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Llanowar]+[Wastes]) 2 [Tendo Ice Bridge](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Tendo]+[Ice]+[Bridge]) 2 [Blinkmoth Nexus](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Blinkmoth]+[Nexus]) 
-
-60 Cards 
-
-##### Sideboard (15)
-
-1 [Pithing Needle](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Pithing]+[Needle]) 3 [Sword of Light and Shadow](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sword]+[of]+[Light]+[and]+[Shadow]) 1 [Nekrataal](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Nekrataal]) 3 [Naturalize](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Naturalize]) 3 [Cranial Extraction](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Cranial]+[Extraction]) 4 [Terror](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Terror]) 
-
-##### Black (33)
-
-4 [Hypnotic Specter](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Hypnotic]+[Specter]) 4 [Ravenous Rats](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ravenous]+[Rats]) 4 [Nezumi Shortfang](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Nezumi]+[Shortfang]) 3 [Chittering Rats](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Chittering]+[Rats]) 3 [Night's Whisper](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Night]+[Whisper]) 3 [Rend Flesh](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Rend]+[Flesh]) 4 [Blackmail](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Blackmail]) 1 [Nekrataal](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Nekrataal]) 3 [Cranial Extraction](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Cranial]+[Extraction]) 4 [Terror](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Terror]) 
-
-##### Green (7)
-
-4 [Viridian Shaman](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Viridian]+[Shaman]) 3 [Naturalize](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Naturalize]) 
-
-##### Colorless (35)
-
-11 [Swamp](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Swamp]) 1 [Tomb of Urami](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Tomb]+[of]+[Urami]) 1 [Shizo, Death's Storehouse](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Shizo,]+[Death]+[Storehouse]) 1 [Forest](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Forest]) 4 [Llanowar Wastes](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Llanowar]+[Wastes]) 2 [Tendo Ice Bridge](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Tendo]+[Ice]+[Bridge]) 2 [Blinkmoth Nexus](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Blinkmoth]+[Nexus]) 4 [Aether Vial](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Aether]+[Vial]) 3 [Umezawa's Jitte](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Umezawa]+[Jitte]) 3 [Pithing Needle](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Pithing]+[Needle]) 3 [Sword of Light and Shadow](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sword]+[of]+[Light]+[and]+[Shadow]) 
-
-75 Cards 
-
-##### 1 (11)
-
-4 [Blackmail](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Blackmail]) 4 [Aether Vial](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Aether]+[Vial]) 3 [Pithing Needle](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Pithing]+[Needle]) 
-
-##### 2 (21)
-
-4 [Ravenous Rats](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ravenous]+[Rats]) 4 [Nezumi Shortfang](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Nezumi]+[Shortfang]) 3 [Night's Whisper](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Night]+[Whisper]) 3 [Umezawa's Jitte](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Umezawa]+[Jitte]) 3 [Naturalize](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Naturalize]) 4 [Terror](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Terror]) 
-
-##### 3 (17)
-
-4 [Hypnotic Specter](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Hypnotic]+[Specter]) 3 [Chittering Rats](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Chittering]+[Rats]) 4 [Viridian Shaman](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Viridian]+[Shaman]) 3 [Rend Flesh](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Rend]+[Flesh]) 3 [Sword of Light and Shadow](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sword]+[of]+[Light]+[and]+[Shadow]) 
-
-##### 4 (4)
-
-1 [Nekrataal](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Nekrataal]) 3 [Cranial Extraction](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Cranial]+[Extraction]) 
-
-53 Cards 
-
-##### Common (32)
-
-11 [Swamp](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Swamp]) 1 [Forest](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Forest]) 4 [Ravenous Rats](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ravenous]+[Rats]) 3 [Chittering Rats](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Chittering]+[Rats]) 3 [Night's Whisper](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Night]+[Whisper]) 3 [Rend Flesh](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Rend]+[Flesh]) 3 [Naturalize](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Naturalize]) 4 [Terror](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Terror]) 
-
-##### Uncommon (9)
-
-4 [Viridian Shaman](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Viridian]+[Shaman]) 4 [Blackmail](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Blackmail]) 1 [Nekrataal](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Nekrataal]) 
-
-##### Rare (31)
-
-1 [Tomb of Urami](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Tomb]+[of]+[Urami]) 1 [Shizo, Death's Storehouse](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Shizo,]+[Death]+[Storehouse]) 4 [Llanowar Wastes](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Llanowar]+[Wastes]) 2 [Tendo Ice Bridge](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Tendo]+[Ice]+[Bridge]) 2 [Blinkmoth Nexus](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Blinkmoth]+[Nexus]) 4 [Hypnotic Specter](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Hypnotic]+[Specter]) 4 [Nezumi Shortfang](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Nezumi]+[Shortfang]) 4 [Aether Vial](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Aether]+[Vial]) 3 [Umezawa's Jitte](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Umezawa]+[Jitte]) 3 [Pithing Needle](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Pithing]+[Needle]) 3 [Cranial Extraction](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Cranial]+[Extraction]) 
-
-##### Mythic (3)
-
-3 [Sword of Light and Shadow](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sword]+[of]+[Light]+[and]+[Shadow]) 
-
-75 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp) 
-
-[Deal Another Hand](https://web.archive.org/web/20220116230920/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Nezumi+Shortfang)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Pithing+Needle)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Chittering+Rats)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Aether+Vial)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Chittering+Rats)
-
-a:23:{i:0;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"11";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:5:"Swamp";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Tomb of Urami";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:25:"Shizo, Death's Storehouse";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Forest";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Llanowar Wastes";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Tendo Ice Bridge";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Blinkmoth Nexus";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Hypnotic Specter";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Ravenous Rats";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Nezumi Shortfang";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Chittering Rats";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Viridian Shaman";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Night's Whisper";s:22:"field\_card\_image\_front";a:0:{}}}i:13;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Rend Flesh";s:22:"field\_card\_image\_front";a:0:{}}}i:14;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Blackmail";s:22:"field\_card\_image\_front";a:0:{}}}i:15;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Aether Vial";s:22:"field\_card\_image\_front";a:0:{}}}i:16;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Umezawa's Jitte";s:22:"field\_card\_image\_front";a:0:{}}}i:17;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Pithing Needle";s:22:"field\_card\_image\_front";a:0:{}}}i:18;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:25:"Sword of Light and Shadow";s:22:"field\_card\_image\_front";a:0:{}}}i:19;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Nekrataal";s:22:"field\_card\_image\_front";a:0:{}}}i:20;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Naturalize";s:22:"field\_card\_image\_front";a:0:{}}}i:21;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Cranial Extraction";s:22:"field\_card\_image\_front";a:0:{}}}i:22;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Terror";s:22:"field\_card\_image\_front";a:0:{}}}} 
+<section class="archive-deck" data-deck id="j_evan_dean_viridian_rats">
+<h2>J. Evan Dean Viridian Rats</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (19)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Hypnotic]+[Specter]">Hypnotic Specter</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ravenous]+[Rats]">Ravenous Rats</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Nezumi]+[Shortfang]">Nezumi Shortfang</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Chittering]+[Rats]">Chittering Rats</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Viridian]+[Shaman]">Viridian Shaman</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (7)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Night]+[Whisper]">Night's Whisper</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Blackmail]">Blackmail</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (3)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Rend]+[Flesh]">Rend Flesh</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (9)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Aether]+[Vial]">Aether Vial</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Umezawa]+[Jitte]">Umezawa's Jitte</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Pithing]+[Needle]">Pithing Needle</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (22)</h4>
+<ul>
+<li data-quantity="11"><span class="archive-deck-quantity">11</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Swamp]">Swamp</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Tomb]+[of]+[Urami]">Tomb of Urami</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Shizo,]+[Death]+[Storehouse]">Shizo, Death's Storehouse</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Forest]">Forest</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Llanowar]+[Wastes]">Llanowar Wastes</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Tendo]+[Ice]+[Bridge]">Tendo Ice Bridge</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Blinkmoth]+[Nexus]">Blinkmoth Nexus</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (15)</h3>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Pithing]+[Needle]">Pithing Needle</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sword]+[of]+[Light]+[and]+[Shadow]">Sword of Light and Shadow</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Nekrataal]">Nekrataal</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Naturalize]">Naturalize</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Cranial]+[Extraction]">Cranial Extraction</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Terror]">Terror</a></li>
+</ul>
+</div>
+</div>
+</div>
+</section>
 
  
 
-#### Derek Denholm Viridian Rats
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (19)
-
-4 [Hypnotic Specter](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Hypnotic]+[Specter]) 4 [Ravenous Rats](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ravenous]+[Rats]) 4 [Nezumi Shortfang](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Nezumi]+[Shortfang]) 3 [Chittering Rats](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Chittering]+[Rats]) 4 [Viridian Shaman](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Viridian]+[Shaman]) 
-
-##### Sorcery (7)
-
-3 [Night's Whisper](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Night]+[Whisper]) 4 [Blackmail](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Blackmail]) 
-
-##### Instant (3)
-
-3 [Rend Flesh](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Rend]+[Flesh]) 
-
-##### Artifact (9)
-
-4 [Aether Vial](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Aether]+[Vial]) 3 [Umezawa's Jitte](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Umezawa]+[Jitte]) 2 [Pithing Needle](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Pithing]+[Needle]) 
-
-##### Land (22)
-
-12 [Swamp](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Swamp]) 1 [Shizo, Death's Storehouse](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Shizo,]+[Death]+[Storehouse]) 1 [Forest](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Forest]) 4 [Llanowar Wastes](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Llanowar]+[Wastes]) 2 [Tendo Ice Bridge](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Tendo]+[Ice]+[Bridge]) 2 [Blinkmoth Nexus](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Blinkmoth]+[Nexus]) 
-
-60 Cards 
-
-##### Sideboard (15)
-
-1 [Pithing Needle](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Pithing]+[Needle]) 4 [Terror](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Terror]) 3 [Sword of Fire and Ice](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sword]+[of]+[Fire]+[and]+[Ice]) 1 [Nekrataal](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Nekrataal]) 3 [Naturalize](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Naturalize]) 3 [Cranial Extraction](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Cranial]+[Extraction]) 
-
-##### Black (33)
-
-4 [Hypnotic Specter](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Hypnotic]+[Specter]) 4 [Ravenous Rats](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ravenous]+[Rats]) 4 [Nezumi Shortfang](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Nezumi]+[Shortfang]) 3 [Chittering Rats](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Chittering]+[Rats]) 3 [Night's Whisper](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Night]+[Whisper]) 3 [Rend Flesh](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Rend]+[Flesh]) 4 [Blackmail](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Blackmail]) 4 [Terror](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Terror]) 1 [Nekrataal](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Nekrataal]) 3 [Cranial Extraction](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Cranial]+[Extraction]) 
-
-##### Green (7)
-
-4 [Viridian Shaman](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Viridian]+[Shaman]) 3 [Naturalize](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Naturalize]) 
-
-##### Colorless (35)
-
-12 [Swamp](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Swamp]) 1 [Shizo, Death's Storehouse](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Shizo,]+[Death]+[Storehouse]) 1 [Forest](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Forest]) 4 [Llanowar Wastes](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Llanowar]+[Wastes]) 2 [Tendo Ice Bridge](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Tendo]+[Ice]+[Bridge]) 2 [Blinkmoth Nexus](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Blinkmoth]+[Nexus]) 4 [Aether Vial](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Aether]+[Vial]) 3 [Umezawa's Jitte](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Umezawa]+[Jitte]) 3 [Pithing Needle](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Pithing]+[Needle]) 3 [Sword of Fire and Ice](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sword]+[of]+[Fire]+[and]+[Ice]) 
-
-75 Cards 
-
-##### 1 (11)
-
-4 [Blackmail](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Blackmail]) 4 [Aether Vial](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Aether]+[Vial]) 3 [Pithing Needle](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Pithing]+[Needle]) 
-
-##### 2 (21)
-
-4 [Ravenous Rats](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ravenous]+[Rats]) 4 [Nezumi Shortfang](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Nezumi]+[Shortfang]) 3 [Night's Whisper](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Night]+[Whisper]) 3 [Umezawa's Jitte](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Umezawa]+[Jitte]) 4 [Terror](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Terror]) 3 [Naturalize](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Naturalize]) 
-
-##### 3 (17)
-
-4 [Hypnotic Specter](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Hypnotic]+[Specter]) 3 [Chittering Rats](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Chittering]+[Rats]) 4 [Viridian Shaman](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Viridian]+[Shaman]) 3 [Rend Flesh](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Rend]+[Flesh]) 3 [Sword of Fire and Ice](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sword]+[of]+[Fire]+[and]+[Ice]) 
-
-##### 4 (4)
-
-1 [Nekrataal](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Nekrataal]) 3 [Cranial Extraction](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Cranial]+[Extraction]) 
-
-53 Cards 
-
-##### Common (33)
-
-12 [Swamp](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Swamp]) 1 [Forest](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Forest]) 4 [Ravenous Rats](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ravenous]+[Rats]) 3 [Chittering Rats](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Chittering]+[Rats]) 3 [Night's Whisper](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Night]+[Whisper]) 3 [Rend Flesh](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Rend]+[Flesh]) 4 [Terror](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Terror]) 3 [Naturalize](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Naturalize]) 
-
-##### Uncommon (9)
-
-4 [Viridian Shaman](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Viridian]+[Shaman]) 4 [Blackmail](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Blackmail]) 1 [Nekrataal](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Nekrataal]) 
-
-##### Rare (30)
-
-1 [Shizo, Death's Storehouse](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Shizo,]+[Death]+[Storehouse]) 4 [Llanowar Wastes](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Llanowar]+[Wastes]) 2 [Tendo Ice Bridge](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Tendo]+[Ice]+[Bridge]) 2 [Blinkmoth Nexus](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Blinkmoth]+[Nexus]) 4 [Hypnotic Specter](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Hypnotic]+[Specter]) 4 [Nezumi Shortfang](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Nezumi]+[Shortfang]) 4 [Aether Vial](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Aether]+[Vial]) 3 [Umezawa's Jitte](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Umezawa]+[Jitte]) 3 [Pithing Needle](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Pithing]+[Needle]) 3 [Cranial Extraction](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Cranial]+[Extraction]) 
-
-##### Mythic (3)
-
-3 [Sword of Fire and Ice](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sword]+[of]+[Fire]+[and]+[Ice]) 
-
-75 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp) 
-
-[Deal Another Hand](https://web.archive.org/web/20220116230920/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Rend+Flesh)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Tendo+Ice+Bridge)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Chittering+Rats)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Ravenous+Rats)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Night%27s+Whisper)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Llanowar+Wastes)
-
-a:22:{i:0;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"12";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:5:"Swamp";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:25:"Shizo, Death's Storehouse";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Forest";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Llanowar Wastes";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Tendo Ice Bridge";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Blinkmoth Nexus";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Hypnotic Specter";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Ravenous Rats";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Nezumi Shortfang";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Chittering Rats";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Viridian Shaman";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Night's Whisper";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Rend Flesh";s:22:"field\_card\_image\_front";a:0:{}}}i:13;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Blackmail";s:22:"field\_card\_image\_front";a:0:{}}}i:14;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Aether Vial";s:22:"field\_card\_image\_front";a:0:{}}}i:15;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Umezawa's Jitte";s:22:"field\_card\_image\_front";a:0:{}}}i:16;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Pithing Needle";s:22:"field\_card\_image\_front";a:0:{}}}i:17;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Terror";s:22:"field\_card\_image\_front";a:0:{}}}i:18;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:21:"Sword of Fire and Ice";s:22:"field\_card\_image\_front";a:0:{}}}i:19;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Nekrataal";s:22:"field\_card\_image\_front";a:0:{}}}i:20;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Naturalize";s:22:"field\_card\_image\_front";a:0:{}}}i:21;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Cranial Extraction";s:22:"field\_card\_image\_front";a:0:{}}}} 
+<section class="archive-deck" data-deck id="derek_denholm_viridian_rats">
+<h2>Derek Denholm Viridian Rats</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (19)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Hypnotic]+[Specter]">Hypnotic Specter</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ravenous]+[Rats]">Ravenous Rats</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Nezumi]+[Shortfang]">Nezumi Shortfang</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Chittering]+[Rats]">Chittering Rats</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Viridian]+[Shaman]">Viridian Shaman</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (7)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Night]+[Whisper]">Night's Whisper</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Blackmail]">Blackmail</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (3)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Rend]+[Flesh]">Rend Flesh</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (9)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Aether]+[Vial]">Aether Vial</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Umezawa]+[Jitte]">Umezawa's Jitte</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Pithing]+[Needle]">Pithing Needle</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (22)</h4>
+<ul>
+<li data-quantity="12"><span class="archive-deck-quantity">12</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Swamp]">Swamp</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Shizo,]+[Death]+[Storehouse]">Shizo, Death's Storehouse</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Forest]">Forest</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Llanowar]+[Wastes]">Llanowar Wastes</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Tendo]+[Ice]+[Bridge]">Tendo Ice Bridge</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Blinkmoth]+[Nexus]">Blinkmoth Nexus</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (15)</h3>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Pithing]+[Needle]">Pithing Needle</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Terror]">Terror</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sword]+[of]+[Fire]+[and]+[Ice]">Sword of Fire and Ice</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Nekrataal]">Nekrataal</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Naturalize]">Naturalize</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Cranial]+[Extraction]">Cranial Extraction</a></li>
+</ul>
+</div>
+</div>
+</div>
+</section>
 
  
 
-#### Mike Handfield Viridian Rats
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (21)
-
-3 [Hypnotic Specter](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Hypnotic]+[Specter]) 4 [Ravenous Rats](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ravenous]+[Rats]) 3 [Nezumi Shortfang](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Nezumi]+[Shortfang]) 4 [Chittering Rats](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Chittering]+[Rats]) 3 [Viridian Shaman](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Viridian]+[Shaman]) 1 [Ink-Eyes, Servant of Oni](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ink-Eyes,]+[Servant]+[of]+[Oni]) 3 [Nekrataal](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Nekrataal]) 
-
-##### Sorcery (4)
-
-4 [Night's Whisper](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Night]+[Whisper]) 
-
-##### Instant (3)
-
-3 [Rend Flesh](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Rend]+[Flesh]) 
-
-##### Artifact (10)
-
-3 [Aether Vial](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Aether]+[Vial]) 4 [Umezawa's Jitte](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Umezawa]+[Jitte]) 3 [Pithing Needle](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Pithing]+[Needle]) 
-
-##### Land (22)
-
-11 [Swamp](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Swamp]) 1 [Shizo, Death's Storehouse](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Shizo,]+[Death]+[Storehouse]) 3 [Llanowar Wastes](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Llanowar]+[Wastes]) 3 [Tendo Ice Bridge](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Tendo]+[Ice]+[Bridge]) 4 [Blinkmoth Nexus](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Blinkmoth]+[Nexus]) 
-
-60 Cards 
-
-##### Sideboard (15)
-
-1 [Rend Flesh](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Rend]+[Flesh]) 1 [Patron of the Nezumi](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Patron]+[of]+[the]+[Nezumi]) 4 [Sun Droplet](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sun]+[Droplet]) 1 [Naturalize](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Naturalize]) 2 [Razormane Masticore](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Razormane]+[Masticore]) 4 [Distress](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Distress]) 2 [Cranial Extraction](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Cranial]+[Extraction]) 
-
-##### Black (33)
-
-3 [Hypnotic Specter](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Hypnotic]+[Specter]) 4 [Ravenous Rats](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ravenous]+[Rats]) 3 [Nezumi Shortfang](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Nezumi]+[Shortfang]) 4 [Chittering Rats](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Chittering]+[Rats]) 1 [Ink-Eyes, Servant of Oni](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ink-Eyes,]+[Servant]+[of]+[Oni]) 3 [Nekrataal](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Nekrataal]) 4 [Night's Whisper](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Night]+[Whisper]) 4 [Rend Flesh](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Rend]+[Flesh]) 1 [Patron of the Nezumi](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Patron]+[of]+[the]+[Nezumi]) 4 [Distress](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Distress]) 2 [Cranial Extraction](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Cranial]+[Extraction]) 
-
-##### Green (4)
-
-3 [Viridian Shaman](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Viridian]+[Shaman]) 1 [Naturalize](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Naturalize]) 
-
-##### Colorless (38)
-
-11 [Swamp](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Swamp]) 1 [Shizo, Death's Storehouse](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Shizo,]+[Death]+[Storehouse]) 3 [Llanowar Wastes](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Llanowar]+[Wastes]) 3 [Tendo Ice Bridge](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Tendo]+[Ice]+[Bridge]) 4 [Blinkmoth Nexus](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Blinkmoth]+[Nexus]) 3 [Aether Vial](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Aether]+[Vial]) 4 [Umezawa's Jitte](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Umezawa]+[Jitte]) 3 [Pithing Needle](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Pithing]+[Needle]) 4 [Sun Droplet](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sun]+[Droplet]) 2 [Razormane Masticore](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Razormane]+[Masticore]) 
-
-75 Cards 
-
-##### 1 (6)
-
-3 [Aether Vial](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Aether]+[Vial]) 3 [Pithing Needle](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Pithing]+[Needle]) 
-
-##### 2 (24)
-
-4 [Ravenous Rats](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ravenous]+[Rats]) 3 [Nezumi Shortfang](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Nezumi]+[Shortfang]) 4 [Night's Whisper](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Night]+[Whisper]) 4 [Umezawa's Jitte](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Umezawa]+[Jitte]) 4 [Sun Droplet](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sun]+[Droplet]) 1 [Naturalize](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Naturalize]) 4 [Distress](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Distress]) 
-
-##### 3 (14)
-
-3 [Hypnotic Specter](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Hypnotic]+[Specter]) 4 [Chittering Rats](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Chittering]+[Rats]) 3 [Viridian Shaman](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Viridian]+[Shaman]) 4 [Rend Flesh](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Rend]+[Flesh]) 
-
-##### 4 (5)
-
-3 [Nekrataal](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Nekrataal]) 2 [Cranial Extraction](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Cranial]+[Extraction]) 
-
-##### 5 (2)
-
-2 [Razormane Masticore](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Razormane]+[Masticore]) 
-
-##### 6 (1)
-
-1 [Ink-Eyes, Servant of Oni](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ink-Eyes,]+[Servant]+[of]+[Oni]) 
-
-##### 7 (1)
-
-1 [Patron of the Nezumi](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Patron]+[of]+[the]+[Nezumi]) 
-
-53 Cards 
-
-##### Common (32)
-
-11 [Swamp](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Swamp]) 4 [Ravenous Rats](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ravenous]+[Rats]) 4 [Chittering Rats](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Chittering]+[Rats]) 4 [Night's Whisper](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Night]+[Whisper]) 4 [Rend Flesh](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Rend]+[Flesh]) 1 [Naturalize](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Naturalize]) 4 [Distress](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Distress]) 
-
-##### Uncommon (10)
-
-3 [Viridian Shaman](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Viridian]+[Shaman]) 3 [Nekrataal](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Nekrataal]) 4 [Sun Droplet](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sun]+[Droplet]) 
-
-##### Rare (33)
-
-1 [Shizo, Death's Storehouse](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Shizo,]+[Death]+[Storehouse]) 3 [Llanowar Wastes](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Llanowar]+[Wastes]) 3 [Tendo Ice Bridge](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Tendo]+[Ice]+[Bridge]) 4 [Blinkmoth Nexus](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Blinkmoth]+[Nexus]) 3 [Hypnotic Specter](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Hypnotic]+[Specter]) 3 [Nezumi Shortfang](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Nezumi]+[Shortfang]) 1 [Ink-Eyes, Servant of Oni](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ink-Eyes,]+[Servant]+[of]+[Oni]) 3 [Aether Vial](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Aether]+[Vial]) 4 [Umezawa's Jitte](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Umezawa]+[Jitte]) 3 [Pithing Needle](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Pithing]+[Needle]) 1 [Patron of the Nezumi](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Patron]+[of]+[the]+[Nezumi]) 2 [Razormane Masticore](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Razormane]+[Masticore]) 2 [Cranial Extraction](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Cranial]+[Extraction]) 
-
-75 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp) 
-
-[Deal Another Hand](https://web.archive.org/web/20220116230920/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Rend+Flesh)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Night%27s+Whisper)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Night%27s+Whisper)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Nezumi+Shortfang)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Blinkmoth+Nexus)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Llanowar+Wastes)
-
-a:23:{i:0;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"11";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:5:"Swamp";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:25:"Shizo, Death's Storehouse";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Llanowar Wastes";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Tendo Ice Bridge";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Blinkmoth Nexus";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Hypnotic Specter";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Ravenous Rats";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Nezumi Shortfang";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Chittering Rats";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Viridian Shaman";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:24:"Ink-Eyes, Servant of Oni";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Nekrataal";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Night's Whisper";s:22:"field\_card\_image\_front";a:0:{}}}i:13;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Rend Flesh";s:22:"field\_card\_image\_front";a:0:{}}}i:14;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Aether Vial";s:22:"field\_card\_image\_front";a:0:{}}}i:15;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Umezawa's Jitte";s:22:"field\_card\_image\_front";a:0:{}}}i:16;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Pithing Needle";s:22:"field\_card\_image\_front";a:0:{}}}i:17;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Patron of the Nezumi";s:22:"field\_card\_image\_front";a:0:{}}}i:18;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Sun Droplet";s:22:"field\_card\_image\_front";a:0:{}}}i:19;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Naturalize";s:22:"field\_card\_image\_front";a:0:{}}}i:20;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Razormane Masticore";s:22:"field\_card\_image\_front";a:0:{}}}i:21;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Distress";s:22:"field\_card\_image\_front";a:0:{}}}i:22;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Cranial Extraction";s:22:"field\_card\_image\_front";a:0:{}}}} 
+<section class="archive-deck" data-deck id="mike_handfield_viridian_rats">
+<h2>Mike Handfield Viridian Rats</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (21)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Hypnotic]+[Specter]">Hypnotic Specter</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ravenous]+[Rats]">Ravenous Rats</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Nezumi]+[Shortfang]">Nezumi Shortfang</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Chittering]+[Rats]">Chittering Rats</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Viridian]+[Shaman]">Viridian Shaman</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ink-Eyes,]+[Servant]+[of]+[Oni]">Ink-Eyes, Servant of Oni</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Nekrataal]">Nekrataal</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Night]+[Whisper]">Night's Whisper</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (3)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Rend]+[Flesh]">Rend Flesh</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (10)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Aether]+[Vial]">Aether Vial</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Umezawa]+[Jitte]">Umezawa's Jitte</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Pithing]+[Needle]">Pithing Needle</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (22)</h4>
+<ul>
+<li data-quantity="11"><span class="archive-deck-quantity">11</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Swamp]">Swamp</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Shizo,]+[Death]+[Storehouse]">Shizo, Death's Storehouse</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Llanowar]+[Wastes]">Llanowar Wastes</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Tendo]+[Ice]+[Bridge]">Tendo Ice Bridge</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Blinkmoth]+[Nexus]">Blinkmoth Nexus</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (15)</h3>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Rend]+[Flesh]">Rend Flesh</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Patron]+[of]+[the]+[Nezumi]">Patron of the Nezumi</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sun]+[Droplet]">Sun Droplet</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Naturalize]">Naturalize</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Razormane]+[Masticore]">Razormane Masticore</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Distress]">Distress</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Cranial]+[Extraction]">Cranial Extraction</a></li>
+</ul>
+</div>
+</div>
+</div>
+</section>
 
  
 
-#### Adam Hein Viridian Rats
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (20)
-
-4 [Hypnotic Specter](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Hypnotic]+[Specter]) 4 [Ravenous Rats](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ravenous]+[Rats]) 4 [Chittering Rats](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Chittering]+[Rats]) 4 [Viridian Shaman](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Viridian]+[Shaman]) 2 [Nekrataal](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Nekrataal]) 2 [Ink-Eyes, Servant of Oni](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ink-Eyes,]+[Servant]+[of]+[Oni]) 
-
-##### Sorcery (4)
-
-4 [Night's Whisper](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Night]+[Whisper]) 
-
-##### Instant (4)
-
-4 [Rend Flesh](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Rend]+[Flesh]) 
-
-##### Artifact (11)
-
-4 [Aether Vial](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Aether]+[Vial]) 4 [Umezawa's Jitte](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Umezawa]+[Jitte]) 3 [Pithing Needle](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Pithing]+[Needle]) 
-
-##### Land (21)
-
-10 [Swamp](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Swamp]) 4 [Llanowar Wastes](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Llanowar]+[Wastes]) 3 [Tendo Ice Bridge](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Tendo]+[Ice]+[Bridge]) 4 [Blinkmoth Nexus](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Blinkmoth]+[Nexus]) 
-
-60 Cards 
-
-##### Sideboard (15)
-
-1 [Pithing Needle](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Pithing]+[Needle]) 4 [Nezumi Shortfang](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Nezumi]+[Shortfang]) 4 [Cranial Extraction](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Cranial]+[Extraction]) 3 [Tel-Jilad Justice](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Tel-Jilad]+[Justice]) 2 [Patron of the Nezumi](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Patron]+[of]+[the]+[Nezumi]) 1 [Devour in Shadow](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Devour]+[in]+[Shadow]) 
-
-##### Black (35)
-
-4 [Hypnotic Specter](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Hypnotic]+[Specter]) 4 [Ravenous Rats](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ravenous]+[Rats]) 4 [Chittering Rats](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Chittering]+[Rats]) 2 [Nekrataal](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Nekrataal]) 2 [Ink-Eyes, Servant of Oni](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ink-Eyes,]+[Servant]+[of]+[Oni]) 4 [Night's Whisper](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Night]+[Whisper]) 4 [Rend Flesh](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Rend]+[Flesh]) 4 [Nezumi Shortfang](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Nezumi]+[Shortfang]) 4 [Cranial Extraction](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Cranial]+[Extraction]) 2 [Patron of the Nezumi](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Patron]+[of]+[the]+[Nezumi]) 1 [Devour in Shadow](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Devour]+[in]+[Shadow]) 
-
-##### Green (7)
-
-4 [Viridian Shaman](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Viridian]+[Shaman]) 3 [Tel-Jilad Justice](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Tel-Jilad]+[Justice]) 
-
-##### Colorless (33)
-
-10 [Swamp](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Swamp]) 4 [Llanowar Wastes](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Llanowar]+[Wastes]) 3 [Tendo Ice Bridge](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Tendo]+[Ice]+[Bridge]) 4 [Blinkmoth Nexus](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Blinkmoth]+[Nexus]) 4 [Aether Vial](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Aether]+[Vial]) 4 [Umezawa's Jitte](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Umezawa]+[Jitte]) 4 [Pithing Needle](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Pithing]+[Needle]) 
-
-75 Cards 
-
-##### 1 (8)
-
-4 [Aether Vial](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Aether]+[Vial]) 4 [Pithing Needle](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Pithing]+[Needle]) 
-
-##### 2 (20)
-
-4 [Ravenous Rats](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ravenous]+[Rats]) 4 [Night's Whisper](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Night]+[Whisper]) 4 [Umezawa's Jitte](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Umezawa]+[Jitte]) 4 [Nezumi Shortfang](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Nezumi]+[Shortfang]) 3 [Tel-Jilad Justice](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Tel-Jilad]+[Justice]) 1 [Devour in Shadow](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Devour]+[in]+[Shadow]) 
-
-##### 3 (16)
-
-4 [Hypnotic Specter](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Hypnotic]+[Specter]) 4 [Chittering Rats](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Chittering]+[Rats]) 4 [Viridian Shaman](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Viridian]+[Shaman]) 4 [Rend Flesh](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Rend]+[Flesh]) 
-
-##### 4 (6)
-
-2 [Nekrataal](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Nekrataal]) 4 [Cranial Extraction](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Cranial]+[Extraction]) 
-
-##### 6 (2)
-
-2 [Ink-Eyes, Servant of Oni](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ink-Eyes,]+[Servant]+[of]+[Oni]) 
-
-##### 7 (2)
-
-2 [Patron of the Nezumi](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Patron]+[of]+[the]+[Nezumi]) 
-
-54 Cards 
-
-##### Common (26)
-
-10 [Swamp](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Swamp]) 4 [Ravenous Rats](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ravenous]+[Rats]) 4 [Chittering Rats](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Chittering]+[Rats]) 4 [Night's Whisper](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Night]+[Whisper]) 4 [Rend Flesh](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Rend]+[Flesh]) 
-
-##### Uncommon (10)
-
-4 [Viridian Shaman](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Viridian]+[Shaman]) 2 [Nekrataal](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Nekrataal]) 3 [Tel-Jilad Justice](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Tel-Jilad]+[Justice]) 1 [Devour in Shadow](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Devour]+[in]+[Shadow]) 
-
-##### Rare (39)
-
-4 [Llanowar Wastes](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Llanowar]+[Wastes]) 3 [Tendo Ice Bridge](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Tendo]+[Ice]+[Bridge]) 4 [Blinkmoth Nexus](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Blinkmoth]+[Nexus]) 4 [Hypnotic Specter](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Hypnotic]+[Specter]) 2 [Ink-Eyes, Servant of Oni](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ink-Eyes,]+[Servant]+[of]+[Oni]) 4 [Aether Vial](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Aether]+[Vial]) 4 [Umezawa's Jitte](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Umezawa]+[Jitte]) 4 [Pithing Needle](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Pithing]+[Needle]) 4 [Nezumi Shortfang](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Nezumi]+[Shortfang]) 4 [Cranial Extraction](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Cranial]+[Extraction]) 2 [Patron of the Nezumi](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Patron]+[of]+[the]+[Nezumi]) 
-
-75 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp) 
-
-[Deal Another Hand](https://web.archive.org/web/20220116230920/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Llanowar+Wastes)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Chittering+Rats)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Rend+Flesh)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Ravenous+Rats)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Hypnotic+Specter)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Tendo+Ice+Bridge)
-
-a:20:{i:0;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"10";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:5:"Swamp";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Llanowar Wastes";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Tendo Ice Bridge";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Blinkmoth Nexus";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Hypnotic Specter";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Ravenous Rats";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Chittering Rats";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Viridian Shaman";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Nekrataal";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:24:"Ink-Eyes, Servant of Oni";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Night's Whisper";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Rend Flesh";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Aether Vial";s:22:"field\_card\_image\_front";a:0:{}}}i:13;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Umezawa's Jitte";s:22:"field\_card\_image\_front";a:0:{}}}i:14;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Pithing Needle";s:22:"field\_card\_image\_front";a:0:{}}}i:15;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Nezumi Shortfang";s:22:"field\_card\_image\_front";a:0:{}}}i:16;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Cranial Extraction";s:22:"field\_card\_image\_front";a:0:{}}}i:17;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Tel-Jilad Justice";s:22:"field\_card\_image\_front";a:0:{}}}i:18;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Patron of the Nezumi";s:22:"field\_card\_image\_front";a:0:{}}}i:19;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Devour in Shadow";s:22:"field\_card\_image\_front";a:0:{}}}} 
+<section class="archive-deck" data-deck id="adam_hein_viridian_rats">
+<h2>Adam Hein Viridian Rats</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (20)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Hypnotic]+[Specter]">Hypnotic Specter</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ravenous]+[Rats]">Ravenous Rats</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Chittering]+[Rats]">Chittering Rats</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Viridian]+[Shaman]">Viridian Shaman</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Nekrataal]">Nekrataal</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ink-Eyes,]+[Servant]+[of]+[Oni]">Ink-Eyes, Servant of Oni</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Night]+[Whisper]">Night's Whisper</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (4)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Rend]+[Flesh]">Rend Flesh</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (11)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Aether]+[Vial]">Aether Vial</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Umezawa]+[Jitte]">Umezawa's Jitte</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Pithing]+[Needle]">Pithing Needle</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (21)</h4>
+<ul>
+<li data-quantity="10"><span class="archive-deck-quantity">10</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Swamp]">Swamp</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Llanowar]+[Wastes]">Llanowar Wastes</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Tendo]+[Ice]+[Bridge]">Tendo Ice Bridge</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Blinkmoth]+[Nexus]">Blinkmoth Nexus</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (15)</h3>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Pithing]+[Needle]">Pithing Needle</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Nezumi]+[Shortfang]">Nezumi Shortfang</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Cranial]+[Extraction]">Cranial Extraction</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Tel-Jilad]+[Justice]">Tel-Jilad Justice</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Patron]+[of]+[the]+[Nezumi]">Patron of the Nezumi</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Devour]+[in]+[Shadow]">Devour in Shadow</a></li>
+</ul>
+</div>
+</div>
+</div>
+</section>
 
  
 
-#### Jason Olynyk Viridian Rats
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (21)
-
-3 [Hypnotic Specter](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Hypnotic]+[Specter]) 4 [Ravenous Rats](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ravenous]+[Rats]) 4 [Nezumi Shortfang](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Nezumi]+[Shortfang]) 3 [Chittering Rats](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Chittering]+[Rats]) 3 [Viridian Shaman](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Viridian]+[Shaman]) 2 [Nekrataal](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Nekrataal]) 2 [Ink-Eyes, Servant of Oni](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ink-Eyes,]+[Servant]+[of]+[Oni]) 
-
-##### Sorcery (3)
-
-3 [Night's Whisper](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Night]+[Whisper]) 
-
-##### Instant (3)
-
-3 [Rend Flesh](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Rend]+[Flesh]) 
-
-##### Artifact (10)
-
-4 [Aether Vial](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Aether]+[Vial]) 4 [Umezawa's Jitte](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Umezawa]+[Jitte]) 2 [Pithing Needle](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Pithing]+[Needle]) 
-
-##### Land (23)
-
-12 [Swamp](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Swamp]) 1 [Shizo, Death's Storehouse](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Shizo,]+[Death]+[Storehouse]) 4 [Llanowar Wastes](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Llanowar]+[Wastes]) 2 [Tendo Ice Bridge](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Tendo]+[Ice]+[Bridge]) 4 [Blinkmoth Nexus](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Blinkmoth]+[Nexus]) 
-
-60 Cards 
-
-##### Sideboard (15)
-
-1 [Hypnotic Specter](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Hypnotic]+[Specter]) 1 [Viridian Shaman](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Viridian]+[Shaman]) 1 [Pithing Needle](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Pithing]+[Needle]) 2 [Sword of Light and Shadow](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sword]+[of]+[Light]+[and]+[Shadow]) 3 [Razormane Masticore](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Razormane]+[Masticore]) 3 [Cranial Extraction](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Cranial]+[Extraction]) 4 [Distress](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Distress]) 
-
-##### Black (32)
-
-4 [Hypnotic Specter](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Hypnotic]+[Specter]) 4 [Ravenous Rats](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ravenous]+[Rats]) 4 [Nezumi Shortfang](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Nezumi]+[Shortfang]) 3 [Chittering Rats](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Chittering]+[Rats]) 2 [Nekrataal](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Nekrataal]) 2 [Ink-Eyes, Servant of Oni](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ink-Eyes,]+[Servant]+[of]+[Oni]) 3 [Night's Whisper](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Night]+[Whisper]) 3 [Rend Flesh](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Rend]+[Flesh]) 3 [Cranial Extraction](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Cranial]+[Extraction]) 4 [Distress](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Distress]) 
-
-##### Green (4)
-
-4 [Viridian Shaman](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Viridian]+[Shaman]) 
-
-##### Colorless (39)
-
-12 [Swamp](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Swamp]) 1 [Shizo, Death's Storehouse](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Shizo,]+[Death]+[Storehouse]) 4 [Llanowar Wastes](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Llanowar]+[Wastes]) 2 [Tendo Ice Bridge](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Tendo]+[Ice]+[Bridge]) 4 [Blinkmoth Nexus](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Blinkmoth]+[Nexus]) 4 [Aether Vial](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Aether]+[Vial]) 4 [Umezawa's Jitte](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Umezawa]+[Jitte]) 3 [Pithing Needle](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Pithing]+[Needle]) 2 [Sword of Light and Shadow](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sword]+[of]+[Light]+[and]+[Shadow]) 3 [Razormane Masticore](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Razormane]+[Masticore]) 
-
-75 Cards 
-
-##### 1 (7)
-
-4 [Aether Vial](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Aether]+[Vial]) 3 [Pithing Needle](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Pithing]+[Needle]) 
-
-##### 2 (19)
-
-4 [Ravenous Rats](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ravenous]+[Rats]) 4 [Nezumi Shortfang](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Nezumi]+[Shortfang]) 3 [Night's Whisper](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Night]+[Whisper]) 4 [Umezawa's Jitte](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Umezawa]+[Jitte]) 4 [Distress](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Distress]) 
-
-##### 3 (16)
-
-4 [Hypnotic Specter](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Hypnotic]+[Specter]) 3 [Chittering Rats](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Chittering]+[Rats]) 4 [Viridian Shaman](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Viridian]+[Shaman]) 3 [Rend Flesh](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Rend]+[Flesh]) 2 [Sword of Light and Shadow](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sword]+[of]+[Light]+[and]+[Shadow]) 
-
-##### 4 (5)
-
-2 [Nekrataal](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Nekrataal]) 3 [Cranial Extraction](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Cranial]+[Extraction]) 
-
-##### 5 (3)
-
-3 [Razormane Masticore](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Razormane]+[Masticore]) 
-
-##### 6 (2)
-
-2 [Ink-Eyes, Servant of Oni](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ink-Eyes,]+[Servant]+[of]+[Oni]) 
-
-52 Cards 
-
-##### Common (29)
-
-12 [Swamp](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Swamp]) 4 [Ravenous Rats](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ravenous]+[Rats]) 3 [Chittering Rats](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Chittering]+[Rats]) 3 [Night's Whisper](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Night]+[Whisper]) 3 [Rend Flesh](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Rend]+[Flesh]) 4 [Distress](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Distress]) 
-
-##### Uncommon (6)
-
-4 [Viridian Shaman](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Viridian]+[Shaman]) 2 [Nekrataal](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Nekrataal]) 
-
-##### Rare (38)
-
-1 [Shizo, Death's Storehouse](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Shizo,]+[Death]+[Storehouse]) 4 [Llanowar Wastes](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Llanowar]+[Wastes]) 2 [Tendo Ice Bridge](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Tendo]+[Ice]+[Bridge]) 4 [Blinkmoth Nexus](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Blinkmoth]+[Nexus]) 4 [Hypnotic Specter](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Hypnotic]+[Specter]) 4 [Nezumi Shortfang](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Nezumi]+[Shortfang]) 2 [Ink-Eyes, Servant of Oni](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ink-Eyes,]+[Servant]+[of]+[Oni]) 4 [Aether Vial](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Aether]+[Vial]) 4 [Umezawa's Jitte](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Umezawa]+[Jitte]) 3 [Pithing Needle](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Pithing]+[Needle]) 3 [Razormane Masticore](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Razormane]+[Masticore]) 3 [Cranial Extraction](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Cranial]+[Extraction]) 
-
-##### Mythic (2)
-
-2 [Sword of Light and Shadow](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sword]+[of]+[Light]+[and]+[Shadow]) 
-
-75 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp) 
-
-[Deal Another Hand](https://web.archive.org/web/20220116230920/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Ink-Eyes%2C+Servant+of+Oni)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Pithing+Needle)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Umezawa%27s+Jitte)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Shizo%2C+Death%27s+Storehouse)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Nekrataal)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-
-a:21:{i:0;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"12";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:5:"Swamp";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:25:"Shizo, Death's Storehouse";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Llanowar Wastes";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Tendo Ice Bridge";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Blinkmoth Nexus";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Hypnotic Specter";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Ravenous Rats";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Nezumi Shortfang";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Chittering Rats";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Viridian Shaman";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Nekrataal";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:24:"Ink-Eyes, Servant of Oni";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Night's Whisper";s:22:"field\_card\_image\_front";a:0:{}}}i:13;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Rend Flesh";s:22:"field\_card\_image\_front";a:0:{}}}i:14;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Aether Vial";s:22:"field\_card\_image\_front";a:0:{}}}i:15;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Umezawa's Jitte";s:22:"field\_card\_image\_front";a:0:{}}}i:16;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Pithing Needle";s:22:"field\_card\_image\_front";a:0:{}}}i:17;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:25:"Sword of Light and Shadow";s:22:"field\_card\_image\_front";a:0:{}}}i:18;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:19:"Razormane Masticore";s:22:"field\_card\_image\_front";a:0:{}}}i:19;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Cranial Extraction";s:22:"field\_card\_image\_front";a:0:{}}}i:20;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Distress";s:22:"field\_card\_image\_front";a:0:{}}}} 
+<section class="archive-deck" data-deck id="jason_olynyk_viridian_rats">
+<h2>Jason Olynyk Viridian Rats</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (21)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Hypnotic]+[Specter]">Hypnotic Specter</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ravenous]+[Rats]">Ravenous Rats</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Nezumi]+[Shortfang]">Nezumi Shortfang</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Chittering]+[Rats]">Chittering Rats</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Viridian]+[Shaman]">Viridian Shaman</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Nekrataal]">Nekrataal</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ink-Eyes,]+[Servant]+[of]+[Oni]">Ink-Eyes, Servant of Oni</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (3)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Night]+[Whisper]">Night's Whisper</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (3)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Rend]+[Flesh]">Rend Flesh</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (10)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Aether]+[Vial]">Aether Vial</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Umezawa]+[Jitte]">Umezawa's Jitte</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Pithing]+[Needle]">Pithing Needle</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (23)</h4>
+<ul>
+<li data-quantity="12"><span class="archive-deck-quantity">12</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Swamp]">Swamp</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Shizo,]+[Death]+[Storehouse]">Shizo, Death's Storehouse</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Llanowar]+[Wastes]">Llanowar Wastes</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Tendo]+[Ice]+[Bridge]">Tendo Ice Bridge</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Blinkmoth]+[Nexus]">Blinkmoth Nexus</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (15)</h3>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Hypnotic]+[Specter]">Hypnotic Specter</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Viridian]+[Shaman]">Viridian Shaman</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Pithing]+[Needle]">Pithing Needle</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sword]+[of]+[Light]+[and]+[Shadow]">Sword of Light and Shadow</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Razormane]+[Masticore]">Razormane Masticore</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Cranial]+[Extraction]">Cranial Extraction</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Distress]">Distress</a></li>
+</ul>
+</div>
+</div>
+</div>
+</section>
 
  
 
-#### Kyle Smith Viridian Rats
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (19)
-
-4 [Hypnotic Specter](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Hypnotic]+[Specter]) 4 [Ravenous Rats](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ravenous]+[Rats]) 4 [Nezumi Shortfang](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Nezumi]+[Shortfang]) 3 [Chittering Rats](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Chittering]+[Rats]) 4 [Viridian Shaman](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Viridian]+[Shaman]) 
-
-##### Sorcery (7)
-
-3 [Night's Whisper](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Night]+[Whisper]) 4 [Blackmail](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Blackmail]) 
-
-##### Instant (3)
-
-3 [Rend Flesh](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Rend]+[Flesh]) 
-
-##### Artifact (9)
-
-4 [Aether Vial](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Aether]+[Vial]) 3 [Umezawa's Jitte](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Umezawa]+[Jitte]) 2 [Pithing Needle](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Pithing]+[Needle]) 
-
-##### Land (22)
-
-12 [Swamp](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Swamp]) 1 [Shizo, Death's Storehouse](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Shizo,]+[Death]+[Storehouse]) 1 [Forest](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Forest]) 4 [Llanowar Wastes](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Llanowar]+[Wastes]) 1 [Tendo Ice Bridge](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Tendo]+[Ice]+[Bridge]) 2 [Blinkmoth Nexus](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Blinkmoth]+[Nexus]) 1 [Okina, Temple to the Grandfathers](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Okina,]+[Temple]+[to]+[the]+[Grandfathers]) 
-
-60 Cards 
-
-##### Sideboard (15)
-
-1 [Pithing Needle](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Pithing]+[Needle]) 3 [Sword of Light and Shadow](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sword]+[of]+[Light]+[and]+[Shadow]) 1 [Nekrataal](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Nekrataal]) 3 [Naturalize](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Naturalize]) 3 [Cranial Extraction](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Cranial]+[Extraction]) 4 [Terror](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Terror]) 
-
-##### Black (33)
-
-4 [Hypnotic Specter](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Hypnotic]+[Specter]) 4 [Ravenous Rats](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ravenous]+[Rats]) 4 [Nezumi Shortfang](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Nezumi]+[Shortfang]) 3 [Chittering Rats](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Chittering]+[Rats]) 3 [Night's Whisper](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Night]+[Whisper]) 3 [Rend Flesh](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Rend]+[Flesh]) 4 [Blackmail](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Blackmail]) 1 [Nekrataal](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Nekrataal]) 3 [Cranial Extraction](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Cranial]+[Extraction]) 4 [Terror](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Terror]) 
-
-##### Green (7)
-
-4 [Viridian Shaman](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Viridian]+[Shaman]) 3 [Naturalize](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Naturalize]) 
-
-##### Colorless (35)
-
-12 [Swamp](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Swamp]) 1 [Shizo, Death's Storehouse](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Shizo,]+[Death]+[Storehouse]) 1 [Forest](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Forest]) 4 [Llanowar Wastes](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Llanowar]+[Wastes]) 1 [Tendo Ice Bridge](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Tendo]+[Ice]+[Bridge]) 2 [Blinkmoth Nexus](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Blinkmoth]+[Nexus]) 1 [Okina, Temple to the Grandfathers](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Okina,]+[Temple]+[to]+[the]+[Grandfathers]) 4 [Aether Vial](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Aether]+[Vial]) 3 [Umezawa's Jitte](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Umezawa]+[Jitte]) 3 [Pithing Needle](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Pithing]+[Needle]) 3 [Sword of Light and Shadow](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sword]+[of]+[Light]+[and]+[Shadow]) 
-
-75 Cards 
-
-##### 1 (11)
-
-4 [Blackmail](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Blackmail]) 4 [Aether Vial](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Aether]+[Vial]) 3 [Pithing Needle](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Pithing]+[Needle]) 
-
-##### 2 (21)
-
-4 [Ravenous Rats](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ravenous]+[Rats]) 4 [Nezumi Shortfang](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Nezumi]+[Shortfang]) 3 [Night's Whisper](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Night]+[Whisper]) 3 [Umezawa's Jitte](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Umezawa]+[Jitte]) 3 [Naturalize](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Naturalize]) 4 [Terror](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Terror]) 
-
-##### 3 (17)
-
-4 [Hypnotic Specter](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Hypnotic]+[Specter]) 3 [Chittering Rats](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Chittering]+[Rats]) 4 [Viridian Shaman](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Viridian]+[Shaman]) 3 [Rend Flesh](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Rend]+[Flesh]) 3 [Sword of Light and Shadow](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sword]+[of]+[Light]+[and]+[Shadow]) 
-
-##### 4 (4)
-
-1 [Nekrataal](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Nekrataal]) 3 [Cranial Extraction](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Cranial]+[Extraction]) 
-
-53 Cards 
-
-##### Common (33)
-
-12 [Swamp](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Swamp]) 1 [Forest](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Forest]) 4 [Ravenous Rats](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ravenous]+[Rats]) 3 [Chittering Rats](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Chittering]+[Rats]) 3 [Night's Whisper](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Night]+[Whisper]) 3 [Rend Flesh](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Rend]+[Flesh]) 3 [Naturalize](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Naturalize]) 4 [Terror](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Terror]) 
-
-##### Uncommon (9)
-
-4 [Viridian Shaman](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Viridian]+[Shaman]) 4 [Blackmail](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Blackmail]) 1 [Nekrataal](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Nekrataal]) 
-
-##### Rare (30)
-
-1 [Shizo, Death's Storehouse](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Shizo,]+[Death]+[Storehouse]) 4 [Llanowar Wastes](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Llanowar]+[Wastes]) 1 [Tendo Ice Bridge](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Tendo]+[Ice]+[Bridge]) 2 [Blinkmoth Nexus](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Blinkmoth]+[Nexus]) 1 [Okina, Temple to the Grandfathers](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Okina,]+[Temple]+[to]+[the]+[Grandfathers]) 4 [Hypnotic Specter](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Hypnotic]+[Specter]) 4 [Nezumi Shortfang](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Nezumi]+[Shortfang]) 4 [Aether Vial](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Aether]+[Vial]) 3 [Umezawa's Jitte](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Umezawa]+[Jitte]) 3 [Pithing Needle](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Pithing]+[Needle]) 3 [Cranial Extraction](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Cranial]+[Extraction]) 
-
-##### Mythic (3)
-
-3 [Sword of Light and Shadow](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sword]+[of]+[Light]+[and]+[Shadow]) 
-
-75 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp) 
-
-[Deal Another Hand](https://web.archive.org/web/20220116230920/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Aether+Vial)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Umezawa%27s+Jitte)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Viridian+Shaman)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Night%27s+Whisper)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Chittering+Rats)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Swamp)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Rend+Flesh)
-
-a:23:{i:0;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:2:"12";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:5:"Swamp";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:25:"Shizo, Death's Storehouse";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Forest";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Llanowar Wastes";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Tendo Ice Bridge";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Blinkmoth Nexus";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:33:"Okina, Temple to the Grandfathers";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Hypnotic Specter";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Ravenous Rats";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:16:"Nezumi Shortfang";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Chittering Rats";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Viridian Shaman";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Night's Whisper";s:22:"field\_card\_image\_front";a:0:{}}}i:13;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Rend Flesh";s:22:"field\_card\_image\_front";a:0:{}}}i:14;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Blackmail";s:22:"field\_card\_image\_front";a:0:{}}}i:15;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Aether Vial";s:22:"field\_card\_image\_front";a:0:{}}}i:16;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:15:"Umezawa's Jitte";s:22:"field\_card\_image\_front";a:0:{}}}i:17;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:14:"Pithing Needle";s:22:"field\_card\_image\_front";a:0:{}}}i:18;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:25:"Sword of Light and Shadow";s:22:"field\_card\_image\_front";a:0:{}}}i:19;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Nekrataal";s:22:"field\_card\_image\_front";a:0:{}}}i:20;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Naturalize";s:22:"field\_card\_image\_front";a:0:{}}}i:21;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Cranial Extraction";s:22:"field\_card\_image\_front";a:0:{}}}i:22;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Terror";s:22:"field\_card\_image\_front";a:0:{}}}} 
+<section class="archive-deck" data-deck id="kyle_smith_viridian_rats">
+<h2>Kyle Smith Viridian Rats</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (19)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Hypnotic]+[Specter]">Hypnotic Specter</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Ravenous]+[Rats]">Ravenous Rats</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Nezumi]+[Shortfang]">Nezumi Shortfang</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Chittering]+[Rats]">Chittering Rats</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Viridian]+[Shaman]">Viridian Shaman</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (7)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Night]+[Whisper]">Night's Whisper</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Blackmail]">Blackmail</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (3)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Rend]+[Flesh]">Rend Flesh</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (9)</h4>
+<ul>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Aether]+[Vial]">Aether Vial</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Umezawa]+[Jitte]">Umezawa's Jitte</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Pithing]+[Needle]">Pithing Needle</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (22)</h4>
+<ul>
+<li data-quantity="12"><span class="archive-deck-quantity">12</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Swamp]">Swamp</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Shizo,]+[Death]+[Storehouse]">Shizo, Death's Storehouse</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Forest]">Forest</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Llanowar]+[Wastes]">Llanowar Wastes</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Tendo]+[Ice]+[Bridge]">Tendo Ice Bridge</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Blinkmoth]+[Nexus]">Blinkmoth Nexus</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Okina,]+[Temple]+[to]+[the]+[Grandfathers]">Okina, Temple to the Grandfathers</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (15)</h3>
+<ul>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Pithing]+[Needle]">Pithing Needle</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sword]+[of]+[Light]+[and]+[Shadow]">Sword of Light and Shadow</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Nekrataal]">Nekrataal</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Naturalize]">Naturalize</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Cranial]+[Extraction]">Cranial Extraction</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Terror]">Terror</a></li>
+</ul>
+</div>
+</div>
+</div>
+</section>
 
  
 
-#### Paul Thiessen BlueTooth
-
-##### 
-
- ![Download Arena Decklist](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download_arena.png) ![](https://magic.wizards.com/sites/all/modules/features/wiz_bean_content_deck_list/icons/decklist_download.png)
-
-[Decklist](#none) [Stats](#none) [Sample Hand](#none) 
-
-Sort by: 
-
-##### Creature (8)
-
-3 [Triskelion](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Triskelion]) 3 [Solemn Simulacrum](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Solemn]+[Simulacrum]) 2 [Memnarch](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Memnarch]) 
-
-##### Sorcery (5)
-
-3 [Serum Visions](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Serum]+[Visions]) 2 [Tidings](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Tidings]) 
-
-##### Instant (14)
-
-3 [Echoing Truth](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Echoing]+[Truth]) 4 [Condescend](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Condescend]) 4 [Thirst for Knowledge](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Thirst]+[for]+[Knowledge]) 3 [Mana Leak](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mana]+[Leak]) 
-
-##### Artifact (12)
-
-3 [Sensei's Divining Top](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sensei]+[Divining]+[Top]) 3 [Chrome Mox](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Chrome]+[Mox]) 3 [Mindslaver](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mindslaver]) 3 [Talisman of Dominance](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Talisman]+[of]+[Dominance]) 
-
-##### Land (21)
-
-6 [Island](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Island]) 1 [Swamp](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Swamp]) 1 [Oboro, Palace in the Clouds](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Oboro,]+[Palace]+[in]+[the]+[Clouds]) 1 [Minamo, School at Water's Edge](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Minamo,]+[School]+[at]+[Water]+[Edge]) 4 [Urza's Mine](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Urza]+[Mine]) 4 [Urza's Power Plant](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Urza]+[Power]+[Plant]) 4 [Urza's Tower](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Urza]+[Tower]) 
-
-60 Cards 
-
-##### Sideboard (15)
-
-3 [Meloku the Clouded Mirror](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Meloku]+[the]+[Clouded]+[Mirror]) 4 [Sun Droplet](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sun]+[Droplet]) 3 [Annul](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Annul]) 1 [Duplicant](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Duplicant]) 4 [Cranial Extraction](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Cranial]+[Extraction]) 
-
-##### Blue (25)
-
-3 [Serum Visions](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Serum]+[Visions]) 3 [Echoing Truth](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Echoing]+[Truth]) 4 [Condescend](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Condescend]) 4 [Thirst for Knowledge](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Thirst]+[for]+[Knowledge]) 3 [Mana Leak](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mana]+[Leak]) 2 [Tidings](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Tidings]) 3 [Meloku the Clouded Mirror](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Meloku]+[the]+[Clouded]+[Mirror]) 3 [Annul](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Annul]) 
-
-##### Black (4)
-
-4 [Cranial Extraction](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Cranial]+[Extraction]) 
-
-##### Colorless (46)
-
-6 [Island](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Island]) 1 [Swamp](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Swamp]) 1 [Oboro, Palace in the Clouds](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Oboro,]+[Palace]+[in]+[the]+[Clouds]) 1 [Minamo, School at Water's Edge](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Minamo,]+[School]+[at]+[Water]+[Edge]) 4 [Urza's Mine](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Urza]+[Mine]) 4 [Urza's Power Plant](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Urza]+[Power]+[Plant]) 4 [Urza's Tower](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Urza]+[Tower]) 3 [Triskelion](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Triskelion]) 3 [Solemn Simulacrum](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Solemn]+[Simulacrum]) 2 [Memnarch](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Memnarch]) 3 [Sensei's Divining Top](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sensei]+[Divining]+[Top]) 3 [Chrome Mox](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Chrome]+[Mox]) 3 [Mindslaver](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mindslaver]) 3 [Talisman of Dominance](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Talisman]+[of]+[Dominance]) 4 [Sun Droplet](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sun]+[Droplet]) 1 [Duplicant](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Duplicant]) 
-
-75 Cards 
-
-##### 1 (13)
-
-3 [Serum Visions](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Serum]+[Visions]) 4 [Condescend](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Condescend]) 3 [Sensei's Divining Top](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sensei]+[Divining]+[Top]) 3 [Annul](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Annul]) 
-
-##### 2 (13)
-
-3 [Echoing Truth](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Echoing]+[Truth]) 3 [Mana Leak](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mana]+[Leak]) 3 [Talisman of Dominance](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Talisman]+[of]+[Dominance]) 4 [Sun Droplet](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sun]+[Droplet]) 
-
-##### 3 (4)
-
-4 [Thirst for Knowledge](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Thirst]+[for]+[Knowledge]) 
-
-##### 4 (7)
-
-3 [Solemn Simulacrum](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Solemn]+[Simulacrum]) 4 [Cranial Extraction](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Cranial]+[Extraction]) 
-
-##### 5 (5)
-
-2 [Tidings](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Tidings]) 3 [Meloku the Clouded Mirror](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Meloku]+[the]+[Clouded]+[Mirror]) 
-
-##### 6 (7)
-
-3 [Triskelion](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Triskelion]) 3 [Mindslaver](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mindslaver]) 1 [Duplicant](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Duplicant]) 
-
-##### 7 (2)
-
-2 [Memnarch](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Memnarch]) 
-
-51 Cards 
-
-##### Common (28)
-
-6 [Island](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Island]) 1 [Swamp](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Swamp]) 4 [Urza's Mine](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Urza]+[Mine]) 4 [Urza's Power Plant](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Urza]+[Power]+[Plant]) 4 [Urza's Tower](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Urza]+[Tower]) 3 [Echoing Truth](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Echoing]+[Truth]) 3 [Mana Leak](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mana]+[Leak]) 3 [Annul](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Annul]) 
-
-##### Uncommon (20)
-
-3 [Serum Visions](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Serum]+[Visions]) 4 [Condescend](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Condescend]) 4 [Thirst for Knowledge](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Thirst]+[for]+[Knowledge]) 3 [Talisman of Dominance](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Talisman]+[of]+[Dominance]) 2 [Tidings](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Tidings]) 4 [Sun Droplet](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sun]+[Droplet]) 
-
-##### Rare (21)
-
-1 [Oboro, Palace in the Clouds](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Oboro,]+[Palace]+[in]+[the]+[Clouds]) 1 [Minamo, School at Water's Edge](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Minamo,]+[School]+[at]+[Water]+[Edge]) 3 [Triskelion](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Triskelion]) 3 [Solemn Simulacrum](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Solemn]+[Simulacrum]) 2 [Memnarch](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Memnarch]) 3 [Chrome Mox](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Chrome]+[Mox]) 3 [Meloku the Clouded Mirror](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Meloku]+[the]+[Clouded]+[Mirror]) 1 [Duplicant](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Duplicant]) 4 [Cranial Extraction](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Cranial]+[Extraction]) 
-
-##### Mythic (6)
-
-3 [Sensei's Divining Top](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sensei]+[Divining]+[Top]) 3 [Mindslaver](https://web.archive.org/web/20220116230920/https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mindslaver]) 
-
-75 Cards 
-
-![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Island) 
-
-[Deal Another Hand](https://web.archive.org/web/20220116230920/https://magic.wizards.com/en)
-
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Sensei%27s+Divining+Top)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Sensei%27s+Divining+Top)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Tidings)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Urza%27s+Tower)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Mana+Leak)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Thirst+for+Knowledge)
-*   ![](https://gatherer.wizards.com/Handlers/Image.ashx?type=card&name=Urza%27s+Mine)
-
-a:25:{i:0;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"6";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:6:"Island";s:22:"field\_card\_image\_front";a:0:{}}}i:1;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:5:"Swamp";s:22:"field\_card\_image\_front";a:0:{}}}i:2;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:27:"Oboro, Palace in the Clouds";s:22:"field\_card\_image\_front";a:0:{}}}i:3;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"1";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:30:"Minamo, School at Water's Edge";s:22:"field\_card\_image\_front";a:0:{}}}i:4;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Urza's Mine";s:22:"field\_card\_image\_front";a:0:{}}}i:5;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Urza's Power Plant";s:22:"field\_card\_image\_front";a:0:{}}}i:6;O:8:"stdClass":3:{s:4:"type";s:4:"land";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:12:"Urza's Tower";s:22:"field\_card\_image\_front";a:0:{}}}i:7;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Triskelion";s:22:"field\_card\_image\_front";a:0:{}}}i:8;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:17:"Solemn Simulacrum";s:22:"field\_card\_image\_front";a:0:{}}}i:9;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:8:"Memnarch";s:22:"field\_card\_image\_front";a:0:{}}}i:10;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Serum Visions";s:22:"field\_card\_image\_front";a:0:{}}}i:11;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:13:"Echoing Truth";s:22:"field\_card\_image\_front";a:0:{}}}i:12;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Condescend";s:22:"field\_card\_image\_front";a:0:{}}}i:13;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"4";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:20:"Thirst for Knowledge";s:22:"field\_card\_image\_front";a:0:{}}}i:14;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Mana Leak";s:22:"field\_card\_image\_front";a:0:{}}}i:15;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:21:"Sensei's Divining Top";s:22:"field\_card\_image\_front";a:0:{}}}i:16;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Chrome Mox";s:22:"field\_card\_image\_front";a:0:{}}}i:17;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:10:"Mindslaver";s:22:"field\_card\_image\_front";a:0:{}}}i:18;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";s:1:"3";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:21:"Talisman of Dominance";s:22:"field\_card\_image\_front";a:0:{}}}i:19;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";s:1:"2";s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:7:"Tidings";s:22:"field\_card\_image\_front";a:0:{}}}i:20;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:25:"Meloku the Clouded Mirror";s:22:"field\_card\_image\_front";a:0:{}}}i:21;O:8:"stdClass":3:{s:4:"type";s:8:"artifact";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:11:"Sun Droplet";s:22:"field\_card\_image\_front";a:0:{}}}i:22;O:8:"stdClass":3:{s:4:"type";s:7:"instant";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:5:"Annul";s:22:"field\_card\_image\_front";a:0:{}}}i:23;O:8:"stdClass":3:{s:4:"type";s:8:"creature";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:9:"Duplicant";s:22:"field\_card\_image\_front";a:0:{}}}i:24;O:8:"stdClass":3:{s:4:"type";s:7:"sorcery";s:10:"deck\_count";i:0;s:9:"card\_meta";O:8:"stdClass":2:{s:5:"title";s:18:"Cranial Extraction";s:22:"field\_card\_image\_front";a:0:{}}}} 
+<section class="archive-deck" data-deck id="paul_thiessen_bluetooth">
+<h2>Paul Thiessen BlueTooth</h2>
+<div class="archive-deck-lists">
+<div class="archive-deck-main" data-deck-main>
+<h3>Main deck (60)</h3>
+<div class="archive-deck-groups">
+<div class="archive-deck-group">
+<h4>Creature (8)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Triskelion]">Triskelion</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Solemn]+[Simulacrum]">Solemn Simulacrum</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Memnarch]">Memnarch</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Sorcery (5)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Serum]+[Visions]">Serum Visions</a></li>
+<li data-quantity="2"><span class="archive-deck-quantity">2</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Tidings]">Tidings</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Instant (14)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Echoing]+[Truth]">Echoing Truth</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Condescend]">Condescend</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Thirst]+[for]+[Knowledge]">Thirst for Knowledge</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mana]+[Leak]">Mana Leak</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Artifact (12)</h4>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sensei]+[Divining]+[Top]">Sensei's Divining Top</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Chrome]+[Mox]">Chrome Mox</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Mindslaver]">Mindslaver</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Talisman]+[of]+[Dominance]">Talisman of Dominance</a></li>
+</ul>
+</div>
+<div class="archive-deck-group">
+<h4>Land (21)</h4>
+<ul>
+<li data-quantity="6"><span class="archive-deck-quantity">6</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Island]">Island</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Swamp]">Swamp</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Oboro,]+[Palace]+[in]+[the]+[Clouds]">Oboro, Palace in the Clouds</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Minamo,]+[School]+[at]+[Water]+[Edge]">Minamo, School at Water's Edge</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Urza]+[Mine]">Urza's Mine</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Urza]+[Power]+[Plant]">Urza's Power Plant</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Urza]+[Tower]">Urza's Tower</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="archive-deck-extra">
+<div class="archive-deck-section">
+<h3>Sideboard (15)</h3>
+<ul>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Meloku]+[the]+[Clouded]+[Mirror]">Meloku the Clouded Mirror</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Sun]+[Droplet]">Sun Droplet</a></li>
+<li data-quantity="3"><span class="archive-deck-quantity">3</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Annul]">Annul</a></li>
+<li data-quantity="1"><span class="archive-deck-quantity">1</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Duplicant]">Duplicant</a></li>
+<li data-quantity="4"><span class="archive-deck-quantity">4</span> <a class="archive-deck-card-name" href="https://gatherer.wizards.com/Pages/Search/Default.aspx?name=+[Cranial]+[Extraction]">Cranial Extraction</a></li>
+</ul>
+</div>
+</div>
+</div>
+</section>
 
   
 
